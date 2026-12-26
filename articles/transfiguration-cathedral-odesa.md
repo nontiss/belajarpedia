@@ -1,0 +1,16 @@
+---
+title: Transfiguration Cathedral, Odesa
+category: Religious buildings and structures in Odesa
+summary: The Transfiguration Cathedral ( ) is the Orthodox Cathedral in Odesa, Ukraine, dedicated to the Transfiguration of Jesus and belongs to the Ukrainian Orthodox Church (Moscow Patriarchate).
+tags: religious buildings and structures in odesa, buildings and structures in odesa, demolished churches in ukraine, transfiguration, cathedral
+---
+
+The Transfiguration Cathedral ( ) is the Orthodox Cathedral in Odesa, Ukraine, dedicated to the Transfiguration of Jesus and belongs to the Ukrainian Orthodox Church (Moscow Patriarchate).
+## History
+The first and foremost church in the city of Odesa, the cathedral was founded in 1794 by Gavril Bănulescu-Bodoni. Construction lagged several years behind schedule and the newly appointed governor of New Russia, Armand-Emmanuel de Vignerot du Plessis, Duc de Richelieu, employed the Italian architect Francesco Frappoli in 1798 to complete the edifice.
+Several churches in the region, including the Nativity Cathedral in Chişinău, were built in conscious imitation of the Odesa church. The cathedral was the burial place of the bishops of Tauride, including Saint Innocent of Kherson, and Prince Mikhail Semyonovich Vorontsov, the famous governor of New Russia.
+The original structure was demolished by the Soviets in 1936. There were plans for the reconstruction of the Cathedral during the Romanian occupation of Ukraine during WW2, in the style of the Romanian Revival architecture, at the initiative of Metropolitan Visarion Puiu; however, they never materialized. The cathedral's foundation was excavated in 1996, a few years after the Declaration of Independence of Ukraine. From August to September 1999, a competition for the best reconstruction project was held by the local government, resulting in the implementation of the project by V. Meshcheriakov, A. Martynenko, and Institute "Ukrproektrestavratsiia". The reconstruction started in 2000, and the cathedral was opened on May 22, 2005. The remains of Prince Vorontsov and his wife were reburied in the cathedral on November 10, 2005. There is a statue of him on the cathedral square, On July 21, 2010, the cathedral was consecrated by Patriarch Kirill of Moscow. On July 23, 2023, the cathedral was severely damaged by a Russian missile attack. UNESCO strongly condemned repeated attacks by Russia on the Historic Centre of Odesa. The cathedral was restored with support from the Italian government and UNESCO, with the bulk of the restoration works completed by October 2024 and the heating system restored by December 2025.
+## Description
+The Transfiguration Cathedral is a dominant structure of Odesa's cityscape. It was originally cross-shaped and one-domed, with a four-tiered bell tower. Although most of the building follows the neoclassicist style, some of the dome features are eclecticist. Currently, the cathedral is a two-storey building, housing a winter church on the ground level and a summer church above. A chapel is located in the bottom of the bell tower. The cathedral bells are controlled by an electronic device capable of playing 99 melodies.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Transfiguration_Cathedral%2C_Odesa&oldid=1391572211

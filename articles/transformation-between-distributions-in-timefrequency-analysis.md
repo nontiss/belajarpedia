@@ -1,0 +1,36 @@
+---
+title: Transformation between distributions in time–frequency analysis
+category: Time–frequency analysis
+summary: In the field of time–frequency analysis, several signal formulations are used to represent the signal in a joint time–frequency domain.
+tags: time–frequency analysis, transformation, between, distributions
+---
+
+In the field of time–frequency analysis, several signal formulations are used to represent the signal in a joint time–frequency domain.
+There are several methods and transforms called "time-frequency distributions" (TFDs), whose interconnections were organized by Leon Cohen.
+The most useful and popular methods form a class referred to as "quadratic" or bilinear time–frequency distributions. A core member of this class is the Wigner–Ville distribution (WVD), as all other TFDs can be written as a smoothed or convolved versions of the WVD. Another popular member of this class is the spectrogram which is the square of the magnitude of the short-time Fourier transform (STFT). The spectrogram has the advantage of being positive and is easy to interpret, but also has disadvantages, like being irreversible, which means that once the spectrogram of a signal is computed, the original signal can't be extracted from the spectrogram. The theory and methodology for defining a TFD that verifies certain desirable properties is given in the "Theory of Quadratic TFDs".
+The scope of this article is to illustrate some elements of the procedure to transform one distribution into another. The method used to transform a distribution is borrowed from the phase space formulation of quantum mechanics, even though the subject matter of this article is "signal processing". Noting that a signal can be recovered from a particular distribution under certain conditions, given a certain TFD ρ 1 ( t , f ) representing the signal in a joint time–frequency domain, another, different, TFD ρ 2 ( t , f ) of the same signal can be obtained to calculate any other distribution, by simple smoothing or filtering; some of these relationships are shown below. A full treatment of the question can be given in Cohen's book.
+## General class
+If we use the variable , then, borrowing the notations used in the field of quantum mechanics, we can show that time–frequency representation, such as Wigner distribution function (WDF) and other bilinear time–frequency distributions, can be expressed as
+where is a two dimensional function called the kernel, which determines the distribution and its properties (for a signal processing terminology and treatment of this question, the reader is referred to the references already cited in the introduction).
+The kernel of the Wigner distribution function (WDF) is one. However, no particular significance should be attached to that, since it is possible to write the general form so that the kernel of any distribution is one, in which case the kernel of the Wigner distribution function (WDF) would be something else.
+## Characteristic function formulation
+The characteristic function is the double Fourier transform of the distribution. By inspection of Eq. ( ), we can obtain that
+where
+and where is the symmetrical ambiguity function. The characteristic function may be appropriately called the generalized ambiguity function.
+## Transformation between distributions
+To obtain that relationship suppose that there are two distributions, and , with corresponding kernels, and . Their characteristic functions are
+Divide one equation by the other to obtain
+This is an important relationship because it connects the characteristic functions. For the division to be proper the kernel cannot to be zero in a finite region.
+To obtain the relationship between the distributions take the double Fourier transform of both sides and use Eq. ( )
+Now express in terms of to obtain
+This relationship can be written as
+with
+## Relation of the spectrogram to other bilinear representations
+Now we specialize to the case where one transform from an arbitrary representation to the spectrogram. In Eq. ( ), both to be the spectrogram and to be arbitrary are set. In addition, to simplify notation, , and are set and written as
+The kernel for the spectrogram with window, , is and therefore
+If we only consider kernels for which holds then
+and therefore
+This was shown by Janssen. When does not equal one, then
+where
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Transformation_between_distributions_in_time%E2%80%93frequency_analysis&oldid=1341704253

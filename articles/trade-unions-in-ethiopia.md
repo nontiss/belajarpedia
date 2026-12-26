@@ -1,0 +1,17 @@
+---
+title: Trade unions in Ethiopia
+category: Trade unions in Ethiopia
+summary: The trade unions of Ethiopia have a total membership of approximately 300,000. Over 203,000 are members of the Confederation of Ethiopian Trade Unions (CETU).
+tags: trade unions in ethiopia, economy of ethiopia, trade, unions, ethiopia
+---
+
+The trade unions of Ethiopia have a total membership of approximately 300,000. Over 203,000 are members of the Confederation of Ethiopian Trade Unions (CETU).
+Ethiopia has also ratified ILO conventions 29 (in 2003), 87 (1963), 98 (1963), 100 (1999), 105 (1999), 111 (1966), 138 (1999), and 182 (2003).
+## History
+An organized labor movement came late to Ethiopia. This was due, in part, to the small size of its industrial working force (which was estimated to number 15,583 in 1957), but more importantly because the Ethiopian government viewed any type of organized protest as a form of insurrection.
+Although the 1955 constitution guaranteed the right to form workers' associations, it was not until 1962 that the Ethiopian government issued the Labor Relations Decree, which authorized trade unions. In April 1963, the imperial authorities recognized the Confederation of Ethiopian Labor Unions (CELU), which represented twenty-two industrial labor groups. By 1973 CELU had 167 affiliates with approximately 80,000 members, which represented only about 30 percent of all eligible workers. The CELU drew its membership from not only the railway workers, but included workers at the Addis Ababa Fiber Mills, Indo-Ethiopian Textiles, Wonji Sugar Plantation, Ethiopian Airlines and General Ethiopian Transport (also known as the Anbassa Bus Company).
+CELU never evolved into a national federation of unions. Instead, it remained an association of labor groups organized at the local level. The absence of a national constituency, coupled with other problems such as corruption, embezzlement, election fraud, ethnic and regional discrimination, and inadequate finances, prevented CELU from challenging the status quo in the industrial sector. Further, both management and government officials treated the unions with contempt. As Keller notes, "The government was slow to revise archaic labor laws such as those which dealt with child labor and the minimum wage. Union leaders were harassed, and when unions threatened to strike, they were 'locked out.'"
+On 8 January 1977, the Derg replaced the CELU (abolished December 1975) with the All-Ethiopia Trade Union (AETU). The AETU had 1,341 local chapters, known as workers' associations, with a total membership of 287,000, or twice as large as CELU had been. The government maintained that the AETU's purpose was to educate workers about the need to contribute their share to national development by increasing productivity and building socialism.
+During 2008, the top management of the state-owned Bole Printing Enterprise disagreed with its union over issues of worker compensation and unlawful termination. In late December a labor advisory board, composed of state ministers, representatives of the employees, the CETU, and Bole Printing Enterprise management, found that both sides were at fault and decided to reinstate the unlawful terminations of employees. The employees were expected to resume their duties.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trade_unions_in_Ethiopia&oldid=1372716311

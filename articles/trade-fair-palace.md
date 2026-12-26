@@ -1,0 +1,16 @@
+---
+title: Trade Fair Palace
+category: Art museums and galleries in Prague
+summary: The Trade Fair Palace ( ) is a functionalist building in Prague-Holešovice, Czech Republic. It currently serves as the largest gallery site of the National Gallery Prague.
+tags: art museums and galleries in prague, prague 7, functionalist architecture, trade, palace
+---
+
+The Trade Fair Palace ( ) is a functionalist building in Prague-Holešovice, Czech Republic. It currently serves as the largest gallery site of the National Gallery Prague. It was originally constructed in 1925 to serve as a hall for trade fairs; however, it was closed after a six-day-long fire broke out in 1974. Soon after the fire, it was given to the National Gallery Prague and finally reopened in 1995. The building is notable as the first functionalist building in Prague and the largest functionalist building at the time of its construction.
+## History
+## Use as a commercial building
+The plot of land that the palace now sits on was originally a steelworks founded by , primarily manufacturing farm equipment. After Czechoslovakia gained independence from Austria-Hungary, foreign trade became increasingly important, and thus the Czechoslovak government decided it was necessary to create a trade exhibition hall. The chosen location was outside Prague's exhibition grounds, where the factory was located. While originally conceptualized as a complex of several trade fair buildings, the only one to be constructed was the palace. In 1924, six Czech architects, , , Alois Dryák, , Miloš Vaněček, and E. Kotek were invited to participate in an architectural design competition for the right to design the palace. While Fuchs only won third place in the first round, he was invited to work with the winner, Tyl, for the second round. The two closely beat a more traditional and impractical design by Alois Dryák,
+The palace was ceremonially inaugurated with the first public showing of the complete Slav Epic by Alfons Mucha. The paintings, 20 large canvases depicting mythological historical events in Czech history were extremely popular in Czechoslovakia.
+During the Nazi occupation of Czechoslovakia, the grounds of the palace complex were used as an assembly point, from which Jews living in Prague were transported to concentration camps. Jews were placed in huts adjacent to the palace, instead of the building itself. The three theories considered for the source of the fire were arson, an electrical fire, or that the light and heat of the building ignited rags soaked in toluene.
+The building was closed, and a debate began of whether to rebuild it, demolish it, or even subdivide it into smaller buildings. In 1976, the decision was made to begin renovations faithful to the original design, While it had been originally planned to reopen in 1988, rebuilding took significantly longer than expected. In the 30s an underground cinema was built, along with a ground floor restaurant and a café on the 6th floor. there are some premodern artists featured, such as Antonio Canova and Josef Mánes.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trade_Fair_Palace&oldid=1389135756

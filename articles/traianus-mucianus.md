@@ -1,0 +1,29 @@
+---
+title: Traianus Mucianus
+category: Ancient Roman generals
+summary: Traianus Mucianus was a Roman soldier of Thracian origins of the second half of the Third Century AD who rose from the lowest ranks of the army to senior commands. He was almost certainly a remarkable soldier.
+tags: ancient roman generals, 3rd-century romans, year of birth unknown, traianus, mucianus
+---
+
+Traianus Mucianus was a Roman soldier of Thracian origins of the second half of the Third Century AD who rose from the lowest ranks of the army to senior commands. He was almost certainly a remarkable soldier. However, the successive promotions he secured in the latter part of his career are thought to owe much also to the favour shown him by men highly placed in the Imperial entourage whose patronage secured him advantageous postings in the Imperial comitatus , the mobile field force under the direct command of the Emperor, that was undergoing massive expansion at this time.
+It seems likely that Mucianus's recorded career was passed entirely in military service. However, information relating to his later life is so fragmentary that it is not possible to be certain of this. The evidence can be construed as to read that, after achieving equestrian status (see Roman equestrian order), he was from time to time given gubernatorial postings in his home-province of Thracia and elsewhere.
+## Ancient sources
+## The Mucianus Inscription
+There are no surviving references to Mucianus in contemporary literary sources in either the Latin or the Greek traditions. The only evidence for the details of his career – or, indeed, for his very existence – consists of a single epigraphic inscription in Greek on a monument set up in his honour discovered on the site of Augusta Traiana . This document is dated to the years 268-85 AD, perhaps towards the end of that period
+The inscription is badly damaged while the surviving text has many lacunae whose possible reconstruction is sometimes disputed by commentators. Furthermore, some sections of the text, particularly in the latter part, are so badly damaged as to make their reconstruction largely speculative
+Nevertheless, accepting these drawbacks, the Mucianus Inscription is considered by some to give an unusually complete record of the career of a senior officer at a time when the Roman Army was undergoing profound organisational changes. His elevation to the centurionate, and his rise through that body to equestrian status and, hence, the higher levels of command, is thought to be particularly informative of the experiences of officers fortunate enough to have made their careers in the expanded Imperial field army. However, other scholars query how much light the evidence of the inscription actually sheds on the structure of officers' careers in general terms as opposed to the specific instance of Mucianus. and (Marcus) Aurelius Apollinarius. Both of these memorials, like that to Mucianus himself, were discovered at the site of Augusta Traiana .
+It is generally accepted that Traianus Mucianus was the dedicator of both the Aurelianic monuments and that he set them up to express his gratitude to the brothers for the influence they had exercised - presumably with the Emperor (Gallienus) - to the benefit of his career. The particular benefit referred to is discussed below - see item 5.
+## Origins
+Mucianus's date of birth is not known. Like his presumed patrons, the Brothers Aurelii (see above) he was probably born in Augusta Traiana . During this time Mucianus was either still a member of the protectores Mucianus had yet to achieve a legionary command. or Camp Prefect The term Exploratores usually denoted 'spies' or 'scouts';
+- 13. DUCENARIUS, PRAEFECTUS ... - Mucianus was in Mesopotamia for this posting However, other commentators either evade the issue. or imply that Mucianus was exercising a purely military function – perhaps commanding an (unidentified) legion as a Praefectus Legionis agens vices legati
+- 14. PRAEFECTUS (AGENS VICE LEGATI)(?), LEGIO XIII GEMINA - Equestrian commander of Leg. XIII Gemina . Mesopotamia has been suggested as the location. A date as late as 280 AD has been suggested;
+- 15. DUX(?), EQUITES MAURI ET OSROENI - posting as a Commander ( Dux ) of a composite force of Moorish and Osroene Cavalry;
+- 16. PRAEFECTUS (AGENS VICE LEGATI?), LEGIO II TRAIANA - Equestrian commander of Legio II Traiana Fortis . It is conjectured that Mucianus exercised this command in Egypt;
+- 17. DUX(?), LEGIO IIII FLAVIA ET LEGIO II ... - posting as the commander of a composite force comprising Legio IiII Flavia and one of the legions enumerated II or substantial detachments of these formations Where Mucianus exercised this command is unknown. However, it is possible that the legion was engaged in one of the wars with Persia undertaken at this time - again see Legio IIII Flavia Felix . Alternatively, this command could have been exercised in Thracia - see below;
+- 18. Posting in Thracia , possibly as governor
+## Finale
+The surviving inscription ends at this point and there is no further information relating to Mucianus's career. However, it is assumed that he was in Thracia when his memorial was erected. It is possible that he was then governor of the province, but a military command as a Dux is also possible. The inscription can be read either way, but the weight of modern commentary favours Dux
+It was at one time thought that Mucianus might be identified with the Aurelius Mucianus, who was Praeses (i.e. governor of equestrian rank) of the province of Raetia (coincides roughly with Switzerland) under Diocletian. Recent commentators have either specifically rejected this notion or ignored it.
+## Secondary sources cited
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Traianus_Mucianus&oldid=1222999216

@@ -1,0 +1,19 @@
+---
+title: Trans-Canada Air Lines Flight 831
+category: Trans-Canada Air Lines accidents and incidents
+summary: Trans-Canada Air Lines ( TCA ) Flight 831 was a scheduled Canadian flight from Montréal–Dorval International Airport to Toronto International Airport on November 29, 1963.
+tags: trans-canada air lines accidents and incidents, aviation accidents and incidents in 1963, aviation accidents and incidents involving the douglas dc-8, trans, canada
+---
+
+Trans-Canada Air Lines ( TCA ) Flight 831 was a scheduled Canadian flight from Montréal–Dorval International Airport to Toronto International Airport on November 29, 1963. About five minutes after takeoff in poor weather, the Douglas DC-8-54CF Jet Trader operating the flight crashed about north of Montreal, near Ste-Thérèse-de-Blainville, Quebec, Canada, killing all 111 passengers and seven crew members. The crash was the deadliest in Canadian history at the time. It was also the deadliest crash of a DC-8 at the time, and, as of 2025, the sixth-deadliest.
+## Aircraft
+The aircraft involved was a Douglas DC-8 54CF series, powered by four Pratt & Whitney JT3D engines and delivered new to Trans-Canada Air Lines nine months prior to the accident. The aircraft was registered CF-TJN and was the 179th DC-8 built at the Long Beach, California assembly plant. The 50 series was the same length as the original DC-8 but with more efficient turbofan engines.
+## Sequence of events
+At 6:28 p.m., the DC-8 began its takeoff roll on Dorval airport's Runway 06R. The crew reported back when they reached and were given clearance for a left turn. Shortly thereafter, the aircraft deviated from its expected flight path and began a quick descent. At about 6:33 p.m., the jet struck the ground at an estimated while descending at about a 55-degree angle (± 7 degrees). Although parts of the airplane were scattered over a wide area ahead of and separate from the crater, the commission of inquiry found that the aircraft was structurally intact when it struck the ground.
+## Emergency response
+The site of the crash was a flat field away from houses in the town of 12,000 people. The main sections of the wreckage lay about halfway between Highway 11, now Quebec Route 117, and the Laurentian Autoroute (Quebec Highway 15). Rescue parties were hampered by deep mud around the wreckage, and by a fuel-fed fire that lasted for hours despite heavy rain. Other suggested possible causes that could not be ruled out included icing of the pitot system and failure of the vertical gyro. A Trans-Canada Air Lines official said that "the bodies were so badly smashed that identification was virtually hopeless."
+Among the victims were two employees of the Canadian Broadcasting Corporation (CBC) who had been in Montreal preparing a bilingual television variety show called A Show from Two Cities . As a consequence, the CBC public affairs series This Hour Has Seven Days began filming the aftermath and the investigations into the crash. In November 1965, the CBC broadcast the hour-long documentary which was watched by more than two million Canadians, but many victims' families avoided it, not wanting to revisit the tragedy.
+Trans-Canada Air Lines, the predecessor to Air Canada, created a memorial garden near the site of the crash at the Cimetière de Sainte-Thérèse. The crash site is now within a residential neighbourhood.
+Although it is customary for airlines to retire a flight number after a major incident, Air Canada continued to use flight number 831 for a route from Geneva to Toronto with a stopover in Montreal. However, this route number has since been changed to 835.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trans-Canada_Air_Lines_Flight_831&oldid=1387554102
