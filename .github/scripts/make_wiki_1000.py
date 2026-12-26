@@ -323,8 +323,8 @@ class Writer:
         if h in self.seen_hashes:
             self.skip("duplikat_isi")
             return False
-        words = re.findall(r"[a-z0-9]+", plain.lower())[:400]
-        shingles = {hash(" ".join(words[i:i + 5])) for i in range(max(0, len(words) - 4))}
+        words80 = re.findall(r"[a-z0-9]+", plain.lower())[:80]
+        shingles = {hash(" ".join(words80[i:i + 5])) for i in range(max(0, len(words80) - 4))}
         if shingles:
             overlap = Counter()
             for sh in shingles:
