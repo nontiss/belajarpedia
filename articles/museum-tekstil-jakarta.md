@@ -1,0 +1,22 @@
+---
+title: Museum Tekstil (Jakarta)
+category: Museum di Kota Administrasi Jakarta Barat
+summary: Museum Tekstil merupakan museum yang diresmikan pada tanggal 28 Juni 1976 oleh Ibu Tien Suharto. Letak museum menempati gedung tua di Jalan K.S. Tubun / Kota Bambu Selatan No. 4 Kecamatan Palmerah, Jakarta Barat.
+tags: museum di kota administrasi jakarta barat, museum tekstil, museum, tekstil, jakarta
+---
+
+Museum Tekstil merupakan museum yang diresmikan pada tanggal 28 Juni 1976 oleh Ibu Tien Suharto. Letak museum menempati gedung tua di Jalan K.S. Tubun / Kota Bambu Selatan No. 4 Kecamatan Palmerah, Jakarta Barat. Pada masa revolusi 1945, bangunannya dipergunakan sebagai markas tentara pertama di Indonesia.
+Pendirian museum tekstil bertujuan melestarikan budaya tekstil Indonesia. Ide ini didukung penuh oleh himpunan Wastraprema yaitu sebuah komunitas pencinta kain, tenun dan batik Indonesia. Selain sebagai museum, bangunan ini merangkap sebagai situs cagar budaya dengan nomber SK menteri 0128/M/1998 pada tanggal 27 Februari 1988
+## Sejarah
+Pada abad ke-19, bangunan museum ini merupakan rumah pribadi warga negara Prancis. Kemudian dibeli oleh Konsul Turki bernama Abdul Azis Al Mussawi Al Kazimi yang menetap di Indonesia. Selanjutnya, pada tahun 1942 kepemilikan bangunan ini beralih ke Karel Christian Crucq.
+Tiga tahun kemudian pada 1945, bangunan ini dipilih untuk menjadi markas “Front Pelopor Pemuda” dan “Barisan Keamanan Rakyat” dalam perang mempertahankan kemerdekaan Indonesia.
+Pada masa perjuangan kemerdekaan Indonesia, gedung ini menjadi markas Barisan Keamanan Rakyat (BKR) dan tahun 1947 didiami oleh Lie Sion Pin. Pada tahun 1952 dibeli oleh Departemen Sosial dan diperuntukkan sebagai kantor dan penginapan bagi para pegawai. Proses peresmian digelar dengan di mana gedung pamer utama dilengkapi dengan koleksi awal yang merupakan sumbangan dari Himpunan Wastraprema sebanyak 500 buah.
+Pendirian museum tekstil dilatarbelakangi oleh penurunan tren kain tradisional yang dimulai pada tahun 1970. Penurunan tersebut diiringi dengan berkurangnya pemahaman mengenai penggunaannya serta kuantitas dan kualitas kain tradisional. Tak ayal, terdapat dorongan dari para pencinta kain tradisional untuk membuat organisasi yang berorientasi pada pelestarian kain tradisional. Organisasi Wastraprema pun terbentuk, mereka menyumbangkan 500 kain tradisional kepada pemerintahan DKI Jakarta.
+Setelah peresmian, pada tahun 1985 dibangun dua gedung baru yang dipergunakan untuk ruang perawatan, ruang penyimpanan koleksi, ruang pengenalan wastra, auditorium, perpustakaan dan kantor. Pada tahun 1998, perluasan area dilakukan oleh Pemda DKI Jakarta. Gedung tua yang berlokasi di Jl. KS Tubun No. 2 ditetapkan sebagai sarana penunjang kegiatan museum dan dinamakan Galeri Tekstil Kontemporer. Galeri Tekstil Kontemporer ini berperan sebagai tempat pengunjung untuk terlibat langsung dalam mengembangkan tekstil kontemporer di Indonesia.
+Sementara bila dilihat dari topik yang direpresentasikan, maka museum ini termasuk museum khusus. Museum tekstil (Jakarta) hanya memiliki satu fokus, yaitu seni tekstil, Seni tekstil tersebut kemudian dijabarkan lewat wastra seperti batik dan tenun. Pemerintah Provinsi DKI Jakarta memberikan layanan masuk museum secara gratis bagi warga dengan tiga kategori, yakni penyandang disabilitas, lanjut usia dan peserta didik penerima Kartu Jakarta Pintar (KJP) yang berlaku mula 20 Januari 2017.
+## Fasilitas
+Menemani ruang koleksi, museum ini juga menyediakan fasilitas berupa taman edukasi dan rumah panggung. Taman edukasi dirancang dengan memanfaatkan taman museum untuk memperkenalkan, mempromosikan, dan melestarikan pengetahuan serta praktik berbagai pewarnaan alami di Indonesia. Museum Tekstil juga menyimpan sejumlah koleksi batik yang dihibahkan oleh Eiko Adnan Kusuma.
+Koleksi wastra perpaduan akulturasi budaya China, India, Islam dan Eropa juga dimiliki museum ini, di antaranya kain panjang, sarung, selendang, ikat kepala dan kain di meja sembahyang (tokwi) milik warga Tionghoa.
+Selain koleksi kain, terdapat juga koleksi pewarna batik alami, motif-motif cap batik, tata cara proses membatik dan berbagai macam interior-interior yang bermotif batik seperti tempat tidur, furniture, topeng & wayang golek. Koleksi tenun, selendang, sarung, stagen, tekstil/kain panjang, dengan corak batik maupun tidak juga disajikan dan dipamerkan di museum ini.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Museum_Tekstil_(Jakarta)

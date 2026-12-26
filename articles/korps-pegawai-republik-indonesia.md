@@ -1,0 +1,25 @@
+---
+title: Korps Pegawai Republik Indonesia
+category: Kepamongprajaan di Indonesia
+summary: Korps Pegawai Republik Indonesia (disingkat KORPRI ) adalah organisasi di Indonesia yang anggotanya terdiri dari Aparatur Sipil Negara (ASN). Meski demikian, KORPRI sering kali dikaitkan dengan Pegawai Negeri Sipil (PNS).
+tags: kepamongprajaan di indonesia, organisasi di indonesia, pendirian tahun 1971 di indonesia, korps, pegawai
+---
+
+Korps Pegawai Republik Indonesia (disingkat KORPRI ) adalah organisasi di Indonesia yang anggotanya terdiri dari Aparatur Sipil Negara (ASN). Meski demikian, KORPRI sering kali dikaitkan dengan Pegawai Negeri Sipil (PNS). Kedudukan dan kegiatan KORPRI tak terlepas dari kedinasan.
+Cikal bakal KORPRI diatur dalam Peraturan Menteri Dalam Negeri Nomor 12 tahun 1969, kemudian Peraturan Pemerintah (PP) Nomor 6 Tahun 1970. KORPRI yang didirikan pada tanggal 29 November 1971 berdasarkan Keputusan Presiden Nomor 82 Tahun 1971, yang merupakan wadah untuk menghimpun seluruh Pegawai Republik Indonesia. Logo Korps Pegawai Republik Indonesia diciptakan oleh seniman pelukis Aming Prayitno.
+Perangkat desa tidak menjadi anggota karena telah memiliki organisasi profesi tersendiri bernama Persatuan Perangkat Desa Indonesia (PPDI).
+## Sejarah
+Di era kolonial Belanda, pegawai negara Hindia Belanda mempunyai beberapa organisasi, organisasi umumnya diisi oleh orang-orang yang diidentifikasikan sebagai pribumi pada saat itu. Tahun 1911 berdiri Perhimpunan Bumi Putera Pabean (disingkat PBP). Kemudian tahun 1912, didirikan Persatuan Guru Hindia Belanda (disingkat P.G.H.B.) yang kemudian namanya diganti dengan P.G.I. (Perhimpunan Guru Indonesia).
+Di institusi kepolisian, para polisi berserikat dalam Inlandsche Politie Bond (IPB). Raden Said Soekanto Tjokrodiatmodjo, Kapolri pertama, ikut di dalamnya. Sementara itu, para pegawai di departemen dalam negeri berkumpul dalam Persatuan Pegawai Binnenlandsch Bestuur (PPBB). Pemimpinnya adalah Soetardjo Kartohadikoesoemo—terkenal dengan petisinya yang menginginkan otonomi Hindia Belanda. Pegawai negeri sipil diharuskan untuk berhenti menjadi anggota serikat pekerja independen yang kemudian dibubarkan dan dipaksa menjadi anggota KORPRI. Pekerja yang menolak perintah tersebut dipecat.
+## Panca Prasetya
+Organisasi KORPRI memiliki struktur pengurus di tingkat pusat maupun di tingkat kementerian. lembaga pemerintah non-kementerian, atau pemerintah daerah. Saat ini kegiatan KORPRI umumnya berkiprah dalam hal kesejahteraan anggotanya, termasuk mendirikan sejumlah badan/lembaga profit maupun nonprofit.
+Pegawai Negeri Sipil atau PNS memiliki lima butir janji atau komitmen terhadap Negara Kesatuan Republik Indonesia, pemerintah dan masyarakat umum. PNS secara non kedinasan tergabung dalam wadah KORPRI. Panca Prasetya Korps Pegawai Republik Indonesia disebut juga sebagai sumpah/janji pegawai negri sipil yang bertujuan agar dapat menciptakan sosok PNS yang profesional, jujur, bersih dari segala korupsi, kolusi, nepotisme, berjiwa sosial, dan sebagainya.
+Berikut ini isi Panca Prasetya KORPRI:
+## Selama Orde Baru
+KORPRI diintegrasikan ke dalam Golkar, organisasi yang didirikan oleh militer pada tahun 1964 dan berkembang sebagai kekuatan penting dalam memastikan bahwa partai-partai politik yang tidak bersekutu dengan pemerintah tidak memiliki pengaruh di tingkat desa dan kecamatan. Sepanjang periode Orde Baru, melalui peraturan pemerintah, cakupan keanggotaan KORPRI diperluas dari semua pegawai negeri sipil hingga mencakup pekerja di perusahaan negara, pegawai negara di tingkat daerah dan pekerja di perusahaan swasta di mana pemerintah memiliki kepentingan. Selama pemilihan periode Orde Baru, dua juta anggota KORPRI diwajibkan untuk berkampanye atas nama Golkar. Kegagalan untuk melakukannya dianggap tidak setia dan seperti yang dinyatakan oleh ketua organisasi pada tahun 1993, "KORPRI tidak akan mentolerir anggotanya yang memilih partai selain Golkar."
+## Pasca 1998
+Menyusul jatuhnya pemerintahan militer di Indonesia pada tahun 1998 dan munculnya periode reformasi, kebebasan untuk membentuk serikat pekerja menjadi mungkin. Serikat pekerja independen mulai muncul di sektor-sektor yang sebelumnya dicakup oleh KORPRI, termasuk listrik, layanan pos, telekomunikasi dan pendidikan. Namun, hukum serikat pekerja di Indonesia masih kontradiktif mengenai status KORPRI. Secara teknis, semua pekerja yang masih diklasifikasikan sebagai pegawai negeri sipil tetap diwajibkan untuk menjadi anggota dan membayar iuran kepada KORPRI. Lebih jauh lagi, meskipun konstitusi Indonesia memberikan hak universal, hukum ketenagakerjaan saat ini tidak memberikan hak kebebasan berserikat atau tawar-menawar kolektif kepada pegawai negeri sipil yang dalam praktiknya berarti pegawai negeri sipil tidak dapat membentuk serikat pekerja.
+## Ketua Umum
+Berikut daftar birokrat yang pernah menjabat sebagai Ketua Umum Korps Pegawai Republik Indonesia
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Korps_Pegawai_Republik_Indonesia

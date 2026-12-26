@@ -6,7 +6,7 @@ tags: lain-lain, strategi
 ---
 
 36 Strategi adalah sebuah koleksi sajak Tiongkok yang mengulas taktik-taktik kemiliteran.
-__TOC__
+
 "六六三十六,數中有術,術中有數。陰陽變理,機在其中。機不可沒,沒則不中。"
 Enam kali enam tiga puluh enam, Menghitung berdasarkan strategi, Mengatur strategi berdasarkan perhitungan. Yin-Yang silih-berganti, Senantiasa harmonis. Harmonis (kelenturan) harus ada, Tidak beraturan tak akan seimbang.
 ## Bab 1 Strategi untuk Menang (第一套 胜战计)

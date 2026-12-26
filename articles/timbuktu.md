@@ -1,0 +1,23 @@
+---
+title: Timbuktu
+category: Kota di Mali
+summary: Timbuktu (Koyra Chiini: Tumbutu , bahasa Prancis: Tombouctou ) adalah sebuah kota di Mali, Afrika Barat.
+tags: kota di mali, situs warisan dunia, timbuktu
+---
+
+Timbuktu (Koyra Chiini: Tumbutu , bahasa Prancis: Tombouctou ) adalah sebuah kota di Mali, Afrika Barat. Kota ini adalah rumah dari Universitas Sankore dan madrasah lainnya, dan juga, kota ini adalah pusat dari penyebaran Islam di Afrika pada abad ke-15 dan abad ke-16. Tiga masjid utamanya: Djingareyber, Sankore dan Sidi Yahya, mengingatkan kembali kepada zaman keemasan Timbuktu. Walaupun terus bangkit, monumen ini sekarang di bawah ancaman dari desertifikasi.
+Kota ini dihuni oleh suku Songhay, Tuareg, Fulani, dan Moor. Kota ini sering kali dibilang terletak di Sungai Niger, tetapi sebenarnya terletak 15 km utara sungai itu. Kota ini juga berada di daerah persimpangan dari Perdagangan Trans-Sahara baik dari barat ke timur, sampai utara ke selatan. Kota ini dahulu dan sekarang, merupakan tempat penyaluran garam dari Taoudenni
+Letak geografisnya membuatnya sebuah tempat pertemuan alami bagi populasi Afrika di sekitarnya dan suku Berber yang nomaden dan orang Arab dari utara. Sejarahnya yang panjang sebagai pos perdagangan yang menghubungkan Afrika Barat dengan Berber, Arab dan Yahudi melalui Afrika Utara, dan juga secara tidak langsung dengan pedagang dari Eropa, telah memberikannya status fabel, dan di barat, dia merupakan sebuah metafora untuk tanah jauh yang eksotik. Kontribusi Timbuktu yang panjang kepada kebudayaan Islam dan dunia adalah pelajar.
+Kontribusi Timbuktu terhadap dunia Islam adalah ilmu pengetahuan. Pada abad ke-14 banyak buku penting ditulis dan dikopi di Timbuktu, membuat kota ini sebagai pusat tradisi tertulis penting di Afrika.
+## Iklim
+Timbuktu memiliki iklim gurun yang panas (BWh dalam klasifikasi iklim Koppen).
+## Asal mula
+Timbuktu didirikan oleh suku Tuareg pada awal abad ke-10. Menurut etimologi populer, namanya dibuat dari tin di mana berarti tempat dan buktu , nama dari wanita tua Mali yang diketahui karena kelurusan hatinya dan yang suatu hari tinggal di daerah itu. Tuareg dan pengelana lainnya memercayakan wanita ini barang yang mereka tidak digunakan saat kembali dari kunjungannya ke utara. Hingga, saat Tuareg kembali ke rumahnya, ia ditanya di mana ia meninggalkan barangnya, lalu ia menjawab: Saya meninggalkannya di Tin Buktu , Tin Buktu berarti tempat di mana seorang wanita yang bernama Buktu tinggal. 2 hubungan ini akhirnya bergabung menjadi 1 kata, dan memberikan kota ini nama Tinbuktu yang nantinya menjadi Timbuktu . Namun, orang Prancis yang bernama René Basset memberikan teori yang lebih masuk akal: pada bahasa Berber, " buqt " berarti ""sangat jauh", karena itu, "Tin-Buqt(u)" berarti tempat yang merupakan ujung dunia, karena itu orang menggambarkan dirinya pergi ke ujung dunia dengan pergi ke Timbuktu.
+Seperti pendahulunya, Tiraqqa, kota perdagangan yang bertetangga dengan Wangara, Timbuktu berkembang menjadi sangat kaya karena peran kuncinya dalam Perdagangan Trans-Sahara dengan komoditas emas, gading, budak, garam, dan komoditas lain dari pedagang Tuareg, Moor dan Fulani. Jika Sahara berfungsi sebagai laut, Timbuktu adalah pelabuhan utamanya. Kota ini juga merupakan kota utama dalam beberapa kekaisaran: Kerajaan Ghana, Kerajaan Mali dari tahun 1324, dan Kerajaan Songhai dari tahun 1468, pendudukan kedua dimulai saat kekaisaran menyingkirkan kepemimpinan Tuareg yang telah mendapatkan kekuasaan. Kota ini mencapai kejayaannya pada abad ke-16.
+Pemimpin Kerajaan Songhai mulai mengekspansi kekuasaannya di sungai Niger. Seperti kerajaan Ghana dan Mali yang telah hilang di daerah itu pada abad sebelumnya, Songhai berkembang lebih kuat karena kekuasaannya terhadap rute perdagangan lokal. Timbukti segera menjadi jantung kekaisaran Songhai. Kota ini menjadi kaya karena banyak pedagang yang berkelana di rute perdagangan berhenti disitu.
+## Cerita dongeng
+Cerita tentang kekayaan Timbuktu membuat adanya eksplorasi orang Eropa di pantai barat Afrika. Leo Africanus, Ibn Battuta dan Shabeni mendeskripsikan tentang Timbuktu.
+Timbuktu juga dikatakan berasal dari nama wanita Tuareg bernama Buktu yang menggali sumur di daerah ini di mana kota ini berdiri, di mana berarti "sumur Buktu".
+Dalam komik Donal Bebek ciptaan Walt Disney, Timbuktu sering dijadikan tempat pelarian bagi Donal Bebek dan kawan-kawannya saat menghadapi masalah besar di Kota Bebek. Diceritakan pula Gober Bebek pernah mengincar tambang emas di Timbuktu.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Timbuktu

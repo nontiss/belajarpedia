@@ -76,10 +76,10 @@ Terdapat beberapa pulau di Karibia yang berada di bawah pemerintahan Belanda, ya
 Ini terdiri dari:
 - Aruba, Curaçao, dan Sint Maarten (negara konstituen)
 - Bonaire, Saba, dan Sint Eustatius (munisipalitas khusus, yang disebut Belanda Karibia)
-! style="width:140px;" |Munisipalitas khusus (Belanda Karibia)
-! style="width:85px;" |Ibu kota
-! style="width:85px;" |Luas (km2)
-! style="width:85px;" |Populasi Kementerian Pertahanan Kerajaan Belanda mempekerjakan lebih dari 70.000 personel, termasuk diantaranya lebih dari 20.000 warga sipil dan lebih dari 50.000 personel militer. Pada bulan April 2011 pemerintah mengumumkan pengurangan besar-besaran di bidang militer karena adanya pemotongan belanja pemerintah, termasuk pengurangan jumlah tank, pesawat tempur, kapal perang, dan tentara senior.
+Munisipalitas khusus (Belanda Karibia)
+Ibu kota
+Luas (km2)
+Populasi Kementerian Pertahanan Kerajaan Belanda mempekerjakan lebih dari 70.000 personel, termasuk diantaranya lebih dari 20.000 warga sipil dan lebih dari 50.000 personel militer. Pada bulan April 2011 pemerintah mengumumkan pengurangan besar-besaran di bidang militer karena adanya pemotongan belanja pemerintah, termasuk pengurangan jumlah tank, pesawat tempur, kapal perang, dan tentara senior.
 ## Ekonomi
 Belanda memiliki ekonomi yang maju dan telah memainkan peran khusus dalam ekonomi Eropa selama berabad-abad. Sejak abad ke-16, pelayaran, perikanan, pertanian, perdagangan, dan perbankan telah menjadi sektor utama perekonomian Belanda. Belanda memiliki tingkat kebebasan ekonomi yang tinggi. Belanda adalah salah satu negara teratas dalam Global Enabling Trade Report (2nd in 2016), dan menduduki peringkat kelima ekonomi paling kompetitif di dunia oleh Swiss International Institute for Management Development pada 2017. Selain itu, negara ini menduduki peringkat kedua negara paling inovatif di dunia dalam Global Innovation Index 2018.
 Pada tahun 2020, mitra dagang utama Belanda adalah Jerman, Belgia, Inggris, Amerika Serikat, Prancis, Italia, Tiongkok, dan Rusia. Belanda adalah salah satu dari 10 negara pengekspor terkemuka di dunia. Bahan makanan merupakan sektor industri terbesar. Industri besar lainnya termasuk bahan kimia, metalurgi, mesin, barang listrik, perdagangan, jasa dan pariwisata. Contoh perusahaan Belanda internasional yang beroperasi di Belanda termasuk perusahaan induk otomotif (Stellantis), Randstad NV, Unilever, Heineken, KLM, jasa keuangan (ING, ABN AMRO, Rabobank), bahan kimia (DSM, AKZO), penyulingan minyak bumi (Royal Dutch Shell), mesin elektronik (Philips, ASML) , dan navigasi satelit (TomTom).

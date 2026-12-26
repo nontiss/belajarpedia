@@ -5,6 +5,8 @@ Mode:
 - issue : ambil lampiran GitHub Issue (user-attachments) -> pending/<nomor-issue>/
 - tes   : upload satu file teks kecil -> pending/tes-<run-id>/ (workflow_dispatch)
 - pindah: pending/<nomor-issue>/ -> published/<nomor-issue>/ (copy terverifikasi, lalu asal dihapus)
+- dataset: batch 1 ke published/dataset-1000/
+- datasetN: batch N (file dataset/batchN/) ke published/dataset-1000-N/
 
 Batas aman: total isi bucket tidak boleh melewati 9 GiB, supaya tetap di
 bawah jatah gratis 10GB pertama Backblaze B2. Maks 50 MiB per file lampiran.
@@ -382,6 +384,33 @@ def mode_dataset(s3, bucket):
     return 0
 
 
+def mode_dataset_n(s3, bucket, n):
+    berkas = [
+        (Path(f"dataset/batch{n}/dataset.jsonl"), f"published/dataset-1000-{n}/dataset.jsonl"),
+        (Path(f"dataset/batch{n}/manifest.json"), f"published/dataset-1000-{n}/manifest.json"),
+    ]
+    for path, _kunci in berkas:
+        if not path.exists():
+            raise RuntimeError(f"File {path} tidak ditemukan di repo.")
+    total = total_bucket(s3, bucket)
+    tambahan = sum(path.stat().st_size for path, _k in berkas)
+    log(f"Total bucket saat ini: {format_bytes(total)}; tambahan dataset batch {n}: {format_bytes(tambahan)}; batas aman: {format_bytes(BATAS_AMAN_BYTES)}.")
+    if not boleh_upload(total, tambahan):
+        raise RuntimeError("Melewati batas aman 9 GiB; upload dataset dibatalkan supaya tidak kena biaya.")
+    tersimpan = []
+    for path, kunci_asal in berkas:
+        kunci = kunci_unik(s3, bucket, kunci_asal)
+        upload_file(s3, bucket, kunci, path)
+        log(f"Tersimpan: {kunci} ({format_bytes(path.stat().st_size)})")
+        tersimpan.append(kunci)
+    objek = daftar_objek(s3, bucket)
+    log(f"Isi bucket setelah upload dataset batch {n}:")
+    for o in sorted(objek, key=lambda x: x["Key"]):
+        log(f"- {o['Key']} ({format_bytes(o['Size'])})")
+    log(f"Total bucket: {format_bytes(sum(o['Size'] for o in objek))}")
+    return 0
+
+
 def main():
     mode = os.environ.get("MODE", "issue").strip().lower() or "issue"
     bucket = bucket_name()
@@ -395,6 +424,8 @@ def main():
             return mode_pindah(s3, bucket)
         if mode == "dataset":
             return mode_dataset(s3, bucket)
+        if mode.startswith("dataset") and mode[7:].isdigit() and int(mode[7:]) >= 2:
+            return mode_dataset_n(s3, bucket, int(mode[7:]))
         return mode_issue(s3, bucket)
     except Exception as e:
         traceback.print_exc()

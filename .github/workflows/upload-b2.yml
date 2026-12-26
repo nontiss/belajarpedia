@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Mode: tes, pindah, issue, atau dataset"
+        description: "Mode: tes, pindah, issue, dataset, atau datasetN (N=2..40 untuk batch berikutnya)"
         required: true
         default: tes
         type: choice
@@ -20,6 +20,45 @@ on:
           - pindah
           - issue
           - dataset
+          - dataset2
+          - dataset3
+          - dataset4
+          - dataset5
+          - dataset6
+          - dataset7
+          - dataset8
+          - dataset9
+          - dataset10
+          - dataset11
+          - dataset12
+          - dataset13
+          - dataset14
+          - dataset15
+          - dataset16
+          - dataset17
+          - dataset18
+          - dataset19
+          - dataset20
+          - dataset21
+          - dataset22
+          - dataset23
+          - dataset24
+          - dataset25
+          - dataset26
+          - dataset27
+          - dataset28
+          - dataset29
+          - dataset30
+          - dataset31
+          - dataset32
+          - dataset33
+          - dataset34
+          - dataset35
+          - dataset36
+          - dataset37
+          - dataset38
+          - dataset39
+          - dataset40
       issue_number:
         description: "Nomor issue (untuk mode pindah/issue)"
         required: false

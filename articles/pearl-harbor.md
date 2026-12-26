@@ -1,0 +1,28 @@
+---
+title: Pearl Harbor
+category: Hawaii
+summary: Pearl Harbor adalah pelabuhan laguna Amerika Serikat di pulau Oahu, Hawaii, sebelah barat Honolulu.
+tags: hawaii, teluk, konflik dalam tahun 1941, pearl, harbor
+---
+
+Pearl Harbor adalah pelabuhan laguna Amerika Serikat di pulau Oahu, Hawaii, sebelah barat Honolulu. Pelabuhan ini sering dikunjungi oleh armada laut Amerika Serikat, sebelum akhirnya diakuisisi dari Kerajaan Hawaii oleh AS melalui penandatanganan Traktat Resiprositi 1875. Sebagian besar pelabuhan dan tanah di sekitarnya sekarang menjadi pangkalan angkatan laut dalam air Angkatan Laut Amerika Serikat. Pelabuhan ini juga merupakan markas Armada Pasifik Amerika Serikat. Pemerintah AS pertama kali memperoleh hak penggunaan eksklusif atas teluk ini dan hak untuk mengelola stasiun perbaikan dan pengisian batu bara untuk kapal-kapal di sini pada tahun 1887. Serangan mendadak di pelabuhan oleh Angkatan Laut Kekaisaran Jepang pada tanggal 7 Desember 1941, menyebabkan Amerika Serikat menyatakan perang terhadap Kekaisaran Jepang, menandai masuknya Amerika Serikat ke dalam Perang Dunia II.
+## Sejarah Pearl Harbor Sebelum 1941
+Pada zaman dahulu kala, Pearl Harbor merupakan teluk kecil dangkal yang disebut Wai Momi (berarti "Perairan Mutiara") karena kelimpahan tiram penghasil mutiara yang tumbuh subur di teluk Pearl Harbor. Penduduk Hawaii juga dulu menyebut teluk yang sekarang bernama Pearl Harbor sebagai Pu'uloa (berarti "Bukit Panjang", atau lebih tepatnya "Bukit (dengan kehidupan yang) Panjang"). Menurut legenda, Pu'uloa merupakan rumah dewi hiu bernama Ka'ahupahau dan saudara (atau anak laki-lakinya) yang bernama Kahi'uka yang melindundi kekayaan alam teluk Pearl Harbor.
+Saat kontak pertama orang Eropa dengan kepulauan Hawaii, bermula dengan kedatangan Kapten James Cook pada tahun 1778. Pearl Harbor tidak dapat diakses karena terumbu karang yang menghalangi masuknya kapal-kapal dengan draft dalam. Ketertarikan AS terhadap Pearl Harbor baru terpicu ketika USS Dolphin berlayar memasuki Pearl Harbor pada tahun 1826, yang mana mendapati potensi Pearl Harbor dengan perburuan paus, gula dan nanasnya.
+Barulah pada tahun 1840, seorang perwira angkatan laut menyadari bahwa pelabuhan bagian dalam dapat diakses dengan menyingkirkan karang yang menghalangi. Walaupun rencana tersebut tidak terealisasi hingga tahun 1902 akibat perang Spanyol-Amerika Serikat.
+Melalui penandatanganan Traktat Resiprositi 1875, lalu dilengkapi dengan konvensi tambahan pada tanggal 6 Desember 1884 yang kemudian disahkan pada tahun 1887. Kendali atas Pearl Harbor diserahkan kepada AS oleh Kerajaan Hawaii, sebagai penggantinya, Hawaii mendapatkan hak eksklusif perizinan pemasokan gula Hawaii memasuki Amerika Serikat dengan bebas bea. Pada tanggal 20 Januari 1887, Kongres Amerika Serikat memberikan hak khusus kepada Angkatan Laut Amerika untuk memelihara dan menjaga stasiun pengisian batu bara dan stasiun perbaikan di Pearl Harbor sebagai pangkalan Angkatan Laut (Amerika Serikat mengambil alih pada tanggal 9 November pada tahun yang sama). Perang Spanyol-Amerika Serikat tahun 1898 dan keperluan Amerika Serikat untuk tetap hadir di Pasifik berkontribusi pada keputusan untuk menganeksasi Hawaii.
+Setelah aneksasi dan penggulingan kekuasaan Kerajaan Hawaii, Pearl Harbor dilengkapi lagi untuk menyediakan lebih banyak kapal Angkatan Laut. Pada 1908 Galangan Kapal Laut Pearl Harbor didirikan. Barak Schofield, dibangun pada 1909 untuk menampung unit artileri, kavaleri dan infantri, menjadi kedudukan Angkatan Darat terbesar pada masa itu.
+Pada 1917 Pulau Ford di tengah Pearl Harbor dibeli untuk penggunaan bersama Angkatan Laut dan Angkatan Darat untuk pengembangan penerbangan militer. Ketika kehadiran Jepang bertambah di Pasifik, Amerika Serikat menambah kapalnya di sini.
+Dengan meningkatnya ketegangan antara Amerika Serikat dan Jepang pada 1940, Amerika Serikat mulai mencoba operasi latihan di pangkalan itu. Serangan ke Pearl Harbor oleh Jepang pada 7 Desember 1941 membawa Amerika Serikat ke dalam Perang Dunia II.
+## Pearl Harbor Setelah 8 Desember 1941
+## Galangan Kapal Laut Pearl Harbor
+Dibangun sebagai Penataran Angkatan Laut Pearl Harbor pada 1908, bekas stasiun pengisian batu bara telah tumbuh buat memainkan peran pokok dalam pengurusan Armada Pasifik Angkatan Laut Amerika Serikat. Itulah fasilitas reparasi perkapalan terbesar pada permukaan luas di Pasifik antara pesisir barat Amerika Serikat dan Timur Jauh. Galangan kapal secara berat diliputi dalam perbaikan Armada Pasifik menyusul serangan 1941 di Pearl Harbor.
+Tempat penaikan kapal ke atas dok darat dan bengkelnya mengawetkan dan melayani benar-benar seluruh kapal Angkatan Laut dari kapal selam (termasuk 688-) sampai kapal induk. Galangan kapal ialah majikan industri terbesar Hawaii kini, dengan lebih dari 4.500 pekerja sipil dan hampir 800 personel berpakaian seragam.
+## Film dan Buku yang berhubungan
+## Fiksi
+- The Final Countdown ialah film lain yang berkaitan dengan Pearl Harbor di mana USS Nimitz dari tahun 1980 meluncur ke belakang pada tahun 1941 sehari sebelum serangan.
+## Fiksi 'Sejarah'
+- Pearl Harbor juga merupakan judul film tahun 2001 tentang serangan 1941.
+- Tora! Tora! Tora! masih merupakan film lain berkaitan dengan Pearl Harbor. Yang satu ini (yang banyak dipercayai sebagai film terbaik Pearl Harbor yang pernah dibuat) berkaitan dengan seluruh hal pada serangan. Cara pembawaan film ini pada serangan pada saat terakhir Pearl Harbor hampir sepanjang peristiwa sesungguhnya.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pearl_Harbor

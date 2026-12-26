@@ -1,0 +1,21 @@
+---
+title: Nyonya Meneer
+category: Tionghoa-Indonesia
+summary: Lauw Ping Nio alias Nyonya Meneer (lahir di Sidoarjo, Jawa Timur, pada tahun 1895 - wafat tahun 1978 pada umur 83 tahun) adalah seorang wirausahawan di bidang industri jamu di Indonesia.
+tags: tionghoa-indonesia, wirausahawan indonesia, tokoh dari sidoarjo, nyonya, meneer
+---
+
+Lauw Ping Nio alias Nyonya Meneer (lahir di Sidoarjo, Jawa Timur, pada tahun 1895 - wafat tahun 1978 pada umur 83 tahun) adalah seorang wirausahawan di bidang industri jamu di Indonesia. Namanya berasal dari beras menir , yaitu sisa butir halus penumbukan padi. Ibunya mengidam dan memakan beras ini sehingga pada waktu bayi yang dikandungnya lahir kemudian diberi nama Menir . Karena pengaruh ejaan Belanda ejaan Menir berubah menjadi Meneer .
+## Sejarah awal berdirinya perusahaan jamu
+Ibu Meneer merupakan anak ketiga dari lima bersaudara. Ia menikah dengan Ong Bian Wan, pria asal Surabaya, dan kemudian pindah ke Semarang. Pada masa pendudukan Belanda tahun 1900-an, pada masa-masa penuh keprihatinan dan sulit itu suaminya sakit keras dan berbagai upaya penyembuhan sia-sia. Ibu Meneer mencoba meramu jamu Jawa yang diajarkan orang tuanya dan suaminya sembuh. Sejak saat itu, Ibu Meneer lebih giat lagi meramu jamu Jawa untuk menolong keluarga, tetangga, kerabat maupun masyarakat sekitar yang membutuhkan. Ia mencantumkan nama dan potretnya pada kemasan jamu yang ia buat dengan maksud membina hubungan yang lebih akrab dengan masyarakat yang lebih luas. Berbekal perabotan dapur biasa, usaha keluarga ini terus memperluas penjualan ke kota-kota sekitar.
+Pada tahun 1919 atas dorongan keluarga berdirilah Jamu Cap Potret Nyonya Meneer yang kemudian menjadi cikal bakal salah satu industri jamu terbesar di Indonesia. Selain mendirikan pabrik Ny Meneer juga membuka toko di Jalan Pedamaran 92, Semarang. Perusahaan keluarga ini terus berkembang dengan bantuan anak-anaknya yang mulai besar.
+Pada tahun 1940 melalui bantuan putrinya, Nonnie (Ong Djian Nio), yang hijrah ke Jakarta, berdirilah cabang toko Nyonya Meneer, di Jalan Juanda, Pasar Baru, Jakarta.
+Di tangan Ibu dan anak, Nyonya Meneer dan Hans Ramana perusahaan berkembang pesat.Nyonya Meneer meninggal dunia tahun 1978, generasi kedua yaitu anaknya, Hans Ramana (Ong Han Houw), yang juga mengelola bisnis bersama ibunya meninggal terlebih dahulu pada tahun 1976. Operasional perusahaan kemudian diteruskan oleh generasi ketiga yakni ke lima cucu Nyonya Meneer.
+Namun ke lima bersaudara ini kurang serasi dan menjatuhkan pilihan untuk berpisah. Kini perusahaan murni dimiliki dan dikendalikan salah satu cucu Nyonya Meneer yaitu Charles Saerang. Sedangkan ke empat orang saudaranya dan setelah menerima bagian masing-masing, memilih untuk berpisah.
+## Pembelajaran perusahaan keluarga Nyonya Meneer
+Kasus perusahaan keluarga Nyonya Meneer dibukukan sebagai studi kasus, versi bahasa Inggrisnya dipublikasikan Equinox dan dipergunakan sebagai studi kasus ilmu pemasaran dan manajemen di sejumlah universitas di Amerika. Buku yang berjudul "Bisnis Keluarga: Studi Kasus Nyonya Meneer, Sebagai salah satu Perusahaan Obat Tradisional di Indonesia yang Tersukses" ( Family Business: A Case Study of Nyonya Meneer, One of Indonesia's Most Successful Traditional Medicine Companies ) diluncurkan di Puri Agung, Hotel Sahid Jaya Jakarta bertepatan dengan perayaan 88 tahun berdirinya Perusahaan Nyonya Meneer. Penerbitan buku ini kabarnya sempat ditentang oleh keturunan Nyonya Meneer karena secara jelas menceritakan strategi pemasaran produk jamu tradisional itu hingga merambah 12 negara. Buku ini menceritakan dari usaha minoritas menjadi mayoritas dan konflik yang terjadi di perusahaan keluarga ini. Begitu sengitnya pertikaian di tubuh PT Nyonya Meneer, Menaker Cosmas Batubara saat itu ikut turun tangan. Sebab, pertikaian antar keluarga sampai melibatkan ribuan pekerja perusahaan itu.
+## Pemasaran ke luar negeri
+Perusahaan jamu Nyonya Meneer pada tahun 2006 berhasil memperluas pemasaran jamu ke Taiwan sebagai bagian ekspansi perusahaan ke pasar luar negeri setelah sebelumnya berhasil memasuki Malaysia, Brunei, Australia, Belanda dan Amerika Serikat.
+## Referensi dan catatan kaki
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Nyonya_Meneer

@@ -1,0 +1,28 @@
+---
+title: Toyota Vios
+category: Kendaraan Toyota
+summary: Toyota Vios adalah mobil sedan kecil yang dibuat oleh Toyota untuk pasar Asia Tenggara. Vios juga dibuat dan dijual di Cina.
+tags: kendaraan toyota, sedan, toyota
+---
+
+Toyota Vios adalah mobil sedan kecil yang dibuat oleh Toyota untuk pasar Asia Tenggara. Vios juga dibuat dan dijual di Cina.
+Vios menggunakan platform P yang sama dengan Vitz/Yaris, dan Echo/Platz. Seperti mobil kecil Toyota lainnya yang menggunakan platform sama, Vios generasi pertama dan kedua juga memiliki dashboard dengan panel instrumen di tengah.
+Diperkenalkan tahun 2002, Toyota Vios berfungsi sebagai pengganti dari Toyota Soluna (Indonesia, Thailand & Singapura).
+Vios generasi terbaru yang diluncurkan pada tahun 2018 berbasis Yaris ATIV yang dijual di Thailand. Mobil ini dipasarkan dengan nama Yaris Sedan di India, Timur Tengah, dan Amerika Latin.
+## Generasi Pertama (2002-2007)
+Vios di Asia Tenggara bermesin 1500 cc 1NZ-FE. Di Filipina ada yang menggunakan mesin 1300 cc 2NZ-FE. Vios di Cina bermesin 1300 cc 8A-FE, atau 1500 cc 5A-FE.
+Trim level untuk Asia Tenggara adalah J (standard), E (kelas menengah), S (sporty dengan body kit), dan G (mewah dengan instrumen digital). Vios bermesin turbo 1500 cc (trim level S) dengan body kit hanya dipasarkan di Thailand. Di Indonesia, model yang beredar adalah trim level E (hanya transmisi manual) dan G (tersedia manual dan otomatis). Model dasar untuk taksi disebut Limo merupakan tipe J di negara lain.
+## Generasi Kedua (2007-2013)
+Diluncurkan pada awal tahun 2007, Vios terbaru sama dengan Toyota Belta di Jepang, atau Toyota Yaris Sedan di Amerika dan Australia.
+Vios generasi kedua tetap memiliki dashboard dengan panel instrumen di tengah menghadap ke belakang dan dapat dilihat oleh penumpang, berbeda dengan sebelumnya yang lebih miring menghadap ke arah pengemudi. Sound system dengan head unit terintegrasi dengan panel dasboard tengah. Untuk model G juga dilengkapi dengan pengatur volume suara pada stir. Start/Stop button hanya ada di model G dengan transmisi otomatis. Secara keseluruhan, Vios baru memiliki fitur interior yang jauh lebih banyak daripada model sebelumnya.
+Untuk pasar Indonesia, Vios generasi kedua tampil dengan ornamen gril berbentuk huruf "V", sedangkan Vios di negara lain di Asia Tenggara gril-nya sama dengan Yaris Sedan, yang juga digunakan pada versi taksi dari Vios di Indonesia, yaitu Toyota Limo. Vios generasi kedua diluncurkan di Indonesia pada bulan April 2007, tersedia dalam dua pilihan tipe, yaitu E dengan pilihan transmisi manual, dan G dengan pilihan transmisi manual dan otomatis. Versi facelift yang diluncurkan pada bulan April 2010 menggunakan desain grille horizontal dan lampu belakang baru, sedangkan Toyota Limo tetap menggunakan grille dan lampu belakang versi sebelumnya.
+## Generasi Ketiga (2013-2022)
+Toyota Vios generasi ketiga diluncurkan pada bulan Maret 2013 di Bangkok International Motor Show di Thailand. Vios generasi ketiga mulai dipasarkan di Indonesia pada tanggal 7 Mei 2013 dan tersedia dalam dua pilihan tipe: E dan G dalam transmisi manual dan otomatis. Pada bulan Desember 2013, Vios generasi ketiga mulai dirakit di pabrik kedua Toyota Motor Manufacturing Indonesia (TMMIN) di Karawang, Jawa Barat. Vios generasi ketiga tipe TRD Sportivo diluncurkan pada bulan September 2014 di Indonesia International Motor Show (IIMS) 2014. Vios generasi ketiga diperbaharui pada tanggal 1 November 2016 dengan menggunakan mesin 1.500cc 2NR-FE dengan Dual VVT-i yang juga digunakan oleh Toyota Sienta generasi kedua.
+Versi facelift pertama dari Vios generasi ketiga untuk pasar Indonesia berbasis sedan Yaris ATIV diluncurkan pada tanggal 3 April 2018. Di versi facelift ini, tipe TRD Sportivo dihentikan. Seperti di Indonesia, Vios untuk pasar Singapura juga hanya tersedia dalam tipe E dan G.
+Di Malaysia, Vios terbaru ini dipasarkan dalam trim level J, E, G, dan GR-S (Gazoo Racing Sport). Vios GR-S dilengkapi dengan full body kit, suspensi sport, velg 17 inch, dan interior sporty berwarna hitam dengan logo GR di headrest depan.
+Versi facelift kedua dari Vios generasi ketiga yang diluncurkan pertama kali pada bulan Juli 2020 di Filipina tidak dipasarkan di Indonesia mengingat penjualan sedan menurun karena dampak pandemi COVID-19 di Indonesia saat itu, dan sebaliknya menjadi facelift kedua dari versi hatchback -nya, yaitu Toyota Yaris generasi ketiga yang juga dipasarkan di Indonesia.
+## Generasi Keempat (2022-sekarang)
+Toyota Vios generasi keempat diluncurkan pada bulan 9 Agustus 2022 di Thailand. Toyota Vios generasi keempat, yang ditawarkan di Thailand sebagai Yaris Ativ, hadir dalam empat varian: Sport entry-level, Smart kelas menengah, Premium kelas atas, dan Premium Mewah Unggulan. Tidak seperti tiga generasi sebelumnya yang menggunakan platform asli Toyota, generasi ini dikembangkan oleh Daihatsu dengan menggunakan platform Daihatsu New Global Architecture. Belum ada kepastian bahwa Toyota Motor Manufacturing Indonesia akan melanjutkan produksi Toyota Vios baru karena banyak rumor dan gosip yang mengatakan bahwa produksi mungkin berhenti karena penjualan yang buruk dari generasi sebelumnya. Generasi ini menandai kembalinya impor Vios dari Thailand untuk pasar Indonesia sejak generasi kedua.
+Di Indonesia, Vios generasi keempat diluncurkan pada tanggal 12 Oktober 2022 dengan menggunakan mesin 2NR-VE 1.500 cc yang juga digunakan pada Toyota Avanza generasi ketiga. Tersedia dalam dua pilihan tipe, yaitu E dengan transmisi manual 5 percepatan dan G dengan transmisi CVT.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Toyota_Vios

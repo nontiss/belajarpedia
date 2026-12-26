@@ -17,8 +17,8 @@ Daunnya mempunyai rasa yang berbeda dengan biji, dengan adanya semacam rasa citr
 ## Manfaat ketumbar
 Ketumbar biasanya digunakan pelancar pencernaan, peluruh kentut ( carminative ), peluruh ASI ( lactago ), dan penambah nafsu makan ( stomachica ). Namanya berbeda-beda di berbagai negara juga di berbagai daerah di Indonesia. Manfaat yang diambil dari ketumbar adalah dari daun, biji, dan buah. Dari semua bagian itu terdapat kandungan berupa sabinena, mirsena, a-terpinena, ocimene , linalool, geraniol, dekanal, desilaldehida, trantridecen , asam petroselinat, asam oktadasenat, d-mannite , skopoletin, p-simena, kamfena, dan felandrena. Khasiatnya tak sebatas pelancar pencernaan saja. Ketumbar juga berguna untuk meredakan pusing, muntah-muntah, influenza, wasir, radang lambung dan radang payudara, campak, masuk angin, tekanan darah tinggi, dan lemah syahwat.
 Minyak asiri ketumbar mengandung koriandrol (linalool).
-! rowspan="2" |Karakter
-! colspan="7" |Kultivar
+! Karakter
+! Kultivar
 ## Bacaan lebih lanjut
 - Katzer, Gernot Coriander Seeds and Cilantro (Coriandrum sativum)
 - Noxon, Heather and Meyer, Alex (2004). Genetic Analysis of PTC and Cilantro Taste Preferences. MindExpo 2004

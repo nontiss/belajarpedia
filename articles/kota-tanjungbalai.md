@@ -30,7 +30,7 @@ Wilayah Kota Tanjungbalai yang berada di pesisir timur Sumatera Utara beriklim t
 ## Pemerintahan
 ## Wali Kota
 ## Wakil Wali Kota
-! colspan="2"| Wakil Wali Kota
+!  Wakil Wali Kota
 ! Potret
 ! Partai
 ! Mulai menjabat
@@ -38,6 +38,4 @@ Wilayah Kota Tanjungbalai yang berada di pesisir timur Sumatera Utara beriklim t
 ! Periode
 ! Wali Kota
 ! 6
-! style="background: "
-
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kota_Tanjungbalai

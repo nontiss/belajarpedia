@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kirim Artikel - BelajarPedia</title>
+<title>Cara Menulis dan Mengirim Artikel - BelajarPedia</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -12,27 +12,42 @@
 <nav><a href="index.html">Beranda</a><a href="kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav>
 </header>
 <main>
-<h1>Kirim Artikel</h1>
-<p class="lead">Tulis artikel tentang apa saja. Isi form ini, unduh file .md-nya, lalu upload ke folder articles di GitHub wiki ini. Artikel teks memang disimpan di repo GitHub supaya permanen dan gampang dicari. Lampiran file besar (gambar, PDF, data latihan, dan sejenisnya) disalin otomatis ke penyimpanan B2 pemilik wiki lewat GitHub Issue di repo ini.</p>
-<div class="note"><strong>Tempat simpan di website sendiri:</strong> Artikel .md disimpan permanen di folder articles/ repo GitHub ini. Lampiran besar disalin bot ke bucket B2 privat milik pemilik wiki (belajarpedia-data, folder pending/) lewat GitHub Issue di repo ini. Batas aman: total bucket berhenti di 9 GiB dan maksimal 50 MB per file, supaya tetap di bawah jatah gratis. Jadi uploadnya ke tempat simpan wiki ini sendiri, bukan ke website orang lain yang asing.</div>
+<h1>Cara Menulis dan Mengirim Artikel</h1>
+<p class="lead">Tulis artikel tentang apa saja di form bawah ini. Saat kamu tekan tombol kirim, isianmu membuka GitHub Issue yang sudah terisi otomatis di repo BelajarPedia — tinggal tekan Submit di GitHub. Kirimanmu masuk antrean pemeriksaan dulu dengan status pending di halaman Issue dan belum tayang. Agent pusatlah yang aktif membersihkan dan merapikan isinya — sisa markup/boilerplate dibuang, struktur heading dan paragraf dibetulkan, ringkasan pembuka yang langsung menjawab ditulis, kategori/tag/slug dirapikan, lisensi + URL sumber + atribusi dicek dan dilengkapi dari isi kirimanmu — lalu memeriksa anti-dobel slug/judul/isi. Hanya versi rapian yang memenuhi semua syarat yang diterbitkan di situs ini dan masuk dataset; kamu bisa melacak statusnya di halaman Issue yang sama, dan bila belum bisa terbit agent membalas alasan plus yang harus diperbaiki. Kamu butuh akun GitHub gratis untuk menekan Submit; itu satu-satunya syaratnya.</p>
+<div class="note"><strong>Jujur soal akses:</strong> orang publik tidak bisa menulis langsung ke repo atau penyimpanan B2 pemilik wiki tanpa login GitHub — memang tidak ada token atau kunci apa pun di situs statis ini. Jalur resminya ya lewat Issue terisi-otomatis ini: kiriman hanya boleh mendarat sebagai Issue berstatus pending/antrean pemeriksaan. Tidak ada kiriman publik yang langsung tayang atau menulis ke articles/, dataset terbit, atau B2 published/ — hanya agent pusat yang boleh menerbitkan setelah versi rapian lolos semua pemeriksaan.</div>
+<p><a href="https://github.com/nontiss/belajarpedia/issues/new?template=artikel-baru.md&title=Artikel%20baru%3A%20&body=Judul%3A%20%0AKategori%3A%20%0ARingkasan%3A%20%0AKata%20kunci%3A%20%0A%0AIsi%20artikel%20%28Markdown%29%3A%0A%0AURL%20sumber%3A%20%0APernyataan%20lisensi%3A%20%0A%0ALampiran%20%28opsional%29%3A%20lampirkan%20file%20lewat%20tombol%20attach%20di%20halaman%20issue%20ini%2C%20maksimal%2050%20MB%20per%20file.">Tanpa form: buka form kirim artikel di GitHub (sudah terisi template)</a></p>
 <form id="kirim-form">
 <label for="title">Judul artikel</label>
 <input type="text" id="title" required placeholder="Contoh: Gunung Fuji">
 <label for="category">Kategori</label>
 <input type="text" id="category" placeholder="Contoh: Alam">
 <label for="summary">Ringkasan satu kalimat</label>
-<input type="text" id="summary" placeholder="Satu kalimat pembuka artikel">
+<input type="text" id="summary" placeholder="Satu kalimat pembuka yang langsung menjawab isi artikel">
 <label for="tags">Kata kunci, pisahkan koma</label>
 <input type="text" id="tags" placeholder="alam, jepang, gunung">
-<label for="body">Isi artikel</label>
+<label for="body">Isi artikel (Markdown)</label>
 <textarea id="body" required placeholder="Tulis artikelmu di sini. Paragraf baru dengan enter dua kali. Baris yang mulai dengan - jadi daftar."></textarea>
+<label for="source-url">URL sumber (link asal tulisan)</label>
+<input type="text" id="source-url" inputmode="url" placeholder="https://contoh.org/artikel-asal — kosongkan bila tulisanmu sendiri">
+<label for="license">Pernyataan lisensi</label>
+<select id="license" required>
+<option value="">Pilih lisensi isi artikelmu</option>
+<option>Karya saya sendiri — saya lepas ke publik dengan CC BY-SA 4.0</option>
+<option>Sumber terbuka CC0 (domain publik/CC0)</option>
+<option>Sumber terbuka CC BY, dengan atribusi di URL sumber</option>
+<option>Sumber terbuka CC BY-SA, dengan atribusi di URL sumber</option>
+<option>Domain publik (mis. Project Gutenberg)</option>
+</select>
+<label><input type="checkbox" id="consent" required> Saya menyatakan isi ini boleh dipublikasikan di BelajarPedia dan dipakai ulang sesuai lisensi yang saya pilih, dan saya bertanggung jawab atas asal-usulnya.</label>
 <label for="files">Lampiran file besar (opsional)</label>
 <input type="file" id="files" multiple>
 <p id="files-note" class="meta"></p>
-<button type="submit">Unduh file artikel .md</button>
+<p class="meta">Lampiran tidak terunggah dari halaman ini. Setelah tombol kirim ditekan, lampirkan file yang sama di halaman GitHub Issue-nya (tombol attach), maksimal 50 MB per file. Lampiran hanya boleh masuk B2 pending/&lt;nomor-issue&gt;/ selama masih antrean; baru dipindah ke published/ setelah artikelnya lolos dan diterbitkan.</p>
+<button type="submit">Kirim lewat GitHub Issue (terisi otomatis)</button>
+<button type="button" id="download-md" class="secondary">Unduh file .md saja</button>
 </form>
-<p><a id="issue-link" class="hidden" href="#">Kirim juga lewat GitHub Issue</a></p>
-<div class="note"><strong>Cara kirim lengkap:</strong> (1) Tekan tombol unduh, lalu upload file .md ke folder articles di GitHub (Add file - Upload files - Commit). (2) Untuk lampiran besar, tekan tombol GitHub Issue di bawah, di halaman issue itu lampirkan filemu (tombol attach atau seret file), lalu Submit. (3) Bot wiki menyalin lampiran ke penyimpanan B2 folder pending/ dan membalas di issue itu juga. Bucket penuh di atas batas aman 9 GiB, file lebih dari 50 MB, atau jenis file yang tidak diterima akan ditolak bot dengan penjelasan di issue.</div>
+<div class="note"><strong>Tempat simpan di website sendiri:</strong> hanya artikel versi rapian yang lolos semua syarat yang disimpan permanen sebagai file .md di folder articles/ repo GitHub BelajarPedia, lalu dibangun jadi halaman HTML statis tanpa JS, ditambah ke dataset JSONL/Markdown/manifest, dan lampirannya dipindah dari B2 pending/ ke published/. Kiriman yang masih pending atau ditolak tidak masuk articles/, dataset terbit, atau B2 published/. Batas aman B2: total berhenti di 9 GiB dan maksimal 50 MB per lampiran — lampiran di atas itu ditolak dengan penjelasan di issue-mu.</div>
+<div class="note"><strong>Apa yang terjadi setelah kamu Submit:</strong> (1) Kirimanmu berstatus pending/antrean pemeriksaan — belum tayang, dan tidak menulis langsung ke articles/, dataset terbit, atau B2 published/. Lampiran hanya boleh masuk B2 pending/&lt;nomor-issue&gt;/ di tahap ini. (2) Agent pusat membaca issue lalu aktif merapikan kirimanmu: markup/boilerplate/sampah dibuang, heading dan paragraf dibetulkan, ringkasan pembuka yang langsung menjawab ditulis, kategori/tag/slug dirapikan, lisensi + URL sumber + atribusi dicek dan dilengkapi dari isi kiriman, dan anti-dobel slug/judul/isi dijalankan berulang. (3) Hanya bila versi rapian itu memenuhi semua syarat, agent menerbitkannya sebagai articles/judul-artikel.md + halaman HTML statis tanpa JS + record JSONL/Markdown/manifest, memindahkan lampiran B2 pending/ ke published/, lalu membangun ulang situs. (4) Agent membalas di issue yang sama berisi tautan live artikelmu. Bila tidak bisa dirapikan menjadi lolos — dobel total dengan artikel yang sudah ada, lisensi tidak ada/tidak terbuka, isi tidak lengkap, atau kopi hak cipta tanpa ringkasan asli — artikel tidak ditayangkan dan situs live tidak berubah; agent membalas alasan jujur dan apa yang harus diperbaiki pengirim supaya bisa dikirim ulang. Kamu bisa melacak semua status ini di halaman Issue-mu.</div>
 <script src="assets/kirim.js"></script>
 </body>
 </html>

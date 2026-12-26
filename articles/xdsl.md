@@ -1,0 +1,21 @@
+---
+title: XDSL
+category: Teknologi informasi
+summary: xDSL adalah istilah untuk menyebut semua tipe teknologi digital subscriber lines. Dua jenis yang utama adalah ADSL dan SDSL. Dua jenis lainnya adalah High-data-rate DSL (HDSL) dan Very high DSL (VDSL).
+tags: teknologi informasi
+---
+
+xDSL adalah istilah untuk menyebut semua tipe teknologi digital subscriber lines. Dua jenis yang utama adalah ADSL dan SDSL. Dua jenis lainnya adalah High-data-rate DSL (HDSL) dan Very high DSL (VDSL). Teknologi xDSL termasuk teknologi VoIP (Voice over IP) yang sedang trend saat ini yang dikembangkan.
+Awalnya tujuan dari penggunaan teknologi xDSL adalah untuk Video on demand (VoD) dan TV interaktif (ITV). Dengan hadirnya world wide web kebutuhan baru akan bandwith untuk akses internet sekarang dirasakan sebagai satu dari kebutuhan utama untuk menggunakan teknologi xDSL. Potensi aplikasi broadband untuk perumahan telah dirasakan, yaitu termasuk: video on demand; near video on demand; delayed broadcast; internet access; broadcast video; teleshopping; telework; games; karaoke on demand.
+Teknologi DSL menggunakan teknik skema modulasi untuk kompresi data pada kabel tembaga biasa. Sering kali disebut sebagai teknologi last mile yang menghubungkan stasiun switching telepon langsung ke rumah atau kantor (end users), jarang digunakan sebagai saluran backbone antar stasiun switching.
+xDSL sama dengan ISDN karena bekerja pada kabel telepon tembaga biasa / eksisting (POTS) dan juga bekerja pada jarak dekat (sekitar 20,000 feet). Namun, xDSL menawarkan kapasitas yang lebih tinggi sampai 32 Mbps untuk downstream traffic dan dari 32 Kbps sampai lebih 1 Mbps untuk upstream traffic.
+Implementasi xDSL bisa menjadi salah satu alternatif teknologi jaringan akses untuk memenuhi data high-badwidth. Teknologi ini merupakan teknologi modem yang menggunakan line telepon (twisted-pair) eksisting untuk mengirimkan data high bandwidth, seperti multimedia dan video ke pelanggan. Teknologi ini mendapat perhatian signifikan dari para service provider karena memungkinkan mendeliver data high-bandwidth ke lokasi tersebar dengan perubahan yang relatif kecil pada infrastruktur existing.
+Salah satu layanan yang dapat dicreate dengan teknologi ini adalah High Speed Internet Akses yang dapat melayani pelanggan residensial atau warnet yang hingga saat ini umumnya menggunakan teknologi modem dial-up dengan akses maksimum 56 Kbps.
+Ketersediaan infrastruktur pusat layangan telekomunikasi yang tersebar dan beberapa belum dioptimalkan, dapat dipertimbangkan untuk memilih teknologi xDSL guna melayani akses internet kecepatan tinggi ataupun untuk layanan-layanan high-bandwith lainnya. Meskipun teknologi xDSL memanfaatkan infrstruktur yang telah eksis, tetapi sebelum penggelaran layanan berbasis xDSL, tetap diperlukan kajian yang mendalam baik aspek teknis maupun aspek ekonomisnya sehingga benar-benar akan menjadi solusi yang tepat untuk pelanggan dan tidak menimbulkan kontraproduktif bagi Service Provider.
+## Seberapa cepat xDSL?
+Biasanya kecepatannya berkisar antara 128 Kb/s dan bisa mencapai 1.5 Mb/s untuk home users. Beberapa installations bisa mencapai 50 Mb/s atau lebih tergantung peralatan yang digunakan, jarak, kualitas kabel, teknik encoding, frekuensi spectrum yang tersedia dan beberapa taraf tertentu, sistem konfigurasi akhir. Jangkauan transmisi xDSL tergantung dari jumlah faktor yang memengaruhi kabel dalam menyalurkan sinyal, misal panjang, diameter, level bising pada kabel, interferensi cross-couple.
+xDSL memiliki masalah seputar jarak, noise dan biaya. Karena itu xDSL tidak bisa dianggap solusi infrastruktur tembaga terpasang. Terdapat beberapa masalah dalam infrastruktur tembaga terpasang meskipun dengan teknologi pair gain atau DSL. Batasan utama muncul:
+- Bandwidth yang bisa dicapai dengan sambungan tembaga adalah rendah. Karena itu, untuk jaringan akses biasa, selain biaya, terdapat biaya tambahan sehubungan dengan kebutuhan pasangan untuk transmisi ADSL.
+- Noise/gangguan yang muncul. Masalah ini pasti akan muncul paling tidak pada implementasi pertama, karena kemungkinan besar pelanggan komersial pertama akan berada di daerah perkotaan.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/XDSL

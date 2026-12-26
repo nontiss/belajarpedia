@@ -1,0 +1,327 @@
+{
+  "generated_at": "2026-12-26T09:52:08.183041+00:00",
+  "scope_note": "Klaim 'benar secara fakta' hanya sebesar sampel audit di bawah ini. Seluruh korpus hanya diklaim bersih secara teknis (markup/wikitext/spam/PII/duplikat/teks rusak disaring dan diaudit pola otomatis, buktinya manifest sha256 per batch + bagian technical_audit). Di luar sampel, isi artikel dipertahankan sesuai sumber berlisensinya dan tidak diklaim terverifikasi faktual satu per satu.",
+  "method": {
+    "factual_sampling": "16 artikel per batch diambil acak deterministik (seed 1000+nomor batch) dari JSONL batch; per artikel diperiksa: (1) provenance lengkap (source, source_type, source_url, license tidak kosong), (2) lisensi dikenal (CC/Domain publik/Milik pemilik), (3) URL sumber dibuka dan status HTTP dicatat, (4) kesesuaian lead: proporsi kata isi (huruf, >=4) pada 600 karakter pertama teks artikel yang juga muncul di teks sumber yang dibuka.",
+    "technical_audit": "Seluruh artikel .md pada snapshot terverifikasi dan seluruh record JSONL batch terkait diperiksa pola sisa markup/wikitext/spam dan duplikat (slug, judul ternormalisasi, hash isi)."
+  },
+  "licenses_seen": [
+    "CC BY-SA 4.0",
+    "Domain publik (Public Domain)",
+    "Milik pemilik (BelajarPedia)"
+  ],
+  "totals_factual_sampling": {
+    "sampled": 128,
+    "prov_complete": 128,
+    "license_recognized": 128,
+    "http200": 117
+  },
+  "per_batch": {
+    "1": {
+      "sample_size": 16,
+      "sampled_ids": [
+        "al-qur-an-at-tahrim",
+        "amien-rais",
+        "bahasa-afrikaans",
+        "diameter",
+        "eswatini",
+        "kabupaten-aceh-jaya",
+        "konsep",
+        "moldova",
+        "origami",
+        "perjanjian-paku-alam-1813",
+        "pranala",
+        "rama",
+        "reglemen-acara-perdata-buku-ketiga-bab-i-bagian-2",
+        "sahara-barat",
+        "treasure-island-bagian-29",
+        "yahudi-ashkenazi"
+      ],
+      "provenance_complete": 16,
+      "license_recognized": 16,
+      "source_http_200": 15,
+      "source_unreachable": [
+        {
+          "id": "treasure-island-bagian-29",
+          "url": "https://www.gutenberg.org/ebooks/120",
+          "error": "URLError"
+        }
+      ],
+      "lead_overlap_median": 1.0,
+      "lead_low_overlap": []
+    },
+    "2": {
+      "sample_size": 16,
+      "sampled_ids": [
+        "azab-dan-sengsara-bab-2",
+        "bagdad",
+        "dari-sebuah-jerit-di-jembatan",
+        "gondwana",
+        "hayam-wuruk",
+        "james-madison",
+        "kesultanan-ternate",
+        "lee-kuan-yew",
+        "padri",
+        "pantai-kuta",
+        "peraturan-menteri-negara-lingkungan-hidup-nomor-05-tahun-2006",
+        "perserikatan-bangsa-bangsa",
+        "rakus-2007",
+        "sunan-ampel",
+        "sydney",
+        "uban"
+      ],
+      "provenance_complete": 16,
+      "license_recognized": 16,
+      "source_http_200": 16,
+      "source_unreachable": [],
+      "lead_overlap_median": 1.0,
+      "lead_low_overlap": []
+    },
+    "3": {
+      "sample_size": 16,
+      "sampled_ids": [
+        "a-christmas-carol-bagian-13",
+        "adelaide",
+        "aircraft",
+        "alergi",
+        "astronaut",
+        "batas-penanggalan-internasional",
+        "energi-gelap",
+        "free-as-in-freedom-2002-chapter-9",
+        "geografi-indonesia",
+        "gunung-galunggung",
+        "marlene-dumas",
+        "pride-and-prejudice-chapter-xxvii",
+        "rene-descartes",
+        "simon-petrus",
+        "stasiun-tanjung-priok",
+        "tabung-sinar-katode"
+      ],
+      "provenance_complete": 16,
+      "license_recognized": 16,
+      "source_http_200": 13,
+      "source_unreachable": [
+        {
+          "id": "a-christmas-carol-bagian-13",
+          "url": "https://www.gutenberg.org/ebooks/46",
+          "error": "URLError"
+        },
+        {
+          "id": "pride-and-prejudice-chapter-xxvii",
+          "url": "https://www.gutenberg.org/ebooks/1342",
+          "error": "URLError"
+        },
+        {
+          "id": "rene-descartes",
+          "url": "https://id.wikipedia.org/wiki/René_Descartes",
+          "error": "UnicodeEncodeError"
+        }
+      ],
+      "lead_overlap_median": 1.0,
+      "lead_low_overlap": []
+    },
+    "4": {
+      "sample_size": 16,
+      "sampled_ids": [
+        "allen-ginsberg",
+        "announcing-the-death-of-martin-luther-king-jr",
+        "chelsea-f-c",
+        "helios-airways",
+        "kekhalifahan-abbasiyah",
+        "kimi-raikkonen",
+        "kobalt",
+        "konferensi-meja-bundar",
+        "kota-pariaman",
+        "monsun",
+        "museum-louvre",
+        "norodom-sihamoni",
+        "perbudakan",
+        "sanjaya-dari-mataram",
+        "u2",
+        "zaman-tiga-negara"
+      ],
+      "provenance_complete": 16,
+      "license_recognized": 16,
+      "source_http_200": 15,
+      "source_unreachable": [
+        {
+          "id": "kimi-raikkonen",
+          "url": "https://id.wikipedia.org/wiki/Kimi_Räikkönen",
+          "error": "UnicodeEncodeError"
+        }
+      ],
+      "lead_overlap_median": 1.0,
+      "lead_low_overlap": []
+    },
+    "5": {
+      "sample_size": 16,
+      "sampled_ids": [
+        "aisopos",
+        "ammianus-marcellinus",
+        "andi-alfian-mallarangeng",
+        "biosphere-2",
+        "bumerang",
+        "deus-caritas-est",
+        "energi-panas-bumi",
+        "film-cerita-panjang-terbaik-festival-film-indonesia",
+        "gambut",
+        "guantanamera",
+        "jaipongan",
+        "rakai-pikatan",
+        "rio-de-janeiro",
+        "werner-heisenberg",
+        "wolter-robert-van-hoevell",
+        "world-history-causes-and-course-of-the-second-world-war"
+      ],
+      "provenance_complete": 16,
+      "license_recognized": 16,
+      "source_http_200": 15,
+      "source_unreachable": [
+        {
+          "id": "wolter-robert-van-hoevell",
+          "url": "https://id.wikipedia.org/wiki/Wolter_Robert_van_Hoëvell",
+          "error": "UnicodeEncodeError"
+        }
+      ],
+      "lead_overlap_median": 1.0,
+      "lead_low_overlap": []
+    },
+    "6": {
+      "sample_size": 16,
+      "sampled_ids": [
+        "aargau",
+        "acceleration",
+        "administrative-law",
+        "chihuahua-kota",
+        "dataran-tinggi-dieng",
+        "dracula-chapter-viii",
+        "jan-hus",
+        "kementerian",
+        "olivier-rochus",
+        "pangkalan-brandan",
+        "seamus-finnigan",
+        "sistem-pernapasan",
+        "tarekat-ba-alawiyah",
+        "the-adventures-of-tom-sawyer-chapter-viii",
+        "the-picture-of-dorian-gray-chapter-xi",
+        "zhengzhou"
+      ],
+      "provenance_complete": 16,
+      "license_recognized": 16,
+      "source_http_200": 13,
+      "source_unreachable": [
+        {
+          "id": "dracula-chapter-viii",
+          "url": "https://www.gutenberg.org/ebooks/345",
+          "error": "URLError"
+        },
+        {
+          "id": "the-adventures-of-tom-sawyer-chapter-viii",
+          "url": "https://www.gutenberg.org/ebooks/74",
+          "error": "URLError"
+        },
+        {
+          "id": "the-picture-of-dorian-gray-chapter-xi",
+          "url": "https://www.gutenberg.org/ebooks/174",
+          "error": "URLError"
+        }
+      ],
+      "lead_overlap_median": 1.0,
+      "lead_low_overlap": []
+    },
+    "7": {
+      "sample_size": 16,
+      "sampled_ids": [
+        "amoxicillin",
+        "archduke-charles-duke-of-teschen",
+        "arianespace",
+        "bajawa-ngada",
+        "bawang-putih",
+        "dongeng-putra-mahkota-amat-mude",
+        "meditations-bagian-22",
+        "michiel-de-ruyter",
+        "monster",
+        "pengalihan-sirkuit",
+        "pulau-sebuku-kotabaru",
+        "sepat-siam",
+        "taman-nasional-ujung-kulon",
+        "tongkuno-muna",
+        "ukuran-kertas",
+        "walden-bagian-21"
+      ],
+      "provenance_complete": 16,
+      "license_recognized": 16,
+      "source_http_200": 14,
+      "source_unreachable": [
+        {
+          "id": "meditations-bagian-22",
+          "url": "https://www.gutenberg.org/ebooks/2680",
+          "error": "URLError"
+        },
+        {
+          "id": "walden-bagian-21",
+          "url": "https://www.gutenberg.org/ebooks/205",
+          "error": "URLError"
+        }
+      ],
+      "lead_overlap_median": 0.992,
+      "lead_low_overlap": []
+    },
+    "8": {
+      "sample_size": 16,
+      "sampled_ids": [
+        "angsana",
+        "ballpoint-pen",
+        "belenggu-novel",
+        "binomial-distribution",
+        "bonari-nabonenar",
+        "dakwah",
+        "gereja-katolik-koptik",
+        "gwon-yul",
+        "paus-hormidas",
+        "presidential-radio-address-24-july-2004",
+        "prometium",
+        "psr-b1257-12",
+        "shikamaru-nara",
+        "sinyal-pandu",
+        "sumber-yahwis",
+        "transport-in-burundi"
+      ],
+      "provenance_complete": 16,
+      "license_recognized": 16,
+      "source_http_200": 16,
+      "source_unreachable": [],
+      "lead_overlap_median": 1.0,
+      "lead_low_overlap": []
+    }
+  },
+  "technical_audit": {
+    "md_articles_checked": 8006,
+    "jsonl_records_checked": 8000,
+    "pattern_counts": {
+      "__TOC__": 0,
+      "__NOTOC__": 0,
+      "==": 0,
+      "{{": 0,
+      "[[": 0,
+      "!scope": 0,
+      "! scope": 0,
+      "scope=\"row\"": 0,
+      "!width": 0,
+      "|width": 0,
+      "<ref": 0,
+      "wkwk": 0,
+      "wakwk": 0,
+      "rowspan": 0,
+      "colspan": 0,
+      "bgcolor": 0,
+      "align=right": 0,
+      "align=center": 0,
+      "! style": 0,
+      "File:": 0
+    },
+    "duplicate_titles_normalized": 0,
+    "duplicate_text_hashes": 0,
+    "incomplete_provenance_records": 0
+  }
+}

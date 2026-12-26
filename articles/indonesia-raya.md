@@ -177,7 +177,7 @@ Hiduplah Indonesia Raya.
 ## Notasi
 Berikut adalah notasi lagu versi aransemen Jos Cleber yang termuat pada Peraturan Pemerintah No. 44 Tahun 1958.
 \version "2.24.4"
-% from :File:Brosur Lagu Kebangsaan - Indonesia Raya.pdf, p. 153
+% from Brosur Lagu Kebangsaan - Indonesia Raya.pdf, p. 153
 \header { tagline = ##f } % title = "Indonesia Raya" }
 \paper { #(set-paper-size "a4") }
 \layout { indent = 0 \context { \Score \remove "Bar_number_engraver" } }

@@ -1,0 +1,27 @@
+---
+title: Eredivisie
+category: Eredivisie
+summary: Eredivisie ( "Divisi Terhormat" atau "Divisi Utama"), juga dikenal sebagai VriendenLoterij Eredivisie karena alasan sponsor, adalah kasta tertinggi dari sepak bola profesional di Belanda.
+tags: eredivisie, liga utama sepak bola nasional, sepak bola di belanda
+---
+
+Eredivisie ( "Divisi Terhormat" atau "Divisi Utama"), juga dikenal sebagai VriendenLoterij Eredivisie karena alasan sponsor, adalah kasta tertinggi dari sepak bola profesional di Belanda. Liga ini didirikan pada tahun 1956, dua tahun setelah dimulainya sepak bola profesional di Belanda. Pada musim 2024–2025, UEFA menempati peringkat liga terbaik ke-7 di Eropa oleh UEFA.
+Eredivisie terdiri dari 18 klub. Setiap klub bertanding melawan setiap klub lainnya dua kali selama musim, sekali di kandang dan sekali di tandang. Pada akhir setiap musim, dua klub di posisi terbawah akan terdegradasi ke divisi kedua dalam sistem liga Belanda, yaitu Eerste Divisie (Divisi Pertama), sementara juara dan runner-up Eerste Divisie secara otomatis dipromosikan ke Eredivisie. Klub yang finis di posisi ketiga dari bawah di Eredivisie akan mengikuti babak play-off promosi/degradasi terpisah bersama enam klub teratas dari Eerste Divisie.
+Pemenang Eredivisie dinobatkan sebagai juara nasional Belanda. Ajax telah meraih gelar terbanyak dengan 36 kali. PSV Eindhoven berada di urutan berikutnya dengan 27 gelar, dan Feyenoord menyusul dengan 16 gelar. Sejak 1965, ketiga klub ini telah memenangkan semua gelar Eredivisie kecuali tiga (gelar 1981 dan 2009 dimenangkan oleh AZ, dan Twente menang pada 2010). Ajax, PSV, dan Feyenoord dikenal sebagai "Tiga Besar" atau "Tiga Besar Tradisional" dalam sepak bola Belanda. Mereka adalah satu-satunya klub dalam bentuknya saat ini yang belum pernah terdegradasi dari Eredivisie. Klub keempat, Utrecht, merupakan hasil penggabungan pada tahun 1970 antara tiga klub di kota tersebut, salah satunya, VV DOS, juga belum pernah terdegradasi dari Eredivisie.
+Dari tahun 1990 hingga 1999, nama resmi liga ini adalah PTT Telecompetitie (menurut nama sponsornya, PTT Telecom), yang kemudian diubah menjadi KPN Telecompetitie (karena PTT Telecom berganti nama menjadi KPN Telecom) pada tahun 1999 dan menjadi KPN Eredivisie pada tahun 2000. Dari tahun 2002 hingga 2005, liga ini disebut Holland Casino Eredivisie. Sejak musim 2005–06, liga ini disponsori oleh Vriendenloterij (lotere), namun karena alasan hukum, namanya tidak dapat disematkan pada liga (pemerintah Belanda menentang nama tersebut, karena Eredivisie, dinamai dari sponsor Holland Casino, sekali lagi akan disponsori oleh perusahaan yang menyediakan permainan untung-untungan). Mulai musim 2025–2026, Eredivisie akan berganti nama menjadi VriendenLoterij Eredivisie .
+Pada Agustus 2012, diumumkan bahwa taipan Rupert Murdoch telah memperoleh hak siar Eredivisie selama 12 tahun dengan biaya €1 miliar, mulai musim 2013–14. Dalam kesepakatan ini, lima klub terbesar Eredivisie akan menerima €5 juta per musim. Pada tahun 2020, Eredivisie dibatalkan akibat pandemi COVID-19.
+## Sejarah
+Sejak didirikannya kejuaraan sepak bola nasional Belanda pada tahun 1898 hingga 1954, gelar juara ditentukan melalui babak play-off yang diikuti oleh sejumlah klub yang sebelumnya telah memenangkan liga regional mereka. Kompetisi ini murni bersifat amatir; Asosiasi Sepak Bola Kerajaan Belanda (KNVB) melarang segala bentuk pembayaran dan menjatuhkan sanksi skorsing kepada pemain yang kedapatan menerima gaji atau biaya transfer. Seruan untuk sepak bola profesional semakin kuat pada awal tahun 1950-an setelah banyak anggota tim nasional pindah ke luar negeri untuk mencari keuntungan finansial. KNVB biasanya menangguhkan pemain-pemain ini, sehingga mereka tidak dapat tampil untuk tim nasional Belanda. Setelah banjir Laut Utara tahun 1953, para pemain Belanda yang berada di luar negeri (kebanyakan bermain di liga Prancis) menyelenggarakan pertandingan amal melawan tim nasional Prancis di Paris. Pertandingan tersebut diboikot oleh KNVB, tetapi setelah para pemain Belanda yang berkumpul mengalahkan Prancis (2–1), publik Belanda menyaksikan potensi yang dapat dicapai melalui sepak bola profesional. Untuk memenuhi minat yang semakin besar, asosiasi sepak bola profesional yang membangkang (NBVB) dan liga didirikan untuk musim 1954–55. Pada 3 Juli 1954, KNVB bertemu dengan sekelompok ketua klub amatir yang khawatir para pemain terbaik akan bergabung dengan tim-tim profesional. Pertemuan tersebut, yang dijuluki slaapkamerconferentie ("konferensi kamar tidur"), membuat Asosiasi tersebut dengan enggan menerima semi-profesionalisme. Untuk musim 1956–57, KNVB menghentikan sistem liga regional. Eredivisie didirikan, di mana delapan belas klub terbaik se-Belanda langsung bersaing untuk gelar liga tanpa babak playoff. Anggota pendiri Eredivisie pada tahun 1956 adalah Ajax, BVC, BVV, DOS, EVV, Elinkwijk, SC Enschede, Feijenoord, Fortuna '54, GVAV, MVV, NAC, NOAD, PSV, Rapid J.C., Sparta, VVV '03, dan Willem II. Ajax menjadi tim pertama yang meraih gelar juara pada musim tersebut. Berikut adalah catatan lengkap tentang berapa banyak tim yang bermain di setiap musim sepanjang sejarah liga;
+- 18 klub: 1956–1962
+- 16 klub: 1962–1966
+- 18 klub: 1966–sekarang
+## Musim 2024–25
+## Stadion
+## Lokasi klub
+## Daftar Juara
+- sebagai Rapid JC.
+## Rekor pemain
+## Penampilan terbanyak
+## Pencetak gol
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Eredivisie

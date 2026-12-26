@@ -1,0 +1,18 @@
+---
+title: Berzanji
+category: Buku Islam
+summary: Berzanji , lebih lengkapnya berjudul Maulid al-Barzanji ( ) adalah kitab yang berisi doa-doa, pujian-pujian dan penceritaan riwayat Nabi Islam Muhammad yang dilafalkan dengan suatu irama atau nada yang biasa dilantunkan ketika kelahiran (ak
+tags: buku islam, selawat, berzanji
+---
+
+Berzanji , lebih lengkapnya berjudul Maulid al-Barzanji ( ) adalah kitab yang berisi doa-doa, pujian-pujian dan penceritaan riwayat Nabi Islam Muhammad yang dilafalkan dengan suatu irama atau nada yang biasa dilantunkan ketika kelahiran (akikah), khitanan, pernikahan, dan maulid Nabi Muhammad. Isi Berzanji bertutur tentang kehidupan Nabi Muhammad, yang disebutkan berturut-turut yaitu silsilah keturunannya, masa kanak-kanak, remaja, pemuda, hingga diangkat menjadi rasul. Di dalamnya juga mengisahkan sifat-sifat mulia yang dimiliki Nabi Muhammad, serta berbagai peristiwa untuk dijadikan teladan umat manusia.
+## Sejarah
+Nama Berzanji diambil dari nama pengarangnya yaitu Syekh Ja'far bin Hasan bin Abdul Karim al-Barzanji, seorang ulama, fakih, dan sastrawan. Ia lahir di Madinah tahun 1690 dan meninggal tahun 1766. Barzanji berasal dari nama sebuah tempat di Kurdistan, Barzinj. Karya tersebut sebenarnya berjudul Iqd al-Jawahir ( ) yang disusun untuk meningkatkan kecintaan kepada Nabi Muhammad, meskipun kemudian lebih terkenal dengan nama penulisnya.
+Pada mulanya, pembacaan berzanji dikhususkan untuk memperingati kelahiran Muhammad (Maulid Nabi Muhammad). Di masjid-masjid perkampungan, biasanya orang-orang duduk bersimpuh melingkar. Lalu seseorang membacakan Berzanji , yang pada bagian tertentu disahuti oleh jemaah lainnya secara bersamaan. Di tengah lingkaran terdapat nasi tumpeng dan makanan kecil lainnya yang dibuat warga setempat secara gotong-royong. Terdapat adat sebagian masyarakat, di mana pembacaan Berzanji juga dilakukan bersamaan dengan dipindah-pindahkannya bayi yang baru dicukur selama satu putaran dalam lingkaran. Sementara baju atau kain orang-orang yang sudah memegang bayi tersebut, kemudian diberi semprotan atau tetesan minyak wangi atau olesan bedak.
+Pada saat ini, perayaan maulid dengan Berzanji sudah berkurang, dan umumnya lebih terfokus di pesantren-pesantren tradisionalis seperti Nahdlatul Ulama atau kelompok sufi. Buku Berzanji tidaklah sukar didapatkan, bahkan sudah banyak salinan yang beredar dengan terjemahannya.
+## Budaya
+Berzanji termasuk seni vokal Minangkabau bernuansa Islam, sejenis dengan dikia rabano atau salawat dulang . Namun, nilai ritualnya lebih menonjol sehingga dipandang sebagai ibadah tambahan, bukan sekadar kesenian. Penyajian berzanji dipimpin oleh urang siak , dikenal juga dengan sebutan labai , pakiah , atau ma’in , yaitu tokoh agama yang berperan sebagai imam dan pemimpin doa. Masyarakat percaya semakin banyak urang siak yang hadir, semakin baik pula pelaksanaan berzanji . Durasi penyajian biasanya sekitar satu setengah jam, dilakukan bergantian dalam kelompok berisi lima hingga enam orang, dengan nada vokal tinggi sesuai ciri khasnya.
+Tahapan berzanji diawali dengan pembakaran kemenyan sambil urang siak membacakan niat dan doa, lalu peserta saling bermaafan. Setelah itu dilanjutkan dengan pembacaan lagu-lagu berzanji yang dimulai dengan Assalamualaikum , dibawakan sambil duduk kecuali pada bagian marhaban yang dilakukan sambil berdiri. Berikutnya dibacakan menamat sebagai doa tambahan, kemudian zikir bersama dengan lafal Lailahaillallah . Acara ditutup dengan doa sesuai hajat penyelenggara, lalu jamuan makan dan minum, serta pemberian wakaf kepada penyaji sebagai bentuk penghargaan.
+## Kutipan
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Berzanji

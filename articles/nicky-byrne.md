@@ -1,0 +1,40 @@
+---
+title: Nicky Byrne
+category: Penyanyi Irlandia
+summary: Nicholas Bernard James Adam McGarry Byrne Jr. (lahir 9 Oktober 1978) adalah seorang penyanyi pop Irlandia, penulis lagu, dan presenter radio dan televisi.
+tags: penyanyi irlandia, nicky, byrne
+---
+
+Nicholas Bernard James Adam McGarry Byrne Jr. (lahir 9 Oktober 1978) adalah seorang penyanyi pop Irlandia, penulis lagu, dan presenter radio dan televisi. Ia terkenal sebagai anggota grup pop Westlife ; Westlife telah merilis dua belas album, mengikuti tiga belas tur dunia, dan memenangkan beberapa penghargaan, menjadikannya salah satu grup pria Irlandia tersukses sepanjang masa.
+Sebelum berkarier di bidang musik, ia bermain sepak bola profesional, mewakili Republik Irlandia di beberapa level remaja. Sejak saat itu, ia telah sukses berkarier sebagai presenter TV dan radio. Istrinya Georgina adalah putri dari mantan Taoiseach Bertie Ahern , dan mereka memiliki saudara kembar laki-laki dan perempuan.
+Pada bulan September 2012, diumumkan bahwa Byrne akan menjadi kontestan untuk seri kesepuluh Strictly Come Dancing. Ia adalah kontestan kesembilan yang tereliminasi. Ia menduduki peringkat kedua dalam Ireland's Sexiest Man of 2014. Setelah RTÉ secara internal memilihnya untuk mewakili Irlandia , ia merilis lagu " Sunlight " dan menampilkannya di semifinal kedua kompetisi Eurovision Song Contest 2016 di Stockholm pada bulan Mei 2016, tetapi gagal melaju ke final.
+## Karier
+## Sepak bola
+Byrne adalah seorang pemain sepak bola dan bermain untuk Home Farm dan St. Kevins Boys di Dublin Utara. Ia menjadi pemain profesional, dan bergabung dengan Leeds United sebagai penjaga gawang pada tahun 1995, dan merupakan anggota skuad tim pemenang Piala Pemuda FA tahun 1997. Ia bermain untuk Leeds selama dua tahun, pergi ketika kontraknya berakhir pada bulan Juni 1997. Ia bermain dalam permainan cadangan untuk Scarborough dan dalam permainan uji coba dengan Cambridge United, sebelum kembali untuk bergabung dengan klub Dublin Shelbourne. Ia kemudian menandatangani kontrak untuk Cobh Ramblers bermain 15 pertandingan di semua kompetisi, kemudian St. Francis FC , semuanya di Liga Irlandia .
+Pada 14 Mei 2009, Byrne menjadi pemain pengganti untuk Liverpool Legends XI yang bermain melawan All Star XI dalam pertandingan Hillsborough Memorial untuk menandai peringatan 20 tahun bencana Hillsborough . Semua hasil dari pertandingan tersebut disumbangkan untuk Marina Dalglish. Ia mewakili Republik Irlandia di level U15, U16 dan U18. Ia adalah penggemar Celtic FC, dan pada 9 Agustus 2011 bermain dalam Celtic Legends XI di Celtic Park di depan 54.000 penonton melawan tim Manchester Utd Legends. Byrne berpartisipasi dan memenangkan Soccer Aid 2014. Ia mencetak gol dalam pertandingan yang dimainkan di Old Trafford . Ia adalah satu-satunya pemain nonprofesional yang mencetak gol dalam pertandingan tersebut. Tim Rest of the World memenangkan pertandingan dengan skor 4–2.
+## Musik
+Pada bulan Juni 1998, Byrne menghadiri audisi untuk boyband Irlandia baru , di mana manajer Boyzone Louis Walsh mendekatinya untuk bergabung dengan usaha barunya, Westlife. Byrne bergabung dengan Westlife bersama dengan Kian Egan, Mark Feehily, Shane Filan dan Brian McFadden. Byrne mengungkapkan dalam Westlife: Our Story bahwa ia ingin mengubah nama band menjadi West High; tetapi yang lain lebih suka Westlife. Dengan Westlife, Byrne telah memiliki 25 single top ten Inggris, 14 di antaranya menjadi nomor satu, 7 album nomor satu dan telah menjual lebih dari 55 juta rekaman di seluruh dunia. Telah disertifikasi bahwa Westlife telah menjual 20,2 juta rekaman dan video di Inggris selama 14 tahun karier mereka - 6,8 juta single, 11,9 juta album, dan 1,5 juta video. Byrne juga memiliki singel nomor satu di Irlandia pada tahun 2002, bersama tim nasional sepak bola Republik Irlandia dan Dustin the Turkey dengan lagu kebangsaan Piala Dunia FIFA 2002 Irlandia, "Here Come The Good Times (Irlandia)". Ia juga ikut menulis banyak lagu Westlife .
+Pada awal Januari 2016, beredar rumor bahwa RTÉ telah memilih Byrne untuk mewakili Irlandia dalam Kontes Lagu Eurovision 2016. Byrne belum mengonfirmasi atau membantah informasi tersebut, tetapi mengumumkan bahwa ia akan mengambil kesempatan itu dengan kedua tangan jika diberikan. Pada 13 Januari, Byrne dikonfirmasi menjadi penyanyi Irlandia untuk kontes 2016 di Stockholm dengan lagu, " Sunlight ". Ia tampil di semifinal kedua pada 12 Mei 2016, tetapi gagal melaju ke final.
+Pada bulan Oktober 2018, sebuah video diunggah ke platform media sosial resmi Westlife yang mengumumkan reuni grup tersebut sebagai grup beranggotakan empat orang. Pada tahun 2019, grup tersebut menggelar " The 20 Tour ", yang dinamai untuk menghormati ulang tahun ke-20 Westlife sejak pembentukannya dan perilisan singel pertamanya, " Swear It Again ", pada tahun 1999. Selain tur, Westlife juga merilis musik baru. " Hello My Love ", singel pertama dari album kesebelas grup tersebut, Spectrum, memulai debutnya di Graham Norton Show pada tanggal 10 dan 11 Januari 2019.
+## Televisi dan radio
+Pada tahun 2003, Byrne menjadi pembawa acara tamu pada edisi CD:UK bersama Cat Deeley .
+Byrne menjadi pembawa acara upacara penutupan Olimpiade Khusus secara langsung dari Croke Park Dublin di hadapan 80.000 penonton.
+Selama bertahun-tahun, Byrne telah tampil di Children in Need dan Comic Relief beberapa kali. Pada tahun 2001, ia menjadi salah satu pembawa acara Children in Need secara langsung dari Belfast dan pada tahun 2011 menjadi salah satu pembawa acara radio khusus BBC Radio 2 bersama Patrick Kielty untuk tujuan tersebut.
+Byrne telah menarasikan pertunjukan panggung seperti The Snowman Christmas Special dan dokumenter Picture of You yang didedikasikan untuk mantan anggota Boyzone Stephen Gately , yang meninggal pada 10 Oktober 2009.
+Byrne juga telah menjadi pembawa acara Cheerios ChildLine Concert sebanyak tujuh kali, yang disiarkan di RTÉ2 , dan dalam beberapa tahun terakhir di TV3 .
+Selain itu, Byrne membawakan beberapa edisi program radio Celebrity Sunday di RTÉ 2fm pada tahun 2010. Pendengarnya datang dari tempat-tempat yang jauh seperti Meksiko, Chili, Inggris, Filipina, dan Indonesia. Edisi keempat dan terakhir dari program tersebut, yang disiarkan pada tanggal 14 Februari 2010, menjadi tren di seluruh dunia di Twitter. FM104 secara terbuka menawarinya pekerjaan pada hari Westlife mengumumkan perpisahan mereka.
+Pada bulan Oktober 2012, Byrne menjadi pembawa acara realitas RTÉ Football's Next Star. Serial ini mengikuti sepuluh calon muda yang bersaing untuk mendapatkan kesempatan masuk dalam skuad muda Celtic Football Club.
+Pada tahun 2013 hingga 2015, dan sekali lagi pada tahun 2017 dan 2018, Byrne mewakili suara Irlandia di Kontes Lagu Eurovision. Ia juga menjadi pembawa acara bersama acara pencarian bakat TV berumur pendek The Hit di RTÉ One bersama Aidan Power.
+Pada tanggal 4 Februari 2014, Byrne menandatangani kontrak dengan RTÉ 2fm untuk menjadi pembawa acara acara hari kerja baru dari pukul 11 pagi hingga 2 siang bersama dengan DJ dan presenter veteran Jenny Greene. Pada bulan Maret 2019, ia mengundurkan diri untuk fokus pada Westlife dan persiapan untuk tur mendatang mereka.
+Pada bulan Januari 2015, Byrne mulai menjadi pembawa acara permainan Lotere Nasional mingguan baru The Million Euro Challenge di RTÉ 1, meskipun acaranya dihentikan pada bulan Juli.
+Pada bulan Januari 2017, Byrne mulai menjadi pembawa acara versi Irlandia dari acara TV Dancing with the Stars, bersama Amanda Byram dan dengan Jennifer Zamparelli mulai tahun 2019.
+Pada bulan Juni 2020, ia menjadi pembawa acara RTÉ Does Comic Relief selama pandemi COVID-19.
+Pada bulan Oktober 2021, Byrne diumumkan sebagai pembawa acara kompetisi menyanyi baru yang ditugaskan untuk RTÉ berjudul Last Singer Standing.
+Pada bulan Oktober 2024, Byrne meluncurkan podcastnya sendiri "Nicky Byrne HQ".
+## Diskografi
+## Album
+## Singel
+## Sebagai artis utama
+## Sebagai artis unggulan
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Nicky_Byrne

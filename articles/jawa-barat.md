@@ -100,13 +100,13 @@ Berdasarkan data Badan Pusat Statistik Jawa Barat, pada tahun 2021 dan 2022, jum
 Sementara untuk tingkat Sekolah Menengah Pertama terdapat 5.825 sekolah, dengan rincian 1.982 sekolah negeri, dan 3.843 sekolah swasta. Selanjutnya untuk tingkat Sekolah Menengah Atas, sebanyak 1.711 sekolah, dengan rincian sekolah negeri sebanyak 514 sekolah, dan sebanyak 1.192 sekolah swasta. Sekolah Menengah Kejuruan sebanyak 2.905 sekolah, dengan rincian 288 sekolah negeri dan 2.617 sekolah swasta.
 Sementara untuk tingkat perguruan tinggi, jumlah keseluruhan di Jawa Barat sebanyak 392 perguruan tinggi. 12 diantaranya adalah perguruan tinggi negeri, dan selebihnya 380 perguruan tinggi swasta. Jumlah ini menjadikan Jawa Barat memiliki perguruan tinggi terbanyak di Indonesia.
 Berdasarkan 2026 Indonesian University Ranking yang diterbitkan oleh UniRank, sejumlah perguruan tinggi di Jawa Barat masuk ke dalam jajaran perguruan tinggi terbaik di Indonesia, di antaranya Universitas Indonesia, Universitas Telkom, Institut Teknologi Bandung, Institut Pertanian Bogor, Universitas Padjadjaran, Universitas Gunadarma, dan Universitas Pendidikan Indonesia. Selain itu, Universitas Islam Negeri Sunan Gunung Djati Bandung, Universitas Katolik Parahyangan, Universitas Islam Bandung, dan Universitas Pasundan juga termasuk dalam 100 perguruan tinggi terbaik di Indonesia.
-! style="background: #E0FFFF; color: #000080" height="17" | Pendidikan formal
-! style="background: #FFFFFF; color:#000080;" | SD negeri dan swasta
-! style="background: #FFFFFF; color:#000080;" | SMP negeri dan swasta
-! style="background: #FFFFFF; color:#000080;" | SMA negeri dan swasta
-! style="background: #FFFFFF; color:#000080;" | SMK negeri dan swasta
-! style="background: #FFFFFF; color:#000080;" | Perguruan tinggi
-! style="background: #E0FFFF; color: #000080" height="17" | Jumlah satuan
+height="17" | Pendidikan formal
+ SD negeri dan swasta
+ SMP negeri dan swasta
+ SMA negeri dan swasta
+ SMK negeri dan swasta
+ Perguruan tinggi
+height="17" | Jumlah satuan
 ## Seni Pertunjukan Tradisional
 Wayang Golek
 Wayang Golek adalah seni pertunjukan boneka kayu tiga dimensi yang dimainkan oleh seorang dalang. Pertunjukan ini mengambil cerita dari epos Ramayana, Mahabharata, dan legenda Sunda. Wayang Golek berfungsi sebagai hiburan, pendidikan moral, dan dakwah.

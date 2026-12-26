@@ -18,12 +18,12 @@ Kumpulan artikelnya disimpan permanen dan bisa dipakai sebagai bahan latihan AI.
 ## Cara orang upload artikel
 
 1. Buka halaman **Kirim Artikel** di website.
-2. Isi judul, kategori, ringkasan, kata kunci, dan isi artikel.
-3. Tekan tombol unduh, file `.md` artikel akan terunduh.
-4. Di GitHub, buka folder `articles`, tekan **Add file - Upload files**, pilih file `.md` itu, lalu **Commit**.
-5. Halaman artikelnya dibuat otomatis oleh GitHub Actions (workflow Build Wiki). Website berubah sendiri dalam beberapa menit setelah file .md masuk.
+2. Isi judul, kategori, ringkasan, kata kunci, isi artikel, URL sumber, dan pernyataan lisensi.
+3. Tekan **Kirim lewat GitHub Issue (terisi otomatis)**, lalu tekan Submit di GitHub (butuh akun GitHub gratis). Kirimanmu masuk sebagai Issue berstatus **pending** (antrean pemeriksaan) — belum tayang, dan tidak pernah menulis langsung ke `articles/`, dataset terbit, atau B2 `published/`.
+4. Agent pusat yang aktif membersihkan dan merapikan kirimanmu dari Issue pending itu: markup/boilerplate/sampah dibuang, struktur heading dan paragraf dibetulkan, ringkasan pembuka yang langsung menjawab ditulis, kategori/tag/slug dirapikan, lisensi + URL sumber + atribusi dicek dan dilengkapi dari isi kiriman, dan anti-dobel slug/judul/isi dijalankan berulang kali.
+5. Hanya bila versi rapian itu memenuhi semua syarat, agent pusat menerbitkannya (file `.md` di `articles/` + HTML statis tanpa JS + JSONL/Markdown/manifest, lampiran B2 dipindah `pending/` ke `published/`) dan membalas tautan live di Issue yang sama. Yang tidak bisa dirapikan menjadi lolos — dobel total, lisensi tidak ada/tidak terbuka, isi tidak lengkap, atau kopi hak cipta tanpa ringkasan asli — tidak ditayangkan; agent membalas alasan jujur dan apa yang harus diperbaiki di Issue yang sama, dan situs live tidak berubah.
 
-Cara lain tanpa upload file: pakai tombol **Kirim juga lewat GitHub Issue** yang muncul setelah form dikirim. Isi artikelnya masuk sebagai issue, lalu pemilik menerbitkannya jadi artikel.
+Menulis file `.md` langsung ke folder `articles/` lewat GitHub web hanya untuk pemilik/agent pusat setelah semua gate lolos, bukan jalur kiriman publik. Halaman artikelnya kemudian dibuat oleh GitHub Actions (workflow Build Wiki).
 
 File lampiran kecil bisa ditaruh di folder `uploads/` lewat GitHub web (batas upload web GitHub 25MB per file) atau lewat git push (batas per file GitHub 100MB).
 
@@ -32,7 +32,7 @@ Lampiran besar lewat alur B2:
 1. Di halaman Kirim Artikel, isi form lalu tekan tombol GitHub Issue. Judul issue otomatis diawali `Upload B2:` dan isinya sudah terisi artikelmu.
 2. Di halaman issue GitHub, lampirkan filemu (tombol attach/klip atau seret file), lalu Submit. Kamu perlu akun GitHub gratis untuk langkah ini.
 3. Workflow GitHub Actions `Upload ke B2` berjalan sendiri: ia mengunduh lampiran dari issue, memeriksa jenis file dan batas aman 9 GiB total bucket, lalu menyalinnya ke `pending/<nomor-issue>/` di bucket B2 dan membalas hasilnya di issue itu.
-4. Setelah pemilik memeriksa file di B2, pemilik memindahkannya dengan menjalankan workflow `Upload ke B2` secara manual (tab Actions > Run workflow, mode `pindah`, isi nomor issue). File berpindah ke `published/<nomor-issue>/`, barulah dianggap terbit.
+4. Lampiran tidak pernah langsung masuk `published/`. Setelah artikel versi rapian dari Issue itu lolos semua syarat dan diterbitkan, agent pusat memindahkannya dengan menjalankan workflow `Upload ke B2` secara manual (tab Actions > Run workflow, mode `pindah`, isi nomor issue) ke `published/<nomor-issue>/`.
 
 ## Menulis artikel baru langsung di repo
 
@@ -64,22 +64,17 @@ git push
 ```
 
 
-## Dataset bersih 1000 artikel (batch pertama)
+## Dataset dan kualitas
 
-Di samping 6 artikel awal, repo ini sekarang berisi **tepat 1000 artikel baru** yang sudah dibersihkan, dari sumber terbuka yang boleh dipakai ulang. Komposisinya:
-
-- Wikipedia Bahasa Indonesia (dump resmi Wikimedia): 760 artikel
-- Wikisource Bahasa Indonesia / buku terbuka (dump resmi Wikimedia): 140 artikel
-- Project Gutenberg / buku domain publik (per bab): 60 artikel
-- Wikibuku Bahasa Indonesia (dump resmi Wikimedia): 25 artikel
-- Wikikutip Bahasa Indonesia (dump resmi Wikimedia): 10 artikel
-- Aplikasi Wiki latihan AI milik pemilik: 5 artikel
-
-Total ditolak gerbang cleaning per sumber (tercatat di `dataset/manifest.json`): Gutenberg 26, Wikisource 864, Wikibuku 693, Wikikutip 4310, Wikipedia Indonesia 1738. Sumber yang **dilewati** karena lisensinya tidak jelas atau tidak cocok: YouTube (hanya transkrip milik sendiri/berlisensi terbuka yang boleh dipakai; batch ini tidak menemukan yang cocok), OpenStax (CC BY, PDF besar tidak diunduh di batch ini), dan website umum tanpa lisensi jelas (tidak di-scrape).
+<!-- STATS-AUTO:START -->
+(Blok ini diisi otomatis oleh build.py dari manifest dataset setiap build/publish. Angka artikel, batch, sha256, komposisi sumber, dan catatan audit di bawah dihitung dari data yang sama dengan sitemap live, beranda, dan halaman dataset — jangan edit manual di antara penanda ini.)
+<!-- STATS-AUTO:END -->
 
 ### Gerbang cleaning yang terbukti jalan di semua sumber
 
 Setiap artikel melewati satu gerbang yang sama sebelum diterima: normalisasi Unicode NFKC dan spasi, buang HTML/wikitext/template/tabel/link/kategori/nav dan caption berkas, buang baris boilerplate (cookie, kebijakan privasi, iklan, lisensi Gutenberg), saring email/telepon/kartu/secret/PII, konten dewasa dan judi, buang stub/daftar/disambiguasi/tanggal, buang teks rusak dan sampah OCR, lalu buang duplikat judul, duplikat isi persis, dan near-duplicate (shingle 5 kata). Tiap artikel menyimpan provenance lengkap: `source_type`, `source_url`, lisensi, dan atribusi.
+
+Selain gerbang saat pembuatan batch, korpus yang sudah terbit diaudit ulang berkali-kali (pola sisa markup/wikitext, spam, duplikat slug/judul/hash, provenance kosong) dan hanya yang lolos audit yang diterbitkan; temuannya diringkas di `dataset/audit-manifest.json`. Ingat pembedaan ini: **bersih secara teknis** berlaku untuk seluruh korpus (bukti: manifest), sedangkan **benar secara fakta** hanya diklaim sebesar sampel audit yang benar-benar dikerjakan (ukuran sampel, metode, dan temuan per batch di `dataset/audit-manifest.json`).
 
 ### Lisensi
 
@@ -89,10 +84,11 @@ Setiap artikel melewati satu gerbang yang sama sebelum diterima: normalisasi Uni
 
 ### Pakai untuk training AI
 
-- `dataset/dataset.jsonl` — satu baris JSON per artikel dengan field `id`, `title`, `text`, `source`, `source_type`, `source_url`, `license`, `attribution`. Ukuran 15.916.838 byte.
-- `dataset/manifest.json` — hitungan per sumber (diterima, ditolak + alasannya, contoh artikel lolos), sha256, dan ukuran tiap artikel.
-- Salinan permanen yang sama juga tersimpan di bucket B2 `belajarpedia-data` folder `published/dataset-1000/` lewat workflow `Upload ke B2` mode `dataset`. Total bucket tetap jauh di bawah batas gratis 10GB pertama (batas aman otomatis 9 GiB).
-- Generatornya: `.github/scripts/make_wiki_1000.py` (streaming dump resmi, tidak mengunduh dump penuh ke disk).
+- `dataset/dataset.jsonl` dan `dataset/batch-<n>/dataset.jsonl` — satu baris JSON per artikel dengan field `id`, `title`, `text`, `source`, `source_type`, `source_url`, `license`, dan `attribution`. Jumlah artikel dan ukurannya per batch ada di blok tergenerate di atas (dari manifest).
+- `dataset/manifest.json` dan manifest tiap batch — hitungan per sumber (diterima, ditolak + alasannya, contoh artikel lolos), sha256, dan ukuran tiap artikel.
+- `dataset/audit-manifest.json` — ringkasan audit teknis seluruh korpus dan audit sampling faktual per batch (sampel, metode, temuan).
+- Salinan permanen yang sama juga tersimpan di bucket B2 `belajarpedia-data` pada folder per batch (`published/dataset-1000/` untuk batch 1 dan `published/dataset-1000-<n>/` untuk batch berikutnya) lewat workflow `Upload ke B2` mode `dataset`/`dataset<n>`. Total bucket tetap dijaga di bawah batas gratis 10GB pertama (batas aman otomatis 9 GiB).
+- Generator awal: `.github/scripts/make_wiki_1000.py` (streaming dump resmi, tidak mengunduh dump penuh ke disk); batch berikutnya memakai generator batch yang sama.
 
 ## Struktur
 
@@ -103,4 +99,8 @@ Setiap artikel melewati satu gerbang yang sama sebelum diterima: normalisasi Uni
 - `uploads/` - lampiran kecil
 - `assets/` - css dan javascript
 - `build.py` - membangun halaman dari articles/*.md
-- `dataset/` - dataset.jsonl + manifest.json untuk training AI (batch 1000 artikel bersih)
+- `dataset/` - dataset.jsonl per batch + manifest.json + audit-manifest.json untuk training AI (jumlah artikel/batch dihitung otomatis dari manifest, lihat bagian "Dataset dan kualitas")
+
+## Mengirim artikel (publik)
+
+Lewat halaman [Cara Menulis dan Mengirim Artikel](https://nontiss.github.io/belajarpedia/kirim.html): formnya membuka GitHub Issue terisi-otomatis memakai template `.github/ISSUE_TEMPLATE/artikel-baru.md` (judul, kategori, ringkasan, isi Markdown, URL sumber, pernyataan lisensi). Kiriman **tidak langsung tayang**: ia masuk antrean **pending** sebagai Issue dulu (lampiran B2 hanya ke `pending/<nomor-issue>/`, tidak pernah ke `articles/`, dataset terbit, atau `published/`). Agent pusatlah yang aktif membersihkan dan merapikan kiriman itu dari Issue pending menjadi versi terbit yang bersih — markup/boilerplate/sampah dibuang, struktur heading dan paragraf dibetulkan, ringkasan pembuka yang langsung menjawab ditulis, kategori/tag/slug dirapikan, lisensi + URL sumber + atribusi dicek dan dilengkapi dari isi kiriman, dan anti-dobel slug/judul/isi dijalankan berulang kali. Baru setelah versi rapian itu memenuhi semua syarat, agent menerbitkannya (HTML statis tanpa JS + JSONL/Markdown/manifest, lampiran B2 `pending/` -> `published/`) dan membalas tautan live di Issue yang sama. Yang tidak bisa dirapikan menjadi lolos (dobel total, lisensi tidak ada/tidak terbuka, isi tidak lengkap, atau kopi hak cipta tanpa ringkasan asli) tidak ditayangkan; agent membalas alasan jujur dan apa yang harus diperbaiki di Issue yang sama, dan situs live tidak berubah sama sekali. Alur lengkapnya di `docs/alur-kiriman-publik.md`. Situs statis ini tidak menyimpan token apa pun; publik mengirim lewat Issue, bukan menulis langsung ke repo/B2.

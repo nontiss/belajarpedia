@@ -1,0 +1,21 @@
+---
+title: Mitologi Yunani/Perang Troya/Keputusan Paris
+category: Buku pelajaran
+summary: Dua dewa utama, Zeus dan Poseidon, bernafsu pada Thetis, dewi laut. Mereka berusaha sebisa mungkin untuk memperkosanya.
+tags: mitologi yunani, mitologi, yunani, perang
+---
+
+Dua dewa utama, Zeus dan Poseidon, bernafsu pada Thetis, dewi laut. Mereka berusaha sebisa mungkin untuk memperkosanya. Namun tiba-tiba Themis (atau Prometheus) meramalkan bahwa putra yang dilahirkan Thetis akan menjadi lebih kuat dari ayahnya. Setelah mengetahui ramalan itu, Zeus dan Poseidon tak lagi berminat pada Thetis. Zeus lalu menikahkan Thetis dengan Peleus.
+Pada pesta pernikahan Peleus dengan Thetis, semua dewa-dewi diundang, kecuali Eris, dewi perselisihan. Marah, Eris akhirnya melempar sebuah apel emas ke tengah-tengah para hadirin. Apel tersebut bertuliskan "Untuk yang Tercantik". Tiba-tiba tiga orang dewi mengklaim diri masing-masing sebagai pemilik apel tersebut, mereka adalah Hera, Athena, dan Afrodit.
+Tiga dewi itu meminta Zeus untuk memutuskan siapa yang berhak atas apel tersebut. Namun Zeus tidak mau dan menyuruh mereka meminta keputusan pada Paris, pangeran Troya putra Priamos dan Hekabe.
+Ketiga dewi tersebut kemudian mendatangi Paris dan menawarkan berbagai hadiah sebagai imbalan jika Paris memilih mereka. Athena berjanji akan menjadikannya pemimpin perang yang berjaya, Hera menawarkan untuk menjadikannya raja yang sangat kaya, sedangkan Afrodit menawarkan wanita tercantik di dunia, Helene dari Sparta. Paris akhirnya memihak Afrodit dan memberikan apel emas itu pada sang dewi, dengan demikian menyatakan bahwa Afrodit adalah dewi tercantik. Keputusan ini membuat Hera dan Athena murka, dan akibatnya akan terlihat pada perang Troya.
+Sebenarnya Paris saat itu sudah mempunyai istri, yaitu seorang nimfa gunung bernama Oinone. Namun demi Helene, Paris pun meninggalkan istrinya. Oinone berkata pada Paris bahwa jika nanti Paris terluka, Oinone selalu bersedia untuk menyembuhkannya. Oinone berharap suaminya suatu saat akan kembali. Sementara Helene di Sparta juga sudah mempunyai suami, yaitu Menelaos, raja Sparta.
+Saudara-saudara Paris, Helenos dan Kassandra, bisa melihat masa depan dan mereka melihat bahwa perjalanan Paris ke Sparta akan membawa kehancuran bagi Troya. Mereka pun memperingatkan Paris. Namun Paris tidak peduli dan tetap nekat untuk berlayar ke Sparta bersama sepupunya Aineias.
+Di Sparta, Paris disambut oleh Menelaos dan Helene. Afrodit lalu membuat Helene jatuh cinta pada Paris. Ketika Menelaos pergi ke Kreta untuk menghadiri upacara pemakaman kakeknya, Paris mengajak Helene kabur ke Troya. Helene bersedia dan dia pun mengikuti Paris dengan membawa serta banyak harta dari Sparta. Helene juga meninggalkan putrinya yang bernama Hermione di Sparta.
+## Sekilas tentang Helene
+Helene dari Sparta adalah perempuan yang sangat cantik sehingga dia diminati oleh para raja di Yunani. Tindareus, ayah Helene, khawatir bahwa jika nanti Helene sudah memilih suami, para calon yang lain akan memusuhi pria pilihan Helene. Odisseus, raja cerdas dari Ithaka, memberi penyelesaian pada kekhawatiran Tindareus. Dia mengusulkan bahwa setiap calon yang meminati Helene harus terlebih dulu bersumpah bahwa mereka akan menerima siapapun yang nantinya dipilih oleh Helene. Mereka juga harus bersumpah untuk membantu Helene dan suaminya jika ada yang menganggu pernikahan mereka. Yang tidak mau ikut bersumpah tidak berhak menjadi calon suami Helene.
+Untuk menarik hati Helene, para raja di Yunani memberinya berbagai hadiah, di antarnya adalah benda-benda yang terbuat dari emas, seperti mangkuk emas, kuali emas, ataupun kaki-tiga dari emas
+Pada akhirnya Helene memilih Menelaos sebagai suaminya. Menelaos adalah putra Atrios dan saudara Agamemnon, raja Mikenai. Menelaos menikahi Helene dan menggantikan Tindareus sebagai raja Sparta.
+Odisseus juga merupakan salah satu pelamar Helene, tapi dia tahu dia tidak akan dipilih. Tindareus membantu Odisseus dalam usahanya mendapatkan Penelope, sepupu Helene. Odisseus pada akhirnya berhasil menikahi Penelope setelah mengalahkan para pelamar lainnya dalam lomba lari.
+
+Sumber: Wikibuku Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikibooks.org/wiki/Mitologi_Yunani/Perang_Troya/Keputusan_Paris

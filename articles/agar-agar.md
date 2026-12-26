@@ -6,7 +6,7 @@ tags: makanan ringan, bahan makanan, bahan pengental
 ---
 
 Agar-agar atau agar (nama kurang tepat: agarosa , lihat di bawah) adalah zat yang biasanya berupa gel yang diolah dari rumput laut atau alga dan bisa dimakan, dalam bidang medis digunakan sebagai pembiak bakteri di laboratorium. Di Jepang dikenal dengan nama kanten dan oleh orang Sunda disebut lengkong . Jenis rumput laut yang biasa diolah untuk keperluan ini adalah Eucheuma spinosum ( Rhodophycophyta ). Beberapa jenis rumput laut dari golongan Phaeophycophyta ( Gracilaria dan Gelidium ) juga dapat dipakai sebagai sumber agar-agar. Agar-agar diekspor dari Melaka sejak 1871.
-__TOC__
+
 ## Struktur dan karakteristik
 Agar-agar diisi dalam dinding sel beberapa jenis gulma laut. Agar-agar sebenarnya adalah campuran dua sakarida (karbohidrat) dengan massa molekul tinggi, yaitu agarosa (ca 70%) dan agaropektin (ca 30%). Agarosa tergolong kelompok pektin dan merupakan suatu polimer yang tersusun dari unit rangkap dua dibuat dari D-galaktosa dan 3,6-anhydro-L-galaktopyranosa yang juga berisi S (belerang).
 Gel terbentuk karena pada saat dipanaskan di air, molekul agar-agar dan air bergerak bebas. Ketika didinginkan, molekul-molekul agar-agar mulai saling merapat, memadat dan membentuk kisi-kisi yang mengurung molekul-molekul air, sehingga terbentuk sistem koloid padat-cair. Kisi-kisi ini dimanfaatkan dalam elektroforesis gel agarosa untuk menghambat pergerakan molekul objek akibat perbedaan tegangan antara dua kutub. Kepadatan gel agar-agar juga cukup kuat untuk menyangga tumbuhan kecil sehingga sangat sering dipakai sebagai media dalam kultur jaringan. Agar-agar dapat dibentuk sebagai bubuk dan diperjualbelikan.

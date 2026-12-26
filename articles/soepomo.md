@@ -1,0 +1,23 @@
+---
+title: Soepomo
+category: Pahlawan nasional Indonesia
+summary: Soepomo (Ejaan Soewandi: Supomo ; ) adalah seorang politikus dan pengacara Indonesia yang menjabat sebagai Menteri Kehakiman pertama negara itu dari Agustus hingga November 1945 dan lagi dari Desember 1949 hingga 6 September 1950.
+tags: pahlawan nasional indonesia, bpupki, rektor indonesia, soepomo
+---
+
+Soepomo (Ejaan Soewandi: Supomo ; ) adalah seorang politikus dan pengacara Indonesia yang menjabat sebagai Menteri Kehakiman pertama negara itu dari Agustus hingga November 1945 dan lagi dari Desember 1949 hingga 6 September 1950. Dikenal sebagai bapak konstitusi Indonesia, ia secara anumerta dinyatakan sebagai Pahlawan Nasional Indonesia oleh Presiden Soekarno pada tahun 1965. Soepomo dikenal sebagai perancang Undang-undang Dasar 1945, bersama dengan Muhammad Yamin dan Soekarno.
+## Riwayat Hidup
+## Kehidupan awal dan pendidikan
+Soepomo dilahirkan pada 22 Januari 1903, di Sukoharjo, Hindia Belanda (sekarang Indonesia). Ia berasal dari keluarga priyayi; kakek dari pihak ibu dan ayah keduanya adalah pejabat tinggi pemerintah. Ia memulai pendidikannya pada tahun 1917, ketika ia terdaftar di Europeesche Lagere School (ELS) di Boyolali. Ia lulus pada tahun 1920, dan melanjutkan studinya ke Meer Uitgebreid Lager Onderwijs (MULO) di Surakarta. Pada tahun 1923, ia pindah ke Batavia (sekarang Jakarta) dan bersekolah di Bataviasche Rechtsschool. Setelah lulus dari sana, ia bekerja di sebuah pengadilan negeri di Surakarta, sebelum berangkat ke Belanda untuk melanjutkan pendidikan. Di Belanda, ia mendaftar di Universitas Leiden, dan belajar hukum di bawah Cornelis van Vollenhoven.
+Ia lulus pada tahun 1927, dengan tesisnya yang berjudul "Reformasi Sistem Agraria di Wilayah Surakarta", yang berisi uraian tentang sistem agraria di Surakarta dan kritik terselubung terhadap kolonialisme Belanda. Sekembalinya ke rumah, ia menjadi pegawai pengadilan di Yogyakarta, kemudian dipindahkan ke Departemen Kehakiman di Batavia. Saat bertugas di Departemen Kehakiman, ia mengambil pekerjaan sampingan sebagai dosen tamu di Rechtshoogeschool. Ia kemudian bergabung dengan asosiasi pemuda Jong Java, dan menulis sebuah makalah berjudul "Perempuan Indonesia dalam Hukum", yang ia presentasikan bersama dengan Perdana Menteri di kemudian hari Ali Sastroamidjojo pada Kongres Perempuan 1928.
+Ia meyakini sistem ini akan menghindari konflik kepentingan antara pemerintah dan masyarakat. Dalam diskusi itu, ia ditentang keras oleh Mohammad Yamin, yang menyerukan demokrasi ala Barat dengan jaminan hak asasi manusia. Wakil presiden masa depan Hatta juga menginginkan deklarasi hak-hak untuk dimasukkan, tetapi Soekarno memihak Soepomo. Kompromi mencapai Pasal 28 yang menyatakan bahwa hak asasi manusia akan diatur dengan undang-undang. Setelah diskusi panas, khususnya mengenai peran agama dalam berita negara, rancangan konstitusi dan pembukaannya diterima pada 16 Juli. Setelah Jepang menyerah, pada tanggal 17 Agustus 1945, Soekarno dan Hatta memproklamasikan kemerdekaan Indonesia. Keesokan harinya, Panitia Persiapan Kemerdekaan Indonesia (PPKI) yang telah dibentuk pada 7 Agustus, bertemu dan menyetujui rancangan undang-undang yang dihasilkan oleh panitia BPUPKI. Konstitusi juga memiliki penjelasan yang memberikan informasi lebih lanjut tentang pembukaan dan isi, yang juga ditulis oleh Soepomo. Karena ini bukan produk BPUPKI atau PPKI, status hukumnya tidak pasti.
+## Karier pascakemerdekaan
+Setelah masa jabatannya sebagai Menteri Kehakiman, Soepomo menjadi dosen di Universitas Gadjah Mada, serta Akademi Polisi Jakarta. Dia juga Presiden Universitas Indonesia. Dari tahun 1954 sampai 1956, Soepomo menjadi Duta Besar Indonesia untuk Britania Raya. Soepomo meninggal dalam usia muda akibat serangan jantung di Jakarta pada 12 September 1958 dan dimakamkan di Solo. Pada 14 Mei 1965, Soepomo secara anumerta dinyatakan sebagai Pahlawan Nasional Indonesia oleh Presiden Soekarno.
+## Pemikiran
+Hampir tidak ada biografi tentang Soepomo, kecuali satu yang dikerjakan Soegito (1977) berdasarkan proyek Departemen Pendidikan dan Kebudayaan. Marsilam Simanjuntak berpendapat bahwa Soepomo adalah sumber dari munculnya fasisme di Indonesia. Soepomo mengagumi sistem pemerintahan Jerman dan Jepang. Simanjuntak menilai Negara "Orde Baru" ala Jenderal Soeharto adalah bentuk negara yang paling dekat dengan ideal Soepomo, kesimpulan yang masih perlu diperdebatkan ulang.
+## Dalam budaya populer
+- Dalam film Jenderal Soedirman (2015), Soepomo diperankan oleh Totos Rasiti.
+## Catatan kaki
+## Kutipan
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Soepomo

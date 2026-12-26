@@ -1,0 +1,17 @@
+---
+title: Aloha Airlines Penerbangan 243
+category: Kecelakaan dan insiden penerbangan tahun 1988
+summary: Aloha Airlines Penerbangan 243 merupakan penerbangan penumpang domestik berjadwal yang dioperasikan oleh Aloha Airlines antara Hilo dan Honolulu di Hawaii.
+tags: kecelakaan dan insiden penerbangan tahun 1988, aloha airlines, kecelakaan dan insiden penerbangan di amerika serikat, aloha, airlines
+---
+
+Aloha Airlines Penerbangan 243 merupakan penerbangan penumpang domestik berjadwal yang dioperasikan oleh Aloha Airlines antara Hilo dan Honolulu di Hawaii. Pada 28 April 1988, pesawat Boeing 737-297 yang melayani penerbangan ini mengalami kerusakan parah setelah terjadi penurunan tekanan kabin mendadak di udara, yang disebabkan oleh terlepasnya sebagian badan pesawat akibat perawatan yang kurang memadai dan keausan logam. Meskipun demikian, pesawat berhasil mendarat dengan selamat di Bandar Udara Kahului di Maui.
+Satu-satunya korban jiwa adalah pramugari Clarabelle "C.B." Lansing, yang terlempar keluar dari pesawat. Sebanyak 65 penumpang dan awak mengalami luka-luka. Besarnya kerusakan akibat dekompresi, hilangnya satu awak kabin, dan keberhasilan pendaratan darurat menjadikan kecelakaan ini sebagai peristiwa penting dalam sejarah penerbangan, dengan dampak luas terhadap kebijakan dan prosedur keselamatan penerbangan.
+## Pesawat
+Pesawat yang terlibat dalam kecelakaan ini adalah Boeing 737-297 dengan registrasi N73711, diproduksi pada tahun 1969. Sebelum kecelakaan, pesawat ini telah mencatat 35.496 jam terbang dalam 89.680 siklus penerbangan (lepas landas dan pendaratan). Tingginya jumlah siklus ini disebabkan oleh penggunaannya pada rute jarak pendek.
+Satu-satunya korban jiwa adalah kepala pramugari Clarabelle "C.B." Lansing (58 tahun), yang memiliki pengalaman kerja selama 37 tahun. Ia tersapu keluar dari pesawat saat berdiri di dekat baris kursi kelima, dan jasadnya tidak pernah ditemukan. Sebanyak 65 orang dilaporkan mengalami luka-luka, dan delapan di antaranya serius. Pada saat itu, Pulau Maui belum memiliki rencana tanggap darurat untuk kejadian semacam ini. Para korban luka dibawa ke rumah sakit menggunakan kendaraan wisata milik Akamai Tours, yang dikemudikan oleh staf kantor dan mekanik, karena pulau tersebut hanya memiliki dua ambulans. Pengendali lalu lintas udara menghubungi Akamai dan meminta sebanyak mungkin kendaraan berkapasitas 15 penumpang untuk datang ke bandara yang berjarak sekitar dari lokasi mereka. Dua pengemudi Akamai yang merupakan mantan paramedis kemudian mengatur triase di landasan. Penyelidikan oleh Dewan NTSB menyimpulkan bahwa kecelakaan disebabkan oleh kelelahan logam yang diperparah oleh korosi celah ( crevice corrosion ). Usia pesawat yang telah mencapai 19 tahun, serta pengoperasiannya di lingkungan pesisir yang lembap dan asin, turut berkontribusi terhadap kondisi tersebut.
+Dalam wawancara, seorang penumpang bernama Gayle Yamamoto menyatakan bahwa ia sempat melihat retakan pada badan pesawat saat naik, namun tidak melaporkannya.
+## Dramatisasi media
+Peristiwa Penerbangan 243 diangkat dalam episode "Hanging by a Thread" dari seri dokumenter Kanada Mayday (2005), dan dalam episode khusus "Ripped Apart" (2007). Kisah ini juga diadaptasi menjadi film televisi berjudul Miracle Landing (1990), dan ditampilkan dalam program Why Planes Crash pada episode berjudul "Breaking Point".
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Aloha_Airlines_Penerbangan_243

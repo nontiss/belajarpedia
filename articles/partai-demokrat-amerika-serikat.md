@@ -1,0 +1,22 @@
+---
+title: Partai Demokrat (Amerika Serikat)
+category: Partai Demokrat Amerika Serikat
+summary: Partai Demokrat ( ) adalah salah satu dari dua partai politik terbesar di Amerika Serikat; selain Partai Republik.
+tags: partai demokrat amerika serikat, partai liberal, partai liberal sosial, partai, demokrat
+---
+
+Partai Demokrat ( ) adalah salah satu dari dua partai politik terbesar di Amerika Serikat; selain Partai Republik. Partai Demokrat berhaluan tengah kiri/demokrat sosial, walaupun kebijakan-kebijakannya tidak terlalu kiri dibandingkan dengan partai-partai buruh atau demokratis sosial di negara lain.
+Partai Demokrat didirikan pada tahun 1828 oleh Martin Van Buren dari New York. Van Buren memainkan peranan penting dalam membentuk partai ini dengan tujuan memenangkan Andrew Jackson dari Tennessee untuk menjadi Presiden. Partai Demokrat adalah partai aktif yang tertua di dunia. Awalnya, partai ini mendukung kekuasaan presidensial yang ekspansif, kepentingan negara bagian perbudakan, agrarianisme, ekspansionisme geografis, Kebijakan New Deal menarik dukungan kuat kepada partai dari imigran Eropa yang baru tiba dan memperlemah sayap pro-bisnis partai. Dari akhir pemerintahan Roosevelt hingga ke tahun 1950-an, minoritas di sayap Selatan partai bergabung dengan Partai Republik konservatif untuk memperlambat dan menghentikan reformasi domestik progresif. Setelah era Great Society dari undang-undang progresif di bawah Lyndon B. Johnson, yang sering kali mampu mengatasi koalisi konservatif pada tahun 1960-an, basis inti partai bergeser, dengan negara-negara Selatan menjadi lebih andal mendukung Partai Republik dan negara-negara bagian Timur Laut menjadi lebih andal mendukung Partai Demokrat. Elemen serikat buruh partai telah menjadi lebih kecil sejak tahun 1970-an, dan ketika pemilih Amerika bergeser ke arah yang lebih konservatif setelah masa jabatan Presiden Ronald Reagan, pemilihan Bill Clinton menandai pergerakan partai menuju Jalan Ketiga, menggerakkan sikap ekonomi partai menuju kebijakan ekonomi berbasis pasar. Presiden Barack Obama mengawasi pengesahan Patient Protection and Affordable Care Act pada tahun 2010, dan pada pemerintahan Joe Biden, partai ini mendukung kebijakan ekonomi progresif.
+Pada masa kini di Amerika Serikat, partai ini dikenal dengan partai yang lebih "liberal". Pada Pemilihan Umum Amerika Serikat tahun 2016, Partai Demokrat dikalahkan oleh Partai Republik dalam segala bidang, baik di kursi parlemen maupun pemilihan presiden.
+Namun, pada tahun 2019 di Kongres Amerika Serikat ke-116, Partai Demokrat memenangkan kursi mayoritas di parlemen dan terpilihnya Nancy Pelosi sebagai Ketua Dewan Perwakilan Rakyat Amerika Serikat.
+## Struktur
+## Komite Nasional
+Komite Nasional Demokrat (DNC) bertanggung jawab untuk mempromosikan kegiatan kampanye Demokrat. Meskipun DNC bertanggung jawab mengawasi proses penulisan Platform Demokratis, DNC lebih fokus pada kampanye dan strategi organisasi dibandingkan kebijakan publik. Dalam pemilihan presiden, ia mengawasi Konvensi Nasional Demokrat. Konvensi nasional tunduk pada piagam partai dan kewenangan tertinggi dalam Partai Demokrat ketika sedang berlangsung, dengan DNC menjalankan organisasi partai pada waktu lain. DNC saat ini diketuai oleh Jaime Harrison.
+## Komite Partai Negara Bagian
+Setiap negara bagian juga memiliki komite negara bagian, yang terdiri dari anggota komite terpilih serta anggota komite ex officio (biasanya pejabat terpilih dan perwakilan dari daerah pemilihan utama), yang pada gilirannya memilih seorang ketua. Komite kabupaten, kota kecil, kota besar, dan kelurahan umumnya terdiri dari individu-individu yang dipilih di tingkat lokal. Komite tingkat negara bagian dan lokal sering kali mengoordinasikan kegiatan kampanye di wilayah hukum mereka, mengawasi konvensi lokal, dan dalam beberapa kasus pemilihan pendahuluan atau kaukus, dan mungkin mempunyai peran dalam mencalonkan kandidat untuk jabatan terpilih berdasarkan undang-undang negara bagian. Jarang sekali mereka memiliki dana yang besar, tetapi pada tahun 2005 Ketua DNC Dean memulai sebuah program (disebut "Strategi 50 Negara") yang menggunakan dana nasional DNC untuk membantu semua negara pihak dan membayar staf profesional penuh waktu.
+## Sejarah Elektoral
+## Wakil Partai dalam Pemilu Presiden Amerika Serikat : 1828–sekarang
+## Lihat juga
+- Daftar Partai Demokrat
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Partai_Demokrat_(Amerika_Serikat)

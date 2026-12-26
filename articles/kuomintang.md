@@ -1,0 +1,30 @@
+---
+title: Kuomintang
+category: Partai konservatif
+summary: Kuomintang , atau Partai Nasionalis Tiongkok (disingkat KMT ) (aksara Tionghoa tradisional: 中國國民黨; Hanyu Pinyin: Zhōngguó Guómíndǎng ) adalah partai politik tertua dalam sejarah modern Tiongkok.
+tags: partai konservatif, partai politik di republik tiongkok, partai politik yang didirikan tahun 1919, kuomintang
+---
+
+Kuomintang , atau Partai Nasionalis Tiongkok (disingkat KMT ) (aksara Tionghoa tradisional: 中國國民黨; Hanyu Pinyin: Zhōngguó Guómíndǎng ) adalah partai politik tertua dalam sejarah modern Tiongkok. Partai ini didirikan oleh Sun Yat-sen, dengan tujuan revolusi melawan Kekaisaran Qing dan mendirikan Republik Tiongkok demi adanya pembaruan di Tiongkok. Saat ini, partai ini menjadi oposisi dengan jumlah anggota parlemen terbanyak di Taiwan, bahkan jumlahnya melebihi anggota parlemen dari partai pengusung pemerintah DPP.
+## Sejarah
+## Pendirian oleh Sun Yat-sen
+Kuomintang dapat ditelusuri dari akar aktivitas revolusioner Tiongkok pada masa akhir Dinasti Qing. Sun Yat-sen, seorang proponen nasionalisme Tiongkok dan demokrasi yang mendirikan Xingzhonghui di Honolulu, Republik Hawaii pada 24 November 1894. Pada 20 Agustus 1905, Xingzhonghui bersama kelompok anti-monarki lain di Tokyo, Kekaisaran Jepang bergabung untuk mendirikan Tongmenghui, sebuah koalisi dengan tujuan untuk menggulingkan Dinasti Qing dan mendirikan sebuah republik di Tiongkok.
+Tongmenghui mendukung Revolusi Xinhai 1911 dan pendirian Republik Tiongkok pada 1 Januari 1912. Walaupun Sun dan Tongmenghui kerap digambarkan sebagai penyelenggara utama revolusi tersebut, pandangan ini dibantah oleh sejarawan yang berargumen bahwa Revolusi Xinhai terjadi tanpa pimpinan pusat dan Sun hanya menerima posisi presiden di pemerintahan provisioner di republik Tiongkok baru ini. Namun, Sun tidak memiliki kekuatan militer dan ia harus menyerahkan posisinya kepada Yuan Shikai, yang mengatur turun takhta bagi Puyi, kaisar terakhir, pada 12 Februari.
+Pada 25 Agustus 1912, Tongmenghui dan lima partai kecil lainnya bergabung untuk membentuk Partai Nasionalis di Aula Persekutuan Huguang di Beijing untuk mengikuti pemilu. Sun dipilih sebagai ketua umum dan Huang Xing menjadi wakil ketua umum. Anggota terkemuka lainnya selain Sun dan Huang adalah Song Jiaoren, tokoh nomor tiga di partai. Song dapat memobilisasi dukungan dari kalangan bangsawan dan pedagang untuk mengadvokasi pemerintahan demokrasi parlementer konstitusional. Mereka melawan politikus pendukung monarki konstitusional dan ingin mengendalikan kekuatan presiden. Pada pemilu yang diselenggarakan pada Desember 1912, Partai Nasionalis memenangkan mayoritas kursi di Dewan Nasional.
+## Ideologi di Tiongkok Daratan
+## Sosialisme dan hasutan anti-kapitalis
+KMT memiliki sayap kiri dan kanannya, kaum kiri menjadi lebih radikal dalam kebijakan pro-Sovietnya, tetapi kedua sayap dengan kata lain pedagang yang dipersekusi, menuduh mereka karena menjadi kontrarevolusioner dan reaksioner. Sayap kanan di bawah Chiang Kai-shek menang, dan melanjutkan kebijakan radikalnya terhadap pedagang swasta dan industrialis, sewaktu meninggalkan komunismenya.
+## Kepemimpinan
+Kepemimpinan Kuomintang berganti nama jabatan dari Perdana Menteri pada zaman Sun Yat-sen, Presiden pada zaman Chiang Kai-shek tahun 1938 dan akhirnya Ketua Partai pada zaman Chiang Ching-kuo. Untuk pertama kalinya, partai yang hampir berumur 100 tahun ini menyelenggarakan pemilihan langsung Ketua Partai pada tanggal 16 Juli 2005 dengan 2 kandidat Ma Ying-jeou dan Wang Jin-pyng. Ma kemudian memenangkan pemilihan ini dengan 70% suara pemilih dan akan memimpin KMT untuk masa jabatan 4 tahun. Ketua Partai dibatasi masa jabatannya maksimum 2 kali masa jabatan.
+Setelah Ma menerima jabatan ketua partai, ketua partai sebelumnya Lien Chan diangkat menjadi Ketua Kehormatan Kuomintang.
+Kuomintang Indonesia saat ini dipimpin oleh Chandra Wirawan (Sun Kwang Seng), bermukim di Sunter, Jakarta Utara. Chandra Wirawan merupakan keturunan Tionghoa-Indonesia langsung dari Sun Yat Sen, yang berimigrasi ke indonesia di awal tahun 1920-an.
+Kuomintang Indonesia baru aktif membuka cabang sejak tahun 2008, untuk saling menghubungkan keturunan Tionghoa yang berimigrasi ke Indonesia sejak Partai Komunis menguasai Tiongkok daratan.
+## Partai yang terafiliasi dengan Kuomintang
+## Persatuan Tionghoa Malaysia
+Persatuan Tionghoa Malaysia (MCA) pada awalnya mendukung pihak Chiang Kai-shek dan kebanyakan terdiri dari anggota Kuomintang Malaysia. Mereka menawarkan partai alternatif untuk Tionghoa-Malaysia dan melawan kehadiran Partai Komunis Malaya yang lebih cenderung mendukung Partai Komunis Tiongkok. Mereka mendukung Kuomintang melalui saluran dana supaya pemerintah Kuomintang di Taiwan dapat membebaskan Tiongkok Daratan dari pemerintahan komunis.
+## Viet Nam Quoc Dan Dang
+Kuomintang memberikan bantuan kepada Việt Nam Quốc Dân Đảng (VNQDD) yang jika diterjemahkan ke bahasa Tionghoa secara harafiah disebut sebagai Kuomintang Vietnam. Quoc Dan Dang membentuk partai mereka berdasarkan model Kuomintang Tiongkok dan mereka juga pro-Tiongkok. Kuomintang juga banyak membantu VNQDD, seperti mendirikan kantor VNQDD di Guangzhou dan Yunnan untuk melawan penjajahan Prancis di Indochina dan juga melawan Partai Komunis Vietnam besutan Ho Chi Minh. VNQDD merupakan partai nasionalis pertama di Vietnam sebelum kehadiran komunisme. Kuomintang membantu VNQDD melalui bantuan dana dan pelatihan militer.
+## Organisasi yang disponsor Kuomintang
+Yihewani (Ikhwan al-Muslimun) adalah salah satu tarekat Islam di Tiongkok yang mendukung Kuomintang secara politik. Tarekat Islam lainnya seperti Xidaotang juga didukung oleh Kuomintang. Yihewani menjadi organisasi nasionalis dan mereka mendukung Kuomintang. Ulama Yihewani seperti Hu Songshan menganjurkan umat Islam Tiongkok untuk berdoa untuk pemerintahan pusat Kuomintang, memberi hormat kepada bendera Kuomintang selama sholat, dan mendengarkan ceramah nasionalis.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kuomintang

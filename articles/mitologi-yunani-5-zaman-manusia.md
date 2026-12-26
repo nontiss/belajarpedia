@@ -1,0 +1,20 @@
+---
+title: Mitologi Yunani/5 Zaman Manusia
+category: Buku pelajaran
+summary: Dalam mitologi Yunani, perjalanan hidup manusia di bumi mengalami beberapa tahap. Kehidupan manusia diawali dengan Zaman Emas yang penuh kebahagiaan dan kemudian terus mengalami penurunan kualitas kehidupan pada zaman-zaman berikutnya sampa
+tags: mitologi yunani, mitologi, yunani, zaman
+---
+
+Dalam mitologi Yunani, perjalanan hidup manusia di bumi mengalami beberapa tahap. Kehidupan manusia diawali dengan Zaman Emas yang penuh kebahagiaan dan kemudian terus mengalami penurunan kualitas kehidupan pada zaman-zaman berikutnya sampai zaman terakhir, yaitu Zaman Besi.
+## Zaman Emas
+Zaman Emas adalah periode pertama yang dialami oleh manusia, masa ini terjadi di bawah kekuasaan Kronos. Pada zaman ini semua manusia merasakan kebahagiaan dan kedamaian. Di dunia tidak ada penyakit, perang, kesedihan, atau penderitaan. Manusia hidup bersama para dewa dan tidak perlu bekerja keras karena makanan selalu tersedia belimpah. Hanya ada satu musim, yaitu musim semi. Manusia hidup dalam waktu yang lama tapi penampilan mereka selalu muda dan manusia mati dengan damai. Manusia yang mati akan berubah menjadi roh yang tetap tinggal di bumi dan ikut menjaga umat manusia. Pada masa ini Semua manusia baik dan tidak ada yang jahat. Ketika Zeus menggulingkan kekuasaan para Titan, Zaman Emas pun berakhir.
+## Zaman Perak
+Setelah Zeus berkuasa, dia membuat semua manusia mengalami keadaan yang berbeda dari sebelumnya. Pada periode ini, Zeus membagi setahun menjadi empat musim. Penampilan dan kebijaksanaan manusia mengalami penurunan di banding masa sebelumnya. Manusia harus bertani dan beternak untuk makan, serta harus membuat rumah untuk tempat berlindung. Manusia menghabiskan waktu seratus tahun sebagai seorang bayi yang bergembira sedangkan masa dewasa yang pendek dilalui dalam penderitaan. Orang-orang tidak mau menyembah para dewa sehungga akhirnya Zeus menghancurkan umat manusia. Setelah mereka mati, mereka disebut sebagai "Roh Terhormat di Dunia Bawah."
+## Zaman Perunggu
+Periode yang ketiga adalah Zaman Perunggu. Setelah memusnahkan umat manusia sebelumnya, Zeus menciptakan lagi umat manusia dari pohon abu (pohon untuk membuat tombak). Umat manusia pada zaman ini sangat kuat dan suka berperang. Mereka senang melakukan kekejaman. Mereka membuat alat-alat perang dan baju perang dari perunggu, bahkan rumah mereka pun dibuat dari perunggu. Ketika mereka mati, mereka pergi ke dunia bawah. Karena umat manusia sudah saling membunuh, Zeus memutuskan untuk memusnahkan lagi mereka, kali ini dengan banjir besar.
+## Zaman Pahlawan
+Zeus menciptakan lagi umat manusia. Pada periode ini perilaku manusia agak lebih baik daripada masa sebelumnya. Banyak bermunculan manusia setengah dewa. Mereka adalah para pahlwan yang sangat berani dan melakukan banyak petualangan. Banyak pahlawan yang membunuh monster-monster dan menyelamatkan manusia lain. Banyak di antara para pahlawan itu yang mati dalam perang karena beberapa perang besar terjadi pada masa ini, misalnya adalah Perang Tujuh Pahlawan, dan Perang Troya. Setelah mati, roh para pahlawan pergi ke Elision, tempat yang berisi kebahagiaan yang dipimpin oleh Kronos.
+## Zaman Besi
+Ini adalah periode yang terakhir. Masa ini adalah yang terburuk karena pada masa ini kebaikan kalah oleh kejahatan. Anak-anak tidak menghormati orang tuanya, saudara saling bunuh demi harta, orang-orang tak lagi punya rasa malu, banyak terjadi penipuan, pembunuhan, dan peperangan, serta berbagai perilaku rendah lainnya. Selain itu, rakyat banyak menderita di bawah kekejaman para penguasa yang serakah dan hanya peduli pada kekuasaannya. Karena dunia sudah dipenuhi oleh kejahatan, para dewa pun pergi meninggalkan dunia dan mengabaikan umat manusia. Periode ini berlangsung hingga saat ini dan suatu hari nanti Zeus pun akan menghancurkan umat manusia dari zaman ini.
+
+Sumber: Wikibuku Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikibooks.org/wiki/Mitologi_Yunani/5_Zaman_Manusia

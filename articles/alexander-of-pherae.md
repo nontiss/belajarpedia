@@ -1,0 +1,19 @@
+---
+title: Alexander of Pherae
+category: 350s BC deaths
+summary: Alexander ( ) was Tyrant or Despot of Pherae in Thessaly, ruling from 369 to 356 BC.
+tags: 350s bc deaths, 4th-century bc greek people, ancient greek lgbtq men, alexander, pherae
+---
+
+Alexander ( ) was Tyrant or Despot of Pherae in Thessaly, ruling from 369 to 356 BC. Following the assassination of Jason, the tyrant of Pherae and Tagus of Thessaly, in 370 BC, his brother Polyphron ruled for a year, but he was then killed by Alexander using a spear he named Tychon. Alexander then assumed power himself. Alexander governed tyrannically and was constantly seeking to control Thessaly and the kingdom of Macedonia. He also engaged in piratical raids on Attica. Alexander was murdered by Tisiphonus, Lycophron and Peitholaus, the brothers of his wife, Thebe, as it was said that she lived in fear of her husband and hated Alexander's cruel and brutal character.
+## Reign
+The accounts of how Alexander came to power vary somewhat in minor points. Diodorus Siculus tells us that upon the assassination of the tyrant Jason of Pherae, in 370 BC, his brother Polydorus ruled for a year, but he was then poisoned by Alexander, another brother. However, according to Xenophon, Polydorus was murdered by his brother Polyphron, who was, in turn, murdered by his nephew Alexander —son of Jason, in 369 BC. Plutarch relates that Alexander worshipped the spear he slew his uncle with as if it were a god. He named this spear Tychon and even went as far as building it a shrine and delivering offerings. Alexander governed tyrannically, and according to Diodorus,
+These events appear to refer to the early part of 368 BC. In the summer of that year Pelopidas was again sent into Thessaly, in consequence of fresh complaints against Alexander. Accompanied by Ismenias, he went merely as a negotiator, without any military force, and was seized by Alexander and thrown into prison. The scholar William Mitford suggested that Pelopidas was taken prisoner in battle, but the language of Demosthenes hardly supports such an inference. The Thebans sent a large army into Thessaly to rescue Pelopidas, but they could not keep the field against the superior cavalry of Alexander, who, aided by auxiliaries from Athens, pursued them with great slaughter. The destruction of the whole Theban army is said to only have been averted by the ability of Epaminondas, who was serving in the campaign, but not as general.
+In 367 BC, Alexander carried out a massacre of the citizens of Scotussa. A fresh Theban expedition into Thessaly, under Epaminondas resulted, according to Plutarch, in a three-year truce and the release of prisoners, including Pelopidas. This was closely followed by another Theban victory under Malcites and Diogiton. Alexander was then forced to restore the conquered towns to the Thessalians, confine himself to Pherae, join the Boeotian League, and become a dependent ally of Thebes.
+## Death
+The murder of Alexander is assigned by Diodorus to 357/356 BC. Plutarch gives a detailed account of it, with a lively picture of the palace. Guards watched throughout the night, except at Alexander's bedchamber, which was at the top of a ladder with a ferocious chained dog guarding the door. Thebe, Alexander's wife and cousin (or half-sister, as the daughter of Jason of Pherae),
+## Other
+It is written in Plutarch's Second Oration On the Fortune or the Virtue of Alexander the Great (see Moralia ), and in Claudius Aelianus' Varia Historia that Alexander left a tragedy in a theatre because he did not wish to weep at fiction when unmoved by his own cruelty. This suggests that while Alexander was a tyrant, perhaps his iron heart could be softened. The actor was threatened with punishment because Alexander was so moved while watching.
+## Other sources
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Alexander_of_Pherae

@@ -74,19 +74,19 @@ Saat ini sebagian besar sumur artesis milik PDAM, tidak lagi berfungsi termasuk 
 Pada awalnya kota Bandung sekitarnya secara tradisional merupakan kawasan pertanian, tetapi seiring dengan laju urbanisasi menjadikan lahan pertanian menjadi kawasan perumahan serta kemudian berkembang menjadi kawasan industri dan bisnis, sesuai dengan transformasi ekonomi kota umumnya. Sektor perdagangan dan jasa saat ini memainkan peranan penting akan pertumbuhan ekonomi kota ini disamping terus berkembangnya sektor industri. Berdasarkan Survei Sosial Ekonomi Daerah (Suseda) 2006, 35.92 % dari total angkatan kerja penduduk kota ini terserap pada sektor perdagangan, 28.16 % pada sektor jasa dan 15.92 % pada sektor industri. Sedangkan sektor pertanian hanya menyerap 0.82 %, sementara sisa 19.18 % pada sektor angkutan, bangunan, keuangan dan lainnnya.
 Pada triwulan I 2010, kota Bandung dan sebagian besar kota lain di Jawa Barat mengalami kenaikan laju inflasi tahunan dibandingkan dengan triwulan sebelumnya. Sebagai faktor pendorong inflasi dapat dipengaruhi oleh kebijakan moneter, yang berupa interaksi permintaan-penawaran serta ekspektasi inflasi masyarakat. Walaupun secara keseluruhan laju inflasi pada kota Bandung masih relatif terkendali. Hal ini terutama disebabkan oleh deflasi pada kelompok sandang, yaitu penurunan harga emas perhiasan. Sebaliknya, inflasi Kota Bandung mengalami tekanan yang berasal dari kelompok transportasi, yang dipicu oleh kenaikan harga BBM non subsidi yang dipengaruhi oleh harga minyak bumi di pasar internasional.
 Sementara itu yang menjadi Pendapatan Asli Daerah (PAD) kota Bandung masih didominasi dari penerimaan hasil pajak daerah dan retribusi daerah, sedangkan dari hasil perusahaan milik daerah atau hasil pengelolaan kekayaan daerah masih belum sesuai dengan realisasi.
-! style="background: #4682B4; color: #FFFFFF" height="17" | Kelompok
-! style="background: #5F9EA0; color:#FFFFFF;" | Triwulan II 2009
-! style="background: #5F9EA0; color:#FFFFFF;" | Triwulan III 2009
-! style="background: #5F9EA0; color:#FFFFFF;" | Triwulan IV 2009
-! style="background: #5F9EA0; color:#FFFFFF;" | Triwulan I 2010
-! style="background: #F5DEB3; color: #000080" height="17" | Bahan makanan
-! style="background: #F5DEB3; color: #000080" height="17" | Makanan jadi
-! style="background: #F5DEB3; color: #000080" height="17" | Perumahan
-! style="background: #F5DEB3; color: #000080" height="17" | Sandang
-! style="background: #F5DEB3; color: #000080" height="17" | Kesehatan
-! style="background: #F5DEB3; color: #000080" height="17" | Pendidikan
-! style="background: #F5DEB3; color: #000080" height="17" | Transporstasi
-! style="background: #FFFF00; color: black;" height="17" | Total
+height="17" | Kelompok
+ Triwulan II 2009
+ Triwulan III 2009
+ Triwulan IV 2009
+ Triwulan I 2010
+height="17" | Bahan makanan
+height="17" | Makanan jadi
+height="17" | Perumahan
+height="17" | Sandang
+height="17" | Kesehatan
+height="17" | Pendidikan
+height="17" | Transporstasi
+height="17" | Total
 ## Museum
 Kota Bandung juga memiliki beberapa ruang publik seni seperti museum, gedung pertunjukan dan galeri di antaranya Gedung Merdeka, tempat berlangsungnya Konferensi Tingkat Tinggi Asia-Afrika pada tahun 1955, Pada tahun 1974 di Kota Bandung didirikan Museum Sri Baduga. Lokasi pendiriannya menggunakan bangunan lama bekas Kawedanan Tegallega,
 Di Kota Bandung juga terdapat Museum Geologi Bandung, Museum Wangsit Mandala Siliwangi, Museum Barli, Museum Kota Bandung, Gedung Yayasan Pusat Kebudayaan, dan Gedung Indonesia Menggugat. Gedung Indonesia Menggugat menjadi tempat Ir. Soekarno menyampaikan pidato yang disebut Indonesia Menggugat pada masa penjajahan Belanda. Selain itu, di Kota Bandung terdapat Taman Budaya Jawa Barat dan Rumentang Siang.

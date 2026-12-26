@@ -1,0 +1,40 @@
+---
+title: Gerakan Pramuka Indonesia
+category: Pramuka Indonesia
+summary: Gerakan Kepanduan Praja Muda Karana , lebih dikenal sebagai Gerakan Pramuka Indonesia , adalah nama organisasi pendidikan nonformal yang menyelenggarakan pendidikan kepanduan di Indonesia.
+tags: pramuka indonesia, kepanduan di indonesia, gerakan, pramuka, indonesia
+---
+
+Gerakan Kepanduan Praja Muda Karana , lebih dikenal sebagai Gerakan Pramuka Indonesia , adalah nama organisasi pendidikan nonformal yang menyelenggarakan pendidikan kepanduan di Indonesia.
+Pramuka merupakan sebutan bagi anggota Gerakan Pramuka, yang meliputi; Pramuka Siaga (7–10 tahun), Pramuka Penggalang (11–15 tahun), Pramuka Penegak (16–20 tahun) dan Pramuka Pandega (21-25 tahun). Kelompok anggota yang lain yaitu Pembina Pramuka, Andalan Pramuka, Korps Pelatih Pramuka, Pamong Saka Pramuka, Staf Kwartir dan Majelis Pembimbing.
+Kepramukaan adalah proses pendidikan di luar lingkungan sekolah dan di luar lingkungan keluarga dalam bentuk kegiatan menarik, menyenangkan, sehat, teratur, terarah, praktis yang dilakukan di alam terbuka dengan Prinsip Dasar Kepramukaan dan Metode Kepramukaan, yang sasaran akhirnya pembentukan watak, akhlak, dan budi pekerti luhur. Kepramukaan adalah sistem pendidikan kepanduan yang disesuaikan dengan keadaan, kepentingan, dan perkembangan masyarakat, dan bangsa Indonesia.
+Gerakan Pramuka dipimpin oleh Ketua Kwartir Nasional, yang saat ini dijabat Komisaris Jenderal Polisi (Purn.) Budi Waseso.
+## Etimologi
+Kata "pramuka" merupakan akronim dari "praja muda karana", yang berarti "jiwa muda yang suka berkarya". Namun, sebelum singkatan ini ditetapkan, kata "pramuka" asalnya diambil oleh Sultan Hamengkubuwono IX dari istilah bahasa Jawa pramuka (dibaca /pramukɔ/) yang berarti "pasukan terdepan dalam perang". Dalam Kamus Bausastra Jawa karya W.J.S Poerwadarminta tahun 1939, pramuka berarti pangarep atau lelurah , yang artinya "pemimpin".
+## Sejarah
+Gerakan Pramuka atau Kepanduan di Indonesia telah dimulai sejak tahun 1923 yang ditandai dengan didirikannya Nationale Padvinderij Organisatie (NPO) di Bandung. Di Jakarta, didirikan Jong Indonesische Padvinders-Organisatie (JIPO) pada tahun yang sama. Kedua organisasi cikal bakal kepanduan di Indonesia ini meleburkan diri menjadi satu, bernama Indonesische Nationale Padvinderij Organisatie (INPO) di Bandung pada tahun 1926.
+Pada tanggal 26 Oktober 2010, Dewan Perwakilan Rakyat mengabsahkan Undang-Undang Nomor 12 Tahun 2010 tentang Gerakan Pramuka. Berdasarkan Undang Undang ini, maka Pramuka bukan lagi satu-satunya organisasi yang boleh menyelenggarakan pendidikan kepramukaan, organisasi profesi juga diperbolehkan untuk menyelenggarakan kegiatan kepramukaan.
+## Masa Hindia Belanda
+Kenyataan sejarah menunjukkan bahwa pemuda Indonesia mempunyai "saham" besar dalam pergerakan perjuangan kemerdekaan Indonesia serta ada dan berkembangnya pendidikan kepanduan nasional Indonesia. Dalam perkembangan pendidikan kepanduan itu tampak adanya dorongan dan semangat untuk bersatu, tetapi terdapat gejala adanya berorganisasi yang Bhinneka.
+Organisasi kepanduan di Indonesia dimulai oleh adanya cabang "Nederlandsche Padvinders Organisatie" (NPO) pada tahun 1912, yang pada saat pecahnya Perang Dunia I memiliki kwartir besar sendiri serta kemudian berganti nama menjadi "Vereeniging Nederlandsch Indische Padvinders" (NIPV) pada tahun 1916.
+## Gerakan Pramuka diperkenalkan
+Pidato Presiden pada tanggal 9 Maret 1961 juga menggariskan agar pada peringatan Proklamasi Kemerdekaan RI Gerakan Pramuka telah ada dan dikenal oleh masyarakat. Oleh karena itu Keppres RI No.238 Tahun 1961 perlu ada pendukungnya yaitu pengurus dan anggotanya.
+Menurut Anggaran Dasar Gerakan Pramuka, pimpinan perkumpulan ini dipegang oleh Majelis Pimpinan Nasional (MAPINAS) yang di dalamnya terdapat Kwartir Nasional Gerakan Pramuka dan Kwartir Nasional Harian.
+Badan Pimpinan Pusat ini secara simbolis disusun dengan mengambil angka keramat 17-8-’45, yaitu terdiri atas Mapinas beranggotakan 45 orang di antaranya duduk dalam Kwarnas 17 orang dan dalam Kwarnasri 8 orang.
+Namun dalam realisasinya seperti tersebut dalam Keppres RI No.447 Tahun 1961, tanggal 14 Agustus 1961 jumlah anggota Mapinas menjadi 70 orang dengan rincian dari 70 anggota itu 17 orang di antaranya sebagai anggota Kwarnas dan 8 orang di antara anggota Kwarnas ini menjadi anggota Kwarnari.
+Mapinas diketuai oleh Dr. Ir. Soekarno, Presiden RI dengan Wakil Ketua I, Sri Sultan Hamengku Buwono IX dan Wakil Ketua II Brigjen TNI Dr.A. Aziz Saleh.
+Sementara itu dalam Kwarnas, Sri Sultan Hamengku Buwono IX menjabat Ketua dan Brigjen TNI Dr.A. Aziz Saleh sebagai Wakil Ketua merangkap Ketua Kwarnari.
+Gerakan Pramuka secara resmi diperkenalkan kepada seluruh rakyat Indonesia pada tanggal 14 Agustus 1961 bukan saja di Ibu kota Jakarta, tetapi juga di tempat yang penting di Indonesia. Di Jakarta sekitar 10.000 anggota Gerakan Pramuka mengadakan Apel Besar yang diikuti dengan pawai pembangunan dan defile di depan Presiden dan berkeliling Jakarta.
+Sebelum kegiatan pawai/defile, Presiden melantik anggota Mapinas, Kwarnas dan Kwarnari, di Istana negara, dan menyampaikan anugerah tanda penghargaan dan kehormatan berupa Panji Gerakan Kepanduan Nasional Indonesia (Keppres No.448 Tahun 1961) yang diterimakan kepada Ketua Kwartir Nasional, Sri Sultan Hamengku Buwono IX sesaat sebelum pawai/defile dimulai.
+Peristiwa perkenalan tanggal 14 Agustus 1961 ini kemudian dilakukan sebagai HARI PRAMUKA yang setiap tahun diperingati oleh seluruh jajaran dan anggota Gerakan Pramuka.
+## Masa Orde Baru
+Ibu Tien Soeharto banyak memberikan sumbangsih dalam dunia Pramuka Indonesia. Sebagai Ibu Negara, ia memberikan perhatian khusus terhadap pramuka. Ibu Tien beberapa kali menjabat Waka Kwarnas Gerakan Pramuka pada masa bakti 1970-1974, 1974-1978, 1978-1983, 1983-1988 dan 1988-1993. Pada awal 1970-an, Ibu Tien mengusulkan lahan dan menginisiasi pembangunan pusat perkemahan pramuka nasional di Cibubur, Jakarta Timur. Sampai saat ini, bumi perkemahan ini dikenal dengan nama Bumi Perkemahan dan Graha Wisata (Buperta) Wiladatika. Selain itu, Ibu Tien memprakarsai pembangunan gedung Kwartir Nasional yang hingga saat ini menjadi kantor pusat Kwartir Nasional Gerakan Pramuka.
+Pak Harto bahkan tercatat pernah menghadiri Apel Besar Peringatan Hari Pramuka ke-18 yang dipusatkan di Bumi Perkemahan “Mandala Kitri”, Cibodas, Jawa Barat.
+Pramuka dijadikan ekstrakurikuler wajib pada tahun 2013 dengan adanya Kurikulum 2013. Meskipun demikian, sekolah-sekolah, terutama Sekolah Dasar, sudah menjadikan pramuka sebagai ekstrakurikuler wajib sejak lama sebelum kebijakan ini.
+Pada Juli 2017, pemerintah Indonesia menangguhkan dukungan untuk Gerakan Pramuka Indonesia setelah Ketua Kwartir Nasional (Kwarnas) Pramuka Adhyaksa Dault menyatakan dukungannya untuk Hizbut Tahrir, karena Hizbut Tahrir bertentangan dengan landasan legislatif Indonesia Pancasila. Bantuan keuangan ditangguhkan menunggu klarifikasi dari Adhyaksa Dault atas kehadirannya di rapat umum Hizbut Tahrir pada tahun 2013 dan wawancara dengan videografer Hizbut Tahrir yang menyatakan "Kekhalifahan adalah ajaran Nabi. Jika Tuhan menghendaki, dengan atau tanpa bantuan kita, khilafah akan bangkit. Cara kita mungkin berbeda tapi tujuan kita sama. Itulah mengapa saya di sini. Kita terus membuat perubahan kecil. Kita harus membuat perubahan besar. Tatanan dunia harus diubah. Kita harus memaksakan syariah."
+Gerakan Pramuka berlandaskan prinsip-prinsip dasar menjadikan Gerakan Pramuka sebagai organisasi kepanduan terbesar di dunia.
+## Identitas
+Lambang Gerakan Pramuka adalah Tunas Kelapa.
+Hymne Pramuka adalah himne resmi Gerakan Pramuka. Lagu ini diciptakan oleh H. Mutahar salah seorang pejuang, penggubah lagu, dan tokoh Pramuka. Hymne Pramuka menjadi lagu yang selalu dinyanyikan dalam upacara-upacara yang dilaksanakan dalam Gerakan Pramuka.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Gerakan_Pramuka_Indonesia

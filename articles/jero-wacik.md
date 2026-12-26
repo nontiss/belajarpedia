@@ -1,0 +1,21 @@
+---
+title: Jero Wacik
+category: Insinyur mesin Indonesia
+summary: Jero Wacik ( ) adalah pengusaha dan politikus Indonesia. Ia dikenal pernah memegang berbagai jabatan menteri, yaitu Menteri Kebudayaan dan Pariwisata (2004–2011) dan Menteri Energi dan Sumber Daya Mineral (2011–2014).
+tags: insinyur mesin indonesia, alumni universitas indonesia, alumni institut teknologi bandung, wacik
+---
+
+Jero Wacik ( ) adalah pengusaha dan politikus Indonesia. Ia dikenal pernah memegang berbagai jabatan menteri, yaitu Menteri Kebudayaan dan Pariwisata (2004–2011) dan Menteri Energi dan Sumber Daya Mineral (2011–2014). Pada tahun 2014, ia ditangkap atas kasus korupsi di kementeriannya dan dihukum 8 tahun penjara.
+## Kehidupan awal
+Jero Wacik lahir pada tahun 1949 di Singaraja, Bali. Ia kemudian mengenyam pendidikansarjana Teknik Mesin di Institut Teknologi Bandung pada tahun 1974. Setelah lulus, ia kemudian bekerja di United Tractors dari tahun 1981 hingga 1990. Selagi bekerja, ia kembali mengenyam pendidikan sarjana pemasaran di Universitas Indonesia sejak tahun 1983.
+Pada tahun 1992, Jero tercatat mulai membangun usahanya sendiri. Diketahui, ia memiliki 4 perusahaan, di mana 3 di antaranya bergerak di bidang pariwisata, sementara satu usahanya bergerak di bidang tekstil.
+## Karier politik
+Setidaknya sejak tahun 2004, Jero telah bergabung ke Partai Demokrat, ketika ia menjadi anggota fungsionaris partai. Ia juga tergabung dalam anggota tim pemenangan Susilo Bambang Yudhoyono - Jusuf Kalla dalam Pemilihan umum Presiden Indonesia 2004. Ia kemudian diangkat menjadi Menteri Kebudayaan dan Pariwisata Indonesia dalam Kabinet Indonesia Bersatu. Namun, setelah ia ditunjuk kembali sebagai menteri di bidang yang sama dalam Kabinet Indonesia Bersatu II, ia kemudian mengundurkan diri sebagai anggota DPR dan digantikan oleh I Gede Pasek Suardika sebagai pengganti antar waktu.
+Pada tanggal 18 Oktober 2011, berkaitan dengan reshuffle Kabinet Indonesia Bersatu II, Jero Wacik dipindah tugaskan sebagai Menteri Energi dan Sumber Daya Mineral Indonesia menggantikan Darwin Zahedy Saleh.
+## Kasus korupsi Kementerian ESDM
+Pada hari Rabu, 3 September 2014, Komisi Pemberantasan Korupsi (KPK) menetapkan Jero Wacik yang sedang menjabat sebagai Menteri Energi dan Sumber Daya Mineral sebagai tersangka. Jero diduga melakukan tindak pidana korupsi terkait dengan pengadaan proyek dan Dana Operasional Menteri (DOM) di Kementerian ESDM pada tahun 2011-2013. Surat perintah penyidikan Jero Wacik dikeluarkan pada tanggal 2 September 2014.
+Penetapan status tersangka ini merupakan hasil pengembangan proses penyidikan kasus dugaan korupsi pengadaan di Sekretariat Jendral ESDM yang menjerat mantan Sekretaris Jenderal ESDM Waryono Karno. Sebelum penetapan, Ketua KPK Abraham Samad pernah menyebutkan bahwa KPK menemukan adanya indikasi penyalahgunaan wewenang dan pemerasan di Kementerian ESDM. KPK juga telah melakukan ekspose atau gelar perkara terkait dugaan keterlibatan Jero, dan meminta keterangan dari berbagai pihak, termasuk Wayono, Staf Khusus Presiden Bidang Komunikasi Politik Daniel Sparringa, serta istri Jero Wacik, Triesnawati Jero Wacik.
+Indikasi penyelewengan muncul setelah KPK menemukan adanya perintah Jero kepada Waryono Karno saat Waryono masih menjabat sekretaris jenderal untuk "memainkan" anggaran di Kementerian Energi dan Sumber Daya Mineral. Jero sendiri membantah dan menyatakan bahwa anggaran DOM sudah ditetapkan dalam APBN melalui surat keputusan Menteri Keuangan. Ia juga mengaku baru menjabat menteri ESDM pada Oktober 2011 sehingga tidak mengetahui apa yang terjadi di dalam kementrian ESDM pada 2010 hingga Oktober 2011.
+Wakil Ketua KPK Bambang Widjojanto mengungkapkan bahwa sejak menjabat sebagai Menteri ESDM pada 2011, Jero mengeluhkan kecilnya anggaran Dana Operasional Menteri. Jero diduga berusaha meningkatkan anggaran ini dengan setidaknya tiga modus, yang pertama adalah mengambil dana sisa kegiatan di lingkungan ESDM, kedua mengumpulkan dana dari rekanan-rekanan atas program-program tertentu, dan ketiga dengan mengadakan rapat-rapat fiktif. Total kerugian negara akibat korupsi ini ditaksir mencapai 9,9 miliar.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Jero_Wacik

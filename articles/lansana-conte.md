@@ -1,0 +1,18 @@
+---
+title: Lansana Conté
+category: Presiden Guinea
+summary: Lansana Conté (sekitar 1934 – 22 Desember 2008 ) adalah Presiden Guinea sejak 3 April 1984 hingga kematiannya. Ia seorang Muslim dan bagian dari suku Soussou. Setelah kematiannya terjadi kudeta militer di negaranya.
+tags: presiden guinea, lansana
+---
+
+Lansana Conté (sekitar 1934 – 22 Desember 2008 ) adalah Presiden Guinea sejak 3 April 1984 hingga kematiannya. Ia seorang Muslim dan bagian dari suku Soussou. Setelah kematiannya terjadi kudeta militer di negaranya. Jabatannya kemudian dipegang oleh Moussa Dadis Camara, pemimpin Dewan Nasional untuk Pembangunan dan Demokrasi Guinea.
+## Masa kecil dan pekerjaan
+Lahir di Moussayah Loumbaya (Dubréka), Conté menempuh pendidikan lokal di sekolah Koranic dan Dubréka. Ia juga menempuh pendidikan di sekolah militer Bingerville, Pantai Gading dan Saint Louis, Senegal.
+Pada tahun 2005, ia memecat Pemimpin Pemerintahan Daelin Diallo yang diumumkan melalui sebuah dekret dan ditayangkan lewat saluran televisi nasional. Menteri Negara Kepresidenan Fode Bangoura secara efektif diangkat menjadi pemimpin pemerintahan. Hal ini dilakukan sehubungan berbagai aksi yang terjadi.
+Ia melarang warga negaranya meninggalkan rumah setelah jam malam diberlakukan sejak 13 Februari 2007. Ia memberlakukan Undang-undang Darurat menyusul demonstrasi dengan kekerasan terhadap pemerintah yang berlangsung berhari-hari. Tentara dan polisi yang bersenjata lengkap berpatroli di jalan-jalan Conakry, ibu kota Guinea. Undang-undang darurat hanya memperbolehkan warga keluar dari rumah selama empat jam, antara pukul 16.00 sampai 22.00. Ia mengumumkan di TV dan radio pemerintah pada 12 Februari 2007 malam soal tindakan keras militer yang berlaku sampai 23 Februari 2007. Itu dimaksudkan untuk memadamkan gelombang kerusuhan dan penjarahan di seluruh negeri yang menyertai pemogokan umum menentang pemerintahannya yang telah berlangsung selama 23 tahun.
+Ia maju dan menang dalam pemilihan presiden yang ketiga pada 21 Desember 2003 dengan 95,3% suara setelah semua calon oposisi, kecuali satu orang, memboikot pemilu itu, sambil mengungkapkan keyakinan mereka bahwa Conté tidak akan mengizinkan pemilihan yang adil. Dalam beberapa tahun belakangan ini kesehatan Conté pun merosot dan kemampuannya untuk bertahan sampai akhir masa jabatannya diragukan.
+Pada 19 Januari 2005, dilaporkan bahwa iring-iringan mobilnya ditembaki dalam perjalanan ke Conakry dalam sebuah rencana pembunuhan yang gagal. Conté, yang tidak terluka, kemudian menyiarkan lewat radio dan televisi bahwa ia selamat karena Tuhan belum menetapkan saat kematiannya. Ia pun mengutuk mereka yang dikatakannya berusaha menggagalkan pembangunan Guinea.
+## Kematian
+Dini hari 23 Desember 2008, Aboubacar Somparé, Presiden Dewan Nasional, mengumukan di televisi bahwa Conté telah meninggal pada pk. 18.45 waktu setempat pada 22 Desember "setelah lama menderita sakit", Menurut Somparé, selama bertahun-tahun Conté "menyembunyikan penderitaan fisiknya demi memberikan kebahagiaan bagi Guinea." Perdana Menteri Souaré dan Diarra Camara, kepala Angkatan Darat, berdiri berdampingan dengan Somparé saat pengumuman dibacakan. Declaring 40 days of national mourning for Conté, Souaré menganjurkan rakyat "tenang dan menahan diri". Ia memerintahkan tentara untuk mengamankan perbatasan dan memelihara ketenangan di seluruh negara "demi menghormati kenangan terhadap almarhum pemimpin yang hebat". Pernyataan ini, yang dibacakan oleh Kapten Moussa Dadis Camara atas nama sebuah kelompok yang menyebut dirinya Dewan Nasional untuk Demokrasi dan Pembangunan (CNDD),
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Lansana_Conté

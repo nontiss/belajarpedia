@@ -1,0 +1,35 @@
+---
+title: Surat Izin Mengemudi Indonesia
+category: Surat izin mengemudi
+summary: Di Indonesia, surat izin mengemudi (SIM) merupakan bukti registrasi dan identifikasi yang diberikan oleh Korps Lalu Lintas Kepolisian Negara Republik Indonesia (Korlantas Polri) kepada seseorang yang telah memenuhi persyaratan administrasi,
+tags: surat izin mengemudi, administrasi kendaraan bermotor di indonesia, perizinan, surat, mengemudi
+---
+
+Di Indonesia, surat izin mengemudi (SIM) merupakan bukti registrasi dan identifikasi yang diberikan oleh Korps Lalu Lintas Kepolisian Negara Republik Indonesia (Korlantas Polri) kepada seseorang yang telah memenuhi persyaratan administrasi, sehat jasmani dan rohani, memahami peraturan lalu lintas, dan terampil mengemudikan kendaraan bermotor. Setiap orang yang mengemudikan kendaraan bermotor wajib memiliki SIM sesuai dengan jenis kendaraan bermotor yang dikemudikan. Orang yang kedapatan tidak membawa SIM saat berkendara dapat dikenakan tilang.
+Awalnya, jenis SIM hanya ada SIM A, B, dan C saja, sebelum kemudian diberlakukan aturan baru dengan dibuat SIM D dengan golongan D1 untuk penyandang cacat (disabilitas) roda empat, lalu golongan SIM C dibagi menjadi tiga menurut kapasitas mesin yang digunakan yaitu C, C1, dan C2.
+Perpanjangan SIM dilakukan setiap 5 tahun sekali dan tidak boleh diwakilkan. Menurut golongannya, ada 2 jenis SIM yang dapat diperpanjang melalui layanan daring. Salah satu pelayanan pemerintah untuk mempermudah perpanjangan SIM adalah SIM Keliling. SIM Keliling sebagai salah satu pelayanan jemput bola yang memudahkan masyarakat mengurus pajak 5 tahunan perpanjangan SIM khusus untuk SIM A dan C.
+## Klasifikasi
+Sesuai dengan Peraturan Kepolisian Negara Republik Indonesia No. 2 Tahun 2023 tentang Perubahan atas Peraturan Kepolisian Negara Republik Indonesia No. 5 Tahun 2021 tentang Penerbitan dan Penandaan Surat Izin Pengemudi, Surat Izin Mengemudi di Indonesia dapat diklasifikasikan dalam dua kategori: SIM Kendaraan Bermotor perseorangan (untuk kendaraan pribadi) dan SIM Kendaraan Bermotor Umum (untuk kendaraan umum), dengan penggolongan sebagai berikut:
+## Penerbitan dan administrasi
+## Satpas
+Satuan Penyelenggara Administrasi Surat Izin Mengemudi (Satpas) adalah unit pelaksana teknis yang dibentuk di lingkungan Korps Lalu Lintas Kepolisian Negara Republik Indonesia (Korlantas) pada tingkat kabupaten/kota, yang bertugas menyelenggarakan layanan administrasi SIM. Termasuk di dalamnya adalah mengatur proses pembuatan, ujian, perpanjangan, dan pencabutan SIM. Satpas tersedia secara statis (dilayani di bangunan tetap) maupun secara drive-thru (sebagai layanan SIM keliling). Selain Satpas, Korlantas juga mengembangkan aplikasi bernama Digital Korlantas, guna mempermudah administrasi SIM secara daring tanpa perlu ke Satpas.
+## Persyaratan administrasi
+Setiap pengemudi yang hendak mendapatkan SIM harus memiliki kompetensi mengemudi yang dapat diperoleh melalui pendidikan dan pelatihan atau belajar sendiri. Lembaga pendidikan dan pelatihan tersebut harus mendapatkan izin dan terakreditasi oleh pemerintah.
+Sejumlah dokumen yang diperlukan untuk administrasi SIM adalah Kartu Tanda Penduduk asli, surat keterangan sehat jasmani dan rohani, serta formulir pembuatan SIM yang dibayar sesuai tarif Penerimaan Negara Bukan Pajak menurut golongan SIM. Pada 2024, Korlantas juga menerapkan kartu BPJS/JKN sebagai persyaratan administrasi baru. Biaya asuransi senilai Rp30.000,00 terkadang dikenakan, meski keberadaannya tidaklah wajib. Apabila persyaratan administrasi terpenuhi, pendaftar dapat langsung mengikuti ujian tertulis (teori) dan praktik. Jika pendaftar lulus ujian, pendaftar menunggu antrean pengambilan foto biometrik, tanda tangan, dan sidik jari pada SIM hingga akhirnya berhasil tercetak. Untuk pendaftar yang pindah alamat SIM, pendaftar hanya diminta membawa KTP dengan alamat baru di Satpas lokasi tujuan.
+Per 1 Juni 2015, Korlantas Polri juga menyediakan aplikasi permohonan pembuatan dan perpanjangan SIM berbasis daring, tersentralisasi, dan terintegrasi yang disebut dengan OCI. Sistem ini memudahkan masyarakat untuk mengajukan penerbitan SIM baru atau perpanjangan tanpa terikat domisili berdasarkan KTP-nya, serta otomatis terintegrasi dengan basis data kependudukan dan catatan sipil Kemendagri. Dalam perkembangannya, perpanjangan SIM kemudian secara daring dikembangkan hingga muncul Digital Korlantas.
+! Persyaratan tambahan
+! Nilai PNBP
+!Baru
+!Perpanjangan
+## Ujian SIM
+Ujian SIM dibagi menjadi dua jenis, yakni ujian teori dan ujian praktik. Ujian teori memuat pengetahuan mengenai peraturan perundang-undangan di bidang lalu lintas, teknik dasar berkendara, cara mengemudi, etika berlalu lintas, serta upaya kedaruratan dan pertolongan pertama bila terjadi kecelakaan. Sementara itu, pada SIM umum juga menambahkan materi mengenai pelayanan transportasi umum, fasilitas umum, tata cara menaikturunkan penumpang dan barang, serta teknik pengoperasian kendaraan dan peralatan keamanan. Sebelumnya, ujian ini diselenggarakan berbasis kertas, dan kini berbasis komputer. Apabila pendaftar lulus ujian teori, berikutnya pendaftar menjalani ujian praktik.
+- Ujian praktik SIM A meliputi menjalankan kendaraan maju dan mundur saat menyusuri jalan sempit, zig-zag, parkir paralel dan seri, serta uji mengemudikan kendaraan dan berhenti di tanjakan/turunan.
+- Ujian praktik SIM C sebelum 2023 meliputi zig-zag, berbalik arah, dan angka 8. Per 2023, ujian SIM C diubah menjadi berjalan cepat lalu berhenti di depan APILL, putar arah, huruf S, tikungan tajam, dan reaksi menghindar. Tambahannya lagi, lebar lintasan diubah menjadi 2,5 kali lebar kendaraan.
+Ujian praktik, terutama SIM C, banyak dikritik karena banyak di antara pendaftar yang tidak lulus akibat gagal menyelesaikan jalur yang dianggap mirip akrobat ekstrem (misalnya keluar dari garis batas atau menabrak patok pembatas). Akibatnya, banyak di antara pendaftar memilih untuk "nembak" atau mendaftar SIM melalui calo agar dapat memperoleh SIM untuk berkendara. Korlantas mengubah alur administrasi SIM dengan mengubah materi ujian untuk SIM C. Dengan pengubahan materi ujian ini, Korlantas mengharapkan ujian SIM C semakin fleksibel serta mudah dilaksanakan oleh pendaftar sehingga potensi untuk "nembak" dapat ditekan. Dengan diterapkannya sistem baru ini, SIM tidak dapat tercetak jika pendaftar belum lulus ujian.
+## Sanksi
+Indonesia menerapkan sistem poin untuk menilang setiap pengguna jalan yang melakukan pelanggaran lalu lintas. Umumnya proses penilangan dilakukan saat terjadi razia lalu lintas, atau melalui perilaku pengendara yang terekam pada kamera tilang elektronik (ETLE). Namun, pelanggaran yang berhubungan dengan membawa SIM dan STNK hanya dapat diketahui saat razia lalu lintas, dan tidak dapat dilakukan menggunakan ETLE.
+!Pelanggaran
+!Pidana kurungan/penjara
+!Denda paling banyak
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Surat_Izin_Mengemudi_Indonesia
