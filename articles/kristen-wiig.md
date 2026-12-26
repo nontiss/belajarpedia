@@ -1,0 +1,26 @@
+---
+title: Kristen Wiig
+category: Aktris dari New York
+summary: Kristen Carroll Wiig ( ; ) adalah seorang aktris, komedian, penulis skenario, dan produser Amerika Serikat.
+tags: aktris dari new york, pemeran amerika serikat, produser film amerika serikat, kristen
+---
+
+Kristen Carroll Wiig ( ; ) adalah seorang aktris, komedian, penulis skenario, dan produser Amerika Serikat. Pertama kali meraih kesuksesan sebagai pemain bersama grup komedi Los Angeles The Groundlings, Wiig meraih ketenaran di akhir tahun 2000-an berkat perannya selama tujuh musim di serial komedi sketsa NBC Saturday Night Live ( SNL ) dari tahun 2005 hingga 2012.
+Selama masa jabatannya di SNL, Wiig menerima empat nominasi untuk Primetime Emmy Award untuk Aktris Pendukung Terbaik dalam Serial Komedi. Dia juga mengambil peran pendukung dalam film-film komedi Knocked Up (2007) dan Paul (2011), dan ikut menulis serta membintangi Bridesmaids (2011), yang sukses secara kritis dan komersial. Film tersebut membuatnya mendapatkan nominasi untuk Golden Globe Award untuk Aktris Terbaik dan Academy Award untuk Skenario Asli Terbaik.
+Setelah meninggalkan Saturday Night Live , Wiig muncul dalam film-film The Secret Life of Walter Mitty (2013), The Skeleton Twins (2014), The Diary of a Teenage Girl (2015), The Martian (2015), Ghostbusters (2016), Downsizing (2017), Mother! (2017), dan Wonder Woman 1984 (2020). Dia juga mengisi suara karakter dalam film animasi Ice Age: Dawn of the Dinosaurs (2009), seri film How to Train Your Dragon (2010–2019), dan Despicable Me (2010–sekarang), dan Sausage Party (2016). Wiig dinominasikan untuk Primetime Emmy Award untuk Aktris Utama Terbaik atas perannya dalam miniseri komedi The Spoils of Babylon (2014) dan untuk Primetime Emmy Award untuk Aktris Utama Terbaik dalam Serial Komedi atas perannya dalam serial komedi-drama Palm Royale (2024). Time menobatkan Wiig sebagai salah satu 100 orang paling berpengaruh di dunia baik pada tahun 2012 maupun 2025.
+## Kehidupan awal
+Wiig lahir di Canandaigua, New York, putri dari Laurie J. (née Johnston), seorang seniman, dan Jon J. Wiig, yang mengelola sebuah penginapan di Western New York. Ayahnya berdarah Norwegia dan Irlandia, sedangkan ibunya memiliki darah Inggris dan Skotlandia. Nama Wiig berasal dari nama sebuah wilayah di Sogn og Fjordane, Norwegia. Wiig dan keluarganya pindah ke Lancaster, Pennsylvania, saat berusia tiga tahun dan bersekolah di Nitrauer Elementary School. Ia kemudian pindah ke New York dan lulus dari Brighton High School. Setelah itu, Wiig melanjutkan pendidikannya ke Universitas Arizona dengan jurusan seni. Kuliahnnya tidak selesai dan ia pindah ke Los Angeles dan bergabung dengan The Groundlings setelah sempat bekerja serabutan untuk menghidupi dirinya. Pada tahun 2003, ia tampil dalam acara Spike TV, The Joe Schmo Show dengan berperan sebagai seorang konselor pernikahan bernama Dr. Pat Dalam acara tersebut, ia memerankan beberapa karakter, termasuk Penelope, seorang pencari perhatian neurotik; Kat, anggota grup duo Garth and Kat; dan Shanna, seorang wanita seksi bermulut tajam. Ia juga memerankan beberapa karakter dik ehidupan nyata seperti Björk, Suze Orman, Lana Del Rey, Kathie Lee Gifford, Elisabeth Hasselbeck, Drew Barrymore, Taylor Swift, Liza Minnelli, Christine O'Donnell, Nancy Pelosi, Anggota Kongres Michele Bachmann, dan sosialita Kris Jenner.
+Wiig dinominasikan untuk kategori Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series atas perannya dalam Saturday Night Live pada tahun 2009, 2010, 2011, dan 2012. Peran Wiig dalam Saturday Night Live berakhir pada Musim 37, Episode 22, yang ditayangkan pada tanggal 19 Mei 2012.
+## Film
+Wiig bermain dalam film komedi tahun 2007 yang disutradarai oleh Judd Apatow berjudul Knocked Up . Setelah itu, ia tampil dalam sejumlah film seperti Walk Hard , Ghost Town , Adventureland , Extract , dan Whip It . Wiig juga mendapatkan peran utama dalam film Paul dengan berperan sebagai Ruth Buggs, serta sebagai guru yoga dalam Forgetting Sarah Marshall . Pada tahun 2010, ia membintangi film MacGruber , film animasi Despicable Me dan Despicable Me 2 , serta All Good Things .
+Pada tahun 2011, ia membintangi film Bridesmaids , sekaligus ikut menulis skenario bersama rekannya sesama anggota Groundlings, Annie Mumolo. Film ini diproduksi oleh Universal Pictures dan dirilis pada tanggal 13 Mei 2011. Film ini sukses, baik secara komersial ataupun kritik, menghantarkannya sebagai penerima nominasi Aktris Komedi atau Musikal Terbaik dalam ajang Golden Globe Awards ke-69. Film ini juga meraih nominasi Oscar untuk kategori Skenario Asli Terbaik dan Aktris Pendukung Terbaik. Film ini sendiri berhasil meraup pendapatan lebih dari $280 juta di seluruh dunia.
+## Kehidupan pribadi
+Wiig menikah dengan aktor Hayes Hargrove dari tahun 2005 hingga 2009. Pada tahun 2011, ia dilaporkan telah berkencan dengan pemain drum The Strokes, Fabrizio Moretti, tetapi hubungan ini berakhir pada tahun 2013.
+## Filmografi
+## Film
+## Televisi
+## Penghargaan dan nominasi
+- Ia dinobatkan sebagai salah satu Selebriti Vegetarian Terseksi PETA pada tahun 2011.
+- Ia masuk daftar 100 Tokoh Paling Berpengaruh di Dunia majalah Time pada tahun 2012.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kristen_Wiig

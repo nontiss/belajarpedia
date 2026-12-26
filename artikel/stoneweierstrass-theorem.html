@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stone–Weierstrass theorem - BelajarPedia</title>
+<meta name="description" content="In mathematical analysis, the Weierstrass approximation theorem states that every continuous function defined on a closed interval can be uniformly approximated as closely as desired by a polynomial function.">
+<meta property="og:description" content="In mathematical analysis, the Weierstrass approximation theorem states that every continuous function defined on a closed interval can be uniformly approximated as closely as desired by a polynomial function.">
+<meta property="og:title" content="Stone–Weierstrass theorem - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/stoneweierstrass-theorem.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/stoneweierstrass-theorem.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">In mathematical analysis, the Weierstrass approximation theorem states that every continuous function defined on a closed interval can be uniformly approximated as closely as desired by a polynomial function.</p><p>In mathematical analysis, the Weierstrass approximation theorem states that every continuous function defined on a closed interval can be uniformly approximated as closely as desired by a polynomial function. Because polynomials are among the simplest functions, and because computers can directly evaluate polynomials, this theorem has both practical and theoretical relevance, especially in polynomial interpolation. The original version of this result was established by Karl Weierstrass in using the Weierstrass transform.</p>
+<p>Marshall H. Stone considerably generalized the theorem and simplified the proof. His result is known as the Stone–Weierstrass theorem . The Stone–Weierstrass theorem generalizes the Weierstrass approximation theorem in two directions: instead of the real interval , an arbitrary compact Hausdorff space is considered, and instead of the algebra of polynomial functions, a variety of other families of continuous functions on are shown to suffice, as is detailed below. The Stone–Weierstrass theorem is a vital result in the study of the algebra of continuous functions on a compact Hausdorff space.</p>
+<p>Further, there is a generalization of the Stone–Weierstrass theorem to noncompact Tychonoff spaces, namely, any continuous function on a Tychonoff space is approximated uniformly on compact sets by algebras of the type appearing in the Stone–Weierstrass theorem and described below.</p>
+<p>A different generalization of Weierstrass&#x27; original theorem is Mergelyan&#x27;s theorem, which generalizes it to functions defined on certain subsets of the complex plane.</p>
+<h2>Weierstrass approximation theorem</h2>
+<p>The statement of the approximation theorem as originally discovered by Weierstrass is as follows:</p>
+<p>The page for Bernstein polynomials outlines a constructive proof of the above theorem.</p>
+<h2>Degree of approximation</h2>
+<p>For differentiable functions, Jackson&#x27;s inequality bounds the error of approximations by polynomials of a given degree: if has a continuous k-th derivative, then for every there exists a polynomial of degree at most such that .</p>
+<p>However, if is merely continuous, the convergence of the approximations can be arbitrarily slow in the following sense: for any sequence of positive real numbers decreasing to 0 there exists a function such that for every polynomial of degree at most .</p>
+<h2>Applications</h2>
+<p>As a consequence of the Weierstrass approximation theorem, one can show that the space is separable: the polynomial functions are dense, and each polynomial function can be uniformly approximated by one with rational coefficients; there are only countably many polynomials with rational coefficients. Since is metrizable and separable it follows that has cardinality at most . (Remark: This cardinality result also follows from the fact that a continuous function on the reals is uniquely determined by its restriction to the rationals.)</p>
+<h2>Stone–Weierstrass theorem, real version</h2>
+<p>The set of continuous real-valued functions on , together with the supremum norm is a Banach algebra, (that is, an associative algebra and a Banach space such that for all ). The set of all polynomial functions forms a subalgebra of (that is, a vector subspace of that is closed under multiplication of functions), and the content of the Weierstrass approximation theorem is that this subalgebra is dense in .</p>
+<p>Stone starts with an arbitrary compact Hausdorff space and considers the algebra of real-valued continuous functions on , with the topology induced by the supremum norm. He wants to find subalgebras of which are dense. It turns out that the crucial property that a subalgebra must satisfy is that it separates points : a set of functions defined on is said to separate points if, for every two different points and in there exists a function in with . Now we may state:</p>
+<p>This implies Weierstrass&#x27; original statement since the polynomials on form a subalgebra of which contains the constants and separates points.</p>
+<h2>Locally compact version</h2>
+<p>A version of the Stone–Weierstrass theorem is also true when is only locally compact. Let be the space of real-valued continuous functions on that vanish at infinity; that is, a continuous function is in if, for every , there exists a compact set such that on . Again, is a Banach algebra with the supremum norm. A subalgebra of is said to vanish nowhere if not all of the elements of simultaneously vanish at a point; that is, for every in , there is some in such that . The theorem generalizes as follows:</p>
+<p>This version clearly implies the previous version in the case when is compact, since in that case . There are also more general versions of the Stone–Weierstrass theorem that weaken the assumption of local compactness.</p>
+<h2>Applications</h2>
+<p>The Stone–Weierstrass theorem can be used to prove the following two statements, which go beyond Weierstrass&#x27;s result.</p>
+<ul><li>If is a continuous real-valued function defined on the set and , then there exists a polynomial function in two variables such that for all in and in .</li><li>If and are two compact Hausdorff spaces and is a continuous function, then for every there exist and continuous functions on and continuous functions on such that .</li></ul>
+<h2>Stone–Weierstrass theorem, complex version</h2>
+<p>Slightly more general is the following theorem, where we consider the algebra of complex-valued continuous functions on the compact space , again with the topology of uniform convergence. This is a C*-algebra with the *-operation given by pointwise complex conjugation.</p>
+<p>The complex unital *-algebra generated by consists of all those functions that can be obtained from the elements of by throwing in the constant function and adding them, multiplying them, conjugating them, or multiplying them with complex scalars, and repeating finitely many times.</p>
+<p>This theorem implies the real version, because if a net of complex-valued functions uniformly approximates a given function, , then the real parts of those functions uniformly approximate the real part of that function, , and because for real subsets, taking the real parts of the generated complex unital (selfadjoint) algebra agrees with the generated real unital algebra generated.</p>
+<p>As in the real case, an analog of this theorem is true for locally compact Hausdorff spaces.</p>
+<p>The following is an application of this complex version.</p>
+<ul><li>Fourier series: The set of linear combinations of functions is dense in , where we identify the endpoints of the interval to obtain a circle. An important consequence of this is that the are an orthonormal basis of the space of square-integrable functions on .</li></ul>
+<h2>Stone–Weierstrass theorem, quaternion version</h2>
+<p>Following , consider the algebra of quaternion-valued continuous functions on the compact space , again with the topology of uniform convergence.</p>
+<p>If a quaternion is written in the form</p>
+<ul><li>its scalar part is the real number .</li></ul>
+<p>Likewise</p>
+<ul><li>the scalar part of is which is the real number .</li><li>the scalar part of is which is the real number .</li><li>the scalar part of is which is the real number .</li></ul>
+<p>Then we may state:</p>
+<h2>Stone–Weierstrass theorem, C*-algebra version</h2>
+<p>The space of complex-valued continuous functions on a compact Hausdorff space i.e. is the canonical example of a unital commutative C*-algebra . The space X may be viewed as the space of pure states on , with the weak-* topology. Following the above cue, a non-commutative extension of the Stone–Weierstrass theorem, which remains unsolved, is as follows:</p>
+<p>In 1960, Jim Glimm proved a weaker version of the above conjecture.</p>
+<h2>Lattice versions</h2>
+<p>Let be a compact Hausdorff space. Stone&#x27;s original proof of the theorem used the idea of lattices in . A subset of is called a lattice if for any two elements , the functions also belong to . The lattice version of the Stone–Weierstrass theorem states:</p>
+<p>The above versions of Stone–Weierstrass can be proven from this version once one realizes that the lattice property can also be formulated using the absolute value which in turn can be approximated by polynomials in . A variant of the theorem applies to linear subspaces of closed under max:</p>
+<p>More precise information is available:</p>
+<ul><li>Suppose is a compact Hausdorff space with at least two points and is a lattice in . The function belongs to the closure of if and only if for each pair of distinct points x and y in and for each there exists some for which and .</li></ul>
+<h2>Bishop&#x27;s theorem</h2>
+<p>Another generalization of the Stone–Weierstrass theorem is due to Errett Bishop. Bishop&#x27;s theorem is as follows:</p>
+<p>gives a short proof of Bishop&#x27;s theorem using the Krein–Milman theorem in an essential way, as well as the Hahn–Banach theorem: the process of . See also .</p>
+<h2>Nachbin&#x27;s theorem</h2>
+<p>Nachbin&#x27;s theorem gives an analog for Stone–Weierstrass theorem for algebras of complex valued smooth functions on a smooth manifold. Nachbin&#x27;s theorem is as follows:</p>
+<h2>Editorial history</h2>
+<p>In 1885 it was also published in an English version of the paper whose title was On the possibility of giving an analytic representation to an arbitrary function of real variable .</p>
+<h2>Historical works</h2>
+<p>The historical publication of Weierstrass (in German language) is freely available from the digital online archive of the Berlin Brandenburgische Akademie der Wissenschaften :</p>
+<ul><li>K. Weierstrass (1885). Über die analytische Darstellbarkeit sogenannter willkürlicher Functionen einer reellen Veränderlichen. Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin , 1885 (II). Erste Mitteilung (part 1) pp. 633–639, Zweite Mitteilung (part 2) pp. 789–805.</li></ul>
+<p>Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Stone–Weierstrass_theorem</p>
+</main>
+</body>
+</html>

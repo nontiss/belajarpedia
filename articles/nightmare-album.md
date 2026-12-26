@@ -1,0 +1,17 @@
+---
+title: Nightmare (album)
+category: Album tahun 2010
+summary: Nightmare adalah album kelima dari band asal Amerika Serikat, Avenged Sevenfold. Album ini dirilis tanggal 27 Juli 2010.
+tags: album tahun 2010, nightmare, album
+---
+
+Nightmare adalah album kelima dari band asal Amerika Serikat, Avenged Sevenfold. Album ini dirilis tanggal 27 Juli 2010. Album ini merupakan album pertama yang direkam tanpa kehadiran dari Jimmy "The Rev" Sullivan karena kematiannya pada bulan Desember 2009. Walaupun demikian, The Rev menulis bagian-bagian lagu dari album ini termasuk riff gitar, melodi gitar, dan menulis pattern pada drum di lagu, Buried Alive, So Far Away, Nightmare, Save Me, Welcome To The Family, Victim, Fiction, Rev juga memainkan Drum versi demonya pada kit elektronik di lagu, Buried Alive, Save Me, Nightmare, Welcome To The Family, Victim, Fiction, So Far Away. selain itu The Rev juga menjadi vokal utama dan juga backing vokal pada album ini di beberapa lagu seperti Buried Alive, Nightmare, Welcome To The Family, Fiction, Save Me. Mike Portnoy, menjadi pengganti The Rev yang sementara bekerja sebagai drummer di album ini dan mengikuti semua tur Avenged Sevenfold, karena Dream Theater tidak melakukan tur. Dan setelah kepergian Mike Portnoy, Avenged Sevenfold telah mencari pengganti Mike Portnoy, yaitu Arin Ilejay. Album ini mendapat sertifikat Gold dari RIAA. Album ini telah terjual sebanyak 766.000 di Amerika Serikat.
+__TOC__
+## Rekaman Album
+Pada bulan Januari 2009, M. Shadows menegaskan bahwa band ini menulis tindak lanjut self-titled, album keempat mereka dalam bulan-bulan mendatang. Mereka juga mengumumkan bahwa mereka akan bermain di Rock on the Range, dari 16-17 Mei 2009. Pada tanggal 16 April mereka melakukan versi Guns N' Roses "It's So Easy" di atas panggung dengan Slash, di Nokia Theater di Los Angeles. M. Shadows adalah vokal pada album solo Slash di lagu "Nothing to Say".
+Mereka mengumumkan bahwa mereka berencana untuk mulai menulis pada bulan Juni 2009 dan rekaman pada bulan Oktober 2009. M. Shadows juga mengatakan dalam sebuah wawancara dengan Loveline bahwa rekaman berikutnya akan menjadi Heavy Metal yang lebih tradisional, catatan rock lebih berorientasi, karena catatan self-titled sangat eksperimental. Dia juga mengatakan akan fitur yang lebih progresif, lagu-lagu lama dan akan menjadi "rekaman terbesar Avenged Sevenfold." Selain itu, ia mengatakan bahwa mereka mungkin berpikir tentang sebuah catatan konsep. Pada tanggal 15 Juli 2009, website mereka dan profil MySpace telah diperbarui dengan pernyataan dari M. Shadows menyiratkan yang bekerja pada album berikutnya telah dimulai dan mereka masih "melemparkan ide-ide". Pembaruan itu pada hari yang sama bahwa Waking the Fallen mendapat Gold di Amerika.
+Pada tanggal 5 November 2009, Zacky Vengeance memposting pesan di website resmi menyatakan bahwa mereka telah kembali dari tur mereka dan segera mulai berfokus pada membentuk tim produksi untuk mulai merekam album.
+Pada tanggal 24 Desember 2009 ia mengumumkan bahwa Avenged Sevenfold telah datang di tempat kedua di Atas Ultimate Guitar's Top Ten Bands on Decade, kehilangan tempat teratas untuk Metallica. The 31 Desember 2009 edisi Kerrang! majalah termasuk wawancara dengan M. Shadows, di mana Shadows dinyatakan sebagai berikut mengenai album ini,..
+## Daftar lagu
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Nightmare_(album)

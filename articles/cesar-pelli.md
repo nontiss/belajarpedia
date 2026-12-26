@@ -1,0 +1,17 @@
+---
+title: César Pelli
+category: Meninggal usia 92
+summary: César Pelli ( ) adalah seorang arsitek Argentina-Amerika yang merancang beberapa bangunan tertinggi di dunia dan markah tanah kota besar lainnya.
+tags: meninggal usia 92, arsitek amerika serikat, pelli
+---
+
+César Pelli ( ) adalah seorang arsitek Argentina-Amerika yang merancang beberapa bangunan tertinggi di dunia dan markah tanah kota besar lainnya. Beberapa kontribusinya yang paling menonjol di antaranya adalah Menara Kembar Petronas di Kuala Lumpur dan World Financial Center di Kota New York. Institut Arsitek Amerika menempatkannya sebagai salah satu dari sepuluh arsitek Amerika paling berpengaruh yang masih hidup pada tahun 1991 dan memberinya Medali Emas AIA pada tahun 1995. Pada tahun 2008, Dewan Bangunan Tinggi dan Hunian Kota memberinya Penghargaan Prestasi Seumur Hidup Lynn S. Beedle.
+## Kehidupan awal dan pendidikan
+Pelli lahir pada 12 Oktober 1926 di San Miguel de Tucumán, Argentina. Pelli mempelajari arsitektur di Universitas Nasional Tucumán. Dia lulus pada tahun 1949, setelah itu dia merancang proyek perumahan murah. Pada tahun 1952, ia melanjutkan pendidikan di Sekolah Arsitektur Universitas Illinois di Amerika Serikat untuk studi lanjutan dalam arsitektur, dan menerima gelar Master of Science dalam bidang Arsitektur pada tahun 1954.
+## Karier
+## Tahun-tahun awal
+Pada tahun 1952, Pelli pindah ke Amerika Serikat bersama istrinya, Diana Balmori (1932-2016), dan menjadi warga negara Amerika yang dinaturalisasi pada tahun 1964. Saat bersama Eero, ia bekerja di terminal TWA di Bandara Internasional John F. Kennedy
+Pada tahun 1964, ia menjadi direktur desain di Daniel, Mann, Johnson dan Mendenhall di Los Angeles. Pada tahun 1965, Pelli merancang Sunset Mountain Park Urban Nucleus (proyek yang tidak dibangun). Pelli merancang bangunan tengara pertamanya yakni Pacific Design Center di Hollywood Barat, California, yang selesai tahun 1975 dan dikenal oleh penduduk setempat sebagai "Paus Biru". Kedutaan Besar Amerika Serikat di Tokyo, Jepang, juga dirancang oleh Pelli pada tahun 1972 dan selesai pada tahun 1975. Pelli juga pernah menjadi pengajar dalam program arsitektur di UCLA. Pada tahun 2005, Pelli dianugerahi Distinguished Leadership Award dari Yayasan Arsitektur Connecticut.
+Bangunan yang dirancang oleh Pelli selama periode ini ditandai dengan eksperimen lebih lanjut dengan berbagai bahan (baja tahan karat yang paling menonjol) dan evolusinya tentang gedung pencakar langit. One Canada Square di Canary Wharf, London (dibuka tahun 1991); Plaza Tower di Costa Mesa, California (selesai 1991); dan Kantor Pusat NTT di Tokyo (selesai 1995) merupakan proyek pendahuluan tengara yang dirancang Pelli sebelum Kuala Lumpur, Malaysia. Menara Kembar Petronas adalah bangunan tertinggi di dunia sampai 2004. Tahun itu, Pelli menerima Penghargaan Aga Khan untuk Arsitektur atas desain Menara Kembar Petronas. Desain Pelli untuk Museum Seni Nasional di Osaka, Jepang, selesai tahun 2005, tahun yang sama perusahaan Pelli mengubah namanya menjadi Pelli Clarke Pelli Architects untuk mencerminkan peran yang tumbuh dari Fred W. Clarke dan putranya Rafael Pelli. di rumahnya di New Haven, Connecticut. Tidak ada alasan yang diberikan mengenai penyebab kematiannya. Pada saat itu, Perdana Menteri Malaysia Mahathir Mohamad turut menyampaikan rasa dukanya atas wafatnya Pelli.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/César_Pelli

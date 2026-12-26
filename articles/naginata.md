@@ -1,0 +1,16 @@
+---
+title: Naginata
+category: Pedang
+summary: Naginata (なぎなた, 薙刀) adalah salah satu dari beberapa senjata ( nihontō ) di Jepang. Naginata awalnya digunakan oleh para samurai kelas feodal Jepang, serta prajurit ashigaru dan Sohei.
+tags: pedang, jepang, senjata tajam, naginata
+---
+
+Naginata (なぎなた, 薙刀) adalah salah satu dari beberapa senjata ( nihontō ) di Jepang. Naginata awalnya digunakan oleh para samurai kelas feodal Jepang, serta prajurit ashigaru dan Sohei.
+## Deskripsi
+Sebuah naginata terdiri atas batang kayu dengan mata pisau melengkung di ujungnya, itu mirip dengan guan dao dari Tiongkok. Atau di Eropa disebut glaive . Naginata memiliki bagian pedang seperti tsuba antara pisau dan poros ketika dipasang dalam koshirae. ukuran Naginata 30 cm sampai 60 cm dan ditempa dalam cara yang sama seperti pedang tradisional Jepang. Pisau memiliki bagian panjang (nakago) yang dimasukkan ke dalam poros Nagaye atau Ebu.
+## Sejarah
+Naginata mungkin ada dari yang sebelumnya disebut Hoko Yari dan mungkin dipengaruhi Guan Dao dari China. Sulit untuk dijelaskan kapan Naginata itu pertama kali muncul. Meskipun sering diklaim yang menciptakan adalah Sohei pada Zaman Nara. Bukti fisik menyebutkan bahwa naginata berasal dari pertengahan Zaman Kamakura. dan sumber-sumber sastra sebelumnya yang rancu. Dan paling kuat sumber yang jelas sampai saat ini naginata berasal dari tahun 1146 di akhir Zaman Heian . Dengan menunjukkan bahwa senjata itu mungkin memang pernah ada. Sebelumnya melalui sumber-sumber dari abad ke-12 menyebut "pedang panjang" bahwa sementara istilah abad pertengahan umum atau sejenis untuk naginata , bisa juga hanya akan mengacu pada pedang tradisional, satu sumber menjelaskan naginata yang ditarik dengan Nuku , umumnya terkait dengan pedang, bukan hazusu .
+Selama Perang Gempei pada tahun (1180-1185), di mana klan Taira melawan Minamoto no Yoritomo dari klan Minamoto, naginata naik ke posisi peringkat yang sangat tinggi, dan dianggap sebagai senjata yang sangat efektif oleh prajurit.
+Di Zaman Edo, naginata menjadi kurang berguna untuk pria di medan perang, naginata menjadi simbol status sosial perempuan dari kelas samurai. Meskipun mereka tidak biasanya berjuang sebagai tentara normal, perempuan dari kelas samurai diharapkan mampu menjaga rumah mereka sementara suami mereka pergi berperang. Naginata dianggap sebagai salah satu senjata yang paling cocok untuk wanita, karena memungkinkan seorang wanita untuk menjaga lawan pada jarak tertentu, di mana setiap kelebihan tinggi, berat, dan kekuatan tubuh bagian atas akan berkurang. Sebuah contoh yang sangat baik tentang peran perempuan dalam masyarakat dan kebudayaan Jepang bela diri adalah Itagaki, yang, terkenal karena keterampilan naginata nya, memimpin pasukan yang berjumlah 3.000 prajurit yang ditempatkan di benteng Toeizakayama. Sepuluh ribu pasukan klan Hōjō dikirim untuk mengambil benteng, dan Itagaki memimpin pasukannya keluar dari benteng, membunuh sejumlah besar para penyerang sebelum menguasai. Karena pengaruh kebaratan, setelah Restorasi Meiji nilai yang dirasakan dari seni bela diri, para naginata juga mengalami penurunan.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Naginata

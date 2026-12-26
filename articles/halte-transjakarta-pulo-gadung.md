@@ -1,0 +1,22 @@
+---
+title: Halte Transjakarta Pulo Gadung
+category: Koridor 2 Transjakarta
+summary: Halte Transjakarta Pulo Gadung adalah sebuah halte bus Transjakarta yang terletak di Terminal Pulogadung, Pulogadung, Jakarta Timur. Halte ini menjadi terminus Koridor 2 ke arah dan Koridor 4 ke arah yang keduanya membentang ke arah barat.
+tags: koridor 2 transjakarta, koridor 4 transjakarta, halte transjakarta di jakarta timur, halte, transjakarta
+---
+
+Halte Transjakarta Pulo Gadung adalah sebuah halte bus Transjakarta yang terletak di Terminal Pulogadung, Pulogadung, Jakarta Timur. Halte ini menjadi terminus Koridor 2 ke arah dan Koridor 4 ke arah yang keduanya membentang ke arah barat. Terdapat fasilitas pusat informasi ( information center ) di halte ini yang menyediakan layanan informasi terkait rute, layanan disabilitas, laporan kehilangan barang, hingga pengajuan permohonan Kartu Layanan Gratis (KLG) dan Pin Perista (Pelanggan Prioritas Transjakarta).
+## Sejarah
+Sebelumnya Halte Pulo Gadung terdiri atas 2 halte yang berbeda, terdiri atas Halte Pulogadung 1 di sisi timur yang melayani Koridor 2 dan Halte Pulogadung 2 yang melayani Koridor 4 di sisi barat. Kedua halte ini memiliki posisi berpotongan tegak lurus satu sama lain untuk mengakomodasi lahan yang tersedia di dalam Terminal Pulo Gadung. Meskipun Koridor 4 belum beroperasi saat Koridor 2 dioperasikan, kedua bangunan halte tersebut selesai dibangun secara bersamaan.
+Halte Pulogadung 1 memiliki ukuran yang luas yang dikhususkan untuk penaikan bus Transjakarta. Halte Pulogadung 1 memiliki 5 pintu dermaga pada peron sisinya, dengan 3 peron paling timur yang aktif melayani penumpang baik untuk bus berpintu 2 maupun 3. Halte Pulogadung 2 memiliki 2 pintu dermaga dengan uasyang tidak sebesar Halte Pulogadung 1. Akses menuju kedua koridor pun saling terpisah dan hanya terhubung melalui kanopi di area bebas, sehingga penumpang yang akan transfer menuju koridor lain harus keluar ( tapping-out ) dari salah satu halte terlebih dahulu. Penurunan penumpang di kedua koridor yang bertujuan akhir di sini dilakukan di Halte Pulogadung 2, yakni pada peron terbuka khusus untuk penurunan dan terpisah dari peron penaikan Halte Pulogadung 2.
+Pada 6 September 2022 sebelum digabung, Halte Pulogadung 1 dan Halte Pulogadung 2 tidak beroperasi untuk sementara waktu dalam rangka revitalisasi halte Transjakarta bersama dengan Halte Bali Mester, Halte Kalideres, dan Halte Simpang Pramuka. Penumpang Transjakarta diarahkan untuk menggunakan Halte Bermis dengan rute 4ST yang melayani Pulogadung—Bermis selama proses revitalisasi sedang berjalan. Barulah hingga 18 April 2023, Halte Pulogadung 1 melaksanakan uji coba berpelanggan bersamaan dengan halte Pulogadung 2. Kedua halte yang baru tersebut kini menyatu dengan nama Pulo Gadung . Dengan beroperasinya kedua halte ini, rute revitalisasi halte 4ST pun ditiadakan.
+## Bangunan dan tata letak
+Halte ini merupakan hasil revitalisasi yang menggabungkan Halte Pulogadung 1 yang melayani Koridor 2 dengan Halte Pulogadung 2 yang melayani Koridor 4 sehingga penumpang yang transit antar kedua koridor tidak perlu keluar area berbayar dan membayar lagi. Mempertahankan desain berpotongan tegak lurus dengan menggabungkan kedua bangunan halte, memberikan kesan struktur halte yang membentuk huruf L. Akses masuk dan keluar dipertahankan di sisi depan dan belakang halte melalui rampa yang ramah bagi pengguna disabilitas.
+Bagian timur arah Monumen Nasional terdiri atas 6 dermaga dengan pintu D, E, dan F diutamakan untuk penaikan bus Koridor 2. Bagian barat arah Galunggung juga terdiri atas 6 dermaga, dengan pintu A, B, dan C untuk bus Koridor 4 serta pintu D, E, dan F dikhususkan untuk penurunan semua rute di halte ini, yang kini juga menjadi satu peron dari yang sebelumnya terpisah. Fasilitas toilet dan musala tersedia pada sisi timur halte.
+Berikut merupakan peta tata letak layanan rute koridor/BRT di Halte Pulo Gadung per 23 November 2024 :
+## Layanan bus kota non-BRT
+Berikut merupakan daftar layanan bus kota Transjakarta non-BRT yang tersedia baik di dalam maupun di sekitar Halte Pulo Gadung per 10 Juli 2025 :
+Catatan: Rute PRJ3 beroperasi selama Pekan Raya Jakarta ( Jakarta Fair ) berlangsung atau kegiatan lain di Jakarta International Expo yang didukung oleh Transjakarta.
+## Galeri
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Halte_Transjakarta_Pulo_Gadung

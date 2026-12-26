@@ -1,6 +1,6 @@
 # BelajarPedia
 
-Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel bersih 10007 artikel untuk training AI. Halaman dataset: https://nontiss.github.io/belajarpedia/dataset.html
+Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel bersih 12007 artikel untuk training AI. Halaman dataset: https://nontiss.github.io/belajarpedia/dataset.html
 
 ## Dataset
 - Batch 1: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/dataset.jsonl (15914487 byte (15.2 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/manifest.json
@@ -13,19 +13,21 @@ Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel
 - Batch 8: 1001 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch8/dataset.jsonl (11356954 byte (10.8 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch8/manifest.json
 - Batch 9: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch9/dataset.jsonl (14336582 byte (13.7 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch9/manifest.json
 - Batch 10: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch10/dataset.jsonl (12476448 byte (11.9 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch10/manifest.json
-- Artikel awal pemilik wiki: 6 artikel (halaman artikel sudah tayang; file JSONL batch berisi 10001 artikel)
+- Batch 11: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch11/dataset.jsonl (14798932 byte (14.1 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch11/manifest.json
+- Batch 12: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch12/dataset.jsonl (13494563 byte (12.9 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch12/manifest.json
+- Artikel awal pemilik wiki: 6 artikel (halaman artikel sudah tayang; file JSONL batch berisi 12001 artikel)
 
 ## Isi per sumber dan lisensi
 - Aplikasi Wiki latihan AI milik pemilik - milik pemilik: 5 artikel
 - Project Gutenberg - domain publik: 532 artikel
 - kirim_publik: 1 artikel
-- Wikibuku Indonesia - CC BY-SA 4.0: 254 artikel
+- Wikibuku Indonesia - CC BY-SA 4.0: 294 artikel
 - Wikibooks Inggris - CC BY-SA 4.0: 60 artikel
-- Wikipedia Inggris - CC BY-SA 4.0: 1331 artikel
-- Wikipedia Bahasa Indonesia - CC BY-SA 4.0: 6621 artikel
+- Wikipedia Inggris - CC BY-SA 4.0: 1731 artikel
+- Wikipedia Bahasa Indonesia - CC BY-SA 4.0: 7801 artikel
 - Wikikutip Indonesia - CC BY-SA 4.0: 32 artikel
 - Wikisource Indonesia / buku terbuka - CC BY-SA 4.0: 435 artikel
-- Wikisource Inggris / buku terbuka - CC BY-SA 4.0: 660 artikel
+- Wikisource Inggris / buku terbuka - CC BY-SA 4.0: 1040 artikel
 - Wikivoyage Indonesia - CC BY-SA 4.0: 70 artikel
 
 ## Kualitas: bersih teknis vs benar fakta
@@ -44,11 +46,11 @@ Satu baris JSON per artikel dengan field id, title, text, source, source_type, s
 - Standard Ebooks EPUB: tidak diparsing; padanan domain publik dipakai dari Project Gutenberg.
 - Website luar berlisensi terbuka (Wikipedia/Wikibooks/Wikisource Inggris CC BY-SA 4.0) ikut dipakai; bahasa sumber dipertahankan apa adanya.
 - Kiriman publik: masuk antrean pending sebagai GitHub Issue dulu (label pending), tidak langsung tayang dan tidak pernah menulis langsung ke articles/, dataset terbit, atau B2 published/. Agent pusat yang aktif membersihkan dan merapikan kiriman (markup/boilerplate dibuang, struktur heading/paragraf dan ringkasan pembuka dibetulkan, kategori/tag/slug dirapikan, lisensi + URL sumber + atribusi dicek dan dilengkapi dari isi kiriman, anti-dobel slug/judul/isi). Hanya versi rapian yang memenuhi semua syarat yang diterbitkan (HTML statis tanpa JS + JSONL/Markdown/manifest, lampiran B2 pending/ -> published/), dan agent membalas tautan live di issue yang sama. Yang tidak bisa lolos — dobel total, lisensi tidak ada/tidak terbuka, isi tidak lengkap, atau kopi hak cipta tanpa ringkasan asli — tidak ditayangkan; agent membalas alasan dan perbaikan yang diminta di issue yang sama.
-- Salinan arsip permanen tersimpan di bucket Backblaze B2 privat belajarpedia-data pada folder per batch: published/dataset-1000/, published/dataset-1000-2/, published/dataset-1000-3/, published/dataset-1000-4/, published/dataset-1000-5/, published/dataset-1000-6/, published/dataset-1000-7/, published/dataset-1000-8/, published/dataset-1000-9/, published/dataset-1000-10/.
+- Salinan arsip permanen tersimpan di bucket Backblaze B2 privat belajarpedia-data pada folder per batch: published/dataset-1000/, published/dataset-1000-2/, published/dataset-1000-3/, published/dataset-1000-4/, published/dataset-1000-5/, published/dataset-1000-6/, published/dataset-1000-7/, published/dataset-1000-8/, published/dataset-1000-9/, published/dataset-1000-10/, published/dataset-1000-11/, published/dataset-1000-12/.
 
 ## Tautan penting
 - Beranda dan semua artikel: https://nontiss.github.io/belajarpedia/
 - Halaman dataset: https://nontiss.github.io/belajarpedia/dataset.html
 - Sitemap: https://nontiss.github.io/belajarpedia/sitemap.xml
 - Kirim artikel: https://nontiss.github.io/belajarpedia/kirim.html
-- Indeks pencarian JSON (title/url/category/summary/tags): https://nontiss.github.io/belajarpedia/search.json (10007 artikel)
+- Indeks pencarian JSON (title/url/category/summary/tags): https://nontiss.github.io/belajarpedia/search.json (12007 artikel)

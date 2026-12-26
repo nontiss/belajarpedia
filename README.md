@@ -67,7 +67,7 @@ git push
 ## Dataset dan kualitas
 
 <!-- STATS-AUTO:START -->
-**10.007 artikel terbit** — 10.001 artikel dataset JSONL dari 10 batch + 6 artikel awal pemilik wiki (halaman artikel; tidak ada di JSONL batch).
+**12.007 artikel terbit** — 12.001 artikel dataset JSONL dari 12 batch + 6 artikel awal pemilik wiki (halaman artikel; tidak ada di JSONL batch).
 Angka di blok ini dihitung otomatis oleh `build.py` dari folder `articles/` dan `dataset/manifest.json` tiap batch pada build yang sama dengan sitemap live, beranda, dan halaman dataset — jadi selalu cocok. Jangan edit manual di antara penanda STATS-AUTO.
 
 Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
@@ -81,21 +81,23 @@ Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
 - Batch 8: 1.001 artikel, JSONL 11356954 byte (10.8 MiB), sha256 a6babcb23d45…
 - Batch 9: 1.000 artikel, JSONL 14336582 byte (13.7 MiB), sha256 4cd54f0c5bac…
 - Batch 10: 1.000 artikel, JSONL 12476448 byte (11.9 MiB), sha256 4a7234c3bc31…
+- Batch 11: 1.000 artikel, JSONL 14798932 byte (14.1 MiB), sha256 f9051d39d376…
+- Batch 12: 1.000 artikel, JSONL 13494563 byte (12.9 MiB), sha256 dae9e754cfb1…
 
 Komposisi per sumber (gabungan semua batch):
-- Wikipedia Bahasa Indonesia: 6.621 artikel
-- Wikipedia Inggris: 1.331 artikel
-- Wikisource Inggris / buku terbuka: 660 artikel
+- Wikipedia Bahasa Indonesia: 7.801 artikel
+- Wikipedia Inggris: 1.731 artikel
+- Wikisource Inggris / buku terbuka: 1.040 artikel
 - Project Gutenberg (domain publik): 532 artikel
 - Wikisource Indonesia / buku terbuka: 435 artikel
-- Wikibuku Indonesia: 254 artikel
+- Wikibuku Indonesia: 294 artikel
 - Wikivoyage Indonesia: 70 artikel
 - Wikibooks Inggris: 60 artikel
 - Wikikutip Indonesia: 32 artikel
 - Aplikasi Wiki latihan AI milik pemilik: 5 artikel
 - kirim_publik: 1 artikel
 
-Total ukuran dataset JSONL semua batch: 144619371 byte (137.9 MiB).
+Total ukuran dataset JSONL semua batch: 172912866 byte (164.9 MiB).
 
 ### Dua arti "bersih" — jangan dicampur
 - Bersih secara teknis (seluruh korpus): markup/wikitext sisa, spam, PII/secret, teks terpotong atau rusak, dan duplikat slug/judul/isi disaring oleh gerbang cleaning dan diaudit ulang dengan pola otomatis; buktinya sha256 dan hitungan di manifest tiap batch.

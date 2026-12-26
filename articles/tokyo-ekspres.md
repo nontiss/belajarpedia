@@ -1,0 +1,25 @@
+---
+title: Tokyo Ekspres
+category: Palagan Samudra Pasifik dalam Perang Dunia II
+summary: Tokyo Ekspres ( Tokyo Express ) adalah nama yang diberikan Sekutu untuk kapal-kapal perang yang digunakan Angkatan Laut Kekaisaran Jepang untuk mengantarkan personel, logistik, dan perlengkapan untuk tentara Jepang yang dikerahkan di Nugini
+tags: palagan samudra pasifik dalam perang dunia ii, sejarah kepulauan solomon, sejarah papua nugini, tokyo, ekspres
+---
+
+Tokyo Ekspres ( Tokyo Express ) adalah nama yang diberikan Sekutu untuk kapal-kapal perang yang digunakan Angkatan Laut Kekaisaran Jepang untuk mengantarkan personel, logistik, dan perlengkapan untuk tentara Jepang yang dikerahkan di Nugini dan sekitarnya, serta Kepulauan Solomon selama Perang Pasifik Perang Dunia II. Jepang menggunakan taktik mengangkut personel atau logistik dengan memakai kapal-kapal perang berkecepatan tinggi, seperti kapal perusak atau jenis kapal perang lainnya. Konvoi kapal perang berkecepatan tinggi diberangkatkan ke tempat tujuan ketika malam tiba, dan telah kembali di pangkalan asalnya sebelum pagi hari. Taktik ini dipakai Jepang untuk menghindari serangan pesawat-pesawat Sekutu yang mengadang mereka pada siang hari.
+## Penamaan
+"Kaktus Ekspres" adalah nama asli yang diberikan Sekutu untuk misi pengiriman bala bantuan yang dilakukan Jepang di Guadalkanal. Nama tersebut diambil dari nama kode Sekutu untuk operasi Guadalkanal ( Cactus ). Setelah pers Amerika Serikat mulai menyebutnya sebagai Tokyo Express (tampaknya dilakukan untuk menjaga keamanan operasi Sekutu yang diberi nama sandi "Cactus"), Sekutu ikut menggunakan istilah Tokyo Express sebagai pengganti istilah Cactus Express . Pihak Jepang menyebut misi bala bantuan ke Guadalkanal sebagai , karena pengangkutan hanya dilakukan pada malam hari.
+## Organisasi dan sejarah
+Angkutan Tikus sangat penting bagi militer Jepang sehubungan dengan superioritas udara Sekutu di Pasifik Selatan yang dimulai segera setelah pendaratan Sekutu di Guadalkanal dan mulai beroperasinya "Angkatan Udara Kaktus" di Lapangan Udara Henderson mulai Agustus 1942. Pengiriman pasukan dan materiil untuk pasukan Jepang di Guadalkanal dan Nugini dengan memakai kapal-kapal angkut terbukti terlalu rentan terhadap serangan udara siang hari. Oleh karena itu, Komandan Armada Gabungan Jepang, Laksamana Isoroku Yamamoto membenarkan penggunaan kapal-kapal perang berkecepatan tinggi. Pasukan bala bantuan dan materiil diantarkan pada malam hari ketika kemungkinan dideteksi lebih kecil, dan ancaman serangan udara hanya sedikit.
+Tokyo Ekpres dimulai segera setelah berlangsungnya Pertempuran Pulau Savo Agustus 1942, dan berlangsung hingga akhir kampanye Kepulauan Solomon ketika konvoi besar Tokyo Ekspres diadang Sekutu dan hampir dihancurkan seluruhnya dalam Pertempuran Tanjung St. George 26 November 1943. Berhubung kapal-kapal perusak cepat yang dipakai tidak dikonfigurasi untuk menangani kargo, sebagian dari perbekalan dimasukkan ke dalam drum baja yang disegel. Setelah sampai di tujuan, drum-drum tersebut dilemparkan ke laut setelah dirangkaikan dengan ikatan tali. Drum-drum perbekalan kemudian ditarik hingga sampai di pantai atau dijemput oleh kapal tongkang. Pada operasi rutin pada malam bulan Desember 1942, sejumlah 1500 drum dilepaskan ke laut, tetapi hanya 300 buah drum yang dapat diambil kembali.
+Sebagian besar kapal-kapal perang yang digunakan pada konvoi Tokyo Ekspres berasal dari Armada 8 yang berpangkalan di Rabaul dan Bougainville. Selain itu, kapal-kapal dari kesatuan-kesatuan Armada Gabungan yang berpangkalan di Truk juga kadang-kadang dikerahkan dalam misi Tokyo Ekspres. Formasi-formasi kapal perang yang dikerahkan untuk misi Tokyo Ekspres sering kali secara resmi disebut Kesatuan Bala Bantuan. Namun, ukuran dan komposisi konvoi berbeda-beda dari misi ke misi.
+## John F. Kennedy dan PT-109
+Kapal Motor Torpedo John F. Kennedy PT-109 hilang akibat serangan terhadap Tokyo Ekspres yang "direncanakan secara buruk dan tidak terkoordinasi". Tidak ada satu pun dari 60 buah torpedo yang dibawa oleh 15 kapal torpedo Amerika Serikat yang dapat menenggelamkan kapal Jepang. Kapal torpedo PT-109 ditabrak oleh sebuah kapal perusak yang kembali dari misi pengiriman perbekalan. Ketika kecelakaan terjadi, PT-109 diperkirakan sedang melaju dengan kecepatan lebih dari 30 knot tanpa menghidupkan lampu penerangan.
+## Akhir misi
+Komandan pasukan darat Sekutu di Guadalkanal, Jenderal Alexander Patch dalam pesannya kepada atasannya, Laksamana Bull Halsey, mengatakan bahwa "Tokyo Ekspres sudah tidak lagi memiliki terminal di Guadalkanal." Pesan tersebut disampaikannya untuk menandai kemenangan Sekutu atas Jepang di Guadalkanal.
+## Catatan kaki
+## Buku
+- Sebagian di antaranya dapat dibaca secara daring di:
+## Web
+- - Translation of the official record by the Japanese Demobilization Bureaux detailing the Imperial Japanese Army and Navy's participation in the Southwest Pacific area of the Pacific War.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Tokyo_Ekspres

@@ -1,0 +1,25 @@
+---
+title: Air Kuning, Jembrana, Jembrana
+category: Ensiklopedia
+summary: Air Kuning adalah desa yang berada di Kecamatan Jembrana, Kabupaten Jembrana, Bali, Indonesia. Semboyan desa Yeh Kuning adalah Mastiote Pahewerdin yang artinya menggali mutiara untuk kemakmuran rakyat .
+tags: kuning, jembrana
+---
+
+Air Kuning adalah desa yang berada di Kecamatan Jembrana, Kabupaten Jembrana, Bali, Indonesia. Semboyan desa Yeh Kuning adalah Mastiote Pahewerdin yang artinya menggali mutiara untuk kemakmuran rakyat .
+## Geografi
+## Batas wilayah
+## Sejarah
+I Made Wartono, Bendesa Adat Desa Yeh Kuning, mengatakan bahwa desa ini memiliki banyak cerita misteri yang berkembang di masyarakat mengenai latar belakang penamaan desa. Namun apa yang diyakini masyarakat selama ini, disertai dengan bukti kuat berupa peninggalan sejarah, yang masih terpelihara di Desa Yeh Kuning. Seiring perkembangan zaman, dilakukanlah pembebasan hutan, di mana yang mendapat jatah penuh adalah Desa Mendoyo Dangin Tukad dan Dauh Tukad.
+Sementara itu, I Dewa Kade Mudiana, mantan Bendesa Pakraman Yehkuning, mengungkapkan bahwa sejarah keberadaan Desa Yeh Kuning erat kaitannya dengan ditemukannya telaga ( bulakan ) yang airnya berwarna kuning. Di lokasi telaga tersebut kini dibangun Pura Ulun Kuning yang sampai saat ini masih berdiri.
+Dari penuturan tetua desa turun temurun, yang didukung dengan peninggalan sejarah, diceritakan sekitar tahun 1818, wilayah desa ini masih berupa hutan alang-alang. Meski demikian, beberapa penduduk sudah ada yang mendiami lokasi desa, walaupun jumlahnya sangat sedikit. Di antara warga tersebut, salah satunya bernama Pan Minding yang memiliki pengaruh besar bagi kelompok masyarakat sekitar. Pan Minding sendiri kesehariannya sebagai pengembala hewan peliharaan ( pengangon ).
+Suatu hari, Pan Minding bersama rekan-rekannya mengembalakan ternak mereka di ujung timur Desa Yeh Kuning, dekat dengan perbatasan Desa Delod Berawah. Saat itulah, mereka menemukan telaga air yang sangat bening, dan mengalir dari arah timur desa menuju ke barat.
+Karena penasaran, mereka memutuskan menyusuri aliran air tersebut, sekaligus ingin mengetahui darimana asal sumber air itu. Pada hulu sungai yang tidak lain merupakan sebuah telebusan air. Penemuan sumber air tersebut sangat aneh bagi mereka, karena tidak biasanya ada telebusan air berwarna kuning, seperti yang mereka saksikan saat itu. Karena hari sudah larut malam, mereka memutuskan untuk kembali keesokan harinya, untuk menguji apa sebetulnya yang menyebabkan air tersebut berwarna kuning.
+Tepat keesokan harinya, Pan Minding bersama beberapa warga kembali ke telebusan Yeh Kuning. Dia kemudian mengambil batu dan dilemparkan ke dalam air tersebut. Seketika batu yang sebelumnya berwana kehitaman, berubah warna menjadi kuning saat dilihat dari atas permukaan air. Rasa penasaran Pan Minding semakin besar, dan memutuskan menyelam ke dalam air untuk mengambil batu yang tadi dilemparnya.
+Warga lain yang berdiri dipinggir telaga dan menyaksikan Pan Minding terjun ke dalam telaga menjadi kaget. Lantaran tubuh Pan Minding juga terlihat berwarna kuning keemasan. “Saat itu tidak hanya batu yang berubah warna, tubuh Pan Minding juga berubah menjadi berwarna kuning keemasan. Namun begitu muncul ke permukaan, dia kembali seperti semula, demikian juga batu yang dibawanya,” terang I Dewa Kade Mudiana, pria yang biasa disapa Dewa Aji ini.
+Saat itu, menurut keterangan Pan Minding, bulakan tersebut memiliki dasar batu yang sangat halus dan besar. Tidak puas dengan apa yang ditemukan di sumber air yang ada di hulu tersebut, mereka selanjutnya memutuskan untuk mengikuti kemana aliran air tersebut bermuara. Setelah mengikuti aliran air, mereka berhenti di sebuah telaga, yang saat ini letaknya di Dusun Tengah. Ketika mereka mendekati telaga tersebut, baik Pan Minding maupun warga lainnya yang ikut mengikuti aliran air, melihat seekor buaya dengan kulitnya berwarna kuning keemasan. Namun buaya tersebut tidak menyerang mereka, karena Pan Minding beserta rombongannya tidak memiliki niat jahat.
+Selang beberapa lama, penemuan telaga dengan air berwarna kuning oleh Pan Minding itu didengar orang-orang dari Kerajaan Jembrana. Sehingga saat itu, bagi warga Yeh Kuning yang hendak ikut berangkat bertempur ke Singaraja, terlebih dahulu memohon restu ke telaga yang dihuni buaya kuning itu. Dalam memohon restu tersebut, Raja Jembrana bersabda, kalau memang mereka bisa kembali dengan selamat ke Jembrana, maka tanah yang didiaminya akan diberikan nama Yeh Kuning.
+Setelah perang usai, warga yang sebelumnya ikut berperang diketahui berhasil pulang dengan selamat. Akhirnya, sesuai sabda Raja Jembrana sebelumnya, daerah tersebut oleh raja diberi nama Desa Yeh Kuning.
+## Demografi
+Penduduk desa Air Kuning sampai dengan tahun 2016 berjumlah 4.209 jiwa terdiri dari 2.081 laki-laki dan 2.128 perempuan dengan sex rasio 97,79.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Air_Kuning,_Jembrana,_Jembrana

@@ -1,0 +1,18 @@
+---
+title: Lima Buddha Kebijaksanaan
+category: Yidam
+summary: Dalam Buddhisme Mahayana dan Vajrayana, Lima Buddha Kebijaksanaan (Tionghoa: 金刚界五智如来, 五方佛), juga dikenal sebagai Lima Tathāgata Kebijaksanaan (五智如来; Wǔzhì Rúlái ), Lima Buddha Agung dan Lima Jina dalam (Sanskerta yang berarti "penakluk" ata
+tags: yidam, buddhisme, buddha, kebijaksanaan
+---
+
+Dalam Buddhisme Mahayana dan Vajrayana, Lima Buddha Kebijaksanaan (Tionghoa: 金刚界五智如来, 五方佛), juga dikenal sebagai Lima Tathāgata Kebijaksanaan (五智如来; Wǔzhì Rúlái ), Lima Buddha Agung dan Lima Jina dalam (Sanskerta yang berarti "penakluk" atau "kemenangan"), merupakan perumpamaan dari lima kualitas Buddha. Istilah Buddha-Kebijaksanaan (Inggris: "dhyani-buddha") pertama kali di catat dalam Bahasa Inggris oleh seorang berkewarganegaraan Britania Raya yang menetap di Nepal, Brian Hodgson, pada awal abad ke-sembilanbelas, dan tidak tertera dalam sumber-sumber utama tradisional lainnya. Kelima buddha tersebut merupakan subjek yang sering kali ditemukan dalam beragam mandala dari buddhisme Vajrayana. Kelima Buddha tersebut merupakan subjek utama dari penyembahan dan meditasi dalam Buddhisme Shingon, sebuah sekte Buddhisme Vajrayana yang didirikan di Jepang oleh Kukai.
+## Asal-usul
+Lima Buddha Kebijaksanaan merupakan pengembangan selanjutnya, berdasarkan elaborasi Yogācāra mengenai konsep akan jñāna para Buddha, akan teori Trikaya (Bahasa Sanskerta: Tri berarti "tiga", kaya berarti "tubuh), sebagai sumper tiga "tubuh" Buddha. Buddha-buddha Kebijaksanaan merupakan aspek keseluruhan akan dharmakaya atau tubuh-kenyataan , yang mana mewujudkan prinsip akan pencerahan. Pada awalnya dua buddha tampak mewakili kebijaksanaan dan kasih sayang - mereka adalah, secara berurutan dan Amitābha. Perbedaan selanjutnya mewujudkan aspek akan kekuatan, atau kegiatan, dan aspek akan keindahan, atau kekayaan spiritual. Dalam Sutra of Golden Light (sebuah sutra Mahayana awal), tokoh-tokoh tersebut diberi nama Dundubishvara, dan Ratnaketu, tetap sejalan dengan waktu nama mereka berubah menjadi Amoghasiddhi dan . Figur yang berada di pusat menjadi dinamakan Vairocana
+Ketika buddha-buddha ini dilukiskan dalam mandala, mereka tidak selalu memiliki warna yang sama atau dihubungkan dengan arah yang sama. Pada umumnya, dan Vairocana dapat ditukarkan. Ketika dipertunjukkan dalam mandala Vairocana, Buddha-buddha tersebut disusun demikian:
+## Nama-nama
+Nama-nama dalam berbagai bahasa:
+## Kualitas
+Ada terdapat jumlah yang besar mengenai hubungan setiap selement dari sebuah mandala, sehingga mandala tersebut menjadi sebuah kode rahasia dan alat membantu visualisasi pemikiran dan peta konsep; sebuah alat untuk mengerti dan mengurai lebih jelas makna sepenuhnya akan Dharma. Beberapa termasuk:
+Lima Buddha Kebijaksanaan dilindungi oleh Lima raja Kebijaksanaan, dan di Jepang sering digambarkan bersama dalam Mandala Dunia Dunia dan terdapat dalam Shurangama Mantra tertera dalam Sutra Shurangama. Setiap dari mereka sering kali dilukiskan bersama dengan seorang permaisuri (pendamping wanita), menetapi wilayah Tanah suci mereka sendiri. Di Asia Timur, pemikiran untuk dilahirkan kembali di tanah suci merupakan titik tengah dari Buddhisme Tanah Suci. Walaupun kelima Buddha tersebut memiliki tanah suci (surga), sepertinya hanya Sukhāvatī dari Amitabha, dan untuk jangkauan yang lebih kecil, Abhirati dari Akshobhya (guru agung seperti Vimalakirti dan Milarepa berdiam di tanah suci (surga) ini) dan Akanishtha dari Vajrayogini-Heruka, menarik perhatian dari planet bumi.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Lima_Buddha_Kebijaksanaan

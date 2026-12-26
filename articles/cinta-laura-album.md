@@ -1,0 +1,23 @@
+---
+title: Cinta Laura (album)
+category: Album Indonesia tahun 2010
+summary: " Cinta Laura " adalah album studio pertama oleh penyanyi kelahiran Jerman yaitu Cinta Laura. Album ini dirilis pada 27 Februari 2010, diproduseri oleh Jan Djuhana dan dilabeli Sony Music Entertainment Indonesia.
+tags: album indonesia tahun 2010, album lagu tema, album columbia records, cinta, laura
+---
+
+" Cinta Laura " adalah album studio pertama oleh penyanyi kelahiran Jerman yaitu Cinta Laura. Album ini dirilis pada 27 Februari 2010, diproduseri oleh Jan Djuhana dan dilabeli Sony Music Entertainment Indonesia. Dalam album ini, ia mengusung jenis lagu electropop dan dance pop. Dalam seluruh penjualan albumnya di Indonesia, Malaysia dan Brunei Darussalam, ia memperoleh penghargaan 13× platinum. Singel pertama dari album ini adalah Cinta atau Uang yang dirilis pada Desember 2009. Dalam album ini, berisi sepuluh lagu yang juga termasuk lagu yang telah lebih dahulu dirilis sebagai soundtrack film atau sinetron. Dalam memasarkan album ini, Cinta Laura dan pihak perusahaan rekaman bekerja sama dengan KFC yang albumnya ini akan diedarkan di seluruh toko KFC di Indonesia. Album ini masuk dalam nominasi Album Pop Solo Ngetop dalam ajang penghargaan SCTV Music Awards 2011
+## Latar belakang dan komposisi
+Cinta Laura merupakan album perdana Cinta Laura yang dinamai dirinya sendiri dan dirilis pada bulan Februari, semula Cinta menjadwalkan album ini dirilis pada 23 Januari 2010, namun karena ada kontak kerja Cinta Laura menjadi "Icon Dance off Asia" maka perilisan tersebut diundur hingga 27 Februari 2010.
+## Singel dan lagu
+Diawali dengan lagu "Cinta Atau Uang" yang berjenis musik electropop-nya dan tentunya mampu diterima oleh kalangan luas sebagai singel pertamanya. Lagu ini mendapatkan penghargaan Anugerah Musik Indonesia 2011, kategori Karya Produksi Dance/Dance Electronic Terbaik . Mei 2011, Cinta laura merilis "Shoot Me" sebagai singel keduanya dan video klipnya terinspirasi dari tokoh Lara Croft yang kembali bernuansa dance-pop dan mampu membuat pendengar menghentakkan kaki. Cinta pun menunjukkan kemampuannya dalam menyanyikan lagu manis seperti "Cape Hati" dan "Guardian Angel" yang berjenis musik pop-slow.
+Lagu dalam album ini juga banyak yang dijadikan sebagai soundtrack lagu atau theme song pada acara televisi. Lagu "Oh Baby" merupakan debut single pertama Cinta Laura yang juga merupakan dalam soundtrack film Oh Baby , dalam soundtrack Ost. Oh Baby juga terdapat lagunya yang berjudul "We Can Do It". Pada tahun yang sama ia juga merekam lagu yang berjudul "You Say Aku" untuk soundtrack sinetron Upik Abu dan Laura . Lagu hitsnya pada tahun 2010 yang berjudul "Cinta Atau Uang" juga menjadi theme song dari film kedua yang dibintanginya yaitu Seleb Kota Jogja (SKJ) . Lagu ini masuk nominasi kategori Theme Song Terfavorit dalam ajang penghargaan "FTV Awards 2011". Selain itu, Cinta juga mendaur ulang lagu Kebebasan milik Singiku yang pernah populer pada tahun 1996.
+## Promosi dan sertifikasi
+Sony Music selaku pihak label mengaku bekerja sama dengan KFC dalam segi pemasaran album Cinta Laura ini. Hanya kurang dari 2 minggu ternyata album ini sudah terjual hingga 100 ribu CD, dan Cinta mendapatkan penghargaan Platinum Award. Album Cinta Laura kali ini merupakan kemasan yang spesial, karena setiap packaging didalamnya terdapat majalah mini bernama Cinta Magazine . Majalah mini hasil kerjasama dengan majalah remaja ini menampilkan segala hal tentang Cinta Laura, sehingga penggemar bisa lebih mengenal pribadinya.
+Cinta Laura menampilkan lagu "Cinta atau Uang" dalam final Indonesia Mencari Bakat pada 17 Juli 2010. Ia juga menampilkan lagu ini dalam ajang penghargaan SCTV Music Awards 2011 yang album ini juga masuk nominasi Album Pop Solo Ngetop . Tak hanya singel utamanya yang ditampilkan dalam acara musik, ia juga menampilkan lagu lain dalam album ini seperti "Guardian Angel", "Shoot Me", "Kebebasan", "You Say Aku", "Oh Baby", "We Can Do It" dalam acara musik yang disiarkan di televisi seperti Inbox dan Dahsyat.
+Setelah enam bulan rilis, Cinta Laura mendapat anugerah Platinum 11, Selain meraih penjualan fantastis, album Cinta ini juga dipakai untuk kompetisi dance program SCTV yang bertajuk KFC Ayo Ngedance Bareng Cinta Laura yang juga untuk mempromosikan album dan singelnya.
+- 2× Platinum — 200.000 keping
+- 11× Platinum — 900.000 keping
+- 12× Platinum — 1.000.000+ keping
+- 13× Platinum — seluruh penjualan di Indonesia, Malaysia dan Brunei Darussalam
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Cinta_Laura_(album)

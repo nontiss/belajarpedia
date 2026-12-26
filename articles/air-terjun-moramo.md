@@ -1,0 +1,19 @@
+---
+title: Air Terjun Moramo
+category: Air terjun di Sulawesi Tenggara
+summary: Air Terjun Moramo terletak di kawasan Hutan Suaka Alam Tanjung Peropa, Sulawesi Tenggara dan merupakan air terjun bertingkat (cascade) yang indah dengan ketinggian sekitar 100 meter.
+tags: air terjun di sulawesi tenggara, bentang alam kabupaten konawe selatan, moramo  konawe selatan, terjun, moramo
+---
+
+Air Terjun Moramo terletak di kawasan Hutan Suaka Alam Tanjung Peropa, Sulawesi Tenggara dan merupakan air terjun bertingkat (cascade) yang indah dengan ketinggian sekitar 100 meter. Dari ketinggian tersebut, air mengalir melewati tujuh tingkatan utama. Di samping 7 tingkatan utama tersebut, terdapat juga 60 tingkatan kecil yang sekaligus berfungsi sebagai tempat penampungan air (semacam kolam air). Dari sekian banyak kolam tersebut, hanya satu yang dapat dimanfaatkan untuk berenang, yaitu kolam yang terletak di tingkat kedua dari 7 tingkatan utama air terjun tersebut.
+## Lokasi
+Air Terjun Moramo Terletak di kawasan Hutan Suaka Alam Tanjung Peropa tepatnya di Desa Sumber Sari, Kecamatan Moramo, Kabupaten Konawe Selatan, Provinsi Sulawesi Tenggara.
+## Sejarah
+Menurut cerita yang berkembang di dalam masyarakat, tempat tersebut dipercaya sebagai tempat mandinya para bidadari yang turun dari kayangan. Beberapa air terjun di wilayah lain di Indonesia mempunyai kontur alam yang bertingkat, sehingga sering disebut air terjun bertingkat, semisal Air Terjun Beringkat di Provinsi Riau. Hampir serupa seperti air terjun bertingkat itu, Air Terjun Moramo memiliki tujuh tingkatan. Namun, Air Terjun Moramo ini memiliki keunikan yang khas daerah batuan kapur, yang merupakan tempat air mengalir dengan bebas. Dengan batuan kapur yang mengelilinginya para wisatawan tidak perlu takut untuk memanjatnya karena dinding-dindingnya tidak licin untuk dipanjat.
+## Fasilitas
+Fasilitas yang tersedia berupa parkiran yang luas di sekitar lokasi, tempat ganti pakaian berupa kamar mandi dan WC juga tempat peristirahatan sementara guna melepas lelah. Air terjun Moramo terletak 2 km di dataran tinggi, dengan 127 anak air terjun yang bertingkat dan terpisah, puncak air terjun itu sendiri tingginya kira-kira 100 meter di atas kolam air (sungai). Terdapat tujuh tempat utama, yang masing-masing memiliki tempat mandi yang alami.
+Air Terjun Moramo merupakan air terjun bertingkat (cascade) yang indah dengan ketinggian sekitar 100 meter. Dari ketinggian tersebut, air mengalir melewati tujuh tingkatan utama. Di samping 7 tingkatan utama tersebut, terdapat juga 60 tingkatan kecil yang sekaligus berfungsi sebagai tempat penampungan air (semacam kolam air). Dari sekian banyak kolam tersebut, ada satu yang sering dimanfaatkan untuk berenang, yaitu kolam yang terletak di tingkat kedua dari 7 tingkatan utama air terjun tersebut.
+## Biota
+Di kawasan tersebut merupakan habitat yang ideal bagi beraneka burung, kupu-kupu yang berwarna-warni, dan berbagai satwa lainnya. Keindahan panorama alam, air terjun, kicauan burung yang bersahutan dan berpadu dengan tarian kupu-kupu beraneka warna-warni, menjadi daya tarik kawasan Air Terjun Moramo. Daya pikat yang tidak kalah menariknya dari air terjun ini adalah pesona bebatuan yang membentuk tingkatan. Bebatuan yang membentuk tingkatan tersebut tidak licin meski dialiri air secara terus menerus, sehingga para wisatawan yang berkunjung ke lokasi tersebut dapat mendaki sampai ke puncak. Di samping itu, bebatuan tersebut juga memberi pesona yang menakjubkan ketika tersentuh oleh sinar mentari. Bebatuan tersebut akan memancarkan kilauan warna-warni yang didominasi oleh warna hijau yang begitu indah. Warna-warni tersebut juga terlihat seperti menari-nari ketika dibuai lembut oleh riak gelombang air ketika sinar mentari menyentuh bebatuan yang berada di dasar kolam tempat berhentinya air.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Air_Terjun_Moramo

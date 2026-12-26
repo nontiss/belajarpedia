@@ -1,0 +1,23 @@
+---
+title: Layanan Pengadaan Secara Elektronik
+category: Pengadaan
+summary: Layanan Pengadaan Secara Elektronik atau LPSE adalah mekanisme dan ekosistem penyelenggaraan Pengadaan Barang dan Jasa Pemerintah maupun pemerintah daerah.
+tags: pengadaan, pelayanan publik di indonesia, layanan, secara
+---
+
+Layanan Pengadaan Secara Elektronik atau LPSE adalah mekanisme dan ekosistem penyelenggaraan Pengadaan Barang dan Jasa Pemerintah maupun pemerintah daerah. Seluruh prosedur dan proses pengadaan dilakukan melalui sistem e-procurement bernama SPSE (Sistem Pengadaan Secara Elektronik). Sistem ini dikembangkan oleh Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (LKPP) sesuai Pasal 1 Nomor 6 Peraturan Presiden Republik Indonesia Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah Perpres PBJ-2018 junto Peraturan Presiden Republik Indonesia Nomor 12 Tahun 2021 tentang Perubahan Atas Peraturan Presiden Republik Indonesia Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah Perpres PBJ-2021, serta pasal-pasal lain dalam kedua Peraturan tersebut. Di dalam LPSE dioperasikan SPSE.
+## SPSE - Sistem Pengadaan Secara Elektronik
+LKPP mengembangkan SPSE untuk diterapkan seluruh instansi Pemerintah dan pemerintah daerah, serta lembaga independen yang dananya bersumber dari Anggran Pendapatan dan Belanja Negera (APBN) atau Anggran Pendapatan dan Belanja Daerah (APBD) di Indonesia. SPSE mulai diterapkan pada tahun 2008 oleh 11 instansi, dan tahun 2013 SPSE sudah diterapkan di 573 lembaga dari Kementerian/Lembaga/Daerah/Instansi. Kini (2023) seluruh lembaga Pemerintah dan pemerintah daerah, serta hampir seluruh lembaga independen yang didukung APBN (misal: Sekretariat DPR-RI atau BASARNAS) maupun APBD sudah menggunakan SPSE dalam pengadaan barang/jasanya. Pengembangan SPSE dipimpin oleh Direktur Pengembangan Sistem Pengadaan Secara Elektronik, yang secara berturut-turut adalah: Ikak Patriastomo: 2008-2012; Tatang Rusnandar: 2012-2016; Gatot Pambudhi Putranto: 2016- 2020; dan Emin Adhy Muhaemin: 2021 - sekarang .
+SPSE merupakan aplikasi e-procurement yang dikembangkan oleh LKPP untuk diterapkan oleh instansi-instansi pemerintah di seluruh Indonesia. Instansi pemerintah di Indonesia sangat beraneka ragam begitu pula dengan anggaran yang mereka miliki. Ada instansi daerah yang memiliki anggaran lebih dari 7 triliun dan ada pula yang hanya puluhan hingga ratusan miliar saja per tahun. Kondisi ini menjadi pertimbangan LKPP dalam mengembangkan sistem e-procurement SPSE. Infrastuktur IT di kedua negara tersebut sangat memadai sehingga biaya internet sangat murah. Implementasi di Singapura yang hanya seluas Jakarta, tentu jauh lebih mudah dibandingkan implementasi di Indonesia yang sangat luas.
+Sejarah penerapan e-procurement di Indonesia
+Tahun 2003, dengan Keputusan Presiden Nomor 80 Tahun 2003 tentang Pedoman Pengadaan Barang/Jasa Pemerintah, setiap instansi mulai diperbolehkan menggunakan teknologi informasi dalam pengadaan. Inisiatif paling menonjol sebagai tindak lanjut dari Keppres ini dilakukan oleh Pemerintah Kota Surabaya.
+Tahun 2004, melalui Instruksi Presiden Nomor 5 Tahun 2004 tentang Percepatan Pemberantasan Korupsi, Bappenas, Menteri Keuangan dan Menko Perekonomian diperintahkan melakukan ujicoba pelaksanaan e-procurement untuk kemudian dipergunakan bersama instansi Pemerintah lainnya.
+## Teknologi
+SPSE dipasang di seluruh kementerian, lembaga, dan pemerintah daerah di seluruh Indonesia dengan kondisi infrastruktur yang bermacam-macam. Oleh karena itu, SPSE dirancang agar dapat berjalan di berbagai sistem operasi. Sebagian besar SPSE berjalan di atas Linux (umumnya CentOS) dan sebagian kecil Solaris.
+SPSE menggunakan database PostgreSQL. Pada awalnya (sekitar 2008-2010) menggunakan PostgreSQL versi 8. Adapun sejak 2018, berbagai server LPSE diupgrade ke PostgreSQL 10 seiring instalasi SPSE-4.3.
+SPSE dikembangkan menggunakan Java, mulai dari JDK-6 hingga pada 2019 menggunakan JDK-8. Java digunakan dengan pertimbangan keamanan dan kompatibilitas sistem operasi. SPSE 4.x menggunakan Play Framework 1 sebagai framework pengembangan tetapi dengan modifikasi yang cukup banyak. Modifikasi ini berhasil meningkatkan performa hingga lebih dari 50 kali lipat pada aspek manajemen data. Kini SPSE sudah mapan, dan seluruh SPSE terhubung dengan LKPP.
+## Etika Pengadaan Barang/Jasa
+Etika Unit Layanan Pengadaan yaitu:
+- Melaksanakan tugas secara tertib, disertai rasa tanggung jawab untuk mencapai sasaran, kelancaran dan ketetapan tercapainya tujuan Pengadaan Barang/Jasa;
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Layanan_Pengadaan_Secara_Elektronik

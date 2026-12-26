@@ -1,0 +1,28 @@
+---
+title: Hong Xiuquan
+category: Kelahiran 1814
+summary: Hóng Xiùquán ( ; Hakka: Fùng Siu-chhiòn; dengan nama lahir Hong Renkun (洪仁坤) atau Huoxiu ) adalah seorang Tionghoa Hakka yang mendirikan gerakan Masyarakat Penyembah Tuhan dan memimpin pemberontakan Taiping di Tiongkok selatan.
+tags: kelahiran 1814, kematian 1864, tokoh hakka, xiuquan
+---
+
+Hóng Xiùquán ( ; Hakka: Fùng Siu-chhiòn; dengan nama lahir Hong Renkun (洪仁坤) atau Huoxiu ) adalah seorang Tionghoa Hakka yang mendirikan gerakan Masyarakat Penyembah Tuhan dan memimpin pemberontakan Taiping di Tiongkok selatan. Ia menyebut dirinya sebagai " Tian Wang " (Raja Surgawi) dan saudara dari Yesus Kristus.
+## Masa kecil dan pendidikan
+Nama kecil Hong Xiuquan adalah "Hong Huoxiu", putra ketiga dari suatu keluarga Hakka yang miskin. Ia lahir di desa Fuyuanshui (福源水村), Hua, Guangdong, dari pasangan Hong Jingyang (洪競揚) dan Wang-shi (王氏) pada tanggal 1 Januari 1814. Kakeknya, Hong Guoyou, adalah seorang petani, sama seperti para leluhurnya. Ia kemudian pindah ke Desa Guanlubu. Istrinya bernama Lai Xiying.
+Hong menunjukkan minat dalam bidang keilmuan sejak usia dini, sehingga keluarganya melakukan pengorbanan secara finansial agar dapat menyediakan pendidikan formal baginya, dengan harapan agar suatu saat ia dapat menyelesaikan semua ujian kepegawaian sipil.
+Pada tahun 1837 Hong kembali menempuh ujian tersebut, tetapi ia mengalami guncangan mental ketika gagal lagi dalam ujian. Dalam proses pemulihannya pada tahun 1837, ia mengalami sejumlah mimpi yang nyata dan menakutkan, yang diartikannya sebagai wahyu-wahyu mistis. Dalam mimpi-mimpinya Hong dikunjungi oleh dua orang tokoh, seorang tua, dengan figur ayah, dan seorang figur kakak laki-laki. Dalam rangka menyelesaikan misinya untuk membersihkan dunia dari setan, figur kakak tersebut mengganti nama Hong menjadi "Hong Xiuquan".
+## Para Penyembah Allah
+Hong kemudian berkotbah di Gunung Zijing (紫荊山), di Distrik Guiping (桂平縣), kepada sejumlah besar pembakar arang. Sebagian besar dari mereka adalah kaum minoritas Hakka dan siap bergabung dengannya. Ia memberitakan suatu kombinasi antara Kekristenan, penginjilan, dan utopianisme komunal. Sambil menyatakan kesetaraan seksual, sekte tersebut memisahkan para laki-laki dari perempuan, dan mendorong semua pengikutnya untuk menyerahkan aset mereka ke dalam perbendaharaan komunal (bersama). Pada akhir tahun 1840-an, Hong memiliki sejumlah besar pengikut yang disebutnya Para Penyembah Allah ( God Worshippers ; 拜上帝會), tetapi para pejabat setempat tetap berusaha untuk menekan gerakan keagamaan tersebut setelah kepindahannya ke Guangxi.
+Pada tahun 1847 Hong belajar pada Issachar Jacox Roberts, seorang misionaris Baptis Selatan dari Amerika, yang mana selama masa tersebut ia memperoleh sebagian besar pengetahuannya tentang Kekristenan.
+Sebagian besar pengetahuan Hong Xiuquan mengenai kitab suci berasal dari buku-buku yang dikenal dengan judul "Kata-kata yang Baik untuk Menegur Zaman" karya Liang Fa, seorang pengkhotbah Tionghoa, serta sebuah Alkitab yang diterjemahkan ke dalam bahasa Tionghoa. Banyak misionaris Barat yang menjadi cemburu kepada Hong dan pelayanannya kepada masyarakat setempat. Para misionaris ini gemar menyebarkan berbagai rumor mengenai dirinya, salah satu contohnya yaitu bahwa ia tidak dibaptis (Hong dan sepupunya pada kenyataannya dibaptis menurut cara yang ditentukan dalam pamflet "Kata-kata yang Baik untuk Menegur Zaman").
+## Pemberontakan dan Kerajaan Surgawi
+Pada tahun 1850, Hong telah mengumpulkan sekitar 10.000 hingga 30.000 pengikut. Dinasti Qing Cina mulai khawatir dengan berkembangnya sekte tersebut dan memerintahkan mereka untuk membubarkan diri. Tentara kerajaan dikirim untuk menyerang mereka, tetapi gagal. Serangan penuh lalu dilancarkan pada tahun 1851. Pemberontakan meletus di kota Jintian (kini Guiping), dan Hong beserta pengikutnya berhasil memenangkan pertempuran. Ia lalu menyatakan berdirinya "Kerajaan Surgawi Taiping" pada 11 Januari 1851.
+Setelah persiapan selama sebulan, tentara Taiping berhasil menembus blokade dan bergerak menuju kota Yongan (tidak sama dengan Yong'an). Kota tersebut jatuh pada tanggal 25 September 1851. Hong dan tentaranya lalu berada di Yongan selama tiga bulan. Tentara kerajaan melancarkan serangan terhadap Taiping di kota tersebut. Karena kehabisan mesiu, pengikut Hong melawan dengan pedang, dan mengepung kota Guilin. Namun, pertahanan kota Guilin terlalu kuat. Hong dan pengikutnya lalu bergerak menuju Hunan. Tentara Taiping mengalami kekalahan, tetapi pada Maret 1853 tentara Taiping berhasil merebut Nanjing dan menjadikannya ibu kota pergerakan mereka.
+Setelah gagal merebut Shanghai tahun 1860, tentara Qing, dengan bantuan Barat, mulai memenangkan pertempuran.
+## Kematian
+Beberapa sumber menyatakan Hong bunuh diri dengan racun pada 1 Juni 1864 setelah harapan berdirinya kerajaan Taiping telah hilang. Sumber lain menunjukkan bahwa ia meninggal karena sakit. Pada 30 Juli 1864, Dinasti Qing menemukan jenazah Hong. Pemberontakan Taiping akhirnya dipadamkan oleh Qing pada akhir tahun 1864.
+## Peninggalan
+Terdapat berbagai pandangan dan opini yang sangat berbeda mengenai Hong. Kaum Komunis, di bawah kekuasaan Mao Zedong, secara umum mengagumi Hong Xiuquan dan gerakannya sebagai suatu perlawanan petani yang sah, yang mana diharapkan oleh mereka sendiri. Sun Yat-sen berasal dari daerah yang sama dengan Hong dan dikatakan telah dikenali kemiripannya dengan Hong sejak masa kecilnya.
+Pada tahun 1959, pemerintah Republik Rakyat Tiongkok mendirikan museum kecil di tempat kelahirannya.
+## Catatan kaki
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Hong_Xiuquan

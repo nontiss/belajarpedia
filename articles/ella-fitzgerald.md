@@ -1,0 +1,26 @@
+---
+title: Ella Fitzgerald
+category: Penyanyi jazz
+summary: Ella Jane Fitzgerald (25 April 1917 – 15 Juni 1996) adalah seorang penyanyi jazz Afrika-Amerika yang terkadang dijuluki sebagai First Lady of Song atau Queen of Jazz .
+tags: penyanyi jazz, penyanyi amerika serikat, fitzgerald
+---
+
+Ella Jane Fitzgerald (25 April 1917 – 15 Juni 1996) adalah seorang penyanyi jazz Afrika-Amerika yang terkadang dijuluki sebagai First Lady of Song atau Queen of Jazz . Ia terkenal karena kemurnian nada, diksi, frasa dan intonasi yang sempurna, serta kemampuan improvisasi khususnya ketika ia bernyanyi scat. Ia merupakan salah satu figur utama awal dalam perkembangan musik Amerika di seluruh Dunia.
+Setelah masa remaja yang penuh gejolak, Fitzgerald menemukan stabilitas dalam kesuksesan musikalnya melalui orkestra Chick Webb, tampil di seluruh negeri tetapi paling sering dikaitkan dengan Ballroom Savoy di Harlem. Penampilannya yang membawakan sajak anak-anak "A-Tisket, A-Tasket" membantu meningkatkan ketenarannya dan Webb secara nasional. Setelah mengambil alih band ketika Webb meninggal, Fitzgerald meninggalkannya dan pada tahun 1942 ia memulai karier solonya.
+Manajernya adalah Moe Gale, salah satu pendiri Savoy, sampai dia mengalihkan sisa kariernya ke Norman Granz, yang mendirikan Verve Records untuk menghasilkan rekaman baru oleh Fitzgerald. Bersama Verve ia merekam beberapa karyanya yang lebih banyak direkam, khususnya interpretasinya mengenai Great American Songbook.
+Sementara Fitzgerald muncul di film dan sebagai tamu di acara televisi populer di paruh kedua abad kedua puluh, kolaborasi musiknya dengan Louis Armstrong, Duke Ellington, dan The Ink Spots adalah beberapa dari tindakannya yang paling terkenal di luar karier solonya. Kemitraan ini menghasilkan beberapa lagu terkenalnya seperti "Dream a Little Dream of Me", "Cheek to Cheek", "Into Each Life Some Rain Must Fall", dan "It Don't Mean a Thing (If It Ain't Got That Swing)".
+Pada tahun 1993, ia mengakhiri kariernya selama hampir 60 tahun dengan penampilan publik terakhirnya. Tiga tahun kemudian,ia meninggal pada usia 79 tahun setelah berjuang melawan sakit diabetes dan gagal jantung yang dialaminya.
+Banyak penghargaan yang telah ia terima meliputi 14 Grammy Awards termasuk penyanyi wanita pertama yang mendapatkan Anugerah Lifetime Achievemant di tahun 1967 dan telah di lantik di Grammy Hall Of Fame, Juga telah menerima National Medal of Arts, Jazz Hall Of Fame, Hollywood Walk Of Fame, Apollo Hall Of Fame, NEA Jazz Masters dan Presidential Medal of Freedom dari NAACP Image Awards.
+Ia juga merupakan penyanyi solo Jazz paling sukses di seluruh dunia dengan menjual lebih 40 juta kopi album dan kepingan lagu yang menjadikannya menjadi salah satu wanita paling hebat di Industri Musik Dunia pada abad ke 20.
+## Kehidupan awal
+Fitzgerald lahir pada 25 April 1917, di Newport News, Virginia. Ia adalah putri William Fitzgerald dan Temperance "Tempie" Henry. Orang tuanya belum menikah tetapi tinggal bersama selama setidaknya dua setengah tahun setelah dia dilahirkan. Pada awal 1920-an, ibu Fitzgerald dan pasangan barunya, seorang imigran Portugis bernama Joseph Da Silva, pindah ke Yonkers, di Westchester County, New York. Saudara tirinya, Frances Da Silva, lahir pada tahun 1923. Pada 1925, Fitzgerald dan keluarganya pindah ke School Street di dekatnya, sebuah daerah miskin yang dihuni imigran Italia. Dia memulai pendidikan formalnya pada usia enam tahun dan merupakan siswa yang luar biasa, bergerak melalui berbagai sekolah sebelum masuk Benjamin Franklin Junior High School pada tahun 1929.
+Sejak kelas tiga, Fitzgerald suka menari dan mengagumi Earl Snakehips Tucker. Dia tampil untuk teman-temannya dalam perjalanan ke sekolah dan saat makan siang. Ia dan keluarganya adalah Methodis dan aktif di Gereja Episkopal Methodis Afrika Betani, di mana ia menghadiri kebaktian, pelajaran Alkitab, dan sekolah Minggu. Gereja memberi Fitzgerald pengalaman paling awal dalam musik.
+Fitzgerald mendengarkan rekaman jazz oleh Louis Armstrong, Bing Crosby, serta The Boswell Sisters. Ia mengidolakan penyanyi utama Boswell Sisters Connee Boswell, kemudian mengatakan, "Ibuku membawa pulang salah satu rekamannya, dan aku jatuh cinta padanya... Aku berusaha keras untuk terdengar seperti dia."
+Pada 1932, ketika Fitzgerald berusia lima belas tahun, ibunya meninggal karena luka-luka yang diterima dalam kecelakaan mobil. Ayah tirinya merawatnya sampai April 1933 ketika dia pindah ke Harlem untuk tinggal bersama bibinya. Perubahan yang tampaknya cepat ini dalam keadaannya, diperkuat oleh apa yang digambarkan oleh penulis biografi Fitzgerald Stuart Nicholson sebagai rumor "perlakuan buruk" oleh ayah tirinya, membuat ia berspekulasi bahwa Da Silva mungkin telah melecehkannya.
+## Diskografi dan koleksi
+Koleksi utama media dan memorabilia Fitzgerald berada di dan dibagi antara Smithsonian Institution dan Perpustakaan Kongres Amerika Serikat.
+## Bacaan lebih lanjut
+- Gourse, Leslie. (1998) The Ella Fitzgerald Companion: Seven Decades of Commentary . Music Sales Ltd.;
+- Johnson, J. Wilfred. (2001) Ella Fitzgerald: A Complete Annotated Discography . McFarland & Co Inc.;
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Ella_Fitzgerald

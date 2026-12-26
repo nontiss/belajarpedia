@@ -1,0 +1,20 @@
+---
+title: Menteri Pertama Skotlandia
+category: Menteri Pertama Skotlandia
+summary: Menteri Pertama Skotlandia ( ; ; ) adalah pemimpin politik Skotlandia dan Kepala Pemerintahan Skotlandia.
+tags: menteri pertama skotlandia, pemerintahan skotlandia, politik skotlandia, menteri, pertama
+---
+
+Menteri Pertama Skotlandia ( ; ; ) adalah pemimpin politik Skotlandia dan Kepala Pemerintahan Skotlandia. Menteri Pertama berkedudukan di Kabinet Skotlandia dan bertanggung jawab dalam merumuskan, mengembangkan, dan menyajikan kebijakan Pemerintah Skotlandia. Fungsi Menteri Pertama lainnya adalah mempromosikan dan mewakili Skotlandia, baik di dalam ataupun di luar negeri, dalam urusan-urusan konstitusional yang terkait dengan Pemerintah Skotlandia. Ia terpilih setelah Parlemen mencalonkannya sebagai Menteri Pertama pada tanggal 19 Mei 2026 dan dilantik pada keesokan harinya.
+## Sejarah
+Menteri Pertama Skotlandia (Gaelik Skotlandia: prìomh mhinistear na h-Alba [ˈphrjiəv ˈvinɪʃtjɛr nə ˈhal̪ɣapə]) adalah kepala Pemerintahan Skotlandia dan penjaga Lambang Negara Skotlandia. Menteri pertama mengepalai Kabinet Skotlandia dan terutama bertanggung jawab atas perumusan, pengembangan, dan penyajian kebijakan Pemerintah Skotlandia. Fungsi tambahan dari menteri pertama termasuk mempromosikan dan mewakili Skotlandia dalam kapasitas resmi, di dalam dan luar negeri.
+Menteri pertama dicalonkan oleh Parlemen Skotlandia oleh sesama MSP , dan secara resmi ditunjuk oleh monarki yang berkuasa. Anggota Kabinet Skotlandia dan menteri junior Pemerintah Skotlandia serta pejabat hukum Skotlandia, ditunjuk oleh menteri pertama. Sebagai kepala Pemerintahan Skotlandia, menteri pertama bertanggung jawab langsung kepada Parlemen Skotlandia atas tindakan mereka dan tindakan pemerintah yang lebih luas.
+Humza Yousaf menjadi Menteri Pertama Skotlandia dari Partai Nasional Skotlandia sejak 29 Maret 2023, setelah pengunduran diri Nicola Sturgeon. Yousaf terpilih sebagai calon oleh Parlemen Skotlandia pada 28 Maret 2023. Keesokan harinya Yousaf mengambil sumpah jabatan, menerima stempel Skotlandia dan diangkat secara resmi oleh Charles III.
+Jabatan Menteri Pertama Skotlandia saat ini dipegang oleh petahana John Swinney, yang mulai menjabat sejak pengunduran diri Humza Yousaf tahun 2024 dan setelah parlemen menominasikan dirinya untuk menjabat kembali setelah Pemilihan Umum Parlemen Skotlandia tahun 2026.
+Setelah referendum pada tahun 1997, di mana para pemilih Skotlandia memberikan persetujuan mereka, Parlemen Skotlandia dan Eksekutif Skotlandia (kemudian Pemerintah Skotlandia) dibentuk oleh Parlemen Inggris dan pemerintahan Partai Buruh yang dipimpin oleh perdana menteri, Tony Blair.
+Bekas Parlemen Skotlandia telah ditangguhkan setelah Acts of Union 1707, yang membentuk Parlemen Inggris Raya. Pembentukan kembali badan legislatif dan eksekutif khusus untuk Skotlandia dikenal sebagai devolusi dan mengawali penerapan pemerintahan dalam negeri atau pemerintahan sendiri dalam urusan dalam negerinya, seperti kesehatan, pendidikan, dan keadilan. Gerakan devolusi mencapai puncaknya pada tahun 1970-an, dan menghasilkan Komisi Kerajaan mengenai Konstitusi, yang mengarah pada Undang-Undang Skotlandia tahun 1978. Hal ini akan membentuk sebuah Eksekutif Skotlandia yang otonom dengan seorang pemimpin yang disebut 'Sekretaris Pertama', sebuah jabatan yang mana Strathclyde pemimpin politik Geoff Shaw diperkirakan akan terpilih. Shaw meninggal sebelum waktunya dan kegagalan referendum tahun 1979 menyebabkan UU tersebut tidak dilaksanakan.
+Setelah referendum tahun 1997 dan Undang-Undang Skotlandia tahun 1998, devolusi Skotlandia mengarah pada pembentukan jabatan menteri pertama sebagai kepala Pemerintahan Skotlandia yang dilimpahkan.
+Sejak tahun 1999, Sekretaris Negara Skotlandia pada Pemerintah Inggris mengalami pengurangan peran di Kantor Skotlandia yang berganti nama sebagai akibat dari pengalihan tanggung jawab kepada Parlemen Skotlandia dan Pemerintah Skotlandia.
+## Daftar Perdana Menteri
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Menteri_Pertama_Skotlandia
