@@ -561,8 +561,9 @@ def main():
     hero += t("p", t("a", "Dataset AI bersih untuk training (JSONL)",
                     'href="dataset.html"') + " - %d artikel, lisensi terbuka per artikel." % len(arts))
     searchbox = v("input", 'id="search" type="search" placeholder="Cari artikel" aria-label="Cari artikel"')
+    shufflebtn = t("button", "Acak artikel", 'type="button" id="shuffle" class="secondary"')
     noresult = t("p", "Tidak ada artikel yang cocok.", 'id="no-result" class="hidden"')
-    listing = searchbox + noresult + t("section", "\n".join(arts), 'class="list"')
+    listing = searchbox + shufflebtn + noresult + t("section", "\n".join(arts), 'class="list"')
     listing += t("script", "", 'src="assets/app.js"')
     home_desc = ("BelajarPedia: wiki Indonesia berisi %d artikel tentang apa saja, "
                  "tersimpan permanen di GitHub, dengan dataset AI bersih format JSONL "
