@@ -287,7 +287,7 @@ def mode_issue(s3, bucket):
         total2 = total_bucket(s3, bucket)
         baru = [(k, u) for k, u, lama in penyimpan if not lama]
         if baru:
-            daftar = "\n".join(f"- `{k}` ({format_bytes(u)})" for k, u in penyimpan)
+            daftar = "\n".join(f"- `{k}` ({format_bytes(u)})" for k, u, _lama in penyimpan)
             kunci_csv = ",".join(k for k, _ in penyimpan)
             komentar_issue(nomor, f"Terima kasih, lampiranmu sudah kubuatkan salinan permanen di penyimpanan B2 pemilik BelajarPedia:\n\n{daftar}\n\nTotal isi bucket sekarang {format_bytes(total2)} dari batas aman {format_bytes(BATAS_AMAN_BYTES)}. File berada di folder `pending/` menunggu pemilik memeriksanya.\n\n<!-- belajarpedia-b2:done {kunci_csv} -->")
             token = token_github()
