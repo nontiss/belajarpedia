@@ -77,9 +77,9 @@ def header_html(prefix):
     nav_inner = (
         t("a", "Beranda", 'href="' + prefix + 'index.html"')
         + t("a", "Kirim Artikel", 'href="' + prefix + 'kirim.html"')
-        + t("a", "GitHub", 'href="https://github.com/nontiss/wiki-latihan-ai"')
+        + t("a", "GitHub", 'href="https://github.com/nontiss/belajarpedia"')
     )
-    inner = t("a", "Wiki Latihan AI", 'class="brand" href="' + prefix + 'index.html"') + t("nav", nav_inner)
+    inner = t("a", "BelajarPedia", 'class="brand" href="' + prefix + 'index.html"') + t("nav", nav_inner)
     return t("header", inner)
 
 
@@ -90,7 +90,7 @@ def page(title, main_html, prefix):
         L + "head" + G,
         v("meta", 'charset="utf-8"'),
         v("meta", 'name="viewport" content="width=device-width, initial-scale=1"'),
-        t("title", esc(title) + " - Wiki Latihan AI"),
+        t("title", esc(title) + " - BelajarPedia"),
         v("link", 'rel="stylesheet" href="' + prefix + 'assets/style.css"'),
         L + "/head" + G,
         L + "body" + G,
@@ -129,7 +129,7 @@ def main():
             + t("p", esc(cat + " - " + tags), 'class="meta"')
         )
         arts.append(t("article", card_inner, 'class="card" data-search="' + search + '"'))
-    hero = t("h1", "Wiki Latihan AI")
+    hero = t("h1", "BelajarPedia")
     hero += t(
         "p",
         "Artikel tentang apa saja dari banyak orang. Artikel di sini disimpan permanen di repo GitHub ini, dan isinya bisa dipakai sebagai bahan belajar atau latihan AI.",

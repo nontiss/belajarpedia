@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", function () {
     setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
     var issueTitle = encodeURIComponent("Artikel baru: " + title);
     var issueBody = encodeURIComponent("Judul: " + title + "\nKategori: " + cat + "\n\n" + body);
-    issueLink.href = "https://github.com/nontiss/wiki-latihan-ai/issues/new?title=" + issueTitle + "&body=" + issueBody;
+    issueLink.href = "https://github.com/nontiss/belajarpedia/issues/new?title=" + issueTitle + "&body=" + issueBody;
     issueLink.textContent = "Kirim juga lewat GitHub Issue";
     issueLink.classList.remove("hidden");
   });

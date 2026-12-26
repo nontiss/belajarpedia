@@ -1,4 +1,4 @@
-# Wiki Latihan AI
+# BelajarPedia
 
 Website wiki putih bersih ala Wikipedia, online publik lewat GitHub Pages.
 Orang bisa membaca, mencari, dan mengirim artikel tentang apa saja.
@@ -6,8 +6,8 @@ Kumpulan artikelnya disimpan permanen dan bisa dipakai sebagai bahan latihan AI.
 
 ## Alamat
 
-- Website: https://nontiss.github.io/wiki-latihan-ai/
-- Repo: https://github.com/nontiss/wiki-latihan-ai
+- Website: https://nontiss.github.io/belajarpedia/
+- Repo: https://github.com/nontiss/belajarpedia
 
 ## Tempat simpan
 

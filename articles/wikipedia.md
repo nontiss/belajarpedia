@@ -14,4 +14,4 @@ Wikipedia adalah ensiklopedia daring yang bisa dibaca siapa saja secara gratis. 
 
 ## Wiki ini
 
-Wiki Latihan AI meniru semangat itu dalam skala kecil. Bedanya, tujuan utama kumpulan artikel di sini adalah menjadi bahan belajar bersama: dibaca manusia, dan sekaligus dipakai melatih AI. Siapa pun boleh mengirim artikel tentang apa saja lewat halaman Kirim Artikel.
+BelajarPedia meniru semangat itu dalam skala kecil. Bedanya, tujuan utama kumpulan artikel di sini adalah menjadi bahan belajar bersama: dibaca manusia, dan sekaligus dipakai melatih AI. Siapa pun boleh mengirim artikel tentang apa saja lewat halaman Kirim Artikel.
