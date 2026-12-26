@@ -29,15 +29,15 @@ Tanggal 3 Oktober 2005, Video Klip Because OF You yang menceritakan masa kecil K
 ## Televisi
 ## Iklan
 ## Penghargaan dan nominasi
-=== Academy of Country Music Awards
-=== American Country Awards
-==== Billboard Women in Music
-=== Dorian Awards
+ Academy of Country Music Awards
+ American Country Awards
+ Billboard Women in Music
+ Dorian Awards
 !scope="row"| 2019
 ## Golden Raspberry Awards
-=== Radio Music Awards
+ Radio Music Awards
 ! scope="row"| 2019
-=== CMT Music Awards
+ CMT Music Awards
 ## Nickelodeon HALO Awards
 ! width="5"|Year
 ! width="250"| Nominee
@@ -45,6 +45,6 @@ Tanggal 3 Oktober 2005, Video Klip Because OF You yang menceritakan masa kecil K
 ! width="65"| Result
 ! width="5"
 !2017
-=== TRL Awards
+ TRL Awards
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kelly_Clarkson

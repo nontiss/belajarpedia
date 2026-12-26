@@ -284,7 +284,9 @@ Ada juga pemakaian kata dengan yang tidak pada tempatnya pada ragam resmi. Berik
 Kalimat (22) salah jika mengungkapkan informasi bahwa surat itu diberikan kepada staf Saudara , tetapi benar jika mengungkapkan informasi bahwa staf kami dan staf Saudara bersama-sama memberikan surat itu. Kalimaat (23) tidak bersubjek karena kata dengan tidak pernah mendahului subjek. Berikut ini perbaikannya.
 - (22a) Kami berikan surat itu kepada staf Saudara .
 - (23b) Kemenangan itu menghantarkan Graf ke final.
-==Pemakaian Kata Dadah dan Berdadah==
+
+## Pemakaian Kata Dadah dan Berdadah
+
 Di dalam liputan perlombaan Olimpiade 1988, kita dikejutkan oleh berita penyalahgunaan obat perangsang steroid anabolik, antara lain, stanozolol, oleh beberap atlet. Yang mengherankan ialah bahwa untuk menyebut obat perangsang itu peliput dan pewarta Indonesia senang memakai kata doping untuk mengacu ke kata dadah (drug) itu. Padahal, stanozolol itu harus disebut dope dan bukan doping . Dope itu ialah a preparation of an illicit, habitforming or narcotic drug given to a recehorse or athlete to help their performance.
 Kita tampaknya kecanduan memakai kata dengan akhiran ing , seakan-akan tidak tahu perbedaan antara bentuk dengan ing dan tanpa ing sehingga tercatat "B.J. kedapatan menggunakan doping juga ..." golongan obat yang digunakan untuk doping ; per- doping- an". Ada verba atau kata kerja to dope, doped, doping yang memang berarti to treat or effect with dope sehingga dalam bahasa Indonesia dapat dibentuk kata mendadahi atau berdadah . Doping berpadanan dengan pendadahan jika dihubungkan dengan mendadahi , dan berpadanan dengan pendadahan jika bertalian dengan berdadah . Orang yang memakai dope disebut doper , yakni pedadah dalam bahasa Indonesia.
 Jika kita enggan memakai bahasa kita sendiri, sekurang-kurangnya kita dapat berusaha memakai kata Inggris yang tepat dan tidak bersikap "asal jadi".
@@ -843,7 +845,9 @@ Kalimat (6) itu sebagai bentuk kalimat aktir. Bentuk kalimat pasifnya adalah
 Sungguhpun begitu, kalimat yang berisi pemberitahuan kepada khalayak sebaiknya sebagai berikut.
 - Rumah ini dikontrakkan.
 Kata mau dalam kalimat seperti (7) itu tidak tepat digunakan karena rumah tidak memiliki kemauan atau kehendak.
-==Kosakata yang Bernuansa Makna dari Kata Indah==
+
+## Kosakata yang Bernuansa Makna dari Kata Indah
+
 Jika ingin berbahasa dengan baik, secara lisan atau tulis, kita harus cermat dalam memilih kata. Untuk itu, perhatikan kata-kata yang maknanya hampir sama. Berikut senarai kata yang bernuansa makna dari kata indah . Sebagai perbandingan senarai kata berikut dipasangkan dengan padanan bahasa Inggris.
 anggun nice
 ayu beateuos
@@ -879,7 +883,9 @@ paruh paro
 tenteram tentram
 zaman jaman
 ziarah jiarah
-==Makna Imbuhan peng-...-an dan –an==
+
+## Makna Imbuhan peng-...-an dan –an
+
 Ada pemakaian pasangan kata berimbuhan peng-...-an dan –an yang tidak mencerminkan perbedaan. Imbuhan peng- dapat juga berwujud pem-, pen-, peny- dan pe- , misalnya, kata pemberian yang sering dipakai seperti dalam kalimat berikut.
 - Rumah ini pemberian orang tua saya.
 Jika kita mengenal kata pengiriman dengan arti 'hal atau tindakan mengirim atau mengirimkan' dan penulisan bermakna 'hal atau tindakan menulis atau menuliskan', kata pemberian dalam kalimat di atas akan diartikan 'hal atau tindakan memberi atau memberikan'. Arti itu tentu tidak sesuai sebab gagasan dalam kalimat di atas ialah bahwa rumah itu merupakan barang yang diberikan oleh orang tua saya. Pengertian seperti itu dapat dinyatakan dengan kata berian . Bandingkan juga dengan kata kiriman yang berarti 'hasil tindakan mengirim' atau hal atau barang yang dikirimkan dan kata tulisan 'hasil tidakan menulis atau ditulis'

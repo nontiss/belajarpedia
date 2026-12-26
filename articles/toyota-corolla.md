@@ -8,7 +8,7 @@ tags: kendaraan toyota, sedan, hatchback, toyota, corolla
 Toyota Corolla adalah mobil jenis sedan kompak yang diproduksi oleh Toyota. Diperkenalkan tahun 1967, menjadi mobil terlaris di dunia sejak 1970, dengan penjualan lebih dari 40 juta unit tahun 2013. Tahun 1997, Corolla menjadi model mobil terlaris sedunia melampaui Volkswagen Beetle. Corolla tidak hanya diproduksi di Jepang, tetapi juga di berbagai negara seperti Amerika Serikat, Kanada, Indonesia, Afrika Selatan, Thailand, Inggris, Turki, serta beberapa negara lain.
 Corolla bermesin 4-silinder bensin dan di Jepang serta Eropa juga dipasarkan dengan mesin diesel. Bentuk body Corolla yang paling umum adalah sedan 4-pintu. Model body lain yang tersedia adalah Station wagon, dan Hatchback 3 dan 5 pintu. Model sport berbentuk Coupe 2-pintu pernah diproduksi dari tahun 1970-an sampai 1999 dengan nama Corolla Levin dan Sprinter Trueno . Pada tahun 1980-an, Levin dan Trueno juga tersedia dalam bentuk Liftback 3-pintu.
 Kompetitor Corolla yang utama adalah Honda Civic, Nissan Sunny atau Sentra, Mitsubishi Lancer, Mazda 323 yang kemudian digantikan oleh Mazda3, dan Subaru Impreza.
-__TOC__
+
 ## Generasi Pertama (1966-1969)
 Toyota Corolla generasi pertama dirancang secara sederhana dan diperkuat oleh mesin 2K 1100 cc yang diberi kode KE10 untuk Sedan, KE15 untuk Coupe , serta KE16 untuk Wagon. Di luar Jepang, negara pertama yang menjadi tujuan ekspor Corolla adalah Australia, kemudian Amerika Serikat (1968). Model facelift diperkenalkan pada tahun 1969 yang diperkuat oleh mesin 3K 1200 cc dan diberi kode KE11 untuk Sedan, KE18 untuk Wagon, serta KE17 untuk Sprinter Coupe .
 ## Generasi Kedua (1970-1973)

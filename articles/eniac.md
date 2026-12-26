@@ -25,7 +25,7 @@ Namun ide-ide yang berasal dari karya tersebut dan pengaruhnya pada orang-orang 
 Sejumlah perbaikan juga dilakukan kepada ENIAC sejak 1948, termasuk mekanisme pemrogram tersimpan read-only yang menggunakan Tabel Fungsi sebagai ROM program, sebuah ide yang ditawarkan John von Neumann.
 Perubahan ini mengurangi kecepatan ENIAC dengan faktor hingga 6 kali, tetapi juga mengurangi masa pemrograman hingga tinggal berjam-jam (dari sebelumnya yang mencapai berhari-hari), sehingga kekurangan kecepatan tersebut dianggap pantas.
 Hingga 2004, sebuah chip silikon berukuran 0,5 mm persegi mempunyai kapasitas yang sama dengan ENIAC, yang mengambil satu ruangan.
-__NOTOC__
+
 ## Bacaan lanjutan
 - Scott McCartney (1999). ENIAC: The Triumphs and Tragedies of the World's First Computer . Walker & Co. ISBN 0-8027-1348-3.
 - Herman H. Goldstine, The Computer from Pascal to Von Neumann . Princeton University Press, 1972.

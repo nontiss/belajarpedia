@@ -7,7 +7,7 @@ tags: teknik sipil, teknik pertanian, manajemen lahan, irigasi
 
 Irigasi atau pengairan merupakan upaya yang dilakukan manusia untuk mengairi lahan pertanian. Pada zaman dahulu, jika persediaan air melimpah karena tempat yang dekat dengan sungai atau sumber mata air, maka irigasi dilakukan dengan mengalirkan air tersebut ke lahan pertanian. Namun, irigasi dapat dilakukan dengan membawa air dengan menggunakan wadah kemudian menuangkan pada tanaman satu per satu. Di Indonesia, irigasi model seperti ini biasa disebut menyiram. Irigasi telah berlangsung sejak zaman Mesir Kuno, hingga saat ini telah banyak metode irigasi.
 ## Etimologi
-Kata "irigasi" dalam bahasa Indonesia berasal dari kata " irigatie " bahasa Belanda yang secara harfiah berarti "pengairan". __TOC__
+Kata "irigasi" dalam bahasa Indonesia berasal dari kata " irigatie " bahasa Belanda yang secara harfiah berarti "pengairan".
 ## Sejarah Irigasi di Indonesia
 ## Irigasi Mesir Kuno dan Tradisional Nusantara
 Sejak Mesir Kuno telah dikenal dengan memanfaatkan Sungai Nil. Di Indonesia, irigasi tradisional telah juga berlangsung sejak nenek moyang kita. Hal ini dapat dilihat juga cara bercocok tanam pada masa kerajaan-kerajaan yang ada di Indonesia. Dengan membendung kali secara bergantian untuk dialirkan ke sawah. Cara lain adalah mencari sumber air pegunungan dan dialirkan dengan bambu yang bersambung. Ada juga dengan membawa ember yang terbuat dari daun pinang atau menimba dari kali yang dilemparkan ke sawah dengan ember daun pinang juga.

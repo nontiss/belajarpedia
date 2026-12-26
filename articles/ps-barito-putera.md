@@ -53,7 +53,9 @@ Ranking Klub Asia
 ## Tim Utama
 ## Manajemen
 ## Staf Pelatih
-- == Sepanjang masa ==
+
+## Sepanjang masa
+
 Manejer Tim
 Pelatih Kepala
 Kapten

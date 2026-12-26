@@ -59,7 +59,10 @@ Masalah transportasi perkotaan dalam hal ini kemacetan lalulintas menjadi lebih 
 Dengan kondisi sarana angkutan umum yang belum memadai, mendorong masyarakat lebih memilih menggunakan kendaraan pribadi. Sementara dari sisi sosial budaya, keinginan seseorang untuk memiliki kendaraan pribadi sedikit banyak dipengaruhi adanya pandangan bahwa memiliki kendaraan bermotor mencerminkan status sosial di masyarakat. Memiliki mobil pribadi menjadi tolok ukur kesuksesan dalam bekerja, terutama bagi para perantau.
 Akibatnya ruas-ruas jalan yang dibangun di kota lebih banyak dipenuhi oleh kendaraan pribadi yang notabene hanya mengangkut penumpang jauh lebih sedikit dibandingkan daya angkut sarana angkutan umum massal. Sebagai perbandingan satu bus angkutan massal (rapid transit bus) mampu mengangkut lebih kurang 85 penumpang, sedangkan untuk mengangkut 85 orang dibutuhkan sekitar 51 mobil pribadi. Sementara saat ini di DKI Jakarta, rasio jumlah kendaraan pribadi dibandingkan kendaraan umum adalah 98% dibanding 2%. Rasio penggunaan kendaraan pribadi dibandingkan kendaraan umum adalah 44% dibanding 56% dari total 17 juta perjalanan.
 Kondisi ini mengingatkan kepada kritik Jane Jacobs terhadap bangkitan kendaraan bermotor di jalan-jalan kota-kota besar di Amerika seperti Los Angeles dan Detroit pada tahun 1950-an, yang disebutnya, the paradox of increasing car accessibility and decreasing intensity of users... where only a small minority of users are accomodated by the increase in surface traffic flow .
-====4. Penerapan Insentif dan Disinsentif Lalu Lintas (Masalah Penegakan Hukum)====kamu milea ya? aku dilan
+
+## 4. Penerapan Insentif dan Disinsentif Lalu Lintas (Masalah Penegakan Hukum)
+
+kamu milea ya? aku dilan
 wakwkakwkawkwakawkwkwakwakak cuman bercanda
 Selama ini penyelenggaraan transportasi DKI Jakarta kurang menerapkan prinsip insentif dan disinsentif. Kalaupun prinsip ini telah ada dalam praktiknya tidak berjalan secara efektif (dan tidak konsisten).
 Contoh pemberian insentif bagi masyarakat pengguna sarana angkutan umum bus Trans Jakarta dengan adanya jalur khusus bus (bus way). Namun pada saat peak hours terjadi antrian penumpang yang panjang, kondisi beberapa prasarana tidak terawat dan rusak, bahkan tingkat pelanggaran tehadap jalur khusus bus (bus way) tetap tinggi.

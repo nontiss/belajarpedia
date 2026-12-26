@@ -30,7 +30,7 @@ Bersama Siti Nuraini, anak-anaknya yakni Fedja Annur Sani, Safira Annu Sani, dan
 - Mahkamah (drama, 1988)
 - Jenderal Nagabonar (skenario film, 1988)
 - Surat-Surat Kepercayaan (kumpulan esai, 1997)
-=== Terjemahan
+ Terjemahan
 Sani menerima Anugerah Seni pada tahun 1969 dan Medali Bintang Mahaputera pada tahun 2000 dari Pemerintah Indonesia.
 ## Bacaan lebih lanjut
 - M.S. Hutagalung, Tanggapan Dunia Asrul Sani (1967)

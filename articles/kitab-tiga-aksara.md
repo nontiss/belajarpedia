@@ -11,7 +11,7 @@ Terjemahan bahasa Inggris yang paling umum ditemukan di internet maupun buku ada
 San Zi Jing terdiri dari beberapa bagian: pentingnya belajar; dasar-dasar angka dan alam; pedoman moral; mempelajari karya-karya klasik; sejarah dinasti secara menyeluruh; serta berbagai contoh dan nasihat mengenai perlunya belajar dengan tekun. Teks ini disusun secara cermat untuk memperkenalkan aksara-aksara yang sering digunakan dan bermanfaat dalam kehidupan sehari-hari.
 Diterjemahkan dari versi Bahasa Inggris ke Bahasa Indonesia oleh Majaputera Karniawan 謝偉强 Juni 2022
 Sumber
-__NOTOC__
+
 ## 01
 人之初,性本善。
 rén zhī chū , xìnɡ běn shàn 。

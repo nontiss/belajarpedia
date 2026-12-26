@@ -7,7 +7,7 @@ tags: kendaraan honda, sedan, honda
 
 Honda City merupakan kendaraan sedan yang diproduksi oleh perusahaan Jepang, Honda sejak tahun 1981 untuk pasaran Asia. City pertama kali diluncurkan tahun 1981 dengan kendaraan 3 pintu.
 City awalnya merupakan hatchback tiga pintu untuk pasar Jepang, Eropa, dan Australasia. City tiga pintu dihentikan produksinya pada tahun 1994 setelah generasi kedua dan digantikan oleh Honda Logo
-__TOC__
+
 ## Generasi Pertama (AA/FV/FA) (1981-1986)
 Honda City generasi pertama diperkenalkan November 1981. Diperkenalkan pertama kali dengan hatchback 3 pintu, mobil ini sangat populer di pasar Jepang karena pengaturan kursinya yang baik sehingga bisa menciptakan ruang yang lapang.
 Tersedia Honda Motocompo jika pelanggan membeli mobil tersebut.

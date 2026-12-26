@@ -423,6 +423,7 @@ def write_discovery_files(slugs):
         "- Halaman dataset: " + SITE + "/dataset.html",
         "- Sitemap: " + SITE + "/sitemap.xml",
         "- Kirim artikel: " + SITE + "/kirim.html",
+        "- Indeks pencarian JSON (title/url/category/summary/tags): " + SITE + "/search.json (%d artikel)" % len(slugs),
         "",
     ]
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines))
@@ -433,6 +434,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     arts = []
     slugs = []
+    search_entries = []
     for fn in sorted(os.listdir(ART)):
         if not fn.endswith(".md"):
             continue
@@ -457,6 +459,7 @@ def main():
             + t("p", esc(cat + " - " + tags), 'class="meta"')
         )
         arts.append(t("article", card_inner, 'class="card" data-search="' + search + '"'))
+        search_entries.append({"title": title, "url": "artikel/" + slug + ".html", "category": cat, "summary": summ, "tags": tags})
     hero = t("h1", "BelajarPedia")
     hero += t(
         "p",
@@ -478,6 +481,8 @@ def main():
         f.write(index_html)
     with open(os.path.join(ROOT, "dataset.html"), "w", encoding="utf-8") as f:
         f.write(dataset_page(set(slugs)))
+    with open(os.path.join(ROOT, "search.json"), "w", encoding="utf-8") as f:
+        f.write(json.dumps(search_entries, ensure_ascii=False))
     n_urls = write_discovery_files(slugs)
     print("built", len(arts), "articles; sitemap urls", n_urls)
 

@@ -8,7 +8,7 @@ tags: kendaraan toyota, sedan, toyota, camry
 Toyota Camry adalah mobil sedan kelas menengah atas yang diproduksi oleh Toyota, yang pasar utamanya adalah Amerika dan Australia. Camry meraih Mobil Terlaris di AS dari tahun 1997 sampai 2000, dan 2002 sampai 2020. Camry juga dijual di Jepang, serta berbagai negara Asia, Timur Tengah, dan Amerika Latin. Di Eropa, Camry tidak begitu laku, dan sempat tidak dipasarkan lagi, tetapi sejak 2019, Camry generasi terkini mulai dipasarkan di Eropa.
 Pada mulanya Camry berawal dari Celica Camry yang merupakan versi mahal dari Toyota Carina . Mobil ini hanya dijual di Jepang dari tahun 1980 sampai 1982.
 Sejak tahun 1998, Camry mulai memasuki pasar Indonesia untuk menggantikan posisi Toyota Corona Absolute yang sudah tidak diproduksi lagi.
-__TOC__
+
 ## Generasi pertama (1982-1986)
 Pertama kali diperkenalkan tahun 1982 dan ditempatkan posisinya di atas Toyota Corona.Camry dibuat dalam bentuk Sedan 4 pintu, dan Liftback 5 pintu. Mesin Camry adalah 1.8L dan 2.0L (68 kW (91 hp)) bensin, serta 2.0L (55 kW (74 hp)) diesel. Di Amerika, Camry ditawarkan dalam trim level Standard dan LE.
 ## Generasi kedua (1987-1991)

@@ -25,7 +25,7 @@ Konfirmasi arkeologi bahwa Bethelem merupakan kota di Israel ditemukan pada tahu
 menunjukkan bahwa meterai itu digunakan untuk menyegel tali yang menutup kiriman biji-bijian, anggur dan barang-barang lain sebagai pembayaran pajak pada sekitar abad ke-8 sampai ke-7 SM.
 ## Tempat kelahiran Yesus
 Kota ini adalah tempat kelahiran dari Dia "yang permulaannya sudah sejak purbakala, sejak dahulu kala" (Mikha 5:1). Di sinilah kelahiran Mesias dinantikan. Karena itu, Injil dan melaporkan bahwa Yesus Kristus, yang mereka beritakan sebagai sang Mesias, dilahirkan di Betlehem, meskipun ia kemudian dibesarkan di Nazaret, Galilea. Matius melaporkan bahwa Herodes, setelah kelahiran Yesus, memerintahkan "menyuruh membunuh semua anak di Betlehem dan sekitarnya, yaitu anak-anak yang berumur dua tahun ke bawah" ( ; ).
-=== Masa Romawi
+ Masa Romawi
 Kota ini hancur pada masa pemberontakan Bar Kokhba (132-135 M) dan orang-orang Romawi membangun sebuah tempat suci untuk Adonis di tempat kelahiran Yesus. Baru pada tahun 326 gereja Kristen pertama dibangun, ketika Helena, ibunda kaisar Kristen pertama, Konstantin, mengunjungi Betlehem.
 Pada masa pemberontakan Samaria pada 529, Betlehem dirampok, dan tembok-tembok kota serta Gereja Kelahiran dihancurkan, namun semuanya itu segera dibangun kembali berdasarkan perintah Kaisar Yustinianus. Pada 614, Persia menyerbu Palestina dan merebut Betlehem. Kisah yang diceritakan dalam sumber-sumber yang belakangan mengatakan bahwa mereka membatalkan rencana menghancurkan Gereja Kelahiran ketika mereka melihat gambar orang majus yang dilukiskan mengenakan pakaian Persia dalam salah satu mosaik di Gereja itu.
 ## Pemerintahan Arab dan Perang Salib

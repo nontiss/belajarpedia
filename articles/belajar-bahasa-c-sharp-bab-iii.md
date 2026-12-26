@@ -50,7 +50,10 @@ atau
 Sekarang, lakukan kompilasi terhadapnya! Anda akan melihat bahwa saat kompilasi, kompiler akan menampilkan kesalahan
 Divide by constant zero
 Saat kita menaruh angka 0 di sebelah kanan tanda pembagian di dalam program kita, kompiler cukup cerdas untuk menolak kode kita dengan mengeluarkan pesan semacam itu.
-Teks superscript ==Ekspresi, Operator, Operand dan Prioritasnya==
+Teks superscript
+
+## Ekspresi, Operator, Operand dan Prioritasnya
+
 Oke, sejauh ini, kita hanya menggunakan statemen-statemen yang di dalamnya hanya terdapat satu buah operator aritmetika saja. Sebenarnya, kita juga bisa membuat statemen yang di dalamnya terdapat banyak operator aritmetika yang berbeda-beda. Adalah sangat berguna untuk membuatnya ke dalam sebuah baris dibandingkan dengan membuatnya ke dalam beberapa baris yang justru nanti membuat program kita menjadi lebih panjang. Hanya saja, memang kita harus memiliki pengetahuan terlebih dahulu bagaimana caranya membangun ekspresi yang terdiri atas lebih dari satu operator tersebut. Di dalam The C# Language Specification bagian 7.2 , Microsoft mengatakan kaidah " An expression is constructed from operands and operators " (sebuah ekspresi dibangun dari beberapa operand dan beberapa operator).
 Berikut adalah contoh ekspresi sederhana yang memiliki dua buah operand , dan sebuah operator binary :
 Satu atau kedua operand tersebut dapat menjadi ekspresi aritmetika yang melibatkan operand lainnya. Hasil dari ekspresi di atas adalah hasil penjumlahan dari dua buah operand tersebut di atas.

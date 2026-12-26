@@ -235,11 +235,11 @@
     }
   ],
   "existing_articles_excluded": 6,
-  "articles_total_bytes": 15939120,
+  "articles_total_bytes": 15939052,
   "dataset": {
     "path": "dataset.jsonl",
-    "bytes": 15916838,
-    "sha256": "619e4a8e512fe53875bd81bb73b132e62ef618338184d6756253632905f28df9",
+    "bytes": 15917215,
+    "sha256": "f230d34cae6e5ec28d11c26184b4b81d7e5888418a833dceb4126eda7e8b5d1b",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -247,7 +247,7 @@
       "slug": "wikipedia-untuk-data-latihan",
       "title": "Wikipedia untuk data latihan",
       "source_type": "app_sendiri",
-      "source_url": "",
+      "source_url": "https://github.com/nontiss/belajarpedia/blob/main/articles/wikipedia-untuk-data-latihan.md",
       "license": "Milik pemilik (BelajarPedia)",
       "attribution": "Aplikasi Wiki latihan AI milik pemilik di Wabi",
       "bytes": 1226,
@@ -259,7 +259,7 @@
       "slug": "pelatihan-model-dari-nol",
       "title": "Pelatihan model dari nol",
       "source_type": "app_sendiri",
-      "source_url": "",
+      "source_url": "https://github.com/nontiss/belajarpedia/blob/main/articles/pelatihan-model-dari-nol.md",
       "license": "Milik pemilik (BelajarPedia)",
       "attribution": "Aplikasi Wiki latihan AI milik pemilik di Wabi",
       "bytes": 1012,
@@ -271,7 +271,7 @@
       "slug": "transformer-dan-token",
       "title": "Transformer dan token",
       "source_type": "app_sendiri",
-      "source_url": "",
+      "source_url": "https://github.com/nontiss/belajarpedia/blob/main/articles/transformer-dan-token.md",
       "license": "Milik pemilik (BelajarPedia)",
       "attribution": "Aplikasi Wiki latihan AI milik pemilik di Wabi",
       "bytes": 1075,
@@ -283,7 +283,7 @@
       "slug": "checkpoint-dan-held-out",
       "title": "Checkpoint dan held-out",
       "source_type": "app_sendiri",
-      "source_url": "",
+      "source_url": "https://github.com/nontiss/belajarpedia/blob/main/articles/checkpoint-dan-held-out.md",
       "license": "Milik pemilik (BelajarPedia)",
       "attribution": "Aplikasi Wiki latihan AI milik pemilik di Wabi",
       "bytes": 1163,
@@ -295,7 +295,7 @@
       "slug": "contoh-dialog-untuk-chatbot-latihan",
       "title": "Contoh dialog untuk chatbot latihan",
       "source_type": "app_sendiri",
-      "source_url": "",
+      "source_url": "https://github.com/nontiss/belajarpedia/blob/main/articles/contoh-dialog-untuk-chatbot-latihan.md",
       "license": "Milik pemilik (BelajarPedia)",
       "attribution": "Aplikasi Wiki latihan AI milik pemilik di Wabi",
       "bytes": 1204,
@@ -12243,5 +12243,6 @@
       "chars": 11745,
       "words": 1646
     }
-  ]
+  ],
+  "updated_at": "2026-12-26T09:46:45+00:00"
 }
