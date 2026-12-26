@@ -1,0 +1,18 @@
+---
+title: Transparent Airfares Act of 2014
+category: Proposed legislation of the 113th United States Congress
+summary: The Transparent Airfares Act of 2014 ( ) was a proposed legislation that would have changed government regulations about how airlines advertise fares so that they could advertise the base, listing government imposed taxes and fees separatel
+tags: proposed legislation of the 113th united states congress, airlines of the united states, aviation in the united states, transparent, airfares
+---
+
+The Transparent Airfares Act of 2014 ( ) was a proposed legislation that would have changed government regulations about how airlines advertise fares so that they could advertise the base, listing government imposed taxes and fees separately.
+## Provisions of the bill
+This summary is based largely on the summary provided by the Congressional Research Service, a public domain source.
+The Transparent Airfares Act of 2014 would declare that it shall not be an unfair or deceptive practice for an air carrier or other covered entity to state the base airfare in an advertisement or solicitation for passenger air transportation if it clearly and separately discloses: (1) the government-imposed taxes and fees for the air transportation, and (2) its total cost.
+H.R. 4156 would require the United States Department of Transportation (DOT) to promulgate a rule related to how prices for certain types of air transportation are advertised. Under current policies, DOT requires that advertised prices for air travel reflect the total price per passenger to be paid by customers, including government-imposed taxes and fees. Under H.R. 4156, sellers of air transportation could instead advertise base airfares, provided that advertisements also disclose the amount of additional government-imposed taxes and fees that customers would pay. The bill was referred to the United States House Committee on Transportation and Infrastructure and the United States House Transportation Subcommittee on Aviation. On July 24, 2014, it was ordered reported alongside House Report 113-554. It passed the 113th Congress (2013-2014).
+## Debate and discussion
+Passage of the bill was seen as a "victory for airlines and their workers' unions." The airlines argued that being forced to include government taxes and fees in their advertised ticket price hides from the public the amount of their ticket that is government mandated forced costs and hurts the airlines' business.
+Jean Medina of the organization Airlines for America (A4A) argued that the federal government is "burying tax hikes in the advertised cost of a ticket, hiding these considerable charges from consumers who pay them."
+Rep. Bill Shuster, who introduced the bill, said that "this bill will allow airlines and travel agents to display the actual costs in a transparent way, in order to allow customers to see the base airfare and government taxes and fees." Yet no rule prevented airlines and travel agents to do so, as long as they also state "the entire price to be paid by the customer to the carrier, or agent". Shuster thought that "it is only fair that consumers know what they are paying for," which is what consumers already did. The U.S. Travel Association argued against the bill, with President Roger Dow saying that "by no means should we undo the existing rule that enables consumers to see the full bottom-line price when they're ticket shopping."
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Transparent_Airfares_Act_of_2014&oldid=1356689992

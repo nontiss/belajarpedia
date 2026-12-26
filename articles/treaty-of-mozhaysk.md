@@ -1,0 +1,18 @@
+---
+title: Treaty of Mozhaysk
+category: Livonian War
+summary: The Treaty of Mozhaysk (also Moshaisk or other transliterations of Можайск) was a Danish-Russian treaty concluded on 7 August 1562, during the Livonian War.
+tags: livonian war, 1560s treaties, 1562 works, treaty, mozhaysk
+---
+
+The Treaty of Mozhaysk (also Moshaisk or other transliterations of Можайск) was a Danish-Russian treaty concluded on 7 August 1562, during the Livonian War. While not an actual alliance, the treaty confirmed the amicable Dano-Russian relation and obliged the parties to not support the other parties in the war, to respect each other's claims in Old Livonia, and to grant free passage to each other's merchants.
+By 1562, Frederick II of Denmark-Norway and Ivan IV of Russia were two of several parties claiming superiority rights in Livonia, none of whom was able to decide the conflict for themselves. Instead of engaging in open war, Frederick II and Ivan IV preferred to uphold the long tradition of amicable Dano-Russian relations. The treaty has been noted for the circumstances that a European great power met the Russian tsardom on equal footing, and that no prior military decision forced the parties to conclude it.
+In practice, the treaty was not wholly implemented. This was in part due to Frederick II's limited engagement in Livonia, where his brother Magnus pursued his own policies. In the subsequent war years, while not antagonizing Frederick II, Ivan IV would deal with Magnus directly, eventually making him king of Livonia as his vassal.
+## Livonia in 1562
+In 1562, during the early stage of the Livonian War, the territory of the present-day states Estonia and Latvia (then Terra Mariana or Old Livonia) was contested between Sigismund II Augustus of Poland–Lithuania, Ivan IV "The Terrible", tsar of Russia, Frederick II of Denmark-Norway and Erik XIV of Sweden. The Livonian Confederation had turned to Poland-Lithuania for protection in the 1557 Treaty of Pozvol, provoking the intervention of Ivan IV who, despite significant territorial gains and the important victory at Ermes (Ergeme), was unable to subordinate all Livonia. forming the duchies of Livonia and Courland and Semigallia. With Reval (Tallinn) accepting Swedish superiority, also in 1561, Sweden had established a dominion in Estonia despite the protests of Frederick II, who claimed historical rights on the area and had already purchased the Bishopric of Ösel–Wiek in western Estonia.
+## Interests of Frederick II, Ivan IV and Magnus
+Frederick II focussed on his competition with Erik XIV of Sweden for hegemony in and around the Baltic Sea, which in 1563 culminated into the Northern Seven Years' War. Ivan IV likewise did not wish a conflict with Frederick II, as he was unable to reach an understanding with the other parties in the Livonian war, Sweden and Poland-Lithuania, and was pressed by Crimean Tartar invasions at his tsardom's southern frontier. Magnus turned to his brother's court in Copenhagen hoping that Frederick II would abandon his policy of minimal involvement and enter the Livonian conflict on his side. The delegation was headed by Frederick II's hofmeister Eiler (also Eller, Elias) Hardenberg, and further included Jacob Brokenhusen, Jens Truelsen Ulfstand and Zacharias Vheling. Negotiations lasted only a month, and the treaty was concluded on 7 August in Mozhaysk (Можайск) west of Moscow.
+The treaty did not contain an expiry date.
+However, the parties were unable to draw practical advantages from the treaty.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Treaty_of_Mozhaysk&oldid=1354822908

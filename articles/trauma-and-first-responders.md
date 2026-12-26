@@ -1,0 +1,53 @@
+---
+title: Trauma and first responders
+category: Stress-related disorders
+summary: Trauma in first responders refers to the psychological trauma experienced by first responders, such as police officers, firefighters, and paramedics, often as a result of events experienced in their line of work.
+tags: stress-related disorders, trauma, first, responders
+---
+
+Trauma in first responders refers to the psychological trauma experienced by first responders, such as police officers, firefighters, and paramedics, often as a result of events experienced in their line of work. The nature of a first responder's occupation continuously puts them in harm's way and regularly exposes them to traumatic situations, such as people who have been harmed, injured, or killed.
+These occupations subject individuals to a great deal of traumatic events, resulting in a higher risk of developing post-traumatic stress disorder (PTSD), major depressive disorder (MDD), panic disorder (PD), and generalized anxiety disorder (GAD).
+These can consist of fully trained positions such as law enforcement officers, firefighters, search and rescue personnel, paramedics, emergency medical technicians (EMTs), and emergency medical dispatchers (EMDs) but also includes passersby and citizen volunteers.
+## Law enforcement
+The demand to care for and interact with all members of the community often results in compassion fatigue among police officers. Additionally, the need to care for each individual, and specifically any victims, on a crime scene can create a feeling of moral suffering, which can be further broken down into either moral distress or moral injury Moral distress entails experiencing pain and mental health issues that affect the individual in situations during which they are expected to make the correct decision but they are unable to do so due to an external barrier. The severity of the incidents that firefighters are involved in, and the emotional skills needed to cope with this stress can lead to acute stress disorder (ASD) and, eventually, PTSD. Search and Rescue personnel share similar occupational experiences with firefighters, and the severity and degree of trauma of events that these teams must respond to might have an impact upon these individual's emotional and mental health.
+## EMS Personnel
+EMTs and paramedics, amongst other first responders, can suffer from posttraumatic stress symptoms and depressive symptoms as a result of repeated exposure to human pain and suffering on a daily basis. A study of paramedics reported more than 80% of paramedics in a large urban area experienced: the death of a patient while in their care, the death of a child, and violence. In addition to this, the same study reported that 70% had been assaulted on the job and 56% reported experiencing events which could have resulted in their own death. Acute stress is a fundamental adaptive response, but psychological stress at work can lead to illness and reduced productivity.
+Research has largely focused on trauma among more stereotypical first responders such as firefighters or police officers, however, there is an increasing amount of research investigating the biometric stress parameters such as heart rate among emergency dispatchers. First responders have a high emotional impact when dealing with trauma due to the fact they don't allow their feelings to interfere with their jobs. First responders must keep their emotions under control so that they can help victims; this type of behavior eventually has a toll on the responder.
+## Prevalence of PTSD
+PTSD is characterized by, "exposure to actual or threatened death, serious injury, or sexual violence" either directly or indirectly, intrusion, persistent avoidance of stimuli associated with the event, negative alterations in cognitions and mood, and marked alterations in arousal and reactivity following a traumatic experience. Symptoms must last longer than one month, cause clinically significant distress in social or occupational functioning, and not be attributed to other conditions or substances. "Nearly 400,000 first responders in the United States, and 10% worldwide are suffering from PTSD symptoms."
+## Stigma and underreporting
+Due to the stigma associated with having a mental health disorder among first responders, individuals at these jobs tend to under report symptoms to avoid judgment by peers and supervisors, demotion, or a decrease in responsibilities at work.
+## Risk factors
+First responders risk for developing stress-related health problems is greater than the general population. This could include such things as flashbacks, nightmares, and recurring thoughts, emotional numbness, avoidance of people or places trauma has taken place. "Nearly 400,000 first responders in the United States, and 10% worldwide are suffering from PTSD symptoms." This would also include U.S. soldiers being linked to PTSD as many are first responders when they come back to the United States after deployments. Post-traumatic stress disorder (PTSD) and major depressive disorder (MDD) are the two most prevalent disorders among first responders. These disorders can begin from the stress of the job or a preexisting stress that comes from the job the first responder is doing now. This type of stress can lead to alcohol drinking which is widespread among first responders. Drinking often helps manage, or soften job-related stress and the exposure to the distressing incidents. This puts first responders at a higher risk of developing alcohol use disorders (AUD) There has been little research on the health risks of first responders because getting help from psychologist have been voluntary and many first responders decline the help. Individuals who experience repeated traumatic events have an increased risk of developing PTSD. Lack of social support is significantly associated with an increase of feelings of hopelessness and suicide.
+## Comorbid disorders
+Among law enforcement officers, "chronic pain, cardiovascular problems, arthritis, substance use, depression, anxiety, and suicide" present comorbid with PTSD.
+During orientation, training, or an academy, first responders should be told about any job-related resources available to them. This include Critical Incident Stress Teams, Peer Support Teams, or Employee Assistance Programs. It is worth noting that social support has shown a decreased stress and lowered PTSD symptoms in first responders When first responders can come together and talk about similar situations they showed resilience with the support network. Education at the academy on signs and symptoms of depressive behavior and resources available to first responders shows others are feeling the same way. The federal government is looking into promoting mental health training for each occupation. There is a stigma that comes from asking for help and this could be why the research on first responders is so low.
+## Screening
+Prior to entering a first responder career, there is some evidence that screening can occur to help predict and train certain people who may have predictors of developing PTSD. During this study, new paramedic students were evaluated based on multiple factors. These factors included things like: their psychiatric history, trauma exposure, neuroticism, perceived resilience to stress, and depressive attributions. During this two-year study, it was determined that first responders who were at risk for developing PTSD or major depression could be identified within the first week of their training.
+This screening tool should only be used to help a provider with the awareness of developing PTSD. It is illegal for an employer to screen or deny a provider based on these findings.
+## Treatment
+## Post-crisis interventions
+Following a traumatic event, there are multiple treatments for post-traumatic symptoms used for individuals in these populations. Common treatment for first responders with PTSD are cognitive behavioral therapy (CBT), CBT as exposure therapy, prolonged exposure therapy (PE), brief eclectic psychotherapy (BEP), eye movement desensitization and reprocessing (EMDR), and Critical Incident Stress Debriefing (CISD).
+## Psychological Therapies
+Psychological therapies are usually recommended first in people who have PTSD that require treatment. A mixture of a medication and psychological therapy may be recommended if the individual has chronic, severe or persistent PTSD. A doctor may refer the individual to a clinic that specializes in treating PTSD, depending on the proximity of one.
+## Cognitive Behavioral Therapy (CBT)
+Cognitive behavioral therapy (CBT) focuses on the relationship between thoughts, feelings and behaviors.
+EMDR was found to be more effective at treating PTSD among first responders than a stress management program.
+Although CISD is commonly practiced with police officers, firefighters, and paramedics, this treatment has been associated with an increased risk of PTSD and alteration of memories of the traumatic event, therefore is not recommended.
+## Barriers to treatment
+Barriers to receiving mental health care are not uncommon, however first responders face unique challenges. In a review of studies assessing barriers to care among first responders, 33.1% of participants reported experiencing some barrier to receiving treatment for PTSD.
+## PTSD regulations
+In many states, there are no regulations regarding the protection or treatment for first responders after experiencing a traumatic event. The following states have enacted some type of legislation regarding PTSD and first responders:
+Colorado: Recognizes PTSD under workers' compensation for first responders
+Florida: Recognizes PTSD under workers' compensation for first responders
+Idaho: Recognizes PTSD under workers' compensation for first responders
+Maine: Created true occupational presumption for PTSD
+Massachusetts: Ensures that first responders have access to mental health resources after a traumatic event.
+Minnesota: Recognizes PTSD under workers' compensation for first responders
+New York: Allows first responders to claim for mental injury after extraordinary work-related stress
+South Carolina: $500,000 fund to assist first responders with costs associated with the treatment of PTSD
+Texas: Recognizes PTSD under workers' compensation for first responders
+Vermont: Created true occupational presumption for PTSD, recognizes PTSD under workers' compensation for first responders
+Washington: Recognizes PTSD under workers' compensation for first responders
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trauma_and_first_responders&oldid=1336563826

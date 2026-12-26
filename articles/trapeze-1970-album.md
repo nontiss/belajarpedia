@@ -1,0 +1,19 @@
+---
+title: Trapeze (1970 album)
+category: 1970 debut albums
+summary: Trapeze is the debut studio album by British rock band Trapeze. Recorded in 1969 at Morgan Studios and Decca Studios, it was produced by the Moody Blues bassist John Lodge and released in May 1970 as the second album on Threshold Records, a
+tags: 1970 debut albums, trapeze (band) albums, threshold records albums, trapeze, album
+---
+
+Trapeze is the debut studio album by British rock band Trapeze. Recorded in 1969 at Morgan Studios and Decca Studios, it was produced by the Moody Blues bassist John Lodge and released in May 1970 as the second album on Threshold Records, a record label founded by Lodge's band. Trapeze is the band's only album to feature founding member John Jones (vocals, trumpet); both he and Terry Rowley (organ, piano, flute) left shortly after its release. (Rowley rejoined in 1974.)
+Unlike the band's later material, which was primarily categorised as blues and hard rock, Trapeze has been described by commentators as a progressive or psychedelic rock album, owing partly to the presence of brass instruments and keyboards on the album. Songwriting was typically led by Jones, Galley and Hughes, with Rowley also co-writing two tracks. "Send Me No More Letters" was released as the only single from the album in 1969, backed with fellow album track "Another Day".
+## Background and release
+Trapeze was formed in March 1969 by former The Montanas members John Jones (vocals, trumpet) and Terry Rowley (organ, guitar, piano, flute), along with former Finders Keepers members Mel Galley (guitar, vocals), Glenn Hughes (bass, piano, vocals) and Dave Holland (drums). The five-piece recorded their self-titled debut album later in the year at London's Morgan Studios and Decca Studios. The recordings were produced by John Lodge, whose band the Moody Blues had earlier signed Trapeze as the first act to their new record label Threshold Records. "Send Me No More Letters" was released as a single in 1969, and Trapeze was released in May 1970. The album was the band's only release to feature Jones and Rowley, both of whom left shortly after its release to return to The Montanas.
+## Composition and style
+The material featured on Trapeze was primarily written by Galley, Hughes and Jones – Galley was credited on seven tracks, Hughes and Jones on five each, and Rowley on two. In the liner notes for a 2004 reissue of the album by Lemon Recordings, journalist Nigel Williamson described Trapeze as "a classic period example of English prog, mixing pastoral whimsy, swirling psychedelia, rock guitars and pop harmonies". Similarly, Eder identified that the album featured an array of "lush choruses, psychedelic interludes, and hook-laden romantic ballads", amounting to "high-energy music within the context of psychedelic pop/rock".
+## Critical reception
+Media response to Trapeze was generally positive. Eder praised the performances of the "core trio" of Galley, Hughes and Holland, who he claimed "[found] a good compromise with Rowley and Jones' more lyrical, psychedelic pop sensibilities", but noted that "it's clear that three of these musicians are holding back to one degree or another in these surroundings". He also highlighted "Fairytale" and "Am I" as the album's standout songs, which he claimed "[pointed] the way to [the band's] future sound" following their reduction to the aforementioned trio. Billboard hailed Trapeze as "a candidate for big chart action", praising the performance in particular of Hughes, highlighting "Send Me No More Letters" and "Fairytale", and praising the band's "strong rock personality" on the record.
+## Track listing
+## Personnel
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trapeze_%281970_album%29&oldid=1354249016

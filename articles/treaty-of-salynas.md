@@ -1,0 +1,16 @@
+---
+title: Treaty of Salynas
+category: 1398 in Europe
+summary: The Treaty of Salynas ( ; ) was a peace treaty signed on 12 October 1398 by Vytautas the Great, the ruler of Lithuania, and Konrad von Jungingen, the Grand Master of the Teutonic Knights.
+tags: 1398 in europe, 14th century in lithuania, treaties of the teutonic order, treaty, salynas
+---
+
+The Treaty of Salynas ( ; ) was a peace treaty signed on 12 October 1398 by Vytautas the Great, the ruler of Lithuania, and Konrad von Jungingen, the Grand Master of the Teutonic Knights. It was signed on an islet of the Neman River, probably between Kulautuva and the mouth of the Nevėžis River. It was the third time, after the Treaty of Königsberg (1384) and Treaty of Lyck (1390), that Vytautas promised Samogitia to the Knights. A truce between Vytautas and the Knights was signed in 1396. Vytautas needed to secure his western front as he was planning a massive campaign against the Golden Horde, which resulted in a disaster at the Battle of the Vorskla River in 1399.
+## Treaty
+Vytautas' friend and former captive, Marquard von Salzbach, helped to negotiate the agreement. A preliminary treaty was signed on 23 March 1398, in Hrodna; it was finalized in October 1398. The treaty recognized spheres of influence: Veliky Novgorod for Vytautas and Pskov for the Knights. While such a declaration had no political force, it was a reply to demands by Jadwiga of Poland to pay Polish taxes.
+## Aftermath
+After signing the treaty, the Order attempted to take control of Samogitia. They took many hostages into Prussia and presented Samogitian nobles with gifts such as wool, salt, and clothes. They also built fortresses – one with Vytautas' help near the Nevėžis River and another (named Friedeburg) near Dubysa. However, disagreements soon arose when the Order demanded the return of about 4,000 peasants who had escaped into Lithuania. Vytautas argued that they were free people and had the right to choose where to live. This caused Pskov to accept the suzerainty of the Grand Principality of Moscow in 1399.
+In March 1401, Vytautas signed the Union of Vilnius and Radom and was recognized as the Grand Duke alongside Jogaila. Assured of Polish support, he violated the treaty, supporting a local rebellion of the Samogitians, capturing and burning the two newly built castles. In the fall of 1401, the Knights raided Kaunas and Hrodna; in May 1402, the Samogitians burned Klaipėda. Vytautas joined the conflict in 1402 by attacking Gotteswerder. Jogaila's brother Švitrigaila joined the war on the side of the Teutonic Knights as he had laid claim to the throne of the Grand Duchy of Lithuania. He confirmed the Treaty of Salynas in exchange for Order's military assistance.
+However, neither side could achieve decisive victory, and Vytautas wished to concentrate his attention on troubles in Smolensk, so the Treaty of Raciąż was signed on 22 May 1404. It mirrored the Treaty of Salynas, but did not solve the disputes. The second Samogitian uprising in 1409 resulted in the Battle of Grunwald in 1410.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Treaty_of_Salynas&oldid=1331672579

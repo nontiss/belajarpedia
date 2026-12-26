@@ -1,0 +1,16 @@
+---
+title: Treaty of Canterbury (1416)
+category: 1416 in England
+summary: The Treaty of Canterbury was a diplomatic agreement concluded between Sigismund, Holy Roman Emperor, and King Henry V of England on 15 August 1416. The treaty resulted in a defensive and offensive alliance against France.
+tags: 1416 in england, 1410s in the holy roman empire, treaties of medieval england, treaty, canterbury
+---
+
+The Treaty of Canterbury was a diplomatic agreement concluded between Sigismund, Holy Roman Emperor, and King Henry V of England on 15 August 1416. The treaty resulted in a defensive and offensive alliance against France.
+## Precipitating events
+Sigismund began to shift his alliance from France to England after the French defeat at the Battle of Agincourt on 25 October 1415. After departing from the Council of Constance, Sigismund arrived in Paris on 1 March 1416. He was unable to reach an agreement with the French government because Bernard VII, Count of Armagnac wanted to maintain his naval blockade of Harfleur and prevent the English from maintaining a naval base in Normandy. In addition, Sigismund could not create an agreement that satisfied both the opposing Orléanist and Burgundian factions of the government.
+As a result of his struggles in creating an agreement, Sigismund travelled to London on 3 May 1416 to negotiate with Henry V of England. Upon his arrival, Sigismund was made a Knight of the Garter, viewed a session of parliament and was gifted a golden necklace that was created by Hermann Ruissel and featured white enamel bears, one of Henry's heraldic devices. However, Sigismund still wanted a peace settlement and continued negotiating with France as well. In July 1416, Sigismund convinced Henry V and the French government to hold a conference in Paris between King Charles VI of France, Sigismund and Henry V to discuss a possible peace treaty.
+However, Bernard VII of Armagnac, having lost the Battle of Valmont in 1416, convinced Charles VI and the French government to reject the embassy because he believed that it was just a scheme that would result in the English gaining the territory of Harfleur. Angered by the rejection, Sigismund resorted to creating the Treaty of Canterbury with only England, on the grounds that France favoured the schism and opposed any peace agreement with England.
+## Motivations
+Sigismund wanted to unify the Catholic Church and end the Papal schism. However, he believed that the tensions between the English and the French served as a major obstacle to accomplishing unification. In addition, Sigismund desired to create a united Europe to fight in a crusade against the Ottoman Empire. However, before the end of Henry V's reign, the policies established by the Treaty of Canterbury had been abandoned because Sigismund became more involved in the Council of Constance and his control over Bohemian territory and less concerned with Anglo-French politics. All of those distractions meant that Sigismund was never able to create any military support and that the true intent of the treaty was not fulfilled.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Treaty_of_Canterbury_%281416%29&oldid=1382512137

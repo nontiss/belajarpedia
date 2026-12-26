@@ -1,0 +1,23 @@
+---
+title: Transport in Western Sahara
+category: Transport in Western Sahara
+summary: Transport in Western Sahara is very limited by sea, road and air with camels being the primary means of transportation in the desert area. Road transport by buses remain the major mode of transportation.
+tags: transport in western sahara, transport, western, sahara
+---
+
+Transport in Western Sahara is very limited by sea, road and air with camels being the primary means of transportation in the desert area. Road transport by buses remain the major mode of transportation. The longest conveyor belt in the world is long, from the phosphate mines of Bu Craa to the coast south of Laayoune. The belt moves about 2,000 metric tons of rock containing phosphate every hour from the mines to El-Aaiun, where it is loaded and shipped.
+Portions of Western Sahara were a Spanish Colony until 1975 as the last colonial province in Africa. A war erupted between those countries and the Sahrawi national liberation movement, the Polisario Front, which proclaimed the Sahrawi Arab Democratic Republic (SADR) with a government in exile in Tindouf, Algeria. Mauritania withdrew in 1979, and Morocco eventually secured control of most of the territory, including all the major cities and natural resources. A UN brokered ceasefire was implemented from 1991 between Polisario and Moroccan forces.
+The world's longest cargo train, the Mauritania Railway cargo train, crosses the southeastern corner of Western Sahara for a short distance. Transit through Western Sahara was disrupted during the war between Polisario and Moroccan forces before the ceasefire was implemented in 1991.
+## Background
+Portions of Western Sahara were a Spanish Colony till 1975 as the last colonial province in Africa. A war erupted between those countries and the Sahrawi national liberation movement, the Polisario Front, which proclaimed the Sahrawi Arab Democratic Republic (SADR) with a government in exile in Tindouf, Algeria. Mauritania withdrew in 1979, and Morocco eventually secured control of most of the territory, including all the major cities and natural resources.
+Polisario was formed in 1973 to fight for the rights of Saharawi Arab African People. Polisario attacked Moroccan positions many times and have retaliated. Continued war was waged between Polisario and Morocco over prominence in the region backed by Algeria for Polisario and US, France and Saudi Arabia for Morocco. Polisario were successful in cutting the transport of Phosphorus across Western Sahara to the Atlantic Coast. The transport infrastructure of the region, including the border towns of Morocco was affected during the wars.
+## Road transport
+Western Sahara has no rail service, with the exception of a section of the Mauritania Railway; which (since the closure of the Choum Tunnel), cuts across the extreme south-eastern corner of the territory. The rail-route is considered the world's longest cargo train covering a distance of . Passengers with tickets ride in cramped cars while many illegal passengers, sometimes with livestock, ride on top of freight cars.
+There are only of roads, of which are metalled. A small network of highways provides limited ground travel connections. N1 highway is a major roadway traversing along the Atlantic coastline of the country. There are a few roads in the north and only two roads in the south that branch off of N1. All other roads are local ones in the various cities and towns. Off road driving is considered dangerous since there are "thousands of unexploded mines" in the area. There are only 4 companies licensed to use buses in Western Sahara which are: CTM, Supratours, Satas and Sat; CTM and Supratours buses have daily service from Dakhla to Marrakech via Laayoune and Agadir.
+## Rail transport
+Since the closure of the Choum Tunnel, a section of Mauritania Railway cuts through the Polisario Front-controlled part of the Western Sahara ( ).
+## Ports
+The major port in Western Sahara is Ad Dakhla - small docking facility (Port Marchand Lassarga/Port-Îlot) located in a shelter bay south of the airport, Cabo Bojador - small port with fishing boats store inland and Laayoune (El Aaiun) - major deep water port facility; used by vessels carrying phosphate, large fishing vessels and military patrol boats. The longest conveyor belt in the world is long, from the phosphate mines of Bu Craa to the coast south of Laayoune.
+The belt moves about 2,000 metric tons of rock containing phosphate every hour from the mines to El-Aaiun, where it is loaded and shipped.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Transport_in_Western_Sahara&oldid=1378916107

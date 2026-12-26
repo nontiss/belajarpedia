@@ -1,0 +1,18 @@
+---
+title: Treaty of Chernomen
+category: Treaties of the Second Bulgarian Empire
+summary: The Treaty of Chernomen ( ) was a treaty between the Bulgarian Empire and the Byzantine Empire signed on 13 May 1327 by Michael Shishman and Andronikos III Palaiologos. The treaty was followed by several other agreements.
+tags: treaties of the second bulgarian empire, treaties of the byzantine empire, 14th century in bulgaria, treaty, chernomen
+---
+
+The Treaty of Chernomen ( ) was a treaty between the Bulgarian Empire and the Byzantine Empire signed on 13 May 1327 by Michael Shishman and Andronikos III Palaiologos. The treaty was followed by several other agreements.
+## Background
+In the beginning of 1327 Bulgaria became involved in the third and final stage of the Byzantine civil war of 1321–1328 between Andronikos II and his grandson Andronikos III. Despite the inconsistent Serbian policy in his assistance, the old emperor managed to negotiate the support of the Serbian king Stephen Dečanski which urged Andronikos III to tighten his relations with the Emperor of Bulgaria. Michael Shishman, who fought against Andronikos III three years earlier, was interested to help because he was in strained relations with Serbia after his divorce with Anna Neda and was disturbed by the marriage of Stephen Dečanski to the cousin of the old emperor Maria Palaiologina.
+## Treaty
+Michael Shishman and Andronikos III met at Chernomen on the Byzantine–Bulgarian border in May 1327. Since the negotiations were supposed to be secret, they used for pretext the desire of the Byzantine empress Rita of Armenia to meet her daughter Maria Palaiologina, whom she had not seen for 23 years and Andronikos III was allegedly anxious to see his sister as well. John Kantakouzenos, who was present during the negotiations, intentionally concealed their real purpose and described them as a private meeting between relatives and only writes about eight days of rejoicing and feasts.
+However, during these eight days the emperors met several times in private or officially with their delegations. Eventually they reached an agreement for mutual help against their enemies. Michael Shishman had to provide assistance against Andronikos II, while the young emperor was obliged to help Michael Shishman against the King of Serbia. Surprised by the quick victory of his ally, Michael Shishman offered help to Andronikos II in return of the surrender of all border lands and money. He sent 3,000 horsemen under the command of Ivan the Russian to guard him, but his real intention was to capture the old emperor and Constantinople. After the interference of Andronikos III, however, the plot failed and the Bulgarian detachment returned home.
+After several showdown campaigns without field battles and mutual accusations for not respecting the Treaty of Chernomen, Michael Shishman and Andronikos III renegotiated peace in October 1328. The Bulgarians agreed not to take territory and were awarded large amount of money. As the relations between Bulgaria and Serbia were deteriorating and the two countries were on the course of war, They agreed to attack Serbia, but the Bulgarian army was defeated in the Battle of Velbazhd on 28 July 1330 and Michael Shishman was mortally wounded and died. When the news of the disaster reached Andronikos III, he abandoned the campaign against Serbia and turned on Bulgaria, but suffered a defeat at Rusokastro.
+## Footnotes
+## Citations
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Treaty_of_Chernomen&oldid=1391694836

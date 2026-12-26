@@ -1,0 +1,18 @@
+---
+title: Treaty of Saginaw
+category: 1819 treaties
+summary: The Treaty of Saginaw , also known as the Treaty with the Chippewa , was made between Gen.
+tags: 1819 treaties, anishinaabe treaty areas, native american history of michigan, treaty, saginaw
+---
+
+The Treaty of Saginaw , also known as the Treaty with the Chippewa , was made between Gen. Lewis Cass and Chief Mash Kee Yosh, Chief John Okemos, Chief Wasso and other Native American tribes of the Great Lakes region (principally the Ojibwe, but also the Ottawa and Potawatomi) in what is now the United States, on September 24, 1819, proclaimed by the President of the United States on March 25, 1820, and placed in law as .
+Native Americans ceded a large tract of land (more than six million acres (24,000 km 2 ) in the central portion of the Lower Peninsula of Michigan. The southern boundary of the tract extended from a few miles northeast of Jackson west to just northeast of Kalamazoo. The line then ran directly to the head of the Thunder Bay River in south-central Montmorency County and then along the river to the mouth in Thunder Bay, near Alpena. From there it extended northeast to the international boundary line between the United States and the British Province of Upper Canada and then along the boundary south to the boundary line established by the Treaty of Detroit in 1807, which ran from the shore of Lake Huron in northeast Sanilac County southwest to a point several miles northeast of Lansing and then due south the point of origin. The treaty reserved several smaller tracts of land for Indian use within the ceded territory.
+## Background
+The United States had recently signed the Treaty of Greenville and was looking to further expand. Lewis Cass, territorial governor of Michigan, had sought to bring Euro- American civilization to the territory. While the Detroit area had been previously ceded with the Treaty of Detroit, he had interest in the Saginaw region. He described it as "of first quality" and claimed it would "undoubtedly settle with great rapidity".
+The Michigan territory was at the time sparsely settled. The Anishinaabeg people living in the area were allied with British Canada, being major participants in the North American fur trade. The United States saw this alliance as a threat to national security, and sought to end the fur trade and thus Britain's influence in the area.
+## Negotiations
+The Saginaw Ojibweg were unwilling to cede their land at first, after the substantial losses from the Treaty of Greenville. Undeterred, Cass and Louis Campau sent two large boats to Saginaw with soldiers and supplies and built a council house for the meeting. Also arriving at Saginaw were some traders, subagents, and interpreters who journeyed across the territory via horse and canoe. They were joined by around 4,000 Anishinaabeg, consisting of Ojibwe, Odawa and Potawatomi peoples.
+Cass himself arrived at Saginaw on September 10, 1819, and called for a meeting the next morning at the newly constructed council house. At their first meeting, the governor made statements regarding the necessity of agriculture as civilization encroached and game became scarce. He concluded by stating they would be better off "confining themselves to reservations" and ceding the territory to the American government.
+The Anishinaabeg responded with shock and anger. Ogamawkeketo, a representative of the Anishinaabeg, delivered a rousing rebuttal, decrying the Americans for being greedy and invasive compared to the British.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Treaty_of_Saginaw&oldid=1388369521
