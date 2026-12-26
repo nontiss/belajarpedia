@@ -319,6 +319,9 @@ class Writer:
             self.skip(rec["source_type"] + ":" + reason)
             return False
         plain = "\n".join(body)
+        if len(plain) < 2000 or len(plain.split()) < 250:
+            self.skip(rec["source_type"] + ":kualitas_rendah")
+            return False
         h = hashlib.sha256(re.sub(r"\s+", " ", plain.lower()).encode("utf-8")).hexdigest()
         if h in self.seen_hashes:
             self.skip("duplikat_isi")
