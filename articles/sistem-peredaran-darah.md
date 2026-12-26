@@ -1,0 +1,24 @@
+---
+title: Sistem peredaran darah
+category: Sistem kardiovaskular
+summary: Sistem peredaran darah , sistem kardiovaskular atau sistem sirkulasi adalah suatu sistem organ yang berfungsi memindahkan zat dan nutrisi dari sel. Sistem ini juga membantu stabilisasi suhu dan pH tubuh (bagian dari homeostasis).
+tags: sistem kardiovaskular, sistem organ, 1000 artikel penting wikipedia, sistem, peredaran
+---
+
+Sistem peredaran darah , sistem kardiovaskular atau sistem sirkulasi adalah suatu sistem organ yang berfungsi memindahkan zat dan nutrisi dari sel. Sistem ini juga membantu stabilisasi suhu dan pH tubuh (bagian dari homeostasis).
+Ada dua jenis sistem peredaran darah: sistem peredaran darah terbuka, dan sistem peredaran darah tertutup. sistem peredaran darah, yang merupakan juga bagian dari kinerja jantung dan jaringan pembuluh darah (sistem kardiovaskuler) dibentuk.
+Sistem ini menjamin kelangsungan hidup organisme, didukung oleh metabolisme setiap sel dalam tubuh dan mempertahankan sifat kimia dan fisiologis cairan tubuh.
+- Pertama, darah mengangkut oksigen dari paru-paru ke sel dan karbon dioksida dalam arah yang berlawanan (lihat respirasi).
+- Kedua, yang diangkut adalah nutrisi yang berasal dari pencernaan seperti lemak, gula dan protein dari saluran pencernaan dalam jaringan masing-masing untuk mengonsumsi, sesuai dengan kebutuhan mereka, diproses atau disimpan.
+Metabolit yang dihasilkan atau produk limbah (seperti urea atau asam urat) yang kemudian diangkut ke jaringan lain atau organ-organ ekskresi (ginjal dan usus besar). Juga mendistribusikan darah seperti hormon, sel-sel kekebalan tubuh dan bagian-bagian dari sistem pembekuan dalam tubuh.
+## Organ yang berperan dalam sistem peredaran darah
+Jantung merupakan organ vital sistem peredaran darah. Fungsi jantung dalam proses sirkulasi adalah untuk memompa darah ke seluruh tubuh. Jantung bekerja sama dengan pembuluh darah dalam proses sirkulasi. Pembuluh darah memiliki peran mengedarkan darah dari dan ke jantung. Darah juga merupakan komponen inti dalam proses ini, darah mengandung oksigen dan nutrisi yang akan disalurkan pada setiap sel-sel tubuh. Selain organ-organ tersebut, ada organ tambahan lainnya yakni paru-paru. Paru-paru tak hanya berperan dalam proses respirasi. Pada sistem sirkulasi, paru-paru bertugas menukar karbondioksida dalam darah dengan oksigen yang dihirup saat proses pernapasan berlangsung.
+## Proses peredaran darah
+Proses peredaran darah bertujuan untuk mengedarkan darah yang mengandung nutrisi untuk setiap sel-sel tubuh. Proses peredaran darah memiliki jalur tersendiri. Berdasarkan jalur dan zat yang dibawanya, sistem peredaran darah dibagi menjadi dua jenis yaitu sistem peredaran darah besar dan sistem peredaran darah kecil.
+## Sistem peredaran darah besar
+Sistem peredaran darah besar adalah sistem peredaran darah yang mengangkut darah yang kaya akan oksigen dari jantung menuju ke seluruh tubuh kemudian kembali lagi ke jantung. Tahapan pada proses ini dimulai saat darah dipompa oleh jantung bagian bilik kiri (ventrikel kiri) akan masuk ke aorta dan arteri selanjutnya ke kapiler di seluruh tubuh. Dari kapiler seluruh tubuh ke venula dilanjutkan ke vena dan vena cava dan akhirnya masuk ke jantung lagi pada bagian jantung serambi kanan (atrium dekster). Sirkulasinya adalah Jantung (bilik kiri) - Aorta - Arteri - Kapiler (seluruh tubuh) - Vena - Jantung (serambi kanan).
+## Sistem peredaran darah kecil
+Sistem peredaran darah kecil adalah sistem peredaran darah dari jantung ke paru-paru kembali lagi ke jantung dengan membawa darah yang mengandung karbondioksida. Proses peredarannya dimulai saat darah di pompa pada bagian jantung bilik kanan (ventrikel dekster) keluar melalui arteri pulmonalis menuju ke paru-paru. Pada paru-paru bagian alveolus terjadi pertukaran oksigen dan karbondioksida. Dari paru-paru darah kembali menuju ke vena pulmonalis dan menuju ke jantung bagian serambi kiri.
+## Bacaan lebih lanjut
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sistem_peredaran_darah

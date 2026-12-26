@@ -1,0 +1,26 @@
+---
+title: Pelumasan vagina
+category: Rangsangan seksual
+summary: Pelumasan vagina adalah cairan yang diproduksi secara alami untuk melumasi vagina wanita.
+tags: rangsangan seksual, ginaekologi, cairan tubuh, pelumasan, vagina
+---
+
+Pelumasan vagina adalah cairan yang diproduksi secara alami untuk melumasi vagina wanita. Pelumasan vagina selalu ada, tetapi produksi meningkat secara signifikan menjelang ovulasi dan selama rangsangan seksual untuk mengantisipasi hubungan seksual. Kekeringan vagina adalah kondisi di mana pelumasan ini tidak mencukupi, dan terkadang pelumas buatan digunakan untuk menambahnya. Tanpa pelumasan yang cukup, hubungan seksual bisa menyakitkan bagi wanita maupun pasangan laki-laki mereka. Lapisan vagina tidak memiliki kelenjar, dan karena itu vagina harus mengandalkan metode pelumasan lainnya. Plasma dari dinding vagina yang disebabkan pembengkakan vaskular dianggap sebagai sumber pelumas utama, dan kelenjar Bartholin yang berada sedikit di bawah kiri dan kanan introitus (lubang vagina), juga mengeluarkan lendir untuk menambah sekresi dinding vagina. Menjelang ovulasi, mukus serviks memberikan pelumasan tambahan.
+## Emisi vagina
+## Komposisi
+Cairan pelumas mengandung air, piridin, skualena, urea, asam asetat, asam laktat, alkohol kompleks dan glikol, keton, dan aldehid. Cairan pelumas ini dapat bervariasi dalam konsistensi, tekstur, rasa, warna, dan bau, tergantung pada gairah seksual, fase siklus menstruasi, adanya infeksi, obat-obatan tertentu, faktor genetik, dan diet.
+Cairan vagina sedikit asam dan bisa menjadi lebih asam dengan penyakit menular seksual tertentu. Normalnya pH cairan vagina antara 3,8 dan 4,5 sedangkan air mani laki-laki biasanya antara 7,2 dan 8,0 (zat netral memiliki pH 7,0).
+## Produksi
+Vagina manusia dilayani oleh saraf yang merespons vasoactive intestinal polypeptide (VIP). Sebagai konsekuensinya, VIP menginduksi peningkatan aliran darah vagina disertai dengan peningkatan pelumasan vagina. Temuan menunjukkan bahwa VIP dapat berpartisipasi dalam pengendalian perubahan fisiologis lokal yang diamati selama gairah seksual: vasodilatasi genital dan peningkatan pelumasan vagina.
+## Kekeringan vagina
+Pelumasan yang tidak cukup atau kekeringan vagina pada wanita dapat menyebabkan dispareunia, yang merupakan jenis kelainan seksual. Sementara kekeringan vagina dianggap sebagai indikator gangguan gairah seksual wanita, sunat laki-laki memperparah kekeringan vagina wanita saat bersenggama. Kekeringan vagina juga bisa diakibatkan oleh rangsangan dan stimulasi yang tidak mencukupi atau akibat perubahan hormonal yang disebabkan oleh menopause (berpotensi menyebabkan vaginitis atrofi), kehamilan, atau menyusui. Iritasi dari krim kontrasepsi dan busa juga bisa menyebabkan kekeringan, seperti juga ketakutan dan cemas tentang keintiman seksual. Kekeringan vagina juga bisa menjadi gejala Sindrom Sjögren (SS), sebuah kelainan autoimun kronis di mana tubuh menghancurkan kelenjar penghasil kelembapan.
+Obat-obatan tertentu, termasuk beberapa obat antihistamin, serta kondisi dalam hidup seperti kehamilan, laktasi, menopause, penuaan atau penyakit seperti diabetes, akan menghambat pelumasan. Obat dengan efek antikolinergik atau simpatomimetik akan mengeringkan jaringan mukosa atau "basah" vagina. Obat-obatan tersebut mencakup banyak obat umum untuk penyakit alergi, kardiovaskular, psikiatri, dan kondisi medis lainnya. Kontrasepsi oral juga dapat meningkatkan atau menurunkan pelumasan vagina.
+Wanita tua yang memproduksi lebih sedikit pelumasan vagina dan mengurangi tingkat estrogen dapat dikaitkan dengan peningkatan kekeringan vagina.
+## Pelumas buatan
+Bila seorang wanita mengalami kekeringan vagina sebelum melakukan aktivitas seksual, hubungan seksual mungkin tidak nyaman atau menyakitkan baginya. Sebuah pelumas pribadi dapat diterapkan pada lubang vagina, penis, atau keduanya, untuk menambah pelumasan yang diproduksi secara alami dan mencegah atau mengurangi rasa tidak nyaman atau rasa sakit. Meski jarang diaplikasikan, cairan supositori vagina juga dapat dimasukkan sebelum melakukan hubungan intim.
+Pelumas berbasis minyak dapat melemahkan lateks dan mengurangi keefektifan kondom, sarung tangan lateks, atau bendungan gigi sebagai salah satu bentuk kontrol kelahiran atau untuk perlindungan dari penyakit menular seksual, jadi pelumas berbasis air atau berbaais silikon sering digunakan sebagai gantinya. Penggunaan pelumas buatan bisa membuat hubungan seksual kurang menyakitkan bagi wanita, tetapi tidak mengatasi penyebab kekeringan vagina itu sendiri.
+Baik minyak canola maupun minyak mineral direkomendasikan oleh American Society for Reproductive Medicine sebagai jenis pelumas pribadi yang tetap mempertahankan kesuburan.
+## Seks kering
+Beberapa wanita (khususnya wanita Sub-Sahara) mempraktikkan seks kering, yang melibatkan penghilangan pelumasan vagina dengan cara tertentu. Alasan dilakukannya praktik ini tampaknya untuk tujuan pembersihan dan untuk meningkatkan kenikmatan seksual pasangan yang melakukan penetrasi. Namun, selain membuat hubungan seksual jadi menyakitkan bagi perempuan, praktik ini diyakini dapat meningkatkan risiko penularan penyakit menular seksual bagi kedua pasangan,
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pelumasan_vagina

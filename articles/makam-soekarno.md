@@ -1,0 +1,20 @@
+---
+title: Makam Soekarno
+category: Soekarno
+summary: Makam Soekarno (atau Makam Bung Karno ), presiden pertama Indonesia, terletak di Blitar, Jawa Timur.
+tags: soekarno, kota blitar, makam di jawa timur, makam
+---
+
+Makam Soekarno (atau Makam Bung Karno ), presiden pertama Indonesia, terletak di Blitar, Jawa Timur. Awalnya hanya sebuah makam biasa di mana ia dimakamkan tak lama setelah wafatnya, sebuah mausoleum dibangun pada akhir tahun 1970-an dan situs ini berkembang menjadi situs ziarah politik dan religius, yang dikunjungi ratusan ribu pengunjung setiap tahunnya.
+## Sejarah
+Selama masa transisi ke Orde Baru, mantan Presiden Republik Indonesia Soekarno merupakan seorang tahanan rumah. Soekarno mewasiatkan untuk dikuburkan di suatu makam yang sederhana di dekat Istana Bogor. Setelah wafatnya Soekarno pada tanggal 21 Juni 1970, Presiden Soeharto memutuskan untuk memakamkan dia di pemakaman umum di kota Blitar, Jawa Timur, di samping makam ibunya Ida Ayu Nyoman Rai. Keluarga besar Soekarno memprotes keputusan ini, dan surat kabar Merdeka yang notabene anti-Soeharto menerbitkan suatu editorial yang mengklaim bahwa Bung Karno berwasiat untuk dimakamkan di Bandung. Pandangan sejarawan menganggap bahwa Soeharto memutuskan lokasi makam yang jauh dari Jakarta sehingga peziarah tidak terlalu dekat ke pusat politik. Di luar itu, pejabat tinggi pemerintah mulai mengunjungi makam tersebut dalam sorotan media, dan sepanjang tahun 1980 dilaporkan ada 1.4 juta orang pengunjung.
+Setiap tahun, pada tanggal peringatan wafat Soekarno, keluarga dia (khususnya Megawati Soekarnoputri, saat itu Ketua Umum PDI) menggunakan massa yang berziarah ke makam tersebut sebagai simbolisasi perlawanan terhadap pemerintahan Soeharto yang dapat diliput media nasional. Sekitar 10.000 orang mengunjungi makam tersebut pada peringatan wafatnya Soekarno pada tahun 1995.
+## Keadaan sekarang
+Makam Soekarno kini merupakan objek ziarah politik, khususnya dari politikus yang akan mencalonkan diri dalam pemilu. Capres-capres juga termasuk dalam kategori ini - misalkan Megawati (Pilpres 2004), Joko Widodo (Pilpres 2014), dan Prabowo Subianto (Pilpres 2019). Jumlah "peziarah politik" diperkirakan sebanyak 400 hingga 500 ribu tiap tahunnya.
+Jenis kedua peziarah merupakan peziarah spiritual, yang sebagian besar menganut agama Islam. Ziarah ini merupakan wujud penghormatan orang yang telah meninggal, sesuai dengan tradisi Jawa mengunjungi makam orang-orang tertentu, seperti makam Wali Songo. Diperkirakan bahwa puluhan ribu orang mengunjungi makam Soekarno setiap tahunnya dengan alasan ini. Di luar ziarah, makam tersebut juga merupakan destinasi wisata yang cukup populer untuk turis biasa.
+Menurut data Dinas Pariwisata dan Kebudayaan Kota Blitar, ada sekitar 1.500 pengunjung kompleks makam setiap harinya sepanjang tahun 2019, dan kompleks tersebut merupakan penggerak ekonomi setempat sebagai penarik turis yang cukup penting.
+## Desain
+Kompleks makam Soekarno memiliki luas sebesar 1,8 hektar, dan dibagi menjadi tiga: halaman, teras, dan pendopo/mausoleum. Pembagian menjadi tiga ini sesuai dengan kepercayaan Jawa mengenai tiga tahap kehidupan - janin, kehidupan, kematian. Makam Soekarno sendiri terletak di samping makam-makam orangtuanya, dan batu pualam hitam yang memperingati karya Soekarno terletak di belakang batu nisan makam. Terdapat sejumlah patung dan relief yang menggambarkan jalan kehidupan Soekarno di sekeliling kompleks tersebut. Pendopo tersebut setinggi sekitar 15 meter, dengan atap tembaga berlapis tiga yang dibangun dengan arsitektur Jawa. Surat kabar The Washington Post melaporkan bahwa pada tahun 1979, biaya pembangunan pendopo tersebut sebesar 395.000 dolar AS.
+Sejak 2004, telah ditambahkan bangunan baru yang menjadi satu kompleks dengan makam Bung Karno tersebut, yaitu Perpustakaan dan Museum Bung Karno. Tim arsiteknya diketuai oleh Pribadi Widodo dan Baskoro Tedjo dari Institut Teknologi Bandung.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Makam_Soekarno

@@ -1,0 +1,27 @@
+---
+title: Presiden Yunani
+category: Pemerintah Yunani
+summary: Presiden Yunani , secara resmi disebut Presiden Republik Yunani ( ), secara umum disebut sebagai Presiden Republik ( ), adalah kepala negara Yunani.
+tags: pemerintah yunani, presiden yunani, yunani, presiden
+---
+
+Presiden Yunani , secara resmi disebut Presiden Republik Yunani ( ), secara umum disebut sebagai Presiden Republik ( ), adalah kepala negara Yunani. Presiden dipilih oleh Parlemen Yunani dan memiliki peran yang bersifat seremonial setelah dilakukannya amendemen Undang-Undang Dasar pada tahun 1986. Jabatan kepresidenan dibentuk secara resmi berdasarkan Undang-Undang Dasar Yunani pada tahun 1975, tetapi jabatan tersebut telah ada pada masa Republik Yunani Kedua (1924–1935) dan masa Pemerintahan Junta Militer Yunani (1973–1974) sebelum masa transisi ke Republik Yunani Ketiga saat ini. Presiden yang sedang menjabat saat ini adalah Konstantinos Tasoulas.
+## Kekuasaan
+Presiden Yunani merupakan Panglima Tertinggi Angkatan Bersenjata Yunani yang menempati urutan pertama dalam urutan protokoler Yunani. Walaupun Undang-Undang Dasar Yunani 1974 memberikan kekuasaan yang cukup besar pada Presiden, tetapi pada praktiknya Presiden hanya menjalankan peran yang hanya bersifat seremonial dan Perdana Menteri Yunani yang menjalankan pemerintahan sebagai kepala pemerintahan. Peran Presiden secara resmi disesuaikan berdasarkan ketentuan dari amendemen Undang-Undang Dasar Yunani 1986 yang mengurangi beberapa peran-peran utamanya.
+## Pemilihan
+Berdasarkan Pasal 32 Undang-Undang Dasar Yunani, Presiden dipilih untuk masa jabatan selama lima tahun oleh Parlemen Yunani dalam sidang istimewa yang dilaksanakan paling lambat sebulan sebelum masa jabatan petahana berakhir. Pemungutan suara dilaksanakan sebanyak lima putaran dan dengan rentang masing-masing waktu yang tidak lebih dari lima hari.
+Pada pemungutan suara pertama dan kedua dibutuhkan dua pertiga suara mayoritas (200 suara) dari 300 anggota parlemen, dan kemudian menurun ke 180 suara pada pemungutan suara ketiga. Pemungutan suara keempat membutuhkan 151 suara terbanyak. Dalam pemungutan suara kelima dan sekaligus yang terakhir, pemenang dilihat dari yang memiliki suara terbanyak dari kedua calon yang ikut dalam pemilihan.
+## Sumpah jabatan
+Sebelum menjabat, Presiden harus mengucapkan sumpah jabatan di hadapan Parlemen menurut Pasal 33 Ayat 2 Undang-Undang Dasar Yunani. Berikut adalah terjemahan bebas dari isi sumpah jabatan tersebut:
+## Suksesi
+Berdasarkan Undang-Undang Dasar Yunani, apabila Presiden Yunani berhalangan sementara karena sakit, bepergian ke luar negeri, atau keadaan serupa, maka Ketua Parlemen mengambil alih tugas sebagai penjabat presiden dan menjalankan tugas kepresidenan hingga Presiden dapat kembali bertugas. Ketua Parlemen juga bertindak sebagai penjabat presiden apabila jabatan Presiden lowong karena kematian, pengunduran diri, atau karena alasan lainnya hingga terlaksananya pemilihan presiden yang baru. Orang terakhir yang menjabat sebagai Penjabat Presiden adalah Ioannis Alevras yang menjabat setelah Konstantinos Karamanlis mengundurkan diri akibat krisis konstitusional pada tahun 1985.
+## Kediaman resmi
+Kediaman resmi dari Presiden Yunani adalah Istana Kepresidenan, yang sebelumnya disebut Istana Baru Kerajaan, yang berlokasi di Athena.
+## Sejarah
+Republik Yunani Ketiga saat ini ( ) dibentuk pada tahun 1974 selama periode metapolitefsi , setelah berakhirnya masa pemerintahan Junta Militer Yunani yang berkuasa di Yunani sejak kudeta yang terjadi pada tanggal 21 April 1967.
+Pada tanggal 1 Juni 1973, pemimpin junta militer dan wali Raja Konstantinus II yang saat itu diasingkan, Georgios Papadopoulos, menghapuskan monarki Yunani dan memproklamirkan dirinya sebagai Presiden Republik. Hasil dari referendum yang dilaksanakan pada tanggal 29 Juli 1973 telah mengonfirmasi terjadinya perubahan rezim dan mengesahkan konstitusi baru yang membentuk republik presidensial. Upaya demokratisasi terkendali tersebut diakhiri dengan digulingkannya Papadopoulos dari jabatan kepresidenan oleh Brigadir Dimitrios Ioannidis pada tanggal 25 November 1973. Pemerintahan republik dan lembaga-lembaga negara lainnya tetap dipertahankan (bentuk semi-presidensial tidak dipertahankan), tetapi hal tersebut hanya digunakan sebagai "topeng" oleh rezim militer. Letnan Jenderal Phaedon Gizikis kemudian diangkat sebagai Presiden Republik, tetapi kekuasaan tetap dipegang oleh Brigadir Ioannidis yang memerintah dari balik layar.
+Setelah runtuhnya pemerintahan junta militer dan kembalinya pemerintahan sipil di bawah Konstantinos Karamanlis pada Agustus 1974, tindakan hukum dan konstitusional yang dilakukan oleh rezim militer dianggap tidak sah dan referendum yang baru dilaksanakan pada tanggal 8 Desember 1974 dengan hasil yang mengonfirmasi penghapusan bentuk monarki. Untuk sementara, Letnan Jenderal Gizikis, tetap menjabat sebagai Presiden. Setelah pemungutan suara dilaksanakan, Letnan Jenderal Gizikis digantikan oleh presiden terpilih pertama, Michail Stasinopoulos.
+Undang-undang dasar yang baru disahkan pada tanggal 11 Juni 1975 dan menyatakan Yunani sebagai republik parlementer presidensial. Undang-undang dasar tersebut telah diamendemen pada tahun 1985, 2001, 2008, dan 2019. Undang-undang dasar tersebut masih berlaku hingga saat ini.
+## Daftar Presiden Republik Yunani Ketiga
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Presiden_Yunani

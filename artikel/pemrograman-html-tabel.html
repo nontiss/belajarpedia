@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pemrograman HTML/Tabel - BelajarPedia</title>
+<meta name="description" content="Tabel digunakan untuk menyajikan data terstruktur, dan dapat pula digunakan untuk menata tampilan halaman. Tabel dapat disisipkan di manapun pada halaman, bahkan di dalam tabel lainnya.">
+<meta property="og:description" content="Tabel digunakan untuk menyajikan data terstruktur, dan dapat pula digunakan untuk menata tampilan halaman. Tabel dapat disisipkan di manapun pada halaman, bahkan di dalam tabel lainnya.">
+<meta property="og:title" content="Pemrograman HTML/Tabel - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/pemrograman-html-tabel.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/pemrograman-html-tabel.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">Tabel digunakan untuk menyajikan data terstruktur, dan dapat pula digunakan untuk menata tampilan halaman. Tabel dapat disisipkan di manapun pada halaman, bahkan di dalam tabel lainnya.</p><p>Tabel digunakan untuk menyajikan data terstruktur, dan dapat pula digunakan untuk menata tampilan halaman. Tabel dapat disisipkan di manapun pada halaman, bahkan di dalam tabel lainnya. Tag yang paling berguna saat membuat tabel adalah - tabel, - baris tabel, - data tabel, dan - kepala tabel.</p>
+<h2>Tabel minimal</h2>
+<p>Pertama, lihatlah contoh berikut:</p>
+<p>Setiap tabel dimulai dengan tag dan diakhiri dengan tag . Dalam tag tabel, dapat dimasukkan atribut tabel.</p>
+<p>Tabel memiliki baris, setiap baris dimulai dengan tag baris tabel dan bisa ditutup dengan tag . Baris harus berada di dalam tabel, seperti yang akan Anda lihat kemudian.</p>
+<p>Baris-baris tersebut mengandung sel, setiap sel dimulai tag data tabel dan secara opsional diakhiri dengan tag . Sel harus berada di dalam baris.</p>
+<p>Jika kita meletakkan sel tabel di luar baris, atau jika Anda lupa menutup sel, atau baris, atau tabel, hasil yang akan terjadi tidak dapat dipastikan. Teks yang dimaksudkan untuk berada di dalam tabel dapat tampil di tempat yang tidak diduga. Hal terburuk, keseluruhan isi tabel tidak akan ditampilkan.</p>
+<p>Sebagai contoh, pada IE dan Firefox:</p>
+<ul><li>Sebuah sel di luar baris diperlakukan sebagai baris terpisah pada posisi vertikal tersebut.</li><li>Seluruh konten / isi di luar sel, baik dalam sebuah baris maupun tidak, diletakkan sebelum keseluruhan tabel, dalam urutan penulisannya; IE meletakkan setiap item pada sebuah baris baru; Firefox tidak, namun pada beberapa kasus meletakkan sebuah spasi kosong di antara item nya.</li></ul>
+<p>Jika dan opsional tidak diletakkan, hal di atas merujuk hanya ke konten sebelum baris pertama, dan pada baris sebelum elemen pertama. Perhatikan bahwa diperlukan; jika lupa, maka seluruh konten berikutnya dianggap bagian dari sel terakhir dari baris terakhir, bahkan ke tabel berikutnya.</p>
+<p>Tugas - Membuat sebuah tabel</p>
+<ul><li>Bukalah default.htm dan simpan sebagai tabel.htm pada folder yang sama.</li><li>Buatlah kode HTML ini pada body dokumen:</li><li>Simpan berkas ( file ) dan lihatlah dari sebuah peramban.</li></ul>
+<p>Hasilnya adalah:</p>
+<p>Makanan Harga</p>
+<p>Soto Rp10.000,00</p>
+<p>Nasi goreng Rp12.000,00</p>
+<p>Catatan: Tabel ini terdiri dari dua baris (lihatlah dua tag ), dan di dalam setiap baris ada dua data (dua tag ).</p>
+<p>Anda dapat membandingkan tabel dan spreadsheet . Tabel ini mempunyai dua baris dan dua kolom, membuat 4 sel yang berisi data. (2 baris * 2 kolom = 4 sel).</p>
+<h2>Judul tabel dan heading</h2>
+<p>Terdapat contoh berikut:</p>
+<p>Judul tabel ( caption ) berguna untuk menentukan atau menggambarkan isi tabel. Judul ini bisa dipakai ataupun tidak.</p>
+<p>Untuk menambahkan judul pada tabel, masukkan elemen caption setelah tag pembuka table , dengan teks tulisan di dalam elemennya, seperti ditunjukkan berikut ini.</p>
+<p>Judul biasanya ditampilkan di luar garis tepi tabel, di bagian atas. Tampilan dan letak pasti dari judul ini bergantung pada penataan CSS.</p>
+<p>Heading tabel adalah suatu cara untuk mendefinisikan konten dari kolom tabel. Heading biasanya hanya digunakan pada (baris tabel) pertama.</p>
+<p>Daripada menggunakan untuk sel itu, digunakanlah .</p>
+<h2>Border</h2>
+<p>Border (garis tepi) di sekeliling tabel bisa ada, bisa pula tidak: kadang-kadang border membantu untuk menentukan pembuatan tabel, dan kadang-kadang tabel terlihat lebih baik tanpanya.</p>
+<p>Border tabel ini lebarnya 1 piksel.</p>
+<p>Border tabel ini lebarnya 5 piksel.</p>
+<p>Nilai default nya adalah 0 (tanpa garis tepi).</p>
+<p>Border adalah sebuah atribut dari tag table. Sintaks penulisannya yaitu:</p>
+<p>dengan X adalah ukuran border dalam piksel.</p>
+<p>Dalam tabel, juga dapat ditentukan warna border, meskipun hanya berlaku dalam Internet Explorer. Sintaksnya:</p>
+<p>Perlu dicatat bahwa menentukan warna border menggunakan HTML tidak dianjurkan - jauh lebih baik menggunakan CSS untuk hal ini.</p>
+<h2>Panjang dan lebar</h2>
+<p>Sebuah tabel, secara default , akan menjadi sebesar data yang dimasukkan di dalamnya.</p>
+<p>Kita dapar mengubah panjang / tinggi dan lebar keseluruhan dari tabel untuk menjadikan ukuran yang kita inginkan.</p>
+<p>Dimungkinkan untuk memberikan ukuran dengan piksel absolut, atau dengan persentase relatif dari ukuran layar.</p>
+<p>Sintaksnya adalah:</p>
+<p>dengan ??? adalah ukuran dalam piksel atau persentase.</p>
+<p>en:HyperText Markup Language/Tables</p>
+<p>it:HTML/Tabelle</p>
+<p>Sumber: Wikibuku Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikibooks.org/wiki/Pemrograman_HTML/Tabel</p>
+</main>
+</body>
+</html>

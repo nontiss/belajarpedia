@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VMDS - BelajarPedia</title>
+<meta name="description" content="VMDS singkatan dari Version Managed Data Store adalah sebuah database relasional yang dikembangkan oleh perusahaan Amerika untuk sumber tenaga General Electric (GE) Energy yang merupakan bagian dari Smallworld dan didesain untuk menyimpan d">
+<meta property="og:description" content="VMDS singkatan dari Version Managed Data Store adalah sebuah database relasional yang dikembangkan oleh perusahaan Amerika untuk sumber tenaga General Electric (GE) Energy yang merupakan bagian dari Smallworld dan didesain untuk menyimpan d">
+<meta property="og:title" content="VMDS - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/vmds.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/vmds.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">VMDS singkatan dari Version Managed Data Store adalah sebuah database relasional yang dikembangkan oleh perusahaan Amerika untuk sumber tenaga General Electric (GE) Energy yang merupakan bagian dari Smallworld dan didesain untuk menyimpan d</p><p>VMDS singkatan dari Version Managed Data Store adalah sebuah database relasional yang dikembangkan oleh perusahaan Amerika untuk sumber tenaga General Electric (GE) Energy yang merupakan bagian dari Smallworld dan didesain untuk menyimpan dan analisis data spasial serta data topologi yang kompleks khususnya digunakan oleh perusahaan besar semacam perusahaan listrik dan telekomunikasi.</p>
+<p>VMDS diperkenalkan pertama kali pada tahun 1990 dan terus dikembangkan hingga saat ini sudah mencapai versi 6.0.</p>
+<p>VMDS memang didesain untuk menyimpan data spasial. Hal ini menjadikannya memiliki beberapa karakteristik yang berbeda dengan database relasional biasa.</p>
+<h2>Pemrosesan Data Terdistribusi (Distributed server processing)</h2>
+<p>VMDS disusun atas dua bagian:</p>
+<ul><li>Blok data server yang disebut SWMFS (Smallworld Master File System) dan</li><li>Intelligent client API yang ditulis dengan bahasa C dan Magik.</li></ul>
+<p>Data spasial beserta attributnya disimpan dalam blok data pada file khusus yang dinamakan data store (*.ds) di server. Ketika aplikasi client meminta data ke server maka inttelligent yang akan memberikan blok data sesuai permintaan dengan mengirimkannya melewati jaringan untuk kemudian diproses.</p>
+<p>Konsep yang diterapkan ini dianggap sangat efisien karena data yang dikirim adalah data spasial yang bisa jadi sangat besar volumenya (sebagai contoh permintaan untuk menggambar ulang peta/ map redraw operation ). Dan dengan konsep inilah menjadikan VMDS sangat cocok untuk diterapkan pada pekerjaan besar yang melibatkan ratusan bahkan ribuan client yang bekerja bersama-sama.</p>
+<h2>Mendukung Pemrosesan Transaksi Dalam Jumlah Besar</h2>
+<p>Pada umumnya database relasional mendukung pemrosesan transaksi yang tidak besar di mana perubahan yang terjadi pada data relatif kecil dan durasinya pendek (periode maksimum antara mulai transaksi sampai dengan selesainya adalah beberapa detik atau lebih cepat).</p>
+<p>VMDS mendukung pemrosesan transaksi dalam jumlah besar di mana volume data yang terlibat sangat banyak dan durasi dari transaksi sangat lama (hari, minggu atau bulan). Tipe-tipe transaksi ini umumnya terjadi pada aplikasi yang kompleks misalnya untuk keperluan distribusi tenaga listrik.</p>
+<p>Pada saat pemrosesan transaksi dilakukan, bisa saja terdapat banyak perubahan pada data (tidak hanya dalam lingkup transaksi saja, tapi juga meliputi database secara keseluruhan), misalnya satu record dapat mengalami perubahan lebih dari satu kali. Untuk mengatasi hal ini, VMDS memiliki kemampuan internal secara otomatis mengatur konflik yang terjadi dan menampilkan daftar perubahan yang pernah terjadi sehingga kita bisa memilih perubahan yang benar saja.</p>
+<h2>Kemampuan Analisis Data Spasial dan Topologi</h2>
+<p>Disamping memiliki fitur seperti database relasional biasa macam query data, join fields, triggers dan calculated fields , VMDS memiliki fitur khusus untuk spasial dan topologi (seperti points, texts, polylines, polygons and data raster ) untuk disimpan dan dianalisis.</p>
+<p>Fungsi-fungsi untuk data spasial termasuk: mencari semua data dalam suatu area/polygon yang ditentukan, melakukan analisis Cluster dari sekumpulan objek point yang terseleksi.</p>
+<p>Data dalam bentuk vektor semacam point, polyline and polygon dan diberi attribut topologi sehingga model jaringan yang kompleks dapat dibuat. Sehingga mesin analisis jaringan dapat digunakan untuk menjawab pertanyaan seperti pencarian rute terpendek untuk menuju suatu tempat atau bagaimana mengoptimasi rute untuk pengiriman barang. Mesin topologi dapat digunakan untuk mengkonfigurasikan dengan menerapkan aturan-aturan bagaimana entitas-entitas berinteraksi satu sama lain ketika ada data baru yang ditambahkan atau ada perubahan pada data.</p>
+<h2>Semua Data adalah Objek</h2>
+<p>Dalam VMDS, semua data adalah objek. Hal ini berbeda dari kebanyakan database relasional yang melihat data sebagai baris dalam suatu tabel atau hasil query. VDMS memiliki tool untuk pemodelan data, sebagai bagian dari infrastruktur teknologi Smallworld</p>
+<p>yang mengizinkan administrator untuk mengakses tabel dalam database dengan membuat suatu exemplar atau class dalam bahasa Magik. Metode get dan set dalam exemplar ini dapat dibuat secara otomatis untuk mengenali suatu kolom dalam tabel. Setiap baris dari VDMS dapat diartikan pada aplikasi sebagai suatu instant dari objek Magik dan dikenal dengan istilah RWO ( Real World Object ). Dalam Smallworld, tabel dikenal dengan nama collections .</p>
+<ul><li>Variabel my_rwos menampung semua rwos dalam database dan semua yang terkait dengannya</li></ul>
+<p>app &lt;&lt; smallworld_product.application(:swaf_professional)</p>
+<p>my_rwos &lt;&lt; app.database.rwo_set()</p>
+<ul><li>Variabel demand_points menampung semua data dalam collections demand_point</li></ul>
+<p>demand_points &lt;&lt; my_rwos.select(:collection, {:demand_point})</p>
+<p>jumlah_pelanggan&lt;&lt; demand_points.size</p>
+<p>Query yang dibuat dengan menggunakan objek predicate:</p>
+<ul><li>Mencari jumlah pelanggan yang statusnya &#x27;Beroperasi&#x27;.</li></ul>
+<p>pel_operasi &lt;&lt; demand_points.select(predicate.eq(:status, &quot;Beroperasi&quot;))</p>
+<p>jumlah_pelanggan &lt;&lt; pel_operasi.size</p>
+<p>_for pelanggan _over pel_operasi.elements()</p>
+<p>_loop</p>
+<p>write(pelanggan.nama)</p>
+<p>_endloop</p>
+<p>Joins di implementasikan sebagai methods di parent RWO. Sebagai contoh seorang manajer mungkin memiliki beberapa orang karyawan:</p>
+<ul><li>Dapatkan data karyawan</li></ul>
+<p>employees &lt;&lt; app.database.collection(:gis,:employees)</p>
+<ul><li>Cari nama manager &#x27;Steve&#x27; dan dapatkan nama karyawan yang pertama kali ditemukan</li></ul>
+<p>steve &lt;&lt; employees.select(predicate.eq(:name, &quot;Steve&quot;).and(predicate.eq(:role, &quot;manager&quot;)).an_element()</p>
+<ul><li>Tampilkan semua nama karyawan yang memiliki manajer dengan nama &#x27;Steve&#x27;</li></ul>
+<p>_for employee _over steve.direct_reports.elements()</p>
+<p>_loop</p>
+<p>write(employee.name)</p>
+<p>_endloop</p>
+<p>Melakukan Insert data Transaksi:</p>
+<ul><li>Setiap key dalam hash table merujuk pada nama kolom dalam tabel (collection)</li></ul>
+<p>data_pelanggan &lt;&lt; hash_table.new_with(</p>
+<ul><li>id, 57648576,</li><li>status, &quot;Beroperasi&quot;)</li><li>Dapatkan semua data pada collection demand_point</li></ul>
+<p>demand_collection&lt;&lt; app.database.collection(:electric,:demand_point)</p>
+<ul><li>Buat suatu transaksi insert untuk menambahkan data valve yang baru kedalam collection</li><li>Komentar dapat ditambahkan untuk memudahkan pembaca kode program</li></ul>
+<p>transaction &lt;&lt; record_transaction.new_insert(demand_collection, data_pelanggan, &quot;Insert Valve baru&quot;)</p>
+<p>transaction.run()</p>
+<p>Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/VMDS</p>
+</main>
+</body>
+</html>

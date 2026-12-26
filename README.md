@@ -67,7 +67,7 @@ git push
 ## Dataset dan kualitas
 
 <!-- STATS-AUTO:START -->
-**9.007 artikel terbit** — 9.001 artikel dataset JSONL dari 9 batch + 6 artikel awal pemilik wiki (halaman artikel; tidak ada di JSONL batch).
+**10.007 artikel terbit** — 10.001 artikel dataset JSONL dari 10 batch + 6 artikel awal pemilik wiki (halaman artikel; tidak ada di JSONL batch).
 Angka di blok ini dihitung otomatis oleh `build.py` dari folder `articles/` dan `dataset/manifest.json` tiap batch pada build yang sama dengan sitemap live, beranda, dan halaman dataset — jadi selalu cocok. Jangan edit manual di antara penanda STATS-AUTO.
 
 Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
@@ -80,21 +80,22 @@ Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
 - Batch 7: 1.000 artikel, JSONL 13129232 byte (12.5 MiB), sha256 37cfaa02053a…
 - Batch 8: 1.001 artikel, JSONL 11356954 byte (10.8 MiB), sha256 a6babcb23d45…
 - Batch 9: 1.000 artikel, JSONL 14336582 byte (13.7 MiB), sha256 4cd54f0c5bac…
+- Batch 10: 1.000 artikel, JSONL 12476448 byte (11.9 MiB), sha256 4a7234c3bc31…
 
 Komposisi per sumber (gabungan semua batch):
-- Wikipedia Bahasa Indonesia: 6.031 artikel
-- Wikipedia Inggris: 1.100 artikel
-- Wikisource Inggris / buku terbuka: 540 artikel
+- Wikipedia Bahasa Indonesia: 6.621 artikel
+- Wikipedia Inggris: 1.331 artikel
+- Wikisource Inggris / buku terbuka: 660 artikel
 - Project Gutenberg (domain publik): 532 artikel
 - Wikisource Indonesia / buku terbuka: 435 artikel
-- Wikibuku Indonesia: 215 artikel
+- Wikibuku Indonesia: 254 artikel
+- Wikivoyage Indonesia: 70 artikel
 - Wikibooks Inggris: 60 artikel
-- Wikivoyage Indonesia: 50 artikel
 - Wikikutip Indonesia: 32 artikel
 - Aplikasi Wiki latihan AI milik pemilik: 5 artikel
 - kirim_publik: 1 artikel
 
-Total ukuran dataset JSONL semua batch: 132142923 byte (126.0 MiB).
+Total ukuran dataset JSONL semua batch: 144619371 byte (137.9 MiB).
 
 ### Dua arti "bersih" — jangan dicampur
 - Bersih secara teknis (seluruh korpus): markup/wikitext sisa, spam, PII/secret, teks terpotong atau rusak, dan duplikat slug/judul/isi disaring oleh gerbang cleaning dan diaudit ulang dengan pola otomatis; buktinya sha256 dan hitungan di manifest tiap batch.
