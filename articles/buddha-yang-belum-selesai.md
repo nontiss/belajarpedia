@@ -1,0 +1,27 @@
+---
+title: Buddha yang Belum Selesai
+category: Borobudur
+summary: Buddha yang Belum Selesai ( ) adalah sebuah nama yang diberikan kepada sebuah arca yang diperkirakan berasal dari stupa terbesar di Candi Borobudur. Asal-usul arca ini belum diketahui.
+tags: borobudur, buddhisme, buddha, belum, selesai
+---
+
+Buddha yang Belum Selesai ( ) adalah sebuah nama yang diberikan kepada sebuah arca yang diperkirakan berasal dari stupa terbesar di Candi Borobudur. Asal-usul arca ini belum diketahui. Tetapi, diperkirakan bahwa arca ini berada di bawah sebuah pohon di samping Candi Borobudur.
+## Penamaan
+Patung Buddha yang tidak sempurna disebut tidak sempurna karena terlihat belum selesai dalam pengerjaannya. Meskipun ukiran wajah sempurna, tetapi detail ukiran tidak ada. Misalnya, tangan kanan yang berbentuk persegi (jari-jari tidak lengkap dan ada satu hilang), lengan kanan yang tidak sama panjang dengan lengan kiri, ikal rambut yang belum dipahat, pahatan lipatan baju tidak halus, salah satu bahu tangan yang lebih besar daripada bahu tangan yang lain.
+## Sejarah
+Stupa besar di tengah yang menjadi puncak mahkota monumen Borobudur memiliki ruang kosong dan tertutup secara sempurna dari luar. Saat dibuka untuk restorasi, di dalam stupa tersebut konon ditemukan sebuah patung Buddha yang belum selesai yang mewakili sebuah kondisi spiritual transendental. Meskipun kini dipercaya bahwa patung tersebut berasal dari dalam stupa utama Borobudur, kemungkinan patung tersebut bukan menjadi simbol religius yang signifikan. Terdapat kemungkinan bahwa patung tersebut cacat saat dikerjakan. Namun, daripada menghancurkan sebuah patung Buddha, pengawas pembangunan mungkin memasukkannya ke dalam stupa utama.
+! style="background:#efefef;" | Bahasa Indonesia
+Kini patung Buddha tidak sempurna bisa dilihat di Museum Karmawibhangga yang dibangun didekat Borobudur pada saat restorasi yang disponsori oleh pemerintah Indonesia dan UNESCO sekitar tahun 1970-an.
+## Lambang Adi Buddha Vairochana
+Sebagian peneliti memercayai bahwa patung tersebut tidak terselesaikan karena memiliki makna simbolis sehingga diletakkan di pusat stupa. Salah satu hal yang menjadikan dasar dugaan bahwa patung ini merupakan perlambangan dari Adi Buddha adalah tafsiran mengenai bentuknya yang tidak sempurna. Dalam hal ini tampak local genius seniman pada masa itu. Bentuk yang tidak sempurna ini menggambarkan moksa: dari ada bentuk ke tiada bentuk, dari rupa ke arupa.
+Bagi yang memercayai pendapat bahwa patung Buddha tidak sempurna ditemukan di tengah stupa utama Borobudur, terdapat dua pilihan: figur Buddha yang diletakkan di pusat Candi Borobudur adalah Buddha Wairocana tetapi dengan posisi mudra yang tidak biasanya (yaitu bhūmiśparsa mudrā ), atau figur Buddha tersebut bukanlah Buddha Wairocana (yang dianggap sebagai salah satu wujud Adi Buddha.
+Bagi yang tidak memercayai bahwa patung Buddha yang tidak sempurna ditemukan di dalam stupa utama Borobudur, harus ada penjelasan mengapa Buddha Wairocana yang biasanya berada di pusat (lihat Lima Buddha Kebijaksanaan) tidak ditampilkan. Meskipun demikian, patung-patung di Borobudur tidak menuruti pola Lima Buddha Kebijaksanaan dengan sempurna, karena Borobudur memiliki setidaknya enam atau kemungkinan tujuh figur Buddha yang berbeda.
+## Lambang Buddha Shakyamuni
+Sebagai Mandala 3 dimensi, Borobudur tidak merujuk pada mandala Tibetan maupun Jepang. Kedua jenis mandala yang terakhir, menampilkan serombongan makhluk suci (Buddha, Bodhisatwa, Dharmapala), sementara Borobudur hanya menampilkan sekitar enam atau tujuh bentuk patung saja. Terdapat dua kitab yang diasosiasikan dengan stupa Borobudur, yaitu Avatamsaka sutra (terutama bab Gandavyuha) dan sebuah kitab yang tidak jelas (kemungkinan kitab-kitab Mahāvairocana, seperti Mahāvairocanasūtra, Vajraśekhara, Sarvatathāgatatattvasaṃgraha, atau Sarvadurgatipariśodhanatantra).
+Dengan mendasarkan penelitian pada Avatamsaka Sutra, sebagian peneliti beranggapan bahwa patung Buddha tidak sempurna di tengah Borobudur merupakan perwujudan dari Buddha Sakyamuni sendiri. Terdapat sebuah tradisi bahwa Avatamsaka Sutra diajarkan Buddha Sakyamuni sesaat setelah ia mencapai pencerahan.
+Pendapat tersebut didukung kenyataan bahwa Buddha Sakyamuni, pada saat baru mencapai pencerahan, menunjuk bumi sebagai saksi bahwa dia telah benar-benar mencapai pencerahan dengan membentuk bhūmiśparsa mudrā . Sementara itu, Buddha Wairocana ditampilkan sebagai 72 Buddha dengan dharmacaktamudrā yang terletak pada tiga tingkat paling atas Borobudur yang berbentuk bundar (tingkatan yang bawah berbentuk persegi). Di seluruh Asia, Buddha Wairocana beberapa kali ditampilkan membentuk bhūmiśparsa mudrā , misalnya di Dunhuang.
+Kenyataan ini tidak menyadari kenyataan ini, karena beranggapan bahwa tidak masuk akal setelah kita dibawa ke puncak pencapaian yang paling atas, kita dibawa kembali ke bumi, pada masa paling awal yaitu saat Sakyamuni membabarkan dharma .
+## Bhatara Buddha
+Menurut penelitian W.F. Sttuterheim, ahli purbakala dari Belanda, terhadap kitab Sanghyang Kamahayanikan, disebutkan jumlah arca Buddha di Borobudur sebanyak 505 buah. Arca pengejawantahan tertinggi adalah arca Bhatara Buddha yang tak tampak. Karena jumlah arca di Borobudur kini hanya 504 buah, Sttuterheim menyimpulkan bahwa arca "Buddha Cacat" tersebut adalah sang Bhatara Buddha.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Buddha_yang_Belum_Selesai

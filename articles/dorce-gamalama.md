@@ -1,0 +1,28 @@
+---
+title: Dorce Gamalama
+category: Pemeran perempuan Indonesia
+summary: Dorce Gamalama ( ) adalah seorang penyanyi, pemeran, presenter, dan pelawak Indonesia, yang merupakan seorang transpuan. Ia sering dipanggil dengan sebutan "Bunda".
+tags: pemeran perempuan indonesia, pelawak indonesia, penyanyi perempuan indonesia, dorce, gamalama
+---
+
+Dorce Gamalama ( ) adalah seorang penyanyi, pemeran, presenter, dan pelawak Indonesia, yang merupakan seorang transpuan. Ia sering dipanggil dengan sebutan "Bunda".
+Nama panggung "Dorce" mulanya diberikan oleh Myrna pemimpin kelompok tari Fantastic Dolls. Untuk mendukung totalitas kepribadian dan penampilannya di atas panggung, Dorce memutuskan untuk menjalani operasi ganti kelamin di Surabaya pada tahun 1983. Ia kemudian lebih dikenal dengan nama Dorce Gamalama. Nama Gamalama diambil dari Gunung Gamalama di Pulau Ternate, Kepulauan Maluku yang diberikan oleh Sultan Ternate waktu itu, Sultan Mudaffar Sjah. Setelah kepulangannya dari ibadah haji, ia juga menambahkan namanya menjadi Dorce Gamalama Halimatussadiyah.
+Di dunia hiburan, ia dikenal sebagai seorang pembawa acara televisi, membawakan program gelar wicara, Dorce Show di Trans TV sejak Januari 2005. Ia juga dikenal sebagai penyanyi, yang berhasil mencatatkan rekor di Museum Rekor Dunia Indonesia (MURDI) atas peluncuran sembilan album sekaligus hanya dalam waktu lima bulan.
+## Biografi
+## Kehidupan awal
+Dorce lahir di Solok, Sumatera Barat, sebagai seorang laki-laki dengan nama Dedi Yuliardi Ashadi, dari pasangan Achmad dan Dalifah. Ia merupakan anak bungsu dari 6 bersaudara. Kedua orang tuanya meninggal ketika Dorce masih anak-anak hingga ia dirawat oleh neneknya yaitu Siti Darama. Pada usia dua tahun ia pindah bersama neneknya ke Jakarta. Ketika usia lima tahun, Dorce dimasukkan ke taman kanak-kanak yang lokasinya tak jauh dari rumah bibinya di Kramat. Setahun kemudian ia disekolahkan di SD Salmin.
+Saat masih SD, Dorce kerap menyanyi bersama kelompok Bambang Brothers. Saat SMP ia semakin tidak tertarik pada pelajaran sekolah dan lebih memusatkan perhatian pada bidang menyanyi. Selain itu ia juga mulai menyadari kecenderungannya untuk tertarik menjadi wanita. Hal ini juga ia manfaatkan untuk membuat penampilannya di panggung semakin menarik, yaitu melawak dengan berpura-pura menjadi wanita. Ketika itulah ia mendapatkan nama panggilan dari Myrna pemimpin kelompok tari waria Fantastic Dolls, yaitu Dorce Ashadi. Hal ini dilakukannya di Surabaya pada tahun 1983 oleh ahli bedah plastik dari RSUD dr. Soetomo, Prof. Dr. dr. Djohansjah Marzoeki Sp.BP. Prosedur untuk menjalani operasi kelamin saat itu tidak mudah, karena memerlukan ahli dari berbagai disiplin ilmu seperti ahli bedah, ahli andrologi, ahli jiwa, ahli urologi, dan sebagainya. Setelah empat bulan menunggu, Dorce secara medis dinyatakan layak menjalani operasi pergantian kelamin. Setelah muncul di TVRI stasiun daerah Surabaya, ia mulai muncul juga di TVRI pusat Jakarta dan diundang untuk tampil di berbagai kota di Indonesia.
+## Karier hiburan
+Tahun 1990, ia pindah kembali ke Jakarta karena belakangan tawaran paling banyak justru datang dari Jakarta. Dorce kemudian mendapat tawaran bermain film. Tanpa disadarinya, ia menandatangani kontrak di dua film sekaligus, sehingga nyaris membuatnya masuk pengadilan. Untungnya di antara kedua produser (Parkit Film dan Bola Dunia Film) bersedia diajak damai, sehingga bisa diselesaikan secara baik-baik. Kedua perusahaan tersebut bekerja sama membuat dua film sekaligus dengan pemeran utamanya Dorce, yaitu Dorce Sok Akrab dan Dorce Ketemu Jodoh .
+Di layar kaca, Dorce dikenal publik saat ia memandu acara di Trans TV bertajuk Dorce Show dan Bunda Dorce Jalan Jalan sejak Januari 2005. Bahkan, Dorce kerap disebut sebagai Oprah Winfrey-nya Indonesia berkat gaya dalam membawakan gelar wicara tersebut dengan sangat menarik. Acara tersebut kemudian dihentikan penayangannya pada April 2009 dan diganti dengan D'Show . Sebelumnya, ia pernah pula menjadi pembawa acara Kencan di Indosiar bersama Eko Patrio sejak tahun 2002 hingga 2005. Dorce bahkan mencatatkan namanya dalam rekor Museum Rekor Dunia Indonesia (MURDI) lantaran berhasil meluncurkan sembilan album sekaligus hanya dalam waktu lima bulan sejak November 2005 hingga Maret 2006. Album yang melibatkan 74 artis itu, menempatkan Dorce masuk di posisi 1883 dalam daftar penerima penghargaan MURI.
+## Kematian
+Dorce menghembuskan nafas terakhir pada Rabu, 16 Februari 2022 pukul 07.30 di Rumah Sakit Pusat Pertamina (RSPP), Jakarta Selatan akibat komplikasi penyakit diabetes melitus dan Covid-19 yang membuatnya dirawat selama hampir 3 minggu di rumah sakit. Sesuai keputusan keluarga, Dorce dimakamkan sebagai laki-laki.
+## Kehidupan pribadi
+Dorce diketahui tertutup dengan urusan percintaannya, meski diketahui Dorce gagal membina rumah tangga dengan sejumlah pria. Dorce telah mengadopsi tiga anak, bernama Rizky, Fatimah, dan Khadijah.
+Pada 9 November 2008, Dorce menghadiri pemakaman Imam Samudera, salah satu terpidana mati Bom Bali 2002. Ia menghabiskan setengah jam di rumah Imam Samudra dan berbicara dengan ibunya. Saat meninggalkan rumah tersebut, ia dikutip mengatakan, "Saya yakin dia pergi ke surga".
+Dorce juga membuat museum pribadi, yang ia bangun untuk mempermudah dirinya mengingat masa-masa sulit. Museum tersebut berisikan pakaian-pakaian manggung Dorce yang jumlahnya mencapai puluhan. Dorce juga aktif dalam kegiatan sosial, mengurus Yayasan Dorce Halimatussa’diyah yang menyantuni sekitar 1.600 anak yatim piatu dan anak-anak dari keluarga tidak mampu.
+## Filmografi
+## Film
+## Serial televisi
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Dorce_Gamalama

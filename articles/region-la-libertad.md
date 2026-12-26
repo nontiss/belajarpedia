@@ -1,0 +1,21 @@
+---
+title: Region La Libertad
+category: Region di Peru
+summary: La Libertad ( atau ), merupakan sebuah region yang berlokasi di barat laut Peru. memiliki luas wilayah 25.500 km2 dan populasi 2.077.345 jiwa (2022). Ibu kotanya ialah Trujillo.
+tags: region di peru, region, libertad
+---
+
+La Libertad ( atau ), merupakan sebuah region yang berlokasi di barat laut Peru. memiliki luas wilayah 25.500 km2 dan populasi 2.077.345 jiwa (2022). Ibu kotanya ialah Trujillo.
+## Nama
+Selama masa pemerintahan kerjaan Peru, wilayah La Libertad bersama dengan wilayah-wilayah saat ini Lambayeque, Piura dan Tumbes di Peru, dan Guayaquil dan Provinsi El Oro di Ekuador, semuanya berada dalam yurisdiksi Intendansi Trujillo. Wilayah-wilayah ini termasuk dalam wilayah kota Trujillo bersama-sama membentuk Departamento de Trujillo dari pemerintahan muda tersebut.
+Setelah Intendansi bergabung dengan gerakan pembebasan dari perbudakan dan menjadi yang pertama memperoleh kemerdekaan dari Spanyol sebagai Departemen Trujillo, pada tahun 1825 Kongres Republik Peru mengubah nama wilayah tersebut menjadi Departmento de la Libertad. Sejak akhir abad ke-20, Peru telah mendesentralisasikan pemerintahannya. Semua bekas Departemen di Peru sekarang disebut Wilayah; gubernur mereka dipilih, dan mereka memiliki kewenangan lebih independen dalam pengambilan keputusan.
+## Geografi
+La Libertad adalah satu-satunya region di Peru yang mencakup ketiga wilayah alami negara tersebut: pesisir, Sierra (dataran tinggi), dan selva (hutan hujan).
+Trujillo sebagai ibu kota memiliki lokasi yang strategis, dekat dengan Pegunungan Andes yang paling dekat dari pantai. Dilihat dari Trujillo, Pegunungan Andes tampak seperti deretan bukit dengan ketinggian rendah. Dataran Tinggi Andes meningkat tajam ke arah timur, di provinsi Otuzco dan Santiago de Chuco. Kedua provinsi ini meliputi daerah aliran sungai hidrografi Pasifik, yang menjadi muara Moche dan Virú di selatan, dan Sungai Chicama di utara. Provinsi Pacasmayo, yang terletak lebih ke utara, berada di sepanjang pantai. Di sebelah timur, jalur air Provinsi Sánchez Carrión mengalir ke Sungai Amazon dan dengan demikian termasuk dalam daerah aliran sungai Samudra Atlantik.
+## Demografi
+## Populasi
+Wilayah La Libertad merupakan wilayah terpadat ketiga di Peru, menurut sensus tahun 2022 tercatat sebanyak 2.077.345 penduduk. Wilayah ini hanya dilampaui oleh Departemen Lima dan Piura. Pada tahun 2012, ibu kotanya Trujillo merupakan wilayah metropolitan di Peru dan kota terbesar di Peru bagian utara. Populasi terbesar terkonsentrasi di ibu kota provinsi dan distrik, yang meliputi mayoritas populasi perkotaan di wilayah La Libertad. Populasi migran ke wilayah ini berasal dari departemen perbatasan dan imigran dari negara lain.
+## Arkeologi
+Jalur pantai ini menjadi latar belakang munculnya banyak budaya pra-Columbus, seperti peradaban pra-Keramik Huaca Prieta yang berusia lebih dari 5.000 tahun, dan Cupisnique yang berusia lebih dari 3.000 tahun. Sejak 200 M, yang pertama kali berkembang melampaui tempat lahirnya adalah budaya Moche atau Mochica. Pada dasarnya, budaya ini adalah budaya pertanian dan/atau prajurit yang membangun banyak kuil dan istana seperti Sol (Matahari), Luna (Bulan), El Brujo dan Cao Viejo , dan huaca lainnya. Budaya Chimú muncul kemudian dan membangun ibu kotanya di Chan Chan, kota pra-Columbus terbesar di Amerika Selatan, dan huacas seperti Esmeralda dan Arco Iris (Pelangi). Pada puncaknya, Chan Chan memiliki 60.000 penduduk yang dengan keras kepala menentang perluasan Kerajaan Inka. Budaya kuno ini menggunakan saluran irigasi dan waduk air, yang sistemnya semakin direkayasa dengan lebih baik dan luas selama bertahun-tahun. Ketajaman teknologi dari sistem pertanian canggih ini dibawa ke Kerajaan Inka yang mengelilingi sisa-sisa budaya sebelumnya. Penjajah Spanyol menghancurkan sebagian besar pekerjaan pertanian untuk lebih efektif dan membangun kendali politik dengan menyediakan tenaga kerja budak de facto dari para petani asli yang terusir. Peninggalan arkeologi Chan Chan, 6 km (3,7 mil) di timur laut pusat kota Trujillo, cukup terawat dengan baik meskipun dibangun dari bata lumpur.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Region_La_Libertad

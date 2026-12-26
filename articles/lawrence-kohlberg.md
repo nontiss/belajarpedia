@@ -1,0 +1,18 @@
+---
+title: Lawrence Kohlberg
+category: Psikolog Amerika Serikat
+summary: Lawrence Kohlberg ( ) adalah seorang profesor di Universitas Chicago dan Universitas Harvard. Ia dikenal karena karyanya dalam pendidikan, penalaran, dan perkembangan moral.
+tags: psikolog amerika serikat, psikolog pendidikan, lawrence, kohlberg
+---
+
+Lawrence Kohlberg ( ) adalah seorang profesor di Universitas Chicago dan Universitas Harvard. Ia dikenal karena karyanya dalam pendidikan, penalaran, dan perkembangan moral. Kohlberg merupakan pendukung dan pengembang teori perkembangan kognitif yang dikemukakan oleh Jean Piaget. Karya tulis Kohlberg telah diperluas dan dimodifikasi oleh sejumlah pakar, salah satunya ialah Carol Gilligan.
+## Masa kecil
+Lawrence Kohlberg dilahirkan dalam sebuah keluarga kaya dan belajar di Akademi Phillips, sebuah SMA swasta yang terkenal. Pada Perang Dunia II, setelah menyelesaikan pendidikan SMAnya, ia mendaftar sebagai ahli mesin di sebuah kapal perang. Di kapal itu, ia dan teman-temannya sekapal memutuskan untuk membantu orang-orang Yahudi yang berusaha melarikan diri dari Eropa ke Palestina. Mereka berhasil dengan menyelundupkan orang-orang itu di kargo pisang dan dengan demikian mengelabui inspektur pemerintah yang melaksanakan blokade Britania di daerah itu.
+## Pendidikan dan penelitian
+Setelah dinasnya dalam perang, ia mendaftar ke Universitas Chicago pada 1948. Hasil ujian masuknya sangat tinggi, dan ia memperoleh gelar sarjana dalam psikologi dalam waktu hanya satu tahun. Kohlberg terus bertahan di Universitas Chicago untuk melanjutkan ke program pasca-sarjana, dan tertarik pada penalaran moral anak-anak dan karya-karya awal Jean Piaget dan yang lain-lainnya. Ia menulis disertasi doktoralnya di asana pada 1958, yang memberikan kerangka dari apa yang kini dikenal sebagai tahap perkembangan moral Kohlberg.
+Kohlberg kemudian mengajar pada 1962 di Universitas Chicago di Komite tentang Perkembangan Manusia, dan memperpanjang masa tinggalnya dengan dunia pendidikan. Pada 1968, dalam usia 40 tahun dan menikah serta dikarunia dua orang anak, ia menjadi profesor pendidikan dan psikologi sosial di Universitas Harvard. Sementara di Harvard, ia berjumpa dengan Carol Gilligan, yang belakangan menjadi koleganya dan kritik terhadap teori perkembangan moralnya.
+Dalam sebuah kunjungan ke Israel pada 1969, Kohlberg berkunjung ke sebuah kibbutz dan mengamati betapa perkembangan moral orang-orang muda saat itu jauh lebih berkembang dibandingkan dengan mereka yang tidak menjadi bagian dari kibbutz. Ia memutuskan untuk memikirkan ulang penelitiannya saat itu dan memulai sebuah sekolah baru yang dinamai Sekolah Cluster di dalam SMA Cambridge Rindge and Latin. Sekolah Cluster dikelola sebagai sebuah 'komunitas yang adil' di mana siswa-siswanya mempunyai hubungan dasar dan yang layak dipercaya dengan sesamanya, dengan menggunakan demokrasi dalam pengambilan semua keputusan di sekolah itu. Dilengkapi dengan model ini, ia memulai ‘komunitas yang adil’ yang sama di sekolah-sekolah yang lain, bahkan juga satu di penjara.
+## Kematian
+Kohlberg tertular sebuah penyakit tropis pada 1971 ketika ia melakukan pekerjaan lintas budaya di Belize. Akibatnya, ia bergumul dengan depresi dan penderitaan fisik selama 16 tahun kemudian. Pada 19 Januari 1987, ia meminta cuti satu hari dari Rumah Sakit Massachusetts tempat ia dirawat, lalu pergi dengan mobilnya ke pantai, dan kemudian bunuh diri dengan menenggelamkan dirinya di Samudera Atlantik. Umurnya 59 tahun ketika ia meninggal dunia.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Lawrence_Kohlberg

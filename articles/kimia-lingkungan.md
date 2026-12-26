@@ -1,0 +1,21 @@
+---
+title: Kimia lingkungan
+category: Kimia lingkungan
+summary: Kimia lingkungan adalah studi ilmiah terhadap fenomena kimia dan biokimia yang terjadi di alam.
+tags: kimia lingkungan, biokimia, kimia, lingkungan
+---
+
+Kimia lingkungan adalah studi ilmiah terhadap fenomena kimia dan biokimia yang terjadi di alam. Bidang ilmu ini dapat didefinisikan sebagai studi terhadap sumber, reaksi, transpor, efek, dan nasib zat kimia di lingkungan udara, tanah, dan air; serta efek aktivitas manusia terhadapnya. Kimia lingkungan adalah ilmu antardisiplin yang memasukkan ilmu kimia atmosfer, akuatik, dan tanah, dan juga sangat bergantung dengan kimia analitik, ilmu lingkungan, dan bidang-bidang ilmu lainnya.
+Kimia lingkungan pertama kali mempelajari bagaimana cara kerja lingkungan yang tak terkontaminasi, zat kimia apa dan berapa konsentrasi yang ada secara alami, dan apa efeknya. Tanpa hal ini, mustahil untuk mempelajari secara akurat efek manusia terhadap lingkungan dengan pelepasan zat kimia.
+## Latar belakang
+Selama tahun 1950 hingga 1960-an, sektor industri, pertanian, maupun rumah tangga mulai menggunakan bahan-bahan kimia dalam jumlah besar, termasuk penggunaan pestisida, produk pembersih, karet sintesis, poliester, deterjen, dan bahan kimia lainnya. Ketika itu muncul ilmu kimia lingkungan yang mempelajari bagaimana bahan-bahan kimia tersebut dapat memengaruhi kualitas udara, air, maupun tanah.
+Pada tahun 1970-an para ahli kimia lingkungan mulai mempelajari tentang efek klorofluorokarbon terhadap lapisan ozon stratosfer. Klorofluorokarbon atau CFC tersebut terdiri dari senyawa kimia yaitu klor, fluor, dan karbon yang dapat berasal dari produk jadi seperti AC, kulkas, dan lain-lain. Kemudian sejak 1 Januari 1989 berdasarkan Protokol Montreal yang telah diratifikasi oleh 196 negara penggunaan dan produksi industri CFC dilarang karena memiliki dampat buruk terhadap penipisan lapisan ozon.
+Sejak tahun 1970-an, kimia lingkungan mulai berkembang dan mencakup bidang studi senyawa kimia air, tanah, sistem biologis, dan bidang ilmu terkait lainnya.
+## Kontaminasi dan polusi
+Kontaminasi dan pencemaran sama-sama mengacu pada keberadaan bahan kimia di lingkungan, tetapi sebenarnya dua hal tersebut memiliki perbedaan. Kontaminasi terjadi ketika ada satu atau lebih bahan kimia yang memiliki konsentrasi yang lebih tinggi dari biasanya di lingkungan sekitarnya, tetapi hal tersebut tidak menyebabkan kerusakan yang parah terhadap biologis atau ekologis. Sedangkan, pencemaran terjadi apabila bahan-bahan kimia memiliki konsentrasi yang tinggi sehingga dapat menyebabkan kerusakan organisme di lingkungan sekitarnya. Pencemaran tersebut dapat menyebabkan toksisitas dan perubahan ekologi, tetapi kontaminasi tidak menyebabkan kerusakan pada lingkungan sekitarnya.
+Gas sulfur dioksida dan ozon merupakan bahan kimia yang biasanya menyebabkan terjadinya polusi, selain itu berbagai jenis pestisida, unsur-unsur seperti arsenik, merkuri, nikel, selenium, atau tembaga juga dapat memicu terjadinya polusi. Selain itu, konsentrasi nutrisi yang besar seperti fosfat dan nitrat juga dapat memicu terjadinya eutrofikasi. Eutrofikasi yaitu masalah lingkungan hidup atau pencemaran air yang disebabkan oleh munculnya nutrien atau limbah fosfat (PO 4 3- ) dalam jumlah besar pada ekosistem air. Akan tetapi, kimia analitik modern yang ada saat ini sudah memungkinkan untuk mencari tahu atau melacak jejak kontaminasi bahan-bahan kimia yang berpotensi beracun untuk lingkungan.
+- Digunakan untuk meminimalisir penggunaan bahan-bahan kimia dalam sektor manufaktur.
+- Kimia lingkungan mempelajari faktor-faktor atau risiko dari berbagai bahan kimia secara komprehensif untuk mencari tahu solusi dalam permasalahan lingkungan.
+- Digunakan dalam meneliti dan mengembangkan metode, alat, dan teknik untuk mengurangi pembuangan bahan-bahan kimia atau limbah ke lingkungan yang dapat berbahaya dan berisiko merusak lingkungan. Sehingga dapat membantu tumbuhan dan hewan terhindar dari bahan kimia yang mematikan. Metode publikasi yang disetujui harus digunakan saat pengujian untuk menunjukkan kepatuhan dengan persyaratan peraturan.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kimia_lingkungan
