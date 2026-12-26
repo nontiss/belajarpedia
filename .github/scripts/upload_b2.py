@@ -16,6 +16,7 @@ import os
 import re
 import sys
 import tempfile
+import traceback
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -288,7 +289,7 @@ def mode_issue(s3, bucket):
         baru = [(k, u) for k, u, lama in penyimpan if not lama]
         if baru:
             daftar = "\n".join(f"- `{k}` ({format_bytes(u)})" for k, u, _lama in penyimpan)
-            kunci_csv = ",".join(k for k, _ in penyimpan)
+            kunci_csv = ",".join(k for k, _u, _lama in penyimpan)
             komentar_issue(nomor, f"Terima kasih, lampiranmu sudah kubuatkan salinan permanen di penyimpanan B2 pemilik BelajarPedia:\n\n{daftar}\n\nTotal isi bucket sekarang {format_bytes(total2)} dari batas aman {format_bytes(BATAS_AMAN_BYTES)}. File berada di folder `pending/` menunggu pemilik memeriksanya.\n\n<!-- belajarpedia-b2:done {kunci_csv} -->")
             token = token_github()
             if token and nomor:
@@ -367,6 +368,7 @@ def main():
             return mode_pindah(s3, bucket)
         return mode_issue(s3, bucket)
     except Exception as e:
+        traceback.print_exc()
         pesan = f"Penghubung B2 gagal: {type(e).__name__}: {e}"
         log(pesan)
         if mode == "issue" and nomor:
