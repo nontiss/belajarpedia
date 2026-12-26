@@ -9,10 +9,10 @@ Kumpulan artikelnya disimpan permanen dan bisa dipakai sebagai bahan latihan AI.
 - Website: https://nontiss.github.io/wiki-latihan-ai/
 - Repo: https://github.com/nontiss/wiki-latihan-ai
 
-## Pembagian tempat simpan
+## Tempat simpan
 
-- **GitHub = tampilan saja.** Halaman web, pencarian, dan artikel teks (.md di folder `articles/`) tinggal di repo ini. Teks artikel itu kecil, permanen, dan riwayatnya tercatat di Git.
-- **File besar = arsip 1TB.** Lampiran dan file besar tidak disimpan di GitHub. Tempat yang dituju adalah Internet Archive, yang mengizinkan sampai 1TB per item. Tautan arsipnya ditulis di isi artikel. Akun arsipnya menyusul dibuat pemilik, jadi tautan file besar belum terpasang di artikel awal.
+- **GitHub = website dan tempat simpan sendiri.** Halaman web, pencarian, artikel teks (.md di folder `articles/`), dan lampiran (folder `uploads/`) semua tinggal di repo ini, permanen dengan riwayat Git. Tidak memakai website orang lain.
+- **Upload orang masuk ke repo ini.** Artikel baru masuk ke `articles/`, lampiran masuk ke `uploads/`. Batas per file mengikuti batas GitHub: upload lewat web 25MB per file, lewat git push 100MB per file.
 
 ## Cara orang upload artikel
 
@@ -20,11 +20,11 @@ Kumpulan artikelnya disimpan permanen dan bisa dipakai sebagai bahan latihan AI.
 2. Isi judul, kategori, ringkasan, kata kunci, dan isi artikel.
 3. Tekan tombol unduh, file `.md` artikel akan terunduh.
 4. Di GitHub, buka folder `articles`, tekan **Add file - Upload files**, pilih file `.md` itu, lalu **Commit**.
-5. Pemilik repo menjalankan `python3 build.py`, lalu commit hasilnya. Website otomatis berubah dalam beberapa menit.
+5. Halaman artikelnya dibuat otomatis oleh GitHub Actions (workflow Build Wiki). Website berubah sendiri dalam beberapa menit setelah file .md masuk.
 
 Cara lain tanpa upload file: pakai tombol **Kirim juga lewat GitHub Issue** yang muncul setelah form dikirim. Isi artikelnya masuk sebagai issue, lalu pemilik menerbitkannya jadi artikel.
 
-File lampiran biasa bisa ditaruh di folder `uploads/` lewat GitHub web (batas upload web GitHub 25MB per file). File yang lebih besar dari itu masuk arsip 1TB, lalu tautannya ditulis di artikel.
+File lampiran ditaruh di folder `uploads/` lewat GitHub web (batas upload web GitHub 25MB per file) atau lewat git push (batas per file GitHub 100MB).
 
 ## Menulis artikel baru langsung di repo
 
