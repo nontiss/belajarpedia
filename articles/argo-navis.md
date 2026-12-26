@@ -1,0 +1,22 @@
+---
+title: Argo Navis
+category: Argo Navis
+summary: Argo Navis (the Ship Argo), or simply Argo , is one of Ptolemy's 48 constellations, now a grouping of three IAU constellations. It was formerly a single large constellation in the southern sky.
+tags: argo navis, constellations listed by ptolemy, former constellations, navis
+---
+
+Argo Navis (the Ship Argo), or simply Argo , is one of Ptolemy's 48 constellations, now a grouping of three IAU constellations. It was formerly a single large constellation in the southern sky. The genitive is "Argus Navis", abbreviated "Arg". John Flamsteed and other early modern astronomers called it Navis (the Ship), genitive "Navis", abbreviated "Nav".
+The constellation proved to be of unwieldy size, as it was 28% larger than the next largest constellation and had more than 160 easily visible stars. The 1755 catalogue of Nicolas Louis de Lacaille divided it into the three modern constellations that occupy much of the same area: Carina (the keel), Puppis (the poop deck or stern), and Vela (the sails).
+Argo derived from the ship Argo in Greek mythology, sailed by Jason and the Argonauts to Colchis in search of the Golden Fleece. The precession of the equinoxes has caused the position of the stars from Earth's viewpoint to shift southward. Though most of the constellation was visible in classical times, the constellation is now not easily visible from most of the northern hemisphere. All the stars of Argo Navis are easily visible from the tropics southward and pass near zenith from southern temperate latitudes. The brightest of these is Canopus (α Carinae), the second-brightest night-time star, now assigned to Carina.
+## History
+## Development of the Greek constellation
+Argo Navis is known from Greek texts, which derived it from Egypt around 1000 BCE. Plutarch attributed it to the Egyptian "Boat of Osiris". which continued to be reflected in cartographic representations in celestial atlases into the nineteenth century (see below). The ship appeared to rotate about the pole sternwards, so nautically in reverse. Aratus, the Greek poet / historian living in the third century BCE, noted this backward progression writing, "Argo by the Great Dog's [Canis Major's] tail is drawn; for hers is not a usual course, but backward turned she comes".
+## The constituent modern constellations
+In modern times, Argo Navis was considered unwieldy due to its enormous size (28% larger than Hydra, the largest modern constellation). Lacaille replaced Bayer's designations with new ones that followed stellar magnitudes more closely, but used only a single Greek-letter sequence and described the constellation for those stars as "Argûs". Similarly, faint unlettered stars were listed only as in "Argûs". Despite this, the constellation remained in use in parallel with its constituent parts into the 20th century. In 1922, along with the other constellations, it received a three-letter abbreviation: Arg . The breakup and relegation to a former constellation occurred in 1930 when the IAU defined the 88 modern constellations, formally instituting Carina , Puppis , and Vela , and declaring Argo obsolete. Lacaille's designations were kept in the offspring, so Carina has α, β, and ε; Vela has γ and δ; Puppis has ζ; and so on. As a result of this breakup, Argo Navis is the only one of Ptolemy's 48 constellations that is no longer officially recognized as a single constellation.
+In addition, the constellation Pyxis (the mariner's compass) occupies an area near what in antiquity was considered part of Argo's mast. Some recent authors state that the compass was part of the ship, but magnetic compasses were unknown in ancient Greek times. Similarly, an earlier effort by Edmond Halley to detach the "cloud of mist" at the prow of Argo Navis to form a new constellation named ("the Caroline Oak") or ("Charles's Oak") in honor of the Royal Oak once used by his patron King Charles II was ultimately unsuccessful.
+## Representations in other cultures
+In Vedic period astronomy, which drew its zodiac signs and many constellations from the period of the Indo-Greek Kingdom, Indian observers saw the asterism as a boat.
+The Māori had several names for the constellation, including Te Waka-o-Tamarereti (the canoe of Tamarereti), Te Kohi-a-Autahi (an expression meaning "cold of autumn settling down on land and water"), and Te Kohi .
+## Footnotes
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Argo_Navis

@@ -5,11 +5,21 @@ on:
     branches: [main]
     paths:
       - "articles/**"
+      - "build.py"
+      - "dataset/**"
+      - "kirim.html"
+      - "assets/**"
       - ".github/workflows/build-wiki.yml"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -19,16 +29,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Bangun halaman dari articles
+      - name: Bangun halaman statis dari articles
         run: python3 build.py
-      - name: Commit hasil build
+      - name: Susun folder situs hanya berisi HTML publik
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add artikel index.html
-          if git diff --cached --quiet; then
-            echo "Tidak ada perubahan halaman."
-          else
-            git commit -m "Build otomatis dari articles"
-            git push
-          fi
+          mkdir -p _site
+          cp index.html dataset.html kirim.html sitemap.xml robots.txt llms.txt b7e4c9a2f5d84e01a6c3b9d2f70815ae.txt _site/
+          cp -r artikel assets _site/
+          du -sh _site
+          find _site -name "*.html" | wc -l
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy ke GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

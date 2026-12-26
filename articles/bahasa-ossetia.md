@@ -1,0 +1,29 @@
+---
+title: Bahasa Ossetia
+category: Rumpun bahasa Iran Timur
+summary: Bahasa Ossetia ( , Ironau ) adalah sebuah bahasa Iran Timur yang dituturkan di Ossetia, sebuah daerah di kaki pegunungan Kaukasus di perbatasan Rusia dan Georgia.
+tags: rumpun bahasa iran timur, bahasa di rusia, bahasa di georgia, bahasa, ossetia
+---
+
+Bahasa Ossetia ( , Ironau ) adalah sebuah bahasa Iran Timur yang dituturkan di Ossetia, sebuah daerah di kaki pegunungan Kaukasus di perbatasan Rusia dan Georgia.
+Wilayah yang di Rusia disebut Ossetia Utara-Alania (ibu kota: Vladikavkaz), sementara di Georgia disebut Ossetia Selatan (ibu kota: Tskhinvali). Para penutur bahasa Ossetia jumlahnya sekitar 500.000, 60 persen tinggal di Alania, dan 15 persen di Ossetia Selatan.
+Bahasa Ossetia, bersama dengan bahasa Persia Tat dan Taleshi adalah salah satu bahasa utama masyarakat Iran (rumpun bahasa Iran) dengan cukup banyak pemakainya di daearh Kaukasus. Bahasa ini adalah turunan dari bahasa yang dipakai oleh Suku Alan, sebuah kelompok di lingkungan masyakat Sarmatia yang nomadik. Bahasa itu dipercaya menjadi satu-satunya turunan dari bahasa Sarmatia yang selamat.
+Ada dua dialek penting dalam bahasa ini: Iron dan Digor . Dialek yang pertama adalah dialek yang paling banyak digunakan. Bahasa tulis Ossetia bisa dengan mudah dikenali karena penggunaan huruf æ , sebuah huruf yang tidak ditemukan dalam bahasa-bahasa lain yang menggunakan alfabet Kiril. Dialek ketiga dari Ossetia adalah Jasz, dulu dituturkan di Hungaria.
+## Sejarah dan penggolongan
+Ossetia adalah bahasa lisan dan sastra Suku Ossetia, suatu suku Iran yang bermukim di Kaukasus dan merupakan penduduk dominan di Ossetia Utara–Alania, yang merupakan bagian dari Federasi Rusia, dan de facto negara Ossetia Selatan (diakui oleh Perserikatan Bangsa-Bangsa sebagai de jure bagian dari Republik Georgia). Bahasa Ossetia bagian dari rumpun bahasa Iran (seperti yang ditunjukkan oleh endonimnya: ) yang juga merupakan cabang dari rumpun bahasa Indo-Eropa. Di dalam Iran, bahasa ini ditempatkan di subkelompok Iran Timur, dan lebih dalam ke sub-subkelompok Iran Timur Laut walaupun kemungkinan ini adalah kelompok areal ketimbang genetika rumpun bahasa. Bahasa-bahasa Iran Timur lainnya seperti Pashtun (dituturkan di Afganistan dan Pakistan) dan Yaghnobi (dituturkan di Tajikistan) menunjukkan kesamaan tertentu, tetapi juga perbedaan yang mendalam dari bahasa Ossetia.
+Dari Zaman Klasik (abad ke-8 SM hingga abad ke-4 M), bahasa-bahasa dari kelompok Iran tersebar di wilayah yang luas yang mencakup Persia, Asia Tengah, Eropa Timur, dan Kaukasus. Ossetia adalah satu-satunya yang bertahan dari cabang bahasa Iran yang dikenal sebagai bahasa Skithia. Kelompok Skithia mencakup banyak suku, yang dikenal dalam sumber-sumber kuno sebagai Skithia, Massagetai, Saka, Sarmatia, Alan, dan Roxolani. Bangsa penutur Khwarezmia dan Sogdi yang lebih timur juga berkerabat dekat dalam kebahasaan.
+Ossetia bersama dengan Kurdi, Tat, dan Taleshi, adalah salah satu bahasa utama Iran dengan masyarakat penutur yang cukup besar di Kaukasus. Bahasa Ossetia diturunkan dari bahasa Alan, dituturkan oleh suku-suku abad pertengahan Alan yang muncul dari bahasa Sarmatia sebelumnya, bahasa ini diyakini sebagai satu-satunya turunan bahasa Sarmatia yang masih hidup. Bahasa terdekat yang berhubungan secara kekerabatan mungkin adalah bahasa Yaghnobi di Tajikistan, satu-satunya bahasa Iran Timur Laut yang masih hidup. Ossetia memiliki bentuk jamak yang dibentuk oleh akhiran - ta , fitur yang juga ada dalam bahasa Yaghnobi, Sarmatia, dan Sogdi yang sekarang sudah punah; fitur tersebut sebagai bukti kesinambungan dialek bahasa Iran yang sebelumnya luas di stepa Asia Tengah. Nama-nama suku Iran kuno (seperti yang terserap melalui bahasa Yunani Kuno) sebenarnya mencerminkan pluralisasi ini, yaitu Saromatai ( ) dan Masagetai ( ).
+## Bukti Ossetia Pertengahan
+Contoh tulisan bahasa Ossetia yang paling awal diketahui adalah sebuah prasasti yang berasal dari abad ke-10–12 SM dan ditemukan di dekat Sungai Bolshoy Zelenchuk di Arkhyz, Rusia. Tulisan itu menggunakan alfabet Yunani, dengan digraf khusus.
+! width=30%|Isi !! width=30%|Alih aksara !! Terjemahan
+Marginalia dari buku-buku agama berbahasa Yunani, dengan beberapa bagian (seperti tajuk utama) dari buku yang diterjemahkan ke dalam bahasa Ossetia Lama, baru-baru ini ditemukan.
+Diteorikan bahwa selama fase Proto-Ossetic, Ossetia mengalami proses perubahan fonologis yang dikondisikan oleh Rhythmusgesetz atau "irama-hukum" di mana kata benda dibagi menjadi dua kelas, penekanan aksen berat atau aksen ringan. Jenis kata benda "stema berat" berat" memiliki vokal panjang "berat" atau diftong, dan ditekankan pada suku kata yang muncul pertama dari jenis ini; "stema ringan" ditekankan pada suku kata terakhirnya. Ini persis situasi yang diamati dalam catatan Ossetia paling awal (meskipun diakui sedikit) yang disajikan di atas. Situasi ini juga diperoleh dalam bahasa Ossetia Modern, meskipun penekanan dalam dialek Digor juga dipengaruhi oleh "keterbukaan" vokal. Kecerendungan tersebut juga ditemukan dalam glosarium dialek Jasz yang ditulis sekitar tahun 1422.
+## Aksara
+Bentuk sastra bahasa ini memiliki 35 fonem -- 26 konsonan, 7 vokal dan 2 diftong.
+Alfabet Kiril (sejak tahun 1937): А/а, Ӕ/ӕ, Б/б, В/в, Г/г, Гъ/гъ, Д/д, Дж/дж, Дз/дз, Е/е, Ё/ё, Ж/ж, З/з, И/и, Й/й, К/к, Къ/къ, Л/л, М/м, Н/н, О/о, П/п, Пъ/пъ, Р/р, С/с, Т/т, Тъ/тъ, У/у, Ф/ф, Х/х, Хъ/хъ, Ц/ц, Цъ/цъ, Ч/ч, Чъ/чъ, Ш/ш, Щ/щ, Ъ/ъ, Ы/ы, Ь/ь, Э/э, Ю/ю, Я/я.
+Alfabet Latin (1923-1937): A/a, Æ/æ, B/b, C/c, Č/č, D/d, E/e, F/f, G/g, H/h, I/i, J/j, K/k, L/l, M/m, N/n, O/o, P/p, Q/q, R/r, S/s, Š/š, T/t, U/u,
+V/v, X/x, Y/y, Z/z, Ž/ž
+Selama beberapa waktu, alfabet Georgia pernah digunakan di Ossetia Selatan.
+## Catatan kaki
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Bahasa_Ossetia

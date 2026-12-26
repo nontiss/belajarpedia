@@ -1,0 +1,24 @@
+---
+title: In the Wee Small Hours
+category: Buku terbuka
+summary: IZINKAN saya menulis tentang dinihari. Tentang jam-jam para insomniak, ketika malam sudah tak bisa disebut malam tapi pagi belum datang.
+tags: catatan pinggir, small, hours
+---
+
+IZINKAN saya menulis tentang dinihari. Tentang jam-jam para insomniak, ketika malam sudah tak bisa disebut malam tapi pagi belum datang. Tentang orang-orang yang tak tidur, seperti kau dan aku, tak bisa tidur, mereka yang terpekur atau bengong atau bekerja apa saja, berdoa apa saja, mereka yang mencoba melupakan kesendirian, atau justru memasuki kesendirian.
+Izinkan saya menulis tentang gelap. Dinihari adalah saat ketika gelap, yang berhimpun sejak senja, akan berakhir. Tapi di dinihari pula gelap seperti tak hendak pergi. Justru (sebuah e-mail datang dan kamu mengingatkan saya, mengutip Paulo Coelho), ”saat paling gelap dalam seluruh hari adalah menjelang terang.” Agaknya pada diniharilah gelap adalah sebuah ajektif bukan tentang kekurangan, melainkan tentang kelebihan: gelap adalah sesuatu yang bersama kita sebelum cahaya; ia juga sesuatu yang akan bersama kita sesudah cahaya.
+Kesementaraan, juga kelebihan. Barangkali kedua-duanya yang membuat dinihari mempertautkan manusia dengan yang kekal. Di biara yang jauh dari keramaian, para rahib bangun pukul 03.30 pagi. Masing-masing melakukan doa pribadi di bilik yang sempit. Pada pukul 04.00, misa bersama mulai.
+Dan selama Ramadan, makan sahur dilakukan di saat itu pula. Orang bisa mengatakan, fisik kita perlu dijaga dengan beberapa suap nasi sebelum puasa 12 jam. Tapi jangan-jangan semua itu bukanlah buat kesehatan—makan di jam seperti itu justru tidak membantu metabolisme tubuh—melainkan buat merasakan hubungan antara yang indrawi, yang badani, dan transisi saat. Ketika kita tahu hidup begitu sejenak, kita pun akan bertanya adakah segalanya juga fana—dan tidakkah pengertian tentang ”fana” hanya bisa dimengerti jika ada yang ”bukan-fana”, jika disandingkan dengan yang abadi? Meskipun yang abadi tak pernah kita alami?
+Dalam gelap dinihari, jika yang abadi bisa terasa hadir, mungkin karena ada hubungan antara keabadian dan kuasa, dan ada hubungan kuasa dengan misteri. Ia tak pernah bisa ditebak. Ia semacam peringatan akan apa yang kurang pada kita—yang menyebabkan kita selamanya terbelah, antara kini yang rapuh dan kelak yang tak jelas, antara kini yang hadir dan kelak yang kita tak pernah tahu.
+Justru karena dinihari juga akan berhenti. Ia juga bagian dari keterbatasan dan kesementaraan. Gelap tak bisa mutlak. ”Aku tak takut gelap,” kau bilang. ”Dalam gelap aku bisa menemukan kedamaian.” Tapi mungkin juga karena kita temui gelap tak sendirian: ia sebuah beda, ia sebuah intermezzo di dunia yang diberondong cahaya. Ada cahaya surya yang tua, ada cahaya yang dibikin Thomas Alva Edison, ada cahaya bintang yang sporadis, ada kilau lampu-lampu iklan yang kian agresif. Maka gelap adalah selingan dari terang yang gaduh. Kita tahu terang telah jadi bagian dari proyek manusia menguasai bumi—yang tak membuat kedamaian hal yang lumrah.
+Tapi tak selamanya gelap sebuah intermezzo. Ia bisa jadi awal putus harapan. Pada 1815, lebih dari separuh abad sebelum Krakatau, sebuah gunung di Nusantara meletus. Sampai setahun berikutnya, debu yang muncrat dari kepundan Tambora itu menutupi langit. Matahari terkurung cadar tebal. Bulan padam. Di Eropa, tahun berikutnya semacam perubahan cuaca terjadi. Tahun itu kemudian diingat sebagai ”tahun tanpa musim panas”. Pada tahun itu pula penyair besar Inggris Lord Byron menulis sebuah sajak yang memukau, Darkness.
+...dan bintang-bintang
+menggelandang di ruang kekal
+tanpa sinar, tanpa jalur,
+dan Bumi yang dingin
+bergoyang, buta...
+Terkurung gelap debu Tambora itu, pagi datang dan pergi, tak membawa siang. ”Morn came and went—and came, and brought no day.” Dan ombak mati, pasang berdiam di kuburnya, sementara Bulan, ”tuan putri mereka, telah padam sebelumnya.” Angin pun lingsut di udara yang tak bergerak, awan musnah. Tapi, tulis Byron, ”Gelap tak perlu bantuan dari mereka. Gelap adalah Alam Semesta itu sendiri. She was the Universe.”
+Sedikit berlebihan, tentu saja, seperti setiap sajak. Sebab selalu ada jarak antara alam semesta dengan gelap dan terang. Itulah sebabnya dinihari begitu penting: perbatasan; transisi; pertemuan dua hal, momen perbedaan, momen ketidakstabilan, tapi juga keterbukaan.
+Mungkin itulah kita bisa saling merindukan—kita yang lain, kita yang beda, kita yang mungkin belum pernah bertemu. Di jam-jam awal dari hari, di dinihari, ketika kita dengarkan dengan sedikit tergetar oleh kangen yang tak terelakkan Sting menyanyi, ”In the wee small hours of the morning.” Dan kita dengar trompet Chris Botti meningkah, dan terasa, semua yang akan berakhir sejenak seperti sesuatu yang abadi.
+
+Sumber: Wikisource Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikisource.org/wiki/In_the_Wee_Small_Hours

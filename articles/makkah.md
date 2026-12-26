@@ -1,0 +1,38 @@
+---
+title: Makkah
+category: Islam
+summary: Makkah , secara resmi bernama Makkah al-Mukarramah ( ), (Ejaan tidak baku: ' Mekah ' atau 'Mekkah '), adalah salah satu kota suci Islam dan ibukota Provinsi Makkah, Arab Saudi.
+tags: islam, kota di arab saudi, kota suci islam, makkah
+---
+
+Makkah , secara resmi bernama Makkah al-Mukarramah ( ), (Ejaan tidak baku: ' Mekah ' atau 'Mekkah '), adalah salah satu kota suci Islam dan ibukota Provinsi Makkah, Arab Saudi. Kota ini terletak ke daratan dari Jeddah di Laut Merah, di sebuah lembah kecil di atas permukaan laut. Populasi terakhir yang tercatat berjumlah 2.150.000 jiwa pada tahun 2023. Diperkirakan populasi metro pada tahun 2020 adalah 2,04 juta jiwa, membuat Makkah sebagai kota terpadat ketiga di kerajaan. Peziarah yang berdatangan berjumlah tiga kali lipat dari penduduk setempat selama ibadah Haji setiap bulan Zulhijah.
+Makkah merupakan tempat kelahiran Nabi Muhammad. Di kota ini terdapat Gua Hira yang berada di lereng Jabal an-Nur. Dalam tradisi Islam, Gua Hira dikenal sebagai tempat Nabi Muhammad menerima wahyu pertama al-Qur'an. Mengunjungi Makkah untuk menunaikan ibadah Haji merupakan kewajiban bagi umat Islam yang mampu. Masjidil Haram menjadi lokasi Ka'bah, yang dalam tradisi Islam diyakini dibangun oleh Ibrahim dan Isma'il. Ka'bah merupakan salah satu situs tersuci dalam Islam dan menjadi arah salat umat Islam (kiblat).
+Para penguasa Muslim, baik dari dalam maupun dari sekitar wilayah tersebut telah lama mencoba untuk merebut kota Makkah dan mempertahankan kota tersebut dalam kekuasaannya. Dengan demikian, seperti halnya kebanyakan wilayah Hijaz, kota tersebut mengalami berbagai perubahan rezim yang berutang pada sejarahnya yang kaya. Kota ini akhirnya ditaklukan dalam penaklukan Hijaz oleh Saudi yang dipimpin oleh Ibnu Saud dan sekutunya pada tahun 1925. Sejak itu, Makkah terlihat ekspansi yang luar biasa dalam ukuran dan infrastruktur dengan bangunan modern yang lebih baru seperti Menara Abraj Al Bait, bangunan tertinggi keempat di dunia dan terbesar ketiga berdasarkan luas lantai yang menjulang tinggi di atas Masjidil Haram. Pemerintah Saudi juga melakukan penghancuran beberapa bangunan bersejarah dan situs arkeologi, seperti Benteng Ajyad. Kalangan non-Muslim sangat dilarang untuk memasuki kota Makkah.
+Umat Islam dari seluruh dunia mengunjungi kota Makkah, tidak hanya untuk ibadah Haji dan Umrah, tetapi juga sebagai turis untuk mengunjungi landmark wilayah tersebut, seperti Masjid Aisyah dan situs yang dikunjungi oleh jamaah Haji dan Umrah. Makkah sekarang menjadi rumah bagi dua bangunan termahal di dunia, Masjidil Haram yang senilai 100 miliar dolar AS dan kompleks Menara Abraj Al Bait yang senilai 15 miliar dolar AS.
+## Geografi
+Kota Makkah terletak sekitar 600 km sebelah selatan kota Madinah, kurang lebih 200 km sebelah timur laut kota Jeddah. Kota ini merupakan lembah kering, dikelilingi pegunungan karang yang tandus dengan bangunan Ka'bah sebagai pusatnya. Dengan demikian, pada masa dahulu kota ini rawan banjir bila musim hujan sebelum akhirnya pemerintah Arab Saudi memperbaiki kota ini dan merenovasi kota ini. Seperti pada umumnya kota-kota di wilayah Arab Saudi, kota ini beriklim gurun.
+Panjang lembah barat ke timur sekitar 3 km, sedangkan panjang lembah utara ke selatan sekitar 1,5 km. Kota ini dikelilingi oleh beberapa gunung, diantaranya Gunung Abu Qubais pada bagian timur, Gunung Abi Badidah (Kudai) dan Gunung Khundamah pada bagian selatan, Gunung Al Falj, Gunung Qaiqa'an, Gunung Hindi, Gunung Lu'lu dan Gunung Kada (gunung tertinggi) pada bagian utara. Pada zaman dahulu hanya ada tiga jalan yang bisa dilalui untuk masuk Makkah, yaitu celah utara di kaki Gunung Al Falh, celah barat menuju Laut Merah dan celah selatan menuju Yaman.
+## Sejarah
+Perkembangan kota Makkah tidak terlepas dari keberadaan Nabi Ismail dan Hajar sebagai penduduk pertama kota ini yang ditempatkan oleh Nabi Ibrahim atas perintah Allah. Pada perkembangannya muncul orang-orang Jurhum yang akhirnya tinggal di sana. Nabi Ismail menikah dengan putri Muzaz bin Amr (seorang tokoh dari kabilah Jurhum).
+## Pemerintahan
+Sistem administrasi pemerintahan Kota Makkah, dipimpin oleh seorang wali kota (disebut amir) yang ditunjuk oleh Pemerintah Arab Saudi dan dibantu oleh majelis dewan kota yang dipilih oleh masyarakat setempat sebanyak empat belas orang. Kota Makkah juga merupakan ibu kota dari Provinsi Makkah, di mana sejak tanggal 16 Mei 2007, yang diangkat menjadi Gubernur provinsi tersebut adalah Pangeran Khalid Al Faisal.
+## Ekonomi
+Kota Makkah dikenal sebagai kota dagang, pada masa lalu dikenal dengan jalur perdagangan antara Yaman-Mekkah-Madinah-Damsyiq (Damaskus) dengan penghasilan sekali pemberangkatan kafilah mencapai 600.000 pound. Selain dikenal sebagai kota dagang, ekonomi juga bertumpu dengan pertanian dan peternakan serta pelayanan jasa untuk jemaah haji, diantaranya usaha perhotelan dan penginapan.
+## Pendidikan
+Sebagai pusat agama Islam selain Madinah, kota ini memiliki pusat pusat pendidikan dan pengajaran agama Islam.
+Pendidikan formal telah mulai dikembangkan sejak akhir periode Usmani perlahan terus sampai kemudian pada tahun 1912, Muhammad Ali Zaynal ʿ Ridha, seorang pedagang dari Jeddah, mendirikan Madrasah al-Falah di Makkah dengan biaya waktu itu £400.000.
+Sampai pada tahun 2005, di Makkah terdapat 532 sekolah umum atau swasta untuk pria dan 681 sekolah umum atau swasta untuk siswa perempuan.
+Sedangkan perguruan tinggi pertama kali didirikan di kota ini adalah sekitar tahun 1949, dengan nama Kulliyyat al-Shar'ía , yang kemudian menjadi Fakultas Shar'iah dari Universitas King Abdul Aziz yang berada di Jeddah.
+## Kesehatan
+Sebagai kota suci umat Islam dan tempat menunaikan ibadah haji, kota Makkah setiap tahunnya menerima kunjungan dari umat Islam dari berbagai negara, tentunya fasilitas kesehatan merupakan fasilitas pendukung utama yang menjadi perhatian khusus bagi pemerintah Arab Saudi.
+## Ka'bah
+Ka'bah (Arab: الكعبة ) merupakan sebuah bangunan yang mendekati bentuk kubus yang terletak di tengah Masjidil Haram di Kota Makkah. Bangunan ini adalah monumen suci bagi umat Islam. Bangunan ini menjadi patokan arah kiblat untuk ibadah salat, bagi umat Islam di seluruh dunia.
+## Air Zamzam
+Zamzam (Arab: زمزم ) merupakan nama air yang diperoleh dari sebuah sumur mata air bawah tanah yang terletak dalam kawasan Masjidilharam, sebelah tenggara Ka'bah, dengan kedalaman sekitar 42 meter. Air zamzam ini merupakan sumber air bersih utama bagi kota Makkah. Selain dikonsumsi untuk air minum, air ini juga digunakan sebagai air wudu bagi jemaah yang akan melakukan ibadah salat di Masjidilharam.
+## Kota-kota dalam Ibadah Haji
+Selain Makkah, kota atau daerah yang digunakan dalam peribadatan haji yakni Mina, Muzdalifah, dan Arafah, kemudian terdapat kota atau daerah yang digunakan para jemaah haji untuk memulai prosesinya antara lain Bir Ali atau Dzulkulaifah yang berada di luar kota Madinah sebagai patokan jemaah yang berasal dari Madinah, serta Qarnul Manazil atau Yalamlam bagi jemaah haji yang masuk dari arah Yaman.
+## Bacaan lanjutan
+- Watt, W. Montgomery. "Makka – The pre-Islamic and early Islamic periods." Encyclopaedia of Islam . Edited by: P. Bearman, Th. Bianquis, C.E. Bosworth, E. van Donzel and W.P. Heinrichs. Brill, 2008. Brill Online. 6 June 2008
+- Winder, R.B. "Makka – The Modern City." Encyclopaedia of Islam . Edited by: P. Bearman, Th. Bianquis, C.E. Bosworth, E. van Donzel and W.P. Heinrichs. Brill, 2008. Brill Online. 2008
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Makkah

@@ -1,0 +1,49 @@
+---
+title: Anna Kournikova
+category: 1981 births
+summary: Anna Sergeyevna Kournikova Iglesias ( ; ; ; born 7 June 1981) is a Russian model and television personality, and former professional tennis player. Her appearance and celebrity status made her one of the best known tennis stars worldwide.
+tags: 1981 births, australian open (tennis) champions, grand slam (tennis) champions in women's doubles, kournikova
+---
+
+Anna Sergeyevna Kournikova Iglesias ( ; ; ; born 7 June 1981) is a Russian model and television personality, and former professional tennis player. Her appearance and celebrity status made her one of the best known tennis stars worldwide. At the peak of her fame, fans looking for images of Kournikova made her name one of the most common search strings on Google Search.
+Despite never winning a singles title, she reached No. 8 in the world in 2000. She achieved greater success playing doubles, where she was at times the world No. 1 player. With Martina Hingis as her partner, she won Grand Slam titles in Australia in 1999 and 2002, and the WTA Championships in 1999 and 2000. They referred to themselves as the "Spice Girls of Tennis".
+Kournikova retired from professional tennis in 2003 due to serious back and spinal problems, including a herniated disk. She lives in Miami Beach, Florida, and played in occasional exhibitions and in doubles for the St. Louis Aces of World TeamTennis before the team folded in 2011. She was a new trainer for season 12 of the television show The Biggest Loser , replacing Jillian Michaels, but did not return for season 13. In addition to her tennis and television work, Kournikova serves as a Global Ambassador for Population Services International's "Five & Alive" program, which addresses health crises facing children under the age of five and their families.
+## Early life
+Kournikova was born in Moscow, Russia, on 7 June 1981. Her father, Sergei Kournikov (born 1961), a former Greco-Roman wrestling champion, eventually earned a PhD and was a professor at the University of Physical Culture and Sport in Moscow. As of 2001, he was still a part-time martial arts instructor there. Her mother Alla (born 1963) had been a 400-metre runner.
+Sergei Kournikov has said, "We were young and we liked the clean, physical life, so Anna was in a good environment for sport from the beginning". In 1986, Kournikova became a member of the Spartak Tennis Club, coached by Larissa Preobrazhenskaya. In 1989, at the age of eight, Kournikova began appearing in junior tournaments, and by the following year, was attracting attention from tennis scouts across the world. She signed a management deal at age ten and went to Bradenton, Florida, to train at Nick Bollettieri's celebrated tennis academy. By the end of the year, Kournikova was crowned the ITF Junior World Champion U-18 and Junior European Champion U-18. when she received a wildcard into the qualifications at the WTA tournament in Moscow, the Moscow Ladies Open, and qualified before losing in the second round of the main draw to third-seeded Sabine Appelmans. She also reached her first WTA Tour doubles final in that debut appearance – partnering with 1995 Wimbledon girls' champion in both singles and doubles Aleksandra Olsza, she lost the title match to Meredith McGrath and Larisa Savchenko-Neiland.
+In February–March 1996, Kournikova won two ITF titles, in Midland, Michigan and Rockford, Illinois. Still only 14 years of age, in April 1996 she debuted at the Fed Cup for Russia, the youngest player ever to participate and win a match. Kournikova was a member of the Russian delegation to the 1996 Olympic Games in Atlanta, Georgia. In 1996, she was named WTA Newcomer of the Year, where she lost in the first round to world No. 12, Amanda Coetzer. At the Italian Open, Kournikova lost to Amanda Coetzer in the second round. She reached the semi-finals in the doubles partnering with Elena Likhovtseva, before losing to the sixth seeds Mary Joe Fernández and Patricia Tarabini. There she lost to eventual champion Martina Hingis.
+At the US Open, she lost in the second round to the eleventh seed Irina Spîrlea. Partnering with Likhovtseva, she reached the third round of the women's doubles event.
+## 1998–2000: Success and stardom
+In 1998, Kournikova broke into the WTA's top 20 rankings for the first time, when she was ranked No. 16. At the Australian Open, Kournikova lost in the third round to world No. 1 player, Martina Hingis. She also partnered with Larisa Savchenko-Neiland in women's doubles, and they lost to eventual champions Hingis and Mirjana Lučić in the second round. The Race raised funds for children's Hospital Los Angeles. She won that race for women's K-Swiss team. Kournikova and Wilkison defeated Jimmy Arias and Chanda Rubin, and then Kournikova and Novacek defeated Rubin and Wilkison. She played doubles with Andy Roddick (they were coached by David Chang) versus Martina Navratilova and Jesse Levine (coached by Billie Jean King); Kournikova and Roddick won. The exhibition included a mixed doubles match in which McEnroe and Kournikova defeated Courier and Austin.
+In 2008, she was named a spokesperson for K-Swiss. In 2005, Kournikova stated that if she were 100% fit, she would like to come back and compete again.
+In June 2010, Kournikova reunited with her doubles partner Martina Hingis to participate in competitive tennis for the first time in seven years in the Invitational Ladies Doubles event at Wimbledon. On 29 June 2010 they defeated the British pair Samantha Smith and Anne Hobbs.
+## Playing style
+Kournikova plays right-handed with a two-handed backhand. She can hit forceful groundstrokes and also drop shots.
+Her playing style fits the profile for a doubles player, and is complemented by her height. She has been compared to such doubles specialists as Pam Shriver and Peter Fleming. Bure and Kournikova were reported to have been engaged in 2000 after a reporter took a photo of them together in a Florida restaurant where Bure supposedly asked Kournikova to marry him. As the story made headlines in Russia, where they were both heavily followed in the media as celebrities, Bure and Kournikova both denied any engagement. Kournikova, 10 years younger than Bure, was 18 years old at the time.
+Fedorov claimed that he and Kournikova were married in 2001, and divorced in 2003. Kournikova's representatives deny any marriage to Fedorov; however, Fedorov's agent Pat Brisson claims that although he does not know when they got married, he knew "Fedorov was married". The couple have four children together: fraternal twins, a son and daughter, born on 16 December 2017; a daughter born on 30 January 2020, and a fourth child born on 17 December 2025.
+It was reported in 2010 that Kournikova had become an American citizen.
+## Media publicity
+In 2000, Kournikova became the new face for Berlei's shock absorber sports bras, and appeared in the "only the ball should bounce" billboard campaign. Following that, she was cast by the Farrelly brothers for a minor role in the 2000 film Me, Myself & Irene starring Jim Carrey and Renée Zellweger. Photographs of her have appeared on covers of various publications, including men's magazines, such as one in the much-publicized 2004 Sports Illustrated Swimsuit Issue , where she posed in bikinis and swimsuits, as well as in FHM and Maxim .
+Kournikova was named one of People s 50 Most Beautiful People in 1998 and was voted "hottest female athlete" on ESPN.com. In 2002, she also placed first in FHM's 100 Sexiest Women in the World in US and UK editions. Kournikova was also ranked No. 1 in the ESPN Classic series "Who's number 1?" when the series featured sport's most overrated athletes.
+In 2002, Penthouse magazine published paparazzi photographs that purported to show Kournikova sunbathing topless on a Florida beach. Stating that the images were not of her, Kournikova sued the magazine's parent company, seeking damages of $10 million. The woman featured in the images, Judith E. Soltesz-Benetton, daughter-in-law of fashion designer Luciano Benetton, also sued for $10 million, saying the photos had been taken without her knowledge seven years earlier. Penthouse issued apologies to both women, withdrew the issue from further distribution, and settled the cases out of court.
+She continued to be the most searched athlete on the Internet through 2008 even though she had retired from the professional tennis circuit years earlier. After slipping from first to sixth among athletes in 2009, she moved back up to third place among athletes in terms of search popularity in 2010.
+In October 2010, Kournikova headed to NBC's The Biggest Loser where she led the contestants in a tennis-workout challenge. In May 2011, it was announced that Kournikova would join The Biggest Loser as a regular celebrity trainer in season 12. She did not return for season 13.
+## Legacy and influence on popular culture
+- A variation of a White Russian made with skim milk is known as an Anna Kournikova.
+- A video game featuring Kournikova's licensed appearance, titled Anna Kournikova's Smash Court Tennis , was developed by Namco and released for the PlayStation in Japan and Europe in November 1998.
+- A computer virus named after her spread worldwide beginning on 12 February 2001 infecting computers through email in a matter of hours.
+## Career statistics and awards
+## Doubles performance timeline
+## Grand Slam tournament finals
+## Doubles: 3 (2–1)
+## Mixed doubles: 2 (0–2)
+## Awards
+- 1996: WTA Newcomer of the Year
+- 1999: WTA Doubles Team of the Year (with Martina Hingis)
+## Books
+- Anna Kournikova by Susan Holden (2001) ( / )
+- Anna Kournikova by Connie Berman (2001) (Women Who Win) ( / )
+## References
+## External links
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Anna_Kournikova

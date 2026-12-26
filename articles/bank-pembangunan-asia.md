@@ -1,0 +1,26 @@
+---
+title: Bank Pembangunan Asia
+category: Bank supranasional
+summary: Bank Pembangunan Asia ( , disingkat ADB ) adalah bank multilateral yang didirikan untuk mengurangi kemiskinan di kawasan Asia dan Asia-Pasifik. Bank Pembangunan Asia didirikan pada 1966.
+tags: bank supranasional, pengamat majelis umum perserikatan bangsa-bangsa, organisasi antarpemerintah, pembangunan
+---
+
+Bank Pembangunan Asia ( , disingkat ADB ) adalah bank multilateral yang didirikan untuk mengurangi kemiskinan di kawasan Asia dan Asia-Pasifik. Bank Pembangunan Asia didirikan pada 1966. Jumlah anggotanya ada 69 negara dengan 50 di antaranya merupakan negara dalam kawasan Asia-Pasifik. Bank Pembangunan Asia termasuk lembaga keuangan dengan peringkat kredit obligasi AAA menurut Standard and Poor's, Moody’s, dan Fitch. Sasaran kredit dari Bank Pembangunan Asia adalah sektor publik.
+Jenis instrumen keuangan yang ditawarkan ialah pinjaman, hibah, dan bantuan teknis. Skema peminjaman uang dilakukan dengan dua model yaitu sumber daya modal biasa dan dana pembangunan Asia. Model peminjaman sebagian besar berjenis sumber daya modal biasa. Peminjaman uang berjenis sumber daya modal biasa dilakukan untuk mendanai kegiatan sektor publik di negara-negara dengan pendapatan negara dengan tingkat menengah. Penawaran uang disesuaikan dengan harga pasar. Sedangkan peminjaman uang dengan dana pembangunan Asia memberikan suku bunga yang sangat rendah dan pemberian hibah.
+Anggota Bank Pembangunan Asia merupakan anggota-anggota dari Komisi Ekonomi Asia dan Asia Tenggara dan negara-negara lain di wilayah Asia. Selain itu, Bank Pembangunan Asia juga menerima anggota dari negara-negara berkembang yang tergabung dalam Perserikatan Bangsa-Bangsa. Syarat pendaftaran anggota adalah hasil perhitungan suara yang diadakan oleh seluruh anggota Dewan Komisaris. Persetujuan penerimaan anggota baru dicapai jika diperoleh suara paling sedikit dua pertiga anggota Dewan Komisaris. Selain itu, suara tersebut harus mewakili suara dari sedikitnya tiga perempat total suara yang diberikan anggota. Pada awal pendiriannya, jumlah negara anggota Bank Pembangunan Asia sebanyak 31 negara anggota.
+Per tanggal 31 Desember 2024, Jepang dan Amerika Serikat masing-masing memegang proporsi saham terbesar dengan 15,6%. China memegang 6,4%, India memegang 6,3%, dan Australia memegang 5,8%.
+## Organisasi
+Pengambil keputusan tertinggi ADB berada di tangan Dewan Gubernur (bahasa Inggris: Board of Governors ). Dewan Gubernur sendiri keanggotaannya terdiri dari wakil setiap negara anggota. Dewan Gubernur, pada gilirannya, memilih dari mereka sendiri dua belas anggota dari Dewan Direktur (bahasa Inggris: Board of Directors ) dan deputi mereka. Delapan dari 12 anggota tersebut berasal dari anggota regional (Asia Pasific) sedangkan sisanya dari luar regional.
+Dewan Gubernur juga memilih Presiden, yaitu pemimpin dari Dewan Direktur dan manajemen ADB. Kepresidenan memiliki masa kerja 5 tahun dan dapat dipilih kembali. Biasanya, karena Jepang adalah salah satu pemegang saham terbesar maka Presiden ADB adalah orang Jepang. Presiden yang sekarang adalah Masato Kanda, menggantikan Masatsugu Asakawa di 2025.
+Markas ADB terletak di 6 ADB Avenue, Kota Mandaluyong, Metro Manila, Filipina, dan memiliki 42 kantor cabang di Asia dan Pasifik serta kantor perwakilan di Tokyo, Washington, D.C., Frankfurt, Sydney. Bank ini mempekerjakan sekitar 3.000 orang, yang mewakili 60 dari 68 anggotanya.
+## Daftar Presiden
+## Pelaporan keuangan
+Laporan keuangan dari Bank Pembangunan Asia pertama kali diterbitkan pada tahun 1967. Proses tata kelola laporan keuangan tahunan pada Bank Pembangunan Asia melalui proses audit oleh perusahaan audit. Pemilihan perusahaan audit ditetapkan harus memperoleh pengakuan secara internasional. Persetujuan laporan keuangan menjadi wewenang Dewan Gubernur Bank Pembangunan Asia melalui pernyataan resmi ke publik. Pelaporan keuangan yang berkaitan dengan keuangan di luar wewenang Bank Pembangunan Asia menerapkan prinsip-prinsip bidang akuntansi yang berlaku di Amerika Serikat. Bank Pembangunan Asia merupakan salah satu lembaga keuangan internasional yang utama. Pelaporan keuangan eksternal di Bank Pembangunan Asia mematuhi Prinsip Akuntansi yang Berlaku Umum di Amerika Serikat. Selain itu, Bank Pembangunan Asia memulai publikasi atas analisis dan diskusi manajemen sejak tahun 2001. Laporan analisis dan diskusi manajemen dijadikan sebagai pelengkap dan pendukung informasi terhadap laporan keuangan dengan Prinsip Akuntansi yang Berlaku Umum di Amerika Serikat. Di dalam laporan analisis dan diskusi manajemen diberikan informasi tambahan berupa pendapatan operasional, tetapi tidak termasuk dampak penyesuaian nilai wajar yang terkait dengan instrumen keuangan dari hasil operasi. Selain itu, disajikan informasi mengenai ukuran utama dalam pengelolaan posisi keuangan, keputusan manajemen keuangan dan pemantauan rasio serta parameter keuangan dalam Bank Pembangunan Asia.
+## Proyek terkenal ADB
+- Jalur pipa Trans-Afghanistan (AS$3 miliar)
+- Proyek Rekonstruksi dan Rehabilitasi gempa bumi Gujarat, India (AS$500 juta)
+- Program Kerja Sama Ekonomi Regional Asia Tengah
+## Negara anggota
+## Wilayah lainnya
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Bank_Pembangunan_Asia

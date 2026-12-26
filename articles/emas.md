@@ -1,0 +1,19 @@
+---
+title: Emas
+category: Emas
+summary: Emas adalah sebuah unsur kimia dengan lambang Au ( ) dan nomor atom 79. Dalam bentuknya yang murni, emas menampilkan warna kuning jingga yang cerah dan memiliki sifat-sifat padat, lembut (partikel emas murni), lentur, atau biasanya sangat k
+tags: emas, unsur kimia, logam transisi
+---
+
+Emas adalah sebuah unsur kimia dengan lambang Au ( ) dan nomor atom 79. Dalam bentuknya yang murni, emas menampilkan warna kuning jingga yang cerah dan memiliki sifat-sifat padat, lembut (partikel emas murni), lentur, atau biasanya sangat keras untuk emas batangan. Dari perspektif kimia, emas termasuk dalam kelompok logam transisi, khususnya golongan 11, dan diklasifikasikan sebagai logam mulia. Emas termasuk di antara unsur kimia yang paling tidak reaktif, berada di urutan kedua terendah dalam deret reaktivitas, dan tetap padat dalam kondisi standar.
+Emas umumnya ditemukan dalam bentuk unsur bebas, sering kali dalam bentuk bongkahan atau butiran di dalam batuan, urat, dan endapan aluvial. Emas membentuk rangkaian larutan padat dengan unsur perak, secara alamiah berpadu dengan logam lain seperti tembaga dan paladium, serta ditemukan dalam inklusi mineral seperti dalam pirit. Lebih jarang lagi, emas terdapat dalam mineral sebagai senyawa, biasanya dengan telurium, yang dikenal sebagai emas telurida.
+Emas tahan terhadap sebagian besar asam, meski dapat larut dalam air raja (campuran asam nitrat dan asam klorida), membentuk sebuah anion tetrakloroaurat yang larut. Hanya asam nitrat yang tidak dapat melarutkan emas, tetapi ia dapat melarutkan perak dan logam dasar, sehingga sifat ini telah lama digunakan untuk memurnikan emas dan memastikan keberadaan emas dalam substansi metalik, sehingga memunculkan istilah 'uji asam'. Emas dapat larut dalam larutan alkali sianida, yang digunakan dalam pertambangan dan penyepuhan. Emas juga larut dalam raksa, membentuk paduan amalgam, dan karena emas bertindak hanya sebagai zat terlarut, ini bukanlah reaksi kimia.
+Unsur yang relatif langka, emas adalah sebuah logam berharga yang telah digunakan untuk pembuatan koin, perhiasan, dan seni lainnya sepanjang sejarah tercatat. Pada masa lalu, standar emas sering diterapkan sebagai kebijakan moneter. Koin emas berhenti dicetak sebagai mata uang yang beredar pada tahun 1930-an, dan standar emas dunia ditinggalkan untuk sistem mata uang fiat setelah tindakan guncangan Nixon tahun 1971.
+Pada tahun 2020, produsen emas terbesar dunia adalah Tiongkok, diikuti oleh Rusia dan Australia. Sebanyak sekitar 201.296 ton emas eksis di atas tanah, . Ini sama dengan sebuah kubus dengan masing-masing sisi berukuran kira-kira . Konsumsi emas dunia yang baru diproduksi adalah sekitar 50% dalam perhiasan, 40% dalam investasi, dan 10% dalam industri. Kelenturan, keuletan, ketahanan terhadap korosi dan sebagian besar reaksi kimia lainnya, serta konduktivitas listrik emas yang tinggi telah menyebabkannya terus digunakan dalam konektor listrik tahan korosi di semua jenis perangkat terkomputerisasi (penggunaan industri utamanya). Emas juga digunakan dalam pelindungan inframerah, produksi kaca berwarna, kertas emas, dan restorasi gigi. Garam emas tertentu masih digunakan sebagai antiradang dalam pengobatan.
+## Etimologi
+Kata emas berasal bahasa Khmer Kuno Pra-Angkora mās ~ mas (“emas”), dari bahasa Proto-Mon-Khmer *jmaas, bentuk tambahan dari *jaas (“bersinar”). Bandingkan Mon yimās (“bersinar (emas)”) dan yās (“fajar; bersinar”).
+Sedangkan kata kencana berasal dari bahasa Sanskerta, "काञ्चन" (kāñcana), kemungkinan melalui bahasa Pali.
+Jatarupa sendiri pula, berasal dari bahasa Sanskerta, "jatarupa" (जातरूप) yang berarti emas, sama dengan halnya bahasa Thailand, ชาตรูป (chaa-dtà-rûup).
+## Karakteristik
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Emas

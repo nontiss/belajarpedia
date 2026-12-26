@@ -1,0 +1,20 @@
+---
+title: Organisasi Kesehatan Dunia
+category: Kesehatan
+summary: Organisasi Kesehatan Dunia ( OKD ), atau dalam bahasa Inggris World Health Organization (WHO) , adalah salah satu badan PBB yang bertindak sebagai koordinator kesehatan umum internasional dan bermarkas di Jenewa, Swiss.
+tags: kesehatan, badan khusus perserikatan bangsa-bangsa, organisasi kedokteran dan kesehatan, organisasi, dunia
+---
+
+Organisasi Kesehatan Dunia ( OKD ), atau dalam bahasa Inggris World Health Organization (WHO) , adalah salah satu badan PBB yang bertindak sebagai koordinator kesehatan umum internasional dan bermarkas di Jenewa, Swiss. OKD didirikan oleh PBB pada 7 April 1948. Direktur Jendral sekarang adalah Tedros Adhanom (menjabat mulai 1 Juli 2017). OKD mewarisi banyak mandat dan persediaan dari organisasi sebelumnya, Organisasi Kesehatan yang merupakan agensi dari LBB.
+## Sejarah
+Konstitusi OKD menyatakan bahwa tujuan didirikannya OKD agar semua orang mencapai tingkat kesehatan tertinggi yang paling memungkinkan. Tugas utama OKD yaitu membasmi penyakit, khususnya penyakit menular yang menyebar luas.
+OKD adalah salah satu badan-badan asli milik PBB, konstitusinya pertama kali muncul pada Hari Kesehatan Dunia yang pertama (7 April 1948) ketika diratifikasi (Ratifikasi) oleh anggota ke-26 PBB. Jawarharlal Nehru, seorang pejuang kebebasan utama dari India, telah menyuarakan pendapatnya untuk memulai OKD. Aktivitas OKD dan sisa kegiatan Organisasi Kesehatan LBB (Liga Bangsa-bangsa), diatur oleh sebuah Komisi Interim seperti ditentukan dalam sebuah Konferensi Kesehatan Internasional pada musim panas 1946. Pergantian dilakukan melalui suatu Resolusi Majelis Umum PBB. Pelayanan epidemiologi Office International d'Hygiène Publique Prancis yang dimasukkan dalam Komisi Interim OKD pada 1 Januari 1947.
+## Kegiatan dan aktivitas
+Selain mengatur usaha-usaha internasional untuk mengendalikan penyebaran penyakit menular, seperti SARS, malaria, tuberkulosis, flu babi, HIV dan AIDS. OKD juga turut mensponsori program-program yang bertujuan mencegah dan mengobati penyakit-penyakit menular tersebut. OKD mendukung perkembangan dan distribusi vaksin yang aman dan efektif, diagnosa penyakit dan kelainan, dan obat-obatan. Setelah sekitar dua dekade melawan variola, pada tahun 1980, OKD menyatakan bahwa penyakit cacar (variola) telah musnah -- penyakit pertama dalam sejarah yang dimusnahkan dengan usaha manusia.
+OKD menargetkan untuk memusnahkan polio dalam kurun waktu beberapa tahun lagi. Organisasi ini telah meluncurkan HIV/AIDS Toolkit untuk Zimbabwe (dari 3 Oktober 2006) dengan standar internasional.
+Ditambah lagi dalam tugasnya memusnahkan penyakit, OKD juga melaksanakan berbagai kampanye yang berhubungan dengan kesehatan—contohnya, untuk meningkatkan konsumsi buah-buahan dan sayur-sayuran di seluruh dunia dan berusaha mengurangi penggunaan tembakau. Para ahli bertemu di kantor pusat OKD di Jenewa pada bulan Februari 2007 dan melaporkan bahwa usaha mereka pada perkembangan vaksin influenza yang pandemik telah mencapai kemajuan yang bagus. Lebih dari 40 percobaan klinik telah selesai atau sedang berlangsung. Kebanyakan difokuskan pada orang dewasa yang sehat. Beberapa perusahaan, setelah menyelesaikan analisis keamanan pada orang dewasa, telah memulai percobaan klinik pada orang lanjut usia dan anak-anak. Sejauh ini semua vaksin aman dan dapat ditoleransi tubuh (diterima tubuh) pada semua tingkat usia.
+## Kerja sama
+## Dana Anak-Anak Perserikatan Bangsa-Bangsa
+Salah satu hasil kerja sama antara Organisasi Kesehatan Dunia dengan Dana Anak-Anak Perserikatan Bangsa-Bangsa adalah pembuatan sterilisator uap. Sterilisasi dengan uap merupakan metode pilihan untuk peralatan medis yang dapat digunakan ulang. Peralatan ini misalnya jarum dan spuit. Jenis sterilisator uap yang harganya murah adalah jenis pemasak bertekanan yang telah dimodifikasi secara tepat.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Organisasi_Kesehatan_Dunia

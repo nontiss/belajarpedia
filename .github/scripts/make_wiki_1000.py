@@ -27,6 +27,8 @@ LICENSE_CC = "CC BY-SA 4.0"
 DROP_SECTION_TITLES = {
     "referensi", "pranala luar", "bibliografi", "daftar pustaka",
     "lihat pula", "catatan", "rujukan", "sumber",
+    "references", "external links", "bibliography", "see also",
+    "notes", "further reading", "gallery", "sources",
 }
 BAD_TITLE_PREFIXES = {
     "pembicaraan", "wikipedia", "bantuan", "templat", "berkas", "file",
@@ -145,7 +147,7 @@ def clean_wikitext(wikitext):
         line = raw.strip()
         if not line or line.startswith("{|") or line.startswith("|}"):
             continue
-        hm = re.match(r"^(={2,6})\s*(.+?)\s*=+\s*$", line)
+        hm = re.match(r"^(={1,6})\s*(.+?)\s*=+\s*$", line)
         if hm:
             title = clean_inline(hm.group(2))
             if title.lower() in DROP_SECTION_TITLES:

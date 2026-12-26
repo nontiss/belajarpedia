@@ -1,0 +1,20 @@
+---
+title: Abdul Aziz Butaflika
+category: Presiden Aljazair
+summary: Abdul Aziz Butaflika ( ; ; ) juga disebut sebagai Abdelaziz Bouteflika dalam bahasa Prancis, adalah seorang politikus Aljazair yang menjabat sebagai Presiden Aljazair selama hampir 20 tahun, dari tahun 1999 hingga pengunduran dirinya pada 2
+tags: presiden aljazair, presiden majelis umum perserikatan bangsa-bangsa, abdul, butaflika
+---
+
+Abdul Aziz Butaflika ( ; ; ) juga disebut sebagai Abdelaziz Bouteflika dalam bahasa Prancis, adalah seorang politikus Aljazair yang menjabat sebagai Presiden Aljazair selama hampir 20 tahun, dari tahun 1999 hingga pengunduran dirinya pada 2019.
+Bouteflika bertugas selama Perang Kemerdekaan Aljazair sebagai anggota Front Pembebasan Nasional. Setelah Aljazair memperoleh kemerdekaannya dari Prancis, ia menjabat sebagai Menteri Luar Negeri antara tahun 1963 hingga 1979. Ia menjabat sebagai Presiden Majelis Umum Perserikatan Bangsa-Bangsa selama sesi 1974–1975.
+Pada tahun 1999, Bouteflika terpilih sebagai Presiden Aljazair dengan kemenangan telak. Ia kembali memenangkan pemilihan presiden pada tahun 2004, 2009 dan 2014. Sebagai Presiden, ia mengakhiri Perang Saudara Aljazair yang berdarah pada tahun 2002 dan mengakhiri pemerintahan darurat pada bulan Februari 2011 di tengah kerusuhan regional. Setelah terserang strok pada tahun 2013, Bouteflika hanya tampil beberapa kali di hadapan publik sepanjang masa jabatan keempatnya, penampilan terakhirnya terjadi pada tahun 2017. Setelah pengunduran dirinya, Bouteflika mengasingkan dirinya dari sorotan publik dan meninggal dunia pada September 2021.
+## Keluarga
+Abdelaziz Bouteflika dilahirkan pada tanggal 2 Maret 1937 Oujda, Maroko.
+Ia merupakan anak pertama ibunya dan anak kedua Ayahnya. Kakak perempuannya yang merupakan saudar tiri bernama Fatimah. Ayahnya (Ahmed Bouteflika)serta ibunya (Mansouria Ghezlaoui) berasal dari provinsi Tlemcen. Bouteflika memiliki 3 orang saudara tiri (Fatimah, Yamina, dan Aïcha), 4 orang saudara laki-laki (Abdelghani, Mustapha, Abderahim and Saïd), dan satu orang saudara perempuan (Latifah).
+Abdelaziz Bouteflika menikah pada Agustus 1990 dan belum/tidak memiliki anak dari pasangan hidupnya. Istrinya, Amal Triki adalah putri mantan diplomat (Yahia Triki).
+Abdelaziz Bouteflika adalah pemimpin Perang Kemerdekaan Aljazair dan pernah menjabat sebagai Menteri Pemuda dan Olahraga saat kemerdekaan Aljazair pada 1962. Pada tahun berikutnya, ia diangkat sebagai Menteri Luar Negeri dan menjadi anggota dewan perwakilan di lembaga legislatif. Selama masa jabatannya sebagai Menteri Luar Negeri, Al-Jazair menjadi anggota yang sangat terkemuka pada masyarakat internasional dan dihormati sebagai pemimpin GNB bagi bangsa-bangsa yang tak menghendaki ambil bagian pada blok barat (Amerika Serikat) yang kapitalis maupun blok timur (Uni Soviet) yang sosialis. Pada 1965, ia dipromosikan sebagai pimpinan organizer group plotted coup d'êtat oleh Ahmed Ben Bella. Ia berhenti sebagai Menteri Luar Negeri pada 1979 setelah kehilangan tawaran untuk menggantikan Presiden Houari Boumédiènne.
+Antara 1981-1987, ia dibuang karena dugaan korupsi sebagaimana yang dikatakan lawan-lawan politiknya, tetapi kembali setelah kasus itu gugur. Ia menandatangani protes menghadapi kebrutalan pemerintah yang dinyatakan pada 1988 dan menjadi pusat perhatian.
+Pada 1999, ia menuju kursi kepresidenan dan diangkat sebagai calon bebas, dengan 74% suara, menurut yang berwenang. Seluruh calon lainnya telah menarik diri dari pemilihan, menyebutkan keprihatinan penipuan. Lalu Bouteflika mengatur referendum pada kebijakannya buat memulihkan perdamaian dan keamanan di al-Jazair dan menguji dukungannya di antara orang senegerinya setelah perebutan pemilihan dan menang dengan 81% suara.
+Pada 8 April 2004, si presiden sekuler ini diangkat kembali dengan 85% dalam suatu pemilihan yang dikatakan pengamat sebagai contoh demokrasi di dunia Arab, saat rebutan dengan saingannya dan mantan Kepala Staf Ali Benflis.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Abdul_Aziz_Butaflika

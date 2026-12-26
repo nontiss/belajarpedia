@@ -1,0 +1,36 @@
+---
+title: Hukum internasional
+category: Hukum internasional
+summary: Hukum internasional adalah kumpulan kaidah dan asas yang mengatur hubungan antarnegara, serta hubungan negara dengan pihak lain yang bukan negara seperti organisasi internasional. Cakupannya dulu terbatas pada perang, damai, dan diplomasi.
+tags: hukum internasional, hukum, internasional
+---
+
+Hukum internasional adalah kumpulan kaidah dan asas yang mengatur hubungan antarnegara, serta hubungan negara dengan pihak lain yang bukan negara seperti organisasi internasional. Cakupannya dulu terbatas pada perang, damai, dan diplomasi. Kini hukum ini juga mengatur hak asasi manusia, laut, perdagangan, dan ruang angkasa. Istilah international law diperkenalkan oleh Jeremy Bentham. Istilah lain yang dipakai adalah hukum internasional publik, hukum antarbangsa, hukum antarnegara, dan hukum bangsa-bangsa. Hukum ini tidak sama dengan hukum perdata internasional, yang mengatur hubungan perdata lintas negara antara orang atau badan hukum yang tunduk pada hukum perdata nasional yang berlainan.
+## Sumber hukum
+Rujukan yang lazim dipakai untuk menyebut sumber hukum internasional adalah Pasal 38 ayat (1) Statuta Mahkamah Internasional. Pasal itu menyebut perjanjian internasional, kebiasaan internasional sebagai bukti praktik umum yang diterima sebagai hukum, dan asas hukum umum yang diakui bangsa-bangsa. Putusan pengadilan dan ajaran para ahli hukum yang paling terkemuka menjadi sarana tambahan untuk menentukan kaidah hukum.
+## Perjanjian
+Konvensi Wina tentang Hukum Perjanjian mendefinisikan perjanjian sebagai persetujuan internasional yang dibuat antarnegara dalam bentuk tertulis dan diatur oleh hukum internasional. Konvensi itu ditetapkan di Wina pada tanggal 23 Mei 1969 dan berlaku sejak tanggal 27 Januari 1980. Pengertian perjanjian internasional dalam hukum Indonesia dibahas pada bagian di bawah.
+## Kebiasaan
+Kebiasaan internasional lahir dari dua unsur, yaitu praktik negara yang konsisten dan berulang, serta penerimaan praktik itu sebagai hukum. Karena dunia tidak punya pembuat undang-undang tunggal, kebiasaan memegang peran besar.
+## Kaidah dasar
+Perjanjian yang sedang berlaku mengikat para pihaknya dan harus dilaksanakan dengan itikad baik. Asas ini disebut pacta sunt servanda dan dimuat dalam Pasal 26 Konvensi Wina 1969.
+Sebagian kaidah berstatus jus cogens , yaitu norma peremptori hukum internasional umum. Perjanjian yang pada saat dibuat bertentangan dengan norma semacam itu batal (Pasal 53 Konvensi Wina 1969). Pihak lain yang bukan negara juga dapat memegang hak dan kewajiban menurut hukum internasional, dengan cakupan yang berbeda-beda.
+## Organisasi internasional
+Dalam pendapat hukum tanggal 11 April 1949 tentang Reparation for Injuries , Mahkamah Internasional menyatakan bahwa PBB memiliki kepribadian hukum internasional dalam ukuran yang luas, termasuk kapasitas untuk bertindak di tataran internasional dan mengajukan tuntutan.
+## Palang Merah
+Komite Internasional Palang Merah (ICRC) berdiri pada tahun 1863. Mandatnya berasal dari Konvensi Jenewa 1949. Dalam menjalankan tugasnya, ICRC berstatus setara organisasi internasional dan memiliki kepribadian hukum internasional.
+## Takhta Suci
+Takhta Suci adalah pemerintah pusat Gereja Katolik Roma yang dipimpin Paus. Entitas ini berbeda dari negara kota yang menjadi tempat kedudukannya. Kedaulatan negara kota itu diakui pemerintah Italia melalui Perjanjian Lateran tahun 1929.
+## Individu
+Walaupun hukum internasional berpusat pada negara, individu dapat memikul kewajiban langsung di dalamnya. Hukum kemanusiaan internasional membebankan kewajiban kepada negara dan kepada individu. Sebelum ada pengadilan pidana yang permanen, pengadilan ad hoc seperti Pengadilan Internasional untuk Bekas Yugoslavia dan Pengadilan Pidana Internasional untuk Rwanda dibentuk khusus untuk satu konflik. Pengadilan permanennya, Mahkamah Pidana Internasional, dibentuk dengan Statuta Roma tanggal 17 Juli 1998 dan mulai bekerja sejak statuta itu berlaku pada tanggal 1 Juli 2002. Mahkamah ini berwenang atas orang perseorangan yang melakukan genosida, kejahatan terhadap kemanusiaan, kejahatan perang, dan kejahatan agresi.
+## Penyelesaian sengketa
+Mahkamah Internasional di Den Haag adalah organ peradilan utama PBB. Hanya negara yang dapat menjadi pihak dalam perkara di hadapannya, dan negara itu harus lebih dulu menyatakan persetujuannya terhadap yurisdiksi mahkamah, baik melalui perjanjian khusus, konvensi yang memberi yurisdiksi, maupun deklarasi menerima yurisdiksi wajib berdasarkan Pasal 36 Statuta. Putusannya mengikat, tetapi mahkamah tidak memiliki kekuasaan memaksa. Pihak yang tidak mematuhi putusan dapat dihadapkan pada upaya melalui Dewan Keamanan PBB.
+## Sejarah
+Aturan antarpenguasa sudah dikenal sejak dahulu. Perjanjian tertua yang diketahui antara lain perjanjian penguasa Lagash dan Umma di Mesopotamia sekitar tahun 2100 SM, serta perjanjian Ramses II dari Mesir dengan Hattusilis III, raja bangsa Het, pada tahun 1258 SM. Bangsa Romawi menciptakan jus gentium ("hukum bangsa-bangsa") untuk mengatur kedudukan orang asing dan hubungan mereka dengan warga Romawi.
+Pada abad ke-18, positivisme berangsur menggeser aliran hukum kodrat. Para positivis seperti Richard Zouche dan Cornelis van Bynkershoek menekankan praktik negara yang nyata. Pengaruh positivisme memuncak pada abad ke-19 dan menopang kedaulatan negara, yurisdiksi domestik eksklusif, dan prinsip nonintervensi.
+Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional menjalankan amanat itu. Undang-undang ini memakai istilah perjanjian internasional untuk perjanjian tertulis yang diatur hukum internasional dan menimbulkan hak serta kewajiban di bidang hukum publik (Pasal 1). Pengesahan dilakukan dengan undang-undang bila perjanjian berkenaan dengan masalah politik, perdamaian, pertahanan, dan keamanan negara; perubahan wilayah atau penetapan batas wilayah; kedaulatan atau hak berdaulat negara; hak asasi manusia dan lingkungan hidup; pembentukan kaidah hukum baru; atau pinjaman dan hibah luar negeri (Pasal 10). Perjanjian di luar daftar itu disahkan dengan keputusan presiden, yang salinannya disampaikan kepada DPR untuk dievaluasi (Pasal 11).
+Di bidang laut, Indonesia mengesahkan Konvensi Perserikatan Bangsa-Bangsa tentang Hukum Laut 1982 dengan Undang-Undang Nomor 17 Tahun 1985, yang ditetapkan pada tanggal 31 Desember 1985. Undang-Undang Nomor 32 Tahun 2014 tentang Kelautan menyebut Indonesia sebagai negara kepulauan dan menyatakan bahwa kedaulatannya tunduk pada peraturan perundang-undangan, konvensi 1982, dan hukum internasional yang terkait (Pasal 5). Wilayah perairan Indonesia terdiri atas perairan pedalaman, perairan kepulauan, dan laut teritorial. Wilayah yurisdiksinya mencakup zona tambahan, zona ekonomi eksklusif, dan landas kontinen (Pasal 7 ayat (1) dan (2)). Indonesia memiliki kedaulatan di wilayah perairan, yurisdiksi tertentu di zona tambahan, serta hak berdaulat di zona ekonomi eksklusif dan landas kontinen (Pasal 7 ayat (3)).
+## Pustaka
+- Thontowi, Jawahir; Iskandar, Pranoto (2006). Hukum Internasional Kontemporer . Bandung: Refika Aditama.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Hukum_internasional

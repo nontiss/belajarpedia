@@ -1,0 +1,34 @@
+---
+title: Hamid Karzai
+category: Presiden Afganistan
+summary: Hamid Karzai ( , , ) adalah Presiden Afganistan sejak 7 Desember 2004 hingga 29 September 2014.
+tags: presiden afganistan, hamid, karzai
+---
+
+Hamid Karzai ( , , ) adalah Presiden Afganistan sejak 7 Desember 2004 hingga 29 September 2014. Setelah pemerintahan Taliban jatuh, ia menjadi sangat dominan dalam percaturan politik Afganistan dan menjadi tokoh politik ternama di negaranya. Sejak Desember 2001, Hamid Karzai menjabat Ketua Pemerintahan Transisi dan presiden sementara ( interim ) sejak 2002. Ia pertama kali terpilih secara demokratis lewat pemilu presiden 7 Desember 2004. Pada 2009 ia mencalonkan diri kembali sebagai petahana dan kembali terpilih untuk periode kedua hingga 2014. Pada 2014, ia digantikan oleh Ashraf Ghani.
+## Biografi
+Hamid Karzai lahir pada 24 Desember 1957 di Desa Karz, wilayah Kandahar, Afganistan. Ia seorang keturunan etnis Pashtun dari klan Popalzai lahir di Kandahar, Afganistan. Klan ini sangat berkuasa dan banyak melahirkan penguasa Afganistan. Karzai berasal dari keluarga yang sangat mendukung mantan raja, Zahir Shah. Baik ayahnya dan kakeknya pernah masuk dalam pemerintahan Zahir Shah. Ayahnya, Abdul Ahad Karzai, merupakan pimpinan klan Popalzai. Sementara kakeknya, Khair Mohammad Khan, turut berjuang dalam perang kemerdekaan Afganistan dan menjadi Wakil Ketua Senat. Oleh karena itu, sejak awal ia sudah terlibat dalam politik Afganistan.
+Keluarga Karzai melarikan diri ke Pakistan pada masa pendudukan Afganistan oleh Uni Soviet dan tinggal di sana hingga runtuhnya Taliban. Ia mengambil program pasca-sarjana dalam ilmu politik di Universitas Himachal di Shimla, Himachal Pradesh (India) periode 1979-1983. Lalu, ia kembali sebagai pencari dana untuk mendukung pemberontakan melawan Soviet di Afganistan selama intervensi Soviet hingga akhir tahun 1980-an. Setelah pasukan Soviet mundur dan pemerintahan Najibullah berkuasa pada 1992, ia menjabat wakil menteri luar negeri dalam pemerintahan Burhanuddin Rabbani.
+Pada 1999, Hamid Karzai menikahi Zeenat Karzai, seorang berprofesi sebagai dokter kandungan lulusan Afganistan dan kini berada di wilayah Pakistan. Pasangan suami-istri ini melahirkan seorang anak bernama Mirwais yang lahir pada 25 Januari 2007.
+## Hubungan dengan Taliban
+Ketika kaum Taliban muncul ke pentas politik awal tahun 1990-an, mulanya Karzai merupakan salah satu pendukung mereka. Kemudian, ia memutuskan hubungan dengan Taliban. Alasannya, ia tidak memercayai hubungan mereka dengan Pakistan. Setelah Taliban mengusir Rabbani keluar dari Kabul pada 1996, Karzai menolak melayani sebagai Duta Besar Pakistan untuk PBB.
+Pada 1997, Karzai bergabung dengan banyak anggota keluarganya di Amerika Serikat. Karzai meninggalkan Quetta (Pakistan) untuk mengembalikan Zahir Shah ke dalam kedudukan semula. Ayahnya dibunuh dan kemungkinan Amerika Serikat mengatakan agen agen taliban yang melakukannya pada 14 Juli 1999. Karzai bersumpah untuk membalas dendam terhadap kaum Taliban dengan berusaha untuk menggulingkan mereka karena dia tidak tahu apa yang sebenarnya terjadi dengan Afghanistan.
+## Pemimpin Afganistan
+Pada bulan-bulan setelah serangan 11 September di Amerika Serikat, Karzai bersama-sama dengan kelompok mujahidin yang setia kepada Aliansi Utara Afgan bekerja bersama dengan Amerika Serikat menggulingkan Taliban di Afganistan dan mengumpulkan dukungan untuk pemerintahan yang baru. Pada Desember 2001, para pemimpin politik Afgan di pembuangan—banyak di antaranya tidak memiliki pengikut di Afganistan sendiri—berkumpul di Bonn, Jerman untuk menyepakati struktur kepemimpinan yang baru.
+Berdasarkan Kesepakatan Bonn 5 Desember 2001, mereka membentuk sebuah pemerintahan transisi sementara dan mengangkat Karzai sebagai ketua dari komite pemerintahan dengan 29 anggota. Ia disumpah sebagai pemimpin pada 22 Desember 2001. Loya Jirga pada 19 Juni 2002 menunjuk Karzai sebagai penjabat sementara presiden dari Pemerintahan Transisi Afgan. Tak lama kemudian, ia ditunjuk bersama Hedayat Amin Arsala sebagai salah satu wakil presidennya.
+Pencalonannya pada pemilu presiden 9 Oktober 2004 mengungguli 16 calon presiden termasuk Yunus Qanooni. Ia terpilih dengan suara mayoritas dengan meraih 55,4% suara berbanding 39,1% dari saingan terdekatnya (Yunus Qanooni). Ia dilantik pada tanggal 7 Desember 2004 sebagai Presiden Afganistan.
+## Era baru Afganistan
+Era Afganistan ditandai kehadiran para wanita di kancah perpolitikan. Tampilnya Masooda Jalal sebagai kandidat presiden. Ini tidak pernah terjadi saat rezim Taliban menguasai Afganistan tahun 1997-1999.
+Namun wewenang Karzai yang sesungguhnya dan dukungan rakyat terhadap dirinya di luar ibu kota Kabul dikabarkan sangat terbatas sehingga ia sering diejek sebagai "Wali kota Kabul".
+## Pemilu presiden, 2004
+Karzai adalah salah satu calon dalam Pemilu presiden 9 Oktober 2004. Meskipun ia dianggap tidak mempunyai dukungan nasional, ia memenangkan 21 dari 34 provinsi, dan mengalahkan 22 lawannya serta menjadi pemimpin Afganisan pertama yang dipilih secara demokratis.
+## Informasi lain
+- Karzai fasih berbahasa Pushtu, Dari, Urdu, Hindi, Persia, Inggris dan Prancis.
+- Karzai dianugerahi Medali Kemerdekaan Philadelphia untuk 2004 dan diangkat menjadi Ksatria Kehormatan Britania pada 2003. Ia menerima gelar doktor kehormatan dalam sastra dari UIniversitas Himachal di India, alma maternya, pada 7 Maret 2003.
+- Ia dipuji karena gaya berpakaiannya, khususnya topinya feznya. Tom Ford dari Gucci menyebutnya "lelaki paling necis di planet ini", dan Silvia Fendi, dari Fendi, memujinya karena "sangat elegan dan dingin".
+- Saudara lelaki Karzai, Ahmed Wali Karzai menolong mengkoordinasi bantuan kemanusiaan di provinsi Kandahar di selatan. Beberapa dari saudara lelaki dan perempuan Karzai adalah pengusaha restoran di AS. Mereka mempunyai restoran di San Francisco, Baltimore, dan Cambridge, Massachussetts, yang semuanya bernama Helmand.
+- Sejumlah sumber, khususnya film Fahrenheit 9/11 , telah melaporkan bahwa Karzai pernah bekerja sebagai konsultan untuk perusahaan minyak Unocal. Juru bicara untuk Unocal maupun Karzai telah menyangkal hubungan itu, meskipun mereka tidak dapat mengatakan hal yang sama untuk semua perusahaan yang terlibat di dalam konsorsium itu. Klaim ini tampaknya berasal dari terbitan surat kabar Prancis Le Monde pada 9 Desember 2001. Hal ini juga dinyatakan oleh Christian Science Monitor .
+- Pada 21 Mei 2005, ia tidak diberikan izin untuk melemparkan bola pertama pada pertandingan Boston Red Sox di Fenway Park, karena pertimbangan keamanan dan logistik.
+- Pada 25 Mei 2005, ia mengunjungi peternakan sapi di West Point, Nebraska dan menerima gelar kehormatan dari Pusat Studi Afghan di Universitas Nebraska — Omaha
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Hamid_Karzai
