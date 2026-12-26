@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discrete Mathematics/Naive set theory - BelajarPedia</title>
+<meta name="description" content="When we talk of set theory , we generally talk about collections of certain mathematical objects. In this sense, a set can be likened to a bag, holding a finite (or conceivably infinite) amount of things.">
+<meta property="og:description" content="When we talk of set theory , we generally talk about collections of certain mathematical objects. In this sense, a set can be likened to a bag, holding a finite (or conceivably infinite) amount of things.">
+<meta property="og:title" content="Discrete Mathematics/Naive set theory - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/discrete-mathematics-naive-set-theory.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/discrete-mathematics-naive-set-theory.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">When we talk of set theory , we generally talk about collections of certain mathematical objects. In this sense, a set can be likened to a bag, holding a finite (or conceivably infinite) amount of things.</p><p>When we talk of set theory , we generally talk about collections of certain mathematical objects. In this sense, a set can be likened to a bag, holding a finite (or conceivably infinite) amount of things. Sets can be sets of sets as well (bags with bags in them). However, a set cannot contain duplicates -- a set can contain only one copy of a particular item.</p>
+<p>When we look at sets of certain types of numbers, for example, the natural numbers, or the rational numbers, for instance, we may want to speak only of these sets. These collections of numbers are, of course, very important, so we write special symbols to signify them.</p>
+<p>We write sets in curly brackets -- { and }. We write all of the elements , or what the set contains, in the brackets, separated by commas. We generally denote sets using capital letters.</p>
+<p>For example, we write the set containing the number 0 and the number 1 as {0,1}. If we wish to give it a name, we can say B={0,1}.</p>
+<h2>Special sets</h2>
+<p>The aforementioned collections of numbers, the naturals, rationals, etc. are notated as the following:</p>
+<ul><li>the natural numbers are written</li><li>{0,1,2,...}</li><li>the integers are written</li><li>{0,1,-1,2,-2,...}</li><li>the rational numbers are written</li><li>{0,1,1/2,1/3,...,2,2/3,2/4,...}</li><li>the real numbers are written</li><li>{0, , , ,...}</li></ul>
+<p>Here we will generally write these in standard face bold instead of the doublestruck bold you see above. So we write here N instead of (NB following Wikipedia conventions).</p>
+<h2>Notations</h2>
+<p>We can write some special relations involving sets using some symbols.</p>
+<h2>Containment relations</h2>
+<p>To say that an element is in a set, for example, 3 is in the set {1,2,3}, we write:</p>
+<p>We can also express this relationship in another way: we say that 3 is a member of the set {1,2,3}. Also, we can say the set {1,2,3} contains 3, but this usage is not recommended as it is also used to refer to subsets (see following).</p>
+<p>We can say that two sets are equal if they contain exactly the same elements. For example, the sets {2,3,1} and {3,1,2} both contain the numbers 1, 2 and 3.</p>
+<p>We write:</p>
+<p>We write the set with no elements as , or {}. Here, we use the notation {} for the empty set (NB following Wikipedia conventions).</p>
+<h2>The concept of the subset</h2>
+<p>A very important concept in set theory and other mathematical areas is the concept of the subset .</p>
+<p>Say we have two sets A={0,1,2,3,4,5,6,7,8,9}, and B={0,1,2,3,4,5}.</p>
+<p>Now, B contains some elements of A, but not all. We express this relationship between the sets A and B by saying B is a subset of A.</p>
+<p>We write this</p>
+<p>If B is a subset of A, but A is not a subset of B, B is said to be a proper subset of A.</p>
+<p>We write this</p>
+<p>Note that if , then</p>
+<h2>Intersections and unions</h2>
+<p>There are two notable and fundamental special operations on sets, the intersection and the union . These are somewhat analogous to multiplication and addition.</p>
+<h2>Intersection</h2>
+<p>The intersection of two sets A and B are the elements common to both sets.</p>
+<p>For example, if A={1,3,5,7,9} and B={0,1,3}, their intersection, written is the set {1,3}.</p>
+<p>If the intersection of any two sets are empty, we say these sets are disjoint .</p>
+<h2>Unions</h2>
+<p>The union of two sets A and B are the all elements in both sets. For example if A={1,3,5,7,9} and B={0,2,4,6,8}. We say the union, written is the set {0,1,2,3,4,5,6,7,8,9}.</p>
+<h2>Set comprehensions</h2>
+<p>When we write a set, we can do so by writing all the elements in that set as above. However if we wish to write an infinite set, then writing out the elements can be too unwieldy. We can solve this problem by writing sets in set comprehension notation. We do this by writing these sets including a rule and by a relationship to an index set , say I. That is;</p>
+<p>where rule can be something like x 2 , or x =3 x .</p>
+<p>For example, this set forms the set of all even numbers:</p>
+<p>This set forms the set of all solutions to the general quadratic:</p>
+<h2>Universal sets and complements</h2>
+<h2>Universal sets</h2>
+<p>When we do work with sets, it is useful to think of a larger set in which to work with. For example, if we are talking about sets {-1,0,1} and {-3,-1,1,3}, we may want to work in Z in this circumstance. When we talk about working in such a larger set, such as Z in that instance, we say that Z is a universal set , and we take all sets to be subsets of this universal set.</p>
+<p>We write the universal set to be , however it may be simpler to denote this as E .</p>
+<h2>Complements</h2>
+<p>Given a set A in a larger universal set E , we define the complement of A to be all elements in E that are not in A, that is the complement of A is:</p>
+<p>We write the complement as A&#x27; or A c . In this document we will use A&#x27;.</p>
+<h2>Problem set</h2>
+<p>Based on the above information, write the answers to the following questions</p>
+<p>(Answers follow to even numbered questions)</p>
+<ul><li>Is ?</li><li>Is ?</li><li>Is ?</li><li>True or false? If false, give an example of an element in the first set which is not in the second.</li><li>True or false? If false, give an example of an element in the first set which is not in the second.</li><li>Is ?</li><li>Is ?</li><li>Write the 5 elements of</li><li>Write the elements of</li><li>Find a universal set such that these sets are subsets thereof:</li><li>Given , find A&#x27; given</li></ul>
+<h2>Answers</h2>
+<p>2. No, the square root of 2 is irrational , not a rational number</p>
+<p>4.1. Yes</p>
+<p>4.2. No</p>
+<p>6. Yes.</p>
+<p>8. 5 elements could be {3,5,7,9,11}.</p>
+<p>10.</p>
+<h2>Further ideas</h2>
+<p>These mentioned concepts are not the only ones we can give to set theory. Key ideas that are not necessarily given much detail in this elementary course in set theory but later in abstract algebra and other fields, so it is important to take a grasp on these ideas now.</p>
+<p>These may be skipped.</p>
+<h2>Power set</h2>
+<p>The power set , denoted P(S), is the set of all subsets of S.</p>
+<p>NB : The empty set is a subset of all sets.</p>
+<p>For example, P({0,1})=</p>
+<h2>Cardinality</h2>
+<p>The cardinality of a set, denoted |S| is the amount of elements a set has. So |{a,b,c,d}|=4, and so on. The cardinality of a set need not be finite: some sets have infinite cardinality.</p>
+<h2>The cardinality of the power set</h2>
+<p>If P(S)=T, then |T|=2 |S| .</p>
+<h2>Problem set</h2>
+<p>Based on the above information, write the answers to the following questions. (Answers follow to even numbered questions)</p>
+<ul><li>{1,2,3,4,5,6,7,8,9,0}</li><li>P({1,2,3})</li><li>P({0,1,2})</li><li>P({1})</li></ul>
+<h2>Answers</h2>
+<p>2. 2 3 =8</p>
+<p>4.</p>
+<h2>Set identities</h2>
+<p>When we spoke of the two fundamental operators on sets before, that of the union and the intersection , we have a set of rules which we can use to simplify expressions involving sets. For example, given:</p>
+<p>how can we simplify this?</p>
+<p>Several of the following set identities are similar to those in standard mathematics</p>
+<p>This is incomplete and a draft, additional information is to be added</p>
+<p>Sumber: Wikibooks Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikibooks.org/wiki/Discrete_Mathematics/Naive_set_theory</p>
+</main>
+</body>
+</html>

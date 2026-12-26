@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encapsulated PostScript - BelajarPedia</title>
+<meta name="description" content="Encapsulated PostScript (disingkat EPS ) adalah suatu format berkas grafik, yang dapat berisikan grafik vektor, teks ataupun bitmap. Suatu berkas EPS pada intinya adalah suatu berkas PostScript yang memenuhi pembatasan tambahan.">
+<meta property="og:description" content="Encapsulated PostScript (disingkat EPS ) adalah suatu format berkas grafik, yang dapat berisikan grafik vektor, teks ataupun bitmap. Suatu berkas EPS pada intinya adalah suatu berkas PostScript yang memenuhi pembatasan tambahan.">
+<meta property="og:title" content="Encapsulated PostScript - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/encapsulated-postscript.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/encapsulated-postscript.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">Encapsulated PostScript (disingkat EPS ) adalah suatu format berkas grafik, yang dapat berisikan grafik vektor, teks ataupun bitmap. Suatu berkas EPS pada intinya adalah suatu berkas PostScript yang memenuhi pembatasan tambahan.</p><p>Encapsulated PostScript (disingkat EPS ) adalah suatu format berkas grafik, yang dapat berisikan grafik vektor, teks ataupun bitmap. Suatu berkas EPS pada intinya adalah suatu berkas PostScript yang memenuhi pembatasan tambahan. Batasan-batasan yang dimaksud bertujuan membuat peranti lunak menjadi lebih mudah untuk melakukan embedding berkas EPS dalam suatu dokumen Postscript lain. Sebagaimana Postscript EPS pun mendukung berbagai macam modus pewarnaan, misalnya RGB, Lab, CMYK, Duplex, Warna Berindeks, dan Skala Abu-abu. Selain itu EPS juga menuruni kemampuan PostScript dalam menyajikan berbagai jenis font atau tulisan.</p>
+<p>Sebagai syarat minimum, suatu berkas EPS berisikan komentar PostScript yaitu BoundingBox sebagai tambahan dari header PostScript, yang menjelaskan daerah persegiempat tempat grafik digambarkan. Program aplikasi dapat memanfaatkan informasi ini untuk menata letaknya dalam suatu halaman di mana berkas EPS ini akan disisipkan, bahkan bila seandainya program yang bersangkutan tidak dapat melakukan proses render di dalamnya secara langsung.</p>
+<p>Berkas-berkas EPS ditandai dengan ekstensi berkas .eps atau .epsf , di mana yang terakhir merupakan kependekan dari Encapsulated PostScript File . Isi dari berkas EPS dituliskan dalam format teks polos sehingga merupakan suatu format yang nyaman untuk dihasilkan oleh suatu program aplikasi buatan sendiri.</p>
+<h2>Pratayang EPS</h2>
+<p>Berkas EPS umumnya memiliki gambar pratayang dari isi yang dikandungnya, dengan tujuan untuk ditampilkan secara on-screen. Idenya adalah untuk memperbolehkan adanya suatu pratayang dari hasil keluaran akhir dalam setiap program aplikasi yang dapat menggambarkan suatu bitmap. Tanpa kemampuan pratayang ini para program aplikasi harus secara langsung melakukan proses render data PostScript (PS) di dalam berkas EPS, yang umumnya jauh di luar kemampuan pada kebanyakan mesin-mesin sampai pada saat ini.</p>
+<p>Saat pertama kalinya EPS diimplementasikan, satu-satunya jenis mesin yang menggunakan secara luas PostScript adalah mesin-mesin Apple Maccintosh. Mesin-mesin dulunya ini tidak dapat langsung merender PostScript, yang dimunculkan Adobe dengan permasalahan mengenai bagaimana menyediakan imej pratayang saat mengikutsertakan versi aktual PS untuk printer yang bersangkutan. Dalam mesin Mac hal ini dapat dengan mudah diatasi, sebagaimana dalam sistem berkas Mac yang mengikutsertakan dua buah berkas (dikenal sebagai garpu -- forks ) yang secara logik direferensikan sebagai satu bagian. Dengan menempatkan Postscript dalam data garpu dan suatu sumber daya ( resource ) PICT Mac standar dalam sumber daya garpu, kedua imej dapat dipindahkan hampir secara bersamaan tanpa disadari seakan-akan keduanya adalah satu berkas. Umumnya suatu pratayang PICT mengandung suatu bitmap, akan tetapi dapat juga berisikan suatu representasi vektor dari keseluruhan imej, menghasilkan pratayang yang amat berkualitas tinggi.</p>
+<p>Sayang tidak ada satupun teknologi-teknolog ini yang eksis di suatu sistem operasi. Akan tetapi saat berhadapan dengan masalah yang sama untuk versi program-program berbasis Microsoft Windows-nya, Adobe memutuskan sebagai gantinya menggunakan suatu berkas TIFF terenkode pada bagian kepala ( header ) dari suatu berkas PostScript. Kadang, walaupun amat jarang, digunakan pula format WMF (Windows Metafile) sebagai alternatif lain. WMF memiliki kelebihan untuk menyediakan pratayang dalam bentuk vektor. Kedua format PC dari berkas EPS memiliki suatu kelemahan khusus: karena data, header dan pratayang suatu berkas PostScript berada dalam satu berkas, hal ini akan menyebabkan kesalahan pencetakan ( printing errors ) bila suatu program yang menangani berkas tersebut tidak cukup mengerti untuk hanya melakukan ekstraksi dari data PostScript.</p>
+<p>Format keempat yang dikenal sebagai EPSI mengikutsertakan suatu bitmap pratayang terenkode-ASCII. Format ini mengizinkan hanya pratayang hitam-putih. Cara ini secara umum hanya digunakan dalam sistem opreasi UNIX.</p>
+<p>Sayangnya, dengan teradapatnya berbagai cara berbeda guna merepresentasikan pratayang, menyebabkan keterbatasan dari portabilitas. Suatu program aplikasi yang tidak dapat mengintepretasikan suatu pratayang berkas EPS umumnya menampilkan suatu kotak kosong pada layar komputer, akan tetapi mereka tetap dapat mencetaknya dengan benar.</p>
+<p>Jenis pratayang yang paling banyak didukung adalah pratayang format Windows dengan sebuah TIFF; program-program yang tetap ingin memiliki unsur portabilitas tinggi harus menjaga agar sesederhana mungkin memanfaatkan format TIFF, menghindari fitur-fitur baru TIFF yang mungkin masih membingungkan.</p>
+<h2>Meninggalkan pratayang</h2>
+<p>Tahun-tahun belakangan ini, program-program aplikasi tampak telah memulai untuk tidak mengindahkan bagian pratayang dari berkas EPS, akan tetapi tetap menampilkan pratayang pada layar. Hal ini dicapai dengan melakukan intepretasi PostScript untuk membuat pratayang versi sendiri. Cara ini menjadi mungkin dengan semakin meningkatnya kecepatan pemrosesan komputer-komputer modern dewasa ini; saat EPS pertama kali dirancang cara ini masih jauh dari kemampuan komputer pada saat itu, atau terlalu lambat sehingga cara tersebut tidak diterima.</p>
+<p>Program-program aplikasi mungkin akan mempertahankan bagian PostScript untuk pencetakan PostScript, atau sama sekali menghilangkannya, dengan hanya menggunakan data-data PostScript yang telah dikonversi. Cara ini dapat menghilangkan perintah-perintah khusus yang tersembunyi dalam berkas EPS yang ditujukan pada suatu alat (printer) tertentu (device-specific tricks) sehingga akan kemungkinan dapat menimbulkan masalah pada proses pencetakan.</p>
+<p>Untungnya, dalam berbagai kasus intepreter dalam berkas PostScript memiliki kualitas rendah, atau terbatas bila dibandingkan dengan intepreter yang terdapat dalam sebuah printer. Hal ini dapat berarti tidak ada pratayang yang ditampilkan, meninggalkan teknologi baru yang tidak jauh lebih berguna dibandingkan yang lama.</p>
+<p>Versi saat ini dari Microsoft Office (mulai dari Office 2003) mengikutsertakan cara baru ini.</p>
+<h2>Isi minimal berkas EPS</h2>
+<p>Berkas EPS adalah berkas PostScript yang dibatasi, artinya tidak boleh terdapat perintah-perintah PostScript tertentu dan harus terdapat komentar-komentar PostScript tertentu pada bagian kepalanya ( header ).</p>
+<h2>Baris pertama</h2>
+<p>Baris pertama dari berkas EPS harus bertuliskan:</p>
+<p>%!PS-Adobe EPSF-3.0</p>
+<p>yang menyatakan bahwa berkas tersebut adalah berkas PostScript dengan EPSF versi 3.0 sesuai dengan aturan DSC ( Document Structuring Convention ) 3.0 atau lebih.</p>
+<h2>BoundingBox</h2>
+<p>Bagian kepala suatu berkas EPS harus pula melengkapi syarat kedua dari DSC 3.0 atau lebih, yaitu bahwa memuat:</p>
+<p>%%BoundingBox: llx lly urx ury</p>
+<p>yang menerangkan pada program aplikasi yang mengolah berkas ini berapa besar isi dari imej yang ada di dalamnya. Nilai-nilai (llx,lly) menyatakan ujung koordinat kiri bawah gambar, sedangkan (urx,ury) menyatakan koordinat ujung kanan atas gambar dalam satuan piksel, atau dalam artian kependekannya menurut Adobe adalah</p>
+<ul><li>ll : lower-left</li></ul>
+<p>dan</p>
+<ul><li>ur : upper-right .</li></ul>
+<p>Nilai-nilai ini berfungsi pula sebagai batas-batas daerah tempat proses penggambaran dilakukan. Apabila terdapat objek yang digambarkan mengambil titik di luar rentang llx lly urx ury yang dituliskan, objek ini akan terpotong dan digambarkan hanya bagian yang berada pada daerah tersebut.</p>
+<h2>Operator terlarang</h2>
+<p>Terdapat beberapa operator PostScript yang tidak boleh digunakan dalam berkas EPS karena akan mengubah keadaan atau status-status dari berkas utama. Secara khusus operator-operator yang dimaksud adalah:</p>
+<p>Hal ini tidak berarti bahwa operator-operator lain bebas digunakan. Suatu operator dapat digunakan sejauh tidak mengubah keadaan atau status dari berkas utama.</p>
+<h2>Lain-lain</h2>
+<p>Selain itu terdapat pula beberapa hal yang membatasi suatu berkas EPS, yaitu:</p>
+<ul><li>hanya boleh terdiri dari satu halaman,</li><li>tidak boleh menggunakan perintah pencetakan showpage ,</li><li>stack harus ditinggalkan PERSIS sama pada akhir berkas EPS sebagaimana pada awal berkas EPS, dan</li><li>isi setiap baris dari berkas EPS tidak boleh melebihi panjang 255 karakter.</li></ul>
+<h2>Contoh berkas</h2>
+<p>Sebagai ilustrasi, berikut ini adalah contoh berkas EPS yang isinya menggambarkan suatu segiempat dengan pojok kiri bawahnya diberi keterangan (llx,lly dan pojok kanan atasnya diberi keterangan (urx,ury)</p>
+<p>%!PS-Adobe EPSF-3.0</p>
+<p>%%BoundingBox: 0 0 300 300</p>
+<p>newpath</p>
+<p>50 50 moveto</p>
+<p>250 50 lineto</p>
+<p>250 250 lineto</p>
+<p>50 250 lineto</p>
+<p>closepath</p>
+<p>stroke</p>
+<p>/Times-Roman findfont</p>
+<p>28 scalefont</p>
+<p>setfont</p>
+<p>newpath</p>
+<p>10 20 moveto</p>
+<p>((llx,lly)) show</p>
+<p>/Times-Roman findfont</p>
+<p>30 scalefont</p>
+<p>setfont</p>
+<p>newpath</p>
+<p>190 270 moveto</p>
+<p>((urx,ury)) show</p>
+<p>sebagaimana ditampilkan dalam gambar . Ukuran berkas EPS tersebut hanya 295 byte, bandingkan dengan ukuran berkas PNG yang bersangkutan, yaitu 1.664 byte (1.6 KB).</p>
+<p>Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Encapsulated_PostScript</p>
+</main>
+</body>
+</html>

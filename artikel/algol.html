@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALGOL - BelajarPedia</title>
+<meta name="description" content="ALGOL ( ; short for &quot; Algorithmic Language &quot;) is a family of imperative computer programming languages originally developed in 1958.">
+<meta property="og:description" content="ALGOL ( ; short for &quot; Algorithmic Language &quot;) is a family of imperative computer programming languages originally developed in 1958.">
+<meta property="og:title" content="ALGOL - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/algol.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/algol.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">ALGOL ( ; short for &quot; Algorithmic Language &quot;) is a family of imperative computer programming languages originally developed in 1958.</p><p>ALGOL ( ; short for &quot; Algorithmic Language &quot;) is a family of imperative computer programming languages originally developed in 1958. ALGOL heavily influenced many other languages and was the standard method for algorithm description used by the Association for Computing Machinery (ACM) in textbooks and academic sources for more than thirty years.</p>
+<p>In the sense that the syntax of most modern languages is &quot;Algol-like&quot;, it was arguably more influential than three other high-level programming languages among which it was roughly contemporary: FORTRAN, Lisp, and COBOL. It was designed to avoid some of the perceived problems with FORTRAN and eventually gave rise to many other programming languages, including PL/I, Simula, BCPL, B, Pascal, Ada, and C.</p>
+<p>ALGOL introduced code blocks and the begin ... end pairs for delimiting them. It was also the first language implementing nested function definitions with lexical scope. Moreover, it was the first programming language to give detailed attention to formal language definition and, through the Algol 60 Report , it introduced Backus–Naur form, a principal formal grammar notation for language design.</p>
+<p>There were three major specifications, named after the years they were first published:</p>
+<ul><li>ALGOL 58 – originally proposed to be called IAL , for International Algebraic Language .</li><li>ALGOL 60 – first implemented as X1 ALGOL 60 in 1961. Revised 1963.</li><li>ALGOL 68 – introduced new elements including flexible arrays, slices, parallelism, operator identification. Revised 1973.</li></ul>
+<p>ALGOL 68 is substantially different from ALGOL 60 and was not well received, so reference to &quot;Algol&quot; is generally understood to mean ALGOL 60 and its dialects.</p>
+<h2>History</h2>
+<p>ALGOL was developed jointly by a committee of European and American computer scientists in a meeting in 1958 at the Swiss Federal Institute of Technology in Zurich (cf. ALGOL 58). It specified three different syntaxes: a reference syntax, a publication syntax, and an implementation syntax, syntaxes that permitted it to use different keyword names and conventions for decimal points (commas vs periods) for different languages.</p>
+<p>Peter Naur: &quot;As editor of the ALGOL Bulletin I was drawn into the international discussions of the language and was selected to be member of the European language design group in November 1959. In this capacity I was the editor of the ALGOL 60 report, produced as the result of the ALGOL 60 meeting in Paris in January 1960.&quot;</p>
+<p>The following people attended the meeting in Paris (from 11 to 16 January):</p>
+<h2>Legacy</h2>
+<p>A significant contribution of the ALGOL 58 Report was to provide standard terms for programming concepts: statement, declaration, type, label, primary, block, and others.</p>
+<p>ALGOL 60 inspired many languages that followed it. Tony Hoare remarked: &quot;Here is a language so far ahead of its time that it was not only an improvement on its predecessors but also on nearly all its successors.&quot; The Scheme programming language, a variant of Lisp that adopted the block structure and lexical scope of ALGOL, also adopted the wording &quot;Revised Report on the Algorithmic Language Scheme&quot; for its standards documents in homage to ALGOL.</p>
+<p>Beyond scheme, ALGOL&#x27;s block structure and lexical scoping directly shaped the design of Pascal, C, Ada, and Simula. Simula, built as an extension of ALGOL 60, introduce classes and objects, making ALGOL an indirect ancestor of object-oriented programming. The Backus-Naur form notation, originally developed to describe ALGOL 58&#x27;s grammar, became the standard method for formally specifying programming language syntax and remains widely used in language standards today. Think of passing a pointer to swap(i, A[i]) in to a function. Now that every time swap is referenced, it is reevaluated. Say i := 1 and A[i] := 2, so every time swap is referenced it will return the other combination of the values ([1,2], [2,1], [1,2] and so on). A similar situation occurs with a random function passed as actual argument.</p>
+<p>Call-by-name is known by many compiler designers for the interesting &quot;thunks&quot; that are used to implement it. Donald Knuth devised the &quot;man or boy test&quot; to separate compilers that correctly implemented &quot;recursion and non-local references.&quot; This test contains an example of call-by-name.</p>
+<p>ALGOL 68 was defined using a two-level grammar formalism invented by Adriaan van Wijngaarden and which bears his name. Van Wijngaarden grammars use a context-free grammar to generate an infinite set of productions that will recognize a particular ALGOL 68 program; notably, they are able to express the kind of requirements that in many other programming language standards are labelled &quot;semantics&quot; and have to be expressed in ambiguity-prone natural language prose, and then implemented in compilers as ad hoc code attached to the formal language parser.</p>
+<h2>Examples and portability</h2>
+<h2>Code sample comparisons</h2>
+<h2>ALGOL 60</h2>
+<p>(The way the bold text has to be written depends on the implementation, e.g. &#x27;INTEGER&#x27;—quotation marks included—for integer. This is known as stropping.)</p>
+<p>procedure Absmax(a) Size:(n, m) Result:(y) Subscripts:(i, k);</p>
+<p>value n, m; array a; integer n, m, i, k; real y;</p>
+<p>comment The absolute greatest element of the matrix a, of size n by m,</p>
+<p>is copied to y, and the subscripts of this element to i and k;</p>
+<p>begin</p>
+<p>integer p, q;</p>
+<p>y := 0; i := k := 1;</p>
+<p>for p := 1 step 1 until n do</p>
+<p>for q := 1 step 1 until m do</p>
+<p>if abs(a[p, q]) &gt; y then</p>
+<p>begin y := abs(a[p, q]);</p>
+<p>i := p; k := q</p>
+<p>end</p>
+<p>end Absmax</p>
+<p>Here is an example of how to produce a table using Elliott 803 ALGOL.</p>
+<p>FLOATING POINT ALGOL TEST&#x27;</p>
+<p>BEGIN REAL A,B,C,D&#x27;</p>
+<p>READ D&#x27;</p>
+<p>FOR A:= 0.0 STEP D UNTIL 6.3 DO</p>
+<p>BEGIN</p>
+<p>PRINT ,££L??&#x27;</p>
+<p>B := SIN(A)&#x27;</p>
+<p>C := COS(A)&#x27;</p>
+<p>PRINT PUNCH(3), , ,A,B,C&#x27;</p>
+<p>END</p>
+<p>END&#x27;</p>
+<h2>ALGOL 68</h2>
+<p>The following code samples are ALGOL 68 versions of the above ALGOL 60 code samples.</p>
+<p>ALGOL 68 implementations used ALGOL 60&#x27;s approaches to stropping. In ALGOL 68&#x27;s case tokens with the bold typeface are reserved words, types (modes) or operators.</p>
+<p>proc abs max = ([,] real a, ref real y, ref int i, k) real :</p>
+<p>comment The absolute greatest element of the matrix a, of size ⌈a by 2⌈a</p>
+<p>is transferred to y, and the subscripts of this element to i and k; comment</p>
+<p>begin</p>
+<p>real y := 0; i := ⌊a; k := 2⌊a;</p>
+<p>for p from ⌊a to ⌈a do</p>
+<p>for q from 2⌊a to 2⌈a do</p>
+<p>if abs a[p, q] &gt; y then</p>
+<p>y := abs a[p, q];</p>
+<p>i := p; k := q</p>
+<p>fi</p>
+<p>od</p>
+<p>od ;</p>
+<p>end # abs max #</p>
+<p>Note: lower (⌊) and upper (⌈) bounds of an array, and array slicing, are directly available to the programmer.</p>
+<p>floating point algol68 test:</p>
+<p>real a,b,c,d;</p>
+<ul><li>printf – sends output to the file stand out . #</li><li>printf($p$); – selects a new page #</li></ul>
+<p>printf(($pg$,&quot;Enter d:&quot;));</p>
+<p>read(d);</p>
+<p>for step from 0 while a:=step*d; a ⏨ (Decimal Exponent Symbol) for floating-point notation was added to Unicode 5.2 for backward compatibility with historic Buran programme ALGOL software.</p>
+<h2>ALGOL implementations</h2>
+<p>To date there have been at least 70 augmentations, extensions, derivations and sublanguages of Algol 60.</p>
+<p>The Burroughs dialects included special Bootstrapping dialects such as ESPOL and NEWP. The latter is still used for Unisys MCP system software.</p>
+<h2>See also</h2>
+<h2>References</h2>
+<h2>Further reading</h2>
+<ul><li>. On the design of the Whetstone Compiler, and one of the early published descriptions of implementing a compiler.</li></ul>
+<h2>External links</h2>
+<ul><li>Revised Report on the Algorithmic Language Algol 60 by Peter Naur, et al.</li><li>The European Side of the Last Phase of the Development of ALGOL 60, by Peter Naur</li><li>History of ALGOL from the Computer History Museum</li></ul>
+<p>Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/ALGOL</p>
+</main>
+</body>
+</html>

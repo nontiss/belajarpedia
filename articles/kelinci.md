@@ -78,6 +78,6 @@ Berikut berupa data biologis kelinci umum:
 Dari catatan sejarah, kelinci pertama kali dibawa ke tanah Jawa oleh orang-orang dari Belanda pada tahun 1835. Waktu itu, kelinci sudah jadi ternak hias. Di Indonesia, peternakan kelinci dibagi dua yaitu peternakan daging dan hias.
 Kelinci di Indonesia, khususnya pulau Jawa,banyak diternakkan secara komersial oleh para peternak kelinci di Lembang, di mana kelinci hias menjadi primadona para peternak. Sisa kelinci yang tidak termasuk kategori hias, akan mereka jual sebagai kelinci pedaging, di mana Lembang juga merupakan konsumen daging kelinci yang cukup besar dengan mengedepankan sate kelinci sebagai komoditas utama. Selain di Lembang, sate kelinci dapat pula dijumpai di daerah Sumedang dan Kabupaten Bogor.
 ## Galeri
-Kelinci, tunas gendola, dan tunas kersen
+File:Arya.rabbit.basella rubra.kersen.2019.jpg|Kelinci, tunas gendola, dan tunas kersen
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kelinci

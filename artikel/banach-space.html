@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banach space - BelajarPedia</title>
+<meta name="description" content="In mathematics, more specifically in functional analysis, a Banach space ( , ) is a complete normed vector space.">
+<meta property="og:description" content="In mathematics, more specifically in functional analysis, a Banach space ( , ) is a complete normed vector space.">
+<meta property="og:title" content="Banach space - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/banach-space.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/banach-space.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">In mathematics, more specifically in functional analysis, a Banach space ( , ) is a complete normed vector space.</p><p>In mathematics, more specifically in functional analysis, a Banach space ( , ) is a complete normed vector space. Thus, a Banach space is a vector space with a metric that allows the computation of vector length and distance between vectors and is complete in the sense that a Cauchy sequence of vectors always converges to a well-defined limit that is within the space.</p>
+<p>Banach spaces are named after the Polish mathematician Stefan Banach, who introduced this concept and studied it systematically in 1920–1922 along with Hans Hahn and Eduard Helly.</p>
+<p>Maurice René Fréchet was the first to use the term &quot;Banach space&quot; and Banach in turn then coined the term &quot;Fréchet space&quot;.</p>
+<p>Banach spaces originally grew out of the study of function spaces by Hilbert, Fréchet, and Riesz earlier in the century. Banach spaces play a central role in functional analysis. In other areas of analysis, the spaces under study are often Banach spaces.</p>
+<h2>Definition</h2>
+<p>A Banach space is a complete normed space</p>
+<p>A normed space is a pair</p>
+<p>consisting of a vector space over a scalar field (where is commonly or ) together with a distinguished</p>
+<p>norm Like all norms, this norm induces a translation invariant</p>
+<p>distance function, called the canonical or (norm) induced metric , defined for all vectors by</p>
+<p>This makes into a metric space</p>
+<p>A sequence is called or or if for every real there exists some index such that, for and are greater than</p>
+<p>The normed space is called a Banach space and the canonical metric is called a complete metric if is a complete metric space, which by definition means for every Cauchy sequence in there exists some such that</p>
+<p>where because this sequence&#x27;s convergence to can equivalently be expressed as</p>
+<p>The norm of a normed space is called a if is a Banach space.</p>
+<h2>L-semi-inner product</h2>
+<p>For any normed space there exists an L-semi-inner product on such that for all In general, there may be infinitely many L-semi-inner products that satisfy this condition and the proof of the existence of L-semi-inner products relies on the non-constructive Hahn–Banach theorem. symbolically</p>
+<h2>Topology</h2>
+<p>The canonical metric of a normed space induces the usual metric topology on which is referred to as the canonical or norm induced topology .</p>
+<p>Every normed space is automatically assumed to carry this Hausdorff topology, unless indicated otherwise.</p>
+<p>With this topology, every Banach space is a Baire space, although there exist normed spaces that are Baire but not Banach. The norm is always a continuous function with respect to the topology that it induces.</p>
+<p>The open and closed balls of radius centered at a point are, respectively, the sets</p>
+<p>Any such ball is a convex and bounded subset of but a compact ball/neighborhood exists if and only if is finite-dimensional.</p>
+<p>In particular, no infinite–dimensional normed space can be locally compact or have the Heine–Borel property.</p>
+<p>If is a vector and is a scalar, then</p>
+<p>Using shows that the norm-induced topology is translation invariant, which means that for any and the subset is open (respectively, closed) in if and only if its translation is open (respectively, closed).</p>
+<p>Consequently, the norm induced topology is completely determined by any neighbourhood basis at the origin. Some common neighborhood bases at the origin include</p>
+<p>where can be any sequence of positive real numbers that converges to in (common choices are or ).</p>
+<p>So, for example, any open subset of can be written as a union</p>
+<p>indexed by some subset where each may be chosen from the aforementioned sequence (The open balls can also be replaced with closed balls, although the indexing set and radii may then also need to be replaced).</p>
+<p>Additionally, can always be chosen to be countable if is a , which by definition means that contains some countable dense subset.</p>
+<h2>Homeomorphism classes of separable Banach spaces</h2>
+<p>All finite–dimensional normed spaces are separable Banach spaces and any two Banach spaces of the same finite dimension are linearly homeomorphic.</p>
+<p>Every separable infinite–dimensional Hilbert space is linearly isometrically isomorphic to the separable Hilbert sequence space with its usual norm</p>
+<p>The Anderson–Kadec theorem states that every infinite–dimensional separable Fréchet space is homeomorphic to the product space of countably many copies of (this homeomorphism need not be a linear map).</p>
+<p>Thus all infinite–dimensional separable Fréchet spaces are homeomorphic to each other (or said differently, their topology is unique up to a homeomorphism).</p>
+<p>Since every Banach space is a Fréchet space, this is also true of all infinite–dimensional separable Banach spaces, including</p>
+<p>In fact, is even homeomorphic to its own unit which stands in sharp contrast to finite–dimensional spaces (the Euclidean plane is not homeomorphic to the unit circle, for instance).</p>
+<p>This pattern in homeomorphism classes extends to generalizations of metrizable (locally Euclidean) topological manifolds known as , which are metric spaces that are around every point, locally homeomorphic to some open subset of a given Banach space (metric Hilbert manifolds and metric Fréchet manifolds are defined similarly).</p>
+<p>For example, every open subset of a Banach space is canonically a metric Banach manifold modeled on since the inclusion map is an open local homeomorphism.</p>
+<p>Using Hilbert space microbundles, David Henderson showed in 1969 that every metric manifold modeled on a separable infinite–dimensional Banach (or Fréchet) space can be topologically embedded as an subset of and, consequently, also admits a unique smooth structure making it into a Hilbert manifold.</p>
+<h2>Compact and convex subsets</h2>
+<p>There is a compact subset of whose convex hull is closed and thus also compact.</p>
+<p>However, like in all Banach spaces, the convex hull of this (and every other) compact subset will be compact. In a normed space that is not complete then it is in general guaranteed that will be compact whenever is; an example this happens if and only if there exist real numbers such that for all If and are two equivalent norms on a vector space then is a Banach space if and only if is a Banach space.</p>
+<p>See this footnote for an example of a continuous norm on a Banach space that is equivalent to that Banach space&#x27;s given norm.</p>
+<h2>Complete norms vs complete metrics</h2>
+<p>A metric on a vector space is induced by a norm on if and only if is translation invariant for an example). In contrast, a theorem of Klee, which also applies to all metrizable topological vector spaces, implies that if there exists complete metric on that induces the norm topology on then is a Banach space.</p>
+<p>A Fréchet space is a locally convex topological vector space whose topology is induced by some translation-invariant complete metric.</p>
+<p>Every Banach space is a Fréchet space but not conversely; indeed, there even exist Fréchet spaces on which no norm is a continuous function (such as the space of real sequences with the product topology).</p>
+<p>However, the topology of every Fréchet space is induced by some countable family of real-valued (necessarily continuous) maps called seminorms, which are generalizations of norms.</p>
+<p>It is even possible for a Fréchet space to have a topology that is induced by a countable family of (such norms would necessarily be continuous)</p>
+<p>but to not be a Banach/normable space because its topology can not be defined by any norm.</p>
+<p>An example of such a space is the Fréchet space whose definition can be found in the article on spaces of test functions and distributions.</p>
+<h2>Complete norms vs complete topological vector spaces</h2>
+<p>There is another notion of completeness besides metric completeness and that is the notion of a complete topological vector space (TVS) or TVS-completeness, which uses the theory of uniform spaces.</p>
+<p>Specifically, the notion of TVS-completeness uses a unique translation-invariant uniformity, called the canonical uniformity, that depends on vector subtraction and the topology that the vector space is endowed with, and so in particular, this notion of TVS completeness is independent of whatever norm induced the topology (and even applies to TVSs that are even metrizable).</p>
+<p>Every Banach space is a complete TVS. Moreover, a normed space is a Banach space (that is, its norm-induced metric is complete) if and only if it is complete as a topological vector space.</p>
+<p>If is a metrizable topological vector space (such as any norm induced topology, for example), then is a complete TVS if and only if it is a complete TVS, meaning that it is enough to check that every Cauchy in converges in to some point of (that is, there is no need to consider the more general notion of arbitrary Cauchy nets).</p>
+<p>If is a topological vector space whose topology is induced by (possibly unknown) norm (such spaces are called ), then is a complete topological vector space if and only if may be assigned a norm that induces on the topology and also makes into a Banach space.</p>
+<p>A Hausdorff locally convex topological vector space is normable if and only if its strong dual space is normable, in which case is a Banach space ( denotes the strong dual space of whose topology is a generalization of the dual norm-induced topology on the continuous dual space ; see this footnote for more details).</p>
+<p>If is a metrizable locally convex TVS, then is normable if and only if is a Fréchet–Urysohn space.</p>
+<p>This shows that in the category of locally convex TVSs, Banach spaces are exactly those complete spaces that are both metrizable and have metrizable strong dual spaces.</p>
+<h2>Completions</h2>
+<p>Every normed space can be isometrically embedded onto a dense vector subspace of a Banach space, where this Banach space is called a completion of the normed space. This Hausdorff completion is unique up to isometric isomorphism.</p>
+<p>More precisely, for every normed space there exists a Banach space and a mapping such that is an isometric mapping and is dense in If is another Banach space such that there is an isometric isomorphism from onto a dense subset of then is isometrically isomorphic to</p>
+<p>The Banach space is the Hausdorff completion of the normed space The underlying metric space for is the same as the metric completion of with the vector space operations extended from to The completion of is sometimes denoted by</p>
+<h2>General theory</h2>
+<h2>Linear operators, isomorphisms</h2>
+<p>If and are normed spaces over the same ground field the set of all continuous -linear maps is denoted by In infinite-dimensional spaces, not all linear maps are continuous. A linear mapping from a normed space to another normed space is continuous if and only if it is bounded on the closed unit ball of Thus, the vector space can be given the operator norm</p>
+<p>For a Banach space, the space is a Banach space with respect to this norm. In categorical contexts, it is sometimes convenient to restrict the function space between two Banach spaces to only the short maps; in that case the space reappears as a natural bifunctor.</p>
+<p>If is a Banach space, the space forms a unital Banach algebra; the multiplication operation is given by the composition of linear maps.</p>
+<p>If and are normed spaces, they are isomorphic normed spaces if there exists a linear bijection such that and its inverse are continuous. If one of the two spaces or is complete (or reflexive, separable, etc.) then so is the other space. Two normed spaces and are isometrically isomorphic if in addition, is an isometry, that is, for every in The Banach–Mazur distance between two isomorphic but not isometric spaces and gives a measure of how much the two spaces and differ.</p>
+<h2>Continuous and bounded linear functions and seminorms</h2>
+<p>Every continuous linear operator is a bounded linear operator and if dealing only with normed spaces then the converse is also true. That is, a linear operator between two normed spaces is bounded if and only if it is a continuous function. So in particular, because the scalar field (which is or ) is a normed space, a linear functional on a normed space is a bounded linear functional if and only if it is a continuous linear functional. This allows for continuity-related results (like those below) to be applied to Banach spaces. Although boundedness is the same as continuity for linear maps between normed spaces, the term &quot;bounded&quot; is more commonly used when dealing primarily with Banach spaces.</p>
+<p>If is a subadditive function (such as a norm, a sublinear function, or real linear functional), then is continuous at the origin if and only if is uniformly continuous on all of ; and if in addition then is continuous if and only if its absolute value is continuous, which happens if and only if is an open subset of</p>
+<p>And very importantly for applying the Hahn–Banach theorem, a linear functional is continuous if and only if this is true of its real part and moreover, and the real part completely determines which is why the Hahn–Banach theorem is often stated only for real linear functionals.</p>
+<p>Also, a linear functional on is continuous if and only if the seminorm is continuous, which happens if and only if there exists a continuous seminorm such that ; this last statement involving the linear functional and seminorm is encountered in many versions of the Hahn–Banach theorem.</p>
+<h2>Basic notions</h2>
+<p>The Cartesian product of two normed spaces is not canonically equipped with a norm. However, several equivalent norms are commonly used, such as</p>
+<p>which correspond (respectively) to the coproduct and product in the category of Banach spaces and short maps (discussed above). The quotient map from onto sending to its class is linear, onto, and of norm except when in which case the quotient is the null space.</p>
+<p>The closed linear subspace of is said to be a complemented subspace of if is the range of a surjective bounded linear projection In this case, the space is isomorphic to the direct sum of and the kernel of the projection</p>
+<p>Suppose that and are Banach spaces and that There exists a canonical factorization of as of Banach spaces include: the Lp spaces and their special cases, the sequence spaces that consist of scalar sequences indexed by natural numbers ; among them, the space of absolutely summable sequences and the space of square summable sequences; the space of sequences tending to zero and the space of bounded sequences; the space of continuous scalar functions on a compact Hausdorff space equipped with the max norm,</p>
+<p>According to the Banach–Mazur theorem, every Banach space is isometrically isomorphic to a subspace of some For every separable Banach space there is a closed subspace of such that</p>
+<p>Any Hilbert space serves as an example of a Banach space. A Hilbert space on is complete for a norm of the form</p>
+<p>where</p>
+<p>is the inner product, linear in its first argument that satisfies the following:</p>
+<p>For example, the space is a Hilbert space.</p>
+<p>The Hardy spaces, the Sobolev spaces are examples of Banach spaces that are related to spaces and have additional structure. They are important in different branches of analysis, Harmonic analysis and Partial differential equations among others.</p>
+<h2>Banach algebras</h2>
+<p>A Banach algebra is a Banach space over or together with a structure of algebra over , such that the product map is continuous. An equivalent norm on can be found so that for all</p>
+<h2>Examples</h2>
+<ul><li>The Banach space with the pointwise product, is a Banach algebra.</li><li>The disk algebra consists of functions holomorphic in the open unit disk and continuous on its closure: Equipped with the max norm on the disk algebra is a closed subalgebra of</li><li>The Wiener algebra is the algebra of functions on the unit circle with absolutely convergent Fourier series. Via the map associating a function on to the sequence of its Fourier coefficients, this algebra is isomorphic to the Banach algebra where the product is the convolution of sequences.</li><li>For every Banach space the space of bounded linear operators on with the composition of maps as product, is a Banach algebra.</li><li>A C*-algebra is a complex Banach algebra with an antilinear involution such that The space of bounded linear operators on a Hilbert space is a fundamental example of C*-algebra. The Gelfand–Naimark theorem states that every C*-algebra is isometrically isomorphic to a C*-subalgebra of some The space of complex continuous functions on a compact Hausdorff space is an example of commutative C*-algebra, where the involution associates to every function its complex conjugate</li></ul>
+<h2>Dual space</h2>
+<p>If is a normed space and the underlying field (either the reals or the complex numbers), the continuous dual space is the space of continuous linear maps from into or continuous linear functionals .</p>
+<p>The notation for the continuous dual is in this article.</p>
+<p>Since is a Banach space (using the absolute value as norm), the dual is a Banach space, for every normed space The Dixmier–Ng theorem characterizes the dual spaces of Banach spaces.</p>
+<p>The main tool for proving the existence of continuous linear functionals is the Hahn–Banach theorem.</p>
+<p>In particular, every continuous linear functional on a subspace of a normed space can be continuously extended to the whole space, without increasing the norm of the functional.</p>
+<p>An important special case is the following: for every vector in a normed space there exists a continuous linear functional on such that</p>
+<p>When is not equal to the vector, the functional must have norm one, and is called a norming functional for</p>
+<p>The Hahn–Banach separation theorem states that two disjoint non-empty convex sets in a real Banach space, one of them open, can be separated by a closed affine hyperplane.</p>
+<p>The open convex set lies strictly on one side of the hyperplane, the second convex set lies on the other side but may touch the hyperplane.</p>
+<p>A subset in a Banach space is total if the linear span of is dense in The subset is total in if and only if the only continuous linear functional that vanishes on is the functional: this equivalence follows from the Hahn–Banach theorem.</p>
+<p>If is the direct sum of two closed linear subspaces and then the dual of is isomorphic to the direct sum of the duals of and</p>
+<p>If is a closed linear subspace in one can associate the in the dual,</p>
+<p>The orthogonal is a closed linear subspace of the dual. The dual of is isometrically isomorphic to</p>
+<p>The dual of is isometrically isomorphic to</p>
+<p>The dual of a separable Banach space need not be separable, but:</p>
+<p>When is separable, the above criterion for totality can be used for proving the existence of a countable total subset in</p>
+<h2>Weak topologies</h2>
+<p>The weak topology on a Banach space is the coarsest topology on for which all elements in the continuous dual space are continuous.</p>
+<p>The norm topology is therefore finer than the weak topology.</p>
+<p>It follows from the Hahn–Banach separation theorem that the weak topology is Hausdorff, and that a norm-closed convex subset of a Banach space is also weakly closed.</p>
+<p>A norm-continuous linear map between two Banach spaces and is also weakly continuous , that is, continuous from the weak topology of to that of</p>
+<p>If is infinite-dimensional, there exist linear maps which are not continuous. The space of all linear maps from to the underlying field (this space is called the algebraic dual space, to distinguish it from also induces a topology on which is finer than the weak topology, and much less used in functional analysis.</p>
+<p>On a dual space there is a topology weaker than the weak topology of called the weak* topology .</p>
+<p>It is the coarsest topology on for which all evaluation maps where ranges over are continuous.</p>
+<p>Its importance comes from the Banach–Alaoglu theorem.</p>
+<p>The Banach–Alaoglu theorem can be proved using Tychonoff&#x27;s theorem about infinite products of compact Hausdorff spaces.</p>
+<p>When is separable, the unit ball of the dual is a metrizable compact in the weak* topology.</p>
+<h2>Examples of dual spaces</h2>
+<p>The dual of is isometrically isomorphic to : for every bounded linear functional on there is a unique element such that</p>
+<p>The dual of is isometrically isomorphic to .</p>
+<p>The dual of Lebesgue space is isometrically isomorphic to when and</p>
+<p>For every vector in a Hilbert space the mapping</p>
+<p>defines a continuous linear functional on The Riesz representation theorem states that every continuous linear functional on is of the form for a uniquely defined vector in</p>
+<p>The mapping is an antilinear isometric bijection from onto its dual</p>
+<p>When the scalars are real, this map is an isometric isomorphism.</p>
+<p>When is a compact Hausdorff topological space, the dual of is the space of Radon measures in the sense of Bourbaki.</p>
+<p>The subset of consisting of non-negative measures of mass 1 (probability measures) is a convex w*-closed subset of the unit ball of</p>
+<p>The extreme points of are the Dirac measures on</p>
+<p>The set of Dirac measures on equipped with the w*-topology, is homeomorphic to</p>
+<p>The result has been extended by Amir and Cambern to the case when the multiplicative Banach–Mazur distance between and is</p>
+<p>The theorem is no longer true when the distance is</p>
+<p>In the commutative Banach algebra the maximal ideals are precisely kernels of Dirac measures on</p>
+<p>More generally, by the Gelfand–Mazur theorem, the maximal ideals of a unital commutative Banach algebra can be identified with its characters—not merely as sets but as topological spaces: the former with the hull-kernel topology and the latter with the w*-topology.</p>
+<p>In this identification, the maximal ideal space can be viewed as a w*-compact subset of the unit ball in the dual</p>
+<p>Not every unital commutative Banach algebra is of the form for some compact Hausdorff space However, this statement holds if one places in the smaller category of commutative C*-algebras.</p>
+<p>Gelfand&#x27;s representation theorem for commutative C*-algebras states that every commutative unital C *-algebra is isometrically isomorphic to a space.</p>
+<p>The Hausdorff compact space here is again the maximal ideal space, also called the spectrum of in the C*-algebra context.</p>
+<h2>Bidual</h2>
+<p>If is a normed space, the (continuous) dual of the dual is called the or of</p>
+<p>For every normed space there is a natural map,</p>
+<p>This defines as a continuous linear functional on that is, an element of The map is a linear map from to</p>
+<p>As a consequence of the existence of a norming functional for every this map is isometric, thus injective.</p>
+<p>For example, the dual of is identified with and the dual of is identified with the space of bounded scalar sequences.</p>
+<p>Under these identifications, is the inclusion map from to It is indeed isometric, but not onto.</p>
+<p>If is surjective, then the normed space is called reflexive (see below).</p>
+<p>Being the dual of a normed space, the bidual is complete, therefore, every reflexive normed space is a Banach space.</p>
+<p>Using the isometric embedding it is customary to consider a normed space as a subset of its bidual.</p>
+<p>When is a Banach space, it is viewed as a closed linear subspace of If is not reflexive, the unit ball of is a proper subset of the unit ball of</p>
+<p>The Goldstine theorem states that the unit ball of a normed space is weakly*-dense in the unit ball of the bidual.</p>
+<p>In other words, for every in the bidual, there exists a net in so that</p>
+<p>The net may be replaced by a weakly*-convergent sequence when the dual is separable.</p>
+<p>On the other hand, elements of the bidual of that are not in cannot be weak*-limit of in since is .</p>
+<h2>Banach&#x27;s theorems</h2>
+<p>Here are the main general results about Banach spaces that go back to the time of Banach&#x27;s book ( ) and are related to the Baire category theorem.</p>
+<p>According to this theorem, a complete metric space (such as a Banach space, a Fréchet space or an F-space) cannot be equal to a union of countably many closed subsets with empty interiors.</p>
+<p>Therefore, a Banach space cannot be the union of countably many closed subspaces, unless it is already equal to one of them; a Banach space with a countable Hamel basis is finite-dimensional.</p>
+<p>The Banach–Steinhaus theorem is not limited to Banach spaces.</p>
+<p>It can be extended for example to the case where is a Fréchet space, provided the conclusion is modified as follows: under the same hypothesis, there exists a neighborhood of in such that all in are uniformly bounded on</p>
+<p>This result is a direct consequence of the preceding Banach isomorphism theorem and of the canonical factorization of bounded linear maps.</p>
+<p>This is another consequence of Banach&#x27;s isomorphism theorem, applied to the continuous bijection from onto sending to the sum</p>
+<h2>Reflexivity</h2>
+<p>The normed space is called reflexive when the natural map</p>
+<p>is surjective. Reflexive normed spaces are Banach spaces.</p>
+<p>This is a consequence of the Hahn–Banach theorem.</p>
+<p>Further, by the open mapping theorem, if there is a bounded linear operator from the Banach space onto the Banach space then is reflexive.</p>
+<p>Indeed, if the dual of a Banach space is separable, then is separable.</p>
+<p>If is reflexive and separable, then the dual of is separable, so is separable.</p>
+<p>Hilbert spaces are reflexive. The spaces are reflexive when More generally, uniformly convex spaces are reflexive, by the Milman–Pettis theorem.</p>
+<p>The spaces are not reflexive.</p>
+<p>In these examples of non-reflexive spaces the bidual is &quot;much larger&quot; than</p>
+<p>Namely, under the natural isometric embedding of into given by the Hahn–Banach theorem, the quotient is infinite-dimensional, and even nonseparable.</p>
+<p>However, Robert C. James has constructed an example of a non-reflexive space, usually called &quot; the James space &quot; and denoted by such that the quotient is one-dimensional.</p>
+<p>Furthermore, this space is isometrically isomorphic to its bidual.</p>
+<p>When is reflexive, it follows that all closed and bounded convex subsets of are weakly compact.</p>
+<p>In a Hilbert space the weak compactness of the unit ball is very often used in the following way: every bounded sequence in has weakly convergent subsequences.</p>
+<p>Weak compactness of the unit ball provides a tool for finding solutions in reflexive spaces to certain optimization problems.</p>
+<p>For example, every convex continuous function on the unit ball of a reflexive space attains its minimum at some point in</p>
+<p>As a special case of the preceding result, when is a reflexive space over every continuous linear functional in attains its maximum on the unit ball of</p>
+<p>The following theorem of Robert C. James provides a converse statement.</p>
+<p>The theorem can be extended to give a characterization of weakly compact convex sets.</p>
+<p>On every non-reflexive Banach space there exist continuous linear functionals that are not norm-attaining .</p>
+<p>However, the Bishop–Phelps theorem states that norm-attaining functionals are norm dense in the dual of</p>
+<p>The Szlenk index (named after Wiesław Szlenk) was used to prove that there is no separable reflexive Banach space that is universal for the class of all separable reflexive Banach spaces.</p>
+<h2>Weak convergences of sequences</h2>
+<p>A sequence in a Banach space is weakly convergent to a vector if converges to for every continuous linear functional in the dual The sequence is a weakly Cauchy sequence if converges to a scalar limit for every in</p>
+<p>A sequence in the dual is weakly* convergent to a functional if converges to for every in</p>
+<p>Weakly Cauchy sequences, weakly convergent and weakly* convergent sequences are norm bounded, as a consequence of the Banach–Steinhaus theorem.</p>
+<p>When the sequence in is a weakly Cauchy sequence, the limit above defines a bounded linear functional on the dual that is, an element of the bidual of and is the limit of in the weak*-topology of the bidual.</p>
+<p>The Banach space is weakly sequentially complete if every weakly Cauchy sequence is weakly convergent in</p>
+<p>It follows from the preceding discussion that reflexive spaces are weakly sequentially complete.</p>
+<p>An orthonormal sequence in a Hilbert space is a simple example of a weakly convergent sequence, with limit equal to the vector.</p>
+<p>The unit vector basis of for or of is another example of a weakly null sequence , that is, a sequence that converges weakly to</p>
+<p>For every weakly null sequence in a Banach space, there exists a sequence of convex combinations of vectors from the given sequence that is norm-converging to</p>
+<p>The unit vector basis of is not weakly Cauchy.</p>
+<p>Weakly Cauchy sequences in are weakly convergent, since -spaces are weakly sequentially complete.</p>
+<p>Actually, weakly convergent sequences in are norm convergent. This means that satisfies Schur&#x27;s property.</p>
+<h2>Results involving the basis</h2>
+<p>Weakly Cauchy sequences and the basis are the opposite cases of the dichotomy established in the following deep result of Haskell P. Rosenthal.</p>
+<p>A complement to this result is due to Odell and Rosenthal (1975).</p>
+<p>By the Goldstine theorem, every element of the unit ball of is weak*-limit of a net in the unit ball of When does not contain every element of is weak*-limit of a in the unit ball of</p>
+<p>When the Banach space is separable, the unit ball of the dual equipped with the weak*-topology, is a metrizable compact space</p>
+<h2>Sequences, weak and weak* compactness</h2>
+<p>When is separable, the unit ball of the dual is weak*-compact by the Banach–Alaoglu theorem and metrizable for the weak* topology, If the dual is separable, the weak topology of the unit ball of is metrizable.</p>
+<p>This applies in particular to separable reflexive Banach spaces.</p>
+<p>Although the weak topology of the unit ball is not metrizable in general, one can characterize weak compactness using sequences.</p>
+<p>A Banach space is reflexive if and only if each bounded sequence in has a weakly convergent subsequence.</p>
+<p>A weakly compact subset in is norm-compact. Indeed, every sequence in has weakly convergent subsequences by Eberlein–Šmulian, that are norm convergent by the Schur property of</p>
+<h2>Type and cotype</h2>
+<p>A way to classify Banach spaces is through the probabilistic notion of type and cotype, these two measure how far a Banach space is from a Hilbert space.</p>
+<h2>Schauder bases</h2>
+<p>A Schauder basis in a Banach space is a sequence of vectors in with the property that for every vector there exist defined scalars depending on such that</p>
+<p>Banach spaces with a Schauder basis are necessarily separable, because the countable set of finite linear combinations with rational coefficients (say) is dense.</p>
+<p>It follows from the Banach–Steinhaus theorem that the linear mappings are uniformly bounded by some constant</p>
+<p>Let denote the coordinate functionals which assign to every in the coordinate of in the above expansion.</p>
+<p>They are called biorthogonal functionals . When the basis vectors have norm the coordinate functionals have norm in the dual of</p>
+<p>Most classical separable spaces have explicit bases.</p>
+<p>The Haar system is a basis for when</p>
+<p>The trigonometric system is a basis in when</p>
+<p>The Schauder system is a basis in the space</p>
+<p>The question of whether the disk algebra has a basis remained open for more than forty years, until Bočkarev showed in 1974 that admits a basis constructed from the Franklin system.</p>
+<p>Since every vector in a Banach space with a basis is the limit of with of finite rank and uniformly bounded, the space satisfies the bounded approximation property.</p>
+<p>The first example by Enflo of a space failing the approximation property was at the same time the first example of a separable Banach space without a Schauder basis.</p>
+<p>Robert C. James characterized reflexivity in Banach spaces with a basis: the space with a Schauder basis is reflexive if and only if the basis is both shrinking and boundedly complete.</p>
+<p>In this case, the biorthogonal functionals form a basis of the dual of</p>
+<h2>Tensor product</h2>
+<p>Let and be two -vector spaces. The tensor product of and is a -vector space with a bilinear mapping which has the following universal property:</p>
+<ul><li>If is any bilinear mapping into a -vector space then there exists a unique linear mapping such that</li></ul>
+<p>The image under of a couple in is denoted by and called a simple tensor .</p>
+<p>Every element in is a finite sum of such simple tensors.</p>
+<p>There are various norms that can be placed on the tensor product of the underlying vector spaces, amongst others the projective cross norm and injective cross norm introduced by A. Grothendieck in 1955.</p>
+<p>In general, the tensor product of complete spaces is not complete again. When working with Banach spaces, it is customary to say that the projective tensor product of two Banach spaces and is the of the algebraic tensor product equipped with the projective tensor norm, and similarly for the injective tensor product</p>
+<p>Grothendieck proved in particular that</p>
+<p>where is a compact Hausdorff space, the Banach space of continuous functions from to and the space of Bochner-measurable and integrable functions from to and where the isomorphisms are isometric.</p>
+<p>The two isomorphisms above are the respective extensions of the map sending the tensor to the vector-valued function</p>
+<h2>Tensor products and the approximation property</h2>
+<p>Let be a Banach space. The tensor product is identified isometrically with the closure in of the set of finite rank operators.</p>
+<p>When has the approximation property, this closure coincides with the space of compact operators on</p>
+<p>For every Banach space there is a natural norm linear map</p>
+<p>obtained by extending the identity map of the algebraic tensor product. Grothendieck related the approximation problem to the question of whether this map is one-to-one when is the dual of</p>
+<p>Precisely, for every Banach space the map</p>
+<p>is one-to-one if and only if has the approximation property.</p>
+<p>Grothendieck conjectured that and must be different whenever and are infinite-dimensional Banach spaces.</p>
+<p>This was disproved by Gilles Pisier in 1983.</p>
+<p>Pisier constructed an infinite-dimensional Banach space such that and are equal. Furthermore, just as Enflo&#x27;s example, this space is a &quot;hand-made&quot; space that fails to have the approximation property. On the other hand, Szankowski proved that the classical space does not have the approximation property.</p>
+<h2>Some classification results</h2>
+<h2>Characterizations of Hilbert space among Banach spaces</h2>
+<p>A necessary and sufficient condition for the norm of a Banach space to be associated to an inner product is the parallelogram identity:</p>
+<p>It follows, for example, that the Lebesgue space is a Hilbert space only when</p>
+<p>If this identity is satisfied, the associated inner product is given by the polarization identity. In the case of real scalars, this gives:</p>
+<p>For complex scalars, defining the inner product so as to be -linear in antilinear in the polarization identity gives:</p>
+<p>To see that the parallelogram law is sufficient, one observes in the real case that is symmetric, and in the complex case, that it satisfies the Hermitian symmetry property and The parallelogram law implies that is additive in</p>
+<p>It follows that it is linear over the rationals, thus linear by continuity.</p>
+<p>Several characterizations of spaces isomorphic (rather than isometric) to Hilbert spaces are available.</p>
+<p>The parallelogram law can be extended to more than two vectors, and weakened by the introduction of a two-sided inequality with a constant : Kwapień proved that if</p>
+<p>for every integer and all families of vectors then the Banach space is isomorphic to a Hilbert space.</p>
+<p>Here, denotes the average over the possible choices of signs</p>
+<p>In the same article, Kwapień proved that the validity of a Banach-valued Parseval&#x27;s theorem for the Fourier transform characterizes Banach spaces isomorphic to Hilbert spaces.</p>
+<p>Lindenstrauss and Tzafriri proved that a Banach space in which every closed linear subspace is complemented (that is, is the range of a bounded linear projection) is isomorphic to a Hilbert space. The proof rests upon Dvoretzky&#x27;s theorem about Euclidean sections of high-dimensional centrally symmetric convex bodies. In other words, Dvoretzky&#x27;s theorem states that for every integer any finite-dimensional normed space, with dimension sufficiently large compared to contains subspaces nearly isometric to the -dimensional Euclidean space.</p>
+<p>The next result gives the solution of the so-called . An infinite-dimensional Banach space is said to be homogeneous if it is isomorphic to all its infinite-dimensional closed subspaces. A Banach space isomorphic to is homogeneous, and Banach asked for the converse.</p>
+<p>An infinite-dimensional Banach space is hereditarily indecomposable when no subspace of it can be isomorphic to the direct sum of two infinite-dimensional Banach spaces.</p>
+<p>The Gowers dichotomy theorem</p>
+<p>If is homogeneous, it must therefore have an unconditional basis. It follows then from the partial solution obtained by Komorowski and Tomczak–Jaegermann, for spaces with an unconditional basis, that is isomorphic to</p>
+<h2>Metric classification</h2>
+<p>If is an isometry from the Banach space onto the Banach space (where both and are vector spaces over ), then the Mazur–Ulam theorem states that must be an affine transformation.</p>
+<p>In particular, if this is maps the zero of to the zero of then must be linear. This result implies that the metric in Banach spaces, and more generally in normed spaces, completely captures their linear structure.</p>
+<h2>Topological classification</h2>
+<p>Finite dimensional Banach spaces are homeomorphic as topological spaces, if and only if they have the same dimension as real vector spaces.</p>
+<p>Anderson–Kadec theorem (1965–66) proves that any two infinite-dimensional separable Banach spaces are homeomorphic as topological spaces. Kadec&#x27;s theorem was extended by Torunczyk, who proved that any two Banach spaces are homeomorphic if and only if they have the same density character, the minimum cardinality of a dense subset.</p>
+<h2>Spaces of continuous functions</h2>
+<p>When two compact Hausdorff spaces and are homeomorphic, the Banach spaces and are isometric. Conversely, when is not homeomorphic to the (multiplicative) Banach–Mazur distance between and must be greater than or equal to see above the .</p>
+<p>Although uncountable compact metric spaces can have different homeomorphy types, one has the following result due to Milutin:</p>
+<p>The situation is different for countably infinite compact Hausdorff spaces.</p>
+<p>Every countably infinite compact is homeomorphic to some closed interval of ordinal numbers</p>
+<p>equipped with the order topology, where is a countably infinite ordinal.</p>
+<p>The Banach space is then isometric to . When are two countably infinite ordinals, and assuming the spaces and are isomorphic if and only if .</p>
+<p>For example, the Banach spaces</p>
+<p>are mutually non-isomorphic.</p>
+<h2>Derivatives</h2>
+<p>Several concepts of a derivative may be defined on a Banach space. See the articles on the Fréchet derivative and the Gateaux derivative for details.</p>
+<p>The Fréchet derivative allows for an extension of the concept of a total derivative to Banach spaces. The Gateaux derivative allows for an extension of a directional derivative to locally convex topological vector spaces.</p>
+<p>Fréchet differentiability is a stronger condition than Gateaux differentiability.</p>
+<p>The quasi-derivative is another generalization of directional derivative that implies a stronger condition than Gateaux differentiability, but a weaker condition than Fréchet differentiability.</p>
+<h2>Generalizations</h2>
+<p>Several important spaces in functional analysis, for instance the space of all infinitely often differentiable functions or the space of all distributions on are complete but are not normed vector spaces and hence not Banach spaces.</p>
+<p>In Fréchet spaces one still has a complete metric, while LF-spaces are complete uniform vector spaces arising as limits of Fréchet spaces.</p>
+<p>Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Banach_space</p>
+</main>
+</body>
+</html>

@@ -15,7 +15,8 @@ Menimbang:
 bahwa
 pada saat dilaksanakan pengintegrasian Bank-bank Umum Negara dan Bank Tabungan
 Negara ke dalam Bank Sentral secara effektip seperti dimaksud dalam Penetapan
-Presiden Republik Indonesia  No. 8 tahun 1965 , perlu membentuk suatu Bank Tunggal, yang
+Presiden Republik Indonesia <REFR
+DOCNM="65pnp008"> No. 8 tahun 1965 , perlu membentuk suatu Bank Tunggal, yang
 pembentukannya dilandaskan kepada Undang-undang Dasar Negara Republik Indonesia
 dan doktrin- doktrin Revolusi Indonesia, dan bertugas pula sebagai satu-satunya
 Bank milik Negara yang menjalankan aktivitas-aktivitas bank sirkulasi, bank sentral

@@ -10,8 +10,8 @@ The Republic of Azerbaijan is a member of the United Nations, the Non-Aligned Mo
 List of countries which Azerbaijan maintains diplomatic relations with:
 ## Africa
 ## Oceania
- Country
- Formal Relations Began
+!width="15%"| Country
+!width="12%"| Formal Relations Began
 !Notes
 ESI also published a report on 2013 Presidential elections in Azerbaijan titled "Disgraced: Azerbaijan and the end of election monitoring as we know it". The report revealed the ties between Azerbaijani government and the members of certain observation missions who praised the elections. Azerbaijan's "Caviar diplomacy" at 2013 presidential elections sparked a major international scandal, as the reports of two authoritative organizations Parliamentary Assembly of the Council of Europe/European Parliament and OSCE/ODIHR completely contradicted one another in their assessments of elections.
 Non-governmental anti-corruption organization Transparency International has regularly judged Azerbaijan to be one of the most corrupt countries in the world and has also criticized Azerbaijan for the "Caviar diplomacy".

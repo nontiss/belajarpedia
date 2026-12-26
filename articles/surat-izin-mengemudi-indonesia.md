@@ -17,8 +17,8 @@ Satuan Penyelenggara Administrasi Surat Izin Mengemudi (Satpas) adalah unit pela
 Setiap pengemudi yang hendak mendapatkan SIM harus memiliki kompetensi mengemudi yang dapat diperoleh melalui pendidikan dan pelatihan atau belajar sendiri. Lembaga pendidikan dan pelatihan tersebut harus mendapatkan izin dan terakreditasi oleh pemerintah.
 Sejumlah dokumen yang diperlukan untuk administrasi SIM adalah Kartu Tanda Penduduk asli, surat keterangan sehat jasmani dan rohani, serta formulir pembuatan SIM yang dibayar sesuai tarif Penerimaan Negara Bukan Pajak menurut golongan SIM. Pada 2024, Korlantas juga menerapkan kartu BPJS/JKN sebagai persyaratan administrasi baru. Biaya asuransi senilai Rp30.000,00 terkadang dikenakan, meski keberadaannya tidaklah wajib. Apabila persyaratan administrasi terpenuhi, pendaftar dapat langsung mengikuti ujian tertulis (teori) dan praktik. Jika pendaftar lulus ujian, pendaftar menunggu antrean pengambilan foto biometrik, tanda tangan, dan sidik jari pada SIM hingga akhirnya berhasil tercetak. Untuk pendaftar yang pindah alamat SIM, pendaftar hanya diminta membawa KTP dengan alamat baru di Satpas lokasi tujuan.
 Per 1 Juni 2015, Korlantas Polri juga menyediakan aplikasi permohonan pembuatan dan perpanjangan SIM berbasis daring, tersentralisasi, dan terintegrasi yang disebut dengan OCI. Sistem ini memudahkan masyarakat untuk mengajukan penerbitan SIM baru atau perpanjangan tanpa terikat domisili berdasarkan KTP-nya, serta otomatis terintegrasi dengan basis data kependudukan dan catatan sipil Kemendagri. Dalam perkembangannya, perpanjangan SIM kemudian secara daring dikembangkan hingga muncul Digital Korlantas.
-! Persyaratan tambahan
-! Nilai PNBP
+! rowspan="2" |Persyaratan tambahan
+! colspan="2" |Nilai PNBP
 !Baru
 !Perpanjangan
 ## Ujian SIM

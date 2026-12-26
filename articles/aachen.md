@@ -26,21 +26,21 @@ At the end of 2009, the foreign-born residents of Aachen made up 13.6 percent of
 Aachen is at the western end of the Benrath line that divides High German to the south from the rest of the West Germanic speech area to the north.
 ## City council
 The Aachen city council governs the city alongside the mayor. The most recent city council election was held on 14 September 2025, and the results were as follows:
- Party
+! colspan=2| Party
 ! Votes
 ! Seats
- Valid votes
+! colspan=2| Valid votes
 ! 108,358
 ! 99.4
- Invalid votes
+! colspan=2| Invalid votes
 ! 656
 ! 0.6
- Total
+! colspan=2| Total
 ! 109,014
 ! 100.0
 ! 66
 ! 8
- Electorate/voter turnout
+! colspan=2| Electorate/voter turnout
 ! 185,023
 ! 58.9
 ! 5.5

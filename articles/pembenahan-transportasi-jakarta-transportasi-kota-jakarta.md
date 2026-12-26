@@ -62,6 +62,8 @@ Kondisi ini mengingatkan kepada kritik Jane Jacobs terhadap bangkitan kendaraan 
 
 ## 4. Penerapan Insentif dan Disinsentif Lalu Lintas (Masalah Penegakan Hukum)
 
+kamu milea ya? aku dilan
+wakwkakwkawkwakawkwkwakwakak cuman bercanda
 Selama ini penyelenggaraan transportasi DKI Jakarta kurang menerapkan prinsip insentif dan disinsentif. Kalaupun prinsip ini telah ada dalam praktiknya tidak berjalan secara efektif (dan tidak konsisten).
 Contoh pemberian insentif bagi masyarakat pengguna sarana angkutan umum bus Trans Jakarta dengan adanya jalur khusus bus (bus way). Namun pada saat peak hours terjadi antrian penumpang yang panjang, kondisi beberapa prasarana tidak terawat dan rusak, bahkan tingkat pelanggaran tehadap jalur khusus bus (bus way) tetap tinggi.
 Contoh disinsentif berupa pemberlakuan jalur three in one pada jam-jam tertentu di ruas jalan tertentu. Namun dalam praktiknya terjadi manipulasi dengan kehadiran joki three in one. Bentuk disinsentif lainnya seperti kenaikan harga bahan bakar dan tarif jalan tol juga relatif tidak berpengaruh terhadap tingkat penggunaan kendaraan pribadi.

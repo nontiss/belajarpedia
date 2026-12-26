@@ -16,17 +16,17 @@ Pada saat Perang Tiongkok-Jepang Kedua berlangsung, sebagian besar wilayah provi
 ## Republik Rakyat Tiongkok
 Setelah Republik Rakyat Tiongkok mengambil alih kekuasaan di Tiongkok Daratan pada tahun 1949, pemerintah Republik Tiongkok yang berbasis di Taiwan mempertahankan kedaulatan mereka atas Kepulauan Dachen di pesisir Zhejiang hingga tahun 1955. Pemerintah Republik Tiongkok bahkan mendirikan provinsi tandingan Zhejiang yang berbasis di Kepulauan Dachen. Pada masa Revolusi Kebudayaan (1966–76), Zhejiang turut mengalami kondisi anarki dan perpecahan, kemunduran ekonomi, dan kekurangan pangan. Kebijakan swadaya dan swakarsa yang dicanangkan oleh Mao Zedong berdampak pada kesulitan para petani untuk mencapai target produksi gabah serta ditutupnya perdagangan laut di pelabuhan Ningbo dan Wenzhou. Kebijakan Mao untuk membangun sistem kereta api di Tiongkok juga tidak terlaksana di Zhejiang sehingga moda transportasi di provinsi ini tidak mengalami kemajuan.
 Setelah reformasi ekonomi Tiongkok, Zhejiang menjadi episentrum perkembangan ekonomi kapitalis. Zhejiang merupakan salah satu provinsi terdepan yang mengembangkan berbagai perusahaan swasta dan mengutamakan ekonomi terbuka.
-! Nama
-! Sederhana
-! Pinyin
-! Luas (km 2 )
-! Populasi (2010)
-! Ibu kota
-! Divisi
- Distrik
- County
- County otonom
- Kota
+!! scope="col" rowspan="2" | Nama
+!! scope="col" rowspan="2" | Sederhana
+!! scope="col" rowspan="2" | Pinyin
+!! scope="col" rowspan="2" | Luas (km 2 )
+!! scope="col" rowspan="2" | Populasi (2010)
+!! scope="col" rowspan="2" | Ibu kota
+!! scope="col" colspan="4" | Divisi
+!! scope="col" width="45" | Distrik
+! scope="col" width="45" ! | County
+! scope="col" width="45" ! | County otonom
+! scope="col" width="45" ! | Kota
 ! 330000 !! Zhejiang
 ! 1 !! 330100 !! Hangzhou
 ! 2 !! 330200 !! Ningbo

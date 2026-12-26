@@ -24,9 +24,9 @@ Pada 11 Oktober 2022, perunggu-perunggu Benin dari Museum Seni Afrika Nasional d
 Pada Februari 2020, Smithsonian membuat 2,8 juta objek tersedia secara digital ke publik di bawah Creative Commons Zero Public Domain Dedication, dengan komitmen akan merilis objek lain pada masa depan.
 ## Pusat penelitian
 Smithsonian memiliki delapan pusat penelitian di Washington, D.C.; Front Royal, Virginia; Edgewater, Maryland; Suitland, Maryland; Fort Pierce, Florida; Cambridge, Massachusetts; dan Panama. Sebelumnya merupakan dua entitas yang terpisah, Perpustakaan Smithsonian dan Arsip Smithsonian digabung menjadi satu pusat penelitian pada tahun 2020.
- Pusat penelitian
- Smithsonian Astrophysical Observatory (Observatorium Astrofisika Smithsonian)
- Smithsonian Tropical Research Institute (Institut Penelitian Tropis Smithsonian)
+!scope="col"| Pusat penelitian
+!scope="row"| Smithsonian Astrophysical Observatory (Observatorium Astrofisika Smithsonian)
+!scope="row"| Smithsonian Tropical Research Institute (Institut Penelitian Tropis Smithsonian)
 Majalah tersebut dipublikasi dengan cetakan Smithsonian Institution Press, Smithsonian Books, dan Smithsonian Institution Scholarly Press.
 ## Penghargaan
 Institusi Smithsonian menganugerahkan beberapa medali penghargaan untuk mengakui dan mendukung pekerjaan-pekerjaan yang berjasa.

@@ -14,59 +14,59 @@ Snipes mulai berlatih di Seni bela diri ketika dia berumur 12 tahun. Dia memilik
 Snipes telah menikah dua kali, pertama dengan April Snipes (née Dubois), dengan siapa dia memiliki seorang putra Jelani, yang memiliki peran cameo di Snipes' film tahun 1990 Mo' Better Blues . Pada tahun 2003, Snipes menikah dengan pelukis Nakyung "Nikki" Park, dengan siapa dia memiliki empat anak.
 Snipes, yang dibesarkan sebagai seorang Kristen, masuk Islam pada tahun 1978 tetapi meninggalkan Islam pada tahun 1988. Selama wawancara tahun 1991, Snipes mengatakan "Islam membuat saya lebih sadar akan apa yang telah dicapai orang Afrika, harga diri saya, dan memberi saya harga diri".
 Apartemen Snipes di New York City dihancurkan oleh collapse dari World Trade Center's Twin Towers selama Serangan 11 September 2001. Dia berada di Pantai Barat pada saat itu.
- 1989
- 1990
- 1990
- 1991
- 1991
- 1992
- 1992
- 1992
- 1993
- 1993
- 1993
- 1993
- 1994
- 1995
- 1995
- 1995
- 1996
- 1996
- 1997
- 1997
- 1998
- 1998
- 1998
- 1998
- 1999
- 2000
- 2002
- 2002
- 2002
- 2002
- 2004
- 2004
- 2005
- 2005
- 2005
- 2006
- 2006
- 2007
- 2008
- 2009
- 2011
- 2012
- 2012
- 2014
- 2015
- 2017
- 2017
- 2019
- 2020
- 2021
- 2023
- 2024
- 2025
+! scope=row| 1989
+! scope=row| 1990
+! scope=row| 1990
+! scope=row| 1991
+! scope=row| 1991
+! scope=row | 1992
+! scope=row | 1992
+! scope=row | 1992
+! scope=row | 1993
+! scope=row | 1993
+! scope=row | 1993
+! scope=row | 1993
+! scope=row | 1994
+! scope=row | 1995
+! scope=row | 1995
+! scope=row | 1995
+! scope=row | 1996
+! scope=row | 1996
+! scope=row | 1997
+! scope=row | 1997
+! scope=row | 1998
+! scope=row | 1998
+! scope=row | 1998
+! scope=row | 1998
+! scope=row | 1999
+! scope=row | 2000
+! scope=row | 2002
+! scope=row | 2002
+! scope=row | 2002
+! scope=row | 2002
+! scope=row | 2004
+! scope=row | 2004
+! scope=row | 2005
+! scope=row | 2005
+! scope=row | 2005
+! scope=row | 2006
+! scope=row | 2006
+! scope=row| 2007
+! scope=row | 2008
+! scope=row| 2009
+! scope=row | 2011
+! scope=row | 2012
+! scope=row | 2012
+! scope="row" | 2014
+! scope=row | 2015
+! scope=row | 2017
+! scope=row | 2017
+! scope=row| 2019
+! scope=row| 2020
+! scope=row| 2021
+! scope=row| 2023
+! scope=row| 2024
+! scope=row| 2025
 ## Penghargaan
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Wesley_Snipes

@@ -12,10 +12,10 @@ Menak Sopal kemudian berangkat ke rumah Mbok Rondo Krandon yang memiliki gajah p
 ## Geografi
 Trenggalek adalah pusat Kabupaten Trenggalek yang terletak di sebelah tengah-utara, dilalui jalan nasional penghubung Tulungagung dengan Ponorogo dan Pacitan. Kecamatan Trenggalek terletak di sebuah lembah yang subur dan dikelilingi perbukitan hijau seperti Bukit Sinawang di utara dan Bukit Orak Arik di selatan. Kecamatan ini dilalui berbagai sungai seperti Sungai Bagong yang mengalir dari utara dan dibendung oleh Dam Bagong, serta Sungai Ngasinan yang mengalir dari selatan dan merupakan sungai terpanjang di Kabupaten Trenggalek.
 ## Daftar kelurahan
- No.
- Nama Desa
- Nama Dusun / Dukuh / Lingkungan
-style="width:5%"|Ref
+! style="width:1%; text-align=center" | No.
+! style="width:8%" | Nama Desa
+! style="width:25%" | Nama Dusun / Dukuh / Lingkungan
+! class="unsortable" style="width:5%"|Ref
 ## Penginapan
 - Hotel Bukit Jaas Permai
 - Hotel Hayam Wuruk

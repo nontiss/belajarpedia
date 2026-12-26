@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model Markov tersembunyi - BelajarPedia</title>
+<meta name="description" content="Model Markov Tersembunyi atau lebih dikenal sebagai Hidden Markov Model ( HMM ) adalah sebuah model statistik dari sebuah sistem yang diasumsikan sebuah Proses Markov dengan parameter yang tak diketahui, dan tantangannya adalah menentukan p">
+<meta property="og:description" content="Model Markov Tersembunyi atau lebih dikenal sebagai Hidden Markov Model ( HMM ) adalah sebuah model statistik dari sebuah sistem yang diasumsikan sebuah Proses Markov dengan parameter yang tak diketahui, dan tantangannya adalah menentukan p">
+<meta property="og:title" content="Model Markov tersembunyi - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/model-markov-tersembunyi.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/model-markov-tersembunyi.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">Model Markov Tersembunyi atau lebih dikenal sebagai Hidden Markov Model ( HMM ) adalah sebuah model statistik dari sebuah sistem yang diasumsikan sebuah Proses Markov dengan parameter yang tak diketahui, dan tantangannya adalah menentukan p</p><p>Model Markov Tersembunyi atau lebih dikenal sebagai Hidden Markov Model ( HMM ) adalah sebuah model statistik dari sebuah sistem yang diasumsikan sebuah Proses Markov dengan parameter yang tak diketahui, dan tantangannya adalah menentukan parameter-parameter tersembunyi (state) dari parameter-parameter yang dapat diamati (observer). Parameter-parameter yang ditentukan kemudian dapat digunakan untuk analisis yang lebih jauh, misalnya untuk aplikasi Pattern Recognition. Sebuah HMM dapat dianggap 4, sebuah Bayesian Network dinamis yang paling sederhana.</p>
+<p>Pada model Markov umum (Vanilla/Visible Markov Model), state-nya langsung dapat diamati, oleh karena itu probabilitas transisi state menjadi satu-satunya parameter. Di dalam Model Markov yang tersembunyi, state-nya tidak dapat diamati secara langsung, akan tetapi yang dapat diamati adalah variabel-variabel yatng terpengaruh oleh state. Setiap state memiliki distribusi probabilitas atas token-token output yang mungkin muncul. Oleh karena itu rangkaian token yang dihasilkan oleh HMM memberikan sebagian informasi tentang sekuens state-state.</p>
+<p>Hidden Markov Model sangat populer diaplikasikan di bidang speech recognition dan bioinformatics.</p>
+<h2>Arsitektur</h2>
+<p>Diagram di atas menggambarkan arsitektur umum tentang HMM. Masing-masing bentuk oval menggambarkan sebuah variabel acak (random variable) yang berisikan nilai. Variabel Acak x(t) berisikan nilai sebuah variabel tersembunyi pada saat t. variabel acak y(t) berisikan nilai sebuah variabel yang dapat diamati (tidak tersembunyi) pada saat t. Anak panah menunjukkan ketergantungan kondisional. Dari diagram, jelas kiranya bahwa nilai x(t) hanya bergantung pada nilai x(t-1). Selain itu, nilai y(t) hanya bergantung pada x(t).</p>
+<h2>Probabilitas Barisan (Sequence) yang Teramati</h2>
+<p>Probabilitas mengamati barisan Y = y(0), y(1), ..., y(L-1), dengan panjang barisan L diberikan oleh persamaan:</p>
+<p>Di mana penjumlahannya meliputi seluruh node tersembunyi (hidden) pada barisan X = x(0), x(1), ..., x(L-1). Perhitungan kasar (brute force) P(Y) termasuk intractable untuk masalah-masalah di dunia nyata, karena jumlah hidden node yang sangat besar (pada umumnya). Akan tetapi, perhitungan nya dapat sangat dipercepat menggunakan algoritme dynamic programming yang dinamai forward algorithm.</p>
+<h2>Penggunaan Hidden Markov Model</h2>
+<p>Ada tiga masalah utama yang dapat diselesaikan HMM</p>
+<ul><li>Diberikan parameter dari model, hitunglah probabilitas output berupa suatu barisan tertentu. Masalah ini diselesaikan oleh forward algorithm.</li><li>Diberikan parameter dari model, carilah barisan state tersembunyi yang paling mungkin menghasilkan output barisan tertentu (yang diberikan). Masalah ini diselesaikan oleh algoritma Viterbi.</li><li>Diberikan sebuah barisan output atau himpunan barisan sepertinya, maka temukan himpunan transisi state yang paling mungkin beserta probabilitas outputnya. Dengan kata lain, latihlah parameter HMM jika diberikan dataset barisan-barisan tertentu. Masalah ini diselesaikan oleh algoritma Baum-Welch</li></ul>
+<h2>Sebuah Contoh Konkret</h2>
+<p>Misalkan Anda memiliki seorang kawan yang tinggal di tempat yang jauh, dan Anda selalu berbicara dengannya setiap hari lewat telepon, tentang apa yang dia lakukan pada hari tersebut. Kawan Anda hanya tertarik pada tiga macam aktivitas: berjalan di taman, berbelanja, dan membersihkan apartemen. Pilihan atas apa yang hendak dia lakukan hanya ditentukan berdasarkan cuaca pada hari tersebut. Anda tidak memiliki informasi yang sahih tentang cuaca di tempat kawan Anda, tapi Anda tahu kecenderungannya secara umum. Berdasarkan apa yang dia ungkapkan setiap hari, Anda mencoba menebak seperti apa cuaca di sana.</p>
+<p>Anda mengasumsikan bahwa cuaca bergerak sebagai sebuah Rantai Markov diskret. Ada dua macam state: &quot;Hujan&quot; dan &quot;Cerah&quot;, tetapi Anda tidak dapat mengamatinya secara langsung (dengan kata lain, state ini tersembunyi dari Anda). Pada setiap harinya, ada peluang tertentu bahwa kawan Anda melakukan satu dari tiga aktivitas ini (bergantung dari cuaca di tempatnya): &quot;jalan-jalan&quot;/&#x27;walk&#x27;, &quot;berbelanja&quot;/&#x27;shop&#x27;, atau &quot;membersihkan&quot;/&#x27;clean&#x27;. Pengamatan di sini adalah penyampaian informasi aktivitas yang dilakukan kawan Anda. Keseluruhan sistem dapat dianggap sebagai sebuah Hidden Markov Model (HMM).</p>
+<p>Anggaplah Anda tahu kecenderungan cuaca di daerah kawan tersebut, dan kecenderungan apa yang kawan Anda lakukan (secara rata-rata). Dengan kata lain, parameter-parameter dari HMM sudah diketahui. Anda bisa menuliskannya di dalam bahasa pemrograman Python:</p>
+<p>states = (&#x27;Rainy&#x27;, &#x27;Sunny&#x27;)</p>
+<p>observations = (&#x27;walk&#x27;, &#x27;shop&#x27;, &#x27;clean&#x27;)</p>
+<p>start_probability = {&#x27;Rainy&#x27;: 0.6, &#x27;Sunny&#x27;: 0.4}</p>
+<p>transition_probability = {</p>
+<p>&#x27;Rainy&#x27;: {&#x27;Rainy&#x27;: 0.7, &#x27;Sunny&#x27;: 0.3},</p>
+<p>&#x27;Sunny&#x27;: {&#x27;Rainy&#x27;: 0.4, &#x27;Sunny&#x27;: 0.6},</p>
+<p>emission_probability = {</p>
+<p>&#x27;Rainy&#x27;: {&#x27;walk&#x27;: 0.1, &#x27;shop&#x27;: 0.4, &#x27;clean&#x27;: 0.5},</p>
+<p>&#x27;Sunny&#x27;: {&#x27;walk&#x27;: 0.6, &#x27;shop&#x27;: 0.3, &#x27;clean&#x27;: 0.1},</p>
+<p>Dalam penggalan kode di atas, start_probability mewakili ketidakpastian tentang state mana HMM berada ketika kawan Anda menelfon untuk pertamakali. (Yang Anda ketahui hanyalah kecenderungan untuk hujan). Distribusi Peluang yang digunakan di sini bukanlah yang setimbang, yang (merujuk pada peluang transisi) kira-kira {&#x27;Rainy&#x27;:0.571, &#x27;Sunny&#x27;:0.429}. transition_probability menggambarkan perubahan cuaca di rantai Markov yang dipakai. Dalam contoh ini, hanya 30% peluang bahwa besok akan cerah jika hari ini hujan. emmision_probability menggambarkan seberapa mungkin kawan Anda melakukan aktivitas tertentu pada satu harinya. Jika hari hujan, maka ada 50% peluang bahwa dia sedang membersihkan apartemennya; jika hari cerah, ada 60% peluang bahwa dia ada di luar untuk berjalan-jalan.</p>
+<h2>Aplikasi dari Hidden Markov Model</h2>
+<ul><li>speech recognition atau optical character recognition</li><li>machine translation</li><li>bioinformatika dan genomik</li><li>prediksi daerah produsen protein dalam barisan genome</li><li>pemodelan famili DNA terkait atau barisan protein</li><li>prediksi elemen struktur sekunder dari barisan protein primer</li></ul>
+<p>Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Model_Markov_tersembunyi</p>
+</main>
+</body>
+</html>

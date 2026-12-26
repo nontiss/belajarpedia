@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Format bilangan komputer - BelajarPedia</title>
+<meta name="description" content="Di dalam dunia komputer, terdapat empat format bilangan , yaitu bilangan biner, oktal, desimal dan heksadesimal. Bilangan biner atau binary digit (bit) adalah bilangan yang terdiri dari 1 dan 0.">
+<meta property="og:description" content="Di dalam dunia komputer, terdapat empat format bilangan , yaitu bilangan biner, oktal, desimal dan heksadesimal. Bilangan biner atau binary digit (bit) adalah bilangan yang terdiri dari 1 dan 0.">
+<meta property="og:title" content="Format bilangan komputer - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/format-bilangan-komputer.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/format-bilangan-komputer.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">Di dalam dunia komputer, terdapat empat format bilangan , yaitu bilangan biner, oktal, desimal dan heksadesimal. Bilangan biner atau binary digit (bit) adalah bilangan yang terdiri dari 1 dan 0.</p><p>Di dalam dunia komputer, terdapat empat format bilangan , yaitu bilangan biner, oktal, desimal dan heksadesimal. Bilangan biner atau binary digit (bit) adalah bilangan yang terdiri dari 1 dan 0. Bilangan oktal terdiri dari 0,1,2,3,4,5,6 dan 7. Sedangkan bilangan desimal terdiri dari 0, 1, 2, 3, 4, 5, 6, 7, 8 dan 9. Dan bilangan heksadesimal terdiri dari 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E dan F.</p>
+<h2>Konversi antarbasis bilangan</h2>
+<p>Bahasa komputer baik biner, oktal, desimal dan heksadesimal saling berkaitan satu sama lain. Untuk menjadikan basis bilangan tertentu menjadi bilangan dengan basis yang lain digunakanlah konversi bilangan.</p>
+<p>Konversi dari desimal ke non-desimal, hanya mencari sisa pembagiannya saja. Dan konversi dari non-desimal ke desimal adalah:</p>
+<ul><li>Mengalikan bilangan dengan angka basis bilangannya.</li><li>Setiap angka yang bernilai satuan, dihitung dengan pangkat NOL (0). Digit puluhan, dengan pangkat SATU (1), begitu pula dengan digit ratusan, ribuan, dan seterusnya. Nilai pangkat selalu bertambah satu point.</li></ul>
+<h2>Konversi biner ke oktal</h2>
+<p>Metode ini dilakukan dengan cara membagi digit biner tersebut kedalam tiga digit dari kanan (dari digit angka paling belakang). Dengan kata lain pengelompokkannya berdasarkan 3 bit saja.</p>
+<p>contoh soal:</p>
+<p>1010 (2) = ...... (8)</p>
+<p>? Solusi:</p>
+<p>Ambil tiga digit terbelakang dahulu.</p>
+<p>010 (2) = 2 (8)</p>
+<p>Sedangkan sisa satu digit terakhir, tetap bernilai 1 .</p>
+<p>Hasil akhirnya adalah: 12 . Mengapa hasilnya bukan 21? Karena sisa satu digit terakhir yang harus ditulis dulu.</p>
+<h2>Konversi biner ke heksadesimal</h2>
+<p>Metode konversinya hampir sama dengan Biner ke Oktal. Namun pengelompokkannya sejumlah 4 bit. Empat kelompok bit paling kanan adalah posisi satuan, empat bit kedua dari kanan adalah puluhan, dan seterusnya.</p>
+<p>Contoh:</p>
+<p>11100011 (2) = ...... (16)</p>
+<p>Solusi:</p>
+<p>kelompok bit paling kanan: 0011 = 3</p>
+<p>kelompok bit berikutnya: 1110 = E</p>
+<p>. Hasil konversinya adalah: E3 (16) . Digit heksadesimal yang ditulis dulu.</p>
+<h2>Konversi biner ke desimal</h2>
+<p>Cara atau metode ini sedikit berbeda.</p>
+<p>Contoh: 11,10 (2) = ...... (10)</p>
+<p>diuraikan menjadi:</p>
+<p>(1x2 3 )+(1x2 2 )+(1x2 1 )+(0x2 0 ) = 8+ 4 + 2 + 0 =14</p>
+<p>Angka 2 dalam perkalian adalah basis biner -nya. Sedangkan pangkat yang berurut, menandakan pangkat 0 adalah satuan, pangkat 1 adalah puluhan, dan seterusnya.</p>
+<p>Konversikan bilangan dibawah ini:</p>
+<p>Dari biner ke desimal :</p>
+<p>a. 11000000</p>
+<p>b. 10110001</p>
+<p>Dari oktal ke desimal :</p>
+<p>a. 1325100000</p>
+<h2>Konversi oktal ke biner</h2>
+<p>Sebenarnya, untuk konversi basis ini, haruslah sedikit menghafal tabel konversi utama yang berada di halaman atas. Namun dapat dipelajari dengan mudah. Dan ambillah tiga biner saja.</p>
+<p>Contoh:</p>
+<p>523 (8) = ...... (2)</p>
+<p>Solusi:</p>
+<p>Dengan melihat tabel utama, didapat hasilnya adalah:</p>
+<p>3 = 011</p>
+<p>2 = 010</p>
+<p>5 = 101</p>
+<p>Pengurutan bilangan masih berdasarkan posisi satuan, puluhan dan ratusan.</p>
+<p>Hasil: 101010011 (2)</p>
+<h2>Konversi heksadesimal ke biner</h2>
+<p>Metode dan caranya hampir serupa dengan konversi Oktal ke Biner. Hanya pengelompokkannya sebanyak dua bit. Seperti pada tabel utama.</p>
+<p>Contoh:</p>
+<p>2A (16) = ...... (2)</p>
+<p>Solusi:</p>
+<ul><li>A = 1010,</li><li>2 = 0010</li></ul>
+<p>caranya:</p>
+<p>A=10</p>
+<ul><li>10:2=5(0)--&gt;sisa</li><li>5:2=2(1)</li><li>2:2=1(0)</li><li>1:2=0(1)</li></ul>
+<p>ditulis dari hasil akhir</p>
+<p>hasil:1010</p>
+<ul><li>2:2=1(0)--&gt;sisa</li><li>1:2=0(1)</li></ul>
+<p>ditulis dari hasil akhir</p>
+<p>hasil:010</p>
+<p>jadi hasil dan penulisannya 0101010 sebagai catatan angka 0 diawal tidak perlu ditulis.</p>
+<h2>Konversi desimal ke heksadesimal</h2>
+<p>Ada cara dan metodenya, namun bagi sebagian orang masih terbilang membingungkan. Cara termudah adalah, konversikan dahulu dari desimal ke biner, lalu konversikan dari biner ke heksadesimal.</p>
+<p>Contoh:</p>
+<p>75 (10) = ...... (16)</p>
+<p>Solusi:</p>
+<p>75 dibagi 16 = 4 sisa 11 (11 = B).</p>
+<p>Dan hasil konversinya: 4c (16)</p>
+<h2>Konversi heksadesimal ke desimal</h2>
+<p>Caranya hampir sama seperti konversi dari biner ke desimal. Namun, bilangan basisnya adalah 16.</p>
+<p>Contoh:</p>
+<p>4B (16) = ...... (10)</p>
+<p>Solusi:</p>
+<p>Dengan patokan pada tabel diatas, B dapat ditulis dengan nilai &quot; 11 &quot;.</p>
+<p>(4x16 1 )+(11x16 0 ) = 64 + 11 = 75 (10)</p>
+<h2>Konversi desimal ke oktal</h2>
+<p>Caranya hampir sama dengan konversi desimal ke heksadesimal.</p>
+<p>Contoh:</p>
+<p>25 (10) = ...... (8)</p>
+<p>Solusi:</p>
+<p>25 dibagi 8 = 3 sisa 1 .</p>
+<p>Hasilnya dapat ditulis: 31 (8)</p>
+<p>25: 8 sisa 1</p>
+<p>3 -------- 3</p>
+<p>hasilnya adalah 31</p>
+<h2>Konversi oktal ke desimal</h2>
+<p>Metodenya hampir sama dengan konversi heksadesimal ke desimal. Dapat diikuti dengan contoh di bawah ini:</p>
+<p>31 (8) = ...... (10)</p>
+<p>Solusi:</p>
+<p>(3x8 1 )+(1x8 0 ) = 24 + 1 = 25 (10)</p>
+<p>Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Format_bilangan_komputer</p>
+</main>
+</body>
+</html>

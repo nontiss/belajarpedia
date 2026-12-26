@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C programming/Memory management - BelajarPedia</title>
+<meta name="description" content="In C, you have already considered creating variables for use in the program. You have created some arrays for use, but you may have already noticed some limitations:">
+<meta property="og:description" content="In C, you have already considered creating variables for use in the program. You have created some arrays for use, but you may have already noticed some limitations:">
+<meta property="og:title" content="C programming/Memory management - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/c-programming-memory-management.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/c-programming-memory-management.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">In C, you have already considered creating variables for use in the program. You have created some arrays for use, but you may have already noticed some limitations:</p><p>In C, you have already considered creating variables for use in the program. You have created some arrays for use, but you may have already noticed some limitations:</p>
+<ul><li>the size of the array must be known beforehand</li><li>the size of the array cannot be changed in the duration of your program</li></ul>
+<p>Dynamic memory allocation in C is a way of circumventing these problems.</p>
+<h2>The malloc function</h2>
+<p>See also: ../stdlib.h/malloc.</p>
+<p>The standard C function malloc is the means of implementing dynamic memory allocation. It is defined in stdlib.h or malloc.h, depending on what operating system you may be using. Malloc.h contains only the definitions for the memory allocation functions and not the rest of the other functions defined in stdlib.h. Usually you will not need to be so specific in your program, and if both are supported, you should use , since that is ANSI C, and what we will use here.</p>
+<p>The corresponding call to release allocated memory back to the operating system is free .</p>
+<p>When dynamically allocated memory is no longer needed, free should be called to release it back to the memory pool. Overwriting a pointer that points to dynamically allocated memory can result in that data becoming inaccessible. If this happens frequently, eventually the operating system will no longer be able to allocate more memory for the process. Once the process exits, the operating system is able to free all dynamically allocated memory associated with the process.</p>
+<p>Let&#x27;s look at how dynamic memory allocation can be used for arrays.</p>
+<p>Normally when we wish to create an array we use a declaration such as</p>
+<p>Recall array can be considered a pointer which we use as an array. We specify the length of this array is 10 int s. After array , nine other integers have space to be stored consecutively.</p>
+<p>Sometimes it is not known at the time the program is written how much memory will be needed for some data; for example, when it depends upon user input. In this case we would want to dynamically allocate required memory after the program has started executing.</p>
+<p>To do this we only need to declare a pointer, and invoke malloc when we wish to make space for the elements in our array, or , we can tell malloc to make space when we first initialize the array. Either way is acceptable and useful.</p>
+<p>We also need to know how much an int takes up in memory in order to make room for it; fortunately this is not difficult, we can use C&#x27;s builtin sizeof operator. For example, if sizeof(int) yields 4, then one int takes up 4 bytes. Naturally, 2*sizeof(int) is how much memory we need for 2 int s, and so on.</p>
+<p>So how do we malloc an array of ten int s like before? If we wish to declare and make room in one hit, we can simply say</p>
+<p>We only need to declare the pointer; malloc gives us some space to store the 10 int s, and returns the pointer to the first element, which is assigned to that pointer.</p>
+<p>Important note! malloc does not initialize the array; this means that the array may contain random or unexpected values! Like creating arrays without dynamic allocation, the programmer must initialize the array with sensible values before using it. Make sure you do so, too. ( See later the function memset for a simple method. )</p>
+<p>It is not necessary to immediately call malloc after declaring a pointer for the allocated memory.</p>
+<p>Often a number of statements exist between the declaration and the call to malloc , as follows:</p>
+<p>A more practical example of dynamic memory allocation would be the following: Given an array of 10 integers, remove all duplicate elements from the array, and create a new array without duplicate elements (a set). A simple algorithm to remove duplicate elements: Because the length of our new array depends on the input, it must be dynamically allocated: The above array will currently contain unexpected values, so we must use memcpy to set our dynamically allocated memory block to the new values:</p>
+<p>Some security researchers recommend always using calloc(x,y) rather than malloc(x*y), for 2 reasons:</p>
+<ul><li>Many implementations of calloc() carefully check the x and y arguments and return NULL if &quot;x*y&quot; could overflow. Using malloc(x*y), the multiplication &quot;x*y&quot; can overflow to 0 or some other too-small number, usually leading to buffer overflow.</li><li>calloc ensures that the buffer is completely empty of sensitive information, avoiding some kinds of security bugs (but, unfortunately, this would not have prevented the Heartbleed bug).</li></ul>
+<h2>Error checking</h2>
+<p>When we want to use malloc , we have to be mindful that the pool of memory available to the programmer is finite . Even if a modern PC will have at least an entire gigabyte of memory, it is still possible and conceivable to run out of it! In this case, malloc will return NULL . In order to stop the program crashing from having no more memory to use, one should always check that malloc has not returned NULL before attempting to use the memory; we can do this by</p>
+<p>Of course, suddenly quitting as in the above example is not always appropriate, and depends on the problem you are trying to solve and the architecture you are programming for. For example, if the program is a small, non critical application that&#x27;s running on a desktop quitting may be appropriate. However if the program is some type of editor running on a desktop, you may want to give the operator the option of saving their tediously entered information instead of just exiting the program. A memory allocation failure in an embedded processor, such as might be in a washing machine, could cause an automatic reset of the machine. For this reason, many embedded systems designers avoid dynamic memory allocation altogether.</p>
+<h2>The calloc function</h2>
+<p>The calloc function allocates space for an array of items and initializes the memory to zeros. The call mArray = calloc( count, sizeof(struct V)) allocates count objects, each of whose size is sufficient to contain an instance of the structure struct V . The space is initialized to all bits zero. The function returns either a pointer to the allocated memory or, if the allocation fails, NULL .</p>
+<h2>The realloc function</h2>
+<p>The realloc function changes the size of the object pointed to by ptr to the size specified by size . The contents of the object shall be unchanged up to the lesser of the new and old sizes. If the new size is larger, the value of the newly allocated portion of the object is indeterminate. If ptr is a null pointer, the realloc function behaves like the malloc function for the specified size. Otherwise, if ptr does not match a pointer earlier returned by the calloc , malloc , or realloc function, or if the space has been deallocated by a call to the free or realloc function, the behavior is undefined. If the space cannot be allocated, the object pointed to by ptr is unchanged. If size is zero and ptr is not a null pointer, the object pointed to is freed. The realloc function returns either a null pointer or a pointer to the possibly moved allocated object.</p>
+<h2>The free function</h2>
+<p>Memory that has been allocated using malloc , realloc , or calloc must be released back to the system memory pool once it is no longer needed. This is done to avoid perpetually allocating more and more memory, which could result in an eventual memory allocation failure. Memory that is not released with free is however released when the current program terminates on most operating systems. Calls to free are as in the following example.</p>
+<h2>free with recursive data structures</h2>
+<p>It should be noted that free is neither intelligent nor recursive. The following code that depends on the recursive application of free to the internal variables of a struct does not work.</p>
+<p>The statement &quot; free(temp); &quot; will not free temp-&gt;left , causing a memory leak. The correct way is to define a function that frees every node in the data structure:</p>
+<p>Because C does not have a garbage collector, C programmers are responsible for making sure there is a free() exactly once for each time there is a malloc() .</p>
+<p>If a tree has been allocated one node at a time, then it needs to be freed one node at a time.</p>
+<h2>Don&#x27;t free undefined pointers</h2>
+<p>Furthermore, using free when the pointer in question was never allocated in the first place often crashes or leads to mysterious bugs further along.</p>
+<p>To avoid this problem, always initialize pointers when they are declared.</p>
+<p>Either use malloc at the point they are declared (as in most examples in this chapter), or set them to NULL when they are declared (as in the &quot;delayed allocation&quot; example in this chapter).</p>
+<h2>Write constructor/destructor functions</h2>
+<p>One way to get memory initialization and destruction right is to imitate object-oriented programming. In this paradigm, objects are constructed after raw memory is allocated for them, live their lives, and when it is time for them to be destructed, a special function called a destructor destroys the object&#x27;s innards before the object itself is destroyed.</p>
+<p>For example:</p>
+<p>Sumber: Wikibooks Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikibooks.org/wiki/C_programming/Memory_management</p>
+</main>
+</body>
+</html>

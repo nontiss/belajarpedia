@@ -1,7 +1,7 @@
 ---
 title: Peter Glenday Letter 1817-12-25
 category: Buku terbuka (Inggris)
-summary: To Mr James Glenday, care of Alexander Potter, Esquire, Green Cloth Mercht., Forfar, North Brittan.
+summary: To Mr James Glenday, care of Alexander Potter, Esquire, Green Cloth Mercht., Forfar, North Brittan.==
 tags: the charles henry gauss family papers, peter, glenday, letter
 ---
 

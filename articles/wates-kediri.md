@@ -13,10 +13,10 @@ Secara geografis, Wates terletak di dataran rendah dengan lahan yang didominasi 
 Asal-usul nama Wates tidak lepas dari cerita asal-usul Gunung Kelud, yaitu pengkhianatan cinta seorang Putri dari Kerajaan Kediri bernama Dewi Kilisuci terhadap Lembu Suro, yang berakhir dengan sumpah Lembu Sora sebelum mati terkubur di sumur yang digalinya saat mengikuti sayembara Dewi Kilisuci. Isi sumpah tersebut adalah "Ó Yo, wong Kediri mbesuk bakal pethuk piwalesku sing makaping kaping yoiku. Kediri bakal dadi kali, Blitar dadi latar, Tulungagung bakal dadi Kedung ". Artinya: O Ya, orang Kediri besok akan mendapatkan balasanku yang sangat besar, Kediri akan menjadi sungai, Blitar akan jadi halaman (tanah yang rata dari bangunan akibat tersapu bencana Gunung Kelud) dan Tulungagung akan menjadi Danau. Untuk mengantisipasi hal itu, Dewi Kilisuci menetapkan hutan di bagian barat Gunung Kelud sebagai "wates" (batas), agar jiakalau Gunung Kelud meletus lavanya tidak sampai atau mengalir ke Kerajaan Kediri. Daerah batas tersebut setelah dihuni oleh masyarakat saat ini, dinamakan Wates yang artinya batas.
 ## Daftar desa dan dusun
 Kecamatan Wates terdiri dari 18 desa. Desa-desa tersebut dibagi menjadi beberapa dusun atau dukuh, yakni sebagai berikut:
- No.
- Nama Desa
- Nama Dusun atau Dukuh
-style="width:5%"|Ref
+! style="width:1%; text-align=center" | No.
+! style="width:8%" | Nama Desa
+! style="width:25%" | Nama Dusun atau Dukuh
+! class="unsortable" style="width:5%"|Ref
 - Sentra peternakan babi dan sate babi Desa Segaran
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Wates,_Kediri

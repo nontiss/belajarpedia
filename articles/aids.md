@@ -62,15 +62,15 @@ Terdapat dua definisi tentang AIDS, yang keduanya dikeluarkan oleh Centers for D
 ## Tes HIV
 Banyak orang tidak menyadari bahwa mereka terinfeksi virus HIV. Kurang dari 1% penduduk perkotaan di Afrika yang aktif secara seksual telah menjalani tes HIV, dan persentasenya bahkan lebih sedikit lagi di pedesaan. Selain itu, hanya 0,5% wanita mengandung di perkotaan yang mendatangi fasilitas kesehatan umum memperoleh bimbingan tentang AIDS, menjalani pemeriksaan, atau menerima hasil tes mereka. Angka ini bahkan lebih kecil lagi di fasilitas kesehatan umum pedesaan.
 ## Pencegahan
-abbr="Rute" | Rute paparan
-abbr="Infeksi" | Perkiraan infeksi per 10.000 paparan dengan sumber yang terinfeksi
- Transfusi darah
- Persalinan
- Penggunaan jarum suntik bersama-sama
- Hubungan seks anal reseptif *
- Jarum pada kulit
- Hubungan seksual reseptif *
- Hubungan seks anal insertif *
+! style="width: 100px" abbr="Rute" | Rute paparan
+! style="width: 130px" abbr="Infeksi" | Perkiraan infeksi per 10.000 paparan dengan sumber yang terinfeksi
+! style="text-align:left"| Transfusi darah
+! style="text-align:left"| Persalinan
+! style="text-align:left"| Penggunaan jarum suntik bersama-sama
+! style="text-align:left"| Hubungan seks anal reseptif *
+! style="text-align:left"| Jarum pada kulit
+! style="text-align:left"| Hubungan seksual reseptif *
+! style="text-align:left"| Hubungan seks anal insertif *
 ## Hubungan seksual
 Mayoritas infeksi HIV berasal dari hubungan seksual tanpa pelindung antarindividu yang salah satunya terkena HIV, serta ketidaksesuaian jenis kelamin hubungan seksual. Hubungan homoseksual di Amerika, Gaëtan Dugas dijuluki ataupun dituding sebagai penderita pertama atau Patient Zero dengan gejala AIDS. AIDS dikabarkan menginfeksi dan menewaskan 5 orang homoseksual dengan masalah paru-paru pada tahun 1981. Kemudian pada abad 21, homoseksual merupakan modus utama dan mayoritas infeksi, dengan penularan lebih tinggi 2 sampai 3 kali lipat angka penularan heteroseksual serta di Indonesia.
 Selama hubungan seksual, hanya kondom pria atau kondom wanita yang dapat mengurangi kemungkinan terinfeksi HIV dan penyakit seksual lainnya serta kemungkinan hamil. Bukti terbaik saat ini menunjukan bahwa penggunaan kondom yang lazim mengurangi risiko penularan HIV sampai kira-kira 80% dalam jangka panjang, walaupun manfaat ini lebih besar jika kondom digunakan dengan benar dalam setiap kesempatan.

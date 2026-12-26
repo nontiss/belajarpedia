@@ -19,14 +19,14 @@ Ljungberg disponsori oleh perusahaan pakaian olahraga Nike dan muncul dalam ikla
 Ljungberg, yang jarang membicarakan kehidupan pribadinya di media, menikahi kekasih lamanya Natalie Foster, yang ia temui pada tahun 2007, pada tanggal 9 Juni 2014 dalam sebuah upacara di depan Museum Sejarah Alam. Putri seorang eksekutif bisnis, Foster adalah penggemar rival lokal Arsenal Tottenham Hotspur. Mereka memiliki dua anak.
 Ljungberg adalah Duta Global untuk Grassroot Soccer, sebuah organisasi kesehatan remaja yang memanfaatkan kekuatan sepak bola untuk membekali kaum muda dengan informasi, layanan, dan bimbingan yang menyelamatkan jiwa yang mereka butuhkan untuk menjalani hidup yang lebih sehat.
 ## Statistik karier
-!Klub
-!Musim
-!Liga
-!Piala nasional
-!Piala liga
-!Kontinental
-!Lainnya
-!Total
+!rowspan="2"|Klub
+!rowspan="2"|Musim
+!colspan="3"|Liga
+!colspan="2"|Piala nasional
+!colspan="2"|Piala liga
+!colspan="2"|Kontinental
+!colspan="2"|Lainnya
+!colspan="2"|Total
 !Divisi!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol
 - Allsvenskan: 1997
 Arsenal

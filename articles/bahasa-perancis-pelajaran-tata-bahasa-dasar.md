@@ -15,19 +15,19 @@ Bahasa Perancis memiliki banyak sekali perkeculian dalam hal tata bahasa ini. Ke
 - un livre (m) berarti sebuah buku, tapi une livre (f) berarti satu pon
 - la foi berarti sebuah kepercayaan, tapi le foie berarti liver.
 Berikut beberapa contoh tambahan:
- Maskulin
- Feminim
- Akhiran yang umumnya dipakai untuk kata kerja maskulin:
+! colspan=2 | Maskulin
+! colspan=2 | Feminim
+! colspan=3 | Akhiran yang umumnya dipakai untuk kata kerja maskulin:
 ! -age
 ! -r
 ! -t
 ! -isme
- Akhiran yang umumnya dipakai untuk kata kerja feminim:
+! colspan=3 | Akhiran yang umumnya dipakai untuk kata kerja feminim:
 ! -ie
 ! -ion
 ! -ite/-ité
 ! -nce
- -nne -mme -lle
+! rowspan=2 | -nne -mme -lle
 Professeur dapat disingkat menjadi prof (dalam konteks tidak formal). Walaupun bentuk panjangnya ( professeur ) selalu berbentuk maskulin meskipun menyapa guru perempuan, prof dapat berbentuk maskulin atau feminim; le prof untuk guru pria dan la prof untuk guru wanita.
 ## Artikel
 Bahasa Perancis, sama seperti bahasa Latin lainnya, memiliki artikel yang diletakkan sebelum kata benda. Artikel-artikel ini berubah-ubah tergantung jender kata benda yang bersangkutan, jumlah benda tersebut, dan huruf pertama kata tersebut.
@@ -37,7 +37,7 @@ Bentuk jamak untuk suatu kata dibentuk dengan menambah "-s" di akhir kata terseb
 Fils adalah suatu perkecualian, dimana bentuk tunggal maupun jamaknya sama-sama berakhiran "-s" dan tidak ada yang membedakan kedua kata tersebut kecuali artikel yang di depannya. le menandakan hanya ada satu anak laki-laki, les menandakan ada lebih dari satu anak laki-laki. Hal serupa juga berlaku untuk kata-kata berakhiran "-s" lainnya.
 ## Elision - l'
 Artikel le dan la disingkat menjadi l' jika kata berikutnya diawali dengan huruf hidup atau huruf 'h' pelan.
- Maskulin atau Feminim
+! colspan=4 | Maskulin atau Feminim
 ## Un, une, des
 Artikel indefinitif yang digunakan dalam bahasa Perancis ada tiga: un dan une yang berarti "sebuah", dan des yang berarti "beberapa", tidak menunjuk pada suatu hal tertentu.
 des merupakan artikel indefinitif (tidak menunjuk pada suatu hal tertentu), berbeda dengan les yang merupakan artikel definitif (menunjuk pada sesuatu). Contoh: "saya sedang melihat foto-foto" diterjemahkan menjadi Je regarde des photographies , sedangkan "saya sedang melihat foto-foto itu " diterjemahkan menjadi Je regarde les photographies . Anda tidak dapat mengatakan Je regarde photographies karena secara tata bahasa kalimat tersebut salah. Anda harus menggunakan salah satu dari enam artikel di atas sebelum kata benda apa pun.
@@ -45,6 +45,6 @@ des merupakan artikel indefinitif (tidak menunjuk pada suatu hal tertentu), berb
 ## Liaison
 Sekali lagi, konsonan terakhir hampir selalu tidak diucapkan ( liaison dibaca: lieso ng ). Fils - anak laki-laki (dibaca: fis) merupakan perkecualian atas peraturan ini. Namun jika sebuah kata berakhiran dengan konsonan diikuti dengan kata yang berawalan vokal (huruf mati diikuti huruf hidup), maka kedua kata tersebut biasanya disambung dan dibaca tanpa putus. Kita akan mempelajari hal ini lebih dalam di contoh-contoh mendatang.
 Jika sebuah vokal mengikuti artikel un (dibaca: a ), huruf n yang biasanya tidak dieja sekarang dieja. Demikian pula dengan artikel des . Artikel une tidak terpengaruh karena berakhiran dengan huruf hidup (dibaca: an )
- Maskulin atau Feminim
+! colspan=4 | Maskulin atau Feminim
 
 Sumber: Wikibuku Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikibooks.org/wiki/Bahasa_Perancis/Pelajaran/Tata_bahasa_dasar

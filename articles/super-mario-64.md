@@ -43,10 +43,10 @@ Pada November 2003, permainan ini diadaptasi ke iQue Player di Tiongkok sebagai 
 ## Ulasan kritikus
 Super Mario 64 mendapat sambutan antusias bahkan sebelum dirilis. GamePro menyoroti kelancaran purwarupa tahun 1995 dan menyebut aksinya "sangat seru", meskipun baru selesai lima puluh persen.
 Super Mario 64 mendapat pujian luas dari para kritikus. Situs agregator ulasan Metacritic memberinya skor 94 dari 100 berdasarkan tiga belas ulasan, Maximum menilai kebebasan bermain dan daya tarik untuk memainkannya kembali sebagai keunggulan utama. Majalah tersebut membandingkannya dengan Super Mario World , antara lain karena keduanya memungkinkan pemain membuka area baru dengan menemukan sakelar. Sebaliknya, Corbie Dillard menyatakan bahwa kameranya tidak bermasalah dan berhasil membantu pemain melintasi lingkungan yang rumit. Game Informer , Official Nintendo Magazine , Electronic Gaming Monthly , dan Nintendo Power . Electronic Gaming Monthly memberinya penghargaan Emas dalam ulasan awal. Permainan ini juga meraih penghargaan Permainan Terbaik Tahun Ini pilihan redaktur maupun pembaca majalah tersebut, serta Permainan Nintendo 64 Terbaik Tahun Ini, Permainan Petualangan Terbaik Tahun Ini, dan Grafik Terbaik. Pada Computer Game Developers Conference 1997, permainan ini meraih Spotlight Awards untuk Pemanfaatan Teknologi Inovatif Terbaik, Permainan Konsol Terbaik, dan Permainan Terbaik 1996. Maximum memberinya "Penghargaan Permainan Terbaik Bulan Ini versi Maximum" sebelum perilisan internasionalnya dan menilainya sebagai permainan terbaik yang pernah diulas majalah tersebut.
- Spotlight Awards
- Golden Joystick Awards
- Official Nintendo Magazine
- ECCSELL Awards
+! scope="row" rowspan="3" | Spotlight Awards
+! scope="row" rowspan="2" | Golden Joystick Awards
+! scope="row" | Official Nintendo Magazine
+! scope="row" | ECCSELL Awards
 Super Mario 64 berperan penting dalam keberhasilan awal Nintendo 64 dan besarnya antusiasme menjelang peluncuran konsol tersebut. Lee Hutchinson, mantan karyawan Babbage's, mencatat bahwa antusiasme itu didorong oleh pemberitaan media permainan video yang menggebu-gebu. Menurutnya, keberhasilan tersebut mematahkan anggapan bahwa dibutuhkan banyak pilihan permainan saat peluncuran agar sebuah konsol dapat menarik khalayak luas.
 Pada 2012, Super Mario 64 menjadi salah satu dari 80 karya dalam pameran The Art of Video Games di Museum Seni Amerika Smithsonian.
 ## Pengaruh

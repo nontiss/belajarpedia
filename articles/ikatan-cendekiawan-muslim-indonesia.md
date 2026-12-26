@@ -21,8 +21,8 @@ Di bawah perlindungan Habibie, aktivis ICMI masuk ke pemerintahan pusat dan dian
 ## Kritik
 ICMI di masa lalu dikritik sebagai kelompok lobi yang digunakan oleh rezim Suharto yang tidak populer untuk menggalang dukungan politik dari Muslim Indonesia. ICMI juga dipandang sebagai kelompok yang berdedikasi untuk memajukan politik Habibie yang secara luas dianggap sebagai calon penerus Suharto. Keterlibatan tingkat tinggi ICMI dalam pemerintahan juga dikritik oleh kelompok-kelompok Muslim Indonesia seperti Nahdlatul Ulama (NU) dan Himpunan Mahasiswa Islam (HMI) karena dianggap lebih mementingkan kekuasaan politik daripada kemajuan tujuan Islam. Jajaran ICMI diyakini telah disusupi oleh kelompok Islamis yang berupaya menggunakan kekuasaan politik melalui rezim Suharto dan akibatnya menimbulkan penentangan yang cukup besar di kalangan masyarakat sekuler Indonesia dan Muslim non-Indonesia.
 ## Ketua ICMI
-4
-5
+!rowspan=5|4
+!rowspan=5|5
 !6
 !7
 

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algoritma Euklides - BelajarPedia</title>
+<meta name="description" content="Dalam matematika, algoritma Euklides adalah suatu algoritme untuk menentukan faktor persekutuan terbesar (FPB) dari dua bilangan bulat.">
+<meta property="og:description" content="Dalam matematika, algoritma Euklides adalah suatu algoritme untuk menentukan faktor persekutuan terbesar (FPB) dari dua bilangan bulat.">
+<meta property="og:title" content="Algoritma Euklides - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/algoritma-euklides.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/algoritma-euklides.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">Dalam matematika, algoritma Euklides adalah suatu algoritme untuk menentukan faktor persekutuan terbesar (FPB) dari dua bilangan bulat.</p><p>Dalam matematika, algoritma Euklides adalah suatu algoritme untuk menentukan faktor persekutuan terbesar (FPB) dari dua bilangan bulat. Algoritma ini dinamai setelah matematikawan Yunani Euklides menuliskannya dalam Buku VII dan Buku X Elemen Euklides .</p>
+<p>Algoritma Euklides muncul dalam buku Elemen Euklides sekitar tahun 300 SM, menjadikannya salah satu algoritma numerik yang tertua dan masih digunakan secara luas.</p>
+<p>Algoritma Euklides tidak memerlukan faktorisasi.</p>
+<h2>Deskripsi algoritma</h2>
+<ul><li>Diberikan dua bilangan asli dan , periksa apakah adalah nol.</li><li>Jika ya, adalah FPB. Jika tidak, ulangi langkah pertama dengan menggunakan sebagai yang baru dan sisa setelah dibagi oleh sebagai yang baru.</li></ul>
+<h2>Contoh</h2>
+<p>Sebagai contoh, FPB dari 1071 dan 1029 yang dihitung dengan menggunakan algoritma ini adalah 21, dengan langkah-langkah sebagai berikut:</p>
+<p>Dengan mencatat hasil bagi (yang merupakan bilangan bulat) selama menjalankan algoritma, kita juga dapat menentukan bilangan bulat p dan q di mana ap + bq = fpb( a , b ). Hal ini dikenal sebagai perluasan algoritme Euklides.</p>
+<h2>Bukti kebenaran</h2>
+<p>Misalkan dan adalah bilangan yang FPB-nya akan ditentukan. Dan misalkan sisa dari pembagian dari oleh adalah . Maka di mana adalah hasil bagi (yang merupakan bilangan bulat) dari pembagian tersebut. Sekarang, setiap pembagi dari dan juga dapat habis membagi (karena dapat ditulis sebagai ). Dengan cara yang sama, setiap pembagi dari dan juga akan habis membagi . Maka faktor persekutuan terbesar dari dan adalah sama dengan FPB dari dan . Oleh karena itu, kita cukup meneruskan proses tadi dengan dan saja. Karena lebih kecil dalam nilai mutlak dari , kita akan mencapai setelah sejumlah langkah.</p>
+<h2>Implementasi</h2>
+<p>Algoritma ini dapat dinyatakan dengan menggunakan rekursi kanan:</p>
+<p>function fpb(a, b)</p>
+<p>if b = 0</p>
+<p>return a</p>
+<p>else</p>
+<p>return fpb(b, a modulus b);</p>
+<p>Secara iteratif, fungsi ini dapat ditulis sebagai:</p>
+<p>function fpb(a, b)</p>
+<p>while b ≠ 0</p>
+<p>var t:= b</p>
+<p>b:= a modulus b</p>
+<p>a:= t</p>
+<p>return a</p>
+<p>Euklides pada mulanya merumuskan masalah ini secara geometri, sebagai masalah untuk mencari &quot;satuan&quot; yang dapat dipakai untuk panjang dari dua buah garis, dan algoritmanya berlangsung dengan mengulangi pengurangan dari sisi yang lebih pendek dari sisi yang lebih panjang. Implementasi ini sama dengan implementasi berikut ini, yang cukup tidak efisien dibandingkan dengan cara yang telah dijelaskan di atas:</p>
+<p>function fpb(a, b)</p>
+<p>while a ≠ b</p>
+<p>if a &gt; b</p>
+<p>a:= a - b</p>
+<p>else</p>
+<p>b:= b - a</p>
+<p>return a</p>
+<h2>Efisiensi algoritma</h2>
+<p>Efisiensi komputasional algoritma Euklides telah dipelajari secara menyeluruh. Efisiensi ini bisa diartikan sebagai banyak langkah pembagian yang perlu dilakukan algoritma, dikali dengan harga komputasi setiap pembagian. Analisis tertua yang diketahui tentang algoritma Euklides berasal dari A. A. L. Reynaud pada tahun 1811, yang menunjukkan bahwa banyak langkah pembagian yang dilakukan dengan masukan tidak mungkin lebih dari ; dia kemudian memperbaiki batas ini menjadi . Kemudian, pada tahun 1841, P. J. E. Finck menunjukkan bahwa banyak langkah pembagian tidak mungkin lebih tinggi dari , dan artinya algoritma Euklides berjalan dalam waktu polinomial dari ukuran masukannya. Émile Léger, pada tahun 1837, mempelajari kasus terburuknya, yaitu ketika masukannya adalah bilangan Fibonacci yang bersebelahan. yang menunjukkan bahwa banyak langkah yang diperlukan untuk menyelesaikan algoritma tidak pernah lebih dari lima kali banyak digit bilangan yang lebih kecil .</p>
+<h2>Penggunaan</h2>
+<p>Algoritma ini dapat digunakan dalam konteks di mana pembagian bersisa memungkinkan. Ini termasuk polinomial gelanggang dalam suatu medan, juga gelanggang dari bilangan bulat Gauss, dan dalam ranah Euklides umum.</p>
+<p>Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Algoritma_Euklides</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kompas - BelajarPedia</title>
+<meta name="description" content="Kompas adalah alat navigasi untuk menentukan arah mata angin berupa sebuah panah penunjuk magnetis yang bebas menyelaraskan dirinya dengan medan magnet bumi secara akurat.">
+<meta property="og:description" content="Kompas adalah alat navigasi untuk menentukan arah mata angin berupa sebuah panah penunjuk magnetis yang bebas menyelaraskan dirinya dengan medan magnet bumi secara akurat.">
+<meta property="og:title" content="Kompas - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/kompas.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/kompas.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">Kompas adalah alat navigasi untuk menentukan arah mata angin berupa sebuah panah penunjuk magnetis yang bebas menyelaraskan dirinya dengan medan magnet bumi secara akurat.</p><p>Kompas adalah alat navigasi untuk menentukan arah mata angin berupa sebuah panah penunjuk magnetis yang bebas menyelaraskan dirinya dengan medan magnet bumi secara akurat. Kompas memberikan rujukan arah tertentu, sehingga sangat membantu dalam bidang navigasi. Arah mata angin yang ditunjuknya adalah utara, selatan, timur, dan barat. Apabila digunakan bersama-sama dengan jam dan sekstan, maka kompas akan lebih akurat dalam menunjukkan arah. Alat ini membantu perkembangan perdagangan maritim dengan membuat perjalanan jauh lebih aman dan efisien dibandingkan saat manusia masih berpedoman pada kedudukan bintang untuk menentukan arah.</p>
+<p>Kompas magnetik pertama kali ditemukan sebagai perlengkapan untuk ramalan pada awal Dinasti Han Tiongkok (sejak sekitar 206 SM), dan kemudian diadopsi untuk navigasi oleh Dinasti Song selama abad ke-11. Penggunaan pertama kompas tercatat di Eropa Barat dan Persia terjadi sekitar awal tahun 1270.</p>
+<p>Penemuan bahwa jarum magnetik selalu mengarah ke utara dan selatan terjadi di Tiongkok dan diuraikan dalam buku Loven Heng . Pada abad kesembilan, orang Tiongkok telah mengembangkan kompas berupa jarum yang mengambang dan jarum yang berputar. Pelaut Persia memperoleh kompas dari orang Tiongkok dan kemudian memperdagangkannya. Namun, baru pada tahun 1877 orang Inggris, William Thomson, 1st Baron Kelvin(Lord Kelvin) membuat kompas yang dapat diterima oleh semua negara. Dengan memperbaiki kesalahan-kesalahan yang timbul dari deviasi magnetik karena meningkatnya penggunaan besi dalam arsitektur kapal.</p>
+<p>Alat apa pun yang memiliki batang atau jarum magnetis yang bebas bergerak menunjuk arah utara magnetis dari magnetosfer sebuah planet sudah bisa dianggap sebagai kompas. Kompas jam adalah kompas yang dilengkapi dengan jam matahari. Kompas variasi adalah alat khusus berstruktur rapuh yang digunakan dengan cara mengamati variasi pergerakan jarum. Girokompas digunakan untuk menentukan utara sejati.</p>
+<p>Lokasi magnet di Kutub Utara selalu bergeser dari masa ke masa. Penelitian terakhir yang dilakukan oleh The Geological Survey of Canada melaporkan bahwa posisi magnet ini bergerak kira-kira 40 km per tahun ke arah barat laut.</p>
+<h2>Jenis kompas</h2>
+<p>Kompas dibedakan menjadi dua jenis, yaitu kompas analog dan kompas digital.</p>
+<h2>Kompas analog</h2>
+<p>Kompas analog adalah kompas yang biasa kita lihat dalam kehidupan sehari-hari. Misalnya saja kompas yang dipakai ketika acara pramuka.</p>
+<h2>Kompas digital</h2>
+<p>Sedangkan kompas digital merupakan kompas yang telah menggunakan proses digitalisasi. Dengan kata lain cara kerja kompas ini menggunakan komputerisasi. Diciptakannya kompas digital bertujuan untuk melengkapi kebutuhan robotika yang semakin canggih. Dunia robotika ini sangat membutuhkan alat navigasi yang efektif dan efisien. Sementara itu alat sistem navigasi yang tersedia di pasaran harganya mahal. Sedangkan kompas sendiri merupakan sebuah alat sistem navigasi yang efektif dengan harga lebih murah. oleh karena itu kompas digital diharapkan bisa mensubstitusi alat sistem navigasi pada robot.</p>
+<p>Kompas-kompas digital yang ada di pasaran banyak macamnya. Di antaranya yaitu CMPS03 Magnetic Compass buatan Devantech Ltd. CMPS03 yang berukuran 4 x 4 cm ini menggunakan sensor medan magnet Philips KMZ51 yang cukup sensitif untuk mendeteksi medan magnet bumi. Kompas digital ini cukup supplai tegangan sebesar 5 Vdc dengan konsumsi arus 15mA. Pada CMPS03, arah mata angin dibagi dalam bentuk derajat yaitu: Utara (0), Timur (90), Selatan (180) dan Barat (270).</p>
+<p>Ada dua cara untuk menperoleh informasi arah dari kompas digital ini yaitu dengan membaca sinyal PWM ( Pulse Width Modulation ) pada pin 4 atau dengan membaca data interface I2C pada pin 2 dan 3. Sinyal PWM adalah sebuah sinyal yang telah dimodulasi lebar pulsanya. Pada CMPS03, lebar pulsa positif merepresentasikan sudut arah. Lebar pulsa bervariasi antara 1mS (00) sampai 36.99mS (359.90). Dengan kata lain lebar pulsa berubah sebesar 100uS setiap derajatnya. Sinyal akan low selama 65mS di antara pulsa, sehingga total periodanya adalah 65mS + lebar pulsa positif (antara 66mS sampai 102mS). Pulsa tersebut dihasilkan oleh timer 16 bit di dalam prosesornya, yang memberikan resolusi 1uS.</p>
+<p>Selain PWM, CMPS03 juga dilengkapi dengan interface I2C yang dapat digunakan untuk membaca data arah dalam bentuk data serial. Pada mode 8 bit, arah utara ditunjukkan dengan data 255 dengan resolusi 1,40625 derajat/bit. Pada mode 16 bit, arah utara ditunjukkan dengan data 65535 sehingga resolusinya menjadi 0,0055 derajat/bit.</p>
+<p>Dari berbagai macam kompas digital di atas dapat diketahui bahwa kompas digital CMPS03 merupakan kompas digital yang paling bagus. Walaupun kompas ini paling bagus karena gambarannya bisa ditampilkan dalam layar LCD karakter, tetapi kompas ini tidak bisa digunakan oleh semua jenis robot. Hal ini karena setiap robot mempunyai kebutuhan atas sistem navigasi berupa kompas digital yang beda antar robot satu dengan robot lainnya. Ada kemungkinan jenis robot A membutuhkan kompas digital jenis B, dan ada kemungkinan bahwa kompas satu tidak bisa tersubstitusikan oleh kompas lainnya.</p>
+<h2>Macam-Macam Kompas</h2>
+<p>Yang sering beredar di pasaran saat ini, biasanya adalah kompas bidik (kompas prisma), kompas orientering (kompas silva), dan kompas biasa.</p>
+<p>Kompas Bidik</p>
+<p>Kompas bidik atau kompas prisma adalah kompas yang berfungsi untuk mengetahui besar sudut suatu objek medan terhadap arah utara magnetis bumi secara akurat. Kompas bidik dilengkapi dengan jarum visir yang berfungsi sebagai titik bidik sejajar terhadap objek di lapangan. Lensa bidik pada kompas ini juga memungkinkan kita dapat langsung membaca hasil bidikan.</p>
+<p>Kompas Silva</p>
+<p>Kompas silva atau orienteering adalah kompas yang memiliki fungsi utama sebagai alat untuk mempermudah perhitungan sekaligus alat pembacaan pada peta secara langsung. Badan atau pembungkus kompas silva memang dibuat transparan. Hal ini agar dapat mempermudah saat membaca peta yang diletakkan di bawahnya.</p>
+<p>Kompas biasa tentu hanya memiliki fungsi dasar saja, yaitu hanya menunjukkan arah mata angin saja. Kompas biasa umumnya berukuran 2 kali lebih kecil dari jenis kompas lain. Kompas jenis ini memang paling banyak penggunanya. Selain lebih mudah membacanya, tentu juga lebih praktis.</p>
+<p>Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kompas</p>
+</main>
+</body>
+</html>

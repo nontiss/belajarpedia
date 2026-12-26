@@ -1,0 +1,52 @@
+# BelajarPedia
+
+Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel bersih 8007 artikel untuk training AI. Halaman dataset: https://nontiss.github.io/belajarpedia/dataset.html
+
+## Dataset
+- Batch 1: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/dataset.jsonl (15917215 byte (15.2 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/manifest.json
+- Batch 2: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch2/dataset.jsonl (14605698 byte (13.9 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch2/manifest.json
+- Batch 3: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch3/dataset.jsonl (20032178 byte (19.1 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch3/manifest.json
+- Batch 4: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch4/dataset.jsonl (14681092 byte (14.0 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch4/manifest.json
+- Batch 5: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch5/dataset.jsonl (14864091 byte (14.2 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch5/manifest.json
+- Batch 6: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch6/dataset.jsonl (13239567 byte (12.6 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch6/manifest.json
+- Batch 7: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch7/dataset.jsonl (13132983 byte (12.5 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch7/manifest.json
+- Batch 8: 1001 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch8/dataset.jsonl (11355882 byte (10.8 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch8/manifest.json
+- Artikel awal pemilik wiki: 6 artikel (halaman artikel sudah tayang; file JSONL batch berisi 8001 artikel)
+
+## Isi per sumber dan lisensi
+- Aplikasi Wiki latihan AI milik pemilik - milik pemilik: 5 artikel
+- Project Gutenberg - domain publik: 532 artikel
+- kirim_publik: 1 artikel
+- Wikibuku Indonesia - CC BY-SA 4.0: 175 artikel
+- Wikibooks Inggris - CC BY-SA 4.0: 60 artikel
+- Wikipedia Inggris - CC BY-SA 4.0: 900 artikel
+- Wikipedia Bahasa Indonesia - CC BY-SA 4.0: 5411 artikel
+- Wikikutip Indonesia - CC BY-SA 4.0: 32 artikel
+- Wikisource Indonesia / buku terbuka - CC BY-SA 4.0: 435 artikel
+- Wikisource Inggris / buku terbuka - CC BY-SA 4.0: 420 artikel
+- Wikivoyage Indonesia - CC BY-SA 4.0: 30 artikel
+
+## Kualitas: bersih teknis vs benar fakta
+- Bersih secara teknis (seluruh korpus): markup/wikitext sisa, spam, PII/secret, teks terpotong atau rusak, dan duplikat slug/judul/isi disaring oleh gerbang cleaning dan diaudit ulang dengan pola otomatis; buktinya sha256 dan hitungan di manifest tiap batch.
+- Benar secara fakta (hanya sebesar sampel audit): dari seluruh korpus dataset, sampel sebanyak 128 artikel diperiksa (metode dan temuan per batch di dataset/audit-manifest.json; provenance lengkap 128/128, lisensi dikenal 128/128, URL sumber hidup HTTP 200 sebanyak 117). Angka ini — bukan seluruh artikel — adalah batas klaim verifikasi faktual BelajarPedia. Di luar sampel, isi dipertahankan sesuai sumber berlisensinya.
+
+## Cara pakai JSONL untuk training
+Satu baris JSON per artikel dengan field id, title, text, source, source_type, source_url, license, dan attribution. Field text adalah isi artikel bersih yang siap dipakai untuk training atau fine-tuning.
+
+## Batasan
+- YouTube: tidak dipakai pada batch ini; hanya transkrip milik sendiri atau berlisensi terbuka yang boleh dipakai ulang.
+- Website umum tanpa lisensi jelas: dilewati, tidak di-scrape atau direpublish.
+- OpenStax (CC BY): PDF besar tidak diunduh pada batch ini.
+- Wikidata: dilewati; isinya label/deskripsi terstruktur, bukan paragraf artikel.
+- Wikinews: dilewati; dump Indonesia tidak tersedia dan berita bertanggal umumnya di bawah ambang kualitas.
+- Standard Ebooks EPUB: tidak diparsing; padanan domain publik dipakai dari Project Gutenberg.
+- Website luar berlisensi terbuka (Wikipedia/Wikibooks/Wikisource Inggris CC BY-SA 4.0) ikut dipakai; bahasa sumber dipertahankan apa adanya.
+- Kiriman publik: masuk antrean pending sebagai GitHub Issue dulu (label pending), tidak langsung tayang dan tidak pernah menulis langsung ke articles/, dataset terbit, atau B2 published/. Agent pusat yang aktif membersihkan dan merapikan kiriman (markup/boilerplate dibuang, struktur heading/paragraf dan ringkasan pembuka dibetulkan, kategori/tag/slug dirapikan, lisensi + URL sumber + atribusi dicek dan dilengkapi dari isi kiriman, anti-dobel slug/judul/isi). Hanya versi rapian yang memenuhi semua syarat yang diterbitkan (HTML statis tanpa JS + JSONL/Markdown/manifest, lampiran B2 pending/ -> published/), dan agent membalas tautan live di issue yang sama. Yang tidak bisa lolos — dobel total, lisensi tidak ada/tidak terbuka, isi tidak lengkap, atau kopi hak cipta tanpa ringkasan asli — tidak ditayangkan; agent membalas alasan dan perbaikan yang diminta di issue yang sama.
+- Salinan arsip permanen tersimpan di bucket Backblaze B2 privat belajarpedia-data pada folder per batch: published/dataset-1000/, published/dataset-1000-2/, published/dataset-1000-3/, published/dataset-1000-4/, published/dataset-1000-5/, published/dataset-1000-6/, published/dataset-1000-7/, published/dataset-1000-8/.
+
+## Tautan penting
+- Beranda dan semua artikel: https://nontiss.github.io/belajarpedia/
+- Halaman dataset: https://nontiss.github.io/belajarpedia/dataset.html
+- Sitemap: https://nontiss.github.io/belajarpedia/sitemap.xml
+- Kirim artikel: https://nontiss.github.io/belajarpedia/kirim.html
+- Indeks pencarian JSON (title/url/category/summary/tags): https://nontiss.github.io/belajarpedia/search.json (8007 artikel)

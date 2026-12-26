@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arithmetic function - BelajarPedia</title>
+<meta name="description" content="In number theory, an arithmetic , arithmetical , or number-theoretic function is generally any function whose domain is the set of positive integers and whose range is a subset of the complex numbers.">
+<meta property="og:description" content="In number theory, an arithmetic , arithmetical , or number-theoretic function is generally any function whose domain is the set of positive integers and whose range is a subset of the complex numbers.">
+<meta property="og:title" content="Arithmetic function - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/arithmetic-function.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/arithmetic-function.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">In number theory, an arithmetic , arithmetical , or number-theoretic function is generally any function whose domain is the set of positive integers and whose range is a subset of the complex numbers.</p><p>In number theory, an arithmetic , arithmetical , or number-theoretic function is generally any function whose domain is the set of positive integers and whose range is a subset of the complex numbers. Hardy &amp; Wright include in their definition the requirement that an arithmetical function &quot;expresses some arithmetical property of n &quot;. There is a larger class of number-theoretic functions that do not fit this definition, for example, the prime-counting functions. This article provides links to functions of both classes.</p>
+<p>An example of an arithmetic function is the divisor function whose value at a positive integer n is equal to the number of divisors of n .</p>
+<p>Arithmetic functions are often extremely irregular (see ), but some of them have series expansions in terms of Ramanujan&#x27;s sum.</p>
+<h2>Multiplicative and additive functions</h2>
+<p>An arithmetic function a is</p>
+<ul><li>completely additive if a ( mn ) = a ( m ) + a ( n ) for all natural numbers m and n ;</li><li>completely multiplicative if a (1) = 1 and a ( mn ) = a ( m ) a ( n ) for all natural numbers m and n ;</li></ul>
+<p>Two whole numbers m and n are called coprime if their greatest common divisor is 1, that is, if there is no prime number that divides both of them.</p>
+<p>Then an arithmetic function a is</p>
+<ul><li>additive if a ( mn ) = a ( m ) + a ( n ) for all coprime natural numbers m and n ;</li><li>multiplicative if a (1) = 1 and a ( mn ) = a ( m ) a ( n ) for all coprime natural numbers m and n .</li></ul>
+<h2>Notation</h2>
+<p>In this article, and mean that the sum or product is over all prime numbers:</p>
+<p>and</p>
+<p>Similarly, and mean that the sum or product is over all prime powers with strictly positive exponent (so is not included):</p>
+<p>The notations and mean that the sum or product is over all positive divisors of n , including 1 and n . For example, if , then</p>
+<p>The notations can be combined: and mean that the sum or product is over all prime divisors of n . For example, if n = 18, then</p>
+<p>and similarly and mean that the sum or product is over all prime powers dividing n . For example, if n = 24, then</p>
+<h2>Ω( n ), ω ( n ), ν p ( n ) – prime power decomposition</h2>
+<p>The fundamental theorem of arithmetic states that any positive integer n can be represented uniquely as a product of powers of primes: where p 1 2 k are primes and the a j are positive integers. (1 is given by the empty product.)</p>
+<p>It is often convenient to write this as an infinite product over all the primes, where all but a finite number have a zero exponent. Define the p -adic valuation ν p ( n ) to be the exponent of the highest power of the prime p that divides n . That is, if p is one of the p i then ν p ( n ) = a i , otherwise it is zero. Then</p>
+<p>In terms of the above the prime omega functions ω and Ω are defined by</p>
+<p>To avoid repetition, formulas for the functions listed in this article are, whenever possible, given in terms of n and the corresponding p i , a i , ω , and Ω.</p>
+<h2>Multiplicative functions</h2>
+<h2>σ k ( n ), τ ( n ), d ( n ) – divisor sums</h2>
+<p>σ k ( n ) is the sum of the k th powers of the positive divisors of n , including 1 and n , where k is a complex number.</p>
+<p>σ 1 ( n ) , the sum of the (positive) divisors of n , is usually denoted by σ ( n ) .</p>
+<p>Since a positive number to the zero power is one, σ 0 ( n ) is therefore the number of (positive) divisors of n ; it is usually denoted by d ( n ) or τ ( n ) (for the German Teiler = divisors).</p>
+<p>Setting k = 0 in the second product gives</p>
+<h2>φ ( n ) – Euler totient function</h2>
+<p>φ ( n ) , the Euler totient function, is the number of positive integers not greater than n that are coprime to n .</p>
+<h2>J k ( n ) – Jordan totient function</h2>
+<p>J k ( n ) , the Jordan totient function, is the number of k -tuples of positive integers all less than or equal to n that form a coprime ( k + 1)-tuple together with n . It is a generalization of Euler&#x27;s totient, .</p>
+<h2>μ ( n ) – Möbius function</h2>
+<p>μ ( n ) , the Möbius function, is important because of the Möbius inversion formula. See , below.</p>
+<p>This implies that μ (1) = 1. (Because Ω(1) = ω (1) = 0.)</p>
+<h2>τ ( n ) – Ramanujan tau function</h2>
+<p>τ ( n ) , the Ramanujan tau function, is defined by its generating function identity:</p>
+<p>Although it is hard to say exactly what &quot;arithmetical property of n &quot; it &quot;expresses&quot;, ( τ ( n ) is (2 π ) −12 times the n th Fourier coefficient in the q -expansion of the modular discriminant function) it is included among the arithmetical functions because it is multiplicative and it occurs in identities involving certain σ k ( n ) and r k ( n ) functions (because these are also coefficients in the expansion of modular forms).</p>
+<h2>c q ( n ) – Ramanujan&#x27;s sum</h2>
+<p>c q ( n ) , Ramanujan&#x27;s sum, is the sum of the n th powers of the primitive q th roots of unity:</p>
+<p>Even though it is defined as a sum of complex numbers (irrational for most values of q ), it is an integer. For a fixed value of n it is multiplicative in q :</p>
+<ul><li>If q and r are coprime , then</li></ul>
+<h2>ψ ( n ) – Dedekind psi function</h2>
+<p>The Dedekind psi function, used in the theory of modular functions, is defined by the formula</p>
+<h2>Completely multiplicative functions</h2>
+<h2>λ ( n ) – Liouville function</h2>
+<p>λ ( n ) , the Liouville function, is defined by</p>
+<h2>χ ( n ) – characters</h2>
+<p>All Dirichlet characters χ ( n ) are completely multiplicative. Two characters have special notations:</p>
+<p>The principal character (mod n ) is denoted by χ 0 ( a ) (or χ 1 ( a )). It is defined as</p>
+<p>The quadratic character (mod n ) is denoted by the Jacobi symbol for odd n (it is not defined for even n ):</p>
+<p>In this formula is the Legendre symbol, defined for all integers a and all odd primes p by</p>
+<p>Following the normal convention for the empty product,</p>
+<h2>Additive functions</h2>
+<h2>ω ( n ) – distinct prime divisors</h2>
+<p>ω ( n ) , defined above as the number of distinct primes dividing n , is additive (see Prime omega function ).</p>
+<h2>Completely additive functions</h2>
+<h2>Ω( n ) – prime divisors</h2>
+<p>Ω( n ) , defined above as the number of prime factors of n counted with multiplicities, is completely additive (see Prime omega function).</p>
+<h2>ν p ( n ) – p -adic valuation of an integer n</h2>
+<p>For a fixed prime p , ν p ( n ) , defined above as the exponent of the largest power of p dividing n , is completely additive.</p>
+<h2>Logarithmic derivative</h2>
+<p>, where is the arithmetic derivative.</p>
+<h2>Neither multiplicative nor additive</h2>
+<h2>π ( x ), Π( x ), θ ( x ), ψ ( x ) – prime-counting functions</h2>
+<p>These important functions (which are not arithmetic functions) are defined for non-negative real arguments, and are used in the various statements and proofs of the prime number theorem. They are summation functions (see the main section just below) of arithmetic functions which are neither multiplicative nor additive.</p>
+<p>π ( x ), the prime-counting function, is the number of primes not exceeding x . It is the summation function of the characteristic function of the prime numbers.</p>
+<p>A related function counts prime powers with weight 1 for primes, 1/2 for their squares, 1/3 for cubes, etc. It is the summation function of the arithmetic function which takes the value 1/ k on integers which are the k th power of some prime number, and the value 0 on other integers.</p>
+<p>θ ( x ) and ψ ( x ), the Chebyshev functions, are defined as sums of the natural logarithms of the primes not exceeding x .</p>
+<p>The second Chebyshev function ψ ( x ) is the summation function of the von Mangoldt function just below.</p>
+<h2>Λ( n ) – von Mangoldt function</h2>
+<p>Λ( n ) , the von Mangoldt function, is 0 unless the argument n is a prime power , in which case it is the natural logarithm of the prime p :</p>
+<h2>p ( n ) – partition function</h2>
+<p>p ( n ) , the partition function, is the number of ways of representing n as a sum of positive integers, where two representations with the same summands in a different order are not counted as being different:</p>
+<h2>λ ( n ) – Carmichael function</h2>
+<p>λ ( n ) , the Carmichael function, is the smallest positive number such that for all a coprime to n . Equivalently, it is the least common multiple of the orders of the elements of the multiplicative group of integers modulo n .</p>
+<p>For powers of odd primes and for 2 and 4, λ ( n ) is equal to the Euler totient function of n ; for powers of 2 greater than 4 it is equal to one half of the Euler totient function of n :</p>
+<p>and for general n it is the least common multiple of λ of each of the prime power factors of n :</p>
+<h2>h ( n ) – class number</h2>
+<p>h ( n ) , the class number function, is the order of the ideal class group of an algebraic extension of the rationals with discriminant n . The notation is ambiguous, as there are in general many extensions with the same discriminant. See quadratic field and cyclotomic field for classical examples.</p>
+<h2>r k ( n ) – sum of k squares</h2>
+<p>r k ( n ) is the number of ways n can be represented as the sum of k squares, where representations that differ only in the order of the summands or in the signs of the square roots are counted as different.</p>
+<h2>D ( n ) – Arithmetic derivative</h2>
+<p>Using the Heaviside notation for the derivative, the arithmetic derivative D ( n ) is a function such that</p>
+<ul><li>if n prime, and</li><li>(the product rule)</li></ul>
+<h2>Summation functions</h2>
+<p>Given an arithmetic function a ( n ), its summation function A ( x ) is defined by</p>
+<p>A can be regarded as a function of a real variable. Given a positive integer m , A is constant along open intervals m a ( s ), for complex s , be the function defined by the corresponding Dirichlet series (where it converges):</p>
+<p>F a ( s ) is called a generating function of a ( n ). The simplest such series, corresponding to the constant function a ( n ) = 1 for all n , is ζ ( s ) the Riemann zeta function.</p>
+<p>The generating function of the Möbius function is the inverse of the zeta function:</p>
+<p>Consider two arithmetic functions a and b and their respective generating functions F a ( s ) and F b ( s ). The product F a ( s ) F b ( s ) can be computed as follows:</p>
+<p>It is a straightforward exercise to show that if c ( n ) is defined by</p>
+<p>then</p>
+<p>This function c is called the Dirichlet convolution of a and b , and is denoted by .</p>
+<p>A particularly important case is convolution with the constant function a ( n ) = 1 for all n , corresponding to multiplying the generating function by the zeta function:</p>
+<p>Multiplying by the inverse of the zeta function gives the Möbius inversion formula:</p>
+<p>If f is multiplicative, then so is g . If f is completely multiplicative, then g is multiplicative, but may or may not be completely multiplicative.</p>
+<h2>Relations among the functions</h2>
+<p>There are a great many formulas connecting arithmetical functions with each other and with the functions of analysis, especially powers, roots, and the exponential and log functions. The page divisor sum identities contains many more generalized and related examples of identities involving arithmetic functions.</p>
+<p>Here are a few examples:</p>
+<h2>Dirichlet convolutions</h2>
+<ul><li>where λ is the Liouville function.</li><li>Möbius inversion</li><li>Möbius inversion</li><li>Möbius inversion</li><li>Möbius inversion</li><li>Möbius inversion</li><li>where λ is the Liouville function.</li><li>Möbius inversion</li></ul>
+<h2>Sums of squares</h2>
+<p>For all (Lagrange&#x27;s four-square theorem).</p>
+<p>where the Kronecker symbol has the values</p>
+<p>There is a formula for r 3 in the section on below.</p>
+<p>where .</p>
+<p>where</p>
+<p>Define the function as</p>
+<p>That is, if n is odd, is the sum of the k th powers of the divisors of n , that is, and if n is even it is the sum of the k th powers of the even divisors of n minus the sum of the k th powers of the odd divisors of n .</p>
+<p>Adopt the convention that Ramanujan&#x27;s if x is not an integer.</p>
+<h2>Divisor sum convolutions</h2>
+<p>Here &quot;convolution&quot; does not mean &quot;Dirichlet convolution&quot; but instead refers to the formula for the coefficients of the product of two power series:</p>
+<p>The sequence is called the convolution or the Cauchy product of the sequences a n and b n .</p>
+<p>These formulas may be proved analytically (see Eisenstein series) or by elementary methods.</p>
+<ul><li>where τ ( n ) is Ramanujan&#x27;s function.</li></ul>
+<p>Since σ k ( n ) (for natural number k ) and τ ( n ) are integers, the above formulas can be used to prove congruences for the functions. See Ramanujan tau function for some examples.</p>
+<p>Extend the domain of the partition function by setting</p>
+<ul><li>This recurrence can be used to compute p ( n ).</li></ul>
+<h2>Class number related</h2>
+<p>Peter Gustav Lejeune Dirichlet discovered formulas that relate the class number h of quadratic number fields to the Jacobi symbol.</p>
+<p>An integer D is called a fundamental discriminant if it is the discriminant of a quadratic number field. This is equivalent to D ≠ 1 and either a) D is squarefree and D ≡ 1 (mod 4) or b) D ≡ 0 (mod 4), D /4 is squarefree, and D /4 ≡ 2 or 3 (mod 4).</p>
+<p>Extend the Jacobi symbol to accept even numbers in the &quot;denominator&quot; by defining the Kronecker symbol:</p>
+<p>Then if D 3 and h . Again, let D be a fundamental discriminant, D 5040,</p>
+<p>(where γ is the Euler–Mascheroni constant). This is Robin&#x27;s theorem.</p>
+<h2>Menon&#x27;s identity</h2>
+<p>In 1965 P Kesava Menon proved</p>
+<p>This has been generalized by a number of mathematicians. For example,</p>
+<ul><li>B. Sury</li><li>N. Rao where a 1 , a 2 , ..., a s are integers, gcd( a 1 , a 2 , ..., a s , n ) = 1.</li><li>László Fejes Tóth where m 1 and m 2 are odd, m = lcm( m 1 , m 2 ).</li></ul>
+<p>In fact, if f is any arithmetical function</p>
+<p>where stands for Dirichlet convolution.</p>
+<h2>Miscellaneous</h2>
+<p>Let m and n be distinct, odd, and positive. Then the Jacobi symbol satisfies the law of quadratic reciprocity:</p>
+<p>Let D ( n ) be the arithmetic derivative. Then the logarithmic derivative See Arithmetic derivative for details.</p>
+<p>Let λ ( n ) be Liouville&#x27;s function. Then</p>
+<ul><li>and</li></ul>
+<p>Let λ ( n ) be Carmichael&#x27;s function. Then</p>
+<ul><li>Further,</li></ul>
+<p>See Multiplicative group of integers modulo n and Primitive root modulo n.</p>
+<ul><li>Note that</li><li>Compare this with</li><li>where τ ( n ) is Ramanujan&#x27;s function.</li></ul>
+<h2>First 100 values of some arithmetic functions</h2>
+<p>Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Arithmetic_function</p>
+</main>
+</body>
+</html>

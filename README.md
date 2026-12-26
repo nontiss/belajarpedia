@@ -67,7 +67,37 @@ git push
 ## Dataset dan kualitas
 
 <!-- STATS-AUTO:START -->
-(Blok ini diisi otomatis oleh build.py dari manifest dataset setiap build/publish. Angka artikel, batch, sha256, komposisi sumber, dan catatan audit di bawah dihitung dari data yang sama dengan sitemap live, beranda, dan halaman dataset — jangan edit manual di antara penanda ini.)
+**8.007 artikel terbit** — 8.001 artikel dataset JSONL dari 8 batch + 6 artikel awal pemilik wiki (halaman artikel; tidak ada di JSONL batch).
+Angka di blok ini dihitung otomatis oleh `build.py` dari folder `articles/` dan `dataset/manifest.json` tiap batch pada build yang sama dengan sitemap live, beranda, dan halaman dataset — jadi selalu cocok. Jangan edit manual di antara penanda STATS-AUTO.
+
+Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
+- Batch 1: 1.000 artikel, JSONL 15917215 byte (15.2 MiB), sha256 f230d34cae6e…
+- Batch 2: 1.000 artikel, JSONL 14605698 byte (13.9 MiB), sha256 ceb7f4130aaf…
+- Batch 3: 1.000 artikel, JSONL 20032178 byte (19.1 MiB), sha256 8b21c0413491…
+- Batch 4: 1.000 artikel, JSONL 14681092 byte (14.0 MiB), sha256 1185d31ae050…
+- Batch 5: 1.000 artikel, JSONL 14864091 byte (14.2 MiB), sha256 fa67a40e1614…
+- Batch 6: 1.000 artikel, JSONL 13239567 byte (12.6 MiB), sha256 e5cfffcb1ae1…
+- Batch 7: 1.000 artikel, JSONL 13132983 byte (12.5 MiB), sha256 5d4689cee70e…
+- Batch 8: 1.001 artikel, JSONL 11355882 byte (10.8 MiB), sha256 d7dcf0baa81b…
+
+Komposisi per sumber (gabungan semua batch):
+- Wikipedia Bahasa Indonesia: 5.411 artikel
+- Wikipedia Inggris: 900 artikel
+- Project Gutenberg (domain publik): 532 artikel
+- Wikisource Indonesia / buku terbuka: 435 artikel
+- Wikisource Inggris / buku terbuka: 420 artikel
+- Wikibuku Indonesia: 175 artikel
+- Wikibooks Inggris: 60 artikel
+- Wikikutip Indonesia: 32 artikel
+- Wikivoyage Indonesia: 30 artikel
+- Aplikasi Wiki latihan AI milik pemilik: 5 artikel
+- kirim_publik: 1 artikel
+
+Total ukuran dataset JSONL semua batch: 117828706 byte (112.4 MiB).
+
+### Dua arti "bersih" — jangan dicampur
+- Bersih secara teknis (seluruh korpus): markup/wikitext sisa, spam, PII/secret, teks terpotong atau rusak, dan duplikat slug/judul/isi disaring oleh gerbang cleaning dan diaudit ulang dengan pola otomatis; buktinya sha256 dan hitungan di manifest tiap batch.
+- Benar secara fakta (hanya sebesar sampel audit): dari seluruh korpus dataset, sampel sebanyak 128 artikel diperiksa (metode dan temuan per batch di dataset/audit-manifest.json; provenance lengkap 128/128, lisensi dikenal 128/128, URL sumber hidup HTTP 200 sebanyak 117). Angka ini — bukan seluruh artikel — adalah batas klaim verifikasi faktual BelajarPedia. Di luar sampel, isi dipertahankan sesuai sumber berlisensinya.
 <!-- STATS-AUTO:END -->
 
 ### Gerbang cleaning yang terbukti jalan di semua sumber

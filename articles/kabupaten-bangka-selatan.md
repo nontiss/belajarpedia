@@ -32,6 +32,6 @@ Kabupaten Bangka Selatan terdiri dari 8 kecamatan, yaitu:
 - Tukak Sadai
 ## Penduduk
 Berdasarkan hasil Sensus Penduduk Indonesia 2020, jumlah penduduk Kabupaten Bangka Selatan pada tahun 2020 sebanyak 198.189 jiwa terdiri dari 102.447 laki-laki dan 95.742 perempuan, mengalami pertumbuhan sebesar 1,34% dari tahun Sensus Penduduk Indonesia 2010.
-Nama kecamatan !Jumlah penduduk !Luas wilayah!Jumlah desa!Jumlah kelurahan
+! width="26%"|Nama kecamatan !! width="15%"|Jumlah penduduk !! width="15%"|Luas wilayah!! width="13%"|Jumlah desa!! width="19%"|Jumlah kelurahan
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kabupaten_Bangka_Selatan

@@ -46,7 +46,7 @@ Per tahun 2026, terdapat 18 cabang IMAX di Indonesia, 11 di antaranya sudah meng
 ! Jumlah Kursi
 !Ukuran Layar (meter)
 !Jumlah Studio
-! Daerah Khusus Ibukota Jakarta
+! colspan="6" |Daerah Khusus Ibukota Jakarta
 - One District at Puri XXI, Tangerang, Banten
 ## Tarif
 21 Cineplex menetapkan tarif tiket yang berbeda-beda untuk tiap bioskop yang mereka kelola, tergantung dengan hari penayangan, jenis, dan lokasi bioskop. Terdapat tiga skema besar tarif, yakni hari Senin hingga Kamis, hari Jumat dan H-1 hari libur, serta hari Sabtu, Minggu, dan hari libur. Film konser umumnya menetapkan tarif khusus yang jauh lebih tinggi karena harus membayar pajak hiburan kepada Pemerintah Indonesia. Mengecualikan film konser, per tahun 2026, tarif Cinema 21 berkisar antara Rp25.000 hingga Rp50.000, tarif Cinema XXI berkisar antara Rp20.000 hingga Rp75.000, tarif The Premiere berkisar antara Rp60.000 hingga Rp300.000, dan tarif IMAX berkisar antara Rp35.000 hingga Rp90.000. Tarif tiket terendah, Rp20.000, ditetapkan oleh Citiplaza Bondowoso XXI, Green Walk Mall XXI, Pekanbaru Xchange XXI, Transmart Jember XXI, Transmart Kupang XXI, dan Transmart Ngagel XXI pada hari Senin hingga hari Kamis. Tarif tiket tertinggi, Rp300.000, ditetapkan oleh Plaza Senayan Premiere dan Pondok Indah 2 Premiere pada hari Sabtu, Minggu, dan hari libur.

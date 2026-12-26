@@ -11,10 +11,10 @@ Pada tahun 1995, 7 desa dari Kecamatan Badegan memisahkan diri dan bergabung den
 Badegan adalah kecamatan di Ponorogo yang terletak di ujung barat dan berbatasan dengan Provinsi Jawa Tengah. Kecamatan ini dilewati Jalan Raya Ponorogo-Solo yang memanjang dari Desa Bandaralim di ujung timur dan Desa Biting di ujung barat. Desa paling selatan, sekaligus yang terluas dan tertinggi adalah Desa Dayakan yang didominasi perbukitan. Perbukitan ini termasuk dalam rangkaian Pegunungan Kidul yang memanjang di selatan Pulau Jawa. Desa Dayakan terdapat banyak kampung terpencil di tengah perbukitan seperti Dukuh Jurang Sempu dan Watuagung yang berbatasan dengan ujung utara Pacitan.
 ## Daftar desa dan dusun
 Pada tahun 2020, secara administratif Kecamatan Badegan terdiri dari 10 Desa yang mencakup beberapa dusun / dukuh / lingkungan yang terbagi lagi menjadi 46 Rukun Warga dan 234 Rukun Tetangga. Dusun atau dukuh tersebut yakni sebagai berikut:
- No.
- Nama Desa
- Nama Dusun / Dukuh / Lingkungan
-style="width:5%"|Ref
+! style="width:1%; text-align=center" | No.
+! style="width:8%" | Nama Desa
+! style="width:25%" | Nama Dusun / Dukuh / Lingkungan
+! class="unsortable" style="width:5%"|Ref
 - Hutan Wisata Kucur
 - Puskesmas Badegan
 ## Monumen Bukit Soeharto

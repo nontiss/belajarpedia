@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Binomial coefficient - BelajarPedia</title>
+<meta name="description" content="In mathematics, the binomial coefficients are the positive integers that occur as coefficients in the binomial theorem. Commonly, a binomial coefficient is indexed by a pair of integers and is written or .">
+<meta property="og:description" content="In mathematics, the binomial coefficients are the positive integers that occur as coefficients in the binomial theorem. Commonly, a binomial coefficient is indexed by a pair of integers and is written or .">
+<meta property="og:title" content="Binomial coefficient - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/binomial-coefficient.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/binomial-coefficient.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">In mathematics, the binomial coefficients are the positive integers that occur as coefficients in the binomial theorem. Commonly, a binomial coefficient is indexed by a pair of integers and is written or .</p><p>In mathematics, the binomial coefficients are the positive integers that occur as coefficients in the binomial theorem. Commonly, a binomial coefficient is indexed by a pair of integers and is written or . It is the coefficient of the term in the polynomial expansion of the binomial power ; this coefficient can be computed by the multiplicative formula</p>
+<p>which using factorial notation can be compactly expressed as</p>
+<p>For example, the fourth power of is</p>
+<p>and the binomial coefficient is the coefficient of the term.</p>
+<p>Arranging the numbers in successive rows for gives a triangular array called Pascal&#x27;s triangle, satisfying the recurrence relation</p>
+<p>The binomial coefficients occur in many areas of mathematics, and especially in combinatorics. In combinatorics the symbol is usually read as &quot; choose &quot; because there are ways to choose an (unordered) subset of elements from a fixed set of elements. For example, there are ways to choose elements from , namely , , , , and .</p>
+<p>The binomial coefficients can be extended to accept more general families of inputs. When is a nonnegative integer and is an integer such that or , it is common to define . If is a nonnegative integer and is any complex number, the first multiplicative formula above can be used to define . Many of the properties of binomial coefficients continue to hold in these more general contexts.</p>
+<h2>History and notation</h2>
+<p>Andreas von Ettingshausen introduced the notation in 1826, although the numbers were known centuries earlier (see Pascal&#x27;s triangle). Around 1150, the Indian mathematician Bhaskaracharya gave an exposition of binomial coefficients in his book Līlāvatī .</p>
+<p>Alternative notations include , , , , , and , in all of which the stands for combinations or choices ; the notation means the number of ways to choose out of objects. Many calculators use variants of the because they can represent it on a single-line display. In this form the binomial coefficients are easily compared to the numbers of -permutations of , written as , etc.</p>
+<h2>Definition and interpretations</h2>
+<p>For natural numbers (taken to include 0) and , the binomial coefficient can be defined as the coefficient of the monomial in the expansion of . The same coefficient also occurs (if ) in the binomial formula</p>
+<p>(valid for any elements , of a commutative ring),</p>
+<p>which explains the name &quot;binomial coefficient&quot;.</p>
+<p>Another occurrence of this number is in combinatorics, where it gives the number of ways, disregarding order, that objects can be chosen from among objects; more formally, the number of -element subsets (or -combinations) of an -element set. This number can be seen as equal to that of the first definition, independently of any of the formulas below to compute it: if in each of the factors of the power one temporarily labels the term with an index (running from to ), then each subset of indices gives after expansion a contribution , and the coefficient of that monomial in the result will be the number of such subsets. This shows in particular that is a natural number for any natural numbers and . There are many other combinatorial interpretations of binomial coefficients (counting problems for which the answer is given by a binomial coefficient expression), for instance the number of words formed of bits (digits 0 or 1) whose sum is is given by , while the number of ways to write where every is a nonnegative integer is given by . Most of these interpretations can be shown to be equivalent to counting -combinations.</p>
+<h2>Computing the value of binomial coefficients</h2>
+<p>Several methods exist to compute the value of without actually expanding a binomial power or counting -combinations.</p>
+<h2>Recursive formula</h2>
+<p>One method uses the recursive, purely additive formula</p>
+<p>for all integers such that ,</p>
+<p>with boundary values</p>
+<p>for all integers .</p>
+<p>The formula follows from considering the set and counting separately (a) the -element groupings that include a particular set element, say &quot; &quot;, in every group (since &quot; &quot; is already chosen to fill one spot in every group, we need only choose from the remaining ) and (b) all the -groupings that don&#x27;t include &quot; &quot;; this enumerates all the possible -combinations of elements. It also follows from tracing the contributions to in . As there is zero or in , one might extend the definition beyond the above boundaries to include when either or . This recursive formula then allows the construction of Pascal&#x27;s triangle, surrounded by white spaces where the zeros, or the trivial coefficients, would be.</p>
+<h2>Multiplicative formula</h2>
+<p>A more efficient method to compute individual binomial coefficients is given by the formula</p>
+<p>where the numerator of the first fraction, , is a falling factorial.</p>
+<p>This formula is easiest to understand for the combinatorial interpretation of binomial coefficients.</p>
+<p>The numerator gives the number of ways to select a sequence of distinct objects, retaining the order of selection, from a set of objects. The denominator counts the number of distinct sequences that define the same -combination when order is disregarded. This formula can also be stated in a recursive form. Using the &quot;C&quot; notation from above, , where . It is readily derived by evaluating and can intuitively be understood as starting at the leftmost coefficient of the -th row of Pascal&#x27;s triangle, whose value is always , and recursively computing the next coefficient to its right until the -th one is reached.</p>
+<p>Due to the symmetry of the binomial coefficients with regard to and , calculation of the above product, as well as the recursive relation, may be optimised by setting its upper limit to the smaller of and .</p>
+<h2>Factorial formula</h2>
+<p>Finally, there is the compact form, often used in proofs and derivations, which makes repeated use of the familiar factorial function:</p>
+<p>where denotes the factorial of . This formula follows from the multiplicative formula above by multiplying numerator and denominator by ; as a consequence it involves many factors common to numerator and denominator. It is less practical for explicit computation (in the case that is small and is large) unless common factors are first cancelled (in particular since factorial values grow very rapidly). The formula does exhibit a symmetry that is less evident from the multiplicative formula (though it is from the definitions)</p>
+<p>which leads to a more efficient multiplicative computational routine. Using the falling factorial notation,</p>
+<h2>Generalization and connection to the binomial series</h2>
+<p>The multiplicative formula allows the definition of binomial coefficients to be extended by replacing by an arbitrary number (negative, real, complex) or even an element of any commutative ring in which all positive integers are invertible:</p>
+<p>With this definition one has a generalization of the binomial formula (with one of the variables set to 1), which justifies still calling the binomial coefficients:</p>
+<p>This formula is valid for all complex numbers and with . It can also be interpreted as an identity of formal power series in , where it actually can serve as definition of arbitrary powers of power series with constant coefficient equal to 1; the point is that with this definition all identities hold that one expects for exponentiation, notably</p>
+<p>If is a nonnegative integer , then all terms with are zero, and the infinite series becomes a finite sum, thereby recovering the binomial formula. However, for other values of , including negative integers and rational numbers, the series is really infinite.</p>
+<h2>Pascal&#x27;s triangle</h2>
+<p>Pascal&#x27;s rule is the important recurrence relation</p>
+<p>which can be used to prove by mathematical induction that is a natural number for all integer and all integer , a fact that is not immediately obvious from . To the left and right of Pascal&#x27;s triangle, the entries (shown as blanks) are all zero.</p>
+<p>Pascal&#x27;s rule also gives rise to Pascal&#x27;s triangle:</p>
+<p>Row number contains the numbers for . It is constructed by first placing 1s in the outermost positions, and then filling each inner position with the sum of the two numbers directly above. This method allows the quick calculation of binomial coefficients without the need for fractions or multiplications. For instance, by looking at row number 5 of the triangle, one can quickly read off that</p>
+<h2>Combinatorics and statistics</h2>
+<p>Binomial coefficients are of importance in combinatorics because they provide ready formulas for certain frequent counting problems:</p>
+<ul><li>There are ways to choose elements from a set of elements. See Combination.</li><li>There are ways to choose elements from a set of elements if repetitions are allowed. See Multiset.</li><li>There are strings containing ones and zeros.</li><li>There are strings consisting of ones and zeros such that no two ones are adjacent.</li><li>The Catalan numbers are .</li><li>The binomial distribution in statistics is .</li></ul>
+<h2>Binomial coefficients as polynomials</h2>
+<p>For any nonnegative integer , the expression can be written as a polynomial with denominator :</p>
+<p>this presents a polynomial in with rational coefficients.</p>
+<p>As such, it can be evaluated at any real or complex number to define binomial coefficients with such first arguments. These &quot;generalized binomial coefficients&quot; appear in Newton&#x27;s generalized binomial theorem.</p>
+<p>For each , the polynomial can be characterized as the unique degree polynomial satisfying and .</p>
+<p>Its coefficients are expressible in terms of Stirling numbers of the first kind:</p>
+<p>The derivative of can be calculated by logarithmic differentiation:</p>
+<p>This can cause a problem when evaluated at integers from to , but using identities below we can compute the derivative as:</p>
+<h2>Binomial coefficients as a basis for the space of polynomials</h2>
+<p>Over any field of characteristic 0 (that is, any field that contains the rational numbers), each polynomial of degree at most is uniquely expressible as a linear combination of binomial coefficients, because the binomial coefficients consist of one polynomial of each degree. The coefficient is the -th difference of the sequence , , , . Explicitly,</p>
+<h2>Integer-valued polynomials</h2>
+<p>Each polynomial is integer-valued: it has an integer value at all integer inputs . (One way to prove this is by induction on using Pascal&#x27;s identity.) Therefore, any integer linear combination of binomial coefficient polynomials is integer-valued too. Conversely, ( ) shows that any integer-valued polynomial is an integer linear combination of these binomial coefficient polynomials. More generally, for any subring of a characteristic 0 field , a polynomial in takes values in at all integers if and only if it is an -linear combination of binomial coefficient polynomials.</p>
+<h2>Example</h2>
+<p>The integer-valued polynomial can be rewritten as</p>
+<h2>Identities involving binomial coefficients</h2>
+<p>The factorial formula facilitates relating nearby binomial coefficients. For instance, if is a positive integer and is arbitrary, then</p>
+<p>and, with a little more work,</p>
+<p>We can also get</p>
+<p>Moreover, the following may be useful:</p>
+<p>For constant , we have the following recurrence:</p>
+<p>To sum up, we have</p>
+<h2>Sums of the binomial coefficients</h2>
+<p>The formula</p>
+<p>says that the elements in the -th row of Pascal&#x27;s triangle always add up to 2 raised to the -th power. This is obtained from the binomial theorem ( ) by setting and . The formula also has a natural combinatorial interpretation: the left side sums the number of subsets of of sizes , giving the total number of subsets. (That is, the left side counts the power set of .) However, these subsets can also be generated by successively choosing or excluding each element ; the independent binary choices (bit-strings) allow a total of choices. The left and right sides are two ways to count the same collection of subsets, so they are equal.</p>
+<p>The formulas</p>
+<p>and</p>
+<p>follow from the binomial theorem after differentiating with respect to (twice for the latter) and then substituting .</p>
+<p>The Chu–Vandermonde identity, which holds for any complex values and and any non-negative integer , is</p>
+<p>and can be found by examination of the coefficient of in the expansion of using equation ( ). When , equation ( ) reduces to equation ( ). In the special case , using ( ), the expansion ( ) becomes (as seen in Pascal&#x27;s triangle at right)</p>
+<p>where the term on the right side is a central binomial coefficient.</p>
+<p>Another form of the Chu–Vandermonde identity, which applies for any integers , , and satisfying , is</p>
+<p>The proof is similar, but uses the binomial series expansion ( ) with negative integer exponents.</p>
+<p>When , equation ( ) gives the hockey-stick identity</p>
+<p>and its relative</p>
+<p>Let denote the -th Fibonacci number.</p>
+<p>Then</p>
+<p>This can be proved by induction using ( ) or by Zeckendorf&#x27;s representation. A combinatorial proof is given below.</p>
+<h2>Multisections of sums</h2>
+<p>For integers and such that , series multisection gives the following identity for the sum of binomial coefficients:</p>
+<p>For small , these series have particularly nice forms; for example,</p>
+<h2>Partial sums</h2>
+<p>Although there is no closed formula for partial sums</p>
+<p>of binomial coefficients, one can again use ( ) and induction to show that for ,</p>
+<p>with special case</p>
+<p>for . This latter result is also a special case of the result from the theory of finite differences that for any polynomial of degree less than ,</p>
+<p>Differentiating ( ) times and setting yields this for</p>
+<p>when ,</p>
+<p>and the general case follows by taking linear combinations of these.</p>
+<p>When is of degree less than or equal to ,</p>
+<p>where is the coefficient of degree in .</p>
+<p>More generally for ( ),</p>
+<p>where and are complex numbers. This follows immediately applying ( ) to the polynomial instead of , and observing that still has degree less than or equal to , and that its coefficient of degree is d n a n .</p>
+<p>The series is convergent for . This formula is used in the analysis of the German tank problem. It follows from which is proved by induction on .</p>
+<h2>Identities with combinatorial proofs</h2>
+<p>Many identities involving binomial coefficients can be proved by combinatorial means. For example, for nonnegative integers , the identity</p>
+<p>(which reduces to ( ) when ) can be given a double counting proof, as follows. The left side counts the number of ways of selecting a subset of with at least elements, and marking elements among those selected. The right side counts the same thing, because there are ways of choosing a set of elements to mark, and to choose which of the remaining elements of also belong to the subset.</p>
+<p>In Pascal&#x27;s identity</p>
+<p>both sides count the number of -element subsets of : the two terms on the right side group them into those that contain element and those that do not.</p>
+<p>The identity ( ) also has a combinatorial proof. The identity reads</p>
+<p>Suppose you have empty squares arranged in a row and you want to mark (select) of them. There are ways to do this. On the other hand, you may select your squares by selecting squares from among the first and squares from the remaining squares; any from 0 to will work. This gives</p>
+<p>Now apply ( ) to get the result.</p>
+<p>If one denotes by the sequence of Fibonacci numbers, indexed so that , then the identity</p>
+<p>has the following combinatorial proof. One may show by induction that counts the number of ways that a strip of squares may be covered by and tiles. On the other hand, if such a tiling uses exactly of the tiles, then it uses of the tiles, and so uses tiles total. There are ways to order these tiles, and so summing this coefficient over all possible values of gives the identity.</p>
+<h2>Sum of coefficients row</h2>
+<p>The number of -combinations for all , , is the sum of the -th row (counting from 0) of the binomial coefficients. These combinations are enumerated by the 1 digits of the set of base 2 numbers counting from 0 to , where each digit position is an item from the set of .</p>
+<h2>Dixon&#x27;s identity</h2>
+<p>Dixon&#x27;s identity is</p>
+<p>or, more generally,</p>
+<p>where , , and are non-negative integers.</p>
+<h2>Continuous identities</h2>
+<p>Certain trigonometric integrals have values expressible in terms of binomial coefficients: For any ,</p>
+<p>These can be proved by using Euler&#x27;s formula to convert trigonometric functions to complex exponentials, expanding using the binomial theorem, and integrating term by term.</p>
+<h2>Congruences</h2>
+<p>If is prime, then for every with .</p>
+<p>More generally, this remains true if is any number and is such that all the numbers between 1 and are coprime to .</p>
+<p>Indeed, we have</p>
+<h2>Generating functions</h2>
+<p>These generating functions of and/or can be interpreted as actual functions defined by absolutely converging series when and/or are close enough to zero, but are not necessarily absolutely convergent series for arbitrary values of and/or .</p>
+<h2>Ordinary generating functions</h2>
+<p>For a fixed , not necessarily an integer, the ordinary generating function of the sequence is</p>
+<p>For a fixed non-negative integer , the ordinary generating function of the sequence , is</p>
+<p>The bivariate generating function of the binomial coefficients is</p>
+<p>A symmetric bivariate generating function of the binomial coefficients is</p>
+<p>which is the same as the previous generating function after the substitution .</p>
+<h2>Exponential generating function</h2>
+<p>A symmetric exponential bivariate generating function of the binomial coefficients is:</p>
+<h2>Divisibility properties</h2>
+<p>In 1852, Kummer proved that if and are nonnegative integers and is a prime number, then the largest power of dividing equals , where is the number of carries when and are added in base .</p>
+<p>Equivalently, the exponent of a prime in</p>
+<p>equals the number of nonnegative integers such that the fractional part of is greater than the fractional part of . (For example, is not divisible by if every digit in the base- representation of is less than or equal to the corresponding digit in the base- representation of .) It can be deduced from this that is divisible by . In particular therefore it follows that divides for all positive integers and such that . However this is not true of higher powers of : for example 9 does not divide .</p>
+<p>Any integer divides almost all binomial coefficients. More precisely, fix an integer and let denote the number of binomial coefficients with such that divides . Then</p>
+<p>Since the number of binomial coefficients with is , this implies that the density of binomial coefficients divisible by goes to 1.</p>
+<p>Binomial coefficients have divisibility properties related to least common multiples of consecutive integers. For example:</p>
+<p>divides .</p>
+<p>is a multiple of .</p>
+<p>Another fact:</p>
+<p>An integer is prime if and only if</p>
+<p>all the intermediate binomial coefficients</p>
+<p>are divisible by .</p>
+<p>Proof:</p>
+<p>When is prime, divides</p>
+<p>for all</p>
+<p>because is a natural number and divides the numerator but not the denominator.</p>
+<p>When is composite, let be the smallest prime factor of and let . Then and</p>
+<p>otherwise the numerator has to be divisible by , this can only be the case when is divisible by . But is divisible by , so does not divide and because is prime, we know that does not divide and so the numerator cannot be divisible by .</p>
+<h2>Bounds and asymptotic formulas</h2>
+<p>The following bounds for hold for all values of and such that :</p>
+<p>The first inequality follows from the fact that</p>
+<p>and each of these terms in this product is . A similar argument can be made to show the second inequality. The final strict inequality is equivalent to , that is clear since the RHS is a term of the exponential series .</p>
+<p>From the divisibility properties we can infer that</p>
+<p>where both equalities can be achieved.</p>
+<p>where is the binary entropy function. It can be further tightened to</p>
+<p>for all .</p>
+<h2>Both n and k large</h2>
+<p>Stirling&#x27;s approximation yields the following approximation, valid when both tend to infinity:</p>
+<p>Because the inequality forms of Stirling&#x27;s formula also bound the factorials, slight variants on the above asymptotic approximation give exact bounds.</p>
+<p>In particular, when is sufficiently large, one has</p>
+<p>and . More generally, for and (again, by applying Stirling&#x27;s formula to the factorials in the binomial coefficient),</p>
+<p>If is large and is linear in , various precise asymptotic estimates exist for the binomial coefficient . For example, if then</p>
+<p>where .</p>
+<h2>much larger than</h2>
+<p>If is large and is (that is, if ), then</p>
+<p>where again is the little o notation.</p>
+<h2>Sums of binomial coefficients</h2>
+<p>A simple upper bound for the sum of binomial coefficients can be obtained using a rough estimate for the multiplicative formula for and then the binomial theorem:</p>
+<p>More precise bounds are given by</p>
+<p>valid for all integers with .</p>
+<h2>Generalized binomial coefficients</h2>
+<p>The infinite product formula for the gamma function also gives an expression for binomial coefficients</p>
+<p>which yields the asymptotic formulas</p>
+<p>as .</p>
+<p>This asymptotic behaviour is contained in the approximation</p>
+<p>as well. (Here is the -th harmonic number and is the Euler–Mascheroni constant.)</p>
+<p>Further, the asymptotic formula</p>
+<p>hold true, whenever and for some complex number .</p>
+<h2>Generalizations</h2>
+<h2>Generalization to multinomials</h2>
+<p>Binomial coefficients can be generalized to multinomial coefficients defined to be the number:</p>
+<p>where</p>
+<p>While the binomial coefficients represent the coefficients of , the multinomial coefficients</p>
+<p>represent the coefficients of the polynomial</p>
+<p>The case gives binomial coefficients:</p>
+<p>The combinatorial interpretation of multinomial coefficients is distribution of distinguishable elements over (distinguishable) containers, each containing exactly k i elements, where is the index of the container.</p>
+<p>Multinomial coefficients have many properties similar to those of binomial coefficients, for example the recurrence relation:</p>
+<p>and symmetry:</p>
+<p>where is a permutation of .</p>
+<h2>Taylor series</h2>
+<p>Using Stirling numbers of the first kind the series expansion around any arbitrarily chosen point is</p>
+<h2>Binomial coefficient with</h2>
+<p>The definition of the binomial coefficients can be extended to the case where is real and is integer.</p>
+<p>In particular, the following identity holds for any non-negative integer :</p>
+<p>This shows up when expanding into a power series using the Newton binomial series :</p>
+<h2>Products of binomial coefficients</h2>
+<p>One can express the product of two binomial coefficients as a linear combination of binomial coefficients:</p>
+<p>where the connection coefficients are multinomial coefficients. In terms of labelled combinatorial objects, the connection coefficients represent the number of ways to assign labels to a pair of labelled combinatorial objects—of weight and respectively—that have had their first labels identified, or glued together to get a new labelled combinatorial object of weight . (That is, to separate the labels into three portions to apply to the glued part, the unglued part of the first object, and the unglued part of the second object.) In this regard, binomial coefficients are to exponential generating series what falling factorials are to ordinary generating series.</p>
+<p>The product of all binomial coefficients in the -th row of the Pascal triangle is given by the formula:</p>
+<h2>Partial fraction decomposition</h2>
+<p>The partial fraction decomposition of the reciprocal is given by</p>
+<h2>Newton&#x27;s binomial series</h2>
+<p>Newton&#x27;s binomial series, named after Sir Isaac Newton, is a generalization of the binomial theorem to infinite series:</p>
+<p>The identity can be obtained by showing that both sides satisfy the differential equation .</p>
+<p>The radius of convergence of this series is 1. An alternative expression is</p>
+<p>where the identity</p>
+<p>is applied.</p>
+<h2>Multiset (rising) binomial coefficient</h2>
+<p>Binomial coefficients count subsets of prescribed size from a given set. A related combinatorial problem is to count multisets of prescribed size with elements drawn from a given set, that is, to count the number of ways to select a certain number of elements from a given set with the possibility of selecting the same element repeatedly. The resulting numbers are called multiset coefficients ; the number of ways to &quot;multichoose&quot; (i.e., choose with replacement) items from an element set is denoted .</p>
+<p>To avoid ambiguity and confusion with &#x27;s main denotation in this article, let and .</p>
+<p>Multiset coefficients may be expressed in terms of binomial coefficients by the rule</p>
+<p>One possible alternative characterization of this identity is as follows:</p>
+<p>We may define the falling factorial as</p>
+<p>and the corresponding rising factorial as</p>
+<p>so, for example,</p>
+<p>Then the binomial coefficients may be written as</p>
+<p>while the corresponding multiset coefficient is defined by replacing the falling with the rising factorial:</p>
+<h2>Generalization to negative integers n</h2>
+<p>For any ,</p>
+<p>In particular, binomial coefficients evaluated at negative integers are given by signed multiset coefficients. In the special case , this reduces to .</p>
+<p>For example, if and , then and :</p>
+<h2>Two real or complex valued arguments</h2>
+<p>The binomial coefficient is generalized to two real or complex valued arguments using the gamma function or beta function via</p>
+<p>This definition inherits these following additional properties from :</p>
+<p>moreover,</p>
+<p>The resulting function has been little-studied, apparently first being graphed in . Notably, many binomial identities fail: but for positive (so negative). The behavior is quite complex, and markedly different in various octants (that is, with respect to the and axes and the line ), with the behavior for negative having singularities at negative integer values and a checkerboard of positive and negative regions:</p>
+<ul><li>in the octant it is a smoothly interpolated form of the usual binomial, with a ridge (&quot;Pascal&#x27;s ridge&quot;).</li><li>in the octant and in the quadrant the function is close to zero.</li><li>in the quadrant the function is alternatingly very large positive and negative on the parallelograms with vertices</li><li>in the octant the behavior is again alternatingly very large positive and negative, but on a square grid.</li><li>in the octant it is close to zero, except for near the singularities.</li></ul>
+<h2>Generalization to q -series</h2>
+<p>The binomial coefficient has a -analog generalization known as the Gaussian binomial coefficient. These coefficients are polynomials in an indeterminate (traditionally denoted ) and have applications to many enumerative problems in combinatorics, such as counting the number of linear subspaces of a vector space over a finite field and counting the number of subsets of with certain symmetries (an instance of the cyclic sieving phenomenon).</p>
+<h2>Generalization to infinite cardinals</h2>
+<p>The definition of the binomial coefficient can be generalized to infinite cardinals by defining:</p>
+<p>where is some set with cardinality . One can show that the generalized binomial coefficient is well-defined, in the sense that no matter what set we choose to represent the cardinal number , will remain the same. For finite cardinals, this definition coincides with the standard definition of the binomial coefficient.</p>
+<p>Assuming the Axiom of Choice, one can show that for any infinite cardinal .</p>
+<p>Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Binomial_coefficient</p>
+</main>
+</body>
+</html>

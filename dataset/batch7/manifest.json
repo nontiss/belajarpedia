@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-26T09:30:33.905790+00:00",
-  "updated_at": "2026-12-26T09:51:00.707162+00:00",
+  "updated_at": "2026-12-26T09:46:45+00:00",
   "batch": 7,
   "b2_prefix": "published/dataset-1000-7/",
   "target": 1000,
@@ -450,11 +450,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 13216695,
+  "articles_total_bytes": 13217928,
   "dataset": {
     "path": "dataset/batch7/dataset.jsonl",
-    "bytes": 13131177,
-    "sha256": "72468a188e51c2361819988a4be802bb896fb9595ebc708477d1c20648587259",
+    "bytes": 13132983,
+    "sha256": "5d4689cee70e88892a2700282c416c8793d5682e6e20bb15e02520c85303c619",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [

@@ -33,14 +33,14 @@ Badan-badan atau lembaga perekonomian lainnya tidak dibentuk oleh Jepang di daer
 - Kabupaten Kerinci .
 Luas daerah Propinsi Jambi tersebut di atas diperkirakan 53.244 kilometer persegi, dengan jumlah penduduk 1.245.941 jiwa, terletak antara 0°45'-2°45' Lintang Selatan dan 101°10′-104°55′ Bujur Timur, Haris dan Sani kembali dilantik pada periode kedua oleh Presiden Republik Indonesia, Prabowo Subianto di Istana Negara, Jakarta pada 20 Februari 2025, untuk masa jabatan 2025–2030.
 ! Potret
-! Gubernur
+! colspan="2" |Gubernur
 ! Mulai menjabat
 ! Akhir menjabat
 ! Potret
-! Wakil Gubernur
+! colspan="2" |Wakil Gubernur
 ! Periode
 ! Referensi
- 10
+! rowspan="2" style="background:#D3D3D3; color:black" | 10
 Mengelilingi provinsi Jambi, terdapat provinsi lain, yaitu provinsi Riau di sebelah utara provinsi Sumatera Barat di sebelah barat, provinsi Sumatera Selatan dan provinsi Bengkulu di sebelah selatan titik letak yang demikian merupakan wilayah strategis bagi jalur perdagangan dari dulu hingga sekarang. Seluas 95,44 persen meliputi daratan dan seluas 4,66 persen meliputi wilayah perairan. Sekitar 42,73 persen atau seluas 2.1 juta hektar merupakan kawasan hutan yang terbentang dari Taman Nasional Kerinci Seblat (TNKS) di sebelah Barat hingga Taman Nasional Berbak (TNB) di sebelah Timur. Sisanya, seluas 57,27 persen atau 2,9 juta hektar merupakan Kawasan Pertanian dan Non Pertanian. Suku Batin dan Penghulu kebudayaannya berunsur Melayu dan beberapa mengalami perpaduan dengan budaya Minangkabau, banyak bermukim di Kabupaten Bungo, Merangin, Tebo, dan Sarolangun. Sedangkan Suku Pindah, kebudayaannya perpaduan Melayu dan budaya Palembang yang bermukim dibeberapa kecamatan di Kabupaten Batanghari dan Sarolangun. Sementara Suku Kerinci berada di daerah Kabupaten Kerinci dan Kota Sungai Penuh. Adat istiadat dan budaya Suku Kerinci masih serumpun atau dekat dengan Minangkabau yang juga menganut sistem matrilineal.
 Berdasarkan data Sensus Penduduk Indonesia 2000, BPS mencatat suku asal Jambi sebanyak 1.102.628 jiwa atau 45,81% dari 2.407.166 jiwa. Dan BPS lebih menjabarkan banyaknya penduduk berdasarkan suku di Jambi dengan rincian, suku Jambi sebanyak 834.504 jiwa atau 34,67% dari 2.407.166 jiwa penduduk. Kemudian suku Kerinci sebanyak 254.125 jiwa atau 10,56% dan suku Batin sebanyak 13.999 jiwa atau 0,58%.
 Sementara pada Badan Pusat Statistik (BPS) dalam Sensus Penduduk Indonesia 2010, provinsi Jambi jumlah penduduknya 3.069.768 jiwa. Penduduk dengan suku asli provinsi Jambi yakni suku Melayu Jambi, Kerinci, Batin, Penghulu dan Pindah merupakan etnis terbanyak yakni sebanyak 1.337.521 jiwa atau 43,57%.

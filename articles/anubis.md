@@ -30,13 +30,13 @@ One of the roles of Anubis was as the "Guardian of the Scales." The critical sce
 ## Portrayal in art
 Anubis was one of the most frequently represented deities in ancient Egyptian art. He is depicted in royal tombs as early as the First Dynasty. The African jackal was the species depicted and the template of numerous Ancient Egyptian deities, including Anubis. An extremely rare depiction of him in fully human form was found in a chapel of Ramesses II in Abydos.
 Anubis is often depicted wearing a ribbon and holding a nḫ3ḫ3 "flail" in the crook of his arm.
-Anubis, Harpocrates, Isis and Serapis, antique fresco in Pompeii, Italy
-Stela of Siamun and Taruy worshipping Anubis
-The king with Anubis, from the tomb of Horemheb; 1323-1295 BC; tempera on paper; Metropolitan Museum of Art
-Anubis amulet; 664–30 BC; faience; height: 4.7 cm; Metropolitan Museum of Art
-Recumbent Anubis; 664–30 BC; limestone, originally painted black; height: 38.1 cm, length: 64 cm, width: 16.5 cm; Metropolitan Museum of Art
-Statuette of Anubis; 332–30 BC; plastered and painted wood; 42.3 cm; Metropolitan Museum of Art
-Hermanubis in the November panel of a Roman mosaic calendar from Sousse, Tunisia
+File:Casa degli Amorini Dorati. Fresco. 09.JPG|Anubis, Harpocrates, Isis and Serapis, antique fresco in Pompeii, Italy
+File:Stela of Siamun and Taruy worshipping Anubis MET 90.6.128 01.jpg|Stela of Siamun and Taruy worshipping Anubis
+File:The King with Anubis, Tomb of Haremhab MET DP234736.jpg|The king with Anubis, from the tomb of Horemheb; 1323-1295 BC; tempera on paper; Metropolitan Museum of Art
+File:Anubis Amulet MET DP109371.jpg|Anubis amulet; 664–30 BC; faience; height: 4.7 cm; Metropolitan Museum of Art
+File:Recumbent Anubis MET DP228716.jpg|Recumbent Anubis; 664–30 BC; limestone, originally painted black; height: 38.1 cm, length: 64 cm, width: 16.5 cm; Metropolitan Museum of Art
+File:Statuette of Anubis MET 38.5 EGDP022863.jpg|Statuette of Anubis; 332–30 BC; plastered and painted wood; 42.3 cm; Metropolitan Museum of Art
+File:Sousse_mosaic_calendar_November.JPG|Hermanubis in the November panel of a Roman mosaic calendar from Sousse, Tunisia
 ## Worship
 Although he does not appear in many myths, he was extremely popular with Egyptians and those of other cultures. The Greeks linked him to their god Hermes, the god who guided the dead to the afterlife. The pairing was later known as Hermanubis. Anubis was heavily worshipped because, despite modern beliefs, he gave the people hope. People marveled in the guarantee that their body would be respected at death, their soul would be protected and justly judged.
 Anubis had male priests who sported wood masks with the god's likeness when performing rituals. His cult center was at Cynopolis in Upper Egypt but memorials were built everywhere and he was universally revered in every part of the nation.

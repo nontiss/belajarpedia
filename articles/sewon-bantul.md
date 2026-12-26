@@ -12,8 +12,8 @@ Kelembagaan Kapanewon Sewon saat ini didasarkan pada Peraturan Daerah Kabupaten 
 Kapanewon Sewon berbatasan dengan Kota Yogyakarta di utara, Kapanewon Banguntapan dan Pleret di timur, Kapanewon Bantul dan Jetis di selatan, serta Kapanewon Pajangan dan Kasihan di barat. Sejak pertengahan 2026, jabatan tersebut dipegang oleh Pelaksana Tugas (Plt.) Panewu Kusmardiono, S.Sos., M.Acc.
 ## Wilayah administratif
 Kapanewon Sewon terbagi menjadi 4 kalurahan, 63 padukuhan, dan 462 rukun tetangga (RT).
- Kalurahan
-!  Luas (km2)
+! rowspan="2" style="text-align:left" | Kalurahan
+! rowspan="2" | Luas (km2)
 ## Pendidikan
 ## Perguruan tinggi
 Sejumlah perguruan tinggi berkampus di Sewon, antara lain:

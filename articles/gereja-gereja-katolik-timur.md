@@ -57,16 +57,36 @@ Beberapa Gereja Katolik Timur telah memutuskan untuk mengadopsi keharusan hidup 
 ## Daftar Gereja Katolik Timur
 Di bawah ini adalah daftar Gereja Katolik Timur beserta pusat dan yurisdiksi masing-masing, sebagaimana tercantum dalam Annuario Pontificio , ditambah dengan tarikh persatuan atau pendirian dan jumlah umat masing-masing. Keseluruhan umat Gereja-Gereja Ritus Timur berjumlah kurang lebih 16.336.000 jiwa.
 Eternal Word Television Network (EWTN) juga mengeluarkan daftar serupa, tetapi tidak diurut secara alfabetis seperti dalam Annuario Pontificio dan kanon 28 , serta menambahkan pula Eksarkat Apostolik bagi umat Katolik ritus Bizantin di Republik Ceko, sehingga terkesan sebagai sebuah Gereja otonom tersendiri, sementara Takhta Suci menggolongkan eksarkat apostolik itu sebagai bagian dari Gereja Katolik Bizantium Rutenia.
-Lambang
-Nama
-Tahun bersatu atau berdiri secara sah
-Ritus
-Pusat
-Tingkat struktural
-Yurisdiksi
-Uskup
-Umat
- Total
+! scope="col" |Lambang
+! scope="col" |Nama
+! scope="col" |Tahun bersatu atau berdiri secara sah
+! scope="col" |Ritus
+! scope="col" |Pusat
+! scope="col" |Tingkat struktural
+! scope="col" |Yurisdiksi
+! scope="col" |Uskup
+! scope="col" |Umat
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row"
+! scope="row" | Total
 ## Keanggotaan
 Umat Gereja-Gereja Katolik Timur merupakan persentase kecil dalam Gereja Katolik bilaman dibandingkan dengan umat Gereja Latin yang berjumlah lebih dari 1,2 miliar. Menurut data statistik 2008 yang disusun oleh Catholic Near East Welfare Association (CNEWA), persentase umat Kristen Suryani mencapai 47% dan umat Kristen Bizantin mencapai 46% dari jumlah keseluruhan umat Katolik Timur. Menurut data statistik yang lebih mutakhir, tiga Gereja Timur terbesar adalah Gereja Katolik Yunani Ukraina dengan 5,3 juta umat (25% dari keseluruhan jumlah umat Katolik Timur pada 2008), Gereja Katolik Suriah Malabar dengan 4,6 juta umat (23% dari keseluruhan jumlah umat Katolik Timur pada 2008), dan Gereja Katolik Maronit dengan 3,29 juta umat (20% dari keseluruhan jumlah umat Katolik Timur pada 2008).
 ## Lain-lain

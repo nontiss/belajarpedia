@@ -11,10 +11,10 @@ Dongko merupakan salah satu kecamatan di Trenggalek yang memiliki potensi emas. 
 ## Geografi
 Dongko adalah kecamatan yang terletak di kawasan Pegunungan Kidul, yaitu kawasan perbukitan kapur yang memanjang di selatan Pulau Jawa. Wilayah Dongko didominasi perbukitan yang hijau dengan pemukiman yang menyebar dan berjauhan. Walaupun berupa perbukitan, wilayah Dongko mudah diakses dari kecamatan lain karena jalan yang tidak terlalu menanjak terutama di jalan nasional Trenggalek-Panggul-Pacitan. Beberapa bukit terkenal di Dongko antara lain Bukit Braksinto dan Sengunglung. Bukit-bukit tersebut terbuat dari kapur yang apabila mengalami erosi oleh air menciptakan tebing-tebing indah seperti Air terjun Jurug Waru. Dongko merupakan salah satu kecamatan di Trenggalek yang memiliki potensi emas.
 Batas wilayah Kecamatan Dongko adalah sebagai berikut:
- No.
- Nama Desa
- Nama Dusun / Dukuh
-style="width:5%"|Ref
+! style="width:1%; text-align=center" | No.
+! style="width:8%" | Nama Desa
+! style="width:25%" | Nama Dusun / Dukuh
+! class="unsortable" style="width:5%"|Ref
 - Pendakian Gunung Sengunglung / Semungklung via Sumberbening
 - Bukit Braksinto
 - Puskesmas Dongko

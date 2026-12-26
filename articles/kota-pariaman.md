@@ -35,11 +35,11 @@ Selanjutnya sebagai sarana transportasi untuk angkutan dalam kota dan sekitarnya
 Selain itu kota ini juga memiliki sarana transportasi kereta api reguler (KA Sibinuang) dengan jadwal 4 kali sehari PP yang dioperatori oleh PT KAI DIvre II Sumatera Barat yang menghubungkan kota ini dengan kota Padang. KA Sibinuang melintasi Stasiun Pariaman dan Stasiun Kuraitaji. Pada saat ini jalur KA Sibinuang telah diteruskan hingga ke Stasiun Naras.
 ## Ekonomi
 Sektor perdagangan merupakan sektor yang menyerap tenaga kerja paling banyak di kota Pariaman, yang kemudian disusul oleh sektor jasa, di mana pada kota ini terdapat 2 (dua) unit pasar induk tradisional yakni Pasar Pariaman dan Pasar Kuraitaji serta pasar pembantu yakni Pasar Pagi Nareh, Pasar Cubadak Aia dan Pasar Cubadak Mentawai. Sektor industri cukup berkembang di kota ini terutama industri kimia dan logam. Sedangkan sektor pertanian masih menjanjikan bagi masyarakat setempat di mana sampai tahun 2007 luas areal persawahan yang masih dimiliki kota ini adalah 36.81 % dari total luas wilayahnya, dan sektor pertanian ini juga memberikan konstribusi paling besar yaitu sebesar 27.06 % dari total PDRB kota Pariaman.
-height="17" |Tahun
-height="17" |PDRB atas dasar harga berlaku (miliar rupiah)
-height="17" |PDRB atas dasar harga konstan 2000 (miliar rupiah)
-height="17" |Pertumbuhan (%)
-height="17" |Inflasi (%)
+! style="background: #BDB76B; color: #000080" height="17" |Tahun
+! style="background: #BDB76B; color: #000080" height="17" |PDRB atas dasar harga berlaku (miliar rupiah)
+! style="background: #BDB76B; color: #000080" height="17" |PDRB atas dasar harga konstan 2000 (miliar rupiah)
+! style="background: #BDB76B; color: #000080" height="17" |Pertumbuhan (%)
+! style="background: #BDB76B; color: #000080" height="17" |Inflasi (%)
 ## Budaya
 Masyarakat di kota Pariaman ini memiliki keunikan tersendiri dibandingkan etnis Minangkabau umumnya. Sebagai kawasan yang berada dalam struktur rantau , beberapa pengaruh terutama dari Aceh masih dapat ditelusuri sampai sekarang, di antaranya penamaan atau panggilan untuk seseorang di kawasan ini, misalnya ajo (lelaki dewasa, dengan maksud sama dengan kakak) atau cik uniang (perempuan dewasa, dengan maksud sama dengan kakak) sedangkan panggilan yang biasa digunakan di kawasan darek adalah uda (lelaki) dan uni (perempuan). Selain itu masih terdapat lagi beberapa panggilan yang hanya dikenal di kota ini seperti bagindo, sutan atau sidi (sebuah panggilan kehormatan buat seseorang yang telah menikah dirumah mertuanya tetapi tidak dirumah orang tua kandungnya).
 Kemudian dalam tradisi perkawinan, masyarakat pada kota ini masih mengenal apa yang dinamakan Ba japuik yaitu semacam tradisi di mana pihak mempelai wanita mesti menyediakan uang dengan jumlah tertentu yang digunakan sebagai uang kehormatan untuk keluarga mempelai prianya.

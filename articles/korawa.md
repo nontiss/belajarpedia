@@ -18,8 +18,8 @@ Seluruh putra-putra Dretarastra tumbuh menjadi pria yang gagah-gagah, bergelar a
 Daftar nama para Korawa juga terdapat dalam teks Adiparwa berbahasa Jawa Kuno yang diterbitkan ulang oleh I Gusti Putu Phalgunadi, seorang ahli di bidang sastra Jawa Kuno, dan disertai dengan terjemahan dalam bahasa Inggris.
 Karena adanya beberapa versi naskah Mahabharata , maka ada beberapa versi nama yang ditampilkan bersamaan dalam tabel di bawah ini. Dalam versi wayang kulit, daftar nama para Korawa disusun sesuai urutan abjad, bukan urutan kelahiran.
 ## Versi Mahabharata
-Ke-
-Nama
+! scope="col" |Ke-
+! scope="col" |Nama
 ! Dewanagari
 ! IAST
 ## Widandini

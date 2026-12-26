@@ -13,10 +13,10 @@ Sutojayan atau Lodoyo adalah salah satu kecamatan di Kabupaten Blitar yang terle
 Sutojayan dikenal sebagai awal dari Sungai Lodagung. Lodagung sendiri merupakan singkatan dari Lodoyo - Tulungagung yang membentang dari Bendungan Wlingi Raya (PLTA Wlingi / Jegu) di Sungai Brantas kemudian mengalir hingga Tulungagung untuk mengairi lahan pertanian di sepanjang alirannya. Sungai Lodagung yang melintasi hutan jati di barat kecamatan dikenal sebagai salah satu spot terindah dari sungai ini.
 Batas wilayah Kecamatan Sutojayan adalah sebagai berikut:
 ## Daftar kelurahan
- No.
- Nama Kelurahan
- Nama Dusun / Dukuh / Lingkungan
-style="width:5%"|Ref
+! style="width:1%; text-align=center" | No.
+! style="width:8%" | Nama Kelurahan
+! style="width:25%" | Nama Dusun / Dukuh / Lingkungan
+! class="unsortable" style="width:5%"|Ref
 Jamasan Gong Kyai Pradah berhubungan dengan legenda Pangeran Prabu dari Kesultanan Mataram yang diusir ke hutan Lodoyo oleh Pakubuwono I. Dalam kisah tersebut, Gong Kyai Pradah dijadikan tumbal oleh Pangeran Prabu untuk melindungi rombongannya dari marabahaya hutan Lodoyo yang terkenal angker. Selanjutnya Pangeran Prabu bertapa sendiri dan gongnya dititipkan ke Nyai Potrosuto untuk dirawat dengan cara disiram setiap bulan Syawal dan Maulud.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sutojayan,_Blitar

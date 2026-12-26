@@ -65,15 +65,16 @@ Pada 17 Juni 2022, diumumkan bahwa Klose telah mengambil alih jabatan pelatih ke
 Sebagai pencetak gol yang produktif, Klose merupakan penyerang yang dikenal terutama karena keahliannya di posisi penyerang tengah karena kekuatannya, timing -nya, akurasi elevasi dan sundulan, serta kemampuannya dalam teknik finishing . Pada masa kejayaannya, dia juga merupakan pemain yang dikenal lincah karena keahliannya dalam mengubah laju, gerakan, dan indera posisional di area penalti. Selain kemampuan fisiknya, dia memiliki teknik yang baik, karena kecerdasan taktiknya dan keahlian untuk menginterpretasikan jalannya pertandingan. Dia juga dikenal karena dedikasi dan perilaku yang baik di lapangan. Pada 30 April 2005, saat bermain untuk Werder Bremen, Klose menolak tendangan penalti saat menghadapi Arminia Bielefeld karena merasa bahwa keputusan tersebut tidak tepat. Dia kemudian diberi penghargaan fair play karena tindakannya, meski dia memiliki perasaan campur aduk soal penghargaan tersebut dan menyatakan, "Suatu kehormatan besar bagi saya untuk menerima penghargaan ini, tetapi saya juga merasa sedikit jengkel. Bagi saya, ini merupakan sesuatu yang harus selalu Anda lakukan. Saya akan melakukannya lagi – selalu."
 Pada akhir September 2012, Klose mencetak gol untuk Lazio menggunakan tangannya saat menghadapi Napoli. Dia mengakuinya kepada wasit, yang menarik keputusannya untuk menganulir gol, yang kemudian urung mengganjarkan kartu kuning dan menjabat tangannya. Pada tahun 2016, dia diberikan penghargaan "Sport Ethics Award" oleh Universitas Roma Tor Vergata atas kejujurannya, dan kemudian berkata terkait insiden tersebut, "Napoli? Bagi saya itu mudah, itulah karakter saya. Kita perlu menetapkan contoh yang baik, ... Bahkan jika saya dapat membantu wasit, saya akan melakukannya dengan senang hati."
 ## Statistik karier
-!Klub
-!Musim
-!Liga
-!Piala Nasional
-!Piala Liga
-!Eropa
-!Lainnya
-!Total
-!! Divisi
+!rowspan="2"|Klub
+!rowspan="2"|Musim
+!colspan="3"|Liga
+!colspan="2"|Piala Nasional
+!colspan="2"|Piala Liga
+!colspan="2"|Eropa
+!colspan="2"|Lainnya
+!colspan="2"|Total
+!rowspan="2"
+! Divisi
 ! Tampil
 ! Gol
 ! Tampil
@@ -86,7 +87,7 @@ Pada akhir September 2012, Klose mencetak gol untuk Lazio menggunakan tangannya 
 ! Gol
 ! Tampil
 ! Gol
-!  Total
+! colspan="2"| Total
 ! 120
 ! 44
 ! 11
@@ -97,7 +98,7 @@ Pada akhir September 2012, Klose mencetak gol untuk Lazio menggunakan tangannya 
 ! 3
 ! 147
 ! 52
-!  Total
+! colspan="2"| Total
 ! 89
 ! 53
 ! 8
@@ -108,7 +109,7 @@ Pada akhir September 2012, Klose mencetak gol untuk Lazio menggunakan tangannya 
 ! 8
 ! 132
 ! 63
-!  Total
+! colspan="2"| Total
 ! 98
 ! 24
 ! 19

@@ -32,12 +32,12 @@ Dari jumlah tersebut, PNS terdiri atas 3.507 laki-laki dan 4.895 perempuan, seda
 Berdasarkan data Badan Pusat Statistik, jumlah penduduk Kabupaten Kebumen pada tahun 2024 sebanyak 1.414.754 jiwa, terdiri atas 717.127 laki-laki dan 697.627 perempuan. Laju pertumbuhan penduduk periode 2020–2024 tercatat sebesar 1,27% per tahun, dengan kepadatan penduduk 1.104 jiwa/km2 dan rasio jenis kelamin sebesar 103.
 Kecamatan dengan jumlah penduduk terbanyak adalah Kecamatan Kebumen dengan 135.374 jiwa atau 9,57% dari total penduduk kabupaten. Kecamatan dengan jumlah penduduk paling sedikit adalah Kecamatan Padureso dengan 17.560 jiwa atau 1,24% dari total penduduk. Berdasarkan kepadatan penduduk, Kecamatan Kebumen merupakan kecamatan terpadat dengan 3.220 jiwa/km2, sedangkan Kecamatan Sadang merupakan kecamatan dengan kepadatan penduduk terendah, yaitu 442 jiwa/km2.
 ! Jumlah laki-laki
- Laki-laki
+! style="width:32%" | Laki-laki
 ! Kelompok umur
- Perempuan
+! style="width:32%" | Perempuan
 ! Jumlah perempuan
 ! align="right" | 717.127
-!  Jumlah
+! colspan="3" | Jumlah
 ! align="left" | 697.627
 ## Ketenagakerjaan
 Pada tahun 2024, jumlah penduduk Kabupaten Kebumen berumur 15 tahun ke atas tercatat sebanyak 1.106.025 jiwa. Dari jumlah tersebut, 855.785 jiwa merupakan angkatan kerja, terdiri atas 812.379 penduduk bekerja dan 43.406 pengangguran terbuka. Tingkat partisipasi angkatan kerja tercatat sebesar 77,37%, sedangkan tingkat pengangguran terbuka sebesar 5,07%.

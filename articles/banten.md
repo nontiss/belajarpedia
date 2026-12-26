@@ -44,13 +44,13 @@ Rumah adatnya adalah rumah panggung yang beratapkan daun atap dan lantainya dibu
 ## Pendidikan
 Angka melek huruf di provinsi Banten pada tahun 2020 sebanyak 97,88%, sementara pada tahun 2021 sebanyak 97,78%, turun sebanyak 0,10% dibanding tahun 2020.
 Data Badan Pusat Statistik untuk tahun ajaran 2022/2023, jumlah Sekolah Dasar yang ada di provinsi banten sebanyak 4.634 sekolah, dengan rincian sekolah negeri sebanyak 3.895 dan sekolah swasta sebanyak 739. Kemudian untuk tingkat Sekolah Menengah Pertama terdapat 1.326 sekolah pada tahun 2017. Selanjutnya untuk tingkat Sekolah Menengah Atas, sebanyak 575 sekolah, dengan rincian sekolah negeri sebanyak 161 sekolah, dan sekolah swasta lebih banyak, yakni 414. Sekolah Menengah Kejuruan sebanyak 747 sekolah, dengan rincian 91 sekolah negeri dan 656 sekolah swasta. Beberapa perguruan tinggi yang ada di Banten ialah Institut Binamadani Indonesia, Universitas Islam Negeri Syarif Hidayatullah Jakarta, Universitas Sultan Ageng Tirtayasa, UIN Sultan Maulana Hasanuddin, Sekolah Tinggi Agama Buddha Negeri Sriwijaya Tangerang, Politeknik Keuangan Negara STAN, Sekolah Tinggi Meteorologi Klimatologi dan Geofisika, Universitas Pelita Harapan, Universitas Multimedia Nusantara, Universitas Bina Nusantara, Universitas Pamulang, Universitas Buddhi Dharma, dan lainnya.
-height="17" | Pendidikan formal
- SD negeri dan swasta
- SMP negeri dan swasta
- SMA negeri dan swasta
- SMK negeri dan swasta
- Perguruan tinggi
-height="17" | Jumlah satuan
+! style="background: #E0FFFF; color: #000080" height="17" | Pendidikan formal
+! style="background: #FFFFFF; color:#000080;" | SD negeri dan swasta
+! style="background: #FFFFFF; color:#000080;" | SMP negeri dan swasta
+! style="background: #FFFFFF; color:#000080;" | SMA negeri dan swasta
+! style="background: #FFFFFF; color:#000080;" | SMK negeri dan swasta
+! style="background: #FFFFFF; color:#000080;" | Perguruan tinggi
+! style="background: #E0FFFF; color: #000080" height="17" | Jumlah satuan
 ## BXSea Bintaro Jaya
 BXSea Bintaro Jaya adalah oceanarium indoor yang terletak di Bintaro Jaya Xchange Mall 2, Bintaro Jaya, Kecamatan Pondok Aren, Kota Tangerang Selatan, Banten. Diresmikan pada 15 Desember 2023, BXSea menjadi destinasi wisata edukatif berbasis akuarium pertama di wilayah tersebut. Fasilitas ini dibangun di area seluas 7.354 meter persegi dan memiliki kapasitas air hingga 4,5 juta liter.
 BXSea menampilkan lebih dari 25.000 biota laut dan air tawar dari sekitar 140 spesies, yang ditampilkan dalam 54 akuarium dan terarium. Salah satu daya tarik utamanya adalah terowongan bawah air dengan lebar 2,8 meter dan tinggi 2,4 meter, serta dome terbesar di Indonesia Dan Di Asia Tenggara. Oceanarium ini juga memiliki jalur eksplorasi sepanjang 485 meter yang menjadi salah satu yang terpanjang di Indonesia.

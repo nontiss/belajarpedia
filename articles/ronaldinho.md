@@ -18,20 +18,20 @@ Ronaldinho bergabung dengan PBB untuk edukasi masyarakat tentang AIDS pada tahun
 Pada Agustus 2013, Ronaldinho mengungkapkan dalam sebuah wawancara dengan majalah Playboy Brasil bahwa ia sering melakukan seks sebelum pertandingan dengan Barcelona dalam rangka untuk meningkatkan permainannya.
 ## Statistik karier
 Ronaldinho membuat 853 penampilan dan mencetak 328 gol untuk klub dan negaranya, dengan rata-rata mencetak gol sebesar .
-!Klub
-!Musim
-!Liga
-!Liga regional
-!Piala
-!Kontinental
-!Lainnya
-!Total
+!rowspan="2"|Klub
+!rowspan="2"|Musim
+!colspan="3"|Liga
+!colspan="2"|Liga regional
+!colspan="2"|Piala
+!colspan="2"|Kontinental
+!colspan="2"|Lainnya
+!colspan="2"|Total
 !Divisi!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tamlil!!Gol
-!Total
+!colspan="2"|Total
 !52!!19!!37!!28!!8!!3!!19!!5!!9!!3!!125!!58
-!Total
-!33!!15!!23!!8!!5!!1!!11!!4!!—!!72!!28
-!Total
+!colspan="2"|Total
+!33!!15!!23!!8!!5!!1!!11!!4!!colspan="2"|—!!72!!28
+!colspan="2"|Total
 !48!!16!!10!!4!!2!!0!!21!!5!!4!!2!!85!!27
 ## Prestasi
 Paris Saint-Germain

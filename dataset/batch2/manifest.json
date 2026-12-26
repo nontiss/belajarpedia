@@ -239,11 +239,11 @@
     "b2_prefix": "published/dataset-1000/",
     "articles": 1000
   },
-  "articles_total_bytes": 14656159,
+  "articles_total_bytes": 14656847,
   "dataset": {
     "path": "dataset/batch2/dataset.jsonl",
-    "bytes": 14605012,
-    "sha256": "e7389cd524ea6cc9f40dd2640c4fcbd2fffa230e0a3ac2ba84346ffb6fae1514",
+    "bytes": 14605698,
+    "sha256": "ceb7f4130aafc22273c7382606955c1529ffff68e6f39cf4005921627383d2c1",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -12248,5 +12248,5 @@
       "words": 3749
     }
   ],
-  "updated_at": "2026-12-26T09:50:17.449858+00:00"
+  "updated_at": "2026-12-26T09:46:45+00:00"
 }
