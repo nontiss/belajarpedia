@@ -1,0 +1,38 @@
+---
+title: Mstislav Rostropovich
+category: Cellis
+summary: Mstislav Leopoldovich Rostropovich (bahasa Rusia: Мстисла́в Леопо́льдович Ростропо́вич, Mstislav Leopol'dovič Rostropovič , IPA pronunciation ), ( ), yang dikenal di kalangan teman-teman dekatnya sebagai “Slava”, adalah seorang cellis dan d
+tags: cellis, komponis klasik abad ke-20, pemusik klasik rusia, mstislav, rostropovich
+---
+
+Mstislav Leopoldovich Rostropovich (bahasa Rusia: Мстисла́в Леопо́льдович Ростропо́вич, Mstislav Leopol'dovič Rostropovič , IPA pronunciation ), ( ), yang dikenal di kalangan teman-teman dekatnya sebagai “Slava”, adalah seorang cellis dan dirigen etnis Rusia. Ia dianggap sebagai salah satu cellis terbesar pada abad ke-20.
+## Biografi
+## Masa kecil
+Ayahnya, Leopold berasal dari keluarga bangsawan Polandia, keluarga Rostropowiczs, yang menggunakan lambang Bogorya. Ia tinggal di istana keluarganya di Skotniki, Provinsi Mazowsze di Baku, Azerbaijan. Paad usia empat tahun Rostropovich belajar bermain piano dari ibunya, seorang pianis berbakat, dan mulai bermain cello pada usia 10 tahun di bawah bimbingan ayahnya, yang juga seorang cellis dan murid Pablo Casals.
+Rostropovich dilahirkan di Baku, Azerbaijan, yang saat itu merupakan bagian dari Uni Soviet. Dari 1943 hingga 1948, ia belajar di Konservatorium Moskow, dan pada 1956 ia menjadi profesor. Di kemudian hari dalam hidupnya ia mengasingkan diri dan tinggal di Paris.
+Rostropovich masuk ke Konservatorium Moskow pada 1943, pada usia 16, dan di sana ia tidak hanya belajar piano dan cello, tetapi juga belajar menjadi dirigen dan komposisi. Di antara guru-gurunya adalah Dmitri Shostakovich dan Sergei Prokofiev. Pada 1945 ia menjadi terkenal sebagai cellis ketika ia memenangi medali emas dalam kompetisi pertama Uni Soviet untuk para pemusik muda. Pada saat itu, Rostropovich sudah terkenal di negaranya dan sementara aktif mengembangkan karier solonya, ia mengajar di Konservatorium Leningrad (Saint-Petersburg) dan Konservatorium Moskow.
+Pada 1955, ia menikah dengan Galina Vishnevskaya, soprano pada Teater Bolshoi.
+Karier internasionalnya dimulai pada 1964 di Jerman Barat, demikian wilayah itu dikenal saat itu. Saat itu ia sedang melakukan beberapa kunjungan di Eropa Barat dan bertemu dengan sejumlah komponis, termasuk Benjamin Britten. Pada 1967, ia memimpin opera karya Tchaikovsky, Eugene Onegin di Bolshoi, dan dengan demikian berhasil menumpahkan kecintaannya bagi peranannya sebagai seorang dirigen dan untuk opera.
+Di antara para komponis yang secara khusus mengarang komposisi untuk Rostropovich adalah Prokofiev, Britten, Bernstein, Schnitke, Khachaturian dan Piazzolla. Rostropovich adalah orang pertama yang membawakan 117 karya musik. Ia terkenal karena interprestasinya atas B minor cello concerto karya Dvořák dan cello concerto in C and D karya Haydn, dan untuk penugasannya atas karya-karya baru yang telah memperluas repertoire cello pada umumnya, khususnya oleh Shostakovich, Prokofiev, Britten, Lutoslawski, Penderecki, dan Dutilleux.
+## Pengasingan diri
+Rostropovich berjuang demi seni tanpa perbatasan, nilai-nilai kebebasan berbicara, dan demokrasi, sehingga ia mengalami pelecehan dari rezim Soviet. Sebuah contoh pelecehan awal yang dialaminya terjadi pada 1948, ketika ia masih menjadi mahasiswa di Konservatorium Moskow. Sebagai tanggapan terhadap dekret 10 Februari 1948 tentang apa yang disebut komponis 'formalis', gurunya Dmitri Shostakovich dipecat dari jabatannya sebagai professor di Leningrad dan Moskow; Rostropovich, yang saat itu berusia 21 tahun, keluar dari Konservatorium, putus sekolah sebagai tanda protesnya.
+Pada 1970, Rostropovich menampung Alexander Solzhenitsyn di rumahnya sendiri. Tanpa bantuannya, Solzhenitsyn tidak mempunyai tempat untuk berlindung. Persahabatannya dengan Solzhenitsyn dan dukungannya terhadap para pembangkang menyebabkan ia secara resmi kehilangan kedudukannya pada awal 1970-an. Akibatnya, Rostropovich dibatasi perjalanannya ke luar negeri, seperti halnya juga istrinya, soprano Galina Vishnevskaya. Rostropovich malah dikirim untuk mengadakan resital di kota-kota kecil di Siberia.
+Rostropovich meninggalkan Uni Soviet pada 1974 bersama istri dan anak-anaknya dan menetap di Amerika Serikat. Ia dilarang tampil dalam sejumlah ansambel musik di tanah airnya sendiri, dan kewarganegaraan Sovietnya dicabut pada 1978 karena ia secara terbuka menentang pembatasan yang dikenakan oleh pemerintah Uni Soviet terhadap kebebasan budaya. Ia juga menjadi direktur dan pendiri festival musik Rostropovitch- dan Aldeburgh.
+Penampilan spontannya pada waktu runtuhnya Tembok Berlin sementara peristiwa itu berlangsung menyebabkan ia menjadi terkenal di dunia internasional dan ditampilkan di televisi di seluruh dunia. Kewarganegaraan Rusianya dipulihkan pada 1990, meskipun ia dan keluarganya telah menjadi warga negara Amerika.
+Rostropovich memperoleh banyak penghargaan internasional, termasuk Legiun Kehormatan Prancis dan gelar doktor kehormatan dari banyak universitas internasional. Ia seorang aktivis, yang berjuang demi kebebasan berekspresi dalam seni dan politik. Sebagai duta besar untuk UNESCO, ia mendukung banyak proyek pendidikan dan kebudayaan. Rostropovich beberapa kali melakukan pertunjukan di Madrid dan merupakan sahabat dekat dari Ratu Sofía dari Spanyol.
+Rostropovich dan istrinya, Galina Vishnevskaya, memulai sebuah yayasan untuk merangsang proyek-proyek dan aktivitas sosial. Pasangan ini mendanai sebuah program vaksinasi di Azerbaijan. Museum Rumah Rostropovich dibuka pada 4 Maret 2002, di Baku. Pasangan Rostropovich sesekali berkunjung ke Azerbaijan. Rostropovich juga memberikan kelas master cello di Konservatorium NegeriAzerbaijan.
+Instrumen Rostropovich adalah Duport Stradivarius buatan 1711, yang dianggap sebagai salah satu instrumen terbaik yang pernah dibuat.
+## Sakit dan kematian
+Kesehatan Rostropovich merosot pada 2006. Chicago Tribune melaporkan desas-desus tentang pembedahan yang tidak dijelaskan lebih jauh di Jenewa dan kemudian perawatan atas apa yang dilaporkan sebagai radang yang parah. Presiden Rusia Vladimir Putin mengunjungi Rostropovich untuk membahas rincian perayaan yang direncanakan oleh Kremlin untuk ulang tahunnya yang ke-80 pada 27 Maret 2007. Rostropovich menghadiri perayaan itu tetapi dilaporkan dalam kesehatan yang buruk.
+Meskipun tempat tinggal terakhir Rostropovich adalah di Paris, ia tetap mempertahankan alamatnya di Moskow, St. Petersburg, London, Lausanne, dan Jordanville, New York. Akhir Januari 2007 Rostropovich dimasukkan ke rumah sakit di Paris, tetapi kemudian ia memutuskan untuk terbang ke Moskow; di sana ia sering kali dirawat. Pada 6 Februari 2007 Rostropovich yang berusia 79 tahun dimasukkan ke rumah sakit di Moskow. "Ia cuma merasa tidak sehat," kata Natalya Dolezhale, sekretaris Rostropovich di Moskow.
+## Penghargaan dan pengakuan
+Rostropovich menerima sekitar 50 penghargaan selama hidupnya, termasuk:
+- Penghargaan Grammy untuk Penampilan Musik Kamar Terbaik
+- Penghargaan Polar Music, 1995
+- Mstislav Rostropovich & Rudolf Serkin untuk Brahms: Sonata for Cello and Piano in E Minor, Op. 38 dan Sonata in F, Op. 99 (1984)
+- Medali Emas Royal Philharmonic Society (1970)
+- Penghargaan kehormatan dari Republik Azerbaijan
+- Warga kehormatan Vilnius, Lithuania (2000)
+- Bintang Pengabdian kepada Tanah Air, Kelas Satu, untuk "sumbangannya yang luar biasa untuk perkembangan musik dunia dan aktivitas kreatif selama bertahun-tahun," disampaikan oleh Presiden Vladimir Putin, 26 Februari 2007.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Mstislav_Rostropovich

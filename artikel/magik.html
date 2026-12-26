@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magik - BelajarPedia</title>
+<meta name="description" content="Magik adalah bahasa pemrograman berorientasi objek yang memiliki karakteristik yaitu mendukung pewarisan berganda, polimorfism , dan tanpa adanya deklarasi tipe data seperti pada bahasa Smalltalk dan banyak bahasa script lainnya.">
+<meta property="og:description" content="Magik adalah bahasa pemrograman berorientasi objek yang memiliki karakteristik yaitu mendukung pewarisan berganda, polimorfism , dan tanpa adanya deklarasi tipe data seperti pada bahasa Smalltalk dan banyak bahasa script lainnya.">
+<meta property="og:title" content="Magik - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/magik.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/magik.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">Magik adalah bahasa pemrograman berorientasi objek yang memiliki karakteristik yaitu mendukung pewarisan berganda, polimorfism , dan tanpa adanya deklarasi tipe data seperti pada bahasa Smalltalk dan banyak bahasa script lainnya.</p><p>Magik adalah bahasa pemrograman berorientasi objek yang memiliki karakteristik yaitu mendukung pewarisan berganda, polimorfism , dan tanpa adanya deklarasi tipe data seperti pada bahasa Smalltalk dan banyak bahasa script lainnya. Dikembangkan dan dipasarkan oleh GE Energy yang berbasis pada teknologi Smallworld dan didisain khusus untuk memenuhi kebutuhan aplikasi GIS yang sangat kompleks yang dibutuhkan oleh perusahaan besar seperti penyedia tenaga listrik dan telekomunikasi.</p>
+<p>Magik pertama kali diperkenalkan pada tahun 1990 dan terus mengalami penyempurnaan hingga saat ini sudah mencapai versi Magik VM 6.12.8 SF (Small Footprint).</p>
+<h2>Kemiripan dengan SmallTalk</h2>
+<p>Ada beberapa kemiripan Magik dengan bahasa Smalltalk yaitu dalam fitur-fitur yang disediakan maupun arsitekturnya sendiri. Magik dikompilasi menjadi serangkaian kode binari yang diterjemahkan oleh Magik Virtual Machine . Magik Virtual Machine ini tersedia dalam berbagai platform sistem operasi termasuk Microsoft Windows, dan beberapa versi Linux dan Unix.</p>
+<p>Bahasa Magik sendiri adalah berbasis Console (editor yang sering dipakai adalah GNU Emacs) dan kode program dapat langsung dimodifikasi meskipun aplikasi sedang berjalan. Console juga dapat digunakan untuk mengeksekusi baris perintah Magik dan melihat hasilnya.</p>
+<p>Baris kode yang terkompilasi disimpan dalam satu file yang disebut Image File . Selain itu image file juga menyimpan segala perubahan yang terjadi pada saat sesi tersebut terakhir disimpan.</p>
+<h2>Fitur-fitur yang disediakan</h2>
+<ul><li>Komentar</li></ul>
+<p>Magik menggunakan token # untuk menandai suatu baris yang ingin dijadikan komentar.</p>
+<ul><li>Ini adalah contoh cara membuat komentar dalam bahasa magik</li><li>Assignments / Penugasan</li></ul>
+<p>Magik menggunakan operator yang menandakan pemberian suatu penugasan:</p>
+<p>a def_slotted_exemplar() , sebagai contoh:</p>
+<p>def_slotted_exemplar(:objek_ku,</p>
+<p>{:slot_a,34},</p>
+<p>{:slot_b,&quot;hallo&quot;}</p>
+<p>},{:objek_a,:objek_b})</p>
+<p>Baris perintah di atas dapat diartikan bahwa kita membuat suatu kelas baru dengan nama:objek_ku yang memiliki dua buah field yaitu:slot_a yang berisi nilai 34 dan:slot_b yang berisi kata &quot;hallo&quot; dan kelas ini mewarisi dari dua buah exemplars yang sudah ada yaitu:objek_a dan:objek_b.</p>
+<ul><li>Comparison / Perbandingan</li></ul>
+<p>Magik seperti bahasa yang lain juga menggunakan binari operator ( = , , , &gt; , &gt;= , ~=/&lt;&gt; ) untuk perbandingan.</p>
+<p>Operator _is and _isnt juga dipakai sebagai perbandingan dan biasanya digunakan untuk membandingkan antara dua buah instan objek.</p>
+<p>Contoh:</p>
+<p>a _method dan _endmethod :</p>
+<p>_method objek_ku.method_ku (a, b)</p>
+<p>_return a+b</p>
+<p>_endmethod</p>
+<p>Methods bisa dijadikan private (tidak untuk digunakan oleh public) dengan menggunakan baris perintah _private . Private methods ini hanya dapat dipanggil dengan baris perintah _self , _super and _clone .</p>
+<ul><li>Iteration / Iterasi</li></ul>
+<p>Iterasi dalam Magik menggunakan baris perintah _for , _over , _loop and _endloop .</p>
+<p>_method objek_ku.method_ku (_gather values)</p>
+<p>total _proc and _endproc .</p>
+<p>procedure_ku&lt;&lt;_proc @procedure_ku (a, b, c)</p>
+<p>_return a+b+c</p>
+<p>_endproc</p>
+<p>x&lt;&lt;procedure_ku(1,2,3) # x=6</p>
+<ul><li>Ejaan khusus</li></ul>
+<p>Karena Magik awalnya dikembangkan di Inggris, method-method yang ada di dalam Smallworld Core menggunakan ejaan British bukan American . Contohnya:</p>
+<p>Gunakan kata &quot;initialise&quot;, bukan &quot;initialize&quot;.</p>
+<p>Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Magik</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+---
+title: Pembukaan Makkah
+category: Peristiwa 630
+summary: Pembukaan Makkah ( ) atau Penaklukkan Mekah, merupakan peristiwa yang terjadi pada tahun 630 tepatnya pada tanggal 20 Ramadan 8 H, di mana nabi Islam Muhammad beserta 10.000 pasukan bergerak dari Madinah menuju Makkah, dan kemudian menguasa
+tags: peristiwa 630, sejarah islam, pertempuran muhammad, pembukaan, makkah
+---
+
+Pembukaan Makkah ( ) atau Penaklukkan Mekah, merupakan peristiwa yang terjadi pada tahun 630 tepatnya pada tanggal 20 Ramadan 8 H, di mana nabi Islam Muhammad beserta 10.000 pasukan bergerak dari Madinah menuju Makkah, dan kemudian menguasai Mekkah secara keseluruhan setelah pasukan Islam memenangkan perang Mu’tah sekaligus menghancurkan berhala yang ditempatkan di dalam dan sekitar Ka'bah.
+## Penyebab
+Pada tahun 628 M, Quraisy dan Muslim dari Madinah menandatangani Perjanjian Hudaybiyah. Meskipun hubungan yang lebih baik terjadi antara Mekkah dan Madinah setelah penandatanganan Perjanjian Hudaybiyah, 10 tahun gencatan senjata dirusak oleh Quraisy, dengan sekutunya Bani Bakr, menyerang Bani Khuza'ah yang merupakan sekutu Muslim. Pada saat itu musyrikin Quraisy ikut membantu Bani Bakr, padahal berdasarkan kesepakatan damai dalam perjanjian tersebut di mana Bani Khuza'ah telah bergabung ikut dengan Nabi Muhammad dan sejumlah dari mereka telah memeluk islam, sedangkan Bani Bakr bergabung dengan musyrikin Quraisy. Utusan Bani Bakr datang meminta bantuan Muhammad di Madinah.
+Abu Sufyan, kepala suku Quraisy di Mekkah, pergi ke Madinah untuk memperbaiki perjanjian yang telah dirusak itu, tetapi nabi Muhammad menolak, ia melobi Abu Bakar, Umar dan Ali, namun semua menolak membantu, Abu Sufyan pun pulang dengan tangan kosong.
+Abu Sufyan bin Harits mencegat kedatangan Nabi di pinggiran kota Mekah, Marr Azh-Zhahran (Marru Zhahran) pada hari ke-7 sejak keberangkatan, dan setelah dibantu Ummu Salamah, menyatakan masuk Islam. Dan terdapat 9 orang yang diperintahkan Muhammad untuk dihukum mati karena permusuhan dan kebenciannya yang kuat pada Nabi yaitu Abdul Uzza bin Khathal, Abdullah bin Abu Sarh, Ikrimah bin Abu Jahl, Al-Harits bin Nufail bin Wahb, Miqyas bin Shubabah, Habbar bin Al-Aswad, dua biduanita milik Ibnu Khathal yang isi nyanyiannya selalu mencaci maki diri beliau dan Sarah, budak sebagian Bani Abdul Muthalib yang membawa surat Hathib bin Abu Balta'ah.
+Terdapat insiden kecil dari arah masuknya Khalid bin Walid di daerah Khandamah, di mana beberapa pasukan kecil Mekkah melakukan perlawanan sehingga menewaskan 12 orang dari mereka sementara sisanya melarikan ke arah Yaman termasuk Ikrimah bin Abu Jahal yang baru masuk Islam setahun kemudian. Hammas bin Qais dari pasukan Quraisy juga melarikan diri sembunyi ke dalam rumahnya lalu bersyair di depan istrinya: Andaikan kau tahu saat tiba di Khandamah,
+saat Shafwan angkat kaki begitu juga lkrimah,
+pedang orang-orang Mukmin teracung ke arah kita,
+membabat setiap batang leher dan kepala,
+tiada terdengar kecuali suara para pahlawan,
+Mereka mengaum seperti singa dalam barisan." Bendera Sa'ad bin Ubadah dialihkan ke anaknya Qais bin Sa'ad karena khawatir Sa'ad akan menyerang penduduk Mekah. Sementara dari arah Al-Hajun (Tsaniyah Atas) Nabi Muhammad memasuki Mesjid Al-Haram dengan dikelilingi kaum Muhajirin dan Anshar. Muhammad menggunakan kain berwarna merah untuk menutup kepala, panji berwarna putih dan bendera hitam al-Uqab dibuat dari kain milik Aisyah yang sebelumnya digunakan dalam Pertempuran Khaibar. Wilayah al-Hajun kini dibangun Masjid ar-Rayah.
+Setelah thawaf mengelilingi Ka'bah, Nabi Muhammad mulai menghancurkan berhala dan membersihkan Ka'bah sambil membacakan al-Quran Surat Saba ayat 49: Dan katakanlah, yang benar telah datang dan yang batil telah lenyap. Sesungguhnya yang batil itu adalah sesuatu yang pasti lenyap." Kunci Ka'bah diserahkan kepada Utsman bin Talhah lalu Bilal kemudian azan di atas Ka'bah. Dan selesailah Pembukaan Makkah.
+Muhammad di Makkah selama 19 hari dengan terus men-qashar shalatnya (mempersingkat solat). Selama itu ia memperbarui simbol-simbol Islam dan menyampaikan petunjuk kepada orang-orang. Selama itu pula ia memerintahkan Abu Usaid Al-Khuza'i untuk memperbarui beberapa bagian di tanah suci. Setelah melancarkan Pertempuran Hunain, Muhammad kembali tinggal di Madinah hingga wafatnya.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pembukaan_Makkah

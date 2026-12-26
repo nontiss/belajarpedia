@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandi substitusi - BelajarPedia</title>
+<meta name="description" content="Dalam kriptografi, sandi substitusi adalah jenis metode enkripsi di mana setiap satuan pada teks terang digantikan oleh teks tersandi dengan sistem yang teratur; suatu &quot;satuan&quot; dapat berarti satu huruf (paling umum), pasangan huruf, suku ka">
+<meta property="og:description" content="Dalam kriptografi, sandi substitusi adalah jenis metode enkripsi di mana setiap satuan pada teks terang digantikan oleh teks tersandi dengan sistem yang teratur; suatu &quot;satuan&quot; dapat berarti satu huruf (paling umum), pasangan huruf, suku ka">
+<meta property="og:title" content="Sandi substitusi - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/sandi-substitusi.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/sandi-substitusi.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">Dalam kriptografi, sandi substitusi adalah jenis metode enkripsi di mana setiap satuan pada teks terang digantikan oleh teks tersandi dengan sistem yang teratur; suatu &quot;satuan&quot; dapat berarti satu huruf (paling umum), pasangan huruf, suku ka</p><p>Dalam kriptografi, sandi substitusi adalah jenis metode enkripsi di mana setiap satuan pada teks terang digantikan oleh teks tersandi dengan sistem yang teratur; suatu &quot;satuan&quot; dapat berarti satu huruf (paling umum), pasangan huruf, suku kata, kata, dan sebagainya. Sang penerima pesan baru dapat membaca pesan tersebut setelah melakukan substitusi balik terlebih dahulu. Pada sandi substitusi, satuan-satuan pada teks terang diubah tetapi susunannya tetap. Kebalikannya adalah sandi transposisi, di mana satuan-satuan teks terang susunannya diacak sedemikian rupa sehingga tidak dapat terbaca, tetapi tidak mengubah atau menyubstitusi huruf-huruf tersebut.</p>
+<p>Sandi substitusi juga dikelompokkan menjadi berbagai jenis. Jika sandi tersebut menyubstitusi huruf demi huruf, maka ia disebut sandi substitusi sederhana ; jika menyubstitusi dengan urutan yang lebih besar disebut sandi substitusi poligraf . Sebuah sandi substitusi monoalfabetik menggunakan pola substitusi yang tetap di seluruh pesan (misal: sandi Caesar), sedangkan sandi substitusi polialfabetik menggunakan substitusi yang berbeda-beda sepanjang pesan (misal: sandi Vigenère).</p>
+<h2>Substitusi sederhana</h2>
+<p>Substitusi satu huruf secara terpisah (substitusi sederhana) dapat dilakukan dengan menuliskan seluruh alfabet pada urutan tertentu untuk menggambarkan penggantian / substitusi. Alfabet sandi dapat digeser (sandi Caesar) atau dibalik (sandi Atbash), maupun diacak dengan lebih rumit.</p>
+<h2>Sistem</h2>
+<p>Pada cipher-substitusi, enkripsi (pengkodean) dilakukan dengan cara mengganti setiap karakter dalam plaintext , yaitu dari alfabet A dengan alfabet C .</p>
+<p>Misalkan jika dipunyai dalam suatu alfabet A: a1, a2, a3, a4 ...., an’ maka substitusinya adalah: f(a1), f(a2), ..., f(an), di mana f adalah: A → C</p>
+<p>Ini didasarkan pada penggunaan konsep injektif dan objektif. Maka di dalam hal ini, A tidak harus sama dengan C .</p>
+<ul><li>Alfabet A: 0, 1, 2, 3, ..., 9, A, B, C, D, E, F</li><li>Alfabet C: a, b, c, d, e, ..., p.</li></ul>
+<p>Alfabet A dan C dapat juga merupakan suatu karakter, di mana alfabet A berisi urutan dari alfabet A-Z , sedangkan alfabet C atau alfabet substitusi merupakan urutan karakter yang didapat dengan beberapa cara berikut.</p>
+<ul><li>Urutan awal dibentuk dari karakter pada kata kunci</li></ul>
+<p>Urutan awal dibentuk dari karakter pada kata kunci dengan mengambil karakter yang berbeda (bila ada duplikasi, karakter itu tidak perlu dimasukkan ke dalam urutan). Urutan selanjutnya adalah urutan karakter alfabet berikutnya yang belum digunakan pada kunci</p>
+<p>Berikut ini adalah tips untuk membuat kuncinya. a. Buat kunci dari sembarang kalimat: BELAJAR KRIPTOGRAFI SANGAT MENYENANGKAN</p>
+<p>b. Buang karakter yang berulang: BELAJRKIPTOGFSNMY</p>
+<p>c. Sambungkan dengan karakter lain yang belum ada: B E L A J R K I P T O G F S N M Y C D H Q U V W X Z</p>
+<ul><li>Cara Engkripsi</li></ul>
+<p>Langkah-langkah enkripsinya adalah sebagai berikut:</p>
+<p>a. Tentukan alfabet A, yaitu urutan dari alfabet A-Z.</p>
+<p>b. Tentukan alfabet C, yaitu urutan yang diawali dengan karakter yang tidak sama pada kunci K dan diikuti oleh urutan karakter alfabet lain yang belum digunakan pada kunci.</p>
+<p>c. Ciphertext didapatkan dengan menggunakan posisi pada alfabet A untuk mencari karakter pada alfabet C.</p>
+<p>Contoh: Plaintext: CRYPTOGRAPHY Proses enkripsi menggunakan kunci EMY SETYANINGSIH.</p>
+<p>a. Menentukan alfabet A dan C</p>
+<p>b. Nilai posisi dari karekter pada plaintext adalah sebagai berikut.</p>
+<p>c. Posisi Pada Alfabet A digunakan untuk mencari karakter pada alfabet C.</p>
+<p>d. Ciphertext: YOXKQJNOEKIX M-file untuk memanggil fungsi enkripsi dengan metode cipher substitusi disertakan dalam lampirn dengan nama substitusi.m. Sintaks pemanggilan pada command Window adalah &gt;&gt;substitusi</p>
+<p>Hasil tampilan outputnya adalah</p>
+<p>&gt;&gt;substitusi Plaintext: &#x27;CRYPTOGRAPHY&#x27;</p>
+<p>Kunci :&#x27;EMY SETYANINGSIH&#x27;</p>
+<p>Cipherteks: YOXKQJNOEKIX</p>
+<p>Hasil enkripsi data teks menggunakan metode cipher substitusi.</p>
+<p>Berikut adalah langkah-langkah untuk enkripsi data teks.</p>
+<p>a. Tentukan alfabet C, yaitu urutan yang diawali dengan karakter yang tidak sama pada kunci K dan dikuti oleh urutan karakter alfabet lainnya yang belum digunakan pada kunci</p>
+<p>b. Tentukan alfabet A yaitu urutan dari alfabet A-Z.</p>
+<p>c. Cari posisi karakter ciphertext di alfabet C untuk mencari karakter pada alfabet A</p>
+<p>Contoh C Ciphertext: YOXKQJNOEKIX dengan K = EMY SETYANINGSIH</p>
+<p>Proses dekripsi dilakukan dengan langkah-langkah berikut: a. Menentukan Alfabet A dan C</p>
+<p>b. Nilai posisi dari karakter pada ciphertext adalah sebagai berikut.</p>
+<p>c. Posisi pada alfabet C digunakan untuk mencari karakter pada alfabet A.</p>
+<p>d. Plaintext: CRYPTOGRAPHY M-file untuk memanggil fungsi dekripsi dengan metode cipher substitusi deisertakan dalam lampiran dengan nama dekrip_substitusi.m. Sintaks pemanggilan pada command window adalah &gt;&gt; dekrip_substitusi</p>
+<p>Hasil tampilan output</p>
+<p>&gt;&gt; dekrip_substitusi Ciphertext: YOXKQJNOEKIX</p>
+<p>Kunci : EMY SETYANINGSIH</p>
+<p>Plainteks : CRYPTOGRAPHY</p>
+<p>Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sandi_substitusi</p>
+</main>
+</body>
+</html>

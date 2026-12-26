@@ -1,0 +1,18 @@
+---
+title: Mitologi Yunani/Kisah Hukuman/Mirra
+category: Buku pelajaran
+summary: Ada dua versi lengkap mengenai tragedi Mirra atau Smirna, diceritakan oleh tokoh Yunani, Apollodoros, atau oleh Ovidius, penyair Romawi dalam karyanya Metamorphoses. Ovidius, seperti biasanya, lebih deskriptif daripada Apollodoros.
+tags: mitologi yunani, mitologi, yunani, kisah
+---
+
+Ada dua versi lengkap mengenai tragedi Mirra atau Smirna, diceritakan oleh tokoh Yunani, Apollodoros, atau oleh Ovidius, penyair Romawi dalam karyanya Metamorphoses. Ovidius, seperti biasanya, lebih deskriptif daripada Apollodoros. Akan tetapi, Apollodoros mengutip beberapa versi atau sumber berbeda mengenai orang tua Adonis dan bagaimana dia meninggal.
+Menurut Apollodoros, namanya adalah Smirna, putri raja Kiniras di Siprus dengan Metharme, putri Pigmalion. Apollodoros juga menlis bahwa ayah Mirra adalah Theias, raja Assyria. Ovidius dan Hyginus mengatakan bahwa namanaya adalah Mirra, dan juga mengatakan bahwa ayahnya adalah Kiniras, namun ibunya adalah Kenkhreis.
+Ada lebih banyak lagi versi mengenai orang tua dan leluhur Kiniras. Menurut Apollodoros, ia adalah keturunan Kekrops, raja Athena, melalui putrinya Herse. Hermes menyetubuhi Herse hingga ia melahirkan Kefalos. Setelah beberapa generasi, Sandokos menikahi Farnake dan menjadi ayah Kiniras. Tapi menurut Ovidius, Pigmalion bukanlah mertuanya; Pigmalion justru adalah kakeknya, dan Pafos, putra Pigmalion, adalah ayah Kiniras.
+Kiniras disebutkan sebagai pendiri kota Pafos, yang disucikan untuk Afrodit. Kiniras kemungkinan adalah cucu atau menantu Pigmalion. Kiniras menikahi Kenkhreis dan menjadi ayah Mirra (Smirna).
+Ada beberapa kemungkinan mengenai hasrat ganjil Mirra kepada ayahnya. Entah dia memang sudah mencintaai ayahnya dari dulu, atau Afrodit menghukumnya akibat tak menghormatinya (versi Apollodoros), atau akibat ibunya Kenkhreis menyombong bahwa Mirra lebih cantik daripada Afrodit (versi Ovidius). Yang manapun penyebabnya, Mirra amat bernafsu pada ayahnya. Dia tak mau memilih pria untuk dinikahi, karena ayahnya tidak dapat menikahinya. Mirra menjadi putus asa bahkan sempat akan bunuh diri.
+Pelayannya mencegahnya ketika Mirra hendak menggantung diri. Sang pelayan bertana mengapa ia ingin diri. Setelah diberitahu, sang pengasuh sangat terkejut, namun bersedia untuk membantu Mirra. Sang pelayan lalu memberitahu raja bahwa ada seorang wanita muda yang mencintainya, dan sang pelayan telah mengatur supaya mereka bertemu diam-diam pada malam hari.
+Akhirnya selama dua belas malam, sang pengasuh mmebuat sang raja mabuk dan bersetubuh dengan Mirra di ranjang. Sang raja tidak sadar bahwa dia melakukan seks dengan putrinya sendiri dan menganggap bahwa dia sedang berhubungan intim dengan seorang wanita misterius. Akibat hubungan itu, Miraa pun hamil.
+Pada malam kedua belas, sang raja membawa lampu sehingga dia dapat melihat kekasih mistriusnya. Ketika sadar bahwa dia telah diperdayai dan bersetubuh dengan putrisnya sendiri, Kiniras menjadi begitu marah. Ia mencabut pedangnya dan hendak membunuh putrinya. Miraa melarikan diri ke hutan dan berdoa kepada para dewa supaya disembunyikan dari ayahnya. Para dewa kasihan kepada Miraa hingga mereka pun mengubahnya menjadi pohon myrrh, yang disebut juga smyrna dalam bahasa Yunani.
+Sepuluh bulan kemudian, Mirra, dalam wujud pohon, melahirkan seorang putra dari benih ayahnya. Sang bayi muncul dari dalam pohon. Afrodit melihat bahyi itu sangat menarik sehingga memutuskan untuk membawanya. Sang bayi diberi nama Adonis dan setelah dewa menjadi kekasih Afrodit.
+
+Sumber: Wikibuku Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikibooks.org/wiki/Mitologi_Yunani/Kisah_Hukuman/Mirra

@@ -1,0 +1,25 @@
+---
+title: Al-Mustarsyid
+category: Kelahiran 1092
+summary: Abu Mansur al-Faḍl bin Ahmad al-Mustazhir ( ;1092 – 29 Agustus 1135) lebih dikenal dengan nama pemerintahannya Al-Mustarsyid Billah ( ) adalah khalifah Abbasiyah di Bagdad dari tahun 1118 hingga 1135.
+tags: kelahiran 1092, kematian 1135, khalifah abbasiyah, mustarsyid
+---
+
+Abu Mansur al-Faḍl bin Ahmad al-Mustazhir ( ;1092 – 29 Agustus 1135) lebih dikenal dengan nama pemerintahannya Al-Mustarsyid Billah ( ) adalah khalifah Abbasiyah di Bagdad dari tahun 1118 hingga 1135. Ia adalah putra pendahulunya, khalifah al-Mustazhir. Ia menggantikan ayahnya pada tahun 1118 sebagai khalifah Abbasiyah.
+## Biografi
+Al-Mustarsyid lahir pada tahun 1092. Ia adalah putra Khalifah al-Mustazhir. Ibunya adalah selir Slavia bernama Lubanah. Ia berasal dari Bagdad. Namanya al-Fadl oleh ayahnya. Nama lengkapnya adalah al-Fadl bin Ahmad al-Mustazhir dan Kunya adalah Abu Mansur. Setelah ayahnya meninggal pada tahun 1118, ia menggantikannya sebagai Khalifah. Ia memperoleh lebih banyak kemerdekaan sebagai penguasa sementara sultan Seljuk Mahmud II terlibat dalam perang di Timur.
+Pada tahun 1122, al-Mustarsyid menggulingkan dan memenjarakan wazirnya amid ad-dawla Jalaluddin Hasan bin Ali. Mahmud II kemudian mengangkat Ahmad bin Nizam al-Mulk sebagai wazir al-Mustarsyid. Ahmad kemudian berperang melawan pemimpin Mazyadi , Dubais bin Sadaqa. Ahmad juga membentengi tembok di sekitar Bagdad.
+Setahun kemudian, Mahmud II menyingkirkan Syams al-Mulk Uthman sebagai wazirnya, dan mengeksekusinya. Khalifah Abbasiyah kemudian menggunakan kesempatan ini untuk menyingkirkan Ahmad sebagai wazirnya. Ahmad kemudian pensiun ke sebuah sekolah di Bagdad yang didirikan oleh ayahnya, Nezamiyeh, di mana ia tinggal selama 25 tahun terakhir hidupnya, dan meninggal pada tahun 1149/1150.
+Pada tahun 1123, kepala suku Bani Mazyad Dubais bin Sadaqah mencoba memanfaatkan kurangnya kekuatan sesaat dan, setelah menjarah Basrah, menyerang Bagdad bersama dengan saudara muda sultan, Ghiyath ad-Din Mas'ud (dikenal sebagai Mas'ud). Namun, ia dikalahkan oleh pasukan di bawah Zengi dan Ahmad bin Nizam al-Mulk. Pada tahun yang sama, al-Mustarsyid menyingkirkan Ahmad bin Nizam al-Mulk sebagai wazirnya. Pada tahun 1125, tibalah saatnya al-Mustarsyid memberontak. Ia mengirim pasukan untuk merebut Wasith tetapi dikalahkan di dekat Bagdad dan dipenjarakan di istananya tahun berikutnya.
+Setelah kematian Mahmud II, perang saudara pecah di wilayah barat Seljuk. Zengi dipanggil kembali ke timur oleh beberapa anggota pemberontak, yang dirangsang oleh khalifah dan Dubais. Zengi dipukuli dan melarikan diri. Khalifah mengejarnya ke Mosul, dan mengepungnya di sana tetapi tidak berhasil selama tiga bulan. Meskipun demikian, itu merupakan tonggak penting dalam kebangkitan kekuatan militer kekhalifahan.
+Zengi kemudian melanjutkan operasi di Suriah dan, pada tahun 1134, mengepung Damaskus, tetapi ia terdorong, sebagian karena keberanian musuh, sebagian karena desakan khalifah, yang kepadanya Zengi telah memberikan sedikit kelonggaran dalam doa-doa umum, untuk menghentikan usahanya. Dipanggil kembali oleh masalah-masalah di timur, ia tidak dapat berbuat banyak terhadap Tentara Salib sampai setelah kematian al-Mustarsyid.
+Tidak lama setelah pengepungan Damaskus, al-Mustarsyid melancarkan kampanye militer melawan sultan Seljuk Mas'ud, yang memperoleh gelar tersebut di Bagdad pada bulan Januari 1133 melalui khalifah sendiri. Pasukan lawan bertemu di dekat Hamadan. Khalifah yang ditinggalkan oleh pasukannya, ditawan, dan diampuni dengan janji tidak akan meninggalkan istananya. Namun, ditinggalkan di tenda khalifah, saat sultan tidak ada, ia ditemukan terbunuh saat membaca Al-Qur'an, seperti yang diduga, oleh seorang utusan Hassasin, yang tidak mencintai khalifah. Sejarawan modern menduga bahwa Mas'ud menghasut pembunuhan tersebut meskipun dua sejarawan terpenting pada masa itu, Ibnu al-Atsir dan Ibnu al-Jawzi, tidak berspekulasi tentang masalah ini.
+Secara fisik, al-Mustarsyid adalah seorang pria berambut merah dengan mata biru dan bintik-bintik. Ia digantikan oleh putranya ar-Rasyid.
+## Keluarga
+Istri satu-satunya Al-Mustarsyid adalah Amira Khatun, putri sultan Seljuk Ahmad Sanjar. Mereka menikah pada tahun 1124. Salah satu selirnya adalah Khushf. Dia berasal dari Irak, dan merupakan ibu dari putranya, calon Khalifah ar-Rasyid Billah. Dia memiliki putra lain yang meninggal karena cacar pada tahun 1131 pada usia dua puluh satu tahun.
+## Silsilah
+## Penerus
+Al-Mustarsyid digantikan oleh putranya ar-Rasyid Billah pada tahun 1135. Ia memerintah hanya selama satu tahun dari tahun 1135 hingga ia digulingkan pada tanggal 17 Agustus 1136. Ketika penduduk Bagdad memberontak terhadapnya, putranya digantikan oleh saudara tirinya al-Muqtafi pada tanggal 17 September 1136.
+Al-Muqtafi adalah putra al-Mustazhir dari gundiknya yang bernama Ashin. Dia berasal dari Suriah.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Al-Mustarsyid

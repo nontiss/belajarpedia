@@ -1,0 +1,50 @@
+---
+title: Raffi Ahmad
+category: Kelahiran 1987
+summary: Raffi Farid Ahmad (lahir 17 Februari 1987) adalah aktor, pembawa acara televisi, penyanyi, produser, dan pengusaha Indonesia.
+tags: kelahiran 1987, tokoh hidup, tokoh televisi indonesia, raffi, ahmad
+---
+
+Raffi Farid Ahmad (lahir 17 Februari 1987) adalah aktor, pembawa acara televisi, penyanyi, produser, dan pengusaha Indonesia. Ia memulai karier di dunia hiburan sejak remaja dan kemudian dikenal karena memandu program televisi, termasuk Dahsyat dan Pesbukers . Ia juga merilis musik dan tampil dalam film serta serial drama televisi.
+Pada 2015, Ahmad dan istrinya, aktris dan pengusaha Nagita Slavina, mendirikan perusahaan media dan hiburan RANS Entertainment. Pada 22 Oktober 2024, Presiden Prabowo Subianto mengangkatnya sebagai Utusan Khusus Presiden Republik Indonesia untuk Pembinaan Generasi Muda dan Pekerja Seni untuk periode 2024–2029.
+## Kehidupan awal
+Ahmad lahir pada 17 Februari 1987 di Bandung, Jawa Barat, Indonesia, dari pasangan Munawar Ahmad dan Amy Qanita. Ayahnya berdarah orang Pakistan, sedangkan ibunya berasal dari suku Sunda. Ahmad adalah anak sulung dari empat bersaudara. Kedua saudarinya, Syahnaz Sadiqah dan Nisya Ahmad, juga berkarier di dunia hiburan.
+## Karier
+## 2001–2011: Peran awal dan presenter televisi
+Ahmad mulai berkecimpung di dunia hiburan pada 2001, awalnya sebagai model dan aktor. Peran awalnya dalam sinetron antara lain Tunjuk Satu Bintang (2002) dan drama remaja Senandung Masa Puber (2003–2004). Setelah itu, ia tampil dalam film televisi, sinetron, dan film layar lebar, termasuk Love is Cinta . Ahmad juga termasuk di antara pendiri RANS Basketball, yang kini dikenal sebagai RANS Simba Bogor. RANS juga tercatat sebagai sponsor tim Moto2 Pertamina Mandalika SAG Team pada 2021. Hubungan tersebut merupakan kerja sama sponsor, bukan kepemilikan tim.
+Pada 22 Oktober 2024, Ahmad dilantik oleh Presiden Prabowo Subianto sebagai Utusan Khusus Presiden Republik Indonesia untuk Pembinaan Generasi Muda dan Pekerja Seni. Pengangkatannya berdasarkan Keputusan Presiden Nomor 76/M Tahun 2024 untuk periode 2024–2029.
+## Kontroversi
+## Penyelidikan narkotika 2013
+Pada 27 Januari 2013, Badan Narkotika Nasional (BNN) menggerebek rumah Ahmad di Jakarta Selatan dan menahannya bersama beberapa orang lain dalam penyelidikan dugaan penyalahgunaan narkoba. Pihak berwenang melaporkan menemukan ganja dan zat yang kemudian diidentifikasi dalam pemberitaan sebagai methylone. BNN kemudian menyatakan Ahmad positif menggunakan methylone dan mengumumkan bahwa ia akan menjalani rehabilitasi medis.
+## Kontroversi gelar kehormatan
+Pada 2024, Ahmad menerima gelar doktor kehormatan dalam bidang "Manajemen Acara dan Pengembangan Digital Global" dari Universal Institute of Professional Management (UIPM). Pihak UIPM menyatakan penghargaan itu mengakui kiprahnya di dunia hiburan dan pengembangan digital. Pemberian gelar ini memicu pertanyaan tentang status lembaga tersebut dan kewenangannya untuk menyelenggarakan pendidikan tinggi di Indonesia.
+Direktorat Jenderal Pendidikan Tinggi Indonesia menyatakan bahwa UIPM tidak memiliki izin operasional untuk menyelenggarakan pendidikan tinggi di Indonesia, dan gelar yang diterbitkan lembaga tanpa otorisasi yang diperlukan tidak dapat diakui pemerintah Indonesia. Perwakilan UIPM membantah kritik tersebut dengan alasan bahwa lembaga itu beroperasi secara internasional dan menyelenggarakan programnya secara daring.
+## Kehadiran dalam Deklarasi Sumpah Pemuda 2026
+Pada 29 Oktober 2026, Ahmad hadir dalam acara Deklarasi Sumpah Pemuda Mahasiswa Indonesia 2026 yang digelar Polda Metro Jaya di depan Pos Polisi Thamrin, kawasan Bundaran Hotel Indonesia, Jakarta Pusat. Ia hadir bersama kreator konten Willie Salim. Acara itu berlangsung sehari setelah aksi unjuk rasa mahasiswa di lokasi yang sama pada 28 Oktober 2026. Kehadiran keduanya kemudian dikritik sebagian warganet karena dinilai bertentangan dengan tuntutan para demonstran.
+Kepolisian menyatakan bahwa Ahmad dan Willie Salim datang atas undangan penyelenggara dan bukan pihak yang menginisiasi kegiatan tersebut. Dalam acara tersebut, Ahmad mengajak generasi muda untuk melawan hoaks, ujaran kebencian, dan provokasi di media sosial.
+Sejumlah pemberitaan melaporkan bahwa beberapa peserta yang mengaku sebagai mahasiswa ternyata bukan mahasiswa, sehingga memunculkan dugaan bahwa sebagian peserta dibayar oleh pihak ketiga untuk hadir.
+Kepala Bidang Humas Polda Metro Jaya, Kombes Budi Hermanto, menyampaikan permohonan maaf kepada masyarakat pada 31 Oktober 2026 atas polemik yang muncul dari acara tersebut. Ahmad juga menyampaikan permohonan maaf melalui akun Instagram pribadinya atas kegaduhan yang timbul dari kehadirannya.
+Seruan boikot di media sosial, yang antara lain didorong oleh beberapa kreator konten, meluas menjadi boikot terhadap Ahmad dan kegiatan yang berkaitan dengan RANS Entertainment. Sejumlah musisi serta pelaku UMKM dilaporkan menarik diri dari keterlibatan mereka. Acara Indonesia Youth Summit 2026 yang mengundang Ahmad juga terdampak, dengan beberapa pihak yang terlibat membatalkan kehadiran mereka.
+Dampak paling terlihat terjadi pada RANS Carnival yang digelar di area parkir Stadion Maguwoharjo, Sleman, Daerah Istimewa Yogyakarta, pada 31 Oktober–1 November 2026, area tersebut sepi pengunjung pada hari pelaksanaan dan sebagian besar tenant mundur. Penyelenggara tetap melanjutkan acara dengan sejumlah penyesuaian konsep. Pihak RANS Carnival menyatakan bahwa situasi yang terjadi merupakan hal yang tidak pernah mereka harapkan. Ada juga dugaan bahwa kepolisian menggerakkan massa yang dibayar untuk datang ke acara ini.
+RANS Carnival yang direncanakan di Atrium GF, Tasikmalaya, juga dibatalkan, dan agenda tersebut dihapus dari kalender mal pada November 2026. Rencana penyelenggaraan di sejumlah daerah lain, juga ikut terdampak.
+Dampak juga terlihat pada popularitas media sosial Ahmad, jumlah pengikut Instagram Ahmad turun sekitar 555.760 dalam 30 hari setelah peristiwa tersebut. Temuan ini bersumber dari data realisasi pengadaan kementerian dan lembaga tahun anggaran 2023–2026 di portal INAPROC milik Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (LKPP).
+Menurut ICW, dua kementerian mengontrak RAI melalui delapan paket pengadaan dengan total nilai Rp14.696.955.002, atau sekitar Rp14,69 miliar. Kementerian Pendidikan dan Kebudayaan, Riset, dan Teknologi (Kemendikbudristek), yang kini menjadi Kementerian Kebudayaan, tercatat memiliki lima paket pengadaan pada 2024 dengan nilai sekitar Rp3,9 miliar. Kementerian Kelautan dan Perikanan (KKP) tercatat memiliki tiga paket pada periode 2025–2026, dengan nilai sisanya. ICW juga mencatat bahwa KKP memberikan tiga kontrak kepada perusahaan terafiliasi tersebut setelah Ahmad dilantik sebagai utusan khusus. ICW juga menyebut bahwa PT Rans Animasi Indonesia tidak terdeteksi memiliki rekam jejak sebagai penyedia pengadaan pemerintah sebelum 2024.
+ICW juga membandingkan salah satu komponen belanja, yakni tayangan di Cerita Instagram Ahmad dan Nagita Slavina senilai Rp575,7 juta, dengan dana desa yang tersisa bagi dua desa pada 2026, dan menilai nilai tersebut lebih besar. Sejumlah pihak juga menekankan bahwa nilai tersebut adalah total paket pengadaan jasa melalui PT Rans Animasi Indonesia, bukan jumlah yang diterima Ahmad secara pribadi. Dalam rekomendasinya, ICW meminta Presiden Prabowo Subianto menghentikan pengadaan jasa pemengaruh yang tidak berkaitan dengan sasaran strategis kementerian, serta melarang perusahaan milik pejabat publik menerima kontrak belanja pemerintah selama masa jabatan berlangsung. ICW juga meminta Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah mengevaluasi pengadaan jasa pemengaruh melalui katalog elektronik.
+Pihak RANS Entertainment Indonesia Tbk memberikan klarifikasi melalui siaran pers pada 10 November 2026. Perusahaan membenarkan total nilai kerja sama dengan kedua kementerian sebesar Rp14.696.955.002, dan menyatakan bahwa nilai tersebut dihitung berdasarkan commercial rate card yang menjadi standar tarif bagi klien RANS. Menurut RANS, kerja sama dengan Kementerian Kebudayaan bertujuan mempromosikan museum-museum di Indonesia melalui konten digital yang menarik dan interaktif, sedangkan kerja sama dengan KKP bertujuan mengedukasi masyarakat tentang potensi sumber daya laut dan industri perikanan Indonesia. Konten KKP diproduksi bersama kreator The Dudas-1 . RANS juga menyatakan bahwa kerja sama tersebut terjadi sebelum Ahmad dilantik sebagai utusan khusus pada Oktober 2024 dan sebelum adanya penunjukan kerja sama dari pihak kementerian, serta mengklaim seluruh kerja sama mengikuti prosedur pengadaan dan ketentuan peraturan perundang-undangan. Sekretaris Korporat RANS, Chintami M., menyatakan bahwa perusahaan memahami perhatian publik terkait kemungkinan konflik kepentingan antara Ahmad sebagai pemegang saham mayoritas RANS dan posisinya sebagai utusan khusus presiden.
+Juru Bicara KPK, Budi Prasetyo, menyatakan bahwa lembaganya perlu menelaah apakah pengadaan tersebut mengandung unsur dugaan tindak pidana korupsi, serta apakah perkara ini termasuk dalam kewenangan KPK.
+## Pendapatan dari anak usaha BUMN
+Dalam laporan keuangan per September 2026, RANS Entertainment mencatat pendapatan sebesar Rp30,3 miliar dari PT Metra Digital Media (MDMedia), anak usaha sebuah BUMN. Nilai tersebut sekitar 12,43% dari total pendapatan RANS Entertainment pada Januari–September 2026 yang mencapai Rp243,73 miliar.
+Pemberitaan juga mencatat adanya pertanyaan mengenai potensi konflik kepentingan antara kedua peran tersebut, meski RANS Entertainment menyatakan seluruh kerja samanya mengikuti ketentuan pengadaan dan perundang-undangan.
+## Diskografi
+## Album studio
+- Kamulah Takdirku (2015)
+- Rafathar (2017; OST)
+## Single
+## Penampilan dalam video musik
+## Filmografi
+## Film
+## Sinetron
+## Serial televisi
+## Penghargaan dan nominasi
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Raffi_Ahmad

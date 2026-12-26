@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P versus NP problem - BelajarPedia</title>
+<meta name="description" content="The P versus NP problem is a major unsolved problem in theoretical computer science. Informally, it asks whether every decision problem for which a proposed positive answer can be quickly verified can also be quickly solved.">
+<meta property="og:description" content="The P versus NP problem is a major unsolved problem in theoretical computer science. Informally, it asks whether every decision problem for which a proposed positive answer can be quickly verified can also be quickly solved.">
+<meta property="og:title" content="P versus NP problem - BelajarPedia">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/p-versus-np-problem.html">
+<meta property="og:url" content="https://nontiss.github.io/belajarpedia/artikel/p-versus-np-problem.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
+<main>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">The P versus NP problem is a major unsolved problem in theoretical computer science. Informally, it asks whether every decision problem for which a proposed positive answer can be quickly verified can also be quickly solved.</p><p>The P versus NP problem is a major unsolved problem in theoretical computer science. Informally, it asks whether every decision problem for which a proposed positive answer can be quickly verified can also be quickly solved.</p>
+<p>Here, &quot;quickly&quot; means an algorithm exists that solves the task and runs in polynomial time (as opposed to, say, exponential time), meaning the task completion time is bounded above by a polynomial function on the size of the input to the algorithm. The general class of questions that some algorithm can answer in polynomial time is &quot;P&quot; or &quot;class P&quot;. For some questions, there is no known way to find an answer quickly, but if provided with an answer, it can be verified quickly. The class of questions where an answer can be verified in polynomial time is &quot;NP&quot;, standing for &quot;nondeterministic polynomial time&quot;. Aside from being an important problem in computational theory, a proof either way would have profound implications for mathematics, cryptography, algorithm research, artificial intelligence, game theory, multimedia processing, philosophy, economics and many other fields. It is one of the seven Millennium Prize Problems selected by the Clay Mathematics Institute, each of which carries a US$1,000,000 prize for the first correct solution.</p>
+<h2>Example</h2>
+<p>Consider the following yes/no problem: given an incomplete Sudoku grid of size , is there at least one legal solution where every row, column, and square contains the integers 1 through ? It is straightforward to verify &quot;yes&quot; instances of this generalized Sudoku problem, given a candidate solution, by just checking the contents of the rows, columns and squares. However, it is not known whether there is a polynomial-time algorithm that can correctly answer &quot;yes&quot; or &quot;no&quot; to all instances of this problem. Therefore, generalized Sudoku is in NP (quickly verifiable), but may or may not be in P (quickly solvable). (It is necessary to consider a generalized version of Sudoku, as any fixed size Sudoku has only a finite number of possible grids. For fixed-size Sudoku, the problem is in P, as the answer can be found by table lookup.)</p>
+<h2>History</h2>
+<p>The precise statement of the P versus NP problem was introduced in 1971 by Stephen Cook in his seminal paper &quot;The complexity of theorem proving procedures&quot;, and independently by Leonid Levin in 1973.</p>
+<p>Although the P versus NP problem was formally defined in 1971, there were previous inklings of the underlying problems involved. In 1955, mathematician John Nash wrote a letter to the National Security Agency, speculating that the time required to crack a sufficiently complex code would increase exponentially with the length of the key. If proved, this would imply what is now called P ≠ NP, since a proposed key can be verified in polynomial time. In a 1956 letter written by Kurt Gödel to John von Neumann, Gödel asked whether theorem-proving (now known to be co-NP-complete) could be solved in quadratic or linear time, and posited that if so, then the discovery of mathematical proofs could be automated.</p>
+<h2>Context</h2>
+<p>The relation between the complexity classes P and NP is studied in computational complexity theory, the part of the theory of computation dealing with the resources required during computation to solve a given problem. The most common resources are time (how many steps it takes to solve a problem) and space (how much memory it takes to solve a problem).</p>
+<p>In such analysis, a model of the computer for which time must be analyzed is required. Typically such models assume that the computer is deterministic (given the computer&#x27;s present state and any inputs, there is only one possible action that the computer might take) and sequential (it performs actions one after the other).</p>
+<p>In this theory, the class P consists of all decision problems (defined ) solvable on a deterministic sequential machine in a duration polynomial in the size of the input; the class NP consists of all decision problems whose positive solutions are verifiable in polynomial time given the right information, or equivalently, whose solution can be found in polynomial time on a nondeterministic machine. Equivalently, a language is in NP if there are a relation decidable in polynomial time and a polynomial such that</p>
+<p>In this formulation, P versus NP asks whether polynomial-time decidable predicates are closed under polynomially bounded existential quantification. Clearly, P ⊆ NP. Arguably, the biggest open question in theoretical computer science concerns the relationship between those two classes:</p>
+<ul><li>Is P equal to NP?</li></ul>
+<p>Since 2001, William Gasarch has conducted three polls of researchers concerning P ≠ NP and related questions. The share of responders believing that P ≠ NP was 61% in 2001,</p>
+<p>Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/P_versus_NP_problem</p>
+</main>
+</body>
+</html>

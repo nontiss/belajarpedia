@@ -1,0 +1,27 @@
+---
+title: Elastisitas permintaan
+category: Elastisitas (ekonomika)
+summary: Dalam ilmu ekonomi, elastisitas permintaan atau price elasticity of demand (PED) adalah ukuran perubahan jumlah permintaan barang (jumlah barang akan dibeli oleh pembeli) terhadap perubahan harga barang itu.
+tags: elastisitas (ekonomika), elastisitas, permintaan
+---
+
+Dalam ilmu ekonomi, elastisitas permintaan atau price elasticity of demand (PED) adalah ukuran perubahan jumlah permintaan barang (jumlah barang akan dibeli oleh pembeli) terhadap perubahan harga barang itu. Pada umumnya, jika harga barang naik, kesediaan pembeli untuk membeli barang tersebut akan menurun. Namun, tingkat perubahan ini berbeda-beda: untuk barang tertentu, kenaikan harga yang kecil akan pengakibatkan permintaan turun dengan drastis, sedangkan untuk barang lain pembeli tetap bersedia membelinya sekalipun harganya naik dengan tajam. Dalam ilmu ekonomi, perbedaan ini diukur sebagai elastistias. Lebih gamblangnya, elastisitas permintaan menunjukkan persentase perubahan jumlah permintaan jika terjadi kenaikan harga 1% dan semua hal lain tetap sama.
+Karena jumlah permintaan hampir selalu turun jika harga naik, elastisitas permintaan biasanya bernilai negatif, walaupun para praktisi kadang tidak menulis tanda negatif tersebut. Permintaan suatu barang dikatakan bersifat elastis jika elastisitasnya lebih besar dari 1, artinya kenaikan harga sebesar 1% menghasilkan penurunan permintaan yang lebih besar dari 1%. Sebaliknya, permintaan inelastis adalah permintaan dengan elastisitas lebih kecil dari 1. Selain itu, terdapat klasifikasi permintaan elastis sempurna memiliki elastisitas ∞ elastis uniter (elastitas 1), inelastis sempurna (0) dan elastis sempurna (∞). Segelintir barang memiliki elastisitas positif, sehingga merupakan anomali hukum permintaan, misalnya barang-barang yang merupakan simbol status ("Barang Veblen") atau Barang Giffen.
+Dalam teori ekonomi, pendapatan penjual mencapai titik maksimal saat harga diatur sedemikian rupa sehingga elastisitas permintaannya menjadi uniter (1). Elastisitas permintaan juga dapat digunakan untuk memprediksi efek atau beban yang ditimbulkan oleh pajak terhadap barang tersebut. Terdapat beberapa metide untuk mengukur elastisitas permintaan di dunia nyata, termasuk analisis data rekaman penjualan, model-model yang dihasilkan oleh survei konsumen, serta analisis gabungan dari peringkat acuan konsumen.
+## Faktor penentu
+Faktor utama yang menentukan elastisitas permintaan adalah kemampuan dan kesediaan konsumen untuk menunda konsumsi atau mencari barang substitusi (pengganti) saat terjadi perubahan harga. Lebih lanjut lagi, kemampuan atau kesediaan ini dapat dianalisis menjadi beberapa faktor:
+- Ketersediaan barang pengganti
+Semakin banyak barang substitusi yang tersedia, permintaan akan cenderung semakin elastis, karena pembeli dapat membeli barang lain bahkan jika harga berubah sedikit saja. Ini disebut efek substitusi dan pengaruhnya sangat besar kepada elastisitas. Jika tidak ada pengganti yang cocok, efek substitusi menjadi mengecil dan permintaan menjadi cenderung inelastis. Barang-barang yang merupakan pos pengeluaran kecil cendering memiliki permintaan inelastis.
+- Pembayar
+Jika pembelian dibayar oleh pihak lain, permintaan menjadi cenderung inelastis, misalnya pengeluaran dinas yang ditanggung perusahaan atau negara.
+## Contoh elastisitas permintaan
+Elastisitas permintaan mengukur seberapa besar kepekaan perubahan jumlah permintaan barang terhadap perubahan harga. Ketika harga sebuah barang turun, jumlah permintaan terhadap barang tersebut biasanya naik. Semakin rendah harganya, semakin banyak barang itu dibeli. Elastisitas permintaan ditunjukan dengan rasio persen perubahan jumlah permintaan dan persen perubahan harga.
+Untuk barang-barang normal, penurunan harga akan berakibat pada peningkatan jumlah permintaan. Permintaan terhadap sebuah barang dapat dikatakan inelastis bila jumlah barang yang diminta tidak dipengaruhi oleh perubahan harga. Barang dan jasa yang tidak memiliki substitusi biasanya tergolong inelastis. Permintaan terhadap antibiotik, misalnya, dikatakan sebagai permintaan inelastis karena tidak ada barang lain yang dapat menggantikannya. Daripada mati terinfeksi bakteri, pasien biasanya lebih memilih untuk membeli obat ini berapapun biayanya. Sementara itu, semakin banyak sebuah barang memiliki barang substitusi, semakin elastis barang tersebut.
+Meskipun permintaan inelastis sering diasosiasikan dengan barang "kebutuhan," banyak juga barang yang bersifat inelastis meskipun konsumen mungkin tidak "membutuhkannya." Permintaan terhadap garam, misalnya, menjadi permintaan inelastis bukan karena konsumen sangat membutuhkannya, melainkan karena harganya yang sangat murah.
+## Definisi matematis
+Adalah rumus yang dapat digunakan untuk menghitung koefisien elastisitas permintaan .
+- Dapat diambil kesimpulan bahwa barang tersebut memiliki elastisitas permintaan sebesar 1,2 dan termasuk ke kategori elastisitas elastis.
+## Faktor yang memengaruhi
+Elastisitas permintaan tidak dapat berubah dengan sendirinya, setiap barang memiliki karakteristiknya sehingga dipengaruhi oleh jumlah yang diminta dan harga yang ditetapkannya agar terjadinya keseimbangan pasar. Faktor yang memengaruhi barang di elastisitas permintaan yakni:
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Elastisitas_permintaan

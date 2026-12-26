@@ -1,0 +1,23 @@
+---
+title: Kliring
+category: Kliring
+summary: Kliring (dari bahasa Inggris clearing ) pertukaran data keuangan elektronik atau warkat antar peserta kliring bank atas nama peserta maupun atas nama nasabah yang perhitungannya diselesaikan pada waktu tertentu.
+tags: kliring, keuangan
+---
+
+Kliring (dari bahasa Inggris clearing ) pertukaran data keuangan elektronik atau warkat antar peserta kliring bank atas nama peserta maupun atas nama nasabah yang perhitungannya diselesaikan pada waktu tertentu. Sistem Kliring Nasional Bank Indonesia (SKNBI) adalah sistem kliring Bank Indonesia yang meliputi kliring debit dan kliring kredit yang penyelesaian akhirnya dilakukan secara nasional. Tujuan pokok diadakannya kliring adalah untuk memperlancar lalu lintas pembayaran giral dan merupakan pelayanan kepada masyarakat yang menjadi nasabah bank. Kliring diselenggarakan oleh Bank Indonesia antara bank-bank di suatu wilayah kliring yang disebut kliring lokal. Wilayah kliring adalah suatu lingkungan tertentu yang memungkinkan kantor-kantor tersebut memperhitungkan warkat-warkatnya dalam jadwal kliring yang telah ditentukan. Untuk wilayah-wilayah yang tidak terdapat kantor Bank Indonesia, maka penyelenggaraan kliring diserahkan kepada bank yang ditunjuk oleh Bank Indonesia. Anggota kliring adalah anggota bursa efek yang melakukan transaksi bursa untuk kepentingan dirinya atau nasabahnya selaku pemodal, sesuai dengan ketentuan dan persyaratan lembaga kliring dan penjaminan transaksi bursa.
+## Penyelenggara
+## Syarat penyelenggara
+Suatu bank yang akan mengadakan jasa kliring harus memenuhi syarat sebagai berikut.
+- Memiliki kemampuan administrasi yang mumpuni, tenaga pimpinan dan pelaksana, ruangan kantor, dan peralatan komunikasi.
+- Berkewajiban untuk melaksanakan penyelenggaraan kliring sesuai dengan peraturan perundang-undangan yang berlaku.
+- Menyampaikan laporan-laporan tentang data-data kliring setiap minggu bersama-sama dengan laporan likuiditas mingguan kepada Bank Indonesia yang membawahi wilayah kliring yang bersangkutan.
+- Untuk mempermudah bank penyelenggara kliring dalam penyediaan uang kartal, maka ditentukan bahwa hasil kliring hari itu dapat diperhitungkan pada rekening bank pada Bank Indonesia.
+## Kalah menang
+Dalam pelaksanaan kliring sebuah bank akan mempunyai kemungkinan kalah atau menang kliring dalam pelaksanaan yang dimaksud dengan menang kliring adalah bila jumlah warkat kliring keluar lebih besar dari warkat kliring masuk, sehingga mutasi kredit lebih besar dari jumlah mutasi debit. Dalam hal ini saldo di Bank Indonesia atau pada bank penyelenggara kliring akan bertambah. Adapun yang dimaksud dengan kalah kliring adalah bila jumlah warkat kliring masuk lebih besar dari pada warkat kliring keluar, sehingga mutasi debit lebih besar dari jumlah mutasi kredit. Dalam hal ini saldo di Bank Indonesia atau pada bank penyelenggara kliring akan berkurang.
+## Mitra pengimbang sentral
+Secara umum kliring melibatkan lembaga keuangan yang memiliki permodalan yang kuat yang dikenal dengan sebutan mitra pengimbang sentral (MPS) atau disebut juga central counterparty . MPS ini menjadi pihak dalam setiap transaksi yang terjadi baik sebagai penjual maupun sebagai pembeli. Dalam hal terjadinya kegagalan penyelesaian atas suatu transaksi maka pelaku pasar menanggung suatu risiko kredit yang distandardisasi dari MPR. Di Amerika, kliring antar bank dilaksanakan melalui Automated Clearing House (ACH), di mana aturan dan regulasinya diatur oleh NACHA-The Electronic Payments Association ,yang dahulu dikenal dengan nama National Automated Clearing House Association, serta Federal Reserve. Jaringan ACH ini akan bertindak selaku pusat fasilitas kliring untuk semua transaksi transfer dana secara elektronik. Kliring antar bank atas cek dilaksanakan oleh bank koresponden dan Federal Reserve. Di Indonesia, untuk kliring antar bank atas transfer dana secara elektronik dan atas cek dilaksanakan oleh Bank Indonesia (BI) selaku bank sentral.
+Sistem Kliring Nasional Bank Indonesia (SKNBI) adalah infrastruktur yang digunakan oleh Bank Indonesia dalam penyelenggaraan transfer dana dan kliring berjadwal untuk memproses seluru data keuangan elektronik (DKE) pada layanan transfer dana, layanan kliring warkat debit, layanan pembayaran reguler dan layanan penagihan reguler. Sedangkan proses kliring atas transaksi efek dilaksanakan oleh P.T Kliring Penjaminan Efek Indonesia (KPEI) dan proses kliring atas transaksi kontrak berjangka dilaksanakan olek P.T Kliring Berjangka Indonesia (KBI).
+## Catatan kaki
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kliring
