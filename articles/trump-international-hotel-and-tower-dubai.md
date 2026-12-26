@@ -1,0 +1,18 @@
+---
+title: Trump International Hotel and Tower (Dubai)
+category: Unbuilt buildings and structures in Dubai
+summary: The Trump International Hotel & Tower is a future skyscraper hotel and residential complex at the trunk of the Palm Jumeirah in Dubai.
+tags: unbuilt buildings and structures in dubai, donald trump real estate, nakheel properties, trump, international
+---
+
+The Trump International Hotel & Tower is a future skyscraper hotel and residential complex at the trunk of the Palm Jumeirah in Dubai. The tower was originally announced on October 5, 2005 as a joint venture between the Trump Organization and Dubai-based Nakheel, a government-owned company. This proposed building and other prestigious building projects throughout Dubai in late 2008 were never built, largely as a result of the global credit crunch.
+The project was officially cancelled by Nakheel in February 2011, and Nakheel opened Al Ittihad Park on the site in November 2012. The project has drawn conflict-of-interest allegations for U.S. President Donald Trump.
+## History
+The Trump International Hotel & Tower was to be the first development from the Trump Organization in the Middle East, but the project ultimately failed. During the planning phase, Donald Trump stated "When I look at potential sites for real estate investment, I concentrate on 'location, location, location' – and this is the best location not only in Dubai but the whole of the Middle East." Christina Aguilera was booked to entertain guests at Trump's Los Angeles estate for the launch party on 23 August 2008.
+The joint venture of Al Habtoor Engineering and Murray & Roberts was selected as the preferred construction bidder in late 2007, and the estimated completion date was set to 2009 at a cost of . Foundation work started in August 2007. By 2008, the estimated cost had increased to .
+During construction, one bidder offered per square foot for one of the two planned penthouses. By February 2011, the status of the project was unclear. After the project was cancelled, Trump stated "[he and Nakheel] were smart and we got a little bit lucky that we never started that job" in a 2014 interview.
+In April 2025, Eric Trump announced renewed plans for the hotel. It will feature the world's highest pool, $20 million penthouses, and each apartment comes with a "gold card" visa. Once completed in December 2031, it will stand at 350 m (1,150 ft) with 80 floors at a cost of $1 billion. It is the first property developed by the Trump Organization in the Middle East. It was also announced that Bitcoin would be an acceptable form of payment for residential units.
+## Design
+Orlando-based HHCP Design International, Inc. (Managing Partner, Gregory Dungan, AIA) created the master plan for the Palm Jumeriah and the original design for the Trump International Hotel & Tower. The first design was nicknamed the "Golden Tulip" The Golden Tulip design won an award from the American Resort Development Association in 2006. Trump stated that he "wasn't a huge fan of [the Tulip design]". and responded by revealing an updated concept design in November 2006. In Morris's design, two asymmetrical towers, linked at the 40th storey, form an archway over the Palm Jumeirah Monorail. The 62 storey-high towers feature stainless steel, glass, and stone facades, and a monorail station is located at the base of the two towers. The towers were planned to include a 378-room hotel (in the shorter tower) and a 397-apartment residential component (including two penthouse apartments, in the taller tower).
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trump_International_Hotel_and_Tower_%28Dubai%29&oldid=1392987765

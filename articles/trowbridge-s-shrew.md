@@ -1,0 +1,23 @@
+---
+title: Trowbridge's shrew
+category: Sorex
+summary: Trowbridge's shrew ( Sorex trowbridgii ) is a species of mammal in the family Soricidae. It is found in southern British Columbia in Canada and in Washington, Oregon, and California in the United States.
+tags: sorex, taxonomy articles created by polbot, taxa named by spencer fullerton baird, trowbridge, shrew
+---
+
+Trowbridge's shrew ( Sorex trowbridgii ) is a species of mammal in the family Soricidae. It is found in southern British Columbia in Canada and in Washington, Oregon, and California in the United States.
+## Taxonomy
+Trowbridge's shrew was first described in the scientific literature in 1857 by Spencer Fullerton Baird, in a report of surveys and explorations conducted to find a suitable route for a railroad from the Mississippi to the Pacific Ocean. The scientific name given was Sorex trowbridgii . The generic name Sorex is Latin, meaning "shrew-mouse." The species name "trowbridgii" is a patronym to honor William Petit Trowbridge. The type locality for the species is Astoria, Oregon. Baird's initial record describes four specimens made available to him. The first two were provided by Trowbridge. They were skins that had been collected by "Jas. Wayne" in June 1855. The other two specimens were collected by George Suckley at Fort Steilacoom in 1856. Those two specimens were preserved in alcohol prior to submission to Baird.
+## Description
+Trowbridge's shrew is a medium-sized shrew with a long tail. Non-breeding shrews weigh around while breeding shrews average around . The fur colorings change over the year, with a darker more brownish coat in the summer and a lighter gray in winter. They have many long whiskers and their ears are mostly covered with fur. Trowbridge's shrews are also known to go through two molts, one in the summer and one in the winter. The winter coat is thick and grey while the summer coat is light and dark brown. The skull is similar in size to that of other long-tailed shrews.
+Trowbridge's shrew can be distinguished from closely related shrews by the third unicuspid being smaller than the fourth. Other distinguishing features include a post-mandibular foramen, more posterior positioning of the orbit, and orientation of lacrimal and infraorbital foramina relative to the molars. The Trowbridge's shrew has four traits that distinguish it from the Dusky Shrew. It has a first upper incisor that is curved, a bicoloured tail, upper unicuspid teeth have pigmented ridge separated from the cingulum by a longitudinal groove and on the first upper incisor the medial tine is above the pigmented area on the tooth. They also eat plants. Compared to other shrews in the genus Sorex , Trowbridge's shrews eat more vegetable matter. During winter months, they may feed on conifer seeds, such as Douglas-fir and pine, as well as other plant seeds.
+Although some shrews are known to be strong swimmers, it is not clear if this is true for Trowbridge's shrew. Thus, rivers may present a barrier to dispersal of the species. Additional comments about the range of Trowbdridge's shrew are extrapolated from studies on other species.
+## Reproduction
+As they reach sexual maturity, Trowbridge shrews gain whole body mass. Non-breeding shrews weigh around while breeding shrews average around . The size of the testes in males increases, while the uterine horns widen in females. Once the breeding season has concluded, these structures atrophy. The time of onset of sexual maturity may be earlier or later, depending on local climate conditions, with an earlier age of onset in warmer areas. Males apparently reach sexual maturity two weeks earlier than females.
+Since pregnant females have been found, which are still lactating, it is suspected that they became pregnant while nursing the young from prior broods. The average brood size is around 3–5. In northern areas, the number of embryos found in pregnant females was fewer and the breeding season appears to be shorter. The breeding season runs from March to May in Washington, but from February to June in California.
+## Human interactions
+Effects of logging on Trowbridge's shrew populations has been studied, but the results were inconclusive, since one study showed and increase and the other a decrease.
+## Conservation status
+The IUCN lists Trowbridge's shrew as "Least Concern" based on a 2008 assessment. The rationale for the listing includes an overall stable population, lack of major threats, and a widespread geographic distribution. In addition, there are protected areas throughout the area of distribution.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trowbridge%27s_shrew&oldid=1315206429

@@ -1,0 +1,26 @@
+---
+title: True cost accounting
+category: Accounting systems
+summary: True Cost Accounting ( TCA ) is an accounting approach that measures and values the hidden impacts of economic activities on the environment, society and health.
+tags: accounting systems, analysis, agriculture, accounting
+---
+
+True Cost Accounting ( TCA ) is an accounting approach that measures and values the hidden impacts of economic activities on the environment, society and health. TCA is also referred to as full cost accounting (FCA) or "multiple capital accounting (MCA)". The approach moves beyond purely economic thinking with the aim of improving decision-making in commercial organizations and in public policy. It includes accounting for natural capital, human capital, social capital and produced capital.
+The True Cost Accounting approach can be applied to every sector of the economy. It aims to reveal the impacts of economic activities on society as a whole, in addition to the private costs directly incurred by producers and consumers. These can be environmental, health or social impacts that are not reflected in the market prices of products and services, i.e. not included in the operational profit and loss accounts, and so are regarded as hidden. True Cost Accounting is of particular relevance for agrifood systems (food and non-food agricultural products), where hidden costs can be substantial. Indeed, much of the development of TCA has historically been in the context of food.
+## History
+Although True Cost Accounting is a relatively recent term, it is not a new concept. It is closely linked to the concept of externalities, costs or benefits to an uninvolved third party that arise as an effect of another party's (or parties') activity. The root of the TCA concept can be attributed to the work of Pigou and Marshall in the 1920s. Over the last decades, monetary values have been assigned to externalities where businesses are penalized, or when insurance firms calculate costs in industrial accidents. TCA is also considered to be an expansion of cost-benefit analysis (CBA). In the 1980s and the 1990s, other terms were used to convey similar concepts to that of TCA such as full cost accounting.
+In order to research the potential of true cost accounting to transform agrifood systems towards sustainability, various other organizations and research institutions have also initiated TCA studies and reports. Examples include the World Business Council for Sustainable Development, the Global Alliance for the Future of Food, and the Sustainable Food Trust. Additionally, the Global Nature Fund and the Capital Coalition, in collaboration with TEEBAgriFood, have developed a framework for integrating TCA into business accounting to make business impacts transparent.
+## Definitions
+The definition of True Cost Accounting is evolving, with many proposed definitions.
+## United Nations Environmental Programme
+The United Nations Environmental Programme defines it as "an evolving holistic and systemic approach to measure and value the positive and negative environmental, social, health and economic costs and benefits to facilitate policy, business, farmer, investor and consumer decisions."
+## True Cost Initiative
+The True Cost Initiative proposes a similar definition but uses the term "methodology" instead of "approach". However, TEEBAgrifood presents TCA as an approach under which various methodologies and analytical tools can be used. Some use the term "full cost accounting (FCA)" to refer to the same idea. This is the case of IFOAM (Organics International & Sustainable Organic Agriculture Action Network), which defines FCA in a similar way to the TCA definition of UNEP.
+Three other studies have attempted to estimate the hidden costs of global agrifood systems. FOLU (2019) estimated them at USD 12 trillion, while Hendricks et al (2023) estimated them at USD 19 trillion.
+## Hidden costs of specific food products
+In 2018, a TEEBAgriFood study on organic rice production in Thailand measured and made visible its hidden costs and benefits of rice production in Thailand and identified options for stimulating sustainable rice production in the long term. Another study compared the external costs associated with genetically modified and organic corn production in Minnesota, USA.
+## Hidden costs of diets
+Following up on the 2023 edition of the FAO report – The State of Food and Agriculture for 156 countries. The report finds that in 2020, global health hidden costs amounted 8.1 trillion 2020 PPP dollars, 70 percent of all of the hidden costs of agrifood systems.
+A study conducted by Tufts University in the United States reviewed the health equity and economic benefits of medically tailored meals (MTMs) and produce prescription programs. It found that implementing MTMs in Medicare, Medicaid, and private insurance for patients experiencing both a diet-related condition and limited ability to perform activities of daily living could avert approximately 1.6 million hospitalizations and save approximately $13.6 billion in health care costs in the first implementation year.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=True_cost_accounting&oldid=1374805809

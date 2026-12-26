@@ -1,0 +1,22 @@
+---
+title: Trịnh Xuân Thanh
+category: Living people
+summary: Trịnh Xuân Thanh (born 13 February 1966) is a Vietnamese former politician and businessman.
+tags: living people, people from hanoi, communist party of vietnam politicians, thanh
+---
+
+Trịnh Xuân Thanh (born 13 February 1966) is a Vietnamese former politician and businessman. He is the former head of the state-owned Petrovietnam Construction Joint Stock Corporation (a subsidiary of Petrovietnam), and the former Deputy-Chairman of the Provincial People's Committee of Hậu Giang province. In 2016, he was accused of causing massive losses at the state-owned company and fled the country. While in Berlin, as an asylum-seeker, he was allegedly kidnapped by Vietnamese secret service agents and repatriated back to Vietnam on 23 July 2017. This led to a diplomatic scandal in which Germany expelled a Vietnamese diplomat.
+He later announced on Vietnamese television that he had decided to turn himself in to the authorities. However, there have been suggestions that his statement was possibly made under duress. He graduated from Hanoi Architectural University in 1990.
+Thanh began his career in Germany from 1990 to 1995.
+Thanh worked for the Ministry of Industry and Trade in Da Nang in 2013. Witnesses reported that they only realized it was a kidnapping when they heard his companion screaming.
+From Germany, Trinh Xuan Thanh was transferred to Prague and from Prague to Bratislava. In his memoires, Slovak ex-president Andrej Kiska mentions that few days after the kidnapping incident, one of Kiska's bodyguards told him that a Vietnamese citizen had been kidnapped from Slovakia and that then Interior Minister Robert Kaliňák was behind it, who was later arrested by a Slovak government agency of "tax secrecy". In 2019, Slovakian police critic Ivan Matušík found an invoice for 17,000 euros from the Slovak Ministry of Interior to the Vietnamese Ministry of Interior for flight costs to Moscow dated July 26, 2017.
+The New York Times reported that Mr. Thanh’s lawyer, Victor Pfaff, told Reuters that he was abducted on July 23 outside a Sheraton Hotel in the Tiergarten district of Berlin and driven away in a car with Czech plates. Mr. Pfaff said that Mr. Thanh arrived in Germany in August 2016, after a four-day journey through Laos, Thailand and Turkey, and that his wife and two children were in Berlin while another son stayed in Vietnam.
+## Imprisonment, 2017 to date
+Trịnh Xuân Thanh was then forcibly taken to Vietnam and has been in state custody there. On 3 August 2017, Thanh appeared on Vietnamese television and said he had returned to Vietnam voluntarily; however, his asylum lawyer suggested he may have said this under duress. Vietnam's Foreign Ministry in a press conference expressed regret over a statement from Germany accusing Vietnam of kidnapping him.
+## Reaction of German officials
+On 2 August, the German foreign ministry confirmed the kidnapping, blaming the Vietnamese intelligence service and the Vietnamese Embassy in Germany, for what it called "an unprecedented and glaring breach of German and international law". In response, they ordered a Vietnamese intelligence officer from the Vietnamese embassy in Berlin to leave Germany within 48 hours and demanded that Thanh be allowed to return immediately to allow the Vietnamese authorities to apply for his extradition and to allow his application for asylum to be examined. Germany also said it was considering other measures against Vietnam.
+On 4 August, Foreign Minister Sigmar Gabriel said and repeated in an interview with Bärbel Krauss, "I want to say this quite clearly: under no circumstances will we tolerate this kind of thing. Nor will we let it go....But we reserve the right to take further measures if necessary...But obviously we cannot simply go back to business as usual, as if nothing had happened."
+On August 10, 2017, the Federal Prosecutor at the Federal Court of Justice took over the investigation from the Berlin Public Prosecutor's Office.
+In July 2018, one of the persons involved in kidnapping was sentenced by the Kammergericht Berlin to three years and ten months in prison for intelligence agent activity in conjunction with aiding and abetting deprivation of liberty. This verdict was confirmed by the Federal Court of Justice in August 2019.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tr%E1%BB%8Bnh_Xu%C3%A2n_Thanh&oldid=1381408788

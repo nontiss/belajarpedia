@@ -1,0 +1,17 @@
+---
+title: Tseren-Ochiryn Dambadorj
+category: 1899 births
+summary: Tseren-Ochiryn Dambadorj ( ; 1899 – 25 June 1934) was a Mongolian revolutionary and politician who served as Chairman of the Mongolian People's Revolutionary Party from 1922 to 1928.
+tags: 1899 births, 1934 deaths, politicians from ulaanbaatar, tseren, ochiryn
+---
+
+Tseren-Ochiryn Dambadorj ( ; 1899 – 25 June 1934) was a Mongolian revolutionary and politician who served as Chairman of the Mongolian People's Revolutionary Party from 1922 to 1928.
+## Revolutionary activities
+In the fall of 1920, he joined the Mongolian People's Party (MPP) and was elected a member of the Central Committee following the MPP's first meeting in early March 1921. Dambadorj served in the People's Provisional Government as an officer in the Foreign Affairs Department of the Ministry of Interior. Following Danzan's death, Dambadorj and the party's right wing assumed significant control of the party with his ascension as chairman on 31 August 1924. During Dambadorj's chairmanship, the party promoted rightist policies mirroring Lenin's New Economic Policy in the Soviet Union.
+According to the political analyst and writer Bat-Erdene Batbayar, Dambadorj established diplomatic contacts with Japan and China, whereas his colleague Navaandorjiin Jadambaa kept in touch with the United States, the United Kingdom, and Germany. They hoped to establish Mongolia as a neutral and diplomatically recognized state, but came under attack within their own party ranks because of their perceived rapprochement with the capitalist powers.
+In 1925, Dambadorj undertook a mission to Europe ostensibly to promote the activities of the Institute of Science and Letters alongside efforts to establish contacts with French and German governments. The government Mongolian People's Republic, established in 1924, ratified a decision to send 35 Mongolian students to the West on 27 November 1925. The efforts by Dambadorj, Jamsrangiin Tseveen, Khatanbaatar Magsarjav, and Erdene Batkhaan He often expressed concern about creeping Soviet imperialism even while opponents such as Khorloogiin Choibalsan praised the Soviet Union as Mongolia's closest friend." The growing policy differences and ideological struggle between the rightists and leftists continued onwards in the Fourth, the Fifth, and the Sixth Party Congresses between 1925 and 1927.
+## Party expulsion and later years
+The Soviets finally moved to purge Dambadorj and other rightwingers at the Seventh Party Congress in 1928. The rise of Josef Stalin in the Soviet Union ushered in a "Leftist Period" in the Mongolian People's Republic wherein the party pushed more rapid collectivization, land expropriation, and persecution of the Buddhist clergy. "Rightwingers" such as Dambadorj, Ajvaagiin Danzan, Tseveen Jamsrano, and Navaandorjiin Jadambaa, all of whom had played a role in what was later called "Right Opportunism", were expelled from the party in 1928. Following Dambadorj's removal, party leftists, Ölziitiin Badrakh, Bat-Ochiryn Eldev-Ochir, and Peljidiin Genden, were chosen as the three secretaries of the Central Committee.
+Dambadorj was exiled and sent to Moscow as a trade representative attached to the Mongolian Embassy there.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tseren-Ochiryn_Dambadorj&oldid=1386613990

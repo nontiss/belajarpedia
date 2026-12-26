@@ -1,0 +1,35 @@
+---
+title: Trueself
+category: 2022 debut albums
+summary: Trueself , stylized as TRUESELF , is the debut studio album by Slovak singer and producer Alan Murin. It was released on October 22, 2022, by Trueself Records. It follows the release of Alan Murin's 2019 EP trilogy 15 23 , 23 10 and 19 98 .
+tags: 2022 debut albums, slovak-language albums, pop albums by slovak artists, trueself
+---
+
+Trueself , stylized as TRUESELF , is the debut studio album by Slovak singer and producer Alan Murin. It was released on October 22, 2022, by Trueself Records. It follows the release of Alan Murin's 2019 EP trilogy 15 23 , 23 10 and 19 98 .
+The pop album features 14 original songs and collaborations with several Slovak artists, including rappers Rytmus, Kali, Ego, Pil C, Separ and Momo, as well as female singers Celeste Buckingham, Tina, Laris Diam and Thia Vittek. The album topped the Slovak album chart Murin describes the period of creating the album as a transformative time for him.
+As he stated, the songs on the album are "sonically very interconnected," but there are also tracks where he is in a "completely new position"—so much so that even his closest collaborators did not recognize him in some songs.
+One of the standout tracks on the album is Do rúk , featuring Tina. Alan Murin revealed that the song had been sitting in his archives for several years as a short demo. Upon revisiting the demo, Murin found new meaning in the composition, which helped shape the song's final direction. He described the creative process as spontaneous, with melodies and lyrics sometimes emerging naturally. "When I was going through my old demos, this one immediately caught my attention and took on a deeper meaning, naturally guiding me toward how I wanted to finish the song. Sometimes, during the creative process, words and melodic lines form in my head on their own, as if they were already recorded in the music. I don’t know where they come from, and sometimes their meaning isn’t entirely clear to me at first. That’s why I left this song unfinished in the past and waited for it to fully mature within me," he shared. After completing his part, he sought to add contrast and emotional depth by inviting Tina to collaborate. "We first talked about life, about what the song evoked in her. She admitted that its theme spoke directly to her soul. Writing her part was an intense and cathartic process, almost like therapy. I think this raw authenticity is what resonated with people, even without a visual," Murin explained.
+## Recording and title
+The album was largely created over the past six months,
+Apart from Alan Murin, producers Katanobeat, Hoodini, RC Beats, Buckroll, Call Me G, Chadavelli, Peter Pann, Pacific, RSK Beats, and Anywaywell contributed to the album.
+For his debut album, Alan decided for the first time in his career to invite guests to feature on his tracks. On that day, pre-sale of the album began exclusively on Ruka Hore. Trueself was released on CD on October 22, 2022, and on November 4, 2022, for digital download and streaming.
+Following the album's release, Alan Murin revealed his plans to create a music video for every track on the album. Ultimately, 10 music videos were released. The songs for which no music video was made are "Trueself," "Prvá Láska," "Utekám," and "Sucho."
+Trueself was exclusively presented on Dobré rádio on October 13, 2022, giving listeners a sneak peek into the project before its release.
+The official album launch event took place on March 22, 2023, at the Nibble & sip house in the Zichy Palace in Bratislava. During the event, Alan performed acoustic versions of several songs from the album for the first time, accompanied by guitarist Dávid Bílek. The event featured guests as Kali, Pil C, and Laris Diam, who collaborated on the album. The emotional track was well-received, reaching the top on YouTube trendings chart in Slovakia within hours of release, where it stayed for several weeks. It also ranked 5th in the ČSN IFPI Top 100 digital singles in Slovakia. In March 2023, the song won took 3nd place at the 10th Ruka Hore Awards in the category Song of the year.
+The second single, "Lifestyle", was released alongside the launch of the album's pre-sale on September 22, 2022. The music video includes a little cameo by American rapper Raunii, with whom Alan previously collaborated on the tracks "Ayay" and "Eley" The video also honors the memory of Oliver Freak, the founder of a popular Slovak clothing brand.
+In October 2022, Alan released the reggaeton-influenced track "Raz Dva Tri," featuring Kali and produced by Peter Pann. The accompanying music video, starring Slovak model Viki Frajková, quickly climbed Slovak YouTube's trending charts and was also picked up by radio stations, ranking 26th in the ČSN IFPI Top 50 Slovak radio singles chart.
+Later in October, the single "Vamos Bombas" featuring Rytmus and produced by Call Me G, was released. The music video for the song was created during the three months of the concert season. The music video ranked 4th on YouTube's Slovak trending chart.
+On November 20, 2022, the music video for the dance song "Suave" was released. As Alan stated on Instagram, it serves as a continuation of the story from the "Vamos Bombas" music video, which he had released previously.
+On November 27, 2022, a music video for the song "1000 Básní" was released, featuring Laris Diam.
+In November 2022, duet "Do Rúk" featuring Tina gained an unexpected success by topping YouTube's Slovak trending chart, even without an accompanying music video. On December 4, the music video, shot in Italy, was released, achieving significant success.
+Alan Murin and Tina presented the music video on the TV show Ranné noviny on TV JOJ on December 14, 2022. In 2023, the single was also released on CD, marking the only single by Alan to be released on CD so far. In March 2023, the song won took 3nd place at the 10th Ruka Hore Awards in the category Collaboration of the year. On April 23, the music video for "Testy" featuring Separ and Pil C, was released.
+## Critical reception
+Shortly after the album's release in November 2022, Trueself received positive feedback from online magazine Hashtag , which praised its diversity and emotional depth. They wrote: "Alan knows what his fanbase craves, and the album features songs that will make you think, move, chill, motivate you, and even open your soul." Additionally, they highlighted the album's wide genre range and the diverse spectrum of artists contributing to various rap styles and approaches. Later in April 2023, Hashtag further recognized Trueself as one of the most accomplished and impactful Slovak albums of the past year, stating that it "brought a lot of truly high-quality material as well as very strong collaborations."
+## Track listing
+## Personnel
+- Katarína Šlesárová – photography
+- Juraj Antoňák – design
+## Charts
+## Release history
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trueself&oldid=1352871656

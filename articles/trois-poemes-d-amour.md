@@ -1,0 +1,30 @@
+---
+title: Trois Poèmes d'amour
+category: Compositions by Erik Satie
+summary: The Trois Poèmes d'amour ( Three Love Poems ) is a 1914 song cycle for voice and piano by Erik Satie. It is the only set of mélodies (French art songs) Satie composed to his own texts. In performance the set lasts between 2 and 3 minutes.
+tags: compositions by erik satie, song cycles by erik satie, 20th-century classical music, trois, amour
+---
+
+The Trois Poèmes d'amour ( Three Love Poems ) is a 1914 song cycle for voice and piano by Erik Satie. It is the only set of mélodies (French art songs) Satie composed to his own texts. In performance the set lasts between 2 and 3 minutes.
+## Description
+The Trois Poèmes d'amour is Satie's modern reimagining of Medieval French troubadour songs. He completed the set in Paris between November 20 and December 2, 1914. It consists of three tiny 8-bar tunes:
+- Ne suis que grain de sable (Am Only a Grain of Sand)
+- Suis chauve de naissance (Am bald from Birth)
+- Ta parure est secrète (Your Attire is secret)
+The music and texts of the poèmes d'amour were written in a deliberately archaic style spiced with offbeat contemporary twists. In the manner of his humoristic piano suites of the period, Satie originally adorned the songs with extramusical commentaries, including a preface which alludes to expressions of courtly love "in ancient times":
+These poems do not discuss the love of Glory, the love of Lucre, the love of Commerce or of Geography. No. These poems are poems of the love...of Love; they are simple and devout pages wherein are reflected all the tenderness of a virtuous man, very proper in his ways. You can listen to them without fear.
+Satie's poems are ironic, dispassionate supplications to a seemingly aloof figure of adoration. This muse is suddenly brought into the present-day world in the concluding "Ta parure est secrète", in which Satie writes, "My lovely cheerful one/Smokes a cigarette." Satie constructed his rhymes so at the end of each verse he could spoof the vocalized mute "e" in sung French to absurd effect. According to musicologist Patrick Gowers, singers who attempted to tone down this joke infuriated him.
+Musically the songs are all in simple ternary form and identical in rhythm, six 8th-notes and a quarter note, though with subtle harmonic differences. This closely interwoven tripartite structure harkens back to such early Satie works as the Gymnopédies (1888), which have been likened to viewing a sculpture from three different angles. The vocal lines are in the spirit of plainsong and the opening "Ne suis que grain de sable" is to be sung in the manner of the 11th century Gregorian chant "Victimae paschali laudes", which Satie references in the score.
+The original notebooks for the poèmes d'amour , unearthed by Robert Orledge, show Satie also wrote additional prefaces for each song and, as a final joke, deliberately numbered the songs incorrectly as 1–3–2.
+Satie's motivation for creating this strangely retrospective piece is one of the more intriguing mysteries of his canon. He had written no art songs since the late 1880s, and had largely abandoned his early medieval influences after the Messe des pauvres of 1895. His need to express himself in words as well as music was evident early in his career and found numerous outlets in the 1910s, but this was his lone attempt at lyric poetry. And the subject of love was an odd one for Satie, whose known romantic experience was limited to a short, youthful affair with the painter Suzanne Valadon in the early 1890s. He ultimately dismissed the emotion as "very comical". There is speculation that Satie may have had a fling with the feminist poet Henriette Sauret before the war, which in turn inspired the song cycle, but this remains unconfirmed.
+## Performance and publication
+Performance of the Trois Poèmes d'amour was delayed by the outbreak of World War I. The composer dedicated the cycle to Henri Fabert (1879–1941), a tenor at the Paris Opera, who with Satie at the piano gave the premiere at the École Lucien de Flagny in Paris on April 2, 1916. As the original score was intended for a mezzo-soprano, Satie transposed the vocal lines for Fabert. He then wrote out a neat manuscript copy for mezzo vocalist Jane Bathori, who kept it in her recital repertory for many years. Contemporary performances are typically sung by either a mezzo or baritone.
+When published the score later in 1916, Satie chose to remove all the extramusical verbiage – the prefaces, odd numbering, even the witty playing directions – and allow the songs to stand on their own merits. At the proof stage he added some chromatic grace notes to the piano part of "Ta parure est secrète" which seem at odds with the work's faux-medieval simplicity, but reinforce its subtly humorous anachronistic tone.
+Today the Trois Poèmes d'amour rate among Satie's more obscure compositions, although it has had its champions. Patrick Gowers considered it more "individual" than Satie's next two art song cycles, the Trois Mélodies (1916) and Quatre Petites Mélodies (1920). In 1993, longtime Satie enthusiast Friedrich Cerha arranged the set for contralto and chamber orchestra.
+## Recordings
+Gabriel Bacquier with Aldo Ciccolini, piano (EMI, 1970), Elaine Bonazzi and Frank Glazer (Candide, 1970), Marjanne Kweksilber and Reinbert de Leeuw (Harlekijn, 1976, reissued by Philips Classics 2006), Bruno Laplante and Marc Durand (Calliope, 1985), Rainer Pachner and Ramon Walter (Aurophon, 1988), Stephen Varcoe and Graham Johnson (Hyperion, 1993), Anne-Sophie Schmidt with Jean-Pierre Armengaud (Mandala, 1999), Anne-May Krüger and Mike Svoboda (Wergo, 2008), Constanze Brüning and Johannes Cernota (Jaro, 2010).
+## Notes and references
+Sources
+- Reprinted from The New Grove Dictionary of Music and Musicians , 1980 edition.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trois_Po%C3%A8mes_d%27amour&oldid=1388349245

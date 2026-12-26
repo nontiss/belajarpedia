@@ -1,0 +1,21 @@
+---
+title: Trinity Episcopal Church (Muscatine, Iowa)
+category: Religious organizations established in 1839
+summary: Trinity Episcopal Church is a parish church in the Diocese of Iowa. The church is located in Muscatine, Iowa, United States. It was individually listed on the National Register of Historic Places in 1974.
+tags: religious organizations established in 1839, churches completed in 1854, 19th-century episcopal church buildings, trinity, episcopal
+---
+
+Trinity Episcopal Church is a parish church in the Diocese of Iowa. The church is located in Muscatine, Iowa, United States. It was individually listed on the National Register of Historic Places in 1974. In 2006 it was included as a contributing property in the Downtown Commercial Historic District.
+In 2024, the church reported 104 members. No membership statistics were reported in 2024 national parochial reports. Plate and pledge financial support reported by the church in 2024 was $36,514. Average Sunday Attendance (ASA) reported in 2024 was 36 persons.
+## History
+## Development of the Episcopal Church in Muscatine
+The Episcopal Church in Muscatine can trace its roots to the arrival of Matthew Matthews, his son Dorrance, and his brothers Hiram and Joseph, and their families in 1839 when the town was named Bloomington. They were visited by the Rt. Rev. Jackson Kemper, Missionary Bishop of the Northwest, the same year and the congregation was organized. It is the first Episcopal parish organized in Iowa. The next year when Bishop Kemper visited he reports the church had seven communicants and timber for the construction of a church building. The bishop contributed $100 towards its construction.
+The church was a frame building that measured , and was one and three-fourths stories high. It had eight windows, fifteen lights, and a small vestry room. When Trinity was not using the building the Presbyterian Congregation held services in the building. A bell was mounted on the vestry room and it was utilized by both congregations. The Freemasons completed a second story on the building and occupied that part of the building. Bishop Kemper was opposed to the Masons presence in the building and refused to consecrate the church. The basement and foundations were built in the fall of 1851 and the cornerstone was laid on November 11. Construction on the church took three years. It is built of sandstone in the Gothic Revival style.
+Bishop Kemper came to Muscatine to consecrate the new church on May 25, 1854. He was assisted by the Rev. John Ufford. The building was enlarged in 1855, and it was given its cruciform plan at that time. A bell was placed in the bell-cote in 1856. The present interior oak furnishings, including an altar, pulpit, lectern, choir stalls, and pews, were installed in 1887 when the Reverend E.C. Paget was the rector. The stained glass windows in the transepts were added at the same time. The Ascension window at the end of the nave was installed in 1896.
+## Diocese of Iowa
+The Diocese of Iowa was organized by Bishop Kemper in 1853. He invited the clergy and representatives of the various congregations of the state to a meeting at Trinity Church in Muscatine on August 17. In the absence of the bishop the Rev. Alfred Louderbeck of Trinity Church in Davenport was elected the chairman. At this gathering, the constitutions and canons for the new diocese were adopted, and plans were made for the election of a bishop. On October 18, 1854, the Rev. Henry Washington Lee, rector of St. Luke's Church in Rochester, New York was elected bishop at Trinity Church in Davenport.
+The Diocese of Iowa began participating in Education in Ministry in 1989. It is a theological extension program of the School of Theology of the University of the South. Trinity and St. Paul's Indian Mission in Sioux City were the original centers for the people of Iowa to gather for the program.
+## Storm damage
+Lightning struck the church during an early morning thunderstorm on August 9, 2010. Significant damage was done to the bell-cote on the front of the church and an iron cross on top.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trinity_Episcopal_Church_%28Muscatine%2C_Iowa%29&oldid=1391715955

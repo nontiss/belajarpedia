@@ -1,0 +1,32 @@
+---
+title: Tristana (song)
+category: 1987 singles
+summary: " Tristana " is a 1987 song recorded by the French artist Mylène Farmer. Fourth single from her first studio album Cendres de Lune , the song was released in February 1987.
+tags: 1987 singles, mylène farmer songs, songs with lyrics by mylène farmer, tristana
+---
+
+" Tristana " is a 1987 song recorded by the French artist Mylène Farmer. Fourth single from her first studio album Cendres de Lune , the song was released in February 1987. As for the previous single "Libertine", the music video was produced as a film, with many extras and a huge budget. The second single in Farmer's career with lyrics entirely written by the singer herself, it enjoyed an intense promotion on television and met a great success in France, reaching the top ten.
+## Background and writing
+After the success of "Libertine", the duo Farmer-Boutonnat sought to repeat their musical feat. In January 1987, Farmer performed "Au bout de la nuit" during a television show dedicated to Guy Béart, which indicated that the song was scheduled as her fifth single. However, Boutonnat had composed a new music and had asked Farmer to write lyrics that could be sung with this music (in fact, from this song, Farmer wrote all lyrics of her songs). It was Thierry Rogen who mixed the song. Although many media said that Farmer draw her inspiration from Luis Buñuel's film Tristana , with Catherine Deneuve, which tells the story of a mutilated woman, it was wrong, as Farmer actually referred to Leo Tolstoy's novel Anna Karenina . Indeed, Farmer stated she had not seen the film before the song's writing, saying: "It's true that Tristana is a Spanish name, and I when I thought Tristana, I thought Russian."
+Finally, this song was released instead of "Au bout de la nuit" as this song was deemed as too slow. According to L'Est Républicain , "the fragility released by the texts can be found in the establishment of the instruments. For the occasion, flute, keyboards, percussion were treated in the manner of drum machines". About music, Farmer said: "We tried to give a little Slavic color, an atmosphere from Ukraine, to the song. Of course, the pan flute, it's not really Russian, but it contributes to this climate. And it's also a little oriental".
+## Music video
+## Production
+The video, directed by Laurent Boutonnat, was shot for five days in April 1987 in La Chapelle-en-Vercors, France. This Polydor production cost about 450,000 francs (70,000 euros) and lasts 11:30, which was then the more expensive video of all time
+The video, whose scene takes place in the snowy steppes, was inspired by the story "Snow White and the Seven Dwarfs" in a Russian version, during the revolution of October 1917, as evidenced by the archival images used throughout the video. It features Tristana (played by Farmer), Rasoukine (played by sculptor Vladimir Ivtchenko), a tsarina (played by Sophie Tellier, a dancer, who had also featured as Farmer's enemy in "Libertine"), a monk, seven dwarfs, several soldiers, horses, birds and wolves.
+Sophie Tellier actively took part in the recruitment and rehearsal of the dancers featuring in the video, and confessed to being quite surprised by the power of the special effects used when she saw the video for the first time. Initially, the furniture of the dwarfs' house was not designed on the right scale, which upset the designer Emmanuel Sorin and made Farmer laugh. Dangerous wolves used in the video were actually disguised huskies, which belonged to Christian and Gaétan, Boutonnat's friends, who owned a farm in Normandy. the scene in which Tristana is falling on a snowy slope refers to the fall of a cradle in the stairs in the 1925 silent film The Battleship Potemkin . The video, in its production as well as in its theme, It is dedicated to Max Gautier, Farmer's father, who died a few months earlier. and eventually broadcast for the first time on 6 May 1987 at Cinéma Normandie on the Champs-Élysées. However, given its unusual length, television channels were reluctant to broadcast it, and thereby Boutonnat decided to release a video album entitled Les Clips that contained the first four videos of Farmer.
+## Critical reception
+The song was generally very well received by the press at the time. For example, Cool stated the song "reveals the original universe of Farmer: mystery, hushed atmosphere, sweet voice". To Foto Musique , "the music superbly refined prevents despair to settle". Rock Musique considered that this song has an "undeniable charm" and Télé Loisirs praised the song for it "aestheticism". Pilote said that with this song, Farmer "pulls through better and better", and Paroles deemed that "the climate of malicious strangeness is undeniable (...), her naughty and indecent songs practice their seduction". Author Erwan Chuberre considered "Tristana" as the "worthy successor of "Libertine", a new lushly romantic hit". Like Farmer's previous single "Libertine", "Tristana" was certified Silver disc by SNEP in 1987 for a minimum of 250,000 copies sold, At each performance, Farmer wore a special costume and, for the first time, she performed a choreography with dancers. She always sang "Tristana" in lip sync, except in the show La Nouvelle Affiche on 1 April 1987, but there were a few problems with the sound during this performance and Farmer had difficulty to sing in high notes. Because of this, Farmer has not sung in live until 2003.
+"Tristana" was sung on stage during the 1989 tour. Then Farmer wore a red coat-dress, red boots and leather gloves, the female dancers were dressed as Russian farmers and the male dancers as Soviet soldiers. The choreography was based on the video: first performed by all the dancers, then by Farmer and two soldiers. After the performance, the singer left the stage being hugged by two dancers.
+Farmer sang the song again during the Nevermore Tour concerts in 2023.
+## Formats and track listings
+These are the formats and track listings of single releases of "Tristana":
+- 7" single - France
+- 12" maxi - France
+- 12" maxi - Soundtrack - France / 12" maxi - Soundtrack - Promo - France
+- Cassette - France
+- 7" single - Without cover - Canada
+- Digital download
+## Release history
+## Certifications
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tristana_%28song%29&oldid=1390632972

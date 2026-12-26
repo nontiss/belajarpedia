@@ -1,0 +1,16 @@
+---
+title: Trần Dụ Châu
+category: 1906 births
+summary: Trần Dụ Châu (1906–1950) was an officer in the People's Army of Vietnam who was executed in 1950 because of corruption.
+tags: 1906 births, 1950 deaths, people from nghệ an province
+---
+
+Trần Dụ Châu (1906–1950) was an officer in the People's Army of Vietnam who was executed in 1950 because of corruption. His example was the first corruption case to end in capital punishment in the history of the then Democratic Republic of Vietnam.
+## Early life and career
+Trần Dụ Châu was born in 1906 in the province of Nghệ An. In 1930, he began working for the French embassy as a secretary and also wrote for Thanh Nghệ Tĩnh newspaper; however he was laid off by the embassy. In 1932, Châu began working as a train employee in northern Annam and became an accounting manager after the Japanese coup d'état in French Indochina (1945). Thanks to his connections with the Japanese, he acquired a warehouse of fabric in the district of Đức Phong, sold it, and bought a villa in Đà Lạt. After the August Revolution, Châu offered a part of his property to the country and started working for the Việt Minh as a member of the Vietnamese Railway Office Committee and the Railway Workers' National Salvation Association. In the First Indochina War, shortly after the war broke out, Châu traveled to northern Vietnam, and he was given a mission to arrange the transport of thousands of tons of rice and salt from Vân Đình, Hà Đông, to troops stationed in Việt Bắc. His quality service secured him a Colonelcy and the position of head of Ordnance. His status as a notorious "player" gradually emerged.
+In a reorganization of the Ministry of Defense on 18 June 1949, Colonel Trần Dụ Châu's continued employment as Director of the Ordnance Office was confirmed by a decree from Chairman Hồ Chí Minh. The same decree confirmed his appointment as Director of the Ordnance Bureau since 19 March 1947 by "Decree no. 36-SL".
+## Trial and execution
+After going to a wedding with Trần Dụ Châu as the person presiding the wedding, poet wrote a letter to Hồ Chí Minh, accusing Châu of corruption. A military court was established at the hall. Major General Chu Văn Tấn sat as Chief Justice along with two lay judges: Mr. Phạm Ngọc Hải, Director of Justice for the Việt Bắc Inter-Region, and Mr. Trần Tấn, Deputy Director of the Ordnance Bureau. Major General Trần Tử Bình sat on the Prosecuting Commissioner's (now the People's Procurator) seat. After the trial, Trần Dụ Châu was sentenced to death. He also sent an appeal to Hồ Chí Minh but was declined. Châu was executed on 6 September by a firing line. He had taken 57,959 đồng, 149 United States dollars, and other goods worth 143,900 đồng. It is unclear how they were able to achieve this end.
+On the distinction between the then "Ordnance Bureau" and the "Ordnance Office", the Vietnamese Lawyers Journal wrote: "At the time, the Ordnance Bureau was only responsible for management and administration, while the Ordnance Office was directly responsible for the production of military uniforms and equipment."
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tr%E1%BA%A7n_D%E1%BB%A5_Ch%C3%A2u&oldid=1369177461

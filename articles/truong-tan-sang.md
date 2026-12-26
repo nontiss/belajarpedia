@@ -1,0 +1,22 @@
+---
+title: Trương Tấn Sang
+category: 1949 births
+summary: Trương Tấn Sang ( ; born 21 January 1949) is a Vietnamese politician, who served as the eighth President of Vietnam from 2011 to 2016.
+tags: 1949 births, presidents of vietnam, living people
+---
+
+Trương Tấn Sang ( ; born 21 January 1949) is a Vietnamese politician, who served as the eighth President of Vietnam from 2011 to 2016. He was one of Vietnam's top leaders, alongside prime minister Nguyễn Tấn Dũng and Party general secretary Nguyễn Phú Trọng. In July 2011, Trương Tấn Sang was elected state president of the Socialist Republic of Vietnam by the National Assembly of Vietnam and nominated by his predecessor Nguyễn Minh Triết who retired from office.
+Trương Tấn Sang was also ranked second after General Secretary of the Communist Party of Vietnam Nguyễn Phú Trọng on the party's Central Secretariat, a body which directs policy making. Sang has been a member of the Central Politburo, the executive committee of the Communist Party, since 1996. He was Communist Party secretary for Ho Chi Minh City from 1996 to 2000. He was promoted to the national party's number two slot in October 2009. There were reports of rivalry between Trương Tấn Sang and Prime Minister Nguyễn Tấn Dũng, and each was backed by a faction within the party.
+At the 11th National Congress of the Communist Party of Vietnam in January 2011, Trương Tấn Sang was nominated President of the Socialist Republic of Vietnam and confirmed on 25 July 2011 by the National Assembly. On that day, he succeeded Nguyễn Minh Triết. On the same day he proposed Nguyễn Tấn Dũng as the new head of government.
+## Early life and career
+Trương Tấn Sang was born 21 January 1949, in Đức Hòa District in Long An Province.
+In 1966 Trương Tấn Sang joined the revolution. From 1966 to 1969 he was leader of the Youth-student movement PK 2. From 1969 to 1971, Trương Tấn Sang was Party Committee member, secretary of Youth Union, in charge of the secret guerrilla group in Đức Hòa District in Long An Province. Trương Tấn Sang joined the Communist Party of Vietnam on 20 December 1969. He was jailed by the South Vietnamese government in 1971 and held in prison at Phú Quốc. He was released under the Paris Peace Treaty in 1973. He received his bachelor of law degree in 1990 from the National Academy of Public Administration. In 1992, he became chairman for HCMC, the number two position in the city government. He was party secretary for HCMC, the top position in the city government, from 1997 to 2000. He was promoted to 10th position in the national party at a congress in April 2001. He was also appointed head of the party's economic commission at this time.
+In 2003, he was reprimanded for failing to act in the Năm Cam corruption scandal when he headed the city government. Sang was promoted to fifth position in the party at a congress in April 2006. At this congress, he was also appointed Permanent Member of the Party Central Committee's Secretariat, a position which supervises the membership and the internal structure of the party.
+Sang "assumed many of Manh's normal responsibilities," Michalak wrote. At diplomatic meetings, Sang could "comment authoritatively, in detail and without notes," whereas Mạnh "appeared disengaged" while he read a 30-minute prepared statement "verbatim and in a monotone." Michalak described both Sang and Dũng as "pragmatic" and "market-oriented." The congress selected a list of Politburo members, and Sang is ranked first on this list. Following the congress, Trong was named the top ranking member of the party's Secretariat, Vietnam's most powerful decision-making body, while Sang is ranked second. As the new president, he will work to set a foundation that will allow Vietnam to become an industrialized and modernized country by 2020, Sang told the Assembly. Sang's authority derives from his position as the senior member of the Politburo and as the second ranking member of the Secretariat.
+On 25 July 2013, Trương Tấn Sang met with US President Barack Obama to discuss bilateral trade between the U.S. and Vietnam.
+## Personal life
+Trương Tấn Sang is married to Mai Thị Hạnh (born 1956), who served ceremonial functions as the First Lady of Vietnam.
+## Awards and honors
+- Order of José Martí (Cuba, 2015)
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tr%C6%B0%C6%A1ng_T%E1%BA%A5n_Sang&oldid=1382032953

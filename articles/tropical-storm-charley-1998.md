@@ -1,0 +1,21 @@
+---
+title: Tropical Storm Charley (1998)
+category: 1998 Atlantic hurricane season
+summary: Tropical Storm Charley was the third named storm of the 1998 Atlantic hurricane season. Charley was the first of two tropical storms to make landfall in Texas during that season (Frances being the other).
+tags: 1998 atlantic hurricane season, atlantic tropical storms, hurricanes in texas, tropical, storm
+---
+
+Tropical Storm Charley was the third named storm of the 1998 Atlantic hurricane season. Charley was the first of two tropical storms to make landfall in Texas during that season (Frances being the other). The storm originated with a tropical wave that moved off the West African coast on August 9. The wave moved generally west-northwestward, producing occasional bursts of convection, finally arriving in the southeastern Gulf of Mexico by August 19, when animated satellite images began to indicate it had possibly developed a low pressure centre. The depression became a tropical storm later that day, as it moved steadily west-northwestward, strengthening, and then weakening again before making landfall the next morning around Port Aransas, Texas. The storm moved slowly inland and finally dissipated on the morning of the August 24 near the town of Del Rio, Texas.
+Charley's impacts in Texas and Mexico were locally severe. In Texas, over 2000 homes were destroyed by the locally severe flooding, and 13 people died. In Mexico, over of rain fell in northern areas near the Texas-Mexico border, and seven people were killed.
+As the system continued west-northwestward, more organized banding features developed, and the storm began to intensify. Subsequent reconnaissance reports indicated that winds had decreased, and the storm made landfall near Corpus Christi, Texas early on August 23, with maximum sustained winds of . Within hours, Charley was downgraded to tropical depression status as it continued to weaken. By August 24, Charley had dissipated over the Rio Grande near Del Rio, Texas. Although surface winds had diminished and a closed surface circulation no longer existed, a slow-moving remnant circulation aloft persisted in the Del Rio area and generated flooding rains that were most devastating in that area on August 23 and 24. In Del Rio, some highways and roads were closed after the initial flooding, in anticipation of more flooding as the system stalled over the area. Of the 2000 Laredo, Texas residents ordered to leave their homes in anticipation of the Rio Grande overflowing its banks, only 600 actually did so.
+## Impact
+Being relatively weak, the storm's main impact was its heavy rainfall. Prolific, sometimes record amounts fell over much of south central Texas and northern Mexico.
+Twenty people died, all from drowning, and the storm caused $50 million (1998 USD; US$64 million in 2007) in damage.
+## Texas
+The storm's major impact was its very heavy rain. A wide swath of over of rainfall extended from the Middle Texas Coast west to the Texas-Mexico border. Charley produced of rain in Del Rio in a 24-hour period, a new record daily rainfall for the city. The coastal storm surge destroyed several of the dunes on San Jose and Mustang Islands. There was also slight damage on Matagorda Island, where two shelters were destroyed by the surge flooding.
+## Mexico
+While Mexico was not severely impacted by winds from the storm, heavy rain caused serious flooding in places. Augosto received maximum sustained winds of and recorded a minimum pressure of . Jimenez received of rainfall. In Ciudad Acuña, Coahuila, of flooding occurred as a result of the heavy rains. 450 houses were damaged in the city, and over 2000 people were injured. In Nuevo Laredo, Tamaulipas, heavy rains swelled the Rio Grande and caused significant flooding. 350 families were evacuated, and the city lost power and phone service.
+## Louisiana
+Several inches of rain fell in parts of Louisiana. Lake Charles, Louisiana received the most, with . Isolated wind gusts reached tropical storm force, and Lake Charles recorded a gust. Charley did not cause any significant damage in Louisiana.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tropical_Storm_Charley_%281998%29&oldid=1391148097

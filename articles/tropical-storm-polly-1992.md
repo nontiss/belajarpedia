@@ -1,0 +1,17 @@
+---
+title: Tropical Storm Polly (1992)
+category: 1992 Pacific typhoon season
+summary: Tropical Storm Polly , known as Isang in the Philippines, was a strong and deadly tropical cyclone that affected China, Taiwan and Japan. Polly originated as a tropical disturbance west of Rota on August 23, 1992.
+tags: 1992 pacific typhoon season, typhoons in china, typhoons in taiwan, tropical, storm
+---
+
+Tropical Storm Polly , known as Isang in the Philippines, was a strong and deadly tropical cyclone that affected China, Taiwan and Japan. Polly originated as a tropical disturbance west of Rota on August 23, 1992. The JTWC issued the first warning on Tropical Depression 16W on August 24. Polly upgraded to a tropical storm status on August 27. On August 29, the JMA reported that Polly attained a minimum pressure of . It was the costliest and deadliest tropical storm in the 1992 Pacific typhoon season. It made landfall in Fujian as a tropical depression on August 31, killing 220 people in China.
+In the Philippines, the storm affected Luzon, where mudflows killed nine people. In China, it caused a severe storm surge, killing 157 people in Zhejiang and 31 in Shandong, while damage was estimated at $1.3 billion. In Japan, no injuries and deaths were reported, although the storm caused six landslides on Yonaguni Island. In Taiwan, eight people were killed.
+## Meteorological history
+At 12:00 UTC on August 23, the Joint Typhoon Warning Center (JTWC) first monitored a tropical disturbance west of Rota. The JTWC issued its Tropical Cyclone Formation Alert at 19:00 UTC on August 24. At 12:00 UTC on August 25, the JTWC issued the warning on Tropical Depression 16W. After entering the Philippine Area of Responsibility on August 26, the Philippine Atmospheric, Geophysical and Astronomical Services Administration assigned it the local name Isang .
+The JTWC upgraded Polly to a tropical storm status at 12:00 UTC on August 26. On August 27, the Japan Meteorological Agency (JMA) classified the system as a tropical depression. At 18:00 UTC on August 27, the JMA upgraded Polly to a tropical storm. At 03:00 UTC on August 29, the JMA upgraded Polly to a severe tropical storm. At 06:00 UTC, the storm unofficially reached its peak intensity with 1-minute sustained winds of . At 06:00 UTC on August 30, Polly made its first landfall in Hualien County as a tropical storm. At 12:00 UTC on the same day, the JTWC downgraded Polly to a tropical depression and issued the final warning for the system. Polly made landfall in Fujian on August 31 at 0:00 UTC.
+In Tianjin, 100 culvert gates, three pumping stations, three docks, and 30 boats were damaged, floodwaters also inundated of oil fields in Dagang, damage was estimated at ¥450 million. In Liaoning, six people were killed, the storm damaged 104 boats and of roads were damaged. About 6.18 million trees were destroyed, while of agricultural land were flooded or destroyed. Damage was estimated at ¥30 million.
+## Elsewhere
+In the Philippines, the storm killed nine people and damaged two dikes, while 7,000 homes were buried by mudflows. Rainfall at Mount Pinatubo peaked at . In Taiwan, eight people were killed, including a 66-year-old woman and a 78-year-old woman, while three people were injured; damage was estimated at $72.6 million.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tropical_Storm_Polly_%281992%29&oldid=1391228955

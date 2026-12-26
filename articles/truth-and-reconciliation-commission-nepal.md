@@ -1,0 +1,36 @@
+---
+title: Truth and Reconciliation Commission (Nepal)
+category: Truth and reconciliation commissions
+summary: The Commission of Inquiry to Locate the Persons Disappeared during the Panchayat Period (1990–1991) is a truth commission established in Nepal in 1990 after the end of the autocratic Panchayat Regime by the first post-Panchayat Prime Minist
+tags: truth and reconciliation commissions, 1991 establishments in nepal, history of nepal (1951–2008), truth, reconciliation
+---
+
+The Commission of Inquiry to Locate the Persons Disappeared during the Panchayat Period (1990–1991) is a truth commission established in Nepal in 1990 after the end of the autocratic Panchayat Regime by the first post-Panchayat Prime Minister Krishna Prasad Bhattharai. The commission was set up to examine allegations of human rights violations and inquire about enforced disappearances during the Panchayat system from 1961 to 1990. A report was officially submitted to the government in 1991, but it was made public only in 1994. The commission identified 35 persons disappeared on about one hundred studied cases. However, no alleged perpetrators were judged.
+On 10 February 2015, the new Truth and Reconciliation Commission (TRC) was set up "to investigate on the cases of human rights violations and crimes against humanity", many years after the Comprehensive Peace Accord (CPA) between the Government of Nepal and then Nepal Communist Party (Maoist) was signed in November 2006.
+## Background to the Commission of Inquiry
+## The panchayat system (1960–1990)
+In early 1960s, Nepal's King Mahendra abolished the country's limited democratic government. In December 1960, he dissolved the Nepali Congress government, jailing all the cabinet members and a large number of workers for all parties. He proceeded to ban political parties and set up a system of “partyless” autocratic rule.
+The growing popularity of the Prime Minister, B.P. Koilara, and the radical socialist line adopted by the Nepali Congress, which was detrimental to the interest of the feudal landlords and aristocratic families,
+In May 1985, the banned Nepali Congress submitted a petition to the king signed by over three hundred thousand people, listing various local demands. After receiving no response from the king, the party decided to launch a civil disobedience movement which led to the arrest of thousands of political workers and their leaders.
+In 1990, popular pro-democracy protests suppressed by security forces resulting in deaths and mass arrests. This pressure forced the King to restore a multiparty system with parliamentary democracy.
+## The commission
+## Establishment
+After the end of the panchayat system, when the Nepalese king ruled without parliament, the new provisional government established a truth commission: the first post-panchayat Prime Minister, Krishna Prasad Bhattharai, issued an executive order to establish the Commission of Inquiry to Locate the Persons Disappeared during the Panchayat Period in 1990. The truth commission emerged as a result of protests against absolutism, in the transition to constitutional monarchy in 1990.
+Due to controversy about the process of appointment of its members, the commission was dissolved almost immediately. The credibility of the commission was questioned because of the possible link between the chair of the commission and the prior regime: the appointment procedure referenced the abolished 1962 Panchayat Constitution rather than the new legal system.
+The government then appointed a second commission with the same mandate, but through an acceptable process that considered the end of the panchayat system and the political changes of the country. It gave a forty-point ultimatum to the government, asking particularly for a popular democracy. From that moment and during the next six years, the battle between government troops and Maoist guerrillas
+The rebels had three main demands: the abolition of the monarchy, the formation of a coalition government and the election of a constituent assembly. The government refused, and conflict resumed.
+This time the attacks affected the garrisons of the royal army, which then entered into the conflict – it had not taken part to date. A state of emergency was declared after more than 100 people were killed in rebel and government operations in 2001.
+From 1996 to 2006, the number of the dead is estimated at more than 13,000 and approximately 1,300 people were forcibly disappeared.
+The Nepalese Maoist insurgency came to an end when the Maoist guerrillas leadership and the Seven-Party-Aliiance (SPA) signed a 12-point-understanding in New Delhi in November 2005. The Comprehensive Peace Agreement (CPA) in 2006 in Kathmandu gave an official start to a “peace process”.
+## Truth and Reconciliation Commission (2015)
+Since the 2006 signing of the peace agreement, the number of disappearances has dramatically decreased.
+One of the conditions agreed between the government and the Maoists was to create a new commission to inquire about the enforced disappearances.
+The Commission on Investigation into Disappeared Persons, Truth and Reconciliation Act 2014 (CoID-TR Act)
+One of the main debate around the new commissions was the recommendation of amnesties for crimes under international law within the Act itself. Many victims' groups were against this part of the Act. That is why five experts for the UN Human Rights Council examined the TRC Act passed by Nepal's Constituent Assembly. According to Richard Bennett, Asia director at Amnesty International, "the UN's findings are consistent with what human rights groups have been saying all along – Nepal’s TRC Act is fundamentally flawed and could leave thousands of victims of conflict-related violations without access to the justice they deserve." Under international pressure, the Supreme Court annulled the amnesty provision of the Ordinance, saying it was against constitutional provisions and international laws.
+The humanitarian crisis due to the 2015 earthquakes created new problems for the people and slowed progress towards achieving justice.
+the TRC continues to do its work.
+Also in 1990, the government created a separate commission to investigate the loss of life and damage to property during the popular movement in 1990. The Malik Commission submitted its recommendations to the government in 1990 and held various police personnel, local administrators and members of the Council of Ministers for the human-rights violations committed: 45 people had been killed and 23,000 injured. The report was never made public and none of the alleged perpetrators of human rights have been tried for their actions or punished.
+Since the early 1990s, after the transition to democracy, human rights groups have made attempts to combat impunity in Nepal.
+The Nepalese society is still ruled by class and caste orders, and influenced by the feudal and monarchic state which existed until the 1990s. Power relationships in justice administration still remain in democratic Nepal: there is an independent judiciary but most of the judges are appointed by bureaucrats in the judicial service itself.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Truth_and_Reconciliation_Commission_%28Nepal%29&oldid=1390249960

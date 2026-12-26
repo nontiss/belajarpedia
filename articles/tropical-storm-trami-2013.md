@@ -1,0 +1,19 @@
+---
+title: Tropical Storm Trami (2013)
+category: 2013 Pacific typhoon season
+summary: Severe Tropical Storm Trami , known in the Philippines as Severe Tropical Storm Maring , was a tropical cyclone that brought heavy rains to Taiwan and East China during mid-August 2013.
+tags: 2013 pacific typhoon season, typhoons in china, typhoons in taiwan, tropical, storm
+---
+
+Severe Tropical Storm Trami , known in the Philippines as Severe Tropical Storm Maring , was a tropical cyclone that brought heavy rains to Taiwan and East China during mid-August 2013. Trami also made a fujiwhara interaction with Tropical Depression 13W north of it. The storm also enhanced the southwest monsoon causing more than 20 casualties in the Philippines.
+## Meteorological history
+During August 16, the Japan Meteorological Agency (JMA) started to monitor a tropical depression, that had developed from the outflow of Typhoon Utor, and within a marginal environment for further development about to the southeast of Taipei, Taiwan. During that day the depressions low level circulation centre consolidated as the system moved towards the southeast, before it was named Maring by the Philippine Atmospheric, Geophysical and Astronomical Services Administration later that day. Early on August 17, as the system moved south-eastwards along the subtropical ridge of high pressure, the United States Joint Typhoon Warning Center (JTWC) initiated advisories on Maring and designated it as Tropical Depression 12W .
+Maring began to interact with Tropical Depression 13W north of it and a small high-pressure in the middle of the two storms, exhibiting a Fujiwhara Effect. On August 18, 12W strengthened into a tropical storm, which JMA identified it as Trami , while steadily tracking generally eastwards.
+On August 21, at 18:40 UTC, (02:40 CST, August 22), Trami made landfall on China's Fujian province as the JTWC issued their final advisory. Over the next couple of days the system passed through the Chinese provinces of Jiangxi and Hunan as it gradually weakened into a tropical depression.
+The NDRRMC quickly mobilized units from the military and its reserves in response to critical areas being hit by rising floodwaters. Units from both MMDA and PNRC also responded to the call and pre-positioned its personnel along critical areas of Metro Manila. Trami killed 18 people in the Philippines and caused intensive flooding all over the nation. The system also intensified floods brought by earlier monsoonal rains in China, wreaking havoc.
+## Taiwan and China
+During August 20, the Taiwan Central Weather Bureau issued specific warnings for the land and sea. On August 21, gale-force winds struck heavily populated areas in northern Taiwan as Trami tracked in a westerly direction. The system brought torrential rainfall to the area, with Taipei receiving 12 inches of rain. A landslide occurred in Hsinchu county and trapped 70 residents. 10 people have been injured in Taiwan and more than 6000 had to evacuate homes. Despite gusty conditions and heavy rainfall, Trami only caused minor damage in Taiwan.
+Damage across East China amounted to ¥3.43 billion (US$560 million), the majority of which occurred in Fujian Province. At least two people were killed by flooding in Guangxi Province.
+Trami continued to move west, and made landfall in the Fujian province of China on August 22, 2:40 a.m. local time. Winds peaked at 126 km/h, and immense downpours were recorded over the cities of Fujian, Ningde, Putian and Sanming. 191 counties throughout the province had over 100 mm of rain. Many public services were seriously affected. Hundreds of thousands of residents were evacuated.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tropical_Storm_Trami_%282013%29&oldid=1391153781

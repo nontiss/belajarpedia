@@ -1,0 +1,29 @@
+---
+title: True Love Story
+category: 1996 video games
+summary: is a 1996 dating sim video game. The game involves the protagonist playing a male high school student is about to transfer school in a months time.
+tags: 1996 video games, ascii corporation games, dating sims, story
+---
+
+is a 1996 dating sim video game. The game involves the protagonist playing a male high school student is about to transfer school in a months time. In that time, he tries to get to know various girls he knows to pursue a romantic relationship with them.
+True Love Story was made in the wave of popularity for romance-themed games following the release of Tokimeki Memorial (1994). The game received positive reviews from Famicom Tsūshin on its release and received a new version titled True Love Story: Remember My Heart the following year for the PlayStation and the next year for Windows-based personal computers. The game spawned a series that included True Love Story 2 (1999), True Love Story 3 (2001), and True Love Story: Summer Days, and Yet... (2003).
+## Gameplay
+The protagonist in True Love Story is a second-year student attending Aozora High School. He is scheduled to transfer schools in a month. The focus of the game is on interacting with girls through activities such as traversing around the school, meeting girls you're interested in, engaging in conversations, and walking home together after the school day has ended. Conversations can be about various topics such as the weather, future plans, television, fortune telling, and the girls' preferences in potential romantic partners.
+The player can choose one of the seasons (spring, summer, autumn or winter) which changes gameplay aspects of the game. The protagonist has five ability scores. The values are set at the start of the game and remain the same throughout the game. The player can set their schedule through each day. For example, on weekdays, you only need to decide on the destinations for four periods: a break time, a lunch break, and two after school events.
+The game has two levels of affection from the girls, they are separated by affection which indicates romantic feelings, and closeness which indicates friendship-based ones. All events with a specific girl cannot be seen in one playthrough.
+## Development
+True Love Story was released in the wake of the popularity of Tokimeki Memorial (1994), which led to various companies to release various romance-themed video games in the mid-1990s. Ichiro Sugiyama of the ASCII Corporation said that their team only began development on True Love Story after Tokimeki Memorial was released on the PC Engine, and worked with the developers at Bits Laboratory to create a similar game. Sugiyama said that after the decision came to have the game set within a single month period, the story about the game being about transferring schools was developed.
+The game featured voice acting from various Japanese voice actors, such as Sakura Tange, Chinami Nishimura, Aya Hisakawa, Haruna Ikezawa, Megumi Ogata, and Kikuko Inoue.
+## Release and reception
+## True Love Story
+True Love Story was published by the ASCII Corporation and released in Japan for the PlayStation on December 13, 1996. The game's theme song was sung by Yukie Nakama and was her second single. It was Nakama's second single, and released the day before the game was released.
+Reviewers in Famicom Tsūshin complimented the choice of simplfying the gameplay from other dating sims and said it made it easier to get into the game. They found all the girls to be down to earth, cute and that the highlight was the conversations with them you'd have while walking home after school. The reviewers commented on the high tension in trying to say the right thing to them during these periods of gameplay.
+One reviewer in Dengeki PlayStation complimented the voice actors and singer in the game as being excellent, while saying the artstyle will be an acquired taste. Another reviewer said that they didn't initially like the character designs, but as the game progressed, they found themselves enjoying it more, ultimately finding the girls to be very cute. The same reviewer said that gameplay actions initially felt limited, but found it let them enjoy the story and dialogue more.
+## True Love Story: Remember My Heart
+True Love Story: Remember My Heart was released for the PlayStation on December 11, 1997. This version of the game added new events and features, as well as minor gameplay balance changes. It was ported to Windows 95 and Windows 98-based personal computers on July 24, 1998. The Windows version was originally planned to be released with even more added events and content. Sugiyama said that development took so long that they decided to release the PlayStation version of True Love Story:Remember My Heart first.
+Four writers in Famicom Tsūshin reviewed the PlayStation version of the game. The reviewers praised the additions and said that the lower price of the game than average would appeal to new players of the game. Two of the reviewers commented that there may not be enough added content to warrant a re-buying the game if they had already bought the first True Love Story . Two reviewers in Dengeki PlayStation also said they did not really recommend this release for owners of the original game, and found the opening animated sequence to be worse than the one in the original game.
+## Legacy
+Development on a sequel was underway by 1998. Four titles were eventually released in the series. These include True Love Story 2 (1999), True Love Story 3 (2001), and True Love Story: Summer Days, and Yet... (2003).
+Later releases, such as KimiKiss (2006) and Amagami (2009), were described as continuing the lineage of True Love Story .
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=True_Love_Story&oldid=1393442710

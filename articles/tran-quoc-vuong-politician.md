@@ -1,0 +1,39 @@
+---
+title: Trần Quốc Vượng (politician)
+category: Living people
+summary: Trần Quốc Vượng ( ; born 5 February 1953) is a Vietnamese politician. He was a member of the Politburo of the Communist Party of Vietnam, Permanent Member of the Party Central Committee's Secretariat, Former Deputy Head of Central Steering
+tags: members of the 12th politburo of the communist party of vietnam, members of the 11th secretariat of the communist party of vietnam, members of the 12th secretariat of the communist party of vietnam, politician
+---
+
+Trần Quốc Vượng ( ; born 5 February 1953) is a Vietnamese politician. He was a member of the Politburo of the Communist Party of Vietnam, Permanent Member of the Party Central Committee's Secretariat, Former Deputy Head of Central Steering Committee on Anti-corruption, Member of the National Assembly of Vietnam. He has worked in many units and agencies of the Communist Party of Vietnam and Socialist Republic of Vietnam, serving as Chairman of the Central Inspection Commission of the Communist Party of Vietnam; Head of Central Office of the Communist Party of Vietnam, Secretary of the Party Personnel Committee, Prosecutor General of the Supreme People's Procuracy of Vietnam.
+Vượng is a member of the Communist Party of Vietnam, holding a Master of Laws and Advanced Political Theory. Vượng has been holding various senior positions since 2006, being a member of 10th, 11th, 12th Central Committee of the Communist Party of Vietnam and a member of the National Assembly of Vietnam.
+## Background and education
+Trần Quốc Vượng was born on 5 February 1953 in An Ninh commune, Tiền Hải District, Thái Bình Province. He grew up and attended high school in his hometown. After that, Vượng majored in Procuracy at the School of Procuracy - the predecessor of Hanoi Procuratorate University. He then majored in Law at Hanoi Law University, receiving a Bachelor of Laws, pursuing postgraduate education and receiving a Master of Laws.
+Vượng was admitted to the Communist Party of Vietnam on 29 August 1979, and became an official member on 29 August 1980. He also attended courses at the Ho Chi Minh National Academy of Politics, receiving an advanced degree in political theory.
+## Career
+## Supreme People's Procuracy
+Trần Quốc Vượng worked for many years under different agencies of the Communist Party of Vietnam and then of the Procuracy. In November 2006, the Central Committee decided to transfer Vượng from the Central Office of the Communist Party of Vietnam to work at the Supreme People's Procuracy. Secretary of the Central Committee of the Communist Party of Vietnam also appointed Vượng to hold the position of Secretary of the Party Personnel Committee of the Supreme People's Procuracy. In the same month, President Nguyễn Minh Triết decided to appoint him as Standing Deputy Prosecutors General of the Supreme People's Procuracy.
+In the first working session, on the morning of 25 July 2007, the Standing Committee of the National Assembly listened to the report summarizing the opinions of the National Assembly members on the expected personnel of the Vice President, The Prime Minister, Chief Justice of the Supreme People's Court, and Prosecutor General of the Supreme People's Procuracy, and decided to approve the appointment of Vượng as Procurator General of the Supreme People's Procuracy, the eighth Procurator General of Vietnam. He held this position from 2007 to 2011, concurrently held the position of Deputy Chairman of Vietnam Lawyers Association.
+## Communist Party of Vietnam
+## Central Office of the Communist Party of Vietnam
+Before 2006, Trần Quốc Vượng worked at the Central Office of the Communist Party of Vietnam. On 24 May 2006, he was elected a member of the 10th Central Committee of the Communist Party of Vietnam, holding the position of Deputy Head of Central Office of the Communist Party of Vietnam.
+On 18 January 2011, at the 11th National Congress of the Communist Party of Vietnam, Vượng was elected a member of the 11th Central Committee of the Communist Party of Vietnam. In July 2011, Politburo of the Communist Party of Vietnam decided to transfer him from the Supreme People's Procuracy back to the Central Office of the Party, holding the position of Head of Central Office of the Communist Party of Vietnam. On 11 May 2013, Vượng was elected to Secretariat of the Communist Party of Vietnam.
+## Central Inspection Commission
+In the 12th term, Trần Quốc Vượng continued to work at the Party Central Committee. On 26 January 2016, Vượng was elected a member of the 12th Central Committee of the Communist Party of Vietnam. On 27 January 2016, he was elected to be a member of Politburo of the Communist Party of Vietnam and Chairman of the Central Inspection Commission of the Communist Party of Vietnam.
+On 4 February 2016, Vượng was assigned by the Politburo to become a member of Secretariat of the Communist Party of Vietnam. On 9 May 2018, he was approved to resign from the position Chairman of the Central Inspection Commission of the Communist Party of Vietnam and member of the 12th Central Committee of Inspection. Vượng then held the position of Chairman of the Inspection Committee for the period 2016 – 2018.
+## Permanent Member of the Party Central Committee's Secretariat
+On 1 August 2017, Trần Quốc Vượng was assigned to be a Permanent Member of the Party Central Committee's Secretariat while Đinh Thế Huynh went for medical treatment. On 2 March 2018, the Politburo decided to dismiss Đinh Thế Huynh from holding the position of Permanent member of the Central Committee's Secretariat and Chairman of the Central Theoretical Council of the Communist Party of Vietnam for long-term medical treatment. On 5 March 2018, the Politburo issued a decision to appoint Trần Quốc Vượng a Permanent member of the CPV Central Committee's Secretariat, succeeding Đinh Thế Huynh.
+Vượng was in charge of and presiding over the daily work of the Secretariat of the Communist Party of Vietnam, on behalf of the General Secretary of the Central Committee of the Communist Party of Vietnam when the General Secretary was absent, as well as in charge of public affairs of the Central Committee, directly went to localities to direct the activities of the local Party Committees. He was also in charge of foreign affairs on behalf of the Communist Party of Vietnam, including traveling to many countries and meet with foreign politicians visiting Vietnam.
+After the XIII National Congress (2021), Vượng resigned from his position as Standing Committee of the Central Committee of the Communist Party of Vietnam and retired under the regime.
+## National Assembly
+## 12th National Assembly
+Trần Quốc Vượng has been a Member of the National Assembly of Vietnam since 2007. In 2007, he was a Member of the 12th National Assembly of Vietnam, a member of to Lai Châu Delegation to the National Assembly.
+## 13th National Assembly
+In 2011, Vượng was a member of the 13th National Assembly of Vietnam, a member of the Tiền Giang Delegation to the National Assembly.
+## 14th National Assembly
+Trần Quốc Vượng is a member of the 14th National Assembly of Vietnam, Yên Bái Delegation. Vượng was elected as a member of the 14th National Assembly of Vietnam on 22 May 2016 in the second constituency of Yên Bái Province, which included the town of Nghĩa Lộ and 4 districts: Văn Chấn District, Trạm Tấu District, Mù Cang Chải District, and Văn Yên District. He got 248,249 votes, 94.18% of the total valid votes.
+On 22 and 23 May 2017, Vượng had a meeting with voters in Trạm Tấu District and Nghĩa Lộ town to report on the results of the third session, the 14th National Assembly.
+## Awards and honors
+- Order of Ho Chi Minh (2025)
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tr%E1%BA%A7n_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng_%28politician%29&oldid=1390203939

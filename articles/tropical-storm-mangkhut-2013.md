@@ -1,0 +1,16 @@
+---
+title: Tropical Storm Mangkhut (2013)
+category: 2013 Pacific typhoon season
+summary: Tropical Storm Mangkhut , known in the Philippines as Tropical Depression Kiko , was a storm that made landfall in Vietnam during August 7 and 8, 2013. The 10th named storm of this season.
+tags: 2013 pacific typhoon season, 2013 in vietnam, typhoons in vietnam, tropical, storm
+---
+
+Tropical Storm Mangkhut , known in the Philippines as Tropical Depression Kiko , was a storm that made landfall in Vietnam during August 7 and 8, 2013. The 10th named storm of this season. Shortly after Tropical Storm Jebi made landfall over northern Vietnam, another area of low pressure was recognized northeast of Puerto Princesa, Palawan, the system is also favorable for any intensification. After being named Kiko by PAGASA, the storm consolidated further, resulting in being named Mangkhut as it intensified into a tropical storm. Mangkhut moved north-northwest before making landfall over northern Vietnam. The system later dissipated at Laos on August 8.
+At least 3 people were killed, due to strong winds and flash floods. Mangkhut was the first storm to form during August and nearly had the same track as Tropical Storm Jebi a week prior.
+## Meteorological history
+A broad low pressure area formed east of Mindanao, Philippines on August 3, after Jebi made landfall over northern Vietnam and dissipated. Early on August 5, the JMA and PAGASA reported that a tropical depression had developed within a favourable environment for further development, about to the northeast of Puerto Princesa in Palawan with the latter naming it as Kiko .
+Later that day as the system consolidated further the JMA reported that the depression had developed into a tropical storm and named it Mangkhut , before the JTWC initiated advisories and designated it as Tropical Depression 10W .
+Over the next couple of days the system moved towards the north-northwest before it made landfall in Northern Vietnam during August 7. Later that day, it was said that 2 people died due to strong winds and falling debris. On August 8, Mangkhut was weakened to a tropical depression by the JMA, and JTWC later that day. Mangkhut was then last noted early the next day as it dissipated over Laos. During August 9, a total of 3 people were killed. Downpours throughout Wednesday night, August 7 until Thursday, August 8 dropped rainfall deep on streets of the capital, causing difficulties for many people going to work. Meanwhile, rainfall totals went up to about in central Thanh Hóa and northern Hai Phong city, with wind speeds hitting .
+Tropical Storm Mangkhut weakened as it made landfall over Thanh Hóa Province and Ninh Bình Province delta late evening on 7 August. A peak gust of 30 m/s was recorded at Nam Dinh, and accumulated precipitation total during the time of Mangkhut over Southeast part of Vietnam was 336mm which was recorded at Ky Anh. A central pressure value of 992.2mb was also recorded at 15:20 UTC in Thanh Hoa city. Four persons were killed, five were injured due to the impact of Mangkhut.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tropical_Storm_Mangkhut_%282013%29&oldid=1391154086

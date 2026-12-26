@@ -1,0 +1,22 @@
+---
+title: Tronji
+category: CBBC original programming
+summary: Tronji was an animated children's television series and a multiplayer online game, produced in the United Kingdom and aimed at children aged six to eight years.
+tags: cbbc original programming, british television series with live action and animation, 2000s british children's television series, tronji
+---
+
+Tronji was an animated children's television series and a multiplayer online game, produced in the United Kingdom and aimed at children aged six to eight years. It was commissioned by CBBC, and produced by the joint venture Ragdoll Worldwide. Andrew Davenport devised the television format for Tronji, created the key characters and is the series producer. Anne Wood had the original concept for Tronji and was the initial producer.
+The TV series launched on CBBC on 11 May 2009, together with an online game. A total of 30 episodes were broadcast.
+## Plot
+Tronji took place in the animated universe of Tronjiworld, where creatures known as Tronjis lived happily. However, all of that changed when Tronjiworld was struck by a natural disaster, known simply as "Wobble", which caused immense destruction to Tronjiworld by draining away its colour and happiness.
+Each episode followed the Great Eek summoning three children from Peopleworld (the Tronji name for Earth) and enlisting their help in reaching the saddest part of the broken pieces of Tronji and repairing the damage done using their special skills, whilst the Great Eek and Tronji-O located Tronji-I in Peopleworld, who usually materialized within an unhappy situation, in which the Great Eek and Tronji-O use gem power from the children to fix the situation and therefore used Double Happiness to return the broken pieces back together. In the middle of the episode, when the first helping child's gem colour was released, Tronji-O and The Great Eek used that gem power to initiate a swap, which solved the problem in Peopleworld but created another problem in Tronjiworld. Before the children entered tronjiworld, they would draw themselves as tronjis based on their skills which they coul become with their gem power.
+## Characters
+The Great Eek is the ruler of Tronjiworld who lives within the Dome and watches over the world. He is a pale-skinned being dressed in purple, including a large top hat with a jewel on the front and carries a cane which doubles as a wand, which he uses to reconnect the broken pieces of Tronjiworld. Whenever trouble strikes in Tronjiworld and there are significant levels of sadness, he will summon three skilled children from Peopleworld to help him in fixing the problem. His catchphrases are "Wobbly-I-O!" and "What a wobbler!".
+Tronji-O is a female Tronji who has a red, bean-shaped body, a golden disc on her stomach and three short hairs on her head. She often assists The Great Eek in helping to restore happiness to Tronjiworld and Peopleworld, seeing as her brother Tronji-I always gets taken to Peopleworld whenever Wobble strikes. She communicates in a series of squeaks, including the signature Tronji phrase "Nik-Nak-Nor" and when she is upset, she wails loudly.
+Tronji-I is Tronji-O's twin brother. He is identical to his sister, except he is coloured dark blue and has a golden band around his stomach. Whenever Wobble strikes, he is often accidentally teleported to Peopleworld, where he usually appears within an unhappy situation, but once Tronji-O is able to make contact with him, they will use their powers to make a swap, which will usually result in the Peopleworld situation changing to happiness, but also causes another problem in Tronjiworld.
+Ooee-Ooee is a flying, cloud-like Tronji who always says his name and flashes as he does. During missions, he gives one of the children a ride to the place with the most sadness in time for the "Happy Ending". When the Great Eek uses his powers to bring the broken pieces of Tronjiworld back together, Ooee-Ooee turns golden, a result of 'Double Happiness'.
+The Gap Minders are a pair of guards who protect The Gap. In order to pass them, the children must answer the Gap Minders' Impossible Question, which is normally a mathematical question relating to the subject of the children's skills. Their name comes from their phrase 'mind the gap'.
+## Episodes
+The episodes were a part of The British Broadcasting Corporation
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tronji&oldid=1387308470

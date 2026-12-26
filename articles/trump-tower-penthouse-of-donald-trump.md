@@ -1,0 +1,21 @@
+---
+title: Trump Tower penthouse of Donald Trump
+category: 1980s architecture in the United States
+summary: The penthouse apartment of Donald Trump at the Trump Tower was the primary residence of Trump and his family from the tower's construction in 1983 until 2019 when Trump moved his primary residence to Mar-a-Lago.
+tags: 1980s architecture in the united states, 1983 establishments in new york city, donald trump, trump, tower
+---
+
+The penthouse apartment of Donald Trump at the Trump Tower was the primary residence of Trump and his family from the tower's construction in 1983 until 2019 when Trump moved his primary residence to Mar-a-Lago. The original decorator of the apartment was Angelo Donghia; it was subsequently remodeled in gold by Henry Conversano. The stated size of the apartment has been subject to various estimates by Trump.
+## History
+The triplex apartment is located on floors 56, 57, and 58 of the Trump Tower in Manhattan. The apartment is the residence of Trump, his wife Melania, and their son Barron. The tower was their primary residence until October 2019. The Trump Organization offices are on the 25th and 26th floors, and there is a private elevator between the penthouse and Trump's office.
+When Trump and Melania's son Barron was born, Ellen DeGeneres gave the Trumps a gold baby carriage with a mini crystal chandelier, and other gifts in his nursery in the apartment included a large stuffed dog from Barbara Walters and a large stuffed green frog from Gayle King.
+Trump has described it as the "best apartment ever built, they say" and the "finest apartments in the top building in the best location in the hottest city in the world".
+Trump has frequently shown the apartment to journalists and reporters profiling him. Trump told the Forbes reporter Dan Alexander that he "[didn't] show it to anybody" despite it having been previously visited by 60 Minutes , Architectural Digest and People magazine.
+## Design
+## Angelo Donghia's initial design
+The original design for the triplex apartment was created by Angelo Donghia. Prior to his work on Trump's apartment, Donghia had decorated apartments for Ralph Lauren and Bernie Madoff.
+A profile on Donghia published in New York Times in January 1983 titled "Behind Angelo Donghia's Gray Flannel Success", led to a subsequent exchange of letters in the newspaper between the architectural firm Swanke Hayden Connell and Trump. John Peter Barie from Swanke Hayden Connell Architects (S.H.C.A.) wrote that he had personally designed all the floor plans for the units in the tower including Trump's triplex and "laid out all spatial and form relationships and established all horizontal and vertical dimensions for all three levels of the Trump triplex".
+Jesse Kornbluth wrote in a 2017 article for BuzzFeed that Donghia's designs for the apartment were a logical successor to his work at the Metropolitan Opera Club at the Metropolitan Opera House at the Lincoln Center. previously, Conversano designed interiors for the Golden Nugget Atlantic City casino.
+The remodeling was analyzed in The Oxford Handbook of Decadence and was described by design critic Peter York as an example of 'dictator chic'. York felt that Trump's style was diametrically opposed to the restrained neo-classicism of the architecture of Washington D.C. which "evoke stability and trustworthiness through their restraint" and seek to project "a message of simplicity, democracy and egalitarianism". In September 2015, Trump told Forbes reporter Dan Alexander that the apartment was plus roof space of , making a total of . A 2017 Forbes article supported the smaller figure and estimated the apartment's value to be less than a third of Trump's valuation of over $200 million. According to a later court filing by the AG, Trump's chief financial officer Allen Weisselberg "admitted that the apartment's value had been overstated by 'give or take' $200 million". During the trial, it surfaced that in 1994, prior to his overstatement, Trump had admitted his penthouse's smaller size.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Trump_Tower_penthouse_of_Donald_Trump&oldid=1371679481

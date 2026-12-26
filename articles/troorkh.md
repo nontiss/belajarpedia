@@ -1,0 +1,20 @@
+---
+title: Troorkh
+category: 1991 compositions
+summary: Troorkh is a composition for trombone and orchestra by Greek composer Iannis Xenakis. It was commissioned by Swedish Radio for Swedish trombonist Christian Lindberg, to whom it is dedicated, and was completed in 1991.
+tags: 1991 compositions, concertante works by iannis xenakis, music dedicated to ensembles or performers, troorkh
+---
+
+Troorkh is a composition for trombone and orchestra by Greek composer Iannis Xenakis. It was commissioned by Swedish Radio for Swedish trombonist Christian Lindberg, to whom it is dedicated, and was completed in 1991. It was premiered on March 26, 1993 at Berwald Hall in Stockholm by the Swedish Radio Orchestra under Esa-Pekka Salonen, with Lindberg as the soloist. Despite the presence of some extremely difficult passages, Lindberg proceeded to learn the piece and sent Xenakis a recording. Xenakis responded, thanking Lindberg, and stating that he could have a trombone concerto written by June 1991.
+In June 1991, Xenakis presented the score of Troorkh to Lindberg, who quickly realized that the work presented some extreme challenges. Lindberg recalled:
+I knew that Iannis Xenakis had been fascinated by the way I had interpreted the very high notes in Keren; actually he went out of his way to put a lot of these very high notes in the concerto! Luckily enough, I had more than a year to study the piece. At first sight, the score looks extremely frightening. So you need this long preparation time. Two decisions were necessary and in the end they were the right ones. First, I decided very quickly to build a completely new learning system in order to strengthen the endurance of my lips. Secondly, I took the decision to learn every single part of the score, orchestra parts included, by heart. You need to get the piece 'into your bones' in order to perform it correctly. So I performed the premiere by heart...
+Lindberg worked on the piece for two years. At the premiere, he received a standing ovation, and Xenakis presented him with 28 red roses, half a rose for each of the 56 high Fs in the trombone part.
+Lindberg also stated that, in subsequent performances, he would play Leopold Mozart's Trombone Concerto followed immediately by Troorkh on the first part of a concert. Following the success of Troorkh , Lindberg helped arrange the commission of Zythos for trombone and 6 percussionists,
+## Music
+The title of Troorkh comes from "trombone" and "orchestra": "in ancient Greek, orkh means 'orchestra'... while tro stands for 'trombone'." Troorkh is a single movement composition; the Xenakis web site lists the duration as 17 minutes. According to Harley, "The formal organization of the music melds with the dramatic considerations in ways that allow the single voice to project above, through, against, and in conjunction with, the imposing forces of the full orchestra." He also noted that "[t]he prominence of the brass throughout much of Troorkh , together with the frequent use of massed cluster glissando clusters in the strings at full-out dynamic levels, creates an enormous amount of sonic energy. This is a piece that should definitely be heard live!"
+According to C Anders Jallén, in Troorkh , "The role of the orchestra is mainly to create acoustic spaces;" it "becomes a single body of sound; if one perceives melodies this is owing to the ear's tendency to register high frequencies. In contrast to music which uses different forms of culminations, Xenakis['s] stated intention in regards to Troorkh was that 'the climax is at the beginning and it never stops'."
+## Recordings
+- Dedicated to Christian Lindberg (Berio/Xenakis/Turnage ) – Christian Lindberg, trombone; Oslo Philharmonic Orchestra; Peter Rundel, conductor (BIS-SACD-1638) – 2007
+- musica viva München, Vol. 6 – Iannis Xenakis: Anastenaria, Troorkh, Aïs – Mike Svoboda, trombone; Symphonieorchester des Bayerischen Rundfunks; Peter Rundel, conductor (Col Legno WWE 1CD 20086) – 2003 (live recording)
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Troorkh&oldid=1358931479
