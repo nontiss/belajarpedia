@@ -3,16 +3,72 @@ function slugify(s) {
 }
 document.addEventListener("DOMContentLoaded", function () {
   var form = document.getElementById("kirim-form");
-  var issueLink = document.getElementById("issue-link");
   var filesInput = document.getElementById("files");
   var filesNote = document.getElementById("files-note");
+  var downloadBtn = document.getElementById("download-md");
+  function field(id) {
+    var el = document.getElementById(id);
+    return el ? el.value.trim() : "";
+  }
+  function collect() {
+    var names = [];
+    if (filesInput) {
+      for (var i = 0; i !== filesInput.files.length; i++) names.push(filesInput.files[i].name);
+    }
+    var consentEl = document.getElementById("consent");
+    return {
+      title: field("title"),
+      category: field("category") || "Umum",
+      summary: field("summary"),
+      tags: field("tags"),
+      body: field("body"),
+      sourceUrl: field("source-url"),
+      license: field("license"),
+      consent: consentEl ? consentEl.checked : false,
+      fileNames: names
+    };
+  }
+  function issueUrl(d) {
+    var lampiran = d.fileNames.length
+      ? "File yang mau dilampirkan: " + d.fileNames.join(", ") + " (lampirkan ulang file ini lewat tombol attach di halaman issue ini)"
+      : "tidak ada lampiran";
+    var bodyText = [
+      "Judul: " + d.title,
+      "Kategori: " + d.category,
+      "Ringkasan: " + d.summary,
+      "Kata kunci: " + d.tags,
+      "",
+      "Isi artikel (Markdown):",
+      d.body,
+      "",
+      "URL sumber: " + (d.sourceUrl || "(karya sendiri)"),
+      "Pernyataan lisensi: " + d.license + " — Saya menyatakan isi ini boleh dipublikasikan di BelajarPedia dan dipakai ulang sesuai lisensi tersebut.",
+      "",
+      "Lampiran (opsional): " + lampiran + " (maksimal 50 MB per file)"
+    ].join("\n");
+    return "https://github.com/nontiss/belajarpedia/issues/new?template=artikel-baru.md"
+      + "&title=" + encodeURIComponent("Artikel baru: " + d.title)
+      + "&body=" + encodeURIComponent(bodyText);
+  }
+  function downloadMd(d) {
+    var md = ["---", "title: " + d.title, "category: " + d.category,
+              "summary: " + d.summary, "tags: " + d.tags, "---", "", d.body, ""].join("\n");
+    var blob = new Blob([md], { type: "text/markdown" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = slugify(d.title) + ".md";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+  }
   if (filesInput) {
     filesInput.addEventListener("change", function () {
-      var names = [];
-      for (var i = 0; i !== filesInput.files.length; i++) names.push(filesInput.files[i].name);
+      var d = collect();
       if (filesNote) {
-        filesNote.textContent = names.length
-          ? "File pilihanmu: " + names.join(", ") + ". Lampiran ini belum terunggah dari halaman ini: tekan tombol GitHub Issue di bawah, lalu lampirkan file yang sama di halaman issue itu. Bot akan menyalinnya ke penyimpanan B2 pemilik wiki (maksimal 50 MB per file)."
+        filesNote.textContent = d.fileNames.length
+          ? "File pilihanmu: " + d.fileNames.join(", ") + ". Lampiran ini belum terunggah dari halaman ini: setelah menekan tombol kirim, lampirkan file yang sama di halaman GitHub Issue-nya."
           : "";
       }
     });
@@ -20,27 +76,15 @@ document.addEventListener("DOMContentLoaded", function () {
   if (!form) return;
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    var title = document.getElementById("title").value.trim();
-    var cat = document.getElementById("category").value.trim() || "Umum";
-    var summ = document.getElementById("summary").value.trim();
-    var tags = document.getElementById("tags").value.trim();
-    var body = document.getElementById("body").value.trim();
-    if (!title || !body) return;
-    var md = ["---", "title: " + title, "category: " + cat, "summary: " + summ, "tags: " + tags, "---", "", body, ""].join("\n");
-    var blob = new Blob([md], { type: "text/markdown" });
-    var url = URL.createObjectURL(blob);
-    var a = document.createElement("a");
-    a.href = url;
-    a.download = slugify(title) + ".md";
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
-    var issueTitle = encodeURIComponent("Upload B2: " + title);
-    var issueBodyText = "Judul: " + title + "\nKategori: " + cat + "\n\nIsi artikel:\n" + body + "\n\nLampiran (lampirkan file lewat tombol attach di halaman ini, lalu Submit):\n- \n\n<!-- belajarpedia-upload-b2 -->";
-    var issueBody = encodeURIComponent(issueBodyText);
-    issueLink.href = "https://github.com/nontiss/belajarpedia/issues/new?title=" + issueTitle + "&body=" + issueBody;
-    issueLink.textContent = "Kirim lampiran lewat GitHub Issue (bot menyalinnya ke B2)";
-    issueLink.classList.remove("hidden");
+    var d = collect();
+    if (!d.title || !d.body || !d.license || !d.consent) return;
+    window.open(issueUrl(d), "_blank", "noopener");
   });
+  if (downloadBtn) {
+    downloadBtn.addEventListener("click", function () {
+      var d = collect();
+      if (!d.title || !d.body) return;
+      downloadMd(d);
+    });
+  }
 });

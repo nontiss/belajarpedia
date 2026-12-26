@@ -1,0 +1,21 @@
+---
+title: Dunia Ketiga
+category: Klasifikasi negara
+summary: Dunia Ketiga merupakan sebuah istilah yang mulai digunakan pada masa Perang Dingin untuk menyebut negara-negara yang tidak memihak dengan NATO atau Blok Komunis.
+tags: klasifikasi negara, istilah politik, politik menurut kawasan, dunia, ketiga
+---
+
+Dunia Ketiga merupakan sebuah istilah yang mulai digunakan pada masa Perang Dingin untuk menyebut negara-negara yang tidak memihak dengan NATO atau Blok Komunis. Amerika Serikat, Kanada, Jepang, Korea Selatan, Eropa Barat dan sekutunya mewakili Dunia Pertama, sedangkan Uni Soviet, Tiongkok, Kuba, dan sekutunya mewakili Dunia Kedua. Istilah ini memungkinkan negara-negara di dunia dibagi menjadi tiga kelompok berdasarkan politik dan ekonominya. Sejak jatuhnya Uni Soviet dan akhir Perang Dingin, istilah Dunia Ketiga semakin jarang digunakan. Dunia Ketiga digantikan oleh negara berkembang, Istilah ini mengacu pada Pilar Ketiga, rakyat jelata Prancis yang menentang pendeta (Pilar Pertama) dan bangsawan (Pilar Kedua) sebelum dan selama Revolusi Prancis. Sauvy menulis, "Dunia ketiga yang terabaikan, dieksploitasi, ditelantarkan seperti pilar ketiga juga ingin makmur." Ia mengusung konsep non-blok politik yang tidak memihak kepada blok kapitalis atau komunis.
+## Dunia Ketiga vs. Tiga Dunia
+"Teori Tiga Dunia" yang dikembangkan oleh Mao Zedong tidak sama dengan teori Tiga Dunia atau Dunia Ketiga versi Barat. Misalnya, menurut teori Barat, Tiongkok bagian dari dunia kedua dan India bagian dari dunia ketiga. Namun, menurut teori Mao, Tiongkok dan India sama-sama bagian dari dunia ketiga yang didefinisikan sebagai negara-negara yang tereksploitasi.
+## Third Worldisme
+Third Worldisme adalah aliran politik yang memperjuangkan persatuan negara-negara dunia ketiga melawan pengaruh dunia pertama dan mendukung prinsip non-intervensionisme dalam urusan dalam negeri negara lain. Grup yang dikenal aktif menyuarakan ide ini adalah Gerakan Non-Blok (GNB) dan Grup 77. Grup-grup ini menjadi landasan hubungan dan diplomasi antara sesama negara dunia ketiga dan antara dunia ketiga dengan dunia pertama dan kedua. Aliran ini dikritik karena menutupi pelanggaran HAM dan penindasan politik oleh pemerintahan diktator.
+## Bantuan pembangunan
+Pada masa Perang Dingin, negara-negara nonblok Dunia Ketiga dipandang sebagai sekutu potensial oleh Dunia Pertama dan Kedua. Amerika Serikat dan Uni Soviet pun berlomba-lomba membina hubungan dengan menawarkan bantuan ekonomi dan militer demi mendapat sekutu strategis (misalnya Amerika Serikat di Vietnam atau Uni Soviet di Kuba). W. W. Rostow berpendapat bahwa "lepas landas" adalah tahap penting yang belum dicapai oleh dunia ketiga. Lantas, bantuan luar negeri dibutuhkan untuk memancing industrialisasi dan pertumbuhan ekonomi di negara-negara tersebut.
+Untuk melawan pola pikir seperti ini, beberapa peneliti mengusulkan ide perubahan dinamika dunia yang dimulai pada akhir 1980-an bernama Konvergensi Besar. Menurut Jack A. Goldstone dan rekan-rekannya, "pada abad ke-20, Divergensi Besar memuncak sebelum Perang Dunia Pertama dan berlangsung sampai awal 1970-an. Kemudian, setelah fluktuasi tak tentu selama dua dasawarsa, pada akhir 1980-an, Divergensi Besar digantikan oleh Konvergensi Besar karena mayoritas negara Dunia Ketiga mencetak angka pertumbuhan ekonomi yang lebih tinggi daripada mayoritas negara Dunia Pertama".
+Peneliti lainnya mengamati berulangnya keberpihakan era Perang Dingin (MacKinnon, 2007; Lucas, 2008) yang dibarengi perubahan geografi, ekonomi dunia, dan dinamika hubungan antara negara-negara besar dan menengah pada tahun 1990–2015. Pengamatan ini tidak mendefinisikan ulang makna asli "Dunia Pertama, Kedua, dan Ketiga", tetapi mengelompokkan ulang negara-negaranya berdasarkan hubungan dengan negara besar atau koalisi negara, contohnya G7, Uni Eropa, OECD; G20, OPEC, BRICS, ASEAN; Uni Afrika, dan Uni Eurasia.
+## Bacaan lanjutan
+- Melkote, Srinivas R. & Steeves, H. Leslie. (1991). Communication for development in the Third World: Theory and practice for Empowerment. New Delhi: SAGE Publications.
+- Sheppard, Eric & Porter, Wayland P. (1998). A world of difference: Society, nature, development. New York: Guilford Press.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Dunia_Ketiga

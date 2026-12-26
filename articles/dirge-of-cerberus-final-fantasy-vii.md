@@ -1,0 +1,31 @@
+---
+title: Dirge of Cerberus: Final Fantasy VII
+category: Permainan Final Fantasy
+summary: Dirge of Cerberus: Final Fantasy VII ( , Dāju obu Keruberosu: Fainaru Fantajī Sebun ) adalah permainan video bermain peran aksi yang memadukan mekanika tembak-menembak orang ketiga dengan elemen RPG.
+tags: permainan final fantasy, permainan video tahun 2006, permainan playstation 2, dirge, cerberus
+---
+
+Dirge of Cerberus: Final Fantasy VII ( , Dāju obu Keruberosu: Fainaru Fantajī Sebun ) adalah permainan video bermain peran aksi yang memadukan mekanika tembak-menembak orang ketiga dengan elemen RPG. Gim ini dikembangkan dan diterbitkan oleh Square Enix untuk PlayStation 2 pada 2006. Sebagai bagian dari seri multimedia Compilation of Final Fantasy VII , ceritanya berlangsung tiga tahun setelah peristiwa Final Fantasy VII (1997) dan sekitar satu tahun setelah film Final Fantasy VII: Advent Children (2005). Tokoh utamanya adalah Vincent Valentine, mantan anggota Turks yang juga tampil sebagai karakter yang dapat direkrut dalam permainan aslinya.
+Dirge of Cerberus dirilis di Jepang pada 26 Januari 2006, di Amerika Utara pada 15 Agustus 2006, dan di Eropa pada 17 November 2006. Versi berbahasa Inggris mengalami perubahan sistem pertarungan serta menghilangkan mode multipemain daring yang tersedia pada edisi Jepang awal. Pembaruan tersebut kemudian diterbitkan kembali di Jepang dengan judul Dirge of Cerberus: Final Fantasy VII International pada 4 September 2008.
+Gim ini menerima tanggapan beragam. Kritikus memuji sebagian aspek cerita, rancangan karakter, dan sinematiknya, tetapi kerap mengkritik rancangan level, variasi musuh, dan pertarungan tembak-menembaknya. Agregator Metacritic mencatat skor 57 dari 100 berdasarkan 51 ulasan kritikus.
+## Permainan
+Dirge of Cerberus menampilkan pertempuran waktu nyata yang sebagian besar dilihat dari sudut pandang orang ketiga, dengan pilihan membidik dari sudut pandang orang pertama. Pemain mengendalikan Vincent saat menjelajahi level, menghadapi tentara Deepground, dan menyelesaikan tujuan misi. Selain menembak, Vincent dapat menggunakan serangan jarak dekat, melompat, memakai benda penyembuh, serta mengeluarkan sihir dengan bantuan materia .
+Seperti dalam permainan RPG, Vincent mempunyai hit points (HP), magic points (MP), dan nilai pengalaman (EXP). Setelah menyelesaikan tahap, pengalaman dapat dipakai untuk meningkatkan level karakter atau ditukar menjadi gil , mata uang permainan, untuk memperoleh benda serta peningkatan senjata. Sistem persenjataan memungkinkan pemain mengubah rangka, laras, teropong, dan aksesori, termasuk materia yang memberikan kemampuan serangan unsur tertentu. Tiga dasar senjata Vincent adalah pistol Cerberus , senapan Hydra , dan senapan mesin Griffon ; komponen yang dipasang memengaruhi jangkauan, daya serang, serta bobot senjata.
+Vincent juga dapat menggunakan kemampuan transformasi Limit Break . Bentuk Galian Beast menekankan pertempuran jarak dekat, sedangkan bentuk Chaos mempunyai peranan khusus menjelang akhir cerita. Berbeda dari Final Fantasy VII yang mengutamakan pertempuran berbasis perintah, permainan ini berpusat pada aksi dan ketepatan membidik, walaupun tetap menggunakan mekanisme peningkatan karakter.
+## Sinopsis
+Cerita dibuka dengan kilas balik ketika Vincent dan Yuffie menyelamatkan warga dari Midgar menjelang kehancuran kota tersebut. Tiga tahun kemudian, pada sebuah perayaan di Kalm, pasukan Deepground menyerang penduduk dan menculik warga. Vincent membantu menghadapi serangan itu sebelum mengetahui dari Reeve bahwa kelompok penyerang merupakan cabang eksperimen rahasia Shinra.
+Permainan disutradarai Takayoshi Nakazato dan diproduseri Kitase. Hiroki Chiba bertanggung jawab pada perencanaan skenario dan peristiwa; Tetsuya Nomura merancang karakter; Yukio Nakatani menjabat pengarah seni; Yusuke Naora menjadi pengawas seni; dan Yoshiki Kashitani menjadi pemrogram utama. Musik latarnya digubah Masashi Hamauzu.
+Square Enix mula-mula memperkenalkan proyek ini pada masa pengembangan seri Compilation of Final Fantasy VII . Pada 2005 perusahaan memasarkan gim ini sebagai gun action RPG , yakni permainan aksi bersenjata api dengan mekanika permainan bermain peran.
+## Perubahan versi regional
+Untuk perilisan Amerika Utara, Square Enix mengubah sejumlah mekanika permainan setelah mengevaluasi tanggapan terhadap versi Jepang. Kecepatan lari Vincent ditingkatkan, gerakan lompat ganda dan serangan di udara ditambahkan, sistem menghindar diubah, dan transformasi Limit Break tidak lagi menghabiskan MP tetapi menggunakan benda khusus. Tingkat kesulitan serta isi tambahan juga direvisi; mode Extra Hard dan 40 misi bonus disediakan sebagai bagian dari perubahan itu.
+## Pengisi suara
+Permainan menyediakan pengisian suara berbahasa Jepang dan bahasa Inggris. Beberapa pemeran utamanya adalah sebagai berikut:
+## Penerimaan
+## Ulasan
+Dirge of Cerberus memperoleh penilaian beragam dari media permainan video. Metacritic mencatat nilai agregat 57/100 dari 51 ulasan, yang termasuk kategori tanggapan campuran atau rata-rata. GameSpot memberikan nilai 6/10; dalam ulasannya, Greg Mueller menilai latar dan tokoh Final Fantasy VII cukup menarik tetapi menganggap aksi tembak-menembak dan struktur levelnya kurang menonjol.
+## Permainan terkait dan kemunculan selanjutnya
+Dirge of Cerberus Lost Episode: Final Fantasy VII merupakan permainan pendamping untuk telepon seluler yang menampilkan bagian cerita Vincent di antara peristiwa permainan utama. Gim tersebut dikembangkan oleh Square Enix bersama Ideaworks3D, dan dirilis di Amerika Serikat pada 22 Agustus 2006 serta di Jepang pada 26 Juli 2007.
+Unsur cerita Deepground juga muncul kembali dalam seri pembuatan ulang Final Fantasy VII . Tokoh Weiss dan Nero tampil dalam Final Fantasy VII Remake Intergrade , khususnya konten Episode INTERmission dan pertarungan tambahan.
+Pada 2026, permainan seluler Final Fantasy VII: Ever Crisis juga menampilkan rangkaian acara yang menceritakan kembali bagian-bagian kisah Dirge of Cerberus . Bagian terakhir rangkaian tersebut diluncurkan pada Mei 2026, termasuk pertarungan melawan Weiss dan perlengkapan khusus Vincent.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Dirge_of_Cerberus:_Final_Fantasy_VII

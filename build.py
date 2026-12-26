@@ -148,7 +148,7 @@ def jsonld_script(obj):
     return t("script", payload, 'type="application/ld+json"')
 
 
-def dataset_info():
+def dataset_info(article_total=None):
     candidates = [(1, "Batch 1", "dataset/manifest.json", "dataset/dataset.jsonl")]
     ds_dir = os.path.join(ROOT, "dataset")
     extra = []
@@ -179,13 +179,17 @@ def dataset_info():
             "raw_manifest": RAW + "/" + os.path.dirname(mrel) + "/manifest.json",
             "generated_at": m.get("generated_at") or "",
         })
-    total_records = sum(b["records"] for b in batches)
+    manifest_records = sum(b["records"] for b in batches)
+    seed_records = 0
+    if article_total:
+        seed_records = max(0, int(article_total) - manifest_records)
+    total_records = manifest_records + seed_records
     total_bytes = sum(b["bytes"] for b in batches)
     merged = Counter()
     for b in batches:
         for src, cnt in (b["manifest"].get("counts_per_source") or {}).items():
             merged[src] += int(cnt)
-    return batches, total_records, total_bytes, merged
+    return batches, total_records, total_bytes, merged, seed_records, manifest_records
 
 
 FAQ_ITEMS = [
@@ -205,7 +209,7 @@ FAQ_ITEMS = [
 
 
 def dataset_page(slugs_set):
-    batches, total_records, total_bytes, merged = dataset_info()
+    batches, total_records, total_bytes, merged, seed_records, manifest_records = dataset_info(len(slugs_set))
     desc = ("Dataset AI bersih BelajarPedia: %d artikel untuk training AI "
             "(terutama berbahasa Indonesia, sebagian berbahasa Inggris berlisensi "
             "terbuka) format JSONL, lisensi terbuka per artikel, unduhan publik per batch.") % total_records
@@ -222,6 +226,11 @@ def dataset_page(slugs_set):
                  "Indonesian article dataset in JSONL for AI training. Download links, "
                  "per-article license and attribution, and training usage are on this page.",
                  'lang="en"')
+    if seed_records:
+        content += t("p",
+                     "Total %d artikel di situs ini sudah termasuk %d artikel awal "
+                     "milik pemilik wiki; %d artikel batch sudah tersedia sebagai "
+                     "JSONL pada daftar unduhan di bawah." % (total_records, seed_records, manifest_records))
     content += t("h2", "Unduh dataset (publik)")
     items = []
     for b in batches:
@@ -360,7 +369,7 @@ def write_discovery_files(slugs):
     open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write(robots)
     open(os.path.join(ROOT, INDEXNOW_KEY + ".txt"), "w", encoding="utf-8").write(INDEXNOW_KEY)
 
-    batches, total_records, _total_bytes, merged = dataset_info()
+    batches, total_records, _total_bytes, merged, seed_records, manifest_records = dataset_info(len(slugs))
     lines = [
         "# BelajarPedia",
         "",
@@ -373,6 +382,8 @@ def write_discovery_files(slugs):
     for b in batches:
         lines.append("- %s: %d artikel, JSONL %s (%s), manifest %s"
                      % (b["label"], b["records"], b["raw"], fmt_bytes(b["bytes"]), b["raw_manifest"]))
+    if seed_records:
+        lines.append("- Artikel awal pemilik wiki: %d artikel (halaman artikel sudah tayang; file JSONL batch berisi %d artikel)" % (seed_records, manifest_records))
     lines += ["", "## Isi per sumber dan lisensi"]
     label_map = {
         "wikipedia_id": "Wikipedia Bahasa Indonesia - CC BY-SA 4.0",

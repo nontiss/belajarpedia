@@ -104,3 +104,7 @@ Setiap artikel melewati satu gerbang yang sama sebelum diterima: normalisasi Uni
 - `assets/` - css dan javascript
 - `build.py` - membangun halaman dari articles/*.md
 - `dataset/` - dataset.jsonl + manifest.json untuk training AI (batch 1000 artikel bersih)
+
+## Mengirim artikel (publik)
+
+Lewat halaman [Cara Menulis dan Mengirim Artikel](https://nontiss.github.io/belajarpedia/kirim.html): formnya membuka GitHub Issue terisi-otomatis memakai template `.github/ISSUE_TEMPLATE/artikel-baru.md` (judul, kategori, ringkasan, isi Markdown, URL sumber, pernyataan lisensi). Agent memeriksa setiap kiriman — lisensi, kebersihan teks berulang kali, dan anti-dobel — sebelum menjadi artikel, masuk dataset JSONL, dan disalin arsipnya ke B2. Alur lengkapnya di `docs/alur-kiriman-publik.md`. Situs statis ini tidak menyimpan token apa pun; publik mengirim lewat Issue, bukan menulis langsung ke repo/B2.
