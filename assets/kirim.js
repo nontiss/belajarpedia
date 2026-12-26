@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
       for (var i = 0; i !== filesInput.files.length; i++) names.push(filesInput.files[i].name);
       if (filesNote) {
         filesNote.textContent = names.length
-          ? "File pilihanmu: " + names.join(", ") + ". Upload file ini ke folder uploads di GitHub lewat tombol Add file, lalu tulis nama filenya di isi artikel."
+          ? "File pilihanmu: " + names.join(", ") + ". Lampiran ini belum terunggah dari halaman ini: tekan tombol GitHub Issue di bawah, lalu lampirkan file yang sama di halaman issue itu. Bot akan menyalinnya ke penyimpanan B2 pemilik wiki (maksimal 50 MB per file)."
           : "";
       }
     });
@@ -36,10 +36,11 @@ document.addEventListener("DOMContentLoaded", function () {
     a.click();
     a.remove();
     setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
-    var issueTitle = encodeURIComponent("Artikel baru: " + title);
-    var issueBody = encodeURIComponent("Judul: " + title + "\nKategori: " + cat + "\n\n" + body);
+    var issueTitle = encodeURIComponent("Upload B2: " + title);
+    var issueBodyText = "Judul: " + title + "\nKategori: " + cat + "\n\nIsi artikel:\n" + body + "\n\nLampiran (lampirkan file lewat tombol attach di halaman ini, lalu Submit):\n- \n\n<!-- belajarpedia-upload-b2 -->";
+    var issueBody = encodeURIComponent(issueBodyText);
     issueLink.href = "https://github.com/nontiss/belajarpedia/issues/new?title=" + issueTitle + "&body=" + issueBody;
-    issueLink.textContent = "Kirim juga lewat GitHub Issue";
+    issueLink.textContent = "Kirim lampiran lewat GitHub Issue (bot menyalinnya ke B2)";
     issueLink.classList.remove("hidden");
   });
 });

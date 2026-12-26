@@ -13,8 +13,8 @@
 </header>
 <main>
 <h1>Kirim Artikel</h1>
-<p class="lead">Tulis artikel tentang apa saja. Isi form ini, unduh file .md-nya, lalu upload ke folder articles di GitHub wiki ini. Artikel teks memang disimpan di repo GitHub supaya permanen dan gampang dicari.</p>
-<div class="note"><strong>Tempat simpan di website sendiri:</strong> Artikel .md disimpan permanen di folder articles/ repo GitHub ini, dan lampiran disimpan di folder uploads/ repo ini. Jadi uploadnya ke website sendiri, bukan ke website orang lain.</div>
+<p class="lead">Tulis artikel tentang apa saja. Isi form ini, unduh file .md-nya, lalu upload ke folder articles di GitHub wiki ini. Artikel teks memang disimpan di repo GitHub supaya permanen dan gampang dicari. Lampiran file besar (gambar, PDF, data latihan, dan sejenisnya) disalin otomatis ke penyimpanan B2 pemilik wiki lewat GitHub Issue di repo ini.</p>
+<div class="note"><strong>Tempat simpan di website sendiri:</strong> Artikel .md disimpan permanen di folder articles/ repo GitHub ini. Lampiran besar disalin bot ke bucket B2 privat milik pemilik wiki (belajarpedia-data, folder pending/) lewat GitHub Issue di repo ini. Batas aman: total bucket berhenti di 9 GiB dan maksimal 50 MB per file, supaya tetap di bawah jatah gratis. Jadi uploadnya ke tempat simpan wiki ini sendiri, bukan ke website orang lain yang asing.</div>
 <form id="kirim-form">
 <label for="title">Judul artikel</label>
 <input type="text" id="title" required placeholder="Contoh: Gunung Fuji">
@@ -32,7 +32,7 @@
 <button type="submit">Unduh file artikel .md</button>
 </form>
 <p><a id="issue-link" class="hidden" href="#">Kirim juga lewat GitHub Issue</a></p>
-<div class="note"><strong>Langkah upload file .md ke GitHub:</strong> buka repo wiki ini, masuk folder articles, tekan Add file lalu Upload files, pilih file .md yang baru diunduh, lalu Commit. Untuk lampiran, upload filenya ke folder uploads/ di repo ini lalu sebutkan nama filenya di isi artikel. Belum punya akun GitHub? Pakai tombol GitHub Issue di atas setelah file terunduh, atau minta pemilik wiki yang menerbitkannya.</div>
+<div class="note"><strong>Cara kirim lengkap:</strong> (1) Tekan tombol unduh, lalu upload file .md ke folder articles di GitHub (Add file - Upload files - Commit). (2) Untuk lampiran besar, tekan tombol GitHub Issue di bawah, di halaman issue itu lampirkan filemu (tombol attach atau seret file), lalu Submit. (3) Bot wiki menyalin lampiran ke penyimpanan B2 folder pending/ dan membalas di issue itu juga. Bucket penuh di atas batas aman 9 GiB, file lebih dari 50 MB, atau jenis file yang tidak diterima akan ditolak bot dengan penjelasan di issue.</div>
 <script src="assets/kirim.js"></script>
 </body>
 </html>

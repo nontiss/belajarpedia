@@ -1,0 +1,56 @@
+name: Upload ke B2
+
+# Lampiran dari issue berjudul "Upload B2: ..." disalin ke bucket privat
+# belajarpedia-data (Backblaze B2) folder pending/. Kunci B2 disimpan sebagai
+# GitHub Actions secrets (B2_KEY_ID, B2_APPLICATION_KEY) - tidak ada di repo.
+# Batas aman total bucket 9 GiB ada di script (tetap di bawah gratis 10GB pertama B2).
+
+on:
+  issues:
+    types: [opened, edited]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Mode: tes, pindah, atau issue"
+        required: true
+        default: tes
+        type: choice
+        options:
+          - tes
+          - pindah
+          - issue
+      issue_number:
+        description: "Nomor issue (untuk mode pindah/issue)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: belajarpendia-b2
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'Upload B2')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasang boto3
+        run: pip install --quiet boto3
+      - name: Jalankan konektor B2
+        env:
+          MODE: ${{ github.event.inputs.mode || 'issue' }}
+          ISSUE_NUMBER: ${{ github.event.issue.number || github.event.inputs.issue_number }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          B2_ENDPOINT: s3.us-east-005.backblazeb2.com
+          B2_BUCKET: belajarpedia-data
+          B2_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/upload_b2.py
