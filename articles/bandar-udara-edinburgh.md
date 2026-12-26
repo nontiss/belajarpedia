@@ -23,7 +23,6 @@ Penerbangan internasional pada 1980 dari Edinburgh menuju Amsterdam dan Dublin, 
 ## Kargo airlines
 ## Statistik
 ## Jumlah penumpang
-!! style="width:125px"| Number of Movements !! style="width:100px"| Freight (tonnes)
 ## Rute tersibuk
 ## Kecelakaan
 Pada 27 Februari 2001, sebuah pesawat Shorts 360 milik Loganair (G-BNMT) mengoperasikan penerbangan Royal Mail menuju Belfast, jatuh di Firth of Forth setelah lepas landas dari Edinburgh pada 1730 GMT. Dua kru tewas, tetapi tidak ada penumpang di dalamnya. Penyebabnya diduga karena lapisan pelindung tidak dipasang pada mesin pesawat saat diparkir untuk beberapa jam dalam cuaca bersalju di Edinburgh.

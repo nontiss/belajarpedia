@@ -45,15 +45,5 @@ Dengan masuknya mang Soehandi ke dalam Margaluyu Pusat, kemudian ia membawa saha
 Marga adalah jalan, Luyu = Saluyu atau lancar, Pusat berarti selalu di tengah. Jadi secara harfiah Margaluyu Pusat diartikan sebagai Selalu berjalan di tengah agar selalu lancar.
 Meski jurus-jurus Gerak Badan Pencak Margaluyu Pusat berbasis pada gerak pencak silat. Namun, sesungguhnya adalah ilmu beladiri pernapasan, yang berkharomah tenaga dalam. Yang mana seni beladiri pernapasan saat itu pada akhir decade 1930an belum banyak dikenal oleh masyarakat. Sehingga sulit diperkenalkan atau disosialisasikan. Baru pada tahun 1948 didaftarkan pada Departemen Pendidikan dan Kebudayaan Bandung sebagai Persatuan Pencak Silat Margaluyu Pusat.
 ## Nama-nama jurus halusan 1 – 10 (Dikenal juga oleh penghayat paguron Margaluyu Pusat sebagai Jurus muslimin-muslimat)
-- Jurus 1 --- Jurus kepeul ==
-- Jurus 2 --- Jurus teunded ==
-- Jurus 3 --- Jurus jeblag ==
-- Jurus 4 --- Jurus beset ==
-- Jurus 5 --- Jurus giles ==
-- Jurus 6 --- Jurus tamplok ==
-- Jurus 7 --- Jurus liliwatan ==
-- Jurus 8 --- Jurus colok ==
-- Jurus 9 --- Jurus potong ==
-- jurus 10--- jurus seseup ==
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Andadinata

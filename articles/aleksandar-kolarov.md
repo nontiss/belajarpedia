@@ -25,21 +25,7 @@ Kedatangan Gaël Clichy yang juga seorang bek kiri pada musim panas 2011, mengan
 ## Gaya bermain
 Meskipun utamanya adalah bek kiri, Kolarov juga bisa beroperasi sebagai bek tengah dan di mana saja di sayap kiri. Meskipun tidak berbakat dengan kecepatan yang signifikan, ia dikenal karena serangannya yang tumpang tindih di sayap, serta kemampuan passing, umpan silang, dan tendangannya yang kuat dengan kaki kirinya, serta akurasi tendangan bebasnya.
 ## Statistik karier
-!rowspan="2"|Klub
-!rowspan="2"|Musim
-!colspan="3"|Liga
-!colspan="2"|Piala Nasional
-!colspan="2"|Piala Liga
-!colspan="2"|Eropa
-!colspan="2"|Lainnya
-!colspan="2"|Total
 !Divisi!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol
-!colspan="2"|Total
-!44!!2!!!!!!colspan="2"|—!!colspan="2"|—!!colspan="2"|—!!44!!2
-!colspan="2"|Total
-!38!!5!!4!!0!!colspan="2"|—!!2!!0!!colspan="2"|—!!44!!5
-!colspan="2"|Total
-!82!!6!!13!!4!!colspan="2"|—!!8!!1!!1!!0!!104!!11
 - Piala Super Italia: 2009
 Manchester City
 - Premier League: 2011–12, 2013–14

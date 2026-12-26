@@ -17,11 +17,6 @@ Tahun 2006, pemerintah Kuba menandatangani kontrak kerjasama penerbangan dengan 
 ## Armada
 ## Armada saat ini
 Per Januari 2022, Cubana mengoperasikan pesawat berikut:
-! rowspan="2" |Pesawat
-! rowspan="2" |Beroperasi
-! rowspan="2" |Pesanan
-! colspan="3" |Penumpang
-! rowspan="2" |Catatan
 ! C
 ! Y
 !Total

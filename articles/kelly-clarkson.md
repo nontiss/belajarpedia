@@ -33,10 +33,8 @@ Tanggal 3 Oktober 2005, Video Klip Because OF You yang menceritakan masa kecil K
  American Country Awards
  Billboard Women in Music
  Dorian Awards
-!scope="row"| 2019
 ## Golden Raspberry Awards
  Radio Music Awards
-! scope="row"| 2019
  CMT Music Awards
 ## Nickelodeon HALO Awards
 ! width="5"|Year

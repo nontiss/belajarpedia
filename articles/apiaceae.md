@@ -15,9 +15,6 @@ Apiaceae was first described by John Lindley in 1836. The name is derived from t
 The family is solidly placed within the Apiales order in the APG III system. It is closely related to Araliaceae and the boundaries between these families remain unclear. Traditionally groups within the family have been delimited largely based on fruit morphology, and the results from this have not been congruent with the more recent molecular phylogenetic analyses. The subfamilial and tribal classification for the family is currently in a state of flux, with many of the groups being found to be grossly paraphyletic or polyphyletic.
 ## Genera
 The number of genera accepted by sources varies. , Plants of the World Online (PoWO) accepted 444 genera, while GRIN Taxonomy accepted 462. The PoWO genera are not a subset of those in GRIN; for example, Haloselinum is accepted by PoWO but not by GRIN, while Halosciastrum is accepted by GRIN but not by PoWO, which treats it as a synonym of Angelica . The Angiosperm Phylogeny Website had an "approximate list" of 446 genera.
-File:Angelica archangelica (1118596627).jpg| Angelica archangelica
-File:Coriandrum sativum 003.JPG|Umbel of Coriandrum sativum showing strong zygomorphy (asymmetry) in the outer flowers.
-File:Members of the apiaceae family.2.png|4 Apiaceae family members: Daucus carota, Heracleum mantegazzianum, Pastinaca sativa, Laser trilobum
 ## Ecology
 The black swallowtail butterfly, Papilio polyxenes , uses the family Apiaceae for food and host plants for oviposition. The 22-spot ladybird is also commonly found eating mildew on these plants.
 ## Uses

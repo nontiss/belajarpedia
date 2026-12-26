@@ -26,7 +26,6 @@ Padi menyebar ke seluruh dunia melalui budidaya, migrasi, dan perdagangan, dan a
 ## Perdagangan
 ## Produksi
 Pada tahun 2023, produksi beras dunia mencapai 800 juta ton dan dipimpin oleh Tiongkok dan India dengan gabungan 52% dari total produksi.
-File:Production of rice (2023).svg|Produksi beras Yuan Longping dari National Hybrid Rice Research and Development Center Tiongkok mencatat rekor dunia hasil padi pada tahun 1999 sebesar pada lahan demonstrasi. Pencapaian ini menggunakan padi hibrida yang dikembangkan secara khusus dan System of Rice Intensification (SRI), sebuah inovasi dalam budidaya padi.
 ## Ketahanan pangan
 Beras merupakan makanan pokok utama di Asia, Amerika Latin, dan beberapa bagian Afrika, dan menjadi sumber pangan bagi lebih dari separuh populasi dunia. Namun, sebagian besar hasil panen dapat hilang setelah panen akibat transportasi, penyimpanan, dan penggilingan yang tidak efisien. Seperempat hasil panen di Nigeria hilang setelah panen. Kehilangan selama penyimpanan mencakup kerusakan oleh jamur kapang jika beras tidak dikeringkan secara memadai. Di Tiongkok, kehilangan dalam silo logam modern hanya 0,2%, dibandingkan dengan 7–13% ketika beras disimpan oleh rumah tangga pedesaan.
 ## Pengolahan

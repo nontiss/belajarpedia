@@ -24,12 +24,7 @@ Schweinsteiger membuat debut pra-musim untuk Manchester United dalam pertandinga
 Pada 7 Desember 2015, Schweinsteiger dihukum larangan bermain dalam tiga pertandingan oleh The Football Association karena mencolok pemain , Winston Reid di tenggorokan dalam pertemuan mereka dua hari sebelumnya.
 ## Gaya bermain
 Schweinsteiger sebagian besar beroperasi di lapangan tengah, tetapi dia cukup fleksibel untuk bisa bermain di sayap, baik kiri atau kanan. Ia dianggap sebagai salah satu gelandang terbaik di dunia. Schweinsteiger memiliki tembakan menakutkan serta pengiriman bola yang cukup "jahat" dalam set-piece dan energi tubuhnya yang tak terbatas. Dijuluki sebagai "Gelandang Motor", Schweinsteiger juga pembaca yang luar biasa dalam permainan dan mencetak gol spektakuler karena penempatan posisinya yang baik. Ia disebut sebagai "otak" dari tim nasional Jerman oleh pelatih Joachim Löw. Dia terpilih sebagai pemain terbaik Jerman pada tahun 2013. Dia juga dikenal sebagai "dalang lini tengah".
-!colspan="2"|Total!!34!!2!!2!!0!!colspan="2"|—!!colspan="2"|—!!colspan="2"|—!!36!!2!!—
-!colspan="2"|Total
 !342!!45!!47!!9!!6!!1!!103!!13!!2!!0!!500!!68!!—
-!colspan="2"|Total
-!85!!8!!5!!0!!colspan="2"|—!!colspan="2"|—!!2!!0!!92!!8!!—
-!colspan="3"|Total karier
 !479!!56!!58!!10!!8!!1!!114!!13!!4!!0!!663!!80!!—
 ## Prestasi
 Bayern Munich

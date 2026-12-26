@@ -42,13 +42,8 @@ Perekaman lapis ganda (kadang disebut double-layer recording/dual-layer recordin
 Cakram DVD recordable menyokong teknologi lapisan ganda yang kompatibel dengan beberapa perangkat keras bahkan dengan perangkat keras yang dikembangkan sebelum medium perangkat keras tersebut dicipatakan untuk recordable
 SS = single-sided (sisi tunggal), DS = double-sided (sisi-ganda), SL = single-layer (lapis-tunggal),
 DL = dual-layer (lapis-ganda)
-! colspan="2" rowspan="2" |Penamaan
-! rowspan="2" |Sisi
-! rowspan="2" |Lapis
 (total)
-! rowspan="2" |Diameter
 (cm)
-! colspan="2" |Kapasitas
 !(GB)
 Semua ukuran dinyatakan dalam arti desimalnya (sebagai contoh 1 Gigabyte = 1,000,000,000 bytes, dll.).
 Semua ukuran dinyatakan dalam arti desimalnya (sebagai contoh 1 Gigabyte = 1,000,000,000 bytes, dll.).

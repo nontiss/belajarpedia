@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:52:08.183041+00:00",
+  "generated_at": "2026-12-26T10:20:48.035838+00:00",
   "scope_note": "Klaim 'benar secara fakta' hanya sebesar sampel audit di bawah ini. Seluruh korpus hanya diklaim bersih secara teknis (markup/wikitext/spam/PII/duplikat/teks rusak disaring dan diaudit pola otomatis, buktinya manifest sha256 per batch + bagian technical_audit). Di luar sampel, isi artikel dipertahankan sesuai sumber berlisensinya dan tidak diklaim terverifikasi faktual satu per satu.",
   "method": {
     "factual_sampling": "16 artikel per batch diambil acak deterministik (seed 1000+nomor batch) dari JSONL batch; per artikel diperiksa: (1) provenance lengkap (source, source_type, source_url, license tidak kosong), (2) lisensi dikenal (CC/Domain publik/Milik pemilik), (3) URL sumber dibuka dan status HTTP dicatat, (4) kesesuaian lead: proporsi kata isi (huruf, >=4) pada 600 karakter pertama teks artikel yang juga muncul di teks sumber yang dibuka.",
@@ -11,10 +11,10 @@
     "Milik pemilik (BelajarPedia)"
   ],
   "totals_factual_sampling": {
-    "sampled": 128,
-    "prov_complete": 128,
-    "license_recognized": 128,
-    "http200": 117
+    "sampled": 144,
+    "prov_complete": 144,
+    "license_recognized": 144,
+    "http200": 119
   },
   "per_batch": {
     "1": {
@@ -293,15 +293,156 @@
       "source_unreachable": [],
       "lead_overlap_median": 1.0,
       "lead_low_overlap": []
+    },
+    "9": {
+      "sample_size": 16,
+      "sampled_ids": [
+        "al-mu-tamid",
+        "bintang-hipervelositas",
+        "color",
+        "crash-ballard-novel",
+        "crystal",
+        "harper-s-magazine-the-stove",
+        "inti-sel",
+        "kata-sandi",
+        "mcclure-s-magazine-volume-12-number-1-his-new-mittens",
+        "meryl-streep",
+        "mosses-from-an-old-manse-mrs-bullfrog",
+        "muhammad-dari-gembala-ke-pengelola",
+        "ritus-romawi",
+        "squidward-tentacles",
+        "the-poor-relation-s-story",
+        "yuwen-huaji"
+      ],
+      "provenance_complete": 16,
+      "license_recognized": 16,
+      "source_http_200": 2,
+      "source_unreachable": [
+        {
+          "id": "bintang-hipervelositas",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "kata-sandi",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "yuwen-huaji",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "squidward-tentacles",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "ritus-romawi",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "meryl-streep",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "muhammad-dari-gembala-ke-pengelola",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "mosses-from-an-old-manse-mrs-bullfrog",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "the-poor-relation-s-story",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "inti-sel",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "al-mu-tamid",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "crash-ballard-novel",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "mcclure-s-magazine-volume-12-number-1-his-new-mittens",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        },
+        {
+          "id": "harper-s-magazine-the-stove",
+          "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were in"
+        }
+      ],
+      "lead_overlap_median": 0.0,
+      "lead_low_overlap": [
+        {
+          "id": "bintang-hipervelositas",
+          "overlap": 0.0
+        },
+        {
+          "id": "kata-sandi",
+          "overlap": 0.0
+        },
+        {
+          "id": "yuwen-huaji",
+          "overlap": 0.0
+        },
+        {
+          "id": "squidward-tentacles",
+          "overlap": 0.0
+        },
+        {
+          "id": "ritus-romawi",
+          "overlap": 0.0
+        },
+        {
+          "id": "meryl-streep",
+          "overlap": 0.0
+        },
+        {
+          "id": "muhammad-dari-gembala-ke-pengelola",
+          "overlap": 0.0
+        },
+        {
+          "id": "mosses-from-an-old-manse-mrs-bullfrog",
+          "overlap": 0.0
+        },
+        {
+          "id": "the-poor-relation-s-story",
+          "overlap": 0.0
+        },
+        {
+          "id": "inti-sel",
+          "overlap": 0.0
+        },
+        {
+          "id": "al-mu-tamid",
+          "overlap": 0.0
+        },
+        {
+          "id": "crash-ballard-novel",
+          "overlap": 0.0
+        },
+        {
+          "id": "mcclure-s-magazine-volume-12-number-1-his-new-mittens",
+          "overlap": 0.0
+        },
+        {
+          "id": "harper-s-magazine-the-stove",
+          "overlap": 0.0
+        }
+      ]
     }
   },
   "technical_audit": {
-    "md_articles_checked": 8006,
-    "jsonl_records_checked": 8000,
+    "md_articles_checked": 9007,
+    "jsonl_records_checked": 9001,
     "pattern_counts": {
       "__TOC__": 0,
       "__NOTOC__": 0,
-      "==": 0,
+      "==": 1,
       "{{": 0,
       "[[": 0,
       "!scope": 0,
@@ -310,7 +451,7 @@
       "!width": 0,
       "|width": 0,
       "<ref": 0,
-      "wkwk": 0,
+      "wkwk": 1,
       "wakwk": 0,
       "rowspan": 0,
       "colspan": 0,
@@ -322,6 +463,7 @@
     },
     "duplicate_titles_normalized": 0,
     "duplicate_text_hashes": 0,
-    "incomplete_provenance_records": 0
+    "incomplete_provenance_records": 0,
+    "repair_note": "2026-12-26: pindai ulang pola menemukan sisa baris tabel wikitext pada 100 record lama+batch9; 499 baris dibuang, manifest tiap batch dihitung ulang. Sisa 'wkwk' adalah kalimat sah di artikel perpesanan-instan yang membahas kata itu sebagai contoh bahasa gaul, bukan spam."
   }
 }

@@ -99,7 +99,6 @@ Aksara-aksara Nusantara dalam proses pengesahan untuk memiliki register Unicode 
 !style="background:#fff"|fff
 !style="background:#fff"|fff
 !style="background:#fff"|fff
-!width="4%"|U+!!width="6%"|0!!width="6%"|1!!width="6%"|2!!width="6%"|3!!width="6%"|4!!width="6%"|5!!width="6%"|6!!width="6%"|7!!width="6%"|8!!width="6%"|9!!width="6%"|A!!width="6%"|B!!width="6%"|C!!width="6%"|D!!width="6%"|E!!width="6%"|F
 !style="background:#fff"|fff
 !style="background:#fff"|fff
 !style="background:#fff"|fff

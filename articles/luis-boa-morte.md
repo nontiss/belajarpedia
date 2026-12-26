@@ -48,7 +48,6 @@ Keponakan Boa Morte, Aylton, juga seorang pemain sepak bola profesional yang ber
 ## Klub
 ## Internasional
 - Skor dan hasil mencantumkan penghitungan gol Portugal terlebih dahulu, kolom skor menunjukkan skor setelah setiap gol Boa Morte.
-! colspan=3 | Total karier
 ## Prestasi
 ## Klub
 - Arsenal

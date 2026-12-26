@@ -13,14 +13,10 @@ Vietnam belum pernah tampil dalam Piala Dunia FIFA. Pada tingkat regional, Vietn
 ## Skuat saat ini
 Berikut 33 pemain yang dipanggil untuk pertandingan Kualifikasi Piala Dunia FIFA 2026 melawan Timnas Indonesia pada 21 dan 26 Maret 2024.
 Penampilan dan gol per 24 Januari 2024 setelah pertandingan melawan Iraq.
-! colspan=9 style="background:#DB2017" align="left"
-! colspan=9 style="background:#DB2017" align="left"
-! colspan=9 style="background:#DB2017" align="left"
 ## Panggilan terbaru
 Para pemain berikut telah dipanggil untuk tim dalam 12 bulan terakhir dan masih tersedia untuk seleksi.
 INJ
 PRE
-! colspan=9 style="background:#DB2017" align="left"
 PRE
 PRE
 INJ
@@ -32,7 +28,6 @@ PRE
 PRE
 PRE
 INJ
-! colspan=9 style="background:#DB2017" align="left"
 PRE
 INJ
 PRE
@@ -45,7 +40,6 @@ PRE
 WD
 PRE
 INJ
-! colspan=9 style="background:#DB2017" align="left"
 PRE
 INJ
 PRE

@@ -239,11 +239,11 @@
     "b2_prefix": "published/dataset-1000/",
     "articles": 1000
   },
-  "articles_total_bytes": 14656847,
+  "articles_total_bytes": 14654947,
   "dataset": {
     "path": "dataset/batch2/dataset.jsonl",
-    "bytes": 14605698,
-    "sha256": "ceb7f4130aafc22273c7382606955c1529ffff68e6f39cf4005921627383d2c1",
+    "bytes": 14603711,
+    "sha256": "6a43bf0bbaa31c7baf1c131f496dec1fe83f04a11313d891cae712c62755fae0",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -4406,10 +4406,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Banten",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 25846,
-      "sha256": "fe0f7384c2c07427e0fc2e1e9355ddf322c85c059bcffcc476296d41773c10aa",
-      "chars": 25514,
-      "words": 3576
+      "bytes": 25350,
+      "sha256": "a1746acef4676e6d787e5660f3d9667ed59b30946140b3df105dcdf7fc70f202",
+      "chars": 25018,
+      "words": 3515
     },
     {
       "slug": "idulfitri",
@@ -6134,10 +6134,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Benua",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 6965,
-      "sha256": "f594eb14a3368ecc8370d2c4e92c142721f6075c945d11a973099120fa3daf0f",
-      "chars": 6542,
-      "words": 909
+      "bytes": 6943,
+      "sha256": "938c9a55edf124644cb1bc7ab6f7e5c4f00c6b5f2a474fea9ec26f3057802a8f",
+      "chars": 6520,
+      "words": 905
     },
     {
       "slug": "afrika",
@@ -6842,10 +6842,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Sistem_Satuan_Internasional",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 16968,
-      "sha256": "d4f8d5d67d76894df6482f734c5f9d594354dba3edb9c4224654e03d11c8c734",
-      "chars": 16481,
-      "words": 2284
+      "bytes": 16855,
+      "sha256": "2533bb5448b6fffcfbb10447fbece19d7671058c8a896c32dd124b2c32114769",
+      "chars": 16368,
+      "words": 2264
     },
     {
       "slug": "kelvin",
@@ -6974,10 +6974,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Mao_Zedong",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 73273,
-      "sha256": "9ed51161cc0bd3b9db231731509d376758b158bfb2c0248eee258f97d318e4bd",
-      "chars": 72684,
-      "words": 9865
+      "bytes": 72721,
+      "sha256": "51ad57234cfef85a8c38e7a808168b032a3f9a3479830ac4ba04396a8f78c4e7",
+      "chars": 72132,
+      "words": 9795
     },
     {
       "slug": "pesawat-penumpang-sipil",
@@ -8870,10 +8870,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Caruban",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 3900,
-      "sha256": "a2dbd34e8aaa440a336eaf1abf7c8d6be9dd16ddb4fce4e5b4faddbf44cf17b7",
-      "chars": 3415,
-      "words": 479
+      "bytes": 3766,
+      "sha256": "7203e92f47fb3b420f5f0803eab655d59244dae64ac996426d3903995fcfb620",
+      "chars": 3281,
+      "words": 460
     },
     {
       "slug": "tenganan-pegringsingan-karangasem",
@@ -10670,10 +10670,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Jambi",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 23887,
-      "sha256": "8e6515e75fbe9e8baa73fbbd5c79bd9335349eb2cdb893d5151622fec58ccb5a",
-      "chars": 23435,
-      "words": 3332
+      "bytes": 23774,
+      "sha256": "6427b8956304cfd3f4aec98c11e1f0edad53e9561632b55e95c086f253635d0b",
+      "chars": 23322,
+      "words": 3319
     },
     {
       "slug": "ulama",
@@ -11030,10 +11030,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Indra",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 7237,
-      "sha256": "c864fe08d50b5b84fb30a962dd6c59778d944c55066448b175c65756b4c32eb7",
-      "chars": 6828,
-      "words": 949
+      "bytes": 7160,
+      "sha256": "2833170e4a13b0dd6191b34e76b6e2bd9e103e68b402f954e4753dca36db7b29",
+      "chars": 6751,
+      "words": 936
     },
     {
       "slug": "perang-dingin",
@@ -11546,10 +11546,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Korawa",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 9259,
-      "sha256": "4465cf56e0b1b470ecdb4d70867832c4f62eeb129293b5ec7c798a364d19cf94",
-      "chars": 8899,
-      "words": 1203
+      "bytes": 9220,
+      "sha256": "4c1591f70cf93c7e4356f9ff630804bc76c98387d113b0fdd3f5e01f21a57112",
+      "chars": 8860,
+      "words": 1197
     },
     {
       "slug": "becak",
@@ -12026,10 +12026,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Beras",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 28432,
-      "sha256": "7a954624f0bb586859de83eac87b04ed3d09fde5d51fffe5c315919446c86b1d",
-      "chars": 28015,
-      "words": 3819
+      "bytes": 28071,
+      "sha256": "21ede7255a4408404281f49ed2075d04788e16e3b1db6149ccb0d0469236bc59",
+      "chars": 27654,
+      "words": 3771
     },
     {
       "slug": "kopi",
@@ -12248,5 +12248,5 @@
       "words": 3749
     }
   ],
-  "updated_at": "2026-12-26T09:46:45+00:00"
+  "updated_at": "2026-12-26T10:19:49.741147+00:00"
 }

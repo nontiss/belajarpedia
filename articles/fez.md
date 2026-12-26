@@ -30,7 +30,6 @@ Fes sekarang berstatus ibukota wilayah dan merupakan salah satu kota terpenting 
 Kota Fes terdiri dari dua distrik kota tua ( madinatul qadimah atau "medina") yang dikelilingi tembok (yaitu kota tua Fes el-Bali dan Fes Jdid) serta kota baru ( ville nouvelle ), dan juga distrik-distrik di sekitarnya. Kota tua Fes terletak di lembah di tepi Wadi (Sungai) Fes di titik bergabungnya sungai tersebut dengan Sungai Sebou di timur laut.
 ## Iklim
 Dengan letaknya di barat laut Pegunungan Atlas Tengah, Fes memiliki iklim yang digolongkan sebagai iklim mediterania dengan musim panas yang terik (kode Csa dalam klasifikasi iklim Köppen) dengan pengaruh iklim benua yang besar. Cuaca berkisar antara relatif sejuk dan lembap di musim dingin, dan cuaca terik dan kering di musim panas (antara Juni dan September). Curah hujan dapat mencapai 800 mm jika banyak turun hujan. Suhu tertinggi harian menurun di musim dingin, biasanya hingga mencapai 15 °C pada bulan Desember dan Januari. Suhu di bawah titik beku juga tidak jarang terjadi selama masa musim dingin. Suhu tertinggi yang pernah tercatat di kota ini adalah 46,7 °C, sedangkan rekor suhu terendah adalah −8.2 °C. Salju kadang-kadang turun, rata-rata sekali dalam setiap tiga hingga lima tahun. Namun, pernah terjadi salju dalam tiga tahun berturut-turut yaitu tahun 2005, 2006 and 2007. NOAA (precipitation days 1961–1990)
-! colspan="14" |Climate data for Fez
 !Month
 !Jan
 !Feb
@@ -44,10 +43,8 @@ Dengan letaknya di barat laut Pegunungan Atlas Tengah, Fes memiliki iklim yang d
 !Okt
 !Nov
 !Des
-! style="border-left-width:medium" |Year
 !Rata-rata panjang siang (jam)
 !Rata-rata indeks ultraviolet
-! colspan="14" style="background:#f8f9fa;font-weight:normal;font-size:95%;" |Source: Weather Atlas Dialek ini dianggap memiliki prestise tinggi di antara dialek-dialek Maroko lainnya—terutama dibandingkan dialek-dialek yang dianggap "desa" atau 'arūbi ( , "Arab pedesaan") . Menurut Mohammed Errihani, anggapan ini muncul karena asosiasi dengan tingginya posisi sosial ekonomi yang dimiliki para pemilik dialek ini di tingkat nasional.
 Dialek Fes ( Fassi atau Fessi ) memiliki kekhasan dalam beberapa aspek linguistik. Dari segi fonologi, contohnya adalah penggunaan bunyi /ɹ/ (konsonan hampiran rongga-gigi, seperti halnya pengucapan 'r' di kata "red" dalam Bahasa Inggris Amerika) untuk huruf ر (diucapkan 'r' dalam bahasa Arab standar). Selain itu, ق diucapkan dengan letup celah-suara faringal atau letup tekak nirsuara, tak seperti dialek Maroko lainnya yang mengucapkannya dengan /g/ (letup langit-langit belakang bersuara). Bahasa utama dalam karya-karya tulis adalah bahasa Arab. Banyak penduduk lancar bercakap dalam bahasa Prancis, selain dalam Darija yang merupakan bahasa percakapan utama. Bahasa Inggris banyak dipelajari terutama oleh generasi muda. Dialek-dialek Tamazight banyak dituturkan di kawasan pedesaan di sekeliling kota.
 ## Ekonomi
 Dalam sejarahnya, kota Fes adalah salah satu pusat perdagangan dan industri keterampilan di Maroko. Contohnya, industri penyamakan kulit adalah salah satu sumber utama ekspor dan kekuatan ekonomi pada awal sejarah kota ini, dan tempa-tempat penyamakan masih hidup di Fes el-Bali saat ini, termasuk Tempat Penyamakan Chouara (Syuawarah). Hingga akhir abad ke-19 kota ini merupakan satu-satunya produsen peci tarbus (disebut juga peci "Fez") di dunia. Wisata adalah sektor ekonomi penting lainnya di kota Fes, dengan adanya kota tua yang berstatus Situs Warisan Dunia UNESCO. Namun, secara umum kota Fes dan daerah sekitarnya masih diliputi ketidakstabilan ekonomi.

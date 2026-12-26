@@ -21,8 +21,6 @@ List of countries which Cyprus maintains diplomatic relations with:
 ## Americas
 ## Asia
 ## Oceania
-!width="15%"| Country
-!width="12%"| Formal relations began
 !Notes
 - Cyprus has a High Commission in Canberra.
 - Cyprus is represented in the Solomon Islands via parallel accreditation of its High Commission in Canberra, Australia. UDI of Turkish Cypriots in 1983, contrary to multiple United Nations Security Council Resolutions. The two territories of the Republic are separated by a United Nations Buffer Zone (4% of the island); there are two UK sovereign base areas mostly within the Greek Cypriot portion of the island.

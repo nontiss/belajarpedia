@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-26T10:07:44.869849+00:00",
-  "updated_at": "2026-12-26T10:08:30.968690+00:00",
+  "updated_at": "2026-12-26T10:19:52.755161+00:00",
   "batch": 9,
   "b2_prefix": "published/dataset-1000-9/",
   "target": 1000,
@@ -334,11 +334,11 @@
     "lw_gutenberg",
     "fill_id"
   ],
-  "articles_total_bytes": 14409204,
+  "articles_total_bytes": 14407003,
   "dataset": {
     "path": "dataset/batch9/dataset.jsonl",
-    "bytes": 14338932,
-    "sha256": "baf9d2a50946444ba8c52d9dfa3c34a192c923153f2418649655c874802fce75",
+    "bytes": 14336582,
+    "sha256": "4cd54f0c5baca49c52601eeac707ad37f9c7fbb73d4de82e6aba5bcc015b7d04",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -721,10 +721,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Neptunium",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 22014,
-      "sha256": "3c105e6a8b7cda872ca6fe227be43ffd38c2caa7f10ed29d3e145d0596763b30",
-      "chars": 21551,
-      "words": 3373
+      "bytes": 22006,
+      "sha256": "8f51f250f76c6f5be30049f3c99510dc21d0547f95e0eec61b4e8b4989b2e3fe",
+      "chars": 21543,
+      "words": 3372
     },
     {
       "slug": "einsteinium",
@@ -1645,10 +1645,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kopal",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4310,
-      "sha256": "5d03c210e9e54f56ee19f5fe54c544ac7aa1a70b0766b45ecf18d782b5f4f809",
-      "chars": 3835,
-      "words": 527
+      "bytes": 4259,
+      "sha256": "0099428d6c0bca92178595c5a8af7a43fcc029131876fc9c09293345f8e7e686",
+      "chars": 3784,
+      "words": 521
     },
     {
       "slug": "protokol-internet",
@@ -2557,10 +2557,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Bintang_hipervelositas",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5664,
-      "sha256": "0c8c08318f12cbc6d5fd3017883bf439fbf486b8c9f987ca66611a14784bfcdf",
-      "chars": 5262,
-      "words": 736
+      "bytes": 5558,
+      "sha256": "7194bd60586a8cd2b68d5eff076e1552fef0a88ff93153545ebaf9b0bf540046",
+      "chars": 5156,
+      "words": 723
     },
     {
       "slug": "avedis-zildjian-company",
@@ -3253,10 +3253,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Carrie_Underwood",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 19276,
-      "sha256": "9de2e1879d69ec59729d89e9b966deb225cfa062f726941f52e9ef1c26064150",
-      "chars": 18836,
-      "words": 2840
+      "bytes": 19254,
+      "sha256": "276e5e3b54b91bef5c0351cb9a07d63af6c2829388ddc56ae7968efd1578e1f1",
+      "chars": 18814,
+      "words": 2836
     },
     {
       "slug": "hakuho-sho",
@@ -4285,10 +4285,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Tim_nasional_sepak_bola_Vietnam",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4779,
-      "sha256": "1e925977c9a1cdae549d30b0e13c3ab447aa83040ba1c534d076d1280aec725b",
-      "chars": 4289,
-      "words": 616
+      "bytes": 4467,
+      "sha256": "46c1f66becb5c8071c3f336db9a4108d1a0799ebab1397f6868c2cbe518e99d4",
+      "chars": 3977,
+      "words": 592
     },
     {
       "slug": "rabaul",
@@ -4501,10 +4501,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Aleksandar_Kolarov",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5163,
-      "sha256": "a844d933e5ee404561b9b0742ae043af7fb59496cae74314685230c2f72c6960",
-      "chars": 4596,
-      "words": 652
+      "bytes": 4759,
+      "sha256": "63935bdc7f88a291833e7e260f0c8d08443fa5801f65dd114a550669f2e0519c",
+      "chars": 4204,
+      "words": 636
     },
     {
       "slug": "institut-teknologi-yogyakarta",
@@ -4669,10 +4669,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Bandar_Udara_Edinburgh",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4044,
-      "sha256": "5c55daf292d79de402e557d056e014ab2452dbdfc0238029b9d2b1f3984f016f",
-      "chars": 3548,
-      "words": 486
+      "bytes": 3959,
+      "sha256": "10d316a55a6a4d185f398d5582b285ed9f243df8175ba14a5180d6fded14aec0",
+      "chars": 3463,
+      "words": 477
     },
     {
       "slug": "adolf-eichmann",
@@ -4801,10 +4801,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Honda_Vario",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4194,
-      "sha256": "1454e05a6399f929765e88c9a786ba15357084422939cebdbec58f00a06fbb20",
-      "chars": 3746,
-      "words": 560
+      "bytes": 4186,
+      "sha256": "264ce9b104490471ba9036e81281ed080687355d4701f562968920f37614046e",
+      "chars": 3738,
+      "words": 559
     },
     {
       "slug": "borough",
@@ -5845,10 +5845,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Nissan_Livina",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 13206,
-      "sha256": "84f792fbec56d8a81a42426f9baea2776eddcff4d8b7b534ba5d63c1fdc14c26",
-      "chars": 12770,
-      "words": 1954
+      "bytes": 13198,
+      "sha256": "45b928f62d5714e088c09bd80f73dbb68747ed8f94dd5232b750a9d7f784537f",
+      "chars": 12762,
+      "words": 1953
     },
     {
       "slug": "sindrom-stockholm",
@@ -6745,10 +6745,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Meningitis",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 14165,
-      "sha256": "2a13df67b491bf89b6ff9a297fb8cbe02d291b15fe732a8bb9611f24fc81bd5d",
-      "chars": 13782,
-      "words": 1804
+      "bytes": 14082,
+      "sha256": "55b1e0fae2d46ac19ca251744d9be35932851ac3d741553cb92eb35391e17efa",
+      "chars": 13699,
+      "words": 1793
     },
     {
       "slug": "banding",
@@ -7225,10 +7225,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Andadinata",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 12394,
-      "sha256": "38f028a398748c4f06c587eb20d25b212c23610f6fc376da944c3548917b8a69",
-      "chars": 11860,
-      "words": 1744
+      "bytes": 12092,
+      "sha256": "7e15efc8dcdde59d7e81e655afc7e016e921d53134e29f103b230cf0607b9e41",
+      "chars": 11558,
+      "words": 1675
     },
     {
       "slug": "al-muthi",
@@ -8149,10 +8149,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Chile",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 52190,
-      "sha256": "db98e4d8d4b9a42301a586e4f6932fa09194a9158d42bac6c0f65f8b3d227c0d",
-      "chars": 51729,
-      "words": 8194
+      "bytes": 51909,
+      "sha256": "0da83f5508a54a3421d15d828df17b3ffbe329c7162f31ea302b81379cdac293",
+      "chars": 51448,
+      "words": 8154
     },
     {
       "slug": "history-of-chile",
@@ -8425,10 +8425,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Foreign_relations_of_Cyprus",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 4047,
-      "sha256": "05d8d984e3ac644b3d769b589162775f27f8172d2d7e739b4fee51ddc1133005",
-      "chars": 3536,
-      "words": 542
+      "bytes": 3988,
+      "sha256": "37c8753a4b8facab83f840e129dc5bbaaca04e5c44d088c424bef8471ccfe543",
+      "chars": 3477,
+      "words": 536
     },
     {
       "slug": "cretaceous",
@@ -8509,10 +8509,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Cornwall",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 58938,
-      "sha256": "1ae2698ca0cd0c4f5e301dce30857e33916d04b5b09d6d803125da236f35ca49",
-      "chars": 58481,
-      "words": 9524
+      "bytes": 58814,
+      "sha256": "24b033f77ea971a913933eaebcb54129f25c73c6d260e88987e4226a9a9ea52e",
+      "chars": 58357,
+      "words": 9508
     },
     {
       "slug": "caspar-david-friedrich",
@@ -8857,10 +8857,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Cervix",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 13851,
-      "sha256": "f0903a4e98eef685919d5e3ca2714fe8a87cf958052559b0ff464fd348173c41",
-      "chars": 13421,
-      "words": 2097
+      "bytes": 13660,
+      "sha256": "7029908852592ccb83107880007ed5c2cab34f2961d02f38a3bf6fe46cf99af9",
+      "chars": 13230,
+      "words": 2073
     },
     {
       "slug": "cognitive-behavioral-therapy",
@@ -9505,10 +9505,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Christian_eschatology",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 38688,
-      "sha256": "c59002aab8660d7a67f563052e153cfe4de62b5a3de983b899ccf6aaf115def8",
-      "chars": 38164,
-      "words": 6230
+      "bytes": 38531,
+      "sha256": "7b01e0f00784dab28d61180831969d7bd2f2dfaf9b0988b910cfdb7f01935cba",
+      "chars": 38007,
+      "words": 6218
     },
     {
       "slug": "chicago-white-sox",

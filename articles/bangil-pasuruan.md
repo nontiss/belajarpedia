@@ -14,9 +14,6 @@ Bangil merupakan kecamatan yang terletak di Kabupaten Pasuruan bagian barat. Ban
 Ibu kota Kabupaten Pasuruan sejak masa kemerdekaan berada di Kota Pasuruan. Pemkab Pasuruan sudah mewacanakan pemindahan ibu kota sejak lama, salah satunya pada tahun 2009. Wacana ini terealisasikan dengan diterbitkannya Peraturan Pemerintah No. 27 Tahun 2016. Peraturan tersebut meresmikan pemindahan ibukota dari Kota Pasuruan ke wilayah Kecamatan Bangil. Akan tetapi, tidak semua bangunan dipindahkan dari Kota Pasuruan. Salah satunya adalah pendopo di sebelah alun-alun kota yang memiliki nilai historis.
 Daerah pesisir utara Pulau Jawa seperti Pasuruan menjadi daerah yang diincar VOC pada masa awal ekspansinya sekitar tahun 1700-an. Salah satu tokoh yang menentang VOC di masa ini adalah pahlawan nasional Untung Suropati. Awalnya beliau adalah budak dari Bali yang memerangi VOC dan sekutunya di berbagai wilayah di Pulau Jawa seperti Banten dan Kartasura. Untung Suropati nantinya menjadi Bupati Pasuruan bergelar Tumenggung Wiranegara. Akan tetapi pada tahun 1706, Untung Suropati dan pasukannya mengalami kekalahan dan gugur di Bangil setelah diserang oleh aliansi VOC dan sekutunya seperti Surabaya dan Mataram.
 ## Daftar kelurahan
-! style="width:1%; text-align=center" | No.
-! style="width:8%" | Nama Kelurahan
-! style="width:25%" | Nama Dusun / Kampung / Lingkungan
 ! class="unsortable" style="width:5%"|Ref
 Kecamatan ini memiliki Stasiun Bangil yang merupakan stasiun kereta api terbesar di Pasuruan bersama dengan Stasiun Pasuruan di Kota Pasuruan. Stasiun ini melayani trayek kereta penumpang dari arah Surabaya dan bercabang ke arah Pelabuhan Ketapang di Banyuwangi dan Malang.
 ## Penginapan

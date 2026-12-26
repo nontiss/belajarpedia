@@ -40,12 +40,6 @@ Total hadiah yang ditawarkan untuk turnamen ini dibenarkan oleh FIFA yaitu sebes
 ## Lokasi penyelenggaraan
 Tahun 2005, pihak penyelenggara merilis daftar tiga belas tempat yang akan digunakan untuk penyelenggaraan Piala Dunia: Bloemfontein, Cape Town, Durban, Johannesburg (dua tempat), Kimberley, Klerksdorp, Nelspruit, Orkney, Polokwane, Port Elizabeth, Pretoria, dan Rustenburg. Daftar ini kemudian diperkecil menjadi sepuluh tempat yang secara resmi diumumkan oleh FIFA pada tanggal 17 Maret 2006.
 Ketinggian sejumlah stadion memengaruhi gerakan bola dan kelincahan pemain, tetapi kepala medis FIFA telah membantahnya. Enam dari sepuluh stadion terletak 1.200 m di atas permukaan laut, dengan dua stadion di Johannesburg (Soccer City dan Ellis Park) berada di ketinggian paling tinggi, yaitu sekitar 1.750 m. Daftar stadion menurut ketinggiannya adalah: Soccer City dan Stadion Ellis Park, 1.753 m; Stadion Royal Bafokeng, 1.500 m; Stadion Free State, 1.400 m; Stadion Peter Mokaba, 1.310 m; Loftus Versfeld Stadium, 1.214 m; Stadion Mbombela, 660 m; Stadion Cape Town, Stadion Moses Mabhida dan Stadion Nelson Mandela Bay mendekati ketinggian permukaan laut.
-!width=16.6%|Tshwane/Pretoria
-!width=16.6%|Nelson Mandela Bay/ Port Elizabeth
-!width=16.6%|Rustenburg
-!width=16.6%|Polokwane
-!width=16.6%|Nelspruit
-!width=16.6%|Mangaung/Bloemfontein
 Stadion-stadion berikut ini telah dipugar untuk memenuhi persyaratan FIFA:
 - Stadion Cecil Payne
 - Stadion Dobsonville

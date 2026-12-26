@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-26T09:30:33.905790+00:00",
-  "updated_at": "2026-12-26T09:46:45+00:00",
+  "updated_at": "2026-12-26T10:19:51.984959+00:00",
   "batch": 7,
   "b2_prefix": "published/dataset-1000-7/",
   "target": 1000,
@@ -450,11 +450,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 13217928,
+  "articles_total_bytes": 13214367,
   "dataset": {
     "path": "dataset/batch7/dataset.jsonl",
-    "bytes": 13132983,
-    "sha256": "5d4689cee70e88892a2700282c416c8793d5682e6e20bb15e02520c85303c619",
+    "bytes": 13129232,
+    "sha256": "37cfaa02053a34aaf8015de97493e46d013b2df7b8af58726c30f943a1eebdd9",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -2997,10 +2997,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Anubis",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 10200,
-      "sha256": "651238ef9e814b103ab751b3ab5d57b40c68b06a8535105aed28da0b13771268",
-      "chars": 9719,
-      "words": 1646
+      "bytes": 9230,
+      "sha256": "a026eff6a8c9a953d6fa00b5419caa99d136a074ca39b2a8d0d8457f5bbcb7bc",
+      "chars": 8755,
+      "words": 1517
     },
     {
       "slug": "arthur-jensen",
@@ -5229,10 +5229,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Surat_Izin_Mengemudi_Indonesia",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 7044,
-      "sha256": "cffb569bcbe679031da301325b8f1b596652d27a892eb39b751437e4dc585ebb",
-      "chars": 6463,
-      "words": 861
+      "bytes": 6982,
+      "sha256": "27cbeddc0dc70034e82435dd406c512ade023a523173e94199d2450e926fc345",
+      "chars": 6401,
+      "words": 853
     },
     {
       "slug": "pioneer-10",
@@ -5421,10 +5421,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Bastian_Schweinsteiger",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 7694,
-      "sha256": "899b6e238316af6e08199002ed5f5a43c8532641e433d4bf2eb16ec1d81d60eb",
-      "chars": 7076,
-      "words": 967
+      "bytes": 7470,
+      "sha256": "78acf0fdb20e412b0bebb961bdbd7f112d6d206e9ebdf3097f7acab41bed5d1b",
+      "chars": 6866,
+      "words": 961
     },
     {
       "slug": "pearl-jam",
@@ -5517,10 +5517,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Owen_Hargreaves",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5293,
-      "sha256": "bc9cf112af96e9ef74a06b84bf55d4d46ead8fb6e82f7fa0aeebdb57c87d8a1f",
-      "chars": 4875,
-      "words": 659
+      "bytes": 5108,
+      "sha256": "9c286a554e6b54109e5c6e96282dafbdd95ccf6b6788a08ccd02f40abeb3bfee",
+      "chars": 4690,
+      "words": 648
     },
     {
       "slug": "pilek",
@@ -6933,10 +6933,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Luís_Boa_Morte",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 11637,
-      "sha256": "5f947595c7bd305d5eed633471cc5b8180ea98b0e0ce8ee98939f26f71d31cc1",
-      "chars": 11064,
-      "words": 1619
+      "bytes": 11610,
+      "sha256": "634c320e740e4c61ddf4b21bce2f7b3e9ba3ce86ca63183a66de3ff5add1e2ea",
+      "chars": 11037,
+      "words": 1614
     },
     {
       "slug": "anais-nin",
@@ -7161,10 +7161,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Freddie_Ljungberg",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5353,
-      "sha256": "2b171408e46f7357e026c536665eca604ab5a19878febd8e60948a3a27546651",
-      "chars": 4862,
-      "words": 675
+      "bytes": 5181,
+      "sha256": "60d335747417a4991f0b0622ea91af571ed74d96ced28315ad1ffed3b0a8450b",
+      "chars": 4690,
+      "words": 665
     },
     {
       "slug": "ankylosaurus",
@@ -7221,10 +7221,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Commerzbank",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 9149,
-      "sha256": "e264ff92da4194572d5620777cc04b8cdca2d6aee2999e792213ac310f8364af",
-      "chars": 8620,
-      "words": 1216
+      "bytes": 8549,
+      "sha256": "b8e693e6402f9e04bade172783736dc5217559094c3d0c58487085ce98139959",
+      "chars": 8020,
+      "words": 1140
     },
     {
       "slug": "lightsaber",
@@ -11517,10 +11517,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Haharu,_Sumba_Timur",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 3195,
-      "sha256": "32bbb52e9e65263cce1408a358c5fb7590d934d92936f00e9492836bb1b1f226",
-      "chars": 2819,
-      "words": 400
+      "bytes": 2885,
+      "sha256": "843aa8f14822e917343fe0d957444fb94d108609ad5bcac4cc006879d5aac5cd",
+      "chars": 2509,
+      "words": 372
     },
     {
       "slug": "lampedusa",
@@ -12321,10 +12321,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Muhammad_Farhan",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 7112,
-      "sha256": "121f2b2398d3813092829cecc5068fe260056b81cb6c79a8478e8c71b66af8a9",
-      "chars": 6597,
-      "words": 986
+      "bytes": 7083,
+      "sha256": "b7d2849887c9fb689c2ac48a332a995d0f0b052e051d33cbc6a74ae30341b960",
+      "chars": 6568,
+      "words": 983
     },
     {
       "slug": "magic-the-gathering",
@@ -12357,10 +12357,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Wesley_Snipes",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5111,
-      "sha256": "408e9e4a351cc57b406612daa2ac53bc4fdd0551454dd551700c546d71e6bb4e",
-      "chars": 4694,
-      "words": 762
+      "bytes": 4115,
+      "sha256": "819b347444552f1a92109bb42bf6336ea5bd926d15330df74247803b9bdaefb0",
+      "chars": 3698,
+      "words": 563
     },
     {
       "slug": "owen-wilson",

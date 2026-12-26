@@ -6,7 +6,6 @@ tags: sepeda motor honda, skuter, honda, vario
 ---
 
 Honda Vario (juga dikenal sebagai Honda Click di beberapa negara Asia Tenggara) adalah sebuah skuter bertransmisi otomatis yang diproduksi oleh Astra Honda Motor di Indonesia sejak tahun 2006. Skuter ini dimaksudkan untuk mengantisipasi makin banyaknya populasi skuter otomatis yang beredar di pasar sepeda motor Indonesia. Vario telah muncul dalam berbagai varian dengan kapasitas mesin mulai dari sampai .
-__TOC__
 ## Riwayat model
 ## Vario 110 (2006–2014)
 Diperkenalkan pada tanggal 4 Agustus 2006, dan merupakan skuter otomatis pertama Honda yang beredar dalam pasar sepeda motor Indonesia yang memiliki mesin berpendingin cairan.Tersedia 2 tipe, yaitu tipe SW (Spoke Wheel) dan CW (Cast Wheel). Banyak komponen teknis dari Vario FI yang berbagi dengan BeAT FI, salah satunya seperti suspensi belakang yang tidak menggunakan lengan ayun seperti model Vario 110 sebelumnya. Model ini dilengkapi dengan varian CBS seperti Vario Techno 110, dan dilengkapi fitur tambahan seperti Remote Answer Back System dan lampu penerangan utama LED.

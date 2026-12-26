@@ -235,11 +235,11 @@
     }
   ],
   "existing_articles_excluded": 6,
-  "articles_total_bytes": 15939052,
+  "articles_total_bytes": 15937911,
   "dataset": {
     "path": "dataset.jsonl",
-    "bytes": 15917215,
-    "sha256": "f230d34cae6e5ec28d11c26184b4b81d7e5888418a833dceb4126eda7e8b5d1b",
+    "bytes": 15914487,
+    "sha256": "22fc44ac4c37142095be55995a72872a1395d17717c02c72882952a70ed2516e",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -3550,10 +3550,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Indonesia_Raya",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 13845,
-      "sha256": "7b43066b5e7e5a57d28c50af1bc571ff426f177bcc47409e03c9baa260652f59",
-      "chars": 13325,
-      "words": 2071
+      "bytes": 13839,
+      "sha256": "e0011c5c76e9d75f9a9881637612d6203636ca10186d2ce5018e845ac15efc73",
+      "chars": 13260,
+      "words": 2061
     },
     {
       "slug": "xanana-gusmao",
@@ -4426,10 +4426,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Belanda",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 39370,
-      "sha256": "6596bf6fb9f58cdb207d7d00619f74575f837a5b8d048cc954eb226cb5dd92cd",
-      "chars": 38819,
-      "words": 5407
+      "bytes": 39277,
+      "sha256": "4cc5bb44a6834e1d57bab6fdcc4062e988deebe279ce2b60853d2ab2d212662a",
+      "chars": 38267,
+      "words": 5341
     },
     {
       "slug": "flevoland",
@@ -4966,10 +4966,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Ketumbar",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 3382,
-      "sha256": "eec656b89d6a1bfae7c475bb08cb259dc245d99f59e9bfb484d610a365f00d96",
-      "chars": 2976,
-      "words": 411
+      "bytes": 3356,
+      "sha256": "55c1dae4a0ba6fb885bc1d230e508f234a0ace1a0b04357fedaee271d691389d",
+      "chars": 2928,
+      "words": 405
     },
     {
       "slug": "jahe",
@@ -5050,10 +5050,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Bendera_Hong_Kong",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 11150,
-      "sha256": "5f505d22fa3abc62fdec43a2b7b46b56d92a5c63d773a4f32f8e41d9fbe9a7a9",
-      "chars": 10686,
-      "words": 1437
+      "bytes": 11054,
+      "sha256": "0ae9d10c8818be1ead6678cde0b03c2f78c10ff1a6884529ea6b8c309bd8e2db",
+      "chars": 10550,
+      "words": 1427
     },
     {
       "slug": "hong-kong",
@@ -6814,10 +6814,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Jawa_Barat",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 26487,
-      "sha256": "43a294e24df12b6e70aad7cb8fd2dca441bf8021258a2b56484d414339410471",
-      "chars": 26027,
-      "words": 3666
+      "bytes": 26160,
+      "sha256": "78fc38f1342420ab4d2b0a8c91ec04f1b283da163d3e04b69ad0a5f8ab5d5946",
+      "chars": 25531,
+      "words": 3605
     },
     {
       "slug": "sandiwara",
@@ -7342,10 +7342,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kota_Tanjungbalai",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 9339,
-      "sha256": "b1055e233a26725faeb4b75cdc90aa2311bef9d6f9098f42b2c25456de403eb7",
-      "chars": 8845,
-      "words": 1226
+      "bytes": 9303,
+      "sha256": "e962e5f0e6d60e02c88296587a891d1ec4719b2f271c19d2eeece46a29801eb3",
+      "chars": 8791,
+      "words": 1218
     },
     {
       "slug": "kabupaten-tapanuli-utara",
@@ -7558,10 +7558,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kota_Bandung",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 26300,
-      "sha256": "2543d8bce280c78995254e8fde63988b4309034334c34ce909b528fab9235e60",
-      "chars": 25805,
-      "words": 3607
+      "bytes": 25699,
+      "sha256": "03bf709a31ede1b90f9968c4a5ca289f1e19286ffc5978cd8b73861a8302e712",
+      "chars": 24911,
+      "words": 3501
     },
     {
       "slug": "kabupaten-kuningan",
@@ -11578,10 +11578,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Orang_utan",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 30581,
-      "sha256": "f2fa8cd9bb242e23bb012248526355a2f238141230dca0ac1962de0902efc012",
-      "chars": 30199,
-      "words": 4215
+      "bytes": 30557,
+      "sha256": "a6bbac8c3a83731fb749d5dc36e3c4023a21e541eab53fa8f9ef088a49ddbc57",
+      "chars": 29836,
+      "words": 4163
     },
     {
       "slug": "carolus-linnaeus",
@@ -12244,5 +12244,5 @@
       "words": 1646
     }
   ],
-  "updated_at": "2026-12-26T09:46:45+00:00"
+  "updated_at": "2026-12-26T10:19:49.289809+00:00"
 }

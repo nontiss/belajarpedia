@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-26T09:08:03.898446+00:00",
-  "updated_at": "2026-12-26T09:46:45+00:00",
+  "updated_at": "2026-12-26T10:19:50.757474+00:00",
   "batch": 4,
   "b2_prefix": "published/dataset-1000-4/",
   "target": 1000,
@@ -436,11 +436,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 14762602,
+  "articles_total_bytes": 14759110,
   "dataset": {
     "path": "dataset/batch4/dataset.jsonl",
-    "bytes": 14681092,
-    "sha256": "1185d31ae0505ead412210f5e6ec62bbedf049e82899f13914d10ccc36c82f6a",
+    "bytes": 14677377,
+    "sha256": "d2673e8d8aa8fe5443132b6c8b9b6b30ab595dd737b2b5658ebc9488fb087453",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -2791,10 +2791,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Foreign_relations_of_Azerbaijan",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 4693,
-      "sha256": "e4116ecad31cdfb1df631fca7b3f30a780a1f876004fe19c667f2f0479c6a44e",
-      "chars": 4133,
-      "words": 610
+      "bytes": 4634,
+      "sha256": "d6a5c5d7fd6ad767de4f2835a9474f7f73830176d5a9359936b4735f42622848",
+      "chars": 4074,
+      "words": 604
     },
     {
       "slug": "demographics-of-armenia",
@@ -2851,10 +2851,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Aphrodite",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 52280,
-      "sha256": "e468bbca32b9f9db263c60250e87847944be46dab58381c3e01acf6c81cfb901",
-      "chars": 51659,
-      "words": 8390
+      "bytes": 52232,
+      "sha256": "9a3e9e86eaefcd69fb2ff24091be9942ede68c953d6b27a9e41502ca26659c90",
+      "chars": 51611,
+      "words": 8384
     },
     {
       "slug": "astrometry",
@@ -4231,10 +4231,10 @@
       "source_url": "https://id.wikibooks.org/wiki/Bahasa_Perancis/Pelajaran/Tata_bahasa_dasar",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikibuku Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 6363,
-      "sha256": "2a5a7c5af9192166958b447a1a963e75069ddac2a3ffd22800515f3c666a80d2",
-      "chars": 5862,
-      "words": 859
+      "bytes": 6078,
+      "sha256": "d29c017d3cd7efe1c10b526ee04886b048870453730cd5b0eceb4776e5f12d2b",
+      "chars": 5577,
+      "words": 811
     },
     {
       "slug": "aku-ingin-menjadi-yang-terbaik-untukmu-bukan-yang-tercantik-bagimu-aku-ingin-menjadi-yang",
@@ -5407,10 +5407,10 @@
       "source_url": "https://id.wikipedia.org/wiki/DVD",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 19347,
-      "sha256": "662c84849d05b3757c1c839c282ff66dc4ace1a29aa14aca514d09d2e90b607b",
-      "chars": 18890,
-      "words": 2695
+      "bytes": 19221,
+      "sha256": "61a6155cb3e7b73a76ebd70657b0f8811e01efccd058e8a168125ed7ebc958fb",
+      "chars": 18764,
+      "words": 2679
     },
     {
       "slug": "terminal-amplas",
@@ -5515,10 +5515,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kelly_Clarkson",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4466,
-      "sha256": "6577a7b69e9e32829f44ba72f9e480e1e5c3287bcebf0b84646310374040247d",
-      "chars": 3973,
-      "words": 582
+      "bytes": 4405,
+      "sha256": "b69cb5e8509f20c3aa1511b8a15383c6aaee95291b74a554723aa93d44c5f9ee",
+      "chars": 3912,
+      "words": 570
     },
     {
       "slug": "lindsay-lohan",
@@ -5839,10 +5839,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kabupaten_Kebumen",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 19763,
-      "sha256": "c1d0a7433fefe745eea7d8346bcae598dc8b040e12593cf548efe6c96c32267b",
-      "chars": 19231,
-      "words": 2576
+      "bytes": 19676,
+      "sha256": "8059ea52eba8dee979824ef98ed6408a01fa7da5b14f9f6ec8be0efeef62435e",
+      "chars": 19144,
+      "words": 2564
     },
     {
       "slug": "sunda-kelapa",
@@ -6787,10 +6787,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Zhejiang",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4805,
-      "sha256": "88eca5a390a86d82cbff18aeba0659f6cfab65aef1240dbd388229fbd35e6a04",
-      "chars": 4431,
-      "words": 651
+      "bytes": 4386,
+      "sha256": "e91fa4298f37c5e7e84628ae5b3ab024a72bf80da627b00577db978ffecfd410",
+      "chars": 4012,
+      "words": 587
     },
     {
       "slug": "mongolia-dalam",
@@ -7291,10 +7291,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Musik_rok",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 61789,
-      "sha256": "df6198181156cdd15ff7f63b7a9f11a856b2d203731ca4383d8673ab6fa1b7a0",
-      "chars": 61179,
-      "words": 8756
+      "bytes": 60702,
+      "sha256": "e16e3bb2231e5b98337c990cceef890e267915790cb768c36b7743cbe6931507",
+      "chars": 60092,
+      "words": 8605
     },
     {
       "slug": "musik-populer",
@@ -7615,10 +7615,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Perjanjian_Lama",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5955,
-      "sha256": "2923b6d6d8d77d85425a3b3b0a4db5c6ed326a05dea0a35f32a0ff124b021f44",
-      "chars": 5505,
-      "words": 719
+      "bytes": 5401,
+      "sha256": "30d67282404a4d38ab4ecf9571f8d469db506bd91974597b65755f03ad4bcc9a",
+      "chars": 4951,
+      "words": 660
     },
     {
       "slug": "mubyarto",
@@ -8959,10 +8959,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kota_Pariaman",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 9111,
-      "sha256": "4bc5849ab90f8a4b8c43add6859b03d21c2d825adf7096a218575e57da8ad583",
-      "chars": 8650,
-      "words": 1217
+      "bytes": 8685,
+      "sha256": "7f474f9ed0d5bb872cedb2092b83175999e34178fcef0230d14d4cbb71b9c7b9",
+      "chars": 8224,
+      "words": 1167
     },
     {
       "slug": "raden-saleh",
@@ -10471,10 +10471,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Liga_Utama_Inggris",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 50540,
-      "sha256": "fb362b956f35d2f6ebbf9fca8d83823f1a2ade58093e05be3cae1bada2660c29",
-      "chars": 49813,
-      "words": 7112
+      "bytes": 50318,
+      "sha256": "c219270e5a32adc5e8766bbe9d1e3e29230d6166181cf661f8ea336de1003115",
+      "chars": 49591,
+      "words": 7098
     },
     {
       "slug": "goong-renteng",
@@ -12091,10 +12091,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kota_Bima",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 14861,
-      "sha256": "d7be458e0b574196f0dc61ee8046ddc581d50b5653fa8580b2917558cb6bd7a6",
-      "chars": 14414,
-      "words": 2061
+      "bytes": 14719,
+      "sha256": "3e817170ccfd136fb298dd135776675d1f80c7640b5c5057b1d9f45183466422",
+      "chars": 14272,
+      "words": 2044
     },
     {
       "slug": "orbit-rendah-bumi",

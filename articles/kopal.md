@@ -12,8 +12,6 @@ Kandungan kopal adalah asam-asam resinol, resin, dan minyak atsiri. Penggunaanny
 Protium copal dapat tumbuh setinggi 30 m dan memiliki daun panjang yang kasar. Bagian dalam kayunya berwarna cokelat atau cokelat kemerahan. Kayunya memiliki resistensi rendah sehingga mudah diserang jamur dan rayap. Teksturnya bervariasi dari halus hingga cukup kasar. Pohon kopal ini termasuk dalam kelompok Angiospermae, sehingga bijinya ditutupi daging buah. Buahnya berukuran kecil (2–3 cm) dan bersifat lembut.
 Protium copal ditemukan pada ketinggian kurang dari 600 m. Akan tetapi, terdapat kasus khusus di mana Protium copal ditemukan hingga ketinggian 2.000 m. Pohon ini endemik di daerah Meksiko dan Amerika Tengah. Spesies kopal lain yang endemik di Meksiko adalah Bursera coyucensis , tepatnya di dataran rendah barat Balsas, perbatasan negara bagian Guerrero dan Michoacan.
 Aliran kopal saat penyadapan dipengaruhi oleh beberapa faktor seperti jenis, kondisi dan tempat tumbuh, diameter pohon, jumlah pelukan dalam satu pohon, interval waktu pembaruan pelukan, waktu penyadapan, dan perlakuan pada permukaan luka sadap.
-! rowspan="2" |Kualitas
-! colspan="5" |Spesifikasi
 ## Produk Sekunder
 Salah satu pemanfaatan getah kopal adalah sebagai pernis. Pernis merupakan suatu cairan yang komposisinya tersusun dari resin oil, pelarut, pigmen, bahan pengering, aditif, atau bahan tambahan yang apabila diaplikasikan pada suatu permukaan bahan dapat membentuk lapisan kering, keras, dan rekat pada permukaan.
 Di Indonesia, telah dilakukan percobaan pembuatan pernis menggunakan kopal Probolinggo dan kopal Sukabumi. Standar yang digunakan dalam menentukan kualitas pernis adalah standar ICI.

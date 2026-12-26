@@ -85,13 +85,6 @@ Pada Agustus 2020, Rowling mengembalikan Penghargaan Hak Asasi Manusia Robert F.
 Pada awal kariernya, Rowling dianugerahi Order of the British Empire (OBE) atas jasanya dalam bidang sastra anak pada tahun 2000, dan tiga tahun kemudian, ia menerima Prince of Asturias Award for Concord di Spanyol. Ia secara rutin dinobatkan sebagai pemenang Penulis Tahun Ini dan Karya Luar Biasa oleh British Book Awards sepanjang perilisan rentang seri Harry Potter . Setelah penerbitan Relikui Kematian , majalah Time menempatkan Rowling di posisi ke-2 Person of the Year 2007, memuji inspirasi sosial, moral, dan politik yang ia berikan kepada para penggemarnya. Dua tahun kemudian, ia dianugerahi Chevalier de la Légion d'Honneur oleh Presiden Prancis Nicolas Sarkozy, dan The Guardian menjulukinya "Perempuan Paling Berpengaruh di Inggris". Penghargaan lainnya meliputi Freedom of the City of London pada tahun 2012 dan Order of the Companions of Honour (CH) pada tahun 2017 atas jasanya dalam bidang sastra dan filantropi.
 Lembaga akademik telah menganugerahkan sejumlah penghargaan untuk Rowling, termasuk gelar kehormatan dari almamaternya Universitas Exeter dan Universitas Harvard, tempat ia berpidato dalam upacara kelulusan 2008. Royal Society of Edinburgh (HonFRSE), dan Royal College of Physicians of Edinburgh (FRCPE).
 Karya Rowling yang lain juga mendapat pengakuan. Seri kelima Cormoran Strike memenangkan kategori Crime and Thriller dalam ajang British Book Awards 2021. Pada British Academy Film Awards 2011, seri film Harry Potter dinobatkan sebagai Outstanding British Contribution to Cinema; Rowling menerima penghargaan ini bersama produser David Heyman beserta pemeran dan kru film. Harry Potter and the Cursed Child memecahkan rekor penerima penghargaan Laurence Olivier Awards pada tahun 2017.
-!scope="row" align="center" rowspan="8" style="font-weight:normal;"|Buku terkait Harry Potter
-!scope="row" align="center" rowspan="3" style="font-weight:normal;"|Skenario asli terkait Harry Potter
-!scope="row" align="center" rowspan="2" style="font-weight:normal;"| Fiksi anak
-!scope="row" align="top" rowspan="2" style="font-weight:normal;"
-!scope="row" align="top" rowspan="6" style="font-weight:normal;"| Artikel
-!scope="row" align="center" rowspan="4" style="font-weight:normal;"| Buku
-!scope="row" align="top" rowspan="4" style="font-weight:normal;"|Pengantar/ Prakata
 ## Karya kutipan
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/J.K._Rowling

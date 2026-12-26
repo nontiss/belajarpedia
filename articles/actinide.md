@@ -36,11 +36,6 @@ In 1945, B. B. Cunningham obtained the first bulk chemical compound of a transpl
 Einsteinium and fermium were identified in 1952–1953 in the fallout from the "Ivy Mike" nuclear test (1 November 1952), the first successful test of a hydrogen bomb. Instantaneous exposure of uranium-238 to a large neutron flux resulting from the explosion produced heavy isotopes of uranium, which underwent a series of beta decays to nuclides such as einsteinium-253 and fermium-255. The discovery of the new elements and the new data on neutron capture were initially kept secret on the orders of the US military until 1955 due to Cold War tensions. Nevertheless, the Berkeley team were able to prepare einsteinium and fermium by civilian means, through the neutron bombardment of plutonium-239, and published this work in 1954 with the disclaimer that it was not the first studies that had been carried out on those elements. The "Ivy Mike" studies were declassified and published in 1955.
 The first isotope of mendelevium, 256 Md (half-life 87 min), was synthesized by Albert Ghiorso, Glenn T. Seaborg, Gregory Robert Choppin, Bernard G. Harvey and Stanley Gerald Thompson when they bombarded an 253 Es target with alpha particles in the 60-inch cyclotron of Berkeley Radiation Laboratory; this was the first isotope of any element to be synthesized one atom at a time.
 There were several attempts to obtain isotopes of nobelium by Swedish (1957) and American (1958) groups, but the first reliable result was the synthesis of 256 No by the Russian group of Georgy Flyorov in 1965, as acknowledged by the IUPAC in 1992. In their experiments, Flyorov et al. bombarded uranium-238 with neon-22.
-! rowspan="2"| Isotope
-! rowspan="2"| Half-life
-! rowspan="2"| Probability of spontaneous fission in %
-! colspan="2"| Emission energy (MeV) (yield in %)
-! colspan="2"| Specific activity (Bq/kg) of
 ! α
 ! γ
 ! α, β-particles
@@ -68,15 +63,6 @@ The largest chemical diversity among actinides is observed in americium, which c
 Valence 3 is dominant in all subsequent elements up to lawrencium (with the exception of nobelium). Curium can be tetravalent in solids (fluoride, dioxide). Berkelium, along with a valence of +3, also shows the valence of +4, more stable than that of curium; the valence 4 is observed in solid fluoride and dioxide. The stability of Bk 4+ in aqueous solution is close to that of Ce 4+ . Only valence 3 was observed for californium, einsteinium and fermium. The divalent state is proven for mendelevium and nobelium, and in nobelium it is more stable than the trivalent state. Lawrencium shows valence 3 both in solutions and solids. - -|| Cubic, Mn 2 O 2 Hexagonal, LaCl 3 Monoclinic, Sm 2 O 3 || 11.01 3.80 14.28|| - - 3.65|| - 6 8.9|| 11.7|| –
 - An – actinide
 Some actinides can exist in several oxide forms such as An 2 O 3 , AnO 2 , An 2 O 5 and AnO 3 . For all actinides, oxides AnO 3 are amphoteric and An 2 O 3 , AnO 2 and An 2 O 5 are basic, they easily react with water, forming bases: Bk(OH) 3 and Cf(OH) 3 are also known, as are tetravalent hydroxides for Np, Pu and Am and pentavalent for Np and Am.
-! style="background:lightblue; text-align:left;"|Chemical formula
-! style="background:lightblue; text-align:left;"|CAS-number
-! style="background:lightblue; text-align:left;"|Molar mass
-! style="background:lightblue; text-align:left;"|Melting point
-! style="background:lightblue; text-align:left;"|Boiling point
-! style="background:lightblue; text-align:left;"|Crystal structure
-! style="background:lightblue; text-align:left;"|Space group
-! style="background:lightblue; text-align:left;"|Coordination number
-! style="background:lightblue; text-align:left;"|Lattice constants
 - * An – actinide Depending on the isotopes
 Actinides easily react with halogens forming salts with the formulas MX 3 and MX 4 (X = halogen). So the first berkelium compound, BkCl 3 , was synthesized in 1962 with an amount of 3 nanograms. Like the halogens of rare earth elements, actinide chlorides, bromides, and iodides are water-soluble, and fluorides are insoluble. Uranium easily yields a colorless hexafluoride, which sublimates at a temperature of 56.5 °C; because of its volatility, it is used in the separation of uranium isotopes with gas centrifuge or gaseous diffusion. Actinide hexafluorides have properties close to anhydrides. They are very sensitive to moisture and hydrolyze forming AnO 2 F 2 . The pentachloride and black hexachloride of uranium were synthesized, but they are both unstable. and gas mantles (thorium), they are mostly used in nuclear weapons and as fuel in nuclear reactors. upon reaching the critical mass, enters into a self-sustaining chain reaction. Typically, uranium nucleus is divided into two fragments with the release of 2–3 neutrons, for example:
 - + ⟶ + + 3

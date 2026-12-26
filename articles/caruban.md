@@ -12,9 +12,6 @@ Caruban adalah kota kecil yang ramai di Kabupaten Madiun bagian timur. Di kawasa
 Batas wilayah Caruban adalah sebagai berikut:
 Pemerintah Kolonial Belanda melakukan reorganisasi wilayah dengan membentuk Karesidenan Madiun yang terdiri dari beberapa kabupaten, dan kabupaten membawahi kawedanan / distrik. Wilayah Mejayan merupakan pusat dari Kawedanan Caruban yang sekarang menjadi Kecamatan Mejayan, Saradan, dan Pilangkenceng. Caruban adalah satu dari empat kawedanan yang ada di Madiun selain Kawedanan Madiun, Uteran, dan Kanigoro. Berdasarkan Peraturan Presiden Nomor 22 Tahun 1963 sistem kawedanan dihapus diganti Pembantu Bupati. Lalu Undang-Undang Nomor 22 Tahun 1999 tentang Pemerintahan Daerah atau Otonomi Daerah maka kedudukan Pembantu Bupati dihapus, sehingga kecamatan langsung berada di bawah kabupaten. Hal ini juga menyebabkan nama Caruban hilang secara de jure berganti dengan Mejayan.
 ## Daftar kelurahan
-! style="width:1%; text-align=center" | No.
-! style="width:8%" | Nama Kelurahan
-! style="width:25%" | Nama Dusun / Dukuh / Lingkungan
 ! class="unsortable" style="width:5%"|Ref
 ## Wisata religi
 - Masjid Agung Quba

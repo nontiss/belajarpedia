@@ -46,10 +46,6 @@ Similar considerations apply to other amino acids with ionizable side-chains, in
 Although one-letter symbols are included in the table, IUPAC–IUBMB recommend that "Use of the one-letter symbols should be restricted to the comparison of long sequences".
 - Initial letters are used where there is no ambiguity: C cysteine, H histidine, I isoleucine, M methionine, S serine, V valine.
 - D aspartate was assigned arbitrarily, with the proposed mnemonic aspar D ic acid; E glutamate was assigned in alphabetical sequence being larger by merely one methylene –CH 2 – group,
-! colspan=2 | Molar absorptivity
-! rowspan=2 | Molecular mass
-! rowspan=2 | Abundance in proteins (%)
-! rowspan=2 | Standard genetic coding, IUPAC notation
 ! 3
 ! 1
 ! Class

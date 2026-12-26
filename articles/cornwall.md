@@ -144,14 +144,11 @@ The first elections for the unitary authority were held on 4 June 2009. At the m
 Until 1832, Cornwall was represented by 44 Members of Parliament (MPs) in the House of Commons—more than any other county—reflecting the importance of tin mining to the Crown. Most of the increase in numbers of MPs came between 1529 and 1584 after which there was no change until the Reform Act 1832, which enacted widespread changes to the country's electoral system and reduced Cornwall's number of MPs to 14. This was reduced further in subsequent boundary commission reviews to better reflect Cornwall's population. The county is currently divided into six county constituencies.
 The Liberal Party and its successor, the Liberal Democrats, have traditionally been popular in Cornwall; the Liberals won every Cornish seat in 1906 and January 1910, and again in 1929 despite the party finishing third nationally. The Liberal Democrats won every seat in the county in 2005, but lost seats to the Conservatives in 2010 before being wiped out in 2015. The Conservatives won all six Cornish seats in 2015, 2017 and 2019. Following expectation of a Conservative defeat at the 2024 general election, Cornwall was considered a three-party battleground. The Conservatives lost all six seats and the county is currently represented by four Labour and two Liberal Democrat MPs.
 Although Cornwall does not have a designated government department, in 2007 while Leader of the Opposition David Cameron created a Shadow Secretary of State for Cornwall. The position was not made into a formal UK Cabinet position when Cameron entered government following the 2010 United Kingdom general election.
-! rowspan=2 colspan=2 style=text-align:left; | Party
-! colspan=5 | Votes (%)
 ! 2010
 ! 2015
 ! 2017
 ! 2019
 ! 2024
-! colspan="2" style="text-align:left;" | Total
 ! 280,881
 ! 294,828
 ! 314,709

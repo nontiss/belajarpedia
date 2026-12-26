@@ -106,18 +106,6 @@ Rasio gaji antara tim dengan total gaji terendah dibandingkan dengan yang tertin
 ## Biaya transfer pemain
 Rekor biaya transfer untuk seorang pemain Liga Utama telah meningkat secara stabil selama masa kompetisi. Sebelum dimulainya musim Liga Utama Inggris pertama Alan Shearer menjadi pemain Inggris pertama yang memakan biaya transfer lebih dari £3 juta. Rekor tersebut terus meningkat dan Philippe Coutinho kini menjadi pemain dengan transfer yang melibatkan klub Liga Utama Inggris pada nilai £106 juta. Biaya transfer terbesar yang dibayar klub Liga Inggris adalah £89 juta untuk mendapatkan Paul Pogba.
 - Keterangan
-!scope="col"
-!scope="col"|Pemain
-!scope="col"|Gaji (minimum)
-!scope="col"|Tahun
-!scope="col" colspan="2"|Transfer
-!scope="col"|Referensi
-!width=20
-!width=145|Pemain
-!width=140|Tahun
-!width=55|Gol
-!width=55
-!width=55|Rasio
 Cetak miring : pemain masih bermain dalam sepak bola profesional. Cetak tebal : pemain masih bermain pada Liga Utama.
 Penghargaan Sepatu Emas diberikan kepada pencetak gol terbanyak Liga Utama Inggris pada akhir setiap musim. Mantan penyerang Blackburn Rovers dan Newcastle United Alan Shearer memegang rekor sebagai pencetak gol terbanyak dengan catatan 260 gol. 28 pemain telah mencetak 100 gol atau lebih.
 Sejak musim Liga Utama Inggris yang pertama, 14 pemain dari 10 klub telah memenangkan atau berbagi gelar pencetak gol terbanyak. Thierry Henry memenangkan gelar keempatnya dengan mencetak 27 gol pada musim 2005–2006. Andrew Cole (Newcastle United) dan Alan Shearer (Blackburn Rovers) memegang rekor untuk gol terbanyak dalam satu musim, dengan raihan 34 gol. Pemain Manchester United Ryan Giggs memegang rekor sebagai pencetak gol dalam musim berturut-turut, setelah mencetak 21 gol pada musim pertama liga.

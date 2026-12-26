@@ -48,7 +48,6 @@ There are some proprietary systems incompatible with standard AGP; for example, 
 Mark Allen of Playtools.com has made the following comments regarding practical AGP compatibility for AGP 3.0 and AGP 2.0:
 ## Power consumption
 Actual power supplied by an AGP slot depends upon the card used. The maximum current drawn from the various rails is given in the specifications for the various versions. For example, if maximum current is drawn from all supplies and all voltages are at their specified upper limits,
-! Pin !! Side B !!colspan=2| Side A !! Comments
 ! 1
 ! 2
 ! 3

@@ -28,30 +28,6 @@ During Schwarzenegger's early years in bodybuilding, he also competed in several
 ## Mr. Olympia
 Schwarzenegger's goal was to become the greatest bodybuilder in the world, which meant becoming Mr. Olympia. ) on Vuorikatu and presented vitamin pills at the Stockmann shopping center.
 For the 1975 Mr. Olympia competition, filmmakers George Butler and Robert Fiore persuaded Schwarzenegger to compete again and film his training in the bodybuilding documentary called Pumping Iron . Schwarzenegger had only three months to prepare for the competition, after losing significant weight to appear in the film Stay Hungry with Jeff Bridges. Although lighter than usual, Schwarzenegger was once again in top form and won the title for the sixth consecutive time, Mike Mentzer, in particular, felt cheated and withdrew from competitive bodybuilding after that contest.
-! scope="col"| Location
-! scope="col"| Result and notes
-! scope="row"| Junior Mr. Europe
-! scope="row"| Best Built Man of Europe
-! scope="row"| Mr. Europe
-! scope="row"|International Powerlifting Championship
-! scope="row"| NABBA Mr. Universe amateur
-! scope="row"|NABBA Mr. Universe amateur
-! scope="row"|NABBA Mr. Universe professional
-! scope="row"|German Powerlifting Championship
-! scope="row"|IFBB Mr. International
-! scope="row"|IFBB Mr. Universe
-! scope="row"|IFBB Mr. Universe amateur
-! scope="row"|NABBA Mr. Universe professional
-! scope="row"|Mr. Olympia
-! scope="row"|NABBA Mr. Universe professional
-! scope="row"|AAU Mr. World
-! scope="row"|Mr. Olympia
-! scope="row"|Mr. Olympia
-! scope="row"|Mr. Olympia
-! scope="row"|Mr. Olympia
-! scope="row"|Mr. Olympia
-! scope="row"|Mr. Olympia
-! scope="row"|Mr. Olympia
 ## Statistics
 - Height:
 - Contest weight: —the lightest in 1980 Mr. Olympia: around , the heaviest in 1974 Mr. Olympia: around

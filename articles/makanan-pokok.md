@@ -15,7 +15,6 @@ Makanan pokok yang berasal dari pangan nabati dihasilkan dari tumbuhan yang bisa
 Makanan pokok yang berasal dari pangan hewani merupakan makanan pokok yang berasal dari ternak, unggas, dan ikan. Makanan pokok jenis hewani dapat digolongkan dalam empat besar kelompok yakni: daging, telur, susu, dan ikan.
 ## Kandungan gizi
 Gizi merupakan zat yang ada dalam makanan pokok yang dibutuhkan untuk tubuh yang berfungsi dalam pertumbuhan dan kesehatan tubuh. Gizi seimbang merupakan susunan makanan sehari-hari yang di dalamnya terdapat kandungan zat gizi sesuai dengan jumlah yang dibutuhkan.
-! colspan="7" | Tabel Kandungan Gizi Makanan Pokok Pola konsumsi tersebut dipengaruhi oleh genetika. Lidah manusia mampu menangkap rasa manis, asin, pahit, asam, dan umami. Variasi DNA tersebut berpengaruh terhadap komposisi rasa. Budaya makan juga berpengaruh terhadap pola konsumsi dari suatu masyarakat, yang berdampak terhadap pengaruh produksi makanan pokok. Hal terakhir, yang memengaruhi produksi makanan pokok yaitu lingkungan suatu negara terhadap penggunaan bahan makanan.
 ## Contoh
 Makanan pokok di berbagai daerah memiliki variasinya masing-masing. Sumber makanan yang tersedia di daerah tersebut berbeda-beda. Ada lebih dari 50.000 tanaman yang dapat dimakan di dunia, tetapi hanya 15 di antaranya yang menyediakan 90% asupan energi makanan dunia.
 ## Jagung

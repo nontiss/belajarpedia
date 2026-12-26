@@ -13,10 +13,8 @@ Kecamatan Haharu terletak di pulau Sumba tepatnya di bagian barat sebelah utara 
 ## Demografi
 ## Penduduk
 Jumlah penduduk Haharu tahun 2020 berjumlah 6.499 jiwa, di mana laki-laki sebanyak 3.275 jiwa dan perempuan sebanyak 3.224 jiwa. Penduduk asli Sumba Timur ialah suku Sumba, dan beberapa suku pendatang dari daerah lainnya disekitaran Sumba Timur dan provinsi Nusa Tenggara Timur. Sementara itu, bahasa yang digunakan di kawasan ini selain bahasa Indonesia, penduduk lokal memakai bahasa Sumba dengan logat Ligar Kambera , logat yang umumnya dipakai di kabupaten Sumba Timur.
-!width="5%"|No !! width="31%"|Nama Desa !! width="13%"|Luas wilayah !! width="13%"|Laki-laki Jiwa !! width="13%"|Perempuan Jiwa!! width="13%"|Jumlah Jiwa
 ## Agama
 Berdasarkan data Badan Pusat Statistik kabupaten Sumba Timur 2020 mencatat masyarakat pemeluk agama di desa ini yakni Kristen sebanyak 58,18%, di mana Protestan sebanyak 52,60% dan Katolik 5,58%. Kemudian penganut kepercayaan Marapu sebanyak 40,74 % dan sebagian kecil memeluk agama Islam sebanyak 1,08%.
-!width="5%"|No !! width="31%"|Nama Desa !! width="13%"|Protestan (Jiwa)!! width="13%"|Katolik (Jiwa)!! width="13%"|Islam (Jiwa)!! width="13%"|Marapu (Jiwa)
 ## Pekerjaan
 Data usia kerja penduduk memiliki beragam macam atau jenis pekerjaan. Data tahun 2020 mencatat bahwa pada umumnya penduduk bekerja sebagai petani, yakni sebanyak 3.596 orang, nelayan 247 orang, peternak 369 orang dan pedagang sebanyak 34 orang.
 - Wisata Seni dan Budaya Kampung Wunga di Desa Wunga

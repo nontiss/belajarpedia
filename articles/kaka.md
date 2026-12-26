@@ -41,17 +41,8 @@ Kaká menikahi Caroline Celico di Gereja pada 23 Desember 2005, dua tahun setela
 Kaká adalah seorang penganut Kristen yang taat. Dia dikenal suka memakai Christian gear dari dulu: dia pernah memakai T-shirt dengan tulisan I Belong to Jesus dalam beberapa pertandingan, seperti saat perayaan kemenangan Brasil di Piala Dunia 2002, dan perayaan Scudetto Milan pada Mei 2004. Dia menggunakan sepatu yang ditambah dengan tulisan pada lidah sepatunya. Tiap kali ia mencetak gol dia menunjuk dengan jari-jarinya ke langit sebagai tanda terim kasihnya kepada Tuhan dan mungkin ini yang pertama bagi seorang pemain sepak bola yang di levelnya: Dia bangga bahwa dia masih virgin ketika dia menikah.
 Tidak seperti kebanyakan pemain bola lainnya, minuman yang disukai Kakà hanyalah air putih di mana kebanyakan pemain sepak bola lainnya lebih suka menenggak minuman-minuman keras sambil berpesta di bar. Walau sempat diremehkan rekan-rekannya, ia tetap konsisten pada pendiriannya sehingga akhirnya ia justru dihormati teman-temannya, kesukaanya mendengar musik gospel juga aneh di kalangan pemain yang lain ia sangat mengidolakan penyanyi gospel Brasil, Aline Baros. Kakà suka dengan kepribadiannya yang saleh. Semua rekan-rekannyanya sama sekali tidak mengetahui Aline Baros karena mereka mungkin lebih memilih musik bertipe rock, dan lain-lain. Hal ini pulalah yang dulu membuat hubungan Kakà dan Andriy Shevchenko sangat dekat, Shevchenko juga seorang pribadi religius sehingga Kakà merasa begitu dekat dengannya, tetapi hubungan itu harus terputus setelah Shevchenko pindah ke Chelsea musim 2006, tetapi Kakà kadang-kadang masih menyempatkan diri menghubungi Shevchenko. Kakà sangat menyukai warna putih yang melambangkan kesucian serta ketulusan. Kakà sangat suka berdoa, bahkan ia sering mengajak rekan-rekannya turut berdoa. Kakà termasuk seorang penggila mobil Ferrari, ia suka dengan modelnya yang sporty dan elegan. Kakà juga mengidolakan aktor Tom Hanks.
 ## Statistik karier
-!rowspan="2"|Klub
-!rowspan="2"|Musim
-!colspan="3"|Liga
-!colspan="2"|Piala nasional
-!colspan="2"|Kontinental
-!colspan="2"|Lainnya
-!colspan="2"|Total
 !Divisi!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!
-!colspan="2"|Total
 !59!!23!!21!!7!!5!!0!!40!!17!!125!!47
-!colspan="2"|Total
 !85!!23!!10!!1!!24!!5!!1!!0!!120!!29
 - Serie A: 2003–04
 - Piala Super Italia: 2004

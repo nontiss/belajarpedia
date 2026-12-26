@@ -11,9 +11,6 @@ Dalam mitologi yang populer di masyarakat Ponorogo, Desa Sumoroto konon merupaka
 Kauman adalah kecamatan di Ponorogo yang berada di barat. Wilayahnya berupa dataran rendah yang didominasi oleh lahan persawahan. Kauman dilintasi jalur penghubung Ponorogo-Wonogiri-Solo dan jaraknya kurang dari 10 km dari pusat kabupaten. Desa paling timur dari Kauman adalah Pengkol yang berbatasan langsung dengan Kecamatan Ponorogo. Wilayah Kauman dahulu lebih luas, tetapi 5 desa di wilayah selatan bergabung dengan Kecamatan Jambon yang baru dimekarkan tahun 1995. Batas wilayah Kauman adalah sebagai berikut: Pada zaman Belanda juga dibangun jalur kereta api Ponorogo–Badegan dengan salah satu stasiunnya yaitu Sumoroto. Pasca kemerdekaan, Ponorogo mengalami berbagai gejolak seperti Agresi Militer Belanda dan Pemberontakan PKI 1948. Tokoh sentral PKI saat itu yaitu Musso diketahui tertembak ketika bersembunyi di dekat sumur warga Desa Semanding.
 Sumoroto yang awalnya berupa kabupaten sekarang turun status menjadi distrik atau kawedanan di bawah Kabupaten Ponorogo, sedangkan Ponorogo berada di bawah Karesidenan Madiun. Sumoroto membawahi kecamatan di barat Sungai Sekayu yang terdiri dari Kauman, Sukorejo, Badegan, dan Sampung. Kondisi ini bertahan sampai awal kemerdekaan, tetapi di tahun-tahun selanjutnya sistem kawedanan dihapus sehingga kecamatan berada langsung di bawah kabupaten. Selanjutnya berdasarkan Peraturan Pemerintah No. 37 Tahun 1995, 5 desa di selatan Kecamatan Kauman bergabung dengan 7 desa dari Kecamatan Badegan untuk membentuk kecamatan baru bernama Jambon.
 Desa dan dukuh di Kauman yakni sebagai berikut:
-! style="width:1%; text-align=center" | No.
-! style="width:8%" | Nama Desa
-! style="width:25%" | Nama Dusun / Dukuh / Lingkungan
 ! class="unsortable" style="width:5%"|Ref
 - Puskesmas Kauman
 - Puskesmas Ngrandu

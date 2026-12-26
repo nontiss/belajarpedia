@@ -21,8 +21,6 @@ Meningitis dapat timbul akibat beberapa penyebab non-infeksi: penyebaran kanker 
 ! Glukosa
 ! Protein
 ! Sell
-! style="text-align: left;"| Bakteri akut
-! style="text-align: left;" | Viral akut
 ## Pemeriksaan darah dan pencitraan
 Apabila seseorang dicurigai mengalami meningitis, pemeriksaan darah dilakukan untuk melihat adanya peradangan (misalnya C-reactive protein, perhitungan darah lengkap), serta kultur darah.
 Pemeriksaan yang paling penting untuk mengidentifikasikan atau menyingkirkan adanya meningitis adalah analisis likuor serebrospinalis melalui punksi lumbal (LP, spinal tap). Namun, punksi lumbal tidak dianjurkan bila terdapat massa di dalam otak (tumor atau abses) atau tekanan intrakranial (TIK) yang meningkat, karena bisa menyebabkan herniasi otak. Bila seseorang berisiko karena adanya massa di dalam otak atau peningkataan TIK (cedera kepala baru, gangguan sistem kekebalan tubuh yang sudah diketahui, tanda neurologis lokal, atau bukti peningkatan TIK berdasarkan pemeriksaan), CT scan atau MRI dianjurkan sebelum dilakukan punksi lumbal. Hal ini terjadi pada 45% kasus pada dewasa.

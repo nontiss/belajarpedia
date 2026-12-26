@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-26T09:33:47.594800+00:00",
-  "updated_at": "2026-12-26T10:01:20.005776+00:00",
+  "updated_at": "2026-12-26T10:19:52.321729+00:00",
   "batch": 8,
   "b2_prefix": "published/dataset-1000-8/",
   "target": 1000,
@@ -475,11 +475,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 11447398,
+  "articles_total_bytes": 11445461,
   "dataset": {
     "path": "dataset/batch8/dataset.jsonl",
-    "bytes": 11358976,
-    "sha256": "f203e0a3176e4b1e183c367bcd9309083c2b23e79551603be4f834ab136b7c70",
+    "bytes": 11356954,
+    "sha256": "a6babcb23d45c4bc2e4b93941d65d1b0d11d287b861aae85dc24fa3a2d56a4b2",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -1786,10 +1786,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Brain",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 48979,
-      "sha256": "9bc7d77d0a69debca0c4c0b75d18679200c28f901af772c085a43341a32b3a98",
-      "chars": 48603,
-      "words": 7415
+      "bytes": 48713,
+      "sha256": "f8a1469ae184e51ecb92ee543e19ac7ee37a9717c6331279264d6ff4f5cbda5b",
+      "chars": 48337,
+      "words": 7386
     },
     {
       "slug": "byzantium",
@@ -3418,10 +3418,10 @@
       "source_url": "https://id.wikibooks.org/wiki/Pembenahan_Transportasi_Jakarta/Transportasi_Kota_Jakarta",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikibuku Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 21362,
-      "sha256": "4d0c942cd090f1bc643240a1be0de66756bd4ceaaf954ff0fe2a81a246b1f418",
-      "chars": 20749,
-      "words": 2728
+      "bytes": 21316,
+      "sha256": "0034f3801dbb0925c933c4d9aef77a69e0e2944015f6acf2c1af0eb7b897e1b9",
+      "chars": 20703,
+      "words": 2727
     },
     {
       "slug": "pembenahan-transportasi-jakarta-penataan-tata-ruang",
@@ -6238,10 +6238,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Institusi_Smithsonian",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 11005,
-      "sha256": "b064da2b72d09e24170fcbcb4ae146c607ba2861c4fd1fbb672b992740effbb8",
-      "chars": 10480,
-      "words": 1383
+      "bytes": 10787,
+      "sha256": "e80f8aae8b58d8b9a3b499b4169e768615f729c076e1208fa5fe8dfd5b705fb3",
+      "chars": 10262,
+      "words": 1364
     },
     {
       "slug": "kamar-mandi",
@@ -8098,10 +8098,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Buddha_yang_Belum_Selesai",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5503,
-      "sha256": "7933009a51aa58663a3d33661850fcac5bc1ca87b056508932b08d4985c2a1c1",
-      "chars": 5032,
-      "words": 676
+      "bytes": 5454,
+      "sha256": "719d49d61ee350421d524aceb3980c6b1dcc592d6cf2cc8f0c2450bf903792dc",
+      "chars": 4983,
+      "words": 671
     },
     {
       "slug": "proteksi-katodik",
@@ -8854,10 +8854,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Lewis_Hamilton",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 65452,
-      "sha256": "aee99702544069aebe7de8eabd0eb7d63015e5cccffdba1e012a72a1272c327d",
-      "chars": 64877,
-      "words": 9093
+      "bytes": 64310,
+      "sha256": "b04eccb8d60d24f750a000f7befc35c599a91b6ef7d57e860af769b2046e19ab",
+      "chars": 63739,
+      "words": 8944
     },
     {
       "slug": "roger-meddows-taylor",
@@ -10066,10 +10066,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Unicode",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 6547,
-      "sha256": "58b8dd057107db81337969f5f251bd302169553bac3c955d5397509d4db25eee",
-      "chars": 6135,
-      "words": 496
+      "bytes": 6308,
+      "sha256": "a3beec71a2794c44f79f757ed317a2a477787bef76eac86ec6688eccbdb9513d",
+      "chars": 5896,
+      "words": 495
     },
     {
       "slug": "propaganda",

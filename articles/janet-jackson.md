@@ -58,11 +58,8 @@ Memuncak di No 1 di Billboard 200, album ini disertifikasi Platinum enam kali li
 ## AmfAR Cinema Against AIDS Gala
 ## AOL Television Awards
 ## ASCAP's Pop Penghargaan musiks
-! scope="row"|1994
 ## ASCAP's Rhythm and Soul Awards
-! scope="row"|2002
 ## Behind the Bench Awards
-! scope="row"|2004
 ## BET Awards
 ## BET J Virtual Awards
 ## Billboard Magazine Tahun-End Number One Awards

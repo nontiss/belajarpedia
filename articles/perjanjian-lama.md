@@ -22,25 +22,10 @@ Talmud (komentari Yahudi tentang kitab suci) dalam Baba Batra 14b menyajikan sua
 Kitab-kitab yang diperdebatkan, yang termasuk dalam suatu kanon namun tidak terdapat dalam yang lainnya, sering kali disebut apokrifa Alkitab, suatu istilah yang kadang-kadang digunakan secara khusus untuk mendeskripsikan kitab-kitab dalam kanon Ortodoks dan Katolik yang tidak ada dalam Naskah Masorah Yahudi dan kebanyakan Alkitab Protestan modern.
 Kalangan Katolik, mengikuti Kanon Trente (1546), mendeskripsikan kitab-kitab ini sebagai deuterokanonika, sedangkan kalangan Ortodoks Yunani, mengikuti Sinode Yerusalem (1672), menggunakan nama tradisional anagignoskomena (artinya "yang harus dibaca"). Kitab-kitab tersebut terdapat dalam versi-versi Protestan historis; Alkitab Luther berbahasa Jerman menyertakan kitab-kitab tersebut, sebagaimana juga Alkitab Raja James tahun 1611 yang berbahasa Inggris.
 Sel-sel yang kosong pada tabel menunjukkan bahwa suatu kitab tidak termasuk dalam kanon tersebut.
-! rowspan="2" | Bahasa Ibrani
 Alkitab Ibrani Tanakh (24 kitab)
-! rowspan="2" | Bahasa Yunani
 Septuaginta (60 kitab)
-! colspan="3" | Bahasa Indonesia
-! rowspan="2" |Bahasa asli naskah sumber
 ! Protestan Perjanjian Lama (39 kitab)
 ! Katolik Perjanjian Lama (46 kitab)
 ! Ortodoks Timur Perjanjian Lama (51 kitab)
-! style="background:#fff;"
-! style="background:#fff;"| Hukum
-! colspan="3" style="background:#fff;" | Taurat Pentateukh
-! style="background:#fff;"
-! style="background:#fff;"
-! style="background:#fff;"| Sejarah
-! colspan="3" style="background:#fff;" | Kitab-kitab sejarah
-! style="background:#fff;"
-! style="background:#fff;" | Hikmat
-! colspan="3" style="background:#fff;" | Kitab-kitab puisi
-! style="background:#fff;"
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Perjanjian_Lama

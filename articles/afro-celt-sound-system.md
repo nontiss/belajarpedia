@@ -29,11 +29,6 @@ When Afro Celt Sound System formed in the mid-1990s during the Real World Record
 ## Other albums
 - Pod (remix album) (2004)
 - Capture (1995–2010) (2010) (compilation) No. 14 NZ
-! scope="col" style="width:2.5em;font-size:90%;"| US Dance
-! scope="row"| "Sure-As-Not"
-! scope="row"| "Whirl-Y-Reel"
-! scope="row"| "Release"
-! scope="row"| "When You're Falling"
 ## References
 ## External links
 

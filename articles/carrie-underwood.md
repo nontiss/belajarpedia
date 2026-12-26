@@ -51,7 +51,6 @@ Pada tahun 2008, Underwood memenangkan penghargaan internasionalnya yang pertama
 ## CMC Music Awards
 ## CMT Awards
 ## CMT Artists of the Year Awards
-==== CMT Music Awards
 ## CMT Online Awards
 ## Country Radio Seminar
 ## European Country Music Association Awards

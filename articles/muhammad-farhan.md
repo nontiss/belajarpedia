@@ -37,7 +37,6 @@ Ia memutuskan berhenti merokok pada tahun 2008 setelah mendengar anaknya yang in
 ! Pilkada
 ! Lembaga eksekutif
 ! Daerah pemilihan
-! colspan="2"|Partai politik
 ! Perolehan suara
 ! Hasil
 ! 2024

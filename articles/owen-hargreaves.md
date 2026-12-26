@@ -16,15 +16,6 @@ Pada tahun 2008 diketahui bahwa Hargreaves menderita masalah pada tendon patelan
 Pada tahun 2011, Manchester United tidak memperbarui kontraknya karena masalah cederanya. Spekulasi bergemuruh tentang Hargreaves pensiun karena cederanya, tetapi bertekad untuk membuktikan dirinya, ia mengunggah video YouTube tentang dirinya berlatih untuk meyakinkan klub-klub potensial tentang kebugarannya. Tekadnya untuk terus maju meski mengalami cedera kronis membuatnya mendapatkan banyak pengagum.
 Setelah pindah ke Manchester City, Hargreaves menyatakan bahwa dia merasa seperti "kelinci percobaan" selama berada di meja perawatan di Manchester United. Ia percaya bahwa masalah cederanya yang berkepanjangan disebabkan oleh perawatan revolusioner yang terpaksa ia jalani dalam upaya memecahkan masalah yang ia rasa telah diperburuk oleh suntikan tersebut. Alex Ferguson telah menolak klaim tersebut.
 ## Statistik karier
-!rowspan="2"|Klub
-!rowspan="2"|Musim
-!colspan="3"|Liga
-!colspan="2"|Piala nasional
-!colspan="2"|Piala liga
-!colspan="2"|Kontinental
-!colspan="2"|Lainnya
-!colspan="2"|Total
-!rowspan="2"
 !Divisi!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol
 - Liga Champions UEFA: 2007–08
 Individu

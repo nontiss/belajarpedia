@@ -3,15 +3,15 @@
 Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel bersih 9007 artikel untuk training AI. Halaman dataset: https://nontiss.github.io/belajarpedia/dataset.html
 
 ## Dataset
-- Batch 1: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/dataset.jsonl (15917215 byte (15.2 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/manifest.json
-- Batch 2: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch2/dataset.jsonl (14605698 byte (13.9 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch2/manifest.json
-- Batch 3: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch3/dataset.jsonl (20032178 byte (19.1 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch3/manifest.json
-- Batch 4: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch4/dataset.jsonl (14681092 byte (14.0 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch4/manifest.json
-- Batch 5: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch5/dataset.jsonl (14864091 byte (14.2 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch5/manifest.json
-- Batch 6: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch6/dataset.jsonl (13239567 byte (12.6 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch6/manifest.json
-- Batch 7: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch7/dataset.jsonl (13132983 byte (12.5 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch7/manifest.json
-- Batch 8: 1001 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch8/dataset.jsonl (11358976 byte (10.8 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch8/manifest.json
-- Batch 9: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch9/dataset.jsonl (14338932 byte (13.7 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch9/manifest.json
+- Batch 1: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/dataset.jsonl (15914487 byte (15.2 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/manifest.json
+- Batch 2: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch2/dataset.jsonl (14603711 byte (13.9 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch2/manifest.json
+- Batch 3: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch3/dataset.jsonl (20029334 byte (19.1 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch3/manifest.json
+- Batch 4: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch4/dataset.jsonl (14677377 byte (14.0 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch4/manifest.json
+- Batch 5: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch5/dataset.jsonl (14862249 byte (14.2 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch5/manifest.json
+- Batch 6: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch6/dataset.jsonl (13232997 byte (12.6 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch6/manifest.json
+- Batch 7: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch7/dataset.jsonl (13129232 byte (12.5 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch7/manifest.json
+- Batch 8: 1001 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch8/dataset.jsonl (11356954 byte (10.8 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch8/manifest.json
+- Batch 9: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch9/dataset.jsonl (14336582 byte (13.7 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch9/manifest.json
 - Artikel awal pemilik wiki: 6 artikel (halaman artikel sudah tayang; file JSONL batch berisi 9001 artikel)
 
 ## Isi per sumber dan lisensi
@@ -29,7 +29,7 @@ Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel
 
 ## Kualitas: bersih teknis vs benar fakta
 - Bersih secara teknis (seluruh korpus): markup/wikitext sisa, spam, PII/secret, teks terpotong atau rusak, dan duplikat slug/judul/isi disaring oleh gerbang cleaning dan diaudit ulang dengan pola otomatis; buktinya sha256 dan hitungan di manifest tiap batch.
-- Benar secara fakta (hanya sebesar sampel audit): dari seluruh korpus dataset, sampel sebanyak 128 artikel diperiksa (metode dan temuan per batch di dataset/audit-manifest.json; provenance lengkap 128/128, lisensi dikenal 128/128, URL sumber hidup HTTP 200 sebanyak 117). Angka ini — bukan seluruh artikel — adalah batas klaim verifikasi faktual BelajarPedia. Di luar sampel, isi dipertahankan sesuai sumber berlisensinya.
+- Benar secara fakta (hanya sebesar sampel audit): dari seluruh korpus dataset, sampel sebanyak 144 artikel diperiksa (metode dan temuan per batch di dataset/audit-manifest.json; provenance lengkap 144/144, lisensi dikenal 144/144, URL sumber hidup HTTP 200 sebanyak 119). Angka ini — bukan seluruh artikel — adalah batas klaim verifikasi faktual BelajarPedia. Di luar sampel, isi dipertahankan sesuai sumber berlisensinya.
 
 ## Cara pakai JSONL untuk training
 Satu baris JSON per artikel dengan field id, title, text, source, source_type, source_url, license, dan attribution. Field text adalah isi artikel bersih yang siap dipakai untuk training atau fine-tuning.

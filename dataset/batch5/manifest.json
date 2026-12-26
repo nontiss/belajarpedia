@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-26T09:10:37.139504+00:00",
-  "updated_at": "2026-12-26T09:46:45+00:00",
+  "updated_at": "2026-12-26T10:19:51.191857+00:00",
   "batch": 5,
   "b2_prefix": "published/dataset-1000-5/",
   "target": 1000,
@@ -438,11 +438,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 14950515,
+  "articles_total_bytes": 14948828,
   "dataset": {
     "path": "dataset/batch5/dataset.jsonl",
-    "bytes": 14864091,
-    "sha256": "fa67a40e1614e99c59aef9f5ac27ec2fd64c36ae900c9a30860ecc4ef3a93799",
+    "bytes": 14862249,
+    "sha256": "805ed3b040d0a69bbfb9dea996571e7739686a55678498c9cab3d6e2878210ba",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -2877,10 +2877,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Arizona_State_University",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 59554,
-      "sha256": "618e92ef240dc0510d585f0a0df91c76e1e219234cc082bdd38c622d11614ac0",
-      "chars": 59033,
-      "words": 9162
+      "bytes": 59455,
+      "sha256": "293026a2f1802b226715e8f7a7d83624f878ff088cf017577811f4e5731c9e1b",
+      "chars": 58934,
+      "words": 9153
     },
     {
       "slug": "astoria-oregon",
@@ -5769,10 +5769,10 @@
       "source_url": "https://id.wikipedia.org/wiki/AIDS",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 39078,
-      "sha256": "b5a9729210f45dfff6e83970ff04c5b6b11aaa86c4252c14d22bad3180a01cfa",
-      "chars": 38631,
-      "words": 5191
+      "bytes": 38563,
+      "sha256": "07a50d5eb603a4dd41639485bc67cd13718ca348e79956c727f92fcc4b5b66ba",
+      "chars": 38116,
+      "words": 5132
     },
     {
       "slug": "cynthia-maramis",
@@ -8685,10 +8685,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Gereja-Gereja_Katolik_Timur",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 32277,
-      "sha256": "4ca077153080170bd83182c797a467592facf0cc4e1536b57c54994c4771b199",
-      "chars": 31754,
-      "words": 4227
+      "bytes": 31736,
+      "sha256": "d63484fda4e86e944346cc7daeecdda1bedb6d1a1089e59a0a874fa2e553d072",
+      "chars": 31213,
+      "words": 4150
     },
     {
       "slug": "joseph-deiss",
@@ -8985,10 +8985,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Ikatan_Cendekiawan_Muslim_Indonesia",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 7093,
-      "sha256": "a4de140bb180178c569e54243e231bb8963988a83d1d0d4942d940a232354eca",
-      "chars": 6570,
-      "words": 870
+      "bytes": 7067,
+      "sha256": "3dc713b57b49fb68cefa1e6be5444a5cadd72ad8e4b65225c573552dc2cb326c",
+      "chars": 6544,
+      "words": 868
     },
     {
       "slug": "lontong-kupang",
@@ -10881,10 +10881,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Fez",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 22041,
-      "sha256": "340e169b25a1bbf191c59ceab335c75ef26051ea1fab0beb9af9d6f25015aa29",
-      "chars": 21592,
-      "words": 3073
+      "bytes": 21524,
+      "sha256": "f1d0a91ce8ca8ff1065921db69b3f3c348df58868f6d9e5b5c2d49edc6227d5e",
+      "chars": 21078,
+      "words": 3013
     },
     {
       "slug": "audit",

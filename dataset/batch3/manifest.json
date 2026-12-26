@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-26T09:03:46.355387+00:00",
-  "updated_at": "2026-12-26T09:46:45+00:00",
+  "updated_at": "2026-12-26T10:19:50.315265+00:00",
   "batch": 3,
   "b2_prefix": "published/dataset-1000-3/",
   "target": 1000,
@@ -424,11 +424,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 20074185,
+  "articles_total_bytes": 20071482,
   "dataset": {
     "path": "dataset/batch3/dataset.jsonl",
-    "bytes": 20032178,
-    "sha256": "8b21c04134916c64c0a047572374b6757b18ba53fa3bda2ca296fe0887dab98c",
+    "bytes": 20029334,
+    "sha256": "aaf3cf0c8653760ba2f7fe4375a7ae8b4e48fa19c91084a15473e7fc98644017",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -4015,10 +4015,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Afro_Celt_Sound_System",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 7291,
-      "sha256": "b754030bc1a83ad310e6cae41af4a13cda606a02dfb782233b83326db8227227",
-      "chars": 6756,
-      "words": 1118
+      "bytes": 7111,
+      "sha256": "00e7a11ffe4bedeeccca83104cd9ab37ecdcd5fbf55c0d1d75fd674a48cbc087",
+      "chars": 6576,
+      "words": 1099
     },
     {
       "slug": "anaximander",
@@ -4087,10 +4087,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Amino_acid",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 27669,
-      "sha256": "f2ae754c324cabe4739f781d9f3d9c5e0d61658d60b4a15e3ac341799f10d6d2",
-      "chars": 27143,
-      "words": 4173
+      "bytes": 27513,
+      "sha256": "20e5f8186f98fd325065b30cf49e5b767685c74bf3e341eed2fc1d45508b43fe",
+      "chars": 26987,
+      "words": 4148
     },
     {
       "slug": "ada-programming-language",
@@ -4243,10 +4243,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Aachen",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 21397,
-      "sha256": "dd60d2de8180268abafe75e874e2b2a2e80f04ee99c20a25e7aa6305c0007ac4",
-      "chars": 20992,
-      "words": 3390
+      "bytes": 21269,
+      "sha256": "2601cb2253250f8e204d78c6ee2b874c5a0909f1c52eaf22720dcf8794db51bc",
+      "chars": 20864,
+      "words": 3372
     },
     {
       "slug": "acupuncture",
@@ -4315,10 +4315,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 60570,
-      "sha256": "17a7f87a346bcb591aeb0935c1b73ce1f81b5688372f7ec837eafa715f1108e9",
-      "chars": 59968,
-      "words": 9624
+      "bytes": 59748,
+      "sha256": "9cc0af3582db047682c9352059dae4584db1ed55d520e9da5075c773fbd04b05",
+      "chars": 59146,
+      "words": 9525
     },
     {
       "slug": "art-deco",
@@ -5107,10 +5107,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Alvin_Toffler",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 5474,
-      "sha256": "66dcd10229db7a0eec35f0b7991c5d004b0fa72f46ef398215bf3577f6730182",
-      "chars": 4950,
-      "words": 793
+      "bytes": 5361,
+      "sha256": "9ebf3bdd28d16f2ad0081b83aab768c90951c2089e6a70a26e70ae5cf367f87b",
+      "chars": 4837,
+      "words": 776
     },
     {
       "slug": "the-amazing-spider-man",
@@ -5155,10 +5155,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Apiaceae",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 7798,
-      "sha256": "ebf3e51d39f67344b0dcaf5e5f92de16953023a2ef10307e03a8bcdc56c11f8a",
-      "chars": 7385,
-      "words": 1151
+      "bytes": 7468,
+      "sha256": "2bff50b7371a6b3de9e5ff99b44238053e80a4248610e0b86771bd91fcb05062",
+      "chars": 7055,
+      "words": 1116
     },
     {
       "slug": "axon",
@@ -8431,10 +8431,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Piala_Dunia_FIFA_2010",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 15175,
-      "sha256": "cae078976e521a571fad4143699b9dca2c5be886501fd2d7f4cf0006f48443ef",
-      "chars": 14697,
-      "words": 2089
+      "bytes": 14992,
+      "sha256": "f0736cde0c3a913acff5dac741aa3d48a1b0c000bd6acfd73e4a92ee445d19ab",
+      "chars": 14514,
+      "words": 2079
     },
     {
       "slug": "raam-punjabi",
@@ -9991,10 +9991,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Perguruan_tinggi",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4230,
-      "sha256": "97159f59e0ab5e46e067e592e82968bbf374167a4ca543acc0a8661dcbb31fad",
-      "chars": 3802,
-      "words": 471
+      "bytes": 4053,
+      "sha256": "995a5bab159033d6982362c85c8529e707c3309cbef4e46756f6945eb3769ba4",
+      "chars": 3625,
+      "words": 450
     },
     {
       "slug": "ringgit",
@@ -10759,10 +10759,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Lexus",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 21741,
-      "sha256": "ad797bebbc8ff4fa246fbbd6d67e69aae6b1d6378525348d11d272d15fcad2b9",
-      "chars": 21300,
-      "words": 3081
+      "bytes": 21110,
+      "sha256": "baf0be35c6482d3212466cdd2c9f37e8c5ab7bc4b524901fdb229a7d0c212f50",
+      "chars": 20669,
+      "words": 2990
     },
     {
       "slug": "jaguar-mobil",

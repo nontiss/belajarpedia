@@ -15,25 +15,12 @@ Lahir di Paramaribo, Suriname, dan ayahnya, mantan pemain dan agen bakat Johann 
 Dijuluki "Il Professore" dan "Willy Wonka", Seedorf adalah pemain yang serba bisa, pekerja keras, dan serba bisa, yang berbakat dengan kekuatan, kecepatan, stamina, dan atribut fisik yang luar biasa, yang memungkinkannya bermain di mana saja di lini tengah dan berkontribusi baik secara ofensif maupun defensif, karena kecerdasan taktisnya yang signifikan; Bahasa Indonesia: meskipun ia terutama bertugas sebagai playmaker di tengah, sepanjang kariernya ia juga ditempatkan sebagai gelandang serang, di sayap, sebagai mezzala , atau dalam peran bertahan atau box-to-box.
 Seorang gelandang kelas dunia, selain kebugaran dan karakteristik atletisnya, serta kemampuannya untuk membongkar permainan lawan dan merebut kembali penguasaan bola, ia juga merupakan pengumpan yang akurat dan penyerang bola. Seedorf juga mampu mencetak gol berkat tendangannya yang kuat dan
 akurat dari jarak jauh dengan kedua kakinya; Selain itu, ia juga merupakan eksekutor tendangan bebas yang efektif. Meskipun gaya bermainnya yang fisik, energik, dan ulet, Seedorf dianggap sebagai pemain yang berperilaku baik, dan hanya diusir wasit dua kali sepanjang kariernya. Selain kesuksesan dan keterampilan sepak bolanya, Seedorf juga dipuji atas kegigihannya sebagai pesepakbola.
-!rowspan="2"|Klub
-!rowspan="2"|Musim
-!colspan="3"|Liga
-!colspan="2"|Piala
-!colspan="2"|Kontinental
-!colspan="2"|Lainnya
-!colspan="2"|Total
 !Divisi!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol!!Tampil!!Gol
-!colspan="2"|Total
 !65!!11!!8!!0!!16!!0!!2!!0!!91!!11
-!colspan="2"|Total
 !121!!15!!9!!1!!25!!3!!4!!1!!159!!20
-!colspan="2"|Total
 !64!!8!!11!!3!!17!!3!!1!!0!!93!!14
-!colspan="2"|Total
 !300!!47!!25!!5!!100!!9!!7!!1!!432!!62
-!colspan="2"|Total
 !58!!16!!8!!0!!1!!1!!0!!0!!81!!24
-!colspan="3"|Total karier
 !640!!100!!57!!7!!159!!16!!14!!2!!890!!135
 ## Gelar
 Ajax

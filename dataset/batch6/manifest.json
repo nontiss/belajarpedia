@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-26T09:14:03.653693+00:00",
-  "updated_at": "2026-12-26T09:46:45+00:00",
+  "updated_at": "2026-12-26T10:19:51.612419+00:00",
   "batch": 6,
   "b2_prefix": "published/dataset-1000-6/",
   "target": 1000,
@@ -442,11 +442,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 13322243,
+  "articles_total_bytes": 13316080,
   "dataset": {
     "path": "dataset/batch6/dataset.jsonl",
-    "bytes": 13239567,
-    "sha256": "e5cfffcb1ae157345c39239020938807bb85f28e87876668d8f21ae4a4909d90",
+    "bytes": 13232997,
+    "sha256": "721796b5ed16b5460001975be7c23279845d40446ec0dc06c25e0588cf046003",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -2521,10 +2521,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Actinide",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 25709,
-      "sha256": "aad74ea3ca2cdedef56c5e7bde70614ceb134b1ddb98f062565fada8d27f5d9c",
-      "chars": 25251,
-      "words": 3953
+      "bytes": 24936,
+      "sha256": "97bc6cde5d60bddf0edee7cc29625c2147f4750ff388d8fd3937761faadd4f41",
+      "chars": 24478,
+      "words": 3890
     },
     {
       "slug": "anita-hill",
@@ -2701,10 +2701,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Accelerated_Graphics_Port",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 14114,
-      "sha256": "07bfb8c0f9fc869d2f5081085415554841a70b466270355c455967c772702613",
-      "chars": 13562,
-      "words": 2353
+      "bytes": 14066,
+      "sha256": "02794d25ffe0748bbbe26d2f5187bb22f49d928161a80d82dab60ecca24e2cdb",
+      "chars": 13514,
+      "words": 2343
     },
     {
       "slug": "aalen",
@@ -3529,10 +3529,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Ajanta_Caves",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 36715,
-      "sha256": "9c12d1bb514ec9ce58c5ee955b873a179abefe8b2ad2c83aa3ad25934cf2a064",
-      "chars": 36134,
-      "words": 6115
+      "bytes": 35375,
+      "sha256": "746c1b815c9004e56a81c57aa88ea776956f141a141d90b47d881411e6527f1e",
+      "chars": 34796,
+      "words": 5930
     },
     {
       "slug": "ajmer",
@@ -4717,10 +4717,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Afrodit",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 72657,
-      "sha256": "27b37fdd4533882d883786a5cbca6197ac3ec11b9e1aa17185d4a35e5c935922",
-      "chars": 72013,
-      "words": 9917
+      "bytes": 72610,
+      "sha256": "524735fa4b15f276459954013d6382a0e700bb0fdc7f42fcfb4c2c2966e2f8f4",
+      "chars": 71966,
+      "words": 9909
     },
     {
       "slug": "kastel-himeji",
@@ -4777,10 +4777,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Mania_tulip",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 11072,
-      "sha256": "625c8f6d052789845e1f3c5006433909b4cdb8d983ce99f251a801ffbd630a94",
-      "chars": 10552,
-      "words": 1467
+      "bytes": 10710,
+      "sha256": "ea27a876901aa0673ed322f5ff6cb626418923300c8c770f359f02314f0b0f22",
+      "chars": 10190,
+      "words": 1422
     },
     {
       "slug": "stasiun-bandung",
@@ -5017,10 +5017,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Barium",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 7220,
-      "sha256": "c37663697324b644b96dad6e5d81b0d514d4cdb8929bab098a1fed9cfc41db14",
-      "chars": 6794,
-      "words": 945
+      "bytes": 7079,
+      "sha256": "d505a178552a015f9b21e01c32367e59780bad70083f84f1d085d45c40a7a525",
+      "chars": 6653,
+      "words": 927
     },
     {
       "slug": "molibdenum",
@@ -5365,10 +5365,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Super_Mario_64",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 32241,
-      "sha256": "a0e157dcbc30910168c46350c20a9e6517dd0e2c9670e87e84a9c87e759556c3",
-      "chars": 31854,
-      "words": 4478
+      "bytes": 32071,
+      "sha256": "d2e3d50e5bb3118120942a54fc2406f742f68af5ff4a2bd20eb2d3ed0ef55b85",
+      "chars": 31684,
+      "words": 4454
     },
     {
       "slug": "hafnium",
@@ -6013,10 +6013,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kaká",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 18335,
-      "sha256": "f9469936a6aa4eccadcbbe1eb5b48e5b79e6ddb44f09f89ab8916fd74ec206c0",
-      "chars": 17787,
-      "words": 2600
+      "bytes": 18149,
+      "sha256": "23d0527365bc3789acb5f41576fee5aedf370d0e000c83e554397a59639776d1",
+      "chars": 17601,
+      "words": 2590
     },
     {
       "slug": "rini-soemarno",
@@ -7273,10 +7273,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Sutojayan,_Blitar",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 3684,
-      "sha256": "2dd20fa0b247ed00e2fc4436456dec8a2b2996e8a6fdc310303a97abf27cbcea",
-      "chars": 3297,
-      "words": 453
+      "bytes": 3550,
+      "sha256": "01a9ca92ca5b266979d31ca04ab17a39f223e933948cdbe776d34b62e8592223",
+      "chars": 3163,
+      "words": 434
     },
     {
       "slug": "kedewan-bojonegoro",
@@ -7309,10 +7309,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Dongko,_Trenggalek",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 3450,
-      "sha256": "34637d4c6d2334a7847ceb1a650e9f3bd195f75f865d3e7b57b2f2a4542206f2",
-      "chars": 3051,
-      "words": 412
+      "bytes": 3334,
+      "sha256": "c4bac6c620dbbea524a67321fc7325ad87113aabe44316e2fe8c4619f810ded0",
+      "chars": 2935,
+      "words": 395
     },
     {
       "slug": "trenggalek-trenggalek",
@@ -7321,10 +7321,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Trenggalek,_Trenggalek",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4482,
-      "sha256": "2a69f4a5652982ce66787818c3617445a4db867d13c456812d342d9b564bf780",
-      "chars": 4046,
-      "words": 542
+      "bytes": 4353,
+      "sha256": "ce6f418376e733b16f3bcf738aec8868ebe67ace2fd98554d6c9352478cd9d60",
+      "chars": 3917,
+      "words": 523
     },
     {
       "slug": "greenpeace",
@@ -7381,10 +7381,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Wates,_Kediri",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 3274,
-      "sha256": "7875b26e1746d1a5b72d6ceb2e6d082d9d8e4fe227227b1a82838b16a8c1aedd",
-      "chars": 2816,
-      "words": 409
+      "bytes": 3155,
+      "sha256": "d47abe7df67a0a388545d15cc981f8024f5ad30c8cdfa6938ce2bea6d8c1d8c5",
+      "chars": 2697,
+      "words": 392
     },
     {
       "slug": "rainbow-warrior",
@@ -7477,10 +7477,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Bangil,_Pasuruan",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5746,
-      "sha256": "8e59d379842d0e1c4fcdeb0f082d503f032cf113c6e29261784b3f51d2452034",
-      "chars": 5330,
-      "words": 763
+      "bytes": 5610,
+      "sha256": "80bf6506eb5d14731704e46ae89cbbb5ecf76214a2b3e574187f7457fff08e47",
+      "chars": 5194,
+      "words": 744
     },
     {
       "slug": "badegan-ponorogo",
@@ -7489,10 +7489,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Badegan,_Ponorogo",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5579,
-      "sha256": "23fbac0176064bb64b5e8c61f4afa566a4b57c8190be139d6b2a49dcb3bcf34f",
-      "chars": 5134,
-      "words": 767
+      "bytes": 5450,
+      "sha256": "fe33674b5088ecdb430805cd616aae28368d2f7c4c8719b24c51414b86550dd6",
+      "chars": 5005,
+      "words": 748
     },
     {
       "slug": "kauman-ponorogo",
@@ -7501,10 +7501,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kauman,_Ponorogo",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4535,
-      "sha256": "fa0a802d35a4826c33898c958f5c60dbfe984a531d58bd7f7259ad28f3a6e61e",
-      "chars": 4187,
-      "words": 571
+      "bytes": 4406,
+      "sha256": "fe1735df975dc8f36d86c0f4140439de16aa62aa116beaf4620934af942fa0ed",
+      "chars": 4058,
+      "words": 552
     },
     {
       "slug": "sumberasih-probolinggo",
@@ -7597,10 +7597,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Ronaldinho",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5376,
-      "sha256": "258c15e691ad9a4aadbb9e7b43200df19946df8ca4b20973d7986297b3beed5e",
-      "chars": 4936,
-      "words": 658
+      "bytes": 5100,
+      "sha256": "5a36ffad786924ac8c9db1270f4846d2981b433ea71352ab8e31c314b755ad41",
+      "chars": 4662,
+      "words": 645
     },
     {
       "slug": "sirkuit-internasional-shanghai",
@@ -7873,10 +7873,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Sewon,_Bantul",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5334,
-      "sha256": "dd044d525144bc664a9c02af5474b436caf53b08ccdf1e0563624275064884db",
-      "chars": 4892,
-      "words": 676
+      "bytes": 5257,
+      "sha256": "ee43e65f506a6582340ba2e0b12a987c2b5d7fb813bfe95c556849203306c7f7",
+      "chars": 4815,
+      "words": 666
     },
     {
       "slug": "bantargebang-bekasi",
@@ -8677,10 +8677,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Janet_Jackson",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 16445,
-      "sha256": "8d8332a7a3a9e8e6a83087443a680458cebcfcc55c078133a4f3901e6f6c3343",
-      "chars": 15917,
-      "words": 2354
+      "bytes": 16388,
+      "sha256": "4c43aeca43c620816c6a21dfc4de29153d2414d21934aa247d27eecd3161db3d",
+      "chars": 15860,
+      "words": 2348
     },
     {
       "slug": "maria-callas",
@@ -8977,10 +8977,10 @@
       "source_url": "https://id.wikipedia.org/wiki/J.K._Rowling",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 48533,
-      "sha256": "c6daaaa121ec016a72b09e88c519051f05c34f48cfafca673ef844f5ae514d28",
-      "chars": 48070,
-      "words": 6527
+      "bytes": 47959,
+      "sha256": "cc24bdd120cd63ea3d197c19b9de9659dc1971ae8a9f7b48d7cf0a16d82c68f5",
+      "chars": 47496,
+      "words": 6487
     },
     {
       "slug": "makanan-pokok",
@@ -8989,10 +8989,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Makanan_pokok",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 15772,
-      "sha256": "73b3263b3e64d0112efbcd3b062a2dd9e41c22c612d91c3e3c792ff693303f61",
-      "chars": 15348,
-      "words": 2170
+      "bytes": 15289,
+      "sha256": "73b4d82d13e85db2a6b4202628dc325d6ee41e32fe15bf1de31f4c907ed58c96",
+      "chars": 14865,
+      "words": 2106
     },
     {
       "slug": "iran-air",
@@ -9277,10 +9277,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Kelinci",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 20578,
-      "sha256": "d2337ccd6fe5044df524c4ac4c0780642e07fc739670eafb241f5d3e506e2c16",
-      "chars": 20209,
-      "words": 2786
+      "bytes": 20490,
+      "sha256": "1f84b0b8289efaa063917094ddc831676688e627671deca11175d339304e904f",
+      "chars": 20121,
+      "words": 2779
     },
     {
       "slug": "bandar-udara-internasional-ibu-kota-beijing",
@@ -9349,10 +9349,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Cubana_de_Aviacion",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 4653,
-      "sha256": "8903e283d63bd9d19226cb03f85e752d75b4ee6af6987c643ce0320686f8540c",
-      "chars": 4238,
-      "words": 572
+      "bytes": 4533,
+      "sha256": "636675fe45d1f42e820588488a81f38e12767882cb8910bab205e205a7f4e9ce",
+      "chars": 4118,
+      "words": 557
     },
     {
       "slug": "ryanair",
@@ -10105,10 +10105,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Clarence_Seedorf",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 3874,
-      "sha256": "530625fe3dc3326f6a6416d9c68b1672ff8c675c0d706d8b97f30dab13b61eca",
-      "chars": 3350,
-      "words": 434
+      "bytes": 3614,
+      "sha256": "b03c2c807ac4c23e2e33d743ce481ac258264e1f80f59f0331070f4ccc55d7c0",
+      "chars": 3090,
+      "words": 420
     },
     {
       "slug": "john-stockton",
@@ -11413,10 +11413,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Cineplex_21_Group",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 16739,
-      "sha256": "422dac0fbbba51d0da34849839412edb8ed13a909d142d9e583909bea2bfc654",
-      "chars": 16164,
-      "words": 2358
+      "bytes": 16694,
+      "sha256": "8a5314556611a1774e5b8c95459480d8530ca1f0a9874a3bd5bc68b6ff9b6961",
+      "chars": 16119,
+      "words": 2352
     },
     {
       "slug": "neville-longbottom",
@@ -12217,10 +12217,10 @@
       "source_url": "https://id.wikipedia.org/wiki/Miroslav_Klose",
       "license": "CC BY-SA 4.0",
       "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 19794,
-      "sha256": "081489643d870e0891bc7d183cab4b2f3dc962ce9f584fb9c6906e305a426fb2",
-      "chars": 19166,
-      "words": 2889
+      "bytes": 19552,
+      "sha256": "e77ad30cc1ea99dd08b04e80914d0e81b8a68c96ecc3c33458d6d82fb0d06656",
+      "chars": 18924,
+      "words": 2869
     },
     {
       "slug": "dahlan-iskan",
