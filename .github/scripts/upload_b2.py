@@ -355,6 +355,33 @@ def mode_pindah(s3, bucket):
 
 
 
+def mode_dataset(s3, bucket):
+    berkas = [
+        (Path("dataset/dataset.jsonl"), "published/dataset-1000/dataset.jsonl"),
+        (Path("dataset/manifest.json"), "published/dataset-1000/manifest.json"),
+    ]
+    for path, _kunci in berkas:
+        if not path.exists():
+            raise RuntimeError(f"File {path} tidak ditemukan di repo.")
+    total = total_bucket(s3, bucket)
+    tambahan = sum(path.stat().st_size for path, _k in berkas)
+    log(f"Total bucket saat ini: {format_bytes(total)}; tambahan dataset: {format_bytes(tambahan)}; batas aman: {format_bytes(BATAS_AMAN_BYTES)}.")
+    if not boleh_upload(total, tambahan):
+        raise RuntimeError("Melewati batas aman 9 GiB; upload dataset dibatalkan supaya tidak kena biaya.")
+    tersimpan = []
+    for path, kunci_asal in berkas:
+        kunci = kunci_unik(s3, bucket, kunci_asal)
+        upload_file(s3, bucket, kunci, path)
+        log(f"Tersimpan: {kunci} ({format_bytes(path.stat().st_size)})")
+        tersimpan.append(kunci)
+    objek = daftar_objek(s3, bucket)
+    log("Isi bucket setelah upload dataset:")
+    for o in sorted(objek, key=lambda x: x["Key"]):
+        log(f"- {o['Key']} ({format_bytes(o['Size'])})")
+    log(f"Total bucket: {format_bytes(sum(o['Size'] for o in objek))}")
+    return 0
+
+
 def main():
     mode = os.environ.get("MODE", "issue").strip().lower() or "issue"
     bucket = bucket_name()
@@ -366,6 +393,8 @@ def main():
             return mode_tes(s3, bucket)
         if mode == "pindah":
             return mode_pindah(s3, bucket)
+        if mode == "dataset":
+            return mode_dataset(s3, bucket)
         return mode_issue(s3, bucket)
     except Exception as e:
         traceback.print_exc()

@@ -63,6 +63,37 @@ git commit -m "Tambah artikel: Judul Artikel"
 git push
 ```
 
+
+## Dataset bersih 1000 artikel (batch pertama)
+
+Di samping 6 artikel awal, repo ini sekarang berisi **tepat 1000 artikel baru** yang sudah dibersihkan, dari sumber terbuka yang boleh dipakai ulang. Komposisinya:
+
+- Wikipedia Bahasa Indonesia (dump resmi Wikimedia): 760 artikel
+- Wikisource Bahasa Indonesia / buku terbuka (dump resmi Wikimedia): 140 artikel
+- Project Gutenberg / buku domain publik (per bab): 60 artikel
+- Wikibuku Bahasa Indonesia (dump resmi Wikimedia): 25 artikel
+- Wikikutip Bahasa Indonesia (dump resmi Wikimedia): 10 artikel
+- Aplikasi Wiki latihan AI milik pemilik: 5 artikel
+
+Total ditolak gerbang cleaning per sumber (tercatat di `dataset/manifest.json`): Gutenberg 26, Wikisource 864, Wikibuku 693, Wikikutip 4310, Wikipedia Indonesia 1738. Sumber yang **dilewati** karena lisensinya tidak jelas atau tidak cocok: YouTube (hanya transkrip milik sendiri/berlisensi terbuka yang boleh dipakai; batch ini tidak menemukan yang cocok), OpenStax (CC BY, PDF besar tidak diunduh di batch ini), dan website umum tanpa lisensi jelas (tidak di-scrape).
+
+### Gerbang cleaning yang terbukti jalan di semua sumber
+
+Setiap artikel melewati satu gerbang yang sama sebelum diterima: normalisasi Unicode NFKC dan spasi, buang HTML/wikitext/template/tabel/link/kategori/nav dan caption berkas, buang baris boilerplate (cookie, kebijakan privasi, iklan, lisensi Gutenberg), saring email/telepon/kartu/secret/PII, konten dewasa dan judi, buang stub/daftar/disambiguasi/tanggal, buang teks rusak dan sampah OCR, lalu buang duplikat judul, duplikat isi persis, dan near-duplicate (shingle 5 kata). Tiap artikel menyimpan provenance lengkap: `source_type`, `source_url`, lisensi, dan atribusi.
+
+### Lisensi
+
+- Wikipedia, Wikisource, Wikibuku, Wikikutip: **CC BY-SA 4.0** (atribusi tercantum di kaki tiap artikel)
+- Project Gutenberg: **domain publik**
+- Aplikasi Wiki latihan AI: **milik pemilik**
+
+### Pakai untuk training AI
+
+- `dataset/dataset.jsonl` — satu baris JSON per artikel dengan field `id`, `title`, `text`, `source`, `source_type`, `source_url`, `license`, `attribution`. Ukuran 15.916.838 byte.
+- `dataset/manifest.json` — hitungan per sumber (diterima, ditolak + alasannya, contoh artikel lolos), sha256, dan ukuran tiap artikel.
+- Salinan permanen yang sama juga tersimpan di bucket B2 `belajarpedia-data` folder `published/dataset-1000/` lewat workflow `Upload ke B2` mode `dataset`. Total bucket tetap jauh di bawah batas gratis 10GB pertama (batas aman otomatis 9 GiB).
+- Generatornya: `.github/scripts/make_wiki_1000.py` (streaming dump resmi, tidak mengunduh dump penuh ke disk).
+
 ## Struktur
 
 - `index.html` - halaman utama dengan pencarian artikel
@@ -72,3 +103,4 @@ git push
 - `uploads/` - lampiran kecil
 - `assets/` - css dan javascript
 - `build.py` - membangun halaman dari articles/*.md
+- `dataset/` - dataset.jsonl + manifest.json untuk training AI (batch 1000 artikel bersih)

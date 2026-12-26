@@ -1,0 +1,21 @@
+---
+title: Al-Qur'an/Al-Insan
+category: Buku terbuka
+summary: Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang
+tags: insan
+---
+
+Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang
+KEHIDUPAN MANUSIA MENUJU KESEMPURNAAN
+Ayat 1-31
+Proses kejadian manusia
+Ayat 1-4
+Bukankah telah datang atas manusia satu waktu dari masa, sedang dia ketika itu belum merupakan sesuatu yang dapat disebut? Sesungguhnya Kami telah menciptakan manusia dari setetes mani yang bercampur yang Kami hendak mengujinya (dengan perintah dan larangan), karena itu Kami jadikan dia mendengar dan melihat. Sesungguhnya Kami telah menunjukinya jalan yang lurus; ada yang bersyukur dan ada pula yang kafir. Sesungguhnya Kami menyediakan bagi orang-orang kafir rantai, belenggu dan neraka yang menyala-nyala.
+Balasan Allah SWT kepada orang-orang yang berbuat kebajikan dan tingkatan-tingkatan balasan-balasan itu
+Ayat 5-22
+Sesungguhnya orang-orang yang berbuat kebajikan minum dari gelas (berisi minuman) yang campurannya adalah air kafur. (yaitu) mata air (dalam surga) yang daripadanya hamba-hamba Allah minum, yang mereka dapat mengalirkannya dengan sebaik-baiknya. Mereka menunaikan nazar dan takut akan suatu hari yang azabnya merata di mana-mana. Dan mereka memberikan makanan yang disukainya kepada orang miskin, anak yatim dan orang yang ditawan. Sesungguhnya Kami memberi makanan kepadamu hanyalah untuk mengharapkan keridaan Allah, kami tidak menghendaki balasan dari kamu dan tidak pula (ucapan) terima kasih. Sesungguhnya Kami takut akan (azab) Tuhan kami pada suatu hari yang (di hari itu) orang-orang bermuka masam penuh kesulitan. Maka Tuhan memelihara mereka dari kesusahan hari itu, dan memberikan kepada mereka kejernihan (wajah) dan kegembiraan hati. Dan Dia memberi balasan kepada mereka karena kesabaran mereka (dengan) surga dan (pakaian) sutera, di dalamnya mereka duduk bertelekan di atas dipan, mereka tidak merasakan di dalamnya (teriknya) matahari dan tidak pula dingin yang bersangatan. Dan naungan (pohon-pohon surga itu) dekat di atas mereka dan buahnya dimudahkan memetiknya semudah-mudahnya. Dan diedarkan kepada mereka bejana-bejana dari perak dan piala-piala yang bening laksana kaca, (yaitu) kaca-kaca (yang terbuat) dari perak yang telah diukur mereka dengan sebaik-baiknya. Di dalam surga itu mereka diberi minum segelas (minuman) yang campurannya adalah jahe. (Yang didatangkan dari) sebuah mata air surga yang dinamakan salsabil. Dan mereka dikelilingi oleh pelayan-pelayan muda yang tetap muda. Apabila kamu melihat mereka kamu akan mengira mereka, mutiara yang bertaburan. Dan apabila kamu melihat di sana (surga), niscaya kamu akan melihat berbagai macam kenikmatan dan kerajaan yang besar. Mereka memakai pakaian sutera halus yang hijau dan sutera tebal dan dipakaikan kepada mereka gelang terbuat dari perak, dan Tuhan memberikan kepada mereka minuman yang bersih. Sesungguhnya ini adalah balasan untukmu, dan usahamu adalah disyukuri (diberi balasan).
+Tuntutan-tuntutan Allah SWT kepada Muhammad SAW
+Ayat 23-31
+Sesungguhnya Kami telah menurunkan al-Qur'an kepadamu (hai Muhammad) dengan berangsur-angsur. Maka bersabarlah kamu untuk (melaksanakan) ketetapan Tuhanmu, dan janganlah kamu ikuti orang yang berdosa dan orang yang kafir di antara mereka. Dan sebutlah nama Tuhanmu pada (waktu) pagi dan petang. Dan pada sebagian dari malam, maka sujudlah kepada-Nya dan bertasbihlah kepada-Nya pada bagian yang panjang di malam hari. Sesungguhnya mereka (orang kafir) menyukai kehidupan dunia dan mereka tidak memperdulikan kesudahan mereka, pada hari yang berat (hari akhirat). Kami telah menciptakan mereka dan menguatkan persendian tubuh mereka, apabila Kami menghendaki, Kami sungguh-sungguh mengganti (mereka) dengan orang-orang yang serupa dengan mereka. Sesungguhnya (ayat-ayat) ini adalah suatu peringatan, maka barang siapa menghendaki (kebaikan bagi dirinya) niscaya dia mengambil jalan kepada Tuhannya. Dan kamu tidak mampu (menempuh jalan itu), kecuali bila dikehendaki Allah. Sesungguhnya Allah adalah Maha Mengetahui lagi Maha Bijaksana. Dia memasukkan siapa yang dikehendaki-Nya ke dalam rahmat-Nya (surga). Dan bagi orang-orang lalim disediakan-Nya azab yang pedih.
+
+Sumber: Wikisource Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikisource.org/wiki/Al-Qur'an/Al-Insan

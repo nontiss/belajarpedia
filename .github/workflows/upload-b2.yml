@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Mode: tes, pindah, atau issue"
+        description: "Mode: tes, pindah, issue, atau dataset"
         required: true
         default: tes
         type: choice
@@ -19,6 +19,7 @@ on:
           - tes
           - pindah
           - issue
+          - dataset
       issue_number:
         description: "Nomor issue (untuk mode pindah/issue)"
         required: false
