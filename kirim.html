@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirim Artikel - Wiki Latihan AI</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Wiki Latihan AI</a>
+<nav><a href="index.html">Beranda</a><a href="kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/wiki-latihan-ai">GitHub</a></nav>
+</header>
+<main>
+<h1>Kirim Artikel</h1>
+<p class="lead">Tulis artikel tentang apa saja. Isi form ini, unduh file .md-nya, lalu upload ke folder articles di GitHub wiki ini. Artikel teks memang disimpan di repo GitHub supaya permanen dan gampang dicari.</p>
+<div class="note"><strong>File besar dan lampiran:</strong> GitHub di sini hanya untuk tampilan. File besar disimpan di penyimpanan arsip besar berkapasitas sampai 1TB per item (Internet Archive), lalu tautannya ditulis di isi artikel. Jadi artikelnya tampil di wiki ini, filenya tinggal di tempat arsip yang besar.</div>
+<form id="kirim-form">
+<label for="title">Judul artikel</label>
+<input type="text" id="title" required placeholder="Contoh: Gunung Fuji">
+<label for="category">Kategori</label>
+<input type="text" id="category" placeholder="Contoh: Alam">
+<label for="summary">Ringkasan satu kalimat</label>
+<input type="text" id="summary" placeholder="Satu kalimat pembuka artikel">
+<label for="tags">Kata kunci, pisahkan koma</label>
+<input type="text" id="tags" placeholder="alam, jepang, gunung">
+<label for="body">Isi artikel</label>
+<textarea id="body" required placeholder="Tulis artikelmu di sini. Paragraf baru dengan enter dua kali. Baris yang mulai dengan - jadi daftar."></textarea>
+<label for="files">Lampiran file besar (opsional)</label>
+<input type="file" id="files" multiple>
+<p id="files-note" class="meta"></p>
+<button type="submit">Unduh file artikel .md</button>
+</form>
+<p><a id="issue-link" class="hidden" href="#">Kirim juga lewat GitHub Issue</a></p>
+<div class="note"><strong>Langkah upload file .md ke GitHub:</strong> buka repo wiki ini, masuk folder articles, tekan Add file lalu Upload files, pilih file .md yang baru diunduh, lalu Commit. Untuk file besar, upload dulu ke arsip 1TB lalu tulis tautannya di isi artikel. Belum punya akun GitHub? Pakai tombol GitHub Issue di atas setelah file terunduh, atau minta pemilik wiki yang menerbitkannya.</div>
+<script src="assets/kirim.js"></script>
+</body>
+</html>
