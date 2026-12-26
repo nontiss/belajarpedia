@@ -1,0 +1,28 @@
+---
+title: Township (South Africa)
+category: Poverty in South Africa
+summary: In South Africa, the terms township and location usually refer to an under-developed, racially segregated urban area, from the late 19th century until the end of apartheid, which were reserved for non-whites, namely Black South Africans, Ca
+tags: poverty in south africa, townships in south africa, township, south, africa
+---
+
+In South Africa, the terms township and location usually refer to an under-developed, racially segregated urban area, from the late 19th century until the end of apartheid, which were reserved for non-whites, namely Black South Africans, Cape Coloureds and Indian South Africans. Townships were usually built on the periphery of towns and cities. The term township also has a distinct in South Africa's system of land title, which carries no racial connotations.
+Townships for non-whites were also called locations or lokasies in Afrikaans and are often still referred to as such in the smaller towns. The slang term " kasie / kasi ", a popular short version of " lokasie " is also used. Townships sometimes have large informal settlements nearby.
+## History
+## Early development
+During 1900–1950 (roughly), the majority of the black population in the major urban areas lived in hostels or servants' accommodations, these were provided by employers, and the workers were mostly single men. In the period during and following World War II, urban areas of South Africa experienced a rapid period of urbanisation as the colour bar was relaxed due to the war. Neither employers nor the government built new accommodations or homes for the influx of new residents. This led to overcrowding, and poor living conditions, contributing to high levels of crime and violence. High rents and overcrowding led to land invasions and the growth of shack settlements, which were largely ignored by the government.
+By 1950, a large portion of the urban black population lived in townships. In 1950, upwards of 100,000 people were living in townships in the Witwatersrand area; 50,000 people lived in Cato Manor in Durban; and an estimated 150,000 black and coloured people lived in townships in Cape Town.
+## Infrastructure problems
+Informal settlements that are normally self established around regulated townships are faced with several social problems. Most often, the residents of informal settlements do not own the land on which their houses are built. In effect, these houses are built illegally. Construction is informal and unregulated by the government. This results in a lack of access to basic services such as sewerage, electricity, roads, and clean water, which adversely affects the residents' quality of life. Most of the sub-stations are very unsecured to begin with so having so many additional wires coming from them is very dangerous for the people nearby and the kids playing in the area. The electricity infrastructure has not undergone upgrades because of the government's disinclination to encourage power usage by non-residents. Despite government interventions, education outcomes remain skewed, with township students continuing to under-perform. This skewed distribution is mainly attributable to higher and more rapid drop-out rates among the poor, rather than to a lack of initial access to schooling. The formerly white schools uniformly produce better results as their governing bodies are able to raise substantial private funds. These funds are used to get resources that are usually inaccessible for the rural and township schools which survive on the commitment of their teachers.
+## Gangs and violence
+Gangs are a problem in townships and children as young as 12 or 13 get initiated into local gangs. Some see violence and gangs as a way of life and a part of their culture. The weapon of choice for most is a gun and with easy accessibility anyone is able to get one. It is estimated that out of the 14 million guns in circulation, in South Africa, only four million are registered and licensed to legal gun owners.
+## Largest townships
+Largest townships in South Africa at the time of the 2011 census:
+## Legal meaning
+The legal meaning of the term "township" in South Africa differs from the popular usage and has a precise legal meaning without any racial connotations. The term is used in land titles and townships are subdivided into erfs (stands). "Township" can also mean a designated area or district, as part of a place name. For instance "Industrial Township" has been used in reference to an industrial area, e.g. "Westmead Industrial Township", in Pinetown, South Africa.
+Often a township (in the legal sense) is established and then the adjoining townships, with the same name as the original township, and with a numbered "Extension" suffix are later established. For example, the Johannesburg suburb of Bryanston has an extension called Bryanston Extension 3 .
+## Relationship with "suburb"
+In traditionally or historically white areas, the term "suburb" is used for legally defined residential townships in everyday conversation.
+A suburb's boundaries are often regarded as being the same as the (legal) township boundaries, along with its numbered extensions, and it usually shares its name with the township (with some notable exceptions, such as the Johannesburg suburb known as Rivonia, which is actually the township of Edenburg with numbered extensions called Rivonia Extensions).
+Occasionally, formerly independent towns, such as Sandton (which itself consists of numerous suburbs), are referred to as "suburbs".
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Township_%28South_Africa%29&oldid=1391029648

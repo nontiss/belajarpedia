@@ -1,0 +1,17 @@
+---
+title: Tower of Concord
+category: Ingushetia
+summary: The Tower of Concord ( ; , ) a high-rise building erected in 2013 in the center of the capital of the Republic of Ingushetia — Magas, in the form of a classic medieval Ingush tower four times enlarged.
+tags: ingushetia, magas  russia, buildings and structures in ingushetia, tower, concord
+---
+
+The Tower of Concord ( ; , ) a high-rise building erected in 2013 in the center of the capital of the Republic of Ingushetia — Magas, in the form of a classic medieval Ingush tower four times enlarged. The height of the tower reaches , making it the tallest building in Ingushetia and the tallest observation tower in the North Caucasus.
+## History
+The construction of towers in the North Caucasus originated in ancient times, which is associated with the remains of megalithic cyclopean dwellings (ca. II-I millennium BC), found on the territory of the ancient Ingush villages of Targim, Khamkhi, Egikal, Doshkhakle, Kart, and others. In the Middle Ages, a period of revival of the tower culture of the North Caucasus began, the phenomenon of which, according to researchers, mostly manifested in the mountains of Ingushetia, which was labeled by many as “the country of towers", to the extent that in 2022 the region's tourism committee announced that the Federal Service for Intellectual Property (Russia) patented the slogan "Ingushetia — Land of Towers".
+Traditionally, each Ingush clan ( teip ) built one or several tower settlements. A tower was a reliable home, protection and personification of the unity of the entire family. The Tower of Concord was conceived as a unifying symbol for the entire Ingush people.
+## Construction
+The project was implemented at the expense of the personal funds of the businessman and philanthropist . Construction began in 2012. At the same time, the norms of the ancient Ingush custom of building the tower were taken into account, according to which its construction must be completed within 365 days. Thus, the construction of the building from the foundation to the pyramidal roof ( ) was completed in 2013.
+The floor plan of the tower make it possible to hold various cultural events, scientific conferences, in particular, readings, meetings of the Council of Teips (Meḣk-Kḣel), youth forums, etc. A national-style cafe and an ethnographic museum are located on separate floors. The multifunctional monument plays an important role in the consolidation of the Ingush society, since it belongs not to one clan, as was the case many centuries ago, but to all residents of Ingushetia. At an altitude of 85 meters the towers has an observation deck made of super-resistant glass, from which a panorama of the city of Magas and the surrounding area opens up. To get to the observation deck, one is required to walk more than a kilometer along a spiral ramp since there is no elevator.
+An underground restaurant, a small shopping center and a parking lot on the square by the tower are set to be built. According to architect Sergei Tkachenko, the possibility of constructing another high-rise building of a different style with functional premises (toilets, elevator) close to the tower with a high-rise passage between the two buildings is being considered.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tower_of_Concord&oldid=1329965484

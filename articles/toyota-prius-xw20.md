@@ -1,0 +1,49 @@
+---
+title: Toyota Prius (XW20)
+category: Toyota Prius
+summary: The Toyota Prius is a full series-parallel hybrid electric compact car developed and manufactured by the Toyota Motor Corporation. The second generation Prius had been completely redesigned with a kammback profile.
+tags: toyota prius, cars introduced in 2003, front-wheel-drive vehicles, toyota, prius
+---
+
+The Toyota Prius is a full series-parallel hybrid electric compact car developed and manufactured by the Toyota Motor Corporation. The second generation Prius had been completely redesigned with a kammback profile. The XW20 series represented the second generation of the Toyota Prius, replacing its XW10 predecessor. The United States Environmental Protection Agency (EPA) and California Air Resources Board (CARB) rated the Prius as among the cleanest vehicles sold in the United States based on smog forming and toxic emissions in 2008. Toyota sold about 1,192,000 units of the second generation Prius worldwide.
+## Development
+In 1999, Toyota began development on a second generation Prius under chief engineer Shigeyuki Hori. In 2001, Hiroshi Okamoto's exterior design was approved and frozen for production. In 2003, the Prius was completely redesigned as a compact liftback, with redistributed mechanical and interior space significantly increasing rear-seat legroom and luggage room. The 2004 Prius is even more environmentally-friendly than the 1997–2003 model (according to the EPA), and is longer than the previous version. Its more aerodynamic Kammback body balances length and wind resistance resulting in a drag coefficient ( C d ) of 0.26.
+The Prius uses an all-electric A/C compressor for cooling, an industry first, and also adds an electric power steering system to further minimize engine belt-driven engine accessories. Combined with a smaller and lighter NiMH battery, the XW20 is more powerful and more efficient than the XW10. In the U.S., the battery pack of the 2004 Prius is warranted for or 8 years. The warranty for hybrid components in California and the seven Northeastern states that have adopted the stricter California emission control standards is or 10 years.
+## Battery
+The second generation Prius makes use of a 201.6-volt NiMH battery composed of 28 modules, where each module is made of six individual 1.2-volt 6.5 Ah Prismatic NiMH cells. The 28 modules are connected in series to produce a total energy storage capacity of 1.310 kWh (201.6 volts × 6.5 Ah). The battery control computers keep the state of charge (SoC) between approximately 40% and 80% (shallow cycling), where the average SoC hovers around 60 percent, allowing about 400 Wh of useful energy storage to capture energy from regenerative braking and to release it back into the hybrid drive-train through Motor-generator 1 and Motor-generator 2 in the power split device. The shallow cycling enables the hybrid battery to last tens of thousands of cycles, which translates into decades of use and in many cases more than of operation. The computer controlled charging and discharging of the battery enhances its cycle life, calendar life, and thermal control performance. Passive battery cooling and heating is accomplished through the metal case of the battery assembly pack, while a forced air cooling system with a blower motor and ducting system enables active cooling of the HV battery.
+It is classified as a SULEV (Super Ultra Low Emissions Vehicle) and is certified by California Air Resources Board as an "Advanced Technology Partial Zero Emission Vehicle" (AT-PZEV).
+From 2005 to 2009, the second generation Prius had been built by FAW-Toyota in the city of Changchun for the Chinese market. It was reported that a total of 2,152 Prius were sold in 2006 and 414 in 2007. The relatively low sales was blamed on high price, about higher than the equivalent in Japan or the U.S., caused by high duties on imported parts. In early March 2008, Toyota cut the price of Prius by up to eight percent or to ( ). It was thought that the sales dropped as a result of both a lack of acceptance and increased competition, from Honda as well as from local manufacturers.
+Toyota's design and development efforts paid off during the 2005 European Car of the Year competition where the Prius won ahead of the Citroën C4 and the Ford Focus. The Prius and the Nissan Leaf are the only cars using drivewheel electric motors to have won this competition, where the usual winners are mainstream hatchbacks and sedans/saloons from major European manufacturers.
+## Research plug-ins
+From 2006 to 2009, Toyota tested 126 Prius models in the U.S., Japan and Europe that had the NiMH battery replaced with a lithium-ion battery pack.
+In July 2007, Toyota received both Japanese and American governmental approval to begin testing plug-in hybrid models using a modified NiMH battery on public roads. The first plug-in Prius in America went to South Carolina. Researchers at the Advanced Power and Energy Program at the University of California, Irvine, and the Institute of Transportation Studies at the University of California, Berkeley, began testing two specially made Priuses and analyzing driver behavior, study air quality and energy use.
+## Model year changes
+In late 2005 (for the 2006 model year), Toyota introduced some minor cosmetic changes for the XW20, such as a slightly updated front-end, revised instruments, and repositioned rear seats. Other changes comprised a higher-resolution liquid crystal display, as well as new optional features such as a backup camera, advanced air bags and an upgraded audio system with an auxiliary input.
+In 2006 (2007 US model year) the Prius added side-curtain air bags (standard on all models). A Touring Edition was introduced, with an elongated and larger rear spoiler as well as larger, sharper-pointed, seven-spoke, 16", magnesium wheels with plastic hubcap covers to protect them from scratches when parking against the curb. The Touring Edition also comes with a firmer, European-style, tuned suspension, standard high-intensity-discharge (HID) headlights, and integrated (non-HID) fog lights.
+In 2005, Toyota had to fix a software glitch that caused the Prius' engine to enter "limp" mode with electric-only operation, following 68 stall complaints in the U.S. out of 160,000 worldwide sales. In June 2006, Toyota also recalled about 170,000 Prius models from 2004 to 2006 due to a faulty intermediate shaft and sliding yoke in the power steering system.
+In May 2009, Toyota announced a production extension of the XW20 Prius primarily for fleet sales in Japan, available in a single EX grade. The EX featured the same basic equipment as the G and S grades previously sold in the Japanese market, but equipment such as hubcaps and front fog lights were made optional to reduce the base price, while colour options were reduced to Black, Silver Metallic, and Super White II, all with a body-coloured front grille and grey interior.
+US National Highway Traffic Safety Administration (NHTSA) crash testing of the 2004 US model year Prius yielded a five-star driver and four-star passenger rating in the frontal-collision test (out of five stars). Side crash results were four out of five stars for both front and rear seats. The car scored four out of five stars in rollover testing.
+US Insurance Institute for Highway Safety crash tests scored the Prius Good overall in frontal collisions and Good overall in side-impact collisions in models equipped with side airbags. A Poor score was given to models without side airbags. Side curtain and torso airbags became standard on 2007 American models.
+## Official government fuel consumption data
+## United States
+In the U.S., the Environmental Protection Agency (EPA) test results must be posted on new vehicle windows, and are the only fuel consumption figures that can be advertised. EPA testing procedures for all vehicles were revised in 2007 in an attempt to better match what the average driver would achieve.
+The following data is taken from the EPA figures for the Prius: city driving, highway driving, combined.
+## United Kingdom
+The official UK fuel consumption data, provided by the Department for Transport, rates the Prius as: urban, extra urban and combined.
+## Air pollution
+In the United States the EPA measures a vehicle's air-borne pollution based on hydrocarbons, nitrogen oxides, carbon monoxide, particulate matter and formaldehyde before assigning them a score. In most states the XW20 Prius is rated Tier II Bin 3. CARB also does its own emission scoring, the XW20 Prius meets AT-PZEV certification in California and states that adopted CARB emission rules.
+The second generation Prius tied with the MINI Cooper D as the fourth least -emitting vehicles at 104 g/km, behind the Ford Fiesta Econetic at 98 g/km and the tied Volkswagen Polo 1.4 TDI/SEAT Ibiza 1.4 TDI at 99 g/km. It is the least -emitting gasoline powered car (the Ford and the Polo/Ibiza run on diesel).
+## Awards
+- 2004 Motor Trend Car of the Year.
+- 2004 International Engine of the Year 2004.
+- 2004 "Best Engineered Vehicle for 2004" by SAE's Automotive Engineering International magazine.
+- 2005 European Car of the Year.
+- 2006 EnerGuide Award (Midsize).
+- 2006 Intellichoice Best Overall Value of the Year, Midsize.
+- 2007 Intellichoice "Best in Class Winner": best retained value, lowest fuel, lowest operating costs, lowest ownership costs.
+- 2007 Swiss government named Toyota Prius the world's greenest car in a draft study of over 6,000 cars.
+- 2008 "Green Engine of the Year" from International Engine of the Year Awards.
+- 2008 JD Power and Associates "Most Dependable Compact Car", and again in 2009
+- ABC News Top 10 Innovations of the Decade.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Toyota_Prius_%28XW20%29&oldid=1393342877

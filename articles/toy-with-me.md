@@ -1,0 +1,27 @@
+---
+title: Toy with Me
+category: 2026 albums
+summary: Toy with Me is the seventh studio album by the American singer-songwriter Meghan Trainor. It was released on April 24, 2026, by Epic Records.
+tags: 2026 albums, albums produced by steve mac, albums produced by mike sabath
+---
+
+Toy with Me is the seventh studio album by the American singer-songwriter Meghan Trainor. It was released on April 24, 2026, by Epic Records. Toy with Me is a pop record with influences of doo-wop; its message centers on confidence, self-image, and public perception, with the lyrics incorporating internet slang, pop culture references, and romantic innuendo.
+Trainor was scheduled to embark on a thirty-three-show concert tour in support of Toy with Me , which was canceled in April 2026. The album was supported by two singles, "Still Don't Care" and "Shimmer". Critics believed it lacked innovation and compared the material to the work of other artists, but they praised its aesthetics and found the album catchy. Toy with Me underperformed commercially reaching number 198 on the US Billboard 200 and number 53 in Australia. Its deluxe edition was released three days after the standard album.
+## Background and theme
+Trainor released her sixth studio album, Timeless , in 2024. It debuted at number 27 on the US Billboard 200, though, the album spent only two weeks on the charts in the United Kingdom and the United States,
+While working on Toy with Me , Trainor said that she wanted the album to open with a song that would make listeners "feel unstoppable", describing it as the beginning of a new chapter in her artistic and personal life. Regarding the album's title, Toy with Me , Trainor explained that it continues her tradition of naming projects with the letter "T" that references her family name; she stated that the album's concept was influenced by her experiences with her children, aiming to evoke feelings of childhood comfort and simplicity. She described wanting listeners to feel "safe" and able to "dance and be happy" while listening. She also noted that the album's theme was shaped in part by negative attention she had received online.
+## Composition
+Co-written by Meghan Trainor, and Jenesaispop Its lyrics frequently concentrate on the themes of authenticity, empowerment, and individual freedom. They draw on internet slang and pop culture references while discussing confidence, self-image, and contain romantic or sexual innuendos.
+Trainor noted that the theme of "Get In Girl" is self worth. According to The Manila Times , the song "centers on moving on from unsatisfying relationships". Sydney Brasil of Exclaim! believed the song is a "Galentine's Day anthem", since it is centered on encouraging a friend to leave an unhealthy relationship with a "bum ass man". "Still Don't Care" was described by Trainor as her "most honest and fearless" track. Trainor's mother, brother, and sister-in-law offered background vocals for the song. She also revealed the album's cover art and pre-order. On February 13, 2026, "Get In Girl" was released. Trainor released its Phillip R Lopez–directed music video on April 1, featuring South African-American actress Sasha Pieterse. Prior to the album's release, Trainor started to tease a song titled "Shimmer". On April 18, she released a teaser for the album, sharing its track list. Directed by American choreographer Charm La'Donna, Trainor's long-time collaborator, and filmed in Simi Valley, the music video for "Shimmer" was unveiled on the same day as Toy with Me s release. The deluxe edition was released on April 27, featuring four additional tracks: "Just Wanna Cry", "Receipts", "Theme Song", and "Heels".
+## Tour
+On the same day of the album's announcement, Trainor revealed plans for a supporting concert tour of 33 shows, titled the Get In Girl Tour. It was scheduled to commence on June 12, 2026, at Pine Knob Music Theatre in Clarkston, Michigan, supported by Swedish duo Icona Pop. The tour would have included stops in major cities such as New York, Chicago, and Boston, before concluding on August 15, with a final performance at Kia Forum in Los Angeles. However, it was canceled on April 16, due to Trainor's desire to prioritize family commitments. She wrote on social media: "Balancing the release of a new album, preparing for a nationwide tour, and welcoming our new baby girl to our growing family of five has just been more than I can take on right now, and I need to be home and present for each and all of them at this time."
+## Critical reception
+AllMusic's Matt Collar wrote that Toy with Me continues Trainor's tendency to blend multiple pop styles while retaining the upbeat and self-empowered tone associated with her earlier work. He highlighted the 1960s orchestral soul influences ("Get In Girl"), retro-inspired sounds ("Chef's Kiss", "Pink Cadillac", and "Princess"), and a stylistic shift in the album ("Hush" and "Shimmer").
+## Commercial performance
+Toy with Me debuted at number 53 in Australia and number 198 on the US Billboard 200 chart. In the United Kingdom, it entered at number 40 on the UK Albums Sales component chart.
+## Credits and personnel
+Credits are adapted from the liner notes and Tidal.
+! scope="row"| UK Albums Sales (OCC)
+## Release history
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Toy_with_Me&oldid=1393219762

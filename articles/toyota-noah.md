@@ -1,0 +1,33 @@
+---
+title: Toyota Noah
+category: Toyota vehicles
+summary: The is a minivan with two rear sliding doors built by Toyota and sold mainly in Asian countries. It is positioned below the Alphard, and above the Sienta.
+tags: toyota vehicles, cars introduced in 2001, 2010s cars, toyota
+---
+
+The is a minivan with two rear sliding doors built by Toyota and sold mainly in Asian countries. It is positioned below the Alphard, and above the Sienta. The Noah was also positioned below the Estima until the latter was discontinued in 2019.
+Being a front-wheel drive-based vehicle, it replaces the rear-wheel drive-based TownAce/LiteAce Noah, while retaining the "R" model code series and generation numbering. In contrast with its predecessor, the Noah features rear sliding doors on both sides.
+The twin version of the Noah is named the . It is marketed as the sportier version of the Noah, featuring split-type headlights and clear taillight lens, a styling trait that would later be shared with the larger Vellfire. For the third generation, another twin version was also available, named the . It was marketed as the more luxurious version of the Noah, sported a different grille design and more upmarket interior. Starting with the fourth generation, the Noah is also rebadged and sold by Suzuki as the fourth-generation , replacing the previous Landy model, which from 2007 until 2022 had been based on the Nissan Serena. Since the fourth generation, all variants have exceeded the width limit, which made it classified as a "class three" vehicle.
+For the first three generations, the Noah is based on the same platform as the Ipsum, with improvements and upgrades throughout its successive generations while retaining most of the rear floor panel. Since the fourth-generation model, the Noah adopted the TNGA platform.
+The Noah was once exclusive to Toyota Corolla Store Japanese dealerships, the Voxy to Netz Store, and the Esquire to Toyopet Store. On 1 May 2020, the Noah, Voxy and Esquire became available at all Toyota dealership sales channels in Japan (Toyota Store, Toyopet Store, Corolla Store and Netz). The Esquire was later discontinued in December 2021. The model is equipped with the H∞ TEMS suspension.
+In July 2002, Toyota introduced the Voxy: the Z "Kirameki" features chrome plating on the front grille. At the same time, the Noah added a new grade: the X Navi Special Edition.
+The Welcab variant was added in December 2003.
+The facelifted model was released in August 2004. Normally a seven-seater, five-seater versions with flexible rear seating called the Noah YY and Voxy Trans-X was added at the same time. The first generation was discontinued in June 2007.
+## Second generation (R70; 2007)
+The second-generation Noah and Voxy were released in June 2007. A number of variants were available. The Voxy line started with the X, followed by the sporty Z and ZS, which received a more aggressive looking front bumper, with a larger spoiler and with an additional air intake, as well as alloy wheels. There was also an XL Edition and the top V model, as well as a two-row, five-seater version of the base X called the Trans-X.
+The facelifted model was released in April 2010, with redesigned front and rear lamps and bumpers. In June 2010, a car customizing division G Sport released a lowered, sporty version with a customized look for both Noah and Voxy models, called the G Sports (G's). This also had different bumpers and a large, chromed grille. Previously both models are unveiled at the 2010 Tokyo Auto Salon along with introduction of the G Sports nameplate.
+The second generation was discontinued in January 2014. For 2007 models on Japanese models only, G-BOOK, a subscription telematics service was available as an option.
+## Indonesia
+In Indonesia, the facelifted second-generation Noah was launched on 11 December 2012 as the Toyota NAV1 , which filled the gap between the Kijang Innova and the Alphard. The NAV1 name is a portmanteau of Navigation One . Production of the NAV1 began in January 2013 with CKD-assembled at Sugity Creatives, a subsidiary of Toyota Auto Body in Bekasi, West Java. It was available in two grade levels, G and V. The engine used is the 2.0-litre 3ZR-FAE four-cylinder petrol unit mated with a continuously variable transmission. In 2014, the V Limited grade was added.
+After the NAV1 was discontinued in January 2017 due to declining sales, it was replaced by the facelifted third-generation Voxy in August of the same year, which is imported from Japan. A total of 4,483 NAV1s were sold.
+## Third generation (R80; 2014)
+The third-generation Noah and Voxy were introduced on 20 January 2014. For the first time, an engine start-stop system was used to improve fuel economy. It was also the first Toyota minivan to have one-touch sliding doors. The monthly sales target was set at 3,400 units for Noah, which was sold at Toyota Corolla Store dealership chain and 4,600 units for Voxy sold at Netz Store dealerships.
+At the time of launch, the Noah was offered with three grades: X "V Package", X, and Si. While the Voxy was offered with three grades: X "C Package", V, and ZS. All models availables in 4WD and FWD.
+On 29 October 2014, the luxury-oriented variant, the Esquire was unveiled, which was marketed as a more luxurious version of the Noah. It was offered with 2 grades: Xi and Gi. Both petrol and hybrid versions are available for each trim level. The petrol variant offers front-wheel and all-wheel drive options. The hybrid version is only available in front-wheel drive. it is sold through Toyota and Toyopet dealers.
+The lower grade levels of the third-generation Noah (without the "aero body" package, which came standard for the Voxy and Esquire) maximized its exterior dimensions within Japanese dimension regulations by increasing its length by to . By adopting a newly developed low-floor platform, the overall height of the third-generation model is reduced by compared to the previous model, while the interior height is increased by to . The Noah/Voxy/Esquire also received Toyota's T-Connect services.
+The Noah/Voxy/Esquire received a facelift on 3 July 2017 with changes to the lights, hood, bumper and the front fender. It was discontinued in late 2021.
+## Indonesia
+The facelifted third-generation Voxy was launched in Indonesia on 10 August 2017. Unlike the preceding NAV1, which was assembled locally, the Voxy was imported from Japan. Export to Indonesia began in July 2017. It was only offered in one grade equivalent to the Japanese ZS grade.
+## Fourth generation (R90; 2022)
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Toyota_Noah&oldid=1393341289
