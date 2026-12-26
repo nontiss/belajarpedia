@@ -1,0 +1,22 @@
+---
+title: Unisex
+category: Androgyny
+summary: Unisex is an adjective indicating something is not sex-specific, i.e. is suitable for any type of sex. The term can also mean sex blindness or gender neutral.
+tags: androgyny, gender equality, sexuality and society, unisex
+---
+
+Unisex is an adjective indicating something is not sex-specific, i.e. is suitable for any type of sex. The term can also mean sex blindness or gender neutral.
+The term 'unisex' was coined in the 1960s and was used fairly informally. The combining prefix uni- is from Latin unus , meaning one or single . However, 'unisex' seems to have been influenced by words such as united and universal , in which uni- takes the related sense shared . Unisex then means shared by sexes .
+## Examples
+Hair stylists and beauty salons that serve all genders are often referred to as unisex. This is also typical of other services and products that traditionally separated by sex, such as clothing shops or beauty products had traditionally separated.
+Public toilets are commonly sex segregated, but if that is not the case, they are referred to as unisex public toilets.
+Unisex clothing includes garments like T-shirts; versions of other garments may be tailored for the different fits depending on one's sex, such as jeans.
+The sharing of a pool or recreational facility by swimmers and others of various sexes is commonly referred to as mixed bathing. When a school admits students of various sexes, it may be called coeducational or a mixed-sex school.
+## Unisex gender-neutral style
+Unisex fashion first appeared in the 1960s. People of all ages were copying the style of popular musicians or pop culture. The uniforms in Star Trek were androgynous, neither feminine nor masculine. At the time, "unisex" primarily meant girls and women had more masculine clothing, while having men's clothing be feminine was not prevalent. The theme of "Space Age" with simple graphic patterns and synthetic fabrics were prominent as the trend started on Paris runways. Pierre Cardin, Andre Courreges, and Paco Rabanne were the brains behind designing the "Space Age" theme for clothing. These clothes had no gender associations in history.
+Sexlessness is also a form of expression for the concept of gender ambiguity. One example is English singer David Bowie who introduced the style of glam rock into the world with his signature look. Bowie’s signature looks respectively include:
+- A spikey mullet
+## Social constructs around unisex
+One example of social constructs around clothing is how cosmetics such as heels, dresses, and jewels are associated with femininity. Jewelry, generally associated with femininity, is now commonly worn by men in the present. Scholars note that garments that are traditionally associated with men have become more commonly worn by women, while clothing that is traditionally associated with women is less commonly adopted by men. These trends may reflect broader societal norms about gender, which may affect what is seen as acceptable attire for individuals based on their perceived or assigned gender. Unisex apparel is primarily a merge of men's and women's fashion, which is often described as concentrating on the individual's freedom and comfort. Research examined how these uniform policies affect students whose gender identity or expression does not align with their uniform categories. However, these differences may result from different factors in the design of clothing, such as skirts or formal attire that may limit movement or the perception of whether that particular activity is more "suitable" for a certain gender. The study suggests that uniform policies may have an impact on the activity patterns, though results may vary. The study found that the participants surveyed prioritized comfort and supported inclusive attire options, with ninety-one percent of students who were surveyed agreeing with the idea of gender-neutral clothing. The findings may be pointing towards gender-neutral clothing policy that may support the perceptions of fairness and reduce gender-based limitations. The researchers suggest that gender-neutral clothing policies can influence both social and psychological aspects of the school environment, which may provide students with more flexible clothing choices and potentially support their health.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Unisex
