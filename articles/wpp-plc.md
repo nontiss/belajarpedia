@@ -1,0 +1,20 @@
+---
+title: WPP plc
+category: Perusahaan Britania Raya
+summary: WPP plc adalah sebuah perusahaan induk multinasional asal Britania Raya yang berbisnis di bidang komunikasi, periklanan, hubungan masyarakat, teknologi, dan perdagangan. Perusahaan ini berkantor pusat di London, Inggris.
+tags: perusahaan britania raya
+---
+
+WPP plc adalah sebuah perusahaan induk multinasional asal Britania Raya yang berbisnis di bidang komunikasi, periklanan, hubungan masyarakat, teknologi, dan perdagangan. Perusahaan ini berkantor pusat di London, Inggris. Hingga tahun 2019, WPP dianggap sebagai perusahaan periklanan terbesar di dunia. WPP plc memiliki sejumlah anak usaha, yang bergerak di bidang periklanan, hubungan masyarakat, media, dan jaringan riset pasar, seperti AKQA, BCW, Essence Global, Finsbury, Grey, GroupM, Hill+Knowlton Strategies, Kantar Group, Mindshare, Ogilvy, Wavemaker, Wunderman Thompson, dan VMLY&R. Perusahaan ini merupakan salah satu dari empat agen periklanan terbesar di dunia, selain Publicis, Interpublic Group of Companies, dan Omnicom. WPP melantai di Bursa Saham London dan sahamnya merupakan salah satu komponen dari Indeks FTSE 100. Perusahaan ini juga melantai di Bursa Saham New York.
+Pada tanggal 14 April 2018, Martin Sorrell resmi pensiun setelah 33 tahun bekerja di perusahaan ini. Roberto Quarta saat ini merupakan chairman perusahaan ini. Sementara Mark Read saat ini menjadi CEO WPP.
+## Sejarah
+Perusahaan ini didirikan dengan nama Wire and Plastic Products plc untuk memproduksi keranjang belanja pada tahun 1971. Pada tahun 1985, Martin Sorrell yang sedang mencari sebuah perusahaan publik untuk menjadi sarana membangun sebuah penyedia jasa pemasaran global pun membeli mayoritas saham perusahaan ini.
+Selama tahun 1986, WPP menjadi induk dari Picquotware, sebuah produsen teko dan kendi asal Northampton. Pada bulan November 1987, kebakaran menghancurkan pabrik dan aktivitas produksi di Northampton dan aktivitas produksi pun dipindah ke Burntwood di Staffordshire. Pada tanggal 25 November 2004, WPP menutup pabrik di Burntwood dan berhenti memproduksi Picquotware. Semua aset Picquotware lalu dijual pada tanggal 14 Desember 2004.
+Pada dekade 1980-an, WPP mulai mengakuisisi sejumlah perusahaan. Selama beberapa tahun kemudian, WPP rutin mengakuisisi lusinan perusahaan setiap tahunnya. Pada tahun yang sama (1987), perusahaan ini mengakuisisi J. Walter Thompson (yang meliputi JWT, Hill & Knowlton, dan MRB Group) dengan harga $566 juta. Pada tahun 1989, WPP resmi mengakuisisi Ogilvy Group dengan harga $864 juta. Akuisisi tersebut pun menjadikan WPP sebagai perusahaan periklanan dengan pendapatan dan penjualan terbesar di dunia, mengalahkan Omnicom Group dan Interpublic. Pada bulan Oktober 2008, WPP resmi mengakuisisi perusahaan riset pasar Taylor Nelson Sofres dengan harga £1,6 miliar. Selama tahun 2009, WPP mengurangi jumlah pegawainya menjadi hanya sekitar 14.000 orang, atau hanya 12,3% dari jumlah pegawainya dulu, sebagai respon terhadap krisis ekonomi 2008.
+Pada bulan Juni 2012, WPP setuju untuk mengakuisisi agen pemasaran digital AKQA dengan harga US$540 juta. Pada bulan November 2015, WPP setuju untuk mengakuisisi mayoritas saham Essence, sebuah agen digital global.
+Pada bulan November 2016, WPP mengumumkan bahwa mereka akan mengakuisisi PEP, LLC, sebuah perusahaan pengadaan dan manajemen proyek yang mengawasi promosi pemasaran untuk klien di Amerika Serikat.
+Sejumlah anak usaha WPP menggunakan Microsoft Windows, sehingga cukup parah terdampak oleh serangan dunia maya di Ukraina 2017, yang mana selama sepuluh hari, komputer sejumlah stafnya hanya dapat digunakan untuk mengakses webmail.
+WPP lalu menggabungkan Burson-Marsteller dengan Cohn & Wolfe untuk membentuk BCW (Burson Cohn & Wolfe) pada bulan Februari 2018.
+Pada bulan April 2018, Martin Sorrell pensiun setelah 33 tahun bekerja di perusahaan ini, pasca adanya tuduhan kelalaian pribadi dan penyalahgunaan aset perusahaan. Namun Sorrell membantah tuduhan tersebut. ditunjuk sebagai CEO perusahaan ini.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/WPP_plc

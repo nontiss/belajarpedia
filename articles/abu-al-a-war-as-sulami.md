@@ -1,0 +1,21 @@
+---
+title: Abu al-A'war as-Sulami
+category: Laksamana
+summary: Abu al-A'war Amr bin Sufyan bin Abdu Syams as-Sulami ( ), yang diidentifikasi sebagai Abulathar atau Aboubacharos ( ) dalam sumber-sumber Bizantium (fl.
+tags: laksamana, jenderal kekhalifahan umayyah, gubernur umayyah di yordania, sulami
+---
+
+Abu al-A'war Amr bin Sufyan bin Abdu Syams as-Sulami ( ), yang diidentifikasi sebagai Abulathar atau Aboubacharos ( ) dalam sumber-sumber Bizantium (fl. 629–669), adalah seorang laksamana dan jenderal Arab yang bertugas dalam pasukan para khalifah Rasyidun Abu Bakr (r. 632–634), Umar (r. 634–644), dan Utsman (r. 644–656). Ia menolak Khalifah Rasyidun keempat, Ali (r. 656–661), dan sebaliknya beralih mendukung Khalifah Umayyah Mu'awiyah I (r. 661–680).
+Ia adalah salah satu anggota terakhir Bani Sulaim yang menonjol sebelum memeluk Islam. Sebelumnya, ia memerangi Nabi Muhammad dalam Perang Hunain pada tahun 630. Setelah masuk Islam, ia ikut serta dalam penaklukan Suriah pada tahun 630-an dan bertempur dalam Pertempuran Yarmuk. Kemudian, ia memimpin angkatan laut Arab dalam berbagai kampanye melawan Bizantium di Mediterania Timur, termasuk kemenangan besar Muslim dalam Pertempuran Tiang Kapal pada tahun 654. Pasukannya juga bertanggung jawab atas penghancuran Kolosus Rodos. Dari masa Fitnah Pertama hingga ia menghilang dari catatan sejarah pada tahun 660-an, Abu al-A'war melayani Mu'awiyah dalam berbagai kapasitas, termasuk sebagai komandan dan negosiator dalam Pertempuran Shiffin, agen Amr ibn al-Ash di Mesir, administrator pajak di Palestina, dan gubernur Yordania. Jabatan terakhir ini telah diembannya sejak masa pemerintahan Utsman.
+## Kehidupan Awal dan Karier
+Nama asli Abu al-A'war adalah Amr. Ayahnya, Sufyan bin Abdu Syams, adalah kepala suku dari klan Dzakwan yang berpengaruh dalam Bani Sulaim, sebuah suku Arab nomaden yang mendominasi wilayah Harra di bagian utara-tengah Hijaz (sekarang Arab Saudi) dan memiliki hubungan erat dengan Madinah dan Mekah. Ibu dan neneknya berasal dari suku Quraisy di Mekah. Ayahnya, Sufyan, memimpin pasukan Bani Sulaim dalam perang melawan Muhammad dan umat Muslim awal pada Perang Khandaq pada tahun 627 M.
+Meskipun sebagian besar anggota Bani Sulaim memeluk Islam pada tahun 629, Abu al-A'war tetap bersekutu dengan pemimpin Quraisy, Abu Sufyan, dan ikut memerangi kaum Muslim dalam Perang Hunain pada tahun yang sama. Ia akhirnya masuk Islam, meskipun statusnya sebagai ṣaḥāba (sahabat Nabi) masih menjadi perdebatan di kalangan ulama Muslim. Bahkan, sarjana Islam terkemuka Muhammad al-Bukhari tidak menyebutkan Abu al-A'war dalam daftar sahabat Nabi.
+## Kampanye Melawan Bizantium
+Abu al-A'war kemungkinan merupakan bagian dari pasukan Yazid ibn Abi Sufyan yang dikirim oleh Khalifah Abu Bakr untuk menaklukkan Suriah Bizantium. Ia memimpin satu detasemen dalam Pertempuran Yarmuk, di mana Bizantium dikalahkan dan sebagian besar wilayah Suriah dianeksasi oleh Kekhalifahan Rasyidun. Hubungannya dengan Yazid dan ayahnya, Abu Sufyan, memperkuat kesetiaannya terhadap klan Umayyah sepanjang kariernya.
+Di bawah arahan Mu'awiyah ibn Abi Sufyan selaku saudara Yazid dan gubernur Suriah, Abu al-A'war dan Wahb bin Umair memimpin serangan ke kota Bizantium Amorion pada tahun 644. Ini menandai dimulainya kampanye strategis dan perampasan Muslim ke Anatolia Bizantium.
+## Layanan untuk Mu'awiyah
+Selama Fitnah Pertama setelah pembunuhan Utsman, Abu al-A'war bertugas sebagai salah satu jenderal Mu'awiyah dalam pertempuran melawan Khalifah Ali. Ia memimpin kontingen Bani Sulaim dalam Pertempuran Shiffin pada tahun 657. Setelah pertempuran, ia menjadi salah satu wakil Mu'awiyah dalam negosiasi penyelesaian dengan Ali dan menyiapkan rancangan awal untuk konferensi suksesi khalifah di Adhruh. Pada tahun 658/59, Mu'awiyah mengonfirmasi Abu al-A'war sebagai gubernur Yordania.
+## Warisan
+Atas jasanya kepada Mu'awiyah, para sejarawan Muslim abad pertengahan menganggap Abu al-A'war sebagai salah satu letnan senior Mu'awiyah dan bagian dari biṭāna (lingkaran dalam) Mu'awiyah. Ia menghilang dari catatan sejarah sebelum akhir pemerintahan Mu'awiyah pada tahun 680.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Abu_al-A'war_as-Sulami

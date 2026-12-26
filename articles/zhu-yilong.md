@@ -1,0 +1,31 @@
+---
+title: Zhu Yilong
+category: Pemeran laki-laki Tiongkok abad ke-21
+summary: Zhu Yilong ( , ) adalah seorang aktor asal Tiongkok. Ia pertama kali meraih pengakuan melalui serial televisi seperti Guardian (2018), The Story of Minglan (2018), Reunion: The Sound of the Providence (2020), dan The Rebel (2021).
+tags: pemeran laki-laki tiongkok abad ke-21, pemeran film laki-laki tiongkok, pemeran televisi laki-laki tiongkok, yilong
+---
+
+Zhu Yilong ( , ) adalah seorang aktor asal Tiongkok. Ia pertama kali meraih pengakuan melalui serial televisi seperti Guardian (2018), The Story of Minglan (2018), Reunion: The Sound of the Providence (2020), dan The Rebel (2021). Zhu dikenal luas berkat perannya sebagai Mo Sanmei dalam film drama Lighting Up the Stars (2022), yang membuatnya meraih penghargaan Aktor Terbaik di Penghargaan Golden Rooster ke-35 dan Penghargaan Hundred Flowers ke-37. Ia kemudian membintangi sejumlah film terkenal, termasuk Lost in the Stars (2022) dan Only the River Flows (2023), yang terakhir tayang perdana di Festival Film Cannes 2023.
+Sejak 2019, Zhu menjadi Duta Global Tiongkok pertama untuk World Wildlife Fund, dan aktif dalam kampanye yang bertujuan meningkatkan kesadaran publik mengenai perlindungan spesies terancam punah serta pentingnya menjaga keanekaragaman hayati.
+## Kehidupan awal
+Zhu Yilong lahir di Wuhan, Provinsi Hubei. Ia lulus dari Akademi Film Beijing dengan gelar sarjana dalam bidang seni pertunjukan pada 2010.
+## Karier
+## 2009–2016: Awal karier di Oriental Feiyun
+Pada 2008, Zhu memulai debutnya dalam film televisi Zai Sheng Yuan sebagai seorang pembunuh bayaran. Ia kemudian tampil dalam sejumlah film televisi pada tahun-tahun berikutnya, seperti The Snatched Bride , Blood-Colored Deep Mansion , Curse of the Blood Jade , dan Terror Eyes .
+Salah satu peran pentingnya pada masa awal karier adalah sebagai Zhu Changxun dalam seri film Da Ming Pin Fei ; serta sebagai Jenderal Junshi dalam Legend of the Daming Palace . Ia juga memerankan seorang pahlawan nasional dalam drama perang Fanjingshan Story , serta menjadi pemeran utama pria dalam film wuxia Ci Fei dan film komedi romantis Love Retake .
+Pada 2014, Zhu mulai mendapat perhatian publik melalui perannya dalam drama romantis berlatar sejarah Love Three Lives , yang membuatnya meraih penghargaan "Aktor Paling Dinantikan" pada ajang Asian Influence Awards Oriental Ceremony. Pada 2015, ia semakin dikenal setelah memerankan Ying Ji dalam drama sejarah populer The Legend of Mi Yue .
+Pada 2016, Zhu membintangi drama wuxia The Shaw Eleven Lang , yang diadaptasi dari novel karya Gu Long. Ia berperan sebagai antagonis utama, Lian Chengbi. Penampilannya membuatnya meraih penghargaan Aktor Pendukung Terbaik pada ajang TVS Award Ceremony. Pada tahun yang sama, Zhu kembali membintangi adaptasi novel Gu Long lainnya dengan memerankan tokoh utama dalam Border Town Prodigal . Ia mendapat ulasan positif atas aktingnya dan popularitasnya meningkat pesat setelah itu.
+## 2017–2019: Popularitas meningkat
+Pada 2017, Zhu beradu akting dengan Ady An dalam drama komedi romantis Royal Sister Returns . Pada tahun yang sama, ia tampil bersama Aaron Kwok dan Zhao Liying dalam film triler spionase Eternal Wave .
+Pada 2018, Zhu membintangi drama web fiksi ilmiah misteri Guardian , di mana ia memerankan tiga karakter. Serial ini kemudian berkembang menjadi tontonan kultus di dunia maya, yang mendorong lonjakan popularitas Zhu. Ia meraih penghargaan Aktor Populer pada ajang Weibo Movie Awards Ceremony 2018. Forbes China memasukkannya dalam daftar 30 Under 30 Asia 2018, yang berisi 30 tokoh berpengaruh di bawah usia 30 tahun yang memiliki dampak besar di bidang masing-masing. Ia kemudian membintangi drama sejarah The Story of Minglan yang diproduksi oleh Daylight Entertainment. Zhu mendapat ulasan positif atas perannya sebagai bangsawan kaya yang menjadi cinta pertama tokoh utama perempuan, dan dinominasikan sebagai Aktor Pendukung Terbaik pada Penghargaan Magnolia berkat penampilannya.
+## 2020–sekarang: Terobosan melalui Zhu Studio
+Pada 2020, Zhu memerankan Wu Xie dalam drama web bertema perburuan makam Reunion: The Sound of the Providence , yang diadaptasi dari seri Daomu Biji . Zhu juga menyumbangkan suara dalam tiga lagu tema drama tersebut. Serial ini menduduki puncak indeks iQiyi saat penayangan perdana dan mendapat ulasan positif. Zhu dipuji atas penggambarannya sebagai Wu Xie. Ia kemudian membintangi drama romantis modern To Dear Myself bersama Liu Shishi. Pada April, ia mulai syuting drama spionase The Rebel . Ia menempati peringkat ke-12 dalam daftar Forbes 100 Selebritas Tiongkok versi Forbes China.
+Pada 2021, Zhu Yilong membintangi drama Republik The Rebel yang mendapat pujian kritis, dan meraih penghargaan Tencent White Paper Award sebagai Aktor Drama Televisi Terbaik. Pada tahun yang sama, ia juga menandatangani kontrak untuk membintangi film independen tentang industri pemakaman di Tiongkok, produksi berbasis Wuhan berjudul Lighting Up The Stars . Film ini mengisahkan seorang mantan narapidana yang bekerja sebagai pengurus jenazah dan kemudian bertemu dengan seorang gadis yatim piatu yang mengubah hidupnya. Pada akhir 2021, Zhu Yilong membintangi film bencana Cloudy Mountain serta film penghormatan terhadap situasi epidemi di Wuhan, Embrace Again —keduanya berhasil meraih total pendapatan box office hampir 1,4 miliar RMB.
+Pada musim semi 2022, Zhu Yilong menandatangani kontrak untuk membintangi film triler misteri Lost in the Stars . Pada musim panas 2022, Lighting Up The Stars menembus angka 1,7 miliar RMB di box office domestik, dan mencatat sejarah dalam kategori Film Keluarga Musim Panas di Tiongkok. Pada musim panas yang sama, Zhu Yilong ditunjuk sebagai duta Festival Film Penghargaan Hundred Flowers di Wuhan, di mana ia meraih penghargaan Aktor Terbaik. Ia juga memenangkan penghargaan Aktor Terbaik pada Festival Film Changchun 2022 berkat penampilannya dalam Embrace Again , serta meraih penghargaan Aktor Terbaik Penghargaan Golden Rooster melalui perannya dalam Lighting Up the Stars .
+## Serial televisi
+## Film pendek
+## Film televisi
+## Diskografi
+## Penghargaan
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Zhu_Yilong

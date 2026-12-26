@@ -1,0 +1,16 @@
+---
+title: Irina Sidorkova
+category: Pembalap mobil Rusia
+summary: Irina Antonovna Sidorkova ( ; ), juga dikenal sebagai Ira Sidorkova , adalah seorang pembalap wanita dari Rusia. Dia saat ini berkompetisi di Seri W.
+tags: pembalap mobil rusia, pembalap mobil wanita, pembalap seri w, irina, sidorkova
+---
+
+Irina Antonovna Sidorkova ( ; ), juga dikenal sebagai Ira Sidorkova , adalah seorang pembalap wanita dari Rusia. Dia saat ini berkompetisi di Seri W.
+## Biografi
+Sidorkova mulai bermain karting pada usia enam tahun, terinspirasi untuk balapan oleh film Cars . Setelah berkompetisi di seluruh Rusia Utara dan Baltik dengan sukses - termasuk kejuaraan Estonia pada tahun 2012 - ia pindah ke reli pada usia 11 tahun dan balap mobil tur melalui Seri Balap Sirkuit Rusia pada usia 13 tahun, kedua peluang tersebut datang melalui Volkswagen. Setelah memenangkan gelar kelas Junior Nasional pada tahun 2018, SMP Racing mengundang Sidorkova untuk mengikuti babak final Kejuaraan Zona Eropa Utara Formula 4 di mana ia finis ketiga belas di ketiga perlombaan. Tim SMP Racing membawanya pada tahun 2019, dan dia akan mengikuti baik seri Formula 4 Rusia dan Spanyol, finis ke-6 di seri pertama dan ke-18 di seri terakhir.
+Sidorkova mendaftar untuk Seri W untuk musim 2020, kejuaraan Formula 3 untuk pembalap wanita. Dia lulus tes evaluasi, menjadi pembalap termuda yang melakukannya. Sidorkova ditetapkan untuk mengikuti kejuaraan 2020 sebelum dibatalkan sebagai tanggapan terhadap pandemi COVID-19. Sebuah seri 10 acara eSports diadakan di iRacing sebagai gantinya, dengan Sidorkova menempati posisi ketiga dalam kejuaraan. Dia kembali ke Seri Balap Sirkuit Rusia untuk mengisi musim kosongnya, dan menempati urutan kesembilan secara keseluruhan di kelas Touring-Light dengan kemenangan di Sirkuit NRING.
+2021 akan melihat Sidorkova melakukan debutnya di Seri W. Dia memulai tahun balap di Kejuaraan Asia F3 untuk Evans GP sebagai persiapan, di mana dia gagal mencetak poin dan finis ke-22 dari 26 peserta. Namun dia akan mencetak podium Seri W pertamanya hanya dalam penampilan keduanya, di Red Bull Ring di Austria. Namun, sisa musim terbukti tidak teratur untuk Sidorkova, karena ia hanya mencetak poin sekali lagi dan melewatkan putaran Sirkuit Spa-Francorchamps setelah dinyatakan positif COVID-19. Musimnya terganggu lagi pada bulan Oktober, dengan Sidorkova ditolak Visa Amerika Serikat dan dengan demikian duduk di akhir musim di Circuit of the Americas. Dia akhirnya selesai posisi ke-9 di klasemen.
+Pada November 2021, Sidorkova diundang untuk ambil bagian dalam tes FIA Formula 3 satu hari di Sirkuit Nevers Magny-Cours, bersama sesama pembalap Seri W Nerea Martí dan pembalap Iron Dames Maya Weug dan Doriane Pin.
+Sidorkova ditetapkan untuk kembali ke Seri W untuk 2022, tetapi pembatasan ditempatkan pada pembalap Rusia dalam menanggapi invasi Rusia ke Ukraina memaksanya keluar "sampai pemberitahuan lebih lanjut." Sidorkova jadi kena sanksi oleh Amerika Serikat dan Uni Eropa bersama Daniil Kvyat dan Nikita Mazepin. Karena konflik tersebut, ia tidak ambil bagian dalam acara apa pun pada tahun itu dan kembali ke Seri Balap Sirkuit Rusia, finis di urutan ketiga dalam kategori Super Production dengan satu kemenangan.
+
+Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Irina_Sidorkova
