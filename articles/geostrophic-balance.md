@@ -1,0 +1,43 @@
+---
+title: Geostrophic balance
+category: Geophysical fluid dynamics
+summary: Geostrophic balance ( ), also known as geostrophic equilibrium or geostrophy , is an exact balance between the Coriolis force and the pressure gradient force.
+tags: geophysical fluid dynamics, atmospheric dynamics, ocean currents, geostrophic, balance
+---
+
+Geostrophic balance ( ), also known as geostrophic equilibrium or geostrophy , is an exact balance between the Coriolis force and the pressure gradient force. In atmospheric science, the geostrophic wind is the theoretical wind that would result from this balance. A geostrophic current is an oceanic current in which the pressure gradient force is balanced by the Coriolis effect. The direction of geostrophic flow is parallel to the isobars (lines of constant pressure at a given height), with the high pressure to the right of the flow in the Northern Hemisphere, and the high pressure to the left in the Southern Hemisphere. The concept is familiar from weather maps, whose isobars show the direction of geostrophic winds.
+This balance seldom holds exactly in nature. The true wind almost always differs from the geostrophic wind due to other forces such as friction from the ground. Thus, the actual wind would equal the geostrophic wind only if there were no friction (e.g. above the atmospheric boundary layer) and the isobars were perfectly straight. The geostrophic wind merely reflects the horizontal pressure gradient as the driving force of atmospheric motion, while the actual near-surface wind requires the synergistic modulation of multiple factors including the frictional force, vertical atmospheric stratification and thermal wind. As a result, the ratio between actual wind speed and geostrophic wind speed, and the wind direction angle difference between the actual wind and the geostrophic wind vary significantly with environmental conditions. Despite this, much of the atmosphere outside the tropics is close to geostrophic flow much of the time and it is a valuable first approximation.
+The principle of geostrophic balance is useful to oceanographers because it allows them to infer ocean currents from measurements of the sea surface height (by combined satellite altimetry and gravimetry) or from vertical profiles of seawater density taken by ships or autonomous buoys. The major currents of the world's oceans including the Gulf Stream, the Kuroshio Current, the Agulhas Current, and the Antarctic Circumpolar Current, are approximately in geostrophic balance and examples of geostrophic currents.
+Geostrophic flows may be barotropic or baroclinic. Geostrophic flow in air or water is a zero-frequency inertial wave.
+## Origin
+A useful heuristic is to imagine air starting from rest, experiencing a force directed from areas of high pressure toward areas of low pressure, called the pressure gradient force. If the air began to move in response to that force, however, the Coriolis force would deflect it, to the right of the motion in the Northern Hemisphere or to the left in the Southern Hemisphere. As the air accelerated, the deflection would increase until the Coriolis force's strength and direction balanced the pressure gradient force, a state called geostrophic balance. At this point, the flow is no longer moving from high to low pressure, but instead moves along isobars. Geostrophic balance helps to explain why, in the Northern Hemisphere, low-pressure systems (or cyclones ) spin counterclockwise and high-pressure systems (or anticyclones ) spin clockwise, and the opposite in the Southern Hemisphere.
+## Geostrophic currents
+Flow of ocean water is also largely geostrophic. Just as multiple weather balloons that measure pressure as a function of height in the atmosphere are used to map the atmospheric pressure field and infer the geostrophic wind, measurements of density as a function of depth in the ocean are used to infer geostrophic currents. Satellite altimeters are also used to measure sea surface height anomaly, which permits a calculation of the geostrophic current at the surface.
+Seawater naturally tends to move from a region of high pressure (or high sea level) to a region of low pressure (or low sea level). The force pushing the water towards the low pressure region is called the pressure gradient force. In a geostrophic flow, instead of water moving from a region of high pressure (or high sea level) to a region of low pressure (or low sea level), it moves along the lines of equal pressure (isobars). That occurs because the Earth rotates. The rotation of the Earth results in a "force" being felt by the water moving from the high to the low, known as a Coriolis force. The Coriolis force acts at right angles to the flow, and when it balances the pressure gradient force, the resulting flow is known as geostrophic.
+As mentioned, the direction of flow is with the high pressure to the right of the flow in the Northern Hemisphere, and the high pressure to the left in the Southern Hemisphere. The direction of the flow depends on the hemisphere, because the direction of the Coriolis force is opposite in the different hemispheres.
+## Limitations of the geostrophic approximation
+The effect of friction, between the air and the land, breaks the geostrophic balance. Friction slows the flow, lessening the effect of the Coriolis force. As a result, the pressure gradient force has a greater effect and the air still moves from high pressure to low pressure, though with great deflection. This explains why high-pressure system winds radiate out from the center of the system, while low-pressure systems have winds that spiral inwards.
+The geostrophic wind neglects frictional effects, which is usually a good approximation for the synoptic scale instantaneous flow in the midlatitude mid-troposphere. Although ageostrophic terms are relatively small, they are essential for the time evolution of the flow and in particular are necessary for the growth and decay of storms. Quasigeostrophic and semigeostrophic theory are used to model flows in the atmosphere more widely. These theories allow for a divergence to take place and for weather systems to then develop.
+## Formulation
+The geostrophic equations are a simplified form of the Navier–Stokes equations in a rotating reference frame. In particular, it is assumed that there is no acceleration (steady-state), no viscosity, and that the pressure is hydrostatic. The resulting balance is :
+where is the Coriolis parameter, is the density, is the pressure and are the velocities in the -directions respectively.
+One special property of the geostrophic equations is that they satisfy the incompressible version of the continuity equation. That is:
+## Derivation
+Newton's second law can be written as follows if only the pressure gradient, gravity, and friction act on an air parcel, where bold symbols are vectors:
+Here U is the velocity field of the air, Ω is the angular velocity vector of the planet, ρ is the density of the air, p is the air pressure, F r is the friction, g is the acceleration vector due to gravity and is the material derivative.
+Locally this can be expanded in Cartesian coordinates, with a positive u representing an eastward direction and a positive v representing a northward direction. Neglecting friction and vertical motion, as justified by the Taylor–Proudman theorem, we have:
+With the Coriolis parameter (approximately , varying with latitude).
+Assuming geostrophic balance, the system is stationary and the first two equations become:
+By substituting using the third equation above, we have:
+with z the geopotential height of the constant pressure surface, satisfying
+Further simplify those formulae above:
+This leads us to the following result for the geostrophic wind components:
+The validity of this approximation depends on the local Rossby number. It is invalid at the equator, because f is equal to zero there, and therefore generally not used in the tropics.
+Other variants of the equation are possible; for example, the geostrophic wind vector can be expressed in terms of the gradient of the geopotential Φ on a surface of constant pressure:
+## Rotating waves of zero frequency
+The equations governing a linear, rotating shallow water wave are:
+The assumption of steady-state ( no net acceleration ) is:
+Alternatively, we can assume a wave-like, periodic, dependence in time:
+In this case, if we set , we have reverted to the geostrophic equations above. Thus a geostrophic current can be thought of as a rotating shallow water wave with a frequency of zero.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Geostrophic_balance
