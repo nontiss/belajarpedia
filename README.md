@@ -67,7 +67,7 @@ git push
 ## Dataset dan kualitas
 
 <!-- STATS-AUTO:START -->
-**10.386 artikel terbit** — 10.386 artikel dataset JSONL dari 12 batch
+**17.396 artikel terbit** — 17.396 artikel dataset JSONL dari 19 batch
 Angka di blok ini dihitung otomatis oleh `build.py` dari folder `articles/` dan `dataset/manifest.json` tiap batch pada build yang sama dengan sitemap live, beranda, dan halaman dataset — jadi selalu cocok. Jangan edit manual di antara penanda STATS-AUTO.
 
 Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
@@ -83,20 +83,28 @@ Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
 - Batch 10: 875 artikel, JSONL 10901026 byte (10.4 MiB), sha256 847518b1f686…
 - Batch 11: 838 artikel, JSONL 10075395 byte (9.6 MiB), sha256 d2ceea25bf58…
 - Batch 12: 796 artikel, JSONL 8349443 byte (8.0 MiB), sha256 2ef79bc513a6…
+- Batch 13: 1.000 artikel, JSONL 15980583 byte (15.2 MiB), sha256 398b5d0185c2…
+- Batch 14: 1.000 artikel, JSONL 25311227 byte (24.1 MiB), sha256 3fcbc9e30c19…
+- Batch 15: 1.010 artikel, JSONL 22396323 byte (21.4 MiB), sha256 26db6fbd9f3c…
+- Batch 16: 1.000 artikel, JSONL 17967503 byte (17.1 MiB), sha256 dff6ecb1240b…
+- Batch 17: 1.000 artikel, JSONL 20580662 byte (19.6 MiB), sha256 0ed9bcc7cce2…
+- Batch 18: 1.000 artikel, JSONL 9669653 byte (9.2 MiB), sha256 7686479812d1…
+- Batch 19: 1.000 artikel, JSONL 8680171 byte (8.3 MiB), sha256 9ec7fbb7cdd1…
 
 Komposisi per sumber (gabungan semua batch):
-- Wikipedia Bahasa Indonesia: 7.615 artikel
-- Wikipedia Inggris: 1.668 artikel
+- Wikipedia Bahasa Indonesia: 7.825 artikel
+- Wikipedia Inggris: 5.123 artikel
+- Wikisource Inggris / buku terbuka: 3.474 artikel
 - Project Gutenberg (domain publik): 505 artikel
 - Wikibuku Indonesia: 287 artikel
-- Wikisource Inggris / buku terbuka: 139 artikel
 - Wikivoyage Indonesia: 69 artikel
 - Wikibooks Inggris: 59 artikel
 - Wikikutip Indonesia: 32 artikel
 - Aplikasi Wiki latihan AI milik pemilik: 11 artikel
+- bundle10: 10 artikel
 - kirim_publik: 1 artikel
 
-Total ukuran dataset JSONL semua batch: 136888869 byte (130.5 MiB).
+Total ukuran dataset JSONL semua batch: 257474991 byte (245.5 MiB).
 
 ### Dua arti "bersih" — jangan dicampur
 - Bersih secara teknis (seluruh korpus): markup/wikitext sisa, spam, PII/secret, teks terpotong atau rusak, dan duplikat slug/judul/isi disaring oleh gerbang cleaning dan diaudit ulang dengan pola otomatis; buktinya sha256 dan hitungan di manifest tiap batch.
