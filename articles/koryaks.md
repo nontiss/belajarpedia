@@ -1,14 +1,14 @@
 ---
 title: Koryaks
 category: Indigenous peoples of Siberia
-summary: Koryaks ( ) are an Indigenous people of the Russian Far East who live immediately north of the Kamchatka Peninsula in Kamchatka Krai and inhabit the coastlands of the Bering Sea.
-tags: indigenous peoples of siberia, indigenous small-numbered peoples of the north  siberia and the far east, history of the kamchatka peninsula, koryaks
+summary: Koryaks are an Indigenous people of the Russian Far East who live immediately north of the Kamchatka Peninsula in Kamchatka Krai and inhabit the coastlands of the Bering Sea.
+tags: indigenous small-numbered peoples of the north siberia and the far east, history of the kamchatka peninsula, koryaks
 ---
 
-Koryaks ( ) are an Indigenous people of the Russian Far East who live immediately north of the Kamchatka Peninsula in Kamchatka Krai and inhabit the coastlands of the Bering Sea. The cultural borders of the Koryaks include Tigilsk in the south and the Anadyr basin in the north.
+Koryaks are an Indigenous people of the Russian Far East who live immediately north of the Kamchatka Peninsula in Kamchatka Krai and inhabit the coastlands of the Bering Sea. The cultural borders of the Koryaks include Tigilsk in the south and the Anadyr basin in the north.
 The Koryaks are culturally similar to the Chukchis of extreme northeast Siberia. The Koryak language and Alutor (which is often regarded as a dialect of Koryak), are linguistically close to the Chukchi language. All of these languages are members of the Chukotko-Kamchatkan language family. They are more distantly related to the Itelmens on the Kamchatka Peninsula. All of these peoples and other, unrelated minorities in and around Kamchatka are known collectively as Kamchadals.
 Neighbors of the Koryaks include the Evens to the west, the Alyutors to the south (on the isthmus of Kamchatka Peninsula), the Kerek to the east, and the Chukchi to the northeast.
-The Koryak are typically split into two groups. The coastal people are called Nemelan (or Nymylan ) meaning 'village dwellers', due to their living in villages. Their lifestyle is based on local fishing and marine mammal hunting. The inland Koryak, reindeer herders, are called Chaucu (or Chauchuven ), meaning 'rich in reindeer'. They are more nomadic, following the herds as they graze with the seasons.
+The Koryak are typically split into two groups. The coastal people are called Nemelan (or Nymylan) meaning 'village dwellers', due to their living in villages. Their lifestyle is based on local fishing and marine mammal hunting. The inland Koryak, reindeer herders, are called Chaucu (or Chauchuven), meaning 'rich in reindeer'. They are more nomadic, following the herds as they graze with the seasons.
 According to the 2010 census, there were 7,953 Koryaks in Russia.
 ## Etymology
 The name Koryak was from the exonym word 'Korak', meaning 'with the reindeer (kor)' in a nearby group Chukotko-Kamchatkan language. The earliest references to the name 'Koryak' were recorded in the writings of the Russian cossack Vladimir Atlasov, who conquered Kamchatka for the Tsar in 1695. The variant name was adopted by Russia in official state documents, hence popularizing it ever since.
@@ -31,9 +31,9 @@ The other Koryak were skilled seafarers who primarily relied on hunting whales a
 ## Religion
 Koryaks believe in a Supreme Being whom they call by various names: ŋajŋənen (Universe/World), ineɣitelʔən (Supervisor), ɣət͡ɕɣoletənvəlʔən (Master-of-the-Upper-World), ɣət͡ɕɣolʔən (One-on-High), etc. He is considered to reside in Heaven with his family and when he wishes to punish mankind for immoral acts, he falls asleep and thus leaves man vulnerable to unsuccessful hunting and other ills. Koryak mythology centers on the supernatural shaman Quikil (Big-Raven), who was created by the Supreme Being as the first man and protector of the Koryak. Big Raven myths are also found in Southeast Alaska in the Tlingit culture, and among the Haida, Tsimshian, and other Native people of the Pacific Northwest Coast Amerindians.
 ## Environment
-Koryak lands are mountains and volcanic, covered in mostly Arctic tundra. Coniferous trees lie near the southern regions along the coast of the Shelekhova Bay of the Sea of Okhotsk. The northern regions inland are much colder, where only various shrubs grow, but these are enough to sustain reindeer migration. The mean temperature in winter is while the short summers are . The area they covered before Russian colonization was , roughly corresponding to the Koryak Okrug, of which the administrative centre is Palana. Today the Koryak are the largest minority group with 8,743 people. The krai's population is now majority ethnic Russian, descendants of the Cossack colonists.
+Koryak lands are mountains and volcanic, covered in mostly Arctic tundra. Coniferous trees lie near the southern regions along the coast of the Shelekhova Bay of the Sea of Okhotsk. The northern regions inland are much colder, where only various shrubs grow, but these are enough to sustain reindeer migration. The mean temperature in winter is while the short summers are. The area they covered before Russian colonization was, roughly corresponding to the Koryak Okrug, of which the administrative centre is Palana. Today the Koryak are the largest minority group with 8,743 people. The krai's population is now majority ethnic Russian, descendants of the Cossack colonists.
 ## Works cited
-- Gall, Timothy L. (1998) Worldmark Encyclopedia of Cultures and Daily Life : Koriaks. Detroit, Michigan: Gale Research Inc.
+- Gall, Timothy L. (1998) Worldmark Encyclopedia of Cultures and Daily Life: Koriaks. Detroit, Michigan: Gale Research Inc.
 ## General references
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Koryaks

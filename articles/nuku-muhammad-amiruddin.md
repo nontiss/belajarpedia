@@ -2,7 +2,7 @@
 title: Nuku Muhammad Amiruddin
 category: Pahlawan nasional Indonesia
 summary: Muhammad Amiruddin atau lebih dikenal dengan nama Sultan Nuku adalah seorang sultan dari Kesultanan Tidore yang dinobatkan pada tanggal 13 April 1779, dengan gelar “ Sri Paduka Maha Tuan Sultan Saidul Jehad el Ma’bus Amiruddin Syah Kaicil P
-tags: pahlawan nasional indonesia, sultan tidore, muhammad, amiruddin
+tags: sultan tidore, muhammad, amiruddin
 ---
 
 Muhammad Amiruddin atau lebih dikenal dengan nama Sultan Nuku adalah seorang sultan dari Kesultanan Tidore yang dinobatkan pada tanggal 13 April 1779, dengan gelar “ Sri Paduka Maha Tuan Sultan Saidul Jehad el Ma’bus Amiruddin Syah Kaicil Paparangan ” Selama masa perang dengan VOC, Nuku disebut juga sebagai Jou Barakati, artinya Tuan Yang Diberkahi.

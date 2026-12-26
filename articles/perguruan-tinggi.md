@@ -1,12 +1,12 @@
 ---
 title: Perguruan tinggi
 category: Perguruan tinggi
-summary: Perguruan tinggi (disingkat PT ) adalah satuan pendidikan yang menyelenggarakan pendidikan tinggi, yaitu jenjang pendidikan setelah pendidikan menengah (SMA, SMK, atau sederajat).
-tags: perguruan tinggi, perguruan, tinggi
+summary: Perguruan tinggi (disingkat PT) adalah satuan pendidikan yang menyelenggarakan pendidikan tinggi, yaitu jenjang pendidikan setelah pendidikan menengah (SMA, SMK, atau sederajat).
+tags: perguruan, tinggi
 ---
 
-Perguruan tinggi (disingkat PT ) adalah satuan pendidikan yang menyelenggarakan pendidikan tinggi, yaitu jenjang pendidikan setelah pendidikan menengah (SMA, SMK, atau sederajat). Perguruan tinggi berfungsi sebagai pusat pengembangan ilmu pengetahuan, teknologi, seni, dan/atau olahraga yang bertujuan untuk mencetak sumber daya manusia yang berdaya saing, beretika, dan berkontribusi bagi kemajuan masyarakat dan bangsa.
-Di Indonesia, perguruan tinggi diselenggarakan dengan prinsip Tridharma Perguruan Tinggi , yaitu kewajiban setiap perguruan tinggi untuk melaksanakan tiga pilar utama: pendidikan dan pengajaran, penelitian dan pengembangan, serta pengabdian kepada masyarakat. Prinsip ini menegaskan bahwa perguruan tinggi tidak hanya berfungsi sebagai lembaga pengajaran, tetapi juga sebagai pusat penelitian untuk mengembangkan ilmu pengetahuan baru, sekaligus agen yang mengaplikasikan hasil penelitian dan keahliannya untuk memberdayakan masyarakat.
+Perguruan tinggi (disingkat PT) adalah satuan pendidikan yang menyelenggarakan pendidikan tinggi, yaitu jenjang pendidikan setelah pendidikan menengah (SMA, SMK, atau sederajat). Perguruan tinggi berfungsi sebagai pusat pengembangan ilmu pengetahuan, teknologi, seni, dan/atau olahraga yang bertujuan untuk mencetak sumber daya manusia yang berdaya saing, beretika, dan berkontribusi bagi kemajuan masyarakat dan bangsa.
+Di Indonesia, perguruan tinggi diselenggarakan dengan prinsip Tridharma Perguruan Tinggi, yaitu kewajiban setiap perguruan tinggi untuk melaksanakan tiga pilar utama: pendidikan dan pengajaran, penelitian dan pengembangan, serta pengabdian kepada masyarakat. Prinsip ini menegaskan bahwa perguruan tinggi tidak hanya berfungsi sebagai lembaga pengajaran, tetapi juga sebagai pusat penelitian untuk mengembangkan ilmu pengetahuan baru, sekaligus agen yang mengaplikasikan hasil penelitian dan keahliannya untuk memberdayakan masyarakat.
 Sistem pendidikan tinggi di Indonesia diatur dalam Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi. Undang-undang ini mengatur berbagai aspek penyelenggaraan perguruan tinggi, mulai dari bentuk dan jenis perguruan tinggi, program pendidikan, tata kelola, hingga sistem penjaminan mutu dan akreditasi. Undang-undang ini juga menjadi landasan bagi pembagian kewenangan antara pemerintah pusat, pemerintah daerah, dan badan penyelenggara swasta dalam mengelola perguruan tinggi, baik negeri maupun swasta, serta mengatur otonomi perguruan tinggi untuk mengelola sumber daya dan akademiknya secara mandiri.
 ## Program pendidikan
 Program pendidikan di perguruan tinggi dirancang untuk mengembangkan kemampuan akademik, keterampilan, dan keahlian sesuai bidang studi. Di Indonesia, program ini dibedakan berdasarkan tujuan, jenjang, dan jenis kompetensi yang dihasilkan, guna memenuhi kebutuhan ilmu pengetahuan dan dunia kerja.

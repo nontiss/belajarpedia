@@ -1,18 +1,18 @@
 ---
 title: Saipul Jamil
 category: D Academy
-summary: Saipul Jamil ( ) adalah seorang penyanyi dangdut berkebangsaan Indonesia. Sebelum bernyanyi solo, Saipul adalah mantan anggota grup musik dangdut G4UL. Ipul pernah menjadi juri D'Academy di Indosiar.
-tags: d academy, d academy asia, penyanyi indonesia, saipul, jamil
+summary: Saipul Jamil adalah seorang penyanyi dangdut berkebangsaan Indonesia. Sebelum bernyanyi solo, Saipul adalah mantan anggota grup musik dangdut G4UL. Ipul pernah menjadi juri D'Academy di Indosiar.
+tags: d academy asia, penyanyi indonesia, saipul, jamil
 ---
 
-Saipul Jamil ( ) adalah seorang penyanyi dangdut berkebangsaan Indonesia. Sebelum bernyanyi solo, Saipul adalah mantan anggota grup musik dangdut G4UL. Ipul pernah menjadi juri D'Academy di Indosiar. Saipul Jamil kemudian sempat dijadikan tersangka dalam kasus pencabulan anak di bawah umur, dan diberhentikan sebagai juri dalam kontes dangdut D'Academy.
+Saipul Jamil adalah seorang penyanyi dangdut berkebangsaan Indonesia. Sebelum bernyanyi solo, Saipul adalah mantan anggota grup musik dangdut G4UL. Ipul pernah menjadi juri D'Academy di Indosiar. Saipul Jamil kemudian sempat dijadikan tersangka dalam kasus pencabulan anak di bawah umur, dan diberhentikan sebagai juri dalam kontes dangdut D'Academy.
 ## Riwayat Hidup
 ## Kehidupan awal dan pendidikan
 Saipul Jamil merupakan anak bungsu dari lima bersaudara dari pasangan Tubagus Muhammad Kawi, seorang pegawai TNI Angkatan Darat dari Serang, dan Sanah binti Madraka, seorang ibu rumah tangga dari Pandeglang.
 Saipul Jamil berkuliah S-1 Ilmu Hukum di Fakultas Hukum Universitas Bung Karno pada 2009 dan berhasil meraih gelar Sarjana Hukum pada 2013.
 ## Karier
-Lagu Saipul yang terbilang paling sukses adalah duetnya bersama Ira Swara bertajuk Duet Sang Bintang . Lagu itu meraih penghargaan dari SCTV Music Awards 2006 kategori Lagu Dangdut Ngetop. Bahkan berkat lagu "Jujur", keduanya mendapat nominasi Penghargaan MTV Indonesia 2006 untuk kategori Best Dangdut . Pasangan ini dikalahkan oleh pendatang baru, Trio Macan.
-Dengan berduet lagi, Saipul Jamil yang berpasangan dengan Ussy Sulistiawaty menyabet gelar jawara Selebriti Jam , sebuah acara reality show yang menyandingkan artis non penyanyi dengan artis penyanyi. Mereka menyisihkan dua pasangan lain yang lebih difavoritkan yaitu desainer Ivan Gunawan-Ian Kasela, vokalis Radja, dan aktor Surya Saputra yang berpasangan dengan penyanyi senior Titiek Puspa.
+Lagu Saipul yang terbilang paling sukses adalah duetnya bersama Ira Swara bertajuk Duet Sang Bintang. Lagu itu meraih penghargaan dari SCTV Music Awards 2006 kategori Lagu Dangdut Ngetop. Bahkan berkat lagu "Jujur", keduanya mendapat nominasi Penghargaan MTV Indonesia 2006 untuk kategori Best Dangdut. Pasangan ini dikalahkan oleh pendatang baru, Trio Macan.
+Dengan berduet lagi, Saipul Jamil yang berpasangan dengan Ussy Sulistiawaty menyabet gelar jawara Selebriti Jam, sebuah acara reality show yang menyandingkan artis non penyanyi dengan artis penyanyi. Mereka menyisihkan dua pasangan lain yang lebih difavoritkan yaitu desainer Ivan Gunawan-Ian Kasela, vokalis Radja, dan aktor Surya Saputra yang berpasangan dengan penyanyi senior Titiek Puspa.
 Menyusul banyaknya artis yang terjun ke politik, pada bulan April 2008 Ia mencalonkan diri menjadi calon Wakil Wali Kota Serang mendampingi Ruhyadi Kirtam Sanjaya. Pasangan calon wali kota Serang, Kirtam Sanjaya dan Saipul Jamil memperoleh nomor urut 7 pada Pemilihan kepala daerah Serang dan diusung oleh Partai Persatuan Pembangunan (PPP) meskipun hasil akhirnya mereka kalah pada putaran pertama oleh pasangan M. Bunyamin dan Tb. Haerul Jaman dari Golkar. Ketika hari pemungutan suara, 30 Agustus 2008, mobilnya sempat diserang (intimidasi) ketika berada di kawasan Kelurahan Cimuncang, Kecamatan Serang, Kota Serang sekitar pukul 11.30 saat mereka tiba di dekat TPS 28 di Kampung Cimuncang. Ia sendiri mengaku pada tahun 2013 bahwa Ia sempat curiga bahwa intimidasi yang Ia alami selama Pilkada 2008 yang lalu berasal dari Keluarga Tb. Chasan Sochib alias keluarga Atut.
 Saipul jamil juga pernah membintangin sinetron berjudul Gengsi Gede Gedean pada tahun 2003, Saipul berperan sebagai BONI anak orang kaya yang membantu pemeran utama
 ## Kehidupan pribadi

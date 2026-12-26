@@ -1,11 +1,11 @@
 ---
 title: Margrethe II dari Denmark
 category: Ratu Denmark
-summary: Margrethe II ( ; Margrethe Alexandrine Þórhildur Ingrid, lahir 16 April 1940) adalah anggota keluarga kerajaan Denmark yang memerintah sebagai Ratu Denmark dari 14 Januari 1972 hingga turun takhtanya pada 14 Januari 2024.
-tags: ratu denmark, kesatria salib agung orde singa belanda, margrethe, denmark
+summary: Margrethe II (Margrethe Alexandrine Þórhildur Ingrid, lahir 16 April 1940) adalah anggota keluarga kerajaan Denmark yang memerintah sebagai Ratu Denmark dari 14 Januari 1972 hingga turun takhtanya pada 14 Januari 2024.
+tags: kesatria salib agung orde singa belanda, margrethe, denmark
 ---
 
-Margrethe II ( ; Margrethe Alexandrine Þórhildur Ingrid, lahir 16 April 1940) adalah anggota keluarga kerajaan Denmark yang memerintah sebagai Ratu Denmark dari 14 Januari 1972 hingga turun takhtanya pada 14 Januari 2024. Setelah memerintah selama tepat 52 tahun, ia merupakan raja Denmark yang memerintah paling lama kedua setelah Christian IV dari Denmark. Dia juga merupakan ratu wanita paling mutakhir yang memerintah dunia.
+Margrethe II (Margrethe Alexandrine Þórhildur Ingrid, lahir 16 April 1940) adalah anggota keluarga kerajaan Denmark yang memerintah sebagai Ratu Denmark dari 14 Januari 1972 hingga turun takhtanya pada 14 Januari 2024. Setelah memerintah selama tepat 52 tahun, ia merupakan raja Denmark yang memerintah paling lama kedua setelah Christian IV dari Denmark. Dia juga merupakan ratu wanita paling mutakhir yang memerintah dunia.
 Margrethe lahir di Wangsa Glücksburg, sebuah cabang kadet dari Wangsa Oldenburg, pada masa pemerintahan kakek dari pihak ayahnya, Raja Christian X. Dia adalah anak tertua dari Raja Frederik IX dan Ratu Ingrid. Ia menjadi ahli waris dugaan ayahnya pada tahun 1953, ketika amendemen konstitusional mengizinkan perempuan untuk mewarisi takhta. Pada tahun 1967, ia menikah dengan Henri de Laborde de Monpezat, dan memiliki dua putra, Frederik dan Joachim. Margrethe menggantikan ayahnya setelah kematiannya pada bulan Januari 1972.
 Margrethe telah bekerja sebagai skenografi, perancang kostum, dan ilustrator karya J. R. R. Tolkien. Dukungan terhadap monarki di Denmark, bersamaan dengan popularitas pribadinya, secara bertahap meningkat selama masa pemerintahannya, mencapai sekitar delapan puluh persen pada saat turun takhtanya. Ia digantikan oleh putra sulungnya, Frederik X.
 ## Kehidupan awal dan pendidikan
@@ -27,7 +27,7 @@ Masing-masing pihak memiliki pilihan untuk memilih penyelidik kerajaan untuk mem
 Setelah pemerintahan terbentuk, Ratu secara resmi menunjuknya. Secara resmi, raja adalah kepala negara, dan karena itu dia memimpin Dewan Negara (dewan rahasia), di mana tindakan perundang-undangan yang telah disahkan oleh parlemen ditandatangani menjadi undang-undang. Dalam praktiknya, hampir semua kekuasaan formal Ratu dijalankan oleh Kabinet Denmark.
 Merupakan kebiasaan bagi Margrethe, sebagai raja Denmark, untuk menyelenggarakan levées Tahun Baru. Setiap tahun pada tanggal 1 Januari, diadakan jamuan makan untuk pemerintah, Ketua Parlemen Denmark, perwakilan resmi Denmark dan Pengadilan Kerajaan di Istana Christian VIII di Amalienborg. Pada hari kedua, diadakan upacara pemakaman di Istana Christian VIII untuk para hakim Mahkamah Agung Denmark dan Korps Perwira Royal Life Guards dan Resimen Kavaleri Pengawal, diikuti oleh sebuah tanggul di Istana Christiansborg untuk korps diplomatik. Pada hari ketiga, diadakan tanggul untuk perwira dari Pertahanan dan Badan Manajemen Darurat Denmark, I., II. dan III. kelas peringkat serta mengundang perwakilan dari organisasi nasional besar dan patronase kerajaan.
 ## Tugas resmi
-Sampai akhir masa pemerintahannya, Margrethe memegang 72 patronase Denmark dan 8 patronase asing sebagai ratu, termasuk Aarhus Festuge, ARoS Aarhus Kunstmuseum, DaneAge Association, Danes Worldwide, , , Den Gamle By, Det Classenske Fideicommis, , Det Kongelige Vajsenhus, Diakonissestiftelsen, Foreningen Norden, Land of Legends (Sagnlandet Lejre), M/S Maritime Museum of Denmark, Moesgaard Museum, National Olympic Committee and Sports Confederation of Denmark, Nyborg Slot, Rebild National Park, Royal Danish Academy of Music, Royal Danish Academy of Sciences and Letters, Royal Danish Yacht Club, , Sankt Lukas Stiftelsen, Vallø stift dan Vemmetofte.
+Sampai akhir masa pemerintahannya, Margrethe memegang 72 patronase Denmark dan 8 patronase asing sebagai ratu, termasuk Aarhus Festuge, ARoS Aarhus Kunstmuseum, DaneAge Association, Danes Worldwide, Den Gamle By, Det Classenske Fideicommis, Det Kongelige Vajsenhus, Diakonissestiftelsen, Foreningen Norden, Land of Legends (Sagnlandet Lejre), M/S Maritime Museum of Denmark, Moesgaard Museum, National Olympic Committee and Sports Confederation of Denmark, Nyborg Slot, Rebild National Park, Royal Danish Academy of Music, Royal Danish Academy of Sciences and Letters, Royal Danish Yacht Club, Sankt Lukas Stiftelsen, Vallø stift dan Vemmetofte.
 Salah satu pilar kekuasaannya adalah pengetahuan mendalam dan koneksi ke seluruh bagian Kerajaan Denmark. Pada tahun 2016, ia berkontribusi pada sebuah buku tentang sejarah Denmark.
 Hingga turun takhtanya, Margrethe menjabat sebagai kolonel kepala dari Resimen Kerajaan Putri Wales, sebuah resimen infanteri dari Tentara Inggris, mengikuti tradisi yang dimulai sejak tahun 1906 ketika Edward VII, menikah dengan Alexandra dari Denmark, mengangkat saudara iparnya, Frederik VIII dari Denmark, sebagai kolonel kepala Buffs (Resimen Kent Timur Kerajaan).
 Sebagai penguasa, Margrethe menerima 42 kunjungan kenegaraan resmi dan dia sendiri melakukan 55 kunjungan kenegaraan ke luar negeri. Dia dan keluarga kerajaan telah melakukan beberapa kunjungan ke luar negeri lainnya
@@ -40,8 +40,8 @@ Tugas utama Ratu adalah mewakili kerajaan di luar negeri dan menjadi tokoh pemer
 Sebagai ratu, kediaman resminya adalah Amalienborg (di mana dia tinggal di Istana Christian IX) di Kopenhagen dan Fredensborg Palace dekat Hillerød. Tempat tinggal musim panasnya adalah Istana Marselisborg dekat Aarhus dan Istana Gråsten dekat Sønderborg, bekas rumah ibunya, Ratu Ingrid, yang meninggal pada tahun 2000.
 ## Masalah imigrasi
 Dalam pidato Tahun Barunya di akhir tahun 1984, Ratu membahas xenophobia yang dialami oleh banyak imigran di Denmark:
-Istilah "pernyataan sombong" ( , ) telah menjadi bagian terpadu dari kosakata bahasa Denmark.
-Dalam sebuah wawancara dalam buku tahun 2016 ( The Deepest Roots ), menurut para sejarawan di Institut Saxo di Universitas Kopenhagen, Margrethe menunjukkan perubahan sikap terhadap imigrasi ke arah sikap yang lebih konservatif. Ia menyatakan bahwa masyarakat Denmark seharusnya menjelaskan secara lebih eksplisit mengenai aturan dan nilai-nilai budaya Denmark agar dapat mengajarkannya kepada para pendatang baru. Ia juga menyatakan bahwa masyarakat Denmark secara umum telah meremehkan kesulitan-kesulitan yang terlibat dalam keberhasilan integrasi imigran, Hal ini dicontohkan dengan tidak dijelaskannya aturan-aturan demokrasi kepada para imigran muslim dan kurangnya kesiapan untuk menegakkan aturan-aturan tersebut. Hal ini diterima sebagai perubahan yang sejalan dengan sikap masyarakat Denmark.
+Istilah "pernyataan sombong" telah menjadi bagian terpadu dari kosakata bahasa Denmark.
+Dalam sebuah wawancara dalam buku tahun 2016 (The Deepest Roots), menurut para sejarawan di Institut Saxo di Universitas Kopenhagen, Margrethe menunjukkan perubahan sikap terhadap imigrasi ke arah sikap yang lebih konservatif. Ia menyatakan bahwa masyarakat Denmark seharusnya menjelaskan secara lebih eksplisit mengenai aturan dan nilai-nilai budaya Denmark agar dapat mengajarkannya kepada para pendatang baru. Ia juga menyatakan bahwa masyarakat Denmark secara umum telah meremehkan kesulitan-kesulitan yang terlibat dalam keberhasilan integrasi imigran, Hal ini dicontohkan dengan tidak dijelaskannya aturan-aturan demokrasi kepada para imigran muslim dan kurangnya kesiapan untuk menegakkan aturan-aturan tersebut. Hal ini diterima sebagai perubahan yang sejalan dengan sikap masyarakat Denmark.
 ## Peringatan Perak, Rubi dan Emas
 Margrethe merayakan Ulang Tahun Peraknya pada tahun 1997 dengan upacara keagamaan dan makan malam gala yang dihadiri oleh sesama bangsawan Skandinavia. Ia merayakan Yubelium Ruby-nya, tahun ke-40 berkuasa, pada tanggal 14 Januari 2012. Hal ini ditandai dengan kebaktian gereja, konser, prosesi kereta, jamuan makan malam di Istana Christiansborg dan banyak wawancara TV.
 Ulang Tahun Emas Ratu diperingati pada tanggal 14 Januari 2022, dan perayaannya akan diadakan di akhir tahun. Pada bulan September, setelah meninggalnya Ratu Elizabeth II dari Inggris, Royal House mengumumkan bahwa "Keinginan Yang Mulia Ratu agar sejumlah penyesuaian dilakukan" pada perayaan mendatang.
@@ -74,27 +74,27 @@ Bordiran pribadi Ratu dipamerkan di Kastil Koldinghus pada tahun 2021.
 ## Monogram
 Pada tahun 2004, Margrethe merancang monogram resmi sepupu keduanya dua kali dihapus, Putri Ingrid Alexandra dari Norwegia. Dia juga mendesain monogram pribadinya sendiri; monogram pribadi putranya Frederik X, menantu perempuannya Mary dan cucunya Christian; serta monogram gabungan pasangan Putra Mahkota Denmark serta Pasangan Putra Mahkota Norwegia, anak baptisnya Haakon, Putra Mahkota Norwegia, dan istrinya Mette-Marit.
 ## Skenografi dan desain kostum
-Selama bertahun-tahun, Margrethe telah terlibat dalam balet sebagai skenografi dan perancang kostum. Dia mendesain kostum untuk produksi Royal Danish Ballet A Folk Tale dan untuk film Peter Flinth tahun 2009, De vilde svaner ( The Wild Swans ). Dia juga mendesain pakaiannya sendiri dan dikenal karena pilihan pakaiannya yang penuh warna dan terkadang eksentrik. Sang Ratu merancang 51 kostum untuk film tahun 2023 Ehrengard: The Art of Seduction serta 81 decoupage yang menjadi dasar setnya.
-- 1991: A Folk Tale , Royal Danish Theatre
-- 2005 & 2011: Thumbelina , Pantomimeteatret
-- 2007, 2013 & 2018: The Tinderbox , Pantomimeteatret
-- 2009: The Swineherd , Pantomimeteatret
-- 2012, 2014, 2016, 2018 & 2022: The Nutcracker , Tivoli Concert Hall
-- 2013: The Steadfast Tin Soldier , Pantomimeteatret
-- 2016: Cinderella , Pantomimeteatret
-- 2019, 2021 & 2023: The Snow Queen , Tivoli Concert Hall
-- 2024: Blockhead Hans , Pantomimeteatret (mendatang)
+Selama bertahun-tahun, Margrethe telah terlibat dalam balet sebagai skenografi dan perancang kostum. Dia mendesain kostum untuk produksi Royal Danish Ballet A Folk Tale dan untuk film Peter Flinth tahun 2009, De vilde svaner (The Wild Swans). Dia juga mendesain pakaiannya sendiri dan dikenal karena pilihan pakaiannya yang penuh warna dan terkadang eksentrik. Sang Ratu merancang 51 kostum untuk film tahun 2023 Ehrengard: The Art of Seduction serta 81 decoupage yang menjadi dasar setnya.
+- 1991: A Folk Tale, Royal Danish Theatre
+- 2005 & 2011: Thumbelina, Pantomimeteatret
+- 2007, 2013 & 2018: The Tinderbox, Pantomimeteatret
+- 2009: The Swineherd, Pantomimeteatret
+- 2012, 2014, 2016, 2018 & 2022: The Nutcracker, Tivoli Concert Hall
+- 2013: The Steadfast Tin Soldier, Pantomimeteatret
+- 2016: Cinderella, Pantomimeteatret
+- 2019, 2021 & 2023: The Snow Queen, Tivoli Concert Hall
+- 2024: Blockhead Hans, Pantomimeteatret (mendatang)
 ## Seni visual
-Margrethe adalah seorang pelukis ulung dan telah memamerkan banyak karyanya selama bertahun-tahun. Pada tahun 2000, ia mengilustrasikan koleksi puisi Pangeran Henrik berjudul Cantabile . Dengan judul Dari pegunungan ke pantai , ia dan teman dekatnya, Ratu Sonja dari Norwegia, memamerkan karya-karya terpilih yang terinspirasi oleh alam di Barony Rosendal pada tahun 2015.
-Dengan nama samaran Ingahild Grathmer (yang terakhir merupakan anagram untuk Margrethe dan yang pertama terdiri dari nama sekundernya Ing rid, A lexandrine dan Þór hild ur), Ilustrasinya digunakan untuk edisi Denmark dari The Lord of the Rings , yang ia didorong untuk mengilustrasikannya pada awal tahun 1970an. Ia mengirimkan gambar-gambar itu kepada J. R. R. Tolkien, yang terkesima dengan kemiripan gambar-gambarnya dengan gayanya sendiri.
+Margrethe adalah seorang pelukis ulung dan telah memamerkan banyak karyanya selama bertahun-tahun. Pada tahun 2000, ia mengilustrasikan koleksi puisi Pangeran Henrik berjudul Cantabile. Dengan judul Dari pegunungan ke pantai, ia dan teman dekatnya, Ratu Sonja dari Norwegia, memamerkan karya-karya terpilih yang terinspirasi oleh alam di Barony Rosendal pada tahun 2015.
+Dengan nama samaran Ingahild Grathmer (yang terakhir merupakan anagram untuk Margrethe dan yang pertama terdiri dari nama sekundernya Ing rid, A lexandrine dan Þór hild ur), Ilustrasinya digunakan untuk edisi Denmark dari The Lord of the Rings, yang ia didorong untuk mengilustrasikannya pada awal tahun 1970an. Ia mengirimkan gambar-gambar itu kepada J. R. R. Tolkien, yang terkesima dengan kemiripan gambar-gambarnya dengan gayanya sendiri.
 ## Kehormatan
 ## Nasional
 - 20 April 1947: Knight of the Order of the Elephant (R.E.)
 - Homeguard Medal of Merit
-- : Grand Cordon of the Order of Leopold I
+-: Grand Cordon of the Order of Leopold I
 - Keluarga Kekaisaran Iran: Member 2nd Class of the Order of the Pleiades
-- : Knight of the Order of the Gold Lion of the House of Nassau
-- : Grand Cordon of the Order of Ouissam Alaouite
+-: Knight of the Order of the Gold Lion of the House of Nassau
+-: Grand Cordon of the Order of Ouissam Alaouite
 - Knight of the Order of the White Eagle
 - Dame of the Collar of the Order of Charles III
 - Member of the Royal Order of the Seraphim
@@ -103,14 +103,14 @@ Dengan nama samaran Ingahild Grathmer (yang terakhir merupakan anagram untuk Mar
 - 2024: Honorary Award
 ## Nama penghormatan
 ## Penghargaan
-- : (2015)
+-: (2015)
 ## Lokasi geografis
-- : (1979)
-- : Queen Margrethe II Land in Northeast Greenland was named in her honour on 16 April 1990 on the occasion of her 50th birthday
+-: (1979)
+-: Queen Margrethe II Land in Northeast Greenland was named in her honour on 16 April 1990 on the occasion of her 50th birthday
 ## Objek
-- : dirancang oleh pamannya, Sigvard Bernadotte, untuk pada tahun 1947
+-: dirancang oleh pamannya, Sigvard Bernadotte, untuk pada tahun 1947
 ## Struktur
-- : di Valby (1968)
+-: di Valby (1968)
 ## Jabatan militer kehormatan
 - 1972–1992: Kolonel Kepala Resimen Ratu
 - 1992–1997: Kolonel Kepala Sekutu (dengan Diana, Putri Wales) dari Resimen Kerajaan Putri Wales

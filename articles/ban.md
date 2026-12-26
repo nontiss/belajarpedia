@@ -2,7 +2,7 @@
 title: Ban
 category: Ban
 summary: Ban adalah peranti yang menutupi velg suatu roda. Ban adalah bagian penting dari kendaraan darat, dan digunakan untuk mengurangi getaran yang disebabkan ketidakteraturan permukaan jalan, melindungi roda dari aus dan kerusakan, serta memberi
-tags: ban, otomotif
+tags: otomotif
 ---
 
 Ban adalah peranti yang menutupi velg suatu roda. Ban adalah bagian penting dari kendaraan darat, dan digunakan untuk mengurangi getaran yang disebabkan ketidakteraturan permukaan jalan, melindungi roda dari aus dan kerusakan, serta memberikan kestabilan antara kendaraan dan tanah untuk meningkatkan percepatan dan mempermudah pergerakan.

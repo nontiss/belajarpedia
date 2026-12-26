@@ -2,7 +2,7 @@
 title: Tugu Proklamasi
 category: Tempat wisata di Jakarta
 summary: Tugu Proklamasi adalah tugu peringatan proklamasi kemerdekaan Republik Indonesia yang berdiri di kompleks Taman Proklamasi di Jalan Proklamasi, Jakarta Pusat.
-tags: tempat wisata di jakarta, monumen di indonesia, markah tanah di indonesia, proklamasi
+tags: monumen di indonesia, markah tanah di indonesia, proklamasi
 ---
 
 Tugu Proklamasi adalah tugu peringatan proklamasi kemerdekaan Republik Indonesia yang berdiri di kompleks Taman Proklamasi di Jalan Proklamasi, Jakarta Pusat. Taman tersebut berlokasi di bekas kediaman Soekarno di Jalan Pegangsaan Timur 56 (kini bernama Jalan Proklamasi). Rumah yang menjadi lokasi pembacaan proklamasi kemerdekaan kini sudah dihancurkan sejak 1960-an.
@@ -22,7 +22,7 @@ Pada tahun 1968, gubernur Jakarta Ali Sadikin mengajukan proposal untuk membangu
 ## Tugu Petir
 Tugu Petir atau Tugu Kilat adalah sebuah tiang setinggi yang di atasnya terdapat simbol petir. Monumen peringatan ini menandai tempat di mana Sukarno berdiri sambil membaca teks proklamasi. Di dasar monumen tersebut terdapat tulisan logam "di sinilah Dibatjakan Proklamasi Kemerdekaan Indonesia pada Tanggal 17 Agustus 1945 djam 10.00 pagi oleh Bung Karno dan Bung Hatta" Petir melambangkan gemuruh proklamasi kemerdekaan Indonesia.
 ## Monumen Pahlawan Proklamator Sukarno-Hatta
-Monumen Pahlawan Proklamator Sukarno-Hatta menggambarkan dua patung perunggu Sukarno dan Hatta berdiri berdampingan. Setiap patung memiliki berat , dan tinggi serta . Postur patung tersebut diambil dari dokumentasi foto ketika proklamasi pertama kali dibaca. Keduanya mengapit lempengan batu perunggu berukuran 196 cm x 290 cm, dengan berat ; lempengan tersebut menggambarkan manuskrip proklamasi kemerdekaan Indonesia. Pada latar belakang patung-patung tersebut terdapat patung-patung monolitik bernomor 17, dengan yang tertinggi adalah 8 meter, dengan 45 tonjolan di air terjunnya, melambangkan tanggal 17 Agustus 1945.
+Monumen Pahlawan Proklamator Sukarno-Hatta menggambarkan dua patung perunggu Sukarno dan Hatta berdiri berdampingan. Setiap patung memiliki berat, dan tinggi serta. Postur patung tersebut diambil dari dokumentasi foto ketika proklamasi pertama kali dibaca. Keduanya mengapit lempengan batu perunggu berukuran 196 cm x 290 cm, dengan berat; lempengan tersebut menggambarkan manuskrip proklamasi kemerdekaan Indonesia. Pada latar belakang patung-patung tersebut terdapat patung-patung monolitik bernomor 17, dengan yang tertinggi adalah 8 meter, dengan 45 tonjolan di air terjunnya, melambangkan tanggal 17 Agustus 1945.
 Monumen ini diresmikan pada 17 Agustus 1980.
 ## Galeri
 ## Bacaan lebih lanjut

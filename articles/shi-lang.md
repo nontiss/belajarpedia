@@ -1,11 +1,11 @@
 ---
 title: Shi Lang
 category: Kelahiran 1621
-summary: Shi Lang (1621 –1696 ), Marquis Jinghai , juga dikenal sebagai Secoe atau Sego , adalah laksamana Dinasti Ming yang kemudian membelot pada Dinasti Qing.
-tags: kelahiran 1621, kematian 1696, tokoh dinasti ming
+summary: Shi Lang (1621 –1696), Marquis Jinghai, juga dikenal sebagai Secoe atau Sego, adalah laksamana Dinasti Ming yang kemudian membelot pada Dinasti Qing.
+tags: kematian 1696, tokoh dinasti ming
 ---
 
-Shi Lang (1621 –1696 ), Marquis Jinghai , juga dikenal sebagai Secoe atau Sego , adalah laksamana Dinasti Ming yang kemudian membelot pada Dinasti Qing. Shi Lang adalah komandan kepala dari armada angkatan laut Qing yang menaklukkan keluarga Zheng dan menyatukan kembali Taiwan yang telah bertahun-tahun sebelumnya menjadi basis perlawanan terhadap pemerintah Qing.
+Shi Lang (1621 –1696), Marquis Jinghai, juga dikenal sebagai Secoe atau Sego, adalah laksamana Dinasti Ming yang kemudian membelot pada Dinasti Qing. Shi Lang adalah komandan kepala dari armada angkatan laut Qing yang menaklukkan keluarga Zheng dan menyatukan kembali Taiwan yang telah bertahun-tahun sebelumnya menjadi basis perlawanan terhadap pemerintah Qing.
 ## Biografi singkat
 Shi lahir dari keluarga terkemuka di Jinjiang, provinsi Fujian, leluhurnya berasal dari Kabupaten Gushi, Henan. Sejak usia muda ia telah mendalami strategi militer. Shi sangat cakap dalam seni berperang di laut, ia mengetahui cara-cara mengambil keuntungan dari pergerakan angin dan gelombang laut. Setelah mengikuti beberapa operasi militer di tingkat lokal.
 ## Pembelotan ke Dinasti Qing

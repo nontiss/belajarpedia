@@ -2,13 +2,13 @@
 title: Struktur kristal
 category: Sifat kimia
 summary: Dalam mineralogi dan kristalografi, struktur kristal adalah suatu susunan khas atom-atom dalam suatu kristal.
-tags: sifat kimia, fisika zat padat, kristalografi, struktur, kristal
+tags: fisika zat padat, kristalografi, struktur, kristal
 ---
 
-Dalam mineralogi dan kristalografi, struktur kristal adalah suatu susunan khas atom-atom dalam suatu kristal. Suatu struktur kristal dibangun oleh sel unit , sekumpulan atom yang tersusun secara khusus, yang secara periodik berulang dalam tiga dimensi dalam suatu kisi. Spasi antar sel unit dalam segala arah disebut parameter kisi . Sifat simetri kristalnya terwadahi dalam gugus spasinya.
+Dalam mineralogi dan kristalografi, struktur kristal adalah suatu susunan khas atom-atom dalam suatu kristal. Suatu struktur kristal dibangun oleh sel unit, sekumpulan atom yang tersusun secara khusus, yang secara periodik berulang dalam tiga dimensi dalam suatu kisi. Spasi antar sel unit dalam segala arah disebut parameter kisi. Sifat simetri kristalnya terwadahi dalam gugus spasinya.
 Struktur dan simetri suatu emmainkan peran penting dalam menentukan sifat-sifatnya, seperti sifat pembelahan, struktur pita listrik, dan optiknya.
 ## Sel unit
-Satu sel unit adalah susunan spatial atom-atom yang mengekor secara tiga dimensi untuk menggambarkan kristalnya. Posisi atom dalam sel unit digambarkan sebagai unit asimetri atau basis , sekumpulan posisi atom yang diukur dari suatu titik kisi.
+Satu sel unit adalah susunan spatial atom-atom yang mengekor secara tiga dimensi untuk menggambarkan kristalnya. Posisi atom dalam sel unit digambarkan sebagai unit asimetri atau basis, sekumpulan posisi atom yang diukur dari suatu titik kisi.
 Setiap struktur kristal memiliki sel unit konvensional yang biasanya dipilih agar kisi yang dihasilkan sesimetris mungkin. Meski begitu, sel unit konvensional tidak selalu pilihan terkecil yang mungkin. Suatu sel unit primitif dari suatu struktur kristal merupakan sel unit terkecil yang mungkin yang dapat dibangun, sehingga, ketika disusun, akan mengisi spasi/ruang secara sempurna. Sel Wigner-Seitz adalah suatu sel primitif khas yang memiliki simetri yang sama dengan kisinya.
 ## Sistem kristal
 Ada 7 sistem kristal unik, yaitu menurut penurunan simetri:

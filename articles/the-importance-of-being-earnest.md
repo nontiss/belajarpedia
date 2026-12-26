@@ -2,7 +2,7 @@
 title: The Importance of Being Earnest
 category: Karya Oscar Wilde
 summary: The Importance of Being Earnest, a Trivial Comedy for Serious People adalah sebuah drama oleh Oscar Wilde, yang terakhir dari empat drama babaknya, mengikuti Lady Windermere's Fan (1892), A Woman of No Importance (1893) dan An Ideal Husband
-tags: karya oscar wilde, importance, being, earnest
+tags: importance, being, earnest
 ---
 
 The Importance of Being Earnest, a Trivial Comedy for Serious People adalah sebuah drama oleh Oscar Wilde, yang terakhir dari empat drama babaknya, mengikuti Lady Windermere's Fan (1892), A Woman of No Importance (1893) dan An Ideal Husband (1895). Pertama kali dilakukan pada tanggal 14 Februari 1895 di St James's Theatre di London, ini adalah komedi menggelikan yang menggambarkan hubungan rumit dua anak muda pria di sekitar kota yang menjalani kehidupan ganda untuk menghindari kewajiban sosial yang tidak diinginkan, keduanya menggunakan nama Ernest sambil merayu dua wanita muda yang mereka sayangi.

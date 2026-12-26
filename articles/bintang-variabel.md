@@ -2,7 +2,7 @@
 title: Bintang variabel
 category: Bintang variabel
 summary: Bintang variabel atau bintang peubah adalah bintang yang berubah-ubah cahayanya yang dilihat dari Bumi seiiringnya waktu. Variasi tersebut disebabkan karena adanya sesuatu yang menghalangi sebagian cahayanya.
-tags: bintang variabel, bintang, variabel
+tags: bintang, variabel
 ---
 
 Bintang variabel atau bintang peubah adalah bintang yang berubah-ubah cahayanya yang dilihat dari Bumi seiiringnya waktu. Variasi tersebut disebabkan karena adanya sesuatu yang menghalangi sebagian cahayanya. Secara umum bintang variabel dibagi ke dalam dua kategori besar berdasarkan penyebab variabilitasnya:

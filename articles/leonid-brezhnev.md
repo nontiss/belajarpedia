@@ -1,11 +1,11 @@
 ---
 title: Leonid Brezhnev
 category: Pemimpin Perang Dingin
-summary: Leonid Ilyich Brezhnev ( –10 November 1982) adalah politisi Uni Soviet yang menjabat sebagai Sekretaris Jenderal Partai Komunis Uni Soviet Kedua (1964–1982) dan Ketua Presidium Majelis Agung (1960–1964, 1977–1982).
-tags: pemimpin perang dingin, marsekal uni soviet, pahlawan uni soviet, leonid, brezhnev
+summary: Leonid Ilyich Brezhnev (–10 November 1982) adalah politisi Uni Soviet yang menjabat sebagai Sekretaris Jenderal Partai Komunis Uni Soviet Kedua (1964–1982) dan Ketua Presidium Majelis Agung (1960–1964, 1977–1982).
+tags: marsekal uni soviet, pahlawan uni soviet, leonid, brezhnev
 ---
 
-Leonid Ilyich Brezhnev ( –10 November 1982) adalah politisi Uni Soviet yang menjabat sebagai Sekretaris Jenderal Partai Komunis Uni Soviet Kedua (1964–1982) dan Ketua Presidium Majelis Agung (1960–1964, 1977–1982). Masa jabatannya selama 18 tahun menjadikannya sebagai sekretaris jenderal terlama kedua yang memimpin Uni Soviet setelah Josef Stalin. Meskipun masa kepemimpinannya digambarkan dengan kestabilan politik dan kesuksesan kebijakan luar negeri yang signifikan, periode ini juga ditandai dengan korupsi, ketidakefisiensian, stagnasi ekonomi, dan kesenjangan teknologi yang jauh dari Barat.
+Leonid Ilyich Brezhnev (–10 November 1982) adalah politisi Uni Soviet yang menjabat sebagai Sekretaris Jenderal Partai Komunis Uni Soviet Kedua (1964–1982) dan Ketua Presidium Majelis Agung (1960–1964, 1977–1982). Masa jabatannya selama 18 tahun menjadikannya sebagai sekretaris jenderal terlama kedua yang memimpin Uni Soviet setelah Josef Stalin. Meskipun masa kepemimpinannya digambarkan dengan kestabilan politik dan kesuksesan kebijakan luar negeri yang signifikan, periode ini juga ditandai dengan korupsi, ketidakefisiensian, stagnasi ekonomi, dan kesenjangan teknologi yang jauh dari Barat.
 Leonid Brezhnev lahir pada keluarga kelas pekerja di Kamenskoye (kini Kamjanske, Ukraina), Kegubernuran Yekaterinoslav, Kekaisaran Rusia. Setelah tujuan Revolusi Oktober diselesaikan dengan pembentukan Uni Soviet, Brezhnev bergabung dengan Liga Pemuda Partai Komunis pada tahun 1923 sebelum menjadi anggota resmi partai pada tahun 1929. Ketika Jerman Nazi menginvasi Uni Soviet bulan Juni 1941, ia bergabung dengan Tentara Merah sebagai komisaris politik dan pangkatnya melesat menjadi mayor jenderal selama Perang Dunia II. Setelah perang berakhir, Brezhnev dinaikkan jabatannya menjadi Komite Pusat Partai pada 1952 dan terus naik hingga menjadi anggota penuh Politbiro pada 1957. Pada tahun 1964, ia mengumpulkan kekuatan yang cukup untuk menggantikan Nikita Khrushchev sebagai Sekretaris Pertama PKUS, jabatan paling berkuasa di negara itu.
 ## Kehidupan dan karier awal
 ## Asal (1906–1939)

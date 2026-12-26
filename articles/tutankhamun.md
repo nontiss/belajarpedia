@@ -1,11 +1,11 @@
 ---
 title: Tutankhamun
 category: Raja dinasti kedelapanbelas Mesir
-summary: Nebkheperure Tutankhamun (kadang dieja dengan Tuten -, - amen , - amon ) adalah Firaun dari Dinasti Kedelapanbelas Mesir (memerintah 1333 SM - 1324 SM), pada masa yang disebut Kerajaan Baru Mesir.
-tags: raja dinasti kedelapanbelas mesir, tutankhamun
+summary: Nebkheperure Tutankhamun (kadang dieja dengan Tuten -, - amen, - amon) adalah Firaun dari Dinasti Kedelapanbelas Mesir (memerintah 1333 SM - 1324 SM), pada masa yang disebut Kerajaan Baru Mesir.
+tags: tutankhamun
 ---
 
-Nebkheperure Tutankhamun (kadang dieja dengan Tuten -, - amen , - amon ) adalah Firaun dari Dinasti Kedelapanbelas Mesir (memerintah 1333 SM - 1324 SM), pada masa yang disebut Kerajaan Baru Mesir. Nama aslinya, Tutankhaten, berarti "Jelmaan hidup Aten", sedangkan Tutankhamun berarti "Jelmaan hidup Amun". Pada tahun 1922, makamnya ditemukan oleh Howard Carter dan sejak itu Tutankhamun menjadi ikon populer dari peradaban Mesir Kuno.
+Nebkheperure Tutankhamun (kadang dieja dengan Tuten -, - amen, - amon) adalah Firaun dari Dinasti Kedelapanbelas Mesir (memerintah 1333 SM - 1324 SM), pada masa yang disebut Kerajaan Baru Mesir. Nama aslinya, Tutankhaten, berarti "Jelmaan hidup Aten", sedangkan Tutankhamun berarti "Jelmaan hidup Amun". Pada tahun 1922, makamnya ditemukan oleh Howard Carter dan sejak itu Tutankhamun menjadi ikon populer dari peradaban Mesir Kuno.
 Pada bulan Februari 2010, hasil tes DNA menyatakan bahwa dia adalah anak dari Akhenaten (mumi KV55) dan adiknya / istri (mumi KV35YL), yang namanya tidak diketahui tetapi secara positif diidentifikasi sebagai mumi "Nyonya Muda" yang ditemukan di KV35.
 ## Kehidupan
 Tutankhamun adalah anak dari Akhenaten (sebelumnya Amenhotep IV) dan salah satu saudara Akhenaten. Sebagai seorang pangeran, ia dikenal dengan sebutan Tutankhaten. Ia berkuasa pada tahun 1333 SM, pada usia sembilan atau sepuluh, dengan nama pemerintahan Tutankhamun. Pengasuhnya adalah seorang wanita bernama Maia, yang diketahui dari makamnya di Saqqara.

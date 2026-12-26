@@ -1,11 +1,11 @@
 ---
 title: Mulyana W. Kusumah
 category: Alumni Universitas Indonesia
-summary: Drs. Mulyana Wira Kusumah ( ) adalah seorang akademisi Indonesia, Kriminolog Universitas Indonesia dan anggota Komisi Pemilihan Umum 2001-2007.
-tags: alumni universitas indonesia, anggota komisi pemilihan umum republik indonesia, koruptor indonesia, mulyana, kusumah
+summary: Drs. Mulyana Wira Kusumah adalah seorang akademisi Indonesia, Kriminolog Universitas Indonesia dan anggota Komisi Pemilihan Umum 2001-2007.
+tags: anggota komisi pemilihan umum republik indonesia, koruptor indonesia, mulyana, kusumah
 ---
 
-Drs. Mulyana Wira Kusumah ( ) adalah seorang akademisi Indonesia, Kriminolog Universitas Indonesia dan anggota Komisi Pemilihan Umum 2001-2007.
+Drs. Mulyana Wira Kusumah adalah seorang akademisi Indonesia, Kriminolog Universitas Indonesia dan anggota Komisi Pemilihan Umum 2001-2007.
 ## Karier
 Sebelumnya ia adalah tokoh KIPP (Komisi Independen Pemantau Pemilu) dan staff pengajar FISIP Universitas Indonesia, juga pernah bergiat di Lembaga Bantuan Hukum (LBH) Jakarta.
 Tahun 2005 ia dijebak oleh auditor BPK Khairansyah Salman, yang terlibat korupsi Dana Abadi Umat dan Korupsi SKK Migas saat ini.

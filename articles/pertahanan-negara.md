@@ -2,7 +2,7 @@
 title: Pertahanan negara
 category: Politik
 summary: Pertahanan negara disebut juga pertahanan nasional adalah segala usaha untuk mempertahankan kedaulatan negara, keutuhan wilayah sebuah negara dan keselamatan segenap bangsa dari ancaman dan gangguan terhadap keutuhan bangsa dan negara.
-tags: politik, militer, pertahanan, negara
+tags: militer, pertahanan, negara
 ---
 
 Pertahanan negara disebut juga pertahanan nasional adalah segala usaha untuk mempertahankan kedaulatan negara, keutuhan wilayah sebuah negara dan keselamatan segenap bangsa dari ancaman dan gangguan terhadap keutuhan bangsa dan negara.
@@ -14,10 +14,10 @@ Dalam bahasa militer, pertahanan adalah cara-cara untuk menjamin perlindungan da
 ## Jenis pertahanan
 Pertahanan negara meliputi dua jenis pertahanan, yaitu pertahanan militer dan pertahanan nonmiliter.
 ## Komponen pertahanan
-Di Indonesia, sistem pertahanan negara yang berlaku adalah Sistem Pertahanan Kemanan Rakyat Semesta ,yang di mana dalam menghadapi ancaman militer menempatkan Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia sebagai " komponen utama " SISHANKAMRATA yang didukung oleh "komponen cadangan" dan "komponen pendukung".
+Di Indonesia, sistem pertahanan negara yang berlaku adalah Sistem Pertahanan Kemanan Rakyat Semesta,yang di mana dalam menghadapi ancaman militer menempatkan Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia sebagai " komponen utama " SISHANKAMRATA yang didukung oleh "komponen cadangan" dan "komponen pendukung".
 Sistem Pertahanan Negara dalam menghadapi ancaman nonmiliter menempatkan lembaga pemerintah di luar bidang pertahanan sebagai unsur utama, sesuai dengan bentuk dan sifat ancaman yang dihadapi dengan didukung oleh unsur unsur lain dari kekuatan bangsa.
 ## Komponen utama
-"Komponen utama" adalah Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia sesuai UUD 1945 Bab Sishankamrata pasal 30 ayat 2 .
+"Komponen utama" adalah Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia sesuai UUD 1945 Bab Sishankamrata pasal 30 ayat 2.
 ## Komponen cadangan
 "Komponen cadangan" (Komcad) adalah "sumber daya nasional" yang telah disiapkan untuk dikerahkan melalui mobilisasi guna memperbesar dan memperkuat kekuatan dan kemampuan komponen utama.
 ## Komponen pendukung

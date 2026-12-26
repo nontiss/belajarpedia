@@ -1,11 +1,11 @@
 ---
 title: Kalimantan Utara
 category: Kalimantan Utara
-summary: Kalimantan Utara (diakronimkan sebagai Kaltara ) adalah sebuah provinsi di Indonesia yang berada di bagian utara Pulau Kalimantan.
-tags: kalimantan utara, provinsi di indonesia, negara dan wilayah yang didirikan tahun 2012, kalimantan, utara
+summary: Kalimantan Utara (diakronimkan sebagai Kaltara) adalah sebuah provinsi di Indonesia yang berada di bagian utara Pulau Kalimantan.
+tags: provinsi di indonesia, negara dan wilayah yang didirikan tahun 2012, kalimantan, utara
 ---
 
-Kalimantan Utara (diakronimkan sebagai Kaltara ) adalah sebuah provinsi di Indonesia yang berada di bagian utara Pulau Kalimantan. Provinsi ini merupakan salah satu provinsi berbatasan langsung dengan Malaysia, tepatnya negara bagian Sabah dan Sarawak. Pusat pemerintahan Kalimantan Utara saat ini berada di Tanjung Selor, yang juga berfungsi sebagai pusat pemerintahan Kabupaten Bulungan. Pada semester pertama tahun 2026, jumlah penduduk kalimantan Utara tercatat sebanyak 794.807 jiwa.
+Kalimantan Utara (diakronimkan sebagai Kaltara) adalah sebuah provinsi di Indonesia yang berada di bagian utara Pulau Kalimantan. Provinsi ini merupakan salah satu provinsi berbatasan langsung dengan Malaysia, tepatnya negara bagian Sabah dan Sarawak. Pusat pemerintahan Kalimantan Utara saat ini berada di Tanjung Selor, yang juga berfungsi sebagai pusat pemerintahan Kabupaten Bulungan. Pada semester pertama tahun 2026, jumlah penduduk kalimantan Utara tercatat sebanyak 794.807 jiwa.
 Sebelum pemekaran provinsi Papua Pegunungan, Papua Selatan, Papua Tengah dan Papua Barat Daya, Kalimantan Utara menjadi provinsi termuda di Indonesia, yang disahkan menjadi provinsi dalam rapat paripurna DPR pada tanggal 25 Oktober 2012 berdasarkan Undang-undang Nomor 20 Tahun 2012.
 Kementerian Dalam Negeri menetapkan 11 daerah otonomi baru yang terdiri atas satu provinsi dan 10 kabupaten, termasuk Kalimantan Utara pada hari Senin, 22 April 2013. Bersama dengan penetapan itu, Menteri Dalam Negeri Gamawan Fauzi melantik kepala daerah masing-masing, termasuk pejabat Gubernur Kalimantan Utara yakni Irianto Lambrie. Infrastruktur pemerintahan Kalimantan Utara masih dalam proses persiapan yang direncanakan akan berlangsung paling lama dalam 1 tahun.
 ## Sejarah
@@ -41,9 +41,9 @@ Rumat adat Kalimantan Utara adalah Rumah Baloy yaitu rumah panggung khas masyara
 Makanan dan minuman dari Kalimantan Utara yang dipengaruhi oleh etnis yang mendiami provinsi ini dengan ciri utama penggunaan bahan seperti ikan air tawar dan minim rempah. Adapun hidangan yang ditemukan di Kalimantan Utara adalah sebagai berikut:
 - Ilui atau inau, berupa pati dari sagu dan singkong
 - Tutut atak, ikan air tawar yang dibakar dalam bambu
-- Lerek , bubur berbahan nasi atau singkong
+- Lerek, bubur berbahan nasi atau singkong
 - Lerek fazang dao blusut
-- Teluk , ikan pelian fermentasi
-- Bitter kicep , bubur jamur
+- Teluk, ikan pelian fermentasi
+- Bitter kicep, bubur jamur
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kalimantan_Utara

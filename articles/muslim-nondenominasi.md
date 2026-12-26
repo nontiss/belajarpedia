@@ -1,16 +1,16 @@
 ---
 title: Muslim nondenominasi
 category: Islam
-summary: Muslim nondenominasi ( ) adalah Muslim yang menganut ajaran Islam yang tidak terbatas pada denominasi (aliran) tertentu.
-tags: islam, cabang islam, muslim, nondenominasi
+summary: Muslim nondenominasi adalah Muslim yang menganut ajaran Islam yang tidak terbatas pada denominasi (aliran) tertentu.
+tags: cabang islam, muslim, nondenominasi
 ---
 
-Muslim nondenominasi ( ) adalah Muslim yang menganut ajaran Islam yang tidak terbatas pada denominasi (aliran) tertentu. Di berbagai survei yang meminta respondennya mengisi kolom denominasi agama mereka, beberapa Muslim menyebut dirinya "sekadar Muslim" atau "Muslim biasa". Dalam bahasa Arab, mereka disebut ghayr muqallids . Muslim seperti ini mempertahankan pendiriannya dengan merujuk pada Surah Al-An'am ayat 159, atau Surah Ali Imran ayat 103, yang sama-sama melarang pembentukan cabang, aliran, atau denominasi. Sedikitnya satu dari lima Muslim di 22 negara mengaku sebagai Muslim nondenominasi. Pew Research Center's Religion & Public Life Project melaporkan bahwa sebagian besar Muslim di enam negara adalah Muslim nondenominasi, yaitu Kazakhstan (74%), Albania (65%), Kirgizstan (64%), Indonesia (56%), Uzbekistan (54%), dan Mali (55%).
+Muslim nondenominasi adalah Muslim yang menganut ajaran Islam yang tidak terbatas pada denominasi (aliran) tertentu. Di berbagai survei yang meminta respondennya mengisi kolom denominasi agama mereka, beberapa Muslim menyebut dirinya "sekadar Muslim" atau "Muslim biasa". Dalam bahasa Arab, mereka disebut ghayr muqallids. Muslim seperti ini mempertahankan pendiriannya dengan merujuk pada Surah Al-An'am ayat 159, atau Surah Ali Imran ayat 103, yang sama-sama melarang pembentukan cabang, aliran, atau denominasi. Sedikitnya satu dari lima Muslim di 22 negara mengaku sebagai Muslim nondenominasi. Pew Research Center's Religion & Public Life Project melaporkan bahwa sebagian besar Muslim di enam negara adalah Muslim nondenominasi, yaitu Kazakhstan (74%), Albania (65%), Kirgizstan (64%), Indonesia (56%), Uzbekistan (54%), dan Mali (55%).
 ## Etimologi
 ## Non-
 Deskripsi non- dapat digunakan misalnya dalam kaitannya dengan kajian Islam di lembaga pendidikan yang tidak terbatas ruang lingkupnya pada satu madzhab tertentu. Untuk Muslim non-denominasi, Pew menggunakan deskripsi "memilih untuk tidak berafiliasi" sementara pejabat Rusia menggunakan istilah "Muslim yang tidak terafiliasi" untuk mereka yang tidak termasuk cabang atau denominasi mana pun.
 ## =
-Istilah , yang berarti "pengikut yang tidak buta", dapat digunakan untuk menggambarkan penganut gerakan Islam seperti Salafisme dan Ahl-e-Hadis yang tidak harus mengikuti aturan dari tradisional tertentu tetapi mengidentifikasi sebagai Muslim Sunni.
+Istilah, yang berarti "pengikut yang tidak buta", dapat digunakan untuk menggambarkan penganut gerakan Islam seperti Salafisme dan Ahl-e-Hadis yang tidak harus mengikuti aturan dari tradisional tertentu tetapi mengidentifikasi sebagai Muslim Sunni.
 ## Ikhtisar
 ## Sejarah sektarianisme
 Setelah kematian Nabi Muhammad, muncul dua pandangan yang saling bertentangan tentang siapa yang harus menggantikannya sebagai pemimpin komunitas Muslim. Beberapa Muslim, yang percaya bahwa Muhammad tidak pernah secara jelas menyebutkan penggantinya, menggunakan tradisi Arab untuk memilih pemimpin mereka melalui sebuah dewan anggota komunitas yang berpengaruh. Sedangkan lain percaya bahwa Muhammad telah memilih sepupu dan menantunya Ali bin Abi Thalib untuk menggantikannya. Bagi kaum Syiah, Ali dan Imam yang menggantikannya secara bertahap menjadi perwujudan bimbingan Tuhan yang berkelanjutan, dan mereka cenderung menekankan fungsi keagamaan dari kekhalifahan dan menyesalkan kompromi politik yang telah dilakukan oleh Imam-imam mereka sebelumnya. Sunni memiliki kecenderungan untuk membatasi peran religius Khalifah dan lebih mudah menerima dimensi politik dan profan. Persepsi ini sebagian disebabkan oleh ketergantungan pada sumber-sumber yang sangat ideologis yang telah diterima sebagai karya sejarah yang dapat diandalkan, dan juga karena sebagian besar dari populasinya adalah Sunni.

@@ -2,24 +2,24 @@
 title: Anguilla
 category: Anguilla
 summary: Anguilla is a British Overseas Territory of the Caribbean region in the North Atlantic Ocean.
-tags: anguilla, 1650 establishments in north america, 1650 establishments in the british empire
+tags: 1650 establishments in north america, 1650 establishments in the british empire
 ---
 
-Anguilla is a British Overseas Territory of the Caribbean region in the North Atlantic Ocean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin. The territory consists of the main island of Anguilla, approximately long by wide at its widest point, together with a number of much smaller islands and cays with no permanent population. The territory's capital is The Valley. The total land area of the territory is , with a population of approximately in .
+Anguilla is a British Overseas Territory of the Caribbean region in the North Atlantic Ocean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin. The territory consists of the main island of Anguilla, approximately long by wide at its widest point, together with a number of much smaller islands and cays with no permanent population. The territory's capital is The Valley. The total land area of the territory is, with a population of approximately in.
 ## Etymology
-The Indigenous Arawakan name for the island was Malliouhana .
+The Indigenous Arawakan name for the island was Malliouhana.
 ## History
 Anguilla was first settled by Indigenous American peoples who migrated from South America.
 There are two known petroglyph sites in Anguilla: Big Spring and Fountain Cavern. The rock ledges of Big Spring contain more than 100 petroglyphs (dating back to AD 600–1200), the majority consisting of three indentations that form faces.
 Precisely when Anguilla was first seen by Europeans is uncertain. Some sources claim that Columbus sighted the island during his second voyage in 1493, while others state that the first European explorer was the French Huguenot nobleman and merchant René Goulaine de Laudonnière in 1564.
 Traditional accounts state that Anguilla was first colonised by English settlers from Saint Kitts, beginning in 1650. The settlers focused on planting tobacco and, to a lesser extent, cotton. The French attacked again in 1688, 1745 and 1796, causing much destruction but failing to capture the island. By 1672, a slave depot existed on the island of Nevis, serving the Leeward Islands. While the time of African arrival in Anguilla is difficult to place precisely, archival evidence indicates a substantial African presence of at least 100 enslaved people by 1683. They seem to have come from Central Africa as well as West Africa. The slaves were forced to work on plantations growing sugar, which had begun to replace tobacco as Anguilla's main crop. Many planters subsequently sold up or left the island. Many Anguillans had no wish to be a part of that union, however, resenting the dominance of St Kitts within it.
-The events, led by Atlin Harrigan and Ronald Webster, among others, became known as the Anguillan Revolution. Its goal was not independence per se , but rather to gain separation from Saint Kitts and Nevis and a return to being a British colony.
+The events, led by Atlin Harrigan and Ronald Webster, among others, became known as the Anguillan Revolution. Its goal was not independence per se, but rather to gain separation from Saint Kitts and Nevis and a return to being a British colony.
 With negotiations failing to break the deadlock, a second referendum was held, which confirmed the desire for separation from St Kitts, and the Republic of Anguilla was declared unilaterally, with Ronald Webster as president. Efforts by British envoy, William Whitlock, failed to break the impasse.
 ## Geology
 Anguilla (and the wider Anguilla Bank) is of volcanic origin, lying on the Lesser Antilles volcanic island arc, and tuffs and volcaniclastic breccias of Eocene age are exposed locally on the island. The island was largely submerged during the Miocene, leading to the formation of the reefal limestone Anguilla Formation, which was subsequently tectonically uplifted and covers most of the island today. Since the late Pleistocene, however, Anguilla has undergone tectonic subsidence at a rate of around 1–2 mm/yr.
 ## Climate
 ## Temperature
-Northeastern trade winds keep this tropical island relatively cool and dry. Average annual temperature is . In October 2023, the destroyer HMS Dauntless (which had temporarily replaced the River -class patrol vessel HMS Medway on her normal Caribbean tasking), visited the territory in order to assist local authorities in preparing for the climax of the hurricane season.
+Northeastern trade winds keep this tropical island relatively cool and dry. Average annual temperature is. In October 2023, the destroyer HMS Dauntless (which had temporarily replaced the River -class patrol vessel HMS Medway on her normal Caribbean tasking), visited the territory in order to assist local authorities in preparing for the climax of the hurricane season.
 ## Population
 ## Demographics
 The majority of residents (90.08%) are of West African ancestry, most of whom are the descendants of enslaved people transported from Africa.
@@ -55,7 +55,7 @@ Shara Proctor, British Long Jump Silver Medalist at the World Championships in B
 Keith Connor, triple jumper, is also an Anguillan. He represented Great Britain and England and achieved several international titles including Commonwealth and European Games gold medals and an Olympic bronze medal. Connor later became Head Coach of Australia Athletics.
 ## Natural history
 ## Wildlife
-Anguilla has habitat for the Cuban tree frogs ( Osteopilus septentrionalis ). The red-footed tortoise ( Chelonoidis carbonaria ) is a species of tortoise found here, which originally came from South America. All three animals are introductions.
+Anguilla has habitat for the Cuban tree frogs (Osteopilus septentrionalis). The red-footed tortoise (Chelonoidis carbonaria) is a species of tortoise found here, which originally came from South America. All three animals are introductions.
 ## Notable people
 - Zharnel Hughes (born 1995), sprinter
 - Dee-Ann Kentish-Rogers (born 1993), politician, model and Miss Universe Great Britain 2018
@@ -67,7 +67,7 @@ Anguilla's thin arid soil being largely unsuitable for agriculture, the island h
 Anguilla's financial system comprises seven banks, two money services businesses, more than 40 company managers, more than 50 insurers, 12 brokers, more than 250 captive intermediaries, more than 50 mutual funds, and eight trust companies.
 Anguilla has become a popular tax haven, having no capital gains, estate, profit, sales, or corporate taxes. In April 2011, faced with a mounting deficit, it introduced a 3% "Interim Stabilisation Levy", Anguilla's first form of income tax. Anguilla also has a 0.75% property tax.
 Anguilla aims to obtain 15% of its energy from solar power to become less reliant on expensive imported diesel. The Climate & Development Knowledge Network is helping the government gather the information it needs to change the territory's legislation, so that it can integrate renewables into its grid. Barbados has also made good progress in switching to renewables, but many other Small Island Developing States are still at the early stages of planning how to integrate renewable energy into their grids. "For a small island we're very far ahead," said Beth Barry, Coordinator of the Anguilla Renewable Energy Office. "We've got an Energy Policy and a draft Climate Change policy and have been focusing efforts on the question of sustainable energy supply for several years now. As a result, we have a lot of information we can share with other islands."
-According to a Bloomberg report, due to a skyrocketing interest in artificial intelligence, Anguilla was expected to profit in 2023 from a surge in demand for web addresses ending with the country's top-level domain .ai. The total number of registrations of .ai domain names had already doubled in 2022, and according to Vince Cate, who has managed the top-level domain, Anguilla will bring in as much as $30 million in domain-registration fees for 2023. , the government reported 105.5 million East Caribbean dollars (US$39m), about a quarter of the government's total revenue for the year, and expects this to increase by another 25% next year.
+According to a Bloomberg report, due to a skyrocketing interest in artificial intelligence, Anguilla was expected to profit in 2023 from a surge in demand for web addresses ending with the country's top-level domain.ai. The total number of registrations of.ai domain names had already doubled in 2022, and according to Vince Cate, who has managed the top-level domain, Anguilla will bring in as much as $30 million in domain-registration fees for 2023., the government reported 105.5 million East Caribbean dollars (US$39m), about a quarter of the government's total revenue for the year, and expects this to increase by another 25% next year.
 ## Transportation
 ## Air
 Anguilla is served by Clayton J. Lloyd International Airport (prior to 4 July 2010 known as Wallblake Airport). The primary runway at the airport is in length and can accommodate moderate-sized aircraft. Regional scheduled passenger services connect to various other Caribbean islands via local airlines.
@@ -82,7 +82,7 @@ There is also a charter service which offers boat trips from Blowing Point, Angu
 ## Government
 - Government of Anguilla—Official government website
 ## General information
-- Anguilla. The World Factbook . Central Intelligence Agency.
+- Anguilla. The World Factbook. Central Intelligence Agency.
 - Anguilla from UCB Libraries GovPubs
 - Anguilla Focus
 - battle for freedom -- youtube video compilation archived at Ghostarchive.org on 18 May 2022

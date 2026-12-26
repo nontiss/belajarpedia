@@ -1,11 +1,11 @@
 ---
 title: Tingkat keselamatan hayati
 category: Toksikologi
-summary: Tingkat keselamatan hayati (bahasa Inggris: biosafety level ) adalah level atau tingkatan keselamatan yang diperlukan untuk penanganan agen biologi.
-tags: toksikologi, bahaya hayati, tingkat, keselamatan, hayati
+summary: Tingkat keselamatan hayati (bahasa Inggris: biosafety level) adalah level atau tingkatan keselamatan yang diperlukan untuk penanganan agen biologi.
+tags: bahaya hayati, tingkat, keselamatan, hayati
 ---
 
-Tingkat keselamatan hayati (bahasa Inggris: biosafety level ) adalah level atau tingkatan keselamatan yang diperlukan untuk penanganan agen biologi. Centers for Disease Control and Prevention atau "Pusat Pencegahan dan Penanganan Penyakit" yang berpusat di Amerika Serikat menspesifikasikan empat level penanganan keselamatan biologi.
+Tingkat keselamatan hayati (bahasa Inggris: biosafety level) adalah level atau tingkatan keselamatan yang diperlukan untuk penanganan agen biologi. Centers for Disease Control and Prevention atau "Pusat Pencegahan dan Penanganan Penyakit" yang berpusat di Amerika Serikat menspesifikasikan empat level penanganan keselamatan biologi.
 Contoh laboratorium dengan level keselamatan biologi adalah USAMRIID (U.S. Army Medical Research Institute for Infectious Diseases.)
 ## Level 1
 Level keselamatan biologi 1 diperuntukkan bagi agen-agen yang diketahui tidak menyebabkan penyakit pada manusia dewasa yang sehat dan bahaya potensial yang minimal bagi pekerja laboratorium dan lingkungan. Laboratorium tidak memerlukan lokasi terpisah dari lokasi umum dalam suatu bangunan. Contoh agen biologi kategori level keselamatan biologi 1 antara lain: bacillus subtilis, hepatitis, E. Coli dan virus cacar air.

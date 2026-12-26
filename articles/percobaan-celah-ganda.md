@@ -2,7 +2,7 @@
 title: Percobaan celah ganda
 category: Mekanika gelombang
 summary: Percobaan celah ganda merupakan eksperimen berupa pancaran berkas cahaya yang dibuat berdifraksi melalui dua celah, menciptakan keliman atau pola seperti-gelombang di layar.
-tags: mekanika gelombang, mekanika kuantum, fisika kuantum, percobaan, celah
+tags: mekanika kuantum, fisika kuantum, percobaan, celah
 ---
 
 Percobaan celah ganda merupakan eksperimen berupa pancaran berkas cahaya yang dibuat berdifraksi melalui dua celah, menciptakan keliman atau pola seperti-gelombang di layar. Keliman ini memiliki bagian terang dan gelap sesuai dengan cahaya yang mengalami gangguan membangun dan merusak. Eksperimen ini dapat juga dilakukan dengan pancaran elektron atau atom, menunjukan gangguan yang mirip; Ini diambil sebagai bukti dari dualitas gelombang-partikel dijelaskan dalam fisika kuantum.

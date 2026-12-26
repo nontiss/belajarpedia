@@ -1,11 +1,11 @@
 ---
 title: Leandro Paredes
 category: Pemain sepak bola Argentina
-summary: Leandro Daniel Paredes ( ) adalah pemain sepak bola profesional Argentina yang bermain sebagai gelandang bertahan untuk klub Divisi Utama Argentina Boca Juniors dan tim nasional Argentina.
-tags: pemain sepak bola argentina, pemain boca juniors, pemain chievo verona, leandro, paredes
+summary: Leandro Daniel Paredes adalah pemain sepak bola profesional Argentina yang bermain sebagai gelandang bertahan untuk klub Divisi Utama Argentina Boca Juniors dan tim nasional Argentina.
+tags: pemain boca juniors, pemain chievo verona, leandro, paredes
 ---
 
-Leandro Daniel Paredes ( ) adalah pemain sepak bola profesional Argentina yang bermain sebagai gelandang bertahan untuk klub Divisi Utama Argentina Boca Juniors dan tim nasional Argentina.
+Leandro Daniel Paredes adalah pemain sepak bola profesional Argentina yang bermain sebagai gelandang bertahan untuk klub Divisi Utama Argentina Boca Juniors dan tim nasional Argentina.
 ## Karier klub
 ## Boca Juniors
 Paredes melakukan debut di liga untuk Boca Juniors dalam kekalahan tandang 2–0 melawan Argentinos Juniors pada 6 November 2010. Pada 29 Januari 2014, ia bergabung dengan klub Serie A Italia Chievo Verona untuk sisa musim 2013–14.

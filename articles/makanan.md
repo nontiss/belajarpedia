@@ -2,7 +2,7 @@
 title: Makanan
 category: Makanan
 summary: Makanan atau panganan merupakan salah satu zat yang dimakan oleh makhluk hidup untuk mendapatkan nutrisi yang kemudian diolah menjadi energi.
-tags: makanan, 1000 artikel penting wikipedia
+tags:
 ---
 
 Makanan atau panganan merupakan salah satu zat yang dimakan oleh makhluk hidup untuk mendapatkan nutrisi yang kemudian diolah menjadi energi. Karbohidrat, lemak, protein, vitamin, dan mineral merupakan nutrien dalam makanan yang dibutuhkan oleh tubuh. Cairan untuk dikonsumsi sering disebut minuman, tetapi kata 'makanan' juga bisa digunakan untuk menggantikannya. Makanan yang dikonsumsi oleh manusia disebut pangan, sedangkan makanan yang dikonsumsi oleh hewan disebut pakan. Oleh karena itu, makanan memiliki peran yang sangat penting dalam menjaga kelangsungan hidup dan kesehatan makhluk hidup.

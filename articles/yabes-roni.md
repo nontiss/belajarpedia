@@ -1,11 +1,11 @@
 ---
 title: Yabes Roni
 category: Pemain sepak bola Indonesia
-summary: Yabes Roni Malaifani ( ) adalah seorang pemain sepak bola profesional Indonesia yang bermain sebagai pemain sayap untuk klub Liga Super Indonesia Persis Solo, dipinjamkan dari Bali United.
-tags: pemain sepak bola indonesia, tokoh nusa tenggara timur, tokoh dari alor, yabes
+summary: Yabes Roni Malaifani adalah seorang pemain sepak bola profesional Indonesia yang bermain sebagai pemain sayap untuk klub Liga Super Indonesia Persis Solo, dipinjamkan dari Bali United.
+tags: tokoh nusa tenggara timur, tokoh dari alor, yabes
 ---
 
-Yabes Roni Malaifani ( ) adalah seorang pemain sepak bola profesional Indonesia yang bermain sebagai pemain sayap untuk klub Liga Super Indonesia Persis Solo, dipinjamkan dari Bali United.
+Yabes Roni Malaifani adalah seorang pemain sepak bola profesional Indonesia yang bermain sebagai pemain sayap untuk klub Liga Super Indonesia Persis Solo, dipinjamkan dari Bali United.
 ## Kehidupan Awal
 Lahir di Alor Moro pada 6 Februari 1995, Yabes harus menempuh perjalanan menggunakan transportasi umum selama 1 jam untuk mengasah kemampuan sepak bolanya. Meskipun hanya bergabung dengan klub kampung halamannya, semangat kakak tertua dari dua bersaudara ini tidak pernah padam. Yabes sendiri mengakui bahwa bakatnya pertama kali ditemukan oleh pelatih, Indra Sjafri pada pertengahan Juni 2013 lalu. Saat itu, Indra Sjafri sedang berkeliling Indonesia mencari pemain untuk direkrut guna memperkuat Indonesia di Kejuaraan U-19 AFF dan Kejuaraan U-19 AFC.
 Indra kemudian membuka proses seleksi di Kupang, Nusa Tenggara Timur (NTT). Mendengar kabar tersebut, Yabes yang saat itu baru berusia 18 tahun memutuskan untuk terbang ke lokasi seleksi.

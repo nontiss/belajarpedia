@@ -2,7 +2,7 @@
 title: Air Terjun Moramo
 category: Air terjun di Sulawesi Tenggara
 summary: Air Terjun Moramo terletak di kawasan Hutan Suaka Alam Tanjung Peropa, Sulawesi Tenggara dan merupakan air terjun bertingkat (cascade) yang indah dengan ketinggian sekitar 100 meter.
-tags: air terjun di sulawesi tenggara, bentang alam kabupaten konawe selatan, moramo  konawe selatan, terjun, moramo
+tags: bentang alam kabupaten konawe selatan, moramo konawe selatan, terjun, moramo
 ---
 
 Air Terjun Moramo terletak di kawasan Hutan Suaka Alam Tanjung Peropa, Sulawesi Tenggara dan merupakan air terjun bertingkat (cascade) yang indah dengan ketinggian sekitar 100 meter. Dari ketinggian tersebut, air mengalir melewati tujuh tingkatan utama. Di samping 7 tingkatan utama tersebut, terdapat juga 60 tingkatan kecil yang sekaligus berfungsi sebagai tempat penampungan air (semacam kolam air). Dari sekian banyak kolam tersebut, hanya satu yang dapat dimanfaatkan untuk berenang, yaitu kolam yang terletak di tingkat kedua dari 7 tingkatan utama air terjun tersebut.

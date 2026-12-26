@@ -1,11 +1,11 @@
 ---
 title: Wironegoro
 category: Pangeran Yogyakarta
-summary: Kanjeng Pangeran Harya Wironegoro ( , dengan nama Nieko Messa Yudha ) adalah suami dari GKR Mangkubumi, putri pertama Hamengkubuwana X dengan Ratu Hemas sekaligus putri mahkota dari Kasultanan Ngayogyakarta Hadiningrat.
-tags: pangeran yogyakarta, alumni universitas surrey, alumni universitas gadjah mada, wironegoro
+summary: Kanjeng Pangeran Harya Wironegoro (dengan nama Nieko Messa Yudha) adalah suami dari GKR Mangkubumi, putri pertama Hamengkubuwana X dengan Ratu Hemas sekaligus putri mahkota dari Kasultanan Ngayogyakarta Hadiningrat.
+tags: alumni universitas surrey, alumni universitas gadjah mada, wironegoro
 ---
 
-Kanjeng Pangeran Harya Wironegoro ( , dengan nama Nieko Messa Yudha ) adalah suami dari GKR Mangkubumi, putri pertama Hamengkubuwana X dengan Ratu Hemas sekaligus putri mahkota dari Kasultanan Ngayogyakarta Hadiningrat.
+Kanjeng Pangeran Harya Wironegoro (dengan nama Nieko Messa Yudha) adalah suami dari GKR Mangkubumi, putri pertama Hamengkubuwana X dengan Ratu Hemas sekaligus putri mahkota dari Kasultanan Ngayogyakarta Hadiningrat.
 ## Masa Kecil dan Pendidikan
 Pangeran Wironegoro dibesarkan di Surabaya dan Jakarta hingga menginjak bangku sekolah menengah atas, di mana ia bersekolah di SMA Negeri 23 Jakarta dan SMA PSKD I Jakarta. Dia kemudian melanjutkan sekolahnya ke Program D-3 di Sekolah Tinggi Pariwisata Bandung atau yg biasa disebut NHI. Setelah lulus, Wironegoro kemudian melanjutkan kuliahnya ke International Hotel Management Institute di Luzern, Swiss. Selanjutnya, dia melanjutkan ke programme S-2 untuk Tourism Management di University of Surrey di Inggris. Setelah menikah, Wironegoro masih melanjutkan studi di sela-sela kesibukannya dan meraih gelar doktor dari Universitas Gadjah Mada.
 ## Pernikahan

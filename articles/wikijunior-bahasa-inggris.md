@@ -8,7 +8,7 @@ tags: wikijunior, bahasa, inggris
 ## Apa tata penulisan yang digunakan bahasa ini?
 Bahasa Inggris menggunakan alfabet Romawi, alfabet yang aslinya digunakan untuk menulis Latin. Kini, alfabet Romawi hampir digunakan oleh semua bahasa di Eropa. Bahasa Inggris meminjam 26 huruf untuk menulis dari kiri ke kanan.
 ## Berapa banyak orang yang menuturkan bahasa ini?
-Lebih dari 380 juta orang menuturkan bahasa Inggris sebagai bahasa ibu mereka, karena mereka mempelajarinya sedari kecil. Meski begitu, miliaran orang di dunia belajar bahasa Inggris di saat dewasa. Penutur ibu bahasa Inggris lebih sedikit jika dibanding penutur ibu bahasa Tionghoa Mandarin. Bahasa Inggris disetujui oleh banyak pihak sebagai basantara , yakni bahasa yang digunakan banyak bangsa dalam urusan diplomatik, bisnis, dan dunia keilmuan.
+Lebih dari 380 juta orang menuturkan bahasa Inggris sebagai bahasa ibu mereka, karena mereka mempelajarinya sedari kecil. Meski begitu, miliaran orang di dunia belajar bahasa Inggris di saat dewasa. Penutur ibu bahasa Inggris lebih sedikit jika dibanding penutur ibu bahasa Tionghoa Mandarin. Bahasa Inggris disetujui oleh banyak pihak sebagai basantara, yakni bahasa yang digunakan banyak bangsa dalam urusan diplomatik, bisnis, dan dunia keilmuan.
 ## Di mana bahasa ini dipertuturkan?
 Bahasa Inggris sebagai bahasa ibu dituturkan di Britania Raya, Irlandia, Amerika Serikat, Kanada, Afrika Selatan (bersama dengan bahasa lain), Australia, Selandia Baru, dan masih banyak lagi.
 ## Bagaimana sejarah bahasa ini?
@@ -27,7 +27,7 @@ Inggris Lama kemudian menjadi Inggris Pertengahan, yang sedikit lebih mirip ke I
 Berikut contoh bahasa Inggris Pertengahan pada 1300-an, dari The Canterbury Tales karya Geoffrey Chaucer:
 Pada 1500-an, William Shakespeare memainkan banyak peran dalam menciptakan bahasa Inggris modern. Baik Shakespeare maupun Chaucer, mereka menulis karya drama dalam bahasa lisan mereka, yakni bahasa Inggris. Sebelum masa itu, karya tulis kebanyakan ditulis dalam bahasa Latin, atau Prancis. Latin dianggap sebagai bahasa profesional, digunakan oleh para sarjana. Chaucer dan Shakespeare merupakan segelintir orang yang menulis cerita bagus dalam bahasa Inggris.
 ## Beberapa penulis atau penyair terkenal mempertuturkan bahasa ini
-William Shakespeare, dalam menulis bait , dia merupakan penulis lusinan drama dan beberapa ratus soneta. Banyak penulis prosa Inggris terkenal, seperti Mary Shelley, penulis cerita Frankenstein , Jane Austen, penulis Pride and Prejudice , dan Charles Dickens, penulis A Tale of Two Cities , berasal dari era Romantik dan Viktoria, yang berlangsung pada 1800-an.
+William Shakespeare, dalam menulis bait, dia merupakan penulis lusinan drama dan beberapa ratus soneta. Banyak penulis prosa Inggris terkenal, seperti Mary Shelley, penulis cerita Frankenstein, Jane Austen, penulis Pride and Prejudice, dan Charles Dickens, penulis A Tale of Two Cities, berasal dari era Romantik dan Viktoria, yang berlangsung pada 1800-an.
 Enid Bylton merupakan salah satu dari sekian banyaknya penulis fiksi Inggris untuk anak-anak. Dia dikenal karena menulis seri buku yang menampilkan karakter berulang. Karakter paling terkenal yaitu Noddy. Buku-bukunya telah dijual di seluruh dunia, laku hingga 400 juta buku. Pada 2006, Blyton merupakan penulis ke-5 paling populer di dunia. Terdepat lebih dari 3.300 terjemahan dari karya-karyanya.
 ## Apa lagu/puisi/cerita yang bisa kupelajari dalam bahasa ini?
 

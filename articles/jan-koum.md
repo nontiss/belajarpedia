@@ -1,11 +1,11 @@
 ---
 title: Jan Koum
 category: Kelahiran 1976
-summary: Jan Borysovych Koum (lahir 24 Februari 1976 ) adalah seorang pengusaha dan programmer komputer miliarder asal Amerika Serikat.
-tags: kelahiran 1976, tokoh hidup, miliarder amerika serikat
+summary: Jan Borysovych Koum (lahir 24 Februari 1976) adalah seorang pengusaha dan programmer komputer miliarder asal Amerika Serikat.
+tags: tokoh hidup, miliarder amerika serikat
 ---
 
-Jan Borysovych Koum (lahir 24 Februari 1976 ) adalah seorang pengusaha dan programmer komputer miliarder asal Amerika Serikat. Ia adalah salah satu pendiri sekaligus mantan CEO WhatsApp, sebuah aplikasi perpesanan seluler yang diakuisisi oleh Facebook pada tahun 2014 senilai US$19,3 miliar. Menurut Forbes , kekayaan bersihnya diperkirakan mencapai US$15,2 miliar per Oktober 2023, menjadikannya salah satu orang terkaya di dunia. Koum menempati peringkat ke-44 dalam daftar orang Amerika terkaya versi Forbes pada tahun 2023, dengan kekayaan bersih sebesar $15,1 miliar.
+Jan Borysovych Koum (lahir 24 Februari 1976) adalah seorang pengusaha dan programmer komputer miliarder asal Amerika Serikat. Ia adalah salah satu pendiri sekaligus mantan CEO WhatsApp, sebuah aplikasi perpesanan seluler yang diakuisisi oleh Facebook pada tahun 2014 senilai US$19,3 miliar. Menurut Forbes, kekayaan bersihnya diperkirakan mencapai US$15,2 miliar per Oktober 2023, menjadikannya salah satu orang terkaya di dunia. Koum menempati peringkat ke-44 dalam daftar orang Amerika terkaya versi Forbes pada tahun 2023, dengan kekayaan bersih sebesar $15,1 miliar.
 ## Awal kehidupan
 Jan Koum lahir di Kyiv, yang saat itu masih menjadi bagian dari RSS Ukraina, pada 24 Februari 1976, dari sebuah keluarga Yahudi. Ia tumbuh besar di Fastiv. Pada tahun 1992, dalam usia 16 tahun, ia pindah bersama ibu dan neneknya ke Mountain View, California. Sebuah program bantuan sosial membantu keluarganya memperoleh apartemen kecil berkamar dua di sana. dan meninggal pada tahun 1997. Pada mulanya, sang ibu bekerja sebagai pengasuh anak, sementara Koum bekerja sebagai petugas kebersihan di sebuah toko kelontong. Ibunya meninggal pada tahun 2000 setelah lama berjuang melawan kanker.
 Pada tahun 1997, Koum bertemu dengan Brian Acton saat bekerja di Ernst & Young. Tak lama kemudian di tahun yang sama, ia direkrut oleh Yahoo! sebagai insinyur infrastruktur. Ia berhenti kuliah tak lama setelahnya. Sepanjang paruh pertama tahun 2016, Koum menjual saham Facebook senilai lebih dari $2,4 miliar, atau sekitar separuh dari seluruh kepemilikannya.

@@ -2,7 +2,7 @@
 title: Badan Hukum Saksi-Saksi Yehuwa
 category: Struktur Organisasi Saksi-Saksi Yehuwa
 summary: Sejumlah badan hukum digunakan oleh Saksi-Saksi Yehuwa di Amerika Serikat sendiri maupun di negara-negara lain.
-tags: struktur organisasi saksi-saksi yehuwa, badan, hukum, saksi
+tags: badan, hukum, saksi
 ---
 
 Sejumlah badan hukum digunakan oleh Saksi-Saksi Yehuwa di Amerika Serikat sendiri maupun di negara-negara lain. Penggunaan banyak badan hukum guna mempermudah pekerjaan mereka, bukannya memecah-belah Saksi-Saksi Yehuwa itu sendiri menjadi bagian dari sebuah geografi.

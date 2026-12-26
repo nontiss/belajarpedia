@@ -1,12 +1,12 @@
 ---
 title: Asterales
 category: Asterales
-summary: Asterales ( ) is an order of dicotyledonous flowering plants that includes the large family Asteraceae (or Compositae) known for composite flowers made of florets, and ten families related to the Asteraceae.
-tags: asterales, angiosperm orders
+summary: Asterales is an order of dicotyledonous flowering plants that includes the large family Asteraceae (or Compositae) known for composite flowers made of florets, and ten families related to the Asteraceae.
+tags: angiosperm orders
 ---
 
-Asterales ( ) is an order of dicotyledonous flowering plants that includes the large family Asteraceae (or Compositae) known for composite flowers made of florets, and ten families related to the Asteraceae. While asterids in general are characterized by fused petals, composite flowers consisting of many florets create the false appearance of separate petals (as found in the rosids).
-The order is cosmopolitan (plants found throughout most of the world including desert and frigid zones), and includes mostly herbaceous species, although a small number of trees (such as the Lobelia deckenii , the giant lobelia, and Dendrosenecio , giant groundsels) and shrubs are also present.
+Asterales is an order of dicotyledonous flowering plants that includes the large family Asteraceae (or Compositae) known for composite flowers made of florets, and ten families related to the Asteraceae. While asterids in general are characterized by fused petals, composite flowers consisting of many florets create the false appearance of separate petals (as found in the rosids).
+The order is cosmopolitan (plants found throughout most of the world including desert and frigid zones), and includes mostly herbaceous species, although a small number of trees (such as the Lobelia deckenii, the giant lobelia, and Dendrosenecio, giant groundsels) and shrubs are also present.
 Asterales are organisms that seem to have evolved from one common ancestor. Asterales share characteristics on morphological and biochemical levels. Synapomorphies (a character that is shared by two or more groups through evolutionary development) include the presence in the plants of oligosaccharide inulin, a nutrient storage molecule used instead of starch; and unique stamen morphology. The stamens are usually found around the style, either aggregated densely or fused into a tube, probably an adaptation in association with the plunger (brush; or secondary) pollination that is common among the families of the order, wherein pollen is collected and stored on the length of the pistil.
 ## Taxonomy
 The name and order Asterales is botanically venerable, dating back to at least 1926 in the Hutchinson system of plant taxonomy when it contained only five families, of which only two are retained in the APG III classification. Under the Cronquist system of taxonomic classification of flowering plants, Asteraceae was the only family in the group, but newer systems (such as APG II and APG III) have expanded it to 11. In the classification system of Rolf Dahlgren the Asterales were in the superorder Asteriflorae (also called Asteranae).
@@ -21,11 +21,11 @@ Asterales contain about 14% of eudicot diversity. From an analysis of relationsh
 The core Asterales are Stylidiaceae (six genera), APA clade (Alseuosmiaceae, Phellinaceae and Argophyllaceae, together seven genera), MGCA clade (Menyanthaceae, Goodeniaceae, Calyceraceae, in total twenty genera), and Asteraceae (about sixteen hundred genera). Other Asterales are Rousseaceae (four genera), Campanulaceae (eighty-four genera) and Pentaphragmataceae (one genus).
 All Asterales families are represented in the Southern Hemisphere; however, Asteraceae and Campanulaceae are cosmopolitan and Menyanthaceae nearly so.
 ## Uses
-The Asterales, by dint of being a super-set of the family Asteraceae, include some species grown for food, including the sunflower ( Helianthus annuus ), lettuce ( Lactuca sativa ) and chicory ( Cichorium ). Many are also used as spices and traditional medicines.
-Asterales are common plants and have many known uses. For example, pyrethrum (derived from Old World members of the genus Chrysanthemum ) is a natural insecticide with minimal environmental impact. Wormwood, derived from a genus that includes the sagebrush, is used as a source of flavoring for absinthe, a bitter classical liquor of European origin.
+The Asterales, by dint of being a super-set of the family Asteraceae, include some species grown for food, including the sunflower (Helianthus annuus), lettuce (Lactuca sativa) and chicory (Cichorium). Many are also used as spices and traditional medicines.
+Asterales are common plants and have many known uses. For example, pyrethrum (derived from Old World members of the genus Chrysanthemum) is a natural insecticide with minimal environmental impact. Wormwood, derived from a genus that includes the sagebrush, is used as a source of flavoring for absinthe, a bitter classical liquor of European origin.
 ## References
 ## Further reading
-- W. S. Judd, C. S. Campbell, E. A. Kellogg, P. F. Stevens, M. J. Donoghue (2002). Plant Systematics: A Phylogenetic Approach, 2nd edition. pp. 476–486 (Asterales). Sinauer Associates, Sunderland, Massachusetts. .
+- W. S. Judd, C. S. Campbell, E. A. Kellogg, P. F. Stevens, M. J. Donoghue (2002). Plant Systematics: A Phylogenetic Approach, 2nd edition. pp. 476–486 (Asterales). Sinauer Associates, Sunderland, Massachusetts..
 ## External links
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Asterales

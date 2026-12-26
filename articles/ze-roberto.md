@@ -1,11 +1,11 @@
 ---
 title: Zé Roberto
 category: Pemain sepak bola Brasil
-summary: José Roberto da Silva Jr. ( ), lebih dikenal sebagai Zé Roberto , adalah mantan pemain sepak bola profesional Brasil yang bermain sebagai bek sayap kiri atau gelandang.
-tags: pemain sepak bola brasil, pemain real madrid c.f., pemain bayer 04 leverkusen, roberto
+summary: José Roberto da Silva Jr., lebih dikenal sebagai Zé Roberto, adalah mantan pemain sepak bola profesional Brasil yang bermain sebagai bek sayap kiri atau gelandang.
+tags: pemain real madrid c.f., pemain bayer 04 leverkusen, roberto
 ---
 
-José Roberto da Silva Jr. ( ), lebih dikenal sebagai Zé Roberto , adalah mantan pemain sepak bola profesional Brasil yang bermain sebagai bek sayap kiri atau gelandang. Ia paling dikenal karena bermain untuk Bayer Leverkusen dan Bayern Munich di Bundesliga, serta Portuguesa, Grêmio, dan Palmeiras di liga Brasil.
+José Roberto da Silva Jr., lebih dikenal sebagai Zé Roberto, adalah mantan pemain sepak bola profesional Brasil yang bermain sebagai bek sayap kiri atau gelandang. Ia paling dikenal karena bermain untuk Bayer Leverkusen dan Bayern Munich di Bundesliga, serta Portuguesa, Grêmio, dan Palmeiras di liga Brasil.
 ## Karier klub
 ## Awal karier
 Zé Roberto memulai karier sepak bolanya di tim muda Palestra de São Bernardo, tetapi namanya mulai dikenal di seluruh Brasil saat bermain untuk Portuguesa, sebagai bek kiri, dan berhasil menjadi runner-up di Campeonato Brasileiro Série A 1996.

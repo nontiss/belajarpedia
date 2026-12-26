@@ -2,7 +2,7 @@
 title: Kota Administrasi Jakarta Selatan
 category: Kota Administrasi Jakarta Selatan
 summary: Kota Administrasi Jakarta Selatan adalah nama sebuah kota administrasi di bagian selatan hingga tengah Daerah Khusus Ibukota Jakarta, Indonesia. Pusat pemerintahannya berada di Kecamatan Kebayoran Baru.
-tags: kota administrasi jakarta selatan, kota di daerah khusus ibukota jakarta, kota di indonesia, administrasi, jakarta
+tags: kota di daerah khusus ibukota jakarta, kota di indonesia, administrasi, jakarta
 ---
 
 Kota Administrasi Jakarta Selatan adalah nama sebuah kota administrasi di bagian selatan hingga tengah Daerah Khusus Ibukota Jakarta, Indonesia. Pusat pemerintahannya berada di Kecamatan Kebayoran Baru. Jakarta Selatan adalah salah satu dari lima kota administrasi di DKI Jakarta. Di sebelah utara, Jakarta Selatan berbatasan dengan Jakarta Barat dan Jakarta Pusat. Di sebelah timur berbatasan dengan Jakarta Timur. Di sebelah selatan berbatasan dengan Kota Depok, Jawa Barat, serta di sebelah barat berbatasan dengan Kota Tangerang Selatan dan Kota Tangerang, Banten.

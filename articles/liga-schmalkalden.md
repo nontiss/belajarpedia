@@ -1,11 +1,11 @@
 ---
 title: Liga Schmalkalden
 category: Liga Schmalkalden
-summary: Liga Schmalkalden ( ; ) adalah aliansi pertahanan militer dari pasukan-pasukan para Pangeran Lutheran yang masuk dalam Kekaisaran Romawi Suci selama pertengahan abad ke-16.
-tags: liga schmalkalden, sejarah jerman, schmalkalden
+summary: Liga Schmalkalden adalah aliansi pertahanan militer dari pasukan-pasukan para Pangeran Lutheran yang masuk dalam Kekaisaran Romawi Suci selama pertengahan abad ke-16.
+tags: sejarah jerman, schmalkalden
 ---
 
-Liga Schmalkalden ( ; ) adalah aliansi pertahanan militer dari pasukan-pasukan para Pangeran Lutheran yang masuk dalam Kekaisaran Romawi Suci selama pertengahan abad ke-16. Liga ini dinamai dari kota Schmalkalden, di provinsi Jerman Thuringia.
+Liga Schmalkalden adalah aliansi pertahanan militer dari pasukan-pasukan para Pangeran Lutheran yang masuk dalam Kekaisaran Romawi Suci selama pertengahan abad ke-16. Liga ini dinamai dari kota Schmalkalden, di provinsi Jerman Thuringia.
 Meskipun awalnya dibentuk karena motif agama, yakni setelah Reformasi Protestan dicanangkan. Liga ini beralih fungsi untuk menghimpun usaha untuk menggantikan Kekaisaran Romawi Suci sebagai sumber aliran politik.
 Sementara aliansi ini bukan hal yang baru, Liga Schmalkalden tidak seperti aliansi-aliansi sejenisnya, seperti Liga Torgau. Liga Schmalkalden memiliki kekuatan militer yang cukup besar untuk membela kepentingan-kepentingan politik dan agamanya. Namun, sejak tahun 1542, terjadi perselisihan internal antaranggota yang meningkat, yang semakin melumpuhkan Liga Schmalkalden. Akibatnya, Karl V berhasil memimpin serangan balik dalam Perang Schmalkalden tahun 1546–1547 dan menghancurkan aliansi tersebut.
 ## Permulaan
@@ -20,7 +20,7 @@ Pada tahun 1538, Liga Schmalkalden bersekutu dengan Denmark-Norwegia yang baru s
 Pada tahun 1544, Denmark-Norwegia dan Kekaisaran Romawi Suci menandatangani Perjanjian Speyer, yang menyatakan bahwa selama pemerintahan Christian III, Denmark-Norwegia akan mempertahankan kebijakan luar negeri yang damai terhadap Kekaisaran Romawi Suci. Liga Schamalkalden juga akan mendapatkan dukungan terbatas dari Brandenburg di bawah pemerintahan Joachim II Hector, tetapi selama Perang Schmalkalden ia akan mengirimkan dukungan kavaleri kepada Kaisar melawan liga.
 ## Aktivitas
 Anggota-anggota Liga sepakat untuk menyediakan 10.000 infanteri dan 2.000 kavaleri untuk perlindungan bersama. Mereka jarang sekali secara langsung memprovokasi Karl, tetapi mereka menyita tanah gereja, mengusir uskup-uskup dan pangeran-pangeran Katolik, serta membantu menyebarkan Lutheranisme di seluruh Jerman utara.
-Martin Luther berencana untuk mengajukan Pasal-Pasal Schmalkalden kepada Liga, sebuah pengakuan iman Protestan yang lebih ketat, dalam sebuah pertemuan di tahun 1537. Luther menghadiri pertemuan yang penting pada tahun 1537 tetapi menghabiskan sebagian besar waktunya menderita batu ginjal. Para penguasa dan pangeran bahkan bertemu di rumah tempat Luther singgah. Meskipun Luther diminta untuk menyiapkan pengakuan iman yang kemudian dikenal sebagai Pasal-Pasal Schmalkalden, pengakuan iman ini tidak diadopsi secara resmi pada waktu pertemuan. Namun, pada tahun 1580, mereka dimasukkan ke dalam Buku Concord .
+Martin Luther berencana untuk mengajukan Pasal-Pasal Schmalkalden kepada Liga, sebuah pengakuan iman Protestan yang lebih ketat, dalam sebuah pertemuan di tahun 1537. Luther menghadiri pertemuan yang penting pada tahun 1537 tetapi menghabiskan sebagian besar waktunya menderita batu ginjal. Para penguasa dan pangeran bahkan bertemu di rumah tempat Luther singgah. Meskipun Luther diminta untuk menyiapkan pengakuan iman yang kemudian dikenal sebagai Pasal-Pasal Schmalkalden, pengakuan iman ini tidak diadopsi secara resmi pada waktu pertemuan. Namun, pada tahun 1580, mereka dimasukkan ke dalam Buku Concord.
 ## Lingkungan politik
 Selama 15 tahun, Liga ada tanpa oposisi karena Karl sibuk berperang dengan Prancis dan Kesultanan Utsmaniyah. Secara keseluruhan, Peperangan Utsmaniyah-Habsburg berlangsung sejak 1526 hingga 1571.
 Pada tahun 1535, François I dari Prancis, meskipun dengan semangat menganiaya orang-orang Protestan di dalam negeri, mendukung para pangeran Protestan dalam perjuangan mereka melawan musuh bersama mereka, Karl.
@@ -30,6 +30,6 @@ Perang terakhir selama masa Karl melawan Prancis, Perang Italia 1542–46, berak
 ## Akibat
 Pada tahun 1548, Karl yang memenangkan pertempuran memaksa Liga Schmalkalden untuk menyetujui persyaratan yang ditetapkan dalam Interim Augsburg. Namun, pada tahun 1550-an, Protestanisme telah telah menjadi terlalu kuat di Eropa Tengah untuk diakhiri dengan kekerasan.
 Sebuah kemenangan kecil Protestan pada tahun 1552 memaksa Karl untuk melarikan diri melintasi Pegunungan Alpen untuk menghindari penangkapan; ahli waris Ferdinand (Raja orang Romawi) menandatangani Perdamaian Passau, yang memberikan beberapa kebebasan kepada kaum Protestan dan mengakhiri semua harapan Karl untuk mewujudkan kesatuan beragama di dalam kekaisarannya.
-Tiga tahun kemudian, Perdamaian Augsburg memberikan Lutheranisme status resmi di dalam Kekaisaran Romawi Suci dan membiarkan para pangeran memilih agama resmi di dalam wilayah-wilayah yang mereka kuasai, berdasarkan prinsip Cuius regio, eius religio .
+Tiga tahun kemudian, Perdamaian Augsburg memberikan Lutheranisme status resmi di dalam Kekaisaran Romawi Suci dan membiarkan para pangeran memilih agama resmi di dalam wilayah-wilayah yang mereka kuasai, berdasarkan prinsip Cuius regio, eius religio.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Liga_Schmalkalden

@@ -2,7 +2,7 @@
 title: XDSL
 category: Teknologi informasi
 summary: xDSL adalah istilah untuk menyebut semua tipe teknologi digital subscriber lines. Dua jenis yang utama adalah ADSL dan SDSL. Dua jenis lainnya adalah High-data-rate DSL (HDSL) dan Very high DSL (VDSL).
-tags: teknologi informasi
+tags:
 ---
 
 xDSL adalah istilah untuk menyebut semua tipe teknologi digital subscriber lines. Dua jenis yang utama adalah ADSL dan SDSL. Dua jenis lainnya adalah High-data-rate DSL (HDSL) dan Very high DSL (VDSL). Teknologi xDSL termasuk teknologi VoIP (Voice over IP) yang sedang trend saat ini yang dikembangkan.

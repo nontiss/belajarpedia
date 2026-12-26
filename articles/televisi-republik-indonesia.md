@@ -1,12 +1,12 @@
 ---
 title: Televisi Republik Indonesia
 category: Lembaga Penyiaran Publik
-summary: Televisi Republik Indonesia ( TVRI ) adalah jaringan televisi publik berskala nasional di Indonesia. TVRI berstatus sebagai Lembaga Penyiaran Publik bersama Radio Republik Indonesia (RRI), yang ditetapkan melalui Undang-Undang No.
-tags: lembaga penyiaran publik, tvri, perusahaan yang didirikan tahun 1962, televisi, republik
+summary: Televisi Republik Indonesia (TVRI) adalah jaringan televisi publik berskala nasional di Indonesia. TVRI berstatus sebagai Lembaga Penyiaran Publik bersama Radio Republik Indonesia (RRI), yang ditetapkan melalui Undang-Undang No.
+tags: tvri, perusahaan yang didirikan tahun 1962, televisi, republik
 ---
 
-Televisi Republik Indonesia ( TVRI ) adalah jaringan televisi publik berskala nasional di Indonesia. TVRI berstatus sebagai Lembaga Penyiaran Publik bersama Radio Republik Indonesia (RRI), yang ditetapkan melalui Undang-Undang No. 32/2002 tentang Penyiaran. TVRI merupakan jaringan televisi pertama di Indonesia, mulai mengudara pada tanggal 24 Agustus 1962 dan diperingati sebagai Hari Televisi Nasional.
-TVRI saat ini mengudara di seluruh wilayah Indonesia dengan menjalankan 3 saluran televisi nasional dan 35 stasiun televisi daerah, serta didukung 361 stasiun transmisi (termasuk 129 stasiun transmisi digital) di seluruh Indonesia. Selain di televisi konvensional, siaran TVRI juga dapat ditonton melalui siaran streaming di situs resmi, aplikasi TVRI Klik , dan layanan OTT lainnya.
+Televisi Republik Indonesia (TVRI) adalah jaringan televisi publik berskala nasional di Indonesia. TVRI berstatus sebagai Lembaga Penyiaran Publik bersama Radio Republik Indonesia (RRI), yang ditetapkan melalui Undang-Undang No. 32/2002 tentang Penyiaran. TVRI merupakan jaringan televisi pertama di Indonesia, mulai mengudara pada tanggal 24 Agustus 1962 dan diperingati sebagai Hari Televisi Nasional.
+TVRI saat ini mengudara di seluruh wilayah Indonesia dengan menjalankan 3 saluran televisi nasional dan 35 stasiun televisi daerah, serta didukung 361 stasiun transmisi (termasuk 129 stasiun transmisi digital) di seluruh Indonesia. Selain di televisi konvensional, siaran TVRI juga dapat ditonton melalui siaran streaming di situs resmi, aplikasi TVRI Klik, dan layanan OTT lainnya.
 Menurut sebuah laporan yang dikeluarkan Reuters Institute for the Study of Journalism dan Universitas Oxford pada tahun 2021, TVRI merupakan salah satu media yang paling dipercaya masyarakat Indonesia di antara 14 nama yang telah ditentukan, termasuk "stasiun-stasiun televisi lokal". Dalam laporan itu, skor kepercayaan untuk TVRI mencapai 66%.
 ## Sejarah
 ## 1961–1962: Ide, gagasan, dan siaran percobaan

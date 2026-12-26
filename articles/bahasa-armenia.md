@@ -2,7 +2,7 @@
 title: Bahasa Armenia
 category: Bahasa Armenia
 summary: Bahasa Armenia adalah sebuah bahasa Indo-Eropa yang dipertuturkan di sekitar pegunungan Kaukasus, terutama di Republik Armenia oleh bangsa Armenia.
-tags: bahasa armenia, rumpun bahasa indo-eropa, bahasa, armenia
+tags: rumpun bahasa indo-eropa, bahasa, armenia
 ---
 
 Bahasa Armenia adalah sebuah bahasa Indo-Eropa yang dipertuturkan di sekitar pegunungan Kaukasus, terutama di Republik Armenia oleh bangsa Armenia. Bahasa ini merupakan cabang tersendiri dari rumpun bahasa Indo-Eropa, tanpa bahasa kerabat yang lain. Meskipun bahasa ini banyak mengandung kata-kata warisan dari bahasa Proto Indo-Eropa, tetapi fonologi dan sintaksisnya banyak terpengaruh bahasa-bahasa tetangganya di Kaukasus dan juga bahasa Turki, sehingga bahasa ini juga mengandung fonem-fonem eksplosif ejektif. Selain itu dari segi kosakata, bahasa ini banyak dipengaruhi bahasa Parsi, sebuah bahasa Indo-Eropa pula.

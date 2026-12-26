@@ -1,11 +1,11 @@
 ---
 title: PLUR
 category: Peace in culture
-summary: Peace Love Unity Respect , commonly shortened to PLUR , is a set of principles that is associated with rave culture, originating in the United States.
-tags: peace in culture, love, rave
+summary: Peace Love Unity Respect, commonly shortened to PLUR, is a set of principles that is associated with rave culture, originating in the United States.
+tags: love, rave
 ---
 
-Peace Love Unity Respect , commonly shortened to PLUR , is a set of principles that is associated with rave culture, originating in the United States. It has been commonly used since the early 1990s when it became commonplace in nightclub and rave flyers and especially on club paraphernalia advertising underground outdoor trance music parties. It has since expanded to the larger rave dance music culture as well.
+Peace Love Unity Respect, commonly shortened to PLUR, is a set of principles that is associated with rave culture, originating in the United States. It has been commonly used since the early 1990s when it became commonplace in nightclub and rave flyers and especially on club paraphernalia advertising underground outdoor trance music parties. It has since expanded to the larger rave dance music culture as well.
 ## PLUR and rave culture
 PLUR can be interpreted as the essential philosophy of life and ethical guideline for ravers and clubbers, at least insomuch as it relates to interpersonal relationships, with basic directions on how people are expected to behave at a rave gathering or in a dance club. This universalist philosophy underpinning the tribal dance culture which began circling the globe with the rise of the internet, theoretically takes precedence over any chemical or musical aspects of the rave scene. Raves represent a modern ritualistic experience, promoting a strong communal sense, where PLUR is considered an ideology. The four terms, among others – "Peace, Love, Freedom, Tolerance, Unity, Harmony, Expression, Responsibility and Respect" – are also part of the anonymous "Raver's Manifesto" (claimed to be written by Maria Pike in 2001) which has widely been spread among the international rave subculture.
 The PLUR handshake is used in kandi bracelet trading.

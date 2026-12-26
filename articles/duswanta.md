@@ -1,11 +1,11 @@
 ---
 title: Duswanta
 category: Leluhur Pandawa dan Korawa
-summary: Duswanta atau Dushyanta (Sanskerta: दुष्यंत; dushyanta ) merupakan leluhur keluarga Pandawa dan Korawa dalam wiracarita Mahabharata . Duswanta merupakan salah satu keturunan Sang Puru yang menurunkan Wangsa Paurawa.
-tags: leluhur pandawa dan korawa, raja dalam mitologi hindu, duswanta
+summary: Duswanta atau Dushyanta (Sanskerta: दुष्यंत; dushyanta) merupakan leluhur keluarga Pandawa dan Korawa dalam wiracarita Mahabharata. Duswanta merupakan salah satu keturunan Sang Puru yang menurunkan Wangsa Paurawa.
+tags: raja dalam mitologi hindu, duswanta
 ---
 
-Duswanta atau Dushyanta (Sanskerta: दुष्यंत; dushyanta ) merupakan leluhur keluarga Pandawa dan Korawa dalam wiracarita Mahabharata . Duswanta merupakan salah satu keturunan Sang Puru yang menurunkan Wangsa Paurawa. Ia bertahta di sebuah kerajaan India Kuno yang kemudian menjadi Hastinapura. Permaisuri dia bernama Sakuntala dan putera dia bernama Bharata yang menurunkan keluarga Bharata dalam kisah Mahabharata .
+Duswanta atau Dushyanta (Sanskerta: दुष्यंत; dushyanta) merupakan leluhur keluarga Pandawa dan Korawa dalam wiracarita Mahabharata. Duswanta merupakan salah satu keturunan Sang Puru yang menurunkan Wangsa Paurawa. Ia bertahta di sebuah kerajaan India Kuno yang kemudian menjadi Hastinapura. Permaisuri dia bernama Sakuntala dan putera dia bernama Bharata yang menurunkan keluarga Bharata dalam kisah Mahabharata.
 ## Pertemuan dengan Sakuntala
 Dalam Mahabharata diceritakan, pada suatu ketika, Duswanta pergi berburu sampai ke tengah hutan di kaki gunung Himawan. Setelah masuk jauh ke tengah hutan, ia menemukan lokasi pertapaan yang sangat indah, yang ternyata kediaman Bagawan Kanwa. Di sana ia disambut dengan ramah oleh puteri cantik jelita bernama Sakuntala. Melihat wajah sang puteri petapa yang sangat elok, timbulah keinginan Sang Raja untuk menikahinya. Sakuntala menolak, tetapi dirayu terus oleh Sang Raja. Akhirnya Sakuntala bersedia menikahi Sang Raja dengan syarat bahwa anak yang dilahirkannya harus menjadi pewaris tahta Sang Raja. Karena diselimuti rasa cinta, Sang Raja bersedia memenuhi permohonan tersebut. Kemudian Sang Raja bercinta dengan Sakuntala. Tak lama setelah itu, ia pergi meninggalkan pertapaan karena terikat oleh kewajibannya sebagai seorang Raja. Ia pun pulang dan berjanji bahwa kelak ia akan kembali lagi ke pertapaan tersebut untuk menjemput Sakuntala beserta anaknya jika sudah lahir.
 ## Penolakan Duswanta

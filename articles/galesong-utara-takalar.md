@@ -1,13 +1,13 @@
 ---
 title: Galesong Utara, Takalar
 category: Ensiklopedia
-summary: Galesong Utara ( ) adalah sebuah kecamatan di Kabupaten Takalar. Luas wilayah adalah 15,11 km 2 yang terbagi menjadi 9 desa dan 1 kelurahan.
+summary: Galesong Utara adalah sebuah kecamatan di Kabupaten Takalar. Luas wilayah adalah 15,11 km 2 yang terbagi menjadi 9 desa dan 1 kelurahan.
 tags: galesong, utara, takalar
 ---
 
-Galesong Utara ( ) adalah sebuah kecamatan di Kabupaten Takalar. Luas wilayah adalah 15,11 km 2 yang terbagi menjadi 9 desa dan 1 kelurahan. Kecamatan Galesong Utara memiliki kawasan lahan terbangun yang dipengaruhi oleh kawasan bisnis dan pariwisata terpadu Kota Makassar. Pada tahun 2018, jumlah penduduk Kecamatan Galesong Utara berjumlah 40.221 jiwa. Risiko bencana yang tertinggi di Kecamatan Galesong utara adalah abrasi pantai.
+Galesong Utara adalah sebuah kecamatan di Kabupaten Takalar. Luas wilayah adalah 15,11 km 2 yang terbagi menjadi 9 desa dan 1 kelurahan. Kecamatan Galesong Utara memiliki kawasan lahan terbangun yang dipengaruhi oleh kawasan bisnis dan pariwisata terpadu Kota Makassar. Pada tahun 2018, jumlah penduduk Kecamatan Galesong Utara berjumlah 40.221 jiwa. Risiko bencana yang tertinggi di Kecamatan Galesong utara adalah abrasi pantai.
 ## Wilayah
-Wilayah Kecamatan Galesong Utara terletak di pesisir barat Kabupaten Takalar. Luas wilayah Kecamatan Galesong Utara adalah 15,11 km 2 . Luas tersebut sama dengan 2,67% dari luas Kabupaten Takalar. Jarak Kecamatan Galesong Utara ke ibu kota Kabupaten Takalar sekitar 27 km. Ibu kota Kecamatan Galesong Utara terletak di Kelurahan Bontolebang. Wilayah Kecamatan Galesong Utara seluas 21,75 Ha merupakan kawasan pesisir yang berbatasan langsung dengan Kota Makassar.
+Wilayah Kecamatan Galesong Utara terletak di pesisir barat Kabupaten Takalar. Luas wilayah Kecamatan Galesong Utara adalah 15,11 km 2. Luas tersebut sama dengan 2,67% dari luas Kabupaten Takalar. Jarak Kecamatan Galesong Utara ke ibu kota Kabupaten Takalar sekitar 27 km. Ibu kota Kecamatan Galesong Utara terletak di Kelurahan Bontolebang. Wilayah Kecamatan Galesong Utara seluas 21,75 Ha merupakan kawasan pesisir yang berbatasan langsung dengan Kota Makassar.
 Kecamatan Galesong Utara terbagi menjadi 9 desa dan 1 kelurahan. Wilayah bagian utara dari Kecamatan Galesong Utara berbatasan dengan Kota Makassar. Kecamatan Galesong Utara di bagian selatan berbatasan dengan Kecamatan Galesong. Di bagian timur, Kecamatan Galesong Utara berbatasan dengan Kabupaten Gowa. Sementara di bagian barat, Kecamatan Galesong Utara berbatasan dengan Selat Makassar.
 Kesembilan desa di Kecamatan Galesong Utara yaitu:
 - Desa Pakkabba

@@ -1,11 +1,11 @@
 ---
 title: Nordic Mobile Telephone
 category: Standar telepon genggam
-summary: Nordic Mobile Telephone (bahasa Indonesia: Telepon Bergerak Nordik ) atau disingkat NMT (dalam bahasa aslinya adalah Nordisk MobilTelefoni atau Nordiska MobilTelefoni-gruppen ) adalah sistem telepon seluler otomatis pertama.
-tags: standar telepon genggam, nordic, mobile, telephone
+summary: Nordic Mobile Telephone (bahasa Indonesia: Telepon Bergerak Nordik) atau disingkat NMT (dalam bahasa aslinya adalah Nordisk MobilTelefoni atau Nordiska MobilTelefoni-gruppen) adalah sistem telepon seluler otomatis pertama.
+tags: nordic, mobile, telephone
 ---
 
-Nordic Mobile Telephone (bahasa Indonesia: Telepon Bergerak Nordik ) atau disingkat NMT (dalam bahasa aslinya adalah Nordisk MobilTelefoni atau Nordiska MobilTelefoni-gruppen ) adalah sistem telepon seluler otomatis pertama. Sesuai namanya, sistem ini didesain oleh sejumlah perusahaan telekomunikasi di negara Nordik, dan diluncurkan pada 1 Oktober 1981 sebagai pengganti jaringan telepon seluler analog ARP (150 MHz) di Finlandia, MTD (450 MHz) di Swedia dan Denmark, dan OLT di Norwegia yang sudah overkapasitas.
+Nordic Mobile Telephone (bahasa Indonesia: Telepon Bergerak Nordik) atau disingkat NMT (dalam bahasa aslinya adalah Nordisk MobilTelefoni atau Nordiska MobilTelefoni-gruppen) adalah sistem telepon seluler otomatis pertama. Sesuai namanya, sistem ini didesain oleh sejumlah perusahaan telekomunikasi di negara Nordik, dan diluncurkan pada 1 Oktober 1981 sebagai pengganti jaringan telepon seluler analog ARP (150 MHz) di Finlandia, MTD (450 MHz) di Swedia dan Denmark, dan OLT di Norwegia yang sudah overkapasitas.
 NMT menggunakan sinyal analog, menandakan sistemnya yang masih 1G. Terdapat dua jenis sistem NMT yang dioperasikan (menurut frekuensi yang digunakan), yaitu NMT-450 (450 MHz) dan NMT-900 (900 MHz). NMT-900 diluncurkan pada 1986 dan memiliki kapasitas lebih besar dibanding NMT-450.
 Spesifikasi NMT bersifat terbuka dan bebas sehingga banyak perusahaan memproduksi perangkat bersistem NMT, termasuk Mobira dan Ericsson. Di Denmark, layanan ini pertama kali dioperasikan oleh Storno (milik General Electric) dan AP. Awalnya, NMT hanya didesain untuk telepon mobil, dan pada saat itu walaupun ada yang sudah portabel tetapi memiliki masalah pada daya tahan baterai dan ukurannya yang besar. Seiring waktu, model portabel seperti Benefon hanya berukuran dan memiliki berat 100 gram.
 ## Sejarah

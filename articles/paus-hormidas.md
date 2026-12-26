@@ -1,11 +1,11 @@
 ---
 title: Paus Hormidas
 category: Pemimpin agama Katolik
-summary: Paus Hormidas ( ; c. 450 Masa kepausannya didominasi oleh skisma Akasia, dimulai pada tahun 484 oleh upaya Acacius dari Konstantinopel untuk menenangkan orang-orang non-Kalsedonia.
-tags: pemimpin agama katolik, kematian 523, frosinone, hormidas
+summary: Paus Hormidas c. 450 Masa kepausannya didominasi oleh skisma Akasia, dimulai pada tahun 484 oleh upaya Acacius dari Konstantinopel untuk menenangkan orang-orang non-Kalsedonia.
+tags: kematian 523, frosinone, hormidas
 ---
 
-Paus Hormidas ( ; c. 450 Masa kepausannya didominasi oleh skisma Akasia, dimulai pada tahun 484 oleh upaya Acacius dari Konstantinopel untuk menenangkan orang-orang non-Kalsedonia. Upayanya untuk menyelesaikan perpecahan ini berhasil, dan pada tanggal 28 Maret 519, penyatuan kembali antara Konstantinopel dan Roma disahkan di katedral Konstantinopel di hadapan banyak orang.
+Paus Hormidas c. 450 Masa kepausannya didominasi oleh skisma Akasia, dimulai pada tahun 484 oleh upaya Acacius dari Konstantinopel untuk menenangkan orang-orang non-Kalsedonia. Upayanya untuk menyelesaikan perpecahan ini berhasil, dan pada tanggal 28 Maret 519, penyatuan kembali antara Konstantinopel dan Roma disahkan di katedral Konstantinopel di hadapan banyak orang.
 ## Kehidupan Awal
 Hormisdas dilahirkan sekitar tahun 450 di Frosinone, Italia, dalam keluarga Kristen yang saleh. Sebelum menjadi Paus, ia melayani gereja sebagai seorang diaken. Dalam tugas-tugasnya, ia dikenal sebagai pelayan yang setia dan bijaksana, dengan kemampuan berbicara yang meyakinkan serta perhatian besar terhadap orang miskin dan yang tertindas.
 ## Kepemimpinan sebagai Paus

@@ -1,11 +1,11 @@
 ---
 title: Nikodemus
 category: Orang kudus
-summary: Nikodemus ( , ) adalah nama seorang Yahudi, yang disebut dalam bagian Perjanjian Baru di Alkitab Kristen, terutama Injil Yohanes.
-tags: orang kudus, tokoh perjanjian baru, injil yohanes, nikodemus
+summary: Nikodemus adalah nama seorang Yahudi, yang disebut dalam bagian Perjanjian Baru di Alkitab Kristen, terutama Injil Yohanes.
+tags: tokoh perjanjian baru, injil yohanes, nikodemus
 ---
 
-Nikodemus ( , ) adalah nama seorang Yahudi, yang disebut dalam bagian Perjanjian Baru di Alkitab Kristen, terutama Injil Yohanes. Dicatat bahwa ia adalah seorang pemimpin agama orang Yahudi dan termasuk kelompok yang disebut sebagai Farisi. Ia adalah salah satu duta besar yang dikirim Aristobulus ke Pompey. Dia telah melihat mukjizat yang dilakukan Yesus dan telah mendengar ajaran Yesus. agar tidak dikenal secara umum sebagai murid Yesus. Inti percakapan Yesus dan Nikodemus adalah mengenai kelahiran kembali dan kehidupan kekal.
+Nikodemus adalah nama seorang Yahudi, yang disebut dalam bagian Perjanjian Baru di Alkitab Kristen, terutama Injil Yohanes. Dicatat bahwa ia adalah seorang pemimpin agama orang Yahudi dan termasuk kelompok yang disebut sebagai Farisi. Ia adalah salah satu duta besar yang dikirim Aristobulus ke Pompey. Dia telah melihat mukjizat yang dilakukan Yesus dan telah mendengar ajaran Yesus. agar tidak dikenal secara umum sebagai murid Yesus. Inti percakapan Yesus dan Nikodemus adalah mengenai kelahiran kembali dan kehidupan kekal.
 Kemudian Nikodemus mengajukan sejumlah pertanyaan "Bagaimana" untuk melakukan hal itu.
 ## Pertanyaan 1: Bagaimana seseorang dilahirkan kembali?
 Kata Nikodemus kepada Yesus:

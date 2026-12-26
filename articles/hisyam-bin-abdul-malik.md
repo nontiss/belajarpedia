@@ -1,14 +1,14 @@
 ---
 title: Hisyam bin Abdul Malik
 category: Khalifah Umayyah
-summary: Hisyam bin 'Abdul-Malik ( ; ) adalah khalifah yang berkuasa sejak tahun 724 sampai 743 (105 - 125 H). Dia berasal dari Bani Umayyah cabang Marwani. Hisyam juga merupakan putra terakhir 'Abdul Malik yang menjadi khalifah.
-tags: khalifah umayyah, hisyam, abdul, malik
+summary: Hisyam bin 'Abdul-Malik adalah khalifah yang berkuasa sejak tahun 724 sampai 743 (105 - 125 H). Dia berasal dari Bani Umayyah cabang Marwani. Hisyam juga merupakan putra terakhir 'Abdul Malik yang menjadi khalifah.
+tags: hisyam, abdul, malik
 ---
 
-Hisyam bin 'Abdul-Malik ( ; ) adalah khalifah yang berkuasa sejak tahun 724 sampai 743 (105 - 125 H). Dia berasal dari Bani Umayyah cabang Marwani. Hisyam juga merupakan putra terakhir 'Abdul Malik yang menjadi khalifah. Di antara para khalifah Umayyah yang berkuasa dari Syria, Hisyam menjadi satu dari tiga khalifah yang memiliki masa kekuasaan terlama, dua yang lain adalah Mu'awiyah bin Abu Sufyan dan 'Abdul Malik bin Marwan. Mewarisi tampuk kepemimpinan dari salah satu negara terluas di dunia berikut segala masalah yang ada, Hisyam cukup berhasil mempertahankan kestabilan kekhalifahan. Nasab lengkapnya Hisyam bin Abdul Malik bin Marwan bin Hakam bin Abul Ash bin Umayyah bin Abdu Syam.
+Hisyam bin 'Abdul-Malik adalah khalifah yang berkuasa sejak tahun 724 sampai 743 (105 - 125 H). Dia berasal dari Bani Umayyah cabang Marwani. Hisyam juga merupakan putra terakhir 'Abdul Malik yang menjadi khalifah. Di antara para khalifah Umayyah yang berkuasa dari Syria, Hisyam menjadi satu dari tiga khalifah yang memiliki masa kekuasaan terlama, dua yang lain adalah Mu'awiyah bin Abu Sufyan dan 'Abdul Malik bin Marwan. Mewarisi tampuk kepemimpinan dari salah satu negara terluas di dunia berikut segala masalah yang ada, Hisyam cukup berhasil mempertahankan kestabilan kekhalifahan. Nasab lengkapnya Hisyam bin Abdul Malik bin Marwan bin Hakam bin Abul Ash bin Umayyah bin Abdu Syam.
 ## Awal kehidupan
 Hisyam lahir pada tahun 691 di masa kekuasaan ayahnya, 'Abdul Malik bin Marwan. Kedua orangtuanya telah bercerai. Saat 'Abdul Malik bertempur melawan pasukan Mush'ab dan berhasil membunuhnya, berita kelahiran Hisyam sampai kepada 'Abdul Malik, dan itu diyakini sebagai pertanda baik. 'Abdul Malik memberinya nama Manshur, tetapi sang ibu, wanita dari Bani Makzhum, memberinya nama Hisyam yang merupakan nama ayahnya. 'Abdul Malik tidak menentangnya dan putra mereka akhirnya dinamai Hisyam.
-Sebelum menjabat sebagai khalifah, Hisyam tinggal di istana Damaskus tanpa memegang jabatan penting di pemerintahan. Saat saudaranya seayah, Khalifah Sulaiman, menderita sakit parah, Raja' bin Haiwah mengumumkan keputusan khalifah bahwa 'Umar bin 'Abdul 'Aziz akan menjadi khalifah setelahnya, kemudian diikuti Yazid bin 'Abdul Malik. Hisyam menentang keputusan tersebut, tetapi kemudian mematuhinya setelah Raja' mengancam akan menggunakan kekerasan pada pihak yang menentang keputusan tersebut. Saat berada di atas mimbar, 'Umar meminta agar Hisyam yang pertama kali memberikan sumpah setia ( bai'at ) padanya. Hisyam kemudian maju membai'at 'Umar, diikuti hadirin yang lain.
+Sebelum menjabat sebagai khalifah, Hisyam tinggal di istana Damaskus tanpa memegang jabatan penting di pemerintahan. Saat saudaranya seayah, Khalifah Sulaiman, menderita sakit parah, Raja' bin Haiwah mengumumkan keputusan khalifah bahwa 'Umar bin 'Abdul 'Aziz akan menjadi khalifah setelahnya, kemudian diikuti Yazid bin 'Abdul Malik. Hisyam menentang keputusan tersebut, tetapi kemudian mematuhinya setelah Raja' mengancam akan menggunakan kekerasan pada pihak yang menentang keputusan tersebut. Saat berada di atas mimbar, 'Umar meminta agar Hisyam yang pertama kali memberikan sumpah setia (bai'at) padanya. Hisyam kemudian maju membai'at 'Umar, diikuti hadirin yang lain.
 'Umar mangkat karena diracun dan tampuk kekhalifahan kembali ke tangan keturunan 'Abdul Malik, kali ini kepada Yazid. Saudara seayah Yazid dan Hisyam, Maslamah, diberhentikan dari jabatannya oleh Yazid sebagai gubernur Iraq lantaran lebih mendukung Hisyam sebagai putra mahkota daripada Al-Walid yang merupakan putra Khalifah Yazid. Namun usia Al-Walid yang masih muda dipandang belum layak menjadikannya sebagai khalifah, sehingga akhirnya Yazid menetapkan Hisyam sebagai putra mahkota dan Al-Walid sebagai wakil putra mahkota. Saat Yazid mangkat pada 724, Hisyam dinobatkan sebagai khalifah.
 ## Khalifah
 Di antara empat putra 'Abdul Malik yang menjadi khalifah, Hisyam merupakan yang terakhir naik takhta dan paling lama berkuasa. Ia naik berkuasa di usia 34 tahun.
@@ -23,12 +23,12 @@ Pengelolaan dan pengamanan keuangan disepakati para sejarawan sebagai salah satu
 Hisyam bin Abdul-Malik meninggal karena difteri pada tahun 743 pada hari Rabu, 6 Rabiul Akhir 125 H. Ia digantikan keponakannya Al-Walid II, yang menjadi penutup dinasti Umayyah.
 ## Keluarga
 ## Orangtua
-Ayah — 'Abdul Malik . Khalifah yang berkuasa pada 685 - 705.
-- Kakek — Marwan . Khalifah yang berkuasa pada 684 - 685.
+Ayah — 'Abdul Malik. Khalifah yang berkuasa pada 685 - 705.
+- Kakek — Marwan. Khalifah yang berkuasa pada 684 - 685.
 - Nenek — 'Aisyah binti Mu'awiyah bin Al-Mughirah
 Ibu — Aisyah binti Hisyam bin Isma'il. Berasal dari Bani Makzhum.
 ## Pasangan
-- Ummu Hakim . Putri Yahya bin Al-Hakam bin Abi Al-'Ash, saudara tiri Khalifah Marwan.
+- Ummu Hakim. Putri Yahya bin Al-Hakam bin Abi Al-'Ash, saudara tiri Khalifah Marwan.
 ## Anak
 - Maslamah
 - Muawiyah (725–737)

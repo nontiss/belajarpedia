@@ -2,11 +2,11 @@
 title: Kabinet Pembangunan IV
 category: Kabinet Indonesia
 summary: Kabinet Pembangunan IV adalah kabinet yang dibentuk pada masa pemerintahan Presiden Soeharto dengan Wakil Presiden Umar Wirahadikusumah. Kabinet ini diumumkan pada 16 Maret 1983 dan bertugas sejak 19 Maret 1983 hingga 21 Maret 1988.
-tags: kabinet indonesia, pendirian tahun 1983 di indonesia, kabinet yang didirikan tahun 1983, kabinet, pembangunan
+tags: pendirian tahun 1983 di indonesia, kabinet yang didirikan tahun 1983, kabinet, pembangunan
 ---
 
 Kabinet Pembangunan IV adalah kabinet yang dibentuk pada masa pemerintahan Presiden Soeharto dengan Wakil Presiden Umar Wirahadikusumah. Kabinet ini diumumkan pada 16 Maret 1983 dan bertugas sejak 19 Maret 1983 hingga 21 Maret 1988.
-Adapun Panca Krida Kabinet Pembangunan IV adalah sebagai berikut :
+Adapun Panca Krida Kabinet Pembangunan IV adalah sebagai berikut:
 - Meningkatnya Trilogi Pembangunan yang didukung oleh ketahanan nasional yang makin mantap.
 - Meningkatnya pendayagunaan aparatur negara menuju terwujudnya pemerintahan yang bersih dan berwibawa.
 - Meningkatnya pemasyarakatan ideologi Pancasila dalam mengembangkan Demokrasi Pancasila dan P4 dalam rangka memantapkan persatuan dan kesatuan bangsa.
@@ -23,7 +23,7 @@ Berikut adalah menteri muda pada Kabinet Pembangunan IV:
 Berikut adalah pejabat setingkat menteri pada Kabinet Pembangunan IV:
 ## Catatan Kaki
 ## Buku
-- Winarno, Bondan. 2013. J.B. Sumarlin Cabe Rawit yang Lahir di Sawah . Jakarta: PT Kompas Media Nusantara
+- Winarno, Bondan. 2013. J.B. Sumarlin Cabe Rawit yang Lahir di Sawah. Jakarta: PT Kompas Media Nusantara
 ## Koran dan Lain-Lain
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kabinet_Pembangunan_IV

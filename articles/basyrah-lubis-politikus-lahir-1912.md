@@ -1,11 +1,11 @@
 ---
 title: Basyrah Lubis (politikus, lahir 1912)
 category: Tokoh Batak
-summary: Basyrah Lubis (atau juga dieja dengan nama Basrah Lubis , Basjrah Lubis ) gelar Mangaradja Tagor Muda ( ) adalah pejuang kemerdekaan dan politikus Indonesia.
-tags: tokoh batak, tokoh mandailing, marga lubis, basyrah, lubis
+summary: Basyrah Lubis (atau juga dieja dengan nama Basrah Lubis, Basjrah Lubis) gelar Mangaradja Tagor Muda adalah pejuang kemerdekaan dan politikus Indonesia.
+tags: tokoh mandailing, marga lubis, basyrah, lubis
 ---
 
-Basyrah Lubis (atau juga dieja dengan nama Basrah Lubis , Basjrah Lubis ) gelar Mangaradja Tagor Muda ( ) adalah pejuang kemerdekaan dan politikus Indonesia. Ia merupakan Wali Kota Medan periode 1961–1964, Bupati Sawahlunto Sijunjung periode 1952–1954, dan Bupati Militer Pasaman periode 1947–1949.
+Basyrah Lubis (atau juga dieja dengan nama Basrah Lubis, Basjrah Lubis) gelar Mangaradja Tagor Muda adalah pejuang kemerdekaan dan politikus Indonesia. Ia merupakan Wali Kota Medan periode 1961–1964, Bupati Sawahlunto Sijunjung periode 1952–1954, dan Bupati Militer Pasaman periode 1947–1949.
 ## Kehidupan awal
 Basyrah lahir di Huta Godang, Ulu Pungkut, Mandailing Natal. Ia merupakan anak kedua dari lima bersaudara dari Sutan Naga Bosar Lubis dan Siti Habsyah Matondang. Kakak Basyrah, Raja Djundjungan Lubis merupakan Gubernur Sumatera Utara periode 1960–1963. Ia berperan dalam menyampaikan berita proklamasi kemerdekaan Indonesia dari Bukittinggi ke Sumatera Utara melalui Tapanuli Selatan. Abang Basyrah, Raja Junjungan Lubis beserta para pemuda dan pejuang mengibarkan bendera Indonesia pertama kalinya di Sumatera Utara berlokasi di Huta Godang.
 Pada 5 April 1946, Dewan Pimpinan Volksfront menyerahkan kembali urusan ekonomi kepada Residen Sumatera Barat. Pada 24 April 1946, Basyrah Lubis bersama lima anggota Dewan Pimpinan Volksfront ditangkap. Mereka ditahan di markas polisi di pinggir Kota Padang, sebelum dipindahkan ke Hotel Merdeka, Bukittinggi.

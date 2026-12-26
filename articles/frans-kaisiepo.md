@@ -1,11 +1,11 @@
 ---
 title: Frans Kaisiepo
 category: Pahlawan nasional Indonesia
-summary: Frans Kaisiepo ( ) adalah seorang politikus Papua dan nasionalis Indonesia. Ia menjabat sebagai Gubernur Provinsi Papua yang keempat.
-tags: pahlawan nasional indonesia, tokoh dari papua, tokoh dari biak, frans, kaisiepo
+summary: Frans Kaisiepo adalah seorang politikus Papua dan nasionalis Indonesia. Ia menjabat sebagai Gubernur Provinsi Papua yang keempat.
+tags: tokoh dari papua, tokoh dari biak, frans, kaisiepo
 ---
 
-Frans Kaisiepo ( ) adalah seorang politikus Papua dan nasionalis Indonesia. Ia menjabat sebagai Gubernur Provinsi Papua yang keempat. Pada tahun 1993, Kaisiepo dianugerahi gelar Pahlawan Nasional Indonesia secara anumerta atas upayanya sepanjang hayat untuk menyatukan Irian Barat dengan Indonesia. Sebagai perwakilan provinsi Papua, ia terlibat dalam Konferensi Malino, tempat pembahasan mengenai pembentukan Republik Indonesia Serikat.
+Frans Kaisiepo adalah seorang politikus Papua dan nasionalis Indonesia. Ia menjabat sebagai Gubernur Provinsi Papua yang keempat. Pada tahun 1993, Kaisiepo dianugerahi gelar Pahlawan Nasional Indonesia secara anumerta atas upayanya sepanjang hayat untuk menyatukan Irian Barat dengan Indonesia. Sebagai perwakilan provinsi Papua, ia terlibat dalam Konferensi Malino, tempat pembahasan mengenai pembentukan Republik Indonesia Serikat.
 ## Biografi
 Kaisiepo lahir di Pulau Biak pada tanggal 10 Oktober 1921, tepatnya di Kampung Wardo, Dustrik Biak Barat. Ia belajar di Sekolah Guru Normal di Manokwari. Kaisiepo, dan kemudian mengikuti kursus Administrasi Sipil di Sekolah Layanan Sipil di Nugini. Ayah Frans Kaisiepo merupakan pemimpin suku Biak Numfor. Ayahnya adalah seorang tukang besi. Ibu Frans meninggal dunia saat dia berumur dua tahun. Frans kemudian diserahkan kepada bibinya sehingga ia besar bersama sepupunya, Markus. Walaupun Frans tumbuh di desa Wardo yang berada di pedalaman Biak, ia beruntung memperoleh pendidikan di sekolah yang menerapkan sistem pendidikan Belanda.
 ## Nasionalisme Indonesia

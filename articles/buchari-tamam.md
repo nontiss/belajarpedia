@@ -1,11 +1,11 @@
 ---
 title: Buchari Tamam
 category: Pejuang kemerdekaan Indonesia
-summary: H. Buchari Tamam ( ) adalah seorang aktivis Muslim, pengajar dan ulama Indonesia. Bersama Mohammad Natsir dan beberapa orang tokoh Masyumi lainnya ia ikut mendirikan Dewan Da'wah Islamiyah Indonesia (DDII), dan dipercaya sebagai Sekretaris
-tags: pejuang kemerdekaan indonesia, dosen indonesia, pendidik indonesia, buchari, tamam
+summary: H. Buchari Tamam adalah seorang aktivis Muslim, pengajar dan ulama Indonesia. Bersama Mohammad Natsir dan beberapa orang tokoh Masyumi lainnya ia ikut mendirikan Dewan Da'wah Islamiyah Indonesia (DDII), dan dipercaya sebagai Sekretaris
+tags: dosen indonesia, pendidik indonesia, buchari, tamam
 ---
 
-H. Buchari Tamam ( ) adalah seorang aktivis Muslim, pengajar dan ulama Indonesia. Bersama Mohammad Natsir dan beberapa orang tokoh Masyumi lainnya ia ikut mendirikan Dewan Da'wah Islamiyah Indonesia (DDII), dan dipercaya sebagai Sekretaris Jenderal (Sekjen). Ia juga salah seorang pendiri Yayasan Al-Ghurabaa yang mengelola Institut Agama Islam Al-Ghurabaa, Jakarta, dan menjabat sebagai rektor dari perguruan tersebut.
+H. Buchari Tamam adalah seorang aktivis Muslim, pengajar dan ulama Indonesia. Bersama Mohammad Natsir dan beberapa orang tokoh Masyumi lainnya ia ikut mendirikan Dewan Da'wah Islamiyah Indonesia (DDII), dan dipercaya sebagai Sekretaris Jenderal (Sekjen). Ia juga salah seorang pendiri Yayasan Al-Ghurabaa yang mengelola Institut Agama Islam Al-Ghurabaa, Jakarta, dan menjabat sebagai rektor dari perguruan tersebut.
 ## Riwayat
 ## Kehidupan pribadi
 Buchari Tamam lahir di kabupaten Agam, Sumatera Barat pada tanggal 4 Juli 1922. Dia meninggal dunia pada tanggal 31 Desember 1994 di Jakarta pada usia 72 tahun karena penyakit yang dideritanya.

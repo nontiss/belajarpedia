@@ -1,11 +1,11 @@
 ---
 title: Astrologi
 category: Astrologi
-summary: Astrologi (pakarnya dikenal sebagai astrolog ) menunjuk kepada beberapa sistem pengetahuan untuk mengerti, dan menerjemahkan tentang kenyataan dan keberadaan manusiawi, berdasarkan posisi dan gerak-gerik relatif berbagai benda langit, terut
-tags: astrologi
+summary: Astrologi (pakarnya dikenal sebagai astrolog) menunjuk kepada beberapa sistem pengetahuan untuk mengerti, dan menerjemahkan tentang kenyataan dan keberadaan manusiawi, berdasarkan posisi dan gerak-gerik relatif berbagai benda langit, terut
+tags:
 ---
 
-Astrologi (pakarnya dikenal sebagai astrolog ) menunjuk kepada beberapa sistem pengetahuan untuk mengerti, dan menerjemahkan tentang kenyataan dan keberadaan manusiawi, berdasarkan posisi dan gerak-gerik relatif berbagai benda langit, terutama matahari, bulan, planet, dan lunar node seperti dilihat pada waktu dan tempat lahir atau lain peristiwa dipelajari. Bagi banyak astrologer, hubungan itu tidak perlu sebab musabab.
+Astrologi (pakarnya dikenal sebagai astrolog) menunjuk kepada beberapa sistem pengetahuan untuk mengerti, dan menerjemahkan tentang kenyataan dan keberadaan manusiawi, berdasarkan posisi dan gerak-gerik relatif berbagai benda langit, terutama matahari, bulan, planet, dan lunar node seperti dilihat pada waktu dan tempat lahir atau lain peristiwa dipelajari. Bagi banyak astrologer, hubungan itu tidak perlu sebab musabab.
 Bentuk umum astrologi termasuk Astrologi Barat, Astrologi Tionghoa, Jyotish (Astrologi Weda) dan Astrologi Kabbalistik. Yang lebih tidak biasa adalah Astrologi Horary.
 Kebanyakan astrologer barat mendasarkan kerja mereka di zodiak tropikal, tetapi para astrologer barat dan Jyotish menggunakan zodiak sideral.
 ## Hubungan antara astronomi dan ilmu pengetahuan

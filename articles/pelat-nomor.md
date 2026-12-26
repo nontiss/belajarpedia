@@ -1,11 +1,11 @@
 ---
 title: Pelat nomor
 category: Pelat nomor
-summary: Pelat nomor adalah salah satu jenis identifikasi kendaraan bermotor. Pelat nomor juga disebut pelat registrasi kendaraan , atau di Amerika Serikat dikenal sebagai pelat izin ( license plate ).
-tags: pelat nomor, pelat, nomor
+summary: Pelat nomor adalah salah satu jenis identifikasi kendaraan bermotor. Pelat nomor juga disebut pelat registrasi kendaraan, atau di Amerika Serikat dikenal sebagai pelat izin (license plate).
+tags: pelat, nomor
 ---
 
-Pelat nomor adalah salah satu jenis identifikasi kendaraan bermotor. Pelat nomor juga disebut pelat registrasi kendaraan , atau di Amerika Serikat dikenal sebagai pelat izin ( license plate ). Bentuknya berupa potongan pelat logam atau plastik yang dipasang pada kendaraan bermotor sebagai identifikasi resmi. Biasanya pelat nomor jumlahnya sepasang, untuk dipasang di depan dan belakang kendaraan. Namun ada jurisdiksi tertentu atau jenis kendaraan tertentu yang hanya membutuhkan satu pelat nomor, biasanya untuk dipasang di bagian belakang.
+Pelat nomor adalah salah satu jenis identifikasi kendaraan bermotor. Pelat nomor juga disebut pelat registrasi kendaraan, atau di Amerika Serikat dikenal sebagai pelat izin (license plate). Bentuknya berupa potongan pelat logam atau plastik yang dipasang pada kendaraan bermotor sebagai identifikasi resmi. Biasanya pelat nomor jumlahnya sepasang, untuk dipasang di depan dan belakang kendaraan. Namun ada jurisdiksi tertentu atau jenis kendaraan tertentu yang hanya membutuhkan satu pelat nomor, biasanya untuk dipasang di bagian belakang.
 Pelat nomor memiliki nomor seri atau pelat seri yakni susunan huruf dan angka yang dikhususkan bagi kendaraan tersebut. Nomor ini di Indonesia disebut nomor polisi, dan biasa dipadukan dengan informasi lain mengenai kendaraan bersangkutan, seperti warna, merk, model, tahun pembuatan, nomor identifikasi kendaraan atau VIN dan tentu saja nama dan alamat pemilikinya. Semua data ini juga tertera dalam Surat Tanda Nomor Kendaraan Bermotor atau Surat Tanda Nomor Kendaraan yang merupakan surat bukti bahwa nomor polisi itu memang ditetapkan bagi kendaraan tersebut.
 Berkat kemajuan teknologi, di tahun 2019 biaya perpanjangan, pengecekan tanggal jatuh tempo, dan proses pembayaran STNK bisa dilakukan lewat internet, lebih tepatnya melalui situs masing-masing samsat penerbit STNK.
 Karena wujudnya yang spesifik, pelat nomor juga digunakan sebagai identifikasi kendaraan oleh banyak lembaga, seperti kepolisian, perusahaan asuransi mobil, bengkel, tempat parkir, dan juga armada kendaraan bermotor. Di beberapa wilayah jurisdiksi, pelat nomor juga dipakai sebagai bukti bahwa kendaraan tersebut sudah memiliki izin untuk beroperasi di jalan raya umum, atau juga sebagai bukti pembayaran pajak kendaraan bermotor.
@@ -27,66 +27,66 @@ Pelat nomor awal memiliki bermacam bentuk dan ukuran, sehingga kalau dipindahkan
 ## Kepulauan Maluku
 ## Papua
 ## Plat nomor di Nanggroe Aceh Darussalam, Sumatera Utara, Sumatera Barat, Riau, Jambi, Sumatera Selatan, Palembang, Lampung, Kepulauan Bangka Belitung, dan Kepulauan Riau
-Plat : BA, BB, BD, BE, BG, BH, BK, BL, BM, BN, dan BP
-Mobil : 1 s.d. 1999
-Motor : 2000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 8000 s.d. 9999
+Plat: BA, BB, BD, BE, BG, BH, BK, BL, BM, BN, dan BP
+Mobil: 1 s.d. 1999
+Motor: 2000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 8000 s.d. 9999
 ## Plat nomor di Banten, Daerah Khusus Ibukota Jakarta, dan Jawa Barat
-Plat : B
-Mobil : 1 s.d. 2999; 7000 s.d. 7999; 8000 s.d. 8999
-Motor : 3000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 9000 s.d. 9999
-Plat : A, D, E, F, T, dan Z
-Mobil : 1 s.d. 1999
-Motor : 2000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 8000 s.d. 9999
+Plat: B
+Mobil: 1 s.d. 2999; 7000 s.d. 7999; 8000 s.d. 8999
+Motor: 3000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 9000 s.d. 9999
+Plat: A, D, E, F, T, dan Z
+Mobil: 1 s.d. 1999
+Motor: 2000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 8000 s.d. 9999
 ## Plat nomor di Jawa Tengah dan Daerah Istimewa Yogyakarta
-Plat : G, H, K, R, AA, AB, dan AD
-Mobil : 1 s.d. 1999
-Motor : 2000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 8000 s.d. 9999
+Plat: G, H, K, R, AA, AB, dan AD
+Mobil: 1 s.d. 1999
+Motor: 2000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 8000 s.d. 9999
 ## Plat nomor di Jawa Timur
-Plat : L, M, N, P, S, W, AE, dan AG
-Mobil : 1 s.d. 1999
-Motor : 2000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 8000 s.d. 9999
+Plat: L, M, N, P, S, W, AE, dan AG
+Mobil: 1 s.d. 1999
+Motor: 2000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 8000 s.d. 9999
 ## Plat nomor di Kalimantan Barat, Kalimantan Tengah, Kalimantan Selatan, Ibukota Negara Nusantara, Kalimantan Timur, dan Kalimantan Utara
-Plat : DA, KB, KH, KT, dan KU
-Mobil : 1 s.d. 1999
-Motor : 2000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 8000 s.d. 9999
+Plat: DA, KB, KH, KT, dan KU
+Mobil: 1 s.d. 1999
+Motor: 2000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 8000 s.d. 9999
 ## Plat nomor di Sulawesi Utara, Gorontalo, Sulawesi Tengah, Sulawesi Selatan, Sulawesi Barat, dan Sulawesi Tenggara
-Plat : DB, DC, DD, DL, DM, DN, DP, DT, dan DW
-Mobil : 1 s.d. 1999
-Motor : 2000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 8000 s.d. 9999
+Plat: DB, DC, DD, DL, DM, DN, DP, DT, dan DW
+Mobil: 1 s.d. 1999
+Motor: 2000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 8000 s.d. 9999
 ## Plat nomor di Bali dan Nusa Tenggara Barat
-Plat : DK, DR, dan EA
-Mobil : 1 s.d. 1999
-Motor : 2000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 8000 s.d. 9999
+Plat: DK, DR, dan EA
+Mobil: 1 s.d. 1999
+Motor: 2000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 8000 s.d. 9999
 ## Plat nomor di Nusa Tenggara Timur
-Plat : DH, EB, dan ED
-Motor roda 2 : 1 s.d. 999
-Mobil : 1000 s.d. 1999
-Motor roda 3 : 2000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 8000 s.d. 9999
+Plat: DH, EB, dan ED
+Motor roda 2: 1 s.d. 999
+Mobil: 1000 s.d. 1999
+Motor roda 3: 2000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 8000 s.d. 9999
 ## Plat nomor di Maluku, Halmahera, Papua Barat, Papua Barat Daya, Papua Irian Jaya, Papua Tengah, Papua Pegunungan, dan Papua Selatan
-Plat : DE, DG, PA, PB, PG, PS, PT, dan PY
-Motor roda 2 : 1 s.d. 999
-Mobil : 1000 s.d. 1999
-Motor roda 3 : 2000 s.d. 6999
-Travel dan Bus : 7000 s.d. 7999
-Pick up dan Truk : 8000 s.d. 9999
+Plat: DE, DG, PA, PB, PG, PS, PT, dan PY
+Motor roda 2: 1 s.d. 999
+Mobil: 1000 s.d. 1999
+Motor roda 3: 2000 s.d. 6999
+Travel dan Bus: 7000 s.d. 7999
+Pick up dan Truk: 8000 s.d. 9999
 ## Galeri
 ## Indonesia
 ## Negara lain

@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Lebak
 category: Kabupaten Lebak
-summary: Kabupaten Lebak ( ) adalah sebuah wilayah kabupaten yang terletak di Provinsi Banten, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Rangkasbitung.
-tags: kabupaten lebak, kabupaten di banten, kabupaten di indonesia, kabupaten, lebak
+summary: Kabupaten Lebak adalah sebuah wilayah kabupaten yang terletak di Provinsi Banten, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Rangkasbitung.
+tags: kabupaten di banten, kabupaten di indonesia, kabupaten, lebak
 ---
 
-Kabupaten Lebak ( ) adalah sebuah wilayah kabupaten yang terletak di Provinsi Banten, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Rangkasbitung. Kabupaten Lebak merupakan kabupaten paling luas di Provinsi Banten dan juga terluas kelima di Pulau Jawa. Jumlah penduduk Kabupaten Lebak pada pertengahan tahun 2024 adalah 1.506.378 jiwa.
+Kabupaten Lebak adalah sebuah wilayah kabupaten yang terletak di Provinsi Banten, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Rangkasbitung. Kabupaten Lebak merupakan kabupaten paling luas di Provinsi Banten dan juga terluas kelima di Pulau Jawa. Jumlah penduduk Kabupaten Lebak pada pertengahan tahun 2024 adalah 1.506.378 jiwa.
 Kabupaten Lebak juga biasa disebut Rangkasbitung saja oleh masyarakat setempat karena merepresentasikan Ibu Kota Kabupaten yang menjadi jalur utama Commuter Line terintegrasi ke Jabodetabek dan jalur kereta api Jakarta-Merak.
 Museum Multatuli (nama pena Eduard Douwes Dekker, penulis buku Max Havelaar yang menjadi asisten residen di Lebak pada 1856) juga menjadi museum anti-kolonial pertama di Indonesia. Lokasi Museum Multatuli di Kecamatan Rangkasbitung. Museum ini berisi tentang sejarah kolonial Belanda dan peran Multatuli dalam perjuangan kemerdekaan Indonesia.
 ## Sejarah

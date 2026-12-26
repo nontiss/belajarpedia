@@ -2,7 +2,7 @@
 title: Foreign relations of Costa Rica
 category: Foreign relations of Costa Rica
 summary: Costa Rica is currently an active member of the international community and, in 1983, claimed it was for neutrality. Due to certain powerful constituencies favoring its methods, it has a weight in world affairs far beyond its size.
-tags: foreign relations of costa rica, foreign, relations, costa
+tags: foreign, relations, costa
 ---
 
 Costa Rica is currently an active member of the international community and, in 1983, claimed it was for neutrality. Due to certain powerful constituencies favoring its methods, it has a weight in world affairs far beyond its size. The country lobbied aggressively for the establishment of the Office of the United Nations High Commissioner for Human Rights, and became the first nation to recognize the jurisdiction of the Inter-American Human Rights Court, based in San José.

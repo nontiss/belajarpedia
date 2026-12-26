@@ -2,7 +2,7 @@
 title: Tualang, Siak
 category: DAS Siak
 summary: Tualang menurut asal-usulnya dari kata Tuah Alang merupakan sebuah kecamatan di Kabupaten Siak Sri Indrapura. Kecamatan Tualang terletak di Kabupaten Siak, Provinsi Riau, berjarak 60 kilometer dari Kota Pekanbaru.
-tags: das siak, tualang
+tags: tualang
 ---
 
 Tualang menurut asal-usulnya dari kata Tuah Alang merupakan sebuah kecamatan di Kabupaten Siak Sri Indrapura. Kecamatan Tualang terletak di Kabupaten Siak, Provinsi Riau, berjarak 60 kilometer dari Kota Pekanbaru.
@@ -15,7 +15,7 @@ Pusat pemerintahan di Kelurahan Perawang berjarak ± 70 KM dari Siak Sri Indrapu
 ## Geografis
 Letak geografis Kecamatan Tualang adalah 032' - 051' Lintang Utara dan 101028' –101052' Bujur Timur dengan luas keseluruhan 373,75 KM2 Bujur Timur. Kecamatan Tualang terdiri dari delapan Desa dan satu kelurahan yaitu Tualang, Tualang Timur, Pinang Sebatang, Pinang Sebatang Timur, Pinang Sebatang Barat, Maredan, Maredan Barat, Perawang Barat, dan Kelurahan Perawang.
 Wilayah Kecamatan Tualang seperti pada umumnya wilayah Kabupaten Siak lainnya terdiri dari dataran rendah dengan struktur tanah pada umumnya terdiri dari tanah podsolik merah kuning dari batuan dan aluvial serta tanah organosol dan gley humus dalam bentuk tanah rawa-rawa atau tanah basah. Kecamatan Tualang secara umum berada pada daerah dataran di mana sektor industri pengolahan merupakan motor penggerak perekonomian yang sangat dominan tidak saja bagi Kecamatan Tualang sendiri tetapi juga menjadi sektor andalan Kabupaten Siak. Sehingga tidak berlebihan apabila daerah ini disebut daerah industri.
-Masyarat Perawang sebagian besar adalah pendatang dari bermacam suku & agama .perawang dulunya hanya sebuah desa kecil yang terisolir dari segi ekonomi maupun akses jalan . setelah masuk perusahaan besar seperti CALTEX,IKPP sangat membanti pertumbahan makro desa Perawang. hingga saat ini pertumbuhan Perawang dikatakan stabil. ditandai dengan benyaknya pembangunan yang semakin merata.
+Masyarat Perawang sebagian besar adalah pendatang dari bermacam suku & agama.perawang dulunya hanya sebuah desa kecil yang terisolir dari segi ekonomi maupun akses jalan. setelah masuk perusahaan besar seperti CALTEX,IKPP sangat membanti pertumbahan makro desa Perawang. hingga saat ini pertumbuhan Perawang dikatakan stabil. ditandai dengan benyaknya pembangunan yang semakin merata.
 ## Ekonomi
 di kota ini terdapat pabrik kertas PT Indah Kiat yang merupakan bagian dari Sinar Mas. Indah Kiat merupakan pabrik kertas dan bubur kertas utama di Indonesia. Pabrik ini telah memberikan manfaat ekonomi untuk masyarakat Perawang dan sekitarnya, baik langsung maupun tidak.
 Namun kerusakan lingkungan penebangan kayu hutan yg menjadi bahan baku pabrik menjadi sisi lain dari dampak keberadaannya. di samping itu, pabrik ini kerap dituding sebagai salah satu penyebab tercemarnya aliran sungai Siak.

@@ -1,11 +1,11 @@
 ---
 title: Kalium nitrat
 category: Biokimia
-summary: Kalium nitrat (disebut juga sendawa atau salpeter Dalam daging olahan, kalium nitrat bereaksi dengan hemoglobin dan mioglobin yang kemudian menghasilkan warna merah muda.
-tags: biokimia, garam, nitrat, kalium
+summary: Kalium nitrat disebut juga sendawa atau salpeter Dalam daging olahan, kalium nitrat bereaksi dengan hemoglobin dan mioglobin yang kemudian menghasilkan warna merah muda.
+tags: garam, nitrat, kalium
 ---
 
-Kalium nitrat (disebut juga sendawa atau salpeter Dalam daging olahan, kalium nitrat bereaksi dengan hemoglobin dan mioglobin yang kemudian menghasilkan warna merah muda.
+Kalium nitrat disebut juga sendawa atau salpeter Dalam daging olahan, kalium nitrat bereaksi dengan hemoglobin dan mioglobin yang kemudian menghasilkan warna merah muda.
 ## Deskripsi
 Kalium nitrat merupakan komponen bubuk mesiu teroksidasi (disuplai oksigen). Sebelum fiksasi industri nitrogen skala besar (proses Haber), sumber utama kalium nitrat adalah deposit yang mengkristal dari dinding gua atau mengalirkan bahan organik yang membusuk. Tumpukan kotoran juga sumber umum yang utama: amonia dari dekomposisi urea dan zat nitrogen lainnya akan melalui oksidasi bakteri untuk memproduksi nitrat.
 ## Sifat-sifat

@@ -1,14 +1,14 @@
 ---
 title: Skandal spionase Formula Satu musim 2007
 category: Kontroversi Formula Satu
-summary: Skandal spionase Formula Satu musim 2007 , juga dikenal sebagai " SpyGate " atau " Stepneygate ", adalah sebuah skandal yang melibatkan dugaan bahwa tim Formula Satu McLaren mencuri informasi teknis rahasia dari tim Ferrari, dan bahwa tim R
-tags: kontroversi formula satu, olahraga dalam tahun 2007, skandal dan insiden spionase, skandal, spionase
+summary: Skandal spionase Formula Satu musim 2007, juga dikenal sebagai " SpyGate " atau " Stepneygate ", adalah sebuah skandal yang melibatkan dugaan bahwa tim Formula Satu McLaren mencuri informasi teknis rahasia dari tim Ferrari, dan bahwa tim R
+tags: olahraga dalam tahun 2007, skandal dan insiden spionase, skandal, spionase
 ---
 
-Skandal spionase Formula Satu musim 2007 , juga dikenal sebagai " SpyGate " atau " Stepneygate ", adalah sebuah skandal yang melibatkan dugaan bahwa tim Formula Satu McLaren mencuri informasi teknis rahasia dari tim Ferrari, dan bahwa tim Renault F1 mendapatkan informasi teknis rahasia dari tim McLaren. Kasus ini melibatkan tim McLaren, Ferrari, dan Renault F1.
+Skandal spionase Formula Satu musim 2007, juga dikenal sebagai " SpyGate " atau " Stepneygate ", adalah sebuah skandal yang melibatkan dugaan bahwa tim Formula Satu McLaren mencuri informasi teknis rahasia dari tim Ferrari, dan bahwa tim Renault F1 mendapatkan informasi teknis rahasia dari tim McLaren. Kasus ini melibatkan tim McLaren, Ferrari, dan Renault F1.
 Kasus yang melibatkan tuduhan asli dibuat oleh tim Formula Satu Ferrari terhadap mantan karyawan (Nigel Stepney), insinyur senior McLaren, yaitu Mike Coughlan, dan istrinya, yaitu Trudy Coughlan, menyangkut pencurian informasi teknis.
 Tuduhan ini adalah subjek tindakan hukum di negara Italia dan investigasi FIA. Kasus ini dihentikan oleh Pengadilan Tinggi di negara Inggris setelah tim Ferrari mencapai kesepakatan dengan Coughlans.
-FIA mendengar ke dalam masalah itu terjadi pada tanggal 26 Juli 2007, tetapi tidak menghasilkan hukuman untuk tim McLaren. Namun, sidang kedua berlangsung pada tanggal 13 September 2007, dan pada saat itu dalam penerimaan bukti kuat menghasilkan beberapa hukuman bagi tim. Yang paling penting dari ini adalah pengecualian tim dari klasemen Kejuaraan Dunia Konstruktor untuk musim , dan memecahkan rekor denda sebesar $100 juta (USD). Pada tahun 2022, ini tetap menjadi jumlah denda yang terbesar dalam sejarah olahraga ini.
+FIA mendengar ke dalam masalah itu terjadi pada tanggal 26 Juli 2007, tetapi tidak menghasilkan hukuman untuk tim McLaren. Namun, sidang kedua berlangsung pada tanggal 13 September 2007, dan pada saat itu dalam penerimaan bukti kuat menghasilkan beberapa hukuman bagi tim. Yang paling penting dari ini adalah pengecualian tim dari klasemen Kejuaraan Dunia Konstruktor untuk musim, dan memecahkan rekor denda sebesar $100 juta (USD). Pada tahun 2022, ini tetap menjadi jumlah denda yang terbesar dalam sejarah olahraga ini.
 Berikut informasi dari tuduhan tim McLaren itu kemudian dibuat pada bulan November 2007 oleh FIA terhadap tim Renault F1 mengenai informasi yang mereka ditemukan memiliki dalam kepemilikan mereka mengenai mobil McLaren F1 tahun 2006 dan 2007. Tuduhan ini juga menjadi subjek investigasi FIA, dengan FIA yang mendengar pengambilan tempat pada tanggal 6 Desember 2007. Tim Renault dinyatakan bersalah melanggar peraturan yang sama seperti tim McLaren, tetapi tidak dihukum.
 ## Latar belakang
 Bersama dengan Michael Schumacher, Jean Todt, Ross Brawn, dan Rory Byrne, Nigel Stepney adalah bagian dari "tim impian" yang dikreditkan dengan perubahan keberuntungan tim Ferrari pada akhir dasawarsa 1990-an.

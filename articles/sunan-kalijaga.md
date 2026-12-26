@@ -2,7 +2,7 @@
 title: Sunan Kalijaga
 category: Wali Sanga
 summary: Sunan Kalijaga atau Raden Mas Said/Syahid adalah seorang ulama terkenal dan penasihat pemerintahan di era Majapahit pada masa Prabu Kertabhumi, Demak, Pajang. Ia juga termasuk dalam anggota Walisongo.
-tags: wali sanga, ulama nusantara, sunan, kalijaga
+tags: ulama nusantara, sunan, kalijaga
 ---
 
 Sunan Kalijaga atau Raden Mas Said/Syahid adalah seorang ulama terkenal dan penasihat pemerintahan di era Majapahit pada masa Prabu Kertabhumi, Demak, Pajang. Ia juga termasuk dalam anggota Walisongo. Sunan Kalijaga beserta keluarganya dianggap sakti dan makam sang wali beserta Masjid Agung Demak dipandang oleh para raja Jawa sebagai dua pusaka Jawa terpenting, penyelamat keutuhan pulau. Beliau juga dianggap sebagai pelindung kerohanian dan penasehat raja-raja Mataram. Keturunan jauh wali tersebut, Pangeran Serang II dan ibunya, sangat dihormati pengikut Diponegoro sebagai orang-orang yang memiliki kasekten (kesaktian).
@@ -27,13 +27,13 @@ Sunan Kalijaga diperkirakan meninggal pada tanggal 12 Muharram 1513 saka (sekita
 Sunan Kalijaga dimakamkan di Daerah Kadilangu, Kabupaten Demak. Makam ini hingga sekarang, ramai diziarahi orang-orang dari seluruh indonesia.
 Haul Sunan Kalijaga diperingati setiap tanggal 10 Muharram oleh masyarakat di Kadilangu, Demak.
 ## Warisan Budaya
-Berikut adalah daftar warisan budaya dari Sunan Kalijaga, yaitu :
-- Ia menggunakan seni ukir, wayang, gamelan, serta seni suara suluk sebagai sarana dakwah. Beberapa lagu suluk ciptaannya yang populer adalah Ilir-ilir dan Gundul-gundul Pacul .
+Berikut adalah daftar warisan budaya dari Sunan Kalijaga, yaitu:
+- Ia menggunakan seni ukir, wayang, gamelan, serta seni suara suluk sebagai sarana dakwah. Beberapa lagu suluk ciptaannya yang populer adalah Ilir-ilir dan Gundul-gundul Pacul.
 - Dialah Penggagas baju takwa, perayaan sekatenan, garebeg maulud, serta lakon carangan Layang Kalimasada dan Petruk Dadi Ratu ("Petruk Jadi Ratu").
 - Lanskap pusat kota berupa kraton, alun-alun dengan dua beringin serta masjid diyakini pula dikonsep oleh Sunan Kalijaga.
 - Ia ikut pula merancang pembangunan Masjid Agung Cirebon dan Masjid Agung Demak. Tiang "tatal" (pecahan kayu) yang merupakan salah satu dari tiang utama masjid adalah kreasi Sunan Kalijaga.
 ## Pusat Inspirasi
-Kisah perjalanan hidup Sunan Kalijaga juga sudah dibuatkan Film, diantaranya :
+Kisah perjalanan hidup Sunan Kalijaga juga sudah dibuatkan Film, diantaranya:
 - Dalam film Sunan Kalijaga (1983), Sunan Kalijaga diperankan oleh Deddy Mizwar.
 - Dalam film Sunan Kalijaga dan Syech Siti Jenar (1985), Sunan Kalijaga diperankan oleh Deddy Mizwar.
 

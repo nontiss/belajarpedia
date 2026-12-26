@@ -2,10 +2,10 @@
 title: Seks oral
 category: Perilaku seksual
 summary: Seks oral adalah aktivitas seksual dengan memberikan stimulasi alat kelamin pasangan seks dengan menggunakan mulut, lidah, gigi atau tenggorokan.
-tags: perilaku seksual
+tags:
 ---
 
-Seks oral adalah aktivitas seksual dengan memberikan stimulasi alat kelamin pasangan seks dengan menggunakan mulut, lidah, gigi atau tenggorokan. Cunnilingus mengacu pada seks oral dilakukan pada wanita sementara fellatio adalah seks oral dilakukan pada laki-laki. Anilingus mengacu pada rangsangan oral anus seseorang. Stimulasi oral pada bagian lain dari tubuh (seperti dalam mencium dan menjilati) biasanya tidak dianggap seks oral. Orang mungkin melakukan seks oral sebagai bagian dari pemanasan ( foreplay ) sebelum melakukan hubungan seksual.
+Seks oral adalah aktivitas seksual dengan memberikan stimulasi alat kelamin pasangan seks dengan menggunakan mulut, lidah, gigi atau tenggorokan. Cunnilingus mengacu pada seks oral dilakukan pada wanita sementara fellatio adalah seks oral dilakukan pada laki-laki. Anilingus mengacu pada rangsangan oral anus seseorang. Stimulasi oral pada bagian lain dari tubuh (seperti dalam mencium dan menjilati) biasanya tidak dianggap seks oral. Orang mungkin melakukan seks oral sebagai bagian dari pemanasan (foreplay) sebelum melakukan hubungan seksual.
 ## Praktik
 ## Variasi seks oral
 Facesitting adalah bentuk seks oral di mana pemberi baik pria maupun wanita duduk di wajah si penerima dengan menyodorkan alat kelaminnya.

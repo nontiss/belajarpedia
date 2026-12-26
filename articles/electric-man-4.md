@@ -13,7 +13,7 @@ Dia mencoba untuk melawan tapi tak bisa, pelukan si Bos sangat kuat. Ia hanya bi
 “Eh..., kalian dua! Pegang tangannya...”, perintahnya kepada anak buahnya sambil menindih tubuh yang indah tersebut.
 Kedua temannya pun membantu dia untuk memegang kedua tangan si gadis. Dan satu lagi merebahkan tubuh wanita itu ke tanah secara paksa.
 Sebelum dia menikmati kegadisan wanita, dengan penuh nafsu ia menyentuh daerah-daerah yang sensitif pada tubuh gadis tersebut.
-Gadis tersebut pasrah, yang bisa dilakukannya hanya merintih akibat sentuhan kasar tersebut dan memohon dengan suara lemah : “Jangan...! Jangan lakukan itu...!”
+Gadis tersebut pasrah, yang bisa dilakukannya hanya merintih akibat sentuhan kasar tersebut dan memohon dengan suara lemah: “Jangan...! Jangan lakukan itu...!”
 Si Bos malah bertambah nafsu mendengar suaranya, ia mulai melucuti semua pakaian wanita tersebut dan siap menikmati kegadisannya.
 “Bukhh..! Gedebugggg...! Pak..! Bughhh....”.
 “Akhh......”, Si Bos terlempar menghempas pohon dan meringis Kesakitan, sama halnya dengan kedua anak buahnya.

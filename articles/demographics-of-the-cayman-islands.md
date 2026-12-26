@@ -2,7 +2,7 @@
 title: Demographics of the Cayman Islands
 category: Demographics of the Cayman Islands
 summary: This is a demography of the population of the Cayman Islands including population density, ethnicity, religious affiliations and other aspects of the population.
-tags: demographics of the cayman islands, demographics, cayman, islands
+tags: demographics, cayman, islands
 ---
 
 This is a demography of the population of the Cayman Islands including population density, ethnicity, religious affiliations and other aspects of the population.

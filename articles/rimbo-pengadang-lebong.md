@@ -1,16 +1,16 @@
 ---
 title: Rimbo Pengadang, Lebong
 category: Ensiklopedia
-summary: Rimbo Pengadang , dalam bahasa Rejang dikenal sebagai Imbo Pêngadang atau disingkat Mohadang , adalah sebuah kecamatan di Kabupaten Lebong, Bengkulu, Indonesia.
+summary: Rimbo Pengadang, dalam bahasa Rejang dikenal sebagai Imbo Pêngadang atau disingkat Mohadang, adalah sebuah kecamatan di Kabupaten Lebong, Bengkulu, Indonesia.
 tags: rimbo, pengadang, lebong
 ---
 
-Rimbo Pengadang , dalam bahasa Rejang dikenal sebagai Imbo Pêngadang atau disingkat Mohadang , adalah sebuah kecamatan di Kabupaten Lebong, Bengkulu, Indonesia. Kecamatan ini diresmikan melalui pemekaran sebagian wilayah Kecamatan Lebong Selatan dan pada pendirian Kabupaten Lebong, 23 Desember 2003, menjadi salah satu dari lima kecamatan terawal.
+Rimbo Pengadang, dalam bahasa Rejang dikenal sebagai Imbo Pêngadang atau disingkat Mohadang, adalah sebuah kecamatan di Kabupaten Lebong, Bengkulu, Indonesia. Kecamatan ini diresmikan melalui pemekaran sebagian wilayah Kecamatan Lebong Selatan dan pada pendirian Kabupaten Lebong, 23 Desember 2003, menjadi salah satu dari lima kecamatan terawal.
 ## Etimologi
 Nama Rimbo Pengadang berasal dari bahasa Rejang, imbo yang berarti rimba atau belantara, dan pêngadang yang berarti penghadang atau penghalang. Daerah Rimbo Pengadang merupakan daerah yang menjadi batas antara wilayah Lebong dengan sungai Ketahun-nya dengan wilayan Rejang atau Ulu Musi dengan sungai Musi-nya. Orang-orang yang berangkat dari Lebong menuju Rejang maupun sebaliknya pasti akan melewati daerah berhutan lebat di wilayah Rimbo Pengadang yang sekarang.
 ## Kondisi wilayah
 ## Geografi
-Rimbo Pengadang merupakan bagian dari Luak Lebong , yakni sebuah lembah dengan hamparan yang luas dan dialiri oleh Sungai Ketahun serta kelilingi oleh Rangkaian Bukit Barisan di sebelah timur dan Ulau Bioa di sebelah barat. Selain Sungai Ketahun, di kecamatan ini juga terdapat Sungai Keligai. Topografi wilayahnya terdiri dari lembahan dan lereng. Desa-desa seperti Bioa Sengok dan Tik Kuto adalah desa yang berada di lembah, sedangkan sisanya, termasuk Kelurahan Rimbo Pengadang berada di kawasan lereng.
+Rimbo Pengadang merupakan bagian dari Luak Lebong, yakni sebuah lembah dengan hamparan yang luas dan dialiri oleh Sungai Ketahun serta kelilingi oleh Rangkaian Bukit Barisan di sebelah timur dan Ulau Bioa di sebelah barat. Selain Sungai Ketahun, di kecamatan ini juga terdapat Sungai Keligai. Topografi wilayahnya terdiri dari lembahan dan lereng. Desa-desa seperti Bioa Sengok dan Tik Kuto adalah desa yang berada di lembah, sedangkan sisanya, termasuk Kelurahan Rimbo Pengadang berada di kawasan lereng.
 Sebagian besar permukiman warga berada di dekat atau di tepi hutan, dengan Bioa Sengok sebagai pengecualian. Ketinggian rata-rata kecamatan ini adalah 500 mdpl. Desa dengan ketinggian rata-rata tertinggi adalah Tik Kuto yang berada pada 926 mdpl. Ada pun Talang Ratu, berada pada 604 mdpl, merupakan desa dengan ketinggian rata-rata terendah.
 ## Batas-batas
 Kecamatan ini memiliki batas-batas administratif sebagai berikut.

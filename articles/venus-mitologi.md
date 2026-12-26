@@ -2,7 +2,7 @@
 title: Venus (mitologi)
 category: Dewi Romawi
 summary: Venus adalah salah satu dewi yang terkenal dalam sejarah mitologi Romawi. Dewi ini diasosiasikan dengan cinta kecantikan, identik dengan Afrodit dan Etruscan deity Turan dari mitologi Yunani.
-tags: dewi romawi, venus, mitologi
+tags: venus, mitologi
 ---
 
 Venus adalah salah satu dewi yang terkenal dalam sejarah mitologi Romawi. Dewi ini diasosiasikan dengan cinta kecantikan, identik dengan Afrodit dan Etruscan deity Turan dari mitologi Yunani. Penggambaran Venus merupakan gabungan di antara keduanya. Selain itu terdapat dewi sejenis Tlahuizcalpantecuhtli di peradaban Aztek, atau Kukulkan di peradaban Maya.

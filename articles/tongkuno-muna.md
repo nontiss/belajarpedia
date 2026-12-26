@@ -15,7 +15,7 @@ Batas wilayah administrasi Kecamatan Tongkuno sebagai berikut:
 - Sebelah Barat berbatasan dengan Kecamatan Parigi dan Muna Barat.
 ## Kependudukan
 Penduduk Kecamatan Tongkuno berdasarkan proyeksi penduduk tahun 2018 sebanyak Tongkuno jiwa yang terdiri atas Tongkuno jiwa penduduk laki-laki dan Tongkuno jiwa penduduk perempuan dengan jumlah rumah tangga sebanyak Tongkuno rumah tangga. Sementara itu besarnya angka rasio jenis kelamin tahun 2018 penduduk laki-laki terhadap penduduk perempuan sebesar Tongkuno.
-Kepadatan penduduk di Kecamatan Tongkuno tahun 2018 mencapai 16.214 jiwa/km 2 dengan rata-rata jumlah penduduk per rumah tangga adalah 3.745 orang. Kepadatan Penduduk di kecamatan Tongkuno cukup beragam. Kepadatan penduduk tertinggi adalah kelurahan Tombula dengan kepadatan sebesar 1.420 jiwa/km 2 dan terendah di desa Tongkuno sebesar Kontumolepe 7 jiwa/km 2 .
+Kepadatan penduduk di Kecamatan Tongkuno tahun 2018 mencapai 16.214 jiwa/km 2 dengan rata-rata jumlah penduduk per rumah tangga adalah 3.745 orang. Kepadatan Penduduk di kecamatan Tongkuno cukup beragam. Kepadatan penduduk tertinggi adalah kelurahan Tombula dengan kepadatan sebesar 1.420 jiwa/km 2 dan terendah di desa Tongkuno sebesar Kontumolepe 7 jiwa/km 2.
 ## Sosial
 Pelaksanaan pembangunan pendidikan di kecamatan Tongkuno terus mengalami peningkatan dari tahun ke tahun. Salah satu indikator yang dapat mengukur tingkat perkembangan pembangunan pendidikan di kecamatan Tongkuno adalah banyaknya sekolah, guru dan murid.
 Jumlah fasilitas pendidikan di kecamatan Tongkuno sebanyak 44 unit yang terdiri dari 14 unit TK sederajat, 18 unit SD sederajat, 8 unit SMP sederajat, dan 4 unit SMA sederajat.
@@ -30,7 +30,7 @@ Tanaman menghasilkan produksi yang paling besar adalah kacang panjang, dan kangk
 Jambu mete menjadi komoditas perkebunan yang paling banyak diusahakan di kecamatan Tongkuno. Tahun 2018 luas tanam jambu mete mencapai 4.680 hektar. Selain itu, terdapat tanaman kelapa, cokelat dengan luas tanam masing-masing sebesar 394,29 hektar, dan 132,10 hektar.
 ## Industri dan Energi
 Pembangunan dibidang industri ditujukan untuk memperluas kesempatan kerja, meratakan kesempatan berusaha, meningkatkan ekspor, menunjang pembangunan daerah, serta memanfaatkan sumber daya alam dan sumber daya manusia.
-Di Kecamatan Tongkuno tahun 2018 tercatat ada 840 usaha dan menyerap tenaga kerja sebanyak 1.668. Jumlah industri terbanyak terdapat di desa Walengkabola berjumlah 102 industri .
+Di Kecamatan Tongkuno tahun 2018 tercatat ada 840 usaha dan menyerap tenaga kerja sebanyak 1.668. Jumlah industri terbanyak terdapat di desa Walengkabola berjumlah 102 industri.
 Kebutuhan listrik rumah tangga di kecamatan Tongkuno sebagian besar diperoleh dari Perusahaan Listrik Negara (PLN). Jumlah rumah tangga pengguna listrik di Kecamatan Tongkuno tahun 2018 yaitu sebanyak 3.435 rumah tangga. Listrik Non PLN sebanyak 62 rumah tangga dan belum tersaluri listrik sebanyak 248 rumah tangga.
 Pemenuhan kebutuhan air bersih di Kecamatan Tongkuno sebagian besar diperoleh dari air Sumur, Sumur Bor, Air isi ulang dan melalui mata air alam.
 ## Perdagangan

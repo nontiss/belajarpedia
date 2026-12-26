@@ -2,7 +2,7 @@
 title: Sistem suspensi (kendaraan)
 category: Otomotif
 summary: Suspensi adalah kumpulan komponen tertentu yang berfungsi meredam kejutan, getaran yang terjadi pada kendaraan akibat permukaan jalan yang tidak rata yang dapat meningkatkan kenyamanan berkendara dan pengendalian kendaraan.
-tags: otomotif, sistem, suspensi, kendaraan
+tags: sistem, suspensi, kendaraan
 ---
 
 Suspensi adalah kumpulan komponen tertentu yang berfungsi meredam kejutan, getaran yang terjadi pada kendaraan akibat permukaan jalan yang tidak rata yang dapat meningkatkan kenyamanan berkendara dan pengendalian kendaraan. Sistem suspensi mempunyai beberapa fungsi:
@@ -14,18 +14,18 @@ Suspensi adalah kumpulan komponen tertentu yang berfungsi meredam kejutan, getar
 ## Jenis
 Sistem suspensi kendaraan terletak di antara bodi (kerangka) dengan roda. Ada dua jenis utama suspensi yaitu:
 ## Sistem suspensi dependen
-Roda dalam satu poros dihubungkan dengan poros kaku ( rigid ), poros kaku tersebut dihubungkan ke bodi dengan menggunakan pegas, peredam kejut dan lengan kontrol ( control arm )
+Roda dalam satu poros dihubungkan dengan poros kaku (rigid), poros kaku tersebut dihubungkan ke bodi dengan menggunakan pegas, peredam kejut dan lengan kontrol (control arm)
 Awalnya semua kendaraan menggunakan sistem ini. Sampai sekarang sebagian besar kendaraan berat seperti truck, masih menggunakan sistem ini, sedangkan kendaraan niaga umumnya menggunakan sistem ini pada roda belakang.
 ## Sistem suspensi independen
-Antara roda dalam satu poros tidak terhubung secara langsung, masing-masing roda (roda kiri dan kanan) terhubung ke bodi atau rangka dengan lengan suspensi ( suspension arm ), pegas dan peredam kejut. Guncangan atau getaran pada salah satu roda tidak memengaruhi roda yang lain.
+Antara roda dalam satu poros tidak terhubung secara langsung, masing-masing roda (roda kiri dan kanan) terhubung ke bodi atau rangka dengan lengan suspensi (suspension arm), pegas dan peredam kejut. Guncangan atau getaran pada salah satu roda tidak memengaruhi roda yang lain.
 Umumnya kendaraan penumpang menggunakan sistem ini pada semua poros rodanya, sedangkan kendaraan niaga umumnya menggunakan sistem ini pada roda depan sedangkan pada poros roda belakang menggunakan sistem suspensi dependen pada poros roda belakang. Tipe MacPherson strut dan double-wishbone termasuk dalam jenis sistem ini.
 ## Komponen utama
 ## Pegas
 Dengan sifat pegas yang elastis, pegas berfungsi untuk menerima getaran atau guncangan roda akibat dari kondisi jalan yang dilalui dengan tujuan agar getaran atau guncangan dari roda tidak menyalur ke bodi atau rangka kendaraan.
 Beberapa tipe pegas yang digunakan pada sistem suspensi:
-- Pegas ulir ( coil spring ), dikenal juga dengan nama 'per keong', jenis yang digunakan adalah pegas ulir tekan atau pegas ulir untuk menerima beban tekan.
-- Pegas daun ( leaf spring ), umumnya digunakan pada kendaraan berat atau niaga dengan sistem suspensi dependen.
-- Pegas puntir atau dikenal dengan nama pegas batang torsi ( torsion bar spring ), umumnya digunakan pada kendaraan dengan beban tidak terlalu berat.
+- Pegas ulir (coil spring), dikenal juga dengan nama 'per keong', jenis yang digunakan adalah pegas ulir tekan atau pegas ulir untuk menerima beban tekan.
+- Pegas daun (leaf spring), umumnya digunakan pada kendaraan berat atau niaga dengan sistem suspensi dependen.
+- Pegas puntir atau dikenal dengan nama pegas batang torsi (torsion bar spring), umumnya digunakan pada kendaraan dengan beban tidak terlalu berat.
 ## Peredam kejut
 Peredam kejut berfungsi untuk meredam beban kejut atau guncangan atau getaran yang diterima pegas.
 ## Lengan suspensi

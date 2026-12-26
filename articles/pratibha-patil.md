@@ -1,11 +1,11 @@
 ---
 title: Pratibha Patil
 category: Gubernur Rajasthan
-summary: Pratibha Patil (Marathi: प्रतिभा पाटील) ( ) adalah Presiden India yang ke-12 sejak 2007 hingga 2012. Ia seorang politikus Kongres (I) India. Ia merupakan wanita pertama dan Maharashtrian pertama yang berhasil menduduki jabatan itu.
-tags: gubernur rajasthan, politikus india, politikus kongres nasional india, pratibha, patil
+summary: Pratibha Patil (Marathi: प्रतिभा पाटील) adalah Presiden India yang ke-12 sejak 2007 hingga 2012. Ia seorang politikus Kongres (I) India. Ia merupakan wanita pertama dan Maharashtrian pertama yang berhasil menduduki jabatan itu.
+tags: politikus india, politikus kongres nasional india, pratibha, patil
 ---
 
-Pratibha Patil (Marathi: प्रतिभा पाटील) ( ) adalah Presiden India yang ke-12 sejak 2007 hingga 2012. Ia seorang politikus Kongres (I) India. Ia merupakan wanita pertama dan Maharashtrian pertama yang berhasil menduduki jabatan itu. Ia ditetapkan sebagai Presiden pada 25 Juli 2007 oleh Mahkamah Agung India K. G. Balakrishnan. Ia menggantikan Dr. A.P.J. Abdul Kalam. Pada 25 Juli 2012, Pranab Mukherjee menghantikan Patil sebagai Presiden India.
+Pratibha Patil (Marathi: प्रतिभा पाटील) adalah Presiden India yang ke-12 sejak 2007 hingga 2012. Ia seorang politikus Kongres (I) India. Ia merupakan wanita pertama dan Maharashtrian pertama yang berhasil menduduki jabatan itu. Ia ditetapkan sebagai Presiden pada 25 Juli 2007 oleh Mahkamah Agung India K. G. Balakrishnan. Ia menggantikan Dr. A.P.J. Abdul Kalam. Pada 25 Juli 2012, Pranab Mukherjee menghantikan Patil sebagai Presiden India.
 Patil adalah seorang anggota Kongres Nasional India (INC) yang dicalonkan United Progressive Alliance dan India Kiri. Ia memenangi pemilu presiden yang dilaksanakan pada 19 Juli 2007 atas saingannya, Bhairon Singh Shekhawat dengan selisih 300,000 suara pemilih.
 Sebagai pembimbing pengacara, Patil merupakan utusan konstituen Edlabad di Distrik Jalgaon, Maharashtra dari anggota Parlemen Legislatif Maharashtra (1962-1985). Ia juga wakil ketua Rajya Sabha (1986-1988), Anggota Parlemen dari Amravati di Lok Sabha (1991-1996) yang ke-24, dan Gubernur Rajasthan (2004-2007) wanita yang pertama. Ia menjabat Gubernur negara bagian Rajasthan ke-16 (2004-2007) dan menjabat sebagai wakil ketua Rajya Sabha (Majelis Tinggi parlemen India) dan sebagai Anggota Dewan Legislatif Maharashtra dari 1962 hingga 1985.
 Pratibha Patil adalah gubernur perempuan pertama Rajasthan, dan saat ini juga satu-satunya perempuan yang menjabat gubernur di negara bagian India. Ia adalah kandidat Aliansi Progresif Bersatu (UPA) dan kiri India untuk pemilihan presiden India yang diadakan pada Kamis, 19 Juli 2007 dan kemudian terpilih sebagai presiden.

@@ -1,11 +1,11 @@
 ---
 title: Arudji Kartawinata
 category: Pejuang kemerdekaan Indonesia
-summary: Aruji Kartawinata (Ejaan lama Arudji Kartawinata , ) adalah salah satu mantan Menteri Pertahanan Indonesia pada Kabinet Sjahrir II. Setelah lulus dari HIS, ia melanjutkan pendidikannya di MULO (sekolah menengah pertama) di Bandung.
-tags: pejuang kemerdekaan indonesia, tokoh sunda, bangsawan sunda, arudji, kartawinata
+summary: Aruji Kartawinata (Ejaan lama Arudji Kartawinata) adalah salah satu mantan Menteri Pertahanan Indonesia pada Kabinet Sjahrir II. Setelah lulus dari HIS, ia melanjutkan pendidikannya di MULO (sekolah menengah pertama) di Bandung.
+tags: tokoh sunda, bangsawan sunda, arudji, kartawinata
 ---
 
-Aruji Kartawinata (Ejaan lama Arudji Kartawinata , ) adalah salah satu mantan Menteri Pertahanan Indonesia pada Kabinet Sjahrir II. Setelah lulus dari HIS, ia melanjutkan pendidikannya di MULO (sekolah menengah pertama) di Bandung. Setelah tamat disana, ia bekerja sebagai guru, dan kemudian menjadi kepala sekolah di SD Sarikat Islam daerah Garut. Selain itu, sejak kecil ia juga aktif di berbagai gerakan nasional.
+Aruji Kartawinata (Ejaan lama Arudji Kartawinata) adalah salah satu mantan Menteri Pertahanan Indonesia pada Kabinet Sjahrir II. Setelah lulus dari HIS, ia melanjutkan pendidikannya di MULO (sekolah menengah pertama) di Bandung. Setelah tamat disana, ia bekerja sebagai guru, dan kemudian menjadi kepala sekolah di SD Sarikat Islam daerah Garut. Selain itu, sejak kecil ia juga aktif di berbagai gerakan nasional.
 ## Riwayat hidup
 Setamatnya dari HIS ia melanjutkan ke MULO (sekolah setingkat SMP) di Bandung. Selesai dari sana ia berprofesi menjadi guru, lalu menjadi kepala sekolah di SD Serikat Islam di daerah Garut. Selain itu sejak usia muda ia juga aktif dalam berbagai macam gerakan kebangsaan.
 Ketika di Garut, ia pernah menerbitkan surat kabar Balatentara Islam yang menceritakan kegiatan serta gerakan Serikat Islam. Pada zaman pendudukan tentara Jepang, ia mengikuti latihan PETA (Pembela Tanah Air) dan diangkat menjadi daidancho Peta di Cimahi.
@@ -15,7 +15,7 @@ Ketika Kabinet Syahrir II, ia diangkat jadi Menteri Muda Pertahanan. Ketika tahu
 ## Masa Orde Lama (1950-1970)
 Selain itu ia pernah pula menjadi anggota DPR-RIS (Republik Indonesia Serikat). Setelah Pemilu 1955, ia terpilih menjadi anggota DPR-RI. Kariernya terus menanjak menjadi anggota DPR-GR dan akhirnya akhirnya diangkat menjadi anggota DPA (Dewan Pertimbangan Agung) pada tahun 1966-1968.
 ## Mendirikan Serikat Mahasiswa Muslimin Indonesia (SEMMI)
-Ia adalah salah satu sosok penting dalam pergerakan Syarikat Islam, pada Majelis Tahkim XXIX 1956, Ia mengusulkan perlunya dibentuk organisai sayap Syarikat Islam dikalangan mahasiswa untuk menghimpun pergerakan intelektual mahasiswa, yang bernama Serikat Mahasiswa Muslimin Indonesia , yang sampai saat ini eksis sebagai organisasi gerakan mahasiswa.
+Ia adalah salah satu sosok penting dalam pergerakan Syarikat Islam, pada Majelis Tahkim XXIX 1956, Ia mengusulkan perlunya dibentuk organisai sayap Syarikat Islam dikalangan mahasiswa untuk menghimpun pergerakan intelektual mahasiswa, yang bernama Serikat Mahasiswa Muslimin Indonesia, yang sampai saat ini eksis sebagai organisasi gerakan mahasiswa.
 ## Peran dalam Bandung Lautan Api
 Artikel utama: Bandung Lautan Api
 Setelah mengungsikan rakyat, pejuang TRI membumihanguskan Bandung Selatan. Peristiwa inilah yang dikenal sebagai Bandung Lautan Api 1946. Para pejuang juga tetap melakukan perlawanan gerilya sambil meninggalkan Bandung. Sasaran mereka adalah gudang-gudang mesiu milik NICA yang dikuasai Sekutu di Dayeuhkolot, Bandung. Dengan persenjataan tak sekuat pasukan Sekutu, para pejuang menyerang markas-markas Tentara Sekutu tanpa takut. Serangan ini semakin menggelora ketika Komandan TKR Aruji Kartawinata memberikan komando untuk menyerang melalui radio Banteng Hitam pada 24 November 1945.

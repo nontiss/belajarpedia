@@ -1,11 +1,11 @@
 ---
 title: Kecelakaan KRL Commuter Line Bintaro 2013
 category: Indonesia dalam tahun 2013
-summary: Kecelakaan KRL Commuter Line Bintaro 2013 (juga disebut Tragedi Bintaro II ) adalah kecelakaan kereta api yang terjadi pada tanggal 9 Desember 2013, ketika sebuah kereta api rel listrik (KRL) Commuter Line menabrak sebuah truk tangki Pertam
-tags: indonesia dalam tahun 2013, kecelakaan dan insiden kereta api di indonesia, krl commuter line, kecelakaan, commuter
+summary: Kecelakaan KRL Commuter Line Bintaro 2013 (juga disebut Tragedi Bintaro II) adalah kecelakaan kereta api yang terjadi pada tanggal 9 Desember 2013, ketika sebuah kereta api rel listrik (KRL) Commuter Line menabrak sebuah truk tangki Pertam
+tags: kecelakaan dan insiden kereta api di indonesia, krl commuter line, kecelakaan, commuter
 ---
 
-Kecelakaan KRL Commuter Line Bintaro 2013 (juga disebut Tragedi Bintaro II ) adalah kecelakaan kereta api yang terjadi pada tanggal 9 Desember 2013, ketika sebuah kereta api rel listrik (KRL) Commuter Line menabrak sebuah truk tangki Pertamina yang membawa bahan bakar jenis premium sebanyak 24.000 liter di perlintasan kereta api Pondok Betung, Bintaro pada Senin pagi. Palang pintu perlintasan kereta api yang tidak berfungsi dengan baik menyebabkan sebuah truk tangki menerobos perlintasan saat kereta komuter mendekat.
+Kecelakaan KRL Commuter Line Bintaro 2013 (juga disebut Tragedi Bintaro II) adalah kecelakaan kereta api yang terjadi pada tanggal 9 Desember 2013, ketika sebuah kereta api rel listrik (KRL) Commuter Line menabrak sebuah truk tangki Pertamina yang membawa bahan bakar jenis premium sebanyak 24.000 liter di perlintasan kereta api Pondok Betung, Bintaro pada Senin pagi. Palang pintu perlintasan kereta api yang tidak berfungsi dengan baik menyebabkan sebuah truk tangki menerobos perlintasan saat kereta komuter mendekat.
 ## Kronologi
 KRL Commuter Line jurusan Serpong–Tanah Abang bernomor 1131 berangkat dari Serpong sekitar pukul 11.01, tetapi sedikit terlambat karena ada perbaikan AC. Setelah itu berangkat menuju Pondok Ranji. Disitulah kesalahan mulai terjadi. Truk tangki melewati perlintasan, sesaat kemudian KRL akan melintas. Petugas langsung mengibarkan semboyan berupa bendera merah. Karena jarak antara truk dan KRL sudah terlalu dekat, sehingga KRL tidak dapat berhenti sebelum perlintasan, pada akhirnya pada pukul 11.25 terjadilah tabrakan. Sekitar pukul 11.30 barulah tiga kali terjadi ledakan.
 ## Lokasi

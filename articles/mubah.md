@@ -2,7 +2,7 @@
 title: Mubah
 category: Hukum Islam
 summary: Mubah (Arab: مباح, " mubāh "; "boleh") adalah status hukum yang menyatakan suatu hal boleh untuk dilakukan manusia dalam syariat Islam sesuai dengan ketetapan Allah.
-tags: hukum islam, mubah
+tags: mubah
 ---
 
 Mubah (Arab: مباح, " mubāh "; "boleh") adalah status hukum yang menyatakan suatu hal boleh untuk dilakukan manusia dalam syariat Islam sesuai dengan ketetapan Allah. Tidak ada tuntutan untuk mengerjakan ataupun tidak mengerjakan sesuatu yang bersifat mubah. Para ulama ushul fikih umumnya membagi mubah menjadi tiga jenis berdasarkan tindakan melaksanakan atau tidak melaksanakan terhadapa mudarat dari tindakan yang dipilih. Mubah merupakan salah satu kaidah istishhab. Hukum asal mubah berlaku pada makanan dan minuman hingga ada dalil yang mengharamkannya.

@@ -2,7 +2,7 @@
 title: Pemerintah Indonesia
 category: Pemerintahan Indonesia
 summary: Pemerintah Indonesia merupakan pemerintah yang mengatur sistem pemerintahan Indonesia berdasarkan UUD 1945.
-tags: pemerintahan indonesia, pemerintah, indonesia
+tags: pemerintah, indonesia
 ---
 
 Pemerintah Indonesia merupakan pemerintah yang mengatur sistem pemerintahan Indonesia berdasarkan UUD 1945. Indonesia merupakan negara berbentuk kesatuan dengan pemerintahan berbentuk republik dan sistem pemerintahan presidensial dengan sifat parlementer. Pemerintah Indonesia memiliki beberapa pengertian yang berbeda. Pada pengertian yang luas, pemerintah dapat merujuk secara kolektif pada tiga cabang kekuasaan, yakni cabang eksekutif, legislatif dan yudikatif. Istilah ini juga diartikan sebagai lembaga eksekutif dan legislatif secara bersama-sama karena kedua cabang kekuasaan inilah yang bertanggung jawab atas tata kelola bangsa dan pembuatan undang-undang. Sementara pada pengertian yang lebih sempit, pemerintah hanya merujuk pada cabang eksekutif berupa kabinet pemerintahan karena mereka adalah bagian dari pemerintah yang bertanggung jawab atas tata kelola pemerintahan sehari-hari.

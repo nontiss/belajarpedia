@@ -1,15 +1,15 @@
 ---
 title: Gua Maria Pohsarang
 category: Gua Maria di Indonesia
-summary: Gua Maria Pohsarang , sering disebut Puhsarang , atau dikenal dengan nama Gua Maria Lourdes Pohsarang , adalah salah satu tempat ziarah agama Katolik yang terletak di kompleks Gereja Pohsarang, di Desa Puhsarang, Kecamatan Semen, Kabupaten
-tags: gua maria di indonesia, semen  kediri, maria, pohsarang
+summary: Gua Maria Pohsarang, sering disebut Puhsarang, atau dikenal dengan nama Gua Maria Lourdes Pohsarang, adalah salah satu tempat ziarah agama Katolik yang terletak di kompleks Gereja Pohsarang, di Desa Puhsarang, Kecamatan Semen, Kabupaten
+tags: semen kediri, maria, pohsarang
 ---
 
-Gua Maria Pohsarang , sering disebut Puhsarang , atau dikenal dengan nama Gua Maria Lourdes Pohsarang , adalah salah satu tempat ziarah agama Katolik yang terletak di kompleks Gereja Pohsarang, di Desa Puhsarang, Kecamatan Semen, Kabupaten Kediri, Provinsi Jawa Timur. Gua Maria Pohsarang terletak di lereng Gunung Wilis dan berada pada ketinggian 400 meter di atas permukaan laut dengan suhu udara yang cukup sejuk, yakni rata-rata 21-25 derajat Celcius. Gua ini terletak sekitar 10 km arah barat daya Kota Kediri.
+Gua Maria Pohsarang, sering disebut Puhsarang, atau dikenal dengan nama Gua Maria Lourdes Pohsarang, adalah salah satu tempat ziarah agama Katolik yang terletak di kompleks Gereja Pohsarang, di Desa Puhsarang, Kecamatan Semen, Kabupaten Kediri, Provinsi Jawa Timur. Gua Maria Pohsarang terletak di lereng Gunung Wilis dan berada pada ketinggian 400 meter di atas permukaan laut dengan suhu udara yang cukup sejuk, yakni rata-rata 21-25 derajat Celcius. Gua ini terletak sekitar 10 km arah barat daya Kota Kediri.
 ## Sejarah
 Pada kompleks gereja yang lama terdapat miniatur Gua Maria Lourdes yang dikemudian hari oleh karena terlalu kecil bentuknya maka pada tanggal 11 Oktober 1998, dimulailah pembangunan gua Lourdes yang merupakan tiruan atau replika Gua Maria Lourdes yang ada di Prancis.
 Dinamakan Gua Maria Lourdes sebab dalam gereja yang lama terdapat tiruan Gua Lourdes di Prancis, dalam bentuk yang kecil.
-Di seputar patung yang kecil dalam gua pertama tertulis tulisan di atas kuningan dengan menggunakan bahasa Jawa ejaan Belanda: Iboe Maria ingkang pinoerba tanpa dosa asal, moegi mangestonana kawoela ingkang ngoengsi ing Panjenenengan Dalem . (Bunda Maria yang terkandung tanpa noda dosa asal, doakanlah aku yang datang berlindung kepadaMu). Gua kecil yang berada di sebelah kanan Gereja ini merupakan sebuah gua yang banyak didatangi oleh bukan hanya umat Katolik untuk berdoa rosario atau novena, melainkan juga oleh umat lain yang bukan Katolik untuk melakukan meditasi dan memohon ujub kepada Tuhan yang Mahapemurah.
+Di seputar patung yang kecil dalam gua pertama tertulis tulisan di atas kuningan dengan menggunakan bahasa Jawa ejaan Belanda: Iboe Maria ingkang pinoerba tanpa dosa asal, moegi mangestonana kawoela ingkang ngoengsi ing Panjenenengan Dalem. (Bunda Maria yang terkandung tanpa noda dosa asal, doakanlah aku yang datang berlindung kepadaMu). Gua kecil yang berada di sebelah kanan Gereja ini merupakan sebuah gua yang banyak didatangi oleh bukan hanya umat Katolik untuk berdoa rosario atau novena, melainkan juga oleh umat lain yang bukan Katolik untuk melakukan meditasi dan memohon ujub kepada Tuhan yang Mahapemurah.
 Sementara patung Maria yang terdapat di Gua Maria Lourdes Pohsarang (di luar kompleks Gereja lama) merupakan replika atau tiruan dari patung Maria Lourdes, yang terbuat dari semen kemudian dicat berwarna bagian luarnya. Patung itu lebih tinggi dari contoh aslinya yang hanya 1,75 meter, sedangkan patung Maria yang kini tingginya 3,5 meter, bahkan kalau dihitung dari alas kakinya 4 meter.
 Patung ini dibuat lebih besar dari contohnya sebab disesuaikan dengan besarnya gua yang tingginya mencapai hampir 18 meter.
 ## Arsitektur gereja

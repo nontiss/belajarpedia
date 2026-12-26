@@ -2,7 +2,7 @@
 title: Struktur
 category: Struktur
 summary: Struktur adalah pengaturan dan pengorganisasian unsur-unsur yang saling terkait dalam suatu objek material atau sistem, atau objek atau sistem yang terorganisasi.
-tags: struktur, sistem, bangunan dan struktur
+tags: sistem, bangunan dan struktur
 ---
 
 Struktur adalah pengaturan dan pengorganisasian unsur-unsur yang saling terkait dalam suatu objek material atau sistem, atau objek atau sistem yang terorganisasi. Struktur material meliputi benda-benda buatan manusia, seperti bangunan dan mesin; dan benda-benda alami, seperti organisme biologis, mineral, dan bahan kimia. Struktur abstrak mencakup struktur data dalam ilmu komputer dan bentuk musik. Jenis struktur terdiri dari hierarki (rangkai hubungan satu-ke-banyak), jaringan yang menampilkan banyak-ke-banyak tautan, atau kisi yang menampilkan koneksi antar komponen yang bertetangga dalam ruang.

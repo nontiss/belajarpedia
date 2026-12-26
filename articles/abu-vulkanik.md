@@ -1,11 +1,11 @@
 ---
 title: Abu vulkanik
 category: Vulkanologi
-summary: Abu vulkanik , sering disebut juga pasir vulkanik atau jatuhan piroklastik adalah bahan material vulkanik jatuhan yang disemburkan ke udara saat terjadi suatu letusan.
-tags: vulkanologi, tefra, bahaya geologis, vulkanik
+summary: Abu vulkanik, sering disebut juga pasir vulkanik atau jatuhan piroklastik adalah bahan material vulkanik jatuhan yang disemburkan ke udara saat terjadi suatu letusan.
+tags: tefra, bahaya geologis, vulkanik
 ---
 
-Abu vulkanik , sering disebut juga pasir vulkanik atau jatuhan piroklastik adalah bahan material vulkanik jatuhan yang disemburkan ke udara saat terjadi suatu letusan. Umumnya abu vulkanik terdiri dari berbagai jenis batuan, mulai dari yang berukuran kecil hingga yang berukuran sangat besar. Batuan yang berukuran besar (bongkah - kerikil) biasanya jatuh disekitar kawah sampai radius 5 – 7 km dari kawah, dan yang berukuran halus dapat jatuh pada jarak mencapai ratusan km bahkan ribuan km dari kawah karena dapat terpengaruh oleh adanya hembusan angin. Abu yang halus dapat menyababkan radang paru-paru jika terhirup serta dapat mengakibatkan iritasi pada mata.
+Abu vulkanik, sering disebut juga pasir vulkanik atau jatuhan piroklastik adalah bahan material vulkanik jatuhan yang disemburkan ke udara saat terjadi suatu letusan. Umumnya abu vulkanik terdiri dari berbagai jenis batuan, mulai dari yang berukuran kecil hingga yang berukuran sangat besar. Batuan yang berukuran besar (bongkah - kerikil) biasanya jatuh disekitar kawah sampai radius 5 – 7 km dari kawah, dan yang berukuran halus dapat jatuh pada jarak mencapai ratusan km bahkan ribuan km dari kawah karena dapat terpengaruh oleh adanya hembusan angin. Abu yang halus dapat menyababkan radang paru-paru jika terhirup serta dapat mengakibatkan iritasi pada mata.
 Sebagai contoh, abu vulkanik yang disebabkan oleh letusan Gunung Krakatau pada tahun 1883 mengitari bumi berhari-hari. Contoh lainnya adalah material vulkanik yang dikeluarkan oleh letusan Gunung Galunggung pada tahun 1982 yang dapat mencapai Australia. Abu vulkanik dapat digunakan sebagai bahan pozolan karena mengandung unsur silika dan alumunia sehingga dapat mengurangi penggunaan semen sebagai bahan bangunan. Abu vulkanik juga dapat menyuburkan tanah di sekitar gunung karena banyak mengandung mineral dan unsur-unsur penyubur tanah seperti sulfur dan fosfor.
 ## Zat kimia berbahaya dalam batuan vulkanik
 Di balik keindahan alam dan kesuburannya, tanah vulkanik (dari abu letusan gunung berapi) ternyata menyimpan kandungan zat berbahaya bagi manusia dan lingkungan.

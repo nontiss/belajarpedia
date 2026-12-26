@@ -1,11 +1,11 @@
 ---
 title: Permen
 category: Permen
-summary: Permen ( ) adalah produk konfeksioneri berkalori tinggi yang pada umumnya berbahan dasar gula, air, dan sirop fruktosa. Tingginya kadar gula dalam permen membuatnya diklaim sebagai salah satu penyebab gigi berlubang.
-tags: permen, gula
+summary: Permen adalah produk konfeksioneri berkalori tinggi yang pada umumnya berbahan dasar gula, air, dan sirop fruktosa. Tingginya kadar gula dalam permen membuatnya diklaim sebagai salah satu penyebab gigi berlubang.
+tags: gula
 ---
 
-Permen ( ) adalah produk konfeksioneri berkalori tinggi yang pada umumnya berbahan dasar gula, air, dan sirop fruktosa. Tingginya kadar gula dalam permen membuatnya diklaim sebagai salah satu penyebab gigi berlubang.
+Permen adalah produk konfeksioneri berkalori tinggi yang pada umumnya berbahan dasar gula, air, dan sirop fruktosa. Tingginya kadar gula dalam permen membuatnya diklaim sebagai salah satu penyebab gigi berlubang.
 ## Sejarah perkembangan permen
 Sejarah permen pertama kali diduga berasal dari orang-orang zaman kuno yang memakan manisan kacang, bunga, dan buah-buahan yang dilapisi madu. Madu digunakan oleh Tiongkok, Timur Tengah, Mesir, Yunani, dan Kekaisaran Roma untuk melapisi buah dan bunga untuk diawetkan atau untuk dibuat menjadi semacam permen. Kegemaran yang awalnya hanya iseng belaka ini kemudian mendorong bangsa-bangsa ini untuk membuat racikan manisan madu dengan berbagai macam rasa. Perkembangan pembuatan permen ini juga di pengaruhi oleh kebiasaan makan coklat yang di populerkan suku Indian, Aztec, dan Maya. Proses melapisi bahan makanan dengan madu ini diduga terjadi secara bersamaan dan tidak ada yang tahu pasti siapa yang pertama kali melakukannya, sehingga penemu permen tidak bisa ditentukan.
 Pembuatan permen terus berkembang. Madu tidak lagi menjadi bahan pengawet alami yang digunakan dalam pembuatan permen, dan orang-orang mulai beralih menggunakan gula.
@@ -20,7 +20,7 @@ Selama pandemi berlangsung, memberi permen dan manisan lain secara langsung menj
 ## Natal
 Natal adalah tradisi lain di mana permen dan manisan biasanya menjadi hidangan yang dinantikan. Manisan yang dihidangkan antara lain permen tongkat, kue jahe, dan yang paling terkenal adalah susu dan kukis.
 ## Kandungan nutrisi
-Permen adalah makanan yang sering kali disebut sebagai empty calorie . Sebutan ini datang dari kandungan permen yang tinggi kalori tapi rendah akan nutrisi lain. Kementerian Pertanian Amerika Serikat (USDA) mengalkulasi bahwa pada sekitar 100 gram permen di Amerika, terdapat sekitar 500 kalori. Seorang manusia dewasa memerlukan sekitar 2000 hingga 2500 kalori perhari untuk bertahan hidup. Kalori lain yang masuk ke dalam tubuh dihitung sebagai kalori ekstra. Mengonsumsi 500 kalori dari 100 gram permen berarti mengisi seperlima hingga seperempat dari asupan harian yang diperlukan tanpa menambahkan nutrisi apa pun ke dalam tubuh. USDA telah memberikan saran maksimal kalori ekstra yang dianjurkan dikonsumsi per hari. Saran tersebut adalah sebagai berikut: Gula yang tinggi juga dapat menyebabkan jerawat dan mudah lelah.
+Permen adalah makanan yang sering kali disebut sebagai empty calorie. Sebutan ini datang dari kandungan permen yang tinggi kalori tapi rendah akan nutrisi lain. Kementerian Pertanian Amerika Serikat (USDA) mengalkulasi bahwa pada sekitar 100 gram permen di Amerika, terdapat sekitar 500 kalori. Seorang manusia dewasa memerlukan sekitar 2000 hingga 2500 kalori perhari untuk bertahan hidup. Kalori lain yang masuk ke dalam tubuh dihitung sebagai kalori ekstra. Mengonsumsi 500 kalori dari 100 gram permen berarti mengisi seperlima hingga seperempat dari asupan harian yang diperlukan tanpa menambahkan nutrisi apa pun ke dalam tubuh. USDA telah memberikan saran maksimal kalori ekstra yang dianjurkan dikonsumsi per hari. Saran tersebut adalah sebagai berikut: Gula yang tinggi juga dapat menyebabkan jerawat dan mudah lelah.
 Gula juga merupakan tempat tinggal bakteri-bakteri yang dapat merusak gigi. Bakteri-bakteri ini memiliki sifat korosif, ditambah dengan bahan lain seperti karamel yang biasanya melekat pada gigi, secara perlahan gigi akan mulai rusak jika tidak ditangani. Efek dari bakteri ini antara lain gigi berlubang, gusi berdarah, dan rapuhnya gigi.
 Untuk mengurangi efek dari memakan permen atau manisan lainnya, hal yang dianjurkan adalah untuk mengurangi asupan gula setiap hari. Untuk melindungi gigi, menyikat gigi setelah memakan manisan dan sebelum tidur harusnya cukup untuk melawan bakteri perusak gigi.
 

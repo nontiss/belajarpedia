@@ -1,18 +1,18 @@
 ---
 title: Lesotho
 category: Lesotho
-summary: Lesoto , dengan nama resmi Kerajaan Lesoto (bahasa Sotho Selatan: Muso oa Lesotho ), adalah sebuah negara enklave yang terkurung di Afrika bagian selatan yang sepenuhnya dikelilingi oleh Afrika Selatan.
-tags: lesotho, negara di afrika, negara anggota perserikatan bangsa-bangsa
+summary: Lesoto, dengan nama resmi Kerajaan Lesoto (bahasa Sotho Selatan: Muso oa Lesotho), adalah sebuah negara enklave yang terkurung di Afrika bagian selatan yang sepenuhnya dikelilingi oleh Afrika Selatan.
+tags: negara di afrika, negara anggota perserikatan bangsa-bangsa
 ---
 
-Lesoto , dengan nama resmi Kerajaan Lesoto (bahasa Sotho Selatan: Muso oa Lesotho ), adalah sebuah negara enklave yang terkurung di Afrika bagian selatan yang sepenuhnya dikelilingi oleh Afrika Selatan. Ukurannya lebih dari 30.000 km 2 dan memiliki populasi sedikit di atas dua juta. Ibu kota dan kota terbesarnya adalah Maseru.
+Lesoto, dengan nama resmi Kerajaan Lesoto (bahasa Sotho Selatan: Muso oa Lesotho), adalah sebuah negara enklave yang terkurung di Afrika bagian selatan yang sepenuhnya dikelilingi oleh Afrika Selatan. Ukurannya lebih dari 30.000 km 2 dan memiliki populasi sedikit di atas dua juta. Ibu kota dan kota terbesarnya adalah Maseru.
 Lesoto mendeklarasikan kemerdekaannya dari Britania Raya pada tanggal 4 Oktober 1966. Negara ini termasuk dalam anggota Perserikatan Bangsa-Bangsa, Persemakmuran Bangsa-Bangsa dan Komunitas Pembangunan Afrika Selatan (SADC). Sekitar 40% penduduknya hidup di bawah standar garis kemiskinan internasional dengan penghasilan sebesar $AS 1,25 per hari.
 ## Etimologi
 Sebelumnya negara ini dikenal sebagai Basutoland. Barulah semenjak merdeka, negara ini bernama Lesotho. nama Lesotho secara kasar berarti tanah orang-orang yang berbicara bahasa Sesotho (bahasa Sotho Selatan). Melalui pengajuan dokumen resmi UNGEGN dari Indonesia bernomor GEGN.2/2025/122/CRP.122, PBB menyetujui penamaan Lesotho (atau secara resmi disebut "Muso oa Lesotho") menjadi Kerajaan Lesoto.
 ## Sejarah
 Pada awal abad XIX, peperangan menyebabkan penderitaan di daerah selatan Afrika. Sebagian penduduk mengungsi ke daerah pegunungan. Pada tahun 1820-an mereka bersatu kembali menjadi sebuah bangsa Basotho dengan pemimpinnya yang diangkat menjadi raja Moshoeshoe I. Lesoto dijajah Inggris dari tahun 1868, tetapi menjadi kerajaan merdeka sejak 1966.
 ## Geografi
-Lesoto mencakup luas sebesar 30.355 km 2 . Negara ini merupakan satu-satunya negara merdeka yang seluruh bagiannya terletak di atas ketinggian 1.000 meter. Titik terendahnya adalah 1.400 m, dan lebih dari 80% Lesoto terletak di ketinggian melebihi 1.800 m. Lesoto juga merupakan negara terkurung daratan terbesar di dunia dan sepenuhnya dikelilingi oleh Afrika Selatan.
+Lesoto mencakup luas sebesar 30.355 km 2. Negara ini merupakan satu-satunya negara merdeka yang seluruh bagiannya terletak di atas ketinggian 1.000 meter. Titik terendahnya adalah 1.400 m, dan lebih dari 80% Lesoto terletak di ketinggian melebihi 1.800 m. Lesoto juga merupakan negara terkurung daratan terbesar di dunia dan sepenuhnya dikelilingi oleh Afrika Selatan.
 ## Iklim
 Karena ketinggiannya, Lesoto tetap lebih dingin sepanjang tahun daripada daerah lain pada lintang yang sama. Maseru dan dataran rendah sekitarnya sering mencapai 30 °C di musim panas. Musim dingin bisa membuat suhu dataran rendah turun ke -7 °C dan dataran tinggi sampai -20 °C pada waktu tertentu. Salju biasa terjadi di dataran tinggi antara bulan Mei dan September; Puncak yang lebih tinggi dapat mengalami hujan salju sepanjang tahun.
 ## Politik
@@ -25,8 +25,8 @@ Lesoto adalah anggota dari beberapa organisasi ekonomi regional, termasuk Komuni
 Lesoto telah memelihara hubungan dengan Britania Raya (Wales khususnya), Jerman, Amerika Serikat dan negara-negara Barat lainnya. Itu memutuskan hubungan dengan Tiongkok dan membangun kembali hubungan dengan Republik Tiongkok pada tahun 1990, dan kemudian memulihkan hubungan dengan Tiongkok. Ia mengakui Palestina. Dari 2014 hingga 2018 mengakui Kosovo.
 Lesoto turut menentang apartheid di Afrika Selatan dan memberikan suaka politik kepada sejumlah pengungsi selama era apartheid.
 ## Militer
-Pasukan Pertahanan Lesoto (LDF) bertanggung jawab atas pemeliharaan keamanan internal dan pertahanan Lesoto. Perwira utamanya ditunjuk sebagai Komandan .
-Layanan Polisi Berkuda Lesoto (LMPS) bertanggungjawab atas penegakan hukum dan ketertiban. Pejabat utamanya ditunjuk sebagai Komisaris . LMPS menyediakan penertiban berseragam, pendeteksian kriminal, dan penertiban lalu lintas. Ada unit khusus yang menangani kejahatan teknologi tinggi, imigrasi, satwa liar, dan terorisme. Kekuatan tersebut telah ada, dengan perubahan nama, sejak tahun 1872.
+Pasukan Pertahanan Lesoto (LDF) bertanggung jawab atas pemeliharaan keamanan internal dan pertahanan Lesoto. Perwira utamanya ditunjuk sebagai Komandan.
+Layanan Polisi Berkuda Lesoto (LMPS) bertanggungjawab atas penegakan hukum dan ketertiban. Pejabat utamanya ditunjuk sebagai Komisaris. LMPS menyediakan penertiban berseragam, pendeteksian kriminal, dan penertiban lalu lintas. Ada unit khusus yang menangani kejahatan teknologi tinggi, imigrasi, satwa liar, dan terorisme. Kekuatan tersebut telah ada, dengan perubahan nama, sejak tahun 1872.
 Layanan Keamanan Nasional Lesoto (LNSS) bertanggungjawab atas perlindungan keamanan nasional. Pejabat utamanya ditunjuk sebagai Direktur oleh Konstitusi. LNSS adalah badan intelijen, melapor langsung ke Pemerintah. Kekuasaan untuk mengangkat atau memberhentikan seorang Direktur berada langsung di tangan Perdana Menteri.
 ## Pembagian administratif
 Lesoto dibagi secara administratif kepada 10 distrik yang masing-masingnya dikepalai seorang sekretaris distrik.

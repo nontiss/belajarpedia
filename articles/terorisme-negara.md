@@ -1,11 +1,11 @@
 ---
 title: Terorisme negara
 category: Represi politik
-summary: Terorisme negara (Bahasa Inggris: state terrorism ), tergantung pada konteksnya sesungguhnya, dapat mencakup tindakan-tindakan kekerasan atau penindasan yang dilakukan oleh suatu pemerintahan atau negara proksi.
-tags: represi politik, terorisme, pelanggaran hak asasi manusia, negara
+summary: Terorisme negara (Bahasa Inggris: state terrorism), tergantung pada konteksnya sesungguhnya, dapat mencakup tindakan-tindakan kekerasan atau penindasan yang dilakukan oleh suatu pemerintahan atau negara proksi.
+tags: terorisme, pelanggaran hak asasi manusia, negara
 ---
 
-Terorisme negara (Bahasa Inggris: state terrorism ), tergantung pada konteksnya sesungguhnya, dapat mencakup tindakan-tindakan kekerasan atau penindasan yang dilakukan oleh suatu pemerintahan atau negara proksi. Sejauh mana suatu tindakan tertentu dapat dianggap sebagai "terorisme" tergantung pada apakah si pemenang menganggap tindakan itu dapat dibenarkan atau perlu, atau sejauh mana tindakan teroris itu dilakukan sebagai bagian dari suatu konflik bersenjata. Terorisme negara dapat ditujukan kepada penduduk negara yang bersangkutan, atau terhadap penduduk negara-negara lainnya. Terorisme itu dapat dilakukan oleh angkatan bersenjata negara itu sendiri, misalnya angkatan darat, polisi, atau organisasi-organisasi lainnya, dan dalam hal ini biasanya ia disebut sebagai terorisme yang disponsori negara .
+Terorisme negara (Bahasa Inggris: state terrorism), tergantung pada konteksnya sesungguhnya, dapat mencakup tindakan-tindakan kekerasan atau penindasan yang dilakukan oleh suatu pemerintahan atau negara proksi. Sejauh mana suatu tindakan tertentu dapat dianggap sebagai "terorisme" tergantung pada apakah si pemenang menganggap tindakan itu dapat dibenarkan atau perlu, atau sejauh mana tindakan teroris itu dilakukan sebagai bagian dari suatu konflik bersenjata. Terorisme negara dapat ditujukan kepada penduduk negara yang bersangkutan, atau terhadap penduduk negara-negara lainnya. Terorisme itu dapat dilakukan oleh angkatan bersenjata negara itu sendiri, misalnya angkatan darat, polisi, atau organisasi-organisasi lainnya, dan dalam hal ini biasanya ia disebut sebagai terorisme yang disponsori negara.
 Kita harus membedakan terorisme negara dari tindak kekerasan yang dilakukan oleh agen-agen pemerintah yang tidak secara khusus ditetapkan dalam kebijakan pemerintah. Pembunuhan yang dilakukan oleh seorang polisi, misalnya, tidak dianggap sebagai terorisme negara kecuali bila pemerintah mendukung tindakan itu.
 ## Batas-batas dan definisi
 Terorisme negara, seperti terorisme umumnya, bersifat kontroversial, dan untuk itu tidak ada definisi yang diterima umum. Sering tindakan-tindakan yang dianggap oleh para kritik sebagai teror, dibela oleh para pendukungnya sebagai pertahanan yang sah melawan apa yang dianggap sebagai ancaman. Banyak yang berpendapat bahwa dalam suatu konflik bersenjata negara tidak dapat melakukan tindakan teror apabila tindakan-tindakan angkatan bersenjatanya dilakukan dalam batas-batas hukum perang.
@@ -28,6 +28,6 @@ Selama masa Republik Weimar di 1920an dan awal 1930an, organisasi paramiliter Pa
 ## Bacaan lebih lanjut
 - Chomsky, Noam. The Culture of Terrorism
 - Chomsky, Noam. 9/11
-- George, Alexander. Western State Terrorism , Polity Press. ISBN 0-7456-0931-7
+- George, Alexander. Western State Terrorism, Polity Press. ISBN 0-7456-0931-7
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Terorisme_negara

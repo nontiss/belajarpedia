@@ -2,7 +2,7 @@
 title: Mina, Arab Saudi
 category: Geografi Arab Saudi
 summary: Mina adalah sebuah lembah di padang pasir yang terletak sekitar 5 kilometer sebelah Timur kota Makkah, Arab Saudi. Ia terletak di antara Mekkah dan Muzdalifah.
-tags: geografi arab saudi, tempat suci islam, saudi
+tags: tempat suci islam, saudi
 ---
 
 Mina adalah sebuah lembah di padang pasir yang terletak sekitar 5 kilometer sebelah Timur kota Makkah, Arab Saudi. Ia terletak di antara Mekkah dan Muzdalifah. Mina mendapat julukan kota tenda, karena berisi tenda-tenda untuk jutaan jamaah haji seluruh dunia. Tenda-tenda itu tetap berdiri meski musim haji tidak berlangsung. Mina paling dikenal sebagai tempat dilaksanakannya kegiatan lempar jumrah dalam ibadah haji
@@ -12,7 +12,7 @@ Mina juga merupakan tempat atau lokasi penyembelihan binatang kurban. Di Mina ad
 ## Nama
 Kata Mina secara bahasa berarti tumpahan darah hewan yang disembelih. Nama ini sesuai dengan Mina. Penyembelihan hewan ternak berlangsung setiap tahun di Mina. Hewan yang disembelih antara lain unta, sapi dan kambing.
 ## Batas wilayah
-Mina merupakan sebuah kota yang berbentuk lembah dan di kawasan padang pasir. Lokasi Mina berada sejauh 5 km dari Makkah. Wilayah Mina dibatasi oleh Jumrah Aqabah di bagian barat. Batas ini diapit oleh dua gunung. Sementara di bagian timur, batas wilayah Mina hingga ke Wadi Muhassir. Luas wilayah Mina adalah 7,8 km 2 . Namun karena sebagian wilayahnya merupakan pegunungan batu, maka yang dapat dihuni hanya seluas 4,8 km 2 .
+Mina merupakan sebuah kota yang berbentuk lembah dan di kawasan padang pasir. Lokasi Mina berada sejauh 5 km dari Makkah. Wilayah Mina dibatasi oleh Jumrah Aqabah di bagian barat. Batas ini diapit oleh dua gunung. Sementara di bagian timur, batas wilayah Mina hingga ke Wadi Muhassir. Luas wilayah Mina adalah 7,8 km 2. Namun karena sebagian wilayahnya merupakan pegunungan batu, maka yang dapat dihuni hanya seluas 4,8 km 2.
 ## Fungsi
 ## Tempat pelaksanaan haji
 Mina merupakan salah satu daerah pelaksanaan haji. Mina merupakan tempat yang disunnahkan untuk didatangi pada Hari Tarwiyah oleh jemaah haji. Para jemaah haji juga disunnahkan untuk menginap di Mina. Sunnah ini dketahui dari hadis yang diriwayatkan oleh Jabir bin Abdullah. Keterangan dari hadis ini ialah bahwa Nabi Muhammad berangkat ke Mina kemudian melakukan ihram haji. Setelah itu, shalat lima waktu mulai dari shalat zuhur hingga shalat isya' dilakukan Nabi Muhammad di Mina. Nabi Muhammad masih berdiam di Mina hingga matahari terbit.

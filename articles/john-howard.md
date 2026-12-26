@@ -1,15 +1,15 @@
 ---
 title: John Howard
 category: Perdana Menteri Australia
-summary: John Winston Howard ( ) adalah Perdana Menteri Australia sejak 11 Maret 1996 hingga 3 Desember 2007. Ia adalah perdana menteri terlama kedua Australia setelah Sir Robert Menzies.
-tags: perdana menteri australia, ketua partai liberal australia, penerima orde matahari terbit, howard
+summary: John Winston Howard adalah Perdana Menteri Australia sejak 11 Maret 1996 hingga 3 Desember 2007. Ia adalah perdana menteri terlama kedua Australia setelah Sir Robert Menzies.
+tags: ketua partai liberal australia, penerima orde matahari terbit, howard
 ---
 
-John Winston Howard ( ) adalah Perdana Menteri Australia sejak 11 Maret 1996 hingga 3 Desember 2007. Ia adalah perdana menteri terlama kedua Australia setelah Sir Robert Menzies. Howard juga adalah pemimpin Partai Liberal sejak tahun 1995 hingga 2007. Ia kalah dalam pemilu 2007 yang diadakan pada 24 November sehingga harus melepaskan jabatannya.
+John Winston Howard adalah Perdana Menteri Australia sejak 11 Maret 1996 hingga 3 Desember 2007. Ia adalah perdana menteri terlama kedua Australia setelah Sir Robert Menzies. Howard juga adalah pemimpin Partai Liberal sejak tahun 1995 hingga 2007. Ia kalah dalam pemilu 2007 yang diadakan pada 24 November sehingga harus melepaskan jabatannya.
 ## Latar belakang
 Howard dilahirkan di Sydney dan mengikuti sekolah di Earlwood Primary and Canterbury Boys’ High. Ia meneruskan ke Universitas Sydney dan lulus Sarjana Hukum pada 1961. Ia dibesarkan di daerah Earlwood, suatu daerah kelas menengah yang penduduknya hampir semua merupakan keturunan Anglo-Saxon. Ayahnya mempunyai bengkel mobil dan mendapatkan penghasilan memadai. Ia dibesarkan tanpa banyak kontak dengan masyarakat imigran Australia maupun yang miskin.
 Ketika John Howard dibesarkan di Australia tahun 1940-1950, permusuhan antara kelompok gereja Katolik dan Protestan gencar. Mereka yang beragama Katolik adalah orang Australia keturunan Irlandia dan mendukung Irlandia dalam konflik Irlandia-Inggris. Pada masa-masa itu kelas menengah Australia kebanyakan beragama Protestan. Kelas pekerja dan yang miskin kebanyakan beragama Katolik.
-Untuk keluarga Howard, kehidupan sosial mereka berpusat pada Gereja Methodist Earlwood. Howard datang dari keluarga pro-Protestan dan sangat membenci kelompok Katolik. Mona yang sangat konservatif tetapi memperlihatkan toleransi kepada pihak komunis meskipun sangat tidak menyetujui paham tersebut. Meski demikian, toleransi tidak sampai pada orang Katolik. Seperti banyak wanita Protestan waktu itu yang bersifat sangat prasangka ( prejudice ).
+Untuk keluarga Howard, kehidupan sosial mereka berpusat pada Gereja Methodist Earlwood. Howard datang dari keluarga pro-Protestan dan sangat membenci kelompok Katolik. Mona yang sangat konservatif tetapi memperlihatkan toleransi kepada pihak komunis meskipun sangat tidak menyetujui paham tersebut. Meski demikian, toleransi tidak sampai pada orang Katolik. Seperti banyak wanita Protestan waktu itu yang bersifat sangat prasangka (prejudice).
 Howard adalah putra bungsu dan orang yang paling berpengaruh dalam hidupnya adalah Mona (ibunya). Pengaruh Mona sangat dominan dalam kehidupannya terlebih ketika ia baru berusia 16 tahun ketika ayahnya meninggal.
 ## Karier politik
 Ia aktif dengan Partai Liberal sejak usia 18 tahun saat mengikuti Gerakan Liberal Muda dan ikut dalam mahasiswa politik di perguruan tinggi. Pada Juli 1962, ia diterima sebagai Jaksa Agung Muda Mahkamah Agung New South Wales. Sebelum pemilihannya ke Parlemen, ia merupakan seorang rekanan di sebuah perusahaan pendanaan di Sydney.

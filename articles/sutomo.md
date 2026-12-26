@@ -1,18 +1,18 @@
 ---
 title: Sutomo
 category: Pahlawan nasional Indonesia
-summary: Sutomo ( ) atau juga dikenal sebagai Bung Tomo adalah seorang tokoh pemimpin revolusioner dan militer Indonesia yang terkenal karena perannya dalam Revolusi Nasional Indonesia melawan pemerintahan kolonial Belanda.
-tags: pahlawan nasional indonesia, tokoh jawa, tokoh jawa timur, sutomo
+summary: Sutomo atau juga dikenal sebagai Bung Tomo adalah seorang tokoh pemimpin revolusioner dan militer Indonesia yang terkenal karena perannya dalam Revolusi Nasional Indonesia melawan pemerintahan kolonial Belanda.
+tags: tokoh jawa, tokoh jawa timur, sutomo
 ---
 
-Sutomo ( ) atau juga dikenal sebagai Bung Tomo adalah seorang tokoh pemimpin revolusioner dan militer Indonesia yang terkenal karena perannya dalam Revolusi Nasional Indonesia melawan pemerintahan kolonial Belanda. Dia memainkan peran sentral dalam Pertempuran Surabaya, yang terjadi antara pasukan Britania Raya dan Indonesia dari bulan Oktober hingga November 1945.
+Sutomo atau juga dikenal sebagai Bung Tomo adalah seorang tokoh pemimpin revolusioner dan militer Indonesia yang terkenal karena perannya dalam Revolusi Nasional Indonesia melawan pemerintahan kolonial Belanda. Dia memainkan peran sentral dalam Pertempuran Surabaya, yang terjadi antara pasukan Britania Raya dan Indonesia dari bulan Oktober hingga November 1945.
 ## Masa muda
 Sutomo dilahirkan di Kampung Blauran, Surabaya. Ayahnya bernama Kartawan Tjiptowidjojo, priyayi golongan menengah yang pernah bekerja sebagai pegawai pemerintah, staf perusahaan swasta, asisten kantor pajak, hingga pegawai perusahan ekspor-impor Belanda. Kartawan mengaku mempunyai pertalian darah dengan beberapa pengikut dekat Pangeran Diponegoro.
 Ibu Sutomo bernama Subastita, seorang perempuan berdarah campuran Jawa, Sunda, dan Madura anak seorang distributor lokal mesin jahit SINGER di wilayah Surabaya yang sebelum pindah ke Surabaya pernah jadi polisi kotapraja dan anggota Sarekat Islam.
 Sutomo sulung dari 6 orang bersaudara. Adiknya masing-masing bernama Sulastri, Suntari, Gatot Suprapto, Subastuti, dan Hartini.
 Walaupun dibesarkan dalam keluarga yang sangat menghargai pendidikan, tetapi pada usia 12 tahun, Sutomo terpaksa meninggalkan bangku MULO akibat dampak Despresi Besar yang melanda dunia. Untuk membantu keluarga, ia mulai bekerja secara serabutan. Meski begitu, belakangan Sutomo bisa masuk HBS secara korespondensi dan tercatat sebagai murid yang dianggap lulus meski tidak secara resmi.
 Sutomo lalu bergabung dengan KBI (Kepanduan Bangsa Indonesia). Pada usia 17 tahun, ia berhasil menjadi orang kedua di Hindia Belanda yang mencapai peringkat Pramuka Garuda. Sebelum pendudukan Jepang pada 1942, peringkat ini hanya dicapai oleh tiga orang Indonesia.
-Sutomo muda lebih banyak berkecimpung dalam bidang kewartawanan. Ia antaranya menjadi jurnalis lepas untuk harian Soeara Oemoem , harian berbahasa Jawa Ekspres , mingguan Pembela Rakyat , dan majalah Poestaka Timoer .
+Sutomo muda lebih banyak berkecimpung dalam bidang kewartawanan. Ia antaranya menjadi jurnalis lepas untuk harian Soeara Oemoem, harian berbahasa Jawa Ekspres, mingguan Pembela Rakyat, dan majalah Poestaka Timoer.
 ## Pertempuran 10 November 1945
 Pada 1944, ia terpilih menjadi anggota "Gerakan Rakyat Baru" dan pengurus "Pemuda Republik Indonesia" di Surabaya, yang disponsori Jepang. Setelah ia bergabung dengan sejumlah kelompok politik dan sosial, inilah titik awal keterlibatannya dalam Revolusi Nasional Indonesia. Dengan posisinya itu, ia bisa mendapatkan akses radio yang lantas berperan besar untuk menyiarkan orasi-orasinya yang membakar semangat pemuda dan rakyat untuk berjuang mempertahankan kemerdekaan Indonesia.
 Kemudian, sejak 12 Oktober 1945 Bung Tomo juga menjadi pemimpin "Barisan Pemberontakan Rakyat Indonesia" (BPRI) di Surabaya melawan pasukan Inggris yang membantu pasukan pendudukan Belanda (NICA). Meskipun pada Pertempuran Surabaya 10 November 1945, akhirnya pihak Indonesia kalah, tetapi rakyat Surabaya dianggap berhasil memukul mundur pasukan Inggris untuk sementara waktu (pasukan Inggris mundur dari Indonesia pada November 1946) dan kejadian ini dicatat sebagai salah satu peristiwa terpenting dalam sejarah sebagai titik awal Revolusi Nasional Indonesia dalam mempertahankan kemerdekaan Republik Indonesia dan menjadi simbol nasional atas perlawanan Indonesia terhadap kolonialisme dan Imperialisme.

@@ -1,11 +1,11 @@
 ---
 title: Gilang Ramadhan (musikus)
 category: Pemusik Indonesia
-summary: Gilang Ramadhan atau Gilang Ramadhan Kartahadimadja ( ) adalah drummer dan musisi Indonesia. Gilang Ramadhan menikah dengan aktris dan pembawa acara Shahnaz Haque.
-tags: pemusik indonesia, keluarga haque, tokoh dari bandung, gilang, ramadhan
+summary: Gilang Ramadhan atau Gilang Ramadhan Kartahadimadja adalah drummer dan musisi Indonesia. Gilang Ramadhan menikah dengan aktris dan pembawa acara Shahnaz Haque.
+tags: keluarga haque, tokoh dari bandung, gilang, ramadhan
 ---
 
-Gilang Ramadhan atau Gilang Ramadhan Kartahadimadja ( ) adalah drummer dan musisi Indonesia. Gilang Ramadhan menikah dengan aktris dan pembawa acara Shahnaz Haque. Gilang Ramadhan merupakan putra kedua dari pasangan Ramadan Kartahadimadja (Ramadhan K.H.), seorang sastrawan, pelukis, penulis dan Pruistin Atmadjasaputra, diplomat RI.
+Gilang Ramadhan atau Gilang Ramadhan Kartahadimadja adalah drummer dan musisi Indonesia. Gilang Ramadhan menikah dengan aktris dan pembawa acara Shahnaz Haque. Gilang Ramadhan merupakan putra kedua dari pasangan Ramadan Kartahadimadja (Ramadhan K.H.), seorang sastrawan, pelukis, penulis dan Pruistin Atmadjasaputra, diplomat RI.
 Sejak masih kanak-kanak, Gilang telah berkenalan dengan berbagai alat musik, seperti piano, biola, dan alat musik yang paling disukainya, drum. Gilang belajar biola pertama kali di Taman Ismail Marzuki (TIM) pada tahun 1971. Ia menjadi murid termuda disana. Pendalaman musiknya berlanjut ketika dua tahun kemudian. Gilang sempat pergi ke Prancis untuk belajar piano dan organ pada Slamet Abdul Sjukur, komponis kondang yang juga sempat menularkan ilmunya pada Soe Tjen Marching.
 Adik Gumilang Ramadhan ini meneruskan studinya di Amerika Serikat di Hollywood Professional School, pada jurusan musik tahun 1980-1982. Pada saat yang hampir sama tahun 1981-1984 Gilang belajar di Los Angeles City College (LACC), mengambil jurusan Perkusi. Gilang sempat bermain di beberapa band di Amerika, antara lain bergabung dengan LACC Big Band yang beraliran mainstream jazz pada tahun 1983.
 ## Karier

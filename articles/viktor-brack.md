@@ -2,7 +2,7 @@
 title: Viktor Brack
 category: Dokter Jerman
 summary: Viktor Brack (9 November 1904-2 Juni 1948) adalah pengatur program eutanasia, Aktion T4, di mana negara Nazi secara sistematis membunuh orang-orang cacat.
-tags: dokter jerman, penjahat perang jerman nazi yang dihukum mati, tokoh nsdap, viktor, brack
+tags: penjahat perang jerman nazi yang dihukum mati, tokoh nsdap, viktor, brack
 ---
 
 Viktor Brack (9 November 1904-2 Juni 1948) adalah pengatur program eutanasia, Aktion T4, di mana negara Nazi secara sistematis membunuh orang-orang cacat. Ia berunding dengan Odilo Globocnik tentang implementasi praktis atas Solusi Terakhir. Brack divonis hukuman mati pada tahun 1947 dan dieksekusi pada tahun 1948.

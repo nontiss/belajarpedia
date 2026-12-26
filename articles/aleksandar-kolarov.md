@@ -1,11 +1,11 @@
 ---
 title: Aleksandar Kolarov
 category: Pemain Piala Dunia FIFA 2010
-summary: Aleksandar Kolarov ( ) adalah seorang pelatih dan mantan pemain sepak bola profesional Serbia yang bermain sebagai bek kiri. Saat ini ia menjabat sebagai asisten pelatih klub Serie A Inter Milan.
-tags: pemain piala dunia fifa 2010, pemain sepak bola serbia, pemain s.s. lazio, aleksandar, kolarov
+summary: Aleksandar Kolarov adalah seorang pelatih dan mantan pemain sepak bola profesional Serbia yang bermain sebagai bek kiri. Saat ini ia menjabat sebagai asisten pelatih klub Serie A Inter Milan.
+tags: pemain sepak bola serbia, pemain s.s. lazio, aleksandar, kolarov
 ---
 
-Aleksandar Kolarov ( ) adalah seorang pelatih dan mantan pemain sepak bola profesional Serbia yang bermain sebagai bek kiri. Saat ini ia menjabat sebagai asisten pelatih klub Serie A Inter Milan.
+Aleksandar Kolarov adalah seorang pelatih dan mantan pemain sepak bola profesional Serbia yang bermain sebagai bek kiri. Saat ini ia menjabat sebagai asisten pelatih klub Serie A Inter Milan.
 Kolarov memulai kariernya di Red Star Belgrade, tetapi ia tidak berhasil lolos dan pindah ke Čukarički pada tahun 2004. Dua tahun kemudian, ia bergabung dengan OFK Beograd sebelum pindah ke luar negeri untuk pertama kalinya dengan menandatangani Lazio di Serie A, di mana ia memenangkan Coppa Italia dan Supercoppa Italiana pada tahun 2009. Pada tahun 2010, ia bergabung dengan Manchester City, dengan di mana dia memenangkan dua gelar Liga Premier, Piala FA dan Piala EFL. Dia kembali ke Serie A pada tahun 2017 dan menghabiskan sisa lima tahun kariernya bersama AS Roma dan Inter Milan.
 Kolarov melakukan debut internasional seniornya untuk Serbia pada tahun 2008 dan mendapatkan 94 caps. Kolarov adalah anggota tim Serbia untuk Olimpiade 2008, Piala Dunia FIFA 2010 dan Piala Dunia FIFA 2018. Dia dinobatkan sebagai Pemain Terbaik Serbia Tahun 2011.
 ## Karier klub
@@ -15,7 +15,7 @@ Ia pun memulai musim 2005–06 bersama Čukarički di liga level dua. Namun, sec
 ## OFK Beograd
 Kolarov bergabunng dengan OFK Beograd pada Februari 2006 sampai sisa musim, di klub ini ia mencetak gol pertamanya di liga.
 ## Lazio
-Pada musim panas 2007, OFK Beograd menjual Kolarov ke Lazio (peringkat tiga Serie A musim sebelumnya/2006-07 dengan harga €925,000.
+Pada musim panas 2007, OFK Beograd menjual Kolarov ke Lazio peringkat tiga Serie A musim sebelumnya/2006-07 dengan harga €925,000.
 Musim pertamanya di Roma, pemain Serbia 21 tahun ini untuk pertama kalinya merasakan bermain di Liga Champions. Pada musim keduanya di Italia, Kolarov menetapkan dirinya sebagai pilihan pertama untuk posisi bek kiri Lazio. Ia mencetak beberapa gol spektakuler dan krusial untuk timnya tersebut Ia juga mencetak gol pada adu penalti saat final Piala Italia 2009, yang membantu Lazio memenangkan trofi tersebut.
 Menjelang berakhirnya Serie A musim 2009-10, Kolarov diisukan hengkang karena diminati Manchester City dan Real Madrid.
 ## Manchester City

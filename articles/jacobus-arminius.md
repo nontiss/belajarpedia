@@ -1,11 +1,11 @@
 ---
 title: Jacobus Arminius
 category: Arminianisme
-summary: Jacobus Arminius ( ), nama latin dari teolog Belanda Jakob Harmenszoon dari periode Reformasi Protestan, (juga dikenal dengan nama Jakob Arminius atau James Arminius), menjabat sebagai profesor teologia di Universitas Leiden dari 1603.
-tags: arminianisme, teolog belanda, tokoh kristen belanda, jacobus, arminius
+summary: Jacobus Arminius, nama latin dari teolog Belanda Jakob Harmenszoon dari periode Reformasi Protestan, (juga dikenal dengan nama Jakob Arminius atau James Arminius), menjabat sebagai profesor teologia di Universitas Leiden dari 1603.
+tags: teolog belanda, tokoh kristen belanda, jacobus, arminius
 ---
 
-Jacobus Arminius ( ), nama latin dari teolog Belanda Jakob Harmenszoon dari periode Reformasi Protestan, (juga dikenal dengan nama Jakob Arminius atau James Arminius), menjabat sebagai profesor teologia di Universitas Leiden dari 1603. Dia menulis banyak buku dan risalah tentang teologi, dan pandangannya menjadi dasar Remonstrants Belanda.
+Jacobus Arminius, nama latin dari teolog Belanda Jakob Harmenszoon dari periode Reformasi Protestan, (juga dikenal dengan nama Jakob Arminius atau James Arminius), menjabat sebagai profesor teologia di Universitas Leiden dari 1603. Dia menulis banyak buku dan risalah tentang teologi, dan pandangannya menjadi dasar Remonstrants Belanda.
 Setelah kematiannya, pandangannya menjadi pokok untuk menentang lima poin Calvinisme, meskipun pada kenyataannya ia hanya menolak tiga: pemilihan tanpa syarat, penebusan terbatas dan rahmat yang tak dapat ditolak, dan meragukan satu: ketekunan orang-orang kudus. Namun, keyakinannya sama dengan Calvinisme pada satu poin, kerusakan moral total, versi yang dimodifikasi dari yang dipegang oleh para Calvinis.
 ## Kehidupan
 Arminius lahir di Oudewater, Utrecht. Ia menjadi seorang yatim sejak masih bayi ketika ayahnya Herman (nama Arminius / Armin merupakan bentuk Latin dari Harmenszoon, "Hermannson", anak Herman) meninggal dunia, dan meninggalkan istrinya beserta anak-anak yang masih kecil.

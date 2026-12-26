@@ -1,11 +1,11 @@
 ---
 title: Crookes radiometer
 category: Hot air engines
-summary: The Crookes radiometer (also known as a light mill ) consists of an airtight glass bulb containing a partial vacuum, with a set of vanes which are mounted on a spindle inside.
-tags: hot air engines, electromagnetic radiation meters, radiometry, crookes, radiometer
+summary: The Crookes radiometer (also known as a light mill) consists of an airtight glass bulb containing a partial vacuum, with a set of vanes which are mounted on a spindle inside.
+tags: electromagnetic radiation meters, radiometry, crookes, radiometer
 ---
 
-The Crookes radiometer (also known as a light mill ) consists of an airtight glass bulb containing a partial vacuum, with a set of vanes which are mounted on a spindle inside. The vanes rotate when exposed to light, with faster rotation for more intense light, providing a quantitative measurement of electromagnetic radiation intensity.
+The Crookes radiometer (also known as a light mill) consists of an airtight glass bulb containing a partial vacuum, with a set of vanes which are mounted on a spindle inside. The vanes rotate when exposed to light, with faster rotation for more intense light, providing a quantitative measurement of electromagnetic radiation intensity.
 The reason for the rotation was a cause of much scientific debate in the ten years following the invention of the device, but in 1879 the currently accepted explanation for the rotation was published. Today the device is mainly used in physics education as a demonstration of a heat engine run by light energy.
 It was invented in 1873 by the chemist Sir William Crookes as the by-product of some chemical research. In the course of very accurate quantitative chemical work, he was weighing samples in a partially evacuated chamber to reduce the effect of air currents, and noticed the weighings were disturbed when sunlight shone on the balance. Investigating this effect, he created the device named after him.
 It is still manufactured and sold as an educational aid or for curiosity.
@@ -16,7 +16,7 @@ Cooling the outside of the radiometer rapidly causes rotation in the opposite di
 ## Effect observations
 The effect begins to be observed at partial vacuum pressures of several hundred pascals (or several torrs), reaches a peak at around and has disappeared by the time the vacuum reaches (see explanations note 1). At these very high vacuums the effect of photon radiation pressure on the vanes can be observed in very sensitive apparatus (see Nichols radiometer), but this is insufficient to cause rotation.
 ## Origin of the name
-The prefix "radio-" in the title originates from the combining form of Latin radius , a ray: here it refers to electromagnetic radiation. A Crookes radiometer, consistent with the suffix "-meter" in its title, can provide a quantitative measurement of electromagnetic radiation intensity. This can be done, for example, by visual means (e.g., a spinning slotted disk, which functions as a simple stroboscope) without interfering with the measurement itself.
+The prefix "radio-" in the title originates from the combining form of Latin radius, a ray: here it refers to electromagnetic radiation. A Crookes radiometer, consistent with the suffix "-meter" in its title, can provide a quantitative measurement of electromagnetic radiation intensity. This can be done, for example, by visual means (e.g., a spinning slotted disk, which functions as a simple stroboscope) without interfering with the measurement itself.
 ## Thermodynamic explanation
 ## Movement with absorption
 When a radiant energy source is directed at a Crookes radiometer, the radiometer becomes a heat engine. The operation of a heat engine is based on a difference in temperature that is converted to a mechanical output. In this case, the black side of the vane becomes hotter than the other side, as radiant energy from a light source warms the black side by absorption faster than the silver or white side. The internal air molecules are heated up when they touch the black side of the vane. The warmer side of the vane is which moves it forward.

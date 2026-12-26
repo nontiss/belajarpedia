@@ -2,7 +2,7 @@
 title: Author
 category: Literary criticism
 summary: In legal discourse, an author is the creator of an original work that has been published, whether that work exists in written, graphic, visual, or recorded form.
-tags: literary criticism, writing occupations, author
+tags: writing occupations, author
 ---
 
 In legal discourse, an author is the creator of an original work that has been published, whether that work exists in written, graphic, visual, or recorded form. When a piece of work is created, the author is considered the source from which the work came from, this allows the author to have authorship of such piece of either written work, art, music, and similar. Although in common usage, the term "author" is often associated specifically with the writer of a book, article, play, or other written work. In cases involving a work for hire, the employer or commissioning party is legally considered the author of the work, even if it was created by someone else. The United States Copyright Office, for example, defines copyright as "a form of protection provided by the laws of the United States (title 17, U.S. Code) to authors of 'original works of authorship.

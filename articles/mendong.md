@@ -1,11 +1,11 @@
 ---
 title: Mendong
 category: Cyperaceae
-summary: Mendong ( Fimbristylis umbellaris ) atau disebut juga purun tikus adalah salah satu jenis rumput yang hidup di rawa, termasuk anggota suku Cyperaceae. Tumbuhan ini menghasilkan bahan anyaman, sehingga ia dibudidayakan di beberapa daerah.
-tags: cyperaceae, bahan anyaman, gulma, mendong
+summary: Mendong (Fimbristylis umbellaris) atau disebut juga purun tikus adalah salah satu jenis rumput yang hidup di rawa, termasuk anggota suku Cyperaceae. Tumbuhan ini menghasilkan bahan anyaman, sehingga ia dibudidayakan di beberapa daerah.
+tags: bahan anyaman, gulma, mendong
 ---
 
-Mendong ( Fimbristylis umbellaris ) atau disebut juga purun tikus adalah salah satu jenis rumput yang hidup di rawa, termasuk anggota suku Cyperaceae. Tumbuhan ini menghasilkan bahan anyaman, sehingga ia dibudidayakan di beberapa daerah. Nama-nama lokalnya, di antaranya, sié (Teupah); lai, mansiang mancik (Sumbar); baih-baih, mansiro baih, m. ibuh, m. lai, m. pandan (Mink.); purun tikus (Lamp., Banj.); méndong (Jw.); daun tikar (Man.); nanaiang (Sangihe); kamun, bérot, wérot, tèhèk (aneka dialek lokal di Sulut); tiohu (Goront.); tikogu (Buol); tiu (Barèe); tuyu (Palu).
+Mendong (Fimbristylis umbellaris) atau disebut juga purun tikus adalah salah satu jenis rumput yang hidup di rawa, termasuk anggota suku Cyperaceae. Tumbuhan ini menghasilkan bahan anyaman, sehingga ia dibudidayakan di beberapa daerah. Nama-nama lokalnya, di antaranya, sié (Teupah); lai, mansiang mancik (Sumbar); baih-baih, mansiro baih, m. ibuh, m. lai, m. pandan (Mink.); purun tikus (Lamp., Banj.); méndong (Jw.); daun tikar (Man.); nanaiang (Sangihe); kamun, bérot, wérot, tèhèk (aneka dialek lokal di Sulut); tiohu (Goront.); tikogu (Buol); tiu (Barèe); tuyu (Palu).
 Terna menahun, dengan rimpang kecil, tinggi 20-120 cm. Batang berambut panjang rapat, kaku, menyudut tumpul atau hampir bulat torak, kurang lebih memipih di bawah perbungaan, halus, berbelang, garis tengah 1-5 mm. Daun-daun acap tereduksi hingga tak memiliki helaian, serupa tabung, terpangkas miring ujungnya, berupa seludang bertepi kecokelatan; daun pada batang yang fertil atau tumbuhan muda memipih dan beralur-alur selebar 1,5 mm. Perbungaan di pucuk, tunggal atau majemuk, dengan 1-40 spikelet, yang terbesar serupa payung, 3–10 cm panjangnya. Buah bulir memipih, menyegitiga, atau cembung di dua sisinya, berbintil halus, 0,8-1 × 0,6-0,8 mm.
 ## Agihan dan Ekologi
 Mendong menyebar luas mulai dari India, Cina, Kawasan Malesia (terpencar-pencar), hingga Mikronesia dan Polinesia. Di Indonesia didapati di semua wilayah.
@@ -18,6 +18,6 @@ Batangnya dipakai untuk membuat anyaman yang berkualitas baik, lebih baik dari a
 Hingga saat ini, belum ada penelitian metabolomik khusus mendong karena mendong secara umum lebih dimanfaatkan biomassanya. Namun mendong telah diteliti lebih lanjut untuk dimanfaatkan serat dan selulosanya sebagai alternatif polimer dan biomaterial baru. Penelitian ini berupa pengamatan struktur mikroskopis, analisis komposisi kimia, fisik, mekanik, dan termal dari serat tanaman mendong. Serat tanaman mendong mengandung sekitar 72,14% selulosa; 20,2% hemiselulosa; 3,44% lignin; dan sisanya bahan lain dan air. Berdasarkan penelitian Suryanto H. dkk menunjukkan tanaman mendong memiliki kandungan selulosa yang tinggi, tetapi masih lebih rendah dibanding kapas dan rami. Kandungan selulosa dan zat non-selulosa memengaruhi struktur dan kekuatan dari serat. Penelitian fisik menunjukkan kristanlinitas dan indeks kristalin pada tanaman mendong yaitu 85,8 dan 83,5%. Hal ini menunjukkan serat mendong masih memiliki material non-kristalin seperti hemiselulosa, lignin, dan pectin yang dapat mengurangi kekuatan dari serat mendong.
 ## Catatan kaki
 ## Rujukan lain
-- . 2013. World Economic Plants: A Standard Reference , Second Edition: 307. CRC Press.
+-. 2013. World Economic Plants: A Standard Reference, Second Edition: 307. CRC Press.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Mendong

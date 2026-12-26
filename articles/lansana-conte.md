@@ -1,11 +1,11 @@
 ---
 title: Lansana Conté
 category: Presiden Guinea
-summary: Lansana Conté (sekitar 1934 – 22 Desember 2008 ) adalah Presiden Guinea sejak 3 April 1984 hingga kematiannya. Ia seorang Muslim dan bagian dari suku Soussou. Setelah kematiannya terjadi kudeta militer di negaranya.
-tags: presiden guinea, lansana
+summary: Lansana Conté (sekitar 1934 – 22 Desember 2008) adalah Presiden Guinea sejak 3 April 1984 hingga kematiannya. Ia seorang Muslim dan bagian dari suku Soussou. Setelah kematiannya terjadi kudeta militer di negaranya.
+tags: lansana
 ---
 
-Lansana Conté (sekitar 1934 – 22 Desember 2008 ) adalah Presiden Guinea sejak 3 April 1984 hingga kematiannya. Ia seorang Muslim dan bagian dari suku Soussou. Setelah kematiannya terjadi kudeta militer di negaranya. Jabatannya kemudian dipegang oleh Moussa Dadis Camara, pemimpin Dewan Nasional untuk Pembangunan dan Demokrasi Guinea.
+Lansana Conté (sekitar 1934 – 22 Desember 2008) adalah Presiden Guinea sejak 3 April 1984 hingga kematiannya. Ia seorang Muslim dan bagian dari suku Soussou. Setelah kematiannya terjadi kudeta militer di negaranya. Jabatannya kemudian dipegang oleh Moussa Dadis Camara, pemimpin Dewan Nasional untuk Pembangunan dan Demokrasi Guinea.
 ## Masa kecil dan pekerjaan
 Lahir di Moussayah Loumbaya (Dubréka), Conté menempuh pendidikan lokal di sekolah Koranic dan Dubréka. Ia juga menempuh pendidikan di sekolah militer Bingerville, Pantai Gading dan Saint Louis, Senegal.
 Pada tahun 2005, ia memecat Pemimpin Pemerintahan Daelin Diallo yang diumumkan melalui sebuah dekret dan ditayangkan lewat saluran televisi nasional. Menteri Negara Kepresidenan Fode Bangoura secara efektif diangkat menjadi pemimpin pemerintahan. Hal ini dilakukan sehubungan berbagai aksi yang terjadi.

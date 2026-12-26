@@ -2,7 +2,7 @@
 title: Basilika Santo Petrus Lama
 category: Basilika
 summary: Basilika Santo Petrus Lama adalah bangunan yang berdiri sejak abad ke-4 sampai abad ke-16 di lokasi yang kini ditempati oleh Basilika Santo Petrus di Kota Vatikan.
-tags: basilika, bangunan dan struktur di vatikan, santo, petrus
+tags: bangunan dan struktur di vatikan, santo, petrus
 ---
 
 Basilika Santo Petrus Lama adalah bangunan yang berdiri sejak abad ke-4 sampai abad ke-16 di lokasi yang kini ditempati oleh Basilika Santo Petrus di Kota Vatikan. Basilika ini dibangun pada masa pemerintahan Kaisar Konstantinus I di atas sebuah situs bersejarah, yakni lahan yang pernah ditempati bangunan Sirkus Nero. Nama "Basilika Santo Petrus Lama" sudah digunakan semenjak dimulainya pembangunan Basilika Santo Petrus yang baru guna membedakan keduanya.

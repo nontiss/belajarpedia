@@ -1,12 +1,12 @@
 ---
 title: Muara Enim
 category: Panduan perjalanan
-summary: Muara Enim (Sebelum-nya Bernama Kabupaten Lematang Ilir Ogan Tengah/ LIOT ) adalah sebuah kabupaten di provinsi Sumatera Selatan, Indonesia.
+summary: Muara Enim (Sebelum-nya Bernama Kabupaten Lematang Ilir Ogan Tengah/ LIOT) adalah sebuah kabupaten di provinsi Sumatera Selatan, Indonesia.
 tags: muara
 ---
 
 ## Pahami
-Muara Enim (Sebelum-nya Bernama Kabupaten Lematang Ilir Ogan Tengah/ LIOT ) adalah sebuah kabupaten di provinsi Sumatera Selatan, Indonesia. Secara geografis, wilayah ini berada di jalur transisi antara dataran rendah Palembang dan kawasan Pegunungan Bukit Barisan, menjadikannya memiliki bentang alam yang beragam, mulai dari sungai besar, perbukitan, hutan, hingga kawasan pertanian tradisional. Muara Enim dilalui oleh Sungai Lematang beserta anak-anak sungainya, yang sejak lama menjadi jalur transportasi, sumber penghidupan, serta pusat peradaban masyarakat setempat.
+Muara Enim (Sebelum-nya Bernama Kabupaten Lematang Ilir Ogan Tengah/ LIOT) adalah sebuah kabupaten di provinsi Sumatera Selatan, Indonesia. Secara geografis, wilayah ini berada di jalur transisi antara dataran rendah Palembang dan kawasan Pegunungan Bukit Barisan, menjadikannya memiliki bentang alam yang beragam, mulai dari sungai besar, perbukitan, hutan, hingga kawasan pertanian tradisional. Muara Enim dilalui oleh Sungai Lematang beserta anak-anak sungainya, yang sejak lama menjadi jalur transportasi, sumber penghidupan, serta pusat peradaban masyarakat setempat.
 Nama Muara Enim berasal dari pertemuan Sungai Enim dengan Sungai Lematang. Sejak masa Kesultanan Palembang Darussalam, wilayah ini telah menjadi daerah penting secara ekonomi dan strategis. Pada masa kolonial Belanda, Muara Enim berkembang pesat sebagai kawasan eksploitasi batubara dan perkebunan, khususnya di wilayah Tanjung Enim, yang hingga kini masih menjadi salah satu pusat energi nasional. Warisan sejarah ini membentuk karakter Muara Enim sebagai daerah dengan perpaduan antara tradisi agraris dan industri.
 Penduduk Muara Enim didominasi oleh masyarakat Melayu Palembang dengan subkultur Semende di wilayah pegunungan, serta komunitas pendatang seperti Jawa dan Sunda yang datang melalui program transmigrasi. Kehidupan sosial masyarakatnya cenderung religius, menjunjung tinggi nilai kekeluargaan, dan masih kuat memegang adat istiadat. Bahasa Indonesia digunakan secara luas, namun dialek Palembang dan bahasa Semende masih hidup dalam percakapan sehari-hari, terutama di desa-desa.
 Kabupaten Muara Enim beriklim tropis dengan suhu udara berkisar antara 24 hingga 32 derajat Celsius sepanjang tahun. Curah hujan relatif tinggi, terutama antara bulan Oktober hingga April. Kondisi iklim ini menjadikan kawasan Muara Enim subur dan hijau, namun wisatawan perlu memperhatikan musim hujan karena dapat memengaruhi akses menuju objek wisata alam seperti air terjun dan perbukitan.

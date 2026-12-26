@@ -1,11 +1,11 @@
 ---
 title: Ross Turnbull
 category: Pemain sepak bola Inggris
-summary: Ross Turnbull ( ) adalah seorang pemain sepak bola profesional asal Inggris yang bermain sebagai penjaga gawang untuk Leeds United.
-tags: pemain sepak bola inggris, pemain middlesbrough f.c., pemain chelsea f.c., turnbull
+summary: Ross Turnbull adalah seorang pemain sepak bola profesional asal Inggris yang bermain sebagai penjaga gawang untuk Leeds United.
+tags: pemain middlesbrough f.c., pemain chelsea f.c., turnbull
 ---
 
-Ross Turnbull ( ) adalah seorang pemain sepak bola profesional asal Inggris yang bermain sebagai penjaga gawang untuk Leeds United.
+Ross Turnbull adalah seorang pemain sepak bola profesional asal Inggris yang bermain sebagai penjaga gawang untuk Leeds United.
 ## Kehidupan awal
 Saat masa kanak-kanak, Turnbull adalah seorang suporter Newcastle United. Ia bermain sebagai gelandang untuk klub kota kelahirannya Newton Aycliffe Youth Centre AFC kemudian diubah menjadi penjaga gawang oleh pelatih Arthur Vickerstaff. Ia pernah mengikuti uji coba dengan Darlington dan Sunderland, tetapi kemudian memilih untuk bergabung dengan akdemi sepak bola Middlesbrough.
 ## Karier

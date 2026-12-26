@@ -2,7 +2,7 @@
 title: Laut Jepang
 category: Laut Jepang
 summary: Laut Jepang atau Laut Timur secara geografi adalah laut tepi di sebelah barat Samudra Pasifik yang merupakan batas langsung negara Jepang. Laut Jepang mempunyai ombak sedikit karena dikelilingi oleh daratan.
-tags: laut jepang, geografi jepang, geografi korea selatan, jepang
+tags: geografi jepang, geografi korea selatan, jepang
 ---
 
 Laut Jepang atau Laut Timur secara geografi adalah laut tepi di sebelah barat Samudra Pasifik yang merupakan batas langsung negara Jepang. Laut Jepang mempunyai ombak sedikit karena dikelilingi oleh daratan. Laut Jepang berbatasan dengan wilayah Korea Selatan, Korea Utara, Tiongkok, dan Rusia.
@@ -17,7 +17,7 @@ Laut Jepang dihubungkan dengan laut-laut di sekitarnya oleh 5 selat dangkal: Sel
 - Luas permukaan: sekitar 978.000 km2
 Laut Jepang memiliki 3 palung utama: Palung Yamato di sebelah tenggara, Palung Jepang di sebelah timur, dan Palung Ulleung di sebelah barat daya. Titik terdalam Laut Jepang terletak di Palung Jepang, sedangkan titik terdangkal terletak di Palung Tsushima.
 Arus hangat Tsushima, cabang dari Arus Kuroshio, mengalir ke arah utara menuju Selat Korea sepanjang garis pantai Jepang. Arus dingin Liman mengalir ke selatan melalui Selat Tartary sepanjang garis pantai Rusia. Pertemuan arus hangat dengan air laut bersuhu dingin membentuk pusaran arus dingin. dan sebaliknya membentuk pusaran arus hangat.
-Laut Jepang merupakan wilayah perairan Jepang yang terkepung daratan ketika seluruh daratan Asia Timur masih bersatu. .
+Laut Jepang merupakan wilayah perairan Jepang yang terkepung daratan ketika seluruh daratan Asia Timur masih bersatu..
 ## Ekonomi
 Daerah utara dan tenggara Laut Jepang kaya dengan sumber daya perikanan dan kelautan. Laut Jepang juga kemungkinan mempunyai deposit gas alam dan minyak bumi. Laut Jepang menjadi habitat bagi ikan pelagis seperti makerel, sarden, ikan teri, haring, salmon, dan trout; ikan demersal seperti kod, pollack, dan makarel Atka; paus dan anjing laut; dan beragam krustasea seperti udang dan kepiting. Bahkan, di masa lalu nelayan Tiongkok menyebut perairan ini sebagai "Laut Paus", mengingat banyaknya populasi paus di perairan ini. Wilayah tangkapan umumnya di area paparan benua yang tak jauh dari daratan.
 

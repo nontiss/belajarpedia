@@ -2,7 +2,7 @@
 title: Bahasa pemrograman
 category: Klasifikasi bahasa pemrograman
 summary: Bahasa pemrograman adalah sebuah bahasa yang direkayasa untuk mengekspresikan program komputer, yang biasanya memungkinkan perangkat lunak ditulis dalam bentuk yang dapat dibaca manusia.
-tags: klasifikasi bahasa pemrograman, bahasa pemrograman, notasi, bahasa, pemrograman
+tags: bahasa pemrograman, notasi, bahasa, pemrograman
 ---
 
 Bahasa pemrograman adalah sebuah bahasa yang direkayasa untuk mengekspresikan program komputer, yang biasanya memungkinkan perangkat lunak ditulis dalam bentuk yang dapat dibaca manusia.
@@ -34,12 +34,12 @@ Bentuk permukaan suatu bahasa pemrograman dikenal sebagai sintaks-nya. Sebagian 
 Sintaks suatu bahasa menjelaskan kombinasi simbol yang mungkin membentuk program yang benar secara sintaksis. Makna yang diberikan kepada suatu kombinasi simbol ditangani oleh semantik (baik formal maupun yang dikodekan secara langsung dalam sebuah implementasi referensi). Karena sebagian besar bahasa bersifat tekstual, artikel ini membahas sintaks tekstual.
 Sintaks bahasa pemrograman biasanya didefinisikan menggunakan kombinasi ekspresi reguler (untuk struktur leksikal) dan Bentuk Backus–Naur (untuk struktur gramatikal). Berikut adalah tata bahasa sederhana yang didasarkan pada Lisp:
 Tata bahasa ini menentukan hal-hal berikut:
-- sebuah expression adalah atom atau list ;
-- sebuah atom adalah number atau symbol ;
+- sebuah expression adalah atom atau list;
+- sebuah atom adalah number atau symbol;
 - sebuah number adalah rangkaian tidak terputus yang terdiri dari satu atau lebih digit desimal, yang secara opsional diawali tanda plus atau minus;
 - sebuah symbol adalah sebuah huruf yang diikuti oleh nol atau lebih karakter alfabet apa pun (tidak termasuk spasi); dan
 - sebuah list adalah pasangan tanda kurung yang cocok, dengan nol atau lebih expression di dalamnya.
-Berikut adalah contoh urutan token yang terbentuk dengan baik dalam tata bahasa ini: 12345 , () dan (a b c232 (1)) .
+Berikut adalah contoh urutan token yang terbentuk dengan baik dalam tata bahasa ini: 12345, dan (a b c232 (1)).
 Tidak semua program yang benar secara sintaksis benar secara semantik. Banyak program yang benar secara sintaksis tetap tidak terbentuk dengan benar menurut aturan bahasa tersebut dan dapat (bergantung pada spesifikasi bahasa dan kebenaran implementasinya) menghasilkan kesalahan saat penerjemahan atau eksekusi. Dalam beberapa kasus, program semacam itu dapat menunjukkan perilaku tidak terdefinisi. Bahkan ketika suatu program terdefinisi dengan baik dalam suatu bahasa, program tersebut masih dapat memiliki makna yang tidak dimaksudkan oleh orang yang menulisnya.
 Dengan menggunakan bahasa alami sebagai contoh, suatu kalimat yang benar secara gramatikal mungkin tidak dapat diberi makna atau mungkin merupakan kalimat yang salah:
 - "Colorless green ideas sleep furiously" benar secara gramatikal, tetapi tidak memiliki makna yang diterima secara umum.
@@ -52,7 +52,7 @@ Semantik mengacu pada makna dari konten yang sesuai dengan sintaks suatu bahasa.
 ## Semantik statis
 Semantik statis mendefinisikan batasan pada struktur teks yang valid yang sulit atau tidak mungkin diungkapkan dalam formalisme sintaksis standar. Untuk bahasa terkompilasi, semantik statis pada dasarnya mencakup aturan semantik yang dapat diperiksa pada waktu kompilasi. Contohnya adalah memeriksa bahwa setiap pengenal dideklarasikan sebelum digunakan (dalam bahasa yang mengharuskan deklarasi tersebut) atau bahwa label pada bagian-bagian suatu pernyataan case berbeda satu sama lain. Banyak batasan penting dalam jenis ini, seperti memeriksa bahwa pengenal digunakan dalam konteks yang sesuai (misalnya tidak menjumlahkan bilangan bulat dengan nama fungsi), atau bahwa pemanggilan subrutin memiliki jumlah dan tipe argumen yang sesuai, dapat diberlakukan dengan mendefinisikannya sebagai aturan dalam sebuah logika yang disebut sistem tipe. Bentuk analisis statis lainnya, seperti analisis aliran data, juga dapat menjadi bagian dari semantik statis. Bahasa pemrograman seperti Java dan C# memiliki analisis penugasan pasti, suatu bentuk analisis aliran data, sebagai bagian dari semantik statis masing-masing.
 ## Semantik dinamis
-Setelah data ditentukan, mesin harus diperintahkan untuk melakukan operasi pada data tersebut. Misalnya, semantik dapat menentukan strategi yang digunakan untuk mengevaluasi ekspresi menjadi nilai, atau cara struktur kontrol menjalankan pernyataan secara kondisional. Semantik dinamis (juga dikenal sebagai semantik eksekusi ) suatu bahasa menentukan bagaimana dan kapan berbagai konstruksi bahasa harus menghasilkan perilaku program. Terdapat banyak cara untuk mendefinisikan semantik eksekusi. Bahasa alami sering digunakan untuk menentukan semantik eksekusi bahasa yang umum digunakan dalam praktik. Sejumlah besar penelitian akademis dilakukan mengenai semantik bahasa pemrograman formal, yang memungkinkan semantik eksekusi ditentukan secara formal. Hasil penelitian dalam bidang ini memiliki penerapan yang terbatas pada perancangan dan implementasi bahasa pemrograman di luar lingkungan akademis. Sebaliknya, bahasa tanpa tipe, seperti sebagian besar bahasa rakitan, memungkinkan operasi apa pun dilakukan pada data apa pun, umumnya berupa urutan bit dengan berbagai panjang.
+Setelah data ditentukan, mesin harus diperintahkan untuk melakukan operasi pada data tersebut. Misalnya, semantik dapat menentukan strategi yang digunakan untuk mengevaluasi ekspresi menjadi nilai, atau cara struktur kontrol menjalankan pernyataan secara kondisional. Semantik dinamis (juga dikenal sebagai semantik eksekusi) suatu bahasa menentukan bagaimana dan kapan berbagai konstruksi bahasa harus menghasilkan perilaku program. Terdapat banyak cara untuk mendefinisikan semantik eksekusi. Bahasa alami sering digunakan untuk menentukan semantik eksekusi bahasa yang umum digunakan dalam praktik. Sejumlah besar penelitian akademis dilakukan mengenai semantik bahasa pemrograman formal, yang memungkinkan semantik eksekusi ditentukan secara formal. Hasil penelitian dalam bidang ini memiliki penerapan yang terbatas pada perancangan dan implementasi bahasa pemrograman di luar lingkungan akademis. Sebaliknya, bahasa tanpa tipe, seperti sebagian besar bahasa rakitan, memungkinkan operasi apa pun dilakukan pada data apa pun, umumnya berupa urutan bit dengan berbagai panjang.
 Dengan pengetikan dinamis, tipe tidak melekat pada variabel, tetapi hanya pada nilai yang dikodekan di dalamnya. Satu variabel dapat digunakan kembali untuk nilai dengan tipe yang berbeda. Meskipun hal ini memberikan fleksibilitas yang lebih besar kepada programmer, konsekuensinya adalah keandalan yang lebih rendah dan kemampuan bahasa pemrograman yang lebih terbatas untuk memeriksa kesalahan. Beberapa bahasa memungkinkan variabel bertipe tipe union, yang dapat diberi nilai dengan tipe apa pun, sebagai pengecualian terhadap aturan pengetikan statis yang biasanya berlaku.
 ## Konkurensi
 Dalam komputasi, beberapa instruksi dapat dijalankan secara bersamaan. Banyak bahasa pemrograman mendukung konkurensi pada tingkat instruksi dan tingkat subprogram. Pada abad ke-21, daya pemrosesan tambahan pada komputer semakin banyak diperoleh melalui penggunaan prosesor tambahan, sehingga programmer perlu merancang perangkat lunak yang menggunakan beberapa prosesor secara bersamaan untuk mencapai kinerja yang lebih baik. Bahasa terinterpretasi seperti Python dan Ruby tidak mendukung penggunaan beberapa prosesor secara konkuren. Bahasa pemrograman lain mendukung pengelolaan data yang digunakan bersama oleh thread yang berbeda dengan mengendalikan urutan eksekusi instruksi penting melalui penggunaan semafor, mengendalikan akses ke data bersama melalui monitor, atau memungkinkan pengiriman pesan antarthread.
@@ -75,15 +75,15 @@ Pemrograman bahasa alami telah diusulkan sebagai cara untuk menghilangkan kebutu
 ## Spesifikasi
 Spesifikasi suatu bahasa pemrograman adalah artefak yang dapat digunakan oleh pengguna dan implementator bahasa untuk menyepakati apakah suatu bagian kode sumber merupakan program yang valid dalam bahasa tersebut, dan jika demikian, bagaimana perilakunya.
 Spesifikasi bahasa pemrograman dapat memiliki beberapa bentuk, termasuk berikut ini:
-- Definisi eksplisit mengenai sintaks, semantik statis, dan semantik eksekusi bahasa. Meskipun sintaks biasanya ditentukan menggunakan tata bahasa formal, definisi semantik dapat ditulis dalam bahasa alami (misalnya, seperti pada bahasa C), atau dalam semantik formal (misalnya, seperti pada spesifikasi Standard ML dan Scheme ).
+- Definisi eksplisit mengenai sintaks, semantik statis, dan semantik eksekusi bahasa. Meskipun sintaks biasanya ditentukan menggunakan tata bahasa formal, definisi semantik dapat ditulis dalam bahasa alami (misalnya, seperti pada bahasa C), atau dalam semantik formal (misalnya, seperti pada spesifikasi Standard ML dan Scheme).
 - Deskripsi mengenai perilaku suatu penerjemah untuk bahasa tersebut (misalnya, spesifikasi C++ dan Fortran). Sintaks dan semantik bahasa harus disimpulkan dari deskripsi ini, yang dapat ditulis dalam bahasa alami atau bahasa formal.
-- Suatu implementasi referensi atau model , yang terkadang ditulis dalam bahasa yang sedang dispesifikasikan (misalnya, Prolog atau ANSI REXX ). Sintaks dan semantik bahasa dinyatakan secara eksplisit dalam perilaku implementasi referensi.
+- Suatu implementasi referensi atau model, yang terkadang ditulis dalam bahasa yang sedang dispesifikasikan (misalnya, Prolog atau ANSI REXX). Sintaks dan semantik bahasa dinyatakan secara eksplisit dalam perilaku implementasi referensi.
 ## Implementasi
 Implementasi bahasa pemrograman adalah proses mengubah suatu program menjadi kode mesin yang dapat dijalankan oleh perangkat keras. Kode mesin kemudian dapat dijalankan dengan bantuan sistem operasi. Bentuk interpretasi yang paling umum dalam kode produksi dilakukan oleh kompilator, yang menerjemahkan kode sumber melalui bahasa tingkat menengah menjadi kode mesin yang dikenal sebagai berkas yang dapat dieksekusi. Setelah program dikompilasi, program akan berjalan lebih cepat dibandingkan metode implementasi lainnya. Beberapa kompilator mampu menyediakan optimisasi tambahan untuk mengurangi penggunaan memori atau komputasi ketika berkas yang dapat dieksekusi dijalankan, tetapi hal ini meningkatkan waktu kompilasi.
 Metode implementasi lainnya adalah menjalankan program dengan interpreter, yang menerjemahkan setiap baris perangkat lunak menjadi kode mesin tepat sebelum baris tersebut dijalankan. Meskipun metode ini dapat mempermudah debugging, kelemahan interpretasi adalah kecepatannya 10 hingga 100 kali lebih lambat daripada berkas yang dapat dieksekusi hasil kompilasi. Metode interpretasi hibrida memberikan sebagian manfaat kompilasi dan sebagian manfaat interpretasi melalui kompilasi parsial. Salah satu bentuknya adalah kompilasi tepat waktu, yaitu perangkat lunak dikompilasi terlebih dahulu menjadi bahasa perantara, kemudian menjadi kode mesin tepat sebelum eksekusi.
 ## Bahasa proprietari
 Meskipun sebagian besar bahasa pemrograman yang paling umum digunakan memiliki spesifikasi dan implementasi yang sepenuhnya terbuka, banyak bahasa pemrograman hanya ada sebagai bahasa pemrograman proprietari dengan implementasi yang hanya tersedia dari satu vendor, yang dapat mengklaim bahwa bahasa proprietari tersebut merupakan kekayaan intelektual mereka. Bahasa pemrograman proprietari umumnya merupakan bahasa khusus domain atau bahasa skrip internal untuk satu produk; beberapa bahasa proprietari hanya digunakan secara internal oleh vendor, sementara yang lain tersedia bagi pengguna eksternal.
-Beberapa bahasa pemrograman berada di perbatasan antara proprietari dan terbuka; misalnya, Oracle Corporation mengklaim hak proprietari atas beberapa aspek bahasa pemrograman Java (bahasa pemrograman) , dan bahasa pemrograman C# milik Microsoft, yang sebagian besar komponennya memiliki implementasi terbuka, juga memiliki Common Language Runtime (CLR) sebagai lingkungan tertutup.
+Beberapa bahasa pemrograman berada di perbatasan antara proprietari dan terbuka; misalnya, Oracle Corporation mengklaim hak proprietari atas beberapa aspek bahasa pemrograman Java (bahasa pemrograman), dan bahasa pemrograman C# milik Microsoft, yang sebagian besar komponennya memiliki implementasi terbuka, juga memiliki Common Language Runtime (CLR) sebagai lingkungan tertutup.
 Banyak bahasa proprietari digunakan secara luas, meskipun bersifat proprietari; contohnya adalah MATLAB, VBScript, dan Wolfram Language. Beberapa bahasa dapat beralih dari tertutup menjadi terbuka; misalnya, Erlang pada awalnya merupakan bahasa pemrograman internal Ericsson.
 Bahasa pemrograman sumber terbuka sangat berguna untuk aplikasi sains terbuka, meningkatkan kemampuan replikasi dan berbagi kode.
 ## Penggunaan
@@ -99,7 +99,7 @@ Berbagai metode untuk mengukur popularitas bahasa, yang masing-masing memiliki b
 - jumlah buku yang terjual yang mengajarkan atau menjelaskan bahasa tersebut
 - perkiraan jumlah baris kode yang ada yang ditulis dalam bahasa tersebut yang dapat meremehkan bahasa yang jarang ditemukan dalam pencarian publik
 - jumlah referensi bahasa (yaitu, penyebutan nama bahasa) yang ditemukan menggunakan mesin pencari web.
-Dengan menggabungkan dan merata-ratakan informasi dari berbagai situs internet, stackify.com melaporkan sepuluh bahasa pemrograman paling populer (berdasarkan urutan popularitas keseluruhan, dari yang tertinggi): Java, C, C++, Python, C#, JavaScript, VB .NET, R, PHP, dan MATLAB.
+Dengan menggabungkan dan merata-ratakan informasi dari berbagai situs internet, stackify.com melaporkan sepuluh bahasa pemrograman paling populer (berdasarkan urutan popularitas keseluruhan, dari yang tertinggi): Java, C, C++, Python, C#, JavaScript, VB.NET, R, PHP, dan MATLAB.
 Per Juni 2024, lima bahasa pemrograman teratas berdasarkan pengukuran Indeks TIOBE adalah Python, C++, C, Java, dan C#. TIOBE menyediakan daftar 100 bahasa pemrograman teratas menurut indeksnya dan memperbarui daftar tersebut setiap bulan.
 Menurut staf IEEE Spectrum, bahasa pemrograman yang paling populer saat ini mungkin akan tetap dominan karena cara kerja AI. Akibatnya, bahasa-bahasa baru akan lebih sulit memperoleh popularitas karena programmer tidak akan menulis banyak program dalam bahasa tersebut.
 ## Dialek, varian, dan implementasi
@@ -119,24 +119,24 @@ Meskipun bahasa markah bukan merupakan bahasa pemrograman itu sendiri, bahasa te
 - Khusus
 Terdapat bahasa untuk tujuan khusus yang tidak mudah dibandingkan dengan bahasa pemrograman lainnya.
 ## Bacaan lebih lanjut
-- Raphael Finkel: Advanced Programming Language Design , Addison Wesley 1995.
-- Daniel P. Friedman, Mitchell Wand, Christopher T. Haynes: Essentials of Programming Languages , The MIT Press 2001.
-- David Gelernter, Suresh Jagannathan: Programming Linguistics , The MIT Press 1990.
+- Raphael Finkel: Advanced Programming Language Design, Addison Wesley 1995.
+- Daniel P. Friedman, Mitchell Wand, Christopher T. Haynes: Essentials of Programming Languages, The MIT Press 2001.
+- David Gelernter, Suresh Jagannathan: Programming Linguistics, The MIT Press 1990.
 - Ellis Horowitz (ed.): Programming Languages, a Grand Tour (edisi ke-3), 1987.
-- Ellis Horowitz: Fundamentals of Programming Languages , 1989.
-- Shriram Krishnamurthi: Programming Languages: Application and Interpretation , publikasi daring .
-- Bruce J. MacLennan: Principles of Programming Languages: Design, Evaluation, and Implementation , Oxford University Press 1999.
-- John C. Mitchell: Concepts in Programming Languages , Cambridge University Press 2002.
-- Benjamin C. Pierce: Types and Programming Languages , The MIT Press 2002.
+- Ellis Horowitz: Fundamentals of Programming Languages, 1989.
+- Shriram Krishnamurthi: Programming Languages: Application and Interpretation, publikasi daring.
+- Bruce J. MacLennan: Principles of Programming Languages: Design, Evaluation, and Implementation, Oxford University Press 1999.
+- John C. Mitchell: Concepts in Programming Languages, Cambridge University Press 2002.
+- Benjamin C. Pierce: Types and Programming Languages, The MIT Press 2002.
 - Terrence W. Pratt dan Marvin Victor Zelkowitz: Programming Languages: Design and Implementation (edisi ke-4), Prentice Hall 2000.
 - Peter H. Salus. Handbook of Programming Languages (4 jilid). Macmillan 1998.
-- Ravi Sethi: Programming Languages: Concepts and Constructs , edisi ke-2, Addison-Wesley 1996.
-- Michael L. Scott dan Jonathan Aldrich: Programming Language Pragmatics , edisi ke-5, Morgan Kaufmann Publishers 2025.
-- Franklyn Turbak dan David Gifford dengan Mark Sheldon: Design Concepts in Programming Languages , The MIT Press 2009.
-- Peter Van Roy dan Seif Haridi. Concepts, Techniques, and Models of Computer Programming , The MIT Press 2004.
-- David A. Watt. Programming Language Concepts and Paradigms . Prentice Hall 1990.
-- David A. Watt dan Muffy Thomas. Programming Language Syntax and Semantics . Prentice Hall 1991.
-- David A. Watt. Programming Language Processors . Prentice Hall 1993.
-- David A. Watt. Programming Language Design Concepts . John Wiley & Sons 2004.
+- Ravi Sethi: Programming Languages: Concepts and Constructs, edisi ke-2, Addison-Wesley 1996.
+- Michael L. Scott dan Jonathan Aldrich: Programming Language Pragmatics, edisi ke-5, Morgan Kaufmann Publishers 2025.
+- Franklyn Turbak dan David Gifford dengan Mark Sheldon: Design Concepts in Programming Languages, The MIT Press 2009.
+- Peter Van Roy dan Seif Haridi. Concepts, Techniques, and Models of Computer Programming, The MIT Press 2004.
+- David A. Watt. Programming Language Concepts and Paradigms. Prentice Hall 1990.
+- David A. Watt dan Muffy Thomas. Programming Language Syntax and Semantics. Prentice Hall 1991.
+- David A. Watt. Programming Language Processors. Prentice Hall 1993.
+- David A. Watt. Programming Language Design Concepts. John Wiley & Sons 2004.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Bahasa_pemrograman

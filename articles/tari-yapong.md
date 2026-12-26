@@ -2,7 +2,7 @@
 title: Tari Yapong
 category: Budaya Indonesia
 summary: Tari Yapong adalah suatu tarian semi-tradisional asal pesisir utara Jawa Barat khas etnis Betawi saduran dari Jaipong (tarian tradisional Jawa Barat khas etnis Sunda) yang umumnya dipamerkan sebagai suatu tarian pertunjukan.
-tags: budaya indonesia, tari di indonesia, yapong
+tags: tari di indonesia, yapong
 ---
 
 Tari Yapong adalah suatu tarian semi-tradisional asal pesisir utara Jawa Barat khas etnis Betawi saduran dari Jaipong (tarian tradisional Jawa Barat khas etnis Sunda) yang umumnya dipamerkan sebagai suatu tarian pertunjukan. Dalam perkembangannya, tarian ini sering dijadikan sebagai tari pergaulan untuk mengisi sebuah acara sesuai dengan permintaan karena tarian ini penuh dengan variasi di dalamnya.

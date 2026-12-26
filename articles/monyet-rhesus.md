@@ -1,11 +1,11 @@
 ---
 title: Monyet rhesus
 category: Monyet Dunia Lama
-summary: Monyet rhesus ( Macaca mulatta ), atau yang juga dikenal sebagai makaka rhesus , adalah salah satu spesies monyet Dunia Lama yang paling terkenal. Monyet ini banyak terdapat di Afganistan hingga ke India utara dan Tiongkok selatan.
-tags: monyet dunia lama, mamalia hong kong, mamalia india, monyet, rhesus
+summary: Monyet rhesus (Macaca mulatta), atau yang juga dikenal sebagai makaka rhesus, adalah salah satu spesies monyet Dunia Lama yang paling terkenal. Monyet ini banyak terdapat di Afganistan hingga ke India utara dan Tiongkok selatan.
+tags: mamalia hong kong, mamalia india, monyet, rhesus
 ---
 
-Monyet rhesus ( Macaca mulatta ), atau yang juga dikenal sebagai makaka rhesus , adalah salah satu spesies monyet Dunia Lama yang paling terkenal. Monyet ini banyak terdapat di Afganistan hingga ke India utara dan Tiongkok selatan. Monyet rhesus memiliki ciri dimorfisme seksual. Monyet rhesus jantan dewasa tingginya rata-rata sekitar 53 cm. Dan beratnya rata-rata 7,7 kg. Monyet betinanya lebih kecil, tingginya rata-rata 47 cm dan beratnya 5,3 kg. Warnanya coklat atau kelabu dan mukanya berwarna merah jambu dan biasanya penuh dengan bulu. Panjang ekor mereka sedang, rata-rata antara 20,7 dan 22,9 cm.
+Monyet rhesus (Macaca mulatta), atau yang juga dikenal sebagai makaka rhesus, adalah salah satu spesies monyet Dunia Lama yang paling terkenal. Monyet ini banyak terdapat di Afganistan hingga ke India utara dan Tiongkok selatan. Monyet rhesus memiliki ciri dimorfisme seksual. Monyet rhesus jantan dewasa tingginya rata-rata sekitar 53 cm. Dan beratnya rata-rata 7,7 kg. Monyet betinanya lebih kecil, tingginya rata-rata 47 cm dan beratnya 5,3 kg. Warnanya coklat atau kelabu dan mukanya berwarna merah jambu dan biasanya penuh dengan bulu. Panjang ekor mereka sedang, rata-rata antara 20,7 dan 22,9 cm.
 ## Dalam ilmu pengetahuan
 Monyet rhesus dikenal di dunia ilmu pengetahuan karena mereka mudah dipelihara di penangkaran dan telah banyak dimanfaatkan dalam penelitian medis dan biologis. Namanya telah digunakan untuk golongan darah resus, salah satu unsur dalam golongan darah manusia, oleh penemu faktor ini, Karl Landsteiner dan Alexander Wiener. Monyet rhesus juga digunakan dalam percobaan-percobaan terkenal tentang deprivasi maternal (keadaan tanpa induk) yang dilaksanakan pada 1950-an oleh psikolog perbandingan Harry Harlow. NASA mengirim rhesus ke luar angkasa pada 1950-an dan 1960-an, dan program antariksa Soviet/Rusia mengirim mereka ke luar angkasa, yang terakhir pada 1997 dalam misi Bion.
 Pada Januari 2000, monyet rhesus menjadi primata pertama yang diklon dengan lahirnya Tetra. Pada Januari 2001 ANDi dilahirkan, primata transgen pertama; ANDi membawa gen-gen asing, yang aslinya berasal dari ubur-ubur.

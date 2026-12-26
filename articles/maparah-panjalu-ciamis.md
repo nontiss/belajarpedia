@@ -6,13 +6,13 @@ tags: maparah, panjalu, ciamis
 ---
 
 Maparah adalah sebuah desa yang terletak di Kecamatan Panjalu, Kabupaten Ciamis, Provinsi Jawa Barat, Indonesia. Nama "Maparah" merupakan sebuah akronim yang mencerminkan nilai-nilai yang dianut oleh masyarakat desa tersebut. Akronim ini terdiri dari:
-- M : Mandiri
-- A : Aktif dan Kreatif
-- P : Peduli
-- A : Agamis
-- R : Ramah
-- A : Aman dan Nyaman
-- H : Harmonis
+- M: Mandiri
+- A: Aktif dan Kreatif
+- P: Peduli
+- A: Agamis
+- R: Ramah
+- A: Aman dan Nyaman
+- H: Harmonis
 Desa Maparah dikenal karena komitmen warganya dalam menjunjung tinggi kemandirian, kreativitas, kepedulian, dan nilai-nilai keagamaan. Selain itu, suasana yang ramah, aman, dan harmonis menjadi ciri khas dari kehidupan sosial di desa ini.
 ## Sejarah
 Maparah adalah sebuah desa yang memiliki peran penting dalam sejarah Panjalu. Dayeuhluhur Cileteng, yang sekarang termasuk wilayah desa Maparah, pernah menjadi pusat pemerintahan kerajaan Panjalu dari masa Prabu Sanghyang Rangga Gumilang hingga masa Prabu Sanghyang Cakradewa.

@@ -2,7 +2,7 @@
 title: Kabupaten Bener Meriah
 category: Kabupaten Bener Meriah
 summary: Bener Meriah adalah salah satu kabupaten di provinsi Aceh, Indonesia. Kabupaten ini merupakan hasil pemekaran Kabupaten Aceh Tengah. Pada akhir tahun 2023, jumlah penduduk Bener Meriah sebanyak 175.781 jiwa.
-tags: kabupaten bener meriah, kabupaten di aceh, kabupaten di indonesia, kabupaten, bener
+tags: kabupaten di aceh, kabupaten di indonesia, kabupaten, bener
 ---
 
 Bener Meriah adalah salah satu kabupaten di provinsi Aceh, Indonesia. Kabupaten ini merupakan hasil pemekaran Kabupaten Aceh Tengah. Pada akhir tahun 2023, jumlah penduduk Bener Meriah sebanyak 175.781 jiwa.
@@ -17,7 +17,7 @@ Radio Rimba Raya (Desember 1948–... 1949) adalah Radio Republik Indonesia Daru
 ## Dewan Perwakilan
 ## Kecamatan
 ## Demografi
-Berdasarkan data Dinas Kependudukan dan Pencatatan Sipil Kabupaten Bener Meriah tahun 2022, penduduk di Bener Meriah berjumlah 168.469 jiwa terdiri dari 85.040 jiwa laki-laki (50,48% dari total penduduk) dan 83.429 jiwa perempuan (49,52% dari total penduduk). .
+Berdasarkan data Dinas Kependudukan dan Pencatatan Sipil Kabupaten Bener Meriah tahun 2022, penduduk di Bener Meriah berjumlah 168.469 jiwa terdiri dari 85.040 jiwa laki-laki (50,48% dari total penduduk) dan 83.429 jiwa perempuan (49,52% dari total penduduk)..
 Dilihat dari distribusinya jumlah penduduk paling banyak di Kecamatan Bukit, yaitu sebesar 31.155 jiwa atau sebesar 18,49% dari total penduduk di Bener Meriah. Kecamatan Syiah Utama memiliki jumlah penduduk yang paling sedikit, yaitu sebesar 2.482 jiwa atau sebesar 1,47% dari total penduduk.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kabupaten_Bener_Meriah

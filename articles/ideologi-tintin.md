@@ -1,11 +1,11 @@
 ---
 title: Ideologi Tintin
 category: Tintin
-summary: Hergé mulai membuat serial komik ciptaanya, Petualangan Tintin pada tahun 1929 untuk bagian anak-anak di sebuah surat kabar Belgia berbahasa Prancis, Le Vingtième Siècle , yang berhaluan kanan dan mendukung kerajaan.
-tags: tintin, filsafat, sastra, ideologi
+summary: Hergé mulai membuat serial komik ciptaanya, Petualangan Tintin pada tahun 1929 untuk bagian anak-anak di sebuah surat kabar Belgia berbahasa Prancis, Le Vingtième Siècle, yang berhaluan kanan dan mendukung kerajaan.
+tags: filsafat, sastra, ideologi
 ---
 
-Hergé mulai membuat serial komik ciptaanya, Petualangan Tintin pada tahun 1929 untuk bagian anak-anak di sebuah surat kabar Belgia berbahasa Prancis, Le Vingtième Siècle , yang berhaluan kanan dan mendukung kerajaan. Ia meneruskannya pada media-media lain sampai wafatnya pada tahun 1983.
+Hergé mulai membuat serial komik ciptaanya, Petualangan Tintin pada tahun 1929 untuk bagian anak-anak di sebuah surat kabar Belgia berbahasa Prancis, Le Vingtième Siècle, yang berhaluan kanan dan mendukung kerajaan. Ia meneruskannya pada media-media lain sampai wafatnya pada tahun 1983.
 Sebagai seorang seniman muda, Hergé mendapat pengaruh dari guru-gurunya, terutama Abbé Wallez. Hal ini terlihat dalam karya-karya pentingnya, yaitu serial Petualangan Tintin. Sementara Hergé secara ideologis berkembang, begitu pula serinya.
 ## Album-album pertama
 Album-album Tintin pertama, yang ditulis dan digambar pada akhir dasawarsa 1920-an hingga dasawarsa 1930-an, bersifat anti-Uni Soviet, pro-kolonial dan anti-Amerika. Hal ini terlihat jelas pada ketiga album pertamanya, yang mengkritik orang Rusia yang komunis, penduduk pribumi Kongo, dan orang kulit putih Amerika. Orang Rusia yang komunis dianggapnya munafik dan kejam, penduduk pribumi Kongo dianggapnya bodoh dan kekanak-kanakan, dan orang kulit putih Amerika dianggapnya korup dan suka menindas bangsa Indian. Hergé berusia muda, berwarganegara Belgia, beragama Katolik dan menerbitkan karyanya dalam sebuah surat kabar Katolik. Komik-komiknya ini mencerminkan ideologi yang dominan di Belgia saat itu.

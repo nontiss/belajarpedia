@@ -2,10 +2,10 @@
 title: Pioneer 10
 category: Wahana antariksa
 summary: Pioneer 10 adalah sebuah wahana antariksa pertama yang melampaui sabuk asteroid, dan juga yang pertama melakukan pengamatan langsung terhadap planet Jupiter.
-tags: wahana antariksa, program pioneer, wahana antariksa yang diluncurkan tahun 1972, pioneer
+tags: program pioneer, wahana antariksa yang diluncurkan tahun 1972, pioneer
 ---
 
-Pioneer 10 adalah sebuah wahana antariksa pertama yang melampaui sabuk asteroid, dan juga yang pertama melakukan pengamatan langsung terhadap planet Jupiter. Pesawat ini diluncurkan pada tanggal 2 Maret 1972, dan berhasil mengirimkan foto jarak dekat ( close up ) Jupiter pertama pada 3 Desember 1973. Pada tanggal 13 Juni 1983 Pioneer 10 melintasi orbit Neptunus dan menjadi benda buatan manusia pertama yang meninggalkan tata surya, walaupun belum melewati heliopause atau awan Oort.
+Pioneer 10 adalah sebuah wahana antariksa pertama yang melampaui sabuk asteroid, dan juga yang pertama melakukan pengamatan langsung terhadap planet Jupiter. Pesawat ini diluncurkan pada tanggal 2 Maret 1972, dan berhasil mengirimkan foto jarak dekat (close up) Jupiter pertama pada 3 Desember 1973. Pada tanggal 13 Juni 1983 Pioneer 10 melintasi orbit Neptunus dan menjadi benda buatan manusia pertama yang meninggalkan tata surya, walaupun belum melewati heliopause atau awan Oort.
 ## Deskripsi
 Pioneer 10 yang aslinya bernama Pioneer F adalah salah satu robot penjelajah angkasa milik NASA. Proyek Pioneer 10 bersaudara dengan Pioneer 11 (Pioneer G) disusun dan disetujui tahun 1960-an. Keduanya termasuk wahana antariksa tanpa awak (unmanned space missions). Pioneer 10 sendiri punya misi utama untuk mengamati Planet Jupiter. Ternyata Pioneer 10 tidak hanya berhasil mengamati Planet Jupiter dan mengirimkan foto-foto planet terbesar ini ke bumi, tetapi juga berhasil menjadi wahana antariksa pertama yang bisa mencapai escape velocity (kecepatan minimum untuk bisa lepas dari gravitasi) tata surya kita.
 Pioneer 10 diluncurkan dari Florida pada tanggal 3 Maret 1972. Bulan Juni tahun yang sama berhasil melintasi orbit Planet Mars dan sebulan kemudian masuk cincin asteroid, memulai misi pengamatannya terhadap Planet Jupiter. Pioneer mencapai jarak terdekat dari Planet Jupiter pada tanggal 4 Desember 1973, dan mulai misinya menjelajah angkasa luar pada Bulan Januari tahun berikutnya.

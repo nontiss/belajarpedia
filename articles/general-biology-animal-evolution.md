@@ -8,8 +8,8 @@ tags: general, biology, animal
 ## The Evolutionary Tree in Animals
 There are many competing hypotheses for the form of the evolutionary tree of animals. A traditional hypothesis is that the tree resembles a tuning fork: it has a short base and two main branches. However, there is recent molecular evidence that challenges part of this traditional hypothesis.
 Under the tuning fork model, the "base" of the tree includes structurally simple animals like sponges, corals, and their relatives.
-One main branch includes arthropods, molluscs, annelids, and nematodes. This branch, or a large part of it, usually is called the protostomes .
-The second main branch includes vertebrates (phylum Chordata), and starfish, sea urchins, and their relatives (phylum Echinodermata). This branch usually is called the deuterostomes .
+One main branch includes arthropods, molluscs, annelids, and nematodes. This branch, or a large part of it, usually is called the protostomes.
+The second main branch includes vertebrates (phylum Chordata), and starfish, sea urchins, and their relatives (phylum Echinodermata). This branch usually is called the deuterostomes.
 Flatworms (phylum Platyhelminthes), which include free living planarians as well as parasitic flukes and tapeworms may be placed very low on the protostome branch, or high on the trunk just below the protostome - deuterostome branching.
 ## Support for the "Tuning Fork" Model
 The features of animals that have been interpreted as suggesting a tuning fork model are extremely basic characteristics of body organization and early embryonic development.
@@ -27,7 +27,7 @@ True tissues are present in Cnidaria, flatworms, and all higher animals.
 Germ layers are defined as the basic tissue layers in the early embryo which give rise developmentally to the organs and tissues of the adult (e.g., ectoderm, mesoderm, endoderm).
 This is a concept that is applied only to organisms considered to have true tissues.
 ## Two Germ Layers
-Organisms with two germ layers are said to be diploblastic .
+Organisms with two germ layers are said to be diploblastic.
 This is characteristic of Cnidarians.
 ## Three Germ Layers
 Such organisms are said to be triploblastic.

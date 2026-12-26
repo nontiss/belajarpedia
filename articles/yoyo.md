@@ -2,15 +2,15 @@
 title: Yoyo
 category: Permainan
 summary: Yoyo adalah sebuah permainan yang tersusun terdiri dari dua cakram berukuran sama (biasanya terbuat dari plastik, kayu, atau logam) yang dihubungkan dengan suatu sumbu, di mana tergulung tali yang digunakan.
-tags: permainan
+tags:
 ---
 
 Yoyo adalah sebuah permainan yang tersusun terdiri dari dua cakram berukuran sama (biasanya terbuat dari plastik, kayu, atau logam) yang dihubungkan dengan suatu sumbu, di mana tergulung tali yang digunakan. Satu ujung tali terikat pada sumbu, sedangkan satu ujung lainnya bebas yang biasanya diberi kaitan. Permainan yoyo adalah salah satu permainan yang populer di banyak belahan dunia. Walaupun secara umum dianggap permainan anak-anak, tidak sedikit orang dewasa yang memiliki kemampuan profesional dalam memainkan yoyo.
 Yoyo dimainkan dengan cara mengaitkan ujung bebas tali pada jari tengah, memegang yoyo, dan melemparkannya kebawah dengan gerakan yang mulus. Sewaktu tali terulur pada sumbu, efek giroskopik akan terjadi, yang memberikan waktu untuk melakukan beberapa gerakan. Dengan menggerakkan pergelangan tangan, yoyo dapat dikembalikan ke tangan pemain, di mana tali akan kembali tergulung dalam celah sumbu.
 Ada berbagai teknik bermain yoyo, contohnya:
-- Putar bawah ( Slepping ) , teknik dasar bermain yoyo dengan cara membuat yoyo berputar pada ujung tali bawah dan diam untuk beberapa saat.
-- Lompatan ( Looping ) , teknik di mana yoyo selalu dalam keadaan bergerak atau tak perlu kembali ke tangan pemain untuk dilempar kembali.
-- Off-string , teknik ini menggunakan ikatan longgar tali pada yoyo. Sehingga yoyo dapat berputar pada sumbunya, kemudian pemain dapat melakukan akrobat dengan yoyo yang masih berputar, seperti mendarat di tali dan memantul. Jenis yoyo kupu-kupu paling cocok untuk trik ini karena mempunyai celah yang lebar dan pinggir yoyo yang tumpul.
+- Putar bawah (Slepping), teknik dasar bermain yoyo dengan cara membuat yoyo berputar pada ujung tali bawah dan diam untuk beberapa saat.
+- Lompatan (Looping), teknik di mana yoyo selalu dalam keadaan bergerak atau tak perlu kembali ke tangan pemain untuk dilempar kembali.
+- Off-string, teknik ini menggunakan ikatan longgar tali pada yoyo. Sehingga yoyo dapat berputar pada sumbunya, kemudian pemain dapat melakukan akrobat dengan yoyo yang masih berputar, seperti mendarat di tali dan memantul. Jenis yoyo kupu-kupu paling cocok untuk trik ini karena mempunyai celah yang lebar dan pinggir yoyo yang tumpul.
 ## Sejarah Dan Perkembangan
 yoyo adalah permainan tertua kedua setelah boneka dan bertransformasi menjadi permainan dengan unsur seni yang membutuhkan ketangkasan tingkat tinggi. Sampai saat ini masih belum diketahui secara pasti dari mana permainan ini berasal, tetapi kemunculan permainan yoyo ini diduga dari bangsa yunani, india dan china. Dan anehnya permainan ini lebih terkenal di Inggris & Prancis pada abad ke 18. Yoyo telah dimainkan oleh bangsa Yunani sejak tahun 500 SM.
 Dalam sejarah kemunculan yoyo, China menjadi negara yang lebih dipercaya menjadi tempat munculnya permainan yoyo.

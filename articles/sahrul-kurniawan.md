@@ -1,11 +1,11 @@
 ---
 title: Sahrul Kurniawan
 category: Pemain sepak bola Indonesia
-summary: Muhammad Sahrul Kurniawan ( ) adalah pemain sepak bola Indonesia yang saat ini memperkuat Persinga Ngawi. Ia berposisi sebagai bek. Ia sebelumnya memperkuat Persiba Balikpapan pada tahun 2019.
-tags: pemain sepak bola indonesia, tokoh jawa, tokoh ngawi, sahrul, kurniawan
+summary: Muhammad Sahrul Kurniawan adalah pemain sepak bola Indonesia yang saat ini memperkuat Persinga Ngawi. Ia berposisi sebagai bek. Ia sebelumnya memperkuat Persiba Balikpapan pada tahun 2019.
+tags: tokoh jawa, tokoh ngawi, sahrul, kurniawan
 ---
 
-Muhammad Sahrul Kurniawan ( ) adalah pemain sepak bola Indonesia yang saat ini memperkuat Persinga Ngawi. Ia berposisi sebagai bek. Ia sebelumnya memperkuat Persiba Balikpapan pada tahun 2019.
+Muhammad Sahrul Kurniawan adalah pemain sepak bola Indonesia yang saat ini memperkuat Persinga Ngawi. Ia berposisi sebagai bek. Ia sebelumnya memperkuat Persiba Balikpapan pada tahun 2019.
 Pada tahun 2014, dalam film berjudul Garuda 19, artis Rendy Ahmad sukses memerankan dirinya dalam film tersebut.
 ## Orang tua
 - Nama Ayah: Nyartomo

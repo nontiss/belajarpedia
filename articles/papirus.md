@@ -1,11 +1,11 @@
 ---
 title: Papirus
 category: Papirus
-summary: Papirus adalah bahan menyerupai kertas tebal yang digunakan pada zaman dahulu sebagai tempat menulis. Bahan ini dibuat dari empulur tumbuhan papirus, Cyperus papyrus , yang tumbuh di lahan basah.
-tags: papirus, bahan, media tulis
+summary: Papirus adalah bahan menyerupai kertas tebal yang digunakan pada zaman dahulu sebagai tempat menulis. Bahan ini dibuat dari empulur tumbuhan papirus, Cyperus papyrus, yang tumbuh di lahan basah.
+tags: bahan, media tulis
 ---
 
-Papirus adalah bahan menyerupai kertas tebal yang digunakan pada zaman dahulu sebagai tempat menulis. Bahan ini dibuat dari empulur tumbuhan papirus, Cyperus papyrus , yang tumbuh di lahan basah. Papirus juga dapat merujuk pada dokumen yang ditulis pada lembaran dari bahan tersebut, yang kemudian digabungkan berdampingan dan digulung menjadi gulungan, bentuk awal sebuah buku.
+Papirus adalah bahan menyerupai kertas tebal yang digunakan pada zaman dahulu sebagai tempat menulis. Bahan ini dibuat dari empulur tumbuhan papirus, Cyperus papyrus, yang tumbuh di lahan basah. Papirus juga dapat merujuk pada dokumen yang ditulis pada lembaran dari bahan tersebut, yang kemudian digabungkan berdampingan dan digulung menjadi gulungan, bentuk awal sebuah buku.
 Papirus pertama kali digunakan di Mesir (setidaknya sejak Dinasti Pertama) karena tumbuhan papirus pernah tumbuh melimpah di Delta Nil. Papirus juga digunakan di wilayah Mediterania dan di Kerajaan Kush. Selain sebagai media tulisan, orang-orang Mesir kuno juga menggunakan papirus dalam konstruksi artefak lain, seperti perahu alang-alang, keset, tali, sandal, dan keranjang.
 ## Pembuatan
 Pada 1200 SM, di Mesir Kuno ditemukan rumput papirus. Papirus merupakan tumbuhan berserat yang beruas-ruas. Bagian yang basah pada papirus dibuat menjadi kertas. Kertas papirus dibuat menggunakan batang papirus. Papirus telah digunakan untuk menulis dokumen sejak dinasti pertama di kerajaan Mesir Kuno. Bagian yang dibuat sebagai kertas adalah inti gelagah yang telah diiris tipis-tipis. Sementara bagian kulitnya dikupas dan tidak digunakan. Bagian gelagah kemudian disusun sepasang-sepasang dengan ditumpuk. Lalu diatasnya diletakkan selembar kain kemudian dipukul. Pemukulan menggunakan palu kayu selama satu hingga dua jam. Pemukulan dihentikan ketika kedua sayat menempel menjadi satu. Setelah itu, lembaran papirus dikempa menggunakan alat penindih yang berat. Gulungan yang panjang diperoleh setelah lembaran digosok dengan batu bulat dan bagian pinggirnya dipotong serta disambung.

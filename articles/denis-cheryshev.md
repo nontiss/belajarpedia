@@ -1,11 +1,11 @@
 ---
 title: Denis Cheryshev
 category: Pemain sepak bola Rusia
-summary: Denis Dmitriyevich Cheryshev ( ; ) adalah pemain sepak bola profesional Rusia yang bermain untuk klub Venezia sebagai pemain sayap kiri.
-tags: pemain sepak bola rusia, pemain sporting de gijón, pemain burgos cf, denis, cheryshev
+summary: Denis Dmitriyevich Cheryshev adalah pemain sepak bola profesional Rusia yang bermain untuk klub Venezia sebagai pemain sayap kiri.
+tags: pemain sporting de gijón, pemain burgos cf, denis, cheryshev
 ---
 
-Denis Dmitriyevich Cheryshev ( ; ) adalah pemain sepak bola profesional Rusia yang bermain untuk klub Venezia sebagai pemain sayap kiri.
+Denis Dmitriyevich Cheryshev adalah pemain sepak bola profesional Rusia yang bermain untuk klub Venezia sebagai pemain sayap kiri.
 ## Klub karier
 ## Awal Karier
 Lahir di Nizhny Novgorod, Rusia, Uni Soviet, Cheryshev memulai kariernya di Sporting de Gijón sebagai penyerang, di mana ayahnya Dmitri, sedang bermain di klub tersebut.

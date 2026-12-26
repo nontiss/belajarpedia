@@ -1,16 +1,16 @@
 ---
 title: Buckminster Fuller
 category: Pereka cipta Amerika Serikat
-summary: Richard Buckminster "Bucky" Fuller ( ) adalah seorang arsitek, teoretikus sistem, penulis, visioner, desainer, dan pencipta berkebangsaan Amerika.
-tags: pereka cipta amerika serikat, arsitek amerika serikat, buckminster, fuller
+summary: Richard Buckminster "Bucky" Fuller adalah seorang arsitek, teoretikus sistem, penulis, visioner, desainer, dan pencipta berkebangsaan Amerika.
+tags: arsitek amerika serikat, buckminster, fuller
 ---
 
-Richard Buckminster "Bucky" Fuller ( ) adalah seorang arsitek, teoretikus sistem, penulis, visioner, desainer, dan pencipta berkebangsaan Amerika.
-Fuller telah menerbitkan lebih dari 30 buku, menciptakan atau mempopulerkan istilah-istilah seperti Spaceship Earth , efemeralisasi, dan sinergetik. Ia juga mengembangkan berbagai penemuan, terutama desain-desain arsitektur, dan mempopulerkan "kubah geodesik". Molekul karbon, yang dikenal sebagai fulerena, dinamakan demikian oleh para ilmuwan karena kemiripannya dengan bola geodesik.
+Richard Buckminster "Bucky" Fuller adalah seorang arsitek, teoretikus sistem, penulis, visioner, desainer, dan pencipta berkebangsaan Amerika.
+Fuller telah menerbitkan lebih dari 30 buku, menciptakan atau mempopulerkan istilah-istilah seperti Spaceship Earth, efemeralisasi, dan sinergetik. Ia juga mengembangkan berbagai penemuan, terutama desain-desain arsitektur, dan mempopulerkan "kubah geodesik". Molekul karbon, yang dikenal sebagai fulerena, dinamakan demikian oleh para ilmuwan karena kemiripannya dengan bola geodesik.
 Buckminster Fuller adalah Presiden Mensa Dunia yang kedua sejak tahun 1974 hingga 1983.
 ## Biografi
 Fuller lahir pada tanggal 12 Juli 1895 di Milton, Massachusetts, putra dari Richard Buckminster Fuller dan Caroline Wolcott Andrews, dan juga cucu keponakan dari Transendentalis Amerika Margaret Fuller. Ia menghabiskan sebagian besar masa mudanya di Pulau Bear, Teluk Penobscot, lepas pantai Maine. Ia mengalami kesulitan dengan geometri, tidak mampu memahami abstraksi untuk membayangkan bahwa sebuah titik kapur di papan tulis merupakan titik matematika, atau bahwa garis yang ditarik tidak sempurna dengan panah di ujungnya merupakan rentak tak hingga. Ia sering membuat suatu benda dari bahan-bahan yang dibawanya pulang dari hutan dan kadang-kadang membuat sendiri alatnya. Ia bereksperimen merancang alat baru tenaga manusia untuk menggerakkan perahu kecil. Sebelum usia 12 tahun, ia telah "menciptakan" sistem 'tarik dorong' untuk menggerakkan barisan perahu melalui penggunaan payung terbalik yang terhubung ke dayung sederhana yang memungkinkan penggunanya untuk menghadap ke depan ke arah tujuan. Tetapi, kemudian Fuller tidak menganggapnya sebagai "penemuan".
-Bertahun-tahun kemudian, ia menyatakan bahwa pengalaman semacam ini telah memberinya tidak hanya minat dalam desain, tetapi juga kebiasaan mengenal dan mengetahui material-material yang kemudian hari dibutuhkan dalam proyek-proyeknya. Fuller memperoleh sertifikasi ahli mesin dan mengetahui cara menggunakan alat pembengkok logam ( press brake ), penekan peregang ( stretch press ), dan alat-alat/peralatan yang digunakan dalam usaha lembaran logam.
+Bertahun-tahun kemudian, ia menyatakan bahwa pengalaman semacam ini telah memberinya tidak hanya minat dalam desain, tetapi juga kebiasaan mengenal dan mengetahui material-material yang kemudian hari dibutuhkan dalam proyek-proyeknya. Fuller memperoleh sertifikasi ahli mesin dan mengetahui cara menggunakan alat pembengkok logam (press brake), penekan peregang (stretch press), dan alat-alat/peralatan yang digunakan dalam usaha lembaran logam.
 ## Pendidikan
 Fuller kuliah di Akademi Milton di Massachusetts, dan setelah itu mulai belajar di Universitas Harvard. Ia dikeluarkan dari Harvard dua kali. Pertama, karena menghabiskan semua uangnya berpesta dengan rombongan vaudeville (suatu jenis pertunjukan di Amerika), dan kemudian diterima kembali. Kali kedua ia dikeluarkan karena "tidak bertanggung jawab dan kurang perhatian".
 ## Pengalaman masa perang

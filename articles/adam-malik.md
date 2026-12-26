@@ -1,11 +1,11 @@
 ---
 title: Adam Malik
 category: Otodidak
-summary: Adam Malik Batubara ( ) atau lebih dikenal sebutan Adam Malik adalah seorang tokoh politikus Indonesia dan mantan jurnalis yang menjabat sebagai Wakil Presiden Indonesia ketiga.
-tags: otodidak, tokoh batak, marga batubara, malik
+summary: Adam Malik Batubara atau lebih dikenal sebutan Adam Malik adalah seorang tokoh politikus Indonesia dan mantan jurnalis yang menjabat sebagai Wakil Presiden Indonesia ketiga.
+tags: tokoh batak, marga batubara, malik
 ---
 
-Adam Malik Batubara ( ) atau lebih dikenal sebutan Adam Malik adalah seorang tokoh politikus Indonesia dan mantan jurnalis yang menjabat sebagai Wakil Presiden Indonesia ketiga. Sebelumnya ia menjabat sebagai ketua parlemen, menteri luar negeri, presiden Majelis Umum Perserikatan Bangsa-Bangsa, dan jurnalis.
+Adam Malik Batubara atau lebih dikenal sebutan Adam Malik adalah seorang tokoh politikus Indonesia dan mantan jurnalis yang menjabat sebagai Wakil Presiden Indonesia ketiga. Sebelumnya ia menjabat sebagai ketua parlemen, menteri luar negeri, presiden Majelis Umum Perserikatan Bangsa-Bangsa, dan jurnalis.
 Adam Malik ditetapkan sebagai Pahlawan nasional Indonesia pada tanggal 6 November 1998 berdasarkan Keppres Nomor 107/TK/1998.
 ## Kehidupan awal
 Adam Malik adalah anak dari pasangan Abdul Malik Batubara dan Salamah Lubis. Ayahnya, Abdul Malik, adalah seorang pedagang kaya di Pematangsiantar. Adam Malik menempuh pendidikan dasarnya di Hollandsch-Inlandsche School Pematangsiantar. Ia melanjutkan di Sekolah Agama Madrasah Sumatera Thawalib Parabek di Bukittinggi, tetapi hanya satu setengah tahun saja karena kemudian pulang kampung dan membantu orang tua berdagang.

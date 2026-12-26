@@ -2,7 +2,7 @@
 title: Pulau Onrust
 category: Pulau di Indonesia
 summary: Pulau Onrust merupakan salah satu pulau di Kabupaten Kepulauan Seribu, Jakarta yang letaknya berdekatan dengan Pulau Bidadari.
-tags: pulau di indonesia, pulau di jakarta, pulau di kabupaten administrasi kepulauan seribu, pulau, onrust
+tags: pulau di jakarta, pulau di kabupaten administrasi kepulauan seribu, pulau, onrust
 ---
 
 Pulau Onrust merupakan salah satu pulau di Kabupaten Kepulauan Seribu, Jakarta yang letaknya berdekatan dengan Pulau Bidadari. Pada masa kolonial Belanda, rakyat sekitar menyebut pulau ini adalah Pulau Kapal karena di pulau ini sering sekali dikunjungi kapal-kapal Belanda sebelum menuju Batavia. Di dalam pulau ini terdapat banyak peninggalan arkeologi pada masa kolonial Belanda dan juga sebuah rumah yang masih utuh dan dijadikan Museum Pulau Onrust.
@@ -26,7 +26,7 @@ Pada masa Indonesia merdeka pulau ini dimanfaatkan sebagai Rumah Sakit Karantina
 Pulau ini sempat terbengkalai, dianggap tak bertuan hingga tahun 1968 terjadi pembongkaran dan pengambilan material bangunan secara besar-besaran oleh penduduk atas izin kepolisian setempat. Tahun 1972 Gubernur DKI Jakarta Ali Sadikin mengeluarkan SK (Surat Keputusan) yang menetapkan Pulau Onrust sebagai pulau bersejarah. Kini, Pulau Onrust, juga Pulau Cipir, Pulau Bidadari, Pulau Kelor dan Pulau Edam, oleh Pemerintah Indonesia ditetapkan sebagai daerah Suaka Taman Purbakala Kepulauan Seribu.
 ## Objek Wisata
 Di pulau ini masih terlihat bangunan-bangunan peninggalan penjajah Belanda seperti benteng dan pelabuhan kuno. Pulau-pulau lain di sekitarnya seperti Pulau Bidadari (dahulu bernama Pulau Sakit), Pulau Cipir (Pulau Kahyangan) dan Pulau Kelor dibangun untuk menjadi pendukung pulau ini.
-Di dalam pulau ini terdapat banyak peninggalan arkeologi pada masa kolonial Belanda dan juga sebuah rumah yang masih utuh dan dijadikan Museum Pulau Onrust . Terdapat pula sebuah makam yang konon kabarnya merupakan makam dari pemimpin pemberontakan DI/TII yaitu S.M. Kartosoewirjo.
+Di dalam pulau ini terdapat banyak peninggalan arkeologi pada masa kolonial Belanda dan juga sebuah rumah yang masih utuh dan dijadikan Museum Pulau Onrust. Terdapat pula sebuah makam yang konon kabarnya merupakan makam dari pemimpin pemberontakan DI/TII yaitu S.M. Kartosoewirjo.
 ## Transportasi
 Bila ingin menuju pulau ini dapat dilakukan melalui Pulau Bidadari yang menjadi resor pariwisata. Sedangkan perjalanan dari Jakarta melalui Marina Ancol menuju Pulau Bidadari dapat menggunakan speedboat reguler setiap hari. Atau bisa juga dari Pelabuhan Muara Kamal dengan menaikki kapal nelayan.
 

@@ -1,11 +1,11 @@
 ---
 title: Abdulrachman Saleh
 category: Tokoh militer Indonesia
-summary: Komodor Muda Udara (Anumerta) Abdulrachman Saleh ( ) adalah seorang dokter dan penerbang Indonesia yang pesawatnya ditembak jatuh oleh Belanda selama Revolusi Nasional Indonesia.
-tags: tokoh militer indonesia, tokoh rri, dokter indonesia, abdulrachman, saleh
+summary: Komodor Muda Udara (Anumerta) Abdulrachman Saleh adalah seorang dokter dan penerbang Indonesia yang pesawatnya ditembak jatuh oleh Belanda selama Revolusi Nasional Indonesia.
+tags: tokoh rri, dokter indonesia, abdulrachman, saleh
 ---
 
-Komodor Muda Udara (Anumerta) Abdulrachman Saleh ( ) adalah seorang dokter dan penerbang Indonesia yang pesawatnya ditembak jatuh oleh Belanda selama Revolusi Nasional Indonesia. Ia juga merupakan salah satu pendiri Radio Republik Indonesia. Ia secara anumerta dinyatakan sebagai Pahlawan Nasional Indonesia pada tahun 1974.
+Komodor Muda Udara (Anumerta) Abdulrachman Saleh adalah seorang dokter dan penerbang Indonesia yang pesawatnya ditembak jatuh oleh Belanda selama Revolusi Nasional Indonesia. Ia juga merupakan salah satu pendiri Radio Republik Indonesia. Ia secara anumerta dinyatakan sebagai Pahlawan Nasional Indonesia pada tahun 1974.
 Abdulrachman dilahirkan dengan 10 orang saudara lainnya, sehingga total anak Mohammad Saleh dan Ismudiati adalah 11, dengan 2 orang meninggal ketika masih berusia anak-anak. Dibesarkan oleh seorang ayah yang memiliki latar belakang sebagai dokter, Abdulrachman kecil ditekankan mengenai pentingnya kedisiplinan dan pengetahuan.
 ## Masa kecil
 Abdulrachman lahir di Kampung Ketapang (Kwitang Barat), Batavia, Hindia Belanda (sekarang Jakarta, Indonesia) pada tanggal 1 Juli 1909. Orang tuanya adalah Mohammad Saleh, seorang dokter terkenal, dan Emma Naimah Saleh (née Moehsin). Ia mengikuti jejak ayahnya dan belajar untuk menjadi dokter di sebuah perguruan tinggi kedokteran untuk orang Indonesia, School Tot Opleiding van Inlandsche Artsen (STOVIA). Karena STOVIA ditutup sebelum ia menyelesaikan studinya, ia melanjutkan studinya di perguruan tinggi kedokteran lain, Geneeskundige Hoge School (GHS). Karena rambutnya yang keriting, teman-temannya mulai memanggilnya "Karbol" yang diambil dari bahasa Belanda yang berarti "rambut keriting". Ia kemudian kembali ke Batavia sebagai dosen di almamaternya, GHS, dan dipromosikan menjadi profesor penuh.

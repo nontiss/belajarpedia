@@ -1,11 +1,11 @@
 ---
 title: Masjid Gedhe Mataram
 category: Masjid di Kabupaten Bantul
-summary: Masjid Gedhe Mataram ( ) adalah masjid di Yogyakarta, Indonesia. Masjid ini terletak di selatan kawasan Pasar Kotagede sekarang, tepatnya di Jagalan, Banguntapan, Bantul.
-tags: masjid di kabupaten bantul, cagar budaya di indonesia, bangunan bersejarah di yogyakarta, masjid, gedhe
+summary: Masjid Gedhe Mataram adalah masjid di Yogyakarta, Indonesia. Masjid ini terletak di selatan kawasan Pasar Kotagede sekarang, tepatnya di Jagalan, Banguntapan, Bantul.
+tags: cagar budaya di indonesia, bangunan bersejarah di yogyakarta, masjid, gedhe
 ---
 
-Masjid Gedhe Mataram ( ) adalah masjid di Yogyakarta, Indonesia. Masjid ini terletak di selatan kawasan Pasar Kotagede sekarang, tepatnya di Jagalan, Banguntapan, Bantul.
+Masjid Gedhe Mataram adalah masjid di Yogyakarta, Indonesia. Masjid ini terletak di selatan kawasan Pasar Kotagede sekarang, tepatnya di Jagalan, Banguntapan, Bantul.
 ## Sejarah
 Masjid ini mempunyai prasasti yang menyebutkan bahwa masjid dibangun dalam dua tahap. Tahap pertama dibangun pada masa Sultan Agung hanya berupa bangunan inti masjid yang berukuran kecil sehingga saat itu disebut langgar. Tahap kedua masjid dibangun Raja Kasunanan Surakarta, Paku Buwono X. Perbedaan bagian masjid yang dibangun oleh sultan Agung dan Paku Buwono X ada pada tiangnya. Bagian yang dibangun Sultan Agung tiangnya berbahan kayu sedangkan yang dibangun Paku Buwono tiangnya berbahan besi. Masjid ini sampai sekarang masih terlihat hidup. Warga masih menggunakannya sebagai tempat melaksanakan kegiatan keagamaan. Bangunan masjid ini merupakan bentuk toleransi Sultan Agung pada waktu warga yang ikut membangun masjid yang memeluk agama Hindu dan Buddha. Ciri khas Hindu dan Buddha masih tampak jelas memengaruhi banguan masjid ini seperti gapura yang berbentuk paduraksa. Bangunan inti masjid merupakan bangunan Jawa berbentuk limasan, cirinya dapat dilihat pada atap yang berbentuk limas dan ruangan yang terbagi dua, yaitu inti dan serambi. Keistimewaan lain yang dipunyai masjid ini adalah pada bagian luar, yang terdapat sebuah bedug lama. Bedug dulunya hadiah dari Nyai Pringgit yang sampai sekarang masih terdengar sebagai penanda waktu salat. Mimbar di dalam dari bahan kayu yang diukir indah dapat dijumpai di bagian dalam masjid. Mimbar ini adalah hadiah dari Sultan Palembang kepada Sultan Agung, tetapi mimbar asli tidak dipakai lagi.
 ## Bangunan

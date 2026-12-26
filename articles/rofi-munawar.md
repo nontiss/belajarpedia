@@ -1,11 +1,11 @@
 ---
 title: Rofi Munawar
 category: Tokoh Jawa Timur
-summary: H. Rofi' Munawar Lc ( ) adalah anggota DPR RI selama dua periode, 2009-2014 dan 2014-2019. Lahir di Lamongan, Jawa Timur.
-tags: tokoh jawa timur, tokoh lamongan, politikus indonesia, munawar
+summary: H. Rofi' Munawar Lc adalah anggota DPR RI selama dua periode, 2009-2014 dan 2014-2019. Lahir di Lamongan, Jawa Timur.
+tags: tokoh lamongan, politikus indonesia, munawar
 ---
 
-H. Rofi' Munawar Lc ( ) adalah anggota DPR RI selama dua periode, 2009-2014 dan 2014-2019. Lahir di Lamongan, Jawa Timur. Lulusan Madrasah Ibtidaiyah Lamongan tahun 1979 ini melanjutkan pendidikan ke Pondok Pesantren Maskumambang Gresik dan lulus pada tahun 1985, lantas menempuh jenjang pendidikan tingginya di LIPIA Jakarta pada Fakultas Hukum dan Perbandingan Madzhab hingga lulus tahun 1990.
+H. Rofi' Munawar Lc adalah anggota DPR RI selama dua periode, 2009-2014 dan 2014-2019. Lahir di Lamongan, Jawa Timur. Lulusan Madrasah Ibtidaiyah Lamongan tahun 1979 ini melanjutkan pendidikan ke Pondok Pesantren Maskumambang Gresik dan lulus pada tahun 1985, lantas menempuh jenjang pendidikan tingginya di LIPIA Jakarta pada Fakultas Hukum dan Perbandingan Madzhab hingga lulus tahun 1990.
 Pada periode pertamanya, Rofi' Munawar merupakan anggota DPR RI komisi IV dari Fraksi Partai Keadilan Sejahtera mewakili Dapil Jawa Timur VII. Pada periode ke dua dia bertugas di Komisi VII yang bermitra dengan Kementerian Energi Sumber Daya Mineral (ESDM), Kementerian Ristek Dikti, Kementerian Lingkungan Hidup dan Kehutanan. Sebelumnya, pria ini merupakan seorang dosen di salah satu perguruan tinggi yang ada di Jakarta. Karier politiknya berawal saat dirinya bergabung dengan Fraksi Partai Keadilan Sejahtera dan membawanya melenggang duduk di gedung DPR.
 Saat ini Rofi Munawar menjabat Ketua Pengembangan Teritorial (Bangter) IV DPN Partai Gelora yang menaungi wilayah Kalimantan dan Bali Nusra. Partai Gelora bakal memasang Rofi Munawar dalam pemilihan legislatif (Pileg) DPR RI Daerah Pemiliha Nusa Tenggara Barat 2 Pulau Lombok pada Pemilu 2024.
 ## Perjalanan Politik

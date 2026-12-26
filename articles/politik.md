@@ -1,12 +1,12 @@
 ---
 title: Politik
 category: Politik
-summary: Politik (serapan dari ) adalah proses pembentukan dalam masyarakat yang antara lain berwujud proses pembuatan keputusan, khususnya dalam negara.
-tags: politik, artikel topik utama, 1000 artikel penting wikipedia
+summary: Politik (serapan dari) adalah proses pembentukan dalam masyarakat yang antara lain berwujud proses pembuatan keputusan, khususnya dalam negara.
+tags: artikel topik utama
 ---
 
-Politik (serapan dari ) adalah proses pembentukan dalam masyarakat yang antara lain berwujud proses pembuatan keputusan, khususnya dalam negara. Pengertian ini adalah upaya penggabungan antara berbagai definisi yang berbeda mengenai hakikat politik yang dikenal dalam ilmu politik.
-Ini dapat digunakan secara positif dalam konteks solusi politik yang berkompromi dan tanpa kekerasan, atau secara diskriptif sebagai seni atau ilmu pemerintahan , tetapi juga sering membawa konotasi negatif. Konsep setelah didefinisikan dalam berbagai cara, dan pendekatan yang berbeda memiliki pandangan yang berbeda secara mendasar tentang apakah itu harus digunakan secara luas atau terbatas, secara empiris atau normatif, dan apakah konflik atau kerja sama lebih penting untuk
+Politik (serapan dari) adalah proses pembentukan dalam masyarakat yang antara lain berwujud proses pembuatan keputusan, khususnya dalam negara. Pengertian ini adalah upaya penggabungan antara berbagai definisi yang berbeda mengenai hakikat politik yang dikenal dalam ilmu politik.
+Ini dapat digunakan secara positif dalam konteks solusi politik yang berkompromi dan tanpa kekerasan, atau secara diskriptif sebagai seni atau ilmu pemerintahan, tetapi juga sering membawa konotasi negatif. Konsep setelah didefinisikan dalam berbagai cara, dan pendekatan yang berbeda memiliki pandangan yang berbeda secara mendasar tentang apakah itu harus digunakan secara luas atau terbatas, secara empiris atau normatif, dan apakah konflik atau kerja sama lebih penting untuk
 itu.
 Berbagai metode digunakan dalam politik, termasuk mempromosikan pandangan politik sendiri antara orang-orang, negosiasi dengan subjek politik lain, membuat undang-undang, dan menggunakan kekuatan internal dan eksternal, termasuk perang melawan musuh. Politik dijalankan pada berbagai tingkatan sosial, dari klan atau suku masyarakat tradisional, melalui pemerintah lokal modern, perusahaan dan lembaga hingga negara berdaulat, hingga tingkat internasional.
 Di negara bangsa modern, orang sering membentuk partai politik untuk mewakili ide-ide mereka. Anggota partai sering setuju untuk mengambil posisi yang sama dalam banyak masalah dan setuju untuk mendukung kesejahteraan yang sama pada hukum dan pemimpin yang tidak sama. Pemilihan umum biasanya adalah kompetisi antara berbagai partai.
@@ -23,12 +23,12 @@ Dalam konteks memahami politik perlu dipahami beberapa kunci, antara lain: legit
 penilaian yang digunakan adalah:
 1. Jumlah orang yang berkuasa (duduk dalam pemerintahan) yang memiliki akhlak.
 2. Cara dan kepentingan dalam menjalankan pemerintah di haruskan keberpihakan kepada kepentingan kesejahteraan masyarakat.
-- Mengenai jumlah orang yang memiliki akhlak menjalankan atau memegang tampuk pemerintahan, terdapat tiga macam pembagian,yaitu :
+- Mengenai jumlah orang yang memiliki akhlak menjalankan atau memegang tampuk pemerintahan, terdapat tiga macam pembagian,yaitu:
 - Pemerintahan oleh satu orang (goverment by one). "pemerintah satu per satu"
 - Pemerintahan oleh sekelompok orang (goverment by few). "pemerintah oleh sendiri"
 - Yang terakhir ada pemerintahan dipilih oleh banyak orang (goverment by the many people). "pemerintah untuk banyak orang"
 Masing masing dari ketiga macam pembagian itu diberi klasifikasi antara bentuk yang baik (positif) dengan bentuk yang buruk (negatif). Sehingga seluruhnya terdapat tujuh bentuk pemerintahan. Hal baik atau buruknya suatu pemerintahan, ditinjau dari segi cara dan kepentingan pimpinan yang menduduki jabatan kekuasaan dalam menjalankan pemerintahan tersebut. Jika pemerintahan itu dijalankan dengan diabdikan untuk kepentingan umum atau masyarakat, maka disebut sebagai bentuk yang pemimpin baik, bentuk pemimpin kekuasaan yang berakhlak. Sebaliknya, jika diabdikan untuk kepentingan pribadi, elit atau kelompok maka disebut bentuk yang sangat buruk. Pemerintahan oleh satu orang, jika diabdikan untuk kepentingan umum disebut Monarki, sedangkan jika diabdikan untuk kepentingan pribadi disebut Tirani. Pemerintahan oleh sekelompok atau beberapa orang, jika benar-benar mengabdi untuk kepentingan masyarakat umum disebut Aristokrasi. Sebaliknya disebut Oligarki jika mengabdi untuk kepentingan elit kelompok saja. Pemerintahan oleh banyak orang, jika diabdikan untuk kepentingan bersama bagi banyak orang (termasuk yang diwakili aspirasinya, karena tidak langsung duduk dalam pemerintahan) disebut Demokrasi, sedangkan dalam bentuk yang buruk (negatif) dari pemerintahan oleh banyak elit, yaitu jika keikutsertaan banyak elit itu digunakan untuk berkelahi disebut Mobokrasi. Mobokrasi, sebagai bentuk lawan dari demokrasi ini, menurut istilah asli dari Aristoteles disebut “polity”.
-Politik berasal dari bahasa Belanda politiek dan bahasa Inggris politics , yang masing-masing bersumber dari bahasa Yunani τα πολιτικά ( politika - yang berhubungan dengan negara) dengan akar katanya πολίτης ( polites - warga negara) dan πόλις ( polis - negara kota).
+Politik berasal dari bahasa Belanda politiek dan bahasa Inggris politics, yang masing-masing bersumber dari bahasa Yunani τα πολιτικά (politika - yang berhubungan dengan negara) dengan akar katanya πολίτης (polites - warga negara) dan πόλις (polis - negara kota).
 Secara etimologi kata "politik" masih berhubungan dengan polisi, kebijakan. Kata "politis" berarti hal-hal yang berhubungan dengan politik. Kata "politikus" berarti orang-orang yang menekuni hal politik.
 Politik berasal dari bahasa Yunani yaitu polis yang berarti kota atau negara kota. Turunan dari kata tersebut yaitu:
 - polites berarti warga negara.
@@ -38,9 +38,9 @@ Politik berasal dari bahasa Yunani yaitu polis yang berarti kota atau negara kot
 Kata ini berpengaruh ke wilayah Romawi sehingga bangsa Romawi memiliki istilah ars politica yang berarti kemahiran tentang masalah masalah kenegaraan.
 Politik pun dikenal dalam bahasa Arab dengan kata siyasah yang berarti mengurus kepentingan seseorang. Pengarang kamus al Muhith mengatakan bahwa sustu ar-ra’iyata siyasatan berarti saya memerintahnya dan melarangnya.
 Sedangkan politik secara terminologis dapat diartikan
-- Menunjuk kepada satu segi kehidupan manusia bersama dengan masyarakat. Lebih mengarah pada politik sebagai usaha untuk memperoleh kekuasaan jabatan, memperbesar atau memperluas serta mempertahankan jabatan kekuasaan ( politics ). Misal: kejahatan politik, kegiatan politik uang, hak-hak politik.
-- Menujuk kepada “satu rangkaian tujuan yang hendak dicapai” atau “cara-cara atau arah kegiatan tertentu untuk mencapai tujuan tertentu”. Lebih mengarah pada kebijakan ( policy ). Misal: politik luar negeri, politik dalam negeri, politik pendidikan yang berkualitas.
-- Menunjuk pada pengaturan urusan masyarakat dalam segala aspek kehidupan. Pemerintah mempermudah urusan masyarakat yang positif, masyarakat melakukan koreksi serta memberikan solusi masukan terhadap pemerintah dalam melaksanakan tugasnya ( siyasah ).
+- Menunjuk kepada satu segi kehidupan manusia bersama dengan masyarakat. Lebih mengarah pada politik sebagai usaha untuk memperoleh kekuasaan jabatan, memperbesar atau memperluas serta mempertahankan jabatan kekuasaan (politics). Misal: kejahatan politik, kegiatan politik uang, hak-hak politik.
+- Menujuk kepada “satu rangkaian tujuan yang hendak dicapai” atau “cara-cara atau arah kegiatan tertentu untuk mencapai tujuan tertentu”. Lebih mengarah pada kebijakan (policy). Misal: politik luar negeri, politik dalam negeri, politik pendidikan yang berkualitas.
+- Menunjuk pada pengaturan urusan masyarakat dalam segala aspek kehidupan. Pemerintah mempermudah urusan masyarakat yang positif, masyarakat melakukan koreksi serta memberikan solusi masukan terhadap pemerintah dalam melaksanakan tugasnya (siyasah).
 Di antara ketiga definisi tersebut, tentunya definisi pertama lebih memiliki
 konotasi negatif dibandingkan definisi kedua dan ketiga. Hal ini disebabkan orientasi
 yang pertama adalah politik jabatan untuk mendapatkan kekuasaan dengan mengedepankan akhlak, untuk meraih dan mempertahankan
@@ -86,7 +86,7 @@ Tokoh tokoh pemikir Ilmu Politik dari kalangan teoris klasik, modern maupun kont
 ## Indonesia
 Beberapa tokoh pemikir dan penulis materi Ilmu Politik dan Hubungan Internasional dari Indonesia adalah: Miriam Budiharjo, Salim Said dan Ramlan Surbakti.
 ## Perilaku politik
-Perilaku politik atau (Inggris: Political behaviour ) adalah kegiatan yang berkenaan dengan proses pembuatan keputusan politik. Perilaku politik adalah salah unsur atau aspek perilaku secara umum, di samping perilaku politik, masih terdapat perilaku-perilaku lain seperti perilaku organisasi, perilaku Adat dan Budaya, perilaku konsumen/ekonomi, perilaku keagamaan dan lain sebagainya.
+Perilaku politik atau (Inggris: Political behaviour) adalah kegiatan yang berkenaan dengan proses pembuatan keputusan politik. Perilaku politik adalah salah unsur atau aspek perilaku secara umum, di samping perilaku politik, masih terdapat perilaku-perilaku lain seperti perilaku organisasi, perilaku Adat dan Budaya, perilaku konsumen/ekonomi, perilaku keagamaan dan lain sebagainya.
 Adapun contoh yang dimaksud dengan perilaku politik adalah:
 - Melakukan pemilihan untuk memilih wakil rakyat di legislatif
 - Mengikuti dan berhak menjadi insan politik yang mengikuti suatu partai politik atau parpol, mengikuti ormas atau organisasi masyarakat atau lsm lembaga swadaya masyarakat
@@ -97,6 +97,6 @@ Adapun contoh yang dimaksud dengan perilaku politik adalah:
 Perilaku berpartisipasi dalam kegiatan politik dipengaruhi oleh banyak faktor psikologis, yang terbagi menjadi tiga, yaitu:
 - Faktor sifat kepribadian (ekstraversi, keterbukaan, dan kehati-hatian),
 - Faktor sosio-kognitif, yang mencakup pengetahuan politik, pendidikan Partai Politik, keyakinan atau efikasi berpolitik, kreativitas, menjaga kepercayaan masyarakat terhadap pemerintah dan Partai Politik, peneladanan terhadap partisipasi politik orang yang di tua kan, sosialisasi politik yang daialami, jejaring sosial, media syiber yang dimiliki perasaan kewargaan, serta
-- Faktor-faktor psikodemografis (situasi masyarakat, eksistensi, pemberitaan media syiber.
+- Faktor-faktor psikodemografis situasi masyarakat, eksistensi, pemberitaan media syiber.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Politik

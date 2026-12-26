@@ -2,11 +2,11 @@
 title: Radja Nainggolan
 category: Tokoh Batak
 summary: Radja Nainggolan (lahir 4 Mei 1988) adalah pemain sepak bola profesional Belgia yang bermain sebagai gelandang tengah untuk klub Liga Challenger Pro Belgia Lokeren-Temse.
-tags: tokoh batak, tokoh batak toba, marga nainggolan, radja, nainggolan
+tags: tokoh batak toba, marga nainggolan, radja, nainggolan
 ---
 
 Radja Nainggolan (lahir 4 Mei 1988) adalah pemain sepak bola profesional Belgia yang bermain sebagai gelandang tengah untuk klub Liga Challenger Pro Belgia Lokeren-Temse.
-Dijuluki Il Ninja , dia menghabiskan hampir seluruh karier profesionalnya di Italia, mewakili Piacenza, Cagliari, AS Roma dan Inter Milan. Dia membuat 367 penampilan dan mencetak 48 gol di Serie A, dinobatkan sebagai empat kali berturut-turut dalam tim tahun ini.
+Dijuluki Il Ninja, dia menghabiskan hampir seluruh karier profesionalnya di Italia, mewakili Piacenza, Cagliari, AS Roma dan Inter Milan. Dia membuat 367 penampilan dan mencetak 48 gol di Serie A, dinobatkan sebagai empat kali berturut-turut dalam tim tahun ini.
 Bermain untuk tim nasional Belgia selama delapan tahun, Nainggolan bermain 30 kali untuk negaranya (mencetak enam gol) dan mewakilinya di Kejuaraan Eropa UEFA 2016.
 ## Kehidupan awal
 Nainggolan lahir di Antwerpen, putra dari Lizy Bogaerts, seorang Belgia etnis Flemish yang membesarkannya dengan tiga saudara tirinya dan saudara kembarnya, dan Marianus Nainggolan, seorang Indonesia berlatar belakang Batak Toba dan anggota Gereja Batak Kristen Protestan. Ia dibesarkan di Kiel, lingkungan kelas pekerja dan multikultural di kota tersebut. Ayahnya meninggalkan keluarga ketika Nainggolan masih kecil.

@@ -1,11 +1,11 @@
 ---
 title: Abjuration
 category: Latin legal terminology
-summary: Abjuration is the solemn repudiation, abandonment, or renunciation by or upon oath, often the renunciation of citizenship or some other right or privilege. The term comes from the Latin abjurare , "to forswear".
-tags: latin legal terminology, oaths, abjuration
+summary: Abjuration is the solemn repudiation, abandonment, or renunciation by or upon oath, often the renunciation of citizenship or some other right or privilege. The term comes from the Latin abjurare, "to forswear".
+tags: oaths, abjuration
 ---
 
-Abjuration is the solemn repudiation, abandonment, or renunciation by or upon oath, often the renunciation of citizenship or some other right or privilege. The term comes from the Latin abjurare , "to forswear".
+Abjuration is the solemn repudiation, abandonment, or renunciation by or upon oath, often the renunciation of citizenship or some other right or privilege. The term comes from the Latin abjurare, "to forswear".
 ## Abjuration of the realm
 Abjuration of the realm was a type of abjuration in ancient English law. The person taking the oath swore to leave the country directly and promptly, never to return to the kingdom unless by permission of the sovereign. This was often taken by fugitives who had taken sanctuary:
 ## English Commonwealth
@@ -19,6 +19,6 @@ In England (and after 1707 Great Britain) the Oath of Abjuration denied the roya
 ## Bilino Polje abjuration
 The Bilino Polje abjuration, also known as "Confessio Christianorum bosniensis", was an act of alleged heresy abjuration by clergy of the Bosnian Church in presence of the Bosnian ruler, Ban Kulin, and Giovanni da Casamari. It affirmed the primacy of the pope and related to errors of practice, stemming from ignorance, rather than heretical doctrines. It was signed by seven Bosnian priors, on 8 April 1203 at Bilino Polje field, near today town of Zenica, in Bosnia and Herzegovina. The same document was brought to Buda, in 30 April by Giovanni da Casamari, Ban Kulin and two abbots, where it was examined by Emeric, King of Hungary, and the high clergy.
 ## The Netherlands
-The ( ; ) of 26 July 1581 was the formal declaration of independence of much of the Low Countries from the Spanish king, Philip II. This oath was one of the most important events of the Eighty Years' War (Dutch Revolt).
+The of 26 July 1581 was the formal declaration of independence of much of the Low Countries from the Spanish king, Philip II. This oath was one of the most important events of the Eighty Years' War (Dutch Revolt).
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Abjuration

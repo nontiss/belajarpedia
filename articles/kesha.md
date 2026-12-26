@@ -1,11 +1,11 @@
 ---
 title: Kesha
 category: Penyanyi Amerika Serikat
-summary: Kesha Rose Sebert atau dikenal dengan Kesha ( ) ( ) adalah penyanyi dan penulis lagu Amerika Serikat. Ia menjadi terkenal saat menyanyikan lagu utamanya yang berjudul Tik Tok pada tahun 2009. Ia dilahirkan di Los Angeles.
-tags: penyanyi amerika serikat, artis rca records, kesha
+summary: Kesha Rose Sebert atau dikenal dengan Kesha adalah penyanyi dan penulis lagu Amerika Serikat. Ia menjadi terkenal saat menyanyikan lagu utamanya yang berjudul Tik Tok pada tahun 2009. Ia dilahirkan di Los Angeles.
+tags: artis rca records, kesha
 ---
 
-Kesha Rose Sebert atau dikenal dengan Kesha ( ) ( ) adalah penyanyi dan penulis lagu Amerika Serikat. Ia menjadi terkenal saat menyanyikan lagu utamanya yang berjudul Tik Tok pada tahun 2009. Ia dilahirkan di Los Angeles. Ia berkarier di dunia musik sejak tahun 2005.
+Kesha Rose Sebert atau dikenal dengan Kesha adalah penyanyi dan penulis lagu Amerika Serikat. Ia menjadi terkenal saat menyanyikan lagu utamanya yang berjudul Tik Tok pada tahun 2009. Ia dilahirkan di Los Angeles. Ia berkarier di dunia musik sejak tahun 2005.
 ## Biografi
 ## 1987-2004: Kehidupan awal
 Kesha Rose Sebert atau yang lebih dikenal dengan Ke$ha lahir pada 1 Maret 1987 di Los Angeles, California. Ibunya yang bernama Pebe Sebert adalah orang tua tunggal yang berprofesi sebagai penyanyi serta penulis lagu aliran country. Ketika masih kecil, ibu Ke$ha memiliki masalah finansial yang sangat serius, dan dia memutuskan untuk bekerja sambil mengasuh kakak laki-laki Ke$ha bernama Lagan dan Ke$ha yang pada saat itu masih bayi. Untuk makan sehari-hari saja mereka mengharapkan kupon gratis yang dibagikan oleh pemerintah setempat. Pada tahun 1991 keluarga Sebert memutuskan untuk pindah ke Nashville, Tennessee. Ibu Ke$ha memotivasi anak-anaknya untuk terjun ke dunia musik. Setiap pulang sekolah, Ke$ha diajarkan untuk menulis lagu oleh ibunya.

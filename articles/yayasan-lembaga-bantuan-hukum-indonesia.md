@@ -2,7 +2,7 @@
 title: Yayasan Lembaga Bantuan Hukum Indonesia
 category: Yayasan di Indonesia
 summary: Yayasan Lembaga Bantuan Hukum Indonesia (YLBHI) adalah sebuah organisasi yang bergerak dalam penyediaan bantuan hukum dan hak asasi manusia di Indonesia.
-tags: yayasan di indonesia, lembaga bantuan hukum yang berbasis di jakarta, yayasan, lembaga, bantuan
+tags: lembaga bantuan hukum yang berbasis di jakarta, yayasan, lembaga, bantuan
 ---
 
 Yayasan Lembaga Bantuan Hukum Indonesia (YLBHI) adalah sebuah organisasi yang bergerak dalam penyediaan bantuan hukum dan hak asasi manusia di Indonesia.

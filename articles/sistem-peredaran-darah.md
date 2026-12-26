@@ -1,11 +1,11 @@
 ---
 title: Sistem peredaran darah
 category: Sistem kardiovaskular
-summary: Sistem peredaran darah , sistem kardiovaskular atau sistem sirkulasi adalah suatu sistem organ yang berfungsi memindahkan zat dan nutrisi dari sel. Sistem ini juga membantu stabilisasi suhu dan pH tubuh (bagian dari homeostasis).
-tags: sistem kardiovaskular, sistem organ, 1000 artikel penting wikipedia, sistem, peredaran
+summary: Sistem peredaran darah, sistem kardiovaskular atau sistem sirkulasi adalah suatu sistem organ yang berfungsi memindahkan zat dan nutrisi dari sel. Sistem ini juga membantu stabilisasi suhu dan pH tubuh (bagian dari homeostasis).
+tags: sistem organ, sistem, peredaran
 ---
 
-Sistem peredaran darah , sistem kardiovaskular atau sistem sirkulasi adalah suatu sistem organ yang berfungsi memindahkan zat dan nutrisi dari sel. Sistem ini juga membantu stabilisasi suhu dan pH tubuh (bagian dari homeostasis).
+Sistem peredaran darah, sistem kardiovaskular atau sistem sirkulasi adalah suatu sistem organ yang berfungsi memindahkan zat dan nutrisi dari sel. Sistem ini juga membantu stabilisasi suhu dan pH tubuh (bagian dari homeostasis).
 Ada dua jenis sistem peredaran darah: sistem peredaran darah terbuka, dan sistem peredaran darah tertutup. sistem peredaran darah, yang merupakan juga bagian dari kinerja jantung dan jaringan pembuluh darah (sistem kardiovaskuler) dibentuk.
 Sistem ini menjamin kelangsungan hidup organisme, didukung oleh metabolisme setiap sel dalam tubuh dan mempertahankan sifat kimia dan fisiologis cairan tubuh.
 - Pertama, darah mengangkut oksigen dari paru-paru ke sel dan karbon dioksida dalam arah yang berlawanan (lihat respirasi).

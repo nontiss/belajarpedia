@@ -2,7 +2,7 @@
 title: Anak sungai
 category: Geomorfologi
 summary: Anak sungai atau saka adalah aliran air yang berasal dari wilayah tertentu dan mengalir menuju sungai utama atau sungai induk yang lebih besar.
-tags: geomorfologi, hidrogeologi, daerah aliran sungai, sungai
+tags: hidrogeologi, daerah aliran sungai, sungai
 ---
 
 Anak sungai atau saka adalah aliran air yang berasal dari wilayah tertentu dan mengalir menuju sungai utama atau sungai induk yang lebih besar. Mereka biasanya memiliki sumber air seperti mata air, salju yang mencair, atau hujan yang terkumpul di dataran tinggi atau pegunungan. Seiring dengan mengalirnya air, anak sungai biasanya bergabung dengan sungai utama, menambah volume air yang mengalir di dalamnya dan berkontribusi pada pasokan air keseluruhan sistem sungai.

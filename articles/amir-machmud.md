@@ -1,11 +1,11 @@
 ---
 title: Amir Machmud
 category: Tokoh militer Indonesia
-summary: Amir Machmud ( ) adalah seorang perwira militer yang menjadi Jenderal Purnawirawan Indonesia dan telah menjadi Ketua MPR RI ke-6, Ketua DPR RI ke-9, serta saksi mata penandatanganan dokumen Supersemar yang menyerahkan kekuasaan dari Preside
-tags: tokoh militer indonesia, tokoh tni, tokoh tentara nasional indonesia angkatan darat, machmud
+summary: Amir Machmud adalah seorang perwira militer yang menjadi Jenderal Purnawirawan Indonesia dan telah menjadi Ketua MPR RI ke-6, Ketua DPR RI ke-9, serta saksi mata penandatanganan dokumen Supersemar yang menyerahkan kekuasaan dari Preside
+tags: tokoh tni, tokoh tentara nasional indonesia angkatan darat, machmud
 ---
 
-Amir Machmud ( ) adalah seorang perwira militer yang menjadi Jenderal Purnawirawan Indonesia dan telah menjadi Ketua MPR RI ke-6, Ketua DPR RI ke-9, serta saksi mata penandatanganan dokumen Supersemar yang menyerahkan kekuasaan dari Presiden Soekarno kepada Jenderal Soeharto.
+Amir Machmud adalah seorang perwira militer yang menjadi Jenderal Purnawirawan Indonesia dan telah menjadi Ketua MPR RI ke-6, Ketua DPR RI ke-9, serta saksi mata penandatanganan dokumen Supersemar yang menyerahkan kekuasaan dari Presiden Soekarno kepada Jenderal Soeharto.
 ## Awal kehidupan
 Amir Machmud lahir pada 21 Februari 1923 di Cimahi, Jawa Barat. Ia adalah anak kedua dari lima bersaudara dan ayahnya bekerja untuk sebuah perusahaan publik di bawah Pemerintah Kolonial Belanda.
 Setelah menyelesaikan pendidikannya pada tahun 1940, Amir Machmud mulai memikirkan karier yang ia akan lakukan. Pada tahun 1941 ia mengambil kursus topografi, meskipun tidak pernah datang untuk itu.

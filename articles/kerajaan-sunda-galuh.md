@@ -1,11 +1,11 @@
 ---
 title: Kerajaan Sunda Galuh
 category: Kerajaan Sunda Galuh
-summary: Kerajaan Pasundan ; adalah suatu kerajaan yang merupakan penyatuan dua kerajaan besar di Tanah Sunda yang saling terkait erat, yaitu kerajaan Pajajaran dan kerajaan Galuh /Kandiawan yang dipimpin Raja Sri wrentikandayun yang diutus kakeknya
-tags: kerajaan sunda galuh, kerajaan sunda, naskah wangsakerta, kerajaan, sunda
+summary: Kerajaan Pasundan; adalah suatu kerajaan yang merupakan penyatuan dua kerajaan besar di Tanah Sunda yang saling terkait erat, yaitu kerajaan Pajajaran dan kerajaan Galuh /Kandiawan yang dipimpin Raja Sri wrentikandayun yang diutus kakeknya
+tags: kerajaan sunda, naskah wangsakerta, kerajaan, sunda
 ---
 
-Kerajaan Pasundan ; adalah suatu kerajaan yang merupakan penyatuan dua kerajaan besar di Tanah Sunda yang saling terkait erat, yaitu kerajaan Pajajaran dan kerajaan Galuh /Kandiawan yang dipimpin Raja Sri wrentikandayun yang diutus kakeknya untuk memimpin wilayah pasundan,beliau merupakan cucu raja medangkamulan saat berpusat di Kediri . Kedua kerajaan tersebut merupakan pecahan dari kerajaan Tarumanagara. Berdasarkan peninggalan sejarah seperti prasasti dan naskah kuno, ibu kota Kerajaan Sunda berada di daerah yang sekarang menjadi kota Bogor, sedangkan ibu kota Kerajaan Galuh adalah kota Kawali di Kabupaten Ciamis.
+Kerajaan Pasundan; adalah suatu kerajaan yang merupakan penyatuan dua kerajaan besar di Tanah Sunda yang saling terkait erat, yaitu kerajaan Pajajaran dan kerajaan Galuh /Kandiawan yang dipimpin Raja Sri wrentikandayun yang diutus kakeknya untuk memimpin wilayah pasundan,beliau merupakan cucu raja medangkamulan saat berpusat di Kediri. Kedua kerajaan tersebut merupakan pecahan dari kerajaan Tarumanagara. Berdasarkan peninggalan sejarah seperti prasasti dan naskah kuno, ibu kota Kerajaan Sunda berada di daerah yang sekarang menjadi kota Bogor, sedangkan ibu kota Kerajaan Galuh adalah kota Kawali di Kabupaten Ciamis.
 ## Nama kerajaan
 Banyak sumber peninggalan sejarah yang menyebut perpaduan kedua kerajaan ini dengan nama Kerajaan Sunda saja. Perjalanan pertama Prabu Jaya Pakuan (Bujangga Manik) mengelilingi pulau Jawa dilukiskan sebagai berikut:
 - Sadatang ka tungtung Sunda
@@ -36,7 +36,7 @@ Telah diungkapkan di awal bahwa nama Sunda sebagai kerajaan tersurat pula dalam 
 - gaway tepek i purwa sanghyang tapak ginaway denira shri jayabhupati prahajyan sunda. mwang tan hanani baryya baryya shila. irikang lwah tan pangalapa ikan sesini lwah. Makahingan sanghyang tapak wates kapujan i hulu, i sor makahingan ia sanghyang tapak wates kapujan i wungkalagong kalih matangyan pinagawayaken pra-sasti pagepageh. mangmang sapatha.
 - D 97:
 - sumpah denira prahajyan sunda. lwirnya nihan.
-Terjemahan isi prasasti , adalah sebagai berikut:
+Terjemahan isi prasasti, adalah sebagai berikut:
 - Selamat. Dalam tahun Saka 952 bulan Kartika tanggal 12 bagian terang, hari Hariang, Kaliwon, Ahad, Wuku Tambir. Inilah saat Raja Sunda Maharaja Sri Jayabupati Jayamanahen Wisnumurti Samarawijaya Sakalabuwanamandaleswaranindita Haro Gowardhana Wikramottunggadewa, membuat tanda di sebelah timur Sanghiyang Tapak. Dibuat oleh Sri Jayabupati Raja Sunda. Dan jangan ada yang melanggar ketentuan ini. Di sungai ini jangan (ada yang) menangkap ikan di sebelah sini sungai dalam batas daerah pemujaan Sanghyang Tapak sebelah hulu. Di sebelah hilir dalam batas daerah pemujaan Sanghyang Tapak pada dua batang pohon besar. Maka dibuatlah prasasti (maklumat) yang dikukuhkan dengan Sumpah.
 Sumpah yang diucapkan oleh Raja Sunda lengkapnya tertera pada prasasti keempat (D 98). Terdiri dari 20 baris, intinya menyeru semua kekuatan gaib di dunia dan disurga agar ikut melindungi keputusan raja. Siapapun yang menyalahi ketentuan tersebut diserahkan penghukumannya kepada semua kekuatan itu agar dibinasakan dengan mengisap otaknya, menghirup darahnya, memberantakkan ususnya dan membelah dadanya. Sumpah itu ditutup dengan kalimat seruan, I wruhhanta kamung hyang kabeh (ketahuilah olehmu parahiyang semuanya).
 ## Tanggal prasasti
@@ -73,16 +73,16 @@ Perang besar sesama keturunan Wretikandayun itu akhirnya bisa dilerai oleh Raja 
 Untuk memperteguh perjanjian, Manarah dan Banga dijodohkan dengan kedua cicit Demunawan. Manarah sebagai penguasa Galuh bergelar Prabu Jayaprakosa Mandaleswara Salakabuana memperistri Kancanawangi. Banga sebagai Raja Sunda bergelar Prabu Kretabuana Yasawiguna Aji Mulya dan berjodoh dengan Kancanasari, adik Kancanawangi.
 ## Keturunan Sunda dan Galuh selanjutnya
 Naskah tua dari kabuyutan Ciburuy, Bayongbong, Garut, yang ditulis pada abad ke-13 atau ke-14 memberitakan bahwa Rakeyan Banga pernah membangun parit Pakuan. Hal ini dilakukannya sebagai persiapan untuk mengukuhkan diri sebagai raja yang merdeka. Ia berjuang 20 tahun sebelum berhasil menjadi penguasa yang diakui di sebelah barat Citarum dan lepas dari kedudukan sebagai raja bawahan Galuh. Ia memerintah 27 tahun lamanya (739-766).
-Manarah, dengan gelar Prabu Suratama atau Prabu Jayaprakosa Mandaleswara Salakabuwana, dikaruniai umur panjang dan memerintah di Galuh antara tahun 739-783. Dalam tahun 783 ia melakukan manurajasuniya , yaitu mengundurkan diri dari takhta kerajaan untuk melakukan tapa sampai akhir hayat. Ia baru wafat tahun 798 dalam usia 80 tahun.
-Dalam naskah-naskah babad, posisi Manarah dan Banga ini sering dikacaukan. Tidak saja dalam hal usia, di mana Banga dianggap lebih tua, tetapi juga dalam penempatan mereka sebagai raja. Dalam naskah-naskah tua, silsilah raja-raja Pakuan selalu dimulai dengan tokoh Banga. Kekacauan silsilah dan penempatan posisi itu mulai tampak dalam naskah Carita Waruga Guru , yang ditulis pada pertengahan abad ke-18. Kekeliruan paling menyolok dalam babad ialah kisah Banga yang dianggap sebagai pendiri kerajaan Majapahit. Padahal, Majapahit baru didirikan Raden Wijaya dalam tahun 1293, 527 tahun setelah Banga wafat.
+Manarah, dengan gelar Prabu Suratama atau Prabu Jayaprakosa Mandaleswara Salakabuwana, dikaruniai umur panjang dan memerintah di Galuh antara tahun 739-783. Dalam tahun 783 ia melakukan manurajasuniya, yaitu mengundurkan diri dari takhta kerajaan untuk melakukan tapa sampai akhir hayat. Ia baru wafat tahun 798 dalam usia 80 tahun.
+Dalam naskah-naskah babad, posisi Manarah dan Banga ini sering dikacaukan. Tidak saja dalam hal usia, di mana Banga dianggap lebih tua, tetapi juga dalam penempatan mereka sebagai raja. Dalam naskah-naskah tua, silsilah raja-raja Pakuan selalu dimulai dengan tokoh Banga. Kekacauan silsilah dan penempatan posisi itu mulai tampak dalam naskah Carita Waruga Guru, yang ditulis pada pertengahan abad ke-18. Kekeliruan paling menyolok dalam babad ialah kisah Banga yang dianggap sebagai pendiri kerajaan Majapahit. Padahal, Majapahit baru didirikan Raden Wijaya dalam tahun 1293, 527 tahun setelah Banga wafat.
 Keturunan Manarah putus hanya sampai cicitnya yang bernama Prabulinggabumi (813 - 852). Takhta Galuh diserahkan kepada suami adiknya yaitu Rakeyan Wuwus alias Prabu Gajah Kulon (819 - 891), cicit Banga yang menjadi Raja Sunda ke-8 (dihitung dari Tarusbawa). Sejak tahun 852, kedua kerajaan pecahan Tarumanagara itu diperintah oleh keturunan Banga; sebagai akibat perkawinan di antara para kerabat keraton Sunda, Galuh, dan Kuningan (Saunggalah).
 ## Hubungan Sunda Galuh dan Sriwijaya
 Sri Jayabupati yang prasastinya telah dibicarakan di muka adalah Raja Sunda yang ke-20. Ia putra Sanghiyang Ageng (1019 - 1030 M). Ibunya seorang puteri Sriwijaya dan masih kerabat dekat Raja Wurawuri. Adapun permaisuri Sri Jayabupati adalah puteri dari Dharmawangsa, raja Kerajaan Medang, dan adik Dewi Laksmi isteri Airlangga. Karena pernikahan tersebut Jayabupati mendapat anugerah gelar dari mertuanya, Dharmawangsa. Gelar itulah yang dicantumkannya dalam prasasti Cibadak.
 Raja Sri Jayabupati pernah mengalami peristiwa tragis. Dalam kedudukannya sebagai Putera Mahkota Sunda keturunan Sriwijaya dan menantu Dharmawangsa, ia harus menyaksikan permusuhan yang makin menjadi-jadi antara Sriwijaya dengan mertuanya, Dharmawangsa. Pada puncak krisis ia hanya menjadi penonton dan terpaksa tinggal diam dalam kekecewaan karena harus "menyaksikan" Dharmawangsa diserang dan dibinasakan oleh Raja Wurawuri atas dukungan Sriwijaya. Ia diberi tahu akan terjadinya serbuan itu oleh pihak Sriwijaya, akan tetapi ia dan ayahnya diancam agar bersikap netral dalam hal ini. Serangan Wurawuri yang dalam Prasasti Calcutta (disimpan di sana) disebut pralaya itu terjadi pada tahun 1019 M.
 ## Hubungan dengan berdirinya Majapahit
-Prabu Guru Darmasiksa Prabu Sanghyang Wisnu memiliki putra mahkota Rakeyan Jayadarma, dan berkedudukan di Pakuan. Menurut Pustaka Rajya Rajya i Bhumi Nusantara parwa II sarga 3 , Rakeyan Jayadarma adalah menantu Mahisa Campaka di Jawa Timur, karena ia berjodoh dengan putrinya bernama Dyah Lembu Tal. Mahisa Campaka adalah anak dari Mahisa Wong Ateleng, yang merupakan anak dari Ken Angrok dan Ken Dedes dari Kerajaan Singhasari.
+Prabu Guru Darmasiksa Prabu Sanghyang Wisnu memiliki putra mahkota Rakeyan Jayadarma, dan berkedudukan di Pakuan. Menurut Pustaka Rajya Rajya i Bhumi Nusantara parwa II sarga 3, Rakeyan Jayadarma adalah menantu Mahisa Campaka di Jawa Timur, karena ia berjodoh dengan putrinya bernama Dyah Lembu Tal. Mahisa Campaka adalah anak dari Mahisa Wong Ateleng, yang merupakan anak dari Ken Angrok dan Ken Dedes dari Kerajaan Singhasari.
 Rakeyan Jayadarma dan Dyah Lembu Tal berputera Sang Nararya Sanggramawijaya, atau lebih dikenal dengan nama Raden Wijaya yang dikatakan terlahir di Pakuan. Dengan kata lain, Raden Wijaya adalah turunan ke-4 dari Ken Angrok dan Ken Dedes. Karena Jayadarma wafat dalam usia muda, Lembu Tal tidak bersedia tinggal lebih lama di Pakuan. Akhirnya, Raden Wijaya dan ibunya kembali ke Jawa Timur, tetapi kisah ini tidak sesuai prasasti yang ada di jawa timur.
-Dalam Babad Tanah Jawi Raden Wijaya disebut pula Jaka Susuruh dari Pasundan . Sebagai keturunan Jayadarma, ia adalah penerus takhta Kerajaan Sunda-Galuh yang sah, yaitu apabila Prabu Guru Darmasiksa Prabu Sanghyang Wisnu mangkat. Kematian Jayadarma mengosongkan kedudukan putera mahkota, karena Raden Wijaya berada di Jawa Timur dan kemudian menjadi pendiri sekaligus raja pertama Kerajaan Majapahit.
+Dalam Babad Tanah Jawi Raden Wijaya disebut pula Jaka Susuruh dari Pasundan. Sebagai keturunan Jayadarma, ia adalah penerus takhta Kerajaan Sunda-Galuh yang sah, yaitu apabila Prabu Guru Darmasiksa Prabu Sanghyang Wisnu mangkat. Kematian Jayadarma mengosongkan kedudukan putera mahkota, karena Raden Wijaya berada di Jawa Timur dan kemudian menjadi pendiri sekaligus raja pertama Kerajaan Majapahit.
 ## Daftar raja-raja Sunda Galuh
 ## Raja-raja Sunda sampai Sri Jayabupati
 Di bawah ini adalah urutan raja-raja Sunda sampai Sri Jayabupati, yang berjumlah 20 orang:
@@ -95,38 +95,38 @@ Di bawah ini adalah urutan raja-raja Sunda-Galuh setelah Sri Jayabupati, yang be
 ## Penyatuan kembali Sunda-Galuh
 Saat Wastu Kancana wafat, kerajaan sempat kembali terpecah dua dalam pemerintahan anak-anaknya, yaitu Susuktunggal yang berkuasa di Pakuan (Sunda) dan Dewa Niskala yang berkuasa di Kawali (Galuh). Sri Baduga Maharaja (1482-1521) yang merupakan anak Dewa Niskala sekaligus menantu Susuktunggal menyatukan kembali Kerajaan Sunda dan Kerajaan Galuh atau sering disebut sebagai Kerajaan Padjadjaran
 ## Bacaan lanjut
-- Ayatrohaedi . 2005. Sundakala: Cuplikan Sejarah Sunda Berdasarkan Naskah-naskah "Panitia Wangsakerta" Cirebon . Pustaka Jaya, Jakarta. ISBN 979-419-330-5
-- Saleh Danasasmita . 2003. Nyukcruk Sajarah Pakuan Pajajaran jeung Prabu Siliwangi . Kiblat Buku Utama, Bandung. ISBN
-- Yoseph Iskandar . 1997. Sejarah Jawa Barat: Yuganing Rajakawasa . Geger Sunten, Bandung.
+- Ayatrohaedi. 2005. Sundakala: Cuplikan Sejarah Sunda Berdasarkan Naskah-naskah "Panitia Wangsakerta" Cirebon. Pustaka Jaya, Jakarta. ISBN 979-419-330-5
+- Saleh Danasasmita. 2003. Nyukcruk Sajarah Pakuan Pajajaran jeung Prabu Siliwangi. Kiblat Buku Utama, Bandung. ISBN
+- Yoseph Iskandar. 1997. Sejarah Jawa Barat: Yuganing Rajakawasa. Geger Sunten, Bandung.
 - Darsa, Undang A. 2004. “Kropak 406; Carita Parahyangan dan Fragmen Carita Parahyangan“, Makalah disampaikan dalam Kegiatan Bedah Naskah Kuno yang diselenggarakan oleh Balai Pengelolaan Museum Negeri Sri Baduga. Bandung-Jatinangor: Fakultas Sastra Universitas Padjadjaran: hlm. 1 – 23.
 - Ekadjati, Edi S. 1995. Sunda, Nusantara, dan Indonesia; Suatu Tinjauan Sejarah. Pidato Pengukuhan Jabatan Guru Besar dalam Ilmu Sejarah Fakultas Sastra Universitas Padjadjaran pada Hari Sabtu, 16 Desember 1995. Bandung: Universitas Padjadjaran.
 - Ekadjati, Edi S. 1981. Historiografi Priangan. Bandung: Lembaga Kebudayaan Universitas Padjadjaran.
 - Ekadjati, Edi S. (Koordinator). 1993. Sejarah Pemerintahan di Jawa Barat. Bandung: Pemerintah Provinsi Daerah Tingkat I Jawa Barat.
 - Raffles, Thomas Stamford. 1817. The History of Java, 2 vol. London: Block Parbury and Allen and John Murry.
 - Raffles, Thomas Stamford. 2008. The History of Java (Terjemahan Eko Prasetaningrum, Nuryati Agustin, dan Idda Qoryati Mahbubah). Yogyakarta: Narasi.
-- Z., Mumuh Muhsin. Sunda, Priangan, dan Jawa Barat . Makalah disampaikan dalam Diskusi Hari Jadi Jawa Barat , diselenggarakan oleh Harian Umum Pikiran Rakyat Bekerja Sama dengan Dinas Pariwisata dan Kebudayaan Jawa Barat pada Selasa, 3 November 2009 di Aula Redaksi HU Pikiran Rakyat.
+- Z., Mumuh Muhsin. Sunda, Priangan, dan Jawa Barat. Makalah disampaikan dalam Diskusi Hari Jadi Jawa Barat, diselenggarakan oleh Harian Umum Pikiran Rakyat Bekerja Sama dengan Dinas Pariwisata dan Kebudayaan Jawa Barat pada Selasa, 3 November 2009 di Aula Redaksi HU Pikiran Rakyat.
 - Uka Tjandrasasmita. (2009). Arkeologi Islam Nusantara. Kepustakaan Populer Gramedia.
-- E. Rokajat Asura. (September 2011). Harisbaya bersuami 2 raja - Kemelut cinta di antara dua kerajaan Sumedang Larang dan Cirebon . Penerbit Edelweiss.
+- E. Rokajat Asura. (September 2011). Harisbaya bersuami 2 raja - Kemelut cinta di antara dua kerajaan Sumedang Larang dan Cirebon. Penerbit Edelweiss.
 - Atja, Drs. (1970). Ratu Pakuan. Lembaga Bahasa dan Sedjarah Unpad. Bandung.
 - Atmamihardja, Mamun, Drs. Raden. (1958). Sadjarah Sunda. Bandung. Ganaco Nv.
-- Joedawikarta (1933). Sadjarah Soekapoera, Parakan Moencang sareng Gadjah. Pengharepan . Bandoeng,
-- Lubis, Nina Herlina., Dr. MSi, dkk. (2003). Sejarah Tatar Sunda jilid I dan II . CV. Satya Historica. Bandung.
-- Herman Soemantri Emuch. (1979). Sajarah Sukapura, sebuah telaah filologis . Universitas Indonesia. Jakarta.
+- Joedawikarta (1933). Sadjarah Soekapoera, Parakan Moencang sareng Gadjah. Pengharepan. Bandoeng,
+- Lubis, Nina Herlina., Dr. MSi, dkk. (2003). Sejarah Tatar Sunda jilid I dan II. CV. Satya Historica. Bandung.
+- Herman Soemantri Emuch. (1979). Sajarah Sukapura, sebuah telaah filologis. Universitas Indonesia. Jakarta.
 - Zamhir, Drs. (1996). Mengenal Museum Prabu Geusan Ulun serta Riwayat Leluhur Sumedang. Yayasan Pangeran Sumedang. Sumedang.
 - Sukardja, Djadja. (2003). Kanjeng Prebu R.A.A. Kusumadiningrat Bupati Galuh Ciamis th. 1839 s / d 1886. Sanggar SGB. Ciamis.
 - Sulendraningrat P.S. (1975). Sejarah Cirebon dan Silsilah Sunan Gunung Jati Maulana Syarif Hidayatullah. Lembaga Kebudayaan Wilayah III Cirebon. Cirebon.
-- Sunardjo, Unang, R. H., Drs. (1983). Kerajaan Carbon 1479-1809 . PT. Tarsito. Bandung.
-- Suparman, Tjetje, R. H., (1981). Sajarah Sukapura . Bandung
+- Sunardjo, Unang, R. H., Drs. (1983). Kerajaan Carbon 1479-1809. PT. Tarsito. Bandung.
+- Suparman, Tjetje, R. H., (1981). Sajarah Sukapura. Bandung
 - Surianingrat, Bayu., Drs. (1983). Sajarah Kabupatian I Bhumi Sumedang 1550-1950. CV.Rapico. Bandung.
-- Soekardi, Yuliadi. (2004). Kian Santang . CV Pustaka Setia.
-- Soekardi, Yuliadi. (2004). Prabu Siliwangi . CV Pustaka Setia.
-- Tjangker Soedradjat, Ade. (1996). Silsilah Wargi Pangeran Sumedang Turunan Pangeran Santri alias Pangeran Koesoemadinata I Penguasa Sumedang Larang 1530-1578 . Yayasan Pangeran Sumedang. Sumedang.
-- Widjajakusuma, Djenal Asikin., Raden Dr. (1960). Babad Pasundan, Riwajat Kamerdikaan Bangsa Sunda Saruntagna Karadjaan Pdjadjaran Dina Taun 1580 . Kujang. Bandung.
+- Soekardi, Yuliadi. (2004). Kian Santang. CV Pustaka Setia.
+- Soekardi, Yuliadi. (2004). Prabu Siliwangi. CV Pustaka Setia.
+- Tjangker Soedradjat, Ade. (1996). Silsilah Wargi Pangeran Sumedang Turunan Pangeran Santri alias Pangeran Koesoemadinata I Penguasa Sumedang Larang 1530-1578. Yayasan Pangeran Sumedang. Sumedang.
+- Widjajakusuma, Djenal Asikin., Raden Dr. (1960). Babad Pasundan, Riwajat Kamerdikaan Bangsa Sunda Saruntagna Karadjaan Pdjadjaran Dina Taun 1580. Kujang. Bandung.
 - Winarno, F. G. (1990). Bogor Hari Esok Masa Lampau. PT. Bina Hati. Bogor.
 - Olthof, W.L. (cetakan IV 2008). Babad Tanah Jawi - mulai dari Nabi Adam sampai tahun 1647. PT. Buku Kita. Yogyakarta Bagikan.
 - A. Sobana Hardjasaputra, H.D. Bastaman, Edi S. Ekadjati, Ajip Rosidi, Wim van Zanten, Undang A. Darsa. (2004). Bupati di Priangan dan Kajian Lainnya Mengenai Budaya Sunda. Pusat Studi Sunda.
 - A. Sobana Hardjasaputra (Ed.). (2008). Sejarah Purwakarta.
-- Nina H. Lubis, Kunto Sofianto, Taufik Abdullah (pengantar), Ietje Marlina, A. Sobana Hardjasaputra, Reiza D. Dienaputra, Mumuh Muhsin Z. (2000). Sejarah Kota-kota Lama di di Jawa Barat . Alqaprint. ISBN 979-95652-4-3.
+- Nina H. Lubis, Kunto Sofianto, Taufik Abdullah (pengantar), Ietje Marlina, A. Sobana Hardjasaputra, Reiza D. Dienaputra, Mumuh Muhsin Z. (2000). Sejarah Kota-kota Lama di di Jawa Barat. Alqaprint. ISBN 979-95652-4-3.
 ## Catatan kaki
 ## Lini masa kerajaan-kerajaan Sunda
 en:United Kingdom of Sunda and Galuh

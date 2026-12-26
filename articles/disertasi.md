@@ -2,7 +2,7 @@
 title: Disertasi
 category: Pendidikan
 summary: Disertasi adalah paparan diskusi yang menyertai sebuah pendapat atau argumen. Pendapat atau argumen itu sendiri disebut sebagai tesis.
-tags: pendidikan, perguruan tinggi, penelitian, disertasi
+tags: perguruan tinggi, penelitian, disertasi
 ---
 
 Disertasi adalah paparan diskusi yang menyertai sebuah pendapat atau argumen. Pendapat atau argumen itu sendiri disebut sebagai tesis. Umumnya, istilah disertasi dan tesis ini dipakai untuk mengacu pada pemaparan diskusi yang bersifat skolar atau akademis. Beberapa perguruan tinggi menggunakan istilah disertasi spesifik untuk tesis akademik dalam jenjang doktoral.

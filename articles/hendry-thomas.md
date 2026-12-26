@@ -1,11 +1,11 @@
 ---
 title: Hendry Thomas
 category: Pemain sepak bola Honduras
-summary: Hendry Bernardo Thomas Suazo ( ) adalah seorang mantan pemain sepak bola profesional asal Honduras yang bermain pada posisi gelandang bertahan.
-tags: pemain sepak bola honduras, pemain piala dunia fifa 2010, pemain wigan athletic f.c., hendry, thomas
+summary: Hendry Bernardo Thomas Suazo adalah seorang mantan pemain sepak bola profesional asal Honduras yang bermain pada posisi gelandang bertahan.
+tags: pemain piala dunia fifa 2010, pemain wigan athletic f.c., hendry, thomas
 ---
 
-Hendry Bernardo Thomas Suazo ( ) adalah seorang mantan pemain sepak bola profesional asal Honduras yang bermain pada posisi gelandang bertahan.
+Hendry Bernardo Thomas Suazo adalah seorang mantan pemain sepak bola profesional asal Honduras yang bermain pada posisi gelandang bertahan.
 ## Karier klub
 ## Olimpia
 Thomas melakukan debut bersama Olimpia pada 26 September 2001 melawan Real Comayagua ketika baru berusia 16 tahun. Dia kemudian terus bermain untuk Olimpia yang berbasis di Tegucigalpa di Liga Nasional Honduras. Thomas mencetak gol ke-2.000 Olimpia sepanjang sejarah klub. Selama memperkuat Olimpia, Thomas berhasil membantu klub meraih lima gelar juara Liga Nasional Honduras.

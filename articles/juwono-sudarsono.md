@@ -1,11 +1,11 @@
 ---
 title: Juwono Sudarsono
 category: Ilmuwan hubungan internasional
-summary: Juwono Sudarsono ( ) adalah seorang politikus, diplomat, dan akademisi Indonesia yang pernah menjabat sebagai Menteri Pertahanan sejak 1999 hingga 2000 dan 2004 hingga 2009.
-tags: ilmuwan hubungan internasional, ilmuwan politik indonesia, dosen universitas indonesia, juwono, sudarsono
+summary: Juwono Sudarsono adalah seorang politikus, diplomat, dan akademisi Indonesia yang pernah menjabat sebagai Menteri Pertahanan sejak 1999 hingga 2000 dan 2004 hingga 2009.
+tags: ilmuwan politik indonesia, dosen universitas indonesia, juwono, sudarsono
 ---
 
-Juwono Sudarsono ( ) adalah seorang politikus, diplomat, dan akademisi Indonesia yang pernah menjabat sebagai Menteri Pertahanan sejak 1999 hingga 2000 dan 2004 hingga 2009.
+Juwono Sudarsono adalah seorang politikus, diplomat, dan akademisi Indonesia yang pernah menjabat sebagai Menteri Pertahanan sejak 1999 hingga 2000 dan 2004 hingga 2009.
 ## Kehidupan awal
 Juwono lahir di Ciamis pada tanggal 5 Maret 1942 saat pendudukan Jepang di Hindia Belanda. Ia lahir dari ayahnya, Sudarsono Mangoenadikoesoemo, yang pernah menjabat Menteri Dalam Negeri pada Kabinet Sjahrir II dan ibunya Moespiah Soerawisastra.
 Ia memulai pendidikannya dari TK Perguruan Cikini Jakarta (1947–1948), Delhi Public School, New Delhi, India (1948–1953), dan SMP Negeri 1 Jakarta (1953–1956). Ia mendapatkan gelar Sarjana Publisistik dari Universitas Indonesia pada 1965, gelar M.A dari Universitas California, Berkeley pada 1978, dan gelar Ph.D. dari London School of Economics and Political Science pada 1975.

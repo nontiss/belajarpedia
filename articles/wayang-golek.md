@@ -1,11 +1,11 @@
 ---
 title: Wayang golek
 category: Budaya Sunda
-summary: Wayang golek (Bahasa Sunda: ; ) merupakan salah satu aliran dari kesenian wayang. Umumnya wayang ini dipentaskan di wilayah Parahyangan, Jawa Barat dengan menggunakan Bahasa Sunda.
-tags: budaya sunda, wayang kayu, kesenian sunda, wayang, golek
+summary: Wayang golek (Bahasa Sunda) merupakan salah satu aliran dari kesenian wayang. Umumnya wayang ini dipentaskan di wilayah Parahyangan, Jawa Barat dengan menggunakan Bahasa Sunda.
+tags: wayang kayu, kesenian sunda, wayang, golek
 ---
 
-Wayang golek (Bahasa Sunda: ; ) merupakan salah satu aliran dari kesenian wayang. Umumnya wayang ini dipentaskan di wilayah Parahyangan, Jawa Barat dengan menggunakan Bahasa Sunda. Dan Bahasa Jawa Di Jawa Tengah seperti di Surakarta Brebes dan Cilacap di Jawa Tengah. Lakon yang dimainkan dalam wayang Golek Purwa adalah kisah Mahabharata dan Ramayana. Aliran wayang golek ini diperkirakan mulai berkembang di Jawa Barat sejak abad ke-19. Sementara di Jawa Tengah di populerkan Kesultanan Demak, di Jawa Barat dipelopori oleh Bupati Bandung Wiranatakusumah III. Pagelarannya di waktu itu dikhususkan untuk kaum menak (bangsawan) sebelum akhirnya menyebar luas di kalangan masyarakat Sunda. Di Jawa Barat, selain dikenal wayang kulit, yang paling populer adalah Wayang golek . Istilah golek dapat merujuk kepada dua makna, sebagai kata kerja kata golek bermakna 'mencari', sebagai kata benda golek bermakna boneka kayu. Berkenaan dengan wayang golek, ada dua macam di antaranya wayang golek papak (cepak) dan wayang golek purwa yang ada di daerah Sunda. Kecuali wayang orang yang merupakan bentuk seni tari drama yang ditarikan manusia, kebanyakan bentuk kesenian wayang dimainkan oleh seorang dalang sebagai pemimpin pertunjukan yang sekaligus menyanyikan suluk, menyuarakan antawagu dan lain-lain.
+Wayang golek (Bahasa Sunda) merupakan salah satu aliran dari kesenian wayang. Umumnya wayang ini dipentaskan di wilayah Parahyangan, Jawa Barat dengan menggunakan Bahasa Sunda. Dan Bahasa Jawa Di Jawa Tengah seperti di Surakarta Brebes dan Cilacap di Jawa Tengah. Lakon yang dimainkan dalam wayang Golek Purwa adalah kisah Mahabharata dan Ramayana. Aliran wayang golek ini diperkirakan mulai berkembang di Jawa Barat sejak abad ke-19. Sementara di Jawa Tengah di populerkan Kesultanan Demak, di Jawa Barat dipelopori oleh Bupati Bandung Wiranatakusumah III. Pagelarannya di waktu itu dikhususkan untuk kaum menak (bangsawan) sebelum akhirnya menyebar luas di kalangan masyarakat Sunda. Di Jawa Barat, selain dikenal wayang kulit, yang paling populer adalah Wayang golek. Istilah golek dapat merujuk kepada dua makna, sebagai kata kerja kata golek bermakna 'mencari', sebagai kata benda golek bermakna boneka kayu. Berkenaan dengan wayang golek, ada dua macam di antaranya wayang golek papak (cepak) dan wayang golek purwa yang ada di daerah Sunda. Kecuali wayang orang yang merupakan bentuk seni tari drama yang ditarikan manusia, kebanyakan bentuk kesenian wayang dimainkan oleh seorang dalang sebagai pemimpin pertunjukan yang sekaligus menyanyikan suluk, menyuarakan antawagu dan lain-lain.
 ## Sejarah
 Kehadiran wayang golek tidak dapat dipisahkan dari keberadaan wayang kulit, penyebaran wayang di Jawa Barat dimulai pada masa pemerintahan Raden Patah dari Kerajaan Demak, kemudian disebarluaskan para Wali Songo. Termasuk Sunan Gunung Jati yang pada tahun 1568 memegang kendali pemerintahan di Kasultanan Cirebon. Ia memanfaatkan pergelaran wayang kulit sebagai media dakwah untuk
 penyebaran agama Islam.
@@ -46,7 +46,7 @@ Dari paparan diatas maka di tanah Parahyangan bermula muncul wayang-wayang klasi
 Wayang Golek Purwa, memainkan kisah Mahabharata dan Ramayana menggunakan campuran bahasa Jawa dan bahasa Sunda. Wayang golek pakuan, kisah yang ditampilkan adalah kisah-kisah legenda Priangan seperti Sangkuriang, Mundinglaya Dikusumah, Lutung Kasarung dan lain-lain.
 Nilai Budaya
 Wayang golek sebagai suatu kesenian tidak hanya mengandung nilai estetika semata, tetapi meliputi keseluruhan nilai-nilai yang terdapat dalam masyarakat pendukungnya. Nilai-nilai itu disosialisasikan oleh para seniman dan seniwati pedalangan yang mengemban kode etik pedalangan. Kode etik pedalangan tersebut dinamakan "Sapta Sila Kehormatan Seniman Seniwati Pedalangan Jawa Barat".
-Rumusan kode etik pedalangan tersebut merupakan hasil musyawarah para seniman seniwati pedalangan pada tanggal 28 Februari 1964 di Bandung. Isinya antara lain sebagai berikut :
+Rumusan kode etik pedalangan tersebut merupakan hasil musyawarah para seniman seniwati pedalangan pada tanggal 28 Februari 1964 di Bandung. Isinya antara lain sebagai berikut:
 Satu: Seniman dan seniwati pedalangan adalah seniman sejati sebab itu harus menjaga nilainya.
 Dua: Mendidik masyarakat. Itulah sebabnya diwajibkan memberi contoh, baik dalam bentuk ucapan maupun tingkah laku.
 Tiga: Juru penerang. Karena itu diwajibkan menyampaikan pesan-pesan atau membantu pemerintah serta menyebarkan segala cita-cita negara bangsanya kepada masyarakat.
@@ -95,6 +95,6 @@ Kini selain sebagai bentuk teater seni pertunjukan wayang, kerajinan wayang gole
 ## Hiburan
 Dalam dunia hiburan, wayang golek muncul dalam berbagai acara televisi. Salah satu acara yang populer menampilkan wayang golek, Bukan Sekadar Wayang di NET. yang ditayangkan sejak 2014 hingga sekarang. Pemerannya adalah Sule yang juga populer di acara Opera Van Java dan PAS Mantab. Dia juga sebagai pembawa acara Ini Talkshow di NET..
 ## Bacaan lanjutan
-- Ganjar Kurnia. 2003. Deskripsi kesenian Jawa Barat . Dinas Kebudayaan & Pariwisata Jawa Barat, Bandung.
+- Ganjar Kurnia. 2003. Deskripsi kesenian Jawa Barat. Dinas Kebudayaan & Pariwisata Jawa Barat, Bandung.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Wayang_golek

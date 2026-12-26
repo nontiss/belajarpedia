@@ -1,12 +1,12 @@
 ---
 title: Piala Dunia U-20 FIFA
 category: Piala Dunia U-20 FIFA
-summary: Piala Dunia U-20 FIFA , atau sebelum 2005 disebut Piala Dunia Pemuda FIFA adalah kejuaraan sepak bola resmi yang diadakan FIFA setiap dua tahun sekali.
-tags: piala dunia u-20 fifa, kompetisi fifa, piala, dunia
+summary: Piala Dunia U-20 FIFA, atau sebelum 2005 disebut Piala Dunia Pemuda FIFA adalah kejuaraan sepak bola resmi yang diadakan FIFA setiap dua tahun sekali.
+tags: kompetisi fifa, piala, dunia
 ---
 
-Piala Dunia U-20 FIFA , atau sebelum 2005 disebut Piala Dunia Pemuda FIFA adalah kejuaraan sepak bola resmi yang diadakan FIFA setiap dua tahun sekali. Kejuaraan ini diikuti oleh setiap negara yang mengirimkan tim nasional sepak bola di kelompok umur di bawah 20 tahun. Sebelum dapat mengikuti kejuaraan ini setiap negara akan mengikuti kualifikasi dari masing-masing konfederasi untuk dapat mengikuti Piala Dunia U-20 FIFA. Selama kejuaraan ini berlangsung telah banyak menghasilkan calon bintang pemain sepak bola masa depan persepak bolaan dunia.
-Kejuaraan sepak bola ini selalu dipantau oleh pemandu-pemandu bakat dari tim-tim sepak bola Eropa untuk mendapatkan pemain sepak bola bertalenta tinggi untuk memperkuat tim-tim Eropa. Selama kejuaraan ini berlangsung telah banyak menghasilkan bintang-bintang pemain sepak bola masa depan dalam persepak bolaan dunia. Piala Dunia U-20 FIFA sejak pertama digulirkan dan masih bernama Kejuaraan Dunia Remaja FIFA , telah diikuti 76 negara.
+Piala Dunia U-20 FIFA, atau sebelum 2005 disebut Piala Dunia Pemuda FIFA adalah kejuaraan sepak bola resmi yang diadakan FIFA setiap dua tahun sekali. Kejuaraan ini diikuti oleh setiap negara yang mengirimkan tim nasional sepak bola di kelompok umur di bawah 20 tahun. Sebelum dapat mengikuti kejuaraan ini setiap negara akan mengikuti kualifikasi dari masing-masing konfederasi untuk dapat mengikuti Piala Dunia U-20 FIFA. Selama kejuaraan ini berlangsung telah banyak menghasilkan calon bintang pemain sepak bola masa depan persepak bolaan dunia.
+Kejuaraan sepak bola ini selalu dipantau oleh pemandu-pemandu bakat dari tim-tim sepak bola Eropa untuk mendapatkan pemain sepak bola bertalenta tinggi untuk memperkuat tim-tim Eropa. Selama kejuaraan ini berlangsung telah banyak menghasilkan bintang-bintang pemain sepak bola masa depan dalam persepak bolaan dunia. Piala Dunia U-20 FIFA sejak pertama digulirkan dan masih bernama Kejuaraan Dunia Remaja FIFA, telah diikuti 76 negara.
 ## Hasil
 ## Ringkasan
 ## Hasil menurut negara

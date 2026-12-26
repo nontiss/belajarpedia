@@ -2,7 +2,7 @@
 title: Tofu (grup musik)
 category: Grup musik Indonesia
 summary: Tofu atau yang lebih dikenal dengan Tofu Reunion adalah grup vokal asal Indonesia yang dibentuk pada tahun 1999 ini yang kini beranggotakan empat orang terdiri dari Anton Budinugroho, Fla Priscilla, Joeniar Arief, dan Uya Kuya.
-tags: grup musik indonesia, grup musik dari jakarta, grup musik r&b indonesia, musik
+tags: grup musik dari jakarta, grup musik r&b indonesia, musik
 ---
 
 Tofu atau yang lebih dikenal dengan Tofu Reunion adalah grup vokal asal Indonesia yang dibentuk pada tahun 1999 ini yang kini beranggotakan empat orang terdiri dari Anton Budinugroho, Fla Priscilla, Joeniar Arief, dan Uya Kuya. Sepanjang kariernya, Tofu telah merilis sebanyak empat album, yakni tiga album studio dan satu album lainnya. serta menjadi penyiar radio Prambors.
@@ -11,7 +11,7 @@ Setelah Dua tahun absen dari dapur rekaman, Tofu akhirnya merilis album The Best
 Pada Agustus 2006, Tofu diundang tampil di Los Angeles, San Francisco, Washington DC, dan New York. Sebelumnya, pada tahun 2005, Tofu juga tampil di Osaka, Jepang. Pada tahun 2007 Tofu tampil di Singapore Mosaic Music Festival di Esplanade, Singapura. Pada tahun 2007 sebagai tahun terakhir bagi Tofu, karena grup musik ini bubar setelah berjalan selama 6 tahun oleh Iso Eddy Himawarso, selaku manager band Tofu. Pada tahun 2009. Tofu sempat ingin membuat album reuni, tetapi karena kesibukan personil masing - masing. Keinginan tersebut belum direalisasikan. Pada tahun 2016, Tofu kembali merencanakan reuni dengan formasi berempat, tetapi keinginan tersebut belum direalisasikan.
 ## Reuni kembali setelah 12 Tahun bubar
 Tofu memutuskan untuk reuni dengan formasi lengkap dinamakan Tofu Reunion setelah 12 tahun bubar, mereka kembali tampil bereempat untuk pertamakalinya dalam acara The 90's Festival, setelah mereka menyatakan bubar pada tahun 2007 lalu.
-Pada tahun 2023, Tofu merencanakan akan merilis singel dalam bentuk maxi singel, yang berjudul I Miss You , dan Selamat Ulang Tahun ini merupakan maxi singel mereka berkarya kembali setelah 16 tahun tidak mengeluarkan karya terbaru mereka, kali ini dengan formasi berempat. Pada tanggal 25 Agustus 2023, Tofu merilis album mini, yang berjudul The Reunion dalam bentuk maxi singel.
+Pada tahun 2023, Tofu merencanakan akan merilis singel dalam bentuk maxi singel, yang berjudul I Miss You, dan Selamat Ulang Tahun ini merupakan maxi singel mereka berkarya kembali setelah 16 tahun tidak mengeluarkan karya terbaru mereka, kali ini dengan formasi berempat. Pada tanggal 25 Agustus 2023, Tofu merilis album mini, yang berjudul The Reunion dalam bentuk maxi singel.
 ## Gaya musik
 Untuk gaya musiknya, Tofu lebih cenderung dengan warna musiknya yakni, R&B, Hiphop dan sedikit sentuhan Dansa dan elektronik era 80an - 90an sebagai gaya musiknya dari awal terbentuk, sebagian besar musiknya diproduseri oleh Iso Eddy Himawarso.
 

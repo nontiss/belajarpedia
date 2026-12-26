@@ -2,7 +2,7 @@
 title: Beton
 category: Beton
 summary: Dalam konstruksi, beton adalah bahan bangunan komposit yang terbuat dari kombinasi aggregat dan pengikat semen.
-tags: beton, teknik sipil, bahan bangunan
+tags: teknik sipil, bahan bangunan
 ---
 
 - Artikel ini mengenai bahan bangunan. Untuk istilah filosofi, lihat Konkrit (filosofi).

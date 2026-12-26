@@ -1,15 +1,15 @@
 ---
 title: Alabaster
 category: Alabaster
-summary: Alabaster is a soft rock used for carvings and as a source of plaster powder. Archaeologists, geologists, and the stone industry have different definitions for the word alabaster .
-tags: alabaster, calcium minerals, carbonate minerals
+summary: Alabaster is a soft rock used for carvings and as a source of plaster powder. Archaeologists, geologists, and the stone industry have different definitions for the word alabaster.
+tags: calcium minerals, carbonate minerals
 ---
 
-Alabaster is a soft rock used for carvings and as a source of plaster powder. Archaeologists, geologists, and the stone industry have different definitions for the word alabaster . In archaeology, the term alabaster includes objects and artifacts made from two different minerals: (i) the fine-grained, massive type of gypsum, and (ii) the fine-grained, banded type of calcite.
+Alabaster is a soft rock used for carvings and as a source of plaster powder. Archaeologists, geologists, and the stone industry have different definitions for the word alabaster. In archaeology, the term alabaster includes objects and artifacts made from two different minerals: (i) the fine-grained, massive type of gypsum, and (ii) the fine-grained, banded type of calcite.
 Chemically, gypsum is a hydrous sulfate of calcium, whereas calcite is a carbonate of calcium. Calcite alabaster also is known as onyx-marble, Egyptian alabaster, and Oriental alabaster, which terms usually describe either a compact, banded travertine stone
 ## Etymology
-The English word "alabaster" was borrowed from Old French , in turn derived from Latin , and that from Greek ( ) or ( ). The Greek words denoted a vase of alabaster.
-The name may be derived further from ancient Egyptian , which refers to vessels of the Egyptian goddess Bast. She was represented as a lioness and frequently depicted as such in figures placed atop these alabaster vessels. Ancient Roman authors Pliny the Elder and Ptolemy wrote that the stone used for ointment jars called alabastra came from a region of Egypt known as Alabastron or Alabastrites.
+The English word "alabaster" was borrowed from Old French, in turn derived from Latin, and that from Greek or. The Greek words denoted a vase of alabaster.
+The name may be derived further from ancient Egyptian, which refers to vessels of the Egyptian goddess Bast. She was represented as a lioness and frequently depicted as such in figures placed atop these alabaster vessels. Ancient Roman authors Pliny the Elder and Ptolemy wrote that the stone used for ointment jars called alabastra came from a region of Egypt known as Alabastron or Alabastrites.
 ## Properties and usability
 The purest alabaster is a snow-white material of fine uniform grain, but it often is associated with an oxide of iron, which produces brown clouding and veining in the stone. The coarser varieties of gypsum alabaster are converted by calcination into plaster of Paris, and are sometimes known as "plaster stone". The finer kinds of alabaster are employed largely as an ornamental stone, especially for ecclesiastical decoration and for the rails of staircases and halls.
 In contemporary applications, Egyptian calcite alabaster is still utilized by local artisans who employ traditional hand-carving methods. Due to its natural translucency, the stone is frequently shaped into decorative objects and lighting fixtures, such as lampshades and candle holders, allowing it to remain a relevant material in modern interior design.
@@ -40,7 +40,7 @@ Alabaster Caverns State Park, near Freedom, Oklahoma, is home to a natural gypsu
 ## Modern
 ## Mineralogy
 - – a mineral closely related to gypsum
-- – the main inorganic compound ( ) of gypsum
+- – the main inorganic compound of gypsum
 - – translucent sheets of marble or alabaster used during the Early Middle Ages for windows instead of glass
 ## Window and roof panels
 Chronological list of examples:

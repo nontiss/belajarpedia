@@ -2,7 +2,7 @@
 title: Jasmev
 category: Komunitas
 summary: Jokowi Ahok Social Media Volunteers atau lebih dikenal dengan sebutan Jasmev adalah jaringan antarkelompok tanpa bayaran yang pada saat Pemilihan Gubernur DKI Jakarta 2012 menjadi pendukung Joko Widodo dan Basuki Tjahaja Purnama.
-tags: komunitas, joko widodo, jasmev
+tags: joko widodo, jasmev
 ---
 
 Jokowi Ahok Social Media Volunteers atau lebih dikenal dengan sebutan Jasmev adalah jaringan antarkelompok tanpa bayaran yang pada saat Pemilihan Gubernur DKI Jakarta 2012 menjadi pendukung Joko Widodo dan Basuki Tjahaja Purnama. Jaringan yang didirikan pada tanggal 12 Agustus 2012 ini merupakan wadah untuk berinteraksi dan bertukar informasi yang bersifat positif antar kelompok sukarelawan di media sosial dan diklaim bersifat inklusif. Berbeda dengan lawannya Fauzi Bowo dan Nachrowi Ramli yang membiarkan informasi secara terpusat di satu akun tim sukses, sebaliknya relawan Jokowi dan Ahok membentuk kelompok-kelompok besar sehingga dianggap perlu membentuk wadah yang cukup inklusif tetapi tetap dapat bekerja cepat dan tidak birokratis. Konsep dan strateginya dirancang oleh Arwuda Indonesia, sebuah agensi media sosial di Jakarta atas permintaan khusus dari Jokowi dan Ahok.

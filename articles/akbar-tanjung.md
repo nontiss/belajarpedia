@@ -1,11 +1,11 @@
 ---
 title: Akbar Tanjung
 category: Alumni Universitas Indonesia
-summary: Djandji Akbar Zahiruddin Tandjung ( ), lebih sering disebut Akbar Tandjung , adalah seorang politikus Indonesia yang menjabat sebagai Ketua Dewan Perwakilan Rakyat Republik Indonesia (DPR RI) dari 1999 hingga 2004.
-tags: alumni universitas indonesia, alumni kolese kanisius, tokoh suku pesisir, akbar, tanjung
+summary: Djandji Akbar Zahiruddin Tandjung, lebih sering disebut Akbar Tandjung, adalah seorang politikus Indonesia yang menjabat sebagai Ketua Dewan Perwakilan Rakyat Republik Indonesia (DPR RI) dari 1999 hingga 2004.
+tags: alumni kolese kanisius, tokoh suku pesisir, akbar, tanjung
 ---
 
-Djandji Akbar Zahiruddin Tandjung ( ), lebih sering disebut Akbar Tandjung , adalah seorang politikus Indonesia yang menjabat sebagai Ketua Dewan Perwakilan Rakyat Republik Indonesia (DPR RI) dari 1999 hingga 2004. Sebagai anggota Partai Golongan Karya (Golkar), ia juga menjabat sebagai ketua umum partai dari 1999 hingga 2004, dan menjadi anggota DPR RI dari Jawa Timur dari 1977 hingga 1988. Akbar menyelesaikan disertasi tingkat doktor dalam bidang Ilmu Politik di Universitas Gadjah Mada pada tahun 2007.
+Djandji Akbar Zahiruddin Tandjung, lebih sering disebut Akbar Tandjung, adalah seorang politikus Indonesia yang menjabat sebagai Ketua Dewan Perwakilan Rakyat Republik Indonesia (DPR RI) dari 1999 hingga 2004. Sebagai anggota Partai Golongan Karya (Golkar), ia juga menjabat sebagai ketua umum partai dari 1999 hingga 2004, dan menjadi anggota DPR RI dari Jawa Timur dari 1977 hingga 1988. Akbar menyelesaikan disertasi tingkat doktor dalam bidang Ilmu Politik di Universitas Gadjah Mada pada tahun 2007.
 Ia menjabat sebagai menteri di bawah mantan presiden Soeharto dan Bacharuddin Jusuf Habibie. Dia adalah Ketua DPR-RI dari 1999 hingga 2004. Pada 2002 ia dihukum karena korupsi atas penggelapan dana yang ditujukan untuk bantuan makanan bagi orang miskin, tetapi hukuman itu dibatalkan di tingkat banding pada tahun 2004.
 ## Kehidupan awal
 Akbar Tanjung lahir dari pasangan Zahiruddin Tanjung (ayah) dan Siti Kasmijah (ibu) yang berasal dari etnis Pesisir. Ayahnya adalah salah seorang pengurus Muhammadiyah di Sorkam yang kemudian terjun ke dunia usaha. Selain berdagang kain, ayahnya juga menjual rempah - rempah dan memiliki toko di Sibolga. Akbar merupakan anak ke-13 dari 16 bersaudara. Dia memulai pendidikannya di Sekolah Rakyat (SR) Muhammadiyah, Sorkam, Tapanuli Tengah, kemudian berpindah ke SD Kristen di Jalan Seram, Medan, Sumatera Utara.

@@ -2,7 +2,7 @@
 title: Chihuahua (anjing)
 category: Ras anjing
 summary: Chihuahua adalah salah satu ras anjing yang paling kecil di dunia, tetapi memiliki kepribadian yang besar. Chihuahua terkenal akan ukuran tubuh mungil, telinga berdiri tegak, dan kepribadian yang hidup.
-tags: ras anjing, chihuahua, anjing
+tags: chihuahua, anjing
 ---
 
 Chihuahua adalah salah satu ras anjing yang paling kecil di dunia, tetapi memiliki kepribadian yang besar. Chihuahua terkenal akan ukuran tubuh mungil, telinga berdiri tegak, dan kepribadian yang hidup. Meskipun kecil, Chihuahua memiliki hati yang penuh semangat dan sangat setia kepada pemiliknya. Mereka sering kali menjadi anjing pendamping yang penuh cinta dan ceria, cocok untuk berbagai gaya hidup.
@@ -22,15 +22,15 @@ Seperti anjing pada umumnya, chihuahua juga mempunyai perilaku yang aktif dan sa
 ## Kesehatan
 Chihuahua umumnya merupakan ras anjing yang sehat dan berumur panjang, dengan masa hidup rata-rata 12–20 tahun. Namun, seperti ras anjing lainnya, Chihuahua memiliki beberapa kondisi kesehatan yang perlu diperhatikan oleh pemiliknya.
 ## Molera
-Salah satu ciri khas unik Chihuahua adalah molera , yaitu bagian lunak pada tengkorak kepala yang tidak menutup sempurna, mirip dengan ubun-ubun pada bayi manusia. Sebagian besar anak Chihuahua lahir dengan molera dan kondisi ini dianggap normal untuk ras ini. Beberapa molera menutup sempurna seiring dewasa, sebagian lainnya tetap kecil dan tidak membahayakan kesehatan anjing.
+Salah satu ciri khas unik Chihuahua adalah molera, yaitu bagian lunak pada tengkorak kepala yang tidak menutup sempurna, mirip dengan ubun-ubun pada bayi manusia. Sebagian besar anak Chihuahua lahir dengan molera dan kondisi ini dianggap normal untuk ras ini. Beberapa molera menutup sempurna seiring dewasa, sebagian lainnya tetap kecil dan tidak membahayakan kesehatan anjing.
 ## Hipoglikemia
 Chihuahua, terutama anak anjing dan Chihuahua dewasa yang sangat kecil, rentan mengalami hipoglikemia (kadar gula darah rendah). Kondisi ini dapat terjadi jika anjing tidak makan secara teratur. Gejala hipoglikemia meliputi kelemahan, gemetar, linglung, dan dalam kasus parah dapat menyebabkan kejang. Pemilik disarankan memberi makan Chihuahua dalam porsi kecil namun sering, yaitu 3–4 kali sehari.
 ## Masalah Jantung
-Penyakit jantung, khususnya penyakit katup mitral ( mitral valve disease ), merupakan salah satu masalah kesehatan yang umum ditemukan pada Chihuahua yang lebih tua. Kondisi ini menyebabkan katup jantung melemah seiring bertambahnya usia sehingga jantung harus bekerja lebih keras. Pemeriksaan jantung secara rutin oleh dokter hewan sangat dianjurkan, terutama untuk Chihuahua yang berusia di atas 5 tahun.
+Penyakit jantung, khususnya penyakit katup mitral (mitral valve disease), merupakan salah satu masalah kesehatan yang umum ditemukan pada Chihuahua yang lebih tua. Kondisi ini menyebabkan katup jantung melemah seiring bertambahnya usia sehingga jantung harus bekerja lebih keras. Pemeriksaan jantung secara rutin oleh dokter hewan sangat dianjurkan, terutama untuk Chihuahua yang berusia di atas 5 tahun.
 ## Masalah Gigi
-Karena ukuran mulutnya yang sangat kecil, Chihuahua sering mengalami masalah gigi seperti gigi berjejal ( overcrowding ) dan penumpukan karang gigi. Kondisi ini dapat menyebabkan penyakit gusi jika tidak ditangani. Pemilik disarankan menyikat gigi Chihuahua secara rutin dan melakukan pemeriksaan gigi ke dokter hewan minimal sekali setahun.
+Karena ukuran mulutnya yang sangat kecil, Chihuahua sering mengalami masalah gigi seperti gigi berjejal (overcrowding) dan penumpukan karang gigi. Kondisi ini dapat menyebabkan penyakit gusi jika tidak ditangani. Pemilik disarankan menyikat gigi Chihuahua secara rutin dan melakukan pemeriksaan gigi ke dokter hewan minimal sekali setahun.
 ## Luxasi Patela
-Luxasi patela ( patellar luxation ) adalah kondisi di mana tulang tempurung lutut bergeser dari posisi normalnya. Ini merupakan masalah ortopedi yang cukup umum pada ras anjing kecil, termasuk Chihuahua. Gejalanya antara lain pincang atau mengangkat kaki sesekali saat berjalan. Kondisi ringan dapat ditangani dengan manajemen berat badan, sementara kasus yang lebih parah mungkin memerlukan tindakan operasi.
+Luxasi patela (patellar luxation) adalah kondisi di mana tulang tempurung lutut bergeser dari posisi normalnya. Ini merupakan masalah ortopedi yang cukup umum pada ras anjing kecil, termasuk Chihuahua. Gejalanya antara lain pincang atau mengangkat kaki sesekali saat berjalan. Kondisi ringan dapat ditangani dengan manajemen berat badan, sementara kasus yang lebih parah mungkin memerlukan tindakan operasi.
 ## Sensitivitas terhadap Suhu Dingin
 Chihuahua memiliki toleransi yang rendah terhadap suhu dingin akibat ukuran tubuhnya yang kecil dan lapisan lemak tubuh yang tipis. Di negara beriklim dingin, Chihuahua sering memerlukan pakaian pelindung seperti jaket saat berada di luar ruangan. Meskipun Indonesia beriklim tropis, pemilik tetap perlu memastikan Chihuahua tidak terpapar suhu ruangan yang terlalu dingin akibat pendingin udara (AC) dalam waktu lama.
 

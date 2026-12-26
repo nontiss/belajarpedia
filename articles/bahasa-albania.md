@@ -1,11 +1,11 @@
 ---
 title: Bahasa Albania
 category: Bahasa Albania
-summary: Bahasa Albania ( , ; atau , ) merupakan kelompok tersendiri dalam bahasa Indo-Eropa. Bahasa ini menjadi bahasa resmi di Albania, dan dituturkan oleh masyarakat etnis Albania di beberapa kawasan di semenanjung Balkan.
-tags: bahasa albania, rumpun bahasa indo-eropa, bahasa di albania, bahasa, albania
+summary: Bahasa Albania (atau) merupakan kelompok tersendiri dalam bahasa Indo-Eropa. Bahasa ini menjadi bahasa resmi di Albania, dan dituturkan oleh masyarakat etnis Albania di beberapa kawasan di semenanjung Balkan.
+tags: rumpun bahasa indo-eropa, bahasa di albania, bahasa, albania
 ---
 
-Bahasa Albania ( , ; atau , ) merupakan kelompok tersendiri dalam bahasa Indo-Eropa. Bahasa ini menjadi bahasa resmi di Albania, dan dituturkan oleh masyarakat etnis Albania di beberapa kawasan di semenanjung Balkan. Mereka mencapai 30% penduduk Makedonia, 90% penduduk Kosovo Serbia-Montenegro, minoritas kecil di Yunani, Rumania, Italia dan Turki.
+Bahasa Albania (atau) merupakan kelompok tersendiri dalam bahasa Indo-Eropa. Bahasa ini menjadi bahasa resmi di Albania, dan dituturkan oleh masyarakat etnis Albania di beberapa kawasan di semenanjung Balkan. Mereka mencapai 30% penduduk Makedonia, 90% penduduk Kosovo Serbia-Montenegro, minoritas kecil di Yunani, Rumania, Italia dan Turki.
 Mayoritas penutur bahasa Albania ini adalah pemeluk Islam, sedang sisanya beragama Kristen Ortodoks dan Katolik Roma.
 Dokumen tertulis pertama yang menyebutkan adanya bahasa Albania berasal dari akhir abad ke-13 tentang sebuah laporan kriminal. Bahasa ini pertama kali direkam pada tanggal 4 April 1914 di Wina, Austria.
 ## Penggolongan
@@ -23,6 +23,6 @@ Sebelum Perang Dunia II, bentuk yang digunakan secara resmi adalah dialek Gheg. 
 Bahasa Albania dituturkan oleh kurang lebih 7,4 juta penutur, yang kebanyakan berada di Albania, Kosovo, Turki, Makedonia Utara, Yunani, Italia (Arbereshe) dan oleh komunitas imigran di berbagai negara.
 ## Catatan kaki
 ## Pustaka lanjutan
-- Станишић, Вања [STANISIC, Vanja]. "Two types of ancient Indo-European isoglosses in the Albanian language". In: Balcanica , 1998, 29, pp. 321–338. .
+- Станишић, Вања [STANISIC, Vanja]. "Two types of ancient Indo-European isoglosses in the Albanian language". In: Balcanica, 1998, 29, pp. 321–338..
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Bahasa_Albania

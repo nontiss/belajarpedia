@@ -2,7 +2,7 @@
 title: Hiperkolesterolemia
 category: Kelainan metabolisme lipid
 summary: Hiperkolesterolemia atau kolesterol tinggi adalah adanya tingkat tinggi kolesterol dalam darah dalam bentuk hiperlipidemia (peningkatan kadar lipid dalam darah) dan/atau hiperlipoproteinemia (peningkatan kadar lipoprotein dalam darah).
-tags: kelainan metabolisme lipid, kelainan metabolisme kolesterol dan steroid, kondisi medis terkait obesitas, hiperkolesterolemia
+tags: kelainan metabolisme kolesterol dan steroid, kondisi medis terkait obesitas, hiperkolesterolemia
 ---
 
 Hiperkolesterolemia atau kolesterol tinggi adalah adanya tingkat tinggi kolesterol dalam darah dalam bentuk hiperlipidemia (peningkatan kadar lipid dalam darah) dan/atau hiperlipoproteinemia (peningkatan kadar lipoprotein dalam darah).
@@ -21,7 +21,7 @@ Peningkatan konsumsi serat larut telah terbukti mengurangi kadar kolesterol LDL,
 ## Terapi farmakologi
 Statin adalah obat yang umum digunakan, selain intervensi gaya hidup sehat. Statin dapat mengurangi kolesterol total sekitar 50% pada sebagian besar orang, dan efektif dalam mengurangi risiko penyakit kardiovaskular pada orang dengan dan tanpa penyakit kardiovaskular yang sudah ada sebelumnya. Pada orang tanpa penyakit kardiovaskular, statin telah terbukti mengurangi mortalitas semua penyebab, penyakit jantung koroner yang fatal dan tidak fatal, dan stroke. Manfaat yang lebih besar diamati dengan penggunaan terapi statin intensitas tinggi. Statin dapat meningkatkan kualitas hidup bila digunakan pada orang tanpa penyakit kardiovaskular yang ada (misalnya untuk pencegahan primer). dan diet adalah terapi utama pada masa kanak-kanak. Antibodi yang dapat disuntikkan terhadap protein PCSK9 (evolokumab, bococizumab, alirokumab) dapat mengurangi kolesterol LDL dan telah terbukti mengurangi angka kematian.
 ## Pedoman
-Di AS, terdapat pedoman dari National Cholesterol Education Program (2004) dan badan gabungan dari perkumpulan profesional yang dipimpin oleh American Heart Association .
+Di AS, terdapat pedoman dari National Cholesterol Education Program (2004) dan badan gabungan dari perkumpulan profesional yang dipimpin oleh American Heart Association.
 Di Britania Raya, National Institute for Health and Clinical Excellence telah membuat rekomendasi untuk pengobatan kadar kolesterol tinggi, yang diterbitkan pada tahun 2008,
 Satuan Tugas untuk pengelolaan dislipidemia dari Masyarakat Kardiologi Eropa dan Masyarakat Aterosklerosis Eropa menerbitkan pedoman untuk pengelolaan dislipidemia pada tahun 2011.
 American College of Physicians merekomendasikan untuk hiperkolesterolemia pada orang-orang dengan diabetes melitus:

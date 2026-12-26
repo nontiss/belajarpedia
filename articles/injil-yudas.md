@@ -2,7 +2,7 @@
 title: Injil Yudas
 category: Apokrif Gnostik
 summary: Injil Yudas adalah nama sebuah tulisan kuno yang berisi tentang Yudas Iskariot. Di dalam Injil Yudas, perbuatan Yudas menyerahkan Yesus sehingga Yesus mati di kayu salib tidak dipandang negatif, melainkan justru amat positif.
-tags: apokrif gnostik, teologi, sejarah gereja, injil, yudas
+tags: teologi, sejarah gereja, injil, yudas
 ---
 
 Injil Yudas adalah nama sebuah tulisan kuno yang berisi tentang Yudas Iskariot. Di dalam Injil Yudas, perbuatan Yudas menyerahkan Yesus sehingga Yesus mati di kayu salib tidak dipandang negatif, melainkan justru amat positif.

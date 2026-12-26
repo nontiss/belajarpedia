@@ -1,11 +1,11 @@
 ---
 title: Senapan runduk
 category: Senapan runduk
-summary: Senapan runduk ( ) adalah senapan laras panjang yang dipakai satuan militer atau penegak hukum, yang dibuat lebih akurat dan memiliki jangkauan yang lebih besar daripada senjata ringan lainnya.
-tags: senapan runduk, senapan, runduk
+summary: Senapan runduk adalah senapan laras panjang yang dipakai satuan militer atau penegak hukum, yang dibuat lebih akurat dan memiliki jangkauan yang lebih besar daripada senjata ringan lainnya.
+tags: senapan, runduk
 ---
 
-Senapan runduk ( ) adalah senapan laras panjang yang dipakai satuan militer atau penegak hukum, yang dibuat lebih akurat dan memiliki jangkauan yang lebih besar daripada senjata ringan lainnya. Senapan runduk memiliki akurasi tingkat tinggi, menggunakan alat bidik teleskop, dan biasa menggunakan peluru centerfire militer.
+Senapan runduk adalah senapan laras panjang yang dipakai satuan militer atau penegak hukum, yang dibuat lebih akurat dan memiliki jangkauan yang lebih besar daripada senjata ringan lainnya. Senapan runduk memiliki akurasi tingkat tinggi, menggunakan alat bidik teleskop, dan biasa menggunakan peluru centerfire militer.
 ## Sejarah
 Peran seorang sniper (penembak runduk) sudah dipakai dalam perang sejak abad ke-18, tetapi senapan runduk termasuk penemuan yang lumayan baru. Perkembangan teknologi, khususnya pada bidikan teleskop dan perakitan modern, membuat satuan-satuan militer bisa mempersenjatai prajurit-prajurit yang dilatih khusus dengan senjata yang bisa menembak dengan akurat pada jarak yang jauh lebih besar daripada senjata infanteri biasa.
 ## Perang Saudara Amerika

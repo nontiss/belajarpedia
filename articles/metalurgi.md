@@ -2,14 +2,14 @@
 title: Metalurgi
 category: Metalurgi
 summary: Metalurgi adalah salah satu bidang ilmu dan teknik bahan yang mempelajari tentang perilaku fisika dan kimia dari unsur-unsur logam, senyawa-senyawa antarlogam, dan paduan-paduan logam yang disebut aloi atau lakur.
-tags: metalurgi, teknologi industri, 1000 artikel penting wikipedia
+tags: teknologi industri
 ---
 
 Metalurgi adalah salah satu bidang ilmu dan teknik bahan yang mempelajari tentang perilaku fisika dan kimia dari unsur-unsur logam, senyawa-senyawa antarlogam, dan paduan-paduan logam yang disebut aloi atau lakur. Metalurgi juga adalah teknologi logam, yakni penerapan sains dalam produksi logam dan rekayasa komponen-komponen logam untuk digunakan pada produk-produk yang ditujukan bagi konsumen dan industri-industri manukfaktur. Produksi logam meliputi kegiatan mengolah bijih untuk mengekstrasi kandungan logamnya, dan kegiatan memadu logam, kadang-kadang dengan unsur-unsur nonlogam, untuk menghasilkan aloi. Metalurgi berbeda dari kriya pengolahan logam, meskipun kemajuan teknis dalam pengolahan logam bergantung pada perkembangan ilmu metalurgi, sebagaimana kemajuan teknis dalam praktik kedokteran bergantung pada perkembangan ilmu kedokteran.
 Metalurgi terbagi menjadi metalurgi besi-baja (ilmu logam hitam) dan metalurgi bukan besi-baja (ilmu logam aneka warna).
 Metalurgi besi-baja meliputi cara-cara mengolah unsur besi dan membuat logam-logam paduan berunsur dasar besi, sementara metalurgi bukan besi-baja meliputi cara-cara mengolah dan membuat logam-logam paduan berunsur dasar logam selain besi. Produksi besi-baja menguasai 95 persen dari produksi logam dunia.
 ## Etimologi
-Istilah "metalurgi" berasal dari kata Yunani Kuno: μεταλλουργός, metallourgós , "pekerja logam", gabungan dari kata μέταλλον, métallon , "logam", dan kata ἔργον, érgon , "kerja".
+Istilah "metalurgi" berasal dari kata Yunani Kuno: μεταλλουργός, metallourgós, "pekerja logam", gabungan dari kata μέταλλον, métallon, "logam", dan kata ἔργον, érgon, "kerja".
 Mula-mula kata "metalurgi" adalah istilah yang digunakan dalam ilmu alkimia sebagai sebutan bagi kegiatan mengekstraksi logam dari mineral, akhiran -urgi bermakna suatu proses, khususnya proses manufaktur: makna metalurgi ini dibahas dalam Encyclopædia Britannica 1797. Pada penghujung abad ke-19, lingkup makna metalurgi meluas hingga mencakup pula kajian ilmiah yang lebih umum tentang logam-logam, logam-logam paduan, dan proses-proses yang berkaitan dengannya.
 ## Ruang lingkup
 Metalurgi adalah ilmu, seni, dan teknologi yang mengkaji proses pengolahan dan perekayasaan mineral dan logam. Ruang lingkup metalurgi meliputi:
@@ -36,7 +36,7 @@ Pada saat ini pendidikan metalurgi sudah sedemkian luas sehingga beberapa pergur
 - Cabang metalurgi fisik biasanya diajarkan secara merata di berbagai perguruan tinggi sebagai fundamen dari ilmu logam.
 Perkembangan persoalan ilmiah dan teknis saat ini yang memerlukan pemecahan multidisiplin mengharuskan adanya pertemuan antara berbagai disiplin ilmu yang berbeda. Dalam hal ini seorang metalurgis (ilmuwan dan pekerja metalurgi) berada di tengah-tengah pertemuan ilmu-ilmu tersebut. Metalurgi beririsan dengan beberapa aspek ilmu kimia, teknik kimia, fisika, teknik fisika, teknik mesin, pertambangan, lingkungan, dll.
 ## Pengolahan mineral
-Pengolahan mineral ( mineral dressing ) adalah pengolahan mineral secara fisik. Tujuan dari pengolahan mineral adalah meningkatkan kadar logam berharga dengan cara membuang bagian-bagian dari bijih yang tidak diinginkan. Secara umum, setelah proses mineral dressing akan dihasilkan tiga kategori produk.
+Pengolahan mineral (mineral dressing) adalah pengolahan mineral secara fisik. Tujuan dari pengolahan mineral adalah meningkatkan kadar logam berharga dengan cara membuang bagian-bagian dari bijih yang tidak diinginkan. Secara umum, setelah proses mineral dressing akan dihasilkan tiga kategori produk.
 - Konsentrat, di mana logam-logam berharga terkumpul dan dengan demikian kadarnya menjadi sangat tinggi.
 - Tailing, di mana bahan-bahan kurang berharga (bahan ikutan, gangue mineral) terkumpul.
 - Middling, yang merupakan bahan pertengahan antara konsentrat dan tailing.

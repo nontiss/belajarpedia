@@ -1,11 +1,11 @@
 ---
 title: John Martin Scripps
 category: Kelahiran 1959
-summary: John Martin (nama lahir John Martin Scripps , 9 Desember 1959 – 19 April 1996) adalah seorang penembak liar asal Inggris yang membunuh tiga wisatawan—Gerard Lowe di Singapura, serta Sheila dan Darin Damude di Thailand—dengan tiga korban tid
-tags: kelahiran 1959, kematian 1996, martin, scripps
+summary: John Martin (nama lahir John Martin Scripps, 9 Desember 1959 – 19 April 1996) adalah seorang penembak liar asal Inggris yang membunuh tiga wisatawan—Gerard Lowe di Singapura, serta Sheila dan Darin Damude di Thailand—dengan tiga korban tid
+tags: kematian 1996, martin, scripps
 ---
 
-John Martin (nama lahir John Martin Scripps , 9 Desember 1959 – 19 April 1996) adalah seorang penembak liar asal Inggris yang membunuh tiga wisatawan—Gerard Lowe di Singapura, serta Sheila dan Darin Damude di Thailand—dengan tiga korban tidak terkonfirmasi lainnya. Ia bertindak sebagai seorang wisatawan ketika melakukan pembunuhan, sehingga tabloid-tabloid Britania menjulukinya "wisatawan dari Neraka". Ia memotong seluruh bagian tubuh korbannya, menggunakan kemampuan menyembelih yang ia dapat di penjara, sebelum membuangnya.
+John Martin (nama lahir John Martin Scripps, 9 Desember 1959 – 19 April 1996) adalah seorang penembak liar asal Inggris yang membunuh tiga wisatawan—Gerard Lowe di Singapura, serta Sheila dan Darin Damude di Thailand—dengan tiga korban tidak terkonfirmasi lainnya. Ia bertindak sebagai seorang wisatawan ketika melakukan pembunuhan, sehingga tabloid-tabloid Britania menjulukinya "wisatawan dari Neraka". Ia memotong seluruh bagian tubuh korbannya, menggunakan kemampuan menyembelih yang ia dapat di penjara, sebelum membuangnya.
 Martin ditangkap di Singapura ketika ia pulang dari sana setelah membunuh Damudes. Foto-foto bagian tubuh yang telah membusuk ditunjukkan sebagai bukti selama persidangan, menjadikan kasus tersebut sebagai "salah satu yang paling mengerikan" yang pernah terdengar di Singapura. Ia membela dirinya dengan berkata bahwa kematian Lowe adalah kecelakaan dan temannya yang membunuh Damudes. Hakim tidak percaya pada penyataan Martin dan mengganjarnya untuk dihukum gantung, membuatnya menjadi orang Britania pertama di Singapura sejak kemerdekaan negara tersebut yang terkena hukuman mati.
 ## Kehidupan awal
 John Martin Scripps lahir di Letchworth, Hertfordshire, 9 Desember 1959 dari Leonard dan Jean Scripps, masing-masing adalah seorang sopir truk East End dan seorang pelayan bar Fleet Street. Ia sering bepergian pada masa kecilnya, terkadang didampingi oleh ayahnya, dengan orang-orang dekat. Leonard Scripps melakukan bunuh diri karena putranya berusia sembilan tahun. Setelah kematian ayahnya, Scripps mengalami masalah dalam membaca dan menulis, yang membuatnya berhenti sekolah pada usia 15 tahun. Setelah keluar dari sekolah, ia memutuskan untuk melakukan perjalanan secara terus menerus dengan membuang-buang uang untuk perjalanannya sesambil memegang pekerjaan yang tidak tetap dan menjual barang-barang antik.
@@ -35,7 +35,7 @@ Sebelum pengadilan, Martin membuat pernyataan bahwa ia membunuh Lowe karena ingi
 ## Keputusan dan Penggantungan
 Namun, tidak satupun yang secara resmi memprotes hukuman gantung tersebut. Pada tanggal 19 April 1996, Martin digantung di Penjara Changi bersama dengan dua penjual narkotika Singapura.
 ## Penyorotan pasca kematian
-Pada Mei 1996, Tan Ooi Boon, seorang wartawan dari The Straits Times yang menyorot kasus Martin dari awal sampai akhir, menulis sebuah buku tentang kasus tersebut, berjudul Body Parts: A British Serial Killer in Singapore . Ia menulis buku tersebut selama tiga bulan menggunakan bahan yang ia telah siapkan dari surat kabar. Buku tersebut mencampur narasi fiksi dengan fakta dan mendeskripsikan bagaimana Martin membuang tubuh korbannya.
+Pada Mei 1996, Tan Ooi Boon, seorang wartawan dari The Straits Times yang menyorot kasus Martin dari awal sampai akhir, menulis sebuah buku tentang kasus tersebut, berjudul Body Parts: A British Serial Killer in Singapore. Ia menulis buku tersebut selama tiga bulan menggunakan bahan yang ia telah siapkan dari surat kabar. Buku tersebut mencampur narasi fiksi dengan fakta dan mendeskripsikan bagaimana Martin membuang tubuh korbannya.
 Pada Juli 1996, cerita bagaimana Martin membunuh Gerard Lowe, dan penyelidikan berikutnya, dipilih dalam sebuah episode Crimewatch Singapura, yang ditampilkan di Channel 5 dan Channel 8 dari Perusahaan Televisi Singapura. Dalam episode tersebut, foto-foto aktual dari otopsi ditampilkan
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/John_Martin_Scripps

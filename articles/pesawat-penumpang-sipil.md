@@ -1,13 +1,13 @@
 ---
 title: Pesawat penumpang sipil
 category: Pesawat penumpang sipil
-summary: Pesawat penumpang sipil (Inggris: airliner ) adalah pesawat terbang atau pesawat udara yang digunakan untuk mengangkut penumpang sipil beserta bagasi dan kargo (dengan kapasitas tertentu).
-tags: pesawat penumpang sipil, pesawat terbang sipil, pesawat, penumpang, sipil
+summary: Pesawat penumpang sipil (Inggris: airliner) adalah pesawat terbang atau pesawat udara yang digunakan untuk mengangkut penumpang sipil beserta bagasi dan kargo (dengan kapasitas tertentu).
+tags: pesawat terbang sipil, pesawat, penumpang, sipil
 ---
 
-Pesawat penumpang sipil (Inggris: airliner ) adalah pesawat terbang atau pesawat udara yang digunakan untuk mengangkut penumpang sipil beserta bagasi dan kargo (dengan kapasitas tertentu). Syarat-syarat mengenai pengangkutan sipil diatur dalam undang-undang, baik pemerintah maupun internasional melalui lembaga PBB bernama ICAO (International Civil Aviation organization).
+Pesawat penumpang sipil (Inggris: airliner) adalah pesawat terbang atau pesawat udara yang digunakan untuk mengangkut penumpang sipil beserta bagasi dan kargo (dengan kapasitas tertentu). Syarat-syarat mengenai pengangkutan sipil diatur dalam undang-undang, baik pemerintah maupun internasional melalui lembaga PBB bernama ICAO (International Civil Aviation organization).
 ## Sejarah dan perkembangannya
-Seperti halnya perkembangan pesawat, perkembangan pesawat penumpang sipil juga diwarnai perkembangan balon udara panas dan zeppelin. Zeppelin boleh disebut pesawat penumpang sejati karena mampu mengangkut penumpang dan dapat dikendalikan selayaknya pesawat terbang. Ia pertama kali digunakan sebagai pesawat penumpang pada 1909 oleh maskapai penerbangan pertama, Deutsche Luftschiffahrts-AG (DELAG) (Jerman). Pada masa keemasannya, diselenggarakan penerbangan transatlantik meskipun diperlukan waktu penerbangan beberapa hari. Hindenburg , salah satu pesawat Zeppelin, dilengkapi dengan kabin kamar, ruang cafetaria yang dilengkapi dengan piano, dan sarana-sarana lain yang menunjang kenyamanan penumpang meskipun tarif yang dikenakan sangat mahal. Kecelakaan Hindenburg pada tahun 1937 dianggap sebagai era berakhirnya pesawat terbang Zeppelin.
+Seperti halnya perkembangan pesawat, perkembangan pesawat penumpang sipil juga diwarnai perkembangan balon udara panas dan zeppelin. Zeppelin boleh disebut pesawat penumpang sejati karena mampu mengangkut penumpang dan dapat dikendalikan selayaknya pesawat terbang. Ia pertama kali digunakan sebagai pesawat penumpang pada 1909 oleh maskapai penerbangan pertama, Deutsche Luftschiffahrts-AG (DELAG) (Jerman). Pada masa keemasannya, diselenggarakan penerbangan transatlantik meskipun diperlukan waktu penerbangan beberapa hari. Hindenburg, salah satu pesawat Zeppelin, dilengkapi dengan kabin kamar, ruang cafetaria yang dilengkapi dengan piano, dan sarana-sarana lain yang menunjang kenyamanan penumpang meskipun tarif yang dikenakan sangat mahal. Kecelakaan Hindenburg pada tahun 1937 dianggap sebagai era berakhirnya pesawat terbang Zeppelin.
 Pada masa Wright bersaudara, pesawat dirancang hanya untuk mengangkut satu orang penumpang. Kemudian diusahakan agar pesawat dapat mengangkut seorang atau lebih penumpang dan barang-barang pos, meskipun pada masa itu, pesawat terbang masih berupa wahana eksperimental.
 Berakhirnya Perang Dunia I justru malah membuat era penerbangan sipil tumbuh dan berkembang pesat. Larangan terhadap Jerman untuk mengembangkan industri pesawat militernya rupanya tidak diikuti pembatasan terhadap penerbangan sipil, sehingga dalam waktu singkat muncullah pesawat pesawat sipil yang diproduksi, misalnya tipe Junker, serta berdirinya perusahaan penerbangan Lufthansa, yang diikuti dengan perusahaan penerbangan lain yakni KLM (yang tertua di dunia) dan lain-lain dari berbagai negara di Eropa maupun Amerika. Berbagai inovasi dilakukan pada pesawat sipil untuk kenyamanan penumpang, antara lain televisi dan radio (meskipun suaranya terganggu oleh bunyi mesin pesawat), interior yang mewah, serta fasilitas dapur dan toilet udara. Diadakannya penerbangan perintis jarak jauh mewarnai era ini seperti penerbangan dari Amsterdam-Batavia, London-Sydney, dan penerbangan keliling dunia lainnya.
 Di Indonesia, pada mulanya penerbangan digunakan untuk mengangkut pos dan dilakukan oleh dinas penerbangan militer. Didirikannya KNILM dengan Niewenhuis sebagai direktur utama serta penerbangan Batavia-Surabaya pada tahun 1920 mewarnai penerbangan sipil di wilayah yang dikenal sebagai Hindia Belanda pada masa itu.
@@ -373,7 +373,7 @@ Western Samoa 5W
 Yemen 7O
 Yugoslavia (Serbia & Montenegro) YU
 Zambia 9J
-Zimbabwe Z ,
+Zimbabwe Z,
 3A Monaco
 3B Mauritius
 3C Equatorial Guinea

@@ -1,11 +1,11 @@
 ---
 title: Angiotensin
 category: Hormon
-summary: Angiotensin ( ) adalah sebuah dipsogen dan hormon oligopeptida di dalam serum darah yang menyebabkan pembuluh darah mengkerut hingga menyebabkan kenaikan tekanan darah.
-tags: hormon, angiotensin
+summary: Angiotensin adalah sebuah dipsogen dan hormon oligopeptida di dalam serum darah yang menyebabkan pembuluh darah mengkerut hingga menyebabkan kenaikan tekanan darah.
+tags: angiotensin
 ---
 
-Angiotensin ( ) adalah sebuah dipsogen dan hormon oligopeptida di dalam serum darah yang menyebabkan pembuluh darah mengkerut hingga menyebabkan kenaikan tekanan darah.
+Angiotensin adalah sebuah dipsogen dan hormon oligopeptida di dalam serum darah yang menyebabkan pembuluh darah mengkerut hingga menyebabkan kenaikan tekanan darah.
 Angiotensin merupakan stimulan bagi sekresi aldosteron dari adrenal korteks, dan merupakan bagian dari sistem RAA (renin-angiotensin-aldosteron).
 Prekursor angiotensin adalah angiotensinogen yang disekresi oleh hati, yang akan berubah menjadi angiotensin I dan oleh enzim "Angiotensin Convertizing Enzim" akan diubah menjadi Angiotensi II.
 ## Angiotensin I

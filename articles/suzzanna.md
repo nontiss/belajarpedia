@@ -1,16 +1,16 @@
 ---
 title: Suzzanna
 category: Artikel artis Indonesia yang perlu diberi gambar
-summary: Suzzanna Martha Frederika van Osch , lebih dikenal sebagai Suzzanna , ( ) adalah pemeran Indonesia. Dikenal sebagai "Ratu horor Indonesia", ia sangat terkenal di Indonesia karena memerankan roh, penyihir, dan makhluk gaib lainnya.
-tags: artikel artis indonesia yang perlu diberi gambar, pemeran perempuan indonesia, keluarga suzanna, suzzanna
+summary: Suzzanna Martha Frederika van Osch, lebih dikenal sebagai Suzzanna, adalah pemeran Indonesia. Dikenal sebagai "Ratu horor Indonesia", ia sangat terkenal di Indonesia karena memerankan roh, penyihir, dan makhluk gaib lainnya.
+tags: pemeran perempuan indonesia, keluarga suzanna, suzzanna
 ---
 
-Suzzanna Martha Frederika van Osch , lebih dikenal sebagai Suzzanna , ( ) adalah pemeran Indonesia. Dikenal sebagai "Ratu horor Indonesia", ia sangat terkenal di Indonesia karena memerankan roh, penyihir, dan makhluk gaib lainnya. Ia dinobatkan sebagai antagonis wanita terbaik di industri film Indonesia bersama Ruth Pelupessy dan Mieke Widjaja.
+Suzzanna Martha Frederika van Osch, lebih dikenal sebagai Suzzanna, adalah pemeran Indonesia. Dikenal sebagai "Ratu horor Indonesia", ia sangat terkenal di Indonesia karena memerankan roh, penyihir, dan makhluk gaib lainnya. Ia dinobatkan sebagai antagonis wanita terbaik di industri film Indonesia bersama Ruth Pelupessy dan Mieke Widjaja.
 ## Karier
-Kariernya berawal saat memenangkan kontes "Tiga Dara" dan diaudisi oleh Usmar Ismail. Suzzanna, yang mendapat julukan The Next Indriati Iskak. Melalui film pertamanya, Asrama Dara , Suzzanna meraih penghargaan, di antaranya The Best Child Actress (Festival Film Asia, Tokyo, 1960), dan Golden Harvest Award. Dia juga meraih gelar Aktris Terpopuler se-Asia dalam Festival Film Asia Pasifik di Seoul tahun 1972.
-Bersama suaminya, Dicky Suprapto dan grup musik Eka Sapta, Suzzanna mengeluarkan album berjudul Salah Sangka .
-Popularitas Suzzanna diraih dari film-film panas dan mistik, seperti Bernafas dalam Lumpur (1970), Bumi Makin Panas (1973), Pulau Cinta (1978), Sundel Bolong (1981), Ratu Ilmu Hitam (1981) , dan Malam Jumat Kliwon (1986). Beberapa di antaranya membuatnya menjadi nominator FFI untuk Pemeran Utama Wanita Terbaik.
-Suzzanna berhenti bermain film pada awal tahun 1990—an. Namun, pada tahun 2003, Suzzanna bermain peran lagi dalam serial Selma dan Ular Siluman yang tayang di RCTI serta Misteri Sebuah Guci di SCTV. Dan pada awal tahun 2008, Suzzanna bermain dalam film Hantu Ambulance , yang merupakan film terakhirnya.
+Kariernya berawal saat memenangkan kontes "Tiga Dara" dan diaudisi oleh Usmar Ismail. Suzzanna, yang mendapat julukan The Next Indriati Iskak. Melalui film pertamanya, Asrama Dara, Suzzanna meraih penghargaan, di antaranya The Best Child Actress (Festival Film Asia, Tokyo, 1960), dan Golden Harvest Award. Dia juga meraih gelar Aktris Terpopuler se-Asia dalam Festival Film Asia Pasifik di Seoul tahun 1972.
+Bersama suaminya, Dicky Suprapto dan grup musik Eka Sapta, Suzzanna mengeluarkan album berjudul Salah Sangka.
+Popularitas Suzzanna diraih dari film-film panas dan mistik, seperti Bernafas dalam Lumpur (1970), Bumi Makin Panas (1973), Pulau Cinta (1978), Sundel Bolong (1981), Ratu Ilmu Hitam (1981), dan Malam Jumat Kliwon (1986). Beberapa di antaranya membuatnya menjadi nominator FFI untuk Pemeran Utama Wanita Terbaik.
+Suzzanna berhenti bermain film pada awal tahun 1990—an. Namun, pada tahun 2003, Suzzanna bermain peran lagi dalam serial Selma dan Ular Siluman yang tayang di RCTI serta Misteri Sebuah Guci di SCTV. Dan pada awal tahun 2008, Suzzanna bermain dalam film Hantu Ambulance, yang merupakan film terakhirnya.
 ## Kehidupan pribadi
 Suzzanna menikah dengan aktor Dicky Suprapto dan dikaruniai dua anak, yakni Ari Adrianus dan Kiki Maria. Kiki Maria juga mengikuti langkah ibunya ke dunia pentas. Sementara Ari Adrianus telah meninggal pada tahun 1977.
 Setelah berpisah, Suzzanna tinggal bersama dengan Clift Sangra. Mereka memiliki seorang anak angkat, Rama Yohanes.
@@ -25,7 +25,7 @@ Suzzanna dimakamkan di TPU Giriloyo, Magelang. Ia dimakamkan satu liang lahat de
 ## Film
 ## Serial televisi
 ## Diskografi
-- "Salah Sangka" ( feat Dicky Suprapto)
+- "Salah Sangka" (feat Dicky Suprapto)
 - " Dicky Dan Suzanna Vol.1"
 - "Dicky Dan Suzanna Vol.2"
 ## Penghargaan dan nominasi

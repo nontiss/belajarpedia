@@ -1,11 +1,11 @@
 ---
 title: Lee Hsien Loong
 category: Perdana Menteri Singapura
-summary: Lee Hsien Loong (Hanzi: 李显龙/李顯龍; pinyin: Lǐ Xiǎnlóng; ) adalah Perdana Menteri Singapura ketiga yang menjabat sejak 12 Agustus 2004.
-tags: perdana menteri singapura, wakil perdana menteri singapura, marga li, hsien, loong
+summary: Lee Hsien Loong (Hanzi: 李显龙/李顯龍, pinyin: Lǐ Xiǎnlóng) adalah Perdana Menteri Singapura ketiga yang menjabat sejak 12 Agustus 2004.
+tags: wakil perdana menteri singapura, marga li, hsien, loong
 ---
 
-Lee Hsien Loong (Hanzi: 李显龙/李顯龍; pinyin: Lǐ Xiǎnlóng; ) adalah Perdana Menteri Singapura ketiga yang menjabat sejak 12 Agustus 2004. Ia merupakan pemimpin tertinggi dari Partai Tindakan Rakyat dan mantan perwira Angkatan Bersenjata Singapura. Lee merupakan anak sulung dari pendiri Singapura sekaligus mantan Perdana Menteri Lee Kuan Yew.
+Lee Hsien Loong (Hanzi: 李显龙/李顯龍, pinyin: Lǐ Xiǎnlóng) adalah Perdana Menteri Singapura ketiga yang menjabat sejak 12 Agustus 2004. Ia merupakan pemimpin tertinggi dari Partai Tindakan Rakyat dan mantan perwira Angkatan Bersenjata Singapura. Lee merupakan anak sulung dari pendiri Singapura sekaligus mantan Perdana Menteri Lee Kuan Yew.
 Lee telah berkiprah di pemerintahan sejak ayahnya berkuasa. Jabatan pertamanya adalah Menteri Perdagangan dan Industri pada 1987 hingga puncaknya menjadi Wakil Perdana Menteri. Setelahnya, ia menggantikan posisi Goh Chok Tong sebagai Perdana Menteri. Dua tahun pertama pemerintahannya, ia merilis kebijakan kerja lima hari dalam seminggu dan memperpanjang cuti kehamilan.
 ## Kehidupan awal
 Sebagai anak tertua dari mantan Perdana Menteri Lee Kuan Yew dan Kwa Geok Choo, Lee lahir dan dibesarkan di Singapura pada 10 Februari 1952.

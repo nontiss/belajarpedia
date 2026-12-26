@@ -1,11 +1,11 @@
 ---
 title: Pulau Bangka
 category: Pulau di Kepulauan Bangka Belitung
-summary: Pulau Bangka ,Jawi: ڤولو بڠكـ , Belanda: Banka, adalah sebuah pulau yang terletak di sebelah timur Sumatra, Indonesia dan termasuk dalam wilayah Provinsi Kepulauan Bangka Belitung. Populasinya pada 2004 berjumlah 789.809 jiwa.
-tags: pulau di kepulauan bangka belitung, pulau, bangka
+summary: Pulau Bangka,Jawi: ڤولو بڠكـ, Belanda: Banka, adalah sebuah pulau yang terletak di sebelah timur Sumatra, Indonesia dan termasuk dalam wilayah Provinsi Kepulauan Bangka Belitung. Populasinya pada 2004 berjumlah 789.809 jiwa.
+tags: pulau, bangka
 ---
 
-Pulau Bangka ,Jawi: ڤولو بڠكـ , Belanda: Banka, adalah sebuah pulau yang terletak di sebelah timur Sumatra, Indonesia dan termasuk dalam wilayah Provinsi Kepulauan Bangka Belitung. Populasinya pada 2004 berjumlah 789.809 jiwa. Luas pulau Bangka ialah 11.693.54 km2. Saat ini, nama Pulau Bangka diabadikan menjadi sebuah nama jalan di Kota Den Haag, Belanda dengan nama Bankastraat.
+Pulau Bangka,Jawi: ڤولو بڠكـ, Belanda: Banka, adalah sebuah pulau yang terletak di sebelah timur Sumatra, Indonesia dan termasuk dalam wilayah Provinsi Kepulauan Bangka Belitung. Populasinya pada 2004 berjumlah 789.809 jiwa. Luas pulau Bangka ialah 11.693.54 km2. Saat ini, nama Pulau Bangka diabadikan menjadi sebuah nama jalan di Kota Den Haag, Belanda dengan nama Bankastraat.
 ## Asal nama
 Bangka menurut bahasa sehari-hari masyarakat Bangka mengandung arti "sudah tua" atau "sangat tua", sehingga pulau Bangka dapat diartikan sebagai "pulau yang sudah tua". Bila merujuk pada kandungan bahan galian yang terdapat di daerah ini, pulau Bangka banyak mengandung bahan-bahan galian mineral yang tentunya terjadi dari proses alam yang berlaku berjuta-juta tahun. Salah satu contohnya adalah bahan galian timah, oleh karenanya masyarakat menyebutnya dengan sebutan Pulau Bangka.
 Dalam Epos Ramayana disebutkan berbagai pulau di Nusantara seperti Yawadwipa, Suwarnadwipa dan Rupyakadipa. Yawadwipa merujuk kepada Pulau Jawa saat ini dengan tanahnya yang subur dengan komoditas utama berupa padi. Suwarnadwipa dengan komoditas utama barang tambang berupa Emas. Dan Rupyakadwipa (Pulau Perak) yang diduga adalah Pulau Bangka yang juga mempunyai banyak tambang.

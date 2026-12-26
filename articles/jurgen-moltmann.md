@@ -1,12 +1,12 @@
 ---
 title: Jürgen Moltmann
 category: Kelahiran 1926
-summary: Jürgen Moltmann ( ) adalah seorang Teolog Reformed Jerman yang merupakan Profesor Emeritus Teologi Sistematika di Universitas Tübingen dan terkenal karena buku-bukunya seperti Teologi Pengharapan , Tuhan yang Tersalib , Tuhan dalam Pencipta
-tags: kelahiran 1926, teolog jerman, teolog kristen, moltmann
+summary: Jürgen Moltmann adalah seorang Teolog Reformed Jerman yang merupakan Profesor Emeritus Teologi Sistematika di Universitas Tübingen dan terkenal karena buku-bukunya seperti Teologi Pengharapan, Tuhan yang Tersalib, Tuhan dalam Pencipta
+tags: teolog jerman, teolog kristen, moltmann
 ---
 
-Jürgen Moltmann ( ) adalah seorang Teolog Reformed Jerman yang merupakan Profesor Emeritus Teologi Sistematika di Universitas Tübingen dan terkenal karena buku-bukunya seperti Teologi Pengharapan , Tuhan yang Tersalib , Tuhan dalam Penciptaan , dan kontribusi lain pada teologi sistematika. Karya-karyanya diterjemahkan ke banyak bahasa.
-Moltmann menggambarkan teologinya sebagai perpanjangan dari karya teologis Karl Barth, khususnya Dogmatik Gereja , dan dia menggambarkan karyanya sebagai Pasca-Barthian . Ia mengembangkan suatu bentuk teologi pembebasan yang didasarkan pada pandangan bahwa Tuhan menderita bersama umat manusia, sekaligus menjanjikan masa depan yang lebih baik bagi umat manusia melalui harapan akan Kebangkitan, yang ia sebut sebagai 'teologi pembebasan harapan'. Sebagian besar pekerjaan Moltmann adalah mengembangkan implikasi ide-ide ini terhadap berbagai bidang teologi. Moltmann menjadi terkenal karena mengembangkan suatu bentuk trinitarianisme sosial. Ia dianugerahi beberapa gelar doktor kehormatan internasional.
+Jürgen Moltmann adalah seorang Teolog Reformed Jerman yang merupakan Profesor Emeritus Teologi Sistematika di Universitas Tübingen dan terkenal karena buku-bukunya seperti Teologi Pengharapan, Tuhan yang Tersalib, Tuhan dalam Penciptaan, dan kontribusi lain pada teologi sistematika. Karya-karyanya diterjemahkan ke banyak bahasa.
+Moltmann menggambarkan teologinya sebagai perpanjangan dari karya teologis Karl Barth, khususnya Dogmatik Gereja, dan dia menggambarkan karyanya sebagai Pasca-Barthian. Ia mengembangkan suatu bentuk teologi pembebasan yang didasarkan pada pandangan bahwa Tuhan menderita bersama umat manusia, sekaligus menjanjikan masa depan yang lebih baik bagi umat manusia melalui harapan akan Kebangkitan, yang ia sebut sebagai 'teologi pembebasan harapan'. Sebagian besar pekerjaan Moltmann adalah mengembangkan implikasi ide-ide ini terhadap berbagai bidang teologi. Moltmann menjadi terkenal karena mengembangkan suatu bentuk trinitarianisme sosial. Ia dianugerahi beberapa gelar doktor kehormatan internasional.
 ## Masa muda Moltmann
 Moltmann dilahirkan di Hamburg, Jerman dan dibesarkan dalam lingkungan yang sangat sekuler. Kakeknya adalah seorang empu (grandmaster) dari Freemason. Pada usia 16 tahun, Moltmann mengidolakan Albert Einstein, dan berharap untuk belajar matematika di universitas. Fisika relativitas merupakan "rahasia yang menakjubkan yang terbuka bagi pengetahuan"; teologi belum memainkan peranan apapun dalam hidupnya.
 ## Perang Dunia
@@ -36,16 +36,16 @@ Jürgen Moltmann, "Why am I a Christian?" dalam Experiences of God (Philadelphia
 Jürgen Moltmann, "An Autobiographical Note" dalam A. J. Conyers, God, Hope and History: Jürgen Moltmann and the Christian Concept of History (Macon, GA: Mercer University Press, 1988).
 Jürgen Moltmann, Pengantar untuk M. Douglas Meeks, Origins of the Theology of Hope (Philadelphia: Fortress Press, 1974).
 Jürgen Moltmann, pidato yang disampaikan di Seminari Teologi Nazarene, 10 Desember 2001.
-Jürgen Moltmann, "Stubborn Hope", pewawancara Christopher A. Hall, Christianity Today , vol. 37, no. 1 (11 Jan. 1993).
+Jürgen Moltmann, "Stubborn Hope", pewawancara Christopher A. Hall, Christianity Today, vol. 37, no. 1 (11 Jan. 1993).
 ## Bibliografi (bahasa Inggris) (belum lengkap)
-- Theology of Hope: On the Ground and the Implications of a Christian Eschatology , SCM Press, London, 1967
-- The Crucified God: The Cross of Christ As the Foundation and Criticism of Christian Theology , SCM Press, London, 1973
-- Man: Christian Anthropology in the Conflicts of the Present , SPCK, London, 1974
-- The Church in the Power of the Spirit: A Contribution to Messianic Ecclesiology , SCM Press, London, 1975
-- The Experiment Hope , SCM Press, London, 1975
-- The Future of Creation , SCM Press, London, 1979
-- The Trinity and the Kingdom: The Doctrine of God , Harper and Row, New York, 1981
+- Theology of Hope: On the Ground and the Implications of a Christian Eschatology, SCM Press, London, 1967
+- The Crucified God: The Cross of Christ As the Foundation and Criticism of Christian Theology, SCM Press, London, 1973
+- Man: Christian Anthropology in the Conflicts of the Present, SPCK, London, 1974
+- The Church in the Power of the Spirit: A Contribution to Messianic Ecclesiology, SCM Press, London, 1975
+- The Experiment Hope, SCM Press, London, 1975
+- The Future of Creation, SCM Press, London, 1979
+- The Trinity and the Kingdom: The Doctrine of God, Harper and Row, New York, 1981
 - History and the Triune God: Contributions to Trinitarian Theology
-- The Coming of God: Christian Eschatology , Fortress, Minneapolis, 1996.
+- The Coming of God: Christian Eschatology, Fortress, Minneapolis, 1996.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Jürgen_Moltmann

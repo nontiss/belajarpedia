@@ -2,7 +2,7 @@
 title: Egalitarianisme
 category: Egalitarianisme
 summary: Egalitarianisme (berasal dari bahasa Prancis égal yang berarti "sama") adalah aliran pemikiran dalam filsafat politik yang memprioritaskan kesetaraan sosial bagi semua orang.
-tags: egalitarianisme, budaya politik, teori sosial
+tags: budaya politik, teori sosial
 ---
 
 Egalitarianisme (berasal dari bahasa Prancis égal yang berarti "sama") adalah aliran pemikiran dalam filsafat politik yang memprioritaskan kesetaraan sosial bagi semua orang. Ciri utama doktrin egaliter adalah gagasan bahwa semua manusia adalah setara dalam nilai dasar atau status moral. Egalitarianisme adalah doktrin bahwa semua warga negara harus diberikan hak yang setara.
@@ -12,8 +12,8 @@ Beberapa bentuk pemikiran egalitarian antara lain termasuk komunisme, egalitaria
 ## Egalitarianisme hukum
 Salah satu argumennya adalah bahwa liberalisme memberikan masyarakat demokratis sarana untuk melaksanakan reformasi sipil dan menyediakan kerangka untuk mengembangkan kebijakan publik dan menyediakan kondisi yang tepat bagi individu untuk merealisasikan hak-hak sipil.
 Kesetaraan manusia
-Bill of Rights Inggris tahun 1689 dan Konstitusi Amerika Serikat menggunakan istilah orang ( person ) dalam hal yang berkenaan dengan hak-hak dan tanggung jawab fundamental. Istilah pria laki-laki ( men ) dalam Bill of Rights Inggris merujuk pada pria yang diadili karena pengkhianatan; dan aturan perwakilan proporsional Kongres dalam Amendemen ke-14 Konstitusi Amerika Serikat.
-Amendemen ke-14 Konstitusi Amerika Serikat juga menggunakan istilah orang ( person ) dalam pengaturan yang menyatakan bahwa "Negara bagian manapun tidak boleh merampas kehidupan, kebebasan, atau properti setiap orang, tanpa proses hukum yang semestinya; atau menyangkal kepada setiap orang dalam yurisdiksinya perlindungan hukum yang sama”.
+Bill of Rights Inggris tahun 1689 dan Konstitusi Amerika Serikat menggunakan istilah orang (person) dalam hal yang berkenaan dengan hak-hak dan tanggung jawab fundamental. Istilah pria laki-laki (men) dalam Bill of Rights Inggris merujuk pada pria yang diadili karena pengkhianatan; dan aturan perwakilan proporsional Kongres dalam Amendemen ke-14 Konstitusi Amerika Serikat.
+Amendemen ke-14 Konstitusi Amerika Serikat juga menggunakan istilah orang (person) dalam pengaturan yang menyatakan bahwa "Negara bagian manapun tidak boleh merampas kehidupan, kebebasan, atau properti setiap orang, tanpa proses hukum yang semestinya; atau menyangkal kepada setiap orang dalam yurisdiksinya perlindungan hukum yang sama”.
 Kesetaraan gender
 Motto " Liberté, égalité, fraternité " telah digunakan selama Revolusi Prancis dan masih digunakan sebagai motto resmi pemerintah Prancis. Deklarasi Hak Asasi Manusia dan Warga Negara tahun 1789 Konstitusi Prancis dibingkai dengan dasar ini dalam persamaan hak umat manusia.
 Deklarasi Kemerdekaan Amerika Serikat adalah contoh penegasan kesetaraan manusia sebagai "Semua manusia diciptakan setara" dan kata-kata men dan man mengacu pada laki-laki dan perempuan, yaitu umat manusia. John Locke terkadang dianggap sebagai pendiri bentuk ini.

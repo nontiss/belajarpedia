@@ -1,12 +1,12 @@
 ---
 title: Perumpamaan orang kaya dan Lazarus yang miskin
 category: Injil Lukas
-summary: Perumpamaan orang kaya dan Lazarus yang miskin adalah sebuah perumpamaan yang diajarkan oleh Yesus kepada murid-muridnya Kisah ini tercantum di dalam .
-tags: injil lukas, perumpamaan yesus, perumpamaan, orang, lazarus
+summary: Perumpamaan orang kaya dan Lazarus yang miskin adalah sebuah perumpamaan yang diajarkan oleh Yesus kepada murid-muridnya Kisah ini tercantum di dalam.
+tags: perumpamaan yesus, perumpamaan, orang, lazarus
 ---
 
 - Artikel ini tentang perumpamaan Yesus dari Injil Lukas. Untuk Lazarus yang dibangkitkan Yesus, lihat Lazarus dari Betania. Untuk kegunaan lain dari Lazarus, lihat Lazarus (disambiguasi).
-Perumpamaan orang kaya dan Lazarus yang miskin adalah sebuah perumpamaan yang diajarkan oleh Yesus kepada murid-muridnya Kisah ini tercantum di dalam .
+Perumpamaan orang kaya dan Lazarus yang miskin adalah sebuah perumpamaan yang diajarkan oleh Yesus kepada murid-muridnya Kisah ini tercantum di dalam.
 ## Orang kaya dan Lazarus yang miskin
 Dalam perumpamaan ini, Yesus mengisahkan tentang kehidupan dua orang yang sangat kontras: seorang yang sangat kaya-raya, yang digambarkan selalu mengenakan pakaian yang mahal dan berpesta-pora dalam kemewahan, dan pengemis yang bernama Lazarus yang badannya penuh dengan borok dan menantikan belas-kasihan orang di dekat pintu si orang kaya itu. Untuk mengobati kelaparannya, Lazarus hanya mengharapkan sekadar pemberian sisa-sisa makanan yang jatuh dari meja si orang kaya. Namun jangankan belas-kasihan, yang datang menghampiri Lazarus justru adalah anjing-anjing yang menjilati boroknya. Dari gambaran ini, tampak Yesus ingin melukiskan betapa hinanya keadaan si miskin Lazarus di dunia.
 Pada suatu hari, baik Lazarus maupun si orang kaya itu meninggal dunia. Kini keadaan malah berbalik seratus delapan puluh derajat. Lazarus yang miskin justru disambut oleh para malaikat dan dibawa ke pangkuan Abraham, leluhur Israel. Dari gambaran ini terlihat bahwa Lazarus memperoleh kemuliaan yang tinggi.

@@ -1,17 +1,17 @@
 ---
 title: Pengantar aksara Jawa
 category: Buku pelajaran
-summary: Aksara Jawa dipakai dalam berbagai teks berbahasa Jawa dan beberapa bahasa lain di sekitar wilayah penuturannya. Aksara ini lebih dikenal sebagai Hanacaraka atau Carakan .
+summary: Aksara Jawa dipakai dalam berbagai teks berbahasa Jawa dan beberapa bahasa lain di sekitar wilayah penuturannya. Aksara ini lebih dikenal sebagai Hanacaraka atau Carakan.
 tags: bahasa jawa, pengantar, aksara
 ---
 
-Aksara Jawa dipakai dalam berbagai teks berbahasa Jawa dan beberapa bahasa lain di sekitar wilayah penuturannya. Aksara ini lebih dikenal sebagai Hanacaraka atau Carakan . Buku singkat ini mencoba memaparkan huruf-huruf serta tanda baca yang dipakai dalam aksara ini serta aturan penggunaannya.
+Aksara Jawa dipakai dalam berbagai teks berbahasa Jawa dan beberapa bahasa lain di sekitar wilayah penuturannya. Aksara ini lebih dikenal sebagai Hanacaraka atau Carakan. Buku singkat ini mencoba memaparkan huruf-huruf serta tanda baca yang dipakai dalam aksara ini serta aturan penggunaannya.
 ## Aksara dasar (Aksara Ngalegena)
 Urutan dasar aksara Jawa banyak dikenal orang karena berisi suatu cerita legenda:
 Hana Caraka (Terdapat Pengawal) Data Sawala (Berbeda Pendapat) Padha Jayanya (Sama kuat/hebatnya) Maga Bathanga (Keduanya mati).
 Bagi mereka yang kurang mengenal bahasa Jawa, diperlukan sedikit catatan.
 - /d/, /ɖ/, /j/, /b/, dan /g/ pada bahasa Jawa selalu dibunyikan meletup (ada hembusan h); ini memberikan kesan "berat" pada aksen Jawa.
-- ha , mewakili fonem /a/ dan /ha/. Bila aksara ini terletak di depan suatu kata, akan dibaca /a/. Aturan ini tidak berlaku untuk nama atau kata bahasa asing (selain bahasa Jawa).
+- ha, mewakili fonem /a/ dan /ha/. Bila aksara ini terletak di depan suatu kata, akan dibaca /a/. Aturan ini tidak berlaku untuk nama atau kata bahasa asing (selain bahasa Jawa).
 - da dalam penulisan latin dipakai untuk /d/ dental dan meletup (lidah di belakang pangkal gigi seri atas dan diletupkan). /d/ ini berbeda dari bahasa Indonesia/Melayu.
 - dha dalam penulisan Jawa latin dipakai untuk /ɖ/ (d-retrofleks). Posisi lidah sama dengan /d/ bahasa Melayu/Indonesia tetapi bunyinya diletupkan.
 - tha dalam penulisan Jawa latin dipakai untuk /ʈ/ (t-retrofleks). Posisi lidah sama seperti /d/ tetapi tidak diberatkan. Bunyi ini mirip dengan bila orang beraksen Bali menyuarakan 't'.
@@ -74,19 +74,19 @@ menunjukkan
 Sebagai catatan mengenai aksara murda ini bahwa tidak semua aksara yang ada di Hanacaraka memiliki bentuk Murdanya. Aksara murda dalam Hanacaraka hanya berjumlah 8 buah. Bentuk Murda dalam hanacaraka juga memiliki bentuk pasangan yang memiliki fungsi sama dengan pasangan dalam aksara Jawa.
 Bentuk Aksara Murda serta Pasangan Murda
 ## Aturan Penggunaan
-Untuk aturan penulisan Aksara murda ini hampir sama dengan penulisan aksara-aksara pokok di Hanacaraka, ditambah dengan beberapa aturan tambahan yakni :
+Untuk aturan penulisan Aksara murda ini hampir sama dengan penulisan aksara-aksara pokok di Hanacaraka, ditambah dengan beberapa aturan tambahan yakni:
 - Murda tidak dapat dipakai sebagai sigeg (konsonan penutup suku kata).
 - Bila ditemui aksara murda menjadi sigeg, maka dituliskan bentuk aksara pokoknya.
 - Bila dalam satu kata atau satu kalimat ditemui lebih dari satu aksara murda, maka ada dua aturan yang dapat dipergunakan yakni dengan menuliskan aksara murda terdepannya saja, atau dengan menuliskan keseluruhan dari bentuk aksara mudra yang ditemui.
 ## Contoh Pemakaian Aksara Murda
-Untuk melengkapi aturan penggunaan aksara murda ini, contoh berikut bisa digunakan sebagai acuan untuk menuliskan aksara murda .
+Untuk melengkapi aturan penggunaan aksara murda ini, contoh berikut bisa digunakan sebagai acuan untuk menuliskan aksara murda.
 ## Aksara Swara
 ## Kegunaan Aksara Swara
 Aksara Swara sebagaimana aksara Murda memiliki fungsi dan kegunaan tertentu. Aksara Swara dalam penulisan Hanacaraka digunakan untuk menuliskan aksara vokal yang menjadi suku kata, terutama yang berasal dari bahasa asing, untuk mempertegas pelafalannya.
 ## Bentuk Aksara Swara
-Aksara Swara tidak seperti aksara-aksara yang lain. Aksara ini tidak dilengkapi dengan bentuk pasangan. adapun bentuk Aksara Swara ini adalah sebagai berikut :
+Aksara Swara tidak seperti aksara-aksara yang lain. Aksara ini tidak dilengkapi dengan bentuk pasangan. adapun bentuk Aksara Swara ini adalah sebagai berikut:
 ## Aturan Penulisan Aksara Swara
-Dalam menuliskan Aksara Swara, diikuti aturan penulisan aksara swara sebagai berikut :
+Dalam menuliskan Aksara Swara, diikuti aturan penulisan aksara swara sebagai berikut:
 - Aksara swara tidak dapat dijadikan sebagai aksara pasangan.
 - Bila aksara swara menemui sigegan (konsonan pada akhir suku kata sebelumnya), maka sigegan itu harus dimatikan dengan pangkon.
 - Aksara swara dapat diberikan sandangan wignyan, layar, cecak, suku, wulu dan lainnya.
@@ -108,18 +108,18 @@ Untuk menggunaan Aksara Rekan beserta pasangannya diikuti aturan sebagai berikut
 Berikut ini adalah daftar aksara rekan dan aksara pasangannya yang dilengkapi dengan contoh penggunaan masing-masing aksara.
 ## Alasan dipakainya sandangan
 Sandangan adalah tanda yang dipakai sebagai pengubah bunyi di dalam tulisan Jawa. Di dalam tulisan jawa, aksara yang tidak mendapat sandangan diucapkan sebagai gabungan anatara konsonan dan vokal a. Vokal a di dalam bahasa Jawa mempunya dua macam varian, yakni / / dan /a/.
-- Vokal a dilafalkan seperti o pada kata bom, pokok, tolong, tokoh doi dalam bahasa Indonesia, misalnya :
-- Vokal a dilafalkan /a/, seperti a pada kata pas, ada, siapa, semua di dalam bahasa Indonesia, misalnya :
-Sandangan di dalam aksara jawa dapat dibagi menjadi tiga golongan yakni sebagai berikut :
+- Vokal a dilafalkan seperti o pada kata bom, pokok, tolong, tokoh doi dalam bahasa Indonesia, misalnya:
+- Vokal a dilafalkan /a/, seperti a pada kata pas, ada, siapa, semua di dalam bahasa Indonesia, misalnya:
+Sandangan di dalam aksara jawa dapat dibagi menjadi tiga golongan yakni sebagai berikut:
 - Sandangan Bunyi Vokal (Sandhangan Swara)
 - Sandangan Konsonan Penutup Suku Kata (Sandhangan Panyigeging Wanda)
 - Sandangan Gugus Konsonan
 ## Sandangan bunyi vokal
-Sandangan bunyi vokal ada lima buah. Adapun bentuk dari sandangan bunyi vokal ini adalah :
+Sandangan bunyi vokal ada lima buah. Adapun bentuk dari sandangan bunyi vokal ini adalah:
 ## Pemakaian Sandangan Wulu
-Sandangan Wulu dipakai untuk melambangkan vokal ( i ) di dalam suatu suku kata. Sedangkan wulu ditulis di bagian atas akhir suatu aksara. Apabila selain wulu juga terdapat sandangan yang lain, maka sandangan wulu digeser sedikit ke kiri.
+Sandangan Wulu dipakai untuk melambangkan vokal (i) di dalam suatu suku kata. Sedangkan wulu ditulis di bagian atas akhir suatu aksara. Apabila selain wulu juga terdapat sandangan yang lain, maka sandangan wulu digeser sedikit ke kiri.
 ## Pemakaian Sandangan Suku
-Penulisan sandangan suku dapat dituliskan dalam dua keadaan yaitu :
+Penulisan sandangan suku dapat dituliskan dalam dua keadaan yaitu:
 - Penulisan sandangan suku pada aksara. Sandangan suku dipakai untuk melambangkan bunyi vokal u yang bergabung dengan bunyi konsonan di dalam suatu suku kata, atau vokal U yang tidak dituliskan dengan aksara swara.Sandangan suku dituliskan serangkai di bagian bawah akhir aksara yang mendapatkan sandangan itu.
 - Penulisan sandangan suku pada pasangan. Sandangan suku pada pasangan dituliskan mengikuti letak penulisan pasangan itu. Letak sandangan sukunya sendiri tetap berada pada bagian bawah akhir dari pasangan. Apabila sandangan suku mengikuti pasangan aksara (ka), (ta), atau (la), maka pasangan ini harus dirubah dulu ke dalam bentuk aksara pokoknya dahulu, baru kemudian diberikan sandangan suku.
 ## Pemakaian Sandangan Pepet
@@ -145,18 +145,18 @@ Sandangan wignyan adalah pengganti sigegan ha (konsonan ha di akhir suku). Penul
 ## Pemakaian Sandangan Layar
 Hampir sama dengan sandangan wignyan, sandangan layar digunakan untuk pengganti sigegan ra (konsonan ra di akhir suku). Penulisan layar ditulis dibagian atas akhir aksara yang mengikuti.
 ## Pemakaian Sandangan Cecak
-Sandangan cecak digunakan untuk menuliskan sigegan ng (sepasang konsonan nga di akhir suku kata). ada tiga buah kondisi dalam menuliskan sandangan cecak, yakni :
+Sandangan cecak digunakan untuk menuliskan sigegan ng (sepasang konsonan nga di akhir suku kata). ada tiga buah kondisi dalam menuliskan sandangan cecak, yakni:
 - Sandangan cecak ditulis di atas aksara. Sandangan cecak dituliskan menurut aturan ini bila menemui keadaan aksara yang diikuti tidak memiliki sandangan di atas aksara selain dirinya.
 - Sandangan cecak ditulis di atas aksara belakang sandangan wulu. Apa bila sandangan cecak mengikuti sandangan wulu, maka sandangan cecak dituliskan di belakang sandangan wulu.
-- Sandangan cecak ditulis di atas aksara di dalam pepet. Sandangan cecak ( ) apabila mengikuti sandangan pepet (), maka penulisan cecak di taruh di dalam sandangan pepet. Dalam keadaan ini kedua sandangan penulisannya adalah sebagai berikut : ().
+- Sandangan cecak ditulis di atas aksara di dalam pepet. Sandangan cecak apabila mengikuti sandangan pepet, maka penulisan cecak di taruh di dalam sandangan pepet. Dalam keadaan ini kedua sandangan penulisannya adalah sebagai berikut:.
 ## Pemakaian Sandangan Pangkon
-Tidak seperti ketiga sandangan sebelumnya, sandangan pangkong memiliki beberapa fungsi. Fungsi-fungsi itu adalah :
+Tidak seperti ketiga sandangan sebelumnya, sandangan pangkong memiliki beberapa fungsi. Fungsi-fungsi itu adalah:
 - Sandangan pangkong dipakai sebagai penanda bahwa aksara yang dibubuhi sandangan pangkon itu merupakan aksara mati, aksara penutup suku kata, atau aksara penyigeging wanda. Sandangan pangkong ditulis di belakang aksara yang di bubuhi sandangan itu.
-- Sandangan pangkon dapat juga dipakai sebagai pembatas bagian kalimat atau rincian yang belum selesai, senilai dengan pada lingsa, atau tanda koma (,) di dalam ejaan latin, di samping untuk mematikan aksara. Pada kasus ini pangkong berfungsi ganda.
+- Sandangan pangkon dapat juga dipakai sebagai pembatas bagian kalimat atau rincian yang belum selesai, senilai dengan pada lingsa, atau tanda koma di dalam ejaan latin, di samping untuk mematikan aksara. Pada kasus ini pangkong berfungsi ganda.
 - Contoh:
 - bapak macul, aku angon sapi, adhiku dolanan ijen.
 - Sandangan pangkon dapat ditulis untuk menghindarkan penulisan aksara yang bersusun lebih dari dua tingkat.
-- Contoh :
+- Contoh:
 - benik klambi
 ## Sandangan gugus konsonan/wyanjana
 Gugus konsonan adalah kumpulan dari dua konsonan dalam Hanacaraka yang akan membentuk suatu suku kata. sebagai contoh kraton yang dapat dipisah menjadi kra-ton. suku kata kra memiliki gugus konsonan kr. Di dalam Hanacaraka ada lima buah gugus konsonan yang digunakan dalam bentuk sandangan.
@@ -171,32 +171,32 @@ Sandangan Pengkal dipakai untuk melambangkan konsonan yang bergabung dengan kons
 Singkatan adalah kependekan bentuk (kata atau kelompok kata) yang berupa huruf atau gabungan huruf, baik yang dilafalkan huruf demi huruf ataupun yang tidak.
 Sedangkan Akronim adalah kependekan yang berupa gabungan huruf atau suku kata atau bagian lain yang ditulis dan dilafalkan sebagai kata yang wajar.
 Singkatan dan akronim itu lazimnya dibuat berdasarkan atas tulisan beraksara latin. Untuk singkatan yang tidak dapat diucapkan sebagai mana layaknya sebuah kata, maka penulisannya adalah seperti apa yang terucap dari singkatan itu. Sedangkan akronim yang bisa diucapkan sebagai kata, maka dituliskan sebagai mana layaknya sebuah kata.
-Untuk menuliskan singkatan pada perangkat lunak ini, gunakan huruf besar semua. contoh : PPKI, PPPK, MPR, DPR dan lain sebagainya
+Untuk menuliskan singkatan pada perangkat lunak ini, gunakan huruf besar semua. contoh: PPKI, PPPK, MPR, DPR dan lain sebagainya
 ## Angka dan lambang bilangan
 - Angka dipakai untuk menyatakan lambang bilangan atau nomor. Angka jawa adalah sebagai berikut
 - Angka dipakai untuk menyatakan angka dipakai untuk menyatakan (i) Ukuran panjang, berat, luas, dan isi, (ii) satuan waktu, (iii) nilai uang, dan (iv) kuantitas. Penulisan angka untuk kasus ini dilakukan dengan mengapitkan tanda pada pangkat di awal dan di akhir penulisan angka.
-Contoh :
+Contoh:
 - Dawane 35 cm.
 - Bobotku 65 kilogram.
 Untuk menuliskan satuan dari suatu bilangan, maka satuan itu bisa dituliskan dalam bentuk kata lengkapnya. sebagai contoh kilogram, meter, kilometer, dan sebagainya.
-Pada Perangkat lunak ini juga mendukung perubahan bentuk huruf dari bentuk satuan (tidak normal) ke bentuk pengucapannya. Adapun dukungan satuan/besaran yang ditangani yakni :
+Pada Perangkat lunak ini juga mendukung perubahan bentuk huruf dari bentuk satuan (tidak normal) ke bentuk pengucapannya. Adapun dukungan satuan/besaran yang ditangani yakni:
 Tabel tak normal dan kata normal.
 ## Tanda baca
-Dalam Hanacaraka terdapat pula tanda-tanda baca yang digunakan dalam penulisan kalimat, paragraf dan lainnya. Bentuk tanda baca yang ditangani dalam perangkat lunak ini ada 4 buah yakni :
+Dalam Hanacaraka terdapat pula tanda-tanda baca yang digunakan dalam penulisan kalimat, paragraf dan lainnya. Bentuk tanda baca yang ditangani dalam perangkat lunak ini ada 4 buah yakni:
 - Pada Adeg-adeg
 Pada adeg-adeg dipakai di depan kalimat pada tiap-tiap awal alinea.
 - Pada Adeg
 Pada adeg dipakai untuk menandakan bagian tertentu dari suatu teks yang perlu diperhatikan, hampir setara dengan tanda kurung.
 - Pada Lingsa
-Pada lingsa dipakai pada akhir bagian kalimat sebagai tanda intonasi setengah selesai. Tanda ini hampir setara dengan penggunaan koma(,).
+Pada lingsa dipakai pada akhir bagian kalimat sebagai tanda intonasi setengah selesai. Tanda ini hampir setara dengan penggunaan koma.
 Contoh: wong gedhe, dhuwur, lan pakulitane ireng.
 - Pada Lungsi
 Pada lungsi dipakai pada akhir suatu kalimat. Tanda ini hampir setara dengan titik.
 Contoh: wis meh jam telu esuk, sumini durung bisa turu. pikirane goreh. goreh amarga mikirna bojone kang wis telung dina iki durung mulih.
 - Pada Pangkat
-Pada pangkat mempunyai beberapa fungsi tertentu, yang pada contoh berikut diperagakan sebagai titik dua (:)
-- Pada pangkat dipakai pada akhir pernyataan lengkap jika diikuti rangkaian atau pemerian. Contoh; aku arep tuku bala pecah : mangkok, piring, lan gelas.
-- Karena kebanyakan dari angka Jawa memiliki bentuk yang sama dengan aksara huruf, Pada pangkat dipakai untuk menandakan suatu simbol sebagai angka dengan mengapitnya. Contoh; Ibu mundhut emas :75: gram.
-- Pada pangkat dipakai untuk mengapit petikan langsung. Contoh; Ibu ngendika, :sapa kancamu:
+Pada pangkat mempunyai beberapa fungsi tertentu, yang pada contoh berikut diperagakan sebagai titik dua 
+- Pada pangkat dipakai pada akhir pernyataan lengkap jika diikuti rangkaian atau pemerian. Contoh; aku arep tuku bala pecah: mangkok, piring, lan gelas.
+- Karena kebanyakan dari angka Jawa memiliki bentuk yang sama dengan aksara huruf, Pada pangkat dipakai untuk menandakan suatu simbol sebagai angka dengan mengapitnya. Contoh; Ibu mundhut emas:75: gram.
+- Pada pangkat dipakai untuk mengapit petikan langsung. Contoh; Ibu ngendika:sapa kancamu:
 
 Sumber: Wikibuku Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikibooks.org/wiki/Pengantar_aksara_Jawa

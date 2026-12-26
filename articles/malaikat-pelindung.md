@@ -2,7 +2,7 @@
 title: Malaikat pelindung
 category: Malaikat
 summary: Malaikat pelindung adalah malaikat, yang memiliki tugas untuk melindungi dan membimbing seseorang. Kepercayaan pada makhluk pelindung dapat ditelusuri di seluruh zaman kuno.
-tags: malaikat, istilah dalam gereja katolik roma, doktrin dan teologi katolik, pelindung
+tags: istilah dalam gereja katolik roma, doktrin dan teologi katolik, pelindung
 ---
 
 Malaikat pelindung adalah malaikat, yang memiliki tugas untuk melindungi dan membimbing seseorang. Kepercayaan pada makhluk pelindung dapat ditelusuri di seluruh zaman kuno. Gagasan tentang malaikat yang menjaga orang memainkan peran utama dalam Yudaisme Kuno. Dalam agama Kristen, hierarki malaikat dikembangkan secara luas pada abad ke-5 oleh Pseudo-Dionysius the Areopagite.
@@ -24,7 +24,7 @@ Keyakinan bahwa malaikat pelindung akan melindungi seseorang dari bahaya dapat d
 Mazmur 91:11-12
 Keyakinan bahwa malaikat dapat menjadi pemandu dan pendoa syafaat bagi manusia dapat ditemukan dalam Ayub 33: 23-26, dan dalam Daniel 10:13 malaikat tampaknya ditugaskan di negara-negara atau kerajaan tertentu.
 ## Menurut Katolik
-Kepercayaan bahwa Tuhan mengirimkan Roh untuk melindungi seorang insani merupakan sebuah kepercayaan yang tersebar luas pada filsafat Yunani kuno. Plato juga menuliskannya pada dialognya Phaedo . Dengan cara yang sama, kepercayaan ini muncul pada Perjanjian Lama, meski tidak secara spesifik diperikan. Henokh 100:5 berkata bahwa mereka yang bajik memiliki malaikat pelindung.
+Kepercayaan bahwa Tuhan mengirimkan Roh untuk melindungi seorang insani merupakan sebuah kepercayaan yang tersebar luas pada filsafat Yunani kuno. Plato juga menuliskannya pada dialognya Phaedo. Dengan cara yang sama, kepercayaan ini muncul pada Perjanjian Lama, meski tidak secara spesifik diperikan. Henokh 100:5 berkata bahwa mereka yang bajik memiliki malaikat pelindung.
 Apakah malaikat pelindung menjaga setiap orang, tidak secara konsisten dipercayai atau dipegang dalam pemikiran Kristen.
 Santo Ambrosius percaya bahwa orang-orang suci kehilangan malaikat pelindung mereka agar mereka bisa berjuang dan tetap bertekun dengan lebih hebat. Santo Hieronimus dan Basilius berkata bahwa dosa menjauhkan manusia dari malaikat pelindung. Konsep malaikat pelindung dan hierarki mereka dikembangkan secara luas oleh Pseudo-Dionisius dari Areopagus pada abad ke-5 dan memiliki pengaruh yang kuat pada seni dan devosi kerakyatan.
 Teolog Gereja Kristen pertama yang menguraikan skema yang spesifik untuk malaikat pelindung adalah Honorius dari Autun. Ia mengatakan bahwa pada saat memasuki tubuh kepada setiap jiwa ditetapkan seorang malaikat pelindung. Thomas Aquinas setuju dengan pendapat ini dan menerangkan lebih jauh bahwa malaikat yang paling rendah peringkatnyalah yang berfungsi sebagai pelindung. Namun Duns Scotus mengatakan bahwa malaikat manapun juga dapat menerima misi tersebut.

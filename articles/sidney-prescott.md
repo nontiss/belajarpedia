@@ -2,7 +2,7 @@
 title: Sidney Prescott
 category: Tokoh fiktif
 summary: Sidney Prescott (lahir 1979) adalah tokoh fiksi utama dalam serial film Scream. Dia muncul di lima film pertama, dan diperankan oleh aktris asal Kanada, Neve Campbell.
-tags: tokoh fiktif, karakter scream, sidney, prescott
+tags: karakter scream, sidney, prescott
 ---
 
 Sidney Prescott (lahir 1979) adalah tokoh fiksi utama dalam serial film Scream. Dia muncul di lima film pertama, dan diperankan oleh aktris asal Kanada, Neve Campbell. Dia ditampilkan sebagai sosok yang pintar, mandiri, dan semakin lama semakin kuat dalam perkembangan serialnya, yang selalu diburu oleh kejahatan pembunuhan dalam hidupnya. Sidney kembali muncul di film kelima untuk membantu karakter-karakter baru menghentikan Ghostface, tetapi tidak kembali di film keenam dan disebutkan bahwa dia membawa keluarganya untuk bersembunyi akibat kembalinya Ghostface.
@@ -18,7 +18,7 @@ Dua tahun sebelum bertemu ayah Sidney, Maureen Prescott sang ibu bekerja sebagai
 Ketika Roman mencoba untuk menghubungi Maureen, dia berkata bahwa Sidneylah satu-satunya anaknya (karena Sidney hanyalah anak Maureen yang keberadaannya "direstui" dirinya). Karena kesal telah ditolak, Roman menjadi seorang psikopat. Penuh dengan dendam, ia memanipulasi Billy Loomis untuk membunuh Maureen dengan berkata kepadanya tentang hubungan Maureen dengan ayah Billy. Dia juga memberikan Billy seorang kambing hitam. Mengartikan bahwa Romanlah yang membuat kejadian di kedua film sebelumnya terjadi. Setelah menyaksikan Roman membunuh Milton, Sidney membunuh saudaranya sendiri di kepala. Uniknya, dalam film Scream, para penjahat yang tampil terakhir meninggal dengan tembakan Sidney di kepala.
 Trilogi berakhir dengan keadaan yang ambiguisme akan keadaan Sidney. Mungkin ia sudah tidak merasakan ketakutan lagi karena sumbernya sudah selesai.
 ## Scream 4
-Campbell telah setuju dan bermain lagi sebagai Sidney di Scream 4 , dan akan dirilis tanggal 15 April 2011. Dalam sebuah wawancara, Craven berkata bahwa tiada lagi pembunuhan sejak tahun 2000, beberapa sekuel Stab telah dibuat dan dirilis. Dia menyatakan bahwa Sidney telah bisa mengontrol masa lalunya, bahkan membuat sebuah buku yang sukses tentang serangan yang diterimanya.
+Campbell telah setuju dan bermain lagi sebagai Sidney di Scream 4, dan akan dirilis tanggal 15 April 2011. Dalam sebuah wawancara, Craven berkata bahwa tiada lagi pembunuhan sejak tahun 2000, beberapa sekuel Stab telah dibuat dan dirilis. Dia menyatakan bahwa Sidney telah bisa mengontrol masa lalunya, bahkan membuat sebuah buku yang sukses tentang serangan yang diterimanya.
 Aktris Emma Roberts bermain sebagai sepupu Sidney, Jill Roberts, yang akan menjadi tokoh utama dalam film ini.
 ## Hubungan
 - Ayah: Neil Prescott

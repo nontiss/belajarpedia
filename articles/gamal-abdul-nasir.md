@@ -1,11 +1,11 @@
 ---
 title: Gamal Abdul Nasir
 category: Presiden Mesir
-summary: Gamal Abdul Nasir (bahasa Arab: جمال عبد الناصر; ) merupakan presiden kedua Mesir, dan mungkin merupakan salah seorang negarawan Arab yang paling terkemuka dalam sejarah.
-tags: presiden mesir, perdana menteri mesir, pemimpin perang dingin, gamal, abdul
+summary: Gamal Abdul Nasir (bahasa Arab: جمال عبد الناصر) merupakan presiden kedua Mesir, dan mungkin merupakan salah seorang negarawan Arab yang paling terkemuka dalam sejarah.
+tags: perdana menteri mesir, pemimpin perang dingin, gamal, abdul
 ---
 
-Gamal Abdul Nasir (bahasa Arab: جمال عبد الناصر; ) merupakan presiden kedua Mesir, dan mungkin merupakan salah seorang negarawan Arab yang paling terkemuka dalam sejarah.
+Gamal Abdul Nasir (bahasa Arab: جمال عبد الناصر) merupakan presiden kedua Mesir, dan mungkin merupakan salah seorang negarawan Arab yang paling terkemuka dalam sejarah.
 Gamal Abdul Nasir dilahirkan di Iskandariah (Alexandria) dan aktif dalam gerakan Mesir menentang penjajahan dan kekuasaan asing ketika di Akademi Militer. Gamal Abdul Nasir berpangkat Mayor ketika terlibat dalam Perang Kemerdekaan Israel pada tahun 1948.
 Selama beberapa bulan pada akhir perperangan, Gamal Abdul Nasir dan pasukannya terperangkap dalam kawasan yang dikenal sebagai "Poket Faluja". Ketika perdamaian tercapai, Gamal Abdul Nasir kembali ke Mesir. Pada tahun 1952, Gamal Abdul Nasir memimpin Angkatan Bersenjata Mesir dalam kudeta yang menggulingkan Raja Farouk I.
 Pada awal 1954, Gamal Abdul Nasir menangkap dan menahan presiden Mesir ketika itu, jendral Muhammad Naguib, dan pada 25 Februari 1954 Gamal Abdul Nasir menjadi Kepala Negara Mesir. Dua tahun kemudian, Gamal Abdul Nasir menjadi calon tunggal dalam pemilu presiden dan dilantik menjadi presiden Mesir kedua. Pada masa pemerintahannya, Gamal Abdul Nasir membangkitkan Nasionalisme Arab dan Pan-Arabisme, menasionalisasi terusan Suez yang mengakibatkan krisis Suez yang membuat Mesir berhadapan dengan Prancis, Inggris dan Israel yang memiliki kepentingan terhadap terusan itu. Krisis ini berakhir dengan keputusan dunia Internasional yang menguntungkan Mesir serta terusan Suez resmi berada dalam kedaulatan Mesir. Kemudian mengadakan proyek infrastruktur besar-besaran di antaranya adalah proyek Bendungan Aswan dengan bantuan pemerintah Uni Soviet.

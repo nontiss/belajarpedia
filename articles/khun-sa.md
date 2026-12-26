@@ -2,7 +2,7 @@
 title: Khun Sa
 category: Kelahiran 1933
 summary: Khun Sa adalah seorang panglima militer di Burma. Dia terkenal dengan sebutan Jendral Candu karena sebagai penyelundup candu di kawasan Segitiga Emas.
-tags: kelahiran 1933, tokoh tionghoa-myanmar
+tags: tokoh tionghoa-myanmar
 ---
 
 Khun Sa adalah seorang panglima militer di Burma. Dia terkenal dengan sebutan Jendral Candu karena sebagai penyelundup candu di kawasan Segitiga Emas.

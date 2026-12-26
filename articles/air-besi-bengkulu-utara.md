@@ -1,11 +1,11 @@
 ---
 title: Air Besi, Bengkulu Utara
 category: Ensiklopedia
-summary: Air Besi atau dalam bahasa Rejang dikenal sebagai Bioa Bêsai ( Biowa Bêsai ), adalah salah satu dari 19 kecamatan di Kabupaten Bengkulu Utara, Bengkulu, Indonesia.
+summary: Air Besi atau dalam bahasa Rejang dikenal sebagai Bioa Bêsai (Biowa Bêsai), adalah salah satu dari 19 kecamatan di Kabupaten Bengkulu Utara, Bengkulu, Indonesia.
 tags: bengkulu, utara
 ---
 
-Air Besi atau dalam bahasa Rejang dikenal sebagai Bioa Bêsai ( Biowa Bêsai ), adalah salah satu dari 19 kecamatan di Kabupaten Bengkulu Utara, Bengkulu, Indonesia. Kecamatan ini mewarisi nama dan wilayah salah satu marga Rejang yang berada di kawasan pesisir, yaitu marga Air Besi. Kecamatan ini terletak di sebelah selatan ibu kota kabupaten di Arga Makmur.
+Air Besi atau dalam bahasa Rejang dikenal sebagai Bioa Bêsai (Biowa Bêsai), adalah salah satu dari 19 kecamatan di Kabupaten Bengkulu Utara, Bengkulu, Indonesia. Kecamatan ini mewarisi nama dan wilayah salah satu marga Rejang yang berada di kawasan pesisir, yaitu marga Air Besi. Kecamatan ini terletak di sebelah selatan ibu kota kabupaten di Arga Makmur.
 ## Kondisi wilayah
 ## Geografi dan iklim
 Wilayah kecamatan ini membentang dari pesisir Samudra Hindia yang rawan tsunami di sebelah selatan hingga ke daerah pedalaman. Topografi wilayahnya terdiri dari dataran rendah serta kawasan lereng dan perbukitan yang tidak terlalu tinggi, dengan ketinggian rata-rata 25–50 m.dpl. Jenis tanah di Air Besi didominasi oleh podsolik merah kuning dan latosol. Air Besi beriklim tropis sebagaimana umumnya wilayah Indonesia. Curah hujan cukup tinggi, mencapai 1.000-2.000 mm per tahun, dengan variasi antarbulan yang tidak terlalu kentara.

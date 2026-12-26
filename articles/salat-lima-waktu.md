@@ -2,7 +2,7 @@
 title: Salat lima waktu
 category: Salat lima waktu
 summary: Salat lima waktu adalah salat yang hukumnya fardhu 'ain dan dikerjakan pada waktu tertentu, sebanyak lima kali sehari. Salat lima waktu merupakan salah satu dari lima rukun Islam.
-tags: salat lima waktu, salat, waktu
+tags: salat, waktu
 ---
 
 Salat lima waktu adalah salat yang hukumnya fardhu 'ain dan dikerjakan pada waktu tertentu, sebanyak lima kali sehari. Salat lima waktu merupakan salah satu dari lima rukun Islam. Allah menurunkan perintah salat lima waktu ketika peristiwa Isra Mikraj. Salat ini hukumnya fardu ain (wajib), yakni wajib dilaksanakan oleh setiap Muslim yang telah baligh, kecuali berhalangan karena sakit keras, gangguan kejiwaan, haid, dan sebagainya. Khusus untuk sakit atau disabilitas yang membatasi umat menjalankan salat sebagaimana mestinya, maka mereka diperbolehkan melakukan salat dalam posisi duduk atau berbaring semampu mereka.
@@ -21,18 +21,18 @@ Salat Asar dilaksanakan dalam empat rakaat wajib.
 Magrib diawali sesaat waktu sore menjelang malam setelah matahari terbenam berakhir, dan berakhir setelah syafak selesai dan waktu isya dimulai. Terbenam matahari di sini berarti seluruh "piringan" matahari telah "masuk" di bawah horizon (cakrawala).
 Salat Magrib dilaksanakan dalam tiga rakaat wajib.
 ## Isya
-Isya diawali setelah waktu magrib yang ditandai dengan hilangnya cahaya merah ( syafak ) di langit, dan berakhir ketika fajar sadik muncul. Salat Isya dilaksanakan dalam empat rakaat wajib. Menurut Imam Syiah, Salat Isya boleh dilakukan setelah mengerjakan Salat Magrib.
+Isya diawali setelah waktu magrib yang ditandai dengan hilangnya cahaya merah (syafak) di langit, dan berakhir ketika fajar sadik muncul. Salat Isya dilaksanakan dalam empat rakaat wajib. Menurut Imam Syiah, Salat Isya boleh dilakukan setelah mengerjakan Salat Magrib.
 ## Penggunaan aram
-Sesaat setelah matahari terbenam di bawah horizon (ufuk barat), langit masih memiliki cahaya Matahari yang direfraksikan oleh atmosfer Bumi. Hal ini membuat langit tidak langsung menjadi gelap. Dari segi astronomis, cahaya di langit yang terdapat sebelum matahari terbit atau setelah matahari terbenam dinamakan aram atau syafak ( ). Secara astronomis, terdapat tiga definisi aram:
-- Aram sipil , yakni ketika matahari berada 6° di bawah horizon
-- Aram nautikal , yakni ketika matahari berada 12° di bawah horizon
-- Aram astronomis , yakni ketika matahari berada 18° di bawah horizon
+Sesaat setelah matahari terbenam di bawah horizon (ufuk barat), langit masih memiliki cahaya Matahari yang direfraksikan oleh atmosfer Bumi. Hal ini membuat langit tidak langsung menjadi gelap. Dari segi astronomis, cahaya di langit yang terdapat sebelum matahari terbit atau setelah matahari terbenam dinamakan aram atau syafak. Secara astronomis, terdapat tiga definisi aram:
+- Aram sipil, yakni ketika matahari berada 6° di bawah horizon
+- Aram nautikal, yakni ketika matahari berada 12° di bawah horizon
+- Aram astronomis, yakni ketika matahari berada 18° di bawah horizon
 Secara astronomis, waktu Subuh merupakan kebalikan dari waktu Isya. Menjelang pagi hari, fajar biasanya ditandai dengan adanya cahaya yang menjulang tinggi (vertikal) di ufuk timur, yang dinamakan "fajar kazib", atau dalam istilah ilmiahnya disebut cahaya zodiak. Cahaya tersebut kemudian menyebar di cakrawala (secara horizontal), dan ini dinamakan "fajar sadik".
 Bagi penentuan jadwal waktu salat (yakni munculnya fajar sadik dan hilangnya cahaya aram di petang hari), terdapat variasi penentuan sudut aram oleh berbagai organisasi. Banyak di antara umat Muslim menggunakan aram astronomis sebagai waktu fajar sadik. Sebagian yang lain menetapkan kriteria fajar sadik terjadi ketika matahari berada pada derajat 17°, 19°, 20°, dan bahkan 21° dari ufuk. Sebagian yang lain bahkan menggunakan kriteria penambahan 90 menit, 75 menit, atau 60 menit.
-Sebuah penelitian dan observasi di berbagai tempat di dunia menunjukkan bahwa penentuan sudut aram tertentu ternyata tidak valid untuk setiap tempat di Bumi terhadap peristiwa fajar sadik dan hilangnya syafak . Peristiwa tersebut dipengaruhi oleh letak lintang dan musim yang bervariasi di berbagai tempat di dunia.
+Sebuah penelitian dan observasi di berbagai tempat di dunia menunjukkan bahwa penentuan sudut aram tertentu ternyata tidak valid untuk setiap tempat di Bumi terhadap peristiwa fajar sadik dan hilangnya syafak. Peristiwa tersebut dipengaruhi oleh letak lintang dan musim yang bervariasi di berbagai tempat di dunia.
 ## Istilah lain
 ## Istiwa
-Waktu istiwa ( zawal ) terjadi ketika matahari berada di titik tertinggi. Istiwa juga dikenal dengan sebutan "tengah hari" ( ). Pada saat istiwa, mengerjakan ibadah salat (baik wajib maupun sunah) adalah haram. Waktu "tengah hari" dapat dilihat pada almanak astronomi atau dihitung dengan menggunakan algoritma tertentu.
+Waktu istiwa (zawal) terjadi ketika matahari berada di titik tertinggi. Istiwa juga dikenal dengan sebutan "tengah hari". Pada saat istiwa, mengerjakan ibadah salat (baik wajib maupun sunah) adalah haram. Waktu "tengah hari" dapat dilihat pada almanak astronomi atau dihitung dengan menggunakan algoritma tertentu.
 ## Syuruk
 Syuruk (terbit) merupakan waktu matahari terbit. Waktu syuruk menandakan berakhirnya waktu subuh. Waktu matahari terbit dapat dilihat pada almanak astronomi atau dihitung dengan menggunakan algoritma tertentu.
 ## Imsak

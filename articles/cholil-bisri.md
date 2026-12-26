@@ -1,11 +1,11 @@
 ---
 title: Cholil Bisri
 category: Tokoh Jawa
-summary: Muhammad Cholil Bisri ( ) merupakan seorang ulama dan politikus Indonesia. Dia merupakan Wakil Ketua Majelis Permusyawaratan Rakyat sejak 2002 hingga 2004. Ia ikut mendirikan Partai Kebangkitan Bangsa.
-tags: tokoh jawa, tokoh jawa tengah, tokoh dari rembang, cholil, bisri
+summary: Muhammad Cholil Bisri merupakan seorang ulama dan politikus Indonesia. Dia merupakan Wakil Ketua Majelis Permusyawaratan Rakyat sejak 2002 hingga 2004. Ia ikut mendirikan Partai Kebangkitan Bangsa.
+tags: tokoh jawa tengah, tokoh dari rembang, cholil, bisri
 ---
 
-Muhammad Cholil Bisri ( ) merupakan seorang ulama dan politikus Indonesia. Dia merupakan Wakil Ketua Majelis Permusyawaratan Rakyat sejak 2002 hingga 2004. Ia ikut mendirikan Partai Kebangkitan Bangsa.
+Muhammad Cholil Bisri merupakan seorang ulama dan politikus Indonesia. Dia merupakan Wakil Ketua Majelis Permusyawaratan Rakyat sejak 2002 hingga 2004. Ia ikut mendirikan Partai Kebangkitan Bangsa.
 ## Sosok
 Ayahnya K.H. Bisri Mustofa adalah seorang Kyai yang disegani di pulau Jawa pada masa 1960-1978. Ayahnya, sebagai menantu Kyai Kholil bin Harun Kasingan yang terkenal di tanah Jawa sebagai ahli Nahwu (tata bahasa Arab) dan ilmu Manthiq (seni logika), memiliki kewajiban melanjutkan perjuangan mertuanya.
 Masa kecil Cholil Bisri dihabiskan di pengungsian. Bergaul dengan Laskar Hisbullah karena saat itu Ayahnya turut serta mengangkat senjata bersama santri-santri dengan mengajak anak istrinya.

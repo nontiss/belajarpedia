@@ -2,7 +2,7 @@
 title: Santiago Ramón y Cajal
 category: Dokter Spanyol
 summary: Santiago Ramón y Cajal (1 Mei 1852 – 17 Oktober 1934) adalah seorang ahli histologi, dokter, dan penerima hadiah Nobel bekebangsaan Spanyol. Ia juga merupakan salah satu yang mendirikan ilmu saraf modern.
-tags: dokter spanyol, ahli anatomi spanyol, pemenang hadiah nobel dalam bidang fisiologi atau kedokteran, santiago, cajal
+tags: ahli anatomi spanyol, pemenang hadiah nobel dalam bidang fisiologi atau kedokteran, santiago, cajal
 ---
 
 Santiago Ramón y Cajal (1 Mei 1852 – 17 Oktober 1934) adalah seorang ahli histologi, dokter, dan penerima hadiah Nobel bekebangsaan Spanyol. Ia juga merupakan salah satu yang mendirikan ilmu saraf modern.

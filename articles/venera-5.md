@@ -2,7 +2,7 @@
 title: Venera 5
 category: Misi ke Venus
 summary: Venera 5 (Rusia: Венера-5 yang berarti Venus 5) (pabrik penunjukan: 2V (V-69)) adalah probe dalam program luar angkasa Soviet Venera untuk eksplorasi Venus.
-tags: misi ke venus, wahana antariksa yang diluncurkan tahun 1969, venera
+tags: wahana antariksa yang diluncurkan tahun 1969, venera
 ---
 
 Venera 5 (Rusia: Венера-5 yang berarti Venus 5) (pabrik penunjukan: 2V (V-69)) adalah probe dalam program luar angkasa Soviet Venera untuk eksplorasi Venus.
@@ -11,7 +11,7 @@ Venera 5 diluncurkan ke Venus untuk memperoleh data atmosfer. Pesawat ruang angk
 Keberhasilan Venera 4 pada tahun 1967 mengungkap bahwa atmosfer Venus jauh lebih padat daripada perkiraan sebelumnya. Data tersebut menunjukkan bahwa tekanan dan suhu di atmosfer bawah jauh lebih tinggi sehingga kapsul Venera 4 berhenti mengirimkan data sebelum mencapai permukaan.
 Berdasarkan hasil tersebut, para insinyur Uni Soviet memodifikasi desain kapsul Venera 5 dan Venera 6. Massa kapsul dikurangi agar laju penurunannya lebih cepat, sementara struktur dan sistem instrumen diperkuat sehingga diharapkan dapat bertahan lebih lama dalam tekanan atmosfer yang sangat tinggi.
 ## Deskripsi wahana
-Venera 5 memiliki massa peluncuran sekitar 1.130 kilogram dan terdiri atas modul antariksa ( bus ) serta kapsul masuk atmosfer berbentuk bola.
+Venera 5 memiliki massa peluncuran sekitar 1.130 kilogram dan terdiri atas modul antariksa (bus) serta kapsul masuk atmosfer berbentuk bola.
 Kapsul tersebut membawa berbagai instrumen ilmiah untuk mengukur:
 - Komposisi kimia atmosfer.
 - Suhu dan tekanan atmosfer.

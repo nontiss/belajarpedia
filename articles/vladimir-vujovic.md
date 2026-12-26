@@ -1,11 +1,11 @@
 ---
 title: Vladimir Vujović
 category: Pemain sepak bola Montenegro
-summary: Vladimir Vujović ( ; lahir 23 Juli 1982) adalah seorang mantan pemain sepak bola profesional yang sekarang menjadi asisten pelatih.
-tags: pemain sepak bola montenegro, pemain persib bandung, pemain bhayangkara fc, vladimir, vujovi
+summary: Vladimir Vujović (lahir 23 Juli 1982) adalah seorang mantan pemain sepak bola profesional yang sekarang menjadi asisten pelatih.
+tags: pemain persib bandung, pemain bhayangkara fc, vladimir, vujovi
 ---
 
-Vladimir Vujović ( ; lahir 23 Juli 1982) adalah seorang mantan pemain sepak bola profesional yang sekarang menjadi asisten pelatih.
+Vladimir Vujović (lahir 23 Juli 1982) adalah seorang mantan pemain sepak bola profesional yang sekarang menjadi asisten pelatih.
 ## Karier klub
 ## Morgren
 Vujović memulai karier bermainnya di klub kampung halamannya, FK Mogren. Dia melakukan debut seniornya dengan tampil dua kali untuk Mogren pada Liga Utama RF Yugoslavia musim 1999–2000. Mogren mengakhiri musim di peringkat ke-19 dan terdegradasi. Hal itu kemudian membuka jalan bagi Vujović untuk menjadi pemain inti reguler Mogren pada musim berikutnya di Liga Kedua FR Yugoslavia 2000–01, dengan mencatat 20 penampilan. Mogren tampil baik dan finis di peringkat ketiga, tetapi tidak cukup untuk promosi kembali ke kasta tertinggi nasional.

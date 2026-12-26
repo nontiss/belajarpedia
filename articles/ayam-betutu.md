@@ -2,7 +2,7 @@
 title: Ayam betutu
 category: Hidangan Bali
 summary: Ayam Betutu adalah makanan tradisional khas Bali yang terbuat dari ayam atau bebek utuh yang berisi bumbu, kemudian dipanggang dengan bara sekam.
-tags: hidangan bali, hidangan daging ayam, warisan budaya takbenda indonesia, betutu
+tags: hidangan daging ayam, warisan budaya takbenda indonesia, betutu
 ---
 
 Ayam Betutu adalah makanan tradisional khas Bali yang terbuat dari ayam atau bebek utuh yang berisi bumbu, kemudian dipanggang dengan bara sekam. Ayam betutu merupakan jenis lauk pauk yang dibuat dari daging ayam yang telah dibersihkan, kemudian dibalurkan bumbu khas Bali yang dikenal dengan "base genep" di seluruh permukaan daging ayam dan sebagian lagi dimasukkan ke dalam rongga abdomennya. Daging ayam yang telah dibumbui kemudian direbus atau langsung dibakar hingga menghasilkan aroma yang khas. Aroma yang muncul disebabkan karena adanya pemanasan yang menyebabkan air dan lemak daging ikut menguap. Makin banyak uap yang dihasilkan, makin kuat dan enak aromanya.

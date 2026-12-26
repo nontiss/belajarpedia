@@ -2,7 +2,7 @@
 title: Aku Cinta Kamu (film)
 category: Film drama
 summary: Aku Cinta Kamu adalah film drama antalogi Indonesia yang dirilis pada 6 Maret 2014. Memiliki 4 kisah dari 4 lagu ciptaan Piyu berjudul Firasatku, Cinta Itu Adalah, Sakit Hati, dan Jernih.
-tags: film drama, film antologi, film indonesia, cinta
+tags: film antologi, film indonesia, cinta
 ---
 
 Aku Cinta Kamu adalah film drama antalogi Indonesia yang dirilis pada 6 Maret 2014. Memiliki 4 kisah dari 4 lagu ciptaan Piyu berjudul Firasatku, Cinta Itu Adalah, Sakit Hati, dan Jernih.

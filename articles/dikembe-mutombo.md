@@ -1,12 +1,12 @@
 ---
 title: Dikembe Mutombo
 category: Kelahiran 1966
-summary: Dikembe Mutombo Mpolondo Mukamba Jean-Jacques Wamutombo ( ) adalah seorang pemain bola basket profesional Kongo-Amerika. Dia bermain 18 musim di National Basketball Association (NBA).
-tags: kelahiran 1966, pemain bola basket republik demokratik kongo, dikembe, mutombo
+summary: Dikembe Mutombo Mpolondo Mukamba Jean-Jacques Wamutombo adalah seorang pemain bola basket profesional Kongo-Amerika. Dia bermain 18 musim di National Basketball Association (NBA).
+tags: pemain bola basket republik demokratik kongo, dikembe, mutombo
 ---
 
-Dikembe Mutombo Mpolondo Mukamba Jean-Jacques Wamutombo ( ) adalah seorang pemain bola basket profesional Kongo-Amerika. Dia bermain 18 musim di National Basketball Association (NBA). Dijuluki " Gunung Mutombo " karena kehebatan pertahanannya, ia umumnya dianggap sebagai salah satu pemblokir tembakan dan pemain bertahan terhebat sepanjang masa. Di luar bola basket, ia dikenal karena pekerjaan kemanusiaannya.
-A , center, Mutombo pindah ke Amerika Serikat dari Republik Demokratik Kongo pada usia 21 tahun untuk bermain bola basket perguruan tinggi untuk Georgetown Hoyas. Pada tahun 1991, Denver Nuggets memilihnya dengan pilihan keseluruhan keempat dari draft NBA. Selama karier NBA-nya, dia bermain untuk enam tim, di Final NBA untuk Philadelphia 76ers pada tahun 2001 dan untuk New Jersey Nets pada tahun 2003. Dia menerima NBA Defensive Player of the Year Award empat kali, imbang dengan Ben Wallace dan Rudy Gobert untuk penghargaan terbanyak. Dia memimpin NBA dalam tembakan yang diblok tiga kali, memimpin liga dalam rebound dua kali, dan masuk dalam delapan tim All-Star. Pada tanggal 10 Januari 2007, ia mencapai tempat kedua dalam daftar pemimpin karier NBA dalam tembakan yang diblokir.
+Dikembe Mutombo Mpolondo Mukamba Jean-Jacques Wamutombo adalah seorang pemain bola basket profesional Kongo-Amerika. Dia bermain 18 musim di National Basketball Association (NBA). Dijuluki " Gunung Mutombo " karena kehebatan pertahanannya, ia umumnya dianggap sebagai salah satu pemblokir tembakan dan pemain bertahan terhebat sepanjang masa. Di luar bola basket, ia dikenal karena pekerjaan kemanusiaannya.
+A, center, Mutombo pindah ke Amerika Serikat dari Republik Demokratik Kongo pada usia 21 tahun untuk bermain bola basket perguruan tinggi untuk Georgetown Hoyas. Pada tahun 1991, Denver Nuggets memilihnya dengan pilihan keseluruhan keempat dari draft NBA. Selama karier NBA-nya, dia bermain untuk enam tim, di Final NBA untuk Philadelphia 76ers pada tahun 2001 dan untuk New Jersey Nets pada tahun 2003. Dia menerima NBA Defensive Player of the Year Award empat kali, imbang dengan Ben Wallace dan Rudy Gobert untuk penghargaan terbanyak. Dia memimpin NBA dalam tembakan yang diblok tiga kali, memimpin liga dalam rebound dua kali, dan masuk dalam delapan tim All-Star. Pada tanggal 10 Januari 2007, ia mencapai tempat kedua dalam daftar pemimpin karier NBA dalam tembakan yang diblokir.
 Pada akhir playoff NBA 2009, Mutombo pensiun dan jersey nomor 55 miliknya dipensiunkan oleh Nuggets dan Atlanta Hawks. Dia dilantik ke dalam Naismith Memorial Basketball Hall of Fame pada tahun 2015.
 ## Karier bola basket
 ## Georgetown University

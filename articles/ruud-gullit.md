@@ -1,11 +1,11 @@
 ---
 title: Ruud Gullit
 category: Pemain sepak bola Belanda
-summary: Ruud Gullit ( ; lahir Rudi Dil ; 1 September 1962) adalah mantan pemain sepak bola profesional Belanda yang bermain pada tahun 1980an dan 1990an sebagai bek, gelandang atau penyerang.
-tags: pemain sepak bola belanda, pelatih sepak bola belanda, pemain feyenoord rotterdam, gullit
+summary: Ruud Gullit (lahir Rudi Dil, 1 September 1962) adalah mantan pemain sepak bola profesional Belanda yang bermain pada tahun 1980an dan 1990an sebagai bek, gelandang atau penyerang.
+tags: pelatih sepak bola belanda, pemain feyenoord rotterdam, gullit
 ---
 
-Ruud Gullit ( ; lahir Rudi Dil ; 1 September 1962) adalah mantan pemain sepak bola profesional Belanda yang bermain pada tahun 1980an dan 1990an sebagai bek, gelandang atau penyerang. Pada tahun 2004, ia dinobatkan sebagai salah satu dari 125 pesepakbola terhebat yang masih hidup sebagai bagian dari perayaan 100 tahun FIFA. Dia dianggap sebagai salah satu pemain terhebat sepanjang masa.
+Ruud Gullit (lahir Rudi Dil, 1 September 1962) adalah mantan pemain sepak bola profesional Belanda yang bermain pada tahun 1980an dan 1990an sebagai bek, gelandang atau penyerang. Pada tahun 2004, ia dinobatkan sebagai salah satu dari 125 pesepakbola terhebat yang masih hidup sebagai bagian dari perayaan 100 tahun FIFA. Dia dianggap sebagai salah satu pemain terhebat sepanjang masa.
 Dia menjadi kapten tim nasional Belanda yang berjaya di Euro 1988 dan juga merupakan anggota skuad untuk Piala Dunia FIFA 1990 dan Euro 1992.
 Di level klub, ia pindah dari PSV ke AC Milan pada tahun 1987 dengan biaya transfer rekor dunia. Dijuluki "si Tulip hitam", dia adalah bagian dari trio Belanda terkenal di Milan termasuk Marco van Basten dan Frank Rijkaard. Gullit memenangkan tiga gelar Serie A dan dua Liga Champions UEFA bersama AC Milan. Pada tahun 1995, dia menandatangani kontrak dengan Chelsea dan setahun kemudian ditunjuk sebagai manajer pemain klub. Pada musim debutnya, ia memimpin Chelsea meraih kesuksesan Piala FA, gelar besar pertama klub selama 26 tahun, dan dengan demikian menjadi manajer luar negeri pertama yang memenangkan Piala FA.
 Gullit memenangkan Ballon d'Or pada tahun 1987 dan dinobatkan sebagai World Soccer Player of the Year pada tahun 1987 dan 1989. Biasanya seorang gelandang serang, dia adalah pemain serba bisa, bermain di berbagai posisi selama kariernya.

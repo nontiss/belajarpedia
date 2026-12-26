@@ -2,7 +2,7 @@
 title: Andreas
 category: Kelahiran abad ke-1
 summary: Santo Andreas adalah salah satu dari keduabelas rasul Yesus. Namanya disebutkan 13 kali di dalam bagian Perjanjian Baru di Alkitab Kristen.
-tags: kelahiran abad ke-1, kematian abad ke-1, orang kudus, andreas
+tags: kematian abad ke-1, orang kudus, andreas
 ---
 
 Santo Andreas adalah salah satu dari keduabelas rasul Yesus. Namanya disebutkan 13 kali di dalam bagian Perjanjian Baru di Alkitab Kristen. Dalam denominasi Kekatolikan, Andreas termasuk orang kudus dan diperingati setiap tanggal 30 November. Variasi nama Andreas antara lain adalah Andrew (bahasa Inggris), Anndra (bahasa Skots), Andrè (bahasa Prancis), Andrés (bahasa Spanyol), Andrean (bahasa Italia), Andrea (bahasa Yunani). Simbol kerasulan Andreas adalah salib yang menyerupai huruf X.
@@ -33,8 +33,8 @@ Di tempat terakhir kerasulannya, Patras, ia mati disalibkan di atas salib yang b
 ## Pengabadian nama
 Namanya diabadikan dalam berbagai hal. Yang paling terkenal adalah Santo Andreas menjadi santo pelindung negeri Skotlandia pada abad ke-8 hingga kini. Salib X miliknya menjadi salib yang tertera di bendera nasional Skotlandia, tapi santo Andreas adalah santo pelindung pertanian, oleh karena itu warna identifikasi hijau bukan biru seperti warna bendera negara scotlandia
 Selain itu Santo Andreas juga menjadi santo pelindung bagi:
-- Tempat : Amalfi di Italia, Patras di Yunani, Universitas Patras, Rusia, Rumania, Ukraina.
-- Pekerjaan : pedagang ikan, nelayan, Petani atau Peternak, Pendoa dan Penyanyi, Musisi, Pembuat Roti, Dokter, Penulis, Pengkhotbah
+- Tempat: Amalfi di Italia, Patras di Yunani, Universitas Patras, Rusia, Rumania, Ukraina.
+- Pekerjaan: pedagang ikan, nelayan, Petani atau Peternak, Pendoa dan Penyanyi, Musisi, Pembuat Roti, Dokter, Penulis, Pengkhotbah
 ## Lihat juga
 - Hari Santo Andreas
 

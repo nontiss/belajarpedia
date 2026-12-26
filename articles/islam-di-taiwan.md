@@ -2,7 +2,7 @@
 title: Islam di Taiwan
 category: Islam di Taiwan
 summary: Islam di Taiwan adalah agama yang secara perlahan tumbuh dan dianut sekitar 0,3% penduduk Taiwan. Ada sekitar 60.000 muslim di Taiwan dan 90% dari mereka beretnis Hui.
-tags: islam di taiwan, islam, taiwan
+tags: islam, taiwan
 ---
 
 Islam di Taiwan adalah agama yang secara perlahan tumbuh dan dianut sekitar 0,3% penduduk Taiwan. Ada sekitar 60.000 muslim di Taiwan dan 90% dari mereka beretnis Hui. Selain itu, ada lebih dari 180.000 pekerja muslim asing yang bekerja di Taiwan dari Indonesia, Malaysia, Thailand, dan Filipina, serta orang asing Muslim lainnya yang berasal dari lebih 30 negara. Per 2018 Taiwan memiliki delapan masjid dan yang terkenal adalah Masjid Agung Taipei, masjid tertua dan terbesar di Taiwan.

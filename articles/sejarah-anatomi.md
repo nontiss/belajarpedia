@@ -2,7 +2,7 @@
 title: Sejarah anatomi
 category: Sejarah anatomi
 summary: Sejarah anatomi adalah ilmu pengetahuan yang mempelajari kronologi masalah anatomi mulai dari kejadian pemeriksaan kurban persembahan pada masa purba hingga analisis rumit akan bagian-bagian tubuh oleh para ilmuwan modern.
-tags: sejarah anatomi, sejarah kedokteran, sejarah biologi, sejarah, anatomi
+tags: sejarah kedokteran, sejarah biologi, sejarah, anatomi
 ---
 
 Sejarah anatomi adalah ilmu pengetahuan yang mempelajari kronologi masalah anatomi mulai dari kejadian pemeriksaan kurban persembahan pada masa purba hingga analisis rumit akan bagian-bagian tubuh oleh para ilmuwan modern. Dalam perkembangannya, manusia kian memahami fungsi-fungsi dan struktur tubuh melalui ilmu anatomi. Metode pemeriksaan selalu berkembang, dari pemeriksaan tubuh hewan, pembedahan mayat, sampai ke teknik kompleks yang dikembangkan pada satu abad terakhir.
@@ -25,7 +25,7 @@ Banyak masyarakat Eropa, yang tertarik akan ilmu anatomi, menuntut ilmu ke Itali
 Realdo Colombo dan Gabriele Falloppio adalah murid dari Vesalius (ahli anatomi abad ke-16). Colombo, yang akhirnya menjadi profesor di Roma, banyak melakukan perkembangan pada anatomi tulang, memperbaiki fakta mengenai bentuk dan ruangan jantung, pembuluh nadi paru-paru, aorta dan katup-katupnya, penggambaran baru tentang otak dan pembuluhnya, pembetulan mengenai pemahaman bagian dalam telinga, dan mengenai ruangan pada laring.
 ## Anatomi abad ke-19
 Pada abad ke-19, banyak ilmuwan yang memberikan gambaran anatomi lebih mendalam dibandingkan abad sebelumnya. Selain itu, dikembangkan pula ilmu mengenai anatomi mikro yaitu histologi pada manusia dan hewan. Penelitian anatomi berkembang di mana-mana dengan Inggris sebagai pusatnya.
-Permintaan akan mayat semakin meningkat. Untuk itu berbagai cara dilakukan, bahkan pembunuhan. Melihat perkembangan yang tidak baik ini, parlemen Inggris mengeluarkan Undang-undang Anatomi 1832, yang memberikan batas-batas hukum untuk penyediaan jenazah. Pembatasan ini membuat dimulainya pengerjaan sebuah buku teks ilmu anatomi yang akhirnya terkenal, Gray's Anatomy .
+Permintaan akan mayat semakin meningkat. Untuk itu berbagai cara dilakukan, bahkan pembunuhan. Melihat perkembangan yang tidak baik ini, parlemen Inggris mengeluarkan Undang-undang Anatomi 1832, yang memberikan batas-batas hukum untuk penyediaan jenazah. Pembatasan ini membuat dimulainya pengerjaan sebuah buku teks ilmu anatomi yang akhirnya terkenal, Gray's Anatomy.
 ## Anatomi modern
 Penelitian anatomi pada ratusan tahun lalu banyak membantu perkembangan pemahaman pada ilmu-ilmu baru seperti biologi molekuler. Berbagai perkembangan juga terjadi pada alat-alat canggih untuk memahami tubuh manusia (terutama tubuh hidup), yakni melalui alat MRI dan pemindaian CAT.
 ## Peraturan Anatomi di Indonesia

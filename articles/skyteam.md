@@ -2,7 +2,7 @@
 title: SkyTeam
 category: SkyTeam
 summary: SkyTeam adalah salah satu dari tiga aliansi maskapai penerbangan utama di dunia. Didirikan pada Juni 2000, SkyTeam merupakan aliansi terakhir dari tiga aliansi yang dibentuk, dua aliansi pertama adalah Star Alliance dan Oneworld.
-tags: skyteam, aliansi maskapai penerbangan
+tags: aliansi maskapai penerbangan
 ---
 
 SkyTeam adalah salah satu dari tiga aliansi maskapai penerbangan utama di dunia. Didirikan pada Juni 2000, SkyTeam merupakan aliansi terakhir dari tiga aliansi yang dibentuk, dua aliansi pertama adalah Star Alliance dan Oneworld. Jumlah penumpang tahunannya adalah 437 juta pelanggan (2023), terbesar kedua dari tiga aliansi utama. Pada Januari 2024, SkyTeam terdiri dari 19 maskapai penerbangan aktif dari lima benua dan beroperasi dengan slogan “ Caring more about you ”. Maskapai ini juga mengoperasikan aliansi kargo bernama SkyTeam Cargo, yang bermitra dengan sepuluh maskapai penerbangan, yang semuanya adalah anggota SkyTeam. Tim manajemen terpusatnya, SkyTeam Central, berbasis di Amstelveen, Belanda.
@@ -23,6 +23,6 @@ Per April 2025, maskapai penerbangan anggota SkyTeam adalah sebagai berikut:
 ## SkyTeam Cargo
 SkyTeam Cargo adalah divisi kargo dari SkyTeam. Pada April 2024, aliansi kargo ini terdiri dari 9 anggota aliansi maskapai penumpang: Aeroméxico Cargo, Air France-KLM Cargo (termasuk Air France Cargo dan KLM Cargo), China Cargo Airlines, Czech Airlines Cargo, Delta Cargo, ITA Airways Cargo, Korean Air Cargo, dan Saudia Cargo. Aerolíneas Argentinas Cargo, divisi kargo Aerolíneas Argentinas, bergabung dengan aliansi ini pada November 2013. Saudia Cargo bergabung dengan aliansi ini pada 15 April 2019.
 ## Livery
-SkyTeam meluncurkan corak ( livery ) khusus pada tahun 2009, bertepatan dengan ulang tahun SkyTeam yang ke-10, dengan Delta Air Lines menjadi maskapai penerbangan pertama yang mengecat salah satu pesawatnya dengan livery ini. Livery SkyTeam ini terdiri dari badan pesawat yang berwarna perak metalik dan ekor berwarna biru tua dengan logo SkyTeam di atasnya. Lambang aliansi SkyTeam dilukis di kedua sisi badan pesawat. Semua pesawat anggota SkyTeam (kecuali Air France dan Virgin Atlantic) yang dicat dengan livery reguler maskapai tersebut memiliki logo SkyTeam di antara kokpit dan set pintu kabin pertama. Per Agustus 2016, livery SkyTeam digunakan oleh 52 pesawat.
+SkyTeam meluncurkan corak (livery) khusus pada tahun 2009, bertepatan dengan ulang tahun SkyTeam yang ke-10, dengan Delta Air Lines menjadi maskapai penerbangan pertama yang mengecat salah satu pesawatnya dengan livery ini. Livery SkyTeam ini terdiri dari badan pesawat yang berwarna perak metalik dan ekor berwarna biru tua dengan logo SkyTeam di atasnya. Lambang aliansi SkyTeam dilukis di kedua sisi badan pesawat. Semua pesawat anggota SkyTeam (kecuali Air France dan Virgin Atlantic) yang dicat dengan livery reguler maskapai tersebut memiliki logo SkyTeam di antara kokpit dan set pintu kabin pertama. Per Agustus 2016, livery SkyTeam digunakan oleh 52 pesawat.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/SkyTeam

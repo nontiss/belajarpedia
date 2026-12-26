@@ -2,7 +2,7 @@
 title: Posisi (sepak bola)
 category: Istilah sepak bola
 summary: Dalam olahraga sepak bola posisi bermain berjumlah 11 pemain dalam setiap tim. Sebuah tim terdiri dari satu orang kiper dan sepuluh pemain yang bergerak di seluruh lapangan yang mengisi posisi bek, gelandang, dan penyerang.
-tags: istilah sepak bola, posisi, sepak
+tags: posisi, sepak
 ---
 
 Dalam olahraga sepak bola posisi bermain berjumlah 11 pemain dalam setiap tim. Sebuah tim terdiri dari satu orang kiper dan sepuluh pemain yang bergerak di seluruh lapangan yang mengisi posisi bek, gelandang, dan penyerang. Jumlah setiap posisi bek, gelandang, dan penyerang tergantung pola permainan yang dikembangkan.

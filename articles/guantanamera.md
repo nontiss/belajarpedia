@@ -2,7 +2,7 @@
 title: Guantanamera
 category: Nyanyian patriotik
 summary: "Guantanamera" ("Gadis dari Guantánamo") barangkali adalah lagu Kuba yang paling terkenal serta nyanyian patriotik yang paling termasyhur dari negeri itu.
-tags: nyanyian patriotik, lagu berbahasa spanyol, lagu pete seeger, guantanamera
+tags: lagu berbahasa spanyol, lagu pete seeger, guantanamera
 ---
 
 "Guantanamera" ("Gadis dari Guantánamo") barangkali adalah lagu Kuba yang paling terkenal serta nyanyian patriotik yang paling termasyhur dari negeri itu. Kata-katanya didasarkan pada bagian pertama puisi Bait-bait Sederhana karya penyair nasionalis Kuba terkenal José Martí, yang diadaptasi oleh Julián Orbón. Musiknya dikarang oleh José Fernández Díaz. Lagu ini banyak versinya, tetapi yang definitif adalah lagu yang mengandung satu bait oleh Martí dari puisinya "Yo soy un hombre sincero" ("Aku seorang yang tulus").

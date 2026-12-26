@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Boven Digoel
 category: Kabupaten Boven Digoel
-summary: Kabupaten Boven Digoel ( ) adalah salah satu kabupaten di provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Tanah Merah, dengan jumlah penduduk 65.310 jiwa pada 2022, dan sebanyak 71.997 jiwa pada akhir 2024.
-tags: kabupaten boven digoel, papua selatan, kabupaten di papua selatan, kabupaten, boven
+summary: Kabupaten Boven Digoel adalah salah satu kabupaten di provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Tanah Merah, dengan jumlah penduduk 65.310 jiwa pada 2022, dan sebanyak 71.997 jiwa pada akhir 2024.
+tags: papua selatan, kabupaten di papua selatan, kabupaten, boven
 ---
 
-Kabupaten Boven Digoel ( ) adalah salah satu kabupaten di provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Tanah Merah, dengan jumlah penduduk 65.310 jiwa pada 2022, dan sebanyak 71.997 jiwa pada akhir 2024.
+Kabupaten Boven Digoel adalah salah satu kabupaten di provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Tanah Merah, dengan jumlah penduduk 65.310 jiwa pada 2022, dan sebanyak 71.997 jiwa pada akhir 2024.
 ## Geografi
 Secara astronomis, Kabupaten Boven Digoel terletak di antara 5,04° sampai 7,26° Lintang Selatan 139,64° sampai 140,99° Bujur Timur. Kabupaten ini memiliki luas wilayah sebesar 23.558 km2 yang terbagi ke dalam 20 distrik berdasarkan data visualisasi kemendagri.
 ## Topografi

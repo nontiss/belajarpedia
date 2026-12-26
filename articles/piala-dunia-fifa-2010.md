@@ -1,15 +1,15 @@
 ---
 title: Piala Dunia FIFA 2010
 category: Piala Dunia FIFA 2010
-summary: Piala Dunia FIFA 2010 ( , ) adalah turnamen Piala Dunia FIFA ke-19, yang merupakan turnamen sepak bola utama internasional yang diadakan di Afrika Selatan.
-tags: piala dunia fifa 2010, piala dunia fifa, sepak bola dalam tahun 2010, piala, dunia
+summary: Piala Dunia FIFA 2010 adalah turnamen Piala Dunia FIFA ke-19, yang merupakan turnamen sepak bola utama internasional yang diadakan di Afrika Selatan.
+tags: piala dunia fifa, sepak bola dalam tahun 2010, piala, dunia
 ---
 
-Piala Dunia FIFA 2010 ( , ) adalah turnamen Piala Dunia FIFA ke-19, yang merupakan turnamen sepak bola utama internasional yang diadakan di Afrika Selatan. Edisi Piala Dunia tahun ini adalah yang pertama kali diadakan di sebuah negara Afrika. Afrika Selatan terpilih sebagai penyelenggara pada bulan Mei 2004, mengalahkan Maroko dan Mesir dalam proses pengundian yang hanya terbuka untuk negara-negara Afrika.
+Piala Dunia FIFA 2010 adalah turnamen Piala Dunia FIFA ke-19, yang merupakan turnamen sepak bola utama internasional yang diadakan di Afrika Selatan. Edisi Piala Dunia tahun ini adalah yang pertama kali diadakan di sebuah negara Afrika. Afrika Selatan terpilih sebagai penyelenggara pada bulan Mei 2004, mengalahkan Maroko dan Mesir dalam proses pengundian yang hanya terbuka untuk negara-negara Afrika.
 Pertandingan ini melibatkan 736 pemain yang mewakili untuk bersaing memenangkan trofi Piala Dunia dalam berbagai pertandingan yang diadakan di di seluruh Afrika Selatan. Tim-tim terpilih diseleksi melalui proses kualifikasi yang dimulai bulan Agustus 2007. Dengan jumlah pendaftar 204 dari 208 tim nasional FIFA, Piala Dunia 2010 bersama Olimpiade Musim Panas 2008 mencetak rekor untuk jumlah negara terbanyak yang bersaing dalam sebuah ajang olahraga.
-Pertandingan dimulai tanggal 11 Juni dengan , yaitu 32 tim yang lolos kualifikasi bertanding dalam bentuk grup yang masing-masing terdiri dari empat tim, dan dua tim teratas di setiap grup lolos ke babak selanjutnya. Kemudian, 16 tim masuk ke dalam babak gugur yang dimulai tanggal 26 Juni. Pada babak ini bila pertandingan berakhir seri setelah waktu normal, maka diselesaikan dengan perpanjangan waktu dan bila perlu dengan adu penalti. Akhir dari babak gugur ini adalah Final Piala Dunia yang dijadwalkan pada tanggal 11 Juli di stadion Soccer City di Johannesburg. Turnamen ini akan menjadi Piala Dunia pertama yang diadakan di luar Eropa yang dimenangkan oleh negara Eropa. Banyak insiden dan pertandingan dramatis yang tersaji selama babak grup dan babak gugur. Beberapa momen yang paling disorot adalah " gol hantu " dari Frank Lampard ketika Inggris melawan Jerman pada babak perdelapan final, serta tersingkirnya dua finalis Piala Dunia sebelumnya, Italia dan Prancis yang menempati posisi dasar klasemen pada babak penyisihan grup.
-Pada Desember 2010 dalam Quality Progress , Presiden FIFA, Sepp Blatter menilai rating keberhasilan Panita Penyelenggara Piala Dunia Afrika Selatan 9 dari 10, dengan menyatakan bahwa Afrika Selatan dapat menjadi pilihan B untuk segala jenis kompetisi. The South African Quality Institute (SAQI) menjadi pihak yang berperan dalam pembangunan fasilitas, promosi event, dan organisasi. masalah utama yang dihadapi selama penyelenggaraan ajang sepak bola ini adalah transportasi.
-Di Indonesia, akan ditayangkan oleh RCTI menjadi saluran lisensi (istilah: Licensed Broadcaster ) Piala Dunia FIFA 2010 itu adalah acara Piala Dunia dari RCTI keempat setelah awalnya bersama dengan jumlah jaringan televisi swasta hingga saat ini dalam satu saluran setelah adanya Piala Dunia FIFA 2002.
+Pertandingan dimulai tanggal 11 Juni dengan, yaitu 32 tim yang lolos kualifikasi bertanding dalam bentuk grup yang masing-masing terdiri dari empat tim, dan dua tim teratas di setiap grup lolos ke babak selanjutnya. Kemudian, 16 tim masuk ke dalam babak gugur yang dimulai tanggal 26 Juni. Pada babak ini bila pertandingan berakhir seri setelah waktu normal, maka diselesaikan dengan perpanjangan waktu dan bila perlu dengan adu penalti. Akhir dari babak gugur ini adalah Final Piala Dunia yang dijadwalkan pada tanggal 11 Juli di stadion Soccer City di Johannesburg. Turnamen ini akan menjadi Piala Dunia pertama yang diadakan di luar Eropa yang dimenangkan oleh negara Eropa. Banyak insiden dan pertandingan dramatis yang tersaji selama babak grup dan babak gugur. Beberapa momen yang paling disorot adalah " gol hantu " dari Frank Lampard ketika Inggris melawan Jerman pada babak perdelapan final, serta tersingkirnya dua finalis Piala Dunia sebelumnya, Italia dan Prancis yang menempati posisi dasar klasemen pada babak penyisihan grup.
+Pada Desember 2010 dalam Quality Progress, Presiden FIFA, Sepp Blatter menilai rating keberhasilan Panita Penyelenggara Piala Dunia Afrika Selatan 9 dari 10, dengan menyatakan bahwa Afrika Selatan dapat menjadi pilihan B untuk segala jenis kompetisi. The South African Quality Institute (SAQI) menjadi pihak yang berperan dalam pembangunan fasilitas, promosi event, dan organisasi. masalah utama yang dihadapi selama penyelenggaraan ajang sepak bola ini adalah transportasi.
+Di Indonesia, akan ditayangkan oleh RCTI menjadi saluran lisensi (istilah: Licensed Broadcaster) Piala Dunia FIFA 2010 itu adalah acara Piala Dunia dari RCTI keempat setelah awalnya bersama dengan jumlah jaringan televisi swasta hingga saat ini dalam satu saluran setelah adanya Piala Dunia FIFA 2002.
 ## Pemilihan tuan rumah
 Benua Afrika dipilih sebagai tuan rumah Piala Dunia 2010 sebagai bagian dari kebijakan baru FIFA yang dihapus tahun 2007, untuk menggilirkan tempat penyelenggaraan Piala Dunia di antara konfederasi-konfederasi sepak bola dunia. Lima negara Afrika mengajukan pencalonan untuk menyelenggarakan Piala Dunia 2010, yaitu Mesir, Maroko, Afrika Selatan dan pencalonan tuan rumah bersama dari Libya dan Tunisia.
 Berdasarkan keputusan Komite Eksekutif FIFA yang tidak memerbolehkan adanya tuan rumah bersama, Tunisia mengundurkan diri dari proses pencalonan. Komite Eksekutif juga memutuskan untuk tidak melanjutkan pencalonan tunggal Libya, karena tidak memenuhi seluruh ketentuan yang tertulis dalam daftar persyaratan resmi yang dikeluarkan FIFA.
@@ -21,7 +21,7 @@ Sejumlah kontroversi muncul selama tahap kualifikasi. Pada babak kedua pertandin
 Kosta Rika mengeluhkan gol kemenangan Uruguay pada pertandingan CONMEBOL-CONCACAF, sementara pertandingan November 2009 antara Mesir dan Aljazair dipenuhi oleh laporan kerusuhan penonton.
 Mengenai permainan adil, Presiden FIFA Sepp Blatter mengatakan:
 ## Tim peserta
-Berikut adalah daftar 32 tim yang lolos untuk putaran akhir (dalam kurung adalah peringkat pra-putaran akhir ).
+Berikut adalah daftar 32 tim yang lolos untuk putaran akhir (dalam kurung adalah peringkat pra-putaran akhir).
 - AFC (4)
 - CAF (6)
 - CONCACAF (3)
@@ -79,14 +79,14 @@ Pada babak gugur ada beberapa pertandingan dramatis tersaji seperti dianulirnya 
 - 2 gol
 - 1 gol
 - Gol bunuh diri
-- (untuk )
-- (untuk )
+- (untuk)
+- (untuk)
 ## Hasil akhir dan penghargaan
 ## Hasil akhir
 ## Penghargaan
 ## Simbol
 ## Maskot
-Maskot resmi dari turnamen edisi ini adalah Zakumi . Zakumi adalah seekor macan tutul berwarna kuning, dengan rambut "nyentrik" berwarna hijau, mengenakan kaus bertuliskan "South Africa 2010", dan celana pendek berwarna hijau, dan tengah memegang sebuah bola. Zakumi lahir pada 16 Juni 1994, bertepatan dengan Hari Pemuda di Afrika Selatan sehingga akan dirayakan secara global dengan tajuk Piala Dunia FIFA 2010 .
+Maskot resmi dari turnamen edisi ini adalah Zakumi. Zakumi adalah seekor macan tutul berwarna kuning, dengan rambut "nyentrik" berwarna hijau, mengenakan kaus bertuliskan "South Africa 2010", dan celana pendek berwarna hijau, dan tengah memegang sebuah bola. Zakumi lahir pada 16 Juni 1994, bertepatan dengan Hari Pemuda di Afrika Selatan sehingga akan dirayakan secara global dengan tajuk Piala Dunia FIFA 2010.
 Nama Zakumi berasal dari kata "Za", yang merupakan kode dua huruf untuk Afrika Selatan, dan "kumi", sebuah kata yang berarti sepuluh dalam berbagai bahasa Afrika.
 ## Lagu resmi
 Lagu resmi piala dunia 2010 berjudul Waka Waka (This Time for Africa) yang dinyanyikan oleh penyanyi asal Kolombia, Shakira dan band Freshlyground dan lagu ini dinyanyikan dalam bahasa Inggris dan bahasa Spanyol. Lagu ini didasarkan pada lagu prajurit tradisonal Afrika yang bernama Zangalewa.

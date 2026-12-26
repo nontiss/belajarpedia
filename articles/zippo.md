@@ -2,7 +2,7 @@
 title: Zippo
 category: Korek api
 summary: Zippo adalah merek korek api bahan bakar cair ”tahan angin” asal Amerika yang mulai dijual di pasaran sejak tahun 1930-an. Merek dagang Zippo menjadi salah satu icon kualitas kerajinan tangan Amerika.
-tags: korek api, merek amerika serikat, zippo
+tags: merek amerika serikat, zippo
 ---
 
 Zippo adalah merek korek api bahan bakar cair ”tahan angin” asal Amerika yang mulai dijual di pasaran sejak tahun 1930-an. Merek dagang Zippo menjadi salah satu icon kualitas kerajinan tangan Amerika. Bahkan saking terkenalnya, dalam percakapan di antara perokok tidak jarang mereka menyebutkan korek api lainnya dengan istilah Zippo, padahal belum tentu merek yang dimaksud adalah Zippo. Inilah keunikan dari Zippo dengan slogannya sejak dahulu kala " Windproof Lighter ".

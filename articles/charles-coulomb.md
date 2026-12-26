@@ -1,11 +1,11 @@
 ---
 title: Charles Coulomb
 category: Fisikawan Prancis
-summary: Charles-Augustin de Coulomb ( ) adalah seorang ilmuwan Prancis yang diabadikan namanya untuk satuan listrik untuk menghormati penelitian penting yang telah dilakukan oleh ilmuwan ini.
-tags: fisikawan prancis, charles, coulomb
+summary: Charles-Augustin de Coulomb adalah seorang ilmuwan Prancis yang diabadikan namanya untuk satuan listrik untuk menghormati penelitian penting yang telah dilakukan oleh ilmuwan ini.
+tags: charles, coulomb
 ---
 
-Charles-Augustin de Coulomb ( ) adalah seorang ilmuwan Prancis yang diabadikan namanya untuk satuan listrik untuk menghormati penelitian penting yang telah dilakukan oleh ilmuwan ini.
+Charles-Augustin de Coulomb adalah seorang ilmuwan Prancis yang diabadikan namanya untuk satuan listrik untuk menghormati penelitian penting yang telah dilakukan oleh ilmuwan ini.
 ## Riwayat
 Coulomb berasal dari keluarga bangsawan yang berpengaruh hingga pendidikannya terjamin. Ia berbakat besar dalam bidang matematika dan belajar teknik untuk menjadi Korps Ahli Teknik Kerajaan. Setelah bertugas di Martinique selama beberapa tahun, ia kembali ke Paris dan pada tahun 1779 terpilih menjadi anggota Akademi Ilmiah pada tahun 1781. Pada waktu Revolusi Prancis pecah, ia terpaksa meninggalkan Paris tinggal di Blois dengan sahabatnya yang juga ilmuwan, Jean-Charles de Borda (1733-1799). Ia meneruskan berbagai percobaannya dan akhirnya diangkat menjadi inspektur pendidikan pada tahun 1802.
 Percobaan awal Coulomb meliputi tekanan yang bisa memecahkan suatu benda (1773) dan ini adalah awal ilmu modern tentang kekuatan benda-benda. Karyanya di bidang listrik dan magnet yang membuatnya begitu terkenal, baru diterbitkan dalam serangkaian makalah antara tahun 1785 dan 1789.

@@ -1,11 +1,11 @@
 ---
 title: Justus Liebig
 category: Kimiawan Jerman
-summary: Justus Liebig ( ) merupakan salah seorang perintis ilmu kimia modern yang berkewarganegaraan Jerman. Abangnya bekerja di sebuah apotek di Darmstadt dan ia terpengaruh dan terkesan dengan berbagai peralatan dan bahan kimia di sana.
-tags: kimiawan jerman, justus, liebig
+summary: Justus Liebig merupakan salah seorang perintis ilmu kimia modern yang berkewarganegaraan Jerman. Abangnya bekerja di sebuah apotek di Darmstadt dan ia terpengaruh dan terkesan dengan berbagai peralatan dan bahan kimia di sana.
+tags: justus, liebig
 ---
 
-Justus Liebig ( ) merupakan salah seorang perintis ilmu kimia modern yang berkewarganegaraan Jerman. Abangnya bekerja di sebuah apotek di Darmstadt dan ia terpengaruh dan terkesan dengan berbagai peralatan dan bahan kimia di sana. Pada saat itu, kimia masih banyak terpengaruh oleh sisa-sisa alkimia pada abad-abad sebelumnya.
+Justus Liebig merupakan salah seorang perintis ilmu kimia modern yang berkewarganegaraan Jerman. Abangnya bekerja di sebuah apotek di Darmstadt dan ia terpengaruh dan terkesan dengan berbagai peralatan dan bahan kimia di sana. Pada saat itu, kimia masih banyak terpengaruh oleh sisa-sisa alkimia pada abad-abad sebelumnya.
 Ia mengambil studi mantap kimia di Giessen, setelah magangnya dalam bidang apoteker di Bonn, Erlangen, dan Paris gagal. Atas dukungan Alexander von Humboldt, Justus Liebig diangkat tahun 1824 (pada usia 21 tahun) menjadi profesor di bidang kimia di Universitas Ludwig menggantikan Profesor Wilhelm L. Zimmermann. Ia menduduki posisi ini sampai tahun 1852 lalu pindah ke Uni Muenchen sebagai profesor pula.
 Ia banyak mengambil penelitian di bidang kimia organik, suatu bidang yang pada masa itu masih sangat sulit dipelajari. Atas inovasinya dalam pemisahan dan pengukuran nitrogen melalui analisis karbon-hidrogen, serta penggunaan Aparatus Bola Lima, penelitian kimia organik menjadi mudah dan dapat dilakukan secara rutin di laboratorium. Justus Liebiglah yang pertama kali merancang tata laboratorium kimia modern, seperti perlunya meja reaksi yang terpisah dari rak penyimpanan, atau penggunaan rumah asam.
 Sejak tahun 1830 ia memusatkan penelitiannya pada bidang kimia fisiologi, dengan menyelidiki metabolisme pada tumbuhan dan hewan. Tahun 1840 terbit bukunya yang berjudul Die organische Chemie in ihrer Anwendung auf Agricultur und Physiologie ("Kimia organik dan kegunaannya dalam pertanian dan fisiologi") yang segera membuatnya dikenal secara internasional.

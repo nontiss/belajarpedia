@@ -1,11 +1,11 @@
 ---
 title: Kota Prabumulih
 category: Kota Prabumulih
-summary: Kota Prabumulih (Jawi: ڤرابوموليه, artinya; tanah yang meninggi ( Mehabung uleh )) adalah kota di Provinsi Sumatera Selatan, Indonesia. Prabumulih adalah hasil pemekaran dari Kabupaten Muara Enim.
-tags: kota prabumulih, kota di sumatera selatan, kota di indonesia, prabumulih
+summary: Kota Prabumulih (Jawi: ڤرابوموليه, artinya; tanah yang meninggi (Mehabung uleh)) adalah kota di Provinsi Sumatera Selatan, Indonesia. Prabumulih adalah hasil pemekaran dari Kabupaten Muara Enim.
+tags: kota di sumatera selatan, kota di indonesia, prabumulih
 ---
 
-Kota Prabumulih (Jawi: ڤرابوموليه, artinya; tanah yang meninggi ( Mehabung uleh )) adalah kota di Provinsi Sumatera Selatan, Indonesia. Prabumulih adalah hasil pemekaran dari Kabupaten Muara Enim. Pada akhir tahun 2024, Kota Prabumulih memiliki penduduk sebanyak 213.523 jiwa, dengan kepadatan sebanyak 490 jiwa/km2 dan merupakan kota ketiga terbesar di Sumatera Selatan, setelah Kota Palembang dan Kota Lubuk Linggau.
+Kota Prabumulih (Jawi: ڤرابوموليه, artinya; tanah yang meninggi (Mehabung uleh)) adalah kota di Provinsi Sumatera Selatan, Indonesia. Prabumulih adalah hasil pemekaran dari Kabupaten Muara Enim. Pada akhir tahun 2024, Kota Prabumulih memiliki penduduk sebanyak 213.523 jiwa, dengan kepadatan sebanyak 490 jiwa/km2 dan merupakan kota ketiga terbesar di Sumatera Selatan, setelah Kota Palembang dan Kota Lubuk Linggau.
 Dahulu, Prabumulih berstatus sebagai kota administratif dari kabupaten induk, Muara Enim, berdasarkan Peraturan Pemerintah Republik Indonesia Nomor 18 Tahun 1982. Disahkannya Undang-Undang Nomor 6 Tahun 2001 Tanggal 21 Juni 2001 tentang Pembentukan Kota Prabumulih, status Prabumulih telah ditingkatkan menjadi kota. Secara geografis kota ini terletak antara 3°20’09,1” – 3°34’24,7” lintang selatan dan 104°07’ 50,4” – 104°19’41,6” bujur timur, dengan luas daerah sebesar 434,46 km2.
 ## Geografi
 Sebagian besar keadaan tanah Kota Prabumulih berasal dari jenis tanah Podsolik Merah Kuning dengan derajat kemiringan tanah Kota Prabumulih antara 0 – 40 % pada ketinggian antara ± 34 meter dari permukaan laut. Kota Prabumulih termasuk daerah tropis basah dengan curah hujan 204,45 m 3 dan suhu rata-rata 27 °C.
@@ -32,6 +32,6 @@ Prabumulih menghasilkan ribuan barel minyak bumi dan jutaan meter kubik gas alam
 ## Rumah sakit
 ## Perhubungan
 ## Bandar Udara
-Di Prabumulih terdapat sebuah bandar udara yang sudah tidak digunakan, bandara ini mempunyai kode IATA:PUH dan ICAO:WESS. Bandara yang berada 13/31 berukuran . Bandara ini adalah bandara terbesar kedua di Indonesia setelah Bandar Udara Atungbungsu, Bandar Udara Silampari dan Bandar Udara Gatot Subroto dijadikan pasar Gatot Subroto.
+Di Prabumulih terdapat sebuah bandar udara yang sudah tidak digunakan, bandara ini mempunyai kode IATA:PUH dan ICAO:WESS. Bandara yang berada 13/31 berukuran. Bandara ini adalah bandara terbesar kedua di Indonesia setelah Bandar Udara Atungbungsu, Bandar Udara Silampari dan Bandar Udara Gatot Subroto dijadikan pasar Gatot Subroto.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kota_Prabumulih

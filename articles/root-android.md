@@ -2,7 +2,7 @@
 title: Root (Android)
 category: Android (sistem operasi)
 summary: Melakukan root adalah sebuah proses untuk mengizinkan pengguna ponsel pintar, tablet, dan peranti lain yang berjalan pada sistem operasi Android untuk mendapatkan kontrol yang lebih tinggi (dikenal dengan "akses root ") pada berbagai subsis
-tags: android (sistem operasi), pembatasan perangkat keras, android
+tags: android, pembatasan perangkat keras
 ---
 
 Melakukan root adalah sebuah proses untuk mengizinkan pengguna ponsel pintar, tablet, dan peranti lain yang berjalan pada sistem operasi Android untuk mendapatkan kontrol yang lebih tinggi (dikenal dengan "akses root ") pada berbagai subsistem Android. Karena Android menggunakan kernel Linux, proses ini memberikan akses ke dalam hak administratif seperti pada Linux atau sistem operasi yang mirip dengan Linux, seperti FreeBSD atau OS X.
@@ -28,7 +28,7 @@ Beberapa kerugian dalam rooting termasuk:
 - Perangkat tertentu, termasuk dari Huawei dan merk apapun yang dijual oleh Verizon tidak memiliki kemampuan untuk di-root dengan mudah, kecuali eksploit eskalasi hak istimewa ditemukan di versi sistem operasi perangkat.
 ## Metode
 Beberapa metode root melibatkan penggunaan antarmuka baris perintah dan sebuah antarmuka pengembang disebut Android Debug Bridge (juga dikenal sebagai ADB), sementara metode lain mungkin menggunakan kerentanan yang ada di perangkat. Karena perangkat yang dimodelkan serupa sering mengalami banyak perubahan, metode root untuk satu perangkat saat digunakan untuk varian berbeda dapat mengakibatkan bricking perangkat.
-Perbedaan antara "root halus" melalui sebuah kerentanan keamanan dan " hard-rooting " dengan mem-flash biner su yang dapat dieksekusi bervariasi dari exploit ke exploit, dan pabrikan ke pabrikan. Soft-rooting mengharuskan perangkat rentan terhadap eskalasi hak istimewa atau mengganti biner yang dapat dieksekusi. Hard-rooting didukung oleh pabrikan, dan hal tersebut secara umum diungkapkan untuk perangkat yang diizinkan pabrikan. Jika sebuah ponsel dapat di-root secara lunak, ponsel juga rentan terhadap malware. Namun, dukungan mungkin terbatas hanya untuk ponsel tertentu – misalnya, LG merilis alat buka kunci bootloader nya hanya untuk model ponsel tertentu. Juga, pabrikan dapat menghentikan dukungan membuka bootloader , seperti halnya dengan LG dan Huawei.
+Perbedaan antara "root halus" melalui sebuah kerentanan keamanan dan " hard-rooting " dengan mem-flash biner su yang dapat dieksekusi bervariasi dari exploit ke exploit, dan pabrikan ke pabrikan. Soft-rooting mengharuskan perangkat rentan terhadap eskalasi hak istimewa atau mengganti biner yang dapat dieksekusi. Hard-rooting didukung oleh pabrikan, dan hal tersebut secara umum diungkapkan untuk perangkat yang diizinkan pabrikan. Jika sebuah ponsel dapat di-root secara lunak, ponsel juga rentan terhadap malware. Namun, dukungan mungkin terbatas hanya untuk ponsel tertentu – misalnya, LG merilis alat buka kunci bootloader nya hanya untuk model ponsel tertentu. Juga, pabrikan dapat menghentikan dukungan membuka bootloader, seperti halnya dengan LG dan Huawei.
 ## Kesulitan
 Di masa lalu, banyak pabrikan telah mencoba membuat ponsel yang tidak dapat di-root dengan perlindungan yang lebih rumit (seperti Droid X), tetapi exploit biasanya masih ditemukan pada akhirnya. Mungkin tidak ada eksploit root yang tersedia untuk ponsel baru atau usang.
 ## Reaksi industri

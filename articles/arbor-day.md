@@ -2,13 +2,13 @@
 title: Arbor Day
 category: Environmental awareness days
 summary: Arbor Day is a secular day of observance in which individuals and groups are encouraged to plant trees. Today, many countries observe such a holiday.
-tags: environmental awareness days, trees in culture, 1872 establishments in nebraska, arbor
+tags: trees in culture, 1872 establishments in nebraska, arbor
 ---
 
 Arbor Day is a secular day of observance in which individuals and groups are encouraged to plant trees. Today, many countries observe such a holiday. Though usually observed in the spring, the date varies, depending on climate and suitable planting season.
 ## Origins and history
 ## First Arbor Day
-The Spanish village of Mondoñedo held the first documented arbor plantation festival in the world organized by its mayor in 1594. The place remains as Alameda de los Remedios and it is still planted with lime and horse-chestnut trees. A humble granite marker and a bronze plate recall the event . Additionally, the small Spanish village of Villanueva de la Sierra held the first modern Arbor Day, an initiative launched in 1805 by the local priest with the enthusiastic support of the entire population.
+The Spanish village of Mondoñedo held the first documented arbor plantation festival in the world organized by its mayor in 1594. The place remains as Alameda de los Remedios and it is still planted with lime and horse-chestnut trees. A humble granite marker and a bronze plate recall the event. Additionally, the small Spanish village of Villanueva de la Sierra held the first modern Arbor Day, an initiative launched in 1805 by the local priest with the enthusiastic support of the entire population.
 ## First American Arbor Day
 The first American Arbor Day was originated by J. Sterling Morton of Nebraska City, Nebraska, at an annual meeting of the Nebraska State board of agriculture held in Lincoln. On April 10, 1872, an estimated one million trees were planted in Nebraska.
 ## McCreight and Theodore Roosevelt
@@ -19,7 +19,7 @@ Algeria celebrates Arbor Day on October 25. They teach children about trees and 
 ## Australia
 Arbor Day has been observed in Australia since the first event took place in Adelaide, South Australia on the 20th June 1889. Planet Ark's National Schools Tree Day is held on the last Friday of July for schools and National Tree Day the last Sunday in July throughout Australia. Many states have Arbour Day, although Victoria has an Arbour Week, which was suggested by Premier Rupert (Dick) Hamer in the 1980s.
 ## Belgium
-International Day of Tree Planting is celebrated in Flanders on or around 21 March as a theme-day/educational-day/observance, not as a public holiday. Tree planting is sometimes combined with awareness campaigns of the fight against cancer under the name Kom Op Tegen Kanker .
+International Day of Tree Planting is celebrated in Flanders on or around 21 March as a theme-day/educational-day/observance, not as a public holiday. Tree planting is sometimes combined with awareness campaigns of the fight against cancer under the name Kom Op Tegen Kanker.
 ## Brazil
 The Arbor Day (Dia da Árvore) is celebrated on September 21. It is not a national holiday. However, schools nationwide celebrate this day with environment-related activities, namely tree planting.
 ## British Virgin Islands
@@ -34,7 +34,7 @@ National Tree Planting Day is on July 22.
 "Dia del Arbol" was celebrated on June 28, 2022, as defined by Chile's Environment Ministry
 ## Greater China
 ## Republic of China (Taiwan)
-Arbor Day (植樹節) was founded by the forester Ling Daoyang in 1915 and has been a traditional holiday in the Republic of China since 1916. The Beiyang government's Ministry of Agriculture and Commerce first commemorated Arbor Day in 1915 at the suggestion of forester Ling Daoyang. In 1916, the government announced that all provinces of the Republic of China would celebrate on the same day as the Qingming Festival, April 5, despite the differences in climate across China, which is on the first day of the fifth solar term of the traditional Chinese lunisolar calendar. From 1929, by decree of the Nationalist government, Arbor Day was , to commemorate the death of Sun Yat-sen, who had been a major advocate of afforestation in his life. Following the retreat of the government of the Republic of China to Taiwan in 1949, the celebration of Arbor Day on March 12 was retained.
+Arbor Day (植樹節) was founded by the forester Ling Daoyang in 1915 and has been a traditional holiday in the Republic of China since 1916. The Beiyang government's Ministry of Agriculture and Commerce first commemorated Arbor Day in 1915 at the suggestion of forester Ling Daoyang. In 1916, the government announced that all provinces of the Republic of China would celebrate on the same day as the Qingming Festival, April 5, despite the differences in climate across China, which is on the first day of the fifth solar term of the traditional Chinese lunisolar calendar. From 1929, by decree of the Nationalist government, Arbor Day was, to commemorate the death of Sun Yat-sen, who had been a major advocate of afforestation in his life. Following the retreat of the government of the Republic of China to Taiwan in 1949, the celebration of Arbor Day on March 12 was retained.
 ## People's Republic of China
 In People's Republic of China, during the fourth session of the Fifth National People's Congress of the People's Republic of China in 1979 adopted the Resolution on the Unfolding of a Nationwide Voluntary Tree-planting Campaign. This resolution established the Arbor Day (植树节), also March 12, and stipulated that every able-bodied citizen between the ages of 11 and 60 should plant three to five trees per year or do the equivalent amount of work in seedling, cultivation, tree tending, or other services. Supporting documentation instructs all units to report population statistics to the local afforestation committees for workload allocation. Many couples choose to marry the day before the annual celebration, and they plant the tree to mark beginning of their life together and the new life of the tree.
 ## Republic of Congo
@@ -72,7 +72,7 @@ National Tree Planting Day is on the 2nd Saturday of May and October. The first 
 ## Namibia
 Namibia's first Arbor Day was celebrated on October 8, 2004. It takes place annually on the second Friday of October.
 ## Netherlands
-Since conference and of the Food and Agriculture Organization's publication World Festival of Trees , and a resolution of the United Nations in 1954: "The Conference, recognising the need of arousing mass consciousness of the aesthetic, physical and economic value of trees, recommends a World Festival of Trees to be celebrated annually in each member country on a date suited to local conditions"; it has been adopted by the Netherlands. In 1957, the National Committee Day of Planting Trees/Foundation of National Festival of Trees ( Nationale Boomplantdag / Nationale Boomfeestdag ) was created.
+Since conference and of the Food and Agriculture Organization's publication World Festival of Trees, and a resolution of the United Nations in 1954: "The Conference, recognising the need of arousing mass consciousness of the aesthetic, physical and economic value of trees, recommends a World Festival of Trees to be celebrated annually in each member country on a date suited to local conditions"; it has been adopted by the Netherlands. In 1957, the National Committee Day of Planting Trees/Foundation of National Festival of Trees (Nationale Boomplantdag / Nationale Boomfeestdag) was created.
 On the third Wednesday in March each year (near the spring equinox), three-quarters of Dutch schoolchildren aged 10/11 and Dutch celebrities plant trees. Stichting Nationale Boomfeestdag organizes all the activities in the Netherlands for this day. Some municipalities, however, plant the trees around 21 September because of the planting season.
 In 2007, the 50th anniversary was celebrated with special golden jubilee activities.
 ## New Zealand

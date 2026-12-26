@@ -2,12 +2,12 @@
 title: Gastronomi
 category: Gastronomi
 summary: Gastronomi, atau upaboga adalah seni, atau ilmu akan makanan yang baik. Hubungan budaya dan gastronomi terbentuk karena gastronomi adalah produk budidaya pada kegiatan pertanian sehingga pengejawantahan warna, aroma, dan rasa dari suatu mak
-tags: gastronomi, antropologi, makanan dan minuman
+tags: antropologi, makanan dan minuman
 ---
 
 Gastronomi, atau upaboga adalah seni, atau ilmu akan makanan yang baik. Hubungan budaya dan gastronomi terbentuk karena gastronomi adalah produk budidaya pada kegiatan pertanian sehingga pengejawantahan warna, aroma, dan rasa dari suatu makanan dapat ditelusuri asal-usulnya dari lingkungan tempat bahan bakunya dihasilkan.
 Kata "gastronomi" pertama kali muncul pada zaman modern tepatnya di Prancis pada puisi yang dikarang oleh Jacques Berchoux pada tahun 1804.
-Gastronomi meliputi studi dan apresiasi dari semua makanan dan minuman. Para pelaku gastronomi praktis contohnya terdiri dari juru masak dan semua orang yang berhubungan dengan pelanggan termasuk pelayan. Singkatnya, konversi makanan dan minuman menjadi hidangan yang utuh merupakan spesialisasi gastronomi praktis. Bidang ini mendokumentasikan berbagai macam prosedur yang harus dilakukan untuk meningkatkan kesuksesan dalam mengolah suatu hidangan. Metode ilmiah yang digunakan meliputi pengamatan mendalam, pembuatan dan pengujian hipotesis, ekperimen terkontrol, objektivitas sains, dan reproduksibilitas eksperimen. Adapun seni memasak yang didasarkan atas ilmu gastronomi molekuler disebut dengan seni memasak molekuler ( molecular cooking ).
+Gastronomi meliputi studi dan apresiasi dari semua makanan dan minuman. Para pelaku gastronomi praktis contohnya terdiri dari juru masak dan semua orang yang berhubungan dengan pelanggan termasuk pelayan. Singkatnya, konversi makanan dan minuman menjadi hidangan yang utuh merupakan spesialisasi gastronomi praktis. Bidang ini mendokumentasikan berbagai macam prosedur yang harus dilakukan untuk meningkatkan kesuksesan dalam mengolah suatu hidangan. Metode ilmiah yang digunakan meliputi pengamatan mendalam, pembuatan dan pengujian hipotesis, ekperimen terkontrol, objektivitas sains, dan reproduksibilitas eksperimen. Adapun seni memasak yang didasarkan atas ilmu gastronomi molekuler disebut dengan seni memasak molekuler (molecular cooking).
 ## Determinan gastronomi modern
 ## Gastro-geografi
 Gastro-geografi adalah geografi yang mengkhususkan diri pada makanan dan masakan, pelaku gastronomi, dan koki. Masyarakat Mesir pada waktu itu memiliki hierarki status sosial yang menentukan jenis makanan yang mereka konsumsi, sebagai contoh, beberapa pendeta tidak boleh memakan ikan ataupun daging, kemudian budak atau buruh umumnya mengonsumsi gandum (roti gandum), bawang bombai, bawang putih, bir dan apapun yang dapat dibeli dengan penghasilan mereka.

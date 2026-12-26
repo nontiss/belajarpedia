@@ -2,10 +2,10 @@
 title: Hosokawa Gracia
 category: Martir Kristen
 summary: Hosokawa Gracia (細川ガラシャ) atau Hosokawa Tama (細川玉) (1563-1600) adalah wanita bangsawan Jepang semasa perang sipil/periode Sengoku. Dia adalah putri ketiga dari Akechi Mitsuhide.
-tags: martir kristen, tokoh yang berpindah agama dari buddha ke katolik, tokoh kristen jepang, hosokawa, gracia
+tags: tokoh yang berpindah agama dari buddha ke katolik, tokoh kristen jepang, hosokawa, gracia
 ---
 
-Hosokawa Gracia (細川ガラシャ) atau Hosokawa Tama (細川玉) (1563-1600) adalah wanita bangsawan Jepang semasa perang sipil/periode Sengoku. Dia adalah putri ketiga dari Akechi Mitsuhide. Terlahir dengan nama Tama , Gracia adalah nama baptisnya setelah masuk agama Kristen. Dia menikah dengan Hosokawa Tadaoki, anak seorang daimyo dan melahirkan dua orang anak baginya. Dalam sejarah kekristenan dia adalah santa Jepang yang pertama.
+Hosokawa Gracia (細川ガラシャ) atau Hosokawa Tama (細川玉) (1563-1600) adalah wanita bangsawan Jepang semasa perang sipil/periode Sengoku. Dia adalah putri ketiga dari Akechi Mitsuhide. Terlahir dengan nama Tama, Gracia adalah nama baptisnya setelah masuk agama Kristen. Dia menikah dengan Hosokawa Tadaoki, anak seorang daimyo dan melahirkan dua orang anak baginya. Dalam sejarah kekristenan dia adalah santa Jepang yang pertama.
 ## Kehidupan awal
 Tahun 1578, ketika Tama masih berumur 15 tahun, dia menikah dengan Hosokawa Tadaoki, putra sulung Hosokawa Fujitaka. Mereka adalah pasangan yang serasi, Tama seorang gadis yang cantik dan pintar, mewarisi bakat intelektual ayahnya, Mitsuhide yang berpendidikan tinggi, sementara Tadaoki juga seorang yang ahli dalam melukis dan berpuisi, juga piawai dalam upacara minum teh, murid dari guru besar Sen Rikyu yang terkenal. Setelah menikah, dia menghabiskan waktunya di kastil Syoryuji, Kyoto dengan suaminya. Mereka hidup saling mencintai dan menghargai.
 Tahun 1580, suaminya dan mertuanya mengalahkan klan Isshiki. Setelah mertuanya pensiun, Tadaoki menjadi kepala klan berikutnya, dia menguasai provinsi Tango yang subur. Kastilnya di Miyazu terkenal akan keindahan alamnya sehingga disebut Ama-no-Hashidate yang berarti jembatan surga.
@@ -17,7 +17,7 @@ Setelah pemberontakan ditumpas, Tama kini dicap sebagai putri pengkhianat. Suami
 ## Masuk Kristen
 Tama tadinya adalah seorang pemeluk Budha sekte Zen. Dia mulai tertarik dengan agama Kristen dari seorang pelayannya,Kihara Kayo, yang nama baptisnya Maria dan mendapatkan pemahaman Kristen lebih dalam dari seorang daimyo Kristen, Takayama Ukon yang teman suaminya.
 Tahun 1587, ketika suaminya sedang bertugas di Kyushu berperang dengan klan Shimazu dia mengunjungi sebuah gereja Yesuit di Osaka. Saat itu Gereja sedang didekorasi dengan indah karena menjelang Paskah. Disana Tama terlibat diskusi dengan misionaris Spanyol bernama Cesvedes. Sang misionaris terkesan akan kemampuan intelektual perempuan ini.
-Suaminya tidak suka Tama sering keluar meninggalkan rumahnya sehingga dia tidak lagi sering ke Gereja. Namun dia masih sering surat-menyurat dengan misionaris Spanyol itu untuk lebih mengerti tentang kekristenan. Tahun 1587, akhirnya dia dibaptis di rumahnya oleh pelayannya, Maria dan namanya berganti menjadi Gracia ( Garasha dalam dialek Jepang), yang berarti anugerah Tuhan. Suaminya marah setelah mengetahui dia pindah agama, berkali-kali dia menyuruhnya meninggalkan agama barunya itu, bahkan Hideyoshi yang kini sudah memegang kekuasaan juga memerintahkannya demikian, tetapi dia tetap berpegang teguh pada imannya dan menolak.
+Suaminya tidak suka Tama sering keluar meninggalkan rumahnya sehingga dia tidak lagi sering ke Gereja. Namun dia masih sering surat-menyurat dengan misionaris Spanyol itu untuk lebih mengerti tentang kekristenan. Tahun 1587, akhirnya dia dibaptis di rumahnya oleh pelayannya, Maria dan namanya berganti menjadi Gracia (Garasha dalam dialek Jepang), yang berarti anugerah Tuhan. Suaminya marah setelah mengetahui dia pindah agama, berkali-kali dia menyuruhnya meninggalkan agama barunya itu, bahkan Hideyoshi yang kini sudah memegang kekuasaan juga memerintahkannya demikian, tetapi dia tetap berpegang teguh pada imannya dan menolak.
 Tahun itu juga, Hideyoshi mulai memulai penindasan terhadap orang Kristen. Tindakan ini diambil atas dasar ketidaksukaannya pada beberapa daimyo yang menyumbangkan tanahnya pada gereja asing dan perdagangan manusia yang melibatkan pedagang-pedagang Portugis. Bulan Juli tahun itu, Takayama Ukon diasingkan ke Filipina karena menolak meninggalkan imannya dan bulan berikutnya Hideyoshi secara resmi mengeluarkan undang-undang pelarangan agama Kristen. Dibawah tekanan-tekanan itu Gracia tetap berpegang pada kepercayaannya.
 ## Akhir yang tragis
 Toyotomi Hideyoshi meninggal tahun 1598, tetapi itu bukanlah akhir penderitaan bagi Gracia. Dua tahun kemudian, tahun 1600, pertempuran besar Sekigahara meletus. Suaminya memihak kubu timur yang dipimpin Tokugawa Ieyasu. Sementara suaminya berperang Gracia tinggal di Osaka yang dikuasai Ishida Mitsunari, pemimpin kubu barat. Mitsunari memakai siasat licik dengan menahan keluarga para jendral timur yang tinggal disana sebagai sandera dan memaksa mereka untuk membelot padanya atau setidaknya tidak menyerangnya.
@@ -29,7 +29,7 @@ Beberapa orang memperdebatkan kepantasannya sebagai martir Kristen karena dia me
 - Dalam game Samurai Warriors Xtreme Legend 2 & Samurai Warriors 4
 - Produksi Koei, Gracia menjadi tokoh yang bisa dimainkan.
 ## Bacaan lebih lanjut
-- J. Laures, Two Japanese Christian Heroes , Rutland, VT: Bridgeway Press Books, 1959.
-- Charles Ralph Boxer, "Hosokawa Tadaoki and the Jesuits, 1587–1645" in Portuguese Merchants and Missionaries in Feudal Japan, 1543–1640 , by Variorum Reprints (1986),
+- J. Laures, Two Japanese Christian Heroes, Rutland, VT: Bridgeway Press Books, 1959.
+- Charles Ralph Boxer, "Hosokawa Tadaoki and the Jesuits, 1587–1645" in Portuguese Merchants and Missionaries in Feudal Japan, 1543–1640, by Variorum Reprints (1986),
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Hosokawa_Gracia

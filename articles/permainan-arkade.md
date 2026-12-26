@@ -1,11 +1,11 @@
 ---
 title: Permainan arkade
 category: Permainan arkade
-summary: Permainan arkade atau permainan dingdong atau permainan koin , adalah mesin hiburan yang dioperasikan dengan koin dan biasanya dipasang di tempat usaha umum seperti restoran, bar, dan pusat dingdong.
-tags: permainan arkade, permainan, arkade
+summary: Permainan arkade atau permainan dingdong atau permainan koin, adalah mesin hiburan yang dioperasikan dengan koin dan biasanya dipasang di tempat usaha umum seperti restoran, bar, dan pusat dingdong.
+tags: permainan, arkade
 ---
 
-Permainan arkade atau permainan dingdong atau permainan koin , adalah mesin hiburan yang dioperasikan dengan koin dan biasanya dipasang di tempat usaha umum seperti restoran, bar, dan pusat dingdong. Sebagian besar permainan arkade ditampilkan terutama sebagai permainan keterampilan dan mencakup permainan video arkade, mesin pinball, permainan elektromekanis, permainan penukaran hadiah atau permainan hadiah langsung.
+Permainan arkade atau permainan dingdong atau permainan koin, adalah mesin hiburan yang dioperasikan dengan koin dan biasanya dipasang di tempat usaha umum seperti restoran, bar, dan pusat dingdong. Sebagian besar permainan arkade ditampilkan terutama sebagai permainan keterampilan dan mencakup permainan video arkade, mesin pinball, permainan elektromekanis, permainan penukaran hadiah atau permainan hadiah langsung.
 ## Jenis
 Secara umum, permainan arkade hampir selalu dianggap sebagai permainan keterampilan, dengan hanya beberapa unsur permainan untung-untungan. Permainan yang sepenuhnya berbasis untung-untungan, seperti mesin slot, permainan token dan pachinko, sering dikategorikan secara hukum sebagai perangkat perjudian dan, karena adanya pembatasan, mungkin tidak tersedia untuk anak di bawah umur atau tanpa pengawasan yang sesuai di banyak yurisdiksi.
 ## Permainan video arkade
@@ -28,7 +28,7 @@ Mesin pinball adalah permainan yang memiliki meja besar, tertutup, dan miring de
 ## Mesin slot
 Di yurisdiksi tertentu, mesin slot juga dapat dianggap sebagai permainan arkade dan dipasang bersama permainan lain di arena permainan. Namun, karena mesin slot sebagian besar merupakan permainan untung-untungan, penggunaannya dalam cara ini sangat terbatas. Mesin slot paling sering digunakan untuk perjudian.
 ## Permainan olahraga
-Permainan olahraga adalah versi dalam ruangan atau miniatur dari olahraga fisik populer yang dapat dimainkan di arena permainan, sering kali dengan aturan yang disederhanakan. Contohnya termasuk air hockey dan permainan bola basket dalam ruangan seperti Super Shot . Permainan olahraga dapat berupa mekanis, elektromekanis, atau elektronik.
+Permainan olahraga adalah versi dalam ruangan atau miniatur dari olahraga fisik populer yang dapat dimainkan di arena permainan, sering kali dengan aturan yang disederhanakan. Contohnya termasuk air hockey dan permainan bola basket dalam ruangan seperti Super Shot. Permainan olahraga dapat berupa mekanis, elektromekanis, atau elektronik.
 ## Permainan penukaran hadiah
 Kategori umum permainan arkade adalah permainan yang dimainkan untuk tiket yang dapat ditukar dengan hadiah. Permainan itu sendiri dapat berupa jenis permainan arkade apa pun, dan jumlah tiket yang diperoleh sebanding dengan skor pemain. Skee ball sering dimainkan sebagai permainan penukaran hadiah, sementara pachinko adalah salah satu permainan penukaran hadiah paling populer di Jepang. Jenis lain dari permainan penukaran hadiah adalah permainan medali, populer di Jepang dan Asia Tenggara, di mana pemain harus menukar uang mereka dengan koin medali khusus untuk memainkan permainan, tetapi dapat memenangkan lebih banyak koin yang kemudian dapat ditukar kembali menjadi hadiah. Permainan medali dirancang untuk mensimulasikan pengalaman mirip perjudian tanpa melanggar hukum ketat Jepang terhadap perjudian.
 ## "Permainan keterampilan" versus "permainan untung-untungan"

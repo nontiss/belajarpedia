@@ -1,11 +1,11 @@
 ---
 title: Paus Pius VI
 category: Pope Pius VI
-summary: Paus Pius VI ( ; lahir Count Angelo Onofrio Melchiorre Natale Giovanni Antonio disebut Giovanni Angelo atau Giannangelo Braschi , 25 Desember 1717 29 Agustus 1799) adalah kepala Gereja Katolik dan penguasa Negara Kepausan dari tanggal 15 Fe
-tags: pope pius vi, italian popes, people from cesena
+summary: Paus Pius VI (lahir Count Angelo Onofrio Melchiorre Natale Giovanni Antonio disebut Giovanni Angelo atau Giannangelo Braschi, 25 Desember 1717 29 Agustus 1799) adalah kepala Gereja Katolik dan penguasa Negara Kepausan dari tanggal 15 Fe
+tags: italian popes, people from cesena
 ---
 
-Paus Pius VI ( ; lahir Count Angelo Onofrio Melchiorre Natale Giovanni Antonio disebut Giovanni Angelo atau Giannangelo Braschi , 25 Desember 1717 29 Agustus 1799) adalah kepala Gereja Katolik dan penguasa Negara Kepausan dari tanggal 15 Februari 1775 hingga kematiannya pada bulan Agustus 1799.
+Paus Pius VI (lahir Count Angelo Onofrio Melchiorre Natale Giovanni Antonio disebut Giovanni Angelo atau Giannangelo Braschi, 25 Desember 1717 29 Agustus 1799) adalah kepala Gereja Katolik dan penguasa Negara Kepausan dari tanggal 15 Februari 1775 hingga kematiannya pada bulan Agustus 1799.
 Pius VI mengutuk Revolusi Prancis dan penindasan terhadap Gereja Katolik di Prancis yang diakibatkannya. Pasukan Prancis yang dipimpin oleh Napoleon Bonaparte mengalahkan tentara Kepausan dan menduduki Negara Kepausan pada tahun 1796. Pada tahun 1798, setelah menolak untuk melepaskan kekuasaan duniawinya, Pius ditangkap dan diasingkan ke Prancis. Ia meninggal delapan belas bulan kemudian di Valence. Masa pemerintahannya yang lebih dari dua puluh empat tahun adalah masa pemerintahan terpanjang kelima dalam sejarah kepausan. Ia juga merupakan paus yang memerintah terlama di Negara Kepausan.
 ## Biografi
 ## Tahun-tahun Awal
@@ -34,7 +34,7 @@ pada tahun 1949".
 - Browne-Olf, Lillian. Their Name Is Pius (1941) pp 3–58 online
 - Collins, Jeffrey. Papacy and politics in eighteenth-century Rome: Pius VI and the arts (Cambridge University Press, 2004).
 - Hales, E.E.Y. Revolution and Papacy, 1769–1846 (Hanover House, 1960).
-- Pastor, Ludwig von, 1952. The History of the Popes from the close of the Middle Ages, (St. Louis : Herder) vols. XXXIX and XL.
+- Pastor, Ludwig von, 1952. The History of the Popes from the close of the Middle Ages, (St. Louis: Herder) vols. XXXIX and XL.
 - Sampson, Donat. "Pius VI and the French Revolution,” The American Catholic Quarterly Review 31, January – October 1906; Part II, Ibid., p. 413; Part III, p. 601; Part IV and Ibid., Vol. 32, N°. 125, p. 94, January 1907; Part V, Ibid., p. 313.
 - Souvay, Charles L. "The French Papal States during the Revolution." Catholic Historical Review 8.4 (1923): 485–496. online
 

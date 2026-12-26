@@ -1,11 +1,11 @@
 ---
 title: Andriscus
 category: 2nd-century BC Macedonian monarchs
-summary: Andriscus ( , Andrískos ; 154/153 – 146 BC), also often referenced as Pseudo-Philip , was a Greek pretender who became the last independent king of Macedon in 149 BC as Philip VI ( , Philipos ), based on his claim of being Philip, a now-obs
-tags: 2nd-century bc macedonian monarchs, ancient asia minor greeks, 2nd-century bc greek people, andriscus
+summary: Andriscus (Andrískos, 154/153 – 146 BC), also often referenced as Pseudo-Philip, was a Greek pretender who became the last independent king of Macedon in 149 BC as Philip VI (Philipos), based on his claim of being Philip, a now-obs
+tags: ancient asia minor greeks, 2nd-century bc greek people, andriscus
 ---
 
-Andriscus ( , Andrískos ; 154/153 – 146 BC), also often referenced as Pseudo-Philip , was a Greek pretender who became the last independent king of Macedon in 149 BC as Philip VI ( , Philipos ), based on his claim of being Philip, a now-obscure son of the last legitimate Macedonian king, Perseus. His reign lasted just one year and was toppled by the Roman Republic during the Fourth Macedonian War.
+Andriscus (Andrískos, 154/153 – 146 BC), also often referenced as Pseudo-Philip, was a Greek pretender who became the last independent king of Macedon in 149 BC as Philip VI (Philipos), based on his claim of being Philip, a now-obscure son of the last legitimate Macedonian king, Perseus. His reign lasted just one year and was toppled by the Roman Republic during the Fourth Macedonian War.
 Ancient sources generally agree that he was originally a fuller from Adramyttium in Aeolis in western Anatolia. Around 153 BC, his ancestry was supposedly revealed to him, upon which he travelled to the court of his claimed uncle, the Seleucid monarch Demetrius I Soter, to request assistance in claiming his throne. Demetrius refused and had him sent to Rome, where he was judged harmless and exiled to a city in Italy; he managed to escape, and after gathering support, primarily from Thrace, he launched an invasion of Macedon, defeating Rome's clients and establishing his rule as king. The Romans naturally reacted militarily, triggering war; after some initial successes, Andriscus was defeated and captured by the praetor Quintus Caecilius Metellus Macedonicus, who subdued Macedon once again.
 He was imprisoned for two years before being paraded in Metellus' triumph in 146 BC, after which he was executed. In the aftermath of his revolt, the Romans established the Roman province of Macedonia, ending Macedonian independence and establishing a permanent presence in the region.
 ## Origins and early life
@@ -47,12 +47,12 @@ Ancient sources are extremely hostile, not only to the origins and claims, but a
 His main legacy was that in the aftermath of his revolt, the Romans understood the strength of anti-Roman feeling that had arisen in Macedon, and realized that the old administration could not be sustained — a thorough reorganization was necessary. Another reason why reorganization was necessary was that Andriscus' persecutions had killed many pro-Roman republicans and thoroughly disrupted the old administrative structure; it would be difficult to re-establish it. Therefore, the Senate made Macedon a Roman province, with Metellus as its first governor.
 ## Citations
 ## Primary sources
-- Velleius Paterculus, Roman history , Book I
-- Florus, Epitome , Book 1;
-- Livy, Ab Urbe Condita Libri , Periochae 46-50 and 51-55
-- Diodorus Siculus, Bibliotheca Historica , Book 32
-- Polybius, Histories , Book 37
-- Cassius Dio, Roman History , Book 21
+- Velleius Paterculus, Roman history, Book I
+- Florus, Epitome, Book 1;
+- Livy, Ab Urbe Condita Libri, Periochae 46-50 and 51-55
+- Diodorus Siculus, Bibliotheca Historica, Book 32
+- Polybius, Histories, Book 37
+- Cassius Dio, Roman History, Book 21
 ## Secondary sources
 ## Attribution
 

@@ -1,11 +1,11 @@
 ---
 title: Lembeh Selatan, Bitung
 category: Ensiklopedia
-summary: Lembeh Selatan (sebelumnya bernama Bitung Selatan ) adalah salah satu kecamatan di Kota Bitung, Sulawesi Utara, Indonesia. Pembentukan Kecamatan Lembeh Selatan pada tahun 2007.
+summary: Lembeh Selatan (sebelumnya bernama Bitung Selatan) adalah salah satu kecamatan di Kota Bitung, Sulawesi Utara, Indonesia. Pembentukan Kecamatan Lembeh Selatan pada tahun 2007.
 tags: lembeh, selatan, bitung
 ---
 
-Lembeh Selatan (sebelumnya bernama Bitung Selatan ) adalah salah satu kecamatan di Kota Bitung, Sulawesi Utara, Indonesia. Pembentukan Kecamatan Lembeh Selatan pada tahun 2007. Pada tahun 2022, luas wilayah Kecamatan Lembeh Selatan adalah 3.163,91 Ha yang terbagi menjadi 7 kelurahan, 21 lingkungan dan 60 rukun tetangga.
+Lembeh Selatan (sebelumnya bernama Bitung Selatan) adalah salah satu kecamatan di Kota Bitung, Sulawesi Utara, Indonesia. Pembentukan Kecamatan Lembeh Selatan pada tahun 2007. Pada tahun 2022, luas wilayah Kecamatan Lembeh Selatan adalah 3.163,91 Ha yang terbagi menjadi 7 kelurahan, 21 lingkungan dan 60 rukun tetangga.
 Pada tahun 2010, jumlah penduduk di Kecamatan Lembeh Selatan mencapai 9 ribu jiwa. Kemudian pada tahun 2022, jumlah penduduknya mencapai 11 ribu jiwa. Wilayah Kecamatan Lembeh Selatan menjadi lokasi industri kapal dan wisata laut. Penduduk di Kecamatan Lembeh Selatan menerima akses listrik melalui Perusahaan Listrik Negara.
 Wilayah Kecamatan Lembeh Selatan rawan terkena bencana gempa bumi dan tsunami dengan tingkat bahaya yang sedang dan tinggi. Kecamatan Lembeh Selatan memiliki dua monumen yang dijadikan sebagai objek wisata.
 ## Sejarah

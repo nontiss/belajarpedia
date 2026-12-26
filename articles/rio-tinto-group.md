@@ -2,7 +2,7 @@
 title: Rio Tinto Group
 category: Perusahaan Australia
 summary: Rio Tinto Group adalah sebuah perusahaan multinasional asal Inggris-Australia yang merupakan perusahaan logam dan pertambangan terbesar kedua di dunia, setelah BHP.
-tags: perusahaan australia, perusahaan inggris, perusahaan yang didirikan tahun 1873, tinto, group
+tags: perusahaan inggris, perusahaan yang didirikan tahun 1873, tinto, group
 ---
 
 Rio Tinto Group adalah sebuah perusahaan multinasional asal Inggris-Australia yang merupakan perusahaan logam dan pertambangan terbesar kedua di dunia, setelah BHP. Perusahaan ini didirikan pada tahun 1873 saat sekelompok investor membeli sebuah kompleks tambang milik pemerintah Spanyol di Rio Tinto, Huelva. Perusahaan ini kemudian tumbuh dengan melakukan serangkaian penggabungan dan akuisisi. Walaupun terutama fokus pada ekstraksi mineral, perusahaan ini juga memiliki bisnis pemurnian, terutama pemurnian bauksit dan bijih besi. Perusahaan ini memiliki kantor pusat di London, Inggris dan Melbourne, Australia.

@@ -1,11 +1,11 @@
 ---
 title: Perdana Menteri Ukraina
 category: Perdana Menteri Ukraina
-summary: Perdana Menteri Ukraina ( ) adalah kepala pemerintahan Ukraina untuk memimpin Kabinet Menteri Ukraina, yang merupakan badan tertinggi dalam cabang eksekutif Pemerintah Ukraina.
-tags: perdana menteri ukraina, pemerintahan ukraina, politik ukraina, perdana, menteri
+summary: Perdana Menteri Ukraina adalah kepala pemerintahan Ukraina untuk memimpin Kabinet Menteri Ukraina, yang merupakan badan tertinggi dalam cabang eksekutif Pemerintah Ukraina.
+tags: pemerintahan ukraina, politik ukraina, perdana, menteri
 ---
 
-Perdana Menteri Ukraina ( ) adalah kepala pemerintahan Ukraina untuk memimpin Kabinet Menteri Ukraina, yang merupakan badan tertinggi dalam cabang eksekutif Pemerintah Ukraina. Jabatan Perdana Menteri Ukraina menggantikan jabatan yang sebelumnya, yaitu Ketua Dewan Menteri RSS Ukraina yang terbentuk pada tanggal 25 Maret 1946.
+Perdana Menteri Ukraina adalah kepala pemerintahan Ukraina untuk memimpin Kabinet Menteri Ukraina, yang merupakan badan tertinggi dalam cabang eksekutif Pemerintah Ukraina. Jabatan Perdana Menteri Ukraina menggantikan jabatan yang sebelumnya, yaitu Ketua Dewan Menteri RSS Ukraina yang terbentuk pada tanggal 25 Maret 1946.
 Sejak kemerdekaan Ukraina dari Uni Soviet pada tahun 1991, telah ada 16 perdana menteri (dari total 20 perdana menteri jika termasuk penjabat perdana menteri). Yulia Tymoshenko merupakan perempuan pertama yang ditunjuk sebagai Perdana Menteri Ukraina. Arseniy Yatsenyuk adalah perdana menteri pertama yang berasal dari Ukraina Barat. Dua perdana menteri lainnya lahir di RSFS Rusia.
 Perdana menteri yang menjabat saat ini adalah Yulia Svyrydenko yang dilantik pada tanggal 17 Juli 2025.
 ## Pengangkatan
@@ -14,7 +14,7 @@ Prosedur pemberian suara persetujuan oleh parlemen biasanya didahului dengan beb
 Setelah reformasi Undang-Undang Dasar pada akhir tahun 2004, presiden dibatasi dalam mencalonkan perdana menteri dan hampir diwajibkan untuk mencalonkan orang yang diusulkan oleh koalisi parlemen. Perdana menteri, seperti halnya anggota cabang eksekutif lainnya, tidak dapat menjadi anggota dari parlemen.
 ## Tugas dan wewenang
 Perdana Menteri Ukraina mengepalai cabang eksekutif pemerintah Ukraina, Kabinet Menteri, dan menandatangani dekret yang disahkan oleh Kabinet.
-Perdana menteri memiliki kewenangan untuk mengusulkan calon menteri yang akan diangkat ke Verkhovna Rada, dengan pengecualian terhadap menteri luar negeri dan menteri pertahanan yang hanya dapat diusulkan oleh presiden. Perdana menteri juga dapat mengusulkan calon kepala pemerintahan daerah kepada presiden untuk dipertimbangkan. Pada tahun 2013, setelah diadakannya petisi di majalah Fokus , sekretariat kabinet menyatakan bahwa gaji bulanan perdana menteri adalah 33.980 Hryvnia, sebelas kali lebih banyak dari gaji rata-rata di Ukraina.
+Perdana menteri memiliki kewenangan untuk mengusulkan calon menteri yang akan diangkat ke Verkhovna Rada, dengan pengecualian terhadap menteri luar negeri dan menteri pertahanan yang hanya dapat diusulkan oleh presiden. Perdana menteri juga dapat mengusulkan calon kepala pemerintahan daerah kepada presiden untuk dipertimbangkan. Pada tahun 2013, setelah diadakannya petisi di majalah Fokus, sekretariat kabinet menyatakan bahwa gaji bulanan perdana menteri adalah 33.980 Hryvnia, sebelas kali lebih banyak dari gaji rata-rata di Ukraina.
 ## Wakil perdana menteri dan penjabat perdana menteri
 Wakil perdana menteri, juga dikenal sebagai wakil perdana menteri pertama, mengepalai kabinet tanpa kehadiran dari perdana menteri akibat pengunduran diri atau pemberhentian. Di antara wakil perdana menteri pertama yang diketahui, Yukhym Zvyahilsky dan Mykola Azarov yang menjabat sebagai penjabat perdana menteri untuk jangka waktu yang lebih lama dari penjabat perdana menteri yang lain. Valentyn Symonenko, Vasyl Durdynets, Oleksandr Turchynov, dan yang lainnya juga menjabat sebagai penjabat perdana menteri.
 Selain wakil perdana menteri pertama, terdapat pula beberapa wakil perdana menteri lain yang membantu tugas perdana menteri dan dapat pula membawahi satu atau lebih kementerian. Pada tahun 1991–1992, jabatan menteri negara juga diperkenalkan ke dalam Kabinet. Secara umum, wakil perdana menteri bertanggung jawab atas berbagai bidang kebijakan umum pemerintah seperti agroindustri, urusan kemanusiaan, urusan ekonomi, atau kebijakan daerah. Pada waktu tertentu, para wakil perdana menteri tersebut juga dapat diberikan jabatan menteri secara umum, seperti yang terjadi pada Kabinet Azarov tahun 2010.

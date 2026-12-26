@@ -2,7 +2,7 @@
 title: Antigua dan Barbuda
 category: Badai
 summary: Antigua dan Barbuda adalah negara kepulauan yang terletak di Laut Karibia bagian timur.
-tags: badai, antigua dan barbuda, negara anggota perserikatan bangsa-bangsa, antigua, barbuda
+tags: antigua dan barbuda, negara anggota perserikatan bangsa-bangsa, antigua, barbuda
 ---
 
 Antigua dan Barbuda adalah negara kepulauan yang terletak di Laut Karibia bagian timur. Kepulauan ini adalah bagian dari Kepulauan Antilles Kecil, dan berbatasan dengan Guadeloupe di sebelah selatan, Montserrat di barat daya, Saint Kitts dan Nevis di barat, dan Saint Barthélemy di barat laut.
@@ -10,7 +10,7 @@ Antigua dan Barbuda adalah negara kepulauan yang terletak di Laut Karibia bagian
 Bangsa Indian pra-keramik ialah bangsa pertama yang menghuni pulau Antigua, dan Barbuda pada 2400 SM. Kemudian suku Indian Arawak dan Karib mendiami pulau itu. Pulau Antigua awalnya dinamai Wadadli oleh penduduk asli. Christopher Columbus mendarat dalam perjalanan keduanya pada 1493, dan memberi nama pulau itu Antigua. Permukiman awal oleh bangsa Spanyol, dan Prancis digantikan oleh Inggris yang membentuk koloni pada 1667 dengan memindahkan budak Katolik Irlandia ke Antigua. Perbudakan, diadakan untuk menjalankan tanaman gula di Antigua, dihapuskan pada 1834.
 Negara ini menjadi merdeka di bawah Commonwealth of Nations pada 1 November 1981, dan Vere Bird menjadi PM pertama.
 ## Masa pra-kolonial
-Antigua pertama kali dihuni oleh para pemburu-pengumpul dari Amerindian atau disebut Ciboney pada zaman kuno. Penanggalan karbon telah menetapkan pemukiman paling awal dimulai sekitar 3100 SM. Mereka digantikan oleh orang-orang penutur bahasa Arawakan Saladoid pra-Columbus yang bermigrasi dari Sungai Orinoco yang lebih rendah. Kedatangan mereka memperkenalkan pertanian, beternak, dalam hal pertanian mereka memperkenalkan tanaman seperti Nanas Hitam Antigua ( Ananas comosus ), jagung, ubi jalar, cabai, jambu biji, tembakau, dan kapas.
+Antigua pertama kali dihuni oleh para pemburu-pengumpul dari Amerindian atau disebut Ciboney pada zaman kuno. Penanggalan karbon telah menetapkan pemukiman paling awal dimulai sekitar 3100 SM. Mereka digantikan oleh orang-orang penutur bahasa Arawakan Saladoid pra-Columbus yang bermigrasi dari Sungai Orinoco yang lebih rendah. Kedatangan mereka memperkenalkan pertanian, beternak, dalam hal pertanian mereka memperkenalkan tanaman seperti Nanas Hitam Antigua (Ananas comosus), jagung, ubi jalar, cabai, jambu biji, tembakau, dan kapas.
 ## Kedatangan dan penyelesaian Eropa
 Christopher Columbus adalah orang Eropa pertama yang melihat pulau-pulau tersebut pada tahun 1493. Spanyol tidak menjajah Antigua hingga kombinasi penyakit Eropa dan Afrika, malnutrisi, dan perbudakan akhirnya memusnahkan sebagian besar penduduk asli; kemungkinan penduduk asli terkena penyakit cacar.
 Inggris menetap di Antigua pada tahun 1632; Perbudakan dihapuskan di Kerajaan Inggris pada tahun 1833, yang memengaruhi perekonomian. Hal ini diperparah oleh bencana alam seperti gempa bumi tahun 1843 dan angin topan tahun 1847. Penambangan terjadi di pulau Redonda, dan berhenti pada tahun 1929, dan sejak saat itu pulau tersebut tetap tidak berpenghuni.
@@ -27,7 +27,7 @@ Kota terpadat di Antigua dan Barbuda sebagian besar berada di Antigua yaitu Sant
 ## Pulau
 Antigua dan Barbuda sebagian besar terdiri dari dua pulau, Antigua, dan Barbuda. Selain itu, pulau terbesar Antigua dan Barbuda adalah Pulau Guyana dan Pulau Panjang di lepas pantai Antigua, dan pulau Redonda, yang jauh dari kedua pulau utama.
 ## Iklim
-Curah hujan rata-rata per tahun, dengan jumlah yang sangat bervariasi dari musim ke musim. Secara umum periode terbasah adalah antara bulan September dan November. Pulau-pulau umumnya mengalami kelembapan rendah dan kekeringan berulang. Suhu rata-rata , dengan rentang dari hingga di musim dingin hingga dari ke di musim panas dan musim gugur.
+Curah hujan rata-rata per tahun, dengan jumlah yang sangat bervariasi dari musim ke musim. Secara umum periode terbasah adalah antara bulan September dan November. Pulau-pulau umumnya mengalami kelembapan rendah dan kekeringan berulang. Suhu rata-rata, dengan rentang dari hingga di musim dingin hingga dari ke di musim panas dan musim gugur.
 Badai menyerang rata-rata setahun sekali, termasuk Badai Irma
 yang dahsyat, pada tanggal 6 September 2017, yang merusak 95% bangunan di Barbuda, dan sekitar 1.800 orang dievakuasi ke Antigua.
 ## Politik
@@ -50,13 +50,13 @@ Bandara utama negara itu adalah Bandar Udara Internasional V. C. Bird, yang mela
 Sebagian besar penduduknya ialah keturunan budak yang biasa bekerja di ladang gula, tetapi ada pula sekelompok orang Eropa, khususnya etnis Irlandia, Inggris, dan Portugis. Sementara bahasa resminya ialah Inggris, sebagian besar penduduk setempat bercakap patois, salah satu bahasa Kreole.
 Hampir seluruh orang Antigua ialah pemeluk Kristen, dengan Gereja Anglikan (sekitar 44%) ialah denominasi terbesar.
 ## Kelompok etnis
-Antigua memiliki populasi , dan sebagian besar terdiri dari orang-orang keturunan Afrika Barat, Inggris, dan Madeiran. Distribusi etnis terdiri dari 91% kulit hitam, 4,4% ras campuran, 1,7% kulit putih, dan 2,9% lainnya (terutama India Timur). Kebanyakan orang kulit putih adalah keturunan Inggris. Orang Arab Kristen Levant dan sejumlah kecil Asia Timur dan Yahudi Sefardi merupakan sisa populasinya.
+Antigua memiliki populasi, dan sebagian besar terdiri dari orang-orang keturunan Afrika Barat, Inggris, dan Madeiran. Distribusi etnis terdiri dari 91% kulit hitam, 4,4% ras campuran, 1,7% kulit putih, dan 2,9% lainnya (terutama India Timur). Kebanyakan orang kulit putih adalah keturunan Inggris. Orang Arab Kristen Levant dan sejumlah kecil Asia Timur dan Yahudi Sefardi merupakan sisa populasinya.
 Persentase populasi yang semakin besar tinggal di luar negeri, terutama di Britania Raya (Antiguan Britons), Amerika Serikat dan Kanada. Sebagian kecil penduduk Antigua adalah imigran dari negara lain, khususnya dari Dominika, Guyana dan Jamaika, dan, semakin banyak, dari Republik Dominika, Saint Vincent dan Grenadine dan Nigeria. Diperkirakan 4.500 warga Amerika juga membuat rumah mereka di Antigua dan Barbuda, menjadikan jumlah mereka salah satu populasi Amerika terbesar di Karibia Timur yang berbahasa Inggris. 68,47% dari populasi lahir di Antigua dan Barbuda.
 ## Bahasa
 Bahasa Inggris adalah bahasa kerja dengan aksen Barbuda yang sedikit berbeda dari aksen Antigua. Pada tahun-tahun sebelum kemerdekaan Antigua dan Barbuda, Bahasa Inggris Standar digunakan secara luas daripada Kreol Antiguan. Umumnya, kelas atas dan menengah menghindari Antiguan Creole. Sistem pendidikan menghalangi penggunaan Kreol Antiguan dan pengajaran dilakukan dalam Bahasa Inggris Standar (British).
 Banyak kata yang digunakan dalam dialek Antigua berasal dari British serta bahasa Afrika. Ini dapat dengan mudah dilihat dalam frasa seperti: "Innit?" artinya "Bukankah begitu?". Pepatah common island sering dapat ditelusuri ke Afrika misalnya pidgin.
 Bahasa Spanyol dituturkan oleh sekitar 10.000 penduduk.
 ## Agama
-Mayoritas (77%) Mormonisme ( . CIA World Factbook, diakses 28 Februari 2005.
+Mayoritas (77%) Mormonisme . CIA World Factbook, diakses 28 Februari 2005.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Antigua_dan_Barbuda

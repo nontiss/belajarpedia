@@ -1,11 +1,11 @@
 ---
 title: Blanca dari Kastilia
 category: Kelahiran 1188
-summary: Blanca dari Kastilia ( Blanca de Castilla di dalam bahasa Spanyol; 4 Maret 1188 – 27 November 1252), merupakan seorang Permaisuri Prancis dan istri Louis VIII. Ia bertindak sebagai wali sebanyak dua kali untuk putranya, Louis IX.
-tags: kelahiran 1188, kematian 1252, wangsa burgundia (spanyol), blanca, kastilia
+summary: Blanca dari Kastilia (Blanca de Castilla di dalam bahasa Spanyol; 4 Maret 1188 – 27 November 1252), merupakan seorang Permaisuri Prancis dan istri Louis VIII. Ia bertindak sebagai wali sebanyak dua kali untuk putranya, Louis IX.
+tags: kematian 1252, wangsa burgundia, blanca, kastilia
 ---
 
-Blanca dari Kastilia ( Blanca de Castilla di dalam bahasa Spanyol; 4 Maret 1188 – 27 November 1252), merupakan seorang Permaisuri Prancis dan istri Louis VIII. Ia bertindak sebagai wali sebanyak dua kali untuk putranya, Louis IX.
+Blanca dari Kastilia (Blanca de Castilla di dalam bahasa Spanyol; 4 Maret 1188 – 27 November 1252), merupakan seorang Permaisuri Prancis dan istri Louis VIII. Ia bertindak sebagai wali sebanyak dua kali untuk putranya, Louis IX.
 Ia dilahirkan di Palencia, Spanyol pada tahun 1188, putri ketiga Alfonso VIII, Raja Kastilia, dan Eleanor dari Inggris. Eleanor adalah putri Henry II dari Inggris dan Aliénor dari Aquitania.
 ## Biografi
 ## Kehidupan Awal
@@ -42,9 +42,9 @@ Blanca merupakan pelindung kesenian dan memiliki bermacam-macam buku, baik di da
 - Isabelle (14 April 1225 – 23 Februari 1269).
 - Charles (21 Maret 1226 – 7 Januari 1285), Comte Anjou dan Maine, melalui pernikahan Comte Provence dan Folcalquier, dan Raja Sisilia.
 ## Literatur
-Blanca disebutkan di dalam syair François Villon abad ke-15, Ballade des Dames du Temps Jadis ( Ballad of Ladies of Times Past ), bersama dengan beberapa wanita terkenal lainnya di dalam sejarah dan mitologi.
-Selain karya Joinville dan William dari Nangis, lihat Élie Berger, "Histoire de Blanche de Castille, reine de France", di dalam Bibliothèque des Ecoles françaises d'Athènes et de Rome , vol. lxx. (Paris, 1895); Le Nain de Tillemont, "Vie de Saint Louis", ed. oleh J. de Gaulle untuk Société de l'histoire de France (6 vols., 1847–1851); dan Paulin Paris, "Nouvelles recherches sur les mœurs de la reine Blanche et de Thibaud", di dalam Cabinet historique (1858).
-Blanca dan Isabella dari Angoulême adalah karakter utama di dalam novel Jean Plaidy, The Battle of the Queens .
+Blanca disebutkan di dalam syair François Villon abad ke-15, Ballade des Dames du Temps Jadis (Ballad of Ladies of Times Past), bersama dengan beberapa wanita terkenal lainnya di dalam sejarah dan mitologi.
+Selain karya Joinville dan William dari Nangis, lihat Élie Berger, "Histoire de Blanche de Castille, reine de France", di dalam Bibliothèque des Ecoles françaises d'Athènes et de Rome, vol. lxx. (Paris, 1895); Le Nain de Tillemont, "Vie de Saint Louis", ed. oleh J. de Gaulle untuk Société de l'histoire de France (6 vols., 1847–1851); dan Paulin Paris, "Nouvelles recherches sur les mœurs de la reine Blanche et de Thibaud", di dalam Cabinet historique (1858).
+Blanca dan Isabella dari Angoulême adalah karakter utama di dalam novel Jean Plaidy, The Battle of the Queens.
 Blanca secara singkat disinggung di dalam Marcel Proust, Swann's Way.
 Blanca adalah seorang karakter kunci di dalam novel "Four Sisters, All Queens", oleh Sherry Jones.
 ## Di dalam kebudayaan populer

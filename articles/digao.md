@@ -1,11 +1,11 @@
 ---
 title: Digão
 category: Pemain sepak bola Brasil
-summary: Rodrigo Izecson dos Santos Leite ( ; , lebih dikenal dengan nama Digão ) adalah seorang pemain sepak bola Brasil. Ia berposisi sebagai bek tengah. Saat ini ia bermain untuk New York Red Bulls.
-tags: pemain sepak bola brasil, pemain a.c. milan
+summary: Rodrigo Izecson dos Santos Leite (lebih dikenal dengan nama Digão) adalah seorang pemain sepak bola Brasil. Ia berposisi sebagai bek tengah. Saat ini ia bermain untuk New York Red Bulls.
+tags: pemain a.c. milan
 ---
 
-Rodrigo Izecson dos Santos Leite ( ; , lebih dikenal dengan nama Digão ) adalah seorang pemain sepak bola Brasil. Ia berposisi sebagai bek tengah. Saat ini ia bermain untuk New York Red Bulls.
+Rodrigo Izecson dos Santos Leite (lebih dikenal dengan nama Digão) adalah seorang pemain sepak bola Brasil. Ia berposisi sebagai bek tengah. Saat ini ia bermain untuk New York Red Bulls.
 Saudara lelakinya, Kaká, juga merupakan pemain sepak bola.
 ## Karier
 ## Klub

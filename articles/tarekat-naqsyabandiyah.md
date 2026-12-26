@@ -1,11 +1,11 @@
 ---
 title: Tarekat Naqsyabandiyah
 category: Tarekat Sufi
-summary: Tarekat Naqsyabandiyah ( ) adalah salah satu tarekat Sufi utama dalam Islam Sunni, yang dinamai sesuai dengan pendirinya pada abad ke-14, Bahauddin al-Bukhari an-Naqsyabandi.
-tags: tarekat sufi, tarekat, naqsyabandiyah
+summary: Tarekat Naqsyabandiyah adalah salah satu tarekat Sufi utama dalam Islam Sunni, yang dinamai sesuai dengan pendirinya pada abad ke-14, Bahauddin al-Bukhari an-Naqsyabandi.
+tags: tarekat, naqsyabandiyah
 ---
 
-Tarekat Naqsyabandiyah ( ) adalah salah satu tarekat Sufi utama dalam Islam Sunni, yang dinamai sesuai dengan pendirinya pada abad ke-14, Bahauddin al-Bukhari an-Naqsyabandi. Para pengikutnya, yang dikenal sebagai Naqshbandi, menelusuri garis keturunan spiritual (silsilah) mereka secara langsung kepada Nabi Muhammad melalui khalifah pertama, Abu Bakar, melalui Ja'far ash-Shadiq. Tarekat Naqsyabandiyah dikenal karena ketaatannya yang ketat terhadap Syariat (hukum Islam) dan praktik zikir diam yang diadopsi dari para guru Sufi di Asia Tengah pada masa sebelumnya.
+Tarekat Naqsyabandiyah adalah salah satu tarekat Sufi utama dalam Islam Sunni, yang dinamai sesuai dengan pendirinya pada abad ke-14, Bahauddin al-Bukhari an-Naqsyabandi. Para pengikutnya, yang dikenal sebagai Naqshbandi, menelusuri garis keturunan spiritual (silsilah) mereka secara langsung kepada Nabi Muhammad melalui khalifah pertama, Abu Bakar, melalui Ja'far ash-Shadiq. Tarekat Naqsyabandiyah dikenal karena ketaatannya yang ketat terhadap Syariat (hukum Islam) dan praktik zikir diam yang diadopsi dari para guru Sufi di Asia Tengah pada masa sebelumnya.
 ## Sejarah
 Tarekat Naqsyabandiyah berutang banyak wawasan kepada Yusuf Hamdani dan Abdul Khaliq Ghajadwani pada abad ke-12, yang terakhir dianggap sebagai penyelenggara praktik dan bertanggung jawab untuk memberi tekanan pada doa yang benar-benar hening. Kemudian dikaitkan dengan Bahaudin al-Bukhari an-Naqsyabandi pada abad ke-14, sekaligus dinobatkan menjadi nama tarekat tersebut. Nama tersebut dapat diartikan sebagai "pengukir (dari hati)", "pembuat pola", "pembaru pola", "pembuat gambar", atau "yang berhubungan dengan pembuat gambar". Jalan ini kadang-kadang disebut sebagai "jalan sufi yang agung" dan "jalan rantai emas".
 Setelah itu, nama cabang atau sub-tarekat ditambahkan:

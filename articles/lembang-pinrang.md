@@ -1,18 +1,18 @@
 ---
 title: Lembang, Pinrang
 category: Ensiklopedia
-summary: Lembang adalah sebuah kecamatan di Kabupaten Pinrang, Sulawesi Selatan, Indonesia. Luas wilayahnya adalah 733,09 km 2 . Penduduk utama di Kecamatan Lembang berasal dari Suku Toraja.
+summary: Lembang adalah sebuah kecamatan di Kabupaten Pinrang, Sulawesi Selatan, Indonesia. Luas wilayahnya adalah 733,09 km 2. Penduduk utama di Kecamatan Lembang berasal dari Suku Toraja.
 tags: lembang, pinrang
 ---
 
-Lembang adalah sebuah kecamatan di Kabupaten Pinrang, Sulawesi Selatan, Indonesia. Luas wilayahnya adalah 733,09 km 2 . Penduduk utama di Kecamatan Lembang berasal dari Suku Toraja. Lahan yang ada di Kecamatan Lembang dijadikan tambak dan sawah. Fasilitas pemerintah yang ada di Kecamatan Lembang adalah PLTA Bakaru. Ada pula objek wisata yang berbentuk sungai, kolam air panas dan gua.
+Lembang adalah sebuah kecamatan di Kabupaten Pinrang, Sulawesi Selatan, Indonesia. Luas wilayahnya adalah 733,09 km 2. Penduduk utama di Kecamatan Lembang berasal dari Suku Toraja. Lahan yang ada di Kecamatan Lembang dijadikan tambak dan sawah. Fasilitas pemerintah yang ada di Kecamatan Lembang adalah PLTA Bakaru. Ada pula objek wisata yang berbentuk sungai, kolam air panas dan gua.
 ## Geografi
 ## Wilayah administratif
-Kecamatan Lembang merupakan salah satu kecamatan yang terletak di Kabupaten Pinrang. Luas wilayahnya adalah 733,09 km 2 . Tercatat hingga tahun 2010, wilayah Kecamatan Lembang merupakan yang terluas di antara kecamatan lain di Kabupaten Pinrang. Kecamatan Lembang merupakan salah satu kecamatan di Kabupaten Pinrang yang memiliki wilayah pesisir.
+Kecamatan Lembang merupakan salah satu kecamatan yang terletak di Kabupaten Pinrang. Luas wilayahnya adalah 733,09 km 2. Tercatat hingga tahun 2010, wilayah Kecamatan Lembang merupakan yang terluas di antara kecamatan lain di Kabupaten Pinrang. Kecamatan Lembang merupakan salah satu kecamatan di Kabupaten Pinrang yang memiliki wilayah pesisir.
 ## Desa Binanga Karaeng
 Desa Binanga Karaeng terbagi menjadi dua dusun, yakni Dusun Pajalele dan Dusun Salopi. Lokasi Desa Binanga Karaeng berada di pesisir dengan bentuk dataran. Sumber daya alam yang dimilikinya meliputi pertanian, perkebunan dan kelautan.
 ## Desa Pakeng
-Desa Pakeng memiliki wilayah seluas 11,62 km 2 . Wilayahnya berada di perbatasan Kabupaten Pinrang dengan Provinsi Sulawesi Barat. Bentuk wilayahnya adalah dataran rendah dan dataran tinggi yang terbagi menjadi dua dusun, yakni Dusun Sepang dan Dusun Rantoni.
+Desa Pakeng memiliki wilayah seluas 11,62 km 2. Wilayahnya berada di perbatasan Kabupaten Pinrang dengan Provinsi Sulawesi Barat. Bentuk wilayahnya adalah dataran rendah dan dataran tinggi yang terbagi menjadi dua dusun, yakni Dusun Sepang dan Dusun Rantoni.
 ## Desa Paremba
 Desa Paremba terbentuk sebagai hasil pemekaran Desa Binanga Karaeng pada tahun 1991. Sebelum terbentuk sebagai desa, Desa Paremba merupakan sebuah dusun bernama Dusun Mattiro Tasi.
 ## Desa Sabbang Paru

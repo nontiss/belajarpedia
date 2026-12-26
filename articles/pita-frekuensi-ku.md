@@ -1,11 +1,11 @@
 ---
 title: Pita frekuensi Ku
 category: Pita frekuensi gelombang mikro
-summary: Pita frekuensi K u (Inggris: K u -band ) merupakan kelas pertama dari K-band. K u -band adalah bagian dari spektrum elektromagnetik dengan jarak frekuensi dalam gelombang mikro mencapai 11,7 hingga 12,7 GHz ( downlink frequencies) dan 14 hi
-tags: pita frekuensi gelombang mikro, satelit, frekuensi
+summary: Pita frekuensi K u (Inggris: K u -band) merupakan kelas pertama dari K-band. K u -band adalah bagian dari spektrum elektromagnetik dengan jarak frekuensi dalam gelombang mikro mencapai 11,7 hingga 12,7 GHz (downlink frequencies) dan 14 hi
+tags: satelit, frekuensi
 ---
 
-Pita frekuensi K u (Inggris: K u -band ) merupakan kelas pertama dari K-band. K u -band adalah bagian dari spektrum elektromagnetik dengan jarak frekuensi dalam gelombang mikro mencapai 11,7 hingga 12,7 GHz ( downlink frequencies) dan 14 hingga 14,5 GHz (uplink frequencies).
+Pita frekuensi K u (Inggris: K u -band) merupakan kelas pertama dari K-band. K u -band adalah bagian dari spektrum elektromagnetik dengan jarak frekuensi dalam gelombang mikro mencapai 11,7 hingga 12,7 GHz (downlink frequencies) dan 14 hingga 14,5 GHz (uplink frequencies).
 K u -band atau Kurtz-under band terutama digunakan pada satelit komunikasi, khususnya untuk penerbitan dan penyiaran satelit televisi atau Direct Broadcast Television. K u -band juga digunakan untuk sinyal telepon dan layanan komunikasi bisnis.
 K u -band dibagi ke dalam beberapa segmen yang bervariasi berdasarkan pembagian geografis yang ditetapkan oleh International Telecommunication Union (ITU).
 Jaringan televisi komersial pertama yang secara luas menggunakan K u -band sebagai media untuk cabang saluran uplink-nya adalah NBC, yaitu pada tahun 1983.

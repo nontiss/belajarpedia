@@ -1,11 +1,11 @@
 ---
 title: Emil Audero
 category: Pemain sepak bola Indonesia
-summary: Emilio Audero Mulyadi ( ) adalah pemain sepak bola profesional Indonesia yang bermain sebagai penjaga gawang untuk klub La Liga Rayo Vallecano, dipinjamkan dari klub Como, dan tim nasional Indonesia.
-tags: pemain sepak bola indonesia, pemain sepak bola italia, pemain juventus f.c., audero
+summary: Emilio Audero Mulyadi adalah pemain sepak bola profesional Indonesia yang bermain sebagai penjaga gawang untuk klub La Liga Rayo Vallecano, dipinjamkan dari klub Como, dan tim nasional Indonesia.
+tags: pemain sepak bola italia, pemain juventus f.c., audero
 ---
 
-Emilio Audero Mulyadi ( ) adalah pemain sepak bola profesional Indonesia yang bermain sebagai penjaga gawang untuk klub La Liga Rayo Vallecano, dipinjamkan dari klub Como, dan tim nasional Indonesia.
+Emilio Audero Mulyadi adalah pemain sepak bola profesional Indonesia yang bermain sebagai penjaga gawang untuk klub La Liga Rayo Vallecano, dipinjamkan dari klub Como, dan tim nasional Indonesia.
 ## Karier klub
 ## Juventus
 ## Junior
@@ -34,7 +34,7 @@ Sejak 2012, ia telah mewakili Italia di semua tingkatan junior mulai dari tingka
 Pada Februari 2025, diumumkan bahwa Audero telah memutuskan untuk mewakili Indonesia. Pada 9 Maret, Audero dipanggil untuk pertama kalinya ke tim nasional sepak bola Indonesia untuk pertandingan kualifikasi Piala Dunia FIFA 2026 melawan Australia dan Bahrain. Pada 5 Juni, ia memulai debutnya bersama Indonesia dalam kemenangan 1-0 melawan China.
 ## Gaya bermain
 Sebagai penjaga gawang yang tinggi, Audero memiliki fisik yang baik, dan dikenal karena determinasi, refleks, dan kemampuan menghentikan tembakan di antara tiang gawang, serta kecepatannya saat keluar dari garis dan kemampuannya untuk mencapai tanah dan mengumpulkan bola, yang memungkinkan timnya untuk melakukannya. menjaga garis pertahanan yang tinggi dan menimbulkan rasa percaya diri di lini belakangnya, tetapi dia kurang mahir dengan kakinya. Dianggap sebagai pemain muda berbakat di media, pada tahun 2019 UEFA memasukkannya ke dalam daftar pemain Eropa paling menjanjikan di generasinya. Ia pindah bersama keluarganya ke kampung halaman ibunya di Cumiana, Italia pada tahun 1998.
-Lahir dari ayah berkebangsaan Indonesia dan ibu berkebangsaan Italia, Audero memiliki kewarganegaraan ganda, karena kedua negara menganut asas ius sanguinis . Namun, ia kehilangan kewarganegaraan Indonesia pada usia 21 tahun, setelah tidak menyatakan kewarganegaraannya sesuai dengan hukum kewarganegaraan Indonesia. Pada 10 Maret 2025, Audero resmi memperoleh kembali kewarganegaraan Indonesia.
+Lahir dari ayah berkebangsaan Indonesia dan ibu berkebangsaan Italia, Audero memiliki kewarganegaraan ganda, karena kedua negara menganut asas ius sanguinis. Namun, ia kehilangan kewarganegaraan Indonesia pada usia 21 tahun, setelah tidak menyatakan kewarganegaraannya sesuai dengan hukum kewarganegaraan Indonesia. Pada 10 Maret 2025, Audero resmi memperoleh kembali kewarganegaraan Indonesia.
 ## Statistik karier
 ## Klub
 ## Internasional

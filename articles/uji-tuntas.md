@@ -2,7 +2,7 @@
 title: Uji tuntas
 category: Keuangan
 summary: Uji tuntas (Inggris: due diligence) adalah istilah yang digunakan untuk penyelidikan penilaian kinerja perusahaan atau seseorang, pot kinerja dari suatu kegiatan guna memenuhi standar baku yang ditetapkan.
-tags: keuangan, hukum, tuntas
+tags: hukum, tuntas
 ---
 
 Uji tuntas (Inggris: due diligence) adalah istilah yang digunakan untuk penyelidikan penilaian kinerja perusahaan atau seseorang, pot kinerja dari suatu kegiatan guna memenuhi standar baku yang ditetapkan.
@@ -28,7 +28,7 @@ meeting) yang dilakukan bersama-sama dengan profesi dan lembaga penunjang pasar 
 bersama-sama dengan profesi atau lembaga penunjang pasar modal lainnya atas suatu objek transaksi guna memperoleh pemahaman atas objek Uji Tuntas.
 - Konfirmasi silang dengan lembaga atau profesi penunjang pasar modal lainnya
 ## Bacaan lanjutan
-Buku Pemeriksaan Dari Segi Hukum atau Due Diligence ; Karangan: St Laksanto Utomo, S.H.,M.H. Alumni Bandung Th 2008, adalah dosen ( lectur ), skrg dekan fakultas hukum Law Faculty University of Sahid ( USAHID ) Jakarta
+Buku Pemeriksaan Dari Segi Hukum atau Due Diligence; Karangan: St Laksanto Utomo, S.H.,M.H. Alumni Bandung Th 2008, adalah dosen (lectur), skrg dekan fakultas hukum Law Faculty University of Sahid (USAHID) Jakarta
 Pemeriksaan Dari Segi Hukum atau Due Diligence oleh St.Laksanto Utomo,SH.MH diterbitkan oleh PT Alumni Bandung Th 2008
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Uji_tuntas

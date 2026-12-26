@@ -2,7 +2,7 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu
 category: Buku pelajaran
 summary: Neza sedang berada di ruang kerjanya. Ia mengangkat ponselnya yang berbunyi. Ternyata ada panggilan dari Akbar. Neza segera mengangkatnya.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Neza sedang berada di ruang kerjanya. Ia mengangkat ponselnya yang berbunyi. Ternyata ada panggilan dari Akbar. Neza segera mengangkatnya.

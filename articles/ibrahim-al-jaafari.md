@@ -1,11 +1,11 @@
 ---
 title: Ibrahim al-Jaafari
 category: Kelahiran 1947
-summary: Dr. Ibrahim al-Ashaiqir al-Jaafari (Arab: إبراهيم الأشيقر الجعفري; ) adalah mantan Perdana Menteri Irak dalam Pemerintahan Transisional Irak yang terpilih dalam pemilihan Januari 2005.
-tags: kelahiran 1947, politikus irak, perdana menteri irak, ibrahim, jaafari
+summary: Dr. Ibrahim al-Ashaiqir al-Jaafari (Arab: إبراهيم الأشيقر الجعفري) adalah mantan Perdana Menteri Irak dalam Pemerintahan Transisional Irak yang terpilih dalam pemilihan Januari 2005.
+tags: politikus irak, perdana menteri irak, ibrahim, jaafari
 ---
 
-Dr. Ibrahim al-Ashaiqir al-Jaafari (Arab: إبراهيم الأشيقر الجعفري; ) adalah mantan Perdana Menteri Irak dalam Pemerintahan Transisional Irak yang terpilih dalam pemilihan Januari 2005. Ia seorang Shiah dan sebelumnya merupakan salah satu dari dua wakil presiden Irak di bawah Pemerintahan Sementara Irak (2004) dan juga juru bicara utama untuk Partai Dawa Islam di Irak. Ia dipaksa menarik pencalonan dirinya untuk jabatan perdana menteri untuk pemerintahan yang permanen karena munculnya tuduhan-tuduhan dari partai-partai Kurdi dan Sunni di Irak bahwa kepemimpinannya lemah.
+Dr. Ibrahim al-Ashaiqir al-Jaafari (Arab: إبراهيم الأشيقر الجعفري) adalah mantan Perdana Menteri Irak dalam Pemerintahan Transisional Irak yang terpilih dalam pemilihan Januari 2005. Ia seorang Shiah dan sebelumnya merupakan salah satu dari dua wakil presiden Irak di bawah Pemerintahan Sementara Irak (2004) dan juga juru bicara utama untuk Partai Dawa Islam di Irak. Ia dipaksa menarik pencalonan dirinya untuk jabatan perdana menteri untuk pemerintahan yang permanen karena munculnya tuduhan-tuduhan dari partai-partai Kurdi dan Sunni di Irak bahwa kepemimpinannya lemah.
 ## Permulaan hidup, karier, dan keluarga
 Ia lahir dengan nama Ibrahim al-Ashaiqir (Arab: إبراهيم الأشيقر) di Karbala. Ia seorang sayid (keturunan Nabi Muhammad) dan kakek buyutnya, Sayyid Mahdi bin Sayyid Ali bin Sayyid Baqir al-Ushaiqir, memimpin pemberontakan al-Ushaiqir di Karbala pada 1876 melawan Kekaisaran Ottoman. Keluarga Al-Ushaiqir berasal dari kota al-Ushaiqir di wilayah yang kini merupakan bagian dari Arab Saudi. Jaafari belajar di universitas di Mosul untuk menjadi dokter.
 ## Terjun ke politik

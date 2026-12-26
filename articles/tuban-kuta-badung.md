@@ -1,12 +1,12 @@
 ---
 title: Tuban, Kuta, Badung
 category: Ensiklopedia
-summary: Kelurahan Tuban ( ) adalah kelurahan di kecamatan Kuta, Badung, Provinsi Bali, Indonesia.
+summary: Kelurahan Tuban adalah kelurahan di kecamatan Kuta, Badung, Provinsi Bali, Indonesia.
 tags: tuban, badung
 ---
 
-Kelurahan Tuban ( ) adalah kelurahan di kecamatan Kuta, Badung, Provinsi Bali, Indonesia. Di Kelurahan ini, terdapat tradisi unik yang disebut siat api atau perang menggunakan kulit kelapa ( sabut ) yang dibakar sehingga membara dan dilakukan saat piodalan (upacara keagamaan umat Hindu) di Pura Dalem Kahyangan setempat. kelurahan ini juga merupakan kawasan Bandar Udara Internasional Ngurah Rai.
-Kelurahan ini memiliki 2 desa adat, 6 banjar dinas, dan 6 banjar adat (dengan salah satunya Banjar Kelan Desa dan Banjar Kelan Abian. Desa Adat Kelan terletak di sebelah selatan Bandar Udara I Gusti Ngurah Rai Bali, tepatnya seberang di utara Desa Dinas Kedonganan.
+Kelurahan Tuban adalah kelurahan di kecamatan Kuta, Badung, Provinsi Bali, Indonesia. Di Kelurahan ini, terdapat tradisi unik yang disebut siat api atau perang menggunakan kulit kelapa (sabut) yang dibakar sehingga membara dan dilakukan saat piodalan (upacara keagamaan umat Hindu) di Pura Dalem Kahyangan setempat. kelurahan ini juga merupakan kawasan Bandar Udara Internasional Ngurah Rai.
+Kelurahan ini memiliki 2 desa adat, 6 banjar dinas, dan 6 banjar adat dengan salah satunya Banjar Kelan Desa dan Banjar Kelan Abian. Desa Adat Kelan terletak di sebelah selatan Bandar Udara I Gusti Ngurah Rai Bali, tepatnya seberang di utara Desa Dinas Kedonganan.
 Masing-masing banjar memiliki jumlah KK kurang lebih 350 KK dengan mata pencaharian utama nelayan dan bertani, tetapi dengan adanya perubahan modernisasi sebagian penduduk Desa Adat Kelan bekerja di kawasan Bandar Udara Internasional Ngurah Rai.
 ## Geografi
 Menurut data BPS, Kelurahan Tuban memiliki luas sebesar 2,68 Km2 dengan presentase terhadap luas kecamatan sebesar 25%, kemudian jarak ke ibukota kabupaten (Kota Mangupura) sejauh 18 Km, serta ketinggian kurang dari 500 MdPL dengan banyak wilayah nya berupa pantai.

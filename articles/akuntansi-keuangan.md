@@ -2,7 +2,7 @@
 title: Akuntansi keuangan
 category: Akuntansi
 summary: Akuntansi keuangan adalah cabang akuntansi yang berkaitan dengan pelaporan informasi keuangan kepada pihak eksternal. Prinsip akuntansi keuangan berubah-ubah dan disesuaikan dengan kebutuhan pemakai informasi keuangan serta sistem bisnis.
-tags: akuntansi, keuangan
+tags: keuangan
 ---
 
 Akuntansi keuangan adalah cabang akuntansi yang berkaitan dengan pelaporan informasi keuangan kepada pihak eksternal. Prinsip akuntansi keuangan berubah-ubah dan disesuaikan dengan kebutuhan pemakai informasi keuangan serta sistem bisnis. Fungsi dari akuntansi keuangan adalah sebagai alat pemrosesan data keuangan dan penyajian laporan keuangan. Kegiatan akhir dari akuntansi keuangan adalah penyusunan laporan keuangan yang dimanfaatkan oleh pihak internal maupun pihak eksternal. Manfaat dari adanya akuntansi keuangan adalah terbentuknya komunikasi bisnis atau komunikasi organisasi berkaitan dengan penilaian kinerja dan masa depan keuangan.

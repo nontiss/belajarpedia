@@ -1,11 +1,11 @@
 ---
 title: Mullah
 category: Gelar keagamaan
-summary: Mullah (Bahasa Persia: ملا ) adalah salah satu gelar yang biasa diberikan kepada seorang ulama Islam. Gelar ini berasal dari kata bahasa Arab mawla atau maula , yang dapat berarti 'pemimpin' maupun 'pelindung'.
-tags: gelar keagamaan, gelar islam, syiah, mullah
+summary: Mullah (Bahasa Persia: ملا) adalah salah satu gelar yang biasa diberikan kepada seorang ulama Islam. Gelar ini berasal dari kata bahasa Arab mawla atau maula, yang dapat berarti 'pemimpin' maupun 'pelindung'.
+tags: gelar islam, syiah, mullah
 ---
 
-Mullah (Bahasa Persia: ملا ) adalah salah satu gelar yang biasa diberikan kepada seorang ulama Islam. Gelar ini berasal dari kata bahasa Arab mawla atau maula , yang dapat berarti 'pemimpin' maupun 'pelindung'. Di sebagian besar wilayah di Iran, Turki, Asia Tengah dan anak benua India, adalah hal yang umum untuk memberikan gelar Mullah kepada pemuka agama atau pengurus masjid setempat.
+Mullah (Bahasa Persia: ملا) adalah salah satu gelar yang biasa diberikan kepada seorang ulama Islam. Gelar ini berasal dari kata bahasa Arab mawla atau maula, yang dapat berarti 'pemimpin' maupun 'pelindung'. Di sebagian besar wilayah di Iran, Turki, Asia Tengah dan anak benua India, adalah hal yang umum untuk memberikan gelar Mullah kepada pemuka agama atau pengurus masjid setempat.
 Dalam pemakaiannya di media massa, penyebutan gelar ini dapat mencerminkan penghormatan akan seseorang yang terpelajar di bidang agama. Namun, di sebagian media massa barat, penggunaan gelar ini cenderung mengesankan fanatisme kepada seseorang.
 ## Pelatihan dan kewajiban
 Idealnya, seorang Mullah yang terdidik harus mempelajari tradisi Islam (hadis) dan hukum Islam (fiqih). Gambaran yang sering kali ditampilkan ialah sebagai penghafal Al-Qur’an. Penduduk desa yang kurang terdidik mungkin sering diklasifikasikan sebagai Muslim yang terpelajar, tetapi mereka tidak sepenuhnya dianggap sebagai "Mullah" atau pemimpin keagamaan. Mullah yang telah beberapa tingkat pelajaran memimpin peribadatan di masjid-masjid, menyampaikan khotbah, dan melaksanakan ritual keagamaan seperti kelahiran dan kematian. Mereka mengajar dalam sekolah berbasis Islam, yang dikenal sebagai madrasah..

@@ -1,11 +1,11 @@
 ---
 title: Talun, Pekalongan
 category: Ensiklopedia
-summary: Talun ( ) adalah sebuah kecamatan di Kabupaten Pekalongan, Provinsi Jawa Tengah, Indonesia. Kecamatan ini berjarak sekitar 19,5 Km dari ibu kota Kabupaten Pekalongan ke arah timur laut melalui Doro.
+summary: Talun adalah sebuah kecamatan di Kabupaten Pekalongan, Provinsi Jawa Tengah, Indonesia. Kecamatan ini berjarak sekitar 19,5 Km dari ibu kota Kabupaten Pekalongan ke arah timur laut melalui Doro.
 tags: talun, pekalongan
 ---
 
-Talun ( ) adalah sebuah kecamatan di Kabupaten Pekalongan, Provinsi Jawa Tengah, Indonesia. Kecamatan ini berjarak sekitar 19,5 Km dari ibu kota Kabupaten Pekalongan ke arah timur laut melalui Doro. Pusat pemerintahannya berada di Desa Kalirejo. Kecamatan ini merupakan salah satu kecamatan paling timur.
+Talun adalah sebuah kecamatan di Kabupaten Pekalongan, Provinsi Jawa Tengah, Indonesia. Kecamatan ini berjarak sekitar 19,5 Km dari ibu kota Kabupaten Pekalongan ke arah timur laut melalui Doro. Pusat pemerintahannya berada di Desa Kalirejo. Kecamatan ini merupakan salah satu kecamatan paling timur.
 diambil dari www.pekalongankab.go.id/website/pemerintahan/deskripsi-wilayah/peta-wilayah/130-peta-dan-profil-kecamatan-talun?utm_source
 ## Batas wilayah
 Batas-batas wilayahnya adalah sebagai berikut:
@@ -26,7 +26,7 @@ ada beberapa wisata yang ada di kecamatan talun, berikut rekomendasinya:
 ## Ekonomi
 Kondisi ekonomi di Kecamatan Talun, Kabupaten Pekalongan menurut data yang terkumpul
 ## 1. Sektor Utama: Pertanian
-Wilayah Talun tergolong agraris, dengan kegiatan ekonomi konvensional pada sektor pertanian. Dalam beberapa publikasi seperti Kecamatan Talun Dalam Angka , sektor ini menjadi tulang punggung ekonomi lokal bagi banyak warga. pekalongankab.bps.go.id
+Wilayah Talun tergolong agraris, dengan kegiatan ekonomi konvensional pada sektor pertanian. Dalam beberapa publikasi seperti Kecamatan Talun Dalam Angka, sektor ini menjadi tulang punggung ekonomi lokal bagi banyak warga. pekalongankab.bps.go.id
 Publikasi resmi BPS menyajikan data komprehensif mengenai produksi tanaman seperti padi, jagung, ubi kayu, hingga biofarmaka, menunjukkan bahwa pertanian diversifikasi menjadi kekuatan ekonomi desa. data.pekalongankab.go.id pekalongankab.bps.go.id
 ## 2. Industri Mikro & Koperasi
 Terdapat sejumlah industri rumah tangga dan usaha mikro yang beroperasi dalam Kecamatan Talun—mulai dari pengolahan pangan hingga usaha lokal. Selain itu, koperasi juga berkontribusi dalam penguatan ekonomi perdesaan data.pekalongankab.go.id
@@ -36,7 +36,7 @@ Tersedia sarana ekonomi seperti:
 - Perbankan dan lembaga keuangan lokal yang mendukung transaksi bisnis, kredit, dan tabungan.
 - Prasarana ekonomi seperti kios, dan titik perdagangan lainnya yang turut memperlancar aktivitas ekonomi.data. pekalongankab.go.id
 ## 4. Potensi Sektor Pariwisata & UMKM
-Meskipun fokus utama Talun adalah pertanian, pariwisata mulai menunjukkan potensi yang membuka peluang ekonomi baru, terutama untuk UMKM kuliner, kerajinan, dan wisata desa .
+Meskipun fokus utama Talun adalah pertanian, pariwisata mulai menunjukkan potensi yang membuka peluang ekonomi baru, terutama untuk UMKM kuliner, kerajinan, dan wisata desa.
 1.Curug Bidadari
 Wisata Talun Pekalongan yang pertama ada Curug Bidadari.Curug ini terletak di Desa Jolotigo, Kecamatan Talun, Kabupaten Pekalongan, Jawa Tengah. Curug ini memiliki suasana alam menyegarkan, cocok buat kamu yang ingin refreshing melepas penat.
 Bagi pengunjung yang ingin ke Curug Bidadari dijamin puas, selain keindahan alamnya yang masih terjaga keasriannya, juga memiliki air jernih, sejuk dijamin bikin stres hilang

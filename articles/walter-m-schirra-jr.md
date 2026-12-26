@@ -1,11 +1,11 @@
 ---
 title: Walter M. Schirra Jr.
 category: Antariksawan Amerika Serikat
-summary: Walter Marty Schirra, Jr. ( ) adalah salah satu astronaut asli Mercury 7 yang dipilih untuk Proyek Mercury, upaya pertama Amerika untuk menerbangkan manusia di angkasa luar.
-tags: antariksawan amerika serikat, penerima trofi harmon, veteran perang korea, walter, schirra
+summary: Walter Marty Schirra, Jr. adalah salah satu astronaut asli Mercury 7 yang dipilih untuk Proyek Mercury, upaya pertama Amerika untuk menerbangkan manusia di angkasa luar.
+tags: penerima trofi harmon, veteran perang korea, walter, schirra
 ---
 
-Walter Marty Schirra, Jr. ( ) adalah salah satu astronaut asli Mercury 7 yang dipilih untuk Proyek Mercury, upaya pertama Amerika untuk menerbangkan manusia di angkasa luar. Ia adalah satu-satunya orang yang terbang dalam tiga program angkasa luar pertama Amerika (Mercury, Gemini dan Apollo). Ia mencatat keseluruhannya 295 jam dan 15 menit berada di angkasa luar.
+Walter Marty Schirra, Jr. adalah salah satu astronaut asli Mercury 7 yang dipilih untuk Proyek Mercury, upaya pertama Amerika untuk menerbangkan manusia di angkasa luar. Ia adalah satu-satunya orang yang terbang dalam tiga program angkasa luar pertama Amerika (Mercury, Gemini dan Apollo). Ia mencatat keseluruhannya 295 jam dan 15 menit berada di angkasa luar.
 ## Biografi
 Nama keluarga Schirra aslinya berasal dari Valle Onsernone, di Kanton Ticino, bagian Swiss yang berbahasa Italia.
 Schirra dilahirkan dalam sebuah keluarga penerbang di Hackensack, New Jersey. Ayah Schirra, Walter M. Schirra, Sr., pergi ke Kanada pada Perang Dunia I dan memperoleh peringkat penerbangnya.
@@ -19,6 +19,6 @@ Dalam misi Apollo yang belakangan, ia menjadi konsultan berita. Ia sering diwawa
 Buku catatan penerbangan Schirra memperlihatkan total 4.577 jam penerbangan (295 di luar angkasa) dan 267 pendaratan pesawat pembawa (carrier landings).
 Schirra meninggal dunia pada 3 Mei 2007 karena serangan jantung di Rumah Sakit Scripps Green di La Jolla, California.
 ## Definisi tentang rendezvous di angkasa luar
-Schirra memberikan definisi yang jelas tentang rendezvous di angkasa luar. Katanya: "Ada orang yang mengatakan ... bahwa bila kita berjumpa dalam jarak 3 mil, itu berarti kita telah melakukan pertemuan. Bila orang mengatakan bahwa mereka telah melakukan rendezvous dalam jarak 5 km, syukurlah! Bagi kami, itu baru awal dari pekerjaan kami. Saya berpendapat bahwa pertemuan belum terjadi sebelum kita berhenti - berhenti total - tanpa adanya gerakan relatif antara kedua wahana, dalam jarak lebih kurang 40 meter. Itu baru rendezvous! Dari situ, langkah berikutnya adalah pemeliharaan stasiun. Itu terjadi ketika kita adpat kembali dan bermain-main sedang mengendarai mobil atau mengendarai sebuah pesawat atau mendorong sebuah papan skat - sederhana saja."
+Schirra memberikan definisi yang jelas tentang rendezvous di angkasa luar. Katanya: "Ada orang yang mengatakan... bahwa bila kita berjumpa dalam jarak 3 mil, itu berarti kita telah melakukan pertemuan. Bila orang mengatakan bahwa mereka telah melakukan rendezvous dalam jarak 5 km, syukurlah! Bagi kami, itu baru awal dari pekerjaan kami. Saya berpendapat bahwa pertemuan belum terjadi sebelum kita berhenti - berhenti total - tanpa adanya gerakan relatif antara kedua wahana, dalam jarak lebih kurang 40 meter. Itu baru rendezvous! Dari situ, langkah berikutnya adalah pemeliharaan stasiun. Itu terjadi ketika kita adpat kembali dan bermain-main sedang mengendarai mobil atau mengendarai sebuah pesawat atau mendorong sebuah papan skat - sederhana saja."
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Walter_M._Schirra_Jr.

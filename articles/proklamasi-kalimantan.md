@@ -2,7 +2,7 @@
 title: Proklamasi Kalimantan
 category: Sejarah Kalimantan
 summary: Proklamasi Kalimantan 17 Mei 1949 adalah sebuah proklamasi yang menyatakan Kalimantan bagian yang tak terpisahkan dari Republik Indonesia sebagai reaksi atas Perjanjian Linggarjati yang menyatakan hanya pulau Jawa yang merupakan wilayah Rep
-tags: sejarah kalimantan, proklamasi, kalimantan
+tags: proklamasi, kalimantan
 ---
 
 Proklamasi Kalimantan 17 Mei 1949 adalah sebuah proklamasi yang menyatakan Kalimantan bagian yang tak terpisahkan dari Republik Indonesia sebagai reaksi atas Perjanjian Linggarjati yang menyatakan hanya pulau Jawa yang merupakan wilayah Republik Indonesia.

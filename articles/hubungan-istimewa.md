@@ -2,7 +2,7 @@
 title: Hubungan Istimewa
 category: Hubungan Amerika Serikat dengan Britania Raya
 summary: Hubungan Istimewa adalah istilah yang digunakan untuk menggambarkan hubungan politik, diplomatik, budaya, ekonomi, militer, dan sejarah yang sangat erat antara Britania Raya dan Amerika Serikat.
-tags: hubungan amerika serikat dengan britania raya, hubungan luar negeri britania raya, hubungan luar negeri amerika serikat, hubungan, istimewa
+tags: hubungan luar negeri britania raya, hubungan luar negeri amerika serikat, hubungan, istimewa
 ---
 
 Hubungan Istimewa adalah istilah yang digunakan untuk menggambarkan hubungan politik, diplomatik, budaya, ekonomi, militer, dan sejarah yang sangat erat antara Britania Raya dan Amerika Serikat. Istilah ini pertama kali digunakan dalam pidato negarawan Britania, Winston Churchill, pada tahun 1946. Meskipun Britania dan Amerika juga menjalin hubungan yang dekat dengan negara lainnya, tingkat kerja sama antar kedua negara ini dalam bidang ekonomi, perdagangan, perencanaan militer, pelaksanaan operasi militer, teknologi senjata nuklir, dan intelijen dianggap sebagai hubungan yang "tak tertandingi" di antara negara-negara besar.

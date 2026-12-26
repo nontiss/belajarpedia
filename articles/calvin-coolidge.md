@@ -1,11 +1,11 @@
 ---
 title: Calvin Coolidge
 category: Presiden Amerika Serikat
-summary: John Calvin Coolidge, Jr. ( ), juga dikenal dengan Calvin Coolidge adalah Presiden Amerika Serikat ke-30 (1923–1929). Ia menggantikan Presiden Warren G. Harding yang meninggal di kala masih menjabat.
-tags: presiden amerika serikat, wakil presiden amerika serikat, politikus partai republik (amerika serikat), calvin, coolidge
+summary: John Calvin Coolidge, Jr., juga dikenal dengan Calvin Coolidge adalah Presiden Amerika Serikat ke-30 (1923–1929). Ia menggantikan Presiden Warren G. Harding yang meninggal di kala masih menjabat.
+tags: wakil presiden amerika serikat, politikus partai republik, calvin, coolidge
 ---
 
-John Calvin Coolidge, Jr. ( ), juga dikenal dengan Calvin Coolidge adalah Presiden Amerika Serikat ke-30 (1923–1929). Ia menggantikan Presiden Warren G. Harding yang meninggal di kala masih menjabat.
+John Calvin Coolidge, Jr., juga dikenal dengan Calvin Coolidge adalah Presiden Amerika Serikat ke-30 (1923–1929). Ia menggantikan Presiden Warren G. Harding yang meninggal di kala masih menjabat.
 ## Masa kecil
 John Calvin Coolidge Jr. lahir di Plymouth, Windsor County, Vermont pada 4 Juli 1872, tepat pada hari kemerdekaan Amerika Serikat.
 Ia putera dari John Calvin Coolidge, Sr., seorang penjaga toko, dan Victoria Moor. Ayahnya juga berkedudukan sebagai penjaga keamanan kampungnya.

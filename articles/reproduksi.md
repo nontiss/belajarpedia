@@ -1,11 +1,11 @@
 ---
 title: Reproduksi
 category: Reproduksi
-summary: Reproduksi , perkembangbiakan atau pembiakan adalah proses biologis di mana suatu organisme menghasilkan organisme baru.
-tags: reproduksi, 1000 artikel penting wikipedia
+summary: Reproduksi, perkembangbiakan atau pembiakan adalah proses biologis di mana suatu organisme menghasilkan organisme baru.
+tags:
 ---
 
-Reproduksi , perkembangbiakan atau pembiakan adalah proses biologis di mana suatu organisme menghasilkan organisme baru. Dalam biologi, reproduksi sering didefinisikan sebagai proses di mana individu baru dihasilkan dari individu yang sudah ada sebelumnya. Definisi singkat ini didasarkan pada beberapa asumsi yang, dalam pandangan umum, sering dianggap sebagai hal yang sudah pasti. Asumsi tersebut adalah bahwa individu baru ini :
+Reproduksi, perkembangbiakan atau pembiakan adalah proses biologis di mana suatu organisme menghasilkan organisme baru. Dalam biologi, reproduksi sering didefinisikan sebagai proses di mana individu baru dihasilkan dari individu yang sudah ada sebelumnya. Definisi singkat ini didasarkan pada beberapa asumsi yang, dalam pandangan umum, sering dianggap sebagai hal yang sudah pasti. Asumsi tersebut adalah bahwa individu baru ini:
 (i) dihasilkan secara materi dari bagian-bagian tubuh individu yang sudah ada, yang berperan sebagai orangtua, dan
 (ii) dengan cara tertentu dianggap sebagai entitas yang sama dengan orangtuanya.
 Berbeda dengan sebagian besar sistem organ lainnya, sistem reproduksi pada spesies yang terpisah berdasarkan jenis kelamin sering kali menunjukkan perbedaan signifikan antara jantan dan betina. Perbedaan ini memungkinkan kombinasi materi genetik antara dua individu yang berbeda, sehingga meningkatkan kemungkinan keturunan yang memiliki keberagaman genetik lebih besar. Keberagaman genetik ini dapat meningkatkan daya tahan dan kelangsungan hidup keturunan, memberi mereka keunggulan dalam menghadapi perubahan lingkungan dan tantangan lainnya.

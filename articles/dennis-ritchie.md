@@ -1,15 +1,15 @@
 ---
 title: Dennis Ritchie
 category: Kelahiran 1941
-summary: Dennis MacAlistair Ritchie ( ) adalah seorang ilmuwan komputer yang dikenal atas sumbangsihnya membuat bahasa pemrograman C dan berbagai sistem operasi seperti Multics dan Unix.
-tags: kelahiran 1941, pionir komputer, penerima penghargaan turing, dennis, ritchie
+summary: Dennis MacAlistair Ritchie adalah seorang ilmuwan komputer yang dikenal atas sumbangsihnya membuat bahasa pemrograman C dan berbagai sistem operasi seperti Multics dan Unix.
+tags: pionir komputer, penerima penghargaan turing, dennis, ritchie
 ---
 
-Dennis MacAlistair Ritchie ( ) adalah seorang ilmuwan komputer yang dikenal atas sumbangsihnya membuat bahasa pemrograman C dan berbagai sistem operasi seperti Multics dan Unix. Ritchie menerima penghargaan Turing Award pada tahun 1983 dan National Medal of Technology 1998 pada 21 April 1999. Ia menjabat sebagai kepala Departemen Riset Perangkat lunak Sistem di Lucent Technologies saat pensiun pada tahun 2007.
+Dennis MacAlistair Ritchie adalah seorang ilmuwan komputer yang dikenal atas sumbangsihnya membuat bahasa pemrograman C dan berbagai sistem operasi seperti Multics dan Unix. Ritchie menerima penghargaan Turing Award pada tahun 1983 dan National Medal of Technology 1998 pada 21 April 1999. Ia menjabat sebagai kepala Departemen Riset Perangkat lunak Sistem di Lucent Technologies saat pensiun pada tahun 2007.
 ## Latar belakang
 Ritchie lahir di Bronxville, New York. Pendidikan sarjana diraihnya dari Harvard di bidang fisika dan matematika terapan. Pada tahun 1967, Ritchie mulai bekerja di Bell Labs' Computing Sciences Research Center, kemudian di Lucent Technologies hingga ia pensiun pada tahun 2007. Pada tahun 1968, Ritchie mendapatkan gelar doktor Ph.D. dari Harvard. Ritchie (bersama Ken Thompson) menerima penghargaan Turing Award pada tahun 1983 dan National Medal of Technology 1998 pada 21 April 1999. Pada tahun 1988, Ritchie terpilih menjadi anggota National Academy of Engineering atas jasanya dalam "development of the 'C' programming language and for co-development of the UNIX operating system."
 ## Bahasa C dan Unix
-Ritchie dikenal sebagai pembuat bahasa pemrograman C, pengembang utama sistem operasi, dan sebagai salah satu dari penulis (bersama Brian Kernighan) buku "kamus bahasa C," The C Programming Language .
+Ritchie dikenal sebagai pembuat bahasa pemrograman C, pengembang utama sistem operasi, dan sebagai salah satu dari penulis (bersama Brian Kernighan) buku "kamus bahasa C," The C Programming Language.
 Penemuan bahasa C dan pengembangan Unix menjadikan Ricthie dan Ken Thompson sebagai pionir utama dunia komputasi modern. Bahasa C hingga kini masih digunakan secara luas dalam program aplikasi, sistem operasi, pengembangan sistem benam, dan pengaruhnya dalam bahasa pemrograman modern lain. Sedangkan Unix juga telah memberikan pengaruh besar, membangun konsep dan prinsip dalam dunia komputasi masa kini.
 ## Penghargaan
 ## Turing Award

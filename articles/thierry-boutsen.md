@@ -1,11 +1,11 @@
 ---
 title: Thierry Boutsen
 category: Pembalap Formula Satu Belgia
-summary: Thierry Marc Boutsen ( ) adalah seorang mantan pembalap Formula Satu asal Belgia. Ia pernah membalap untuk tim Arrows, Benetton, Williams, Ligier and Jordan Grand Prix.
-tags: pembalap formula satu belgia, pembalap f1 tim williams, pembalap f1 tim benetton, thierry, boutsen
+summary: Thierry Marc Boutsen adalah seorang mantan pembalap Formula Satu asal Belgia. Ia pernah membalap untuk tim Arrows, Benetton, Williams, Ligier and Jordan Grand Prix.
+tags: pembalap f1 tim williams, pembalap f1 tim benetton, thierry, boutsen
 ---
 
-Thierry Marc Boutsen ( ) adalah seorang mantan pembalap Formula Satu asal Belgia. Ia pernah membalap untuk tim Arrows, Benetton, Williams, Ligier and Jordan Grand Prix. Ia memulai kariernya di GP Belgia 1983, dan mengakhiri karier F1-nya di GP Belgia 1993. Saat ini ia berprofesi sebagai manajer bagi perusahaan penerbangan miliknya sendiri, Boutsen Aviation.
+Thierry Marc Boutsen adalah seorang mantan pembalap Formula Satu asal Belgia. Ia pernah membalap untuk tim Arrows, Benetton, Williams, Ligier and Jordan Grand Prix. Ia memulai kariernya di GP Belgia 1983, dan mengakhiri karier F1-nya di GP Belgia 1993. Saat ini ia berprofesi sebagai manajer bagi perusahaan penerbangan miliknya sendiri, Boutsen Aviation.
 ## Karier
 ## Formula junior dan mobil sport
 Setelah memenangkan "Volant V" pada tahun 1977 di Sekolah Balap André Pilette, Zolder, Boutsen mengikuti Formula Ford Belgia 1600 Belgia dan memenangkannya pada tahun 1978 dengan 15 kemenangan dalam 18 balapan. Ia juga mengikuti balapan Spa 24 Jam 1978, balapan mobil terakhir di sirkuit Spa-Francorchamps lama sepanjang 14 km (8,7 mi) - mengendarai Toyota Trueno. Untuk tahun 1979 ia pindah ke Formula 3, memenangkan tiga balapan pada tahun 1980 dan tempat kedua dalam Kejuaraan Formula 3 Eropa FIA (1975-1984)/perebutan gelar Eropa, di belakang Michele Alboreto. Reputasi Boutsen sebagai pembalap yang handal, cepat, dan memiliki kemampuan pengembangan yang baik membuat Frank Williams mengontraknya dengan kontrak dua tahun.

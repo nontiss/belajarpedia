@@ -1,12 +1,12 @@
 ---
 title: Bioskop
 category: Bioskop
-summary: Bioskop ( ) adalah tempat untuk menonton pertunjukan film dengan menggunakan layar lebar. Gambar film diproyeksikan ke layar menggunakan proyektor.
-tags: bioskop
+summary: Bioskop adalah tempat untuk menonton pertunjukan film dengan menggunakan layar lebar. Gambar film diproyeksikan ke layar menggunakan proyektor.
+tags:
 ---
 
-Bioskop ( ) adalah tempat untuk menonton pertunjukan film dengan menggunakan layar lebar. Gambar film diproyeksikan ke layar menggunakan proyektor.
-Kata "bioskop" berasal dari bahasa belanda bioscoop yang berakar dari bahasa Yunani; βιος (bios) yang artinya "hidup" dan σκοπος (skopos) yang artinya "melihat". Padanan kata dari bioskop yaitu gambar hidup .
+Bioskop adalah tempat untuk menonton pertunjukan film dengan menggunakan layar lebar. Gambar film diproyeksikan ke layar menggunakan proyektor.
+Kata "bioskop" berasal dari bahasa belanda bioscoop yang berakar dari bahasa Yunani; βιος (bios) yang artinya "hidup" dan σκοπος (skopos) yang artinya "melihat". Padanan kata dari bioskop yaitu gambar hidup.
 Bioskop publik pertama di dunia adalah Nickelodeon, yang didirikan pada tahun 1905 di Pittsburgh, Amerika Serikat, oleh Harry Davis dan John Harris. Nickelodeon menayangkan film pendek bisu berdurasi 15-20 menit, yang diproyeksikan ke layar sederhana menggunakan sprei putih.
 ## Bioskop di Indonesia
 Bioskop pertama di Indonesia berdiri pada Desember 1900, di Jl Tanah Abang I, Jakarta Pusat, karcis kelas I harganya dua gulden (perak) dan harga karcis kelas II setengah perak.

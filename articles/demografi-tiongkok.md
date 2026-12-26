@@ -2,7 +2,7 @@
 title: Demografi Tiongkok
 category: Demografi Tiongkok
 summary: Demografi Tiongkok dikenali lewat populasi yang besar dengan proporsi remaja dan kanak-kanak yang relatif sedikit, akibat dari kebijakan satu anak yang ditentukan oleh pemerintah Republik Rakyat Tiongkok.
-tags: demografi tiongkok, demografi, tiongkok
+tags: demografi, tiongkok
 ---
 
 Demografi Tiongkok dikenali lewat populasi yang besar dengan proporsi remaja dan kanak-kanak yang relatif sedikit, akibat dari kebijakan satu anak yang ditentukan oleh pemerintah Republik Rakyat Tiongkok. Kebijakan-kebijakan kependudukan diterapkan di Tiongkok sejak tahun 1979 telah membantu mencegah beberapa juta kelahiran.

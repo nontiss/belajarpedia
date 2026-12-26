@@ -2,7 +2,7 @@
 title: Arang
 category: Industri kayu
 summary: Arang adalah residu hitam berisi karbon tidak murni yang dihasilkan dengan menghilangkan kandungan air dan komponen volatil dari hewan atau tumbuhan. Arang umumnya didapatkan dengan memanaskan kayu, gula, tulang, dan benda lain.
-tags: industri kayu, senyawa karbon, bahan bakar, arang
+tags: senyawa karbon, bahan bakar, arang
 ---
 
 Arang adalah residu hitam berisi karbon tidak murni yang dihasilkan dengan menghilangkan kandungan air dan komponen volatil dari hewan atau tumbuhan. Arang umumnya didapatkan dengan memanaskan kayu, gula, tulang, dan benda lain. Arang yang hitam, ringan, mudah hancur, dan meyerupai batu bara ini terdiri dari 85% sampai 98% karbon, sisanya adalah abu atau benda kimia lainnya.
@@ -27,7 +27,7 @@ Arang kulit buah mahoni adalah arang dengan bahan dasar kulit buah mahoni. Bila 
 Arang kulit buah mahoni diproses menggunakan tungku drum, sama halnya dengan arang kayu. arang jenis ini juga dapat diolah menjadi briket arang. Arang yang dihasilkan dari kulit buah mahoni juga terbukti memiliki kualitas yang cukup baik. Jika dibakar hanya mengeluarkan sedikit asap. Nilai kalor yang dihasilkan saat dibakar sangat tinggi dan lebih tahan lama sehingga dapat menghemat biaya pengeluaran.
 Arang kulit buah mahoni ini memang terdengar baru. Akan tetapi melihat kualitas arang yang dihasilkan, arang ini pasti akan banyak diminati dan dibutuhkan oleh masyarakat luas. Hal ini juga dapat dijadikan alternative produksi bagi para wirausaha arang.
 ## Pemakaian
-Arang pada awalnya digunakan sebagai pengganti mesiu. Ia juga digunakan dalam metalurgi sebagai reducing agent , walaupun sekarang sudah ditinggalkan. Sebagian orang menggunakan arang sebagai media gambar. Namun, sebagian besar produki charcoal digunakan sebagai bahan bakar. Hasil pembakarannya lebih bersih daripada kayu biasa.
+Arang pada awalnya digunakan sebagai pengganti mesiu. Ia juga digunakan dalam metalurgi sebagai reducing agent, walaupun sekarang sudah ditinggalkan. Sebagian orang menggunakan arang sebagai media gambar. Namun, sebagian besar produki charcoal digunakan sebagai bahan bakar. Hasil pembakarannya lebih bersih daripada kayu biasa.
 ## Pembakaran
 Batu arang lazim dipakai untuk membakar makanan di luar ruangan dan pada saat berkemah. Di beberapa negara Afrika, arang digunakan oleh sebagian besar masyarakat sebagai alat memasak sehari-hari. Pemakaian arang untuk memasak makanan di dalam ruangan memiliki risiko berbahaya terhadap kesehatan, karena karbon monoksida yang dihasilkan.
 Sebelum Revolusi Industri, arang digunakan sebagai bahan bakar industri metalurgi.

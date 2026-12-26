@@ -13,38 +13,38 @@ Eukaryotic cells are much larger than prokaryotic cells; size is general aspect 
 Metabolic requirements also impose theoretical upper limits on the size that is practical for a single cell. Plasma membrane functions as a selective barrier that allows sufficient passage of oxygen, nutrients, and wastes to service the entire cell. For each square micrometer of membrane, only a limited amount of a particular substance can cross per second, so the ratio of surface area to volume is critical. As a cell increases in size, its volume grows proportionately more than its surface area. Area is proportional to a linear dimension squared, whereas volume is proportional to the linear dimension cubed. Therefore a smaller object has a greater ration of surface area to volume.
 The need for a surface area sufficiently large to accommodate the volume helps explain the microscopic size of most cells, and the narrow, elongated shapes of others, such as nerve cells. Larger organisms has more cells compare to smaller cells. High ratio of surface area to volume is especially important in cells that exchange a lot of material with their surroundings such as intestinal cells. Such cells may have many long, thin projections from their surface called microvilli, which increase surface area without an appreciable increase in volume.
 ## Animal Cells
-Flagellum : locomotion organelle present in some animal cells; composed of a cluster of microtubules within an extension of the plasma membrane.
-Centrosome : region where the cell's microtubules are initiated contains a pair of centrioles which function is unknown.
-Cytoskeleton : reinforces cell's shape, functions in cell movement components are made of protein. It includes microfilaments, intermediate filaments, and microtubules.
-Microvilli : projections that increase the cell's surface area.
-Peroxisome : organelle with carious specialized metabolic functions; produces hydrogen peroxide as a by-product, then converts it to water.
-Mitochondrion : organelle where cellular respiration occurs and most ATP is generated.
-Lysosome : digestive organelle where macromolecules are hydrolyzed.
-Golgi apparatus : organelle active in synthesis, modification, sorting, and secretion of cell products.
-Ribosomes : complexes (small brown dots) that make proteins; free in cytosol or bound to rough ER or nuclear envelope.
-Plasma membrane : membrane enclosing the cell
-Endoplasmic Reticulum (ER) : network of membraneous sacs and tube; active in membrane synthesis and other synthetic and metabolic processes; has rough (ribosome-studded) and smooth
+Flagellum: locomotion organelle present in some animal cells; composed of a cluster of microtubules within an extension of the plasma membrane.
+Centrosome: region where the cell's microtubules are initiated contains a pair of centrioles which function is unknown.
+Cytoskeleton: reinforces cell's shape, functions in cell movement components are made of protein. It includes microfilaments, intermediate filaments, and microtubules.
+Microvilli: projections that increase the cell's surface area.
+Peroxisome: organelle with carious specialized metabolic functions; produces hydrogen peroxide as a by-product, then converts it to water.
+Mitochondrion: organelle where cellular respiration occurs and most ATP is generated.
+Lysosome: digestive organelle where macromolecules are hydrolyzed.
+Golgi apparatus: organelle active in synthesis, modification, sorting, and secretion of cell products.
+Ribosomes: complexes (small brown dots) that make proteins; free in cytosol or bound to rough ER or nuclear envelope.
+Plasma membrane: membrane enclosing the cell
+Endoplasmic Reticulum (ER): network of membraneous sacs and tube; active in membrane synthesis and other synthetic and metabolic processes; has rough (ribosome-studded) and smooth
 regions. (Rough ER, and Smooth ER)
-Nucleus : nucleus contains:
-Nuclear envelope : double membrane enclosing the nucleus; perforated by pores; continuous with ER
-Nucleolus : structure involved in production of ribosomes; a nucleus has one or more nucleoli
-Chromatin : material consisting of DNA and proteins; visible as individual chromosomes in a dividing cell
+Nucleus: nucleus contains:
+Nuclear envelope: double membrane enclosing the nucleus; perforated by pores; continuous with ER
+Nucleolus: structure involved in production of ribosomes; a nucleus has one or more nucleoli
+Chromatin: material consisting of DNA and proteins; visible as individual chromosomes in a dividing cell
 In animal cells, lysosomes, centrosomes with centrioles, and flagella are present but not in plant cells.
 ## Plant Cell
-Cell Wall : outer layer that maintains cell's shape and protects cell from mechanical damage; made of cellulose, other polysaccharide, and protein.
-Plasmodesmata : channels through cell walls that connect the cytoplasms of adjacent cells.
-Chloroplast : photosynthetic organelle; converts energy of sunlight to chemical energy stored in sugar molecules.
-Central vacuole : prominent organelle in older plant cells; functions include storage, breakdown of waste products, hydrolysis of macromolecules; enlargement of vacuole is a major
+Cell Wall: outer layer that maintains cell's shape and protects cell from mechanical damage; made of cellulose, other polysaccharide, and protein.
+Plasmodesmata: channels through cell walls that connect the cytoplasms of adjacent cells.
+Chloroplast: photosynthetic organelle; converts energy of sunlight to chemical energy stored in sugar molecules.
+Central vacuole: prominent organelle in older plant cells; functions include storage, breakdown of waste products, hydrolysis of macromolecules; enlargement of vacuole is a major
 mechanism of plant growth.
-Nucleus : nucleus contains:
-Nuclear envelope : double membrane enclosing the nucleus; perforated by pores; continuous with ER
-Nucleolus : structure involved in production of ribosomes; a nucleus has one or more nucleoli
-Chromatin : material consisting of DNA and proteins; visible as individual chromosomes in a dividing cell
-Golgi apparatus : organelle active in synthesis, modification, sorting, and secretion of cell products.
-Endoplasmic Reticulum (ER) : network of membraneous sacs and tube; active in membrane synthesis and other synthetic and metabolic processes; has rough (ribosome-studded) and smooth
+Nucleus: nucleus contains:
+Nuclear envelope: double membrane enclosing the nucleus; perforated by pores; continuous with ER
+Nucleolus: structure involved in production of ribosomes; a nucleus has one or more nucleoli
+Chromatin: material consisting of DNA and proteins; visible as individual chromosomes in a dividing cell
+Golgi apparatus: organelle active in synthesis, modification, sorting, and secretion of cell products.
+Endoplasmic Reticulum (ER): network of membraneous sacs and tube; active in membrane synthesis and other synthetic and metabolic processes; has rough (ribosome-studded) and smooth
 regions. (Rough ER, and Smooth ER)
-Ribosomes : complexes (small brown dots) that make proteins; free in cytosol or bound to rough ER or nuclear envelope.
-Cytoskeleton : reinforces cell's shape, functions in cell movement components are made of protein. It includes microfilaments, intermediate filaments, and microtubules.
+Ribosomes: complexes (small brown dots) that make proteins; free in cytosol or bound to rough ER or nuclear envelope.
+Cytoskeleton: reinforces cell's shape, functions in cell movement components are made of protein. It includes microfilaments, intermediate filaments, and microtubules.
 In plant cell, chloroplasts, central vacuole, cell wall, and plasmodesmata are present but not in animal cells.
 Chromatin in the plant cell is a primary protein
 ## Nucleus
@@ -65,7 +65,7 @@ Golgi is a center of manufacturing, warehousing, sorting, and shipping. The prod
 The Golgi manufactures and refines its products in stages, with different cisternae containing unique teams of enzymes. Recent research has give rise to a new model of the Golgi as a more dynamic structure; According to the cisternal maturation model, the cisternae of the Golgi actually progress forward from the cis to the tras face of the Golgi, carrying and modifying their cargo as they move. Before a Golgi stack dispatches its products by budding vesicles from the trans face, it sorts these products and targets them for various parts of the cell. Molecular identification tags, such as phosphate groups added to the Golgi products, aid in sorting. Transport vesicles budded from the Golgi may have external molecules on their membranes that recognize "docking site" on the surface of specific organelles or on the plasma membrane, therefore, targeting the vesicle appropriately.
 ## Lysosomes
 Lysosome is a membranous sac of hydrolytic enzymes that an animal cell uses to digest macromolecules. Lysosomal enzymes work best in the acidic environment found in lysosomes. If a lysosome breaks open or leaks its contents, the released enzymes are not very active because the cytosol has a neutral pH. However, excessive leakage from a large number of lysosomes can destroy a cell by autodigestion. Hydrolytic enzymes and lysosomal membrane are made by rough ER and then transferred to the Golgi apparatus for further processing. Proteins of the inner surface of the lysosomal membrane and the digestive enzymes are spared from destruction by having three dimensional shapes that protect vulnerable bonds from enzymatic attack.
-Phagocytosis is a process that amoebas and many other protists eat by engulfing smaller organisms or other food particles. The food vacuole formed , and then fuses with a lysosome and digests the food. Digestion products pass into cytosol and become nutrients for the cell. In human body, white blood cell helps defend the body by engulfing and destroying bacteria and other invaders.
+Phagocytosis is a process that amoebas and many other protists eat by engulfing smaller organisms or other food particles. The food vacuole formed, and then fuses with a lysosome and digests the food. Digestion products pass into cytosol and become nutrients for the cell. In human body, white blood cell helps defend the body by engulfing and destroying bacteria and other invaders.
 Lysosome use their hydrolytic enzymes to recycle the cell's own organic material; this is called autophagy. During autophagy, damaged organelle or small amount of cytosol become surrounded by a double membranes, and lysosome fuses with the outer membrane of their vesicle. The lysosomal enzymes dismantle the enclosed material, and the organic monomers are returned to the cytosol for reuse. The lysosomes become engorged with indigestible substrates, which begin to interfere with other cellular activities.
 ## Vacuoles
 Vacuoles are membrane-bounded vesicles whose functions vary in different kinds of cells. Food vacuoles are formed by phagocytosis. Many freshwater protists have contractile vacuoles that pump excess water out of the cell, thereby maintaining a suitable concentration of ions and molecules inside the cell. In plants and fungi, which lacks lysosomes, vacuoles carry out hydrolysis;
@@ -73,7 +73,7 @@ The central vacuole develops by the coalescence of smaller vacuoles, themselves 
 ## Mitochondria and Chloroplasts
 Mitochondria and chloroplasts are the organelles that convert energy to forms that cells can use for work. Mitochondria are the site of cellular respiration, the metabolic process that generates ATP by extracting energy from sugars, fats, and other fuels with the help of oxygen. Chloroplasts, are found in plants and algae, and they are the sites of photosynthesis. They convert solar energy to chemical energy by absorbing sunlight and using it to drive the synthesis of organic compounds such as sugar from carbon dioxide and water. Both of them are not part of endomembrane system. Mitochondria have two membrane separating their innermost space from the cytosol, and chloroplasts have three. The membrane proteins of mitochondria and chloroplasts are made not by ribosomes bound to the ER, but by free ribosomes in the cytosol and by ribosomes contained within these organelles themselves. They also contain small amount of DNA that programs the synthesis of the proteins made on the organelle's ribosomes. Mitochondria and chloroplasts are semiautonomous organelles that grow and reproduce within the cell.
 Mitochondria
-Mitochondria are found in all eukaryotic cells; Some cells have a single large mitochondrion, but more often a cell has hundreds or thousands of mitochondria. The number correlates with the cell's level of metabolic activity. The mitochondrion is enclosed by two membranes, each a phospholipid bilayer with a unique collection of embedded proteins. The outer membrane is smooth, but the inner membrane is convoluted, with infolding called cristae. The inner membrane divides the mitochondrion into two internal compartments : the first is the inter-membrane space, the narrow region between the inner and outer membranes and the second compartment, the mitochondrial matrix, is enclosed by the inner membrane. the matrix contains many different enzymes as well as the mitochondrial DNA and ribosomes. Enzymes in the matrix catalyze some steps of cellular respiration. Other proteins that function in respiration, including the enzyme that makes ATP are built into the inner membrane, As highly folded surface, the cristae give the inner mitochondrial membrane a large surface ares, thus enhancing the productivity of cellular respiration.
+Mitochondria are found in all eukaryotic cells; Some cells have a single large mitochondrion, but more often a cell has hundreds or thousands of mitochondria. The number correlates with the cell's level of metabolic activity. The mitochondrion is enclosed by two membranes, each a phospholipid bilayer with a unique collection of embedded proteins. The outer membrane is smooth, but the inner membrane is convoluted, with infolding called cristae. The inner membrane divides the mitochondrion into two internal compartments: the first is the inter-membrane space, the narrow region between the inner and outer membranes and the second compartment, the mitochondrial matrix, is enclosed by the inner membrane. the matrix contains many different enzymes as well as the mitochondrial DNA and ribosomes. Enzymes in the matrix catalyze some steps of cellular respiration. Other proteins that function in respiration, including the enzyme that makes ATP are built into the inner membrane, As highly folded surface, the cristae give the inner mitochondrial membrane a large surface ares, thus enhancing the productivity of cellular respiration.
 Chloroplasts
 The chloroplast is a specialized member of related plant organelles called plastids. Chloroplasts contain the green pigment chlorophyll, along with enzymes and other molecules that function in the photosynthetic production of sugar. Its shape is lens-shaped and found in leaves. The contents of a chloroplast are partitioned from the cytosol by an envelope consisting of two membranes separated by a very narrow intermembrane space. Inside the chloroplast is another membranous system in the form of flattened, inter-connected sacs called thylakoids. Thylakoids are stacked like poker ships, and each stack is called granum. The fluid outside the thylakoids is the stroma which contains the chloroplast DNA and ribosomes as well as many enzymes. The membranes of the chloroplast divide the chloroplast space into three compartments: the intermembrane space, the stroma, and the thylakoid space.
 ## Cytoskeleton

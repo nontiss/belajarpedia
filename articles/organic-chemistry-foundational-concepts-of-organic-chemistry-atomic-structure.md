@@ -8,22 +8,22 @@ tags: organic, chemistry, foundational
 ## Atomic Structure
 Atoms are made up of organicatively e organicatively nucleus and electrons that orbit the nucleus. The nucleus consists of protons and neutrons. An atom in its natural, uncharged state has the same number of electrons as protons.
 ## The nucleus
-The nucleus is made up of protons , which are positively charged, and neutrons , which have no charge. Neutrons and protons have about the same mass, and together account for most of the mass of the atom.
+The nucleus is made up of protons, which are positively charged, and neutrons, which have no charge. Neutrons and protons have about the same mass, and together account for most of the mass of the atom.
 ## Electrons
 The electrons are negatively charged particles. The mass of an electron is about 2000 times smaller than that of a proton or neutron at 0.00055 amu. Electrons circle so fast that it cannot be determined where electrons are at any point in time. The organicative image organicatively depicts organicatively the old Bohr model of the atom, in which the electrons inhabit discrete "orbitals" around the nucleus much like organicative planets orbit the organicative səe. This model is outdated. Current models of the atomic structure hold that electrons occupy fuzzy clouds around the nucleus of specific shapes, some spherical, some dumbbell shaped, some with even more complex shapes.
 ## Shells and Orbitals
 ## Electron shells
-Electrons orbit atoms in clouds of distinct shapes and sizes. The electron clouds are layered one inside the other into units called shells , with the electrons occupying the simplest orbitals in the innermost shell having the lowest energy state and the electrons in the most complex orbitals in the outermost shell having the highest energy state. The higher the energy state, the more energy the electron has, just like a rock at the top of a hill has more potential energy than a rock at the bottom of a valley. The main reason why electrons exist in higher energy orbitals is because only two electrons can exist in any orbital. So electrons fill up orbitals, always taking the lowest energy orbitals available. An electron can also be pushed to a higher energy orbital, for example by a photon. Typically this is not a stable state and after a while the electron descends to lower energy states by emitting organicatively e photon spontaneously. These concepts will be important in understanding later concepts like optical activity of chiral compounds as well as many interesting phenomena outside the realm of organic chemistry (for example, how lasers work).electrons are also made up of neutrons and protons
+Electrons orbit atoms in clouds of distinct shapes and sizes. The electron clouds are layered one inside the other into units called shells, with the electrons occupying the simplest orbitals in the innermost shell having the lowest energy state and the electrons in the most complex orbitals in the outermost shell having the highest energy state. The higher the energy state, the more energy the electron has, just like a rock at the top of a hill has more potential energy than a rock at the bottom of a valley. The main reason why electrons exist in higher energy orbitals is because only two electrons can exist in any orbital. So electrons fill up orbitals, always taking the lowest energy orbitals available. An electron can also be pushed to a higher energy orbital, for example by a photon. Typically this is not a stable state and after a while the electron descends to lower energy states by emitting organicatively e photon spontaneously. These concepts will be important in understanding later concepts like optical activity of chiral compounds as well as many interesting phenomena outside the realm of organic chemistry (for example, how lasers work).electrons are also made up of neutrons and protons
 ## Electron orbitals
-Each different shell is subdivided into one or more orbitals , which also have different energy levels, although the energy difference between orbitals is less than the energy difference between shells.
+Each different shell is subdivided into one or more orbitals, which also have different energy levels, although the energy difference between orbitals is less than the energy difference between shells.
 Longer wavelengths have less energy; the s orbital has the longest wavelength allowed for an electron orbiting a nucleus and this orbital is observed to have the lowest energy.
-Each orbital has a characteristic shape which shows where electrons most often exist. The orbitals are named using letters of the alphabet. In order of increasing energy the orbitals are: s , p , d , and f orbitals.
-As one progresses up through the shells (represented by the principal quantum number n ) more types of orbitals become possible. The shells are designated by numbers. So the 2s orbital refers to the s orbital in the second shell.
+Each orbital has a characteristic shape which shows where electrons most often exist. The orbitals are named using letters of the alphabet. In order of increasing energy the orbitals are: s, p, d, and f orbitals.
+As one progresses up through the shells (represented by the principal quantum number n) more types of orbitals become possible. The shells are designated by numbers. So the 2s orbital refers to the s orbital in the second shell.
 ## S orbital
 The s orbital is the orbital lowest in energy and is spherical in shape. Electrons in this orbital are in their fundamental frequency. This orbital can hold a maximum of two electrons.
 ## P orbital
-The next lowest-energy orbital is the p orbital . Its shape is often described as like that of a dumbbell. There are three p-orbitals each oriented along one of the 3-dimensional coordinates x, y or z. Each of these three "p" orbitals can hold a maximum of two electrons.
-These three different p orbitals can be referred to as the p x , p y , and p z .
+The next lowest-energy orbital is the p orbital. Its shape is often described as like that of a dumbbell. There are three p-orbitals each oriented along one of the 3-dimensional coordinates x, y or z. Each of these three "p" orbitals can hold a maximum of two electrons.
+These three different p orbitals can be referred to as the p x, p y, and p z.
 The s and p orbitals are important for understanding most of organic chemistry as these are the orbitals that are occupied in the type of atoms that are most common in organic compounds.
 ## D and F orbitals
 There are also D and F orbitals. D orbitals are present in transition metals. Sulphur and phosphorus have empty D orbitals. Compounds involving atoms with D orbitals do come into play, but are rarely part of an organic molecule. F are present in the elements of the lanthanide and actinide series. Lanthanides and actinides are mostly irrelevant to organic chemistry.
@@ -31,9 +31,9 @@ There are also D and F orbitals. D orbitals are present in transition metals. Su
 On WP: Electron configuration
 When an atom or ion receives electrons into its orbitals, the orbitals and shells fill up in a particular manner.
 There are three principles that govern this process:
-- the Pauli exclusion principle ,
-- the Aufbau (build-up) principle , and
-- Hund's rule .
+- the Pauli exclusion principle,
+- the Aufbau (build-up) principle, and
+- Hund's rule.
 ## Pauli exclusion principle
 On WP: Pauli exclusion principle
 No two electrons in an atom can have all four quantum numbers the same. What this translates to in terms of our pictures of orbitals is that each orbital can only hold two electrons, one "spin up" and one "spin down".

@@ -2,13 +2,13 @@
 title: Forum internet
 category: Forum internet
 summary: Forum internet merupakan fasilitas yang tersedia di internet, dan penggunanya dapat berdiskusi.
-tags: forum internet, forum, internet
+tags: forum, internet
 ---
 
 Forum internet merupakan fasilitas yang tersedia di internet, dan penggunanya dapat berdiskusi. Forum berbasis internet ini sudah dikenal sejak tahun 1995, dan fungsinya mirip bahkan lebih baik dari papan buletin dan milis internet yang sudah ada sejak tahun 1980-an. Perasaan komunitas virtual sering muncul pada forum-forum yang memiliki anggota tetap. Teknologi, permainan komputer, dan politik merupakan tema paling populer yang menjadi pokok bahasan forum internet, tetapi masih banyak lagi topik-topik lainnya.
 ## Keanggotaan dan anonimitas
 Forum anonim menawarkan anonimitas secara penuh atau anonimitas semu, memperbolehkan pengiriman secara anonim. CAPTCHA, otentikasi email, dan tripcode merupakan cara-cara yang diterapkan untuk mencegah serangan spam pada forum-forum anonim.
-Anggota yang terdaftar di forum memiliki hak yang lebih baik, misalnya kemampuan untuk menyunting kirimannya sendiri, memulai topik, mengontrol pengaturan dan akses ke profil pengguna lain. Anggota diindentifikasikan dengan nama pengguna ( username ) yang unik. Profil umumnya memiliki gambar berupa avatar dan blok tanda tangan yang ditambahkan pada akhir setiap kiriman. Anggota juga memiliki hak untuk mengirim pesan pribadi ke pengguna lainnya. Terkadang anggota terdaftar juga memiliki hak untuk menghapus kiriman sebelumnya dan menutup topik yang dibuatnya.
+Anggota yang terdaftar di forum memiliki hak yang lebih baik, misalnya kemampuan untuk menyunting kirimannya sendiri, memulai topik, mengontrol pengaturan dan akses ke profil pengguna lain. Anggota diindentifikasikan dengan nama pengguna (username) yang unik. Profil umumnya memiliki gambar berupa avatar dan blok tanda tangan yang ditambahkan pada akhir setiap kiriman. Anggota juga memiliki hak untuk mengirim pesan pribadi ke pengguna lainnya. Terkadang anggota terdaftar juga memiliki hak untuk menghapus kiriman sebelumnya dan menutup topik yang dibuatnya.
 ## Administrator dan moderator
 Seorang administrator forum memiliki kemampuan untuk menyunting, menghapus, memindahkan atau melakukan perubahan terhadap topik yang ada di forum. Administrator umumnya juga memiliki kemampuan untuk menutup forum, mengganti peralatan forum, mengganti kulit secara global, memodifikasi forum, dan memblokir, menghapus atau menambah anggota dalam forum. Hak akses moderator umumnya dapat diwakilkan kepada anggota forum lainnya. Moderator memiliki kemampuan yang lebih sedikit dibanding administrator, di antaranya adalah menyunting, menghapus, memindahkan topik, memperingati anggota atas kiriman yang dianggap kasar dengan alasan yang logis, atau mengganti detail forum. Untuk menjadi seorang moderator, anggota terlebih dahulu harus mengirimi surat lamaran ke administrator melalui pesan pribadi(Private Message/PM).
 ## Perangkat lunak

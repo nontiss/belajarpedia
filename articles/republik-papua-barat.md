@@ -1,11 +1,11 @@
 ---
 title: Republik Papua Barat
 category: Bekas negara di Oseania
-summary: Republik Papua Barat ( ) adalah sebuah negara yang diproklamirkan gerakan separatis di wilayah Papua yaitu Organisasi Papua Merdeka (OPM).
-tags: bekas negara di oseania, negara berusia pendek, wilayah yang dipertentangkan, republik, papua
+summary: Republik Papua Barat adalah sebuah negara yang diproklamirkan gerakan separatis di wilayah Papua yaitu Organisasi Papua Merdeka (OPM).
+tags: negara berusia pendek, wilayah yang dipertentangkan, republik, papua
 ---
 
-Republik Papua Barat ( ) adalah sebuah negara yang diproklamirkan gerakan separatis di wilayah Papua yaitu Organisasi Papua Merdeka (OPM). Sedangkan wilayah tersebut telah diperintah oleh Indonesia sejak 1 Mei 1963 dengan beberapa nama dengan urutan sebagai berikut: Irian Barat, Irian Jaya, dan Papua.
+Republik Papua Barat adalah sebuah negara yang diproklamirkan gerakan separatis di wilayah Papua yaitu Organisasi Papua Merdeka (OPM). Sedangkan wilayah tersebut telah diperintah oleh Indonesia sejak 1 Mei 1963 dengan beberapa nama dengan urutan sebagai berikut: Irian Barat, Irian Jaya, dan Papua.
 Wilayah tersebut secara resmi diakui Pemerintah Indonesia sebagai bagian yang tidak terpisahkan dari Negara Kesatuan Republik Indonesia sejak Penentuan Pendapat Rakyat tahun 1969. Proses politik yang dicatat dalam resolusi Majelis Umum Perserikatan Bangsa-Bangsa Nomor 2504 sebagai pemenuhan perjanjian antara Pemerintah Indonesia dan Belanda, yang hasilnya diakui oleh kedua belah pihak. Saat ini wilayah tersebut terdiri dari enam provinsi di Indonesia: Papua, Papua Tengah, Papua Pegunungan, Papua Selatan, Papua Barat Daya, dan Papua Barat.
 Usulan pembentukan negara tersebut didukung oleh beberapa pihak di Negara Kepulauan Solomon dan Vanuatu seperti Parlemen Vanuatu yang meloloskan Wantok Blong Yumi Bill pada tahun 2010, yang secara resmi menyatakan bahwa kebijakan luar negeri Vanuatu adalah untuk mendukung pencapaian kemerdekaan Papua Barat. Meskipun mendapatkan banyak dukungan dalam upaya pendiriannya, banyak rakyat Papua yang justru menentang tetapi diancam oleh OPM. Parlemen telah mengusulkan meminta agar organisasi ULMWP diberikan status pengamat di Melanesian Spearhead Group dan Forum Kepulauan Pasifik. Walaupun Pemerintah Kepulauan Solomon, Vanuatu, dan negara-negara lain anggota MSG mengakui kedaulatan NKRI atas wilayah di Pulau Papua.
 Republik Papua Barat telah menjadi negara anggota Unrepresented Nations and Peoples Organization (UNPO) sejak berdirinya organisasi pada tahun 1991.

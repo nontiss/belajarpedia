@@ -2,7 +2,7 @@
 title: Cagar Alam Telaga Ranjeng
 category: Cagar alam di Jawa Tengah
 summary: Cagar Alam Telaga Ranjeng atau biasa juga diucapkan Telaga Renjeng adalah kawasan cagar alam yang berlokasi di desa Pandansari, kecamatan Paguyangan, Kabupaten Brebes, Jawa Tengah.
-tags: cagar alam di jawa tengah, danau di indonesia, tempat wisata di jawa tengah, cagar, telaga
+tags: danau di indonesia, tempat wisata di jawa tengah, cagar, telaga
 ---
 
 Cagar Alam Telaga Ranjeng atau biasa juga diucapkan Telaga Renjeng adalah kawasan cagar alam yang berlokasi di desa Pandansari, kecamatan Paguyangan, Kabupaten Brebes, Jawa Tengah. Telaga ini dibangun pada tahun 1924, berada di bawah kaki Gunung Slamet dan merupakan bagian dari kawasan cagar alam milik Perhutani Pekalongan Timur.

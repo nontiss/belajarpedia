@@ -1,11 +1,11 @@
 ---
 title: Untung Syamsuri
 category: Tokoh korban pembersihan komunis Indonesia
-summary: Oentoeng bin Sjamsoeri (EYD: Untung bin Syamsuri ; 3 Juli 1926 – September 1967 ) adalah satu dari sekian pemimpin Gerakan 30 September (G30S).
-tags: tokoh korban pembersihan komunis indonesia, tokoh militer indonesia, tokoh dari surakarta, untung, syamsuri
+summary: Oentoeng bin Sjamsoeri (EYD: Untung bin Syamsuri; 3 Juli 1926 – September 1967) adalah satu dari sekian pemimpin Gerakan 30 September (G30S).
+tags: tokoh militer indonesia, tokoh dari surakarta, untung, syamsuri
 ---
 
-Oentoeng bin Sjamsoeri (EYD: Untung bin Syamsuri ; 3 Juli 1926 – September 1967 ) adalah satu dari sekian pemimpin Gerakan 30 September (G30S). Letkol Untung adalah mantan anak buah Soeharto ketika ia menjadi Komandan Resimen 15 di Surakarta.
+Oentoeng bin Sjamsoeri (EYD: Untung bin Syamsuri; 3 Juli 1926 – September 1967) adalah satu dari sekian pemimpin Gerakan 30 September (G30S). Letkol Untung adalah mantan anak buah Soeharto ketika ia menjadi Komandan Resimen 15 di Surakarta.
 ## Masa kecil
 Untung bin Syamsuri pindah dari Kebumen ke Jayengan, Surakarta, pada tahun 1927. Nama kecilnya adalah Kusman. Ayahnya bernama Abdullah dan bekerja di sebuah toko peralatan batik di Pasar Kliwon, Surakarta. Sejak kecil Kusman telah diangkat anak oleh pamannya yang bernama Syamsuri. Kusman masuk sekolah dasar di Ketelan dan di sanalah dia mengenal permainan bola dan menjadi hobinya kemudian hari. Karena senang bermain bola Kusman pernah menjadi anggota Kaparen Voetball Club (KVC) di desanya. Setelah lulus sekolah dasar, Kusman melanjutkan ke sekolah dagang tetapi tidak sampai selesai karena Jepang mulai masuk ke Indonesia dan Kusman bergabung ke dalam Heiho.
 ## Karier militer

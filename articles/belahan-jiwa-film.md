@@ -2,7 +2,7 @@
 title: Belahan Jiwa (film)
 category: Film drama
 summary: Belahan Jiwa adalah sebuah film drama thriller Indonesia yang diproduksi pada tahun 2005. Film yang disutradarai oleh Sekar Ayu Asmara ini dibintangi antara lain oleh Dian Sastrowardoyo, Rachel Maryam dan Nirina Zubir.
-tags: film drama, film triler, film indonesia, belahan
+tags: film triler, film indonesia, belahan
 ---
 
 Belahan Jiwa adalah sebuah film drama thriller Indonesia yang diproduksi pada tahun 2005. Film yang disutradarai oleh Sekar Ayu Asmara ini dibintangi antara lain oleh Dian Sastrowardoyo, Rachel Maryam dan Nirina Zubir. Film ini memenangkan kategori Best International Feature Film dalam New York International Independent Film & Video Festival tahun 2007.

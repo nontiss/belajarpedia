@@ -2,10 +2,10 @@
 title: Museum Negeri Mpu Tantular
 category: Museum di Kabupaten Sidoarjo
 summary: Museum Negeri Mpu Tantular adalah sebuah museum negeri yang berlokasi di kecamatan Buduran, Sidoarjo, Jawa Timur.
-tags: museum di kabupaten sidoarjo, museum sejarah di indonesia, museum yang didirikan tahun 1937, museum, negeri
+tags: museum sejarah di indonesia, museum yang didirikan tahun 1937, museum, negeri
 ---
 
-Museum Negeri Mpu Tantular adalah sebuah museum negeri yang berlokasi di kecamatan Buduran, Sidoarjo, Jawa Timur. Awalnya, museum ini bernama Stedelijk Historisch Museum Soerabaia , didirikan oleh Godfried von Faber pada tahun 1933 dan diresmikan pada tanggal 25 Juli 1937. Saat ini, museum ini dikelola oleh Unit Pelaksana Teknis pada Departemen Kebudayaan dan Pariwisata.
+Museum Negeri Mpu Tantular adalah sebuah museum negeri yang berlokasi di kecamatan Buduran, Sidoarjo, Jawa Timur. Awalnya, museum ini bernama Stedelijk Historisch Museum Soerabaia, didirikan oleh Godfried von Faber pada tahun 1933 dan diresmikan pada tanggal 25 Juli 1937. Saat ini, museum ini dikelola oleh Unit Pelaksana Teknis pada Departemen Kebudayaan dan Pariwisata.
 ## Koleksi
 Sampai dengan pendataan tahun 2021 koleksi Museum Mpu Tantular mencapai 15.600 buah koleksi yang digolongkan menjadi sepuluh jenis koleksi, yaitu: geologika, biologika, etnografika, historika, numismatika, heraldika, seni rupa, teknologika, keramologika dan filologika. Karena keterbatasan ruang pamer, museum ini hanya memamerkan sebagian kecil dari seluruh koleksi tersebut. Sisa koleksi yang tidak dipamerkan disimpan dalam ruang penyimpanan koleksi. Koleksi yang dipamerkan di ruang pameran tetap terdiri dari koleksi yang berasal dari zaman prasejarah, Hindu-Buddha, kerajaan Islam, kolonial dan zaman modern, termasuk di dalamnya koleksi IPTEK (ilmu pengetahuan dan teknologi).
 ## Koleksi Museum

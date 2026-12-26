@@ -2,10 +2,10 @@
 title: The Wasp Factory
 category: 1984 controversies
 summary: The Wasp Factory is the first novel by Scottish writer Iain Banks, published in 1984. Before the book came out, Banks had written several science fiction novels that had not been accepted for publication.
-tags: 1984 controversies, 1984 debut novels, 1984 british novels, factory
+tags: 1984 debut novels, 1984 british novels, factory
 ---
 
-The Wasp Factory is the first novel by Scottish writer Iain Banks, published in 1984. Before the book came out, Banks had written several science fiction novels that had not been accepted for publication. He decided to try a more mainstream novel in the hopes that it would be more readily accepted, and wrote about a psychopathic teenager living on a remote Scottish island. According to Banks, this allowed him to treat the story as something resembling science fiction—the island could be envisaged as a planet, and Frank, the protagonist, almost as an alien. Following the success of The Wasp Factory , Banks began to write full-time.
+The Wasp Factory is the first novel by Scottish writer Iain Banks, published in 1984. Before the book came out, Banks had written several science fiction novels that had not been accepted for publication. He decided to try a more mainstream novel in the hopes that it would be more readily accepted, and wrote about a psychopathic teenager living on a remote Scottish island. According to Banks, this allowed him to treat the story as something resembling science fiction—the island could be envisaged as a planet, and Frank, the protagonist, almost as an alien. Following the success of The Wasp Factory, Banks began to write full-time.
 The Wasp Factory is written from a first person perspective, told by 16-year-old Francis Cauldhame ("Frank"), describing his childhood and all that remains of it. Frank observes many shamanistic rituals of his own invention, and it is soon revealed that Frank killed three children before he reached the age of ten himself.
 The book sold well, but was greeted with a mixture of acclaim and criticism. The Irish Times called it "a work of unparalleled depravity".
 ## Plot
@@ -24,6 +24,6 @@ A 1997 poll of over 25,000 readers of The Independent listed The Wasp Factory as
 In 1992, Malcolm Sutherland adapted the novel for the stage. The production was performed at the Glasgow Citizen's Theatre. It was revived in 1997 and shown in Yorkshire and London.
 In 1997, Craig Warner adapted the novel into a 10-part serial (15-minute episodes) for BBC Radio 4.
 ## Release details
-- 1984, UK, Macmillan ( ), publication date 16 February 1984, hardback (first edition)
+- 1984, UK, Macmillan, publication date 16 February 1984, hardback (first edition)
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/The_Wasp_Factory

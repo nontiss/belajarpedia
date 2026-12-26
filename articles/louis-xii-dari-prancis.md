@@ -1,11 +1,11 @@
 ---
 title: Louis XII dari Prancis
 category: Kelahiran 1462
-summary: Louis XII (27 Juni 1462 – 1 Januari 1515), disebut "Bapak Rakyat" ( ), merupakan seorang Raja Prancis dan penguasa tunggal dari Valois-Orléans cabang Wangsa Valois.
-tags: kelahiran 1462, kematian 1515, tokoh dari blois, louis, prancis
+summary: Louis XII (27 Juni 1462 – 1 Januari 1515), disebut "Bapak Rakyat", merupakan seorang Raja Prancis dan penguasa tunggal dari Valois-Orléans cabang Wangsa Valois.
+tags: kematian 1515, tokoh dari blois, louis, prancis
 ---
 
-Louis XII (27 Juni 1462 – 1 Januari 1515), disebut "Bapak Rakyat" ( ), merupakan seorang Raja Prancis dan penguasa tunggal dari Valois-Orléans cabang Wangsa Valois. Ia memerintah dari tahun 1498 sampai 1515 dan mengejar kebijakan luar negeri dengan sangat aktif.
+Louis XII (27 Juni 1462 – 1 Januari 1515), disebut "Bapak Rakyat", merupakan seorang Raja Prancis dan penguasa tunggal dari Valois-Orléans cabang Wangsa Valois. Ia memerintah dari tahun 1498 sampai 1515 dan mengejar kebijakan luar negeri dengan sangat aktif.
 ## Kehidupan awal
 Louis dilahirkan pada tanggal 27 Juni 1462, di Château de Blois, Blois, Touraine (di dalam kontemporer Départemen Loir-et-Cher). Putra Charles, duc d'Orléans dan Marie dari Cleves, ia menggantikan ayahnya sebagai Adipati Orléans pada tahun 1465.
 Pada tahun 1480 Louis terlibat di dalam Perang Gila melawan otoritas kerajaan. Bersekutu dengan Francis II, Adipati Bretagne ia menghadapi pasukan kerajaan di medan Perang Saint-Aubin-du-Cormier, tetapi ia dikalahkan dan ditangkap. Diampuni 3 tahun kemudian, Louis bergabung dengan sepupunya Raja Charles VIII di dalam berbagai kampanyenya di Italia.

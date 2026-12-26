@@ -1,13 +1,13 @@
 ---
 title: Alang-alang
 category: Rumput
-summary: Alang-alang atau ilalang ( Imperata cylindrica ) adalah sejenis rumput berdaun tajam, yang kerap menjadi gulma di lahan pertanian.
-tags: rumput, poaceae, gulma, alang
+summary: Alang-alang atau ilalang (Imperata cylindrica) adalah sejenis rumput berdaun tajam, yang kerap menjadi gulma di lahan pertanian.
+tags: poaceae, gulma, alang
 ---
 
-Alang-alang atau ilalang ( Imperata cylindrica ) adalah sejenis rumput berdaun tajam, yang kerap menjadi gulma di lahan pertanian. Rumput ini juga dikenal dengan nama-namanya yang unik karena memiliki perbedaan nama di beberapa wilayah, diambil dari bahasa daerah, seperti:
-alalang , halalang (Banjar, Minang), lalang (Melayu, Madura), Amengan (Bali), Eurih (Sunda), rii (Batak), jih (Gayo), re (Sasak, Sumbawa), rii , kii , ki (Flores), rie (Tanimbar), reya (Sulsel), eri, weri, weli (Ambon dan Seram), kusu-kusu (Menado, Ternate dan Tidore), nguusu (Halmahera), wusu, wutsu (Sumba) dan lain-lain.
-Nama ilmiahnya adalah Imperata cylindrica , dan ditempatkan dalam anak suku Panicoideae . Dalam bahasa Inggris dikenal sebagai bladygrass, cogongrass, speargrass, silver-spike atau secara umum disebut satintail , mengacu pada malai bunganya yang berambut putih halus. Orang Belanda menamainya snijgras , karena sisi daunnya yang tajam mudah melukai.
+Alang-alang atau ilalang (Imperata cylindrica) adalah sejenis rumput berdaun tajam, yang kerap menjadi gulma di lahan pertanian. Rumput ini juga dikenal dengan nama-namanya yang unik karena memiliki perbedaan nama di beberapa wilayah, diambil dari bahasa daerah, seperti:
+alalang, halalang (Banjar, Minang), lalang (Melayu, Madura), Amengan (Bali), Eurih (Sunda), rii (Batak), jih (Gayo), re (Sasak, Sumbawa), rii, kii, ki (Flores), rie (Tanimbar), reya (Sulsel), eri, weri, weli (Ambon dan Seram), kusu-kusu (Menado, Ternate dan Tidore), nguusu (Halmahera), wusu, wutsu (Sumba) dan lain-lain.
+Nama ilmiahnya adalah Imperata cylindrica, dan ditempatkan dalam anak suku Panicoideae. Dalam bahasa Inggris dikenal sebagai bladygrass, cogongrass, speargrass, silver-spike atau secara umum disebut satintail, mengacu pada malai bunganya yang berambut putih halus. Orang Belanda menamainya snijgras, karena sisi daunnya yang tajam mudah melukai.
 ## Pemerian botanis
 Rumput menahun dengan tunas panjang dan bersisik, merayap di bawah tanah. Ujung (pucuk) tunas yang muncul di tanah runcing tajam, serupa ranjau duri. Batang pendek, menjulang naik ke atas tanah dan berbunga, sebagian kerapkali (merah) keunguan, kerapkali dengan karangan rambut di bawah buku. Tinggi 0,2 – 1,5 m, di tempat-tempat lain mungkin lebih.
 Helaian daun berbentuk garis (pita panjang) lanset berujung runcing, dengan pangkal yang menyempit dan berbentuk talang, panjang 12-80 cm, bertepi sangat kasar dan bergerigi tajam, berambut panjang di pangkalnya, dengan tulang daun yang lebar dan pucat di tengahnya. Karangan bunga dalam malai, 6–28 cm panjangnya, dengan anak bulir berambut panjang (putih) lk. 1 cm, sebagai alat melayang bulir buah bila masak.
@@ -16,7 +16,7 @@ Alang-alang dapat berbiak dengan cepat, dengan benih-benihnya yang tersebar cepa
 Sampai taraf tertentu, kebakaran vegetasi dapat merangsang pertumbuhan alang-alang. Pucuk-pucuk ilalang yang tumbuh setelah kebakaran disukai oleh hewan-hewan pemakan rumput, sehingga lahan-lahan bekas terbakar semacam ini sering digunakan sebagai tempat untuk berburu.
 Alang-alang menyebar alami mulai dari India hingga ke Asia timur, Asia Tenggara, Mikronesia dan Australia. Kini alang-alang juga ditemukan di Asia utara, Eropa, Afrika, Amerika dan di beberapa kepulauan. Namun karena sifatnya yang invasif tersebut, di banyak tempat alang-alang sering dianggap sebagai gulma yang sangat merepotkan.
 ## Jenis yang berkerabat
-Marga Imperata memiliki anggota sekitar 8 atau 9 spesies. Selain Imperata cylindrica , beberapa jenis yang lain misalnya:
+Marga Imperata memiliki anggota sekitar 8 atau 9 spesies. Selain Imperata cylindrica, beberapa jenis yang lain misalnya:
 - Imperata brasiliensis - Brazilian bladygrass, Brazilian satintail
 - Imperata brevifolia - California satintail
 - Imperata conferta - plumegrass, kunay grass
@@ -27,6 +27,6 @@ Di Bali dan Indonesia timur umumnya, daun alang-alang yang dikeringkan dan dikeb
 Rimpang dan akar alang-alang kerap digunakan sebagai bahan obat tradisional, untuk meluruhkan kencing (diuretika), mengobati demam dan lain-lain.
 Sejumlah kultivarnya diseleksi untuk dijadikan rumput hias di taman-taman. Di antaranya adalah kultivar ‘Red Baron’ yang berdaun merah.
 ## Trivia
-Salah satu cara untuk membasmi alang-alang ialah dengan menanami lahan dengan jenis-jenis pohon yang ulet, cepat tumbuh, dan mempunyai tajuk yang relatif rapat untuk membentuk naungan yang cukup berat. Salah satu yang direkomendasikan adalah gamal ( Gliricidia spp.). Konon, nama “gamal” memiliki kepanjangan ganyang mati alang-alang .
+Salah satu cara untuk membasmi alang-alang ialah dengan menanami lahan dengan jenis-jenis pohon yang ulet, cepat tumbuh, dan mempunyai tajuk yang relatif rapat untuk membentuk naungan yang cukup berat. Salah satu yang direkomendasikan adalah gamal (Gliricidia spp.). Konon, nama “gamal” memiliki kepanjangan ganyang mati alang-alang.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Alang-alang

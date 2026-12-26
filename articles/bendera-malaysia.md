@@ -1,11 +1,11 @@
 ---
 title: Bendera Malaysia
 category: Simbol nasional Malaysia
-summary: Bendera Malaysia juga dikenal sebagai Garis Kemuliaan, (Melayu: Jalur Gemilang - juga Garis Keunggulan) (Jawi: جالور ݢميلڠ ) adalah bendera nasional Malaysia.
-tags: simbol nasional malaysia, bendera nasional, bendera, malaysia
+summary: Bendera Malaysia juga dikenal sebagai Garis Kemuliaan, (Melayu: Jalur Gemilang - juga Garis Keunggulan) (Jawi: جالور ݢميلڠ) adalah bendera nasional Malaysia.
+tags: bendera nasional, bendera, malaysia
 ---
 
-Bendera Malaysia juga dikenal sebagai Garis Kemuliaan, (Melayu: Jalur Gemilang - juga Garis Keunggulan) (Jawi: جالور ݢميلڠ ) adalah bendera nasional Malaysia. Bendera ini terdiri dari bidang 14 garis merah dan putih yang berselang-seling di sepanjang ujung bendera dan kanton biru dengan bulan sabit dan bintang berujung 14 yang dikenal sebagai Bintang Persekutuan (Bintang Federal). Ke-14 garis, dengan lebar yang sama, mewakili status yang sama dalam federasi 13 negara bagian anggota dan wilayah federal, sementara 14 titik bintang mewakili persatuan di antara entitas-entitas ini.
+Bendera Malaysia juga dikenal sebagai Garis Kemuliaan, (Melayu: Jalur Gemilang - juga Garis Keunggulan) (Jawi: جالور ݢميلڠ) adalah bendera nasional Malaysia. Bendera ini terdiri dari bidang 14 garis merah dan putih yang berselang-seling di sepanjang ujung bendera dan kanton biru dengan bulan sabit dan bintang berujung 14 yang dikenal sebagai Bintang Persekutuan (Bintang Federal). Ke-14 garis, dengan lebar yang sama, mewakili status yang sama dalam federasi 13 negara bagian anggota dan wilayah federal, sementara 14 titik bintang mewakili persatuan di antara entitas-entitas ini.
 ## Nama Jalur Gemilang
 Selama 47 tahun, bendera tersebut disebut Bendera Malaysia, tetapi pada peringatan 40 tahun kemerdekaan tahun 1997, namanya diubah menjadi Jalur Gemilang. Nama tersebut diusulkan oleh seorang petugas dari Departemen Museum dan Purbakala Nasional, Redzuan Tamin, dalam sebuah sayembara yang melibatkan beberapa pihak, dan berhasil mengalahkan 28 usulan, termasuk Malaysia Raya, N.U.S.A, Mega Sakti, Saga Merah, dan lainnya.
 Inspirasi penamaan bendera Malaysia dengan nama Jalur Gemilang diajukan oleh Datuk Hashim Mat Dris. Usulan tersebut diajukan kepada Perdana Menteri Mahathir Mohamad pada 11 Juli 1995. Pada 1 Juli 1996, sekretariat yang mengelola nama tersebut mengajukan 75 usulan beserta komentar dan penjelasan. Tiga nama terpilih, yaitu Setia Perkasa, Seri Setia Perkasa, dan Seri Setia Negara. Namun, ketiga nama ini ditolak oleh Kabinet dalam rapat pada 11 September 1996. Sebanyak 28 nama lainnya diusulkan dan pada 2 Juni 1997, tiga nama dinominasikan berdasarkan urutan prioritas, yaitu Jalur Gemilang, Jalur Nusa Gemilang, dan Jalur Sinar Gemilang.
@@ -58,7 +58,7 @@ Ketika bendera yang baru dirancang tersebut diperiksa setiap bagian dari desainn
 - Merah, putih, dan biru – menandakan bahwa Malaysia (sebagai negara baru yang akan didirikan) telah memiliki aliansi dinasti di antara negara-negara Persemakmuran.
 - Simbol bulan sabit dan bintang patah – mengandung makna Islam sebagai agama Federasi, warna kuning sebagai simbol kedaulatan Raja-raja Melayu. Sebelas bintang patah juga mengandung makna "persatuan dan kerja sama" di antara semua negara anggota Federasi. Simbol bulan sabit dan bintang patah merupakan dasar perbedaan yang signifikan dibandingkan dengan bendera Perusahaan Hindia Timur Britania yang menggunakan simbol salib pada benderanya.
 ## Bendera Majapahit
-Garis-garis merah dan putih tersebut diyakini telah diadaptasi dari bendera Majapahit, adalah Sang Saka Getih-Getah Samudra atau Sang Saka Gula Kelapa .
+Garis-garis merah dan putih tersebut diyakini telah diadaptasi dari bendera Majapahit, adalah Sang Saka Getih-Getah Samudra atau Sang Saka Gula Kelapa.
 ## Hukum terkait
 Bendera Malaysia tunduk pada Akta Lambang dan Nama (Pencegahan Penggunaan yang Tidak Tepat) 1963; setiap tindakan yang menghina bendera seperti mengibarkan bendera terbalik dapat dihukum dengan denda maksimal RM20.000 atau penjara maksimal tiga tahun atau keduanya.
 ## Lirik lagu Jalur Gemilang

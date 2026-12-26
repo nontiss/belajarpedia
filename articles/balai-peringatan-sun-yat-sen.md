@@ -1,11 +1,11 @@
 ---
 title: Balai Peringatan Sun Yat-sen
 category: Sun Yat-sen
-summary: Balai Peringatan Dr. Sun Yat-sen (Hanzi: 國父紀念館, bahasa Inggris: National Dr. Sun Yat-sen Memorial Hall ) adalah sebuah bangunan yang diperuntukkan untuk memperingati Dr. Sun Yat-sen selaku bapak proklamator Republik Tiongkok.
-tags: sun yat-sen, tempat wisata di taipei, balai, peringatan
+summary: Balai Peringatan Dr. Sun Yat-sen (Hanzi: 國父紀念館, bahasa Inggris: National Dr. Sun Yat-sen Memorial Hall) adalah sebuah bangunan yang diperuntukkan untuk memperingati Dr. Sun Yat-sen selaku bapak proklamator Republik Tiongkok.
+tags: tempat wisata di taipei, balai, peringatan
 ---
 
-Balai Peringatan Dr. Sun Yat-sen (Hanzi: 國父紀念館, bahasa Inggris: National Dr. Sun Yat-sen Memorial Hall ) adalah sebuah bangunan yang diperuntukkan untuk memperingati Dr. Sun Yat-sen selaku bapak proklamator Republik Tiongkok. Balai peringatan ini sebenarnya lebih berfungsi sebagai balai vitalisasi kebudayaan dan kesenian.
+Balai Peringatan Dr. Sun Yat-sen (Hanzi: 國父紀念館, bahasa Inggris: National Dr. Sun Yat-sen Memorial Hall) adalah sebuah bangunan yang diperuntukkan untuk memperingati Dr. Sun Yat-sen selaku bapak proklamator Republik Tiongkok. Balai peringatan ini sebenarnya lebih berfungsi sebagai balai vitalisasi kebudayaan dan kesenian.
 Mulai dibangun pada tahun 1969 dan selesai pada tahun 1972, pembukaan balai ini diresmikan sendiri oleh presiden waktu itu, Chiang Kai-shek. Balai ini berlokasi di Distrik Hsin-yi, di samping kompleks Pusat Perdagangan Internasional Taipei.
 ## Sejarah
 Pemerintah Republik China mulai untuk mempersiapkan pembuatan monumen nasional Dr. Minggu Yat-Sen pada tahun 1964 untuk mengenang Bapak Republik China, Dr. Sun Yat-Sen terutama wataknya yang luar biasa, karier revolusionernya, dan visinya untuk negeri Tiongkok modern. Balai ini tak hanya akan berfungsi sebagai monumen saja tetapi juga sebagai tempat sanggar budaya, pameran seni, ruang pendidikan, akademis, dan tempat berekreasi.

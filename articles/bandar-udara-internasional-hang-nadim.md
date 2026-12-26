@@ -2,7 +2,7 @@
 title: Bandar Udara Internasional Hang Nadim
 category: Bandar udara internasional di Indonesia
 summary: Bandar Udara Internasional Hang Nadim adalah sebuah bandar udara internasional yang terletak di Kelurahan Batu Besar, Kecamatan Nongsa, Kota Batam, provinsi Kepulauan Riau.
-tags: bandar udara internasional di indonesia, bandar udara di kepulauan riau, bangunan dan struktur di kota batam, bandar, udara
+tags: bandar udara di kepulauan riau, bangunan dan struktur di kota batam, bandar, udara
 ---
 
 Bandar Udara Internasional Hang Nadim adalah sebuah bandar udara internasional yang terletak di Kelurahan Batu Besar, Kecamatan Nongsa, Kota Batam, provinsi Kepulauan Riau. Bandar udara ini mendapatkan nama dari Laksamana Hang Nadim yang termahsyur dari Kesultanan Malaka. Bandara ini memiliki landas pacu sepanjang 4.025 meter yang menjadikan bandara ini sebagai pemilik landas pacu terpanjang di Indonesia dan kedua di Asia Tenggara setelah Bandar Udara Internasional Kuala Lumpur yang terletak di Kuala Lumpur, Malaysia. Dengan kondisinya saat ini, Bandara Hang Nadim dapat menampung 18-pesawat berbadan lebar dengan jenis Boeing 747, Boeing 767, dan Boeing 777.

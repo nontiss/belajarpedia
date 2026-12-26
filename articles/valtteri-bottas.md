@@ -1,11 +1,11 @@
 ---
 title: Valtteri Bottas
 category: Pembalap mobil Finlandia
-summary: Valtteri Viktor Bottas ( ; ) adalah seorang pembalap mobil profesional asal Finlandia. Saat ini, ia membalap di ajang Formula Satu untuk tim Alfa Romeo.
-tags: pembalap mobil finlandia, kelahiran 1989, pembalap seri gp3, valtteri, bottas
+summary: Valtteri Viktor Bottas adalah seorang pembalap mobil profesional asal Finlandia. Saat ini, ia membalap di ajang Formula Satu untuk tim Alfa Romeo.
+tags: kelahiran 1989, pembalap seri gp3, valtteri, bottas
 ---
 
-Valtteri Viktor Bottas ( ; ) adalah seorang pembalap mobil profesional asal Finlandia. Saat ini, ia membalap di ajang Formula Satu untuk tim Alfa Romeo. Sebelumnya, ia membalap untuk tim Mercedes AMG dari musim sampai dengan musim , Williams dari musim 2013 sampai dengan musim 2016. Bottas sudah memenangkan 10 balapan: 3 kali di musim , 4 kali di musim , 2 di musim , dan sekali di musim .
+Valtteri Viktor Bottas adalah seorang pembalap mobil profesional asal Finlandia. Saat ini, ia membalap di ajang Formula Satu untuk tim Alfa Romeo. Sebelumnya, ia membalap untuk tim Mercedes AMG dari musim sampai dengan musim, Williams dari musim 2013 sampai dengan musim 2016. Bottas sudah memenangkan 10 balapan: 3 kali di musim, 4 kali di musim, 2 di musim, dan sekali di musim.
 ## Kehidupan awal
 Valtteri lahir di Nastola, Finlandia, tanggal 28 Agustus 1989. Orangtuanya adalah Rauno Bottas dan Marianne Välimaa. Ayahnya memiliki sebuah perusahaan cucian kecil, dan ibunya adalah seorang pengurus pemakaman. Bottas sekolah di Heinola. Bottas juga pernah masuk wajib militer, jabatan militer-nya adalah kopral muda.
 ## Karier awal
@@ -50,7 +50,7 @@ Untuk Grand Prix Inggris di Silverstone, Bottas menahan Hamilton untuk mengambil
 Pada akhir liburan musim panas sebelum Grand Prix Belgia, Bottas dipastikan akan membalap untuk Mercedes lagi pada tahun 2020, setelah tim memutuskan untuk tidak mempromosikan pembalap cadangan Esteban Ocon. Bottas meraih kemenangan pertamanya dalam tiga belas balapan di Grand Prix Jepang. Di Meksiko, ia mengalami kecelakaan hebat di akhir sesi kualifikasi terakhir, sebelum akhirnya menyelesaikan balapan di posisi ke-3. Bottas meraih kemenangan ketujuh dalam kariernya pada balapan berikutnya di Amerika Serikat. Terlepas dari kemenangannya, balapan ini menjadi akhir dari harapan kejuaraan Bottas 2019, ketika Hamilton finis di posisi kedua dan meraih gelar Kejuaraan Pembalap Dunia. Bottas mengalami kegagalan mesin di Brasil yang mengarah ke pensiun keduanya musim ini, dan mengakhiri musim dengan finis ke-4 di Abu Dhabi.
 Bottas menyelesaikan musim 2019 di posisi ke-2 di kejuaraan dengan 326 poin, musim tersukses dalam kariernya hingga saat ini. Dia mencatatkan empat kemenangan, lima belas podium, lima pole position, dan tiga lap tercepat.
 ## 2020
-Bottas dipertahankan Mercedes bersama Hamilton untuk musim , setelah menandatangani perpanjangan kontrak 1 tahun saat musim 2019.
+Bottas dipertahankan Mercedes bersama Hamilton untuk musim, setelah menandatangani perpanjangan kontrak 1 tahun saat musim 2019.
 Di Grand Prix F1 Austria 2020, Bottas mendapat pole position dan memimpin balapan dari awal sampai akhir. Sebelum Grand Prix Steiermark, terungkap bahwa Bottas dan Mercedes berada di bawah investigasi FIA karena diduga telah melanggar protokol kesehatan COVID-19 setelah Bottas pulang ke kediamannya di Monako. Awalnya dilaporkan bahwa Mercedes diberikan surat peringatan, tetapi akhirnya keduanya tidak diberikan sanksi apapun. Bottas mendapat posisi keempat di kualifikasi GP Steiermark yang basah dan menyelesaikan balapan di posisi kedua di belakang Hamilton.
 Di kualifikasi Grand Prix F1 Inggris 2020 Bottas mendapat posisi kedua. Dalam balapan, ia terus mendekat kepada Hamilton sampai ban Bottas meledak di putaran-putaran akhir balapan. Ia terpaksa masuk pit untuk mengganti bannya dan akhirnya ia menyelesaikan balapan di posisi ke-11. Bottas mengamankan pole position di balapan selanjutnya di Grand Prix Ulang Tahun ke-70, tetapi kedua mobil Mercedes mengalami masalah ban. Di balapan tersebut, yang dimenangkan Max Verstappen, Bottas jatuh ke posisi ketiga di akhir-akir balapan di belakang Hamilton.
 Bottas menyelesaikan musim 2020 di posisi kedua dengan perolehan 223 poin. Ia memperoleh dua kemenangan, lima pole position, dan dua lap tercepat.
@@ -60,7 +60,7 @@ Di Grand Prix Turki, Bottas mendapat posisi kedua, namun akhirnya mengawali bala
 Di Grand Prix F1 São Paulo 2022, Bottas mendapat posisi ketiga saat kualifikasi (ia naik ke posisi kedua setelah Hamilton mendapat penalti), dan mendapat pole position saat kualifikasi sprint. Dalam balapan, ia sempat tertinggal dari Verstappen yang memimpin balapan, tetapi berhasil naik ke posisi ketiga.
 Ia menyelesaikan musim 2021 di posisi ketiga di Kejuaraan Pembalap dengan 226 poin. Ia memperoleh satu kemengan, dan empat pole pole position.
 ## Alfa Romeo / Sauber (2022–2024)
-Pada musim , Valtteri pindah ke tim Alfa Romeo dalam sebuah kontrak multi-tahun dan menggantikan senior senegaranya, Kimi Räikkönen, yang pensiun di akhir musim 2021 bersama Zhou Guanyu.
+Pada musim, Valtteri pindah ke tim Alfa Romeo dalam sebuah kontrak multi-tahun dan menggantikan senior senegaranya, Kimi Räikkönen, yang pensiun di akhir musim 2021 bersama Zhou Guanyu.
 Di balapan pembuka musim, Grand Prix Bahrain, Bottas finis di posisi keenam, setelah awal balapan yang buruk. Di balapan selanjutnya di Arab Saudi, Bottas gagal finis yang diakibatkan masalah pendinginan mesin pada lap 46. Sedangkan di Grand Prix Emilia Romagna, Bottas finis di posisi kelima di belakang George Russell.
 ## Cadillac (2026–sekarang)
 Pada Agustus 2025, Cadillac mengumumkan bahwa Bottas telah menandatangani kontrak untuk musim debut mereka pada musim bersama Sergio Pérez, pemenang Grand Prix enam kali; ia menggambarkan keikutsertaannya dalam proyek baru ini sebagai "sangat istimewa" dan mengucapkan terima kasih kepada Mercedes karena telah memfasilitasi kepindahannya.

@@ -1,11 +1,11 @@
 ---
 title: Elena Ceaușescu
 category: Keluarga Ceauşescu
-summary: Elena Ceaușescu ( ; 7 Januari 1916 – 25 Desember 1989) adalah istri pemimpin komunis Rumania, Nicolae Ceaușescu. Ia juga merupakan deputi perdana menteri Republik Sosialis Rumania
-tags: keluarga ceauşescu, elena
+summary: Elena Ceaușescu (7 Januari 1916 – 25 Desember 1989) adalah istri pemimpin komunis Rumania, Nicolae Ceaușescu. Ia juga merupakan deputi perdana menteri Republik Sosialis Rumania
+tags: elena
 ---
 
-Elena Ceaușescu ( ; 7 Januari 1916 – 25 Desember 1989) adalah istri pemimpin komunis Rumania, Nicolae Ceaușescu. Ia juga merupakan deputi perdana menteri Republik Sosialis Rumania
+Elena Ceaușescu (7 Januari 1916 – 25 Desember 1989) adalah istri pemimpin komunis Rumania, Nicolae Ceaușescu. Ia juga merupakan deputi perdana menteri Republik Sosialis Rumania
 Saat meletusnya Revolusi Rumania, ia melarikan diri dengan Ceauşescu pada 22 Desember 1989. Namun, ia dan suaminya tertangkap. Mereka dieksekusi pada tanggal 25 Desember 1989 di Târgoviște.
 ## Latar Belakang
 Ia lahir dari keluarga petani di daerah Petrești. Ia hanya mengenyam bangku setingkat sekolah dasar, setelah itu ia pindah ke Bukares di mana ia bekerja sebagai asisten laboran, kemudian beralih profesi sebagai buruh di perusahaan tekstil. Ia bergabung ke Partai Komunis Romania pada tahun 1939, di mana ia bertemu Nicolae Ceaușescu yang kelak menjadi suaminya pada 23 Desember 1947 setelah masa-masa sulit, di mana Ceaușescu kerap kali dijebloskan ke penjara.
@@ -19,7 +19,7 @@ Ia dan suaminya dijatuhi hukuman mati dengan ditembak pada sore hari yang sama. 
 Ia merupakan satu-satunya wanita yang dihukum mati di Rumania modern.
 ## Gelar Akademis
 Setelah lulus sekolah dasar dan ia pindah ke Bukares, ia sempat melanjutkan pendidikannya melalui kursus malam. Sayangnya, ia dikeluarkan karena terciduk mencontek saat ujian. Namun, pada kepemimpinan pihak komunis, ia 'dipoles' sebagai saintis dan memperoleh gelar PhD bidang kimia.
-Pada 1957 ia diangkat menjadi periset di ICECHIM ( National Institute for Chemical Research /Institut Riset Kimia Nasional). Pada 1966 ia dianugerahi Bintang Jasa Kimia Tingkat 1. Pada Maret 1974 ia diangkat menjadi anggota Bagian Kimia Akademisi Rumania.
+Pada 1957 ia diangkat menjadi periset di ICECHIM (National Institute for Chemical Research /Institut Riset Kimia Nasional). Pada 1966 ia dianugerahi Bintang Jasa Kimia Tingkat 1. Pada Maret 1974 ia diangkat menjadi anggota Bagian Kimia Akademisi Rumania.
 Setelah Revolusi Rumania 1989, beberapa saintis mengklaim bahwa Elena memaksa mereka untuk menulis makalah atas namanya. Bahkan banyak yang mengklaim bahwa gelar yang diperolehnya semata-mata karena jabatannya. Ia pun diduga memperoleh gelarnya melalui penyuapan.
 Dikutip dari artikel tentang plagiarisme pada jurnal Nature:
 Ia sering kali dijuluki "Codoi" karena kesalahannya dalam mengucapkan CO 2 (C untuk karbon, O untuk oksigen, dan "doi", kata dalam Bahasa Rumania yang berarti "dua"). Bahkan ia dipanggil "Codoi" oleh pejabat yang mengadilinya. Sebenarnya "codoi" itu kata dalam Bahasa Rumania berarti "ekor panjang" dan bernada mengejek.

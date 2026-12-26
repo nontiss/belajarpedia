@@ -1,11 +1,11 @@
 ---
 title: Rosianna Silalahi
 category: Pembawa acara berita Indonesia
-summary: Rosianna Magdalena Silalahi ( ), juga dikenal dengan nama panggilan Rosi , adalah pewara berita dan mantan Pemimpin Redaksi Liputan 6 SCTV. Saat ini Rosi merupakan Direktur Utama di Kompas TV dan pewara gelar wicara Rosi .
-tags: pembawa acara berita indonesia, alumni universitas indonesia, alumni sma santa ursula, rosianna, silalahi
+summary: Rosianna Magdalena Silalahi, juga dikenal dengan nama panggilan Rosi, adalah pewara berita dan mantan Pemimpin Redaksi Liputan 6 SCTV. Saat ini Rosi merupakan Direktur Utama di Kompas TV dan pewara gelar wicara Rosi.
+tags: alumni universitas indonesia, alumni sma santa ursula, rosianna, silalahi
 ---
 
-Rosianna Magdalena Silalahi ( ), juga dikenal dengan nama panggilan Rosi , adalah pewara berita dan mantan Pemimpin Redaksi Liputan 6 SCTV. Saat ini Rosi merupakan Direktur Utama di Kompas TV dan pewara gelar wicara Rosi .
+Rosianna Magdalena Silalahi, juga dikenal dengan nama panggilan Rosi, adalah pewara berita dan mantan Pemimpin Redaksi Liputan 6 SCTV. Saat ini Rosi merupakan Direktur Utama di Kompas TV dan pewara gelar wicara Rosi.
 ## Riwayat Hidup
 Bungsu dari tiga bersaudara pasangan L.M. Silalahi (alm) dan Ida Hutapea ini menggeluti dunia jurnalistik sejak di bangku SMA. Waktu sekolah di SMA Santa Ursula, Rosi mengikuti kegiatan ekstrakurikuler majalah dinding dan aktif di majalah sekolah, Serviam.
 Selepas SMA, Rosi mengikuti seleksi penerimaan mahasiswa baru perguruan tinggi negeri. Sayangnya, Rosi gagal diterima di Jurusan Komunikasi Fakultas Ilmu Sosial dan Ilmu Politik Universitas Indonesia dan diterima di pilihan kedua, Jurusan Sastra Jepang Fakultas Sastra Universitas Indonesia. Meski demikian, keinginannya untuk menjadi wartawan tak pernah pupus.

@@ -2,11 +2,11 @@
 title: Auger effect
 category: Atomic physics
 summary: The Auger effect is a physical phenomenon in which atoms eject electrons. It occurs when an inner-shell vacancy in an atom is filled by an electron, releasing energy that causes the emission of another electron from a different shell of the
-tags: atomic physics, foundational quantum physics, electron spectroscopy, auger, effect
+tags: foundational quantum physics, electron spectroscopy, auger, effect
 ---
 
 The Auger effect is a physical phenomenon in which atoms eject electrons. It occurs when an inner-shell vacancy in an atom is filled by an electron, releasing energy that causes the emission of another electron from a different shell of the same atom.
-When a core electron is removed, leaving a vacancy, an electron from a higher energy level may fall into the vacancy, resulting in a release of energy. For light atoms (Z<12), this energy is most often transferred to a valence electron which is subsequently ejected from the atom. This second ejected electron is called an Auger electron . For heavier atomic nuclei, the release of the energy in the form of an emitted photon becomes gradually more probable.
+When a core electron is removed, leaving a vacancy, an electron from a higher energy level may fall into the vacancy, resulting in a release of energy. For light atoms (Z<12), this energy is most often transferred to a valence electron which is subsequently ejected from the atom. This second ejected electron is called an Auger electron. For heavier atomic nuclei, the release of the energy in the form of an emitted photon becomes gradually more probable.
 ## Effect
 Upon ejection, the kinetic energy of the Auger electron corresponds to the difference between the energy of the initial electronic transition into the vacancy and the ionization energy for the electron shell from which the Auger electron was ejected. These energy levels depend on the type of atom and the chemical environment in which the atom was located.
 Auger electron spectroscopy involves the emission of Auger electrons by bombarding a sample with either X-rays or energetic electrons and measures the intensity of Auger electrons that result as a function of the Auger electron energy. The resulting spectra can be used to determine the identity of the emitting atoms and some information about their environment.

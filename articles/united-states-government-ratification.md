@@ -8,9 +8,9 @@ tags: united, states, government
 ## Introduction
 The Constitution required ratification by nine states in order to come into effect. The fight for ratification was long and difficult. An important factor in ratifying the constitution was that the delegates to the Constitutional Convention required that ratification be done by special ratifying conventions, not by state legislature. Being interested in retaining state powers, the states would understandably have been resistant to ratifying a new, stronger central government.
 ## Federalists versus Anti- Federalists
-Those who favored ratification were known as Federalists ,while those who opposed it were considered Anti- Federalists .
+Those who favored ratification were known as Federalists,while those who opposed it were considered Anti- Federalists.
 The Federalists attacked the weaknesses of the Articles of Confederation. They acknowledged that the Constitution was not perfect, but they said that it was much better than any other proposal then made.
-Three Federalists- Alexander Hamilton, James Madison, and John Jay- wrote a series of essays called The Federalist Papers . The essays explained the constitution and defended its provisions. The documents were intended for the state of New York, though people from across the country read them.
+Three Federalists- Alexander Hamilton, James Madison, and John Jay- wrote a series of essays called The Federalist Papers. The essays explained the constitution and defended its provisions. The documents were intended for the state of New York, though people from across the country read them.
 The Federalists defended the weakest point of the Constitution- a lack of a Bill of Rights- by suggesting that current protections were sufficient and that the Congress could always propose Amendments.
 Anti- Federalists such as Patrick Henry attacked the Constitution, suggesting that it would lead to a dangerously powerful national government. The Anti- Federalist arguments relating to the Bill of Rights were especially powerful. However, many were convinced by the assurances provided by the Federalists.
 ## State Conventions

@@ -2,7 +2,7 @@
 title: Canadian whisky
 category: Canadian whisky
 summary: Canadian whisky is a type of whisky produced in Canada. Most Canadian whiskies are blended whiskies consisting of a mix of different whisky styles, and are typically lighter and smoother than other whisky styles.
-tags: canadian whisky, new world whisky, whisky by country, canadian, whisky
+tags: new world whisky, whisky by country, canadian, whisky
 ---
 
 Canadian whisky is a type of whisky produced in Canada. Most Canadian whiskies are blended whiskies consisting of a mix of different whisky styles, and are typically lighter and smoother than other whisky styles. While most Canadian whiskies are based predominantly on corn-based whiskies, Canadian distillers have long included rye-based whisky for flavour; in Canadian law the terms Canadian whisky and rye whisky are interchangeable to refer to the same product, even when it is made with only a small amount of rye spirits.

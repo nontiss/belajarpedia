@@ -1,11 +1,11 @@
 ---
 title: Samba (Mahabharata)
 category: Tokoh Mahabharata
-summary: Samba adalah nama tokoh dalam wiracarita Mahabharata , putra Kresna dan Jambawati. Ia adalah seorang kesatria terkemuka dari wangsa Yadawa. Kisahnya juga terdapat dalam kitab Hindu Bhagawatapurana .
-tags: tokoh mahabharata, tokoh yang terkait dengan kresna, samba, mahabharata
+summary: Samba adalah nama tokoh dalam wiracarita Mahabharata, putra Kresna dan Jambawati. Ia adalah seorang kesatria terkemuka dari wangsa Yadawa. Kisahnya juga terdapat dalam kitab Hindu Bhagawatapurana.
+tags: tokoh yang terkait dengan kresna, samba, mahabharata
 ---
 
-Samba adalah nama tokoh dalam wiracarita Mahabharata , putra Kresna dan Jambawati. Ia adalah seorang kesatria terkemuka dari wangsa Yadawa. Kisahnya juga terdapat dalam kitab Hindu Bhagawatapurana . Dikisahkan dalam Mosalaparwa bahwa Samba merupakan kesatria yang takabur; bersama para pemuda Yadawa lainnya, ia mengolok-olok para resi yang mengunjungi Dwaraka, yang akhirnya menyebabkan kehancuran kerajaan tersebut.
+Samba adalah nama tokoh dalam wiracarita Mahabharata, putra Kresna dan Jambawati. Ia adalah seorang kesatria terkemuka dari wangsa Yadawa. Kisahnya juga terdapat dalam kitab Hindu Bhagawatapurana. Dikisahkan dalam Mosalaparwa bahwa Samba merupakan kesatria yang takabur; bersama para pemuda Yadawa lainnya, ia mengolok-olok para resi yang mengunjungi Dwaraka, yang akhirnya menyebabkan kehancuran kerajaan tersebut.
 ## Kelahiran
 Kitab Mahabharata menceritakan kisah kelahiran Samba. Jambawati merasa kurang bahagia karena ia merasa hanya ia yang belum memberikan anak bagi Kresna, sementara istri-istri Kresna lainnya diberkati dengan banyak anak. Ia meminta solusi pada Kresna dan ingin diberikan seorang putra yang tampan seperti Pradyumna, putra pertama dari istri tertua Krishna, Rukmini. Kemudian Kresna pergi ke pertapaan resi Upamanyu di Himalaya dan sesuai saran dari sang resi, ia mulai berdoa pada dewa Siwa. Ia bertapa selama enam bulan dalam berbagai sikap; awalnya dengan memegang sebuah tengkorak dan tongkat, kemudian berdiri di atas satu kaki pada bulan berikutnya dan hanya minum air. Di bulan ketiga ia bertapa dengan berdiri di jari-jari kaki dan tanpa makan-minum. Senang dengan pertapaan Kresna, Siwa akhirnya muncul di hadapan Kresna sebagai Samba (Ardhanariswara), dewa dengan bentuk setengah perempuan, setengah laki-laki, menanyakan anugerah yang diinginkannya. Kresna kemudian meminta seorang putra dari Jambawati dan permintaan itu dikabulkan. Segera setelah itu, lahir seorang anak laki-laki yang diberi nama Samba, bentuk Siwa saat muncul di hadapan Kresna.
 ## Pernikahan

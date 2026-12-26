@@ -2,11 +2,11 @@
 title: Produk
 category: Pemasaran
 summary: Dalam bisnis, produk adalah barang atau jasa yang dapat diperjualbelikan. Dalam marketing, produk adalah apa pun yang bisa ditawarkan ke sebuah pasar dan bisa memuaskan sebuah keinginan atau kebutuhan.
-tags: pemasaran, manajemen produk, istilah bisnis, produk
+tags: manajemen produk, istilah bisnis, produk
 ---
 
 Dalam bisnis, produk adalah barang atau jasa yang dapat diperjualbelikan. Dalam marketing, produk adalah apa pun yang bisa ditawarkan ke sebuah pasar dan bisa memuaskan sebuah keinginan atau kebutuhan. Dalam tingkat pengecer, produk sering disebut sebagai merchandise. Dalam manufaktur, produk dibeli dalam bentuk barang mentah dan dijual sebagai barang jadi. Produk yang berupa barang mentah seperti metal atau hasil pertanian sering pula disebut sebagai komoditas.
-Kata produk berasal dari bahasa Inggris product yang berarti "sesuatu yang diproduksi oleh tenaga kerja atau sejenisnya". Bentuk kerja dari kata product , yaitu produce , merupakan serapan dari bahasa latin prōdūce(re) , yang berarti (untuk) memimpin atau membawa sesuatu untuk maju. Pada tahun 1575, kata "produk" merujuk pada apa pun yang diproduksi ( "anything produced" ). Namun sejak 1695, definisi kata product lebih merujuk pada sesuatu yang diproduksi ( "thing or things produced" ). Produk dalam pengertian ekonomi diperkenalkan pertama kali oleh ekonom-politikus Adam Smith.
+Kata produk berasal dari bahasa Inggris product yang berarti "sesuatu yang diproduksi oleh tenaga kerja atau sejenisnya". Bentuk kerja dari kata product, yaitu produce, merupakan serapan dari bahasa latin prōdūce(re), yang berarti (untuk) memimpin atau membawa sesuatu untuk maju. Pada tahun 1575, kata "produk" merujuk pada apa pun yang diproduksi ("anything produced"). Namun sejak 1695, definisi kata product lebih merujuk pada sesuatu yang diproduksi ("thing or things produced"). Produk dalam pengertian ekonomi diperkenalkan pertama kali oleh ekonom-politikus Adam Smith.
 ## Jenis
 Suatu produk dapat diklasifikasikan ke dalam dua kelompok besar, yaitu produk konsumen dan produk industri. Dua jenis produk ini menjadi pilihan bagi perusahaan dalam produksi kelompok produk pertama atau produk yang kedua.
 ## Produk konsumen

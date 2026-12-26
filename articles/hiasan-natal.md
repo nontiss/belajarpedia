@@ -2,7 +2,7 @@
 title: Hiasan Natal
 category: Hiasan Natal
 summary: Hiasan Natal adalah salah satu dekorasi yang digunakan pada waktu Natal. Warna tradisional yang digunakan untuk menggambarkan suasana Natal adalah hijau tusam, putih salju, dan merah hati.
-tags: hiasan natal, tradisi natal, hiasan, natal
+tags: tradisi natal, hiasan, natal
 ---
 
 Hiasan Natal adalah salah satu dekorasi yang digunakan pada waktu Natal. Warna tradisional yang digunakan untuk menggambarkan suasana Natal adalah hijau tusam, putih salju, dan merah hati. Biru dan putih juga sering digunakan untuk mewakili suasana musim dingin, atau bahkan suasana Hanukkah, yang dirayakan pada waktu yang hampir bersamaan. Warna emas dan perak juga sangat umum digunakan, serta warna-warna metalik lainnya. Sedangkan ikon-ikon musim dingin yang digunakan biasanya adalah kepingan salju, manusia salju, bongkahan es, serta penguin dan beruang kutub.

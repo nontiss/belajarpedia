@@ -1,11 +1,11 @@
 ---
 title: Palu arit
 category: Komunis
-summary: Palu dan arit atau palu dan sabit (Unicode: ) adalah simbol komunis yang melambangkan solidaritas kaum proletar antara pekerja pertanian dan industri.
-tags: komunis, simbol
+summary: Palu dan arit atau palu dan sabit (Unicode) adalah simbol komunis yang melambangkan solidaritas kaum proletar antara pekerja pertanian dan industri.
+tags: simbol
 ---
 
-Palu dan arit atau palu dan sabit (Unicode: ) adalah simbol komunis yang melambangkan solidaritas kaum proletar antara pekerja pertanian dan industri. Simbol ini pertama kali diadopsi selama Revolusi Rusia di akhir Perang Dunia I, palu melambangkan kaum buruh dan arit melambangkan kaum petani.
+Palu dan arit atau palu dan sabit (Unicode) adalah simbol komunis yang melambangkan solidaritas kaum proletar antara pekerja pertanian dan industri. Simbol ini pertama kali diadopsi selama Revolusi Rusia di akhir Perang Dunia I, palu melambangkan kaum buruh dan arit melambangkan kaum petani.
 Setelah Perang Dunia I (di mana Rusia menarik diri pada 1917) dan Perang Saudara Rusia, palu dan arit menjadi lebih banyak digunakan sebagai simbol buruh di Uni Soviet dan persatuan proletar internasional. Simbol ini digunakan oleh banyak gerakan komunis di seluruh dunia, beberapa di antaranya dengan variasi lokal. Palu dan arit masih menjadi hal yang umum di negara-negara yang mendeklarasikan diri sebagai negara sosialis, seperti Tiongkok, Kuba, Korea Utara, Laos, dan Vietnam, serta beberapa negara bekas republik Soviet setelah pembubaran Uni Soviet, seperti Belarus dan Rusia. Beberapa negara telah memberlakukan larangan terhadap simbol-simbol komunis, di mana tampilan palu dan arit dilarang.
 Di Indonesia, penggunaan simbol palu arit telah dinyatakan terlarang bersama dengan paham komunisme sendiri sejak 1966, sebagaimana telah diatur dalam Undang Undang No. 27 tahun 1999 dan Ketetapan MPRS (TAP MPRS) Nomor XXV/MPRS/1966 tahun 1966, yang secara resmi menyatakan pelarangan terhadap paham komunisme dan Marxisme-Leninisme, serta pembubaran Partai Komunis Indonesia (PKI) setelah pecahnya Peristiwa 30 September.
 ## Sejarah

@@ -1,11 +1,11 @@
 ---
 title: Rini Soemarno
 category: Ekonom Indonesia
-summary: Rini Mariani Soemarno ( ) adalah seorang ekonom Indonesia dan pernah menjabat sebagai Menteri Badan Usaha Milik Negara dalam Kabinet Kerja Presiden Joko Widodo. Ia lulus dari Wellesley College, Massachusetts pada tahun 1981.
-tags: ekonom indonesia, politikus perempuan indonesia, menteri kabinet kerja, soemarno
+summary: Rini Mariani Soemarno adalah seorang ekonom Indonesia dan pernah menjabat sebagai Menteri Badan Usaha Milik Negara dalam Kabinet Kerja Presiden Joko Widodo. Ia lulus dari Wellesley College, Massachusetts pada tahun 1981.
+tags: politikus perempuan indonesia, menteri kabinet kerja, soemarno
 ---
 
-Rini Mariani Soemarno ( ) adalah seorang ekonom Indonesia dan pernah menjabat sebagai Menteri Badan Usaha Milik Negara dalam Kabinet Kerja Presiden Joko Widodo. Ia lulus dari Wellesley College, Massachusetts pada tahun 1981. Ia menjabat sebagai Menteri Perindustrian dan Perdagangan dalam Kabinet Gotong Royong Megawati Soekarnoputri dari tahun 2001 hingga 2004. Saat ia masih menjadi Menteri BUMN, ia dikenal sebagai pencetus pembangunan kereta cepat di Indonesia.
+Rini Mariani Soemarno adalah seorang ekonom Indonesia dan pernah menjabat sebagai Menteri Badan Usaha Milik Negara dalam Kabinet Kerja Presiden Joko Widodo. Ia lulus dari Wellesley College, Massachusetts pada tahun 1981. Ia menjabat sebagai Menteri Perindustrian dan Perdagangan dalam Kabinet Gotong Royong Megawati Soekarnoputri dari tahun 2001 hingga 2004. Saat ia masih menjadi Menteri BUMN, ia dikenal sebagai pencetus pembangunan kereta cepat di Indonesia.
 ## Keluarga
 Pada masa kecilnya, Rini pernah berpindah-pindah antara Amerika Serikat, Jakarta, dan Belanda karena tugas ayahnya. Rini mendalami studi ekonomi di Wellesley College, Masschusetts, Amerika Serikat pada tahun 1981. Setelah lulus, Rini sempat magang di Departemen Keuangan Amerika Serikat dan memulai kariernya dengan bekerja di Citibank Jakarta pada tahun 1982.
 Ayahnya, Soemarno, merupakan Gubernur Bank Indonesia dan Menteri Keuangan Kabinet Kerja III periode 1960-1962. Pada tahun 1962-1963, Soemarno masih menjabat sebagai Gubernur Bank Indonesia dan juga Menteri Urusan Bank Sentral Kabinet Kerja IV. Kemudian mulai 1964-1966, Soemarno menjabat sebagai Menteri Koordinator Kompartimen Keuangan di empat kabinet yang berbeda. Alasan ditunjuknya sebagai Gubernur Bank Indonesia ialah karena Soemarno pernah menjabat sebagai Eksekutif Direktur Bank Internasional untuk Rekontruksi dan Pembangunan di Washington mulai 1 November 1958 hingga Oktober 1960.

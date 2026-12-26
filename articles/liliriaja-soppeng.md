@@ -19,7 +19,7 @@ Kecamatan Liliriaja menjadi salah satu lokasi persebaran artefak batu Cabenge di
 ## Situs Lenrang
 Situs Lenrang terletak di Desa Jampu yang berlokasi di bagian barat sungai Walanae. Sektor penyebaran di Situs Lenrang terbagi dua menjadi Sektor Lenrang A dan Sektor Lenrang B.
 Luas sebaran artefak batu di Sektor Lenrang A sekitar 162,188 km 2 pada ketinggian 42 mdpl. Titik koordinat Sektor Lenrang A yaitu 4° 23’ 55.7” Lintang Selatan dan 119° 59’ 32.1” Bujur Timur. Jarak sungai Walanae dari Sektor Lenrang A sekitar 495 meter. Sebagian besar wilayah di Sektor Lenrang A merupakan perkebunan coklat, kelapa, jagung dan semak belukar. Sementara sebagian kecil lainnya merupakan permukiman.
-Sektor Lenrang B berjarak 28 meter di sebelah utara Sektor Lenrang A. Titik koordinatnya pada 4° 23’ 40.1” Lintang Selatan dan 119° 59’ 31.6” Bujur Timur pada ketinggian 31 mdpl. Sektor Lenrang B memiliki luas persebaran sekitar 34,869 km 2 . Jarak sungai Walanae dari Sektor Lenrang B sekitar 924 meter. Sebagian besar wilayah Sektor Lenrang B adalah perkebunan coklat dan sebagian kecil wilayahnya merupakan pemakaman dan permukiman.
+Sektor Lenrang B berjarak 28 meter di sebelah utara Sektor Lenrang A. Titik koordinatnya pada 4° 23’ 40.1” Lintang Selatan dan 119° 59’ 31.6” Bujur Timur pada ketinggian 31 mdpl. Sektor Lenrang B memiliki luas persebaran sekitar 34,869 km 2. Jarak sungai Walanae dari Sektor Lenrang B sekitar 924 meter. Sebagian besar wilayah Sektor Lenrang B adalah perkebunan coklat dan sebagian kecil wilayahnya merupakan pemakaman dan permukiman.
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Liliriaja,_Soppeng

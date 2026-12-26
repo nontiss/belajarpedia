@@ -1,11 +1,11 @@
 ---
 title: Huang Chao
 category: Kematian 884
-summary: Huang Chao (Hanzi: 黃巢, ?-884) adalah seorang pemimpin pemberontakan petani terkenal pada akhir Dinasti Tang, Tiongkok.
-tags: kematian 884, tokoh dinasti tang, pemberontak tiongkok, huang
+summary: Huang Chao (Hanzi: 黃巢,?-884) adalah seorang pemimpin pemberontakan petani terkenal pada akhir Dinasti Tang, Tiongkok.
+tags: tokoh dinasti tang, pemberontak tiongkok, huang
 ---
 
-Huang Chao (Hanzi: 黃巢, ?-884) adalah seorang pemimpin pemberontakan petani terkenal pada akhir Dinasti Tang, Tiongkok. Pemberontakannya yang berlangsung selama satu dekade (875-884) pada akhirnya berhasil ditumpas oleh pemerintah Tang, tetapi Dinasti Tang sendiri mengalami kemunduran drastis setelahnya hingga akhirnya runtuh pada tahun 907.
+Huang Chao (Hanzi: 黃巢,?-884) adalah seorang pemimpin pemberontakan petani terkenal pada akhir Dinasti Tang, Tiongkok. Pemberontakannya yang berlangsung selama satu dekade (875-884) pada akhirnya berhasil ditumpas oleh pemerintah Tang, tetapi Dinasti Tang sendiri mengalami kemunduran drastis setelahnya hingga akhirnya runtuh pada tahun 907.
 ## Kehidupan awal
 Huang lahir dari keluarga pedagang garam, tanggal dan tempat kelahirannya tidak diketahui secara pasti, diperkirakan di Heze, Provinsi Shandong. Ia adalah seorang pria yang pemberani, tidak ragu, dan berjiwa besar. Dalam usia lima tahun ia sudah bisa membuat puisi, selain itu ia juga mahir menunggang kuda dan memanah. Dengan kemampuannya ia mencoba mengadu nasib ke ibu kota dengan mengikuti ujian kerajaan untuk menjadi pejabat. Namun beberapa kali ia selalu gagal karena pemerintahan saat itu yang telah korup dan ujian pun sarat dengan praktik suap-menyuap.
 Di ibu kota, ia melihat kehidupan keluarga kekaisaran dan pejabat yang hedonis tanpa memedulikan penderitaan rakyat sehingga timbul kemarahan dalam hatinya, ia mulai kehilangan kepercayaanya terhadap pemerintah. Kembali ke kampung halamannya ia melakukan bisnis ilegal dengan menjadi penyelundup garam (saat itu bisnis garam dimonopoli oleh pemerintah) dan menggalang gerakan anti pemerintah. Dalam hal ini ia bekerjasama dengan Wang Xianzhi, seorang bandar garam.
@@ -16,7 +16,7 @@ Pada tahun 870an bencana banjir dan kelaparan melanda wilayah Tiongkok utara dan
 - Pada akhirnya, tibalah hari kedelapan bulan purnama
 - Semua bunga telah layu kecuali bunga krisan
 - Keharumannya meliputi seluruh Chang’an
-- Keberadaannya di mana-mana memenuhi kota seperti seragam keemasan .
+- Keberadaannya di mana-mana memenuhi kota seperti seragam keemasan.
 Dalam waktu singkat pasukannya telah mencapai ribuan dan lima tahun kemudian telah tumbuh hingga 600.000. Pemerintah segera mengirimkan pasukan untuk menumpas pemberontakan. Pasukan pemerintah melancarkan taktik adu domba untuk memecah belah Wang dan Huang. Mereka berhasil menyuap Wang dengan kedudukan dan harta, sehingga ia membelot pada pemerintah dan berbalik melawan Huang. Namun tak lama kemudian, Huang berhasil mengalahkannya dan membujuknya agar kembali berjuang bersamanya melawan pemerintah. Akhirnya Wang kembali berubah halauan dan melawan pemerintah, tetapi ia tertangkap dan dihukum mati oleh pasukan Tang di Hubei.
 ## Puncak kejayaan
 Sejumlah besar sisa pengikut Wang Xianzhi bergabung dengannya sehingga jumlah mereka kini berlipat ganda. Kekuatannya makin bertambah dengan bergabungnya ribuan petani miskin, pedagang dan kaum anarkis. Pasukan pemberontak itu menyerang dan menjarah sejumlah daerah strategis seperti Huabei, Huadong, Huanan, dan Tongguan. Tahun 879, pasukan Huang menaklukkan Guangzhou, disana mereka membunuh dan mengusir para pedagang asing. Setelah menaklukkan Luoyang, mereka bersiap melancarkan serbuan akhir ke ibu kota Chang’an. Tahun 880, Huang dan pasukannya berhasil menduduki kota itu. Sorak-sorai pasukannya demikian hebat sehingga membuat takut pasukan pemerintah yang bertahan. Mereka membakar perkemahan mereka sendiri sebelum kabur meninggalkan kota. Kaisar Tang Xizong melarikan diri dan mendirikan pemerintahan pengasingan di Chengdu, Provinsi Sichuan.

@@ -1,11 +1,11 @@
 ---
 title: Wahdatul Wujud
 category: Teologi
-summary: Wahdatul wujud berasal dari kata wahdah (وحدة) yang berarti tunggal atau kesatuan dan al-wujud (الوجود ) yang berarti ada, eksistensi, atau keberadaan. Secara harfiah moonwahdatul wujud artinya adalah "kesatuan eksistensi".
-tags: teologi, tasawuf, akidah, wahdatul, wujud
+summary: Wahdatul wujud berasal dari kata wahdah (وحدة) yang berarti tunggal atau kesatuan dan al-wujud (الوجود) yang berarti ada, eksistensi, atau keberadaan. Secara harfiah moonwahdatul wujud artinya adalah "kesatuan eksistensi".
+tags: tasawuf, akidah, wahdatul, wujud
 ---
 
-Wahdatul wujud berasal dari kata wahdah (وحدة) yang berarti tunggal atau kesatuan dan al-wujud (الوجود ) yang berarti ada, eksistensi, atau keberadaan. Secara harfiah moonwahdatul wujud artinya adalah "kesatuan eksistensi".
+Wahdatul wujud berasal dari kata wahdah (وحدة) yang berarti tunggal atau kesatuan dan al-wujud (الوجود) yang berarti ada, eksistensi, atau keberadaan. Secara harfiah moonwahdatul wujud artinya adalah "kesatuan eksistensi".
 Ajaran ini menyebutkan bahwa Tuhan adalah Dzat Yang Maha Esa, sedangkan makhluk adalah bagian dari Dzat Yang Maha Esa tersebut, dan Tuhan memperlihatkan Diri pada apa saja yang ada di alam semesta ini, karena tak ada satupun di alam semesta ini kecuali wujud Tuhan. Dengan kata lain, eksistensi alam semesta merupakan manifestasi dari keberadaan Tuhan.
 ## Sejarah
 Wahdatul wujud selalu dihubungkan dengan Ibnu Arabi, karena Ibnu Arabi dianggap sebagai penggagasnya. Walaupun Wahdatul wujud dikaitkan dengan aliran Ibnu Arabi tetapi sebetulnya Wahdatul wujud sudah diajarkan oleh beberapa sufi sebelum Ibnu Arabi.

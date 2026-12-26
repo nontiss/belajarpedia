@@ -2,7 +2,7 @@
 title: Sjahriar Rasad
 category: Kelahiran 1920
 summary: Baginda Sjahriar Rasad (7 Desember 1920 9 Mei 1989) adalah seorang dokter Indonesia yang menjadi pakar radiologi di Universitas Indonesia (UI). Ia pernah menjabat sebagai Dekan Fakultas Kedokteran UI dari tahun 1964 hingga 1970.
-tags: kelahiran 1920, kematian 1989, dokter indonesia, sjahriar, rasad
+tags: kematian 1989, dokter indonesia, sjahriar, rasad
 ---
 
 Baginda Sjahriar Rasad (7 Desember 1920 9 Mei 1989) adalah seorang dokter Indonesia yang menjadi pakar radiologi di Universitas Indonesia (UI). Ia pernah menjabat sebagai Dekan Fakultas Kedokteran UI dari tahun 1964 hingga 1970. Di tingkat internasional, ia merupakan anggota American College of Radiology dan Australasian College of Radiologists.

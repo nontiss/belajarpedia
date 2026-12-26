@@ -2,7 +2,7 @@
 title: Nama Tionghoa
 category: Budaya Tionghoa
 summary: Nama Tionghoa adalah nama yang diekspresikan dengan karakter Han (Hanzi). Nama ini digunakan secara luas oleh warga negara Republik Rakyat Tiongkok, Republik Tiongkok, Hong Kong, Makau dan keturunan Tionghoa di negara-negara lainnya.
-tags: budaya tionghoa, daftar yang belum lengkap, nama, tionghoa
+tags: daftar yang belum lengkap, nama, tionghoa
 ---
 
 Nama Tionghoa adalah nama yang diekspresikan dengan karakter Han (Hanzi). Nama ini digunakan secara luas oleh warga negara Republik Rakyat Tiongkok, Republik Tiongkok, Hong Kong, Makau dan keturunan Tionghoa di negara-negara lainnya.
@@ -19,7 +19,7 @@ Pada kasus-kasus yang sangat langka, seseorang dapat memiliki nama dengan lebih 
 - Satu karakter marga dan tiga karakter nama. Contoh: Hong Tianguifu (anak dari Hong Xiuquan)
 - Nama marga suku minoritas yang mengadopsi nama Tionghoa. Contoh: suku Manchu yang menguasai dinasti Qing menggunakan marga Aisin Gioro; kaisar dinasti Qing terakhir bernama Aisin Gioro Puyi (enam karakter)
 ## Nama generasi
-Di dalam nama dengan 3 karakter, biasanya kita mengenal adanya nama generasi . Nama yang mengandung nama generasi adalah 1 karakter marga, 1 karakter generasi dan 1 karakter nama. Pada tingkatan generasi yang sama dalam satu keluarga besar biasanya memiliki nama generasi yang sama.
+Di dalam nama dengan 3 karakter, biasanya kita mengenal adanya nama generasi. Nama yang mengandung nama generasi adalah 1 karakter marga, 1 karakter generasi dan 1 karakter nama. Pada tingkatan generasi yang sama dalam satu keluarga besar biasanya memiliki nama generasi yang sama.
 Nama generasi ditetapkan oleh leluhur dengan mengambil sebuah puisi atau bait di dalamnya untuk penamaan generasi turun-temurun. Biasanya sebuah puisi berisikan 16, 20 atau bahkan 24 karakter untuk 16, 20 atau 24 generasi ke bawah. Sampai generasi ke-17, 21 atau 25, nama generasi akan dimulai kembali dari karakter generasi pertama.
 Nama generasi ini tidak lazim digunakan di semua keluarga karena biasanya hal seperti ini merupakan monopoli orang terpelajar. Hal ini menjadi faktor bahwa pendidikan tidak umum bagi rakyat biasa pada zaman dulu di Tiongkok, maka dari itu sebagian besar keluarga yang tidak menggunakan nama generasi dalam pemberian nama.
 ## Romanisasi

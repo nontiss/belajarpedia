@@ -2,10 +2,10 @@
 title: Sarung
 category: Pakaian
 summary: Sarung merupakan sepotong kain lebar yang dijahit pada kedua ujungnya sehingga berbentuk seperti pipa/tabung. Ini adalah arti dasar dari sarung yang berlaku di Indonesia atau tempat-tempat sekawasan.
-tags: pakaian, pakaian indonesia, aksesori, sarung
+tags: pakaian indonesia, aksesori, sarung
 ---
 
-Sarung merupakan sepotong kain lebar yang dijahit pada kedua ujungnya sehingga berbentuk seperti pipa/tabung. Ini adalah arti dasar dari sarung yang berlaku di Indonesia atau tempat-tempat sekawasan. Dalam pengertian busana internasional, sarung ( sarong ) berarti sepotong kain lebar yang pemakaiannya dibebatkan pada pinggang untuk menutup bagian bawah tubuh (pinggang ke bawah).
+Sarung merupakan sepotong kain lebar yang dijahit pada kedua ujungnya sehingga berbentuk seperti pipa/tabung. Ini adalah arti dasar dari sarung yang berlaku di Indonesia atau tempat-tempat sekawasan. Dalam pengertian busana internasional, sarung (sarong) berarti sepotong kain lebar yang pemakaiannya dibebatkan pada pinggang untuk menutup bagian bawah tubuh (pinggang ke bawah).
 Kain sarung dibuat dari bermacam-macam bahan: katun, poliester, atau sutera. Penggunaan sarung sangat luas, untuk santai di rumah hingga pada penggunaan resmi seperti ibadah atau upacara perkawinan. Pada umumnya penggunaan kain sarung pada acara resmi terkait sebagai pelengkap baju daerah tertentu.
 ## Sejarah
 Sepanjang banyak tempat di Asia Tenggara, terutamanya di Indonesia dan Malaysia, teknik pewarnaan kuno yang dikenal sebagai batik digunakan untuk menghasilkan warna dan pola yang khas pada kain dari tiap sarung. Potongan kain dengan bentuk seperti ini sering kali dipakai baik lelaki maupun wanita di Asia, Semenanjung Arab, dan tanduk Afrika.

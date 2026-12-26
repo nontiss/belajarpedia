@@ -2,7 +2,7 @@
 title: Pertempuran Biak
 category: Perang Dunia II
 summary: Pertempuran Biak adalah bagian dari kampanye Nugini Barat Perang Dunia II, yang terjadi antara Angkatan Darat Amerika Serikat dan Angkatan Darat Jepang dari 27 Mei hingga 17 Agustus 1944.
-tags: perang dunia ii, pertempuran dan operasi militer dalam perang dunia ii, pertempuran
+tags: pertempuran dan operasi militer dalam perang dunia ii, pertempuran
 ---
 
 Pertempuran Biak adalah bagian dari kampanye Nugini Barat Perang Dunia II, yang terjadi antara Angkatan Darat Amerika Serikat dan Angkatan Darat Jepang dari 27 Mei hingga 17 Agustus 1944. Berlangsung di pulau Biak, Teluk Geelvink, Indonesia saat ini, pertempuran ini merupakan bagian dari serangan ofensif Kawasan Pasifik Barat Daya Jenderal Douglas MacArthur untuk membersihkan Nugini sebagai persiapan invasi ke Filipina. Ini adalah upaya besar pertama Jepang untuk memungkinkan pendaratan tanpa perlawanan dengan tujuan menciptakan zona pembunuhan di pedalaman. Tujuan utama Sekutu adalah merebut pulau itu agar mereka dapat membangun lapangan terbang di sana. Pertempuran tersebut menghasilkan perebutan pulau oleh pasukan Sekutu, yang kemudian digunakan untuk mendukung operasi di tempat lain di Pasifik.

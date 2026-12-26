@@ -2,7 +2,7 @@
 title: Usia legal minum minuman beralkohol
 category: Minuman beralkohol
 summary: Usia peminum legal adalah usia ketika seseorang secara hukum diperbolehkan mengonsumsi atau membeli minuman beralkohol (hanya berlaku di beberapa negara yang telah melegalkan alkohol).
-tags: minuman beralkohol, legal, minum, minuman
+tags: legal, minum, minuman
 ---
 
 Usia peminum legal adalah usia ketika seseorang secara hukum diperbolehkan mengonsumsi atau membeli minuman beralkohol (hanya berlaku di beberapa negara yang telah melegalkan alkohol). Secara legal, ada aturan usia yang berbeda-beda di beberapa negara terkait membeli minumab beralkohol. Umumnya, peraturan hukum di banyak negara hanya mengatur kebolehan untuk mengonsumsi minuman beralkohol di publik. Sedangkan konsumsi di ruang privat seperti rumah, tidak banyak diatur.
@@ -18,7 +18,7 @@ None (drinking supervised in private "in moderation")
 None (less than 2.25% ABV)
 18 (bars and restaurants),
 18 (2.25%–3.5% ABV in food shops),
-20 (Systembolaget shops ),
+20 (Systembolaget shops),
 It is illegal to give children under 5 alcohol unless under medical supervision or in an emergency (Children and Young Persons Act 1933, Children and Young Persons (Scotland) Act 1937).
 If you're five or over and under 16, there is no legal restriction on you drinking alcohol at home or on other private premises.
 Purchasing alcohol on behalf of a minor is illegal in all of the United Kingdom. This means acting as the young person's agent.

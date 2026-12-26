@@ -2,12 +2,12 @@
 title: Jenazah
 category: Kematian
 summary: Jenazah atau mayat dalam penggunaan sehari-hari, atau kadaver dalam istilah medis, sastra, hukum, atau forensik, adalah badan atau tubuh yang sudah mati atau tidak bernyawa. Istilah-istilah tersebut biasanya merujuk pada tubuh mati manusia.
-tags: kematian, manusia, jenazah
+tags: manusia, jenazah
 ---
 
 Jenazah atau mayat dalam penggunaan sehari-hari, atau kadaver dalam istilah medis, sastra, hukum, atau forensik, adalah badan atau tubuh yang sudah mati atau tidak bernyawa. Istilah-istilah tersebut biasanya merujuk pada tubuh mati manusia.
 ## Terminologi
-Kata “jenazah” berasal dari kata sifat dalam bahasa Arab. Penurunan kata dari jenazah adalah fi’il madi janaza-yajnizu-janazatan wa jinazatan . Kata jenazah akan berarti orang yang telah meninggal dunia jika huruf jim dari kata tersebut dibaca fathah ( janazatan ). Sedangkan jika dibaca kasrah ( jinazah ) berarti keranda yang digunakan untuk mengusung jenazah ke pemakaman.
+Kata “jenazah” berasal dari kata sifat dalam bahasa Arab. Penurunan kata dari jenazah adalah fi’il madi janaza-yajnizu-janazatan wa jinazatan. Kata jenazah akan berarti orang yang telah meninggal dunia jika huruf jim dari kata tersebut dibaca fathah (janazatan). Sedangkan jika dibaca kasrah (jinazah) berarti keranda yang digunakan untuk mengusung jenazah ke pemakaman.
 ## Penguraian tubuh manusia
 Pengamatan terhadap proses penguraian yang terjadi terhadap mayat bisa membantu penentuan waktu kematian.
 ## Tahap penguraian
@@ -16,7 +16,7 @@ Pengamatan terhadap proses penguraian yang terjadi terhadap mayat bisa membantu 
 - Pembusukan adalah tahap akhir yang paling lama dari penguraian tubuh. Pada tahap ini bagian tubuh yang besar mulai hancur dan mencair. Pencernaan, otak, dan paru-paru adalah yang paling awal mengalami pembusukan. Bagian tersebut biasanya sudah tidak bisa diidentifikasi lagi setelah tiga minggu. Sementara otot bisa dimakan oleh bakteri dan makhluk pengurai lainnya. Biasanya setelah beberapa tahun, yang tersisa adalah tulang-belulang. Jika tanah di sekitar bersifat asam, maka tulang akan terurai menjadi bahan kimia dasar.
 Kecepatan penguraian bergantung pada kondisi lingkungan dan temperatur. Lingkungan yang lembap dan hangat membuat penguraian lebih cepat terjadi.
 ## Sejarah
-Dokter dari Yunani, Herofilos (335-250 SM) dan Erasistratos (304-250 SM) adalah beberapa tokoh pertama yang membedah kadaver. Andreas Vesalius (1514-1564) penulis De Humani Corporis Fabrica , berhasil membantah miskonsepsi dengan melakukan bedah kadaver, dianggap bapak anatomi modern. Teks India kuno, Susruta Samhita dari abad kedua BCE, dan Charaka Sashmita juga telah menyebutkan prosedur pembedahan ini.
+Dokter dari Yunani, Herofilos (335-250 SM) dan Erasistratos (304-250 SM) adalah beberapa tokoh pertama yang membedah kadaver. Andreas Vesalius (1514-1564) penulis De Humani Corporis Fabrica, berhasil membantah miskonsepsi dengan melakukan bedah kadaver, dianggap bapak anatomi modern. Teks India kuno, Susruta Samhita dari abad kedua BCE, dan Charaka Sashmita juga telah menyebutkan prosedur pembedahan ini.
 Pada abad ke-18 hingga ke-19 Masehi, biasanya yang dipakai sebagai kadaver adalah mayat kriminal yang baru dieksekusi. Dari abad 16 hingga 1832, melalui undang-undang Anatomy Act yang diperbolehkan untuk dibedah adalah mayat pelaku pembunuhan. Permintaan makin sulit dipenuhi saat angka kriminalitas menurun. Akhirnya sering terjadi pencurian jasad dari kuburan.
 Pengawetan kadaver di masa awal belum dilakukan karena belum diketahui caranya. Namun bagaimanapun pengawetan perlu dilakukan agar mayat bisa digunakan cukup lama untuk bahan ajar. Akhirnya Glutaraldehida ditemukan untuk pengawetan walaupun warna kuning yang tertinggal bisa mengganggu. Kini digunakan formaldehida yang lebih jernih dan tahan lama.
 ## Tes keamanan kendaraan

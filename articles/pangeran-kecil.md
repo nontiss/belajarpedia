@@ -1,11 +1,11 @@
 ---
 title: Pangeran Kecil
 category: Buku tahun 1949
-summary: Le Petit Prince ( Pangeran Kecil ) adalah novel karya Antoine de Saint-Exupéry yang diterbitkan pada tahun 1943.
-tags: buku tahun 1949, pangeran, kecil
+summary: Le Petit Prince (Pangeran Kecil) adalah novel karya Antoine de Saint-Exupéry yang diterbitkan pada tahun 1943.
+tags: pangeran, kecil
 ---
 
-Le Petit Prince ( Pangeran Kecil ) adalah novel karya Antoine de Saint-Exupéry yang diterbitkan pada tahun 1943. Novel dalam Bahasa Prancis ini telah diterjemahkan ke dalam lebih dari 300 bahasa dan dialek, serta terjual lebih dari 140 juta salinan hingga saat ini. Saint-Exupéry sendiri adalah seorang pelopor dunia penerbangan komersial di Eropa, Afrika, dan Amerika Selatan. Sebagai seorang penerbang, ia terlibat sebagai pejuang pembebasan Prancis dalam Perang Dunia II, yang menjadikannya seorang Pahlawan Prancis.
+Le Petit Prince (Pangeran Kecil) adalah novel karya Antoine de Saint-Exupéry yang diterbitkan pada tahun 1943. Novel dalam Bahasa Prancis ini telah diterjemahkan ke dalam lebih dari 300 bahasa dan dialek, serta terjual lebih dari 140 juta salinan hingga saat ini. Saint-Exupéry sendiri adalah seorang pelopor dunia penerbangan komersial di Eropa, Afrika, dan Amerika Selatan. Sebagai seorang penerbang, ia terlibat sebagai pejuang pembebasan Prancis dalam Perang Dunia II, yang menjadikannya seorang Pahlawan Prancis.
 Buku Pangeran Kecil terpilih menjadi Buku Terbaik Abad ke-20 di Prancis. Buku ini diterbitkan pertama kali dalam bahasa aslinya di Indonesia pada tahun 1950 oleh penerbit J.B. Wolters yang menerbitkan bersamaan di Groningen (Belanda) dan Jakarta (Indonesia). Terjemahan dalam Bahasa Indonesia diterbitkan oleh penerbit Pustaka Jaya pada tahun 1979, dan kemudian diterbitkan dalam dua versi berbeda oleh Gramedia (2003 dan 2010).
 Walaupun ditujukan seolah sebagai bacaan anak-anak, Pangeran Kecil memiliki makna filosofis dan idealis tentang kehidupan manusia dan masyarakatnya. Dalam novel ini, Saint-Exupéry menceritakan tentang pertemuan tokoh utamanya, yaitu seorang pilot, dengan dengan seorang pangeran kecil dari luar angkasa, di tengah-tengah Gurun Sahara. Dalam percakapan mereka, sang penulis mengemukakan pandangannya tentang kesalahpahaman yang sering dilakukan oleh manusia dan kebenaran sederhana yang sering dilupakan oleh mereka seiring mereka bertambah dewasa. Sari pati buku ini terangkum dalam kutipan terkenal yang dinyatakan oleh seekor rubah kepada si pangeran kecil: "On ne voit bien qu'avec le cœur, l'essentiel est invisible pour les yeux."
 Kutipan lain yang juga terkenal adalah saat sang rubah mengungkapkan tentang penaklukan.

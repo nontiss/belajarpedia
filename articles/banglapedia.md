@@ -2,7 +2,7 @@
 title: Banglapedia
 category: Buku tahun 2003
 summary: Banglapedia adalah ensiklopedia nasional Bangladesh yang pertama. Ensiklopedia ini tersedia dalam versi buku, CD-ROM dan versi online, dah tersedia dalam dua bahasa, yaitu bahasa Bengali dan Inggris.
-tags: buku tahun 2003, bangladesh, banglapedia
+tags: bangladesh, banglapedia
 ---
 
 Banglapedia adalah ensiklopedia nasional Bangladesh yang pertama. Ensiklopedia ini tersedia dalam versi buku, CD-ROM dan versi online, dah tersedia dalam dua bahasa, yaitu bahasa Bengali dan Inggris. Versi buku terdiri dari sepuluh volume yang masing-masing volumenya berjumlah 500 halaman. Edisi pertama diterbitkan pada Januari 2003 oleh Asiatic Society of Bangladesh, dengan rencana untuk memperbaharuinya setiap dua tahun.

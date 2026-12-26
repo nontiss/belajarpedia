@@ -1,18 +1,18 @@
 ---
 title: Yusnan Solihin
 category: Kelahiran 1966
-summary: Ir. Yusnan Solihin , (lahir di Bandung, Jawa Barat, 28 Agustus 1966), adalah intelektual teknokrat asal Indonesia yang memiliki kemampuan dalam berwirausaha, pemberdayaan masyarakat dan pengembangan energi minyak dan gas.
-tags: kelahiran 1966, tokoh dari bandung, yusnan, solihin
+summary: Ir. Yusnan Solihin, (lahir di Bandung, Jawa Barat, 28 Agustus 1966), adalah intelektual teknokrat asal Indonesia yang memiliki kemampuan dalam berwirausaha, pemberdayaan masyarakat dan pengembangan energi minyak dan gas.
+tags: tokoh dari bandung, yusnan, solihin
 ---
 
-Ir. Yusnan Solihin , (lahir di Bandung, Jawa Barat, 28 Agustus 1966), adalah intelektual teknokrat asal Indonesia yang memiliki kemampuan dalam berwirausaha, pemberdayaan masyarakat dan pengembangan energi minyak dan gas. Beberapa penghargaan baik dalam dan luar negeri pun pernah diraihnya berkaitan dengan pengelolaan migas dan otomotif.
+Ir. Yusnan Solihin, (lahir di Bandung, Jawa Barat, 28 Agustus 1966), adalah intelektual teknokrat asal Indonesia yang memiliki kemampuan dalam berwirausaha, pemberdayaan masyarakat dan pengembangan energi minyak dan gas. Beberapa penghargaan baik dalam dan luar negeri pun pernah diraihnya berkaitan dengan pengelolaan migas dan otomotif.
 ## Pendidikan
 Lulus strata-1 Teknik Mesin di Institut Teknologi Bandung tahun 1991, Yusnan lantas melanjutkan kuliah untuk mempertajam ilmu bisnis di Ekonomi Manajemen Keuangan Universitas Indonesia dan lulus strata-1 pada tahun 1996.
 ## Karier
 ## Sekolah Tinggi Akuntansi Negara
 Yusnan mengawali kariernya sebagai tenaga pengajar pada tahun 1993 di Sekolah Tinggi Akuntansi Negara, Jurang Manggu Jakarta, tepatnya di jurusan BUPLN, mata kuliah penilaian (Appraisal). Sebagai seorang praktisi, sambil menjadi Staf Penilai Aset dan Perusahaan (Appraisal) dari 1992 sampai 1993.
 ## PT. Sucofindo
-Kemudian ia menjabat sebagai Fungsional Verifikator di Surveyor Otomotif Madya) di PT Sucofindo tahun 1993 sampai dengan 1998. Pada awal tahun 1998, Yusnan menjabat sebagai Kepala Bagian Pengujian di SBU Verifikasi dan Pengujian Otomotif. Terhitung dari Januari 2000 ia menjadi Pgs. General Manager di SBU Verifikasi dan Pengujian Otomotif. Kariernya dilanjutkan ke Senior Manager Strategi Bisnis Korporat pada 2002 dan pada tahun 2004 ia menjabat sebagai Vice President di SBU Rekayasa dan Transportasi di PT. Sucofindo. Beberapa sumbangsih Yusnan kepada pengembangan migas di Indonesia adalah menjadi Kepala Manajemen Bersama Proyek Bahan Bakar Minyak Ditjen Migas PT. Sucofindo dan PT. Surveyor Indonesia tahun 2002. Kegiatan lainnya adalah sebagai Steering Committee Manajemen Bersama Proyek Bahan Bakar Minyak pada tahun 2003-2004 yang diselenggarakan oleh Ditjen Migas PT. Sucofindo dan PT. Surveyor Indonesia. Ia juga sering kali diundang untuk menjadi pembicara di beberapa seminar lokat dan nasional pada tahun 1998 – 2001 berkaitan dengan masalah kendaraan bermotor dan system pengujiannya.
+Kemudian ia menjabat sebagai Fungsional Verifikator di Surveyor Otomotif Madya di PT Sucofindo tahun 1993 sampai dengan 1998. Pada awal tahun 1998, Yusnan menjabat sebagai Kepala Bagian Pengujian di SBU Verifikasi dan Pengujian Otomotif. Terhitung dari Januari 2000 ia menjadi Pgs. General Manager di SBU Verifikasi dan Pengujian Otomotif. Kariernya dilanjutkan ke Senior Manager Strategi Bisnis Korporat pada 2002 dan pada tahun 2004 ia menjabat sebagai Vice President di SBU Rekayasa dan Transportasi di PT. Sucofindo. Beberapa sumbangsih Yusnan kepada pengembangan migas di Indonesia adalah menjadi Kepala Manajemen Bersama Proyek Bahan Bakar Minyak Ditjen Migas PT. Sucofindo dan PT. Surveyor Indonesia tahun 2002. Kegiatan lainnya adalah sebagai Steering Committee Manajemen Bersama Proyek Bahan Bakar Minyak pada tahun 2003-2004 yang diselenggarakan oleh Ditjen Migas PT. Sucofindo dan PT. Surveyor Indonesia. Ia juga sering kali diundang untuk menjadi pembicara di beberapa seminar lokat dan nasional pada tahun 1998 – 2001 berkaitan dengan masalah kendaraan bermotor dan system pengujiannya.
 ## PT Bumi Karya Artha dan PT Gerai Terpadu
 Bakat entrepreneur sudah mulai terlihat ketika ia menempati pekerjaan lama dan melanjut ke karier baru sebagai direktur di perusahaan investasi di bidang keuangan dan agrikultur serta konservasi energi PT Bumi Karya Artha pada tahun 2008 dan memperlebar lini bisnis dengan menjadi direktur di perusahaan investasi bidang retail PT Gerai Terpadu.
 ## Organisasi

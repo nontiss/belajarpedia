@@ -1,12 +1,12 @@
 ---
 title: Aon plc
 category: 1982 establishments in Michigan
-summary: Aon plc ( ) is an international professional services firm. It has two divisions: Risk Capital (67% of 2024 revenues), which provides brokerage and consulting services for risk management, insurance and reinsurance, and Human Capital (33% o
-tags: 1982 establishments in michigan, actuarial firms, british brands
+summary: Aon plc is an international professional services firm. It has two divisions: Risk Capital (67% of 2024 revenues), which provides brokerage and consulting services for risk management, insurance and reinsurance, and Human Capital 33% o
+tags: actuarial firms, british brands
 ---
 
-Aon plc ( ) is an international professional services firm. It has two divisions: Risk Capital (67% of 2024 revenues), which provides brokerage and consulting services for risk management, insurance and reinsurance, and Human Capital (33% of 2024 revenues), which provides services related to health insurance, retirement plans, pension plans, and talent advisory. and is ranked 300th on the Fortune 500 and 388th on the Forbes Global 2000.
-Founded in Chicago by Patrick Ryan, Aon was created in 1982 when the Ryan Insurance Group merged with the Combined Insurance Company of America under W. Clement Stone. In 1987, the holding company was renamed Aon, derived from aon , a Gaelic word meaning "one". The company's corporate headquarters is based in Dublin, while its global operations are based in London. It also maintains a major North American operational presence at the Aon Center in Chicago.
+Aon plc is an international professional services firm. It has two divisions: Risk Capital (67% of 2024 revenues), which provides brokerage and consulting services for risk management, insurance and reinsurance, and Human Capital (33% of 2024 revenues), which provides services related to health insurance, retirement plans, pension plans, and talent advisory. and is ranked 300th on the Fortune 500 and 388th on the Forbes Global 2000.
+Founded in Chicago by Patrick Ryan, Aon was created in 1982 when the Ryan Insurance Group merged with the Combined Insurance Company of America under W. Clement Stone. In 1987, the holding company was renamed Aon, derived from aon, a Gaelic word meaning "one". The company's corporate headquarters is based in Dublin, while its global operations are based in London. It also maintains a major North American operational presence at the Aon Center in Chicago.
 ## History
 W. Clement Stone's mother bought a small Detroit insurance agency, and in 1918 brought her son into the business. Mr. Stone sold low-cost, low-benefit accident insurance, underwriting and issuing policies on-site. The next year he founded his own agency, the Combined Registry Co.
 As the Great Depression began, Stone reduced his workforce and improved training. Forced by his son's respiratory illness to winter in the South, Stone moved to Arkansas and Texas. In 1939 he bought American Casualty Insurance Co. of Dallas, Texas. It was consolidated with other purchases as the Combined Insurance Co. of America in 1947. The company continued through the 1950s and 1960s, continuing to sell health and accident policies. In the 1970s, Combined expanded overseas despite being hit hard by the recession.

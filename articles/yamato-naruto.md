@@ -1,11 +1,11 @@
 ---
 title: Yamato (Naruto)
 category: Karakter Naruto
-summary: adalah nama seorang tokoh fiktif dalam serial anime dan manga Naruto . Nama aslinya adalah . Ia merupakan anggota pasukan Anbu.
-tags: karakter naruto, yamato, naruto
+summary: adalah nama seorang tokoh fiktif dalam serial anime dan manga Naruto. Nama aslinya adalah. Ia merupakan anggota pasukan Anbu.
+tags: yamato, naruto
 ---
 
-adalah nama seorang tokoh fiktif dalam serial anime dan manga Naruto . Nama aslinya adalah . Ia merupakan anggota pasukan Anbu. Yamato ditugaskan oleh Tsunade untuk mengawasi Kelompok 7, terutama Sai, seorang anggota baru di kelompok tersebut. Yamato merupakan salah seorang korban eksperimen Orochimaru dan merupakan satu-satunya korban yang selamat.
+adalah nama seorang tokoh fiktif dalam serial anime dan manga Naruto. Nama aslinya adalah. Ia merupakan anggota pasukan Anbu. Yamato ditugaskan oleh Tsunade untuk mengawasi Kelompok 7, terutama Sai, seorang anggota baru di kelompok tersebut. Yamato merupakan salah seorang korban eksperimen Orochimaru dan merupakan satu-satunya korban yang selamat.
 ## Karakteristik
 Tokoh Yamato digambarkan bersifat baik dan mencintai perdamaian. Namun saat marah, ia bisa mengeluarkan muka terornya yang ditakuti Naruto. Yamato memiliki wajah yang mirip dengan Hokage Pertama. Ketika menjalankan misi bersama Tim 7, Yamato dapat membuat sebuah rumah besar dari kayu dan menyebutnya sebagai tempat berkemah, sementara Sakura menyangkalnya dan mengatakan bahwa itu tidak bisa dikatakan berkemah. Dia berbeda dengan Kakashi dalam hal metode pengaturan tim. Dia menggunakan "Pengendalian dengan Teror" dalam menegakkan disiplin. Dia bahkan mengancam akan mengkandangkan timnya jika tidak bisa akur satu sama lain.
 ## Kemampuan

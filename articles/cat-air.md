@@ -2,7 +2,7 @@
 title: Cat air
 category: Media seni rupa
 summary: Cat air atau populer juga dengan sebutan aquarel adalah medium lukisan yang menggunakan pigmen dengan pelarut air dengan sifat transparan. Meskipun medium permukaannya bisa bervariasi, biasanya yang digunakan adalah kertas.
-tags: media seni rupa, teknik lukis
+tags: teknik lukis
 ---
 
 Cat air atau populer juga dengan sebutan aquarel adalah medium lukisan yang menggunakan pigmen dengan pelarut air dengan sifat transparan. Meskipun medium permukaannya bisa bervariasi, biasanya yang digunakan adalah kertas. Selain itu bisa pula papyrus, kulit, kain, kayu, atau kanvas.

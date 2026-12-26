@@ -1,11 +1,11 @@
 ---
 title: Nicole Vaidišová
 category: Petenis Ceko
-summary: Nicole Vaidišová ( ) adalah seorang petenis putri dari Ceko. Vaidišová telah bermain tenis sejak berumur 6 tahun. Ia adalah salah seorang murid Nick Bollettieri dan berkata bahwa sejanta ampuh-nya dalam bermain tenis adalah servisnya.
-tags: petenis ceko, nicole, vaidi
+summary: Nicole Vaidišová adalah seorang petenis putri dari Ceko. Vaidišová telah bermain tenis sejak berumur 6 tahun. Ia adalah salah seorang murid Nick Bollettieri dan berkata bahwa sejanta ampuh-nya dalam bermain tenis adalah servisnya.
+tags: nicole, vaidi
 ---
 
-Nicole Vaidišová ( ) adalah seorang petenis putri dari Ceko. Vaidišová telah bermain tenis sejak berumur 6 tahun. Ia adalah salah seorang murid Nick Bollettieri dan berkata bahwa sejanta ampuh-nya dalam bermain tenis adalah servisnya. Pada 9 Agustus 2006, ia mencapai peringkat ke-9 dan menjadi petenis termuda ke-12 dalam sejarah untuk menduduki peringkat 10 besar pada umur 17 tahun, 3 bulan, dan 2 minggu.
+Nicole Vaidišová adalah seorang petenis putri dari Ceko. Vaidišová telah bermain tenis sejak berumur 6 tahun. Ia adalah salah seorang murid Nick Bollettieri dan berkata bahwa sejanta ampuh-nya dalam bermain tenis adalah servisnya. Pada 9 Agustus 2006, ia mencapai peringkat ke-9 dan menjadi petenis termuda ke-12 dalam sejarah untuk menduduki peringkat 10 besar pada umur 17 tahun, 3 bulan, dan 2 minggu.
 ## Karier
 Vaidišová memulai debutnya dalam tenis profesional pada tahun 2003 dengan mencapai 3 final: memenangi $10K ITF/Plzen-CZE, tanpa kehilangan 1 set pun.
 ## 2004
@@ -36,7 +36,7 @@ Ia kemudian mengikuti turnamen Tier 1 Pacific Life Open. Ia dikalahkan Svetlana 
 ## Singles (6)
 - * memenangi event tersebut sebagai seorang kualifier.
 ## Runner-Up (1)
-- 2005: Istanbul (kalah dari Venus Williams ) 3-6 2-6
+- 2005: Istanbul (kalah dari Venus Williams) 3-6 2-6
 ## Gelar ITF (2)
 ## Tunggal (2)
 A = tidak mengikuti turnamen Q = Babak kualifikasiloss 1 Sirkuit ITF tidak dihitung.

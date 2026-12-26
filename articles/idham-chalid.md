@@ -1,11 +1,11 @@
 ---
 title: Idham Chalid
 category: Tokoh Banjar
-summary: Idham Chalid ( ) adalah seorang negarawan dan ulama Indonesia. Ia merupakan salah satu pendiri Partai Persatuan Pembangunan.
-tags: tokoh banjar, tokoh kalimantan selatan, tokoh dari tanah bumbu, idham, chalid
+summary: Idham Chalid adalah seorang negarawan dan ulama Indonesia. Ia merupakan salah satu pendiri Partai Persatuan Pembangunan.
+tags: tokoh kalimantan selatan, tokoh dari tanah bumbu, idham, chalid
 ---
 
-Idham Chalid ( ) adalah seorang negarawan dan ulama Indonesia. Ia merupakan salah satu pendiri Partai Persatuan Pembangunan. Ia juga pernah menjabat sebagai Wakil Perdana Menteri Indonesia, Ketua Majelis Permusyawaratan Rakyat Republik Indonesia ketiga, dan Ketua Dewan Perwakilan Rakyat Republik Indonesia keenam. Chalid juga dikenal sebagai tokoh besar Nahdlatul Ulama.
+Idham Chalid adalah seorang negarawan dan ulama Indonesia. Ia merupakan salah satu pendiri Partai Persatuan Pembangunan. Ia juga pernah menjabat sebagai Wakil Perdana Menteri Indonesia, Ketua Majelis Permusyawaratan Rakyat Republik Indonesia ketiga, dan Ketua Dewan Perwakilan Rakyat Republik Indonesia keenam. Chalid juga dikenal sebagai tokoh besar Nahdlatul Ulama.
 Ia merupakan salah satu politikus Indonesia yang berpengaruh pada masanya. Selain pernah menjabat sebagai Wakil Perdana Menteri Indonesia pada Kabinet Ali Sastroamidjojo II dan Kabinet Djuanda, Ia juga pernah menjabat sebagai Ketua MPR dan Ketua DPR. Bahkan oleh Presiden Soeharto ia dipercaya menjadi Menteri Kesejahteraan Rakyat, Menteri Sosial Ad Interim dan Ketua DPA.
 Pada tanggal 19 Desember 2016, atas jasa jasanya, Pemerintah Republik Indonesia, mengabadikannya di pecahan uang kertas rupiah baru, pecahan Rp5.000,00.
 ## Latar Belakang
@@ -22,7 +22,7 @@ Idham memulai kariernya di NU dengan aktif di GP Ansor. Tahun 1952 ia diangkat s
 Sepanjang tahun 1952-1955, ia, yang juga duduk dalam Majelis Pertimbangan Politik PBNU, sering mendampingi Rais Am K.H. Abdul Wahab Hasbullah berkeliling ke seluruh cabang NU di Nusantara.
 Dalam Pemilu 1955, NU berhasil meraih peringkat ketiga setelah PNI dan Masyumi. Karena perolehan suara yang cukup besar dalam Pemilu 1955, pada pembentukan kabinet tahun berikutnya, Kabinet Ali Sastroamidjojo II, NU mendapat jatah lima menteri, termasuk satu kursi wakil perdana menteri, yang oleh PBNU diserahkan kepada Idham Chalid. Pada Muktamar NU ke-21 di Medan bulan Desember tahun yang sama, Idham terpilih menjadi ketua umum PBNU. Saat dipercaya menjadi orang nomor satu NU ia masih berusia 34 tahun. Jabatan tersebut dijabatya hingga tahun 1984 dan menjadikannya orang terlama yang menjadi ketua umum PBNU selama 28 tahun.
 Kabinet Ali Sastroamijoyo hanya bertahan setahun, berganti dengan Kabinet Djuanda. Namun Idham Chalid tetap bertahan di posisi wakil perdana menteri sampai Dekret Presiden tahun 1959. Idham kemudian ditarik menjadi anggota Dewan Pertimbangan Agung, dan setahun kemudian menjadi wakil ketua MPRS.
-Pertengahan tahun 1966 Orde Lama tumbang dan tampillah Orde Baru. Namun posisi Idham di pemerintahan tidak ikut tumbang. Dalam Kabinet Ampera I, Kabinet Ampera II dan Kabinet Pembangunan I yang dibentuk Soeharto, ia dipercaya menjabat Menteri Kesejahteraan Rakyat sampai tanggal 28 Oktober 1971 . Kemudian, di akhir tahun 1970 dia juga merangkap jabatan sebagai Menteri Sosial untuk melanjutkan tugas dari mendiang Albert Mangaratua Tambunan yang telah meninggal dunia pada 12 Desember 1970 sampai dengan 11 September 1971.
+Pertengahan tahun 1966 Orde Lama tumbang dan tampillah Orde Baru. Namun posisi Idham di pemerintahan tidak ikut tumbang. Dalam Kabinet Ampera I, Kabinet Ampera II dan Kabinet Pembangunan I yang dibentuk Soeharto, ia dipercaya menjabat Menteri Kesejahteraan Rakyat sampai tanggal 28 Oktober 1971. Kemudian, di akhir tahun 1970 dia juga merangkap jabatan sebagai Menteri Sosial untuk melanjutkan tugas dari mendiang Albert Mangaratua Tambunan yang telah meninggal dunia pada 12 Desember 1970 sampai dengan 11 September 1971.
 Nahdlatul Ulama di bawah kepemimpinan Idham kembali mengulang sukses dalam Pemilu 1971. Namun setelah itu pemerintah melebur seluruh partai menjadi hanya tiga partai: Golkar, PDI, dan PPP dan NU tergabung di dalam PPP.
 Idham Chalid menjabat presiden PPP, yang dijabatnya sampai tahun 1989. Ia juga terpilih menjadi ketua MPR/DPR RI periode 1971-1977. Jabatan terakhir yang diemban Idham Chalid adalah ketua Dewan Pertimbangan Agung sampai tahun 1983.
 Dalam bidang pendidikan, Idham mendirikan Universitas Nahdlatul Ulama/ UNNU (Sekarang Universitas Islam Nusantara) pada 30 November 1950 bersama K.H Subhan Z.E. (Alm.), K.H. Achsien (Alm.), K.H. Habib Utsman Al-Aydarus (Alm.), dan lain-lain dengan K.H.E.Z Muttaqien (Alm.).

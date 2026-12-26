@@ -2,7 +2,7 @@
 title: Data Latihan AI
 category: AI
 summary: Kumpulan teks dan contoh yang dipakai untuk melatih model AI, mirip buku pelajaran untuk mesin.
-tags: data, training, korpus, ai
+tags: data, training, korpus
 ---
 Data latihan adalah bahan belajar untuk model AI. Kalau model adalah muridnya, data latihan adalah buku pelajarannya. Model membaca data itu berulang-ulang sampai bisa menebak pola berikutnya dengan masuk akal.
 

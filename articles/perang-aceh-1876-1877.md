@@ -2,7 +2,7 @@
 title: Perang Aceh (1876-1877)
 category: Perang Aceh
 summary: Perang Aceh (1876-1877) adalah masa setelah meninggalnya Jend. Johannes Ludovicius Jakobus Hubertus Pel pada tahun 1876, ketika Belanda menerapkan strategi bertahan dan menunggu.
-tags: perang aceh, sejarah aceh, perang yang melibatkan belanda, perang
+tags: sejarah aceh, perang yang melibatkan belanda, perang
 ---
 
 Perang Aceh (1876-1877) adalah masa setelah meninggalnya Jend. Johannes Ludovicius Jakobus Hubertus Pel pada tahun 1876, ketika Belanda menerapkan strategi bertahan dan menunggu.

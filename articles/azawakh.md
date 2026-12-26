@@ -2,7 +2,7 @@
 title: Azawakh
 category: FCI breeds
 summary: The Azawakh is a breed of dog from West Africa. With ancient origins, it is raised throughout the Sahelian zone of Mali, Niger, and Burkina Faso. This region includes the Azawagh Valley for which the breed is named.
-tags: fci breeds, sighthounds, tuareg, azawakh
+tags: sighthounds, tuareg, azawakh
 ---
 
 The Azawakh is a breed of dog from West Africa. With ancient origins, it is raised throughout the Sahelian zone of Mali, Niger, and Burkina Faso. This region includes the Azawagh Valley for which the breed is named. While commonly associated with the nomadic Tuareg people, the dogs are also bred and owned by other ethnic groups, such as the Peulh, Bella, and Hausa. The Azawakh is more related to the Sloughi than it is to the Saluki.
@@ -16,7 +16,7 @@ Some conservationists support the idea that in Africa, Azawakhs are still found 
 ## Movement
 The Azawakh's light, supple, lissome gait is a notable breed characteristic, as is an upright double suspension gallop.
 ## Temperament
-Bred by the Tuareg, Fula and various other nomads of the Sahara and sub-Saharan Sahel in the countries of Mali, Niger, Burkina Faso, and southern Algeria, the breed known by the Tuaregs as ”Oska” was used there as a guard dog and to hunt gazelle and hare at speeds up to . The austerity of the Sahel environment has ensured that only the most fit dogs survive and has accentuated the breed's ruggedness and independence. Unlike some other sighthounds, the Azawakh is more of a pack hunter and they bump down the quarry with hindquarters when it has been tired out. In role of a guard dog, if an Azawakh senses danger it will bark to alert the other members of the pack, and they will gather together as a pack under the lead of the alpha dog, then chase off or attack the predator.
+Bred by the Tuareg, Fula and various other nomads of the Sahara and sub-Saharan Sahel in the countries of Mali, Niger, Burkina Faso, and southern Algeria, the breed known by the Tuaregs as ”Oska” was used there as a guard dog and to hunt gazelle and hare at speeds up to. The austerity of the Sahel environment has ensured that only the most fit dogs survive and has accentuated the breed's ruggedness and independence. Unlike some other sighthounds, the Azawakh is more of a pack hunter and they bump down the quarry with hindquarters when it has been tired out. In role of a guard dog, if an Azawakh senses danger it will bark to alert the other members of the pack, and they will gather together as a pack under the lead of the alpha dog, then chase off or attack the predator.
 Unlike other sighthounds, the primary function of the Azawakh in its native land is that of a guard dog. It develops an intense bond with its owner, and tend to be reserved with strangers.
 Azawakh have high energy and tremendous endurance. They are excellent training companions for runners. Many Azawakh dislike rain and cold weather.
 Azawakh are pack oriented and form complex social hierarchies. They have tremendous memories and are able to recognize each other after long periods of separation. They can often be found sleeping on top of each other for warmth and companionship.

@@ -2,7 +2,7 @@
 title: Jindo
 category: Pulau di Korea Selatan
 summary: Jindo adalah sebuah pulau yang terletak di sebelah barat daya Semenanjung Korea. Pulau ini merupakan pulau utama di Kabupaten Jindo, Provinsi Jeolla Selatan dan termasuk salah satu pulau besar Korea Selatan selain Jeju, Ganghwa dan Geoje.
-tags: pulau di korea selatan, geografi korea selatan, jindo
+tags: geografi korea selatan, jindo
 ---
 
 Jindo adalah sebuah pulau yang terletak di sebelah barat daya Semenanjung Korea. Pulau ini merupakan pulau utama di Kabupaten Jindo, Provinsi Jeolla Selatan dan termasuk salah satu pulau besar Korea Selatan selain Jeju, Ganghwa dan Geoje. Masyarakat yang mendiami pulau Jindo memiliki kebudayaan dan tradisi yang unik.
@@ -13,7 +13,7 @@ Sebuah catatan yang dibuat oleh inspektur kerajaan dari provinsi Jeolla pada aba
 Sebagian besar orang buangan adalah anggota kerajaan yang berpendidikan atau bangsawan yang mengapresisasi kesenian. Karena ingin melupakan berbagai masalah yang dihadapi, sebagian besar menuangkan pikiran dalam tulisan dan lukisan. Rakyat asli pun menghibur orang-orang ini dengan nyanyian dan tarian mereka.
 ## Budaya
 ## Yeongdeungsal
-Yeongdeungsal adalah festival yang diselenggarakan berdasarkan fenomena alam yang terjadi setiap tahun di antara Pulau Jindo dengan Pulau Modo di mana selat sepanjang 2,3 km yang membelah kedua pulau akan mengering selama satu jam. Festival ini dinamakan Yeongdeungsal atau Festival Jalur Laut Jindo . Festival ini diramaikan oleh puluhan ribu turis yang akan menyusuri jalur tersebut dan mengumpulkan berbagai jenis makanan laut yang terdampar di jalur itu. Festival ini diramaikan pula dengan tari-tarian dan nyanyian tradisional khas Jindo.
+Yeongdeungsal adalah festival yang diselenggarakan berdasarkan fenomena alam yang terjadi setiap tahun di antara Pulau Jindo dengan Pulau Modo di mana selat sepanjang 2,3 km yang membelah kedua pulau akan mengering selama satu jam. Festival ini dinamakan Yeongdeungsal atau Festival Jalur Laut Jindo. Festival ini diramaikan oleh puluhan ribu turis yang akan menyusuri jalur tersebut dan mengumpulkan berbagai jenis makanan laut yang terdampar di jalur itu. Festival ini diramaikan pula dengan tari-tarian dan nyanyian tradisional khas Jindo.
 ## Ssitgim-gut
 Ssitgim-gut adalah ritual shamanisme yang dilaksanakan oleh masyarakat Jindo. Ritual ini dilakukan untuk menghubungkan alam manusia dengan orang mati. Ssitgim-gut dipercaya dapat mengantarkan jiwa orang yang sudah meninggal menuju surga dan membersihkan semua keinginannya yang masih tersisa di dunia. Ritual ini dipimpin oleh seorang dukun wanita yang dinamakan mudang. Ia akan mengalami kerasukan roh dan menjadi perantara untuk mengutarakan pesan-pesan orang yang sudah meninggal tersebut.
 ## Musik dan lagu daerah

@@ -1,11 +1,11 @@
 ---
 title: Dewan Bahasa dan Pustaka (Malaysia)
 category: Badan pengatur bahasa
-summary: Dewan Bahasa dan Pustaka (Jawi: ), disingkat DBP , adalah badan pemerintah yang bertanggung jawab untuk mengoordinasikan penggunaan bahasa Melayu sebagai bahasa kebangsaan, bahasa resmi, bahasa keilmuan dan sastra di Malaysia.
-tags: badan pengatur bahasa, lembaga pemerintahan malaysia, dewan, bahasa, pustaka
+summary: Dewan Bahasa dan Pustaka (Jawi), disingkat DBP, adalah badan pemerintah yang bertanggung jawab untuk mengoordinasikan penggunaan bahasa Melayu sebagai bahasa kebangsaan, bahasa resmi, bahasa keilmuan dan sastra di Malaysia.
+tags: lembaga pemerintahan malaysia, dewan, bahasa, pustaka
 ---
 
-Dewan Bahasa dan Pustaka (Jawi: ), disingkat DBP , adalah badan pemerintah yang bertanggung jawab untuk mengoordinasikan penggunaan bahasa Melayu sebagai bahasa kebangsaan, bahasa resmi, bahasa keilmuan dan sastra di Malaysia.
+Dewan Bahasa dan Pustaka (Jawi), disingkat DBP, adalah badan pemerintah yang bertanggung jawab untuk mengoordinasikan penggunaan bahasa Melayu sebagai bahasa kebangsaan, bahasa resmi, bahasa keilmuan dan sastra di Malaysia.
 ## Sejarah
 DBP Malaysia didirikan sebagai Balai Pustaka di Johor Bahru pada tanggal 22 Juni 1956, Lembaga ini berada di bawah naungan Kementerian Pendidikan Malaya pada waktu itu.
 Pada Kongres Bahasa dan Persuratan Melayu III (Kongres Sastra dan Bahasa Melayu Ketiga) yang diadakan antara tanggal 16 dan 21 September 1956 di Singapura dan Johor Bahru, Balai Pustaka diubah namanya menjadi Dewan Bahasa dan Pustaka. Royal Prof Ungku Abdul Aziz Ungku Abdul Hamid berperan penting dalam mendirikan lembaga tersebut.

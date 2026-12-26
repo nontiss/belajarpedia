@@ -1,11 +1,11 @@
 ---
 title: Adi Taroepratjeka
 category: Tokoh dari Mojokerto
-summary: Adi Taroepratjeka ( ) adalah salah satu penikmat kopi yang sudah malang melintang didunia kopi Indonesia. Dia juga adalah pemandu acara Coffee Story di Kompas TV.
-tags: tokoh dari mojokerto, taroepratjeka
+summary: Adi Taroepratjeka adalah salah satu penikmat kopi yang sudah malang melintang didunia kopi Indonesia. Dia juga adalah pemandu acara Coffee Story di Kompas TV.
+tags: taroepratjeka
 ---
 
-Adi Taroepratjeka ( ) adalah salah satu penikmat kopi yang sudah malang melintang didunia kopi Indonesia. Dia juga adalah pemandu acara Coffee Story di Kompas TV. Berawal dari kesukaannya pada kopi, kini, sosoknya kian diburu seiring dengan mewabahnya budaya ngopi di Indonesia dan serius menggeluti profesi konsultan kopi dengan lisensi coffee tester berkelas dunia. Dia juga menjadi salah satu juri dalam Indonesia Barista Competition (IBC).
+Adi Taroepratjeka adalah salah satu penikmat kopi yang sudah malang melintang didunia kopi Indonesia. Dia juga adalah pemandu acara Coffee Story di Kompas TV. Berawal dari kesukaannya pada kopi, kini, sosoknya kian diburu seiring dengan mewabahnya budaya ngopi di Indonesia dan serius menggeluti profesi konsultan kopi dengan lisensi coffee tester berkelas dunia. Dia juga menjadi salah satu juri dalam Indonesia Barista Competition (IBC).
 ## Latar Belakang
 Pada 1999, Adi mencoba menghidupkan mimpinya dalam dunia kopi dengan membuka warung kopi di Bandung. Dia namakan Ruang Tengah Ardan. Kebetulan warung kopinya itu mengontrak ruang di Radio Ardan, Bandung. Di Ruang Tengah Ardan itulah Adi mulai belajar dunia espresso. Bermodalkan mesin rumahan, yaitu La Pavoni PL16 dan grinder La Pavoni Jolly, Adi menjelajah espresso. Dia melengkapi pengetahuannya dengan mengulik informasi dari Internet, termasuk bagaimana cara menguji cita rasa kopi (cupping).
 Pada 2005, Adi akhirnya mendapatkan kesempatan berkunjung ke kebun kopi kelolaan Toarco Jaya, di Sulawesi. Ketika Adi diajarkan bagaimana menguji cita rasa oleh Jabir Amin, dia menceritakan keinginannya untuk menekuni cupping lebih baik daripada sebelumnya. Entah kebetulan atau sudah suratan nasib, Jabir segera memperlihatkan faksimili yang diterimanya dari Pusat Penelitian Kopi dan Kakao (Puslitkoka) mengenai informasi pelatihan penguji cita rasa kopi. Sesampainya di Jakarta, dia bersama Mia Laksmi, yang kini menjadi istri, mempersiapkan diri untuk mengikuti pelatihan tersebut. Bersama para perwakilan roaster, eksportir, dinas perkebunan, trader, Adi dan Mia duduk bersama mempelajari soal cupping. Di sanalah dia menyadari bahwa apa yang dia dapatkan dan pelajari di Internet sangat jauh panggang dari api. Bukan soal teori berbeda ketika di lapangan, melainkan termasuk soal pola pikir.

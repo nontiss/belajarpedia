@@ -1,11 +1,11 @@
 ---
 title: Benazir Bhutto
 category: Perdana Menteri Pakistan
-summary: Benazir Bhutto (bahasa Urdu: بینظیر بھٹو) ( ) adalah perempuan pertama yang memimpin sebuah negara Muslim pada masa pasca-kolonial.
-tags: perdana menteri pakistan, aktivis demokrasi, politikus pakistan, benazir, bhutto
+summary: Benazir Bhutto (bahasa Urdu: بینظیر بھٹو) adalah perempuan pertama yang memimpin sebuah negara Muslim pada masa pasca-kolonial.
+tags: aktivis demokrasi, politikus pakistan, benazir, bhutto
 ---
 
-Benazir Bhutto (bahasa Urdu: بینظیر بھٹو) ( ) adalah perempuan pertama yang memimpin sebuah negara Muslim pada masa pasca-kolonial. Bhutto yang karismatis terpilih sebagai Perdana Menteri Pakistan pada 1988, tetapi 20 bulan kemudian ia digulingkan oleh presiden negara itu yang didukung militer, Ghulam Ishaq Khan, yang secara kontroversial menggunakan Amendemen ke-8 untuk membubarkan parlemen dan memaksa diselenggarakannya pemilihan umum. Bhutto terpilih kembali pada 1993 namun tiga tahun kemudian diberhentikan di tengah-tengah berbagai skandal korupsi oleh presiden yang berkuasa waktu itu, Farooq Leghari, yang juga menggunakan kekuasaan pertimbangan khusus yang diberikan oleh Amendemen ke-8
+Benazir Bhutto (bahasa Urdu: بینظیر بھٹو) adalah perempuan pertama yang memimpin sebuah negara Muslim pada masa pasca-kolonial. Bhutto yang karismatis terpilih sebagai Perdana Menteri Pakistan pada 1988, tetapi 20 bulan kemudian ia digulingkan oleh presiden negara itu yang didukung militer, Ghulam Ishaq Khan, yang secara kontroversial menggunakan Amendemen ke-8 untuk membubarkan parlemen dan memaksa diselenggarakannya pemilihan umum. Bhutto terpilih kembali pada 1993 namun tiga tahun kemudian diberhentikan di tengah-tengah berbagai skandal korupsi oleh presiden yang berkuasa waktu itu, Farooq Leghari, yang juga menggunakan kekuasaan pertimbangan khusus yang diberikan oleh Amendemen ke-8
 ## Masa muda
 Benazir Bhutto adalah anak sulung dari Perdana Menteri Pakistan yang digulingkan, Zulfikar Ali Bhutto (yang digantung oleh pemerintah militer Pakistan di bawah keadaan yang luar biasa) dan Begum Nusrat Bhutto, seorang suku Kurdi-Iran. Kakek dari pihak ayahnya adalah Sir Shah Nawaz Bhutto, seorang Sindhi dan tokoh penting dalam gerakan kemerdekaan Pakistan.
 Bhutto belajar di Taman Kanak-kanak Lady Jennings dan kemudian di Convent of Jesus and Mary di Karachi. Setelah dua tahun belajar di Rawalpindi Presentation Convent, ia dikirim ke Jesus and Mary Convent di Murree. Ia lulus ujian O-level (dalam sistem pendidikan Inggris, setara dengan SMA kelas 1). Pada April 1969, ia diterima di Radcliffe College dari Universitas Harvard. Pada Juni 1973, Benazir lulus dari Harvard dengan gelar dalam ilmu politik. Ia juga terpilih sebagai anggota Phi Beta Kappa. Ia kemudian masuk ke Universitas Oxford pada musim gugur 1973 dan lulus dengan gelar magister dalam Filsafat, Politik dan Ekonomi. Ia terpilih menjadi Presiden dari Oxford Union yang bergengsi.

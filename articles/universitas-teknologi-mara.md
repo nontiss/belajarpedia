@@ -1,13 +1,13 @@
 ---
 title: Universitas Teknologi MARA
 category: Perguruan tinggi di Johor
-summary: Universitas Teknologi Mara (bahasa Melayu: Universiti Teknologi Mara ) adalah sebuah universitas di Malaysia. Kampus utamanya terletak di Shah Alam, Selangor, Malaysia.
-tags: perguruan tinggi di johor, perguruan tinggi di selangor, universitas, teknologi
+summary: Universitas Teknologi Mara (bahasa Melayu: Universiti Teknologi Mara) adalah sebuah universitas di Malaysia. Kampus utamanya terletak di Shah Alam, Selangor, Malaysia.
+tags: perguruan tinggi di selangor, universitas, teknologi
 ---
 
-Universitas Teknologi Mara (bahasa Melayu: Universiti Teknologi Mara ) adalah sebuah universitas di Malaysia. Kampus utamanya terletak di Shah Alam, Selangor, Malaysia.
+Universitas Teknologi Mara (bahasa Melayu: Universiti Teknologi Mara) adalah sebuah universitas di Malaysia. Kampus utamanya terletak di Shah Alam, Selangor, Malaysia.
 ## Sejarah
-Universitas Teknologi Mara bermula sebagai Dewan Latehan RIDA yang beroperasi dari tahun 1956 hingga 1965. Dewan Latehan RIDA didirikan dengan tujuan sebagai pusat percobaan yang menawarkan kursus persediaan untuk remaja luar kota aliran Inggris. RIDA merupakan singkatan dari Rural and Industrial Development Authority , dibentuk pada tahun 1950 untuk membantu meningkatkan taraf ekonomi penduduk bumiputera (pribumi di Malaysia).
+Universitas Teknologi Mara bermula sebagai Dewan Latehan RIDA yang beroperasi dari tahun 1956 hingga 1965. Dewan Latehan RIDA didirikan dengan tujuan sebagai pusat percobaan yang menawarkan kursus persediaan untuk remaja luar kota aliran Inggris. RIDA merupakan singkatan dari Rural and Industrial Development Authority, dibentuk pada tahun 1950 untuk membantu meningkatkan taraf ekonomi penduduk bumiputera (pribumi di Malaysia).
 Dewan Latehan RIDA merupakan inspirasi Ketua RIDA pertama, Dato' Onn bin Ja'afar, hasil dari lawatannya ke Sri Lanka pada tahun 1951.
 ## Fakultas
 ## Gugusan Sains dan Teknologi

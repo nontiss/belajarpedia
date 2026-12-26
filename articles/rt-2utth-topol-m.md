@@ -2,7 +2,7 @@
 title: RT-2UTTH Topol M
 category: Peluru kendali balistik
 summary: RT-2UTTH Topol M (NATO:SS-27) adalah peluru kendali balistik antar benua milik Rusia, yang mampu mencapai sasaran sejauh 10,500 km (dengan membawa muatan senjata nuklir seberat 1 ton).
-tags: peluru kendali balistik, peluru kendali rusia, peluru kendali berkemampuan mirv, topol
+tags: peluru kendali rusia, peluru kendali berkemampuan mirv, topol
 ---
 
 RT-2UTTH Topol M (NATO:SS-27) adalah peluru kendali balistik antar benua milik Rusia, yang mampu mencapai sasaran sejauh 10,500 km (dengan membawa muatan senjata nuklir seberat 1 ton).

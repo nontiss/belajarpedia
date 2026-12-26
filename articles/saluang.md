@@ -2,7 +2,7 @@
 title: Saluang
 category: Aerofon
 summary: Saluang adalah alat musik tiup tradisional khas Minangkabau, Sumatera Barat terbuat dari bambu. Alat musik tiup ini terbuat dari bambu tipis atau talang.
-tags: aerofon, alat musik minangkabau, alat musik bambu, saluang
+tags: alat musik minangkabau, alat musik bambu, saluang
 ---
 
 Saluang adalah alat musik tiup tradisional khas Minangkabau, Sumatera Barat terbuat dari bambu. Alat musik tiup ini terbuat dari bambu tipis atau talang.
@@ -18,7 +18,7 @@ Tiap nagari di Minangkabau mengembangkan cara meniup saluang, sehingga masing-ma
 Saluang juga dibawakan dengan nada-nada dan buah lagu sedih yang disebut ratok (ratap) seperti yang Ratok Solok, dari daerah Solok dan Ratok Cupak Ambiak Lado. Irama sedih karena berisi tentang kesulitan hidup yang dialami sehari-hari. Konon, dahulu jika ada yang sedang berduka dilarang mengikuti atau menyaksikan acara musik saluang dengan irama ratok karena bisa membuat mereka makin sedih. Irama ratok dari nagari lain contohnya adalah Ratok Paninggahan, Ratok Koto Tuo, Ratok Kamang, Ratok Taram, Ratok Koto Gadang, Ratok Banda Sapuluah dan sebagainya.
 Saluang diiringi dengan gendang menjadikan musik ini berirama riang hingga disebut sebagai Saluang Dangdut. Sebenarnya saluang dengan iringian gendang ini sudah lama ada seperti yang dibawakan oleh Misramolai, tapi istilah dangdut ini baru muncul belakangan. Saluang dangdut ini karena riang gembira lebih disukai anak-anak muda dibandingkan dengan saluang klasik yang berirama dan berisikan buah dendang sedih. Acara saluang dengan iringan musik modern sering muncul dalam pesta perkawinan di Sumatera Barat.
 ## Aspek Magis Saluang
-Dahulu, kabarnya pemain saluang ini memiliki mantra tersendiri yang berguna untuk menghipnosis penontonnya. Mantra itu dinamakan Pitunang Nabi Daud . Isi dari mantra itu kira-kira: Aku malapehan pituang Nabi Daud, buruang tabang tatagun-tagun, aia mailia tahanti-hanti, takajuik bidodari di dalam sarugo mandanga bunyi saluang ambo, kununlah anak sidang manusia...... dan seterusnya.
+Dahulu, kabarnya pemain saluang ini memiliki mantra tersendiri yang berguna untuk menghipnosis penontonnya. Mantra itu dinamakan Pitunang Nabi Daud. Isi dari mantra itu kira-kira: Aku malapehan pituang Nabi Daud, buruang tabang tatagun-tagun, aia mailia tahanti-hanti, takajuik bidodari di dalam sarugo mandanga bunyi saluang ambo, kununlah anak sidang manusia...... dan seterusnya.
 Saluang sirompak adalah saluang yang digunakan untuk keperluan guna-guna (pelet) yang berasal dari Nagari Taeh Baruah, Kabupaten Limapuluh Kota. Berasal dari kata dasar rompak, yang berarti paksa. Saluang ini memiliki lubang lima buah, sementara saluang biasa hanya empat lubang.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Saluang

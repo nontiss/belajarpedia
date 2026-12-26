@@ -1,11 +1,11 @@
 ---
 title: Al-Hajjaj bin Yusuf
 category: Kelahiran 661
-summary: Al-Hajjaj bin Yusuf ats-Tsaqafi ( ; lahir 661 M/40 H – meninggal 714 M/95 H) adalah penguasa, politikus, dan menteri pertahanan dari kekhilafahan Umayyah. Dia merupakan sosok yang kontroversial dan pelik dalam sejarah awal umat Islam.
-tags: kelahiran 661, kematian 714, umayyah, hajjaj, yusuf
+summary: Al-Hajjaj bin Yusuf ats-Tsaqafi (lahir 661 M/40 H – meninggal 714 M/95 H) adalah penguasa, politikus, dan menteri pertahanan dari kekhilafahan Umayyah. Dia merupakan sosok yang kontroversial dan pelik dalam sejarah awal umat Islam.
+tags: kematian 714, umayyah, hajjaj, yusuf
 ---
 
-Al-Hajjaj bin Yusuf ats-Tsaqafi ( ; lahir 661 M/40 H – meninggal 714 M/95 H) adalah penguasa, politikus, dan menteri pertahanan dari kekhilafahan Umayyah. Dia merupakan sosok yang kontroversial dan pelik dalam sejarah awal umat Islam. Dia dikenal sebagai seorang penguasa yang cerdas tetapi keras dan terkenal paling kejam. Disebutkan dia telah bertanggung jawab atas kematian ribuan jiwa. Namun ia juga dikenal sebagai orang yang menghormati Al-Qur'an dan berjasa dalam perluasan wilayah dinasti Umayyah. Dia meyakinkan Khalifah Abdul Malik bin Marwan untuk menggunakan mata uang khusus bagi dunia Islam. Hal yang memicu perang dengan Kekaisaran Romawi di bawah kekuasaan Yustinianus II. Pasukan Romawi Timur yang dipimpin oleh Leontios secara meyakinkan dapat dikalahkan pada pertempuran Sebastopolis tahun 692. Ia ditemani oleh ulama Muhammad bin Sirin.
+Al-Hajjaj bin Yusuf ats-Tsaqafi (lahir 661 M/40 H – meninggal 714 M/95 H) adalah penguasa, politikus, dan menteri pertahanan dari kekhilafahan Umayyah. Dia merupakan sosok yang kontroversial dan pelik dalam sejarah awal umat Islam. Dia dikenal sebagai seorang penguasa yang cerdas tetapi keras dan terkenal paling kejam. Disebutkan dia telah bertanggung jawab atas kematian ribuan jiwa. Namun ia juga dikenal sebagai orang yang menghormati Al-Qur'an dan berjasa dalam perluasan wilayah dinasti Umayyah. Dia meyakinkan Khalifah Abdul Malik bin Marwan untuk menggunakan mata uang khusus bagi dunia Islam. Hal yang memicu perang dengan Kekaisaran Romawi di bawah kekuasaan Yustinianus II. Pasukan Romawi Timur yang dipimpin oleh Leontios secara meyakinkan dapat dikalahkan pada pertempuran Sebastopolis tahun 692. Ia ditemani oleh ulama Muhammad bin Sirin.
 ## Biografinya dalam catatan ulama
 Nasabnya Abu Muhammad Al-Hajjaj Kulaib bin Yusuf bin al-Hakam bin Abi Aqil bin Mas'ud bin Amir bin Mu'tab bin Malik bin Ka'ab bin Amr bin Saad bin Auf bin Tsaqif bin Munabbih bin Bakr bin Hawazin bin Manshur bin Ikrimah bin Khashafah bin Qais bin Ailan bin Mudhar bin Nizar bin Ma'ad bin Adnan ats-Tsaqafi. Ia menguasai wilayah Irak selama 20 tahun.
 Imam Adz-Dzahabi berkata tentang Al-Hajjaj bin Yusuf ats-Tsaqafi:

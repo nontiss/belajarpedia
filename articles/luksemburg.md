@@ -1,11 +1,11 @@
 ---
 title: Luksemburg
 category: Luksemburg
-summary: Luksemburg , dengan nama resmi Keharyapatihan Luksemburg atau Kadipaten Agung Luksemburg ( , , ), adalah sebuah negara terkurung daratan di Eropa bagian barat laut, berbatasan dengan Prancis (perbatasan panjang 73 km), Jerman (panjang perba
-tags: luksemburg, negara anggota perserikatan bangsa-bangsa, negara terkurung daratan
+summary: Luksemburg, dengan nama resmi Keharyapatihan Luksemburg atau Kadipaten Agung Luksemburg, adalah sebuah negara terkurung daratan di Eropa bagian barat laut, berbatasan dengan Prancis (perbatasan panjang 73 km), Jerman panjang perba
+tags: negara anggota perserikatan bangsa-bangsa, negara terkurung daratan
 ---
 
-Luksemburg , dengan nama resmi Keharyapatihan Luksemburg atau Kadipaten Agung Luksemburg ( , , ), adalah sebuah negara terkurung daratan di Eropa bagian barat laut, berbatasan dengan Prancis (perbatasan panjang 73 km), Jerman (panjang perbatasan 138 km) dan Belgia (panjang perbatasan 148 km). Merupakan negara dengan luas 2.586 kilometer. Sejak 1815, Luksemburg merupakan satu satunya negara di dunia yang masih dipimpin oleh adipati atau haryapatih sebagai kepala negara.
+Luksemburg, dengan nama resmi Keharyapatihan Luksemburg atau Kadipaten Agung Luksemburg, adalah sebuah negara terkurung daratan di Eropa bagian barat laut, berbatasan dengan Prancis (perbatasan panjang 73 km), Jerman (panjang perbatasan 138 km) dan Belgia (panjang perbatasan 148 km). Merupakan negara dengan luas 2.586 kilometer. Sejak 1815, Luksemburg merupakan satu satunya negara di dunia yang masih dipimpin oleh adipati atau haryapatih sebagai kepala negara.
 ## Sejarah
 ## Dari benteng Romawi ke kastil abad pertengahan
 Pada zaman Romawi, dua jalan menyeberang di dataran tinggi di atas sungai Alzette dan Pétrusse, satu dari Arlon ke Trier, dan satu lagi menuju ke Thionville. Sebuah palisade kayu melingkar dibangun di sekitar persimpangan ini, yang dapat memberikan perlindungan kepada para petani di wilayah tersebut jika terjadi bahaya. Tidak jauh dari ini, di tanjung Bock, terdapat benteng Romawi kecil Lucilinburhuc - nama ini kemudian berubah menjadi Lützelburg, dan kemudian menjadi Luksemburg.

@@ -1,11 +1,11 @@
 ---
 title: Kausalya
 category: Tokoh Ramayana
-summary: Kausalya (Sanskerta: कौशल्या , Kauśalyā ), atau yang juga dieja Kosalya , adalah nama seorang tokoh dalam wiracarita Ramayana . Ia dikenal sebagai istri pertama Dasarata raja Kerajaan Kosala yang melahirkan Sri Rama.
-tags: tokoh ramayana, kausalya
+summary: Kausalya (Sanskerta: कौशल्या, Kauśalyā), atau yang juga dieja Kosalya, adalah nama seorang tokoh dalam wiracarita Ramayana. Ia dikenal sebagai istri pertama Dasarata raja Kerajaan Kosala yang melahirkan Sri Rama.
+tags: kausalya
 ---
 
-Kausalya (Sanskerta: कौशल्या , Kauśalyā ), atau yang juga dieja Kosalya , adalah nama seorang tokoh dalam wiracarita Ramayana . Ia dikenal sebagai istri pertama Dasarata raja Kerajaan Kosala yang melahirkan Sri Rama.
+Kausalya (Sanskerta: कौशल्या, Kauśalyā), atau yang juga dieja Kosalya, adalah nama seorang tokoh dalam wiracarita Ramayana. Ia dikenal sebagai istri pertama Dasarata raja Kerajaan Kosala yang melahirkan Sri Rama.
 Ditinjau dari namanya, Kausalya merupakan putri yang berasal dari Kerajaan Kosala. Dalam kesusastraan Hindu memang sering dijumpai adanya nama seorang putri yang merujuk kepada negeri asal-usulnya. Misalnya, Gandari dari Kerajaan Gandhara atau Pancali dari Kerajaan Pancala.
 ## Kausalya yang lain
 Selain Kausalya permaisuri Dasarata, dalam mitologi Hindu terdapat pula beberapa tokoh lain yang juga bernama sama. Mereka adalah:
@@ -13,7 +13,7 @@ Selain Kausalya permaisuri Dasarata, dalam mitologi Hindu terdapat pula beberapa
 - Kausalya istri Puru, ibu dari Janamejaya
 - Kausalya istri Janaka dari Mithila
 ## Versi pewayangan
-Dalam pewayangan yang berkembang di Jawa, Kausalya disebut dengan nama Sukasalya , putri dari Banaputra raja Kerajaan Ayodya. Selain itu, ia juga dikenal dengan nama Raguwati .
+Dalam pewayangan yang berkembang di Jawa, Kausalya disebut dengan nama Sukasalya, putri dari Banaputra raja Kerajaan Ayodya. Selain itu, ia juga dikenal dengan nama Raguwati.
 Semasa muda Sukasalya pernah menderita sakit lumpuh. Banaputra pun mengumumkan akan menikahkan Sukasalya kepada siapa saja yang mampu mengobati penyakit putrinya itu. Ternyata yang berhasil mengobati Sukasalya justru adik Banaputra sendiri yang bernama Resi Rawatmaja. Akibatnya, terjadilah perkawinan antara paman dan keponakan.
 Pada suatu hari Kerajaan Ayodya diserang oleh Rahwana raja raksasa dari Kerajaan Alengka. Banaputra tewas dalam pertempuran itu. Rawatmaja juga terluka parah. Ia sempat menyuruh Sukasalya untuk berlindung kepada Dasarata sebelum akhirnya meninggal pula.
 Sahabat Rawatmaja yang berwujud burung bernama Sampati juga dikalahkan oleh Rahwana. Seluruh bulunya rontok terkena senjata Rahwana. Ia kemudian memberikan sehelai bulunya yang berserakan di tanah kepada Sukasalya sebagai pusaka. Dengan membawa sehelai bulu Sampati, Sukasalya mampu berlari lebih cepat untuk menghindari kejaran Rahwana.

@@ -2,7 +2,7 @@
 title: Aceh
 category: Panduan perjalanan
 summary: Aceh adalah salah satu provinsi yang ada di Indonesia, berlokasi di bagian utara Sumatera. Aceh ini memiliki populasi sebesar 4,2 juta orang.
-tags: 
+tags:
 ---
 
 Aceh adalah salah satu provinsi yang ada di Indonesia, berlokasi di bagian utara Sumatera. Aceh ini memiliki populasi sebesar 4,2 juta orang.
@@ -11,7 +11,7 @@ Kota-kota utamanya meliputi: Banda Aceh (ibu kota Aceh), Lhokseumawe, Meulaboh, 
 ## Kota
 - - Ibu kota wilayah tersebut
 - - Kota industri
-- - Kota paling selatan, tempat jalan bertemu .
+- - Kota paling selatan, tempat jalan bertemu.
 - - Kota pegunungan di tepi Danau Laut Tawar, terkenal dengan ikannya.
 - - Ini merupakan titik paling barat Indonesia dan tempat liburan pantai favorit di Aceh dengan beberapa lokasi menyelam terbaik di Indonesia.
 - - Kota paling ujung barat daya Aceh, dengan panaroma tempat wisata alam yang indah.

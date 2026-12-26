@@ -1,11 +1,11 @@
 ---
 title: Damayanti
 category: Tokoh Mahabharata
-summary: Damayanti adalah seorang tokoh dalam mitologi Hindu. Ia merupakan putri Raja Bima dari kerajaan Widarbha. Ia menjadi istri raja Nala dari kerajaan Nishadha dan kisah mereka ditemukan dalam kitab Mahabharata .
-tags: tokoh mahabharata, tokoh dalam mitologi hindu, damayanti
+summary: Damayanti adalah seorang tokoh dalam mitologi Hindu. Ia merupakan putri Raja Bima dari kerajaan Widarbha. Ia menjadi istri raja Nala dari kerajaan Nishadha dan kisah mereka ditemukan dalam kitab Mahabharata.
+tags: tokoh dalam mitologi hindu, damayanti
 ---
 
-Damayanti adalah seorang tokoh dalam mitologi Hindu. Ia merupakan putri Raja Bima dari kerajaan Widarbha. Ia menjadi istri raja Nala dari kerajaan Nishadha dan kisah mereka ditemukan dalam kitab Mahabharata .
+Damayanti adalah seorang tokoh dalam mitologi Hindu. Ia merupakan putri Raja Bima dari kerajaan Widarbha. Ia menjadi istri raja Nala dari kerajaan Nishadha dan kisah mereka ditemukan dalam kitab Mahabharata.
 ## Riwayat
 Damayanti jatuh cinta pada Nala ketika ia mendengar cerita mengenai kebajikan dan kemuliaan hati Nala dengan perantara seekor angsa. Ketika masa yang baik sudah tiba bagi Damayanti untuk memilih suaminya dalam sebuah sayembara, berbagai raja dan pangeran datang untuk melamarnya, termasuk Nala. Dewa Indra, Agni, Baruna dan Yama turut hadir. Nala bertemu dengan para dewa di sana, dan para dewa menyuruh Nala untuk memberi tahu Damayanti agar puteri itu memilih salah satu dewa sebagai suami mereka. Damayanti masih menghormati para dewa, tetapi ia tidak mau memilih salah satu dewa sebagai suaminya. Ia dengan tegas memilih Nala sebagai suaminya, meskipun kelak Nala terjerumus untuk melakukan perjudian.
 Kemudian para dewa menyamar sebagai Nala. Untuk mengetahui Nala yang sebenarnya, Damayanti mengamati mereka satu per satu. Akhirnya Damayanti berhasil menemukan Nala yang asli, lalu menikahinya. Sementara itu, iblis Kali yang merasa terlambat menghadiri sayembara langsung menemui para dewa. Para dewa memberi tahu bahwa Damayanti telah memilih Nala sebagai suaminya dan para dewa juga memberi tahu bagaimana cara Damayanti sehingga ia mampu melewati ujian yang diberikan oleh para dewa. Setelah mendengar cerita para dewa, Kali menjadi marah. Ia bersumpah akan menjadi penyebab keruntuhan Nala dengan cara menjerumuskannya ke jalan yang menyimpang dari dharma (kebenaran). Ia menunggu selama dua belas tahun untuk melakukan pembalasan.

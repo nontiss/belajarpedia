@@ -1,11 +1,11 @@
 ---
 title: Zhou Yu
 category: Kelahiran 175
-summary: Zhou Yu (Hanzi: 周瑜, 175-210M) nama kehormatan Gongjin ( ) adalah penasihat militer Tiongkok yang pertama dan terpenting dari Wu di Zaman Tiga Negara. Ia bernama lengkap Zhou Gong Jin, ia adalah anak seorang bangsawan dari daerah Lujiang.
-tags: kelahiran 175, kematian 210, tokoh zaman tiga negara
+summary: Zhou Yu (Hanzi: 周瑜, 175-210M) nama kehormatan Gongjin adalah penasihat militer Tiongkok yang pertama dan terpenting dari Wu di Zaman Tiga Negara. Ia bernama lengkap Zhou Gong Jin, ia adalah anak seorang bangsawan dari daerah Lujiang.
+tags: kematian 210, tokoh zaman tiga negara
 ---
 
-Zhou Yu (Hanzi: 周瑜, 175-210M) nama kehormatan Gongjin ( ) adalah penasihat militer Tiongkok yang pertama dan terpenting dari Wu di Zaman Tiga Negara. Ia bernama lengkap Zhou Gong Jin, ia adalah anak seorang bangsawan dari daerah Lujiang. Di dalam Kisah Tiga Negara, ia dideskripsikan sebagai seseorang yang tampan yang cakap dalam hal kemiliteran dan kebangsaan.
+Zhou Yu (Hanzi: 周瑜, 175-210M) nama kehormatan Gongjin adalah penasihat militer Tiongkok yang pertama dan terpenting dari Wu di Zaman Tiga Negara. Ia bernama lengkap Zhou Gong Jin, ia adalah anak seorang bangsawan dari daerah Lujiang. Di dalam Kisah Tiga Negara, ia dideskripsikan sebagai seseorang yang tampan yang cakap dalam hal kemiliteran dan kebangsaan.
 ## Pengabdian kepada keluarga Sun
 Saat Sun Jian berkuasa di wilayah Changsha, ia bertemu dengan Sun Ce, anak pertama dari Sun Jian. Mereka belajar bersama dan bersahabat karib hingga akhirnya bersumpah-saudara. Setelah itu karena paman Zhou Yu, Zhou Shang diangkat menjadi Gubernur Danyang, Zhou Yu pindah ke sana dan mengabdi kepada Yuan Shu.
 Sun Ce yang menggantikan ayahnya yang meninggal ketika ia berumur 17 tahun (Sun Jian meninggal tahun 192), mulai menunjukkan kebolehannya pada tahun 194. Ia meminjam 3000 prajurit dari Yuan Shu dengan jaminan cap kekaisaran warisan ayahnya (Sun Jian menemukannya saat berada di Luo Yang, setelah peperangan di Gerbang Hulao), kemudian menuju ke daerah Wu. Zhou Yu, yang mendengar berita ini, langsung saja bergabung dengan Sun Ce sebagai ahli strategi dan membantunya mengalahkan Liu Yong, Yan Baihu, dan Wang Lang sehingga berhasil merebut kota Mo Ling (selanjutnya diganti menjadi Jian Ye oleh Sun Ce), Wu, dan Hui Ji serta mendapatkan Jenderal baru yang sangat berkualitas yaitu Taishi Ci, semua dituntaskan hanya dalam waktu yang sangat singkat. Atas keberhasilan ini Sun Ce mendapat julukan "Penguasa Muda" dan Zhou Yu mendapat julukan "Zhou si Pemuda Ganteng".

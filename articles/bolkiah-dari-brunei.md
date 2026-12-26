@@ -1,12 +1,12 @@
 ---
 title: Bolkiah dari Brunei
 category: Sultan Brunei
-summary: Bolkiah (Jawi: بلقیة; meninggal 1524), juga dikenal sebagai Nakhoda Ragam , adalah sultan keenam Brunei . Ia naik takhta setelah ayahnya, Sultan Sulaiman turun takhta, dan memerintah Brunei dari tahun 1485 hingga 1524.
-tags: sultan brunei, kematian 1524, bolkiah, brunei
+summary: Bolkiah (Jawi: بلقیة; meninggal 1524), juga dikenal sebagai Nakhoda Ragam, adalah sultan keenam Brunei. Ia naik takhta setelah ayahnya, Sultan Sulaiman turun takhta, dan memerintah Brunei dari tahun 1485 hingga 1524.
+tags: kematian 1524, bolkiah, brunei
 ---
 
-Bolkiah (Jawi: بلقیة; meninggal 1524), juga dikenal sebagai Nakhoda Ragam , adalah sultan keenam Brunei . Ia naik takhta setelah ayahnya, Sultan Sulaiman turun takhta, dan memerintah Brunei dari tahun 1485 hingga 1524. Pemerintahannya menandai Zaman Keemasan Brunei. Hal ini didasarkan pada wilayah kekuasaannya yang meliputi seluruh Borneo (Kalimantan) dan Filipina bagian selatan.
-Orang-orang Spanyol menyebutnya sebagai Sultan Salan dalam Kodeks Boxer, manuskrip Spanyol abad ke-16. Bolkiah disebutkan dalam , sebuah tablet batu Brunei abad ke-19 yang menggambarkan silsilah Sultan Brunei. Ia juga disebutkan dalam Silsilah Raja-Raja Berunai, sebuah manuskrip abad ke-19 yang juga menggambarkan silsilah yang sama.
+Bolkiah (Jawi: بلقیة; meninggal 1524), juga dikenal sebagai Nakhoda Ragam, adalah sultan keenam Brunei. Ia naik takhta setelah ayahnya, Sultan Sulaiman turun takhta, dan memerintah Brunei dari tahun 1485 hingga 1524. Pemerintahannya menandai Zaman Keemasan Brunei. Hal ini didasarkan pada wilayah kekuasaannya yang meliputi seluruh Borneo (Kalimantan) dan Filipina bagian selatan.
+Orang-orang Spanyol menyebutnya sebagai Sultan Salan dalam Kodeks Boxer, manuskrip Spanyol abad ke-16. Bolkiah disebutkan dalam, sebuah tablet batu Brunei abad ke-19 yang menggambarkan silsilah Sultan Brunei. Ia juga disebutkan dalam Silsilah Raja-Raja Berunai, sebuah manuskrip abad ke-19 yang juga menggambarkan silsilah yang sama.
 Sultan Bolkiah termasuk sultan pertama yang menggunakan meriam, sebab sultan telah membayar empat puluh orang pandai besi Jawa untuk mengajarkan cara mengecor logam di Brunei, memungkinkan penemuan meriam cor sebagai awal dari pengenalan teknologi meriam ke Brunei.
 ## Gelar
 Bolkiah dikenal dalam tradisi Borneo dan Melayu dengan gelar (Melayu, yang berarti "Nakhoda yang Bersenandung"). Namun, gelar tersebut disinyalir juga diberikan kepada Sultan Brunei lainnya dan tokoh-tokoh lain di Kepulauan Melayu.

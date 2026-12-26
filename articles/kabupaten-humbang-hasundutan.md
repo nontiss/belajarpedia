@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Humbang Hasundutan
 category: Kabupaten Humbang Hasundutan
-summary: Kabupaten Humbang Hasundutan (diakronimkan sebagai Humbahas ) (Surat Batak: ) adalah sebuah Kabupaten di Provinsi Sumatera Utara, Indonesia. Dibentuk pada 28 Juli 2003, kabupaten ini mempunyai luas sebesar 2.351,51 km2.
-tags: kabupaten humbang hasundutan, kabupaten di sumatera utara, kabupaten, humbang, hasundutan
+summary: Kabupaten Humbang Hasundutan (diakronimkan sebagai Humbahas) (Surat Batak) adalah sebuah Kabupaten di Provinsi Sumatera Utara, Indonesia. Dibentuk pada 28 Juli 2003, kabupaten ini mempunyai luas sebesar 2.351,51 km2.
+tags: kabupaten di sumatera utara, kabupaten, humbang, hasundutan
 ---
 
-Kabupaten Humbang Hasundutan (diakronimkan sebagai Humbahas ) (Surat Batak: ) adalah sebuah Kabupaten di Provinsi Sumatera Utara, Indonesia. Dibentuk pada 28 Juli 2003, kabupaten ini mempunyai luas sebesar 2.351,51 km2. Ibu kota nya adalah Kecamatan Dolok Sanggul. Kondisi fisik kabupaten ini berada pada ketinggian 330–2.075 meter dpl.
+Kabupaten Humbang Hasundutan (diakronimkan sebagai Humbahas) (Surat Batak) adalah sebuah Kabupaten di Provinsi Sumatera Utara, Indonesia. Dibentuk pada 28 Juli 2003, kabupaten ini mempunyai luas sebesar 2.351,51 km2. Ibu kota nya adalah Kecamatan Dolok Sanggul. Kondisi fisik kabupaten ini berada pada ketinggian 330–2.075 meter dpl.
 Menurut data per semester kedua tahun 2025, penduduk Kabupaten Humbang Hasundutan berjumlah 212.893 jiwa. Motto daerah kabupaten ini adalah "bona pasogit nauli", yang dalam bahasa Batak Toba berarti kampung halaman kita yang indah. Kabupaten Humbang Hasundutan dipimpin oleh Bupati Oloan Paniaran Nababan dan Wakil Bupati Junita Rebeka Marbun.
 ## Geografi
 Kabupaten Humbang Hasundutan merupakan salah satu kabupaten di wilayah Provinsi Sumatera Utara. Kabupaten ini mempunyai luas wilayah sebesar 251.765,93 ha yang terbagi ke dalam 10 kecamatan. Secara geografis, kabupaten ini terletak antara 2°13'–2°28' Lintang Utara dan 98°10'–98°57' Bujur Timur.

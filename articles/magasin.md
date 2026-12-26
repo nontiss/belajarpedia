@@ -2,13 +2,13 @@
 title: Magasin
 category: Senjata api
 summary: Magasin atau lopak adalah alat penyimpanan dan pengisian amunisi yang menyatu atau dipasang pada senjata api. Magasin bisa tersepadu dengan sebuah senjata api atau dapat dicopot.
-tags: senjata api, komponen senjata api, amunisi, magasin
+tags: komponen senjata api, amunisi, magasin
 ---
 
 Magasin atau lopak adalah alat penyimpanan dan pengisian amunisi yang menyatu atau dipasang pada senjata api. Magasin bisa tersepadu dengan sebuah senjata api atau dapat dicopot. Fungsi dari magasin adalah mendorong peluru dari dalam magasin masuk ke dalam senjata api secara otomatis ataupun secara tangan, tergantung dengan jenis senjata api. Magasin sering disamakan dengan sebuah klip, tetapi klip ini sebenarnya tidak sama dengan magasin. Amunisi sabuk/rantai yang digunakan oleh senapan mesin bukanlah merupakan magasin, karena cara kerjanya tidak mengambil amunisi dari kontainer tertutup layaknya magasin.
 ## Jenis
 ## Boks
-Magasin boks adalah magasin paling populer untuk pistol dan senapan modern. Peluru di dalam magasin ini ditumpuk dalam sebuah kolom paralel. Peluru ini kemudian didorong ke atas dengan menggunakan pegas. Magasin boks dapat menyatu di dalam senjata api (internal atau fixed ), atau terpisah (eksternal atau detachable ).
+Magasin boks adalah magasin paling populer untuk pistol dan senapan modern. Peluru di dalam magasin ini ditumpuk dalam sebuah kolom paralel. Peluru ini kemudian didorong ke atas dengan menggunakan pegas. Magasin boks dapat menyatu di dalam senjata api (internal atau fixed), atau terpisah (eksternal atau detachable).
 - Magasin boks internal menyatu dengan senjata dan sulit untuk dibongkar. Magasin seperti ini sering ditemukan pada senapan sebelum Perang Dunia II, dan senapan berburu modern. Magasin ini biasanya diisi dengan menggunakan klip, yang dapat mengisi banyak peluru sekaligus.
 - Magasin boks eksternal adalah magasin yang berdiri sendiri, dan diisi atau dikosongkan ketika sedang dilepas dari senjata api. Ketika peluru di dalam magasin ini habis, magasin ini dapat dilepas dan diganti dengan magasin yang terisi penuh. Ini mempercepat pengisian senjata api. Dan pada situasi tertentu, dua magasin boks dapat di selotip dan ditempelkan jadi satu untuk semakin mempercepat pengisian peluru, tetapi magasin senapan modern G36 dan SIG 550 memiliki alat khusus untuk menempelkan dua magasin.
 ## Gasket

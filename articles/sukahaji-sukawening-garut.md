@@ -34,7 +34,7 @@ c.
 d.
 B. Data Dasar Keluarga (Demografi)
 1. Jumlah Penduduk KK dengan jumlah jiwa:
-2. Tingkat Kesejahteraan Masyarakat: ( dalam KK/jiwa )
+2. Tingkat Kesejahteraan Masyarakat: (dalam KK/jiwa)
 3. Tingkat Pendidikan
 4. Mata Pencaharian
 Karena Desa Sukahaji merupakan Desa Pertanian, maka sebagian besar penduduknya bermata pencaharian sebagai petani

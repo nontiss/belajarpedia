@@ -1,8 +1,8 @@
 ---
 title: Sahil
 category: Afrika
-summary: Sahil (dari bahasa Arab ساحل sahil untuk 'pesisir' atau 'perbatasan'), dalam bahasa Inggris ditulis Sahel ', ialah zona perbatasan di Afrika antara Sahara ke utara dan daerah yang lebih subur di selatan, Sabana Sudan (jangan keliru dengan n
-tags: afrika, sahil
+summary: Sahil (dari bahasa Arab ساحل sahil untuk 'pesisir' atau 'perbatasan'), dalam bahasa Inggris ditulis Sahel ', ialah zona perbatasan di Afrika antara Sahara ke utara dan daerah yang lebih subur di selatan, Sabana Sudan jangan keliru dengan n
+tags: sahil
 ---
 
 Sahil (dari bahasa Arab ساحل sahil untuk 'pesisir' atau 'perbatasan'), dalam bahasa Inggris ditulis Sahel ', ialah zona perbatasan di Afrika antara Sahara ke utara dan daerah yang lebih subur di selatan, Sabana Sudan (jangan keliru dengan negara dengan nama yang sama, Sudan).
@@ -11,7 +11,7 @@ Pertama kali istilah ini digunakan sebagai istilah fitogeografi, merujuk kepada 
 ## Geografi
 Sahel terutama sabana dan terbentang dari Samudra Atlantik ke Tanduk Afrika, mengubah padang rumput semi kering ke sabana yang berduri. Atas sejarah Afrika daerah ini telah menjadi tempat tinggal beberapa kerajaan lanjutan yang mendapatkan keuntungan dari perdagangan melintasi gurun. Secara berkelompok negara itu dikenal sebagai Kerajaan-kerajaan Sahel.
 Negara yang memiliki Sahel kini termasuk Senegal, Mauritania, Mali, Burkina Faso, Niger, Nigeria, Chad, Sudan, Ethiopia, Eritrea, Jibuti, dan Somalia.
-Peta daerah ini dapat dilihat di sini .
+Peta daerah ini dapat dilihat di sini.
 ## Lingkungan
 Sekitar 12.500 tahun yang lalu, Sahel merupakan bagian dari Gurun Sahara, dan ditutupi bukit berpasir yang telah membentuk bentang darat yang kini kita lihat. Sahel menerima 150–500 mm (6–20 in) curah hujan tiap tahun, terutama di musim muson. Curah hujan dicirikan dengan perubahan tahun ke tahun dan dasawarsa ke dasawarsa. Dua faktor terbesar yang menentukan produktivitas tanah di Sahel ialah air dan bahan gizi mikro, kebanyakan nitrogen dan fosfat.
 Ada hubungan kuat antara curah hujan di Sahel dan aktivitas siklon tropis hebat di Atlantik.

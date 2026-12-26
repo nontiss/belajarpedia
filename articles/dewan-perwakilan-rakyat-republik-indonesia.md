@@ -1,11 +1,11 @@
 ---
 title: Dewan Perwakilan Rakyat Republik Indonesia
 category: Dewan Perwakilan Rakyat Republik Indonesia
-summary: Dewan Perwakilan Rakyat Republik Indonesia ( DPR RI ), umumnya disebut Dewan Perwakilan Rakyat ( DPR ), adalah salah satu lembaga tinggi negara dalam sistem ketatanegaraan Indonesia yang berupa lembaga perwakilan rakyat.
-tags: dewan perwakilan rakyat republik indonesia, parlemen indonesia, dewan, perwakilan, rakyat
+summary: Dewan Perwakilan Rakyat Republik Indonesia (DPR RI), umumnya disebut Dewan Perwakilan Rakyat (DPR), adalah salah satu lembaga tinggi negara dalam sistem ketatanegaraan Indonesia yang berupa lembaga perwakilan rakyat.
+tags: parlemen indonesia, dewan, perwakilan, rakyat
 ---
 
-Dewan Perwakilan Rakyat Republik Indonesia ( DPR RI ), umumnya disebut Dewan Perwakilan Rakyat ( DPR ), adalah salah satu lembaga tinggi negara dalam sistem ketatanegaraan Indonesia yang berupa lembaga perwakilan rakyat. DPR terdiri atas anggota partai politik yang dipilih melalui pemilihan umum setiap lima tahun. Bersama dengan Dewan Perwakilan Daerah, keduanya membentuk Majelis Permusyawaratan Rakyat.
+Dewan Perwakilan Rakyat Republik Indonesia (DPR RI), umumnya disebut Dewan Perwakilan Rakyat (DPR), adalah salah satu lembaga tinggi negara dalam sistem ketatanegaraan Indonesia yang berupa lembaga perwakilan rakyat. DPR terdiri atas anggota partai politik yang dipilih melalui pemilihan umum setiap lima tahun. Bersama dengan Dewan Perwakilan Daerah, keduanya membentuk Majelis Permusyawaratan Rakyat.
 Sejak pemilihan umum 2024, terdapat 580 anggota DPR yang mewakili 84 daerah pemilihan nasional di Indonesia; bertambah 5 kursi dibanding pemilihan umum 2019 sebelumnya.
 ## Sejarah
 ## Masa awal kemerdekaan (1945–1949)

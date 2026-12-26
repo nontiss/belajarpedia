@@ -2,7 +2,7 @@
 title: Waduk Wadaslintang
 category: Tempat wisata di Kabupaten Kebumen
 summary: Waduk Wadaslintang adalah sebuah waduk yang terletak di Wadaslintang, Wonosobo, Jawa Tengah, Indonesia. Waduk Wadaslintang terletak di bagian selatan Wadaslintang, berbatasan dengan Padureso, Kebumen.
-tags: tempat wisata di kabupaten kebumen, wadaslintang  wonosobo, waduk di indonesia, waduk, wadaslintang
+tags: wadaslintang wonosobo, waduk di indonesia, waduk, wadaslintang
 ---
 
 Waduk Wadaslintang adalah sebuah waduk yang terletak di Wadaslintang, Wonosobo, Jawa Tengah, Indonesia. Waduk Wadaslintang terletak di bagian selatan Wadaslintang, berbatasan dengan Padureso, Kebumen. Waduk Wadaslintang berjarak 46 kilometer dari pusat kota Wonosobo. Waduk ini menampung air dari Sungai Medono dan sejumlah anak sungainya, seperti Sungai Lancar, Sungai Waturangkang, Sungai Somagede, dan Sungai Tritis. Hingga tahun 2006, bendungan dari waduk ini adalah bendungan dengan inti basah tertinggi di dunia.

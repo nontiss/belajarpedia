@@ -2,7 +2,7 @@
 title: Kabupaten Way Kanan
 category: Kabupaten Way Kanan
 summary: Kabupaten Way Kanan adalah sebuah wilayah kabupaten yang terletak di provinsi Lampung, Indonesia. Kabupaten Way Kanan merupakan salah satu pemekaran dari Kabupaten Lampung Utara. Ibu kota Way Kanan terletak di kecamatan Blambangan Umpu.
-tags: kabupaten way kanan, kabupaten di lampung, kabupaten di indonesia, kabupaten, kanan
+tags: kabupaten di lampung, kabupaten di indonesia, kabupaten, kanan
 ---
 
 Kabupaten Way Kanan adalah sebuah wilayah kabupaten yang terletak di provinsi Lampung, Indonesia. Kabupaten Way Kanan merupakan salah satu pemekaran dari Kabupaten Lampung Utara. Ibu kota Way Kanan terletak di kecamatan Blambangan Umpu. Kabupaten Way Kanan berbatasan langsung dengan tiga kabupaten di Provinsi Sumatera Selatan, yakni Kabupaten Ogan Komering Ulu Timur, Kabupaten Ogan Komering Ulu Selatan, dan Kabupaten Ogan Komering Ilir. Pada pertengahan 2026, jumlah penduduk kabupaten ini sebanyak 502.194 jiwa.

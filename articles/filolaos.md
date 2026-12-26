@@ -2,7 +2,7 @@
 title: Filolaos
 category: Filsafat Barat
 summary: Filolaos adalah seorang filsuf yang termasuk ke dalam Mazhab Phytagoras. Selain sebagai filsuf, ia juga dikenal sebagai dokter dan juga penulis. Ia adalah filsuf pertama dari Mazhab Phytagoras yang mengeluarkan karya tertulis.
-tags: filsafat barat, filsuf yunani, filsafat, filolaos
+tags: filsuf yunani, filsafat, filolaos
 ---
 
 Filolaos adalah seorang filsuf yang termasuk ke dalam Mazhab Phytagoras. Selain sebagai filsuf, ia juga dikenal sebagai dokter dan juga penulis. Ia adalah filsuf pertama dari Mazhab Phytagoras yang mengeluarkan karya tertulis.

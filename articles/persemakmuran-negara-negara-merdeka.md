@@ -1,11 +1,11 @@
 ---
 title: Persemakmuran Negara-Negara Merdeka
 category: Organisasi internasional
-summary: Persemakmuran Negara-Negara Merdeka atau disingkat PNM ( , Sodruzhestvo Nezavisimykh Gosudarstv ; disingkat CHГ, SNG ) atau CIS (bahasa Inggris: Commonwealth of Independent States ) merupakan organisasi regional beranggotakan negara-negara
-tags: organisasi internasional, pengamat majelis umum perserikatan bangsa-bangsa, persemakmuran, negara
+summary: Persemakmuran Negara-Negara Merdeka atau disingkat PNM (Sodruzhestvo Nezavisimykh Gosudarstv, disingkat CHГ, SNG) atau CIS (bahasa Inggris: Commonwealth of Independent States) merupakan organisasi regional beranggotakan negara-negara
+tags: pengamat majelis umum perserikatan bangsa-bangsa, persemakmuran, negara
 ---
 
-Persemakmuran Negara-Negara Merdeka atau disingkat PNM ( , Sodruzhestvo Nezavisimykh Gosudarstv ; disingkat CHГ, SNG ) atau CIS (bahasa Inggris: Commonwealth of Independent States ) merupakan organisasi regional beranggotakan negara-negara bekas Uni Soviet yang dibentuk saat pembubaran Uni Soviet. CIS mendorong kerjasama dalam urusan ekonomi, politik dan militer dan memiliki kekuatan tertentu yang berkaitan dengan koordinasi perdagangan, keuangan, pembuatan undang-undang, dan keamanan. CIS juga mempromosikan kerja sama dalam pencegahan kejahatan lintas batas.
+Persemakmuran Negara-Negara Merdeka atau disingkat PNM (Sodruzhestvo Nezavisimykh Gosudarstv, disingkat CHГ, SNG) atau CIS (bahasa Inggris: Commonwealth of Independent States) merupakan organisasi regional beranggotakan negara-negara bekas Uni Soviet yang dibentuk saat pembubaran Uni Soviet. CIS mendorong kerjasama dalam urusan ekonomi, politik dan militer dan memiliki kekuatan tertentu yang berkaitan dengan koordinasi perdagangan, keuangan, pembuatan undang-undang, dan keamanan. CIS juga mempromosikan kerja sama dalam pencegahan kejahatan lintas batas.
 Delapan dari sembilan negara anggota CIS berpartisipasi dalam Kawasan Perdagangan Bebas CIS. Tiga organisasi berada di bawah pengawasan CIS, yaitu Organisasi Traktat Keamanan Kolektif, Uni Ekonomi Eurasia (bersama subdivisi, Uni Bea Eurasia dan Ruang Ekonomi Eurasia); dan Negara Kesatuan. Sementara yang pertama dan yang kedua adalah aliansi militer dan ekonomi, yang ketiga bertujuan untuk mencapai persatuan supranasional Rusia dan Belarus dengan pemerintahan bersama, bendera, mata uang, dan sebagainya.
 ## Sejarah
 ## Piagam Belazheva dan Protokol Alma-Ata (1991-1993)

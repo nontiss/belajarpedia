@@ -1,11 +1,11 @@
 ---
 title: Salat Witir
 category: Salat sunah
-summary: Salat Witir ( ) adalah salat sunah yang dikerjakan pada waktu malam hari antara setelah waktu isya dan sebelum waktu salat Subuh, dengan rakaat ganjil.
-tags: salat sunah, salat, witir
+summary: Salat Witir adalah salat sunah yang dikerjakan pada waktu malam hari antara setelah waktu isya dan sebelum waktu salat Subuh, dengan rakaat ganjil.
+tags: salat, witir
 ---
 
-Salat Witir ( ) adalah salat sunah yang dikerjakan pada waktu malam hari antara setelah waktu isya dan sebelum waktu salat Subuh, dengan rakaat ganjil. Salat ini dilakukan setelah salat lainnya, seperti tarawih dan tahajjud), hal ini didasarkan pada sebuah hadis. Salat ini dimaksudkan sebagai pemungkas waktu malam untuk "mengganjili" salat-salat yang genap, karena itu, dianjurkan untuk menjadikannya akhir salat malam.
+Salat Witir adalah salat sunah yang dikerjakan pada waktu malam hari antara setelah waktu isya dan sebelum waktu salat Subuh, dengan rakaat ganjil. Salat ini dilakukan setelah salat lainnya, seperti tarawih dan tahajjud, hal ini didasarkan pada sebuah hadis. Salat ini dimaksudkan sebagai pemungkas waktu malam untuk "mengganjili" salat-salat yang genap, karena itu, dianjurkan untuk menjadikannya akhir salat malam.
 ## Hukum Salat Witir
 Salat sunah witir adalah sunah muakad. Dasarnya adalah hadis
 - Abu Ayyub Al-Anshaari Radhiyallahu ‘anhu bahwa Rasulullah bersabda, “Witir adalah hak atas setiap muslim. Barangsiapa yang suka berwitir tiga rakaat hendaknya ia melakukannya, dan barangsiapa yang berwitir satu rakaat, hendaknya ia melakukannya”

@@ -1,11 +1,11 @@
 ---
 title: 7 Seeds
 category: Manga tahun 2002
-summary: adalah sebuah seri manga Jepang yang ditulis dan diilustrasikan oleh Yumi Tamura. Manga ini telah diterbitkan oleh Shogakukan sejak tahun 2001, pertama kali dalam majalah Betsucomi , kemudian dalam majalah Flowers .
-tags: manga tahun 2002, ona anime tahun 2019, anime orisinal netflix, seeds
+summary: adalah sebuah seri manga Jepang yang ditulis dan diilustrasikan oleh Yumi Tamura. Manga ini telah diterbitkan oleh Shogakukan sejak tahun 2001, pertama kali dalam majalah Betsucomi, kemudian dalam majalah Flowers.
+tags: ona anime tahun 2019, anime orisinal netflix, seeds
 ---
 
-adalah sebuah seri manga Jepang yang ditulis dan diilustrasikan oleh Yumi Tamura. Manga ini telah diterbitkan oleh Shogakukan sejak tahun 2001, pertama kali dalam majalah Betsucomi , kemudian dalam majalah Flowers . Seri ini berlatar pada masa depan pasca kiamat—jauh setelah meteorit menabrak Bumi dan membuat spesies baru menjadi berkembang, dan mengisahkan tentang perjuangan lima kelompok remaja dewasa untuk bertahan hidup setelah mereka dibangkitkan kembali melalui pengawetan krionik. Judulnya berasal dari tujuh tempat persediaan perbekalan, yang disebut " seeds (biji)", yang disiapkan oleh pemerintah Jepang. Pada tahun 2007, seri ini memenangkan Penghargaan Manga Shogakukan untuk kategori manga shōjo. Sebuah adaptasi anime yang diproduksi oleh Gonzo akan dirilis di Netflix pada bulan Juni 2019.
+adalah sebuah seri manga Jepang yang ditulis dan diilustrasikan oleh Yumi Tamura. Manga ini telah diterbitkan oleh Shogakukan sejak tahun 2001, pertama kali dalam majalah Betsucomi, kemudian dalam majalah Flowers. Seri ini berlatar pada masa depan pasca kiamat—jauh setelah meteorit menabrak Bumi dan membuat spesies baru menjadi berkembang, dan mengisahkan tentang perjuangan lima kelompok remaja dewasa untuk bertahan hidup setelah mereka dibangkitkan kembali melalui pengawetan krionik. Judulnya berasal dari tujuh tempat persediaan perbekalan, yang disebut " seeds (biji)", yang disiapkan oleh pemerintah Jepang. Pada tahun 2007, seri ini memenangkan Penghargaan Manga Shogakukan untuk kategori manga shōjo. Sebuah adaptasi anime yang diproduksi oleh Gonzo akan dirilis di Netflix pada bulan Juni 2019.
 ## Sinopsis
 Natsu Iwashimizu tersadar dari tidurnya dalam tanda tanya yang amat besar. Seingatnya, semalam ibunya membuatkan semua makanan kesukaannya, dan ia tidur dengan perut kenyang dan piyamanya. Tapi saat ia bangun, ia mendapati dirinya berada di dalam sebuah ruangan kotak, entah kapal entah apa, yang terombang ambing di atas laut. Dengan baju lengkap, juga sebuah ransel yang penuh dengan barang-barangnya sendiri.
 Seorang pemuda bernama Arashi Aota menariknya untuk bangun, dan akhirnya, Natsu yang pemalu itu, beserta beberapa orang lainnya, bertahan dari badai dengan sebuah rakit aneh yang bisa merangkap sebagai tenda.

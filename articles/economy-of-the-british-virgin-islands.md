@@ -2,7 +2,7 @@
 title: Economy of the British Virgin Islands
 category: Economy of the British Virgin Islands
 summary: Historically the British Virgin Islands has normally produced a Government budget surplus, but during the 2008 financial crisis the Territory began to run at a deficit, which continued after the global recession receded.
-tags: economy of the british virgin islands, economy, british, virgin
+tags: economy, british, virgin
 ---
 
 Historically the British Virgin Islands has normally produced a Government budget surplus, but during the 2008 financial crisis the Territory began to run at a deficit, which continued after the global recession receded. In 2011 the Territory had its largest ever budget deficit, of US$29 million (approximately 2.6% of GDP). By 2012 public debt had quadrupled from pre-crisis levels to approximately US$113 million (approximately 10.3% of GDP). Nearly 84% of that public debt was attributable to a new public hospital built in Road Town between 2003 and 2014. The Economist argued that deteriorating economic conditions in the British Virgin Islands were caused "not [by] sagging revenues but public-sector profligacy". By 2014 public debt had been reduced to US$106 million and the annual deficit reduced to US$25 million (including budgeted capital expenditure).

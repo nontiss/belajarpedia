@@ -2,7 +2,7 @@
 title: Hukum ilmiah
 category: Ilmu
 summary: Hukum sains adalah suatu pernyataan di dalam dunia ilmu pengetahuan yang berawal dari suatu hipotesis dan dibuktikan dengan percobaan-percobaan yang menyangkut teori-teori hipotesis.
-tags: ilmu, hukum, ilmiah
+tags: hukum, ilmiah
 ---
 
 Hukum sains adalah suatu pernyataan di dalam dunia ilmu pengetahuan yang berawal dari suatu hipotesis dan dibuktikan dengan percobaan-percobaan yang menyangkut teori-teori hipotesis. Hasil percobaan dapat mendukung teori hipotesis tersebut dan dapat membuktikan kebenaran hal itu.

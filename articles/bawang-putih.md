@@ -1,11 +1,11 @@
 ---
 title: Bawang putih
 category: Bawang putih
-summary: Bawang putih ( Allium sativum ; ) adalah nama tanaman dari genus Allium sekaligus nama dari umbi yang dihasilkan.
-tags: bawang putih, rempah-rempah, bumbu, bawang, putih
+summary: Bawang putih (Allium sativum) adalah nama tanaman dari genus Allium sekaligus nama dari umbi yang dihasilkan.
+tags: rempah-rempah, bumbu, bawang, putih
 ---
 
-Bawang putih ( Allium sativum ; ) adalah nama tanaman dari genus Allium sekaligus nama dari umbi yang dihasilkan. Mempunyai sejarah penggunaan oleh manusia selama lebih dari 7.000 tahun, terutama tumbuh di Asia Tengah, dan sudah lama menjadi bahan makanan di daerah sekitar Laut Tengah, serta bumbu umum di Asia, Afrika, dan Eropa. Dikenal di catatan Mesir kuno, digunakan baik sebagai campuran masakan maupun pengobatan. Umbi dari tanaman bawang putih merupakan bahan utama untuk bumbu dasar masakan Indonesia.
+Bawang putih (Allium sativum) adalah nama tanaman dari genus Allium sekaligus nama dari umbi yang dihasilkan. Mempunyai sejarah penggunaan oleh manusia selama lebih dari 7.000 tahun, terutama tumbuh di Asia Tengah, dan sudah lama menjadi bahan makanan di daerah sekitar Laut Tengah, serta bumbu umum di Asia, Afrika, dan Eropa. Dikenal di catatan Mesir kuno, digunakan baik sebagai campuran masakan maupun pengobatan. Umbi dari tanaman bawang putih merupakan bahan utama untuk bumbu dasar masakan Indonesia.
 Bawang putih mentah penuh dengan senyawa-senyawa sulfur, termasuk zat kimia yang disebut alliin yang membuat bawang putih mentah terasa getir atau angur.
 ## Manfaat
 Bawang putih digunakan sebagai bumbu yang digunakan hampir di setiap hidangan Indonesia. Sebelum dipakai sebagai bumbu, bawang putih dihancurkan dengan ditekan dengan sisi pisau (dikeprek) sebelum dirajang halus dan ditumis di penggorengan dengan sedikit minyak goreng. Bawang putih bisa juga dihaluskan dengan berbagai jenis bahan bumbu yang lain.

@@ -1,11 +1,11 @@
 ---
 title: Ella Fitzgerald
 category: Penyanyi jazz
-summary: Ella Jane Fitzgerald (25 April 1917 – 15 Juni 1996) adalah seorang penyanyi jazz Afrika-Amerika yang terkadang dijuluki sebagai First Lady of Song atau Queen of Jazz .
-tags: penyanyi jazz, penyanyi amerika serikat, fitzgerald
+summary: Ella Jane Fitzgerald (25 April 1917 – 15 Juni 1996) adalah seorang penyanyi jazz Afrika-Amerika yang terkadang dijuluki sebagai First Lady of Song atau Queen of Jazz.
+tags: penyanyi amerika serikat, fitzgerald
 ---
 
-Ella Jane Fitzgerald (25 April 1917 – 15 Juni 1996) adalah seorang penyanyi jazz Afrika-Amerika yang terkadang dijuluki sebagai First Lady of Song atau Queen of Jazz . Ia terkenal karena kemurnian nada, diksi, frasa dan intonasi yang sempurna, serta kemampuan improvisasi khususnya ketika ia bernyanyi scat. Ia merupakan salah satu figur utama awal dalam perkembangan musik Amerika di seluruh Dunia.
+Ella Jane Fitzgerald (25 April 1917 – 15 Juni 1996) adalah seorang penyanyi jazz Afrika-Amerika yang terkadang dijuluki sebagai First Lady of Song atau Queen of Jazz. Ia terkenal karena kemurnian nada, diksi, frasa dan intonasi yang sempurna, serta kemampuan improvisasi khususnya ketika ia bernyanyi scat. Ia merupakan salah satu figur utama awal dalam perkembangan musik Amerika di seluruh Dunia.
 Setelah masa remaja yang penuh gejolak, Fitzgerald menemukan stabilitas dalam kesuksesan musikalnya melalui orkestra Chick Webb, tampil di seluruh negeri tetapi paling sering dikaitkan dengan Ballroom Savoy di Harlem. Penampilannya yang membawakan sajak anak-anak "A-Tisket, A-Tasket" membantu meningkatkan ketenarannya dan Webb secara nasional. Setelah mengambil alih band ketika Webb meninggal, Fitzgerald meninggalkannya dan pada tahun 1942 ia memulai karier solonya.
 Manajernya adalah Moe Gale, salah satu pendiri Savoy, sampai dia mengalihkan sisa kariernya ke Norman Granz, yang mendirikan Verve Records untuk menghasilkan rekaman baru oleh Fitzgerald. Bersama Verve ia merekam beberapa karyanya yang lebih banyak direkam, khususnya interpretasinya mengenai Great American Songbook.
 Sementara Fitzgerald muncul di film dan sebagai tamu di acara televisi populer di paruh kedua abad kedua puluh, kolaborasi musiknya dengan Louis Armstrong, Duke Ellington, dan The Ink Spots adalah beberapa dari tindakannya yang paling terkenal di luar karier solonya. Kemitraan ini menghasilkan beberapa lagu terkenalnya seperti "Dream a Little Dream of Me", "Cheek to Cheek", "Into Each Life Some Rain Must Fall", dan "It Don't Mean a Thing (If It Ain't Got That Swing)".
@@ -20,7 +20,7 @@ Pada 1932, ketika Fitzgerald berusia lima belas tahun, ibunya meninggal karena l
 ## Diskografi dan koleksi
 Koleksi utama media dan memorabilia Fitzgerald berada di dan dibagi antara Smithsonian Institution dan Perpustakaan Kongres Amerika Serikat.
 ## Bacaan lebih lanjut
-- Gourse, Leslie. (1998) The Ella Fitzgerald Companion: Seven Decades of Commentary . Music Sales Ltd.;
-- Johnson, J. Wilfred. (2001) Ella Fitzgerald: A Complete Annotated Discography . McFarland & Co Inc.;
+- Gourse, Leslie. (1998) The Ella Fitzgerald Companion: Seven Decades of Commentary. Music Sales Ltd.;
+- Johnson, J. Wilfred. (2001) Ella Fitzgerald: A Complete Annotated Discography. McFarland & Co Inc.;
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Ella_Fitzgerald

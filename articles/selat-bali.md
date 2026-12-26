@@ -2,7 +2,7 @@
 title: Selat Bali
 category: Selat di Indonesia
 summary: Selat Bali adalah selat yang memisahkan antara Pulau Jawa (di sebelah Timur) dengan Pulau Bali (di sebelah Barat). Selat Bali dihubungkan dengan layanan kapal feri dengan Pelabuhan Gilimanuk (di Bali) dan Pelabuhan Ketapang (di Jawa).
-tags: selat di indonesia, selat
+tags: selat
 ---
 
 Selat Bali adalah selat yang memisahkan antara Pulau Jawa (di sebelah Timur) dengan Pulau Bali (di sebelah Barat). Selat Bali dihubungkan dengan layanan kapal feri dengan Pelabuhan Gilimanuk (di Bali) dan Pelabuhan Ketapang (di Jawa). Dalam jangka panjang, selat ini rencananya akan dibangun jembatan yang menghubungkan kedua pulau tersebut.

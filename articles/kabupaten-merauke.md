@@ -2,7 +2,7 @@
 title: Kabupaten Merauke
 category: Kabupaten Merauke
 summary: Kabupaten Merauke adalah salah satu kabupaten sekaligus menjadi ibu kota provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Distrik Merauke.
-tags: kabupaten merauke, papua selatan, kabupaten di papua selatan, kabupaten, merauke
+tags: papua selatan, kabupaten di papua selatan, kabupaten, merauke
 ---
 
 Kabupaten Merauke adalah salah satu kabupaten sekaligus menjadi ibu kota provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Distrik Merauke. Kabupaten ini merupakan salah satu kabupaten terluas sekaligus paling timur di Indonesia. Jumlah penduduk Kabupaten Merauke berjumlah 232.357 jiwa pada 2022, dan sebanyak 255.168 jiwa pada akhir tahun 2024.

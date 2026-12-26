@@ -1,13 +1,13 @@
 ---
 title: Distemper anjing
 category: Paramyxoviridae
-summary: Distemper anjing (bahasa Inggris: canine distemper ) adalah penyakit menular bersifat akut sampai subakut pada hewan yang disebabkan oleh Canine morbillivirus . Virus ini menyerang saluran pencernaan, pernapasan, dan sistem saraf pusat.
-tags: paramyxoviridae, penyakit anjing, distemper, anjing
+summary: Distemper anjing (bahasa Inggris: canine distemper) adalah penyakit menular bersifat akut sampai subakut pada hewan yang disebabkan oleh Canine morbillivirus. Virus ini menyerang saluran pencernaan, pernapasan, dan sistem saraf pusat.
+tags: penyakit anjing, distemper, anjing
 ---
 
-Distemper anjing (bahasa Inggris: canine distemper ) adalah penyakit menular bersifat akut sampai subakut pada hewan yang disebabkan oleh Canine morbillivirus . Virus ini menyerang saluran pencernaan, pernapasan, dan sistem saraf pusat. Anjing pada semua umur rentan terhadap serangan virus ini, tetapi anjing muda lebih sering terinfeksi.
+Distemper anjing (bahasa Inggris: canine distemper) adalah penyakit menular bersifat akut sampai subakut pada hewan yang disebabkan oleh Canine morbillivirus. Virus ini menyerang saluran pencernaan, pernapasan, dan sistem saraf pusat. Anjing pada semua umur rentan terhadap serangan virus ini, tetapi anjing muda lebih sering terinfeksi.
 ## Spesies rentan
-Anjing merupakan reservoir bagi Canine morbillivirus . Meskipun demikian, penyakit distemper dapat diderita oleh hewan dalam famili Canidae (anjing, serigala, rubah), Mustelidae ( ferret , mink , sigung, wolverine , marten , badger , berang-berang), sebagian besar Procyonidae (rakun, coatimundi), beberapa Viverridae (binturung, musang palem), Ailuridae, Ursidae, Elephantidae (gajah asia), primata (makaka jepang), dan Felidae besar, seperti harimau sumatra. Spesies virus lain dalam genus Morbillivirus , yakni Phocine morbillivirus , menyebabkan penyakit distemper pada anjing laut.
+Anjing merupakan reservoir bagi Canine morbillivirus. Meskipun demikian, penyakit distemper dapat diderita oleh hewan dalam famili Canidae (anjing, serigala, rubah), Mustelidae (ferret, mink, sigung, wolverine, marten, badger, berang-berang), sebagian besar Procyonidae (rakun, coatimundi), beberapa Viverridae (binturung, musang palem), Ailuridae, Ursidae, Elephantidae (gajah asia), primata (makaka jepang), dan Felidae besar, seperti harimau sumatra. Spesies virus lain dalam genus Morbillivirus, yakni Phocine morbillivirus, menyebabkan penyakit distemper pada anjing laut.
 ## Tanda klinis
 Distemper anjing memiliki tanda klinis yang beragam. Umumnya, anjing mengalami demam dengan dua fase, gangguan pencernaan dan pernapasan, serta sering disertai dengan komplikasi berupa radang paru-paru dan gangguan saraf. Dalam 3–6 hari setelah terinfeksi virus, hewan menjadi demam dan kemudian mereda. Demam pertama mungkin disertai leukopenia (terutama limfopenia). Pada demam kedua, beberapa tanda klinis seperti keluarnya leleran cairan serosa atau mukopurulen dari mata dan hidung, letargi, dan anoreksia. Infeksi bakteri secara sekunder dapat memperparah tanda klinis. Luka kulit berupa dermatitis pustuler bisa ditemukan. Anjing yang berhasil melewati fase akut, meskipun jarang, dapat mengalami hiperkeratosis pada telapak kaki dan hidung. Infeksi pada anjing muda sering kali menimbulkan hipoplasia enamel gigi.
 ## Gangguan saraf

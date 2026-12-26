@@ -2,7 +2,7 @@
 title: Alauddin al-Qahhar dari Aceh
 category: Sultan Aceh
 summary: Sultan Alauddin Ri'ayat Syah al-Qahhar (Jawoë: علاء الدين رعاية شاه القهار; wafat 28 September 1571) adalah Sultan Aceh dari Dinasti Meukuta Alam yang memerintah pada pertengahan abad ke-16.
-tags: sultan aceh, kesultanan aceh, kerajaan meukuta alam, alauddin, qahhar
+tags: kesultanan aceh, kerajaan meukuta alam, alauddin, qahhar
 ---
 
 Sultan Alauddin Ri'ayat Syah al-Qahhar (Jawoë: علاء الدين رعاية شاه القهار; wafat 28 September 1571) adalah Sultan Aceh dari Dinasti Meukuta Alam yang memerintah pada pertengahan abad ke-16. Dalam urutan tradisional yang memasukkan sejumlah penguasa Meukuta Alam sebelum terbentuknya Kesultanan Aceh dalam bentuk yang lebih terpusat, ia ditempatkan sebagai Sultan Aceh ketujuh. Dalam historiografi yang memulai urutan Kesultanan Aceh dari pemerintahan ayahnya, Ali Mughayat Syah, ia lebih sering dihitung sebagai Sultan Aceh ketiga.
@@ -11,13 +11,13 @@ Pemerintahannya merupakan salah satu fase penting dalam pembentukan Aceh sebagai
 Alauddin juga dikenal karena memperluas hubungan Aceh dengan dunia Islam di Samudra Hindia. Pada pemerintahannya hubungan dengan Kesultanan Utsmaniyah berkembang dari hubungan perdagangan dan pergerakan orang-orang Rum menjadi diplomasi langsung dengan Istanbul. Surat Aceh kepada Suleiman yang Agung pada 1566 dan keputusan Selim II mengirim bantuan militer pada 1567 merupakan bukti paling jelas hubungan tersebut.
 ## Nama dan gelar
 Nama Sultan ditemukan dalam berbagai bentuk transliterasi, seperti Alauddin Ri'ayat Syah al-Qahhar, Alauddin Riayat Shah al-Kahar, 'Ala al-Din Ri'ayat Syah al-Qahhar, dan Alauddin al-Kahar.
-Unsur Alauddin berasal dari bahasa Arab ʿAlāʾ al-Dīn , sedangkan Ri'ayat Syah menjadi salah satu bentuk gelar yang berulang kali digunakan oleh penguasa Aceh pada abad ke-16 dan ke-17.
-Julukan al-Qahhar berasal dari bahasa Arab , yang berarti "Yang Maha Menundukkan" dan merupakan salah satu nama Allah dalam tradisi Islam. Dalam penggunaan kerajaan, gelar tersebut menjadi bagian dari nama yang digunakan historiografi untuk membedakannya dari beberapa Sultan Aceh lain yang juga bergelar Alauddin Ri'ayat Syah.
+Unsur Alauddin berasal dari bahasa Arab ʿAlāʾ al-Dīn, sedangkan Ri'ayat Syah menjadi salah satu bentuk gelar yang berulang kali digunakan oleh penguasa Aceh pada abad ke-16 dan ke-17.
+Julukan al-Qahhar berasal dari bahasa Arab, yang berarti "Yang Maha Menundukkan" dan merupakan salah satu nama Allah dalam tradisi Islam. Dalam penggunaan kerajaan, gelar tersebut menjadi bagian dari nama yang digunakan historiografi untuk membedakannya dari beberapa Sultan Aceh lain yang juga bergelar Alauddin Ri'ayat Syah.
 Sumber Portugis dan Eropa tidak selalu menuliskan nama lengkapnya. Ia dapat muncul sebagai raja atau sultan Aceh tanpa gelar lengkap, sedangkan sumber Melayu, Arab, dan epigrafi mempertahankan bentuk gelar yang lebih panjang.
 ## Asal-usul
 Alauddin adalah putra Ali Mughayat Syah, penguasa yang mempersatukan pusat-pusat politik utama di wilayah Aceh pada awal abad ke-16.
 Ia berasal dari garis penguasa Meukuta Alam. Kakaknya, Salahuddin, menggantikan Ali Mughayat Syah setelah kematian ayah mereka pada 1530.
-Identitas ibu Alauddin tidak seragam dalam sumber. Sejumlah silsilah menyebut ibunya sebagai putri Inayat Syah yang namanya tidak dicatat. Tradisi dan rekonstruksi lain menghubungkannya dengan Siti Hur atau Sitt Hur , perempuan bangsawan dari lingkungan Daya. Perbedaan tersebut berkaitan dengan persoalan genealogis yang lebih luas dalam sejarah awal Dinasti Meukuta Alam.
+Identitas ibu Alauddin tidak seragam dalam sumber. Sejumlah silsilah menyebut ibunya sebagai putri Inayat Syah yang namanya tidak dicatat. Tradisi dan rekonstruksi lain menghubungkannya dengan Siti Hur atau Sitt Hur, perempuan bangsawan dari lingkungan Daya. Perbedaan tersebut berkaitan dengan persoalan genealogis yang lebih luas dalam sejarah awal Dinasti Meukuta Alam.
 Hubungan dengan keluarga kerajaan Daya memperlihatkan bahwa proses pembentukan Aceh tidak semata-mata berlangsung melalui peperangan, tetapi juga melalui perkawinan dan penyatuan cabang-cabang keluarga penguasa.
 ## Masa muda
 Tidak diketahui kapan Alauddin dilahirkan. Tidak ada sumber sezaman yang memberikan tanggal lahirnya.
@@ -31,12 +31,12 @@ Keterlibatan Alauddin dalam ekspedisi 1537 menunjukkan bahwa ia telah menjalanka
 ## Pemerintahan Salahuddin
 Setelah Ali Mughayat Syah wafat, Salahuddin menjadi penguasa pusat kerajaan.
 Sumber Aceh kemudian menggambarkan pemerintahannya sebagai masa ketika kekuasaan Sultan melemah dan urusan istana banyak dipengaruhi oleh ibu suri dan seorang pejabat yang disebut Raja Bungsu.
-Dalam Hikayat Aceh , Raja Bungsu memperoleh sejumlah lambang kekuasaan kerajaan dan mempunyai kedudukan yang sangat kuat di istana.
+Dalam Hikayat Aceh, Raja Bungsu memperoleh sejumlah lambang kekuasaan kerajaan dan mempunyai kedudukan yang sangat kuat di istana.
 Gambaran mengenai kelemahan Salahuddin harus dibaca dengan hati-hati karena sumber yang menceritakan periode itu disusun setelah pemerintahannya berakhir dan berasal dari lingkungan dinasti yang mengakui Alauddin sebagai penguasa berikutnya.
 Namun terdapat cukup banyak petunjuk bahwa terjadi konflik politik di lingkungan istana pada akhir 1530-an.
 ## Perebutan takhta
 Alauddin meninggalkan Pasai dan bergerak terhadap pusat kerajaan.
-Menurut Hikayat Aceh , ia membunuh Raja Bungsu, menahan ibu suri, dan memenjarakan Salahuddin. Ia kemudian mengambil alih kekuasaan kerajaan.
+Menurut Hikayat Aceh, ia membunuh Raja Bungsu, menahan ibu suri, dan memenjarakan Salahuddin. Ia kemudian mengambil alih kekuasaan kerajaan.
 Waktu peristiwa tersebut berbeda menurut kronologi. Djajadiningrat dan Lombard menempatkannya sekitar 1539, sementara beberapa daftar Aceh menggunakan 1537 atau 1540.
 Salahuddin tidak langsung meninggal setelah kehilangan takhta. Inskripsi yang dikaitkan dengannya memberikan tanggal wafat 955 H atau 1548, sehingga ia tampaknya hidup sekitar sembilan tahun setelah dilengserkan.
 Mendes Pinto memberikan latar keagamaan terhadap permusuhan tersebut. Menurutnya, Alauddin terlebih dahulu meminta penguasa yang disebut Anggisori Timoraia untuk masuk Islam dan mengakhiri perkawinannya dengan seorang perempuan Hindu, lalu menawarkan seorang perempuan keluarga Sultan sebagai pengganti. Setelah tawaran tersebut ditolak, Aceh menyerang. Bagian ini berasal dari narasi Pinto dan tidak mempunyai pembuktian independen, sehingga motif perang tidak dapat dipastikan hanya berdasarkan keterangannya.
@@ -212,7 +212,7 @@ Kapal-kapal dari Nusantara menuju Laut Merah dapat menghadapi serangan atau peme
 Alauddin meminta agar perdagangan dan perjalanan Muslim memperoleh perlindungan.
 Dengan demikian diplomasi kepada Istanbul tidak hanya berkaitan dengan ambisi merebut Melaka, tetapi juga dengan kepentingan ekonomi dan keagamaan masyarakat Muslim di Samudra Hindia.
 ## Keluarga
-Informasi mengenai keluarga Alauddin berasal dari kombinasi Hikayat Aceh , kronik kemudian, nisan, dan rekonstruksi genealogis.
+Informasi mengenai keluarga Alauddin berasal dari kombinasi Hikayat Aceh, kronik kemudian, nisan, dan rekonstruksi genealogis.
 Setidaknya empat putra sering disebut dalam historiografi.
 ## Abdullah
 Abdullah merupakan salah satu putra yang memperoleh kedudukan politik penting.
@@ -236,7 +236,7 @@ Melalui Abdul Jalil, Iskandar Muda mewarisi garis Meukuta Alam dari Alauddin al-
 Sejumlah tradisi menyebut Abdul Jalil mengalami konflik dengan ayahnya akibat persoalan ambisi politik. Rincian kisah tersebut tidak cukup jelas dalam sumber sezaman dan lebih banyak muncul dalam rekonstruksi silsilah kemudian.
 ## Iskandar Muda dan garis al-Qahhar
 Garis keturunan Alauddin mempunyai arti besar bagi legitimasi Iskandar Muda.
-Dalam Hikayat Aceh , ayah Iskandar Muda, Mansur Syah, merupakan putra Abdul Jalil, yang merupakan putra Alauddin al-Qahhar.
+Dalam Hikayat Aceh, ayah Iskandar Muda, Mansur Syah, merupakan putra Abdul Jalil, yang merupakan putra Alauddin al-Qahhar.
 Melalui garis tersebut Iskandar Muda memperoleh keturunan langsung dari keluarga Meukuta Alam.
 Dari pihak ibu, ia mempunyai hubungan dengan cabang Darul Kamal.
 Penyatuan kedua garis inilah yang kemudian ditekankan dalam legitimasi kerajaan Iskandar Muda.
@@ -261,8 +261,8 @@ Hikayat Aceh bahkan menggambarkan Alauddin, ketika masih menjadi penguasa Pasai,
 ## Historiografi
 Riwayat Alauddin dibentuk oleh beberapa kelompok sumber yang tidak selalu memberikan keterangan sama.
 Sumber tersebut meliputi:
-- Hikayat Aceh ;
-- Bustanus Salatin ;
+- Hikayat Aceh;
+- Bustanus Salatin;
 - inskripsi makam;
 - kronik Portugis;
 - kisah perjalanan Fernão Mendes Pinto;
@@ -311,7 +311,7 @@ Pinto memberikan setidaknya dua keterangan yang tampaknya menunjuk pada operasi 
 Karena itu tidak tertutup kemungkinan bahwa Aceh melakukan lebih dari satu operasi ke pesisir Tenasserim selama akhir 1530-an dan awal 1540-an.
 Kronologi ekspedisi besar Bijaya Sura tidak disebut Pinto dengan tanggal yang sama tegasnya seperti sejumlah peristiwa lain. Peristiwa itu telah terjadi sebelum Pinto meninggalkan Melaka pada 9 Januari 1545, sehingga penempatannya pada sekitar 1544 merupakan rekonstruksi kronologis, bukan tanggal yang disebut langsung oleh sumber.
 Angka kerugian juga berbeda menurut edisi. Terjemahan Inggris Henry Cogan menyebut sekitar 70 lancara dan 6.000 orang hilang, sedangkan pembacaan edisi Portugis tertentu memberikan angka sekitar 5.000. Dengan mempertimbangkan kecenderungan Pinto menggunakan angka pasukan yang sangat besar, jumlah tersebut lebih aman diperlakukan sebagai perkiraan dalam sumber daripada angka korban yang pasti.
-Nama tempat juga ditulis dalam berbagai bentuk, seperti Tanaucarim , Tanauçarim , Tarnasery dan Tarnassery . Seluruhnya menunjuk pada lingkungan Tenasserim, tetapi beberapa nama lain yang muncul dalam uraian Pinto tidak selalu dapat diidentifikasikan secara pasti dengan permukiman modern.
+Nama tempat juga ditulis dalam berbagai bentuk, seperti Tanaucarim, Tanauçarim, Tarnasery dan Tarnassery. Seluruhnya menunjuk pada lingkungan Tenasserim, tetapi beberapa nama lain yang muncul dalam uraian Pinto tidak selalu dapat diidentifikasikan secara pasti dengan permukiman modern.
 Meskipun rincian angka dan kronologinya memerlukan kehati-hatian, keterangan bahwa orang Aceh menjalankan operasi di kawasan Tenasserim tidak berdiri hanya pada satu kalimat: Pinto menyebut perang Aceh dengan Siam dalam lebih dari satu bagian, menemukan jenazah yang oleh informannya diidentifikasikan sebagai orang Aceh, dan kemudian secara terpisah menyebut armada Bijaya Sura yang telah dikalahkan di Tarnasery.
 ## Mendes Pinto dan perang Batak
 Fernão Mendes Pinto merupakan sumber utama untuk perang yang biasa disebut Perang Aceh–Batak (1539).

@@ -2,7 +2,7 @@
 title: Danau Buyan
 category: Danau di Bali
 summary: Danau Buyan adalah sebuah danau yang terletak di Desa Pancasari, Kecamatan Sukasada, Kabupaten Buleleng, Provinsi Bali.
-tags: danau di bali, danau kawah vulkanik, sukasada  buleleng, danau, buyan
+tags: danau kawah vulkanik, sukasada buleleng, danau, buyan
 ---
 
 Danau Buyan adalah sebuah danau yang terletak di Desa Pancasari, Kecamatan Sukasada, Kabupaten Buleleng, Provinsi Bali. Air di Danau Buyan berasal dari tampungan air hujan dari berbagai sumber mata air yang mengalir melintasi pegunungan selama musim hujan.
@@ -39,7 +39,7 @@ Pasokan air di Danau Buyan termasuk melimpah. Air di Danau Buyan berasal dari ai
 Danau Buyan merupakan salah satu danau di Indonesia yang menjadi habitat bagi ikan dari spesies gupi. Jenis tumbuhan air berupa gulma air juga tumbuh di Danau Buyan. Dinas Perikanan Bali telah menebar benih karper rumput di Danau Buyan untuk mengendalikan pertumbuhan gulma air.
 ## Pemanfaatan
 ## Memancing
-Kegiatan memancing di Danau Buyan dilakukan oleh penduduk setempat. Pemancingan dilakukan dengan menggunakan perahu kecil yang disebut pedahu . Para pemancing tidak menggunakan perahu motor dengan tujuan menjaga kelestarian alam di Danau Buyan.
+Kegiatan memancing di Danau Buyan dilakukan oleh penduduk setempat. Pemancingan dilakukan dengan menggunakan perahu kecil yang disebut pedahu. Para pemancing tidak menggunakan perahu motor dengan tujuan menjaga kelestarian alam di Danau Buyan.
 ## Pariwisata
 Danau Buyan merupakan salah satu objek wisata alam di Bali. Pada tanggal 22 Januari 1997, Kepala Kantor WIlayah Departemen Kehutanan di Kabupaten Buleleng menerbitkan surat keputusan yang menjadikan Danau Buyan bersama dengan Danau Tambilngan sebagai taman wisata alam. Nama yang ditetapkan ialah Taman WIsata Alam Danau Buyan-Danau Tamblingan dengan luas 1.703 hektar. Taman WIsata Alam Danau Buyan-Danau Tamblingan dikelola oleh Balai Konservasi Sumber Daya Alam Bali.
 Di kawasan Danau Buyan terdapat pura yang menjadi objek wisata yaitu Pura Ulun Danu Buyan dan Pura Watu Gajah. Selain itu, di kawasan Danau Buyan terdapat dua area kemah yang dinamai Bumi Perkemahan Buyan 1 dan Bumi Perkemahan Buyan 2. Objek wisata lain di kawasan Danau Buyan adalah perkebunan stroberi. Setelah Danau Buyan menjadi kawasan industri pariwisata bagi Desa Pancasari, sebagian penduduk yang memiliki lahan permukiman di Desa Pancasari mendirikan indekos untuk disewakan kepada para pekerja industri pariwisata di kawasan Danau Buyan. Pendiri indekos di kawasan Danau Buyan umumnya bekerja sebagai petani. Lahan yang digunakan untuk mendirikan indekos umumnya merupakan pengalihan dari lahan pertanian.

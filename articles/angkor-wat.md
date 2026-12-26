@@ -2,14 +2,14 @@
 title: Angkor Wat
 category: Kuil agama Buddha
 summary: Angkor Wat (aksara Khmer: អង្គរវត្ត, artinya "kota candi" atau "kota percandian") karena menempati lahan seluas 162,6 hektar (1,626 km2).
-tags: kuil agama buddha, candi di kamboja, simbol nasional kamboja, angkor
+tags: candi di kamboja, simbol nasional kamboja, angkor
 ---
 
 Angkor Wat (aksara Khmer: អង្គរវត្ត, artinya "kota candi" atau "kota percandian") karena menempati lahan seluas 162,6 hektar (1,626 km2). Angkor Wat dibangun pada awal abad ke-12 sebagai candi kenegaraan oleh Raja Suryawarman II di Yasodarapura (aksara Khmer: យសោធរបុរៈ, sekarang Angkor), ibu kota Kerajaan Kambujadesa. Candi pendarmaan Raja Suryawarman II ini pada mulanya adalah candi agama Hindu yang dibaktikan kepada Dewa Wisnu, kemudian dialihfungsikan menjadi candi agama Buddha menjelang akhir abad ke-12. Candi ini sudah menjadi lambang negara Kamboja, corak hias bendera Kamboja, dan daya tarik wisata utama di Kamboja. Angkor Wat juga turut berjasa mentransformasi Kamboja menjadi sebuah negara Buddha.
 Angkor Wat merupakan perpaduan dua langgam utama bangunan candi Khmer, yakni langgam candi gunungan dan langgam candi berserambi. Angkor Wat dirancang sebagai lambang Mahameru, persemayaman para dewa menurut kosmologi Hindu-Buddha. Percandian yang dikelilingi waduk sepanjang lebih dari 5 kilometer (3 mil) dan dipagari tembok sepanjang 3,6 kilometer (2,2 mil) ini memiliki tiga serambi persegi panjang dengan ketinggian yang berbeda-beda satu sama lain. Di tengah-tengah percandian berdiri lima candi menara dalam tatanan pancayatana. Berbeda dari candi-candi Angkor pada umumnya, Angkor Wat dibangun menghadap ke barat. Belum ada kesepakatan di kalangan para ahli mengenai alasan yang melatarbelakangi perbedaan tersebut. Percandian ini dikagumi karena kemegahan tampilan maupun keselarasan tata bangunannya, relief-relief rendahnya yang berlimpah ruah, serta arca-arca para Buddha dan dewa yang terpahat pada dinding-dindingnya.
 ## Etimologi
 Nama Khmer modern untuk percandian ini, yakni Angkor Wat (aksara Khmer: អង្គរវត្ត) atau Nokor Wat (aksara Khmer: នគរវត្ត), berarti "kota candi" atau "kota percandian". Angkor (aksara Khmer: អង្គរ) adalah lafalan daerah setempat untuk kata nokor (aksara Khmer: នគរ), yang berarti "kota" atau "ibu kota". Kata nokor berasal dari kata nagara (aksara Dewanagari: नगर) dalam bahasa Sanskerta atau bahasa Pali yang berarti "kota". Wat (aksara Khmer: វត្ត) artinya "lingkungan candi", dari kata wāṭa (aksara Dewanagari: वाट) dalam bahasa Sanskerta atau bahasa Pali yang berarti "lingkungan".
-Nama aslinya adalah Wrah Wisnuloka atau Parama Wisnuloka (aksara Dewanagari: परमविष्णुलोक; aksara Khmer: បរមវិស្ណុលោក, Barom Wisnulōk ), yakni nama anumerta Raja Suryawarman II.
+Nama aslinya adalah Wrah Wisnuloka atau Parama Wisnuloka (aksara Dewanagari: परमविष्णुलोक; aksara Khmer: បរមវិស្ណុលោក, Barom Wisnulōk), yakni nama anumerta Raja Suryawarman II.
 ## Sejarah
 Angkor Wat terletak 5,5 kilometer (3,4 mil) di sebelah utara kota modern Siem Reap, tidak jauh di sebelah selatan dan sedikit ke timur dari bekas ibu kota Kerajaan Kambujadesa yang berpusat di candi Baphuon. Angkor Wat adalah situs terselatan di dalam lingkup kawasan utama situs-situs arkeologi Angkor.
 Menurut mitos, Angkor Wat dibangun atas perintah Dewa Indra untuk dijadikan istana putranya, Preca Ket Mealea. Menurut keterangan musafir Tiongkok dari abad ke-13, Zhou Daguan, ada pihak-pihak yang percaya bahwa Angkor Wat dibangun hanya dalam semalam oleh dewa undagi.
@@ -25,14 +25,14 @@ Kamboja beroleh kemerdekaan dari Prancis pada tanggal 9 November 1953, dan sejak
 Kegiatan pemugaran sempat macet akibat meletusnya Perang Saudara Kamboja dan berkuasanya rezim Khmer Merah pada era 1970-an dan 1980-an, tetapi kerusakan yang timbul pada kurun waktu tersebut relatif sedikit. Pasukan-pasukan Khmer Merah yang berkemah di situs Angkor Wat mengambil segala macam kayu yang tertinggal di bangunan tersebut untuk dijadikan kayu bakar, dan tembak-menembak di antara pasukan Khmer Merah dan pasukan Vietnam mengakibatkan cacatnya sebuah relief akibat terhujam peluru nyasar. Kerusakan yang lebih besar justru timbul seusai perang, akibat ulah para pencuri benda seni yang berpangkalan di Muangthai. Pada akhir dasawarsa 1980-an dan awal dasawarsa 1990-an, para pencuri tersebut menggasak hampir semua kepala arca yang dapat diangkut keluar dari situs Angkor Wat, termasuk kepala-kepala arca hasil rekonstruksi.
 Candi ini adalah salah satu lambang penting negara Kamboja, dan merupakan sumber utama kebanggaan nasional yang menjadi unsur penting di dalam hubungan diplomatik Kamboja dengan Prancis, Amerika Serikat, dan Muangthai. Gambar Angkor Wat sudah menjadi bagian dari berbagai versi bendera Kamboja, mulai dari versi pertama yang diperkenalkan sekitar tahun 1863. Meskipun demikian, dari sudut pandang historis dan bahkan lintas-budaya yang lebih luas, candi Angkor Wat tidak menjadi sebuah lambang kebanggaan nasional dengan sendirinya, tetapi terjadi lewat suatu proses politik-budaya yang lebih besar sebagai bagian dari warisan sejarah kolonial Prancis, karena pemerintah kolonial Prancislah yang mengantarkan Angkor Wat ke pentas dunia lewat pameran-pameran dunia maupun pameran negeri-negeri jajahan Prancis yang digelar di Paris dan Marseille antara tahun 1889 sampai 1937.
 ## Kepustakaan
-- Briggs, Lawrence Robert (1951, cetak ulang tahun 1999). The Ancient Khmer Empire . White Lotus. .
-- Falser, Michael (2020). Angkor Wat – A Transcultural History of Heritage. Jilid 1: Angkor in France. From Plaster Casts to Exhibition Pavilions. Jilid 2: Angkor in Cambodia. From Jungle Find to Global Icon . Berlin-Boston DeGruyter
-- Forbes, Andrew; Henley, David (2011). Angkor, Eighth Wonder of the World . Chiang Mai: Cognoscenti Books.
-- Freeman, Michael and Jacques, Claude (1999). Ancient Angkor . River Books. .
-- Higham, Charles (2001). The Civilization of Angkor . Phoenix. .
-- Higham, Charles (2003). Early Cultures of Mainland Southeast Asia . Art Media Resources. .
+- Briggs, Lawrence Robert (1951, cetak ulang tahun 1999). The Ancient Khmer Empire. White Lotus..
+- Falser, Michael (2020). Angkor Wat – A Transcultural History of Heritage. Jilid 1: Angkor in France. From Plaster Casts to Exhibition Pavilions. Jilid 2: Angkor in Cambodia. From Jungle Find to Global Icon. Berlin-Boston DeGruyter
+- Forbes, Andrew; Henley, David (2011). Angkor, Eighth Wonder of the World. Chiang Mai: Cognoscenti Books.
+- Freeman, Michael and Jacques, Claude (1999). Ancient Angkor. River Books..
+- Higham, Charles (2001). The Civilization of Angkor. Phoenix..
+- Higham, Charles (2003). Early Cultures of Mainland Southeast Asia. Art Media Resources..
 - Hing Thoraxy. Achievement of "APSARA": Problems and Resolutions in the Management of the Angkor Area.
-- Petrotchenko, Michel (2011). Focusing on the Angkor Temples: The Guidebook , 383 halaman, Penerbit Percetakan Amarin, edisi ke-2,
-- Ray, Nick (2002). Lonely Planet guide to Cambodia (edisi ke-4). .
+- Petrotchenko, Michel (2011). Focusing on the Angkor Temples: The Guidebook, 383 halaman, Penerbit Percetakan Amarin, edisi ke-2,
+- Ray, Nick (2002). Lonely Planet guide to Cambodia (edisi ke-4)..
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Angkor_Wat

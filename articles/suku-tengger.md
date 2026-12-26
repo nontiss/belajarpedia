@@ -2,7 +2,7 @@
 title: Suku Tengger
 category: Kelompok etnik di Indonesia
 summary: Suku Tengger atau lazim disebut Orang Jawa Tengger (IPA: /tənggər/) atau juga disebut Wong Tengger atau Wong Brama adalah etnis Jawa yang mendiami dataran tinggi sekitaran kawasan pegunungan Bromo-Tengger-Semeru, Jawa Timur, Indonesia.
-tags: kelompok etnik di indonesia, suku bangsa di jawa timur, tengger
+tags: suku bangsa di jawa timur, tengger
 ---
 
 Suku Tengger atau lazim disebut Orang Jawa Tengger (IPA: /tənggər/) atau juga disebut Wong Tengger atau Wong Brama adalah etnis Jawa yang mendiami dataran tinggi sekitaran kawasan pegunungan Bromo-Tengger-Semeru, Jawa Timur, Indonesia. Penduduk suku Tengger menempati sebagian wilayah Kabupaten Probolinggo, Kabupaten Pasuruan, Kabupaten Lumajang, dan Kabupaten Malang.
@@ -10,12 +10,12 @@ Suku Tengger atau lazim disebut Orang Jawa Tengger (IPA: /tənggər/) atau juga 
 Ada 3 teori yang menjelaskan asal nama Tengger:
 - Tengger berarti berdiri tegak atau berdiam tanpa gerak, yang melambangkan watak orang Tengger yang berbudi pekerti luhur, yang harus tecermin dalam segala aspek kehidupan.
 - Tengger bermakna pegunungan, yang sesuai dengan daerah kediaman suku Tengger.
-- Tengger berasal dari gabungan nama leluhur suku Tengger, yakni Rara An teng dan Jaka Se ger .
+- Tengger berasal dari gabungan nama leluhur suku Tengger, yakni Rara An teng dan Jaka Se ger.
 ## Agama
 Agama asli orang Tengger kemungkinan adalah sejenis campuran agama hindu-buddha zaman Majapahit dengan beberapa elemen pemujaan kepada leluhur, berbeda dengan agama Hindu Dharma dari Bali. Agama mereka disebut agama Hindu Jawa atau Buda Tengger, untuk membedakan dengan agama Buda Jawa (kejawen) dan Buda Bali (Hindu Dharma Bali). Pada tahun 1970an, orang Tengger terpaksa menganut agama resmi yang diakui pemerintah untuk menghindari tuduhan sebagai pendukung PKI. Sebagian besar pemimpin adat (dukun pandhita) menyerukan untuk menganut agama hindu dharma dari Bali (yang pada waktu itu lebih dulu mendapat pengakuan resmi dari pemerintah) karena melihat kemiripan dalam tata cara peribadatan. Namun, dukun pandhita desa Ngadas di Kabupaten Malang, menolak keputusan itu. Penduduk desa tersebut kemudian menganut agama buddha. Sebagian lagi menganut Islam atau kristen, terutama penduduk di lereng bawah. Beberapa desa tersebut telah sama sekali meninggalkan tradisi Tengger sehingga terlihat tidak berbeda lagi dengan penduduk suku Jawa kebanyakan. Namun, desa Wonokerto di Probolinggo tetap hidup dengan cara Tengger, walaupun terbatas hanya pada interaksi sehari-hari. Orang-orang suku Tengger dikenal taat dengan aturan dan agama Hindu. Meskipun telah menganut agama Hindu Dharma, tetapi tradisi-tradisi sebelumnya tetap dilaksanakan. Penduduk suku Tengger diyakini merupakan keturunan langsung dari Kerajaan Majapahit. Nama Tengger berasal dari legenda Rara Anteng dan Jaka Seger yang diyakini sebagai asal-usul nama Tengger, yaitu "Teng" akhiran nama Rara An-"teng" dan "ger" akhiran nama dari Jaka Se-"ger". Alur cerita legenda tersebut simpang siur, tetapi cerita yang paling dipercaya menceritakan bahwa Rara Anteng adalah putri Raja Brawijaya V dari majapahit. Putri tersebut lari ke pegunungan Tengger setelah kehancuran Majapahit. Di Tengger, dia diangkat anak oleh salah seorang pandhita yang bernama Resi Dadap Putih. Sementara Jaka Seger adalah seorang pemuda dari Kediri yang mencari pamannya di pegunungan Tengger. Mereka berdua bertemu lalu membentuk keluarga yang akan menurunkan penduduk Tengger.
 Perasaan sebagai satu saudara dan satu keturunan Rara Anteng-Jaka Seger inilah yang menyebabkan suku Tengger tidak menerapkan sistem kasta dalam kehidupan sehari-hari.
 ## Budaya
-Bagi suku Jawa Tengger, Gunung Bromo atau Gunung Brahma dipercaya sebagai gunung suci. Setahun sekali masyarakat Tengger mengadakan upacara Yadnya Kasada atau Kasodo . Upacara ini bertempat di sebuah pura yang berada di bawah kaki Gunung Bromo utara yakni Pura Luhur Poten Bromo dan dilanjutkan ke puncak gunung Bromo. Sebelum didirikan pura di tempat tersebut hanyalah pelataran dari semen, tempat seluruh dukun pandhita se-Tengger melakukan Upacara Kasadha. Upacara diadakan pada tengah malam hingga dini hari setiap bulan purnama sekitar tanggal 14 atau 15 pada bulan kasada (keduabelas) menurut penanggalan Tengger.
+Bagi suku Jawa Tengger, Gunung Bromo atau Gunung Brahma dipercaya sebagai gunung suci. Setahun sekali masyarakat Tengger mengadakan upacara Yadnya Kasada atau Kasodo. Upacara ini bertempat di sebuah pura yang berada di bawah kaki Gunung Bromo utara yakni Pura Luhur Poten Bromo dan dilanjutkan ke puncak gunung Bromo. Sebelum didirikan pura di tempat tersebut hanyalah pelataran dari semen, tempat seluruh dukun pandhita se-Tengger melakukan Upacara Kasadha. Upacara diadakan pada tengah malam hingga dini hari setiap bulan purnama sekitar tanggal 14 atau 15 pada bulan kasada (keduabelas) menurut penanggalan Tengger.
 Upacara adat lain yang dilakukan orang Tengger dapat dibagi menjadi upacara kalenderis dan upacara non-kalenderis. Semua upacara ini intinya dilakukan untuk mengharap keselamatan untuk manusia dan lingkungannya.
 Beberapa upacara kalenderis yang terjadi tiap tahun dengan waktu yang selalu sama dalam kalender Tengger antara lain:
 1. Upacara Pujan: dilakukan pada bulan-bulan tertentu, sebagai berikut:
@@ -57,7 +57,7 @@ lelaki yang bertugas membawa benda-benda upacara milik dukun. Tugas-tugas lain L
 3. Mbok Dandan / pedandan
 Biasanya adalah istri dari dukun pandhita. Bertugas memasak, membuat, dan merangkai sesajen pada sebuah upacara.
 4. Pak Sanggar
-Lelaki yang bertugas menjaga sanggar agung desa. Tidak ada disetiap desa, karena biasanya tugas ini dilakukan oleh kepala desa. . Diperkirakan baru muncul kemudian, karena perintah penjajah untuk memisahkan peran kepala desa dari ranah ritual.
+Lelaki yang bertugas menjaga sanggar agung desa. Tidak ada disetiap desa, karena biasanya tugas ini dilakukan oleh kepala desa.. Diperkirakan baru muncul kemudian, karena perintah penjajah untuk memisahkan peran kepala desa dari ranah ritual.
 ## Kepustakaan
 - Robert W. Hefner. 1980. Hindu Javanese, Tengger Tradition, and Islam. Princeton University.
 - Dwi Ratna Nurhajarini. 2015. Sistem Kalender Tengger Mecak dalam Tata Kehiduoan Masyarakat Tengger. Balai Pelestarian Nilai Budaya Yogyakarta.

@@ -2,7 +2,7 @@
 title: Apatis
 category: Emosi
 summary: Apatis adalah salah satu sikap seseorang yang pasrah dan menarik diri dalam menghadapi suatu keadaan. Orang yang berperilaku apatis cenderung tidak peduli dengan kondisinya secara emosional, sosial atau bahkan kehidupan alamiah fisik.
-tags: emosi, apatis
+tags: apatis
 ---
 
 Apatis adalah salah satu sikap seseorang yang pasrah dan menarik diri dalam menghadapi suatu keadaan. Orang yang berperilaku apatis cenderung tidak peduli dengan kondisinya secara emosional, sosial atau bahkan kehidupan alamiah fisik. Dalam dunia medis, apatis merupakan suatu keadaan yang menimpa individu dengan ciri ketumpulan moral dan seakan-akan tidak peka terhadap rasa sakit yang dideritanya sehingga mengakibatkan penderitanya malas untuk berpikir dan bergerak untuk melakukan sesuatu.

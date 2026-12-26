@@ -2,7 +2,7 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Pagi yang Indah Untuk Jiwa yang Ceria
 category: Buku pelajaran
 summary: Waktu telah menunjukan jam setengah tujuh pagi. Neza sudah bangun dari satu jam yang lalu. Bahkan Neza sudah mandi dan terlihat cantik.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Waktu telah menunjukan jam setengah tujuh pagi. Neza sudah bangun dari satu jam yang lalu. Bahkan Neza sudah mandi dan terlihat cantik. Pagi ini Neza semangat karena akan membangunkan pangeran hatinya yang kini sedang tidur di kamar tamu di rumahnya.

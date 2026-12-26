@@ -2,7 +2,7 @@
 title: Bioma
 category: Bioma
 summary: Bioma adalah wilayah yang memiliki sifat geografis atau iklim yang sama yang meliputi komunitas tumbuhan, hewan, organisme tanah, bakteri, dan virus.
-tags: bioma, ekologi
+tags: ekologi
 ---
 
 Bioma adalah wilayah yang memiliki sifat geografis atau iklim yang sama yang meliputi komunitas tumbuhan, hewan, organisme tanah, bakteri, dan virus. Ruang lingkup bioma mencakup beberapa ekosistem dengan elemen regional yang besar dan berbeda dari biosfer. Suatu bioma ditandai oleh adanya komunitas tumbuhan dan hewan yang khas. Di Bumi, bioma dapat dikelompokkan menjadi tujuh jenis bioma utama, yaitu hutan hujan tropis, sabana, padang rumput, gurun, hutan gugur, tundra, dan taiga. Vegetasi yang terjadi di tiap lingkungan memiliki keunikannya masing-masing. Keunikan vegetasi tumbuhan merupakan bentuk adaptasi tumbuhan terhadap lingkungan pertumbuhan yang unik.

@@ -1,11 +1,11 @@
 ---
 title: Organisasi nirlaba
 category: Organisasi nirlaba
-summary: Organisasi nirlaba ( , disingkat NPO ) adalah suatu organisasi yang bersasaran pokok untuk mendukung suatu isu atau perihal di dalam menarik perhatian publik untuk suatu tujuan yang tidak komersial, tanpa ada perhatian terhadap hal-hal yang
-tags: organisasi nirlaba, organisasi, nirlaba
+summary: Organisasi nirlaba (disingkat NPO) adalah suatu organisasi yang bersasaran pokok untuk mendukung suatu isu atau perihal di dalam menarik perhatian publik untuk suatu tujuan yang tidak komersial, tanpa ada perhatian terhadap hal-hal yang
+tags: organisasi, nirlaba
 ---
 
-Organisasi nirlaba ( , disingkat NPO ) adalah suatu organisasi yang bersasaran pokok untuk mendukung suatu isu atau perihal di dalam menarik perhatian publik untuk suatu tujuan yang tidak komersial, tanpa ada perhatian terhadap hal-hal yang bersifat mencari laba (moneter). Organisasi nirlaba ini meliputi rumah ibadah, sekolah negeri, derma publik, rumah sakit dan klinik publik, organisasi politis, bantuan masyarakat dalam hal perundang-undangan, organisasi jasa sukarelawan, serikat buruh, asosiasi profesional, institut riset, museum, dan beberapa para petugas pemerintah.
+Organisasi nirlaba (disingkat NPO) adalah suatu organisasi yang bersasaran pokok untuk mendukung suatu isu atau perihal di dalam menarik perhatian publik untuk suatu tujuan yang tidak komersial, tanpa ada perhatian terhadap hal-hal yang bersifat mencari laba (moneter). Organisasi nirlaba ini meliputi rumah ibadah, sekolah negeri, derma publik, rumah sakit dan klinik publik, organisasi politis, bantuan masyarakat dalam hal perundang-undangan, organisasi jasa sukarelawan, serikat buruh, asosiasi profesional, institut riset, museum, dan beberapa para petugas pemerintah.
 ## Perbedaan organisasi nirlaba dengan organisasi laba
 Banyak hal yang membedakan antara organisasi nirlaba dengan organisasi lainnya (laba). Dalam hal kepemilikan, tidak jelas siapa sesungguhnya 'pemilik' organisasi nirlaba, apakah anggota, klien, atau donatur. Pada organisasi laba, pemilik jelas memperoleh untung dari hasil usaha organisasinya. Dalam hal donatur, organisasi nirlaba membutuhkannya sebagai sumber pendanaan. Hal ini berbeda dengan organisasi laba yang telah memiliki sumber pendanaan yang jelas, yakni dari keuntungan usahanya. Dalam hal penyebaran tanggung jawab, pada organisasi laba telah jelas siapa yang menjadi Dewan Komisaris, yang kemudian memilih seorang Direktur Pelaksana. Sedangkan pada organisasi nirlaba, hal ini tidak mudah dilakukan. Anggota Dewan Komisaris bukanlah 'pemilik' organisasi.
 ## Pajak bagi organisasi nirlaba

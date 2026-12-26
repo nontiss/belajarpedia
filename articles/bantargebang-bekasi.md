@@ -2,7 +2,7 @@
 title: Bantargebang, Bekasi
 category: DAS Bekasi
 summary: Bantargebang adalah sebuah kecamatan di Kota Bekasi, Provinsi Jawa Barat, Indonesia. Kecamatan ini dimekarkan dari kecamatan Setu pada tanggal 24 Desember 1981 melalui Peraturan Pemerintah (PP) nomor 53 tahun 1981.
-tags: das bekasi, bantargebang, bekasi
+tags: bantargebang, bekasi
 ---
 
 Bantargebang adalah sebuah kecamatan di Kota Bekasi, Provinsi Jawa Barat, Indonesia. Kecamatan ini dimekarkan dari kecamatan Setu pada tanggal 24 Desember 1981 melalui Peraturan Pemerintah (PP) nomor 53 tahun 1981.
@@ -12,7 +12,7 @@ Salah satu bukti tertua mengenai keberadaan Bantargebang dapat ditemukan dalam p
 Peta ini menandai dua situs penting di aliran Kali Bekasi, yaitu benteng Fort Bacassie (Bekasi) di muara dan Bantengombang (Bantargebang) di hulu, yang terletak di pinggir Kali Bekasi.
 Setelah kemerdekaan Indonesia, pada tahun 1950, wilayah Bantargebang bersama wilayah utara Kawedanan Jonggol lainnya, seperti Cibarusah, Lemahabang, Serang, dan Kranggan, dimasukkan ke dalam Kabupaten Jatinegara, tepatnya Kewedanaan Tambun. Namun, pada tahun yang sama, wilayah ini kemudian dimekarkan menjadi bagian dari Kabupaten Bekasi.
 ## Etimologi
-Nama Bantargebang berasal dari kata bantar , yang berarti 'bantaran' atau 'pinggiran', dan gebang , yang merujuk pada 'pohon sejenis palem' atau 'nipah'. Nama ini kemungkinan mencerminkan peran Bantargebang sebagai batas wilayah pedalaman di sekitar aliran sungai.
+Nama Bantargebang berasal dari kata bantar, yang berarti 'bantaran' atau 'pinggiran', dan gebang, yang merujuk pada 'pohon sejenis palem' atau 'nipah'. Nama ini kemungkinan mencerminkan peran Bantargebang sebagai batas wilayah pedalaman di sekitar aliran sungai.
 Kedatangan Syarif Hidayat ke Bantargebang bertujuan menyebarluaskan ajaran Islam serta mengurus pemerintahan sebagai utusan Sultan Demak. Setelah menyelesaikan tugasnya di Cirebon, Tasikmalaya, dan Banten, ia tiba di Bantargebang. Menurut cerita, terjadi peristiwa luar biasa ketika Syarif Hidayat berada di sebuah acara hajatan. Seorang anak yang baru menjalani proses sunat tidak berhenti menangis, meskipun berbagai upaya telah dilakukan oleh penduduk setempat.
 ## Profesi penduduk
 Mayoritas penduduk Bantargebang bekerja sebagai buruh, terutama di sektor informal. Namun, di kelurahan Sumur Batu, profesi masyarakat lebih bervariasi, dengan banyak penduduk yang berprofesi sebagai petani, karena adanya lahan pertanian, terutama sawah, yang masih mendominasi wilayah ini.

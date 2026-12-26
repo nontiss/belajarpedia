@@ -1,15 +1,15 @@
 ---
 title: Paus Bonifasius VI
 category: Pemimpin agama Katolik
-summary: Paus Bonifasius VI ( ; meninggal 26 April 896), penduduk asli Roma, menjabat sebentar sebagai uskup Roma dan penguasa Negara Kepausan pada bulan April 896.
-tags: pemimpin agama katolik, kematian 896, paus, bonifasius
+summary: Paus Bonifasius VI (meninggal 26 April 896), penduduk asli Roma, menjabat sebentar sebagai uskup Roma dan penguasa Negara Kepausan pada bulan April 896.
+tags: kematian 896, paus, bonifasius
 ---
 
-Paus Bonifasius VI ( ; meninggal 26 April 896), penduduk asli Roma, menjabat sebentar sebagai uskup Roma dan penguasa Negara Kepausan pada bulan April 896. Ia terpilih sebagai hasil dari kerusuhan yang terjadi segera setelah kematian Paus Formosus pada tanggal 4 April. Sebelum masa pemerintahannya, ia telah dua kali dijatuhi hukuman pencabutan jabatan sebagai subdiakon dan sebagai imam. Setelah masa jabatannya selama lima belas hari, ada yang mengatakan bahwa ia meninggal karena penyakit asam urat,
+Paus Bonifasius VI (meninggal 26 April 896), penduduk asli Roma, menjabat sebentar sebagai uskup Roma dan penguasa Negara Kepausan pada bulan April 896. Ia terpilih sebagai hasil dari kerusuhan yang terjadi segera setelah kematian Paus Formosus pada tanggal 4 April. Sebelum masa pemerintahannya, ia telah dua kali dijatuhi hukuman pencabutan jabatan sebagai subdiakon dan sebagai imam. Setelah masa jabatannya selama lima belas hari, ada yang mengatakan bahwa ia meninggal karena penyakit asam urat,
 Sejarawan kepausan Caesar Baronius menggambarkannya sebagai 'monster menjijikkan' yang bersalah atas perzinahan dan pembunuhan.
 Pada sebuah sinode di Roma yang diadakan oleh Yohanes IX pada tahun 898, pemilihannya dinyatakan batal dan tidak sah. Kemudian, kemungkinan besar ia bertugas sebagai sub-diakon atau imam sebelum terpilih menjadi Paus.
 ## Kehidupan Awal
-Bonifasius VI lahir di Roma sekitar pertengahan abad ke-9. Nama ayahnya adalah Adrianus , yang menurut beberapa sumber merupakan seorang pejabat gerejawi di kota Roma. Masa mudanya tidak banyak tercatat dalam sejarah, tetapi ia diduga tumbuh dalam lingkungan keagamaan yang menjadikannya seorang imam yang saleh.
+Bonifasius VI lahir di Roma sekitar pertengahan abad ke-9. Nama ayahnya adalah Adrianus, yang menurut beberapa sumber merupakan seorang pejabat gerejawi di kota Roma. Masa mudanya tidak banyak tercatat dalam sejarah, tetapi ia diduga tumbuh dalam lingkungan keagamaan yang menjadikannya seorang imam yang saleh.
 ## Karier Gerejawi
 Sebelum diangkat menjadi Paus, Bonifasius VI dikenal sebagai seorang imam yang pernah menjabat sebagai subdiakon. Beberapa catatan juga menyebutkan bahwa ia sempat menjadi uskup sebelum diangkat ke takhta kepausan, meskipun ada kontroversi mengenai validitas penahbisannya karena masalah disiplin yang pernah ia alami.
 Bonifasius VI diangkat menjadi Paus setelah kematian Paus Formosus pada tanggal 4 April 896 M. Namun, pemilihannya sebagai Paus terjadi di tengah tekanan politik yang kuat dari faksi-faksi yang bersaing di Roma, khususnya keluarga Spoletan yang memiliki pengaruh besar pada masa itu.

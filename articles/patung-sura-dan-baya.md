@@ -2,7 +2,7 @@
 title: Patung Sura dan Baya
 category: Patung di Indonesia
 summary: Patung Sura dan Baya (Hanacaraka: ꦥꦠꦁꦬꦦꦫꦭꦤ꧀ꦬꦪ) adalah ikon paling terkenal dan juga pemandu Kota Surabaya dan Madura. Patung tersebut terdiri dari dua jenis binatang, hiu dan buaya.
-tags: patung di indonesia, kota surabaya, monumen di jawa timur, patung
+tags: kota surabaya, monumen di jawa timur, patung
 ---
 
 Patung Sura dan Baya (Hanacaraka: ꦥꦠꦁꦬꦦꦫꦭꦤ꧀ꦬꦪ) adalah ikon paling terkenal dan juga pemandu Kota Surabaya dan Madura. Patung tersebut terdiri dari dua jenis binatang, hiu dan buaya. Patung ini terdapat di tiga tempat di Kota Surabaya dan juga satu di Korea Selatan.

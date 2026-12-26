@@ -1,11 +1,11 @@
 ---
 title: Jalan Katalan
 category: Katalonia pada tahun 2013
-summary: Jalan Katalan ( ), juga disebut Jalan Katalonia menuju Kemerdekaan ( ), adalah rantai manusia sepanjang yang diadakan untuk mendukung kemerdekaan Katalonia dari Spanyol.
-tags: katalonia pada tahun 2013, gerakan kemerdekaan katalonia, politik katalonia, jalan, katalan
+summary: Jalan Katalan, juga disebut Jalan Katalonia menuju Kemerdekaan, adalah rantai manusia sepanjang yang diadakan untuk mendukung kemerdekaan Katalonia dari Spanyol.
+tags: gerakan kemerdekaan katalonia, politik katalonia, jalan, katalan
 ---
 
-Jalan Katalan ( ), juga disebut Jalan Katalonia menuju Kemerdekaan ( ), adalah rantai manusia sepanjang yang diadakan untuk mendukung kemerdekaan Katalonia dari Spanyol. Rantai ini diadakan oleh Assemblea Nacional Catalana (ANC), dan berlangsung di Katalonia pada tanggal 11 September 2013, yang merupakan Hari Nasional Katalonia. Departemen Urusan Dalam Negeri Katalonia memperkirakan jumlah peserta acara ini adalah 1,6 juta. Acara protes ini didukung oleh 14 kelompok nonpemerintah.
+Jalan Katalan, juga disebut Jalan Katalonia menuju Kemerdekaan, adalah rantai manusia sepanjang yang diadakan untuk mendukung kemerdekaan Katalonia dari Spanyol. Rantai ini diadakan oleh Assemblea Nacional Catalana (ANC), dan berlangsung di Katalonia pada tanggal 11 September 2013, yang merupakan Hari Nasional Katalonia. Departemen Urusan Dalam Negeri Katalonia memperkirakan jumlah peserta acara ini adalah 1,6 juta. Acara protes ini didukung oleh 14 kelompok nonpemerintah.
 Rencana Jalan Katalan pertama kali dipresentasikan pada 19 Juni 2013 di Museu d'Història de Catalunya dengan inspirasi dari Jalan Baltik pada tahun 1989. Presentasi tersebut menghadirkan Henn Karits dan Ülo Laanoja, dua anggota organisasi yang mengadakan Jalan Baltik. Tiga minggu sebelum acara, lebih dari 350.000 orang telah mendaftarkan diri untuk berpartisipasi. Secara keseluruhan, penyelenggara memobilisasi 1.500 bus dan 30.000 sukarelawan untuk membantu mengadakan acara.
 ## Pendahulu dalam sejarah
 Pada 23 Agustus 1989, Jalan Baltik diadakan oleh rakyat Estonia, Latvia, dan Lituania.

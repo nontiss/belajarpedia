@@ -1,16 +1,16 @@
 ---
 title: Bandar Udara Internasional Eduardo Gomes
 category: Bandar udara di Brasil
-summary: Bandar Udara Internasional Brigadeiro Eduardo Gomes-Manaus , adalah bandar udara utama yang melayani kota Manaus, Brasil. Bandara ini diberi nama untuk menghormati politikus Brasil dan figur militer Marsekal Madya Eduardo Gomes (1896–1981).
-tags: bandar udara di brasil, bandar, udara, internasional
+summary: Bandar Udara Internasional Brigadeiro Eduardo Gomes-Manaus, adalah bandar udara utama yang melayani kota Manaus, Brasil. Bandara ini diberi nama untuk menghormati politikus Brasil dan figur militer Marsekal Madya Eduardo Gomes (1896–1981).
+tags: bandar, udara, internasional
 ---
 
-Bandar Udara Internasional Brigadeiro Eduardo Gomes-Manaus , adalah bandar udara utama yang melayani kota Manaus, Brasil. Bandara ini diberi nama untuk menghormati politikus Brasil dan figur militer Marsekal Madya Eduardo Gomes (1896–1981).
+Bandar Udara Internasional Brigadeiro Eduardo Gomes-Manaus, adalah bandar udara utama yang melayani kota Manaus, Brasil. Bandara ini diberi nama untuk menghormati politikus Brasil dan figur militer Marsekal Madya Eduardo Gomes (1896–1981).
 Pada tahun 2010 bandara ini berada di peringkat ketiga dalam hal penanganan kargo di Brasil, membuatnya menjadi salah satu bandara tersibuk di negaranya. Bandara ini dioperasikan oleh Infraero.
 ## Sejarah
 Bandar Udara Internasional Brigadeiro Eduardo Gomes menggantikan Bandar Udara Ponta Pelada sebagai bandar udara utama di Manaus pada tahun 1976. Ponta Pelada kemudian diganti namanya menjadi Pangkalan Angkatan Udara Manaus dan mulai secara eksklusif menangani operasi militer.
-Pembangunan dari bandara dimulai pada tahun 1972 dan secara resmi dibuka pada 31 Maret 1976. Bandara ini merupakan salah satu yang paling modern di Brasil dan menjasi bandara pertama yang mengoperasikan garbarata. Meskipun sebelumnya direncanakan bernama Bandar Udara Supersonik dari Manaus , secara resmi namanya adalah Eduardo Gomes berdasarkan peraturan no. 5.967 11 Desember 1973.
-Bandara ini memiliki dua bagunan terminal penumpang. Terminal Penumpang 1 menerima penerbangan domestik dan internasional dan Terminal Penumpang 2, yang secara tidak resmi bernama "Eduardinho" ( Eduardo Kecil ), dibuka pada 12 Maret 1985, menerima penerbangan umum. Lebih lanjut, bandara ini memiliki tiga terminal kargo, dibuka pada tahun 1976, 1980 dan 2004. Terminal ini memiliki total luas 49.000 m2 dan dapat menangani kargo hingga to 12.000 t/bulan. Terminal Kargo 1 dan 2 menangani barang untuk eksport dan Terminal Kargo 3 untuk barang Import.
+Pembangunan dari bandara dimulai pada tahun 1972 dan secara resmi dibuka pada 31 Maret 1976. Bandara ini merupakan salah satu yang paling modern di Brasil dan menjasi bandara pertama yang mengoperasikan garbarata. Meskipun sebelumnya direncanakan bernama Bandar Udara Supersonik dari Manaus, secara resmi namanya adalah Eduardo Gomes berdasarkan peraturan no. 5.967 11 Desember 1973.
+Bandara ini memiliki dua bagunan terminal penumpang. Terminal Penumpang 1 menerima penerbangan domestik dan internasional dan Terminal Penumpang 2, yang secara tidak resmi bernama "Eduardinho" (Eduardo Kecil), dibuka pada 12 Maret 1985, menerima penerbangan umum. Lebih lanjut, bandara ini memiliki tiga terminal kargo, dibuka pada tahun 1976, 1980 dan 2004. Terminal ini memiliki total luas 49.000 m2 dan dapat menangani kargo hingga to 12.000 t/bulan. Terminal Kargo 1 dan 2 menangani barang untuk eksport dan Terminal Kargo 3 untuk barang Import.
 Pusat Pertahanan Udara dan Pengendali Lalu Lintas Udara Gabungan Brasil bagian 4 (Cindacta IV) berlokasi di sekitar bandara ini.
 ## Terminal, maskapai, dan destinasi
 ## Penumpang

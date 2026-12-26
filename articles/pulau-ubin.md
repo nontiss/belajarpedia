@@ -2,12 +2,12 @@
 title: Pulau Ubin
 category: Pulau di Singapura
 summary: Pulau Ubin ialah pulau kecil (10 km2) yang terletak di timur laut Singapura, di samping Pulau Tekong. Di sini banyak tambang granit yang ditinggalkan di sini. Menurut orang-orang Melayu, pulau ini juga dikenal sebagai Pulau Batu Ubin.
-tags: pulau di singapura, pulau
+tags: pulau
 ---
 
 Pulau Ubin ialah pulau kecil (10 km2) yang terletak di timur laut Singapura, di samping Pulau Tekong. Di sini banyak tambang granit yang ditinggalkan di sini. Menurut orang-orang Melayu, pulau ini juga dikenal sebagai Pulau Batu Ubin. Batu-batu di pulau ini digunakan untuk membuat ubin lantai pada masa lalu dan dipanggil "Jubin", yang kemudian disingkat Ubin.
 ## Legenda
-Legenda mengatakan bahwa Pulau Ubin terbentuk saat 3 binatang dari Singapura ( katak, babi dan gajah) menantang satu sama lain berlomba mencapai pesisir Johor. Binatang yang kalah akan berubah menjadi batu. Ketiganya menjumpai banyak kesulitan dan tak sanggup mencapai pesisir Johor. Oleh karena itu, secara bersama-sama gajah dan babi berubah menjadi Pulau Ubin sedangkan katak menjadi Pulau Sekudu atau Pulau Katak.
+Legenda mengatakan bahwa Pulau Ubin terbentuk saat 3 binatang dari Singapura (katak, babi dan gajah) menantang satu sama lain berlomba mencapai pesisir Johor. Binatang yang kalah akan berubah menjadi batu. Ketiganya menjumpai banyak kesulitan dan tak sanggup mencapai pesisir Johor. Oleh karena itu, secara bersama-sama gajah dan babi berubah menjadi Pulau Ubin sedangkan katak menjadi Pulau Sekudu atau Pulau Katak.
 ## Sejarah
 Pertambangan granit mendukung beberapa ribu pemukim pada 1960an, tetapi hanya 1.000 penduduk tinggal di sini kini. Juga salah satu dari sangat sedikitnya pulau lepas pantai di Singapura yang tetap dihuni.
 Pada 3 Juni 2005, pemerintah Singapura memerintahkan bahwa seluruh petani yang memelihara unggas di pulau itu untuk dikapalkan ke tanah utama Singapura dan dipelihara di perkrbunan yang diakui pemerintah dari 17 Juni 2005, segera setelah flu burung dari Malaysia. Dalam pertukaran, penduduk asli ditawari paket perumahan HDB, walau mereka dapat memilih tinggal di pulau itu.

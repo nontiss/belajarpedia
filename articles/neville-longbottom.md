@@ -2,7 +2,7 @@
 title: Neville Longbottom
 category: Gryffindor
 summary: Neville Longbottom (lahir pada tanggal 30 Juli 1980) adalah karakter fiksi dalam seri Harry Potter karangan J. K. Rowling.
-tags: gryffindor, neville, longbottom
+tags: neville, longbottom
 ---
 
 Neville Longbottom (lahir pada tanggal 30 Juli 1980) adalah karakter fiksi dalam seri Harry Potter karangan J. K. Rowling.
@@ -18,7 +18,7 @@ Kehilangan orang tua akibat menderita kegilaan, sangat memengaruhi Neville. Misa
 Neville juga memiliki seorang kakek (adik Augusta), Algie, yang sering kali disebutkan, dan memberinya Trevor, yang tampaknya selalu ingin melepaskan diri dari Neville. Algie-lah yang mendorong Neville dari dermaga, dan menjatuhkan Neville dari jendela untuk memancing kekuatan sihirnya. Namun Algie tidak pernah muncul sampai dengan Buku Keenam.
 ## Sifat dan Kepribadian
 Ketidakpercayaan diri Neville sangat memengaruhi kemampuannya sebagai penyihir-yang-masih-belajar; biarpun berdarah murni, Neville tidak menunjukkan kemampuan sihirnya sehingga sering kali mendapat kesulitan. Meski demikian, kadang-kadang muncul kekuatan tersembunyi dan potensial di saat yang tak terduga, misalnya berhasil menjungkirkan Profesor Flitwick di kelas, dan kemajuan pesat yang diperlihatkan Neville pada praktik Pertahanan terhadap Ilmu Hitam di Laskar Dumbledore (LD). Neville menggunakan tongkat sihir ayahnya, yang kemungkinan menjadi salah satu faktor pendukung, karena di dunia sihir dalam Harry Potter "tongkatlah yang memilih penyihir" – bukan sebaliknya. Neville juga memiliki tekad kuat, misalnya di Harry Potter dan Batu Bertuah ketika ia menghalangi Ron, Harry, dan Hermione untuk keluar dari Ruang Rekreasi Gryffindor dan kemudian di Harry Potter dan Orde Phoenix.
-Neville juga dikenal karena sangat pelupa; ia mencoba menggunakan Remembral di awal seri, tetapi tidak pernah ingat apa yang dilupakannya. Kemungkinan penyakit lupa pada Neville ini diakibatkan efek dari jampi memori ( Obliviate ) yang dikenakan padanya karena ia menjadi saksi penyiksaan kedua orang tuanya.
+Neville juga dikenal karena sangat pelupa; ia mencoba menggunakan Remembral di awal seri, tetapi tidak pernah ingat apa yang dilupakannya. Kemungkinan penyakit lupa pada Neville ini diakibatkan efek dari jampi memori (Obliviate) yang dikenakan padanya karena ia menjadi saksi penyiksaan kedua orang tuanya.
 ## Neville Dalam Harry Potter dan Orde Phoenix
 Dalam Harry Potter and the Order of the Phoenix peran Neville dalam cerita semakin besar. Kemampuan sihirnya meningkat, seperti yang ia tunjukkan dalam latihan LD. Tampaknya Neville berniat membalaskan dendam untuk orang tuanya, terutama setelah Lestrange kabur dari Azkaban. Ketika berhadapan dengan Bellatrix Lestrange di Kementerian Sihir, Neville dikuasai kemarahan yang nyaris menjatuhkan seorang Pelahap Maut yang memeganginya. Neville juga memegang peranan kunci ketidaktahuan Voldemort untuk mengetahui Ramalan tentang Voldermort dan Harry, karena dia tahu persis bahwa Ramalan tersebut pecah di depan matanya.
 Dumbledore di akhir cerita mengungkapkan pada Harry bahwa yang dimaksud dalam Ramalan yang dibuat oleh Sybill Trelawney itu bisa saja mengacu pada Neville, karena Harry dan Neville sama-sama lahir di akhir bulan Juli, dan orang tua mereka juga sama-sama menentang Voldemord. Namun bagian yang tidak diketahui Voldermort adalah:

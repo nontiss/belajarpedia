@@ -1,11 +1,11 @@
 ---
 title: Chris John
 category: Petinju Indonesia
-summary: Yohannes Christian John , atau lebih dikenal sebagai Chris John ( ) prigi Banjarnegara adalah seorang Petinju Indonesia. Chris dijuluki sebagai The Dragon.
-tags: petinju indonesia, juara dunia tinju kelas bulu, juara dunia tinju wba, chris
+summary: Yohannes Christian John, atau lebih dikenal sebagai Chris John prigi Banjarnegara adalah seorang Petinju Indonesia. Chris dijuluki sebagai The Dragon.
+tags: juara dunia tinju kelas bulu, juara dunia tinju wba, chris
 ---
 
-Yohannes Christian John , atau lebih dikenal sebagai Chris John ( ) prigi Banjarnegara adalah seorang Petinju Indonesia. Chris dijuluki sebagai The Dragon. Chris John mencatatkan rekor sebagai juara dunia kelas bulu pertama yang berasal dari Indonesia, mencatatkan rekor sebagai petinju kedua terlama yang menjadi juara dunia kelas bulu sepanjang masa, serta mencatatkan rekor sebagai peringkat kedua dalam daftar petinju yang paling sering mempertahankan gelar juara dunia kelas bulu sepanjang masa. Ia tercatat sebagai petinju Indonesia kelima yang berhasil meraih gelar juara dunia, setelah Ellyas Pical, Nico Thomas, Ajib Albarado dan Suwito Lagola.
+Yohannes Christian John, atau lebih dikenal sebagai Chris John prigi Banjarnegara adalah seorang Petinju Indonesia. Chris dijuluki sebagai The Dragon. Chris John mencatatkan rekor sebagai juara dunia kelas bulu pertama yang berasal dari Indonesia, mencatatkan rekor sebagai petinju kedua terlama yang menjadi juara dunia kelas bulu sepanjang masa, serta mencatatkan rekor sebagai peringkat kedua dalam daftar petinju yang paling sering mempertahankan gelar juara dunia kelas bulu sepanjang masa. Ia tercatat sebagai petinju Indonesia kelima yang berhasil meraih gelar juara dunia, setelah Ellyas Pical, Nico Thomas, Ajib Albarado dan Suwito Lagola.
 ## Masa kecil
 Chris John merupakan putra kedua dari empat bersaudara dari pasangan Johan Tjahjadi (alias Tjia Foek Sem) dan Maria Warsini. Johan Tjahjadi yang mantan petinju amatir, memperkenalkan dunia tinju pada Chris John dan adiknya Adrian sejak mereka berusia 5 tahun. Setelah bertanding dalam beberapa kejuaraan amatir di Banjarnegara, Chris John kemudian direkrut oleh pelatih tinju kenamaan, Sutan Rambing, di Semarang. Sejak kecil, Chris John juga berlatih olahraga beladiri Wushu.
 ## Awal karier
@@ -14,7 +14,7 @@ Chris John kemudian terjun ke dunia tinju profesional pada tahun 1998 dalam debu
 Setelah beberapa kali bertanding dalam perebutan gelar nasional, Chris John berhasil menundukkan rekan senegaranya Soleh Sundava pada tahun 2001 untuk merebut gelar PABA kelas bulu.
 ## Kejuaraan dunia
 ## Meraih gelar juara kelas bulu WBA
-Kesempatan emas bagi Chris John dan bangsa Indonesia tiba saat Chris John berkesempatan menantang Oscar Leon dari Kolombia pada 26 September 2003 di Bali. Chris John menang angka tipis (split decision) dalam pertandingan 12 ronde tersebut, dan dinyatakan berhak menyandang gelar juara dunia WBA sementara ( interim title ).
+Kesempatan emas bagi Chris John dan bangsa Indonesia tiba saat Chris John berkesempatan menantang Oscar Leon dari Kolombia pada 26 September 2003 di Bali. Chris John menang angka tipis (split decision) dalam pertandingan 12 ronde tersebut, dan dinyatakan berhak menyandang gelar juara dunia WBA sementara (interim title).
 Tak lama, WBA "menghibahkan" gelar juara definitif (bukan lagi gelar interim) kepada Chris John, saat sang juara bertahan Derrick Gainer dari Amerika Serikat kalah angka dari Juan Manuel Marquez (Meksiko, juara IBF). Saat itu, sesuai peraturan badan tinju WBA, Marquez dinyatakan sebagai juara super (super champion) WBA karena berhasil menyatukan dua gelar WBA dan IBF, dan Chris John sebagai juara reguler.
 ## Menang melawan Osamu Sato di Tokyo, Jepang
 Meskipun demikian, gelar WBA definitif tersebut hanya dipandang sebelah mata oleh pers Indonesia, dan Chris John dianggap sebagai juara di atas kertas belaka. Namun semua pandangan miring itu terhapus saat dengan perkasa Chris John mengalahkan lawannya Osamu Sato (Jepang) di Ariake Colliseum, Tokyo, Jepang, pada 4 Juni 2004. Chris John menang angka mutlak atas lawannya yang didukung oleh suporter tuan rumah. Dengan kemenangan itu, selain mendapat pengakuan di Indonesia, Chris John juga menjadi sangat populer di Jepang. Saat turun dari tangga pesawat, seluruh pilot dan awak pesawat Garuda Indonesia memberi hormat ala militer kepada Chris John dan tim.

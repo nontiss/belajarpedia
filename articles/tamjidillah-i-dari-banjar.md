@@ -1,15 +1,15 @@
 ---
 title: Tamjidillah I dari Banjar
 category: Sejarah Kalimantan
-summary: Tamjidillah I , atau yang dikenal sebagai Sultan Sepuh (Jawi: ), adalah Sultan Banjar yang memerintah sejak 1734 hingga pengunduran dirinya pada tahun 1759.
-tags: sejarah kalimantan, kematian 1767, sultan banjar, tamjidillah, banjar
+summary: Tamjidillah I, atau yang dikenal sebagai Sultan Sepuh (Jawi), adalah Sultan Banjar yang memerintah sejak 1734 hingga pengunduran dirinya pada tahun 1759.
+tags: kematian 1767, sultan banjar, tamjidillah, banjar
 ---
 
-Tamjidillah I , atau yang dikenal sebagai Sultan Sepuh (Jawi: ), adalah Sultan Banjar yang memerintah sejak 1734 hingga pengunduran dirinya pada tahun 1759. Ia memerintah menggantikan Hamidullah dari Banjar dan memerintah sebagai "Wali Sultan."
+Tamjidillah I, atau yang dikenal sebagai Sultan Sepuh (Jawi), adalah Sultan Banjar yang memerintah sejak 1734 hingga pengunduran dirinya pada tahun 1759. Ia memerintah menggantikan Hamidullah dari Banjar dan memerintah sebagai "Wali Sultan."
 ## Berkuasa (1734–1759)
 ## Tahun-tahun awal
 Pangeran Sepuh atau Tamjidillah I awalnya menjabat sebagai Pangeran Mangkubumi, tetapi kemudian setelah kemangkatan Sultan Hamidullah, maka ia bertindak sebagai Wali Sultan (wali penguasa) karena pewaris takhta, Pangeran Muhammad masih kecil dan belum mencapai umur 18 tahun.
-Akan tetapi, ia kemudian mengangkat dirinya menjadi sultan dengan gelar "Sultan Sepuh" (artinya Sultan tua). Sementara itu, ia memberikan Putra Mahkota kecil gelar "Ratu Anom" ( ). Ia kemudian mengangkat saudaranya, Pangeran Mas, sebagai kepala daerah Negara.
+Akan tetapi, ia kemudian mengangkat dirinya menjadi sultan dengan gelar "Sultan Sepuh" (artinya Sultan tua). Sementara itu, ia memberikan Putra Mahkota kecil gelar "Ratu Anom". Ia kemudian mengangkat saudaranya, Pangeran Mas, sebagai kepala daerah Negara.
 Pada tahun 1747, Kyai Martajaya, seorang Banjar dilantik sebagai syahbandar (biasanya jabatan syahbandar dipegang oleh orang Gujarat atau Tionghoa). Kyai Martaraga dilantik menjadi penghulu (ulama keraton) tahun 1752. Kyai Ingabehi Surengrana yang berasal dari Margasari memegang jabatan Puspawana (petugas yang mengurus ternak, padang perburuan, dan sungai untuk persediaan ikan bagi warga istana). Sepupu Tamjidillah yang bernama Pangeran Suryanata menjadi ketua Dewan Mahkota. Ia tinggal di Martapura dan meninggal tahun 1750. Putera almarhum yang bernama Pangeran Prabukasuma menggantikan sebagai ketua Dewan Mahkota. Beberapa anggota Dewan Mahkota tinggal di luar Kayu Tangi yaitu Pangeran Marta dan Pangeran Ulahnegara yang tinggal di Margasari dan Pangeran Wiranata tinggal di Tapin
 ## Perjanjian dengan Belanda
 ## Perjanjian 18 Mei 1747
@@ -25,6 +25,6 @@ Panembahan Sepuh kemudian meninggal dunia pada tahun 1767, dengan nama anumerta 
 ## Versi kedua
 Versi silsilah lain dari Sultan Tamjidillah I dari Museum Candi Agung di Amuntai menyebut Sultan Tamjidillah I sebagai keturunan Sultan Tahmidullah I dan keponakan Sultan Kuning.
 ## Versi ketiga
-Versi ketiga berasal dari naskah hikayat kuno Tutur Candi , tetapi dalam silsilah ini terdapat satu generasi yang hilang.
+Versi ketiga berasal dari naskah hikayat kuno Tutur Candi, tetapi dalam silsilah ini terdapat satu generasi yang hilang.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Tamjidillah_I_dari_Banjar

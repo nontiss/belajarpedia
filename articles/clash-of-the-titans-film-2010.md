@@ -2,7 +2,7 @@
 title: Clash of the Titans (film 2010)
 category: Film Amerika Serikat tahun 2010
 summary: Clash of the Titans adalah film 2010 yang merupakan film daur ulang dari film tahun 1981 dengan judul yang sama juga, film ini menceritakan tentang mitologi Yunani dengan Perseus sebagai tokoh utamanya.
-tags: film amerika serikat tahun 2010, film daur ulang, clash, titans
+tags: film daur ulang, clash, titans
 ---
 
 Clash of the Titans adalah film 2010 yang merupakan film daur ulang dari film tahun 1981 dengan judul yang sama juga, film ini menceritakan tentang mitologi Yunani dengan Perseus sebagai tokoh utamanya. Clash of the Titans 2010 ini disutradarai oleh Louis Leterrier dan menampilkan Sam Worthington sebagai bintang utamanya.

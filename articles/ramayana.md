@@ -2,7 +2,7 @@
 title: Ramayana
 category: Ramayana
 summary: Rāmāyana adalah sebuah wiracarita (kisah kepahlawanan) dari India yang digubah oleh Walmiki atau Balmiki.
-tags: ramayana, sastra hindu, mitologi hindu
+tags: sastra hindu, mitologi hindu
 ---
 
 Rāmāyana adalah sebuah wiracarita (kisah kepahlawanan) dari India yang digubah oleh Walmiki atau Balmiki.

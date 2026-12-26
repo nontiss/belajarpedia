@@ -1,15 +1,15 @@
 ---
 title: Ratu Shima
 category: Tokoh dari Jepara
-summary: Shima adalah Permaisuri Raja Kartikeyasingha Raja Kalingga saat berpusat di Kalingga selatan (Kediri) ,Lalu Ratu Shima Memindahkan kekuasaan Kalingga di Kalinggapura, dekat dengan gunung Lamuria atau Muria di Jawa tengah (594–782) M.
-tags: tokoh dari jepara, kerajaan kalingga, tokoh jawa tengah, shima
+summary: Shima adalah Permaisuri Raja Kartikeyasingha Raja Kalingga saat berpusat di Kalingga selatan (Kediri),Lalu Ratu Shima Memindahkan kekuasaan Kalingga di Kalinggapura, dekat dengan gunung Lamuria atau Muria di Jawa tengah (594–782) M.
+tags: kerajaan kalingga, tokoh jawa tengah, shima
 ---
 
-Shima adalah Permaisuri Raja Kartikeyasingha Raja Kalingga saat berpusat di Kalingga selatan (Kediri) ,Lalu Ratu Shima Memindahkan kekuasaan Kalingga di Kalinggapura, dekat dengan gunung Lamuria atau Muria di Jawa tengah (594–782) M.
-Namun Ketika Raja Kartikeyasingha wafat saat Memerintah di Kediri, Sang Permaisuri memindahkan takhta Kerajaan Kalingga Dengan gelar Sri Maharani Mahissasuramardini Satyaputikeswara . Kekuasaan pindah di Kalingga, Keling Jepara Jawa Tengah.
+Shima adalah Permaisuri Raja Kartikeyasingha Raja Kalingga saat berpusat di Kalingga selatan (Kediri),Lalu Ratu Shima Memindahkan kekuasaan Kalingga di Kalinggapura, dekat dengan gunung Lamuria atau Muria di Jawa tengah (594–782) M.
+Namun Ketika Raja Kartikeyasingha wafat saat Memerintah di Kediri, Sang Permaisuri memindahkan takhta Kerajaan Kalingga Dengan gelar Sri Maharani Mahissasuramardini Satyaputikeswara. Kekuasaan pindah di Kalingga, Keling Jepara Jawa Tengah.
 ## Biografi
 Ratu Shima atau Shima putri Hyang Syailendra putra Santanu adalah Permaisuri Raja Kartikeyasingha, Ayahanda Kartikeyasingha adalah Raja Kirathasingha (632 - 648) M. Sedangkan Ibunda Kartikeyasingha berasal dari Kerajaan Melayu Sribuja yang beribu kota di Palembang. Raja Melayu Sribuja yang dikalahkan Sriwijaya tahun 683 M adalah kakak dari ibunda Prabu Kartikeyasingha.
-Ratu Sima adalah putri seorang pendeta di wilayah Jawa kuno . Ia dilahirkan tahun 611 M di sekitar wilayah yang disebut Keling Jepara. Ia menjadi istri pangeran Kartikeyasingha Raja Kalingga selatan (Kediri). Pernikahan Kartikeyasingha dengan Ratu Shima melahirkan dua orang anak, yaitu Dewi Parwati dan Narayana (Iswara). Ratu Shima adalah pemeluk Hindu Siwa yang taat.
+Ratu Sima adalah putri seorang pendeta di wilayah Jawa kuno. Ia dilahirkan tahun 611 M di sekitar wilayah yang disebut Keling Jepara. Ia menjadi istri pangeran Kartikeyasingha Raja Kalingga selatan (Kediri). Pernikahan Kartikeyasingha dengan Ratu Shima melahirkan dua orang anak, yaitu Dewi Parwati dan Narayana (Iswara). Ratu Shima adalah pemeluk Hindu Siwa yang taat.
 Dewi Parwati, anak Ratu Shima, menikah dengan putra mahkota Kerajaan Galuh yang bernama Sang Jalantara dan menjadi raja Kerajaan Galuh ke-2 dengan gelar Prabu Suraghana (702-709) M dan berputri Dewi Sannaha.
 Dewi Sannaha dan Prabu Sanna menikah memiliki anak yang bernama Sanjaya, Rakai Mataram (723 - 732 M) yang kemudian 703/704 M, Sanjaya menikahi Dewi Sekar Kancana (Teja Kancana Ayupurnawangi) putri Rakyan Sundasembawa (mati muda) putra Sri Maharaja Tarusbawa, cucu Sri Maharaja Tarusbawa dari Kerajaan Sunda.
 Sehingga Maharaja Harisdarma sempat menjadi raja Kerajaan Galuh (ia merebut kembali takhta Galuh tahun 723 M dari tangan Purbasora yang merebut takhta Galuh tahun 716 M dari Prabu Sanna, ayahnya) dan raja Kerajaan Sunda (menerima takhta dari kakek mertuanya, Sri Maharaja Tarusbawa) tahun 723 M sehingga ia menjadi Maharaja Sunda dan Galuh (723-732) M.
@@ -42,9 +42,9 @@ Prasasti Sojomerto merupakan peninggalan Wangsa Sailendra yang ditemukan di Desa
 Prasasti ini bersifat keagamaan Siwais. Tulisannya terdiri dari 11 baris yang sebagian barisnya rusak terkikis usia.
 ## Teks prasasti
 Alih aksara prasasti:
-- ... – ryayon çrî sata ...
-- ... _ â kotî
-- ... namah ççîvaya
+-... – ryayon çrî sata...
+-... _ â kotî
+-... namah ççîvaya
 - bhatâra parameçva
 - ra sarvva daiva ku samvah hiya
 - – mih inan –is-ânda dapû
@@ -56,7 +56,7 @@ Alih aksara prasasti:
 ## Penafsiran prasasti
 Terjemahan inskripsi yang terbaca:
 - Sembah kepada Siwa Bhatara Paramecwara dan semua dewa-dewa
-- ... dari yang mulia Dapunta Selendra
+-... dari yang mulia Dapunta Selendra
 - Santanu adalah nama bapaknya, Bhadrawati adalah nama ibunya, Sampula adalah nama bininya dari yang mulia Selendra.
 ## Wafat
 Ratu Sima putri Hyang Syailendra putra Santanu mangkat tahun 695 M, 3 tahun sesudah Sri Jayanasa, Raja Sriwijaya meninggal 692 M.

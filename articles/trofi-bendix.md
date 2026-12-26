@@ -2,7 +2,7 @@
 title: Trofi Bendix
 category: Balapan udara
 summary: Trofi Bendix adalah sebuah ajang balapan udara yang diadakan di Amerika Serikat. Perlombaan transkontinental, dari satu titik ke titik lain, yang disponsori oleh Vincent Bendix, pendiri Bendix Corporation, dimulai pada tahun 1931 sebagai ba
-tags: balapan udara, trofi, bendix
+tags: trofi, bendix
 ---
 
 Trofi Bendix adalah sebuah ajang balapan udara yang diadakan di Amerika Serikat. Perlombaan transkontinental, dari satu titik ke titik lain, yang disponsori oleh Vincent Bendix, pendiri Bendix Corporation, dimulai pada tahun 1931 sebagai bagian dari Balapan Udara Nasional. Hadiah uang awal untuk para pemenang adalah $15.000. Balapan Trofi Bendix terakhir diadakan pada tahun 1962.

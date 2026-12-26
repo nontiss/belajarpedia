@@ -1,11 +1,11 @@
 ---
 title: Vladimir Agung
 category: Tokoh Kristen
-summary: Vladimir I Sviatoslavich atau Volodymyr I Sviatoslavych ( , Volodiměrъ Svętoslavičь ; c. 958 15 July 1015), digelari sebagai yang Agung , adalah pangeran Kiev yang pindah agama menjadi Kristen.
-tags: tokoh kristen, pangeran kiev, vladimir, agung
+summary: Vladimir I Sviatoslavich atau Volodymyr I Sviatoslavych (Volodiměrъ Svętoslavičь, c. 958 15 July 1015), digelari sebagai yang Agung, adalah pangeran Kiev yang pindah agama menjadi Kristen.
+tags: pangeran kiev, vladimir, agung
 ---
 
-Vladimir I Sviatoslavich atau Volodymyr I Sviatoslavych ( , Volodiměrъ Svętoslavičь ; c. 958 15 July 1015), digelari sebagai yang Agung , adalah pangeran Kiev yang pindah agama menjadi Kristen.
+Vladimir I Sviatoslavich atau Volodymyr I Sviatoslavych (Volodiměrъ Svętoslavičь, c. 958 15 July 1015), digelari sebagai yang Agung, adalah pangeran Kiev yang pindah agama menjadi Kristen.
 Ayah Vladimir adalah pangeran sviatoslav dari Dinasti Rurik. Setelah kematian ayahnya pada 972, Vladimir, yang saat itu Pangeran Novgorod, terpaksa melarikan diri ke Skandinavia tahun 976 setelah saudaranya yaropolk telah membunuh saudaranya yang lain oleg dan menaklukkan Rus Kiev. Di Swedia, dengan bantuan dari kerabat Ladejarl Håkon Sigurdsson, penguasa Norwegia, ia mengumpulkan pasukannya dan merebut kembali Novgorod dari yaropolk.
 Ia adalah cucu dari Santa Olega dari Kiev, Ratu Kristen pertama dari Ukraina. Olga menikah dengan Adipati Kiev, Igor. Pada 980 Vladimir telah mengkonsolidasi Rus Kiev dari daerah Ukraina saat ini ke Laut Baltik dan telah dipadatkan perbatasan terhadap serangan Bulgaria, Baltik, dan perantau Timur. Awalnya ia pengikut Paganisme Slavia, Vladimir berpindah ke Kristen Ortodoks pada 988 mengkristenkan Rus Kiev.
 ## Naik Takhta

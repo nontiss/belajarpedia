@@ -1,11 +1,11 @@
 ---
 title: Isidore of Miletus
 category: 470s births
-summary: Isidore of Miletus ( ; Medieval Greek pronunciation: ; ) was one of the two main Byzantine Greek mathematician, physicist and architects (Anthemius of Tralles was the other) that Emperor Justinian I commissioned to design the cathedral Hagi
-tags: 470s births, byzantine architects, 6th-century byzantine scientists, isidore, miletus
+summary: Isidore of Miletus (Medieval Greek pronunciation) was one of the two main Byzantine Greek mathematician, physicist and architects (Anthemius of Tralles was the other) that Emperor Justinian I commissioned to design the cathedral Hagi
+tags: byzantine architects, 6th-century byzantine scientists, isidore, miletus
 ---
 
-Isidore of Miletus ( ; Medieval Greek pronunciation: ; ) was one of the two main Byzantine Greek mathematician, physicist and architects (Anthemius of Tralles was the other) that Emperor Justinian I commissioned to design the cathedral Hagia Sophia in Constantinople from 532 to 537. He was born . The creation of an important compilation of Archimedes' works has been attributed to him. The spurious Book XV from Euclid's Elements has been partly attributed to Isidore of Miletus.
+Isidore of Miletus (Medieval Greek pronunciation) was one of the two main Byzantine Greek mathematician, physicist and architects (Anthemius of Tralles was the other) that Emperor Justinian I commissioned to design the cathedral Hagia Sophia in Constantinople from 532 to 537. He was born. The creation of an important compilation of Archimedes' works has been attributed to him. The spurious Book XV from Euclid's Elements has been partly attributed to Isidore of Miletus.
 ## Biography
 Isidore of Miletus was a renowned scientist and mathematician before Emperor Justinian I hired him. Isidorus taught stereometry and physics at the universities of Alexandria and then of Constantinople, and wrote a commentary on an older treatise on vaulting. Eutocius together with Isidore studied Archimedes' work. Isidore is also renowned for producing the first comprehensive compilation of Archimedes' work, the Archimedes palimpsest survived to the present.
 ## Teachings and writings

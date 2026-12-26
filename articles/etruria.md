@@ -2,7 +2,7 @@
 title: Etruria
 category: Etruria
 summary: Etruria adalah nama yang digunakan oleh bangsa Romawi untuk menyebut wilayah yang dihuni oleh bangsa Etruska (atau Etruria) di Italia kuno.
-tags: etruria
+tags:
 ---
 
 Etruria adalah nama yang digunakan oleh bangsa Romawi untuk menyebut wilayah yang dihuni oleh bangsa Etruska (atau Etruria) di Italia kuno. Wilayah ini terletak di bagian tengah Italia, mencakup sebagian besar wilayah yang kini menjadi kawasan Toscana, Lazio utara, dan Umbria barat. Bangsa Etruska adalah salah satu peradaban tertua di Italia, berkembang sejak sekitar abad ke-8 SM hingga penaklukan mereka oleh bangsa Romawi pada abad ke-3 SM. Budaya, seni, dan teknologi bangsa Etruska memberikan pengaruh yang signifikan terhadap perkembangan peradaban Romawi.
@@ -21,7 +21,7 @@ Bangsa Etruska terkenal dengan seni pahat, terutama patung-patung terakota dan m
 ## Bahasa
 Bahasa Etruska adalah bahasa non-Indo-Eropa yang unik, dan sebagian besar inskripsi yang ditemukan berasal dari makam, monumen, dan artefak sehari-hari. Meskipun alfabet Etruska telah dipecahkan, bahasa ini masih sulit dipahami karena kurangnya teks panjang.
 ## Kepercayaan
-Bangsa Etruska menganut kepercayaan politeistik dengan dewa-dewi yang mirip dengan dewa Yunani dan Romawi. Mereka percaya pada ramalan dan mempraktikkan berbagai ritual, seperti membaca tanda-tanda dari hati hewan kurban ( haruspicy ) dan kilat ( augury ).
+Bangsa Etruska menganut kepercayaan politeistik dengan dewa-dewi yang mirip dengan dewa Yunani dan Romawi. Mereka percaya pada ramalan dan mempraktikkan berbagai ritual, seperti membaca tanda-tanda dari hati hewan kurban (haruspicy) dan kilat (augury).
 ## Organisasi Politik
 ## Kota-Kota Negara
 Etruria terdiri dari serangkaian kota-negara independen yang sering kali bekerja sama dalam konfederasi. Setiap kota memiliki sistem pemerintahan sendiri yang biasanya dipimpin oleh seorang raja atau pemimpin aristokrat.

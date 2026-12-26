@@ -1,11 +1,11 @@
 ---
 title: World Vision International
 category: Bantuan kemanusiaan
-summary: World Vision International (disingkat WVI ) adalah suatu organisasi Kristen yang bergerak di bidang kemanusiaan dengan fokus pelayanan kepada anak.
-tags: bantuan kemanusiaan, lembaga amal internasional, lembaga swadaya masyarakat, world, vision
+summary: World Vision International (disingkat WVI) adalah suatu organisasi Kristen yang bergerak di bidang kemanusiaan dengan fokus pelayanan kepada anak.
+tags: lembaga amal internasional, lembaga swadaya masyarakat, world, vision
 ---
 
-World Vision International (disingkat WVI ) adalah suatu organisasi Kristen yang bergerak di bidang kemanusiaan dengan fokus pelayanan kepada anak. Organisasi ini aktif dalam kegiatan kemanusiaan baik yang bersifat tanggap darurat (penanggulangan bencana, pasca perang maupun konflik), advokasi dan pengembangan masyarakat. Organisasi ini adalah lembaga non pemerintah yang melayani semua orang tanpa melihat latar belakang suku, agama, ras, budaya dan antar golongan.
+World Vision International (disingkat WVI) adalah suatu organisasi Kristen yang bergerak di bidang kemanusiaan dengan fokus pelayanan kepada anak. Organisasi ini aktif dalam kegiatan kemanusiaan baik yang bersifat tanggap darurat (penanggulangan bencana, pasca perang maupun konflik), advokasi dan pengembangan masyarakat. Organisasi ini adalah lembaga non pemerintah yang melayani semua orang tanpa melihat latar belakang suku, agama, ras, budaya dan antar golongan.
 ## Sejarah
 Pada tahun 1950, Bob Pierce mendirikan World Vision setelah melihat kondisi kematian akibat kekurangan makanan yang dialami oleh salah satu anak berstatus yatim piatu yang menjadi korban perang dalam Perang Korea di Korea. Bob Pierce saat itu merupakan seorang misionaris yang dikirim ke Korea. Pendirian World Vision dilakukan oleh Bob Pierce setelah ia kembali ke Amerika Serikat. Organisasi ini mengembangkan program penyantunan anak asuh pertama kali di Korea pada tahun 1953, setelah itu ke beberapa negara Asia lainnya, Amerika Latin dan Afrika.
 ## Struktur Organisasi dan Wilayah Pelayanan
@@ -21,7 +21,7 @@ Sepanjang tahun 2006 World Vision menerima dana tidak kurang dari US $ 2,1 milia
 ## Program
 Secara garis besar program WVI di area pelayanannya terdiri dari tiga bagian besar yaitu Area Development Program (Program Pengembangan Wilayah melalui sponsorship) yang biasa disingkat dengan ADP, program relief atau tanggap darurat dan program advokasi.
 ## Area Development Program (ADP)
-Program ini merupakan program yang menitikberatkan pada pemberdayaan masyarakat melalui metode pengembangan transformasi ( transformational development ). Program ini didukung sepenuhnya dari dana sponsorship terhadap anak-anak yang ada di wilayah program tersebut.
+Program ini merupakan program yang menitikberatkan pada pemberdayaan masyarakat melalui metode pengembangan transformasi (transformational development). Program ini didukung sepenuhnya dari dana sponsorship terhadap anak-anak yang ada di wilayah program tersebut.
 ## Tanggap darurat
 Program tanggap darurat adalah program yang dilakukan sebagai respons dari situasi darurat yang terjadi di suatu wilayah akibat bencana, pasca perang, kelaparan, dsb. WVI mempunyai kebijakan untuk merespon situasi darurat tersebut maksimal dalam 2x24 jam.
 ## Advokasi

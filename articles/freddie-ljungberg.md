@@ -1,11 +1,11 @@
 ---
 title: Freddie Ljungberg
 category: Pemain sepak bola Swedia
-summary: Karl Fredrik "Freddie" Ljungberg ( ; lahir 16 April 1977) adalah mantan pemain sepak bola profesional Swedia yang bermain sebagai pemain sayap.
-tags: pemain sepak bola swedia, pemain piala dunia fifa 2002, pemain kejuaraan eropa uefa 2004, freddie, ljungberg
+summary: Karl Fredrik "Freddie" Ljungberg (lahir 16 April 1977) adalah mantan pemain sepak bola profesional Swedia yang bermain sebagai pemain sayap.
+tags: pemain piala dunia fifa 2002, pemain kejuaraan eropa uefa 2004, freddie, ljungberg
 ---
 
-Karl Fredrik "Freddie" Ljungberg ( ; lahir 16 April 1977) adalah mantan pemain sepak bola profesional Swedia yang bermain sebagai pemain sayap. Ia juga seorang mantan manajer, dan baru-baru ini menjadi asisten pelatih, dan pelatih kepala sementara Arsenal.
+Karl Fredrik "Freddie" Ljungberg (lahir 16 April 1977) adalah mantan pemain sepak bola profesional Swedia yang bermain sebagai pemain sayap. Ia juga seorang mantan manajer, dan baru-baru ini menjadi asisten pelatih, dan pelatih kepala sementara Arsenal.
 Ia memulai kariernya di Halmstad dan kemudian menghabiskan sebagian besar kariernya di Arsenal, di mana ia memenangkan berbagai penghargaan, termasuk dua gelar Premier League dan tiga Piala FA, mencetak gol di dua final, termasuk kemenangan pada tahun 2002. Setelah meninggalkan Arsenal pada tahun 2007, ia sempat bermain untuk sejumlah klub di Inggris, Skotlandia, Amerika Serikat, Jepang, dan India. Sebagai pemain internasional selama satu dekade penuh, Ljungberg memperoleh 75 caps dan mewakili tim nasional Swedia di UEFA Euro 2000, 2004 dan 2008, serta di 2002 dan 2006 Piala Dunia FIFA. Ia menjabat sebagai kapten Swedia dari tahun 2006 hingga mengumumkan pensiun internasionalnya setelah Piala Eropa UEFA 2008.
 Ljungberg adalah model untuk Calvin Klein pakaian dalam hingga 2007. Sebelumnya, ia mewakili merek-merek seperti Nike, Procter & Gamble, L'Oréal, Puma, Beats, ESPN dan Pepsi.
 ## Kehidupan awal

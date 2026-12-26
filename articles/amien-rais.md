@@ -1,11 +1,11 @@
 ---
 title: Amien Rais
 category: Kelahiran 1944
-summary: Muhammad Amien Rais ( ) adalah politikus Indonesia yang saat ini menjabat sebagai Ketua Majelis Syuro Partai Ummat sejak awal dideklarasikan pada tanggal 29 April 2021.
-tags: kelahiran 1944, ilmuwan politik indonesia, profesor indonesia, amien
+summary: Muhammad Amien Rais adalah politikus Indonesia yang saat ini menjabat sebagai Ketua Majelis Syuro Partai Ummat sejak awal dideklarasikan pada tanggal 29 April 2021.
+tags: ilmuwan politik indonesia, profesor indonesia, amien
 ---
 
-Muhammad Amien Rais ( ) adalah politikus Indonesia yang saat ini menjabat sebagai Ketua Majelis Syuro Partai Ummat sejak awal dideklarasikan pada tanggal 29 April 2021. Selain itu, ia juga pernah menjabat sebagai Ketua Majelis Permusyawaratan Rakyat Republik Indonesia sejak 3 Oktober 1999 hingga 30 September 2004. Ia dikenal sebagai tokoh Muhammadiyah. Ia juga dikenal sebagai pendiri Partai Amanat Nasional dan pendiri Partai Ummat.
+Muhammad Amien Rais adalah politikus Indonesia yang saat ini menjabat sebagai Ketua Majelis Syuro Partai Ummat sejak awal dideklarasikan pada tanggal 29 April 2021. Selain itu, ia juga pernah menjabat sebagai Ketua Majelis Permusyawaratan Rakyat Republik Indonesia sejak 3 Oktober 1999 hingga 30 September 2004. Ia dikenal sebagai tokoh Muhammadiyah. Ia juga dikenal sebagai pendiri Partai Amanat Nasional dan pendiri Partai Ummat.
 Namanya mulai mencuat ke kancah perpolitikan Indonesia sebagai salah satu orang yang kritis terhadap kebijakan-kebijakan pemerintah menjelang berakhirnya kekuasaan Orde Baru di bawah Presiden Soeharto. Setelah partai-partai politik dihidupkan kembali pada masa pemerintahan Presiden B. J. Habibie, dirinya ikut mendeklarasikan pendirian Partai Amanat Nasional (PAN). Ia menjabat sebagai Ketua Umum PAN sejak partai tersebut berdiri sampai tahun 2005 dan tidak mencalonkan diri sebagai Ketua Umum di Kongres II.
 Amien menyatakan keluar dari partai besutannya itu, karena merasa PAN tidak sesuai lagi dengan asas dan gagasannya seperti dahulu. Ia bersama beberapa tokoh politik dan para pendukungnya mendirikan partai politik baru yang bernama Partai Ummat pada tanggal 28 April 2021. Saat ini menjadi Ketua Majelis Syura Partai Ummat dan menujuk Ridho Rahmadi sebagai Ketua Umum Dewan Pengurus Pusat Partai Ummat untuk periode awal.
 ## Kehidupan Awal

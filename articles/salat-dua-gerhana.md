@@ -2,16 +2,16 @@
 title: Salat dua gerhana
 category: Salat sunah
 summary: Salat dua gerhana atau salat kusufain berarti salat dua gerhana atau salat yang dilakukan saat terjadi gerhana bulan maupun matahari.
-tags: salat sunah, salat, gerhana
+tags: salat, gerhana
 ---
 
-Salat dua gerhana atau salat kusufain berarti salat dua gerhana atau salat yang dilakukan saat terjadi gerhana bulan maupun matahari. Salat yang dilakukan saat gerhana bulan disebut dengan salat khusuf ; sedangkan saat gerhana matahari disebut dengan salat kusuf .
+Salat dua gerhana atau salat kusufain berarti salat dua gerhana atau salat yang dilakukan saat terjadi gerhana bulan maupun matahari. Salat yang dilakukan saat gerhana bulan disebut dengan salat khusuf; sedangkan saat gerhana matahari disebut dengan salat kusuf.
 ## Latar belakang
 Hadits yang mendasari dilakukannya salat gerhana ialah:
 - Sunnah fi'liyyah
-(عن عَائِشَةَ أَنَّ الشَّمْسَ خَسَفَتْ على عَهْدِ رسول اللَّهِ صلى الله عليه وسلم فَبَعَثَ مُنَادِيًا الصَّلاَةَ جَامِعَةً فَتَقَدَّمَ فَصَلَّى أَرْبَعَ رَكَعَاتٍ في رَكْعَتَيْنِ وَأَرْبَعِ سَجَدَاتٍ (رواه البخاري واللفظ له، ومسلم، وأحمد
+عن عَائِشَةَ أَنَّ الشَّمْسَ خَسَفَتْ على عَهْدِ رسول اللَّهِ صلى الله عليه وسلم فَبَعَثَ مُنَادِيًا الصَّلاَةَ جَامِعَةً فَتَقَدَّمَ فَصَلَّى أَرْبَعَ رَكَعَاتٍ في رَكْعَتَيْنِ وَأَرْبَعِ سَجَدَاتٍ رواه البخاري واللفظ له، ومسلم، وأحمد
 - Sunnah qauliyah
-(عن أبي مَسْعُودٍ قال قال النبي صلى الله عليه وسلم إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ من الناس وَلَكِنَّهُمَا آيَتَانِ من آيَاتِ اللَّهِ فإذا رَأَيْتُمُوهُمَا فَقُومُوا فَصَلُّوا (رواه البخاري ومسلم
+عن أبي مَسْعُودٍ قال قال النبي صلى الله عليه وسلم إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ من الناس وَلَكِنَّهُمَا آيَتَانِ من آيَاتِ اللَّهِ فإذا رَأَيْتُمُوهُمَا فَقُومُوا فَصَلُّوا رواه البخاري ومسلم
 ## Niat salat
 Niat salat ini, sebagaimana juga salat-salat yang lain cukup diucapkan di dalam hati, yang terpenting adalah niat hanya semata karena Allah semata dengan hati yang ikhlas dan mengharapkan rida-Nya.
 Adapun niat Shalat Gerhana dengan ucapannya adalah sebagai berikut.
@@ -26,11 +26,11 @@ Latin: “Ushalli sunnatan-likhusuufi-syamsi makmuman lillali ta’ala.” Artin
 Niat gerhana bulan:
 Imam:
 أُصَلِّي سُنَّةَ الكسُوفِ رَكْعَتَيْنِ إِمَامً لله تَعَالَى
-Ushallî sunnatal kusûfi rak‘ataini imâman lillâhi ta‘âlâ .
+Ushallî sunnatal kusûfi rak‘ataini imâman lillâhi ta‘âlâ.
 Artinya::“ Saya niat (melaksanakan) shalat sunnah Gerhana dua rakaat karena Allah ta’ala imaman.”
 Makmum:
 أُصَلِّي سُنَّةَ الكسُوفِ رَكْعَتَيْنِ مَأمُومًا لله تَعَالَى
-Ushallî sunnatal kusûfi rak‘ataini makmûman lillâhi ta‘âlâ .
+Ushallî sunnatal kusûfi rak‘ataini makmûman lillâhi ta‘âlâ.
 Artinya::“ Saya niat (melaksanakan) shalat sunnah Gerhana dua rakaat karena Allah ta’ala makmuman.”
 ## Tata cara pelaksanaan
 Shalat gerhana dilakukan dua rakaat dengan 4 kali rukuk yaitu pada rakaat pertama, setelah rukuk dan Iktidal membaca Al Fatihah lagi kemudian rukuk dan iktidal kembali setelah itu sujud sebagaimana biasa. Begitu pula pada rakaat kedua.
@@ -52,7 +52,7 @@ Menurut Habib Munzir bin Fuad Al Musawwa, panduan singkat mengenai salat gerhana
 - dua rakaat sebagaimana poin kedua di atas, namun dipanjangkan, lalu diakhiri dengan dua khutbah selepas salat.
 ## Waktu Pelaksanaan Salat
 Salat kusufain dilaksanakan pada saat terjadinya gerhana, berdasarkan beberapa hadis antara lain:
-عَنِ الْمُغِيرَةِ بنِ شُعْبَةَ قال انْكَسَفَتْ الشَّمْسُ يوم مَاتَ إِبْرَاهِيمُ فقال الناس انْكَسَفَتْ لِمَوْتِ إبراهيم فقال رسول اللَّهِ صلى الله عليه وسلم إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ من آيَاتِ اللَّهِ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ ولا لِحَيَاتِهِ فإذا رَأَيْتُمُوهُمَا فَادْعُوا اللَّهَ وَصَلُّوا حتى يَنْجَلِيَ (رواه البخاري
+عَنِ الْمُغِيرَةِ بنِ شُعْبَةَ قال انْكَسَفَتْ الشَّمْسُ يوم مَاتَ إِبْرَاهِيمُ فقال الناس انْكَسَفَتْ لِمَوْتِ إبراهيم فقال رسول اللَّهِ صلى الله عليه وسلم إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ من آيَاتِ اللَّهِ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ ولا لِحَيَاتِهِ فإذا رَأَيْتُمُوهُمَا فَادْعُوا اللَّهَ وَصَلُّوا حتى يَنْجَلِيَ رواه البخاري
 Dalam hadis ini digunakan kata idzaa (إذا) yang merupakan zharf zaman (keterangan waktu), sehingga arti pernyataan hadis itu adalah: Bersegeralah mengerjakan shalat pada waktu kamu melihat gerhana yang merupakan tanda kebesaran Allah itu. Yang dimaksud dengan gerhana di sini adalah gerhana total (al-kusuf al-kulli), gerhana sebagian (al-kusuf al-juz‘i) dan gerhana cincin (al-kusuf al-halqi) berdasarkan keumuman kata gerhana (kusuf).
 Ibnu Qudamah menegaskan:
 Imam ar-Rafi‘i menegaskan:

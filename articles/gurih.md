@@ -1,11 +1,11 @@
 ---
 title: Gurih
 category: Pengecapan
-summary: Gurih atau umami ( ), yang secara populer merujuk pada rasa sedap atau lezat, merupakan salah satu bagian dari lima rasa dasar. Rasa dasar tersebut terdiri dari manis, asam, pahit, dan asin.
-tags: pengecapan, peningkat rasa gurih, gurih
+summary: Gurih atau umami, yang secara populer merujuk pada rasa sedap atau lezat, merupakan salah satu bagian dari lima rasa dasar. Rasa dasar tersebut terdiri dari manis, asam, pahit, dan asin.
+tags: peningkat rasa gurih, gurih
 ---
 
-Gurih atau umami ( ), yang secara populer merujuk pada rasa sedap atau lezat, merupakan salah satu bagian dari lima rasa dasar. Rasa dasar tersebut terdiri dari manis, asam, pahit, dan asin.
+Gurih atau umami, yang secara populer merujuk pada rasa sedap atau lezat, merupakan salah satu bagian dari lima rasa dasar. Rasa dasar tersebut terdiri dari manis, asam, pahit, dan asin.
 Rasa gurih atau umami dapat diperoleh secara alami dari berbagai macam bahan makanan, seperti kaldu (ayam, daging sapi, daging babi, atau ikan), kerang, udang, kecap ikan, kecap asin, kecap inggris, rumput laut, tomat, bawang putih, asparagus, jamur, miso, tauco, keju, santan kelapa, terasi, dan lain-lain.
 ## Terminologi
 Sesungguhnya dalam bahasa Indonesia sudah dikenali istilah khusus yang merujuk kepada cita rasa lezat makanan yaitu " gurih ". Akan tetapi istilah umami lebih populer dan mendunia, sehingga kadang digunakan sebagai sinonim "gurih". Umami adalah kata serapan dari (うま味) yang berarti "rasa gurih yang enak". Kata khusus ini dipilih oleh Profesor Kikunae Ikeda dari umai (うまい) "lezat" dan mi (味) "rasa". Karakter Tionghoa 旨味 digunakan untuk arti yang lebih umum, ketika suatu makanan terasa lezat.

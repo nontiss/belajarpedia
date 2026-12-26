@@ -2,7 +2,7 @@
 title: Politics of the Central African Republic
 category: Politics of the Central African Republic
 summary: The politics of the Central African Republic formally take place in a framework of a semi-presidential republic. In this system, the President is the head of state, with a Prime Minister as head of government.
-tags: politics of the central african republic, politics, central, african
+tags: politics, central, african
 ---
 
 The politics of the Central African Republic formally take place in a framework of a semi-presidential republic. In this system, the President is the head of state, with a Prime Minister as head of government. Executive power is exercised by the government. Legislative power is vested in both the government and parliament.
@@ -15,13 +15,13 @@ On 14 December 2015, a new constitution by referendum and ratified on 27 March 2
 The president is elected by popular vote for a five-year term, the prime minister is appointed by the president. The president also appoints and presides over the Council of Ministers, which initiates laws and oversees government operations.
 ## Legislative branch
 Since 27 March 2016, the Parliament of the Central African Republic is composed of two bodies: the National Assembly and the Senate.
-The National Assembly ( Assemblée Nationale ) has 105 members, elected for a five-year term using the two-round (or Run-off) system.
-The Senate ( Sénat ) will have members, elected for a five-year term using an indirect vote.
+The National Assembly (Assemblée Nationale) has 105 members, elected for a five-year term using the two-round (or Run-off) system.
+The Senate (Sénat) will have members, elected for a five-year term using an indirect vote.
 ## Political parties and elections
 ## Judicial branch
-The Supreme Court, or Cour Supreme , is made up of judges appointed by the president. There is also a Constitutional Court, and its judges are also appointed by the president.
+The Supreme Court, or Cour Supreme, is made up of judges appointed by the president. There is also a Constitutional Court, and its judges are also appointed by the president.
 ## Administrative divisions
-The Central African Republic is divided in 14 prefectures (prefectures), 2 economic prefectures* (prefectures economiques), and 1 commune ; Bamingui-Bangoran, Bangui , Basse-Kotto, Gribingui*, Haute-Kotto, Haute-Sangha, Haut-Mbomou, Kemo-Gribingui, Lobaye, Mbomou, Nana-Mambere, Ombella-Mpoko, Ouaka, Ouham, Ouham-Pende, Sangha*, Vakaga.
+The Central African Republic is divided in 14 prefectures (prefectures), 2 economic prefectures* (prefectures economiques), and 1 commune; Bamingui-Bangoran, Bangui, Basse-Kotto, Gribingui*, Haute-Kotto, Haute-Sangha, Haut-Mbomou, Kemo-Gribingui, Lobaye, Mbomou, Nana-Mambere, Ombella-Mpoko, Ouaka, Ouham, Ouham-Pende, Sangha*, Vakaga.
 ## International organization participation
 ACCT, ACP, AfDB, BDEAC, CCC, CEEAC, ECA, FAO, FZ, G-77, IBRD, ICAO, ICC, ICFTU, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, Intelsat, Interpol, IOC, ITU, NAM, OAU, OIC (observer), OPCW, UDEAC, UN, UNCTAD, UNESCO, UNIDO, UPU, WCL, WHO, WIPO, WMO, WToO, WTrO
 

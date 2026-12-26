@@ -1,11 +1,11 @@
 ---
 title: Bendera Afganistan
 category: Bendera nasional
-summary: Bendera Afganistan (Pashtun: افغانستان توغ, Dari: ) adalah bendera resmi Afganistan. Bendera ini berlatar hitam, merah, dan hijau bertuliskan Syahadat yang berada di atas masjid.
-tags: bendera nasional, afganistan, bendera
+summary: Bendera Afganistan (Pashtun: افغانستان توغ, Dari) adalah bendera resmi Afganistan. Bendera ini berlatar hitam, merah, dan hijau bertuliskan Syahadat yang berada di atas masjid.
+tags: afganistan, bendera
 ---
 
-Bendera Afganistan (Pashtun: افغانستان توغ, Dari: ) adalah bendera resmi Afganistan. Bendera ini berlatar hitam, merah, dan hijau bertuliskan Syahadat yang berada di atas masjid.
+Bendera Afganistan (Pashtun: افغانستان توغ, Dari) adalah bendera resmi Afganistan. Bendera ini berlatar hitam, merah, dan hijau bertuliskan Syahadat yang berada di atas masjid.
 Sejak peristiwa jatuhnya Kabul dan seluruh Afganistan ke tangan kelompok Taliban pada 2021, ada dua pihak yang sama-sama mengklaim bahwa mereka adalah pemerintah yang sah di Afganistan, masing-masing memiliki bendera yang berbeda. Keamiran Islam Afganistan yang dikontrol oleh Taliban dengan bendera putih bertuliskan kalimat syahadat dan Republik Islam Afganistan dengan bendera berwarna hitam, merah dan hijau disertai lambang negara berwarna putih. Komunitas internasional mengakui bendera nasional Afganistan adalah bendera yang dimiliki pihak Republik. Bendera triwarna hitam, merah dan hijau tetap digunakan oleh delegasi Afganistan di Paralimpiade Tokyo 2020 yang digelar antara 25 Agustus hingga 5 September 2021, setelah Kabul jatuh ke kekuasaan Taliban.
 Bendera yang digunakan oleh Keamiran Islam Afganistan yang dikontrol oleh Taliban ini sama dengan yang digunakan pada tahun 1996–2001. sedangkan, bendera yang digunakan oleh Republik Islam Afganistan hampir sama dengan bendera yang digunakan tahun 1930-1973 dengan sedikit perbedaan yaitu simbol yang bewarna emas. Simbol ini menunjukkan tahun 1298 Hijriah yang sama dengan tahun 1919 M, yaitu tahun kemerdekaan Afganistan dari Britania Raya.
 Sejak kemerdekaannya, Afganistan telah mengalami perubahan bendera setidaknya lima belas kali dan merupakan negara dengan bendera nasional terbanyak di dunia. Afganistan telah memiliki 25 bendera sejak bendera pertama ketika dinasti Hotak yang didirikan pada tahun 1709. Selama 20 abad, Afganistan melewati 18 bendera nasional, lebih dari negara lain selama periode waktu itu, dan kebanyakan dari mereka memiliki warna hitam, merah, dan hijau pada mereka. Bersama dengan Haiti, Bolivia, Kosta Rika, Republik Dominika, Ekuador, El Salvador, dan Venezuela, ini adalah salah satu dari delapan bendera nasional yang desainnya menggabungkan penggambaran bendera itu sendiri. Dan juga, di antara Bolivia, Kamboja, Portugal, San Marino, dan Spanyol, salah satu dari bendera-bendera nasional yang memiliki lambang bangunan di dalamnya.

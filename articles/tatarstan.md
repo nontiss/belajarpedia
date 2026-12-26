@@ -1,14 +1,14 @@
 ---
 title: Tatarstan
 category: Tatarstan
-summary: Tatarstan ( , Respublika Tatarstan ; bahasa Tatar: Татарстан Республикасы , Tatarstan Respublikası ) merupakan sebuah nama Subyek Federal Rusia. Subjek federal ini memiliki luas wilayah 67.836,2 km2. Populasi 3.779.265 jiwa.
-tags: tatarstan, republik di rusia
+summary: Tatarstan (Respublika Tatarstan, bahasa Tatar: Татарстан Республикасы, Tatarstan Respublikası) merupakan sebuah nama Subyek Federal Rusia. Subjek federal ini memiliki luas wilayah 67.836,2 km2. Populasi 3.779.265 jiwa.
+tags: republik di rusia
 ---
 
-Tatarstan ( , Respublika Tatarstan ; bahasa Tatar: Татарстан Республикасы , Tatarstan Respublikası ) merupakan sebuah nama Subyek Federal Rusia. Subjek federal ini memiliki luas wilayah 67.836,2 km2. Populasi 3.779.265 jiwa. Kepadatan penduduk 55,6 jiwa/km2. Ibu kotanya ialah Kazan.
-Mayoritas penduduk Tatarstan ternyata tidak menyukai panggilan Tatar karena lebih cenderung ke suku Turki, penduduk disini lebih suka dipanggil orang volga bulgaria karena berdasar sejarah daerah wilayah ini adalah volga bulgar .
+Tatarstan (Respublika Tatarstan, bahasa Tatar: Татарстан Республикасы, Tatarstan Respublikası) merupakan sebuah nama Subyek Federal Rusia. Subjek federal ini memiliki luas wilayah 67.836,2 km2. Populasi 3.779.265 jiwa. Kepadatan penduduk 55,6 jiwa/km2. Ibu kotanya ialah Kazan.
+Mayoritas penduduk Tatarstan ternyata tidak menyukai panggilan Tatar karena lebih cenderung ke suku Turki, penduduk disini lebih suka dipanggil orang volga bulgaria karena berdasar sejarah daerah wilayah ini adalah volga bulgar.
 ## Demografi
-Menurut Pelayanan Statistik Negara Bagian Rusia , Tatarstan memiliki penduduk sejumlah 3.786.488 pada sensus 2010, sebuah kenaikan dari sensus 2002 yang mencatat 3.779.265 jiwa, dan sensus 1989 (pada masa Uni Soviet) yang mencatat 3.637.809 jiwa. Dari tahun 1992 hingga 2010, Tatarstan mengalami perubahan penduduk alami negatif, yang ditambah dengan emigrasi dan migrasi dalam negeri seperti yang dialami oleh negara-negara bagian Rusia lainnya setelah kejatuhan komunisme menyebabkan penurunan penduduk dari tahun 1999 hingga 2007. Walau begitu, penurunan ini termasuk ringan bila dibandingkan dengan negara-negara bagian lain yang mengalami pemerosotan jumlah penduduk tajam, terutama yang terletak di daerah terpencil.
+Menurut Pelayanan Statistik Negara Bagian Rusia, Tatarstan memiliki penduduk sejumlah 3.786.488 pada sensus 2010, sebuah kenaikan dari sensus 2002 yang mencatat 3.779.265 jiwa, dan sensus 1989 (pada masa Uni Soviet) yang mencatat 3.637.809 jiwa. Dari tahun 1992 hingga 2010, Tatarstan mengalami perubahan penduduk alami negatif, yang ditambah dengan emigrasi dan migrasi dalam negeri seperti yang dialami oleh negara-negara bagian Rusia lainnya setelah kejatuhan komunisme menyebabkan penurunan penduduk dari tahun 1999 hingga 2007. Walau begitu, penurunan ini termasuk ringan bila dibandingkan dengan negara-negara bagian lain yang mengalami pemerosotan jumlah penduduk tajam, terutama yang terletak di daerah terpencil.
 ## Suku
 Tatarstan dihuni oleh 2 juta bangsa Tatar dan 1,5 juta bangsa Rusia beserta dengan beberapa suku minoritas seperti orang Chuvash, Udmurt, Mari, Bashkir, Mordvin, dan Ukraina. Sebagian besar bangsa Tatar menganut agama Islam Sunni, tetapi ada juga subkelompok bangsa Tatar bernama Kryashen yang menganut agama Kristen Ortodoks, agama yang rata-rata juga dianut oleh suku-suku lainnya di negara bagian ini. Sebagian besar bangsa Tatar tidak lagi menimbang suku sebagai hal yang penting dalam hidup mereka sebagaimana yang terjadi sebelum masa Uni Soviet, sehingga pembauran dan pernikahan antarsuku adalah hal yang biasa.
 ## Agama

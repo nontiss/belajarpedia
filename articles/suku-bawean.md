@@ -1,11 +1,11 @@
 ---
 title: Suku Bawean
 category: Kelompok etnik di Indonesia
-summary: Suku Bawean , dikenal juga Bhebien atau Boyan adalah salah satu suku yang mendiami Pulau Bawean, Indonesia, suku ini terbentuk karena terjadi percampuran antara orang Madura, Jawa, Bugis, dan Makassar selama ratusan tahun di pulau Bawean di
-tags: kelompok etnik di indonesia, suku bangsa di jawa timur, bawean
+summary: Suku Bawean, dikenal juga Bhebien atau Boyan adalah salah satu suku yang mendiami Pulau Bawean, Indonesia, suku ini terbentuk karena terjadi percampuran antara orang Madura, Jawa, Bugis, dan Makassar selama ratusan tahun di pulau Bawean di
+tags: suku bangsa di jawa timur, bawean
 ---
 
-Suku Bawean , dikenal juga Bhebien atau Boyan adalah salah satu suku yang mendiami Pulau Bawean, Indonesia, suku ini terbentuk karena terjadi percampuran antara orang Madura, Jawa, Bugis, dan Makassar selama ratusan tahun di pulau Bawean di Provinsi Jawa Timur, Indonesia. Masyarakat Singapura dan Malaysia lebih mengenal dengan sebutan Boyan daripada Bhebien atau Bawean.
+Suku Bawean, dikenal juga Bhebien atau Boyan adalah salah satu suku yang mendiami Pulau Bawean, Indonesia, suku ini terbentuk karena terjadi percampuran antara orang Madura, Jawa, Bugis, dan Makassar selama ratusan tahun di pulau Bawean di Provinsi Jawa Timur, Indonesia. Masyarakat Singapura dan Malaysia lebih mengenal dengan sebutan Boyan daripada Bhebien atau Bawean.
 ## Sejarah
 Suku Bawean mendiami Pulau Bawean, yang terletak di Laut Jawa antara Pulau Kalimantan di utara dan Pulau Jawa di selatan. Pulau Bawean terletak sekitar 80 mil ke arah utara Kota Surabaya, dan masuk kedalam wilayah administrasi kabupaten Gresik.
 Pulau Bawean terdiri atas dua kecamatan, yaitu Kecamatan Sangkapura dan Tambak. Diponggo adalah salah satu kelurahan dari 30 kelurahan di pulau Bawean yang bahasanya berbeda jauh dari desa-desa yang lain. Masyarakat Diponggo berbahasa semi Jawa, yakni bahasa Jawa Diponggo, berbanding terbalik dengan mayoritas masyarakat Bawean yang menggunakan dialek bahasa Madura yakni bahasa Bawean, hal mana merupakan warisan dari seorang ulama wanita yang pernah menetap di desa itu, yaitu Waliyullah Zainab, yang masih keturunan Sunan Ampel.

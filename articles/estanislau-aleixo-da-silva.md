@@ -1,11 +1,11 @@
 ---
 title: Estanislau Aleixo da Silva
 category: Perdana Menteri Timor Leste
-summary: Estanislau da Conceição Aleixo Maria da Silva ( ) adalah seorang politikus Timor Leste dan anggota penting Fretilin. Dia menjabat sebagai Perdana Menteri dari Mei 2007 hingga Agustus 2007.
-tags: perdana menteri timor leste, estanislau, aleixo, silva
+summary: Estanislau da Conceição Aleixo Maria da Silva adalah seorang politikus Timor Leste dan anggota penting Fretilin. Dia menjabat sebagai Perdana Menteri dari Mei 2007 hingga Agustus 2007.
+tags: estanislau, aleixo, silva
 ---
 
-Estanislau da Conceição Aleixo Maria da Silva ( ) adalah seorang politikus Timor Leste dan anggota penting Fretilin. Dia menjabat sebagai Perdana Menteri dari Mei 2007 hingga Agustus 2007.
+Estanislau da Conceição Aleixo Maria da Silva adalah seorang politikus Timor Leste dan anggota penting Fretilin. Dia menjabat sebagai Perdana Menteri dari Mei 2007 hingga Agustus 2007.
 Sebagai anggota Fretilin sejak tahun 1974, Da Silva bertugas di front diplomatik perlawanan Timor Timur selama tahun-tahun pendudukan Indonesia di Timor-Leste (1975 hingga 1999). Selama pendudukan, Da Silva tinggal di Mozambik (1976 hingga 1984), Portugal (1975 hingga 1976 dan 1984 hingga 1985) dan Australia (1985 hingga 1999), sebelum kembali ke Timor-Leste pada tahun 1999.
 Setelah Timor-Leste mencapai kemerdekaan pada tahun 2002, Da Silva diangkat sebagai Menteri Pertanian, Kehutanan dan Perikanan yang pertama di negara tersebut. Pada tanggal 10 Juli 2006, ia dilantik sebagai Wakil Perdana Menteri Pertama Timor-Leste. Ia dilantik sebagai penjabat Perdana Menteri pada tanggal 19 Mei 2007 untuk menggantikan José Ramos-Horta yang telah terpilih Presiden dari bangsa muda. Ia meninggalkan jabatannya ketika Xanana Gusmão dilantik sebagai Perdana Menteri pada tanggal 8 Agustus 2007, setelah pemilihan parlemen Juni 2007.
 ## Masa muda

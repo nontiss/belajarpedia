@@ -1,11 +1,11 @@
 ---
 title: Presiden Austria
 category: Pemerintahan Austria
-summary: Presiden Federal Austria (bahasa Jerman: Bundespräsident der Republik Österreich ) adalah kepala negara federal Austria.
-tags: pemerintahan austria, presiden austria, presiden, austria
+summary: Presiden Federal Austria (bahasa Jerman: Bundespräsident der Republik Österreich) adalah kepala negara federal Austria.
+tags: presiden austria, presiden, austria
 ---
 
-Presiden Federal Austria (bahasa Jerman: Bundespräsident der Republik Österreich ) adalah kepala negara federal Austria. Meskipun secara teori dipercayakan dengan kekuasaan yang besar oleh Konstitusi Republik Federal Austria, dalam sebagian besar pelaksanaanya Presiden Federal Austria adalah seorang simbol seremonial saja.
+Presiden Federal Austria (bahasa Jerman: Bundespräsident der Republik Österreich) adalah kepala negara federal Austria. Meskipun secara teori dipercayakan dengan kekuasaan yang besar oleh Konstitusi Republik Federal Austria, dalam sebagian besar pelaksanaanya Presiden Federal Austria adalah seorang simbol seremonial saja.
 Jabatan Presiden Federal Austria dibentuk pada tahun 1920 mengikuti runtuhnya Kekaisaran Austria-Hungaria dan dinasti Habsburg pada tahun 1918. Sebagai Kepala Negara, Presiden Federal Austria menggantikan Ketua Majelis Konstituen, Jabatan Legislatif paska era monarki. Pada awalnya dimaksudkan Presiden Federal Austria dipilih langsung oleh rakyat Austria dalam periode enam tahun, tetapi pada pelaksanaanya malah dipilih oleh Majelis Legislatif Federal sampai tahun 1951, ketika Theodor Körner menjadi presiden pertama yang dipilih oleh rakyat. Sejak diterapkannya pemilihan oleh rakyat, hanya calon presiden dari Partai Demokrat Sosial Austria dan Partai Rakyat Austria yang terpilih sebagai presiden dengan pengecualian dari Presiden Petahana Alexander Van der Bellen yang didukung oleh Partai Hijau Austria.
 Presiden melantik Kanselir Federal Austria, Wakil Kanselir, Para Menteri Kabinet, Sekretaris-sekretaris Negara dan Hakim-hakim Mahkamah Agung Austria. Presiden juga dapat memberhentikan Kanselir Federal Austria dan Kabinetnya kapan pun. Sebagai tambahan, Presiden memiliki kekuasaan untuk menandatangani Rancangan Undang Undangan menjadi Undang Undang, membubarkan Dewan Nasional Austria dan Lembaga Legislatif di Negara-negara Bagian Austria, menandatangani perjanjian dengan negara asing, menetapkan keaadaan darurat dan menjadi Pemimpin Tertinggi Angkatan Bersenjata Austria.
 Kediaman utama dan tempat kerja Presiden Federal Austria adalah di Bagian Sayap Leopoldine Istana Kekaisaran Hofburg, Wina, Austria

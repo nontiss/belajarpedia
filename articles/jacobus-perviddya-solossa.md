@@ -1,11 +1,11 @@
 ---
 title: Jacobus Perviddya Solossa
 category: Alumni Universitas Cenderawasih
-summary: Jacobus Perviddya Solossa atau lebih dikenal dengan panggilan J.P. Solossa atau Jaap Solossa ( ) adalah Gubernur Papua yang menjabat pada tahun 2000-2005.
-tags: alumni universitas cenderawasih, alumni universitas padjadjaran, alumni universitas gadjah mada, jacobus, perviddya
+summary: Jacobus Perviddya Solossa atau lebih dikenal dengan panggilan J.P. Solossa atau Jaap Solossa adalah Gubernur Papua yang menjabat pada tahun 2000-2005.
+tags: alumni universitas padjadjaran, alumni universitas gadjah mada, jacobus, perviddya
 ---
 
-Jacobus Perviddya Solossa atau lebih dikenal dengan panggilan J.P. Solossa atau Jaap Solossa ( ) adalah Gubernur Papua yang menjabat pada tahun 2000-2005. Solossa dikenal sebagai tokoh yang rajin menuntut diadakannya otonomi khusus bagi Provinsi Papua yang kaya akan sumber daya alam tetapi masih sangat miskin pengembangan.
+Jacobus Perviddya Solossa atau lebih dikenal dengan panggilan J.P. Solossa atau Jaap Solossa adalah Gubernur Papua yang menjabat pada tahun 2000-2005. Solossa dikenal sebagai tokoh yang rajin menuntut diadakannya otonomi khusus bagi Provinsi Papua yang kaya akan sumber daya alam tetapi masih sangat miskin pengembangan.
 ## Pendidikan
 Solossa menyelesaikan pendidikan dasarnya di Jongen Vervolgschool (setingkat sekolah dasar) di Teminabuan, Sorong. Lalu masuk SMP Milik Yayasan Pendidikan Kristen (YPK) Manokwari dan tamat pada tahun 1964. Kemudian Masuk SMA Negeri di Sorong dan tamat pada tahun 1968
 Solossa adalah seorang doktor ilmu sosial lulusan Universitas Padjadjaran (2005). Sebelum meraih gelar tersebut, ia terlebih dahulu lulus sebagai Sarjana Muda Administrasi Negara di Universitas Cendrawasih pada tahun 1973. Pada tahun 1986, ia meraih gelar Sarjana Administrasi Negara di universitas yang sama. Kemudian pada tahun 2000, Solossa mendapatkan gelar magister di bidang ekonomi pembangunan dari Universitas Gadjah Mada. Kemudian melanjutkan pendidikan doktoral di Universitas Padjadjaran dengan tema disertasi "Otonomi Khusus Papua dalam Menghadapi Disintegrasi Bangsa".

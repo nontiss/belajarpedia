@@ -1,11 +1,11 @@
 ---
 title: Bluetooth Special Interest Group
 category: Bluetooth
-summary: The Bluetooth Special Interest Group ( Bluetooth SIG ) is the standards organization that oversees the development of Bluetooth standards and the licensing of the Bluetooth technologies and trademarks to manufacturers.
-tags: bluetooth, standards organizations in the united states, organizations based in washington (state), special, interest
+summary: The Bluetooth Special Interest Group (Bluetooth SIG) is the standards organization that oversees the development of Bluetooth standards and the licensing of the Bluetooth technologies and trademarks to manufacturers.
+tags: standards organizations in the united states, organizations based in washington, special, interest
 ---
 
-The Bluetooth Special Interest Group ( Bluetooth SIG ) is the standards organization that oversees the development of Bluetooth standards and the licensing of the Bluetooth technologies and trademarks to manufacturers. The SIG is a not-for-profit, non-stock corporation founded in September 1998. The SIG is headquartered in Kirkland, Washington, US.
+The Bluetooth Special Interest Group (Bluetooth SIG) is the standards organization that oversees the development of Bluetooth standards and the licensing of the Bluetooth technologies and trademarks to manufacturers. The SIG is a not-for-profit, non-stock corporation founded in September 1998. The SIG is headquartered in Kirkland, Washington, US.
 The SIG does not make, manufacture or sell Bluetooth-enabled products.
 ## Introduction
 Bluetooth technology provides a way to exchange information between Wireless devices such as smartphones, laptops, computers, printers and digital cameras via a secure, low-cost, globally available short-range radio frequency band. Originally developed by Ericsson, Bluetooth technology is now used in many different products by many different manufacturers. These manufacturers must be either Associate or Promoter members of (see below) the Bluetooth SIG before they are granted early access to the Bluetooth specifications, but published Bluetooth specifications are available online via the Bluetooth SIG Website bluetooth.com.
@@ -17,9 +17,9 @@ The SIG members participate in study groups, expert groups, working groups along
 The study groups carry out research into their various areas which informs the development of the Bluetooth specifications. They may eventually become working groups in their own right.
 ## Expert groups
 The expert groups deal with issues of technical importance to all aspects of Bluetooth development. As with the Study Groups their work informs the working groups as well as the corporate groups.
-Participation in the Expert Groups is restricted to and .
+Participation in the Expert Groups is restricted to and.
 ## Working groups
-The working groups develop new Bluetooth specifications and enhance adopted specifications. They are responsible for the vast majority of published standards and specifications. Participation in the working groups is restricted to and .
+The working groups develop new Bluetooth specifications and enhance adopted specifications. They are responsible for the vast majority of published standards and specifications. Participation in the working groups is restricted to and.
 ## Committees
 The committees of the SIG deal with the other aspects of licensing, marketing and review including developing and maintaining the Qualification Process, oversight of the Bluetooth specifications, and developing, improving and maintaining the test methodology and concepts as well as other strategic functions.
 ## Membership
@@ -47,7 +47,7 @@ Membership is not currently open to individuals.
 Universities or other educational facilities are not accepted for membership.
 ## Qualification
 Next to the development of the technology itself, the qualification process is one of the most important aspects of Bluetooth technology, supporting interoperability, conformance to the Bluetooth specifications, and to strengthening the Bluetooth brand.
-Members of the Bluetooth SIG must complete the qualification and declaration process for their Bluetooth enabled product(s) to demonstrate and declare compliance to the .
+Members of the Bluetooth SIG must complete the qualification and declaration process for their Bluetooth enabled product(s) to demonstrate and declare compliance to the.
 The primary objective of the qualification process is for members to demonstrate their product(s) compliance to the adopted specifications through testing and documentation. After qualification is completed, members need to complete the declaration process. Members declare their compliance to both the Bluetooth Patent/Copyright License Agreement and Bluetooth Trademark License Agreement ("BTLA").
 An overview of both processes including steps of the processes, types and fees is available on the Bluetooth SIG public portal.
 Bluetooth Qualification Experts (BQEs) and Bluetooth Qualification Test Facilities (BQTFs) are available to support members through the processes. Members uncertain or unfamiliar with the qualification process are encouraged to consider using one or both of these service types.

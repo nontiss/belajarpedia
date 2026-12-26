@@ -2,7 +2,7 @@
 title: Suku Hui
 category: Artikel mengandung aksara Rusia
 summary: Suku Hui (Hanzi: 回族, Hanyu Pinyin: Huí Zú) adalah salah satu suku dari lima suku terbesar di Republik Rakyat Tiongkok.
-tags: artikel mengandung aksara rusia, artikel mengandung aksara han, kelompok etnik di tiongkok
+tags: artikel mengandung aksara han, kelompok etnik di tiongkok
 ---
 
 Suku Hui (Hanzi: 回族, Hanyu Pinyin: Huí Zú) adalah salah satu suku dari lima suku terbesar di Republik Rakyat Tiongkok. Suku ini memeluk agama Islam dan tersebar di hampir seluruh provinsi di Tiongkok, tetapi terkonsentrasi di Ningxia, Hainan, Gansu, Yunnan dan Qinghai. Ningxia sendiri adalah daerah otonomi bagi suku muslim Hui.

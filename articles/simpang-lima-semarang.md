@@ -1,11 +1,11 @@
 ---
 title: Simpang Lima Semarang
 category: Alun-Alun
-summary: Simpang Lima Semarang (Hanacaraka: ) adalah sebuah persimpangan yang berada di pusat kota Semarang.
-tags: alun-alun, kota semarang, persimpangan jalan di indonesia, simpang, semarang
+summary: Simpang Lima Semarang (Hanacaraka) adalah sebuah persimpangan yang berada di pusat kota Semarang.
+tags: kota semarang, persimpangan jalan di indonesia, simpang, semarang
 ---
 
-Simpang Lima Semarang (Hanacaraka: ) adalah sebuah persimpangan yang berada di pusat kota Semarang. Persimpangan ini merupakan pertemuan dari lima jalan yang menyatu, yaitu Jalan Pahlawan, Jalan Pandanaran, Jalan Ahmad Yani, Jalan Gajahmada dan Jalan K.H. Ahmad Dahlan. Di tengahnya terdapat lapangan, yang disebut juga Lapangan Pancasila . Di sekitarnya berdiri hotel-hotel berbintang dan pusat perbelanjaan serta Masjid Jami' Kota Semarang, Masjid Baiturrahman. Lapangan Pancasila merupakan pusat keramaian warga Semarang setiap hari Sabtu-Minggu. Terutama pada hari Minggu pagi, tempat ini hanya diperuntukkan bagi pejalan kaki dan bersepeda yang tajuk kegiatan car free day (CFD).
+Simpang Lima Semarang (Hanacaraka) adalah sebuah persimpangan yang berada di pusat kota Semarang. Persimpangan ini merupakan pertemuan dari lima jalan yang menyatu, yaitu Jalan Pahlawan, Jalan Pandanaran, Jalan Ahmad Yani, Jalan Gajahmada dan Jalan K.H. Ahmad Dahlan. Di tengahnya terdapat lapangan, yang disebut juga Lapangan Pancasila. Di sekitarnya berdiri hotel-hotel berbintang dan pusat perbelanjaan serta Masjid Jami' Kota Semarang, Masjid Baiturrahman. Lapangan Pancasila merupakan pusat keramaian warga Semarang setiap hari Sabtu-Minggu. Terutama pada hari Minggu pagi, tempat ini hanya diperuntukkan bagi pejalan kaki dan bersepeda yang tajuk kegiatan car free day (CFD).
 Secara administratif, Simpang Lima Semarang terletak di perbatasan antara Kecamatan Semarang Selatan (Kelurahan Mugassari dan Pleburan) dan Semarang Tengah (Kelurahan Karangkidul dan Pekunden). Lapangan Pancasila sendiri secara keseluruhan masuk dalam Kelurahan Pleburan.
 ## Penggunaan
 Simpang Lima dijadikan sebagai alun-alun Semarang berdasarkan atas usulan Presiden RI pertama kali yaitu Ir. Soekarno dengan alasan pusat alun-alun yang semula berada di kawasan Kauman telah beralih fungsi menjadi pusat perbelanjaan. Rencana pembangunan Lapangan Pancasila waktu itu dipilih di ujung jalan Oei Tiong Ham (Jalan Pahlawan Semarang). Lapangan Pancasila kemudian dapat terbangun pada tahun 1969.

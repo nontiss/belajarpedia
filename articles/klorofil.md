@@ -1,11 +1,11 @@
 ---
 title: Klorofil
 category: Biokimia
-summary: Klorofil (dari bahasa Inggris, chlorophyll ) atau zat hijau daun (terjemah langsung dari bahasa Belanda, bladgroen ) adalah pigmen yang dimiliki oleh berbagai organisme dan menjadi salah satu molekul berperan utama dalam fotosintesis.
-tags: biokimia, fisiologi tumbuhan, pigmen, klorofil
+summary: Klorofil (dari bahasa Inggris, chlorophyll) atau zat hijau daun (terjemah langsung dari bahasa Belanda, bladgroen) adalah pigmen yang dimiliki oleh berbagai organisme dan menjadi salah satu molekul berperan utama dalam fotosintesis.
+tags: fisiologi tumbuhan, pigmen, klorofil
 ---
 
-Klorofil (dari bahasa Inggris, chlorophyll ) atau zat hijau daun (terjemah langsung dari bahasa Belanda, bladgroen ) adalah pigmen yang dimiliki oleh berbagai organisme dan menjadi salah satu molekul berperan utama dalam fotosintesis. Klorofil memberi warna hijau pada daun tumbuhan hijau dan alga hijau, tetapi juga dimiliki oleh berbagai alga lain, dan beberapa kelompok bakteri fotosintetik. Molekul klorofil menyerap cahaya merah, biru, dan ungu, serta memantulkan cahaya hijau dan sedikit kuning, sehingga mata manusia memvisualisasikan sebagai warna hijau. Pada tumbuhan darat dan alga hijau, klorofil dihasilkan dan terisolasi pada plastida yang disebut kloroplas.
+Klorofil (dari bahasa Inggris, chlorophyll) atau zat hijau daun (terjemah langsung dari bahasa Belanda, bladgroen) adalah pigmen yang dimiliki oleh berbagai organisme dan menjadi salah satu molekul berperan utama dalam fotosintesis. Klorofil memberi warna hijau pada daun tumbuhan hijau dan alga hijau, tetapi juga dimiliki oleh berbagai alga lain, dan beberapa kelompok bakteri fotosintetik. Molekul klorofil menyerap cahaya merah, biru, dan ungu, serta memantulkan cahaya hijau dan sedikit kuning, sehingga mata manusia memvisualisasikan sebagai warna hijau. Pada tumbuhan darat dan alga hijau, klorofil dihasilkan dan terisolasi pada plastida yang disebut kloroplas.
 Klorofil memiliki beberapa bentuk. Klorofil-a terdapat pada semua organisme autotrof. Klorofil-b dimiliki alga hijau dan tumbuhan darat. Klorofil-c dimiliki alga pirang, alga keemasan, serta diatom (Bacillariophyta). Klorofil-d dimiliki oleh alga merah (Rhodophyta). Selain berbeda rumus kimia, jenis-jenis klorofil ini juga berbeda pada panjang gelombang cahaya yang diserapnya.
 Meskipun bervariasi, semua klorofil memiliki struktur kimia yang bermiripan, yaitu terdiri dari porfirin tertutup (siklik), suatu tetrapirol, dengan ion magnesium di pusatnya dan "ekor" terpena. Kedua gugus ini adalah kromofor ("pembawa warna") dan berkemampuan mengeksitasi elektron apabila terkena cahaya pada panjang gelombang tertentu.
 Karena peran klorofil, tumbuhan darat dapat membuat makanannya sendiri dengan bantuan cahaya matahari sehingga menjadi organisme autotrof.

@@ -1,11 +1,11 @@
 ---
 title: Tentara Nasional Indonesia Angkatan Darat
 category: Tentara Nasional Indonesia Angkatan Darat
-summary: Tentara Nasional Indonesia Angkatan Darat (atau biasa disingkat TNI Angkatan Darat atau TNI-AD ) adalah salah satu cabang angkatan perang dan merupakan bagian dari Tentara Nasional Indonesia (TNI) yang bertanggung jawab atas operasi pertaha
-tags: tentara nasional indonesia angkatan darat, tentara nasional indonesia, militer indonesia, tentara, nasional
+summary: Tentara Nasional Indonesia Angkatan Darat (atau biasa disingkat TNI Angkatan Darat atau TNI-AD) adalah salah satu cabang angkatan perang dan merupakan bagian dari Tentara Nasional Indonesia (TNI) yang bertanggung jawab atas operasi pertaha
+tags: tentara nasional indonesia, militer indonesia, tentara, nasional
 ---
 
-Tentara Nasional Indonesia Angkatan Darat (atau biasa disingkat TNI Angkatan Darat atau TNI-AD ) adalah salah satu cabang angkatan perang dan merupakan bagian dari Tentara Nasional Indonesia (TNI) yang bertanggung jawab atas operasi pertahanan negara Republik Indonesia di darat, menjaga keamanan wilayah perbatasan darat dengan negara lain, melaksanakan pembangunan dan pengembangan kekuatan di darat dan melaksanakan pemberdayaan wilayah pertahanan di darat.
+Tentara Nasional Indonesia Angkatan Darat (atau biasa disingkat TNI Angkatan Darat atau TNI-AD) adalah salah satu cabang angkatan perang dan merupakan bagian dari Tentara Nasional Indonesia (TNI) yang bertanggung jawab atas operasi pertahanan negara Republik Indonesia di darat, menjaga keamanan wilayah perbatasan darat dengan negara lain, melaksanakan pembangunan dan pengembangan kekuatan di darat dan melaksanakan pemberdayaan wilayah pertahanan di darat.
 Kekuatan TNI-AD saat ini terdiri dari 4 komando utama pembinaan (Kotama Bin) yaitu Komando Cadangan Strategis Angkatan Darat (Kostrad), Komando Pembina Doktrin, Pendidikan dan Latihan Angkatan Darat (Kodiklatad), Komando Daerah Militer (Kodam) dan Komando Pasukan Khusus (Kopassus).
 Pada masa Orde Baru, Tentara Nasional Indonesia (TNI) digabung dengan Kepolisian Negara Republik Indonesia (Polri). Penggabungan ini membentuk sebuah badan dengan nama Angkatan Bersenjata Republik Indonesia (ABRI). Berdasarkan Ketetapan MPR No. VI/MPR/2000 kembali menggunakan nama Tentara Nasional Indonesia (TNI) setelah pemisahan peran antara TNI dan Polri.
 Sejak kelahirannya, TNI menghadapi berbagai tugas dalam rangka menegakkan kedaulatan negara, mempertahankan keutuhan wilayah Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan UUD Negara Kesatuan Republik Indonesia tahun 1945, serta melindungi segenap bangsa dan seluruh tumpah darah Indonesia dari ancaman dan gangguan terhadap keutuhan bangsa dan negara.

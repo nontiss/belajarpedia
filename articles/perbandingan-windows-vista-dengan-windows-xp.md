@@ -1,11 +1,11 @@
 ---
 title: Perbandingan Windows Vista dengan Windows XP
 category: Windows Vista
-summary: Halaman ini adalah perbandingan dari Windows Vista dan Windows XP . Windows XP dan Windows Vista sangat berbeda dalam hal arsitektur keamanan, teknologi jaringan, manajemen dan administrasi mereka, shell & antarmuka pengguna, dan komputasi
-tags: windows vista, windows xp, windows, perbandingan, vista
+summary: Halaman ini adalah perbandingan dari Windows Vista dan Windows XP. Windows XP dan Windows Vista sangat berbeda dalam hal arsitektur keamanan, teknologi jaringan, manajemen dan administrasi mereka, shell & antarmuka pengguna, dan komputasi
+tags: windows xp, windows, perbandingan, vista
 ---
 
-Halaman ini adalah perbandingan dari Windows Vista dan Windows XP . Windows XP dan Windows Vista sangat berbeda dalam hal arsitektur keamanan, teknologi jaringan, manajemen dan administrasi mereka, shell & antarmuka pengguna, dan komputasi mobile. Windows XP telah mengalami kritik untuk masalah keamanan dan masalah dengan performa operasi penyalinan berkas besar. Vista telah menerima kritik untuk masalah dengan kinerja, performa operasi penyalinan berkas kecil, kompatibilitas dan aktivasi produk. Kritik lain yang umum dari Vista menyangkut integrasi bentuk-bentuk baru manajemen hak digital (Inggris: digital rights management atau DRM ) ke dalam sistem operasi, dan teknologi keamanan User Account Control (UAC).
+Halaman ini adalah perbandingan dari Windows Vista dan Windows XP. Windows XP dan Windows Vista sangat berbeda dalam hal arsitektur keamanan, teknologi jaringan, manajemen dan administrasi mereka, shell & antarmuka pengguna, dan komputasi mobile. Windows XP telah mengalami kritik untuk masalah keamanan dan masalah dengan performa operasi penyalinan berkas besar. Vista telah menerima kritik untuk masalah dengan kinerja, performa operasi penyalinan berkas kecil, kompatibilitas dan aktivasi produk. Kritik lain yang umum dari Vista menyangkut integrasi bentuk-bentuk baru manajemen hak digital (Inggris: digital rights management atau DRM) ke dalam sistem operasi, dan teknologi keamanan User Account Control (UAC).
 ## Kompatibilitas
 Windows Vista menghadapi masalah kompatibilitas dengan banyak permainan dan program utilitas yang bekerja pada Windows XP. Pada Juli 2007, ada sekitar 2.000 aplikasi yang secara khusus membawa 'Logo Kompatibilitas Vista', meskipun sebagian besar aplikasi tanpa logo akan berjalan tanpa masalah. Angka ini rendah dibandingkan dengan jumlah program yang saat ini dapat bekerja di bawah XP, baik native atau simulasi modalitas.
 ## Kinerja

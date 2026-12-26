@@ -1,11 +1,11 @@
 ---
 title: Anarko-Sindikalisme
 category: Anarkisme
-summary: Anarko-Sindikalisme adalah cabang dari anarkisme yang berkonsentrasi kepada pergerakan buruh. Sindikalis merupakan kata Prancis yang bermakna "serikat buruh". Para penganut ideologi ini disebut dengan Anarko-Sindikalis .
-tags: anarkisme, anarko, sindikalisme
+summary: Anarko-Sindikalisme adalah cabang dari anarkisme yang berkonsentrasi kepada pergerakan buruh. Sindikalis merupakan kata Prancis yang bermakna "serikat buruh". Para penganut ideologi ini disebut dengan Anarko-Sindikalis.
+tags: anarko, sindikalisme
 ---
 
-Anarko-Sindikalisme adalah cabang dari anarkisme yang berkonsentrasi kepada pergerakan buruh. Sindikalis merupakan kata Prancis yang bermakna "serikat buruh". Para penganut ideologi ini disebut dengan Anarko-Sindikalis . Anarko-Sindikalis berpendapat bahwa serikat buruh merupakan kekuatan yang potensial untuk menuju kepada revolusi sosial, menggantikan kapitalisme dan negara dengan tatanan masyarakat baru yang mandiri dan demokratis oleh kelas pekerja.
+Anarko-Sindikalisme adalah cabang dari anarkisme yang berkonsentrasi kepada pergerakan buruh. Sindikalis merupakan kata Prancis yang bermakna "serikat buruh". Para penganut ideologi ini disebut dengan Anarko-Sindikalis. Anarko-Sindikalis berpendapat bahwa serikat buruh merupakan kekuatan yang potensial untuk menuju kepada revolusi sosial, menggantikan kapitalisme dan negara dengan tatanan masyarakat baru yang mandiri dan demokratis oleh kelas pekerja.
 Anarko-Sindikalis memandang serikat buruh berpotensi sebagai kekuatan revolusioner untuk perubahan sosial, mengganti sistem Kapitalisme dan negara dengan sebuah masyarakat baru yang dikelola secara demokratis oleh kaum pekerja. Anarko-Sindikalis berupaya menghapuskan sistem kerja-upah dan negara atau kepemilikan pribadi terhadap alat produksi, yang menurut mereka menuntun pada pembagian kelas. Anarko-Sindikalis merupakan aliran gerakan anarkis yang populer dan aktif hingga hari ini. Gerakan Anarko-Sindikalis memiliki pendukung yang cukup banyak di dunia dengan berbagai organisasinya di berbagai belahan dunia.
 ## Sejarah
 Jauh sebelum Revolusi Prancis, Gerald Wistanle dan William Godwin telah mulai memperkenalkan filsafat anarkisme pada abad 17 dan 18. Wistanle lewat The New Law of Righteousness menyebut bahwa "semua orang beriman akan menjual harta benda dan barang-barang mereka lalu membagikan hasilnya kepada semua orang yang memerlukan".

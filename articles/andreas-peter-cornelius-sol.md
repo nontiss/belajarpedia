@@ -1,11 +1,11 @@
 ---
 title: Andreas Peter Cornelius Sol
 category: Uskup Belanda
-summary: Mgr. Andreas Peter Cornelius Sol, ( ) adalah Uskup di Keuskupan Amboina sejak meneruskan kepemimpinan Mgr. Jacobus Grent, M.S.C. pada 15 Januari 1965 hingga pensiun pada 10 Juni 1994.
-tags: uskup belanda, andreas, peter, cornelius
+summary: Mgr. Andreas Peter Cornelius Sol, adalah Uskup di Keuskupan Amboina sejak meneruskan kepemimpinan Mgr. Jacobus Grent, M.S.C. pada 15 Januari 1965 hingga pensiun pada 10 Juni 1994.
+tags: andreas, peter, cornelius
 ---
 
-Mgr. Andreas Peter Cornelius Sol, ( ) adalah Uskup di Keuskupan Amboina sejak meneruskan kepemimpinan Mgr. Jacobus Grent, M.S.C. pada 15 Januari 1965 hingga pensiun pada 10 Juni 1994.
+Mgr. Andreas Peter Cornelius Sol, adalah Uskup di Keuskupan Amboina sejak meneruskan kepemimpinan Mgr. Jacobus Grent, M.S.C. pada 15 Januari 1965 hingga pensiun pada 10 Juni 1994.
 ## Latar belakang dan pendidikan
 Ia dilahirkan sebagai putra kelima dari 15 bersaudara pasangan Cornelius Johannes Sol dan Maria Anna Elisabeth Ruhe. Pada 20 Oktober 1915, ia dibaptis di Gereja Paroki Santo Nicolas dan Barbara, Amsterdam. Setelah menyelesaikan pendidikan dasar, ia melanjutkan pendidikan di Kolese St Ignatius, Amsterdam, Belanda dan diteruskan dengan pendidikan di Seminari Menengah MSC di Driehuis-Velsen, Belanda sejak tahun 1931 hingga 134. Ia masuk novisiat MSC di Berg en Dal pada 20 September 1934. Pada 21 September 1935 dalam usia 19 tahun Sol mengucapkan kaul pertamanya sebagai anggota Misionaris Hati Kudus, dan tepat tiga tahun kemudian ia mengucapkan kaul kekalnya. Selama masa itu, Sol menjalani kuliah filsafat di Arnhem, Belanda dan kuliah teologi di Seminari Tinggi MSC di Stein, Belanda.
 ## Karya

@@ -1,18 +1,18 @@
 ---
 title: Hari Buruh
 category: Perburuhan
-summary: Hari Buruh pada umumnya dirayakan pada tanggal 1 Mei, dan dikenal dengan sebutan May Day .
-tags: perburuhan, hari raya, aktivisme, buruh
+summary: Hari Buruh pada umumnya dirayakan pada tanggal 1 Mei, dan dikenal dengan sebutan May Day.
+tags: hari raya, aktivisme, buruh
 ---
 
-Hari Buruh pada umumnya dirayakan pada tanggal 1 Mei, dan dikenal dengan sebutan May Day . Hari buruh ini adalah sebuah hari libur (di beberapa negara) tahunan yang berawal dari usaha gerakan serikat buruh untuk merayakan keberhasilan ekonomi dan sosial para buruh. menuntut delapan jam kerja di Amerika Serikat dan diberlakukan mulai 1 Mei 1886.
+Hari Buruh pada umumnya dirayakan pada tanggal 1 Mei, dan dikenal dengan sebutan May Day. Hari buruh ini adalah sebuah hari libur (di beberapa negara) tahunan yang berawal dari usaha gerakan serikat buruh untuk merayakan keberhasilan ekonomi dan sosial para buruh. menuntut delapan jam kerja di Amerika Serikat dan diberlakukan mulai 1 Mei 1886.
 ## Peristiwa Haymarket
 Pada tanggal 1 Mei tahun 1886, sekitar 400.000 buruh di Amerika Serikat mengadakan demonstrasi besar-besaran untuk menuntut pengurangan jam kerja mereka menjadi 8 jam sehari. Aksi ini berlangsung selama 4 hari sejak tanggal 1 Mei.
 Pada tanggal 4 Mei 1886. Para Demonstran melakukan pawai besar-besaran, Polisi Amerika kemudian menembaki para demonstran tersebut sehingga ratusan orang tewas dan para pemimpinnya ditangkap kemudian dihukum mati, para buruh yang meninggal dikenal sebagai martir. Sebelum peristiwa 1 Mei itu, di berbagai negara, juga terjadi pemogokan-pemogokan buruh untuk menuntut perlakukan yang lebih adil dari para pemilik modal.
 ## Kongres Sosialis Dunia
 Pada bulan Juli 1889, Kongres Sosialis Dunia yang diselenggarakan di Paris menetapkan peristiwa di AS tanggal 1 Mei itu sebagai hari buruh sedunia dan mengeluarkan resolusi berisi:
 - Sebuah aksi internasional besar harus diorganisir pada satu hari tertentu di mana semua negara dan kota-kota pada waktu yang bersamaan, pada satu hari yang disepakati bersama, semua buruh menuntut agar pemerintah secara legal mengurangi jam kerja menjadi 8 jam per hari, dan melaksanakan semua hasil Kongres Buruh Internasional Prancis.
-Resolusi ini mendapat sambutan yang hangat dari berbagai negara dan sejak tahun 1890, tanggal 1 Mei, yang diistilahkan dengan May Day , diperingati oleh kaum buruh di berbagai negara, meskipun mendapat tekanan keras dari pemerintah mereka.
+Resolusi ini mendapat sambutan yang hangat dari berbagai negara dan sejak tahun 1890, tanggal 1 Mei, yang diistilahkan dengan May Day, diperingati oleh kaum buruh di berbagai negara, meskipun mendapat tekanan keras dari pemerintah mereka.
 ## Pelaksanaan
 ## Indonesia
 Indonesia mulai memperingati Hari Buruh pada tahun 1920 dengan tanggal 1 Mei.

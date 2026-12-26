@@ -2,7 +2,7 @@
 title: Kakus
 category: Teknologi tepat guna
 summary: Kakus adalah bangunan kecil, terpisah dari bangunan utama, yang menutupi jamban. Ini biasanya berupa jumbeleng atau jamban timba tetapi bentuk jamban kering (tidak dapat disiram) lainnya juga dapat ditemukan.
-tags: teknologi tepat guna, toilet, kakus
+tags: toilet, kakus
 ---
 
 Kakus adalah bangunan kecil, terpisah dari bangunan utama, yang menutupi jamban. Ini biasanya berupa jumbeleng atau jamban timba tetapi bentuk jamban kering (tidak dapat disiram) lainnya juga dapat ditemukan. Istilah ini juga dapat digunakan untuk menunjukkan jamban itu sendiri, bukan hanya strukturnya.

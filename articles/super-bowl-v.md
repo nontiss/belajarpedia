@@ -2,7 +2,7 @@
 title: Super Bowl V
 category: Super Bowl
 summary: Super Bowl V was an American football game played between the American Football Conference (AFC) champion Baltimore Colts and the National Football Conference (NFC) champion Dallas Cowboys to determine the National Football League (NFL) cha
-tags: super bowl, baltimore colts postseason, dallas cowboys postseason, super
+tags: baltimore colts postseason, dallas cowboys postseason, super
 ---
 
 Super Bowl V was an American football game played between the American Football Conference (AFC) champion Baltimore Colts and the National Football Conference (NFC) champion Dallas Cowboys to determine the National Football League (NFL) champion for the 1970 season. It was the fifth edition of the Super Bowl and the first modern-era NFL championship game. The Colts defeated the Cowboys by the score of 16–13 on a field goal with 5 seconds left in the game to win their first Super Bowl and first NFL championship since 1959. The game was played on January 17, 1971, at the Orange Bowl in Miami, Florida, and was the first Super Bowl game played on artificial turf; specifically, the game was played on a Poly-Turf surface.
@@ -62,7 +62,7 @@ These would have reduced the severity of the two Dallas offensive holding penalt
 This was the first and only Super Bowl where the Trophy presentation was done by somebody other than the commissioner, in this case, Marie Lombardi the wife of recently deceased coach Vince Lombardi. Super Bowl V also marked the debut of the newly renamed Vince Lombardi Trophy. Vince Lombardi died on September 3, 1970 and was to enter his second season as the Washington Redskins head coach.
 ## Box score
 ## Final statistics
-Sources: The NFL's Official Encyclopedic History of Professional Football , (1973), p. 149, Macmillan Publishing Co. New York, NY, LCCN 73-3862, NFL.com Super Bowl V, Super Bowl V Play Finder Bal, Super Bowl V Play Finder Dal
+Sources: The NFL's Official Encyclopedic History of Professional Football, (1973), p. 149, Macmillan Publishing Co. New York, NY, LCCN 73-3862, NFL.com Super Bowl V, Super Bowl V Play Finder Bal, Super Bowl V Play Finder Dal
 ## Statistical comparison
 ## Individual statistics
 1 Completions/attempts

@@ -1,11 +1,11 @@
 ---
 title: Calreticulin
 category: Immune system
-summary: Calreticulin ( CRT ), also known as CALR, calregulin , CRP55 , CaBP3, calsequestrin-like protein , and endoplasmic reticulum resident protein 60 ( ERp60 ), is a protein that in humans is encoded by the CALR gene.
-tags: immune system, transcription coregulators, molecular chaperones, calreticulin
+summary: Calreticulin (CRT), also known as CALR, calregulin, CRP55, CaBP3, calsequestrin-like protein, and endoplasmic reticulum resident protein 60 (ERp60), is a protein that in humans is encoded by the CALR gene.
+tags: transcription coregulators, molecular chaperones, calreticulin
 ---
 
-Calreticulin ( CRT ), also known as CALR, calregulin , CRP55 , CaBP3, calsequestrin-like protein , and endoplasmic reticulum resident protein 60 ( ERp60 ), is a protein that in humans is encoded by the CALR gene.
+Calreticulin (CRT), also known as CALR, calregulin, CRP55, CaBP3, calsequestrin-like protein, and endoplasmic reticulum resident protein 60 (ERp60), is a protein that in humans is encoded by the CALR gene.
 Calreticulin is a multifunctional soluble protein that binds Ca 2+ ions (a second messenger in signal transduction), rendering them inactive. The Ca 2+ is bound with low affinity, but high capacity, and can be released on a signal (see inositol trisphosphate). Calreticulin is located in storage compartments associated with the endoplasmic reticulum and is considered an ER resident protein. is considered to be the same as calreticulin by some sources.
 ## Function
 Calreticulin binds to misfolded proteins and prevents them from being exported from the endoplasmic reticulum to the Golgi apparatus.

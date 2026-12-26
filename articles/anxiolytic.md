@@ -1,11 +1,11 @@
 ---
 title: Anxiolytic
 category: Anxiolytics
-summary: An anxiolytic ( ; also antipanic or anti-anxiety agent ) is a medication or other intervention that reduces anxiety. This effect is in contrast to anxiogenic agents which increase anxiety.
-tags: anxiolytics, anxiety disorder treatment, anxiolytic
+summary: An anxiolytic (also antipanic or anti-anxiety agent) is a medication or other intervention that reduces anxiety. This effect is in contrast to anxiogenic agents which increase anxiety.
+tags: anxiety disorder treatment, anxiolytic
 ---
 
-An anxiolytic ( ; also antipanic or anti-anxiety agent ) is a medication or other intervention that reduces anxiety. This effect is in contrast to anxiogenic agents which increase anxiety. Anxiolytic medications are used for the treatment of anxiety disorders and their related psychological and physical symptoms.
+An anxiolytic (also antipanic or anti-anxiety agent) is a medication or other intervention that reduces anxiety. This effect is in contrast to anxiogenic agents which increase anxiety. Anxiolytic medications are used for the treatment of anxiety disorders and their related psychological and physical symptoms.
 ## Nature of anxiety
 Anxiety is a naturally occurring emotion and response. When anxiety levels exceed the tolerability of a person, anxiety disorders may occur. People with anxiety disorders can exhibit fear responses, such as defensive behaviors, high levels of alertness, and negative emotions. Those with anxiety disorders may have concurrent psychological disorders, such as depression. Anxiety disorders are classified using six possible clinical assessments:
 Different types of anxiety disorders will share some general symptoms while having their own distinctive symptoms. This explains why people with different types of anxiety disorders will respond differently to different classes of anti-anxiety medications.
@@ -61,9 +61,9 @@ Fabomotizole (Afobazole) is an anxiolytic drug launched in Russia in the early 2
 ## Bromantane
 Bromantane is a stimulant drug with anxiolytic properties developed in Russia during the late 1980s. Bromantane acts mainly by facilitating the biosynthesis of dopamine, through indirect genomic upregulation of relevant enzymes (tyrosine hydroxylase (TH) and aromatic L-amino acid decarboxylase (AAAD)).
 ## Emoxypine
-Emoxypine is an antioxidant that is also a purported anxiolytic. Its chemical structure resembles that of pyridoxine, a form of vitamin B 6 .
+Emoxypine is an antioxidant that is also a purported anxiolytic. Its chemical structure resembles that of pyridoxine, a form of vitamin B 6.
 ## Menthyl isovalerate
-Menthyl isovalerate is a flavoring food additive marketed as a sedative and anxiolytic drug in Russia under the name Validol .
+Menthyl isovalerate is a flavoring food additive marketed as a sedative and anxiolytic drug in Russia under the name Validol.
 ## Racetams
 Some racetam based drugs such as aniracetam can have an antianxiety effect.
 ## Alpidem

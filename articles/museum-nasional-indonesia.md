@@ -2,7 +2,7 @@
 title: Museum Nasional Indonesia
 category: Museum di Kota Administrasi Jakarta Pusat
 summary: Museum Nasional Indonesia atau yang sering disebut dengan Museum Gajah adalah sebuah museum arkeologi, sejarah, etnografi, dan geografi yang berada di bawah naungan Museum dan Cagar Budaya, Kementerian Kebudayaan Republik Indonesia dan terl
-tags: museum di kota administrasi jakarta pusat, arsitektur hindia belanda, museum nasional, museum, nasional
+tags: arsitektur hindia belanda, museum nasional, museum, nasional
 ---
 
 Museum Nasional Indonesia atau yang sering disebut dengan Museum Gajah adalah sebuah museum arkeologi, sejarah, etnografi, dan geografi yang berada di bawah naungan Museum dan Cagar Budaya, Kementerian Kebudayaan Republik Indonesia dan terletak di Jalan Merdeka Barat 12, Jakarta Pusat. Museum ini merupakan museum pertama dan terbesar di Asia Tenggara.
@@ -40,7 +40,7 @@ Pada awal tahun 2019, @serrum_studio dan @spektakel.id mengadakan Ramai Damai Fe
 Kegiatan yang cukup besar yang dilaksanakan di Museum Nasional pada 2018 adalah Festival Panji Internasional. Festival Panji Internasional dilaksanakan pada 27 Juni hingga 13 Juli 2018 di delapan kota di Indonesia (Denpasar, Surabaya, Malang, Blitar, Tulungagung, Kediri, Yogyakarta, dan Jakarta). Museum Nasional menjadi tempat pelaksanaan di Jakarta sekaligus tempat pembukaan kegiatan ini.
 Ada pula pameran temporer “Menabuh Nekara, Menyiram Api” yang mengisahkan tentang penyelamatan koleksi-koleksi Museum Nasional terdampak kebakaran berisi data tentang jumlah koleksi terdampak, mulai dari yang berhasil hingga tak dapat diselamatkan.
 ## Angkutan umum
-- KAI Commuter : (di stasiun Tanah Abang)
-- Transjakarta : di halte Monumen Nasional
+- KAI Commuter: (di stasiun Tanah Abang)
+- Transjakarta: di halte Monumen Nasional
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Museum_Nasional_Indonesia

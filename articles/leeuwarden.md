@@ -1,11 +1,11 @@
 ---
 title: Leeuwarden
 category: Kota di Friesland
-summary: Leeuwarden (Frysk: Ljouwert ) adalah sebuah gemeente Belanda yang terletak di provinsi Friesland, Belanda. Pada tahun 2019 daerah ini memiliki penduduk sebesar 123.107 jiwa.
-tags: kota di friesland, leeuwarden, kota di belanda
+summary: Leeuwarden (Frysk: Ljouwert) adalah sebuah gemeente Belanda yang terletak di provinsi Friesland, Belanda. Pada tahun 2019 daerah ini memiliki penduduk sebesar 123.107 jiwa.
+tags: leeuwarden, kota di belanda
 ---
 
-Leeuwarden (Frysk: Ljouwert ) adalah sebuah gemeente Belanda yang terletak di provinsi Friesland, Belanda. Pada tahun 2019 daerah ini memiliki penduduk sebesar 123.107 jiwa.
+Leeuwarden (Frysk: Ljouwert) adalah sebuah gemeente Belanda yang terletak di provinsi Friesland, Belanda. Pada tahun 2019 daerah ini memiliki penduduk sebesar 123.107 jiwa.
 Wilayah ini telah dihuni sejak abad ke-10. Kemudian dikenal sebagai Leeuwarden pada awal abad ke-9 dan diberikan hak istimewa kota pada tahun 1435. Kota ini adalah pusat ekonomi utama Friesland, terletak di lingkungan yang hijau dan kaya akan air. Leeuwarden adalah bekas kediaman kerajaan dan memiliki pusat kota bersejarah, banyak bangunan yang relevan secara historis, dan pusat perbelanjaan besar dengan alun-alun dan restoran. Leeuwarden dianugerahi gelar Ibu Kota Kebudayaan Eropa tahun 2018.
 ## Sejarah
 Sisa-sisa rumah tertua berasal dari abad ke-2 M di era Romawi dan ditemukan selama penggalian di dekat Oldehove. Dihuni terus menerus sejak abad ke-10, referensi pertama kota ini sebagai pusat populasi adalah dalam sumber-sumber Jerman dari tahun 1285, dan ada catatan tentang hak istimewa kota yang diberikan pada tahun 1435. Terletak di sepanjang Middelzee, kota ini merupakan pusat perdagangan maritim yang aktif.

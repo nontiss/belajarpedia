@@ -2,7 +2,7 @@
 title: Computational linguistics
 category: Computational linguistics
 summary: Computational linguistics is an interdisciplinary field concerned with the computational modelling and analysis of natural language, the application of linguistic theory to computational frameworks (such as machine learning), as well as the
-tags: computational linguistics, formal sciences, cognitive science, computational, linguistics
+tags: formal sciences, cognitive science, computational, linguistics
 ---
 
 Computational linguistics is an interdisciplinary field concerned with the computational modelling and analysis of natural language, the application of linguistic theory to computational frameworks (such as machine learning), as well as the study of appropriate computational approaches to linguistic questions. In general, computational linguistics draws upon and contributes to linguistics, computer science, artificial intelligence, mathematics, logic, philosophy, cognitive science, cognitive psychology, psycholinguistics, anthropology, and neuroscience, among others. The applicative contributions of computational linguistics to technology are numerous; most notably, the field contributes the structural and theoretical frameworks behind large language models, machine translation, and text-to-speech. Computational linguistics is closely related to mathematical linguistics.

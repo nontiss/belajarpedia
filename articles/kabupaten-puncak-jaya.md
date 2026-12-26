@@ -2,7 +2,7 @@
 title: Kabupaten Puncak Jaya
 category: Kabupaten Puncak Jaya
 summary: Kabupaten Puncak Jaya adalah salah satu kabupaten yang berada di kawasan Pegunungan Tengah, Provinsi Papua Tengah, Indonesia. Ibukota kabupaten ini terletak di Distrik Mulia.
-tags: kabupaten puncak jaya, papua tengah, kabupaten di papua tengah, kabupaten, puncak
+tags: papua tengah, kabupaten di papua tengah, kabupaten, puncak
 ---
 
 Kabupaten Puncak Jaya adalah salah satu kabupaten yang berada di kawasan Pegunungan Tengah, Provinsi Papua Tengah, Indonesia. Ibukota kabupaten ini terletak di Distrik Mulia. Nama Puncak Jaya diambil dari Gunung Jaya atau lebih dikenal sebagai Puncak Jaya. Pada tanggal 29 Oktober 2008 Kabupaten Puncak dimekarkan dari kabupaten ini.
@@ -23,7 +23,7 @@ Kabupaten Puncak Jaya 5.996,942 km2 dengan jumlah penduduk 123.591 jiwa pada tah
 ## Hidrologi
 Karaktaristik sungai di kabupaten Puncak Jaya pada umumnya bermuara ke Pantai Utara Pulau Papua, dengan sungai utama adalah bagian hilir Sungai Mamberamo (Roufear). Sungai-sungai di daerah ini pada umumnya kecil-kecil dengan kondisi air dangkal dan deras. Kondisi drainase wilayah pada umumnya cukup baik. Hal ini terlihat dari keadaan hanya sebagian kecil wilayah yang tergenang yaitu sebagian dari wilayah Distrik Fawi dan Torere.
 ## Iklim
-Meskipun secara umum kawasan Kabupaten Puncak Jaya termasuk beriklim tropis seperti kebanyakan daerah lainnya di Provinsi Papua, tetapi kawasan ini memiliki pula beberapa kondisi yang spesifik lokal. Selain itu, berdasarkan klasifikasi iklim Koppen, wilayah kabupaten ini memiliki dua zona iklim, yaitu iklim hutan hujan tropis ( Af ) di wilayah dataran rendah dan iklim dataran tinggi subtropis ( Cfb ) di wilayah dataran tinggi lebih dari 1.000 mdpl.
+Meskipun secara umum kawasan Kabupaten Puncak Jaya termasuk beriklim tropis seperti kebanyakan daerah lainnya di Provinsi Papua, tetapi kawasan ini memiliki pula beberapa kondisi yang spesifik lokal. Selain itu, berdasarkan klasifikasi iklim Koppen, wilayah kabupaten ini memiliki dua zona iklim, yaitu iklim hutan hujan tropis (Af) di wilayah dataran rendah dan iklim dataran tinggi subtropis (Cfb) di wilayah dataran tinggi lebih dari 1.000 mdpl.
 Menurut Badan Metereologi dan Geofisika, curah hujan di kawasan Kabupaten Puncak Jaya terjadi hampir sepanjang tahun dengan jumlah curah hujan setahun mencapai 3.935 mm. Jumlah hari hujan rata-rata pertahun 206 hari. Curah hujan tertinggi terjadi pada bulan Januari yakni mencapai 456 mm, sedangkan curah hujan terendah terjadi pada bulan Nopember yakni mencapai 203 mm.
 Suhu udara tertinggi 32 °C, suhu udara terendah 9 °C pada malam hari dan kelembaban udara rata-rata 83,7 %. Kabut sering terjadi pada pagi dan sore hari, sehingga sering menghambat/mengganggu lalu lintas penerbangan. Pada malam hari suhu udara cukup dingin. Di daerah pegunungan suhu udara mendekati titik beku.
 Kecepatan angin rata-rata antara 1,0 – 2,4 knot/jam, penyinaran matahari antara 14,3 – 26,6, sedangkan kelembaban nisbi berkisar antara 75-85 %

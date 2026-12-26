@@ -2,7 +2,7 @@
 title: Kuarsa
 category: Mineral luminesen
 summary: Kuarsa atau kinyang adalah salah satu mineral yang umum ditemukan di kerak kontinen bumi.
-tags: mineral luminesen, silikon dioksida, dielektrik, kuarsa
+tags: silikon dioksida, dielektrik, kuarsa
 ---
 
 Kuarsa atau kinyang adalah salah satu mineral yang umum ditemukan di kerak kontinen bumi. Mineral ini memiliki struktur kristal heksagonal yang terbuat dari silika trigonal terkristalisasi (silikon dioksida, SiO2), dengan skala kekerasan Mohs 7 dan densitas 2,65 g/cm3. Bentuk umum kuarsa adalah prisma segienam yang memiliki ujung piramida segi enam.

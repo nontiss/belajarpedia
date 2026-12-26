@@ -1,17 +1,17 @@
 ---
 title: Logika
 category: Logika
-summary: Logika ( ) atau mantik adalah studi tentang penalaran yang tepat. Logika, menurut objek studinya, dibagi menjadi dua, yakni logika formal dan logika informal.
-tags: logika, pikiran, abstraksi
+summary: Logika atau mantik adalah studi tentang penalaran yang tepat. Logika, menurut objek studinya, dibagi menjadi dua, yakni logika formal dan logika informal.
+tags: pikiran, abstraksi
 ---
 
-Logika ( ) atau mantik adalah studi tentang penalaran yang tepat. Logika, menurut objek studinya, dibagi menjadi dua, yakni logika formal dan logika informal. Logika informal adalah ilmu yang berkenaan dengan penerapan logika pada bahasa sehari-hari. Sebaliknya, logika formal adalah ilmu yang berkenaan dengan penerapan logika pada bahasa formal. Sebagai instrumen berpikir, logika memiliki peran penting pada berbagai bidang, seperti filsafat, matematika, dan linguistik.
+Logika atau mantik adalah studi tentang penalaran yang tepat. Logika, menurut objek studinya, dibagi menjadi dua, yakni logika formal dan logika informal. Logika informal adalah ilmu yang berkenaan dengan penerapan logika pada bahasa sehari-hari. Sebaliknya, logika formal adalah ilmu yang berkenaan dengan penerapan logika pada bahasa formal. Sebagai instrumen berpikir, logika memiliki peran penting pada berbagai bidang, seperti filsafat, matematika, dan linguistik.
 Logika meneliti argumen (atau proposisi) yang terdiri dari pernyataan pendukung (atau premis) yang mendasari kesimpulan. Tidak semua ujaran dan pikiran mengandung argumen.
 Contoh sebuah argumen, misalnya: "Hari Minggu sekolah libur, dan sekarang hari Minggu. Maka, hari ini sekolah libur." Kalimat pertama adalah premis, yang mendasari kesimpulan "Hari ini sekolah libur" pada kalimat kedua.
 Sebuah argumen bisa bersifat wajar dan tidak wajar. Sebuah argumen wajar mesti mengandung setidaknya satu premis yang mendukung kesimpulan. Sesat pikir adalah argumen yang tidak wajar.
-Ilmu logika ( ) mempelajari kecakapan untuk berpikir secara lurus, tepat, dan teratur. Ilmu logika telah dipelajari sejak zaman kuno, dengan pendekatan-pendekatan, seperti Pendekatan Nyaya di India, Pendekatan Mohisme di Tiongkok, dan Pendekatan Aristoteles di Yunani Kuno. Kini, logika terbagi menjadi logika klasik (atau logika baku) dan logika alternatif; logika klasik adalah yang umum dipelajari. Logika klasik terdiri dari logika pernyataan dan logika predikat.
+Ilmu logika mempelajari kecakapan untuk berpikir secara lurus, tepat, dan teratur. Ilmu logika telah dipelajari sejak zaman kuno, dengan pendekatan-pendekatan, seperti Pendekatan Nyaya di India, Pendekatan Mohisme di Tiongkok, dan Pendekatan Aristoteles di Yunani Kuno. Kini, logika terbagi menjadi logika klasik (atau logika baku) dan logika alternatif; logika klasik adalah yang umum dipelajari. Logika klasik terdiri dari logika pernyataan dan logika predikat.
 ## Etimologi
-Kata logika merupakan kata serapan dari kata logic yang pertama kali diucapkan oleh Zeno dari Citium yang juga merupakan kata serapan dari kata λογική ( logike) Bahasa Yunani yang memiliki makna perihal masalah terkait fikiran manusia. Berdasarkan sumber lain, kata logika merupakan kata turunan dari kata logica yang merupakan bahasa belanda dari logika
+Kata logika merupakan kata serapan dari kata logic yang pertama kali diucapkan oleh Zeno dari Citium yang juga merupakan kata serapan dari kata λογική (logike) Bahasa Yunani yang memiliki makna perihal masalah terkait fikiran manusia. Berdasarkan sumber lain, kata logika merupakan kata turunan dari kata logica yang merupakan bahasa belanda dari logika
 ## Logika sebagai ilmu pengetahuan
 Logika merupakan sebuah ilmu pengetahuan yang objek materialnya adalah berpikir dengan penalaran, dan objek formal logika adalah penalaran yang ditinjau dari segi ketepatannya. Sebagai ilmu pengetahuan, logika fokus pada analisis dan evaluasi atas cara berfikir yang tepat dan konsisten dalam mencapai kesimpulan argumentasi yang benar. Objek material logika adalah proses berfikir sendiri yang mana logika mengidentifikasi dan menganalisis berbagai jenis penalaran, baik deduktif maupun induktif. Logika meneliti penalaran dari segi ketepatannya, termasuk kesesuaian antara premis-premis yang dijelakan dan kesimpulan yang ditarik berdasarkan premis-premis tersebut.
 ## Logika sebagai cabang filsafat
@@ -40,7 +40,7 @@ Tabel di bawah ini menunjukkan beberapa ciri utama yang membedakan penalaran ind
 ## Masa Yunani Kuno
 Logika dimulai sejak Thales (624 SM - 548 SM), filsuf Yunani pertama yang meninggalkan segala dongeng, takhayul, dan cerita-cerita isapan jempol dan berpaling kepada akal budi untuk memecahkan rahasia alam semesta.
 Thales mengatakan bahwa air adalah arkhe (Yunani) yang berarti prinsip atau asas utama alam semesta. Saat itu Thales telah mengenalkan logika induktif.
-Aristoteles kemudian mengenalkan logika sebagai ilmu, yang kemudian disebut logica scientica . Aristoteles mengatakan bahwa Thales menarik kesimpulan bahwa air adalah arkhe alam semesta dengan alasan bahwa air adalah jiwa segala sesuatu.
+Aristoteles kemudian mengenalkan logika sebagai ilmu, yang kemudian disebut logica scientica. Aristoteles mengatakan bahwa Thales menarik kesimpulan bahwa air adalah arkhe alam semesta dengan alasan bahwa air adalah jiwa segala sesuatu.
 Dalam logika Thales, air adalah arkhe alam semesta yang menurut Aristoteles disimpulkan dari:
 - Air adalah jiwa tumbuh-tumbuhan (karena tanpa air tumbuhan mati)
 - Air adalah jiwa hewan dan jiwa manusia
@@ -48,7 +48,7 @@ Dalam logika Thales, air adalah arkhe alam semesta yang menurut Aristoteles disi
 - Air jugalah es
 Jadi, air adalah jiwa dari segala sesuatu, yang berarti, air adalah arkhe alam semesta.
 Sejak saat Thales sang filsuf mengenalkan pernyataannya, logika telah mulai dikembangkan. Kaum Sofis beserta Plato (427 SM-347 SM) juga telah merintis dan memberikan saran-saran dalam bidang ini.
-Pada masa Aristoteles logika masih disebut dengan analitica , yang secara khusus meneliti berbagai argumentasi yang berangkat dari proposisi yang benar, dan dialektika yang secara khusus meneliti argumentasi yang berangkat dari proposisi yang masih diragukan kebenarannya. Inti dari logika Aristoteles adalah silogisme.
+Pada masa Aristoteles logika masih disebut dengan analitica, yang secara khusus meneliti berbagai argumentasi yang berangkat dari proposisi yang benar, dan dialektika yang secara khusus meneliti argumentasi yang berangkat dari proposisi yang masih diragukan kebenarannya. Inti dari logika Aristoteles adalah silogisme.
 Buku Aristoteles to Oraganon (alat) berjumlah enam, yaitu:
 - Categoriae menguraikan pengertian-pengertian
 - De interpretatione tentang keputusan-keputusan
@@ -58,11 +58,11 @@ Buku Aristoteles to Oraganon (alat) berjumlah enam, yaitu:
 - De sohisticis elenchis tentang kesesatan dan kekeliruan berpikir.
 Pada 370 SM - 288 SM Theophrastus, murid Aristoteles yang menjadi pemimpin Lyceum, melanjutkan pengembangn logika.
 Istilah logika untuk pertama kalinya dikenalkan oleh Zeno dari Citium 334 SM - 226 SM pelopor Kaum Stoa. Sistematisasi logika terjadi pada masa Galenus (130 M - 201 M) dan Sextus Empiricus 200 M, dua orang dokter medis yang mengembangkan logika dengan menerapkan metode geometri.
-Porohyus (232 - 305) membuat suatu pengantar pada Categoriae , salah satu buku Aristoteles.
+Porohyus (232 - 305) membuat suatu pengantar pada Categoriae, salah satu buku Aristoteles.
 Boethius (480-524) menerjemahkan Eisagoge Porphyrius ke dalam bahasa Latin dan menambahkan komentar- komentarnya.
-St. Yohanes dari Damaskus (674 - 749) menerbitkan Fons Scienteae .
+St. Yohanes dari Damaskus (674 - 749) menerbitkan Fons Scienteae.
 ## Abad pertengahan dan logika modern
-Pada abad 9 hingga abad 15, buku-buku Aristoteles seperti De Interpretatione , Eisagoge oleh Porphyus dan karya Boethius masih digunakan.
+Pada abad 9 hingga abad 15, buku-buku Aristoteles seperti De Interpretatione, Eisagoge oleh Porphyus dan karya Boethius masih digunakan.
 St. Thomas Aquinas 1224-1274 dan kawan-kawannya berusaha mengadakan sistematisasi logika.
 Lahirlah logika modern dengan tokoh-tokoh seperti:
 - Petrus Hispanus (1210 - 1278)
@@ -70,7 +70,7 @@ Lahirlah logika modern dengan tokoh-tokoh seperti:
 - Raymundus Lullus (1232 -1315) yang menemukan metode logika baru yang dinamakan Ars Magna, yang merupakan semacam aljabar pengertian.
 - William Ocham (1295 - 1349)
 Pengembangan dan penggunaan logika Aristoteles secara murni diteruskan oleh Thomas Hobbes (1588 - 1679) dengan karyanya Leviatan dan John Locke (1632-1704) dalam An Essay Concerning Human Understanding
-Francis Bacon (1561 - 1626) mengembangkan logika induktif yang diperkenalkan dalam bukunya Novum Organum Scientiarum .
+Francis Bacon (1561 - 1626) mengembangkan logika induktif yang diperkenalkan dalam bukunya Novum Organum Scientiarum.
 J.S. Mills (1806 - 1873) melanjutkan logika yang menekankan pada pemikiran induksi dalam bukunya System of Logic
 Lalu logika diperkaya dengan hadirnya pelopor-pelopor logika simbolik seperti:
 - Gottfried Leibniz (1646-1716) menyusun logika aljabar berdasarkan Ars Magna dari Raymundus Lullus. Logika ini bertujuan menyederhanakan pekerjaan akal budi dan lebih mempertajam kepastian.

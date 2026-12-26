@@ -1,22 +1,22 @@
 ---
 title: Cynthia Maramis
 category: Artikel artis Indonesia yang perlu diberi gambar
-summary: Cynthia P. Maramis ( ) adalah penyanyi, pemain sinetron, dan politikus. Dia dikenal sebagai artis pada periode 1980-1998.
-tags: artikel artis indonesia yang perlu diberi gambar, pemeran perempuan indonesia, penyanyi indonesia, cynthia, maramis
+summary: Cynthia P. Maramis adalah penyanyi, pemain sinetron, dan politikus. Dia dikenal sebagai artis pada periode 1980-1998.
+tags: pemeran perempuan indonesia, penyanyi indonesia, cynthia, maramis
 ---
 
-Cynthia P. Maramis ( ) adalah penyanyi, pemain sinetron, dan politikus. Dia dikenal sebagai artis pada periode 1980-1998. Cynthia adalah anak pertama dari lima bersaudara dari pasangan Hendrick Maramis (almarhum) dan Bertha Pauline Lioew Huppe (almarhumah),
+Cynthia P. Maramis adalah penyanyi, pemain sinetron, dan politikus. Dia dikenal sebagai artis pada periode 1980-1998. Cynthia adalah anak pertama dari lima bersaudara dari pasangan Hendrick Maramis (almarhum) dan Bertha Pauline Lioew Huppe (almarhumah),
 ## Karier
 Kesenangannya pada seni suara terbentuk sejak di bangku SMP. Talenta ini semakin terasah ketika dia duduk di bangku SMA. Pada saat itu, ia sudah merilis dua album pop Indonesia produksi DS Record dan Win Record.
-Pada tahun 1986, ia meluncurkan album karya A. Riyanto (alm) bertajuk Air Mata Rindu . Pada tahun 1994, ia bermain sinetron yang berjudul Untukmu Segalanya I dan ditayangkan di layar kaca RCTI.
+Pada tahun 1986, ia meluncurkan album karya A. Riyanto (alm) bertajuk Air Mata Rindu. Pada tahun 1994, ia bermain sinetron yang berjudul Untukmu Segalanya I dan ditayangkan di layar kaca RCTI.
 RCTI kembali menayangkan aktingnya dalam sinetron Senja Makin Merah (1995) dan Untukmu Segalanya II (1996). Lewat sinetron ini, ia meraih penghargaan sebagai nominator pemeran pembantu utama wanita terbaik. Aktingnya dalam sinetron berjudul Sebuah Permintaan (1997) ditayangkan SCTV. Bersamaan dengan produksi tersebut ia kembali berakting di sinetron Untukmu Segalanya III.
-Pada tahun 1998, stasiun televisi Indosiar menayangkan aktingnya dalam judul Kupu-kupu Kertas dan Takdir . Sinetron berjudul Kupu-kupu Kertas menghantarkannya meraih penghargaan sebagai nominator pemeran utama wanita terbaik. SCTV kembali menayangkan aktingnya dalam sinetron berjudul Kasih Tiada Batas pada tahun 1998.
+Pada tahun 1998, stasiun televisi Indosiar menayangkan aktingnya dalam judul Kupu-kupu Kertas dan Takdir. Sinetron berjudul Kupu-kupu Kertas menghantarkannya meraih penghargaan sebagai nominator pemeran utama wanita terbaik. SCTV kembali menayangkan aktingnya dalam sinetron berjudul Kasih Tiada Batas pada tahun 1998.
 Pada tahun itu juga, ia merilis album ciptaan Rudy Loho yang berjudul Tinggal Satu Bulan dan Maxie Mamiri yang berjudul Perasaan Wanita.
 Setelah sekitar 12 tahun tidak tampil, pada 7 April 2010, dia kembali terjun ke dunia akting. Sinetron perdananya berjudul Kesetiaan Cinta yang ditayangkan televisi swasta, SCTV pada tengah malam pukul 22.30-23.30 WIB setiap hari Senin-Kamis. Rencana semula, dia menjalani kontrak dengan MD Entertainment sebanyak 300 episode. Namun, belum sempat menembus angka itu, dia menyatakan break hingga waktu yang tidak ditentukan. Dalam sinetron tersebut, dia memerankan tokoh Ny/Ibu/Tante Farida yang kaya tetapi menderita dalam batin karena sejumlah masalah yang menerpa kehidupan dan keluarganya.
 Setelah itu ia juga berakting di sinetron religi muslim dengan judul Perempuan Pembawa Berkah produksi Soraya Film yang ditayangkan di SCTV pada tahun 2010.
 Saat ini ia menjalankan bisnis jual beli properti seperti lahan tanah, apartemen dan rumah.
 ## Pendidikan dan politik
-Cynthia mulai belajar di Taman Kanak-kanak (TK) "PNIEL" (Samanhudi, Jakarta Pusat), Sekolah Dasar (SD) Kristen V (Samanhudi, Jakarta Pusat), Sekolah Menengah Pertama Kristen (SMPK) I (Pintu Air, Jakarta Pusat), dan Sekolah Menengah Atas Negeri (SMAN) I Boedi Oetomo, Jakarta).
+Cynthia mulai belajar di Taman Kanak-kanak (TK) "PNIEL" (Samanhudi, Jakarta Pusat), Sekolah Dasar (SD) Kristen V (Samanhudi, Jakarta Pusat), Sekolah Menengah Pertama Kristen (SMPK) I (Pintu Air, Jakarta Pusat), dan Sekolah Menengah Atas Negeri (SMAN) I Boedi Oetomo, Jakarta.
 Tahun 1987-1988 ia kuliah di Universitas Kristen Indonesia (UKI) fakultas Sastra Inggris.
 Pada 1988, ia pindah fakultas ke Fakultas Ekonomi (FE) UKI, Jakarta.
 Pada 2010, ia sedang berusaha menyelesaikan pendidikan S-1 dan S-2 untuk bidang Sastra Inggris dan Program Jurnalistik.

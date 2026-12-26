@@ -1,11 +1,11 @@
 ---
 title: Pers mahasiswa
 category: Pers mahasiswa
-summary: Pers Mahasiswa (disingkat persma ) adalah entitas media yang dikelola oleh mahasiswa, umumnya beroperasi di dalam perguruan tinggi.
-tags: pers mahasiswa, unit kegiatan mahasiswa, mahasiswa
+summary: Pers Mahasiswa (disingkat persma) adalah entitas media yang dikelola oleh mahasiswa, umumnya beroperasi di dalam perguruan tinggi.
+tags: unit kegiatan mahasiswa, mahasiswa
 ---
 
-Pers Mahasiswa (disingkat persma ) adalah entitas media yang dikelola oleh mahasiswa, umumnya beroperasi di dalam perguruan tinggi. Publikasi yang ditampilkan biasanya mencakup isu-isu di perguruan tinggi yang bersangkutan atau isu lokal, tetapi juga bisa meliput isu-isu nasional atau internasional. Seluruh proses mulai dari mencari berita/informasi, penulisan, tata letak, pracetak, dan distribusi dilakukan oleh mahasiswa. Produk pers mahasiswa dapat berbentuk majalah, tabloid, nawala, buletin, atau media daring.
+Pers Mahasiswa (disingkat persma) adalah entitas media yang dikelola oleh mahasiswa, umumnya beroperasi di dalam perguruan tinggi. Publikasi yang ditampilkan biasanya mencakup isu-isu di perguruan tinggi yang bersangkutan atau isu lokal, tetapi juga bisa meliput isu-isu nasional atau internasional. Seluruh proses mulai dari mencari berita/informasi, penulisan, tata letak, pracetak, dan distribusi dilakukan oleh mahasiswa. Produk pers mahasiswa dapat berbentuk majalah, tabloid, nawala, buletin, atau media daring.
 Di Indonesia, pers mahasiswa umumnya berbentuk unit kegiatan mahasiswa (UKM) yang diakui suatu perguruan tinggi. Ada beberapa terminologi untuk menyebut pers mahasiswa di suatu kampus; di antaranya badan penerbitan pers mahasiswa (BPPM), unit kegiatan pers mahasiswa (UKPM), lembaga penerbitan pers mahasiswa (LPPM) dan lembaga pers mahasiswa (LPM). Selain itu, organisasi pers juga dapat berbentuk unit ekstrakurikuler yang dapat diikuti para siswa di SMP atau SMA.
 Pers mahasiswa dianggap sebagai organisasi pers yang "paling ideal" karena tidak berorientasi pada kepentingan ekonomi melainkan pada idealisme mahasiswa.
 ## Struktur

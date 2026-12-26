@@ -1,11 +1,11 @@
 ---
 title: Kanton Basel-Kota
 category: Kanton di Swiss
-summary: Kanton Basel-Kota (Jerman: , bahasa Prancis: Bâle-Ville , bahasa Italia: Basilea Città , bahasa Romansh: Basilea Citad ) adalah salah satu dari ke-26 kanton di Swiss. Wilayahnya terbentuk dari kota Basel dan kotamadya Bettingen dan Riehen.
-tags: kanton di swiss, kanton, basel
+summary: Kanton Basel-Kota (Jerman: bahasa Prancis: Bâle-Ville, bahasa Italia: Basilea Città, bahasa Romansh: Basilea Citad) adalah salah satu dari ke-26 kanton di Swiss. Wilayahnya terbentuk dari kota Basel dan kotamadya Bettingen dan Riehen.
+tags: kanton, basel
 ---
 
-Kanton Basel-Kota (Jerman: , bahasa Prancis: Bâle-Ville , bahasa Italia: Basilea Città , bahasa Romansh: Basilea Citad ) adalah salah satu dari ke-26 kanton di Swiss. Wilayahnya terbentuk dari kota Basel dan kotamadya Bettingen dan Riehen.
+Kanton Basel-Kota (Jerman: bahasa Prancis: Bâle-Ville, bahasa Italia: Basilea Città, bahasa Romansh: Basilea Citad) adalah salah satu dari ke-26 kanton di Swiss. Wilayahnya terbentuk dari kota Basel dan kotamadya Bettingen dan Riehen.
 ## Sejarah
 Kanton Basel-Kota tercipta ketika kanton Basel dibagi dua pada 1833. Hasil pembagian ini adalah: Basel-Stadt [Basel (kota)] dan Basel-Landschaft [Basel (negeri)]. Pembagian ini sendiri disebabkan oleh kanton Basel-Landschaft, dan ironisnya, konstitusi Basel-Kota tidak mengakui kanton Basel-Negeri. Sebuah konstitusi baru sedang (2003) disusun untuk mengatur hal itu.
 Kanton Basel-Kota bergabung dengan Konfederasi Swiss pada tahun 1501.
@@ -18,7 +18,7 @@ Parlemen kanton disebut Grosser Rat dengan 130 anggota yang dipilih untuk masa j
 Kanton Basel-Kota terkenal karena dua biskuitnya. Basler Läckerli adalah biskuit keras yang dibuat dari madu, almond, candied peel dan Kirsch dan dianggap penganan istimewa sepanjang tahun. Basler Brunsli dibuat dari almond dan umumnya dinikmati pada musim Natal di seluruh Swiss.
 Paduan Suara Putra Basel adalah duta budaya yang termasyhur dari kanton ini.
 ## Wisata
-Kenyataan bahwa tiga negara kebangsaan bertemu dan menyatu di sebuah tempat dekat Basel ( Dreiländereck ) telah menjadi daya tarik bagi para wisatawan. Tempat ini jelas diidentifikasikan dan menjadi tujuan populer bagi murid-murid sekolah dasar. Karnaval di kota ini menarik banyak pengunjung dari seluruh Swiss dan negara-negara tetangga.
+Kenyataan bahwa tiga negara kebangsaan bertemu dan menyatu di sebuah tempat dekat Basel (Dreiländereck) telah menjadi daya tarik bagi para wisatawan. Tempat ini jelas diidentifikasikan dan menjadi tujuan populer bagi murid-murid sekolah dasar. Karnaval di kota ini menarik banyak pengunjung dari seluruh Swiss dan negara-negara tetangga.
 ## Demografi
 Penduduk kanton ini umumnya berbahasa Jerman dan secara tradisional adalah beragama Kristen Protestan. Penduduk Katolik berkembang dengan tetap pada abad yang lalu, terutama, meskipun bukan semata-mata, karena imigrasi. Bahasa resminya adalah Jerman.
 ## Transportasi

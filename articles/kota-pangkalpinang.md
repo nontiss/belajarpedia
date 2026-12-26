@@ -2,7 +2,7 @@
 title: Kota Pangkalpinang
 category: Kota Pangkalpinang
 summary: Kota Pangkalpinang adalah ibu kota dan pusat pemerintahan Provinsi Kepulauan Bangka Belitung, Indonesia.
-tags: kota pangkalpinang, kota di kepulauan bangka belitung, kota di indonesia, pangkalpinang
+tags: kota di kepulauan bangka belitung, kota di indonesia, pangkalpinang
 ---
 
 Kota Pangkalpinang adalah ibu kota dan pusat pemerintahan Provinsi Kepulauan Bangka Belitung, Indonesia. Secara astronomis, Kota Pangkalpinang terletak antara 20,4’ sampai dengan 20,10’ Lintang Selatan dan antara 106,04’ sampai dengan 106,07’ Bujur Timur. Kota ini terletak di bagian timur Pulau Bangka. Kota Pangkalpinang terbagi dalam 7 kecamatan dan memiliki 42 kelurahan.
@@ -80,7 +80,7 @@ Di Kota Pangkalpinang terdapat sebuah museum yaitu Museum Timah Indonesia. Selai
 ## Udara
 Bandar Udara Depati Amir melayani penerbangan 13 kali sehari dari/ke Jakarta yang dilayani oleh Sriwijaya Air 6x, Lion Air 4x,Garuda Indonesia 2x. Sedangkan penerbangan dari/ke Palembang sebanyak 1 kali setiap hari yang dilayani oleh Sriwijaya air. Serta Rute Batam - Pangkalpinang- Tanjung Pandan dilayani oleh 2 maskapai yaitu Sky Aviation dan Wings Air.
 ## Laut
-Di kota ini terdapat Pelabuhan Pangkal Balam, salah satu pelabuhan di provinsi Kepulauan Bangka Belitung yang dilengkapi dengan berbagai fasilitas, antara lain pelabuhan sepanjang 787 m, fasilitas angkutan barang, terminal penumpang, dan tempat parkir. Cabang Pelabuhan Pangkal Balam ini melayani pengangkutan barang impor dan juga ekspor, perdagangan antar pulau, dan angkutan penumpang ke Jakarta dengan kapal ferry atau kapal roll-off dan ke Tanjung Pandan di kabupaten Belitung dengan kapal jetfoil atau speedboat .
+Di kota ini terdapat Pelabuhan Pangkal Balam, salah satu pelabuhan di provinsi Kepulauan Bangka Belitung yang dilengkapi dengan berbagai fasilitas, antara lain pelabuhan sepanjang 787 m, fasilitas angkutan barang, terminal penumpang, dan tempat parkir. Cabang Pelabuhan Pangkal Balam ini melayani pengangkutan barang impor dan juga ekspor, perdagangan antar pulau, dan angkutan penumpang ke Jakarta dengan kapal ferry atau kapal roll-off dan ke Tanjung Pandan di kabupaten Belitung dengan kapal jetfoil atau speedboat.
 Pelabuhan Pangkal Balam melayani wilayah yang kaya akan pertambangan dan pertanian. Komoditas utama di Bangka Belitung adalah timah, kaolin, pasir kuarsa, granit, karet, kelapa sawit dan lada.
 ## Pendidikan dasar dan menengah
 Pembangunan sarana pendidikan di Kota Pangkalpinang cenderung stagnasi setiap tahunnya. Pada tahun 2005 jumlah SD sederajat mencapai 86 buah (68 SD/SDLB Negeri, 12 SD/SDLB swasta dan 6 Madrasah Ibtidaiyah). Jumlah SMTP sederajat 24 buah (10 SMP Negeri, 11 SMP Swasta dan 3 MTs) dan jumlah SMTA sebanyak 25 buah (12 SMU, 10 SMK dan 3 Madrasah Aliyah) serta terdapat juga lembaga pendidikan pra sekolah sebanyak 38 buah (31 Taman Kanak-kanak dan 7 Rhoudatul Atfal).

@@ -1,21 +1,21 @@
 ---
 title: Kaporit
 category: Kimia
-summary: Kalsium hipoklorit (dikenal sebagai kaporit ) adalah senyawa kimia yang memiliki rumus kimia Ca(ClO) 2 . Kaporit biasanya digunakan sebagai zat disinfektan air.
-tags: kimia, obat esensial nasional indonesia, disinfektan, kaporit
+summary: Kalsium hipoklorit (dikenal sebagai kaporit) adalah senyawa kimia yang memiliki rumus kimia Ca(ClO) 2. Kaporit biasanya digunakan sebagai zat disinfektan air.
+tags: obat esensial nasional indonesia, disinfektan, kaporit
 ---
 
-Kalsium hipoklorit (dikenal sebagai kaporit ) adalah senyawa kimia yang memiliki rumus kimia Ca(ClO) 2 . Kaporit biasanya digunakan sebagai zat disinfektan air. Senyawa ini relatif stabil dan memiliki klorin bebas yang lebih banyak daripada natrium hipoklorit (cairan pemutih).
+Kalsium hipoklorit (dikenal sebagai kaporit) adalah senyawa kimia yang memiliki rumus kimia Ca(ClO) 2. Kaporit biasanya digunakan sebagai zat disinfektan air. Senyawa ini relatif stabil dan memiliki klorin bebas yang lebih banyak daripada natrium hipoklorit (cairan pemutih).
 ## Definisi
 Kalsium hipoklorit berbentuk padatan putih, meskipun sediaan komersial tampak kuning. Berbau klorin kuat, karena mengalami dekomposisi lambat dalam udara lembap. Sangat sukar larut dalam air dan lebih banyak digunakan dalam air dengan kesadahan rendah hingga sedang. Senyawa ini tersedia dalam dua bentuk, anhidrat dan hidrat.
 ## Penggunaan
 ## Sanitasi
-Kalsium hipoklorit umumnya digunakan untuk sanitasi kolam renang umum dan disinfektan air minum. Umumnya, senyawa komersial dijual dengan kemurnian 68% (dengan zat aditif dan kontaminan bervariasi bergantung pada kebutuan penggunaannya). Sebagai contoh, sebagai bahan kimia kolam renang sering kali dicampur dengan stabilisator asam sianurat (En: cyanuric acid ) dan zat anti kerak (untuk mengulangi kehilangan klorin akibat radiasi ultraungu dan mencegah pengerasan kalsium). Kalsium hipoklorit juga digunakan di dapur sebagai disinfektan permukaan dan peralatan dapur. Penggunaan umum lainnya antara lain pembersih kamar mandi, semprotan disinfektan rumah tangga, algasida, herbisida, dan deterjen binatu.
+Kalsium hipoklorit umumnya digunakan untuk sanitasi kolam renang umum dan disinfektan air minum. Umumnya, senyawa komersial dijual dengan kemurnian 68% (dengan zat aditif dan kontaminan bervariasi bergantung pada kebutuan penggunaannya). Sebagai contoh, sebagai bahan kimia kolam renang sering kali dicampur dengan stabilisator asam sianurat (En: cyanuric acid) dan zat anti kerak (untuk mengulangi kehilangan klorin akibat radiasi ultraungu dan mencegah pengerasan kalsium). Kalsium hipoklorit juga digunakan di dapur sebagai disinfektan permukaan dan peralatan dapur. Penggunaan umum lainnya antara lain pembersih kamar mandi, semprotan disinfektan rumah tangga, algasida, herbisida, dan deterjen binatu.
 ## Kimia organik
 Kalsium hipoklorit adalah oksidator umum dan oleh karenanya banyak digunakan dalam kimia organik. Misalnya, digunakan untuk membelah glikol, asam α-hidroksi karboksilat dan asam keto untuk menghasilkan fragmen aldehida atau asam karboksilat. Kalsium hipoklorit dapat juga digunakan dalam reaksi haloform dalam produksi kloroform.
 ## Interaksi kalsium hipoklorit terhadap lingkungan
 - Di Udara: ketika berada di udara, kalsium hipoklorit akan terdegradasi oleh sinar matahari dan senyawa-senyawa lain yang terdapat di udara
-- Di air dan Tanah: kalsium hipoklorit berpisah menjadi ion kalsium (Ca 2+ ) dan hipoklorit (ClO - ). Ion ini dapat bereaksi dengan substansi-substansi lain yang terdapat di air
+- Di air dan Tanah: kalsium hipoklorit berpisah menjadi ion kalsium (Ca 2+) dan hipoklorit (ClO -). Ion ini dapat bereaksi dengan substansi-substansi lain yang terdapat di air
 - Kalsium hipoklorit tidak terakumulasi di dalam rantai makanan
 pada ClO - ada oksigen sebagai pengoksidasi, pada kuman tersusun oleh protein, jadi oksigen pada ClO - akan mengoksidasi protein sehingga kuman-kuman mati.
 ## Jalur pajanan kalsium hipoklorit kepada manusia
@@ -27,7 +27,7 @@ Anak-anak mungkin terpajan kalsium hipoklorit dengan jalur yang sama dengan oran
 ## Mengukur pajanan kalsium hipoklorit pada tubuh
 Uji spesifik untuk mengukur kehadiran kalsium ataupun klorin pada tubuh dengan menggunakan sampel darah dan urin secara umum dapat dikatakan tidak berguna. Jika terdapat pajanan parah, analisis darah dan urin serta uji lainnya dapat menunjukkan apakah kerusakan telah terjadi pada paru-paru dan traktus gastrointestinal. Beberapa tes dapat dilakukan di klinik. Akan tetapi, ada beberapa uji yang membutuhkan fasilitas rumah sakit.
 ## Nilai ambang batas
-Pada Makanan, Food and Drug Administration (FDA) menetapkan ambang batas klorin, yang tergambarkan oleh natrium hipoklorit atau kalsium hipoklorit, yaitu tidak boleh melebihi berturut-turut 0,0082 pounds (sama dengan 3,72 gram) dan 0,0036 pounds (sama dengan 1,633 gram) klorin per pounds makanan kering (1 pounds sama dengan 453,59 gram). Dengan kata lain, dalam 100 gram makanan, kadar klorin (yang digambarkan dengan natrium hipoklorit atau kalsium hipoklorit) tidak boleh melebihi berturut-turut 0,82 gram dan 0,36 gram. Seperti diketahui, hal-hal yang memengaruhi efek pajanan suatu bahan kimia terhadap metabolisme tubuh manusia dipengaruhi oleh dosis, lama pajanan, jalur pajanan, ciri khas dan perilaku manusia, serta keberadaan senyawa kimia lainnya . Di sini FDA melakukan perhitungan dengan menggunakan statistik manusia secara umum.
+Pada Makanan, Food and Drug Administration (FDA) menetapkan ambang batas klorin, yang tergambarkan oleh natrium hipoklorit atau kalsium hipoklorit, yaitu tidak boleh melebihi berturut-turut 0,0082 pounds (sama dengan 3,72 gram) dan 0,0036 pounds (sama dengan 1,633 gram) klorin per pounds makanan kering (1 pounds sama dengan 453,59 gram). Dengan kata lain, dalam 100 gram makanan, kadar klorin (yang digambarkan dengan natrium hipoklorit atau kalsium hipoklorit) tidak boleh melebihi berturut-turut 0,82 gram dan 0,36 gram. Seperti diketahui, hal-hal yang memengaruhi efek pajanan suatu bahan kimia terhadap metabolisme tubuh manusia dipengaruhi oleh dosis, lama pajanan, jalur pajanan, ciri khas dan perilaku manusia, serta keberadaan senyawa kimia lainnya. Di sini FDA melakukan perhitungan dengan menggunakan statistik manusia secara umum.
 Jika menggunakan standar ini untuk manusia di Indonesia, mungkin standar ini masih belum aman. Hal ini disebabkan oleh perbedaan antropometri manusia Indonesia dengan manusia Eropa,Amerika, Afrika, atau manusia dari belahan dunia lainnya. Untuk mendapatkan angka yang lebih dapat melindungi kesehatan manusia di Indonesia, maka diperlukan penelitian lebih lanjut.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kaporit

@@ -1,11 +1,11 @@
 ---
 title: Queens of the Stone Age
 category: Grup musik Amerika Serikat
-summary: Queens of the Stone Age ( QOTSA ) adalah kelompok musik rock dari Palm Desert, California, Amerika Serikat yang dibentuk pada pada tahun 1996 line-up band ini adalah sang pendiri Josh Homme (vokal, gitar, piano), bersama anggota lama Troy V
-tags: grup musik amerika serikat, queens, stone
+summary: Queens of the Stone Age (QOTSA) adalah kelompok musik rock dari Palm Desert, California, Amerika Serikat yang dibentuk pada pada tahun 1996 line-up band ini adalah sang pendiri Josh Homme (vokal, gitar, piano), bersama anggota lama Troy V
+tags: queens, stone
 ---
 
-Queens of the Stone Age ( QOTSA ) adalah kelompok musik rock dari Palm Desert, California, Amerika Serikat yang dibentuk pada pada tahun 1996 line-up band ini adalah sang pendiri Josh Homme (vokal, gitar, piano), bersama anggota lama Troy Van Leeuwen (gitar, lap steel, keyboard, perkusi, backing vocals), Michael Shuman (bass gitar, keyboard, backing vokal), Dean Fertita (keyboard, gitar, perkusi, backing vokal), dan Jon Theodore (drum, perkusi).
+Queens of the Stone Age (QOTSA) adalah kelompok musik rock dari Palm Desert, California, Amerika Serikat yang dibentuk pada pada tahun 1996 line-up band ini adalah sang pendiri Josh Homme (vokal, gitar, piano), bersama anggota lama Troy Van Leeuwen (gitar, lap steel, keyboard, perkusi, backing vocals), Michael Shuman (bass gitar, keyboard, backing vokal), Dean Fertita (keyboard, gitar, perkusi, backing vokal), dan Jon Theodore (drum, perkusi).
 Band ini dibentuk setelah band Josh Homme sebelumnya bubar yaitu Kyuss. Queens of the stone age banyak mengembangkan gaya riff-oriented, musik heavy rock. Sound mereka telah berevolusi menggabungkan berbagai gaya yang berbeda dan berbagai pengaruh, termasuk bekerja sama dengan anggota ZZ Top Billy Gibbons dan Mark Lanegan.
 ## Personil Band
 - Personil Saat Ini
@@ -91,7 +91,7 @@ bar:Lanegan from:01/01/2005 till:02/21/2005 color:Keyboards width:3
 - Songs for the Deaf (2002)
 - Lullabies to Paralyze (2005)
 - Era Vulgaris (2007)
-- ...Like Clockwork (2013)
+-...Like Clockwork (2013)
 - Villains (2017)
 - In Times New Roman... (2023)
 - Perfecth (2026)

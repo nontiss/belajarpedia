@@ -1,11 +1,11 @@
 ---
 title: Farah Quinn
 category: Juru masak Indonesia
-summary: Farah Farhanah atau yang lebih dikenal dengan Farah Quinn ( ) adalah seorang koki dan pembawa acara Indonesia keturunan Palembang, Sumatera Selatan.
-tags: juru masak indonesia, tokoh dari bandung, tokoh jawa barat, farah, quinn
+summary: Farah Farhanah atau yang lebih dikenal dengan Farah Quinn adalah seorang koki dan pembawa acara Indonesia keturunan Palembang, Sumatera Selatan.
+tags: tokoh dari bandung, tokoh jawa barat, farah, quinn
 ---
 
-Farah Farhanah atau yang lebih dikenal dengan Farah Quinn ( ) adalah seorang koki dan pembawa acara Indonesia keturunan Palembang, Sumatera Selatan.
+Farah Farhanah atau yang lebih dikenal dengan Farah Quinn adalah seorang koki dan pembawa acara Indonesia keturunan Palembang, Sumatera Selatan.
 ## Kehidupan awal dan pendidikan
 Farah Farhanah Quinn atau yang lebih akrab dipanggil Farah Quinn lahir di Bandung, 8 April 1980. Masa kecilnya di Sumatra kerap ia habiskan untuk membantu sang ibu di dapur. Lepas SMA, Farah melanjutkan kuliah di jurusan finance di Indiana University Of Pennsylvania, Amerika Serikat. Jurusan yang sebenarnya tak ingin ia masuki, ia lebih suka mempelajari resep masakan ketimbang belajar ekonomi. Tapi saat itu, wanita berkulit kecokelatan ini yakin, keinginannya pasti akan ditentang oleh sang ayah. Karena itulah Farah memutuskan untuk mengambil jurusan tersebut.
 ## Karier

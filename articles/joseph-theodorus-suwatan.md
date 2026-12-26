@@ -1,11 +1,11 @@
 ---
 title: Joseph Theodorus Suwatan
 category: Alumni Universitas Katolik Leuven
-summary: Mgr. Joseph Theodorus Suwatan, ( ) adalah Uskup Emeritus Manado yang telah menjabat sejak ditunjuk pada 8 Februari 1990. Kepemimpinan Keuskupan Manado dilanjutkan oleh Mgr. Benedictus Estephanus Rolly Untu, M.S.C.
-tags: alumni universitas katolik leuven, alumni kolese kanisius, tionghoa-indonesia, joseph, theodorus
+summary: Mgr. Joseph Theodorus Suwatan, adalah Uskup Emeritus Manado yang telah menjabat sejak ditunjuk pada 8 Februari 1990. Kepemimpinan Keuskupan Manado dilanjutkan oleh Mgr. Benedictus Estephanus Rolly Untu, M.S.C.
+tags: alumni kolese kanisius, tionghoa-indonesia, joseph, theodorus
 ---
 
-Mgr. Joseph Theodorus Suwatan, ( ) adalah Uskup Emeritus Manado yang telah menjabat sejak ditunjuk pada 8 Februari 1990. Kepemimpinan Keuskupan Manado dilanjutkan oleh Mgr. Benedictus Estephanus Rolly Untu, M.S.C. yang terpilih pada 12 April 2017.
+Mgr. Joseph Theodorus Suwatan, adalah Uskup Emeritus Manado yang telah menjabat sejak ditunjuk pada 8 Februari 1990. Kepemimpinan Keuskupan Manado dilanjutkan oleh Mgr. Benedictus Estephanus Rolly Untu, M.S.C. yang terpilih pada 12 April 2017.
 ## Latar belakang
 Uskup Suwatan adalah anak pertama dari dua bersaudara pasangan Theodorus Chairwakim dan Chatarina Srilany. Masa SD dan SMP Suwatan dihabiskan di Kota Tegal. Setelah lulus dari SMP Pius, ia memutuskan mendaftar ke Kolese Kanisius di Jakarta sejak 1955 hingga 1959. Selama bersekolah, ia bertempat tinggal di asrama. Pada saat duduk di kelas tiga, ia menjadi praeses (Ketua Kongregasi Maria). Selama muda, Suwatan bercita-cita menjadi dokter, tetapi karena gagal tes, ia akhirnya sempat menjalani pendidikan di FIPIA (Fakultas Ilmu Pasti dan Ilmu Alam), Institut Teknologi Bandung (ITB), jurusan farmasi.
 Di kampus, ia sempat mengikuti kegiatan-kegiatan yang diselenggarakan oleh PMKRI. Ia juga aktif dalam Kongregasi Maria untuk mahasiswa. Panggilan Suwatan ke dalam imamat terkait cerita oleh guru agamanya, Pater Kooymans OSC, yang menceritakan bahwa seorang imam muda telah meninggal dunia akibat kecelakaan. Hal ini membuat Suwatan bertekad untuk menggantikannya, dan kemudian ia memutuskan keluar dari ITB.

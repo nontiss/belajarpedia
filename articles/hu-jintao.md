@@ -1,11 +1,11 @@
 ---
 title: Hu Jintao
 category: Presiden Republik Rakyat Tiongkok
-summary: Hú Jǐntāo ( ) adalah politikus Republik Rakyat Tiongkok yang menjadi Sekretaris Jenderal Partai Komunis Tiongkok pada 15 November 2002. Ia kemudian menjadi Presiden Republik Rakyat Tiongkok ke-6 pada 15 Maret 2003 hingga 15 Maret 2013.
-tags: presiden republik rakyat tiongkok, politikus tiongkok, marga hu, jintao
+summary: Hú Jǐntāo adalah politikus Republik Rakyat Tiongkok yang menjadi Sekretaris Jenderal Partai Komunis Tiongkok pada 15 November 2002. Ia kemudian menjadi Presiden Republik Rakyat Tiongkok ke-6 pada 15 Maret 2003 hingga 15 Maret 2013.
+tags: politikus tiongkok, marga hu, jintao
 ---
 
-Hú Jǐntāo ( ) adalah politikus Republik Rakyat Tiongkok yang menjadi Sekretaris Jenderal Partai Komunis Tiongkok pada 15 November 2002. Ia kemudian menjadi Presiden Republik Rakyat Tiongkok ke-6 pada 15 Maret 2003 hingga 15 Maret 2013.
+Hú Jǐntāo adalah politikus Republik Rakyat Tiongkok yang menjadi Sekretaris Jenderal Partai Komunis Tiongkok pada 15 November 2002. Ia kemudian menjadi Presiden Republik Rakyat Tiongkok ke-6 pada 15 Maret 2003 hingga 15 Maret 2013.
 ## Biografi
 Ia lahir pada 21 Desember 1942 di Taizhou, Provinsi Jiangsu, pesisir timur Tiongkok yang subur dan indah. Sumber lain menyebutkan, Hu Jintao lahir di Shanghai dan berasal dari keluarga pedagang teh yang merupakan anak tertua dari tiga bersaudara. Sumber lain juga menyebutkan, ada kemungkinan keluarga Hu keluar dari Shanghai pada masa pendudukan Jepang.
 Keluarganya sendiri mengklaim Jixi sebagai kampung halaman mereka. Berdasarkan berbagai penelitian, ada kemungkinan keluarga Hu Jintao memiliki hubungan dengan seorang kelahiran Jixi ternama lain bernama Hu Shi, yang adalah pujangga dan ilmuwan pada awal abad ke-20 dan menjadi duta besar bagi Generalisimo Chiang Kai-shek di Washington, DC. Persoalannya, bila Hu Jintao memiliki hubungan dengan Hu Shi, maka akan susah diterima di Universitas Qinghua pada tahun pertama dilaksanakannya kampanye politik “Anti Kanan” (1959). Memang, orang-orang bermarga Hu dari Jixi dikenal sebagai klan yang berpendidikan baik sehingga Hu Jintao bisa jadi cocok dengan gambaran ini.

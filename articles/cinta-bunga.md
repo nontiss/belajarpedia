@@ -2,7 +2,7 @@
 title: Cinta Bunga
 category: Sinetron Indonesia
 summary: Cinta Bunga adalah serial televisi Indonesia produksi MD Entertainment yang ditayangkan perdana 12 November 2007 pukul 20.00 WIB di SCTV.
-tags: sinetron indonesia, seri md entertainment, sinetron sctv, cinta, bunga
+tags: seri md entertainment, sinetron sctv, cinta, bunga
 ---
 
 Cinta Bunga adalah serial televisi Indonesia produksi MD Entertainment yang ditayangkan perdana 12 November 2007 pukul 20.00 WIB di SCTV. Serial ini disutradarai oleh Lono Jade Hamid dan dibintangi oleh Laudya Cynthia Bella, Chicco Jerikho, dan Celine Evangelista.

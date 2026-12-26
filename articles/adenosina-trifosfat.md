@@ -1,15 +1,15 @@
 ---
 title: Adenosina trifosfat
 category: Nukleotida
-summary: Adenosina trifosfat ( ATP ) adalah suatu nukleotida yang dalam biokimia dikenal sebagai "satuan molekular" pertukaran energi intraseluler; artinya, ATP dapat digunakan untuk menyimpan dan mentranspor energi kimia dalam sel.
-tags: nukleotida, dna, basa organik, adenosina, trifosfat
+summary: Adenosina trifosfat (ATP) adalah suatu nukleotida yang dalam biokimia dikenal sebagai "satuan molekular" pertukaran energi intraseluler; artinya, ATP dapat digunakan untuk menyimpan dan mentranspor energi kimia dalam sel.
+tags: dna, basa organik, adenosina, trifosfat
 ---
 
-Adenosina trifosfat ( ATP ) adalah suatu nukleotida yang dalam biokimia dikenal sebagai "satuan molekular" pertukaran energi intraseluler; artinya, ATP dapat digunakan untuk menyimpan dan mentranspor energi kimia dalam sel. ATP juga berperan penting dalam sintesis asam nukleat. Molekul ATP juga digunakan untuk menyimpan energi yang dihasilkan tumbuhan dalam respirasi seluler. ATP yang berada di luar sitoplasma atau di luar sel dapat berfungsi sebagai agen pensinyalan yang memengaruhi pertumbuhan dan respon terhadap perubahan lingkungan.
+Adenosina trifosfat (ATP) adalah suatu nukleotida yang dalam biokimia dikenal sebagai "satuan molekular" pertukaran energi intraseluler; artinya, ATP dapat digunakan untuk menyimpan dan mentranspor energi kimia dalam sel. ATP juga berperan penting dalam sintesis asam nukleat. Molekul ATP juga digunakan untuk menyimpan energi yang dihasilkan tumbuhan dalam respirasi seluler. ATP yang berada di luar sitoplasma atau di luar sel dapat berfungsi sebagai agen pensinyalan yang memengaruhi pertumbuhan dan respon terhadap perubahan lingkungan.
 ## Komposisi kimia
 Garam ATP dapat diisolasi dan berbentuk padatan tak berwarna.
-ATP terdiri dari adenosina dan tiga gugus fosfat. Rumus empirisnya adalah C 10 H 16 N 5 O 13 P 3 , dan rumus kimianya adalah C 10 H 8 N 4 O 2 NH 2 (OH) 2 (PO 3 H) 3 H, dengan bobot molekul 507.184 u. Gugus fosforil pada AMP disebut gugus alfa, beta, and gamma fosfat.
-Hidrolisis ATP menjadi ADP dan fosfat anorganik melepaskan entalpi 30.5 kJ/mol, dengan perubahan energi bebas sebesar 3.4 kJ/mol. Energi dilepaskan oleh fosfat (P i ) atau pirofosfat (PP i ) dariunit dari ATP pada keadaan standar 1 M adalah:
+ATP terdiri dari adenosina dan tiga gugus fosfat. Rumus empirisnya adalah C 10 H 16 N 5 O 13 P 3, dan rumus kimianya adalah C 10 H 8 N 4 O 2 NH 2 (OH) 2 (PO 3 H) 3 H, dengan bobot molekul 507.184 u. Gugus fosforil pada AMP disebut gugus alfa, beta, and gamma fosfat.
+Hidrolisis ATP menjadi ADP dan fosfat anorganik melepaskan entalpi 30.5 kJ/mol, dengan perubahan energi bebas sebesar 3.4 kJ/mol. Energi dilepaskan oleh fosfat (P i) atau pirofosfat (PP i) dariunit dari ATP pada keadaan standar 1 M adalah:
 - ATP + → ADP + P i Δ G ° = −30.5 kJ/mol (−7.3 kkal/mol)
 - ATP + → AMP + PP i Δ G ° = −45.6 kJ/mol (−10.9 kkal/mol)
 Persamaan diatas dapat ditulis dalam bentuk yang lebih eksplisit, yaitu (R = adenosil):

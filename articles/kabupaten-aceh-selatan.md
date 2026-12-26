@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Aceh Selatan
 category: Kabupaten Aceh Selatan
-summary: Kabupaten Aceh Selatan ( ) adalah salah satu kabupaten di Provinsi Aceh, Indonesia. Pada pertengahan 2023, jumlah penduduk Aceh Selatan sebanyak 239.475 jiwa.
-tags: kabupaten aceh selatan, kabupaten di aceh, kabupaten di indonesia, kabupaten, selatan
+summary: Kabupaten Aceh Selatan adalah salah satu kabupaten di Provinsi Aceh, Indonesia. Pada pertengahan 2023, jumlah penduduk Aceh Selatan sebanyak 239.475 jiwa.
+tags: kabupaten di aceh, kabupaten di indonesia, kabupaten, selatan
 ---
 
-Kabupaten Aceh Selatan ( ) adalah salah satu kabupaten di Provinsi Aceh, Indonesia. Pada pertengahan 2023, jumlah penduduk Aceh Selatan sebanyak 239.475 jiwa.
+Kabupaten Aceh Selatan adalah salah satu kabupaten di Provinsi Aceh, Indonesia. Pada pertengahan 2023, jumlah penduduk Aceh Selatan sebanyak 239.475 jiwa.
 Pembentukan Kabupaten Aceh Selatan ditandai dengan disahkannya Undang-Undang Darurat Nomor 7 Tahun 1956 pada 4 November 1956. Kabupaten Aceh Selatan pada tanggal 10 April 2002 resmi dimekarkan sesuai dengan UU RI Nomor 4 tahun 2002 menjadi tiga kabupaten, yaitu: Kabupaten Aceh Barat Daya, Kabupaten Aceh Singkil dan Kabupaten Aceh Selatan.
 Kecamatan yang memiliki jumlah penduduk terbanyak adalah Kecamatan Labuhan Haji, diikuti oleh Kecamatan Kluet Utara. Sementara jumlah penduduk tersedikit adalah Kecamatan Sawang. Sebagian penduduk terpusat di sepanjang jalan raya pesisir dan pinggiran sungai.
 ## Geografi

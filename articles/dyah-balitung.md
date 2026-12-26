@@ -1,14 +1,14 @@
 ---
 title: Dyah Balitung
 category: Raja Mataram Kuno
-summary: Sri Maharaja Rakai Watukura Dyah Balitung Sri Dharmodaya Mahasambu adalah raja Kerajaan Medang periode Jawa Tengah , yang memerintah dari 9 Juni 898 sampai dengan pertengahan tahun 910.
-tags: raja mataram kuno, tokoh jawa, balitung
+summary: Sri Maharaja Rakai Watukura Dyah Balitung Sri Dharmodaya Mahasambu adalah raja Kerajaan Medang periode Jawa Tengah, yang memerintah dari 9 Juni 898 sampai dengan pertengahan tahun 910.
+tags: tokoh jawa, balitung
 ---
 
-Sri Maharaja Rakai Watukura Dyah Balitung Sri Dharmodaya Mahasambu adalah raja Kerajaan Medang periode Jawa Tengah , yang memerintah dari 9 Juni 898 sampai dengan pertengahan tahun 910. Wilayah kekuasaannya mencakup Jawa Tengah, Jawa Timur, bahkan Bali.
+Sri Maharaja Rakai Watukura Dyah Balitung Sri Dharmodaya Mahasambu adalah raja Kerajaan Medang periode Jawa Tengah, yang memerintah dari 9 Juni 898 sampai dengan pertengahan tahun 910. Wilayah kekuasaannya mencakup Jawa Tengah, Jawa Timur, bahkan Bali.
 ## Asal-Usul
 Analisis para sejarawan, misalnya Boechari atau Poerbatjaraka, menyebutkan bahwa Dyah Balitung berhasil naik takhta karena menikahi putri raja sebelumnya. Kemungkinan besar raja tersebut adalah Rakai Watuhumalang yang menurut prasasti Mantyasih memerintah sebelum Balitung.
-Mungkin alasan Dyah Balitung bisa naik takhta bukan hanya itu, mengingat raja sebelumnya ternyata juga memiliki putra bernama Mpu Daksa (Prasasti Telahap) . Alasan lain yang menunjang ialah keadaan Kerajaan Medang sepeninggal Rakai Kayuwangi mengalami perpecahan, yaitu dengan ditemukannya Prasasti Munggu Antan atas nama Maharaja Rakai Gurunwangi dan Prasasti Poh Dulur atas nama Rakai Limus Dyah Dewendra.
+Mungkin alasan Dyah Balitung bisa naik takhta bukan hanya itu, mengingat raja sebelumnya ternyata juga memiliki putra bernama Mpu Daksa (Prasasti Telahap). Alasan lain yang menunjang ialah keadaan Kerajaan Medang sepeninggal Rakai Kayuwangi mengalami perpecahan, yaitu dengan ditemukannya Prasasti Munggu Antan atas nama Maharaja Rakai Gurunwangi dan Prasasti Poh Dulur atas nama Rakai Limus Dyah Dewendra.
 Jadi, kemungkinan besar Dyah Balitung yang merupakan menantu Rakai Watuhumalang (raja Medang pengganti Rakai Kayuwangi) berhasil menjadi pahlawan dengan menaklukkan Rakai Gurunwangi dan Rakai Limus sehingga kembali mengakui kekuasaan tunggal di Kerajaan Medang. Maka, sepeninggal Rakai Watuhumalang, rakyat pun memilih Balitung sebagai raja daripada iparnya, yaitu Mpu Daksa.
 ## Riwayat Pemerintahan
 Pada masa pemerintahan Dyah Balitung, istana Kerajaan Medang tidak lagi berada di daerah Mataram, ataupun Mamrati, melainkan sudah dipindahkan ke daerah Poh Pitu yang diberi nama Yawapura. Hal ini dimungkinkan karena istana Mamratipura (yang dulu dibangun oleh Rakai Pikatan) telah rusak akibat perang saudara antara Rakai Kayuwangi melawan Rakai Gurunwangi.
@@ -27,15 +27,15 @@ Prasasti Kinewu menyebutkan bahwa pada tanggal 12 sulakpaksa (paroterang) bulan 
 Pada tahun 907 tersebut Balitung juga memberikan Prasasti Rukam di desa Rukam sebagai hadiah untuk neneknya yang bernama Rakryan Sanjiwana dengan tugas merawat bangunan suci di Limwung.
 Ditemukan Prasasti Bangle di daerah hutan di Nganjuk bertarikh 908 M. Meski belum terbaca secara keseluruhan, tetapi dari angka tahun diterbitkan prasasti ini di duga masih keluaran Maharaja Dyah Balitung.
 Prasasti Kaladi (berangka tahun Saka 831 atau Masehi 909) Prasasti Kaladi ditemukan di area Gunung Penanggungan, Jawa Timur. Prasasti dituliskan bahwa daerah di Kaladi, Gayam, dan Pyapya (desa-desa tersebut berada di kabupaten Sidoarjo) dijadikan sima beserta karena hutan di sekitar desa tersebut membuat penduduk ketakutan akibat adanya perampok-perampok yang sering menyerang mereka di daerah hutan tersebut. Hutan tersebut akhirnya dijadikan sawah sehingga penduduk kembali tenang dan dapat beraktivitas seperti semula.
-Prasasti Tulangan bertraikh 832 Saka (910 M) yang ditemukan di Jedung, Mojokerto, Jawa Timur, di perkirakan merupakan prasasti terakhir yang dikeluarkan oleh Dyah Balitung, dalam Prasasti Tulangan ini memakai gelar Śrī Mahārāja Rakai Galuḥ Dyaḥ Garuda Mukha Śri Dharmmodaya Mahāsambu .
+Prasasti Tulangan bertraikh 832 Saka (910 M) yang ditemukan di Jedung, Mojokerto, Jawa Timur, di perkirakan merupakan prasasti terakhir yang dikeluarkan oleh Dyah Balitung, dalam Prasasti Tulangan ini memakai gelar Śrī Mahārāja Rakai Galuḥ Dyaḥ Garuda Mukha Śri Dharmmodaya Mahāsambu.
 ## Akhir Pemerintahan
 Pengangkatan Dyah Balitung sebagai raja kemungkinan besar melahirkan rasa cemburu di hati Mpu Daksa, yaitu putra raja sebelumnya yang tentunya lebih berhak atas takhta Kerajaan Medang.
 Mpu Daksa yang menjabat sebagai Rakai Hino ditemukan telah mengeluarkan Prasasti Taji Gunung tanggal 21 Desember 910 tentang pembagian daerah Taji Gunung bersama Rakai Gurunwangi.
-Sebagaimana dibahas sebelumnya bahwa, Rakai Gurunwangi mengangkat dirinya sebagai maharaja pada akhir pemerintahan Rakai Kayuwangi dan awal pemerintahan Rakai Watuhumalang. Berdasarkan Prasasti Plaosan , Rakai Gurunwangi diperkirakan adalah putra Rakai Pikatan.
-Dyah Balitung berhasil naik takhta menggantikan Rakai Watuhumalang diperkirakan karena kepahlawanannya menaklukkan Rakai Gurunwangi dan Rakai Limus . Mungkin Rakai Gurunwangi yang menyimpan dendam kemudian bersekutu dengan Mpu Daksa yang masih keponakannya (Rakai Gurunwangi dan Daksa masing-masing adalah anak dan cucu Rakai Pikatan).
+Sebagaimana dibahas sebelumnya bahwa, Rakai Gurunwangi mengangkat dirinya sebagai maharaja pada akhir pemerintahan Rakai Kayuwangi dan awal pemerintahan Rakai Watuhumalang. Berdasarkan Prasasti Plaosan, Rakai Gurunwangi diperkirakan adalah putra Rakai Pikatan.
+Dyah Balitung berhasil naik takhta menggantikan Rakai Watuhumalang diperkirakan karena kepahlawanannya menaklukkan Rakai Gurunwangi dan Rakai Limus. Mungkin Rakai Gurunwangi yang menyimpan dendam kemudian bersekutu dengan Mpu Daksa yang masih keponakannya (Rakai Gurunwangi dan Daksa masing-masing adalah anak dan cucu Rakai Pikatan).
 Sejarawan Boechari yakin bahwa pemerintahan Dyah Balitung berakhir akibat pemberontakan Mpu Daksa. Pada Prasasti Taji Gunung (910) Daksa masih menjabat sebagai Rakai Hino, sedangkan pada prasasti Timbangan Wungkal (913) ia sudah bergelar maharaja.
 ## Kepustakaan
-- Marwati Poesponegoro & Nugroho Notosusanto. 1990. Sejarah Nasional Indonesia Jilid II . Jakarta: Balai Pustaka
+- Marwati Poesponegoro & Nugroho Notosusanto. 1990. Sejarah Nasional Indonesia Jilid II. Jakarta: Balai Pustaka
 - Slamet Muljana. 2005. Menuju Puncak Kem Yogyakarta: LKIS
 - Slamet Muljana. 2006. Sriwijaya (terbitan ulang 1960). Yogyakarta: LKIS
 

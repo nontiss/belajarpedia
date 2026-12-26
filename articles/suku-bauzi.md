@@ -1,11 +1,11 @@
 ---
 title: Suku Bauzi
 category: Suku bangsa di Papua
-summary: Suku Bauzi , disebut juga dengan Baudi , Bauri atau Bauji , merupakan salah satu dari suku dari Kabupaten Mamberamo Raya, Provinsi Papua.
-tags: suku bangsa di papua, kelompok etnik di indonesia, bauzi
+summary: Suku Bauzi, disebut juga dengan Baudi, Bauri atau Bauji, merupakan salah satu dari suku dari Kabupaten Mamberamo Raya, Provinsi Papua.
+tags: kelompok etnik di indonesia, bauzi
 ---
 
-Suku Bauzi , disebut juga dengan Baudi , Bauri atau Bauji , merupakan salah satu dari suku dari Kabupaten Mamberamo Raya, Provinsi Papua. Oleh lembaga misi dan bahasa Amerika Serikat bernama Summer Institute of Linguistics (SIL), suku ini dimasukan dalam daftar 14 suku terasing. Walaupun pada masa ini kebanyakan sudah tinggal di kampung-kampung yang bisa diakses dengan kapal dan pesawat terbang.
+Suku Bauzi, disebut juga dengan Baudi, Bauri atau Bauji, merupakan salah satu dari suku dari Kabupaten Mamberamo Raya, Provinsi Papua. Oleh lembaga misi dan bahasa Amerika Serikat bernama Summer Institute of Linguistics (SIL), suku ini dimasukan dalam daftar 14 suku terasing. Walaupun pada masa ini kebanyakan sudah tinggal di kampung-kampung yang bisa diakses dengan kapal dan pesawat terbang.
 ## Sejarah singkat
 Menurut sejarah penyebarannya, suku Bauzi berasal dari daerah Waropen utara. Namun dalam kurun waktu yang lama menyebar ke selatan danau Bira, Noiadi dan tenggara Neao, dua daerah yang terletak di perbukitan Van Rees Mamberamo. Panjang wilayah ini kurang lebih 80 kilometer. Suku Bauzi bisa menyebar karena memiliki kemampuan berpindah menggunakan perahu menyusuri sungai dan berjalan kaki. Jumlah penduduknya hanya beberapa ribuan jiwa. SIL pada tahun 1991 pernah merilis data yang memperlihatkan jumlah orang Bauzi sekitar 1.500 jiwa. Mereka menyebar di bagian utara dan tengah wilayah Mamberamo. Kini jumlah jiwa suku Bauzi bisa dipastikan telah bertambah tiap tahun, walaupun belum ada data resmi mengenai perkembangan mereka.
 ## Kehidupan

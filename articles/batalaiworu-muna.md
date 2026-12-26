@@ -50,7 +50,7 @@ Banyaknya produksi perikanan menurut jenis komoditas perikanan tahun 2014 yaitu 
 ## Industri,Pertambangan,Energi dan Konstruksi
 ## Industri
 Pembangunan dibidang industry ditujukan untuk memperluas kesempatan kerja, meratakan kesempatan berusaha, meningkatkan ekspor, menunjang
-pembangunan daerah, serta memanfaatkan sumber daya alam dan sumber daya manusia. Di Kecamatan Batalaiworu tahun 2016 sebagaimana disajikan pada Tabel 5 tercatat ada 2 dan menyerap tenaga kerja sebanyak . Jumlah industry terbanyak terdapat di Kelurahan Laiworu berjumlah 140 industri .
+pembangunan daerah, serta memanfaatkan sumber daya alam dan sumber daya manusia. Di Kecamatan Batalaiworu tahun 2016 sebagaimana disajikan pada Tabel 5 tercatat ada 2 dan menyerap tenaga kerja sebanyak. Jumlah industry terbanyak terdapat di Kelurahan Laiworu berjumlah 140 industri.
 ## Energi
 Pertambangan adalah suatu kegiatan pengambilan endapan bahan galian berharga dan bernilai ekonomis dari dalam kulit bumi, di bawah permukaan bumi dan di bawah permukaan air.
 Di Kecamatan Batalaiworu sampai dengan tahun 2016 belum ada perusahaan pertambangan, yang ada adalah usaha penggalian golongan C yang diusahakan oleh masyarakat. usaha penggalian terdapat di kelurahan laiworu sebanyak 3 unit dengan tenaga kerja sebanyak 6 orang dan produksi galian sebesar 174 m 3

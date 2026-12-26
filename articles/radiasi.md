@@ -2,7 +2,7 @@
 title: Radiasi
 category: Radiasi
 summary: Dalam fisika, radiasi mendeskripsikan setiap proses pergerakan energi yang tidak melalui media ataupun ruang, yang kemudian diserap benda lain.
-tags: radiasi, fisika, radioaktivitas
+tags: fisika, radioaktivitas
 ---
 
 Dalam fisika, radiasi mendeskripsikan setiap proses pergerakan energi yang tidak melalui media ataupun ruang, yang kemudian diserap benda lain. Orang awam sering menghubungkan kata radiasi dengan ionisasi (sebagaimana yang terjadi pada senjata nuklir, reaktor nuklir, dan zat radioaktif), tetapi sebenarnya radiasi juga dapat merujuk kepada radiasi elektromagnetik (seperti yang terjadi pada gelombang radio, cahaya inframerah, cahaya tampak, sinar ultra violet, dan X-ray), radiasi akustik, atau kepada proses lain yang lebih jelas. Radiasi terjadi karena energi memancar (bergerak ke luar secara lurus ke segala arah) dari suatu sumber. Gerakan geometris ini, secara alami, mengarah pada sistem pengukuran dan unit fisik yang sama dan berlaku untuk semua jenis radiasi. Beberapa jenis radiasi boleh jadi berbahaya.

@@ -2,7 +2,7 @@
 title: Nikotin
 category: Nikotin
 summary: Nikotin adalah senyawa kimia organik kelompok alkaloid yang dihasilkan secara alami oleh berbagai macam tumbuhan, seperti suku terung-terungan solanaceae dan tembakau.
-tags: nikotin
+tags:
 ---
 
 Nikotin adalah senyawa kimia organik kelompok alkaloid yang dihasilkan secara alami oleh berbagai macam tumbuhan, seperti suku terung-terungan solanaceae dan tembakau. Nikotin bertindak sebagai agonis (senyawa yang akan menimbulkan efek) di kebanyakan sel-sel reseptor asetilkolin nikotin (nAChRs) di dalam tubuh, terkecuali di dua subunit reseptor nikotinik (nAChRα9) dan (nAChRα10), di mana nikotin bertindak sebagai reseptor antagonis (tidak menimbulkan efek).

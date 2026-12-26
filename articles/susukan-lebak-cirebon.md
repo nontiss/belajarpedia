@@ -1,11 +1,11 @@
 ---
 title: Susukan Lebak, Cirebon
 category: Ensiklopedia
-summary: Susukan Lebak (Aksara Sunda: ᮞᮥᮞᮥᮊᮔᮣᮨᮘᮊ᮪ ) merupakan sebuah kecamatan di Kabupaten Cirebon, Provinsi Jawa Barat, Indonesia.
+summary: Susukan Lebak (Aksara Sunda: ᮞᮥᮞᮥᮊᮔᮣᮨᮘᮊ᮪) merupakan sebuah kecamatan di Kabupaten Cirebon, Provinsi Jawa Barat, Indonesia.
 tags: susukan, lebak, cirebon
 ---
 
-Susukan Lebak (Aksara Sunda: ᮞᮥᮞᮥᮊᮔᮣᮨᮘᮊ᮪ ) merupakan sebuah kecamatan di Kabupaten Cirebon, Provinsi Jawa Barat, Indonesia. Mayoritas penduduk Kecamatan Susukan Lebak bersuku dan berbahasa Sunda, hal ini karena wilayahnya yang berada di wilayah Cirebon Timur dan tidak jauh dari tapal batas wilayah Kabupaten Kuningan.
+Susukan Lebak (Aksara Sunda: ᮞᮥᮞᮥᮊᮔᮣᮨᮘᮊ᮪) merupakan sebuah kecamatan di Kabupaten Cirebon, Provinsi Jawa Barat, Indonesia. Mayoritas penduduk Kecamatan Susukan Lebak bersuku dan berbahasa Sunda, hal ini karena wilayahnya yang berada di wilayah Cirebon Timur dan tidak jauh dari tapal batas wilayah Kabupaten Kuningan.
 ## Selayang Pandang
 Susukan Lebak merupakan sebuah kecamatan yang terletak di sebelah timur Kabupaten Cirebon. Sebelum adanya pemekaran kecamatan, Susukan Lebak termasuk sebagai salah satu kelurahan/desa yang berada di bawah Kecamatan Lemahabang. Namun, sejak terjadinya pemekaran sejumlah kecamatan di Kabupaten Cirebon, Susukan Lebak didapuk menjadi salah satu kecamatan di Kabupaten Cirebon yang melingkupi beberapa desa di bagian selatan Kecamatan Lemahabang dan sejumlah desa di bagian barat Kecamatan Karang Sembung.
 Sejatinya, sejak dulu Desa Susukan Lebak sudah sangat dikenal masyarakat luar. Hal ini antara lain karena sejumlah prestasi yang ditorehkan Desa Susukan Lebak dan masyarakatnya. Beberapa prestasi tersebut antara lain keberhasilan Desa Susukan Lebak sebagai juara 1 lomba kebersihan desa se-Jawa Barat pada tahun 1964. Akibat prestasi tersebut, Desa Susukan Lebak sempat menjadi percontohan bagi desa-desa lainnya di seluruh Indonesia.

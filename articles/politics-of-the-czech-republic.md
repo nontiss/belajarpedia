@@ -2,7 +2,7 @@
 title: Politics of the Czech Republic
 category: Politics of the Czech Republic
 summary: The Czech Republic is a unitary parliamentary republic, in which the president is the head of state and the prime minister is the head of government.
-tags: politics of the czech republic, politics, czech, republic
+tags: politics, czech, republic
 ---
 
 The Czech Republic is a unitary parliamentary republic, in which the president is the head of state and the prime minister is the head of government. Executive power is exercised by the Government of the Czech Republic, which reports to the Chamber of Deputies. The legislature is exercised by the Parliament. The Czech Parliament is bicameral: the upper house of the Parliament is the Senate, and the lower house is the Chamber of Deputies. The Senate consists of 81 members who are elected for six years. The Chamber of Deputies consists of 200 members who are elected for four years. The judiciary system is topped by the trio of the Constitutional Court, Supreme Court and Supreme Administrative Court.
@@ -16,12 +16,12 @@ The president of the Czech Republic is elected by a direct vote for five years. 
 ## Ministers
 A minister is any member of the Cabinet who is not the prime minister. They are usually the head of a ministry, but this is not required. A ministry – sometimes called government department – is a governmental organisation that manages a specific sector of public administration. The number of ministries varies depending on the particular Cabinet and is managed by the Competence Law. As of 2021, the Czech Republic had 13 ministers and 14 ministries.
 ## Legislative branch
-The Parliament ( Parlament in Czech) consists of two houses. The lower house is the Chamber of Deputies, and the upper house is the Senate.
+The Parliament (Parlament in Czech) consists of two houses. The lower house is the Chamber of Deputies, and the upper house is the Senate.
 ## Chamber of Deputies
-The Chamber of Deputies ( in Czech) has 200 members, elected for four-year terms by proportional representation with a 5% election threshold. The Chamber of Deputies elections happen every four years, unless the reigning Cabinet prematurely loses the Chamber of Deputies' support. Candidates for every political party participating in the elections are split among 14 electoral districts, which are identical to the country's administrative regions. A citizen must be at least 21 years old to be eligible for candidacy.
+The Chamber of Deputies (in Czech) has 200 members, elected for four-year terms by proportional representation with a 5% election threshold. The Chamber of Deputies elections happen every four years, unless the reigning Cabinet prematurely loses the Chamber of Deputies' support. Candidates for every political party participating in the elections are split among 14 electoral districts, which are identical to the country's administrative regions. A citizen must be at least 21 years old to be eligible for candidacy.
 The Chamber of Deputies was formerly known as the Czech National Council. It has the same powers and responsibilities as the now-defunct Federal Assembly of the Czechoslovakia.
 ## Senate
-The Senate ( Senát in Czech) has 81 members, each elected for a six-year term. Senate elections happen every two years and only a third of the seats is contested each time. All of the 81 Senate electoral districts are designed to contain roughly the same number of voters. The Senate elections use a two-round system, when the two most successful candidates from the first round face each other again in the second round usually a week later. Only citizens who have reached the age of 40 are eligible for candidacy. The senate's function is to be a stabilizing force and its influence is significantly lower than that of the Chamber of Deputies.
+The Senate (Senát in Czech) has 81 members, each elected for a six-year term. Senate elections happen every two years and only a third of the seats is contested each time. All of the 81 Senate electoral districts are designed to contain roughly the same number of voters. The Senate elections use a two-round system, when the two most successful candidates from the first round face each other again in the second round usually a week later. Only citizens who have reached the age of 40 are eligible for candidacy. The senate's function is to be a stabilizing force and its influence is significantly lower than that of the Chamber of Deputies.
 ## Judicial branch
 The Czech court system recognizes four categories of courts and the Constitutional Court, which stands outside of the court system.
 ## Constitutional Court
@@ -39,7 +39,7 @@ Regional courts serve mainly as the courts of appeal to district courts and also
 ## District courts
 District courts serve as the courts of first instance in almost all civil or criminal proceedings. There are a total of 86 district courts in the Czech Republic. Notaries and executors are appointed by the minister of justice to their jurisdictions.
 ## Regional government
-The Czech Republic is divided in 14 administrative regions, including one for the capital Prague. The older system of 73 administrative districts ( okresy in Czech) and 4 municipalities was abandoned in 1999 in an administrative reform. Each of the regions has a regional council with a varied number of regional councilors and a president of the regional cabinet ( hejtman in Czech) as its formal head. The capital of Prague is the only exception to this, as the City Council acts both as regional and municipal governing body and led by a mayor. Regional councilors are elected for four-year terms similarly to deputies in the Chamber of Deputies. All adults eligible to vote are also eligible to be a candidate to a regional council.
+The Czech Republic is divided in 14 administrative regions, including one for the capital Prague. The older system of 73 administrative districts (okresy in Czech) and 4 municipalities was abandoned in 1999 in an administrative reform. Each of the regions has a regional council with a varied number of regional councilors and a president of the regional cabinet (hejtman in Czech) as its formal head. The capital of Prague is the only exception to this, as the City Council acts both as regional and municipal governing body and led by a mayor. Regional councilors are elected for four-year terms similarly to deputies in the Chamber of Deputies. All adults eligible to vote are also eligible to be a candidate to a regional council.
 ## Composition of the Senate
 For the current composition of the Chamber of Deputies of the Czech Republic, see List of MPs elected in the 2017 Czech legislative election.
 ## Recent political developments

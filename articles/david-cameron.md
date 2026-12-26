@@ -1,11 +1,11 @@
 ---
 title: David Cameron
 category: Perdana Menteri Britania Raya
-summary: David William Donald Cameron, Baron Cameron dari Chipping Norton , PC ( ) adalah Menteri Luar Negeri, Persemakmuran, dan Pembangunan Britania Raya dan mantan Perdana Menteri Britania Raya serta mantan pemimpin Partai Konservatif.
-tags: perdana menteri britania raya, politikus partai konservatif britania raya, pemimpin partai konservatif britania raya, david, cameron
+summary: David William Donald Cameron, Baron Cameron dari Chipping Norton, PC adalah Menteri Luar Negeri, Persemakmuran, dan Pembangunan Britania Raya dan mantan Perdana Menteri Britania Raya serta mantan pemimpin Partai Konservatif.
+tags: politikus partai konservatif britania raya, pemimpin partai konservatif britania raya, david, cameron
 ---
 
-David William Donald Cameron, Baron Cameron dari Chipping Norton , PC ( ) adalah Menteri Luar Negeri, Persemakmuran, dan Pembangunan Britania Raya dan mantan Perdana Menteri Britania Raya serta mantan pemimpin Partai Konservatif.
+David William Donald Cameron, Baron Cameron dari Chipping Norton, PC adalah Menteri Luar Negeri, Persemakmuran, dan Pembangunan Britania Raya dan mantan Perdana Menteri Britania Raya serta mantan pemimpin Partai Konservatif.
 Pada tanggal 24 Juni 2016, sehari setelah Referendum Brexit yang menentukan nasib keanggotaan Britania Raya di Uni Eropa, Cameron menyatakan akan mengundurkan diri pada bulan Oktober 2016.
 Pada 13 Juli 2016, Theresa May resmi menggantikan David Cameron sebagai Perdana Menteri Britania Raya.
 Pengunduran diri David Cameron sebagai konsekuensi karena gagal membawa pemilih Inggris untuk memilih tetap bertahan di Uni Eropa, dalam referendum Juni 2016.
@@ -14,7 +14,7 @@ Cameron dibesarkan dekat Wantage di Oxfordshire, anak seorang pialang saham, Ian
 Cameron bekerja untuk Departemen Penelitian Konservatif antara 1988 dan 1992. Dua hari dalam seminggu ia menggunakan waktunya untuk membantu di kantor perdana menteri di Downing Street. Setelah pemilihan umum ia menjadi Penasihat Khusus pada pemerintahan Konservatif, pertama-tama di kantor Bendahara, dan kemudian di kantor Departemen Dalam Negeri ketika ia bekerja untuk Michael Howard.
 Antara 1994 dan 2001 ia menjadi salah seorang direktur di sebuah kantor swasta, Carlton Communications, dan sampai Agustus 2005 ia menjadi direktur non-eksekutif di sebuah perusahaan yang mengelola waralaba bar, Tiger Tiger.
 ## Keluarga
-Cameron menikah dengan Samantha Sheffield pada 1996; mereka mempunyai dua orang anak, dan saat ini istrinya sedang menantikan anak ketiga mereka. Anak pertama mereka, Ivan, dilahirkan dengan cacat lumpuh otak dan epilepsi yang parah. Komentar Cameron tentang berita tentang cacat anaknya itu: "Berita itu menghantam saya seperti sebuah kereta barang ... Untuk sementara waktu saya merasa tertekan karena saya berduka merenungkan perbedaan antara harapan-harapan saya dengan realitas. Namun, kemudian saya mengatasi semua itu karena ia anak yang luar biasa."
+Cameron menikah dengan Samantha Sheffield pada 1996; mereka mempunyai dua orang anak, dan saat ini istrinya sedang menantikan anak ketiga mereka. Anak pertama mereka, Ivan, dilahirkan dengan cacat lumpuh otak dan epilepsi yang parah. Komentar Cameron tentang berita tentang cacat anaknya itu: "Berita itu menghantam saya seperti sebuah kereta barang... Untuk sementara waktu saya merasa tertekan karena saya berduka merenungkan perbedaan antara harapan-harapan saya dengan realitas. Namun, kemudian saya mengatasi semua itu karena ia anak yang luar biasa."
 David Cameron adalah saudara sepupu dari wartawan politik dan editor Konservatif, Sir Ferdinand Mount, 3rd Baronet dan cucu dari Sir William Mount, 2nd Baronet. Melalui keluarga Mount, ia terkait dengan banyak keluarga bangsawan Inggris, sebagai keturunan dari Earl of Denbigh ke-7, Earl of Ducie pertama, Henry Herbert, Earl of Carnarvon pertama, Charles Wyndham, Earl of Egremont ke-2, Charles Seymour, Duke of Somerset ke-6 dan Earl of Shrewsbury ke-2, seperti yang dibahas di sini.
 ## Karier di parlemen
 Cameron pertama kali berupaya duduk di Parlemen sebagai kandidat Partai Konservatif untuk Stafford pada pemilu 1997, namun ia dikalahkan oleh kandidat Partai Buruh David Kidney. Ia terpilih sebagai kandidat Konservatif untuk Witney pada pemilu 2001, menggantikan bekas anggota parlemen Konservatif, Shaun Woodward yang lompat ke Partai Buruh. Ia memenangi kursi untuk Partai Konservatif dengan 22.153 suara (45,0%), kelebihan 7.973 suara. Pada pemilu 2005 suara yang dikantonginya bertambah hingga 26.571 (49,30%), kelebihan 14.156 suara.
@@ -34,7 +34,7 @@ Cameron menikahi Samantha Sheffield, putri dari Sir Reginald Sheffield, Baronet 
 Keluarga Cameron memiliki dua orang putri, Nancy Gwen (kelahiran 2004) dan Florence Rose Endellion (kelahiran 2010), dan seorang putra, Arthur Elwen (kelahiran 2006). Saat Arthur lahir, David Cameron mengambil cuti ayah dan keputusan ini menuai kehebohan publik. Rumor kembali muncul bahwa Cameron juga akan mengambil cuti ayah saat putrinya Florence lahir.
 ## Hobi
 Sebelum menjadi Perdana Menteri Britania Raya, Cameron secara rutin datang kerja dengan mengendarai sepeda. Pada 2006, ia difoto mengendarai sepeda menuju ke kantornya, disusul oleh supir pribadi yang membawa mobilnya yang berisi barang bawaannya. Partai Konservatif menyatakan bahwa ini merupakan kebiasaan Cameron pada saat itu. Cameron juga sering jogging dan pada 2009, menggalang dana untuk amal dengan mengikuti perlombaan Oxford 5K dan Great Brook Run.
-Cameron mendukung Aston Villa F.C. Sebagai anggota Marylebone Cricket Club, Cameron juga gemar bermain kriket dan ia pernah muncul sekali di acara Test Match Special .
+Cameron mendukung Aston Villa F.C. Sebagai anggota Marylebone Cricket Club, Cameron juga gemar bermain kriket dan ia pernah muncul sekali di acara Test Match Special.
 Sebuah biografi tahun 2012, Cameron: Practically a Conservative, menyatakan bahwa "Jika 'chillaxing' adalah olahraga Olimpiade, maka David Cameron akan memenangkan medali emas", mengutip kegemaran Cameron untuk bersantai. Biografi tersebut menyatakan bahwa "kemampuan Cameron untuk memisahkan kehidupan pribadinya dari kehidupan profesionalnya dipandang sebagai aset oleh beberapa teman, dan oleh yang lain sebagai tanda kepuasan diri di tengah resesi ganda."
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/David_Cameron

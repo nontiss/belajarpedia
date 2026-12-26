@@ -2,7 +2,7 @@
 title: Bhanu
 category: Wangsa Sailendra
 summary: Bhanu adalah nama seorang pemimpin Wangsa Sailendra yang berkuasa di Jawa Tengah. Beberapa literatur menyebut tahun pemerintahannya adalah 752 – 775. Namun, rentang waktu ini hanya bersifat dugaan yang kebenarannya perlu pembuktian.
-tags: wangsa sailendra, raja mataram kuno, bhanu
+tags: raja mataram kuno, bhanu
 ---
 
 Bhanu adalah nama seorang pemimpin Wangsa Sailendra yang berkuasa di Jawa Tengah. Beberapa literatur menyebut tahun pemerintahannya adalah 752 – 775. Namun, rentang waktu ini hanya bersifat dugaan yang kebenarannya perlu pembuktian.
@@ -19,8 +19,8 @@ Alasan kedua ialah, tahun 775 adalah tahun dikeluarkannya prasasti Ligor oleh Ma
 Alasan ketiga ialah, tidak ada bukti yang kuat kalau Wisnu adalah pengganti Bhanu. Mungkin saja ada raja lain yang memerintah di antara mereka, yang sampai saat ini belum ditemukan prasastinya.
 Slamet Muljana berpendapat, anggota Wangsa Sailendra pertama yang berhasil menjadi raja ialah Rakai Panangkaran, bukan Bhanu. Menurut teorinya, Rakai Panangkaran berhasil mengalahkan keluarga Sanjaya dan merebut takhta Kerajaan Medang. Rakai Panangkaran kemudian digantikan Dharanindra yang juga dijuluki sebagai Maharaja Wisnu.
 ## Kepustakaan
-- Poesponegoro & Notosusanto. 1990. Sejarah Nasional Indonesia Jilid II . Jakarta: Balai Pustaka
-- Purwadi. 2007. Sejarah Raja-Raja Jawa . Yogyakarta: Media Ilmu
+- Poesponegoro & Notosusanto. 1990. Sejarah Nasional Indonesia Jilid II. Jakarta: Balai Pustaka
+- Purwadi. 2007. Sejarah Raja-Raja Jawa. Yogyakarta: Media Ilmu
 - Slamet Muljana. 2006. Sriwijaya (terbitan ulang 1960). Yogyakarta: LKIS
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Bhanu

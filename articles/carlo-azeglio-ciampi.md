@@ -1,14 +1,14 @@
 ---
 title: Carlo Azeglio Ciampi
 category: Presiden Italia
-summary: Carlo Azeglio Ciampi ( ) adalah seorang politikus dan bankir asal Italia. Ia pernah menjabat Perdana Menteri Italia (28 April 1993-10 Mei 1994) dari independen dan Presiden Republik Italia (18 Mei 1999-15 Mei 2006) tanpa afiliasi partai pol
-tags: presiden italia, perdana menteri italia, carlo, azeglio, ciampi
+summary: Carlo Azeglio Ciampi adalah seorang politikus dan bankir asal Italia. Ia pernah menjabat Perdana Menteri Italia (28 April 1993-10 Mei 1994) dari independen dan Presiden Republik Italia (18 Mei 1999-15 Mei 2006) tanpa afiliasi partai pol
+tags: perdana menteri italia, carlo, azeglio, ciampi
 ---
 
-Carlo Azeglio Ciampi ( ) adalah seorang politikus dan bankir asal Italia. Ia pernah menjabat Perdana Menteri Italia (28 April 1993-10 Mei 1994) dari independen dan Presiden Republik Italia (18 Mei 1999-15 Mei 2006) tanpa afiliasi partai politik. Mandatnya mestinya berakhir pada 18 Mei 2006, tetapi ia mengundurkan diri pada 15 Mei sebelum pengambilan sumpah penggantinya Giorgio Napolitano. Kemudian, ia menjadi senator seumur hidup di Senat Italia.
+Carlo Azeglio Ciampi adalah seorang politikus dan bankir asal Italia. Ia pernah menjabat Perdana Menteri Italia (28 April 1993-10 Mei 1994) dari independen dan Presiden Republik Italia (18 Mei 1999-15 Mei 2006) tanpa afiliasi partai politik. Mandatnya mestinya berakhir pada 18 Mei 2006, tetapi ia mengundurkan diri pada 15 Mei sebelum pengambilan sumpah penggantinya Giorgio Napolitano. Kemudian, ia menjadi senator seumur hidup di Senat Italia.
 ## Biografi
 ## Pendidikan
-Ciampi dilahirkan di Livorno (Toscana). Setelah menerima gelar dalam sastra pada 1941 dari Scuola Normale of Pisa, salah satu universitas yang paling bergengsi di negeri itu, ia dipanggil untuk tugas militer di Albania sebagai letnan. Pada 8 September 1943, tanggal gencatan senjata dengan Sekutu, ia menolak untuk tetap dengan Republik Sosial Italia yang fasis, dan mengungsi ke Abruzzo, di Scanno. Kemudian ia berhasil melintasi perbatasan dan mencapai Bari, dan di sana ia bergabung dengan Partito d'Azione 9dan dengan demikian gerakan perlawanan Italia).
+Ciampi dilahirkan di Livorno (Toscana). Setelah menerima gelar dalam sastra pada 1941 dari Scuola Normale of Pisa, salah satu universitas yang paling bergengsi di negeri itu, ia dipanggil untuk tugas militer di Albania sebagai letnan. Pada 8 September 1943, tanggal gencatan senjata dengan Sekutu, ia menolak untuk tetap dengan Republik Sosial Italia yang fasis, dan mengungsi ke Abruzzo, di Scanno. Kemudian ia berhasil melintasi perbatasan dan mencapai Bari, dan di sana ia bergabung dengan Partito d'Azione 9dan dengan demikian gerakan perlawanan Italia.
 Pada 1946 ia menikahi Franca dan mendapat gelar dalam ilmu hukum dari Universitas Pisa pada 1946. Pada tahun yang sama, ia mulai bekerja di Banca d'Italia. Ia juga bergabung dengan CGIL, dan tetap menjadi anggota sampai 1980.
 ## Karier di Banca d'Italia
 Pada 1960, ia dipanggil untuk bekerja di administrasi pusat Banca d'Italia, di mana ia menjadi Sekretaris Jenderal pada 1973, Wakil Direktur Jenderal pada 1976, dan Direktur Jenderal pada 1978. Pada Oktober 1979, ia dipilih menjadi Gubernur Banca d'Italia dan Presiden Ufficio Italiano Cambi; kedua jabatan itu dipegangnya sampai 1993.

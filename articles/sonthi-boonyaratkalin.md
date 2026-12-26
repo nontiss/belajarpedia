@@ -1,12 +1,12 @@
 ---
 title: Sonthi Boonyaratkalin
 category: Tokoh Thailand
-summary: Jenderal Sonthi Boonyaratglin (bahasa Thai:สนธิ บุญยรัตกลิน, RTGS: Sonthi Bunyaratkalin) ( ) adalah Panglima Angkatan Darat Kerajaan Thailand dan kepala Dewan Keamanan Nasional, sebuah junta militer yang menguasai kerajaan Thailand.
-tags: tokoh thailand, sonthi, boonyaratkalin
+summary: Jenderal Sonthi Boonyaratglin (bahasa Thai:สนธิ บุญยรัตกลิน, RTGS: Sonthi Bunyaratkalin) adalah Panglima Angkatan Darat Kerajaan Thailand dan kepala Dewan Keamanan Nasional, sebuah junta militer yang menguasai kerajaan Thailand.
+tags: sonthi, boonyaratkalin
 ---
 
-Jenderal Sonthi Boonyaratglin (bahasa Thai:สนธิ บุญยรัตกลิน, RTGS: Sonthi Bunyaratkalin) ( ) adalah Panglima Angkatan Darat Kerajaan Thailand dan kepala Dewan Keamanan Nasional, sebuah junta militer yang menguasai kerajaan Thailand. Ia adalah panglima militer Muslim pertama di tengah para anggota militer yang mayoritas Buddha. Pada 19 September 2006, ia menjadi kepala pemerintahan de facto Thailand setelah terjadi kudeta tak berdarah di Thailand pada tahun 2006.
-Sonthi lahir di Provinsi Pathum Thani. Nama kecilnya sering kali dieja pula Sondhi , sementara nama belakangnya sering pula dieja Boonyaratglin atau Boonyarakarin . Ia memiliki dua istri, Sukanya dan Piyada, walaupun secara hukum terdapat larangan dilakukannya bigami.
+Jenderal Sonthi Boonyaratglin (bahasa Thai:สนธิ บุญยรัตกลิน, RTGS: Sonthi Bunyaratkalin) adalah Panglima Angkatan Darat Kerajaan Thailand dan kepala Dewan Keamanan Nasional, sebuah junta militer yang menguasai kerajaan Thailand. Ia adalah panglima militer Muslim pertama di tengah para anggota militer yang mayoritas Buddha. Pada 19 September 2006, ia menjadi kepala pemerintahan de facto Thailand setelah terjadi kudeta tak berdarah di Thailand pada tahun 2006.
+Sonthi lahir di Provinsi Pathum Thani. Nama kecilnya sering kali dieja pula Sondhi, sementara nama belakangnya sering pula dieja Boonyaratglin atau Boonyarakarin. Ia memiliki dua istri, Sukanya dan Piyada, walaupun secara hukum terdapat larangan dilakukannya bigami.
 ## Awal karier
 Boonyaratkalin adalah lulusan Akademi Militer Chulachomklao dan pernah berperang di Perang Vietnam di pihak Amerika Serikat. Ia adalah mantan pemimpin Komando Perang Khusus, salah satu pasukan antigerilya paling elit di Thailand yang bermarkas di Lopburi.
 Pada Agustus 2004, Sonthi diangkat menjadi Wakil Panglima Angkatan Darat. Berlawanan dengan dugaan masyarakat, Sonthi kemudian dipromosikan sebagai Panglima Angkatan Darat pada 1 Oktober 2005 menggantikan Jenderal Prawit Wongsuwan. Naiknya karier Sonthi ini didukung oleh mantan Panglima Tertinggi Angkatan Bersenjata yang telah pensiun, Jend. Surayud Chulanont dan Presiden Dewan Pertimbangan Agung Jenderal Prem Tinsulanonda. Kedua orang tersebut adalah penasihat Raja Bhumibol Adulyadej.

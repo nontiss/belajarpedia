@@ -2,11 +2,11 @@
 title: Chief Minister of the Northern Territory
 category: Chief ministers of the Northern Territory
 summary: The chief minister of the Northern Territory is the head of government of the Northern Territory. The office is the equivalent of a state premier.
-tags: chief ministers of the northern territory, lists of heads of government of australian states and territories, lists of people from the northern territory, chief, minister
+tags: lists of heads of government of australian states and territories, lists of people from the northern territory, chief, minister
 ---
 
 The chief minister of the Northern Territory is the head of government of the Northern Territory. The office is the equivalent of a state premier.
-When the Northern Territory Legislative Assembly was created in 1974, the head of government was officially known as majority leader . This title was used in the first parliament (1974–1977) and the first eighteen months of the second. When the Northern Territory acquired limited self-government in 1978, the title of the head of government became chief minister with greatly expanded powers, though still somewhat less than those of a state premier.
+When the Northern Territory Legislative Assembly was created in 1974, the head of government was officially known as majority leader. This title was used in the first parliament (1974–1977) and the first eighteen months of the second. When the Northern Territory acquired limited self-government in 1978, the title of the head of government became chief minister with greatly expanded powers, though still somewhat less than those of a state premier.
 The chief minister is formally appointed by the administrator, who in normal circumstances will appoint the head of whichever party holds the majority of seats in the unicameral Legislative Assembly. In times of constitutional crisis, the administrator can appoint someone else as chief minister, though this has never occurred.
 Since 28 August 2024, following the 2024 Northern Territory general election, the chief minister is Lia Finocchiaro of the Country Liberal Party. She is the fourth female chief minister of the Northern Territory.
 ## History

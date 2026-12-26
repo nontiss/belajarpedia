@@ -2,7 +2,7 @@
 title: Upaya perdamaian krisis Yugoslavia
 category: Bosnia dan Herzegovina
 summary: Upaya damai untuk mencari perdamaian dalam krisis yang terjadi di Yugoslavia telah berlangsung selama bertahun-tahun dan melalui banyak sekali perundingan internasional.
-tags: bosnia dan herzegovina, upaya, perdamaian, krisis
+tags: upaya, perdamaian, krisis
 ---
 
 Upaya damai untuk mencari perdamaian dalam krisis yang terjadi di Yugoslavia telah berlangsung selama bertahun-tahun dan melalui banyak sekali perundingan internasional. Krisis berupa pecahnya negara Yugoslavia tersebut berakhir dengan tercapainya perundingan Daytona di Amerika Serikat.

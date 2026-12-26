@@ -1,15 +1,15 @@
 ---
 title: Abaddon
 category: Angels in Christianity
-summary: The Hebrew term Abaddon ( , meaning "destruction", "doom") and its Greek equivalent Apollyon ( , Apollúōn meaning "Destroyer") appear in the Bible as both a place of destruction and an angel of the abyss.
-tags: angels in christianity, people in the book of revelation, hebrew bible places, abaddon
+summary: The Hebrew term Abaddon (meaning "destruction", "doom") and its Greek equivalent Apollyon (Apollúōn meaning "Destroyer") appear in the Bible as both a place of destruction and an angel of the abyss.
+tags: people in the book of revelation, hebrew bible places, abaddon
 ---
 
-The Hebrew term Abaddon ( , meaning "destruction", "doom") and its Greek equivalent Apollyon ( , Apollúōn meaning "Destroyer") appear in the Bible as both a place of destruction and an angel of the abyss. In the Hebrew Bible, abaddon is used with reference to a bottomless pit, often appearing alongside the place Sheol ( ), meaning the resting place of the dead.
-In the Book of Revelation of the New Testament, an angel called Abaddon is described as the king of an army of locusts; his name is first transcribed in Koine Greek (Revelation 9:11—"whose name in Hebrew is Abaddon") as , and then translated , Apollyon . The Vulgate and the Douay–Rheims Bible have additional notes not present in the Greek text, "in Latin Exterminans ", being the Latin word for "destroyer".
+The Hebrew term Abaddon (meaning "destruction", "doom") and its Greek equivalent Apollyon (Apollúōn meaning "Destroyer") appear in the Bible as both a place of destruction and an angel of the abyss. In the Hebrew Bible, abaddon is used with reference to a bottomless pit, often appearing alongside the place Sheol, meaning the resting place of the dead.
+In the Book of Revelation of the New Testament, an angel called Abaddon is described as the king of an army of locusts; his name is first transcribed in Koine Greek (Revelation 9:11—"whose name in Hebrew is Abaddon") as, and then translated, Apollyon. The Vulgate and the Douay–Rheims Bible have additional notes not present in the Greek text, "in Latin Exterminans ", being the Latin word for "destroyer".
 In medieval Christian literature, Abaddon's portrayal diverges significantly, as seen in the "Song of Roland", an 11th-century epic poem. Abaddon is depicted as part of a fictional trinity, alongside Muhammad (Mahound) and Termagant (Termagaunt), which the poem attributes to the religious practices of Muslims.
 ## Etymology
-According to the Brown–Driver–Briggs lexicon, the Hebrew is an intensive form of the Semitic root and verb stem "perish", transitive "destroy", which occurs 184 times in the Hebrew Bible. The Septuagint, an early Greek translation of the Hebrew Bible, renders "Abaddon" as " " ( ), while the Greek is the active participle of ἀπόλλυμι , "to destroy".
+According to the Brown–Driver–Briggs lexicon, the Hebrew is an intensive form of the Semitic root and verb stem "perish", transitive "destroy", which occurs 184 times in the Hebrew Bible. The Septuagint, an early Greek translation of the Hebrew Bible, renders "Abaddon" as " ", while the Greek is the active participle of ἀπόλλυμι, "to destroy".
 ## Judaism
 ## Hebrew Bible
 The term abaddon appears six times in the Masoretic Text of the Hebrew Bible; abaddon means destruction or "place of destruction", or the realm of the dead, and is accompanied by Sheol.
@@ -29,7 +29,7 @@ In the Old Testament, Abaddon and Death can be personified:
 And,
 And,
 And,
-The Hebrew text of Proverbs 6:32 does not contain the noun ( ) but a participial form of the verb ( ). But the Septuagint uses ( ), the accusative case of the noun ( ) with which it also translates in five of the six Hebrew verses that contain the word. (Though an English interlinear of the Septuagint might read "destruction the soul of him obtains", the reader should understand that "adulterer" is the subject, "soul" is the indirect object, and "destruction" is the direct object.)
+The Hebrew text of Proverbs 6:32 does not contain the noun but a participial form of the verb. But the Septuagint uses, the accusative case of the noun with which it also translates in five of the six Hebrew verses that contain the word. (Though an English interlinear of the Septuagint might read "destruction the soul of him obtains", the reader should understand that "adulterer" is the subject, "soul" is the indirect object, and "destruction" is the direct object.)
 In Revelation 9:11, Abaddon is described as "Destroyer", the angel of the Abyss,
 The symbolism of Revelation 9:11 leaves the identity of Abaddon open to interpretation. Protestant commentator Matthew Henry (1708) believed Abaddon to be the Antichrist, whereas the Jamieson-Fausset-Brown Bible Commentary (1871) and Henry Hampton Halley (1922) identified the angel as Satan.
 Early in John Bunyan's The Pilgrim's Progress the Christian pilgrim fights "over half a day" long with the demon Apollyon. This book permeated Christianity in the English-speaking world for 300 years after its first publication in 1678.
@@ -37,12 +37,12 @@ In contrast, the Methodist publication The Interpreter's Bible states, "Abaddon,
 ## In medieval Christian literature
 In medieval Christian literature, the depiction of Abaddon often mirrors the religious and cultural contexts of the time. A notable illustration of this is found in the Song of Roland, an 11th-century epic poem. This work associates Abaddon with figures such as Mahome (Mahound), Apollyon (Appolin), and Termagant, which are presented as deities in the context of the poem's portrayal of Muslims. The inclusion of Apollyon, a name sometimes linked with Abaddon in Christian texts, highlights the interpretative approaches of the period towards Islamic practices.
 ## Mandaeism
-Mandaean scriptures such as the Ginza Rabba mention the Abaddons ( ) as part of the World of Darkness. The Right Ginza mentions the existence of the "upper Abaddons" ( ) as well as the "lower Abaddons" ( ). The final poem of the Left Ginza mentions the "House of the Abaddons" ( ).
+Mandaean scriptures such as the Ginza Rabba mention the Abaddons as part of the World of Darkness. The Right Ginza mentions the existence of the "upper Abaddons" as well as the "lower Abaddons". The final poem of the Left Ginza mentions the "House of the Abaddons".
 Häberl (2022) considers the Mandaic word
 ʿbdunia to be a borrowing from Hebrew.
 ## Apocryphal texts
 In the 3rd-century Gnostic text Acts of Thomas, Abaddon is the name of a demon, or the devil himself.
-Abaddon is given particularly important roles in two sources, a homily entitled The Enthronement of Abaddon by pseudo-Timothy of Alexandria, and the Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle . In the homily by Timothy, Abaddon was first named Muriel , and had been given the task by God of collecting the earth that would be used in the creation of Adam. Upon completion of this task, the angel was appointed as a guardian. Everyone, including the angels, demons, and corporeal entities feared him. Abaddon was promised that any who venerated him in life could be saved. Abaddon is also said to have a prominent role in the Last Judgment, as the one who will take the souls to the Valley of Josaphat.
+Abaddon is given particularly important roles in two sources, a homily entitled The Enthronement of Abaddon by pseudo-Timothy of Alexandria, and the Book of the Resurrection of Jesus Christ, by Bartholomew the Apostle. In the homily by Timothy, Abaddon was first named Muriel, and had been given the task by God of collecting the earth that would be used in the creation of Adam. Upon completion of this task, the angel was appointed as a guardian. Everyone, including the angels, demons, and corporeal entities feared him. Abaddon was promised that any who venerated him in life could be saved. Abaddon is also said to have a prominent role in the Last Judgment, as the one who will take the souls to the Valley of Josaphat.
 ## Citations
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Abaddon

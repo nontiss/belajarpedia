@@ -1,11 +1,11 @@
 ---
 title: Cut Nyak Meutia
 category: Kelahiran 1870
-summary: Cut Nyak Meutia (ejaan lama: Tjoet Nja' Meutia atau Tjut Meutia ; 1870 – 25 Oktober 1910) adalah seorang bangsawan dan pemimpin gerilya Aceh yang berperan dalam fase akhir Perang Aceh melawan pemerintahan kolonial Hindia Belanda.
-tags: kelahiran 1870, kematian 1910, pahlawan nasional indonesia, meutia
+summary: Cut Nyak Meutia (ejaan lama: Tjoet Nja' Meutia atau Tjut Meutia; 1870 – 25 Oktober 1910) adalah seorang bangsawan dan pemimpin gerilya Aceh yang berperan dalam fase akhir Perang Aceh melawan pemerintahan kolonial Hindia Belanda.
+tags: kematian 1910, pahlawan nasional indonesia, meutia
 ---
 
-Cut Nyak Meutia (ejaan lama: Tjoet Nja' Meutia atau Tjut Meutia ; 1870 – 25 Oktober 1910) adalah seorang bangsawan dan pemimpin gerilya Aceh yang berperan dalam fase akhir Perang Aceh melawan pemerintahan kolonial Hindia Belanda. Ia berasal dari keluarga uleebalang Pirak di wilayah Keureutoe, Aceh Utara, dan terlibat dalam perjuangan bersama suami keduanya, Teuku Cut Muhammad atau Teuku Chik Tunong, kemudian bersama suami ketiganya, Pang Nanggroe. Setelah Pang Nanggroe gugur pada September 1910, Cut Nyak Meutia mengambil alih sendiri kepemimpinan pasukan yang tersisa.
+Cut Nyak Meutia (ejaan lama: Tjoet Nja' Meutia atau Tjut Meutia; 1870 – 25 Oktober 1910) adalah seorang bangsawan dan pemimpin gerilya Aceh yang berperan dalam fase akhir Perang Aceh melawan pemerintahan kolonial Hindia Belanda. Ia berasal dari keluarga uleebalang Pirak di wilayah Keureutoe, Aceh Utara, dan terlibat dalam perjuangan bersama suami keduanya, Teuku Cut Muhammad atau Teuku Chik Tunong, kemudian bersama suami ketiganya, Pang Nanggroe. Setelah Pang Nanggroe gugur pada September 1910, Cut Nyak Meutia mengambil alih sendiri kepemimpinan pasukan yang tersisa.
 Pada masa perjuangan bersama Teuku Chik Tunong, Cut Nyak Meutia terlibat dalam penyusunan strategi gerilya, penyadapan informasi mengenai patroli Belanda, sabotase jalur komunikasi dan kereta api, serta serangkaian penyergapan terhadap pasukan kolonial. Salah satu operasi besar terjadi pada 1902 ketika pasukan mereka menjebak sebuah patroli Belanda di sekitar Krueng Sampoiniet; sumber biografi pemerintah menyebut 28 anggota pasukan Belanda tewas dan 42 pucuk senapan berhasil direbut.
 Cut Nyak Meutia kemudian berusaha bergerak menuju wilayah Gayo untuk bergabung dengan kelompok perlawanan lain, tetapi terus diburu oleh pasukan Marechaussee di bawah Sersan W.J. Mosselman. Dalam pertempuran di Alue Kurieng, hulu Krueng Peutoe, ia menolak menyerah dan memimpin serangan jarak dekat sebelum gugur bersama sejumlah pengikutnya.
 Pemerintah Republik Indonesia menganugerahkan gelar Pahlawan Kemerdekaan Nasional kepadanya melalui Keputusan Presiden Republik Indonesia Nomor 107 Tahun 1964 tanggal 2 Mei 1964.

@@ -1,11 +1,11 @@
 ---
 title: Katharine McPhee
 category: American idol
-summary: Katharine McPhee ( ) adalah seorang penyanyi pop, aktris, model, dan penulis lagu dari Amerika. Namanya mulai dikenal setelah ia berhasil menjadi juara dua American idol musim kelima.
-tags: american idol, pemeran amerika serikat, penyanyi amerika serikat, katharine, mcphee
+summary: Katharine McPhee adalah seorang penyanyi pop, aktris, model, dan penulis lagu dari Amerika. Namanya mulai dikenal setelah ia berhasil menjadi juara dua American idol musim kelima.
+tags: pemeran amerika serikat, penyanyi amerika serikat, katharine, mcphee
 ---
 
-Katharine McPhee ( ) adalah seorang penyanyi pop, aktris, model, dan penulis lagu dari Amerika. Namanya mulai dikenal setelah ia berhasil menjadi juara dua American idol musim kelima. Saat ini,McPhee telah berhasil mengeluarkan tiga buah album yang berjudul American Idol Encores (2006), Somewhere Over the Rainbow/My Destiny (2006), dan Katharine McPhee (2007).
+Katharine McPhee adalah seorang penyanyi pop, aktris, model, dan penulis lagu dari Amerika. Namanya mulai dikenal setelah ia berhasil menjadi juara dua American idol musim kelima. Saat ini,McPhee telah berhasil mengeluarkan tiga buah album yang berjudul American Idol Encores (2006), Somewhere Over the Rainbow/My Destiny (2006), dan Katharine McPhee (2007).
 McPhee bersekolah di Notre Dame High School di Sherman Oaks, di mana ia tampil dalam drama sekolah dan musikal. [Rujukan?] Ia lulus pada tahun 2002. Ia menghadiri Boston Conservatory selama tiga semester, mengambil jurusan teater musikal. Dia meninggalkan perguruan tinggi sebelum lulus atas saran manajernya, dan kembali ke Los Angeles untuk mencoba pilot televisi. McPhee dilemparkan (selama dia keluar dari perguruan tinggi dan mengikuti audisi di Los Angeles) di pilot opera sabun MTV yang berbasis di mal, You Are Here, memerankan kakak perempuan dari seorang adik perempuan yang lebih populer. MTV tidak pernah mengudara pilot dan tidak mengambil seri.
 McPhee telah berjuang dengan gangguan makan. Dia memberi tahu People bahwa pada usia 13, dia mulai kelaparan dan berolahraga secara kompulsif, dan pada usia 17, menjadi penderita bulimia. McPhee bertambah gemuk di kampus karena pesta makan malamnya. Setelah tujuh tahun sakit, dia akhirnya memasuki program rehabilitasi tiga bulan setelah berhasil lulus audisi American Idol; tugas rehabilitasi berakhir tepat sebelum semifinal Idol dimulai pada Februari 2006. Selama menjalankan American Idol, ia kehilangan 30 kg (14 kg) karena makan lebih baik sebagai bagian dari perawatannya.
 ## Karier

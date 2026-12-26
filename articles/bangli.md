@@ -37,9 +37,9 @@ Di Kabupaten Bangli terdapat beberapa polsek yang melayani wilayah kecamatan, se
 - Polsek Tembuku berlokasi di wilayah Kecamatan Tembuku.
 ## Tetap sehat
 Informasi layanan kesehatan yang ada di Kabupaten Bangli sebagai berikut.
-- RSUD Bangli : Jalan Brigjen Ngurah Rai No. 10, Kecamatan Bangli.
-- Rumah Sakit Bangli Medika Canti : di Kota Bangli.
-- RSJ Manah Shanti Mahottama : Jalan Kesumayudha No. 29, Kawan, Kecamatan Bangli.
+- RSUD Bangli: Jalan Brigjen Ngurah Rai No. 10, Kecamatan Bangli.
+- Rumah Sakit Bangli Medika Canti: di Kota Bangli.
+- RSJ Manah Shanti Mahottama: Jalan Kesumayudha No. 29, Kawan, Kecamatan Bangli.
 ## Hormati
 ## Terhubung
 ## Tujuan berikutnya

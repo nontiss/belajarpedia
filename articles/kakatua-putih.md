@@ -1,11 +1,11 @@
 ---
 title: Kakatua putih
 category: Kakatua
-summary: Kakatua putih atau kakatua payung ( Cacatua alba ) adalah burung berukuran sedang, dengan panjang sekitar 46 cm, dari genus Cacatua . Burung ini hampir semua bulunya berwarna putih.
-tags: kakatua, burung indonesia, cacatua, putih
+summary: Kakatua putih atau kakatua payung (Cacatua alba) adalah burung berukuran sedang, dengan panjang sekitar 46 cm, dari genus Cacatua. Burung ini hampir semua bulunya berwarna putih.
+tags: burung indonesia, cacatua, putih
 ---
 
-Kakatua putih atau kakatua payung ( Cacatua alba ) adalah burung berukuran sedang, dengan panjang sekitar 46 cm, dari genus Cacatua . Burung ini hampir semua bulunya berwarna putih. Di kepalanya terdapat jambul besar berwarna putih yang dapat ditegakkan. Bulu-bulu terbang dan ekornya berwarna kuning. Burung betina serupa dengan burung jantan.
+Kakatua putih atau kakatua payung (Cacatua alba) adalah burung berukuran sedang, dengan panjang sekitar 46 cm, dari genus Cacatua. Burung ini hampir semua bulunya berwarna putih. Di kepalanya terdapat jambul besar berwarna putih yang dapat ditegakkan. Bulu-bulu terbang dan ekornya berwarna kuning. Burung betina serupa dengan burung jantan.
 Endemik Indonesia, daerah sebaran kakatua putih adalah di kepulauan Maluku Utara. Jenis ini hanya ditemukan di hutan primer dan sekunder pulau Halmahera, Ternate, Tidore, pulau Kasiruta, Mandiole dan Bacan.
 Hasil kajian Burung Indonesia pada tahun 2008/2009 menunjukkan populasi terbesar jenis ini berada di bagian barat (semenanjung utara dan selatan) Pulau Halmahera. Meskipun demikian, selama 10 tahun populasi tersebut jauh menurun dibandingkan hasil survei yang dilakukan pada tahun 1999.
 Berdasarkan dari hilangnya habitat hutan dan penangkapan liar yang terus berlanjut untuk perdagangan, serta termasuk dalam jenis burung dengan sebaran yang terbatas, kakatua putih dievaluasikan sebagai Rentan di dalam IUCN Red List. Jenis ini didaftarkan dalam CITES Appendix II.

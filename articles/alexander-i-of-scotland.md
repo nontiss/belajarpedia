@@ -1,11 +1,11 @@
 ---
 title: Alexander I of Scotland
 category: 1070s births
-summary: Alexander I (medieval Gaelic: Alaxandair mac Maíl Coluim ; modern Gaelic: Alasdair mac Mhaol Chaluim ; – 23 April 1124), posthumously nicknamed The Fierce , was the King of Alba (Scotland) from 1107 to his death.
-tags: 1070s births, 1124 deaths, house of dunkeld, alexander, scotland
+summary: Alexander I (medieval Gaelic: Alaxandair mac Maíl Coluim; modern Gaelic: Alasdair mac Mhaol Chaluim; – 23 April 1124), posthumously nicknamed The Fierce, was the King of Alba (Scotland) from 1107 to his death.
+tags: 1124 deaths, house of dunkeld, alexander, scotland
 ---
 
-Alexander I (medieval Gaelic: Alaxandair mac Maíl Coluim ; modern Gaelic: Alasdair mac Mhaol Chaluim ; – 23 April 1124), posthumously nicknamed The Fierce , was the King of Alba (Scotland) from 1107 to his death. He was the fifth son of Malcolm III and his second wife, Margaret, sister of Edgar Ætheling, a prince of the pre-conquest English royal house.
+Alexander I (medieval Gaelic: Alaxandair mac Maíl Coluim; modern Gaelic: Alasdair mac Mhaol Chaluim; – 23 April 1124), posthumously nicknamed The Fierce, was the King of Alba (Scotland) from 1107 to his death. He was the fifth son of Malcolm III and his second wife, Margaret, sister of Edgar Ætheling, a prince of the pre-conquest English royal house.
 He succeeded his brother, King Edgar, and his successor was his brother David. He was married to Sybilla of Normandy, an illegitimate daughter of Henry I of England.
 ## Life
 Alexander was the fifth (some sources say fourth) son of Malcolm III and his wife Margaret of Wessex, grandniece of Edward the Confessor. Alexander was named after Pope Alexander II.
@@ -17,7 +17,7 @@ The dispute over the eastern marches does not appear to have caused lasting trou
 William of Malmesbury's account attacks Sybilla, but the evidence argues that Alexander and Sybilla were a devoted but childless couple and Sybilla was of noteworthy piety. Sybilla died in unrecorded circumstances at Eilean nam Ban (Kenmore on Loch Tay) in July 1122 and was buried at Dunfermline Abbey. Alexander did not remarry and Walter Bower wrote that he planned an Augustinian Priory at the Eilean nam Ban dedicated to Sybilla's memory, and he may have taken steps to have her venerated.
 Alexander had at least one illegitimate child, Máel Coluim mac Alaxandair, who was later involved in a revolt against David I in the 1130s. He was imprisoned at Roxburgh for many years afterwards, perhaps until his death sometime after 1157.
 Alexander was, like his brothers Edgar and David, a notably pious king. He was responsible for foundations at Scone and Inchcolm, the latter founded in thanks for his survival of a tempest at sea nearby. He had the two towers built which flanked the great western entrance of Dunfermline Abbey, where his mother was buried.
-His mother's chaplain and hagiographer Thurgot was named Bishop of Saint Andrews (or Cell Rígmonaid ) in 1107, presumably by Alexander's order.
+His mother's chaplain and hagiographer Thurgot was named Bishop of Saint Andrews (or Cell Rígmonaid) in 1107, presumably by Alexander's order.
 For all his religiosity, Alexander was not remembered as a man of peace. John of Fordun says of him:
 He manifested the terrible aspect of his character in his reprisals in the Province of Moray. Andrew of Wyntoun's Orygynale Cronykil of Scotland says that Alexander was holding court at Invergowrie when he was attacked by "men of the Isles". Walter Bower says the attackers were from Moray and Mearns. Alexander pursued them north, to "Stockford" in Ross (near Beauly) where he defeated them. This, says Wyntoun, is why he was named the "Fierce". The dating of this is uncertain, as are his enemies' identities. However, in 1116 the Annals of Ulster report: "Ladhmann son of Domnall, grandson of the king of Scotland, was killed by the men of Moray." The king referred to is Alexander's father, Malcolm III, and Domnall was Alexander's half brother. The Province or Kingdom of Moray was ruled by the family of Macbeth (Mac Bethad mac Findláich) and Lulach (Lulach mac Gille Coemgáin): not overmighty subjects, but a family who had ruled Alba within little more than a lifetime. Who the Mormaer or King was at this time is not known; it may have been Óengus of Moray or his father, whose name is not known. As for the Mearns, the only known Mormaer of Mearns, Máel Petair, had murdered Alexander's half-brother Duncan II (Donnchad mac Maíl Coluim) in 1094.
 Alexander died in April 1124 at his court at Stirling; his brother David, probably the acknowledged heir since the death of Sybilla, succeeded him.

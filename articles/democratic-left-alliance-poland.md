@@ -1,12 +1,12 @@
 ---
 title: Democratic Left Alliance (Poland)
 category: 1999 establishments in Poland
-summary: The Democratic Left Alliance ( ) was a social-democratic political party in Poland. It was formed on 9 July 1991 as an electoral alliance of centre-left parties, and became a single party on 15 April 1999.
-tags: 1999 establishments in poland, 2021 disestablishments in poland, centre-left parties, democratic, alliance
+summary: The Democratic Left Alliance was a social-democratic political party in Poland. It was formed on 9 July 1991 as an electoral alliance of centre-left parties, and became a single party on 15 April 1999.
+tags: 2021 disestablishments in poland, centre-left parties, democratic, alliance
 ---
 
-The Democratic Left Alliance ( ) was a social-democratic political party in Poland. It was formed on 9 July 1991 as an electoral alliance of centre-left parties, and became a single party on 15 April 1999. It was the major coalition party in Poland between 1993 and 1997, and between 2001 and 2005, with four Prime ministers coming from the party: Józef Oleksy, Włodzimierz Cimoszewicz, Leszek Miller and Marek Belka. It then faded into opposition, overshadowed by the rise of Civic Platform and Law and Justice.
-In February 2020, the party initiated a process to merge with the Spring party, choosing the name New Left ( ), and changing to a more modern logo.
+The Democratic Left Alliance was a social-democratic political party in Poland. It was formed on 9 July 1991 as an electoral alliance of centre-left parties, and became a single party on 15 April 1999. It was the major coalition party in Poland between 1993 and 1997, and between 2001 and 2005, with four Prime ministers coming from the party: Józef Oleksy, Włodzimierz Cimoszewicz, Leszek Miller and Marek Belka. It then faded into opposition, overshadowed by the rise of Civic Platform and Law and Justice.
+In February 2020, the party initiated a process to merge with the Spring party, choosing the name New Left, and changing to a more modern logo.
 The party was a member of the Party of European Socialists and Progressive Alliance.
 ## History
 ## Ideology and support patterns
@@ -34,7 +34,7 @@ For the 2019 parliamentary election, SLD formed an alliance with Razem and Wiosn
 ## Voter base
 The SLD is usually seen as the face of the standard Polish left, having achieved notable electoral success during the 90s and benefitting from a strongly organized network of local offices, which span 320 of Poland's 380 administrative counties. For this reason, it was often viewed as the go-to party for left-leaning Poles for the majority of Poland's modern history. The party's monopoly on mainstream left-wing economic ideas in Poland however ended, after the right-wing Law and Justice party adopted many economically interventionist positions, which led a considerable portion of economically left-wing Poles to vote for Law and Justice instead. Political scientist Marcin Ślarzyński wrote that despite being the main left-leaning force in Poland between the 1990s and 2010s, SLD "did not have an economically left-wing, redistributive agenda".
 Besides self-described left-wingers, the party enjoys the support of many members of the country's police and military, but its largest voting bloc resides among former PZPR members, government officials and civil servants during the PPR period, which are seen as the party's core supporters. The loyal support of this voting bloc enabled the SLD to remain the largest party of the Polish left, even throughout the scandals that rocked the party in the early 2000s.
-However, this electoral bloc was seen as unreliable by political observers , as despite the fact that it originally constituted a huge voting bloc, that segment of the population would inevitably shrink as its members steadily age . Following the passage of a "degradation law" by the ruling right-wing PiS party, which cut pensions and disability benefits to thousands of former bureaucrats, however, the party has undergone a revival, as more and more people's primary income came to be threatened by the new government policy. This led many of those affected to support the SLD, thus enlarging and mobilizing the formerly shrinking voting bloc.
+However, this electoral bloc was seen as unreliable by political observers, as despite the fact that it originally constituted a huge voting bloc, that segment of the population would inevitably shrink as its members steadily age. Following the passage of a "degradation law" by the ruling right-wing PiS party, which cut pensions and disability benefits to thousands of former bureaucrats, however, the party has undergone a revival, as more and more people's primary income came to be threatened by the new government policy. This led many of those affected to support the SLD, thus enlarging and mobilizing the formerly shrinking voting bloc.
 The SLD nonetheless made a significant effort to broaden its political appeal by joining forces with two smaller left-wing parties in 2019, creating The Left political alliance, which poses itself as a 'modern' take on leftism.
 ## Election results
 ## Sejm

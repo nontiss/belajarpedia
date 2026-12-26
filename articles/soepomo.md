@@ -1,11 +1,11 @@
 ---
 title: Soepomo
 category: Pahlawan nasional Indonesia
-summary: Soepomo (Ejaan Soewandi: Supomo ; ) adalah seorang politikus dan pengacara Indonesia yang menjabat sebagai Menteri Kehakiman pertama negara itu dari Agustus hingga November 1945 dan lagi dari Desember 1949 hingga 6 September 1950.
-tags: pahlawan nasional indonesia, bpupki, rektor indonesia, soepomo
+summary: Soepomo (Ejaan Soewandi: Supomo) adalah seorang politikus dan pengacara Indonesia yang menjabat sebagai Menteri Kehakiman pertama negara itu dari Agustus hingga November 1945 dan lagi dari Desember 1949 hingga 6 September 1950.
+tags: bpupki, rektor indonesia, soepomo
 ---
 
-Soepomo (Ejaan Soewandi: Supomo ; ) adalah seorang politikus dan pengacara Indonesia yang menjabat sebagai Menteri Kehakiman pertama negara itu dari Agustus hingga November 1945 dan lagi dari Desember 1949 hingga 6 September 1950. Dikenal sebagai bapak konstitusi Indonesia, ia secara anumerta dinyatakan sebagai Pahlawan Nasional Indonesia oleh Presiden Soekarno pada tahun 1965. Soepomo dikenal sebagai perancang Undang-undang Dasar 1945, bersama dengan Muhammad Yamin dan Soekarno.
+Soepomo (Ejaan Soewandi: Supomo) adalah seorang politikus dan pengacara Indonesia yang menjabat sebagai Menteri Kehakiman pertama negara itu dari Agustus hingga November 1945 dan lagi dari Desember 1949 hingga 6 September 1950. Dikenal sebagai bapak konstitusi Indonesia, ia secara anumerta dinyatakan sebagai Pahlawan Nasional Indonesia oleh Presiden Soekarno pada tahun 1965. Soepomo dikenal sebagai perancang Undang-undang Dasar 1945, bersama dengan Muhammad Yamin dan Soekarno.
 ## Riwayat Hidup
 ## Kehidupan awal dan pendidikan
 Soepomo dilahirkan pada 22 Januari 1903, di Sukoharjo, Hindia Belanda (sekarang Indonesia). Ia berasal dari keluarga priyayi; kakek dari pihak ibu dan ayah keduanya adalah pejabat tinggi pemerintah. Ia memulai pendidikannya pada tahun 1917, ketika ia terdaftar di Europeesche Lagere School (ELS) di Boyolali. Ia lulus pada tahun 1920, dan melanjutkan studinya ke Meer Uitgebreid Lager Onderwijs (MULO) di Surakarta. Pada tahun 1923, ia pindah ke Batavia (sekarang Jakarta) dan bersekolah di Bataviasche Rechtsschool. Setelah lulus dari sana, ia bekerja di sebuah pengadilan negeri di Surakarta, sebelum berangkat ke Belanda untuk melanjutkan pendidikan. Di Belanda, ia mendaftar di Universitas Leiden, dan belajar hukum di bawah Cornelis van Vollenhoven.

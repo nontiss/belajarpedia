@@ -1,14 +1,14 @@
 ---
 title: Pengalih jaringan
 category: Perangkat keras jaringan
-summary: Pengalih jaringan ( ) adalah sebuah alat dalam sistem jaringan yang menghubungkan perangkat dalam banyak jaringan dengan pengalihan berdasarkan alamat MAC perangkat tersebut.
-tags: perangkat keras jaringan, eternet, pengalih, jaringan
+summary: Pengalih jaringan adalah sebuah alat dalam sistem jaringan yang menghubungkan perangkat dalam banyak jaringan dengan pengalihan berdasarkan alamat MAC perangkat tersebut.
+tags: eternet, pengalih, jaringan
 ---
 
-Pengalih jaringan ( ) adalah sebuah alat dalam sistem jaringan yang menghubungkan perangkat dalam banyak jaringan dengan pengalihan berdasarkan alamat MAC perangkat tersebut.
+Pengalih jaringan adalah sebuah alat dalam sistem jaringan yang menghubungkan perangkat dalam banyak jaringan dengan pengalihan berdasarkan alamat MAC perangkat tersebut.
 Pengalih jaringan dapat digunakan sebagai penghubung komputer atau perute pada satu area yang terbatas, pengalih juga bekerja pada lapisan taut data. Cara kerja pengalih hampir sama seperti jembatan, tetapi pengalih memiliki sejumlah port sehingga sering dinamakan jembatan pancaporta.
 ## Jenis pengalih
-Ada beberapa jenis pengalih yang beredar di pasaran, yang bekerja di Layer 2 dan Layer 3 pada lapisan OSI .
+Ada beberapa jenis pengalih yang beredar di pasaran, yang bekerja di Layer 2 dan Layer 3 pada lapisan OSI.
 ## ATM switch
 Asynchronous Transfer Mode adalah mode transfer yang disusun dalam bentuk sel-sel. Maksud asinkronus adalah pengulangan sel yang mengandung informasi dari pengguna tidak perlu periodik.
 ## ISDN switch
@@ -20,6 +20,6 @@ Sebuah switch Ethernet adalah LAN interkoneksi perangkat yang beroperasi pada la
 LAN modern semakin diganti media bersama media diaktifkan, dengan menginstal switch Ethernet dan jembatan di tempat hub dan repeater. Partisi logis ini lalu lintas ke perjalanan hanya selama segmen jaringan di jalur antara sumber dan tujuan. Hal ini mengurangi bandwidth yang terbuang dari hasil dari mengirim paket ke bagian jaringan yang tidak perlu menerima data.
 Ada juga manfaat dari pengamanan ditingkatkan (pengguna kurang mampu tap-in ke's data pengguna lain), manajemen yang lebih baik (kemampuan untuk mengontrol siapa yang menerima informasi apa (yaitu Virtual LAN) dan untuk membatasi dampak dari masalah jaringan), dan kemampuan untuk mengoperasikan beberapa link di full duplex (duplex lebih dari setengah diperlukan untuk mengakses bersama-sama)
 ## Port uplink
-Port uplink adalah sebuah port dalam sebuah hub atau switch yang dapat digunakan untuk menghubungkan hub / switch tersebut dengan hub lainnya di dalam sebuah jaringan berbasis teknologi Ethernet. Dengan menggunakan uplink port , hub-hub pun dapat disusun secara bertumpuk untuk membentuk jaringan yang lebih besar dengan menggunakan kabel Unshielded Twisted Pair yang murah. Jika memang hub yang digunakan tidak memiliki port uplink , maka kita dapat menggunakan kabel UTP yang disusun secara crossover .
+Port uplink adalah sebuah port dalam sebuah hub atau switch yang dapat digunakan untuk menghubungkan hub / switch tersebut dengan hub lainnya di dalam sebuah jaringan berbasis teknologi Ethernet. Dengan menggunakan uplink port, hub-hub pun dapat disusun secara bertumpuk untuk membentuk jaringan yang lebih besar dengan menggunakan kabel Unshielded Twisted Pair yang murah. Jika memang hub yang digunakan tidak memiliki port uplink, maka kita dapat menggunakan kabel UTP yang disusun secara crossover.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pengalih_jaringan

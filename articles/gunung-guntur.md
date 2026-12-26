@@ -1,11 +1,11 @@
 ---
 title: Gunung Guntur
 category: Gunung berapi di Jawa Barat
-summary: Gunung Guntur (Aksara Sunda Baku: ) adalah gunung berapi kerucut aktif yang terdapat di Kelurahan Pananjung dan Desa Pasawahan, Tarogong Kaler, Kabupaten Garut, Jawa Barat, dan memiliki ketinggian 2.249 meter dpl.
-tags: gunung berapi di jawa barat, das citanduy, das ciwulan, gunung, guntur
+summary: Gunung Guntur (Aksara Sunda Baku) adalah gunung berapi kerucut aktif yang terdapat di Kelurahan Pananjung dan Desa Pasawahan, Tarogong Kaler, Kabupaten Garut, Jawa Barat, dan memiliki ketinggian 2.249 meter dpl.
+tags: das citanduy, das ciwulan, gunung, guntur
 ---
 
-Gunung Guntur (Aksara Sunda Baku: ) adalah gunung berapi kerucut aktif yang terdapat di Kelurahan Pananjung dan Desa Pasawahan, Tarogong Kaler, Kabupaten Garut, Jawa Barat, dan memiliki ketinggian 2.249 meter dpl.
+Gunung Guntur (Aksara Sunda Baku) adalah gunung berapi kerucut aktif yang terdapat di Kelurahan Pananjung dan Desa Pasawahan, Tarogong Kaler, Kabupaten Garut, Jawa Barat, dan memiliki ketinggian 2.249 meter dpl.
 Gunung Guntur berdekatan dengan gunung-gunung lainya yang mengelilingi kota Garut. Di sebelah selatan Gunung Guntur, ada Gunung Putri yang berhadapan dengan Gunung Cikuray dan Gunung Papandayan, kemudian di sebelah barat ada Gunung Masigit, Gunung Parupuyan, dan gunung lainnya. Di sekitar kaki Gunung Guntur tepatnya di daerah Kecamatan Tarogong Kaler ada banyak hotel dan penginapan dengan dilengkapi fasilitas pemandian air panas yang sumber air panasnya didapatkan dari Gunung Guntur.
 ## Letusan
 Gunung Guntur pernah menjadi gunung berapi paling aktif di Pulau Jawa pada dekade 1800-an. Namun, sejak itu aktivitasnya kembali menurun. Bataviasche Courant pada 7 November 1818 melaporan peristiwa letusan yang terjadi pada 21 Oktober 1818. Letusan tersebut diperkirakan terjadi pada malam hari antara pukul 22.00 dan 23.00. Sebwlumnya, Thomas Horsfield menulis, "Pada malam hari antara tanggal 6 dan 7 April 1803, dan selama beberapa jam di hari akhir, semacam benda halus, hitam, seperti pasir di Kota, dan di sekitar Batavia, jatuh sangat lambat dari udara". Pada tahun-tahun berikutnya, Gunung Guntur meletus beberapa kali. Bataviasche Courant melaporkan kembali peristiwa letusan Gunung Guntur yang terjadi pada 14 Juni 1825 dengan kerusakan yang ditimbulkan cukup besar. Javasche Courant pada 4 Desember 1841 melaporkan bahwa Gunung Guntur kembali meletus pada 14 November pada tahun yang sama. Letusan juga kembali terjadi pada 4 Januari dan 26 November 1843.

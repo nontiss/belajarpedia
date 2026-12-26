@@ -2,7 +2,7 @@
 title: Tendangan Si Madun Returns
 category: Sinetron MNCTV
 summary: Tendangan Si Madun Returns adalah serial televisi Indonesia produksi MD Entertainment yang ditayangkan perdana 9 Januari 2014 pukul 17:00 WIB di MNCTV.
-tags: sinetron mnctv, seri md entertainment, sinetron indonesia tahun 2014, tendangan, madun
+tags: seri md entertainment, sinetron indonesia tahun 2014, tendangan, madun
 ---
 
 Tendangan Si Madun Returns adalah serial televisi Indonesia produksi MD Entertainment yang ditayangkan perdana 9 Januari 2014 pukul 17:00 WIB di MNCTV. Serial ini disutradarai oleh Ahmad Yusuf dan dibintangi oleh Yusuf Mahardika, Marsha Aruan, dan Richard Ivander.

@@ -1,11 +1,11 @@
 ---
 title: Partai Kebangkitan Bangsa
 category: Partai Kebangkitan Bangsa
-summary: Partai Kebangkitan Bangsa ( PKB ), adalah sebuah partai politik di Indonesia berideologi Islamisme dengan pendekatan moderat yang berarti partai muslim tetapi tidak Islamis.
-tags: partai kebangkitan bangsa, partai politik di indonesia, partai islam, partai, kebangkitan
+summary: Partai Kebangkitan Bangsa (PKB), adalah sebuah partai politik di Indonesia berideologi Islamisme dengan pendekatan moderat yang berarti partai muslim tetapi tidak Islamis.
+tags: partai politik di indonesia, partai islam, partai, kebangkitan
 ---
 
-Partai Kebangkitan Bangsa ( PKB ), adalah sebuah partai politik di Indonesia berideologi Islamisme dengan pendekatan moderat yang berarti partai muslim tetapi tidak Islamis.
+Partai Kebangkitan Bangsa (PKB), adalah sebuah partai politik di Indonesia berideologi Islamisme dengan pendekatan moderat yang berarti partai muslim tetapi tidak Islamis.
 ## Sejarah
 ## Pembentukan partai
 Pembentukan Partai Kebangkitan Bangsa berawal pada pertemuan para kiai Nahdlatul Ulama di Pondok Pesantren Langitan, Tuban, Jawa Timur yang diasuh oleh Kiai Haji Abdullah Faqih. Dalam pertemuan pada Mei 1998 membicarakan mengenai situasi terakhir negeri dan perlu adanya perubahan besar untuk menyelamatkan bangsa dari kehancuran. Mereka mengembangkan pernyataan resmi, yang dikirim oleh Kyai Muchid Muzadi dari Jember dan Gus Yusuf Muhammad untuk disampaikan kepada Presiden Soeharto. Namun sebelum mereka sempat menyampaikan pernyataan tersebut, Soeharto mengundurkan diri pada 21 Mei 1998.

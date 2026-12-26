@@ -2,7 +2,7 @@
 title: Ekonomi
 category: Ekonomi
 summary: Ekonomi atau perekonomian adalah suatu bidang yang mencakup produksi, distribusi, dan perdagangan, serta konsumsi atas barang dan jasa.
-tags: ekonomi, artikel topik utama, 1000 artikel penting wikipedia
+tags: artikel topik utama
 ---
 
 Ekonomi atau perekonomian adalah suatu bidang yang mencakup produksi, distribusi, dan perdagangan, serta konsumsi atas barang dan jasa. Secara umum, perekonomian didefinisikan sebagai ranah sosial yang menekankan praktik, wacana, dan ekspresi material yang berkaitan dengan produksi, penggunaan, serta pengelolaan sumber daya.

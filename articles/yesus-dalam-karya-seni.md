@@ -2,7 +2,7 @@
 title: Yesus dalam karya seni
 category: Yesus
 summary: Kehidupan dan pelayanan Yesus telah menjadi inspirasi bagi banyak orang yang mendorongnya untuk mengungkapkannya dalam berbagai bentuk seni. Karya seni yang mula-mula berkembang di lingkungan Gereja adalah pembuatan ikon orang-orang suci.
-tags: yesus, dalam, karya
+tags: dalam, karya
 ---
 
 Kehidupan dan pelayanan Yesus telah menjadi inspirasi bagi banyak orang yang mendorongnya untuk mengungkapkannya dalam berbagai bentuk seni. Karya seni yang mula-mula berkembang di lingkungan Gereja adalah pembuatan ikon orang-orang suci. Seni ikon ini berkembang sampai sekarang, khususnya di kalangan Gereja Ortodoks.

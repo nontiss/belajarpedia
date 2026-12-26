@@ -2,7 +2,7 @@
 title: Kumbakarna
 category: Tokoh Ramayana
 summary: Dalam wiracarita Ramayana, Kumbakarna adalah saudara kandung Rahwana, raja raksasa dari Alengka.
-tags: tokoh ramayana, kumbakarna
+tags: kumbakarna
 ---
 
 Dalam wiracarita Ramayana, Kumbakarna adalah saudara kandung Rahwana, raja raksasa dari Alengka. Menurut cerita, Kumbakarna merupakan seorang raksasa yang sangat tinggi dan berwajah mengerikan, tetapi bersifat perwira dan sering menyadarkan perbuatan kakaknya yang salah. Ia memiliki suatu kelemahan, yaitu tidur selama enam bulan, dan selama ia menjalani masa tidur, ia tidak mampu mengerahkan seluruh kekuatannya. Pada saat kerajaan kakaknya diserbu oleh Rama beserta pasukan wanara, ia dibangunkan dari tidurnya dan berhasil membantai lebih dari 8000 pasukan kera.

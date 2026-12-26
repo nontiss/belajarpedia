@@ -2,7 +2,7 @@
 title: Revolusi Rusia
 category: Revolusi Rusia
 summary: Revolusi Rusia pada 1917 adalah sebuah gerakan politik di Rusia yang memuncak pada tahun 1917 dengan penggulingan pemerintahan provinsi yang telah mengganti sistem Tsar Rusia, dan menuju ke pendirian Uni Soviet, yang berakhir sampai keruntu
-tags: revolusi rusia, konflik dalam tahun 1917, pertempuran menurut negara, revolusi, rusia
+tags: konflik dalam tahun 1917, pertempuran menurut negara, revolusi, rusia
 ---
 
 Revolusi Rusia pada 1917 adalah sebuah gerakan politik di Rusia yang memuncak pada tahun 1917 dengan penggulingan pemerintahan provinsi yang telah mengganti sistem Tsar Rusia, dan menuju ke pendirian Uni Soviet, yang berakhir sampai keruntuhannya pada 1991.

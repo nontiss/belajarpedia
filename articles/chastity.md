@@ -1,14 +1,14 @@
 ---
 title: Chastity
 category: Fruit of the Holy Spirit
-summary: Chastity , also known as purity , is a virtue related to temperance. Someone who is chaste refrains from sexual activity that is considered immoral or from any sexual activity, according to their state of life.
-tags: fruit of the holy spirit, seven virtues, sexual abstinence, chastity
+summary: Chastity, also known as purity, is a virtue related to temperance. Someone who is chaste refrains from sexual activity that is considered immoral or from any sexual activity, according to their state of life.
+tags: seven virtues, sexual abstinence, chastity
 ---
 
-Chastity , also known as purity , is a virtue related to temperance. Someone who is chaste refrains from sexual activity that is considered immoral or from any sexual activity, according to their state of life. In some contexts, for example when making a vow of chastity, chastity means celibacy.
+Chastity, also known as purity, is a virtue related to temperance. Someone who is chaste refrains from sexual activity that is considered immoral or from any sexual activity, according to their state of life. In some contexts, for example when making a vow of chastity, chastity means celibacy.
 ## Etymology
 The words chaste and chastity stem from the Latin adjective ("cut off", "separated", "pure"). The words entered the English language around the middle of the 13th century. Chaste meant "virtuous", "pure from unlawful sexual intercourse" or (from the early 14th century on) as a noun, a virgin, while chastity meant "(sexual) purity".
-Thomas Aquinas links (chastity) to the Latin verb ("chastise, reprimand, correct"), with a reference to Aristotle's Nicomachean Ethics : "Chastity takes its name from the fact that reason 'chastises' concupiscence, which, like a child, needs curbing, as the Philosopher states".
+Thomas Aquinas links (chastity) to the Latin verb ("chastise, reprimand, correct"), with a reference to Aristotle's Nicomachean Ethics: "Chastity takes its name from the fact that reason 'chastises' concupiscence, which, like a child, needs curbing, as the Philosopher states".
 ## In Abrahamic religions
 For many Orthodox Jews, Christians, Muslims, and Bahá’í - people should restrict their acts of a sexual nature to the context of marriage. For unmarried people, chastity is equivalent to sexual abstinence. Sexual acts outside of or apart from marriage, such as adultery, fornication, masturbation, and prostitution, are considered immoral due to lust.
 ## Christianity
@@ -24,7 +24,7 @@ Eastern Catholic priests are permitted to marry, provided they do so before ordi
 Vows of chastity can be taken either as part of an organised religious life (such as Roman Catholic Beguines and Beghards in the past) or on an individual basis: as a voluntary act of devotion, or as part of an ascetic lifestyle (often devoted to contemplation), or both. Some Protestant religious communities, such as the Bruderhof, take vows of chastity as part of the church membership process.
 ## Teaching by denomination
 ## Catholicism
-Chastity is a central and pivotal concept in Roman Catholic praxis. Roman Catholic teaching regards chastity as essential in maintaining and cultivating the unity of body with spirit and thus the integrity of the human being. It is also fundamental to the practise of the Catholic life because it involves an apprenticeship in self-mastery . By attaining mastery over one's passions, reason, will, and desire can harmoniously work together to do what is good.
+Chastity is a central and pivotal concept in Roman Catholic praxis. Roman Catholic teaching regards chastity as essential in maintaining and cultivating the unity of body with spirit and thus the integrity of the human being. It is also fundamental to the practise of the Catholic life because it involves an apprenticeship in self-mastery. By attaining mastery over one's passions, reason, will, and desire can harmoniously work together to do what is good.
 ## Lutheranism
 The theology of the body of the Lutheran churches emphasizes the role of the Holy Spirit, who sanctified the bodies of Christians to be God's temple.
 Many Lutheran monks (e.g. Östanbäck Monastery) and Lutheran nuns (e.g. Daughters of Mary) practice celibacy, though in some Lutheran religious orders it is not compulsory.
@@ -32,7 +32,7 @@ Many Lutheran monks (e.g. Östanbäck Monastery) and Lutheran nuns (e.g. Daughte
 In the Church of Jesus Christ of Latter-day Saints (LDS Church) chastity is very important:
 Physical intimacy between husband and wife is a beautiful and sacred part of God's plan for His children. It is an expression of love within marriage and allows husband and wife to participate in the creation of life. God has commanded that this sacred power be expressed only between a man and a woman who are legally married. The law of chastity applies to both men and women. It includes strict abstinence from sexual relations before marriage and complete fidelity and loyalty to one's spouse after marriage.
 The law of chastity requires that sexual relations be reserved for marriage between a man and a woman.
-In addition to reserving sexual intimacy for marriage, we obey the law of chastity by controlling our thoughts, words, and actions. Jesus Christ taught, "Ye have heard that it was said by them of old time, Thou shalt not commit adultery: but I say unto you, That whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart" ( )."
+In addition to reserving sexual intimacy for marriage, we obey the law of chastity by controlling our thoughts, words, and actions. Jesus Christ taught, "Ye have heard that it was said by them of old time, Thou shalt not commit adultery: but I say unto you, That whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart"."
 Teachings of the LDS Church also include that sexual expression within marriage is an important dimension of spousal bonding apart from, but not necessarily avoiding, its procreative result.
 ## Islam
 ## Quran
@@ -48,9 +48,9 @@ Chastity is an attitude and a way of life. In Islam it is both a personal and a 
 Chastity is highly prized in the Baháʼí Faith. Similar to other Abrahamic religions, Baháʼí teachings call for the restriction of sexual activity to that between a wife and husband in Baháʼí marriage, and discourage members from using pornography or engaging in sexually explicit recreational activities. The concept of chastity is extended to include avoidance of alcohol and mind-altering drugs, profanity, and gaudy or immodest attire.
 ## In Eastern religions
 ## Hinduism
-Hinduism's view on premarital sex is rooted in its concept of , or the stages of life. The first of these stages, known as , roughly translates as chastity. Celibacy and chastity are considered the appropriate behavior for both male and female students during this stage, which precedes the stage of the married householder ( ). and Hindu monks, or , are also celibate as part of their ascetic discipline.
+Hinduism's view on premarital sex is rooted in its concept of, or the stages of life. The first of these stages, known as, roughly translates as chastity. Celibacy and chastity are considered the appropriate behavior for both male and female students during this stage, which precedes the stage of the married householder. and Hindu monks, or, are also celibate as part of their ascetic discipline.
 ## Sikhism
-In Sikhism, premarital or extramarital sex is strictly forbidden. However, it is encouraged to marry and live as a family unit to provide and nurture children for the perpetual benefit of creation (as opposed to , or living as a monk, which was, and remains, a common spiritual practice in India). A Sikh is encouraged not to live as a recluse, beggar, monk, nun, celibate, or in any similar vein.
+In Sikhism, premarital or extramarital sex is strictly forbidden. However, it is encouraged to marry and live as a family unit to provide and nurture children for the perpetual benefit of creation (as opposed to, or living as a monk, which was, and remains, a common spiritual practice in India). A Sikh is encouraged not to live as a recluse, beggar, monk, nun, celibate, or in any similar vein.
 ## Jainism
 The Jain ethical code contains the vow of (meaning "pure conduct"), which prescribes the expectations for Jains concerning sexual activity. is one of the five major and minor vows of Jainism, prescribing slightly different expectations for ascetics and laypeople, respectively.
 Complete celibacy is expected only of Jain ascetics (who are also referred to as monks and nuns). For laypeople, chastity is expected, with extramarital sex and adultery being prohibited.

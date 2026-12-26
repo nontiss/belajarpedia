@@ -1,11 +1,11 @@
 ---
 title: Taman Sriwedari
 category: Taman di Kota Surakarta
-summary: Taman Sriwedari ( ) adalah sebuah kompleks taman yang terletak di Kecamatan Laweyan, Kota Surakarta. Sejak era Pakubuwana X, Taman Sriwedari menjadi tempat diselenggarakannya tradisi hiburan Malam Selikuran .
-tags: taman di kota surakarta, taman, sriwedari
+summary: Taman Sriwedari adalah sebuah kompleks taman yang terletak di Kecamatan Laweyan, Kota Surakarta. Sejak era Pakubuwana X, Taman Sriwedari menjadi tempat diselenggarakannya tradisi hiburan Malam Selikuran.
+tags: taman, sriwedari
 ---
 
-Taman Sriwedari ( ) adalah sebuah kompleks taman yang terletak di Kecamatan Laweyan, Kota Surakarta. Sejak era Pakubuwana X, Taman Sriwedari menjadi tempat diselenggarakannya tradisi hiburan Malam Selikuran . Sriwedari juga pernah menjadi lokasi penyelenggaraan PON I pada tahun 1948. Saat ini kepemilikan Taman Sriwedari menjadi sengketa antara Pemerintah Kota Surakarta dengan ahli waris keluarga KRMH Wirjodiningrat.
+Taman Sriwedari adalah sebuah kompleks taman yang terletak di Kecamatan Laweyan, Kota Surakarta. Sejak era Pakubuwana X, Taman Sriwedari menjadi tempat diselenggarakannya tradisi hiburan Malam Selikuran. Sriwedari juga pernah menjadi lokasi penyelenggaraan PON I pada tahun 1948. Saat ini kepemilikan Taman Sriwedari menjadi sengketa antara Pemerintah Kota Surakarta dengan ahli waris keluarga KRMH Wirjodiningrat.
 ## Sejarah
 Taman Sriwedari dan Segaran dibangun oleh Pakubuwana X yang merupakan adik ipar KRMT Wirjodiningrat.
 Almarhum KRMT Wirjodiningrat pada 13 Juli 1877 membeli tanah seluas +/- 99.889 M2 dari Tuan Johanes Booslar dan bukti kepemilikanya adalah Eigendom No:295 yakni eigendom adalah hak milik mutlak. Pembelian tanah tersebut dilakukan dengan Akta Jual Beli No:10 tanggal 13 Juli 1877 dibuat Pieter Jacobus Notaris Surakarta, kemudian dibalik nama dengan akte Assisten Residentie van Surakarta No:59 tgl 5 Desember 1877. Akte Jual Beli dibuat Notaris Pieter Jacobus, lalu dikuatkan Putusan MA No:3000-K/Sip/1981 dan No:3249-K/Pdt/2012. Tanah/bangunan tersebut dipinjam Keraton Solo, lalu disewa Pemkot Solo dan sebagian dari tanah tersebut yakni seluas 3.5 ha diterbitkan SHGB. Namun ketika HGB akan diperpanjang tidak dikabulkan oleh BPN. Selanjutnya ahli waris minta kepada Pemkot agar tanah tersebut dikembalikan tetapi tidak direspons Pemkot Surakarta.

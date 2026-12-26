@@ -2,13 +2,13 @@
 title: Kabupaten Sanggau
 category: Kabupaten Sanggau
 summary: Kabupaten Sanggau adalah salah satu Daerah Tingkat II di Provinsi Kalimantan Barat Indonesia. Ibu kotanya adalah Kapuas. Pada pertengahan tahun 2024, jumlah penduduk Kabupaten Sanggau sebanyak 497.023 jiwa.
-tags: kabupaten sanggau, kabupaten di kalimantan barat, kabupaten, sanggau
+tags: kabupaten di kalimantan barat, kabupaten, sanggau
 ---
 
 Kabupaten Sanggau adalah salah satu Daerah Tingkat II di Provinsi Kalimantan Barat Indonesia. Ibu kotanya adalah Kapuas. Pada pertengahan tahun 2024, jumlah penduduk Kabupaten Sanggau sebanyak 497.023 jiwa.
 Kabupaten Sanggau terletak di tengah-tengah dan berada di bagian utara Provinsi Kalimantan Barat, dengan luas daerah 12.857,70 km2 dan kepadatan penduduk 29 jiwa per km2. Letak geografis Kabupaten Sanggau berada di antara 1° 10" LU dan 0° 35" LS serta di antara 109° 45", 111° 11" BT.
 ## Sejarah
-Pada kontrak 1756, Sultan Tamjidullah I dari Banjarmasin dengan VOC-Belanda mendaftarkan Sanggau dalam wilayah pengaruh Kesultanan Banjarmasin. Menurut Staatsblad van Nederlandisch Indië tahun 1849, wilayah ini termasuk dalam wester-afdeeling berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie , pada 27 Agustus 1849, No. 8.
+Pada kontrak 1756, Sultan Tamjidullah I dari Banjarmasin dengan VOC-Belanda mendaftarkan Sanggau dalam wilayah pengaruh Kesultanan Banjarmasin. Menurut Staatsblad van Nederlandisch Indië tahun 1849, wilayah ini termasuk dalam wester-afdeeling berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie, pada 27 Agustus 1849, No. 8.
 ## Geografis
 ## Batas Wilayah
 Kabupaten Sanggau memiliki batas-batas wilayah sebagai berikut:
@@ -45,7 +45,7 @@ Jumlah penduduk di Kabupaten Sanggau pada 2010 tercatat sebanyak 407.989 jiwa te
 dan 196.685 Perempuan dengan laju Pertumbuhan sebesar 1,63 % per tahun. Jumlah penduduk terbesar terdapat di Kecamatan Kapuas dengan jumlah penduduk sebanyak 78.702 jiwa sedangkan jumlah penduduk yang terkecil terdapat di Kecamatan Noyan dengan jumlah penduduk sebanyak 9.872 jiwa.
 Jumlah Penduduk Berdasarkan Administrasi Kependudukan Menurut Jenis Kelamin dan Sex Rasio Kab. Sanggau
 ## Kepadatan penduduk
-Kepadatan penduduk Kabupaten Sanggau rata-rata 32 jiwa per km 2 , dengan jumlah kepadatan penduduk terbesar adalah Kecamatan Kapuas yakni 57 jiwa per km 2 dan paling jarang penduduknya adalah kecamatan Toba sebesar 11 jiwa per km 2 . Masalah pokok dalam bidang kependudukan antara lain adalah jumlah penduduk yang besar, tingkat pertumbuhan penduduk yang tinggi, penyebaran penduduk yang belum merata, komposisi penduduk yang tidak seimbang serta arus urbanisasi dari desa ke kota.
+Kepadatan penduduk Kabupaten Sanggau rata-rata 32 jiwa per km 2, dengan jumlah kepadatan penduduk terbesar adalah Kecamatan Kapuas yakni 57 jiwa per km 2 dan paling jarang penduduknya adalah kecamatan Toba sebesar 11 jiwa per km 2. Masalah pokok dalam bidang kependudukan antara lain adalah jumlah penduduk yang besar, tingkat pertumbuhan penduduk yang tinggi, penyebaran penduduk yang belum merata, komposisi penduduk yang tidak seimbang serta arus urbanisasi dari desa ke kota.
 ## Agama
 Pada 2010, Badan Pusat Statistik mencatat bahwa terdapat 200.798 umat Katolik (49.16%), 135.394 Muslim (33.15%), 65.105 adalah umat Protestan (15.94%), 3.168 adalah umat Buddha (0.78%), 479 adalah umat Konghucu (0.12%), 167 adalah umat Hindu (0.04%) dan selebihnya memilih lainnya dan tidak menjawab.
 ## Pariwisata
@@ -67,15 +67,15 @@ Jembatan Tayan yang terletak di Kabupaten Sanggau terbagi menjadi dua bagian. Pa
 ## Riam Odong
 Riam Odong merupakan salah satu objek wisata air terjun yang terletak di Dusun Engkolai, Kecamatan Jangkang, Kabupaten Sanggau.
 ## Kuliner Tradisional
-- Sungkui , merupakan kuliner khas masyarakat Melayu Sanggau dan menjadi identitas utama Sanggau yang pembuatannya menggunakan beras yang dibungkus dengan daun dan dimasak secara khas. Sungkui biasanya disajikan dengan Opor ayam dan sambal nenas. Penganan tradisional ini biasa disajikan saat hari raya idulfitri dan pada acara adat Melayu lainnya.
+- Sungkui, merupakan kuliner khas masyarakat Melayu Sanggau dan menjadi identitas utama Sanggau yang pembuatannya menggunakan beras yang dibungkus dengan daun dan dimasak secara khas. Sungkui biasanya disajikan dengan Opor ayam dan sambal nenas. Penganan tradisional ini biasa disajikan saat hari raya idulfitri dan pada acara adat Melayu lainnya.
 - Ajan merupakan kuliner tradisional yang terbuat dari beras ketan dimasak dalam seruas bambu. Ajan pada dasarnya merupakan makanan khas Melayu tetapi lambat lain diserap oleh masyarakat lainnya. Makanan ini biasanya disajikan saat hari raya idulfitri dan pesta Gawai.
-- Boramp '/beram ) minuman tradisional masyarakat Dayak yang terbuat dari beras ketan yang difermentasi sampai menjadi air. Beram merupakan minuman yang mengandung alkohol.
+- Boramp '/beram minuman tradisional masyarakat Dayak yang terbuat dari beras ketan yang difermentasi sampai menjadi air. Beram merupakan minuman yang mengandung alkohol.
 - Pansuh (bahasa Melayu Sanggau)/ Ponsouh (bahasa Dayak Bokidoh) merupakan masakan tradisional asli Sanggau yang biasanya terbuat dari daging ayam, ikan, dll yang dimasak di dalam seruas bambu.
 - Tempoyak atau disebut juga tempuyak/empuyak (bahasa Melayu Sanggau)/ tompek (bahasa Dayak Jangkang) merupakan penganan tradisional yang berbahan dasar durian yang di fermentasi.
 - Jorok (Bahasa Melayu Sanggau), yaitu sayur-sayuran yang difermentasi sehingga menghasilkan cita rasa keasaman. Umumnya sayuran yang difermentasi yaitu daun ubi dan sawi.
 - Rusip olahan fermentasi ikan oleh masyarakat Melayu Sanggau
 - Lempok durian, merupakan panganan dodol khas Melayu Sanggau yang berbahan dasar durian. Biasanya mudah di jumpai saat musim durian.
-- Keturi piring , olahan khas ikan Keturi yang dijemur melingkar mengikuti piring khas masyarakat Melayu Sanggau khususnya Balai Sebut.
+- Keturi piring, olahan khas ikan Keturi yang dijemur melingkar mengikuti piring khas masyarakat Melayu Sanggau khususnya Balai Sebut.
 - Ikan Salai, merupakan ikan yang diawetkan menggunakan asap. Umumnya dibuat oleh masyarakat Balai sebut, Kec. Jangkang
 - Pekasam/Jikot (bahasa Dayak pandu), yaitu daging yang difermentasi sehingga menghasilkan citarasa keasaman biasanya dibuat dari bahan daging ikan.
 ## Ekonomi

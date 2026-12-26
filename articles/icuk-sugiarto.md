@@ -1,11 +1,11 @@
 ---
 title: Icuk Sugiarto
 category: Pemain bulu tangkis putra Indonesia
-summary: Icuk Sugiarto ( ) adalah juara dunia bulu tangkis tahun 1983, yang juga adalah legenda tunggal putra bulu tangkis Indonesia bersama Liem Swie King, Lius Pongoh, Hastomo Arbi, Kartono, dll serta pahlawan bulu tangkis Indonesia pada era 1980-
-tags: pemain bulu tangkis putra indonesia, atlet juara dunia indonesia, tokoh jawa, sugiarto
+summary: Icuk Sugiarto adalah juara dunia bulu tangkis tahun 1983, yang juga adalah legenda tunggal putra bulu tangkis Indonesia bersama Liem Swie King, Lius Pongoh, Hastomo Arbi, Kartono, dll serta pahlawan bulu tangkis Indonesia pada era 1980-
+tags: atlet juara dunia indonesia, tokoh jawa, sugiarto
 ---
 
-Icuk Sugiarto ( ) adalah juara dunia bulu tangkis tahun 1983, yang juga adalah legenda tunggal putra bulu tangkis Indonesia bersama Liem Swie King, Lius Pongoh, Hastomo Arbi, Kartono, dll serta pahlawan bulu tangkis Indonesia pada era 1980-an bersama pemain-pemain bulu tangkis Indonesia yang lainnya. Ia pernah menjadi salah satu staf ahli Menpora pada era SBY-JK (Menpora Adhyaksa Dault).
+Icuk Sugiarto adalah juara dunia bulu tangkis tahun 1983, yang juga adalah legenda tunggal putra bulu tangkis Indonesia bersama Liem Swie King, Lius Pongoh, Hastomo Arbi, Kartono, dll serta pahlawan bulu tangkis Indonesia pada era 1980-an bersama pemain-pemain bulu tangkis Indonesia yang lainnya. Ia pernah menjadi salah satu staf ahli Menpora pada era SBY-JK (Menpora Adhyaksa Dault).
 Icuk dikenal sebagai atlet bulu tangkis yang kerap menjuarai pertandingan baik di dalam maupun luar negeri. Kiprahnya dalam dunia bulu tangkis memuncak pada saat dia memenangkan kejuaraan bulu tangkis tingkat dunia yang telah memberikannya gelar Juara Dunia pada tahun 1983. Teknik-teknik tajam yang dahulu digunakannya pada setiap pertandingan seakan melegenda. Bahkan hingga kini, di usianya yang ke 46, ia masih belum kehilangan kelihaiannya dalam bemain bulu tangkis. Hal ini dibuktikan dengan kepiawaiannya melatih anak didiknya di klub PB Pelita Bakrie.
 Suami dari Hj. Nina Yaroh dan ayah dari Natassia Octaviani Sugiarto, Tommy Sugiarto, dan Jauza Fadhilla Sugiarto ini seakan tak dapat dipisahkan dari bulu tangkis. Kendati kariernya menjadi atlet bulu tangkis telah selesai, tetapi dia tetap berjuang dengan segala cara untuk meningkatkan permainan atlet-atlet bulu tangkis Indonesia agar selalu dapat menorehkan prestasi tertinggi pada setiap pertandingannya.
 ## Karier

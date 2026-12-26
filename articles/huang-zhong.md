@@ -1,11 +1,11 @@
 ---
 title: Huang Zhong
 category: Marga Huang
-summary: Huang Zhong (Hanzi: 黃忠; ? – 220 M ) nama kehormatan Hansheng adalah seorang jenderal terkenal pada masa akhir Dinasti Han Timur dan periode Tiga Kerajaan di Tiongkok.
-tags: marga huang, tokoh militer tiongkok, tokoh dinasti han, huang, zhong
+summary: Huang Zhong (Hanzi: 黃忠;? – 220 M) nama kehormatan Hansheng adalah seorang jenderal terkenal pada masa akhir Dinasti Han Timur dan periode Tiga Kerajaan di Tiongkok.
+tags: tokoh militer tiongkok, tokoh dinasti han, huang, zhong
 ---
 
-Huang Zhong (Hanzi: 黃忠; ? – 220 M ) nama kehormatan Hansheng adalah seorang jenderal terkenal pada masa akhir Dinasti Han Timur dan periode Tiga Kerajaan di Tiongkok. Ia melayani Liu Bei, pendiri negara Shu Han, dan dikenang sebagai salah satu dari Lima Jenderal Harimau Shu Han. Huang Zhong terkenal atas keberanian, keahlian memanah, dan kontribusinya yang signifikan dalam kampanye militer Liu Bei. Meskipun ia mencapai puncak kariernya di usia lanjut, Huang Zhong tetap menjadi simbol keberanian dan kesetiaan hingga akhir hayatnya.
+Huang Zhong (Hanzi: 黃忠;? – 220 M) nama kehormatan Hansheng adalah seorang jenderal terkenal pada masa akhir Dinasti Han Timur dan periode Tiga Kerajaan di Tiongkok. Ia melayani Liu Bei, pendiri negara Shu Han, dan dikenang sebagai salah satu dari Lima Jenderal Harimau Shu Han. Huang Zhong terkenal atas keberanian, keahlian memanah, dan kontribusinya yang signifikan dalam kampanye militer Liu Bei. Meskipun ia mencapai puncak kariernya di usia lanjut, Huang Zhong tetap menjadi simbol keberanian dan kesetiaan hingga akhir hayatnya.
 ## Kehidupan Awal
 Tidak banyak informasi mengenai kehidupan awal Huang Zhong. Ia diyakini lahir pada akhir abad ke-2 M, tetapi tanggal dan tempat kelahirannya tidak tercatat dalam sejarah. Ia mulai karier militernya sebagai seorang perwira di bawah komando Han Xuan, seorang pejabat provinsi di wilayah Changsha selama masa kekacauan Dinasti Han Timur. Dalam catatan sejarah, Huang Zhong digambarkan sebagai seorang ahli memanah dan pedang, yang memiliki keterampilan tempur luar biasa meskipun usianya sudah lanjut.
 ## Peralihan kepada Liu Bei

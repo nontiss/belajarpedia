@@ -1,8 +1,8 @@
 ---
 title: Elendil
 category: Manusia Dunia Tengah
-summary: Di Middle-earth, dunia fiksi J. R. R. Tolkien, Elendil adalah tokoh pahlawan. Ia dikenal sebagai Elendil the Tall (Yang Jangkung, Tolkien memberikan tinggi tubuhnya 7 kaki 11 inci atau 241 cm), Elendil the Faithful ('Elendil Voronda' atau '
-tags: manusia dunia tengah, karakter dalam the lord of the rings, elendil
+summary: Di Middle-earth, dunia fiksi J. R. R. Tolkien, Elendil adalah tokoh pahlawan. Ia dikenal sebagai Elendil the Tall (Yang Jangkung, Tolkien memberikan tinggi tubuhnya 7 kaki 11 inci atau 241 cm), Elendil the Faithful 'Elendil Voronda' atau '
+tags: karakter dalam the lord of the rings, elendil
 ---
 
 Di Middle-earth, dunia fiksi J. R. R. Tolkien, Elendil adalah tokoh pahlawan. Ia dikenal sebagai Elendil the Tall (Yang Jangkung, Tolkien memberikan tinggi tubuhnya 7 kaki 11 inci atau 241 cm), Elendil the Faithful ('Elendil Voronda' atau 'Vorondo', Yang Setia) atau Elendil the Fair (Yang Tampan), ia adalah ayah dari Isildur dan Anárion, penguasa terakhir dari Andúnië, dan High King (Raja Agung) pertama dari kerajaan Arnor dan Gondor.

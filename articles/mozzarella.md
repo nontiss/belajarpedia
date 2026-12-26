@@ -1,11 +1,11 @@
 ---
 title: Mozzarella
 category: Keju Italia
-summary: Mozzarella adalah keju Italia yang dibuat dengan cara diputar dan dipotong, karena dalam bahasa Italia, mozzare berarti memotong . Keju ini dibuat dari susu sapi ataupun susu kerbau.
-tags: keju italia, piza, keju, mozzarella
+summary: Mozzarella adalah keju Italia yang dibuat dengan cara diputar dan dipotong, karena dalam bahasa Italia, mozzare berarti memotong. Keju ini dibuat dari susu sapi ataupun susu kerbau.
+tags: piza, keju, mozzarella
 ---
 
-Mozzarella adalah keju Italia yang dibuat dengan cara diputar dan dipotong, karena dalam bahasa Italia, mozzare berarti memotong . Keju ini dibuat dari susu sapi ataupun susu kerbau. Mozzarella di bufala dibuat dari susu kerbau, sementara M ozzarella fior di latte dibuat dari susu sapi yang di pasteurisasi. Mozzarella segar umumnya berwarna putih, tetapi dapat berwarna kuning terang tergantung makanan sapi/kerbau yang diambil susunya. Tekstur keju ini lembut dan berkadar air tinggi. Pada umumnya, keju yang dibuat pada hari itu, dimakan pada hari itu juga. Mozzarella dengan kadar air yang rendah dapat disimpan di lemari es hingga satu bulan, dan dapat bertahan lebih lama bila dijual dalam kemasan hampa udara. Mozzarella berkadar air rendah yang sudah diparut dapat disimpan hingga 6 bulan. Keju ini digunakan pada pizza, lasagna, atau dimakan dengan irisan tomat dan basil pada hidangan insalata caprese .
+Mozzarella adalah keju Italia yang dibuat dengan cara diputar dan dipotong, karena dalam bahasa Italia, mozzare berarti memotong. Keju ini dibuat dari susu sapi ataupun susu kerbau. Mozzarella di bufala dibuat dari susu kerbau, sementara M ozzarella fior di latte dibuat dari susu sapi yang di pasteurisasi. Mozzarella segar umumnya berwarna putih, tetapi dapat berwarna kuning terang tergantung makanan sapi/kerbau yang diambil susunya. Tekstur keju ini lembut dan berkadar air tinggi. Pada umumnya, keju yang dibuat pada hari itu, dimakan pada hari itu juga. Mozzarella dengan kadar air yang rendah dapat disimpan di lemari es hingga satu bulan, dan dapat bertahan lebih lama bila dijual dalam kemasan hampa udara. Mozzarella berkadar air rendah yang sudah diparut dapat disimpan hingga 6 bulan. Keju ini digunakan pada pizza, lasagna, atau dimakan dengan irisan tomat dan basil pada hidangan insalata caprese.
 ## Sejarah
 Mozzarella pertama kali dibuat di dekat Naples, Italia dengan menggunakan susu kerbau. Menurut legenda, keju Mozzarella pertama kali dibuat secara tidak sengaja.
 ## Bentuk dan tekstur

@@ -2,7 +2,7 @@
 title: Umbul Pengging
 category: Kabupaten Boyolali
 summary: Umbul Pengging adalah sebuah kompleks pemandian peninggalan Kasunanan Surakarta terletak di Desa Dukuh, Kecamatan Banyudono, Kabupaten Boyolali, Provinsi Jawa Tengah, Indonesia.
-tags: kabupaten boyolali, umbul, pengging
+tags: umbul, pengging
 ---
 
 Umbul Pengging adalah sebuah kompleks pemandian peninggalan Kasunanan Surakarta terletak di Desa Dukuh, Kecamatan Banyudono, Kabupaten Boyolali, Provinsi Jawa Tengah, Indonesia. Pemandian ini dibangun oleh Raja Kasunanan Surakarta yaitu Sri Paduka Pakubuwono X.

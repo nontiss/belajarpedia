@@ -2,7 +2,7 @@
 title: Jamaika
 category: Jamaika
 summary: Jamaika adalah sebuah negara kepulauan di Laut Karibia dan Hindia Barat. Jamaika adalah salah satu negara penghasil bauksit terbesar di dunia. Dalam urutan dunia lainnya negara ini masih tergolong pada kelas menengah ke bawah.
-tags: jamaika, negara anggota perserikatan bangsa-bangsa, negara g15
+tags: negara anggota perserikatan bangsa-bangsa, negara g15
 ---
 
 Jamaika adalah sebuah negara kepulauan di Laut Karibia dan Hindia Barat. Jamaika adalah salah satu negara penghasil bauksit terbesar di dunia. Dalam urutan dunia lainnya negara ini masih tergolong pada kelas menengah ke bawah. Jamaika berada pada urutan pulau terbesar setelah Kuba dan Hispaniola di Laut Karibia, Amerika Tengah. Negara-negara tetangganya ialah Kuba yang terletak di utara, Haiti, Republik Dominika, yang terletak di sebelah timur laut, sedangkan Honduras, Nikaragua, Kosta Rika terletak di barat daya, dan Panama terletak di selatan. Luas wilayahnya kurang lebih sebesar Pulau Bangka.
@@ -15,13 +15,13 @@ Daya tarik turis meliputi Air Terjun Sungai Dunn di St. Ann, Air Terjun YS di St
 Iklim di Jamaika adalah tropis, dengan cuaca panas dan lembap, meskipun daerah pedalaman yang lebih tinggi lebih beriklim sedang. Beberapa daerah di pesisir selatan, seperti Dataran Liguanea dan Dataran Pedro, merupakan daerah bayangan hujan yang relatif kering.
 Jamaika terletak di sabuk badai Samudra Atlantik dan karena itu, pulau ini terkadang mengalami kerusakan akibat badai yang signifikan. Badai Charlie dan Gilbert menghantam Jamaika secara langsung pada tahun 1951 dan 1988, menyebabkan kerusakan besar dan banyak kematian. Pada tahun 2000-an (dekade), badai Ivan, Dean, dan Gustav juga membawa cuaca buruk ke pulau itu.
 ## Politik
-Saat ini, Jamaika menganut draf Konstitusi tahun 1962 oleh berbagai gabungan komite legislatur Jamaika. Itu dimulai setelah Jamaika meraih kemerdekaan. Dengan Jamaica Independence Act 1962 , Parlemen Inggris mengakui kemerdekaan politik Jamaika.
-Di Jamaika, kepala negara adalah Raja Charles III yang tampil sebagai Raja Jamaika . Kehadiran raja direpresentasikan oleh seorang Gubernur Jenderal yang dinominasikan oleh perdana menteri dan kerajaan. Secara bergilir, raja dan gubernur jenderal tampil sebagai pejabat seremonial.
-Sistem Parlemen Jamaika adalah bikameral, antara Dewan Perwakilan Rakyat ( House of Representatives ) dan Senat. Anggota dewan (dikenal dengan Members of Parliament atau MPs) dipilih. Seorang pimpinan dewan berasal dari perdana menteri. Senator bersama perdana menteri yang berasal dari pimpinan oposisi.
+Saat ini, Jamaika menganut draf Konstitusi tahun 1962 oleh berbagai gabungan komite legislatur Jamaika. Itu dimulai setelah Jamaika meraih kemerdekaan. Dengan Jamaica Independence Act 1962, Parlemen Inggris mengakui kemerdekaan politik Jamaika.
+Di Jamaika, kepala negara adalah Raja Charles III yang tampil sebagai Raja Jamaika. Kehadiran raja direpresentasikan oleh seorang Gubernur Jenderal yang dinominasikan oleh perdana menteri dan kerajaan. Secara bergilir, raja dan gubernur jenderal tampil sebagai pejabat seremonial.
+Sistem Parlemen Jamaika adalah bikameral, antara Dewan Perwakilan Rakyat (House of Representatives) dan Senat. Anggota dewan (dikenal dengan Members of Parliament atau MPs) dipilih. Seorang pimpinan dewan berasal dari perdana menteri. Senator bersama perdana menteri yang berasal dari pimpinan oposisi.
 Perdana Menteri Jamaika Portia Simpson-Miller menjabat sejak akhir Maret 2006, menggantikan P. J. Patterson. Saat ini, pimpinan oposisi adalah Bruce Golding. Jamaika constitution requires the Prime Minister to call the next general election by October 2007.
-Tradisi Jamaika terjadi ada dua sistem partai yang tampil memengaruhi politik negara, yaitu Partai Rakyat Nasional ( People's National Party ) dan Partai Buruh Jamaika ( Jamaica Labour Party ). Secara penuh, Jamaika telah masuk sebagai anggota Caribbean Community (CARICOM).
+Tradisi Jamaika terjadi ada dua sistem partai yang tampil memengaruhi politik negara, yaitu Partai Rakyat Nasional (People's National Party) dan Partai Buruh Jamaika (Jamaica Labour Party). Secara penuh, Jamaika telah masuk sebagai anggota Caribbean Community (CARICOM).
 ## Pembagian administratif
-Jamaika dibagi menjadi 3 county (semacam kabupaten) dan 14 lingkungan ( parish
+Jamaika dibagi menjadi 3 county (semacam kabupaten) dan 14 lingkungan parish
 - County Surrey di bagian timur, terdiri dari lingkungan-lingkungan:
 - Kingston (ibu kota negara)
 - Portland
@@ -48,7 +48,7 @@ Perekonomian Jamaika tumbuh kuat setelah tahun-tahun kemerdekaan,
 Meskipun negara kecil, budaya Jamaika memiliki keberadaan global yang kuat. Genre musik reggae, ska, mento, rocksteady, dub, dan, baru-baru ini, dancehall dan ragga semuanya berasal dari industri rekaman perkotaan yang semarak dan populer di pulau ini.
 Bob Marley mungkin adalah musisi Jamaika paling terkenal; dengan bandnya The Wailers dia memiliki serangkaian hits di tahun 1960-70-an, mempopulerkan reggae secara internasional dan menjual jutaan rekaman.
 ## Literatur
-Wartawan dan penulis H. G. de Lisser (1878–1944) menggunakan negara asalnya sebagai latar untuk banyak novelnya. Lahir di Falmouth, Jamaika, de Lisser bekerja sebagai reporter untuk Jamaika Times di usia muda dan pada tahun 1920 mulai menerbitkan majalah Planters' Punch . The White Witch of Rosehall adalah salah satu novelnya yang terkenal. Dia diangkat sebagai Presiden Kehormatan Asosiasi Pers Jamaika; dia bekerja sepanjang karier profesionalnya untuk mempromosikan industri gula Jamaika.
+Wartawan dan penulis H. G. de Lisser (1878–1944) menggunakan negara asalnya sebagai latar untuk banyak novelnya. Lahir di Falmouth, Jamaika, de Lisser bekerja sebagai reporter untuk Jamaika Times di usia muda dan pada tahun 1920 mulai menerbitkan majalah Planters' Punch. The White Witch of Rosehall adalah salah satu novelnya yang terkenal. Dia diangkat sebagai Presiden Kehormatan Asosiasi Pers Jamaika; dia bekerja sepanjang karier profesionalnya untuk mempromosikan industri gula Jamaika.
 Roger Mais (1905 – 1955), seorang jurnalis, penyair, dan penulis drama menulis banyak cerita pendek, drama, dan novel, termasuk The Hills Were Joyful Together (1953), Brother Man (1954), dan Black Lightning (1955).
 Marlon James (1970), novelis yang telah menerbitkan tiga novel: John Crow's Devil (2005), The Book of Night Women (2009) dan A Brief History of Seven Killings (2014), pemenang Man Booker Prize 2015.
 ## Kuliner

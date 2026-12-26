@@ -1,11 +1,11 @@
 ---
 title: Salahuddin Ayyubi
 category: Tokoh Islam
-summary: Salahuddin Yusuf Ibn Ayyub ( ; ; (c. 1138 - 4 Maret 1199) adalah seorang panglima perang dan pejuang muslim Kurdi dari Tikrit (daerah utara Irak saat ini).
-tags: tokoh islam, tokoh kurdi, perang salib, salahuddin, ayyubi
+summary: Salahuddin Yusuf Ibn Ayyub (c. 1138 - 4 Maret 1199) adalah seorang panglima perang dan pejuang muslim Kurdi dari Tikrit (daerah utara Irak saat ini).
+tags: tokoh kurdi, perang salib, salahuddin, ayyubi
 ---
 
-Salahuddin Yusuf Ibn Ayyub ( ; ; (c. 1138 - 4 Maret 1199) adalah seorang panglima perang dan pejuang muslim Kurdi dari Tikrit (daerah utara Irak saat ini).
+Salahuddin Yusuf Ibn Ayyub (c. 1138 - 4 Maret 1199) adalah seorang panglima perang dan pejuang muslim Kurdi dari Tikrit (daerah utara Irak saat ini).
 Dia lebih dikenal dengan nama julukannya yaitu, 'Salah Aladin al-Ayyubi / Saladin / Salah ad-Din' (Bahasa Arab: صلاح الدين الأيوبي, Kurdistan: صلاح الدین ایوبی). Salahuddin terkenal di dunia Islam karena ahli strategi militer, dan sifatnya yang ksatria dan adil pada saat ia berperang melawan Ksatria Salib. Salahuddin Al Ayyubi juga adalah seorang Ulama. Ia memberikan catatan kaki dan penjelasan kitab sunan hadits Abu Dawud.
 ## Latar belakang
 Shalahuddin Al-Ayyubi berasal dari bangsa Kurdi. Najmuddin Ayyub adalah ayahnya. Pamannya Asaduddin Syirkuh pergi meninggalkan kampung halamannya dekat Danau Van dan pindah ke daerah Tikrit (Irak). Shalahuddin lahir di Tikrit tahun 532 H/1138 M, ketika ayahnya menjadi penguasa Seljuk di Tikrit. Saat itu baik ayah maupun pamannya mengabdi kepada Imaduddin Zanki, gubernur Seljuk untuk kota Mosul, Irak. Ketika Imaduddin berhasil merebut wilayah Balbek, Lebanon tahun 534 H/1139 M, Najmuddin Ayyub (ayah Shalahuddin) diangkat menjadi gubernur Baalbek dan menjadi pembantu dekat penguasa Suriah Nuruddin Zanki. Selama di Baalbek inilah Shalahuddin mengisi masa mudanya dengan belajar strategi militer dan juga politik. Setelah itu Shalahuddin melanjutkan pendidikannya di Damaskus untuk mempelajari teologi Sunni selama sepuluh tahun dalam lingkungan istana Nuruddin. Pada tahun 1169, Shalahudin diangkat menjadi seorang wazir Mesir.

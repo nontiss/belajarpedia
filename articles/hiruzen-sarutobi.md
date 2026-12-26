@@ -1,11 +1,11 @@
 ---
 title: Hiruzen Sarutobi
 category: Karakter Naruto
-summary: yang bergelar adalah tokoh fiktif dalam serial manga dan anime Naruto . Sarutobi (猿飛ヒルゼン, Sarutobi Hiruzen) dahulu adalah Hokage Ketiga (三代目火影, Sandaime Hokage; Secara harfiah berarti "Bayangan Api Ketiga") dari Konohagakure.
-tags: karakter naruto, ninja fiksi, hiruzen, sarutobi
+summary: yang bergelar adalah tokoh fiktif dalam serial manga dan anime Naruto. Sarutobi (猿飛ヒルゼン, Sarutobi Hiruzen) dahulu adalah Hokage Ketiga (三代目火影, Sandaime Hokage; Secara harfiah berarti "Bayangan Api Ketiga") dari Konohagakure.
+tags: ninja fiksi, hiruzen, sarutobi
 ---
 
-yang bergelar adalah tokoh fiktif dalam serial manga dan anime Naruto . Sarutobi (猿飛ヒルゼン, Sarutobi Hiruzen) dahulu adalah Hokage Ketiga (三代目火影, Sandaime Hokage; Secara harfiah berarti "Bayangan Api Ketiga") dari Konohagakure. Sebagai seorang murid Hokage sebelumnya, Hiruzen diberi julukan Dewa Shinobi (忍の神, Shinobi no Kami; TV Bahasa Inggris "The Supreme Shinobi")
+yang bergelar adalah tokoh fiktif dalam serial manga dan anime Naruto. Sarutobi (猿飛ヒルゼン, Sarutobi Hiruzen) dahulu adalah Hokage Ketiga (三代目火影, Sandaime Hokage; Secara harfiah berarti "Bayangan Api Ketiga") dari Konohagakure. Sebagai seorang murid Hokage sebelumnya, Hiruzen diberi julukan Dewa Shinobi (忍の神, Shinobi no Kami; TV Bahasa Inggris "The Supreme Shinobi")
 Meskipun ia hanya menjadi guru dari Tiga Sannin, seluruh generasi ninja Konoha mendapat manfaat dari kebijaksanaannya selama hidupnya.
 Namun terkadang, banyak Fans Naruto membenci Karakter ini yang dianggap telah memakan banyak harta peninggalan dari Hokage ke 4.
 ## Latar belakang
@@ -16,12 +16,12 @@ Hiruzen Sarutobi adalah Hokage ke 3 di Konoha. Perawakannya seperti kakek-kakek 
 Hiruzen Sarutobi adalah seorang Hokage yang tangguh. Pada masa muda, dia juga menjadi guru bagi Jiraiya, Tsunade, dan Orochimaru. Salah satu muridnya pun telah menjadi seorang Hokage, yaitu Tsunade. Hiruzen bisa menggunakan banyak sekali jutsu di dunia ninja.
 ## Kemunculan
 ## Kemunculan awal
-Hiruzen Sarutobi pertama kali muncul ketika Naruto sedang mencorat-coret patung Hokage. Hiruzen Sarutobi dibuat tidak berdaya oleh Naruto dengan menggunakan Oiroke no Jutsu .
+Hiruzen Sarutobi pertama kali muncul ketika Naruto sedang mencorat-coret patung Hokage. Hiruzen Sarutobi dibuat tidak berdaya oleh Naruto dengan menggunakan Oiroke no Jutsu.
 ## Melawan Orochimaru
 Di sini dia muncul pertama kali ketika para Jounin pembimbing datang dan merekomendasikan pilihan mereka untuk mengikuti ujian. Dia kembali muncul ketika diadakan pengundian babak utama. Terakhir kemunculannya adalah ketika Orochimaru menyanderanya. Hiruzen Sarutobi lalu melawan Orochimaru dengan gigih. Mereka berdua mengeluarkan kemampuan masing-masing. Di tengah pertarungan, Orochimaru mengeluarkan jurus terlarang Edo Tensei dan memanggil arwah Hokage pertama dan kedua dan menggunakan mereka untuk melawan Hiruzen Sarutobi. Akhirnya Hiruzen Sarutobi mengeluarkan jurus terlarang yaitu Dewa Kematian dan mengorbankan dirinya untuk membunuh Orochimaru. Namun, sayang, jurus itu hanya merenggut chakra tangannya, dan tidak sempat membunuh Orochimaru.
 Selanjutnya Hiruzen Sarutobi hanya muncul di kisah kilas-balik saja, sebab ia diceritakan sebagai tokoh yang sudah mati.
 Awal Mula diangkat sebagai Hokage
-Pada episode 211 Naruto Shippuden yang menceritakan tobirama beserta timnya Homura Mitokado, Hiruzen Sarutobi, Danzo Shimura , Alamichi Torifu , Uchiha Kagami , dan Koharu Utatane . Ketika Dua legenda Shinobi bersaudara Ginkaku dan Kinkaku hendak menyerang Tobirama Senju dan Timnya, Tobirama Senju memutuskan untuk ada salah seorang di antara mereka untuk mengalihkan kejaran dari keduanya. Ketika menyampaikan gagasan itu, Hiruzen lah orang yang pertama kali menawarkan dirinya untuk menjadi pengalih. Namun Tobirama Senju melarangnya. Alhasil, Tobirama menyuruh sang murid untuk lari dan Tobirama Senju menjadi pengalihnya. Sebelum memerintahkan murid-muridnya lari, Tobirama Senju sempat berpesan bahwa Hiruzen Sarutobi adalah Hokage selanjutnya. Hiruzen Sarutobi dinilai sebagai sosok yang mewarisi tekad api.
+Pada episode 211 Naruto Shippuden yang menceritakan tobirama beserta timnya Homura Mitokado, Hiruzen Sarutobi, Danzo Shimura, Alamichi Torifu, Uchiha Kagami, dan Koharu Utatane. Ketika Dua legenda Shinobi bersaudara Ginkaku dan Kinkaku hendak menyerang Tobirama Senju dan Timnya, Tobirama Senju memutuskan untuk ada salah seorang di antara mereka untuk mengalihkan kejaran dari keduanya. Ketika menyampaikan gagasan itu, Hiruzen lah orang yang pertama kali menawarkan dirinya untuk menjadi pengalih. Namun Tobirama Senju melarangnya. Alhasil, Tobirama menyuruh sang murid untuk lari dan Tobirama Senju menjadi pengalihnya. Sebelum memerintahkan murid-muridnya lari, Tobirama Senju sempat berpesan bahwa Hiruzen Sarutobi adalah Hokage selanjutnya. Hiruzen Sarutobi dinilai sebagai sosok yang mewarisi tekad api.
 Menurut Hiruzen Sarutobi, tekad api adalah semangat yang memberikan Shinobi Konohagakure kekuatan untuk terus berjuang melawan segala rintangan, membangun kemauan dan kekuatan karakter. Semangat juga merupakan simbol harapan dan impian dari generasi sebelumnya yang diwariskan ke generasi yang akan datang; misalnya, ketika Asuma Sarutobi terbunuh, harapan dan mimpi-mimpinya diwariskan pada Shikamaru Nara, dan semangat Asuma Sarutobi pada gilirannya akan diwariskan kepada anaknya dengan Kurenai Yuhi.
 Semangat ini juga dapat juga diartikan sebagai “Raja” (玉, Gyoku) untuk apa pun atau siapa pun yang mereka ingin indungi. Untuk Asuma dan Shikamaru “Raja” mengacu pada anak-anak yang belum lahir yang akan mewarisi Konoha; dan perlindungan dari “Raja” adalah perlindungan untuk generasi masa depan.
 ## Di Kuil Nakano

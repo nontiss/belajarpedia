@@ -2,7 +2,7 @@
 title: State supreme courts in the United States
 category: State court systems of the United States
 summary: In the United States, a state supreme court (known by in some states) is the highest court in the state judiciary of a U.S. state.
-tags: state court systems of the united states, state supreme courts of the united states, state, supreme, courts
+tags: state supreme courts of the united states, state, supreme, courts
 ---
 
 In the United States, a state supreme court (known by in some states) is the highest court in the state judiciary of a U.S. state. On matters of state law, the judgment of a state supreme court is considered final and binding in both state and federal courts.

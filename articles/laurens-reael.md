@@ -1,11 +1,11 @@
 ---
 title: Laurens Reael
 category: Gubernur Jenderal Hindia Belanda
-summary: Laurens Reael ( ) adalah Gubernur-Jenderal Hindia Belanda yang ketiga. Ia memerintah antara tahun 1615 – 1619.
-tags: gubernur jenderal hindia belanda, laurens, reael
+summary: Laurens Reael adalah Gubernur-Jenderal Hindia Belanda yang ketiga. Ia memerintah antara tahun 1615 – 1619.
+tags: laurens, reael
 ---
 
-Laurens Reael ( ) adalah Gubernur-Jenderal Hindia Belanda yang ketiga. Ia memerintah antara tahun 1615 – 1619.
+Laurens Reael adalah Gubernur-Jenderal Hindia Belanda yang ketiga. Ia memerintah antara tahun 1615 – 1619.
 ## Kehidupan Awal
 Laurens Reael adalah putra dari Laurens Jacobsz Reael, seorang pedagang di Amsterdam dan seorang penyair amatir yang menulis karya berjudul Geuzenliederen (Lagu dari geuzen, suatu perserikatan para bangsawan Belanda). Keluarga Reael memiliki sebuah gudang yang akhirnya menjadi penginapan terkenal. Reael memiliki rekam jejak pendidikan yang bagus, terutama pada pelajaran matematika dan bahasa. Dia lalu belajar hukum di Leiden. Di sana dia tinggal di rumah Jacobus Arminius yang merupakan suami dari kakaknya, Lijsbet Reael. Reael meraih gelar doktornya pada tahun 1608.
 ## Hindia Belanda

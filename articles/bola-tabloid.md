@@ -2,14 +2,14 @@
 title: Bola (tabloid)
 category: Grid Network
 summary: Bola adalah tabloid olahraga Indonesia yang terbit enam kali dalam seminggu, pada hari Senin, Selasa, Rabu, Kamis, Jumat dan Sabtu serta edisi mingguan terbit setiap hari Sabtu.
-tags: grid network, tabloid indonesia, kompas gramedia, tabloid
+tags: tabloid indonesia, kompas gramedia, tabloid
 ---
 
 Bola adalah tabloid olahraga Indonesia yang terbit enam kali dalam seminggu, pada hari Senin, Selasa, Rabu, Kamis, Jumat dan Sabtu serta edisi mingguan terbit setiap hari Sabtu. Tabloid ini merupakan tabloid olahraga yang populer dan bisa dikatakan merupakan pelopor dalam penerbitan media massa bertema olahraga di Indonesia.
 BOLA awalnya terbit sebagai sisipan harian Kompas pada 3 Maret 1984, tetapi empat tahun kemudian mulai diterbitkan terpisah. Hingga tahun 1997, Bola hanya diterbitkan sekali seminggu, yaitu pada hari Jumat.
 Mulai Januari 2009 BOLA menerbitkan dua majalah sepak bola impor dari Inggris yaitu FourFourTwo dan Inside United yang membahas tim terkenal Inggris, Manchester United. Pada Maret 2012 BOLA menerbitkan majalah F1 Racing yang membahas Formula Satu.
 ## Asal-Usul Nama Tabloid Bola
-Nama Tabloid Bola mempunyai kepanjangannya yaitu Berita OLAhraga .
+Nama Tabloid Bola mempunyai kepanjangannya yaitu Berita OLAhraga.
 ## Edisi Awal
 Semua diawali dengan tingginya minat masyarakat untuk membaca rubrik olahraga di harian Kompas. Pada era 1970an hingga 1980an, jatah rubrik olahraga di harian Kompas hanya satu halaman, terasa tidak cukup untuk menampung kejadian olahraga baik di Indonesia maupun luar negeri. Karena itu tercetuslah gagasan media baru khusus membahas olahraga.
 Ignatius Sunito dan Sumohardi Marsis, yang saat itu bekerja sebagai wartawan Kompas bagian olahraga, menjadi pelaksana pembuatan tabloid BOLA atas gagasan Pemimpin Umum Kompas, Jakob Oetama.

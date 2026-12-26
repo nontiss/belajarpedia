@@ -2,7 +2,7 @@
 title: Bletchley Park
 category: Bletchley Park
 summary: Bletchley Park is an English country house and estate in Bletchley, Milton Keynes (Buckinghamshire), that became the principal centre of Allied code-breaking during the Second World War.
-tags: bletchley park, cryptography organizations, enigma machine, bletchley
+tags: cryptography organizations, enigma machine, bletchley
 ---
 
 Bletchley Park is an English country house and estate in Bletchley, Milton Keynes (Buckinghamshire), that became the principal centre of Allied code-breaking during the Second World War. During World War II, the estate housed the Government Code and Cypher School (GC&CS), which regularly penetrated the secret communications of the Axis powers most importantly the German Enigma and Lorenz ciphers. The GC&CS team of codebreakers included John Tiltman, Dilwyn Knox, Alan Turing, Margaret Rock, Mavis Lever, Harry Golombek, Gordon Welchman, Hugh Alexander, Donald Michie, Bill Tutte and Stuart Milner-Barry.
@@ -30,12 +30,12 @@ After initial training at the Inter-Service Special Intelligence School set up b
 In January 1945, at the peak of codebreaking efforts, 8,995 personnel were working at Bletchley and its outstations. About three-quarters of these were women. Many of the women came from middle-class backgrounds and held degrees in the areas of mathematics, physics and engineering; they were given the chance due to the lack of men, who had been sent to war. They performed calculations and coding and hence were integral to the computing processes. Among them were Eleanor Ireland, who worked on the Colossus computers and Ruth Briggs, a German scholar, who worked within the Naval Section.
 The female staff in Dilwyn Knox's section were sometimes termed "Dilly's Fillies". Knox's methods enabled Mavis Lever (who married mathematician and fellow code-breaker Keith Batey) and Margaret Rock to solve a German code, the Abwehr cipher.
 Many of the women had backgrounds in languages, particularly French, German and Italian. Among them were Rozanne Colchester, a translator who worked mainly for the Italian air forces Section, and Cicely Mayhew, recruited straight from university, who worked in Hut 8, translating decoded German Navy signals, as did Jane Fawcett (née Hughes) who decrypted a vital message concerning the German battleship Bismarck and after the war became an opera singer and buildings conservationist. and such changes would certainly have been implemented had Germany had any hint of Bletchley's success. Thus the intelligence Bletchley produced was considered wartime Britain's "Ultra secret" higher even than the normally highest classification and security was paramount.
-All staff signed the Official Secrets Act (1939) and a 1942 security warning emphasised the importance of discretion even within Bletchley itself: "Do not talk at meals. Do not talk in the transport. Do not talk travelling. Do not talk in the billet. Do not talk by your own fireside. Be careful even in your Hut ..."
+All staff signed the Official Secrets Act (1939) and a 1942 security warning emphasised the importance of discretion even within Bletchley itself: "Do not talk at meals. Do not talk in the transport. Do not talk travelling. Do not talk in the billet. Do not talk by your own fireside. Be careful even in your Hut..."
 Nevertheless, there were security leaks. Jock Colville, the Assistant Private Secretary to Winston Churchill, recorded in his diary on 31 July 1941, that the newspaper proprietor Lord Camrose had discovered Ultra and that security leaks "increase in number and seriousness".
 Despite the high degree of secrecy surrounding Bletchley Park during the Second World War, unique and hitherto unknown amateur film footage of the outstation at nearby Whaddon Hall came to light in 2020, after being anonymously donated to the Bletchley Park Trust. A spokesman for the Trust noted the film's existence was all the more incredible because it was "very, very rare even to have [still] photographs" of the park and its associated sites.
 Bletchley Park was known as "B.P." to those who worked there.
 "Station X" (X = Roman numeral ten), "London Signals Intelligence Centre", and "Government Communications Headquarters" were all cover names used during the war.
-The formal posting of the many "Wrens" members of the Women's Royal Naval Service working there, was to HMS Pembroke V . Royal Air Force names of Bletchley Park and its outstations included RAF Eastcote, RAF Lime Grove and RAF Church Green. The postal address that staff had to use was "Room 47, Foreign Office".
+The formal posting of the many "Wrens" members of the Women's Royal Naval Service working there, was to HMS Pembroke V. Royal Air Force names of Bletchley Park and its outstations included RAF Eastcote, RAF Lime Grove and RAF Church Green. The postal address that staff had to use was "Room 47, Foreign Office".
 ## Intelligence reporting
 Initially, when only a very limited amount of Enigma traffic was being read, deciphered non-Naval Enigma messages were sent from Hut 6 to Hut 3 which handled their translation and onward transmission. Subsequently, under Group Captain Eric Jones, Hut 3 expanded to become the heart of Bletchley Park's intelligence effort, with input from decrypts of "Tunny" (Lorenz SZ42) traffic and many other sources. Early in 1942 it moved into Block D, but its functions were still referred to as Hut 3.
 Hut 3 contained a number of sections: Air Section "3A", Military Section "3M", a small Naval Section "3N", a multi-service Research Section "3G" and a large liaison section "3L". It also housed the Traffic Analysis Section, SIXTA. An important function that allowed the synthesis of raw messages into valuable Military intelligence was the indexing and cross-referencing of information in a number of different filing systems. Intelligence reports were sent out to the Secret Intelligence Service, the intelligence chiefs in the relevant ministries, and later on to high-level commanders in the field.
@@ -48,30 +48,30 @@ Subsequently, other listening stations the Y-stations, such as the ones at Chick
 The wartime needs required the building of additional accommodation.
 ## Huts
 Often a hut's number became so strongly associated with the work performed inside that even when the work was moved to another building it was still referred to by the original "Hut" designation.
-- Hut 1 : The first hut, built in 1939 used to house the Wireless Station for a short time,
-- Hut 2 : A recreational hut for "beer, tea, and relaxation".
-- Hut 3 : Intelligence: translation and analysis of Army and Air Force decrypts
-- Hut 4 : Naval intelligence: analysis of Naval Enigma and Hagelin decrypts
-- Hut 5 : Military intelligence including Italian, Spanish, and Portuguese ciphers and German police codes.
-- Hut 6 : Cryptanalysis of Army and Air Force Enigma
-- Hut 7 : Cryptanalysis of Japanese naval codes and intelligence.
-- Hut 8 : Cryptanalysis of Naval Enigma.
-- Hut 11 : Bombe building.
-- Hut 14 : Communications centre.
-- Hut 15 : SIXTA (Signals Intelligence and Traffic Analysis).
-- Hut 16 : ISK (Intelligence Service Knox) Abwehr ciphers.
-- Hut 18 : ISOS (Intelligence Section Oliver Strachey).
-- Hut 23 : Primarily used to house the engineering department. After February 1943, Hut 3 was renamed Hut 23.
+- Hut 1: The first hut, built in 1939 used to house the Wireless Station for a short time,
+- Hut 2: A recreational hut for "beer, tea, and relaxation".
+- Hut 3: Intelligence: translation and analysis of Army and Air Force decrypts
+- Hut 4: Naval intelligence: analysis of Naval Enigma and Hagelin decrypts
+- Hut 5: Military intelligence including Italian, Spanish, and Portuguese ciphers and German police codes.
+- Hut 6: Cryptanalysis of Army and Air Force Enigma
+- Hut 7: Cryptanalysis of Japanese naval codes and intelligence.
+- Hut 8: Cryptanalysis of Naval Enigma.
+- Hut 11: Bombe building.
+- Hut 14: Communications centre.
+- Hut 15: SIXTA (Signals Intelligence and Traffic Analysis).
+- Hut 16: ISK (Intelligence Service Knox) Abwehr ciphers.
+- Hut 18: ISOS (Intelligence Section Oliver Strachey).
+- Hut 23: Primarily used to house the engineering department. After February 1943, Hut 3 was renamed Hut 23.
 ## Blocks
 In addition to the wooden huts, there were a number of brick-built "blocks".
-- Block A : Naval Intelligence.
-- Block B : Italian Air and Naval, and Japanese code breaking.
-- Block C : Stored the substantial punch-card indexes.
-- Block D : From February 1943 it housed those from Hut 3, who synthesised intelligence from multiple sources, Huts 6 and 8 and SIXTA.
-- Block E : Incoming and outgoing Radio Transmission and TypeX.
-- Block F : Included the Newmanry and Testery, and Japanese Military Air Section. It has since been demolished.
-- Block G : Traffic analysis and deception operations.
-- Block H : Tunny and Colossus (now The National Museum of Computing).
+- Block A: Naval Intelligence.
+- Block B: Italian Air and Naval, and Japanese code breaking.
+- Block C: Stored the substantial punch-card indexes.
+- Block D: From February 1943 it housed those from Hut 3, who synthesised intelligence from multiple sources, Huts 6 and 8 and SIXTA.
+- Block E: Incoming and outgoing Radio Transmission and TypeX.
+- Block F: Included the Newmanry and Testery, and Japanese Military Air Section. It has since been demolished.
+- Block G: Traffic analysis and deception operations.
+- Block H: Tunny and Colossus (now The National Museum of Computing).
 ## Work on specific countries' signals
 ## German signals
 Most German messages decrypted at Bletchley were produced by one or another version of the Enigma cipher machine, but an important minority were produced by the even more complicated twelve-rotor Lorenz SZ42 on-line teleprinter cipher machine used for high command messages, known as Fish.
@@ -99,14 +99,14 @@ The Government Code & Cypher School became the Government Communications Headqua
 Until the mid 1970s the thirty year rule meant that there was no official mention of the work done at Bletchley Park. This meant that there were many operations where codes broken by Bletchley Park played an important role, but this was not present in the history of those events.
 After the War, the secrecy imposed on Bletchley staff remained in force, so that most relatives never knew more than that a child, spouse, or parent had done some kind of secret war work. Churchill referred to the Bletchley staff as "the geese that laid the golden eggs and never cackled". That said, occasional mentions of the work performed at Bletchley Park slipped the censor's net and appeared in print.
 With the publication of F. W. Winterbotham's The Ultra Secret in 1974 public discussion of Bletchley Park's work in the English speaking world finally became accepted, although some former staff considered themselves bound to silence forever. Winterbotham's book was written from memory and although officially allowed, there was no access to archives.
-Not until July 2009 did the British government fully acknowledge the contribution of the many people working at Bletchley Park. Only then was a commemorative medal struck to be presented to those involved. The gilded medal bears the inscription GC&CS 1939–1945 Bletchley Park and its Outstations .
+Not until July 2009 did the British government fully acknowledge the contribution of the many people working at Bletchley Park. Only then was a commemorative medal struck to be presented to those involved. The gilded medal bears the inscription GC&CS 1939–1945 Bletchley Park and its Outstations.
 ## Decline and partial demolition
 The site passed through a succession of hands and saw a number of uses, including as a teacher-training college, and by various government agencies, including the GPO and the Civil Aviation Authority. One large building, block F, was demolished in 1987 by which time the site was being run down with tenants leaving.
 ## Bletchley Park museums
 Bletchley Park Trust was set up in 1991 by a group of people who recognised the site's importance, as it was at risk of being sold off for housing. and in February 1992, the Milton Keynes Borough Council declared most of the Park a conservation area.
 The site opened to visitors in 1993, and was formally inaugurated by the Duke of Kent as Chief Patron in July 1994 and Tony Sale became the first director of the Bletchley Park Museums in 1994.
 In 1999 the land owners, the Property Advisors to the Civil Estate and BT Group, granted a lease to the Trust giving it control over most of the site.
-June 2014 saw the completion of an £8 million restoration project by museum design specialist, Event Communications, which was marked by a visit from Catherine, Duchess of Cambridge. The Duchess' paternal grandmother, Valerie Middleton, and Valerie's twin sister, Mary ( née Glassborow), both worked at Bletchley Park during the war. The twin sisters worked as Foreign Office Civilians in Hut 6, where they managed the interception of enemy and neutral diplomatic signals for decryption. Valerie married Catherine's grandfather, Captain Peter Middleton. A memorial at Bletchley Park commemorates Mary and Valerie Middleton's work as code-breakers.
+June 2014 saw the completion of an £8 million restoration project by museum design specialist, Event Communications, which was marked by a visit from Catherine, Duchess of Cambridge. The Duchess' paternal grandmother, Valerie Middleton, and Valerie's twin sister, Mary (née Glassborow), both worked at Bletchley Park during the war. The twin sisters worked as Foreign Office Civilians in Hut 6, where they managed the interception of enemy and neutral diplomatic signals for decryption. Valerie married Catherine's grandfather, Captain Peter Middleton. A memorial at Bletchley Park commemorates Mary and Valerie Middleton's work as code-breakers.
 The Bletchley Park Learning Department offers educational group visits with active learning activities for schools and universities. Visits can be booked in advance during term time, where students can engage with the history of Bletchley Park and understand its wider relevance for computer history and national security. Their workshops cover introductions to codebreaking, cyber security and the story of Enigma and Lorenz.
 ## Funding
 After visiting Bletchley Park in April 2003 Sue Black started to raise its profile, honouring the people who worked there, and creating awareness of the poor conditions of the surviving buildings. A few years later she discovered Twitter and, from 2009, used it to successfully campaign for funding for the restoration of the site. Simon Greenish joined as Director in 2006 to lead the fund-raising effort.
@@ -129,22 +129,22 @@ The Radio Society of Great Britain's National Radio Centre (including a library,
 - Bletchley Park featured heavily in Robert Harris' novel Enigma (1995).
 - A fictionalised version of Bletchley Park is featured in Neal Stephenson's novel Cryptonomicon (1999).
 - Bletchley Park plays a significant role in Connie Willis' novel All Clear (2010).
-- The Agatha Christie novel N or M? , published in 1941, was about spies during the Second World War and featured a character called Major Bletchley. Christie was friends with one of the code-breakers at Bletchley Park, and MI5 thought that the character name might have been a joke indicating that she knew what was happening there. It turned out to be a coincidence.
-- Bletchley Park is the setting of Kate Quinn's 2021 historical fiction novel, The Rose Code . Quinn used the likenesses of true veterans of Bletchley Park as inspiration for her story of three women who worked in some of the different areas at Bletchley Park.
+- The Agatha Christie novel N or M?, published in 1941, was about spies during the Second World War and featured a character called Major Bletchley. Christie was friends with one of the code-breakers at Bletchley Park, and MI5 thought that the character name might have been a joke indicating that she knew what was happening there. It turned out to be a coincidence.
+- Bletchley Park is the setting of Kate Quinn's 2021 historical fiction novel, The Rose Code. Quinn used the likenesses of true veterans of Bletchley Park as inspiration for her story of three women who worked in some of the different areas at Bletchley Park.
 ## Film
 - The film Enigma (2001), which was based upon Robert Harris's book and starred Kate Winslet, Saffron Burrows and Dougray Scott, is set in part in Bletchley Park.
 - The film The Imitation Game (2014), starring Benedict Cumberbatch as Alan Turing, is set in Bletchley Park, and was partially filmed there.
 ## Radio
 - The radio show Hut 33 is a situation comedy set in the fictional 33rd Hut of Bletchley Park.
-- The Big Finish Productions Doctor Who audio Criss-Cross , released in September 2015, features the Sixth Doctor working undercover in Bletchley Park to decode a series of strange alien signals that have hindered his TARDIS, the audio also depicting his first meeting with his new companion Constance Clarke.
+- The Big Finish Productions Doctor Who audio Criss-Cross, released in September 2015, features the Sixth Doctor working undercover in Bletchley Park to decode a series of strange alien signals that have hindered his TARDIS, the audio also depicting his first meeting with his new companion Constance Clarke.
 - The Bletchley Park Podcast began in August 2012, with new episodes being released approximately monthly. It features stories told by the codebreakers, staff and volunteers, audio from events and reports on the development of Bletchley Park.
 ## Television
 - The 1979 ITV television serial Danger UXB features the character Steven Mount, a codebreaker at Bletchley who is driven to a nervous breakdown (and eventual suicide) by the stressful and repetitive nature of the work.
-- In the TV series Foyle's War , Adam Wainwright (Samantha Stewart's fiancé, then husband) is a former Bletchley Park codebreaker.
-- The Second World War code-breaking sitcom pilot "Satsuma & Pumpkin" was recorded at Bletchley Park in 2003 and featured Bob Monkhouse in his last screen role. The BBC declined to produce the show and develop it further before creating effectively the same show on Radio 4 several years later, featuring some of the same cast, entitled Hut 33 .
+- In the TV series Foyle's War, Adam Wainwright (Samantha Stewart's fiancé, then husband) is a former Bletchley Park codebreaker.
+- The Second World War code-breaking sitcom pilot "Satsuma & Pumpkin" was recorded at Bletchley Park in 2003 and featured Bob Monkhouse in his last screen role. The BBC declined to produce the show and develop it further before creating effectively the same show on Radio 4 several years later, featuring some of the same cast, entitled Hut 33.
 - Bletchley came to wider public attention with the documentary series Station X (1999).
 - The 2012 ITV programme The Bletchley Circle is a set of murder mysteries set in 1952 and 1953. The protagonists are four female former Bletchley codebreakers, who use their skills to solve crimes. The pilot episode's opening scene was filmed on-site, and the set was asked to remain there for its close adaptation of the historic setting.
-- The 2018 programme The Bletchley Circle: San Francisco is a spin-off of The Bletchley Circle . It takes place in San Francisco and features two characters from the original series.
+- The 2018 programme The Bletchley Circle: San Francisco is a spin-off of The Bletchley Circle. It takes place in San Francisco and features two characters from the original series.
 - Ian McEwan's television play The Imitation Game (1980) concludes at Bletchley Park.
 - Bletchley Park was featured in the sixth and final episode of the BBC TV documentary The Secret War (1977), presented and narrated by William Woodard. This episode featured interviews with Gordon Welchman, Harry Golombek, Peter Calvocoressi, F. W. Winterbotham, Max Newman, Jack Good, and Tommy Flowers.
 - The Agent Carter season 2 episode "Smoke & Mirrors" reveals that Agent Peggy Carter worked at Bletchley Park early in the war before joining the Strategic Scientific Reserve.

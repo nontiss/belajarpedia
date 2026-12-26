@@ -2,10 +2,10 @@
 title: Kredo Nikea
 category: Pengakuan iman Kristen
 summary: Kredo Nikea, disebut juga Syahadat Nikea atau Pengakuan Iman Nicea, merupakan pernyataan iman yang paling penting dalam Kekristenan Nikea atau Kekristenan arus utama. Kredo Nicea pertama kali diadopsi dalam Konsili Nikea I pada tahun 325.
-tags: pengakuan iman kristen, kredo, nikea
+tags: kredo, nikea
 ---
 
-Kredo Nikea, disebut juga Syahadat Nikea atau Pengakuan Iman Nicea, merupakan pernyataan iman yang paling penting dalam Kekristenan Nikea atau Kekristenan arus utama. Kredo Nicea pertama kali diadopsi dalam Konsili Nikea I pada tahun 325. Pada tahun 381, kredo ini diamendemen dalam Konsili Konstantinopel I. Bentuk yang telah diamendemen juga disebut sebagai Kredo Nikea atau sebagai Kredo Nikea-Konstantinopel (juga disebut Pengakuan Iman Nikea-Konstantinopel ) untuk menghindari kerancuan.
+Kredo Nikea, disebut juga Syahadat Nikea atau Pengakuan Iman Nicea, merupakan pernyataan iman yang paling penting dalam Kekristenan Nikea atau Kekristenan arus utama. Kredo Nicea pertama kali diadopsi dalam Konsili Nikea I pada tahun 325. Pada tahun 381, kredo ini diamendemen dalam Konsili Konstantinopel I. Bentuk yang telah diamendemen juga disebut sebagai Kredo Nikea atau sebagai Kredo Nikea-Konstantinopel (juga disebut Pengakuan Iman Nikea-Konstantinopel) untuk menghindari kerancuan.
 Konsili Nikea I (325) membahas ajaran Arius, seorang imam paroki dari Baukalis di Alexandria, Mesir. Arius mengajarkan bahwa Yesus bukanlah Allah, tetapi adalah makhluk ciptaan. Menurut Arius, ada saat di mana Putra (Yesus) tidak ada. Konsili Nikea I menolak ajaran Arius dan menganggapnya menyeleweng dari ajaran Gereja yang benar. Para Bapa Gereja yang hadir dalam konsili tersebut menegaskan ajaran Gereja bahwa Yesus (Putra Allah - Sabda Allah) sehakikat dengan Allah Bapa.
 Dalam Konsili Konstantinopel I (381) hal utama yang dibahas adalah ajaran Makedonius I, Patriarkh Konstantinopel. Makedonius mengajarkan bahwa Roh Kudus bukanlah Allah, tetapi adalah makhluk ciptaan dan adalah pelayan Bapa dan Putra. Konsili Konstantinopel I menolak ajaran Makedonius dan menegaskan bahwa Roh Kudus adalah Tuhan dan Allah yang setara dengan Bapa dan Putra. Dalam Konsili Konstantinopel I tersebut, Pengakuan Iman Nikea kembali diteguhkan dan diperluas pada bagian yang menerangkan Roh Kudus dan karya-Nya.
 ## Sejarah

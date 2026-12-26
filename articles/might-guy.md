@@ -1,11 +1,11 @@
 ---
 title: Might Guy
 category: Karakter Naruto
-summary: adalah karakter fiksi dari anime dan manga Naruto . Sifatnya selalu bersemangat dan berapi-api menyebabkan dirinya diberi gelar Might .
-tags: karakter naruto, ninja fiksi, might
+summary: adalah karakter fiksi dari anime dan manga Naruto. Sifatnya selalu bersemangat dan berapi-api menyebabkan dirinya diberi gelar Might.
+tags: ninja fiksi, might
 ---
 
-adalah karakter fiksi dari anime dan manga Naruto . Sifatnya selalu bersemangat dan berapi-api menyebabkan dirinya diberi gelar Might . Kata "Might" sendiri berasal dari sebuah humor sindiran untuk "pahlawan yang selalu bersemangat" yang muncul dalam beberapa cerita pahlawan super. Sebagai contoh, sebuah robot dari anime Might Gaine, Yuusha Tokkyuu Might Gaine , mendapatkan nama tersebut karena sikapnya yang selalu bersemangat dan terlihat "norak".
+adalah karakter fiksi dari anime dan manga Naruto. Sifatnya selalu bersemangat dan berapi-api menyebabkan dirinya diberi gelar Might. Kata "Might" sendiri berasal dari sebuah humor sindiran untuk "pahlawan yang selalu bersemangat" yang muncul dalam beberapa cerita pahlawan super. Sebagai contoh, sebuah robot dari anime Might Gaine, Yuusha Tokkyuu Might Gaine, mendapatkan nama tersebut karena sikapnya yang selalu bersemangat dan terlihat "norak".
 ## Latar belakang
 Guy berbadan kurus dengan otot besar, mirip seperti Bruce Lee. Dia adalah saingan terberat Kakashi dan memimpin sebuah tim yang beranggotakan Neji Hyuga, Rock Lee dan Tenten yang selalu ia membanding-bandingkan dengan Tim 7 asuhan Kakashi. Ia juga yang (mungkin) memberikan pengaruh besar pada penampilan maupun sifat Lee. Rambutnya yang super nge-bob juga ditiru oleh Lee. Dia juga punya ciri khas pose lelaki sejati yang membuatnya tampak eksentrik. Meskipun demikian, dia bisa terlihat serius.
 ## Kemampuan
@@ -18,7 +18,7 @@ Guy juga bisa membuka delapan gerbang Hachimon hingga gerbang ke delapan tanpa k
 ## Naruto
 ## Ujian Chuunin
 Kemunculan pertama Guy adalah ujian chuunin. Ketika Lee yang saat itu menantang sasuke bertarung satu lawan satu, dia datang dan mengintervensi pertarungan tersebut. Pada mulanya yang muncul hanyalah seekor kura-kura yang secara mengejutkan dipanggil guru oleh Lee. Ternyata guru sebenarnya adalah maito Guy ini. Dia muncul sebagai orang yang mengaku-ngaku sebagai rival terberat kakashi.
-Ketika ujian babak utama berlangsung, dia mengizinkan Lee untuk melepas beban di kakinya. Dia juga mengizinkan penggunaan jurus terlarang, Urarenge . Ketika Lee hampir dihabisi oleh Gaara, dia menyelamatkannya, yang membuat gaara syok karena tidak pernah mengenal rasa kasih sayang hampir selama hidupnya. Ketika para shinobi Suna dan Oto menyerbu Konoha, dia dan jounin-jounin konoha lain bahu membahu menghabisi para penyerbu. Dia memperlihatkan kemampuan taijutsu-nya yang tidak kalah dari Lee.
+Ketika ujian babak utama berlangsung, dia mengizinkan Lee untuk melepas beban di kakinya. Dia juga mengizinkan penggunaan jurus terlarang, Urarenge. Ketika Lee hampir dihabisi oleh Gaara, dia menyelamatkannya, yang membuat gaara syok karena tidak pernah mengenal rasa kasih sayang hampir selama hidupnya. Ketika para shinobi Suna dan Oto menyerbu Konoha, dia dan jounin-jounin konoha lain bahu membahu menghabisi para penyerbu. Dia memperlihatkan kemampuan taijutsu-nya yang tidak kalah dari Lee.
 ## Pencarian Tsunade
 Setelah penyerbuan selesai, sesaat Konoha dalam keadaan aman. Namun kekuatan militer desa turun drastis akibat penyerbuan itu. Dua anggota Akatsuki, Kisame dan Itachi menyusup ke konoha untuk mengambil Naruto. Usaha ini terdeteksi oleh kakashi dan memanggil jounin-jounin lain untuk menghadapi penyusup tersebut. Guy datang pada saat-saat terakhir dan menyelamatkan Kakashi dari mangekyou sharingan milik Itachi.
 Ketika mendengar kedatangan Itachi, sasuke yang baru sadar mengejar Naruto. Namun, dia dengan mudah dikalahkan. Setelah lagi-lagi kedua orang itu melarikan diri dari Jiraiya, Guy yang datang agak terlambat malah menyerang sannin tersebut dengan tendangan ala Kamen Rider. Dia lalu menggotong Sasuke yang tidak sadarkan diri ke Konoha.

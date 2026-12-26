@@ -16,16 +16,16 @@ Untuk sektor peternakan, desa Sungkai Baru cukup memiliki variasi jenis hewan, y
 Untuk Hasil Peternakan, khususnya ayam, peternak ayam desa Sungkai Baru memasok hasil ternaknya, terutama ayam ke kota Martapura, Banjarbaru dan Banjarmasin. Meskipun desa Sungkai Baru sendiri, berbatasan langsung dengan Kabupaten Tapin. Pertanian pula memiliki hal serupa, tapi berbeda sedikit dengan peternakan, kebanyakan hasil pertanian didistribusikan ke pusat kabupaten, Bahan pangan & hasil karet.
 ## Geografis
 Desa Sungkai Baru memiliki kondisi geografis perbukitan dan juga persawahan dataran rendah. Dengan luas dataran rendah seluas 1593,75 ha dan kawasan berbukit-bukit seluas 531,25 ha. Berada di ketinggian 15–60 mdpl. Kondisi daerah didominasi dataran tinggi dan persawahan. Desa Sungkai Baru juga langsung dilewati oleh Jl. A. Yani yang merupakan akses utama Provinsi sehingga akses menuju desa bisa dibilang mudah.
-Desa Sungkai Baru memiliki luas wilayah 2.125 ha dengan batas wilayah sebagai berikut :
+Desa Sungkai Baru memiliki luas wilayah 2.125 ha dengan batas wilayah sebagai berikut:
 Topografi desa Sungkai Baru didominasi oleh perbukitan, dan jenis tanah terbagi dua, yaitu tanah kering & tanah basah, sebagian tanah lain diolah menjadi lahan persawahan serta perkebunan, dan sisanya adalah lahan tidur. Desa Sungkai Baru memilik satu buah aliran sungai, yaitu sungai Tungkap, yang mengalir melintasi perbatasan kabupaten Tapin. Dengan kontur tanah perbukitan kebanyakan lahan digunakan untuk sektor perkebunan karet dengan tanah perkebunan rakyat (PIR) seluas 745 ha, Tanah Perkebunan Negara seluas 247 ha. Dan sisanya perkebunan perorangan.
-Penggunaan lahan di Desa Berangas Timur adalah sebagai berikut :
+Penggunaan lahan di Desa Berangas Timur adalah sebagai berikut:
 - Untuk Permukiman dan Perumahan.
 - Untuk Sekolah dan Perkantoran,
 - Untuk Tempat Peribadatan.
 - Untuk Pemakam.
 - Daerah Tambang
 - Usaha Perikanan
-- Lainnya (Sawah, Kebun ,dll).
+- Lainnya (Sawah, Kebun,dll).
 Ditinjau dari letak geografis desa Sungkai Baru merupakan daerah beriklim tropis dan dipengaruhi musim hujan 2-5 Bulan. Berdasarkan data Profil desa Sungkai baru, desa sungkai baru mempunyai curah hujan 2765 mm/tahun dengan tingkat kelembapan mencapai 25 % serta suhu rata-rata harian 28-30 0 C.
 Keadaan wilayah penyebaran kependudukan Desa Sungkai Baru tidak terlalu padat dan terbagi (menyebar) atau terpisah pisah dalam suatu perkampungan, komplek perumahan dan wilayah perkebunan atau usaha dan persawahan sehingga tidak menimbulkan kekumuhan atau kesemrawutan tata wilayah atau tata ruang Desa.
 Dengan kondisi wilayah gegrafis kependudukan tersebut hal ini mengurangi terjadinya konflik sosial antar warga. Penduduk di Desa Sungkai Baru ini sebagian besar didominasi penduduk asli suku Banjar dan dayak. Juga terdapat suku lain seperti madura yang berjumlah cukup banyak di Rt.3 desa. Keadaan suku yang juga bermacam-macam hampir tidak pernah terjadi konflik sosial, apalagi konflik sara, agama dan Latent. Hal itu di sebabkan masih banyaknya tokoh-tokoh masyarakat yang mereka segani dan hormati serta masih menjunjung tinggi sikap saling hormat menghormati antar sesama dan tidak membedakan asal-usul serta agamanya dan tingkat toleransi masih cukup tinggi dengan Hampir seluruh penduduk desa penganut agama Islam.

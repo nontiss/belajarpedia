@@ -1,11 +1,11 @@
 ---
 title: Muna masyari
 category: Kutipan
-summary: Muna Masyari adalah nama pena dari Munawaroh Masyari , seorang penulis dan cerpenis yang lahir di Pamekasan, Madura, pada 26 Desember 1985.
+summary: Muna Masyari adalah nama pena dari Munawaroh Masyari, seorang penulis dan cerpenis yang lahir di Pamekasan, Madura, pada 26 Desember 1985.
 tags: masyari
 ---
 
-Muna Masyari adalah nama pena dari Munawaroh Masyari , seorang penulis dan cerpenis yang lahir di Pamekasan, Madura, pada 26 Desember 1985. Ia tinggal di Desa Larangan Badung, Kecamatan Palengaan, Kabupaten Pamekasan, dan dalam kehidupan sehari-hari juga bekerja sebagai penjahit pakaian. Menulis dan menjahit menjadi dua aktivitas yang berjalan berdampingan dalam kehidupannya. Muna mengatakan bahwa ia sering memperoleh ide untuk menulis ketika sedang mengerjakan pesanan jahitan.
+Muna Masyari adalah nama pena dari Munawaroh Masyari, seorang penulis dan cerpenis yang lahir di Pamekasan, Madura, pada 26 Desember 1985. Ia tinggal di Desa Larangan Badung, Kecamatan Palengaan, Kabupaten Pamekasan, dan dalam kehidupan sehari-hari juga bekerja sebagai penjahit pakaian. Menulis dan menjahit menjadi dua aktivitas yang berjalan berdampingan dalam kehidupannya. Muna mengatakan bahwa ia sering memperoleh ide untuk menulis ketika sedang mengerjakan pesanan jahitan.
 ## Kutipan Muna Masyari
 ## Tentang sastra dan budaya Madura
 “Memang banyak penulis yang menggali budaya Madura, tapi sebagian besar dari mereka menuliskannya dalam bentuk puisi. Kalau pun ada versi prosa, itu sedikit dan dari sudut pandang maskulin. Maka dari itulah, saya menuliskannya dari sudut pandang perempuan.”
@@ -24,7 +24,7 @@ Membaca menjadi bagian penting dalam proses kreatif Muna Masyari. Baginya, kemam
 ## Tentang karya sastra
 Karya-karya Muna Masyari banyak berkaitan dengan kehidupan masyarakat Madura. Tradisi, hubungan sosial, keluarga, dan pengalaman perempuan menjadi bagian dari persoalan yang muncul dalam karya-karyanya.
 Salah satu karya yang dikenal adalah cerpen “Gentong Tua”. Karya tersebut menjadi bagian dari tulisan Muna Masyari yang menghadirkan kehidupan dan budaya masyarakat Madura dalam bentuk cerita pendek.
-Selain cerpen, Muna Masyari juga menulis Kasur Tanah , Damar Kambang , dan Kembang Selir . Karya-karya tersebut memperlihatkan perhatiannya terhadap kehidupan masyarakat, tradisi, serta persoalan sosial yang berkaitan dengan kehidupan perempuan.
+Selain cerpen, Muna Masyari juga menulis Kasur Tanah, Damar Kambang, dan Kembang Selir. Karya-karya tersebut memperlihatkan perhatiannya terhadap kehidupan masyarakat, tradisi, serta persoalan sosial yang berkaitan dengan kehidupan perempuan.
 ## Refrensi
 
 Sumber: Wikikutip Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikiquote.org/wiki/Muna_masyari

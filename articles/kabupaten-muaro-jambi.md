@@ -2,7 +2,7 @@
 title: Kabupaten Muaro Jambi
 category: Kabupaten Muaro Jambi
 summary: Kabupaten Muaro Jambi adalah sebuah kabupaten yang terletak di Provinsi Jambi, Indonesia. Kabupaten ini merupakan kabupaten dengan penduduk terbanyak di provinsi Jambi, dengan populasi sebanyak 457.238 jiwa pada semester 2 tahun 2024.
-tags: kabupaten muaro jambi, kabupaten di jambi, kabupaten di indonesia, kabupaten, muaro
+tags: kabupaten di jambi, kabupaten di indonesia, kabupaten, muaro
 ---
 
 Kabupaten Muaro Jambi adalah sebuah kabupaten yang terletak di Provinsi Jambi, Indonesia. Kabupaten ini merupakan kabupaten dengan penduduk terbanyak di provinsi Jambi, dengan populasi sebanyak 457.238 jiwa pada semester 2 tahun 2024. Kota Jambi sebagai ibukota provinsi Jambi, merupakan enklave dari kabupaten ini. Ibukota Muaro Jambi berada di Sengeti.

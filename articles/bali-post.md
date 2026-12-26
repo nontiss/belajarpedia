@@ -2,7 +2,7 @@
 title: Bali Post
 category: Surat kabar di Bali
 summary: Bali Post adalah sebuah surat kabar harian ibu kota provinsi yang terbit di Jalan Kepundung Nomor. 67, Kawasan Desa Daun Puri Kangin, Kecamatan Denpasar Timur, Kota Denpasar, Bali, Indonesia.
-tags: surat kabar di bali
+tags:
 ---
 
 Bali Post adalah sebuah surat kabar harian ibu kota provinsi yang terbit di Jalan Kepundung Nomor. 67, Kawasan Desa Daun Puri Kangin, Kecamatan Denpasar Timur, Kota Denpasar, Bali, Indonesia. Harian Pagi Bali Post yang mengklaim sebagai "Pengemban Pengamal Pancasila" merupakan harian terbesar di Kota Denpasar dan merupakan salah satu harian dengan oplah terbesar di Bali.

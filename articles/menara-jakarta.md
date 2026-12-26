@@ -2,7 +2,7 @@
 title: Menara Jakarta
 category: Menara di Indonesia
 summary: Menara Jakarta adalah sebuah menara yang pernah dicanangkan di ibu kota Jakarta, Indonesia, terletak di kawasan Kota Baru Bandar Kemayoran di Pademangan, Jakarta Utara.
-tags: menara di indonesia, bangunan dan struktur di jakarta, pencakar langit di jakarta, menara, jakarta
+tags: bangunan dan struktur di jakarta, pencakar langit di jakarta, menara, jakarta
 ---
 
 Menara Jakarta adalah sebuah menara yang pernah dicanangkan di ibu kota Jakarta, Indonesia, terletak di kawasan Kota Baru Bandar Kemayoran di Pademangan, Jakarta Utara. Menara ini memiliki tinggi 558 meter setelah sempat gagal pada kisaran 2000-2001, pihak terkait menyatakan untuk menghentikan proyek prestisius ini. Jika dilanjutkan, gedung ini masuk ke dalam jajaran gedung-gedung tertinggi di dunia.
@@ -74,7 +74,7 @@ Sudwikatmono sebagai pemilik proyek ini pada masa itu, membantah jika menaranya 
 mercusuar. Alasannya, tidak seperti Monas yang dibangun pemerintah, Menara Trilogi ini murni dibuat oleh swasta. Mensesneg Moerdiono menanggapi mengenai kesenjangan sosial yang ironi dengan proyek ini hanya menerangkan manfaat teknis bagi dunia arsitektur, konstruksi, dan dunia penyiaran radio dan
 televisi. Rencananya, pucuk menara memang bakal dijadikan pacak antena radio dan televisi.
 ## Gereja Bethany Indonesia
-Pada periode pembangunan kembali sejak tahun 2006, salah satu kontroversi yang cukup mengemuka mengenai Menara Jakarta adalah bahwa Menara ini akan menjadi Christian Center yang didukung oleh Gereja Bethany Indonesia. Pasalnya, Presiden Komisaris pengembang proyek ini, PT Prasada Japa Pamudja adalah Abraham Alex Tanuseputra yang saat itu menjabat sebagai Ketua Umum Sinode Gereja Bethany Indonesia, dan proyek ini sering disebut sebagai Menara Doa Jakarta atau Jakarta Revival Center .
+Pada periode pembangunan kembali sejak tahun 2006, salah satu kontroversi yang cukup mengemuka mengenai Menara Jakarta adalah bahwa Menara ini akan menjadi Christian Center yang didukung oleh Gereja Bethany Indonesia. Pasalnya, Presiden Komisaris pengembang proyek ini, PT Prasada Japa Pamudja adalah Abraham Alex Tanuseputra yang saat itu menjabat sebagai Ketua Umum Sinode Gereja Bethany Indonesia, dan proyek ini sering disebut sebagai Menara Doa Jakarta atau Jakarta Revival Center.
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Menara_Jakarta

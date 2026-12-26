@@ -2,7 +2,7 @@
 title: Dassault-Breguet Super Étendard
 category: Pesawat tempur Prancis
 summary: Dassault-Breguet Super Étendard (Prancis untuk "pertempuran standar") adalah sebuah pesawat tempur supersonik yang dibawa kapal induk Prancis dirancang untuk layanan dengan Angkatan Laut Prancis.
-tags: pesawat tempur prancis, pesawat terbang berbasis kapal induk, pesawat terbang dassault, dassault, breguet
+tags: pesawat terbang berbasis kapal induk, pesawat terbang dassault, dassault, breguet
 ---
 
 Dassault-Breguet Super Étendard (Prancis untuk "pertempuran standar") adalah sebuah pesawat tempur supersonik yang dibawa kapal induk Prancis dirancang untuk layanan dengan Angkatan Laut Prancis. Pesawat ini memasuki layanan pada bulan Juni 1978 dan pertama kali digunakan dalam pertempuran oleh Argentina selama 1982 Perang Falklands.

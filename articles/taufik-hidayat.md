@@ -1,11 +1,11 @@
 ---
 title: Taufik Hidayat
 category: Pemain bulu tangkis putra Indonesia
-summary: Taufik Hidayat ( ) adalah mantan atlet bulu tangkis tunggal putra Indonesia yang meraih emas Olimpiade 2004 mengalahkan Shon Seung-mo dari Korea Selatan di babak final, dan Kejuaraan Dunia 2005.
-tags: pemain bulu tangkis putra indonesia, atlet juara dunia indonesia, olahragawan indonesia peraih medali olimpiade, taufik, hidayat
+summary: Taufik Hidayat adalah mantan atlet bulu tangkis tunggal putra Indonesia yang meraih emas Olimpiade 2004 mengalahkan Shon Seung-mo dari Korea Selatan di babak final, dan Kejuaraan Dunia 2005.
+tags: atlet juara dunia indonesia, olahragawan indonesia peraih medali olimpiade, taufik, hidayat
 ---
 
-Taufik Hidayat ( ) adalah mantan atlet bulu tangkis tunggal putra Indonesia yang meraih emas Olimpiade 2004 mengalahkan Shon Seung-mo dari Korea Selatan di babak final, dan Kejuaraan Dunia 2005. Selain itu, ia juga juara Pesta Olahraga Asia 2002 dan 2006. Saat ini, Taufik menjabat sebagai Wakil Menteri Pemuda dan Olahraga.
+Taufik Hidayat adalah mantan atlet bulu tangkis tunggal putra Indonesia yang meraih emas Olimpiade 2004 mengalahkan Shon Seung-mo dari Korea Selatan di babak final, dan Kejuaraan Dunia 2005. Selain itu, ia juga juara Pesta Olahraga Asia 2002 dan 2006. Saat ini, Taufik menjabat sebagai Wakil Menteri Pemuda dan Olahraga.
 Pada 30 Januari 2009, Taufik mundur dari Pelatnas Cipayung, Setelah itu ia menjadi pemain profesional. Pada November 2012, Taufik membangun sebuah pusat pelatihan bulu tangkis yang bernama Taufik Hidayat Arena (THA), berlokasi di Ciracas, Jakarta Timur. Taufik juga kerap memberi kritik performa timnas, utamanya dari sektor tunggal putra.
 Ia telah enam kali menjuarai Indonesia Terbuka: 1999, 2000, 2002, 2003, 2004, dan 2006.
 ## Ringkasan karier

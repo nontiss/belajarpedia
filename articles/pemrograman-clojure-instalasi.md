@@ -9,8 +9,8 @@ Distribusi Clojure hanya terdiri atas 1 berkas: clojure-1.4.0.zip. Proses instal
 Setelah JDK terinstall, unduh distribusi Clojure di Versi terakhir pada saat buku ini ditulis adalah versi 1.4.0. Berikut ini adalah hasil unduhan tersebut:
 [bpdp@bpdp-arch clojure]$ ls -la
 total 4468
-drwxr-xr-x 2 bpdp users 4096 Jul 15 01:11 .
-drwxr-xr-x 4 bpdp users 4096 Jul 15 01:11 ..
+drwxr-xr-x 2 bpdp users 4096 Jul 15 01:11.
+drwxr-xr-x 4 bpdp users 4096 Jul 15 01:11..
 - rw-r--r-- 1 bpdp users 4553941 Jul 15 01:11 clojure-1.4.0.zip
 [bpdp@bpdp-arch clojure]$
 Untuk menginstall Clojure, cukup mengekstrak distribusi Clojure tersebut sebagai berikut:

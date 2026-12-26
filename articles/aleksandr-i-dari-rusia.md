@@ -1,11 +1,11 @@
 ---
 title: Aleksandr I dari Rusia
 category: Kelahiran 1777
-summary: Aleksandr I ( ) ( ) adalah Kaisar Rusia yang berkuasa pada 23 Maret 1801 sampai 1 Desember 1825. Dia juga orang Rusia pertama yang menjadi Raja Polandia dan memerintah pada 1815–1825.
-tags: kelahiran 1777, kematian 1825, kaisar dan maharani rusia, aleksandr, rusia
+summary: Aleksandr I adalah Kaisar Rusia yang berkuasa pada 23 Maret 1801 sampai 1 Desember 1825. Dia juga orang Rusia pertama yang menjadi Raja Polandia dan memerintah pada 1815–1825.
+tags: kematian 1825, kaisar dan maharani rusia, aleksandr, rusia
 ---
 
-Aleksandr I ( ) ( ) adalah Kaisar Rusia yang berkuasa pada 23 Maret 1801 sampai 1 Desember 1825. Dia juga orang Rusia pertama yang menjadi Raja Polandia dan memerintah pada 1815–1825.
+Aleksandr I adalah Kaisar Rusia yang berkuasa pada 23 Maret 1801 sampai 1 Desember 1825. Dia juga orang Rusia pertama yang menjadi Raja Polandia dan memerintah pada 1815–1825.
 Dalam urusan dalam negeri, Aleksadr juga melakukan berbagai pembaruan sosial dan dalam pendidikan, dengan sistem pendidikan yang lebih berorientasi agamais. Dalam masalah luar negeri, Aleksandr memerintah Rusia pada masa Peperangan Napoleon berkobar. Hubungannya sendiri dengan Prancis sendiri berubah-ubah, dari netral, musuh, hingga sekutu. Dia juga membentuk Aliansi Suci guna menekan gerakan revolusi yang mengancam kedudukan kepala monarki Kristen yang sah.
 ## Latar belakang
 Aleksandr lahir pada masa kekuasaan neneknya, Maharani Yekaterina II. Ayahnya adalah Pavel, putra Yekaterina. Ibunya adalah Sophie Marie Dorothea, putri Adipati Württemberg, yang kemudian berganti nama menjadi Maria Fyodorovna setelah masuk agama Ortodoks Rusia.

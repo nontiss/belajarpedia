@@ -2,7 +2,7 @@
 title: Djoenaedi Joesoef
 category: Tionghoa-Indonesia
 summary: Djoenaedi Joesoef adalah pendiri/founder dari PT Konimex Solo, penerima anugerah Entrepreneur of The Year 2003 dari lembaga Ernst & Young, yang kemudian mewakili Indonesia dalam Ernst & Young World Entrepreneur of the Year 2004 di Monaco.
-tags: tionghoa-indonesia, wirausahawan farmasi indonesia, djoenaedi, joesoef
+tags: wirausahawan farmasi indonesia, djoenaedi, joesoef
 ---
 
 Djoenaedi Joesoef adalah pendiri/founder dari PT Konimex Solo, penerima anugerah Entrepreneur of The Year 2003 dari lembaga Ernst & Young, yang kemudian mewakili Indonesia dalam Ernst & Young World Entrepreneur of the Year 2004 di Monaco.

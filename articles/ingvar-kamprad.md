@@ -1,13 +1,13 @@
 ---
 title: Ingvar Kamprad
 category: Tokoh dari kotamadya Älmhult
-summary: Feodor Ingvar Kamprad ( ; ) adalah taipan bisnis Swedia. Ia merupakan pendiri IKEA, sebuah perusahaan ritel furnitur multinasional.
-tags: tokoh dari kotamadya älmhult, tokoh swedia keturunan jerman, pebisnis ritel, ingvar, kamprad
+summary: Feodor Ingvar Kamprad adalah taipan bisnis Swedia. Ia merupakan pendiri IKEA, sebuah perusahaan ritel furnitur multinasional.
+tags: tokoh swedia keturunan jerman, pebisnis ritel, ingvar, kamprad
 ---
 
-Feodor Ingvar Kamprad ( ; ) adalah taipan bisnis Swedia. Ia merupakan pendiri IKEA, sebuah perusahaan ritel furnitur multinasional.
+Feodor Ingvar Kamprad adalah taipan bisnis Swedia. Ia merupakan pendiri IKEA, sebuah perusahaan ritel furnitur multinasional.
 ## Kehidupan awal
-Kamprad lahir di Pjätteryd (sekarang bagian dari Kotamadya Älmhult), län Kronobergs, di Småland, Swedia, dari pasangan Frans Feodor Kamprad yang lahir di Jerman dan datang ke Swedia pada usia satu tahun, dan Berta Linnéa Matilda Nilsson. Kakek dari sisi bapaknya, Erdman Achim Kamprad, berasal dari Thuringen, sedangkan ibunya, Franzisca Glatz, lahir di Bohemia. Marga Kamprad adalah varian "Kamerad" yang sudah ada sejak abad ke-15. Ibu Achim Kamprad adalah sepupu Paul von Hindenburg. Achim membeli pertanian Elmtaryd (ejaan standar: Älmtaryd ) di dekat desa kecil Agunnaryd (sekarang bagian dari Kotamadya Ljungby) di provinsi Småland. Ia bunuh diri beberapa tahun setelah Frans Feodor lahir dan mewariskan pertaniannya ke Franzisca, lalu Franz Feodor. Ingvar Kamprad tinggal di pertanian ini bersama orang tuanya, kakaknya, dan neneknya, sejak usia 6 tahun.
+Kamprad lahir di Pjätteryd (sekarang bagian dari Kotamadya Älmhult), län Kronobergs, di Småland, Swedia, dari pasangan Frans Feodor Kamprad yang lahir di Jerman dan datang ke Swedia pada usia satu tahun, dan Berta Linnéa Matilda Nilsson. Kakek dari sisi bapaknya, Erdman Achim Kamprad, berasal dari Thuringen, sedangkan ibunya, Franzisca Glatz, lahir di Bohemia. Marga Kamprad adalah varian "Kamerad" yang sudah ada sejak abad ke-15. Ibu Achim Kamprad adalah sepupu Paul von Hindenburg. Achim membeli pertanian Elmtaryd (ejaan standar: Älmtaryd) di dekat desa kecil Agunnaryd (sekarang bagian dari Kotamadya Ljungby) di provinsi Småland. Ia bunuh diri beberapa tahun setelah Frans Feodor lahir dan mewariskan pertaniannya ke Franzisca, lalu Franz Feodor. Ingvar Kamprad tinggal di pertanian ini bersama orang tuanya, kakaknya, dan neneknya, sejak usia 6 tahun.
 ## Karier
 Kamprad mulai berbisnis sejak muda. Ia mulai menjual korek api pada usia lima tahun. Pada usia tujuh tahun, ia mulai berjualan ke tetangga-tetangganya menggunakan sepeda. Ia mengetahui bahwa korek api dapat dibeli secara grosir dan murah di Stockholm, lalu menjualnya satu-satu dengan harga murah dan masih bisa mengambil untung. Dari situ, ia mulai berjualan ikan, dekorasi pohon Natal, benih, pulpen, dan pensil. Ketika Kamprad menginjak usia 17 tahun, bapaknya memberi hadiah uang tunai karena Kamprad telah menyelesaikan studinya.
 IKEA didirikan tahun 1943 dan menjual beberapa replika meja dapur karya pamannya, Ernst. Pada tahun 1948, Kamprad memperluas portofolionya dengan merambah industri furnitur. Ia memproduksi barang sesuai pesanan.
@@ -17,7 +17,7 @@ Stichting INGKA Foundation yang teregistrasi di Belanda merupakan singkatan nama
 Pada Maret 2010, majalah Forbes memperkirakan kekayaan Kamprad mencapai US$23 miliar dan menempatkan dirinya sebagai orang terkaya di dunia ke-11. Satu tahun kemudian, peringkatnya turun ke #162 setelah pengacaranya merilis dokumen yang membuktikan bahwa yayasan miliknya di Liechtenstein adalah pemilik IKEA dan anggaran dasarnya melarang Kamprad beserta keluarganya mengambil untung. Forbes melaporkan bahwa kekayaan bersih Kamprad per Februari 2016 mencapai $3,4 miliar.
 ## Karya
 Meski dikenal sebagai tokoh yang tertutup, Kamprad menerbitkan beberapa buku. Ia pertama kali menjelaskan sifatnya yang hemat dan sederhana dalam manifesto berjudul A Testament of a Furniture Dealer tahun 1976.
-Kamprad juga bekerja sama dengan wartawan Swedia, Bertil Torekull, menulis buku Leading by Design: The IKEA Story . Dalam buku autobiografinya, Kamprad menjelaskan pemikirannya dan jatuh bangunnya saat mendirikan IKEA.
+Kamprad juga bekerja sama dengan wartawan Swedia, Bertil Torekull, menulis buku Leading by Design: The IKEA Story. Dalam buku autobiografinya, Kamprad menjelaskan pemikirannya dan jatuh bangunnya saat mendirikan IKEA.
 ## Kehidupan pribadi
 Kamprad dan istri pertamanya, Kerstin Wadling, mengadopsi seorang putri, Annika. Mereka memiliki tiga anak: Peter, Jonas, dan Mathias.
 Ia tinggal di Épalinges, Swiss, pada tahun 1976 sampai 2014. Kamprad pulang ke Småland, Swedia, pada Maret 2014 setelah 40 tahun tinggal di luar negeri. Saat bekerja dengan produsen furnitur di Polandia pada awal kariernya, Kamprad mulai mengalami alkoholisme. Pada tahun 2004, ia mengaku bahwa konsumsi minuman kerasnya sudah tidak separah dulu.

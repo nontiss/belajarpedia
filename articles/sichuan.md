@@ -1,18 +1,18 @@
 ---
 title: Sichuan
 category: Sichuan
-summary: Sichuan ( , juga pernah dieja sebagai Szechwan atau Szechuan ) adalah sebuah provinsi milik Republik Rakyat Tiongkok di sebelah baratlaut.
-tags: sichuan, artikel mengandung aksara han, artikel yang dimintakan pemeriksaan atas penerjemahannya
+summary: Sichuan (juga pernah dieja sebagai Szechwan atau Szechuan) adalah sebuah provinsi milik Republik Rakyat Tiongkok di sebelah baratlaut.
+tags: artikel mengandung aksara han, artikel yang dimintakan pemeriksaan atas penerjemahannya
 ---
 
-Sichuan ( , juga pernah dieja sebagai Szechwan atau Szechuan ) adalah sebuah provinsi milik Republik Rakyat Tiongkok di sebelah baratlaut. Nama mutakhir provinsi ini, "四川", merupakan singkatan dari "四川路" (Sì Chuānlù), atau "Empat rangkaian sungai", yang juga merupakan singkatan dari "川峡四路" (Chuānxiá Sìlù), atau "Empat pertemuan sungai dan tebing", dinamai sedemikian mengikuti pembagian rangkaian yang ada menjadi empat bagian pada masa Wangsa Song Utara. Ibu kotanya berada di Chengdu, sebuah pusat ekonomi yang penting di Tiongkok Barat. Provinsi ini kaya akan situs-situs bersejarah.
+Sichuan (juga pernah dieja sebagai Szechwan atau Szechuan) adalah sebuah provinsi milik Republik Rakyat Tiongkok di sebelah baratlaut. Nama mutakhir provinsi ini, "四川", merupakan singkatan dari "四川路" (Sì Chuānlù), atau "Empat rangkaian sungai", yang juga merupakan singkatan dari "川峡四路" (Chuānxiá Sìlù), atau "Empat pertemuan sungai dan tebing", dinamai sedemikian mengikuti pembagian rangkaian yang ada menjadi empat bagian pada masa Wangsa Song Utara. Ibu kotanya berada di Chengdu, sebuah pusat ekonomi yang penting di Tiongkok Barat. Provinsi ini kaya akan situs-situs bersejarah.
 ## Asal nama
 Nama yang kini digunakan "四川", adalah turunan dari "四川路" (Sì Chuānlù), atau berarti "sungai empat lu" (lu berarti sirkuit atau pembagian pemerintahan secara geografis), yang merupakan turunan dari "川峡四路" (Chuānxiá Sìlù), yang berarti "sungai empat lu dan ngarai", yang merujuk kepada pembagian wilayah ini atas empat lu selama pemerintahan Dinasti Song bagian utara.
 ## Demografi
 Mayoritas penduduk provinsi ini adalah Suku Han, yang terpencar di seluruh wilayah kecuali di daerah barat jauh. Dengan demikian minoritas seperti Tibetan, Yi, Qiang, dan Naxi bisa terlihat di daerah barat, membentuk transisi antara budaya Asia Tengah dan Asia Timur.
 Sichuan merupakan provinsi keempat dengan penduduk terbanyak di Tiongkok, setelah Guangdong, Shandong, dan Henan.
 ## Geografi
-Sichuan saat ini memiliki 2 kawasan dengan sifat geografis yang sangat berbeda. Bagian timur provinsi ini terdiri dari Lembah Sichuan yang subur, sedangkan bagian baratnya terdiri dari pegunungan-pegunungan yang membentuk bagian paling timur dari Plato Tibetan, secara umum dikenal sebagai Pegunungan Hengduan. Dari semua gunung ini, Pegunungan Daxue memiliki titik tertinggi di provinsi ini, Gongga Shan, dengan ketinggian .
+Sichuan saat ini memiliki 2 kawasan dengan sifat geografis yang sangat berbeda. Bagian timur provinsi ini terdiri dari Lembah Sichuan yang subur, sedangkan bagian baratnya terdiri dari pegunungan-pegunungan yang membentuk bagian paling timur dari Plato Tibetan, secara umum dikenal sebagai Pegunungan Hengduan. Dari semua gunung ini, Pegunungan Daxue memiliki titik tertinggi di provinsi ini, Gongga Shan, dengan ketinggian.
 Lempeng tektonik membentuk patahan Longmen Shan, yang menjadikan tempat ini sebagai lokasi dari gempa tahun 2008.
 Sichuan berbatasan dengan Qinghai di barat daya, Gansu di utara, Shaanxi di timur laut, Chongqing di timur, Guizhou di tenggara, Yunnan di selatan, dan Tibet di bagian barat.
 ## Transportasi

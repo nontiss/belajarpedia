@@ -1,11 +1,11 @@
 ---
 title: Vincentius a Paulo
 category: Tokoh Katolik Prancis
-summary: Vincentius a Paulo ( Vincensius a Paulo ; ) adalah seorang kudus (santo) dan tokoh pembaru Gereja Katolik Prancis.
-tags: tokoh katolik prancis, tokoh katolik, tokoh kristen, vincentius, paulo
+summary: Vincentius a Paulo (Vincensius a Paulo) adalah seorang kudus (santo) dan tokoh pembaru Gereja Katolik Prancis.
+tags: tokoh katolik, tokoh kristen, vincentius, paulo
 ---
 
-Vincentius a Paulo ( Vincensius a Paulo ; ) adalah seorang kudus (santo) dan tokoh pembaru Gereja Katolik Prancis. Di Indonesia nama "Vincentius a Paulo" dipakai oleh rumah sakit Katolik di Surabaya, SD dan SMP Katolik di Garum, Blitar dan Surabaya, satu paroki di Surabaya (Jalan Widodaren) dan satu paroki di Kediri, juga di Batulicin, Kalimantan Selatan, sejak tahun 1972 bertambah dengan satu Paroki di Malang (Jalan Ananas) juga SMA Seminari di Garum, Blitar, Jawa Timur, dan panti asuhan di Jakarta (Jl. Otto Iskandardinata No. 76 A, Kelurahan Bidara Cina, Kecamatan Jatinegara, Jakarta Timur). Vincentius juga disebut “Bapak orang miskin” karena cinta dan pelayanannya kepada orang miskin. Oleh Paus Leo XIII, Paus pencetus Ajaran Sosial Gereja, Vincentius dideklarasikan sebagai santo pelindung ( patron saint ) karya amal cinta kasih Gereja Katolik (bersama Santa Luisa de Marillac pada waktu Paus Yohanes XXIII dalam suratnya Omnibus Mater ).
+Vincentius a Paulo (Vincensius a Paulo) adalah seorang kudus (santo) dan tokoh pembaru Gereja Katolik Prancis. Di Indonesia nama "Vincentius a Paulo" dipakai oleh rumah sakit Katolik di Surabaya, SD dan SMP Katolik di Garum, Blitar dan Surabaya, satu paroki di Surabaya (Jalan Widodaren) dan satu paroki di Kediri, juga di Batulicin, Kalimantan Selatan, sejak tahun 1972 bertambah dengan satu Paroki di Malang (Jalan Ananas) juga SMA Seminari di Garum, Blitar, Jawa Timur, dan panti asuhan di Jakarta (Jl. Otto Iskandardinata No. 76 A, Kelurahan Bidara Cina, Kecamatan Jatinegara, Jakarta Timur). Vincentius juga disebut “Bapak orang miskin” karena cinta dan pelayanannya kepada orang miskin. Oleh Paus Leo XIII, Paus pencetus Ajaran Sosial Gereja, Vincentius dideklarasikan sebagai santo pelindung (patron saint) karya amal cinta kasih Gereja Katolik (bersama Santa Luisa de Marillac pada waktu Paus Yohanes XXIII dalam suratnya Omnibus Mater).
 ## Selintas Riwayat Hidup
 Vincentius lahir tanggal 24 April 1581 di desa kecil Poy, Dax, Prancis Selatan, dari keluarga petani miskin. Selanjutnya, ia dijual ke pelbagai orang selama dua tahun hingga akhirnya ia berhasil menyelamatkan diri dan kembali ke Prancis.
 Langkah selanjutnya sebagai seorang imam, Vincentius berusaha mencari uang. Pertama-tama dia berjuang untuk menjadi Pastor Paroki di desa Thil, tidak jauh dari desa asalnya. Menjadi pastor paroki pada zaman itu sama dengan mendapat jabatan yang menghasilkan uang. Untuk itu ia mencari surat keputusan dari Vikaris Jenderal ("Vikjen") Keuskupan Dax. Sayangnya pada waktu itu seorang imam lain sudah diangkat untuk Paroki yang sama dan pengangkatannya berasal dari Roma. SK Vikjen tentu tak banyak berarti di hadapan SK dari Roma. Pada tahun 1601 dia pergi ke Roma untuk memperjuangkan kariernya. Setelah beberapa bulan Vincentius muda terpaksa kembali ke Toulouse tanpa penghasilan apa pun.
@@ -28,7 +28,7 @@ Menurut Vincentius cinta kepada Allah dengan sendirinya bermuara dalam karya, ya
 Kepada romo-romo CM, Vincentius mewariskan spiritualitas lima keutamaan untuk hidup sehari-hari:
 - Simplisitas (kesederhanaan)adalah berasal dari kata simplex (satu lapis) berarti bukan duplex atau triplex, tidak mendua hati, hanya tunggal yakni kehendak Tuhan.
 - Kerendahan hati adalah keutamaan yang menggerakkan kita untuk mengakui sebagai ciptaan yang kecil di hadapan Allah yang Mahabesar.
-- Kelembutan hati adalah “Inilah kasih itu: Bukan kita yang telah mengasihi Allah, tetapi Allah yang telah mengasihi kita ...” (1Yoh 4:10) Cinta kasih itu membawa konsekwensi bahwa tanda kita mengasihi Allah dengan memberi waktu dan ruang dalam hati kita untuk merasakan kasih Allah.
+- Kelembutan hati adalah “Inilah kasih itu: Bukan kita yang telah mengasihi Allah, tetapi Allah yang telah mengasihi kita...” (1Yoh 4:10) Cinta kasih itu membawa konsekwensi bahwa tanda kita mengasihi Allah dengan memberi waktu dan ruang dalam hati kita untuk merasakan kasih Allah.
 - Matiraga adalah tindakan penyangkalan mengenai apa-apa yang disukai oleh natura atau kodrat kita.
 - Semangat untuk menyelamatkan jiwa-jiwa adalah menyelamatkan umat manusia dan menariknya kembali ke dalam hubungan yang benar dengan Allah.
 Sementara kepada para suster Puteri Kasih, ia mengatakan semangat: kesederhanaan, kerendahan hati, cinta kasih.

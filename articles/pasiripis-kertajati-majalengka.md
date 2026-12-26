@@ -7,7 +7,7 @@ tags: pasiripis, kertajati, majalengka
 
 Pasiripis adalah desa di Kecamatan Kertajati, Majalengka, Jawa Barat, Indonesia. Luas wilayah Desa Pasiripis adalah seluas + 837,366 hektar yang terdiri atas 4 Dusun, 4 RW dan 8 RT. Sedangkan jarak dari Desa Pasiripis ke Ibu Kota Kecamatan + 5 km, ke Ibu Kota Kabupaten + 18 km, dan ke Ibu Kota Provinsi + 96 km.
 Secara geografis, Desa Pasiripis adalah merupakan wilayah dataran dengan ketinggian 36 meter di atas permukaan laut yang terdiri dari persawahan dan tegalan, dengan disuplai oleh 2 mata air yaitu Rawa Telik dan Rawa Cicabe.
-Batas geografis Desa Pasiripis adalah :
+Batas geografis Desa Pasiripis adalah:
 1. Sebelah Utara = Areal Tanah BUMN PG, Rajawali II, Kecamatan Jatitujuh
 2. Sebelah Timur = Desa Panyingkiran, Kecamatan Jatitujuh
 3. Sebelah Selatan = Desa Biyawak, Kecamatan Jatitujuh

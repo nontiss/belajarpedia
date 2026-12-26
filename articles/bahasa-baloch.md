@@ -2,7 +2,7 @@
 title: Bahasa Baloch
 category: Rumpun bahasa Iran Barat
 summary: Bahasa Baluchi atau Balochi adalah bahasa anak cabang Indo-Iran atau dalam sub-cabang bahasa Iran baru.
-tags: rumpun bahasa iran barat, bahasa di pakistan, bahasa di india, bahasa, baloch
+tags: bahasa di pakistan, bahasa di india, bahasa, baloch
 ---
 
 Bahasa Baluchi atau Balochi adalah bahasa anak cabang Indo-Iran atau dalam sub-cabang bahasa Iran baru. Bahasa ini merupakan bahasa utama bagi etnis Baluchi yang menetap antara Karachi (Pakistan) hingga Kirman (Iran), dengan berbagai macam dialeknya.

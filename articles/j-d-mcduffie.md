@@ -1,11 +1,11 @@
 ---
 title: J.D. McDuffie
 category: Meninggal usia 52
-summary: John Delphus McDuffie ( ), adalah seorang mantan pembalap NASCAR Winston Cup (sekarang Sprint Cup). Ia membalap di NASCAR Winston Cup Series pada kurun waktu 1963-1991. McDuffie meraih 106 kali sepuluh besar dalam kariernya.
-tags: meninggal usia 52, pembalap mobil amerika serikat, pembalap nascar, mcduffie
+summary: John Delphus McDuffie, adalah seorang mantan pembalap NASCAR Winston Cup (sekarang Sprint Cup). Ia membalap di NASCAR Winston Cup Series pada kurun waktu 1963-1991. McDuffie meraih 106 kali sepuluh besar dalam kariernya.
+tags: pembalap mobil amerika serikat, pembalap nascar, mcduffie
 ---
 
-John Delphus McDuffie ( ), adalah seorang mantan pembalap NASCAR Winston Cup (sekarang Sprint Cup). Ia membalap di NASCAR Winston Cup Series pada kurun waktu 1963-1991. McDuffie meraih 106 kali sepuluh besar dalam kariernya. Kematian tak terduga karena kecelakaan di Watkins Glen International pada tahun 1991.
+John Delphus McDuffie, adalah seorang mantan pembalap NASCAR Winston Cup (sekarang Sprint Cup). Ia membalap di NASCAR Winston Cup Series pada kurun waktu 1963-1991. McDuffie meraih 106 kali sepuluh besar dalam kariernya. Kematian tak terduga karena kecelakaan di Watkins Glen International pada tahun 1991.
 ## Karier sebagai pembalap
 Setelah pertama kali menonton balapan di Bowman Gray Stadion pada usia sepuluh tahun, McDuffie terinspirasi oleh legenda balap Curtis Turner, Glenn Wood, Billy Myers, dan lain-lain untuk menjadi pembalap.
 Ia memenangkan beberapa balapan pendek di seluruh Carolina termasuk kejuaraan di sirkuit dirt dekat Rockingham, North Carolina. McDuffie resmi menjadi pembalap NASCAR Winston Cup pada 1963 di Rambi Speedway dekat Myrtle Beach, South Carolina dengan mengemudikan mobilnya Cutis Turner. Meskipun McDuffie ahli dalam balapan di sirkuit dirt, dia tidak pernah sukses di trek aspal. Finis terbaik NASCAR-nya ada di Albany-Saratoga Speedway pada tahun 1971 ketika ia berhasil finis di urutan ke-3. Sementara itu, dia pertama kali finis di urutan terakhir di 1963 Pickens 200. Pada tahun 1978 McDuffie memenangkan posisi terdepan untuk Delaware 500. Dalam kualifikasi Daytona 500 pada 1988, McDuffie mendapat luka bakar tingkat kedua dan ketiga dalam kecelakaan setelah ia mengemudi tanpa sarung tangan tahan api karena sarung tangan tersebut dicuri sebelum perlombaan.

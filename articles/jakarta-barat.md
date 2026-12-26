@@ -1,19 +1,19 @@
 ---
 title: Jakarta/Barat
 category: Panduan perjalanan
-summary: Jakarta Barat adalah bagian dari Batavia Lama dan merupakan pusat Pecinan Jakarta, yang disebut daerah Glodok .
+summary: Jakarta Barat adalah bagian dari Batavia Lama dan merupakan pusat Pecinan Jakarta, yang disebut daerah Glodok.
 tags: jakarta, barat
 ---
 
-Jakarta Barat adalah bagian dari Batavia Lama dan merupakan pusat Pecinan Jakarta, yang disebut daerah Glodok . Glodok lebih didominasi oleh kawasan elektronik, tetapi kaya akan makanan jajanan kaki lima dan restoran Cina, serta kompleks kuil Cina kuno. Wilayah ini juga merupakan tujuan belanja yang bagus karena ada Mall Taman Anggrek dan Mangga Dua . Wilayah ini juga memiliki daerah tempat hiburan malam terbesar di Jakarta yakni Mangga Besar .
+Jakarta Barat adalah bagian dari Batavia Lama dan merupakan pusat Pecinan Jakarta, yang disebut daerah Glodok. Glodok lebih didominasi oleh kawasan elektronik, tetapi kaya akan makanan jajanan kaki lima dan restoran Cina, serta kompleks kuil Cina kuno. Wilayah ini juga merupakan tujuan belanja yang bagus karena ada Mall Taman Anggrek dan Mangga Dua. Wilayah ini juga memiliki daerah tempat hiburan malam terbesar di Jakarta yakni Mangga Besar.
 ## Menuju ke sini
 ## Dengan kereta
 Ada 12 stasiun kereta api di Jakarta Barat. Sebagian besar melayani satu atau lebih jalur jaringan kereta api komuter Jabodetabek. Stasiun utamanya adalah di daerah kota tua, jalur merah menuju Depok dan Bogor, jalur biru menuju Bekasi, dan jalur merah muda menuju pelabuhan Tanjung Priok di Jakarta Utara. melayani jalur warna coklat untuk Tangerang, yang kuning untuk Depok dan Bogor/Nambo serta kereta antar kota ke Merak.
 ## Dengan bus
 Beberapa koridor bus Transjakarta melintasi kawasan ini. Koridor menghubungkan jantung Jakarta ke kota tua. Koridor menghubungkan Pasar Baru di Jakarta Pusat ke terminal Kalideres. Koridor mengikuti Tol Lingkar Dalam dari Jakarta Utara dan Selatan.
-Terminal bus utama di Jakarta Barat adalah dan untuk yang lebih kecil adalah . Ada banyak bus kota dan minibus di terminal ini dengan tujuan ke seluruh pulau Jawa, serta ke Lampung dan Sumatera Selatan.
+Terminal bus utama di Jakarta Barat adalah dan untuk yang lebih kecil adalah. Ada banyak bus kota dan minibus di terminal ini dengan tujuan ke seluruh pulau Jawa, serta ke Lampung dan Sumatera Selatan.
 ## Dengan pesawat
-Setelah turun dari penerbangan di ( ), Cengkareng, Anda dapat melanjutkan dengan bus Damri atau naik kereta bandara dan turun di Stasiun BNI, dan melanjutkan dengan Transjakarta atau KRL di Stasiun Sudirman.
+Setelah turun dari penerbangan di, Cengkareng, Anda dapat melanjutkan dengan bus Damri atau naik kereta bandara dan turun di Stasiun BNI, dan melanjutkan dengan Transjakarta atau KRL di Stasiun Sudirman.
 ## Berkeliling
 Beberapa koridor bus Transjakarta melintasi kawasan ini terutama di sekitar Kota Tua, Harmoni, dan Grogol. Selain itu, ada berbagai macam bus kota dan minibus.
 ## Lihat

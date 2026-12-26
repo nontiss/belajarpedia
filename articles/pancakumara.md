@@ -1,23 +1,23 @@
 ---
 title: Pancakumara
 category: Tokoh Mahabharata
-summary: Pancakumara , dalam wiracarita Mahabharata , adalah sebutan untuk lima orang putra Dropadi dari hasil perkawinannya dengan Pancapandawa. Pancakumara terdiri dari: Pratiwindya, Sutasoma, Srutakarma, Satanika, dan Srutasena.
-tags: tokoh mahabharata, pancakumara
+summary: Pancakumara, dalam wiracarita Mahabharata, adalah sebutan untuk lima orang putra Dropadi dari hasil perkawinannya dengan Pancapandawa. Pancakumara terdiri dari: Pratiwindya, Sutasoma, Srutakarma, Satanika, dan Srutasena.
+tags: pancakumara
 ---
 
-Pancakumara , dalam wiracarita Mahabharata , adalah sebutan untuk lima orang putra Dropadi dari hasil perkawinannya dengan Pancapandawa. Pancakumara terdiri dari: Pratiwindya, Sutasoma, Srutakarma, Satanika, dan Srutasena. Saat berperang di Kurukshetra, mereka berada di pihak Pandawa, dan semuanya tergolong Atirathi, sebagaimana yang dinarasikan oleh Bisma.
-Menurut Mahabharata , mereka juga memiliki saudara lain ibu; tiga di antaranya ikut serta dalam perang Kurukshetra, yaitu: Abhimanyu, Gatotkaca, dan Irawan.
+Pancakumara, dalam wiracarita Mahabharata, adalah sebutan untuk lima orang putra Dropadi dari hasil perkawinannya dengan Pancapandawa. Pancakumara terdiri dari: Pratiwindya, Sutasoma, Srutakarma, Satanika, dan Srutasena. Saat berperang di Kurukshetra, mereka berada di pihak Pandawa, dan semuanya tergolong Atirathi, sebagaimana yang dinarasikan oleh Bisma.
+Menurut Mahabharata, mereka juga memiliki saudara lain ibu; tiga di antaranya ikut serta dalam perang Kurukshetra, yaitu: Abhimanyu, Gatotkaca, dan Irawan.
 Bersama Abimanyu, Pancakumara melawan raksasa Alambusa pada pertempuran pada hari ke-9. Pada hari ke-11, mereka berhadapan dengan Wresasena, putra Karna, dan mengalahkannya.
 Mahabharata mengisahkan bahwa Pancakumara dan saudara-saudaranya gugur akibat perang tersebut. Namun, Pancakumara tidak gugur di medan laga, melainkan di tenda peristirahatan. Mereka dibunuh oleh Aswatama, yang diangkat sebagai pemimpin serangan malam setelah Duryodana (pemimpin para Korawa) dikalahkan oleh Bima.
 ## Nama dan urutan kelahiran
-Istilah "Pancakumara" berasal dari bahasa Sanskerta, yaitu dari kata pañca yang bermakna "lima" dan kumara yang bermakna "putra" atau "anak lelaki". Dalam Mahabharata , mereka disebut pula dengan beberapa nama: Upapandawa yang berarti "Pandawa kecil"; Pandawaputra , yang secara harfiah berarti "Putra [para] Pandawa"; Dropadeya , sebuah matronim yang secara harfiah berarti "Keturunan Dropadi".
+Istilah "Pancakumara" berasal dari bahasa Sanskerta, yaitu dari kata pañca yang bermakna "lima" dan kumara yang bermakna "putra" atau "anak lelaki". Dalam Mahabharata, mereka disebut pula dengan beberapa nama: Upapandawa yang berarti "Pandawa kecil"; Pandawaputra, yang secara harfiah berarti "Putra [para] Pandawa"; Dropadeya, sebuah matronim yang secara harfiah berarti "Keturunan Dropadi".
 Nama kelima orang Pancakumara yang dilahirkan oleh Dropadi tersebut (sesuai urutan kelahiran) adalah:
-- Pratiwindya atau Srutawindya , putra Yudistira
-- Sutasoma , putra Bima
-- Satanika , putra Nakula
-- Srutasena atau Srutakerti , putra Sadewa
-- Srutakarma , putra Arjuna
-Urutan kelahiran Pancakumara memiliki sedikit perbedaan dengan para ayahnya, terutama mulai dari Satanika sampai Srutakarma. Jika mengikuti urutan kelahiran ayahnya (begitu pula giliran untuk berhubungan dengan Dropadi), maka urutannya adalah: putra Yudistira, putra Bima, putra Arjuna, putra Nakula, putra Sadewa. Menurut Mahabharata , perbedaan itu terjadi karena Arjuna menjalani masa pembuangan setelah putra Yudistira dan putra Bima lahir. Maka dari itu, Nakula mendahuluinya, disusul oleh Sadewa. Setelah Arjuna kembali, akhirnya Dropadi melahirkan putra kelimanya.
+- Pratiwindya atau Srutawindya, putra Yudistira
+- Sutasoma, putra Bima
+- Satanika, putra Nakula
+- Srutasena atau Srutakerti, putra Sadewa
+- Srutakarma, putra Arjuna
+Urutan kelahiran Pancakumara memiliki sedikit perbedaan dengan para ayahnya, terutama mulai dari Satanika sampai Srutakarma. Jika mengikuti urutan kelahiran ayahnya (begitu pula giliran untuk berhubungan dengan Dropadi), maka urutannya adalah: putra Yudistira, putra Bima, putra Arjuna, putra Nakula, putra Sadewa. Menurut Mahabharata, perbedaan itu terjadi karena Arjuna menjalani masa pembuangan setelah putra Yudistira dan putra Bima lahir. Maka dari itu, Nakula mendahuluinya, disusul oleh Sadewa. Setelah Arjuna kembali, akhirnya Dropadi melahirkan putra kelimanya.
 ## Anggota
 ## Pratiwindya
 Pratiwindya alias Srutawindya merupakan putra Yudistira dan Dropadi, serta merupakan yang sulung di antara saudaranya. Mahabharata menguraikannya sebagai petarung yang cekatan, masyhur karena menghadapi pasukan bagaikan "Batara Indra yang bersenjata bajra".

@@ -2,7 +2,7 @@
 title: Stand by Me Doraemon
 category: Film Jepang tahun 2014
 summary: adalah film animasi pencitraan hasil komputer Jepang tahun 2014. Film ini diadaptasi dari serial manga Doraemon. Film yang disutradarai oleh Takashi Yamazaki dan Ryūichi Yagi. Film ini dirilis pada tanggal 8 Agustus 2014.
-tags: film jepang tahun 2014, film doraemon, stand, doraemon
+tags: film doraemon, stand, doraemon
 ---
 
 adalah film animasi pencitraan hasil komputer Jepang tahun 2014. Film ini diadaptasi dari serial manga Doraemon. Film yang disutradarai oleh Takashi Yamazaki dan Ryūichi Yagi. Film ini dirilis pada tanggal 8 Agustus 2014.

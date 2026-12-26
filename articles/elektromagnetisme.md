@@ -1,11 +1,11 @@
 ---
 title: Elektromagnetisme
 category: Elektromagnetisme
-summary: Elektromagnetisme (IPA: , ) adalah cabang ilmu fisika yang mempelajari hubungan antara medan listrik dan medan magnet di dalam rangkaian listrik yang menghasilkan gaya gerak listrik dan medan elektromagnetik.
-tags: elektromagnetisme, 1000 artikel penting wikipedia
+summary: Elektromagnetisme (IPA) adalah cabang ilmu fisika yang mempelajari hubungan antara medan listrik dan medan magnet di dalam rangkaian listrik yang menghasilkan gaya gerak listrik dan medan elektromagnetik.
+tags:
 ---
 
-Elektromagnetisme (IPA: , ) adalah cabang ilmu fisika yang mempelajari hubungan antara medan listrik dan medan magnet di dalam rangkaian listrik yang menghasilkan gaya gerak listrik dan medan elektromagnetik. Konsep utama dalam elektromagnetisme adalah induksi elektromagnetik yang didasari oleh hukum induksi Faraday. Prinsip elektromagnetisme diterapkan pada sistem kerja transformator, induktor, motor listrik, generator listrik dan solenoid.
+Elektromagnetisme (IPA) adalah cabang ilmu fisika yang mempelajari hubungan antara medan listrik dan medan magnet di dalam rangkaian listrik yang menghasilkan gaya gerak listrik dan medan elektromagnetik. Konsep utama dalam elektromagnetisme adalah induksi elektromagnetik yang didasari oleh hukum induksi Faraday. Prinsip elektromagnetisme diterapkan pada sistem kerja transformator, induktor, motor listrik, generator listrik dan solenoid.
 ## Perintis
 ## André-Marie Ampère
 André-Marie Ampère merupakan seorang fisikawan, matematikawan dan kimiawan berkebangsaan Prancis. Ampère menemukan beberapa kaidah penting tentang listrik dan magnet yang kemudian dijadikan sebagai konsep dasar elektrodinamika dan elektromagnetisme. Ia juga membuat hukum Ampere yang berkaitan dengan prinsip elektromagnet. Penemuan hukum elektrodinamika merupakan hasil dari tindak lanjut dari Ampère terhadap percobaan pengaliran arus di dekat kompas yang dilakukan oleh Hans Christian Ørsted pada tahun 1820. Ørsted menemukan bahwa jarum kompas bergerak jika berada di dekat kawat yang dialiri oleh arus listrik. Ampère menemukan bahwa kumparan bersifat sebagai magnet batang ketika dilewati oleh arus listrik. Selain itu, ia menemukan bahwa pengaliran arus listrik membuat besi lunak dalam kumparan berubah menjadi magnet yang kuat dan munculnya gaya pada dua penghantar yang berdekatan. Ampère kemudian membuat hukum elektrodinamika dengan menggunakan persamaan matematika. Selain itu, Ampère juga membuat galvanometer yang kemudian digunakan untuk mengukur arus listrik.

@@ -2,7 +2,7 @@
 title: Faktor produksi
 category: Ekonomi
 summary: Dalam ilmu ekonomi, faktor produksi adalah sumber daya yang digunakan dalam sebuah proses produksi barang dan jasa.
-tags: ekonomi, ekonomi produksi, faktor, produksi
+tags: ekonomi produksi, faktor, produksi
 ---
 
 Dalam ilmu ekonomi, faktor produksi adalah sumber daya yang digunakan dalam sebuah proses produksi barang dan jasa. Pada awalnya, faktor produksi dibagi menjadi empat kelompok, yaitu tenaga kerja, Uang, sumber daya manusia, dan kewirausahaan. Namun pada perkembangannya, faktor sumber daya alam diperluas cakupannya menjadi seluruh benda berwujud, baik langsung dari alam maupun tidak, yang digunakan oleh perusahaan, yang kemudian disebut sebagai faktor fisik. Selain itu, beberapa ahli juga menganggap sumber daya informasi sebagai sebuah faktor produksi mengingat semakin pentingnya peran informasi pada era globalisasi ini. Secara total, saat ini ada lima hal yang dianggap sebagai faktor produksi, yaitu tenaga kerja, modal, sumber daya fisik, kewirausahaan, dan sumber daya informasi.
@@ -30,6 +30,6 @@ Pertanian selalu berhubungan dengan ketersediaan faktor produksi. Produktivitas 
 ## Pertanian bioindustri
 Pertanian bioindustri merupakan sistem pertanian yang memanfaatkan limbah dan biomassa pertanian untuk meningkatkan kesejahteraan masyarakat secara ramah lingkungan. Lahan yang digunakan untuk pertanian dipandang sebagai sumber daya alam sekaligus faktor produksi bagi industri makanan dan industri lainnya. Faktor produksi ini diubah menjadi bioenergi yang bebas limbah. Faktor produksi digunakan berkali-kali melalui proses pengurangan, pemanfaatan kembali dan daur ulang. Faktor produksi dalam pertanian bionindustri dikelola berdasarkan prinsip bioproses yang memanfaatkan ilmu pengetahuan dan teknologi.
 ## Bacaan lanjutan
-- Griffin R. 2006. Business . New Jersey: Pearson Education.
+- Griffin R. 2006. Business. New Jersey: Pearson Education.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Faktor_produksi

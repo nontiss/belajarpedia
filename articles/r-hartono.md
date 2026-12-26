@@ -1,11 +1,11 @@
 ---
 title: R. Hartono
 category: Tokoh militer Indonesia
-summary: Raden Hartono ( ) adalah seorang purnawirawan Jenderal dari korps Kavaleri yang bersama-sama Tutut membentuk partai politik bernama Partai Karya Peduli Bangsa.
-tags: tokoh militer indonesia, tokoh tni, tokoh tentara nasional indonesia angkatan darat, hartono
+summary: Raden Hartono adalah seorang purnawirawan Jenderal dari korps Kavaleri yang bersama-sama Tutut membentuk partai politik bernama Partai Karya Peduli Bangsa.
+tags: tokoh tni, tokoh tentara nasional indonesia angkatan darat, hartono
 ---
 
-Raden Hartono ( ) adalah seorang purnawirawan Jenderal dari korps Kavaleri yang bersama-sama Tutut membentuk partai politik bernama Partai Karya Peduli Bangsa. Ia juga pernah menjabat sebagai Kepala Staf TNI Angkatan Darat Ke-18 (1995-1997), Menteri Dalam Negeri Republik Indonesia (1998-1998) dan Gubernur Lemhannas (1993–1994).
+Raden Hartono adalah seorang purnawirawan Jenderal dari korps Kavaleri yang bersama-sama Tutut membentuk partai politik bernama Partai Karya Peduli Bangsa. Ia juga pernah menjabat sebagai Kepala Staf TNI Angkatan Darat Ke-18 (1995-1997), Menteri Dalam Negeri Republik Indonesia (1998-1998) dan Gubernur Lemhannas (1993–1994).
 ## Kehidupan pribadi
 Ia menikah dengan R.A. Oetari yang merupakan adik kandung dari Irjen Pol R. Mochammad Oemargatab sekaligus bibi dari komedian Indro Warkop. Dari pernikahannya dengan R.A. Oetari, mereka dikaruniai 4 orang anak.
 ## Karier militer

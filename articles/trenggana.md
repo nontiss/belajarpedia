@@ -2,7 +2,7 @@
 title: Trenggana
 category: Tokoh dari Demak
 summary: Sultan Trenggana alias Pate Rodim (lahir: 1483; wafat: 1-Mei-1546) adalah sultan Demak ketiga, yang memerintah tahun 1505-1513 dan 1521-1546. Di antara kedua masa takhta tersebut, Demak dipimpin Pati Unus dari Jepara, adik Trenggana.
-tags: tokoh dari demak, tokoh jawa tengah, tokoh jawa, trenggana
+tags: tokoh jawa tengah, tokoh jawa, trenggana
 ---
 
 Sultan Trenggana alias Pate Rodim (lahir: 1483; wafat: 1-Mei-1546) adalah sultan Demak ketiga, yang memerintah tahun 1505-1513 dan 1521-1546. Di antara kedua masa takhta tersebut, Demak dipimpin Pati Unus dari Jepara, adik Trenggana. Di bawah Trenggana, wilayah kekuasaan Demak meluas sampai ke Jawa Timur.
@@ -25,7 +25,7 @@ Raden Trenggono memiliki beberapa orang anak, diantaranya ialah Sunan Prawoto ya
 Sepeninggal Pangeran Sabrang Lor tahun 1521 terjadi perebutan takhta antara Putra Mahkota P. Surowiyoto (R. Kikin) dan Raden Trenggana. Putra sulung Trenggana yaitu Raden Mukmin alias Muk Ming (nama kecil Sunan Prawoto) mengirim utusan bernama Surayata untuk membunuh Pangeran Surowiyoto/ Raden Kikin di tepi sungai sekitar Lasem. Sejak itu Pangeran Surowiyoto alias Raden Kikin terkenal sebagai Pangeran Sekar Seda ing Lepen (artinya, "bunga yang gugur di sungai").
 Trenggana pun naik takhta.
 Pada tahun 1524 datang seorang pemuda dari Pasai bernama Fatahillah. Trenggana menyukainya dan menjadikan nya Panglima Kerajaan Demak.
-Sebaliknya, Fatahillah juga memperkenalkan pemakaian gelar bernuansa Arab sebagaimana yang lazim dipakai oleh raja-raja Islam di Sumatra. Maka, Trenggana kemudian juga bergelar Sultan Ahmad Abdullah Arifin .
+Sebaliknya, Fatahillah juga memperkenalkan pemakaian gelar bernuansa Arab sebagaimana yang lazim dipakai oleh raja-raja Islam di Sumatra. Maka, Trenggana kemudian juga bergelar Sultan Ahmad Abdullah Arifin.
 Tokoh Fatahillah inilah yang pada tahun 1527 dikirim menyerang Portugisa bersama pasukan Cirebon menghadapi Portugis. Ia berhasil membebaskan wilayah Sunda Kelapa dan mengganti namanya menjadi Jayakarta atau Jakarta.
 ## Masa Pemerintahan
 ## Penaklukan Majapahit
@@ -39,7 +39,7 @@ Pada tahun 1526 Raja Demak yang diduga adalah Trenggana alias Tung Ka lo telah m
 Hikayat Banjar:
 Maka Pangeran Samudera itu, sudah tetap kerajaannya di Banjarmasih itu, maka masuk Islam. Diislamkan oleh Penghulu Demak itu. Maka waktu itu ada orang negeri Arab datang, maka dinamainya Pangeran Samudera itu Sultan Suryanullah. Banyak tiada tersebut. Maka Penghulu Demak dengan Menteri Demak itu disuruh Sultan Suryanullah kembali. Maka orang Demak yang mati berperang ada dua puluh itu, disilih laki-laki dan perempuan yang dapat [dari] menangkap, tertangkap tatkala berperang itu, orang empat puluh. Maka Penghulu Demak dan Menteri Demak serta segala kaumnya sama dipersalin. Yang terlebih dipersalinnya itu penghulunya, karena itu yang mengislamkan. Serta persembah Sultan Suryanullah emas seribu tahil, intan dua puluh biji, lilin dua puluh pikul, pekat seribu galung, damar seribu kindai, tetudung seribu buah, tikar seribu kodi, kajang seribu bidang. Sudah itu maka orang Demak itu kembali. Itulah maka sampai sekarang ini di Demak dan Tadunan itu ada asalnya anak-beranak cucu-bercucu itu asal orang Nagara itu; tiada lagi tersebut.
 ## Kematian
-Berita kematian Trenggana ditemukan dalam catatan seorang Portugis bernama Fernandez Mendez Pinto .
+Berita kematian Trenggana ditemukan dalam catatan seorang Portugis bernama Fernandez Mendez Pinto.
 Pada tahun 1546 Trenggana menyerang Panarukan, Situbondo yang saat itu dikuasai Blambangan. Sunan Gunung Jati membantu dengan mengirimkan gabungan prajurit Cirebon, Banten, dan Jayakarta sebanyak 7.000 orang yang dipimpin Fatahillah. Mendez Pinto bersama 40 orang temannya saat itu ikut serta dalam pasukan Banten.
 Pasukan Demak sudah mengepung Panarukan selama tiga bulan, tetapi belum juga dapat merebut kota itu. Suatu ketika Trenggana bermusyawarah bersama para adipati untuk melancarkan serangan selanjutnya. Putra bupati Surabaya yang berusia 10 tahun menjadi pelayannya. Anak kecil itu tertarik pada jalannya rapat sehingga tidak mendengar perintah Trenggana. Trenggana marah dan memukulnya. Anak itu secara spontan membalas menusuk dada Trenggana memakai pisau. Sultan Demak itu pun tewas seketika dan segera dibawa pulang meninggalkan Panarukan.
 ## Kutipan

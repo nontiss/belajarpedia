@@ -2,7 +2,7 @@
 title: Christian Horner
 category: Kelahiran 1973
 summary: Christian Edward Johnstone Horner (lahir 16 November 1973; di Leamington Spa, Inggris) adalah mantan pembalap mobil dan eksekutif tim balap mobil. Dia merupakan kepala tim Red Bull Racing Formula One, dari tahun 2005 hingga 2025.
-tags: kelahiran 1973, tokoh formula satu, pembalap f3000 internasional, christian, horner
+tags: tokoh formula satu, pembalap f3000 internasional, christian, horner
 ---
 
 Christian Edward Johnstone Horner (lahir 16 November 1973; di Leamington Spa, Inggris) adalah mantan pembalap mobil dan eksekutif tim balap mobil. Dia merupakan kepala tim Red Bull Racing Formula One, dari tahun 2005 hingga 2025. Karier balapannya dimulai ketika ia menjadi pembalap, sebelum ia memilih menjadi kepala tim Arden Motorsport miliknya pada tahun 1999.

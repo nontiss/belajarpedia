@@ -2,7 +2,7 @@
 title: KIX
 category: Ensiklopedia
 summary: KIX ' adalah saluran televisi berbayar Asia Tenggara yang dimiliki oleh Celestial Tiger Entertainment. Program-programnya ditargetkan untuk orang dewasa berusia 18 hingga 45 tahun.
-tags: 
+tags:
 ---
 
 KIX ' adalah saluran televisi berbayar Asia Tenggara yang dimiliki oleh Celestial Tiger Entertainment. Program-programnya ditargetkan untuk orang dewasa berusia 18 hingga 45 tahun. Saluran ini menayangkan kombinasi konten Asia (terutama acara Korea) dengan program Barat dan menarik target pemirsa utama pemirsa internasional yang condong ke pemirsa pria.
@@ -16,7 +16,7 @@ Jaringan ini telah memperoleh lisensi untuk turnamen bela diri campuran dan kont
 ## Combat sports
 Pilar pertarungan MMA dan turnamen terkait pertarungan yang biasanya tayang perdana pada hari Senin dan Selasa pukul 22.00 WIB, 21.00 WIB, dan Sabtu pukul 19.00 WIB. Program yang ditayangkan di blok ini antara lain BAMMA, Bellator MMA, Road FC, Kunlun Fight, Enfusion, SFL, Australian FC, Glory World Series, M-1 Challenge, Pacific Xtreme Combat dan Rizin FF.
 ## Action reality
-Serial tanpa naskah dan acara olahraga non-tempur dari genre realitas. Program yang ditayangkan di blok ini antara lain Lingerie Football League, Top Gear Korea, Top Gear Amerika Serikat, Top Gear Australia, Car Matchmaker, Car Crash, Heroes and Superstars, Infinite Challenge, Jonathan Goodwin (ahli pelarian), The Incredible Mr, Steve Austin's Broken Skull Challenge , Tornado Hunters, Drive, The Next Great Burger, The Ultimate Brocation, The Dude Perfect Show, Fifth Gear, Extreme Ends, Australian Ninja Warrior, G Wars, The Great Escape (serial TV U.Serikat), What Went Down, Hunted, XRC, Britania Tersulit, Rute Alternatif, Perbaikan Akhir Pekan, Ilusi Keagungan, Pelarian, Pemicu Senang, Roda Gila, dan Manusia Perjalanan.
+Serial tanpa naskah dan acara olahraga non-tempur dari genre realitas. Program yang ditayangkan di blok ini antara lain Lingerie Football League, Top Gear Korea, Top Gear Amerika Serikat, Top Gear Australia, Car Matchmaker, Car Crash, Heroes and Superstars, Infinite Challenge, Jonathan Goodwin (ahli pelarian), The Incredible Mr, Steve Austin's Broken Skull Challenge, Tornado Hunters, Drive, The Next Great Burger, The Ultimate Brocation, The Dude Perfect Show, Fifth Gear, Extreme Ends, Australian Ninja Warrior, G Wars, The Great Escape (serial TV U.Serikat), What Went Down, Hunted, XRC, Britania Tersulit, Rute Alternatif, Perbaikan Akhir Pekan, Ilusi Keagungan, Pelarian, Pemicu Senang, Roda Gila, dan Manusia Perjalanan.
 ## Action series
 Serial televisi dan drama internasional yang berakar kuat pada genre petualangan aksi. Program yang ditayangkan di blok ini antara lain Special Affairs Team TEN, Quiz From God, SAF3, Mad Dogs (serial TV Inggris), Fleming: The Man Who Would Be Bond, Girl Killer K, dan Cheo Yong.
 Serial-serial pilihan tersedia di DEGUP melalui Unifi TV di Malaysia.

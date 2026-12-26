@@ -2,7 +2,7 @@
 title: Ikan asin
 category: Bahan makanan
 summary: Ikan asin adalah bahan makanan yang terbuat dari daging ikan yang diawetkan dengan menambahkan banyak garam.
-tags: bahan makanan, pengawetan makanan, makanan asin
+tags: pengawetan makanan, makanan asin
 ---
 
 Ikan asin adalah bahan makanan yang terbuat dari daging ikan yang diawetkan dengan menambahkan banyak garam. Dengan metode pengawetan ini daging ikan yang biasanya membusuk dalam waktu singkat dapat disimpan di suhu kamar untuk jangka waktu berbulan-bulan, walaupun biasanya harus ditutup rapat. Selain itu, daging ikan yang diasinkan akan bertahan lebih lama dan terhindar dari kerusakan fisik akibat infestasi serangga, larva lalat, dan beberapa jasad renik perusak lainnya.
@@ -30,6 +30,6 @@ Masalahnya matahari tidak selalu bersinar dengan cukup setiap harinya, terutama 
 Untuk mengurangi kerugian, sementara pengolah mengambil jalan pintas menggunakan bahan-bahan kimia seperti pestisida dan formalin. Bahan-bahan yang berbahaya bagi kesehatan ini digunakan sebagai pengawet tambahan untuk mencegah pembusukan. Formalin juga mencegah pengurangan bobot ikan yang berlebihan akibat menguapnya cairan tubuh ikan yang diasinkan.
 Alternatif bahan pengawet tambahan yang aman adalah kitosan. Akan tetapi bahan yang diekstrak dari cangkang udang dan kepiting ini belum populer dan belum diproduksi secara massal di Indonesia.
 ## Pustaka
-Afrianto, E. dan E. Liviawaty. 1989. Pengawetan dan pengolahan ikan . Penerbit Kanisius, Jogyakarta. ISBN 979-413-032-X
+Afrianto, E. dan E. Liviawaty. 1989. Pengawetan dan pengolahan ikan. Penerbit Kanisius, Jogyakarta. ISBN 979-413-032-X
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Ikan_asin

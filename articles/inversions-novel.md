@@ -2,7 +2,7 @@
 title: Inversions (novel)
 category: 1998 British novels
 summary: Inversions is a science fiction novel by Scottish writer Iain M. Banks, first published in 1998. Banks has said " Inversions was an attempt to write a Culture novel that wasn't."
-tags: 1998 british novels, 1998 english-language novels, 1998 science fiction novels, inversions, novel
+tags: 1998 english-language novels, 1998 science fiction novels, inversions, novel
 ---
 
 Inversions is a science fiction novel by Scottish writer Iain M. Banks, first published in 1998. Banks has said " Inversions was an attempt to write a Culture novel that wasn't."

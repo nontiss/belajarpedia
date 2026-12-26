@@ -1,11 +1,11 @@
 ---
 title: Otoritas Nasional Palestina
 category: Otoritas Nasional Palestina
-summary: Otoritas Nasional Palestina (bahasa Arab: السلطة الوطنية الفلسطينية as-Sulṭah al-Waṭanīyah al-Filasṭīnīyah ; bahasa Ibrani: הרשות הפלסטינית Harashut Hafalastinit ) adalah sebuah negara Timur Tengah antara Laut Tengah dan Sungai Yordania.
-tags: otoritas nasional palestina, wilayah yang dipertentangkan, otoritas, nasional, palestina
+summary: Otoritas Nasional Palestina (bahasa Arab: السلطة الوطنية الفلسطينية as-Sulṭah al-Waṭanīyah al-Filasṭīnīyah; bahasa Ibrani: הרשות הפלסטינית Harashut Hafalastinit) adalah sebuah negara Timur Tengah antara Laut Tengah dan Sungai Yordania.
+tags: wilayah yang dipertentangkan, otoritas, nasional, palestina
 ---
 
-Otoritas Nasional Palestina (bahasa Arab: السلطة الوطنية الفلسطينية as-Sulṭah al-Waṭanīyah al-Filasṭīnīyah ; bahasa Ibrani: הרשות הפלסטינית Harashut Hafalastinit ) adalah sebuah negara Timur Tengah antara Laut Tengah dan Sungai Yordania. Meskipun status politiknya masih diperdebatkan sebagian besar negara di dunia sudah mengakui Palestina sebagai sebuah negara.
+Otoritas Nasional Palestina (bahasa Arab: السلطة الوطنية الفلسطينية as-Sulṭah al-Waṭanīyah al-Filasṭīnīyah; bahasa Ibrani: הרשות הפלסטינית Harashut Hafalastinit) adalah sebuah negara Timur Tengah antara Laut Tengah dan Sungai Yordania. Meskipun status politiknya masih diperdebatkan sebagian besar negara di dunia sudah mengakui Palestina sebagai sebuah negara.
 Palestina saat ini dipimpin Presiden Mahmoud Abbas dari faksi Fatah dan Perdana Menteri Salam Fayyad dari faksi Fatah. Belum ada stabilitas politik karena Hamas menolak menerima keberadaan Israel sementara Fatah siap mendiskusikan solusi dua bangsa untuk Konflik Israel dan Palestina.
 ## Pemerintahan
 Otoritas Nasional Palestina atau Negara Palestina merupakan sebuah negara yang berbentuk Republik Parlementer yang diumumkan berdirinya pada tanggal 15 November 1988 di Aljir, ibu kota Aljazair. Berbeda dengan kebanyakan negara di dunia yang mengumumkan kemerdekaannya setelah memperoleh Konsesi Politik dari negara penjajah, Palestina mengumumkan eksistensinya bukan karena mendapat konsesi politik dari negara lain, melainkan untuk mengikat empat juta kelompok etnis dalam satu wadah, yaitu negara Palestina. Dalam pengumuman itu ditetapkan pula bahwa Yerusalem Timur sebagai ibu kota negara.
@@ -25,7 +25,7 @@ Sebaliknya, lembaga internasional turut memberi dukungan kepada Palestina. Sekre
 Dalam catatan atau rekaman Asiria selama masa pemerintahan Raja Assyiria (Addizary III) sekitar tahun 800 Sebelum Masehi kata Palestina berasal dari kata Philsta. Di mana Raja Assyiria telah menuliskan nama tersebut di sebuah tugu bahwa dalam tahun kelima kekuasannya, tentaranya telah menyerahkan Palastu di bawah kontrolnya dan memaksa orang-orang di wilayah tersebut untuk membayar pajak. Herodotus dalam basis Aramen juga menyebutkan bahwa kata Palestina digunakan untuk mengacu pada sebuah tempat di bagian selatan Syra atau (Syria-Palestina) dekat dengan Finithya hingga batas-batas Mesir.
 Sejarawan Rumania seperti Agathar Chides, Strabo, dan Diodoru telah menggunaan nama Palestina. Selama era Rumania kata Palestina digunakan untuk menyebutkan semua tanah suci. Selanjutnya pada era Hadrian nama Palestina menjadi nama resmi sebuah distrik. Oleh karena itu, nama Palestina digunakan oleh gereja-gereja Kristen secara luas, di mana mereka menggunakannya dalam laporan-laporan ziarah Kristen. Pada era Islam, Palestina digunakan sebagai bagian dari Bilad Ash-Sham. Pada Agustus 2019, Otoritas Palestina melarang organisasi LGBTQ beroperasi di Tepi Barat, terutama kelompok Al Qaws.
 ## Pustaka
-- Buku Ensiklopedia Indonesia .
+- Buku Ensiklopedia Indonesia.
 ## Catatan dan referensi
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Otoritas_Nasional_Palestina

@@ -2,7 +2,7 @@
 title: Teh talua
 category: Hidangan Indonesia
 summary: Teh talua atau teh telur adalah minuman manis khas Sumatera Barat yang dapat dijumpai di lapau, warung tradisional Minangkabau hingga restoran Padang.
-tags: hidangan indonesia, hidangan minangkabau, hidangan sumatera barat, talua
+tags: hidangan minangkabau, hidangan sumatera barat, talua
 ---
 
 Teh talua atau teh telur adalah minuman manis khas Sumatera Barat yang dapat dijumpai di lapau, warung tradisional Minangkabau hingga restoran Padang. Minuman ini berupa teh ditambah gula dan telur yang sudah dikocok serta sedikit perasan jeruk nipis. Telur yang digunakan umumnya adalah telur ayam kampung. Teh talua biasanya dikonsumsi sebagai penambah stamina kerja.

@@ -2,7 +2,7 @@
 title: Catherine Coleman
 category: 1960 births
 summary: Catherine Grace " Cady " Coleman (born December 14, 1960) is an American chemist, engineer, former United States Air Force colonel, and retired NASA astronaut.
-tags: 1960 births, living people, aquanauts, catherine, coleman
+tags: living people, aquanauts, catherine, coleman
 ---
 
 Catherine Grace " Cady " Coleman (born December 14, 1960) is an American chemist, engineer, former United States Air Force colonel, and retired NASA astronaut. She is a veteran of two Space Shuttle missions, and departed the International Space Station on May 23, 2011, as a crew member of Expedition 27 after logging 159 days in space.

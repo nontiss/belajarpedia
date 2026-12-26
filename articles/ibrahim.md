@@ -1,13 +1,13 @@
 ---
 title: Ibrahim
 category: Nabi Islam
-summary: Ibrahim ( , , , , Ge'ez: አብርሃም;) adalah seorang nabi dan utusan Allah dan merupakan leluhur bangsa Arab Ismael dan Israil. Ibrahim merupakan tokoh dalam Al-Qur'an yang merupakan seorang nabi yang ke-6 sekaligus rasul yang ke-2 pada Islam.
-tags: nabi islam, tokoh yang disebutkan dalam al-qur'an, rasul, ibrahim
+summary: Ibrahim (Ge'ez: አብርሃም) adalah seorang nabi dan utusan Allah dan merupakan leluhur bangsa Arab Ismael dan Israil. Ibrahim merupakan tokoh dalam Al-Qur'an yang merupakan seorang nabi yang ke-6 sekaligus rasul yang ke-2 pada Islam.
+tags: tokoh yang disebutkan dalam al-qur'an, rasul, ibrahim
 ---
 
-Ibrahim ( , , , , Ge'ez: አብርሃም;) adalah seorang nabi dan utusan Allah dan merupakan leluhur bangsa Arab Ismael dan Israil. Ibrahim merupakan tokoh dalam Al-Qur'an yang merupakan seorang nabi yang ke-6 sekaligus rasul yang ke-2 pada Islam. Ibrahim memainkan peran penting sebagai contoh iman dalam Yudaisme, Kristen, dan Islam. Al-Quran memuji Ibrahim sebagai teladan, contoh, orang yang taat dan bukan penyembah berhala. Dalam pengertian ini, Ibrahim digambarkan sebagai representasi "manusia purba dalam penyerahan universal kepada Realitas Ilahi sebelum fragmentasinya menjadi agama-agama yang terpisah satu sama lain oleh perbedaan bentuk".
+Ibrahim (Ge'ez: አብርሃም) adalah seorang nabi dan utusan Allah dan merupakan leluhur bangsa Arab Ismael dan Israil. Ibrahim merupakan tokoh dalam Al-Qur'an yang merupakan seorang nabi yang ke-6 sekaligus rasul yang ke-2 pada Islam. Ibrahim memainkan peran penting sebagai contoh iman dalam Yudaisme, Kristen, dan Islam. Al-Quran memuji Ibrahim sebagai teladan, contoh, orang yang taat dan bukan penyembah berhala. Dalam pengertian ini, Ibrahim digambarkan sebagai representasi "manusia purba dalam penyerahan universal kepada Realitas Ilahi sebelum fragmentasinya menjadi agama-agama yang terpisah satu sama lain oleh perbedaan bentuk".
 Umat Islam percaya bahwa Ibrahim menjadi pemimpin orang-orang saleh pada zamannya dan melalui dialah bangsa Arab Adnan dan Israil datang. Menurut kepercayaan Islam, Ibrahim berperan penting dalam membersihkan dunia dari penyembahan berhala pada masa itu. Paganisme dibersihkan oleh Ibrahim baik di Semenanjung Arab maupun Kanaan. Ia secara spiritual menyucikan kedua tempat tersebut serta secara fisik menyucikan rumah-rumah ibadah. Ibrahim dan Ismail selanjutnya menetapkan tata cara ibadah haji. atau Haji ('Ziarah'), yang masih dilakukan oleh umat Muslim hingga saat ini. Umat Muslim meyakini bahwa Ibrahim selanjutnya memohon kepada Allah agar memberkati kedua garis keturunannya, Ismail dan Ishak, dan agar seluruh keturunannya tetap berada dalam perlindungan Allah.
-Dalam Yahudi, Ibrahim disebut sebagai "bapak kami Ibrahim" (אברהם אבינו; Avraham Avinu ) sebagai penanda bahwa sosoknya berperan sebagai leluhur biologis bangsa Yahudi dan ayah dari agama Yahudi. Meski juga termasuk tokoh yang dihormati, peran dan kedudukan Ibrahim dalam Kristen tidak begitu besar bila dibandingkan dalam Islam dan Yahudi karena Kristen memiliki konsep juru selamat yang menjadi pembeda antara Kristen dan dua agama lain.
+Dalam Yahudi, Ibrahim disebut sebagai "bapak kami Ibrahim" (אברהם אבינו; Avraham Avinu) sebagai penanda bahwa sosoknya berperan sebagai leluhur biologis bangsa Yahudi dan ayah dari agama Yahudi. Meski juga termasuk tokoh yang dihormati, peran dan kedudukan Ibrahim dalam Kristen tidak begitu besar bila dibandingkan dalam Islam dan Yahudi karena Kristen memiliki konsep juru selamat yang menjadi pembeda antara Kristen dan dua agama lain.
 ## Ayat
 ## Nama
 ## Gabungan kata ab dan rahim
@@ -21,7 +21,7 @@ Abrama berubah menjadi Abramahum kemudian disingkat menjadi Abrahum dan dipermud
 Nama Ibrahim disebutkan 69 kali dalam Al-Qur'an, sedangkan kisahnya tertuang dalam beberapa surah dalam Al-Qur'an, yakni Al-Baqarah (02): 258, 260, Al-An'am (06): 75-83, Ibrahim (14): 35-41, Maryam (19): 41-48, Al-Anbiya' (21): 51-70, Asy-Syu'ara' (26): 69-83, Al-Ankabut (29): 16-27, dan Ash-Shaffat (37): 83-98. Ibrahim juga merupakan salah satu tokoh yang namanya dijadikan nama surah dalam Al-Qur'an, yakni pada surah keempat belas. Dalam Tanakh (kitab suci Yahudi) dan Alkitab (kitab suci Kristen), Ibrahim awalnya disebut Abram, kemudian namanya diubah menjadi Ibrahim saat perjanjian sunat, dan kisahnya termuat pada Kitab Kejadian pasal 11-25.
 Sebagaimana para rasul lain dalam Al-Qur'an, kisah Ibrahim juga sangat menekankan pesan akan keesaan Allah, tecermin dari dialognya pada penguasa dan kaumnya. Di sisi lain, Tanakh dan Alkitab lebih menekankan pada rincian kronologis cerita. Perjanjian Allah dengan Ibrahim terkait bangsa-bangsa dan tanah terjanji juga menjadi titik pusat perhatian umat Yahudi, sedangkan peran Ibrahim sebagai rasul yang mendakwahkan keesaan Allah tidak begitu terlihat dalam Alkitab dan Tanakh bila dibandingkan dalam Al-Qur'an.
 ## Silsilah
-Al-Qur'an tidak menjelaskan silsilah Ibrahim selain bahwa ayahnya bernama Azar ( ). Alkitab menjelaskan bahwa nama ayahnya adalah Terah. Perincian silsilah Ibrahim dalam Alkitab dimulai dari Sem (putra Nuh) sampai Ibrahim adalah:
+Al-Qur'an tidak menjelaskan silsilah Ibrahim selain bahwa ayahnya bernama Azar. Alkitab menjelaskan bahwa nama ayahnya adalah Terah. Perincian silsilah Ibrahim dalam Alkitab dimulai dari Sem (putra Nuh) sampai Ibrahim adalah:
 - Sem memiliki putra bernama Arpakhsad saat berusia 100 tahun atau dua tahun setelah peristiwa banjir besar
 - Arpakhsad memiliki putra bernama Selah (Syalikh) saat berusia 35 tahun
 - Selah memiliki putra bernama Eber ('Abir) saat berusia 30 tahun
@@ -106,20 +106,20 @@ Dalam tradisi Yahudi, Ibrahim disebut Avraham Avinu (אברהם אבינו), "ba
 Meski juga turut menjadi tokoh yang sangat dihormati, kedudukan Ibrahim dalam Kristen tidak sebesar dalam Islam dan Yahudi. Konsep Kristen terkait juru selamat menjadi titik perbedaan dengan dua agama lain.
 ## Arkeologi
 Cerita-cerita mengenai Ibrahim beserta anak-anaknya yaitu Isma'il dan Ishak tidak dapat dihubungkan secara pasti dengan periode waktu tertentu, dan bersama kisah bagaimana Musa membawa Bani Israil keluar dari Mesir menuju tanah Kana'an, serta periode para hakim, secara luas dipandang sebagai konstruksi sastra akhir yang tidak berhubungan dengan periode mana pun pada sejarah aktual. Setelah satu abad penyelidikan arkeologi yang mendalam, tidak ditemukan satupun bukti mengenai keberadaan historis Ibrahim. Kisah mengenainya kemungkinan dikarang pada periode Persia awal (akhir abad ke-6 SM) sebagai akibat dari ketegangan antara orang-orang etnis Yahudi yang tetap tinggal di Yehuda yang mengklaim tanah yang mereka pegang sebagai tanah milik mereka dengan mengaku-ngaku itu diturunkan oleh "Ayah Ibrahim" mereka, dengan orang-orang etnis Yahudi yang kembali dari pembuangan mereka ke Babilonia, yang mendasarkan klaim tandingan mereka pada cerita Musa yang menuntun mereka ke tanah tersebut
-Keberadaan Ibrahim secara arkeologi dapat di buktikan dengan adanya Maqom Ibrahim di sekitar Ka'bah ,yaitu tempat berpijak Ibrahim Ketika Membangun Ka'bah. Makam (kuburan) Ibrahim Juga ada di kota hebron Palestina. Jauh sebelum periode awal persia sudah ada kisah mengenainya baik dari kalangan orang israel maupun arab, hal ini bisa dibuktikan dengan penggunaan dan pencatatan nasab orang arab (bin) maupun israel (ben) yang semua nya akan bertemu dengan Ibrahim. bangsa israel yang mengalami pembuangan di babel (babilonia) maupun yang tetap tinggal di israel tetap saling mengakui bahwa mereka sama sama keturunan Ibrahim.
+Keberadaan Ibrahim secara arkeologi dapat di buktikan dengan adanya Maqom Ibrahim di sekitar Ka'bah,yaitu tempat berpijak Ibrahim Ketika Membangun Ka'bah. Makam (kuburan) Ibrahim Juga ada di kota hebron Palestina. Jauh sebelum periode awal persia sudah ada kisah mengenainya baik dari kalangan orang israel maupun arab, hal ini bisa dibuktikan dengan penggunaan dan pencatatan nasab orang arab (bin) maupun israel (ben) yang semua nya akan bertemu dengan Ibrahim. bangsa israel yang mengalami pembuangan di babel (babilonia) maupun yang tetap tinggal di israel tetap saling mengakui bahwa mereka sama sama keturunan Ibrahim.
 ## Keluarga
 ## Orangtua
-Ayah — Azar atau Terah . Azar mati masih dalam keadaan tidak mengikuti ajaran Ibrahim.
-Ibu — Baik sumber Al-Qur'an maupun Alkitab tidak menyebutkan nama ibu Ibrahim. Al-Hafidz Ibnu Asakir meriwayatkan bahwasanya ibu kandung Ibrahim bernama Amilah . Sementara menurut al-Kalbiy, ibu kandung nabi Ibrahim bernama Buna binti Karbeta bin Kartsi yang masih keturunan Arpakhsad bin Sem bin Nuh.
+Ayah — Azar atau Terah. Azar mati masih dalam keadaan tidak mengikuti ajaran Ibrahim.
+Ibu — Baik sumber Al-Qur'an maupun Alkitab tidak menyebutkan nama ibu Ibrahim. Al-Hafidz Ibnu Asakir meriwayatkan bahwasanya ibu kandung Ibrahim bernama Amilah. Sementara menurut al-Kalbiy, ibu kandung nabi Ibrahim bernama Buna binti Karbeta bin Kartsi yang masih keturunan Arpakhsad bin Sem bin Nuh.
 ## Saudara
-- Nahor . Dia tetap di Iraq saat Ibrahim hijrah.
+- Nahor. Dia tetap di Iraq saat Ibrahim hijrah.
 - Betuel. Salah satu putra Nahor.
 - Ribka. Putri Betuel. Menikah dengan Ishaq, putra Ibrahim.
 - Laban. Putra Betuel. Dua putrinya dinikahkan dengan Ya'qub, putra Ishaq bin Ibrahim.
-- Haran . Disebutkan dia meninggal di Ur Kasdim saat Azar masih hidup.
+- Haran. Disebutkan dia meninggal di Ur Kasdim saat Azar masih hidup.
 - Luth. Putra Haran. Menjadi rasul untuk kaum Sodom.
 ## Pasangan
-- Sarah . Sumber Yahudi dan Kristen biasanya menyebutkan bahwa Sarah adalah saudara Ibrahim seayah berbeda ibu. Hal ini didasarkan perkataan Ibrahim kepada Abimelekh. Dalam sebuah riwayat hadits disebutkan bahwa Ibrahim pernah berbohong tiga kali, salah satunya adalah mengaku bahwa Sarah adalah saudarinya.
+- Sarah. Sumber Yahudi dan Kristen biasanya menyebutkan bahwa Sarah adalah saudara Ibrahim seayah berbeda ibu. Hal ini didasarkan perkataan Ibrahim kepada Abimelekh. Dalam sebuah riwayat hadits disebutkan bahwa Ibrahim pernah berbohong tiga kali, salah satunya adalah mengaku bahwa Sarah adalah saudarinya.
 - Hajar
 - Ketura (Qanthur). Sebagian pendapat menyatakan bahwa Ketura dan Hajar adalah orang yang sama.
 ## Keturunan

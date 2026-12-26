@@ -2,7 +2,7 @@
 title: Boneka
 category: Boneka
 summary: Boneka adalah sejenis mainan yang dapat beraneka macam bentuknya, terutamanya manusia atau hewan, serta tokoh-tokoh fiksi.
-tags: boneka, permainan
+tags: permainan
 ---
 
 Boneka adalah sejenis mainan yang dapat beraneka macam bentuknya, terutamanya manusia atau hewan, serta tokoh-tokoh fiksi. Boneka bisa dikatakan salah satu mainan yang paling tua, karena pada zaman Yunani, Romawi ataupun Mesir kuno saja boneka sudah ada. Namun, fungsi, bentuk, maupun bahan pembuatannya berbeda-beda seiring perkembangan zaman.
@@ -21,7 +21,7 @@ Kalau pada zaman sebelumnya boneka dibuat untuk pribadi, mulai zaman ini dikomer
 ## Abad ke-16
 Bahan dan mutu boneka terus diperbaiki. Pabriknya pun tidak hanya di Jerman, tetapi juga di Inggris, Prancis, Belanda, dan Italia. Tahun 1636 mulai tercipta boneka yang rambutnya terbuat dari rambut wanita sungguhan.
 ## Abad ke-17
-Pada zaman ini, boneka tidak saja berbentuk wanita anggun, tetapi juga bentuk lain seperti bayi dengan baju tidur atau bocah kecil dengan kostum kelasi. Penampilan boneka tidak lagi sekaku dulu. Bahannya saja tidak lagi memakai kayu atau tanah liat, tetapi dari kulit lembut ( soft leather ) dan lilin supaya kulitnya tampak seperti manusia. Lalu selain mata yang sudah bisa digerakkan, boneka pun mulai bisa mengeluarkan suara tangis dan berjalan.
+Pada zaman ini, boneka tidak saja berbentuk wanita anggun, tetapi juga bentuk lain seperti bayi dengan baju tidur atau bocah kecil dengan kostum kelasi. Penampilan boneka tidak lagi sekaku dulu. Bahannya saja tidak lagi memakai kayu atau tanah liat, tetapi dari kulit lembut (soft leather) dan lilin supaya kulitnya tampak seperti manusia. Lalu selain mata yang sudah bisa digerakkan, boneka pun mulai bisa mengeluarkan suara tangis dan berjalan.
 ## Abad ke-18
 Pada zaman ini mulai tercipta boneka yang bisa berkata "Papa" dan "Mama" kalau ditekan. Ini berkat kotak suara mekanik oleh Johann Nepomuk Maelzel pada tahun 1827. Selain itu, bahan yang digunakan untuk membuat boneka semakin variatif. Selain lilin dan soft leather, ada karet, porselin, keramik sampai selluloid.
 ## Abad ke-19

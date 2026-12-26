@@ -2,7 +2,7 @@
 title: Kabupaten Ende
 category: Kabupaten Ende
 summary: Kabupaten Ende adalah kabupaten di Provinsi Nusa Tenggara Timur, Indonesia. Kabupaten ini tepat berada di bagian tengah Pulau Flores. Ibu kota kabupaten ini terletak di Ende.
-tags: kabupaten ende, kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten
+tags: kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten
 ---
 
 Kabupaten Ende adalah kabupaten di Provinsi Nusa Tenggara Timur, Indonesia. Kabupaten ini tepat berada di bagian tengah Pulau Flores. Ibu kota kabupaten ini terletak di Ende. Kabupaten ini memiliki banyak objek wisata, yaitu wisata alam seperti Kelimutu, wisata budaya, dan wisata sejarah. Pada akhir tahun 2024, jumlah penduduk kabupaten Ende adalah 283.806 jiwa.
@@ -24,10 +24,10 @@ Bupati Ende saat ini yakni Yosef Benediktus Badeoda didampingi wakil bupati Domi
 ## Dewan Perwakilan
 ## Kecamatan
 ## Demografi
-Jumlah penduduk Kabupaten Ende pada pertengahan tahun 2023 sebanyak 278.817 jiwa, dengan kepadatan penduduk 140 jiwa/kilometer persegi. Kepadatan penduduk terpadat terdapat pada Kecamatan Ende Tengah sebesar 3.801 jiwa per km2 dan yang terendah pada Kecamatan Lempembusu Kelisoke dengan kepadatan penduduk-nya 46 jiwa per km2. Jumlah Kepala Keluarga hasil Registrasi Penduduk adalah sebesar 57.550 RT dengan rata-rata penduduk per RT tidak terlalu bervariasi yakni antara 3-6 jiwa per RT pada setiap kecamatan, sedangkan rata-rata penduduk per RT untuk Kabupaten Ende yaitu 4 jiwa per RT. Suku Asli yang mendiami kabupaten Ende Lio adalah : Suku Lio, Suku Ende, Suku Nage. Suku terbanyak di kabupaten ini adalah suku Lio yang mayoritas mendiami bagian pedalaman, bagian utara dan timur kabupaten ini.
+Jumlah penduduk Kabupaten Ende pada pertengahan tahun 2023 sebanyak 278.817 jiwa, dengan kepadatan penduduk 140 jiwa/kilometer persegi. Kepadatan penduduk terpadat terdapat pada Kecamatan Ende Tengah sebesar 3.801 jiwa per km2 dan yang terendah pada Kecamatan Lempembusu Kelisoke dengan kepadatan penduduk-nya 46 jiwa per km2. Jumlah Kepala Keluarga hasil Registrasi Penduduk adalah sebesar 57.550 RT dengan rata-rata penduduk per RT tidak terlalu bervariasi yakni antara 3-6 jiwa per RT pada setiap kecamatan, sedangkan rata-rata penduduk per RT untuk Kabupaten Ende yaitu 4 jiwa per RT. Suku Asli yang mendiami kabupaten Ende Lio adalah: Suku Lio, Suku Ende, Suku Nage. Suku terbanyak di kabupaten ini adalah suku Lio yang mayoritas mendiami bagian pedalaman, bagian utara dan timur kabupaten ini.
 Agama mayoritas di Ende adalah Kristen, dengan penganut agama Islam yang cukup signifikan. Data Kementerian Dalam Negeri tahun 2024, penduduk Ende yang menganut agama Kekristenan sebanyak 72,88%, dengan mayoritas Katolik sebanyak 70,82%, dan selebihnya Protestan sebanyak 2,06%. Penduduk yang menganut agama Islam sebanyak 27,06%, selebihnya menganut agama Hindu sebanyak 0,05%, dan Buddha sebanyak 0,01%.
 ## Pendidikan
-Kabupaten Ende Lio memiliki 3 Unit SMA/SMK/MA Negeri, 12 Unit SMA/SMK/MA Swasta, 54 Unit SMP/MTs Negeri, 32 Unit SMP/MTs Swasta, 176 Unit SD/MI Negeri, 156 Unit SD/MI Swasta, 107 Unit Taman Kanak-kanak. Total siswa di Kabupaten Ende Lio mencapai 67.758 Siswa dengan banyaknya tenaga pengajar yaitu 4.541 guru. Berikut beberapa nama sekolah di Kabupaten Ende Lio :
+Kabupaten Ende Lio memiliki 3 Unit SMA/SMK/MA Negeri, 12 Unit SMA/SMK/MA Swasta, 54 Unit SMP/MTs Negeri, 32 Unit SMP/MTs Swasta, 176 Unit SD/MI Negeri, 156 Unit SD/MI Swasta, 107 Unit Taman Kanak-kanak. Total siswa di Kabupaten Ende Lio mencapai 67.758 Siswa dengan banyaknya tenaga pengajar yaitu 4.541 guru. Berikut beberapa nama sekolah di Kabupaten Ende Lio:
 ## Perguruan Tinggi
 - Universitas Flores
 - Sekolah Tinggi Pembangunan Masyarakat (STPM) Santa Ursula

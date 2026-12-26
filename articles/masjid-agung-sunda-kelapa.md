@@ -2,7 +2,7 @@
 title: Masjid Agung Sunda Kelapa
 category: Masjid di Kota Administrasi Jakarta Pusat
 summary: Masjid Agung Sunda Kelapa adalah masjid yang terletak di Jalan Taman Sunda Kelapa Nomor 16, Menteng, Jakarta Pusat, DKI Jakarta, Indonesia. Masjid ini dibuka setiap hari.
-tags: masjid di kota administrasi jakarta pusat, masjid, agung, sunda
+tags: masjid, agung, sunda
 ---
 
 Masjid Agung Sunda Kelapa adalah masjid yang terletak di Jalan Taman Sunda Kelapa Nomor 16, Menteng, Jakarta Pusat, DKI Jakarta, Indonesia. Masjid ini dibuka setiap hari.

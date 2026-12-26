@@ -2,7 +2,7 @@
 title: Fanatisme
 category: Emosi
 summary: Fanatisme merupakan kata yang berasal dari bahasa Latin fanaticus, yang memiliki arti 'amarah atau gangguan jiwa'.
-tags: emosi, psikologi, fanatisme
+tags: psikologi, fanatisme
 ---
 
 Fanatisme merupakan kata yang berasal dari bahasa Latin fanaticus, yang memiliki arti 'amarah atau gangguan jiwa'. Maksud dari definisi tersebut adalah gambaran mengenai amarah yang terdapat dari seseorang yang terlalu berlebihan serta biasanya merupakan luapan emosi karena tidak memiliki paham yang sama dengan orang orang lain. Fanatisme adalah paham atau perilaku yang menunjukkan ketertarikan terhadap sesuatu secara berlebihan. Filsuf George Santayana mendefinisikan fanatisme sebagai, "melipatgandakan usaha Anda ketika Anda lupa tujuan Anda"; dan menurut Winston Churchill, "Seseorang fanatisme tidak akan bisa mengubah pola pikir dan tidak akan mengubah haluannya". Bisa dikatakan seseorang yang fanatik memiliki standar yang ketat dalam pola pikirnya dan cenderung tidak mau mendengarkan opini maupun ide yang dianggapnya bertentangan.

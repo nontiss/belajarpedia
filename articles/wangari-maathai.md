@@ -1,11 +1,11 @@
 ---
 title: Wangari Maathai
 category: Tokoh Kenya pemenang Hadiah Nobel
-summary: Wangari Muta Maathai ( ) adalah seorang aktivis lingkungan hidup dan politik. Pada tahun 2004, ia menjadi wanita asal Afrika pertama yang dianugerahi Penghargaan Perdamaian Nobel untuk kontribusinya dalam bidang pembangunan berkelanjutan, d
-tags: tokoh kenya pemenang hadiah nobel, pemenang hadiah nobel perdamaian, tokoh kikuyu, wangari, maathai
+summary: Wangari Muta Maathai adalah seorang aktivis lingkungan hidup dan politik. Pada tahun 2004, ia menjadi wanita asal Afrika pertama yang dianugerahi Penghargaan Perdamaian Nobel untuk kontribusinya dalam bidang pembangunan berkelanjutan, d
+tags: pemenang hadiah nobel perdamaian, tokoh kikuyu, wangari, maathai
 ---
 
-Wangari Muta Maathai ( ) adalah seorang aktivis lingkungan hidup dan politik. Pada tahun 2004, ia menjadi wanita asal Afrika pertama yang dianugerahi Penghargaan Perdamaian Nobel untuk kontribusinya dalam bidang pembangunan berkelanjutan, demokrasi, dan perdamaian. Ia merupakan anggota Parlemen Kenya serta pernah menjabat sebagai Asisten Menteri Lingkungan Hidup dan Sumber Daya Alam dalam pemerintahan Presiden Mwai Kibaki antara Januari 2003 sampai November 2005.
+Wangari Muta Maathai adalah seorang aktivis lingkungan hidup dan politik. Pada tahun 2004, ia menjadi wanita asal Afrika pertama yang dianugerahi Penghargaan Perdamaian Nobel untuk kontribusinya dalam bidang pembangunan berkelanjutan, demokrasi, dan perdamaian. Ia merupakan anggota Parlemen Kenya serta pernah menjabat sebagai Asisten Menteri Lingkungan Hidup dan Sumber Daya Alam dalam pemerintahan Presiden Mwai Kibaki antara Januari 2003 sampai November 2005.
 Maathai lahir di Desa Ihithe, Divisi Tetu, Distrik Nyeri, Kenya dalam keluarga etnis Kikuyu. Ia mendapat gelar sarjana dalam biologi dari Benedictine College, Atchison pada tahun 1964 dan kemudian dilanjutkan di Universitas Pittsburgh sebelum kembali ke Nairobi. Di Universitas Nairobi, ia mendapat gelar Ph.D. pertama bagi wanita asal Afrika Timur dalam bidang kedokteran hewan. Ia menjadi dosen anatomi hewan di universitas tersebut pada 1971 dan kemudian menjadi dekan. Pada tahun 2002, ia menerima posisi sebagai Visiting Fellow di Institut Global untuk Kehutanan Berkelanjutan Universitas Yale.
 ## Kehidupan keluarga
 Wangari Maathai ialah ibu dari 3 anak: Waweru, Wanjira and Muta. Pada tahun 1980-an, ia diceraikan suaminya, Mwangi Mathai, yang mengatakannya "terlalu terdidik, terlalu kuat, terlalu berhasil, dan terlalu sulit dikendalikan." Ia kemudian dijebloskan ke penjara karena menentang hakim serta dilarang menggunakan nama suaminya lagi. Sebagai penolakan, ia hanya mengubah namanya dengan menambahkan satu huruf "a" menjadi Maathai.

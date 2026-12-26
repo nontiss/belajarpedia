@@ -1,11 +1,11 @@
 ---
 title: Mandat Palestina (mandat)
 category: Konflik Arab–Israel
-summary: Mandat Palestina (Ibrani: פלשתינה ארץ-ישראל Palestina (Eretz Yisrael) ; Arab: فلسطين Filastin ) adalah entitas geopolitik Britania Raya atau Inggris yang berdiri dari tahun 1920 dan 1948 di wilayah Palestina berdasarkan ketentuan Liga Bangs
-tags: konflik arab–israel, sejarah israel, sejarah palestina, mandat, palestina
+summary: Mandat Palestina (Ibrani: פלשתינה ארץ-ישראל Palestina (Eretz Yisrael); Arab: فلسطين Filastin) adalah entitas geopolitik Britania Raya atau Inggris yang berdiri dari tahun 1920 dan 1948 di wilayah Palestina berdasarkan ketentuan Liga Bangs
+tags: sejarah israel, sejarah palestina, mandat, palestina
 ---
 
-Mandat Palestina (Ibrani: פלשתינה ארץ-ישראל Palestina (Eretz Yisrael) ; Arab: فلسطين Filastin ) adalah entitas geopolitik Britania Raya atau Inggris yang berdiri dari tahun 1920 dan 1948 di wilayah Palestina berdasarkan ketentuan Liga Bangsa-Bangsa dalam Mandat untuk Palestina.
+Mandat Palestina (Ibrani: פלשתינה ארץ-ישראל Palestina (Eretz Yisrael); Arab: فلسطين Filastin) adalah entitas geopolitik Britania Raya atau Inggris yang berdiri dari tahun 1920 dan 1948 di wilayah Palestina berdasarkan ketentuan Liga Bangsa-Bangsa dalam Mandat untuk Palestina.
 Selama Perang Dunia Pertama (1914–1918), pemberontakan Arab melawan pemerintahan Utsmaniyah dan Pasukan Ekspedisi Mesir (EEF) Britania Raya mengusir Utsmaniyah dari Levant. Britania Raya telah sepakat dalam Korespondensi McMahon–Hussein bahwa mereka akan menghormati kemerdekaan Arab jika bangsa Arab memberontak melawan Utsmanitah, tetapi pada akhirnya, Britania Raya dan Prancis membagi wilayah tersebut berdasarkan Perjanjian Sykes–Picot—sebuah tindakan pengkhianatan di mata orang Arab.
 Yang lebih memperumit masalah ini adalah Deklarasi Balfour tahun 1917, yang mana Britania Raya menjanjikan dukungannya terhadap pendirian “tanah air nasional” orang Yahudi di Palestina. Di akhir perang, Britania Raya dan Prancis membentuk "Administrasi Wilayah Musuh yang Diduduki" bersama di wilayah yang dulunya merupakan Suriah Utsmaniyah. Britania Raya mencapai legitimasi dengan memperoleh mandat dari Liga Bangsa-Bangsa pada bulan Juni 1922. Salah satu tujuan sistem mandat Liga Bangsa-Bangsa adalah untuk mengelola wilayah Kesultanan Utsmaniyah yang sudah tidak ada lagi "sampai mereka mampu berdiri sendiri".
 Selama masa Mandat, wilayah tersebut menyaksikan gelombang imigrasi Yahudi berturut-turut dan kebangkitan gerakan nasionalis baik di komunitas Yahudi maupun Arab. Persaingan kepentingan kedua populasi menyebabkan pemberontakan Arab tahun 1936–1939 di Palestina dan pemberontakan Yahudi tahun 1944–1948 di Mandat Palestina. Rencana Pemisahan PBB untuk Palestina yang membagi wilayah tersebut menjadi dua negara, satu Arab dan satu Yahudi, disahkan pada bulan November 1947. Perang Palestina tahun 1948 berakhir dengan wilayah Mandat Palestina dibagi di antara Negara Israel, Kerajaan Hasyim Yordania, yang mencaplok wilayah di Tepi Barat Sungai Yordan, dan Kerajaan Mesir, yang mendirikan "Protektorat Seluruh Palestina" di Jalur Gaza.
@@ -35,8 +35,8 @@ Tanah yang dimiliki secara pribadi dan kolektif oleh orang-orang Arab dan Yahudi
 - Peraturan Peralihan Tanah 1940
 ## Komisaris Tinggi Britania Raya untuk Palestina
 ## Bacaan lebih lanjut
-- AJ Sherman, Mandate Days: British Lives in Palestine, 1918-1948 , Thames & Hudson, 1998, ISBN 0-8018-6620-0
-- Tom Segev, One Palestine, Complete: Jews and Arabs Under the British Mandate , Henry Holt and Co. 2000, ISBN 0-8050-6587-3
+- AJ Sherman, Mandate Days: British Lives in Palestine, 1918-1948, Thames & Hudson, 1998, ISBN 0-8018-6620-0
+- Tom Segev, One Palestine, Complete: Jews and Arabs Under the British Mandate, Henry Holt and Co. 2000, ISBN 0-8050-6587-3
 ## Sumber primer
 - Yale Law School, Avalon Project, arsip salinan Mandat Palestina
 - Peta pembagian wilayah oleh PBB pada 1947

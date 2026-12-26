@@ -2,10 +2,10 @@
 title: Situs Gunung Padang
 category: Situs megalitik di Jawa Barat
 summary: Gunung Padang adalah situs arkeologi yang terletak di Karyamukti, Jawa Barat, Indonesia, barat daya Cianjur.
-tags: situs megalitik di jawa barat, situs arkeologi sunda, cagar budaya peringkat nasional, situs, gunung
+tags: situs arkeologi sunda, cagar budaya peringkat nasional, situs, gunung
 ---
 
-Gunung Padang adalah situs arkeologi yang terletak di Karyamukti, Jawa Barat, Indonesia, barat daya Cianjur. Terletak pada ketinggian di atas permukaan laut, situs ini meliputi sebuah bukit—sebuah gunung berapi yang sudah tidak aktif—dalam serangkaian lima teras yang dibatasi oleh dinding penahan batu yang dapat diakses melalui 370 anak tangga andesit yang berurutan dengan ketinggian sekitar . Situs ini ditutupi oleh kolom-kolom batu heksagonal besar yang berasal dari gunung berapi. Masyarakat Sunda menganggap situs ini suci dan percaya bahwa situs ini merupakan hasil upaya Prabu Siliwangi untuk membangun istana dalam satu malam.
+Gunung Padang adalah situs arkeologi yang terletak di Karyamukti, Jawa Barat, Indonesia, barat daya Cianjur. Terletak pada ketinggian di atas permukaan laut, situs ini meliputi sebuah bukit—sebuah gunung berapi yang sudah tidak aktif—dalam serangkaian lima teras yang dibatasi oleh dinding penahan batu yang dapat diakses melalui 370 anak tangga andesit yang berurutan dengan ketinggian sekitar. Situs ini ditutupi oleh kolom-kolom batu heksagonal besar yang berasal dari gunung berapi. Masyarakat Sunda menganggap situs ini suci dan percaya bahwa situs ini merupakan hasil upaya Prabu Siliwangi untuk membangun istana dalam satu malam.
 Kompleks utama situs ini memiliki luas sekitar 900 m2, terletak pada ketinggian 885 meter dpl, dengan areal situs sekitar 3 ha, menjadikannya sebagai kompleks punden berundak terbesar di Asia Tenggara.
 ## Penemuan
 Laporan pertama mengenai keberadaan situs ini dimuat pada Rapporten van de Oudheidkundige Dienst (ROD, "Buletin Dinas Kepurbakalaan") tahun 1914. Arkeolog dari Belanda, Nicolaas Johannes Krom, juga telah menyinggungnya pada tahun 1949.

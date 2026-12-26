@@ -2,7 +2,7 @@
 title: Automobiles Gonfaronnaises Sportives
 category: Konstruktor Formula Satu
 summary: Automobiles Gonfaronnaises Sportives ("AGS" atau Gonfaron sports car) adalah konstruktor balap kecil dari Prancis, yang mengikuti berbagai macam balap mobil selama 30 tahun, termasuk Formula 1 dari tahun 1986 sampai dengan 1991.
-tags: konstruktor formula satu, tim f1 prancis, automobiles, gonfaronnaises, sportives
+tags: tim f1 prancis, automobiles, gonfaronnaises, sportives
 ---
 
 Automobiles Gonfaronnaises Sportives ("AGS" atau Gonfaron sports car) adalah konstruktor balap kecil dari Prancis, yang mengikuti berbagai macam balap mobil selama 30 tahun, termasuk Formula 1 dari tahun 1986 sampai dengan 1991.
@@ -24,9 +24,9 @@ Pada tahun 1988, AGS memulai dengan mobil baru dan pembalap Philippe Streiff. St
 ## Kesulitan
 Kondisi segera memburuk. manajemen tim berganti berkali-kali (Vanderpleyn berpindah ke Coloni) dan menyebabkan banyak ketidakteraturan. Yang terburuk terjadi saat Streiff tidak sadarkan diri saat kecelakaan di Brazil sebelum musim 1989 dimulai.
 Dia digantikan oleh Gabriele Tarquini, yang mengejutkan dengan performa baik dalam paruh pertama musim. Dia sangat dekat dengan poin di 1989 Monaco Grand Prix dan 1989 United States Grand Prix, tetapi gagal finis di kedua seri. Kondisi menjadi lebih baik di 1989 Mexican Grand Prix, di mana dia finis di posisi keenam dan memperoleh poin pertama. Namun setelah kondisi tersebut, tim kembali tidak kompetitif.
-Pada paruh kedua musim 1989, tim harus mengikuti prakualifikasi, kondisi yang tidak pernah diselesaikan oleh Gabriele Tarquini dan Yannick Dalmas. AGS kemudian finis di peringkat 15 konstruktor, sama dengan Larrousse. Saat musim panas, muncul rumor bahwa AGS akan segera menggunakan mesin W12 yang dikembangkan oleh desainer Prancis Guy Nègre. Mesin MGN ( Moteurs Guy Nègre ) muncul pada akhir 1988 dan diuji pada sasis AGS lama pada musim panas 1989. Kemudian diketahui bahwa AGS tidak terkait dengan tes, yang merupakan usaha pribadi dari Negre. Mesin tersebut tidak pernah mengikuti balap F1, tetapi diumumkan akan mengikuti Le Mans 1990 dengan nama Norma M6.
+Pada paruh kedua musim 1989, tim harus mengikuti prakualifikasi, kondisi yang tidak pernah diselesaikan oleh Gabriele Tarquini dan Yannick Dalmas. AGS kemudian finis di peringkat 15 konstruktor, sama dengan Larrousse. Saat musim panas, muncul rumor bahwa AGS akan segera menggunakan mesin W12 yang dikembangkan oleh desainer Prancis Guy Nègre. Mesin MGN (Moteurs Guy Nègre) muncul pada akhir 1988 dan diuji pada sasis AGS lama pada musim panas 1989. Kemudian diketahui bahwa AGS tidak terkait dengan tes, yang merupakan usaha pribadi dari Negre. Mesin tersebut tidak pernah mengikuti balap F1, tetapi diumumkan akan mengikuti Le Mans 1990 dengan nama Norma M6.
 Akhirnya, AGS menggunakan mesin Cosworth lagi pada tahun 1990. tahun itu tidak menunjukkan perkembangan sama sekali, di mana hasil terbaiknya adalah finis ke-9 di 1990 Spanish Grand Prix dengan pembalap Dalmas dan pada awal musim 1991 tim terlihat akan segera berakhir. Tim hanya memiliki sedikit uang. Pada seri pertama musim 1991 di Phoenix, tim tidak memiliki cukup uang untuk membeli makan siang dan anggota tim harus membeli sendiri. Dalam seri tersebut Tarquini finished ke-8, yang merupakan finis terakhir bagi AGS. De Rouvre menjual tim kepada enterpreneur Italia, Patrizio Cantù dan Gabriele Raffanelli. Keduanya mengubah sedikit dari tim di mana Stefan Johansson digantikan oleh pendatang baru Fabrizio Barbazza dan mengganti warna tim dari putih menjadi biru, merah dan kuning. Mobil baru muncul di awal musim semi, tetapi tim dalam masalah lagi, sehingga dibubarkan setelah 1991 Spanish Grand Prix.
-AGS bertahan sebagai sekolah formula 1 di Le Luc, dekat Gonfaron). Garage de l'Avenir masih tetap ada.
+AGS bertahan sebagai sekolah formula 1 di Le Luc, dekat Gonfaron. Garage de l'Avenir masih tetap ada.
 ## Hasil Lengkap Formula 1
 (key) (results in bold indicate pole position)
 

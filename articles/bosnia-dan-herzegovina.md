@@ -1,11 +1,11 @@
 ---
 title: Bosnia dan Herzegovina
 category: Bosnia dan Herzegovina
-summary: Bosnia dan Herzegovina , juga dikenal sebagai Bosnia , adalah sebuah negara di semenanjung Balkan di selatan Eropa seluas 51.129 km2 (19.741 mil 2 ) dengan jumlah penduduk sekitar empat juta jiwa.
-tags: bosnia dan herzegovina, negara anggota perserikatan bangsa-bangsa, bosnia, herzegovina
+summary: Bosnia dan Herzegovina, juga dikenal sebagai Bosnia, adalah sebuah negara di semenanjung Balkan di selatan Eropa seluas 51.129 km2 (19.741 mil 2) dengan jumlah penduduk sekitar empat juta jiwa.
+tags: negara anggota perserikatan bangsa-bangsa, bosnia, herzegovina
 ---
 
-Bosnia dan Herzegovina , juga dikenal sebagai Bosnia , adalah sebuah negara di semenanjung Balkan di selatan Eropa seluas 51.129 km2 (19.741 mil 2 ) dengan jumlah penduduk sekitar empat juta jiwa. Negara Bosnia dikenal dalam bahasa resminya sebagai Bosna i Hercegovina dalam huruf Latin dan Босна и Херцеговина dalam huruf Kiril; tetapi biasanya, dipendekkan menjadi Bosnia , BiH atau БиХ .
+Bosnia dan Herzegovina, juga dikenal sebagai Bosnia, adalah sebuah negara di semenanjung Balkan di selatan Eropa seluas 51.129 km2 (19.741 mil 2) dengan jumlah penduduk sekitar empat juta jiwa. Negara Bosnia dikenal dalam bahasa resminya sebagai Bosna i Hercegovina dalam huruf Latin dan Босна и Херцеговина dalam huruf Kiril; tetapi biasanya, dipendekkan menjadi Bosnia, BiH atau БиХ.
 Negara ini didiami oleh tiga kelompok etnik yang utama: Bosnia, Serbia dan Kroasia. Warga Bosnia secara umum dikenali sebagai Bosnians dalam bahasa Inggris tanpa memandang bangsa mereka. Pemerintahan negara ini dilakukan secara terpencar, dan negara Bosnia sebenarnya terdiri dari persekutuan dua buah wilayah yang utama, yaitu, Federasi Bosnia dan Herzegovina dan Republika Srpska.
 Dibatasi oleh Kroasia di utara, barat, dan selatan, Serbia di timur, dan Montenegro di selatan, Bosnia dan Herzegovina adalah sebuah negara yang dikelilingi oleh daratan kecuali pesisir pantai Laut Adriatik yang sepanjang 20 km yang berpusat di kota Neum. Pedalaman negara ini penuh dengan pegunungan, dan juga sungai yang kebanyakan tidak bisa ditempuh. Ibu kota yang sekaligus kota terbesar ialah Sarajevo.
 ## Sejarah
@@ -66,7 +66,7 @@ Perang tahun 1990-an menyebabkan perubahan dramatis dalam perekonomian Bosnia. P
 Mata uang nasional adalah Mark Konversi (dipatok Euro) (KM), yang dikendalikan oleh dewan mata uang. Inflasi tahunan relatif terendah dibandingkan negara-negara lain di kawasan ini sebesar 1,9% pada tahun 2004. Utang internasional adalah $5,1 miliar (per 31 Desember 2014). Tingkat pertumbuhan PDB riil adalah 5% untuk tahun 2004 menurut Bank Sentral Bosnia dan Herzegovina dan Kantor Statistik Bosnia dan Herzegovina.
 Bosnia dan Herzegovina telah menunjukkan kemajuan positif di tahun-tahun sebelumnya, yang secara meyakinkan memindahkan posisinya dari peringkat kesetaraan pendapatan terendah dari peringkat kesetaraan pendapatan empat belas dari 193 negara.
 Menurut data Eurostat, PDB per kapita PPS Bosnia dan Herzegovina mencapai 29 persen dari rata-rata UE pada tahun 2010.
-Dana Moneter Internasional (IMF) mengumumkan pinjaman ke Bosnia senilai US$500 juta yang akan diberikan melalui Stand-By Arrangement . Ini dijadwalkan disetujui pada bulan September 2012.
+Dana Moneter Internasional (IMF) mengumumkan pinjaman ke Bosnia senilai US$500 juta yang akan diberikan melalui Stand-By Arrangement. Ini dijadwalkan disetujui pada bulan September 2012.
 Pada tahun 2017, ekspor tumbuh sebesar 17% jika dibandingkan dengan tahun sebelumnya, dengan total €5,65 miliar. Total volume perdagangan luar negeri pada tahun 2017 berjumlah €14,97 miliar dan meningkat sebesar 14% dibandingkan tahun sebelumnya. Impor barang meningkat sebesar 12% dan berjumlah €9,32 miliar. Cakupan impor melalui ekspor meningkat 3% dibandingkan tahun sebelumnya dan kini menjadi 61 persen. Pada 2017, Bosnia dan Herzegovina sebagian besar mengekspor jok mobil, listrik, kayu olahan, aluminium, dan furnitur. Pada tahun yang sama, sebagian besar mengimpor minyak mentah, mobil, oli motor, batu bara dan briket.
 Pada tahun 2018, Bank Sentral Bosnia dan Herzegovina memperoleh keuntungan sebesar 8.430.875 km (€4.306.347).
 Bank Dunia memperkirakan bahwa ekonomi akan tumbuh 3,4% pada tahun 2019. Bosnia dan Herzegovina berada di peringkat ke-83 pada Indeks Kebebasan Ekonomi 2019. Peringkat total untuk Bosnia dan Herzegovina adalah 61,9. Posisi ini mewakili beberapa kemajuan relatif terhadap posisi ke-91 pada tahun 2018. Hasil ini berada di bawah tingkat regional, tetapi masih di atas rata-rata global, menjadikan Bosnia dan Herzegovina sebagai negara yang "cukup bebas".

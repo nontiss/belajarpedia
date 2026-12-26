@@ -2,7 +2,7 @@
 title: Hulu Perak
 category: Distrik di Perak
 summary: Distrik Hulu Perak adalah sebuah distrik di Perak, Malaysia. Sebagai distrik terbesar di Perak, Distrik Hulu Perak berbatasan dengan Kelantan di bagian timur, Kedah di bagian barat, Distrik Kuala Kangsar di selatan, serta Distrik Larut, Mat
-tags: distrik di perak, perak
+tags: perak
 ---
 
 Distrik Hulu Perak adalah sebuah distrik di Perak, Malaysia. Sebagai distrik terbesar di Perak, Distrik Hulu Perak berbatasan dengan Kelantan di bagian timur, Kedah di bagian barat, Distrik Kuala Kangsar di selatan, serta Distrik Larut, Matang, dan Selama di timur laut. Ibu kota dari distrik ini adalah Gerik.
@@ -38,7 +38,7 @@ Dalam tahun 1880, jabatan yang mula-mula disandangnya ialah Inspektur Jalan Raya
 ## Pusat administrasi
 Pada mulanya, Daerah Hulu Perak itu diadministrasikan dari Kuala Kangsar. Pegawai-Pegawai kerajaan hanya datang sesekali ke Kota Tampan dan Lenggong. Keadaan tersebut berlarutan hingga ke tahun 1886 apabila kerajaan membuka Teluk Janing (sekarang kawasan tersebut di panggil Kuala Kenering) sebagai pusat administrasi yang baru. Tempat tersebut terletak di tepi Sungai Perak, lebih kurang 50 batu ke utara Kuala Kangsar.
 Di Telok Janinglah terletak kantor pemerintahan dan lain-lain bangunan yang penting seperti markas polisi, kantor pos, kantor kehutanan dan sebagainya. Setelah Gerik termasuk ke dalam wilayah Hulu Perak (selepas syor dan perakuan Suruhanjaya Campbell 1899) banyak orang Melayu telah berpindah dan menetap di Gerik.
-Pada awal tahun 1901, Ibu Pejabat Daerah Hulu Perak telah dipindahkan dari Telok Janing ke Gerik. Pekan Gerik yang asal itu adalah kecil saja; rumah-rumah kedai dibuat dari papan dan beratapkan daun bertam . Kedudukan pekan itu ialah di tempat yang dinamakan Jalan Wan Mat Salleh sekarang. Dengan terbukanya perusahaan tambang bijih timah di Temengor, Pekan Gerik telah bertambah maju dan penduduk bertambah banyak.
+Pada awal tahun 1901, Ibu Pejabat Daerah Hulu Perak telah dipindahkan dari Telok Janing ke Gerik. Pekan Gerik yang asal itu adalah kecil saja; rumah-rumah kedai dibuat dari papan dan beratapkan daun bertam. Kedudukan pekan itu ialah di tempat yang dinamakan Jalan Wan Mat Salleh sekarang. Dengan terbukanya perusahaan tambang bijih timah di Temengor, Pekan Gerik telah bertambah maju dan penduduk bertambah banyak.
 ## Asal nama Gerik
 Kira-kira seratus tahun yang lalu, tempat yang sekarang bernama Gerik itu masih diliputi oleh hutan belantara dan masih terletak di bawah pemerintahan Raja Reman. Dalam tahun 1870, beberapa orang telah datang dari Patani mengikut Sungai Hangai lalu membuka hutan di Kuala Sungai tersebut untuk dijadikan kampung. Mereka diketuai oleh seorang tua bernama Tok ‘Ad (Tok Sa’ad).
 Tiada beberapa lama lepas itu, Raja Negeri Reman yang bernama Tuan Jagong, datang memburu gajah di Gunung Tujuh dekat Kuala Kenderong. Baginda mendengar cerita bahawa tiada jauh dari situ ada kampung orang terletak di tengah-tengah hutan.

@@ -1,11 +1,11 @@
 ---
 title: Agustinus Tri Budi Utomo
 category: Tokoh Jawa Timur
-summary: Agustinus Tri Budi Utomo ( ) adalah seorang imam Katolik Indonesia. Pada 29 Oktober 2024, ia terpilih menjadi Uskup Surabaya. Sebelum menduduki jabatan ini, Bapak Uskup Didik adalah Vikaris Pastoral Keuskupan Surabaya.
-tags: tokoh jawa timur, tokoh ngawi, tokoh katolik indonesia, agustinus, utomo
+summary: Agustinus Tri Budi Utomo adalah seorang imam Katolik Indonesia. Pada 29 Oktober 2024, ia terpilih menjadi Uskup Surabaya. Sebelum menduduki jabatan ini, Bapak Uskup Didik adalah Vikaris Pastoral Keuskupan Surabaya.
+tags: tokoh ngawi, tokoh katolik indonesia, agustinus, utomo
 ---
 
-Agustinus Tri Budi Utomo ( ) adalah seorang imam Katolik Indonesia. Pada 29 Oktober 2024, ia terpilih menjadi Uskup Surabaya. Sebelum menduduki jabatan ini, Bapak Uskup Didik adalah Vikaris Pastoral Keuskupan Surabaya. Ia juga pernah menjabat sebagai Vikaris Jenderal dalam keuskupan yang sama.
+Agustinus Tri Budi Utomo adalah seorang imam Katolik Indonesia. Pada 29 Oktober 2024, ia terpilih menjadi Uskup Surabaya. Sebelum menduduki jabatan ini, Bapak Uskup Didik adalah Vikaris Pastoral Keuskupan Surabaya. Ia juga pernah menjabat sebagai Vikaris Jenderal dalam keuskupan yang sama.
 ## Latar belakang dan pendidikan
 Tri Budi Utomo yang sering disebut dengan nama Didik berasal dari latar belakang keluarga beragama Islam. Ia juga menjalani pendidikan di SMAK Santo Louis, Madiun. Ia kemudian menjalani pendidikan di Seminari Menengah Santo Vincentius a Paulo, Garum pada periode 1987–1988. Dalam seleksi memasuki Seminari Garum, ia diwawancarai oleh Rektor Seminari Garum, R.D. Vincentius Sutikno Wisaksono, yang kelak menjadi Uskup Surabaya. Didik kemudian melanjutkan pendidikan di Seminari Tinggi Interdiosesan San Giovanni XXIII Malang sejak tahun 1989 hingga 1996. Ia lulus program sarjana dari Sekolah Tinggi Filsafat Teologi Widya Sasana pada tahun 1994 dan lulus program magister pada tahun 1996.
 ## Karya sebagai imam

@@ -1,11 +1,11 @@
 ---
 title: Kenneth Kaunda
 category: Presbiterian
-summary: Kenneth Kaunda David ( ), juga dikenal sebagai KK , menjabat sebagai Presiden pertama Zambia mulai dari tahun 1964 hingga 1991.
-tags: presbiterian, aktivis anti-apartheid di luar afrika selatan, politikus zambia, kenneth, kaunda
+summary: Kenneth Kaunda David, juga dikenal sebagai KK, menjabat sebagai Presiden pertama Zambia mulai dari tahun 1964 hingga 1991.
+tags: aktivis anti-apartheid di luar afrika selatan, politikus zambia, kenneth, kaunda
 ---
 
-Kenneth Kaunda David ( ), juga dikenal sebagai KK , menjabat sebagai Presiden pertama Zambia mulai dari tahun 1964 hingga 1991.
+Kenneth Kaunda David, juga dikenal sebagai KK, menjabat sebagai Presiden pertama Zambia mulai dari tahun 1964 hingga 1991.
 ## Masa muda
 Kaunda adalah anak bungsu dari delapan bersaudara. Ia dilahirkan di Lubwa Mission, Chinsali, Northern Province di Northern Rhodesia, sekarang Zambia. Ayahnya adalah Reverend David Kaunda, seorang misionaris dan guru yang ditahbiskan dari Church of Scotland, yang lahir di Malawi dan pindah ke Chinsali untuk bekerja di Lubwa Mission. Kaunda bersekolah di Munali Training Centre di Lusaka (Agustus 1941–1943).
 Kaunda menjadi guru pada Upper Primary School dan Boarding Master di Lubwa, kemudian "Headmaster" di Lubwa dari tahun 1943 sampai 1945. Ia meninggalkan Lubwa dan pindah ke Lusaka untuk menjadi instruktur tentara tetapi kemudian diberhentikan. Untuk sementara waktu ia bekerja pada Salisbury and Bindura Mine. Pada awal tahun 1948, ia menjadi guru di Mufulira untuk "United Missions to the Copperbelt" (UMCB). Lalu ia menjadi asisten pada African Welfare Centre dan Boarding Master suatu Mine School di Mufulira. Pada periode ini, ia memimpin sebuah Pathfinder Scout Group dan juga menjadi Choirmaster pada sebuah Church of Central Africa Congregation. Saat itu ia juga menjabat sebagai Vice-Secretary dari Nchanga Branch of Congress.

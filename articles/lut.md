@@ -1,12 +1,12 @@
 ---
 title: Lut
 category: Nabi Islam
-summary: Lut atau Luth ( ) adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dalam Islam, dia adalah rasul yang diutus kepada kaum Sodom dan Gomorrah.
-tags: nabi islam, tokoh yang disebutkan dalam al-qur'an, rasul
+summary: Lut atau Luth adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dalam Islam, dia adalah rasul yang diutus kepada kaum Sodom dan Gomorrah.
+tags: tokoh yang disebutkan dalam al-qur'an, rasul
 ---
 
-Lut atau Luth ( ) adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dalam Islam, dia adalah rasul yang diutus kepada kaum Sodom dan Gomorrah. Menurut tradisi Islam, Lut lahir dari pasangan Haran dan menghabiskan masa mudanya di Ur, kemudian bermigrasi ke Kanaan bersama pamannya, Ibrahim. Ia diutus ke kota Sodom dan Gomorrah sebagai seorang nabi, dengan tugas menyerukan tauhid (keesaan Tuhan) kepada penduduk di sana.
-Meskipun Lut tidak lahir di tengah kaum yang kepadanya ia diutus, penduduk Sodom tetap disebut sebagai "saudara-saudara"-nya (bahasa Arab: إِخْوَٰن, diromanisasi: ikhwān ) dalam Al-Qur'an. Sebagaimana narasi dalam Alkitab, Al-Qur'an menyatakan bahwa pesan-pesan yang disampaikan Lut diabaikan oleh penduduk kota-kota tersebut, yang kemudian berujung pada kehancuran Sodom dan Gomorrah. Dalam tradisi Islam, kehancuran kota-kota ini dipandang sebagai peringatan—antara lain—terhadap praktik homoseksualitas. Kisahnya kerap dijadikan landasan pelarangan perbuatan homoseksual dalam agama Abrahamik.
+Lut atau Luth adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dalam Islam, dia adalah rasul yang diutus kepada kaum Sodom dan Gomorrah. Menurut tradisi Islam, Lut lahir dari pasangan Haran dan menghabiskan masa mudanya di Ur, kemudian bermigrasi ke Kanaan bersama pamannya, Ibrahim. Ia diutus ke kota Sodom dan Gomorrah sebagai seorang nabi, dengan tugas menyerukan tauhid (keesaan Tuhan) kepada penduduk di sana.
+Meskipun Lut tidak lahir di tengah kaum yang kepadanya ia diutus, penduduk Sodom tetap disebut sebagai "saudara-saudara"-nya (bahasa Arab: إِخْوَٰن, diromanisasi: ikhwān) dalam Al-Qur'an. Sebagaimana narasi dalam Alkitab, Al-Qur'an menyatakan bahwa pesan-pesan yang disampaikan Lut diabaikan oleh penduduk kota-kota tersebut, yang kemudian berujung pada kehancuran Sodom dan Gomorrah. Dalam tradisi Islam, kehancuran kota-kota ini dipandang sebagai peringatan—antara lain—terhadap praktik homoseksualitas. Kisahnya kerap dijadikan landasan pelarangan perbuatan homoseksual dalam agama Abrahamik.
 Walaupun Al-Qur'an tidak merinci kehidupan Lut setelah peristiwa tersebut, Islam meyakini bahwa seluruh nabi merupakan teladan dalam hal kesalehan moral maupun spiritual.
 ## Ayat
 ## Kisah

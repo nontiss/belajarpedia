@@ -2,7 +2,7 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Tetap Bertahan
 category: Buku pelajaran
 summary: Sudah hampir enam bulan sejak MOSB Neza dan Akbar mulai menemukan titik terang di hati mereka. Sekarang Neza dan Akbar sudah mulai akrab, walau terkadang mereka berdua kadang suka canggung. Tapi hubungan mereka tetap baik.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Sudah hampir enam bulan sejak MOSB Neza dan Akbar mulai menemukan titik terang di hati mereka. Sekarang Neza dan Akbar sudah mulai akrab, walau terkadang mereka berdua kadang suka canggung. Tapi hubungan mereka tetap baik. Halin pun selalu mendukung mereka berdua.
@@ -48,34 +48,34 @@ Neza dan sahabatnya pun melangkah ke kelas. Sedangkan Akbar dan Irvan menuju ke 
 Akbar mencoba mencari ide untuk mengetes Neza. seperti biasa, dia selalu mencari inspirasi dengan duduk di teras depan rumahnya sambil menatap langit.
 Sementara Neza sedang berdiam diri di kamarnya. Dia duduk di meja belajarnya dan menghadapkan wajahnya di depan layar laptopnya, dia tengah asyik memandangi foto Akbar dan dirinya yang dia pernah ambil secara sembunyi-sembunyi saat Akbar sedang tidur di rumah Neza.
 Tiba-tiba terbesit di pikiran Neza untuk meng-Sms Akbar. Karena memang sudah lama Neza gak pernah smsan dengan Akbar. Neza pun mulai mengetik kata demi kata untuk meng-Sms Akbar.
-To : Kak Akbar
+To: Kak Akbar
 Met mlm kak... lg ngapz nih???
 Akbar merasakan ada yang bergetar disaku celananya, getaran itu berasal dari ponselnya. Ternyata ada pesan baru dari Neza. Saat tahu ada pesan baru dari Neza, Akbar pun mendapat ide untuk mengetes Neza. Dia pura-pura gak tahu siapa yang meng-Smsnya.
-From : Kak Akbar
+From: Kak Akbar
 Ni sapa ya...?
 Neza membuka ponselnya, “Dih, masa sih kak Akbar lupa ma nomer aku??” gerutu Neza.
-To : Kak Akbar
+To: Kak Akbar
 Ms g knl sh kak?? Td kn qt ktmu d skul..
 Akbar membuka ponselnya, “Haha.. tu anak aku kerjain juga deh...” ucap Akbar dengan muka jailnya.
-From : Kak Akbar
+From: Kak Akbar
 Oh.. mank ni sma siapa’a Akbar?cewk’a atw tmen’a?
 Neza membaca balasan dari Akbar, “Hah?? Kok nanyanya gitu sih?? Maksudnya apa nih?? Emangnya kak Akbar punya cewek ya??” Neza mengerutkan dahinya sambil tetap mengetik di ponselnya.
-To : Kak Akbar
+To: Kak Akbar
 Loh, mank ni sapa’y kk Akbar?? cwe? Mank kk Akbar dh pny cwe gtu??
 Akbar membaca sms dari Neza, “Duh, pake nanya punya cewek segala lagi.. ah, tapi biarin deh, aku kerjain abis-abisan.. pengen tahu sampe dimana Neza suka ma aku.. hehe” Akbar nyengir.
-From : Kak Akbar
+From: Kak Akbar
 G mksud’a km smzan sm cwk’a akbr. Mank km g da krjaan lain pa tuk smz akbr?? Skrg akbr lgi sibuk..
 Neza segera membuka ponselnya, “Hah??! Aku smsan ma ceweknya kak Akbar??? serius lo?? Jadi kak Akbar udah punya cewek?? Bukannya dia jomblo ya??” banyak pertanyaan dalam benak Neza yang membuatnya menjadi bingung.
-To : Akbar
+To: Akbar
 Owh,.. sorry.. ni ma cwe’y akbr ya?? Mav ya ganggu..
 Akbar tersenyum saat membuka ponselnya, “Hahaha... berhasil juga ngerjain ni cewek, kayaknya sih dia percaya deh.. mudah-mudahan aja... pengen lihat ekspresi mukanya sekarang seperti apa deh.. hahaha” Akbar tertawa riang sambil tetap menetik sms.
-From : Akbar
+From: Akbar
 Oh y udh gpp... tp mank km siapa’a akbr sich? Da hbngan pa km sm akbr??
 Neza membuka ponselnya, “Duh, ni beneran ceweknya ga sih?? Kayaknya dia marah deh aku smsan ma kak Akbar.. tuh, pake nanya ada hubungan apa lagi aku ma kak Akbar.. huh” Neza menghembuskan nafasnya.
-To : Akbar
+To: Akbar
 Tp bnr kn ni no hp akbr?? Ga da hbngn pa” sh, cma temn ja kok.. klo ni ma cwe’y skrg skul dmn?
 Akbar membuka ponselnya, “Hm,.. masa sih Cuma temen.... Bohong ah, bohong...” celetuk Akbar.
-From : Akbar
+From: Akbar
 Ni bnr no hp akbr tp lg d cwe’a, aq nak klz 2 skul djkrt.oh, cma tmen qrain siapa’a akbr. Thx taz info’a. slm knl za ya...
 Neza membuka ponselnya, “Owh,.. kak Akbar long distance donk...” celetuk Neza.
 Neza jadi merasa sedikit kecewa karena ternyata Akbar sudah ada yang punya. Tapi Neza yakin bahwa biarpun bagaimana pun sebelum janur kuning melengkung, Akbar boleh bebas dengan siapa saja. Termasuk Neza.
@@ -90,7 +90,7 @@ Sebenarnya Neza malu bertemu dengan Akbar. Dia pun merasa bersalah, karena takut
 Akbar pun kemudian melakukan konsultasi pada Irvan yang sudah lihay dalam urusan cinta. Akbar menceritakan ke Irvan kalau semalem dia menjaili Neza dan tampaknya Akbar berhasil membuat Neza percaya dengan smsnya itu. Apalagi melihat sikap Neza yang rada berubah pagi ini.
 “Wah tu berarti si Neza semburu cuy...” ucap Irvan sembari menepuk bahu Akbar.
 “Masa sih??” tanya Akbar.
-“Ya iyalah... kalo dia ga suka kamu ngapain juga dia jadi berubah gitu?? Kan biasa aja kali,, ya gak cuy....” Kali ini Irvan menepuk tangan Akbar.
+“Ya iyalah... kalo dia ga suka kamu ngapain juga dia jadi berubah gitu?? Kan biasa aja kali, ya gak cuy....” Kali ini Irvan menepuk tangan Akbar.
 “Hm,.. ya ya ya.. bener juga lo...” Akbar menganggukan kepalanya.
 Sementara itu di kelas Neza, “Duh... ta aku malu banget deh ketemu ma dia..” ucap Neza begitu duduk di samping Deta.
 “Malu?? Ma siapa?” tanya Deta.

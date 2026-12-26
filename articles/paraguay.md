@@ -1,11 +1,11 @@
 ---
 title: Paraguay
 category: Paraguay
-summary: Paraguai , dengan nama resmi Republik Paraguai ( , ), adalah negara di Amerika Selatan yang terkurung daratan dan berada di dua sisi Sungai Paraguay.
-tags: paraguay, negara anggota perserikatan bangsa-bangsa, negara terkurung daratan
+summary: Paraguai, dengan nama resmi Republik Paraguai, adalah negara di Amerika Selatan yang terkurung daratan dan berada di dua sisi Sungai Paraguay.
+tags: negara anggota perserikatan bangsa-bangsa, negara terkurung daratan
 ---
 
-Paraguai , dengan nama resmi Republik Paraguai ( , ), adalah negara di Amerika Selatan yang terkurung daratan dan berada di dua sisi Sungai Paraguay. Paraguai berbatasan dengan Argentina di sebelah selatan dan barat daya, dengan Brasil di timur laut dan timur, dan dengan Bolivia di barat laut. Negara ini dijuluki "Jantung-nya Amerika Selatan". Paraguai berpartisipasi dalam implementasi Perjanjian Asosiasi Uni Eropa–Mercosur.
+Paraguai, dengan nama resmi Republik Paraguai, adalah negara di Amerika Selatan yang terkurung daratan dan berada di dua sisi Sungai Paraguay. Paraguai berbatasan dengan Argentina di sebelah selatan dan barat daya, dengan Brasil di timur laut dan timur, dan dengan Bolivia di barat laut. Negara ini dijuluki "Jantung-nya Amerika Selatan". Paraguai berpartisipasi dalam implementasi Perjanjian Asosiasi Uni Eropa–Mercosur.
 Suku asli yaitu Guarani telah tinggal di Paraguai kurang lebih 1.000 tahun sebelum ditaklukkan oleh Spanyol pada abad ke-16.
 Asunción adalah ibu kota sekaligus kota terbesar di Paraguai. Penduduk Paraguai mayoritas beretnik Mestizo dengan lebih dari 95% dari total populasi Paraguai. Bahasa resmi di sana adalah bahasa Guarani, bahasa lokalnya, dan bahasa Spanyol. Bahasa Spanyol ada akibat Paraguai pernah dijajah oleh Spanyol.
 Per sensus 2009, penduduk Paraguai dikirakan ada 6,5 juta jiwa yang terkonsentrasi pada bagian tenggara Paraguai. Ibu kota Asunción ditinggali hampir dari sepertiga total penduduk Paraguai.
@@ -26,12 +26,12 @@ Sungai Paraguay dibagi menjadi dua wilayah geografis yang terdiferensiasi dengan
 Medannya sebagian besar terdiri dari dataran berumput dan perbukitan berhutan di wilayah timur. Di sebelah barat sebagian besar dataran rendah berawa. Paraguai memiliki enam ekoregion darat: Hutan Atlantik Alto Paraná, Chaco, Cerrado, Humid Chaco, Pantanal, dan Savana banjir Paraná. Paraguai memiliki skor rata-rata Indeks Integritas Lanskap Hutan 2019 diangka 6,39/10, atau peringkat ke-74 secara global dari 172 negara. Akuifer Guarani adalah cekungan eksorheik yang penting bagi wilayah ini.
 ## Iklim
 Iklim keseluruhan negara ini adalah tropis hingga subtropis. Seperti kebanyakan daratan di wilayah tersebut, Paraguai hanya memiliki periode basah dan kering. Angin memainkan peran utama dalam memengaruhi cuaca Paraguai: antara Oktober dan Maret, angin hangat bertiup dari Cekungan Amazon di utara, sedangkan periode antara Mei dan Agustus membawa angin dingin dari Andes.
-Tidak adanya pegunungan untuk memberikan penghalang alami memungkinkan angin mengembangkan kecepatan setinggi . Ini juga menyebabkan perubahan suhu yang signifikan dalam rentang waktu singkat; antara April dan September, suhu terkadang turun di bawah titik beku. Januari adalah bulan musim panas terpanas, dengan suhu harian rata-rata 28,9 derajat Celcius (84 derajat F).
+Tidak adanya pegunungan untuk memberikan penghalang alami memungkinkan angin mengembangkan kecepatan setinggi. Ini juga menyebabkan perubahan suhu yang signifikan dalam rentang waktu singkat; antara April dan September, suhu terkadang turun di bawah titik beku. Januari adalah bulan musim panas terpanas, dengan suhu harian rata-rata 28,9 derajat Celcius (84 derajat F).
 Curah hujan bervariasi secara dramatis di seluruh negeri, dengan curah hujan tinggi di bagian timur, dan kondisi semi-kering di ujung barat. Sabuk hutan timur jauh menerima rata-rata hujan setiap tahun, sedangkan wilayah Chaco barat biasanya rata-rata tidak lebih dari setahun. Curah hujan di wilayah barat cenderung tidak teratur dan cepat menguap, sehingga berkontribusi terhadap kekeringan di daerah tersebut.
 ## Politik
 ## Pembagian administratif
 Paraguai dibagi menjadi tujuh belas departemen dan satu distrik ibu kota berikut:
-Lebih jauh, departemen dibagi menjadi distrik ( distritos ).
+Lebih jauh, departemen dibagi menjadi distrik (distritos).
 ## Ekonomi
 ## Demografi
 ## Budaya

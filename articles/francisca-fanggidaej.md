@@ -1,11 +1,11 @@
 ---
 title: Francisca Fanggidaej
 category: Tokoh Indonesia di pengasingan
-summary: Francisca Casparina Fanggidaej ( ) adalah tokoh revolusioner Indonesia yang juga seorang guru bahasa Inggris dan penerjemah. Ia juga bekerja sebagai wartawan untuk Radio Gelora Pemuda.
-tags: tokoh indonesia di pengasingan, aktivis perempuan indonesia, pendidik indonesia, francisca, fanggidaej
+summary: Francisca Casparina Fanggidaej adalah tokoh revolusioner Indonesia yang juga seorang guru bahasa Inggris dan penerjemah. Ia juga bekerja sebagai wartawan untuk Radio Gelora Pemuda.
+tags: aktivis perempuan indonesia, pendidik indonesia, francisca, fanggidaej
 ---
 
-Francisca Casparina Fanggidaej ( ) adalah tokoh revolusioner Indonesia yang juga seorang guru bahasa Inggris dan penerjemah. Ia juga bekerja sebagai wartawan untuk Radio Gelora Pemuda. Francisca dilahirkan dari keluarga Gottlieb Fanggidaej, seorang pegawai tinggi di Hindia Belanda dan Magda Maël, ibu rumah tangga dari Timor Timur.
+Francisca Casparina Fanggidaej adalah tokoh revolusioner Indonesia yang juga seorang guru bahasa Inggris dan penerjemah. Ia juga bekerja sebagai wartawan untuk Radio Gelora Pemuda. Francisca dilahirkan dari keluarga Gottlieb Fanggidaej, seorang pegawai tinggi di Hindia Belanda dan Magda Maël, ibu rumah tangga dari Timor Timur.
 ## Biografi
 ## Masa kecil
 Francisca dilahirkan di Noelmina, Takari, Kabupaten Kupang, sebagai anak ke-4 dengan Ibu bernama Magda Maël dari Timor Timur dan ayahnya bernama Gottlieb Fanggidaej berasal dari Pulau Rote yang bekerja di Burgerlijke en Openbare Werken (BOW) atau sekarang dikenal sebagai Dinas Pekerjaan Umum (DPU), pemerintahan Hindia Belanda dengan posisi hoofdopzichter atau kepala pengawas (setara dengan pejabat eselon 3 untuk zaman sekarang) dan bekerja di bagian bendungan dan irigasi. Karena kedudukannya yang tinggi tersebut, maka keluarganya termasuk golongan "Belanda Hitam" dan berada pada posisi " gelijkgesteld " yang berarti mereka adalah golongan masyarakat yang dipersamakan dengan Belanda/Eropa. Hal ini karena mereka secara lahirnya bukan bangsa Belanda (nonpribumi), tapi dimasukkan di dalam golongan masyarakat Belanda dan dibawah kewenangan hukum Belanda. Kakek Francisca, turut serta menerjemahkan edisi pertama Kitab Injil berbahasa Melayu, tepatnya Injil Protestan.

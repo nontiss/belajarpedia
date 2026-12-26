@@ -1,11 +1,11 @@
 ---
 title: Wong Kan Seng
 category: Anggota Kabinet Singapura
-summary: Wong Kan Seng ( ; ) adalah Singapura seorang politikus. Seorang anggota yang mengatur Partai Aksi Rakyat (PAP), ia menjabat sebagai negara Wakil Perdana Menteri dari tahun 2005 sampai 2011.
-tags: anggota kabinet singapura, anggota parlemen singapura, politikus partai aksi rakyat
+summary: Wong Kan Seng adalah Singapura seorang politikus. Seorang anggota yang mengatur Partai Aksi Rakyat (PAP), ia menjabat sebagai negara Wakil Perdana Menteri dari tahun 2005 sampai 2011.
+tags: anggota parlemen singapura, politikus partai aksi rakyat
 ---
 
-Wong Kan Seng ( ; ) adalah Singapura seorang politikus. Seorang anggota yang mengatur Partai Aksi Rakyat (PAP), ia menjabat sebagai negara Wakil Perdana Menteri dari tahun 2005 sampai 2011. Dia juga memegang Kabinet portofolio Menteri Pengembangan Masyarakat (1987-1991), Menteri Luar Negeri (1988-1994), Menteri Dalam Negeri (1994-2010) dan Koordinasi Menteri Keamanan Nasional (2010-11). Dia adalah Anggota Parlemen (MP) mewakili Bishan-Toa Payoh Perwakilan Kelompok Constituency.
+Wong Kan Seng adalah Singapura seorang politikus. Seorang anggota yang mengatur Partai Aksi Rakyat (PAP), ia menjabat sebagai negara Wakil Perdana Menteri dari tahun 2005 sampai 2011. Dia juga memegang Kabinet portofolio Menteri Pengembangan Masyarakat (1987-1991), Menteri Luar Negeri (1988-1994), Menteri Dalam Negeri (1994-2010) dan Koordinasi Menteri Keamanan Nasional (2010-11). Dia adalah Anggota Parlemen (MP) mewakili Bishan-Toa Payoh Perwakilan Kelompok Constituency.
 ## Karier
 Wong masuk politik pada tahun 1984 setelah bekerja sebagai guru di Singapore Kepegawaian dan sektor swasta.
 Wong terpilih sebagai Anggota Parlemen mewakili konstituensi Kuo Chuan di Toa Payoh di pemilihan umum 1984. Sejak saat itu dia terpilih kembali sebagai anggota parlemen mewakili Perwakilan Kelompok (GRC) dari Toa Payoh (1988), Thomson (1991) dan Bishan- Toa Payoh (1997, 2001, 2006 dan 2011).

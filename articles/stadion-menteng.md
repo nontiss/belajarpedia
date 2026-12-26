@@ -2,11 +2,11 @@
 title: Stadion Menteng
 category: Bekas stadion sepak bola di Jakarta
 summary: Stadion Menteng adalah stadion berkapasitas 10.000 penonton yang pernah ada di Jalan HOS Cokroaminoto, Menteng, Jakarta Pusat, di lahan yang kini merupakan Taman Menteng.
-tags: bekas stadion sepak bola di jakarta, persija jakarta, venue olahraga di indonesia, stadion, menteng
+tags: persija jakarta, venue olahraga di indonesia, stadion, menteng
 ---
 
 Stadion Menteng adalah stadion berkapasitas 10.000 penonton yang pernah ada di Jalan HOS Cokroaminoto, Menteng, Jakarta Pusat, di lahan yang kini merupakan Taman Menteng. Awalnya adalah lapangan yang didirikan tahun 1921 dengan nama Voetbalbond Indische Omstreken Sport (Viosveld). Stadion ini dirancang oleh arsitek Belanda, F.J. Kubatz dan P.A.J. Moojen. Dalam perkembangannya stadion ini kemudian digunakan oleh Persija.
-Stadion sepak bola Persija di Menteng merupakan salah satu kebanggaan warga Jakarta dan paling bersejarah, baik dalam sejarah Kota Jakarta maupun persepak bolaan di Jakarta dan Indonesia. Banyak legenda pemain sepak bola Indonesia lahir di sini, seperti Djamiat Dalhar , Abdul Kadir, Iswadi Idris, Anjas Asmara, atau Ronny Pattinasarani.
+Stadion sepak bola Persija di Menteng merupakan salah satu kebanggaan warga Jakarta dan paling bersejarah, baik dalam sejarah Kota Jakarta maupun persepak bolaan di Jakarta dan Indonesia. Banyak legenda pemain sepak bola Indonesia lahir di sini, seperti Djamiat Dalhar, Abdul Kadir, Iswadi Idris, Anjas Asmara, atau Ronny Pattinasarani.
 Sejak tahun 1921, lahan seluas 3,4 hektare yang sekarang menjadi stadion Persija tersebut sudah digunakan sebagai tempat berolahraga orang-orang Belanda. Selanjutnya, stadion tersebut digunakan untuk masyarakat umum, dan pada tahun 1961 hingga saat ini digunakan sebagai tempat bertanding dan berlatih bagi Tim Persija. Pada 1975, Surat Keputusan Gubernur Jakarta Tahun 1975 menetapkan stadion ini sebagai salah satu kawasan cagar budaya yang harus dilindungi.
 Sebelum menempati stadion Menteng, Persija telah melakukan berbagai program pembinaan seperti menggelar kompetisi klub anggota, kompetisi kelompok umur, latihan tim senior dan tim berbagai jenjang usia di stadion IKADA yang sekarang dikenal sebagai Monumen Nasional (Monas). Kemudian, seiring adanya program pembangunan Monas pada tahun 1958, stadion Persija dipindahkan ke stadion Menteng yang diserahkan secara langsung oleh Presiden pertama Indonesia, Soekarno, pada tahun 1960.
 ## Pengalihan fungsi

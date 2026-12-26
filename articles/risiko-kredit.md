@@ -1,14 +1,14 @@
 ---
 title: Risiko kredit
 category: Risiko keuangan
-summary: Risiko kredit ( ) adalah suatu risiko kerugian yang disebabkan oleh ketidak mampuan (gagal bayar) dari debitur atas kewajiban pembayaran utangnya baik utang pokok maupun bunganya ataupun keduanya.
-tags: risiko keuangan, risiko, kredit
+summary: Risiko kredit adalah suatu risiko kerugian yang disebabkan oleh ketidak mampuan (gagal bayar) dari debitur atas kewajiban pembayaran utangnya baik utang pokok maupun bunganya ataupun keduanya.
+tags: risiko, kredit
 ---
 
-Risiko kredit ( ) adalah suatu risiko kerugian yang disebabkan oleh ketidak mampuan (gagal bayar) dari debitur atas kewajiban pembayaran utangnya baik utang pokok maupun bunganya ataupun keduanya.
+Risiko kredit adalah suatu risiko kerugian yang disebabkan oleh ketidak mampuan (gagal bayar) dari debitur atas kewajiban pembayaran utangnya baik utang pokok maupun bunganya ataupun keduanya.
 ## Risiko pemberi pinjaman atas konsumen
 Kebanyakan pemberi pinjaman menggunakan cara penilaian kelayakan kredit mereka masing-masing guna membuat peringkat risiko konsumen lalu kemudian mengaplikasikannya terhadap strategi bisnis mereka.
-Dengan produk-produk seperti pinjaman pribadi tanpa jaminan atau kredit pemilikan rumah, kreditur akan mengenakan suku bunga yang tinggi terhadap konsumen yang berisiko tinggi dan sebaliknya. Pada pinjaman berulang seperti pada kartu kredit dan overdraft , risiko ini dikontrol dengan cara penetapan batasan kredit yang saksama. Beberapa produk mensyaratkan adanya jaminan yang biasanya dalam bentuk [properti]
+Dengan produk-produk seperti pinjaman pribadi tanpa jaminan atau kredit pemilikan rumah, kreditur akan mengenakan suku bunga yang tinggi terhadap konsumen yang berisiko tinggi dan sebaliknya. Pada pinjaman berulang seperti pada kartu kredit dan overdraft, risiko ini dikontrol dengan cara penetapan batasan kredit yang saksama. Beberapa produk mensyaratkan adanya jaminan yang biasanya dalam bentuk [properti]
 ## Risiko pemberi pinjaman atas bisnis
 Debitur akan menawarkan biaya / keuntungan dari suatu pinjaman berdasarkan dari risiko dan suku bunga yang dikenakan, namun suku bunga ini bukan hanya satu-satunya metode kompensasi untuk risiko yang dihadapi.
 Perlindungan tambahan dalam bentuk pembatasan sebagaimana diatur dalam perjanjian kredit memungkinkan dilakukannya pengawasan oleh pemberi pinjaman (kreditur) atas peminjam (debitur) yaitu misalnya dalam bentuk:

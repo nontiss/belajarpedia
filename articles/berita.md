@@ -2,7 +2,7 @@
 title: Berita
 category: Berita
 summary: Berita adalah laporan tercepat mengenai fakta atau ide terbaru yang benar, menarik atau penting bagi sebagian besar khalayak, melalui media berkala seperti surat kabar, radio, televisi, atau media internet.
-tags: berita, istilah televisi, komunikasi
+tags: istilah televisi, komunikasi
 ---
 
 Berita adalah laporan tercepat mengenai fakta atau ide terbaru yang benar, menarik atau penting bagi sebagian besar khalayak, melalui media berkala seperti surat kabar, radio, televisi, atau media internet.
@@ -19,11 +19,11 @@ Banyak nilai berita tampaknya umum di berbagai budaya. Orang-orang tampaknya ter
 ## Berita rakyat
 Bukti menunjukkan bahwa budaya di seluruh dunia telah menemukan tempat bagi orang untuk berbagi cerita tentang informasi baru yang menarik. Sejarah pemberitaan pertama dimulai ketika ada catatan sejarah bahwa media massa mulai berkembang sekitar 3300 Sebelum Masehi (SM), yakni ketika bangsa Mesir menyempurnakan huruf Hieroglif. Sistem penulisan ini didasarkan pada simbol. Pada tahun 1500 SM, bangsa Semit diketahui sudah menyusun huruf dengan konsonan, dan pada sekitar 800 SM, bangsa Yunani memasukkan huruf vokal ke dalam Alfabet. Pada Abad-17 ditemukan surat kabar TheLondon Gazette yang terbit tahun 1707. Surat kabar tadinya hanya berfungsi sebagai catatan harian perdagangan bagi kelas saudagar. Isinya hanya pengumuman kedatangan dan keberangkatan kapal, catatan cargo, harga-harga barang, dan berita seputar negara asing. Di antara orang-orang Zulu, Mongolia, Polinesia, dan Amerika Selatan, para antropolog telah mendokumentasikan praktik menanyai pelancong tentang berita sebagai prioritas. Berita yang cukup penting akan diulang dengan cepat dan sering, dan dapat menyebar dari mulut ke mulut di area geografis yang luas. Bahkan ketika mesin cetak mulai digunakan di Eropa, berita untuk masyarakat umum sering bepergian secara lisan melalui para biarawan, pelancong, operator kota, dll.
 ## Proklamasi pemerintah
-Sebelum penemuan surat kabar di awal abad ke-17, buletin dan dekrit resmi pemerintah diedarkan pada waktu-waktu tertentu di beberapa kerajaan terpusat. Penggunaan layanan kurir terorganisasi pertama yang didokumentasikan untuk difusi dokumen tertulis adalah di Mesir, di mana Firaun menggunakan kurir untuk difusi keputusan mereka di wilayah Negara (2400 SM). Julius Caesar secara teratur memublikasikan tindakan kepahlawanannya di Gaul, dan setelah menjadi diktator Roma mulai menerbitkan pengumuman pemerintah yang disebut Acta Diurna . Ini diukir dalam logam atau batu dan diposting di tempat-tempat umum. Di Inggris abad pertengahan, deklarasi parlemen dikirim ke sheriff untuk diperlihatkan kepada publik dan dibaca di pasar.
+Sebelum penemuan surat kabar di awal abad ke-17, buletin dan dekrit resmi pemerintah diedarkan pada waktu-waktu tertentu di beberapa kerajaan terpusat. Penggunaan layanan kurir terorganisasi pertama yang didokumentasikan untuk difusi dokumen tertulis adalah di Mesir, di mana Firaun menggunakan kurir untuk difusi keputusan mereka di wilayah Negara (2400 SM). Julius Caesar secara teratur memublikasikan tindakan kepahlawanannya di Gaul, dan setelah menjadi diktator Roma mulai menerbitkan pengumuman pemerintah yang disebut Acta Diurna. Ini diukir dalam logam atau batu dan diposting di tempat-tempat umum. Di Inggris abad pertengahan, deklarasi parlemen dikirim ke sheriff untuk diperlihatkan kepada publik dan dibaca di pasar.
 Utusan khusus sanksi telah diakui dalam budaya Vietnam, di antara orang-orang Khasi di India, dan dalam budaya Fox dan Winnebago dari midwest Amerika. Kerajaan Zulu menggunakan pelari untuk menyebarkan berita dengan cepat. Di Afrika Barat, berita dapat disebarkan oleh griot. Dalam kebanyakan kasus, penyebar berita resmi telah sangat dekat dengan pemegang kekuasaan politik.
 ## Konsumsi
 Selama berabad-abad, komentator di surat kabar dan masyarakat telah berulang kali mengamati minat manusia yang luas terhadap berita. Anggota elit lembaga politik dan ekonomi masyarakat mungkin mengandalkan berita sebagai satu sumber informasi yang terbatas, bagi massa, berita merupakan jendela yang relatif eksklusif ke dalam operasi di mana masyarakat dikelola.
-Orang-orang biasa di masyarakat dengan media berita sering menghabiskan banyak waktu membaca atau menonton laporan berita. Surat kabar menjadi aspek penting dari budaya nasional dan sastra — sebagaimana dicontohkan oleh novel James Joyce's Ulysses , yang berasal dari surat kabar 16 Juni (dan sekitar itu), 1904, dan mewakili kantor surat kabar itu sendiri sebagai bagian penting dari kehidupan di Dublin.
+Orang-orang biasa di masyarakat dengan media berita sering menghabiskan banyak waktu membaca atau menonton laporan berita. Surat kabar menjadi aspek penting dari budaya nasional dan sastra — sebagaimana dicontohkan oleh novel James Joyce's Ulysses, yang berasal dari surat kabar 16 Juni (dan sekitar itu), 1904, dan mewakili kantor surat kabar itu sendiri sebagai bagian penting dari kehidupan di Dublin.
 ## Pengaruh
 Konten dan gaya penyampaian berita tentu memiliki efek pada masyarakat umum, dengan besarnya dan sifat tepat dari efek ini yang sulit ditentukan secara eksperimental. Dalam masyarakat Barat, menonton televisi telah sedemikian luasnya sehingga efek totalnya pada psikologi dan budaya menyisakan beberapa alternatif untuk perbandingan. Dalam masyarakat Barat, menonton televisi harus diperluas sehingga menjadikan totalnya sesuai kebijakan dan budaya menyisakan beberapa alternatif untuk perbandingan.
 Berita adalah sumber utama pengetahuan tentang urusan global untuk orang-orang di seluruh dunia. Menurut teori penetapan agenda, masyarakat umum akan mengidentifikasi sebagai prioritas isu-isu yang disoroti pada berita. Model penetapan agenda telah didukung dengan baik oleh penelitian, yang menunjukkan bahwa kekhawatiran publik yang dilaporkan menanggapi perubahan dalam liputan berita daripada perubahan dalam masalah mendasar itu sendiri. Semakin sedikit masalah yang jelas memengaruhi kehidupan orang, semakin besar pengaturan agenda media yang berpengaruh pada pendapat mereka tentang hal itu. Kekuatan penetapan agenda menjadi lebih kuat dalam praktik karena korespondensi dalam topik berita yang diumumkan oleh berbagai saluran media.
@@ -35,12 +35,12 @@ Terdapat beberapa unsur dalam sebuah berita. Unsur berita yang pertama adalah te
 Fakta berita dalam penelitian pada tahun 2016 hingga 2019, oleh Zulkarnain Hamson menemukan fakta berita terdiri dari Fakta Empirik, Fakta Publik, Fakta Psikologis dan Fakta Opini, diterbitkan dalam buku; "Forensik Jurnalisme Membedah Fakta Berita" pada tahun 2023. Juga telah menyinggung keberadaan fakta alternatif. Kesimpulan pada empat fakta itu, diperoleh dari rangkaian penelitian dan kegiatan pelatihan praktis di sejumlah provinsi dan kota di Indonesia, di antaranya Sulawesi Selatan, Sulawesi Barat, Sulawesi Tenggara, Maluku, Papua Barat, Bali, dan Jakarta, baik secara online maupun tatap muka.
 ## Ragam dan jenis
 Secara umum, menurut Ana Nadhya Abrar (2005) terdapat tujuh ragam berita, yaitu berita langsung (straight news), berita ringan (soft news), berita kisah (feature), kolom (column), pojok, dan tajuk rencana (editorial). Penjelasannya sebagai berikut:
-- Nilai berita menurut Askurifai Baksin (2009) ada tujuh unsur: 1. Timeless, Events that are immediate recent . Artinya, kesegeraan waktu. Peristiwa yang baru-baru ini terjadi dan aktual.
-- 2. Impact, Events that are likely to effect many people . Artinya, suatu kejadian yang dapat memberitakan dampak terhadap orang banyak.
-- 3. Prominence, Event involving well known people or institution . Artinya, suatu kejadian yang mengandung nilai keagungan bagi seseorang atau lembaga.
-- 4. Proximity, Events geographically or emotionally close to the reader, viewer, or listener . Artinya, suatu peristiwa yang ada kedekatannya dengan seseorang, baik secara geografis maupun emosional.
-- 5. Conflict, Event that reflect clashes between people or institutions . Artinya, suatu peristiwa atau kejadian yang mengandung pertentangan antara seseorang, masyarakat, atau lembaga.
-- 6. The Unusual, Events that depicted sharply from the expected and the experiences of everyday life . Artinya, suatu kejadian atau peristiwa yang tidak biasanya terjadi dan merupakan pengecualian dari pengalaman sehari-hari.
+- Nilai berita menurut Askurifai Baksin (2009) ada tujuh unsur: 1. Timeless, Events that are immediate recent. Artinya, kesegeraan waktu. Peristiwa yang baru-baru ini terjadi dan aktual.
+- 2. Impact, Events that are likely to effect many people. Artinya, suatu kejadian yang dapat memberitakan dampak terhadap orang banyak.
+- 3. Prominence, Event involving well known people or institution. Artinya, suatu kejadian yang mengandung nilai keagungan bagi seseorang atau lembaga.
+- 4. Proximity, Events geographically or emotionally close to the reader, viewer, or listener. Artinya, suatu peristiwa yang ada kedekatannya dengan seseorang, baik secara geografis maupun emosional.
+- 5. Conflict, Event that reflect clashes between people or institutions. Artinya, suatu peristiwa atau kejadian yang mengandung pertentangan antara seseorang, masyarakat, atau lembaga.
+- 6. The Unusual, Events that depicted sharply from the expected and the experiences of everyday life. Artinya, suatu kejadian atau peristiwa yang tidak biasanya terjadi dan merupakan pengecualian dari pengalaman sehari-hari.
 - 7. The Currency, Events and situations that are being talked about. Artinya, hal-hal yang sedang menjadi bahan pembicaraan orang banyak.
 Sementara itu Charley (dalam Askurifai Baksin, 2009) menyoroti aspek kualitas berita (the qualities of news). Menurutnya ada beberapa standar yang dipakai untuk mengukur kualitas berita, yaitu:
 1. Accurate, All information is verified before it is used. Artinya, sebelum berita itu disebarluaskan harus dicek dulu ketepatannya.
@@ -73,11 +73,11 @@ Berdasarkan karakteristik di atas, dapat dikatakan bahwa press release merupakan
 f. Sumber-sumber lain
 Sumber-sumber lain seperti internet, majalah, koran, dan sumber lainnya yang dapat dipertanggungjawabkan faktanya untuk diangkat sebagai berita yang layak siar.
 ## Bacaan lebih lanjut
-- Allan, Stuart, News Culture . (2nd ed. McGraw Hill Open University Press, 2004. ISBN 0-335-21074-0)
-- Ayalon, Ami. The Press in the Arab Middle East: Sebuah sejarah . (Oxford UP, 1995. ISBN 0-19-508780-1)
-- Mohammadi, Ali (ed.). International Communication and Globalization: Pendahuluan yang Kritis . London: SAGE, 1997. ISBN 0-7619-5553-4
-- Parenti, Michael. Inventing Reality: Politik dari Media Berita . New York: St. Martin's Press, 1993. ISBN 0-312-08629-6.
-- Starr, Paul. The Creation of the Media: Asal-usul Politik Komunikasi Modern . New York: Basic Books, 2004. ISBN 0-465-08193-2
-- Stephens, Mitchell (2007). A History of News . Third edition. New York: Oxford University Press. ISBN 0-19-518991-4.
+- Allan, Stuart, News Culture. (2nd ed. McGraw Hill Open University Press, 2004. ISBN 0-335-21074-0)
+- Ayalon, Ami. The Press in the Arab Middle East: Sebuah sejarah. (Oxford UP, 1995. ISBN 0-19-508780-1)
+- Mohammadi, Ali (ed.). International Communication and Globalization: Pendahuluan yang Kritis. London: SAGE, 1997. ISBN 0-7619-5553-4
+- Parenti, Michael. Inventing Reality: Politik dari Media Berita. New York: St. Martin's Press, 1993. ISBN 0-312-08629-6.
+- Starr, Paul. The Creation of the Media: Asal-usul Politik Komunikasi Modern. New York: Basic Books, 2004. ISBN 0-465-08193-2
+- Stephens, Mitchell (2007). A History of News. Third edition. New York: Oxford University Press. ISBN 0-19-518991-4.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Berita

@@ -1,11 +1,11 @@
 ---
 title: Sukanto Tanoto
 category: Wirausahawan Indonesia
-summary: Sukanto Tanoto ( ; ) Berawal sebagai pemasok peralatan dan kebutuhan bagi perusahaan minyak negara Pertamina, Sukanto Tanoto merintis usaha di bidang kehutanan pada tahun 1972.
-tags: wirausahawan indonesia, tionghoa-indonesia, orang terkaya di dunia menurut forbes, sukanto, tanoto
+summary: Sukanto Tanoto Berawal sebagai pemasok peralatan dan kebutuhan bagi perusahaan minyak negara Pertamina, Sukanto Tanoto merintis usaha di bidang kehutanan pada tahun 1972.
+tags: tionghoa-indonesia, orang terkaya di dunia menurut forbes, sukanto, tanoto
 ---
 
-Sukanto Tanoto ( ; ) Berawal sebagai pemasok peralatan dan kebutuhan bagi perusahaan minyak negara Pertamina, Sukanto Tanoto merintis usaha di bidang kehutanan pada tahun 1972. Kepentingan bisnis Sukanto Tanoto dijalankan oleh kelompok usaha the Royal Golden Eagle International (RGEI), yang dulu dikenal sebagai Raja Garuda Mas.
+Sukanto Tanoto Berawal sebagai pemasok peralatan dan kebutuhan bagi perusahaan minyak negara Pertamina, Sukanto Tanoto merintis usaha di bidang kehutanan pada tahun 1972. Kepentingan bisnis Sukanto Tanoto dijalankan oleh kelompok usaha the Royal Golden Eagle International (RGEI), yang dulu dikenal sebagai Raja Garuda Mas.
 ## Biografi
 Lahir di Belawan, Medan pada tanggal 25 Desember 1949, Sukanto Tanoto merupakan anak tertua dari tujuh laki-laki bersaudara. Kontroversi tersebut menyebabkan perusahaan mengundurkan diri dari keanggotaan Forest Stewardship Council di April 2010. Pada September 2011, Fuji Xeroxmenghentikan menjual kertas yang diproduksi oleh APRIL. Perusahaan membantah tuduhan-tuduhan tersebut dan menyatakan bahwa perusahaan memiliki komitmen untuk mengimplementasikan praktik-praktik mitigasi perubahan iklim dan mendukung upaya-upaya pembangunan berkelanjutan. |url= The company has denied the claims, stating it has a commitment to implement practices that mitigate climate change and promote sustainability.
 ## PT Indorayon Utama

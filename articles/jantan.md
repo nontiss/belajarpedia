@@ -2,7 +2,7 @@
 title: Jantan
 category: Jenis kelamin
 summary: Jantan adalah jenis kelamin sesuatu ataupun sebagian organisme yang menghasilkan sperma. Sperma merupakan gamet yang lebih kecil dalam sistem pembiakan heterogami dan biasanya bergerak dan berupaya mensenyawakan ovum, yaitu gamet betina.
-tags: jenis kelamin, jantan
+tags: jantan
 ---
 
 Jantan adalah jenis kelamin sesuatu ataupun sebagian organisme yang menghasilkan sperma. Sperma merupakan gamet yang lebih kecil dalam sistem pembiakan heterogami dan biasanya bergerak dan berupaya mensenyawakan ovum, yaitu gamet betina. Jantan tidak bisa berkembang biak tanpa gamet betina.
@@ -17,7 +17,7 @@ Kebanyakan mamalia, termasuk manusia, bisa ditentukan melalui sistem penentuan k
 Dalam sistem penentuan jenis kelamin WZ, jantan yang mempunyai kromosom seks ZZ (berbanding betina yang mempunyai WZ) bisa didapati di burung serta sebagian serangga dan organisme yang lain. Anggota-anggota himenoptera, seperti semut dan lebah, merupakan spesies haplodiploid. Dalam spesies ini, kebanyakan jantannya haploid, sedangkan betina dan sebagian jantan yang mandul diploid.
 ## Penentuan lingkungan
 Dalam sebagian spesies reptilia, termasuk aligator, jenis kelamin ditentukan oleh suhu telurnya yang dieram. Spesies yang lain, umpamanya sebagian siput, menggunakan pergantian jenis kelamin: dewasanya bermula sebagai jantan, dan kemudiannya menjadi betina. Untuk ikan badut, sejenis ikan tropis, ikan yang dominan di dalam sesuatu kumpulan akan menjadi betina, sedangkan yang lain tetap menjadi jantan.
-Bagi beberapa arthropoda, jenis kelamin ditentukan melalui infeksi. Bakteri genus Wolbachia dapat mengganti jenis kelamin mereka; beberapa spesies arthropoda terdiri dari jantan pada keseluruhannya, dengan wujudnya betina ditentukan oleh kehadiran Wolbachia .
+Bagi beberapa arthropoda, jenis kelamin ditentukan melalui infeksi. Bakteri genus Wolbachia dapat mengganti jenis kelamin mereka; beberapa spesies arthropoda terdiri dari jantan pada keseluruhannya, dengan wujudnya betina ditentukan oleh kehadiran Wolbachia.
 ## Anatomi
 Semua jantan, tanpa memedulikan asal, alam ataupun subdivisi filogenetik, sekurang-kurangnya mempunyai anatomi untuk menghasilkan gamet jantan. Sebagiannya mempunyai organ dan sistem organ yang canggih dan yang dirancang semata-mata untuk menghasilkan dan mengantarkan gamet ke lokasi yang sesuai untuk persenyawaan ovum.
 Istilah "sperma" juga dipergunakan untuk merujuk kepada gamet jantan bagi organisme yang mempunyai struktur dan jenis sel yang tercipta secara memisah. Di kalangan hewan yang menjalani fertilisasi internal, istilah "zakar" sering dipergunakan untuk merujuk kepada organ yang dimasukkan ke dalam perempuan untuk pembuahan.

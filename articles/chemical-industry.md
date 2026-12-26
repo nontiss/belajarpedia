@@ -2,7 +2,7 @@
 title: Chemical industry
 category: Chemical industry
 summary: The chemical industry comprises the companies and other organizations that develop and produce industrial, specialty and other chemicals.
-tags: chemical industry, industrial processes, industries (economics), chemical, industry
+tags: industrial processes, industries, chemical, industry
 ---
 
 The chemical industry comprises the companies and other organizations that develop and produce industrial, specialty and other chemicals. Central to the modern world economy, the chemical industry converts raw materials (oil, natural gas, air, water, metals, and minerals) into commodity chemicals for industrial and consumer products. It includes industries for petrochemicals such as polymers for plastics and synthetic fibers; inorganic chemicals such as acids and alkalis; agricultural chemicals such as fertilizers, pesticides and herbicides; and other categories such as industrial gases, speciality chemicals and pharmaceuticals.

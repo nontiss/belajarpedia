@@ -1,11 +1,11 @@
 ---
 title: Badam hijau
 category: Buah-buahan
-summary: Badam hijau atau pistasio ( Pistacia vera L., Anacardiaceae ) adalah sejenis tanaman penghasil biji-bijian yang dikenal sebagai kacang ketawa atau fustuk .
-tags: buah-buahan, tumbuhan, badam, hijau
+summary: Badam hijau atau pistasio (Pistacia vera L., Anacardiaceae) adalah sejenis tanaman penghasil biji-bijian yang dikenal sebagai kacang ketawa atau fustuk.
+tags: tumbuhan, badam, hijau
 ---
 
-Badam hijau atau pistasio ( Pistacia vera L., Anacardiaceae ) adalah sejenis tanaman penghasil biji-bijian yang dikenal sebagai kacang ketawa atau fustuk . Tumbuh sebagai perdu hingga setinggi 10 m, badam hijau biasa ditanam di daerah kering di Iran, Turkmenistan dan Azerbaijan barat. Bijinya yang hijau cerah digunakan penghias makanan. Selain dimakan sebagai camilan, kacang ini juga sering digunakan sebagai isi pai, biskuit, es krim, atau kue-kue. Seperti halnya badam, badam hijau kaya akan protein dan potasium.
+Badam hijau atau pistasio (Pistacia vera L., Anacardiaceae) adalah sejenis tanaman penghasil biji-bijian yang dikenal sebagai kacang ketawa atau fustuk. Tumbuh sebagai perdu hingga setinggi 10 m, badam hijau biasa ditanam di daerah kering di Iran, Turkmenistan dan Azerbaijan barat. Bijinya yang hijau cerah digunakan penghias makanan. Selain dimakan sebagai camilan, kacang ini juga sering digunakan sebagai isi pai, biskuit, es krim, atau kue-kue. Seperti halnya badam, badam hijau kaya akan protein dan potasium.
 ## Keterangan
 Pohon badam hijau dapat tumbuh setinggi 10 meter (33 kaki). Ia memiliki daun menyirip dan gugur dengan panjang 10–20 sentimeter (4–8 inci). Tanamannya bersifat dwirumah, dengan pohon jantan dan betina terpisah. Bunganya berbentuk apetalus dan berkelamin tunggal dan tumbuh di malai.
 Buahnya berupa drupa, berisi biji memanjang yang bagiannya bisa dimakan. Bijinya, yang biasa dianggap kacang, adalah kacang geluk, bukan kacang-kacangan sejati. Buahnya memiliki cangkang luar yang keras dan berwarna krem. Bijinya mempunyai kulit berwarna ungu muda dan daging buah berwarna hijau muda, dengan rasa yang khas. Saat buah matang, cangkangnya berubah dari hijau menjadi kuning/merah musim gugur dan tiba-tiba terbelah sebagian. Peristiwa ini dikenal sebagai dehisin dan terjadi dengan bunyi letupan yang terdengar. Pembelahan terbuka merupakan suatu sifat yang telah diseleksi oleh manusia. Kultivar komersial bervariasi dalam seberapa konsisten mereka membelah.

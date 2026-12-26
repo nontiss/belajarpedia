@@ -2,7 +2,7 @@
 title: Caruban
 category: Kabupaten Madiun
 summary: Kota Caruban adalah nama ibu kota resmi dari Kabupaten Madiun yang terletak di Kecamatan Mejayan. Sebelumnya pusat pemerintahan kabupaten berada di Kota Madiun yang kemudian dipindahkan ke Mejayan pada tahun 2010.
-tags: kabupaten madiun, caruban  madiun, ibu kota kabupaten di jawa timur, caruban
+tags: caruban madiun, ibu kota kabupaten di jawa timur, caruban
 ---
 
 Kota Caruban adalah nama ibu kota resmi dari Kabupaten Madiun yang terletak di Kecamatan Mejayan. Sebelumnya pusat pemerintahan kabupaten berada di Kota Madiun yang kemudian dipindahkan ke Mejayan pada tahun 2010. Selanjutnya pada tahun 2019, ibu kota Kabupaten Madiun resmi berubah nama dari Mejayan menjadi Caruban. Nama Caruban dipilih karena Caruban merupakan kabupaten tersendiri pada zaman kerajaan. Kemudian Caruban dilebur ke Kabupaten Madiun dan berubah status menjadi kawedanan atau daerah pembantu bupati yang membawahi beberapa kecamatan seperti Saradan dan Gemarang.

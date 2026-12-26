@@ -1,11 +1,11 @@
 ---
 title: Jane Wilde
 category: Oscar Wilde
-summary: Lady Jane Francesca Agnes Wilde (née Elgee ; 27 Desember 1821 – 3 Februari 1896) adalah seorang penyair Irlandia yang menulis dengan nama pena Speranza dan pendukung gerakan nasionalis.
-tags: oscar wilde, novelis inggris, wartawan inggris, wilde
+summary: Lady Jane Francesca Agnes Wilde (née Elgee; 27 Desember 1821 – 3 Februari 1896) adalah seorang penyair Irlandia yang menulis dengan nama pena Speranza dan pendukung gerakan nasionalis.
+tags: novelis inggris, wartawan inggris, wilde
 ---
 
-Lady Jane Francesca Agnes Wilde (née Elgee ; 27 Desember 1821 – 3 Februari 1896) adalah seorang penyair Irlandia yang menulis dengan nama pena Speranza dan pendukung gerakan nasionalis. Lady Wilde memiliki minat khusus pada cerita rakyat Irlandia, yang ia bantu kumpulkan dan merupakan ibu dari Oscar Wilde dan Willie Wilde.
+Lady Jane Francesca Agnes Wilde (née Elgee; 27 Desember 1821 – 3 Februari 1896) adalah seorang penyair Irlandia yang menulis dengan nama pena Speranza dan pendukung gerakan nasionalis. Lady Wilde memiliki minat khusus pada cerita rakyat Irlandia, yang ia bantu kumpulkan dan merupakan ibu dari Oscar Wilde dan Willie Wilde.
 ## Kehidupan
 ## Kehidupan awal
 Jane adalah anak bungsu dari empat bersaudara Charles Elgee (1783–1824), putra dari Archdeacon John Elgee, seorang pengacara Wexford, dan istrinya Sarah (née Kingsbury, d. 1851). Ibunya berasal dari keluarga Protestan yang makmur di Dublin dan dianggap sebagai wanita cantik. Jane adalah anak bungsu dari empat bersaudara dari pasangan tersebut, kakak-kakaknya adalah Emily, John, dan Frances (meninggal saat masih bayi)
@@ -37,9 +37,9 @@ Pada tahun 1864, Sir William dan Lady Wilde menjadi pusat dari kasus pengadilan 
 - Driftwood From Scandinavia (1884)
 - Notes On Men, Women, And Books (1891)
 ## Biografi
-- Pada tahun 1911 Penulis kelahiran Amerika Anna de Brémont, yang mengaku memiliki persahabatan dekat dengan Lady Wilde, menerbitkan memoar berjudul Oscar Wilde and His Mother .
-- Mother of Oscar: The Life of Jane Francesca Wilde , Joy Melville, John Murray (1994)
-- Wilde's Women: How Oscar Wilde Was Shaped by the Women He Knew , Eleanor Fitzsimons, Gerald Duckworth & Co Ltd (16 Oct 2015)
-- A Critical Biography of Lady Jane Wilde, 1821?-1896, Irish Revolutionist, Humanist, Scholar and Poet , Karen Sasha Anthony Tipper, Edwin Mellen Press (2002)
+- Pada tahun 1911 Penulis kelahiran Amerika Anna de Brémont, yang mengaku memiliki persahabatan dekat dengan Lady Wilde, menerbitkan memoar berjudul Oscar Wilde and His Mother.
+- Mother of Oscar: The Life of Jane Francesca Wilde, Joy Melville, John Murray (1994)
+- Wilde's Women: How Oscar Wilde Was Shaped by the Women He Knew, Eleanor Fitzsimons, Gerald Duckworth & Co Ltd (16 Oct 2015)
+- A Critical Biography of Lady Jane Wilde, 1821?-1896, Irish Revolutionist, Humanist, Scholar and Poet, Karen Sasha Anthony Tipper, Edwin Mellen Press (2002)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Jane_Wilde

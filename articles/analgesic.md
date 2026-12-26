@@ -1,15 +1,15 @@
 ---
 title: Analgesic
 category: Pain
-summary: An analgesic , also called an antalgic , painkiller , or pain reliever , is any member of the group of drugs used for pain management.
-tags: pain, agnosia, analgesics, analgesic
+summary: An analgesic, also called an antalgic, painkiller, or pain reliever, is any member of the group of drugs used for pain management.
+tags: agnosia, analgesics, analgesic
 ---
 
-An analgesic , also called an antalgic , painkiller , or pain reliever , is any member of the group of drugs used for pain management. Analgesics are conceptually distinct from anesthetics, which temporarily reduce, and in some instances eliminate, mobility, although analgesia and anesthesia are neurophysiologically overlapping and thus various drugs have both analgesic and anesthetic effects.
+An analgesic, also called an antalgic, painkiller, or pain reliever, is any member of the group of drugs used for pain management. Analgesics are conceptually distinct from anesthetics, which temporarily reduce, and in some instances eliminate, mobility, although analgesia and anesthesia are neurophysiologically overlapping and thus various drugs have both analgesic and anesthetic effects.
 Analgesic choice is also determined by the type of pain: For neuropathic pain, recent research has suggested that classes of drugs that are not normally considered analgesics, such as tricyclic antidepressants and anticonvulsants may be considered as an alternative.
 Various analgesics, such as many NSAIDs, are available over the counter in most countries, whereas various others are prescription drugs owing to the substantial risks and high chances of overdose, misuse, and addiction in the absence of medical supervision.
 ## Etymology
-The word analgesic derives from Greek an- ( , "without"), álgos ( , "pain"), and -ikos ( , forming adjectives). Such drugs were usually known as "anodynes" before the 20th century.
+The word analgesic derives from Greek an- ("without"), álgos ("pain"), and -ikos (forming adjectives). Such drugs were usually known as "anodynes" before the 20th century.
 ## Classification
 Analgesics are typically classified based on their mechanism of action.
 ## Paracetamol (acetaminophen)
@@ -37,7 +37,7 @@ Adjuvant analgesics, also called atypical analgesics, include orphenadrine, mexi
 Dextromethorphan has been noted to slow the development of and reverse tolerance to opioids, as well as to exert additional analgesia by acting upon NMDA receptors, as does ketamine. Some analgesics such as methadone and ketobemidone and perhaps piritramide have intrinsic NMDA action.
 The anticonvulsant carbamazepine is used to treat neuropathic pain. Similarly, the gabapentinoids gabapentin and pregabalin are prescribed for neuropathic pain, and phenibut is available without prescription. Gabapentinoids work as α 2 δ-subunit blockers of voltage-gated calcium channels, and tend to have other mechanisms of action as well. Gabapentinoids are all anticonvulsants, which are most commonly used for neuropathic pain, as their mechanism of action tends to inhibit pain sensation originating from the nervous system.
 ## Other uses
-Topical analgesia is generally recommended to avoid systemic side-effects. Painful joints, for example, may be treated with an ibuprofen- or diclofenac-containing gel (The labeling for topical diclofenac has been updated to warn about drug-induced hepatotoxicity. ); capsaicin also is used topically. Lidocaine, an anesthetic, and steroids may be injected into joints for longer-term pain relief. Lidocaine is also used for painful mouth sores and to numb areas for dental work and minor medical procedures. In February 2007 the FDA notified consumers and healthcare professionals of the potential hazards of topical anesthetics entering the bloodstream when applied in large doses to the skin without medical supervision. These topical anesthetics contain anesthetic drugs such as lidocaine, tetracaine, benzocaine, and prilocaine in a cream, ointment, or gel.
+Topical analgesia is generally recommended to avoid systemic side-effects. Painful joints, for example, may be treated with an ibuprofen- or diclofenac-containing gel (The labeling for topical diclofenac has been updated to warn about drug-induced hepatotoxicity.); capsaicin also is used topically. Lidocaine, an anesthetic, and steroids may be injected into joints for longer-term pain relief. Lidocaine is also used for painful mouth sores and to numb areas for dental work and minor medical procedures. In February 2007 the FDA notified consumers and healthcare professionals of the potential hazards of topical anesthetics entering the bloodstream when applied in large doses to the skin without medical supervision. These topical anesthetics contain anesthetic drugs such as lidocaine, tetracaine, benzocaine, and prilocaine in a cream, ointment, or gel.
 ## Uses
 Topical nonsteroidal anti-inflammatory drugs provide pain relief in common conditions such as muscle sprains and overuse injuries. Since the side effects are also lesser, topical preparations could be preferred over oral medications in these conditions.
 ## List of analgesics

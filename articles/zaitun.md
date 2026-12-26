@@ -1,23 +1,23 @@
 ---
 title: Zaitun
 category: Tumbuhan industri
-summary: Zaitun ( Olea europaea ) atau oliva adalah pohon kecil tahunan dan hijau abadi, yang buah mudanya dapat dimakan mentah ataupun sesudah diawetkan sebagai penyegar.
-tags: tumbuhan industri, tumbuhan di alkitab, flora samudra hindia barat, zaitun
+summary: Zaitun (Olea europaea) atau oliva adalah pohon kecil tahunan dan hijau abadi, yang buah mudanya dapat dimakan mentah ataupun sesudah diawetkan sebagai penyegar.
+tags: tumbuhan di alkitab, flora samudra hindia barat, zaitun
 ---
 
-Zaitun ( Olea europaea ) atau oliva adalah pohon kecil tahunan dan hijau abadi, yang buah mudanya dapat dimakan mentah ataupun sesudah diawetkan sebagai penyegar. Buahnya yang tua diperas dan minyaknya diekstrak menjadi minyak zaitun yang dapat dipergunakan untuk berbagai macam keperluan. Zaitun adalah anggota famili Oleaceae .
+Zaitun (Olea europaea) atau oliva adalah pohon kecil tahunan dan hijau abadi, yang buah mudanya dapat dimakan mentah ataupun sesudah diawetkan sebagai penyegar. Buahnya yang tua diperas dan minyaknya diekstrak menjadi minyak zaitun yang dapat dipergunakan untuk berbagai macam keperluan. Zaitun adalah anggota famili Oleaceae.
 ## Ciri-ciri
 Tanaman zaitun memiliki ciri-ciri di antaranya:
 - tumbuh sebagai pohon atau perdu hijau abadi mempunyai bunga berbentuk lonceng
-- pendek dan gemuk, tingginya jarang melebihi , kecuali varietas Pisciottana yang lebih besar dan tinggi
+- pendek dan gemuk, tingginya jarang melebihi, kecuali varietas Pisciottana yang lebih besar dan tinggi
 - daun tunggal dengan kedudukan berhadapan tanpa daun penumpu, berwarna hijau keperakan, berbentuk lonjong dengan panjang dan lebar
 - batang keriput dan terpelintir
 - bunga banci atau berkelamin tunggal dan buah menumpang; bunga kecil-kecil berwarna putih berbulu, dengan calyx dan corolla berbelah sepuluh, dua stamen dan stigma bifid, biasanya tumbuh pada kayu tahun sebelumnya
-- buahnya kecil berupa buah batu ( drupe ), panjangnya dengan biji memiliki endosperma. Buahnya berukuran lebih kurus dan kecil pada tanaman liar dibandingkan pada pembudidayaan.
+- buahnya kecil berupa buah batu (drupe), panjangnya dengan biji memiliki endosperma. Buahnya berukuran lebih kurus dan kecil pada tanaman liar dibandingkan pada pembudidayaan.
 Zaitun mulai berbuah saat berumur lima tahun dan usianya dapat mencapai ribuan tahun, sehingga yang tadinya perdu telah menjadi pohon besar. Pohon zaitun yang berumur ribuan tahun di antaranya pernah ditemukan di Palestina yang bertahan hidup hingga 2000 tahun.
-Zaitun dipanen pada waktu masih hijau sampai sudah berwarna ungu. Buah zaitun hitam dalam kaleng mungkin mengandung bahan kimia (biasanya fero sulfat) yang menjadikannya berwarna hitam secara buatan. Biji Olea europaea biasanya dalam bahasa Inggris di Amerika disebut pit atau rock , sedangkan di Inggris sebagai stone , semuanya bermakna "batu".
+Zaitun dipanen pada waktu masih hijau sampai sudah berwarna ungu. Buah zaitun hitam dalam kaleng mungkin mengandung bahan kimia (biasanya fero sulfat) yang menjadikannya berwarna hitam secara buatan. Biji Olea europaea biasanya dalam bahasa Inggris di Amerika disebut pit atau rock, sedangkan di Inggris sebagai stone, semuanya bermakna "batu".
 ## Distribusi
-Distribusinya meliputi daerah-daerah iklim panas sampai iklim sedang. Kebanyakan jenisnya dapat ditemui di Asia, Afrika dan daerah Laut Tengah. Varietas Pisciottana , yang terdiri dari 40.000 pohon hanya ditemukan di daerah sekitar Pisciotta, Campania, di wilayah selatan Italia, tingginya melebihi rata-rata zaitun di tempat lain, serta batangnya lebih besar diameternya. Tumbuhan ini masih berkerabat dengan melati ( Jasminum sambac ).
+Distribusinya meliputi daerah-daerah iklim panas sampai iklim sedang. Kebanyakan jenisnya dapat ditemui di Asia, Afrika dan daerah Laut Tengah. Varietas Pisciottana, yang terdiri dari 40.000 pohon hanya ditemukan di daerah sekitar Pisciotta, Campania, di wilayah selatan Italia, tingginya melebihi rata-rata zaitun di tempat lain, serta batangnya lebih besar diameternya. Tumbuhan ini masih berkerabat dengan melati (Jasminum sambac).
 ## Taksonomi
 Dikenal enam subspesies alami Olea europaea yang tersebar di wilayah luas:
 Banyak manfaat dari pohon zaitun ini. Selain buahnya yang enak, kayu dari pohon zaitun juga sangat bagus, keras dan indah. Selain untuk dimakan buah zaitun juga digunakan sebagai penyedap makanan. Apabila diperas buahnya, kita dapat memperoleh minyaknya. Minyak ini dapat digunakan sebagai bumbu salad dan belakangan banyak digunakan untuk bahan kosmetik yang dapat menjaga kelembapan dan kekencangan kulit sehingga diyakini dapat menjadikan kulit awet muda.

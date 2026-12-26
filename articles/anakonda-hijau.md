@@ -1,11 +1,11 @@
 ---
 title: Anakonda hijau
 category: Eunectes
-summary: Anakonda hijau ( Eunectes murinus ) adalah spesies ular boa besar yang tersebar di daerah tropis Amerika Selatan. Ular ini merupakan ular terbesar di dunia, berdasarkan diameter lingkar tubuh bagian tengahnya.
-tags: eunectes, ular amerika selatan, reptil berstatus risiko rendah, anakonda, hijau
+summary: Anakonda hijau (Eunectes murinus) adalah spesies ular boa besar yang tersebar di daerah tropis Amerika Selatan. Ular ini merupakan ular terbesar di dunia, berdasarkan diameter lingkar tubuh bagian tengahnya.
+tags: ular amerika selatan, reptil berstatus risiko rendah, anakonda, hijau
 ---
 
-Anakonda hijau ( Eunectes murinus ) adalah spesies ular boa besar yang tersebar di daerah tropis Amerika Selatan. Ular ini merupakan ular terbesar di dunia, berdasarkan diameter lingkar tubuh bagian tengahnya. Istilah anakonda (tanpa kata tambahan) sering digunakan untuk menyebut ular ini, walaupun istilah ini juga digunakan untuk menyebut jenis-jenis lain dari marga Eunectes .
+Anakonda hijau (Eunectes murinus) adalah spesies ular boa besar yang tersebar di daerah tropis Amerika Selatan. Ular ini merupakan ular terbesar di dunia, berdasarkan diameter lingkar tubuh bagian tengahnya. Istilah anakonda (tanpa kata tambahan) sering digunakan untuk menyebut ular ini, walaupun istilah ini juga digunakan untuk menyebut jenis-jenis lain dari marga Eunectes.
 ## Deskripsi fisik
 Panjang tubuhnya bisa mencapai 8 meter, dan merupakan ular terpanjang di Benua Amerika. Berat tubuhnya secara keseluruhan bisa mencapai 250 kg. Diameter lingkar tubuh bagian tengah ular ini mencapai hampir satu meter. Banyak pula penemuan-penemuan spesimen yang panjangnya mencapai 15 meter dengan ketebalan tubuh melebihi batang pohon kelapa. Walupun ukuran itu adallah ukuran ular terbesar yang pernah tercatat, tetapi masyarakat di daerah aliran sungai Amazon, Brazilia memercayai adanya spesimen-spesimen yang lebih besar.
 Warna tubuhnya hijau kecokelatan atau hijau lumut dengan bercak-bercak bundaran hitam besar di punggung, dari leher hingga ekor. Di kedua sisi badannya terdapat bercak-bercak hitam berbentuk huruf "O" dari leher hingga ekor. Di bagian belakang matanya terdapat garis berwarna hitam dengan garis warna oranye di bawahnya. Tubuh bagian bawah berwarna cokelat pucat atau kuning pucat agak kehijauan dengan bintik-bintik kecil berwarna gelap.

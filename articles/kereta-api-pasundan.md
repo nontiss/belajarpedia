@@ -1,11 +1,11 @@
 ---
 title: Kereta api Pasundan
 category: Kereta api penumpang bernama di Indonesia
-summary: Kereta api Pasundan merupakan layanan kereta api penumpang kelas ekonomi yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – melalui – .
-tags: kereta api penumpang bernama di indonesia, kereta api ekonomi, kereta, pasundan
+summary: Kereta api Pasundan merupakan layanan kereta api penumpang kelas ekonomi yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – melalui –.
+tags: kereta api ekonomi, kereta, pasundan
 ---
 
-Kereta api Pasundan merupakan layanan kereta api penumpang kelas ekonomi yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – melalui – .
+Kereta api Pasundan merupakan layanan kereta api penumpang kelas ekonomi yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – melalui –.
 ## Asal usul penamaan
 Nama "Pasundan" diambil dari nama suatu kerajaan Hindu di Jawa Barat, Kerajaan Sunda, yang didirikan oleh Raja Tarusbawa pada 662 Masehi, yang dibangun sebagai kelanjutan dari Kerajaan Tarumanegara yang runtuh pada 669 Masehi akibat serangan Kerajaan Sriwijaya.
 ## Pengoperasian kereta api

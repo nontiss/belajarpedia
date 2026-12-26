@@ -1,14 +1,14 @@
 ---
 title: Achiltibuie
 category: Populated places in Ross and Cromarty
-summary: Achiltibuie ( ; ) is a long linear village in Ross and Cromarty, Highland, on the Coigach coast of northwestern Scotland, overlooking Badentarbet Bay to the west. Loch Broom and the Summer Isles lie to the south.
-tags: populated places in ross and cromarty, hydroponics, achiltibuie
+summary: Achiltibuie is a long linear village in Ross and Cromarty, Highland, on the Coigach coast of northwestern Scotland, overlooking Badentarbet Bay to the west. Loch Broom and the Summer Isles lie to the south.
+tags: hydroponics, achiltibuie
 ---
 
-Achiltibuie ( ; ) is a long linear village in Ross and Cromarty, Highland, on the Coigach coast of northwestern Scotland, overlooking Badentarbet Bay to the west. Loch Broom and the Summer Isles lie to the south. Located 10 miles (16 km) northwest of Ullapool as the crow flies. Achiltibuie is the central community of a series of townships and communities stretching from Culnacraig, through Badenscallie and Polglass (where the community hall, the primary school and the Piping School Cafe are located), Polbain, and Reiff to Achnahaird.
+Achiltibuie is a long linear village in Ross and Cromarty, Highland, on the Coigach coast of northwestern Scotland, overlooking Badentarbet Bay to the west. Loch Broom and the Summer Isles lie to the south. Located 10 miles (16 km) northwest of Ullapool as the crow flies. Achiltibuie is the central community of a series of townships and communities stretching from Culnacraig, through Badenscallie and Polglass (where the community hall, the primary school and the Piping School Cafe are located), Polbain, and Reiff to Achnahaird.
 ## History
 The first post office in the village opened on 28 July 1884.
-The name is said to come from Gaelic Achd Ille Bhuidhe - the field of the blond lad - but this is just folk etymology and it actually comes from the Gaelic Aichilidh Bhuidhe .
+The name is said to come from Gaelic Achd Ille Bhuidhe - the field of the blond lad - but this is just folk etymology and it actually comes from the Gaelic Aichilidh Bhuidhe.
 ## Smokehouse
 For a time the Summer Isles Smokehouse attracted visitors. In 2013 the community had hopes to re-establish the business.
 ## Hydroponicum
@@ -22,7 +22,7 @@ The Hydroponicum, a facility for growing fresh fruit and vegetables indoors usin
 'Coigach Community Rowing' the crew members of which coastal rowing club are all local, won the World St. Ayles Skiff Rowing Championships in July 2013 and a mixed crew from the club won the Alan Spong Trophy for 1st Mixed crew 4-oar rowing at the Thames Great River Race in September 2013. Coigach Community Rowing hand-built their two St Ayles rowing skiffs, the 'Coigach Lass' and the 'Lily~Rose' and race under the auspices of the Scottish Coastal Rowing Association, which is the governing body of St Ayles class coastal rowing around the world.
 The Brochs of Coigach designed by SBA Architects Ltd were shortlisted in 2011 for the RIAS Andrew Doolan Best Building in Scotland Award. They are two unique buildings landscaped into a hillside. They were Regional Finalist of the Civic Trust Awards 2013. In 2015, they were highly commended in the inaugural Scottish Rural Awards.
 ## Cultural connections
-The Roman epic movie The Eagle , based on the 1954 novel The Eagle of the Ninth by Rosemary Sutcliff, was filmed on location in Achiltibuie for a week in October 2009. The main location was Fox Point, Old Dornie. The Pictish village which was constructed at Fox Point was used on most days of the filming. Other sites included Achnahaird beach where a horse chase was filmed and Loch Lurgainn.
+The Roman epic movie The Eagle, based on the 1954 novel The Eagle of the Ninth by Rosemary Sutcliff, was filmed on location in Achiltibuie for a week in October 2009. The main location was Fox Point, Old Dornie. The Pictish village which was constructed at Fox Point was used on most days of the filming. Other sites included Achnahaird beach where a horse chase was filmed and Loch Lurgainn.
 The village and its residents featured in The Wee Mad Road (2008) by Jack and Barbara Maloney.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Achiltibuie

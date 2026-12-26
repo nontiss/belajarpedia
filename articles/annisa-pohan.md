@@ -1,11 +1,11 @@
 ---
 title: Annisa Pohan
 category: Tokoh Batak
-summary: Annisa Larasati Pohan atau Annisa Pohan Yudhoyono ( ) adalah seorang public figure , pengusaha, dan filantropi.
-tags: tokoh batak, marga pohan, susilo bambang yudhoyono, annisa, pohan
+summary: Annisa Larasati Pohan atau Annisa Pohan Yudhoyono adalah seorang public figure, pengusaha, dan filantropi.
+tags: marga pohan, susilo bambang yudhoyono, annisa, pohan
 ---
 
-Annisa Larasati Pohan atau Annisa Pohan Yudhoyono ( ) adalah seorang public figure , pengusaha, dan filantropi. Kecintaannya pada dunia kain dan wastra tradisional Indonesia mengantarkan Annisa menjadi pendiri sekaligus pemilik merek Ahyana Indonesia dan Ahyana Wastra. Annisa juga adalah co-founder dari Yayasan Tunggadewi, sebuah organisasi nirlaba yang fokus pada pemberdayaan perempuan, meningkatkan kesejahteraan anak-anak dan menginspirasi masyarakat untuk selalu peduli terhadap isu-isu sosial yang ada di Tanah Air.
+Annisa Larasati Pohan atau Annisa Pohan Yudhoyono adalah seorang public figure, pengusaha, dan filantropi. Kecintaannya pada dunia kain dan wastra tradisional Indonesia mengantarkan Annisa menjadi pendiri sekaligus pemilik merek Ahyana Indonesia dan Ahyana Wastra. Annisa juga adalah co-founder dari Yayasan Tunggadewi, sebuah organisasi nirlaba yang fokus pada pemberdayaan perempuan, meningkatkan kesejahteraan anak-anak dan menginspirasi masyarakat untuk selalu peduli terhadap isu-isu sosial yang ada di Tanah Air.
 ## Karier
 Anak kedua dari pasangan mantan Deputi Gubernur Bank Indonesia Aulia Pohan dan Mulyaningsih ini lahir di Boston, Amerika Serikat pada 20 November 1981. Ia memulai karier di dunia hiburan setelah menjadi juara ketiga Gadis Sampul pada tahun 1997 dan pemenang Gadis Tiara Sunsilk di tahun 2001.
 Annisa menyelesaikan pendidikan tingginya dan meraih gelar sarjana ekonomi di Universitas Padjajaran, Bandung. Selama kuliah di Bandung pada tahun 1999, ia menekuni dunia media dan menjadi penyiar di radio anak muda, OZ Bandung. Sejak saat itu Annisa merambah ke dunia broadcasting dan menjadi presenter sepak bola di stasiun televisi RCTI, yaitu La Liga dan Bundesliga.

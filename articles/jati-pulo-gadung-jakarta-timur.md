@@ -6,10 +6,10 @@ tags: gadung, jakarta, timur
 ---
 
 Jati adalah sebuah kelurahan di kecamatan Pulo Gadung Jakarta Timur. Kelurahan ini berbatasan dengan Pulo Gadung di sebelah utara, Rawamangun di sebelah barat, Jatinegara, Cakung di sebelah timur dan Jatinegara Kaum, Pulo Gadung di sebelah selatan. Perbatasan kelurahan ini:
-Utara : Dengan kali Banjir Kanal dan Kelurahan Pulogadung.
-Timur : Kali Sunter dan Kelurahan Jatinegara Kaum.
-Selatan : Kelurahan Cipinang.
-Barat : Kelurahan Rawamangun, Jalan Balap Sepeda, Jalan Paus, Jalan Pegambiran.
+Utara: Dengan kali Banjir Kanal dan Kelurahan Pulogadung.
+Timur: Kali Sunter dan Kelurahan Jatinegara Kaum.
+Selatan: Kelurahan Cipinang.
+Barat: Kelurahan Rawamangun, Jalan Balap Sepeda, Jalan Paus, Jalan Pegambiran.
 Kelurahan ini memiliki luasnya mencapai 215,50 Ha di mana Negara menguasai 191.10 Ha dan hak milik sipil seluas 12.80 Ha. Sedangkan penduduknya mencapai 33.531 orang (per Januari 2009) yang tersebar di 11 lingkungan RW dan 137 RT.
 Kelurahan Jati awalnya adalah kelurahan Jatirawamangun yang kemudian dipecah dua dan diganti dengan kelurahan Jati sejak SK Gubernur KDKI Jakarta nomor 1251 Tahun 1986 tanggal 29 Juli 1986 tentang pemekaran wilayah.
 ## Pendidikan
@@ -23,7 +23,7 @@ Dari segi ekonomi, penduduknya yang miskin mencapai 1 %, yakni sebesar 440 jiwa,
 ## Sarana
 Kelurahan Jati memiliki 13 buah taman yang dapat dipergunakan untuk bermain anak-anak maupun olahraga. Juga terdapat lokasi Daur Ulang Organik dan non organic
 SARANA UMUM
-Sarana umum yang berada di kelurahan Jati terdiri dari 13 taman . Di antaranya ialah:
+Sarana umum yang berada di kelurahan Jati terdiri dari 13 taman. Di antaranya ialah:
 NO. TAMAN ALAMAT LUAS KET.
 1 Maskoki RW. 05 667 m2
 2 Lodan V RW. 05 972 m2

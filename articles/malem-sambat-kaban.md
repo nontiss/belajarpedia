@@ -1,11 +1,11 @@
 ---
 title: Malem Sambat Kaban
 category: Tokoh Karo
-summary: Malem Sambat Kaban , atau disingkat M.S. Kaban ( ), merupakan mantan Menteri Kehutanan (Menhut) di Kabinet Indonesia Bersatu. Pada 1 Mei 2005, ia diangkat sebagai Ketua Umum Partai Bulan Bintang (PBB).
-tags: tokoh karo, marga kaban, politikus indonesia, malem, sambat
+summary: Malem Sambat Kaban, atau disingkat M.S. Kaban, merupakan mantan Menteri Kehutanan (Menhut) di Kabinet Indonesia Bersatu. Pada 1 Mei 2005, ia diangkat sebagai Ketua Umum Partai Bulan Bintang (PBB).
+tags: marga kaban, politikus indonesia, malem, sambat
 ---
 
-Malem Sambat Kaban , atau disingkat M.S. Kaban ( ), merupakan mantan Menteri Kehutanan (Menhut) di Kabinet Indonesia Bersatu. Pada 1 Mei 2005, ia diangkat sebagai Ketua Umum Partai Bulan Bintang (PBB). Pada bulan Juli 2021, ia diangkat menjadi Wakil Majelis Syuro Partai Ummat.
+Malem Sambat Kaban, atau disingkat M.S. Kaban, merupakan mantan Menteri Kehutanan (Menhut) di Kabinet Indonesia Bersatu. Pada 1 Mei 2005, ia diangkat sebagai Ketua Umum Partai Bulan Bintang (PBB). Pada bulan Juli 2021, ia diangkat menjadi Wakil Majelis Syuro Partai Ummat.
 ## Kehidupan awal dan pendidikan
 Malem Sambat Kaban adalah putra dari A.M. Kaban, seorang pedagang, dan S. Tarigan, seorang ibu rumah tangga. Ia anak keenam dari sebelas bersaudara keluarga suku Karo. Ayahnya menganut kepercayaan Pemena. Nama Malem Sambat Kaban dalam bahasa Karo berarti orang yang baik dan suka menolong.
 Kaban menghabiskan masa kecilnya di Deli Serdang. Ia lalu menamatkan pendidikan di SD Binjai (1971), SMP Sungai Karang (1974), dan SMA Negeri 7 Medan (1977). Ia merantau ke Jakarta dan menjadi mahasiswa Fakultas Ekonomi Universitas Jayabaya untuk merasakan aktivisme. Ia berikrar memeluk Islam ketika itu. Ia sempat masuk resimen mahasiswa dan menjadi Ketua Himpunan Mahasiswa Islam (HMI) Jakarta. Ia meraih gelar Sarjana Ekonomi dari kampus itu pada 1985. Ia menerima gelar Doktor Honoris Causa dari Kangwon National University, Korea Selatan pada 2007.

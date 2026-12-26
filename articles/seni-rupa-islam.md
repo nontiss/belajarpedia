@@ -2,12 +2,12 @@
 title: Seni rupa Islam
 category: Seni rupa Islam
 summary: Seni rupa Islam adalah seni rupa yang berkembang pada masa lahir hingga akhir masa keemasan Islam.
-tags: seni rupa islam, islam
+tags: islam
 ---
 
 Seni rupa Islam adalah seni rupa yang berkembang pada masa lahir hingga akhir masa keemasan Islam. Rentang ini bisa didefinisikan meliputi Jazirah Arab, Afrika Utara, Timur Tengah, dan Eropa sejak mulai munculnya Islam pada 571 M hingga mulai mundurnya kekuasaan Turki Ottoman. Walaupun sebenarnya Islam dan keseniannya tersebar jauh lebih luas daripada itu dan tetap bertahan hingga sekarang.
 Seni rupa Islam adalah suatu bahasan yang khas dengan prinsip seni rupa yang memiliki kekhususan jika dibandingkan dengan seni rupa yang dikenal pada masa ini. Namun, perannya sendiri cukup besar di dalam perkembangan seni rupa modern. Antara lain dalam pemunculan unsur kontemporer seperti abstraksi dan filsafat keindahan. Seni rupa Islam juga memunculkan inspirasi pengolahan kaligrafi menjadi motif hias.
-Dekorasi di seni rupa Islam lebih banyak untuk menutupi sifat asli medium arsitektur daripada yang banyak ditemukan pada masa ini, perabotan. Dekorasi ini dikenal dengan istilah arabesque .
+Dekorasi di seni rupa Islam lebih banyak untuk menutupi sifat asli medium arsitektur daripada yang banyak ditemukan pada masa ini, perabotan. Dekorasi ini dikenal dengan istilah arabesque.
 Peninggalan seni rupa Islam banyak berbentuk masjid, istana, ilustrasi buku, mushaf, dan permadani.
 ## Gambaran keseluruhan
 Seni Islam bukanlah seni yang berfokus pada agama saja tetapi juga merangkumi kebudayaan Islam yang kaya dan berbagai macam. Ia seringnya menggunakan unsur sekuler serta juga unsur yang tidak disukai oleh ahli teologi Islam, walau jika tidak diharamkan.
@@ -25,7 +25,7 @@ Contoh bangunan yang masih memperlihatkan ciri arsitektur ini adalah Masjid Naba
 Seni rupa pada zaman Umayyah banyak dipengaruhi oleh kesenian Bizantium, sebagai akibat dipindahkannya pusat pemerintahan Islam dari Makkah ke Syria. Seni rupa ini banyak memperlihatkan ciri seni rupa kristen awal, yaitu bentuk-bentuk basilika dan menara. Seperti bisa dilihat di Masjid Umayyah yang awalnya adalah Gereja Johannes di Damaskus. Interior masjid ini digarap seniman-seniman Yunani dari Konstantinopel.
 Pada masa ini ragam hias mosaik dan stucco yang dipengaruhi oleh pengulangan geometris sebagai tanda berkembang pesatnya ilmu pengetahuan. Selain itu ciri khas lapangan di tengah masjid mulai diganti oleh ruangan besar yang ditutup kubah.
 Pada masa ini pula dikenal kalifah yang sangat memperhatikan kelestarian masjid-masjid, yaitu Kalifah Abdul Malik dan Kalifah Al-walid. Kalifah Abdul Malik membangun Kubah Batu Karang (dikenal pula dengan nama Masjid Quber esh Sakhra dan Masjid Umar) sebagai pengingat tempat dinaikkannya Nabi Muhammad ke langit pada peristiwa Isra-Miraj. Selain itu dibangun pula Masjid Al Aqsa.
-Dinasti Umayyah juga meninggalkan banyak istana yang memiliki ciri tersendiri, yaitu bangunan di tengah-tengah gurun pasir yang terasing, walaupun kini banyak yang telah rusak. Contohnya adalah Istana Kusair Amra. Di dalam istana ini terdapat juga lukisan-lukisan, misalnya Lukisan Enam Raja .
+Dinasti Umayyah juga meninggalkan banyak istana yang memiliki ciri tersendiri, yaitu bangunan di tengah-tengah gurun pasir yang terasing, walaupun kini banyak yang telah rusak. Contohnya adalah Istana Kusair Amra. Di dalam istana ini terdapat juga lukisan-lukisan, misalnya Lukisan Enam Raja.
 ## Seni rupa Abbasyiah
 Perkembangan seni rupa periode ini dimulai sejak tahun 747 M sebagai akibat keruntuhan Dinasti Umayyah akibat revolusi oleh Keluarga Abbasiyah bersama kelompok Syiah. Seni rupa ini terkonsentrasi di pusat pemerintahan baru di daerah Baghdad dan kemudian pindah ke Sammara, Persia (sekarang wilayah Iran dan Irak). Walaupun sebenarnya Baghdad adalah pusat pemerintahan dan kebudayaan, tetapi penyerangan oleh bangsa Mongol membuat hampir seluruh peninggalan di daerah ini musnah, sehingga bukti karya lebih banyak didapat di daerah-daerah sekitarnya.
 Seni rupa pada zaman ini maju akibat lancarnya perdagangan dengan bangsa Syria, Tiongkok, India, dan bahkan Nusantara. Selain itu dimulai banyak penerjemahan tulisan-tulisan kuno Yunani, sehingga seni ilustrasi berkembang.

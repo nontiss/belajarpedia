@@ -2,7 +2,7 @@
 title: Carita Purnawijaya
 category: Naskah Sunda Kuno
 summary: Carita Purnawijaya atau dalam bahasa Belanda Poernawidjaja’s hellevaart of de volledige verlossing adalah sebuah karya sastra dalam bahasa Sunda Kuno. Cerita ini mengenai perjalanan tokoh utama atau protagonis cerita, Purnawijaya ke neraka.
-tags: naskah sunda kuno, sastra sunda kuno, literasi sunda, carita, purnawijaya
+tags: sastra sunda kuno, literasi sunda, carita, purnawijaya
 ---
 
 Carita Purnawijaya atau dalam bahasa Belanda Poernawidjaja’s hellevaart of de volledige verlossing adalah sebuah karya sastra dalam bahasa Sunda Kuno. Cerita ini mengenai perjalanan tokoh utama atau protagonis cerita, Purnawijaya ke neraka.

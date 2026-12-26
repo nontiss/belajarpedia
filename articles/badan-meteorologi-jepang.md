@@ -2,7 +2,7 @@
 title: Badan Meteorologi Jepang
 category: Jepang
 summary: Badan Meteorologi Jepang (気象庁) adalah sebuah badan pemerintah Jepang yang bertanggung jawab mengumpulkan dan melaporkan data dan prakiraan cuaca, merekam dan prakiraan gempa bumi, letusan gunung berapi, dan tsunami.
-tags: jepang, badan, meteorologi
+tags: badan, meteorologi
 ---
 
 Badan Meteorologi Jepang (気象庁) adalah sebuah badan pemerintah Jepang yang bertanggung jawab mengumpulkan dan melaporkan data dan prakiraan cuaca, merekam dan prakiraan gempa bumi, letusan gunung berapi, dan tsunami.

@@ -1,11 +1,11 @@
 ---
 title: Khalifah bin Zayid Al Nahyan
 category: Kelahiran 1945
-summary: Syekh Khalifah bin Zayid Sultan Al Nahyan ( ; , disebut sebagai Syekh Khalifah ) adalah Presiden ke-2 dari Uni Emirat Arab (UEA) dan Emir dari Abu Dhabi.
-tags: kelahiran 1945, politikus uni emirat arab, knights grand cross kehormatan ordo bath, khalifah, zayid
+summary: Syekh Khalifah bin Zayid Sultan Al Nahyan (disebut sebagai Syekh Khalifah) adalah Presiden ke-2 dari Uni Emirat Arab (UEA) dan Emir dari Abu Dhabi.
+tags: politikus uni emirat arab, knights grand cross kehormatan ordo bath, khalifah, zayid
 ---
 
-Syekh Khalifah bin Zayid Sultan Al Nahyan ( ; , disebut sebagai Syekh Khalifah ) adalah Presiden ke-2 dari Uni Emirat Arab (UEA) dan Emir dari Abu Dhabi. Dia meraih posisi tersebut pada 3 November 2004 hingga kematiannya pada 13 Mei 2022, menggantikan ayahnya Zayed bin Sultan Al Nahyan, yang meninggal sehari sebelumnya. Dia secara efektif telah bertindak sebagai penjabat presiden sebelumnya, karena ayahnya dalam keadaan sakit.
+Syekh Khalifah bin Zayid Sultan Al Nahyan (disebut sebagai Syekh Khalifah) adalah Presiden ke-2 dari Uni Emirat Arab (UEA) dan Emir dari Abu Dhabi. Dia meraih posisi tersebut pada 3 November 2004 hingga kematiannya pada 13 Mei 2022, menggantikan ayahnya Zayed bin Sultan Al Nahyan, yang meninggal sehari sebelumnya. Dia secara efektif telah bertindak sebagai penjabat presiden sebelumnya, karena ayahnya dalam keadaan sakit.
 Dia adalah ketua saat Abu Dhabi Dana untuk Pembangunan (ADFD).
 Khalifah Al Nahyan meninggal pada 13 Mei 2022 karena stroke yang dia derita sejak 2014.
 ## stografy
@@ -16,11 +16,11 @@ Pada 1 Februari 1969, Sheikh Khalifa dinominasikan sebagai Putra Mahkota Abu Dha
 Menyusul pembentukan Uni Emirat Arab pada tahun 1971, Sheikh Khalifa menjadi Perdana Menteri Abu Dhabi (dan kepala Abu Dhabi Kabinet, di bawah ayahnya), Menteri Pertahanan dan Keuangan. Setelah rekonstruksi [Kabinet [dari Uni Emirat Arab|Federasi Kabinet termasuk menghapuskan dari Abu Dhabi Kabinet dan pembentukan Dewan Eksekutif Abu Dhabi, ia menjadi [2 [Wakil Perdana Menteri Uni Emirat Arab pada tanggal 23 Desember 1973 dan Ketua Dewan Eksekutif Abu Dhabi pada tanggal 20 Januari 1974, di bawah ayahnya.
 Pada Mei 1976 ia menjadi wakil komandan angkatan bersenjata UAE, di bawah Presiden.
 Dia juga mengepalai Dewan Agung Petroleum di akhir 1980-an (sampai sekarang), yang menikmati kekuasaan yang luas dalam hal energi.
-Dia adalah Ketua [Penelitian [Lingkungan Hidup dan Badan Pengembangan Margasatwa , ERWDA.
+Dia adalah Ketua [Penelitian [Lingkungan Hidup dan Badan Pengembangan Margasatwa, ERWDA.
 ## Presiden (2004 -)
 Dia berhasil untuk kedua posting pada 3 November 2004, menggantikan ayahnya Zayed bin Sultan Al Nahyan, yang meninggal sehari sebelumnya. Dia secara efektif telah bertindak sebagai penjabat presiden sebelumnya, karena ayahnya sakit selama periode sebelum kematiannya.
 Pada tanggal 1 Desember 2005, Presiden mengumumkan bahwa separuh dari anggota Dewan Nasional Federal, tubuh terdekat negara harus parlemen, akan secara tidak langsung terpilih. Namun, setengah dari anggota dewan masih perlu diangkat oleh para pemimpin emirat. 40-anggota FNC melayani dalam kapasitas sebagai penasihat. Pemilihan yang ditetapkan untuk mengambil tempat pada bulan Desember 2006.
-Pada tanggal 4 Januari 2010, tertinggi buatan manusia di dunia struktur, awalnya dikenal sebagai Burj Dubai, kemudian diganti untuk Burj Khalifa, untuk menghormati Sheikh .
+Pada tanggal 4 Januari 2010, tertinggi buatan manusia di dunia struktur, awalnya dikenal sebagai Burj Dubai, kemudian diganti untuk Burj Khalifa, untuk menghormati Sheikh.
 Sheikh Khalifa dikenal karena minatnya dalam olahraga tradisional untuk UEA, terutama kuda dan unta balap. Dia umumnya dianggap sebagai modernisasi pro-Barat. Pada awal masa jabatannya, pada April 2005, ia resmi kenaikan gaji 100% untuk karyawan negara.
 Pada tahun 2010 Khalifa dijelaskan dalam kabel WikiLeaks baru-baru ini ditandatangani oleh Duta Besar AS sebagai tokoh "jauh dan uncharismatic."
 Dalam beberapa kali telah ada tanda tanya atas kesehatan sebagai dia belum terlihat di depan umum selama beberapa bulan sejak kembali dari menerima perawatan medis di Eropa untuk kondisi yang dirahasiakan.

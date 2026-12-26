@@ -2,7 +2,7 @@
 title: Laut Sawu
 category: Laut di Indonesia
 summary: Laut Sawu adalah sebuah laut dalam yang melingkupi wilayah Provinsi Nusa Tenggara Timur, Indonesia. Kedalaman Laut Sawu mencapai 4 km dengan tebing-tebing curam di dalam laut.
-tags: laut di indonesia
+tags:
 ---
 
 Laut Sawu adalah sebuah laut dalam yang melingkupi wilayah Provinsi Nusa Tenggara Timur, Indonesia. Kedalaman Laut Sawu mencapai 4 km dengan tebing-tebing curam di dalam laut. Karena itu, Laut Sawu mengalami fenomena alam yang disebut pembalikan massa air dan setiap hari mengalami pola pasang surut ganda. Laut Sawu dimanfaatkan untuk keperluan perhubungan laut dan perikanan laut.

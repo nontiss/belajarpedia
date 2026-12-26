@@ -1,11 +1,11 @@
 ---
 title: Natrium klorida
 category: Struktur kristal garam batu
-summary: Natrium klorida , juga dikenal dengan garam dapur, atau halit, adalah senyawa kimia dengan rumus molekul NaCl , mewakili perbandingan 1:1 ion natrium dan klorida.
-tags: struktur kristal garam batu, senyawa natrium, klorida logam alkali, natrium, klorida
+summary: Natrium klorida, juga dikenal dengan garam dapur, atau halit, adalah senyawa kimia dengan rumus molekul NaCl, mewakili perbandingan 1:1 ion natrium dan klorida.
+tags: senyawa natrium, klorida logam alkali, natrium, klorida
 ---
 
-Natrium klorida , juga dikenal dengan garam dapur, atau halit, adalah senyawa kimia dengan rumus molekul NaCl , mewakili perbandingan 1:1 ion natrium dan klorida. Dengan massa molar masing-masing 22,99 dan 35,45 g/mol, 100 g NaCl mengandung 39,34 g Na dan 60,66 g Cl. Senyawa ini adalah garam yang paling memengaruhi salinitas laut dan cairan ekstraselular pada banyak organisme multiseluler. Sebagai komponen utama pada garam dapur, natrium klorida sering digunakan sebagai bumbu dan pengawet makanan. Sejumlah besar natrium klorida digunakan dalam banyak proses industri, dan merupakan sumber utama senyawa natrium dan klorin yang digunakan sebagai bahan baku untuk sintesis kimia lebih lanjut. Aplikasi utama kedua natrium klorida adalah untuk menghilangkan lapisan jalan pada cuaca sub-beku.
+Natrium klorida, juga dikenal dengan garam dapur, atau halit, adalah senyawa kimia dengan rumus molekul NaCl, mewakili perbandingan 1:1 ion natrium dan klorida. Dengan massa molar masing-masing 22,99 dan 35,45 g/mol, 100 g NaCl mengandung 39,34 g Na dan 60,66 g Cl. Senyawa ini adalah garam yang paling memengaruhi salinitas laut dan cairan ekstraselular pada banyak organisme multiseluler. Sebagai komponen utama pada garam dapur, natrium klorida sering digunakan sebagai bumbu dan pengawet makanan. Sejumlah besar natrium klorida digunakan dalam banyak proses industri, dan merupakan sumber utama senyawa natrium dan klorin yang digunakan sebagai bahan baku untuk sintesis kimia lebih lanjut. Aplikasi utama kedua natrium klorida adalah untuk menghilangkan lapisan jalan pada cuaca sub-beku.
 ## Kegunaan
 Selain penggunaan garam natrium klorida dalam rumah tangga yang sudah dikenal, aplikasi yang lebih dominan dari sekitar 250 megaton produksi natrium klorida per tahun (data 2008) termasuk dalam produksi bahan kimia dan sebagai penghilang es.
 ## Produksi bahan kimia

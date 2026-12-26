@@ -1,11 +1,11 @@
 ---
 title: Paul Broca
 category: Ilmuwan Prancis
-summary: Paul Pierre Broca ( ) adalah seorang dokter, ahli anatomi, dan antropolog Prancis. Ia lahir di Sainte-Foy-la-Grande, Prancis.
-tags: ilmuwan prancis, antropolog prancis, ahli anatomi prancis, broca
+summary: Paul Pierre Broca adalah seorang dokter, ahli anatomi, dan antropolog Prancis. Ia lahir di Sainte-Foy-la-Grande, Prancis.
+tags: antropolog prancis, ahli anatomi prancis, broca
 ---
 
-Paul Pierre Broca ( ) adalah seorang dokter, ahli anatomi, dan antropolog Prancis. Ia lahir di Sainte-Foy-la-Grande, Prancis.
+Paul Pierre Broca adalah seorang dokter, ahli anatomi, dan antropolog Prancis. Ia lahir di Sainte-Foy-la-Grande, Prancis.
 Pierre Paul Broca adalah seorang dokter bedah dan antropolog fisik yang terkenal melalui penelitian-penelitian tentang otak dan tengkorak yang dilakukannya telah menunjukkan hubungan antara aktivitas jasmani spesifik dengan area spesifik dari otak. Broca, dalam penelitiannya sebagai profesor patologi pembedahan menemukan hubungan antara perusakan lipatan ketiga dari tonjolan otak sebelah kiri depan (sekarang dikenal sebagai konvolusi Broca) dengan hilangnya kemampuan bicara. Pernyataan mengenai temuan ini pada tahun 1861 merupakan pernyataan pertama mengenai hubungan aktivitas jasmani spesifik dan dengan area spesifik otak dan mendorong riset lanjutan mengenai lokalisasi otak.
 Broca adalah anggota Academy of Medicine di Paris yang menjadi tokoh utama pengembangan antropologi fisik di Perancis. Dia aktif mendirikan sekolah, laboratorium, jurnal maupun kelompok penelitian antropologi. Dia juga aktif menciptakan teknik maupun alat-alat untuk meneliti tengkorak. Broca turut berpostulasi bawa manusia Neanderthal adalah nenek moyang primitif manusia modern.
 ## Pendidikan dan penelitian

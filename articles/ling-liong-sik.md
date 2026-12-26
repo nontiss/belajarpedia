@@ -1,11 +1,11 @@
 ---
 title: Ling Liong Sik
 category: Politikus Malaysia
-summary: Tun Dr. Ling Liong Sik ( ) adalah seorang politikus Malaysia. Ia adalah Menteri Transportasi Malaysia dari 1986 hingga 2003, dan ia juga Presiden MCA. Selain itu, ia juga pernah menjadi Perdana Menteri Transisi Malaysia pada tahun 1988.
-tags: politikus malaysia, tokoh keturunan tionghoa, tionghoa-malaysia, liong
+summary: Tun Dr. Ling Liong Sik adalah seorang politikus Malaysia. Ia adalah Menteri Transportasi Malaysia dari 1986 hingga 2003, dan ia juga Presiden MCA. Selain itu, ia juga pernah menjadi Perdana Menteri Transisi Malaysia pada tahun 1988.
+tags: tokoh keturunan tionghoa, tionghoa-malaysia, liong
 ---
 
-Tun Dr. Ling Liong Sik ( ) adalah seorang politikus Malaysia. Ia adalah Menteri Transportasi Malaysia dari 1986 hingga 2003, dan ia juga Presiden MCA. Selain itu, ia juga pernah menjadi Perdana Menteri Transisi Malaysia pada tahun 1988. Pada 22 Mei 2018, Najib mencabut gugatan dan setuju untuk membayar biaya RM25.000.
+Tun Dr. Ling Liong Sik adalah seorang politikus Malaysia. Ia adalah Menteri Transportasi Malaysia dari 1986 hingga 2003, dan ia juga Presiden MCA. Selain itu, ia juga pernah menjadi Perdana Menteri Transisi Malaysia pada tahun 1988. Pada 22 Mei 2018, Najib mencabut gugatan dan setuju untuk membayar biaya RM25.000.
 Ia juga salah satu politisi Cina paling berpengaruh di Malaysia kontemporer.
 ## Kehidupan awal
 Dilahirkan di Kuala Kangsar, Perak, ia mendapat pendidikan awal di King Edward VII Taiping dan Maktab Tentera Diraja. Kemudian ia menyambung pelajaran dan mendapat Ijazah Sarjana Muda Dr. Med. dari Universitas Singapura pada tahun 1966. Kemudian ia mendapat latihan di Pulau Pinang di mana ia mulai menyertai MCA sebagai anggota biasa.

@@ -2,7 +2,7 @@
 title: Kebebasan informasi
 category: Kebebasan informasi
 summary: Kebebasan informasi merupakan hak asasi manusia yang diakui oleh hukum internasional dalam mendapatkan informasi dengan bebas, yang mencakup bukan hanya dalam teks dan gambar saja tetapi juga pada sarana berekspresi itu sendiri, terutama da
-tags: kebebasan informasi, hak asasi manusia, hak, kebebasan, informasi
+tags: hak asasi manusia, hak, kebebasan, informasi
 ---
 
 Kebebasan informasi merupakan hak asasi manusia yang diakui oleh hukum internasional dalam mendapatkan informasi dengan bebas, yang mencakup bukan hanya dalam teks dan gambar saja tetapi juga pada sarana berekspresi itu sendiri, terutama dalam pemanfaatan teknologi informasi. Hak akses informasi dari internet dan media massa seperti televisi, radio, surat kabar, buku, dan lain sebagainya, juga merupakan nilai dasar dalam kehidupan berdemokrasi. Oleh karena itu, kebebasan memperoleh informasi bagi masyarakat dapat menjadi dasar dalam meningkatan partisipasi dari masyarakat itu sendiri, mengingat ketersediaan informasi yang memadai dapat mendorong masyarakat untuk lebih mampu berpartisipasi dalam proses pembuatan kebijakan secara efektif dan berarti.

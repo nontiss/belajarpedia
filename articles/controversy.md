@@ -1,14 +1,14 @@
 ---
 title: Controversy
 category: Controversies
-summary: Controversy ( , ) is a state of prolonged public dispute or debate, usually concerning a matter of conflicting opinion or point of view.
-tags: controversies, english words, controversy
+summary: Controversy is a state of prolonged public dispute or debate, usually concerning a matter of conflicting opinion or point of view.
+tags: english words, controversy
 ---
 
-Controversy ( , ) is a state of prolonged public dispute or debate, usually concerning a matter of conflicting opinion or point of view. The word was coined from the Latin controversia , as a derivation of controversus – "turned in an opposite direction", and also means an exercise in legal rhetoric originating in Ancient Greece.
+Controversy is a state of prolonged public dispute or debate, usually concerning a matter of conflicting opinion or point of view. The word was coined from the Latin controversia, as a derivation of controversus – "turned in an opposite direction", and also means an exercise in legal rhetoric originating in Ancient Greece.
 ## Legal
 In the theory of law, a controversy differs from a legal case; while legal cases include all suits, criminal as well as civil, a controversy is a purely civil proceeding.
-For example, the Case or Controversy Clause of Article Three of the United States Constitution (Section 2, Clause 1) states that "the judicial Power shall extend ... to Controversies to which the United States shall be a Party". This clause has been deemed to impose a requirement that United States federal courts are not permitted to cases that do not pose an actual controversy—that is, an actual dispute between adverse parties which is capable of being resolved by the [court]. In addition to setting out the scope of the jurisdiction of the federal judiciary, it also prohibits courts from issuing advisory opinions, or from hearing cases that are either unripe, meaning that the controversy has not arisen yet, or moot, meaning that the controversy has already been resolved.
+For example, the Case or Controversy Clause of Article Three of the United States Constitution (Section 2, Clause 1) states that "the judicial Power shall extend... to Controversies to which the United States shall be a Party". This clause has been deemed to impose a requirement that United States federal courts are not permitted to cases that do not pose an actual controversy—that is, an actual dispute between adverse parties which is capable of being resolved by the [court]. In addition to setting out the scope of the jurisdiction of the federal judiciary, it also prohibits courts from issuing advisory opinions, or from hearing cases that are either unripe, meaning that the controversy has not arisen yet, or moot, meaning that the controversy has already been resolved.
 ## Benford's law
 Benford's law of controversy, as expressed by the astrophysicist and science fiction author Gregory Benford in 1980, states: "Passion is inversely proportional to the amount of real information available." In other words, it claims that the less factual information is available on a topic, the more controversy can arise around that topic – and the more facts are available, the less controversy can arise. Thus, for example, controversies in physics would be limited to subject areas where experiments cannot be carried out yet, whereas controversies would be inherent to politics, where communities must frequently decide on courses of action based on insufficient information.
 ## Psychological bases

@@ -25,77 +25,77 @@ Manggar Baru adalah salah satu kelurahan di Kecamatan Balikpapan Timur, Kota Bal
 6. H. JUNAIDI JAFAR (2001 – 2005)
 7. AMINUDDIN RACHIM (2005 – 2007)
 8. AKHYA RIDUANSYAH (2007 – 2010)
-9. MUHAMMAD IDRIS ( 2010 – 2017)
+9. MUHAMMAD IDRIS (2010 – 2017)
 10. PRATAMA IMAM GHOEZALI (2017 – 2018)
 11. JOKO (2018)
 ## Geografi
 ## Batas Wilayah
-Batas – batas geografis wilayah Kelurahan Manggar Baru adalah sebagai berikut :
-1. Sebelah Utara : Kelurahan Lamaru dan Kecamatan Samboja
-2. Sebelah Selatan : Kelurahan Manggar dan Selat Makassar
-3. Sebelah Timur : Selat Makassar dan Kecamatan Balikpapan Selatan
-4. Sebelah Barat : Kelurahan Manggar dan Kecamatan Balikpapan Utara
+Batas – batas geografis wilayah Kelurahan Manggar Baru adalah sebagai berikut:
+1. Sebelah Utara: Kelurahan Lamaru dan Kecamatan Samboja
+2. Sebelah Selatan: Kelurahan Manggar dan Selat Makassar
+3. Sebelah Timur: Selat Makassar dan Kecamatan Balikpapan Selatan
+4. Sebelah Barat: Kelurahan Manggar dan Kecamatan Balikpapan Utara
 ## Iklim
-- Curah hujan : 197,00 mm
-- Jumlah bulan hujan : 6,00 bulan
-- Kelembapan : 88,00
-- Suhu rata-rata harian : 30,00 °C
-- Tinggi tempat dari permukaan laut : 25,00 mdl
+- Curah hujan: 197,00 mm
+- Jumlah bulan hujan: 6,00 bulan
+- Kelembapan: 88,00
+- Suhu rata-rata harian: 30,00 °C
+- Tinggi tempat dari permukaan laut: 25,00 mdl
 ## Orbitasi (Jarak dari Pusat Pemerintahan ke Kelurahan)
-- Jarak ke ibu kota kecamatan : 0,50 Km
-- Jarak ke ibu kota kabupaten/kota : 20,00 Km
-- Jarak ke ibu kota provinsi : 150,00 Km
+- Jarak ke ibu kota kecamatan: 0,50 Km
+- Jarak ke ibu kota kabupaten/kota: 20,00 Km
+- Jarak ke ibu kota provinsi: 150,00 Km
 ## Demografi
 ## Penduduk Menurut Jenis Kelamin
-Pada tahun 2021, jumlah penduduk berdasakan jenis kelamin, yaitu sebagai berikut :
+Pada tahun 2021, jumlah penduduk berdasakan jenis kelamin, yaitu sebagai berikut:
 ## Penduduk Menurut Pekerjaan
-Pada tahun 2021, jumlah penduduk berdasarkan mata pencaharian, yaitu sebagai berikut :
+Pada tahun 2021, jumlah penduduk berdasarkan mata pencaharian, yaitu sebagai berikut:
 ## Penduduk Menurut Pendidikan
-Pada tahun 2021, jumlah penduduk berdasarkan pendidikan, yaitu sebagai berikut :
+Pada tahun 2021, jumlah penduduk berdasarkan pendidikan, yaitu sebagai berikut:
 ## Sarana dan Prasarana
 ## Pendidikan
-1. Play Group : 10 Buah
-2. TK : 5 Buah
-3. SD : 7 Buah
+1. Play Group: 10 Buah
+2. TK: 5 Buah
+3. SD: 7 Buah
 ## Tempat Ibadah
-1. Masjid : 16 Buah
-2. Langgar/Surau/Mushola : 10 Buah
+1. Masjid: 16 Buah
+2. Langgar/Surau/Mushola: 10 Buah
 ## Prasarana dan Sarana Kesehatan
-Prasarana Kesehatan :
-1. Puskesmas : 1 Unit
-2. Puskesmas Pembantu : 1 Unit
-3. Apotek : 5 Unit
-4. Posyandu : 52 Unit
-5. Toko Obat : 3 Unit
-6. Balai Pengobatan Masyarakat Yayasan/Swasta : 1 Unit
-7. Jumlah Rumah/Kantor Praktek Dokter : 5 Unit
-Sarana Kesehatan :
-1. Labolatorium Kesehatan : 2 Orang
+Prasarana Kesehatan:
+1. Puskesmas: 1 Unit
+2. Puskesmas Pembantu: 1 Unit
+3. Apotek: 5 Unit
+4. Posyandu: 52 Unit
+5. Toko Obat: 3 Unit
+6. Balai Pengobatan Masyarakat Yayasan/Swasta: 1 Unit
+7. Jumlah Rumah/Kantor Praktek Dokter: 5 Unit
+Sarana Kesehatan:
+1. Labolatorium Kesehatan: 2 Orang
 ## Prasarana Energi dan Penerangan
-Listrik PLN : 5.492 Unit
+Listrik PLN: 5.492 Unit
 ## Prasarana dan Sarana Kebersihan
-1. Tempat Pembuangan Sementara (TPS) : 4 Lokasi
-2. Tong sampah : 50 Unit
-3. Satgas kebersihan : 2 Kelompok
-4. Anggota satgas kebersihan : 10 Orang
-5. Tempat Pengelolaan Sampah : Ada
-6. Pengelolaan sampah lingkungan/RT : Swadaya
-7. Pengelolaan Sampah Lainnya : Ada
+1. Tempat Pembuangan Sementara (TPS): 4 Lokasi
+2. Tong sampah: 50 Unit
+3. Satgas kebersihan: 2 Kelompok
+4. Anggota satgas kebersihan: 10 Orang
+5. Tempat Pengelolaan Sampah: Ada
+6. Pengelolaan sampah lingkungan/RT: Swadaya
+7. Pengelolaan Sampah Lainnya: Ada
 ## Prasarana Air Bersih dan Sanitasi
 Prasarana Air Bersih
-1. Sumur pompa : 57 Unit
-2. Sumur gali : 284 Unit
-3. Mata air : 5 Unit
-4. Bangunan pengolahan air bersih/air minum : 2.389 Unit
+1. Sumur pompa: 57 Unit
+2. Sumur gali: 284 Unit
+3. Mata air: 5 Unit
+4. Bangunan pengolahan air bersih/air minum: 2.389 Unit
 Sanitasi
-1. Saluran drainase / Saluran pembuangan air limbah : 1 Unit
-2. Jamban keluarga : 5.912 KK
+1. Saluran drainase / Saluran pembuangan air limbah: 1 Unit
+2. Jamban keluarga: 5.912 KK
 ## Lembaga Kemasyarakatan
 ## Lembaga Kemasyarakatan
-1. LPMD/LPMK : 1
-2. PKK : 1
-3. Rukun Tetangga : 52
-4. Karang Taruna : 1
+1. LPMD/LPMK: 1
+2. PKK: 1
+3. Rukun Tetangga: 52
+4. Karang Taruna: 1
 ## Lembaga Kemananan
 1. Hansip dan Linmas
 2. Mitra Koramil / TNI

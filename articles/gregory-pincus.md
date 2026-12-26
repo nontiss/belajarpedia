@@ -2,7 +2,7 @@
 title: Gregory Pincus
 category: Biologiwan Amerika Serikat
 summary: Gregory Goodwin Pincus (1903-1967) ialah endokrinolog, lahir di Woodbine, New Jersey, Amerika Serikat. Ia mengajar di empat universitas di Massachusetts, Harvard (1931–8), Clark (1938–45), Tufts (1946–50), dan Boston (1950–67).
-tags: biologiwan amerika serikat, ilmuwan yahudi, yahudi-amerika, gregory, pincus
+tags: ilmuwan yahudi, yahudi-amerika, gregory, pincus
 ---
 
 Gregory Goodwin Pincus (1903-1967) ialah endokrinolog, lahir di Woodbine, New Jersey, Amerika Serikat. Ia mengajar di empat universitas di Massachusetts, Harvard (1931–8), Clark (1938–45), Tufts (1946–50), dan Boston (1950–67).

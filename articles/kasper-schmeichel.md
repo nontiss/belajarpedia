@@ -2,7 +2,7 @@
 title: Kasper Schmeichel
 category: Pemain sepak bola Denmark
 summary: Kasper Peter Schmeichel (lahir 5 November 1986) adalah pemain sepak bola profesional Denmark yang bermain sebagai penjaga gawang untuk klub Scottish Premiership Celtic dan tim nasional Denmark.
-tags: pemain sepak bola denmark, pemain manchester city f.c., pemain bury f.c., kasper, schmeichel
+tags: pemain manchester city f.c., pemain bury f.c., kasper, schmeichel
 ---
 
 Kasper Peter Schmeichel (lahir 5 November 1986) adalah pemain sepak bola profesional Denmark yang bermain sebagai penjaga gawang untuk klub Scottish Premiership Celtic dan tim nasional Denmark.

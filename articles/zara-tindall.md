@@ -1,11 +1,11 @@
 ---
 title: Zara Tindall
 category: Atlet berkuda Britania Raya
-summary: Zara Anne Elizabeth Tindall (neé Phillips) ( ) adalah seorang atlet berkuda Britania Raya yang juga cucu dari Ratu Elizabeth II. Ia mendapat penghargaan BBC Sports Personality of Year 2006 pada 10 Desember 2006 di Birmingham.
-tags: atlet berkuda britania raya, bangsawan britania raya, tindall
+summary: Zara Anne Elizabeth Tindall (neé Phillips) adalah seorang atlet berkuda Britania Raya yang juga cucu dari Ratu Elizabeth II. Ia mendapat penghargaan BBC Sports Personality of Year 2006 pada 10 Desember 2006 di Birmingham.
+tags: bangsawan britania raya, tindall
 ---
 
-Zara Anne Elizabeth Tindall (neé Phillips) ( ) adalah seorang atlet berkuda Britania Raya yang juga cucu dari Ratu Elizabeth II. Ia mendapat penghargaan BBC Sports Personality of Year 2006 pada 10 Desember 2006 di Birmingham. Sebagai atlet berkuda, ia mendapat penghargaan 35 tahun setelah ibunya, Putri Anne yang juga memperoleh penghargaan yang sama. Saat ini ia menempati urutan ke-22 dalam garis suksesi takhta kerajaan Britania Raya.
+Zara Anne Elizabeth Tindall (neé Phillips) adalah seorang atlet berkuda Britania Raya yang juga cucu dari Ratu Elizabeth II. Ia mendapat penghargaan BBC Sports Personality of Year 2006 pada 10 Desember 2006 di Birmingham. Sebagai atlet berkuda, ia mendapat penghargaan 35 tahun setelah ibunya, Putri Anne yang juga memperoleh penghargaan yang sama. Saat ini ia menempati urutan ke-22 dalam garis suksesi takhta kerajaan Britania Raya.
 ## Kehidupan Awal
 Zara Anne Elizabeth Phillips lahir pada tanggal 15 Mei 1981 pukul 8:15 malam waktu setempat di Rumah Sakit St Mary, London. Dia dibaptis pada tanggal 27 Juli 1981, di Kastil Windsor, nama pertamanya adalah saran dari pamannya, Charles. Orang tua baptisnya antara lain pamannya, Adipati York; the Countess of Lichfield; Helen, Lady Stewart, istri dari Sir Jackie Stewart; Andrew Parker Bowles; dan Hugh Thomas. Dia mempunyai kakak laki-laki, Peter, dan dua saudara tiri perempuan, Felicity Wade (née Tonkin; dari hubungan ayahnya dengan Heather Tonkin) dan Stephanie Phillips, dari pernikahan kedua ayahnya dengan Sandy Pflueger.
 Zara bersekolah di Beaudesert Park School di Stroud, Gloucestershire, dan Port Regis School di Shaftesbury, Dorset, sebelum mengikuti jejak anggota keluarga kerajaan yang lain bersekolah di Gordonstoun School di Moray, Skotlandia. Selama masa sekolahnya, Zara unggul di banyak kegiatan olahraga, mewakili sekolahnya pada pertandingan hockey, atletik and gymnastik. Kemudian dia menyelesaikan studinya di Universitas Exeter dan mendapatkan gelarnya di bidang fisioterapi.

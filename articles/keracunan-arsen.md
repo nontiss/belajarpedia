@@ -2,7 +2,7 @@
 title: Keracunan arsen
 category: Toksikologi
 summary: Keracunan arsenik dapat terjadi secara akut akibat konsumsi arsen berlebih atau kronis akibat terpapar terus-menerus meski dalam kadar rendah (misalnya karena meminum air yang terkontaminasi arsen melebihi batas ambang aman tertinggi).
-tags: toksikologi, keracunan, arsen
+tags: keracunan, arsen
 ---
 
 Keracunan arsenik dapat terjadi secara akut akibat konsumsi arsen berlebih atau kronis akibat terpapar terus-menerus meski dalam kadar rendah (misalnya karena meminum air yang terkontaminasi arsen melebihi batas ambang aman tertinggi).

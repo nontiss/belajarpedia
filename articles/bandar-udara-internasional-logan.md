@@ -2,11 +2,11 @@
 title: Bandar Udara Internasional Logan
 category: Bandar udara di Amerika Serikat
 summary: Artikel ini membicarakan hal mengenai bandara di Logan, Boston. Untuk bandara di Billings, Montana, lihat artikel Bandara Internasional Billings Logan
-tags: bandar udara di amerika serikat, bandar, udara, internasional
+tags: bandar, udara, internasional
 ---
 
 Artikel ini membicarakan hal mengenai bandara di Logan, Boston. Untuk bandara di Billings, Montana, lihat artikel Bandara Internasional Billings Logan
-Bandara Internasional Jenderal Edward Lawrence Logan , di sebelah timur Boston, Massachusetts, adalah salah satu dari 20 bandara tersibuk di Amerika Serikat dengan lebih dari 27 juta penumpang per tahun. Bandara ini menjadi fokus dari American Airlines, Delta Air Lines, US Airways, dan JetBlue Airways. Continental Connection juga menjadikan Logan sebagai penghubungnya.
+Bandara Internasional Jenderal Edward Lawrence Logan, di sebelah timur Boston, Massachusetts, adalah salah satu dari 20 bandara tersibuk di Amerika Serikat dengan lebih dari 27 juta penumpang per tahun. Bandara ini menjadi fokus dari American Airlines, Delta Air Lines, US Airways, dan JetBlue Airways. Continental Connection juga menjadikan Logan sebagai penghubungnya.
 Area bandara Logan mencakup 2,400 are (10 km2), memiliki 5 landasan pacu, dan mempekerjakan karyawan sebanyak 16.000 orang. Bandara ini memiliki penerbangan dengan tujuan ke Amerika Serikat, Kanada, Amerika Latin, dan Eropa. Menara ATC Bandara Logan, yang memiliki tinggi hampir 12 lantai, adalah sebuah karya teknik luar biasa dengan sepasang tiang yang berbentuk bulat panjang dan sebuah tiang penopang di antara mereka.
 ## Sejarah
 Awalnya disebut Bandara Boston, Logan dibuka pada tanggal 8 September, 1923 dan digunakan pertama kali oleh Massachusetts Air Guard dan Army Air Corps. Jadwal penerbangan komersial penumpang pertama dimulai oleh Colonial Air Transport antara Boston dan New York City pada tahun 1927.

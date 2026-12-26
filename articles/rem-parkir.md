@@ -1,11 +1,11 @@
 ---
 title: Rem parkir
 category: Sistem rem
-summary: Rem parkir (atau dalam bahasa umum yakni Rem Tangan ) adalah sebuah sistem pengereman pada Kendaraan bermotor, khususnya kendaraan roda empat maupun lebih.
-tags: sistem rem, parkir
+summary: Rem parkir (atau dalam bahasa umum yakni Rem Tangan) adalah sebuah sistem pengereman pada Kendaraan bermotor, khususnya kendaraan roda empat maupun lebih.
+tags: parkir
 ---
 
-Rem parkir (atau dalam bahasa umum yakni Rem Tangan ) adalah sebuah sistem pengereman pada Kendaraan bermotor, khususnya kendaraan roda empat maupun lebih. Rem Parkir umumnya berfungsi untuk menahan mobil bergerak dalam posisi kemiringan jalan yang miring, terutama dalam keadaan menanjak maupun menurun. Fungsi rem parkir ini dapat digunakan sebagai pengganti rem utama jika mobil dalam kondisi berhenti yang cukup lama, semisal dalam kondisi kemacetan atau saat parkir. Setiap mobil, truk, maupun bus, dilengkapi dengan rem parkir dengan tuas dan cara kerja yang bervariasi, bergantung pada model mobil dan juga bobot kendaraan
+Rem parkir (atau dalam bahasa umum yakni Rem Tangan) adalah sebuah sistem pengereman pada Kendaraan bermotor, khususnya kendaraan roda empat maupun lebih. Rem Parkir umumnya berfungsi untuk menahan mobil bergerak dalam posisi kemiringan jalan yang miring, terutama dalam keadaan menanjak maupun menurun. Fungsi rem parkir ini dapat digunakan sebagai pengganti rem utama jika mobil dalam kondisi berhenti yang cukup lama, semisal dalam kondisi kemacetan atau saat parkir. Setiap mobil, truk, maupun bus, dilengkapi dengan rem parkir dengan tuas dan cara kerja yang bervariasi, bergantung pada model mobil dan juga bobot kendaraan
 ## Tipe Rem Parkir
 Setiap kendaraan bermotor memiliki tipe rem parkir yang berbeda-beda, bergantung dengan fungsi, tata letak, dan juga daya cengkram rem. Adapun tipe tersebut ialah:
 ## Tipe Tuas Batang

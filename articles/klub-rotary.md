@@ -2,10 +2,10 @@
 title: Klub Rotary
 category: Organisasi internasional
 summary: Rotary International atau biasanya dikenal sebagai Rotary Club adalah sebuah klub yang tersebar di seluruh dunia.
-tags: organisasi internasional, rotary
+tags: rotary
 ---
 
-Rotary International atau biasanya dikenal sebagai Rotary Club adalah sebuah klub yang tersebar di seluruh dunia. Anggota Rotary Club yang dipanggil Rotarian adalah para pemimpin bisnis dan profesional yang memberikan jasa kemanusiaan, mendorong adanya standar etika yang tinggi dalam setiap kegiatan sukarela, dan membantu membangun kebersamaan dan kedamaian di dunia. Motto mereka adalah "Service above Self" ( Mementingkan Kegiatan Saling Membantu daripada Kepentingan Diri Sendiri ).
+Rotary International atau biasanya dikenal sebagai Rotary Club adalah sebuah klub yang tersebar di seluruh dunia. Anggota Rotary Club yang dipanggil Rotarian adalah para pemimpin bisnis dan profesional yang memberikan jasa kemanusiaan, mendorong adanya standar etika yang tinggi dalam setiap kegiatan sukarela, dan membantu membangun kebersamaan dan kedamaian di dunia. Motto mereka adalah "Service above Self" (Mementingkan Kegiatan Saling Membantu daripada Kepentingan Diri Sendiri).
 ## Sejarah
 Rotary Club pertama didirikan pada 1905 di Chicago oleh Paul Harris. National Association of Rotary Clubs (Asosiasi Rotary Club Nasional) dibentuk pada 1910. Namanya kemudian diganti menjadi Rotary International pada 1922 karena telah terbentuknya cabang-cabang di luar negeri. Kini ia telah menyebar ke 168 negara dan mempunyai lebih dari 1,2 juta anggota di sekitar 32.000 klub. Nama Rotary dipilih karena rapat klub aslinya dirotasikan di antara klub-klub yang menjadi anggota organisasi ini. Anggota dari sebuah klub bertemu setiap pekan untuk sarapan, makan siang ataupun makan malam, yang selain menjadi saat mereka dapat menyusun tugas mereka untuk mencapai tujuan suatu kegiatan, juga merupakan sebuah even sosial.
 ## Netralitas

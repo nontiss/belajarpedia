@@ -1,17 +1,17 @@
 ---
 title: Paus Damasus I
 category: Pemimpin agama Katolik
-summary: Paus Damasus I ( ; – 11 Desember 384), juga dikenal sebagai Damasus dari Roma , adalah uskup Roma dari Oktober 366 hingga kematiannya pada tahun 384.
-tags: pemimpin agama katolik, paus, damasus
+summary: Paus Damasus I (– 11 Desember 384), juga dikenal sebagai Damasus dari Roma, adalah uskup Roma dari Oktober 366 hingga kematiannya pada tahun 384.
+tags: paus, damasus
 ---
 
-Paus Damasus I ( ; – 11 Desember 384), juga dikenal sebagai Damasus dari Roma , adalah uskup Roma dari Oktober 366 hingga kematiannya pada tahun 384. Ia memimpin Konsili Roma (382) tahun 382, yang menetapkan kanon, atau daftar resmi, kitab suci.
+Paus Damasus I (– 11 Desember 384), juga dikenal sebagai Damasus dari Roma, adalah uskup Roma dari Oktober 366 hingga kematiannya pada tahun 384. Ia memimpin Konsili Roma (382) tahun 382, yang menetapkan kanon, atau daftar resmi, kitab suci.
 Damasus menentang ajaran sesat besar (termasuk Apollinarianisme dan Makedonianisme), dengan demikian memperkuat iman Gereja Katolik, dan mendorong produksi Alkitab Vulgata dengan dukungannya kepada ]\Hieronimus. Ia membantu mendamaikan hubungan antara Gereja Barat dan Gereja Antiokhia, dan mendorong penghormatan terhadap para martir.
 Selain berbagai surat prosa dan karya lainnya, Damasus juga merupakan penulis syair Latin. Alan Cameron menggambarkan epitafnya untuk seorang gadis muda bernama Projecta (yang sangat menarik bagi para cendekiawan karena Peti Projecta di Museum Inggris mungkin dibuat untuknya) sebagai "sekumpulan tag dan klise yang dirangkai secara goyah dan hampir tidak muat dalam irama". Damasus digambarkan sebagai "Paus rakyat pertama", dan mungkin merupakan anggota kelompok Kristen Hispanik, yang sebagian besar memiliki hubungan kekerabatan satu sama lain, yang dekat dengan Theodosius I Hispanik.
 Beberapa gambar "DAMAS" dalam cangkir kaca emas mungkin menggambarkan dirinya dan tampaknya merupakan gambar kontemporer pertama yang masih ada dari seorang paus, meskipun tidak ada upaya nyata untuk membuat kemiripan. "Damas" muncul bersama tokoh-tokoh lain, termasuk Florus yang mungkin adalah ayah Projecta. Ada dugaan bahwa Damasus atau anggota kelompok lainnya memesan dan mendistribusikan dokumen-dokumen ini kepada teman atau pendukungnya, sebagai bagian dari program yang "secara tegas memasukkan kehadiran episkopalnya ke dalam lanskap Kristen".
 Ia diakui sebagai santo oleh Gereja Katolik; hari peringatannya adalah 11 Desember.
 ## Kehidupan Awal
-Damasus lahir pada sekitar tahun 305 M di Roma atau di wilayah Spanyol, meskipun asal pastinya masih diperdebatkan oleh sejarawan. Ayahnya, Antonius , adalah seorang uskup, yang kemudian menjadi salah satu tokoh Gereja di wilayah Roma. Kehidupan Damasus sejak awal dipenuhi oleh pengaruh ajaran Kristiani, dan ia dikenal sebagai seorang yang rajin serta setia kepada iman Katolik.
+Damasus lahir pada sekitar tahun 305 M di Roma atau di wilayah Spanyol, meskipun asal pastinya masih diperdebatkan oleh sejarawan. Ayahnya, Antonius, adalah seorang uskup, yang kemudian menjadi salah satu tokoh Gereja di wilayah Roma. Kehidupan Damasus sejak awal dipenuhi oleh pengaruh ajaran Kristiani, dan ia dikenal sebagai seorang yang rajin serta setia kepada iman Katolik.
 Pada masa mudanya, Damasus terlibat aktif dalam pelayanan gereja sebagai diakon. Ia melayani di bawah Paus Liberius, paus sebelum dirinya, yang menjadi mentor sekaligus pelindungnya. Peran ini memberinya pengalaman langsung dalam menghadapi konflik teologis dan politik yang melibatkan Gereja Roma.
 ## Pemilihan sebagai Paus
 Damasus terpilih menjadi paus pada tahun 366 M, tetapi proses pemilihannya tidak lepas dari kontroversi. Setelah kematian Paus Liberius, terjadi perpecahan dalam komunitas Kristen di Roma. Sebagian mendukung Damasus, sementara yang lain memilih Ursinus, seorang diakon. Kedua belah pihak saling mengklaim sebagai pemimpin sah Gereja, yang memicu konflik dan kerusuhan di kota Roma.

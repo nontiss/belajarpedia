@@ -1,11 +1,11 @@
 ---
 title: Casimir III the Great
 category: Casimir III the Great
-summary: Casimir III the Great ( ; 30 April 1310 – 5 November 1370) reigned as the King of Poland from 1333 to 1370. He also later became King of Ruthenia in 1340, retaining the title throughout the Galicia–Volhynia Wars.
-tags: casimir iii the great, 1310 births, 1370 deaths, casimir, great
+summary: Casimir III the Great (30 April 1310 – 5 November 1370) reigned as the King of Poland from 1333 to 1370. He also later became King of Ruthenia in 1340, retaining the title throughout the Galicia–Volhynia Wars.
+tags: 1310 births, 1370 deaths, casimir, great
 ---
 
-Casimir III the Great ( ; 30 April 1310 – 5 November 1370) reigned as the King of Poland from 1333 to 1370. He also later became King of Ruthenia in 1340, retaining the title throughout the Galicia–Volhynia Wars. He was the last Polish king from the Piast dynasty.
+Casimir III the Great (30 April 1310 – 5 November 1370) reigned as the King of Poland from 1333 to 1370. He also later became King of Ruthenia in 1340, retaining the title throughout the Galicia–Volhynia Wars. He was the last Polish king from the Piast dynasty.
 Casimir's reign was marked by a pragmatic foreign policy that prioritised stability over military expansion. He strengthened the Polish army and normalised relations with the Kingdom of Bohemia as well as the Teutonic Order, often through treaties and legal arbitration rather than war. While accepting the loss of Silesia to Bohemia stemming from ducal fragmentation, he successfully expanded Polish influence eastward, annexing Red Ruthenia, which increased the kingdom's territory, population, and economic potential. These diplomatic choices allowed Poland to avoid costly conflicts and focus on internal consolidation.
 Domestically, Casimir undertook extensive legal and administrative reforms that laid the foundations of a more centralized state. He codified Polish law in the Statutes of Wiślica and Piotrków, reducing legal division and reinforcing royal authority. His reforms of the judiciary gained him the unofficial title "the Polish Justinian". His reign saw the growth of towns under Magdeburg rights, improvements in taxation and administration, and significant investment in infrastructure, including the construction of stone castles and fortified towns. Casimir was also known for confirming and extending protections for Jewish communities, building on earlier privileges and fostering economic development through trade and finance. He also encouraged the Jews to settle in great numbers.
 Casimir III was a notable patron of learning and culture, most famously founding the University of Kraków in 1364, which became a lasting center of scholarship in Central Europe and remains one of the oldest institutions of higher learning in the world. Despite his achievements, he left no legitimate male heir, and upon his death the Polish crown passed to his nephew, Louis I of Hungary, thus ending the centuries-long Piast dynasty's rule and introducing a personal union with Hungary. Casimir's legacy endured, however, in the strengthened institutions, expanded territory, and relative prosperity of the Polish state, securing his reputation as one of Poland's most effective and influential medieval monarchs.
@@ -55,16 +55,16 @@ In about 1365, Casimir married his fourth wife Hedwig of Sagan. She was the daug
 - Jadwiga of Poland (1368–ca 1382).
 As Adelaide was still alive (and possibly Krystyna as well), the marriage to Hedwig was also considered bigamous. Because of this, the legitimacy of his three young daughters was disputed. Casimir managed to have Anna and Kunigunde legitimised by Pope Urban V on 5 December 1369. Jadwiga the younger was legitimised by Pope Gregory XI on 11 October 1371 (after Casimir's death).
 ## Title and style
-Casimir's full title was: Casimir by the grace of God king of Poland and Rus' (Ruthenia), lord and heir of the land of Kraków, Sandomierz, Sieradz, Łęczyca, Kuyavia, Pomerania (Pomerelia) . The title in Latin was: Kazimirus, Dei gratia rex Polonie et Russie, nec non Cracovie, Sandomirie, Siradie, Lancicie, Cuiavie, et Pomeranieque Terrarum et Ducatuum Dominus et Heres.
+Casimir's full title was: Casimir by the grace of God king of Poland and Rus' (Ruthenia), lord and heir of the land of Kraków, Sandomierz, Sieradz, Łęczyca, Kuyavia, Pomerania (Pomerelia). The title in Latin was: Kazimirus, Dei gratia rex Polonie et Russie, nec non Cracovie, Sandomirie, Siradie, Lancicie, Cuiavie, et Pomeranieque Terrarum et Ducatuum Dominus et Heres.
 ## Popular culture
 ## Film
-- Casimir III the Great is one of the main characters in Polish historical drama series Korona królów ( The Crown of the Kings ). He is played by Mateusz Król (season 1) and Andrzej Hausner (season 2);
-- Casimir III the Great is mentioned in a speech by Amon Göth in the film Schindler's List .
+- Casimir III the Great is one of the main characters in Polish historical drama series Korona królów (The Crown of the Kings). He is played by Mateusz Król (season 1) and Andrzej Hausner (season 2);
+- Casimir III the Great is mentioned in a speech by Amon Göth in the film Schindler's List.
 ## Video games
-- Casimir features as a playable leader in the 2010 strategy game Civilization V , having been added in its 2013 expansion, Brave New World;
-- Casimir also features as a ruler in the strategy game Crusader Kings II ;
-- Casimir also features as a ruler in the strategy game Age of History II ;
-- Casimir features as a playable ruler in the strategy game Europa Universalis V .
+- Casimir features as a playable leader in the 2010 strategy game Civilization V, having been added in its 2013 expansion, Brave New World;
+- Casimir also features as a ruler in the strategy game Crusader Kings II;
+- Casimir also features as a ruler in the strategy game Age of History II;
+- Casimir features as a playable ruler in the strategy game Europa Universalis V.
 ## Currency
 - Casimir is featured on the obverse of the 50 Polish złoty banknote, with his regalia on the reverse.
 

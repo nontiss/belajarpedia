@@ -1,11 +1,11 @@
 ---
 title: Jamin Ginting
 category: Jamin Ginting
-summary: Jamin Ginting Suka (disingkat sebagai Jamin Gintings ; Ejaan Republik: Djamin Gintings ; ) adalah salah satu pejuang kemerdekaan Indonesia yang berasal dari Karo.
-tags: jamin ginting, tokoh batak, tokoh karo, jamin, ginting
+summary: Jamin Ginting Suka (disingkat sebagai Jamin Gintings, Ejaan Republik: Djamin Gintings) adalah salah satu pejuang kemerdekaan Indonesia yang berasal dari Karo.
+tags: tokoh batak, tokoh karo, jamin, ginting
 ---
 
-Jamin Ginting Suka (disingkat sebagai Jamin Gintings ; Ejaan Republik: Djamin Gintings ; ) adalah salah satu pejuang kemerdekaan Indonesia yang berasal dari Karo. Ia diangkat sebagai Pahlawan Nasional Indonesia oleh Joko Widodo pada tanggal 7 November 2014 lalu.
+Jamin Ginting Suka (disingkat sebagai Jamin Gintings, Ejaan Republik: Djamin Gintings) adalah salah satu pejuang kemerdekaan Indonesia yang berasal dari Karo. Ia diangkat sebagai Pahlawan Nasional Indonesia oleh Joko Widodo pada tanggal 7 November 2014 lalu.
 ## Riwayat hidup
 ## Kehidupan awal
 Jamin Ginting dilahirkan di Desa Suka, Kecamatan Tigapanah, Kabupaten Karo, pada 12 Januari 1921. Setelah menamatkan pendidikan sekolah menengah, ia bergabung dengan satuan militer yang diorganisir oleh opsir-opsir Jepang. Pemerintah Jepang membangun kesatuan tentara yang terdiri dari anak-anak muda di Taneh Karo guna menambah pasukan Jepang untuk mempertahankan kekuasaan mereka di Asia. Jamin Ginting muncul sebagai seorang komandan pada pasukan bentukan Jepang itu.
@@ -23,7 +23,7 @@ Di penghujung masa baktinya, Jamin Ginting diutus sebagai seorang Duta Besar Ind
 - Penggerak dari pembentukan Gakari yang nantinya akan membentuk Golkar.
 - Duta Besar Indonesia untuk Kanada (8 Januari 1972–23 Oktober 1974)
 ## Karya tulis
-Semasa hidupnya, Jamin Ginting menulis beberapa buku, salah satunya adalah " Bukit Kadir " yang dikarangnya bersama Payung Bangun. Buku tersebut mengisahkan perjuangannya di daerah Karo sampai ke perbatasan Aceh dalam melawan Hindia Belanda. Salah seorang anggotanya, Kadir, gugur di sebuah perbukitan di Taneh Karo dalam suatu pertempuran yang sengit dengan pasukan Belanda. Bukit itu sekarang dikenal dengan nama Bukit Kadir. Selain itu, Jamin Ginting juga mengarang satu buku lagi yang berjudul Titi Bambu . Buku ini terbit pada tahun 1975.
+Semasa hidupnya, Jamin Ginting menulis beberapa buku, salah satunya adalah " Bukit Kadir " yang dikarangnya bersama Payung Bangun. Buku tersebut mengisahkan perjuangannya di daerah Karo sampai ke perbatasan Aceh dalam melawan Hindia Belanda. Salah seorang anggotanya, Kadir, gugur di sebuah perbukitan di Taneh Karo dalam suatu pertempuran yang sengit dengan pasukan Belanda. Bukit itu sekarang dikenal dengan nama Bukit Kadir. Selain itu, Jamin Ginting juga mengarang satu buku lagi yang berjudul Titi Bambu. Buku ini terbit pada tahun 1975.
 ## Wafat
 Pada 23 Oktober 1974, Jamin Ginting meninggal dunia dan dimakamkan di Taman Makam Pahlawan Nasional Utama Kalibata, Jakarta Selatan.
 ## Penghargaan

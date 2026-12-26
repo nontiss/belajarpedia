@@ -2,7 +2,7 @@
 title: Sastra elektronik
 category: Sastra
 summary: Sastra elektronik adalah sastra di media elektronik. Sastra dalam peradaban tradisional didominasi sastra lisan; dalam peradaban modern didominasi oleh sastra tulis; dan dalam peradaban posmodern didominasi oleh sastra elektronik.
-tags: sastra, elektronik
+tags: elektronik
 ---
 
 Sastra elektronik adalah sastra di media elektronik. Sastra dalam peradaban tradisional didominasi sastra lisan; dalam peradaban modern didominasi oleh sastra tulis; dan dalam peradaban posmodern didominasi oleh sastra elektronik. Ambang peralihan tiap peradaban tampak dalam deformasi genre sastra. Pendokumentasian dan penulisan sastra lisan sejalan dengan peralihan dari peradaban tradisional menuju peradaban modern. Perekaman, sinematisasi dan digitalisasi baik sastra lisan maupun sastra tulis sejalan dengan peralihan menuju peradaban posmodern.
@@ -24,10 +24,10 @@ Kemajuan teknologi sangat berpengaruh terhadap perkembangan kesenian. Salah satu
 Frank Popper (1993) membahas lima kategori seni elektronik: (1) seni laser dan holografik, (2) seni video, (3) seni komputer, (4) seni komunikasi, dan (5) seni instalasi, demonstrasi dan pertunjukan. Fokus bahasan Popper adalah senirupa elektronik. Genre-genre seni elektronik terdapat dalam berbagai bidang kesenian seperti seni musik elektronik, seni rupa elektronik, sinema elektronik, dan sastra elektronik.
 Dalam arti luas karya sastra yang diproduksi, dimodifikasi, dan dikemas dengan menggunakan peralatan elektronik dapat dinamakan sastra elektronik. Sesuai dengan media yang dipakai, sastra elektronik dapat diklasifikasikan ke dalam tiga jenis: sastra audio, sastra audiovisual, dan sastra multimedia. Sedangkan sesuai dengan genrenya, sastra elektronik dapat dijabarkan ke dalam sub-sub genre seperti di bawah ini.
 ## Media Sastra
-Media : puisi elektronik, prosa elektronik, drama elektronik
-Audio : puisi radio, dongeng/cerita radio, sandiwara/ drama radio
+Media: puisi elektronik, prosa elektronik, drama elektronik
+Audio: puisi radio, dongeng/cerita radio, sandiwara/ drama radio
 Audio-vi sual: puisi TV/puisi klip, film naratif/film dokumenter/film cerita TV, Sandiwara/fragmen/drama TV/film/drama/telenovela
-Multi-media : puisi internet/puisi digital/E-mail/LD/VCD/CD-Rom, cerpen internet/ novel grafis/novel blog/novel interaktif/digital novel/LD/VCD/CD-Rom, fragmen/drama/ film drama/drama internet/lakonet/drama digital/VCD/LD/CD-Rom
+Multi-media: puisi internet/puisi digital/E-mail/LD/VCD/CD-Rom, cerpen internet/ novel grafis/novel blog/novel interaktif/digital novel/LD/VCD/CD-Rom, fragmen/drama/ film drama/drama internet/lakonet/drama digital/VCD/LD/CD-Rom
 Klasifikasi di atas tidak menutup kemungkinan adanya genre campuran antara sastra lisan, sastra tulis, dan sastra elektronik.
 ## Media Hibrida
 Sering kali terdapat hibrida atau campuran antara sastra lisan dan sastra tulis dalam bentuk sastra lisan yang dituliskan dan sastra tulis yang dilisankan. Ada pula campuran antara sastra lisan dan sastra elektronik dalam bentuk sastra lisan yang dielektronikkan dan sastra elektronik yang dilisankan. Sedangkan campuran antara sastra tulis dan sastra elektronik terdapat dalam bentuk sastra tulis yang dielektronikkan dan sastra elektronik yang dituliskan. Percampuran tersebut menunjukkan adanya hubungan timbal-balik baik antargenre maupun lintasgenre.

@@ -2,7 +2,7 @@
 title: Demographics of Armenia
 category: Demographics of Armenia
 summary: The population of Eastern Armenia – corresponding to the First Republic of Armenia as well as Soviet and post-Soviet Armenia – has undergone significant changes in the 20th century.
-tags: demographics of armenia, demographics, armenia
+tags: demographics, armenia
 ---
 
 The population of Eastern Armenia – corresponding to the First Republic of Armenia as well as Soviet and post-Soviet Armenia – has undergone significant changes in the 20th century.

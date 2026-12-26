@@ -12,31 +12,31 @@ Nama Desa Kuripan sendiri menurut ulasan warga sekitar, ada sebuah cerita yang m
 Desa Kuripan adalah sebuah desa yang secara administratif masuk ke wilayah kecamatan Garung. Desa Kuripan berbatasan dengan Desa Jengkol di Sebelah Utara, sebelah Barat berbatasan dengan Desa Jengkol, Sebelah Selatan berbatasan dengan Desa Siwuran dan sebelah Timur berbatasan dengan Desa Kayugiyang. Secara administratif Desa Kuripan memiliki 3 Dusun, yaitu: Dusun Kuripan, Dusun Gumelar, dan Dusun Kalimrutu.
 Batas-batas wilayahnya adalah sebagai berikut:
 Susunan Pemerintahan Desa
-Kepala Desa : Slamet Ridlowi
-Sekretaris Desa (Sekdes) : Goeris
-Kaur Keuangan / Bendahara Desa : Makful Arifin
-Kaur Perencanaan / Kaur Umum : Ifin
-Kepala Dusun :
-Kuripan : Miswar
-Gumelar : Abdul Latif
-Kalimrutu : Tuyono
-Kepala RW (Rukun Warga) :
-Kuripan : Ibnu Mujahid
-Gumelar :
-Kalimrutu :
+Kepala Desa: Slamet Ridlowi
+Sekretaris Desa (Sekdes): Goeris
+Kaur Keuangan / Bendahara Desa: Makful Arifin
+Kaur Perencanaan / Kaur Umum: Ifin
+Kepala Dusun:
+Kuripan: Miswar
+Gumelar: Abdul Latif
+Kalimrutu: Tuyono
+Kepala RW (Rukun Warga):
+Kuripan: Ibnu Mujahid
+Gumelar:
+Kalimrutu:
 Kepala RT (Rukun Tetangga)
-RT 1, Kuripan : Fuad Zen
-RT 2, Kuripan : Suyanto
-RT 3, Kuripan : Bihan
-RT 4, Kuripan : Slamet
-RT 5, Kuripan : Madi
-RT 6, Kuripan : Suwandi
-RT 1, Gumelar : A Wahyu
-RT 2, Gumelar : Shobar
-RT 3, Gumelar : Atno
-RT 4, Gumelar : Bidin
-RT 1, Kalimrutu : Ahmad Syukur
-RT 2, Kalimrutu : Khoirudin
+RT 1, Kuripan: Fuad Zen
+RT 2, Kuripan: Suyanto
+RT 3, Kuripan: Bihan
+RT 4, Kuripan: Slamet
+RT 5, Kuripan: Madi
+RT 6, Kuripan: Suwandi
+RT 1, Gumelar: A Wahyu
+RT 2, Gumelar: Shobar
+RT 3, Gumelar: Atno
+RT 4, Gumelar: Bidin
+RT 1, Kalimrutu: Ahmad Syukur
+RT 2, Kalimrutu: Khoirudin
 BPD (Ketua & Anggota Badan Permusyawaratan Desa)
 Rudi Harto
 Belum diketemukan informasi lengkap terhadap susunan anggota

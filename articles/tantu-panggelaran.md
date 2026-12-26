@@ -1,11 +1,11 @@
 ---
 title: Tantu Panggelaran
 category: Buku pelajaran
-summary: Inilah kitab Tantu Panggelaran, yang dipersembahkan oleh Tuanku, semua (harus) berdiam diri untuk mengetahuinya; nah ...! nah ...!, buatlah dirimu nyaman di dalam mendengarkan cerita tentang "Pulau Jawa Pada Zaman Purbakala".
+summary: Inilah kitab Tantu Panggelaran, yang dipersembahkan oleh Tuanku, semua (harus) berdiam diri untuk mengetahuinya; nah...! nah...!, buatlah dirimu nyaman di dalam mendengarkan cerita tentang "Pulau Jawa Pada Zaman Purbakala".
 tags: prosa, tantu, panggelaran
 ---
 
-Inilah kitab Tantu Panggelaran, yang dipersembahkan oleh Tuanku, semua (harus) berdiam diri untuk mengetahuinya; nah ...! nah ...!, buatlah dirimu nyaman di dalam mendengarkan cerita tentang "Pulau Jawa Pada Zaman Purbakala".
+Inilah kitab Tantu Panggelaran, yang dipersembahkan oleh Tuanku, semua (harus) berdiam diri untuk mengetahuinya; nah...! nah...!, buatlah dirimu nyaman di dalam mendengarkan cerita tentang "Pulau Jawa Pada Zaman Purbakala".
 ## Keberadaan Pulau Jawa Pada Zaman Purbakala
 (Alkisah pada zaman itu) belum ada manusia, bahkan Gunung Mahameru belum ada di pulau Jawa. Adapun keberadaan Gunung Mandalagiri, yakni gunung yang besar dan tinggi itu, yang dijadikan contoh tersebut, (masih) berada di bumi Jambudipa (India).
 Oleh karena itu, pulau Jawa bergoyang-goyang, selalu bergerak-gerak, berguncang-guncang, sebab belum ada gunung Mandara, bahkan manusia.

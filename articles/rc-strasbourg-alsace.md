@@ -1,11 +1,11 @@
 ---
 title: RC Strasbourg Alsace
 category: RC Strasbourg
-summary: Racing Club de Strasbourg Alsace (umumnya dikenal sebagai RC Strasbourg , RCS , atau hanya Strasbourg ; Dialek Jerman Alsace: Füeßbàllmànnschàft vu Stroßburri; Bahasa Jerman: Fußballmannschaft Straßburg ) adalah klub sepak bola asosiasi Pra
-tags: rc strasbourg, klub sepak bola prancis, strasbourg, alsace
+summary: Racing Club de Strasbourg Alsace (umumnya dikenal sebagai RC Strasbourg, RCS, atau hanya Strasbourg; Dialek Jerman Alsace: Füeßbàllmànnschàft vu Stroßburri; Bahasa Jerman: Fußballmannschaft Straßburg) adalah klub sepak bola asosiasi Pra
+tags: klub sepak bola prancis, strasbourg, alsace
 ---
 
-Racing Club de Strasbourg Alsace (umumnya dikenal sebagai RC Strasbourg , RCS , atau hanya Strasbourg ; Dialek Jerman Alsace: Füeßbàllmànnschàft vu Stroßburri; Bahasa Jerman: Fußballmannschaft Straßburg ) adalah klub sepak bola asosiasi Prancis yang didirikan pada tahun 1906, berbasis di kota Strasbourg, Alsace. Klub ini telah memiliki status profesional sejak 1933 dan bermain di Ligue 1, tingkat teratas sepak bola Prancis, setelah memenangkan kejuaraan Ligue 2 2016-17. Ini terjadi setelah klub tersebut diturunkan ke tingkat keempat sepak bola Prancis pada akhir musim 2010-11 Championnat Nasional setelah melalui likuidasi keuangan. Berganti nama menjadi RC Strasbourg Alsace, mereka memenangkan kejuaraan CFA pada tahun 2012-13, dan akhirnya menjadi juara nasional Championnat pada tahun 2015-16.
+Racing Club de Strasbourg Alsace (umumnya dikenal sebagai RC Strasbourg, RCS, atau hanya Strasbourg; Dialek Jerman Alsace: Füeßbàllmànnschàft vu Stroßburri; Bahasa Jerman: Fußballmannschaft Straßburg) adalah klub sepak bola asosiasi Prancis yang didirikan pada tahun 1906, berbasis di kota Strasbourg, Alsace. Klub ini telah memiliki status profesional sejak 1933 dan bermain di Ligue 1, tingkat teratas sepak bola Prancis, setelah memenangkan kejuaraan Ligue 2 2016-17. Ini terjadi setelah klub tersebut diturunkan ke tingkat keempat sepak bola Prancis pada akhir musim 2010-11 Championnat Nasional setelah melalui likuidasi keuangan. Berganti nama menjadi RC Strasbourg Alsace, mereka memenangkan kejuaraan CFA pada tahun 2012-13, dan akhirnya menjadi juara nasional Championnat pada tahun 2015-16.
 Stadion rumah klub sejak 1914 adalah Stade de la Meinau. Manajer mereka adalah Thierry Laurey, yang menggantikan Jacky Duguépéroux pada Mei 2016.
 ## Sejarah
 ## Awal mula

@@ -1,15 +1,15 @@
 ---
 title: Acute disseminated encephalomyelitis
 category: Multiple sclerosis
-summary: Acute disseminated encephalomyelitis ( ADEM ), or acute demyelinating encephalomyelitis , is a rare autoimmune disease marked by a sudden, widespread attack of inflammation in the brain and spinal cord.
-tags: multiple sclerosis, autoimmune diseases, central nervous system disorders, acute, disseminated
+summary: Acute disseminated encephalomyelitis (ADEM), or acute demyelinating encephalomyelitis, is a rare autoimmune disease marked by a sudden, widespread attack of inflammation in the brain and spinal cord.
+tags: autoimmune diseases, central nervous system disorders, acute, disseminated
 ---
 
-Acute disseminated encephalomyelitis ( ADEM ), or acute demyelinating encephalomyelitis , is a rare autoimmune disease marked by a sudden, widespread attack of inflammation in the brain and spinal cord. As well as causing the brain and spinal cord to become inflamed, ADEM also attacks the nerves of the central nervous system and damages their myelin insulation, which, as a result, destroys the white matter. The cause is often a trigger such as from viral infection or, in extraordinarily rare cases, vaccinations.
+Acute disseminated encephalomyelitis (ADEM), or acute demyelinating encephalomyelitis, is a rare autoimmune disease marked by a sudden, widespread attack of inflammation in the brain and spinal cord. As well as causing the brain and spinal cord to become inflamed, ADEM also attacks the nerves of the central nervous system and damages their myelin insulation, which, as a result, destroys the white matter. The cause is often a trigger such as from viral infection or, in extraordinarily rare cases, vaccinations.
 ADEM's symptoms resemble those of multiple sclerosis (MS), so the disease itself is sorted into the classification of the multiple sclerosis borderline diseases. However, ADEM has several features that distinguish it from MS. Unlike MS, ADEM occurs usually in children and is marked with rapid fever, although adolescents and adults can get the disease too. ADEM consists of a single flare-up, whereas MS is marked with several flare-ups (or relapses) over a long period of time. Relapses following ADEM are reported in up to a quarter of patients. However, the majority of these 'multiphasic' presentations following ADEM likely represent MS. ADEM is also distinguished by a loss of consciousness, coma and death, which is very rare in MS, except in severe cases.
 It affects about 8 per 1,000,000 people per year. Although it occurs in all ages, most reported cases are in children and adolescents, with the average age around 5 to 8 years old. The disease affects males and females almost equally. ADEM shows seasonal variation with higher incidence in winter and spring months which may coincide with higher viral infections during these months. The average time to recover from ADEM flare-ups is one to six months.
 ADEM produces multiple inflammatory lesions in the brain and spinal cord, particularly in the white matter. Usually these are found in the subcortical and central white matter and cortical gray-white junction of both cerebral hemispheres, cerebellum, brainstem, and spinal cord, but periventricular white matter and gray matter of the cortex, thalami and basal ganglia may also be involved.
-When a person has more than one demyelinating episode of ADEM, the disease is then called recurrent disseminated encephalomyelitis or multiphasic disseminated encephalomyelitis ( MDEM ). Also, a fulminant course in adults has been described.
+When a person has more than one demyelinating episode of ADEM, the disease is then called recurrent disseminated encephalomyelitis or multiphasic disseminated encephalomyelitis (MDEM). Also, a fulminant course in adults has been described.
 ## Signs and symptoms
 ADEM has an abrupt onset and a monophasic course. Symptoms usually begin 1–3 weeks after infection. Major symptoms include fever, headache, nausea and vomiting, confusion, vision impairment, drowsiness, seizures and coma. Although initially the symptoms are usually mild, they worsen rapidly over the course of hours to days, with the average time to maximum severity being about four and a half days.
 ## ADEM in COVID-19
@@ -26,7 +26,7 @@ Plaques in the white matter in MS are sharply delineated, while the glial scar i
 Nevertheless, the co-occurrence of perivenous and confluent demyelination in some individuals suggests pathogenic overlap between acute disseminated encephalomyelitis and multiple sclerosis and misclassification even with biopsy
 Another variant of ADEM in adults, also related to anti-MOG auto-antibodies, has been named fulminant disseminated encephalomyelitis, and it has been reported to be clinically ADEM, but showing MS-like lesions on autopsy.
 ## Acute hemorrhagic leukoencephalitis
-Acute hemorrhagic leukoencephalitis (AHL, or AHLE), acute hemorrhagic encephalomyelitis (AHEM), acute necrotizing hemorrhagic leukoencephalitis (ANHLE), Weston-Hurst syndrome, or Hurst's disease, is a hyperacute and frequently fatal form of ADEM. AHL is relatively rare (less than 100 cases have been reported in the medical literature ), it is seen in about 2% of ADEM cases, Death is common in the first week and overall mortality is about 70%, sepsis associated with immune complex deposition, methanol poisoning, and other underlying conditions. Also, anecdotal association with MS has been reported
+Acute hemorrhagic leukoencephalitis (AHL, or AHLE), acute hemorrhagic encephalomyelitis (AHEM), acute necrotizing hemorrhagic leukoencephalitis (ANHLE), Weston-Hurst syndrome, or Hurst's disease, is a hyperacute and frequently fatal form of ADEM. AHL is relatively rare (less than 100 cases have been reported in the medical literature), it is seen in about 2% of ADEM cases, Death is common in the first week and overall mortality is about 70%, sepsis associated with immune complex deposition, methanol poisoning, and other underlying conditions. Also, anecdotal association with MS has been reported
 Laboratory studies that support the diagnosis of AHL are: peripheral leukocytosis, cerebrospinal fluid (CSF) pleocytosis associated with normal glucose and increased protein. On magnetic resonance imaging (MRI), lesions of AHL typically show extensive T2-weighted and fluid-attenuated inversion recovery (FLAIR) white matter hyperintensities with areas of hemorrhage, significant edema, and mass effect.
 ## Treatment
 No controlled clinical trials have been conducted on ADEM treatment, but aggressive treatment aimed at rapidly reducing inflammation of the CNS is standard. The widely accepted first-line treatment is high doses of intravenous corticosteroids, mitoxantrone and cyclophosphamide. These are considered alternative therapies, used when corticosteroids cannot be used or fail to show an effect.
@@ -47,6 +47,6 @@ About animal models, the main animal model for MS, experimental autoimmune encep
 ## References
 ## External links
 - Acute Disseminated Encephalomyelitis, Siegel Rare Neuroimmune Association
-- , Great Ormond Street Hospital
+-, Great Ormond Street Hospital
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Acute_disseminated_encephalomyelitis

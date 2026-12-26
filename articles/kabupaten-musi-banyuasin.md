@@ -2,18 +2,18 @@
 title: Kabupaten Musi Banyuasin
 category: Kabupaten Musi Banyuasin
 summary: Kabupaten Musi Banyuasin (abjad Jawi: موسي باڽوأسين) adalah kabupaten di Provinsi Sumatera Selatan, Indonesia yang beribu kota di Sekayu.
-tags: kabupaten musi banyuasin, kabupaten di sumatera selatan, kabupaten di indonesia, kabupaten, banyuasin
+tags: kabupaten di sumatera selatan, kabupaten di indonesia, kabupaten, banyuasin
 ---
 
 Kabupaten Musi Banyuasin (abjad Jawi: موسي باڽوأسين) adalah kabupaten di Provinsi Sumatera Selatan, Indonesia yang beribu kota di Sekayu. Kabupaten ini memiliki luas wilayah ±14.265,96 km2 yang terbentang pada lokasi 1,3°–4° LS, 103°–105° BT. Musi Banyuasin saat ini dipimpin oleh Bupati, yaitu M. Toha Tohet dan Wakil Bupati yaitu Rohman, dilantik pada tanggal 20 Februari 2025 yang dilantik langsung oleh Presiden Prabowo Subianto.
-Kabupaten ini bermotto dan memiliki semboyan pembangunan Kota Randik (" R api, A ma n , D amai, I ndah, dan K enangan"). Jumlah penduduk kabupaten ini pada akhir tahun 2025 ialah 758.223 jiwa.
+Kabupaten ini bermotto dan memiliki semboyan pembangunan Kota Randik (" R api, A ma n, D amai, I ndah, dan K enangan"). Jumlah penduduk kabupaten ini pada akhir tahun 2025 ialah 758.223 jiwa.
 ## Pemerintahan
 ## Bupati
 ## Dewan Perwakilan
 ## Kecamatan
 Setelah 27 Desember 2017 sebanyak 15 kecamatan menjadi wilayah Muba. Namun Kecamatan Jirak Jaya belum dimasukkan sebagai Daerah Pemilihan pada Pemilu 2019.
 ## Geografis & Topografi
-Luas wilayah Kabupaten Musi Banyuasin adalah 14.265,96 km 2 . Wilayah Kabupaten Musi Banyuasin mencakup 15% dari luas wilayah Provinsi Sumatera Selatan. Kabupaten Musi Banyuasin berada pada ketinggian 20-140 meter diatas permukaan laut (mdpl) dan terletak di antara 1,3°–4° LS, 103°–105° BT.
+Luas wilayah Kabupaten Musi Banyuasin adalah 14.265,96 km 2. Wilayah Kabupaten Musi Banyuasin mencakup 15% dari luas wilayah Provinsi Sumatera Selatan. Kabupaten Musi Banyuasin berada pada ketinggian 20-140 meter diatas permukaan laut (mdpl) dan terletak di antara 1,3°–4° LS, 103°–105° BT.
 Kabupaten Musi Banyuasin berbatasan dengan Provinsi Jambi di sebelah utara. Kabupaten Musi Banyuasin berbatasan dengan Kabupaten Banyuasin di sebelah timur. Kabupaten Musi Banyuasin berbatasan dengan Kabupaten Penukal Abab Lematang Ilir di sebelah selatan. Sedangkan di sebelah barat, Kabupaten Musi Banyuasin berbatasan dengan Kabupaten Musi Rawas dan Kabupaten Musi Rawas Utara.
 Kabupaten Musi Banyuasin mempunyai iklim tropis dan basah dengan variasi curah hujan antara 15,50-281,50 mm. Secara Topografi terdiri dari rawa-rawa dan payau. Jenis tanah yang ada di Kabupaten Musi Banyuasin terdiri dari 4 jenis yaitu: Organosol (di dataran rendah atau rawa-rawa), Lempung Halus (Penyebarannya sama dengan Organosol), Alluvial (di sepanjang sungai musi) dan Padzolik (di daerah berbukit-bukit).
 ## Demografi

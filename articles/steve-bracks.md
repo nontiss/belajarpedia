@@ -2,7 +2,7 @@
 title: Steve Bracks
 category: 1954 births
 summary: Stephen Phillip Bracks (born 15 October 1954) is an Australian former politician and teacher who served as the 44th premier of Victoria and leader of the Victorian Labor Party from 1999 to 2007.
-tags: 1954 births, 20th-century roman catholics, 21st-century roman catholics, steve, bracks
+tags: 20th-century roman catholics, 21st-century roman catholics, steve, bracks
 ---
 
 Stephen Phillip Bracks (born 15 October 1954) is an Australian former politician and teacher who served as the 44th premier of Victoria and leader of the Victorian Labor Party from 1999 to 2007. He was the member of the Legislative Assembly (MP) for the district of Williamstown from 1994 to 2007, and has served as the sixth chancellor of Victoria University since his appointment in 2021.

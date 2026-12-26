@@ -1,11 +1,11 @@
 ---
 title: Kacamata
 category: Kacamata
-summary: Kacamata , atau tesmak , adalah lensa tipis untuk mata guna menormalkan dan mempertajam penglihatan (ada yang berangka dan ada yang tidak).
-tags: kacamata, aksesori
+summary: Kacamata, atau tesmak, adalah lensa tipis untuk mata guna menormalkan dan mempertajam penglihatan (ada yang berangka dan ada yang tidak).
+tags: aksesori
 ---
 
-Kacamata , atau tesmak , adalah lensa tipis untuk mata guna menormalkan dan mempertajam penglihatan (ada yang berangka dan ada yang tidak).
+Kacamata, atau tesmak, adalah lensa tipis untuk mata guna menormalkan dan mempertajam penglihatan (ada yang berangka dan ada yang tidak).
 Sekarang, selain menjadi alat bantu penglihatan, kacamata juga sudah menjadi pelengkap gaya serta menjadi alat bantu khusus untuk menikmati hiburan seperti kacamata khusus tiga dimensi.
 ## Sejarah
 ## Pendahuluan

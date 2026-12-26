@@ -2,7 +2,7 @@
 title: Proteksi katodik
 category: Kimia
 summary: Proteksi katodik adalah teknik yang digunakan untuk mengendalikan korosi pada permukaan logam dengan menjadikan permukaan logam tersebut sebagai katode dari sel volta.
-tags: kimia, proteksi, katodik
+tags: proteksi, katodik
 ---
 
 Proteksi katodik adalah teknik yang digunakan untuk mengendalikan korosi pada permukaan logam dengan menjadikan permukaan logam tersebut sebagai katode dari sel volta. Proteksi katodik ini merupakan metode yang umum digunakan untuk melindungi struktur logam dari korosi. Sistem proteksi katodik ini biasanya digunakan untuk melindungi baja, jalur pipa, tangki, tiang pancang, kapal, anjungan lepas pantai dan selubung sumur minyak di darat. Efek samping dari penggunaan yang tidak tepat adalah timbulnya molekul hidrogen yang dapat terserap ke dalam logam sehingga menyebabkan kegetasan hidrogen. Proteksi katodik adalah cara yang efektif dalam mencegah keretakan karena korosi.

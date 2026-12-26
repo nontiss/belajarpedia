@@ -2,10 +2,10 @@
 title: Orion (rasi bintang)
 category: Rasi bintang
 summary: Orion atau Waluku ("Bintang Bajak"), adalah suatu rasi bintang yang sering disebut-sebut sebagai sang Pemburu. Rasi ini mungkin merupakan rasi yang paling terkenal dan mudah dikenali di angkasa.
-tags: rasi bintang, rasi bintang orion, orion, bintang
+tags: rasi bintang orion, orion, bintang
 ---
 
-Orion atau Waluku ("Bintang Bajak"), adalah suatu rasi bintang yang sering disebut-sebut sebagai sang Pemburu. Rasi ini mungkin merupakan rasi yang paling terkenal dan mudah dikenali di angkasa. Orang Jawa mengenal bagian deretan tiga bintang sabuk (ζ,ε, dan δ) dan deretan tiga bintang pedang (M43, M42, dan ι) sebagai deretan bintang Belantik atau Beluku , deretan bintang ini juga dikenal dalam penanggalan masyarakat Badui (dan masyarakat Sunda lainnya) sebagai Kidang . Bintang-bintang terangnya terletak pada ekuator langit dan terlihat dari seluruh dunia, sehingga membuat rasi ini dikenal secara luas.
+Orion atau Waluku ("Bintang Bajak"), adalah suatu rasi bintang yang sering disebut-sebut sebagai sang Pemburu. Rasi ini mungkin merupakan rasi yang paling terkenal dan mudah dikenali di angkasa. Orang Jawa mengenal bagian deretan tiga bintang sabuk (ζ,ε, dan δ) dan deretan tiga bintang pedang (M43, M42, dan ι) sebagai deretan bintang Belantik atau Beluku, deretan bintang ini juga dikenal dalam penanggalan masyarakat Badui (dan masyarakat Sunda lainnya) sebagai Kidang. Bintang-bintang terangnya terletak pada ekuator langit dan terlihat dari seluruh dunia, sehingga membuat rasi ini dikenal secara luas.
 Orion sang pemburu berdiri di sebelah sungai Eridanus dengan dua anjing pemburunya, Canis Major (anjing besar) dan Canis Minor (anjing kecil), melawan Taurus, sang kerbau. Buruan lainnya seperti Lepus, si kelinci, juga ada di dekatnya.
 ## Daftar bintang
 Bintang-bintang yang berada pada rasi ini adalah:
@@ -19,7 +19,7 @@ Di samping nebula-nebula ini, mengamati Orion dengan teleskop kecil akan memperl
 Sebagai rasi bintang yang cerah, Orion telah dikenal oleh berbagai peradaban kuno, sekalipun dengan berbagai gambaran.
 Sumeria kuno melihat pola bintang ini sebagai domba, sedangkan di Tiongkok kuno, Orion adalah satu dari 28 zodiak Xiu (宿). Dikenal sebagai Shen (參), yang secara harfiah berarti "tiga", rasi bintang ini mungkin dinamai demikian karena tiga bintangnya yang terletak pada sabuk Orion. Lihat juga Rasi bintang Tiongkok.
 Bintang-bintang ini dianggap sebagai Dewa Cahaya, Osiris oleh Bangsa Mesir Kuno.
-"Sabuk dan pedang" Orion sering kali disebut-sebut dalam literatur kuno dan modern, dan juga dikenali dalam lambang bahu Divisi Infantri ke-27 Tentara Amerika selama kedua perang dunia. Hal ini mungkin disebabkan oleh Komandan Pertama divisinya adalah Mayor Jendral John F. O'Ryan .
+"Sabuk dan pedang" Orion sering kali disebut-sebut dalam literatur kuno dan modern, dan juga dikenali dalam lambang bahu Divisi Infantri ke-27 Tentara Amerika selama kedua perang dunia. Hal ini mungkin disebabkan oleh Komandan Pertama divisinya adalah Mayor Jendral John F. O'Ryan.
 Pelaut Austronesia menggunakannya sebagai pembantu penunjuk garis khayal barat-timur. Petani Jawa menggunakannya sebagai petunjuk masa dimulainya penanaman padi di sawah tadah hujan.
 ## Mitologi
 Tidaklah terlalu mengejutkan bahwa rasi terkenal ini mempunyai banyak cerita tentangnya dalam mitologi Yunani.

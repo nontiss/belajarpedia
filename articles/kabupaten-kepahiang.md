@@ -2,7 +2,7 @@
 title: Kabupaten Kepahiang
 category: Kabupaten Kepahiang
 summary: Kepahiang adalah kabupaten di Provinsi Bengkulu, Indonesia. Kabupaten Kepahiang diresmikan pada 7 Januari 2004 yang sebelumnya merupakan wilayah Kabupaten Rejang Lebong.
-tags: kabupaten kepahiang, kabupaten di bengkulu, kabupaten di indonesia, kabupaten, kepahiang
+tags: kabupaten di bengkulu, kabupaten di indonesia, kabupaten, kepahiang
 ---
 
 Kepahiang adalah kabupaten di Provinsi Bengkulu, Indonesia. Kabupaten Kepahiang diresmikan pada 7 Januari 2004 yang sebelumnya merupakan wilayah Kabupaten Rejang Lebong. Sementara pada pertengahan 2024, jumlah penduduk Kepahiang sebanyak 155.520 jiwa.
@@ -12,7 +12,7 @@ Berikut merupakan batas wilayah Kabupaten Kepahiang:
 ## Sejarah
 Pada 7 Januari 2004, Kepahiang diresmikan sebagai kabupaten otonom oleh Menteri Dalam Negeri Repubik Indonesia, Jenderal TNI (purn) Hari Sabarno. Peresmian dikukuhkan berdasarkan Undang-undang Nomor 39 Tahun 2003 tentang Pembentukan Kabupaten Lebong dan Kabupaten Kepahiang di Provinsi Bengkulu. Hidayattullah Sjahid pun ditunjuk sebagai penjabat Bupati Kepahiang. Pelantikan dilakukan oleh Gubernur Bengkulu atas nama Menteri Dalam Negeri pada 14 Januari 2004.
 ## Penamaan
-Nama kabupaten Kepahiang karena di daerah ini dulunya terdapat banyak keluak yang dalam bahasa Rejang disebut kepayang . Kepayang berubah menjadi Kepahiang setelah penamaannya disahkan secara legalitas hukum yang ada di Indonesia.
+Nama kabupaten Kepahiang karena di daerah ini dulunya terdapat banyak keluak yang dalam bahasa Rejang disebut kepayang. Kepayang berubah menjadi Kepahiang setelah penamaannya disahkan secara legalitas hukum yang ada di Indonesia.
 ## Pemerintahan
 ## Daftar Bupati
 ## Dewan Perwakilan

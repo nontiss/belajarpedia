@@ -1,18 +1,18 @@
 ---
 title: Gerakan Angkatan Muda Kristen Indonesia
 category: Organisasi di Indonesia
-summary: Gerakan Angkatan Muda Kristen Indonesia atau biasa disingkat GAMKI adalah organisasi pengkaderan yang mempersiapkan anggotanya dalam berbagai bidang pelayanan (pendidikan, sosial, budaya, politik, kemasyarakatan , dll) di Indonesia.
-tags: organisasi di indonesia, organisasi kristen, kekristenan di indonesia, gerakan, angkatan
+summary: Gerakan Angkatan Muda Kristen Indonesia atau biasa disingkat GAMKI adalah organisasi pengkaderan yang mempersiapkan anggotanya dalam berbagai bidang pelayanan (pendidikan, sosial, budaya, politik, kemasyarakatan, dll) di Indonesia.
+tags: organisasi kristen, kekristenan di indonesia, gerakan, angkatan
 ---
 
-Gerakan Angkatan Muda Kristen Indonesia atau biasa disingkat GAMKI adalah organisasi pengkaderan yang mempersiapkan anggotanya dalam berbagai bidang pelayanan (pendidikan, sosial, budaya, politik, kemasyarakatan , dll) di Indonesia.
+Gerakan Angkatan Muda Kristen Indonesia atau biasa disingkat GAMKI adalah organisasi pengkaderan yang mempersiapkan anggotanya dalam berbagai bidang pelayanan (pendidikan, sosial, budaya, politik, kemasyarakatan, dll) di Indonesia.
 Lahirnya Gerakan Angkatan Muda Kristen Indonesia melalui perjalanan sejarah yang amat panjang dan mengikuti perjalanan sejarah bangsa. Kemerdekaan Indonesia pada tanggal 17 Agustus 1945, merupakan mujizat dan anugerah bagi Rakyat Indonesia. Perjuangan bangsa Indonesia untuk mempertahankan kemerdekaan setelah proklamasi 17 Agustus 1945 masih sangat berat. Tekad Belanda untuk kembali menduduki wilayah Indonesia mendapat tantangan yang keras dari seluruh lapisan masyarakat. Dalam masa revolusi itu pemuda-pemudi terpanggil untuk terjun dalam kancah peperangan. Demikian pula dengan pemuda-pemudi Kristen di Indonesia. Kesadaran bahwa angkatan muda kristen dan seluruh umat Kristen adalah bagian yang tidak dapat dipisahkan dari bangsa Indonesia menggugah angkatan muda Kristen untuk mengorganisasi diri menunjukkan keberadaannya
 ## Latar Belakang Sejarah
 Menurut seorang pendeta Gereja Kristen Jawa yaitu Pdt. S. Brotosuwignyo, menjelang diadakannya Kongres Pemuda tanggal 9-11 November 1945 di Yogyakarta, sekelompok pemuda Kristen membentuk organisasi pemuda Kristen untuk mengambil bagian dalam kongres.
 Pembentukan organisasi itu tidaklah mudah, para pemimpin pemuda Kristen itu di Yogyakarta mengadakan pertemuan dengan mengundang para pendeta dan pimpinan umat Kristen. Namun, banyak tidak hadir dalam pertemuan tersebut karena belum adanya kesadaran akan kedudukan umat Kristen di Indonesia serta adanya pengertian yang sengaja dihembus-hembuskan bahwa politik itu dosa, kotor dan sebagainya. Di pihak lain, kecurigaan masyarakat terhadap umat Kristen dan tuduhan sebagai antek-antek Belanda.kan anggotanya dalam berbagai bidang pelayanan (pendidikan, sosial, politik, kemasyarakatan, dll) di Indonesia.
 ## Pembentukan PKPI Thn. 1945
 Tantangan ini mendorong pemimpin-pemimpin angkatan muda Kristen mengadakan pertemuan 4 November 1945 di Yogyakarta membentuk organisasi yang diberi nama Pemoeda Kristen Protestan Indonesia (PKPI). Pimpinannya adalah Sarwoko (Ketua Umum Pengurus Besar), wartawan dan warga Gereja Kristen Jawa Jakarta, Sutjipto Wirowidjojo, Sarasto, Pdt. Samta Brotosuwignyo, dll.
-Tidak lama setelah terbentuknya PKPI, tokoh-tokoh Kristen membentuk partai politik. Partai politik yang beraspirasi Kristen itu dibentuk di jalan Kramat Raya 65 Jakarta dengan nama Partai Kristen Nasional. Beberapa nama yang berkumpul pada waktu itu antara lain :
+Tidak lama setelah terbentuknya PKPI, tokoh-tokoh Kristen membentuk partai politik. Partai politik yang beraspirasi Kristen itu dibentuk di jalan Kramat Raya 65 Jakarta dengan nama Partai Kristen Nasional. Beberapa nama yang berkumpul pada waktu itu antara lain:
 - Dr.Todung Sutan Gunung Mulia. SH,
 - Frits Laoh
 - Pdt. Basuki Probowinoto

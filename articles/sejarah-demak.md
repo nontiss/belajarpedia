@@ -54,6 +54,6 @@ Sunan Kudus rupanya berpihak kepada Aria Penangsang. Sunan Kudus tahu bahwa ada 
 Akan tetapi, Sunan Kudus tidaklah dapat menghambat tampilnya Adiwijaya ke tengah arena. Pertempuran terjadi dan keduanya sama-sama pahlawan. Dalam permainan tikam menikam keris yang amat ngeri, meninggallah Aria Penangsang, dan jatuhlah kemenangan tangan Adiwijaya.
 Pindahlah kekuasaan Istana Demak ke Istana Pajang. Dengan segera, Adiwijaya mengangkat Aria Pangiri sebagai bupati Demak, dan dikawinkannya pula putrinya dengan bupati muda itu. Aria Pangiri hanya bisa menerima. Sementara itu, mertua Aria Pangiri, istri Adiwijaya, adalah adik kandung ayahnya sendiri.
 Ketika Adiwijaya meminta agar segala alat kebesaran Majapahit diserahkan ke Pajang, ia pun tidak dapat menghalanginya lagi.
-Dengan demikian terhapuslah kerajaan Demak dan di atasnya berdirilah Kerajaan ../Pajang/.
+Dengan demikian terhapuslah kerajaan Demak dan di atasnya berdirilah Kerajaan../Pajang/.
 
 Sumber: Wikibuku Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikibooks.org/wiki/Sejarah/Demak

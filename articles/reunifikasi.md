@@ -2,7 +2,7 @@
 title: Reunifikasi
 category: Politik
 summary: Reunifikasi adalah proses penyatuan kembali dua negara atau lebih menjadi satu negara induk, yang sebelumnya terpecah karena peristiwa sejarah, baik dengan damai maupun dengan peperangan.
-tags: politik, reunifikasi
+tags: reunifikasi
 ---
 
 Reunifikasi adalah proses penyatuan kembali dua negara atau lebih menjadi satu negara induk, yang sebelumnya terpecah karena peristiwa sejarah, baik dengan damai maupun dengan peperangan.
@@ -26,7 +26,7 @@ Korea Utara dan Korea Selatan resmi terpisah sejak Perang Dunia II berakhir deng
 Sekarang ini, walau perundingan reunifikasi Korea macet, tetapi kedua belah pihak percaya bahwa mereka akan bersatu pada masa depan. Pemerintah Korea Selatan bahkan memiliki suatu badan khusus yang disebut "Kementerian Unifikasi", yang mengurusi persiapan reunifikasi Korea Selatan dengan Korea Utara.
 ## Tiongkok
 Republik China yang dipimpin oleh Kuomintang kalah dalam perang saudara pada tahun 1949, sehingga terpaksa mundur ke Taiwan, mereka lalu merencanakan penyatuan kembali seluruh Tiongkok di bawah rezim nasionalis. Sebaliknya, Republik Rakyat Tiongkok yang diperintah oleh Partai Komunis Tiongkok, yang diproklamirkan tahun 1949 menyatakan bahwa Taiwan adalah salah satu provinsi mereka yang membangkang.
-Masing-masing mengklaim sebagai pemerintah yang legal atas Tiongkok Daratan. Namun, kedua belah pihak konsisten pada garis kebijakan Satu Tiongkok , di mana masing-masing menolak mengakui satu sama lain, sehingga tidak mungkin akan ada 2 negara terpisah. Ini menyebabkan Republik China berada dalam posisi politik yang sulit, serta terkucil dari dunia internasional setelah pengakuan diplomatik negara-negara dunia dialihkan dari Taipei ke Beijing.
+Masing-masing mengklaim sebagai pemerintah yang legal atas Tiongkok Daratan. Namun, kedua belah pihak konsisten pada garis kebijakan Satu Tiongkok, di mana masing-masing menolak mengakui satu sama lain, sehingga tidak mungkin akan ada 2 negara terpisah. Ini menyebabkan Republik China berada dalam posisi politik yang sulit, serta terkucil dari dunia internasional setelah pengakuan diplomatik negara-negara dunia dialihkan dari Taipei ke Beijing.
 Deng Xiaoping pernah mengajukan solusi Satu Negara Dua Sistem, yang memberikan Taipei otonomi kelas tinggi bila bereunifikasi dengan Beijing. Namun Taipei menolak solusi ini karena kedua pemerintahan masih dalam keadaan perang dan Taipei tidak mau disamakan dengan Hong Kong ataupun Makau yang merupakan bekas koloni negara lain.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Reunifikasi

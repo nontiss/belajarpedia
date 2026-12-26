@@ -1,11 +1,11 @@
 ---
 title: Lin Shihong
 category: Kematian 622
-summary: Lin Shihong (Hanzi: 林士弘, ?-622) adalah seorang pemimpin pemberontakan petani pada akhir Dinasti Sui. Wilayah kekuasaannya meliputi Jiangxi dan Guangdong.
-tags: kematian 622, tokoh dinasti sui, pemberontak tiongkok, shihong
+summary: Lin Shihong (Hanzi: 林士弘,?-622) adalah seorang pemimpin pemberontakan petani pada akhir Dinasti Sui. Wilayah kekuasaannya meliputi Jiangxi dan Guangdong.
+tags: tokoh dinasti sui, pemberontak tiongkok, shihong
 ---
 
-Lin Shihong (Hanzi: 林士弘, ?-622) adalah seorang pemimpin pemberontakan petani pada akhir Dinasti Sui. Wilayah kekuasaannya meliputi Jiangxi dan Guangdong. Pada awalnya ia adalah pemimpin terkuat di Tiongkok selatan, tetapi belakangan satu-persatu wilayahnya mulai jatuh ke tangan para saingannya. Ia tidak berdaya menghadapi Dinasti Tang yang berhasil mempersatukan negara, pasukannya yang besar itu perlahan-lahan menyusut menjadi kelompok-kelompok gerilyawan. Setelah kematiannya, para pengikutnya tercerai-berai dan negara Chu yang didirikannya hancur.
+Lin Shihong (Hanzi: 林士弘,?-622) adalah seorang pemimpin pemberontakan petani pada akhir Dinasti Sui. Wilayah kekuasaannya meliputi Jiangxi dan Guangdong. Pada awalnya ia adalah pemimpin terkuat di Tiongkok selatan, tetapi belakangan satu-persatu wilayahnya mulai jatuh ke tangan para saingannya. Ia tidak berdaya menghadapi Dinasti Tang yang berhasil mempersatukan negara, pasukannya yang besar itu perlahan-lahan menyusut menjadi kelompok-kelompok gerilyawan. Setelah kematiannya, para pengikutnya tercerai-berai dan negara Chu yang didirikannya hancur.
 ## Kehidupan awal
 Tidak banyak yang diketahui mengenai masa muda Lin Shihong selain tempat kelahirannya di Raozhou (sekarang Shangrao, Jiangxi). Pada tahun 616, ia bergabung dengan pemberontakan petani yang dipimpin teman sekampungnya, Cao Shiqi, menentang pemerintahan Kaisar Yang dari Sui yang tiran. Cao menggelari dirinya sebagai Pangeran Yuanxing dan mengangkat Lin sebagai jenderalnya. Pada tahun itu juga, pemerintah Sui mengirim Jenderal Liu Ziyi untuk menumpas pemberontakan Cao. Dalam sebuah pertempuran Cao terkena panah dan gugur. Lin segera mengambil alih kepemimpinan dan bertempur dengan Liu di Danau Poyang dimana ia berhasil membunuhnya. Setelah itu ia memperoleh lebih dari 100.000 pengikut. Sekitar awal tahun 617, ia mengangkat dirinya sebagai Kaisar Chu dan mencaplok sejumlah pos militer di Jiangxi. Konon katanya, pada saat itu para tuan tanah lokal membunuhi para gubernur militer dan pejabat daerah sebagai tanda penyerahan diri pada Lin. Wilayah kekuasaan Lin saat itu telah membentang dari utara di Jiujiang, Jiangxi hingga ke selatan di Panyu (sekarang Guangzhou, Guangdong)
 ## Kemunduran

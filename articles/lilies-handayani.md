@@ -1,11 +1,11 @@
 ---
 title: Lilies Handayani
 category: Atlet panahan Indonesia
-summary: Lilies Handayani, S.H., M.A. ( ) adalah seorang pemanah asal Indonesia. Di bawah bimbingan atlet panahan senior, Donald Pandiangan, Lilies Handayani bersama dengan Nurfitriyana Saiman dan Kusuma Wardhani merebut medali pertama untuk Indones
-tags: atlet panahan indonesia, olahragawan indonesia peraih medali olimpiade, tokoh dari surabaya, lilies, handayani
+summary: Lilies Handayani, S.H., M.A. adalah seorang pemanah asal Indonesia. Di bawah bimbingan atlet panahan senior, Donald Pandiangan, Lilies Handayani bersama dengan Nurfitriyana Saiman dan Kusuma Wardhani merebut medali pertama untuk Indones
+tags: olahragawan indonesia peraih medali olimpiade, tokoh dari surabaya, lilies, handayani
 ---
 
-Lilies Handayani, S.H., M.A. ( ) adalah seorang pemanah asal Indonesia. Di bawah bimbingan atlet panahan senior, Donald Pandiangan, Lilies Handayani bersama dengan Nurfitriyana Saiman dan Kusuma Wardhani merebut medali pertama untuk Indonesia di Olimpiade Seoul 1988 yaitu medali perak.
+Lilies Handayani, S.H., M.A. adalah seorang pemanah asal Indonesia. Di bawah bimbingan atlet panahan senior, Donald Pandiangan, Lilies Handayani bersama dengan Nurfitriyana Saiman dan Kusuma Wardhani merebut medali pertama untuk Indonesia di Olimpiade Seoul 1988 yaitu medali perak.
 ## Biografi
 Lilies Handayani merupakan sosok pekerja keras dan sangat fokus dalam mencapai tujuannya, ia selalu menambah porsi latihan yang diberi oleh pelatihnya atas inisiatifnya sendiri. Parasnya yang cantik membuat Lilies terkenal sebagai Primadona di kalangan atlet nasional era 1980-an. Lilies memiliki banyak sekali keterampilan di antaranya yaitu memasak, menjahit, melukis, bercocok tanam, desain interior.
 Lilies mulai menekuni panahan pada awal 1980-an. Sebelumnya, Lilies masih atlet pencak silat yang berasal perguruan Perisai Diri. Ia bahkan pernah menjadi juara nasional dalam ajang olahraga silat. Tidak lama setelah menikuni panahan Lilies berhasil merebut 1 emas dan 1 perunggu di kejuaraan nasional di Bandung. Kariernya terus-menerus meningkat sampai akhirnya dipilih untuk mewakili Indonesia pada Olimpiade Seoul 1988, di mana Lilies bersama dengan Nurfitriyana Saiman dan Kusuma Wardhani berhasil mendapat medali.
@@ -17,6 +17,6 @@ Lilies Handayani beserta suami mendirikan sekolah panahan pada tahun 1998 dengan
 Pada tahun 2017, sekolah panahan ini resmi berevolusi menjadi Lilies Handayani Srikandi Archery School (LHSAS) dan dikelola secara profesional.
 Sekolah panahan ini telah melahirkan pemanah-pemanah sukses yang berprestasi di kancah nasional hingga internasional.
 ## Dalam budaya populer
-- Dalam film 3 Srikandi , Lilies diperankan oleh Chelsea Islan
+- Dalam film 3 Srikandi, Lilies diperankan oleh Chelsea Islan
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Lilies_Handayani

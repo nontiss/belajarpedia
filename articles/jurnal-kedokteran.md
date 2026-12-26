@@ -2,7 +2,7 @@
 title: Jurnal kedokteran
 category: Jurnal kedokteran
 summary: Jurnal Kedokteran merupakan salah satu jenis jurnal akademik bidang kedokteran atau kesehatan di mana penulis memublikasikan artikel ilmiah.
-tags: jurnal kedokteran, literatur kedokteran, jurnal, kedokteran
+tags: literatur kedokteran, jurnal, kedokteran
 ---
 
 Jurnal Kedokteran merupakan salah satu jenis jurnal akademik bidang kedokteran atau kesehatan di mana penulis memublikasikan artikel ilmiah. Ini juga mencangkup hasil-hasil penelitian terbaru dan tulisan ilmiah lainnya di bidang biomedis, kedokteran klinis, kedokteran komunitas, dan kesehatan masyarakat. Untuk memastikan kualitas ilmiah pada artikel yang diterbitkan, suatu artikel biasa diteliti oleh rekan-rekan sejawatnya dan direvisi oleh penulis, hal ini dikenal sebagai peer review. Biasanya jurnal dengan kualitas baik sudah di teliti oleh pakar moderator kedokteran indonesia.
@@ -29,7 +29,7 @@ Diterbitkan oleh Pusat Manajemen Pelayanan Kesehatan, Fakultas Kedokteran, Unive
 ## Jurnal Ilmu Kefarmasian Indonesia
 Jurnal Ilmu Kefarmasian Indonesia (JIfI) atau Indonesian Journal of Pharmaceutical Sciences, adalah jurnal ilmiah yang diterbitkan oleh Fakultas Farmasi Universitas Pancasila Jakarta. JIfI terbit sejak tahun 2003, dua kali dalam setahun, pada bulan April dan September.JIfI memuat artikel-artikel terseleksi dari hasil penelitian dan kajian pustaka berbasis pengetahuan yang terkait dengan bidang kefarmasian. Artikel berasal dari penulis yang berafiliasi dengan Universitas, Badan Penelitian dan Pengembangan Departemen, Lembaga Pemerintah Non Departemen (LPND), atau lembaga-lembaga lain yang memiliki aktivitas dalam riset, ilmu pengetahuan, dan teknologi yang berkaitan dengan ilmu kefarmasian. Naskah yang diterima Redaksi Jurnal Ilmu Kefarmasian Indonesia akan ditelaah dan diseleksi oleh Mitra Bebestari dan Dewan Redaksi sesuai dengan bidang keahliannya. Website resmi
 ## jurnal kedokteran - Media Medika Indonesiana
-Media Medika Indonesiana( adalah jurnal terakreditasi yang diterbitkan oleh Fakultas Kedoteran Universitas Diponegoro Semarang dan Ikatan Dokter Indonesia Wilayah Jawa tengah.Media Medika Indonesiana diterbitkan 3 kali dalam setahun, terbit sejak 1965 dengan nama awal Majalah Kedokteran Diponegoro dan diubah menjadi MMI pada tahun 1997, kemudian menjadi majalah Media Medika Indonesiana ( M Med Indones) pada tahun 2005.
+Media Medika Indonesiana adalah jurnal terakreditasi yang diterbitkan oleh Fakultas Kedoteran Universitas Diponegoro Semarang dan Ikatan Dokter Indonesia Wilayah Jawa tengah.Media Medika Indonesiana diterbitkan 3 kali dalam setahun, terbit sejak 1965 dengan nama awal Majalah Kedokteran Diponegoro dan diubah menjadi MMI pada tahun 1997, kemudian menjadi majalah Media Medika Indonesiana (M Med Indones) pada tahun 2005.
 ## Majalah Kedokteran Bandung (MKB)
 publikasi bulanan yang menggunakan sistem peer review untuk seleksi majalah. MKB menerima artikel penelitian asli yang relevan dengan bidang kesehatan, kedokteran, dan ilmu kedokteran dasar di Indonesia. MKB juga memuat tinjauan pustaka, laporan kasus, penyegar ilmu kedokteran, tinjauan buku baru.
 ## Paediatrica Indonesiana

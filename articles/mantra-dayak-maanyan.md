@@ -90,7 +90,7 @@ Dari sebuah rumah besar
 ## Mantra Penangkal Hujan
 Sapak warik!
 Sapak marau,
-Pantarik ... pakuias
+Pantarik... pakuias
 Pidayu karau!
 Sapak warik!
 Sapak marau,
@@ -99,7 +99,7 @@ Jari sakumparau
 Artinya:
 Paha kera!
 Paha tupai
-Saling menarik ... tidak kena
+Saling menarik... tidak kena
 Menuju dayu karau!
 Paha kera!
 Paha tupai,

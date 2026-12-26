@@ -1,11 +1,11 @@
 ---
 title: Sunflower seed
 category: Bird feeding
-summary: A sunflower seed is a seed from a sunflower ( Helianthus annuus ). There are three types of commonly used sunflower seeds: linoleic (most common), high oleic, and sunflower oil seeds.
-tags: bird feeding, crops originating from the americas, crops originating from the united states, sunflower
+summary: A sunflower seed is a seed from a sunflower (Helianthus annuus). There are three types of commonly used sunflower seeds: linoleic (most common), high oleic, and sunflower oil seeds.
+tags: crops originating from the americas, crops originating from the united states, sunflower
 ---
 
-A sunflower seed is a seed from a sunflower ( Helianthus annuus ). There are three types of commonly used sunflower seeds: linoleic (most common), high oleic, and sunflower oil seeds. Each variety has its own unique levels of monounsaturated, saturated, and polyunsaturated fats. The information in this article refers mainly to the linoleic variety.
+A sunflower seed is a seed from a sunflower (Helianthus annuus). There are three types of commonly used sunflower seeds: linoleic (most common), high oleic, and sunflower oil seeds. Each variety has its own unique levels of monounsaturated, saturated, and polyunsaturated fats. The information in this article refers mainly to the linoleic variety.
 For commercial purposes, sunflower seeds are usually classified by the pattern on their husks. If the husk is solid black, the seeds are called black oil sunflower seeds. The crops may be referred to as oilseed sunflower crops. These seeds are usually pressed to extract their oil. Striped sunflower seeds are primarily eaten as a snack food; as a result, they may be called confectionery sunflower seeds.
 The term "sunflower seed" is a misnomer when applied to the seed in its pericarp (hull). Botanically speaking, it is a cypsela. When dehulled, the edible remainder is called the sunflower kernel or heart.
 ## Production
@@ -19,12 +19,12 @@ Mechanically dehulled kernels are sold raw or roasted and are sometimes added to
 Sunflower butter is similar to peanut butter, but made from sunflower seeds instead of peanuts, and may be a substitute for those with nut allergies. However, sunflower seeds may also cause allergies in rare cases.
 Sunflower seeds are commonly used as food for pets, typically being included in birdseed mix for bird feeders.
 ## Nutrition
-Dried sunflower seeds are 5% water, 20% carbohydrates, 51% fat, and 21% protein (table). In a reference amount of , sunflower seeds provide 584 kilocalories of food energy, and are a rich source (20% or higher of the Daily Value, DV) of protein (42% DV), dietary fiber (36% DV), several B vitamins (23–129% DV), and vitamin E (234% DV) (table). The seeds contain high levels of dietary minerals, including potassium, magnesium, manganese, phosphorus, iron, zinc, and copper (22–200% DV, table).
+Dried sunflower seeds are 5% water, 20% carbohydrates, 51% fat, and 21% protein (table). In a reference amount of, sunflower seeds provide 584 kilocalories of food energy, and are a rich source (20% or higher of the Daily Value, DV) of protein (42% DV), dietary fiber (36% DV), several B vitamins (23–129% DV), and vitamin E (234% DV) (table). The seeds contain high levels of dietary minerals, including potassium, magnesium, manganese, phosphorus, iron, zinc, and copper (22–200% DV, table).
 Half of the weight of sunflower seeds is fat, mainly monounsaturated and polyunsaturated fats, principally linoleic acid. Additionally, the seeds contain phytosterols which may contribute toward lower levels of blood cholesterol.
 ## Pressed oil
 Sunflower oil is popular worldwide. The oil may be used as is, or may be processed into polyunsaturated margarines. The oil is typically extracted by applying high pressure to the sunflower seeds and collecting the oil, or by using solvents such as hexane. The protein-rich cake remaining after the seeds have been processed for oil is used as livestock feed, fertiliser or fuel.
 The original sunflower oil (linoleic sunflower oil) is high in polyunsaturated fatty acids (about 68% linoleic acid) and low in saturated fats, such as palmitic acid and stearic acid. However, various hybrids have been developed to alter the fatty acid profile of the crop for various purposes.
 ## Hulls
-The hulls, or shells, mostly composed of cellulose, decompose slowly and may be burned as biomass fuel. Sunflower hulls of the cultivated sunflower ( Helianthus annuus ) contain allelopathic compounds which are toxic to grasses and the vast majority of cultivated garden plants. Only a small number of garden plants, such as day lilies, are unaffected by the allelopathic compounds found in sunflower hulls.
+The hulls, or shells, mostly composed of cellulose, decompose slowly and may be burned as biomass fuel. Sunflower hulls of the cultivated sunflower (Helianthus annuus) contain allelopathic compounds which are toxic to grasses and the vast majority of cultivated garden plants. Only a small number of garden plants, such as day lilies, are unaffected by the allelopathic compounds found in sunflower hulls.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Sunflower_seed

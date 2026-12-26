@@ -1,11 +1,11 @@
 ---
 title: EQ8 Caterham Racing
 category: Tim balap mobil Malaysia
-summary: EQ8 Caterham Racing , sebelumnya bernama Caterham Racing dan Caterham Team AirAsia , adalah tim balap yang berkompetisi di GP2 Series dan GP2 Asia Series.
-tags: tim balap mobil malaysia, airasia, tim gp2, caterham, racing
+summary: EQ8 Caterham Racing, sebelumnya bernama Caterham Racing dan Caterham Team AirAsia, adalah tim balap yang berkompetisi di GP2 Series dan GP2 Asia Series.
+tags: airasia, tim gp2, caterham, racing
 ---
 
-EQ8 Caterham Racing , sebelumnya bernama Caterham Racing dan Caterham Team AirAsia , adalah tim balap yang berkompetisi di GP2 Series dan GP2 Asia Series. Tim ini dibentuk oleh Tony Fernandes yang juga merupakan sosok di balik kebangkitan nama Lotus di Formula Satu pada 2010 dengan dibentuknya tim Lotus Racing. Team AirAsia diterima secara resmi di seri GP2 pada 21 September 2010 bersama dengan sesama pendatang baru Carlin Motorsport. Tim-tim ini mengisi slot kosong yang ditinggalkan tim Durango dan tim DPR. Caterham membuat debutnya di Abu Dhabi pada putaran pertama GP2 Asia Series musim 2010-2011.
+EQ8 Caterham Racing, sebelumnya bernama Caterham Racing dan Caterham Team AirAsia, adalah tim balap yang berkompetisi di GP2 Series dan GP2 Asia Series. Tim ini dibentuk oleh Tony Fernandes yang juga merupakan sosok di balik kebangkitan nama Lotus di Formula Satu pada 2010 dengan dibentuknya tim Lotus Racing. Team AirAsia diterima secara resmi di seri GP2 pada 21 September 2010 bersama dengan sesama pendatang baru Carlin Motorsport. Tim-tim ini mengisi slot kosong yang ditinggalkan tim Durango dan tim DPR. Caterham membuat debutnya di Abu Dhabi pada putaran pertama GP2 Asia Series musim 2010-2011.
 Karena dimiliki oleh Caterham Group, pemilik Caterham F1, Caterham Racing memiliki koneksi teknis dengan tim Formula Satu induknya. Operasi GP2 tim ini melekat di operasional Formula Satunya, dan keduanya menggunakan staf teknik yang sama. Pembalap Caterham Racing (waktu itu bernama Team Air Asia) juga berperan sebagai pembalap tes dan pembalap cadangan Caterham F1 (yang waktu itu bernama Team Lotus).
 ## Sejarah Balapan
 ## Musim 2012

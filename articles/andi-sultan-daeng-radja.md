@@ -1,15 +1,15 @@
 ---
 title: Andi Sultan Daeng Radja
 category: Pahlawan nasional Indonesia
-summary: H. Andi Sultan Daeng Radja ( ) adalah seorang tokoh kemerdekaan Indonesia dan pahlawan nasional dari Sulawesi Selatan. Ia adalah putra pertama pasangan Passari Petta Tanra Karaeng Gantarang dan Andi Ninong.
-tags: pahlawan nasional indonesia, tokoh bugis, tokoh sulawesi selatan, sultan, daeng
+summary: H. Andi Sultan Daeng Radja adalah seorang tokoh kemerdekaan Indonesia dan pahlawan nasional dari Sulawesi Selatan. Ia adalah putra pertama pasangan Passari Petta Tanra Karaeng Gantarang dan Andi Ninong.
+tags: tokoh bugis, tokoh sulawesi selatan, sultan, daeng
 ---
 
-H. Andi Sultan Daeng Radja ( ) adalah seorang tokoh kemerdekaan Indonesia dan pahlawan nasional dari Sulawesi Selatan. Ia adalah putra pertama pasangan Passari Petta Tanra Karaeng Gantarang dan Andi Ninong.
+H. Andi Sultan Daeng Radja adalah seorang tokoh kemerdekaan Indonesia dan pahlawan nasional dari Sulawesi Selatan. Ia adalah putra pertama pasangan Passari Petta Tanra Karaeng Gantarang dan Andi Ninong.
 ## Riwayat Hidup
 ## Masa Kecil dan Pendidikan
 Semasa muda, Sultan Daeng Radja dikenal taat beribadah dan aktif dalam kegiatan Muhammadiyah. Ia merupakan pendiri Masjid Tua di Ponre yang pada zamannya terbesar di Sulawesi Selatan.
-Tahun 1902, Sultan Daeng Radja masuk sekolah Volksschool (Sekolah Rakyat) tiga tahun di Bulukumba. Tamat dari Volksschool , dia melanjutkan pendidikannya ke Europeesche Lagere School (ELS) di Bantaeng. Selesai mengenyam pendidikan di ELS, Sultan Daeng Radja melanjutkan pendidikannya di Opleiding School Voor Inlandsche Ambtenaren (OSVIA) di Makassar.
+Tahun 1902, Sultan Daeng Radja masuk sekolah Volksschool (Sekolah Rakyat) tiga tahun di Bulukumba. Tamat dari Volksschool, dia melanjutkan pendidikannya ke Europeesche Lagere School (ELS) di Bantaeng. Selesai mengenyam pendidikan di ELS, Sultan Daeng Radja melanjutkan pendidikannya di Opleiding School Voor Inlandsche Ambtenaren (OSVIA) di Makassar.
 ## Riwayat Pekerjaan
 Setelah menyelesaikan pendidikannya di OSVIA pada tahun 1913, Sultan Daeng Radja yang saat itu, masih berusia 20 tahun diangkat menjadi juru tulis kantor pemerintahan Onder Afdeling Makassar. Bebeberapa bulan kemudian, dia diangkat menjadi calon jaksa dan diperbantukan di Inl of Justitie Makassar. Tanggal 7 Januari 1915 diangkat menjadi Eurp Klerk pada Kantor Asisten Residen Bone di Pompanua.
 Selanjutnya, dia dipindahkan lagi ke Kantor Controleur Sinjai sebagai Klerk. Dari Sinjai ditugaskan ke Takalar dan mendapat jabatan wakil kepala pajak. Selanjutnya ditugaskan ke Enrekang dengan jabatan kepala pajak. Tahun 1918, dia ditugaskan sebagai Inlandsche Besteur Asistant di Campalagian, Mandar.
@@ -23,7 +23,7 @@ Bersama Dr. Sam Ratulangi dan Andi Pangerang Pettarani, Andi Sultan Daeng Radja 
 ## Masa Kemerdekaan Indonesia
 Usai mengikuti rapat PPKI, Sultan Daeng Radja, langsung pulang ke Bulukumba untuk memberi penjelasan kepada rakyatnya mengenai hasil rapat PPKI dan menyusun rencana dalam rangka menindaklanjuti persitiwa bersejarah kemerdekaan RI. Kabar kemerdekaan RI yang disampaikan Sultan Daeng Radja, disambut rasa haru dan gembira oleh seluruh rakyat Bulukumba.
 Akhir Agustus 1945, Sultan Daeng Radja mengusulkan pembentukan organisasi Persatuan Pergerakan Nasional Indonesia (PPNI). Organisasi ini, dipimpin Andi Panamun dan Abdul Karim. PPNI dibentuk sebagai wadah menghimpun pemuda dalam rangka mengamankan dan membela Negara Indonesia.
-Beberapa hari setelah kemerdekaan RI 17 Agustus 1945, tentara sekutu mendarat di Indonesia termasuk di Bulukumba. Kehadiran tentara sekutu, diboncengi tentara Belanda lengkap dengan pemerintahan sipil yang disebut Nederlands Indisch Civil Administration (NICA) . Kehadiran NICA sama halnya kehadiran tentara Jepang yaitu ingin menjajah Indonesia. Setelah Proklamasi Kemerdekaan RI 17 Agustus 1945, pemerintah NICA kemudian menuduh Andi Sultan Daeng Radja terlibat dalam perjuangan mempertahankan kemerdekaan RI sehingga ia tidak lagi digunakan sebagai pemerintah.
+Beberapa hari setelah kemerdekaan RI 17 Agustus 1945, tentara sekutu mendarat di Indonesia termasuk di Bulukumba. Kehadiran tentara sekutu, diboncengi tentara Belanda lengkap dengan pemerintahan sipil yang disebut Nederlands Indisch Civil Administration (NICA). Kehadiran NICA sama halnya kehadiran tentara Jepang yaitu ingin menjajah Indonesia. Setelah Proklamasi Kemerdekaan RI 17 Agustus 1945, pemerintah NICA kemudian menuduh Andi Sultan Daeng Radja terlibat dalam perjuangan mempertahankan kemerdekaan RI sehingga ia tidak lagi digunakan sebagai pemerintah.
 Sepak terjang Andi Sultan Daeng Radja sebelum kemerdekaan RI dan sesudah kemerdekaan dalam memperjuangkan kemerdekaan RI, ternyata membuat khawatir NICA. Apalagi, Sultan Daeng Radja menyatakan tidak bersedia bekerjasama dengan NICA. Tanggal 2 Desember 1945 NICA menangkap Andi Sultan Daeng Radja di kediamannya, Kampung Kasuara, Gantarang.
 Andi Sultan Daeng Radja kemudian dibawa ke Makassar untuk ditahan. Pemerintah kolonial berharap, penangkapan Sultan Daeng Radja akan mematikan perlawanan rakyat Bulukumba. Namun, yang terjadi malah sebaliknya. Penangkapan dia semakin membangkitkan perlawanan rakyat Bulukumba terhadap NICA.
 Para pejuang Bulukumba, kemudian membentuk organisasi perlawanan bersenjata yang dinamakan Laskar Pemberontak Bulukumba Angkatan Rakyat (PBAR) yang dipimpin Andi Syamsuddin. Dalam organisasi PBAR, Andi Sultan Daeng Radja didudukkan sebagai Bapak Agung. Meski dipenjara, seluruh kegiatan PBAR dipantau oleh Sultan Daeng Radja. Melalui keluarga yang menjenguknya, Sultan Daeng Radja memberi perintah kepada Laskar PBAR.

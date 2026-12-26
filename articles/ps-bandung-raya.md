@@ -2,10 +2,10 @@
 title: PS Bandung Raya
 category: Klub sepak bola Indonesia
 summary: Bandung Raya FC adalah salah satu klub sepak bola semi-profesional yang berbasis di Bandung, Indonesia. Klub ini berdiri pada tahun 1985 pada era kompetisi Galatama.
-tags: klub sepak bola indonesia, bandung
+tags: bandung
 ---
 
-Bandung Raya FC adalah salah satu klub sepak bola semi-profesional yang berbasis di Bandung, Indonesia. Klub ini berdiri pada tahun 1985 pada era kompetisi Galatama. Sejak tahun 1994, Bandung Raya berlaga di kompetisi Liga Indonesia yang merupakan penggabungan dari kompetisi Perserikatan dan Galatama. Bandung Raya memiliki julukan Maung Totol . Bandung Raya FC dan suporternya sering menampilkan karakter burung rajawali dalam atributnya termasuk saat tim PS Bandung Raya meraih trofi Liga Dunhil II.
+Bandung Raya FC adalah salah satu klub sepak bola semi-profesional yang berbasis di Bandung, Indonesia. Klub ini berdiri pada tahun 1985 pada era kompetisi Galatama. Sejak tahun 1994, Bandung Raya berlaga di kompetisi Liga Indonesia yang merupakan penggabungan dari kompetisi Perserikatan dan Galatama. Bandung Raya memiliki julukan Maung Totol. Bandung Raya FC dan suporternya sering menampilkan karakter burung rajawali dalam atributnya termasuk saat tim PS Bandung Raya meraih trofi Liga Dunhil II.
 Bandung Raya membubarkan diri setelah Liga Indonesia 1996/97 selesai karena krisis keuangan. Pada tahun 2007, nama Bandung Raya kembali muncul di Divisi Tiga Zona Jawa Barat, di mana Bandung Raya gagal lolos ke tingkat Antarzona se-Jawa.
 Pada tahun 2012, Ari D. Sutedi, pemilik 65% saham klub Bandung Raya, mengakuisisi seluruh saham Pelita Jaya dan mengganti nama klub tersebut menjadi Pelita Bandung Raya. Pelita Bandung Raya bermain pada kompetisi Liga Super Indonesia musim 2012-2013, hingga klub tersebut dijual lagi menjadi Madura United di tahun 2016.
 ## Sejarah
@@ -25,7 +25,7 @@ Disarankan bahwa Bandung FC, didirikan pada 2010 untuk Liga Primer Indonesia yan
 Di Liga Indonesia, prestasi Bandung Raya cukup membanggakan. Pemain-pemain seperti Herry Kiswanto, Peri Sandria, Dejan Gluscevic dan Olinga Atangana bahu membahu membangun Bandung Raya. Pelatihnya saat itu adalah Henk Wullems dan manajernya, Tri Gustoro.
 Pada Liga Indonesia 1994/95, Bandung Raya berhasil lolos ke babak 8 besar. Langkahnya terhenti setelah pada putaran berikutnya di Grup A, Bandung Raya hanya menempati urutan ke-3. Urutan pertama, Bontang PKT, dan ke-2, Barito Putra lolos ke semifinal Liga Indonesia 1994/95. Striker Bandung Raya, Peri Sandria menjadi pencetak gol terbanyak, 34 gol dari 37 pertandingan.
 Prestasi tertinggi Bandung Raya diraih di musim berikutnya, Liga Indonesia 1995/96. Bandung Raya tampil sebagai juara setelah mengalahkan PSM Ujungpandang 2-0. Di musim ini, Dejan Gluscevic menjadi pencetak gol terbanyak dengan 30 gol dari 33 pertandingan.
-Pada Liga Indonesia 1996/97, Bandung Raya kembali mencapai Grand Final . Namun sayang, Bandung Raya tidak mampu mempertahankan gelarnya setelah dikalahkan Persebaya, 3-1. Partai final ini menjadi partai terakhir yang dilakoni Bandung Raya yang akhirnya bubar dan tidak mengikuti kompetisi musim berikutnya Liga Indonesia 1997/98. Nuralim, pemain belakang Bandung Raya, dinobatkan sebagai pemain terbaik Liga Indonesia 1996/97.
+Pada Liga Indonesia 1996/97, Bandung Raya kembali mencapai Grand Final. Namun sayang, Bandung Raya tidak mampu mempertahankan gelarnya setelah dikalahkan Persebaya, 3-1. Partai final ini menjadi partai terakhir yang dilakoni Bandung Raya yang akhirnya bubar dan tidak mengikuti kompetisi musim berikutnya Liga Indonesia 1997/98. Nuralim, pemain belakang Bandung Raya, dinobatkan sebagai pemain terbaik Liga Indonesia 1996/97.
 Di Tingkat Asia, Bandung Raya pernah mengikuti Piala Winners Asia (Asian Cup Winners Cup) mewakili Indonesia sebagai Juara Liga Indonesia 1995/96. Langkahnya dihentikan South China asal Hongkong pada putaran ke-2 dengan agregat 1-5 (1-1, 1-4).
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/PS_Bandung_Raya

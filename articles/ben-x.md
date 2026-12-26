@@ -2,7 +2,7 @@
 title: Ben X
 category: Film Belanda tahun 2007
 summary: Ben X adalah film dari Belgia pada tahun 2007 yang menceritakan tentang seorang anak laki-laki dengan sindrom autisme (diperankan oleh Greg Timmermans) bernama Ben yang melarikan diri ke dunia fantasi MMORPG ArchLord untuk menghindari penga
-tags: film belanda tahun 2007, film belgia tahun 2007
+tags: film belgia tahun 2007
 ---
 
 Ben X adalah film dari Belgia pada tahun 2007 yang menceritakan tentang seorang anak laki-laki dengan sindrom autisme (diperankan oleh Greg Timmermans) bernama Ben yang melarikan diri ke dunia fantasi MMORPG ArchLord untuk menghindari penganiayaan. Judul film ini merupakan referensi dari frasa Belanda " (ik) ben niks ", yang berarti " (I) am nothing "--" Aku bukan siapa-siapa ". Film ini memenangkan 3 penghargaan di Montreal World Film Festival yang ke-31 untuk penghargaan 'the Grand Prix des Amériques', 'the Prix du Public' untuk film yang paling populer, dan 'the Ecumenical Jury Prize' untuk eksplorasi nilai etik dan sosial dari film ini. Film ini diangkat dari novel Nothing was all he said karangan Nic Balthazar, yang juga menyutradarai film ini. Novel itu terinspirasi dari kisah nyata tentang seorang anak laki-laki dengan sindrom autisme yang bunuh diri karena penganiayaan yang dialaminya.

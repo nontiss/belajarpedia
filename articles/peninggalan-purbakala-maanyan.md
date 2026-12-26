@@ -29,7 +29,7 @@ Desa Negara, adalah tempat pemukiman bekas prajurit-prajurit Majapahit, terdiri 
 - Para ahli pembuat tembikar, kenong atau gamelan dan gelang untuk tarian wadian Bawo dan wadian Dadas. Khusus untuk gamelan mereka buat memakai lima nada, yaitu do, re, mi, sol dan la ialah nada-nada yang dipakai oleh orang Maanyan dalam musik.
 - Terdapat sebuah sumur kuno yang airnya berwarna merah, sebagai prasasti peristiwa perang Desember 1362.
 ## Candi Agung di Amuntai Tengah, Hulu Sungai Utara
-Di kota Amuntai, terdapat Candi Agung yaitu tempat pemujaan agama dan Tambak wasi , yaitu tempat pembakaran mayat para prajurit Majapahit korban perang Nansarunai ke-1 pada bulan April 1358.
+Di kota Amuntai, terdapat Candi Agung yaitu tempat pemujaan agama dan Tambak wasi, yaitu tempat pembakaran mayat para prajurit Majapahit korban perang Nansarunai ke-1 pada bulan April 1358.
 Berdasarkan uji sampel arang tahun 1996, candi dibangun kisaran tahun 242-226 SM(Kusmartono & Widianto, 1998:19-20)
 ## Banyu Hirang, Danau Panggang, Hulu Sungai Utara
 Bertempat di Banyu Hirang, diselatan Kecamatan Danau Panggang terdapat:

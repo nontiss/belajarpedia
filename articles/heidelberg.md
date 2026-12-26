@@ -1,22 +1,22 @@
 ---
 title: Heidelberg
 category: Heidelberg
-summary: Heidelberg adalah sebuah kota otonom ( Kreisfreie Stadt ) di Baden-Württemberg, Jerman, yang terletak di tepi sungai Neckar. Heidelberg terkenal dengan kastel, kota tua, dan universitas tua yang sangat terkenal di dunia.
-tags: heidelberg, kota di baden-württemberg
+summary: Heidelberg adalah sebuah kota otonom (Kreisfreie Stadt) di Baden-Württemberg, Jerman, yang terletak di tepi sungai Neckar. Heidelberg terkenal dengan kastel, kota tua, dan universitas tua yang sangat terkenal di dunia.
+tags: kota di baden-württemberg
 ---
 
-Heidelberg adalah sebuah kota otonom ( Kreisfreie Stadt ) di Baden-Württemberg, Jerman, yang terletak di tepi sungai Neckar. Heidelberg terkenal dengan kastel, kota tua, dan universitas tua yang sangat terkenal di dunia.
+Heidelberg adalah sebuah kota otonom (Kreisfreie Stadt) di Baden-Württemberg, Jerman, yang terletak di tepi sungai Neckar. Heidelberg terkenal dengan kastel, kota tua, dan universitas tua yang sangat terkenal di dunia.
 Sampai tahun 2008, lebih dari 145.000 penduduk tinggal di kota seluas 109 km2 (42 mil2) ini. Heidelberg adalah sebuah otoritas persatuan. Distrik Rhein-Neckar mengelilingi Heidelberg dan beribu kota di sini meskipun Heidelberg bukan bagian distrik tersebut.
 Heidelberg berada di Sungai Neckar, pada titik sungai itu meninggalkan lembah yang sempit dan terjal di Odenwald untuk mengalir ke lembah sungai Rhein, yang 20 km (12 mil) di barat daya Heidelberg akan bergabung dengan Rhein di Mannheim. Heidelberg adalah bagian kawasan padat yang dikenal sebagai Wilayah Rhein-Neckar Raya.
 ## Kebudayaan
 ## Bangunan-bangunan Penting
-Heidelberg adalah salah satu dari kota besar Jerman yang tidak hancur pada perang dunia ke-2. Bagian yang khusus dari kota ini adalah kota tua dari zaman Barok (Barocke Altstadt). Di kota tua terdapat jalan utama sepanjang 1,6 km. Jalan tersebut hanya dikhususkan untuk pejalan kaki ( Fußgängerzone ). Jalan khusus pejalan kaki di kota tua Heidelberg merupakan jalan khusus pejalan kaki yang terpanjang di Eropa. Di sepanjang jalan ini berdiri bangunan-bangunan penting.
+Heidelberg adalah salah satu dari kota besar Jerman yang tidak hancur pada perang dunia ke-2. Bagian yang khusus dari kota ini adalah kota tua dari zaman Barok (Barocke Altstadt). Di kota tua terdapat jalan utama sepanjang 1,6 km. Jalan tersebut hanya dikhususkan untuk pejalan kaki (Fußgängerzone). Jalan khusus pejalan kaki di kota tua Heidelberg merupakan jalan khusus pejalan kaki yang terpanjang di Eropa. Di sepanjang jalan ini berdiri bangunan-bangunan penting.
 ## Kastil (Schloss)
 Kastil Heidelberg atau biasa dikenal dengan Heidelberger Schloss adalah reruntuhan bangunan yang paling terkenal di Jerman. Bangunan ini semula adalah benteng yang terletak di tempat yang strategis sebagai sebuah benteng pertahanan. Benteng ini kemudian menjadi tempat tinggal / istana dari raja di Pfalz. Sejak kerusakan pada tahun 1689 dan 1693 oleh karena perang perebutan takhta dari para ahli waris kerajaan Pfalz, bangunan ini hanya sebagian saja yang direstorasi. Pada tahun 1764 salah satu bagian dari bangunan ini kembali rusak oleh karena kebakaran yang disebabkan oleh hantaman petir. Reruntuhan bangunan istana ini berdiri setinggi 80 meter pada tebing gunung yang mendominasi wajah kota Heidelberg.
 ## Jembatan Tua / Alte Brücke
 Nama resmi dari Jembatan Tua (terkenal dengan nama Alten Brücke) adalah Jembatan Karl-Theodor. Jembatan ini merupakan bangunan jembatan yang tertua di Jerman yang secara tertulis pertama kali disebutkan pada tahun 1248. Sebelum dibangun jembatan permanen, berulang kali dibangun jembatan kayu yang berulang kali rusak oleh karena es. Dalam bentuknya yang sekarang ini, jembatan permanen ini dibangun pada tahun 1788. Namun pada akhir dari perang dunia ke-2 dua pilar jembatan terkena bom. Pada tahun 1947 jembatan ini telah selesai diperbaiki.
 ## Bangunan-bangunan Gereja Yang Penting
-Gereja Roh Kudus atau terkenal dengan nama Heiliggeistkirche adalah gedung gereja yang paling terkenal di Heidelberg. Gereja ini terletak di pusat kota, tidak jauh dari Istana Heidelberg. Di dalam gereja ini pernah disimpan Bibliotheca Palatina , manuskrip yang sangat terkenal. Namun, selama peperangan 30 tahun kumpulan manuskrip tersebut dicuri dan diberikan kepada Paus sebagai hadiah.
+Gereja Roh Kudus atau terkenal dengan nama Heiliggeistkirche adalah gedung gereja yang paling terkenal di Heidelberg. Gereja ini terletak di pusat kota, tidak jauh dari Istana Heidelberg. Di dalam gereja ini pernah disimpan Bibliotheca Palatina, manuskrip yang sangat terkenal. Namun, selama peperangan 30 tahun kumpulan manuskrip tersebut dicuri dan diberikan kepada Paus sebagai hadiah.
 Gereja tertua dari kota Heidelberg adalah Gereja St. Petrus atau dikenal dengan nama Peterskirche. Usia gereja ini kira-kira 900 tahun. Pada masa akhir abad pertengahan, gereja ini berfungsi sebagai Kapel Universitas. Gereja ini berfungsi juga sebagai tempat beristirahatnya (kuburan) kira-kira 150 profesor dan para petinggi kerajaan.
 Tidak jauh dari Peterskirche berdiri Gereja Yesuit yang selesai dibangun pada 1749. Gereja ini merupakan saksi sejarah kontra reformasi di Heidelberg.
 Gereja-gereja yang berdiri seiring dengan pembangunan bagian barat kota (Weststadt) pada awal abad ke-20 adalah Gereja Kristus (Christuskirche) pada tahun 1904 yang merupakan gereja bagi umat Kristen Protestan, dan Gereja St. Bonifatius pada tahun 1903 yang merupakan gereja bagi umat Katolik.

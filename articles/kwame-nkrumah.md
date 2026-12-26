@@ -1,11 +1,11 @@
 ---
 title: Kwame Nkrumah
 category: Presiden Ghana
-summary: Kwame Nkrumah PC ( ) adalah seorang pejuang kemerdekaan, tokoh Pan-Afrikanis abad ke-20, pendiri, dan Presiden Ghana yang pertama.
-tags: presiden ghana, pemimpin perang dingin, 1000 artikel penting wikipedia, kwame, nkrumah
+summary: Kwame Nkrumah PC adalah seorang pejuang kemerdekaan, tokoh Pan-Afrikanis abad ke-20, pendiri, dan Presiden Ghana yang pertama.
+tags: pemimpin perang dingin, kwame, nkrumah
 ---
 
-Kwame Nkrumah PC ( ) adalah seorang pejuang kemerdekaan, tokoh Pan-Afrikanis abad ke-20, pendiri, dan Presiden Ghana yang pertama.
+Kwame Nkrumah PC adalah seorang pejuang kemerdekaan, tokoh Pan-Afrikanis abad ke-20, pendiri, dan Presiden Ghana yang pertama.
 ## Pejuang kemerdekaan
 Ayah Kwame Nkrumah ialah pandai emas. Sebagai guru, pada tahun 1935 melanjutkan pendidikan di Amerika Serikat. 4 tahun kemudian lulus dengan 2 gelar magister. Selama kuliah, lelaki berpaham sosialis ini sudah aktif dalam berbagai organisasi seperti Kongres Pan-Afrika.
 Saat kembali ke negaranya pada tahun 1937, ia diminta menjadi SekJen Konvensi Persatuan Pantai Emas (UGCC). Partai kaum cendekia ini bermisi memperjuangkan peralihan bertahap untuk mencapai pemerintahan sendiri dan memperoleh kemerdekaan.

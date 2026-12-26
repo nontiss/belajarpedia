@@ -2,10 +2,10 @@
 title: Geografi Indonesia
 category: Geografi Indonesia
 summary: Indonesia adalah negara kepulauan yang berlokasikan di Asia Tenggara, di antara Samudra Hindia dan Samudra Pasifik. Terletak di lokasi jalur perdagangan yang strategis, menghubungkan Asia Timur, Asia Selatan, dan Oseania.
-tags: geografi indonesia, geografi, indonesia
+tags: geografi, indonesia
 ---
 
-Indonesia adalah negara kepulauan yang berlokasikan di Asia Tenggara, di antara Samudra Hindia dan Samudra Pasifik. Terletak di lokasi jalur perdagangan yang strategis, menghubungkan Asia Timur, Asia Selatan, dan Oseania. Indonesia adalah negara kepulauan terbesar. Indonesia memiliki sekitar 17.504 pulau, sekitar 6.000 di antaranya tidak berpenghuni tetap . Indonesia terletak di sekitar garis khatulistiwa, sehingga iklim Indonesia cenderung tropis. Pulau terpadat penduduknya adalah pulau Jawa, di mana lebih dari setengah (65%) populasi Indonesia. Indonesia terdiri dari 5 pulau besar, yaitu: Jawa, Sumatra, Kalimantan, Sulawesi, dan Papua dan rangkaian pulau-pulau ini disebut sebagai kepulauan Nusantara atau kepulauan Indonesia.
+Indonesia adalah negara kepulauan yang berlokasikan di Asia Tenggara, di antara Samudra Hindia dan Samudra Pasifik. Terletak di lokasi jalur perdagangan yang strategis, menghubungkan Asia Timur, Asia Selatan, dan Oseania. Indonesia adalah negara kepulauan terbesar. Indonesia memiliki sekitar 17.504 pulau, sekitar 6.000 di antaranya tidak berpenghuni tetap. Indonesia terletak di sekitar garis khatulistiwa, sehingga iklim Indonesia cenderung tropis. Pulau terpadat penduduknya adalah pulau Jawa, di mana lebih dari setengah (65%) populasi Indonesia. Indonesia terdiri dari 5 pulau besar, yaitu: Jawa, Sumatra, Kalimantan, Sulawesi, dan Papua dan rangkaian pulau-pulau ini disebut sebagai kepulauan Nusantara atau kepulauan Indonesia.
 Indonesia memiliki lebih dari 400 gunung berapi, 130 di antaranya termasuk gunung berapi aktif. Sebagian dari gunung berapi terletak di dasar laut dan tidak terlihat dari permukaan laut. Indonesia merupakan tempat pertemuan dua rangkaian gunung berapi aktif (Cincin Api). Terdapat puluhan patahan aktif di wilayah Indonesia.
 ## Keadaan alam
 Sebagian ahli membagi Indonesia atas tiga wilayah geografis utama yakni:
@@ -17,7 +17,7 @@ Karena hal tersebut maka ahli biogeografi membagi Indonesia atas kehidupan flora
 - Daratan Indonesia Bagian Barat dengan flora dan fauna yang sama dengan benua Asia.
 - Daratan Indonesia Bagian Tengah (Wallacea) dengan flora dan fauna endemik/hanya terdapat pada daerah tersebut.
 - Daratan Indonesia Bagian Timur dengan flora dan fauna yang sama dengan benua Australia.
-Ketiga bagian daratan tersebut dipisahkan oleh garis maya/imajiner yang dikenal sebagai Garis Wallace-Weber , yaitu garis maya yang memisahkan Daratan Indonesia Barat dengan daerah Wallacea (Indonesia Tengah), dan Garis Lyedekker , yaitu garis maya yang memisahkan daerah Wallacea (Indonesia Tengah) dengan daerah IndonesiaTimur.
+Ketiga bagian daratan tersebut dipisahkan oleh garis maya/imajiner yang dikenal sebagai Garis Wallace-Weber, yaitu garis maya yang memisahkan Daratan Indonesia Barat dengan daerah Wallacea (Indonesia Tengah), dan Garis Lyedekker, yaitu garis maya yang memisahkan daerah Wallacea (Indonesia Tengah) dengan daerah IndonesiaTimur.
 Berdasarkan Garis-garis Besar Haluan Negara (GBHN) 1993, maka wilayah Indonesia dibagi menjadi 2 kawasan pembangunan:
 - Kawasan Barat Indonesia. Terdiri dari Jawa, Sumatra, dan Kalimantan.
 - Kawasan Timur Indonesia. Terdiri dari Sulawesi, Maluku, Papua, dan Nusa Tenggara (termasuk Bali dan dahulu termasuk Timor Timur {hingga 19 Oktober 1999}).

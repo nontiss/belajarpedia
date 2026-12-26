@@ -2,7 +2,7 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Berjuang Untuk Setia
 category: Buku pelajaran
 summary: Kini hari-hari yang dilalui Neza disekolah terasa ada yang hilang. Karena sekarang Neza dan Akbar tidak lagi satu sekolah. Sekarang tidak ada lagi orang yang dinanti Neza melewat di depan kelasnya.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Kini hari-hari yang dilalui Neza disekolah terasa ada yang hilang. Karena sekarang Neza dan Akbar tidak lagi satu sekolah. Sekarang tidak ada lagi orang yang dinanti Neza melewat di depan kelasnya.

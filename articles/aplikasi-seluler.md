@@ -1,13 +1,13 @@
 ---
 title: Aplikasi seluler
 category: Aplikasi seluler
-summary: Aplikasi seluler atau aplikasi ginerak ( atau ) adalah program komputer yang dirancang untuk berjalan pada peranti ginerak seperti ponsel/tablet atau jam tangan.
-tags: aplikasi seluler, perangkat lunak peranti bergerak, teknik antarmuka pengguna, aplikasi, seluler
+summary: Aplikasi seluler atau aplikasi ginerak (atau) adalah program komputer yang dirancang untuk berjalan pada peranti ginerak seperti ponsel/tablet atau jam tangan.
+tags: perangkat lunak peranti bergerak, teknik antarmuka pengguna, aplikasi, seluler
 ---
 
-Aplikasi seluler atau aplikasi ginerak ( atau ) adalah program komputer yang dirancang untuk berjalan pada peranti ginerak seperti ponsel/tablet atau jam tangan.
+Aplikasi seluler atau aplikasi ginerak (atau) adalah program komputer yang dirancang untuk berjalan pada peranti ginerak seperti ponsel/tablet atau jam tangan.
 Aplikasi ginerak sering kali dianggap sebagai kebalikan dari aplikasi mejantara yang berjalan di komputer mejantara, dan juga dengan aplikasi web yang berjalan di peramban web perangkat.
-Pada 2009, seorang kolumnis teknologi David Pogue mengatakan bahwa ponsel pintar terbaru dapat dijuluki sebagai " app phone " untuk membedakannya dari ponsel pintar yang kurang canggih sebelumnya. Istilah " app ", yang merupakan kependekan dari "aplikasi perangkat lunak", sejak itu menjadi sangat populer; pada 2010, istilah tersebut terdaftar sebagai " Word of the Year " oleh American Dialect Society .
+Pada 2009, seorang kolumnis teknologi David Pogue mengatakan bahwa ponsel pintar terbaru dapat dijuluki sebagai " app phone " untuk membedakannya dari ponsel pintar yang kurang canggih sebelumnya. Istilah " app ", yang merupakan kependekan dari "aplikasi perangkat lunak", sejak itu menjadi sangat populer; pada 2010, istilah tersebut terdaftar sebagai " Word of the Year " oleh American Dialect Society.
 ## Ikhtisar
 Kebanyakan peranti bergerak dijual bersamaan dengan berbagai aplikasi yang dibundel sebagai perangkat lunak pra-instal, seperti browser web, klien email, kalender, aplikasi pemetaan, dan aplikasi untuk membeli musik, atau aplikasi-aplikasi lainnya. Beberapa aplikasi pra-instal dapat dihapus dengan proses pencopotan biasa, sehingga memberikan lebih banyak ruang penyimpanan untuk yang lain. Meski sistem operasi tidak memungkinkan ini, beberapa perangkat dapat di- rooting untuk membuang aplikasi yang tidak diinginkan.
 Aplikasi yang tidak terinstal biasanya tersedia melalui platform distribusi yang disebut "toko aplikasi". Mereka mulai muncul pada 2008 dan biasanya dioperasikan oleh pemilik sistem operasi seluler, seperti Apple App Store, Google Play, Windows Phone Store, dan BlackBerry App World. Namun, ada juga toko-toko aplikasi independen, seperti Cydia, GetJar dan F-Droid. Beberapa aplikasi sifatnya gratis, sementara yang lain harus dibeli. Biasanya, mereka diunduh dari platform tersebut ke perangkat target, tetapi terkadang mereka dapat diunduh ke laptop atau komputer desktop. Untuk aplikasi berbayar, umumnya sebesar 20-30% untuk penyedia distribusi (seperti iTunes), dan sisanya masuk ke produsen aplikasi. Oleh karena itu, aplikasi yang sama dapat dikenakan biaya yang berbeda tergantung pada platform nya

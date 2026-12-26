@@ -2,7 +2,7 @@
 title: Teleskop radio
 category: Teleskop radio
 summary: Teleskop radio adalah bentuk antena radio directional digunakan dalam radio astronomi. Jenis antena yang sama juga digunakan dalam pelacakan dan pengumpulan data dari satelit dan pesawat antariksa.
-tags: teleskop radio, pencitraan astronomi, instrumen astronomi, teleskop, radio
+tags: pencitraan astronomi, instrumen astronomi, teleskop, radio
 ---
 
 Teleskop radio adalah bentuk antena radio directional digunakan dalam radio astronomi. Jenis antena yang sama juga digunakan dalam pelacakan dan pengumpulan data dari satelit dan pesawat antariksa. Dalam peran astronomi, mereka berbeda dari teleskop optik dalam bahwa mereka beroperasi di bagian frekuensi radio dari spektrum elektromagnetik di mana mereka dapat mendeteksi dan mengumpulkan data tentang sumber-sumber radio. Teleskop radio biasanya berbentuk antena parabola besar ("piring") digunakan secara tunggal atau dalam array. Observatorium radio istimewa terletak jauh dari pusat-pusat utama penduduk untuk menghindari interferensi elektromagnetik (EMI) dari radio, TV, radar, dan perangkat memancarkan EMI lainnya. Hal ini mirip dengan locating teleskop optik untuk menghindari polusi cahaya, dengan perbedaan adalah bahwa observatorium radio sering ditempatkan dalam lembah untuk lebih melindungi mereka dari EMI sebagai lawan untuk membersihkan puncak gunung udara untuk observatorium optik.

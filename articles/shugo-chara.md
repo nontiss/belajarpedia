@@ -2,7 +2,7 @@
 title: Shugo Chara!
 category: Seri anime tahun 2007
 summary: adalah shōjo manga karya duo mangaka wanita bernama Peach-Pit setelah Rozen Maiden, Zombie Loan, Dears, Prism Palette, dan Momo no Tane. Shugo Chara! masuk kedalam majalah komik Nakayoshi, juga hampir memasuki buku pertama di Indonesia.
-tags: seri anime tahun 2007, seri anime tahun 2008, seri anime tahun 2009, shugo, chara
+tags: seri anime tahun 2008, seri anime tahun 2009, shugo, chara
 ---
 
 adalah shōjo manga karya duo mangaka wanita bernama Peach-Pit setelah Rozen Maiden, Zombie Loan, Dears, Prism Palette, dan Momo no Tane. Shugo Chara! masuk kedalam majalah komik Nakayoshi, juga hampir memasuki buku pertama di Indonesia. Shugo Chara! juga telah dibuat animenya, dan akan diudarakan di Jepang pada tanggal 6 Oktober 2007. (semua karya Peach-Pit telah dibuatkan animenya) dengan opening Kokoro no Tamago oleh grup baru, Buono! dan endingnya yang juga dibawakan oleh Buono! yang berjudul Hontou no Jibun. Anime Shugo Chara ditangangi oleh Kenji Yasuda, sementara character design-nya ditangani oleh Fumihide Sai yang juga telah menangani design dari One Piece: Omatsuri Danshaku to Himitsu no Shima, movie keenam One Piece.
@@ -26,8 +26,8 @@ SHUGO CHARA ENCORE:
 Semua Charakter Shugo Chara di pasang pasangkan. Di sini penuh dengan keromantisan. Kira kira antara Tadase dan Ikuto mana yang Amu pilih?
 ## Permainan video
 Sudah ada tiga game Shugo Chara yang dirilis oleh Konami untuk Nintendo DS yaitu:
-- , yang dirilis pada tanggal 13 Maret 2008.
-- , yang dirilis pada tanggal 6 November 2008.
-- , yang dirilis pada tanggal 6 Agustus 2009.
+-, yang dirilis pada tanggal 13 Maret 2008.
+-, yang dirilis pada tanggal 6 November 2008.
+-, yang dirilis pada tanggal 6 Agustus 2009.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Shugo_Chara!

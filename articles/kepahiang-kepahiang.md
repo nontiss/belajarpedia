@@ -2,7 +2,7 @@
 title: Kepahiang, Kepahiang
 category: Ibu kota kabupaten di Bengkulu
 summary: Kepahiang adalah ibu kota Kabupaten Kepahiang yang sekaligus menjadi pusat pemerintahan dari Kabupaten Kepahiang. Kepahiang juga merupakan sebuah wilayah kecamatan yang berada di Kabupaten Kepahiang, Provinsi Bengkulu, Indonesia.
-tags: ibu kota kabupaten di bengkulu, artikel proyek ensiklopedia kecamatan, kepahiang
+tags: artikel proyek ensiklopedia kecamatan, kepahiang
 ---
 
 Kepahiang adalah ibu kota Kabupaten Kepahiang yang sekaligus menjadi pusat pemerintahan dari Kabupaten Kepahiang. Kepahiang juga merupakan sebuah wilayah kecamatan yang berada di Kabupaten Kepahiang, Provinsi Bengkulu, Indonesia. Ibu kota kecamatan berada di Kelurahan Pasar Ujung. Kecamatan ini merupakan pusat pemerintahan sekaligus pusat perekonomian dan transportasi Kabupaten Kepahiang.
@@ -12,7 +12,7 @@ Antara 18 Agustus 1945 hingga 1948, kecamatan ini merupakan ibu kota Kabupaten R
 Sejak kepindahan ibu kota ke Curup, status Kepahiang hanyalah kecamatan saja. Kecamatan ini memiliki satu perwakilan kecamatan yang tugasnya memperpanjang jangkauan pelayanan administrasi, khususnya kepada masyarakat di wilayah yang sekarang menjadi Kecamatan Bermani Ilir dan Muara Kemumu. Perwakilan kecamatan tersebut berkedudukan di Keban Agung. Kepahiang kembali menjadi ibu kota kabupaten menyusul disahkannya Undang-Undang Nomor 39 Tahun 2003 tentang Pembentukan Kabupaten Lebong dan Kabupaten Kepahiang di Propinsi Bengkulu pada 7 Januari 2004. Wilayahnya yang meliputi seluruh Kabupaten Kepahiang yang sekarang kemudian dibagi-bagi menjadi banyak kecamatan dengan luas yang lebih sempit, guna memperlancar pelayanan administrasi dan birokrasi. Peraturan Daerah Kabupaten Kepahiang Nomor 11 Tahun 2005 Tentang Pembentukan Kecamatan Seberang Musi, Kecamatan Kabawetan, Kecamatan Muara Kemumu, dan Kecamatan Merigi misalnya, membagi Kecamatan Kepahiang menjadi Kepahiang sebagai kecamatan induk serta Seberang Musi, Kabawetan, Muara Kemumu, dan Merigi sebagai kecamatan pemekaran.
 ## Kondisi wilayah
 ## Geografi
-Kepahiang berada di suatu hamparan dengan ketinggian sedang dan suhu udara yang tidak terlalu tinggi. Kecamatan ini dilalui oleh Sungai Musi, dan merupakan bagian dari Luak Ulu Musi . Kecamatan Kepahiang merupakan daerah terkurung daratan dan berada jauh dari pesisir.
+Kepahiang berada di suatu hamparan dengan ketinggian sedang dan suhu udara yang tidak terlalu tinggi. Kecamatan ini dilalui oleh Sungai Musi, dan merupakan bagian dari Luak Ulu Musi. Kecamatan Kepahiang merupakan daerah terkurung daratan dan berada jauh dari pesisir.
 ## Batas-batas
 Kecamatan ini memiliki batas-batas administratif sebagai berikut.
 - Sebelah utara berbatasan dengan Kecamatan Kabawetan dan Ujan Mas, Kepahiang

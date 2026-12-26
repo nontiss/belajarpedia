@@ -1,11 +1,11 @@
 ---
 title: Saifullah Yusuf
 category: Wartawan Indonesia
-summary: Saifullah Yusuf ( ), lebih dikenal dengan nama panggilannya Gus Ipul , adalah seorang politikus Indonesia yang menjabat sebagai Menteri Sosial sejak 11 September 2024 menggantikan Tri Rismaharini.
-tags: wartawan indonesia, alumni universitas nasional, tokoh jawa, saifullah, yusuf
+summary: Saifullah Yusuf, lebih dikenal dengan nama panggilannya Gus Ipul, adalah seorang politikus Indonesia yang menjabat sebagai Menteri Sosial sejak 11 September 2024 menggantikan Tri Rismaharini.
+tags: alumni universitas nasional, tokoh jawa, saifullah, yusuf
 ---
 
-Saifullah Yusuf ( ), lebih dikenal dengan nama panggilannya Gus Ipul , adalah seorang politikus Indonesia yang menjabat sebagai Menteri Sosial sejak 11 September 2024 menggantikan Tri Rismaharini. Ia sebelumnya menjabat sebagai Wali Kota Pasuruan pada 26 Februari 2021 sampai 11 September 2024 hingga dilantik menjadi Menteri Sosial. Ia juga pernah menjabat sebagai Wakil Gubernur Jawa Timur 2 periode, dari tahun 2009 hingga 2019. Saifullah Yusuf juga pernah menjabat sebagai Menteri Pembangunan Daerah Tertinggal Indonesia pada 21 Oktober 2004 hingga 9 Mei 2007. Ia juga menjabat sebagai Sekretaris Jenderal Pengurus Besar Nahdlatul Ulama masa khidmat 2022-2027.
+Saifullah Yusuf, lebih dikenal dengan nama panggilannya Gus Ipul, adalah seorang politikus Indonesia yang menjabat sebagai Menteri Sosial sejak 11 September 2024 menggantikan Tri Rismaharini. Ia sebelumnya menjabat sebagai Wali Kota Pasuruan pada 26 Februari 2021 sampai 11 September 2024 hingga dilantik menjadi Menteri Sosial. Ia juga pernah menjabat sebagai Wakil Gubernur Jawa Timur 2 periode, dari tahun 2009 hingga 2019. Saifullah Yusuf juga pernah menjabat sebagai Menteri Pembangunan Daerah Tertinggal Indonesia pada 21 Oktober 2004 hingga 9 Mei 2007. Ia juga menjabat sebagai Sekretaris Jenderal Pengurus Besar Nahdlatul Ulama masa khidmat 2022-2027.
 ## Pendidikan
 Ia melanjutkan pendidikan sarjana di Fakultas Ilmu Sosial dan Politik, Universitas Nasional, Jakarta tahun 1985. Tahun 1990 hingga 1992 ia dipercaya menjadi Ketua Umum Himpunan Mahasiswa Islam (HMI) Cabang Jakarta. Pada tahun yang sama, ia dipercaya menjadi Ketua Pimpinan Pusat Ikatan Pelajar Nahdlatul Ulama (IPNU) periode 1990-1995. Ia melanjutkan kariernya di Gerakan Pemuda Ansor.
 ## Karier politik

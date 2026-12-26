@@ -1,11 +1,11 @@
 ---
 title: Air Terjun Seweru
 category: Kabupaten Madiun
-summary: Air Terjun Seweru-Indonesia , merupakan pariwisata di Indonesia air terjun yang terletak di dusun Seweru desa Kare di wilayah perkebunan kopi Kandangan.
-tags: kabupaten madiun, tempat wisata di jawa timur, air terjun di jawa timur, terjun, seweru
+summary: Air Terjun Seweru-Indonesia, merupakan pariwisata di Indonesia air terjun yang terletak di dusun Seweru desa Kare di wilayah perkebunan kopi Kandangan.
+tags: tempat wisata di jawa timur, air terjun di jawa timur, terjun, seweru
 ---
 
-Air Terjun Seweru-Indonesia , merupakan pariwisata di Indonesia air terjun yang terletak di dusun Seweru desa Kare di wilayah perkebunan kopi Kandangan. Lokasinya berjarak 15 km ke timur dari kota Madiun dengan luas objek wisata 6 Hektar dilereng Gunung Wilis.
+Air Terjun Seweru-Indonesia, merupakan pariwisata di Indonesia air terjun yang terletak di dusun Seweru desa Kare di wilayah perkebunan kopi Kandangan. Lokasinya berjarak 15 km ke timur dari kota Madiun dengan luas objek wisata 6 Hektar dilereng Gunung Wilis.
 ## Sejarah
 Air terjun Seweru ditemukan 25 tahun yang lalu oleh warga setempat, Abi Ismani, secara tidak sengaja, namun seakan-akan Seweru hilang ditelan kemegahan Gunung Wilis karena medannya cukup sulit. Tapi, sebenarnya ada kisah unik tentang Air Terjun Seweru, yaitu legenda Mbah Malem yang dianiaya dan dibuang di daerah tersebut. Legenda Mbah Malem sudah diketahui secara turun-temurun sejak satu abad lalu, tetapi warga tak menyangka kalau ada air terjun yang terbentuk di tempat itu.
 Menurut ceritanya, air terjun Seweru memiliki ketinggian sekitar 30 meter. Hal itu membuatnya bisa dilihat dari kejauhan. Di sana juga terdapat dua air terjun dengan tinggi yang sama, deras nyaris sama dan saling berhadap-hadapan. Itulah yang membuat air terjun dengan nama lain Kedung Malem ini dinilai unik.

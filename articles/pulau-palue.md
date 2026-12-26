@@ -2,7 +2,7 @@
 title: Pulau Palue
 category: Pulau di Indonesia
 summary: Pulau Palue adalah sebuah pulau vulkanik berukuran kecil yang terletak dalam wilayah Kabupaten Sikka, Provinsi Nusa Tenggara Timur, Indonesia. Wilayah Pulau Palue pernah dihuni oleh suku Naru sebelum akhirnya ditinggalkan.
-tags: pulau di indonesia, pulau di nusa tenggara timur, kabupaten sikka, pulau, palue
+tags: pulau di nusa tenggara timur, kabupaten sikka, pulau, palue
 ---
 
 Pulau Palue adalah sebuah pulau vulkanik berukuran kecil yang terletak dalam wilayah Kabupaten Sikka, Provinsi Nusa Tenggara Timur, Indonesia. Wilayah Pulau Palue pernah dihuni oleh suku Naru sebelum akhirnya ditinggalkan.

@@ -2,7 +2,7 @@
 title: Bambu runcing
 category: Bambu runcing
 summary: Bambu runcing atau prìng lancìp (yang secara harfiah berarti "Bambu Berduri") adalah tombak tradisional yang terbuat dari bambu yang diasah.
-tags: bambu runcing, senjata tajam, senjata dari indonesia, bambu, runcing
+tags: senjata tajam, senjata dari indonesia, bambu, runcing
 ---
 
 Bambu runcing atau prìng lancìp (yang secara harfiah berarti "Bambu Berduri") adalah tombak tradisional yang terbuat dari bambu yang diasah.

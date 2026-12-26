@@ -2,7 +2,7 @@
 title: Kabinet Hatta I
 category: Kabinet Indonesia
 summary: Kabinet Hatta Pertama atau Kabinet Hatta I adalah kabinet ketujuh yang dibentuk di Indonesia.
-tags: kabinet indonesia, pendirian tahun 1948 di indonesia, pembubaran tahun 1949, kabinet, hatta
+tags: pendirian tahun 1948 di indonesia, pembubaran tahun 1949, kabinet, hatta
 ---
 
 Kabinet Hatta Pertama atau Kabinet Hatta I adalah kabinet ketujuh yang dibentuk di Indonesia. Kabinet ini dibentuk oleh Wakil Presiden Mohammad Hatta, atas perintah Presiden Soekarno pada tanggal 23 Januari 1948, hari yang sama saat kabinet sebelumnya dinyatakan bubar. Kabinet ini bertugas pada periode 29 Januari 1948 sampai 4 Agustus 1949. Menyusul agresi militer Belanda kedua, ketika ibu kota republik Yogyakarta direbut dan sebagian besar anggota kabinet ditangkap. Meskipun begitu, kabinet tidak secara resmi dibubarkan. Setelah kepemimpinan politik kembali berlaku efektif 13 Juli 1949, kabinet melanjutkan mandatnya hingga dirombak pada 4 Agustus.

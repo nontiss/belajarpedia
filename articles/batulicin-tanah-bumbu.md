@@ -1,11 +1,11 @@
 ---
 title: Batulicin, Tanah Bumbu
 category: Ibu kota kabupaten di Kalimantan Selatan
-summary: Batulicin (disingkat: BTL ) adalah ibu kota Kabupaten Tanah Bumbu yang sekaligus menjadi pusat pemerintahan dan perekonomian dari Kabupaten Tanah Bumbu.
-tags: ibu kota kabupaten di kalimantan selatan, batulicin, tanah, bumbu
+summary: Batulicin (disingkat: BTL) adalah ibu kota Kabupaten Tanah Bumbu yang sekaligus menjadi pusat pemerintahan dan perekonomian dari Kabupaten Tanah Bumbu.
+tags: batulicin, tanah, bumbu
 ---
 
-Batulicin (disingkat: BTL ) adalah ibu kota Kabupaten Tanah Bumbu yang sekaligus menjadi pusat pemerintahan dan perekonomian dari Kabupaten Tanah Bumbu. Batulicin juga merupakan sebuah wilayah kecamatan yang terletak di Tanah Bumbu, Provinsi Kalimantan Selatan, Indonesia. Kota Batulicin terletak di tepi sungai Batulicin dan berjarak 265 km di sebelah timur Kota Banjarmasin, kota terbesar provinsi Kalimantan Selatan.
+Batulicin (disingkat: BTL) adalah ibu kota Kabupaten Tanah Bumbu yang sekaligus menjadi pusat pemerintahan dan perekonomian dari Kabupaten Tanah Bumbu. Batulicin juga merupakan sebuah wilayah kecamatan yang terletak di Tanah Bumbu, Provinsi Kalimantan Selatan, Indonesia. Kota Batulicin terletak di tepi sungai Batulicin dan berjarak 265 km di sebelah timur Kota Banjarmasin, kota terbesar provinsi Kalimantan Selatan.
 Batulicin merupakan salah satu jalur penting dalam proses pengiriman batu bara dari Kalimantan Selatan ke berbagai penjuru tanah air dan juga negara-negara internasional. Batulicin terletak di tepi Selat Laut yang menghubungkan antara Laut Jawa dengan Selat Makassar. Meski Batulicin dulunya merupakan ibu kota kecamatan, tetapi pusat kegiatan pemerintahannya berada di Desa Simpang Empat. Setelah terjadi pemekaran Kabupaten, menjadi Kabupaten Tanah Bumbu, pusat pemerintahan kabupaten berada di Simpang Empat yang kemudian ditingkatkan dari status desa menjadi kecamatan. Batulicin sebetulnya tidak pernah menjadi ibu kota resmi Kabupaten Tanah Bumbu. Beberapa tahun setelah pemekaran, pusat pemerintahan kabupaten dipindahkan ke Kelurahan Gunung Tinggi yang sebelumnya berstatus desa yakni Desa Pondok Butun yang termasuk dalam wilayah Kecamatan Batulicin. Perihal pemberian nama Gunung Tinggi ini dilakukan oleh Mantan Bupati Tanah Bumbu, dr. HM Zairullah Azhar.
 ## Batas wilayah
 Batas wilayah Kecamatan Batulicin adalah sebagai berikut:
@@ -18,9 +18,9 @@ Kecamatan Batulicin memiliki 7 PAUD, 4 TK, 13 SD/Sederajat, 7 SMP/Sederajat, dan
 ## Kesehatan
 Kecamatan Batulicin memiliki 2 poliklinik, 1 puskesmas dan 3 apotek. Pada 2022 tercata 11 orang menderita penyakit gizi buruk.
 ## Kehidupan sosial masyarakat
-Kecamatan Batulicin memiliki 53 tempat pembuangan sampah sementara berkapasitas 1m 3 dan 12 tempat pembuangan sampah sementara berkapasitas 6m 3 .
+Kecamatan Batulicin memiliki 53 tempat pembuangan sampah sementara berkapasitas 1m 3 dan 12 tempat pembuangan sampah sementara berkapasitas 6m 3.
 Bencana yang terjadi di kecamatan Batulicin pada 2022 adalah Banjir yang menerjang desa Maju Bersama, Maju Makmur dan Sukamaju. Ketiga desa tersebut sudah dilengkapi dengan Sistem Peringatan Dini Bencana Alam, sehingga bencana banjir tidak menimbulkan korban jiwa.
-Sebanyak 3.197 warga kecamatan Batulicin adalah pelanggan PDAM dengan air minum yang disalurkan oleh PDAM Kusan Hilir sebanyak 391.797 m 3 dan didominasi oleh pelanggan tipe RT-A 2 .
+Sebanyak 3.197 warga kecamatan Batulicin adalah pelanggan PDAM dengan air minum yang disalurkan oleh PDAM Kusan Hilir sebanyak 391.797 m 3 dan didominasi oleh pelanggan tipe RT-A 2.
 ## Perekonomian
 Di Kecamatan Batulicin terdapat 3 kelompok pertokoan, 2 pasar dengan bangunan permanen, 2 pasar dengan bangunan semi permanen dan 4 pasar tanpa bangunan permanen dengan total 53 lapak dan 61 petak los. Jenis pasar yang terdapat di Kecamatan Batu Licin adalah 5 pasar desa dan 1 pasar pemerintah serta 4 pasar modern. Jumlah sarana perdagangan yang ada di Kecamatan Batulicin adalah 205 warung kelontong dan 4 minimarket.
 Adapun lembaga keuangan yang terdapat di kecamatan ini adalah 3 unit bank pemerintah dan 3 Koperasi Simpan Pinjam.

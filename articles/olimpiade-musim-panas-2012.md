@@ -1,11 +1,11 @@
 ---
 title: Olimpiade Musim Panas 2012
 category: Olimpiade Musim Panas 2012
-summary: Olimpiade Musim Panas 2012 , secara resmi bernama Games of the XXX Olympiad atau Olimpiade London 2012 , dilaksanakan di London, Inggris, Britania Raya mulai tanggal 27 Juli sampai 12 Agustus 2012.
-tags: olimpiade musim panas 2012, olimpiade musim panas menurut tahun, olimpiade musim panas abad ke-21, olimpiade, musim
+summary: Olimpiade Musim Panas 2012, secara resmi bernama Games of the XXX Olympiad atau Olimpiade London 2012, dilaksanakan di London, Inggris, Britania Raya mulai tanggal 27 Juli sampai 12 Agustus 2012.
+tags: olimpiade musim panas menurut tahun, olimpiade musim panas abad ke-21, olimpiade, musim
 ---
 
-Olimpiade Musim Panas 2012 , secara resmi bernama Games of the XXX Olympiad atau Olimpiade London 2012 , dilaksanakan di London, Inggris, Britania Raya mulai tanggal 27 Juli sampai 12 Agustus 2012. London akan menjadi kota pertama yang secara resmi mengadakan Olimpiade modern sebanyak tiga kali, setelah tahun 1908 dan 1948.
+Olimpiade Musim Panas 2012, secara resmi bernama Games of the XXX Olympiad atau Olimpiade London 2012, dilaksanakan di London, Inggris, Britania Raya mulai tanggal 27 Juli sampai 12 Agustus 2012. London akan menjadi kota pertama yang secara resmi mengadakan Olimpiade modern sebanyak tiga kali, setelah tahun 1908 dan 1948.
 London terpilih sebagai kota penyelenggara pada tanggal 6 Juli 2005 pada Pertemuan IOC ke-117 di Singapura, mengalahkan Moskow, New York City, Madrid, dan Paris setelah empat putaran pemungutan suara. Pemilihan London ini dipimpin oleh mantan juara Olimpiade Sebastian Coe.
 Olimpiade ini mendorong dilaksanakannya pembangunan ulang beberapa daerah di London tempat diadakannya pertandingan dengan tema keberlanjutan lingkungan. Meski pertimbangan anggaran menuai sejumlah kritik, Olimpiade ini akan memanfaatkan gelanggang olahraga yang sudah dibangun sebelum undian, termasuk Wembley Stadium, Wembley Arena, Wimbledon All England Club, Lord's Cricket Ground, The O2 Arena, Earls Court Exhibition Centre, Weymouth and Portland National Sailing Academy, dan Excel Centre.
 Selama Olimpiade berlangsung, Michael Phelps berhasil mencatatkan diri sebagai atlet Olimpiade yang paling sukses sepanjang masa dengan meraih medali emas kesembilan belasnya. Britania Raya juga tercatat meraih penghitungan tertinggi atas perolehan medali emas sejak tahun 1908. Arab Saudi, Qatar dan Brunei menyertakan atlet wanita dalam kontingen mereka untuk pertama kalinya, dan cabang tinju perempuan juga disertakan dalam olahraga Olimpiade.

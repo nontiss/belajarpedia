@@ -2,7 +2,7 @@
 title: Paus Sisinius
 category: Pemimpin agama Katolik
 summary: Paus Sisinius (meninggal pada 4 Februari 708) adalah Uskup Roma yang menjabat mulai tanggal 15 Januari 708 hingga tutup usia pada tanggal 4 Februari 708.
-tags: pemimpin agama katolik, kematian 708, paus, sisinius
+tags: kematian 708, paus, sisinius
 ---
 
 Paus Sisinius (meninggal pada 4 Februari 708) adalah Uskup Roma yang menjabat mulai tanggal 15 Januari 708 hingga tutup usia pada tanggal 4 Februari 708. Masa kepemimpinannya berlangsung selama dua puluh hari dan tergolong sebagai salah satu periode pontifikat terpendek dalam sejarah Gereja Katolik. Selain fakta bahwa ia adalah orang Suriah dan ayahnya bernama Yohanes, sedikit sekali informasi lain mengenai masa muda dan awal kariernya yang dapat diketahui. Saat terpilih menjadi paus, Sisnius menderita sakit pirai berat yang melemahkan fisiknya. Dalam rentang waktu dua puluh hari masa jabatannya, Sisinius sempat menahbiskan uskup untuk Korsika dan memerintahkan pemugaran tembok pemagar kota Roma, markas besar lembaga kepausan. Sesudah tutup usia, jenazahnya dikebumikan di Basilika Santo Petrus Lama. Ia digantikan oleh Paus Konstantinus.

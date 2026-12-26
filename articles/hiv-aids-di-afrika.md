@@ -2,7 +2,7 @@
 title: HIV/AIDS di Afrika
 category: HIV/AIDS di Afrika
 summary: HIV/AIDS di Afrika adalah epidemik virus HIV/AIDS yang meluas di negara-negara yang berada di benua Afrika yang penyebarannya bervariasi satu sama lainnya.
-tags: hiv/aids di afrika, bencana kesehatan di afrika, pembangunan di afrika, afrika
+tags: bencana kesehatan di afrika, pembangunan di afrika, afrika
 ---
 
 HIV/AIDS di Afrika adalah epidemik virus HIV/AIDS yang meluas di negara-negara yang berada di benua Afrika yang penyebarannya bervariasi satu sama lainnya.

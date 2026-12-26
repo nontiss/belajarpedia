@@ -1,11 +1,11 @@
 ---
 title: Nelson Piquet Jr.
 category: Keluarga Piquet
-summary: Nelson Ângelo Tamsma Piquet Souto Maior (alias Nelson Piquet Junior atau Nelsinho Piquet , , tetapi ia merupakan warga negara Brazil) adalah seorang pembalap mobil profesional dari Brasil yang saat ini turun di ajang NASCAR.
-tags: keluarga piquet, pembalap formula satu brasil, pembalap f1 tim renault, nelson, piquet
+summary: Nelson Ângelo Tamsma Piquet Souto Maior (alias Nelson Piquet Junior atau Nelsinho Piquet, tetapi ia merupakan warga negara Brazil) adalah seorang pembalap mobil profesional dari Brasil yang saat ini turun di ajang NASCAR.
+tags: pembalap formula satu brasil, pembalap f1 tim renault, nelson, piquet
 ---
 
-Nelson Ângelo Tamsma Piquet Souto Maior (alias Nelson Piquet Junior atau Nelsinho Piquet , , tetapi ia merupakan warga negara Brazil) adalah seorang pembalap mobil profesional dari Brasil yang saat ini turun di ajang NASCAR.
+Nelson Ângelo Tamsma Piquet Souto Maior (alias Nelson Piquet Junior atau Nelsinho Piquet, tetapi ia merupakan warga negara Brazil) adalah seorang pembalap mobil profesional dari Brasil yang saat ini turun di ajang NASCAR.
 ## Profil
 Nelson Piquet Junior merupakan putra dari Nelson Piquet yang berkewarganegaraan Brasil dengan istrinya Sylvia Tamsma yang berkewarganegaraan Belanda. Sejak lahir sampai berumur delapan tahun, Nelsinho tinggal di Monaco, dan kemudian pindah ke Brazil bersama ayahnya. Nelsinho mempunyai dua kakak perempuan bernama Kelly dan Julia, yang menjadi warga negara Belanda, serta empat adik laki-laki, Geraldo, Laszlo, Pedro, dan Marco yang kesemuanya merupakan warga negara Brazil. Memasuki usia sekolah, Nelsinho pindah ke Brasilia dari kota sebelumnya, Sao Paulo, dan ia kemudian bersekolah di American School of Brasilia sampai usia 16 tahun, di mana akhirnya kemudian Nelsinho memutuskan untuk menjadi pembalap professional.
 ## Pra-Formula 1

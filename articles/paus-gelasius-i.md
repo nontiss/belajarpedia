@@ -2,7 +2,7 @@
 title: Paus Gelasius I
 category: Pemimpin agama Katolik
 summary: Paus Gelasius I adalah uskup Roma dari tanggal 1 Maret 492 hingga kematiannya pada tanggal 21 November 496.
-tags: pemimpin agama katolik, kematian 496, kabilia, gelasius
+tags: kematian 496, kabilia, gelasius
 ---
 
 Paus Gelasius I adalah uskup Roma dari tanggal 1 Maret 492 hingga kematiannya pada tanggal 21 November 496. Gelasius adalah seorang penulis produktif yang gaya penulisannya menempatkannya di titik peralihan antara Akhir Zaman Kuno dan Awal Abad Pertengahan. Beberapa cendekiawan berpendapat bahwa pendahulunya Feliks III mungkin telah mempekerjakannya untuk menyusun dokumen kepausan, meskipun hal ini belum pasti.
@@ -12,14 +12,14 @@ Gelasius lahir sekitar tahun 410 di wilayah Afrika Utara, yang pada masa itu mer
 Gelasius mulai dikenal dalam hierarki Gereja ketika ia diangkat sebagai sekretaris Paus Simplisius (468–483) dan kemudian melanjutkan pelayanan di bawah Paus Feliks III (483–492). Dalam kapasitas ini, ia memainkan peran penting dalam urusan administrasi Gereja dan penyusunan dokumen teologis.
 ## Kepausan
 ## Masalah Skisma Akasia
-Ketika Gelasius menjadi Paus pada tahun 492, Gereja menghadapi tantangan besar akibat Skisma Akasia ( Acacian Schism ). Konflik ini terjadi karena perbedaan doktrin antara Gereja Barat yang berpusat di Roma dan Gereja Timur yang berpusat di Konstantinopel. Patriark Akasia dari Konstantinopel telah mendukung doktrin Monofisitisme, yang mengajarkan bahwa Kristus hanya memiliki satu kodrat ilahi. Paus Gelasius menegaskan ajaran Konsili Kalsedon (451) bahwa Kristus memiliki dua kodrat, yaitu ilahi dan manusia, yang bersatu tanpa bercampur.
+Ketika Gelasius menjadi Paus pada tahun 492, Gereja menghadapi tantangan besar akibat Skisma Akasia (Acacian Schism). Konflik ini terjadi karena perbedaan doktrin antara Gereja Barat yang berpusat di Roma dan Gereja Timur yang berpusat di Konstantinopel. Patriark Akasia dari Konstantinopel telah mendukung doktrin Monofisitisme, yang mengajarkan bahwa Kristus hanya memiliki satu kodrat ilahi. Paus Gelasius menegaskan ajaran Konsili Kalsedon (451) bahwa Kristus memiliki dua kodrat, yaitu ilahi dan manusia, yang bersatu tanpa bercampur.
 Gelasius mengutuk Patriark Akasia dan mendukung ekskomunikasi terhadapnya, suatu langkah yang mempertegas otoritas paus sebagai pemimpin tertinggi Gereja. Meski konflik ini tidak terselesaikan selama masa kepausannya, usaha Gelasius memperlihatkan keberanian dan ketegasan dalam mempertahankan kebenaran iman.
 ## Doktrin Dua Kuasa
-Salah satu warisan terpenting dari Gelasius adalah doktrinnya tentang Dua Kuasa ( Duo Sunt ), yang ia jabarkan dalam surat kepada Kaisar Anastasius I pada tahun 494. Dalam doktrin ini, Gelasius menyatakan bahwa dunia ini diatur oleh dua kuasa utama, yakni kuasa rohani ( auctoritas sacrata pontificum ) yang dimiliki oleh Gereja dan kuasa duniawi ( regalis potestas ) yang dimiliki oleh para penguasa sekuler.
+Salah satu warisan terpenting dari Gelasius adalah doktrinnya tentang Dua Kuasa (Duo Sunt), yang ia jabarkan dalam surat kepada Kaisar Anastasius I pada tahun 494. Dalam doktrin ini, Gelasius menyatakan bahwa dunia ini diatur oleh dua kuasa utama, yakni kuasa rohani (auctoritas sacrata pontificum) yang dimiliki oleh Gereja dan kuasa duniawi (regalis potestas) yang dimiliki oleh para penguasa sekuler.
 Menurut Gelasius, kuasa rohani lebih tinggi daripada kuasa duniawi karena menyangkut keselamatan jiwa manusia. Doktrin ini menjadi dasar bagi hubungan antara Gereja dan negara di dunia Kristen Barat selama berabad-abad berikutnya.
 ## Liturgi dan Kanonisasi Kitab Suci
-Gelasius juga berperan penting dalam pembentukan liturgi Gereja. Ia menyusun Sacramentarium Gelasianum , sebuah kumpulan doa dan tata liturgi yang menjadi dasar bagi perkembangan liturgi Romawi. Selain itu, ia mengesahkan kanon Kitab Suci yang sebelumnya telah ditetapkan oleh para pendahulunya, memastikan bahwa tulisan-tulisan yang diterima dalam Gereja benar-benar merupakan firman Allah.
-Gelasius dikenal karena menentang pengaruh paganisme yang masih bertahan di Kekaisaran Romawi. Ia mengganti perayaan pagan Lupercalia dengan pesta Hari Santo Valentinus , memperlihatkan usahanya untuk mengkristenkan budaya Romawi.
+Gelasius juga berperan penting dalam pembentukan liturgi Gereja. Ia menyusun Sacramentarium Gelasianum, sebuah kumpulan doa dan tata liturgi yang menjadi dasar bagi perkembangan liturgi Romawi. Selain itu, ia mengesahkan kanon Kitab Suci yang sebelumnya telah ditetapkan oleh para pendahulunya, memastikan bahwa tulisan-tulisan yang diterima dalam Gereja benar-benar merupakan firman Allah.
+Gelasius dikenal karena menentang pengaruh paganisme yang masih bertahan di Kekaisaran Romawi. Ia mengganti perayaan pagan Lupercalia dengan pesta Hari Santo Valentinus, memperlihatkan usahanya untuk mengkristenkan budaya Romawi.
 ## Wafat dan Kanonisasi
 Paus Gelasius I wafat pada tanggal 21 November 496. Ia dimakamkan di Basilika Santo Petrus di Roma. Gereja Katolik menghormatinya sebagai santo, dan hari peringatannya dirayakan setiap tanggal 21 November.
 ## Warisan dan Pengaruh

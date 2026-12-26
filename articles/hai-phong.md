@@ -1,11 +1,11 @@
 ---
 title: Hải Phòng
 category: Kota di Vietnam
-summary: Hải Phòng (Nama lain: Haiphong ; , berarti Pertahanan Pantai ) adalah sebuah kota di Vietnam. Penduduk kota ini berjumlah 1.884.685 jiwa dan merupakan kota berpenduduk terbesar ketiga di Vietnam.
-tags: kota di vietnam, kota pelabuhan di vietnam
+summary: Hải Phòng (Nama lain: Haiphong, berarti Pertahanan Pantai) adalah sebuah kota di Vietnam. Penduduk kota ini berjumlah 1.884.685 jiwa dan merupakan kota berpenduduk terbesar ketiga di Vietnam.
+tags: kota pelabuhan di vietnam
 ---
 
-Hải Phòng (Nama lain: Haiphong ; , berarti Pertahanan Pantai ) adalah sebuah kota di Vietnam. Penduduk kota ini berjumlah 1.884.685 jiwa dan merupakan kota berpenduduk terbesar ketiga di Vietnam.
+Hải Phòng (Nama lain: Haiphong, berarti Pertahanan Pantai) adalah sebuah kota di Vietnam. Penduduk kota ini berjumlah 1.884.685 jiwa dan merupakan kota berpenduduk terbesar ketiga di Vietnam.
 ## Geografi
 Hai Phong adalah kota pesisir di timur wilayah pesisir utara Vietnam, 120 km dari ibu kota Ha Noi. Secara astronomi, Hai Phong berada pada 20°30′15′′ - 21°01′15′′ Lintang Utara, dan 106°23′39′′ to 107°08′39′′ Bujur Timur. Luas alami kota ini adalah 152.318,49 hektare (menurut statistik 2001), sama dengan 0,45% luas alami Vietnam.
 Selain itu, Pulau Bach Long Vi, yang menjadi bagian dari wilayah administratif kota ini, terletak di tengah Teluk Tonkin yang membentang dari 20°07′35′′ sampai 20°08′36′′ Lintang Utara dan dari 107°24′20′′ sampai 107°44′15′′ Bujur Timur. Kota ini berada pada posisi yang strategis untuk transportasi ke provinsi tetangga, dan jejaring internasional melalui jalan darat, rel kereta api, jalur laut, jalur sungai, dan udara.

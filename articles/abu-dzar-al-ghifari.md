@@ -1,11 +1,11 @@
 ---
 title: Abu Dzar al-Ghifari
 category: Pemeluk Islam pertama
-summary: Jundub bin Junadah bin Sakan bin Sufyan bin Ubaid bin Waqi'ah bin Haram bin Ghifar bin Malil bin Dhamrah bin Bakr bin Abdi Manat bin Kinanah ( ), lebih dikenal dengan Abu Dzar al-Ghifari atau Abizar al-Ghifari , adalah salah satu sahabat Na
-tags: pemeluk islam pertama, sahabat nabi, kematian 652, ghifari
+summary: Jundub bin Junadah bin Sakan bin Sufyan bin Ubaid bin Waqi'ah bin Haram bin Ghifar bin Malil bin Dhamrah bin Bakr bin Abdi Manat bin Kinanah, lebih dikenal dengan Abu Dzar al-Ghifari atau Abizar al-Ghifari, adalah salah satu sahabat Na
+tags: sahabat nabi, kematian 652, ghifari
 ---
 
-Jundub bin Junadah bin Sakan bin Sufyan bin Ubaid bin Waqi'ah bin Haram bin Ghifar bin Malil bin Dhamrah bin Bakr bin Abdi Manat bin Kinanah ( ), lebih dikenal dengan Abu Dzar al-Ghifari atau Abizar al-Ghifari , adalah salah satu sahabat Nabi Muhammad yang paling awal masuk islam ( Assabiqunal Awwalun ). Ia terkenal dengan kezuhudannya (meninggalkan kemegahan dunia).
+Jundub bin Junadah bin Sakan bin Sufyan bin Ubaid bin Waqi'ah bin Haram bin Ghifar bin Malil bin Dhamrah bin Bakr bin Abdi Manat bin Kinanah, lebih dikenal dengan Abu Dzar al-Ghifari atau Abizar al-Ghifari, adalah salah satu sahabat Nabi Muhammad yang paling awal masuk islam (Assabiqunal Awwalun). Ia terkenal dengan kezuhudannya (meninggalkan kemegahan dunia).
 ## Biografi
 Abu Dzar berasal dari suku Ghifar yang dikenal sebagai suku penyamun pada masa pra-Islam. Ia memeluk Islam dengan sukarela. Ia salah seorang sahabat yang terdahulu dalam memeluk Islam. Ia mendatangi Nabi Muhammad langsung ke Mekah untuk menyatakan keislamannya setelah mendengar desas-desus kedatangan Nabi di Mekah.
 Nabi menyusuhnya segera pulang dan kembali setela Islam menang, tetapi lain halnya kemauan Abu Dzar, setelah menyatakan keislamannya, ia berkeliling Mekkah untuk mengabarkan bahwa ia kini adalah seorang Muslim, hingga memicu kekhawatiran serta kemarahan kaum kafir Quraisy dan membuatnya menjadi bulan - bulanan kaum Quraisy. Berkat pertolongan Abbas bin Abdul Muthalib, ia selamat dan suku Quraisy membebaskannya setelah mereka mengetahui bahwa orang yang dipukuli berasal dari suku Ghifar.
@@ -29,7 +29,7 @@ Kami menjawab: "Ya"
 Abu Dzar berkata, "Aku adalah seorang pria dari kabilah Gifar, Kami mendengar bahwa ada seseorang mengaku nabi di Mekkah. Aku bilang pada seorang saudaraku,
 'Pergilah temui orang itu, bicaralah dengannya lalu kabarkanlah beritanya padaku'. Dia pergi menjumpainya dan kembali. Aku bertanya padanya, 'Ada kabar apa yang kau bawa?', Dia berkata,
 'Demi Allah, aku melihat seorang pria mengajak pada hal-hal yang baik dan melarang hal-hal yang buruk', Aku berkata padanya,
-'Kamu tidak memuaskan keingintahuanku dengan keterangan yang hanya sedikit itu' .
+'Kamu tidak memuaskan keingintahuanku dengan keterangan yang hanya sedikit itu'.
 Aku mengambil kantung air dan tongkat lalu pergi menuju Mekkah. Aku tak tahu siapa dan seperti apa nabi itu, dan aku pun tak mau menanyakan hal itu pada siapapun. Aku terus minum air zam-zam dan terus berdiam diri di sekitar Ka'bah. Lalu Ali lewat di depanku, dia bertanya,
 'Sepertinya anda orang asing di sini? 'Aku jawab 'Ya'.
 Dia mengajakku ke rumahnya, aku lalu mengikutinya. Dia tidak menanyakan apa pun padaku, Aku pun tidak mengatakan apa-apa padanya.

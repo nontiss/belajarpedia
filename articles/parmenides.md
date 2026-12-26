@@ -2,7 +2,7 @@
 title: Parmenides
 category: Filsafat Barat
 summary: Parmenides adalah seorang filsuf dari Mazhab Elea. Arti nama Parmenides adalah "Terus Stabil", atau "Penampilan yang stabil". Di dalam Mazhab Elea, Parmenides merupakan tokoh yang paling terkenal.
-tags: filsafat barat, filsuf yunani, filsafat yunani, parmenides
+tags: filsuf yunani, filsafat yunani, parmenides
 ---
 
 Parmenides adalah seorang filsuf dari Mazhab Elea. Arti nama Parmenides adalah "Terus Stabil", atau "Penampilan yang stabil". Di dalam Mazhab Elea, Parmenides merupakan tokoh yang paling terkenal. Pemikiran filsafatnya bertentangan dengan Herakleitos sebab ia berpendapat bahwa segala sesuatu "yang ada" tidak berubah.

@@ -2,7 +2,7 @@
 title: Zainal Mustafa
 category: Pahlawan nasional Indonesia
 summary: Kyai Haji Zainal Mustafa (lahir di Bageur, Cimerah, Singaparna, Tasikmalaya, 1899 – meninggal di Jakarta, 28 Oktober 1944) adalah salah satu pahlawan nasional Indonesia. Ia dimakamkan di Taman Makam Pahlawan Tasikmalaya.
-tags: pahlawan nasional indonesia, tokoh indonesia yang dieksekusi, tokoh sunda, zainal, mustafa
+tags: tokoh indonesia yang dieksekusi, tokoh sunda, zainal, mustafa
 ---
 
 Kyai Haji Zainal Mustafa (lahir di Bageur, Cimerah, Singaparna, Tasikmalaya, 1899 – meninggal di Jakarta, 28 Oktober 1944) adalah salah satu pahlawan nasional Indonesia. Ia dimakamkan di Taman Makam Pahlawan Tasikmalaya.

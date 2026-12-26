@@ -1,11 +1,11 @@
 ---
 title: Pesta Olahraga Pantai Asia 2008
 category: Pesta Olahraga Pantai Asia
-summary: Pesta Olahraga Pantai Asia 2008 ( ), secara resmi dikenal Pesta Olahraga Pantai Asia Pertama dan Bali 2008 adalah Pesta Olahraga Pantai Asia yang pertama dan diadakan di Bali, Indonesia pada 18 hingga 26 Oktober 2008.
-tags: pesta olahraga pantai asia, olahraga dalam tahun 2008, indonesia dalam tahun 2008, pesta, olahraga
+summary: Pesta Olahraga Pantai Asia 2008, secara resmi dikenal Pesta Olahraga Pantai Asia Pertama dan Bali 2008 adalah Pesta Olahraga Pantai Asia yang pertama dan diadakan di Bali, Indonesia pada 18 hingga 26 Oktober 2008.
+tags: olahraga dalam tahun 2008, indonesia dalam tahun 2008, pesta, olahraga
 ---
 
-Pesta Olahraga Pantai Asia 2008 ( ), secara resmi dikenal Pesta Olahraga Pantai Asia Pertama dan Bali 2008 adalah Pesta Olahraga Pantai Asia yang pertama dan diadakan di Bali, Indonesia pada 18 hingga 26 Oktober 2008. ABG 2008 diikuti oleh 45 negara dan wilayah di seluruh penjuru Asia.
+Pesta Olahraga Pantai Asia 2008, secara resmi dikenal Pesta Olahraga Pantai Asia Pertama dan Bali 2008 adalah Pesta Olahraga Pantai Asia yang pertama dan diadakan di Bali, Indonesia pada 18 hingga 26 Oktober 2008. ABG 2008 diikuti oleh 45 negara dan wilayah di seluruh penjuru Asia.
 ABG I ini adalah ajang multi-olahraga tingkat Asia ke-2 yang diselenggarakan Indonesia setelah Asian Games 1962.
 ## Persiapan dan Pengembangan
 ## Pemilihan Tuan Rumah
@@ -15,7 +15,7 @@ Logo resmi ajang ini mewakili elemen air yang melambangkan acara olahraga terseb
 Pemilihan efek cahaya dan biru tua mewakili warna perairan Bali. Kedua garis vertikal melambangkan dua pura, gambaran gerbang rumah ibadah Bali yang menandakan keramahtamahan masyarakat Bali dalam menghormati dan menyambut orang-orang dari seluruh Asia. Dua ombak besar tersebut mewakili komitmen sekaligus semangat kota tuan rumah dalam menggelar Asian Beach Games pertama.
 Huruf “ BALI 2008 ” berwarna merah untuk menunjukkan semangat sportivitas, serta pemilihan jenis huruf menekankan kebanggaan seluruh atlet yang berlaga di Bali.
 ## Maskot
-Maskot resmi Asian Beach Games Pertama adalah Jalak Bali ( Leucopsar rothschildi ), yakni maskot resmi Bali serta merupakan spesies fauna endemik pulau tersebut.
+Maskot resmi Asian Beach Games Pertama adalah Jalak Bali (Leucopsar rothschildi), yakni maskot resmi Bali serta merupakan spesies fauna endemik pulau tersebut.
 Burung tersebut melambangkan Bali dengan segala keunikannya, serta menjadi pengingat bahwa burung tersebut seperti Bali yakni indah, namun sakral. Oleh karena itu, tepat bahwa maskot resmi Bali dipilih sebagai maskot resmi untuk Bali Asian Beach Games yang pertama.
 ## Lagu Resmi
 Lagu resmi Asian Beach Games 2008 adalah Together We Inspire the World yang dikarang oleh Dwiki Dharmawan, seorang komposer Indonesia dan lirik ditulis oleh J. Leonard. Pada Upacara Pembukaan Asian Beach Games 2008 lagu ini dinyanyikan oleh Reza Artamevia, seorang penyanyi wanita dari Indonesia, selain itu 3 divo Asia juga turut memeriahkan pembukaan Asian Beach Games yang diwakili dari India, Filipina dan Indonesia.
@@ -28,7 +28,7 @@ When we meet new people
 Different colors, different cultures
 We know we are united
 In sports and togetherness
-Chorus :
+Chorus:
 That is why we are here
 Together we become friends
 That is why we are here
@@ -47,7 +47,7 @@ Prosesi kirab obor akan melibatkan 45 pembawa obor per wilayahnya. Para pembawa 
 Kirab obor juga bertujuan untuk menunjukan kebudayaan Indonesia yang unik, terutama budaya Bali pada dunia internasional, terutama pada negara Asia lainnya.
 Prosesi kirab obor berakhir di Garuda Wisnu Kencana saat Asian Beach Games dibuka secara resmi oleh Presiden SBY. Api Abadi disulutkan oleh Oka Sulaksana dengan diiringi tari kecak.
 ## Upacara Pembukaan
-Upacara pembukaan Asian Beach Games 2008 diadakan di Garuda Wisnu Kencana pada pukul 19.00. Selain presiden Susilo Bambang Yudhoyono beserta ibu, hadir pula tamu-tamu penting lainnya seperti presiden IOC dan Ketua Dewan Olimpiade Asia. Upacara pembukaan dimeriahkan oleh 3 Asian Divo yaitu Andre Hehanusa (Indonesia), Christian Bautista (Filipina) dan Mark Lazaro (India) menyanyikan lagu To Be One . Lagu tema Asian Beach Games 2008 dinyanyikan oleh Reza Artamevia berjudul Inspire The World . Proses penyalaan obor Asian Beach Games dibawa oleh Suryo Agung Wibowo, sprinter Indonesia kemudian diberikan kepada Taufik Hidayat dan Obor dinyalakan oleh Gusti Oka Sulaksana yang diiringi dengan tari Kecak.
+Upacara pembukaan Asian Beach Games 2008 diadakan di Garuda Wisnu Kencana pada pukul 19.00. Selain presiden Susilo Bambang Yudhoyono beserta ibu, hadir pula tamu-tamu penting lainnya seperti presiden IOC dan Ketua Dewan Olimpiade Asia. Upacara pembukaan dimeriahkan oleh 3 Asian Divo yaitu Andre Hehanusa (Indonesia), Christian Bautista (Filipina) dan Mark Lazaro (India) menyanyikan lagu To Be One. Lagu tema Asian Beach Games 2008 dinyanyikan oleh Reza Artamevia berjudul Inspire The World. Proses penyalaan obor Asian Beach Games dibawa oleh Suryo Agung Wibowo, sprinter Indonesia kemudian diberikan kepada Taufik Hidayat dan Obor dinyalakan oleh Gusti Oka Sulaksana yang diiringi dengan tari Kecak.
 ## Kalender
 ## Arena pertandingan
 Arena pertandingan Asian Beach Games Bali 2008 tersebar Kabupaten Badung dan Kota Denpasar, yang terbagi atas 4 klaster yaitu:
@@ -55,7 +55,7 @@ Arena pertandingan Asian Beach Games Bali 2008 tersebar Kabupaten Badung dan Kot
 - Inna Grand Hotel: bola voli pantai, sepak takraw pantai
 - Sanur Beach Hotel: renang maraton
 - Mertasari Beach: bola tangan pantai, sepak bola pantai
-- Serangan Island Cluster (CSI): layar, selancar angin, balap perahu naga ( dragon boat )
+- Serangan Island Cluster (CSI): layar, selancar angin, balap perahu naga (dragon boat)
 - Nusa Dua - Benoa Cluster (CNB): bola tangan pantai, olahraga jet-ski, trilomba, woodball, paragliding
 - Denpasar - Kuta Cluster (CDK): sepak bola pantai, selancar, binaraga
 ## Negara Peserta

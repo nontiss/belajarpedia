@@ -1,11 +1,11 @@
 ---
 title: Dolomit
 category: Batuan sedimen
-summary: Dolomit ( ) adalah suatu mineral karbonat anhidrat yang terbentuk dari kalsium magnesium karbonat, idealnya adalah Istilah ini juga digunakan untuk suatu sedimen batuan karbonat yang sebagian besar terbentuk dari mineral dolomit.
-tags: batuan sedimen, mineral kalsium, mineral magnesium, dolomit
+summary: Dolomit adalah suatu mineral karbonat anhidrat yang terbentuk dari kalsium magnesium karbonat, idealnya adalah Istilah ini juga digunakan untuk suatu sedimen batuan karbonat yang sebagian besar terbentuk dari mineral dolomit.
+tags: mineral kalsium, mineral magnesium, dolomit
 ---
 
-Dolomit ( ) adalah suatu mineral karbonat anhidrat yang terbentuk dari kalsium magnesium karbonat, idealnya adalah Istilah ini juga digunakan untuk suatu sedimen batuan karbonat yang sebagian besar terbentuk dari mineral dolomit. Sebuah nama alternatif yang kadang-kadang digunakan untuk jenis batuan dolomitik adalah dolostone.
+Dolomit adalah suatu mineral karbonat anhidrat yang terbentuk dari kalsium magnesium karbonat, idealnya adalah Istilah ini juga digunakan untuk suatu sedimen batuan karbonat yang sebagian besar terbentuk dari mineral dolomit. Sebuah nama alternatif yang kadang-kadang digunakan untuk jenis batuan dolomitik adalah dolostone.
 ## Sejarah
 Kemungkinan besar mineral dolomit pertama kali dijelaskan oleh Carl Linnaeus pada tahun 1768. Pada tahun 1791, itu digambarkan sebagai batu oleh naturalis dan geologis Déodat Gratet de Dolomieu Prancis (1750-1801), yang pertama di bangunan kota tua Roma, dan kemudian sebagai sampel yang dikumpulkan di pegunungan yang sekarang dikenal sebagai Dolomit Alpen di bagian utara Italia. Nicolas-Théodore de Saussure pertama kali menamakan mineral tersebut (setelah Dolomieu) pada bulan Maret 1792.
 ## Sifat
@@ -13,7 +13,7 @@ Mineral dolomit mengkristal dalam sistem trigonal-rombohedral. Ia membentuk kris
 Larutan padat terdapat di antara dolomit, ankerit yang didominasi besi dan kutnohorit yang didominasi mangan. Sejumlah kecil besi dalam struktur memberikan kristal berwarna kuning sampai coklat. Substituen mangan dalam struktur juga sampai sekitar tiga persen MnO. Kandungan mangan yang tinggi memberikan warna pink kemerahan pada kristal. Timbal, seng, dan kobalt juga menggantikan magnesium dalam struktur. Mineral dolomit berhubungan erat dengan huntit CaMg3(CO3)4.
 Karena dolomit dapat dilarutkan dengan air yang sedikit asam, area dolomit penting sebagai akuifer dan berkontribusi terhadap pembentukan medan karst.
 ## Pembentukan
-Pembentukan dolomit modern ditemukan terjadi di bawah kondisi anaerobik di laguna air asin super jenuh di sepanjang pantai Rio de Janeiro Brasil, Yaitu Lagoa Vermelha dan Brejo do Espinho. Dolomit sering dianggap hanya akan berkembang dengan bantuan bakteri pereduksi sulfat (misalnya Desulfovibrio brasiliensis ). Namun, dolomit suhu rendah dapat terjadi di lingkungan alami yang kaya akan bahan organik dan sel mikrobial permukaan. Hal ini terjadi akibat kompleksasi magnesium oleh gugus karboksil yang terkait dengan bahan organik.
+Pembentukan dolomit modern ditemukan terjadi di bawah kondisi anaerobik di laguna air asin super jenuh di sepanjang pantai Rio de Janeiro Brasil, Yaitu Lagoa Vermelha dan Brejo do Espinho. Dolomit sering dianggap hanya akan berkembang dengan bantuan bakteri pereduksi sulfat (misalnya Desulfovibrio brasiliensis). Namun, dolomit suhu rendah dapat terjadi di lingkungan alami yang kaya akan bahan organik dan sel mikrobial permukaan. Hal ini terjadi akibat kompleksasi magnesium oleh gugus karboksil yang terkait dengan bahan organik.
 Sebagian besar dolomit hadir dalam catatan geologi, namun mineral ini relatif jarang ditemukan di lingkungan modern. Sintesis anorganik dolomit dan magnesit pada suhu rendah diterbitkan untuk pertama kalinya pada tahun 1999. Percobaan laboratorium tersebut menunjukkan bagaimana presipitasi awal "prekursor" metastabil (seperti magnesium kalsit) akan berubah secara bertahap menjadi fase yang lebih stabil (seperti dolomit atau magnesit) secara berkala selama interval pelarutan dan presipitasi ulang. Prinsip umum yang mengatur jalannya reaksi geokimia ireversibel ini telah dianggap "melanggar aturan Ostwald".
 Ada beberapa bukti terjadinya dolomit secara biogenik. Salah satu contohnya adalah pembentukan dolomit di kandung kemih seekor anjing Dalmatian, mungkin akibat penyakit atau infeksi.
 ## Pembentukan dolomit dari larutan dan kaitannya dengan dolomit biogenik

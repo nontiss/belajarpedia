@@ -1,11 +1,11 @@
 ---
 title: Nickelodeon (Asia Tenggara)
 category: Nickelodeon
-summary: Nickelodeon Asia , juga dikenal sebagai Nickelodeon Global (Limited) , adalah saluran televisi berbayar se-Asia yang dikelola oleh Paramount Networks EMEAA dan dimiliki oleh Paramount International Networks, berkantor pusat di Singapura dan
-tags: nickelodeon, 1996 establishments in asia, 2000 establishments in indonesia, tenggara
+summary: Nickelodeon Asia, juga dikenal sebagai Nickelodeon Global (Limited), adalah saluran televisi berbayar se-Asia yang dikelola oleh Paramount Networks EMEAA dan dimiliki oleh Paramount International Networks, berkantor pusat di Singapura dan
+tags: 1996 establishments in asia, 2000 establishments in indonesia, tenggara
 ---
 
-Nickelodeon Asia , juga dikenal sebagai Nickelodeon Global (Limited) , adalah saluran televisi berbayar se-Asia yang dikelola oleh Paramount Networks EMEAA dan dimiliki oleh Paramount International Networks, berkantor pusat di Singapura dan disiarkan ke penonton di Asia Tenggara serta beberapa wilayah di Oseania seperti Polinesia dan Papua Nugini. Saluran ini diluncurkan pada tahun 1998 dan sebagian besar menayangkan serial orisinal dari saluran televisi Nickelodeon di Amerika Serikat.
+Nickelodeon Asia, juga dikenal sebagai Nickelodeon Global (Limited), adalah saluran televisi berbayar se-Asia yang dikelola oleh Paramount Networks EMEAA dan dimiliki oleh Paramount International Networks, berkantor pusat di Singapura dan disiarkan ke penonton di Asia Tenggara serta beberapa wilayah di Oseania seperti Polinesia dan Papua Nugini. Saluran ini diluncurkan pada tahun 1998 dan sebagian besar menayangkan serial orisinal dari saluran televisi Nickelodeon di Amerika Serikat.
 ## Sejarah
 Saluran ini pertama kali diluncurkan di Timur Tengah dan Afrika Utara pada Juni 1996 sebagai saluran TV berbahasa Inggris yang mengudara 24 jam penuh.
 Sejak 1996, Nickelodeon memutuskan untuk memperluas jangkauannya ke Filipina, Salah satu tayangan pendeknya adalah Right Here, Right Now (berdasarkan tayangan pendek Nick AS tahun 1993) dan identitas salurannya dibuat oleh FRONT. Siaran di Singapura dimulai pada 9 Maret 2001. Pada tahun 2003, saluran ini menjadi bagian dari NickSplat (markas besar Nickelodeon di Asia).

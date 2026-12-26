@@ -1,11 +1,11 @@
 ---
 title: Heraklius
 category: Kaisar Romawi Timur
-summary: Heraklius ( ; , Iraklios ) adalah Kaisar Romawi Timur dari tahun 610 sampai tahun 641 M.
-tags: kaisar romawi timur, heraklius
+summary: Heraklius (Iraklios) adalah Kaisar Romawi Timur dari tahun 610 sampai tahun 641 M.
+tags: heraklius
 ---
 
-Heraklius ( ; , Iraklios ) adalah Kaisar Romawi Timur dari tahun 610 sampai tahun 641 M. Heraklius pertama kali tampil di panggung politik pada tahun 617 M, saat memimpin pemberontakan untuk menggulingkan Kaisar Fokas bersama-sama ayahnya, Heraklius Tua.
+Heraklius (Iraklios) adalah Kaisar Romawi Timur dari tahun 610 sampai tahun 641 M. Heraklius pertama kali tampil di panggung politik pada tahun 617 M, saat memimpin pemberontakan untuk menggulingkan Kaisar Fokas bersama-sama ayahnya, Heraklius Tua.
 Pada masa pemerintahannya, Kekaisaran Romawi Timur melancarkan sejumlah kampanye militer. Heraklius naik takhta pada saat perbatasan-perbatasan negaranya dirongrong pihak asing. Ia segera melancarkan perang melawan Kekaisaran Persia Sasani yang berlangsung dari tahun 602 sampai 628. Pertempuran-pertempuran pertama dari perang ini dimenangkan pihak Persia. Angkatan bersenjata Persia menerjang sampai ke Selat Bosforus, tetapi Konstantinopel dilindungi tembok-tembok yang kukuh dan angkatan laut yang tangguh sehingga Heraklius luput dari kekalahan telak. Tidak lama kemudian, ia memprakarsai usaha-usaha untuk menata ulang dan memperkuat militer Kekaisaran Romawi Timur. Heraklius akhirnya mampu mengusir bangsa Persia dari Asia kecil, bahkan menerjang masuk ke wilayah kedaulatan Persia dan mengalahkan angkatan bersenjata negara itu secara telak dalam Pertempuran Niniwe pada tahun 627. Syah Khosrau II digulingkan dan dihukum mati putranya sendiri, Syah Kawad II. Kaisar Persia yang baru ini segera mengupayakan kesepakatan damai dengan menawarkan pengembalian semua daerah yang sudah dicaplok Persia dari Romawi Timur. Lewat cara ini, hubungan damai di antara kedua negara kembali terjalin.
 Banyak daerah yang baru direbut kembali dari Persia akhirnya jatuh ke tangan pasukan Muslim-Arab. Dari Jazirah Arab, pasukan Muslim menyerbu Kekaisaran Persia Sasani dan berhasil menundukkannya dalam waktu singkat. Pada tahun 634, pasukan Muslim menyerbu Suriah dan mengalahkan Teodorus, adik Kaisar Heraklius. Dalam rentang waktu yang cukup singkat, pasukan Muslim-Arab mendaulat Mesopotamia, Armenia, dan Mesir.
 Heraklius memprakarsai hubungan diplomatik dengan bangsa Kroasia dan bangsa Serbia di Jazirah Balkan. Ia berusaha mengakhiri skisma antarumat Kristen akibat bidat Monofisit dengan merumuskan sebuah doktrin kompromi yang disebut Monotelitisme. Gereja di Timur (lazim disebut Gereja Nestorian) turut dilibatkan. Pada akhirnya usaha pemulihan kesatuan ini ditolak semua pihak yang bertikai.

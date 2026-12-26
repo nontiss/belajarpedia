@@ -2,7 +2,7 @@
 title: Waffen-SS
 category: Waffen-SS
 summary: Waffen-SS adalah bagian bersenjata dari Schutzstaffel, anggotanya diambil dari barisan Pengawal Hitler yang paling ditakuti di seluruh Eropa, yaitu Schutzstaffel (Pasukan Pengawal) atau biasa di singkat SS.
-tags: waffen-ss, satuan dan formasi militer dalam perang dunia ii, waffen
+tags: satuan dan formasi militer dalam perang dunia ii, waffen
 ---
 
 Waffen-SS adalah bagian bersenjata dari Schutzstaffel, anggotanya diambil dari barisan Pengawal Hitler yang paling ditakuti di seluruh Eropa, yaitu Schutzstaffel (Pasukan Pengawal) atau biasa di singkat SS. Pada mulanya, Para anggotanya terdiri atas para pemuda pilihan yang memiliki fisik kuat dan telah teruji kemurnian darah dagingnya oleh ras yang menurut Nazi paling sempurna di seluruh dunia yaitu Ras Aryan.

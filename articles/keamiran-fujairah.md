@@ -1,13 +1,13 @@
 ---
 title: Keamiran Fujairah
 category: Keamiran di Uni Emirat Arab
-summary: Fujairah ( ) adalah satu dari tujuh emirat yang membentuk Uni Emirat Arab (UEA) dan satu-satunya emirat di Uni Emirat Arab yang memiliki garis pantai Teluk Oman dan tidak memiliki garis pantai di Teluk Persia.
-tags: keamiran di uni emirat arab, kota di uni emirat arab, keamiran, fujairah
+summary: Fujairah adalah satu dari tujuh emirat yang membentuk Uni Emirat Arab (UEA) dan satu-satunya emirat di Uni Emirat Arab yang memiliki garis pantai Teluk Oman dan tidak memiliki garis pantai di Teluk Persia.
+tags: kota di uni emirat arab, keamiran, fujairah
 ---
 
-Fujairah ( ) adalah satu dari tujuh emirat yang membentuk Uni Emirat Arab (UEA) dan satu-satunya emirat di Uni Emirat Arab yang memiliki garis pantai Teluk Oman dan tidak memiliki garis pantai di Teluk Persia.
+Fujairah adalah satu dari tujuh emirat yang membentuk Uni Emirat Arab (UEA) dan satu-satunya emirat di Uni Emirat Arab yang memiliki garis pantai Teluk Oman dan tidak memiliki garis pantai di Teluk Persia.
 ## Sejarah
-Fujairah, yang didominasi oleh suku Sharqiyin , berada di mulut Wadi Ham (yang dijaga oleh benteng di Bithnah milik Sharqiyin), suatu wadi yang berada di antara pegunungan hingga ke pedalaman dan Pantai Teluk Persia. Dulu dikenal dengan nama Shamaliyah , pantai timur wilayah yang sekarang adalah UEA. Emirat ini berada di bawah kekuasaan Kesultanan Muskat hingga tahun 1850, yang pada saat itu dianeksasi oleh Al Qasimi dari Sharjah.
+Fujairah, yang didominasi oleh suku Sharqiyin, berada di mulut Wadi Ham (yang dijaga oleh benteng di Bithnah milik Sharqiyin), suatu wadi yang berada di antara pegunungan hingga ke pedalaman dan Pantai Teluk Persia. Dulu dikenal dengan nama Shamaliyah, pantai timur wilayah yang sekarang adalah UEA. Emirat ini berada di bawah kekuasaan Kesultanan Muskat hingga tahun 1850, yang pada saat itu dianeksasi oleh Al Qasimi dari Sharjah.
 Shamaliyah diperintah oleh Wali Al Qasimi di Kalba, meskipun sering memisahkan diri, dan pada tahun 1901 Hamad bin Abdullah Al Sharqi, kepala suku Sharqiyin, menyatakan kemerdekaannya dari Sharjah. Kemerdekaan itu diakui oleh sejumlah Syekh Persekutuan dan juga oleh Muskat, tetapi tidak oleh Inggris, yang sering diprovokasi oleh penguasa yang berpikiran independen.
 Pada tahun 1952, Fujairah masuk ke dalam traktat yang berhubungan dengan Inggris, menjadi emirat terakhir yang bergabung dengan Negara Persekutuan. Pada 2 Desember 1971, Fujairah bergabung dengan UEA.
 Di Fujairah terdapat masjid tertua UEA, yaitu Masjid Al Bidyah, yang dibangun pada tahun 1446 dari lumpur dan batu bata. Masjid ini mirip dengan masjid-masjid lainnya yang ditemukan di Yaman, timur Oman, dan Qatar. Masjid Al Bidyah memiliki empat kubah (tidak seperti masjid lain yang memiliki antara tujuh hingga dua belas kubah) dan tidak memiliki menara.

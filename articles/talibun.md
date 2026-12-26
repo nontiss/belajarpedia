@@ -2,7 +2,7 @@
 title: Talibun
 category: Puisi
 summary: Talibun adalah pantun yang memiliki susunan genap antara enam hingga sepuluh baris. Pada talibun, tiap bait dibagi menjadi sampiran dan isi.
-tags: puisi, talibun
+tags: talibun
 ---
 
 Talibun adalah pantun yang memiliki susunan genap antara enam hingga sepuluh baris. Pada talibun, tiap bait dibagi menjadi sampiran dan isi. Pembagian baris sampiran dan baris isi ditentukan oleh jumlah baris keseluruhan yang kemudian dibagi menjadi dua. Talibun umumnya digunakan dalam acara berbalas pantun sebagai pengganti pantun empat larik seuntai. Penggunaan talibun di dalam acara berbalas pantun memudahkan pengungkapan gagasan dalam bentuk dialog. Talibun berbentuk puisi lama yang memiliki jumlah baris genap dan pada akhir baris memiliki persamaan bunyi (rima). Talibun merupakan perluasan dari pantun untuk mengungkapkan kesatuan ide yang lebih lengkap. Maka dari itu, talibun sering disebut pantun panjang yang pengulangan katanya sampai enam larik atau delapan larik seuntai. Teknik pengulangan merupakan sesuatu yang sangat lumrah dalam talibun. Pengulangan ini biasanya di awal larik dan Ietaknya cukup bervariasi, bisa jadi pengulangan di larik di awal, tengah, maupun larik akhir baik di bagian sampiran maupun isi.

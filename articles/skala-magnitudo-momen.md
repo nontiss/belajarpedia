@@ -1,12 +1,12 @@
 ---
 title: Skala magnitudo momen
 category: Skala gempa bumi
-summary: Skala magnitudo momen (Bahasa Inggris: Moment magnitude scale ), atau dikenal Skala magnitudo sering disingkat atau atau umumnya (hanya M untuk magnitudo dan w untuk wave) adalah ukuran dari besarnya gempa bumi ("ukuran" atau kekuatan) berd
-tags: skala gempa bumi, skala, magnitudo, momen
+summary: Skala magnitudo momen (Bahasa Inggris: Moment magnitude scale), atau dikenal Skala magnitudo sering disingkat atau atau umumnya (hanya M untuk magnitudo dan w untuk wave) adalah ukuran dari besarnya gempa bumi ("ukuran" atau kekuatan) berd
+tags: skala, magnitudo, momen
 ---
 
-Skala magnitudo momen (Bahasa Inggris: Moment magnitude scale ), atau dikenal Skala magnitudo sering disingkat atau atau umumnya (hanya M untuk magnitudo dan w untuk wave) adalah ukuran dari besarnya gempa bumi ("ukuran" atau kekuatan) berdasarkan pada momen seismik. Skala (Mw) ini dibuat pada tahun 1979 oleh Tom Hanks dan Hiroo Kanamori sebagai pengganti skala Richter dan digunakan pada bidang ilmu seismologi untuk membandingkan energi yang dilepas oleh sebuah gempa bumi.
-Skala momen Magnitudo ( ) dianggap lebih akurat untuk menghitung skala gempa bumi dibandingkan dengan skala Richter, skala ini digunakan hingga saat ini.
+Skala magnitudo momen (Bahasa Inggris: Moment magnitude scale), atau dikenal Skala magnitudo sering disingkat atau atau umumnya (hanya M untuk magnitudo dan w untuk wave) adalah ukuran dari besarnya gempa bumi ("ukuran" atau kekuatan) berdasarkan pada momen seismik. Skala (Mw) ini dibuat pada tahun 1979 oleh Tom Hanks dan Hiroo Kanamori sebagai pengganti skala Richter dan digunakan pada bidang ilmu seismologi untuk membandingkan energi yang dilepas oleh sebuah gempa bumi.
+Skala momen Magnitudo dianggap lebih akurat untuk menghitung skala gempa bumi dibandingkan dengan skala Richter, skala ini digunakan hingga saat ini.
 Kekuatan momen merupakan angka tak berdimensi yang didefinisikan sebagai berikut
 dengan adalah momen seismik (menggunakan satuan newton meter [N·m] sebagai momen).
 Sebuah peningkatan satu tahap dalam skala logaritmik ini berarti sebuah peningkatan 10 1,5 = 31,6 kali dari jumlah energi yang dilepas, dan sebuah peningkatan 2 tahap berarti sebuah peningkatan 10 3 = 1000 kali kekuatan awal.

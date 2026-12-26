@@ -1,11 +1,11 @@
 ---
 title: Maserati
 category: Merek Italia
-summary: Maserati S.p.A. ( ) adalah sebuah produsen kendaraan mewah asal Italia. Didirikan pada tanggal 1 Desember 1914, di Bologna, Italia, perusahaan ini kini berkantor pusat di Modena, dengan emblemnya berupa trisula.
-tags: merek italia, produsen mobil, perusahaan otomotif, maserati
+summary: Maserati S.p.A. adalah sebuah produsen kendaraan mewah asal Italia. Didirikan pada tanggal 1 Desember 1914, di Bologna, Italia, perusahaan ini kini berkantor pusat di Modena, dengan emblemnya berupa trisula.
+tags: produsen mobil, perusahaan otomotif, maserati
 ---
 
-Maserati S.p.A. ( ) adalah sebuah produsen kendaraan mewah asal Italia. Didirikan pada tanggal 1 Desember 1914, di Bologna, Italia, perusahaan ini kini berkantor pusat di Modena, dengan emblemnya berupa trisula. Perusahaan ini dimiliki oleh Stellantis sejak tahun 2021. Maserati awalnya terasosiasi dengan Ferrari. Pada bulan Mei 2014, berkat rencana dan peluncuran produk yang ambisius, perusahaan ini berhasil menjual lebih dari 3.000 unit mobil dalam satu bulan, sehingga perusahaan ini kemudian meningkatkan produksi dari model Quattroporte dan Ghibli. Selain Ghibli dan Quattroporte, Maserati menawarkan Maserati GranTurismo dan Maserati Levante (SUV pertama buatan Maserati). Maserati membatasi produksinya sebanyak 75.000 unit kendaraan per tahun.
+Maserati S.p.A. adalah sebuah produsen kendaraan mewah asal Italia. Didirikan pada tanggal 1 Desember 1914, di Bologna, Italia, perusahaan ini kini berkantor pusat di Modena, dengan emblemnya berupa trisula. Perusahaan ini dimiliki oleh Stellantis sejak tahun 2021. Maserati awalnya terasosiasi dengan Ferrari. Pada bulan Mei 2014, berkat rencana dan peluncuran produk yang ambisius, perusahaan ini berhasil menjual lebih dari 3.000 unit mobil dalam satu bulan, sehingga perusahaan ini kemudian meningkatkan produksi dari model Quattroporte dan Ghibli. Selain Ghibli dan Quattroporte, Maserati menawarkan Maserati GranTurismo dan Maserati Levante (SUV pertama buatan Maserati). Maserati membatasi produksinya sebanyak 75.000 unit kendaraan per tahun.
 ## Sejarah
 ## Maserati Bersaudara
 Maserati Bersaudara, Alfieri, Bindo, Carlo, Ettore, dan Ernesto, telah berkecimpung di dunia otomotif sejak awal abad ke-20. Alfieri, Bindo, dan Ernesto membuat mobil Grand Prix 2 liter untuk Diatto. Pada tahun 1926, Diatto menghentikan produksi mobil balap, sehingga mengarah pada pembuatan mobil Maserati pertama dan pendirian merek Maserati. Salah satu mobil Maserati pertama, yang dikemudikan oleh Alfieri, berhasil memenangkan Targa Florio tahun 1926. Maserati lalu mulai membuat mobil balap dengan 4, 6, 8, dan 16 silinder (dua unit mesin segaris dipasang secara paralel).

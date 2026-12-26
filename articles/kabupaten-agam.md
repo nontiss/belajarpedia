@@ -2,15 +2,15 @@
 title: Kabupaten Agam
 category: Kabupaten Agam
 summary: Kabupaten Agam adalah sebuah kabupaten yang terletak di provinsi Sumatera Barat, Indonesia.
-tags: kabupaten agam, kabupaten di sumatera barat, kabupaten di indonesia, kabupaten
+tags: kabupaten di sumatera barat, kabupaten di indonesia, kabupaten
 ---
 
-Kabupaten Agam adalah sebuah kabupaten yang terletak di provinsi Sumatera Barat, Indonesia. Penamaan kabupaten ini dengan nama kabupaten Agam, didasari oleh Tambo, di mana sebelumnya beberapa nagari yang berada dalam kawasan kabupaten ini sekarang, dahulunya dikenal juga dengan nama Luhak Agam . Pada pertengahan tahun 2024, jumlah penduduk Agam sebanyak 532.178 jiwa.
+Kabupaten Agam adalah sebuah kabupaten yang terletak di provinsi Sumatera Barat, Indonesia. Penamaan kabupaten ini dengan nama kabupaten Agam, didasari oleh Tambo, di mana sebelumnya beberapa nagari yang berada dalam kawasan kabupaten ini sekarang, dahulunya dikenal juga dengan nama Luhak Agam. Pada pertengahan tahun 2024, jumlah penduduk Agam sebanyak 532.178 jiwa.
 ## Sejarah
-Kawasan kabupaten ini bermula dari kumpulan beberapa nagari yang pernah ada dalam kawasan Luhak Agam , pada masa pemerintahan Hindia Belanda, kawasan ini dijadikan Onderafdeeling Oud Agam dengan kota Bukittinggi sebagai ibu kotanya pada masa itu. Kemudian berdasarkan Peraturan Pemerintah Nomor 8 Tahun 1998, ditetapkan pada 7 Januari 1998, ibu kota kabupaten Agam secara resmi dipindahkan ke Lubuk Basung.
+Kawasan kabupaten ini bermula dari kumpulan beberapa nagari yang pernah ada dalam kawasan Luhak Agam, pada masa pemerintahan Hindia Belanda, kawasan ini dijadikan Onderafdeeling Oud Agam dengan kota Bukittinggi sebagai ibu kotanya pada masa itu. Kemudian berdasarkan Peraturan Pemerintah Nomor 8 Tahun 1998, ditetapkan pada 7 Januari 1998, ibu kota kabupaten Agam secara resmi dipindahkan ke Lubuk Basung.
 ## Geografis
 Kabupaten Agam terletak pada koordinat 00o01'34"– 00o28'43" LS dan 99o46'39"–100o32'50" BT dengan luas 2.232,30 km2, atau setara dengan 5,29% dari luas provinsi Sumatera Barat yang mencapai 42.297,30 km2. Kabupaten ini dilalui wilayah pegunungan yang terbentuk dari 2 jalur basin, yaitu Batang Agam di bagian utara dan Batang Antokan di bagian selatan. Pulau Tangah dan pulau Ujung adalah 2 pulau yang ada di kabupaten Agam dengan luas masing-masing 1 km2.
-Kabupaten Agam memiliki garis pantai sepanjang 43 km dan sungai berukuran kecil yang bermuara di Samudera Hindia, seperti Batang Agam , dan Batang Antokan . Di kabupaten ini menjulang 2 gunung, yaitu gunung Marapi di kecamatan Banuhampu dan gunung Singgalang di kecamatan IV Koto yang masing-masing memiliki tinggi 2.891 meter dan 2.877 meter. Selain itu, membentang pula sebuah danau di kecamatan Tanjung Raya, yaitu danau Maninjau yang memiliki luas 9,95 km2.
+Kabupaten Agam memiliki garis pantai sepanjang 43 km dan sungai berukuran kecil yang bermuara di Samudera Hindia, seperti Batang Agam, dan Batang Antokan. Di kabupaten ini menjulang 2 gunung, yaitu gunung Marapi di kecamatan Banuhampu dan gunung Singgalang di kecamatan IV Koto yang masing-masing memiliki tinggi 2.891 meter dan 2.877 meter. Selain itu, membentang pula sebuah danau di kecamatan Tanjung Raya, yaitu danau Maninjau yang memiliki luas 9,95 km2.
 Lebih dari 38,1% luas kabupaten ini, atau sekitar 85 km2 merupakan daerah yang masih ditutupi hutan lebat. Hutan-hutan tersebut, selain menjadi cadangan persediaan air, merupakan suaka bagi berbagai hewan yang dilindungi, di antaranya harimau Sumatra, rusa, kijang, siamang, dan berbagai jenis burung seperti burung kuau, burung muo, burung ketitiran, burung pungguk, dan burung balam.
 ## Batas wilayah
 Kabupaten Agam, Sumatera Barat memiliki batas wilayah administrasi pemerintahan sebagai berikut:

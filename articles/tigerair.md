@@ -1,11 +1,11 @@
 ---
 title: Tigerair
 category: Maskapai penerbangan Singapura
-summary: Tiger Airways Singapore Pte Ltd beroperasi sebagai Tigerair adalah maskapai penerbangan bertarif rendah Singapura. Dengan kode IATA TR dan kode ICAO TGW .
-tags: maskapai penerbangan singapura, maskapai penerbangan yang didirikan tahun 2003, tiger airways, tigerair
+summary: Tiger Airways Singapore Pte Ltd beroperasi sebagai Tigerair adalah maskapai penerbangan bertarif rendah Singapura. Dengan kode IATA TR dan kode ICAO TGW.
+tags: maskapai penerbangan yang didirikan tahun 2003, tiger airways, tigerair
 ---
 
-Tiger Airways Singapore Pte Ltd beroperasi sebagai Tigerair adalah maskapai penerbangan bertarif rendah Singapura. Dengan kode IATA TR dan kode ICAO TGW . Maskapai ini berdiri bulan Desember tahun 2003.Penerbangan perdananya 15 September 2004.
+Tiger Airways Singapore Pte Ltd beroperasi sebagai Tigerair adalah maskapai penerbangan bertarif rendah Singapura. Dengan kode IATA TR dan kode ICAO TGW. Maskapai ini berdiri bulan Desember tahun 2003.Penerbangan perdananya 15 September 2004.
 Tiger Airways memiliki 4 pesawat A320 bermesin International Aero Engines (IAE) V2500.Konfigurasi tempat duduk yaitu single class (180 tempat duduk).Dan sekarang TigerAir menjadi satu (MERGER) dengan FlyScoot (Maskapai bertarif murah dari Singapura.) Pada Tanggal 25 Juli 2017
 ## Sejarah
 Penerbangan ini dibentuk pada 12 Desember 2003 dan memulai penjualan tiket pada 31 Agustus 2004. Penerbangan ini memulai operasinya dalam suasana kesulitan yang melandai industri penerbangan akibat harga minyak yang melambung dan juga saingan berat dari penerbangan yang lain. Tiger Airways menunda rencananya untuk mengenakan biaya tambahan minyak seperti yang dilakukan oleh pesaingnya.
@@ -36,6 +36,6 @@ Rencana masa depan termasuk:
 ## Pilihan makanan dan minuman
 Sebagai sebuah penerbangan berbiaya rendah, makanan dan minuman gratis tidak disediakan, namun penumpang boleh beli dari kru kabin. Menu yang disediakan adalah makanan ringan seperti mi instan, sup dan sandwich. Minuman panas dan dingin dan bersoda juga dijual.
 ## Hiburan
-Buat saat kini, tidak terdapat Sistem Hiburan Dalam Pesawat dalam semua penerbangan Tiger Airways. Majalah penerbangan, Tiger Tales , disediakan secara gratis kepada penumpang.
+Buat saat kini, tidak terdapat Sistem Hiburan Dalam Pesawat dalam semua penerbangan Tiger Airways. Majalah penerbangan, Tiger Tales, disediakan secara gratis kepada penumpang.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Tigerair

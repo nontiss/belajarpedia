@@ -1,11 +1,11 @@
 ---
 title: Kuomintang
 category: Partai konservatif
-summary: Kuomintang , atau Partai Nasionalis Tiongkok (disingkat KMT ) (aksara Tionghoa tradisional: 中國國民黨; Hanyu Pinyin: Zhōngguó Guómíndǎng ) adalah partai politik tertua dalam sejarah modern Tiongkok.
-tags: partai konservatif, partai politik di republik tiongkok, partai politik yang didirikan tahun 1919, kuomintang
+summary: Kuomintang, atau Partai Nasionalis Tiongkok (disingkat KMT) (aksara Tionghoa tradisional: 中國國民黨; Hanyu Pinyin: Zhōngguó Guómíndǎng) adalah partai politik tertua dalam sejarah modern Tiongkok.
+tags: partai politik di republik tiongkok, partai politik yang didirikan tahun 1919, kuomintang
 ---
 
-Kuomintang , atau Partai Nasionalis Tiongkok (disingkat KMT ) (aksara Tionghoa tradisional: 中國國民黨; Hanyu Pinyin: Zhōngguó Guómíndǎng ) adalah partai politik tertua dalam sejarah modern Tiongkok. Partai ini didirikan oleh Sun Yat-sen, dengan tujuan revolusi melawan Kekaisaran Qing dan mendirikan Republik Tiongkok demi adanya pembaruan di Tiongkok. Saat ini, partai ini menjadi oposisi dengan jumlah anggota parlemen terbanyak di Taiwan, bahkan jumlahnya melebihi anggota parlemen dari partai pengusung pemerintah DPP.
+Kuomintang, atau Partai Nasionalis Tiongkok (disingkat KMT) (aksara Tionghoa tradisional: 中國國民黨; Hanyu Pinyin: Zhōngguó Guómíndǎng) adalah partai politik tertua dalam sejarah modern Tiongkok. Partai ini didirikan oleh Sun Yat-sen, dengan tujuan revolusi melawan Kekaisaran Qing dan mendirikan Republik Tiongkok demi adanya pembaruan di Tiongkok. Saat ini, partai ini menjadi oposisi dengan jumlah anggota parlemen terbanyak di Taiwan, bahkan jumlahnya melebihi anggota parlemen dari partai pengusung pemerintah DPP.
 ## Sejarah
 ## Pendirian oleh Sun Yat-sen
 Kuomintang dapat ditelusuri dari akar aktivitas revolusioner Tiongkok pada masa akhir Dinasti Qing. Sun Yat-sen, seorang proponen nasionalisme Tiongkok dan demokrasi yang mendirikan Xingzhonghui di Honolulu, Republik Hawaii pada 24 November 1894. Pada 20 Agustus 1905, Xingzhonghui bersama kelompok anti-monarki lain di Tokyo, Kekaisaran Jepang bergabung untuk mendirikan Tongmenghui, sebuah koalisi dengan tujuan untuk menggulingkan Dinasti Qing dan mendirikan sebuah republik di Tiongkok.

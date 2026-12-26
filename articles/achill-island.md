@@ -1,11 +1,11 @@
 ---
 title: Achill Island
 category: Achill Island
-summary: Achill Island ( ; ) is located off the west coast of Ireland in the historical barony of Burrishoole, County Mayo. It is the largest of the Irish isles and has an area of approximately . Achill had a population of 2,345 in the 2022 census.
-tags: achill island, islands of county mayo, gaeltacht places in county mayo, achill, island
+summary: Achill Island is located off the west coast of Ireland in the historical barony of Burrishoole, County Mayo. It is the largest of the Irish isles and has an area of approximately. Achill had a population of 2,345 in the 2022 census.
+tags: islands of county mayo, gaeltacht places in county mayo, achill, island
 ---
 
-Achill Island ( ; ) is located off the west coast of Ireland in the historical barony of Burrishoole, County Mayo. It is the largest of the Irish isles and has an area of approximately . Achill had a population of 2,345 in the 2022 census.
+Achill Island is located off the west coast of Ireland in the historical barony of Burrishoole, County Mayo. It is the largest of the Irish isles and has an area of approximately. Achill had a population of 2,345 in the 2022 census.
 Roughly half of the island, including the villages of Achill Sound and Bun an Churraigh, are in the Gaeltacht (traditional Irish-speaking region) of Ireland, although the vast majority of the island's population speaks English as their daily language.
 The island is within a civil parish, also called Achill, that includes Achillbeg, Inishbiggle and the Corraun Peninsula.
 ## History
@@ -23,7 +23,7 @@ The affair entered Irish literary history through its influence on J. M. Synge's
 ## Kirkintilloch fire (1937)
 On the night of 15 into 16 September 1937, ten migrant potato pickers from Achill, aged between thirteen and twenty-three and mostly related to one another, died in a fire at their accommodation in Kirkintilloch, Scotland. The group had been housed in a "bothy," a converted shed with a bolted sliding door and wire-covered windows, adjoining a cottage where the young women of the party stayed; like many seasonal workers, they had been locked in overnight to prevent so-called prowling. The alarm was raised by twelve-year-old Tom Duggan, who could not sleep and spotted the blaze, but the bodies of the ten victims, who were unable to escape through the high windows, were found huddled together beside a wall opposite the door. The production centred on Charles Osborne, a Donegal-born fisherman settled at Pollagh on Achill, who served as the film's art director and appeared on screen alongside a small cast and crew.
 The mountain of Slievemore, (672 m) rises dramatically in the north of the island. On its slopes is an abandoned village, the "Deserted Village". West of this ruined village is an old Martello tower, again built by the British to warn of any possible French invasion during the Napoleonic Wars. The area also has an approximately 5000-year-old Neolithic tomb.
-Achillbeg ( , Little Achill ) is a small island just off Achill's southern tip. Its inhabitants were resettled on Achill in the 1960s. A plaque to the boxer Johnny Kilbane, whose father was from Achill, was erected at Achillbeg to celebrate 100 years since his first championship win.
+Achillbeg (Little Achill) is a small island just off Achill's southern tip. Its inhabitants were resettled on Achill in the 1960s. A plaque to the boxer Johnny Kilbane, whose father was from Achill, was erected at Achillbeg to celebrate 100 years since his first championship win.
 Caisleán Ghráinne, also known as Kildownet Castle, is a small tower house built in the early 1400s. It is located in Cloughmore, on the south of Achill Island. It is noted for its associations with Grace O'Malley, along with the larger Rockfleet Castle in Newport.
 ## Economy and tourism
 Remittances from emigrants and seasonal migrant labour were important to Achill's economy: T. W. Freeman reported that, in the Achill and Newport area, migratory labour was the leading ancillary source of income and American remittances the second, and quoted R. L. Praeger as stating that Achill's population in 1898 was maintained by “American money sent home by absent sons and daughters”.
@@ -68,6 +68,6 @@ The table below reports data on Achill Island's population taken from Discover t
 - Honor Tracy (1913–1989), author, lived for a number of years on Achill
 ## In popular culture
 The island is featured throughout the film The Banshees of Inisherin in various locations on the island including Keem Bay, Cloughmore, and Purteen Pier.
-The island is also the primary setting of the visual novel If Found... .
+The island is also the primary setting of the visual novel If Found....
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Achill_Island

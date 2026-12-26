@@ -2,7 +2,7 @@
 title: Kalorimeter
 category: Peralatan gelas laboratorium
 summary: Kalorimeter adalah alat yang digunakan untuk mengukur jumlah kalor (panas) yang terlibat dalam suatu perubahan atau reaksi kimia.
-tags: peralatan gelas laboratorium, sensor, kalorimetri, kalorimeter
+tags: sensor, kalorimetri, kalorimeter
 ---
 
 Kalorimeter adalah alat yang digunakan untuk mengukur jumlah kalor (panas) yang terlibat dalam suatu perubahan atau reaksi kimia.

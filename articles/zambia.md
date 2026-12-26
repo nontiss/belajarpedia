@@ -1,11 +1,11 @@
 ---
 title: Zambia
 category: Zambia
-summary: Zambia , dengan nama resmi Republik Zambia , resmi adalah sebuah negara yang terkurung daratan di Afrika bagian selatan.
-tags: zambia, negara di afrika, negara anggota perserikatan bangsa-bangsa
+summary: Zambia, dengan nama resmi Republik Zambia, resmi adalah sebuah negara yang terkurung daratan di Afrika bagian selatan.
+tags: negara di afrika, negara anggota perserikatan bangsa-bangsa
 ---
 
-Zambia , dengan nama resmi Republik Zambia , resmi adalah sebuah negara yang terkurung daratan di Afrika bagian selatan. Negara yang tidak memiliki garis pantai ini berbatasan dengan Republik Demokratik Kongo di sebelah utara; Tanzania di timur laut; Malawi di timur; Mozambik, Zimbabwe, Botswana, dan Namibia di selatan; dan Angola di barat. Zambia dahulu bernama Zambezia Utara dan kemudian Rhodesia Utara. Namanya kini berdasarkan sungai Zambezi.
+Zambia, dengan nama resmi Republik Zambia, resmi adalah sebuah negara yang terkurung daratan di Afrika bagian selatan. Negara yang tidak memiliki garis pantai ini berbatasan dengan Republik Demokratik Kongo di sebelah utara; Tanzania di timur laut; Malawi di timur; Mozambik, Zimbabwe, Botswana, dan Namibia di selatan; dan Angola di barat. Zambia dahulu bernama Zambezia Utara dan kemudian Rhodesia Utara. Namanya kini berdasarkan sungai Zambezi.
 Bahasa resmi Zambia adalah Inggris, yang digunakan dalam urusan resmi, bisnis, dan dalam pengajaran di sekolah-sekolah. Selain itu ada delapan bahasa daerah utama yang digunakan, yaitu: Cibemba, Chinyanja, Lunda, Chitonga, Kaonde, Silozi, Nkoya and Luvale.
 ## Sejarah
 ## Geografi

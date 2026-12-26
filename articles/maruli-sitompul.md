@@ -1,11 +1,11 @@
 ---
 title: Maruli Sitompul
 category: Pemeran laki-laki Indonesia abad ke-20
-summary: Hisar Sahat Maruli Sitompul ( ) adalah seorang aktor Indonesia. Ia telah dinominasikan untuk beberapa penghargaan, termasuk enam Piala Citra Festival Film Indonesia dan memenangkan tiga diantaranya, termasuk aktor terbaik untuk perannya di
-tags: pemeran laki-laki indonesia abad ke-20, pemeran film laki-laki indonesia, tokoh batak, maruli, sitompul
+summary: Hisar Sahat Maruli Sitompul adalah seorang aktor Indonesia. Ia telah dinominasikan untuk beberapa penghargaan, termasuk enam Piala Citra Festival Film Indonesia dan memenangkan tiga diantaranya, termasuk aktor terbaik untuk perannya di
+tags: pemeran film laki-laki indonesia, tokoh batak, maruli, sitompul
 ---
 
-Hisar Sahat Maruli Sitompul ( ) adalah seorang aktor Indonesia. Ia telah dinominasikan untuk beberapa penghargaan, termasuk enam Piala Citra Festival Film Indonesia dan memenangkan tiga diantaranya, termasuk aktor terbaik untuk perannya di film Laki-Laki dari Nusakambangan .
+Hisar Sahat Maruli Sitompul adalah seorang aktor Indonesia. Ia telah dinominasikan untuk beberapa penghargaan, termasuk enam Piala Citra Festival Film Indonesia dan memenangkan tiga diantaranya, termasuk aktor terbaik untuk perannya di film Laki-Laki dari Nusakambangan.
 ## Keluarga
 Maruli Sitompul merupakan putra pertama dari enam bersaudara dari pasangan Bpk A. Ph Sitompul dan Ibu Simamora Purba. Ia memiliki lima orang adik yaitu Dra. Juliana Sitompul, Dra. Hasiholan Sitompul, Pdt. DR. Tiurlan Basaria Sitompul, S.Th., M.A., Irjen. Pol. Prof. DR. DPM Sitompul, SH., M.H., dan Drs. Firman Sitompul. Maruli Sitompul memiliki seorang isteri bernama: Maria Fransisca Soesilowati dan tiga orang anak laki-laki: DR. Drg. Poul D.H. Sitompul, G.M.H., M.M., Ir. Daniel B.M Sitompul, M.Psi, dan Yusak E. Sitompul. Anak pertamanya DR. Drg. Poul D.H. Sitompul, G.M.H., M.M menikah dengan Pramesti,S.E dan memiliki putera: Timothy Wisnu H.P. Sitompul, S.Ars., M. Ars.
 ## Karier

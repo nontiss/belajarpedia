@@ -1,11 +1,11 @@
 ---
 title: Kereta api Parahyangan
 category: Kereta api penumpang bernama di Indonesia
-summary: Kereta api Parahyangan merupakan layanan kereta api penumpang kelas campuran ( ) yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – dan sebaliknya.
-tags: kereta api penumpang bernama di indonesia, kereta api eksekutif, kereta api ekonomi premium, kereta, parahyangan
+summary: Kereta api Parahyangan merupakan layanan kereta api penumpang kelas campuran yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – dan sebaliknya.
+tags: kereta api eksekutif, kereta api ekonomi premium, kereta, parahyangan
 ---
 
-Kereta api Parahyangan merupakan layanan kereta api penumpang kelas campuran ( ) yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – dan sebaliknya.
+Kereta api Parahyangan merupakan layanan kereta api penumpang kelas campuran yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – dan sebaliknya.
 Kereta api Parahyangan menawarkan pilihan perjalanan pada pagi hingga malam hari untuk kedua arah serta menempuh jarak sekitar 169 km dalam waktu rata-rata 2 jam 59 menit.
 ## Sejarah
 ## Kereta api Parahyangan (1971–2010)
@@ -26,7 +26,7 @@ Sejak tidak diberlakukan kebijakan kereta aling-aling pada pertengahan tahun 201
 Sejak 25 Oktober 2016, layanan kelas bisnis kereta api Argo Parahyangan diubah menjadi kelas ekonomi plus. Rangkaian kereta kelas ekonomi plus yang digunakan berupa rangkaian kereta buatan INKA keluaran 2016—pernah digunakan untuk pengoperasian kereta api Mutiara Selatan maupun kereta api lain. Namun, diketahui kereta ekonomi plus memiliki ruang antarkursi yang sempit, sehingga dikeluhkan oleh pengguna. Pada masa ini, jumlah perjalanan dilakukan penambahan sebagai respons atas peningkatan permintaan.
 ## 2017–2023: Masa keemasan dan Argo Parahyangan Excellence
 Pada rentang tahun 2017 hingga 2019, kereta api ini mulai beroperasi menggunakan rangkaian kereta buatan INKA kelas ekonomi premium keluaran 2017 dan kelas eksekutif berbahan baja nirkarat keluaran 2018 pada layanan kereta api tambahan. Selain itu, kereta api ini mulai melayani layanan priority pada 9 Maret 2018.
-Kereta api Argo Parahyangan reguler dilakukan penggantian rangkaian kereta secara keseluruhan dengan rangkaian kereta buatan INKA berbahan baja nirkarat mulai tahun 2019. KAI meluncurkan layanan kereta api dengan waktu tempuh yang lebih singkat (2 jam 50 menit), yaitu Argo Parahyangan Excellence , mulai 1 Oktober 2019.
+Kereta api Argo Parahyangan reguler dilakukan penggantian rangkaian kereta secara keseluruhan dengan rangkaian kereta buatan INKA berbahan baja nirkarat mulai tahun 2019. KAI meluncurkan layanan kereta api dengan waktu tempuh yang lebih singkat (2 jam 50 menit), yaitu Argo Parahyangan Excellence, mulai 1 Oktober 2019.
 Sesuai dengan grafik perjalanan kereta api (Gapeka) tahun 2021, kereta api ini memiliki empat perjalanan pulang-pergi secara reguler dan enam kali perjalanan kereta api fakultatif.
 ## 2023–2025: Kereta Panoramic dan akhir pengoperasian
 Per 3 Februari 2023, kereta api Argo Parahyangan mendapatkan tambahan layanan Kereta Panoramic yang dioperasikan sepanjang bulan Februari 2023 pada hari Jumat untuk nomor KA 44A dan Minggu untuk nomor KA 51A.

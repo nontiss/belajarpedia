@@ -2,7 +2,7 @@
 title: Subsidi pertanian
 category: Ekonomika pertanian
 summary: Subsidi pertanian adalah subsidi dari pemerintah yang dibayarkan kepada petani dan pelaku agribisnis untuk melengkapi sumber pendapatan mereka, mengelola suplai komoditas pertanian, dan memengaruhi permintaan dan penawaran komoditas tertent
-tags: ekonomika pertanian, kebijakan pertanian, subsidi pertanian, subsidi, pertanian
+tags: kebijakan pertanian, subsidi pertanian, subsidi, pertanian
 ---
 
 Subsidi pertanian adalah subsidi dari pemerintah yang dibayarkan kepada petani dan pelaku agribisnis untuk melengkapi sumber pendapatan mereka, mengelola suplai komoditas pertanian, dan memengaruhi permintaan dan penawaran komoditas tertentu. Komoditas yang disubsidi bervariasi mulai dari hasil tanaman sampai hasil peternakan. Subsidi dapat berupa secara keseluruhan pada suatu komoditas, atau hanya pada tujuan penggunaan tertentu saja (misal pada program makanan sekolah).

@@ -1,11 +1,11 @@
 ---
 title: Hijrah
 category: Islam
-summary: Hijrah (bahasa Arab: هِجْرَة ) adalah perpindahan/migrasi Nabi Muhammad dan pengikutnya dari Makkah ke Madinah pada bulan Juni tahun 622.
-tags: islam, sejarah islam, istilah islam, hijrah
+summary: Hijrah (bahasa Arab: هِجْرَة) adalah perpindahan/migrasi Nabi Muhammad dan pengikutnya dari Makkah ke Madinah pada bulan Juni tahun 622.
+tags: sejarah islam, istilah islam, hijrah
 ---
 
-Hijrah (bahasa Arab: هِجْرَة ) adalah perpindahan/migrasi Nabi Muhammad dan pengikutnya dari Makkah ke Madinah pada bulan Juni tahun 622.
+Hijrah (bahasa Arab: هِجْرَة) adalah perpindahan/migrasi Nabi Muhammad dan pengikutnya dari Makkah ke Madinah pada bulan Juni tahun 622.
 ## Latar belakang
 Awalnya dalam menyebarkan agamanya di Makkah, Nabi Muhammad kerap melakukannya dengan mencaci maki sesembahannya orang-orang Quraisy. Namun rakyat Quraisy bersabar dan hanya mengancam bahwa mereka akan menghina balik sesembahan Nabi Muhammad bila beliau tetap melakukannya. Sehingga turunlah ayat Quran 6:108.
 Seorang sahabat Nabi, Abdullah bin Amru melaporkan, ketika dirinya sedang bersama orang-orang musyrik di Hijr, mereka menyebut-nyebut soal Rasulullah, mereka berkata: "Kita tidak pernah bersabar menghadapi seseorang seperti kesabaran kita terhadap lelaki ini. Ia merendahkan kita, mencela nenek moyang kita, mencerca agama kita, memecah-belah kita, dan menghina sesembahan kita. Sungguh, kita sudah sangat bersabar terhadapnya dalam menghadapi perkara besar ini."
@@ -21,7 +21,7 @@ Pada tahun 9 Sebelum Tarikh Hijriah (613 M) atau tahun 7 Sebelum Tarikh Hijriah 
 Setelah kematian Abu Thalib, dan perselisihan dengan orang-orang Quraisy semakin meningkat. Nabi Muhammad pun berkeputusan untuk memerintahkan kepada kaum muslimin di Makkah untuk berhijrah menuju Madinah. Di sana beliau telah terlebih dahulu mendapatkan pengikut dari suku Aws dan Khazraj. Mereka merupakan dua suku yang berasal dari Yaman yang bermigrasi ke Madinah setelah bocornya bendungan Ma'rib di Yaman. Saat kedua suku tersebut tiba di Madinah di sana sudah terdapat suku-suku Yahudi yang menempati kota tersebut.
 Sebelum hijrah, penduduk Madinah telah banyak diislam oleh sahabat Mushab bin Umair sehingga kondisi Madinah telah kondusif menerima muslimin Mekah. Para sahabat Nabi terlebih dahulu melakukan hijrah berbondong-bondong ratusan orang ke Madinah seperti Umar bin Khathab dan lainnya.
 Pemuka suku Quraisy tengah mengadakan diskusi untuk pembunuhan Nabi Muhammad di Darun Nadwah. Mereka menyepakati untuk mengutus masing-masing satu pemuda dari tiap kabilah untuk membunuh menggunakan tebasan pedang. Tujuannya agar masing-masing kabilah bekerja sama sehingga Bani Hasyim tidak dapat memberikan serangan balasan dan harus membayar tebusan.
-Nabi Muhammad telah mengetahui rencana pembunuhan atas dirinya. Pada malam pertemuan para pemuka suku Quraisy, ia bersama dengan Abu Bakar Ash-Shiddiq telah memulai hijrah ke Madinah sesuai dengan perintah dalam al-Qur'an Surat al-Baqarah ayat 218 : "Sesungguhnya orang-orang yang beriman dan orang-orang yang berhijrah dan berjihad di jalan Allah, mereka itulah yang mengharapkan rahmat Allah. Dan Allah Maha Pengampun, Maha Penyayang." Setelah beberapa hari perjalan di mana sempat singgah di Jabal Tsur, akhirnya, Nabi Muhammad tiba di Madinah dengan selamat meskipun selama perjalanan dikejar oleh utusan-utusan pilihan dari suku Quraisy.
+Nabi Muhammad telah mengetahui rencana pembunuhan atas dirinya. Pada malam pertemuan para pemuka suku Quraisy, ia bersama dengan Abu Bakar Ash-Shiddiq telah memulai hijrah ke Madinah sesuai dengan perintah dalam al-Qur'an Surat al-Baqarah ayat 218: "Sesungguhnya orang-orang yang beriman dan orang-orang yang berhijrah dan berjihad di jalan Allah, mereka itulah yang mengharapkan rahmat Allah. Dan Allah Maha Pengampun, Maha Penyayang." Setelah beberapa hari perjalan di mana sempat singgah di Jabal Tsur, akhirnya, Nabi Muhammad tiba di Madinah dengan selamat meskipun selama perjalanan dikejar oleh utusan-utusan pilihan dari suku Quraisy.
 Pada September 622, Nabi Muhammad pun membawa pengikutnya berhijrah ke Yatsrib, utara Mekkah. Yatsrib kemudian berubah nama menjadi Madinat an-Nabi, yang berarti "kota Nabi", tetapi kata an-Nabi menghilang, dan hanya disebut Madinah, yang berarti "kota". Penanggalan Islam yang disebut Hijriah dicetuskan oleh Ali bin Abi Thalib pada tahun 638 atau 17 tahun setelah peristiwa hijrah. Kota tempat tinggal Nabi Muhammad disebut Madinah dan wilayah sekitarnya disebut Yatsrib.
 ## Catatan kaki
 

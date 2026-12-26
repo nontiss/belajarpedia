@@ -2,7 +2,7 @@
 title: Solvasi
 category: Proses kimia
 summary: Solvasi adalah proses di mana ion dan molekul dikelilingi oleh molekul pelarut yang memiliki susunan tertentu. Faktor yang dapat memengaruhi solvasi adalah sifat zat terlarut dan sifat zat pelarut.
-tags: proses kimia, larutan, solvasi
+tags: larutan, solvasi
 ---
 
 Solvasi adalah proses di mana ion dan molekul dikelilingi oleh molekul pelarut yang memiliki susunan tertentu. Faktor yang dapat memengaruhi solvasi adalah sifat zat terlarut dan sifat zat pelarut.

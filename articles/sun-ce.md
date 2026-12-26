@@ -1,11 +1,11 @@
 ---
 title: Sun Ce
 category: Kelahiran 175
-summary: Sun Ce ( Bo Fu , 175-200) adalah seorang jenderal militer pada masa Dinasti Han dan Zaman Tiga Negara di Tiongkok. Ia merupakan anak sulung dari Sun Jian.
-tags: kelahiran 175, kematian 200, tokoh zaman tiga negara
+summary: Sun Ce (Bo Fu, 175-200) adalah seorang jenderal militer pada masa Dinasti Han dan Zaman Tiga Negara di Tiongkok. Ia merupakan anak sulung dari Sun Jian.
+tags: kematian 200, tokoh zaman tiga negara
 ---
 
-Sun Ce ( Bo Fu , 175-200) adalah seorang jenderal militer pada masa Dinasti Han dan Zaman Tiga Negara di Tiongkok. Ia merupakan anak sulung dari Sun Jian. Setelah kematian ayahnya saat ia berusia 17 tahun, ia menggantikan ayahnya untuk memerintah. Ia memiliki sahabat bernama Zhou Yu yang ahli dalam strategi. Bersama dengan Zhang Zhao dan Zhou Yu, ia berhasil membangun dasar bagi Negara Sun Wu, yang kaisar pertamanya adalah saudara Sun Ce yang lebih muda, Sun Quan. Sun Ce diberikan nama anumerta Pangeran Huan dari Changsha .
+Sun Ce (Bo Fu, 175-200) adalah seorang jenderal militer pada masa Dinasti Han dan Zaman Tiga Negara di Tiongkok. Ia merupakan anak sulung dari Sun Jian. Setelah kematian ayahnya saat ia berusia 17 tahun, ia menggantikan ayahnya untuk memerintah. Ia memiliki sahabat bernama Zhou Yu yang ahli dalam strategi. Bersama dengan Zhang Zhao dan Zhou Yu, ia berhasil membangun dasar bagi Negara Sun Wu, yang kaisar pertamanya adalah saudara Sun Ce yang lebih muda, Sun Quan. Sun Ce diberikan nama anumerta Pangeran Huan dari Changsha.
 ## Masa muda
 Lahir tahun 175, Sun Ce merupakan anak tertua dari 5 anak laki-laki Sun Jian. Sewaktu Sun Jian berkuasa di Chang Sa, Sun Ce bertemu dengan Zhou Yu, mereka belajar bersama dan bersahabat karib, hingga akhirnya bersumpah saudara.
 Tahun 192, Sun Jian diminta oleh Yuan Shu untuk menyerang Liu Biao di daerah Jing dan Sun Ce mengikuti perang tersebut. Ini merupakan perang pertama Sun Ce yang saat itu berusia 16 tahun. Sungguh sangat disayangkan Sun Jian wafat di perang ini karena taktik Huang Zu. Sun Ce membawa jasad ayahnya ke Qu'E untuk dimakamkan. Setelah ini Sun Ce menjadi kepala keluarga Sun, dan dia memilih untuk mengabdi kepada Yuan Shu.

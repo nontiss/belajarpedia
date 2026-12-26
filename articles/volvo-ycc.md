@@ -2,7 +2,7 @@
 title: Volvo YCC
 category: Kendaraan Volvo
 summary: Volvo YCC (singkatan dari "Your Concept Car") adalah mobil konsep karya produsen mobil Volvo yang dipresentasikan pada tahun 2004, dengan tujuan untuk memenuhi kebutuhan para pengemudi wanita.
-tags: kendaraan volvo, volvo
+tags: volvo
 ---
 
 Volvo YCC (singkatan dari "Your Concept Car") adalah mobil konsep karya produsen mobil Volvo yang dipresentasikan pada tahun 2004, dengan tujuan untuk memenuhi kebutuhan para pengemudi wanita. Untuk hal ini, pada musim semi tahun 2001, Volvo membentuk tim perancang yang seluruhnya wanita. Perancangan mobil ini adalah suatu bentuk penelitian besar-besaran terhadap masalah ergonomik yang difokuskan untuk wanita. Orang-orang yang terlibat dalam berbagai tahapan perancangannya adalah: Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia Charwick, Anna Rosén, Lena Ekelund, dan Tatiana Butovitsch Temm.

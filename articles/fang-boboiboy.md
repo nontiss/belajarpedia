@@ -1,11 +1,11 @@
 ---
 title: Fang (BoBoiBoy)
 category: BoBoiBoy
-summary: Fang (lahir pada 13 April adalah salah satu tokoh fiktif dalam seri animasi BoBoiBoy. Ia seorang teman dan mantan musuh BoBoiBoy. Meskipun tetap bersaing dengan BoBoiBoy tetapi dia bersedia untuk membantunya ketika masalah datang.
-tags: boboiboy, pahlawan super
+summary: Fang lahir pada 13 April adalah salah satu tokoh fiktif dalam seri animasi BoBoiBoy. Ia seorang teman dan mantan musuh BoBoiBoy. Meskipun tetap bersaing dengan BoBoiBoy tetapi dia bersedia untuk membantunya ketika masalah datang.
+tags: pahlawan super
 ---
 
-Fang (lahir pada 13 April adalah salah satu tokoh fiktif dalam seri animasi BoBoiBoy. Ia seorang teman dan mantan musuh BoBoiBoy. Meskipun tetap bersaing dengan BoBoiBoy tetapi dia bersedia untuk membantunya ketika masalah datang. Dia memiliki kekuatan untuk memanipulasi bayang, dan mampu untuk menghasilkan bayang yang berbentuk hewan untuk digunakan di dalam pertarungan. Dia juga memiliki banyak pengalaman dibandingkan teman-temannya yang lain.
+Fang lahir pada 13 April adalah salah satu tokoh fiktif dalam seri animasi BoBoiBoy. Ia seorang teman dan mantan musuh BoBoiBoy. Meskipun tetap bersaing dengan BoBoiBoy tetapi dia bersedia untuk membantunya ketika masalah datang. Dia memiliki kekuatan untuk memanipulasi bayang, dan mampu untuk menghasilkan bayang yang berbentuk hewan untuk digunakan di dalam pertarungan. Dia juga memiliki banyak pengalaman dibandingkan teman-temannya yang lain.
 ## Sejarah
 ## Sejarah awal
 Diceritakan dalam komik khusus BoBoiBoy Galaxy: Ledakan Cahaya, Fang dilahirkan dan dibesarkan disebuah planet bernama Planet GogoBugi di bawah jagaan ibu dan bapak dan abang lelakinya yang bernama Kaizo. Pada suatu ketika saat dia masih kecil, planetnya telah diserang oleh pemimpin tim Tengkotak bernama Bora Ra yang ingin menangkap sebuah Power Sphera bernama EnerBot, maka Kaizo membawanya keluar dari planet tersebut. Tidak lama setelah mereka ditemui dan diserang oleh Bora Ra, mereka akhirnya diselamatkan oleh seorang laksamana bernama Maskmana.

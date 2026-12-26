@@ -2,7 +2,7 @@
 title: Universitas Teknologi Digital Indonesia
 category: Perguruan tinggi swasta di Yogyakarta
 summary: Universitas Teknologi Digital Indonesia (UTDI) adalah sebuah universitas swasta di Bantul, Yogyakarta. Didirikan pada 30 Juni 1979, universitas ini sebelumnya bernama STMIK Akakom—akronim dari "Akademi Aplikasi Komputer"—hingga 2021.
-tags: perguruan tinggi swasta di yogyakarta, universitas, teknologi, digital
+tags: universitas, teknologi, digital
 ---
 
 Universitas Teknologi Digital Indonesia (UTDI) adalah sebuah universitas swasta di Bantul, Yogyakarta. Didirikan pada 30 Juni 1979, universitas ini sebelumnya bernama STMIK Akakom—akronim dari "Akademi Aplikasi Komputer"—hingga 2021.

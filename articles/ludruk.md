@@ -1,11 +1,11 @@
 ---
 title: Ludruk
 category: Ludruk
-summary: Ludruk ( ; baca: Ludruk ) adalah suatu kesenian drama tradisional dari Jawa Timur.
-tags: ludruk, seni di indonesia, budaya jawa
+summary: Ludruk (baca: Ludruk) adalah suatu kesenian drama tradisional dari Jawa Timur.
+tags: seni di indonesia, budaya jawa
 ---
 
-Ludruk ( ; baca: Ludruk ) adalah suatu kesenian drama tradisional dari Jawa Timur. Ludruk merupakan seni teater tradisional yang diperagakan oleh sebuah grup kesenian yang dipergelarkan di sebuah panggung dengan mengambil cerita tentang kehidupan rakyat sehari-hari, cerita perjuangan, dan sebagainya yang diselingi dengan lawakan dan diiringi dengan gamelan sebagai musik. Ludruk merupakan salah satu jenis drama.
+Ludruk (baca: Ludruk) adalah suatu kesenian drama tradisional dari Jawa Timur. Ludruk merupakan seni teater tradisional yang diperagakan oleh sebuah grup kesenian yang dipergelarkan di sebuah panggung dengan mengambil cerita tentang kehidupan rakyat sehari-hari, cerita perjuangan, dan sebagainya yang diselingi dengan lawakan dan diiringi dengan gamelan sebagai musik. Ludruk merupakan salah satu jenis drama.
 ## Karakter pertunjukan
 Dialog atau monolog dalam ludruk bersifat menghibur dan memiliki tujuan untuk membuat penontonnya tertawa, menggunakan bahasa khas Surabaya, meski kadang-kadang ada bintang tamu dari daerah lain seperti Jombang, Malang, Madura, atau Madiun dengan logat yang berbeda. Bahasa lugas yang digunakan pada ludruk, membuatnya mudah dimengerti oleh semua orang.
 Sebuah pementasan ludruk biasa dimulai dengan Tari Remo sebagai pembukaan dan diselingi dengan pementasan seorang tokoh yang memerankan "Pak Sakera", seorang jawara Madura. Pementasan berlangsung dengan disisipi lawakan. Semua tokoh diperankan oleh laki-laki. Tokoh wanita di seni ini diperankan oleh pemeran laki-laki yang berdandan seperti wanita atau disebut juga tandak.

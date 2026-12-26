@@ -1,11 +1,11 @@
 ---
 title: Ruyandi Hutasoit
 category: Tokoh Batak
-summary: Pdt. dr. Ruyandi Hutasoit , Sp.U, M.A. ( ) adalah Ketua Umum Partai Damai Sejahtera periode 2001—2009.
-tags: tokoh batak, tokoh batak toba, marga hutasoit, ruyandi, hutasoit
+summary: Pdt. dr. Ruyandi Hutasoit, Sp.U, M.A. adalah Ketua Umum Partai Damai Sejahtera periode 2001—2009.
+tags: tokoh batak toba, marga hutasoit, ruyandi, hutasoit
 ---
 
-Pdt. dr. Ruyandi Hutasoit , Sp.U, M.A. ( ) adalah Ketua Umum Partai Damai Sejahtera periode 2001—2009.
+Pdt. dr. Ruyandi Hutasoit, Sp.U, M.A. adalah Ketua Umum Partai Damai Sejahtera periode 2001—2009.
 ## Latar Belakang
 Ruyandi adalah anak bungsu dari enam bersaudara. Ayahnya adalah Manixius Hutasoit (alm). Sang ayah pernah menjadi Sekretaris Jenderal Pendidikan & Kebudayaan dan Bapenas sekaligus salah seorang tokoh Parkindo yang berasal dari Siborongborong, Tapanuli Utara, Sumatera Utara. Ibunya adalah Raden Mantria (alm). Semasa hidup, ibunya dipercaya untuk memimpin beberapa lembaga, seperti menjadi Ketua Mata Indonesia, Ketua Perwari, Ketua Kowani, dan Ketua Keluarga Berencana Nasional. Ibunya berasal dari Bandung, Jawa Barat.
 Pada 1980, ia berhasil menyelesaikan studi kedokteran di UKI dan menikah dengan Dra Ophelia Hutasoit pada 31 Oktober 1981. Periode 1986-1988, Ruyandi meneruskan pendidikan pasca-sarjana dalam bidang urologi di Free University Amsterdam. Pada tahun 1996, ia memperoleh gelar Spesialis Urologi (Sp.U) dari Universitas Indonesia dan Master of Art (MA) bidang Pastoral Konseling dari STT Doulos Jakarta.

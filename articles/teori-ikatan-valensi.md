@@ -2,11 +2,11 @@
 title: Teori ikatan valensi
 category: Ikatan kimia
 summary: Dalam kimia, teori ikatan valensi atau teori ikatan valens menjelaskan sifat ikatan kimia dalam suatu molekul dari sudut valensi atom.
-tags: ikatan kimia, teori kimia, teori, ikatan, valensi
+tags: teori kimia, teori, ikatan, valensi
 ---
 
 Dalam kimia, teori ikatan valensi atau teori ikatan valens menjelaskan sifat ikatan kimia dalam suatu molekul dari sudut valensi atom. Teori ini menyimpulkan suatu aturan bahwa atom pusat dalam suatu molekul cenderung untuk membentuk ikatan elektron ganda sesuai dengan batasan geometris seperti kurang lebih ditentukan oleh aturan oktet.
-Pada tahun 1916, G.N. Lewis mengusulkan suatu ikatan kimia yang terbentuk melalui interaksi dua elektron yang berbagi ikatan ( shared bonding electron ) dengan representasi molekul seperti struktur Lewis. Dengan menggunakan teori Heitler-London (1927), untuk pertama kalinya dimungkinkan untuk menghitung sifat hidrogen berdasarkan pertimbangan mekanika kuantum. Dua konsep utama lain dalam teori ikatan valensi adalah resonansi (1928) dan hibridisasi orbital (1930) yang dikembangkan oleh Linus Pauling.
+Pada tahun 1916, G.N. Lewis mengusulkan suatu ikatan kimia yang terbentuk melalui interaksi dua elektron yang berbagi ikatan (shared bonding electron) dengan representasi molekul seperti struktur Lewis. Dengan menggunakan teori Heitler-London (1927), untuk pertama kalinya dimungkinkan untuk menghitung sifat hidrogen berdasarkan pertimbangan mekanika kuantum. Dua konsep utama lain dalam teori ikatan valensi adalah resonansi (1928) dan hibridisasi orbital (1930) yang dikembangkan oleh Linus Pauling.
 ## Sejarah
 Berdasarkan teori Bohr, diketahui bahwa teori Lewis-Langmuir tentang ikatan kovalen gagal menjawab pertanyaan mendasar mengenai alasan mengapa atom membentuk ikatan, atau mengapa molekul lebih stabil jika ada minimal dua atom yang membentuknya.
 Dengan menggunakan mekanika kuantum, dua fisikawan Jerman Walter Heitler dan Fritz London (1927) akhirnya berhasil menjelaskan pembentukan molekul hidrogen dengan penyelesaian persamaan gelombang sistem yang terdiri atas dua atom hidrogen melalui pendekatan valensi atom.
@@ -36,7 +36,7 @@ Berikut merupakan contoh formasi ikatan sigma dari orbital s dan p yang saling t
 Teori ikatan valensi mengasumsikan bahwa sebuah ikatan kimia terbentuk ketika dua valensi elektron bekerja dan menjaga dua inti atom bersama. Oleh karena efek penurunan energi sistem, teori ini berlaku dengan baik pada molekul diatomik. Menurut teori ini, elektron-elektron dalam molekul menempati orbital-orbital atom dari masing-masing atom.
 Penerapan teori ikatan valensi pada molekul diatomik dapat dilihat pada pembentukan molekul H 2 dari atom H seperti yang telah dijabarkan di atas.
 ## Penerapan teori ikatan valensi pada molekul poliatomik
-Teori ikatan valensi dapat juga diterapkan dalam molekul poliatomik beriringan dengan teori hibridisasi molekul. Dalam contoh ini disajikan penerapan teori ikatan valensi untuk menjelaskan mengenai hibridisasi sp 3 pada molekul metana (CH 4 ).
+Teori ikatan valensi dapat juga diterapkan dalam molekul poliatomik beriringan dengan teori hibridisasi molekul. Dalam contoh ini disajikan penerapan teori ikatan valensi untuk menjelaskan mengenai hibridisasi sp 3 pada molekul metana (CH 4).
 Metana memiliki atom pusat sebuah karbon yang berkoordinasi secara terahedral. Oleh karena itu, atom karbon pusat haruslah memiliki orbital-orbital yang simetri tepat dengan 4 atom hidrogen. Konfigurasi dasar dari karbon adalah:
 Dengan teori ikatan valensi, maka dapat diprediksi bahwa berdasarkan pada keberadaan dua orbital yang terisi setengah, atom C akan membentuk dua buah ikatan kovalen membentuk CH2. Namun CH2 merupakan molekul yang sangat reaktif sehingga teori ikatan valensi saja tidak cukup untuk menjelaskan terbentuknya molekul CH4. Untuk itu, digunakan teori hibridisasi, di mana langkah awal adalah eksitasi satu atau lebih elektron valensi C.
 Proton yang membentuk inti hidrogen akan akan menarik salah satu elektron valensi karbon sehingga menyebabkan eksitasi (pemindahan elektron 2s ke orbital 2p) dan terbentuklah ikatan berhibrid sp3.

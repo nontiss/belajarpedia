@@ -1,11 +1,11 @@
 ---
 title: Charge-coupled device
 category: American inventions
-summary: A charge-coupled device ( CCD ) is an integrated circuit containing an array of linked, or coupled, capacitors. Under the control of an external circuit, each capacitor can transfer its electric charge to a neighboring capacitor.
-tags: american inventions, integrated circuits, image processing, charge, coupled
+summary: A charge-coupled device (CCD) is an integrated circuit containing an array of linked, or coupled, capacitors. Under the control of an external circuit, each capacitor can transfer its electric charge to a neighboring capacitor.
+tags: integrated circuits, image processing, charge, coupled
 ---
 
-A charge-coupled device ( CCD ) is an integrated circuit containing an array of linked, or coupled, capacitors. Under the control of an external circuit, each capacitor can transfer its electric charge to a neighboring capacitor. CCD sensors are a major technology used in digital imaging.
+A charge-coupled device (CCD) is an integrated circuit containing an array of linked, or coupled, capacitors. Under the control of an external circuit, each capacitor can transfer its electric charge to a neighboring capacitor. CCD sensors are a major technology used in digital imaging.
 In a CCD image sensor, pixels are represented by p-doped metal–oxide–semiconductor (MOS) capacitors. These MOS capacitors, the basic building blocks of a CCD,
 While CCDs once had significant quality advantages over CMOS sensors, advances in technology since the 2010s have narrowed this gap significantly. As of 2025, CCD sensors accounted for only 7% of the image sensor market, with the majority of remaining CCD demand attributed to astronomical observation and medical imaging where factors such as CCDs' lower noise and truer colors can outweigh cost and ease of manufacturing.
 ## History

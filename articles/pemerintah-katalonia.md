@@ -1,11 +1,11 @@
 ---
 title: Pemerintah Katalonia
 category: Katalonia
-summary: Generalitat de Catalunya , atau Pemerintah Katalonia , adalah sebuah pranata otonomi yang berada di Katalonia yang dewasa ini merupakan sebuah wilayah dan bagian dari negara kesatuan Spanyol. Pranata ini berasal dari Abad Pertengahan.
-tags: katalonia, spanyol, pemerintah
+summary: Generalitat de Catalunya, atau Pemerintah Katalonia, adalah sebuah pranata otonomi yang berada di Katalonia yang dewasa ini merupakan sebuah wilayah dan bagian dari negara kesatuan Spanyol. Pranata ini berasal dari Abad Pertengahan.
+tags: spanyol, pemerintah
 ---
 
-Generalitat de Catalunya , atau Pemerintah Katalonia , adalah sebuah pranata otonomi yang berada di Katalonia yang dewasa ini merupakan sebuah wilayah dan bagian dari negara kesatuan Spanyol. Pranata ini berasal dari Abad Pertengahan.
+Generalitat de Catalunya, atau Pemerintah Katalonia, adalah sebuah pranata otonomi yang berada di Katalonia yang dewasa ini merupakan sebuah wilayah dan bagian dari negara kesatuan Spanyol. Pranata ini berasal dari Abad Pertengahan.
 ## Daftar kepala Pemerintah
 Berenguer de Cruïlles 1359-1362
 Romeu Sescomes 1363-1364

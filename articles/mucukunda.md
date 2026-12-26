@@ -2,12 +2,12 @@
 title: Mucukunda
 category: Raja dalam mitologi Hindu
 summary: Dalam mitologi Hindu, Mucukunda adalah seorang raja dari kalangan dinasti Surya, putra Mandata, dan disebut "Raja Para Manusia".
-tags: raja dalam mitologi hindu, tokoh mahabharata, mucukunda
+tags: tokoh mahabharata, mucukunda
 ---
 
 Dalam mitologi Hindu, Mucukunda adalah seorang raja dari kalangan dinasti Surya, putra Mandata, dan disebut "Raja Para Manusia".
 ## Jenderal para dewa
-Menurut mitologi Hindu yang tercatat dalam kitab-kitab Purana , pada suatu masa lampau, para dewa yang dipimpin Indra terlibat peperangan melawan para asura yang dipimpin Tarakasura. Dalam keadaan terdesak, mereka memohon bantuan kepada Mucukunda. Setelah Mucukunda setuju, ia berangkat ke dunia para dewa. Selama bertahun-tahun di sana, ia membantu para dewa memenangkan peperangan melawan Tarakasura. Pengabdiannya telah membuatnya jauh dari kenikmatan duniawi. Akhirnya masa pengabdian Mucukunda berakhir setelah Kartikeya, putra Siwa diangkat menjadi jenderal para dewa.
+Menurut mitologi Hindu yang tercatat dalam kitab-kitab Purana, pada suatu masa lampau, para dewa yang dipimpin Indra terlibat peperangan melawan para asura yang dipimpin Tarakasura. Dalam keadaan terdesak, mereka memohon bantuan kepada Mucukunda. Setelah Mucukunda setuju, ia berangkat ke dunia para dewa. Selama bertahun-tahun di sana, ia membantu para dewa memenangkan peperangan melawan Tarakasura. Pengabdiannya telah membuatnya jauh dari kenikmatan duniawi. Akhirnya masa pengabdian Mucukunda berakhir setelah Kartikeya, putra Siwa diangkat menjadi jenderal para dewa.
 Mucukunda mohon pamit kepada Indra setelah masa pengabdiannya berakhir, sebelum kembali ke Bumi untuk melanjutkan pemerintahannya yang ia tinggalkan selama perang bertahun-tahun di alam para dewa. Indra menegaskan bahwa Mucukunda tidak akan berjumpa lagi dengan keluarganya dan tak dapat lagi melanjutkan pemerintahannya, sebab satu tahun di dunia para dewa setara dengan 3060 tahun di Bumi. Maka dari itu, ribuan tahun telah berlalu di dunia manusia meskipun Mucukunda hanya menghabiskan waktu beberapa tahun di alam para dewa.
 Didasari rasa terima kasih atas bantuan Mucukunda selama bertahun-tahun, Indra memberi kesempatan kepadanya untuk meminta suatu anugerah, selain moksa (pembebasan dari samsara). Mucukunda berkata bahwa ia telah lelah dalam pertarungan yang panjang. Ia ingin beristirahat dalam jangka waktu panjang, sehingga ia meminta anugerah agar bisa tidur lelap dalam jangka waktu yang lama, dan siapa pun yang berusaha membangunkannya dengan paksa akan terbakar oleh api kemarahannya. Anugerah itu pun dikabulkan oleh Indra. Kemudian, Mucukunda kembali ke dunia manusia dan mencari sebuah gua sebagai tempat beristirahat. Setelah menemukan gua yang cocok, ia pun memulai istirahat panjangnya.
 ## Kematian Kalayawana

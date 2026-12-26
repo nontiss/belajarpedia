@@ -2,7 +2,7 @@
 title: Pangeran Abdoel Kadir
 category: Sejarah Kalimantan
 summary: Pangeran Abdoel Kadir (bin Pangeran Hadji Moesa) adalah Raja Kusan, Batulicin dan Pulau Laut yang memerintah sejak 10 April 1845-1 Januari 1861.
-tags: sejarah kalimantan, raja pulau laut, kematian 1872, pangeran, abdoel
+tags: raja pulau laut, kematian 1872, pangeran, abdoel
 ---
 
 Pangeran Abdoel Kadir (bin Pangeran Hadji Moesa) adalah Raja Kusan, Batulicin dan Pulau Laut yang memerintah sejak 10 April 1845-1 Januari 1861.

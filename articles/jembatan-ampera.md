@@ -1,11 +1,11 @@
 ---
 title: Jembatan Ampera
 category: Jembatan Sungai Musi
-summary: Jembatan Ampera (Jawi: جمبتن أمڤيرا) ( Am anat Pe nderitaan Ra kyat) adalah sebuah jembatan di Kota Palembang, Sumatera Selatan, Indonesia.
-tags: jembatan sungai musi, kota palembang, tempat wisata di sumatera selatan, jembatan, ampera
+summary: Jembatan Ampera (Jawi: جمبتن أمڤيرا) (Am anat Pe nderitaan Ra kyat) adalah sebuah jembatan di Kota Palembang, Sumatera Selatan, Indonesia.
+tags: kota palembang, tempat wisata di sumatera selatan, jembatan, ampera
 ---
 
-Jembatan Ampera (Jawi: جمبتن أمڤيرا) ( Am anat Pe nderitaan Ra kyat) adalah sebuah jembatan di Kota Palembang, Sumatera Selatan, Indonesia. Jembatan Ampera, yang telah menjadi semacam lambang kota, terletak di tengah-tengah Kota Palembang, menghubungkan daerah Seberang Ulu dan Seberang Ilir yang dipisahkan oleh Sungai Musi. Jembatan Ampera merupakan salah satu ikon Kota Palembang yang paling terkenal. Pada tanggal 2 September 2026, Jembatan Ampera resmi ditetapkan sebagai Cagar Budaya Peringkat Nasional oleh Kementerian Kebudayaan.
+Jembatan Ampera (Jawi: جمبتن أمڤيرا) (Am anat Pe nderitaan Ra kyat) adalah sebuah jembatan di Kota Palembang, Sumatera Selatan, Indonesia. Jembatan Ampera, yang telah menjadi semacam lambang kota, terletak di tengah-tengah Kota Palembang, menghubungkan daerah Seberang Ulu dan Seberang Ilir yang dipisahkan oleh Sungai Musi. Jembatan Ampera merupakan salah satu ikon Kota Palembang yang paling terkenal. Pada tanggal 2 September 2026, Jembatan Ampera resmi ditetapkan sebagai Cagar Budaya Peringkat Nasional oleh Kementerian Kebudayaan.
 ## Struktur
 Panjang Jembatan Ampera 1.117 m, lebar 22 m (bagian tengah 71,90 m, berat 944 ton dan dilengkapi pembandul seberat 500 ton), semua bagian tengah bisa diangkat agar kapal-kapal besar bisa lewat tetapi sejak tahun 1970 bagian tengah sudah tidak dapat diangkat lagi. Bandul pemberatnya pada tahun 1990 dibongkar karena dikhawatirkan dapat membahayakan. Tinggi jembatan ini 11,5 m dari atas permukaan air, tinggi menara 63 m dari permukaan tanah dan jarak antara menara 75 m.
 Pada masa kemerdekaan, gagasan itu kembali mencuat. DPRD Peralihan Kota Besar Palembang kembali mengusulkan pembangunan jembatan waktu itu, disebut Jembatan Musi dengan merujuk nama Sungai Musi yang dilintasinya, pada sidang pleno yang berlangsung pada 29 Oktober 1956. Usulan ini sebetulnya tergolong nekat sebab anggaran yang ada di Kota Palembang yang akan dijadikan modal awal hanya sekitar Rp 30.000,00. Pada tahun 1957, dibentuk panitia pembangunan, yang terdiri atas Penguasa Perang Komando Daerah Militer IV/Sriwijaya, Barlian, dan Gubernur Sumatera Selatan, M. Husin. Pendampingnya, Wali kota Palembang, M. Ali Amin, dan Indra Caya. Tim ini melakukan pendekatan kepada Bung Karno agar mendukung rencana itu.

@@ -1,11 +1,11 @@
 ---
 title: Cyc
 category: Common Lisp (programming language) software
-summary: Cyc (pronounced ) is a long-term artificial intelligence (AI) project that aims to assemble a comprehensive ontology and knowledge base that spans the basic concepts and rules about how the world works.
-tags: common lisp (programming language) software, ontology (information science), knowledge bases
+summary: Cyc (pronounced) is a long-term artificial intelligence (AI) project that aims to assemble a comprehensive ontology and knowledge base that spans the basic concepts and rules about how the world works.
+tags: common lisp software, ontology, knowledge bases
 ---
 
-Cyc (pronounced ) is a long-term artificial intelligence (AI) project that aims to assemble a comprehensive ontology and knowledge base that spans the basic concepts and rules about how the world works. Hoping to capture common sense knowledge, Cyc focuses on implicit knowledge. The project began in July 1984 at MCC and was developed later by the Cycorp company.
+Cyc (pronounced) is a long-term artificial intelligence (AI) project that aims to assemble a comprehensive ontology and knowledge base that spans the basic concepts and rules about how the world works. Hoping to capture common sense knowledge, Cyc focuses on implicit knowledge. The project began in July 1984 at MCC and was developed later by the Cycorp company.
 The name "Cyc" (from "encyclopedia") is a registered trademark owned by Cycorp. CycL has a publicly released specification, and dozens of HL (Heuristic Level) modules were described in Lenat and Guha's textbook, but the Cyc inference engine code and the full list of HL modules are Cycorp-proprietary.
 ## History
 The project was begun in July 1984 by Douglas Lenat at the Microelectronics and Computer Technology Corporation (MCC), a research consortium started by two United States–based corporations "to counter a then ominous Japanese effort in AI, the so-called 'fifth-generation' project." From January 1995 on, the project was under active development by Cycorp, where Douglas Lenat was the CEO.
@@ -15,7 +15,7 @@ By 2002, Cyc was described as having "consumed $60 million and 600 person-years 
 In 2008, Cyc resources were mapped to many Wikipedia articles.
 In 2014, Lenat said "We've been keeping a very low profile, mostly intentionally", with no outside investments and no debt.
 ## Knowledge base
-The knowledge base is divided into microtheories . Unlike the knowledge base as a whole, each microtheory must be free from monotonic contradictions. Each microtheory is a first-class object in the Cyc ontology; it has a name that is a regular constant. The concept names in Cyc are CycL terms or constants . It also performs inductive reasoning, statistical machine learning and symbolic machine learning , and abductive reasoning.
+The knowledge base is divided into microtheories. Unlike the knowledge base as a whole, each microtheory must be free from monotonic contradictions. Each microtheory is a first-class object in the Cyc ontology; it has a name that is a regular constant. The concept names in Cyc are CycL terms or constants. It also performs inductive reasoning, statistical machine learning and symbolic machine learning, and abductive reasoning.
 The Cyc inference engine separates the epistemological problem from the heuristic problem. For the latter, Cyc used a community-of-agents architecture in which specialized modules, each with its own algorithm, became prioritized if they could make progress on the sub-problem.
 ## Releases
 ## OpenCyc

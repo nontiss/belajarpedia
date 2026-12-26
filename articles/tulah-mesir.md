@@ -1,22 +1,22 @@
 ---
 title: Tulah Mesir
 category: Tulah Mesir
-summary: Tulah Mesir ( , Makot Mitzrayim ; atau Sepuluh Tulah ( , Eser Ha-Makot ) adalah sepuluh bencana yang didatangkan oleh Tuhan atas bangsa Mesir sebagaimana dikisahkan dalam Kitab Keluaran pasal 7 sampai 12, untuk meyakinkan Firaun agar membeb
-tags: tulah mesir, sejarah israel, paskah yahudi, tulah, mesir
+summary: Tulah Mesir Makot Mitzrayim; atau Sepuluh Tulah (Eser Ha-Makot) adalah sepuluh bencana yang didatangkan oleh Tuhan atas bangsa Mesir sebagaimana dikisahkan dalam Kitab Keluaran pasal 7 sampai 12, untuk meyakinkan Firaun agar membeb
+tags: sejarah israel, paskah yahudi, tulah, mesir
 ---
 
-Tulah Mesir ( , Makot Mitzrayim ; atau Sepuluh Tulah ( , Eser Ha-Makot ) adalah sepuluh bencana yang didatangkan oleh Tuhan atas bangsa Mesir sebagaimana dikisahkan dalam Kitab Keluaran pasal 7 sampai 12, untuk meyakinkan Firaun agar membebaskan bangsa Israel dari perbudakan dan pergi ke tanah Kanaan. Tulah-tulah itu juga sebagai hukuman "kepada semua allah (dewa) di Mesir." Tulah-tulah ini juga disebutkan dalam Al Quran (7,133–136).
+Tulah Mesir Makot Mitzrayim; atau Sepuluh Tulah (Eser Ha-Makot) adalah sepuluh bencana yang didatangkan oleh Tuhan atas bangsa Mesir sebagaimana dikisahkan dalam Kitab Keluaran pasal 7 sampai 12, untuk meyakinkan Firaun agar membebaskan bangsa Israel dari perbudakan dan pergi ke tanah Kanaan. Tulah-tulah itu juga sebagai hukuman "kepada semua allah (dewa) di Mesir." Tulah-tulah ini juga disebutkan dalam Al Quran (7,133–136).
 Kesepuluh tulah tersebut, sesuai urutannya di dalam Alkitab, adalah:
-- ( ) sungai dan semua sumber air berubah menjadi darah hingga menewaskan ikan-ikan dan semua kehidupan air lainnya. ( , Dam )
-- ( ) binatang-binatang amfibi (biasanya diyakini sebagai katak) ( , Tsfardeia )
-- ( ) nyamuk ( , Kinim )
-- ( ) lalat pikat ( , Arov )
-- ( ) penyakit (sampar) pada ternak ( , Dever )
-- ( ) barah yang tidak dapat disembuhkan ( , Sy'khin )
-- ( ) hujan es bercampur api ( , Barad )
-- ( ) belalang ( , Arbeh )
-- ( ) kegelapan ( , Khosyekh )
-- ( ) kematian anak-anak sulung dari semua keluarga Mesir. ( , Makat Bekhorot )
+- sungai dan semua sumber air berubah menjadi darah hingga menewaskan ikan-ikan dan semua kehidupan air lainnya. (Dam)
+- binatang-binatang amfibi (biasanya diyakini sebagai katak) (Tsfardeia)
+- nyamuk (Kinim)
+- lalat pikat (Arov)
+- penyakit (sampar) pada ternak (Dever)
+- barah yang tidak dapat disembuhkan (Sy'khin)
+- hujan es bercampur api (Barad)
+- belalang (Arbeh)
+- kegelapan (Khosyekh)
+- kematian anak-anak sulung dari semua keluarga Mesir. (Makat Bekhorot)
 ## Latar belakang
 Israel (Yakub) sebenarnya dahulu sudah hidup di tanah Kanaan. Namun oleh karena bencana kelaparan yang terjadi selama tujuh tahun, seperti yang sudah diramalkan oleh Yusuf dari mimpi Firaun, Israel dan anak-anaknya pindah ke Mesir. Di sana mereka berkembang menjadi suatu bangsa yang besar jumlahnya, sehingga membuat Firaun yang baru yang tidak mengenal Yusuf, takut kalau-kalau bangsa Israel nantinya akan membelot dan berbalik menyerang Mesir. Sehingga berbagai cara diterapkan oleh Firaun agar bangsa Israel tidak semakin banyak dan tidak memberontak, salah satunya dengan kerja rodi.
 Kerja rodi untuk membangun Mesir ini dibuat oleh Firaun sedemikian beratnya sehingga membuat seluruh bangsa Israel mengeluh. Dikisahkan dalam Alkitab, keluhan bangsa Israel ini terdengar sampai ke telinga Tuhan siang dan malam, sehingga Tuhan akhirnya mengutus seseorang bernama Musa untuk membebaskan bangsa Israel.
@@ -68,7 +68,7 @@ Setelah tulah yang kesepuluh diberlakukan, kedengaranlah jerit tangis dan ratap 
 ## Allah Israel melawan Dewa-dewa Mesir
 Tulah-tulah Mesir dianggap merupakan hukuman "kepada semua dewa di Mesir."
 ## Papirus Ipuwer
-Pada abad ke-19 ditemukan sebuah naskah papirus kuno memuat sebuah sajak Mesir yang dinamakan "Nasihat-nasihat Ipuwer" ( The Admonitions of Ipuwer ), singkatnya "Papirus Ipuwer", atau "Dialog antara Ipuwer dengan Tuhan Semesta" ( The Dialogue of Ipuwer and the Lord of All ). Secara resmi, naskah kuno ini diberi kode Papyrus Leiden I 344 recto . Naskah ini memuat keluhan Ipuwer kepada para dewa mengenai bencana yang menimpa Mesir pada zamannya dan apa yang digambarkannya itu sangat mirip dengan tulah-tulah yang menimpa Mesir sebagaimana dicatat dalam Kitab Keluaran.
+Pada abad ke-19 ditemukan sebuah naskah papirus kuno memuat sebuah sajak Mesir yang dinamakan "Nasihat-nasihat Ipuwer" (The Admonitions of Ipuwer), singkatnya "Papirus Ipuwer", atau "Dialog antara Ipuwer dengan Tuhan Semesta" (The Dialogue of Ipuwer and the Lord of All). Secara resmi, naskah kuno ini diberi kode Papyrus Leiden I 344 recto. Naskah ini memuat keluhan Ipuwer kepada para dewa mengenai bencana yang menimpa Mesir pada zamannya dan apa yang digambarkannya itu sangat mirip dengan tulah-tulah yang menimpa Mesir sebagaimana dicatat dalam Kitab Keluaran.
 Berikut ini sejumlah kutipan dari Papirus Ipuwer yang berkaitan dengan Tulah Mesir:
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Tulah_Mesir

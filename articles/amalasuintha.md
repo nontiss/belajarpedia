@@ -2,7 +2,7 @@
 title: Amalasuintha
 category: Year of birth unknown
 summary: Amalasuintha (495 – 30 April 535) was a ruler of the Ostrogothic Kingdom from 526 to 535. Initially serving as regent for her son Athalaric, she became queen regnant after his premature death.
-tags: year of birth unknown, 535 deaths, 6th-century women monarchs, amalasuintha
+tags: 535 deaths, 6th-century women monarchs, amalasuintha
 ---
 
 Amalasuintha (495 – 30 April 535) was a ruler of the Ostrogothic Kingdom from 526 to 535. Initially serving as regent for her son Athalaric, she became queen regnant after his premature death. Highly educated, Amalasuintha was praised by both Cassiodorus and Procopius for her wisdom and her ability to speak three languages (Greek, Gothic, and Latin). Her status as an independent female monarch and obvious affinity for Roman culture caused discontent among the Gothic nobles in her court, and she was deposed and killed after six months of sole rule. Eastern Roman Emperor Justinian I used her death as a casus belli to invade Italy, setting off the Gothic War.
@@ -20,7 +20,7 @@ The letters of Cassiodorus, chief minister and literary adviser of Amalasuintha,
 ## Arts
 The life of Amalasuintha was made the subject of a tragedy, the first play written by the young Carlo Goldoni and presented at Milan in 1733.
 Romanian poet George Coșbuc wrote a poem entitled Regina Ostrogoților (The Queen of the Ostrogoths) in which Amalasuintha (as Amalasunda) speaks to Theodahad (mentioned as Teodat in the poem) shortly before he kills her.
-Amalasuintha is portrayed by Honor Blackman in the 1968 film The Last Roman . Her character is suffocated to death in a locked bath house.
+Amalasuintha is portrayed by Honor Blackman in the 1968 film The Last Roman. Her character is suffocated to death in a locked bath house.
 ## Eponymy
 Asteroid 650 Amalasuntha is named in her honour. Ranunculus amalasuinthae is a microspecies of Ranunculus auricomus known from Pomerania, among others from a site situated not far from the cemetery of Goths near Grzybnica.
 ## References

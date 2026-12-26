@@ -2,7 +2,7 @@
 title: Kabupaten Asmat
 category: Kabupaten Asmat
 summary: Kabupaten Asmat adalah salah satu kabupaten di Provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Distrik Agats.
-tags: kabupaten asmat, papua selatan, kabupaten di papua selatan, kabupaten, asmat
+tags: papua selatan, kabupaten di papua selatan, kabupaten, asmat
 ---
 
 Kabupaten Asmat adalah salah satu kabupaten di Provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Distrik Agats. Nama kabupaten ini diambil dari nama suku terbesar di wilayah kabupaten ini, yakni Suku Asmat, yang merupakan penduduk asli Kabupaten Asmat. Pada akhir tahun 2024, penduduk di Kabupaten Asmat berjumlah 120.902 jiwa, dengan kepadatan 4 jiwa/km2.

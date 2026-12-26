@@ -2,7 +2,7 @@
 title: Manajemen pemasaran
 category: Bisnis
 summary: Manajemen pemasaran adalah penetapan tujuan-tujuan pemasaran produk bagi suatu organisasi (dengan mempertimbangkan sumber daya internal dan peluang pasar), perencanaan, dan pelaksanaan aktivitas untuk memenuhi tujuan-tujuan tersebut, dan me
-tags: bisnis, pemasaran, manajemen strategis, manajemen
+tags: pemasaran, manajemen strategis, manajemen
 ---
 
 Manajemen pemasaran adalah penetapan tujuan-tujuan pemasaran produk bagi suatu organisasi (dengan mempertimbangkan sumber daya internal dan peluang pasar), perencanaan, dan pelaksanaan aktivitas untuk memenuhi tujuan-tujuan tersebut, dan mengukur kemajuan ke arah pencapaiannya.
@@ -19,8 +19,8 @@ Segmentasi pasar yaitu pemecahan seluruh pasar (yang terlalu besar untuk dilayan
 Strategi pemasaran adalah logika pemasaran, dan berdasarkan itu, unit bisnis diharapkan untuk mencapai sasaran-sasaran pemasarannya. Strategi pemasaran terdiri dari pengambilan keputusan tentang biaya pemasaran dari perusahaan, bauran pemasaran, dan lokasi pemasaran. Manajemen pemasaran harus memutuskan biaya yang perlu dikeluarkan untuk pemasaran dan bagaimana mengalokasikan seluruh anggaran biaya pemasaran untuk berbagai alat dalam bauran pemasaran. Bauran pemasaran adalah campuran dari variabel-variabel pemasaran yang dapat dikendalikan yang digunakan oleh suatu perusahaan untuk mengejar tingkat penjualan yang diinginkan dalam pasar sasaran.
 Setelah sebuah produk dilempar ke pasar sesuai dengan strategi pemasarana awal, akan dibutuhkan perubahan dalam strategi. Strategi akan berbeda sesuai dengan peranan perusahaan tersebut dalam pasar, apakah sebagai perusahaan yang memimpin, penantang, pengikut atau penggarap relung pasar.
 ## Merencanakan program pemasaran
-Variabel paling mendasar dari pemasaran adalah produk , yang merupakan tawaran nyata kepada pasar meliputi ciri-ciri dan wujud produk, kemasan, merk, dan kebijakan pelayanannya.
-Variabel penting lainnya yaitu harga , yakni jumlah uang yang harus dibayar pelanggan untuk memperoleh produk tersebut. Harga perlu disesuaikan dengan nilai produk yang ditawarkan menurut pandangan pelanggan, atau para pelanggan lain akan beralih ke pesaing lainnya untuk memilih produk mereka.
+Variabel paling mendasar dari pemasaran adalah produk, yang merupakan tawaran nyata kepada pasar meliputi ciri-ciri dan wujud produk, kemasan, merk, dan kebijakan pelayanannya.
+Variabel penting lainnya yaitu harga, yakni jumlah uang yang harus dibayar pelanggan untuk memperoleh produk tersebut. Harga perlu disesuaikan dengan nilai produk yang ditawarkan menurut pandangan pelanggan, atau para pelanggan lain akan beralih ke pesaing lainnya untuk memilih produk mereka.
 Variabel berikutnya yaitu tempat karena menunjukkan berbagai kegiatan yang dilakukan perusahaan untuk membuat produk tersedia dan dapat diperoleh bagi konsumen sasaran. Perusahaan perlu memahami berbagai tipe pedagang eceran, pembeli grosir, dan perusahaan-perusahaan distribusi fisik dan bagimana mereka membuat berbagai keputusan.
 Variabel berikutnya yaitu promosi yang menunjuk pada berbagai kegiatan yang dilakukan perusahaan untuk mengomunikasikan kebaikan produknya dan membujuk para pelanggan dan konsumen sasaran untuk membeli produk tersebut.
 ## Melaksanakan dan mengendalikan usaha pemasaran

@@ -1,23 +1,23 @@
 ---
 title: Paraíba
 category: Negara bagian di Brasil
-summary: Paraíba (Tupi : pa'ra a'íba ; ) adalah sebuah negara bagian di Brasil. Terletak di Timur Laut Brasil, Paraíba berbatasan dengan Rio Grande do Norte di utara, Ceará di barat, Pernambuco di selatan, dan Samudra Atlantik di timur.
-tags: negara bagian di brasil
+summary: Paraíba (Tupi: pa'ra a'íba) adalah sebuah negara bagian di Brasil. Terletak di Timur Laut Brasil, Paraíba berbatasan dengan Rio Grande do Norte di utara, Ceará di barat, Pernambuco di selatan, dan Samudra Atlantik di timur.
+tags:
 ---
 
-Paraíba (Tupi : pa'ra a'íba ; ) adalah sebuah negara bagian di Brasil. Terletak di Timur Laut Brasil, Paraíba berbatasan dengan Rio Grande do Norte di utara, Ceará di barat, Pernambuco di selatan, dan Samudra Atlantik di timur. Paraíba adalah negara bagian terpadat ketiga di Timur Laut Brasil; João Pessoa, ibu kota negara bagian ini yang berlokasi di pinggir laut, dan Campina Grande, yang berlokasi lebih ke dalam, masuk ke dalam lima belas besar kotamadya terbesar di Timur Laut Brasil. Negara bagian ini merupakan rumah bagi 1,9% dari populasi Brasil dan menghasilkan 0,9% dari PDB Brasil.
+Paraíba (Tupi: pa'ra a'íba) adalah sebuah negara bagian di Brasil. Terletak di Timur Laut Brasil, Paraíba berbatasan dengan Rio Grande do Norte di utara, Ceará di barat, Pernambuco di selatan, dan Samudra Atlantik di timur. Paraíba adalah negara bagian terpadat ketiga di Timur Laut Brasil; João Pessoa, ibu kota negara bagian ini yang berlokasi di pinggir laut, dan Campina Grande, yang berlokasi lebih ke dalam, masuk ke dalam lima belas besar kotamadya terbesar di Timur Laut Brasil. Negara bagian ini merupakan rumah bagi 1,9% dari populasi Brasil dan menghasilkan 0,9% dari PDB Brasil.
 Negara bagian ini adalah pusat wisata dan industri; terkenal dengan warisan budayanya, iklim yang mendukung, dan keragaman geografisnya, mulai dari pantai tepi laut hingga Dataran Tinggi Borborema.
 ## Sejarah
 Pada pertengahan abad ke-16, pemukim dari Spanyol dan Portugal, mendirikan Filipéia de Nossa Senhora das Neves (sekarang João Pessoa) di muara Sungai Paraíba do Norte.
 Daerah ini ternyata terbukti sempurna untuk produksi gula, sehingga Prancis, Belanda, dan Portugis terus-menerus berjuang untuk menguasai wilayah Paraíba untuk menanam tebu yang menguntungkan. Benteng Santa Catarina, dekat João Pessoa, dibangun untuk melindungi kota dari Belanda, yang menjadi ancaman bagi supremasi Portugis di Brasil.
 ## Demografi
-Menurut sensus IBGE, hingga 2010, terdapat 3.766.528 penduduk yang tinggal di negara bagian ini, dengan kepadatan penduduk 66,7 jiwa/km 2 . Angkanya meliputi: Tingkat urbanisasi: 75,4% (2010), Pertumbuhan populasi: 0,8% (1991–2000) dan Rumah: 987.000 (2006).
+Menurut sensus IBGE, hingga 2010, terdapat 3.766.528 penduduk yang tinggal di negara bagian ini, dengan kepadatan penduduk 66,7 jiwa/km 2. Angkanya meliputi: Tingkat urbanisasi: 75,4% (2010), Pertumbuhan populasi: 0,8% (1991–2000) dan Rumah: 987.000 (2006).
 Sensus 2010 juga mengungkapkan angka-angka berikut terkait etnis: 1.986.619 orang Coklat (Multiras) (52,7%), 1.499.253 Orang Putih (39,8%), 212.968 Orang Hitam (5,7%) dan 67.636 (1,8%) orang keturunan Amerindian dan Asia.
 ## Statistik
-- Kendaraan : 432.337 (Maret/2007);
-- Handphone : 1,5 juta (April/2007)
-- Telepon kabel : 431 ribu (April/2007)
-- Kota : 223 (2007).
+- Kendaraan: 432.337 (Maret/2007);
+- Handphone: 1,5 juta (April/2007)
+- Telepon kabel: 431 ribu (April/2007)
+- Kota: 223 (2007).
 ## Edukasi
 Bahasa Portugis adalah bahasa resmi dan satu-satunya yang digunakan di negara bagian ini dan dengan demikian merupakan bahasa utama yang diajarkan di sekolah.
 Bahasa Inggris dan Spanyol adalah bagian dari kurikulum sekolah menengah resmi.
@@ -28,7 +28,7 @@ Perekonomian Paraíba sebagian besar didasarkan pada pembuatan sepatu dan produk
 ## Infrastruktur
 ## Bandara Internasional
 Terletak di kotamadya Bayeux, dari pusat kota João Pessoa, Bandara Internasional Presidente Castro Pinto saat ini sedang dalam perluasan dan renovasi, yang akan meningkatkan kapasitas tahunan menjadi 860 ribu penumpang. Bandara ini memiliki lokasi yang baik karena mencakup area ang tingginya kira-kira di atas permukaan laut dan cukup jauh dari daerah perkotaan atau pengembangan real estat yang besar.
-Terminal penumpang saat ini berdiri di lahan seluas , memiliki dua tingkat, taman dan tempat parkir kendaraan yang luas. Bandara ini memiliki fasilitas antara lain: lounge kedatangan dan keberangkatan, concourse utama, konter check-in, loker penyimpanan bagasi, loket maskapai, bar/restoran makanan ringan, stan informasi turis, agen persewaan mobil, layanan taksi, dan parkir pribadi.
+Terminal penumpang saat ini berdiri di lahan seluas, memiliki dua tingkat, taman dan tempat parkir kendaraan yang luas. Bandara ini memiliki fasilitas antara lain: lounge kedatangan dan keberangkatan, concourse utama, konter check-in, loker penyimpanan bagasi, loket maskapai, bar/restoran makanan ringan, stan informasi turis, agen persewaan mobil, layanan taksi, dan parkir pribadi.
 ## Bandara nasional
 Terletak di bagian dalam negara bagian Paraíba, di kota Campina Grande, Bandar Udara João Suassuna direnovasi pada tahun 2003. Terminal barunya memiliki kapasitas 250 ribu penumpang per tahun.
 Bangunan lama dihancurkan dan di lokasi lama dibangun fasilitas baru yang menampung sembilan toko, concourse utama, lounge kedatangan dan keberangkatan, lounge VIP, kamar mandi, mezzanine, dan area ganti popok.

@@ -2,7 +2,7 @@
 title: I'd Like to Teach the World to Sing (in Perfect Harmony)
 category: Iklan
 summary: " I'd Like to Teach the World to Sing (In Perfect Harmony) " adalah sebuah lagu pop yang asalnya merupakan sebuah jingle iklan.
-tags: iklan, lagu pop 1970, single terlaris di britania raya, teach, world
+tags: lagu pop 1970, single terlaris di britania raya, teach, world
 ---
 
 " I'd Like to Teach the World to Sing (In Perfect Harmony) " adalah sebuah lagu pop yang asalnya merupakan sebuah jingle iklan. Lagu ini diproduksi oleh Billy Davis dan dinyanyikan oleh The New Seekers, untuk Coca-Cola, dan ditampilkan pada 1971 sebagai sebuah iklan televisi.
@@ -13,7 +13,7 @@ Iklan TV 1971 menampilkan orang-orang muda dari seluruh dunia yang bernyanyi di 
 Dalam iklan, si penyanyi utama dan orang-orang yang mengelilinginya difilmkan sementara menyanyikan lagu yang sesungguhnya versi radio dari The New Seekers dari iklan ini. Tak satupun dari penyanyi-penyanyi dalam versi TV itu yang benar-benar menyanyi.
 Sukses lagu ini khususnya sangat menonjol di Britania Raya, karena lagu ini menjadi satu di antara 100 single terlaris dari segala masa.
 Iklannya, sebagai salah satu yang paling populer dalam segala masa, dipuji karena behasil menolong Coca-Cola merebut kembali statusnya sebagai minuman ringan paling terkemuka di Amerika Utara.
-Ketika Afrika Selatan berencana untuk menggunakan iklan ini di SABC, mereka meminta Coca Cola menggunakan sebuah versi yang menampilkan semua penyanyi hanya yang berkulit putih. Dalam video aslinya ada orang dari berbagai jenis ras, dan hal ini mengecewakan pemerintah apartheid di negara itu). Permohonan ini ditolak dengan tegas.
+Ketika Afrika Selatan berencana untuk menggunakan iklan ini di SABC, mereka meminta Coca Cola menggunakan sebuah versi yang menampilkan semua penyanyi hanya yang berkulit putih. Dalam video aslinya ada orang dari berbagai jenis ras, dan hal ini mengecewakan pemerintah apartheid di negara itu. Permohonan ini ditolak dengan tegas.
 ## Dalam media
 - Melodi lagu ini belakangan digunakan sebagai dasar untuk lagu "Shakermaker" oleh kelompok rock Oasis. Mereka kemudian dituntut karena menggunakan lagu ini tanpa izin dari The New Seekers, dan akibatnya mereka harus membayar A$500.000. Kejadian ini mengilhami lagu parodi band Oasis No Way Sis terhadap lagu itu dalam gaya Oasis. Begitu pula refrain dari lagu "She's Electric" mengikuti melodi serupa dari lagu ini.
 

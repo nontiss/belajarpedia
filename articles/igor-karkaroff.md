@@ -2,7 +2,7 @@
 title: Igor Karkaroff
 category: Karakter Harry Potter
 summary: Igor Karkaroff (Kiril: Игорь Каркаров) adalah karakter fiksi dalam novel Harry Potter karangan J.K. Rowling.
-tags: karakter harry potter, pelahap maut, karkaroff
+tags: pelahap maut, karkaroff
 ---
 
 Igor Karkaroff (Kiril: Игорь Каркаров) adalah karakter fiksi dalam novel Harry Potter karangan J.K. Rowling. Pertama kali muncul sebagai Kepala Sekolah Institut Durmstrang, sebuah sekolah sihir di Eropa Utara, yang kemungkinan besar berada di Norwegia, Swedia, atau bahkan Rusia. Pendapat yang terakhir disebabkan karena dalam buku dan film, nama-nama murid Durmstrang yang disebut merupakan nama-nama khas Eropa Timur, terutama Rusia, Belarus, Ukraina dan Bulgaria.

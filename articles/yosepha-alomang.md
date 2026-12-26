@@ -2,7 +2,7 @@
 title: Yosepha Alomang
 category: Kelahiran 1940
 summary: Josep Alomang atau Mama Josep adalah seorang perempuan tokoh Amungme, Papua Tengah. Ia terkenal karena perjuangannya membela hak-hak asasi manusia, khususnya masyarakat di sekitar PT Freeport Indonesia.
-tags: kelahiran 1940, pejuang ham, penerima penghargaan yap thiam hien, yosepha, alomang
+tags: pejuang ham, penerima penghargaan yap thiam hien, yosepha, alomang
 ---
 
 Josep Alomang atau Mama Josep adalah seorang perempuan tokoh Amungme, Papua Tengah. Ia terkenal karena perjuangannya membela hak-hak asasi manusia, khususnya masyarakat di sekitar PT Freeport Indonesia.
@@ -20,11 +20,11 @@ Dua tahun kemudian, Yosepha mengajukan tuntutan perdata terhadap Freeport McMoRa
 Ketika ia mendengar berita tentang runtuhnya bendungan Wanagon pada Mei 2000, Mama Yosepha segera kembali dari Jayapura ke Timika. Ia berhasil mengunjungi tempat kejadian dan menyaksikan kerusakan yang ditimbulkannya terhadap kebun, rumah, dan ternak rakyat setempat. Yosepha kembali ke Jayapura dengan sejumlah rakyat Amungme lainnya dan mengadakan demonstrasi di depan gedung DPRD.
 Pada 2001, Yosepha mendirikan YAHAMAK (Yayasan Hak Asasi Manusia Anti Kekerasan) dengan uang yang diterimanya ketika ia memperoleh Penghargaan Yap Thiam Hien pada 1999.
 ## Buah perjuangan
-Kegigihan Mama Yosepha dalam perjuangannya melawan Freeport akhirnya membuahkan hasil. Perusahaan itu memutuskan untuk memberikan AS$248.000 kepada Mama Yosepha, yang digunakannya untuk membangun Kompleks Yosepha Alomang . Kompleks ini terdiri dari sebuah klinik, gedung pertemuan, panti asuhan anak yatim, dan monumen pelanggaran hak-hak asasi manusia.
+Kegigihan Mama Yosepha dalam perjuangannya melawan Freeport akhirnya membuahkan hasil. Perusahaan itu memutuskan untuk memberikan AS$248.000 kepada Mama Yosepha, yang digunakannya untuk membangun Kompleks Yosepha Alomang. Kompleks ini terdiri dari sebuah klinik, gedung pertemuan, panti asuhan anak yatim, dan monumen pelanggaran hak-hak asasi manusia.
 Pada tahun yang sama, Yosepha dianugerahi Anugerah Lingkungan Goldman.
 Meskipun Freeport telah memberikan uang dalam jumlah yang cukup besar kepada Mama Yosepha, perjuangannya melawan perusahaan itu tetap berlanjut. Pada akhir 2003, ketika sebuah lubang penambangan runtuh di tambang Grasberg milik Freeport dan menewaskan 9 orang buruh tambang, Yosepha kembali menyerukan agar Freepot menghentikan operasinya di Indonesia, karena dituduh telah menyebabkan kecelakaan itu serta kerusakan lingkungan hidup secara besar-besaran.
 ## Buku
-Riwayat hidup dan perjuangan Yosepha Alomang ditulis dalam buku yang berjudul Pergulatan seorang Perempuan Papua Melawan Penindasan , yang terbit pada 2003.
+Riwayat hidup dan perjuangan Yosepha Alomang ditulis dalam buku yang berjudul Pergulatan seorang Perempuan Papua Melawan Penindasan, yang terbit pada 2003.
 ## Penghargaan
 Perjuangan Mama Yosepha demi hak-hak asasi manusia di Papua mendapatkan pengakuan nasional dalam bentuk Penghargaan Yap Thiam Hien pada 1999, dan Anugerah Lingkungan Goldman pada 2001.
 

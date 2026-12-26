@@ -2,17 +2,17 @@
 title: Pembakaran (kimia)
 category: Proses kimia
 summary: Pembakaran adalah suatu runtunan reaksi kimia antara suatu bahan bakar dan suatu oksidan, disertai dengan produksi panas yang kadang disertai cahaya dalam bentuk pendar atau api.
-tags: proses kimia, pembakaran, kimia
+tags: pembakaran, kimia
 ---
 
 Pembakaran adalah suatu runtunan reaksi kimia antara suatu bahan bakar dan suatu oksidan, disertai dengan produksi panas yang kadang disertai cahaya dalam bentuk pendar atau api.
 Dalam suatu reaksi pembakaran lengkap, suatu senyawa bereaksi dengan zat pengoksidasi, dan produknya adalah senyawa dari tiap elemen dalam bahan bakar dengan zat pengoksidasi. Contoh:
-Entalpi standar reaksi untuk pembakaran metana pada dan adalah .
+Entalpi standar reaksi untuk pembakaran metana pada dan adalah.
 Contoh lainnya:
-Contoh yang lebih sederhana dapat diamati pada pembakaran hidrogen dan oksigen, yang merupakan reaksi umum yang digunakan dalam mesin roket, yang hanya menghasilkan uap air, dengan entalpi standar reaksi pada dan adalah . :
-Pada mayoritas penggunaan pembakaran sehari-hari, oksidan oksigen (O 2 ) diperoleh dari udara ambien dan gas resultan (gas cerobong, flue gas ) dari pembakaran akan mengandung nitrogen:
+Contoh yang lebih sederhana dapat diamati pada pembakaran hidrogen dan oksigen, yang merupakan reaksi umum yang digunakan dalam mesin roket, yang hanya menghasilkan uap air, dengan entalpi standar reaksi pada dan adalah.:
+Pada mayoritas penggunaan pembakaran sehari-hari, oksidan oksigen (O 2) diperoleh dari udara ambien dan gas resultan (gas cerobong, flue gas) dari pembakaran akan mengandung nitrogen:
 Seperti yang dapat dilihat, jika udara adalah sumber oksigen, nitrogen meliputi bagian yang sangat besar dari gas cerobong yang dihasilkan.
-Dalam kenyataannya, proses pembakaran tidak pernah sempurna. Dalam gas cerobong dari pembakaran karbon (seperti dalam pembakaran batubara) atau senyawa karbon (seperti dalam pembakaran hidrokarbon, kayu, dll) akan ditemukan baik karbon yang tak terbakar maupun senyawa karbon (CO dan lainnya). Jika pembakaran pada suhu tinggi menggunakan udara (mengandung 78% nitrogen), maka sebagian kecil nitrogen akan bereaksi menjadi berbagai jenis nitrogen oksida (NO x ) yang berbahaya.
+Dalam kenyataannya, proses pembakaran tidak pernah sempurna. Dalam gas cerobong dari pembakaran karbon (seperti dalam pembakaran batubara) atau senyawa karbon (seperti dalam pembakaran hidrokarbon, kayu, dll) akan ditemukan baik karbon yang tak terbakar maupun senyawa karbon (CO dan lainnya). Jika pembakaran pada suhu tinggi menggunakan udara (mengandung 78% nitrogen), maka sebagian kecil nitrogen akan bereaksi menjadi berbagai jenis nitrogen oksida (NO x) yang berbahaya.
 ## Tipe
 ## Sempurna vs. tidak sempurna
 ## Sempurna

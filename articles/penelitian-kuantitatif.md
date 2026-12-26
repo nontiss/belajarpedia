@@ -2,7 +2,7 @@
 title: Penelitian kuantitatif
 category: Penelitian kuantitatif
 summary: Penelitian kuantitatif adalah penelitian ilmiah yang sistematis terhadap bagian-bagian dan fenomena serta kausalitas hubungan-hubungannya.
-tags: penelitian kuantitatif, penelitian, metode ilmiah, kuantitatif
+tags: penelitian, metode ilmiah, kuantitatif
 ---
 
 Penelitian kuantitatif adalah penelitian ilmiah yang sistematis terhadap bagian-bagian dan fenomena serta kausalitas hubungan-hubungannya. Tujuan penelitian kuantitatif adalah mengembangkan dan menggunakan model-model matematis, teori-teori dan/atau hipotesis yang berkaitan dengan suatu fenomena. Proses pengukuran adalah bagian yang sentral dalam penelitian kuantitatif karena hal ini memberikan hubungan yang fundamental antara pengamatan empiris dan ekspresi matematis dari hubungan-hubungan kuantitatif.
@@ -19,7 +19,7 @@ Beberapa survei dengan melalui pertanyaan tertulis dan tes, kriteria yang sesuai
 - Masalah kuantitatif lebih umum memiliki wilayah yang luas, tingkat variasi yang kompleks
 - Pembahasan lebih pada permukaan atau tidak mendalam
 ## Model Penelitian
-Menurut Bryman terdapat 4 (empat) model dalam menggabungkan penelitian dengan pendekatan kuantitatif dan kualitatif, yaitu :
+Menurut Bryman terdapat 4 (empat) model dalam menggabungkan penelitian dengan pendekatan kuantitatif dan kualitatif, yaitu:
 1. Penelitian kualitatif digunakan untuk memfasilitasi penelitian kuantitatif.
 2. Penelitian kuantitatif digunakan untuk memfasilitasi penelitian kualitatif
 3. Kedua pendekatan diberikan bobot yang sama

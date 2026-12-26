@@ -1,8 +1,8 @@
 ---
 title: Pemilihan umum legislatif Indonesia 1999
 category: Pemilihan umum legislatif di Indonesia
-summary: Pemilihan Umum Dewan Perwakilan Rakyat dan Dewan Perwakilan Rakyat Daerah 1999 diselenggarakan secara serentak pada tanggal 7 Juni 1999 untuk memilih 462 anggota Dewan Perwakilan Rakyat (DPR) serta anggota Dewan Perwakilan Rakyat Daerah (DP
-tags: pemilihan umum legislatif di indonesia, indonesia dalam tahun 1999, pemilihan, legislatif, indonesia
+summary: Pemilihan Umum Dewan Perwakilan Rakyat dan Dewan Perwakilan Rakyat Daerah 1999 diselenggarakan secara serentak pada tanggal 7 Juni 1999 untuk memilih 462 anggota Dewan Perwakilan Rakyat (DPR) serta anggota Dewan Perwakilan Rakyat Daerah DP
+tags: indonesia dalam tahun 1999, pemilihan, legislatif, indonesia
 ---
 
 Pemilihan Umum Dewan Perwakilan Rakyat dan Dewan Perwakilan Rakyat Daerah 1999 diselenggarakan secara serentak pada tanggal 7 Juni 1999 untuk memilih 462 anggota Dewan Perwakilan Rakyat (DPR) serta anggota Dewan Perwakilan Rakyat Daerah (DPRD Provinsi maupun DPRD Kabupaten/Kota) se-Indonesia periode 1999-2004.

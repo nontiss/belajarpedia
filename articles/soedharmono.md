@@ -1,11 +1,11 @@
 ---
 title: Soedharmono
 category: Tokoh militer Indonesia
-summary: Soedharmono (EYD: Sudharmono ; ) atau juga dikenal dengan sebutan Pak Dar adalah seorang tokoh perwira militer dan politikus Indonesia yang menjadi Wakil Presiden Indonesia kelima dalam menjabat selama periode 1988–1993 dengan mendampingi S
-tags: tokoh militer indonesia, tokoh jawa, tokoh jawa timur, soedharmono
+summary: Soedharmono (EYD: Sudharmono) atau juga dikenal dengan sebutan Pak Dar adalah seorang tokoh perwira militer dan politikus Indonesia yang menjadi Wakil Presiden Indonesia kelima dalam menjabat selama periode 1988–1993 dengan mendampingi S
+tags: tokoh jawa, tokoh jawa timur, soedharmono
 ---
 
-Soedharmono (EYD: Sudharmono ; ) atau juga dikenal dengan sebutan Pak Dar adalah seorang tokoh perwira militer dan politikus Indonesia yang menjadi Wakil Presiden Indonesia kelima dalam menjabat selama periode 1988–1993 dengan mendampingi Soeharto.
+Soedharmono (EYD: Sudharmono) atau juga dikenal dengan sebutan Pak Dar adalah seorang tokoh perwira militer dan politikus Indonesia yang menjadi Wakil Presiden Indonesia kelima dalam menjabat selama periode 1988–1993 dengan mendampingi Soeharto.
 ## Kehidupan
 ## Awal kehidupan
 Lahir di Cerme, Gresik pada tanggal 12 Maret 1927, Ia adalah anak dari Soepijo Wirodiredjo, yang merupakan anak seorang carik atau sekretaris Desa. Sedang ibunya bernama Raden Nganten Sukarsi yang merupakan putri asisten wedana.

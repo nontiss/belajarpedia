@@ -1,11 +1,11 @@
 ---
 title: Khofifah Indar Parawansa
 category: Alumni Universitas Airlangga
-summary: Khofifah Indar Parawansa ( ) adalah seorang politikus Indonesia yang menjabat sebagai Gubernur Jawa Timur sejak 20 Februari 2025 untuk masa jabatan 2025–2030. Sebelumnya, ia menjabat sebagai Gubernur Jawa Timur periode 2019–2024.
-tags: alumni universitas airlangga, alumni universitas indonesia, tokoh jawa, khofifah, indar
+summary: Khofifah Indar Parawansa adalah seorang politikus Indonesia yang menjabat sebagai Gubernur Jawa Timur sejak 20 Februari 2025 untuk masa jabatan 2025–2030. Sebelumnya, ia menjabat sebagai Gubernur Jawa Timur periode 2019–2024.
+tags: alumni universitas indonesia, tokoh jawa, khofifah, indar
 ---
 
-Khofifah Indar Parawansa ( ) adalah seorang politikus Indonesia yang menjabat sebagai Gubernur Jawa Timur sejak 20 Februari 2025 untuk masa jabatan 2025–2030. Sebelumnya, ia menjabat sebagai Gubernur Jawa Timur periode 2019–2024. Khofifah menjadi perempuan pertama yang memegang jabatan tersebut. Selain itu, Khofifah juga pernah menjabat sebagai Menteri Sosial Indonesia ke-27 dari tanggal 27 Oktober 2014 hingga 17 Januari 2018.
+Khofifah Indar Parawansa adalah seorang politikus Indonesia yang menjabat sebagai Gubernur Jawa Timur sejak 20 Februari 2025 untuk masa jabatan 2025–2030. Sebelumnya, ia menjabat sebagai Gubernur Jawa Timur periode 2019–2024. Khofifah menjadi perempuan pertama yang memegang jabatan tersebut. Selain itu, Khofifah juga pernah menjabat sebagai Menteri Sosial Indonesia ke-27 dari tanggal 27 Oktober 2014 hingga 17 Januari 2018.
 ## Karier
 Sebelum menjadi menteri, Khofifah pernah duduk di DPR RI sebagai Pimpinan Fraksi Partai Persatuan Pembangunan DPR RI (1992–1997), Pimpinan Komisi VIII DPR RI (1995–1997), Anggota Komisi II DPR RI (1997–1998), Wakil Ketua DPR RI (1999), Sekretaris Fraksi Partai Kebangkitan Bangsa MPR RI (1999). Pada tahun 1999 hingga 2001, Khofifah ditunjuk oleh GusDur sebagai Menteri Negara Pemberdayaan Perempuan di Kabinet Persatuan Nasional, menjadikan Khofifah sebagai menteri termuda di kabinet tersebut dan merangkap sebagai Kepala Badan Koordinasi Keluarga Berencana Nasional. Pada tahun 2004, Khofifah kembali duduk di DPR RI sebagai Ketua Komisi VII DPR RI (2004–2006), Ketua Fraksi Kebangkitan Bangsa MPR RI (2004–2006), dan Anggota Komisi VII DPR RI (2006).
 Khofifah pernah mengikuti Pemilihan umum Gubernur Jawa Timur 2008 berpasangan dengan Mudjiono dan 2013 berpasangan dengan Herman Sumawiredja, namun berturut-turut kalah dari pasangan Soekarwo-Saifullah Yusuf.

@@ -2,7 +2,7 @@
 title: Elektroda
 category: Elektroda
 summary: Elektroda adalah penghantar listrik yang terhubung dengan larutan elektrolit dari sebuah rangkaian listrik. Dalam suatu sel elektrokimia, elektrode dapat berperan sebagai anode ketika proses oksidasi maupun katode ketika proses redoks.
-tags: elektroda
+tags:
 ---
 
 Elektroda adalah penghantar listrik yang terhubung dengan larutan elektrolit dari sebuah rangkaian listrik. Dalam suatu sel elektrokimia, elektrode dapat berperan sebagai anode ketika proses oksidasi maupun katode ketika proses redoks. Peran elektrode sebagai anode dan katode ditentukan oleh nilai tegangan listrik yang diberikan pada sel elektrokimia. Jenis penghubung elektrode antara lain ialah semikonduktor, elektrolit atau hampa udara. Kata 'elektrode" diciptakan oleh ilmuwan bernama Michael Faraday dari bahasa Yunani elektron yang berarti amber, dan hodos yang berarti sebuah cara.

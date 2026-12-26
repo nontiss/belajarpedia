@@ -2,12 +2,12 @@
 title: Empati
 category: Emosi
 summary: Empati adalah daya untuk memahami atau merasakan apa yang dialami orang lain dari sudut pandang mereka, yakni daya untuk menempatkan diri sendiri pada posisi orang lain.
-tags: emosi, empati
+tags: empati
 ---
 
 Empati adalah daya untuk memahami atau merasakan apa yang dialami orang lain dari sudut pandang mereka, yakni daya untuk menempatkan diri sendiri pada posisi orang lain. Definisi empati mencakup berbagai proses sosial, kognitif, dan emosional yang terutama berkaitan dengan memahami orang lain (khususnya perasaan orang lain). Jenis-jenis empati meliputi empati kognitif, empati emosional (atau afektif), empati somatik, dan empati spiritual.
 ## Etimologi
-Kata empati berasal dari kata bahasa Yunani kuno yakni ( empatheia , yang berarti "kasih sayang atau afeksi fisik"). Kata tersebut terdiri dari kata ( en , "dalam") dan ( pathos , "kasih sayang" atau "penderitaan"). Theodor Lipps mentadaptasikan istilah aestetik Jerman (“perasaan terhadap”) ke dalam psikologi pada tahun 1903, dan Edward B. Titchener menerjemahkan kata tersebuk ke dalam bahasa Inggris menjadi “empathy” pada tahun 1909.
+Kata empati berasal dari kata bahasa Yunani kuno yakni (empatheia, yang berarti "kasih sayang atau afeksi fisik"). Kata tersebut terdiri dari kata (en, "dalam") dan (pathos, "kasih sayang" atau "penderitaan"). Theodor Lipps mentadaptasikan istilah aestetik Jerman (“perasaan terhadap”) ke dalam psikologi pada tahun 1903, dan Edward B. Titchener menerjemahkan kata tersebuk ke dalam bahasa Inggris menjadi “empathy” pada tahun 1909.
 ## Definisi
 Empati adalah kemampuan dengan berbagai definisi yang berbeda yang mencakup spektrum yang luas, berkisar pada orang lain yang menciptakan keinginan untuk menolong sesama, mengalami emosi yang serupa dengan emosi orang lain, mengetahui apa yang orang lain rasakan dan pikirkan, mengaburkan garis antara diri dan orang lain.
 ## Jenis

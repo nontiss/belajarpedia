@@ -1,11 +1,11 @@
 ---
 title: Pulau Buru
 category: Pulau Buru
-summary: Buru (sebelumnya dieja Boeroe , Boro , atau Bouru ) adalah pulau terbesar ketiga di Kepulauan Maluku, Indonesia. Pulau ini terletak di antara Laut Banda di selatan dan Laut Seram di utara, di sebelah barat Pulau Ambon dan Seram.
-tags: pulau buru, pulau di laut banda, pulau di maluku, pulau
+summary: Buru (sebelumnya dieja Boeroe, Boro, atau Bouru) adalah pulau terbesar ketiga di Kepulauan Maluku, Indonesia. Pulau ini terletak di antara Laut Banda di selatan dan Laut Seram di utara, di sebelah barat Pulau Ambon dan Seram.
+tags: pulau di laut banda, pulau di maluku, pulau
 ---
 
-Buru (sebelumnya dieja Boeroe , Boro , atau Bouru ) adalah pulau terbesar ketiga di Kepulauan Maluku, Indonesia. Pulau ini terletak di antara Laut Banda di selatan dan Laut Seram di utara, di sebelah barat Pulau Ambon dan Seram. Pulau ini termasuk dalam Provinsi Maluku dan mencakup Kabupaten Buru dan Kabupaten Buru Selatan. Pusat administrasinya, Namlea dan Namrole, masing-masing memiliki pelabuhan dan merupakan kota terbesar di pulau ini, yang dilayani oleh Bandara Namlea dan Bandara Namrole.
+Buru (sebelumnya dieja Boeroe, Boro, atau Bouru) adalah pulau terbesar ketiga di Kepulauan Maluku, Indonesia. Pulau ini terletak di antara Laut Banda di selatan dan Laut Seram di utara, di sebelah barat Pulau Ambon dan Seram. Pulau ini termasuk dalam Provinsi Maluku dan mencakup Kabupaten Buru dan Kabupaten Buru Selatan. Pusat administrasinya, Namlea dan Namrole, masing-masing memiliki pelabuhan dan merupakan kota terbesar di pulau ini, yang dilayani oleh Bandara Namlea dan Bandara Namrole.
 ## Demografi
 Menurut data BPS pada tahun 1997, jumlah penduduk Pulau Buru ialah 105.222 jiwa. Pada saat itu Buru terdiri dari 3 kecamatan, yaitu Buru Utara Barat dengan ibu kota kecamatan di Air Buaya, Buru Utara Timur dengan ibu kota kecamatan di Namlea dan Buru Selatan dengan ibu kota kecamatan di Leksula. Pada waktu itu pula ketiga kecamatan di Pulau Buru masih berada dalam wilayah Kabupaten Maluku Tengah yang beribu kota di Masohi, Seram. Komposisi penduduk berdasarkan agama pada 1997: 48% Islam, 41% Kristen, dan 11% lain-lain.
 Ada beberapa kelompok etnis yang menetap di Buru: etnis asli, yakni Buru (baik di pesisir maupun di pedalaman); dan etnis pendatang, yakni Ambon, Maluku Tenggara (terutama Kei), Ambalau, Kep. Sula (terutama Sanana), Buton, Bugis, dan Jawa (terutama di daerah pemukiman transmigrasi). Tidak diketahui data mengenai komposisi penduduk berdasarkan etnis.

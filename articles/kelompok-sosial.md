@@ -2,7 +2,7 @@
 title: Kelompok sosial
 category: Masyarakat
 summary: Kelompok sosial adalah kumpulan manusia yang memiliki kesadaran bersama akan keanggotaan dan saling berinteraksi.
-tags: masyarakat, kelompok, sosial
+tags: kelompok, sosial
 ---
 
 Kelompok sosial adalah kumpulan manusia yang memiliki kesadaran bersama akan keanggotaan dan saling berinteraksi. Tujuan dibentuknya kelompok sosial adalah untuk mewujudkan penerapan nilai-nilai sosial yang ada dan dibutuhkan dalam suatu struktur sosial pada suatu masyarakat. Kelompok sosial merupakan bagian dari realitas sosial yang bersifat universal dan menjadi bagian dari sistem sosial. Pembentukan kelompok sosial terjadi pada para anggota masyarakat yang memiliki latar belakang yang sama serta memiliki kesadaran akan adanya hubungan yang terjalin di antara mereka. Secara sosiologis, kelompok adalah setiap kumpulan manusia yang memiliki pola interaksi yang terorganisasi dan terjadi secara berulang-ulang. Hakikat keberadaan kelompok sosial bukanlah terletak pada dekatnya jarak fisik melainkan pada kesadaran untuk berinteraksi.
@@ -41,7 +41,7 @@ Bangsa merupakan kelompok masyarakat dengan hubungan sosial yang tidak berkesina
 ## Masyarakat
 Masyarakat merupakan satuan sosial yang sangat luas dan memiliki ciri yang beragam. Umumnya, masyarakat dikelompokkan berdasarkan bidang pekerjaan, tempat bermukim, dan kemajuan peradabannya.
 ## Paguyuban
-Paguyuban ( gemeinschaft ) adalah kelompok sosial yang terbentuk oleh adanya persatuan dalam hubungan batin yang murni serta kodratnya. Pembentukan paguyuban bersifat alami dan kekal, serta didasari adanya hubungan garis keturunan antaranggota. Paguyuban merupakan kelompok nyata yang memiliki struktur organisasi. Hubungan yang kuat terjalin dalam rasa kebersamaan dan persaudaraan.Selain itu, paguyuban juga dipengaruhi Pada kelompok sosial ini, rasa kebersamaan, solidaritas sosial, dan perasaan sangat kuat di antara anggotannya. Selain itu paguyuban juga dipengaruhi oleh letak geografis, kejiwaan, dan pemikiran yang sama.
+Paguyuban (gemeinschaft) adalah kelompok sosial yang terbentuk oleh adanya persatuan dalam hubungan batin yang murni serta kodratnya. Pembentukan paguyuban bersifat alami dan kekal, serta didasari adanya hubungan garis keturunan antaranggota. Paguyuban merupakan kelompok nyata yang memiliki struktur organisasi. Hubungan yang kuat terjalin dalam rasa kebersamaan dan persaudaraan.Selain itu, paguyuban juga dipengaruhi Pada kelompok sosial ini, rasa kebersamaan, solidaritas sosial, dan perasaan sangat kuat di antara anggotannya. Selain itu paguyuban juga dipengaruhi oleh letak geografis, kejiwaan, dan pemikiran yang sama.
 ## Patembayan
 Patembayan (gesselschaft) adalah kelompok sosial yang para anggotanya memiliki keterikatan dalam jangka waktu yang singkat. Hubungan sosial yang terbentuk tidak kuat, mudah lepas, hanya bersifat lahiriah, dan tidak memengaruhi batiniah para anggotanya. Patembayan dibentuk berdasarkan pemikiran rasional dengan mengacu pada keuntungan dan kerugian yang ditimbulkan dalam pembentukan kelompok. Tiap anggota kelompok dapat berhenti dari keanggotaan jika tidak memiliki kepentingan apapun lagi di dalam kelompok. Contohnya kehidupan masyarakat perkotaan.
 ## Komunitas

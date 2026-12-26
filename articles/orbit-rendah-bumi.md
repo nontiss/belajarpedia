@@ -1,11 +1,11 @@
 ---
 title: Orbit rendah Bumi
 category: Astrodinamika
-summary: Orbit rendah Bumi (bahasa Inggris: low Earth orbit, disingkat LEO ) adalah sebuah orbit sekitar Bumi antara atmosfer dan sabuk radiasi Van Allen, dengan sebuah sudut inklinasi rendah.
-tags: astrodinamika, orbit bumi, orbit rendah bumi, orbit, rendah
+summary: Orbit rendah Bumi (bahasa Inggris: low Earth orbit, disingkat LEO) adalah sebuah orbit sekitar Bumi antara atmosfer dan sabuk radiasi Van Allen, dengan sebuah sudut inklinasi rendah.
+tags: orbit bumi, orbit rendah bumi, orbit, rendah
 ---
 
-Orbit rendah Bumi (bahasa Inggris: low Earth orbit, disingkat LEO ) adalah sebuah orbit sekitar Bumi antara atmosfer dan sabuk radiasi Van Allen, dengan sebuah sudut inklinasi rendah. Batasan ini tidak didefinisikan secara pasti tetapi biasanya sekitar 200-1200 km (124-726 mil) di atas permukaan Bumi. Orbit ini biasanya berada di bawah intermediate circular orbit (ICO) dan jauh di bawah orbit geostasioner. Orbit lebih rendah dari sini tidak stabil dan akan turun secara cepat karena gesekan atmosfer. Orbit yang lebih tinggi dari orbit ini merupakan subjek dari kegagalan elektronik awal karena radiasi yang kuat dan pengumpulan muatan. Orbit dengan sebuah sudut inklinasi yang lebih tinggi biasanya disebut orbit polar.
+Orbit rendah Bumi (bahasa Inggris: low Earth orbit, disingkat LEO) adalah sebuah orbit sekitar Bumi antara atmosfer dan sabuk radiasi Van Allen, dengan sebuah sudut inklinasi rendah. Batasan ini tidak didefinisikan secara pasti tetapi biasanya sekitar 200-1200 km (124-726 mil) di atas permukaan Bumi. Orbit ini biasanya berada di bawah intermediate circular orbit (ICO) dan jauh di bawah orbit geostasioner. Orbit lebih rendah dari sini tidak stabil dan akan turun secara cepat karena gesekan atmosfer. Orbit yang lebih tinggi dari orbit ini merupakan subjek dari kegagalan elektronik awal karena radiasi yang kuat dan pengumpulan muatan. Orbit dengan sebuah sudut inklinasi yang lebih tinggi biasanya disebut orbit polar.
 Objek di orbit Bumi rendah bertemu gas atmosfer di termosfer (sekitar 80-500 km di atas) atau eksosfer (kira-kira 500 km ke atas), tergantung dari ketinggian orbit.
 Kebanyakan penerbangan angkasa berawak telah berada di LEO, termasuk seluruh space shuttle dan bermacam misi stasiun angkasa; satu pengecualian adalah tes penerbangan suborbital seperti Proyek Mercury awal dan penerbangan SpaceShipOne (yang tidak ditujukan mencapai LEO), dan misi program Apollo ke Bulan (yang melewati LEO).
 ## Penggunaan

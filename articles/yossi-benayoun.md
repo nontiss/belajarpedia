@@ -1,11 +1,11 @@
 ---
 title: Yossi Benayoun
 category: Kelahiran 1980
-summary: Yosef Shai "Yossi" Benayoun ( , ) adalah mantan pemain sepak bola profesional asal Israel yang bermain untuk Maccabi Haifa dan .
-tags: kelahiran 1980, tanggal kelahiran 5 mei, pemain sepak bola israel, yossi, benayoun
+summary: Yosef Shai "Yossi" Benayoun adalah mantan pemain sepak bola profesional asal Israel yang bermain untuk Maccabi Haifa dan.
+tags: tanggal kelahiran 5 mei, pemain sepak bola israel, yossi, benayoun
 ---
 
-Yosef Shai "Yossi" Benayoun ( , ) adalah mantan pemain sepak bola profesional asal Israel yang bermain untuk Maccabi Haifa dan .
+Yosef Shai "Yossi" Benayoun adalah mantan pemain sepak bola profesional asal Israel yang bermain untuk Maccabi Haifa dan.
 Benayoun bermain sebagai gelandang serang, biasa beroperasi di belakang penyerang. Julukannya di Israel adalah " The Kid " dan " The Diamond from Dimona ". Ia pernah bermain untuk Maccabi Haifa, Racing de Santander, West Ham United, dan Liverpool sebelum bergabung dengan Chelsea pada bulan Juli 2010. Ia juga pernah dipinjamkan ke Arsenal pada musim 2011–12 dan kembali ke klub lamanya West Ham United sejak bulan Agustus hingga Desember 2012, dan kini memperkuat Beitar Jerusalem
 ## Karier klub
 ## Hapoel Be'er Sheva

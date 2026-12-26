@@ -2,11 +2,11 @@
 title: Ghazi Mashal Ajil al-Yawer
 category: Kelahiran 1958
 summary: Ghazi Mashal Ajil al-Yawer (bahasa Arab: غازي مشعل عجيل الياور) adalah bagian dari kelompok Shammar (lahir 11 Maret 1958 di Mosul, Irak) yang tampil sebagai Wakil Presiden Irak pada masa Pemerintahan Transisi Irak (2005-2006) dan Presiden I
-tags: kelahiran 1958, presiden irak, ghazi, mashal, yawer
+tags: presiden irak, ghazi, mashal, yawer
 ---
 
 Ghazi Mashal Ajil al-Yawer (bahasa Arab: غازي مشعل عجيل الياور) adalah bagian dari kelompok Shammar (lahir 11 Maret 1958 di Mosul, Irak) yang tampil sebagai Wakil Presiden Irak pada masa Pemerintahan Transisi Irak (2005-2006) dan Presiden Irak di kala Pemerintahan Irak Sementara (2004 - 2005).
-Ia merupakan anggota Dewan Pemerintahan Irak ( Iraqi Governing Council ) yang didirikan setelah serbuan USA atas Irak pada tahun 2003. Sebagai anggota dewan, Ghazi telah diminta menyandang jabatan Dewan Pemerintahan Irak Sementara ( Interim ) setelah Amerika Serikat mengembalikan kekuasaan pemerintahan kepada rakyat Irak pada 28 Juni 2004 lewat Penguasa Koalisi Sementara.
+Ia merupakan anggota Dewan Pemerintahan Irak (Iraqi Governing Council) yang didirikan setelah serbuan USA atas Irak pada tahun 2003. Sebagai anggota dewan, Ghazi telah diminta menyandang jabatan Dewan Pemerintahan Irak Sementara (Interim) setelah Amerika Serikat mengembalikan kekuasaan pemerintahan kepada rakyat Irak pada 28 Juni 2004 lewat Penguasa Koalisi Sementara.
 Ghazi, seorang yang beragama Islam Sunni dan ketua kelompok Shamar, bekerja sebagai seorang insinyur sipil. Ia telah menuntut ilmu di Universitas Perminyakan dan Mineral Raja Fahd di Arab Saudi selama 2 tahun dan menamatkan pendidikan sarjana mudanya di Britania Raya. Ia melanjutkan menamatkan pendidikan di peringkat master di Universitas Georgetown di Washington D.C. pada tahun 1980an.
 Ia berkawan baik dengan Sa'ad I. Al-Qeshtaini, seorang Konsultan Informasi Keamanan dan pakar IT terkenal di Arab Saudi. Ghazi bekerja selama 20 tahun di Arab Saudi dan naik menjadi wakil presiden di Hicap Technology Company.
 Setelah Irak diserbu pada tahun 2003, Ghazi meninggalkan perniagaannya dan pulang ke Irak untuk menjadi anggota Dewan Pemerintahan Interim Irak yang mana ia menjadi boneka Amerika Serikat. Ia menjadi anggotanya pada 17 Mei 2004 setelah dipilih sewaktu pertemuan darurat yang disebabkan oleh pembunuhan Ezzedine Salim.

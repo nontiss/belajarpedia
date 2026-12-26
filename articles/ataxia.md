@@ -2,7 +2,7 @@
 title: Ataxia
 category: Complications of stroke
 summary: Ataxia (from Greek α- [a negative prefix] + -τάξις [order] = "lack of order") is a neurological sign consisting of lack of voluntary coordination of muscle movements that can include gait abnormality, speech changes, and abnormalities in ey
-tags: complications of stroke, symptoms and signs: nervous system, articles containing video clips, ataxia
+tags: symptoms and signs: nervous system, articles containing video clips, ataxia
 ---
 
 Ataxia (from Greek α- [a negative prefix] + -τάξις [order] = "lack of order") is a neurological sign consisting of lack of voluntary coordination of muscle movements that can include gait abnormality, speech changes, and abnormalities in eye movements, that indicates dysfunction of parts of the nervous system that coordinate movement, such as the cerebellum.

@@ -2,7 +2,7 @@
 title: Koma (komet)
 category: Komet
 summary: Koma dalam astronomi, berasal dari kata "koma" (dari kata bahasa Yunani κόμη, rambut) adalah lapisan samar-samar di sekitar inti komet.
-tags: komet, luar angkasa
+tags: luar angkasa
 ---
 
 Koma dalam astronomi, berasal dari kata "koma" (dari kata bahasa Yunani κόμη, rambut) adalah lapisan samar-samar di sekitar inti komet. ia terbentuk ketika komet melintas dekat Matahari pada orbitnya yang sangat panjang, ketika komet menghangat, bagiannya menyublim. hal ini menyebabkan komet mempunyai penampilan yang tidak jelas ketika dilihat dari teleskop, dan membedakannya dari bintang.

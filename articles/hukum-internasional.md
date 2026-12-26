@@ -2,7 +2,7 @@
 title: Hukum internasional
 category: Hukum internasional
 summary: Hukum internasional adalah kumpulan kaidah dan asas yang mengatur hubungan antarnegara, serta hubungan negara dengan pihak lain yang bukan negara seperti organisasi internasional. Cakupannya dulu terbatas pada perang, damai, dan diplomasi.
-tags: hukum internasional, hukum, internasional
+tags: hukum, internasional
 ---
 
 Hukum internasional adalah kumpulan kaidah dan asas yang mengatur hubungan antarnegara, serta hubungan negara dengan pihak lain yang bukan negara seperti organisasi internasional. Cakupannya dulu terbatas pada perang, damai, dan diplomasi. Kini hukum ini juga mengatur hak asasi manusia, laut, perdagangan, dan ruang angkasa. Istilah international law diperkenalkan oleh Jeremy Bentham. Istilah lain yang dipakai adalah hukum internasional publik, hukum antarbangsa, hukum antarnegara, dan hukum bangsa-bangsa. Hukum ini tidak sama dengan hukum perdata internasional, yang mengatur hubungan perdata lintas negara antara orang atau badan hukum yang tunduk pada hukum perdata nasional yang berlainan.
@@ -14,9 +14,9 @@ Konvensi Wina tentang Hukum Perjanjian mendefinisikan perjanjian sebagai persetu
 Kebiasaan internasional lahir dari dua unsur, yaitu praktik negara yang konsisten dan berulang, serta penerimaan praktik itu sebagai hukum. Karena dunia tidak punya pembuat undang-undang tunggal, kebiasaan memegang peran besar.
 ## Kaidah dasar
 Perjanjian yang sedang berlaku mengikat para pihaknya dan harus dilaksanakan dengan itikad baik. Asas ini disebut pacta sunt servanda dan dimuat dalam Pasal 26 Konvensi Wina 1969.
-Sebagian kaidah berstatus jus cogens , yaitu norma peremptori hukum internasional umum. Perjanjian yang pada saat dibuat bertentangan dengan norma semacam itu batal (Pasal 53 Konvensi Wina 1969). Pihak lain yang bukan negara juga dapat memegang hak dan kewajiban menurut hukum internasional, dengan cakupan yang berbeda-beda.
+Sebagian kaidah berstatus jus cogens, yaitu norma peremptori hukum internasional umum. Perjanjian yang pada saat dibuat bertentangan dengan norma semacam itu batal (Pasal 53 Konvensi Wina 1969). Pihak lain yang bukan negara juga dapat memegang hak dan kewajiban menurut hukum internasional, dengan cakupan yang berbeda-beda.
 ## Organisasi internasional
-Dalam pendapat hukum tanggal 11 April 1949 tentang Reparation for Injuries , Mahkamah Internasional menyatakan bahwa PBB memiliki kepribadian hukum internasional dalam ukuran yang luas, termasuk kapasitas untuk bertindak di tataran internasional dan mengajukan tuntutan.
+Dalam pendapat hukum tanggal 11 April 1949 tentang Reparation for Injuries, Mahkamah Internasional menyatakan bahwa PBB memiliki kepribadian hukum internasional dalam ukuran yang luas, termasuk kapasitas untuk bertindak di tataran internasional dan mengajukan tuntutan.
 ## Palang Merah
 Komite Internasional Palang Merah (ICRC) berdiri pada tahun 1863. Mandatnya berasal dari Konvensi Jenewa 1949. Dalam menjalankan tugasnya, ICRC berstatus setara organisasi internasional dan memiliki kepribadian hukum internasional.
 ## Takhta Suci
@@ -31,6 +31,6 @@ Pada abad ke-18, positivisme berangsur menggeser aliran hukum kodrat. Para posit
 Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional menjalankan amanat itu. Undang-undang ini memakai istilah perjanjian internasional untuk perjanjian tertulis yang diatur hukum internasional dan menimbulkan hak serta kewajiban di bidang hukum publik (Pasal 1). Pengesahan dilakukan dengan undang-undang bila perjanjian berkenaan dengan masalah politik, perdamaian, pertahanan, dan keamanan negara; perubahan wilayah atau penetapan batas wilayah; kedaulatan atau hak berdaulat negara; hak asasi manusia dan lingkungan hidup; pembentukan kaidah hukum baru; atau pinjaman dan hibah luar negeri (Pasal 10). Perjanjian di luar daftar itu disahkan dengan keputusan presiden, yang salinannya disampaikan kepada DPR untuk dievaluasi (Pasal 11).
 Di bidang laut, Indonesia mengesahkan Konvensi Perserikatan Bangsa-Bangsa tentang Hukum Laut 1982 dengan Undang-Undang Nomor 17 Tahun 1985, yang ditetapkan pada tanggal 31 Desember 1985. Undang-Undang Nomor 32 Tahun 2014 tentang Kelautan menyebut Indonesia sebagai negara kepulauan dan menyatakan bahwa kedaulatannya tunduk pada peraturan perundang-undangan, konvensi 1982, dan hukum internasional yang terkait (Pasal 5). Wilayah perairan Indonesia terdiri atas perairan pedalaman, perairan kepulauan, dan laut teritorial. Wilayah yurisdiksinya mencakup zona tambahan, zona ekonomi eksklusif, dan landas kontinen (Pasal 7 ayat (1) dan (2)). Indonesia memiliki kedaulatan di wilayah perairan, yurisdiksi tertentu di zona tambahan, serta hak berdaulat di zona ekonomi eksklusif dan landas kontinen (Pasal 7 ayat (3)).
 ## Pustaka
-- Thontowi, Jawahir; Iskandar, Pranoto (2006). Hukum Internasional Kontemporer . Bandung: Refika Aditama.
+- Thontowi, Jawahir; Iskandar, Pranoto (2006). Hukum Internasional Kontemporer. Bandung: Refika Aditama.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Hukum_internasional

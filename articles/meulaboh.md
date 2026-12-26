@@ -2,7 +2,7 @@
 title: Meulaboh
 category: Ibu kota kabupaten di Aceh
 summary: Meulaboh (Ejaan Aceh: Mèulaboh, Jawoe: مولابوه) adalah ibu kota dari Kabupaten Aceh Barat, provinsi Aceh, Indonesia. Meulaboh terletak sekitar 240 km dari Kota Banda Aceh, di sebelah Barat Laut Pulau Sumatra. Semula bernama Pasir Karam.
-tags: ibu kota kabupaten di aceh, meulaboh
+tags: meulaboh
 ---
 
 Meulaboh (Ejaan Aceh: Mèulaboh, Jawoe: مولابوه) adalah ibu kota dari Kabupaten Aceh Barat, provinsi Aceh, Indonesia. Meulaboh terletak sekitar 240 km dari Kota Banda Aceh, di sebelah Barat Laut Pulau Sumatra. Semula bernama Pasir Karam.

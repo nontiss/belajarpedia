@@ -2,7 +2,7 @@
 title: Dadullah Akhund
 category: Tokoh Afganistan
 summary: Mullah Dadullah (1966? – 13 Mei 2007) adalah seorang pemimpin militer Pashtun, Afganistan. Pada saat kematiannya ia diyakini sebagai pemimpin militer Taliban di Afganistan selatan.
-tags: tokoh afganistan, tokoh pashtun, dadullah, akhund
+tags: tokoh pashtun, dadullah, akhund
 ---
 
 Mullah Dadullah (1966? – 13 Mei 2007) adalah seorang pemimpin militer Pashtun, Afganistan. Pada saat kematiannya ia diyakini sebagai pemimpin militer Taliban di Afganistan selatan. Dadullah kehilangan sebelah kakinya ketika berjuang bersama kaum Mujahidin melawan pendudukan Soviet pada 1980-an. Ia adalah seorang anggota dewan pemimpin Taliban yang terdiri dari 10 orang sebelum invasi yang dipimpin oleh AS pada 2001. Ia dilaporkan juga sebagai pembantu dekat dari Mullah Omar. Pada 1999-2000, ia memimpin penindasan yang brutal terhadap sebuah pemberontakan yang dilakukan oleh suku Hazara Afghan di provinsi Bamyan.

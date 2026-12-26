@@ -2,7 +2,7 @@
 title: Abdul Rashid Dostum
 category: 1954 births
 summary: Abdul Rashid Dostum (born 1954) is an Afghan exiled politician, former military officer and warlord.
-tags: 1954 births, living people, vice presidents of afghanistan, abdul, rashid
+tags: living people, vice presidents of afghanistan, abdul, rashid
 ---
 
 Abdul Rashid Dostum (born 1954) is an Afghan exiled politician, former military officer and warlord. He is the founder and leader of the Junbish-e Milli political party, and was a senior army officer in the military of the former Afghan socialist government during the Soviet–Afghan War, initially part of the Afghan Commando Forces. In 2001, Dostum became a key indigenous ally to the U.S. Special Forces and the CIA during the campaign to topple the Taliban government. He is one of the most powerful warlords since the beginning of the Afghan conflict, infamous for being an opportunist and siding with winners during Afghanistan's several civil wars. Dostum was also referred to as a kingmaker due to his significant role in Afghan politics.
@@ -41,7 +41,7 @@ He viewed the ISAF forces attempt to crush the Taliban as ineffective and has go
 He named one of his sons Mustafa Kamal, after the founder of the modern Turkish Republic, Mustafa Kemal Atatürk.
 Dostum is known to drink alcohol, a rarity in Afghanistan, and apparently a fan of Russian vodka. He reportedly suffered from diabetes.
 ## In popular culture
-- Navid Negahban portrays Dostum in the 2018 film 12 Strong .
+- Navid Negahban portrays Dostum in the 2018 film 12 Strong.
 - Dostum appears as a playing card in the board game A Distant Plain, part of a series of wargames simulating historic insurgency and counterinsurgency conflicts.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Abdul_Rashid_Dostum

@@ -1,11 +1,11 @@
 ---
 title: M1 Garand
 category: Senapan
-summary: M1 Garand adalah senapan semi-otomatis pertama yang dijadikan senapan standar untuk infanteri. Senapan ini menggunakan peluru kaliber .30-06 Springfield.
-tags: senapan, garand
+summary: M1 Garand adalah senapan semi-otomatis pertama yang dijadikan senapan standar untuk infanteri. Senapan ini menggunakan peluru kaliber.30-06 Springfield.
+tags: garand
 ---
 
-M1 Garand adalah senapan semi-otomatis pertama yang dijadikan senapan standar untuk infanteri. Senapan ini menggunakan peluru kaliber .30-06 Springfield. Senapan M1 Garand menggantikan senapan Springfield M1903 sebagai senapan standar militer Amerika Serikat pada tahun 1936. Kemudian senapan ini digantikan oleh senapan jenis M14 pada tahun 1957, tetapi beberapa tentara masih menggunakannya hingga 1960, Setelah kehadiran M16. Senapan ini tidak hanya membantu Tentara Sekutu, tetapi senjata ini dapat membantu Pejuang Kemerdekaan Indonesia dalam menghantam Agresi militer Belanda yang pertama dan kedua.
+M1 Garand adalah senapan semi-otomatis pertama yang dijadikan senapan standar untuk infanteri. Senapan ini menggunakan peluru kaliber.30-06 Springfield. Senapan M1 Garand menggantikan senapan Springfield M1903 sebagai senapan standar militer Amerika Serikat pada tahun 1936. Kemudian senapan ini digantikan oleh senapan jenis M14 pada tahun 1957, tetapi beberapa tentara masih menggunakannya hingga 1960, Setelah kehadiran M16. Senapan ini tidak hanya membantu Tentara Sekutu, tetapi senjata ini dapat membantu Pejuang Kemerdekaan Indonesia dalam menghantam Agresi militer Belanda yang pertama dan kedua.
 Senapan ini banyak digunakan pada Perang Dunia II dan Perang Korea, bahkan digunakan oleh Pejuang Indonesia dalam Perang Kemerdekaan Indonesia. Pada Perang Vietnam tidak seberapa banyak lagi pemakaian jenis senjata ini. Mayoritas M1 Garand dipakai oleh tentara Amerika Serikat, tetapi ada juga yang dipinjamkan ke negara lain contohnya Indonesia yang ikut memakai senapan ini bagi bataliyon infanterinya. Pihak TNI juga sempat beberapa waktu yang lalu meminjam pakaikan senapan M1 Garand ini pada Departemen Kehakiman RI khususnya Lembaga Pemasyarakatan pada era pemerintahan Presiden Soeharto. Namun sekitar awal tahun 2000 senjata ini ditarik kembali oleh TNI dari semua jajaran kantor Lembaga Pemasyarakatan. Senapan M1 Garand saat ini dimuseumkan di Museum Nasional Indonesia dan di simpan di Museum Perjuangan Yogyakarta.
 ## Sejarah
 Senapan M1 dikembangkan oleh Springfield Armory, dan didesain oleh John Garand. Prototipnya mulai disempurnakan pada tahun 1930an. Walaupun sudah secara resmi diadopsi pada tahun 1932, M1 Garand baru dipakai pada tahun 1936, atas perintah langsung dari Jendral Douglas MacArthur.

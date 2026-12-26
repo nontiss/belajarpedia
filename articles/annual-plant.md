@@ -2,7 +2,7 @@
 title: Annual plant
 category: Annual plants
 summary: An annual plant is a plant that completes its life cycle from germination to the production of seeds within one growing season, and then dies.
-tags: annual plants, annual, plant
+tags: annual, plant
 ---
 
 An annual plant is a plant that completes its life cycle from germination to the production of seeds within one growing season, and then dies. Globally, 6% of all plant species and 15% of herbaceous plants (excluding trees and shrubs) are annuals. The annual life cycle has independently emerged in over 120 different plant families throughout the entire angiosperm phylogeny.
@@ -14,9 +14,9 @@ In various ecosystems, the dominance of annual plants is often a temporary phase
 Annual plants commonly exhibit a higher growth rate, allocate more resources to seeds, and allocate fewer resources to roots than perennials. In contrast to perennials, which feature long-lived plants and short-lived seeds, annual plants compensate for their lower longevity by maintaining a higher persistence of soil seed banks. These differences in life history strategies profoundly affect ecosystem functioning and services. For instance, annuals, by allocating less resources belowground, play a more minor role in reducing erosion, storing organic carbon, and achieving lower nutrient- and water-use efficiencies than perennials.
 The distinctions between annual and perennial plants are notably evident in agricultural contexts. Despite constituting a minor part of global biomass, annual species stand out as the primary food source for humankind, likely owing to their greater allocation of resources to seed production, thereby enhancing agricultural productivity. In the Anthropocene epoch, marked by human impact on the environment, there has been a substantial increase in the global cover of annuals. This shift is primarily attributed to the conversion of natural systems, often dominated by perennials, into annual cropland. Currently, annual plants cover approximately 70% of croplands and contribute to around 80% of worldwide food consumption.
 ## Molecular genetics
-In 2008, it was discovered that the inactivation of only two genes in one species of annual plant leads to its conversion into a perennial plant. Researchers deactivated the SOC1 and FUL genes (which control flowering time) of Arabidopsis thaliana . This switch established phenotypes common in perennial plants, such as wood formation.
+In 2008, it was discovered that the inactivation of only two genes in one species of annual plant leads to its conversion into a perennial plant. Researchers deactivated the SOC1 and FUL genes (which control flowering time) of Arabidopsis thaliana. This switch established phenotypes common in perennial plants, such as wood formation.
 ## See also
-- , then dies
+-, then dies
 - Ephemeral plant
 ## References
 ## External links

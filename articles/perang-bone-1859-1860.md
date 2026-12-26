@@ -2,7 +2,7 @@
 title: Perang Bone (1859-1860)
 category: Perang yang melibatkan Belanda
 summary: Perang Bone (1859-1860) adalah ekspedisi balasan Koninklijk Nederlandsch-Indisch Leger ke Kesultanan Bone (Celebes, kini Sulawesi) pada tahun 1859 dan 1860.
-tags: perang yang melibatkan belanda, sejarah indonesia, perang
+tags: sejarah indonesia, perang
 ---
 
 Perang Bone (1859-1860) adalah ekspedisi balasan Koninklijk Nederlandsch-Indisch Leger ke Kesultanan Bone (Celebes, kini Sulawesi) pada tahun 1859 dan 1860.

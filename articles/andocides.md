@@ -1,11 +1,11 @@
 ---
 title: Andocides
 category: Attic orators
-summary: Andocides ( ; , Andokides ; ) was a logographer (speech writer) in Ancient Greece.
-tags: attic orators, 5th-century bc athenians, 4th-century bc athenians, andocides
+summary: Andocides (Andokides) was a logographer (speech writer) in Ancient Greece.
+tags: 5th-century bc athenians, 4th-century bc athenians, andocides
 ---
 
-Andocides ( ; , Andokides ; ) was a logographer (speech writer) in Ancient Greece. He was one of the ten Attic orators included in the "Alexandrian Canon" compiled by Aristophanes of Byzantium and Aristarchus of Samothrace in the third century BC.
+Andocides (Andokides) was a logographer (speech writer) in Ancient Greece. He was one of the ten Attic orators included in the "Alexandrian Canon" compiled by Aristophanes of Byzantium and Aristarchus of Samothrace in the third century BC.
 ## Life
 Andocides was the son of Leogoras, and was born in Athens around 440 BC. He belonged to the ancient Eupatrid family of the Kerykes, who traced their lineage up to Odysseus and the god Hermes.
 During his youth, Andocides seems to have been employed on various occasions as ambassador to Thessaly, Macedonia, Molossia, Thesprotia, Italy, and Sicily. Although he was frequently attacked for his political opinions, he maintained his ground until, in 415 BC, he became involved in the charge brought against Alcibiades for having profaned the mysteries and mutilated the Herms on the eve of the departure of the Athenian expedition against Sicily. It appeared particularly likely that Andocides was an accomplice in the latter of these crimes, which was believed to be a preliminary step towards overthrowing the democratic constitution, since the Herm standing close to his house in the phyle Aegeis was among the very few which had not been injured.
@@ -21,10 +21,10 @@ As an orator, Andocides does not appear to have been held in very high esteem by
 Sometimes, however, his style is diffuse, and becomes tedious and obscure. The best among his orations is that "on the Mysteries"; but, for the history of the time, all are of the highest importance.
 Besides the three orations already mentioned, which are undoubtedly genuine, there is a fourth against Alcibiades (κατὰ Ἀλκιβιάδου), said to have been delivered by Andocides during the ostracism of 415 BC; but it is probably spurious, though it appears to contain genuine historical matter. Some scholars ascribed it to Phaeax, who took part in the ostracism, according to Plutarch. But it is more likely that it is a rhetorical exercise from the early fourth century BC, since formal speeches were not delivered during ostracisms and the accusation or defence of Alcibiades was a standing rhetorical theme. Besides these four orations we possess only a few fragments and some very vague allusions to other orations.
 ## List of extant speeches
-## On the Mysteries ( " De Mysteriis ").
+## On the Mysteries (" De Mysteriis ").
 Andocides made the speech "On the Mysteries" as a defense against the accusations made against him by Athens for attending the Eleusinian Mysteries without permission, as he was prohibited under Isotimides' order. The case's prosecutors had insisted that Andocides be put to death. His attendance at the Eleusinian Mysteries in Eleusis around 400 BCE was the main accusation made against him. Additionally, he was charged with unlawfully placing an olive branch on the altar of the Eleusinium at Athens during the Mysteries.
 The speech can be split into two parts. In the first, Andocides asserted that the decree of Isotimides had no power to prevent him from attending the Eleusinian Mysteries because he was innocent of impiety and had not confessed to it. He would go on to declare that because of alterations made to the law in 403 BCE, the decree altogether was no longer legitimate. Andocides asserted that Cephisius, Meletus, and Epichares had also committed crimes prior to the legal revisions, exposing their hypocrisy in bringing charges against him since they would also be at risk of being prosecuted. Andocides asserts that Agyrrhius is ineligible to prosecute them for their private conflicts.
-## On His Return ( " De Reditu ").
+## On His Return (" De Reditu ").
 “On His Return” was a speech made by Andocides in an attempt to be brought back to Athen after being exiled from the city-state in 415 BCE for impious acts. However, in an interesting turn of events, Andocides’ goodwill would turn against him. The Four Hundred, an oligarchy, had just come into reign from a coup in 411 BCE, they were faced with objections from the sailors at Samos, who were mostly democratic. and addressing his crime as “such a piece of madness”. However, his efforts were to no avail, as he only was readmitted into the Athenian society upon “On The Mysteries”. was given for advocating the acceptance of the terms of peace offered by Sparta during the Corinthian War between Sparta and a coalition consisting of the city-states Athens, Boeotia, Corinth and Argos.
 - Athens would be allowed to rebuild their town walls
 - Athens would be able to expand their navy and control three islands at the north of the Aegean sea

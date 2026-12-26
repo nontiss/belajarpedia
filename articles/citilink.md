@@ -1,11 +1,11 @@
 ---
 title: Citilink
 category: Citilink
-summary: PT. Citilink Indonesia , dioperasikan sebagai Citilink , adalah Maskapai penerbangan bertarif rendah dan anak perusahaan Garuda Indonesia.
-tags: citilink, maskapai penerbangan indonesia, maskapai penerbangan yang didirikan tahun 2001
+summary: PT. Citilink Indonesia, dioperasikan sebagai Citilink, adalah Maskapai penerbangan bertarif rendah dan anak perusahaan Garuda Indonesia.
+tags: maskapai penerbangan indonesia, maskapai penerbangan yang didirikan tahun 2001
 ---
 
-PT. Citilink Indonesia , dioperasikan sebagai Citilink , adalah Maskapai penerbangan bertarif rendah dan anak perusahaan Garuda Indonesia. Perusahaan ini berdiri tahun 2001 sebagai Unit Bisnis Strategis (SBU) dan difungsikan sebagai salah satu alternatif penerbangan bertarif rendah di Indonesia. Sejak tanggal 30 Juli 2012 Citilink secara resmi beroperasi sebagai entitas bisnis yang terpisah dari Garuda Indonesia setelah mendapatkan Air Operator Certificate (AOC). Citilink beroperasi dengan 17 pesawat dengan logo, tanda panggil dan seragam baru. Bandara penghubung utama maskapai ini adalah Bandar Udara Internasional Juanda di Surabaya.
+PT. Citilink Indonesia, dioperasikan sebagai Citilink, adalah Maskapai penerbangan bertarif rendah dan anak perusahaan Garuda Indonesia. Perusahaan ini berdiri tahun 2001 sebagai Unit Bisnis Strategis (SBU) dan difungsikan sebagai salah satu alternatif penerbangan bertarif rendah di Indonesia. Sejak tanggal 30 Juli 2012 Citilink secara resmi beroperasi sebagai entitas bisnis yang terpisah dari Garuda Indonesia setelah mendapatkan Air Operator Certificate (AOC). Citilink beroperasi dengan 17 pesawat dengan logo, tanda panggil dan seragam baru. Bandara penghubung utama maskapai ini adalah Bandar Udara Internasional Juanda di Surabaya.
 ## Sejarah
 ## Sejarah maskapai Citilink Indonesia
 Pada Tahun 2001 Garuda Indonesia mendirikan Citilink sebagai Maskapai berbiaya murah dan Citilink mulai beroperasi pertama kali pada 16 Juli menggunakan 2 Pesawat bertipe Fokker F28 yang ditransfer dari armada Utama Garuda Indonesia. Rute awal maskapai ini adalah dari Surabaya di pulau Jawa ke destinasi yang tidak dilayani oleh Maskapai utama seperti: Yogyakarta (juga di Jawa); Balikpapan di pulau Kalimantan dan Tarakan, di Provinsi Kalimantan Utara, dan Makassar di pulau Sulawesi. Pada akhir tahun 2001 Garuda kembali mentransfer lima armada Fokker-28 untuk memperkuat armada Citilink. Di tahun 2004 Citilink telah melayani sepuluh Destinasi dan saat itu juga Garuda mulai mengganti Fokker 28 Citilink dengan Boeing 737-300. Di Tahun 2008 Garuda Indonesia memberhentikan sementara operasional Citilink, dan beroperasi kembali Pada Januari tahun 2009 setelah semua pesawat Fokker F28 digantikan dengan pesawat yang lebih modern. Pada bulan Juli 2010 operasional Citilink dilakukan oleh dua Boeing 737-300 dan Boeing 737-400.
@@ -19,7 +19,7 @@ Pada 17 Agustus 2026, bertepatan dengan peringatan Hari Kemerdekaan Republik Ind
 ## Seragam Pramugari Citilink
 Seragam pramugari Citilink merupakan hasil dari kontes desain untuk Citilink yang dilakukan tahun 2011. Seragam didominasi dengan warna hijau dengan sedikit corak putih, di mana hijau adalah warna dasar maskapai dengan harapan memberikan tampilan cerdas, modern sekaligus mencolok, sehingga kru Citilink akan mudah dikenali di bandara. Kontes Desain Seragam Awak Kabin ini merupakan salah satu dari program peremajaan merek Citilink.
 ## Tujuan
-Berikut daftar bandar udara dan negara tujuan Citilink :
+Berikut daftar bandar udara dan negara tujuan Citilink:
 ## Armada
 ## Pengembangan Armada
 Pada 9 Agustus 2011, Garuda Indonesia memesan sebanyak 25 unit Airbus A320 dengan opsi tambahan sebanyak 25 pesawat, pemesanan ini menjadikan citilink sebagai pelanggan baru untuk jenis pesawat lorong tunggal Airbus. pemesanan terdiri dari 15 unit Airbus A320 dan 10 Airbus A320neo, dengan lima pesawat diharapkan akan dikirimkan setiap tahun antara 2014 dan 2018. Program revitalisasi armada ini dibutuhkan dana sekitar USD2.13 Miliar.

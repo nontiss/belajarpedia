@@ -1,11 +1,11 @@
 ---
 title: Stockholm Bloodbath
 category: Stockholm Bloodbath
-summary: The Stockholm Bloodbath ( ) was a trial that led to a series of executions in Stockholm between 7 and 9 November 1520. The event is also known as the Stockholm massacre .
-tags: stockholm bloodbath, political history of denmark, history of stockholm, stockholm, bloodbath
+summary: The Stockholm Bloodbath was a trial that led to a series of executions in Stockholm between 7 and 9 November 1520. The event is also known as the Stockholm massacre.
+tags: political history of denmark, history of stockholm, stockholm, bloodbath
 ---
 
-The Stockholm Bloodbath ( ) was a trial that led to a series of executions in Stockholm between 7 and 9 November 1520. The event is also known as the Stockholm massacre . The events occurred after the coronation of Christian II as the new king of Sweden, when guests in the crowning party were invited to a meeting at Tre Kronor castle. Archbishop Gustav Trolle, demanding economic compensation for things such as the demolition of Almarestäket's fortress, questioned whether the former Swedish regent Sten Sture the Younger and his supporters had been guilty of heresy.
+The Stockholm Bloodbath was a trial that led to a series of executions in Stockholm between 7 and 9 November 1520. The event is also known as the Stockholm massacre. The events occurred after the coronation of Christian II as the new king of Sweden, when guests in the crowning party were invited to a meeting at Tre Kronor castle. Archbishop Gustav Trolle, demanding economic compensation for things such as the demolition of Almarestäket's fortress, questioned whether the former Swedish regent Sten Sture the Younger and his supporters had been guilty of heresy.
 Supported by canon law, nearly 100 people were executed in the days following the meeting despite promises of amnesty. Among those killed were many people from the aristocracy who had been supporting the Sture party in the previous years. Thereafter King Christian II became known in Sweden as ("Christian [the] Tyrant").
 ## Background
 ## Political factions in Sweden
@@ -22,13 +22,13 @@ Gustav Vasa was a son of Erik Johansson, one of the victims of the executions. V
 ## Later reception and propaganda
 The Stockholm Bloodbath precipitated a lengthy hostility towards Danes in Sweden, and from then on the two nations were almost continuously hostile toward each other. These hostilities, developing into a struggle for hegemony in the Scandinavian and North German area, lasted for nearly three hundred years. Memory of the Bloodbath served to let Swedes depict themselves (and often, actually regard themselves) as the wronged and aggrieved party, even when they were the ones who eventually took the political and military lead, such as the conquest and annexation of Scania until the Treaty of Roskilde in 1658.
 ## Christian the Tyrant and spurious "Christian the Good"
-The event earned Christian II the nickname of Kristian Tyrann ( Christian [the] Tyrant ) in Sweden, which is still used. In Sweden, a misconception exists that King Christian II is given the contrary byname ( Christian the Good ) in Denmark, but this is apocryphal. Swedish school textbooks as well as a popular historical book by Alf Henrikson have propagated this notion, but according to Danish historians, no bynames have been given to Christian II in Danish historical tradition. In an interview with Gunnar Richardson, Danish historian Mikael Venge, author of the article about Christian II in Dansk Biografisk Leksikon said: "I think you ought to protest the next time the Swedish radio claims anything so utterly unfounded that could be understood as if the Danes approved of the Stockholm bloodbath."
+The event earned Christian II the nickname of Kristian Tyrann (Christian [the] Tyrant) in Sweden, which is still used. In Sweden, a misconception exists that King Christian II is given the contrary byname (Christian the Good) in Denmark, but this is apocryphal. Swedish school textbooks as well as a popular historical book by Alf Henrikson have propagated this notion, but according to Danish historians, no bynames have been given to Christian II in Danish historical tradition. In an interview with Gunnar Richardson, Danish historian Mikael Venge, author of the article about Christian II in Dansk Biografisk Leksikon said: "I think you ought to protest the next time the Swedish radio claims anything so utterly unfounded that could be understood as if the Danes approved of the Stockholm bloodbath."
 ## In fiction
 The Stockholm Bloodbath has been depicted in several pieces of fiction:
-- The event is depicted in the 1901 novel Kongens Fald ( The Fall of the King ), by Nobel Laureate Johannes V. Jensen.
-- The bloodbath forms a large part of the 1948 historical novel The Adventurer (original title Mikael Karvajalka ) by the Finnish writer Mika Waltari. The events are depicted as seen by Mikael Karvajalka, a young Finn in Stockholm at the time.
+- The event is depicted in the 1901 novel Kongens Fald (The Fall of the King), by Nobel Laureate Johannes V. Jensen.
+- The bloodbath forms a large part of the 1948 historical novel The Adventurer (original title Mikael Karvajalka) by the Finnish writer Mika Waltari. The events are depicted as seen by Mikael Karvajalka, a young Finn in Stockholm at the time.
 - A number of references to the Stockholm Bloodbath appear in Freddy's Book (1980) by American novelist John Gardner.
-- A 2005 book Bruden fra Gent (translated in Nl. De Gentse Bruid , or The Bride From Ghent ) by the Danish writer Dorrit Willumsen, referenced these events. It illuminates the life of Christian II as seen from his relationship with his mistress, the Dutch Dyveke, and his wife Isabella of Austria, sister of Charles the Fifth. .
+- A 2005 book Bruden fra Gent (translated in Nl. De Gentse Bruid, or The Bride From Ghent) by the Danish writer Dorrit Willumsen, referenced these events. It illuminates the life of Christian II as seen from his relationship with his mistress, the Dutch Dyveke, and his wife Isabella of Austria, sister of Charles the Fifth..
 - The event is the subject of the 2023 film Stockholm Bloodbath directed by Mikael Håfström which depicts the events with dark comedy overtones.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Stockholm_Bloodbath

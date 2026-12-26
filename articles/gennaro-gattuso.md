@@ -1,11 +1,11 @@
 ---
 title: Gennaro Gattuso
 category: Pemain sepak bola Italia
-summary: Gennaro Ivan Gattuso ( ; ) adalah seorang pelatih dan mantan pemain sepak bola profesional Italia yang kini menjabat sebagai pelatih klub Serie A Lazio. Sebelumnya ia pernah menjabat sebagai pelatih kepala tim nasional Italia.
-tags: pemain sepak bola italia, pemain a.c. perugia calcio, pemain rangers f.c., gennaro, gattuso
+summary: Gennaro Ivan Gattuso adalah seorang pelatih dan mantan pemain sepak bola profesional Italia yang kini menjabat sebagai pelatih klub Serie A Lazio. Sebelumnya ia pernah menjabat sebagai pelatih kepala tim nasional Italia.
+tags: pemain a.c. perugia calcio, pemain rangers f.c., gennaro, gattuso
 ---
 
-Gennaro Ivan Gattuso ( ; ) adalah seorang pelatih dan mantan pemain sepak bola profesional Italia yang kini menjabat sebagai pelatih klub Serie A Lazio. Sebelumnya ia pernah menjabat sebagai pelatih kepala tim nasional Italia. Sebagai seorang pemain, ia biasa bermain di lini tengah sebagai gelandang bertahan, meskipun begitu, ia juga mampu bermain di sisi sayap.
+Gennaro Ivan Gattuso adalah seorang pelatih dan mantan pemain sepak bola profesional Italia yang kini menjabat sebagai pelatih klub Serie A Lazio. Sebelumnya ia pernah menjabat sebagai pelatih kepala tim nasional Italia. Sebagai seorang pemain, ia biasa bermain di lini tengah sebagai gelandang bertahan, meskipun begitu, ia juga mampu bermain di sisi sayap.
 Meskipun ia awalnya bermain untuk klub kecil di Italia, seperti Perugia dan Salernitana, serta klub Skotlandia Rangers, akan tetapi namanya begitu dikenang saat ia bermain bersama AC Milan di Serie A, di mana ia memenangkan Liga Champions UEFA pada musim 2002–03 dan 2006–07, Coppa Italia pada musim 2002–03, dan juga gelar Serie A pada musim 2003–04 dan 2010–11. Selain gelar-gelar tersebut, ia juga memenangkan dua Piala Super Italia, dua Piala Super UEFA, dan sebuah Piala Dunia Antarklub FIFA. Di tingkat internasional, ia mewakili tim nasional sepak bola Italia di Olimpiade Musim Panas 2000, tiga Piala Dunia FIFA, dua Kejuaraan Eropa UEFA, dan Piala Konfederasi FIFA 2009.
 Gattuso memiliki kemitraan yang begitu kental di lini tengah dengan playmaker Andrea Pirlo, baik di level klub maupun internasional, memainkan peran kunci dalam kemenangan Italia di Piala Dunia 2006, serta keberhasilan Milan di kancah domestik, Eropa, dan internasional selama pertengahan tahun 2000-an. Meskipun tidak diberkati dengan keterampilan teknis yang menonjol, akan tetapi kecepatan, kekuatan, dan tingkat kerja Gattuso melengkapi dan mendukung gaya bermain kreatif Pirlo, sementara energi, agresi, dan gaya permainannya yang keras memungkinkan Gattuso untuk melegitimasikan dirinya sendiri sebagai salah satu pemain terbaik di dunia di posisi bermainnya tersebut. Selain kemampuannya memenangkan bola, Gattuso juga terkenal karena sifat kompetitif dan kualitas kepemimpinannya sepanjang kariernya, ia sering kali mengenakan ban kapten untuk Milan setelah pensiunnya Paolo Maldini.
 Karier kepelatihan Gattuso dimulai sebagai pemain sekaligus manajer di klub terakhirnya, Sion dari Liga Super Swiss, dan ia juga sempat melatih sebentar di Palermo dan OFI Crete. Pada Juni 2016, ia memimpin Pisa untuk promosi ke Serie B. Ia kemudian melatih tim Primavera dan tim utama Milan antara tahun 2017 hingga 2019, sebelum akhirnya diangkat sebagai manajer Napoli pada akhir tahun itu, dengan Napoli ia memenangkan gelar pertamanya sebagai pelatih, yaitu Piala Italia 2019–2020.
@@ -35,8 +35,8 @@ Gattuso adalah seorang Katolik.
 AC Milan
 - Hall of Fame AC Milan
 Tanda kehormatan
-- CONI: Kerah Emas Penghargaan Olahraga : 2006
-- Kelas 4 / Perwira: Ufficiale Ordine al Merito della Repubblica Italiana : 2006
+- CONI: Kerah Emas Penghargaan Olahraga: 2006
+- Kelas 4 / Perwira: Ufficiale Ordine al Merito della Repubblica Italiana: 2006
 ## Sebagai pelatih
 Napoli
 

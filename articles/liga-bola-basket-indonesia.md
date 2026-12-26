@@ -1,16 +1,16 @@
 ---
 title: Liga Bola Basket Indonesia
 category: Bola basket di Indonesia
-summary: Liga Bola Basket Indonesia ( , disingkat IBL ) adalah liga bola basket tertinggi yang dikelola secara profesional di Indonesia yang diatur oleh Perbasi dan diikuti oleh 14 klub peserta dari seluruh Indonesia.
-tags: bola basket di indonesia, liga olahraga di indonesia, basket, indonesia
+summary: Liga Bola Basket Indonesia (disingkat IBL) adalah liga bola basket tertinggi yang dikelola secara profesional di Indonesia yang diatur oleh Perbasi dan diikuti oleh 14 klub peserta dari seluruh Indonesia.
+tags: liga olahraga di indonesia, basket, indonesia
 ---
 
-Liga Bola Basket Indonesia ( , disingkat IBL ) adalah liga bola basket tertinggi yang dikelola secara profesional di Indonesia yang diatur oleh Perbasi dan diikuti oleh 14 klub peserta dari seluruh Indonesia.
+Liga Bola Basket Indonesia (disingkat IBL) adalah liga bola basket tertinggi yang dikelola secara profesional di Indonesia yang diatur oleh Perbasi dan diikuti oleh 14 klub peserta dari seluruh Indonesia.
 Liga ini dimulai pada tahun 2003 dengan nama Indonesian Basketball League (IBL). Setelah berakhirnya kontrak Perbasi dengan PT Deteksi Basket Lintas (DBL) pada tahun 2015 dilanjutkan kesepakatan kontrak yang baru dengan Starting 5, nama kompetisi ini kembali menjadi Indonesian Basketball League dan menggunakan format pertandingan yang baru. Ketika menjadi IBL kembali, kompetisi hanya digelar di enam kota besar di Jawa, dengan jumlah pertandingan yang lebih sedikit. Dan pada tahun 2023 Prawira Bandung atau Garuda Bandung berhasil juara Indonesia Basketball League setelah mengalahkan Pelita Jaya Bakrie Jakarta.
 ## Sejarah
 ## Umum
 Sejarah Liga Bola Basket Indonesia tidak bisa dilepaskan dari sejarah Perbasi dan olahraga Bola basket di tanah air. Penyebaran bola basket dari Amerika Serikat ke negara-negara Asia Timur menjadi salah satu asal muasal penyebaran olahraga ini di tanah air. Tahun 1920-an, beberapa perantau dari China masuk ke Indonesia dan membawa permainan bola basket yang sudah lebih dari dua dasawarsa berkembang di negaranya. Mereka kemudian membentuk kelompok sendiri serta mendirikan sekolah termasuk bola basket, sehingga olahraga ini menjadi berkembang pesat dalam komunitasnya. Hal ini karena olahraga ini menjadi olahraga wajib, serta memang selalu tersedia lapangan basket di sekolah-sekolah tersebut.
-Sejak tahun 1930-an beberapa perkumpulan basket mulai muncul di beberapa kota-kota besar Indonesia, seperti di Jakarta, Surabaya, Bandung, Semarang, Yogyakarta dan Medan. Tahun 1930, beberapa nama perkumpulan bola basket di Semarang antara lain Chinese English School , Tionghwa Hwee , Fe Leon Ti Yu Hui , dan Pheng Yu Hui (Sahabat). Klub Sahabat adalah asal klub dari Sony Hendrawan (Liem Tjien Sion), salah satu legenda basket Indonesia.
+Sejak tahun 1930-an beberapa perkumpulan basket mulai muncul di beberapa kota-kota besar Indonesia, seperti di Jakarta, Surabaya, Bandung, Semarang, Yogyakarta dan Medan. Tahun 1930, beberapa nama perkumpulan bola basket di Semarang antara lain Chinese English School, Tionghwa Hwee, Fe Leon Ti Yu Hui, dan Pheng Yu Hui (Sahabat). Klub Sahabat adalah asal klub dari Sony Hendrawan (Liem Tjien Sion), salah satu legenda basket Indonesia.
 Kobatama sebagai kompetisi bola basket amatir bergulir selama 20 tahun dan tetap berlangsung hingga berhenti pada 2010. Tahun 2003, kompetisi profesional Indonesian Basketball League (IBL) diselenggarakan dan diikuti oleh 10 tim papan atas di Indonesia.
 ## IBL
 IBL dibentuk untuk pertama kalinya pada tahun 2003 oleh Perbasi.
@@ -19,7 +19,7 @@ Selain kompetisi reguler tahunan, IBL juga menggelar Turnamen IBL Cup pada setia
 Sayang, perkembangan IBL tidak berjalan sesuai harapan. Setelah berkali-kali ganti promotor, liga itu terancam bubar di penghujung 2009. Seluruh perwakilan klub peserta pun meminta kepada PT DBL Indonesia untuk tampil sebagai pengelola. Sebelumnya, DBL Indonesia dianggap sukses mengelola Development Basketball League (DBL), liga basket pelajar terbesar di Indonesia, yang pada 2010 telah merambah 21 kota di Indonesia, diikuti sekitar 25.000 pemain dan ofisial.
 Untuk mengembalikan lagi pamor liga profesional ini, re-branding tak terelakkan. Mulai 2010, IBL berubah nama menjadi National Basketball League (NBL) Indonesia. Sejumlah perubahan pun dilakukan, mencoba meningkatkan lagi jumlah pertandingan, mendekatkan lagi liga ini dengan penggemarnya. Dengan NBL, Indonesia pun punya harapan baru, semangat baru.
 ## 2000 - kini
-Tahun 2021, IBL fase pertama, diadakan Robinson Resort, Cisarua, Bogor pada 10 Maret hingga 10 April dengan menerapkan sistem gelembung ( bubble ) dan tanpa penonton. Selama kurun waktu tersebut, seluruh atlet, ofisial, serta panitia, tidak berinteraksi dengan orang luar agar mencegah penyebaran virus Corona.
+Tahun 2021, IBL fase pertama, diadakan Robinson Resort, Cisarua, Bogor pada 10 Maret hingga 10 April dengan menerapkan sistem gelembung (bubble) dan tanpa penonton. Selama kurun waktu tersebut, seluruh atlet, ofisial, serta panitia, tidak berinteraksi dengan orang luar agar mencegah penyebaran virus Corona.
 ## IBL Reborn
 Selepas NBL, Perbasi menunjuk operator Starting Five untuk mengelola kompetisi basket tertinggi di Indonesia. Pada 2015 IBL muncul kembali dengan yang menghadirkan persaingan panas antar tim terbaik di Indonesia. CLS Knights Surabaya menjadi juara IBL Reborn edisi pertama.
 Dari 2015, IBL berhasil menyita perhatian publik. Persaingan serta animo yang tinggi dari tahun ke tahun membuat sponsor mau bergabung.
@@ -55,7 +55,7 @@ Meski tak bisa nonton langsung ke stadion, antusiasme penggemar basket juga tak 
 ## Penanganan Covid-19 yang Baik
 Bolabasket menorehkan sejarah melalui IBL sebagai liga olahraga nasional pertama yang mampu berjalan dengan baik di tengah pandemi. Tidak hanya itu, konsep penyelenggaraan yang sukses hingga akhir tanpa paparan virus corona di gelembung IBL dan menjadi konsep percontohan bagi penyelenggaraan olahraga lain.
 ## Sponsor
-Daftar sponsor :
+Daftar sponsor:
 - (2025) Bank Mandiri
 ## Perubahan nama dan logo
 ## Tim saat ini

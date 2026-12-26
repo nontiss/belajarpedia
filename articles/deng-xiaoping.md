@@ -1,11 +1,11 @@
 ---
 title: Deng Xiaoping
 category: Artikel mengandung aksara Han
-summary: Deng Xiaoping (Hanzi sederhana: 邓小平; Hanzi tradisional: 鄧小平; pinyin: Dèng Xiǎopíng; Wade-Giles: Teng Hsiao-p'ing; ) adalah seorang pemimpin revolusi dalam Partai Komunis Tiongkok yang menjadi pemimpin tertinggi Republik Rakyat Tiongkok seja
-tags: artikel mengandung aksara han, kelahiran 1904, kematian 1997, xiaoping
+summary: Deng Xiaoping (Hanzi sederhana: 邓小平, Hanzi tradisional: 鄧小平, pinyin: Dèng Xiǎopíng, Wade-Giles: Teng Hsiao-p'ing) adalah seorang pemimpin revolusi dalam Partai Komunis Tiongkok yang menjadi pemimpin tertinggi Republik Rakyat Tiongkok seja
+tags: kelahiran 1904, kematian 1997, xiaoping
 ---
 
-Deng Xiaoping (Hanzi sederhana: 邓小平; Hanzi tradisional: 鄧小平; pinyin: Dèng Xiǎopíng; Wade-Giles: Teng Hsiao-p'ing; ) adalah seorang pemimpin revolusi dalam Partai Komunis Tiongkok yang menjadi pemimpin tertinggi Republik Rakyat Tiongkok sejak kurun dasawarsa 1970-an sampai dengan awal dasawarsa 1990-an. Ia adalah pemimpin generasi kedua setelah Mao Zedong.
+Deng Xiaoping (Hanzi sederhana: 邓小平, Hanzi tradisional: 鄧小平, pinyin: Dèng Xiǎopíng, Wade-Giles: Teng Hsiao-p'ing) adalah seorang pemimpin revolusi dalam Partai Komunis Tiongkok yang menjadi pemimpin tertinggi Republik Rakyat Tiongkok sejak kurun dasawarsa 1970-an sampai dengan awal dasawarsa 1990-an. Ia adalah pemimpin generasi kedua setelah Mao Zedong.
 Di bawah arahannya, reformasi terjadi dalam berbagai aspek di Tiongkok mulai dari politik, ekonomi, dan kehidupan sosial. Ia membuang banyak doktrin komunis dan memasukkan elemen-elemen sistem perdagangan bebas ke dalam ekonomi Tiongkok. Ia mengembalikan kestabilan dan perkembangan ekonomi setelah kegagalan Revolusi Budaya sehingga Tiongkok menjadi salah satu negara dengan laju perkembangan ekonomi tercepat di dunia. Ia menggeser sistem perekonomian China menjadi lebih terbuka terhadap bantuan luar negeri dan investasi asing. Selain itu, ia juga membangun kawasan ekonomi khusus (KEK) di daerah seperti Fujian, Shanghai, Shantou, dan lain-lain. Masa pemerintahannya juga diwarnai dengan peristiwa di Lapangan Tiananmen di Beijing tahun 1989.
 ## Pendidikan dan awal karier
 Deng Xiaoping lahir pada tanggal 22 Agustus 1904 di Guang’an, Provinsi Sichuan dengan nama Deng Xixian. Keluarganya adalah orang Hakka Sichuan, dengan leluhur yang berasal dari Meixian. Ayahnya merupakan seorang tuan tanah.

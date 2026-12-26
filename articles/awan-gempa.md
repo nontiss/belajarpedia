@@ -2,7 +2,7 @@
 title: Awan gempa
 category: Jenis awan
 summary: Awan gempa adalah awan yang diduga sebagai tanda akan terjadinya gempa bumi. Di zaman modern, beberapa ilmuwan mengklaim dapat memprediksi kejadian gempa bumi secara akurat dengan mengamati awan.
-tags: jenis awan, gempa
+tags: gempa
 ---
 
 Awan gempa adalah awan yang diduga sebagai tanda akan terjadinya gempa bumi. Di zaman modern, beberapa ilmuwan mengklaim dapat memprediksi kejadian gempa bumi secara akurat dengan mengamati awan. Namun, klaim ini hanya mendapat sedikit dukungan dari komunitas seismologi, dan mereka menolak bahwa "awan gempa" hanya sebuah kebetulan semata, bukan tanda-tanda akan terjadinya gempa bumi.

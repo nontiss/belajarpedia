@@ -1,11 +1,11 @@
 ---
 title: Karl V, Kaisar Romawi Suci
 category: Kaisar Romawi Suci
-summary: Karl V ( ; ; ; Dutch: Karel ; ; ) adalah Kaisar Romawi Suci, Raja Spanyol, Naples, dan Sisilia, dan penguasa wilayah Burgundi. Di Spanyol, secara resmi ia mendapat nama Carlos I . Orang Spanyol kadang menjulukinya sebagai "El Dorado".
-tags: kaisar romawi suci, raja jerman, raja sisilia, kaisar, romawi
+summary: Karl V (Dutch: Karel) adalah Kaisar Romawi Suci, Raja Spanyol, Naples, dan Sisilia, dan penguasa wilayah Burgundi. Di Spanyol, secara resmi ia mendapat nama Carlos I. Orang Spanyol kadang menjulukinya sebagai "El Dorado".
+tags: raja jerman, raja sisilia, kaisar, romawi
 ---
 
-Karl V ( ; ; ; Dutch: Karel ; ; ) adalah Kaisar Romawi Suci, Raja Spanyol, Naples, dan Sisilia, dan penguasa wilayah Burgundi. Di Spanyol, secara resmi ia mendapat nama Carlos I . Orang Spanyol kadang menjulukinya sebagai "El Dorado".
+Karl V (Dutch: Karel) adalah Kaisar Romawi Suci, Raja Spanyol, Naples, dan Sisilia, dan penguasa wilayah Burgundi. Di Spanyol, secara resmi ia mendapat nama Carlos I. Orang Spanyol kadang menjulukinya sebagai "El Dorado".
 Ia terpilih sebagai Kaisar Romawi Suci pada usia 19 tahun dan menduduki jabatan tersebut hingga ia turun takhta pada 1558. Masa kepemimpinannya bersamaan dengan era Renaisans akhir, Reformasi Protestan, dan awal reformasi Katolik. Wilayah kekuasaan Karl V sering disebut dengan " el imperio en el que nunca se pone el sol " (kemaharajaan tanpa matahari terbenam) karena mencakup daerah yang sangat luas. Wilayahnya mencakup Austria, Spanyol, Belanda, Italia, hingga benua Amerika. Hal ini juga menyebabkan banyaknya peperangan yang timbul, antara lain dengan Kerajaan Prancis, Kesultanan Utsmaniyah, hingga pangeran-pangeran Protestan Jerman.
 ## Kehidupan awal
 Karl lahir di Prinsenhof, sebuah istana di Gent, Flandria Timur, Belgia pada 24 Februari 1500 dari pasangan Philipp I dari Kastilia dari Wangsa Habsburg (putra Maximilian I, Kaisar Romawi Suci, dan Maria dari Burgundy) dan Juana dari Wangsa Spanyol Trastámara (putri Isabel I dari Kastila dan Ferdinand II dari Aragon). Pewaris utama dari empat kakek-neneknya, ia mewarisi semua kekuasaan keluarganya di usia muda. Meski demikian, ia mendapat sedikit perhatian sewaktu kecil.

@@ -2,7 +2,7 @@
 title: Kabupaten Nabire
 category: Kabupaten Nabire
 summary: Kabupaten Nabire adalah salah satu kabupaten sekaligus juga menjadi ibu kota Provinsi Papua Tengah, Indonesia. Ibu kota kabupaten ini terletak di Distrik Nabire.
-tags: kabupaten nabire, papua tengah, kabupaten di papua tengah, kabupaten, nabire
+tags: papua tengah, kabupaten di papua tengah, kabupaten, nabire
 ---
 
 Kabupaten Nabire adalah salah satu kabupaten sekaligus juga menjadi ibu kota Provinsi Papua Tengah, Indonesia. Ibu kota kabupaten ini terletak di Distrik Nabire. Kabupaten ini berbatasan langsung dengan Provinsi Papua Barat di sebelah barat. Jumlah penduduk Kabupaten Nabire pada akhir tahun 2024 berjumlah 179.174 jiwa.
@@ -25,9 +25,9 @@ Kabupaten Nabire terletak dikawasan Teluk Cendrawasih Provinsi Papua dan Samudra
 Wilayah Kabupaten Nabire secara administratif berbatasan dengan beberapa wilayah, yaitu
 ## Topografi
 Kabupaten Nabire memiliki topografi yang bervarisi yaitu wilayah datar ± 47% dari luas wilayah tersebar disepanjang Wilayah pantai dan Wilayah perbukitan ± 53% tersebar di daerah pedalaman (pegunungan). Berdasarkan Hasil Penelitian Lembaga Penelitian Tanah (Balai Tanah) Bogor tahun 1964, jenis-jenis tanah di Kabupaten Nabire terbagi atas:
-- Wilayah Nabire : Mayoritas jenis tanah Alluvial Endapan Sungai dan Tanah-Tanah Potzolik. Sedang daerah yang sering digenangi air terdapat tanah-tanah BOG dan LOW Humiegley yang hakekatnya merupakan tanah yang berasal dari bahan Endapan Sungai.
-- Wilayah Yaur : Terdapat jenis tanah Potzolik Merah Kuning dan Hidromarf Kelabu.
-- Wilayah Pedalaman : Terdapat mayoritas jenis Tanah Potzolik dan Tanah Coklat Hidromarf Kelabu.
+- Wilayah Nabire: Mayoritas jenis tanah Alluvial Endapan Sungai dan Tanah-Tanah Potzolik. Sedang daerah yang sering digenangi air terdapat tanah-tanah BOG dan LOW Humiegley yang hakekatnya merupakan tanah yang berasal dari bahan Endapan Sungai.
+- Wilayah Yaur: Terdapat jenis tanah Potzolik Merah Kuning dan Hidromarf Kelabu.
+- Wilayah Pedalaman: Terdapat mayoritas jenis Tanah Potzolik dan Tanah Coklat Hidromarf Kelabu.
 Berdasarkan perbedaan ketinggian muka tanah, Wilayah Kabupaten Nabire dapat dikelompokan menjadi 3 (tiga) Zona, yaitu
 a. Zone Dataran rendah dengan ketinggian 0–600 mdpl.
 b. Zone Ketinggian sedang dengan ketinggian 600–1500 mdpl.

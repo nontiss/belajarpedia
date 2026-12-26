@@ -19,7 +19,7 @@ Hari Bebas Kendaraan Bermotor (HBKB) atau dalam bahasa Inggris disebut sebagai C
 Tema penting dalam hari bebas kendaraan bermotor, adalah tinggalkan kendaraan bermotor di rumah dan berjalan kakilah atau gunakan kendaraan tidak bermotor ataupun menggunakan kendaraan umum untuk perjalanan panjang.
 ## Hari bebas kendaraan bermotor di Jakarta
 Hari Bebas Kendaraan Bermotor di Jakarta dilaksanakan dua kali dalam sebulan yaitu hari minggu kedua dan terakhir setiap bulan di Jakarta diselenggarakan hari bebas kendaraan bermotor di kawasan Jl. Sudirman dan Jl. Thamrin, di mana hanya pejalan kaki dan masyarakat yang bersepeda /sepeda motor listrik/sepeda listrik yang boleh memasuki koridor tersebut kecuali menggunakan angkutan umum termasuk busway masih bisa tetap beroperasi.
-Hari bebas kendaraan bermotor di Jakarta berlangsung selama 8 jam dari 06:00 WIB sampai 14:00 WIB, namun karena banyak keluhan dari masyarak akhirnya pada hari Minggu, 26 April 2009 di persingkat 2 jam .
+Hari bebas kendaraan bermotor di Jakarta berlangsung selama 8 jam dari 06:00 WIB sampai 14:00 WIB, namun karena banyak keluhan dari masyarak akhirnya pada hari Minggu, 26 April 2009 di persingkat 2 jam.
 ## Kota lain yang menerapkan Hari bebas kendaraan bermotor
 Setelah Jakarta berhasil menerapkan haribebas kendaraan bermotor, Surabaya yang merupakan kota kedua setelah Jakarta memberlakukan hari bebas kendaraan juga menyambut positif program hari bebas kendaraan, sekarang sudah diikuti pula oleh kota Solo yang dimulai pada tanggal 30 Mei 2010 yang baru lalu dan 3 minggu sebelumnya tanggal 9 Mei dilaksanakan di Dago kota Bandung.
 

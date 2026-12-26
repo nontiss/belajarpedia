@@ -2,16 +2,16 @@
 title: Kentang goreng
 category: Makanan ringan
 summary: Kentang goreng adalah hidangan yang dibuat dari potongan-potongan kentang yang digoreng dalam minyak goreng panas.
-tags: makanan ringan, makanan siap saji, hidangan kentang, kentang, goreng
+tags: makanan siap saji, hidangan kentang, kentang, goreng
 ---
 
-Kentang goreng adalah hidangan yang dibuat dari potongan-potongan kentang yang digoreng dalam minyak goreng panas. Di dalam menu rumah-rumah makan, kentang goreng yang dipotong panjang-panjang dan digoreng dalam keadaan terendam di dalam minyak goreng panas disebut french fries .
+Kentang goreng adalah hidangan yang dibuat dari potongan-potongan kentang yang digoreng dalam minyak goreng panas. Di dalam menu rumah-rumah makan, kentang goreng yang dipotong panjang-panjang dan digoreng dalam keadaan terendam di dalam minyak goreng panas disebut french fries.
 Kentang goreng bisa dimakan begitu saja sebagai makanan ringan, atau sebagai makanan pelengkap hidangan utama seperti bistik, hamburger, fish and chips dan currywurst.
-Di Britania Raya dan Negara-negara Persemakmuran, kentang goreng yang mirip french fries disebut chips . Di Amerika Utara, istilah "chips" berarti keripik kentang ( potato chips ), sedangkan di Australia, Selandia Baru dan Afrika Selatan, "chips" bisa berarti kentang goreng atau keripik kentang.
+Di Britania Raya dan Negara-negara Persemakmuran, kentang goreng yang mirip french fries disebut chips. Di Amerika Utara, istilah "chips" berarti keripik kentang (potato chips), sedangkan di Australia, Selandia Baru dan Afrika Selatan, "chips" bisa berarti kentang goreng atau keripik kentang.
 ## Sejarah
 Kentang goreng populer ke seluruh dunia berkat rumah makan siap saji seperti McDonald's dan Burger King. Di awal tahun 1950-an, Jack Simplot yang memiliki perusahaan bernama J.R. Simplot menciptakan bahan baku french fries berupa potongan-potongan kentang yang sudah dikupas dan dibekukan. Sebelum perusahaan J.R. Simplot memasok bahan baku kentang goreng, kentang perlu dikupas dan dipotong-potong secara manual di semua cabang McDonald's. Kentang beku produksi J.R. Simplot berhasil menyingkat waktu penyiapan makanan dan ikut mendorong ekspansi waralaba McDonald's.
 ## Etimologi
-French fries berarti "kentang goreng ala Prancis." Dalam bahasa Inggris, kata fry sebenarnya bisa berarti menggoreng dengan minyak sedikit ( sauté ) atau menggoreng di dalam minyak goreng yang banyak hingga terendam ( deep frying ). Sedangkan dalam bahasa Prancis, frire hanya berarti menggoreng di dalam minyak goreng yang banyak hingga terendam.
+French fries berarti "kentang goreng ala Prancis." Dalam bahasa Inggris, kata fry sebenarnya bisa berarti menggoreng dengan minyak sedikit (sauté) atau menggoreng di dalam minyak goreng yang banyak hingga terendam (deep frying). Sedangkan dalam bahasa Prancis, frire hanya berarti menggoreng di dalam minyak goreng yang banyak hingga terendam.
 Pada awalnya kata kerja "to french" digunakan untuk memotong sesuatu dengan bentuk panjang-panjang seperti batang korek api yang disebut Julienne-cut. Menurut kamus Oxford English Dictionary, istilah "to french" digunakan untuk daging yang dipotong-potong kecil, tetapi istilah ini baru digunakan setelah french fried potato dikenal banyak orang.
 ## Jerman
 Orang-orang Eropa Barat pada abad ke-15 menyebut chips dengan sebutan "chipa" yang artinya suguhan kering. Sebutan ini lazim digunakan oleh bangsa Teuton (daerah Jerman sekarang), untuk menyebut chips yang populer hingga sekarang. Semenjak terjadinya asimilasi dan masuknya budaya dari Eropa Utara seperti Inggris menyebabkan penyebutan ini sudah jarang digunakan lagi saat ini. Namun, dalam beberapa festival tertentu, "chipa" sering di sajikan.
@@ -48,16 +48,16 @@ Kentang goreng ala Belgia digoreng sebanyak dua kali:
 Kentang goreng selalu diberi taburan garam setelah digoreng. Kentang goreng biasanya dimakan dengan saus tomat, saus sambal, mayones, saus tartar, saus tzatziki, saus fry, saus kari, saus tomat bumbu kari, ranch dressing, saus barbeque, gravy, brown sauce, madu, atau cuka berbahan baku malt.
 Di Belanda, kentang goreng disebut Patat dan biasanya dibuat dari kentang segar. Mayones merupakan teman makan kentang goreng yang paling umum, walaupun orang Belanda juga menyebut frietsaus yang mirip mayones tetapi lebih kental dan tidak begitu masam sebagai mayones. Gerai kentang goreng di Belanda selalu memiliki berbagai macam saus untuk teman makan kentang goreng, tetapi pembeli dikenakan harga tambahan untuk setiap jenis saus yang dipilih. Saus bumbu kacang yang rasanya mirip saus sate juga populer sebagai teman makan kentang goreng di Belanda.
 Di Indonesia bisa dijumpai gerai khusus kentang goreng yang menjual kentang goreng untuk dinikmati bersama saus sambal dan saus tomat yang sering kali bisa diminta sebanyak-banyaknya.
-Di Inggris, kentang goreng bisanya hanya dimakan bersama garam dan cuka malt. Sedangkan orang Australia menyukai kentang goreng yang dimakan bersama garam rasa kaldu ayam ( chicken salt ).
+Di Inggris, kentang goreng bisanya hanya dimakan bersama garam dan cuka malt. Sedangkan orang Australia menyukai kentang goreng yang dimakan bersama garam rasa kaldu ayam (chicken salt).
 Di Jerman, kentang goreng biasanya hanya dimakan bersama saus tomat dan mayones. Kombinasi keduanya dikenal sebagai Pommes rot-weiß ("kentang goreng merah putih").
 Di Denmark, kentang goreng dimakan bersama saus remoulade.
-Di Kanada, cuka putih ( white vinegar ) merupakan teman makan kentang goreng yang paling populer. Rumah makan siap saji di Kanada biasanya menyediakan sachet berisi cuka untuk dituangkan di atas kentang goreng. Di provinsi Quebec and New Brunswick, kentang goreng yang disajikan bersama daging sapi cincang, sayuran sepertikeju dan saus gravy hangat dijadikan hidangan utama yang disebut poutine .
+Di Kanada, cuka putih (white vinegar) merupakan teman makan kentang goreng yang paling populer. Rumah makan siap saji di Kanada biasanya menyediakan sachet berisi cuka untuk dituangkan di atas kentang goreng. Di provinsi Quebec and New Brunswick, kentang goreng yang disajikan bersama daging sapi cincang, sayuran sepertikeju dan saus gravy hangat dijadikan hidangan utama yang disebut poutine.
 Di Amerika Serikat, kentang goreng yang dituangi keju cair disebut cheese fries dan merupakan menu populer rumah makan di New Jersey. Jenis-jenis keju cair yang dipakai misalnya Cheez Whiz, mozzarella dan keju Swiss.
 Di Filipina, kentang goreng sering disajikan dengan taburan bubuk keju.
 ## Freedom fries
 Pada tanggal 11 Maret 2003, kafetaria yang terletak di dalam tiga gedung Dewan Perwakilan Amerika Serikat secara bersama-sama mengganti sebutan french fries pada menu menjadi freedom fries. Penggantian nama kentang goreng menjadi freedom fries (gorengan merdeka), merupakan simbol protes Amerika terhadap Prancis yang tidak menyetujui invasi terhadap Irak. Kentang goreng baru kembali ditulis di dalam menu sebagai french fries pada tanggal 2 Agustus 2006.
 ## Galeri
 ## Pustaka
-- Paul Bocuse, La Cuisine du marché , Paris, 1992.
+- Paul Bocuse, La Cuisine du marché, Paris, 1992.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kentang_goreng

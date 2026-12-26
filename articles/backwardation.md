@@ -2,7 +2,7 @@
 title: Backwardation
 category: Futures markets
 summary: Backwardation is a market condition where the price of a commodity's forward or futures contract price is trading below the spot price.
-tags: futures markets, derivatives (finance), backwardation
+tags: derivatives, backwardation
 ---
 
 Backwardation is a market condition where the price of a commodity's forward or futures contract price is trading below the spot price. The difference between the actually observed forward price, and the theoretical forward price implied by the current spot price and the cost of carry, is known as the convenience yield.

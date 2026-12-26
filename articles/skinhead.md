@@ -2,13 +2,13 @@
 title: Skinhead
 category: Skinhead
 summary: Skinhead adalah suatu sub-budaya yang lahir di London, Inggris pada akhir tahun 1960-an. Sekarang Skinhead sudah menyebar ke seluruh belahan bumi. Nama Skinhead merujuk kepada para pengikut budaya ini yang rambutnya dipangkas botak.
-tags: skinhead, sub-budaya
+tags: sub-budaya
 ---
 
 Skinhead adalah suatu sub-budaya yang lahir di London, Inggris pada akhir tahun 1960-an. Sekarang Skinhead sudah menyebar ke seluruh belahan bumi. Nama Skinhead merujuk kepada para pengikut budaya ini yang rambutnya dipangkas botak. Sebelum bermulanya era Skinhead, ada golongan remaja yang dipanggil Mods yang menjadi pemula kepada skinheads.
 Meskipun Skinhead banyak diasosiasikan dengan kelompok orang-orang yang rasis dan Neo-Nazi, namun Skinhead yang sebenarnya tidaklah Neo-Nazi, karena pada awalnya Skinhead adalah kaum tertindas dari kelas pekerja (utamanya buruh pelabuhan) di London, Inggris. Skinhead juga bisa merujuk kepada kepada kelompok orang (biasanya remaja) yang merupakan fans musik Oi!/streetpunk dan juga punk.
 ## Sejarah
-Skinhead merupakan subkultur yang bermula di Inggris pada era ‘60-an, ketika Mods sedang mengharubiru kaum muda Inggris. Mods yang pada awalnya didominasi kaum muda yang berasal dari kalangan menengah ke atas kemudian mewabah dan menyentuh setiap kalangan. Tidak terkecuali kalangan pekerja atau working class . Para pemuda dari kalangan tersebut meskipun harus bekerja keras tiap hari, sebagian malah sebagai buruh kasar atau buruh pelabuhan, tetapi tetap memiliki cita rasa tinggi dalam memilih life style tertentu. Mereka berusaha mengadaptasi life style yang berkembang dengan pola hidup, selera serta kemampuan dompet.
+Skinhead merupakan subkultur yang bermula di Inggris pada era ‘60-an, ketika Mods sedang mengharubiru kaum muda Inggris. Mods yang pada awalnya didominasi kaum muda yang berasal dari kalangan menengah ke atas kemudian mewabah dan menyentuh setiap kalangan. Tidak terkecuali kalangan pekerja atau working class. Para pemuda dari kalangan tersebut meskipun harus bekerja keras tiap hari, sebagian malah sebagai buruh kasar atau buruh pelabuhan, tetapi tetap memiliki cita rasa tinggi dalam memilih life style tertentu. Mereka berusaha mengadaptasi life style yang berkembang dengan pola hidup, selera serta kemampuan dompet.
 Maka pada sekitar tahun 1965, dalam dunia Mods dikenal pula istilah Smooth Mods (Peacock Mods) yang terdiri dari kalangan menengah stylish dengan pilihan kostum yang mahal serta Hard Mods (lemonheads, gang mods) yang terdiri dari kaum pekerja dan merupakan cikal bakal dari Skinheads.
 Hard mods kemudian baru dikenal sebagai kaum Skinheads sekitar tahun 1968. Generasi pelopor Skinheads tersebut biasanya disebut Trads (Traditional Skinheads) atau Trojan Skinheads, sesuai dengan nama label Trojan Records.
 ## Pakaian

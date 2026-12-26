@@ -16,14 +16,14 @@ Pengolahan data merupakan suatu proses manipulasi dari data ke dalam bentuk yang
 Supaya komputer dapat digunakan untuk mengolah data, maka harus berbentuk suatu sistem yang disebut dengan sistem komputer. Secara umum, sistem terdiri dari elemen-elemen yang saling berhubungan membentuk satu kesatuan untuk melaksanakan suatu tujuan pokok dari sistem tersebut.
 Tujuan pokok dari sistem komputer adalah mengolah data untuk menghasilkan informasi sehingga perlu didukung oleh elemen-elemen yang terdiri dari perangkat keras (hardware), perangkat lunak (software), dan brainware. Perangkat keras adalah peralatan komputer itu sendiri, perangkat lunak adalah program yang berisi perintah-perintah untuk melakukan proses tertentu, dan brainware adalah manusia yang terlibat di dalam mengoperasikan serta mengatur sistem komputer.
 Ketiga elemen sistem komputer tersebut harus saling berhubungan dan membentuk satu kesatuan. Perangkat keras tanpa perangkat lunak tidak akan berarti apa-apa, hanya berupa benda mati. Kedua perangkat keras dan lunak juga tidak dapat berfungsi jika tidak ada manusia yang mengoperasikannya.
-Perangkat Keras adalah bagian2 dari material komputer. Komponen2 ini mempunyai massa dan akan diinstalasi dengan obeng. Setiap perangkat keras memiliki garansi .
-Sedangkan Perangkat Lunak adalah kebalikan dari Perangkat Keras yakni bagian2 yg non material dari komputer. Seperti : BIOS, Sistem operas dan program-program. Perangkat Lunak akan diinstalasikan ke dalam komputer melalui'Keyboard " dan " Mouse ".Tidak ada perusahaan pembuat perangkat lunak yg bisa memberikan garansi bahwa perangkat lunaknya 100% tidak memiliki kesalahan.
+Perangkat Keras adalah bagian2 dari material komputer. Komponen2 ini mempunyai massa dan akan diinstalasi dengan obeng. Setiap perangkat keras memiliki garansi.
+Sedangkan Perangkat Lunak adalah kebalikan dari Perangkat Keras yakni bagian2 yg non material dari komputer. Seperti: BIOS, Sistem operas dan program-program. Perangkat Lunak akan diinstalasikan ke dalam komputer melalui'Keyboard " dan " Mouse ".Tidak ada perusahaan pembuat perangkat lunak yg bisa memberikan garansi bahwa perangkat lunaknya 100% tidak memiliki kesalahan.
 Pengenalan Hardware Komputer
 Secara ringkas maka sistem komputer terdiri atas tiga bagian penting yaitu
 - Perangkat keras: Unit pemrosesan sentral (CPU)/Perangkat keras: Prosesor
 - Perangkat keras: Memori ROM dan RAM
 - Perangkat keras: Input/Output
-Dimana bagian CPU/Processor, Memori dan Port I/O terletak (terpasang) pada Mother Board, selanjutnya akan diperinci bagian-bagian dari Komputer tersebut :
+Dimana bagian CPU/Processor, Memori dan Port I/O terletak (terpasang) pada Mother Board, selanjutnya akan diperinci bagian-bagian dari Komputer tersebut:
 ## Central Processing Unit (CPU) / Prosesor
 Prosesor merupakan bagian otak atau inti dari komputer, sebab prosesor berfungsi untuk mengatur semua aktifitas yang ada pada komputer. Satuan kecepatan dari prosesor adalah Hz (Hertz), dimana semakin besar nilainya semakin banyak komputasi berhasil dilakukan oleh komputer.
 ## Penyimpan Data Komputer / Memori
@@ -32,10 +32,10 @@ Memori berfungsi untuk menyimpan sebuah data yang mungkin dipakai oleh komputer.
 - Memori Utama (RAM)
 - Memori Sekunder (Harddisk)
 - Memori Tersier (Perpustakaan Tape) & Memori Off-line (CD-R, DVD-R, Flash Disk, etc)
-Selain menyatakan hubungan kecepatan, hirarki tersebut juga menyatakan hubungan – hubungan lain, yaitu :
-- Hubungan Harga : Semakin kebawah adalah harganya semakin murah. (Harga dihitung berdasarkan rupiah per bit data disimpan).
-- Hubungan Kapasitas : Semakin keatas umumnya kapasitasnya semakin terbatas.
-- Hubungan frekuensi pengaksesan : Semakin keatas semakin tinggi frekuensi pengaksesan.
+Selain menyatakan hubungan kecepatan, hirarki tersebut juga menyatakan hubungan – hubungan lain, yaitu:
+- Hubungan Harga: Semakin kebawah adalah harganya semakin murah. (Harga dihitung berdasarkan rupiah per bit data disimpan).
+- Hubungan Kapasitas: Semakin keatas umumnya kapasitasnya semakin terbatas.
+- Hubungan frekuensi pengaksesan: Semakin keatas semakin tinggi frekuensi pengaksesan.
 Setiap kali pemroses melakukan eksekusi, pemroses harus membaca instruksi dari memori utama. Agar intruksi dapat dilakukan secara cepat maka harus diusahakan instruksi tersedia di memori pada hirarki berkecepatan akses lebih tinggi. Kecepatan eksekusi ini akan meningkatkan kinerja system. Untuk itu terdapat konsep memori dua level, yaitu ditampung dulu sementara di memori pada hirarki lebih tinggi.
 
 Sumber: Wikibuku Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikibooks.org/wiki/Perangkat_keras

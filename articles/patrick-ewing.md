@@ -1,11 +1,11 @@
 ---
 title: Patrick Ewing
 category: Pemain bola basket Amerika Serikat
-summary: Patrick Aloysius Ewing ( ) adalah mantan pemain bola basket Amerika Serikat kelahiran Jamaika yang bermain di NBA.
-tags: pemain bola basket amerika serikat, patrick, ewing
+summary: Patrick Aloysius Ewing adalah mantan pemain bola basket Amerika Serikat kelahiran Jamaika yang bermain di NBA.
+tags: patrick, ewing
 ---
 
-Patrick Aloysius Ewing ( ) adalah mantan pemain bola basket Amerika Serikat kelahiran Jamaika yang bermain di NBA. Ia banyak menghabiskan kariernya di New York Knicks dan berposisi sebagai center serta sempat bermain sebentar bersama klub Seattle Supersonics dan Orlando Magic. Ia bertinggi badan 213 cm. Saat ini Ewing menjadi asisten pelatih di klub Charlotte Hornets, bekerja di bawah pelatih kepala Steve Clifford
+Patrick Aloysius Ewing adalah mantan pemain bola basket Amerika Serikat kelahiran Jamaika yang bermain di NBA. Ia banyak menghabiskan kariernya di New York Knicks dan berposisi sebagai center serta sempat bermain sebentar bersama klub Seattle Supersonics dan Orlando Magic. Ia bertinggi badan 213 cm. Saat ini Ewing menjadi asisten pelatih di klub Charlotte Hornets, bekerja di bawah pelatih kepala Steve Clifford
 Ewing bermain sebagai center di klub NCAA Georgetown Hoyas selama empat tahun dan memperoleh penghargaan sebagai salah satu pemain college terbaik sepanjang masa oleh ESPN (berada di urutan ke-16). Dia juga berhasil mempersembahkan dua medali emas bagi Amerika Serikat dalam Olimpiade tahun 1984 dan 1992. Dalam polling merayakan 50 tahun keberadaan NBA, Ewing terpilih sebagai satu dari 50 Pemain Terbaik NBA Sepanjang Masa. Basketball Hall of Fame di Springfield, Massachusetts memasukkan nama Ewing dua kali dalam daftar tersebut, pada tahun 2008 atas karier individualnya dan tahun 2010 sebagai bagian dari The Dream Team. Nomornya 33 diabadikan oleh New York Knicks pada tahun 2003.
 ## Kehidupan nyata
 Lahir di Kingston, Jamaika, Ewing saat berusia 12 tahun pindah ke Amerika Serikat dengan keluarganya, menetap di Cambridge, Massachusetts, di mana ia bersekolah di Cambridge Rindge and Latin, sebuah SMA. Lalu ia berkuliah di Georgetown University di Washington, D.C.. Ewing dikenal dan diakui sebagai pebasket kampus di eranya; ia membantu Georgetown Hoyas mencapai NCAA Men's Division I Basketball Championship Final tahun 1982, 1984 dan 1985 NCAA Men's Division I Basketball Tournament, memenangkan kejuaraan itu tahun 1984 dengan mengalahkan University of Houston.

@@ -2,7 +2,7 @@
 title: Insiden penyerempetan kapal Indonesia dan Malaysia 2005
 category: Insiden antara Indonesia dengan negara tetangga
 summary: Insiden penyerempetan kapal Indonesia dan Malaysia 2005 terjadi pada Jumat, 8 April 2005 pagi, ketika KRI Tedong Naga (819) milik Indonesia menyerempet Kapal Diraja Rencong milik Malaysia sebanyak tiga kali di perairan Karang Unarang, Kabup
-tags: insiden antara indonesia dengan negara tetangga, indonesia dalam tahun 2005, insiden, penyerempetan, kapal
+tags: indonesia dalam tahun 2005, insiden, penyerempetan, kapal
 ---
 
 Insiden penyerempetan kapal Indonesia dan Malaysia 2005 terjadi pada Jumat, 8 April 2005 pagi, ketika KRI Tedong Naga (819) milik Indonesia menyerempet Kapal Diraja Rencong milik Malaysia sebanyak tiga kali di perairan Karang Unarang, Kabupaten Nunukan, Kalimantan Timur. Aksi tersebut terpaksa dilakukan karena KD Rencong berkali-kali melakukan manuver yang membahayakan pembangunan mercusuar Karang Unarang.
@@ -19,7 +19,7 @@ Sedangkan pada hari Minggu, dua hari setelah insiden, hanya terlihat sebuah kapa
 ## Tanggapan
 ## Indonesia
 Menurut Kepala Staf Gugus Tempur Laut Armatim Kolonel Laut Marsetio, tindakan Komandan KRI Tedong Naga memutuskan untuk menghalau KD Rencong adalah benar, karena kapal itu sudah memasuki 9,5 mil laut dari Pulau Batik, yang termasuk wilayah yang dipertikaikan.
-Pihak Indonesia mengklaim bahwa tindakan itu dibenarkan juga berdasarkan UNCLOS ( United Nations Convention on the Law of the Sea ) tahun 1982 yang menyatakan bahwa suatu negara berwenang untuk mengusir suatu kekuatan asing apabila ia mulai mengganggu kedaulatan suatu negara.
+Pihak Indonesia mengklaim bahwa tindakan itu dibenarkan juga berdasarkan UNCLOS (United Nations Convention on the Law of the Sea) tahun 1982 yang menyatakan bahwa suatu negara berwenang untuk mengusir suatu kekuatan asing apabila ia mulai mengganggu kedaulatan suatu negara.
 Pada 12 April, pemerintah Indonesia melalui Departemen Luar Negeri telah mengirimkan nota protes resmi kepada Malaysia atas peristiwa penyerempetan kedua kapal.
 ## Malaysia
 Sedangkan Angkatan Laut Malaysia membantah bahwa salah satu kapal perangnya bertabrakan dengan kapal perang Indonesia di perairan sekitar Karang Unarang. Menurut Kepala AL Malaysia, kedua kapal itu hanya bersentuhan satu sama lain serta tidak ada seorang pun yang terluka dan tidak ada kerusakan pada kapal tersebut.
@@ -27,7 +27,7 @@ Pada 13 April, Perdana Menteri Malaysia Abdullah Ahmad Badawi menyatakan pemerin
 Malaysia tidak pernah mengakui klaim Indonesia terhadap kawasan tersebut, dengan itu Malaysia menganggap bahwa UNCLOS 1982 tidak boleh diterapkan dalam kejadian ini.
 ## Artikel di KOMPAS
 Berkaitan dengan itu pula surat kabar KOMPAS mengeluarkan berita bahwa Menteri Pertahanan Malaysia telah memohon maaf berkaitan perkara tersebut. Berita tersebut segera disanggah oleh Menteri Pertahanan Malaysia yang menyatakan bahwa kawasan tersebut adalah dalam kawasan yang dituntut oleh Malaysia, dengan itu Malaysia tidak mempunyai sebab untuk memohon maaf kerana berada dalam perairan sendiri. Sejajar dengan itu, Malaysia menimbang untuk mengambil tindakan undang-undang terhadap surat kabar KOMPAS yang dianggap menyiarkan informasi yang tidak benar dengan sengaja.
-Pemimpin Redaksi Kompas, Suryopratomo kemudian membuat permohonan maaf dalam sebuah berita yang dilaporkan di halaman depan harian tersebut pada 4 Mei 2005, di bawah judul Kompas dan Deputi Perdana Menteri Malaysia Sepakat Berdamai .
+Pemimpin Redaksi Kompas, Suryopratomo kemudian membuat permohonan maaf dalam sebuah berita yang dilaporkan di halaman depan harian tersebut pada 4 Mei 2005, di bawah judul Kompas dan Deputi Perdana Menteri Malaysia Sepakat Berdamai.
 ## Tindakan lanjut
 Kedua pihak setuju untuk merundingkan perkara tersebut dan menimbang untuk melaksanakan patroli bersama di kawasan yang dipersengketakan. Terdapat juga kemungkinan perkara tersebut akan dibahas di pengadilan internasional. Bagaimanapun juga masih belum ada keputusan mutlak yang diambil hingga kini.
 

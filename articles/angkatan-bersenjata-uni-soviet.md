@@ -1,11 +1,11 @@
 ---
 title: Angkatan Bersenjata Uni Soviet
 category: Militer Uni Soviet
-summary: Angkatan Bersenjata Uni Soviet (bahasa Rusia: Вооружённые Силы Союза Советских Социалистических Республик, Vooruzhonnyye Sily Soyuza Sovetskikh Sotsialisticheskikh Respublik , Вооружённые Силы Советского Союза), disebut juga sebagai Angkata
-tags: militer uni soviet, angkatan bersenjata, angkatan, bersenjata, soviet
+summary: Angkatan Bersenjata Uni Soviet (bahasa Rusia: Вооружённые Силы Союза Советских Социалистических Республик, Vooruzhonnyye Sily Soyuza Sovetskikh Sotsialisticheskikh Respublik, Вооружённые Силы Советского Союза), disebut juga sebagai Angkata
+tags: angkatan bersenjata, angkatan, bersenjata, soviet
 ---
 
-Angkatan Bersenjata Uni Soviet (bahasa Rusia: Вооружённые Силы Союза Советских Социалистических Республик, Vooruzhonnyye Sily Soyuza Sovetskikh Sotsialisticheskikh Respublik , Вооружённые Силы Советского Союза), disebut juga sebagai Angkatan Bersenjata Uni Republik Sosialis Soviet , Angkatan Bersenjata Soviet , atau Tentara Merah adalah angkatan bersenjata RSFS Rusia (1917–1922), Uni Soviet (1922–1991) dan Partai Komunis Uni Soviet dari awal setelah Perang Saudara Rusia hingga pembubarannya pada 26 Desember 1991. Angkatan Bersenjata Uni Soviet secara resmi dibubarkan pada 25 Desember 1991 bersamaan dengan runtuhnya Uni Soviet.
+Angkatan Bersenjata Uni Soviet (bahasa Rusia: Вооружённые Силы Союза Советских Социалистических Республик, Vooruzhonnyye Sily Soyuza Sovetskikh Sotsialisticheskikh Respublik, Вооружённые Силы Советского Союза), disebut juga sebagai Angkatan Bersenjata Uni Republik Sosialis Soviet, Angkatan Bersenjata Soviet, atau Tentara Merah adalah angkatan bersenjata RSFS Rusia (1917–1922), Uni Soviet (1922–1991) dan Partai Komunis Uni Soviet dari awal setelah Perang Saudara Rusia hingga pembubarannya pada 26 Desember 1991. Angkatan Bersenjata Uni Soviet secara resmi dibubarkan pada 25 Desember 1991 bersamaan dengan runtuhnya Uni Soviet.
 Sesuai dengan hukum yang dikeluarkan pada tahun 1918, militer Uni Soviet terdiri dari 5 bagian, yaitu, Angkatan Darat, Angkatan Laut, Angkatan Udara, Direktorat Politik (OGPU), dan Pasukan Internal. Tetapi kemudian, Direktorat Politik dipisahkan dari ketentaraan Uni Soviet. Setelah Perang Dunia II, ketentaraan Uni Soviet menambahkan dua divisi, yaitu Divisi Roket Strategis dan Divisi Anti Serangan Udara, dan kedua divisi ini segera menjadi divisi paling penting di militer Uni Soviet.
 ## Kelahiran
 Militer Uni Soviet lahir pada saat Dewan Komisar Rakyat mengeluarkan keputusan pada tanggal 28 Januari 1918, menggantikan pasukan Garda Merah. Tanggal 23 Januari 1918, mulailah tentara Soviet mengadakan perekrutan di Petrograd dan Moskow, dan hari itu diperingati sebagai hari Tentara Merah.
@@ -39,9 +39,9 @@ Pada masa Perang Dingin ini, militer Uni Soviet mulai rajin melakukan ekspansi k
 Pada tahun 1985-1990, rezim Mikhail Gorbachev mengadakan perbaikan ekonomi besar-besaran. Gorbachev menekan jumlah pasukan secara drastis. Pada pertengahan 1991, rezim Soviet mulai mengalami guncangan. Boris Yeltsin bersama negara Ukraina, Lituania dan Belarus menyatakan bahwa Uni Soviet runtuh dan digantikan menjadi Persemakmuran Negara-Negara Merdeka (CIS). Otomatis, Angkatan Bersenjata Uni Soviet tidak berfungsi lagi dan digantikan oleh angkatan bersenjata negara-negara penerusnya.
 ## Galeri
 ## Bacaan lebih lanjut
-- Lehrke, Jesse Paul. "The Transition to National Armies in the Former Soviet Republics, 1988-2005." Oxfordshire, UK: Routledge (2013). See especially Chapters 1-4 (see:
+- Lehrke, Jesse Paul. "The Transition to National Armies in the Former Soviet Republics, 1988-2005." Oxfordshire, UK: Routledge (2013). See especially Chapters 1-4 see:
 - Lester W. Grau and Ali Ajmad Jalali, "The Campaign for the Caves: The Battles for Ahawar in the Soviet-Afghan War" Foreign Military Studies Office, Ft. Leavenworth, KS, reprinted from Journal of Slavic Military Studies, Vol. 14, September 2001, Number 3.
-- Lewis, William J., The Warsaw Pact: Arms, Doctrine and Strategy , Institute for Foreign Policy Analysis; 1982. . This book presents an overview of all the Warsaw Pact armed forces as well as a section on Soviet strategy, a model land campaign which the Soviet Union could have conducted against NATO, a section on vehicles, weapons and aircraft, and a full-color section on the uniforms, nations badges and rank-insignia of all the nations of the Warsaw Pact.
-- Michael MccGwire, 1987. Military Objectives in Soviet Foreign Policy . Washington DC: Brookings Institution Press.
+- Lewis, William J., The Warsaw Pact: Arms, Doctrine and Strategy, Institute for Foreign Policy Analysis; 1982.. This book presents an overview of all the Warsaw Pact armed forces as well as a section on Soviet strategy, a model land campaign which the Soviet Union could have conducted against NATO, a section on vehicles, weapons and aircraft, and a full-color section on the uniforms, nations badges and rank-insignia of all the nations of the Warsaw Pact.
+- Michael MccGwire, 1987. Military Objectives in Soviet Foreign Policy. Washington DC: Brookings Institution Press.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Angkatan_Bersenjata_Uni_Soviet

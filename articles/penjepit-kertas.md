@@ -2,7 +2,7 @@
 title: Penjepit kertas
 category: Pengencang
 summary: Penjepit kertas atau klip adalah alat untuk menyatukan dua lembar kertas atau lebih berdasarkan prinsip tekanan. Kertas yang dijepit dengan klip bisa mudah dilepas lagi. Penggunaan klip lebih praktis daripada menggunakan lem atau stapler.
-tags: pengencang, perlengkapan kantor, penjepit, kertas
+tags: perlengkapan kantor, penjepit, kertas
 ---
 
 Penjepit kertas atau klip adalah alat untuk menyatukan dua lembar kertas atau lebih berdasarkan prinsip tekanan. Kertas yang dijepit dengan klip bisa mudah dilepas lagi. Penggunaan klip lebih praktis daripada menggunakan lem atau stapler.
@@ -17,7 +17,7 @@ Seorang penemu berkebangsaan Norwegia bernama Johan Vaaler berhasil mempatenkan 
 Penjepit kertas terbesar yang di dunia dulunya dibangun di Amherst, Nova Scotia, Kanada. Pembangunan memakan waktu 6 bulan. Diperlukan baja seberat 1 ton untuk membuat klip raksasa setinggi 6 meter. Pada tahun 2001, klip raksasa ini dibeli oleh seorang pemodal ventura bernama Maggie Ledwell dan sekarang berada di Boston, Massachusetts.
 Saat ini terdapat ratusan variasi bentuk klip, tetapi desain orisinal masih tetap yang paling populer. Klip model asli mudah dipakai, kertas mudah dilepas tanpa robek, dan bisa disimpan tanpa saling kait-mengkait satu sama lainnya.
 ## Kegunaan lain
-Di tangan orang yang ahli, klip yang dibengkokkan bisa digunakan sebagai pembobol kunci. Klip juga merupakan alat yang berguna bagi pengguna komputer pribadi dan Macintosh. Laci CD-ROM dan diskdrive yang tidak mau terbuka bisa dipancing dengan klip. Pengguna komputer genggam Palm juga dianjurkan untuk menggunakan klip sewaktu perlu melakukan reset .
+Di tangan orang yang ahli, klip yang dibengkokkan bisa digunakan sebagai pembobol kunci. Klip juga merupakan alat yang berguna bagi pengguna komputer pribadi dan Macintosh. Laci CD-ROM dan diskdrive yang tidak mau terbuka bisa dipancing dengan klip. Pengguna komputer genggam Palm juga dianjurkan untuk menggunakan klip sewaktu perlu melakukan reset.
 ## Klip dalam budaya populer
 - Pada perangkat lunak Microsoft Office, terdapat asisten pribadi (Office Assistant) berbentuk klip yang bernama "Clippit" atau "Clippy".
 - Pada bulan Juli 2005, seorang laki-laki bernama Kyle MacDonald memulai situs web bernama One Red Paperclip. Sebuah klip merah yang dimilikinya ditawarkan kepada orang-orang untuk ditukar dengan barang yang sudah tidak berguna, hingga akhirnya di bulan Juli 2006 berhasil didapat sebuah rumah.

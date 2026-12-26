@@ -1,11 +1,11 @@
 ---
 title: The Love of Siam
 category: Film Thailand tahun 2007
-summary: The Love of Siam ( , , ) adalah sebuah film drama romantis Thailand yang ditulis dan disutradarai oleh Chookiat Sakveerakul.
-tags: film thailand tahun 2007, film tentang lgbt, film thailand
+summary: The Love of Siam adalah sebuah film drama romantis Thailand yang ditulis dan disutradarai oleh Chookiat Sakveerakul.
+tags: film tentang lgbt, film thailand
 ---
 
-The Love of Siam ( , , ) adalah sebuah film drama romantis Thailand yang ditulis dan disutradarai oleh Chookiat Sakveerakul. Sebuah drama keluarga multi-layar, elemen inovatif dari cerita ini adalah kisah cinta gay antara dua anak laki-laki remaja.
+The Love of Siam adalah sebuah film drama romantis Thailand yang ditulis dan disutradarai oleh Chookiat Sakveerakul. Sebuah drama keluarga multi-layar, elemen inovatif dari cerita ini adalah kisah cinta gay antara dua anak laki-laki remaja.
 Film ini dirilis di Thailand pada tanggal 22 November 2007. Fakta bahwa garis cerita gay tidak terlihat dari materi promosi film ini awalnya menimbulkan kontroversi, tetapi film ini diterima dengan pujian kritis dan terbukti sukses secara finansial. Film ini dinominasikan untuk musim penghargaan film Thailand 2007, dan memenangkan kategori Film Terbaik dalam setiap acara besar.
 ## Sinopsis
 Mew, seorang anak yang keras kepala, adalah tetangga dari Tong. Tong adalah seorang bocah energik yang tinggal beserta orang tua dan kakak perempuannya. Setelah secara tidak sengaja meludahkan sepotong permen karet ke atas rambut Mew, Tong berinisiatif untuk berteman dengan Mew tetapi sayang tidak berhasil. Di sekolah, Mew tengah dipojokkan oleh beberapa siswa lainnya dan tengah dilecehkan hingga Tong melangkah untuk membelanya. Tong pun terluka dan lantas meminta maaf kepada Mew atas insiden permen karet tersebut. Mew bersyukur atas pertolongan Tong dan menganggap bahwa kini mereka berdua impas. Keduanya lantas menjadi teman baik mulai dari saat itu.

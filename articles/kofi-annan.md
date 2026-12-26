@@ -1,11 +1,11 @@
 ---
 title: Kofi Annan
 category: Pemenang Hadiah Nobel Perdamaian
-summary: Kofi Atta Annan ( ; ) adalah diplomat Ghana yang menjabat sebagai Sekretaris Jenderal Perserikatan Bangsa-Bangsa ke-7 sejak Januari 1997 sampai Desember 2006. Annan dan PBB adalah penerima Hadiah Perdamaian Nobel 2001.
-tags: pemenang hadiah nobel perdamaian, sekretaris jenderal perserikatan bangsa-bangsa, politikus ghana, annan
+summary: Kofi Atta Annan adalah diplomat Ghana yang menjabat sebagai Sekretaris Jenderal Perserikatan Bangsa-Bangsa ke-7 sejak Januari 1997 sampai Desember 2006. Annan dan PBB adalah penerima Hadiah Perdamaian Nobel 2001.
+tags: sekretaris jenderal perserikatan bangsa-bangsa, politikus ghana, annan
 ---
 
-Kofi Atta Annan ( ; ) adalah diplomat Ghana yang menjabat sebagai Sekretaris Jenderal Perserikatan Bangsa-Bangsa ke-7 sejak Januari 1997 sampai Desember 2006. Annan dan PBB adalah penerima Hadiah Perdamaian Nobel 2001. Ia adalah pendiri dan ketua Kofi Annan Foundation sekaligus ketua The Elders, organisasi internasional yang didirikan oleh Nelson Mandela.
+Kofi Atta Annan adalah diplomat Ghana yang menjabat sebagai Sekretaris Jenderal Perserikatan Bangsa-Bangsa ke-7 sejak Januari 1997 sampai Desember 2006. Annan dan PBB adalah penerima Hadiah Perdamaian Nobel 2001. Ia adalah pendiri dan ketua Kofi Annan Foundation sekaligus ketua The Elders, organisasi internasional yang didirikan oleh Nelson Mandela.
 Annan lahir di Kumasi dan mendalami ilmu ekonomi di Macalester College, hubungan internasional di Graduate Institute Geneva, dan manajemen di MIT. Annan bergabung dengan PBB tahun 1962 dan bekerja di Organisasi Kesehatan Dunia cabang Jenewa. Ia kemudian memegang beberapa jabatan di Markas PBB, termasuk Wakil Sekretaris Jenderal bidang penjagaan perdamaian sejak Maret 1992 sampai Desember 1996. Ia dipilih sebagai Sekretaris Jenderal pada tanggal 13 Desember 199 oleh Dewan Keamanan, lalu disahkan oleh Majelis Umum. ia menjadi Sekretaris Jenderal pertama yang berasal dari kalangan staf PBB. Ia terpilih lagi untuk periode kedua pada tahun 2001 dan digantikan oleh Ban Ki-moon pada 1 Januari 2007.
 Sebagai Sekretaris Jenderal, Annan mereformasi birokrasi PBB; merintis program melawan HIV, khususnya di Afrika; dan meluncurkan UN Global Compact. Ia sempat dikritik karena tidak memperbesar Dewan Keamanan dan diminta mundur pasca-investigasi Oil-for-Food Programme. Setelah keluar dari PBB, ia mendirikan Kofi Annan Foundation yang bergerak di bidang pembangunan internasional pada tahun 2007. Tahun 2012, Annan menjabat sebagai Utusan Khusus Bersama PBB–Liga Arab untuk Suriah untuk menemukan solusi konflik berkepanjangan di sana. Annan keluar karena PBB bergerak lambat dalam resolusi konflik Suriah. Pada September 2016, Annan memimpin komisi PBB untuk menyelidiki krisis Rohingya.
 ## Latar belakang dan keluarga

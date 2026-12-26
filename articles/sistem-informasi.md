@@ -1,11 +1,11 @@
 ---
 title: Sistem informasi
 category: Sistem informasi
-summary: Sistem informasi ( SI ) adalah sebuah sistem formal, sosioteknis, dan organisasional yang dirancang untuk mengumpulkan, memproses, menyimpan, dan mendistribusikan informasi.
-tags: sistem informasi, sistem, informasi
+summary: Sistem informasi (SI) adalah sebuah sistem formal, sosioteknis, dan organisasional yang dirancang untuk mengumpulkan, memproses, menyimpan, dan mendistribusikan informasi.
+tags: sistem, informasi
 ---
 
-Sistem informasi ( SI ) adalah sebuah sistem formal, sosioteknis, dan organisasional yang dirancang untuk mengumpulkan, memproses, menyimpan, dan mendistribusikan informasi. Dari perspektif sosioteknis, sistem informasi disusun oleh empat komponen: tugas, orang, struktur (atau peran), dan teknologi. Sistem informasi dapat didefinisikan sebagai suatu integrasi komponen untuk pengumpulan, penyimpanan dan pemrosesan data. Data tersebut kemudian digunakan untuk menyediakan informasi, berkontribusi pada pengetahuan serta produk digital yang memfasilitasi pengambilan keputusan.
+Sistem informasi (SI) adalah sebuah sistem formal, sosioteknis, dan organisasional yang dirancang untuk mengumpulkan, memproses, menyimpan, dan mendistribusikan informasi. Dari perspektif sosioteknis, sistem informasi disusun oleh empat komponen: tugas, orang, struktur (atau peran), dan teknologi. Sistem informasi dapat didefinisikan sebagai suatu integrasi komponen untuk pengumpulan, penyimpanan dan pemrosesan data. Data tersebut kemudian digunakan untuk menyediakan informasi, berkontribusi pada pengetahuan serta produk digital yang memfasilitasi pengambilan keputusan.
 Sistem informasi komputer adalah sistem yang terdiri dari manusia dan komputer yang memproses atau menafsirkan informasi. Istilah ini juga terkadang digunakan untuk merujuk pada sistem komputer dengan perangkat lunak yang diinstal.
 Sistem informasi dapat digunakan dalam berbagai konteks, termasuk bisnis, pendidikan, pemerintahan, kesehatan, dan banyak lagi.
 " Sistem informasi " juga merupakan bidang studi akademik tentang sistem dengan referensi khusus untuk informasi dan jaringan pelengkap perangkat keras dan perangkat lunak komputer yang digunakan orang dan organisasi untuk mengumpulkan, menyaring, memproses, membuat, dan juga mendistribusikan data. Dengan penekanan pada sistem informasi yang memiliki batas definitif, pengguna, prosesor, penyimpanan, masukan, keluaran, dan jaringan komunikasi tersebut.
@@ -18,7 +18,7 @@ Sistem informasi adalah gabungan yang terorganisasi dari manusia, perangkat luna
 Sistem informasi adalah suatu sistem di dalam suatu organisasi yang mempertemukan kebutuhan pengolahan transaksi harian, mendukung operasi, bersifat manajerial dan kegiatan strategis dari suatu organisasi, dan menyediakan pihak luar tertentu dengan laporan-laporan yang diperlukan.
 Terdapat empat langkah dalam membangun suatu sistem informasi, yaitu menentukan serta mengetahui masalah, menyediakan solusi alternatif, memilih solusi, dan mengimplementasikan solusi yang dipilih. Ketiga langkah pertama disebut sebagai analisis sistem.
 ## Tujuan sistem informasi
-Tujuan dari sistem informasi adalah menghasilkan informasi. Sistem informasi selalu melibatkan data penting di mana data yang diolah menjadi bentuk yang berguna bagi para pemakainya. Data yang diolah saja tidak cukup dapat dikatakan sebagai suatu informasi. Untuk dapat berguna, maka informasi harus didukung oleh tiga pilar sebagai berikut: tepat kepada orangnya atau relevan ( relevance ), tepat waktu ( timeliness ), dan tepat nilainya atau akurat ( accurate ). Keluaran yang tidak didukung oleh tiga pilar ini tidak dapat dikatakan sebagai informasi yang berguna, tetapi merupakan sampah ( garbage ).
+Tujuan dari sistem informasi adalah menghasilkan informasi. Sistem informasi selalu melibatkan data penting di mana data yang diolah menjadi bentuk yang berguna bagi para pemakainya. Data yang diolah saja tidak cukup dapat dikatakan sebagai suatu informasi. Untuk dapat berguna, maka informasi harus didukung oleh tiga pilar sebagai berikut: tepat kepada orangnya atau relevan (relevance), tepat waktu (timeliness), dan tepat nilainya atau akurat (accurate). Keluaran yang tidak didukung oleh tiga pilar ini tidak dapat dikatakan sebagai informasi yang berguna, tetapi merupakan sampah (garbage).
 ## Komponen
 Sistem informasi terdiri dari komputer, instruksi, fakta yang tersimpan, manusia dan prosedur sehingga dapat dikategorikan dalam 4 (empat) bagian:
 - Sistem informasi manajemen

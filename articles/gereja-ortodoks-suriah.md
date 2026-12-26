@@ -2,7 +2,7 @@
 title: Gereja Ortodoks Suriah
 category: Gereja menurut denominasi
 summary: Gereja Ortodoks Suriah (ܥܕܬܐ ܣܘܪܝܝܬܐ ܬܪܝܨܬ ܫܘܒܚܐ) adalah suatu kelompok gereja Kristen Ortodoks yang berpusat di bagian timur Laut Tengah.
-tags: gereja menurut denominasi, gereja ortodoks oriental, gereja, ortodoks, suriah
+tags: gereja ortodoks oriental, gereja, ortodoks, suriah
 ---
 
 Gereja Ortodoks Suriah (ܥܕܬܐ ܣܘܪܝܝܬܐ ܬܪܝܨܬ ܫܘܒܚܐ) adalah suatu kelompok gereja Kristen Ortodoks yang berpusat di bagian timur Laut Tengah. Menurut sejarah diawali dari Yerusalem yang terdiri dari para Rasul Yesus Kristus, para penginjil dan orang-orang Yahudi yang telah menjadi Kristen. Gereja ini kemudian berpindah ke kota Antiokhia, dan kemudian ke Urhoy (Eddesa) ditambah dengan orang-orang Aramia yang sudah bertobat dan bangsa-bangsa non-Yahudi yang lain. Gereja ini pertama kali didirikan di Antiokhia oleh Rasul Petrus, pemimpin para rasul, yang dianggap sebagai Patriarkh pertama dari Takhta Suci Rasuliah Antiokhia. Rasul Petrus sendiri menunjuk Mar Awwad

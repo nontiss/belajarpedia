@@ -1,11 +1,11 @@
 ---
 title: USS Texas (1892)
 category: Kapal perang Amerika Serikat
-summary: merupakan second class battleship yang dibangun oleh Amerika Serikat awal 1890an. Kapal tempur ini merupakan kapal Angkatan Laut Amerika Serikat pertama yang diberi nama USS TEXAS , sebagai penghormatan terhadap negara bagian Texas, daerah
-tags: kapal perang amerika serikat, texas
+summary: merupakan second class battleship yang dibangun oleh Amerika Serikat awal 1890an. Kapal tempur ini merupakan kapal Angkatan Laut Amerika Serikat pertama yang diberi nama USS TEXAS, sebagai penghormatan terhadap negara bagian Texas, daerah
+tags: texas
 ---
 
-merupakan second class battleship yang dibangun oleh Amerika Serikat awal 1890an. Kapal tempur ini merupakan kapal Angkatan Laut Amerika Serikat pertama yang diberi nama USS TEXAS , sebagai penghormatan terhadap negara bagian Texas, daerah yang diambil dari penduduk aslinya oleh Spanyol kemudian Meksiko, dan kemudian menjadi republik bebas, telah dimasukkan ke dalam Amerika Serikat sebagai negara bagian ke-28 pada 29 Desember 1845.
+merupakan second class battleship yang dibangun oleh Amerika Serikat awal 1890an. Kapal tempur ini merupakan kapal Angkatan Laut Amerika Serikat pertama yang diberi nama USS TEXAS, sebagai penghormatan terhadap negara bagian Texas, daerah yang diambil dari penduduk aslinya oleh Spanyol kemudian Meksiko, dan kemudian menjadi republik bebas, telah dimasukkan ke dalam Amerika Serikat sebagai negara bagian ke-28 pada 29 Desember 1845.
 Kapal ini dibangun untuk menandingi kapal lapis baja modern oleh beberapa negara Amerika Selatan, USS Texas diperuntukan menggabungkan perkembangan taktik perang yang baru dan desain kapal perang yang baru. Namun karena keadaan industri baja AS saat itu terjadi masalah sehingga pembangunan terlambat, hal ini menyebabkan USS Texas setelah jadi agak ketinggalan zaman.
 ## Konstruksi
 USS Texas telah diluluskan oleh Kongres Amerika Serikat pada 3 Agustus 1886. Ia telah dibina dari pelan Britania Raya yang dimajukan untuk satu pertandingan reka bentuk. Ganjaran untuk pemenang reka bentuk berjumlah US$15,000.

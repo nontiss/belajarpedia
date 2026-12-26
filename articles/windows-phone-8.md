@@ -2,7 +2,7 @@
 title: Windows Phone 8
 category: Windows Phone
 summary: Windows Phone 8 adalah generasi kedua dari sistem operasi seluler Windows Phone buatan Microsoft.
-tags: windows phone, windows, phone
+tags: windows, phone
 ---
 
 Windows Phone 8 adalah generasi kedua dari sistem operasi seluler Windows Phone buatan Microsoft. Sistem operasi ini dirilis pada 29 Oktober 2012 dan seperti pendahulunya, ia menampilkan antarmuka pengguna yang datar berdasarkan bahasa desain Metro. Sistem ini kemudian digantikan oleh Windows Phone 8.1, yang diresmikan pada 2 April 2014.
@@ -19,7 +19,7 @@ Pada Maret 2013, Microsoft mengumumkan bahwa pembaruan untuk sistem operasi Wind
 Fitur-fitur berikut dikonfirmasi di Microsoft 'sneak peek' di Windows Phone pada 20 Juni 2012 dan peluncuran Windows Phone 8 pada 29 Oktober 2012:
 ## Inti
 Windows Phone 8 adalah OS seluler pertama dari Microsoft yang menggunakan kernel Windows NT, yang merupakan kernel yang sama yang menjalankan Windows 8. Sistem operasi ini menambahkan peningkatan sistem file, driver, tumpukan jaringan, komponen keamanan, dukungan media dan grafik. Menggunakan kernel NT, Windows Phone sekarang dapat mendukung CPU multi inti hingga 64 inti, serta resolusi 1280 × 720 dan 1280 × 768, di samping resolusi dasar 800 × 480 yang sudah tersedia di Windows Phone 7. Selain itu, Windows Phone 8 juga menambahkan dukungan untuk kartu MicroSD, yang biasanya digunakan untuk menambah penyimpanan ekstra ke telepon. Dukungan untuk layar 1080p ditambahkan pada Oktober 2013 dengan pembaruan GDR3.
-Karena beralih ke kernel NT, Windows Phone 8 juga mendukung enkripsi Bitlocker 128-bit asli dan but aman ( secure boot ). Windows Phone 8 juga mendukung NTFS karena peralihan ini.
+Karena beralih ke kernel NT, Windows Phone 8 juga mendukung enkripsi Bitlocker 128-bit asli dan but aman (secure boot). Windows Phone 8 juga mendukung NTFS karena peralihan ini.
 ## Web
 Internet Explorer 10 adalah peramban dasar di Windows Phone 8 dan membawa perbaikan utama yang juga ditemukan di versi desktop. Antarmuka navigasi telah disederhanakan menjadi satu tombol yang dapat disesuaikan (default untuk berhenti/menyegarkan) dan bilah alamat. Meskipun pengguna dapat mengubah tombol menjadi tombol 'Kembali', tidak ada cara untuk menambahkan tombol 'Maju'. Namun, karena peramban mendukung navigasi swipe untuk maju dan mundur, ini adalah masalah kecil.
 ## Pojok Anak

@@ -1,11 +1,11 @@
 ---
 title: Raden Trunajaya
 category: Bangsawan Madura
-summary: Raden Trunajaya (1649 – 2 Januari 1680), juga dieja Trunojoyo dan menyatakan dirinya sebagai Panembahan Maduretna Panatagama , adalah seorang bangsawan dari Madura yang dikenal memimpin PerlawananTrunajaya terhadap pemerintahan Kesultanan M
-tags: bangsawan madura, tokoh madura, tokoh yang dibunuh di nusantara, raden, trunajaya
+summary: Raden Trunajaya (1649 – 2 Januari 1680), juga dieja Trunojoyo dan menyatakan dirinya sebagai Panembahan Maduretna Panatagama, adalah seorang bangsawan dari Madura yang dikenal memimpin PerlawananTrunajaya terhadap pemerintahan Kesultanan M
+tags: tokoh madura, tokoh yang dibunuh di nusantara, raden, trunajaya
 ---
 
-Raden Trunajaya (1649 – 2 Januari 1680), juga dieja Trunojoyo dan menyatakan dirinya sebagai Panembahan Maduretna Panatagama , adalah seorang bangsawan dari Madura yang dikenal memimpin PerlawananTrunajaya terhadap pemerintahan Kesultanan Mataram di Jawa.
+Raden Trunajaya (1649 – 2 Januari 1680), juga dieja Trunojoyo dan menyatakan dirinya sebagai Panembahan Maduretna Panatagama, adalah seorang bangsawan dari Madura yang dikenal memimpin PerlawananTrunajaya terhadap pemerintahan Kesultanan Mataram di Jawa.
 ## Kehidupan awal
 Trunajaya lahir sekitar tahun 1649. Pamannya adalah seorang pangeran Sampang, Cakraningrat II. Trunajaya merupakan keturunan dari raja terakhir Madura Barat yang dipaksa tinggal di Mataram setelah dianeksasi dalam Penaklukan Surabaya oleh Sultan Agung dari Mataram.
 Trunajaya membenci Amangkurat I karena ayahnya dibunuh atas perintahnya pada 1656 dan intrik dalam keraton membuat Trunajaya meninggalkan Keraton Plered dan pindah ke Kajoran, sebuah daerah berjarak sekitar 26 kilometer utara laut dari keraton dan berada di dalam kawasan suci Tembayat.

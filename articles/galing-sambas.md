@@ -2,7 +2,7 @@
 title: Galing, Sambas
 category: Daftar kecamatan di Kabupaten Sambas
 summary: Galing adalah sebuah kecamatan di Kabupaten Sambas, Kalimantan Barat, Indonesia. Ibu kotanya berada di Desa Galing.
-tags: daftar kecamatan di kabupaten sambas, galing, sambas
+tags: galing, sambas
 ---
 
 Galing adalah sebuah kecamatan di Kabupaten Sambas, Kalimantan Barat, Indonesia. Ibu kotanya berada di Desa Galing. Kecamatan Galing merupakan kecamatan pertama yang dibentuk semenjak diterbitknnya Undang-Undang Nomor 22 Tahun 1999 tentang Pemerintahan Daerah. Kecamatan Galing terbentuk secara resmi pada hari Selasa tanggal 15 Mei 2001 yang merupakan pemekaran dari Kecamatan Teluk Keramat dengan membawahi 6 desa definitif dan 4 dusun.

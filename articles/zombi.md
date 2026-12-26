@@ -2,7 +2,7 @@
 title: Zombi
 category: Zombi
 summary: Zombi atau zombie adalah istilah yang digunakan untuk makhluk fiksi dalam film horor, gim, ataupun film fantasi.
-tags: zombi, monster
+tags: monster
 ---
 
 Zombi atau zombie adalah istilah yang digunakan untuk makhluk fiksi dalam film horor, gim, ataupun film fantasi. Zombi digambarkan sebagai mayat, baik mayat manusia maupun makhluk lainnya, yang tidak berpikiran dan bernafsu memangsa makhluk hidup.
@@ -17,9 +17,9 @@ Pada abad pertengahan, orang percaya arwah orang meninggal bisa kembali ke bumi 
 Dalam kebudayaan modern di Barat, buku yang pertama kali mengupas konsep zombi adalah The Magic Island karya W.B. Seabrook terbitan tahun 1929.
 Zombi sering muncul dalam film horor, acara televisi, permainan video, dan permainan peran (RPG). Zombi biasanya digambarkan sebagai sosok mayat membusuk dengan kecerdasan rendah dan berjalan terseok-seok, tetapi punya selera makan daging manusia. Pada beberapa kasus, zombi lebih mengincar bagian otak manusia untuk disantap.
 Sebelum tahun 1950-an, zombi biasanya digambarkan sebagai mayat tidak berotak yang dikendalikan majikan seperti boneka. Penggambaran zombi menurut budaya populer berubah pada tahun 1954 dengan terbitnya buku I Am Legend karya Richard Matheson. Buku menceritakan kota Los Angeles yang diserbu makhluk pengisap darah akibat pandemi infeksi bakteri. Satu-satunya orang yang selamat dari pandemi harus bertahan dari serangan orang-orang yang telah berubah menjadi makhluk pengisap darah. Walaupun mirip cerita vampir, plot cerita seperti ini sering dijadikan dasar bagi film-film bertema zombi yang diproduksi di kemudian hari. Night of the Living Dead karya George A. Romero adalah film pertama yang menggambarkan zombi secara modern. Film The Last Man on Earth (1964) yang dibintangi Vincent Price juga berdasarkan cerita karangan Richard Matheson. Begitu pula dengan film The Omega Man (1971) yang dibintangi Charlton Heston, walaupun film ini hanya mempunyai sedikit kemiripan dengan cerita asli.
-Sedangkan dalam permainan video, zombi lebih berkarakter lucu dengan mata yang melotot misalnya pada gim Plants vs. Zombies zombi tersebut memiliki dunia tersendiri bahkan memiliki peralatan canggih dan profesor yang cerdas walaupun ada sebagian gim yang membuat zombi sangat menakutkan seperti God of War , Resident Evil , dan The House of the Dead .
+Sedangkan dalam permainan video, zombi lebih berkarakter lucu dengan mata yang melotot misalnya pada gim Plants vs. Zombies zombi tersebut memiliki dunia tersendiri bahkan memiliki peralatan canggih dan profesor yang cerdas walaupun ada sebagian gim yang membuat zombi sangat menakutkan seperti God of War, Resident Evil, dan The House of the Dead.
 Plot cerita yang paling umum berkisar pada serbuan zombi yang tidak terkendali. Sekelompok orang yang selamat berusaha menghentikan penularan zombi. Seperti layaknya kisah horor lain, cerita zombi tidak berakhir happy end dan selalu ada saja zombi yang masih tersisa. Asal-usul wabah zombi biasanya berupa kontaminasi radioaktif, bahan beracun yang membuat mati otak, ilmu hitam, voodoo, makhluk angkasa luar, infeksi virus dan berbagai macam sebab lain.
 Dalam berbagai karya fiksi, zombi bisa menular ke orang sehat lewat gigitan atau cakaran zombi. Korban serangan zombi biasanya langsung tewas dan hidup kembali dengan berubah menjadi zombi. Zombi bisa dibunuh dengan memotong atau menembak bagian kepala atau menghancurkan otak zombi. Pada beberapa kasus, seluruh bagian tubuh zombi harus dihancurkan kalau tidak mau bagian tubuh zombi yang sudah putus bergerak-gerak terus.
-Novel horor yang dikarang Max Brooks mengisahkan tentang perang dunia manusia melawan zombi, novel tersebut berjudul World War Z . Pada tahun 2013, film World War Z adalah film yang diadaptasi dari novel tersebut.
+Novel horor yang dikarang Max Brooks mengisahkan tentang perang dunia manusia melawan zombi, novel tersebut berjudul World War Z. Pada tahun 2013, film World War Z adalah film yang diadaptasi dari novel tersebut.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Zombi

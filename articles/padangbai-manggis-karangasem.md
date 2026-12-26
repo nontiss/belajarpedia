@@ -2,10 +2,10 @@
 title: Padangbai, Manggis, Karangasem
 category: Lokasi selam di Indonesia
 summary: Padangbai adalah sebuah desa di Kecamatan Manggis, Kabupaten Karangasem, di sisi timur Pulau Bali, Indonesia.
-tags: lokasi selam di indonesia, tempat wisata di bali, padangbai, manggis, karangasem
+tags: tempat wisata di bali, padangbai, manggis, karangasem
 ---
 
-Padangbai adalah sebuah desa di Kecamatan Manggis, Kabupaten Karangasem, di sisi timur Pulau Bali, Indonesia. Kota ini menjadi pelabuhan feri untuk pelayaran ke Pulau Lombok, Nusa Penida, Kepulauan Gili dan pulau-pulau lainnya di Nusa Tenggara Barat. Pada masa perang Kusamba tahun 1849 lebih dikenal sebagai Teluk Labuhan Amuk .
+Padangbai adalah sebuah desa di Kecamatan Manggis, Kabupaten Karangasem, di sisi timur Pulau Bali, Indonesia. Kota ini menjadi pelabuhan feri untuk pelayaran ke Pulau Lombok, Nusa Penida, Kepulauan Gili dan pulau-pulau lainnya di Nusa Tenggara Barat. Pada masa perang Kusamba tahun 1849 lebih dikenal sebagai Teluk Labuhan Amuk.
 Selain menjadi kota pelabuhan, kota ini juga menawarkan para wisatawan dengan kehidupan kota pantai kecil yang indah dan tenang yang berupa teluk di mana di sebelah timurnya terdapat sebuah tanjung yang dinamakan tanjung sari yang namanya diambil dari nama sebuah tempat suci pura pemujaan Empu Bharadah yang bernama Pura Tanjung Sari. Selain pantai utama yang berpasir putih, di sini juga terdapat 2 pantai lain yang berpasir putih yaitu pantai Padang Kurungan di sebelah timur dan pantai Bias Tugel di sebelah barat. Pantai Padang Kurungan merupakan pantai yang indah yang terkenal karena keindahan bawah lautnya yang didominasi oleh ikan hias berwarna-warni dan soft coral dan keberadaan laguna biru di tengah pantainya yang indah sehingga pantai ini sering juga disebut pantai blue lagoon. Sedangkan pantai Bias Tugel (White Sand Beach) yang terletak di sebelah barat pantai utama Padangbai, terkenal keindahannya karena pasir putihnya yang terhampar luas dan lautnya yang biru dan jernih.
 ## Etimologi
 Nama desa Padangbai sebenarnya diberikan oleh Belanda. Dulunya desa ini bernama desa Padang. Karena terletak di sebuah teluk dangkal berperairan tenang, Belanda, dalam usahanya menjadikan Bali sebagai wilayah jajahannya, membangun tangsi sekaligus pelabuhan di sana. Oleh Belanda, teluk Padang disebut Padang Baai. Baai dalam bahasa Belanda berarti Teluk.

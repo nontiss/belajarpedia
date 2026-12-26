@@ -1,19 +1,19 @@
 ---
 title: Brandenburg
 category: Brandenburg
-summary: Brandenburg , officially the State of Brandenburg (see ), is a landlocked state in northeastern Germany. Brandenburg borders Poland and the states of Berlin, Mecklenburg-Vorpommern, Lower Saxony, Saxony-Anhalt, and Saxony.
-tags: brandenburg, east germany (region), nuts 2 statistical regions of the european union
+summary: Brandenburg, officially the State of Brandenburg (see), is a landlocked state in northeastern Germany. Brandenburg borders Poland and the states of Berlin, Mecklenburg-Vorpommern, Lower Saxony, Saxony-Anhalt, and Saxony.
+tags: east germany, nuts 2 statistical regions of the european union
 ---
 
-Brandenburg , officially the State of Brandenburg (see ), is a landlocked state in northeastern Germany. Brandenburg borders Poland and the states of Berlin, Mecklenburg-Vorpommern, Lower Saxony, Saxony-Anhalt, and Saxony. It is the fifth-largest German state by area and the tenth-most populous, with 2.5 million residents. Potsdam is the state capital and largest city. Other major towns are Cottbus, Brandenburg an der Havel and Frankfurt (Oder).
+Brandenburg, officially the State of Brandenburg (see), is a landlocked state in northeastern Germany. Brandenburg borders Poland and the states of Berlin, Mecklenburg-Vorpommern, Lower Saxony, Saxony-Anhalt, and Saxony. It is the fifth-largest German state by area and the tenth-most populous, with 2.5 million residents. Potsdam is the state capital and largest city. Other major towns are Cottbus, Brandenburg an der Havel and Frankfurt (Oder).
 Brandenburg surrounds the national capital and city-state of Berlin. Together they form the Berlin/Brandenburg Metropolitan Region, the third-largest metropolitan area in Germany. There was an unsuccessful attempt to unify both states in 1996, and the states still cooperate on many matters.
 Brandenburg originated in the Northern March in the 900s AD, from areas conquered from the Wends. It later became the Margraviate of Brandenburg, a major principality of the Holy Roman Empire. In the 15th century, it came under the rule of the House of Hohenzollern, which later established Brandenburg-Prussia, the core of the later Kingdom of Prussia. From 1815 to 1947, Brandenburg was a province of Prussia.
 Following the abolition of Prussia after World War II, Brandenburg was established as a state by the Soviet Military Administration in Germany. All lands that were previously part of Brandenburg but east of the Oder–Neisse line had been ceded to Poland. In 1952, the German Democratic Republic dissolved the state and broke it up into multiple regional districts. After German reunification, Brandenburg was re-established in 1990 as one of the five new states of the Federal Republic.
 Southeastern Brandenburg contains part of the historical Lower Lusatia, and most of these localities have two official languages, German and Lower Sorbian (of the Sorbs/Wends).
 ## Names
-Brandenburg takes its name from Brandenburg an der Havel. The name's origin is unclear but it is thought to derive from the Slavic ('marshy/boggy') Other theories have included West Slavic ('defensive forest') and ('pine forest'). in German means 'castle'. In the extinct local language Polabian, Brandenburg was .
+Brandenburg takes its name from Brandenburg an der Havel. The name's origin is unclear but it is thought to derive from the Slavic ('marshy/boggy') Other theories have included West Slavic ('defensive forest') and ('pine forest'). in German means 'castle'. In the extinct local language Polabian, Brandenburg was.
 In the modern local languages, Brandenburg and the State of Brandenburg are named:
-- German: ( ) and
+- German: and
 - and
 - and
 ## History
@@ -46,7 +46,7 @@ On a federal level, the Social Democratic Party has also been the strongest part
 Like in all other New states of Germany, the leftist party of The Left and, more recently, the far-right Alternative for Germany are especially strong in Brandenburg.
 Brandenburg has 4 out of 69 votes in the Bundesrat and, as of 2021, 25 seats out of 736 in the Bundestag.
 ## Subdivisions
-Brandenburg is divided into 14 rural districts ( Landkreise ) and four urban districts ( kreisfreie Städte ), shown with their population in 2011:
+Brandenburg is divided into 14 rural districts (Landkreise) and four urban districts (kreisfreie Städte), shown with their population in 2011:
 ## Government
 ## Election of 2024
 The 2024 Brandenburg state election took place on 22 September. One important outcome of the election was that the number of parties with representation in the state parliament went from six to four. The Greens, the Left, and the Brandenburg United Civic Movements/Free Voters all lost their representation while a new party, the Sahra Wagenknecht Alliance (BSW), gained 14 votes. The BSW was formed on 8 January 2024, mostly by members who had broken away from the Left. While it shares the Left's economic outlook, it is more closely aligned with stances traditionally held by the right on certain issues. For example, the BSW is broadly anti-immigration and anti-Nato, and has been accused of having Russophile tendencies, partially based on their desire for the war in Ukraine to be ended by diplomacy.
@@ -70,7 +70,7 @@ Universities in Brandenburg:
 - Medizinische Universität Lausitz – Carl Thiem
 ## Culture
 ## Music
-The Brandenburg Concertos by Johann Sebastian Bach (original title: Six Concerts à plusieurs instruments ) are a collection of six instrumental works presented by Bach to Christian Ludwig, Margrave of Brandenburg-Schwedt, in 1721 (though probably composed earlier). They are widely regarded as among the finest musical compositions of the Baroque era and are among the composer's best known works.
+The Brandenburg Concertos by Johann Sebastian Bach (original title: Six Concerts à plusieurs instruments) are a collection of six instrumental works presented by Bach to Christian Ludwig, Margrave of Brandenburg-Schwedt, in 1721 (though probably composed earlier). They are widely regarded as among the finest musical compositions of the Baroque era and are among the composer's best known works.
 ## Media
 Regional television and radio is provided by Rundfunk Berlin-Brandenburg (formerly ORB) which broadcast from Berlin. However, the network also has a studio in Potsdam located in the Babelsberg area of the city.
 Local newspapers is served by:

@@ -1,11 +1,11 @@
 ---
 title: Amat Antono
 category: Pegawai negeri sipil Indonesia
-summary: Amat Antono ( ) adalah Bupati Kabupaten Pekalongan periode 2001–2006 dan 2011–2016. Sebelumnya, ia adalah PNS di Kabupaten Sambas, Kalimantan Barat.
-tags: pegawai negeri sipil indonesia, tokoh jawa tengah, tokoh dari pekalongan, antono
+summary: Amat Antono adalah Bupati Kabupaten Pekalongan periode 2001–2006 dan 2011–2016. Sebelumnya, ia adalah PNS di Kabupaten Sambas, Kalimantan Barat.
+tags: tokoh jawa tengah, tokoh dari pekalongan, antono
 ---
 
-Amat Antono ( ) adalah Bupati Kabupaten Pekalongan periode 2001–2006 dan 2011–2016. Sebelumnya, ia adalah PNS di Kabupaten Sambas, Kalimantan Barat. Setelah tidak menjadi bupati, ia menjabat sebagai salah satu pengurus Partai NasDem Jawa Tengah.
+Amat Antono adalah Bupati Kabupaten Pekalongan periode 2001–2006 dan 2011–2016. Sebelumnya, ia adalah PNS di Kabupaten Sambas, Kalimantan Barat. Setelah tidak menjadi bupati, ia menjabat sebagai salah satu pengurus Partai NasDem Jawa Tengah.
 ## Riwayat Hidup
 ## Karier Politik
 ## Bupati Pekalongan (Periode 2001-2006)

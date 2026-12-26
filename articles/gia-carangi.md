@@ -1,11 +1,11 @@
 ---
 title: Gia Carangi
 category: Italia-Amerika
-summary: Gia Carangi , atau lebih terkenal dengan nama Gia saja, adalah seorang supermodel di dunia fashion yang mengalami masa keemasannya pada era 1970 hingga 1980an.
-tags: italia-amerika, model amerika serikat, carangi
+summary: Gia Carangi, atau lebih terkenal dengan nama Gia saja, adalah seorang supermodel di dunia fashion yang mengalami masa keemasannya pada era 1970 hingga 1980an.
+tags: model amerika serikat, carangi
 ---
 
-Gia Carangi , atau lebih terkenal dengan nama Gia saja, adalah seorang supermodel di dunia fashion yang mengalami masa keemasannya pada era 1970 hingga 1980an. Memulai kariernya pada tahun 1978, ia dengan cepat menjadi pilihan para klien dan fotografer. Ia tampil di majalah British Vogue pada 1979, Vogue Paris pada 1979 dan 1980, American Vogue pada 1980, dan Vogue Italia pada 1981. Serta muncul beberapa kali di Cosmopolitan pada rentang 1979 hingga 1982. Pada masa ini, ia menjadi model bagi brand fashion terkenal, antara lain Armani, Christian Dior, Versace dan Yves Saint Laurent.
+Gia Carangi, atau lebih terkenal dengan nama Gia saja, adalah seorang supermodel di dunia fashion yang mengalami masa keemasannya pada era 1970 hingga 1980an. Memulai kariernya pada tahun 1978, ia dengan cepat menjadi pilihan para klien dan fotografer. Ia tampil di majalah British Vogue pada 1979, Vogue Paris pada 1979 dan 1980, American Vogue pada 1980, dan Vogue Italia pada 1981. Serta muncul beberapa kali di Cosmopolitan pada rentang 1979 hingga 1982. Pada masa ini, ia menjadi model bagi brand fashion terkenal, antara lain Armani, Christian Dior, Versace dan Yves Saint Laurent.
 Namun dengan tekanan dunia model yang begitu berat, ia mulai menggunakan obat-obatan terlarang yang kemudian memudarkan kariernya, dan akhirnya tertular HIV/AIDS lalu meninggal pada tahun 1986. Kariernya yang awalnya bersinar, hancur dalam waktu sekejap.
 Cindy Crawford sering dipanggil sebagai Baby Gia karena kemiripannya.
 ## Masa kecil
@@ -18,6 +18,6 @@ Ia akhirnya menyerah dan meninggalkan New York untuk terakhir kalinya pada 1983,
 Gia pulang ke rumah orangtuanya dan kembali menjalani pengobatan kecanduan, meskipun dalam beberapa waktu tertentu ia kerap berpindah tempat tinggal, seperti tinggal dengan teman atau pacar. Untuk meneruskan hidup, ia sempat bekerja di toko pakaian, kasir, hingga pelayan kafetaria.
 Pada 18 Oktober 1986, Gia dirawat di Hahnemann University Hospital. Sebulan kemudian, ia meninggal akibat komplikasi HIV/AIDS. Berdasarkan kesaksian ibunya, "saat jasadnya diangkat, kulitnya terlepas dari punggungnya". Tidak ada satupun rekannya di industri fashion yang mengetahui kabar ini hingga beberapa bulan kemudian. Penguburannya dilakukan pada 23 November 1986, dan beberapa minggu kemuudian, teman terdekatnya, Fransesco Scavullo, mengirimkan kartu misa karena baru mengetahui kabar ini.
 ## Biografi
-Kehidupan Gia dicatat dalam Biografi karya Stephen Fried berjudul Thing of Beauty , yang terbit pada tahun 1993. Film Gia kemudian diproduksi pada 1993 dengan dibintangi Angelina Jolie pada 1998, yang membuatnya mendapat penghargaan Golden Globe. Potongan-potongan hidup Gia dan kesaksian dari orang dekatnya kemudian dikumpulkan dan dijadikan film dokumenter The Self-Destruction of Gia pada tahun 2003.
+Kehidupan Gia dicatat dalam Biografi karya Stephen Fried berjudul Thing of Beauty, yang terbit pada tahun 1993. Film Gia kemudian diproduksi pada 1993 dengan dibintangi Angelina Jolie pada 1998, yang membuatnya mendapat penghargaan Golden Globe. Potongan-potongan hidup Gia dan kesaksian dari orang dekatnya kemudian dikumpulkan dan dijadikan film dokumenter The Self-Destruction of Gia pada tahun 2003.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Gia_Carangi

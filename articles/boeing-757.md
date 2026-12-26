@@ -2,7 +2,7 @@
 title: Boeing 757
 category: Pesawat terbang Boeing
 summary: Boeing 757 adalah pesawat penumpang sipil jarak menengah dibuat oleh Boeing Commercial Airplanes. Pesawat ini didesain bagi Eastern Airlines dan British Airways untuk menggantikan Boeing 727 dan mulai memasuki masa dinas pada tahun 1983.
-tags: pesawat terbang boeing, pesawat terbang sipil, boeing
+tags: pesawat terbang sipil, boeing
 ---
 
 Boeing 757 adalah pesawat penumpang sipil jarak menengah dibuat oleh Boeing Commercial Airplanes. Pesawat ini didesain bagi Eastern Airlines dan British Airways untuk menggantikan Boeing 727 dan mulai memasuki masa dinas pada tahun 1983. Produksi 757 berakhir pada bulan 28 Oktober 2004 setelah
@@ -22,7 +22,7 @@ Crew: 2, Penumpang: 192-239 dalam konfigurasi satu atau dua kelas
 ## Varian Pribadi dan Militer
 United States Air Force menggunakan beberapa 757 untuk penerbangan VIP: didesain sebagai C-32, pesawat ini sering digunakan untuk mengangkut Wakil Presiden Amerika Serikat dengan callsign "Air Force Two." Royal New Zealand Air Force juga memiliki dua 757 yang digunakan untuk mengangkut pasukan dan VIP. 757 juga digunakan sebagai pesawat kepresidenan Argentina, dan menjadi bagian dari jajaran pesawat keluarga kerajaan Arab Saudi.
 Kandidat presiden John Kerry menyewa pesawat 757-200, Freedom Bird, untuk digunakan selama kampanye Presiden Amerika Serikat tahun 2004.
-Paling tidak ada tiga 757 yang digunakan sebagai pesawat pribadi: Ron Burkle (pengusaha supermarket), Lady Gaga (penyanyi) dan Paul Allen (Microsoft co-founder ). Allen juga membeli sebuah 757 sebagai pesawat bagi team basket Portland TrailBlazers.
+Paling tidak ada tiga 757 yang digunakan sebagai pesawat pribadi: Ron Burkle (pengusaha supermarket), Lady Gaga (penyanyi) dan Paul Allen (Microsoft co-founder). Allen juga membeli sebuah 757 sebagai pesawat bagi team basket Portland TrailBlazers.
 ## Penggunaan saat ini
 Mayoritas 757 digunakan untuk penerbangan domestik bagi perusahaan-perusahaan penerbangan di Amerika Serikat. Sebagian penerbangan seperti Royal Nepal Airlines dan Icelandair menggunakan 757 untuk penerbangan internasional mereka. Bagi kebanyakan negara dunia ketiga, 757 merupakan pengganti yang sesuai untuk 707
 Pada mulanya, 757 merupakan sebuah model yang sukses tetapi pada pertengahan 1990, penjualannya menurun secara drastis. 757 pada mulanya digunakan untuk penerbangan yang jauh dan tidak sibuk. Akan tetapi, setelah jalur tersebut menjadi sibuk, 757 digantikan dengan pesawat berbadan sempit lainnya yang lebih ekonomis. Bagi penerbangan jarak pendek, keluarga 737 dan A320 lebih sesuai digunakan. Bagi penerbanganan dengan penumpang lebih ramai, 737-900 dan A321 digunakan karena lebih ekonomis.

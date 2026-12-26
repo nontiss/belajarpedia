@@ -2,7 +2,7 @@
 title: Kristen Yordania
 category: Kekristenan menurut negara
 summary: Kristen Yordania adalah salah satu komunitas Kristen tertua di dunia. Kekristenan sudah berada di Yordania setelah penyaliban Yesus Kristus, di awal abad ke-1 Masehi.
-tags: kekristenan menurut negara, yordania, kristen
+tags: yordania, kristen
 ---
 
 Kristen Yordania adalah salah satu komunitas Kristen tertua di dunia. Kekristenan sudah berada di Yordania setelah penyaliban Yesus Kristus, di awal abad ke-1 Masehi. Kristen Yordania diperkirakan berjumlah 174.000 hingga 390.000 (2,8-6%) dari total populasi 6.500.000, yang lebih rendah sekitar 20% pada awal abad ke-20, dan lebih rendah dari persentase orang Kristen di negara tetangga seperti Suriah dan Lebanon. Hal ini terutama disebabkan oleh tingkat kelahiran yang lebih rendah dibandingkan dengan umat Islam dan masuknya imigran Muslim dari negara-negara tetangga. Juga, prosentase lebih besar dari orang-orang Kristen dibandingkan dengan Muslim yang beremigrasi ke negara-negara barat, sehingga diaspora Kristen Yordania menjadi besar.
@@ -35,7 +35,7 @@ Batu mengejutkan Musa untuk mendatangkan air dan patriark makam Harun, keduanya 
 Reruntuhan benteng Amon berada di sebuah gunung yang menghadap ke pusat kota Amman. Ini adalah situs di mana Raja Daud memiliki Batsyeba suami dari Uria, orang Het yang tewas.
 ## Situs bersejarah Kristen
 Yordania juga mengandung banyak situs penting sejarah Kristen. Madaba, sebuah kota selatan dari Amman, adalah situs dari sebuah gereja kuno besar dengan pekerjaan ornamen ubin mosaik. Ada banyak penggalian di Madaba yang dibumikan menjadi artefak Kristen kuno.
-Ada banyak istana Arab dan kaum Frank dari periode Perang Salib di Yordania. Yang paling terkenal di antaranya adalah istana Ajlun terletak di distrik Ajloun di utara Yordania. Istana lainnya termasuk Montreal ( castle Crusader ) dan Kerak.
+Ada banyak istana Arab dan kaum Frank dari periode Perang Salib di Yordania. Yang paling terkenal di antaranya adalah istana Ajlun terletak di distrik Ajloun di utara Yordania. Istana lainnya termasuk Montreal (castle Crusader) dan Kerak.
 Fuheis dan Al Husn adalah dua kota eksklusif Kristen Yordania.
 ## Lihat juga
 - Kristen Arab

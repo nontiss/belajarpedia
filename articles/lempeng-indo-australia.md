@@ -2,7 +2,7 @@
 title: Lempeng Indo-Australia
 category: Lempeng tektonik
 summary: Lempeng Indo-Australia atau Lempeng India-Australia adalah lempeng tektonik besar yang mencakup benua Australia dan lautan di sekitarnya dan meluas ke barat laut hingga mencakup anak Benua India dan perairan di sekitarnya.
-tags: lempeng tektonik, geografi australia, geologi australia, lempeng, australia
+tags: geografi australia, geologi australia, lempeng, australia
 ---
 
 Lempeng Indo-Australia atau Lempeng India-Australia adalah lempeng tektonik besar yang mencakup benua Australia dan lautan di sekitarnya dan meluas ke barat laut hingga mencakup anak Benua India dan perairan di sekitarnya. Ia terbentuk dari perpaduan lempeng India dan Lempeng Australia sekitar 43 juta tahun yang lalu. Fusi terjadi ketika punggungan tengah samudera di Samudera Hindia, yang memisahkan kedua lempeng, dan berhenti menyebar. Model kontemporer menunjukkan saat ini terdapat zona deformasi antara Lempeng India dan Australia dengan data gempa bumi dan sistem navigasi satelit global menunjukkan bahwa India dan Australia tidak bergerak dengan vektor yang sama ke arah utara.

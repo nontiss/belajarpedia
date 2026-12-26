@@ -1,11 +1,11 @@
 ---
 title: Institute for New Testament Textual Research
 category: Naskah Alkitab
-summary: Institute for New Testament Textual Research ( — INTF) pada University of Münster, Westphalia, Jerman, adalah suatu institusi untuk meneliti sejarah tekstual bagian Perjanjian Baru di Alkitab Kristen dan untuk merekonstruksi teks asli bahas
-tags: naskah alkitab, naskah perjanjian baru, universitas münster, institute, testament
+summary: Institute for New Testament Textual Research (— INTF) pada University of Münster, Westphalia, Jerman, adalah suatu institusi untuk meneliti sejarah tekstual bagian Perjanjian Baru di Alkitab Kristen dan untuk merekonstruksi teks asli bahas
+tags: naskah perjanjian baru, universitas münster, institute, testament
 ---
 
-Institute for New Testament Textual Research ( — INTF) pada University of Münster, Westphalia, Jerman, adalah suatu institusi untuk meneliti sejarah tekstual bagian Perjanjian Baru di Alkitab Kristen dan untuk merekonstruksi teks asli bahasa Yunani yang menjadi dasar seluruh tradisi manuskrip, terjemahan-terjemahan awal dan kutipan-kutipan patristik; lebih jauh lagi, persiapan suatu Editio Critica Maior berdasarkan seluruh tradisi naskah Perjanjian Baru dalam bahasa Yunani, versi-versi awal dan kutipan-kutipan Perjanjian Baru dari para bapa gereja dalam sastra Kristen. Di bawah supervisi Kurt Aland, INTF mengumpulkan hampir seluruh materi yang dibutuhkan.
+Institute for New Testament Textual Research (— INTF) pada University of Münster, Westphalia, Jerman, adalah suatu institusi untuk meneliti sejarah tekstual bagian Perjanjian Baru di Alkitab Kristen dan untuk merekonstruksi teks asli bahasa Yunani yang menjadi dasar seluruh tradisi manuskrip, terjemahan-terjemahan awal dan kutipan-kutipan patristik; lebih jauh lagi, persiapan suatu Editio Critica Maior berdasarkan seluruh tradisi naskah Perjanjian Baru dalam bahasa Yunani, versi-versi awal dan kutipan-kutipan Perjanjian Baru dari para bapa gereja dalam sastra Kristen. Di bawah supervisi Kurt Aland, INTF mengumpulkan hampir seluruh materi yang dibutuhkan.
 Selanjutnya, INTF memproduksi beberapa edisi dan berbagai alat bantu untuk penelitian Perjanjian Baru, termasuk edisi singkat yang dikenal sebagai Perjanjian Baru "Nestle-Aland" dan UBS. Banyak hasilnya juga tersedia untuk publik luas pada "Bible Museum" yang terletak bersebelahan dan berafiliasi dengan institut ini.
 Suplemen pertama Editio Critica Maior dengan surat-surat Am telah dipublikasikan sejak tahun 1997.
 ## Sejarah
@@ -21,11 +21,11 @@ INTF juga menyimpan sejumlah manuskrip Perjanjian Baru, dan bertanggung jawab un
 Minuscule:
 676, 798, 1432, 2444, 2445, 2446, 2460, 2754, 2755, 2756, 2793;
 Leksionari:
-l 1681 , l 1682 , l 1683 , l 1684 (huruf kecil Uncial 0233), l 1685 , l 1686 , l 2005 , l 2137 , l 2208 , dan l 2276 .
+l 1681, l 1682, l 1683, l 1684 (huruf kecil Uncial 0233), l 1685, l 1686, l 2005, l 2137, l 2208, dan l 2276.
 ## Video
 - TV report (with English subtitles) on the grand opening of the Bible Museum/Münster in March 1979 and the work of the INTF and Interview of Kurt Aland, 1979
 ## Pustaka
-- B. Aland, Neutestamentliche Textforschung, eine philologische, historische und theologische Aufgabe , in: Bilanz und Perspektiven gegenwärtiger Auslegung des Neuen Testaments , hrsg. v. F.W. Horn, Berlin/New York 1995, S. 7-29.
-- B. Aland, K. Wachtel, The Greek Minuscule Manuscripts of the New Testament , in: The Text of the New Testament in Contemporary Research. Essays on the Status Quaestionis , ed. by Bart D. Ehrman and M. W. Holmes, Grand Rapids, 1995, S. 43-60.
+- B. Aland, Neutestamentliche Textforschung, eine philologische, historische und theologische Aufgabe, in: Bilanz und Perspektiven gegenwärtiger Auslegung des Neuen Testaments, hrsg. v. F.W. Horn, Berlin/New York 1995, S. 7-29.
+- B. Aland, K. Wachtel, The Greek Minuscule Manuscripts of the New Testament, in: The Text of the New Testament in Contemporary Research. Essays on the Status Quaestionis, ed. by Bart D. Ehrman and M. W. Holmes, Grand Rapids, 1995, S. 43-60.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Institute_for_New_Testament_Textual_Research

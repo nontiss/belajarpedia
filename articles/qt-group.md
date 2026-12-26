@@ -2,7 +2,7 @@
 title: Qt Group
 category: Companies formerly listed on the Oslo Stock Exchange
 summary: Qt Group Plc (Qt is pronounced "cute") is a software company headquartered in Espoo, Finland. It was formed following the acquisition of Qt by Digia, but was later spun off into a separate, publicly traded company.
-tags: companies formerly listed on the oslo stock exchange, companies listed on nasdaq helsinki, computer companies of finland, group
+tags: companies listed on nasdaq helsinki, computer companies of finland, group
 ---
 
 Qt Group Plc (Qt is pronounced "cute") is a software company headquartered in Espoo, Finland. It was formed following the acquisition of Qt by Digia, but was later spun off into a separate, publicly traded company.

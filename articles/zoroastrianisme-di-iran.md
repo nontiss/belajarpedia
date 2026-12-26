@@ -2,14 +2,14 @@
 title: Zoroastrianisme di Iran
 category: Zoroastrianisme
 summary: Zoroastrianisme di Iran adalah komunitas religius tertua di bangsa Persia, dengan sejarah panjang yang terus berlangsung sampai hari ini.
-tags: zoroastrianisme
+tags:
 ---
 
 Zoroastrianisme di Iran adalah komunitas religius tertua di bangsa Persia, dengan sejarah panjang yang terus berlangsung sampai hari ini.
 Sebelum Islamisasi Iran, Zoroastrianisme adalah agama utama di Iran. Sejak Kekaisaran Sassanid ditaklukkan oleh umat Islam pada abad 7 M,Zoroaster dilindungi sebagai "Ahli Kitab" dalam Islam.
 Menurut hasil sensus Iran tahun 2012, terdapat 28.271 Zoroastrianisme di Iran.
 ## Latar belakang
-Tidak ada catatan tertulis dari waktu Zarathushtra itu. Paling awal tulisan referensi yang masih ada dari Zarathushtra adalah dari penulis Yunani dari 1000 SM. Nabi Zoroaster dan pengikut pertamanya telah menjadi proto-Indo-Iran yang hidup antara Zaman Perunggu dan Zaman Besi (est 1400-1200BC).). Istilah "Nabi" adalah berasal dari Barat sebagaimana Zarathushtra ditunjuk "Khordad" atau orang yang unik yang telah mencapai kesempurnaan spiritual (ia memancarkan aura-"Khor") dalam hidupnya. Istilah "Za-rath-ush-tra" juga diterjemahkan ke sifat Ketuhanan (Zari/Hari) Chariot (Rath) yang membawa surgawi cahaya-pengetahuan (Ushtra)
+Tidak ada catatan tertulis dari waktu Zarathushtra itu. Paling awal tulisan referensi yang masih ada dari Zarathushtra adalah dari penulis Yunani dari 1000 SM. Nabi Zoroaster dan pengikut pertamanya telah menjadi proto-Indo-Iran yang hidup antara Zaman Perunggu dan Zaman Besi (est 1400-1200BC).. Istilah "Nabi" adalah berasal dari Barat sebagaimana Zarathushtra ditunjuk "Khordad" atau orang yang unik yang telah mencapai kesempurnaan spiritual (ia memancarkan aura-"Khor") dalam hidupnya. Istilah "Za-rath-ush-tra" juga diterjemahkan ke sifat Ketuhanan (Zari/Hari) Chariot (Rath) yang membawa surgawi cahaya-pengetahuan (Ushtra)
 Waktu migrasi masyarakat Iran ke Iran terutama diestimasi melalui catatan Asyur. Juga, Herodotus (I, 101) telah menarik salah satu suku Mede untuk disebut "Magoi", lebih dikenal sebagai "Magis", suku yang diketahui telah memasukkan banyak imam, yang melayani baik Media dan Persia. Pada saat kerajaan Median (est 612 SM), Zoroastrianisme diketahui telah populer di kedua wilayah Pars (kemudian ibu kota Persia) serta di daerah Timur.
 ## Dinasti Akhemenid
 Persia dipimpin oleh Cyrus Agung yang segera mendirikan dinasti Iran kedua, dan kekaisaran Persia pertama dengan mengalahkan dinasti Media di 549SM.

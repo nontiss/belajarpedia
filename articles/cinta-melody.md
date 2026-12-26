@@ -2,7 +2,7 @@
 title: Cinta Melody
 category: Sinetron Indonesia
 summary: Cinta Melody adalah serial televisi Indonesia produksi MD Entertainment yang ditayangkan perdana pada 22 Juni 2010 pukul 19.25 WIB di Indosiar.
-tags: sinetron indonesia, seri md entertainment, cinta, melody
+tags: seri md entertainment, cinta, melody
 ---
 
 Cinta Melody adalah serial televisi Indonesia produksi MD Entertainment yang ditayangkan perdana pada 22 Juni 2010 pukul 19.25 WIB di Indosiar. Serial ini disutradarai oleh Anto Agam dan dibintangi oleh Chelsea Olivia, Randy Pangalila, dan Poppy Bunga.

@@ -1,38 +1,38 @@
 ---
 title: Bait Allah (Yerusalem)
 category: Sejarah Yahudi
-summary: Bait Allah (بيت الله) dalam sebagian kepercayaan umat Kristen di Indonesia dikaitkan dengan Bait Suci ( , Modern : , Tiberian: ; ) atau disebut juga sebagai Bait Yerusalem atau Bait Salomo sebagai tempat peribadatan orang Yahudi yang terlet
-tags: sejarah yahudi, yerusalem, eskatologi kristen, allah
+summary: Bait Allah (بيت الله) dalam sebagian kepercayaan umat Kristen di Indonesia dikaitkan dengan Bait Suci (Modern: Tiberian) atau disebut juga sebagai Bait Yerusalem atau Bait Salomo sebagai tempat peribadatan orang Yahudi yang terlet
+tags: yerusalem, eskatologi kristen, allah
 ---
 
-Bait Allah (بيت الله) dalam sebagian kepercayaan umat Kristen di Indonesia dikaitkan dengan Bait Suci ( , Modern : , Tiberian: ; ) atau disebut juga sebagai Bait Yerusalem atau Bait Salomo sebagai tempat peribadatan orang Yahudi yang terletak di Bukit Bait Suci. Bait Pertama yang disebut juga Bait Salomo dibangun pada tahun 957 SM dan dihancurkan oleh Babel pada tahun 586 SM. Menurut Kitab Suci Ibrani dan Perjanjian Lama, Bait Salomo dibangun untuk menggantikan Kemah Suci yang dibangun Musa. Bait Kedua dibangun ulang di tempat yang sama pada tahun 515 SM dan hancur pada peristiwa Pengepungan Romawi atas Yerusalem pada tahun 70 M.
-Pada saat itu, bangunan ini berfungsi sebagai tempat untuk beribadah dan juga untuk mempersembahkan kurban bakaran . Selama beberapa abad tempat ini menjadi pusat ibadah agama Yahudi sebelum benar-benar runtuh.
+Bait Allah (بيت الله) dalam sebagian kepercayaan umat Kristen di Indonesia dikaitkan dengan Bait Suci (Modern: Tiberian) atau disebut juga sebagai Bait Yerusalem atau Bait Salomo sebagai tempat peribadatan orang Yahudi yang terletak di Bukit Bait Suci. Bait Pertama yang disebut juga Bait Salomo dibangun pada tahun 957 SM dan dihancurkan oleh Babel pada tahun 586 SM. Menurut Kitab Suci Ibrani dan Perjanjian Lama, Bait Salomo dibangun untuk menggantikan Kemah Suci yang dibangun Musa. Bait Kedua dibangun ulang di tempat yang sama pada tahun 515 SM dan hancur pada peristiwa Pengepungan Romawi atas Yerusalem pada tahun 70 M.
+Pada saat itu, bangunan ini berfungsi sebagai tempat untuk beribadah dan juga untuk mempersembahkan kurban bakaran. Selama beberapa abad tempat ini menjadi pusat ibadah agama Yahudi sebelum benar-benar runtuh.
 Saat ini, Bukit Bait Suci menjadi lokasi berdirinya Kubah Shakhrah dan Masjidilaqsa (Jami' Al aqsa).
 ## Asal-usul Frasa Bait Allah di dalam Alkitab
 Baik di dalam naskah PB Aramaik ataupun PB Yunani, ataupun di dalam Alkitab keseluruhan sebenarnya tidak ada frasa yang bisa diterjemahkan menjadi Bait Allah ke dalam bahasa Indonesia. Bait Allah diketahui oleh umum sebagai nama lain dari Kaabah yang bukan berada di Yerusalem, melainkan di kota Mekah.
 Asal-usul berubahnya Bait Suci menjadi Bait Allah adalah saat penerjemah Hindia Belanda menerjemahkan Alkitab ke dalam bahasa Melayu. Dalam proses penerjemahnya mereka banyak dibantu oleh muslim terpelajar. Di proses itulah kemudian masuk berbagai istilah Islam atau Arab ke dalam terjemahan bahasa Melayu, contohnya pada kasus ayat Mat 4:5 berikut:
-- Terjemahan Klinkert 1863: Habis bagitoe iblis hantarken sama Toehan kanegari jang soetji, dan menaroh Toehan di-atas hoedjoengnja soetoeh kabah ; { Kabah = mesdjid besar sekali}
-- Terjemahan Klinkert 1870: Laloe di-ambil ibelis akan Isa, dibawanja sertanja ka Baitoe'lmoekadis, didirikannja di-atas boemboengan roemah Allah .
+- Terjemahan Klinkert 1863: Habis bagitoe iblis hantarken sama Toehan kanegari jang soetji, dan menaroh Toehan di-atas hoedjoengnja soetoeh kabah; { Kabah = mesdjid besar sekali}
+- Terjemahan Klinkert 1870: Laloe di-ambil ibelis akan Isa, dibawanja sertanja ka Baitoe'lmoekadis, didirikannja di-atas boemboengan roemah Allah.
 - Terjemahan Alkitab Melayu Baba: Habis itu, iblis bawa dia pergi negri suchi; dan kasi dia berdiri di atas ka'abah punya kmunchak,
 - Terjemahan Alkitab Leydeker: Sudah 'itu maka 'Iblis pawn meng ambillah dija bawa kadalam bejtu-'lmukhadas, lalu berdirikanlah dija di atas ringkit Kaxbah.
 Pada saat Lembaga Alkitab Indonesia (LAI) menerima tongkat estafet untuk menerjemahkan Alkitab ke dalam bahasa Indonesia, mereka banyak menghapus istilah Islam di dalam terjemahannya, tetapi masih tetap mempertahankan nama Allah, termasuk di ayat Matius 4:5 di atas, tercatat demikian, Kemudian Iblis membawa-Nya ke Kota Suci dan menempatkan Dia di bubungan Bait Allah. Frasa ini kemudian bertahan pada terjemahan berikutnya, TB LAI dan TB2 LAI.
 Naskah Yunani yang menjadi referensi utama kitab PB untuk penerjemahan LAI, di sana tidak ada frasa tersebut. Perhatikan ayat tersebut dalam versi Yunaninya, yaitu,
-Tote paralambanei auton ho diabolos eis ten hagian polin kai estēsen auton epi to pterygion tou hierou .
+Tote paralambanei auton ho diabolos eis ten hagian polin kai estēsen auton epi to pterygion tou hierou.
 Di dalam berbagai terjemahan bahasa Inggris-nya tercatat demikian:
 - New International Version: Then the devil took him to the holy city and had him stand on the highest point of the temple.
-- New Living Translation: Then the devil took him to the holy city, Jerusalem, to the highest point of the Temple ,
+- New Living Translation: Then the devil took him to the holy city, Jerusalem, to the highest point of the Temple,
 - English Standard Version: Then the devil took him to the holy city and set him on the pinnacle of the temple
-- Berean Standard Bible: Then the devil took Him to the holy city and set Him on the pinnacle of the temple .
-- Berean Literal Bible: Then the devil takes Him to the holy city and sets Him upon the pinnacle of the temple ,
+- Berean Standard Bible: Then the devil took Him to the holy city and set Him on the pinnacle of the temple.
+- Berean Literal Bible: Then the devil takes Him to the holy city and sets Him upon the pinnacle of the temple,
 - King James Version: Then the devil taketh him up into the holy city, and setteth him on a pinnacle of the temple,
 - New KJV: Then the devil took Him up into the holy city, set Him on the pinnacle of the temple,
-- New American Standard Bible: Then the devil took Him along into the holy city and had Him stand on the pinnacle of the temple ,
-- NASB 1995: Then the devil took Him into the holy city and had Him stand on the pinnacle of the temple ,
-Jika frasa tou hierou (Inggris , the temple ) diterjemahkan ke dalam bahasa Indonesia yang baik seharusnya menjadi bait itu . Pada saat frasa itu diterjemahkan terus menjadi Bait Allah , maka distorsi ini terus ada di sebagian ajaran sebagian Kristen di indonesia.
+- New American Standard Bible: Then the devil took Him along into the holy city and had Him stand on the pinnacle of the temple,
+- NASB 1995: Then the devil took Him into the holy city and had Him stand on the pinnacle of the temple,
+Jika frasa tou hierou (Inggris, the temple) diterjemahkan ke dalam bahasa Indonesia yang baik seharusnya menjadi bait itu. Pada saat frasa itu diterjemahkan terus menjadi Bait Allah, maka distorsi ini terus ada di sebagian ajaran sebagian Kristen di indonesia.
 ## Kedua Bait Suci
 Ada dua Bait Suci yang berdiri berturut-turut di Bukit Bait Suci di Yerusalem:
 - Bait Salomo atau Bait Suci Pertama yang dibangun sekitar abad ke-10 SM untuk menggantikan Kemah Suci. Bangunan ini dihancurkan oleh bangsa Babel di bawah Nebukadnezar pada tahun 586 SM.
-- Bait Suci Kedua dibangun setelah bangsa Yehuda kembali dari pembuangan di Babel, sekitar tahun 536 SM (selesai pada 12 Maret 515 SM ).
+- Bait Suci Kedua dibangun setelah bangsa Yehuda kembali dari pembuangan di Babel, sekitar tahun 536 SM (selesai pada 12 Maret 515 SM).
 - Bait Suci Herodes adalah perluasan dari Bait Suci Kedua termasuk renovasi atas seluruh Bukit Bait Suci. (Bangunan ini tidak disebut "Bait Suci Ketiga".) Herodes Agung memulai proyek perluasannya sekitar tahun 19 SM. Bangunan ini dihancurkan oleh pasukan-pasukan Romawi di bawah Kaisar Titus pada tahun 70 M. Namun sebagian sejarawan menduga bahwa orang-orang Yahudi sendiri telah membakar Bait Suci Kedua agar tidak dicemari.
 ## Pandangan Yahudi
 Sejak dihancurkannya Bait Suci ini pada tahun 70 M., orang Yahudi terus berdoa agar Tuhan mengizinkan mereka membangunnya kembali. Doa ini adalah bagian resmi dari doa-doa Yahudi tiga kali sehari.
@@ -68,7 +68,7 @@ The Temples that Jerusalem Forgot karya Dr. Martin menjadi semakin kontroversial
 ## Bukti-bukti arkeologis
 Penggalian-penggalian arkeologis telah menemukan 100 mikvaoth (tempat baptisan ritual) di sekililing daerah yang dikenal sebagai Bukit Bait Suci atau Al-Haram asy-Syarif. Ini adalah bukti yang kuat bahwa wilayah ini dianggap sebagai tempat yang sangat suci pada zaman dahulu dan tak mungkin berfungsi sebagai wilayah sekuler.
 ## Bacaan lebih lanjut
-Artikel-artikel penting tentang masalah lokasi Bait Suci Yerusalem terdapat dalam majalah Biblical Archaeology Review , dalam nomor-nomor berikut: Juli/Agustus 1983, November/Desember 1989, Maret/April 1992, Juli/Agustus 1999, September/Oktober 1999, Maret/April 2000, September/Oktober 2005. Beberapa dari artikel ini mendukung teori Profesor Asher Kaufman bahwa Bait Suci terletak di Bukit Bait Suci, tetapi sedikit lebih ke utara daripada Kubah Shakhrah (yang sesungguhnya merupakan bagian dari "Batu yang Hilang" pada masa Bait Suci Kedua.
+Artikel-artikel penting tentang masalah lokasi Bait Suci Yerusalem terdapat dalam majalah Biblical Archaeology Review, dalam nomor-nomor berikut: Juli/Agustus 1983, November/Desember 1989, Maret/April 1992, Juli/Agustus 1999, September/Oktober 1999, Maret/April 2000, September/Oktober 2005. Beberapa dari artikel ini mendukung teori Profesor Asher Kaufman bahwa Bait Suci terletak di Bukit Bait Suci, tetapi sedikit lebih ke utara daripada Kubah Shakhrah yang sesungguhnya merupakan bagian dari "Batu yang Hilang" pada masa Bait Suci Kedua.
 ## Kontroversi terbaru
 Pada 27 Desember 2004, dilaporkan dalam The Globe and Mail terbitan Toronto bahwa Museum Israel di Yerusalem menemukan bahwa delima gading yang diyakini orang pernah menghiasi tongkat yang digunakan oleh imam agung di Bait Suci Salomo sesungguhnya palsu. Artefak ini adalah benda paling penting dari zaman Alkitab di dalam koleksinya. Ia merupakan bagian dari sebuah pameran keliling pada di Museum Peradaban Kanada pada 2003. Para pakar khawatir bahwa penemuan ini adalah bagian dari penipuan internasional menyangkut benda-benda kuno. Laporan itu menggambarkan bahwa delima sebesar ibu jari itu, yang tingginya cuma 44 mm, yang digambarkan ditulisi huruf Ibrani kuno yang berbunyi "Sumbangan suci bagi imam-imam di Rumah YHWH." Sebagian arkeolog berpendapat bahwa artefak ini sesungguhnya berasal dari Zaman Perunggu Akhir. Namun ada pula pendapat yang mengatakan bahwa Salomo dan Baitnya sesungguhnya berasal dari Zaman Perunggu Akhir, yang membuat kontroversi ini tidak perlu.
 ## Referensi dan pranala luar

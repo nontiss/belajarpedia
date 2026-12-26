@@ -1,15 +1,15 @@
 ---
 title: Gunung berapi
 category: Gunung berapi
-summary: Gunung berapi , gunung api , atau vulkan ( , ) secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan
-tags: gunung berapi, tenaga endogen, bentuk lahan vulkanis, gunung, berapi
+summary: Gunung berapi, gunung api, atau vulkan secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan
+tags: tenaga endogen, bentuk lahan vulkanis, gunung, berapi
 ---
 
-Gunung berapi , gunung api , atau vulkan ( , ) secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan bumi sampai ke permukaan bumi, termasuk endapan hasil akumulasi material yang dikeluarkan pada saat meletus.
+Gunung berapi, gunung api, atau vulkan secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan bumi sampai ke permukaan bumi, termasuk endapan hasil akumulasi material yang dikeluarkan pada saat meletus.
 Gunung berapi di Bumi terbentuk karena keraknya terpecah menjadi 17 lempeng tektonik utama yang kaku dan mengambang di atas lapisan mantel yang lebih panas dan lunak. Oleh karena itu, gunung berapi di Bumi sering ditemukan di batas divergen dan konvergen dari lempeng tektonik. Gunung berapi biasanya tidak terbentuk di wilayah dua lempeng tektonik bergeser satu sama lain.
 Bahaya dari debu vulkanik adalah terhadap penerbangan khususnya pesawat jet karena debu tersebut dapat merusak turbin dari mesin jet. Letusan besar dapat memengaruhi suhu karena asap dan butiran asam sulfat yang dimuntahkan letusan dapat menghalangi matahari dan mendinginkan bagian bawah atmosfer bumi seperti troposfer, tetapi material tersebut juga dapat menyerap panas yang dipancarkan dari bumi sehingga memanaskan stratosfer.
 Lebih lanjut, istilah "gunung api" juga dipakai untuk menamai fenomena pembentukan ice volcano (gunung api es) dan mud volcano (gunung api lumpur). Gunung api es biasa terjadi di daerah garis lintang tinggi yang mempunyai musim dingin bersalju.
-Gunung berapi terdapat di seluruh dunia, tetapi lokasi gunung berapi yang paling dikenali adalah gunung berapi yang berada di sepanjang busur Cincin Api Pasifik ( Pacific Ring of Fire ).
+Gunung berapi terdapat di seluruh dunia, tetapi lokasi gunung berapi yang paling dikenali adalah gunung berapi yang berada di sepanjang busur Cincin Api Pasifik (Pacific Ring of Fire).
 Letusan gunung berapi terjadi apabila magma naik melintasi kerak bumi dan muncul di atas permukaan. Apabila gunung berapi meletus, magma yang terkandung di dalam kamar magma di bawah gunung berapi meletus keluar sebagai lava, di mana lava ini dapat berubah menjadi lahar setelah mengalir dan bercampur dengan material-material di permukaan bumi. Selain dari aliran lava, kehancuran yang disebabkan oleh letusan gunung berapi.
 Ilmu yang mempelajari gunung berapi dinamakan Vulkanologi, di mana ilmu ini mempelajari letusan gunung berapi untuk tujuan memperkirakan kemungkinan letusan yang bisa terjadi dari suatu gunung berapi, sehingga dampak negatif letusan gunung berapi dapat ditekan.
 ## Wilayah pembentukan
@@ -21,14 +21,14 @@ Berbeda dengan batas divergen yang tercipta dari pergerakan kedua lempeng tekton
 - Kerucut
 - Stratovulkan (gunung berapi kerucut) tersusun dari tefra dan lava hasil erupsi dengan tipe letusan berubah-ubah sehingga dapat menghasilkan susunan yang berlapis-lapis dari beberapa jenis batuan. Lapisan lava tersebut kemudian terakumulasi hingga membentuk suatu kerucut besar (raksasa) yang terkadang memiliki bentuk tidak beraturan. Gunung Merapi di Yogyakarta, Gunung Fuji di Jepang, Gunung Mayon di Filipina, Gunung Vesuvius, dan Gunung Stromboli di Italia merupakan contoh dari gunung berapi jenis ini.
 - Lava yang berasal dari stratovulkan umumnya mengandung lebih banyak gas dan silika daripada lava yang dihasilkan oleh gunung berapi tipe perisai. Kombinasi ini menyebabkan lava dari stratovulkan menjadi lebih kental
-- Kerucut bara ( Cinder cone )
+- Kerucut bara (Cinder cone)
 - Kerucut bara merupakan gunung berapi yang abu dan pecahan kecil batuan vulkanik menyebar di sekeliling gunung. Sebagian besar gunung jenis ini membentuk mangkuk di puncaknya. Jarang yang tingginya di atas 500 meter dari tanah di sekitarnya.
 - Kaldera
 - Kaldera terbentuk dari ledakan yang sangat kuat di masa lalu yang melempar bagian atas dan tepi gunung sehingga membentuk cekungan. Gunung Bromo merupakan jenis ini, di mana kaldera tengger yang ada pada saat ini merupakan hasil letusan besar di masa lalu.
 - Maar
 - Maar merupakan gunung berapi dengan ketinggian rendah dan diameter kepundan yang lebar, di mana gunung berapi ini terbentuk dari letusan freatomagmatik yang disebabkan oleh tercampurnya magma dengan air di bawah tanah. Saat tidak aktif, maar biasanya terisi oleh air sehingga tampak seperti sebuah danau biasa.
 ## Klasifikasi gunung berapi berdasarkan aktivitas vulkanik
-Gunung-gunung berapi memiliki perbedaan pada tingkat aktivitasnya. Beberapa gunung berapi dapat meletus beberapa kali dalam setahun, tetapi ada pula yang hanya meletus tiap puluhan ribu tahun sekali. Gunung berapi dapat diklasifikasikan secara informal sebagai aktif , tidur , atau mati , meskipun batasan dari klasifikasi ini tidak begitu jelas.
+Gunung-gunung berapi memiliki perbedaan pada tingkat aktivitasnya. Beberapa gunung berapi dapat meletus beberapa kali dalam setahun, tetapi ada pula yang hanya meletus tiap puluhan ribu tahun sekali. Gunung berapi dapat diklasifikasikan secara informal sebagai aktif, tidur, atau mati, meskipun batasan dari klasifikasi ini tidak begitu jelas.
 ## Aktif
 Tidak ada konsensus yang mampu mendefinisikan kapan gunung berapi dikatakan "aktif". Umur dari sebuah gunung berapi bervariasi, mulai dari beberapa minggu hingga jutaan tahun. Umur yang panjang ini terkadang jauh melampaui umur manusia atau bahkan peradaban di Bumi. Contohnya, sebuah gunung berapi telah meletus puluhan kali dalam beberapa ribu tahun terakhir, meskipun gunung tersebut saat ini tidak menunjukkan tanda-tanda aktivitas vulkanik. Kondisi ini merupakan contoh gunung yang sebenarnya aktif, tetapi tampak mati bagi manusia yang berumur jauh lebih pendek dibandingkan gunung tersebut.
 Ilmuan biasanya menganggap sebuah gunung berapi mengalami erupsi atau akan mengalami erupsi berdasarkan beberapa faktor seperti aktivitas kegempaan, emisi gas dari gunung, dan sebagainya. Sebagian besar ilmuwan menganggap gunung berapi "aktif" apabila gunung tersebut pernah mengalami erupsi dalam kurun waktu 10.000 tahun (masa holosen)—kriteria yang sama juga digunakan oleh Program Global Volcanism Smithsonian. Hingga September 2020, program tersebut mencatat 1420 gunung berapi aktif yang pernah mengalami erupsi pada masa Holosen. Sebagian besar gunung berapi tersebut terletak di Cincin Api Pasifik dan lebih dari 500 juta orang tinggal di dekat gunung berapi.
@@ -56,12 +56,12 @@ Erupsi magmatik disebabkan oleh pelepasan gas akibat peristiwa dekompresi. Magma
 - Erupsi Hawaiian adalah erupsi gunung berapi yang memuntahkan lava mafik dengan kandungan gas yang relatif sedikit. Erupsi ini hanya menghasilkan aliran lava cair, tetapi hanya sedikit mengeluarkan tefra. Jenis erupsi ini dapat membentuk gunung berapi landai dengan diameter lebar seperti Gunung Mauna Loa. Nama erupsi ini berasal dari nama gunung-gunung berapi di Hawaii.
 - Erupsi Strombolian memuntahkan magma dengan kekentalan dan kandungan gas yang lebih tinggi daripada erupsi Hawaiian. Erupsi ini memiliki berupa letusan-letusan kecil yang terjadi tiap beberapa menit. Nama erupsi ini berasal dari Stromboli, nama pulau dan gunung berapi di Italia.
 - Erupsi Vulkanian melepaskan magma dengan kekentalan yang lebih tinggi. Nama erupsi ini berasal dari Vulcano, sebuah pulau gunung berapi kecil di daerah Mediterania.
-- Erupsi Peléan ditandai dengan aliran piroklastik dari sisi puncak gunung berapi yang runtuh akibat tekanan tinggi atau gempa bumi. Nama erupsi ini berasal dari nama Gunung Pelée. Tidak seperti erupsi freatik, erupsi freatomagmatik juga melontarkan partikel juvenil .
+- Erupsi Peléan ditandai dengan aliran piroklastik dari sisi puncak gunung berapi yang runtuh akibat tekanan tinggi atau gempa bumi. Nama erupsi ini berasal dari nama Gunung Pelée. Tidak seperti erupsi freatik, erupsi freatomagmatik juga melontarkan partikel juvenil.
 ## Erupsi freatik
 Sama seperti erupsi freatiomagmatik, erupsi freatik disebabkan oleh kontak antara air tanah dengan batuan panas atau magma. Ledakan kemudian terjadi akibat adanya peningkatan temperatur air dalam waktu yang singkat. Erupsi ini hanya melontarkan uap dan bagian dari dinding kawah.
 ## Material erupsi
 Material yang dilepaskan oleh gunung berapi saat erupsi dapat diklasifikasikan menjadi tiga jenis:
-- Gas vulkanik, campuran dari uap air, karbon dioksida, dan belerang (dapat berupa sulfur dioksida, SO 2 , atau hidrogen sulfida, H 2 S, tergantung temperatur saat letusan)
+- Gas vulkanik, campuran dari uap air, karbon dioksida, dan belerang (dapat berupa sulfur dioksida, SO 2, atau hidrogen sulfida, H 2 S, tergantung temperatur saat letusan)
 - Lava, magma yang mencapai permukaan Bumi
 - Tefra, material padat dengan berbagai bentuk dan ukuran yang dilontarkan ke udara
 ## Gas vulkanik

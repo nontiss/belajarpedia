@@ -2,7 +2,7 @@
 title: Legitimasi
 category: Ilmu politik
 summary: Legitimasi adalah penerimaan dan pengakuan atas kewenangan yang diberikan oleh masyarakat kepada pimpinan yang telah diberikan kekuasaan.
-tags: ilmu politik, legitimasi
+tags: legitimasi
 ---
 
 Legitimasi adalah penerimaan dan pengakuan atas kewenangan yang diberikan oleh masyarakat kepada pimpinan yang telah diberikan kekuasaan. Sumber legitimasi telah berubah dari sudut pandang kekuatan fisik dan militer menjadi dukungan dari masyarakat secara masif. Organisasi yang memperoleh legitimasi akan memperoleh dukungan sumber daya dari lingkungannya.

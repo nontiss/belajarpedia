@@ -7,11 +7,11 @@ tags: pelayaran sungai dan danau, pelayaran, sungai, danau
 
 Untuk mengendalikan dan mengatur lalu lintas pelayaran pedalaman dibutuhkan penggunaan rambu perairan pedalaman. Rambu dalam pelayaran pedalaman yang digunakan diambil dan ditetapkan berdasarkan ketentuan Internasional UN ECE, yang telah diapdaptasi untuk digunakan di Indonesia berdasarkan Buku petunjuk tentang perambuan lalu lintas perairan pedalaman di Indonesia sesuai SK Menhub RI. NO. PM.3/L/PHB – 77 TGL 18 MEI 1977.
 ## Jarak pandang
-Dimensi rambu harus disesuaikan dengan jarak pandang, semakin jauh jarak pandang ke suatu rambu dibutuhkan dimensi yang lebih besar agar bisa terbaca dengan jelas . Pada daftar berikut ditunjukkan lebih lanjut ukuran rambu yang disarankan:
+Dimensi rambu harus disesuaikan dengan jarak pandang, semakin jauh jarak pandang ke suatu rambu dibutuhkan dimensi yang lebih besar agar bisa terbaca dengan jelas. Pada daftar berikut ditunjukkan lebih lanjut ukuran rambu yang disarankan:
 Sedang ukuran huruf dapat mengacu kepada daftar sebagaimana berikut:
 Selanjutnya dimensi rambu yang digunakan adalah dimensi standard sebagaimana diatur dalam Keputusan Dirjen Perhubungan Darat No HK 206/1/20/DPRD/93 tentang Perambuan di Perairan Daratan dan Penyeberangan tgl 23 September 1993.
 ## Rambu perairan pedalaman
-Rambu perairan pedalaman dibagi dalam 4 Jenis :
+Rambu perairan pedalaman dibagi dalam 4 Jenis:
 - rambu larangan
 - rambu wajib
 - rambu peringatan
@@ -31,7 +31,7 @@ Rambu peringatan berbentuk papan-papan, ukuran 30 x 200 cm warna putih bersilang
 Rambu peringatan berbentuk segi tiga sama sisi, panjang sisi 100 cm, warna dasar putih, garis tepi warna merah dengan ketebalan 10 cm.
 ## Rambu petunjuk/penuntun
 Rambu petunjuk/penuntun berbentuk bujur sangkar, ukuran 100 x 100 cm, warna dasar biru warna petunjuk putih.
-Rambu petunjuk/penuntun berbuntuk papan-papan ukuran 30 x 200 cm warna putih. .
+Rambu petunjuk/penuntun berbuntuk papan-papan ukuran 30 x 200 cm warna putih..
 Rambu petunjuk/penuntun berbentuk segitiga sama sisi berwarna putih dengan panjang sisi 100 cm.
 ## Desain Rambu
 Ketetentuan tentang rambu perairan pedalamanan diatur dalam pedoman teknis yang dikeluarkan oleh Direktorat Jenderal Perhubungan Darat yang mengatur mengenai ketentuan mengenai perambuan sebagai berikut:
@@ -90,13 +90,13 @@ Cara pemasangan / penempatan papan nama daerah dan patok kilometer sama dengan p
 ## Pemasangan Rambu
 ## Prioritas Pemasangan Rambu
 Skala prioritas pengadaan / pemasangan rambu didasarkan pada tingkat keselamatan, keamanan, ketertiban dan kelancaran lalu lintas pelayaran kapal di perairan daratan.
-Skala prioritas pengadaan / pamasagan rambu adalah sebagai berikut :
+Skala prioritas pengadaan / pamasagan rambu adalah sebagai berikut:
 - prioritas pertama, kaselamatan dan keamanan penumpang;
 - prioritas kedua. keselamatan kapal;
 - prioritas ketiga. ketertiban pelayaran:
 - prioritas keempat. kelancaran lalu lintas.
 ## Pemasangan Tiang Rambu
-Tiang rambu dan tiang penyokong dipancang ke dalam tanah hingga kedalaman minimum 175 cm dari muka tanah asli ( MTA ) sesuai kondisi tanah hingga benar-benar kokoh.
+Tiang rambu dan tiang penyokong dipancang ke dalam tanah hingga kedalaman minimum 175 cm dari muka tanah asli (MTA) sesuai kondisi tanah hingga benar-benar kokoh.
 Tiang rambu dan tiang penyokong dicor bagian bawahnya dengan adukan beton tumbuk, ukuran untuk sisi bagian atas 20 x 20 cm minimum sisi bagian bawah 60 cm menurut kebutuhan.
 Untuk pemasangan tiang rambu di air harus dlperhatikan kekuatan pondasi biangnya dengan memberi tambahan kosong dari depan dan/atau samping sehingga cukup kuat.
 Untuk tiang rambu dari kayu, antara tiang rambu dan tiang penyokong digapit dengan kayu ukuran 2 x 5/10 cm serta diperkuat dengan nenggunakan mur baut diameter 12 mm.
@@ -105,7 +105,7 @@ Untuk melekatkan rangka rambu pada tiang dengan menggunakan mur baut galvanis di
 Pada kondisi alur yang melengkung kekanan, kekiri, posisi daun rambu diputar searah jarum jam dari posisi tegak lurus sumbu rambu + 50 (derajat) sesuai dengan kelengkungan alur dan sebaliknya.
 Pemasangan posisi daun rambu harus bebas dari bangunan, pepohonan atau benda-banda lain yang menutupi atau menggangu pandangan pemakai alur dari jarak minimum 200 m.
 ## Pemasangan Rambu Suar
-Pemasangan rambu-rambu suar dapat dilakukan pada tempat-tempat sebagai berikut :
+Pemasangan rambu-rambu suar dapat dilakukan pada tempat-tempat sebagai berikut:
 - pertemuan antara sungai utama dengan anak sungai;
 - tikungan-tikungan sungai dengan tepi yang curam dan berliku-liku;
 - alur pelayaran dengan frekuensi lalu lintas yang tinggi
@@ -121,8 +121,8 @@ Lampu lalu lintas (traffic light) dapat dipasang pada tempat-tempat yang memerlu
 ## Marka pada struktur tetap
 ## Jembatan
 Alur dilarang untuk dilewati
-Alur yang disarankan :
-Untuk menandai lebar alur yang bisa dilayari dibawah jembatan , atau untuk membatasi alur yang bisa dilewati, digunakan marka sebagai berikut:
+Alur yang disarankan:
+Untuk menandai lebar alur yang bisa dilayari dibawah jembatan, atau untuk membatasi alur yang bisa dilewati, digunakan marka sebagai berikut:
 ## Jembatan bisa pindah (moveble bridge)
 Aturan umum
 ## Lintasan terbuka

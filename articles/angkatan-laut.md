@@ -2,7 +2,7 @@
 title: Angkatan laut
 category: Angkatan laut
 summary: Angkatan laut adalah bagian dari angkatan bersenjata sebuah negara yang digunakan untuk berperang di atas perairan, misalnya perang amfibi marinir.
-tags: angkatan laut, angkatan
+tags: angkatan
 ---
 
 Angkatan laut adalah bagian dari angkatan bersenjata sebuah negara yang digunakan untuk berperang di atas perairan, misalnya perang amfibi marinir. Angkatan laut beroperasi dengan mengendarai kapal perang, kapal amfibi, kapal selam, serta serangan udara dari laut.

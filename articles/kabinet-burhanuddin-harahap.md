@@ -2,7 +2,7 @@
 title: Kabinet Burhanuddin Harahap
 category: Kabinet Indonesia
 summary: Kabinet Burhanuddin Harahap merupakan kabinet koalisi yang terdiri dari beberapa partai dan hampir merupakan kabinet Nasional, karena jumlah partai yang tergabung dalam koalisi kabinet ini semua berjumlah 13 partai, dibentuk berdasarkan Kep
-tags: kabinet indonesia, pendirian tahun 1955 di indonesia, pembubaran tahun 1956 di indonesia, kabinet, burhanuddin
+tags: pendirian tahun 1955 di indonesia, pembubaran tahun 1956 di indonesia, kabinet, burhanuddin
 ---
 
 Kabinet Burhanuddin Harahap merupakan kabinet koalisi yang terdiri dari beberapa partai dan hampir merupakan kabinet Nasional, karena jumlah partai yang tergabung dalam koalisi kabinet ini semua berjumlah 13 partai, dibentuk berdasarkan Keputusan Presiden Republik Indonesia tanggal 11 Agustus 1955 No. 141 tentang pembentukan Kabinet Boerhanoedin Harahap. Kabinet ini didominasi oleh partai Masyumi walaupun terdapat banyak partai dalam kabinet ini, tetapi seakan-akan hanya menjadi pelengkap saja. Selain itu, ada pihak yang menyebut kabinet ini sebagai kabinet Masyumi karena Masyumi yang mendominasi kabinet ini. PNI tidak duduk kabinet ini, tetapi PNI bersama-sama PIR Wongsonegoro, SKI, PKI dan Progresif bertindak sebagai oposisi. Seakan-akan kabinet ini sebagai ganti kabinet Ali-Wongso-Arifin, karena pada masa Kabinet Ali Sastroamidjojo I sebagai partai yang besar Masyumi untuk pertama kali tidak duduk dalam kabinet tersebut dan bertindak sebagai oposisi. Kabinet ini diumumkan pada 11 Agustus 1955 dan bertugas sejak 12 Agustus 1955 hingga 3 Maret 1956. Pada 3 Maret 1956, Perdana Menteri Burhanuddin Harahap selaku formatur kabinet menyerahkan mandatnya kepada Presiden Soekarno sehingga kabinet ini resmi dinyatakan demisioner.

@@ -7,7 +7,7 @@ tags: fisika itu mudah, fisika, mudah, gerak
 
 Gerak partikel bermuatan dalam medan magnet homogen tegak lurus umumnya dipahami dengan istilah memisalkan terdapatnya gaya sentripetal yang membuat partikel bergerak menempuh lintasan berupa lingkaran. Hal yang umumnya kurang diekspos adalah dari mana datangnya gaya yang berperan sebagai sentripetal ini.
 ## Gaya-gaya yang berperan
-Untuk mulai memahami hal ini titik awal yang baik adalah dimulai dari rumus gaya magnetik atau bentuk khusus dari hukum Lorentz, di mana dalam ruang hanya terdapat medan listrik , yaitu:
+Untuk mulai memahami hal ini titik awal yang baik adalah dimulai dari rumus gaya magnetik atau bentuk khusus dari hukum Lorentz, di mana dalam ruang hanya terdapat medan listrik, yaitu:
 di mana gaya magnetik adalah muatan magnetik dan terdapat medan magnetik homogen. Untuk kasus yang akan dijelaskan dalam artikel ini diambil arah medan magnetik tegak lurus dengan arah gerak partikel
 dengan pemisalan keadaan gerak mula-mula partikel adalah:
 Dengan mengabaikan gaya berat atau dapat diterapkan gaya listrik yang besarnya sama dengan gaya berat akan tetapi dengan arah yang berlawanan
@@ -18,7 +18,7 @@ sebagai gaya beratnya.
 Dengan menerapkan hukum gerak Newton yang mengaitkan gaya-gaya yang berperan dengan keadaan geraknya
 dapat dituliskan persamaan gerak partikel dan diselesaikan
 di mana telah dimisalkan kecepatan pada suatu saat
-Sekarang terdapat dua persamaan diferensial tergandeng orde satu yang harus diselesaikan , yaitu
+Sekarang terdapat dua persamaan diferensial tergandeng orde satu yang harus diselesaikan, yaitu
 dengan menguraikan sebagai komponen-komponen percepatan. Perhatikan bahwa dalam arah tidak perlu dilakukan karena tidak terdapat komponen dalam arah tersebut. Selanjutnya kedua persamaan diturunkan lagi terhadap waktu dan saling disubstitusikan sehingga diperoleh
 yang memberikan solusi
 dengan

@@ -2,7 +2,7 @@
 title: Sistem keplanetan
 category: Sistem keplanetan
 summary: Sistem keplanetan adalah sekumpulan objek non-bintang yang terikat oleh gravitasi di dalam atau di luar orbit di sekitar sistem bintang atau sistem bintang.
-tags: sistem keplanetan, sistem, keplanetan
+tags: sistem, keplanetan
 ---
 
 Sistem keplanetan adalah sekumpulan objek non-bintang yang terikat oleh gravitasi di dalam atau di luar orbit di sekitar sistem bintang atau sistem bintang. Secara umum, sebuah sistem dengan satu atau lebih planet merupakan sistem keplanetan, meskipun sistem tersebut juga dapat terdiri dari benda-benda seperti planet katai, asteroid, satelit alami, meteoroid, komet, planetisimal dan piringan lingkar bintang. Matahari bersama dengan planet-planet yang berputar mengelilinginya, termasuk Bumi, dikenal sebagai Tata Surya. Istilah sistem eksoplanet atau sistem ekstrasurya terkadang digunakan untuk merujuk pada sistem keplanetan lain.
@@ -17,7 +17,7 @@ Ide ini pertama kali diusulkan dalam filsafat Barat dan astronomi Yunani pada ab
 De Revolutionibus orbium coelestium oleh Nicolaus Copernicus, diterbitkan pada tahun 1543, mempresentasikan model heliosentris prediktif matematis pertama dari sebuah sistem keplanetan. Penerus abad ke-17 Galileo Galilei, Johannes Kepler, dan Sir Isaac Newton mengembangkan pemahaman fisika yang mengarah pada penerimaan bertahap gagasan bahwa Bumi bergerak mengelilingi Matahari dan bahwa planet-planet diatur oleh hukum fisika yang sama yang mengatur Bumi.
 ## Spekulasi tentang sistem keplanetan luar surya
 Pada abad ke-16, filsuf Italia Giordano Bruno, seorang pendukung awal teori Copernicus bahwa Bumi dan planet lain mengorbit Matahari, mengemukakan pandangan bahwa bintang tetap mirip dengan Matahari dan juga disertai planet. Dia dibakar di tiang pancang akibat ide-idenya oleh Inkuisisi Romawi.
-Pada abad ke-18 kemungkinan yang sama disebutkan oleh Sir Isaac Newton dalam "General Scholium" yang menyimpulkan Principia- nya. Membuat perbandingan dengan planet-planet Matahari, ia menulis, "Dan jika bintang tetap adalah pusat dari sistem yang serupa, semuanya akan dibangun menurut desain yang serupa dan tunduk pada dominasi Satu ."
+Pada abad ke-18 kemungkinan yang sama disebutkan oleh Sir Isaac Newton dalam "General Scholium" yang menyimpulkan Principia- nya. Membuat perbandingan dengan planet-planet Matahari, ia menulis, "Dan jika bintang tetap adalah pusat dari sistem yang serupa, semuanya akan dibangun menurut desain yang serupa dan tunduk pada dominasi Satu."
 Teorinya mendapatkan daya tarik selama abad ke-19 dan ke-20 meskipun kurangnya bukti pendukung. Jauh sebelum dikonfirmasi oleh para astronom, dugaan tentang sifat sistem keplanetan telah menjadi fokus pencarian kecerdasan luar angkasa dan telah menjadi tema umum dalam fiksi, khususnya fiksi ilmiah.
 ## Deteksi eksoplanet
 Deteksi eksoplanet pertama yang dikonfirmasi adalah pada tahun 1992, dengan ditemukannya beberapa planet bermassa terestrial yang mengorbit pulsar PSR B1257 + 12. Deteksi eksoplanet pertama yang dikonfirmasi dari bintang deret utama dilakukan pada tahun 1995, ketika sebuah planet raksasa, 51 Pegasi b, ditemukan dalam orbit empat hari di sekitar bintang tipe-G 51 Pegasi di dekatnya. Frekuensi pendeteksian telah meningkat sejak saat itu, terutama melalui kemajuan dalam metode pendeteksian eksoplanet dan program khusus penemuan planet seperti misi Kepler.

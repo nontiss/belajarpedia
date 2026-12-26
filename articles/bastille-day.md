@@ -2,7 +2,7 @@
 title: Bastille Day
 category: Bastille Day
 summary: The Bastille Day military parade is the French military parade that has been held in the morning, every year in Paris, since 1880.
-tags: bastille day, culture of the french revolution, july observances, bastille
+tags: culture of the french revolution, july observances, bastille
 ---
 
 ## Bastille Day military parade
@@ -11,7 +11,7 @@ The Bastille Day military parade is the French military parade that has been hel
 ## Belgium
 Liège celebrates Bastille Day each year since the end of the First World War, as Liège was decorated by the Légion d'Honneur for its unexpected resistance during the Battle of Liège. The city also hosts a fireworks show outside of Congress Hall. Specifically in Liège, celebrations of Bastille Day have been known to be bigger than the celebrations of the Belgian National holiday. Around 35,000 people gather to celebrate Bastille Day. There is a traditional festival dance of the French consul that draws large crowds, and many unofficial events over the city celebrate the relationship between France and the city of Liège.
 ## Canada
-Vancouver, British Columbia, holds a celebration featuring exhibits, food, and entertainment. The Toronto Bastille Day festival is also celebrated in Toronto, Ontario. The festival is organized by the French-Canadian community in Toronto and sponsored by the Consulate General of France in Toronto. The celebration includes music, performances, sport competitions, and a French Market. At the end of the festival, there is also a traditional French .
+Vancouver, British Columbia, holds a celebration featuring exhibits, food, and entertainment. The Toronto Bastille Day festival is also celebrated in Toronto, Ontario. The festival is organized by the French-Canadian community in Toronto and sponsored by the Consulate General of France in Toronto. The celebration includes music, performances, sport competitions, and a French Market. At the end of the festival, there is also a traditional French.
 ## Czech Republic
 Since 2008, Prague has hosted a French market " " ("Fourteenth of July Market") offering traditional French food and wine as well as music. The market takes place on Kampa Island, it is usually between 11 and 14 July. It acts as an event that marks the relinquish of the EU presidency from France to the Czech Republic. Traditional selections of French produce, including cheese, wine, meat, bread and pastries, are provided by the market. Throughout the event, live music is played in the evenings, with lanterns lighting up the square at night.
 ## Denmark

@@ -1,11 +1,11 @@
 ---
 title: Alexander Dallas Bache
 category: 1806 births
-summary: Alexander Dallas Bache ( ; July 19, 1806 – February 17, 1867) was an American physicist, scientist, and surveyor who erected coastal fortifications and conducted a detailed survey to map the mideastern United States coastline.
-tags: 1806 births, 1867 deaths, american chemists, alexander, dallas
+summary: Alexander Dallas Bache (July 19, 1806 – February 17, 1867) was an American physicist, scientist, and surveyor who erected coastal fortifications and conducted a detailed survey to map the mideastern United States coastline.
+tags: 1867 deaths, american chemists, alexander, dallas
 ---
 
-Alexander Dallas Bache ( ; July 19, 1806 – February 17, 1867) was an American physicist, scientist, and surveyor who erected coastal fortifications and conducted a detailed survey to map the mideastern United States coastline. Originally an army engineer, he later became Superintendent of the United States Coast Survey, and built it into the foremost scientific institution in the country before the American Civil War.
+Alexander Dallas Bache (July 19, 1806 – February 17, 1867) was an American physicist, scientist, and surveyor who erected coastal fortifications and conducted a detailed survey to map the mideastern United States coastline. Originally an army engineer, he later became Superintendent of the United States Coast Survey, and built it into the foremost scientific institution in the country before the American Civil War.
 ## Early life and education
 Bache was born in Philadelphia, the son of Richard Bache, Jr., and Sophia Burrell Dallas Bache. He came from a family prominent in American politics. He was the nephew of Vice-President George M. Dallas and naval hero Alexander J. Dallas, the grandson of Secretary of the Treasury Alexander Dallas, and the great-grandson of Benjamin Franklin.
 ## Career

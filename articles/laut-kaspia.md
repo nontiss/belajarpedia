@@ -1,15 +1,15 @@
 ---
 title: Laut Kaspia
 category: Laut Kaspia
-summary: Laut Kaspia atau Laut Mazandaran (bahasa Rusia: каспийское море; kaspiyskoye more ; bahasa Kazakh: каспий теңізі; kaspii teńizi ; bahasa Turkmen: ҳазар деңізі; hazar deňizi ) adalah danau terluas di dunia.
-tags: laut kaspia, danau, danau endoreik, kaspia
+summary: Laut Kaspia atau Laut Mazandaran (bahasa Rusia: каспийское море; kaspiyskoye more; bahasa Kazakh: каспий теңізі; kaspii teńizi; bahasa Turkmen: ҳазар деңізі; hazar deňizi) adalah danau terluas di dunia.
+tags: danau, danau endoreik, kaspia
 ---
 
-Laut Kaspia atau Laut Mazandaran (bahasa Rusia: каспийское море; kaspiyskoye more ; bahasa Kazakh: каспий теңізі; kaspii teńizi ; bahasa Turkmen: ҳазар деңізі; hazar deňizi ) adalah danau terluas di dunia. Danau ini merupakan danau yang berciri-ciri seperti laut: berair asin dan sangat luas, berada di atas kerak samudera, serta dikelilingi daratan berpasir seperti halnya pesisir pantai. Danau ini terletak di antara Eropa dan Asia, sebelah barat-daya Pegunungan Ural. Luas danau ini sekitar 390,000 km 2 , sementara volume rata-ratanya sebesar 78,000 km 3 .
+Laut Kaspia atau Laut Mazandaran (bahasa Rusia: каспийское море; kaspiyskoye more; bahasa Kazakh: каспий теңізі; kaspii teńizi; bahasa Turkmen: ҳазар деңізі; hazar deňizi) adalah danau terluas di dunia. Danau ini merupakan danau yang berciri-ciri seperti laut: berair asin dan sangat luas, berada di atas kerak samudera, serta dikelilingi daratan berpasir seperti halnya pesisir pantai. Danau ini terletak di antara Eropa dan Asia, sebelah barat-daya Pegunungan Ural. Luas danau ini sekitar 390,000 km 2, sementara volume rata-ratanya sebesar 78,000 km 3.
 Perairan ini membentang sepanjang 1,030 km dari utara ke selatan, dengan lebar sebesar 200 hingga 400 km dari barat ke timur. Permukaan Laut Kaspia berada sekitar 27 m di bawah permukaan laut.
 Laut Kaspia merupakan habitat dari berbagai spesies hewan dan tumbuhan. Perairan ini juga dikenal sebagai produsen kaviar dan industri minyak bumi. Polusi dari industri minyak bumi dan polusi dari sungai-sungai yang mengalir menuju perairan ini mulai membahayakan kondisi ekologi di Laut Kaspia.
 ## Etimologi
-Nama “Kaspia” berasal dari kata Caspi ( ; ), kata tersebut awalnya digunakan untuk menyebut suku pedalaman yang tinggal di wilayah sebelah barat Laut Kaspia yang bernama Transkaukasia.
+Nama “Kaspia” berasal dari kata Caspi, kata tersebut awalnya digunakan untuk menyebut suku pedalaman yang tinggal di wilayah sebelah barat Laut Kaspia yang bernama Transkaukasia.
 ## Karakteristik fisik
 ## Pembentukan
 Seperti Laut Hitam, Laut Kaspia juga merupakan sisa dari Laut Paratethys purba. Bagian dasarnya tidak tersusun atas batuan granit, melainkan tersusun atas batuan basal yang biasa ditemui di dasar laut. Perairan ini mulai terkurung oleh daratan sejak 5,5 juta tahun yang lalu akibat pergerakan lempeng tektonik dan menurunnya ketinggian muka air laut.
@@ -20,14 +20,14 @@ Perbedaan antara tiga bagian Laut Kaspia cukup drastis. Bagian utara hanya memil
 Sebanyak 130 sungai mengalir menuju Laut Kaspia. Sungai-sungai ini menyumbang sebesar 79% dari total pasokan air yang masuk menuju perairan tersebut. Sungai Volga menjadi sungai dengan pemasok air terbesar, disusul Sungai Ural yang mengalir dari utara dan Sungai Kura yang mengalir dari barat.
 Sebuah cekungan bernama Cekungan Kaspia terletak di ujung utara perairan ini. Cekungan tersebut merupakan daratan yang berada 27 meter di bawah permukaan laut. Stepa Asia Tengah memanjang di pantai timur laut Laut Kaspia, sementara Pegunungan Kaukasus berada dekat pantai barat perairan.
 Bioma di utara dan timur tergolong sebagai gurun kontinental yang dingin. Sebaliknya, iklim di barat daya dan selatan Laut Kaspia normalnya hangat dan terdiri atas dataran tinggi serta pegunungan. Perbedaan drastis pada iklim Laut Kaspia berakibat pada beragamnya keanekaragaman hayati di wilayah sekitarnya.
-Terdapat beberapa pulau kecil di Laut Kaspia yang sebagian besar terletak di bagian utara. Luas kolektif dari pulau-pulau di perairan ini sebesar 2000 km 2 .
+Terdapat beberapa pulau kecil di Laut Kaspia yang sebagian besar terletak di bagian utara. Luas kolektif dari pulau-pulau di perairan ini sebesar 2000 km 2.
 ## Hidrologi
 Laut Kaspia memiliki volume 3,5 kali lebih besar dibandingkan volume gabungan dari lima Danau-Danau Besar di Amerika Utara. Laut Kaspia awalnya merupakan bagian dari Samudra Tethys, tetapi menjadi terkurung oleh daratan akibat pergerakan lempeng Bumi. Pasokan air perairan ini berasal dari Sungai Volga, Sungai Ural, dan sungai-sungai lainnya. Meskipun demikian, Laut Kaspia tidak memiliki aliran keluar alami menuju laut bebas. Aliran keluar air Laut Kaspia hanya mengandalkan penguapan air. Akibat hal ini, Laut Kaspia dikategorikan sebagai perairan tertutup
 Tinggi muka air Laut Kaspia sangat fluktuatif dan bergantung pada tingkat curah hujan di daerah aliran sungai sekitarnya. Presipitasi pada area ini dipengaruhi oleh siklus Osilasi Amerika Utara. Dengan demikian, tinggi muka air di Laut Kaspia berhubungan dengan kondisi di Samudra Atlantik Utara yang berjarak ribuan kilometer di barat laut Laut Kaspia.
 ## Fauna
 Dalam Laut Kaspia terdapat banyak sturgeon, yang melahirkan telur yang diproses menjadi kaviar. Namun, pengambilan ikan berlebihan telah mengancam populasi sturgeon ke titik yang membuat penggiat lingkungan melarang pengambilan sturgeon seluruhnya sampai populasi mereka kembali.
 ## Sejarah
-Dalam sejarah, laut ini disebut Samudra Hyrcania . Nama tua lainnya untuk Laut Kaspia termasuk Laut Mazandaran , Laut Khazar dan Laut Khvalissian .
+Dalam sejarah, laut ini disebut Samudra Hyrcania. Nama tua lainnya untuk Laut Kaspia termasuk Laut Mazandaran, Laut Khazar dan Laut Khvalissian.
 Kota bersejarah dekat Laut Kaspia:
 - Hyrcania, Iran
 - Tamisheh, Iran

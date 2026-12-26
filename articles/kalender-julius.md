@@ -2,7 +2,7 @@
 title: Kalender Julius
 category: Kalender
 summary: Kalender Julius atau Penanggalan Julian adalah penanggalan surya dengan 365 hari dalam setahun ditambah satu hari kabisat setiap empat tahun sekali (tanpa pengecualian).
-tags: kalender, julius
+tags: julius
 ---
 
 Kalender Julius atau Penanggalan Julian adalah penanggalan surya dengan 365 hari dalam setahun ditambah satu hari kabisat setiap empat tahun sekali (tanpa pengecualian). Kalender ini masih digunakan sebagai kalender keagamaan di beberapa bagian Gereja Ortodoks Timur dan di beberapa bagian Gereja Ortodoks Oriental sebagaimana juga dalam kalender Berber. Untuk perhitungan cepat, antara tahun 1901 dan 2099, setiap satu hari dalam kalender Gregorius sama dengan satu hari dalam kalender Julius ditambah tiga belas hari (misalnya, 1 Januari Julius jatuh pada 14 Januari Gregorius).

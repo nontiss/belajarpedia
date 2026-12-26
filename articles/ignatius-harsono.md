@@ -1,11 +1,11 @@
 ---
 title: Ignatius Harsono
 category: Alumni Universitas Katolik Leuven
-summary: Ignatius Harsono ( ) adalah Uskup Gereja Katolik Roma untuk Keuskupan Bogor periode 30 Januari 1975 hingga 17 Juli 1993.
-tags: alumni universitas katolik leuven, tokoh jawa, tokoh dari klaten, ignatius, harsono
+summary: Ignatius Harsono adalah Uskup Gereja Katolik Roma untuk Keuskupan Bogor periode 30 Januari 1975 hingga 17 Juli 1993.
+tags: tokoh jawa, tokoh dari klaten, ignatius, harsono
 ---
 
-Ignatius Harsono ( ) adalah Uskup Gereja Katolik Roma untuk Keuskupan Bogor periode 30 Januari 1975 hingga 17 Juli 1993.
+Ignatius Harsono adalah Uskup Gereja Katolik Roma untuk Keuskupan Bogor periode 30 Januari 1975 hingga 17 Juli 1993.
 ## Latar belakang
 Harsono merupakan anak pertama dari empat bersaudara dari keluarga Troenosastrojo. Ia memiliki satu orang adik laki-laki dan dua orang adik perempuan. Ia menjalani mendidikan di Holland Inlandse School (HIS) di Klaten, dan kemudian melanjutkan ke Hollandsche Indische Kweekschool (HIK), yang merupakan sebuah sekolah pendidikan guru. Ia kemudian mengajar di Yogyakarta, Klaten, dan Ganjuran.
 Ia berada di seminari Yogyakarta sejak tahun 1948 hingga 1951, namun ia tidak bisa melanjutkan ke Seminari Tinggi karena kesehatannya yang buruk. Baru pada tahun 1952, ia masuk Seminari Tinggi Cicurug, Jawa Barat.

@@ -2,7 +2,7 @@
 title: Rambut
 category: Rambut
 summary: Rambut atau sering disebut bulu adalah organ seperti benang yang tumbuh di kulit hewan dan manusia, terutama mamalia. Rambut muncul dari epidermis (kulit luar), walaupun berasal dari folikel rambut yang berada jauh di bawah dermis.
-tags: rambut
+tags:
 ---
 
 Rambut atau sering disebut bulu adalah organ seperti benang yang tumbuh di kulit hewan dan manusia, terutama mamalia. Rambut muncul dari epidermis (kulit luar), walaupun berasal dari folikel rambut yang berada jauh di bawah dermis. Struktur mirip rambut, yang disebut trikoma, juga ditemukan pada tumbuhan.

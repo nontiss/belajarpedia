@@ -2,7 +2,7 @@
 title: Yi Yin
 category: Tokoh Dinasti Shang
 summary: Yi Yin (Hanzi: 伊尹, 1648 SM-1549 SM) adalah negarawan yang turut membantu Cheng Tang mendirikan Dinasti Shang. Pengaruhnya pada masa-masa awal Dinasti Shang sangat besar.
-tags: tokoh dinasti shang, tokoh abad ke-17 sm, tokoh abad ke-16 sm
+tags: tokoh abad ke-17 sm, tokoh abad ke-16 sm
 ---
 
 Yi Yin (Hanzi: 伊尹, 1648 SM-1549 SM) adalah negarawan yang turut membantu Cheng Tang mendirikan Dinasti Shang. Pengaruhnya pada masa-masa awal Dinasti Shang sangat besar.

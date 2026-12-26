@@ -1,11 +1,11 @@
 ---
 title: Deloitte Touche Tohmatsu
 category: Perusahaan Britania Raya
-summary: Deloitte Touche Tohmatsu Limited , atau biasa disebut Deloitte , adalah sebuah jaringan penyedia jasa profesional multinasional.
-tags: perusahaan britania raya, deloitte, touche, tohmatsu
+summary: Deloitte Touche Tohmatsu Limited, atau biasa disebut Deloitte, adalah sebuah jaringan penyedia jasa profesional multinasional.
+tags: deloitte, touche, tohmatsu
 ---
 
-Deloitte Touche Tohmatsu Limited , atau biasa disebut Deloitte , adalah sebuah jaringan penyedia jasa profesional multinasional. Deloitte merupakan salah satu dari empat organisasi akuntansi terbesar di dunia dan merupakan jaringan jasa profesional dengan pendapatan dan jumlah pegawai terbesar di dunia. Perusahaan ini berkantor pusat di London, Britania Raya.
+Deloitte Touche Tohmatsu Limited, atau biasa disebut Deloitte, adalah sebuah jaringan penyedia jasa profesional multinasional. Deloitte merupakan salah satu dari empat organisasi akuntansi terbesar di dunia dan merupakan jaringan jasa profesional dengan pendapatan dan jumlah pegawai terbesar di dunia. Perusahaan ini berkantor pusat di London, Britania Raya.
 Perusahaan ini didirikan oleh William Welch Deloitte di London pada tahun 1845 dan berekspansi ke Amerika Serikat pada tahun 1890.
 Deloitte menyediakan jasa audit, konsultansi, penasehatan keuangan, penasehatan risiko, pajak, dan hukum dengan sekitar 312.000 pegawai di seluruh dunia. Pada tahun fiskal 2020, jaringan ini mencatatkan pendapatan sebesar US$47,6 miliar. Perusahaan ini telah mensponsori sejumlah gelaran, salah satunya Olimpiade Musim Panas 2012.
 Kontroversi yang melibatkan perusahaan ini, selain litigasi mengenai beberapa hasil auditnya, juga meliputi keterlibatannya dalam sebuah laporan yang "berpotensi menyesatkan" mengenai perdagangan tembakau ilegal di Australia. Perusahaan ini juga mengalami serangan siber yang membuat data pribadi sejumlah klien dan pegawainya bocor pada bulan September 2017. Peran perusahaan ini sebagai auditor internal untuk Carillion dan sebagai auditor eksternal untuk Autonomy juga dicurigai "tidak wajar", karena menyebabkan penurunan nilai sebesar £8,8 miliar setelah Autonomy diakuisisi oleh Hewlett-Packard pada tahun 2011.

@@ -1,11 +1,11 @@
 ---
 title: Ahmed Yassin
 category: Kelahiran 1936
-summary: Syaikh Ahmed Ismail Hassan Yassin ( ; Juni 1936 – 22 Maret 2004) adalah seorang politikus Palestina dan imam yang mendirikan Hamas, sebuah organisasi militan Islamis dan nasionalis Palestina di Jalur Gaza, pada tahun 1987.
-tags: kelahiran 1936, kematian 2004, tanggal kematian 22 maret, ahmed, yassin
+summary: Syaikh Ahmed Ismail Hassan Yassin (Juni 1936 – 22 Maret 2004) adalah seorang politikus Palestina dan imam yang mendirikan Hamas, sebuah organisasi militan Islamis dan nasionalis Palestina di Jalur Gaza, pada tahun 1987.
+tags: kematian 2004, tanggal kematian 22 maret, ahmed, yassin
 ---
 
-Syaikh Ahmed Ismail Hassan Yassin ( ; Juni 1936 – 22 Maret 2004) adalah seorang politikus Palestina dan imam yang mendirikan Hamas, sebuah organisasi militan Islamis dan nasionalis Palestina di Jalur Gaza, pada tahun 1987.
+Syaikh Ahmed Ismail Hassan Yassin (Juni 1936 – 22 Maret 2004) adalah seorang politikus Palestina dan imam yang mendirikan Hamas, sebuah organisasi militan Islamis dan nasionalis Palestina di Jalur Gaza, pada tahun 1987.
 Yassin lahir di Ashkelon, di Mandat Palestina pada tahun 1929 atau 1936. Keluarganya melarikan diri atau diusir selama Perang Palestina 1948 ke Kota Gaza. Yassin, seorang pria lumpuh yang hampir buta, bergantung pada kursi roda karena kecelakaan olahraga pada usia 12 tahun.
 Ia menjabat sebagai pemimpin spiritual Hamas setelah pendiriannya, yang diklaim sebagai organisasi teroris oleh Amerika Serikat, Uni Eropa, dan negara-negara lain. Serangan tersebut, yang juga menewaskan pengawalnya dan sembilan orang yang berada di dekatnya, dikutuk secara internasional.
 ## Kehidupan awal
@@ -22,7 +22,7 @@ Dalam pidatonya di tahun 1997, Yassin berkata:
 ## Pandangan tentang proses perdamaian
 Pandangan Yassin mengenai proses perdamaian antara Palestina dan Israel tidak jelas. Dia mendukung perlawanan bersenjata terhadap Israel dan menegaskan bahwa Palestina adalah tanah Islam "yang disucikan untuk generasi Muslim masa depan hingga Hari Penghakiman" dan bahwa tidak ada pemimpin Arab yang ingin menyerahkan bagian mana pun dari wilayah ini. Terkait konflik teritorial tersebut, retorika Yassin tidak membedakan antara Israel dan Yahudi, bahkan sempat menyatakan bahwa "rekonsiliasi dengan Yahudi adalah sebuah kejahatan." Namun, ia menganggap orang Yahudi sebagai saudara agama, dan menyatakan konfliknya dengan mereka adalah murni perebutan tanah yang dianggapnya sebagai wilayah curian.
 Retorika Yassin kerap mendapat sorotan di media massa. Pada suatu kesempatan, ia berpendapat bahwa Israel "harus menghilang dari peta".
-Yassin dalam beberapa kesempatan mengusulkan perjanjian gencatan senjata jangka panjang, atau gencatan senjata, yang disebut Hudnas , sebagai imbalan atas konsesi Israel. Semua tawaran tersebut ditolak oleh Israel. Setelah dibebaskan dari penjara Israel pada tahun 1997, ia mengusulkan gencatan senjata sepuluh tahun dengan imbalan penarikan total Israel dari Tepi Barat, termasuk Yerusalem Timur, dan Gaza serta penghentian serangan Israel terhadap warga sipil. Pada tahun 1999, dalam sebuah wawancara dengan sebuah surat kabar Mesir, dia kembali menawarkan gencatan senjata:
+Yassin dalam beberapa kesempatan mengusulkan perjanjian gencatan senjata jangka panjang, atau gencatan senjata, yang disebut Hudnas, sebagai imbalan atas konsesi Israel. Semua tawaran tersebut ditolak oleh Israel. Setelah dibebaskan dari penjara Israel pada tahun 1997, ia mengusulkan gencatan senjata sepuluh tahun dengan imbalan penarikan total Israel dari Tepi Barat, termasuk Yerusalem Timur, dan Gaza serta penghentian serangan Israel terhadap warga sipil. Pada tahun 1999, dalam sebuah wawancara dengan sebuah surat kabar Mesir, dia kembali menawarkan gencatan senjata:
 Duta Besar Amerika Serikat untuk Perserikatan Bangsa-Bangsa, John Negroponte menyatakan bahwa Amerika Serikat "sangat terganggu dengan tindakan Pemerintah Israel ini", sambil menegaskan bahwa AS tidak akan mendukung pernyataan Dewan Keamanan PBB apa pun yang mengutuk pembunuhan Yassin oleh Israel yang tidak mencakup kecaman atas "serangan teroris Hamas". Menurut pernyataannya kepada Dewan Keamanan PBB,
 ## Citations
 

@@ -1,11 +1,11 @@
 ---
 title: Rumah Sakit Umum Pusat Nasional Dr. Cipto Mangunkusumo
 category: Rumah sakit di Kota Administrasi Jakarta Pusat
-summary: Rumah Sakit Umum Pusat Nasional Dr. Cipto Mangunkusumo (disingkat RSUPN Dr. Cipto Mangunkusumo atau RSCM ) adalah sebuah rumah sakit pemerintah di bawah naungan Kementerian Kesehatan yang terletak di Jakarta Pusat, Indonesia.
-tags: rumah sakit di kota administrasi jakarta pusat, senen  jakarta pusat, rumah sakit pendidikan, rumah, sakit
+summary: Rumah Sakit Umum Pusat Nasional Dr. Cipto Mangunkusumo (disingkat RSUPN Dr. Cipto Mangunkusumo atau RSCM) adalah sebuah rumah sakit pemerintah di bawah naungan Kementerian Kesehatan yang terletak di Jakarta Pusat, Indonesia.
+tags: senen jakarta pusat, rumah sakit pendidikan, rumah, sakit
 ---
 
-Rumah Sakit Umum Pusat Nasional Dr. Cipto Mangunkusumo (disingkat RSUPN Dr. Cipto Mangunkusumo atau RSCM ) adalah sebuah rumah sakit pemerintah di bawah naungan Kementerian Kesehatan yang terletak di Jakarta Pusat, Indonesia. RSCM memiliki peran sebagai RS pusat rujukan nasional yang terkenal dengan berbagai layanan unggulannya dan juga sebagai rumah sakit pendidikan utama dari Fakultas Kedokteran Universitas Indonesia (FK-UI). Nama rumah sakit ini diambil dari nama dr. Tjipto Mangoenkoesoemo, seorang tokoh perjuangan Indonesia pada masa kolonial.
+Rumah Sakit Umum Pusat Nasional Dr. Cipto Mangunkusumo (disingkat RSUPN Dr. Cipto Mangunkusumo atau RSCM) adalah sebuah rumah sakit pemerintah di bawah naungan Kementerian Kesehatan yang terletak di Jakarta Pusat, Indonesia. RSCM memiliki peran sebagai RS pusat rujukan nasional yang terkenal dengan berbagai layanan unggulannya dan juga sebagai rumah sakit pendidikan utama dari Fakultas Kedokteran Universitas Indonesia (FK-UI). Nama rumah sakit ini diambil dari nama dr. Tjipto Mangoenkoesoemo, seorang tokoh perjuangan Indonesia pada masa kolonial.
 Di RSCM, ribuan dokter dan tenaga kesehatan lain bersama-sama melayani ribuan pasien dari seluruh Indonesia yang setiap hari berkunjung ke RS ini. RSCM merupakan pusat rujukan nasional rumah sakit pemerintah dan merupakan tempat pendidikan dokter umum, dokter spesialis I dan subspesialis, perawat, perawat spesialis, serta tenaga kesehatan lainnya.
 Pada tahun 2008 diresmikan oleh Presiden RI gedung perawatan baru dengan ketinggian 8 lantai yaitu Unit Rawat Inap Terpadu Gedung A. Gedung ini merupakan gedung rawat inap utama RSCM dengan kapasitas hampir 700 tempat tidur.
 Pada tahun 2010 Menteri Kesehatan RI meresmikan Gedung RSCM Kencana dengan Pelayanan Berkelas Internasional (sebelumnya akan diberi nama International Wing). Gedung berlantai 6 ini berkapasitas 30 tempat tidur. Selain RSCM Kencana, Menkes juga meresmikan Laboratorium Terpadu RSCM.
@@ -13,7 +13,7 @@ Pada tahun 2013 Presiden RI meresmikan Gedung RSCM Kirana untuk pelayanan paripu
 Pada tahun 2011 dimulai pembangunan Gedung Pusat Kesehatan Ibu dan Anak (PKIA) sampai dengan Januari 2014 pembangunannya masih dalam tahap penyelesaian akhir.
 ## Daftar Direktur
 ## Pelayanan
-Pelayanan Spesialis Klinik :
+Pelayanan Spesialis Klinik:
 Anak
 Bedah
 Kebidanan dan Kandungan
@@ -28,7 +28,7 @@ Jantung
 Bedah Tulang
 Mata
 Alergi
-Rehabilitasi Medik ( Fisio Terapi, Terapi Wicara, Okupasi Terapi, dll )
+Rehabilitasi Medik (Fisio Terapi, Terapi Wicara, Okupasi Terapi, dll)
 Akupuntur
 Geriatri
 Radioterapi
@@ -37,7 +37,7 @@ Urologi
 Psikiatri
 Forensik Klinik
 Tim Penguji Kesehatan
-Pelayanan Rawat Inap :
+Pelayanan Rawat Inap:
 Kelas III
 Kelas II
 Kelas I

@@ -2,7 +2,7 @@
 title: Yin dan yang
 category: Filsafat Tionghoa
 summary: Yin-Yang atau Yin dan Yang adalah konsep dalam filosofi Tionghoa yang biasanya digunakan untuk mendeskripsikan sifat kekuatan yang saling berhubungan dan berlawanan di dunia ini dan bagaimana mereka saling membangun satu sama lain.
-tags: filsafat tionghoa, simbol, istilah taoisme
+tags: simbol, istilah taoisme
 ---
 
 Yin-Yang atau Yin dan Yang adalah konsep dalam filosofi Tionghoa yang biasanya digunakan untuk mendeskripsikan sifat kekuatan yang saling berhubungan dan berlawanan di dunia ini dan bagaimana mereka saling membangun satu sama lain. Konsep tersebut didasarkan pada asal muasal dari banyaknya cabang ilmu pengetahuan klasik dan filosofi Tionghoa serta dapat digunakan sebagai pedoman pengobatan Cina dan menjadi prinsip dari seni bela diri yang ada di Tiongkok, sebagai contoh Baguazhang, Taijiquan (Tai Chi), dan qigong (Chi Kung) dan ramalan Ching.

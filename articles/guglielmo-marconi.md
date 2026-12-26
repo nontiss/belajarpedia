@@ -1,11 +1,11 @@
 ---
 title: Guglielmo Marconi
 category: Penemu Italia
-summary: Guglielmo Marconi ( ) adalah seorang insinyur listrik Italia dan peraih hadiah Nobel, terkenal setelah mengembangkan suatu sistem telegrafi tanpa kabel yang dikenal sebagai "radio". Ia menerimanya bersama Karl Braun tahun 1909..
-tags: penemu italia, pemenang hadiah nobel dalam bidang fisika, otodidak, guglielmo, marconi
+summary: Guglielmo Marconi adalah seorang insinyur listrik Italia dan peraih hadiah Nobel, terkenal setelah mengembangkan suatu sistem telegrafi tanpa kabel yang dikenal sebagai "radio". Ia menerimanya bersama Karl Braun tahun 1909..
+tags: pemenang hadiah nobel dalam bidang fisika, otodidak, guglielmo, marconi
 ---
 
-Guglielmo Marconi ( ) adalah seorang insinyur listrik Italia dan peraih hadiah Nobel, terkenal setelah mengembangkan suatu sistem telegrafi tanpa kabel yang dikenal sebagai "radio". Ia menerimanya bersama Karl Braun tahun 1909..
+Guglielmo Marconi adalah seorang insinyur listrik Italia dan peraih hadiah Nobel, terkenal setelah mengembangkan suatu sistem telegrafi tanpa kabel yang dikenal sebagai "radio". Ia menerimanya bersama Karl Braun tahun 1909..
 ## Latar belakang
 Guglielmo Marconi lahir di Bologna, Italia pada tanggal 25 April 1874 sebagai anak laki-laki kedua. Ayahnya bernama Giuseppe Marconi dan ibunya bernama Annie Jameson. Guglielmo Marconi menerima hak istimewa karena ayahnya merupakan seorang aristokrat di Italia. Sedangkan ibunya merupakan anggota keluarga dalam Dinasti Jameson Wiski-Irlandia. Guglielmo Marconi menyelesaikan pendidikannya di Livorno.
 Guglielmo Marconi menikah dengan Maria Cristina Bezzi-Scali pada tanggal 15 Juni 1927 di Basilika Santa Maria degli Angeli e dei Martiri. Pernikahan ini memberikan seorang anak perempuan yang bernama Maria Elettra Elena Anna Marconi.

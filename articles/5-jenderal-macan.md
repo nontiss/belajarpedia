@@ -2,7 +2,7 @@
 title: 5 Jenderal Macan
 category: Perang yang melibatkan Tiongkok
 summary: Lima Jenderal Harimau (Hanzi: 五虎將, pinyin: wu hu jiang) adalah sebuah sebutan di dalam banyak novel sejarah Tiongkok. Istilah ini sebenarnya tidak pernah disebutkan catatan resmi sejarah Tiongkok.
-tags: perang yang melibatkan tiongkok, sastra tionghoa, jenderal, macan
+tags: sastra tionghoa, jenderal, macan
 ---
 
 Lima Jenderal Harimau (Hanzi: 五虎將, pinyin: wu hu jiang) adalah sebuah sebutan di dalam banyak novel sejarah Tiongkok. Istilah ini sebenarnya tidak pernah disebutkan catatan resmi sejarah Tiongkok. 5 adalah sebuah bilangan yang khusus dalam kebudayaan Tionghoa, seperti 5 baris, 5 unsur dan 5 nada.

@@ -1,11 +1,11 @@
 ---
 title: Smiling Buddha
 category: Militer India
-summary: Smiling Buddha ( Buddha Tersenyum ) adalah sebuah nama sandi yang merujuk pada uji coba ledakan nuklir pertama yang dilakukan India.
-tags: militer india, proliferasi nuklir, 1974, smiling, buddha
+summary: Smiling Buddha (Buddha Tersenyum) adalah sebuah nama sandi yang merujuk pada uji coba ledakan nuklir pertama yang dilakukan India.
+tags: proliferasi nuklir, smiling, buddha
 ---
 
-Smiling Buddha ( Buddha Tersenyum ) adalah sebuah nama sandi yang merujuk pada uji coba ledakan nuklir pertama yang dilakukan India. Uji coba ini dilakukan pada 18 Mei 1974 di Pokhran, dan merupakan uji coba nuklir pertama yang dikonfirmasi dilakukan oleh negara di luar lima anggota tetap Dewan Keamanan PBB.
+Smiling Buddha (Buddha Tersenyum) adalah sebuah nama sandi yang merujuk pada uji coba ledakan nuklir pertama yang dilakukan India. Uji coba ini dilakukan pada 18 Mei 1974 di Pokhran, dan merupakan uji coba nuklir pertama yang dikonfirmasi dilakukan oleh negara di luar lima anggota tetap Dewan Keamanan PBB.
 ## Persiapan dan Desain
 Pada 7 September 1972, Perdana Menteri India Indira Gandhi memberikan izin kepada ilmuwan pada Bhabha Atomic Research Centre (BARC) untuk membuat peralatan nuklir yang telah mereka rancang sebelumnya, dan menyiapkannya untuk sebuah uji coba. Peralatan yang akan diuji coba ini secara resmi disebut "Ledakan Nuklir Damai", tetapi biasanya disebut Smiling Buddha.
 Kepala dari tim pengembang adalah Raja Ramanna. Anggota penting lainnya adalah P.K. Iyengar, Rajagopala Chidambaram, dan Nagapattinam Sambasiva Venkatesan. Proyek ini hanya terdiri dari tak lebih 75 ilmuwan dan insinyur selama 1967-1974. Kecilnya jumlah anggota tim bertujuan untuk menjaga kerahasiaan.

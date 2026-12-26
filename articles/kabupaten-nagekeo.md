@@ -2,7 +2,7 @@
 title: Kabupaten Nagekeo
 category: Kabupaten Nagekeo
 summary: Kabupaten Nagekeo atau Nagé Kéo adalah salah satu kabupaten di Provinsi Nusa Tenggara Timur, tepatnya di Pulau Flores. Pusat pemerintahan Kabupaten Nagekeo berlokasi di Mbay.
-tags: kabupaten nagekeo, kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, nagekeo
+tags: kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, nagekeo
 ---
 
 Kabupaten Nagekeo atau Nagé Kéo adalah salah satu kabupaten di Provinsi Nusa Tenggara Timur, tepatnya di Pulau Flores. Pusat pemerintahan Kabupaten Nagekeo berlokasi di Mbay. Luas wilayah 1.416,96 km 2 persegi dan berpenduduk sebanyak 166.544 jiwa pada akhir tahun 2025. Wilayah ini merupakan kabupaten hasil pemekaran dari Kabupaten Ngada.
@@ -19,7 +19,7 @@ Pembentukan kecamatan pada masing-masing kabupaten di Provinsi Nusa Tenggara Tim
 Pertengahan dekade 1990-2000, agenda pemindahan ibu kota Kabupaten Ngada dari Bajawa ke Mbay, mencapai puncaknya dengan diterbitkannya Peraturan Pemerintah nomor 65 tahun 1996, yang menetapkan Ibu kota Kabupaten Ngada yang baru yaitu Mbay. Ide dan gagasan tersebut menjadi kekuatan dengan sebelumnya (1994) Mbay ditetapkan sebagai Kawasan Pengembangan Ekonomi Terpadu(Kapet). Pergantian kepemimpinan Kepala Daerah (Bupati) Ngada pada tahun 2000 dari Drs. Johanes S. Aoh ke Ir. Albertus Nong Botha, mengakibatkan dua agenda besar yaitu pemanfaatan kebijakan nasional Kapet Mbay dan pemindahan ibu kota Kabupaten Ngada ke Mbay, mengalami masa pasang surut.
 Masa pasang surut tersebut, yang secara substansif menjadi argumen dan latar belakang lahirnya gagasan perjuangan pembentukan Kabupaten Nagekeo sebagai pemekaran Kabupaten Ngada. Pada tahun 2002, Kabupaten Ngada telah mencakup 14 wilayah kecamatan yaitu: Aimere, Ngada Bawa, Bajawa, Golewa, Jerebu’u, So’a, Riung, Riung Barat, Aesesa, Nangaroro, Boawae, Mauponggo, Wolowae, dan Keo Tengah. Bertepatan dengan peresmian Nagekeo sebagai suatu daerah otonom baru (Kabupaten), 22 Mei 2007, lingkup wilayahnya, mencakup 7 kecamatan yaitu: Aesesa, Aesesa Selatan, Nangaroro, Boawae, Mauponggo, Wolowae, dan Keo Tengah.
 ## Geografi
-Secara geografis kabupaten Nagekeo terletak pada koordinat 121°6'20" - 121°32'0" Bujur Timur dan 8°26'15'- 8°64'40" Lintang Selatan. Luas wilayah Kabupaten Nagekeo secara keseluruhan adalah 1.416,96 km 2 .
+Secara geografis kabupaten Nagekeo terletak pada koordinat 121°6'20" - 121°32'0" Bujur Timur dan 8°26'15'- 8°64'40" Lintang Selatan. Luas wilayah Kabupaten Nagekeo secara keseluruhan adalah 1.416,96 km 2.
 ## Batas Wilayah
 Batas administrasi Kabupaten Nagekeo:
 ## Topografi

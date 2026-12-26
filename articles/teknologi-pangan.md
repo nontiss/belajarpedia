@@ -2,7 +2,7 @@
 title: Teknologi pangan
 category: Teknologi pangan
 summary: Teknologi pangan adalah aplikasi ilmu pangan ke dalam sistem seleksi, pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang
-tags: teknologi pangan, teknologi pertanian, ilmu pangan, teknologi, pangan
+tags: teknologi pertanian, ilmu pangan, teknologi, pangan
 ---
 
 Teknologi pangan adalah aplikasi ilmu pangan ke dalam sistem seleksi, pengawetan, pengolahan, pengemasan, distribusi, dan pemanfaatan sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan dan air, baik yang diolah maupun tidak diolah yang bersifat baik, aman, dan bergizi.
@@ -32,8 +32,8 @@ Suhu tinggi dapat membantu merusak atau menghilangkan komponen antigizi (misalny
 ## Pengawetan dengan suhu rendah
 Teknologi pengawetan dengan suhu rendah dilakukan pada kisaran temperatur -2 °C hingga -16 °C untuk proses pendinginan dan temperatur -18 °C hingga -40 °C. Proses ini akan menghambat pertumbuhan mikroba pembusuk. Pendinginan umumnya digunakan untuk mengawetkan produk segar seperti sayur dan buah sedangkan pembekuan digunakan untuk mengawetkan daging, ikan segar, dan produk olahannya.
 ## Pengeringan makanan
-Metode ini akan mengeluarkan sebagian besar air yang terkandung di dalam satu bahan makanan sehingga kadar air seimbang dengan kadar udara normal atau kondisi kadar air sesuai dengan nilai aktivitas air ( water activity ) yang aman dari kerusakan mikrobiologis, kimiawi, dan enzimatis.
-Metode pengeringan terbagi atas lima yaitu metode penjemuran dengan memanfaatkan matahari, pengeringan udara dari pembakaran sistem langsung dengan batch system dan continuous system , pengeringan dengan sistem tidak langsung dengan batch system dan continuous system , pengeringan dengan sistem beku ( dehydrofreezing dan freeze drying ), dan pengeringan dengan gelombang mikro.
+Metode ini akan mengeluarkan sebagian besar air yang terkandung di dalam satu bahan makanan sehingga kadar air seimbang dengan kadar udara normal atau kondisi kadar air sesuai dengan nilai aktivitas air (water activity) yang aman dari kerusakan mikrobiologis, kimiawi, dan enzimatis.
+Metode pengeringan terbagi atas lima yaitu metode penjemuran dengan memanfaatkan matahari, pengeringan udara dari pembakaran sistem langsung dengan batch system dan continuous system, pengeringan dengan sistem tidak langsung dengan batch system dan continuous system, pengeringan dengan sistem beku (dehydrofreezing dan freeze drying), dan pengeringan dengan gelombang mikro.
 Bahan makanan yang dapat dikeringkan adalah buah-buahan, sayur-sayuran, jamur, herba, daging (sapi dan babi).
 ## Pengemasan aseptik
 Pengemasan aseptik adalah proses untuk mencegah mikroorganisme memasuki kemasan makanan selama dan setelah dikemas. Teknologi ini pertama kali dikembangkan di Eropa sebagai proyek kerja sama dengan WHO. Selama proses aseptik, produk makanan yang steril disegel dalam lingkungan higienis. Metode pengemasan aseptik pada umumnya menggunakan hidrogen peroksida 30% yang dipanaskan selama beberapa detik. Dengan pengemasan aseptik, makanan atau minuman dapat bertahan lama di luar lemari pendingin sehingga dapat disimpan oleh siapa pun. Teknologi ini juga memperpanjang masa penyimpanan, bebas bahan pengawet, tidak membutuhkan proses yang lama, serta lebih ramah lingkungan.

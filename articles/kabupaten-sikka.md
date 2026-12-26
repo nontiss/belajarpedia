@@ -2,7 +2,7 @@
 title: Kabupaten Sikka
 category: Kabupaten Sikka
 summary: Kabupaten Sikka adalah sebuah kabupaten yang terletak di provinsi Nusa Tenggara Timur, Indonesia. Ibu kota kabupaten Sikka adalah Maumere.
-tags: kabupaten sikka, kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, sikka
+tags: kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, sikka
 ---
 
 Kabupaten Sikka adalah sebuah kabupaten yang terletak di provinsi Nusa Tenggara Timur, Indonesia. Ibu kota kabupaten Sikka adalah Maumere. Berdasarkan data Badan Pusat Statistik (BPS) Kabupaten Sikka tahun 2021, penduduk kabupaten ini pada berjumlah 321.953 jiwa (2020) dengan kepadatan 186 jiwa/km2. Pada pertengahan tahun 2024, jumlah penduduk kabupaten ini sebanyak 340.916 jiwa.
@@ -18,7 +18,7 @@ Keadaan topografi sebagian besar berbukit, bergunung, dan berlembah dengan leren
 Topografi dengan ketinggian 100-500 mdpl, yaitu seluas 48.171 ha atau sekitar 27,81% dari total luas wilayah Kabupaten Sikka, merupakan wilayah lereng atau kaki gunung dan perbukitan yang juga merupakan daerah peralihan dari dataran rendah ke dataran tinggi atau pegunungan. Sementara itu, topografi dengan ketinggian 500–1000 m dpl, yaitu seluas 70.216 ha atau sekitar 40,54% dari total luas wilayah Kabupaten Sikka, yang merupakan daerah pegunungan. Selanjutnya, topografi dengan ketinggian lebih dari 1000 m dpl, yaitu seluas 4.098 ha atau sekitar 2,37% dari total luas wilayah Kabupaten Sikka, yang merupakan daerah pegunungan atau dataran tinggi dan hanya terdapat di beberapa kecamatan saja.
 Kondisi kemiringan tanah (kelerengan) di wilayah Kabupaten Sikka cukup bervariasi, berkisar dari 0% hingga 70% dan didominasi oleh kemiringan tanah yang lebih besar dari 40% dengan luas 81.167 ha atau sekitar 46,87% dari total luas wilayah Kabupaten Sikka.
 ## Iklim
-Kabupaten Sikka beriklim tropis seperti pada daerah-daerah lain di Indonesia pada umumnya dengan tipe iklim sabana tropis ( Aw ) yang memiliki dua musim, musim kemarau dan musim penghujan. Musim kemarau di wilayah Sikka biasanya berlangsung selama 7 hingga 8 bulan (April/Mei–Oktober/November) dengan bulan terkering adalah Agustus. Sementara itu, musim penghujan berlangsung kurang lebih selama 4–5 bulan (November/Desember–Maret/April). Curah hujan di wilayah ini berkisar antara 1.000–1.500 mm per tahun, dengan jumlah hari hujan sebesar 60-120 hari per tahun. Suhu udara di wilayah Sikka berkisar antara 20 °C-33 °C. Tingkat kemebapan kelembaban nisbi 64%-86%. Kecepatan angin rata-rata 12–20 knots.
+Kabupaten Sikka beriklim tropis seperti pada daerah-daerah lain di Indonesia pada umumnya dengan tipe iklim sabana tropis (Aw) yang memiliki dua musim, musim kemarau dan musim penghujan. Musim kemarau di wilayah Sikka biasanya berlangsung selama 7 hingga 8 bulan (April/Mei–Oktober/November) dengan bulan terkering adalah Agustus. Sementara itu, musim penghujan berlangsung kurang lebih selama 4–5 bulan (November/Desember–Maret/April). Curah hujan di wilayah ini berkisar antara 1.000–1.500 mm per tahun, dengan jumlah hari hujan sebesar 60-120 hari per tahun. Suhu udara di wilayah Sikka berkisar antara 20 °C-33 °C. Tingkat kemebapan kelembaban nisbi 64%-86%. Kecepatan angin rata-rata 12–20 knots.
 ## Pemerintahan
 ## Daftar Bupati
 ## Dewan Perwakilan

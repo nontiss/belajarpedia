@@ -1,18 +1,18 @@
 ---
 title: BlazBlue Alter Memory
 category: Ensiklopedia
-summary: BlazBlue Alter Memory adalah seri anime 2013 yang ditayangkan di Jepang pada 8 Oktober 2013. Hal ini didasarkan pada video game BlazBlue: Calamity Trigger dan BlazBlue: Continuum Shift .
+summary: BlazBlue Alter Memory adalah seri anime 2013 yang ditayangkan di Jepang pada 8 Oktober 2013. Hal ini didasarkan pada video game BlazBlue: Calamity Trigger dan BlazBlue: Continuum Shift.
 tags: blazblue, alter, memory
 ---
 
-BlazBlue Alter Memory adalah seri anime 2013 yang ditayangkan di Jepang pada 8 Oktober 2013. Hal ini didasarkan pada video game BlazBlue: Calamity Trigger dan BlazBlue: Continuum Shift . Funimation telah memperoleh hak streaming yang untuk anime dan saat stream seri di situs web mereka.
+BlazBlue Alter Memory adalah seri anime 2013 yang ditayangkan di Jepang pada 8 Oktober 2013. Hal ini didasarkan pada video game BlazBlue: Calamity Trigger dan BlazBlue: Continuum Shift. Funimation telah memperoleh hak streaming yang untuk anime dan saat stream seri di situs web mereka.
 ## Plot
 Pada tahun 2199, Di mana banyak pertempuran yang saling terjadi. jalan lama yang akan berakhir akan digantikan dengan awal tahun yang baru. Di tengah perayaan, banyak kabar angin tentang seorang Ragna sang penumpas darah, dia pemberontak kelas S yang paling berbahaya di kota Kagutsuchi yang ke 13. Tujuan dari Ragna adalah menghancurkan sistem yang telah mengendalikan dunia, dan membuat para petarung lainnya berkumpul di Kagutsuchi.
 ## Karakter
 Ragna the Bloodedge adalah seorang penjahat yang diinginkan dengan karunia yang luar biasa besar di kepalanya (baik dalam triliunan) karena berusaha untuk menghancurkan Novus Orbis Librarium, dan Jin dan kakak Saya. Lengan kanannya adalah palsu dan berisi kuat "Azure Grimoire", atau "BlazBlue". Dia adalah protagonis dari seri BlazBlue.
 Jin Kisaragi adalah mantan Mayor dan 4 Thaumaturgist Squadron Komandan Novus Orbis Librarium, dan Ragna dan saudara Saya. Dia memiliki Nox Nyctores dan pedang "Mucro Algesco: Yukianesa".
 Noel Vermillion adalah mantan letnan dari Novus Orbis Librarium yang ditugaskan untuk mengembalikan AWOL Jin Kisaragi ke posnya. Pada kenyataannya, dia Unit Murakumo dikenal sebagai Mu-12. Dia memiliki Nox Nyctores dan revolver "Arcus Diabolus: Bolverk".
-Rachel Alucard adalah kepala klan vampir Alucard. Dia adalah pemilik "Tsukuyomi Unit" saat ini .
+Rachel Alucard adalah kepala klan vampir Alucard. Dia adalah pemilik "Tsukuyomi Unit" saat ini.
 Nago adalah Rachel hitam transmogrifying kucing yang berbicara dan bertindak seperti snobbishly seperti dirinya. Dia sering terlihat dalam bentuk payung tapi dia juga bisa berubah menjadi dan digunakan sebagai salah satu Lobelia (bat tombak) meriam atau kursi yang nyaman.
 Gii adalah kelelawar merah gemuk Rachel akrab. Ia sering dibebani oleh perintah Rachel selama minum teh, atau dia cocok di mana dia memiliki kecenderungan baik menggunakan dia sebagai sandaran kaki atau mencubit pipinya.
 Taokaka adalah seorang prajurit dihormati dari klan Kaka, yang mencoba untuk menangkap Ragna The Bloodedge dan menggunakan karunia untuk mengamankan rumah-lahan baru untuk Kaka.

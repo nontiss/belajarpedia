@@ -1,11 +1,11 @@
 ---
 title: Garrincha
 category: Meninggal usia 49
-summary: Manuel Francisco dos Santos ( ), yang dikenal dengan julukan "Garrincha" ( , "burung kecil"), adalah mantan pemain sepak bola asal Brasil yang berposisi sebagai pemain sayap kanan dan penyerang yang memenangkan Piala Dunia 1958 dan 1962 ber
-tags: meninggal usia 49, pemain sepak bola brasil, orang dengan kecacatan, garrincha
+summary: Manuel Francisco dos Santos, yang dikenal dengan julukan "Garrincha" ("burung kecil"), adalah mantan pemain sepak bola asal Brasil yang berposisi sebagai pemain sayap kanan dan penyerang yang memenangkan Piala Dunia 1958 dan 1962 ber
+tags: pemain sepak bola brasil, orang dengan kecacatan, garrincha
 ---
 
-Manuel Francisco dos Santos ( ), yang dikenal dengan julukan "Garrincha" ( , "burung kecil"), adalah mantan pemain sepak bola asal Brasil yang berposisi sebagai pemain sayap kanan dan penyerang yang memenangkan Piala Dunia 1958 dan 1962 bersama . Ia memainkan sebagian besar karier profesionalnya untuk klub Brasil, Botafogo.
+Manuel Francisco dos Santos, yang dikenal dengan julukan "Garrincha" ("burung kecil"), adalah mantan pemain sepak bola asal Brasil yang berposisi sebagai pemain sayap kanan dan penyerang yang memenangkan Piala Dunia 1958 dan 1962 bersama. Ia memainkan sebagian besar karier profesionalnya untuk klub Brasil, Botafogo.
 Kata Garrincha sendiri berarti wren. Garrincha juga dikenal sebagai Mané (kependekan dari Manuel) oleh teman-temannya. Gabungan nama "Mané Garrincha" adalah umum di antara penggemar sepak bola di Brasil. Karena popularitas besarnya di Brasil, ia juga disebut dengan Alegria do Povo (Sukacita Rakyat) dan Anjo de Pernas Tortas (Malaikat Berkaki Bengkok). Di Estádio do Maracanã ruang ganti bagi tim tuan rumah dikenal sebagai "Garrincha", sementara ruang ganti untuk tamu dikenal sebagai "Pelé".
 ## Awal kehidupan
 Garrincha lahir di Pau Grande, sebuah distrik di Magé, di negara bagian Rio de Janeiro, pada tahun 1933. Ayahnya adalah seorang pecandu alkohol, peminum cachaça berat, masalah yang akan Garrincha warisi. Ia memiliki beberapa cacat lahir: tulang belakangnya cacat, kaki kanannya bengkok ke dalam dan kaki kirinya enam sentimeter lebih pendek dan melengkung ke arah luar, tidak ada yang menghambat kemampuannya untuk bermain sepak bola di level tertinggi.

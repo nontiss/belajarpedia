@@ -2,7 +2,7 @@
 title: Abersychan
 category: Towns in Torfaen
 summary: Abersychan is a town and community north of Pontypool in Torfaen, Wales, and lies within the boundaries of the historic county of Monmouthshire and the preserved county of Gwent.
-tags: towns in torfaen, local government districts created by the local government act 1858, communities in torfaen, abersychan
+tags: local government districts created by the local government act 1858, communities in torfaen, abersychan
 ---
 
 Abersychan is a town and community north of Pontypool in Torfaen, Wales, and lies within the boundaries of the historic county of Monmouthshire and the preserved county of Gwent.
@@ -12,7 +12,7 @@ Abersychan was the birthplace of the politicians Roy Jenkins, Don Touhig and Pau
 ## History
 Like many of the 17th century isolated agricultural hamlets in the forested South Wales Valleys, Abersychan became a thriving industrial centre in the 19th and early 20th centuries, particularly for iron production.
 After the discovery of iron stone locally, the principal ironworks were built by the British Iron Company in 1825, served mainly by the London and North Western Railway's Brynmawr and Blaenavon Railway. The ironwork's main office building and quadrangle were designed by architect Decimus Burton, best known for his design of London Zoo.
-The site of the former ironworks today is a core site of , and a total land area of , includes a number of listed buildings:
+The site of the former ironworks today is a core site of, and a total land area of, includes a number of listed buildings:
 - Abersychan Limestone Railway: built to carry limestone from Cwm Lascarn quarry to the British Ironworks.
 - Air Furnace at British Ironworks
 - British Colliery Pumping Engine House: a Cornish beam pumping engine house built by the British Iron Company. Built of sandstone with a slate roof, and retains several fixtures
@@ -28,7 +28,7 @@ The nearest railway stations to Abersychan are Pontypool & New Inn (3 miles), Ll
 - Abersychan Low Level railway station
 ## Places nearby
 ## Pentwyn
-Pentwyn , Torfaen is a small village located in the district of Abersychan. It contains a post office, several houses and a small play park. The village has a cricket team (Pontnewynydd CC) and is located right next to the old railway line. The cricket club celebrated its 100-year anniversary in 2006 with a successful tour to Cork, Ireland.
+Pentwyn, Torfaen is a small village located in the district of Abersychan. It contains a post office, several houses and a small play park. The village has a cricket team (Pontnewynydd CC) and is located right next to the old railway line. The cricket club celebrated its 100-year anniversary in 2006 with a successful tour to Cork, Ireland.
 ## Victoria Village
 Victoria Village is a small hamlet located in the district of Abersychan. It comprises a small village school and a number of houses. A small group of houses on Incline Road mark the beginning of the village and the village boundary is near Cwmavon. Victoria Primary School is also in this area, housed in large grounds. Many homes are built around the school's boundaries.
 Victoria Village primary school was opened in 1903 and closed by the council in 2018. The last head of the school was Miss Joy Dando.

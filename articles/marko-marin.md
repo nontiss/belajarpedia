@@ -1,11 +1,11 @@
 ---
 title: Marko Marin
 category: Pemain sepak bola Jerman
-summary: Marko Marin (bahasa Serbia: Марко Марин ; ) adalah seorang mantan pemain sepak bola profesional Jerman yang bermain sebagai gelandang. Ia dapat bermain pada posisi gelandang sayap ataupun gelandang serang.
-tags: pemain sepak bola jerman, pemain piala dunia fifa 2010, pemain borussia mönchengladbach, marko, marin
+summary: Marko Marin (bahasa Serbia: Марко Марин) adalah seorang mantan pemain sepak bola profesional Jerman yang bermain sebagai gelandang. Ia dapat bermain pada posisi gelandang sayap ataupun gelandang serang.
+tags: pemain piala dunia fifa 2010, pemain borussia mönchengladbach, marko, marin
 ---
 
-Marko Marin (bahasa Serbia: Марко Марин ; ) adalah seorang mantan pemain sepak bola profesional Jerman yang bermain sebagai gelandang. Ia dapat bermain pada posisi gelandang sayap ataupun gelandang serang. Marin dikenal sebagai pemain yang memiliki akselerasi, kelincahan, kreativitas, dan kemampuan teknik serta menjadi pengumpan gol yang baik. Para penggemarnya dan beberapa media massa menyebut Marin sebagai Messi-nya Jerman karena gaya bermainnya sering dibandingkan dengan legenda Barcelona, Lionel Messi.
+Marko Marin (bahasa Serbia: Марко Марин) adalah seorang mantan pemain sepak bola profesional Jerman yang bermain sebagai gelandang. Ia dapat bermain pada posisi gelandang sayap ataupun gelandang serang. Marin dikenal sebagai pemain yang memiliki akselerasi, kelincahan, kreativitas, dan kemampuan teknik serta menjadi pengumpan gol yang baik. Para penggemarnya dan beberapa media massa menyebut Marin sebagai Messi-nya Jerman karena gaya bermainnya sering dibandingkan dengan legenda Barcelona, Lionel Messi.
 Marin mengawali karier sebagai pemain junior pada sejumlah klub: SG 01 Hoechst, Eintracht Frankfurt, dan Borussia Mönchengladbach. Ia menandatangani kontrak profesional pertamanya dengan Mönchengladbach dan membuat debut sebagai pemain profesional pada bulan Maret 2007. Marin kemudian bergabung dengan Werder Bremen pada bulan Juni 2009. Bersama Bremen, ia mencatatkan 8 gol dari dari 87 kali penampilan di Bundesliga. Pada bulan April 2012, Bremen dan Chelsea mencapai kesepakatan untuk transfer Marin. Ia bergabung dengan Chelsea pada bulan Juli 2012.
 Marin memperkuat tim nasional senior Jerman sejak tahun 2008. Ia termasuk anggota skuad Jerman pada putaran final Piala Dunia FIFA 2010.
 ## Awal kehidupan

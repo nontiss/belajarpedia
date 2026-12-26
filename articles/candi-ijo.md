@@ -1,17 +1,17 @@
 ---
 title: Candi Ijo
 category: Candi Hindu
-summary: Candi Ijo ( ) secara administratif berada di Dusun Groyokan, Desa Sambirejo, Kecamatan Prambanan, Kabupaten Sleman, Daerah Istimewa Yogyakarta.
-tags: candi hindu, candi di yogyakarta, cagar budaya di kabupaten sleman, candi
+summary: Candi Ijo secara administratif berada di Dusun Groyokan, Desa Sambirejo, Kecamatan Prambanan, Kabupaten Sleman, Daerah Istimewa Yogyakarta.
+tags: candi di yogyakarta, cagar budaya di kabupaten sleman, candi
 ---
 
-Candi Ijo ( ) secara administratif berada di Dusun Groyokan, Desa Sambirejo, Kecamatan Prambanan, Kabupaten Sleman, Daerah Istimewa Yogyakarta. Letak astronomis candi ini adalah 07° 47' 01,9" LS, 110° 30' 43,1" BT dan berada pada 357.402 m dari permukaan air laut.
+Candi Ijo secara administratif berada di Dusun Groyokan, Desa Sambirejo, Kecamatan Prambanan, Kabupaten Sleman, Daerah Istimewa Yogyakarta. Letak astronomis candi ini adalah 07° 47' 01,9" LS, 110° 30' 43,1" BT dan berada pada 357.402 m dari permukaan air laut.
 Candi Ijo merupakan kompleks percandian yang berada di atas perbukitan. Situs candi ini berupa lahan berteras-teras yang dikelilingi tebing. Lahan yang menjadi dasar atau keletakan bangunan terdiri atas tanah dan cadas. Tanah tersebut sangat labil, bila musim penghujan sangat becek dan bila musim kemarau tanahnya menjadi bercelah-celah atau pecah.
 Kompleks Candi Ijo terdiri atas 17 struktur bangunan pada 11 teras dengan teras paling atas merupakan kedudukan candi induk. Candi induk mempunyai ukuran 1.843 x 1.845 cm, dan tinggi 1.600 cm. Di dalam candi induk terdapat sebuah bilik dengan Lingga-Yoni di dalamnya yang melambangkan Dewa Siwa yang menyatu dengan Dewi Parwati. Pada dinding luarnya terdapat relung-relung untuk menempatkan arca Agastya, Ganesa, dan Durga.
 Di depan candi induk terdapat tiga buah candi perwara. Ketiga candi perwara ini menghadap ke timur. Candi perwara selatan mempunyai ukuran denah 519 x 517 cm, dengan tinggi 662 cm. Di dalam bilik candi perwara selatan tidak ditemukan apa-apa. Candi perwara tengah mempunyai ukuran denah 630 x 515 cm tinggi 650 cm. Di dalam bilik candi perwara tengah ditemukan nandi dan meja batu (padmasana). Candi perwara utara mempunyai ukuran denah 511 x 511 cm tinggi 630 cm. Pada bilik candi ini tidak ditemukan apa-apa.
 Keempat candi tersebut berada pada satu halaman. Di halaman ini juga ditemukan delapan buah Lingga patok yang berada pada masing-masing arah mata angin. Struktur bangunan lain yang berada di kompleks percandian Ijo, antara lain terdapat pada teras kesembilan, berupa sisa-sisa batur bangunan yang menghadap ke timur. Di teras kedelapan terdapat tiga buah candi dan empat buah batur bangunan.
 Pada teras kelima terdapat satu buah candi dan dua buah batur, sedangkan pada teras keempat dan teras pertama, masing-masing terdapat satu buah candi. Pada teras kedua, ketiga, keenam, ketujuh, dan kesepuluh tidak ditemukan satu pun bangunan.
-Saat ini, Candi Ijo berada di bawah pengelolaan Museum dan Cagar Budaya , Kementerian Kebudayaan Republik Indonesia .
+Saat ini, Candi Ijo berada di bawah pengelolaan Museum dan Cagar Budaya, Kementerian Kebudayaan Republik Indonesia.
 ## Lokasi
 Candi Ijo terletak di Dukuh Groyokan, Desa Sambirejo, Kecamatan Prambanan, Kabupaten Sleman, Yogyakarta. Candi ini berada di lereng barat sebuah bukit yang masih merupakan bagian perbukitan Batur Agung, kira-kira sekitar 4 kilometer arah tenggara Candi Ratu Boko. Di mana pada bagian bawah lereng tersebut terdapat wisata tebing Breksi Jogja yang merupakan bekas pertambangan batu alam. Posisinya berada pada lereng bukit dengan ketinggian rata-rata 425 meter di atas permukaan laut.
 ## Kompleks candi
@@ -25,7 +25,7 @@ Di dalam mulut masing-masing makara terdapat relief burung bayan kecil. Jendela-
 Dalam tubuh candi induk ini terdapat sebuah ruangan. Di tengah dinding bagian dalam sisi utara, timur dan selatan masing-masing terdapat sebuah relung. Setiap relung diapit oleh pahatan pada dinding yang menggambarkan sepasang apsara yang terkesan terbang menuju ke arah relung. Tepat di tengah ruangan terdapat lingga dan yoni yang disangga oleh figur ular sendok. Makhluk yang berasal dari mitos Hindu ini melambangkan penyangga bumi. Penyatuan lingga dan yoni melambangkan kesatuan antara Siwa dan Parwati shaktinya.
 Atap candi bertingkat-tingkat tiga undakan, terbentuk dari susunan segi empat yang makin ke atas makin mengecil. Di setiap sisi terdapat deretan tiga ratna di masing-masing tingkat. Sebuah ratna berukuran lebih besar terdapat di puncak atap. Sepanjang batas antara atap dan dinding tubuh candi dihiasi dengan deretan pahatan dengan pola berselang-seling antara sulur-suluran dan gana (makhluk kerdil). Sepanjang tepi atap dihiasi dengan deretan antefiks dengan bingkai sulur-suluran. Dalam masing-masing bingkai terdapat arca setengah badan yang menggambarkan dewa dalam berbagai posisi tangan.
 ## Aktivitas wisatawan
-Candi Ijo merupakan candi yang berada di atas bukit dengan pemandangan Kota Yogya dan Landasan Pacu Bandara Adisucipto. Karena lokasinya tersebut, banyak wisatawan yang mengunjungi candi ini untuk melihat matahari tenggelam ( sunset ) dari halaman candi.
+Candi Ijo merupakan candi yang berada di atas bukit dengan pemandangan Kota Yogya dan Landasan Pacu Bandara Adisucipto. Karena lokasinya tersebut, banyak wisatawan yang mengunjungi candi ini untuk melihat matahari tenggelam (sunset) dari halaman candi.
 ## Lokasi Candi Ijo
 Candi Ijo memiliki jarak kurang lebih 28 km dari arah timur Yogyakarta. Anda bisa menggunakan rute menuju Candi Prambanan, setelah itu pilih arah selatan, arah menuju Candi Ijo ada di jalan raya yang menghubungkan antara Yogyakarta serta Piyungan. Sesudah menempuh kurang lebih 15 menit, Anda akan menemukan papan nama yang bertuliskan Candi Ijo.
 ## Catatan kaki

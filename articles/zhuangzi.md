@@ -2,13 +2,13 @@
 title: Zhuangzi
 category: Filsuf Tiongkok
 summary: Zhuangzi (369 SM ~ 286 SM), Hanzi:庄子, Pinyin:Zhuāngzǐ, merupakan ahli falsafat terpopuler pada pertengahan Zaman Negara Berperang Tiongkok serta tokoh yang amat penting dalam Taoisme selepas Laozi.
-tags: filsuf tiongkok, kelahiran 369 sm, kematian 286 sm, zhuangzi
+tags: kelahiran 369 sm, kematian 286 sm, zhuangzi
 ---
 
 Zhuangzi (369 SM ~ 286 SM), Hanzi:庄子, Pinyin:Zhuāngzǐ, merupakan ahli falsafat terpopuler pada pertengahan Zaman Negara Berperang Tiongkok serta tokoh yang amat penting dalam Taoisme selepas Laozi. Hasil karya dia yang dinamakan selepas namanya ialah “Zhuangzi” atau “Nanhua Jing (南華真經)” oleh Raja Tang, 唐皇 12.
 ## Riwayat hidup
-Menurut Shiji (史記), nama beriannya ialah Zhou (周) dan nama sopannya ialah Zixiu (子休). Ia adalah keturunan Mong (蒙) (Sekarang: Timor Selatan Prefektur Sangqiu, 商丘县东北 7 ; ada yang katakan Prefektur Anhuimong, 安徽蒙城县 1 ,Songguo, 宋國 (Sekarang:Propinsi Henan,河南省).
-Catatan “Zhuangzi” mengatakan dia pernah mengambil jawatan Chiyuan Shi 9, 漆園吏, dengan itu dia juga diperkenalkan sebagai Ofisial Meng, 蒙吏. Zhuangzi kepunyaan zaman kehidupan sebaya dengan Mencius, tetapi tidak ada catatan yang menunjukkan mereka pernah berjumpa.atau mengadakan diskusi 3 . Huishi10 ,惠施, merupakan rakan yang sering mengadakan diskusi dengannya.
+Menurut Shiji (史記), nama beriannya ialah Zhou (周) dan nama sopannya ialah Zixiu (子休). Ia adalah keturunan Mong (蒙) Sekarang: Timor Selatan Prefektur Sangqiu, 商丘县东北 7; ada yang katakan Prefektur Anhuimong, 安徽蒙城县 1,Songguo, 宋國 (Sekarang:Propinsi Henan,河南省).
+Catatan “Zhuangzi” mengatakan dia pernah mengambil jawatan Chiyuan Shi 9, 漆園吏, dengan itu dia juga diperkenalkan sebagai Ofisial Meng, 蒙吏. Zhuangzi kepunyaan zaman kehidupan sebaya dengan Mencius, tetapi tidak ada catatan yang menunjukkan mereka pernah berjumpa.atau mengadakan diskusi 3. Huishi10,惠施, merupakan rakan yang sering mengadakan diskusi dengannya.
 ## Kitab “Zhuangzi”
 Kitab “Zhuangzi” juga dikenali Nanhua Zhengjing, 南華真經, atau dipendekkan Nanhua Jing, 南華經, adalah kitab yang mengandungi pandangan dan ajaran dia. Kitab ini dibagi pada tiga 5 bagian utama yaitu Bagian Asli, Bagian Luaran serta Bagian Umum; kesemuanya punya 33 judul. Bagian Asli adalah hasil tulisan dia sendiri, Bagian Luaran adalah hasil pengikut yang mencatatkan kisah Zhuangzi dan Bagian Umum adalah hasil pandang pengikut dia.
 ## Bagian Asli

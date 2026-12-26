@@ -2,7 +2,7 @@
 title: Kabupaten Maluku Tenggara
 category: Kabupaten Maluku Tenggara
 summary: Kabupaten Maluku Tenggara adalah sebuah wilayah kabupaten yang terletak di Provinsi Maluku, Indonesia. Ibu kota kabupaten ini berada di Desa Langgur, yang merupakan wilayah dari Kecamatan Kei Kecil.
-tags: kabupaten maluku tenggara, kabupaten di maluku, kabupaten di indonesia, kabupaten, maluku
+tags: kabupaten di maluku, kabupaten di indonesia, kabupaten, maluku
 ---
 
 Kabupaten Maluku Tenggara adalah sebuah wilayah kabupaten yang terletak di Provinsi Maluku, Indonesia. Ibu kota kabupaten ini berada di Desa Langgur, yang merupakan wilayah dari Kecamatan Kei Kecil. Kabupaten Maluku Tenggara dibentuk pada 1952 dengan pusat pemerintahan awalnya di Tual, tetapi dipindahkan ke Desa Langgur, semenjak Tual menjadi kota pada tahun 2007. Wilayah Kabupaten Maluku Tenggara telah dimekarkan sebagian menjadi Kabupaten Kepulauan Aru dan Kota Tual.

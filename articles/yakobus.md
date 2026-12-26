@@ -1,13 +1,13 @@
 ---
 title: Yakobus
 category: Kematian 44
-summary: Santo Yakobus, Anak Zebedeus (wafat tahun 44; , , Yaʿaqov ; ; ; ) adalah salah satu dari keduabelas rasul Yesus.
-tags: kematian 44, orang kudus, rasul yesus, yakobus
+summary: Santo Yakobus, Anak Zebedeus (wafat tahun 44, Yaʿaqov) adalah salah satu dari keduabelas rasul Yesus.
+tags: orang kudus, rasul yesus, yakobus
 ---
 
-Santo Yakobus, Anak Zebedeus (wafat tahun 44; , , Yaʿaqov ; ; ; ) adalah salah satu dari keduabelas rasul Yesus. Ia adalah putra dari Zebedeus dan Salome, juga merupakan saudara dari Yohanes, ia dan saudaranya disebut Boanerges yang berarti anak-anak guruh.
+Santo Yakobus, Anak Zebedeus (wafat tahun 44, Yaʿaqov) adalah salah satu dari keduabelas rasul Yesus. Ia adalah putra dari Zebedeus dan Salome, juga merupakan saudara dari Yohanes, ia dan saudaranya disebut Boanerges yang berarti anak-anak guruh.
 Ia disebut Yakobus Tua atau Yakobus Besar untuk membedakannya dengan rasul lainnya yakni Yakobus anak Alfeus. Yakobus tercatat bersama-sama Petrus dan Yohanes sebagai 3 murid yang paling dekat dengan Yesus Kristus.
-Di awal tahun 44 (sebelum bulan April), Yakobus dieksekusi mati dengan pedang oleh Raja Herodes Agripa I ( ).
+Di awal tahun 44 (sebelum bulan April), Yakobus dieksekusi mati dengan pedang oleh Raja Herodes Agripa I.
 Surat Yakobus dalam Perjanjian Baru bukan ditulis oleh Yakobus bin Zebedeus ini, melainkan menurut tradisi ditulis oleh Yakobus yang Adil, saudara Yesus.
 ## Santo Yakobus dan Hispania
 Walaupun tidak tertulis dalam Kisah Para Rasul dan tidak tertulis dalam tulisan gereja kuno, banyak yang memercayai Yakobus berangkat menuju Hispania dan menyebarkan ajaran Yesus di sana. Ia mengadakan perjalanan menuju Galicia, Spanyol; Guimarães, Portugal; dan Rates (kini Póvoa de Varzim), Portugal. Di Rates, ia mentahbiskan Santo Petrus dari Rates sebagai uskup pertama di Semenanjung Iberia.

@@ -2,7 +2,7 @@
 title: Yusuf dari Nazaret
 category: Kelahiran abad ke-1 SM
 summary: Yusuf atau Yosef adalah tokoh Alkitab suami dari Maria, ibu Yesus. karena memang keturunan dari Daud. Dia bekerja sebagai tukang kayu.
-tags: kelahiran abad ke-1 sm, kematian abad ke-1, orang kudus, yusuf, nazaret
+tags: kematian abad ke-1, orang kudus, yusuf, nazaret
 ---
 
 Yusuf atau Yosef adalah tokoh Alkitab suami dari Maria, ibu Yesus. karena memang keturunan dari Daud. Dia bekerja sebagai tukang kayu.

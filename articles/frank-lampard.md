@@ -2,7 +2,7 @@
 title: Frank Lampard
 category: Pemain sepak bola Inggris
 summary: Frank James Lampard OBE (lahir 20 Juni 1978) adalah seorang pelatih dan mantan pemain sepak bola profesional Inggris yang kini menjadi manajer klub EFL Championship Coventry City.
-tags: pemain sepak bola inggris, pelatih sepak bola inggris, pemain west ham united f.c., frank, lampard
+tags: pelatih sepak bola inggris, pemain west ham united f.c., frank, lampard
 ---
 
 Frank James Lampard OBE (lahir 20 Juni 1978) adalah seorang pelatih dan mantan pemain sepak bola profesional Inggris yang kini menjadi manajer klub EFL Championship Coventry City. Ia dikenal luas sebagai salah satu gelandang terhebat sepanjang masa dan salah satu pemain terhebat Chelsea dan Liga Utama Inggris.

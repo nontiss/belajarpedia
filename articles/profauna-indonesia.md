@@ -2,7 +2,7 @@
 title: Profauna Indonesia
 category: Aktivis
 summary: Protection of Forest & Fauna (PROFAUNA) adalah lembaga independen nirlaba berjaringan internasional yang bergerak dibidang perlindungan hutan dan satwa liar. Kegiatan PROFAUNA bersifat non politis dan non kekerasan.
-tags: aktivis, gerakan pembebasan satwa, organisasi lingkungan, profauna, indonesia
+tags: gerakan pembebasan satwa, organisasi lingkungan, profauna, indonesia
 ---
 
 Protection of Forest & Fauna (PROFAUNA) adalah lembaga independen nirlaba berjaringan internasional yang bergerak dibidang perlindungan hutan dan satwa liar. Kegiatan PROFAUNA bersifat non politis dan non kekerasan. PROFAUNA pada awalnya didirikan pada tahun 1994 di kota Malang, Jawa Timur Indonesia, dengan nama Konservasi Satwa Bagi Kehidupan yang kemudian berkembang di seluruh Indonesia dan luar negeri. Bidang kegiatan utama PROFAUNA adalah kampanye, pendidikan, investigasi, advokasi dan pendampingan masyarakat

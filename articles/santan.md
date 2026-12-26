@@ -2,7 +2,7 @@
 title: Santan
 category: Hidangan Belize
 summary: Santan adalah cairan berwarna putih susu yang berasal dari parutan daging kelapa tua yang dibasahi sebelum akhirnya diperas dan disaring.
-tags: hidangan belize, santan, bahan makanan
+tags: santan, bahan makanan
 ---
 
 Santan adalah cairan berwarna putih susu yang berasal dari parutan daging kelapa tua yang dibasahi sebelum akhirnya diperas dan disaring. Wujudnya yang tidak tembus cahaya dan rasanya yang kaya disebabkan oleh kandungan minyak, terutama lemak jenuh. Santan kelapa adalah bahan makanan yang umum digunakan di berbagai wilayah, termasuk Asia Tenggara, Asia Selatan, Oseania, Karibia, Amerika Tengah dan Amerika Selatan bagian utara.
@@ -10,7 +10,7 @@ Santan memiliki rasa lemak yang dapat digunakan sebagai penyedap rasa untuk memb
 ## Definisi
 Perbedaan santan kelapa berbeda dengan air kelapa dapat dilihat dari tingkat kekentalannya dan tampilannya yang menyerupai susu. Tidak seperti air kelapa, yang merupakan air yang dijumpai langsung di dalam buah kelapa, santan kelapa adalah hasil dari pemerasan daging kelapa yang telah diparut.
 ## Penyiapan
-Santan kelapa secara tradisional dibuat dengan memarut daging dalam berwarna putih dari kelapa tua, kemudian dengan mencampurkan parutan daging kelapa dengan sedikit air untuk melarutkan lemak yang ada dalam parutan kelapa. Puerto Rico juga terkenal dengan minuman tropisnya yang mengandung kelapa, seperti piña colada dan coquito , yang biasanya mengandung santan kelapa atau krim kelapa.
+Santan kelapa secara tradisional dibuat dengan memarut daging dalam berwarna putih dari kelapa tua, kemudian dengan mencampurkan parutan daging kelapa dengan sedikit air untuk melarutkan lemak yang ada dalam parutan kelapa. Puerto Rico juga terkenal dengan minuman tropisnya yang mengandung kelapa, seperti piña colada dan coquito, yang biasanya mengandung santan kelapa atau krim kelapa.
 ## Gizi
 Di dalam porsi 100 mili-liter (g), santan kelapa mengandung 230 kilokalori dan 68% air, 24% lemak keseluruhan, 6% karbohidrat, dan 2% protein (lihatlah tabel). Komposisi lemak terdiri dari 21 gram lemak jenuh, setengahnya adalah asam laurat.
 Santan kelapa adalah sumber yang kaya (20% atau lebih dari Asupan Referensi Diet harian (disingkat DV)) akan mangan (44% DV) dan sumber yang cukup (10-19% DV) akan fosfor, zat besi, dan magnesium; tanpa zat gizi lain dengan kadar berarti (lihatlah tabel).

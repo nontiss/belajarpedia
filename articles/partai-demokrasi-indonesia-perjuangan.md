@@ -1,11 +1,11 @@
 ---
 title: Partai Demokrasi Indonesia Perjuangan
 category: Partai Demokrasi Indonesia Perjuangan
-summary: Partai Demokrasi Indonesia Perjuangan ( PDI-P ) adalah sebuah partai politik di Indonesia berposisi kiri-tengah. Sejak tahun 2014, partai ini telah menjadi partai penguasa dan terbesar di Dewan Perwakilan Rakyat (DPR) dengan 110 kursi.
-tags: partai demokrasi indonesia perjuangan, aliansi progresif, partai demokrat sosial, partai, demokrasi
+summary: Partai Demokrasi Indonesia Perjuangan (PDI-P) adalah sebuah partai politik di Indonesia berposisi kiri-tengah. Sejak tahun 2014, partai ini telah menjadi partai penguasa dan terbesar di Dewan Perwakilan Rakyat (DPR) dengan 110 kursi.
+tags: aliansi progresif, partai demokrat sosial, partai, demokrasi
 ---
 
-Partai Demokrasi Indonesia Perjuangan ( PDI-P ) adalah sebuah partai politik di Indonesia berposisi kiri-tengah. Sejak tahun 2014, partai ini telah menjadi partai penguasa dan terbesar di Dewan Perwakilan Rakyat (DPR) dengan 110 kursi. Partai ini dipimpin oleh Megawati Soekarnoputri, yang pernah menjabat sebagai Presiden Indonesia dari tahun 2001 hingga 2004. Partai ini juga pernah menjadi bagian dari mantan Presiden Indonesia ke-7 Joko Widodo (Jokowi).
+Partai Demokrasi Indonesia Perjuangan (PDI-P) adalah sebuah partai politik di Indonesia berposisi kiri-tengah. Sejak tahun 2014, partai ini telah menjadi partai penguasa dan terbesar di Dewan Perwakilan Rakyat (DPR) dengan 110 kursi. Partai ini dipimpin oleh Megawati Soekarnoputri, yang pernah menjabat sebagai Presiden Indonesia dari tahun 2001 hingga 2004. Partai ini juga pernah menjadi bagian dari mantan Presiden Indonesia ke-7 Joko Widodo (Jokowi).
 Asal-usul PDI-P dapat ditelusuri kembali ke masa-masa ketika Megawati dipaksa keluar dari kepemimpinan Partai Demokrasi Indonesia (PDI) oleh pemerintah Orde Baru di bawah kepemimpinan Soeharto pada tahun 1996. Setelah pengunduran diri Soeharto dan pencabutan pembatasan terhadap partai politik, Megawati mendirikan partai ini. PDI-P memenangkan mayoritas suara dalam pemilihan legislatif 1999, dan Megawati menjadi presiden pada bulan Juli 2001, menggantikan Abdurrahman Wahid. Setelah masa jabatannya berakhir, PDI-P menjadi oposisi pada masa pemerintahan Susilo Bambang Yudhoyono. PDI-P kembali berkuasa setelah pemilihan legislatif 2014.
 PDI-P adalah anggota dari Dewan Liberal dan Demokrat Asia dan Aliansi Progresif.
 ## Sejarah

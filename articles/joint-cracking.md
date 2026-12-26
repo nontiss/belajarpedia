@@ -2,14 +2,14 @@
 title: Joint cracking
 category: Articles containing video clips
 summary: Joint cracking is the manipulation of joints to produce a sharp popping sound and a related, subjective sensation. It is sometimes performed by physical therapists, chiropractors, and osteopaths, in pursuit of a variety of outcomes.
-tags: articles containing video clips, habits, joints, joint, cracking
+tags: habits, joints, joint, cracking
 ---
 
 Joint cracking is the manipulation of joints to produce a sharp popping sound and a related, subjective sensation. It is sometimes performed by physical therapists, chiropractors, and osteopaths, in pursuit of a variety of outcomes.
 The cracking mechanism involves nitrogen gas that is dissolved in synovial fluid. When the pressure inside the joint cavity is quickly reduced due to mechanical expansion, nitrogen gas is released from the solution, leading to the formation of cavitation bubbles. When these nitrogen bubbles collapse, they create a cracking noise. It takes about 20 minutes for the nitrogen to fully dissolve back into the synovial fluid, which allows the joint to produce another set of cavitation bubbles and generate the cracking sound again.
 Voluntary joint cracking is sometimes viewed as a type of "tic" and has been linked to the spectrum of obsessive-compulsive disorder. Two relevant studies highlight this connection:
-- Abouhendy and Jawad (2013) discuss compulsive joint clicking and its relation to the obsessive-compulsive spectrum in their case report published in The Primary Care Companion for CNS Disorders .
-- Johnson, Linse, and Novoa (2022) address diagnostic, ethical, and legal considerations in treating individuals with compulsive neck cracking in their article published in Cureus .
+- Abouhendy and Jawad (2013) discuss compulsive joint clicking and its relation to the obsessive-compulsive spectrum in their case report published in The Primary Care Companion for CNS Disorders.
+- Johnson, Linse, and Novoa (2022) address diagnostic, ethical, and legal considerations in treating individuals with compulsive neck cracking in their article published in Cureus.
 These studies provide insights into the complexities of this behavior and its implications for treatment.
 ## Causes
 For many decades, the physical mechanism underlying the cracking sound produced by bending, twisting, or compressing joints remained uncertain. Suggested causes included:

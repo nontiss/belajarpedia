@@ -2,7 +2,7 @@
 title: Buddhisme di Asia Tenggara
 category: Buddhisme di Asia Tenggara
 summary: Agama Buddha di Asia Tenggara pertama kali berkembang di wilayah timur anak benua India, khususnya Myanmar pada abad ke-2 Sebelum Masehi.
-tags: buddhisme di asia tenggara, buddhisme, tenggara
+tags: buddhisme, tenggara
 ---
 
 Agama Buddha di Asia Tenggara pertama kali berkembang di wilayah timur anak benua India, khususnya Myanmar pada abad ke-2 Sebelum Masehi. Penyebaran agama Buddha di Asia Tenggara diawali oleh suku Mon yang terpengaruh dengan budaya India sehingga menerima agama Buddha sebagai kepercayaan mereka. Agama Buddha di Asia Tenggara menyebar sebelum perpecahan antara aliran Mahayana dan Hinayana terjadi pada masa pemerintahan Asoka di India. Candi-candi Buddha paling awal di Asia Tenggara dibangun dengan wilayah Kerajaan Mon di Myanmar Tengah sebagai pusat pembangunan. Penanggalan candi antara abad ke-1 hingga abad ke-5 Masehi. Aliran Theravada berkembang di Asia Tenggara bagian utara selama abad ke-5 Masehi, tetapi digantikan secara bertahap oleh aliran Mahayana sejak abad ke-6 Masehi.

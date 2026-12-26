@@ -1,12 +1,12 @@
 ---
 title: Sastra Mistikal Nusantara/Serat Pepali
 category: Buku pelajaran
-summary: Karya ini ditulis oleh Ki Ageng Selo , seorang mistikus Jawa yang hidup antara abad 15, di zaman Kerajaan Demak.
+summary: Karya ini ditulis oleh Ki Ageng Selo, seorang mistikus Jawa yang hidup antara abad 15, di zaman Kerajaan Demak.
 tags: sastra mistikal nusantara, sastra, mistikal, nusantara
 ---
 
 ## Serat Pepali karya Ki Ageng Selo
-Karya ini ditulis oleh Ki Ageng Selo , seorang mistikus Jawa yang hidup antara abad 15, di zaman Kerajaan Demak. Ia adalah cucu Raden Lembu Peteng atau Raden Bondan Gejawan, putra Prabu Brawijaya (Raja Majapahit yang terakhir) dari istrinya yang termuda. Cicitnya, Sutawijaya, menjadi raja pertama Kerajaan Mataram Kedua (R.M. Soetardi 1980:8-9). Ia hidup di zaman peralihan budaya, dari Buddha-Hindu ke Islam, karenanya karyanya mencerminkan sintesa unsur-unsur mistikal Islam dan Hindu.
+Karya ini ditulis oleh Ki Ageng Selo, seorang mistikus Jawa yang hidup antara abad 15, di zaman Kerajaan Demak. Ia adalah cucu Raden Lembu Peteng atau Raden Bondan Gejawan, putra Prabu Brawijaya (Raja Majapahit yang terakhir) dari istrinya yang termuda. Cicitnya, Sutawijaya, menjadi raja pertama Kerajaan Mataram Kedua (R.M. Soetardi 1980:8-9). Ia hidup di zaman peralihan budaya, dari Buddha-Hindu ke Islam, karenanya karyanya mencerminkan sintesa unsur-unsur mistikal Islam dan Hindu.
 Serat PEPALI
 Sunday, September 2nd, 2007 in Tasawuf
 Jalma luwih medharken mamanis,

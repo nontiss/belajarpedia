@@ -2,11 +2,11 @@
 title: Migrasi Wabah Hitam
 category: Wabah Hitam
 summary: Wabah Hitam adalah salah satu pandemi paling menghancurkan dalam sejarah manusia, yang mengakibatkan kematian sekitar 75 hingga 200 juta orang di Eurasia, dan memuncak di Eurasia dari tahun 1321 hingga 1353.
-tags: wabah hitam, migrasi, wabah, hitam
+tags: migrasi, wabah, hitam
 ---
 
 Wabah Hitam adalah salah satu pandemi paling menghancurkan dalam sejarah manusia, yang mengakibatkan kematian sekitar 75 hingga 200 juta orang di Eurasia, dan memuncak di Eurasia dari tahun 1321 hingga 1353. Migrasinya mengikuti rute perdagangan laut dan darat di dunia abad pertengahan. Migrasi ini telah dipelajari selama berabad-abad sebagai contoh bagaimana penyebaran penyakit menular dipengaruhi oleh masyarakat dan ekonomi manusia.
-Wabah ini disebabkan oleh bakteri Yersinia pestis , yang banyak terdapat pada tikus di kawasan Asia Tengah. Morelli et al. (2010) meneliti bahwa bakteri tersebut berasal dari Cina lalu menyebar ke Asia Tengah, dan menuju Eropa.
+Wabah ini disebabkan oleh bakteri Yersinia pestis, yang banyak terdapat pada tikus di kawasan Asia Tengah. Morelli et al. (2010) meneliti bahwa bakteri tersebut berasal dari Cina lalu menyebar ke Asia Tengah, dan menuju Eropa.
 Wabah ini dari daerah Asia Tengah, dibawa menuju ke arah timur dan barat dengan melalui Jalur Sutra. Para pembawanya adalah pedagang yang memanfaatkan izin bebas untuk melintas di daerah Mongol (Pax Mongolica), dan tentara Mongol yang sedang menginvasi Eropa Timur. Wabah ini pertama kali tiba di Eropa pada tahun 1347 di kota Caffa di Krimea. Wabah ini tercatat karena pada saat itu, kota Caffa sedang berada dalam pengepungan oleh tentara Mongol yang sedang menderita karena wabah tersebut. Para tentara Mongol, mulai melemparkan mayat prajurit mereka yang mati karena wabah, kedalam benteng kota Caffa. Setelah para penghuni kota tersebut terinfeksi, para pedagang Genoa yang berada di dalam kota pun mengungsi dan membawa wabah tersebut menuju Sisilia dan Eropa Selatan.
 Sementara itu, di Cina, penyerangan yang dilakukan oleh Mongol, kelaparan, dan cuaca, dan penyebaran wabah, membuat keadaan masyarakat menjadi sangat mengkhawatirkan. Populasi berkurang dari 120 juta orang menjadi 60 juta. dalam waktu singkat.
 ## Wabah di Asia

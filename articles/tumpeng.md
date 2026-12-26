@@ -1,11 +1,11 @@
 ---
 title: Tumpeng
 category: Hidangan Indonesia
-summary: Tumpeng atau nasi tumpeng ( ) adalah hidangan yang disajikan pada upacara adat masyarakat Suku Jawa yang penyajian nasinya dibentuk kerucut dan ditata bersama dengan lauk-pauknya.
-tags: hidangan indonesia, nasi, budaya jawa, tumpeng
+summary: Tumpeng atau nasi tumpeng adalah hidangan yang disajikan pada upacara adat masyarakat Suku Jawa yang penyajian nasinya dibentuk kerucut dan ditata bersama dengan lauk-pauknya.
+tags: nasi, budaya jawa, tumpeng
 ---
 
-Tumpeng atau nasi tumpeng ( ) adalah hidangan yang disajikan pada upacara adat masyarakat Suku Jawa yang penyajian nasinya dibentuk kerucut dan ditata bersama dengan lauk-pauknya. Olahan nasi yang dipakai umumnya berupa nasi kuning, nasi putih biasa, atau nasi uduk. Cara penyajian nasi ini khas Jawa biasanya dibuat pada saat kenduri atau perayaan suatu kejadian penting, Meskipun demikian, masyarakat Indonesia sudah mengenal kegiatan ini secara umum.
+Tumpeng atau nasi tumpeng adalah hidangan yang disajikan pada upacara adat masyarakat Suku Jawa yang penyajian nasinya dibentuk kerucut dan ditata bersama dengan lauk-pauknya. Olahan nasi yang dipakai umumnya berupa nasi kuning, nasi putih biasa, atau nasi uduk. Cara penyajian nasi ini khas Jawa biasanya dibuat pada saat kenduri atau perayaan suatu kejadian penting, Meskipun demikian, masyarakat Indonesia sudah mengenal kegiatan ini secara umum.
 Tumpeng biasa disajikan di atas tampah (wadah berbentuk bundar tradisional yang terbuat dari anyaman bambu) yang telah dialasi daun pisang. Penyajian nasi tumpeng masih menjadi tradisi dalam berbagai acara upacara maupun selamatan yang dihadiri oleh banyak orang, mulai dari Presiden Republik Indonesia hingga masyarakat umum.
 Acara yang melibatkan nasi tumpeng disebut secara awam sebagai 'tumpengan'. Di Yogyakarta misalnya, berkembang tradisi 'tumpengan' pada malam sebelum tanggal 17 Agustus, Hari Proklamasi Kemerdekaan Indonesia, untuk mendoakan keselamatan negara.
 Kesalahan Saat Membagikan Tumpeng

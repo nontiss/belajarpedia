@@ -1,19 +1,19 @@
 ---
 title: Molaritas
 category: Sifat kimia
-summary: Molaritas (juga disebut konsentrasi molar , konsentrasi jumlah , atau konsentrasi zat ) adalah ukuran konsentrasi dari spesies kimia, khususnya zat terlarut dalam larutan, dalam hal jumlah zat per satuan volume larutan.
-tags: sifat kimia, jumlah zat, kimia analisis, molaritas
+summary: Molaritas (juga disebut konsentrasi molar, konsentrasi jumlah, atau konsentrasi zat) adalah ukuran konsentrasi dari spesies kimia, khususnya zat terlarut dalam larutan, dalam hal jumlah zat per satuan volume larutan.
+tags: jumlah zat, kimia analisis, molaritas
 ---
 
-Molaritas (juga disebut konsentrasi molar , konsentrasi jumlah , atau konsentrasi zat ) adalah ukuran konsentrasi dari spesies kimia, khususnya zat terlarut dalam larutan, dalam hal jumlah zat per satuan volume larutan. Dalam kimia, satuan molaritas yang paling umum digunakan adalah jumlah mol per liter, yang memiliki lambang satuan mol/L atau mol/dm 3 dalam satuan SI. Larutan dengan konsentrasi 1 mol/L dikatakan sebagai 1 molar , biasanya ditulis sebagai 1 M.
+Molaritas (juga disebut konsentrasi molar, konsentrasi jumlah, atau konsentrasi zat) adalah ukuran konsentrasi dari spesies kimia, khususnya zat terlarut dalam larutan, dalam hal jumlah zat per satuan volume larutan. Dalam kimia, satuan molaritas yang paling umum digunakan adalah jumlah mol per liter, yang memiliki lambang satuan mol/L atau mol/dm 3 dalam satuan SI. Larutan dengan konsentrasi 1 mol/L dikatakan sebagai 1 molar, biasanya ditulis sebagai 1 M.
 ## Definisi
-Molaritas atau konsentrasi molar paling sering dinyatakan dalam satuan mol zat terlarut per liter larutan. Untuk penggunaan dalam aplikasi yang lebih luas, ia didefinisikan sebagai jumlah zat terlarut per satuan volume larutan, atau per satuan volume yang tersedia untuk spesies itu, diwakili oleh huruf kecil :
+Molaritas atau konsentrasi molar paling sering dinyatakan dalam satuan mol zat terlarut per liter larutan. Untuk penggunaan dalam aplikasi yang lebih luas, ia didefinisikan sebagai jumlah zat terlarut per satuan volume larutan, atau per satuan volume yang tersedia untuk spesies itu, diwakili oleh huruf kecil:
 Di sini, adalah jumlah zat terlarut dalam mol,
 Kuantitas resiprokal mewakili pengenceran (volume) yang dapat muncul dalam hukum pengenceran Ostwald.
 - Konsentrasi formalitas atau analitis
-Jika sebuah entitas molekul terdisosiasi dalam larutan, maka konsentrasinya mengacu pada rumus kimia asli dalam larutan, dan molaritasnya kadang-kadang disebut konsentrasi formal atau formalitas ( F A ) atau konsentrasi analitis ( c A ). Misalnya, jika larutan natrium karbonat ( ) memiliki konsentrasi formal c ( ) = 1 mol/L, molaritasnya adalah c ( ) = 2 mol/L dan c ( ) = 1 mol/L karena garam tersebut berdisosiasi menjadi ion-ion ini.
+Jika sebuah entitas molekul terdisosiasi dalam larutan, maka konsentrasinya mengacu pada rumus kimia asli dalam larutan, dan molaritasnya kadang-kadang disebut konsentrasi formal atau formalitas (F A) atau konsentrasi analitis (c A). Misalnya, jika larutan natrium karbonat memiliki konsentrasi formal c = 1 mol/L, molaritasnya adalah c = 2 mol/L dan c = 1 mol/L karena garam tersebut berdisosiasi menjadi ion-ion ini.
 ## Satuan
-Dalam Sistem Satuan Internasional (SI), satuan koheren untuk molaritas adalah mol/m 3 . Namun, satuan ini tidak sesuai untuk sebagian besar keperluan laboratorium dan sebagian besar literatur kimia secara tradisional menggunakan mol/dm 3 , yang sama dengan mol/L. Satuan tradisional ini sering disebut molar dan dilambangkan dengan huruf M, misalnya:
+Dalam Sistem Satuan Internasional (SI), satuan koheren untuk molaritas adalah mol/m 3. Namun, satuan ini tidak sesuai untuk sebagian besar keperluan laboratorium dan sebagian besar literatur kimia secara tradisional menggunakan mol/dm 3, yang sama dengan mol/L. Satuan tradisional ini sering disebut molar dan dilambangkan dengan huruf M, misalnya:
 - mol/m 3 = 10 −3 mol/dm 3 = 10 −3 mol/L = 10 −3 M = 1 mM = 1 mmol/L.
 Untuk menghindari kebingungan dengan awalan SI mega, yang memiliki singkatan yang sama, huruf kecil ᴍ atau huruf miring M juga digunakan dalam beberapa jurnal dan buku teks.
 Sub-kelipatan seperti milimolar terdiri dari satuan yang didahului oleh awalan SI:
@@ -23,7 +23,7 @@ Mengubah ke konsentrasi bilangan dengan
 dengan adalah konstanta Avogadro.
 ## Konsentrasi massa
 Mengubah ke konsentrasi massa dengan
-dengan adalah massa molar konstituen .
+dengan adalah massa molar konstituen.
 ## Fraksi mol
 Mengubah ke fraksi mol dengan
 dengan adalah massa molar rata-rata larutan, adalah kepadatan larutan.

@@ -1,11 +1,11 @@
 ---
 title: Kreol Haiti
 category: Kreol berbasis Prancis
-summary: Bahasa Kreol Haiti ( Kreyòl ayisyen ; diucapkan: [kɣejɔl ajisjɛ̃]), sering disebut secara sederhana Kreol atau Kreyòl , merupakan bahasa yang dituturkan di Haiti oleh sekitar delapan juta orang, yang sekitar 80 % dari keseluruhan populasi d
-tags: kreol berbasis prancis, bahasa di haiti, kreol, haiti
+summary: Bahasa Kreol Haiti (Kreyòl ayisyen; diucapkan: [kɣejɔl ajisjɛ̃]), sering disebut secara sederhana Kreol atau Kreyòl, merupakan bahasa yang dituturkan di Haiti oleh sekitar delapan juta orang, yang sekitar 80 % dari keseluruhan populasi d
+tags: bahasa di haiti, kreol, haiti
 ---
 
-Bahasa Kreol Haiti ( Kreyòl ayisyen ; diucapkan: [kɣejɔl ajisjɛ̃]), sering disebut secara sederhana Kreol atau Kreyòl , merupakan bahasa yang dituturkan di Haiti oleh sekitar delapan juta orang, yang sekitar 80 % dari keseluruhan populasi dari sekitar sepuluh juta, dan melalui emigrasi, dengan sekitar satu juta penutur bertempat tinggal di Bahama, Kuba, Kanada, Kepulauan Cayman, Republik Dominika, Guyana Prancis, Martinik, Guadeloupe, Belize, Puerto Riko, dan Amerika Serikat. Bahasa ini menjadi terkemuka karena menjadi Bahasa Kreol yang paling banyak diucapkan di dunia.
+Bahasa Kreol Haiti (Kreyòl ayisyen; diucapkan: [kɣejɔl ajisjɛ̃]), sering disebut secara sederhana Kreol atau Kreyòl, merupakan bahasa yang dituturkan di Haiti oleh sekitar delapan juta orang, yang sekitar 80 % dari keseluruhan populasi dari sekitar sepuluh juta, dan melalui emigrasi, dengan sekitar satu juta penutur bertempat tinggal di Bahama, Kuba, Kanada, Kepulauan Cayman, Republik Dominika, Guyana Prancis, Martinik, Guadeloupe, Belize, Puerto Riko, dan Amerika Serikat. Bahasa ini menjadi terkemuka karena menjadi Bahasa Kreol yang paling banyak diucapkan di dunia.
 Bahasa Kreol Haiti merupakan satu dari dua bahasa resmi di Haiti, bersama dengan bahasa Prancis. Bahasa ini merupakan Bahasa Kreol yang sebagaian besar didasarkan pada bahasa Prancis pada abad ke-18 dengan berbagai pengaruh lainnya yang beragam, terutama bahasa – bahasa Afrika (termasuk sejumlah Bahasa Arab), juga Bahasa Spanyol dan Bahasa Taíno dan tak ketinggalan Bahasa Inggris.
 Atas upaya Félix Morisseau-Leroy, sejak tahun 1961, bahasa Kreol Haiti telah diakui sebagai sebuah bahasa resmi, bersama dengan bahasa Prancis, yang telah menjadi bahasa sastra tunggal negara tersebut, sejak kemerdekannya pada tahun 1904. Status resmi dipertahankan di bawah Konstitusi 1987 negara tersebut. Penggunaan Kreol dalam sastra dahulunya sangat sedikit, tetapi seiring waktu, penggunannya terus meningkat sedikit demi sedikit. Morisseau adalah salah satu penulis pertama dan paling berpengaruh untuk menulis dalam bahasa Kreol Haiti. Sejak 1980-an, banyak pendidik, penulis, dan aktivis telah menulis sastra dalam bahasa Kreol. Kini, banyak surat kabar, radio, dan program televisi yang diproduksi dalam bahasa Kreol.
 ## Penggunaan di luar Haiti

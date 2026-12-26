@@ -2,7 +2,7 @@
 title: Catharina Leimena
 category: Penyanyi Indonesia
 summary: Catharina Leimena (lahir di Bandung, 12 September 1936) adalah seniman opera yang juga dikenal penyanyi bersuara mezzo-soprano terkemuka Indonesia.
-tags: penyanyi indonesia, tokoh dari bandung, alumni universitas indonesia, catharina, leimena
+tags: tokoh dari bandung, alumni universitas indonesia, catharina, leimena
 ---
 
 Catharina Leimena (lahir di Bandung, 12 September 1936) adalah seniman opera yang juga dikenal penyanyi bersuara mezzo-soprano terkemuka Indonesia. Sebagai akademikus dan pelatih vokal, Catharina telah menghasilkan menghasilkan banyak penyanyi handal.
@@ -10,7 +10,7 @@ Catharina Leimena (lahir di Bandung, 12 September 1936) adalah seniman opera yan
 Catharina dilahirkan sebagai salah satu dari 8 orang anak dari keluarga Rd. Tjitjih Wijarsih Prawiradilaga dan Dr. Johannes Leimena, salah seorang menteri pada masa pemerintahan Presiden Soekarno.
 ## Pendidikan
 Sejak duduk di bangku Sekolah Dasar, bakat menyanyi Catharina telah terlihat. Di SMP, ia sering ditampilkan sebagai solis pada pergelaran paduan suara. Bakat ini terus dikembangkannya dengan bergabung di berbagai paduan suara, hingga akhirnya ia mendapatkan kesempatan belajar vokal pada seorang guru Jerman, Madame Botterweg Schmieden. Ketika ia duduk di Fakultas Ekonomi, Universitas Indonesia, Catharina berulang kali merebut gelar juara seriosa. Ia pernah menjadi juara pertama untuk kategori Seriosa Barat dalam Pekan Kesenian Mahasiswa di Yogyakarta. Melihat bakatnya itu, pemerintah Italia memberikan kepadanya beasiswa untuk memperdalam seni vokal dan opera di negara itu.
-Selama satu tahun Catharina belajar di bawah bimbingan Profesor Anzelotti Zurlo, dosen di Accademia di Santa Cecilia. Selepas itu, ia melanjutkan studinya di Conservatorio di musica “Giuseppe Verdi” , Milan, Italia untuk seni vokal dan opera dengan bimbingan Profesor Carla Castelanni. Catharina pun mendapatkan berbagai kesempatan untuk tampil dalam pertunjukan-pertunjukan kelas dunia.
+Selama satu tahun Catharina belajar di bawah bimbingan Profesor Anzelotti Zurlo, dosen di Accademia di Santa Cecilia. Selepas itu, ia melanjutkan studinya di Conservatorio di musica “Giuseppe Verdi”, Milan, Italia untuk seni vokal dan opera dengan bimbingan Profesor Carla Castelanni. Catharina pun mendapatkan berbagai kesempatan untuk tampil dalam pertunjukan-pertunjukan kelas dunia.
 Pada 1965, Catharina lulus dan meraih Diploma per il Canto Artistico dan berhak ikut dalam pergelaran karya-karya Claudio Monteverdi dengan dirigen muda Riccardo Mutti di hadapan Paus Paulus VI di Vatikan dan Teater Lugano, Swiss.
 ## Aktivitas
 Sekembalinya ke Indonesia, Catharina aktif membagikan ilmunya, terutama dalam seni opera yang masih langka di Indonesia. Catharina mengajar vokal di Institut Kesenian Jakarta dan Yayasan Pendidikan Musik, keduanya terletak di Jakarta. Ia juga membentuk sanggar Opera "Susvara" dan banyak menggelar resital di seluruh Indonesia.

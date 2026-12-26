@@ -1,11 +1,11 @@
 ---
 title: Keamiran Ajman
 category: Keamiran di Uni Emirat Arab
-summary: Keamiran Ajman ( ; ) (bahasa Arab Teluk: إمارة عيمان emāratʿymān) adalah salah satu dari tujuh emirat di Uni Emirat Arab. Negara ini bergabung dengan federasi Uni Emirat Arab pada tanggal 2 Desember 1971.
-tags: keamiran di uni emirat arab, teluk persia, keamiran, ajman
+summary: Keamiran Ajman (bahasa Arab Teluk: إمارة عيمان emāratʿymān) adalah salah satu dari tujuh emirat di Uni Emirat Arab. Negara ini bergabung dengan federasi Uni Emirat Arab pada tanggal 2 Desember 1971.
+tags: teluk persia, keamiran, ajman
 ---
 
-Keamiran Ajman ( ; ) (bahasa Arab Teluk: إمارة عيمان emāratʿymān) adalah salah satu dari tujuh emirat di Uni Emirat Arab. Negara ini bergabung dengan federasi Uni Emirat Arab pada tanggal 2 Desember 1971. Luas wilayahnya adalah 259 kilometer persegi (100 mil persegi), yang menjadikannya emirat terkecil dalam hal luas wilayah, sedangkan jumlah penduduknya sekitar 504.846 jiwa pada tahun 2017 menurut Pusat Statistik dan Daya Saing Federal menjadikannya emirat terpadat keempat di negara ini. Namanya diambil dari kota Ajman, yang merupakan pusat pemerintahannya. Daratan utama emirat ini adalah semi-enklave, dikelilingi di utara, timur, dan selatan oleh Keamiran Sharjah.
+Keamiran Ajman (bahasa Arab Teluk: إمارة عيمان emāratʿymān) adalah salah satu dari tujuh emirat di Uni Emirat Arab. Negara ini bergabung dengan federasi Uni Emirat Arab pada tanggal 2 Desember 1971. Luas wilayahnya adalah 259 kilometer persegi (100 mil persegi), yang menjadikannya emirat terkecil dalam hal luas wilayah, sedangkan jumlah penduduknya sekitar 504.846 jiwa pada tahun 2017 menurut Pusat Statistik dan Daya Saing Federal menjadikannya emirat terpadat keempat di negara ini. Namanya diambil dari kota Ajman, yang merupakan pusat pemerintahannya. Daratan utama emirat ini adalah semi-enklave, dikelilingi di utara, timur, dan selatan oleh Keamiran Sharjah.
 Terletak di pesisir Teluk Persia, Ajman juga mengendalikan dua eksklave pedalaman kecil: Manama dan Masfut, yang keduanya bertumpu pada sektor pertanian. Sekitar 95% dari populasi emirat tersebut tinggal di kota Ajman, yang merupakan bagian dari wilayah metropolitan Dubai-Sharjah-Ajman. Ajman diperintah oleh Sheikh Humaid bin Rashid Al-Nuaimi III dari suku Na'im. Putra Mahkota emirat tersebut adalah Sheikh Ammar bin Humaid Al-Nuaimi.
 ## Geografi
 Emirat Ajman meliputi luas 260 kilometer persegi (100 mil persegi). 95% penduduknya tinggal di kota Ajman.

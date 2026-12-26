@@ -1,11 +1,11 @@
 ---
 title: Yuan Shao
 category: Tokoh Zaman Tiga Negara
-summary: Yuan Shao , (Hanzi:袁绍) nama kehormatan Benchu (袁本初),(154 – 202) adalah salah seorang paduka dan panglima perang utama yang menguasai daerah utara Tiongkok pada Zaman Tiga Negara.
-tags: tokoh zaman tiga negara, tokoh dinasti han, tokoh militer tiongkok
+summary: Yuan Shao, (Hanzi:袁绍) nama kehormatan Benchu (袁本初),(154 – 202) adalah salah seorang paduka dan panglima perang utama yang menguasai daerah utara Tiongkok pada Zaman Tiga Negara.
+tags: tokoh dinasti han, tokoh militer tiongkok
 ---
 
-Yuan Shao , (Hanzi:袁绍) nama kehormatan Benchu (袁本初),(154 – 202) adalah salah seorang paduka dan panglima perang utama yang menguasai daerah utara Tiongkok pada Zaman Tiga Negara. Ia juga kakak sepupu (sumber lain: saudara seayah) dari Yuan Shu, penguasa daerah sekitar sungai Huai, meski keduanya tidak begitu akur.
+Yuan Shao, (Hanzi:袁绍) nama kehormatan Benchu (袁本初),(154 – 202) adalah salah seorang paduka dan panglima perang utama yang menguasai daerah utara Tiongkok pada Zaman Tiga Negara. Ia juga kakak sepupu (sumber lain: saudara seayah) dari Yuan Shu, penguasa daerah sekitar sungai Huai, meski keduanya tidak begitu akur.
 Sebagai salah satu penguasa terkuat di zamannya, Yuan Shao merintis koalisi panglima perang melawan Dong Zhuo yang menguasai istana dan berkuasa atas kaisar Xian. Pada tahun 200, ia memimpin ekspedisi melawan Cao Cao tetapi kalah telak pada Pertempuran Guandu. Ia meninggal 2 tahun kemudian di kota Ye.
 ## Kisah (Novel)
 Terlahir di keluarga ningrat, Yuan Shao adalah putra dari mantan Menteri Interior Yuan Feng dan keponakan dari Menteri Yuan Wei. Walaupun ia membantu Dong Zhuo dalam membantai sepuluh kasim, Yuan Shao menentang Dong Zhuo yang ingin mengganti Kaisar Shao. Akhirnya ia mendirikan koalisi para paduka untuk melawan Dong Zhuo dan terpilih menjadi panglima utama. Mereka berhasil menguasai Luoyang tetapi gagal menumpas Dong Zhuo.

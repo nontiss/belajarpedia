@@ -2,12 +2,12 @@
 title: Kabupaten Barito Selatan
 category: Kabupaten Barito Selatan
 summary: Kabupaten Barito Selatan adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Tengah, Indonesia. Ibu kotanya adalah Buntok dan memiliki luas wilayah 8.830,00 km2 yang berpenduduk sebanyak 138.535 jiwa pada akhir 2025.
-tags: kabupaten barito selatan, kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, barito
+tags: kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, barito
 ---
 
 Kabupaten Barito Selatan adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Tengah, Indonesia. Ibu kotanya adalah Buntok dan memiliki luas wilayah 8.830,00 km2 yang berpenduduk sebanyak 138.535 jiwa pada akhir 2025. Motto kabupaten ini adalah " Dahani dahanai tuntung tulus " dan "pantang pulang sebelum tumbang".
 ## Sejarah
-Sebagian kecil wilayah Barito Selatan termasuk dalam Kesultanan Banjar (1826-1860), tetapi sebagian besar termasuk Dusun Ilir diserahkan kepada Hindia Belanda, menurut Staatsblad van Nederlandisch Indië tahun 1849, merupakan bagian dari zuid-ooster-afdeeling van Borneo berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie , pada 27 Agustus 1849, No. 8.
+Sebagian kecil wilayah Barito Selatan termasuk dalam Kesultanan Banjar (1826-1860), tetapi sebagian besar termasuk Dusun Ilir diserahkan kepada Hindia Belanda, menurut Staatsblad van Nederlandisch Indië tahun 1849, merupakan bagian dari zuid-ooster-afdeeling van Borneo berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie, pada 27 Agustus 1849, No. 8.
 ## Geografi
 Kabupaten Barito Selatan secara geografis terletak 1°15' - 2°36' LS dan 114°35' - 115°36' BT dengan batas wilayah sebagai berikut:
 ## Batas wilayah

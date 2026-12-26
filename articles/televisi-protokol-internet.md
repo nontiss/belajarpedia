@@ -1,16 +1,16 @@
 ---
 title: Televisi protokol internet
 category: Ensiklopedia
-summary: Televisi protokol Internet ( , disingkat IPTV ) adalah penyiaran konten televisi melalui jaringan protokol Internet. Ini berbeda dengan format penyiaran televisi melalui jaringan terestrial, satelit, atau televisi kabel.
+summary: Televisi protokol Internet (disingkat IPTV) adalah penyiaran konten televisi melalui jaringan protokol Internet. Ini berbeda dengan format penyiaran televisi melalui jaringan terestrial, satelit, atau televisi kabel.
 tags: televisi, protokol, internet
 ---
 
-Televisi protokol Internet ( , disingkat IPTV ) adalah penyiaran konten televisi melalui jaringan protokol Internet. Ini berbeda dengan format penyiaran televisi melalui jaringan terestrial, satelit, atau televisi kabel. Berbeda dengan media yang diunduh, televisi protokol Internet menawarkan kemampuan streaming secara terus-menerus yang dikenal dengan media streaming . Selain itu, teknologi ini merupakan teknologi baru yang berkembang dari bisnis TV berbayar.
+Televisi protokol Internet (disingkat IPTV) adalah penyiaran konten televisi melalui jaringan protokol Internet. Ini berbeda dengan format penyiaran televisi melalui jaringan terestrial, satelit, atau televisi kabel. Berbeda dengan media yang diunduh, televisi protokol Internet menawarkan kemampuan streaming secara terus-menerus yang dikenal dengan media streaming. Selain itu, teknologi ini merupakan teknologi baru yang berkembang dari bisnis TV berbayar.
 Meski demikian, televisi protokol Internet tidak hanya terbatas pada televisi yang disiarkan melalui Internet (televisi Internet). IPTV biasanya dijalankan dalam jaringan telekomunikasi berbasis pelanggan dengan kanal berkecepatan tinggi kepada pengguna melalui kotak dekoder atau peralatan yang dipakai pelanggan. IPTV juga digunakan untuk penyiaran media di lingkungan perusahaan dan jaringan privat.
 Layanan IPTV bisa diklasifikasikan ke dalam siaran langsung dengan atau tanpa interaktivitas, siaran dengan perbedaan waktu tonton dengan waktu mengudara misalnya catch-up TV (menonton ulang siaran yang disiarkan beberapa jam atau beberapa hari lalu), start-over TV (menonton siaran TV dari awal), dan Video on Demand (VOD) yang melibatkan mencari dan melihat daftar yang ada di katalog media.
 ## Pengertian
 Secara historis, banyak definisi IPTV yang berbeda-beda telah muncul, termasuk dasar stream melalui jaringan Protokol Internet, MPEG Transport Stream melalui jaringan Protokol Internet, dan sejumlah sistem berpemilik.
-Satu definisi resmi yang disetujui oleh International Telecommunication Union, kelompok yang berfokus pada IPTV (ITU-T FG IPTV) adalah :
+Satu definisi resmi yang disetujui oleh International Telecommunication Union, kelompok yang berfokus pada IPTV (ITU-T FG IPTV) adalah:
 Definisi resmi disetujui oleh kelompok Telekomunikasi fokus pada IPTV International Union (ITU-T FG IPTV) adalah sebagai berikut:
 "IPTV didefinisikan sebagai pelayanan multimedia diantaranya televisi / video / audio / teks / grafis / data yang disampaikan melalui jaringan berbasis IP. Sistem ini mampu memberikan tingkat kualitas pelayanan dan pengalaman, keamanan, interaktivitas, dan keandalan yang dibutuhkan."
 Definisi Lain yang resmi dan lebih rinci IPTV datang dari Alians Telecomunication Industry Solution (Atis), IPTV eksplorasi Group pada tahun 2005:

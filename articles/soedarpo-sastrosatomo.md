@@ -1,18 +1,18 @@
 ---
 title: Soedarpo Sastrosatomo
 category: Wirausahawan perkapalan Indonesia
-summary: Soedarpo Sastrosatomo ( ) adalah juru runding, nasionalis, serta pengusaha yang banyak berperan dalam membantu perjuangan diplomasi Indonesia pada masa-masa awal kemerdekaan.
-tags: wirausahawan perkapalan indonesia, wirausahawan perdagangan indonesia, wirausahawan teknologi indonesia, soedarpo, sastrosatomo
+summary: Soedarpo Sastrosatomo adalah juru runding, nasionalis, serta pengusaha yang banyak berperan dalam membantu perjuangan diplomasi Indonesia pada masa-masa awal kemerdekaan.
+tags: wirausahawan perdagangan indonesia, wirausahawan teknologi indonesia, soedarpo, sastrosatomo
 ---
 
-Soedarpo Sastrosatomo ( ) adalah juru runding, nasionalis, serta pengusaha yang banyak berperan dalam membantu perjuangan diplomasi Indonesia pada masa-masa awal kemerdekaan.
+Soedarpo Sastrosatomo adalah juru runding, nasionalis, serta pengusaha yang banyak berperan dalam membantu perjuangan diplomasi Indonesia pada masa-masa awal kemerdekaan.
 Ia terlibat sebagai anggota perunding Indonesia dalam Perundingan Linggarjati, kemudian menjadi anggota perwakilan RI di PBB pada tahun 1948 hingga 1950. Setelah menjadi pegawai negeri beberapa saat, ia keluar untuk melakukan bisnis swasta. Ia mendirikan PT Samudera Indonesia, perusahaan pelayaran besar yang menguasai distribusi barang se-Indonesia. Setelah beberapa kali ekspansi ke berbagai bidang usaha, pada tahun 1986 ia tercatat memimpin 21 perusahaan.
 Ia dikenal sebagai seorang pengusaha Indonesia yang dijuluki sebagai Raja Kapal karena perusahaan pelayarannya menjadi perusahaan garda terdepan di Indonesia. Pada tahun 2006, namanya masuk dalam "Daftar 40 orang terkaya di Indonesia (2006)" dari Majalah Forbes.
 Pada masa tuanya ia dikenal sebagai filantropis serta banyak berhubungan dan membantu aktivis pergerakan, politikus, serta akademisi.
 Soedarpo menikah dengan Minarsih Wiranatakusumah (lebih dikenal dengan nama Mien Sudarpo) dan dikaruniai tiga orang putri, Shanti Lasminingsih Poesposoetjipto, Ratna Djuwita Tunggul Hatma, dan Chandraleika Mulia.
 ## Kehidupan
 ## Masa kecil
-Lahir di Pangkalan Susu, Langkat, Sumatera Utara, ayah Soedarpo bernama Mas Sadeli Sastrosatomo dan ibunya Rd. Ngt. Sarminah asal Klaten, Jawa Tengah. Sadeli Sastrosatomo adalah seorang pegawai Jawatan Garam di kawasan Sumatra Timur. Menjabat sebagai Ambtenaar Opiumregie . Pada saat Soedarpo berusia 9 tahun (1929), sang ayah meninggal dunia. Ibu Sarminah kemudian membawa Soedarpo dan kedelapan anaknya yang lain ke kampung halaman di Desa Ngupit, dekat Klaten, sebuah desa perkebunan tembakau.
+Lahir di Pangkalan Susu, Langkat, Sumatera Utara, ayah Soedarpo bernama Mas Sadeli Sastrosatomo dan ibunya Rd. Ngt. Sarminah asal Klaten, Jawa Tengah. Sadeli Sastrosatomo adalah seorang pegawai Jawatan Garam di kawasan Sumatra Timur. Menjabat sebagai Ambtenaar Opiumregie. Pada saat Soedarpo berusia 9 tahun (1929), sang ayah meninggal dunia. Ibu Sarminah kemudian membawa Soedarpo dan kedelapan anaknya yang lain ke kampung halaman di Desa Ngupit, dekat Klaten, sebuah desa perkebunan tembakau.
 Di Desa Ngupit, Ibu Sarminah membuka warung dibantu oleh anak-anak laki-lakinya, termasuk Soebadio, anak lelaki ketiga (kelak akan dikenal sebagai salah satu pendiri Partai Sosialis Indonesia bersama Sjahrir). Sang ibu walaupun sendiri berhasil memberikan pendidikan yang baik untuk anak-anaknya. Soedarpo mengenyam pendidikan di MULO Yogyakarta, bahkan pada masa sekolah menengah di Algemeene Middlebare School (AMS)-B Yogyakarta, Soedarpo dikenal sebagai atlet wahid, juara lari loncat gawang.
 ## Aktivis mahasiswa dan anak buah Sutan Sjahrir
 Soedarpo muda kemudian melanjutkan pendidikannya ke Ika Daigaku (nama Fakultas Kedokteran Universitas Indonesia pada saat penjajahan Jepang) jurusan kedokteran. Minarsih Wiranatakusumah yang kelak menjadi istri Soedarpo juga berkuliah di universitas ini tetapi di Yakugaku (jurusan farmasi), sayangnya karena revolus pendidikan keduanya tidak selesai. Soedarpo (bersama Soedjatmoko) dikenal sebagai aktivis mahasiswa, terutama di kalangan mahasiswa Asrama Prapatan 10, asrama mahasiswa kedokteran Ika Daigaku. Keduanya mengadakan mogok massal pada bulan Juni 1945 atas aksi pemerintah Jepang yang memerintahkan para mahasiswa untuk digunduli. Aksi mogok massal ini membuat pusing para senior mereka, dari Soekarno, Hatta sampai Ki Hadjar Dewantara yang mengatakan bahwa aksi itu akan merugikan mereka sendiri dan memerintahkan mereka untuk kuliah lagi.

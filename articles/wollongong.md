@@ -2,12 +2,12 @@
 title: Wollongong
 category: Kota di New South Wales
 summary: Wollongong adalah kota terbesar ketiga di negara bagian New South Wales, Australia, setelah Sydney dan Newcastle. Wollongong terletak 80 kilometer sebelah selatan Sydney di sebuah area yang dikenal dengan nama Illawara.
-tags: kota di new south wales, wollongong
+tags: wollongong
 ---
 
 Wollongong adalah kota terbesar ketiga di negara bagian New South Wales, Australia, setelah Sydney dan Newcastle. Wollongong terletak 80 kilometer sebelah selatan Sydney di sebuah area yang dikenal dengan nama Illawara. Wollongong mempunyai luas sebesar 684 km2 dan populasi yang berjumlah 274.072 jiwa (2004).
 Menggunakan kereta dari Sydney, Wollongong dapat dicapai dalam waktu 90 sampai 120 menit. Menggunakan kendaraan pribadi (mobil), dari Sydney ke Wollongong kira-kira memakan waktu 70 sampai 90 menit.
-Wollongong memiliki sebuah universitas (University of Wollongong), yang menjadi salah satu tempat belajar mahasiswa Indonesia di Australia. Mereka terorganisasi dalam PPIA University of Wollongong . Di kota ini juga terdapat dua buah katedral, berbagai gereja dari bermacam-macam aliran, dan juga memliki kelenteng Buddha terbesar di belahan dunia selatan (Nan Tien Temple) yang menjadi atraksi wisata utama di Wollongong.
+Wollongong memiliki sebuah universitas (University of Wollongong), yang menjadi salah satu tempat belajar mahasiswa Indonesia di Australia. Mereka terorganisasi dalam PPIA University of Wollongong. Di kota ini juga terdapat dua buah katedral, berbagai gereja dari bermacam-macam aliran, dan juga memliki kelenteng Buddha terbesar di belahan dunia selatan (Nan Tien Temple) yang menjadi atraksi wisata utama di Wollongong.
 Disebut juga "The Gong", kota ini merupakan kota pertambangan dan industri yang memiliki tambang batu bara, pabrik steel, dan pelabuhan industri.
 ## Geografi
 Kota Wollongong mempunyai geografi yang khas. Kota ini terletak di daerah pesisir yang sempit yang dibatasi oleh Lautan Pasifik di sebelah timur dan pegunungan batu yang disebut Illawarra escarpment di sebelah barat. Daratannya paling luas di daerah selatan dan paling sempit di daerah utara.

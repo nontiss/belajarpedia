@@ -1,11 +1,11 @@
 ---
 title: VSAT
 category: Peralatan telekomunikasi
-summary: VSAT (dalam Bahasa Inggris; Very Small Aperture Terminal ) adalah stasiun penerima sinyal dari satelit yang memiliki antena penerima berbentuk piringan dengan diameter kurang dari tiga meter.
-tags: peralatan telekomunikasi
+summary: VSAT (dalam Bahasa Inggris; Very Small Aperture Terminal) adalah stasiun penerima sinyal dari satelit yang memiliki antena penerima berbentuk piringan dengan diameter kurang dari tiga meter.
+tags:
 ---
 
-VSAT (dalam Bahasa Inggris; Very Small Aperture Terminal ) adalah stasiun penerima sinyal dari satelit yang memiliki antena penerima berbentuk piringan dengan diameter kurang dari tiga meter.
+VSAT (dalam Bahasa Inggris; Very Small Aperture Terminal) adalah stasiun penerima sinyal dari satelit yang memiliki antena penerima berbentuk piringan dengan diameter kurang dari tiga meter.
 VSAT merupakan singkatan dari Very Small Aperture Terminal, yang awalnya merupakan suatu trademark untuk stasiun Bumi kecil yang dipasarkan sekitar tahun 1980 oleh Telecom General di Amerika Serikat. Dalam terjemahan bebasnya, VSAT dapat diartikan sebagai suatu terminal pemancar dan penerima transmisi satelit yang tersebar di banyak lokasi dan terhubung ke hub sentral melalui satelit dengan menggunakan antena parabola berdiameter tertentu.
 ## Fungsi VSAT
 Fungsi utama dari VSAT adalah untuk menerima dan mengirim data ke satelit. Satelit berfungsi sebagai penerus sinyal untuk dikirimkan ke titik lainnya di atas Bumi. Piringan VSAT tersebut menghadap ke sebuah satelit bernama geostasioner, di mana satelit geostasioner merupakan satelit yang selalu berada di tempat yang sama sejalan dengan perputaran bumi pada sumbunya yang dimungkinkan karena mengorbit pada titik yang sama di atas permukaan bumi dan mengikuti perputaran Bumi pada sumbunya.
@@ -60,7 +60,7 @@ Ada 4 jenis satelit:
 Ada beberapa keunggulan dan kekurangan sistem operasi VSAT, di mana kenggulan tersebut antara lain;
 - Pemasangannya cepat.
 - Jangkauan terjauh dapat mencapai setengah permukaan bumi karena menggunakan satelit GEO.
-- Mampu mengintegrasikan jaringan keseluruh wilayah ( remote sites ) secara terpusat ( single manageable network ).
+- Mampu mengintegrasikan jaringan keseluruh wilayah (remote sites) secara terpusat (single manageable network).
 - Mampu mengadaptasi perubahan jenis lalu lintas data, peralatan teknologi maupun jenis aplikasi layanan.
 - Mampu melakukan broadcasting data.
 - Mudah dalam maintenance, jika terjadi masalah dapat segera diatasi.

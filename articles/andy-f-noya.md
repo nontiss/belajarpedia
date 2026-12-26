@@ -1,14 +1,14 @@
 ---
 title: Andy F. Noya
 category: Artikel artis Indonesia yang perlu diberi gambar
-summary: Andy Flores Noya ( ) adalah seorang wartawan dan pewara televisi Indonesia. Ia lebih dikenal ketika membawakan acara Kick Andy. Dia keturunan Ambon, Belanda dan Portugis.
-tags: artikel artis indonesia yang perlu diberi gambar, pembawa acara televisi indonesia, wartawan indonesia
+summary: Andy Flores Noya adalah seorang wartawan dan pewara televisi Indonesia. Ia lebih dikenal ketika membawakan acara Kick Andy. Dia keturunan Ambon, Belanda dan Portugis.
+tags: pembawa acara televisi indonesia, wartawan indonesia
 ---
 
-Andy Flores Noya ( ) adalah seorang wartawan dan pewara televisi Indonesia. Ia lebih dikenal ketika membawakan acara Kick Andy. Dia keturunan Ambon, Belanda dan Portugis.
+Andy Flores Noya adalah seorang wartawan dan pewara televisi Indonesia. Ia lebih dikenal ketika membawakan acara Kick Andy. Dia keturunan Ambon, Belanda dan Portugis.
 ## Riwayat hidup
 Pertama kali terjun sebagai reporter ketika pada 1985 Andy membantu Majalah Tempo untuk penerbitan buku Apa dan Siapa Orang Indonesia. Saat itu pemuda berdarah Ambon, Jawa dan Belanda ini masih kuliah di Sekolah tinggi Publisitik (STP) Jakarta.
-Andy sebenarnya lulusan sekolah teknik. Begitu lulus SD Sang Timur Di Malang, Jawa Timur, pria kelahiran Surabaya ini melanjutkan sekolah di Sekolah Teknik lalu ke STM Jayapura. Tidak sampai tamat, ia pindah ke Jakarta dan melanjutkan ke STM Negeri 6 Jakarta (sekarang SMKN 34 Jakarta ).
+Andy sebenarnya lulusan sekolah teknik. Begitu lulus SD Sang Timur Di Malang, Jawa Timur, pria kelahiran Surabaya ini melanjutkan sekolah di Sekolah Teknik lalu ke STM Jayapura. Tidak sampai tamat, ia pindah ke Jakarta dan melanjutkan ke STM Negeri 6 Jakarta (sekarang SMKN 34 Jakarta).
 Meski demikian, sejak kecil dia sangat jatuh cinta pada dunia tulis-menulis. Kemampuannya menggambar kartun dan karikatur semakin membuatnya memilih dunia tulis menulis sebagai jalan hidupnya. Oleh sebab itu, begitu lulus STM, walau mendapat beasiswa untuk melanjutkan ke IKIP Padang, Andy memilih mendaftar ke Sekolah Tinggi Publisistik (sekarang Institut Ilmu Sosial dan Ilmu Politik Jakarta). Akan tetapi, karena tekadnya menjadi wartawan sudah sedemikian membara, akhirnya Andy "Naik banding" dan menemui Rektor Sekolah Tinggi Publisistik Ali Mochtar Hoeta Soehoet.
 Kepada sang rektor Andy Noya mengungkapkan suara hatinya. Akhirnya sang rektor menyerah dan memberikan kesempatan kepada Andy untuk ikut tes masuk, dengan catatan (syarat) dia harus meminta surat rekomendasi dari Dirjen Pendidikan Tinggi. Selain itu, apabila di kemudian hari nilai mata kuliah Andy jelek, dia harus keluar. Ternyata prestasi Andy bagus dan kuliahnya pun berlanjut. Maka Andy tercatat sebagai 19 reporter pertama di harian itu. Baru dua tahun di Bisnis Indonesia, Andy diajak oleh Fikri Jufri wartawan senior Tempo untuk memperkuat majalah matra yang baru diterbitkan oleh Tempo. Andy tertarik lalu bergabung.
 Majalah Matra agaknya bukan pelabuhan terakhirnya. Pada 1992 datang tawaran dari Surya Paloh, pemilik surat kabar Prioritas yang waktu itu dibreidel, untuk bergabung dengan koran Media Indonesia yang mereka kelola. Maka sejak itulah Andy kembali ke surat kabar.

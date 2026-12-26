@@ -1,11 +1,11 @@
 ---
 title: Konsep
 category: Logika
-summary: Konsep (serapan dari ) adalah abstrak, entitas mental yang universal yang menunjuk pada kategori atau kelas dari suatu entitas, kejadian atau hubungan.
-tags: logika, pikiran, semantik, konsep
+summary: Konsep (serapan dari) adalah abstrak, entitas mental yang universal yang menunjuk pada kategori atau kelas dari suatu entitas, kejadian atau hubungan.
+tags: pikiran, semantik, konsep
 ---
 
-Konsep (serapan dari ) adalah abstrak, entitas mental yang universal yang menunjuk pada kategori atau kelas dari suatu entitas, kejadian atau hubungan.
+Konsep (serapan dari) adalah abstrak, entitas mental yang universal yang menunjuk pada kategori atau kelas dari suatu entitas, kejadian atau hubungan.
 Istilah konsep berasal dari bahasa latin: conceptum, artinya: sesuatu yang dipahami. Aristoteles dalam "The classical theory of concepts" menyatakan bahwa konsep merupakan: penyusun utama dalam pembentukan pengetahuan ilmiah dan filsafat pemikiran manusia. Konsep merupakan abstraksi suatu ide, gagasan, imajinasi atau gambaran mental, yang dinyatakan dalam suatu kata atau simbol. Konsep dinyatakan juga sebagai unit pecahan dari pengetahuan yang dibangun dari banyak contoh klasifikasi karakter.
 Banyak contoh pengertian konsep dikemukan oleh beberapa ahli. Konsep didefinisikan sebagai suatu arti yang memenuhi syarat sejumlah objek yang mempunyai ciri-ciri yang sama. Konsep diartikan juga sebagai suatu abstraksi dari ciri-ciri sesuatu yang mempermudah komunikasi antar manusia dan memungkinkan manusia untuk berpikir atau menghasilkan gagasan. Pengertian konsep yang lain adalah: sesuatu yang umum atau representasi intelektual yang abstrak dari situasi, objek atau peristiwa, suatu bentuk pikiran, suatu ide atau gambaran mental.
 Suatu konsep adalah elemen dari proposisi seperti kata adalah elemen dari kalimat.

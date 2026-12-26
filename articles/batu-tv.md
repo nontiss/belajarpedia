@@ -2,7 +2,7 @@
 title: Batu TV
 category: Stasiun televisi di Jawa Timur
 summary: Batu TV merupakan stasiun televisi lokal Malang Raya yang berpusat di Kota Batu. Lokasi kantor studionya berada di lereng gunung dan pegunungan setinggi ±1.100 mdpl ditunjang dengan pemandangan indah.
-tags: stasiun televisi di jawa timur
+tags:
 ---
 
 Batu TV merupakan stasiun televisi lokal Malang Raya yang berpusat di Kota Batu. Lokasi kantor studionya berada di lereng gunung dan pegunungan setinggi ±1.100 mdpl ditunjang dengan pemandangan indah. Studio tersebut menjadi keuntungan tersendiri bagi Batu TV untuk mendapatkan pemandangan bagus dalam pengambilan gambar untuk sebuah produksi acara dan menembus jangkauan pancar hingga ke pelosok Malang Raya.

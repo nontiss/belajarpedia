@@ -1,11 +1,11 @@
 ---
 title: Putri Irene dari Belanda
 category: Tokoh dari Baarn
-summary: Putri Irene Emma Elisabeth dari Belanda , Putri dari Oranye-Nassau , Putri dari Lippe-Biesterfeld ( ) adalah anak kedua Ratu Juliana dari Belanda dan Pangeran Bernhard. Ia kerap muncul pada berita utama.
-tags: tokoh dari baarn, putri belanda, jerman-belanda, putri, irene
+summary: Putri Irene Emma Elisabeth dari Belanda, Putri dari Oranye-Nassau, Putri dari Lippe-Biesterfeld adalah anak kedua Ratu Juliana dari Belanda dan Pangeran Bernhard. Ia kerap muncul pada berita utama.
+tags: putri belanda, jerman-belanda, putri, irene
 ---
 
-Putri Irene Emma Elisabeth dari Belanda , Putri dari Oranye-Nassau , Putri dari Lippe-Biesterfeld ( ) adalah anak kedua Ratu Juliana dari Belanda dan Pangeran Bernhard. Ia kerap muncul pada berita utama. Pertama tentang keluarganya yang pindah ke Inggris (lalu ke Kanada) saat Perang Dunia II dan keputusannya saat mengubah keyakinan menjadi seorang Katolik lalu menikahi putra sulung seseorang yang mengaku berhak atas takhta Spanyol menyebabkan krisis antara keluarga kerajaan dan pemerintah. Ia juga dikenal sebagai aktivis lingkungan.
+Putri Irene Emma Elisabeth dari Belanda, Putri dari Oranye-Nassau, Putri dari Lippe-Biesterfeld adalah anak kedua Ratu Juliana dari Belanda dan Pangeran Bernhard. Ia kerap muncul pada berita utama. Pertama tentang keluarganya yang pindah ke Inggris (lalu ke Kanada) saat Perang Dunia II dan keputusannya saat mengubah keyakinan menjadi seorang Katolik lalu menikahi putra sulung seseorang yang mengaku berhak atas takhta Spanyol menyebabkan krisis antara keluarga kerajaan dan pemerintah. Ia juga dikenal sebagai aktivis lingkungan.
 Putri Irene secara tradisional berada di urutan ke-11 dalam garis suksesi takhta Belanda, persis setelah putri Pangeran Friso, Countess Zaria. Namun karena pernikahannya dengan Carlos Hugo, Adipati Parma yang beragama Katolik, Putri Irene harus kehilangan haknya sebagai salah satu Pewaris takhta Kerajaan Belanda. Dia juga dikenal sebagai The Duchess Mother dengan menjadi orang tua Pangeran Carlos yang merupakan kepala House of Bourbon-Parma saat ini.
 ## Masa kecil dan keluarga
 Putri Irene lahir di Istana Soestdijk. Pada saat kelahirannya, perang mulai pecah, karena orang tuanya menginginkan solusi damai, mereka memilih nama Irene yang diambil dari nama Dewi perdamaian Yunani. Ia memiliki tiga saudara, kakaknya adalah mantan ratu Belanda, Beatrix, serta dua adiknya adalah Putri Margriet dan Putri Christina.

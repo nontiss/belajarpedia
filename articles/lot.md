@@ -1,11 +1,11 @@
 ---
 title: Lot
 category: Tokoh Perjanjian Lama
-summary: Lot ( ) adalah tokoh dalam Tanakh, Alkitab, dan Al-Qur'an. Kisah pelariannya dari kehancuran Sodom dan Gomora menjadi salah satu landasan pelarangan perbuatan homoseksual dalam agama Abrahamik.
-tags: tokoh perjanjian lama, abraham, kitab kejadian
+summary: Lot adalah tokoh dalam Tanakh, Alkitab, dan Al-Qur'an. Kisah pelariannya dari kehancuran Sodom dan Gomora menjadi salah satu landasan pelarangan perbuatan homoseksual dalam agama Abrahamik.
+tags: abraham, kitab kejadian
 ---
 
-Lot ( ) adalah tokoh dalam Tanakh, Alkitab, dan Al-Qur'an. Kisah pelariannya dari kehancuran Sodom dan Gomora menjadi salah satu landasan pelarangan perbuatan homoseksual dalam agama Abrahamik.
+Lot adalah tokoh dalam Tanakh, Alkitab, dan Al-Qur'an. Kisah pelariannya dari kehancuran Sodom dan Gomora menjadi salah satu landasan pelarangan perbuatan homoseksual dalam agama Abrahamik.
 ## Ayat
 ## Kisah
 Dalam Tanakh (kitab suci Yahudi) dan Alkitab (kitab suci Kristen), kisah Lot disebutkan dalam Kitab Kejadian. Dalam Al-Qur'an (kitab suci Islam), kisah Lot (disebut Luth dalam sumber Islam) disebutkan pada surah Al-A'raf (07): 80-84, Hud (11): 69-83, Al-Hijr (15): 51-77, Asy-Syu'ara' (26): 160-175, An-Naml (27): 54-58, Al-'Ankabut (29): 28-35, Ash-Shaffat (37): 133-138, Adz-Dzariyat (51): 31-37, dan Al-Qamar (54): 33-40.

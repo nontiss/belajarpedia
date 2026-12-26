@@ -2,7 +2,7 @@
 title: Sastra Banjar
 category: Budaya Banjar
 summary: Sastra Banjar adalah kesusastraan terkait kebudayaan Banjar. Banjar adalah nama daerah diwilayah Pulau Kalimantan Indonesia
-tags: budaya banjar, sastra, banjar
+tags: sastra, banjar
 ---
 
 Sastra Banjar adalah kesusastraan terkait kebudayaan Banjar. Banjar adalah nama daerah diwilayah Pulau Kalimantan Indonesia
@@ -28,7 +28,7 @@ Implikasi akibat adanya pengecualian terhadap sastrawan anonim pada ciri yang ke
 Semua jenis karya sastra yang bercerita tentang peri kehidupan etnis Banjar di mana pun juga di seluruh dunia (tidak mesti di Tanah Banjar) yang dilisankan atau dituliskan dalam bahasa Banjar oleh siapa saja (tidak mesti oleh sastrawan yang berlatar belakang etnis Banjar),
 Ciri-ciri dan Implikasinya
 Menurut definisi di atas sastra Banjar merujuk kepada 3ciri, yakni
-- bercerita tentang peri kehidupan etnis Banjar di mana pun juga di seluruh dunia (fokus dan lokus menyangkut aspek sosio kulturalnya tidak dibatasi
+- bercerita tentang peri kehidupan etnis Banjar di mana pun juga di seluruh dunia fokus dan lokus menyangkut aspek sosio kulturalnya tidak dibatasi
 - dilisankan atau dituliskan dalam bahasa Banjar (fokus dan lokus menyangkut aspek bahasanya bersifat eksklusif)
 - sastrawan yang melisankan atau menuliskannya boleh siapa saja, termasuk oleh sastrawan anonim sekali pun (fokus dan lokus menyangkut faktor etnisitas sastrawannya bersifat terbuka, tidak ada pengecualian sama sekali).
 Implikasi akibat tidak adanya pembatasan dalam hal fokus dan lokus menyangkut faktor etnisitas sastrawannya (anonim, tidak anonim, Banjar, dan bukan Banjar sama saja), maka semua genre/jenis sastra Banjar yang tertolak dalam definisi satu dan dua di atas dengan sendirinya ikut tertampung dalam definisi tiga ini.

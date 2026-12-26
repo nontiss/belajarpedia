@@ -1,11 +1,11 @@
 ---
 title: Hulagu Khan
 category: Kelahiran 1217
-summary: Hulagu Khan (bahasa Mongolia: Хүлэгү хаан; Hülégü haan ) (1217 – 8 February 1265) adalah Khan pertama dari dinasti Khan yang menguasai wilayah Persia.
-tags: kelahiran 1217, kematian 1265, tokoh mongolia, hulagu
+summary: Hulagu Khan (bahasa Mongolia: Хүлэгү хаан; Hülégü haan) (1217 – 8 February 1265) adalah Khan pertama dari dinasti Khan yang menguasai wilayah Persia.
+tags: kematian 1265, tokoh mongolia, hulagu
 ---
 
-Hulagu Khan (bahasa Mongolia: Хүлэгү хаан; Hülégü haan ) (1217 – 8 February 1265) adalah Khan pertama dari dinasti Khan yang menguasai wilayah Persia.
+Hulagu Khan (bahasa Mongolia: Хүлэгү хаан; Hülégü haan) (1217 – 8 February 1265) adalah Khan pertama dari dinasti Khan yang menguasai wilayah Persia.
 Pada masa kekuasaannya dia berhasil menaklukkan banyak wilayah di Asia Barat Daya atau yang sekarang lebih dikenal dengan Timur Tengah, dengan diikuti oleh kekejaman yang luar biasa pada setiap daerah yang ditaklukkannya termasuk penghancuran kota Baghdad yang pada saat itu terkenal sebagai pusat kebudayaan dan ilmu pengetahun dunia pada tahun 1258 yang diikuti oleh pembantaian besar-besaran penduduk yang tinggal di sana.
 ## Latar belakang
 Hulagu adalah anak dari Tulai, salah satu anak Jenghis Khan, dan Sorghaghtani Beki, seorang putri Kerajaan Kerait. Dia masih bersaudara dengan Arik Boke, Mongke Khan dan Kublai Khan. Sorghaghtani berhasil mengatur politik Mongolia, dan membuat semua anak-anaknya menjadi pemimpin bangsa Mongol. Dia adalah seorang Kristen Nestorian, dan Hulagu bersahabat dengan kekristenan. Salah satu istri kesayangan Hulagu, Dokuz Khatun, adalah penganut kekristenan, dan demikian juga salah satu teman dekat dan jenderalnya, Kitbuqa. Beberapa catatan lain menyebutkan bahwa Hulagu adalah seorang Buddhis ketika ia dekat dengan kematiannya, melawan keinginan Dokuz Khatun.
@@ -13,7 +13,7 @@ Hulagu memiliki paling sedikit tiga anak: Abaqa, Teguder Ahmad, dan Taraqai.
 ## Latar Belakang Penyerbuan ke Wilayah Muslim
 Pada tahun 1255, Hulagu dikirim oleh saudaranya Mongke, The Great Khan (1251-1258) untuk menaklukan wilayah yang dikuasai kaum muslimin di Timur Tengah, dan memerintahkan kepadanya agar tidak menghancurkan setiap daerah yang menyerah tetapi sebaliknya membumihanguskan setiap daerah yang memberikan perlawanan.
 Hulagu merencanakan akan menaklukkan wilayah muslim Lurs (di daerah Iran), kemudian menumpas sekte Hashashin, menaklukkan kekhalifahan Abbasiyyah di Baghdad, menaklukkan Kekhalifahan Ayyubiyyah di Syria dan terakhir menundukkan Kekhalifahan Mameluk di Mesir.
-Hulagu memulai kampanyenya menuju wilayah Lurs dengan membawa pasukan yang mungkin terbesar yang pernah dikerahkan oleh Kekaisaran Mongol . Dengan mudah dia dapat menghancurkan Lurs, di mana berita ini rupanya membuat ketakutan sekte Hashashin sehingga mereka menyerah begitu saja tanpa perlawanan padahal sebenarnya mereka mempunyai pertahanan di benteng Alamut yang sangat kuat dan sulit ditembus sebelumnya. Dengan ditaklukkannya dua wilayah ini semakin memuluskan langkah Hulagu menuju Baghdad.
+Hulagu memulai kampanyenya menuju wilayah Lurs dengan membawa pasukan yang mungkin terbesar yang pernah dikerahkan oleh Kekaisaran Mongol. Dengan mudah dia dapat menghancurkan Lurs, di mana berita ini rupanya membuat ketakutan sekte Hashashin sehingga mereka menyerah begitu saja tanpa perlawanan padahal sebenarnya mereka mempunyai pertahanan di benteng Alamut yang sangat kuat dan sulit ditembus sebelumnya. Dengan ditaklukkannya dua wilayah ini semakin memuluskan langkah Hulagu menuju Baghdad.
 ## Pertempuran Baghdad
 Tentara Mongol pimpinan Hulagu tiba di luar kota Baghdad pada bulan November 1257. Hulagu mengirim utusan kepada khalifah Al-Musta'sim agar menyerah, tetapi khalifah menolak dan memberi peringatan kepada Hulagu bahwa mereka akan menghadapi murka Allah jika mereka tetap menyerang kekhalifahan yang dipimpinnya.
 Banyak catatan sejarah yang menyebutkan bahwa ini adalah kesalahan fatal dari khalifah karena segera membuat Hulagu marah dan mempunyai alasan untuk membumihanguskan Baghdad dan membantai warganya padahal khalifah waktu itu masih belum bisa untuk menyiapkan serangan, merekrut tentara maupun memperkuat benteng di sekitar Baghdad jadi intinya belum siap menghadapi serbuan bangsa Mongol.

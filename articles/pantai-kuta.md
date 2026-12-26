@@ -1,11 +1,11 @@
 ---
 title: Pantai Kuta
 category: Tempat wisata di Bali
-summary: Pantai Kuta ( ) adalah salah satu pantai yang terletak di Kecamatan Kuta Selatan, Kabupaten Badung, Provinsi Bali, Indonesia.
-tags: tempat wisata di bali, pantai di bali, kawasan strategis pariwisata nasional, pantai
+summary: Pantai Kuta adalah salah satu pantai yang terletak di Kecamatan Kuta Selatan, Kabupaten Badung, Provinsi Bali, Indonesia.
+tags: pantai di bali, kawasan strategis pariwisata nasional, pantai
 ---
 
-Pantai Kuta ( ) adalah salah satu pantai yang terletak di Kecamatan Kuta Selatan, Kabupaten Badung, Provinsi Bali, Indonesia. Pantai ini dikenal secara luas sebagai destinasi favorit bagi wisatawan mancanegara dan telah menjadi salah satu obyek wisata unggulan di Pulau Dewata sejak awal tahun 1970-an. Berhadapan langsung dengan Samudra Hindia, Pantai Kuta menawarkan panorama matahari terbenam yang memukau, sementara Pantai Sanur dikenal sebagai pantai dengan panorama matahari terbit. Garis pantainya membentang sekitar 2,5 hingga 5 kilometer dengan pasir putih lembut dan ombak landai sehingga kondusif untuk kegiatan rekreasi keluarga dan peselancar pemula.
+Pantai Kuta adalah salah satu pantai yang terletak di Kecamatan Kuta Selatan, Kabupaten Badung, Provinsi Bali, Indonesia. Pantai ini dikenal secara luas sebagai destinasi favorit bagi wisatawan mancanegara dan telah menjadi salah satu obyek wisata unggulan di Pulau Dewata sejak awal tahun 1970-an. Berhadapan langsung dengan Samudra Hindia, Pantai Kuta menawarkan panorama matahari terbenam yang memukau, sementara Pantai Sanur dikenal sebagai pantai dengan panorama matahari terbit. Garis pantainya membentang sekitar 2,5 hingga 5 kilometer dengan pasir putih lembut dan ombak landai sehingga kondusif untuk kegiatan rekreasi keluarga dan peselancar pemula.
 Perkembangan Pantai Kuta sebagai destinasi wisata dimulai pada pertengahan abad ke‐20 setelah diterbitkannya buku “ Praise to Kuta ” karya Hugh Mahbett yang mendorong pembangunan infrastruktur pariwisata seperti hotel, restoran, dan akomodasi bagi wisatawan.
 Selanjutnya, Hugh Mahbett menerbitkan sebuah buku berjudul “ Praise to Kuta ” yang berisi ajakan kepada masyarakat setempat untuk menyiapkan fasilitas akomodasi wisata. Tujuannya untuk mengantisipasi ledakan wisatawan yang berkunjung ke Bali. Buku itu kemudian menginspirasi banyak orang untuk membangun fasilitas wisata seperti penginapan, restoran dan tempat hiburan. terutama bagi peselancar pemula. Selain keindahannya, wisata pantai Kuta juga menawarkan berbagai jenis hiburan seperti bar, restoran, pertokoan, restoran, hotel, dan toko-toko kelontong, serta pedagang kaki lima di sepanjang pantai menuju Pantai Legian.
 ## Akses

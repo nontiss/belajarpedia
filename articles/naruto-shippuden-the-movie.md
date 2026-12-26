@@ -1,11 +1,11 @@
 ---
 title: Naruto Shippuden the Movie
 category: Film Naruto
-summary: adalah film tahun 2007 dengan sutradara Hajime Kamegaki dan penulis skenario Junki Takegami. Film ini merupakan film keempat yang diangkat dari manga Naruto sekaligus film pertama yang diangkat dari serial anime Naruto: Shippūden .
-tags: film naruto, film jepang tahun 2007, naruto, shippuden, movie
+summary: adalah film tahun 2007 dengan sutradara Hajime Kamegaki dan penulis skenario Junki Takegami. Film ini merupakan film keempat yang diangkat dari manga Naruto sekaligus film pertama yang diangkat dari serial anime Naruto: Shippūden.
+tags: film jepang tahun 2007, naruto, shippuden, movie
 ---
 
-adalah film tahun 2007 dengan sutradara Hajime Kamegaki dan penulis skenario Junki Takegami. Film ini merupakan film keempat yang diangkat dari manga Naruto sekaligus film pertama yang diangkat dari serial anime Naruto: Shippūden . Pembuatan film ini pertama kali diumumkan 22 November 2006 di Shonen Jump . Di Jepang, film ini mulai diputar di gedung bioskop sejak 4 Agustus 2007, tetapi tiketnya sudah mulai dijual sejak 4 Agustus 2007. Edisi DVD film ini akan dirilis di Jepang pada 23 April 2008. Lagu penutup dari film ini adalah "Lie-Lie-Lie" oleh DJ Ozma.
+adalah film tahun 2007 dengan sutradara Hajime Kamegaki dan penulis skenario Junki Takegami. Film ini merupakan film keempat yang diangkat dari manga Naruto sekaligus film pertama yang diangkat dari serial anime Naruto: Shippūden. Pembuatan film ini pertama kali diumumkan 22 November 2006 di Shonen Jump. Di Jepang, film ini mulai diputar di gedung bioskop sejak 4 Agustus 2007, tetapi tiketnya sudah mulai dijual sejak 4 Agustus 2007. Edisi DVD film ini akan dirilis di Jepang pada 23 April 2008. Lagu penutup dari film ini adalah "Lie-Lie-Lie" oleh DJ Ozma.
 ## Sinopsis
 Film ini dibuka dengan prediksi bahwa Naruto Uzumaki meninggal dunia saat bertarung melawan monster. Pemakaman diadakan untuk Naruto di desa asalnya, di mana orang lain hadir. Tsunade melihat ke luar jendela dan merenungkan apakah semuanya hanya ditentukan oleh takdir.
 Beberapa hari sebelumnya, seorang pria bernama Yomi menyerang sebuah kuil untuk mengambil roh Mōryō, iblis yang berusaha menaklukkan dunia dan menciptakan "Kerajaan Seribu Tahun". Karena dia tidak memiliki tubuh, Yomi menawarkan tubuhnya sebagai pengganti sementara sampai mereka dapat mengambil tubuh asli Mōryō. Satu-satunya ancaman bagi rencana Mōryō adalah seorang pendeta wanita bernama Shion, yang memiliki kemampuan untuk menyegel rohnya sekali lagi; dia juga dapat meramalkan kematian seseorang. Dia membangkitkan pasukan batu dari tidur mereka untuk menyerang seluruh dunia sementara empat bawahannya pergi untuk menghabisi Shion. Mereka diberi makhluk chakra khusus untuk meningkatkan kekuatan mereka.

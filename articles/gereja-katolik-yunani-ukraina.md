@@ -1,11 +1,11 @@
 ---
 title: Gereja Katolik Yunani Ukraina
 category: Gereja Katolik Yunani Ukraina
-summary: Gereja Katolik Yunani Ukraina ( , Ukrajins'ka hreko-katolic'ka cerkva ; ) adalah salah satu Gereja Katolik Timur pengamal ritus Bizantin dalam persekutuan paripurna dengan Takhta Suci.
-tags: gereja katolik yunani ukraina, gereja, katolik, yunani
+summary: Gereja Katolik Yunani Ukraina (Ukrajins'ka hreko-katolic'ka cerkva) adalah salah satu Gereja Katolik Timur pengamal ritus Bizantin dalam persekutuan paripurna dengan Takhta Suci.
+tags: gereja, katolik, yunani
 ---
 
-Gereja Katolik Yunani Ukraina ( , Ukrajins'ka hreko-katolic'ka cerkva ; ) adalah salah satu Gereja Katolik Timur pengamal ritus Bizantin dalam persekutuan paripurna dengan Takhta Suci. Gereja ini adalah gereja partikular sui iuris terbesar nomor dua dalam Gereja Katolik, setingkat di bawah Gereja Latin.
+Gereja Katolik Yunani Ukraina (Ukrajins'ka hreko-katolic'ka cerkva) adalah salah satu Gereja Katolik Timur pengamal ritus Bizantin dalam persekutuan paripurna dengan Takhta Suci. Gereja ini adalah gereja partikular sui iuris terbesar nomor dua dalam Gereja Katolik, setingkat di bawah Gereja Latin.
 Primat Gereja Katolik Yunani Ukraina, dalam persekutuan penuh dengan Sri Paus, memiliki jabatan resmi sebagai Uskup Agung Mayor Kiev-Halych dan Seluruh Rus, meskipun para hierark Gereja ini menyatakan primat mereka sebagai seorang "patriark" dan telah meminta pengakuan dan pengangkatannya oleh Sri Paus. Gereja ini turut menyebar bersama para perantau Ukraina, dan kini memiliki 40 hierarki pada lebih dari selusin negara di empat benua, termasuk 3 Metropolitan masing-masing di Polandia, Amerika Serikat, dan Kanada. Kepala Gereja Katolik Yunani Ukraina sejak Maret 2011 adalah Uskup Agung Mayor Sviatoslav Shevchuk.
 Di Ukraina sendiri, Gereja Katolik Yunani Ukraina tergolong kaum minoritas, menempati tempat kedua di bawah Gereja Ortodoks Timur yang dianut Mayoritas rakyat negara itu. Gereja Katolik Yunani Ukraina merupakan organisasi keagamaan terbesar kedua di Ukraina dilihat dari jumlah komunitasnya. Dari segi jumlah umat, Gereja Katolik Yunani Ukraina menempati urutan ketiga setelah Gereja Ortodoks Ukraina Patriarkat Moskow, dan Gereja Ortodoks Ukraina Patriarkat Kiev. Saat ini, Gereja Katolik Yunani Ukraina mendominasi tiga oblast barat Ukraina, tetapi merupakan minoritas di daerah lain.
 ## Sejarah
@@ -30,12 +30,12 @@ Meskipun demikian pada tahun 1989, pada puncak reformasi liberalisasi Gorbachev,
 Kini Gereja ini memiliki 3 sampai 5 juta umat di teritorial Ukraina. Di seluruh dunia, jemaahnya kini berjumlah sekitar 6 sampai 10 juta jiwa, membentuk Gereja Katolik terbesar kedua sesudah mayoritas Gereja Latin. Gereja Katolik sendiri terdiri atas 23 Gereja Partikular, dengan Gereja Latin sebagai Gereja Partikular terbesar, diikuti oleh Gereja Katolik-Yunani Ukraina di tempat kedua.
 Pada tahun 2000-an, mulai dirancang pemindahan tahta keuskupan utama dalam Gereja Katolik Ukraina kembali ke lokasi historisnya di ibu kota Ukraina Kiev. Pensucian Katedral Patriarkat Kebangkitan Kristus dilakukan pada tanggal 27 Maret 2011.
 ## Administrasi
-Gereja Katolik Yunani Ukraina memindahkan pusat administrasinya dari Ukraina Barat Lviv ke katedral yang baru di Kiev pada 21 Agustus 2005. Gelar Kepala Gereja juga berubah dari Uskup Agung Mayor Lviv menjadi Uskup Agung Mayor Kyiv dan Halych .
+Gereja Katolik Yunani Ukraina memindahkan pusat administrasinya dari Ukraina Barat Lviv ke katedral yang baru di Kiev pada 21 Agustus 2005. Gelar Kepala Gereja juga berubah dari Uskup Agung Mayor Lviv menjadi Uskup Agung Mayor Kyiv dan Halych.
 Kuria Gereja Katolik Yunani Ukraina adalah perpanjangan tangan Yang Berbahagia Sviatoslav Shevchuk, Kepala Gereja Katolik Yunani Ukraina, Uskup Agung Mayor Kyiv dan Halych, yang mengatur dan mendorong kegiatan umum Gereja ini di tengah-tengah masyarakat Ukraina dalam berbagai bidang, seperti pendidikan, kebijakan, budaya, dan lain-lain. Kuria menggerakkan struktur Gereja, menjalin hubungan baik dan kerja sama dengan Gereja-Gereja serta lembaga-lembaga kemasyarakatan utama di bidang keagamaan dan sosial guna mengimplementasikan Ajaran Sosial Gereja Katolik dalam kehidupan sehari-hari.
 Eparki-eparki dan yurisdiksi-yurisdiksi teritorial lainnya dari Gereja Katolik Yunani Ukraina yang ada saat ini adalah:
 - Major Archbishop Svyatoslav Shevchuk
 - Metropolitan Kiev–Galisia (2005)
-- Eparki Agung Kyiv ( , previously as uniate diocese, 1996)
+- Eparki Agung Kyiv (previously as uniate diocese, 1996)
 - Eksarkat Keuskupan Agung Donetsk (2002)
 - Eksarkat Keuskupan Agung Odessa (2003)
 - Eksarkat Keuskupan Agung Lutsk (previously as uniate diocese, 2008)

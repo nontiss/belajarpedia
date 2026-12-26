@@ -14,7 +14,7 @@ Desa Mantawakan Mulia, lama-kelamaan menjadi ramai dengan adanya pendatang yang 
 ## Geografi
 Desa Mantawakan Mulia merupakan salah satu desa dari 12 (dua belas) desa di Kecamatan Mantewe, Kabupaten Tanah Bumbu, Provinsi Kalimantan Selatan. Mantawakan Mulia memiliki luas wilayah sebesar 141.45 km2 (± 22.400 Ha) terdiri dari 2 dusun dan terletak di barat daya wilayah Kecamatan Mantewe, Tanah Bumbu. Wilayah Desa Mantawakan Mulia juga merupakan jalan antar provinsi dan menghubungkan antar desa di Kecamatan Mantewe serta merupakan jalan akses menuju Kabupaten Hulu Sungai Selatan.
 ## Batas Wilayah
-Batas wilayah Desa Mantawakan Mulia adalah :
+Batas wilayah Desa Mantawakan Mulia adalah:
 ## Jarak Tempuh
 ## Pemerintahan
 ## Nama-Nama Lurah/Kepala Desa Sebelum dan Sesudah Berdirinya Desa Mantawakan Mulia

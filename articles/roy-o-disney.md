@@ -1,11 +1,11 @@
 ---
 title: Roy O. Disney
 category: Tanggal kelahiran 24 Juni
-summary: Roy Oliver Disney ( ) adalah seorang pengusaha berkebangsaan Amerika Serikat, yang ikut mendirikan apa yang sekarang disebut The Walt Disney Company, bersama dengan adiknya Walt Disney.
-tags: tanggal kelahiran 24 juni, kelahiran 1893, tanggal kematian 20 desember, disney
+summary: Roy Oliver Disney adalah seorang pengusaha berkebangsaan Amerika Serikat, yang ikut mendirikan apa yang sekarang disebut The Walt Disney Company, bersama dengan adiknya Walt Disney.
+tags: kelahiran 1893, tanggal kematian 20 desember, disney
 ---
 
-Roy Oliver Disney ( ) adalah seorang pengusaha berkebangsaan Amerika Serikat, yang ikut mendirikan apa yang sekarang disebut The Walt Disney Company, bersama dengan adiknya Walt Disney.
+Roy Oliver Disney adalah seorang pengusaha berkebangsaan Amerika Serikat, yang ikut mendirikan apa yang sekarang disebut The Walt Disney Company, bersama dengan adiknya Walt Disney.
 ## Awal Kehidupan
 Roy lahir Irlandia-Kanada Elias Disney dan Inggris-Jerman-Amerika Flora Call Disney di Chicago, Illinois. Roy bertugas di Angkatan Laut AS dari 1917-1919, setahun kemudian saudaranya Walt mencoba bergabung dengan Angkatan Darat AS, hanya ditolak karena berada di bawah umur. Roy kemudian diberhentikan dari tugas militer setelah mengalami cedera, dan menjadi bankir di Los Angeles. Pada tahun 1923, Walt pindah ke Hollywood, bergabung Roy, bersama-sama mendirikan Studio Disney Bros. Roy dan Walt memerintahkan dan dibangun Rumah kit dari Rumah Cut Pacific Ready (Los Angeles perusahaan) dan pada tahun 1928, mereka membangun rumah mereka side by side pada Lyric Avenue. Rumah mereka yang sedikit disesuaikan dan diperbesar, dan tidak sama persis dengan rumah asli ditampilkan dalam katalog Tjoet Rumah Siap Pasifik.
 ## Walt Disney Productions

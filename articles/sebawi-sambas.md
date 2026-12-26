@@ -25,7 +25,7 @@ Sejak dibentuk pada tahun 2004 s/d sekarang pejabat yang duduk sebagai Camat ada
 ## Jumlah Penduduk
 Sesuai data Sensus Penduduk tahun 2010, Kecamatan Sebawi memiliki jumlah penduduk sebanyak 15.589 jiwa yang terdiri atas 7.651 laki-laki dan 7.947 perempuan. Desa Sempalai Sebedang merupakan desa yang memiliki penduduk terbanyak (3.107 jiwa), sedangkan Desa Sebangun merupakan desa dengan jumlah penduduk paling sedikit (1.653 jiwa).
 ## Kepadatan Penduduk
-Kepadatan peduduk di Kecamatan Sebawi adalah 97 jiwa/km2. Desa Tempatan merupakan desa terpadat (202jiwa/km 2 ), sedangkan Desa Sebawi yang notabene adalah ibu kota kecamatan tercapat sebagai desa dengan kepadatan penduduk terkecil (58 jiwa/km 2 ).
+Kepadatan peduduk di Kecamatan Sebawi adalah 97 jiwa/km2. Desa Tempatan merupakan desa terpadat (202jiwa/km 2), sedangkan Desa Sebawi yang notabene adalah ibu kota kecamatan tercapat sebagai desa dengan kepadatan penduduk terkecil (58 jiwa/km 2).
 ## Pendidikan
 Kecamatan Sebawi memiliki 16 buah SD/MI, 6 SMP/MTs, 1 SMA, dan 1 SMK. Hanya Desa Sepuk Tanjung dan Tebing Batu yang tidak memiliki SMP/MTs dan SMA/K, sedangkan SMA hanya terdapat di Desa Sebawi dan SMK terdapat di Desa Semanjang. Dari 24 sekolah yang ada di Kecamatan Sebawi, 16 buah berstatus negeri dan yang lainnya berstatus swasta.
 ## Sekolah Dasar

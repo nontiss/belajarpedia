@@ -1,11 +1,11 @@
 ---
 title: Taman Nasional Gunung Gede Pangrango
 category: Panduan perjalanan
-summary: Taman Nasional Gunung Gede Pangrango (TNGGP) berada di wilayah Bogor Raya in Jawa Barat, Indonesia. Taman nasional ini melingkupi dua gunung berapi, yaitu Gunung Gede and Gunung Pangrango .
+summary: Taman Nasional Gunung Gede Pangrango (TNGGP) berada di wilayah Bogor Raya in Jawa Barat, Indonesia. Taman nasional ini melingkupi dua gunung berapi, yaitu Gunung Gede and Gunung Pangrango.
 tags: taman, nasional, gunung
 ---
 
-Taman Nasional Gunung Gede Pangrango (TNGGP) berada di wilayah Bogor Raya in Jawa Barat, Indonesia. Taman nasional ini melingkupi dua gunung berapi, yaitu Gunung Gede and Gunung Pangrango .
+Taman Nasional Gunung Gede Pangrango (TNGGP) berada di wilayah Bogor Raya in Jawa Barat, Indonesia. Taman nasional ini melingkupi dua gunung berapi, yaitu Gunung Gede and Gunung Pangrango.
 ## Pahami
 Letak taman nasional ini berada di antara kota-kota Bogor, Sukabumi, dan Cianjur, serta berjarak kira-kira 60 km di sebelah selatan ibu kota Jakarta. Ini adalah taman nasional yang paling banyak dikunjungi di Indonesia, karena secara relatif mudah dicapai dari dari kawasan Jakarta Raya yang padat penduduknya.
 dan adalah dua puncak yang terdapat dalam kompleks pegunungan ini, yang mana Gede berketinggian 2.958 m dan Pangrango 3.019 m.
@@ -34,7 +34,7 @@ Terdapat sumber air (sungai dan mata air) di sepanjang jalur pendakian, terutama
 Berbagai macam hotel tersedia di kawasan Puncak di sisi utara taman nasional, kira-kira di area antara pintu masuk Taman Nasional Cisarua dan Cibodas. Hotel di Selabintana, dekat pintu masuk Taman sisi selatan taman dapat ditemukan di Sukabumi.
 ## Perkemahan
 Terdapat beberapa area berkemah khusus di sepanjang jalur pendakian utama di seluruh taman nasional.
-Terdapat tempat naungan ( shelter ) di pos Kandang Badak, antara puncak Gunung Gede dan Gunung Pangrango, yang juga bisa digunakan untuk bermalam. Tersedia sumber air.
+Terdapat tempat naungan (shelter) di pos Kandang Badak, antara puncak Gunung Gede dan Gunung Pangrango, yang juga bisa digunakan untuk bermalam. Tersedia sumber air.
 ## Pedalaman
 ## Tujuan berikutnya
 - Puncak — Kawasan wisata di sekitar lintasan pegunungan di sisi utara taman nasional.

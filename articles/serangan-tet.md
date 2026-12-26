@@ -2,7 +2,7 @@
 title: Serangan Tet
 category: Perang Vietnam
 summary: Serangan Tet merupakan eskalasi besar sekaligus salah satu kampanye militer terbesar dalam Perang Vietnam.
-tags: perang vietnam, serangan
+tags: serangan
 ---
 
 Serangan Tet merupakan eskalasi besar sekaligus salah satu kampanye militer terbesar dalam Perang Vietnam. Tentara Rakyat Vietnam (PAVN) dari Vietnam Utara dan Viet Cong (VC) melancarkan serangan mendadak pada tanggal 30 dan 31 Januari 1968 terhadap pasukan Angkatan Darat Republik Vietnam (ARVN), Angkatan Bersenjata Amerika Serikat, dan sekutu mereka, dengan menyasar pusat komando dan kendali militer maupun sipil di seluruh wilayah Vietnam Selatan. Nama serangan ini diambil dari singkatan nama festival Tahun Baru Imlek dalam bahasa Vietnam, yaitu Tết Nguyên Đán, sebuah periode libur saat sebagian besar personel ARVN sedang mengambil cuti. Politbiro Vietnam Utara dan pemimpin Lê Duẩn bermaksud memicu ketidakstabilan politik serta berharap bahwa serangan bersenjata secara besar-besaran terhadap pusat-pusat perkotaan akan memicu pembelotan dan pemberontakan.

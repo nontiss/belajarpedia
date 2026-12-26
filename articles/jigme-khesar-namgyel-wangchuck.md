@@ -2,12 +2,12 @@
 title: Jigme Khesar Namgyel Wangchuck
 category: Raja Bhutan
 summary: Jigme Khesar Namgyel Wangchuck (Dzongkha: འཇིགས་མེད་གེ་སར་རྣམ་རྒྱལ་དབང་ཕྱུག་), adalah Druk Gyalpo Bhutan ke-5 dan kepala dinasti Wangchuck. Dia menjadi raja pada tanggal 14 Desember 2006, dan secara resmi dinobatkan pada 1 November 2008.
-tags: raja bhutan, raja buddha, alumni dari magdalen college  oxford, jigme, khesar
+tags: raja buddha, alumni dari magdalen college oxford, jigme, khesar
 ---
 
 Jigme Khesar Namgyel Wangchuck (Dzongkha: འཇིགས་མེད་གེ་སར་རྣམ་རྒྱལ་དབང་ཕྱུག་), adalah Druk Gyalpo Bhutan ke-5 dan kepala dinasti Wangchuck. Dia menjadi raja pada tanggal 14 Desember 2006, dan secara resmi dinobatkan pada 1 November 2008.
 ## Keluarga
-Khesar (diucapkan Gesar) adalah putra tertua dari keempat bersaudara pasangan Naga Raja dari Bhutan, Jigme Singye Wangchuck dengan istri ketiga ayahnya, Ratu (Ashi ) Tshering Yangdon. Dia memiliki seorang adik perempuan, Putri Dechen Yangzom. Saudaranya, Pangeran Jigme Dorji. Selain dua adik kandung tersebut, Khesar juga memiliki tujuh adik tiri dari ketiga istri ayahnya yang lain.
+Khesar (diucapkan Gesar) adalah putra tertua dari keempat bersaudara pasangan Naga Raja dari Bhutan, Jigme Singye Wangchuck dengan istri ketiga ayahnya, Ratu (Ashi) Tshering Yangdon. Dia memiliki seorang adik perempuan, Putri Dechen Yangzom. Saudaranya, Pangeran Jigme Dorji. Selain dua adik kandung tersebut, Khesar juga memiliki tujuh adik tiri dari ketiga istri ayahnya yang lain.
 ## Pertunangan dan pernikahan
 Dalam sesi pembukaan parlemen, hari Jum'at 20 Mei 2011, Raja mengumumkan pertunangannya dengan Jetsun Pema (lahir tanggal 4 Juni 1990, berusia 21 tahun). Pernikahan mereka berlangsung pada tanggal 13 Oktober 2011 di Punakha Dzong.
 ## Pendidikan
@@ -27,7 +27,7 @@ Sebagai Putra Mahkota Bhutan, Khesar menghadiri Perayaan HUT ke-60 Pemerintahan 
 ## Gaya
 - 1980-2004: Yang Mulia Dasho Jigme Khesar Namgyal Wangchuck
 - 2004-2006: Yang Mulia Chhoetse Penlop Jigme Khesar Namgyal Wangchuck
-- 2006-sekarang: Mulia Druk Gyalpo Jigme Khesar Namgyal Wangchuck, Mang-pos Bhur-Ba'i rgyalpo , Raja Bhutan
+- 2006-sekarang: Mulia Druk Gyalpo Jigme Khesar Namgyal Wangchuck, Mang-pos Bhur-Ba'i rgyalpo, Raja Bhutan
 ## Lihat juga
 - Keluarga Wangchuck
 

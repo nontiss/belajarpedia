@@ -1,14 +1,14 @@
 ---
 title: Transavia.com
 category: Maskapai penerbangan Belanda
-summary: Transavia Airlines C.V. , diperdagangkan sebagai Transavia adalah maskapai penerbangan bertarif rendah dari Belanda (terdaftar sebagai persekutuan komanditer) yang beroperasi sebagai bagian independen dari grup Air France-KLM.
-tags: maskapai penerbangan belanda, ekonomi haarlemmermeer, transportasi di haarlemmermeer, transavia
+summary: Transavia Airlines C.V., diperdagangkan sebagai Transavia adalah maskapai penerbangan bertarif rendah dari Belanda (terdaftar sebagai persekutuan komanditer) yang beroperasi sebagai bagian independen dari grup Air France-KLM.
+tags: ekonomi haarlemmermeer, transportasi di haarlemmermeer, transavia
 ---
 
-Transavia Airlines C.V. , diperdagangkan sebagai Transavia adalah maskapai penerbangan bertarif rendah dari Belanda (terdaftar sebagai persekutuan komanditer) yang beroperasi sebagai bagian independen dari grup Air France-KLM. Maskapai ini mendapat kode IATA HV dan kode ICAO TRA . Basis utama transavia.com adalah Bandara Schiphol (AMS) di Amsterdam, sedangkan Bandara Rotterdam (RTM) merupakan basis keduanya. Maskapai ini berkantor pusat di Haarlemmermeer.
+Transavia Airlines C.V., diperdagangkan sebagai Transavia adalah maskapai penerbangan bertarif rendah dari Belanda (terdaftar sebagai persekutuan komanditer) yang beroperasi sebagai bagian independen dari grup Air France-KLM. Maskapai ini mendapat kode IATA HV dan kode ICAO TRA. Basis utama transavia.com adalah Bandara Schiphol (AMS) di Amsterdam, sedangkan Bandara Rotterdam (RTM) merupakan basis keduanya. Maskapai ini berkantor pusat di Haarlemmermeer.
 Maskapai ini adalah anak perusahaan KLM, oleh karena itu merupakan bagian dari grup Air France–KLM. Transavia memegang Transavia France sebagai anak perusahaannya di Prancis.
 ## Sejarah
-Maskapai ini didirikan pada akhir tahun 1965 sebagai Transavia Limburg . Pada tahun 1966, nama perusahaan berubah menjadi Transavia Holland dan mulai beroperasi pada tanggal 17 November 1966. Pesawat jet Sud Caravelle bekas pertama dari empat belas yang dioperasikan oleh Transavia dikirim pada musim panas 1969 dan jenis itu tetap beroperasi dengan maskapai sampai digantikan oleh pengiriman Boeing 737 lebih lanjut pada tahun 1976.
+Maskapai ini didirikan pada akhir tahun 1965 sebagai Transavia Limburg. Pada tahun 1966, nama perusahaan berubah menjadi Transavia Holland dan mulai beroperasi pada tanggal 17 November 1966. Pesawat jet Sud Caravelle bekas pertama dari empat belas yang dioperasikan oleh Transavia dikirim pada musim panas 1969 dan jenis itu tetap beroperasi dengan maskapai sampai digantikan oleh pengiriman Boeing 737 lebih lanjut pada tahun 1976.
 Membangun maskapai dari awal, sepuluh tahun kemudian Transavia memiliki pangsa pasar 45% dari pasar liburan Belanda dan menjadi pesaing utama Martinair. Tahun 1986, nama perusahaan berubah lagi menjadi Transavia Airlines dan menjadi maskapai penerbangan pertama yang membuka rute antara Britania Raya dan Pemerintah Belanda. Transavia mulai beroperasi untuk rute pertamanya dari Amsterdam menuju London Gatwick tanggal 26 Oktober 1986.
 Pada tahun 1991, pemegang saham Transavia, Nedlloyd, menjual 80% sahamnya ke KLM. Tahun 1998, Transavia adalah pesawat terbang luar negeri pertama yang mengoperasikan penerbangan domestik di Yunani diikuti perubahan hukum penerbangan di Yunani.
 Pada bulan Juli 2003, KLM memperoleh sisa saham 20% milik Transavia, menjadikan 100% sahamnya milik KLM. Penggabungan berikutnya antara Air France dan KLM membuat Transavia menjadi cabang perusahaan Air France-KLM.

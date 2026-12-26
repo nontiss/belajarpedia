@@ -1,25 +1,25 @@
 ---
 title: Fabian Schär
 category: Pemain sepak bola Swiss
-summary: Fabian Schär ( ) adalah pemain sepak bola Swiss yang bermain sebagai bek tengah untuk FC Basel. Dia terpilih untuk bermain di tim sepak bola Swiss di Olimpiade 2012.
-tags: pemain sepak bola swiss, pemain piala dunia fifa 2014, pemain kejuaraan eropa uefa 2016, fabian
+summary: Fabian Schär adalah pemain sepak bola Swiss yang bermain sebagai bek tengah untuk FC Basel. Dia terpilih untuk bermain di tim sepak bola Swiss di Olimpiade 2012.
+tags: pemain piala dunia fifa 2014, pemain kejuaraan eropa uefa 2016, fabian
 ---
 
-Fabian Schär ( ) adalah pemain sepak bola Swiss yang bermain sebagai bek tengah untuk FC Basel. Dia terpilih untuk bermain di tim sepak bola Swiss di Olimpiade 2012.
+Fabian Schär adalah pemain sepak bola Swiss yang bermain sebagai bek tengah untuk FC Basel. Dia terpilih untuk bermain di tim sepak bola Swiss di Olimpiade 2012.
 ## Karier klub
 W il
 Schar memulai kariernya bermain di FC Wil dan naik melalui jajaran pemuda, segera bermain secara teratur untuk tim cadangan Wil. Dia akhirnya membuat debut liga pada tanggal 29 November 2009 melawan FC Stade Nyonnais, datang sebagai pemain pengganti di menit akhir. Dia mencetak gol Swiss Challenge League pertamanya dalam kemenangan tandang melawan Yverdon - Sport FC pada tanggal 30 Oktober 2010.
 FC Basel
 Pada tanggal 4 Juli 2012, diumumkan bahwa Schar telah ditransfer ke FC Basel, sempat membuat cemas pacarnya Barbara Marin. Ia menandatangani kontrak tiga tahun dengan opsi satu tahun. Dia membuat debut di Swiss Super League pada tanggal 29 September 2012 pada hasil imbang 1-1 melawan FC Lausanne-Sport. Dia mencetak gol pertamanya untuk klub barunya di St Jakob -Park selama kemenangan kandang 3-2 melawan Servette. Dari header yang membuat kedudukan 1-1 setelah memanfaatkan tendangan sudut dari Fabian Frei.
 Pada akhir musim di Swiss Super League 2012-13 Schar memenangkan gelar Championship dan Piala Swiss runner up dengan Basel. Pada 2012-13 UEFA Europa League Basel melaju sampai semi- final, dan melawan pemegang gelar UEFA Champions League Chelsea, tetapi tersingkir dalam kekalahan leg kedua dan dengan hasil agregat 2-5.
-Musim 2014-15 adalah musim yang sangat sukses untuk Basel dan Schär. Basel memenangkan kejuaraan untuk keenam kalinya berturut-turut musim itu .Di Piala Swiss 2014–15 mereka mencapai final, tetapi untuk musim ketiga berturut-turut, mereka finis sebagai runner-up, kalah 0–3 dari FC Sion di final. Basel memasuki Liga Champions di babak penyisihan grup dan mencapai babak sistem gugur , dengan hasil imbang 1-1 melawan Liverpool cukup untuk membawa mereka lolos. Basel kemudian kalah dari Porto di babak 16 besar .
+Musim 2014-15 adalah musim yang sangat sukses untuk Basel dan Schär. Basel memenangkan kejuaraan untuk keenam kalinya berturut-turut musim itu.Di Piala Swiss 2014–15 mereka mencapai final, tetapi untuk musim ketiga berturut-turut, mereka finis sebagai runner-up, kalah 0–3 dari FC Sion di final. Basel memasuki Liga Champions di babak penyisihan grup dan mencapai babak sistem gugur, dengan hasil imbang 1-1 melawan Liverpool cukup untuk membawa mereka lolos. Basel kemudian kalah dari Porto di babak 16 besar.
 Hoffenheim
 Pada 4 Juni 2015, Schär menandatangani kontrak dengan Hoffenheim.
 Deportivo La Coruna
 Pada 21 Juli 2017, Schär menandatangani kontrak empat tahun dengan Deportivo de La Coruña dan melakukan debut di La Liga pada 20 Agustus melawan Real Madrid.
 Newcastle United
 Pada 26 Juli 2018, menyusul degradasi Deportivo dari La Liga, Newcastle United, secara resmi merekrut bek Swiss, Fabian Schär dari Deportivo La Coruna lewat kontrak berdurasi tiga tahun. Media Inggris melaporkan bahwa Newcastle mengeluarkan dana 3 juta Poundsterling (3.96 juta dolar AS) untuk mengontrak bek dari Swiss tersebut.
-Dia melakukan debutnya untuk klub pada 26 Agustus 2018 dengan kekalahan 2-1 dari Chelsea. Schär mencetak gol pertamanya untuk Newcastle saat melawan Cardiff City . Pada 19 Januari 2019, mencetak dua gol dalam kemenangan 3-0 di St James' Park.
+Dia melakukan debutnya untuk klub pada 26 Agustus 2018 dengan kekalahan 2-1 dari Chelsea. Schär mencetak gol pertamanya untuk Newcastle saat melawan Cardiff City. Pada 19 Januari 2019, mencetak dua gol dalam kemenangan 3-0 di St James' Park.
 Satu tempat di sektor bek tengah dalam starting eleven terbaik Premier League 2022/2023 edisi Januari diisi oleh Fabian Schär. Pemain belakang Newcastle United ini mendapat angka rata-rata 7,60 untuk tiga penampilannya sepanjang Januari. Ia mencatatkan 15 sapuan, delapan tekel, dan empat intersep untuk menghalau serbuan-serbuan pemain lawan.
 ## Karier internasional
 Pada 8 Agustus 2013, Schär dipanggil ke tim nasional senior Swiss untuk pertama kalinya dan melakukan debutnya sebagai pemain pengganti di babak pertama untuk Philippe Senderos dalam sebuah pertandingan persahabatan melawan Brasil di St. Jakob-Park, Basel pada 14 Agustus 2013.

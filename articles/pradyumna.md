@@ -1,11 +1,11 @@
 ---
 title: Pradyumna
 category: Tokoh Mahabharata
-summary: Pradyumna , dalam wiracarita Mahabharata , adalah seorang kesatria Yadawa, putra Kresna dan Rukmini. Konon ia merupakan penitisan Kamadewa (Kamajaya), sang dewa cinta.
-tags: tokoh mahabharata, tokoh yang terkait dengan kresna, pradyumna
+summary: Pradyumna, dalam wiracarita Mahabharata, adalah seorang kesatria Yadawa, putra Kresna dan Rukmini. Konon ia merupakan penitisan Kamadewa (Kamajaya), sang dewa cinta.
+tags: tokoh yang terkait dengan kresna, pradyumna
 ---
 
-Pradyumna , dalam wiracarita Mahabharata , adalah seorang kesatria Yadawa, putra Kresna dan Rukmini. Konon ia merupakan penitisan Kamadewa (Kamajaya), sang dewa cinta. Pradyumna memiliki dua istri, yaitu Mayawati, pelayan asura Sambara yang dikalahkannya; dan Rukmawati, putri Raja Rukmi dari Bhojakata. Ia memiliki putra yang bernama Aniruda.
+Pradyumna, dalam wiracarita Mahabharata, adalah seorang kesatria Yadawa, putra Kresna dan Rukmini. Konon ia merupakan penitisan Kamadewa (Kamajaya), sang dewa cinta. Pradyumna memiliki dua istri, yaitu Mayawati, pelayan asura Sambara yang dikalahkannya; dan Rukmawati, putri Raja Rukmi dari Bhojakata. Ia memiliki putra yang bernama Aniruda.
 ## Asal-usul
 Ketika Pradyumna berusia sepuluh hari, seorang asura bernama Sambara menculiknya karena ia takut pada ramalan bahwa ia akan dibunuh oleh Pradyumna. Sambara membuangnya ke tengah laut yang dipenuhi hiu dan buaya yang ganas. Seekor ikan menelannya sehingga Pradyumna selamat, lalu ikan itu ditangkap oleh nelayan. Kemudian nelayan menjualnya lalu dibeli oleh Sambara. Sambara menyerahkan ikan tersebut kepada pelayannya yang bernama Mayawati untuk diolah menjadi masakan yang enak. Saat membelah perut ikan tersebut, Mayawati terkejut karena melihat seorang bayi yang masih hidup di dalamnya. Kemudian Mayawati menanyakan asal-usul bayi tersebut kepada Resi Narada – seorang bijak yang gemar berkelana. Narada pun menceritakan asal-usul bayi tersebut dan ia menyuruh Mayawati untuk merawat Pradyumna sebagaimana mestinya. Mayawati juga mengajarkan ilmu maya atau ilusi kepada Pradyumna.
 ## Pertarungan dengan Sambara

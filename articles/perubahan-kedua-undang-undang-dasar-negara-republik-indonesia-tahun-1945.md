@@ -2,7 +2,7 @@
 title: Perubahan Kedua Undang-Undang Dasar Negara Republik Indonesia Tahun 1945
 category: Undang-Undang Dasar Republik Indonesia
 summary: Perubahan Kedua Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah perubahan (amendemen) kedua terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
-tags: undang-undang dasar republik indonesia, perubahan, kedua, undang
+tags: perubahan, kedua, undang
 ---
 
 Perubahan Kedua Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah perubahan (amendemen) kedua terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Perubahan kedua disahkan dalam Rapat Paripurna Majelis Permusyawaratan Rakyat ke-9 pada tanggal 18 Agustus 2000, yang merupakan rangkaian dari Sidang Umum (Tahunan) Majelis Permusyawaratan Rakyat Tahun 2000 yang berlangsung pada tanggal 7–18 Agustus 2000.
@@ -20,7 +20,7 @@ Beberapa perubahan tersebut berdasarkan pasal-pasal, yaitu:
 - Pasal 25E ditambahkan dan hanya mencakup satu ayat. Isi pasal menyebutkan bentuk Negara Kesatuan Republik Indonesia (NKRI) yang berbentuk kepulauan dan berciri Nusantara, yang batas-batas dan hak-hak wilayahnya ditetapkan dengan UU.
 - Pada Pasal 26, Ayat (2) dipindahkan dan diubah susunan katanya ke Ayat (3), sementara Ayat (2) tersebut ditambahkan dan memuat pengertian "penduduk".
 - Pada Pasal 27, Ayat (3) ditambahkan dan menyebutkan hak dan kewajiban warga negara untuk ikut serta dalam upaya pembelaan negara.
-- Sepuluh pasal mengenai hak-hak asasi manusia, yaitu Pasal 28A hingga Pasal 28J, ditambahkan ke dalam UUD. Pasal 28A dan Pasal 28 F terdiri dari satu ayat; Pasal 28B, Pasal 28C, Pasal 28G, dan Pasal 28J terdiri dari dua ayat; Pasal 28E terdiri dari tiga ayat; Pasal 28D dan Pasal 28H terdiri dari empat ayat; dan terakhir Pasal 28I terdiri dari lima ayat. Penjabaran HAM tiap pasal dapat .
+- Sepuluh pasal mengenai hak-hak asasi manusia, yaitu Pasal 28A hingga Pasal 28J, ditambahkan ke dalam UUD. Pasal 28A dan Pasal 28 F terdiri dari satu ayat; Pasal 28B, Pasal 28C, Pasal 28G, dan Pasal 28J terdiri dari dua ayat; Pasal 28E terdiri dari tiga ayat; Pasal 28D dan Pasal 28H terdiri dari empat ayat; dan terakhir Pasal 28I terdiri dari lima ayat. Penjabaran HAM tiap pasal dapat.
 - Pasal 30 dirombak secara besar-besaran dan jumlah ayat bertambah dari 2 menjadi 5 ayat. Pada Ayat (1), kata "pembelaan" diganti menjadi frasa "pertahanan dan keamanan". Ayat (2) dihapus dan diganti dengan Ayat (2) yang menyebutkan TNI dan Polri sebagai kekuatan utama sistem pertahanan dan keamanan rakyat semesta (sishankamrata) serta rakyat sebagai kekuatan pendukung, Ayat (3) yang menyebutkan susunan dan peran TNI, Ayat (4) yang menyebutkan peran Polri, dan Ayat (5) yang menyebutkan ketentuan-ketentuan lain mengenai pertahanan dan keamanan negara.
 - Tiga pasal mengenai identitas-identitas nasional, yaitu Pasal 36A, Pasal 3B, dan Pasal 36C, ditambahkan ke dalam UUD. Pasal-pasal tersebut secara berurutan menyebutkan tentang lambang negara; lagu kebangsaan; serta ketentuan lain mengenai bendera, bahasa, dan lambang negara, serta lagu kebangsaan.
 Sedangkan perubahan berdasarkan bab adalah sebagai berikut.

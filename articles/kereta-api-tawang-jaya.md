@@ -2,7 +2,7 @@
 title: Kereta api Tawang Jaya
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Tawang Jaya merupakan dua layanan kereta api penumpang yang dioperasikan Kereta Api Indonesia (KAI) untuk melayani relasi / – melalui lintas utara Jawa.
-tags: kereta api penumpang bernama di indonesia, kereta api ekonomi, kereta api ekonomi premium, kereta, tawang
+tags: kereta api ekonomi, kereta api ekonomi premium, kereta, tawang
 ---
 
 Kereta api Tawang Jaya merupakan dua layanan kereta api penumpang yang dioperasikan Kereta Api Indonesia (KAI) untuk melayani relasi / – melalui lintas utara Jawa.

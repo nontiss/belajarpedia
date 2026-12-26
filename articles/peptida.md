@@ -2,7 +2,7 @@
 title: Peptida
 category: Peptida
 summary: Peptida merupakan molekul yang terbentuk dari dua atau lebih asam amino. Jika jumlah asam amino masih di bawah 50 molekul disebut peptida, tetapi jika lebih dari 50 molekul disebut dengan protein.
-tags: peptida
+tags:
 ---
 
 Peptida merupakan molekul yang terbentuk dari dua atau lebih asam amino. Jika jumlah asam amino masih di bawah 50 molekul disebut peptida, tetapi jika lebih dari 50 molekul disebut dengan protein. Asam amino saling berikatan dengan ikatan peptida. Ikatan peptida terjadi jika atom nitrogen pada salah satu asam amino berikatan dengan gugus karboksil dari asam amino lain. Contoh dari peptida yang terbentuk dari alanina dan glisina adalah alaniglisina, di mana penamaan tersebut menggambarkan pembentukan suatu ikatan peptida.

@@ -2,11 +2,11 @@
 title: Tenten (Naruto)
 category: Karakter Naruto
 summary: adalah seorang karakter fiksi dalam serial anime dan manga Naruto yang diciptakan oleh Masashi Kishimoto. Dalam cerita itu, dia adalah anggota dari Tim Guy yang terdiri dari Neji Hyuga, Rock Lee, dan dirinya sendiri.
-tags: karakter naruto, ninja fiksi, karakter remaja dalam anime dan manga, tenten, naruto
+tags: ninja fiksi, karakter remaja dalam anime dan manga, tenten, naruto
 ---
 
 adalah seorang karakter fiksi dalam serial anime dan manga Naruto yang diciptakan oleh Masashi Kishimoto. Dalam cerita itu, dia adalah anggota dari Tim Guy yang terdiri dari Neji Hyuga, Rock Lee, dan dirinya sendiri.
-Dalam sesi wawancaranya di Second Official Databook , Masashi Kishimoto menyebutkan bahwa Tenten adalah salah satu tokoh yang disukainya.
+Dalam sesi wawancaranya di Second Official Databook, Masashi Kishimoto menyebutkan bahwa Tenten adalah salah satu tokoh yang disukainya.
 ## Latar Belakang
 Sejak lulus dari Akademi Ninja Konoha, Tenten memiliki tujuan untuk menjadi kunoichi legendaris seperti Tsunade, salah seorang Sannin. Setelah lulus, dia terpilih menjadi murid dari Maito Gai, bersama dengan teman kelasnya Rock Lee dan Neji Hyuuga. Sebagai tes akhir untuk menjadi seorang genin, Gai berusaha untuk mengeluarkan potensi murid-muridnya dan melihat komitmen mereka untuk sukses. Secara luar biasa, mereka bertiga berhasil lulus.
 Selama masa percobaan dan kegagalannya untuk menjadi seperti Tsunade, Tenten mencoba untuk menjadi ninja dokter, membangun kekuatan dasar dan lain-lain. Sementara setiap kegagalan membuat harga dirinya terluka, Tenten menemukan talentanya di Fūinjutsu sehingga dia mengembangkan gaya bertarungnya yang unik. Dia telah berhenti bermimpi untuk menjadi seperti Tsunade, tetapi masih tidak menyerah untuk menjadi kunoichi legendaris dengan caranya sendiri. Setelah itu, Tenten bersama teman setimnya ditawari untuk mengikuti Ujian Chuunin dengan kemungkinan untuk promosi ke tingkat Chuunin. Sayangnya, mereka saat itu memutuskan untuk melewatkan ujian tersebut dan menunggu tahun berikutnya untuk mengasah lebih jauh kemampuan mereka.

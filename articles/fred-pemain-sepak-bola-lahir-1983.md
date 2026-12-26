@@ -1,11 +1,11 @@
 ---
 title: Fred (pemain sepak bola, lahir 1983)
 category: Pemain sepak bola Brasil
-summary: Frederico Chaves Guedes , dipanggil Fred ( ) adalah seorang pemain sepak bola Brasil yang bermain sebagai penyerang untuk klub Brasil Fluminense.
-tags: pemain sepak bola brasil, pemain piala dunia fifa 2014, pemain cruzeiro ec, pemain, sepak
+summary: Frederico Chaves Guedes, dipanggil Fred adalah seorang pemain sepak bola Brasil yang bermain sebagai penyerang untuk klub Brasil Fluminense.
+tags: pemain piala dunia fifa 2014, pemain cruzeiro ec, pemain, sepak
 ---
 
-Frederico Chaves Guedes , dipanggil Fred ( ) adalah seorang pemain sepak bola Brasil yang bermain sebagai penyerang untuk klub Brasil Fluminense. Fred mencetak gol tercepat dalam sejarah sepak bola Brasil saat bermain untuk América Mineir, melawan Vila Nova selama pertandingan Copa São Paulo de Juniores. Gol itu tercetak 3,17 detik setelah pertandingan dimulai. Dia dikenal karena mampu mencetak gol dari hampir setiap sudut dan merupakan pengambil tendangan bebas yang terampil.
+Frederico Chaves Guedes, dipanggil Fred adalah seorang pemain sepak bola Brasil yang bermain sebagai penyerang untuk klub Brasil Fluminense. Fred mencetak gol tercepat dalam sejarah sepak bola Brasil saat bermain untuk América Mineir, melawan Vila Nova selama pertandingan Copa São Paulo de Juniores. Gol itu tercetak 3,17 detik setelah pertandingan dimulai. Dia dikenal karena mampu mencetak gol dari hampir setiap sudut dan merupakan pengambil tendangan bebas yang terampil.
 ## Karier
 ## Brasil & Transfer saga
 Fred menghabiskan empat musim di América-MG, sebelum ia berangkat ke Cruzeiro kota saingan di pertengahan musim 2004. Sebagai Feyenoord memiliki perjanjian dengan América, klub Belanda mendapat Magrão dari Cruzeiro, dan mempertahankan hak-hak ekonomi 10% pada Fred, dan Fred sendiri memegang 15%.

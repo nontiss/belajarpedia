@@ -1,11 +1,11 @@
 ---
 title: Kasuari gelambir ganda
 category: Burung Papua
-summary: Kasuari gelambir-ganda ( Casuarius casuarius ) adalah salah satu burung dari tiga spesies kasuari, yaitu kasuari gelambir ganda ( Casuarius casuarius ), kasuari gelambir tunggal ( Casuarius unappendiculatus ), dan kasuari kerdil ( Casuarius
-tags: burung papua, burung australia, casuarius, kasuari, gelambir
+summary: Kasuari gelambir-ganda (Casuarius casuarius) adalah salah satu burung dari tiga spesies kasuari, yaitu kasuari gelambir ganda (Casuarius casuarius), kasuari gelambir tunggal (Casuarius unappendiculatus), dan kasuari kerdil Casuarius
+tags: burung australia, casuarius, kasuari, gelambir
 ---
 
-Kasuari gelambir-ganda ( Casuarius casuarius ) adalah salah satu burung dari tiga spesies kasuari, yaitu kasuari gelambir ganda ( Casuarius casuarius ), kasuari gelambir tunggal ( Casuarius unappendiculatus ), dan kasuari kerdil ( Casuarius bennetti ). Berukuran besar dan memiliki rambut berwarna hitam yang keras dan kaku. Kulit lehernya berwarna biru dan terdapat dua buah gelambir berwarna merah pada lehernya pada kasuari gelambir ganda ( Casuarius casuarius ). Terdapat tanduk yang tinggi berwarna kecoklatan di atas kepalanya.
+Kasuari gelambir-ganda (Casuarius casuarius) adalah salah satu burung dari tiga spesies kasuari, yaitu kasuari gelambir ganda (Casuarius casuarius), kasuari gelambir tunggal (Casuarius unappendiculatus), dan kasuari kerdil (Casuarius bennetti). Berukuran besar dan memiliki rambut berwarna hitam yang keras dan kaku. Kulit lehernya berwarna biru dan terdapat dua buah gelambir berwarna merah pada lehernya pada kasuari gelambir ganda (Casuarius casuarius). Terdapat tanduk yang tinggi berwarna kecoklatan di atas kepalanya.
 ## Persebaran
 Populasi kasuari gelambir ganda tersebar di hutan hujan dataran rendah di Australia, pulau Irian dan pulau Seram di provinsi Maluku. Spesies ini merupakan satu-satunya burung dengan marga Casuarius yang terdapat di benua Australia. Pakan burung kasuari gelambir ganda terdiri dari aneka buah-buahan yang terjatuh di dasar hutan.
 ## Rupa

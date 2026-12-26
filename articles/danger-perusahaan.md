@@ -2,12 +2,12 @@
 title: Danger (perusahaan)
 category: Anak perusahaan Microsoft
 summary: Danger, Inc. adalah sebuah perusahaan yang mengkhususkan diri dalam desain hardware, software, dan layanan untuk perangkat komputer bergerak.
-tags: anak perusahaan microsoft, perusahaan yang didirikan tahun 2000, perusahaan yang berpusat di palo alto  california, danger, perusahaan
+tags: perusahaan yang didirikan tahun 2000, perusahaan yang berpusat di palo alto california, danger, perusahaan
 ---
 
 Danger, Inc. adalah sebuah perusahaan yang mengkhususkan diri dalam desain hardware, software, dan layanan untuk perangkat komputer bergerak. Produk yang paling terkenal adalah T-Mobile Sidekick (juga dikenal sebagai Danger Hiptop), yang merupakan smartphone pertama yang menangkap perhatian selebritas budaya pop dan remaja. Sidekick (hiptop) adalah seorang pelopor dalam klient-server (berbasis-"cloud") smartphone dan menciptakan pasar App (aplikasi), kemudian dipopulerkan oleh Android dan iOS. diambil alih oleh Microsoft pada 11 Februari 2008, yang dibeli dengan harga yang dikabarkan sebesar $ 500 juta (USD).
 Perusahaan ini awalnya dimulai oleh Apple Inc., WebTV dan pegawai Philips Andy Rubin, Joe Britt, dan Matt Hershenson. Rekan pendiri Andy Rubin meninggalkannya pada tahun 2003 untuk membuat perusahaan Android, yang kemudian diambil alih oleh Google.
-Setelah diambil alih oleh Microsoft, mantan staf Danger dialihkan ke Mobile Communications Business (MCB) dari Microsoft Entertainment dan Devices Division , di mana mereka bekerja pada platform ponsel masa depan yang dikenal sebagai " Project Pink " yang akhirnya akan dirilis sebagai Kin. Karena penjualan yang buruk, produksinya berhenti hanya beberapa minggu setelah rilis. Tim pengembangan Kin dialihkan ke tim Windows Phone, dan Microsoft berhenti mempromosikan perangkat tersebut.
+Setelah diambil alih oleh Microsoft, mantan staf Danger dialihkan ke Mobile Communications Business (MCB) dari Microsoft Entertainment dan Devices Division, di mana mereka bekerja pada platform ponsel masa depan yang dikenal sebagai " Project Pink " yang akhirnya akan dirilis sebagai Kin. Karena penjualan yang buruk, produksinya berhenti hanya beberapa minggu setelah rilis. Tim pengembangan Kin dialihkan ke tim Windows Phone, dan Microsoft berhenti mempromosikan perangkat tersebut.
 Pada bulan Oktober 2009, sebagian besar karyawan mantan Danger telah meninggalkan Microsoft. Sampai Maret 2013, Rubin memimpin pengembangan Android, dan membawa mantan Direktur Desain Danger Matias Duarte ke Google.
 The Register dijelaskan akuisisi Microsoft sebagai "kasus klasik kegagalan M & A, di mana perusahaan pengakuisisi telah gagal untuk mengintegrasikan baik teknologi atau orang-orang dari perusahaan yang membeli."
 ## Kehilangan data

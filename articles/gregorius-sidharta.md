@@ -1,11 +1,11 @@
 ---
 title: Gregorius Sidharta
 category: Seniman Indonesia
-summary: Gregorius Sidharta Soegijo ( ) adalah seorang pematung asal Indonesia. Di Indonesia, Gregorius Sidharta merupakan salah satu tokoh pembaruan seni patung.
-tags: seniman indonesia, pematung indonesia, pelukis indonesia, gregorius, sidharta
+summary: Gregorius Sidharta Soegijo adalah seorang pematung asal Indonesia. Di Indonesia, Gregorius Sidharta merupakan salah satu tokoh pembaruan seni patung.
+tags: pematung indonesia, pelukis indonesia, gregorius, sidharta
 ---
 
-Gregorius Sidharta Soegijo ( ) adalah seorang pematung asal Indonesia. Di Indonesia, Gregorius Sidharta merupakan salah satu tokoh pembaruan seni patung.
+Gregorius Sidharta Soegijo adalah seorang pematung asal Indonesia. Di Indonesia, Gregorius Sidharta merupakan salah satu tokoh pembaruan seni patung.
 ## Latar belakang
 Gregorius Sidharta Soegijo dilahirkan sebagai anak ketiga dari sepuluh bersaudara. Ia mulai belajar melukis di Sanggar Pelukis Rakyat, Yogyakarta. Setelah itu, ia kuliah di Akademi Seni Rupa Indonesia. Sebelum beralih ke seni patung, ia sempat mempelajari dasar-dasar melukis dari tokoh-tokoh pelukis seperti Hendra Gunawan dan Trubus pada tahun 1950-an. Pada tahun 1953, Sidharta menempuh pendidikan di Jan van Eyck Academie yang terletak di Maastricht, Belanda. Ia tinggal selama tiga tahun atas misi pendidikan oleh Gereja Katolik.
 ## Karier

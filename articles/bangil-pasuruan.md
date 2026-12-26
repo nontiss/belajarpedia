@@ -2,7 +2,7 @@
 title: Bangil, Pasuruan
 category: Ibu kota kabupaten di Jawa Timur
 summary: Bangil (Aksara Jawa: ꦧꦔꦶꦭ꧀) adalah ibu kota Kabupaten Pasuruan yang dipindahkan dari Kota Pasuruan sejak tahun 2016.
-tags: ibu kota kabupaten di jawa timur, bangil, pasuruan
+tags: bangil, pasuruan
 ---
 
 Bangil (Aksara Jawa: ꦧꦔꦶꦭ꧀) adalah ibu kota Kabupaten Pasuruan yang dipindahkan dari Kota Pasuruan sejak tahun 2016. Bangil adalah salah satu pusat ekonomi Kabupaten Pasuruan bagian barat, lokasinya berada di Jalur Pantura tepatnya di antara jalur penghubung Surabaya dan Sidoarjo menuju Kota Pasuruan. Bangil adalah kota kecil yang ramai dengan fasilitas lengkap, terdapat alun-alun, masjid agung, rumah sakit, pasar, Stadion Pogar, dan lainnya. Di kecamatan ini juga terdapat Stasiun Bangil yang merupakan stasiun terbesar di Pasuruan yang melayani pemberhentian kereta dari arah Surabaya, Malang, hingga Banyuwangi. Bangil juga merupakan kota yang bersih dan tertata hingga berkali-kali mendapatkan Piala Adipura di kategori kota kecil.

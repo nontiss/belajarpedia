@@ -2,7 +2,7 @@
 title: Kakawin Bhomântaka
 category: Kakawin
 summary: Kakawin Bhomântaka atau juga disebut sebagai Kakawin Bhomakawya adalah sebuah kakawin dalam bahasa Jawa Kuno. Kakawin ini merupakan salah satu yang terpanjang dalam Sastra Jawa Kuno, panjangnya mencapai 1.492 bait.
-tags: kakawin, ntaka
+tags: ntaka
 ---
 
 Kakawin Bhomântaka atau juga disebut sebagai Kakawin Bhomakawya adalah sebuah kakawin dalam bahasa Jawa Kuno. Kakawin ini merupakan salah satu yang terpanjang dalam Sastra Jawa Kuno, panjangnya mencapai 1.492 bait. Isinya ialah kisah cerita peperangan antara Prabu Kresna dan sang raksasa Bhoma.
@@ -22,7 +22,7 @@ Pertapaan-pertapaan yang dirusak oleh bala Naraka dilukiskan; para raksasa menci
 Samba lalu berlawat pada sebuah pertapaan terpencil dan bercengkerama di sana. Sebuah pertapaan dilukiskan. Sisa-sisa kaum raksasa menyerang kembali; mereka berhasil dipukul mundur oleh para tapa dan Samba. Perjalanan lalu dilanjutkan ke tempat larangan Wiśwamitra; Sāmba disambut di sana.
 ## Dharmadewa dan Yajñawatī 14-29
 Seorang siswa Wiśwamitra, Guņadewa, menceritakan tentang komunitas di pegunungan, termasuk yang sekarang telah ditinggalkan dan sebelumnya dihuni oleh putra batara Wisnu, Dharmadewa yang merupakan kekasih Yajñawatī.
-Sāmba teringat bahwa ia pernah terlahirkan sebagai Dharmadewa dan bagaimana ia meninggalkan Yajñawatī. Ia lalu berusaha keras untuk menemukannya, dan Guņadewa memberinya pelajaran akan anitya . Semetara itu Tilottamā, seorang bidadari datang. Sāmba mengenalnya sebagai dayang Yajñawatī.
+Sāmba teringat bahwa ia pernah terlahirkan sebagai Dharmadewa dan bagaimana ia meninggalkan Yajñawatī. Ia lalu berusaha keras untuk menemukannya, dan Guņadewa memberinya pelajaran akan anitya. Semetara itu Tilottamā, seorang bidadari datang. Sāmba mengenalnya sebagai dayang Yajñawatī.
 Tilottamā memberi tahu bahwa Yajñawatī telah lahir kembali sebagai seorang putri, tetapi sekarang ia dicekal oleh Naraka. Tilottamā tahu ia dicekal di mana dan berjanji akan mengantar Sāmba.
 Lalu kecantikan sang putri diperikan; Saharşā berkata bahwa ia sudah datang. Sang putri lalu menyiapkan diri.
 Sāmba dan Tillottamā datang; Tilottamā yang pertama masuk dan mendatangi sang putri yang mengharapkan kekasihnya. Sāmba masuk, tetapi sang putri kelihatannya enggan menjumpainya.
@@ -69,7 +69,7 @@ Setelah dihidupkan kembali, mereka mengira perang masih berlangsung; Kresna mela
 Kresna berpulang ke Dwārawatī dan asmanya yang termasyhur dikenal kembali.
 Para ksatria diberi penghargaan dan hadiah. Para pangeran diberi anugerah pula; Sāmba juga diberi hadiah dan Suratha diberi seorang tuan putri untuk diperistri. Keberanian Kresna dikenal seluruh dunia. Ia lalu bersanggama dengan empat putri pada waktu yang bersamaan sebagai Wisnu. Semua kasta melaksanakan kewajiban mereka.
 ## Ajaran anitya
-Kakawin Bhomântaka sarat dengan ajaran-ajaran yang berhubungan dengan agama Hindu dan Buddha. Salah satu ajaran yang dibahas dalam kakawin ini dan akan dibahas lebih lanjut adalah suatu uraian mengenai "anitya" atau sering kali diterjemahkan dengan “ketidakkekalan” atau “fana” dalam bahasa Indonesia (Inggris impermanence ). Ajaran ini terdapat pada pupuh 17 di mana sang Gunadewa yang merupakan seorang putra pertapa mengajari sang Sāmba. Di bawah diberikan kutipan pupuh ini dalam bahasa Jawa Kuno beserta terjemahannya.
+Kakawin Bhomântaka sarat dengan ajaran-ajaran yang berhubungan dengan agama Hindu dan Buddha. Salah satu ajaran yang dibahas dalam kakawin ini dan akan dibahas lebih lanjut adalah suatu uraian mengenai "anitya" atau sering kali diterjemahkan dengan “ketidakkekalan” atau “fana” dalam bahasa Indonesia (Inggris impermanence). Ajaran ini terdapat pada pupuh 17 di mana sang Gunadewa yang merupakan seorang putra pertapa mengajari sang Sāmba. Di bawah diberikan kutipan pupuh ini dalam bahasa Jawa Kuno beserta terjemahannya.
 ## Suntingan teks
 Kakawin Bhomântaka pertama kali diterbitkan oleh sang pakar sastra Jawa Kuno dari Prusia, Friedrich pada tahun 1852 menggunakan aksara Jawa. Namun terjemahan pertama, dalam bahasa Belanda, baru muncul pada tahun 1946 dan digarap oleh Teeuw. Lalu hampir 60 tahun kemudian, Teeuw bersama Robson menyajikan terjemahan dalam bahasa Inggris.
 

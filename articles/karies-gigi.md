@@ -2,7 +2,7 @@
 title: Karies gigi
 category: Gigi
 summary: Karies gigi adalah sebuah penyakit infeksi bakteri yang merusak struktur jaringan keras gigi. Penyakit ini ditandai dengan lesi putih yang dapat berkembang menjadi kavitas/lubang.
-tags: gigi, penyakit gigi dan mulut, patologi mulut, karies
+tags: penyakit gigi dan mulut, patologi mulut, karies
 ---
 
 Karies gigi adalah sebuah penyakit infeksi bakteri yang merusak struktur jaringan keras gigi. Penyakit ini ditandai dengan lesi putih yang dapat berkembang menjadi kavitas/lubang. Jika tidak ditangani, penyakit ini dapat menyebabkan nyeri, kematian saraf gigi (nekrosis), hingga infeksi periapikal dan infeksi sistemik. Berbagai bukti telah menunjukkan bahwa penyakit ini telah dikenal sejak zaman perunggu, zaman besi, dan zaman pertengahan. Kini, karies gigi menjadi salah satu penyakit gigi dan mulut paling umum di seluruh dunia.

@@ -1,11 +1,11 @@
 ---
 title: Paus Stefanus VI
 category: Pemimpin agama Katolik
-summary: Paus Stefanus VI ( ; meninggal Agustus 897) adalah uskup Roma dan penguasa Negara Kepausan dari 22 Mei 896 hingga kematiannya pada Agustus 897.
-tags: pemimpin agama katolik, kematian 897, paus, stefanus
+summary: Paus Stefanus VI (meninggal Agustus 897) adalah uskup Roma dan penguasa Negara Kepausan dari 22 Mei 896 hingga kematiannya pada Agustus 897.
+tags: kematian 897, paus, stefanus
 ---
 
-Paus Stefanus VI ( ; meninggal Agustus 897) adalah uskup Roma dan penguasa Negara Kepausan dari 22 Mei 896 hingga kematiannya pada Agustus 897. Ia paling dikenal karena memprakarsai Sinode Jenazah, yang pada akhirnya menyebabkan kejatuhan dan kematiannya.
+Paus Stefanus VI (meninggal Agustus 897) adalah uskup Roma dan penguasa Negara Kepausan dari 22 Mei 896 hingga kematiannya pada Agustus 897. Ia paling dikenal karena memprakarsai Sinode Jenazah, yang pada akhirnya menyebabkan kejatuhan dan kematiannya.
 ## Latar Belakang
 Stefanus VI lahir di Roma pada awal abad ke-9. Informasi tentang keluarganya dan kehidupan awalnya sangat terbatas, tetapi diketahui bahwa ia adalah seorang pastor yang memiliki latar belakang teologi dan hukum kanon. Sebelum diangkat sebagai Paus, ia melayani sebagai Uskup Anagni, sebuah keuskupan penting di wilayah Latium. Ia dianggap sebagai seorang yang berpengalaman dalam administrasi gerejawi dan dekat dengan faksi politik tertentu yang mendukung Wangsa Spoleto.
 ## Konteks Historis

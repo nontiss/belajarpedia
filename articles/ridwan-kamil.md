@@ -1,11 +1,11 @@
 ---
 title: Ridwan Kamil
 category: Kutipan
-summary: Mochamad Ridwan Kamil (lahir 4 Oktober 1971), dikenal dengan sapaan Kang Emil atau diinisialkan dengan singkatan RK , adalah seorang arsitek dan politisi Indonesia. Ia pernah menjabat sebagai Gubernur Jawa Barat sejak 2018 sampai 2023.
+summary: Mochamad Ridwan Kamil (lahir 4 Oktober 1971), dikenal dengan sapaan Kang Emil atau diinisialkan dengan singkatan RK, adalah seorang arsitek dan politisi Indonesia. Ia pernah menjabat sebagai Gubernur Jawa Barat sejak 2018 sampai 2023.
 tags: tokoh indonesia, ibu kota nusantara, transkrip video youtube, ridwan, kamil
 ---
 
-Mochamad Ridwan Kamil (lahir 4 Oktober 1971), dikenal dengan sapaan Kang Emil atau diinisialkan dengan singkatan RK , adalah seorang arsitek dan politisi Indonesia. Ia pernah menjabat sebagai Gubernur Jawa Barat sejak 2018 sampai 2023.
+Mochamad Ridwan Kamil (lahir 4 Oktober 1971), dikenal dengan sapaan Kang Emil atau diinisialkan dengan singkatan RK, adalah seorang arsitek dan politisi Indonesia. Ia pernah menjabat sebagai Gubernur Jawa Barat sejak 2018 sampai 2023.
 ## Kutipan
 - Saya jadi walikota mencoba menjawab permasalahan masyarakat, dan selalu membayangkan kalau saya menjadi masyarakat. - ia menjelaskan ketika menjadi walikota berusaha untuk mendekatkan "jarak" dengan masyarakat.
 - Karena negeri ini sudah melewati sebuah tahapan, di mana teknologi bukan lagi masalah. - komentarnya terhadap pilihannya dalam mengoptimalkan media sosial dalam berkomunikasi dengan warga.
@@ -20,7 +20,7 @@ karena kan, mohon maaf, suka dijadikan bahan perdebatan
 yang kadang-kadang dasarnya tidak valid
 hanya dasar suka-tidak suka
 gitu itu enggak ilmiah
-Pertama begini, IKN itu sangat penting , ya
+Pertama begini, IKN itu sangat penting, ya
 itu harga diri sebuah bangsa
 Masa ada bangsa tidak punya ibu kota negara kan?
 pasti punya
@@ -131,18 +131,18 @@ Nah, kalau IKN ini pindah sebenarnya membantu Jakarta
 apa problem Jakarta hari ini?
 kemacetan, polusi, betul? ketimpangan, dan lain sebagainya
 poinnya, bukan kita meninggalkan masalah, dengan katanya
-'Pindah ke IKN sama dengan meninggal[kan]..., apa, ...
+'Pindah ke IKN sama dengan meninggal[kan]..., apa,...
 masalah kok ditinggal, bukan diselesaikan?', gitu kan
 Apa pun yang mengurangi beban Jakarta, itu [adalah sebuah] solusi
 dengan pindah ke IKN memang tidak menyelesaikan 100%
-tapi sudah ..., ibarat ya,
+tapi sudah..., ibarat ya,
 kalau kita nahan beban nih pakai tas ransel, gitu kan
 ini kilogram berat beban kita sudah berkurang, dengan konsep IKN
 walaupun beban beratnya masih ada
 Apa solusinya supaya tidak polusi, tidak macet?
 kalau saya, ya, ngusulin work from home itu dipermanenkan
 untuk industri-industri tertentu
-jangan pas COVID kita bisa work from anywhere , [work] from home
+jangan pas COVID kita bisa work from anywhere, [work] from home
 paska-COVID balik lagi, ya, 9 to 5 di corporate
 menurut saya enggak begitu
 Mohon maaf, ya
@@ -150,7 +150,7 @@ waktu saya gubernur [Jawa Barat]
 provinsi yang pertama membolehkan work from anywhere ke PNS
 secara resmi, legal, itu Jawa Barat
 konsepnya 4-1, empat [hari] kerja [di kantor], satu [hari kerja] di anywhere
-3-2, tiga [hari] kerja [di kantor], dua [hari kerja] di anywhere , gitu ya, dan seterusnya
+3-2, tiga [hari] kerja [di kantor], dua [hari kerja] di anywhere, gitu ya, dan seterusnya
 jadi kita ini harus berubah
 Nah, jadi beban Jakarta akan berkurang, ya
 bayangkan kalau [ibu kota] sudah pindah
@@ -163,7 +163,7 @@ karena ada 163 triliun aset pemerintah pusat di Jakarta
 yang bisa dimanfaatkan secara teknis 300 triliunan, mayoritas di Monas
 bayangkan di Monas tiba-tiba jadi pedestrianisasi, gitu ya
 gedung-gedung Kementerian tiba-tiba ada yang jadi RTH
-jadi museum, ada [yang] jadi ...
+jadi museum, ada [yang] jadi...
 itu, ngurangin beban banyak sekali
 Nah, jadi,
 Jakarta, poin saya, akan mendapat banyak benefit
@@ -196,7 +196,7 @@ Lalu, saya kemarin ngusulin [ada] kayak [Taman Impian] Jaya Ancolnya
 pokoknya hiburan
 apa punlah ya
 Nah, berikutnya
-IKN harus ada batas yang memadai , ya
+IKN harus ada batas yang memadai, ya
 saya bilang jangan kegedean
 maka IKN itu segede Kota Bandung lahannya
 sebelumnya ngapain gede-gedean, cukup ya
@@ -240,7 +240,7 @@ Nah, kemudian, berikutnya
 IKN ini harus kelas dunia
 Ciri kelas dunia artinya harus terbaik dalam semua hal
 Kita bagi tiga: [ green, smart, livable ]
-[pertama,] terbaik sebagai Green City , ya
+[pertama,] terbaik sebagai Green City, ya
 definisi Green itu bukan hanya pohonnya banyak, ya
 Green itu juga dalam sistem teknologinya
 Jadi selain kawasannya hijau
@@ -256,7 +256,7 @@ kalau masih pakai mobil bensin nanti diberhentikan di pintu tol
 Anda harus geser antara naik taksi listrik atau naik bis listrik
 atau memang Anda dari awal sudah pakai mobil listrik
 sehingga zero emission diharapkan terjadi di sana, ya
-Jadi yang pertama itu Green , ya
+Jadi yang pertama itu Green, ya
 Green dalam artian terlihat hijau dan juga as a system
 kan sudah kelas dunia, kalau begitu
 di mana di dunia yang kecuali di Tiongkok ya
@@ -268,11 +268,11 @@ itu satu
 Kedua yang kita jaga adalah Smart digital nya, oke
 maka di sana, ya, kantor-kantor itu nanti layout nya enggak kayak kantor-kantor
 lebih kayak google-googlean
-bisa flexible space , gitu ya
+bisa flexible space, gitu ya
 jadi anak-anak PNS-nya, orang swastanya juga begitu
 wi-fi, kerja
 karena kita berubah, kan, kelas dunia, ya
-Nah yang ketiganya setelah green [city] , smart [city] , ya
+Nah yang ketiganya setelah green [city], smart [city], ya
 tentunya yang kita cari juga adalah faktor dari sisi inovasi arsitekturnya
 jadi arsitektur di sana harus yang terbaik, terkeren
 enggak boleh kalah sama Dubai
@@ -312,21 +312,21 @@ Oh, canggih, pesan-pesan apa-apa
 Oh, ternyata orang banyak jalan kaki
 jangan sebaliknya
 udah enggak Hijau
-udah enggak smart , gitu ya
+udah enggak smart, gitu ya
 udah enggak walkable
 bangunannya B aja
 harga diri kita enggak ada
 Nah, itulah janji IKN kepada bangsa ini
-menjadikan IKN sebagai kota terbaik [di] dunia , ya
+menjadikan IKN sebagai kota terbaik [di] dunia, ya
 menyelesaikan janji sejarah
 yang dulu dijanjikan oleh Bung Karno
 dijanjikan oleh Pak Harto
 tidak selesai
 dituntaskan di zaman Pak Jokowi
 dan jangan berharap IKN beres dalam 5 tahun
-Washington DC itu butuh 50 sampai 100 tahun untuk ...
-to become the real city , ya
-jadi jangan ..., hidup jangan berharap instan, itu poin saya
+Washington DC itu butuh 50 sampai 100 tahun untuk...
+to become the real city, ya
+jadi jangan..., hidup jangan berharap instan, itu poin saya
 tapi tahun depan bulan Agustus saat proklamasi kemerdekaan dirayakan di 2024
 itu kantor pemerintahannya sudah semua [pindah]
 polisi udah pindah
@@ -378,7 +378,7 @@ Jadi siapa pun nanti presidennya, menurut saya, ya
 harus paham sejarah ini, ya
 Jangan semua dibalik-kanankan atas nama politik
 Bangsa ini harus belajar menghormati pencapaian pemimpin sebelumnya
-Jangan ...
+Jangan...
 Saya sebagai gubernur Jawa Barat, ya
 selalu [me]muji-muji gubernur sebelumnya
 karena itu haknya
@@ -392,7 +392,7 @@ Nah, kita harus belajar seperti itu, ya
 bahwa bangsa ini harus melakukan keberlanjutan
 Saya kira itu.
 Moderator:
-Tadi Kang Emil kan spill , kira-kira
+Tadi Kang Emil kan spill, kira-kira
 [IKN] jangan terlalu besar, jangan terlalu kecil, kurang lebih 2-3 juta penduduk, livable
 nah, Kang, boleh gak dielaborasi lebih banyak, kira-kira nih,
 Tadi kan Kang Emil juga bicara soal ada mobil listrik gitu
@@ -401,7 +401,7 @@ terus kira-kira bentuk bangunannya yang dikatakan hijau tuh seperti apa sih Kang
 seperti apa sih kang, kurang lebih, silakan
 Ridwan Kamil:
 Terima kasih
-tadi kan saya sudah statement , ya
+tadi kan saya sudah statement, ya
 bangsa ini berjanji ke dunia ingin bikin kota kelas dunia
 Menurut saya momentumnya tuh sekarang
 Kapan laginya tuh nggak bisa
@@ -411,7 +411,7 @@ Kenapa?
 Karena seluruh energi negara itu difokuskan ke satu titik tadi namanya IKN, ya
 Kalau kita pakai hukum pasar
 (misalkan BSD
-misalkan kita bikin, apa, kota sebelah BSD itu ...)
+misalkan kita bikin, apa, kota sebelah BSD itu...)
 itu butuh puluhan tahun, ya
 untuk sampai ke level segitu, kira-kira
 Nah, IKN ini akseleratif
@@ -423,14 +423,14 @@ diangkat jadi kurator bulan lalu [November 2023]
 Apa tugas kurator pembangunan IKN?
 Tugasnya memastikan antara cita-cita dengan praktek di lapangan tuh nyambung, paham ya
 jadi saya itu dibayar untuk komen, gitu
-kemiringan, ini kurang hijau, ini kurang keren, ini ..., gitu kan
+kemiringan, ini kurang hijau, ini kurang keren, ini..., gitu kan
 Jadi itu tugas kurator
 Jadi semua bangunan di IKN harus [di] approve oleh saya atas nama presiden
 Jadi presiden sekarang rada tenang, gitu ibaratnya
-Ada saya yang memastikan cita-cita itu ...
-karena kalau sudah turun ..., maaf ya
-cita-cita Green , tadi
-cita-cita Smart , livable
+Ada saya yang memastikan cita-cita itu...
+karena kalau sudah turun..., maaf ya
+cita-cita Green, tadi
+cita-cita Smart, livable
 turun ke gorong-gorongnya
 [turun] ke finishing bangunannya dengan ribuan bangunan, itu kan susah, gitu
 Nah, itu saya klarifikasi dulu terkait [pertanyaan]
@@ -477,7 +477,7 @@ karena waktu orang [arsitektur] datang, tuh
 visinya tuh masih visi kota hari ini, bukan kota masa depan
 jadi keren-kerenan bentuk, gitu kan
 Kalau saya bilang, ini forest city
-forest nya dulu, baru city , kira-kira gitu
+forest nya dulu, baru city, kira-kira gitu
 Kemudian dengan [datangnya] era digital,
 wahai para Gen-Z se-Indonesia Raya,
 kamu tuh bisa work from anywhere
@@ -491,7 +491,7 @@ dengan kualitas kelas dunia
 koneksinya pasti kelas dunia
 terus kamu [bisa] ngapain aja
 Sekarang di Bali contohnya, digital nomad
-Saya punya teman nih, digital marketer , Mbak, di sana
+Saya punya teman nih, digital marketer, Mbak, di sana
 dia karyawannya 40
 tadinya di Jakarta, gara-gara COVID pindah ke Bali
 dia bisa ngendaliin proyeknya
@@ -508,7 +508,7 @@ tapi hidupnya lebih sehat
 Kenapa?
 5 minute city konsepnya
 ke mana-mana jaraknya 5 menit, oke
-dari rumah ke mall , ibaratnya buat belanja
+dari rumah ke mall, ibaratnya buat belanja
 terus ada bis listrik
 (kalau enggak punya kendaraan sendiri)
 kalau bisa jalan kaki
@@ -534,7 +534,7 @@ Semua yang namanya oposisi, mau bagus mau enggak
 pasti bilang "tidak"
 Itu rumusnya; demokrasi, ya
 tapi kalau sudah mayoritas "Oke"
-diketok palu ...
+diketok palu...
 'Pak, saya kan enggak nyoblos Pak Jokowi.
 Dia bukan presiden saya,' misalnya suka ada gitu, ya
 Ya, enggak bisa
@@ -553,7 +553,7 @@ jadi siapa pun presidennya, [harus] melanjutkan
 tidak boleh memberhentikan
 tidak boleh membalik-kanankan
 Saya kira ini harapan saya, ya
-supaya bangsa ini belajar selalu move on , gitu
+supaya bangsa ini belajar selalu move on, gitu
 memperbaiki
 karena setiap pemimpin pasti punya kebaikan-kebaikan yang perlu dilanjutkan
 terima kasih
@@ -593,25 +593,25 @@ dan 300 triliun yang siap dikonversi secepatnya
 itu tuh masih berbentuk tata uang
 jadi masih matematika aja
 belum tata ruang
-jadi, jangan gini ...
+jadi, jangan gini...
 oh, ini jadi apa, jadi apa
 enggak bisa
 harus oleh Gubernur Jakarta dulu
 visinya apa?
-klaster Monas ...
+klaster Monas...
 jadi jangan diketeng-keteng, maaf ya, istilah saya, ya
-diketeng-keteng ini jadi ..., ya
+diketeng-keteng ini jadi..., ya
 Ini visinya apa dulu?
 apa jadi CBD baru kayak Sudirman?
 Ya udah, berarti full kantor-kantor swasta lagi, kan
 Gen-Z-Gen-Z itu yang digital-digital mungkin [bisa] ngambil kantor bekas menteri Kominfo, mungkin gitu ya
-ngantornya di bekas menteri ..., Kementerian BUMN
+ngantornya di bekas menteri..., Kementerian BUMN
 kalau visi tata ruang Jakartanya menyatakan itu CBD
 atau visi tata ruangnya itu menjadi pariwisata
 kemarin saya bilang sama Pak Jokowi ini
 Istana Merdeka, kan
 nanti jadi apa? kan gitu ya
-kalau dia jadi ..., visi Jakartanya jadi pariwisata
+kalau dia jadi..., visi Jakartanya jadi pariwisata
 Istana Merdeka bisa jadi museum, kan?
 kan ada ribuan itu, ribuan lukisan warisan Bung Karno sekarang di gudang, ya
 saking banyaknya
@@ -644,7 +644,7 @@ satu: lingkungannya sudah kayak hutan, oke
 kedua: bangunannya itu setengahnya “menghilang”
 karena tiap balkon ada taman kecil unitnya
 di atasnya ada kebun
-jadi atapnya itu enggak atap ... Maaf ya, kayak Sudirman Thamrin yang menjulang-menjulang
+jadi atapnya itu enggak atap... Maaf ya, kayak Sudirman Thamrin yang menjulang-menjulang
 kita lihat hutan kecil di atas bangunannya, gitu
 kemudian si lantai dasarnya ngangkang
 sehingga angin mengalir, kan
@@ -661,7 +661,7 @@ sehingga trotoarnya pasti hidup
 kota yang baik pada Magrib masih ramai
 kalau pada Magrib sudah sepi
 artinya kotanya tidak livable
-itu ada di contoh ...,
+itu ada di contoh...,
 itu makanya saya akan ambil proyek ini
 untuk saya tunjukkan kepada calon investor yang sekarang ngantri itu
 ini tolong diikuti
@@ -703,17 +703,17 @@ Nah, green bangunan itu tadi yang saya ilustrasikan secara kata-kata ya
 karena arsitektur kan harus ada visual sebenarnya
 itu yang Pakubuwono Nusantara kira-kira begitu
 Jadi itu dulu komponennya
-dan nanti setiap bangunan harus tersertifikat yang ..., apa
-kalau di kita green ship , kalau tidak salah, ya
+dan nanti setiap bangunan harus tersertifikat yang..., apa
+kalau di kita green ship, kalau tidak salah, ya
 jadi memastikan energinya, daur ulang airnya, sumber listriknya
 itu dimayoritaskan juga punya sistem yang green tadi
-pemilihan material, construction methodology , gitu kan
+pemilihan material, construction methodology, gitu kan
 kalau bisa lokal semua
-karena kalau terlalu jauh-jauh kan ada carbon footprint , kan
+karena kalau terlalu jauh-jauh kan ada carbon footprint, kan
 ngangkut dari mana gitu, kan
 boros bensin, ini lagi, ini lagi
 Jadi kita membuat definisi green itu bukan visualnya saja, ya
-bukan 'Oh, saya mau bikin green building . Ya udah beli cat hijau aja'
+bukan 'Oh, saya mau bikin green building. Ya udah beli cat hijau aja'
 tapi dari konstruksinya, sumber materialnya, sistem energinya, sampai ke visualnya memenuhi syarat sebagai green architecture
 itu yang saya jaga
 Saya bilang ke Pak Jokowi
@@ -721,7 +721,7 @@ Saya bilang ke Pak Jokowi
 'Saya akan bikin tim', ya
 Tim yang akan memastikan semua proposal masuk itu lolos, itu
 kalau lolos berarti kita tenang
-Nah, ini sedang akan di-SK-kan oleh ..., di-Keppres-kan oleh Pak Jokowi
+Nah, ini sedang akan di-SK-kan oleh..., di-Keppres-kan oleh Pak Jokowi
 "Tim Penasihat Pembangunan IKN”
 versi hari ini hanya Ridwan Kamil sendirian
 ...[kuratornya]
@@ -733,13 +733,13 @@ Nah, yang berikutnya kota ini kan harus produktif
 sehari bisa 5 meeting
 coba cek ke orang Jakarta, sehari berapa meeting
 maksimal tiga, misalkan ya
-untuk produktif hidupnya, sehari 5 meeting , 7 meeting
+untuk produktif hidupnya, sehari 5 meeting, 7 meeting
 mobilitas itu menjadi penting
 maka 5 minute city itulah yang akan menjamin Anda hidup produktif
 Saya punya teman, Mbak
 kerjanya lawyer di GKBI, tahu kan
 di, apa, Semanggi
-dia cuman mau nge- gym , zaman dulu, ya
+dia cuman mau nge- gym, zaman dulu, ya
 ke mana? ke Plaza Semanggi, mau nge- gym
 dia [harus] mutar dulu kan, naik mobil macet-macetan
 muter di bundaran HI, kan
@@ -760,7 +760,7 @@ Makanya orang Hongkong jarang ingkar janji
 Enggak ada alasan, 'Oh, macet', enggak bisa
 Nah, the best example dari seluruh dunia ini, mbak
 sedang divisikan ada semuanya di IKN
-tinggal ..., (ini orang Indonesia, ya,
+tinggal..., (ini orang Indonesia, ya,
 antara narasi dengan aksi kadang-kadang suka enggak nyambung, kadang-kadang)
 itu tugas saya memastikan narasi dan aksi di lapangan sesuai
 saya bilang ke Jokowi
@@ -778,7 +778,7 @@ Perkenalkan nama saya Vian
 Saya dari zando agency
 pertanyaan saya tadi kan
 kita kan udah ngomongin tentang lingkungan nih
-tentang forest , semuanya
+tentang forest, semuanya
 pertanyaan saya itu:
 apa dampak yang diantisipasi dalam perubahan pembangunan ini
 silakan Kang Emil
@@ -812,7 +812,7 @@ Nah, itu juga selalu diingatkan
 makanya WWF ikutan, kalau enggak salah, ya, tolong dicek, ya
 silakan semua berpartisipasi gitu
 jangan hanya nunjuk-nunjuk
-komen-komen tanpa ...
+komen-komen tanpa...
 makanya acara saya pagi ini adalah mengklarifikasi tadi, ya
 saya baca, kan, di komen-komen netizen tuh
 'Oh, macam-macam'
@@ -846,15 +846,15 @@ jadi menyisakan, apa namanya, Lumpur
 dan itu di di jalur warga
 di Jalur masyarakat
 nah Kang Emil melihat ini seperti apa
-artinya untuk mengatasi ...
+artinya untuk mengatasi...
 satu sisi adanya pembangunan IKN
 tapi di sisi lain menyisakan debu dan, apa namanya, becek di sekitar warga, begitu Kang Emil
 Nah, kira-kira untuk mengatasi hal itu seperti apa
 Terima kasih
 Ridwan Kamil:
 Ya gini, yang pertama
-kalau saya investor, saya pasti wait and see , oke
-benar enggak nih..., yakin enggak ..., gitu kan
+kalau saya investor, saya pasti wait and see, oke
+benar enggak nih..., yakin enggak..., gitu kan
 maka yang minat asing itu memang sudah banyak
 udah ada LOI, istilahnya letter of intent
 suratnya itu sudah ada
@@ -945,7 +945,7 @@ semua cita-cita, semua hal-hal terbaik itu
 seperti yang dijanjikan itu hadir
 karena harga diri bangsa kita
 akan ada pada saat IKN ini sukses
-Kita akan naik kelas menjadi sebuah bangsa ...
+Kita akan naik kelas menjadi sebuah bangsa...
 sampai hari ini kan, misalkan
 presiden tinggal di istana bikinan penjajah, betul?
 itu kalau di zoom keriwil-keriwilnya itu

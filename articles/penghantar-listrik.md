@@ -1,11 +1,11 @@
 ---
 title: Penghantar listrik
 category: Teknik elektro
-summary: Penghantar listrik ( ) adalah suatu material yang mudah menghantarkan arus listrik. Sifat hantarannya adalah memindahkan elektron-elektron dari satu titik kelistrikan ke titik kelistrikan lainnya secara mudah.
-tags: teknik elektro, listrik, penghantar
+summary: Penghantar listrik adalah suatu material yang mudah menghantarkan arus listrik. Sifat hantarannya adalah memindahkan elektron-elektron dari satu titik kelistrikan ke titik kelistrikan lainnya secara mudah.
+tags: listrik, penghantar
 ---
 
-Penghantar listrik ( ) adalah suatu material yang mudah menghantarkan arus listrik. Sifat hantarannya adalah memindahkan elektron-elektron dari satu titik kelistrikan ke titik kelistrikan lainnya secara mudah. Kegunaan utama dari penghantar listrik adalah mengalirkan arus listrik. Penghantar listrik memiliki inti atom dengan elektron yang terikat secara lemah dan dapat bergerak secara bebas. Proses penghantaran listrik terjadi ketika material yang bermuatan positif dihubungkan dengan penghantar listrik. Interaksi yang timbul ialah perpindahan elektron dari penghantar listrik ke material yang bermuatan positif. Pengaliran arus listrik secara mudah melalui penghantar listrik disebabkan kandungan muatan listrik mudah bergerak saat timbul medan listrik meski dalam jumlah yang sangat kecil. Medan listrik pada penghantar bernilai nol selama tidak teraliri listrik.
+Penghantar listrik adalah suatu material yang mudah menghantarkan arus listrik. Sifat hantarannya adalah memindahkan elektron-elektron dari satu titik kelistrikan ke titik kelistrikan lainnya secara mudah. Kegunaan utama dari penghantar listrik adalah mengalirkan arus listrik. Penghantar listrik memiliki inti atom dengan elektron yang terikat secara lemah dan dapat bergerak secara bebas. Proses penghantaran listrik terjadi ketika material yang bermuatan positif dihubungkan dengan penghantar listrik. Interaksi yang timbul ialah perpindahan elektron dari penghantar listrik ke material yang bermuatan positif. Pengaliran arus listrik secara mudah melalui penghantar listrik disebabkan kandungan muatan listrik mudah bergerak saat timbul medan listrik meski dalam jumlah yang sangat kecil. Medan listrik pada penghantar bernilai nol selama tidak teraliri listrik.
 ## Sifat atomik
 ## Lebar celah pita
 Penghantar listrik memiliki celah pita valensi yang sangat kecil dan tipis sehingga elektron valensi pada atom dapat berpindah dengan mudah ke atom yang lain dengan menggunakan energi yang sangat sedikit. Elektron yang bergerak secara bebas dari satu orbital atom ke orbital atom yang lainnya secara terus-menerus menyebabkan hantaran listrik. Orbital yang ditinggal oleh elektron disebut sebagai lubang. Orbital atom lain berikutnya akan mengalami lubang yang sama dengan orbital pertama karena mengalami pengurangan jumlah elektron. Proses ini berlangsung secara terus-menerus sehingga timbul aliran listrik.
@@ -32,8 +32,8 @@ Penangkal petir digunakan untuk mengalihkan arah sambaran petir menuju ke bagian
 ## Kapasitor elektrostatik
 Dalam bidang elektrostatika, penghantar listrik digunakan sebagai kapasitor yang menyimpan muatan listrik. Penyimpanan muatan listrik dilakukan dengan memberikan sebuah potensial listrik seperti baterai.
 ## Buku bersejarah
-- William Henry Preece. On Electrical Conductors . 1883.
-- Oliver Heaviside. Electrical Papers . Macmillan, 1894.
+- William Henry Preece. On Electrical Conductors. 1883.
+- Oliver Heaviside. Electrical Papers. Macmillan, 1894.
 ## Buku referensi
 - Annual Book of ASTM Standards: Electrical Conductors. American Society for Testing and Materials. (every year)
 - IET Wiring Regulations. Institution for Engineering and Technology. wiringregulations.net

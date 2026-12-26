@@ -11,7 +11,7 @@ Sebelah Utara: Kota Bandung
 Sebelah Timur: Kecamatan Bojongsoang
 Sebelah Selatan: Desa Citeureup
 Sebelah Barat: Kelurahan Pasawahan
-Luas Wilayah : 196,2 Ha
+Luas Wilayah: 196,2 Ha
 a. Tanah Pemukiman (±): 127,53 Ha
 b. Tanah Sawah: 23,544 Ha
 c. Tanah Basah: 5,886 Ha
@@ -45,7 +45,7 @@ Kambing: 15 Ekor: 3 Orang
 Angsa: 8 Ekor: 5 Orang
 Burung: 127 Ekor: 15 Orang
 ## Bidang Perikanan
-Kolam : 5 Unit : Ikan Campuran Lokal.
+Kolam: 5 Unit: Ikan Campuran Lokal.
 ## Sumber Daya Air
 Potensi dan Sumber Daya Air: Air tanah
 Sumber Air Bersih: Air tanah
@@ -110,7 +110,7 @@ c. POS KAMLING: 6 Unit
 ## b.Badan Permusyawaratan Desa (BPD)
 1. Ketua: H. DARWINTO DUNA, SH
 2. Sekretaris: SURYANA
-3. Anggota : H. ADE TARYAN, SH
+3. Anggota: H. ADE TARYAN, SH
 4. Anggota: KOSASIH, S. Sos
 5. Anggota: CICIN
 6. Anggota: TITIN
@@ -200,7 +200,7 @@ Wartel: -
 Warnet: 4 unit
 HP: Ada
 Sinyal HP: Bagus
-Kantor POS : -
+Kantor POS: -
 TV Pribadi: Banyak
 Radio Desa: Ada
 Radio Pribadi: -

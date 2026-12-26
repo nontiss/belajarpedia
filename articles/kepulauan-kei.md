@@ -2,7 +2,7 @@
 title: Kepulauan Kei
 category: Kepulauan Kei
 summary: Kepulauan Kei adalah gugusan pulau di kawasan tenggara Kepulauan Maluku yang kini termasuk dalam wilayah Provinsi Maluku, Indonesia.
-tags: kepulauan kei, pulau di maluku, pulau di kepulauan maluku, kepulauan
+tags: pulau di maluku, pulau di kepulauan maluku, kepulauan
 ---
 
 Kepulauan Kei adalah gugusan pulau di kawasan tenggara Kepulauan Maluku yang kini termasuk dalam wilayah Provinsi Maluku, Indonesia. Sejak dulu Kepulauan Maluku tersohor sebagai kepulauan rempah-rempah karena merupakan daerah yang mula-mula menghasilkan pala, fuli, dan cengkeh, yakni rempah-rempah yang diminati bangsa-bangsa Eropa pada abad ke-16.
@@ -20,7 +20,7 @@ Kepulauan Kei terdiri atas sejumlah pulau, di antaranya adalah
 - Kuur
 - Taam
 - Tayandu atau Tahayad
-Setelah Pemekaran Kota Tual tahun 2007 sebagai Kota Administratif (sesuai dengan UU No. 31 Tahun 2007 tanggal 10 Juli 2007 tentang pembentukan Kota Tual di Provinsi Maluku), maka Pulau Dulah, Pulau Kuur, Pulau Taam dan tayando menjadi daerah Kota Tual, sedangkan Pulau Kei Kecil, Kei Besar, Tanimbar kei menjadi Daerah Kabupaten Maluku Tenggara (Kabupaten Induk) dengan Ibu kota Kabupaten Langgur (Terletak di pulau kei kecil). Sejak 1 Januari 2010 Pusat pemerintah kabupaten maluku tenggara resmi berada di langgur walaupun penyerahan aset kabupaten ke pemerintah kota tual baru dilaksanakan tanggal 23 januari 2010)
+Setelah Pemekaran Kota Tual tahun 2007 sebagai Kota Administratif (sesuai dengan UU No. 31 Tahun 2007 tanggal 10 Juli 2007 tentang pembentukan Kota Tual di Provinsi Maluku), maka Pulau Dulah, Pulau Kuur, Pulau Taam dan tayando menjadi daerah Kota Tual, sedangkan Pulau Kei Kecil, Kei Besar, Tanimbar kei menjadi Daerah Kabupaten Maluku Tenggara (Kabupaten Induk) dengan Ibu kota Kabupaten Langgur (Terletak di pulau kei kecil). Sejak 1 Januari 2010 Pusat pemerintah kabupaten maluku tenggara resmi berada di langgur walaupun penyerahan aset kabupaten ke pemerintah kota tual baru dilaksanakan tanggal 23 januari 2010
 Selain itu masih terdapat sejumlah pulau kecil tak berpenghuni. Total luas area daratan Kepulauan Kei adalah 1438 km2 (555 mil2).
 Kei Besar bergunung dan berhutan lebat. Kei Kecil datar dan memiliki populasi terbanyak. Pulau ini sebenarnya merupakan sebuah pulau koral yang terangkat ke permukaan laut. Ibu kota kepulauan ini adalah Kota Tual, yang mayoritas warganya beragama Islam. Tak jauh dari Tual terletak Langgur yang merupakan pusat bagi warga Kristiani. Kei termasyhur berkat keindahan pantai-pantainya, misalnya pantai Pasir Panjang.
 Kepulauan Kei merupakan bagian dari daerah Wallacea, kumpulan pulau-pulau Indonesia yang dipisahkan oleh laut dalam dari lempeng Benua Asia maupun Australia, dan tidak pernah tersambung dengan kedua benua tersebut. Sebab itu, hanya terdapat sedikit jenis mamalia lokal di Kepulauan Kei.

@@ -2,7 +2,7 @@
 title: Kalayawana
 category: Asura
 summary: Dalam mitologi Hindu, Kalayawana adalah nama seorang asura/raksasa. Ia merupakan putra seorang brahmana bernama Gangia, dan diangkat menjadi raja para Yawana.
-tags: asura, tokoh dalam mitologi hindu, kalayawana
+tags: tokoh dalam mitologi hindu, kalayawana
 ---
 
 Dalam mitologi Hindu, Kalayawana adalah nama seorang asura/raksasa. Ia merupakan putra seorang brahmana bernama Gangia, dan diangkat menjadi raja para Yawana. Ia merupakan salah satu musuh Kresna yang kerap menggempur Mathura, kediaman Kresna (selain Sala dan Jarasanda). Dalam Bhagawatapurana dikisahkan bahwa ia tewas terbakar oleh api kemarahan Raja Mucukunda.

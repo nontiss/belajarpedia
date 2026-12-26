@@ -2,12 +2,12 @@
 title: Prasasti Kebon Kopi I
 category: Kerajaan Tarumanagara
 summary: Prasasti Kebon Kopi I (dinamakan demikian untuk dibedakan dari Prasasti Kebon Kopi II) atau Prasasti Tapak Gajah (karena terdapat pahatan tapak kaki gajah), merupakan salah satu peninggalan kerajaan Tarumanagara.
-tags: kerajaan tarumanagara, prasasti di jawa barat, situs arkeologi di jawa barat, prasasti, kebon
+tags: prasasti di jawa barat, situs arkeologi di jawa barat, prasasti, kebon
 ---
 
 Prasasti Kebon Kopi I (dinamakan demikian untuk dibedakan dari Prasasti Kebon Kopi II) atau Prasasti Tapak Gajah (karena terdapat pahatan tapak kaki gajah), merupakan salah satu peninggalan kerajaan Tarumanagara. Prasasti ini menampilkan ukiran tapak kaki gajah, yang mungkin merupakan tunggangan raja Purnawarman, yang disamakan dengan gajah Airawata, wahana Dewa Indra.
 ## Lokasi dan deskripsi
-Prasasti Kebon Kopi I terletak di Kampung Muara, termasuk wilayah Desa Ciaruteun Ilir, Cibungbulang, Bogor. Prasasti ini ditemukan pada abad ke-19, ketika dilakukan penebangan hutan untuk lahan perkebunan kopi. Oleh karena itu prasasti ini disebut Prasasti Kebon Kopi I. Hingga kini prasasti tersebut masih berada di tempatnya ditemukan ( in situ ). Prasasti ini berada pada koordinat 106°41'25,2" Bujur Timur dan 06°31'39,9" Lintang Selatan dengan ketinggian 320 m di atas permukaan laut. Area situs ini merupakan kawasan pertemuan tiga sungai, yaitu Sungai Ciaruteun di selatan, Sungai Cisadane di timur, Sungai Cianten di barat, serta muara Sungai Cianten yang bertemu dengan Sungai Cisadane di utara.
+Prasasti Kebon Kopi I terletak di Kampung Muara, termasuk wilayah Desa Ciaruteun Ilir, Cibungbulang, Bogor. Prasasti ini ditemukan pada abad ke-19, ketika dilakukan penebangan hutan untuk lahan perkebunan kopi. Oleh karena itu prasasti ini disebut Prasasti Kebon Kopi I. Hingga kini prasasti tersebut masih berada di tempatnya ditemukan (in situ). Prasasti ini berada pada koordinat 106°41'25,2" Bujur Timur dan 06°31'39,9" Lintang Selatan dengan ketinggian 320 m di atas permukaan laut. Area situs ini merupakan kawasan pertemuan tiga sungai, yaitu Sungai Ciaruteun di selatan, Sungai Cisadane di timur, Sungai Cianten di barat, serta muara Sungai Cianten yang bertemu dengan Sungai Cisadane di utara.
 Lokasi ini berjarak sekitar 19 kilometer ke arah Barat Laut dari pusat kota Bogor menuju ke arah Ciampea. Kondisi jalan menuju lokasi cukup memadai, tetapi dari jalan raya belum dilengkapi dengan penunjuk jalan.
 Prasasti dipahatkan di atas sebuah batu datar dari bahan andesit berwarna kecokelatan berukuran tinggi 69 cm, lebar 104 cm dan 164 cm. Di permukaan batu dipahatkan sepasang telapak kaki gajah dan mengapit sebaris tulisan berhuruf Palawa dalam Bahasa Sanskerta.
 ## Sejarah

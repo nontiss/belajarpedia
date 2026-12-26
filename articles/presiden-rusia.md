@@ -1,11 +1,11 @@
 ---
 title: Presiden Rusia
 category: Presiden Rusia
-summary: Presiden Federasi Rusia (bahasa Rusia: Президент Российской Федерации; Prezident Rossiyskoy Federatsii ), adalah kepala negara Federasi Rusia, serta panglima tertinggi Angkatan Bersenjata Rusia.
-tags: presiden rusia, politik rusia, pemerintahan rusia, presiden, rusia
+summary: Presiden Federasi Rusia (bahasa Rusia: Президент Российской Федерации; Prezident Rossiyskoy Federatsii), adalah kepala negara Federasi Rusia, serta panglima tertinggi Angkatan Bersenjata Rusia.
+tags: politik rusia, pemerintahan rusia, presiden, rusia
 ---
 
-Presiden Federasi Rusia (bahasa Rusia: Президент Российской Федерации; Prezident Rossiyskoy Federatsii ), adalah kepala negara Federasi Rusia, serta panglima tertinggi Angkatan Bersenjata Rusia. Menurut Konstitusi Rusia 1993 saat ini, presiden Rusia bukanlah bagian dari Pemerintah Rusia, yang menjalankan kekuasaan eksekutif.
+Presiden Federasi Rusia (bahasa Rusia: Президент Российской Федерации; Prezident Rossiyskoy Federatsii), adalah kepala negara Federasi Rusia, serta panglima tertinggi Angkatan Bersenjata Rusia. Menurut Konstitusi Rusia 1993 saat ini, presiden Rusia bukanlah bagian dari Pemerintah Rusia, yang menjalankan kekuasaan eksekutif.
 Kekuasaan presiden mencakup pelaksanaan hukum federal, di samping tanggung jawab menunjuk menteri federal, pejabat diplomatik, peraturan dan peradilan, dan menyimpulkan perjanjian dengan kekuatan asing dengan saran dan persetujuan dari Duma Negara dan Dewan Federasi. Presiden selanjutnya diberi wewenang untuk memberikan pengampunan dan penangguhan hukuman federal, dan untuk menyelenggarakan dan menunda Majelis Federal dalam keadaan luar biasa. Presiden juga mengarahkan kebijakan luar negeri dan dalam negeri Federasi Rusia.
 Presiden dipilih melalui pemilihan umum untuk masa jabatan selama enam tahun. Undang-undang melarang siapa pun untuk dipilih menjadi presiden untuk masa jabatan ketiga berturut-turut. Secara keseluruhan, tiga orang telah menjabat empat presidensi yang mencakup enam periode penuh. Pada Mei 2012, Vladimir Putin menjadi presiden keempat; dia terpilih kembali pada Maret 2018 dan dilantik pada Mei untuk masa jabatan enam tahun.
 ## Wewenang dan tugas

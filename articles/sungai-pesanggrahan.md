@@ -2,7 +2,7 @@
 title: Sungai Pesanggrahan
 category: Sungai di Jakarta
 summary: Kali Pesanggrahan adalah sungai yang mengalir dari Kota Bogor, melintasi Kabupaten Bogor, Kota Depok, Kota Tangerang Selatan, Jakarta Selatan, Jakarta Barat, hingga akhirnya bermuara di Laut Jawa pesisir utara Kabupaten Tangerang, Banten.
-tags: sungai di jakarta, sungai di banten, sungai di kabupaten bogor, sungai, pesanggrahan
+tags: sungai di banten, sungai di kabupaten bogor, sungai, pesanggrahan
 ---
 
 Kali Pesanggrahan adalah sungai yang mengalir dari Kota Bogor, melintasi Kabupaten Bogor, Kota Depok, Kota Tangerang Selatan, Jakarta Selatan, Jakarta Barat, hingga akhirnya bermuara di Laut Jawa pesisir utara Kabupaten Tangerang, Banten. Sungai ini berhulu di wilayah Kecamatan Tanah Sareal, Kota Bogor dan melewati dua kecamatan di Kabupaten Bogor yaitu Kecamatan Bojonggede dan Kecamatan Tajurhalang, tiga kecamatan di Kota Depok yaitu Kecamatan Sawangan, Kecamatan Limo, dan Kecamatan Cinere, tiga kecamatan di Jakarta Selatan yaitu Kecamatan Cilandak, Kecamatan Kebayoran Lama, dan Kecamatan Pesanggrahan, empat kecamatan di Jakarta Barat yaitu Kecamatan Kembangan, Kecamatan Kebon Jeruk, Kecamatan Cengkareng, dan Kecamatan Kalideres, hingga akhirnya bermuara di pesisir Laut Jawa yang berada di Kecamatan Teluknaga, Kabupaten Tangerang, Banten. Berdasarkan data tahun 2005, 55 persen Sub-DAS (Daerah Aliran Sungai) Kali Pesanggrahan telah ditempati oleh perumahan, hanya 7 persen yang masih berupa hutan, 20 persen persawahan, dan 13 persen ladang.

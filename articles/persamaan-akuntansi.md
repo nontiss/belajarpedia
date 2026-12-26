@@ -1,11 +1,11 @@
 ---
 title: Persamaan akuntansi
 category: Akuntansi
-summary: Persamaan akuntansi dasar , juga disebut persamaan neraca, merupakan hubungan antara aset, kewajiban, dan ekuitas pemilik dari sebuah bisnis. Ia adalah dasar untuk pembukuan berpasangan.
-tags: akuntansi, persamaan
+summary: Persamaan akuntansi dasar, juga disebut persamaan neraca, merupakan hubungan antara aset, kewajiban, dan ekuitas pemilik dari sebuah bisnis. Ia adalah dasar untuk pembukuan berpasangan.
+tags: persamaan
 ---
 
-Persamaan akuntansi dasar , juga disebut persamaan neraca, merupakan hubungan antara aset, kewajiban, dan ekuitas pemilik dari sebuah bisnis. Ia adalah dasar untuk pembukuan berpasangan. Untuk setiap transaksi, total debit sama dengan total kredit. Hal ini dapat dinyatakan sebagai lebih jauh lagi.
+Persamaan akuntansi dasar, juga disebut persamaan neraca, merupakan hubungan antara aset, kewajiban, dan ekuitas pemilik dari sebuah bisnis. Ia adalah dasar untuk pembukuan berpasangan. Untuk setiap transaksi, total debit sama dengan total kredit. Hal ini dapat dinyatakan sebagai lebih jauh lagi.
 - yang dapat ditulis:
 - Pemilik ekuitas = Kontribusi Modal + Laba Ditahan
 - Saldo Laba = Laba Bersih − Dividen

@@ -2,7 +2,7 @@
 title: Kabupaten Lamandau
 category: Kabupaten Lamandau
 summary: Kabupaten Lamandau adalah salah satu kabupaten di provinsi Kalimantan Tengah, Indonesia. Ibu kota kabupaten ini terletak di Nanga Bulik.
-tags: kabupaten lamandau, kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, lamandau
+tags: kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, lamandau
 ---
 
 Kabupaten Lamandau adalah salah satu kabupaten di provinsi Kalimantan Tengah, Indonesia. Ibu kota kabupaten ini terletak di Nanga Bulik. Kabupaten Lamandau memiliki luas wilayah 6.414,00 km2 dan berpenduduk sebanyak 62.776 jiwa (hasil Sensus Penduduk Indonesia 2010) dan bertambah menjadi 117.368 jiwa pada semester kedua tahun 2025.
@@ -13,9 +13,9 @@ Secara geografis Kabupaten Lamandau yang meliputi tiga kecamatan terletak pada 1
 ## Luas wilayah
 Kabupaten Lamandau memiliki luas wilayah sebesar 6.414,00 km2 yang terbagi menjadi 8 wilayah Kecamatan, 3 Kelurahan dan 79 Desa.
 ## Iklim
-Wilayah Kabupaten Lamandau beriklim hutan hujan tropis ( Af ) dengan curah hujan yang cenderung tinggi sepanjang tahun. Suhu udara di wilayah ini cenderung tetap pada rentang 23°–34 °C dengan tingkat kelembapan relatif berkisar antara 70%–90%.
+Wilayah Kabupaten Lamandau beriklim hutan hujan tropis (Af) dengan curah hujan yang cenderung tinggi sepanjang tahun. Suhu udara di wilayah ini cenderung tetap pada rentang 23°–34 °C dengan tingkat kelembapan relatif berkisar antara 70%–90%.
 ## Wisata
-Wisata Lamandau memiliki berbagai macam wisata di antaranya: Wisata Alam (Sungai Lamandau, Bukit Lubang Kilat, Riam Sungai Delang, Air Terjun Silikan Garung, Silingan 33, Silingan Tambai, Bukit Kubau, Sungai Setongah, dan Bukit Sebayan). Wisata Budaya (Rumah Panjang, Ritual Adat Penyambutan Tamu [BOTOPUS, BENAIK BENAKI, BAGONDANG, IKAT TONGANG], Desa Wisata Penyombaan [melihat keseharian warga dayak, membuat makanan khas; lomang, dan mencoba permainan tradisonal; menyumpit], dan Ritual Adat Kobat Tongan). Wisata Festival (Babukung, Balayah Lanting, dan Babantan Laman). Agrowisata ( Zazazizul Farm [Petik Berbagai Buah seperti Jeruk, buah naga, semangka, pisang, pepaya, Durian dan jambu], Taman Bunga Celosia dan Penangkaran Rusa endemik Lamandau)
+Wisata Lamandau memiliki berbagai macam wisata di antaranya: Wisata Alam (Sungai Lamandau, Bukit Lubang Kilat, Riam Sungai Delang, Air Terjun Silikan Garung, Silingan 33, Silingan Tambai, Bukit Kubau, Sungai Setongah, dan Bukit Sebayan). Wisata Budaya (Rumah Panjang, Ritual Adat Penyambutan Tamu [BOTOPUS, BENAIK BENAKI, BAGONDANG, IKAT TONGANG], Desa Wisata Penyombaan [melihat keseharian warga dayak, membuat makanan khas; lomang, dan mencoba permainan tradisonal; menyumpit], dan Ritual Adat Kobat Tongan). Wisata Festival (Babukung, Balayah Lanting, dan Babantan Laman). Agrowisata (Zazazizul Farm [Petik Berbagai Buah seperti Jeruk, buah naga, semangka, pisang, pepaya, Durian dan jambu], Taman Bunga Celosia dan Penangkaran Rusa endemik Lamandau)
 ## Pemerintahan
 ## Bupati
 Bupati dan wakil bupati Lamandau periode 2025-2030 dijabat oleh Rizky Aditya Putra sebagai bupati dan Abdul Hamid sebagai wakil bupati. Mereka adalah pemenang pada pemilihan umum bupati Lamandau 2024.

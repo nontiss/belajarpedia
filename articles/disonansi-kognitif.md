@@ -2,7 +2,7 @@
 title: Disonansi kognitif
 category: Kognisi
 summary: Dalam bidang psikologi, disonansi kognitif digambarkan sebagai suatu fenomena mental di mana seseorang tanpa sadar memegang dua atau lebih gagasan yang secara mendasar saling bertentangan.
-tags: kognisi, teori komunikasi, psikologi sosial, disonansi, kognitif
+tags: teori komunikasi, psikologi sosial, disonansi, kognitif
 ---
 
 Dalam bidang psikologi, disonansi kognitif digambarkan sebagai suatu fenomena mental di mana seseorang tanpa sadar memegang dua atau lebih gagasan yang secara mendasar saling bertentangan.

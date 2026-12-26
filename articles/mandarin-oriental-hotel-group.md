@@ -2,7 +2,7 @@
 title: Mandarin Oriental Hotel Group
 category: Jaringan hotel
 summary: Mandarin Oriental Hotel Group (MOHG) adalah perusahaan perhotelan yang merupakan anak usaha Jardine Matheson. Didirikan di Hong Kong pada tahun 1963, Mandarin Oriental mengelola hotel dan resor mewah di seluruh dunia.
-tags: jaringan hotel, mandarin, oriental, hotel
+tags: mandarin, oriental, hotel
 ---
 
 Mandarin Oriental Hotel Group (MOHG) adalah perusahaan perhotelan yang merupakan anak usaha Jardine Matheson. Didirikan di Hong Kong pada tahun 1963, Mandarin Oriental mengelola hotel dan resor mewah di seluruh dunia.

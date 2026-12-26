@@ -1,11 +1,11 @@
 ---
 title: Audisi Pelawak TPI
 category: Acara televisi MNCTV
-summary: Audisi Pelawak TPI (disingkat API ) adalah acara televisi lomba lawak yang diadakan dan ditayangkan di stasiun televisi TPI. Acara ini diikuti oleh grup-grup lawak dari seluruh Indonesia.
-tags: acara televisi mnctv, acara televisi indonesia, komedi, audisi, pelawak
+summary: Audisi Pelawak TPI (disingkat API) adalah acara televisi lomba lawak yang diadakan dan ditayangkan di stasiun televisi TPI. Acara ini diikuti oleh grup-grup lawak dari seluruh Indonesia.
+tags: acara televisi indonesia, komedi, audisi, pelawak
 ---
 
-Audisi Pelawak TPI (disingkat API ) adalah acara televisi lomba lawak yang diadakan dan ditayangkan di stasiun televisi TPI. Acara ini diikuti oleh grup-grup lawak dari seluruh Indonesia. Pemenang dari acara ini ditentukan dari banyaknya SMS dukungan dari pemirsa. Audisi Pelawak TPI memenangkan Panasonic Awards untuk kategori Komedi Terbaik pada tahun 2005. Sejak tahun 2015, Pada saat Pergantian nama TPI ke MNCTV, Audisi Pelawak TPI Berganti nama menjadi Audisi Pelawak Indonesia (API). Meski tidak sukses seperti musim pertamanya di tahun 2004, pada tahun 2023 kanal YouTube resmi API LAGI MNCTV (reinkarnasi dari Audisi Pelawak TPI) berganti nama penggunanya menjadi Awas Ada Sule Official, kanal YouTube resmi sitkom yang dulu pernah ditayangkan di GTV (saluran saudara MNCTV) pada tahun 2009 - 2012.
+Audisi Pelawak TPI (disingkat API) adalah acara televisi lomba lawak yang diadakan dan ditayangkan di stasiun televisi TPI. Acara ini diikuti oleh grup-grup lawak dari seluruh Indonesia. Pemenang dari acara ini ditentukan dari banyaknya SMS dukungan dari pemirsa. Audisi Pelawak TPI memenangkan Panasonic Awards untuk kategori Komedi Terbaik pada tahun 2005. Sejak tahun 2015, Pada saat Pergantian nama TPI ke MNCTV, Audisi Pelawak TPI Berganti nama menjadi Audisi Pelawak Indonesia (API). Meski tidak sukses seperti musim pertamanya di tahun 2004, pada tahun 2023 kanal YouTube resmi API LAGI MNCTV (reinkarnasi dari Audisi Pelawak TPI) berganti nama penggunanya menjadi Awas Ada Sule Official, kanal YouTube resmi sitkom yang dulu pernah ditayangkan di GTV (saluran saudara MNCTV) pada tahun 2009 - 2012.
 ## API 2
 API 2 diadakan pada pertengahan tahun 2005.
 ## Peserta
@@ -20,7 +20,7 @@ API 4 diadakan pada tahun 2008.
 ## Peserta
 Peserta dari acara ini antara lain:
 ## BANDUNG
-- PILAR (TRIO) :
+- PILAR (TRIO):
 1. ARIYANTI (P)
 2. YOPHI DWIPUTRA (L)
 3. DADAN RAMDHANI (L)
@@ -29,7 +29,7 @@ Peserta dari acara ini antara lain:
 2. SUMARNA EFFENDI (L)
 3. ASEP HENDRA (L)
 4. BUDI SURYANA (L)
-- SULUNG ( KWARTET):
+- SULUNG (KWARTET):
 1. ZULFIKAR. S (L)
 2. RD. BAGJA RAHMAT (L)
 3. BRILLY LEDDA (L)

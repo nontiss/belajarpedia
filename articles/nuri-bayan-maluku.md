@@ -1,11 +1,11 @@
 ---
 title: Nuri bayan maluku
 category: Burung Indonesia
-summary: Nuri-bayan maluku ( Eclectus roratus ) adalah burung berukuran sedang, dengan panjang sekitar 43 cm, dari salah satu genus burung paruh-bengkok Eclectus . Burung ini sangat berbeda dengan burung paruh-bengkok lainnya.
-tags: burung indonesia, burung australia, eclectus, bayan, maluku
+summary: Nuri-bayan maluku (Eclectus roratus) adalah burung berukuran sedang, dengan panjang sekitar 43 cm, dari salah satu genus burung paruh-bengkok Eclectus. Burung ini sangat berbeda dengan burung paruh-bengkok lainnya.
+tags: burung australia, eclectus, bayan, maluku
 ---
 
-Nuri-bayan maluku ( Eclectus roratus ) adalah burung berukuran sedang, dengan panjang sekitar 43 cm, dari salah satu genus burung paruh-bengkok Eclectus . Burung ini sangat berbeda dengan burung paruh-bengkok lainnya. Nama Eclectus berasal dari kata eklektik, karena warna yang dimorfik secara seksual. Pada awalnya, ahli burung di Eropa mengira Nuri bayan jantan dan betina adalah dua spesies yang berbeda.
+Nuri-bayan maluku (Eclectus roratus) adalah burung berukuran sedang, dengan panjang sekitar 43 cm, dari salah satu genus burung paruh-bengkok Eclectus. Burung ini sangat berbeda dengan burung paruh-bengkok lainnya. Nama Eclectus berasal dari kata eklektik, karena warna yang dimorfik secara seksual. Pada awalnya, ahli burung di Eropa mengira Nuri bayan jantan dan betina adalah dua spesies yang berbeda.
 ## Subspesies
 - E. r. roratus, nuri-bayan agung (Buru, Seram, Saparua, dan Maluku selatan)
 - E. r. vosmaeri, nuri-bayan vosmaer (Maluku utara)

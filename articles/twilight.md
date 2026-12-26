@@ -10,20 +10,20 @@ Twilight merupakan buku pertama dari novel remaja berseri karangan Stephenie Mey
 ## 1. Pandangan Pertama
 Bella Swan: [tentang truk barunya] "Keluaran tahun berapa?"
 Dari perubahan ekspresinya aku tahu ia berharap aku takkan pernah melontarkan pertanyaan ini.
-Charlie Swan: " Well , Billy sudah merawat mesinnya dengan baik-umurnya baru beberapa tahun, kok. Sungguh."
+Charlie Swan: " Well, Billy sudah merawat mesinnya dengan baik-umurnya baru beberapa tahun, kok. Sungguh."
 Kuharap Dad tak menyepelekan aku dan berharap aku mempercaai kata-katanya dengan mudah.
 Bella: "Kapan ia membelinya?"
 Charlie: "Kurasa tahun 1984."
 Bella: "Apa waktu dibeli masih baru?"
-Charlie: " Well , tidak. Kurasa mobil itu keluaran awal '60-an — atau setidaknya akhir '50-an," Dad mengakui malu-malu.
-Bella: "Ch — Dad, Aku tidak tahu apa-apa tenang mobil. Aku tidak akan bisa memperbaikinya kalau ada yang rusak, dan aku tak sanggup membayar montir ..."
+Charlie: " Well, tidak. Kurasa mobil itu keluaran awal '60-an — atau setidaknya akhir '50-an," Dad mengakui malu-malu.
+Bella: "Ch — Dad, Aku tidak tahu apa-apa tenang mobil. Aku tidak akan bisa memperbaikinya kalau ada yang rusak, dan aku tak sanggup membayar montir..."
 Charlie: "Sungguh, Bella, benda itu hebat. Model seperti itu tidak ada lagi sekarang."
-Benda itu , pikirku... Sebutan itu bisa dipakai — paling jelak, sebagai nama panggilan.
+Benda itu, pikirku... Sebutan itu bisa dipakai — paling jelak, sebagai nama panggilan.
 Bella: "Seberapa murah yang Dad maksud" Bagaimanapun, aku tak bisa berkompromi dengan yang satu ini.
-Charlie: " Well , Sayang, Aku sebenarnya sudah membelikannya untukmu. Sebagai hadiah selamat datang." Charlie melirikku denganekspresi penuh harap.
+Charlie: " Well, Sayang, Aku sebenarnya sudah membelikannya untukmu. Sebagai hadiah selamat datang." Charlie melirikku denganekspresi penuh harap.
 Wow. Gratis.
 Hanya ada satu kamar mandi kecil di lantai atas, dan aku harus memakainya dengan Charlie. Aku harus berusaha untuk tidak terlalu memikirkan keadaan itu.
-Bella Swan: "[Keluarga Cullen] Mereka ... sangat tampan dan cantik." Dengan susah payah aku menyatakan komentar yang mencolok itu.
+Bella Swan: "[Keluarga Cullen] Mereka... sangat tampan dan cantik." Dengan susah payah aku menyatakan komentar yang mencolok itu.
 Bella Swan: "Cowok berambut coklat kemerahan itu siapa?" tanyaku.
 Aku mengintip ke arahnya lewat sudut mata, dan ia masih menatapku, tapi tidak melongo seperti murid-murid lain seharian ini - ekspresinya sedikit gelisah. Aku kembali menunduk.
 Jessica Stanley: "Itu Edward. Dia tampan tentu saja, tapi jangan buang-buang waktu. Dia tak berkencan. Kelihatannya tak satu pun cewek disini cukup cantik baginya.".
@@ -38,7 +38,7 @@ Aku menciut. Jadi, aku bukan satu-satunya yang memerhatikan hal ini. Dan itu rup
 Bella Swan: "Maksudmu cowok ang duduk di sebelahku di kelas Biologi?" tanyaku polos.
 Mike: "Ya. Dia kelihatan kesakitan atau apa."
 Bella: "Aku tidak tahu. Aku tidak pernah bicara dengannya."
-Mike: "Dia aneh. Kalau aku cukup beruntung bisa duduk denganmu, aku bakal mengobrol denganmu ."
+Mike: "Dia aneh. Kalau aku cukup beruntung bisa duduk denganmu, aku bakal mengobrol denganmu."
 Tapi punggung Edward Cullen menegang, dan perlahan ia berbalik menatapku - wajahnya luar biasa tampan - tatapannya menghujam dan sarat kebencian. Sekarang aku merasakan ketakutan yang amat sangat, hingga bulu kuduk di tanganku meremang. Tatapannya hanya sedetik, tapi membuatku membeku lebih dari angin yang dingin.
 Ketika tiba di lapangan parkir, hanya tinggal beberapa mobil di sana. Truk itu rasanya seperti tempat perlindungan yang nyaris mirip rumah yang kumiliki di lubang hijau yang lembap ini.
 ## 2. Buku yang Terbuka

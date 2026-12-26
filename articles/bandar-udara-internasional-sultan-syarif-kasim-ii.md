@@ -1,11 +1,11 @@
 ---
 title: Bandar Udara Internasional Sultan Syarif Kasim II
 category: Bandar udara internasional di Indonesia
-summary: Bandar Udara Internasional Sultan Syarif Kasim II , adalah sebuah bandar udara yang terletak di Kota Pekanbaru dan sebelumnya bernama Bandara Simpang Tiga. Bandara ini memiliki luas 321,21 ha.
-tags: bandar udara internasional di indonesia, bandar udara di riau, kota pekanbaru, bandar, udara
+summary: Bandar Udara Internasional Sultan Syarif Kasim II, adalah sebuah bandar udara yang terletak di Kota Pekanbaru dan sebelumnya bernama Bandara Simpang Tiga. Bandara ini memiliki luas 321,21 ha.
+tags: bandar udara di riau, kota pekanbaru, bandar, udara
 ---
 
-Bandar Udara Internasional Sultan Syarif Kasim II , adalah sebuah bandar udara yang terletak di Kota Pekanbaru dan sebelumnya bernama Bandara Simpang Tiga. Bandara ini memiliki luas 321,21 ha. Dalam rangka menyambut PON XVII pada tahun 2012, bandara ini diperluas sehingga nantinya dapat menampung pesawat yang lebih besar.
+Bandar Udara Internasional Sultan Syarif Kasim II, adalah sebuah bandar udara yang terletak di Kota Pekanbaru dan sebelumnya bernama Bandara Simpang Tiga. Bandara ini memiliki luas 321,21 ha. Dalam rangka menyambut PON XVII pada tahun 2012, bandara ini diperluas sehingga nantinya dapat menampung pesawat yang lebih besar.
 Bandara ini juga menjadi home-base bagi Skuadron Udara 12 TNI AU. Nama bandara ini diambil dari nama Sultan Syarif Kasim II, seorang pahlawan Nasional Indonesia dari Riau.
 ## Sejarah
 Bandar udara Sultan Syarif Kasim II (SSK. II) Pekanbaru adalah bandara peninggalan Sejarah dari zaman kemerdekaan melawan penjajah Belanda dan Jepang. Saat itu di sebut “Landasan Udara” di mana landasan tersebut masih terdiri dari tanah yang di keraskan dan di gunakan sebagai Pangkalan Militer. Awalnya Landasan pacunya adalah dari Timur menuju Barat dengan nomor runway 14 dan 32. Pada awal kemerdekaan di bangun landasan pacu baru yang terbentang dari arah utara menuju selatan dengan nomor runway 18 dan 36. Panjang landasan lebih kurang 800 meter dengan permukaan landasan berupa kerikil yang di padatkan. Pada tahun 1950 landasan pacu di perpanjang menjadi 1.500 meter, dan pada tahun 1967 landasan di mulai proses pengaspalan Runway, Taksi, dan Apron setebal 7 cm serta pertambahan panjang landasan sepanjang 500 meter.

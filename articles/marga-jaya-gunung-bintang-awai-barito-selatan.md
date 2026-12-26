@@ -7,17 +7,17 @@ tags: marga, gunung, bintang
 
 Marga Jaya adalah salah satu desa di kecamatan Gunung Bintang Awai, Kabupaten Barito Selatan, Kalimantan Tengah, Indonesia. yang berbatasan dengan Desa Gagutur, Desa Ugang Sayu, Desa Sarimbuah. dan Desa Dangka.
 ## Sejarah Legenda Desa
-Sejarah Legenda Desa (Sasakala), Desa Marga Jaya adalah salah satu desa yang terbentuk dari pemekaran Desa Trans Gagutur pada tahun 1997 sehingga menjadi desa mandiri dengan dikepalai oleh seorang KUPT sampai dengan tahun 2006. Sejak tahun 2006 sampai sekarang menjadi Desa Definitif dengan nama Desa Marga Jaya , dengan dikepalai oleh seorang Kepala Desa dan terletak diKecamatan Gunung Bintang Awai, Kabupaten Barito Selatan.
+Sejarah Legenda Desa (Sasakala), Desa Marga Jaya adalah salah satu desa yang terbentuk dari pemekaran Desa Trans Gagutur pada tahun 1997 sehingga menjadi desa mandiri dengan dikepalai oleh seorang KUPT sampai dengan tahun 2006. Sejak tahun 2006 sampai sekarang menjadi Desa Definitif dengan nama Desa Marga Jaya, dengan dikepalai oleh seorang Kepala Desa dan terletak diKecamatan Gunung Bintang Awai, Kabupaten Barito Selatan.
 ## Sejarah Kepemimpinan
-Pada tanggal 16 Januari 2006 Status Dusun / Eks. Unit Pemukiman Transmigrasi (UPT) Gagutur di Tingkatkan Statusnya Menjadi Desa Definitif yang di beri Nama Desa Marga jaya , yang di tetapkan dengan Keputusan Bupati Barito Selatan Nomor 8 Tahun 2006.
-Untuk sejarah Perkembangan desa baik Pemerintahan Desa pada Periode waktu dan Kepemimpinan dari tahun 1997 s/d 2020 adalah berikut ini :
+Pada tanggal 16 Januari 2006 Status Dusun / Eks. Unit Pemukiman Transmigrasi (UPT) Gagutur di Tingkatkan Statusnya Menjadi Desa Definitif yang di beri Nama Desa Marga jaya, yang di tetapkan dengan Keputusan Bupati Barito Selatan Nomor 8 Tahun 2006.
+Untuk sejarah Perkembangan desa baik Pemerintahan Desa pada Periode waktu dan Kepemimpinan dari tahun 1997 s/d 2020 adalah berikut ini:
 1. Ka.KUPT/ (ZAENAL ARIFIN) dari tahun 1997 - 2003 berstatus Ex. Trans Gagutur
 2. Pjs.Kepala Desa (TORO AHMADU) dari tahun 2003 - 2006 berstatus Ex.Trans Gagutur
 3. Kepala Desa (RASUN) dari tahun 2006 - 2013 berstatus Desa Marga Jaya
 4. Kepala Desa (ROKHIMIN) dari tahun 2013 - 2019 berstatus Desa Marga Jaya
 5. Kepala Desa (ROKHIMIN) dari tahun 2019 - 2025 berstatus Desa Marga Jaya
 ## Sejarah Pembangunan Desa
-Kegiatan Pembangunan Desa Marga jaya dari tahun 1997 s/d 2019 adalah berikut ini :
+Kegiatan Pembangunan Desa Marga jaya dari tahun 1997 s/d 2019 adalah berikut ini:
 1. 1997 Pembangunan Balai Desa bersumber dari Dep.Transmigrasi
 2. 1997 Pembangunan Pustu bersumber dari Dep,Transmigrasi
 3. 1997 Pembangunan Gedung Sekolah SD Trans Gagutur bersumber dari Dep. Transmigrasi
@@ -62,7 +62,7 @@ Pada umumnya lahan yang berada atau terdapat di Desa Marga Jaya digunakan secara
 ## Kependudukan
 Penduduk Desa Marga Jaya berdasarkan data terakhir hasil sensus Penduduk Tahun 2020 tanggal 31 September tercatat sebanyak 362 jiwa, Tahun 2019 sebanyak 348 Jiwa, Tahun 2018 sebanyak 338 Jiwa, dan Tahun 2017 sebanyak 326 Jiwa, Sehingga mengenai penduduk Desa Marga jaya mengalami kenaikan untuk setiap tahunnya dengan rata-rata 28,9%, untuk lebih jelasnya sebagaimana kita lihat berikut ini:
 ## Mata Pencaharian
-Mata Pencaharian masyarakat Desa Marga Jaya meliputi: Petani Karet , Petani Padi , petani sayur , Penjahit , Tukang Service Elektronik , Pedagang dan Peternakan (Sarang burung walet, ayam dan sapi).
+Mata Pencaharian masyarakat Desa Marga Jaya meliputi: Petani Karet, Petani Padi, petani sayur, Penjahit, Tukang Service Elektronik, Pedagang dan Peternakan (Sarang burung walet, ayam dan sapi).
 ## Fasilitas Publik dan Pemerintahan
 Desa Marga Jaya memiliki fasilitas-fasilitas publik dan Pemerintahan:
 Kantor Desa Marga Jaya,

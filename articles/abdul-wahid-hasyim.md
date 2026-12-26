@@ -1,11 +1,11 @@
 ---
 title: Abdul Wahid Hasyim
 category: Pahlawan nasional Indonesia
-summary: K.H. Abdul Wahid Hasyim ( ) adalah Menteri Agama pertama dalam pemerintahan Presiden Soekarno di Indonesia, jabatan yang dipegangnya pada tahun 1945, dan dari tahun 1949 hingga 1952.
-tags: pahlawan nasional indonesia, anggota bpupki, bpupki, abdul, wahid
+summary: K.H. Abdul Wahid Hasyim adalah Menteri Agama pertama dalam pemerintahan Presiden Soekarno di Indonesia, jabatan yang dipegangnya pada tahun 1945, dan dari tahun 1949 hingga 1952.
+tags: anggota bpupki, bpupki, abdul, wahid
 ---
 
-K.H. Abdul Wahid Hasyim ( ) adalah Menteri Agama pertama dalam pemerintahan Presiden Soekarno di Indonesia, jabatan yang dipegangnya pada tahun 1945, dan dari tahun 1949 hingga 1952.
+K.H. Abdul Wahid Hasyim adalah Menteri Agama pertama dalam pemerintahan Presiden Soekarno di Indonesia, jabatan yang dipegangnya pada tahun 1945, dan dari tahun 1949 hingga 1952.
 Ia adalah putra Hasyim Asy'ari, pendiri Nahdlatul Ulama, dan kemudian memimpin organisasi tersebut. Putranya, Abdurrahman Wahid, kemudian juga memegang jabatan yang sama di NU, dan kemudian terpilih sebagai Presiden ke-4 Indonesia pada tahun 1999.
 Salah satu jalan utama di Jakarta Pusat, Jalan K.H. Wahid Hasyim, dinamai menurut namanya.
 ## Riwayat Hidup
@@ -32,16 +32,16 @@ Pada tahun 1939, Nahdlatul Ulama menjadi anggota MIAI (Majelis Islam A'la Indone
 ## Ketua Umum Pengurus Besar Nahdlatul Ulama
 Pada Muktamar Nahdlatul Ulama ke-19 di Palembang pada tahun 1951, Wahid Hasyim terpilih sebagai Ketua Umum Pengurus Besar Nahdlatul Ulama dengan Rais 'Aam KH. A. Wahhab Hasbullah.
 ## Karya
-- Artikel “Abdullah Ubaid Sebagai Pendidik” . Berisi tentang bagaimana sebaiknya mendidik anak dan pengamatannya terhadap Abdullah Ubaid dalam mendidik anak.
-- Artikel “Kemadjuan Bahasa, Berarti Kemadjuan Bangsa” . Berisi tentang cara-cara menumbuhkan rasa kebangsaan dengan mendorong anak bangsa untuk menggunakan Bahasa Indonesia.
-- “Nabi Muhammad dan Persaudaraan Manusia” . Merupakan pidatonya pada perayaan Maulid Nabi Muhammad di Istana Negara Jakarta, pada 2 Januari 1950.
-- “Kebangkitan Dunia Islam” . Merupakan tulisannya di media Mimbar Agama edisi No. 3-4 Maret April 1951.
-- “Beragamalah Dengan Sungguh dan Ingatlah Kebesaran Tuhan” . Merupakan semacam pidato untuk perayaan Hari Raya Idul Fitri yang pada saat itu Indonesia masih berbentuk RIS (Republik Indonesia Serikat).
-- “Hari Raya Sebagai Ukuran Maju Mundur Umat” . Masuk dalam Berita Nahdlatul Ulama, No. 3, Th. Ke 7 Desember 1937, hlm 2-5.
-- “Arti dan Isi al-Fatihah” . Masuk dalam Berita Nahdlatul Ulama, No. 14, Th. VII, 15 Mei 1938, hlm 1-3.
+- Artikel “Abdullah Ubaid Sebagai Pendidik”. Berisi tentang bagaimana sebaiknya mendidik anak dan pengamatannya terhadap Abdullah Ubaid dalam mendidik anak.
+- Artikel “Kemadjuan Bahasa, Berarti Kemadjuan Bangsa”. Berisi tentang cara-cara menumbuhkan rasa kebangsaan dengan mendorong anak bangsa untuk menggunakan Bahasa Indonesia.
+- “Nabi Muhammad dan Persaudaraan Manusia”. Merupakan pidatonya pada perayaan Maulid Nabi Muhammad di Istana Negara Jakarta, pada 2 Januari 1950.
+- “Kebangkitan Dunia Islam”. Merupakan tulisannya di media Mimbar Agama edisi No. 3-4 Maret April 1951.
+- “Beragamalah Dengan Sungguh dan Ingatlah Kebesaran Tuhan”. Merupakan semacam pidato untuk perayaan Hari Raya Idul Fitri yang pada saat itu Indonesia masih berbentuk RIS (Republik Indonesia Serikat).
+- “Hari Raya Sebagai Ukuran Maju Mundur Umat”. Masuk dalam Berita Nahdlatul Ulama, No. 3, Th. Ke 7 Desember 1937, hlm 2-5.
+- “Arti dan Isi al-Fatihah”. Masuk dalam Berita Nahdlatul Ulama, No. 14, Th. VII, 15 Mei 1938, hlm 1-3.
 - “Islam Agama Fitrah (Dasar Manusia)”. Masuk dalam Suara Muslimin Indonesia, No. 7, Th. Ke II, April 1944, hlm 2-4.
 - “Latihan Lapar adalah Kebahagiaan Hidup Perdamaian”. Masuk dalam Penyiaran Kementerian Agama No. 4, 1309, hlm 3-4.
-- “Perkembangan Politik Masa Pendudukan Jepang dan Nota Politik" . (November 1945).
+- “Perkembangan Politik Masa Pendudukan Jepang dan Nota Politik". (November 1945).
 ## Wafat
 Abdul Wahid Hasyim meninggal dunia akibat kecelakaan mobil di jalan antara Cimindi (Cimahi) dan Bandung saat perjalanan menuju pertemuan Nahdlatul Ulama di Sumedang pada tanggal 18 April 1953. Kecelakaan tersebut terjadi karena mobil yang dikendarainya selip di jalan licin akibat hujan deras dan kabut tebal, sehingga menabrak bak belakang truk yang sedang berhenti di jalan tersebut.
 ## Penghargaan

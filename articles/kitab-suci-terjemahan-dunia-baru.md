@@ -1,23 +1,23 @@
 ---
 title: Kitab Suci Terjemahan Dunia Baru
 category: Alkitab bahasa Indonesia
-summary: Kitab Suci Terjemahan Dunia Baru ( , NW atau NWT ) adalah Alkitab terjemahan bahasa-modern yang diterbitkan oleh Saksi-Saksi Yehuwa, dengan dukungan badan hukum Watchtower Bible and Tract Society of New York, Inc.
-tags: alkitab bahasa indonesia, literatur saksi-saksi yehuwa, kitab, terjemahan, dunia
+summary: Kitab Suci Terjemahan Dunia Baru (NW atau NWT) adalah Alkitab terjemahan bahasa-modern yang diterbitkan oleh Saksi-Saksi Yehuwa, dengan dukungan badan hukum Watchtower Bible and Tract Society of New York, Inc.
+tags: literatur saksi-saksi yehuwa, kitab, terjemahan, dunia
 ---
 
-Kitab Suci Terjemahan Dunia Baru ( , NW atau NWT ) adalah Alkitab terjemahan bahasa-modern yang diterbitkan oleh Saksi-Saksi Yehuwa, dengan dukungan badan hukum Watchtower Bible and Tract Society of New York, Inc. dan International Bible Students Association, Brooklyn, New York. Pertama kali diterbitkan pada tahun 1950, tetapi ini bukan terjemahan pertama yang diterbitkan mereka, tetapi ini adalah terjemahan yang diaku asli (bersumber) dari teks-teks bahasa Ibrani, bahasa Yunani, dan bahasa Aramaik.
+Kitab Suci Terjemahan Dunia Baru (NW atau NWT) adalah Alkitab terjemahan bahasa-modern yang diterbitkan oleh Saksi-Saksi Yehuwa, dengan dukungan badan hukum Watchtower Bible and Tract Society of New York, Inc. dan International Bible Students Association, Brooklyn, New York. Pertama kali diterbitkan pada tahun 1950, tetapi ini bukan terjemahan pertama yang diterbitkan mereka, tetapi ini adalah terjemahan yang diaku asli (bersumber) dari teks-teks bahasa Ibrani, bahasa Yunani, dan bahasa Aramaik.
 ## Sejarah
 Hingga dirilisnya NW pada tahun 1950, Saksi-Saksi Yehuwa di negeri-negeri berbahasa Inggris pada umumnya menggunakan terjemahan Alkitab King James Version dan Alkitab American Standard Version. Dalam lektur-lektur yang diproduksi mereka, Saksi-Saksi Yehuwa dengan bebas mengutip Alkitab King James Version dan terjemahan-terjemahan Alktab lainnya selama bertahun-tahun.
 Pada tahun 1950 diterbitkan Kitab Yunani Kristen Terjemahan Dunia Baru (New World Translation of the Christian Greek Scriptues) yang memuat Kitab-Kitab Yunani dari Matius sampai Penyingkapan / Wahyu (Revelation). Baru pada tahun 1961, Alkitab Terjemahan Dunia Baru edisi lengkap terbit yang berisikan Kitab-Kitab Ibrani dari buku Kejadian sampai Maleakhi. Kitab Yunani Kristen Terjemahan Dunia Baru dalam bahasa Indonesia dirilis pada tahun 1994, sedangkan Kitab Suci Terjemahan Dunia Baru dirilis lima tahun kemudian, pada tahun 1999. Baik Kitab Yunani Kristen Terjemahan Dunia Baru maupun Kitab Suci Terjemahan Dunia Baru dalam bahasa Indonesia dirilis di Kebaktian Distrik Saksi-Saksi Yehuwa yang diselenggarakan di Pameran Raya Jakarta, Kemayoran, Jakarta Utara.
 ## Penerjemah Bahasa Inggris
-Panitia "New World Bible Translation Committee" (Komite Penerjemahan New World Bible ) meminta agar para anggotanya tetap anonim (tidak disebutkan namanya). , tetapi dalam bukunya, 'Crisis of Conscience' (Atlanta: Commentary Press, 1983), mantan Badan Pimpinan Saksi-Saksi Yehuwa yang bernama Raymond V. Franz, mengungkapkan siapa di balik penerjemah TDB, yaitu: Nathan Knorr, Albert Schroeder, George Gangas dan Fred Franz.
+Panitia "New World Bible Translation Committee" (Komite Penerjemahan New World Bible) meminta agar para anggotanya tetap anonim (tidak disebutkan namanya)., tetapi dalam bukunya, 'Crisis of Conscience' (Atlanta: Commentary Press, 1983), mantan Badan Pimpinan Saksi-Saksi Yehuwa yang bernama Raymond V. Franz, mengungkapkan siapa di balik penerjemah TDB, yaitu: Nathan Knorr, Albert Schroeder, George Gangas dan Fred Franz.
 Other members of that Committee were Nathan Knorr, Albert Schroeder and George Gangas; Fred Franz, however, was the only one with sufficient knowledge of the Bible languages to attempt translation of this kind. He had studied Greek for two years in the University of Cincinnati but was only self-taught in Hebrew.
 Tidak ada informasi nama-nama penerjemah dalam bahasa Indonesia maupun kualifikasi penerjemahnya.
 ## Karakteristik Terjemahan
-Alkitab Kitab Suci Terjemahan Dunia Baru mempunyai karakteristik yang unik, yaitu melakukan pemulihan nama pribadi Allah, Yehuwa , yang dalam terjemahan Alkitab lain telah dihilangkan. Nama Yehuwa dalam salinan asli Kitab-Kitab Ibrani tercatat sebanyak 6.973 kali, sedangkan dalam salinan asli Kitab-Kitab Yunani memuat sebanyak 237 kali. Total penulisan nama Allah dalam Alkitab sebanyak 7.210 kali. Bandingkan dengan Alkitab Indonesia yang berbahasa Batak Toba hanya memuat nama Ilahi sebanyak 113 kali.
+Alkitab Kitab Suci Terjemahan Dunia Baru mempunyai karakteristik yang unik, yaitu melakukan pemulihan nama pribadi Allah, Yehuwa, yang dalam terjemahan Alkitab lain telah dihilangkan. Nama Yehuwa dalam salinan asli Kitab-Kitab Ibrani tercatat sebanyak 6.973 kali, sedangkan dalam salinan asli Kitab-Kitab Yunani memuat sebanyak 237 kali. Total penulisan nama Allah dalam Alkitab sebanyak 7.210 kali. Bandingkan dengan Alkitab Indonesia yang berbahasa Batak Toba hanya memuat nama Ilahi sebanyak 113 kali.
 ## Karakteristik lainnya
 - Alkitab ini menerjemahkan kata Yunani staurós sebagai tiang, bukan salib.
-- Alkitab ini tidak menerjemahkan kata sheol , hades , gehenna , dan tartarus , menjadi kata "neraka", melainkan sebaliknya tetap menggunakan bahasa aslinya.
+- Alkitab ini tidak menerjemahkan kata sheol, hades, gehenna, dan tartarus, menjadi kata "neraka", melainkan sebaliknya tetap menggunakan bahasa aslinya.
 - Alkitab ini menerjemahkan kata Yunani Parousia (Παρουσία) sebagai kehadiran daripada kedatangan.
 - Alkitab ini dengan konsisten menggunakan kata "sidang" di mana terjemahan-terjemahan lainnya menggunakan kata "gereja" dari kata Yunani Ekklesia (εκκλησια).
 ## Edisi dan bahasa

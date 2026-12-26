@@ -39,7 +39,7 @@ Setelah Kecamatan Sungai Manau dimekarkan menjadi 3 Kecamatan, desa-desa yang ma
 10. Desa Benteng
 Sentra perekonomian masyarakat terpusat di Pasar Sungai Manau yang mana Hari Balai (pasar mingguan) hanya diadakan pada hari Kamis. Pusat perkantoran terletak di Desa Benteng yang terletak sekitar 1 km dari Pasar Sungai Manau.
 ## Potensi Pariwisata
-1 . Gua Tiangko
+1. Gua Tiangko
 Berlokasi di Desa Tiangko, ditemukan sejumlah gua yang menjadi kediaman manusia purba ribuan tahun yang lalu. Luasnya hanya 206 meter persegi dan lebar mulut bagian depan setinggi 4 meter serta mulut bagian belakang setinggi 11,5 meter.
 Berdasarkan hasil penelitian Bennet Bronson dan Teguh Amat pada tahun 1974, di tempat ini ditemukan lapisan tembikar yang dibawahnya terdapat alat-alat obsidian. Penemuan itu pun lantas menyimpulkan bahwa Goa Tiangko menjadi permukiman tertua di Jambi.
 Gua ini dindingnya berupa ceruk-ceruk bebatuan yang ditumbuhi lumut, langit-langitnya pun dipenuhi sarang burung walet dan kelelawar yang bergelantungan. Di goa ini juga bisa ditemui batu kapiler yang membentuk stalktit dan stalakmit dengan berbagai ornamen yang menakjubkan.

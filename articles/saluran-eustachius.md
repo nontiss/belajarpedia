@@ -2,12 +2,12 @@
 title: Saluran Eustachius
 category: Telinga
 summary: Saluran Eustachius adalah saluran dalam telinga yang menghubungkan telinga luar (daun telinga) dengan telinga bagian tengah. Pada saluran ini, suara dikumpulkan dan diatur gelombang frekuensinya agar sesuai dengan telinga manusia.
-tags: telinga, saluran, eustachius
+tags: saluran, eustachius
 ---
 
 Saluran Eustachius adalah saluran dalam telinga yang menghubungkan telinga luar (daun telinga) dengan telinga bagian tengah. Pada saluran ini, suara dikumpulkan dan diatur gelombang frekuensinya agar sesuai dengan telinga manusia. Pada saluran ini juga terdapat kelenjar perilimfe, kelenjar endolimfe, lemak, dan air.
 ## Anatomi dan Histologi
-Bentuk saluran ini seolah mirip dua kerucut yang disambung pada bagian puncaknya. Terdapat dua bagian :
+Bentuk saluran ini seolah mirip dua kerucut yang disambung pada bagian puncaknya. Terdapat dua bagian:
 ## Bagian tulang (osseus, bony part)
 Merupakan bagian yang pendek (sekitar 2/3 bagian; sekitar 24 mm). Di dekat bukaan ke nasofaring, terdapat otot yang tersusun secara kompleks. Bukaannya di nasofaring terletak di antara lamina kartilaginosa lateralis dan medialis. Lamina kartilaginosa lateralis memberi struktur torus tubarius. Pada bagian anterolateral dari saluran ini, terdapat setumpuk jaringan lemak yang dinamakan lemak Ostmann yang membantu penutupan bukaan saluran Eustachius. Di bagian posterior dari lamina kartilaginosa medialis terdapat fossa Rosenmuller yang berisi jaringan limfoid dan arteri carotis internalis.
 Secara histologis, lapisan epitelium bagian ini bereupa epitel kolumnar pseudoberlapis bersilia (pseudostratified columnar-ciliated epithelium).
@@ -24,7 +24,7 @@ Saluran ini terbuka secara menjalar dari ujung distal (bukaan nasofaring) ke ara
 Dalam keadaan rehat, bagian kartilago (dekat nasofaring) tertutup sehingga bakteri dari nasofaring tidak dapat memanjat naik ke arah telinga tengah. Jika terjadi perubahan tekanan udara seperti tekanan di luar telinga tengah (dari membran timpani), bukaan ke nasofaring ini harus terbuka untuk menyeimbangkan tekanan pada telinga tengah sehingga dapat memungkinkan tiga tulang pendengaran untuk tetap mengonduksikan (menghantarkan) suara.
 ## Pembersihan Mukosilier dan Penyaliran (Drainase) Saluran
 Saluran Eustachius merupakan saluran dengan lapisan mukosa dan lapisan epitel respiratoris bersilia yang menghantarkan lapisan mukus dari bukaan saluran di telinga tengah ke nasofaring. Secara histologis, lapisan kaya akan silia ini berada pada bagian inferior. Bagian superior (bagian tulang) tidak memiliki sel-sel goblet penghasil mukus karena fungsinya lebih kepada penyeimbang ventilasi/tekanan.
-Silia pada sel-sel epitel respiratoris bergerak mendorong lapisan mukus. Terganggunya pergerakan silia ini menyebabkan terjadinya infeksi telinga tengah (otitis media). Diskinesia silia primer (primary ciliary dyskinesia ) hampir selalu terjadi pada otitis media. Kondisi hiperviskositas (mukus terlalu kental) seperti terjadi pada efusi telinga tengah, sinusitis, dan fibrosis kistis dapat menyebabkan penurunan klirens mukosilier.
+Silia pada sel-sel epitel respiratoris bergerak mendorong lapisan mukus. Terganggunya pergerakan silia ini menyebabkan terjadinya infeksi telinga tengah (otitis media). Diskinesia silia primer (primary ciliary dyskinesia) hampir selalu terjadi pada otitis media. Kondisi hiperviskositas (mukus terlalu kental) seperti terjadi pada efusi telinga tengah, sinusitis, dan fibrosis kistis dapat menyebabkan penurunan klirens mukosilier.
 Gangguan pergerakan silia juga dapat terjadi akibat infeksi virus pada saluran pernapasan atas (bagian nasofaring termasuk). Setelah seseorang terkena virus ISPA, sel-sel silia yang terusaki memerlukan waktu satu bulan untuk beregenerasi (berganti diri), sehingga pembersihan mukosilier terganggu dan menyebabkan mikroorganisme lebih mudah untuk memanjat naik mendekati telinga tengah. Lebih jauh, infeksi bakteri dapat mengganggu kerja silia dengan melepaskan endotoksin dan mendorong reaksi peradangan, sehingga bakteri dapat bergerak naik dan dapat menginfeksi telinga tengah.
 ## Melindungi Telinga Tengah
 Telinga tengah merupakan bagian yang steril (tidak ada mikroorganisme) dan memiliki sedikit sekali sel-sel imun yang imunokompeten. Respons imun yang berjaga melawan sel-sel imun baru ada hanya setelah terjadi proses peradangan. Fungsi silia dan fungsi buka-tutupnya bagian kartilago saluran membantu telinga tengah terlindungi dari infeksi menaik (ascending infection) dari saluran pernapasan atas.

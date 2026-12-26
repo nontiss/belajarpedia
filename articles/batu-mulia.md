@@ -2,7 +2,7 @@
 title: Batu mulia
 category: Batu
 summary: Batu mulia merupakan bahan alam berbentuk mineral atau batuan yang memiliki nilai keindahan, kelangkaan, serta tingkat kekerasan tertentu, sehingga dimanfaatkan sebagai bahan utama dalam pembuatan perhiasan dan benda bernilai estetis lainny
-tags: batu, mulia
+tags: mulia
 ---
 
 Batu mulia merupakan bahan alam berbentuk mineral atau batuan yang memiliki nilai keindahan, kelangkaan, serta tingkat kekerasan tertentu, sehingga dimanfaatkan sebagai bahan utama dalam pembuatan perhiasan dan benda bernilai estetis lainnya. Batu mulia terbentuk melalui proses geologis alami yang berlangsung dalam jangka waktu sangat lama, mulai dari jutaan hingga ratusan juta tahun, akibat tekanan, suhu tinggi, serta reaksi kimia di dalam lapisan bumi.
@@ -12,7 +12,7 @@ Perdagangan batu mulia telah berkembang sejak awal abad ke-17 dan mengalami pert
 ## Konsep
 Batu mulia adalah batu yang sifatnya dimuliakan. Jenis bahan yang termasuk dalam batu mulia adalah segala jenis bebatuan, mineral, dan bahan mentah dari alam yang memiliki keindahan dan ketahanan sebagai perhiasan setelah diolah dan diproses menjadi barang.
 ## Pembentukan dan ciri-ciri
-Pembentukan batu mulia memerlukan waktu ribuan hingga ratusan juta tahun. Batu mulia terbentuk sebagai hasil perpaduan dari tekanan , suhu dan kandungan mineral di dalam Bumi. Proses pembentukannya menghasilkan batu mulia dengan beragam warna. Ciri-ciri dari batu mulia diamati berdasarkan warna, bentuk dan tingkat kekerasan dari unsur mineral yang membentuknya.
+Pembentukan batu mulia memerlukan waktu ribuan hingga ratusan juta tahun. Batu mulia terbentuk sebagai hasil perpaduan dari tekanan, suhu dan kandungan mineral di dalam Bumi. Proses pembentukannya menghasilkan batu mulia dengan beragam warna. Ciri-ciri dari batu mulia diamati berdasarkan warna, bentuk dan tingkat kekerasan dari unsur mineral yang membentuknya.
 ## Unsur pembentuk
 Batu mulia dapat terbuat dari bahan mineral dan bahan organik. Bebatuan yang terbuat dari bahan organik berasal dari hewan atau tumbuhan dan disebut sebagai batu mulia organik. Jenisnya antara lain adalah batu amber, mutiara dan cangkang.
 ## Penemuan dan penambangan
@@ -25,7 +25,7 @@ Batu kecubung adalah batu mulia yang ciri utamanya adalah berwarna ungu. Variasi
 ## Obsidian
 Obsidian memiliki sifat kompak sehingga dapat dijadikan sebagai batu mulia khususnya yang berwarna terang.
 ## Korundum
-Korundum adalah jenis batu mulia yang terbuat dari mineral yang tersusun dari aluminium oksida. Namanya berasal dari bahasa Hindi yaitu kurund dan kuruvinda . Sistem kristal pada korundum adalah rombohedral. Korundum yang murni akan berwarna bening. Namun setelah pencampuran dengan mineral lain, warnanya akan berubah. Mirah delima dan safir merupakan batuan yang terbentuk sebagai pencampuran korundum dengan mineral lainnya.
+Korundum adalah jenis batu mulia yang terbuat dari mineral yang tersusun dari aluminium oksida. Namanya berasal dari bahasa Hindi yaitu kurund dan kuruvinda. Sistem kristal pada korundum adalah rombohedral. Korundum yang murni akan berwarna bening. Namun setelah pencampuran dengan mineral lain, warnanya akan berubah. Mirah delima dan safir merupakan batuan yang terbentuk sebagai pencampuran korundum dengan mineral lainnya.
 ## Intan
 Intan merupakan batu mulia yang terbuat dari karbon. Harga dari intan ditentukan oleh tingkat transparan dan kejernihan warna kuningnya. Tingkat kekerasannya adalah 10 Skala Mohs dan merupakan batu mulia dengan tingkat kekerasan yang tertinggi. Intan merupakan batu mulia yang dibuat menjadi perhiasan bernama berlian. Sekitar 80% intan yang ditemukan di pertambangan di seluruh dunia memiliki kualitas yang buruk. Hanya sekitar 20% saja yang dapat dibuat menjadi berlian. Sementara itu, harga berlian yang sangat mahal hanya pada intan yang berkualitas baik. Jumlahnya hanya sekitar 1–2% dari total intan di seluruh dunia. Intan yang berkualitas buruk kemudian dijadikan sebagai bubuk untuk keperluan industri produksi. Peralatan yang dibuat menggunakan intan berkualitas buruk antara lain gergaji, bor, pisau bedah, komponen elektronik dan komponen pesawat terbang.
 ## Produk

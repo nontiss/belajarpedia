@@ -2,7 +2,7 @@
 title: Roar (lagu)
 category: Lagu tahun 2013
 summary: " Roar " adalah lagu dari penyanyi asal Amerika Serikat Katy Perry. Lagu ini dirilis pada 10 Agustus 2013 oleh Capitol Records sebagai singel utama dari album studio keempatnya, Prism (2013).
-tags: lagu tahun 2013, singel tahun 2013, lagu katy perry
+tags: singel tahun 2013, lagu katy perry
 ---
 
 " Roar " adalah lagu dari penyanyi asal Amerika Serikat Katy Perry. Lagu ini dirilis pada 10 Agustus 2013 oleh Capitol Records sebagai singel utama dari album studio keempatnya, Prism (2013). Perry ikut menulis lagu ini bersama Bonnie McKee dan produsernya Dr. Luke, Max Martin dan Cirkut. Ini adalah lagu power pop yang mengandung unsur arena rock dan lirik yang berpusat pada pembelaan diri sendiri dan pemberdayaan diri.

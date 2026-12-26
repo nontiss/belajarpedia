@@ -2,14 +2,14 @@
 title: Elul
 category: Kalender Yahudi
 summary: Elul adalah bulan kedua belas tahun sipil dan bulan keenam tahun eklesiastikal dalam Kalender Yahudi. bulan kesembilan dalam Kalender Yahudi.
-tags: kalender yahudi
+tags:
 ---
 
 Elul adalah bulan kedua belas tahun sipil dan bulan keenam tahun eklesiastikal dalam Kalender Yahudi. bulan kesembilan dalam Kalender Yahudi.
 ## Etimologi
-Nama bulan ini, sebagaimana nama-nama bulan Ibrani lainnya, dibawa dari Pembuangan ke Babel, dan bersumber dari kata dalam bahasa Akkadia untuk "Panen" (" Harvest "). Nama bulan yang sama digunakan dalam bahasa Akkadia, dalam bentuk . Pemakai bahasa Arab dan bahasa Turki di Mesopotamia sama-sama menggunaka varian Aylul ( ) atau Eylül sebagai nama bulan September, menunjukkan asal-usul rumpun bahasa yang sama antara bahasa Ibrani dan Arab.
+Nama bulan ini, sebagaimana nama-nama bulan Ibrani lainnya, dibawa dari Pembuangan ke Babel, dan bersumber dari kata dalam bahasa Akkadia untuk "Panen" (" Harvest "). Nama bulan yang sama digunakan dalam bahasa Akkadia, dalam bentuk. Pemakai bahasa Arab dan bahasa Turki di Mesopotamia sama-sama menggunaka varian Aylul atau Eylül sebagai nama bulan September, menunjukkan asal-usul rumpun bahasa yang sama antara bahasa Ibrani dan Arab.
 ## Hari raya pada bulan Elul
-Dalam tradisi Yahudi, bulan Elul adalah masa pertobatan, sebagai persiapan untuk Hari Raya Rosh Hashanah dan Yom Kippur. Kata " Elul " mirip dengan akar kata kerja "mencari" dalam bahasa Aram. Talmud menulis bahwa kata Ibrani " Elul " dapat dikembangkan sebagai akronim dari " Ani L'dodi V'dodi Li " - "Aku kepunyaan kekasihku, dan kepunyaanku kekasihku" ( ). Elul dipandang sebagai waktu untuk memeriksa hati seseorang dan mendekat kepada Allah sebagai persiapan untuk kedatangan Hari Penghakiman, Rosh Hashanah, dan Hari Penebusan ( Day of Atonement ), Yom Kippur.
+Dalam tradisi Yahudi, bulan Elul adalah masa pertobatan, sebagai persiapan untuk Hari Raya Rosh Hashanah dan Yom Kippur. Kata " Elul " mirip dengan akar kata kerja "mencari" dalam bahasa Aram. Talmud menulis bahwa kata Ibrani " Elul " dapat dikembangkan sebagai akronim dari " Ani L'dodi V'dodi Li " - "Aku kepunyaan kekasihku, dan kepunyaanku kekasihku". Elul dipandang sebagai waktu untuk memeriksa hati seseorang dan mendekat kepada Allah sebagai persiapan untuk kedatangan Hari Penghakiman, Rosh Hashanah, dan Hari Penebusan (Day of Atonement), Yom Kippur.
 ## Elul dalam sejarah Yahudi
 1 Elul - Musa mendaki gunung Sinai untuk ketiga kalinya dan berdiam selama 40 hari 40 malam (1313 SM)
 2 Elul - Shulchan Aruch diterbitkan (1555)
@@ -30,9 +30,9 @@ Dalam tradisi Yahudi, bulan Elul adalah masa pertobatan, sebagai persiapan untuk
 25 Elul - Tembok Yerusalem dibangun kembali (335 SM)
 25 Elul - Eleazar b. Simeon, putra Rabbi Shimon Bar Yochai meninggal (abad ke-2 M)
 27 Elul - Belzer Rebbe meninggal (1855)
-29 Elul - Pasar saham Amerika Serikat ( US Stock Market ) jatuh nilainya secara luar biasa pada tahun 2001 (17 September, setelah ditutup sejak 11 September karena serangan teroris), dan pada tahun 2008 (29 September). Tzemach Tzedek lahir (1789).
+29 Elul - Pasar saham Amerika Serikat (US Stock Market) jatuh nilainya secara luar biasa pada tahun 2001 (17 September, setelah ditutup sejak 11 September karena serangan teroris), dan pada tahun 2008 (29 September). Tzemach Tzedek lahir (1789).
 ## Kegunaan lain
-- Eylül (seperti Elul) merupakan nama bulan September dalam bahasa Turki; ini diambil dari bentuk bahasa Arab Aylūl , yang umum digunakan di Mesopotamia. Asalnya dari bahasa Akkadia, dalam bentuk .
-- Dalam cerita Xenogears, Elul adalah nama negara, yang dinamakan menurut nama bulan Ibrani. Dalam terjemahan resmi bahasa Inggris ditransliterasi menjadi Elru .
+- Eylül (seperti Elul) merupakan nama bulan September dalam bahasa Turki; ini diambil dari bentuk bahasa Arab Aylūl, yang umum digunakan di Mesopotamia. Asalnya dari bahasa Akkadia, dalam bentuk.
+- Dalam cerita Xenogears, Elul adalah nama negara, yang dinamakan menurut nama bulan Ibrani. Dalam terjemahan resmi bahasa Inggris ditransliterasi menjadi Elru.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Elul

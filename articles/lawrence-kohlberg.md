@@ -1,11 +1,11 @@
 ---
 title: Lawrence Kohlberg
 category: Psikolog Amerika Serikat
-summary: Lawrence Kohlberg ( ) adalah seorang profesor di Universitas Chicago dan Universitas Harvard. Ia dikenal karena karyanya dalam pendidikan, penalaran, dan perkembangan moral.
-tags: psikolog amerika serikat, psikolog pendidikan, lawrence, kohlberg
+summary: Lawrence Kohlberg adalah seorang profesor di Universitas Chicago dan Universitas Harvard. Ia dikenal karena karyanya dalam pendidikan, penalaran, dan perkembangan moral.
+tags: psikolog pendidikan, lawrence, kohlberg
 ---
 
-Lawrence Kohlberg ( ) adalah seorang profesor di Universitas Chicago dan Universitas Harvard. Ia dikenal karena karyanya dalam pendidikan, penalaran, dan perkembangan moral. Kohlberg merupakan pendukung dan pengembang teori perkembangan kognitif yang dikemukakan oleh Jean Piaget. Karya tulis Kohlberg telah diperluas dan dimodifikasi oleh sejumlah pakar, salah satunya ialah Carol Gilligan.
+Lawrence Kohlberg adalah seorang profesor di Universitas Chicago dan Universitas Harvard. Ia dikenal karena karyanya dalam pendidikan, penalaran, dan perkembangan moral. Kohlberg merupakan pendukung dan pengembang teori perkembangan kognitif yang dikemukakan oleh Jean Piaget. Karya tulis Kohlberg telah diperluas dan dimodifikasi oleh sejumlah pakar, salah satunya ialah Carol Gilligan.
 ## Masa kecil
 Lawrence Kohlberg dilahirkan dalam sebuah keluarga kaya dan belajar di Akademi Phillips, sebuah SMA swasta yang terkenal. Pada Perang Dunia II, setelah menyelesaikan pendidikan SMAnya, ia mendaftar sebagai ahli mesin di sebuah kapal perang. Di kapal itu, ia dan teman-temannya sekapal memutuskan untuk membantu orang-orang Yahudi yang berusaha melarikan diri dari Eropa ke Palestina. Mereka berhasil dengan menyelundupkan orang-orang itu di kargo pisang dan dengan demikian mengelabui inspektur pemerintah yang melaksanakan blokade Britania di daerah itu.
 ## Pendidikan dan penelitian

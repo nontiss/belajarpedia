@@ -1,11 +1,11 @@
 ---
 title: Zumi Zola
 category: Tokoh Melayu Indonesia
-summary: Zumi Zola ( ) adalah pemeran dan politikus Indonesia yang menjabat sebagai Gubernur Jambi dari 12 Februari 2016 sampai 10 April 2018. Zola juga pernah menjabat sebagai Bupati Tanjung Jabung Timur dari 12 April 2011 sampai 24 Agustus 2015.
-tags: tokoh melayu indonesia, tokoh dari tanjung jabung timur, tokoh jambi
+summary: Zumi Zola adalah pemeran dan politikus Indonesia yang menjabat sebagai Gubernur Jambi dari 12 Februari 2016 sampai 10 April 2018. Zola juga pernah menjabat sebagai Bupati Tanjung Jabung Timur dari 12 April 2011 sampai 24 Agustus 2015.
+tags: tokoh dari tanjung jabung timur, tokoh jambi
 ---
 
-Zumi Zola ( ) adalah pemeran dan politikus Indonesia yang menjabat sebagai Gubernur Jambi dari 12 Februari 2016 sampai 10 April 2018. Zola juga pernah menjabat sebagai Bupati Tanjung Jabung Timur dari 12 April 2011 sampai 24 Agustus 2015. Sebelum terjun ke dunia politik, Zola dikenal masyarakat setelah berkecimpung di dunia hiburan sebagai aktor.
+Zumi Zola adalah pemeran dan politikus Indonesia yang menjabat sebagai Gubernur Jambi dari 12 Februari 2016 sampai 10 April 2018. Zola juga pernah menjabat sebagai Bupati Tanjung Jabung Timur dari 12 April 2011 sampai 24 Agustus 2015. Sebelum terjun ke dunia politik, Zola dikenal masyarakat setelah berkecimpung di dunia hiburan sebagai aktor.
 ## Biografi
 ## Kehidupan pribadi
 Zumi Zola merupakan anak pertama dari ayah Zulkifli Nurdin dan ibu kandung Harmina Djohar serta memiliki 3 saudara kandung yaitu, Zumi Zovtan, Zumisha Nudhia Zaguita, dan Zumi Laza. Zola sekaligus merupakan sepupu dari Sum Indra dan Diza Hazra Aljosha. Keluarganya merupakan keturunan Melayu Jambi.

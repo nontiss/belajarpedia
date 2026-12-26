@@ -1,11 +1,11 @@
 ---
 title: Tolak pajak tanpa perwakilan rakyat
 category: Sejarah Amerika Serikat
-summary: " Tolak pajak tanpa perwakilan rakyat " ( ) adalah sebuah seruan dalam Perang Kemerdekaan Amerika.
-tags: sejarah amerika serikat, tolak, pajak, tanpa
+summary: " Tolak pajak tanpa perwakilan rakyat " adalah sebuah seruan dalam Perang Kemerdekaan Amerika.
+tags: tolak, pajak, tanpa
 ---
 
-" Tolak pajak tanpa perwakilan rakyat " ( ) adalah sebuah seruan dalam Perang Kemerdekaan Amerika. Selama revolusi berlangsung, pendukung kemerdekaan Amerika Serikat memprotes kenyataan bahwa ke-13 koloni harus membayar pajak ke London, tetapi mereka tidak memiliki perwakilan di Parlemen, sehingga merasa segala pajak yang dikenakan kepada para koloni (seperti Stamp Act dan Townshend Acts) tidak konstitusional dan merupakan pengingkaran terhadap hak-hak para koloni sebagai warga Inggris sejak Magna Carta.
+" Tolak pajak tanpa perwakilan rakyat " adalah sebuah seruan dalam Perang Kemerdekaan Amerika. Selama revolusi berlangsung, pendukung kemerdekaan Amerika Serikat memprotes kenyataan bahwa ke-13 koloni harus membayar pajak ke London, tetapi mereka tidak memiliki perwakilan di Parlemen, sehingga merasa segala pajak yang dikenakan kepada para koloni (seperti Stamp Act dan Townshend Acts) tidak konstitusional dan merupakan pengingkaran terhadap hak-hak para koloni sebagai warga Inggris sejak Magna Carta.
 Keyakinan tegas bahwa pemerintah tidak boleh mengenakan pajak kepada penduduk kecuali penduduk tersebut diwakili dengan cara tertentu dalam pemerintahan berkembang dalam Perang Saudara Inggris, setelah penolakan anggota parlemen John Hampden untuk membayar pajak uang kapal. Dalam konteks perpajakan Inggris atas koloni-koloni Amerika, slogan “Tidak ada pajak tanpa perwakilan” muncul untuk pertama kalinya dalam tajuk berita di Majalah London edisi Februari 1768 yang memuat “Pidato tentang RUU Deklarasi Kedaulatan Britania Raya atas Koloni,” yang disampaikan di parlemen. Pemerintah Inggris berargumen tentang representasi virtual, yaitu gagasan bahwa rakyat diwakili oleh anggota parlemen meskipun mereka tidak dapat memilih mereka.
 Istilah tersebut kemudian digunakan oleh berbagai kelompok lain yang mengadvokasi representasi atau memprotes pajak, seperti gerakan hak suara perempuan, pendukung hak suara District of Columbia, mahasiswa yang ingin diikutsertakan dalam tata kelola di perguruan tinggi, gerakan Tea Party, dan lainnya.
 ## Sebelum revolusi Amerika Serikat

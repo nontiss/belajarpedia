@@ -1,11 +1,11 @@
 ---
 title: Alamsyah Ratu Perwiranegara
 category: Pejuang kemerdekaan Indonesia
-summary: Alamsyah Ratu Perwiranegara ( , juga ditulis Alamsjah Ratoe Prawiranegara ) adalah tokoh militer Indonesia yang pernah menjabat sebagai menteri dan duta besar.
-tags: pejuang kemerdekaan indonesia, tokoh militer indonesia, tokoh tni, alamsyah, perwiranegara
+summary: Alamsyah Ratu Perwiranegara (juga ditulis Alamsjah Ratoe Prawiranegara) adalah tokoh militer Indonesia yang pernah menjabat sebagai menteri dan duta besar.
+tags: tokoh militer indonesia, tokoh tni, alamsyah, perwiranegara
 ---
 
-Alamsyah Ratu Perwiranegara ( , juga ditulis Alamsjah Ratoe Prawiranegara ) adalah tokoh militer Indonesia yang pernah menjabat sebagai menteri dan duta besar.
+Alamsyah Ratu Perwiranegara (juga ditulis Alamsjah Ratoe Prawiranegara) adalah tokoh militer Indonesia yang pernah menjabat sebagai menteri dan duta besar.
 ## Kehidupan
 ## Pendidikan dan masa sekolah
 Ketika masih menempuh pendidikan dasar, H. Alamsjah Ratu Perwiranegara mengawali perjalanan pendidikannya di SR Tanjungkarang, Lampung. Setelah menyelesaikan pendidikan dasar, ia melanjutkan pendidikannya ke tingkat SMP di Lampung Gakuen, Tanjungkarang, dan berhasil memperoleh ijazah pada tahun 1943. Berbeda dengan jenjang pendidikan sebelumnya yang ditempuh di Lampung, Alamsjah kemudian melanjutkan pendidikannya dan menyelesaikan tingkat sekolah di LPPU di Palembang setingkat SMA. Perjalanan akademiknya berlanjut hingga ke perguruan tinggi, dengan menempuh pendidikan di Fakultas Hukum dan Ilmu Pengetahuan Kemasyarakatan Universitas Indonesia, Jakarta, pada periode 1963–1964.

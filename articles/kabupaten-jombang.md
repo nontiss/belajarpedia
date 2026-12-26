@@ -1,15 +1,15 @@
 ---
 title: Kabupaten Jombang
 category: Kabupaten Jombang
-summary: Kabupaten Jombang ( ; pengucapan bahasa Jawa: [ˈd͡ʒombaŋ]) adalah sebuah kabupaten yang terletak di bagian tengah Provinsi Jawa Timur, Indonesia. Ibu kotanya adalah Kecamatan Jombang.
-tags: kabupaten jombang, kabupaten di jawa timur, kabupaten di indonesia, kabupaten, jombang
+summary: Kabupaten Jombang (pengucapan bahasa Jawa: [ˈd͡ʒombaŋ]) adalah sebuah kabupaten yang terletak di bagian tengah Provinsi Jawa Timur, Indonesia. Ibu kotanya adalah Kecamatan Jombang.
+tags: kabupaten di jawa timur, kabupaten di indonesia, kabupaten, jombang
 ---
 
-Kabupaten Jombang ( ; pengucapan bahasa Jawa: [ˈd͡ʒombaŋ]) adalah sebuah kabupaten yang terletak di bagian tengah Provinsi Jawa Timur, Indonesia. Ibu kotanya adalah Kecamatan Jombang. Kabupaten Jombang memiliki ketinggian 44 meter di atas permukaan laut, dan berjarak 79 km dari barat daya Surabaya, ibu kota Provinsi Jawa Timur. Luas wilayah kabupaten Jombang yakni 1.159,50 km2. Pada tahun 2024, penduduk Jombang mencapai 1.376.547 jiwa, dengan kepadatan penduduk 1.187 jiwa/km 2 .
+Kabupaten Jombang (pengucapan bahasa Jawa: [ˈd͡ʒombaŋ]) adalah sebuah kabupaten yang terletak di bagian tengah Provinsi Jawa Timur, Indonesia. Ibu kotanya adalah Kecamatan Jombang. Kabupaten Jombang memiliki ketinggian 44 meter di atas permukaan laut, dan berjarak 79 km dari barat daya Surabaya, ibu kota Provinsi Jawa Timur. Luas wilayah kabupaten Jombang yakni 1.159,50 km2. Pada tahun 2024, penduduk Jombang mencapai 1.376.547 jiwa, dengan kepadatan penduduk 1.187 jiwa/km 2.
 Jombang dikenal dengan sebutan "Kota Santri," karena banyaknya institusi pendidikan Islam (pondok pesantren) di wilayahnya. Bahkan ada pemeo yang mengatakan Jombang adalah pusat pondok pesantren di tanah Jawa karena hampir seluruh pendiri pesantren di Jawa pasti pernah berguru di Jombang. Di antara pondok pesantren yang terkenal adalah Tebuireng, Denanyar, Tambak Beras, dan Darul Ulum (Rejoso).
 Tokoh terkenal Indonesia yang dilahirkan di Kabupaten Jombang adalah Presiden Republik Indonesia ke-4, K.H. Abdurrahman Wahid; Ketua Umum PKI pertama, Semaun; pahlawan nasional K.H. Hasyim Asy'ari dan K.H. Wahid Hasyim; tokoh intelektual Islam, Nurcholis Madjid; dan budayawan, Emha Ainun Najib.
 ## Etimologi
-Salah satu etimologi yang beredar di masyarakat Jombang adalah, bahwa Jombang berasal dari lakuran kata berbahasa Jawa yaitu ijo 'hijau' dan abang 'merah . Ijo mewakili kaum santri (agamis), dan abang mewakili kaum abangan. Kaum abangan berbeda dengan kaum kejawen. Kaum abangan ini secara sederhana dapat dikatakan sebagai kaum sekuler Jawa, pada praktik agama atau adat mereka tidak terlalu fasih dalam hal tersebut dan "cenderung tidak menitikberatkan pada hal tersebut". Kedua kelompok tersebut hidup berdampingan, dan harmonis di Kabupaten Jombang. Bahkan kedua elemen ini digambarkan dalam warna dasar lambang daerah Kabupaten Jombang.
+Salah satu etimologi yang beredar di masyarakat Jombang adalah, bahwa Jombang berasal dari lakuran kata berbahasa Jawa yaitu ijo 'hijau' dan abang 'merah. Ijo mewakili kaum santri (agamis), dan abang mewakili kaum abangan. Kaum abangan berbeda dengan kaum kejawen. Kaum abangan ini secara sederhana dapat dikatakan sebagai kaum sekuler Jawa, pada praktik agama atau adat mereka tidak terlalu fasih dalam hal tersebut dan "cenderung tidak menitikberatkan pada hal tersebut". Kedua kelompok tersebut hidup berdampingan, dan harmonis di Kabupaten Jombang. Bahkan kedua elemen ini digambarkan dalam warna dasar lambang daerah Kabupaten Jombang.
 Namun, apakah nama "Jombang" ini memang benar-benar akronim dari ijo dan abang masih membutuhkan kajian yang lebih komprehensif sebab sumber-sumber yang menjadi rujukan sering kali hanya dari sumber lisan.
 ## Geografi
 Kabupaten Jombang terletak di perlintasan jalur selatan jaringan jalan Jakarta – Surabaya. Luas wilayah Kabupaten Jombang mencapai 1.159,50 km2, terdiri dari 21 kecamatan dan 306 desa/kelurahan. Wilayah Kabupaten Jombang sebagian besar berada pada ketinggian kurang dari 350 mdpl, dan sebagian kecil berada pada ketinggian ≥1000 mdpl, yaitu wilayah yang berada di Kecamatan Wonosalam. Letak geografis Kabupaten Jombang terletak antara 112°03'45" dan 112°27'21" Bujur Timur dan 7°24'01" – 7°45'01" Lintang Selatan.
@@ -29,7 +29,7 @@ Keadaan iklim khususnya curah hujan di Kabupaten Jombang yang terletak pada keti
 Iklim Kabupaten Jombang termasuk iklim tropis. Berdasarkan hasil perhitungan menurut klasifikasi yang diberikan oleh Schmidt dan Ferguson, iklim Kabupaten Jombang termasuk tipe iklim D, di mana musim penghujan tipe ini biasanya jatuh pada bulan November sampai April, dan musim kemarau jatuh pada bulan Mei sampai dengan bulan Oktober.
 ## Sejarah
 Penemuan fosil Homo Mojokertensis di lembah Sungai Brantas menunjukkan bahwa seputaran wilayah yang kini adalah Kabupaten Jombang diduga telah dihuni sejak ratusan ribu tahun yang lalu. Etnis Tionghoa juga berkembang dengan adanya tiga kelenteng di wilayah Jombang, yang sampai sekarang masih berfungsi. Etnis Arab juga cukup signifikan berkembang. Hingga kini pun masih ditemukan sejumlah kawasan yang mayoritasnya adalah etnis Tionghoa dan Arab, terutama di kawasan perkotaan.
-Tahun 1811, didirikan Kabupaten Mojokerto, yang wilayahnya meliputi Kabupaten Jombang masa kini. Jombang merupakan salah satu kawedanan di dalam Kabupaten Mojokerto. Bahkan Trowulan (di mana merupakan pusat Kerajaan Majapahit), masuk dalam kawedanan ( onderdistrict afdeeling ) Jombang.
+Tahun 1811, didirikan Kabupaten Mojokerto, yang wilayahnya meliputi Kabupaten Jombang masa kini. Jombang merupakan salah satu kawedanan di dalam Kabupaten Mojokerto. Bahkan Trowulan (di mana merupakan pusat Kerajaan Majapahit), masuk dalam kawedanan (onderdistrict afdeeling) Jombang.
 Alfred Russel Wallace (1823-1913), naturalis asal Inggris yang memformulasikan Teori Evolusi, dan terkenal akan Garis Wallace, pernah mengunjungi dan bermalam di Jombang ketika mengeksplorasi keanekaragaman hayati Indonesia.
 Tahun 1910, Jombang memperoleh status Kabupaten, yang memisahkan diri dari Kabupaten Mojokerto, dengan Raden Adipati Arya Soeroadiningrat sebagai Bupati Jombang pertama. Masa pergerakan nasional, wilayah Kabupaten Jombang memiliki peran penting dalam menentang kolonialisme. Beberapa putra Jombang merupakan tokoh perintis kemerdekaan Indonesia, seperti KH Hasyim Asy'ari (salah satu pendiri NU dan pernah menjabat ketua Masyumi) dan KH Wachid Hasyim (salah satu anggota BPUPKI termuda, serta Menteri Agama RI pertama).
 Undang-undang Nomor 12 Tahun 1950 tentang Pembentukan Daerah Kabupaten dalam Lingkungan Provinsi Jawa Timur mengukuhkan Jombang sebagai salah satu kabupaten di Provinsi Jawa Timur.
@@ -47,20 +47,20 @@ Pada tahun 2020, penduduk Jombang mencapai 1.318.062 jiwa, dengan kepadatan pend
 ## Suku bangsa
 Penduduk Jombang pada umumnya adalah etnis Jawa. Namun, terdapat minoritas etnis Madura, Tionghoa, dan Arab yang cukup signifikan. Etnis Tionghoa, dan Arab umumnya tinggal di kawasan perkotaan, dan bergerak di sektor perdagangan dan jasa, sedangkan etnis Madura kebanyakan berprofesi sebagai petani, pedagang, dan banyak tersebar di kawasan perkotaan maupun pedesaan.
 ## Bahasa
-Bahasa Jawa merupakan bahasa daerah yang digunakan sebagai bahasa sehari-hari oleh masyarakat di Kabupaten Jombang. Bahasa Jawa dialek Jombang yang dituturkan banyak memiliki pengaruh dialek Surabaya yang terkenal egaliter, dan blak-blakan dan umum digunakan di mayoritas wilayah Jombang, sedangkan di wilayah barat dan selatan Kabupaten Jombang merupakan daerah pertemuan dua dialek bahasa Jawa, antara dialek Surabaya dan dialek Mataraman, terutama di beberapa kecamatan yang berbatasan dengan Kabupaten Nganjuk dan Kediri, di sana memilki setengah pengaruh dialek Mataraman yang banyak memiliki kesamaan dengan dialek Jawa Tengahan. Salah satu ciri khas yang membedakan dialek Surabaya dengan dialek Mataraman adalah penggunaan kata arek (sebagai pengganti kata bocah ) dan kata cak (sebagai pengganti kata mas atau kang ).
+Bahasa Jawa merupakan bahasa daerah yang digunakan sebagai bahasa sehari-hari oleh masyarakat di Kabupaten Jombang. Bahasa Jawa dialek Jombang yang dituturkan banyak memiliki pengaruh dialek Surabaya yang terkenal egaliter, dan blak-blakan dan umum digunakan di mayoritas wilayah Jombang, sedangkan di wilayah barat dan selatan Kabupaten Jombang merupakan daerah pertemuan dua dialek bahasa Jawa, antara dialek Surabaya dan dialek Mataraman, terutama di beberapa kecamatan yang berbatasan dengan Kabupaten Nganjuk dan Kediri, di sana memilki setengah pengaruh dialek Mataraman yang banyak memiliki kesamaan dengan dialek Jawa Tengahan. Salah satu ciri khas yang membedakan dialek Surabaya dengan dialek Mataraman adalah penggunaan kata arek (sebagai pengganti kata bocah) dan kata cak (sebagai pengganti kata mas atau kang).
 Bahasa Madura juga digunakan oleh penduduk transmigran di desa Manduro, di mana desa ini merupakan satu-satunya desa di Kabupaten Jombang yang sebagian penduduknya menggunakan bahasa Madura. Letaknya yang dikelilingi oleh desa-desa berbahasa Jawa membuat bahasa ini terancam punah. Dari empat dusun yang terdapat di sana, dua dusun di antaranya menggunakan bahasa Madura, yaitu dusun Dander dan dusun Matokan, akan tetapi bahasa Jawa lebih sering digunakan, sedangkan di dusun Guwo dan dusun Gesing hanya menggunakan bahasa Jawa.
 ## Agama
 Sebagian besar agama yang dianut penduduk Jombang adalah Islam dianut oleh 97,27% penduduk Kabupaten Jombang, diikuti dengan agama Kristen Protestan 1,64%, Katolik 0,54%, Hindu 0,37%, Buddha 0,09%, Konghucu 0,08% dan Kepercayaan 0,01%.
 Meskipun Jombang dikenal dengan sebutan "kota santri", karena banyaknya sekolah pendidikan Islam (pondok pesantren) di wilayahnya, tetapi kehidupan beragama di Kabupaten Jombang sangat toleran. Di desa Mojowangi Kecamatan Mojowarno, (atau sekitar 8 km dari Ponpes Tebuireng), merupakan kawasan dengan banyak pemeluk agama Kristen Protestan, dan daerah tersebut pernah menjadi pusat penyebaran salah satu aliran agama Kristen Protestan pada era Kolonial Belanda, dengan bangunan gereja tertua, dan salah satu yang terbesar di Jawa Timur, yaitu Gereja Kristen Jawi Wetan (GKJW) Mojowarno, dengan dilengkapi rumah sakit Kristen, dan sekolah-sekolah Kristen. Agama Hindu juga dianut sebagian penduduk Jombang, terutama di kawasan selatan (Wonosalam, Bareng, dan Ngoro). Selain itu, Kabupaten Jombang memiliki tiga kelenteng yang cukup tua, dan terkenal di pulau Jawa, yakni Hok Liong Kiong (福隆宮) di Kecamatan Jombang (didirikan ± tahun 1890), Hong San Kiong (鳳山宮) di Kecamatan Gudo (didirikan ± tahun 1710), dan Boo Hway Bio (茂淮廟) di Kecamatan Mojoagung (didirikan ± tahun 1930).
 ## Pendidikan
-Kabupaten Jombang memiliki sejumlah perguruan tinggi, di antaranya Ma'had Aly Hasyim Asy'ari Tebuireng, Universitas Darul Ulum (UNDAR), Universitas KH. A. Wahab Hasbullah (UNWAHA), Institut Agama Islam Bani Fattah (IAIBAFA) Jombang , STKIP PGRI Jombang, STIE PGRI Dewantara, Universitas Hasyim Asy'ari (UNHASY), Universitas Pesantren Darul Ulum (UNIPDU), STIKES Pemkab Jombang, STIKES ICME, Sekolah Tinggi Agama Islam At-Tahdzib (STAIA), dan Sekolah Tinggi Ilmu Ekonomi Syariah (STIES) BABUSSALAM.
+Kabupaten Jombang memiliki sejumlah perguruan tinggi, di antaranya Ma'had Aly Hasyim Asy'ari Tebuireng, Universitas Darul Ulum (UNDAR), Universitas KH. A. Wahab Hasbullah (UNWAHA), Institut Agama Islam Bani Fattah (IAIBAFA) Jombang, STKIP PGRI Jombang, STIE PGRI Dewantara, Universitas Hasyim Asy'ari (UNHASY), Universitas Pesantren Darul Ulum (UNIPDU), STIKES Pemkab Jombang, STIKES ICME, Sekolah Tinggi Agama Islam At-Tahdzib (STAIA), dan Sekolah Tinggi Ilmu Ekonomi Syariah (STIES) BABUSSALAM.
 Kabupaten Jombang memiliki kurang lebih 809 SD atau sederajat; 270 SMP atau sederajat; 140 SMA atau sederajat; dan 69 SMK atau sederajat. Keseluruhannya meliputi sekolah negeri maupun swasta.
 ## Komunikasi dan media massa
 Jombang memiliki satu kode area dengan Mojokerto, yakni 0321. Operator telepon seluler yang beroperasi di Jombang untuk GSM adalah Telkomsel, Indosat, 3, dan Excelcomindo; sedang untuk CDMA hanyalah Smartfren.
 Di Jombang terdapat beberapa stasiun radio FM (termasuk dua milik pemerintah), serta sejumlah tabloid, majalah, dan surat kabar regional.
 Leading newspaper di Jombang antara lain adalah Harian Seputar Indonesia (SINDO), Jawa Pos (Radar Mojokerto), Kompas, suarajatimpost, JombangKu.com Surya, Bangsa, Memorandum, Surabaya Pagi, dan Jatim Mandiri.
 Disamping itu, ada beberapa media online yang diterbitkan di Kabupaten Jombang, seperti FaktaJombang.com, Nusantara Pos>
-Dan di Jombang dapat dengan jelas menangkap saluran TVRI, 13 TV swasta nasional, 1 stasiun televisi lokal Jombang (RCTV), serta beberapa stasiun televisi lokal dari Surabaya , Malang dan Kediri.
+Dan di Jombang dapat dengan jelas menangkap saluran TVRI, 13 TV swasta nasional, 1 stasiun televisi lokal Jombang (RCTV), serta beberapa stasiun televisi lokal dari Surabaya, Malang dan Kediri.
 ## Ekonomi
 ## Pertanian
 Sektor pertanian menyumbang 38,16% total PDRB Kabupaten Jombang. Meski nilai produksi pertanian mengalami peningkatan, tetapi kontribusi sektor ini mengalami penurunan. Sektor pertanian digeluti oleh sedikitnya 31% penduduk usia kerja. Tradisi, kemudahan yang disediakan oleh alam, dan adanya terobosan baru rupanya menjadikan alasan untuk bertahan. Kesuburan tanah di sini konon dipengaruhi oleh material letusan Gunung Kelud yang terbawa arus deras Sungai Brantas dan Kali Konto serta sungai-sungai kecil lainnya. Sistem pengairan juga sangat ekstensif dan memadai, dan 83% di antaranya merupakan irigasi teknis.
@@ -90,16 +90,16 @@ Terminal Kepuhsari, yang terletak di Kecamatan Peterongan, 5 km dari ibu kota Jo
 Kabupaten Jombang juga dihubungkan dengan kota-kota lain di Pulau Jawa dengan menggunakan jalur kereta api. Stasiun Jombang merupakan stasiun utama, di samping empat stasiun lainnya: Sembung, Peterongan, Sumobito, dan Curahmalang yang berada di lintas utama selatan Pulau Jawa yang menghubungkan Provinsi DKI Jakarta dengan Kota Surabaya, Jawa Timur. Jalur kereta api antarkota dan komuter yang melintasi stasiun KA Jombang adalah:
 - Lintas utama Pulau Jawa
 - Jalur selatan (Jakarta–Purwokerto–Surabaya):
-- : Jombang–
-- : –
-- : – –
-- : –Surabaya Gubeng
-- , , dan : –Surabaya Gubeng
-- : –Surabaya Gubeng–Ketapang
-- : –Surabaya Gubeng–Ketapang
-- : –Surabaya Gubeng–Jember
-- dan : Pasar Senen–
-- dan : –Surabaya Gubeng
+-: Jombang–
+-: –
+-: – –
+-: –Surabaya Gubeng
+-, dan: –Surabaya Gubeng
+-: –Surabaya Gubeng–Ketapang
+-: –Surabaya Gubeng–Ketapang
+-: –Surabaya Gubeng–Jember
+- dan: Pasar Senen–
+- dan: –Surabaya Gubeng
 - Kereta api lokal
 - Commuter Line Dhoho
 ## Angkutan lokal

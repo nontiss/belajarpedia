@@ -2,11 +2,11 @@
 title: Skyrmion
 category: Particle physics
 summary: Skyrmion adalah kandidat deskripsi soliton untuk nuklir. Jumlah soliton diidentifikasi dengan bilangan baryon, di mana bilangan baryon diidentifikasi dengan bilangan lilitan (winding number).
-tags: particle physics, quantum chromodynamics, skyrmion
+tags: quantum chromodynamics, skyrmion
 ---
 
 Skyrmion adalah kandidat deskripsi soliton untuk nuklir. Jumlah soliton diidentifikasi dengan bilangan baryon, di mana bilangan baryon diidentifikasi dengan bilangan lilitan (winding number).
-Dalam fisika teoritik, skyrmion , yang disusun oleh Tony Hilton Royle Skyrme, adalah model matematika yang digunakan untuk memodelkan baryon (partikel subatom). Skyrmion adalah solusi klasik non-trivial homotopi model sigma nonlinier dengan topologi manifold target non-trivial meson di mana manifold target adalah ruang homogen dari
+Dalam fisika teoritik, skyrmion, yang disusun oleh Tony Hilton Royle Skyrme, adalah model matematika yang digunakan untuk memodelkan baryon (partikel subatom). Skyrmion adalah solusi klasik non-trivial homotopi model sigma nonlinier dengan topologi manifold target non-trivial meson di mana manifold target adalah ruang homogen dari
 (grup struktur),
 di mana
 - SU(N) L dan SU(N) R adalah salinan kiri dan kanan berturut-turut.

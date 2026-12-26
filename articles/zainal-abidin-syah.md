@@ -1,11 +1,11 @@
 ---
 title: Zainal Abidin Syah
 category: Tokoh yang tidak memiliki informasi tahun kelahiran
-summary: Zainal Abidin Syah Alting ( ) adalah Sultan Tidore ke-37 yang memerintah dari bulan Februari 1947 hingga 4 Juli 1967. Ia juga diangkat menjadi Gubernur Irian Barat (sekarang Papua) Pertama yang menjabat pada tahun 1956 -1961.
-tags: tokoh yang tidak memiliki informasi tahun kelahiran, tokoh dari tidore kepulauan, sultan tidore, zainal, abidin
+summary: Zainal Abidin Syah Alting adalah Sultan Tidore ke-37 yang memerintah dari bulan Februari 1947 hingga 4 Juli 1967. Ia juga diangkat menjadi Gubernur Irian Barat (sekarang Papua) Pertama yang menjabat pada tahun 1956 -1961.
+tags: tokoh dari tidore kepulauan, sultan tidore, zainal, abidin
 ---
 
-Zainal Abidin Syah Alting ( ) adalah Sultan Tidore ke-37 yang memerintah dari bulan Februari 1947 hingga 4 Juli 1967. Ia juga diangkat menjadi Gubernur Irian Barat (sekarang Papua) Pertama yang menjabat pada tahun 1956 -1961.
+Zainal Abidin Syah Alting adalah Sultan Tidore ke-37 yang memerintah dari bulan Februari 1947 hingga 4 Juli 1967. Ia juga diangkat menjadi Gubernur Irian Barat (sekarang Papua) Pertama yang menjabat pada tahun 1956 -1961.
 Saat panasnya hubungan antara Indonesia dengan Belanda mengenai Irian Barat, ia diangkat menjadi Gubernur Irian Jaya yang berkedudukan di Soasiu, Tidore, Maluku. Pada 10 November 2025, Presiden Prabowo Subianto memberikan gelar Pahlawan Nasional kepada Zainal Abidin Syah.
 ## Kehidupan awal
 Zainal Abidin Syah Alting lahir di Soasio, kota utama Pulau Tidore, pada tahun 1912. Ayahnya, Dano Husain, adalah cicit Sultan Ahmad Saifuddin Alting (wafat 1865). Nama keluarga kerajaan Maluku sering diambil dari nama kota dan pejabat Belanda, dalam hal ini Gubernur Jenderal Willem Arnold Alting. Ibunya bernama Salma dan saudara-saudaranya adalah Amir, Halni, dan Idris. Pada masa itu, Kesultanan sedang kosong sejak wafatnya penguasa terakhir pada tahun 1905, dan urusan zelfbesturende landschap (wilayah otonom) ditangani oleh dewan kabupaten. Setelah menempuh pendidikan di Batavia dan Makassar, Zainal Abidin menjabat sebagai pejabat di birokrasi kolonial Belanda di Ternate, Manokwari, dan Sorong. Ketika Jepang menginvasi dan menduduki Hindia Belanda pada tahun 1942, Zainal Abidin diangkat menjadi kepala pemerintahan daerah di Tidore untuk sementara waktu. Menjelang akhir perang ia membangkitkan ketidaksenangan Jepang dan diasingkan ke Halmahera.

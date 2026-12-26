@@ -2,13 +2,13 @@
 title: Bentrokan armada Gaza
 category: Turki dalam tahun 2010
 summary: Bentrokan armada Gaza terjadi pada tanggal 31 Mei 2010 antara AL Israel dengan beberapa kelompok aktivis pro-Palestina, di sebuah bagian dari Laut Tengah yang masih merupakan bagian dari perairan internasional saat grup tersebut sedang menu
-tags: turki dalam tahun 2010, israel dalam tahun 2010, konflik israel–gaza, bentrokan, armada
+tags: israel dalam tahun 2010, konflik israel–gaza, bentrokan, armada
 ---
 
 Bentrokan armada Gaza terjadi pada tanggal 31 Mei 2010 antara AL Israel dengan beberapa kelompok aktivis pro-Palestina, di sebuah bagian dari Laut Tengah yang masih merupakan bagian dari perairan internasional saat grup tersebut sedang menuju Jalur Gaza.
 Beberapa laporan menyebutkan bahwa terdapat 9 korban tewas dan 60 korban luka dari pihak aktivis, serta 10 korban luka dari pihak AL Israel. Kedua pihak mengklaim bahwa kekerasan terjadi dalam rangka mempertahankan diri.
 ## MV Mavi Marmara
-MV Mavi Marmara adalah 1 dari 6 kapal dalam sebuah armada kecil ( flotilla ) yang berlayar dari Turki menuju Gaza. Bentrokan berdarah terjadi di atas kapal ini ketika pasukan komando Israel menaiki kapal dengan tujuan membelokkan jalur pelayaran ke pelabuhan Ashdod. Pelayaran ini, yang juga disponsori secara tidak resmi oleh Turki, bertujuan untuk mengirimkan bantuan kemanusiaan kepada penduduk Gaza .
+MV Mavi Marmara adalah 1 dari 6 kapal dalam sebuah armada kecil (flotilla) yang berlayar dari Turki menuju Gaza. Bentrokan berdarah terjadi di atas kapal ini ketika pasukan komando Israel menaiki kapal dengan tujuan membelokkan jalur pelayaran ke pelabuhan Ashdod. Pelayaran ini, yang juga disponsori secara tidak resmi oleh Turki, bertujuan untuk mengirimkan bantuan kemanusiaan kepada penduduk Gaza.
 ## Blokade Gaza
 Jalur Gaza diblokade oleh Israel dan Mesir sejak Juni 2007 ketika Hamas mengambil alih kontrol atas teritori Palestina ini dalam konfliknya dengan Fatah. Berdasarkan hal ini Israel menyatakan bahwa perairan Gaza adalah daerah terlarang.
 Israel menghadang armada aktivis yang mengarah dan bertujuan untuk menembus blokade walau masih berada di perairan internasional.

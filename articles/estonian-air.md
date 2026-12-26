@@ -2,7 +2,7 @@
 title: Estonian Air
 category: Maskapai penerbangan Estonia
 summary: AS Estonian Air adalah maskapai penerbangan nasional dari Estonia, dan berbasis di Tallinn.
-tags: maskapai penerbangan estonia, estonian
+tags: estonian
 ---
 
 AS Estonian Air adalah maskapai penerbangan nasional dari Estonia, dan berbasis di Tallinn. Maskapai ini merupakan maskapai penerbangan regional yang menjadi pengumpan untuk jaringan Scandinavian Airlines System (SAS) melalui Stockholm, Oslo, Trondheim dan Copenhagen dari Estonia.

@@ -1,11 +1,11 @@
 ---
 title: Lee Harvey Oswald
 category: Lee Harvey Oswald
-summary: Lee Harvey Oswald ( ) adalah seorang veteran Marinir A.S. yang membunuh John F. Kennedy, presiden Amerika Serikat ke-35, pada tanggal 22 November 1963.
-tags: lee harvey oswald, john f. kennedy, jack ruby, harvey, oswald
+summary: Lee Harvey Oswald adalah seorang veteran Marinir A.S. yang membunuh John F. Kennedy, presiden Amerika Serikat ke-35, pada tanggal 22 November 1963.
+tags: john f. kennedy, jack ruby, harvey, oswald
 ---
 
-Lee Harvey Oswald ( ) adalah seorang veteran Marinir A.S. yang membunuh John F. Kennedy, presiden Amerika Serikat ke-35, pada tanggal 22 November 1963.
+Lee Harvey Oswald adalah seorang veteran Marinir A.S. yang membunuh John F. Kennedy, presiden Amerika Serikat ke-35, pada tanggal 22 November 1963.
 ## Kehidupan awal
 ## Masa kecil
 Lee Harvey Oswald lahir di New Orleans, Louisiana, pada 18 Oktober 1939, dari seorang veteran Perang Dunia I Robert Edward Lee Oswald dan Marguerite Frances Claverie. Robert meninggal karena serangan jantung dua bulan sebelum kelahiran Lee. Kakak Lee Robert Jr. juga mantan Marinir. Melalui pernikahan pertama Marguerite untuk Edward John Pic, Jr., Lee dan Robert Jr. adalah setengah-saudara dari veteran Angkatan Udara John Edward Pic.

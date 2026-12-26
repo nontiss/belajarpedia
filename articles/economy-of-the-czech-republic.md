@@ -2,7 +2,7 @@
 title: Economy of the Czech Republic
 category: Economy of the Czech Republic
 summary: The Czech Republic has a developed export-oriented social market economy. It is based in services, manufacturing, and innovation that maintains a high-income welfare state and the European social model.
-tags: economy of the czech republic, european union member economies, oecd member economies, economy, czech
+tags: european union member economies, oecd member economies, economy, czech
 ---
 
 The Czech Republic has a developed export-oriented social market economy. It is based in services, manufacturing, and innovation that maintains a high-income welfare state and the European social model. The Czech Republic participates in the European Single Market as a member of the European Union, and is therefore a part of the economy of the European Union. It uses its own currency, the Czech koruna, instead of the euro. It is a member of the Organisation for Economic Co-operation and Development (OECD). The Czech Republic ranks 16th in inequality-adjusted human development and 24th in World Bank Human Capital Index, ahead of countries such as the United States, the United Kingdom or France. The Czech Republic ranks 7th – 10th among the world’s most diversified economies in the Economic Complexity Index.
@@ -117,9 +117,9 @@ In the 2025 ranking of businesses under Czech control by estimated value, PPF Gr
 - 27th in Legatum Prosperity Index (2019)
 - 22nd in Social Progress Index (2019)
 ## Resources
-- Statistická ročenka České republiky ( Statistical Yearbook of the Czech Republic ) by the Czech Statistical Office. The current line is published annually since 1957. Recent yearbooks can be read online (in Czech and English).
-- Czechoslovakia published its first statistical yearbook in 1920. Historically used names: Statistická příručka Republiky československé , Statistická ročenka Protektorátu Čechy a Morava (during the occupation) and Statistická ročenka Československé socialistické republiky .
-- Statistics about the Czech lands in Austria-Hungary were collected by Zemský statistický úřad Království českého ( Provincial Statistical Office of the Czech Kingdom ) founded in 1897. Two detailed books (in Czech and German) were published in 1909 and 1913.
+- Statistická ročenka České republiky (Statistical Yearbook of the Czech Republic) by the Czech Statistical Office. The current line is published annually since 1957. Recent yearbooks can be read online (in Czech and English).
+- Czechoslovakia published its first statistical yearbook in 1920. Historically used names: Statistická příručka Republiky československé, Statistická ročenka Protektorátu Čechy a Morava (during the occupation) and Statistická ročenka Československé socialistické republiky.
+- Statistics about the Czech lands in Austria-Hungary were collected by Zemský statistický úřad Království českého (Provincial Statistical Office of the Czech Kingdom) founded in 1897. Two detailed books (in Czech and German) were published in 1909 and 1913.
 - Benacek, Vladimir: economics of alliances and (dis)integration, an alternative interpretation of transition illustrated on Czech economic history (June 2002) - 25 p.
 - Horvath, Julius: the Czech currency crisis of 1997 - En: Dabrovski, Marek: currency crises in emerging markets - New York: Springer, 2003 - p. 221-234
 - OECD: economic surveys, Czech republic, 1991-2018 (OECD iLibrary)

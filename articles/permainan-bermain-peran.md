@@ -1,11 +1,11 @@
 ---
 title: Permainan bermain peran
 category: Permainan bermain peran
-summary: Permainan bermain peran atau permainan peran ( , disingkat RPG ) adalah sebuah permainan di mana pemainnya memainkan peran karakter dalam latar fiksi.
-tags: permainan bermain peran, budaya kutu buku, peran, permainan, bermain
+summary: Permainan bermain peran atau permainan peran (disingkat RPG) adalah sebuah permainan di mana pemainnya memainkan peran karakter dalam latar fiksi.
+tags: budaya kutu buku, peran, permainan, bermain
 ---
 
-Permainan bermain peran atau permainan peran ( , disingkat RPG ) adalah sebuah permainan di mana pemainnya memainkan peran karakter dalam latar fiksi. Pemain bertanggung jawab untuk memerankan peran ini dalam sebuah narasi, baik dengan melakukan peranan, melalui proses pengambilan keputusan yang terstruktur, atau pengembangan karakter. Tindakan yang diambil saat memerankan peran dapat dikatakan benar atau salah tergantung pada sistem aturan dan pedoman yang formal.
+Permainan bermain peran atau permainan peran (disingkat RPG) adalah sebuah permainan di mana pemainnya memainkan peran karakter dalam latar fiksi. Pemain bertanggung jawab untuk memerankan peran ini dalam sebuah narasi, baik dengan melakukan peranan, melalui proses pengambilan keputusan yang terstruktur, atau pengembangan karakter. Tindakan yang diambil saat memerankan peran dapat dikatakan benar atau salah tergantung pada sistem aturan dan pedoman yang formal.
 RPG terdiri atas beberapa bentuk. Bentuk aslinya sering disebut sebagai permainan bermain peran di atas meja, yang dilakukan dengan diskusi, sedangkan pada permainan peran laga langsung, pemain bertindak secara fisik untuk memerankan karakter yang dimainkannya. Dalam kedua bentuk ini terdapat pengatur permainan yang disebut Game Master (GM) yang biasanya memutuskan aturan dan pengaturan yang akan digunakan. Game Master juga bertindak sebagai wasit, sementara pemain lainnya memainkan perannya masing-masing.
 Beberapa jenis RPG juga terdapat pada media elektronik, seperti pada MUD berbasis teks banyak-pemain dan penerusnya yang berbasis grafis, yaitu permainan peran daring banyak pemain masif. Permainan bermain peran juga mencakup permainan video bermain peran dengan pemain tunggal, di mana pemain mengendali karakter atau regu yang menjalankan suatu misi, dan dapat mencakup kemampuan penggunaan statistik mekanis yang maju. Permainan ini memiliki pengaturan dan peraturan yang sama dengan permainan bermain peran di atas meja, tetapi menekankan kemajuan karakter daripada cerita yang kolaboratif.
 Meskipun memiliki berbagai macam bentuk, tetapi permainan perang dan pertukaran kartu tidak termasuk dalam permainan bermain peran. Istilah ini juga kadang digunakan untuk menggambarkan permainan simulasi, dan juga latihan yang digunakan dalam pengajaran, pelatihan, dan penelitian akademis.

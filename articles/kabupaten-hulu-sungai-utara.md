@@ -2,7 +2,7 @@
 title: Kabupaten Hulu Sungai Utara
 category: Kabupaten Hulu Sungai Utara
 summary: Kabupaten Hulu Sungai Utara adalah sebuah wilayah kabupaten yang terletak di provinsi Kalimantan Selatan, Indonesia. Ibu kota Hulu Sungai Utara berada di Amuntai.
-tags: kabupaten hulu sungai utara, kabupaten di kalimantan selatan, kabupaten di indonesia, kabupaten, sungai
+tags: kabupaten di kalimantan selatan, kabupaten di indonesia, kabupaten, sungai
 ---
 
 Kabupaten Hulu Sungai Utara adalah sebuah wilayah kabupaten yang terletak di provinsi Kalimantan Selatan, Indonesia. Ibu kota Hulu Sungai Utara berada di Amuntai. Kabupaten ini memiliki luas wilayah 915,05 km2 atau 2,38% dari luas provinsi Kalimantan Selatan dan berpenduduk sebanyak 232.226 jiwa (2025). Secara umum, kabupaten Hulu Sungai Utara terletak pada koordinat 2' sampai 3' Lintang Selatan dan 115' sampai 116' Bujur Timur. Meskipun pada kurun waktu 12 tahun kemudian, wilayah kewedanaan Tabalong memisahkan diri menjadi Kabupaten Tabalong pada 1 Desember 1965, nama Kabupaten Hulu Sungai Utara tetap berlaku hingga sekarang.
@@ -35,8 +35,8 @@ Luas tanam sayur-sayuran sebesar 119,00 ha dengan luas panen sebesar 129,00 ha. 
 ## Kecamatan
 Kabupaten Hulu Sungai Utara terdiri dari 10 (sepuluh) kecamatan setelah terbentuknya Kabupaten Balangan dengan jumlah desa/kelurahan yang tersebar sebanyak 219 desa/kelurahan. Selain itu, desa/kelurahan di Kabupaten Hulu Sungai Utara dapat diklasifikasikan menjadi 3 (tiga) kategori, antara lain Desa Swadaya sebanyak 3 (di Kecamatan Banjang), Desa Swakarya ada 1 (di Kecamatan Banjang) dan Desa Swasembada sebanyak 215 desa.
 ## Demografi
-Jumlah penduduk Kabupaten Hulu Sungai Utara berdasarkan hasil Sensus Penduduk Indonesia 2010 adalah 209.037 jiwa tersebar di 219 kelurahan/desa. Kabupaten dengan luas wilayah 892,7 km2 ini memiliki kepadatan penduduk ( population density ) 220 jiwa per km2 dan rata-rata setiap keluarga terdiri dari 4 orang. Laju pertumbuhan penduduk Hulu Sungai Utara antara tahun 2000–2010 sebesar 0,61% dan merupakan urutan terendah untuk kabupaten/kota di Kalimantan Selatan.
+Jumlah penduduk Kabupaten Hulu Sungai Utara berdasarkan hasil Sensus Penduduk Indonesia 2010 adalah 209.037 jiwa tersebar di 219 kelurahan/desa. Kabupaten dengan luas wilayah 892,7 km2 ini memiliki kepadatan penduduk (population density) 220 jiwa per km2 dan rata-rata setiap keluarga terdiri dari 4 orang. Laju pertumbuhan penduduk Hulu Sungai Utara antara tahun 2000–2010 sebesar 0,61% dan merupakan urutan terendah untuk kabupaten/kota di Kalimantan Selatan.
 ## Flora dan Fauna
-Di kabupaten ini terkenal dengan fauna khasnya, yaitu Itik Mamar atau itik Alabio dan kerbau rawa (Latin: Bubalus bubalis ) di kecamatan Danau Panggang dan kecamatan Paminggir.
+Di kabupaten ini terkenal dengan fauna khasnya, yaitu Itik Mamar atau itik Alabio dan kerbau rawa (Latin: Bubalus bubalis) di kecamatan Danau Panggang dan kecamatan Paminggir.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kabupaten_Hulu_Sungai_Utara

@@ -1,11 +1,11 @@
 ---
 title: Ian Antono
 category: Pemusik Indonesia
-summary: Jauw Hian Ling ( ), dikenal dengan nama Indonesia Jusuf Antono Djojo dan terkenal dengan nama panggung Ian Antono , adalah seorang musikus dan pencipta lagu berkebangsaan Indonesia yang juga dikenal sebagai gitaris kelompok musik rock legen
-tags: pemusik indonesia, pemenang anugerah musik indonesia, penata musik terbaik (festival film indonesia), antono
+summary: Jauw Hian Ling, dikenal dengan nama Indonesia Jusuf Antono Djojo dan terkenal dengan nama panggung Ian Antono, adalah seorang musikus dan pencipta lagu berkebangsaan Indonesia yang juga dikenal sebagai gitaris kelompok musik rock legen
+tags: pemenang anugerah musik indonesia, penata musik terbaik, antono
 ---
 
-Jauw Hian Ling ( ), dikenal dengan nama Indonesia Jusuf Antono Djojo dan terkenal dengan nama panggung Ian Antono , adalah seorang musikus dan pencipta lagu berkebangsaan Indonesia yang juga dikenal sebagai gitaris kelompok musik rock legendaris God Bless. Di luar kelompoknya, Ian juga menggarap komposisi dan memasukkan permainan gitarnya untuk beberap artis di antaranya; Nicky Astria, Ikang Fawzi, Harry Moekti, Ita Purnamasari, Anggun C. Sasmi, Ebiet G Ade, Poppy Mercury, Iwan Fals, Chrisye, dan lain-lain. Suara latar merdu Ian dapat dikenali dalam lagu-lagu God Bless dan para penyanyi yang ditanganinya. Oleh karena kebesaran nama, kontribusi, dan ketokohannya, beberapa grup band antara lain EdanE, Sheila On 7, Padi, Gigi, Cokelat, Boomerang, dan /rif pernah mempersembahkan sebuah album berjudul A Tribue to Ian Antono .
+Jauw Hian Ling, dikenal dengan nama Indonesia Jusuf Antono Djojo dan terkenal dengan nama panggung Ian Antono, adalah seorang musikus dan pencipta lagu berkebangsaan Indonesia yang juga dikenal sebagai gitaris kelompok musik rock legendaris God Bless. Di luar kelompoknya, Ian juga menggarap komposisi dan memasukkan permainan gitarnya untuk beberap artis di antaranya; Nicky Astria, Ikang Fawzi, Harry Moekti, Ita Purnamasari, Anggun C. Sasmi, Ebiet G Ade, Poppy Mercury, Iwan Fals, Chrisye, dan lain-lain. Suara latar merdu Ian dapat dikenali dalam lagu-lagu God Bless dan para penyanyi yang ditanganinya. Oleh karena kebesaran nama, kontribusi, dan ketokohannya, beberapa grup band antara lain EdanE, Sheila On 7, Padi, Gigi, Cokelat, Boomerang, dan /rif pernah mempersembahkan sebuah album berjudul A Tribue to Ian Antono.
 ## Kehidupan pribadi
 Lahir dari Pasangan Dharmo Poesoko Djojo (Jauw Thwan Too) dan Siti Marijani (Sie Tien Nio).
 Akhirnya tahun 1974 ia resmi menjadi gitaris God Bless dan merilis album-album seperti Huma Di atas Bukit (1975), Cermin (1980), Semut Hitam (1988). Nama Ian Antono mulai menarik perhatian karena pada saat itu atmosfer musik rock di Indonesia belum ada yang memulai. God Bless lah yang kali pertama memelopori. Secara otomatis Ian juga menjadi gitaris pertama yang berkibar di jalur rock Indonesia.

@@ -1,11 +1,11 @@
 ---
 title: Widodo Budidarmo
 category: Pejuang kemerdekaan Indonesia
-summary: Jenderal Polisi (Purn.) Drs. Widodo Budidarmo , PSM ( ) adalah Kepala Staf Angkatan Kepolisian Republik Indonesia (Kaspolri) antara 1974 dan 1978. Ia adalah Kapolri beragama Kristen pertama dalam sejarah.
-tags: pejuang kemerdekaan indonesia, tokoh polri, kepala kepolisian daerah metro jaya, widodo, budidarmo
+summary: Jenderal Polisi (Purn.) Drs. Widodo Budidarmo, PSM adalah Kepala Staf Angkatan Kepolisian Republik Indonesia (Kaspolri) antara 1974 dan 1978. Ia adalah Kapolri beragama Kristen pertama dalam sejarah.
+tags: tokoh polri, kepala kepolisian daerah metro jaya, widodo, budidarmo
 ---
 
-Jenderal Polisi (Purn.) Drs. Widodo Budidarmo , PSM ( ) adalah Kepala Staf Angkatan Kepolisian Republik Indonesia (Kaspolri) antara 1974 dan 1978. Ia adalah Kapolri beragama Kristen pertama dalam sejarah.
+Jenderal Polisi (Purn.) Drs. Widodo Budidarmo, PSM adalah Kepala Staf Angkatan Kepolisian Republik Indonesia (Kaspolri) antara 1974 dan 1978. Ia adalah Kapolri beragama Kristen pertama dalam sejarah.
 Widodo mengenyam pendidikan umum di HIS (1934–1941), lalu melanjutkan ke Sekolah Teknik (1942–1946). Semasa dalam pendidikan sekolah menengah itu, ia sudah aktif mengangkat senjata untuk ikut dalam Perang Kemerdekaan di Jawa Timur. Widodo masih dapat menyelesaikan SMA-nya tahun 1950.
 Jenderal Widodo meninggal dunia di Jakarta dalam usia 89 tahun, dan dimakamkan di Taman Makam Pahlawan Kalibata.
 ## Karier

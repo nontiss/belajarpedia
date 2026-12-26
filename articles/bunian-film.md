@@ -2,7 +2,7 @@
 title: Bunian (film)
 category: Film Indonesia tahun 2004
 summary: Bunian adalah film horor tahun 2004 karya Muhammad 'Kimo' Stamboel, yang nantinya akan menjadi sutradara bersama Timo Tjahjanto dan tergabung dalam nama "The Mo Brothers" dan membuat film jagal berjudul Rumah Dara pada tahun 2010.
-tags: film indonesia tahun 2004, film horor, film berbahasa indonesia, bunian
+tags: film horor, film berbahasa indonesia, bunian
 ---
 
 Bunian adalah film horor tahun 2004 karya Muhammad 'Kimo' Stamboel, yang nantinya akan menjadi sutradara bersama Timo Tjahjanto dan tergabung dalam nama "The Mo Brothers" dan membuat film jagal berjudul Rumah Dara pada tahun 2010.

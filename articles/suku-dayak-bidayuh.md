@@ -2,7 +2,7 @@
 title: Suku Dayak Bidayuh
 category: Kelompok etnik di Malaysia
 summary: Suku Dayak Bidayuh merupakan sub-suku dari suku Dayak rumpun Klemantan yang merupakan sub-bagian dari kelompok Bidayuhic yang terdiri atas Suku Dayak Ribun, Suku Dayak Sungkung, Suku Dayak Pandu, Suku Dayak Pompakng, Suku Dayak Lintang, Suk
-tags: kelompok etnik di malaysia, dayak, penduduk asli, bidayuh
+tags: dayak, penduduk asli, bidayuh
 ---
 
 Suku Dayak Bidayuh merupakan sub-suku dari suku Dayak rumpun Klemantan yang merupakan sub-bagian dari kelompok Bidayuhic yang terdiri atas Suku Dayak Ribun, Suku Dayak Sungkung, Suku Dayak Pandu, Suku Dayak Pompakng, Suku Dayak Lintang, Suku Dayak Pangkodatn, Suku Dayak Jangkang, Suku Dayak Simpakng, Suku Dayak Bisomu, Suku Dayak Simpakng, Suku Dayak Kancikgh, Suku Dayak Ntuka / Mentuka. Asal muasal Suku Dayak Bidayuh adalah dari Gunong Sungkung (Kalimantan Barat).

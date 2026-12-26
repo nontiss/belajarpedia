@@ -2,7 +2,7 @@
 title: Costco
 category: Perusahaan Amerika Serikat
 summary: Costco Wholesale Corporation merupakan perusahaan internasional dalam bidang pemasaran yang bermarkas di Issaquah, Washington, Amerika Serikat. Perusahaan ini didirikan tahun 1983.
-tags: perusahaan amerika serikat, perusahaan ritel, perusahaan yang didirikan tahun 1983, costco
+tags: perusahaan ritel, perusahaan yang didirikan tahun 1983, costco
 ---
 
 Costco Wholesale Corporation merupakan perusahaan internasional dalam bidang pemasaran yang bermarkas di Issaquah, Washington, Amerika Serikat. Perusahaan ini didirikan tahun 1983. Sehingga tahun 2022, perusahaan ini mempekerjakan 304.000 pekerja dan beroperasi di Amerika Serikat, Kanada, Meksiko, Puerto Riko, Britania Raya, Spanyol, Prancis, Islandia, Australia, Selandia Baru, Swedia, Korea Selatan, Jepang, Taiwan, dan Cina.

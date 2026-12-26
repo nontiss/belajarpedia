@@ -2,7 +2,7 @@
 title: Sunan Gresik
 category: Wali Sanga
 summary: Sunan Gresik atau Sayyid Maulana Malik Ibrahim (w. 1419 M/822 H) Sebagian rakyat malah menyebutnya Kakek Bantal adalah Pemimpin Walisongo generasi pertama dalam menyebarkan agama Islam di Tanah Jawa.
-tags: wali sanga, ulama nusantara, sunan, gresik
+tags: ulama nusantara, sunan, gresik
 ---
 
 Sunan Gresik atau Sayyid Maulana Malik Ibrahim (w. 1419 M/822 H) Sebagian rakyat malah menyebutnya Kakek Bantal adalah Pemimpin Walisongo generasi pertama dalam menyebarkan agama Islam di Tanah Jawa. Ia dimakamkan di Desa Gapurosukolilo, Gresik.
@@ -21,7 +21,7 @@ Demikianlah, dalam rangka mempersiapkan kader untuk melanjutkan perjuangan meneg
 ## Wafat
 Syekh Maulana Malik Ibrahim wafat tahun 1419. Makamnya kini terdapat di desa Gapura, Gresik, Jawa Timur.
 Setiap malam Jumat Legi, masyarakat setempat ramai berkunjung untuk berziarah. Ritual ziarah tahunan atau haul juga diadakan setiap tanggal 12 Rabi'ul Awwal, sesuai tanggal wafat pada prasasti makamnya. Pada acara haul biasa dilakukan khataman Al-Quran, mauludan (pembacaan riwayat Nabi Muhammad), dan dihidangkan makanan khas bubur harisah.
-Inskripsi dalam bahasa Arab yang tertulis pada makamnya adalah sebagai berikut :
+Inskripsi dalam bahasa Arab yang tertulis pada makamnya adalah sebagai berikut:
 Saat ini, jalan yang menuju ke makam tersebut diberi nama Jalan Malik Ibrahim.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sunan_Gresik

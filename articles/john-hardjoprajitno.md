@@ -2,7 +2,7 @@
 title: John Hardjoprajitno
 category: Politikus Suriname
 summary: John Hardjoprajitno (lahir sekitar 1952) adalah mantan tokoh militer dan politikus Suriname. Ia didakwa atas keterlibatan dalam Pembunuhan Desember pada tanggal 8 Desember 1982.
-tags: politikus suriname, tokoh indonesia keturunan belanda, jawa-suriname, hardjoprajitno
+tags: tokoh indonesia keturunan belanda, jawa-suriname, hardjoprajitno
 ---
 
 John Hardjoprajitno (lahir sekitar 1952) adalah mantan tokoh militer dan politikus Suriname. Ia didakwa atas keterlibatan dalam Pembunuhan Desember pada tanggal 8 Desember 1982.

@@ -2,7 +2,7 @@
 title: Kabupaten Bangka
 category: Kabupaten Bangka
 summary: Kabupaten Bangka adalah sebuah wilayah kabupaten di Provinsi Kepulauan Bangka Belitung, Indonesia. Ibu kota Kabupaten Bangka adalah Kecamatan Sungai Liat.
-tags: kabupaten bangka, kabupaten di kepulauan bangka belitung, kabupaten di indonesia, kabupaten, bangka
+tags: kabupaten di kepulauan bangka belitung, kabupaten di indonesia, kabupaten, bangka
 ---
 
 Kabupaten Bangka adalah sebuah wilayah kabupaten di Provinsi Kepulauan Bangka Belitung, Indonesia. Ibu kota Kabupaten Bangka adalah Kecamatan Sungai Liat. Jumlah penduduk di kabupaten ini pada semester pertama tahun 2025 sebanyak 339.786 jiwa dan kepadatan penduduk 110 jiwa/km2.
@@ -19,7 +19,7 @@ Pada tanggal 21 April 1950 datanglah ke Bangka Perdana Menteri Dr. Halim beserta
 Dalam rangka penyesuaian dengan UU Nomor 1 tahun 1957 tentang pokok-pokok Pemerintahan Daerah, maka ketiga UU darurat ini diganti dengan UU No. 28 tahun 1959. Undang-undang inilah kemudian disebut sebagai dasar hukum pembentukan Daerah Tingkat II Bangka dan dijelaskan pemisahan Kabupaten Bangka dengan Kotapraja Pangkalpinang.
 ## Geografis
 ## Letak Geografis dan Luas Wilayah
-Letak wilayah Kabupaten Bangka berada di Pulau Bangka. Luas wilayahnya sekitar 3.028,794 km 2 . Dengan luas daratan tanpa pulau kecil dan Kepulauan Tujuh 2.950,68 Km2 atau 295.068 Ha. Letak astronomis Kabupaten Bangka adalah 105°-106° BT dan 1°-2° LS . Fery dan Syahbudin menggantikan penjabat gubernur, Jantani Ali.
+Letak wilayah Kabupaten Bangka berada di Pulau Bangka. Luas wilayahnya sekitar 3.028,794 km 2. Dengan luas daratan tanpa pulau kecil dan Kepulauan Tujuh 2.950,68 Km2 atau 295.068 Ha. Letak astronomis Kabupaten Bangka adalah 105°-106° BT dan 1°-2° LS. Fery dan Syahbudin menggantikan penjabat gubernur, Jantani Ali.
 ## Dewan Perwakilan
 ## Pembagian wilayah administrasi
 Jumlah penduduk (tahun 2024) di Kabupaten Bangka dapat diperincikan sebagai berikut:

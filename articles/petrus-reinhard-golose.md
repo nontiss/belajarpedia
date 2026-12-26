@@ -1,11 +1,11 @@
 ---
 title: Petrus Reinhard Golose
 category: Tokoh Polri
-summary: Petrus Reinhard Golose ( ) adalah seorang purnawirawan Polri yang jabatan terakhirnya adalah Kepala Badan Narkotika Nasional.
-tags: tokoh polri, kepala kepolisian daerah bali, alumni akademi kepolisian 1988 a, petrus, reinhard
+summary: Petrus Reinhard Golose adalah seorang purnawirawan Polri yang jabatan terakhirnya adalah Kepala Badan Narkotika Nasional.
+tags: kepala kepolisian daerah bali, alumni akademi kepolisian 1988 a, petrus, reinhard
 ---
 
-Petrus Reinhard Golose ( ) adalah seorang purnawirawan Polri yang jabatan terakhirnya adalah Kepala Badan Narkotika Nasional.
+Petrus Reinhard Golose adalah seorang purnawirawan Polri yang jabatan terakhirnya adalah Kepala Badan Narkotika Nasional.
 Golose, lulusan Akpol 1988 ini berpengalaman dalam bidang reserse. Jabatan terakhir jenderal bintang tiga ini adalah Kepala Kepolisian Daerah Bali.
 ## Kehidupan pribadi
 Petrus Reinhard Golose dilahirkan di Manado, 27 November 1965. Ia menyelesaikan pendidikan di Akademi Kepolisian (AKPOL) tahun 1988 dan pendidikan S1 di Perguruan Tinggi Ilmu Kepolisian tahun 1998. Kemudian ia menamatkan Program Magister Manajemen tahun 2002.

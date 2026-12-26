@@ -1,11 +1,11 @@
 ---
 title: Hijaz
 category: Arab Saudi
-summary: Hijaz ( ) adalah sebuah wilayah di pesisir barat Jazirah Arab. Sejarah mengenai Hijaz sangat terbatas untuk masa-masa sebelum penyebaran Islam di Jazirah Arab pada abad ke-7 M.
-tags: arab saudi, hijaz
+summary: Hijaz adalah sebuah wilayah di pesisir barat Jazirah Arab. Sejarah mengenai Hijaz sangat terbatas untuk masa-masa sebelum penyebaran Islam di Jazirah Arab pada abad ke-7 M.
+tags: hijaz
 ---
 
-Hijaz ( ) adalah sebuah wilayah di pesisir barat Jazirah Arab. Sejarah mengenai Hijaz sangat terbatas untuk masa-masa sebelum penyebaran Islam di Jazirah Arab pada abad ke-7 M. Setelah itu, sumber sejarah mengenai Hijaz lebih diketahui melalui Al-Qur'an.
+Hijaz adalah sebuah wilayah di pesisir barat Jazirah Arab. Sejarah mengenai Hijaz sangat terbatas untuk masa-masa sebelum penyebaran Islam di Jazirah Arab pada abad ke-7 M. Setelah itu, sumber sejarah mengenai Hijaz lebih diketahui melalui Al-Qur'an.
 Penduduk asli di Hijaz ialah suku Arab Baqiyah. Sementara penduduk aslinya yang telah mengalami kepunahan ialah kaum Amaliqah. Sebelum penyebaran Islam, Hijaz telah menjadi pusat perdagangan di Jazirah Arab. Penduduk di Hijaz sebagian besar mengadakan penyembahan berhala dan paganisme sebelum masa penyebaran Islam.
 Setelah penyebaran Islam, Hijaz menjadi lokasi dari dua kota suci dalam agama Islam, yaitu Makkah dan Madinah. Pemerintahan di Hijaz dimulai pada masa Kekhalifahan Rasyidin dan berlanjut hingga Kekhalifahan Utsmaniyah. Setelah itu, pemerintahan di Hijaz berada dalam negara Arab Saudi.
 ## Lokasi

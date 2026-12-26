@@ -1,12 +1,12 @@
 ---
 title: Liga Eropa UEFA
 category: Liga Eropa UEFA
-summary: Liga Eropa UEFA ( , disingkat UEL ) sebelumnya dikenal dengan nama Piala UEFA atau sering disebut juga Liga Malam Jumat adalah sebuah kompetisi sepak bola tahunan yang diselenggarakan oleh UEFA sejak tahun 1971 untuk klub-klub sepak bola Er
-tags: liga eropa uefa, kompetisi uefa, kompetisi klub uefa, eropa
+summary: Liga Eropa UEFA (disingkat UEL) sebelumnya dikenal dengan nama Piala UEFA atau sering disebut juga Liga Malam Jumat adalah sebuah kompetisi sepak bola tahunan yang diselenggarakan oleh UEFA sejak tahun 1971 untuk klub-klub sepak bola Er
+tags: kompetisi uefa, kompetisi klub uefa, eropa
 ---
 
-Liga Eropa UEFA ( , disingkat UEL ) sebelumnya dikenal dengan nama Piala UEFA atau sering disebut juga Liga Malam Jumat adalah sebuah kompetisi sepak bola tahunan yang diselenggarakan oleh UEFA sejak tahun 1971 untuk klub-klub sepak bola Eropa yang memenuhi kriteria keikutsertaan. Kompetisi ini merupakan kompetisi klub sepak bola Eropa paling bergengsi kedua setelah Liga Champions UEFA. Klub-klub yang lolos untuk mengikuti kompetisi ini didasarkan pada kinerja mereka baik di liga maupun kejuaraan domestik masing-masing.
-Sebelumnya disebut Piala UEFA, kemudian dengan sebuah perubahan bentuk kompetisi, dikenal sebagai Liga Eropa UEFA sejak musim 2009–10. Namun, untuk kepentingan catatan sepak bola UEFA, Piala UEFA dan Liga Eropa UEFA tetap dianggap sebagai kompetisi yang sama dan perubahan nama tersebut hanyalah sebagai rebranding .
+Liga Eropa UEFA (disingkat UEL) sebelumnya dikenal dengan nama Piala UEFA atau sering disebut juga Liga Malam Jumat adalah sebuah kompetisi sepak bola tahunan yang diselenggarakan oleh UEFA sejak tahun 1971 untuk klub-klub sepak bola Eropa yang memenuhi kriteria keikutsertaan. Kompetisi ini merupakan kompetisi klub sepak bola Eropa paling bergengsi kedua setelah Liga Champions UEFA. Klub-klub yang lolos untuk mengikuti kompetisi ini didasarkan pada kinerja mereka baik di liga maupun kejuaraan domestik masing-masing.
+Sebelumnya disebut Piala UEFA, kemudian dengan sebuah perubahan bentuk kompetisi, dikenal sebagai Liga Eropa UEFA sejak musim 2009–10. Namun, untuk kepentingan catatan sepak bola UEFA, Piala UEFA dan Liga Eropa UEFA tetap dianggap sebagai kompetisi yang sama dan perubahan nama tersebut hanyalah sebagai rebranding.
 Pada tahun 1999, Piala Winners UEFA dihapuskan untuk kemudian digabungkan dengan Piala UEFA. Pada musim kompetisi 2004–05, babak grup diadakan sebelum babak gugur. Perubahan nama tahun 2009, yang termasuk juga penggabungan Piala Intertoto UEFA, menghasilkan sebuah bentuk kompetisi yang lebih besar, yakni dengan babak grup yang diperluas dan perubahan kriteria keikutsertaan. Pemenang kompetisi ini berhak tampil pada Piala Super UEFA.
 Sebanyak 27 klub berbeda telah meraih gelar juara kompetisi ini, dengan 13 klub diantaranya meraih lebih dari satu kali. Sevilla merupakan klub tersukses dalam kompetisi ini dengan tujuh gelar juara. Berturut-turut berikutnya adalah Juventus, Inter Milan, dan Liverpool, dengan masing-masing tiga gelar juara. Sejak perubahan nama menjadi Liga Eropa UEFA pada tahun 2009, hanya Sevilla yang berhasil mempertahankan gelar juara secara berturut-turut pada tahun 2014, 2015, dan 2016.
 Tim asal Inggris Aston Villa adalah juara bertahan setelah mengalahkan tim asal Jerman SC Freiburg dengan skor 3–0 pada pertandingan final 2026.
@@ -20,7 +20,7 @@ Sejak musim 2009–10, kompetisi ini dikenal sebagai Liga Eropa UEFA. Pada saat 
 UEFA dilaporkan mempertimbangkan untuk menambah kompetisi tingkat ketiga sejak setidaknya 2015, meyakini bahwa turnamen tingkat bawah dapat bertindak sebagai sarana untuk memberi klub-klub dari negara-negara anggota UEFA berperingkat rendah untuk memiliki peluang untuk maju ke tahap selanjutnya di luar tahapan mereka secara tradisional akan tersingkir di Liga Champions UEFA dan Liga Eropa UEFA. Pada pertengahan 2018, pembicaraan tentang pengumuman diintensifkan dengan sumber-sumber berita mengklaim kesepakatan telah dicapai untuk kompetisi yang akan diluncurkan dan bahwa babak penyisihan grup Liga Eropa yang beranggotakan 48 tim akan dibagi menjadi dua dengan bagian bawah membentuk inti apa yang akan menjadi acara baru.
 Pada 2 Desember 2018, UEFA mengumumkan bahwa kompetisi – yang sebelumnya dikenal sebagai "Europa League 2" atau hanya "UEL2" – akan diluncurkan sebagai bagian dari siklus kompetisi tiga tahun 2021–24, dengan UEFA mengumumkan bahwa turnamen baru akan bawakan "lebih banyak pertandingan untuk lebih banyak klub dan lebih banyak asosiasi".
 ## Trofi
-Piala UEFA, atau yang dikenal sebagai Coupe UEFA , adalah piala yang diberikan setiap tahun oleh UEFA ke klub sepak bola yang memenangkan Liga Eropa UEFA. Sebelum musim 2009–2010, kompetisi dan trofi itu dikenal sebagai 'Piala UEFA'.
+Piala UEFA, atau yang dikenal sebagai Coupe UEFA, adalah piala yang diberikan setiap tahun oleh UEFA ke klub sepak bola yang memenangkan Liga Eropa UEFA. Sebelum musim 2009–2010, kompetisi dan trofi itu dikenal sebagai 'Piala UEFA'.
 Sebelum kompetisi berganti nama menjadi Liga Eropa UEFA pada musim 2009–2010, peraturan UEFA menyatakan bahwa sebuah klub dapat menyimpan trofi asli selama setahun sebelum mengembalikannya ke UEFA. Setelah kembalinya, klub bisa menyimpan replika piala aslinya yang berukuran empat perlima. Setelah kemenangan ketiga beruntun atau kemenangan kelima secara keseluruhan, sebuah klub bisa mempertahankan trofi secara permanen. Namun, di bawah peraturan baru, trofi tetap di UEFA setiap saat. Trofi replika ukuran penuh diberikan kepada setiap pemenang kompetisi. Juga sebuah klub yang menang tiga kali berturut-turut atau lima kali secara keseluruhan akan menerima lencana multi-pemenang. Pada 2016–2017, hanya Sevilla yang mendapatkan kehormatan untuk mengenakan lencana pemenang, setelah mencapai kedua prestasi yang diminta pada 2016.
 Trofi ini dirancang dan dibuat oleh Bertoni untuk Final Piala UEFA 1972. Beratnya dan berwarna perak di atas alas marmer kuning.
 ## Lagu tema
@@ -66,7 +66,7 @@ Sponsor utama turnamen untuk siklus 2021–24 adalah:
 - Engelbert Strauss
 - Enterprise Rent-A-Car
 - Swissquote
-- Bwin ( kecuali Albania, Azerbaijan, Bosnia dan Herzegovina, Kazakhstan, Kosovo, Spanyol dan Turki )
+- Bwin (kecuali Albania, Azerbaijan, Bosnia dan Herzegovina, Kazakhstan, Kosovo, Spanyol dan Turki)
 - Entain Foundation
 - Socios.com (United States only)
 Molten adalah sponsor sekunder dan memasok bola pertandingan resmi. Sub-merek Kipsta Decathlon akan menggantikan Molten sebagai pemasok resmi bola pertandingan mulai musim 2024–25 dan seterusnya untuk periode tiga tahun.
@@ -77,7 +77,7 @@ Masing-masing klub boleh mengenakan kaus dengan iklan, meskipun sponsor tersebut
 ## Distribusi juara berdasarkan negara
 ## Pencetak gol terbanyak sepanjang masa
 - Tanda menunjukkan bahwa pemain tersebut berasal dari era Piala Eropa.
-- Pemain yang tampil pada Liga Eropa UEFA 2024–2025 ditandai dengan cetak tebal .
+- Pemain yang tampil pada Liga Eropa UEFA 2024–2025 ditandai dengan cetak tebal.
 - Tabel di bawah ini tidak termasuk gol yang dicetak pada babak kualifikasi.
 ## Penghargaan Individu
 Mulai kompetisi edisi 2016–17, UEFA memperkenalkan penghargaan Pemain Terbaik Liga Eropa UEFA, juri terdiri dari para pelatih klub yang berpartisipasi dalam babak penyisihan grup kompetisi, bersama dengan 55 jurnalis yang dipilih oleh grup European Sports Media (ESM) satu dari masing-masing asosiasi anggota UEFA.

@@ -2,7 +2,7 @@
 title: Transport in the Cook Islands
 category: Transport in the Cook Islands
 summary: Transport in the Cook Islands consists of air and maritime transport between the islands, and road transport on each island. The Cook Islands have a long history of maritime transport.
-tags: transport in the cook islands, transport, islands
+tags: transport, islands
 ---
 
 Transport in the Cook Islands consists of air and maritime transport between the islands, and road transport on each island. The Cook Islands have a long history of maritime transport.

@@ -11,7 +11,7 @@ Assalamualaikum warahmatullah wabarakatuh
 Selamat malam
 Salam sejahtera bagi kita semuanya
 ( Good evening Mr. Tony Blair
-It's very nice to see you here today in this occasion )
+It's very nice to see you here today in this occasion)
 dan malam hari ini saya ingin berbicara mengenai
 IKN
 [musik dan video intro]
@@ -130,7 +130,7 @@ ini pohon apa, ini pohon apa, ini pohon apa saya hafal semua
 dan 80% sumber energinya adalah berasal dari renewable energy
 mobil di sana nanti harus mobil listrik
 kemudian 80% transportasinya adalah transportasi umum
-autonomous vehicle , tanpa awak dan tanpa sopir
+autonomous vehicle, tanpa awak dan tanpa sopir
 jadi yang kita hargai di sana adalah pejalan kaki
 yang kita hargai di sana adalah orang yang senang naik sepeda
 10 minutes city
@@ -142,7 +142,7 @@ adalah budaya kerja produktif
 itu harus didukung oleh tata kelola yang baik
 didukung oleh manajemen yang baik
 didukung oleh implementasi teknologi yang mumpuni
-Smart living , smart city
+Smart living, smart city
 layanan masyarakat lewat aplikasi
 akte lahir, akte nikah lewat HP, paperless
 ini yang ingin kita bangun
@@ -161,11 +161,11 @@ Investasi terbuka lebar
 Bapak Ibu bisa pilih mau di mana?
 mau investasi di sebelah mana?
 mau di kawasan inti, ya harganya beda
-di financial center ?
-di kawasan healthcare center ?
-di kawasan education center ?
-di housing area ?
-di tourism area ?
+di financial center?
+di kawasan healthcare center?
+di kawasan education center?
+di housing area?
+di tourism area?
 silahkan
 Saya sampaikan ini adalah kesempatan pertama
 dan kesempatan emas yang tidak akan terulang lagi
@@ -196,7 +196,7 @@ Terima kasih pertama-tama
 secara singkat, Bapak Presiden
 kami ingin menyampaikan progres pembangunan Nusantara hingga hari ini
 Kebetulan kami memiliki beberapa video yang kami ambil 2-3 hari yang lalu
-jadi bener-bener ini fresh from the oven , katanya begitu
+jadi bener-bener ini fresh from the oven, katanya begitu
 baik, yang pertama tentu kita sekarang sedang menyiapkan beberapa hal
 utamanya infrastruktur
 ada untuk air baku
@@ -237,7 +237,7 @@ itu memang kalau di Google nggak akan ada
 Ini baru pertama kali di dunia
 dan saya kira ini akan menjadi model juga, Insya Allah,
 bagi negara-negara lain untuk bagaimana kita melakukan
-harmonisasi antara people, nature , dan culture
+harmonisasi antara people, nature, dan culture
 di samping itu Ibu Bapak sekalian
 kami juga mulai membangun hunian untuk pekerja
 karena tahun depan di saat-saat puncak
@@ -260,7 +260,7 @@ ada 9 economic generators
 kawasan inti hanya salah satu dari 9 inti itu
 dan di tempat lain Bapak [Presiden] tadi juga menyampaikan
 ada health center
-edutown , education town
+edutown, education town
 kemudian juga financial technology center
 ada logistic center
 intinya adalah dari 9 ini memiliki kekhususan sendiri-sendiri
@@ -301,7 +301,7 @@ itu salah satu contoh
 atau mereka yang ingin membangun fasilitas ekonomi seperti mall,
 sarana wisata, fasilitas MICE akan memperoleh tax holiday selama 20 tahun
 atau mereka yang misalnya menyumbangkan kegiatan untuk litbang,
-sustainable development ,
+sustainable development,
 penelitian dan pengembangan di bidang tertentu
 itu dapat super-tax reduction hingga 350%
 inilah nanti akan kami tuangkan di dalam RPP Investasi di IKN
@@ -320,7 +320,7 @@ dan juga kami dapat feedback dari Ibu Bapak sekalian bahwa
 di B2B atau P2P, business-to-business atau private-to-private
 itu akan lebih mudah dibandingkan misalnya B2G atau G2B [ business-to-government atau government-to-business ]
 jadi harapan kami dengan nantinya dibentuk badan usaha otorita ini
-maka nantinya semua deals , semua transaction
+maka nantinya semua deals, semua transaction
 tentu secara governance tetap
 tapi juga secara business principle akan lebih mudah karena bahasanya lebih sama
 saya kira itu Ibu Bapak sekalian laporan singkat kami ke Bapak Presiden
@@ -351,12 +351,12 @@ hari ini Pak, hadir,
 izin, Pak Presiden,
 datang dari, ada yang investor, dari mulai properti
 ada juga yang dari yang namanya sekolah
-ada yang dari hospital , Pak
+ada yang dari hospital, Pak
 sudah itu juga ada teman-teman saudara-saudara kita dari UMKM di sini
 juga ada kita undang ASN, Pak
 karena mau nantinya kalau mau masuk ke sana,
 ya bagaimana nih, Pak, pengin tahu juga ASN-ASN itu
-Nah, jadi cukup diverse , Pak,
+Nah, jadi cukup diverse, Pak,
 yang hadir pada hari ini, yang hadir pada hari malam ini
 Nah, tadinya, Pak,
 boleh bercerita sedikit, Pak Presiden,
@@ -379,7 +379,7 @@ dan sekarang kita semuanya sudah mungkin jelas
 bahwa kota ini adalah kota baru
 bukan hanya ibukota
 tapi di sinilah kota yang di mana tadi Bapak [Presiden] mengatakan
-adalah the forest city , nggak pernah ...
+adalah the forest city, nggak pernah...
 mungkin nantinya di dunia ini tiba-tiba kita dapat
 revenue atau pendapatan dari carbon credit
 Kenapa? Karena hijau
@@ -403,8 +403,8 @@ Sebelum saya [mulai] ini, Pak,
 mungkin pertama saya mau kasih dulu kepada ini,
 jadi Kadin, Pak, membuat namanya badan atau Pokja [Kelompok Kerja] Ibukota Negara
 supaya di mana kami mengumpulkan
-semua teman-teman dari berbagai ... tadi untuk industri
-dan juga tadi ... untuk bersama-sama memikirkan
+semua teman-teman dari berbagai... tadi untuk industri
+dan juga tadi... untuk bersama-sama memikirkan
 apa sih yang diperlukan?
 Nah untuk itu pertama-tama saya pengin mengundang Pak Budiansyah
 sebagai ketua Pokja daripada KADIN Indonesia, Pak,
@@ -439,7 +439,7 @@ Indonesia Baru, Indonesia Incorporated
 yaitu apa? yang di mana PPP - Public Private Partnership
 jadi pemerintah dan swasta, kita bekerja sama
 jadi ini juga simpul itu
-jadi ini something different , Pak
+jadi ini something different, Pak
 jadi Indonesia Incorporated
 Nah sekarang kalau boleh
 saya buka lagi ada pertanyaan dari sahabat-sahabat, teman-teman yang ada di sini
@@ -798,7 +798,7 @@ undang-undangnya ada
 nanti segera PP-nya mengenai insentif-insentif itu ada
 terus kurang apalagi?
 sampaikan
-Kalau masih nggak ...’Pak, nggak yakin, Pak'
+Kalau masih nggak...’Pak, nggak yakin, Pak'
 kita perlu apa? TAP MPR?
 Pak Ketua MPR ada di sini, Pak Bambang Susatyo
 kalau masih lo ya, masih kurang,
@@ -829,7 +829,7 @@ IKEA sudah
 Hermina sudah
 dan tadi sudah disampaikan oleh Kepala Otorita
 rumah sakit tidak hanya satu juga sudah ada komitmen 7
-nanti sekolah tidak hanya mungkin JIS mungkin yang lain, karena ...
+nanti sekolah tidak hanya mungkin JIS mungkin yang lain, karena...
 sekolah sudah ada 9, Pak?
 (saya nggak ngikuti harian)
 sudah ada 9 sekolah
@@ -837,7 +837,7 @@ ini juga Pak Ketua MPR juga kaya raya mau bikin sirkuit
 tadi bisik-bisik di dekat saya tadi
 'Pak boleh saya bikin sirkuit?'
 Kenapa tidak gitu loh?
-sekali lagi ini yang ini ...
+sekali lagi ini yang ini...
 kalau tadi ditanyakan mengenai jumlah penduduknya
 ya memang awal 60 ribu, tapi plus keluarga lho ya
 artinya sudah berapa?
@@ -859,10 +859,10 @@ itu di halaman istana IKN
 Kalau itu kejadian
 kita semua, saya yakini,
 kita semua akan semangat
-Tapi saya memang tidak hanya ...,
+Tapi saya memang tidak hanya...,
 yang saya dahulukan memang yang dari dalam negeri dulu
 tetapi yang dari luar nanti mungkin di lain waktu kita bisa bercerita
-siapa yang ingin masuk ...
+siapa yang ingin masuk...
 karena konsepnya,
 mereka menilai konsepnya,
 konsep kotanya

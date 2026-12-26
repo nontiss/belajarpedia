@@ -2,7 +2,7 @@
 title: Tao Kan
 category: Kelahiran 259
 summary: Tao Kan (Hanzi: 陶侃, 259-334) adalah seorang jenderal ternama pada masa Dinasti Jin, Tiongkok, gelarnya adalah Adipati Huan dari Changsha (长沙桓公).
-tags: kelahiran 259, kematian 334, tokoh dinasti jin
+tags: kematian 334, tokoh dinasti jin
 ---
 
 Tao Kan (Hanzi: 陶侃, 259-334) adalah seorang jenderal ternama pada masa Dinasti Jin, Tiongkok, gelarnya adalah Adipati Huan dari Changsha (长沙桓公).

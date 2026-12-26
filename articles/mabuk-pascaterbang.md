@@ -1,11 +1,11 @@
 ---
 title: Mabuk pascaterbang
 category: Gangguan tidur
-summary: Mabuk pascaterbang atau Penat terbang ( ), secara medis disebut desinkronosis atau disritmia sirkadian , adalah sebuah kondisi fisiologis yang terjadi akibat gangguan terhadap ritme sirkadian tubuh; hal ini dikelompokkan sebagai salah satu
-tags: gangguan tidur, zona waktu, mabuk, pascaterbang
+summary: Mabuk pascaterbang atau Penat terbang, secara medis disebut desinkronosis atau disritmia sirkadian, adalah sebuah kondisi fisiologis yang terjadi akibat gangguan terhadap ritme sirkadian tubuh; hal ini dikelompokkan sebagai salah satu
+tags: zona waktu, mabuk, pascaterbang
 ---
 
-Mabuk pascaterbang atau Penat terbang ( ), secara medis disebut desinkronosis atau disritmia sirkadian , adalah sebuah kondisi fisiologis yang terjadi akibat gangguan terhadap ritme sirkadian tubuh; hal ini dikelompokkan sebagai salah satu gangguan tidur ritme sirkadian. Mabuk pascaterbang muncul akibat perjalanan cepat lintas meridian (timur-barat atau barat-timur) jarak jauh, sebagaimana yang dilakukan menggunakan pesawat jet.
+Mabuk pascaterbang atau Penat terbang, secara medis disebut desinkronosis atau disritmia sirkadian, adalah sebuah kondisi fisiologis yang terjadi akibat gangguan terhadap ritme sirkadian tubuh; hal ini dikelompokkan sebagai salah satu gangguan tidur ritme sirkadian. Mabuk pascaterbang muncul akibat perjalanan cepat lintas meridian (timur-barat atau barat-timur) jarak jauh, sebagaimana yang dilakukan menggunakan pesawat jet.
 Kondisi mabuk pascaterbang mungkin berlangsung selama beberapa hari, dan tingkat kesembuhan satu hari per zona waktu yang dilintasi adalah pedoman yang diketahui umum.
 ## Penyebab
 Mabuk pascaterbang adalah masalah kronobiologis, sama seperti masalah yang muncul akibat kerja giliran. Ketika bepergian melintasi beberapa zona waktu, jam tubuh mulai tidak mengalami sinkronisasi dengan waktu kota tujuan, karena tubuh mengalami terang dan gelap yang berbeda dengan ritme yang ditetapkan secara alamiah: pola alamiah tubuh terganggu, karena ritme yang menentukan waktu makan, tidur, pengaturan hormon dan variasi suhu tubuh tidak lagi sesuai dengan lingkungan satu sama lain. Sampai ketika tubuh tidak dapat menyesuaikan kembali ritme ini, tubuh mengalami mabuk pascaterbang.

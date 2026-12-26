@@ -2,7 +2,7 @@
 title: Hambatan listrik
 category: Listrik
 summary: Hambatan listrik merupakan ukuran sejauh mana suatu objek menentang aliran arus listrik. Sifat-sifat hambatan listrik secara umum terbagi dua. Hambatan listrik akan makin besar jika bahan listrik yang digunakan semakin panjang.
-tags: listrik, elektromagnetisme, besaran listrik, hambatan
+tags: elektromagnetisme, besaran listrik, hambatan
 ---
 
 Hambatan listrik merupakan ukuran sejauh mana suatu objek menentang aliran arus listrik. Sifat-sifat hambatan listrik secara umum terbagi dua. Hambatan listrik akan makin besar jika bahan listrik yang digunakan semakin panjang. Kedua, hambatan listrik akan semakin kecil jika ukuran penampang (tempat terjadinya aliran arus listrik) bahan listrik semakin besar Satuan dari hambatan listrik adalah Ohm. Hambatan listrik dapat dirumuskan secara sederhana dengan persamaan R= V/I, dengan R sebagai hambatan, V sebagai tegangan dan I sebagai arus listrik.

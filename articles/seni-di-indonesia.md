@@ -1,11 +1,11 @@
 ---
 title: Seni di Indonesia
 category: Kesenian Indonesia
-summary: Cukup sulit untuk mendefinisikan seni Indonesia , karena negara ini sangat beragam.
-tags: kesenian indonesia, seni di indonesia, seni menurut negara, indonesia
+summary: Cukup sulit untuk mendefinisikan seni Indonesia, karena negara ini sangat beragam.
+tags: seni di indonesia, seni menurut negara, indonesia
 ---
 
-Cukup sulit untuk mendefinisikan seni Indonesia , karena negara ini sangat beragam. Negara kepulauan yang luas ini terdiri dari 17.000 pulau, sekitar 922 di antaranya berpenghuni permanen oleh lebih dari 600 kelompok etnis, yang berbicara lebih dari 700 bahasa.
+Cukup sulit untuk mendefinisikan seni Indonesia, karena negara ini sangat beragam. Negara kepulauan yang luas ini terdiri dari 17.000 pulau, sekitar 922 di antaranya berpenghuni permanen oleh lebih dari 600 kelompok etnis, yang berbicara lebih dari 700 bahasa.
 Indonesia juga memiliki sejarah yang panjang, dengan setiap periode meninggalkan karya seni yang khas. Mulai dari lukisan gua masa prasejarah dan patung leluhur megalitikum dari Sulawesi Tengah, tradisi ukiran kayu suku Toraja dan suku Asmat, seni Hindu-Buddha yang anggun dari peradaban Jawa klasik yang menghasilkan Borobudur dan Prambanan, lukisan Bali dan seni pertunjukan Bali yang hidup, serta seni Islam dari Aceh hingga seni kontemporer karya seniman Indonesia modern; baik keragaman maupun sejarah Indonesia turut menambah kompleksitas dalam mendefinisikan dan mengidentifikasi apa itu seni Indonesia.
 Seni rupa Indonesia adalah:
 - Tidak membeda-bedakan disiplin ilmu

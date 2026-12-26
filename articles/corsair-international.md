@@ -1,13 +1,13 @@
 ---
 title: Corsair International
 category: Maskapai penerbangan Prancis
-summary: Corsair International , secara legal Corsair S.A. merupakan sebuah maskapai penerbangan yang berbasis di Paris, Prancis.
-tags: maskapai penerbangan prancis, corsair, international
+summary: Corsair International, secara legal Corsair S.A. merupakan sebuah maskapai penerbangan yang berbasis di Paris, Prancis.
+tags: corsair, international
 ---
 
-Corsair International , secara legal Corsair S.A. merupakan sebuah maskapai penerbangan yang berbasis di Paris, Prancis. Maskapai ini mengoperasikan penerbangan terjadwal dan charter internasional menuju 62 kota di Eropa, Teritorial Prancis, Afrika, Amerika Utara dan Asia Tenggara. Basis utamanya adalah Bandar Udara Orly, Paris.
+Corsair International, secara legal Corsair S.A. merupakan sebuah maskapai penerbangan yang berbasis di Paris, Prancis. Maskapai ini mengoperasikan penerbangan terjadwal dan charter internasional menuju 62 kota di Eropa, Teritorial Prancis, Afrika, Amerika Utara dan Asia Tenggara. Basis utamanya adalah Bandar Udara Orly, Paris.
 ## Sejarah
-Maskapai penerbangan ini didirikan pada 1981 dan memulai operasinya pada 17 Mei 1981 dengan nama Corse Air International . Didirikan oleh keluarga Rossi dari Corsica dan diambil alih oleh Nouvelles Frontieres, sebuah operator tur Prancis, pada 1990 dan namanya berubah menjadi "Corsair". Hak lalu lintas internasional diberlakukan pada 1991. Pada 2000, TUI AG, salah satu operator tur terdepan dunia, mengambil alih Nouvelles Frontieres. Pada 2004, armada Corsair dicat dengan warna TUI, berbadan biru dengan logo TUI, seperti maskapai kembarnya. Pada akhir 2005, TUI Group, memutuskan untuk mengganti nama yang tergabung dalam TUIfly. Semua armada Corsiar dicat menjadi tulisan Corsairfly, tetapi semua maskapai dalam grup tersebut akan diganti lagi dengan merek TUIfly pada 2008.
+Maskapai penerbangan ini didirikan pada 1981 dan memulai operasinya pada 17 Mei 1981 dengan nama Corse Air International. Didirikan oleh keluarga Rossi dari Corsica dan diambil alih oleh Nouvelles Frontieres, sebuah operator tur Prancis, pada 1990 dan namanya berubah menjadi "Corsair". Hak lalu lintas internasional diberlakukan pada 1991. Pada 2000, TUI AG, salah satu operator tur terdepan dunia, mengambil alih Nouvelles Frontieres. Pada 2004, armada Corsair dicat dengan warna TUI, berbadan biru dengan logo TUI, seperti maskapai kembarnya. Pada akhir 2005, TUI Group, memutuskan untuk mengganti nama yang tergabung dalam TUIfly. Semua armada Corsiar dicat menjadi tulisan Corsairfly, tetapi semua maskapai dalam grup tersebut akan diganti lagi dengan merek TUIfly pada 2008.
 ## Kota Tujuan
 Corsairfly mengoperasikan penerbangan menuju kota-kota berikut (Januari 2005):
 - Kota tujuan domestik: Bordeaux, Brest, Lyon, Marseille, Nantes, Paris dan Toulouse.

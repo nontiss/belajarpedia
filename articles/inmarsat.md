@@ -2,7 +2,7 @@
 title: Inmarsat
 category: Perusahaan Britania Raya
 summary: Inmarsat adalah sebuah perusahaan telekomunikasi satelit asal Britania Raya. Perusahaan ini menyediakan layanan telepon dan data untuk pengguna di seantero dunia, melalui terminal portabel yang berkomunikasi dengan stasiun bumi melalui 14 u
-tags: perusahaan britania raya, satelit telepon, inmarsat
+tags: satelit telepon, inmarsat
 ---
 
 Inmarsat adalah sebuah perusahaan telekomunikasi satelit asal Britania Raya. Perusahaan ini menyediakan layanan telepon dan data untuk pengguna di seantero dunia, melalui terminal portabel yang berkomunikasi dengan stasiun bumi melalui 14 unit satelit telekomunikasi geostasioner. Jaringan Inmarsat menyediakan layanan komunikasi untuk sejumlah pemerintah, lembaga bantuan, saluran berita, dan perusahaan (terutama di industri pengapalan, penerbangan, dan pertambangan) yang membutuhkan komunikasi di wilayah terpencil atau di wilayah yang tidak memiliki jaringan terestrial yang dapat diandalkan. Perusahaan ini melantai di London Stock Exchange hingga diakuisisi oleh Connect Bidco, sebuah konsorsium yang beranggotakan Apax Partners, Warburg Pincus, CPP Investment Board, dan Ontario Teachers' Pension Plan, pada bulan Desember 2019.

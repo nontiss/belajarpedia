@@ -1,11 +1,11 @@
 ---
 title: Mardani Ali Sera
 category: Politikus Indonesia
-summary: Mardani Ali Sera ( ) adalah seorang akademisi dan politikus Indonesia dari Partai Keadilan Sejahtera (PKS).
-tags: politikus indonesia, politikus partai keadilan sejahtera, anggota dpr ri 2009–2014, mardani
+summary: Mardani Ali Sera adalah seorang akademisi dan politikus Indonesia dari Partai Keadilan Sejahtera (PKS).
+tags: politikus partai keadilan sejahtera, anggota dpr ri 2009–2014, mardani
 ---
 
-Mardani Ali Sera ( ) adalah seorang akademisi dan politikus Indonesia dari Partai Keadilan Sejahtera (PKS). Saat ini, ia menjabat sebagai Anggota DPR-RI sejak 2017 dan dari 2011 hingga 2014 mewakili daerah pemilihan Jawa Barat VII (2011–2014, 2017–2019) dan DKI Jakarta I (2019–sekarang). Ia juga mengajar sebagai dosen di Universitas Mercu Buana, Jakarta.
+Mardani Ali Sera adalah seorang akademisi dan politikus Indonesia dari Partai Keadilan Sejahtera (PKS). Saat ini, ia menjabat sebagai Anggota DPR-RI sejak 2017 dan dari 2011 hingga 2014 mewakili daerah pemilihan Jawa Barat VII (2011–2014, 2017–2019) dan DKI Jakarta I (2019–sekarang). Ia juga mengajar sebagai dosen di Universitas Mercu Buana, Jakarta.
 Datang dari keluarga Betawi, Mardani melewati masa kecil dan menyelesaikan pendidikan menengahnya di Jakarta. Karakter kemipimpinannya mulai tampak sewaktu memimpin ekstrakurikuler kerohanian Islam (Rohis) di SMA Negeri 1 Jakarta. Terjun dalam pergerakan tarbiah sewaktu kuliah di Universitas Indonesia, ia menunjukkan perhatiannya dalam politik.
 Mardani menjabat sebagai anggota DPR-RI dua periode, meskipun hasil pemilihan umum legislatif Indonesia 2009 dan 2014 tidak mengantarnya ke DPR. Pada 2011, Mardani dilantik sebagai anggota DPR menggantikan Arifinto yang mengundurkan diri. Pada 2017, Mardani mengisi kekosongan kursi yang ditinggalkan Sa'duddin.
 Pada pemilu legislatif 2019 Mardani Ali Sera yang juga Penggagas gerakan #2019GantiPresiden berhasil lolos masuk parlemen melalui daerah pemilihan DKI 1 (Jakarta Timur) dengan perolehan suara yang menyakinkan 155.285 suara.

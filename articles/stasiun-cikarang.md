@@ -2,7 +2,7 @@
 title: Stasiun Cikarang
 category: Stasiun kereta api di Jawa Barat
 summary: Stasiun Cikarang (CKR) merupakan stasiun kereta api kelas besar tipe B yang terletak di Kelurahan Karangasih, Cikarang Utara, Bekasi.
-tags: stasiun kereta api di jawa barat, cikarang utara  bekasi, stasiun kereta api yang termasuk dalam daop i jakarta, stasiun, cikarang
+tags: cikarang utara bekasi, stasiun kereta api yang termasuk dalam daop i jakarta, stasiun, cikarang
 ---
 
 Stasiun Cikarang (CKR) merupakan stasiun kereta api kelas besar tipe B yang terletak di Kelurahan Karangasih, Cikarang Utara, Bekasi. Stasiun ini terletak di ketinggian +18 meter serta termasuk dalam pengelolaan Daerah Operasi I Jakarta dan KAI Commuter. Stasiun ini menjadi salah satu dari empat stasiun kereta api yang sudah ada di Kabupaten Bekasi sebelum adanya elektrifikasi lintas Bekasi sampai dengan Cikarang pada tahun 2014 dan merupakan titik awal jalur kereta api perkotaan Jabodetabek bagi layanan kereta api antarkota menuju berbagai kota di Pulau Jawa.

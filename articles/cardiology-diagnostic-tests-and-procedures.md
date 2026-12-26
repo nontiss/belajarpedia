@@ -2,7 +2,7 @@
 title: Cardiology diagnostic tests and procedures
 category: Diagnostic cardiology
 summary: The diagnostic tests in cardiology are methods of identifying heart conditions associated with healthy vs. unhealthy, pathologic heart function.
-tags: diagnostic cardiology, cardiology, diagnostic, tests
+tags: cardiology, diagnostic, tests
 ---
 
 The diagnostic tests in cardiology are methods of identifying heart conditions associated with healthy vs. unhealthy, pathologic heart function.

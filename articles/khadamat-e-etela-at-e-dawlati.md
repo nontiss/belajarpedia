@@ -2,10 +2,10 @@
 title: Khadamat-e Etela'at-e Dawlati
 category: Badan intelijen
 summary: Khadamat-e Aetla'at-e Dawlati (Singkatan: KHAD, KhAD; Pashto/Dari: خدمات اطلاعات دولتی) yang artinya "Badan Intelijen Negara", yang lebih tepat diterjemahkan sebagai "Layanan Informasi Negara", adalah badan keamanan dan badan intelijen utam
-tags: badan intelijen, afganistan, khadamat, etela, dawlati
+tags: afganistan, khadamat, etela, dawlati
 ---
 
-Khadamat-e Aetla'at-e Dawlati (Singkatan: KHAD, KhAD; Pashto/Dari: خدمات اطلاعات دولتی) yang artinya "Badan Intelijen Negara", yang lebih tepat diterjemahkan sebagai "Layanan Informasi Negara", adalah badan keamanan dan badan intelijen utama Afganistan, dan juga menjabat sebagai polisi rahasia selama pendudukan Soviet. Sebagai penerus AGSA (Departemen Penjaga Kepentingan Afghanistan) dan KAM (Organisasi Keamanan dan Intelijen), KHAD secara nominal merupakan bagian dari negara Afghanistan, tetapi secara tegas berada di bawah kendali KGB Soviet hingga tahun 1989. Pada bulan Januari 1986, statusnya ditingkatkan dan kemudian secara resmi dikenal sebagai Kementerian Keamanan Negara ( Wizarat-i Amaniyyat-i Dawlati , atau WAD ).
+Khadamat-e Aetla'at-e Dawlati (Singkatan: KHAD, KhAD; Pashto/Dari: خدمات اطلاعات دولتی) yang artinya "Badan Intelijen Negara", yang lebih tepat diterjemahkan sebagai "Layanan Informasi Negara", adalah badan keamanan dan badan intelijen utama Afganistan, dan juga menjabat sebagai polisi rahasia selama pendudukan Soviet. Sebagai penerus AGSA (Departemen Penjaga Kepentingan Afghanistan) dan KAM (Organisasi Keamanan dan Intelijen), KHAD secara nominal merupakan bagian dari negara Afghanistan, tetapi secara tegas berada di bawah kendali KGB Soviet hingga tahun 1989. Pada bulan Januari 1986, statusnya ditingkatkan dan kemudian secara resmi dikenal sebagai Kementerian Keamanan Negara (Wizarat-i Amaniyyat-i Dawlati, atau WAD).
 Setelah invasi Soviet pada bulan Desember 1979, KAM berganti nama menjadi KhAD dan berada di bawah kendali KGB. Dulunya, ini adalah badan yang secara khusus dibuat untuk menindas lawan internal Republik Demokratik. Namun, KHAD terus beroperasi setelah jatuhnya pemerintah yang didukung Soviet pada tahun 1992, dan bertindak sebagai badan intelijen Aliansi Utara selama Perang Saudara Afganistan (1992 -1996).
 ## Para direktur dan para pendahulunya
 ## Organisasi

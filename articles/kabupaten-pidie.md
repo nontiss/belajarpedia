@@ -2,10 +2,10 @@
 title: Kabupaten Pidie
 category: Kabupaten Pidie
 summary: Pidie adalah salah satu kabupaten di Provinsi Aceh, Indonesia. Ibu kota kabupaten ini berada di kecamatan Kota Sigli, kabupaten ini merupakan kabupaten dengan jumlah penduduk terbesar kedua di provinsi Aceh setelah kabupaten Aceh Utara.
-tags: kabupaten pidie, kabupaten di aceh, kabupaten di indonesia, kabupaten, pidie
+tags: kabupaten di aceh, kabupaten di indonesia, kabupaten, pidie
 ---
 
-Pidie adalah salah satu kabupaten di Provinsi Aceh, Indonesia. Ibu kota kabupaten ini berada di kecamatan Kota Sigli, kabupaten ini merupakan kabupaten dengan jumlah penduduk terbesar kedua di provinsi Aceh setelah kabupaten Aceh Utara. Jumlah penduduk Pidie pada akhir tahun 2023 sebanyak 444.898 jiwa, dengan kepadatan 181 jiwa/km 2 .
+Pidie adalah salah satu kabupaten di Provinsi Aceh, Indonesia. Ibu kota kabupaten ini berada di kecamatan Kota Sigli, kabupaten ini merupakan kabupaten dengan jumlah penduduk terbesar kedua di provinsi Aceh setelah kabupaten Aceh Utara. Jumlah penduduk Pidie pada akhir tahun 2023 sebanyak 444.898 jiwa, dengan kepadatan 181 jiwa/km 2.
 ## Sejarah
 ## Kerajaan Pedir
 Pidie sebelumnya adalah kerajaan Pedir yang berbeda dengan Aceh, sehingga sampai sekarang Pidie tidak disebut sebagai Aceh Pidie, melainkan kabupaten Pidie saja. Ketika terjadi konfrontasi dengan Portugal, maka kerajaan Pedir menggabungkan diri dengan Kerajaan Aceh untuk melawan Penjajah Portugis. Daerah ini merupakan tempat cikal bakal lahirnya Gerakan Aceh Merdeka atau Hasan Tiro yang kini bermukim di Swedia. Namun anehnya, pergolakan justru paling banyak terjadi di kawasan tetangganya dibanding Pidie sendiri.
@@ -32,14 +32,14 @@ Masih menurut M Junus Djamil, setelah Sultan Mahmud II Alaiddin Jauhan Syah raja
 ## Batas Wilayah
 Batas wilayah kabupaten Pidie adalah sebagai berikut;
 ## Iklim
-- Iklim Tropis (Dataran Rendah/Pesisir Pantai) ; Iklim Sejuk (Dataran Tinggi /Lembah/Pegunungan)
+- Iklim Tropis (Dataran Rendah/Pesisir Pantai); Iklim Sejuk (Dataran Tinggi /Lembah/Pegunungan)
 - Curah Hujan dan Suhu Rata-Rata
-- Curah Hujan 1.532 mm pertahun ; Suhu rata-rata 24° – 32 °C
+- Curah Hujan 1.532 mm pertahun; Suhu rata-rata 24° – 32 °C
 - Panjang Pantai dan Sungai
-- Sungai 567, 40 KM ; Garis Pantai 42,9 KM
+- Sungai 567, 40 KM; Garis Pantai 42,9 KM
 ## Jenis Tanah
 - Alluvial (Kembang Tanjong, Pidie, Simpang Tiga);
-- Hydromof (Peukan Baro,Geulumpang Tiga, Mutiara, Titeue, Keumala, Tiro, Teurusep, Muara Tiga) ;
+- Hydromof (Peukan Baro,Geulumpang Tiga, Mutiara, Titeue, Keumala, Tiro, Teurusep, Muara Tiga);
 - Podsolik (Padang Tiji, Kota Sigli, Indra Jaya, Tangse)
 ## Pemerintahan
 ## Bupati

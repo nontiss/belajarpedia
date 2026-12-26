@@ -2,7 +2,7 @@
 title: Gaya
 category: Fisika
 summary: Gaya dalam ilmu fisika adalah interaksi yang berupa tarikan atau dorongan yang dapat menyebabkan sebuah benda bermassa mengalami perubahan gerak, dan mengubah konstruksi geometris.
-tags: fisika, mekanika klasik, konsep dalam fisika
+tags: mekanika klasik, konsep dalam fisika
 ---
 
 Gaya dalam ilmu fisika adalah interaksi yang berupa tarikan atau dorongan yang dapat menyebabkan sebuah benda bermassa mengalami perubahan gerak, dan mengubah konstruksi geometris. Dengan kata lain, sebuah gaya dapat menyebabkan sebuah objek dengan massa tertentu mengalami perubahan kecepatan. Perubahan kecepatan ini dapat mengubah arah kecepatan dan/atau mengubah kelajuan benda.
@@ -15,7 +15,7 @@ Pada objek yang mengalami pemanjangan, setiap bagian benda menerima gaya. Distri
 Aristoteles dan pengikutnya meyakini bahwa keadaan alami objek di Bumi tak bergerak dan bahwasannya objek-objek tersebut cenderung ke arah keadaan tersebut jika dibiarkan begitu saja. Aristoteles membedakan antara kecenderungan bawaan objek-objek untuk menemukan “tempat alami” mereka (misal benda berat jatuh), yang menuju “gerak alami”, dan tak alami atau gerak terpaksa, yang memerlukan penerapan gaya yang kontinu.
 Namun teori ini meskipun berdasarkan pengalaman sehari-hari bagaimana objek bergerak (misal kuda dan pedati), memiliki kesulitan perhitungan yang menjengkelkan untuk proyektil, semisal bergeraknya sebuah panah dari busur. Beberapa teori telah dibahas selama berabad-abad, dan gagasan pertengahan akhir bahwa objek dalam gerak terpaksa membawa gaya dorong bawaan adalah pengaruh pekerjaan Galileo Galilei.
 Galileo melakukan eksperimen di mana batu dan peluru meriam keduanya digelindingkan pada suatu kecuraman untuk membuktikan kebalikan teori gerak Aristoteles pada awal abad 17. Galileo menunjukkan bahwa benda dipercepat oleh gravitasi yang mana tak gayut/bergantung massanya dan berargumentasi bahwa objek mempertahankan kecepatan mereka jika tidak dipengaruhi oleh gaya, biasanya gesekan.
-Isaac Newton dikenal sebagai pembantah secara tegas untuk pertama kalinya, bahwa secara umum, gaya konstan menyebabkan laju perubahan konstan (turunan waktu) dari momentum. Secara esensi, ia memberi definisi matematika pertama kali dan hanya definisi matematika dari kuantitas gaya itu sendiri. Gaya sebagai turunan waktu terhadap momentum ( ).
+Isaac Newton dikenal sebagai pembantah secara tegas untuk pertama kalinya, bahwa secara umum, gaya konstan menyebabkan laju perubahan konstan (turunan waktu) dari momentum. Secara esensi, ia memberi definisi matematika pertama kali dan hanya definisi matematika dari kuantitas gaya itu sendiri. Gaya sebagai turunan waktu terhadap momentum.
 Pada tahun 1784 Charles Coulomb menemukan hukum kuadrat terbalik interaksi antara muatan listrik menggunakan keseimbangan torsional, yang mana adalah gaya fundamental kedua.
 Gaya nuklir kuat dan gaya nuklir lemah ditemukan pada abad ke 20. Dengan pengembangan teori medan kuantum dan relativitas umum, disadari bahwa “gaya” adalah konsep berlebihan yang muncul dari kekekalan momentum (momentum 4 dalam relativitas dan momentum partikel virtual dalam elektrodinamika kuantum). Dengan demikian sekarang ini dikenal gaya fundamental adalah lebih akurat disebut “interaksi fundamental”.
 ## Jenis-jenis Gaya
@@ -43,7 +43,7 @@ dengan
 - adalah kecepatan (vektor) dan
 - adalah kecepatan cahaya (konstanta)
 - adalah massa diam (titik awal benda sebelum bergerak)
-Persamaan relativistik yang menghubungkan gaya dan akselerasi untuk partikel dengan massa diam konstan tidak nol yang bergerak pada arah sumbu :
+Persamaan relativistik yang menghubungkan gaya dan akselerasi untuk partikel dengan massa diam konstan tidak nol yang bergerak pada arah sumbu:
 dengan faktor Lorentz
 ## Gaya non-fundamental
 Beberapa gaya ada karena gaya fundamental. Dalam beberapa kasus, ada permodelan yang diidealkan untuk mendapatkan pemahaman.
@@ -51,8 +51,8 @@ Beberapa gaya ada karena gaya fundamental. Dalam beberapa kasus, ada permodelan 
 Gaya normal ditimbulkan oleh gaya repulsif dari interaksi antara atom-atom pada jarak dekat.
 ## Gaya gesek
 Gaya gesek adalah gaya permukaan yang melawan gerak relatif. Gaya gesek berhubungan langsung dengan gaya normal yang menjaga dua benda solid terpisah pada titik kontak. Ada 2 macam gaya gesek: gaya gesek statis dan gaya gesek kinetis.
-Gaya gesek statis ( ) akan berlawanan langsung dengan objek yang terletak paralel pada permukaan sesuai dengan koefisien gesek statis ( ) dikalikan dengan gaya normal ( ). Maka besaran gaya gesek statis akan memenuhi pertidaksamaan:
-Sedangkan untuk gaya gesek kinetis ( ):
+Gaya gesek statis akan berlawanan langsung dengan objek yang terletak paralel pada permukaan sesuai dengan koefisien gesek statis dikalikan dengan gaya normal. Maka besaran gaya gesek statis akan memenuhi pertidaksamaan:
+Sedangkan untuk gaya gesek kinetis:
 adalah koefisien gesek kinetis. Untuk kebanyakan permukaan, koefisien gesek kinetis nilainya lebih rendah daripada koefisien gesek statis.
 ## Gaya elastis
 Gaya elastis bekerja untuk mengembalikan pegas ke ukuran aslinya. Sebuah pegas ideal diasumsikan tidak bermassa, tidak mempunyai friksi, tidak dapat rusak, dan dapat diperpanjang tak terbatas. Pegas akan menghasilkan gaya yang akan menarik jika diperpanjang sesuai dengan perpanjangannya dari posisi awalnya. Hubungan linear ini dicetuskan oleh Robert Hooke tahun 1676, sehingga dinamakan Hukum Hooke. Jika adalah besar perpanjangan, maka gaya yang dihasilkan pegas ideal sama dengan:
@@ -66,9 +66,9 @@ Gaya konservatif yang beraksi pada sebuah sistem tertutup memiliki kerja mekanis
 Oleh karena itu, gaya terkait secara langsung dengan perbedaan energi potensial antara dua lokasi berbeda dalam ruang dan dapat dianggap sebagai artefak dari medan potensial dalam cara yang sama bahwa arah dan jumlah aliran air dapat ditinjau sebagai artefak pemetaan kontur (contour map) dari ketinggian suatu area.
 Gaya konservatif meliputi gravitasi, gaya elektromagnetik, dan gaya pegas. Tiap-tiap gaya ini memiliki model yang tergantung pada posisi yang sering kali dituliskan sebagai vektor radial dari potensial simetri berbentuk bola. Contoh dari gaya konservatif:
 Untuk gravitasi:
-dengan adalah konstanta gravitasi, dan adalah massa objek n .
+dengan adalah konstanta gravitasi, dan adalah massa objek n.
 Untuk gaya elektrostatis:
-dengan adalah permitivitas listrik di ruang hampa, dan adalah muatan listrik objek n .
+dengan adalah permitivitas listrik di ruang hampa, dan adalah muatan listrik objek n.
 Untuk gaya pegas:
 dengan adalah konstanta pegas.
 ## Gaya non konservatif
@@ -79,7 +79,7 @@ Gaya non konservatif selain gaya gesek meliputi gaya kontak yang lain, tegangan,
 Hubungan antara gaya non konservatif makroskopis dan gaya konservatif mikroskopis dideskripsikan oleh perlakuan detail dengan mekanika statistik. Dalam sistem tertutup makroskopis, gaya non konservatif beraksi untuk mengubah energi internal sistem dan sering kali dikaitkan dengan transfer panas.
 Menurut Hukum Kedua Termodinamika, gaya non konservatif hasil yang diperlukan dalam transformasi energi dalam sistem tertutup dari kondisi terurut menuju kondisi lebih acak sebagaimana entropi meningkat.
 ## Satuan Ukuran
-Satuan SI yang digunakan untuk mengukur gaya adalah newton (simbol N), yang mana sama dengan gaya yang dibutuhkan untuk menggerakkan benda bermassa 1 kilogram dengan percepatan 1 meter per sekon kuadrat atau kg·m·s −2 . Satuan CGS lebih awal adalah dyne, gaya yang dibutuhkan untuk menggerakkan benda bermassa 1 gram dengan percepatan 1 cm per sekon kuadrat (g·cm·s −2 ). Satu newton sama dengan 100.000 dyne.
+Satuan SI yang digunakan untuk mengukur gaya adalah newton (simbol N), yang mana sama dengan gaya yang dibutuhkan untuk menggerakkan benda bermassa 1 kilogram dengan percepatan 1 meter per sekon kuadrat atau kg·m·s −2. Satuan CGS lebih awal adalah dyne, gaya yang dibutuhkan untuk menggerakkan benda bermassa 1 gram dengan percepatan 1 cm per sekon kuadrat (g·cm·s −2). Satu newton sama dengan 100.000 dyne.
 Satuan teknik Inggris dari gaya adalah pound-force (lbf).
 ## Penerapan teoretis
 ## Mekanika klasik

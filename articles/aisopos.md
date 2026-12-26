@@ -1,11 +1,11 @@
 ---
 title: Aisopos
 category: Penulis Yunani
-summary: Aisopos (620–564 SM; ) adalah seorang pengarang dan penutur cerita asal Yunani, karya - karyanya dikenal sebagai Fabel Aesop.
-tags: penulis yunani, kelahiran 620 sm, kematian 560 sm, aisopos
+summary: Aisopos (620–564 SM) adalah seorang pengarang dan penutur cerita asal Yunani, karya - karyanya dikenal sebagai Fabel Aesop.
+tags: kelahiran 620 sm, kematian 560 sm, aisopos
 ---
 
-Aisopos (620–564 SM; ) adalah seorang pengarang dan penutur cerita asal Yunani, karya - karyanya dikenal sebagai Fabel Aesop.
+Aisopos (620–564 SM) adalah seorang pengarang dan penutur cerita asal Yunani, karya - karyanya dikenal sebagai Fabel Aesop.
 Aisopos terkenal dengan fabelnya, cerita pendek yang memberi pelajaran tentang kehidupan. Banyak Fabel Aesop menokohkan binatang yang dapat berbicara dan bertingkah laku seperti Manusia. Selain itu, karyanya juga terkenal memberi pelajaran moral tentang kehidupan dan sampai saat ini telah diterjemahkan ke berbagai bahasa serta digunakan sebagai tema dalam berbagai buku, film, game, dan program televisi. Dikisahkan bahwa Aisopos tidak pernah menulis fabel karangannya, melainkan menuturkannya secara langsung sehingga ada ribuan versi cerita Aisopos sampai saat ini.
 ## Kehidupan
 Tidak banyak informasi yang jelas mengenai Aisopos dan kehidupannya, tetapi beberapa detail informasi dapat ditemukan dalam sumber sejarah yang berkaitan dengan Aristoteles, Herodotos, dan Plutarkhos. Catatan sejarah tentang dirinya pertama kali dibuat oleh Herodotus, beberapa ratus tahun setelah kematian Aisopos. Dia menulis bahwa Aisopos dulunya adalah seorang budak yang tinggal di Samos dan meninggal di Dephi. Sejarawan Yunani lain, Plutarch, menspekulasikan bahwa Aisopos berasal dari Pulau Aegean di Samos yang terletak di dekat daratan Turki. Plutarch mengatakan bahwa Aesop bebas dari perbudakan di tempat asalnya dan pergi ke Babilonia.

@@ -2,7 +2,7 @@
 title: Mikrotom
 category: Peralatan laboratorium
 summary: Mikrotom adalah alat yang digunakan untuk mengiris spesimen biologi menjadi bagian yang sangat tipis agar dapat diperiksa di bawah mikroskop.
-tags: peralatan laboratorium, mikrotom
+tags: mikrotom
 ---
 
 Mikrotom adalah alat yang digunakan untuk mengiris spesimen biologi menjadi bagian yang sangat tipis agar dapat diperiksa di bawah mikroskop. Mikrotom memainkan peran penting dalam bidang histologi, patologi, dan sitologi, karena memungkinkan analisis detail struktur jaringan hewan atau tumbuhan.
@@ -21,10 +21,10 @@ Jenis ini dirancang untuk menghasilkan sayatan dalam waktu singkat, terutama unt
 Mikrotom ultra-tipis digunakan untuk menghasilkan sayatan yang sangat tipis (kurang dari 1 milimikron). Alat ini sering digunakan dalam penelitian yang melibatkan mikroskop elektron. Pisau yang digunakan pada mikrotom ini biasanya terbuat dari berlian atau kaca.
 ## Jenis Pisau Mikrotom
 Pisau mikrotom dapat dibedakan berdasarkan bahan dan fungsinya:
-- Pisau Baja : Umum digunakan untuk memotong jaringan yang dibenamkan dalam parafin.
-- Pisau Berlian : Digunakan untuk menghasilkan sayatan ultra-tipis pada spesimen yang sangat keras.
-- Pisau Kaca : Biasanya digunakan dalam mikroskop elektron.
-- Pisau Sekali Pakai : Ekonomis dan cocok untuk penggunaan sehari-hari di laboratorium klinis.
+- Pisau Baja: Umum digunakan untuk memotong jaringan yang dibenamkan dalam parafin.
+- Pisau Berlian: Digunakan untuk menghasilkan sayatan ultra-tipis pada spesimen yang sangat keras.
+- Pisau Kaca: Biasanya digunakan dalam mikroskop elektron.
+- Pisau Sekali Pakai: Ekonomis dan cocok untuk penggunaan sehari-hari di laboratorium klinis.
 ## Cara Kerja Mikrotom
 1. Persiapan Pisau Mikrotom
 Pisau harus diasah sebelum digunakan agar tidak merusak jaringan selama pemotongan. Sudut kemiringan pisau biasanya diatur pada 20–30 derajat.
@@ -46,8 +46,8 @@ Mikrotom adalah alat presisi tinggi yang memerlukan perawatan khusus:
 - Semua bagian yang bergerak harus diminyaki secara rutin untuk menghindari keausan.
 ## Penggunaan Mikrotom
 Mikrotom digunakan dalam berbagai bidang:
-- Mikroskop Cahaya : Spesimen dibekukan atau dibenamkan dalam parafin, kemudian diiris setebal 3–20 mm.
-- Mikroskop Elektron : Spesimen difiksasi dalam resin seperti Araldite, kemudian diiris dengan pisau kaca atau berlian setebal 2–100 nm.
+- Mikroskop Cahaya: Spesimen dibekukan atau dibenamkan dalam parafin, kemudian diiris setebal 3–20 mm.
+- Mikroskop Elektron: Spesimen difiksasi dalam resin seperti Araldite, kemudian diiris dengan pisau kaca atau berlian setebal 2–100 nm.
 ## Kesimpulan
 Mikrotom adalah alat penting dalam penelitian biologi dan kedokteran. Dengan perawatan yang baik, mikrotom dapat memberikan hasil optimal untuk pemeriksaan jaringan, baik pada mikroskop cahaya maupun mikroskop elektron.
 

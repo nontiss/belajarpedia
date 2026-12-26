@@ -1,11 +1,11 @@
 ---
 title: Turgut Özal
 category: Presiden Turki
-summary: Turgut Özal ( ) adalah pimpinan politik, perdana menteri, dan presiden Turki ke-8. Ia adalah tokoh politik dari Kurdi . Ia menyelesaikan pendidikan dasar di Silifke (Mersin), sekolah menengah di Mardin, dan sekolah tinggi di Kayseri.
-tags: presiden turki, perdana menteri turki, turgut
+summary: Turgut Özal adalah pimpinan politik, perdana menteri, dan presiden Turki ke-8. Ia adalah tokoh politik dari Kurdi. Ia menyelesaikan pendidikan dasar di Silifke (Mersin), sekolah menengah di Mardin, dan sekolah tinggi di Kayseri.
+tags: perdana menteri turki, turgut
 ---
 
-Turgut Özal ( ) adalah pimpinan politik, perdana menteri, dan presiden Turki ke-8. Ia adalah tokoh politik dari Kurdi . Ia menyelesaikan pendidikan dasar di Silifke (Mersin), sekolah menengah di Mardin, dan sekolah tinggi di Kayseri. Özal lulus dari fakultas teknik elektro di Universitas Teknik Istanbul pada tahun 1950.
+Turgut Özal adalah pimpinan politik, perdana menteri, dan presiden Turki ke-8. Ia adalah tokoh politik dari Kurdi. Ia menyelesaikan pendidikan dasar di Silifke (Mersin), sekolah menengah di Mardin, dan sekolah tinggi di Kayseri. Özal lulus dari fakultas teknik elektro di Universitas Teknik Istanbul pada tahun 1950.
 Antara tahun 1950-1952, ia bekerja di Administrasi Perencanaan Daya Listrik Negara dan melanjutkan studinya di Amerika Serikat pada energi listrik dan manajemen teknik antara tahun 1952-1953. Setelah kembali ke Turki, ia bekerja di organisasi yang sama kembali pada proyek pelistrikan sampai tahun 1958. Özal berada dalam Departemen Perencanaan Negara pada tahun 1959, dan di Departemen Koordinasi Perencanaan pada tahun 1960. Setelah dinas militer pada tahun 1961, ia bekerja di sejumlah organisasi negara dalam kedudukan utama dan mengajar di ODTÜ (Universitas Teknik Timur Tengah). Bank Dunia mempekerjakannya antara tahun 1971-1973. Saat itu, ia adalah beberapa perusahaan Turki sampai tahun 1979. Kembali ke dinas negara, ia adalah menteri muda untuk PM Süleyman Demirel sampai kudeta militer pada tahun 12 September 1980. Penguasa militer di bawah Kenan Evren mengangkatnya sebagai menteri negara dan deputi perdana menteri yang mengepalai urusan ekonomi sampai bulan Juli 1982.
 Pada tanggal 20 Mei 1983 ia mendirikan Anavatan Partisi (Partai Tanah Air) dan menjadi ketuanya. Partainya memenangkan PemilU dan ia membentuk pemerintahan untuk menjadi PM ke-19 pada tanggal 13 Desember 1983. Pada tahun 1987 ia dipilih kembali.
 Pada tanggal 18 Juni 1988 ia lolos dari percobaan pembunuhan selama kongres partai. Ia terluka di jarinya tetapi peluru lainnya hampir mengenai kepalanya. Pembunuhnya ditangkap dan divonis hukuman penjara seumur hidup dan kemudian diampuni oleh Ozal.

@@ -1,11 +1,11 @@
 ---
 title: Banteay Chhmar
 category: Panduan perjalanan
-summary: Candi Banteay Chhmar terletak di Kamboja Barat Laut. Kompleks kuil ini berasal dari era Angkor, sama seperti objek wisata utama Kamboja , tetapi lebih terpencil, kurang terkenal, dan jumlah wisatawan tidak ramai.
+summary: Candi Banteay Chhmar terletak di Kamboja Barat Laut. Kompleks kuil ini berasal dari era Angkor, sama seperti objek wisata utama Kamboja, tetapi lebih terpencil, kurang terkenal, dan jumlah wisatawan tidak ramai.
 tags: banteay, chhmar
 ---
 
-Candi Banteay Chhmar terletak di Kamboja Barat Laut. Kompleks kuil ini berasal dari era Angkor, sama seperti objek wisata utama Kamboja , tetapi lebih terpencil, kurang terkenal, dan jumlah wisatawan tidak ramai. Nama kuil ini juga merujuk pada desa Khum Banteay Chhmar yang bersebelahan, tempat layanan-layanan tersebut dapat ditemukan.
+Candi Banteay Chhmar terletak di Kamboja Barat Laut. Kompleks kuil ini berasal dari era Angkor, sama seperti objek wisata utama Kamboja, tetapi lebih terpencil, kurang terkenal, dan jumlah wisatawan tidak ramai. Nama kuil ini juga merujuk pada desa Khum Banteay Chhmar yang bersebelahan, tempat layanan-layanan tersebut dapat ditemukan.
 ## Pahami
 Candi Banteay Chhmar dan sembilan candi lainnya membentuk salah satu kompleks candi agung dari era Angkor. Candi ini dibangun oleh Raja Jayawarman VII pada akhir abad ke-12. Kompleks candi ini merupakan salah satu yang terbesar dari era Angkor dan merupakan satu dari hanya dua situs di luar Candi Bayon yang memiliki menara-menara wajah bergaya Bayon yang penuh teka-teki. Candi Banteay Chhmar sedang menjalani proyek konservasi multi-tahun oleh Global Heritage Fund (GHF) dan pemerintah Kamboja sedang berupaya mendaftarkan Banteay Chhmar sebagai Situs Warisan Dunia UNESCO. Pada tahun 2010, Candi Banteay Chhmar memenangkan penghargaan destinasi "Hidden Treasures Cambodia".
 ## Menuju ke sini
@@ -41,6 +41,6 @@ Listrik hanya tersedia dari pukul 18:00-23:00 di Banteay Chhmar.
 Selain listrik, ketersediaan internet di Banteay Chhmar tidak tersedia. Jika benar-benar perlu menggunakan internet, Anda dapat meminta para pariwisata berbasis masyarakat untuk meminjam salah satu komputer dan/atau modem USB mereka. Mohon tawarkan kompensasi.
 Pada awal tahun 2025, operator Smart Mobile memiliki jangkauan sinyal 4G yang terbatas di sekitar Banteay Chhmar.
 ## Tujuan berikutnya
-Perjalanan setengah hari yang paling populer adalah . Candi ini terletak 9 km di selatan Banteay Chhmar. Candi ini terdiri dari tiga menara yang menjulang tinggi dan tampak rapuh, hampir runtuh. Pagoda di dekatnya memiliki beberapa lukisan dinding yang indah. Seringkali, wisatawan akan menikmati makan siang piknik di sini dalam perjalanan kembali ke Sisophon.
+Perjalanan setengah hari yang paling populer adalah. Candi ini terletak 9 km di selatan Banteay Chhmar. Candi ini terdiri dari tiga menara yang menjulang tinggi dan tampak rapuh, hampir runtuh. Pagoda di dekatnya memiliki beberapa lukisan dinding yang indah. Seringkali, wisatawan akan menikmati makan siang piknik di sini dalam perjalanan kembali ke Sisophon.
 
 Sumber: Wikivoyage Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikivoyage.org/wiki/Banteay_Chhmar

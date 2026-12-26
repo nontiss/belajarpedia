@@ -2,7 +2,7 @@
 title: Kapasitor tetap
 category: Kapasitor
 summary: Kapasitor tetap adalah kapasitor dengan nilai kapasitansi yang tidak dapat berubah secara mudah, berbeda dengan kapasitor variabel. Nilai kapasitansi pada kapasitor tetap tertera pada bagian tubuh.
-tags: kapasitor, tetap
+tags: tetap
 ---
 
 Kapasitor tetap adalah kapasitor dengan nilai kapasitansi yang tidak dapat berubah secara mudah, berbeda dengan kapasitor variabel. Nilai kapasitansi pada kapasitor tetap tertera pada bagian tubuh.

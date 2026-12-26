@@ -2,7 +2,7 @@
 title: Kabupaten Solok Selatan
 category: Kabupaten Solok Selatan
 summary: Kabupaten Solok Selatan adalah sebuah wilayah kabupaten yang terletak di bagian selatan Provinsi Sumatera Barat, Indonesia dengan Gunung Kerinci di bagian selatan.
-tags: kabupaten solok selatan, kabupaten di sumatera barat, kabupaten di indonesia, kabupaten, solok
+tags: kabupaten di sumatera barat, kabupaten di indonesia, kabupaten, solok
 ---
 
 Kabupaten Solok Selatan adalah sebuah wilayah kabupaten yang terletak di bagian selatan Provinsi Sumatera Barat, Indonesia dengan Gunung Kerinci di bagian selatan. Kabupaten ini resmi dimekarkan dari Kabupaten Solok pada tahun 2004 mencakup wilayah seluas 3.346,20 km2. Secara administratif, Kabupaten Solok Selatan berbatasan langsung dengan Kabupaten Kerinci, Provinsi Jambi di sebelah selatan dan dikelilingi oleh tiga kabupaten lain di Sumatera Barat dari barat ke timur: Kabupaten Pesisir Selatan, Kabupaten Solok, dan Kabupaten Dharmasraya. Pusat pemerintahannya terletak di Padang Aro, sekitar 161 km dari pusat Kota Padang.

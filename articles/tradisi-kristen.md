@@ -2,7 +2,7 @@
 title: Tradisi Kristen
 category: Istilah Kristen
 summary: Tradisi Kristen adalah kumpulan tradisi yang terdiri dari praktik atau kepercayaan yang terkait dengan Kekristenan. Banyak gereja memiliki praktik tradisional, seperti pola ibadah atau ritual tertentu, yang berkembang dari waktu ke waktu.
-tags: istilah kristen, tradisi, kristen
+tags: tradisi, kristen
 ---
 
 Tradisi Kristen adalah kumpulan tradisi yang terdiri dari praktik atau kepercayaan yang terkait dengan Kekristenan. Banyak gereja memiliki praktik tradisional, seperti pola ibadah atau ritual tertentu, yang berkembang dari waktu ke waktu. Penyimpangan dari pola tersebut terkadang dianggap tidak dapat diterima oleh para pengikutnya, atau dianggap sesat. Ada tradisi Kristen tertentu yang dipraktikkan sepanjang tahun liturgi, seperti berdoa renungan harian selama Adven, mendirikan adegan kelahiran Yesus selama Natal, menulis di pintu dengan kapur pada Hari Epifani, berpuasa selama Prapaskah, melambaikan daun palem pada Minggu Palma, memakan telur Paskah selama Paskah, dan mendekorasi gereja dengan warna merah pada Pentakosta.

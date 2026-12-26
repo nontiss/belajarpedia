@@ -2,14 +2,14 @@
 title: Kota Kendari
 category: Kota Kendari
 summary: Kota Kendari adalah ibu kota dan pusat pemerintahan dari Provinsi Sulawesi Tenggara, Indonesia. Kendari diresmikan sebagai kotamadya (kini kota) dengan UU RI No. 6 Tahun 1995 tanggal 27 September 1995.
-tags: kota kendari, ibu kota provinsi di indonesia, kota di indonesia, kendari
+tags: ibu kota provinsi di indonesia, kota di indonesia, kendari
 ---
 
 Kota Kendari adalah ibu kota dan pusat pemerintahan dari Provinsi Sulawesi Tenggara, Indonesia. Kendari diresmikan sebagai kotamadya (kini kota) dengan UU RI No. 6 Tahun 1995 tanggal 27 September 1995. Kota ini memiliki luas 271,8 km2 (26.847 Ha) dan berpenduduk sebanyak 366.454 jiwa sesuai data tahun 2024.
 ## Sejarah
-Sejak dahulu Teluk Kendari telah dikenal oleh pelaut-pelaut nusantara maupun eropa sebagai jalur persinggahan perdagangan laut dari dan menuju Ternate atau Maluku. Pada Kartografi Portugis kuno awal abad ke-15 telah menunjukkan adanya perkampungan di Pantai Timur Celebes atau Sulawesi yang dinamakan Citta dela Baia di pesisir teluk bernama Baia du Tivora yang identik dengan Teluk Kendari. Dalam sastra lisan tua suku Tolaki, wilayah Teluk Kendari disebut dengan nama Lipu I Pambandahi , Wonua I Pambandokooha, yang merupakan salah satu daerah di pesisir timur Kerajaan Konawe.
+Sejak dahulu Teluk Kendari telah dikenal oleh pelaut-pelaut nusantara maupun eropa sebagai jalur persinggahan perdagangan laut dari dan menuju Ternate atau Maluku. Pada Kartografi Portugis kuno awal abad ke-15 telah menunjukkan adanya perkampungan di Pantai Timur Celebes atau Sulawesi yang dinamakan Citta dela Baia di pesisir teluk bernama Baia du Tivora yang identik dengan Teluk Kendari. Dalam sastra lisan tua suku Tolaki, wilayah Teluk Kendari disebut dengan nama Lipu I Pambandahi, Wonua I Pambandokooha, yang merupakan salah satu daerah di pesisir timur Kerajaan Konawe.
 Penemu, penulis, dan pembuat peta pertama tentang Kendari adalah Vosmaer (berkebangsaan Belanda) tahun 1831. Pada tanggal 9 Mei 1831 Vosmaer membangun istana raja Suku Tolaki bernama TEBAU di sekitar pelabuhan Kendari, dan setiap tanggal 9 Mei pada waktu itu dan sekarang dirayakan sebagai hari jadi Kota Kendari.
-Pada zaman kolonial Belanda Kendari adalah Ibukota Kewedanan dan Ibu kota Onder Afdeling Laiwoi . Kota Kendari pertama kali tumbuh sebagai Ibukota Kecamatan dan selanjutnya berkembang menjadi Ibukota Kabupaten Daerah Tingkat II berdasarkan Undang-Undang Nomor 29 Tahun 1959, dengan perkembangannya sebagai daerah permukiman, pusat perdagangan, dan pelabuhan laut antar pulau. Luas kota pada saat itu ± 31.400 km2.
+Pada zaman kolonial Belanda Kendari adalah Ibukota Kewedanan dan Ibu kota Onder Afdeling Laiwoi. Kota Kendari pertama kali tumbuh sebagai Ibukota Kecamatan dan selanjutnya berkembang menjadi Ibukota Kabupaten Daerah Tingkat II berdasarkan Undang-Undang Nomor 29 Tahun 1959, dengan perkembangannya sebagai daerah permukiman, pusat perdagangan, dan pelabuhan laut antar pulau. Luas kota pada saat itu ± 31.400 km2.
 Dengan terbitnya Perpu Nomor 2 Tahun 1964 Jo. Undang-Undang Nomor 13 Tahun 1964, Kota Kendari ditetapkan sebagai Ibukota Provinsi Sulawesi Tenggara yang terdiri dari 2 (dua) wilayah kecamatan, yakni Kecamatan Kendari dan Kecamatan Mandonga dengan luas Wilayah ± 75,76 Km2.
 Berdasarkan Peraturan Pemerintah Nomor 19 Tahun 1978, Kendari menjadi Kota Administratif yang meliputi tiga wilayah kecamatan yakni Kecamatan Kendari, Mandonga, dan Poasia dengan 26 kelurahan dan luas wilayah ± 18.790 Ha. Mengingat pertumbuhan dan perkembangan Kota Kendari, maka dengan keluarnya Undang-Undang Nomor 6 Tahun 1995 Kota Kendari ditetapkan menjadi Kota Madya Daerah Tingkat II Kendari, dengan luas wilayah mengalami perubahan menjadi 296 Km2.
 ## Wilayah
@@ -101,7 +101,7 @@ Berdasarkan tujuan pelabuhan bongkar, pelabuhan Surabaya merupakan tujuan utama 
 ## Panjang jalan
 Panjang jalan di Kota Kendari menurut klasifikasi dan statusnya dalam tahun 2005 tercatat sepanjang 508,20 km, mengalami peningkatan sebesar 7,61 persen dibanding panjang jalan tahun 2004. Berdasarkan jenis permukaan terdapat sekitar 74,80 persen beraspal sedangkan jalan yang berkondisi rusak sekitar 22,68 persen.
 ## Angkutan darat
-Pada tahun 2005, jenis sarana angkutan darat umum seperti sedan taksi berjumlah 773 buah, truk barang 1.218 buah dan mobil penumpang jenis mikrolet (mini bus/12-32 seat ) sebanyak 3.999 buah.
+Pada tahun 2005, jenis sarana angkutan darat umum seperti sedan taksi berjumlah 773 buah, truk barang 1.218 buah dan mobil penumpang jenis mikrolet (mini bus/12-32 seat) sebanyak 3.999 buah.
 ## Angkutan laut
 Pada tahun 2005 total call kapal pelayaran yang masuk di Pelabuhan Kota Kendari baik pelayaran dalam negeri maupun pelayaran luar negeri sebanyak 4.308 kali, berarti mengalami penurunan sebesar 6,81 persen dibanding tahun 2004.
 Penurunan total call kapal tersebut di atas, mengakibatkan arus barang yang dibongkar menurun, tetapi barang yang dimuat di Pelabuhan Kendari justru mengalami peningkatan, dari 148.449 ton barang yang dimuat pada tahun 2004 menjadi 157.391 ton pada tahun 2005 atau naik 6,02 persen.

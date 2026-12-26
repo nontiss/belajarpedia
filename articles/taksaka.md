@@ -2,11 +2,11 @@
 title: Taksaka
 category: Makhluk dalam mitologi Hindu
 summary: Dalam mitologi Hindu, Taksaka adalah salah satu nāga, putra dari Dewi Kadru dan Kasyapa. Ia tinggal di Nagaloka bersama saudara-saudaranya yang lain, yaitu Basuki, Antaboga, dan Manasa.
-tags: makhluk dalam mitologi hindu, mitologi bali, tokoh mahabharata, taksaka
+tags: mitologi bali, tokoh mahabharata, taksaka
 ---
 
-Dalam mitologi Hindu, Taksaka adalah salah satu nāga, putra dari Dewi Kadru dan Kasyapa. Ia tinggal di Nagaloka bersama saudara-saudaranya yang lain, yaitu Basuki, Antaboga, dan Manasa. Dalam Mahabharata , Naga Taksaka adalah naga yang membunuh Raja Parikesit.
-Naga Taksaka dikenal dalam mitologi Tionghoa dan Jepang sebagai salah satu dari "Delapan Raja Naga" (八大龍王 Hachi-dai Ryuu-ou ), yaitu kumpulan delapan naga dalam kepercayaan Buddhis yang dapat terbang serta berbisa paling mematikan. Tujuh naga lainnya yaitu: Nanda, Upananda, Sagara (Sakara), Vasuki, Balavan, Anavatapta, dan Utpala.
+Dalam mitologi Hindu, Taksaka adalah salah satu nāga, putra dari Dewi Kadru dan Kasyapa. Ia tinggal di Nagaloka bersama saudara-saudaranya yang lain, yaitu Basuki, Antaboga, dan Manasa. Dalam Mahabharata, Naga Taksaka adalah naga yang membunuh Raja Parikesit.
+Naga Taksaka dikenal dalam mitologi Tionghoa dan Jepang sebagai salah satu dari "Delapan Raja Naga" (八大龍王 Hachi-dai Ryuu-ou), yaitu kumpulan delapan naga dalam kepercayaan Buddhis yang dapat terbang serta berbisa paling mematikan. Tujuh naga lainnya yaitu: Nanda, Upananda, Sagara (Sakara), Vasuki, Balavan, Anavatapta, dan Utpala.
 Naga Taksaka juga muncul dalam mitologi Bali, selayaknya pengaruh mitologi Hindu dari India. dalam mitologi Bali, Taksaka adalah ular yang tinggal di kahyangan. Tidak semua ular ini mempunyai perilaku yang jahat.
 ## Kelahiran
 Dikisahkan dalam cerita Adiparwa bahwa Dewi Kadru yang tidak memiliki anak meminta Resi Kasyapa agar menganugerahinya dengan seribu orang anak. Lalu Bagawan Kasyapa memberikan seribu butir telur agar dirawat Dewi Kadru. Telur-telur tersebut mengandung bakal putra-putra Dewi Kadru. Setelah lima ratus tahun berlalu, telur-telur tersebut menetas. Dari dalamnya keluarlah para naga. Naga yang terkenal adalah Basuki, Antaboga, Taksaka, dan Manasa.

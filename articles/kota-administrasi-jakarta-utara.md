@@ -2,7 +2,7 @@
 title: Kota Administrasi Jakarta Utara
 category: Kota Administrasi Jakarta Utara
 summary: Kota Administrasi Jakarta Utara adalah sebuah kota administrasi di bagian Utara Daerah Khusus Ibukota Jakarta, Indonesia. Kantor wali kota Administrasi Jakarta Utara terletak di Kecamatan Tanjung Priok.
-tags: kota administrasi jakarta utara, kota di daerah khusus ibukota jakarta, kota di indonesia, administrasi, jakarta
+tags: kota di daerah khusus ibukota jakarta, kota di indonesia, administrasi, jakarta
 ---
 
 Kota Administrasi Jakarta Utara adalah sebuah kota administrasi di bagian Utara Daerah Khusus Ibukota Jakarta, Indonesia. Kantor wali kota Administrasi Jakarta Utara terletak di Kecamatan Tanjung Priok. Jakarta Utara dibentuk berdasarkan Peraturan Pemerintah Nomor 25 Tahun 1978. Pada akhir tahun 2024 jumlah penduduk kota Jakarta Utara berjumlah sebanyak 1.832.032 jiwa. Di Jakarta Utara terletak beberapa pelabuhan, diantaranya Pelabuhan Tanjung Priok dan Pelabuhan Sunda Kelapa.

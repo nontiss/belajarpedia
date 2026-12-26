@@ -2,11 +2,11 @@
 title: Bhinneka Tunggal Ika
 category: Moto
 summary: Bhinneka Tunggal Ika adalah semboyan atau moto bangsa Indonesia yang tertulis pada lambang negara Indonesia yaitu Garuda Pancasila.
-tags: moto, budaya indonesia, pancasila, bhinneka, tunggal
+tags: budaya indonesia, pancasila, bhinneka, tunggal
 ---
 
 Bhinneka Tunggal Ika adalah semboyan atau moto bangsa Indonesia yang tertulis pada lambang negara Indonesia yaitu Garuda Pancasila. Semboyan negara ini menggambarkan kondisi Indonesia yang mempunyai banyak keragaman kemajemukan suku, budaya, adat dan agama tetapi tetap menjadi satu bangsa utuh. Frasa ini berasal dari bahasa Jawa Kuno yang artinya adalah “Walaupun berbeda-beda tetapi tetap satu jua”.
-Indonesia merupakan negara kepulauan terbesar di dunia, dengan demikian sangat wajar apabila mempunyai banyak suku, agama, ras, dan antar golongan. Keragaman tersebut hidup saling menghormati dan menghargai dalam semangat Bhinneka Tunggal Ika .
+Indonesia merupakan negara kepulauan terbesar di dunia, dengan demikian sangat wajar apabila mempunyai banyak suku, agama, ras, dan antar golongan. Keragaman tersebut hidup saling menghormati dan menghargai dalam semangat Bhinneka Tunggal Ika.
 Kata bhinnêka ꦨꦶꦤ꧀ꦤꦺꦏ berasal dari dua kata yang mengalami sandhi, yaitu bhinna ꦨꦶꦤ꧀ꦤ 'terpisah, berbeda' dan ika ꦆꦏ 'itu'. Kata tunggal ꦠꦸꦔ꧀ꦒꦭ꧀ berarti 'satu'. Secara harfiah, Bhinneka Tunggal Ika ꧋ꦨꦶꦤ꧀ꦤꦺꦏꦠꦸꦔ꧀ꦒꦭꦶꦏ꧉ secara eksplisit dapat diartikan "Berbeda itu tetap satu", yang bermakna meskipun dalam aneka keberanekaragaman — pada hakikatnya bangsa Indonesia tetap merupakan satu kesatuan utuh nan kokoh. Semboyan ini digunakan untuk menggambarkan persatuan dan kesatuan Bangsa dan Negara Kesatuan Republik Indonesia yang terdiri atas beraneka ragam adat, istiadat dan budaya, serta bahasa daerah, ras, suku bangsa, agama dan serta kepercayaan.
 Kalimat ini merupakan kutipan dari sebuah kakawin Jawa Kuno yaitu kakawin Sutasoma, karangan Mpu Tantular sekitar abad ke-14, di bawah pemerintahan Raja Rājasanagara, yang juga dikenal sebagai Hayam Wuruk Maharaja ke-4 Majapahit yang memerintah tahun 1350–1389, Kakawin ini istimewa karena mengajarkan toleransi antara umat Hindu Siwa dengan umat Buddha.
 ## Tujuan

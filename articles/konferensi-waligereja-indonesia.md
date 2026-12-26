@@ -1,11 +1,11 @@
 ---
 title: Konferensi Waligereja Indonesia
 category: Konferensi waligereja
-summary: Konferensi Waligereja Indonesia ( KWI ), sebelumnya bernama Majelis Agung Waligereja Indonesia ( MAWI ), adalah suatu konferensi waligereja yang menghimpun uskup-uskup Gereja Katolik seluruh Indonesia.
-tags: konferensi waligereja, lembaga katolik di indonesia, lembaga swadaya masyarakat, konferensi, waligereja
+summary: Konferensi Waligereja Indonesia (KWI), sebelumnya bernama Majelis Agung Waligereja Indonesia (MAWI), adalah suatu konferensi waligereja yang menghimpun uskup-uskup Gereja Katolik seluruh Indonesia.
+tags: lembaga katolik di indonesia, lembaga swadaya masyarakat, konferensi, waligereja
 ---
 
-Konferensi Waligereja Indonesia ( KWI ), sebelumnya bernama Majelis Agung Waligereja Indonesia ( MAWI ), adalah suatu konferensi waligereja yang menghimpun uskup-uskup Gereja Katolik seluruh Indonesia. Sebagai suatu lembaga keagamaan, KWI menggalang persatuan dan kerja sama dari Hierarki Gereja Katolik Indonesia dalam tugas pastoral mereka untuk memimpin dan melayani umat Katolik Indonesia.
+Konferensi Waligereja Indonesia (KWI), sebelumnya bernama Majelis Agung Waligereja Indonesia (MAWI), adalah suatu konferensi waligereja yang menghimpun uskup-uskup Gereja Katolik seluruh Indonesia. Sebagai suatu lembaga keagamaan, KWI menggalang persatuan dan kerja sama dari Hierarki Gereja Katolik Indonesia dalam tugas pastoral mereka untuk memimpin dan melayani umat Katolik Indonesia.
 KWI bekerja secara fungsional melalui komisi-komisi yang diketuai oleh uskup dan dapat beranggotakan imam-imam dan umat awam.
 ## Tujuan
 Konferensi Waligereja Indonesia bertujuan memadukan kebijakan-kebijakan dalam pelaksanaan bersama-sama sejumlah tugas pastoral untuk kaum beriman Kristiani, untuk mewujudkan peran serta Gereja dalam meningkatkan kesejahteraan manusia terutama lewat bentuk-bentuk dan cara-cara kerasulan yang disesuaikan dengan keadaan, waktu, dan tempat, menurut norma hukum, agar sedapat mungkin berjalan seirama dan berkesinambungan di seluruh Indonesia.

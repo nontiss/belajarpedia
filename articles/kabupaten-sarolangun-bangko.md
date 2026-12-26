@@ -2,12 +2,12 @@
 title: Kabupaten Sarolangun Bangko
 category: Bekas kabupaten di Indonesia
 summary: Kabupaten Sarolangun Bangko atau disebut juga Kabupaten Sarko adalah sebuah bekas kabupaten yang pernah didirikan dalam wilayah Provinsi Jambi, Indonesia.
-tags: bekas kabupaten di indonesia, bekas kabupaten di jambi, kabupaten, sarolangun, bangko
+tags: bekas kabupaten di jambi, kabupaten, sarolangun, bangko
 ---
 
 Kabupaten Sarolangun Bangko atau disebut juga Kabupaten Sarko adalah sebuah bekas kabupaten yang pernah didirikan dalam wilayah Provinsi Jambi, Indonesia. Pembentukan Kabupaten Sarolangun Bangko pada tahun 1965 dari hasil pemekaran wilayah Daerah Tingkat II Merangin. Pada tahun 1999, wilayah Kabupaten Sarolangun Bangko di mekarkan menjadi Kabupaten Sarolangun dan Kabupaten Merangin.
 ## Pembentukan
-Kabupaten Sarolangun Bangko dibentuk sebagai daerah tingkat II dalam wilayah Provinsi Jambi. Pembentukannya diatur dalam Undang-Undang Republik Indonesia Nomor 7 Tahun 1965. Wilayah Kabupaten Sarolangun Bangko diperoleh dari pemekaran Daerah Tingkat II Merangin. Luas wilayahnya adalah 13.863 km 2 . Ibu kota Kabupaten Sarolangun Bangko ditetapkan di Kecamatan Bangko.
+Kabupaten Sarolangun Bangko dibentuk sebagai daerah tingkat II dalam wilayah Provinsi Jambi. Pembentukannya diatur dalam Undang-Undang Republik Indonesia Nomor 7 Tahun 1965. Wilayah Kabupaten Sarolangun Bangko diperoleh dari pemekaran Daerah Tingkat II Merangin. Luas wilayahnya adalah 13.863 km 2. Ibu kota Kabupaten Sarolangun Bangko ditetapkan di Kecamatan Bangko.
 ## Geografi
 Wilayah Kabupaten Sarolangun Bangko terletak di barat Provinsi Jambi. Sebagian besar wilayah Kabupaten Sarolangun Bangko merupakan dataran rendah yang kering. Sedangkan sebagian wilayah lainnya di Kabupaten Sarolangun Bangko terdiri dari dataran tinggi dan pegunungan. Wilayah pegunungan terletak di bagian selatan Kabupaten Sarolangun Bangko. Kabupaten Sarolangun Bangko dilalui oleh sungai Merangin dan sungai Tembesi.
 ## Wilayah administratif

@@ -2,7 +2,7 @@
 title: Geologi rekayasa
 category: Geologi
 summary: Geologi rekayasa atau geologi teknik adalah salah satu cabang geologi yang berkaitan dengan geologi terapan. Pekerjaan yang berkaitan dengan pemetaan geologi teknik dilakukan dengan mekanisme pengindraan jauh.
-tags: geologi, rekayasa
+tags: rekayasa
 ---
 
 Geologi rekayasa atau geologi teknik adalah salah satu cabang geologi yang berkaitan dengan geologi terapan. Pekerjaan yang berkaitan dengan pemetaan geologi teknik dilakukan dengan mekanisme pengindraan jauh. Penerapan geologi teknik ialah pada pekerjaan konstruksi teknik yang berkaitan dengan pengembangan wilayah, permukiman, sarana dan prasarana umum, serta penanggulangan bencana. Pelaporan hasil penyelidikan pada geologi teknik terbagi menjadi dua yaitu pelaporan geoteknikal dan pelaporan geoteknikal faktual.

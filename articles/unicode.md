@@ -2,10 +2,10 @@
 title: Unicode
 category: Unicode
 summary: Unicode adalah suatu standar teknis yang dirancang untuk mengizinkan teks dan simbol dari semua sistem tulisan di dunia untuk ditampilkan dan dimanipulasi secara konsisten oleh komputer.
-tags: unicode, pengkodean karakter, tipografi
+tags: pengkodean karakter, tipografi
 ---
 
-Unicode adalah suatu standar teknis yang dirancang untuk mengizinkan teks dan simbol dari semua sistem tulisan di dunia untuk ditampilkan dan dimanipulasi secara konsisten oleh komputer. Dikembangkan secara tandem dengan standar Universal Character Set dan dipublikasikan dalam bentuk buku The Unicode Standard . Unicode mengandung suatu kumpulan karakter, suatu metodologi pengkodean dan kumpulan standar penyandian karakter, suatu kumpulan bagan kode untuk referensi visual, deskripsi sifat karakter seperti huruf besar dan huruf kecil, suatu kumpulan data referensi berkas komputer, serta aturan normalisasi, dekomposisi, pembandingan ( collation ), serta penggambaran ( rendering ).
+Unicode adalah suatu standar teknis yang dirancang untuk mengizinkan teks dan simbol dari semua sistem tulisan di dunia untuk ditampilkan dan dimanipulasi secara konsisten oleh komputer. Dikembangkan secara tandem dengan standar Universal Character Set dan dipublikasikan dalam bentuk buku The Unicode Standard. Unicode mengandung suatu kumpulan karakter, suatu metodologi pengkodean dan kumpulan standar penyandian karakter, suatu kumpulan bagan kode untuk referensi visual, deskripsi sifat karakter seperti huruf besar dan huruf kecil, suatu kumpulan data referensi berkas komputer, serta aturan normalisasi, dekomposisi, pembandingan (collation), serta penggambaran (rendering).
 Unicode Consortium, suatu organisasi nirlaba yang mengoordinasikan pengembangan Unicode memiliki tujuan ambisius untuk dapat, pada akhirnya, menggantikan skema pengkodean karakter yang ada dengan Unicode dan skema Unicode Transformation Format (UTF) nya, karena banyak skema yang ada sekarang memiliki keterbatasan ukuran dan lingkup dan takserasi dengan lingkungan multibahasa. Kesuksesan Unicode menyatukan set karakter telah membawa pada penggunaannya yang luas dan pradominan dalam internasionalisasi dan lokalisasi perangkat lunak komputer. Standar ini telah diterapkan pada teknologi-teknologi terkini, termasuk XML, bahasa pemrograman Java, dan sistem operasi modern.
 ## Aksara Nusantara dalam Unicode
 Aksara-aksara Nusantara yang telah memiliki register Unicode adalah:
@@ -122,10 +122,10 @@ Aksara-aksara Nusantara dalam proses pengesahan untuk memiliki register Unicode 
 ## Unicode dan huruf komputer
 Fon (huruf komputer) bebas maupun berbayar yang berdasarkan Unicode telah tersedia bebas, sejak fon TrueType dan OpenType mendukung Unicode. Informasi setiap bentuk huruf disimpan dengan menggunakan substitusi karakter universal.
 ## Pustaka
-- The Complete Manual of Typography , James Felici, Adobe Press; 1st edition, 2002
-- Unicode Demystified: A Practical Programmer's Guide to the Encoding Standard , Richard Gillam, Addison-Wesley Professional; 1st edition, 2002
-- Unicode Explained , Jukka K. Korpela, O'Reilly; 1st edition, 2006
-- The Unicode Standard, Version 5.0, Fifth Edition , The Unicode Consortium, Addison-Wesley Professional, Oct. 27, 2006. ISBN 0-321-48091-0
-- The Unicode Standard, Version 4.0 , The Unicode Consortium, Addison-Wesley Professional, Aug. 27, 2003. ISBN 0-321-18578-1
+- The Complete Manual of Typography, James Felici, Adobe Press; 1st edition, 2002
+- Unicode Demystified: A Practical Programmer's Guide to the Encoding Standard, Richard Gillam, Addison-Wesley Professional; 1st edition, 2002
+- Unicode Explained, Jukka K. Korpela, O'Reilly; 1st edition, 2006
+- The Unicode Standard, Version 5.0, Fifth Edition, The Unicode Consortium, Addison-Wesley Professional, Oct. 27, 2006. ISBN 0-321-48091-0
+- The Unicode Standard, Version 4.0, The Unicode Consortium, Addison-Wesley Professional, Aug. 27, 2003. ISBN 0-321-18578-1
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Unicode

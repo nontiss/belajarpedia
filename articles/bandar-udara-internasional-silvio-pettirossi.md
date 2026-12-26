@@ -2,7 +2,7 @@
 title: Bandar Udara Internasional Silvio Pettirossi
 category: Bandar udara di Paraguay
 summary: Bandar Udara Internasional Silvio Pettirossi adalah gerbang udara nasional dan internasional utama di Paraguay, berlokasi di Luque, wilayah pinggiran dari ibu kota Asunción.
-tags: bandar udara di paraguay, bandar, udara, internasional
+tags: bandar, udara, internasional
 ---
 
 Bandar Udara Internasional Silvio Pettirossi adalah gerbang udara nasional dan internasional utama di Paraguay, berlokasi di Luque, wilayah pinggiran dari ibu kota Asunción. Bandara ini diberi nama sesuai penerbang Paraguay Silvio Pettirossi dan sebelumnya dikenal sebagai Bandar Udara Internasional Presidente Stroessner, sesuai dengan nama mantan kepala negara Paraguay, Alfredo Stroessner.

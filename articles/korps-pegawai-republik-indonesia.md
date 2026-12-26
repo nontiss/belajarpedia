@@ -1,11 +1,11 @@
 ---
 title: Korps Pegawai Republik Indonesia
 category: Kepamongprajaan di Indonesia
-summary: Korps Pegawai Republik Indonesia (disingkat KORPRI ) adalah organisasi di Indonesia yang anggotanya terdiri dari Aparatur Sipil Negara (ASN). Meski demikian, KORPRI sering kali dikaitkan dengan Pegawai Negeri Sipil (PNS).
-tags: kepamongprajaan di indonesia, organisasi di indonesia, pendirian tahun 1971 di indonesia, korps, pegawai
+summary: Korps Pegawai Republik Indonesia (disingkat KORPRI) adalah organisasi di Indonesia yang anggotanya terdiri dari Aparatur Sipil Negara (ASN). Meski demikian, KORPRI sering kali dikaitkan dengan Pegawai Negeri Sipil (PNS).
+tags: organisasi di indonesia, pendirian tahun 1971 di indonesia, korps, pegawai
 ---
 
-Korps Pegawai Republik Indonesia (disingkat KORPRI ) adalah organisasi di Indonesia yang anggotanya terdiri dari Aparatur Sipil Negara (ASN). Meski demikian, KORPRI sering kali dikaitkan dengan Pegawai Negeri Sipil (PNS). Kedudukan dan kegiatan KORPRI tak terlepas dari kedinasan.
+Korps Pegawai Republik Indonesia (disingkat KORPRI) adalah organisasi di Indonesia yang anggotanya terdiri dari Aparatur Sipil Negara (ASN). Meski demikian, KORPRI sering kali dikaitkan dengan Pegawai Negeri Sipil (PNS). Kedudukan dan kegiatan KORPRI tak terlepas dari kedinasan.
 Cikal bakal KORPRI diatur dalam Peraturan Menteri Dalam Negeri Nomor 12 tahun 1969, kemudian Peraturan Pemerintah (PP) Nomor 6 Tahun 1970. KORPRI yang didirikan pada tanggal 29 November 1971 berdasarkan Keputusan Presiden Nomor 82 Tahun 1971, yang merupakan wadah untuk menghimpun seluruh Pegawai Republik Indonesia. Logo Korps Pegawai Republik Indonesia diciptakan oleh seniman pelukis Aming Prayitno.
 Perangkat desa tidak menjadi anggota karena telah memiliki organisasi profesi tersendiri bernama Persatuan Perangkat Desa Indonesia (PPDI).
 ## Sejarah

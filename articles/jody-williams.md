@@ -18,7 +18,7 @@ Pernyataan tersebut menunjukkan cara Williams memandang perjalanan aktivismenya.
 - “I love being an activist, but I get burned out like everybody.”
 Terjemahan: “Saya mencintai menjadi seorang aktivis, tetapi saya juga mengalami kelelahan seperti orang lain.”
 Williams mengakui bahwa aktivisme memiliki beban emosional dan fisik. Pernyataan tersebut memperlihatkan sisi personal dari kehidupannya sebagai aktivis yang sering kali tidak terlihat di balik keberhasilan kampanye.
-- “The model we created ... has given ordinary people around the world that they can make a difference.”
+- “The model we created... has given ordinary people around the world that they can make a difference.”
 Terjemahan: “Model yang kami ciptakan telah memberi orang-orang biasa di seluruh dunia keyakinan bahwa mereka dapat membuat perubahan.”
 Menurut Williams, salah satu hasil terpenting dari kampanye pelarangan ranjau adalah munculnya keyakinan bahwa masyarakat biasa dapat memengaruhi kebijakan internasional apabila mereka bekerja secara terorganisasi.
 Pengalaman Williams dalam kampanye pelarangan ranjau kemudian menjadi dasar bagi keterlibatannya dalam isu-isu lain. Ia ikut mendirikan Nobel Women’s Initiative bersama perempuan penerima Nobel Perdamaian lainnya dan terlibat dalam kampanye melawan kekerasan seksual dalam konflik. Ia juga aktif mendorong regulasi terhadap senjata otonom yang mampu menentukan target dan melakukan serangan tanpa keputusan manusia secara langsung.

@@ -1,11 +1,11 @@
 ---
 title: Diosdado Macapagal
 category: Anti komunis
-summary: Diosdado Pangan Macapagal ( ) adalah politikus Filipina. Ia menjabat sebagai Presiden Filipina ke-9 dan presiden kelima dari republik ketiga. Ia terpilih pada tahun 1961 untuk menggantikan Presiden Carlos P. Garcia.
-tags: anti komunis, politikus filipina, kandidat presiden filipina, diosdado, macapagal
+summary: Diosdado Pangan Macapagal adalah politikus Filipina. Ia menjabat sebagai Presiden Filipina ke-9 dan presiden kelima dari republik ketiga. Ia terpilih pada tahun 1961 untuk menggantikan Presiden Carlos P. Garcia.
+tags: politikus filipina, kandidat presiden filipina, diosdado, macapagal
 ---
 
-Diosdado Pangan Macapagal ( ) adalah politikus Filipina. Ia menjabat sebagai Presiden Filipina ke-9 dan presiden kelima dari republik ketiga. Ia terpilih pada tahun 1961 untuk menggantikan Presiden Carlos P. Garcia. Jabatannya berakhir pada 1965 ketika ia dikalahkan oleh Presiden Ferdinand Marcos. Ia dijuluki "Orang Jujur" (The Incorruptable) . Presiden Gloria Macapagal-Arroyo yang menjabat sebagai Presiden Filipina sejak tahun 2001 adalah anak perempuan dari istri keduanya.
+Diosdado Pangan Macapagal adalah politikus Filipina. Ia menjabat sebagai Presiden Filipina ke-9 dan presiden kelima dari republik ketiga. Ia terpilih pada tahun 1961 untuk menggantikan Presiden Carlos P. Garcia. Jabatannya berakhir pada 1965 ketika ia dikalahkan oleh Presiden Ferdinand Marcos. Ia dijuluki "Orang Jujur" (The Incorruptable). Presiden Gloria Macapagal-Arroyo yang menjabat sebagai Presiden Filipina sejak tahun 2001 adalah anak perempuan dari istri keduanya.
 ## Awal hidup dan karier
 Macapagal lahir di Lubao, Pampanga dari sebuah keluarga miskin, Urbano Macapagal dan Romana Pangan. Ia lulus terbaik dari SD Lubao dan lulus kedua terbaik dari SMA Pampanga. Meskipun keluarganya miskin, berkat bantuan Menteri Dalam Negeri saat itu Honorario Ventura, ia belajar ilmu hukum di Universitas Santo Tomas. Ia berhasil meraih gelar Doktor dalam Hukum Sipil dan Ph.D. dalam ilmu ekonomi di universitas yang sama.
 Ia mendapat gelar hukumnya pada 1936. Ia kemudian bekerja sebagai pengacara untuk sebuah perusahaan Amerika di Manila dan menjadi asisten hukum Presiden Manuel L. Quezon. Pada masa pendudukan Jepang selama Perang DuniaII, Macapagal membantu satuan-satuan anti Jepang dan menjadi penghubung intelijen dengan gerilyawan AS. Pada saat itulah istri pertamanya meninggal dunia karena kekurangan gizi. Ia kemudian menikah dengan Evangelina Macaraeg, ibu dari Presiden Gloria Macapagal-Arroyo.
@@ -18,7 +18,7 @@ Pada 1965, ia dikalahkan dalam pemilu presiden oleh Ferdinand Marcos yang menang
 ## Pasca-jabatan sebagai Presiden
 Pada 1971, Macapagal terpilih sebagai presiden konvensi konstitusional yang merancang apa yang kelak menjadi Konstitusi 1973.
 Pada 1979 Macapagal membentuk Uni Nasional untuk Pembebasan untuk menentang rezim Marcos.
-Setelah pensiun, Macapagal banyak membaca dan menulis. Ia menulis sejumlah buku, dan menulis sebuah kolom mingguan untuk surat kabar Manila Bulletin .
+Setelah pensiun, Macapagal banyak membaca dan menulis. Ia menulis sejumlah buku, dan menulis sebuah kolom mingguan untuk surat kabar Manila Bulletin.
 Diosdado Macapagal meninggal dunia karena gagal jantung, radang paru-paru dan komplikasi ginjal di Makati Medical Center pada 21 April 1997. Ia dikebumikan di Libingan ng mga Bayani.
 ## Lihat juga
 - Sejarah Filipina (1946-1965)

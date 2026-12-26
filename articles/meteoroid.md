@@ -2,7 +2,7 @@
 title: Meteoroid
 category: Meteoroid
 summary: Meteoroid adalah benda-benda kecil di tata surya yang ukurannya lebih kecil daripada asteroid, tetapi lebih besar daripada sebuah molekul.
-tags: meteoroid
+tags:
 ---
 
 Meteoroid adalah benda-benda kecil di tata surya yang ukurannya lebih kecil daripada asteroid, tetapi lebih besar daripada sebuah molekul. Pada sidang umum 9 pada 1961, Persatuan Astronomi Internasional mendefinisikan meteoroid sebagai berikut:

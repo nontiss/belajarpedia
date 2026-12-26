@@ -1,11 +1,11 @@
 ---
 title: Muawiyah bin Yazid
 category: Khalifah Umayyah
-summary: Muawiyah bin Yazid ( ; 661–684 M) atau Muawiyah II adalah Khalifah Umayyah ketiga dalam pemerintahan Kekhalifahan Umayyah. Ia menjadi khalifah menggantikan ayahya yaitu Yazid bin Muawiyah.
-tags: khalifah umayyah, muawiyah, yazid
+summary: Muawiyah bin Yazid (661–684 M) atau Muawiyah II adalah Khalifah Umayyah ketiga dalam pemerintahan Kekhalifahan Umayyah. Ia menjadi khalifah menggantikan ayahya yaitu Yazid bin Muawiyah.
+tags: muawiyah, yazid
 ---
 
-Muawiyah bin Yazid ( ; 661–684 M) atau Muawiyah II adalah Khalifah Umayyah ketiga dalam pemerintahan Kekhalifahan Umayyah. Ia menjadi khalifah menggantikan ayahya yaitu Yazid bin Muawiyah. Muawiyah bin Yazid hanya menjabat sebagai khalifah selama tiga bulan sebelum pengunduran diri dan kematiannya akibat stres menghadapi kondisi Perang Saudara Islam yang disebabkan oleh perlawanan yang dipimpin oleh Abdullah bin Zubair di Hijaz. Muawiyah bin Yazid menjadi Khalifah Umayyah terakhir dari cabang Sufyani karena jabatan khalifah seterusnya dilanjutkan oleh Marwan bin al-Hakam dan keluarganya yang berasal dari cabang Marwani.
+Muawiyah bin Yazid (661–684 M) atau Muawiyah II adalah Khalifah Umayyah ketiga dalam pemerintahan Kekhalifahan Umayyah. Ia menjadi khalifah menggantikan ayahya yaitu Yazid bin Muawiyah. Muawiyah bin Yazid hanya menjabat sebagai khalifah selama tiga bulan sebelum pengunduran diri dan kematiannya akibat stres menghadapi kondisi Perang Saudara Islam yang disebabkan oleh perlawanan yang dipimpin oleh Abdullah bin Zubair di Hijaz. Muawiyah bin Yazid menjadi Khalifah Umayyah terakhir dari cabang Sufyani karena jabatan khalifah seterusnya dilanjutkan oleh Marwan bin al-Hakam dan keluarganya yang berasal dari cabang Marwani.
 ## Nasab dan keluarga
 Nama lengkap dari Muawiyah bin Yazid ialah Muawiyah bin Yazid bin Muawiyah bin Abu Sufyan. Muawiyah bin Yazid dilahirkan pada hari Ahad tanggal 21 Zulkaidah 40 H atau tanggal 28 Maret 661 M. Ia merupakan putra dari Yazid bin Muawiyah dan ibunya merupakan wanita yang berasal dari suku Quraisy. Yazid bin Muawiyah selaku ayah dari Muawiyah bin Yazid merupakan penguasa kedua Dinasti Umayyah yang kekuasaannya berpusat di Damaskus, Suriah. Sementara itu, ibu Muawiyah bin Yazid berasal dari Bani Kalb, yakni putri dari putri Abu Hasyim bin Utbah bin Rabi'ah. Ibu Muawiyah bin Yazid sering dikelirukan dengan Fakhitah binti Hasyim yang merupakan istri dari Yazid bin Abu Sufyan dari Bani Kalb.
 Nama kakek dari Muawiyah bin Yazid ialah Mu'awiyah bin Abu Sufyan. Kakeknya merupakan khalifah yang berkuasa di Kekhalifahan Umayyah sebagai khalifah pertama pada tahun 661–680 M. Sementara itu, neneknya bernama Maysun binti Bahdal. Neneknya merupakan seorang penganut Kristen Ortodoks di Suriah yang berasal dari Bani Kalb.

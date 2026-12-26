@@ -2,7 +2,7 @@
 title: Politics of Burundi
 category: Politics of Burundi
 summary: The politics of Burundi take place in a framework of a transitional presidential representative democratic republic, whereby the president of Burundi is both head of state and head of government, and of a multi-party system.
-tags: politics of burundi, politics, burundi
+tags: politics, burundi
 ---
 
 The politics of Burundi take place in a framework of a transitional presidential representative democratic republic, whereby the president of Burundi is both head of state and head of government, and of a multi-party system. Executive power is exercised by the government. Legislative power is vested in both the government and the two chambers of parliament, the Senate and the National Assembly.
@@ -15,11 +15,11 @@ Elections took place in 2020; despite concerns that these elections would be sev
 ## Executive branch
 The president is popularly elected by a two-round system. They nominate a vice-president and a prime minister, who form together with the Council of Ministers the executive branch.
 ## Legislative branch
-The National Assembly ( Assemblée nationale ) has 118 members, elected for a five-year term by proportional representation with a 2% barrier. The Senate ( Sénat ) has 49 members, elected for a five-year term by electoral colleges of communal councilors. Extra seats in both chambers can be added to ensure that ethnic and gender quotas are met. Burundi has a multi-party system, with two or three strong parties and a third party that is electorally successful. Parties are usually based on ethnic background.
+The National Assembly (Assemblée nationale) has 118 members, elected for a five-year term by proportional representation with a 2% barrier. The Senate (Sénat) has 49 members, elected for a five-year term by electoral colleges of communal councilors. Extra seats in both chambers can be added to ensure that ethnic and gender quotas are met. Burundi has a multi-party system, with two or three strong parties and a third party that is electorally successful. Parties are usually based on ethnic background.
 ## Political parties and elections
 ## Administrative divisions
 Until 2025, Burundi had 18 provinces: Bubanza, Bujumbura Mairie, Bujumbura Rural, Bururi, Cankuzo, Cibitoke, Gitega, Karuzi, Kayanza, Kirundo, Makamba, Muramvya, Muyinga, Mwaro, Ngozi, Rutana, Rumonge and Ruyigi.
-Under the new administrative divisions that began in 2025, these provinces were combined into 5 new provinces : Buhumuza, Bujumbura, Burunga, Butanyerera and Gitega.
+Under the new administrative divisions that began in 2025, these provinces were combined into 5 new provinces: Buhumuza, Bujumbura, Burunga, Butanyerera and Gitega.
 ## International relations
 Burundi is member of the AfDB, EAC, CEEAC, CEPGL, COMESA, ECA, FAO, G-77, IBRD, ICAO, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, Intelsat (nonsignatory user), Interpol, IOC, ITU, NAM, OAU, OPCW, PMAESA, UN, UNCTAD, UNESCO, UNIDO, UPU,WBG, WHO, WIPO, WMO, WToO, and WTrO.
 

@@ -1,13 +1,13 @@
 ---
 title: Antoine Lavoisier
 category: Tokoh dari Paris
-summary: Antoine-Laurent de Lavoisier ( ) adalah orang yang memberikan nama kepada oksigen pada tahun 1774. Perkataan oksigen terdiri dari dua kata Yunani, oxus (asam) dan gennan (menghasilkan).
-tags: tokoh dari paris, kimiawan prancis, tokoh yang dihukum mati, antoine, lavoisier
+summary: Antoine-Laurent de Lavoisier adalah orang yang memberikan nama kepada oksigen pada tahun 1774. Perkataan oksigen terdiri dari dua kata Yunani, oxus (asam) dan gennan (menghasilkan).
+tags: kimiawan prancis, tokoh yang dihukum mati, antoine, lavoisier
 ---
 
-Antoine-Laurent de Lavoisier ( ) adalah orang yang memberikan nama kepada oksigen pada tahun 1774. Perkataan oksigen terdiri dari dua kata Yunani, oxus (asam) dan gennan (menghasilkan).
+Antoine-Laurent de Lavoisier adalah orang yang memberikan nama kepada oksigen pada tahun 1774. Perkataan oksigen terdiri dari dua kata Yunani, oxus (asam) dan gennan (menghasilkan).
 ## Kehidupan
-Lavoisier justru belajar hukum pada saat remajanya. Meski dia dapat gelar sarjana hukum dan diangkat dalam lingkungan ahli hukum, tetapi tak sekali pun dia pernah mempraktikkan ilmunya. Dia juga berkecimpung dalam dunia perkantoran administrasi Prancis dan pelayanan urusan masyarakat. Namun, yang dia utamakan giat di dalam Akademi Ilmiah Kerajaan Prancis. Dia juga anggota Ferme Générale , suatu organisasi yang berkecimpung dalam dunia urusan pajak. Akibatnya, sesudah Revolusi Prancis 1789, pemerintahan revolusioner teramat mencurigainya.
+Lavoisier justru belajar hukum pada saat remajanya. Meski dia dapat gelar sarjana hukum dan diangkat dalam lingkungan ahli hukum, tetapi tak sekali pun dia pernah mempraktikkan ilmunya. Dia juga berkecimpung dalam dunia perkantoran administrasi Prancis dan pelayanan urusan masyarakat. Namun, yang dia utamakan giat di dalam Akademi Ilmiah Kerajaan Prancis. Dia juga anggota Ferme Générale, suatu organisasi yang berkecimpung dalam dunia urusan pajak. Akibatnya, sesudah Revolusi Prancis 1789, pemerintahan revolusioner teramat mencurigainya.
 Akhirnya dia ditangkap, bersamaan dengan dua puluh tujuh anggota Ferme Generale. Pengadilan revolusi mungkin tidak terlampau teliti, tetapi proses pemeriksaan berjalan cepat. Pada suatu hari tanggal 8 Mei 1794 kedua puluh tujuh orang itu diadili, dinyatakan bersalah dan dipenggal kepalanya dengan guillotine.
 Pada saat pengadilan, ada permintaan agar kasus Lavoisier dipisahkan, seraya mengedepankan sejumlah pengabdian yang sudah dilakukannya untuk masyarakat dan ilmu pengetahuan. Hakim menolak permintaan dengan komentar ringkas: "Republik tak butuh orang-orang genius." Ahli matematika besar Joseph Louis Lagrange dengan ketus dan tepat membela temannya: "Memang diperlukan waktu sekejap untuk memenggal sebuah kepala, tetapi tak cukup waktu seratus tahun untuk menempatkan kepala macam itu pada posisinya semula."
 ## Penelitian

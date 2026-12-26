@@ -2,7 +2,7 @@
 title: Kabinet Djuanda
 category: Kabinet Indonesia
 summary: Kabinet Djuanda disebut juga Kabinet Karya adalah kabinet pemerintahan Indonesia pimpinan Presiden Soekarno. Kabinet ini diumumkan pada 8 April 1957 dan bertugas sejak 9 April 1957 hingga 6 Juli 1959.
-tags: kabinet indonesia, pendirian tahun 1957 di indonesia, pembubaran tahun 1959 di indonesia, kabinet, djuanda
+tags: pendirian tahun 1957 di indonesia, pembubaran tahun 1959 di indonesia, kabinet, djuanda
 ---
 
 Kabinet Djuanda disebut juga Kabinet Karya adalah kabinet pemerintahan Indonesia pimpinan Presiden Soekarno. Kabinet ini diumumkan pada 8 April 1957 dan bertugas sejak 9 April 1957 hingga 6 Juli 1959. Kabinet ini merupakan salah satu kabinet zakken.

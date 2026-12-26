@@ -1,11 +1,11 @@
 ---
 title: Claude Monet
 category: Tokoh dari Paris
-summary: Claude Monet dikenal juga dengan nama Oscar-Claude Monet atau Claude Oscar Monet ( ) adalah pelukis Prancis dengan aliran impresionisme. Lukisannya Impression, Sunrise adalah asal nama penamaan aliran impresionisme.
-tags: tokoh dari paris, pelukis prancis, claude, monet
+summary: Claude Monet dikenal juga dengan nama Oscar-Claude Monet atau Claude Oscar Monet adalah pelukis Prancis dengan aliran impresionisme. Lukisannya Impression, Sunrise adalah asal nama penamaan aliran impresionisme.
+tags: pelukis prancis, claude, monet
 ---
 
-Claude Monet dikenal juga dengan nama Oscar-Claude Monet atau Claude Oscar Monet ( ) adalah pelukis Prancis dengan aliran impresionisme. Lukisannya Impression, Sunrise adalah asal nama penamaan aliran impresionisme.
+Claude Monet dikenal juga dengan nama Oscar-Claude Monet atau Claude Oscar Monet adalah pelukis Prancis dengan aliran impresionisme. Lukisannya Impression, Sunrise adalah asal nama penamaan aliran impresionisme.
 ## Perjalanan hidup
 Monet lahir dari pasangan Claude Adolphe Monet dan Louise Justine Aubrée Monet di 45 Rue Laffitte. Keluarganya kemudian pindah ke Le Havre pada 1845 di Normandia saat ia baru berumur lima tahun. Nama baptisnya Oscar-Claude di Nortre-Dame-de-Lorette. Ayahnya sangat menginginkan ia meneruskan usaha keluarga.
 Awal April 1851 Monet memasuki sekolah Le Havre. Ia segera terkenal dengan karikatur-karikatur arangnya, yang sering dipajang dan dijual seharga 10 hingga 12 francs. Monet pertama kali mendapat pelajaran drawing dari Jean-Francois Ochard, sebelumnya murid dari Jacques-Louis David (1748 - 1825). Di pantai Normandia, ia bertemu Eugène Boudin, yang melihat pajangan karya-karya karikaturnya dan kemudian menjadi mentor and mengajarinya memakai cat minyak. Boudin juga mengajarkan Monet teknik en plein air (melukis luar ruangan).
@@ -19,7 +19,7 @@ Saat kembali ke Paris, sekitar 1872 - 1873 ia melukis Impression, Sunrise (Impre
 Pada 1870, Monet and Doncieux menikah dan pada 1873 pindah ke rumah di Argenteuil di dekat Sungai Seine. Mereka mendapat anak kedua, Michel, pada 17 Maret, 1878. Istri Monet kemudian meninggal akibat tuberculosis pada 1879.
 Alice Hoschedé membantu merawat kedua anak Monet. Mereka tinggal di Poissy. Pada April 1883 mereka pindah ke rumah di Giverny, Eure, di Haute-Normandie, yang kemudian ditatanya dengan halaman kebun yang besar dan berusaha dilukisnya kembali hingga akhir hayatnya. Monet and Hoschedé menikah pada 1892.
 Pada periode 1880-an dan 1890-an, karya Monet banyak berkutat pada eksperimen lukisan dengan berbagai variasi sudut pandang dan cahaya. Seri pertamanya adalah Katedral Rouen dari berbagai sudut pandang dalam waktu berbeda-beda sepanjang hari. Dua puluh sudut pandang ini kemudian dipamerkan di Durand-Ruel pada tahun 1895.
-Pada kurun waktu 1883 hingga 1908, Monet melakukan perjalanan ke Mediterania dan melukis banyak pemandangan darat dan laut seperti Bordighera . Bangunan penting juga menjadi subjek utama Monet di sana. Istrinya Alice meninggal pada 1911 dan anaknya Jean pada 1914.
+Pada kurun waktu 1883 hingga 1908, Monet melakukan perjalanan ke Mediterania dan melukis banyak pemandangan darat dan laut seperti Bordighera. Bangunan penting juga menjadi subjek utama Monet di sana. Istrinya Alice meninggal pada 1911 dan anaknya Jean pada 1914.
 Katarak menjangkitinya sehingga harus menjalani dua kali operasi pada1923. Lukisannya pun berubah menjadi mempunyai tonality merah, suatu hal yang wajar menjadi pemandangan sehari-hari bagi penderita katarak. Selain itu diduga ia juga kadang-kadang bisa mendeteksi pantulan sinar ultraviolet akibat perlakuan pembedahan katarak.
 Setelah operasi ia banyak menggarap ulang karya-karyanya terdahulu. Monet meninggal pada 5 Desember 1926 pada umur 86 dan dikuburkan di pemakaman gereja Giverny. Rumah dan tamannya yang sudah menjadi terkenal menjadi daya tarik utama bagi turis di Giverny. Di rumah ini juga banyak ditemukan karya-karya grafis Jepang.
 Pada 2004, London, Le Parlement, Effet de Brouillard (1904), terjual lebih dari US$20 juta.

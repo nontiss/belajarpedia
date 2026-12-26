@@ -1,11 +1,11 @@
 ---
 title: Hujan asam
 category: Cuaca
-summary: Hujan asam merupakan hujan dengan nilai pH di bawah 5,6. Hujan secara alami bersifat asam (pH di bawah 6) karena karbondioksida (CO 2 ) di udara terlarut dengan air hujan sehingga terbentuk asam lemah.
-tags: cuaca, hujan, asam
+summary: Hujan asam merupakan hujan dengan nilai pH di bawah 5,6. Hujan secara alami bersifat asam (pH di bawah 6) karena karbondioksida (CO 2) di udara terlarut dengan air hujan sehingga terbentuk asam lemah.
+tags: hujan, asam
 ---
 
-Hujan asam merupakan hujan dengan nilai pH di bawah 5,6. Hujan secara alami bersifat asam (pH di bawah 6) karena karbondioksida (CO 2 ) di udara terlarut dengan air hujan sehingga terbentuk asam lemah. Jenis asam dalam hujan ini sangat bermanfaat karena membantu melarutkan mineral dalam tanah yang dibutuhkan oleh tumbuhan dan binatang.
+Hujan asam merupakan hujan dengan nilai pH di bawah 5,6. Hujan secara alami bersifat asam (pH di bawah 6) karena karbondioksida (CO 2) di udara terlarut dengan air hujan sehingga terbentuk asam lemah. Jenis asam dalam hujan ini sangat bermanfaat karena membantu melarutkan mineral dalam tanah yang dibutuhkan oleh tumbuhan dan binatang.
 Hujan asam disebabkan oleh belerang (sulfur) yang merupakan pengotor dalam bahan bakar fosil serta nitrogen di udara yang bereaksi dengan oksigen membentuk sulfur dioksida dan nitrogen oksida. Zat-zat ini berdifusi ke atmosfer dan bereaksi dengan air untuk membentuk asam sulfat dan asam nitrat yang mudah larut sehingga jatuh bersama air hujan. Air hujan yang asam tersebut akan meningkatkan kadar keasaman tanah dan air permukaan yang terbukti berbahaya bagi kehidupan ikan dan tanaman. Usaha untuk mengatasi hal ini saat ini sedang gencar dilaksanakan.
 ## Pembentukan hujan asam
 Secara sederhana, reaksi pembentukan hujan asam sebagai berikut:
@@ -20,7 +20,7 @@ Ion-ion beracun yang terlepas akibat hujan asam menjadi ancaman yang besar bagi 
 Hujan asam dilaporkan pertama kali di Manchester, Inggris, yang menjadi kota penting dalam Revolusi Industri. Pada tahun 1852, Robert Angus Smith menemukan hubungan antara hujan asam dengan polusi udara. Istilah hujan asam tersebut mulai digunakannya pada tahun 1872 untuk mendeskripsikan curah hujan yang turun di Inggris dan Jerman pada saat itu. Ia mengamati bahwa hujan asam dapat mengarah pada kehancuran alam.
 Walaupun hujan asam ditemukan pada tahun 1852, baru pada tahun 1970-an para ilmuwan mulai mengadakan banyak melakukan penelitian mengenai fenomena ini. Kesadaran masyarakat akan hujan asam di Amerika Serikat meningkat pada tahun 1990-an setelah di New York Times memuat laporan dari Hubbard Brook Experimental Forest di New Hampshire tentang banyaknya kerusakan lingkungan yang diakibatkan oleh hujan asam.
 ## Metode Pencegahan
-Di Amerika Serikat, banyak pembangkit tenaga listrik tenaga batu bara menggunakan Flue gas desulfurization (FGD) untuk menghilangkan gas yang mengandung belerang dari cerobong mereka. Sebagai contoh FGD adalah wet scrubber yang umum digunakan di Amerika Serikat dan negara-negara lainnya. Wet scrubber pada dasarnya adalah tower yang dilengkapi dengan kipas yang mengambil gas asap dari cerobong ke tower tersebut. Kapur atau batu kapur dalam bentuk bubur juga diinjeksikan ke dalam tower sehingga bercampur dengan gas cerobong serta bereaksi dengan sulfur dioksida yang ada, Kalsium karbonat dalam batu kapur menghasilkan kalsium sulfat ber pH netral yang secara fisik dapat dikeluarkan dari scrubber . Oleh karena itu, scrubber mengubah polusi menjadi sulfat industri.
-Di beberapa area, sulfat tersebut dijual ke pabrik kimia sebagai gipsum bila kadar kalsium sulfatnya tinggi. Di tempat lain, sulfat tersebut ditempatkan di land-fill .
+Di Amerika Serikat, banyak pembangkit tenaga listrik tenaga batu bara menggunakan Flue gas desulfurization (FGD) untuk menghilangkan gas yang mengandung belerang dari cerobong mereka. Sebagai contoh FGD adalah wet scrubber yang umum digunakan di Amerika Serikat dan negara-negara lainnya. Wet scrubber pada dasarnya adalah tower yang dilengkapi dengan kipas yang mengambil gas asap dari cerobong ke tower tersebut. Kapur atau batu kapur dalam bentuk bubur juga diinjeksikan ke dalam tower sehingga bercampur dengan gas cerobong serta bereaksi dengan sulfur dioksida yang ada, Kalsium karbonat dalam batu kapur menghasilkan kalsium sulfat ber pH netral yang secara fisik dapat dikeluarkan dari scrubber. Oleh karena itu, scrubber mengubah polusi menjadi sulfat industri.
+Di beberapa area, sulfat tersebut dijual ke pabrik kimia sebagai gipsum bila kadar kalsium sulfatnya tinggi. Di tempat lain, sulfat tersebut ditempatkan di land-fill.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Hujan_asam

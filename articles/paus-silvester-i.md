@@ -2,7 +2,7 @@
 title: Paus Silvester I
 category: Pemimpin agama Katolik
 summary: Paus Silvester I (314–335 M) adalah seorang uskup Roma yang menjabat sebagai Paus Gereja Katolik dari 31 Januari 314 hingga kematiannya pada 31 Desember 335.
-tags: pemimpin agama katolik, paus, silvester
+tags: paus, silvester
 ---
 
 Paus Silvester I (314–335 M) adalah seorang uskup Roma yang menjabat sebagai Paus Gereja Katolik dari 31 Januari 314 hingga kematiannya pada 31 Desember 335. Masa kepausannya menandai era penting dalam sejarah Kekristenan, khususnya karena berlangsung selama pemerintahan Kaisar Konstantinus Agung, kaisar yang memeluk agama Kristen dan menetapkan agama ini sebagai agama yang sah di Kekaisaran Romawi melalui Edik Milano (313). Silvester I dianggap sebagai pemimpin Gereja yang membawa stabilitas pada masa transisi ini, meskipun banyak tindakan penting Gereja pada waktu itu secara langsung diinisiasi oleh Kaisar Konstantinus.
@@ -14,12 +14,12 @@ Silvester diangkat menjadi Paus setelah wafatnya Paus Miltiades pada 10 Januari 
 Silvester sering diasosiasikan dengan Kaisar Konstantinus, meskipun tidak ada bukti kuat yang menunjukkan bahwa ia memainkan peran langsung dalam kebijakan-kebijakan kaisar. Tradisi Kristen menyebutkan bahwa Silvester membaptis Konstantinus, meskipun sebagian besar sejarawan modern meragukan klaim ini.
 Kaisar Konstantinus mendukung pembangunan gereja-gereja besar, seperti Basilika Santo Petrus di Vatikan dan Basilika Lateran. Silvester I turut mengawasi pembangunan gereja-gereja ini, menjadikannya simbol kekuatan baru Gereja Katolik.
 ## Peran dalam Konsili Nikea
-Meskipun Silvester I tidak hadir secara langsung dalam Konsili Nikea I pada tahun 325, ia mengirimkan dua utusan, Vitus dan Vincentius, untuk mewakili Gereja Roma. Konsili ini, yang diselenggarakan oleh Konstantinus, menetapkan doktrin Trinitas yang menolak ajaran Arianisme, sebuah ajaran yang menyangkal keilahian Yesus Kristus .
+Meskipun Silvester I tidak hadir secara langsung dalam Konsili Nikea I pada tahun 325, ia mengirimkan dua utusan, Vitus dan Vincentius, untuk mewakili Gereja Roma. Konsili ini, yang diselenggarakan oleh Konstantinus, menetapkan doktrin Trinitas yang menolak ajaran Arianisme, sebuah ajaran yang menyangkal keilahian Yesus Kristus.
 ## Karya dan Warisan
 Selama masa kepemimpinannya, Silvester I memimpin Gereja dalam periode konsolidasi setelah bertahun-tahun mengalami penganiayaan. Ia dikenal karena:
-- Mendukung pembangunan gereja-gereja besar , seperti Basilika Santo Petrus dan Santo Paulus di Roma.
-- Memperkuat liturgi Gereja , termasuk mengembangkan penggunaan nyanyian dalam ibadah.
-- Mengawasi implementasi Edik Milano , yang memberikan kebebasan beragama bagi umat Kristen.
+- Mendukung pembangunan gereja-gereja besar, seperti Basilika Santo Petrus dan Santo Paulus di Roma.
+- Memperkuat liturgi Gereja, termasuk mengembangkan penggunaan nyanyian dalam ibadah.
+- Mengawasi implementasi Edik Milano, yang memberikan kebebasan beragama bagi umat Kristen.
 ## Kanonisasi dan Penghormatan
 Silvester I dihormati sebagai santo dalam Gereja Katolik dan Ortodoks. Hari peringatannya jatuh pada tanggal 31 Desember, hari kematiannya. Ia dimakamkan di pemakaman Santo Priscilla di Roma, dan makamnya menjadi tempat ziarah umat Kristen.
 ## Legenda dan Tradisi

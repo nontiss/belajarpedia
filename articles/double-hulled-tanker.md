@@ -2,7 +2,7 @@
 title: Double-hulled tanker
 category: Tankers
 summary: A double-hulled tanker refers to an oil tanker which has a double hull. They reduce the likelihood of leaks occurring compared to single-hulled tankers, and their ability to prevent or reduce oil spills led to double hulls being standardize
-tags: tankers, oil tankers, ship types, double, hulled
+tags: oil tankers, ship types, double, hulled
 ---
 
 A double-hulled tanker refers to an oil tanker which has a double hull. They reduce the likelihood of leaks occurring compared to single-hulled tankers, and their ability to prevent or reduce oil spills led to double hulls being standardized for oil tankers and other types of ships including by the International Convention for the Prevention of Pollution from Ships or MARPOL Convention. After the Exxon Valdez oil spill disaster in Alaska in 1989, the US government required all new oil tankers built for use between US ports to be equipped with a full double hull.

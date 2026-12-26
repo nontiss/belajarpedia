@@ -2,7 +2,7 @@
 title: Apollinarism
 category: 4th century in Christianity
 summary: Apollinarism or Apollinarianism is a Christological position proposed by Apollinaris of Laodicea that argues that Jesus had a human body and sensitive soul, but not a human rational mind, the Divine Logos taking the place of the latter.
-tags: 4th century in christianity, heresy in ancient christianity, nature of jesus christ, apollinarism
+tags: heresy in ancient christianity, nature of jesus christ, apollinarism
 ---
 
 Apollinarism or Apollinarianism is a Christological position proposed by Apollinaris of Laodicea that argues that Jesus had a human body and sensitive soul, but not a human rational mind, the Divine Logos taking the place of the latter. It was deemed heretical by the First Council of Constantinople in 381 and virtually died out within the following decades.

@@ -7,7 +7,7 @@ tags: lojban, vocatives
 
 Since {ki'e} means approximately "Thank you," it might seem appropriate to respond by saying {fi'i}, seemingly corresponding to the English "You're welcome." However, {fi'i} means "welcome" in the sense of an invitation/acceptance only. In order to respond, {je'e} should be used.
 {coi co'o} means "Greetings in passing." English speakers generally just say "Hi."
-"ju'i" can be used as an attention-grabber such as the first word in each of the following utterances (if they started a conversation): "Attention, all shoppers", "So, I just got back from my date with Ryan", "Lo! Listen to the news which I bring". This is the function of the very first word of Beowulf . It can also return an audience's attention to the speaker/discussion, such as with some usages of "ahem", clearing the throat, or wrapping on a desk.
+"ju'i" can be used as an attention-grabber such as the first word in each of the following utterances (if they started a conversation): "Attention, all shoppers", "So, I just got back from my date with Ryan", "Lo! Listen to the news which I bring". This is the function of the very first word of Beowulf. It can also return an audience's attention to the speaker/discussion, such as with some usages of "ahem", clearing the throat, or wrapping on a desk.
 ## Exercises
 In Exercises 1-7, give the most suitable Lojban word(s) to say in each situation.
 01. The beginning of a conversation.
@@ -92,7 +92,7 @@ In Exercises 8-43, give the closest Lojban translation of the English sentences.
 35. coi. jesten.
 36. je'e
 37. ki'e. delen.
-38. fi'i. .asten.
+38. fi'i..asten.
 39. re'i. keven.
 40. je'e. djulias.
 41. doi xustyn. mi'a se nabmi

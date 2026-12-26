@@ -1,11 +1,11 @@
 ---
 title: David Nalbandian
 category: Kelahiran 1982
-summary: David Pablo Nalbandian ( ; lahir 1 Januari 1982) adalah mantan pemain tenis profesional Argentina.
-tags: kelahiran 1982, petenis argentina, david, nalbandian
+summary: David Pablo Nalbandian (lahir 1 Januari 1982) adalah mantan pemain tenis profesional Argentina.
+tags: petenis argentina, david, nalbandian
 ---
 
-David Pablo Nalbandian ( ; lahir 1 Januari 1982) adalah mantan pemain tenis profesional Argentina. Ia mencapai peringkat tertingginya di tunggal putra, yaitu peringkat 3 dunia, pada Maret 2006, selama kariernya yang membentang dari tahun 2000 hingga 2013. Nalbandian menjadi runner-up pada nomor tunggal di Kejuaraan Wimbledon 2002. Selama kariernya, ia memenangkan 11 gelar tunggal, termasuk Piala Master Tenis tahun 2005 dan dua turnamen Masters 1000. Nalbandian adalah satu-satunya pria Argentina dalam sejarah yang mencapai semifinal atau lebih baik di keempat turnamen utama dan mencapai final Wimbledon. Ia adalah anggota tim Piala Davis Argentina yang mencapai final Grup Dunia pada tahun 2006, 2008, dan 2011. Nalbandian bermain dengan tangan kanan dan pukulan backhand dua tangan, yang pada saat itu dianggap sebagai salah satu yang terbaik dalam tur. Nalbandian dianggap sebagai salah satu pemain terhebat yang tidak pernah memenangkan gelar Grand Slam. Sejak pensiun, Nalbandian telah menekuni olahraga balap reli dan telah berkompetisi di Reli Argentina.
+David Pablo Nalbandian (lahir 1 Januari 1982) adalah mantan pemain tenis profesional Argentina. Ia mencapai peringkat tertingginya di tunggal putra, yaitu peringkat 3 dunia, pada Maret 2006, selama kariernya yang membentang dari tahun 2000 hingga 2013. Nalbandian menjadi runner-up pada nomor tunggal di Kejuaraan Wimbledon 2002. Selama kariernya, ia memenangkan 11 gelar tunggal, termasuk Piala Master Tenis tahun 2005 dan dua turnamen Masters 1000. Nalbandian adalah satu-satunya pria Argentina dalam sejarah yang mencapai semifinal atau lebih baik di keempat turnamen utama dan mencapai final Wimbledon. Ia adalah anggota tim Piala Davis Argentina yang mencapai final Grup Dunia pada tahun 2006, 2008, dan 2011. Nalbandian bermain dengan tangan kanan dan pukulan backhand dua tangan, yang pada saat itu dianggap sebagai salah satu yang terbaik dalam tur. Nalbandian dianggap sebagai salah satu pemain terhebat yang tidak pernah memenangkan gelar Grand Slam. Sejak pensiun, Nalbandian telah menekuni olahraga balap reli dan telah berkompetisi di Reli Argentina.
 ## Latar belakang
 Berasal dari keturunan Armenia dan Italia, David Nalbandian lahir di kota kecil Unquillo di Provinsi Córdoba, Argentina. Ia menjadi pemain tenis profesional pada usia 18 tahun.
 ## Karier ATP

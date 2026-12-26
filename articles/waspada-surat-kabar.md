@@ -2,7 +2,7 @@
 title: Waspada (surat kabar)
 category: Surat kabar nasional Indonesia
 summary: Waspada adalah sebuah surat kabar harian umum nasional yang terbit di Medan, Sumatera Utara. Kantor pusatnya terletak di persimpangan Jalan Letnan Jenderal Suprapto/Jalan Brigadir Jenderal Katamso, Aur, Medan Maimun, Medan.
-tags: surat kabar nasional indonesia, surat kabar di sumatera utara, kota medan, waspada, surat
+tags: surat kabar di sumatera utara, kota medan, waspada, surat
 ---
 
 Waspada adalah sebuah surat kabar harian umum nasional yang terbit di Medan, Sumatera Utara. Kantor pusatnya terletak di persimpangan Jalan Letnan Jenderal Suprapto/Jalan Brigadir Jenderal Katamso, Aur, Medan Maimun, Medan. Surat kabar ini pertama kali terbit pada 11 Januari 1947.

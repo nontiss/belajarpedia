@@ -2,7 +2,7 @@
 title: Muatan listrik
 category: Listrik
 summary: Muatan listrik adalah muatan dasar yang dimiliki oleh partikel penyusun atom, kecuali neutron. Karakteristik muatan dasar hanya dimiliki oleh proton dan elektron.
-tags: listrik, fisika, elektromagnetisme, muatan
+tags: fisika, elektromagnetisme, muatan
 ---
 
 Muatan listrik adalah muatan dasar yang dimiliki oleh partikel penyusun atom, kecuali neutron. Karakteristik muatan dasar hanya dimiliki oleh proton dan elektron. Muatan listrik hanya dibedakan menjadi muatan positif dan muatan negatif, serta muatan netral yang tersusun dari gabungan muatan positif dan muatan negatif dalam jumlah yang sama. Selain itu, muatan hanya ditemui pada sistem tertutup yang tidak sama dengan massa dan tidak teramati secara empiris. Keadaan dasar dari muatan adalah selalu memiliki kuantisasi berupa kelipatan bilangan bulat dengan nilai 1,602 × 10 −19 C atau 4,77 ×10 −10 satuan elektrostatik. Interaksi antarmuatan listrik akan terjadi jika benda-benda yang bermuatan didekatkan satu sama lain. Gaya tolak-menolak terjadi pada benda-benda yang bermuatan sejenis,sedangkan gaya tarik-menarik akan terjadi pada benda-benda yang bermuatan tidak sejenis. Konsep mengenai muatan listrik dijadikan sebagai prinsip dasar untuk menjelaskan tentang fenomena listrik.

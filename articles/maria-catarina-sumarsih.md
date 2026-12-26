@@ -1,11 +1,11 @@
 ---
 title: Maria Catarina Sumarsih
 category: Pejuang HAM
-summary: Maria Catarina Sumarsih ( ) adalah ibu dari Benardinus Realino Norma Irawan (Wawan) mahasiswa Universitas Atma Jaya yang tewas saat Tragedi Semanggi I.
-tags: pejuang ham, aktivis indonesia, aktivis ham indonesia, maria, catarina
+summary: Maria Catarina Sumarsih adalah ibu dari Benardinus Realino Norma Irawan (Wawan) mahasiswa Universitas Atma Jaya yang tewas saat Tragedi Semanggi I.
+tags: aktivis indonesia, aktivis ham indonesia, maria, catarina
 ---
 
-Maria Catarina Sumarsih ( ) adalah ibu dari Benardinus Realino Norma Irawan (Wawan) mahasiswa Universitas Atma Jaya yang tewas saat Tragedi Semanggi I.
+Maria Catarina Sumarsih adalah ibu dari Benardinus Realino Norma Irawan (Wawan) mahasiswa Universitas Atma Jaya yang tewas saat Tragedi Semanggi I.
 Ia menamatkan pendidikan Sekolah Rakyat pada tahun 1963 dan melanjutkan ke tingkat Sekolah Menengah Ekonomi Pertama (SMEP) dan akhirnya menyelesaikan Sekolah Menengah Ekonomi Atas (SMEA) Negeri di Salatiga tahun 1969. Ia menikah dengan Arief Priyadi pada tanggal 5 Desember 1976 dan dikarunia dua orang anak yaitu Bernardinus Realino Norma Irmawan atau Wawan dan Benedicta Rosalia Irma Normaningsih. Pada tahun 1977 ia pindah ke Jakarta. Hingga tahun 1983 ia mengajar di SMP Budi Murni Jakarta Barat, sampai akhirnya ia diterima bekerja di Sekretariat Jendral DPR-RI.
 ## Kehidupan pribadi
 Sumarsih merupakan anak pertama dari enam bersaudara yang dibesarkan di keluarga berbudaya Jawa dan orang tua Sumarsih menganut aliran Kejawen. Didorong oleh dampak dari peristiwa pada tahun 1965-1966, warga negara Indonesia diharuskan untuk memeluk salah satu agama yang diakui negara, atau akan dicap sebagai komunis. Pada tahun 1980-an, Sumarsih bekerja sebagai Pegawai Negeri Sipil di Sekretariat Jenderal DPR-RI, dan Arief, sang suami, bekerja sebagai peneliti di Centre for Strategic and International Studies (CSIS).
@@ -19,7 +19,7 @@ Masih banyak kegiatan yang diikuti oleh Sumarsih. Sudah banyak audiensi yang dia
 ## Penghargaan
 Sumarsih mendapatkan penghargaan Yap Thiam Hien Award Tahun 2004, pada hari Jumat tanggal 10 Desember 2004.
 ## Film
-- Film dokumenter Perjuangan Tanpa Akhir , Produksi Aliansi Korban Kekerasan Negara (AKKRa), 2005
+- Film dokumenter Perjuangan Tanpa Akhir, Produksi Aliansi Korban Kekerasan Negara (AKKRa), 2005
 Film dokumenter berdurasi 28 menit ini bercerita tentang perjuangan orang tua korban Tragedi Trisakti (1998), Semanggi I (1998), dan II (1999) dalam upaya mereka meraih keadilan.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Maria_Catarina_Sumarsih

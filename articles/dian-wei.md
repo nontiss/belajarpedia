@@ -2,7 +2,7 @@
 title: Dian Wei
 category: Tokoh Zaman Tiga Negara
 summary: Dian Wei (Hanzi: 典韋) (meninggal tahun 197) adalah seorang jenderal perang dari Zaman Tiga Negara. Ia mengabdi kepada Cao Cao sebagai pengawal pribadinya pada masa pemerintahan Dinasti Han.
-tags: tokoh zaman tiga negara, tokoh dinasti han, tokoh militer tiongkok
+tags: tokoh dinasti han, tokoh militer tiongkok
 ---
 
 Dian Wei (Hanzi: 典韋) (meninggal tahun 197) adalah seorang jenderal perang dari Zaman Tiga Negara. Ia mengabdi kepada Cao Cao sebagai pengawal pribadinya pada masa pemerintahan Dinasti Han.

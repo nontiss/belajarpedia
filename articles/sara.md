@@ -1,16 +1,16 @@
 ---
 title: Sara
 category: Perempuan dalam Alkitab
-summary: Sara (aslinya Sarah ) yang lahir dengan nama Sarai , adalah seorang matriark, nabi, dan tokoh penting dalam agama-agama Abrahamik dalam Alkitab.
-tags: perempuan dalam alkitab, tokoh perjanjian lama, abraham
+summary: Sara (aslinya Sarah) yang lahir dengan nama Sarai, adalah seorang matriark, nabi, dan tokoh penting dalam agama-agama Abrahamik dalam Alkitab.
+tags: tokoh perjanjian lama, abraham
 ---
 
-Sara (aslinya Sarah ) yang lahir dengan nama Sarai , adalah seorang matriark, nabi, dan tokoh penting dalam agama-agama Abrahamik dalam Alkitab. Meskipun berbagai agama Abrahamik menggambarkannya secara berbeda, Yudaisme, Kristen, dan Islam semuanya menggambarkan karakternya secara serupa, sebagai seorang wanita saleh, terkenal karena keramahan dan kecantikannya, istri Abraham, dan ibu Ishak. Hari raya Sarah jatuh pada tanggal 1 September di Gereja Katolik, 19 Agustus di Gereja Ortodoks Koptik, 20 Januari di LCMS, dan 12 dan 20 Desember di Gereja Ortodoks Timur.
+Sara (aslinya Sarah) yang lahir dengan nama Sarai, adalah seorang matriark, nabi, dan tokoh penting dalam agama-agama Abrahamik dalam Alkitab. Meskipun berbagai agama Abrahamik menggambarkannya secara berbeda, Yudaisme, Kristen, dan Islam semuanya menggambarkan karakternya secara serupa, sebagai seorang wanita saleh, terkenal karena keramahan dan kecantikannya, istri Abraham, dan ibu Ishak. Hari raya Sarah jatuh pada tanggal 1 September di Gereja Katolik, 19 Agustus di Gereja Ortodoks Koptik, 20 Januari di LCMS, dan 12 dan 20 Desember di Gereja Ortodoks Timur.
 ## Ayat
 ## Kisah
 Dalam Tanakh (kitab suci Yahudi) dan Alkitab (kitab suci Kristen), kisah Sarah disebutkan dalam Kitab Kejadian, sedangkan dalam Al-Qur'an termuat pada surah Hud (11): 71-72 dan Adz-Dzariyat (51): 29-30.
 ## Latar belakang
-Awalnya Sarah bernama Sarai ( ). Namanya adalah bentuk perempuan dari kata sar ( ), yang bermakna "ketua" atau "pangeran."
+Awalnya Sarah bernama Sarai. Namanya adalah bentuk perempuan dari kata sar, yang bermakna "ketua" atau "pangeran."
 Terdapat beberapa pendapat mengenai asal-usul Sarah. Bila didasarkan pada perkataan harfiah Abraham (disebut Ibrahim dalam Islam) kepada Abimelekh, Sarah adalah saudarinya seayah, tetapi berbeda ibu. Namun dalam Talmud disebutkan bahwa Sarah adalah sosok yang sama dengan Yiska, anak perempuan Haran. Haran sendiri adalah saudara Abraham. Dengan demikian, Sarah adalah keponakan Abraham dan saudari Lot (disebut Lut dalam Islam). Terkait pernyataan Abraham bahwa Sarah adalah saudarinya, Rabbi Shlomo Yitzchaki menafsirkan bahwa sebagaimana istilah "putri" dapat digunakan pada cucu perempuan, maka "saudari" juga dapat digunakan untuk keponakan perempuan.
 Beberapa ulama berpendapat bahwa Sarah adalah putri seorang lelaki bernama Haran yang merupakan paman Abraham/Ibrahim. Dalam riwayat hadits, disebutkan bahwa Abraham tidak pernah berbohong seumur hidup, kecuali pada tiga kesempatan, salah satunya saat Abraham mengatakan bahwa Sarah adalah saudarinya. Dalam Alkitab, pernyataan bahwa Sarah adalah saudari Abraham berasal dari perkataan Abraham saat di Mesir dan pada Abimelekh. Terkait penjelasan mengenai keturunan Terah dalam Alkitab pada Kitab Kejadian pasal 11, keterangan mengenai latar belakang Sarah disebutkan dua kali: kali pertama menyebutkan bahwa Sarah (saat itu bernama Sarai) adalah istri Abraham (saat itu bernama Abram), kali kedua menyebutkan bahwa Sarah adalah menantu Terah dan istri Abraham. Tidak ada keterangan bahwa dia merupakan anak perempuan Terah.
 Tidak ada catatan dalam Alkitab mengenai Sarai sebelum dia meninggalkan Mesopotamia. Midras dan Aggadah memberikan catatan tambahan mengenai kehidupannya, berikut perannya dalam agama Yahudi. Disebutkan bahwa Sarai lahir di Ur Kasdim, Mesopotamia, pada masa kekuasaan Raja Nimrod (Namrud).
@@ -21,7 +21,7 @@ Disebutkan bahwa Nimrod biasanya memiliki jatah makanan yang dibagikan kepada pe
 Setelahnya, Allah memerintahkan Ibrahim meninggalkan tanah kelahirannya dan pergi menuju suatu negeri yang tidak diketahui (belakangan diidentifikasikan sebagai Kanaan (Syam)). Beberapa yang ikut bersama Ibrahim adalah Sarah, Terah (ayah Abram), dan Lot (keponakan Abram). Mereka singgah di sebuah tempat bernama Haran (yang kerap diidentifikasikan sebagai Harran). Terah meninggal di tempat tersebut pada usia 205 tahun.
 Setelahnya, rombongan Abram melanjutkan perjalanan ke Kanaan. Namun terjadi paceklik hebat di sana sehingga Abram harus mengungsi sementara di Mesir. Namun saat para penggawa istana mengetahui kecantikan Sarai, mereka melaporkannya pada Firaun. Laporan tersebut membuat Firaun penasaran dan tertarik sehingga memerintahkan Sarai untuk dihadirkan di hadapannya.
 Merasa khawatir akan dibunuh bila tahu dia adalah suaminya, Abram meminta Sarai mengaku sebagai saudarinya. Sarai kemudian diambil Firaun dan Abram diberi harta kekayaan yang sangat banyak. Namun Firaun dan seisi istananya kemudian terkena tulah. Firaun kemudian menyalahkan Abram karena mengaku bahwa Sarai adalah saudarinya. Kemudian Sarai dikembalikan kepada Abram.
-Meski tidak tercantum dalam Al-Qur'an, beberapa riwayat hadits membahas kejadian tersebut. Setelah Sarah dibawa ke istana, Raja berusaha menyentuh ,arahapi tangannya menjadi lumpuh mendadak. Raja memohon agar Sarai berdoa pada Allah untuk menyembuhkannya dan Sarai melakukannya. Setelah tangannya pulih, Raja kembali mengulangi perbuatannya, tetapi dia mengalami kelumpuhan yang lebih berat dari sebelumnya. Raja kembali meminta Sarai mendoakannya dan berjanji tidak akan mengganggunya lagi. Setelahnya, Raja memerintahkan agar Sarai dipulangkan kepada Abram (Ibrahim) dan dia diberi budak perempuan bernama Hajar (Hagar) sebagai hadiah.
+Meski tidak tercantum dalam Al-Qur'an, beberapa riwayat hadits membahas kejadian tersebut. Setelah Sarah dibawa ke istana, Raja berusaha menyentuh,arahapi tangannya menjadi lumpuh mendadak. Raja memohon agar Sarai berdoa pada Allah untuk menyembuhkannya dan Sarai melakukannya. Setelah tangannya pulih, Raja kembali mengulangi perbuatannya, tetapi dia mengalami kelumpuhan yang lebih berat dari sebelumnya. Raja kembali meminta Sarai mendoakannya dan berjanji tidak akan mengganggunya lagi. Setelahnya, Raja memerintahkan agar Sarai dipulangkan kepada Abram (Ibrahim) dan dia diberi budak perempuan bernama Hajar (Hagar) sebagai hadiah.
 ## Memberikan Hagar kepada Abraham
 Lantaran yakin tidak dapat mengandung, Sarai kemudian memberikan Hagar sebagai selir atau istri Abram. Namun Hagar menjadi merasa lebih mulia dari Sarai setelah mengandung sehingga Sarai menindas Hagar. Hagar kemudian melarikan diri, tetapi malaikat mendatanginya, menyuruh untuk kembali dan menjelaskan bahwa Tuhan akan memperbanyak keturunannya sampai tak bisa dihitung, juga menyuruhnya untuk menamai anaknya Ismael sebab Tuhan mendengar penindasan atas Hagar. Ismael lahir pada saat Abram berusia 86 tahun. Beberapa ulama, seperti Ibnu Katsir, juga mengutip Alkitab dalam karyanya terkait kisah ini.
 ## Perjanjian sunat
@@ -58,11 +58,11 @@ Kisah kehidupan Sarah, meskipun singkat dan tidak lengkap, memberikan pengulanga
 - Ismael: 77 tahun (Kejadian 16, Kejadian 17)
 - Ishak: 91 tahun (Kejadian 17, Kejadian 21)
 ## Masa hidup
-- Sarah berusia 66 tahun ketika bersama Abraham (yang saat itu berusia 75 tahun) berangkat dari Haran ke tanah Kanaan ( ).
-- Sarah berusia 76 tahun ketika ia memberikan Hagar hambanya kepada Abraham supaya mendapat anak; waktu itu mereka sudah tinggal di Kanaan 10 tahun ( ).
-- Sarah berusia 77 tahun dan Abram berusia 86 tahun ketika Hagar melahirkan Ismael bagi Abraham ( )
+- Sarah berusia 66 tahun ketika bersama Abraham (yang saat itu berusia 75 tahun) berangkat dari Haran ke tanah Kanaan.
+- Sarah berusia 76 tahun ketika ia memberikan Hagar hambanya kepada Abraham supaya mendapat anak; waktu itu mereka sudah tinggal di Kanaan 10 tahun.
+- Sarah berusia 77 tahun dan Abram berusia 86 tahun ketika Hagar melahirkan Ismael bagi Abraham 
 - Sarah berusia 90 tahun ketika Abraham, yang saat itu berusia 99 tahun, disunat (Kejadian 17:17 dan 24).
-- Sarah berusia 91 tahun ketika ia melahirkan Ishak bagi Abraham, yang saat itu berusia 100 tahun ( ).
+- Sarah berusia 91 tahun ketika ia melahirkan Ishak bagi Abraham, yang saat itu berusia 100 tahun.
 - Sarah mati pada usia 127 tahun, ketika Ishak berusia 36 tahun dan Abraham 136 tahun (Kejadian 23:1).
 ## Silsilah
 Menurut catatan Alkitab, silsilah Sarah adalah sebagai berikut:

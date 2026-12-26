@@ -2,7 +2,7 @@
 title: Liga Champions UEFA 2003–2004
 category: Liga Champions UEFA 2003–2004
 summary: Liga Champions UEFA 2003–2004 adalah musim ke-12 dari turnamen sepak bola klub utama Eropa UEFA, Liga Champions UEFA, sejak rebranding dari Piala Champions Eropa pada tahun 1992, dan turnamen ke-49 secara keseluruhan.
-tags: liga champions uefa 2003–2004, musim liga champions uefa, sepak bola dalam tahun 2003, champions
+tags: musim liga champions uefa, sepak bola dalam tahun 2003, champions
 ---
 
 Liga Champions UEFA 2003–2004 adalah musim ke-12 dari turnamen sepak bola klub utama Eropa UEFA, Liga Champions UEFA, sejak rebranding dari Piala Champions Eropa pada tahun 1992, dan turnamen ke-49 secara keseluruhan. Ini adalah edisi Liga Champions UEFA pertama yang menampilkan format baru dengan babak gugur yang diikuti 16 tim, bukan babak grup kedua.

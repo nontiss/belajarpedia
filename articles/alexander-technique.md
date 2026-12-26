@@ -1,16 +1,16 @@
 ---
 title: Alexander technique
 category: Mind–body interventions
-summary: The Alexander technique , named after its developer Frederick Matthias Alexander (1869–1955), is an alternative therapy based on the idea that poor posture causes a range of health problems.
-tags: mind–body interventions, postural awareness techniques, somatics, alexander, technique
+summary: The Alexander technique, named after its developer Frederick Matthias Alexander (1869–1955), is an alternative therapy based on the idea that poor posture causes a range of health problems.
+tags: postural awareness techniques, somatics, alexander, technique
 ---
 
-The Alexander technique , named after its developer Frederick Matthias Alexander (1869–1955), is an alternative therapy based on the idea that poor posture causes a range of health problems. to address his own voice loss during public speaking.
+The Alexander technique, named after its developer Frederick Matthias Alexander (1869–1955), is an alternative therapy based on the idea that poor posture causes a range of health problems. to address his own voice loss during public speaking.
 Proponents and teachers of the Alexander technique believe the technique can address a variety of health conditions, but there is a lack of research to support the claims. Both the American health-insurance company Aetna and the Australian Department of Health have conducted reviews and concluded that there is insufficient evidence for the technique's health claims to warrant insurance coverage.
 Alexander did not originally conceive of his technique as therapy, but it has become a form of alternative medicine.
 The American National Center for Complementary and Integrative Health classifies the Alexander technique as a psychological and physical complementary approach to health when used with mainstream methods.
 ## Influence
-The American philosopher and educator John Dewey became impressed with the Alexander technique after his headaches, neck pains, blurred vision, and stress symptoms largely improved during the time he used Alexander's advice to change his posture. In 1923, Dewey wrote the introduction to Alexander's Constructive Conscious Control of the Individual .
+The American philosopher and educator John Dewey became impressed with the Alexander technique after his headaches, neck pains, blurred vision, and stress symptoms largely improved during the time he used Alexander's advice to change his posture. In 1923, Dewey wrote the introduction to Alexander's Constructive Conscious Control of the Individual.
 Fritz Perls, who originated Gestalt therapy, credited Alexander as an inspiration for his psychological work.
 ## Method
 The Alexander technique was described in 2014 by a group of researchers in the journal Efficacy and Mechanism Evaluation as an educational approach rather than a medical treatment. Individuals who take lessons are regarded as students rather than patients, and the instruction is not considered a form of passive therapy.

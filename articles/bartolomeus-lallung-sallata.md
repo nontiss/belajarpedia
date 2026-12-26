@@ -1,11 +1,11 @@
 ---
 title: Bartolomeus Lallung Sallata
 category: Kematian 2016
-summary: Drs. Bartolomeus Lallung Sallata (lahir di Batualu, Sangalla Selatan, Tana Toraja - meninggal di Makassar, Sulawesi Selatan; ), adalah Sekretaris Provinsi Sulawesi Tengah yang menjabat pada tahun 1973 hingga 1980 dan juga Bupati Poso ke-6 y
-tags: kematian 2016, tanggal kematian 2 oktober, tokoh sulawesi tengah, bartolomeus, lallung
+summary: Drs. Bartolomeus Lallung Sallata (lahir di Batualu, Sangalla Selatan, Tana Toraja - meninggal di Makassar, Sulawesi Selatan), adalah Sekretaris Provinsi Sulawesi Tengah yang menjabat pada tahun 1973 hingga 1980 dan juga Bupati Poso ke-6 y
+tags: tanggal kematian 2 oktober, tokoh sulawesi tengah, bartolomeus, lallung
 ---
 
-Drs. Bartolomeus Lallung Sallata (lahir di Batualu, Sangalla Selatan, Tana Toraja - meninggal di Makassar, Sulawesi Selatan; ), adalah Sekretaris Provinsi Sulawesi Tengah yang menjabat pada tahun 1973 hingga 1980 dan juga Bupati Poso ke-6 yang menjabat pada tahun 1962 hingga 1968. Ia adalah satu-satunya orang yang pernah merangkap tiga jabatan di Sulawesi Tengah dan orang Toraja pertama yang pernah menjadi bupati di luar Tana Toraja.
+Drs. Bartolomeus Lallung Sallata (lahir di Batualu, Sangalla Selatan, Tana Toraja - meninggal di Makassar, Sulawesi Selatan), adalah Sekretaris Provinsi Sulawesi Tengah yang menjabat pada tahun 1973 hingga 1980 dan juga Bupati Poso ke-6 yang menjabat pada tahun 1962 hingga 1968. Ia adalah satu-satunya orang yang pernah merangkap tiga jabatan di Sulawesi Tengah dan orang Toraja pertama yang pernah menjadi bupati di luar Tana Toraja.
 ## Kehidupan pribadi
 Sallata lahir di Batualu, Sangalla Selatan, Kabupaten Tana Toraja, Sulawesi Selatan. Sallata meninggal dunia di Makassar, Sulawesi Selatan, pada 2 Oktober 2016.
 ## Riwayat Hidup

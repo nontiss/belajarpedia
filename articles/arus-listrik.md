@@ -2,7 +2,7 @@
 title: Arus listrik
 category: Elektromagnetisme
 summary: Arus listrik adalah laju aliran muatan listrik yang melewati suatu titik atau bagian. Muatan listrik dibawa oleh partikel bermuatan, sehingga arus listrik adalah aliran partikel muatan.
-tags: elektromagnetisme, listrik, besaran listrik
+tags: listrik, besaran listrik
 ---
 
 Arus listrik adalah laju aliran muatan listrik yang melewati suatu titik atau bagian. Muatan listrik dibawa oleh partikel bermuatan, sehingga arus listrik adalah aliran partikel muatan. Partikel yang bergerak disebut elektron, dan dalam konduktor yang berbeda mungkin jenis partikel yang berbeda. Di sirkuit listrik, pembawa muatan sering kali elektron yang bergerak melalui kawat. Dalam elektrolit pembawa muatan adalah ion, dan dalam gas terionisasi (plasma) adalah ion dan elektron.

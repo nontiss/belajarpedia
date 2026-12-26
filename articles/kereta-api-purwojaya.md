@@ -2,7 +2,7 @@
 title: Kereta api Purwojaya
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Purwojaya adalah layanan kereta api penumpang kelas eksekutif yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui lintas selatan Pulau Jawa.
-tags: kereta api penumpang bernama di indonesia, kereta api eksekutif, kereta, purwojaya
+tags: kereta api eksekutif, kereta, purwojaya
 ---
 
 Kereta api Purwojaya adalah layanan kereta api penumpang kelas eksekutif yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui lintas selatan Pulau Jawa.

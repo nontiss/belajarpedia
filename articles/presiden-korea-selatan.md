@@ -1,11 +1,11 @@
 ---
 title: Presiden Korea Selatan
 category: Presiden Korea Selatan
-summary: Presiden Republik Korea (Bahasa Korea: 대한민국 대통령; Hanja: 大韓民國 大統領; RR: Daehanmin-guk daetongnyeong ) juga dikenal sebagai Presiden Korea Selatan (sering disingkat menjadi POTROK atau POSK, Bahasa Korea: 대통령) adalah pemimpin Dewan Negara Repu
-tags: presiden korea selatan, presiden, korea, selatan
+summary: Presiden Republik Korea (Bahasa Korea: 대한민국 대통령; Hanja: 大韓民國 大統領; RR: Daehanmin-guk daetongnyeong) juga dikenal sebagai Presiden Korea Selatan (sering disingkat menjadi POTROK atau POSK, Bahasa Korea: 대통령) adalah pemimpin Dewan Negara Repu
+tags: presiden, korea, selatan
 ---
 
-Presiden Republik Korea (Bahasa Korea: 대한민국 대통령; Hanja: 大韓民國 大統領; RR: Daehanmin-guk daetongnyeong ) juga dikenal sebagai Presiden Korea Selatan (sering disingkat menjadi POTROK atau POSK, Bahasa Korea: 대통령) adalah pemimpin Dewan Negara Republik Korea. Presiden juga merupakan kepala negara dan kepala pemerintahan Republik Korea dan ketua cabang eksekutif pemerintahan nasional sekaligus sebagai Panglima Tertinggi Angkatan Bersenjata Republik Korea.
+Presiden Republik Korea (Bahasa Korea: 대한민국 대통령; Hanja: 大韓民國 大統領; RR: Daehanmin-guk daetongnyeong) juga dikenal sebagai Presiden Korea Selatan (sering disingkat menjadi POTROK atau POSK, Bahasa Korea: 대통령) adalah pemimpin Dewan Negara Republik Korea. Presiden juga merupakan kepala negara dan kepala pemerintahan Republik Korea dan ketua cabang eksekutif pemerintahan nasional sekaligus sebagai Panglima Tertinggi Angkatan Bersenjata Republik Korea.
 Konsitusi dan amendemen akta pemilihan presiden tahun 1987 memerintahkan pemilihan presiden secara langsung, putaran rahasia, mengakhiri 16 tahun pemilihan presiden tak langsung di bawah dua pemerintahan presiden sebelumnya. Presiden dipilih langsung untuk masa jabatan lima tahun, tanpa boleh dipilih kembali. Jika terjadi kekosongan jabatan presiden, penggantinya harus dipilih dalam tempo 60 hari. Selama masa kekosongan tersebut tugas dan tanggung jawab kepresidenan dilaksanakan oleh Perdana Menteri Korea Selatan atau anggota kabinet senior dalam urutan yang telah diatur oleh undang-undang. Presiden memiliki kekebalan hukum kecuali untuk kejahatan pemberontakan dan pengkhianatan. Presiden saat ini ialah Lee Jae-myung.
 ## Sejarah
 Sebelum republik pertama didirikan tahun 1948, Pemerintahan Sementara Republik Korea didirikan di Shanghai sebagai kelanjutan dari beberapa pemerintahan yang diproklamasikan setelah Pergerakan 1 Maret yang mengoordinasikan perlawanan rakyat korea melawan Jepang selama masa penjajahan Jepang di Korea. Legalitas dari Pemerintahan Sementara diakui dan dilanjutkan oleh Korea Selatan dalam Konstitusi tahun 1948.

@@ -1,11 +1,11 @@
 ---
 title: Milo Đukanović
 category: Kelahiran 1962
-summary: Milo Đukanović (bahasa Serbia Cyrillic: Мило Ђукановић ; ) adalah Presiden Republik Montenegro yang menjabat sejak tahun 2018, yang mana sebelumnya juga menjabat di tahun 1998 sampai tahun 2003.
-tags: kelahiran 1962, presiden montenegro, ukanovi
+summary: Milo Đukanović (bahasa Serbia Cyrillic: Мило Ђукановић) adalah Presiden Republik Montenegro yang menjabat sejak tahun 2018, yang mana sebelumnya juga menjabat di tahun 1998 sampai tahun 2003.
+tags: presiden montenegro, ukanovi
 ---
 
-Milo Đukanović (bahasa Serbia Cyrillic: Мило Ђукановић ; ) adalah Presiden Republik Montenegro yang menjabat sejak tahun 2018, yang mana sebelumnya juga menjabat di tahun 1998 sampai tahun 2003.
+Milo Đukanović (bahasa Serbia Cyrillic: Мило Ђукановић) adalah Presiden Republik Montenegro yang menjabat sejak tahun 2018, yang mana sebelumnya juga menjabat di tahun 1998 sampai tahun 2003.
 Milo Đukanović juga menjabat sebagai Perdana Menteri Montenegro (1991–1998, 2003–2006, 2008–2010 and 2012–2016) dan juga Presiden Partai Demokrasi Sosialis Montenegro, yang aslinya merupakan cabang dari Liga Komunis Yugoslavia, yang memerintah Montenegro mulai dari dikenalkannya kebijakan multi partai di awal tahun 1990-an sampai kekalahannya pada Pemilu Tahun 2020.
 Ketika Đukanović pertama kali muncul pada panggung politik, dia merupakan sekutu Slobodan Milošević selama revolusi anti-birokrasi (1988–1989) dan pembubaran Republik Federal Sosialis Yugoslavia (1991–1992). Kabinetnya secara aktif berpartisipasi dalam pengepungan Dubrovnik (1991–1992). Đukanović mendukung Perjanjian Momir Bulatović atas ketentuan Lord Carrington, yang menghasilkan referendum kemerdekaan Montenegro di tahun 1992 yang memutuskan untuk tetap berada di dalam Republik Federal Yugoslavia. Di Tahun 1996, tetapi di tahun 1996 Đukanović menjaga jarak dengan Milošević dan pemerintahan federal, mengabaikan visi bersama tradisional Serbia dan Montenegro demi nasionalisme Montenegro, yang mendukung kemerdekaan negara dan identitas Montenegro yang terpisah. Hal inilah yang menyebab perpecahan di dalam partai dan terbaginya faksi Bulatović yang pro dengan union. Segera setelah itu Đukanović mengalahkan Bulatović pada Pemilihan Presiden Tahun 1997 dengan margin yang tipis. Di tahun 1999 dia bernegosiasi dengan negara-negara barat dalam upayanya untuk membatasi serangan udara di wilayah Montenegro selama Pengeboman NATO di Yugoslavia, yang mana kemudiannya Đukanović mengawasi implementasi penggunaan Deutsche Mark sebagai mata uang yang baru di Montenegro, menggantikan Yugoslav Dina.
 Setelah penggulingan Milošević, dia menandatangani Persetujuan dengan Pemerintahan Serbia yang baru, yang mengarah pada Piagam Konstitusi Serbia dan Montenegro (2003), yang mengizinkan kemerdekaan Montenegro. Tiga tahun kemudian, Referendum Kemerdekaan Tahun 2006 menyebabkan perpisahan secara formil dari Uni Negara Serbia dan Montenegro dan proklamasi Konstitusi baru Montenegro
@@ -14,6 +14,6 @@ Sejumlah pengamat menggambarkan pemerintahan Đukanović sebagai pemerintahan ya
 ## Trivia
 - Ia menikah dengan Lidija Đukanović (nee Kuč). Pernikahan mereka lahir seorang anak bernama Blažo pada 1988
 - He is also a 1.96m (6'6") former basketball player, and as such he is a rather tall statesman.
-- Ia biasa menggunakan nickname "Britva" yang menunjukkan seorang Serbia straight razor .
+- Ia biasa menggunakan nickname "Britva" yang menunjukkan seorang Serbia straight razor.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Milo_Đukanović

@@ -2,7 +2,7 @@
 title: Pangeran Surya Mataram
 category: Keluarga Kadipaten Mangkunagaran
 summary: Pangeran Surya Mataram adalah gelar yang dianugerahkan oleh Mangkunegara I untuk cucu nya tetapi mengundang kontroversi pihak Belanda karena nama itu dikhawatirkan dapat memicu perselisihan baru berkepanjangan.Gelar Pangeran Surya Mataram s
-tags: keluarga kadipaten mangkunagaran, pangeran, surya, mataram
+tags: pangeran, surya, mataram
 ---
 
 Pangeran Surya Mataram adalah gelar yang dianugerahkan oleh Mangkunegara I untuk cucu nya tetapi mengundang kontroversi pihak Belanda karena nama itu dikhawatirkan dapat memicu perselisihan baru berkepanjangan.Gelar Pangeran Surya Mataram setelah dihalangi Belanda dengan menekan Sunan Surakarta akhirnya ditarik oleh Mangkunegara I].Cucu Mangkunegara I yang mendapat gelar itu adalah Pangeran Prangwadana calon penerus Mangkunegara I.

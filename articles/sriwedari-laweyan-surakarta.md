@@ -1,14 +1,14 @@
 ---
 title: Sriwedari, Laweyan, Surakarta
 category: Laweyan, Surakarta
-summary: Sriwedari ( ) adalah kelurahan di Kecamatan Laweyan, Surakarta. Kelurahan ini memiliki kode pos 57141. Pada tahun 2020, kelurahan ini berpenduduk 3.951 jiwa.
-tags: laweyan  surakarta, kelurahan di kota surakarta, sriwedari, laweyan, surakarta
+summary: Sriwedari adalah kelurahan di Kecamatan Laweyan, Surakarta. Kelurahan ini memiliki kode pos 57141. Pada tahun 2020, kelurahan ini berpenduduk 3.951 jiwa.
+tags: laweyan surakarta, kelurahan di kota surakarta, sriwedari, laweyan, surakarta
 ---
 
-Sriwedari ( ) adalah kelurahan di Kecamatan Laweyan, Surakarta. Kelurahan ini memiliki kode pos 57141. Pada tahun 2020, kelurahan ini berpenduduk 3.951 jiwa.
+Sriwedari adalah kelurahan di Kecamatan Laweyan, Surakarta. Kelurahan ini memiliki kode pos 57141. Pada tahun 2020, kelurahan ini berpenduduk 3.951 jiwa.
 Nama kelurahan ini diambil dari Taman Sriwedari yang berada di wilayah kelurahan ini.
 ## Pembagian wilayah
-Kelurahan Sriwedari terbagi menjadi beberapa kampung :
+Kelurahan Sriwedari terbagi menjadi beberapa kampung:
 - Kebonan
 - Purwonegaran
 - Teposanan

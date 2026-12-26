@@ -2,7 +2,7 @@
 title: Konstitusi Albania
 category: Konstitusi
 summary: Konstitusi Albania disetujui pada tanggal 28 November 1998. Konstitusi ini menyatakan Albania sebagai republik parlementer.
-tags: konstitusi, politik albania, albania
+tags: politik albania, albania
 ---
 
 Konstitusi Albania disetujui pada tanggal 28 November 1998. Konstitusi ini menyatakan Albania sebagai republik parlementer. Selama ketidakstabilan politik, Albania telah memiliki banyak konstitusi selama sejarah pendeknya sebagai negara merdeka. Negara itu sebenarnya bersifat monarki, kemudian menjadi republik, berubah lagi menjadi monarki, dan terakhir menjadi sebuah negara komunis sampai restorasi demokrasi pada tahun 1990-an.

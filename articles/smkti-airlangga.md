@@ -2,7 +2,7 @@
 title: SMKTI Airlangga
 category: Sekolah menengah kejuruan di Kalimantan Timur
 summary: SMK TI Airlangga Samarinda didirikan pada tahun 2001 berdasarkan Surat Keputusan Nomor 4070/i26.2a/ppE/2001, dengan Nomor Statistik Sekolah (NSS) 32.2.16.60.03.102.
-tags: sekolah menengah kejuruan di kalimantan timur, sekolah menengah kejuruan, smkti, airlangga
+tags: sekolah menengah kejuruan, smkti, airlangga
 ---
 
 SMK TI Airlangga Samarinda didirikan pada tahun 2001 berdasarkan Surat Keputusan Nomor 4070/i26.2a/ppE/2001, dengan Nomor Statistik Sekolah (NSS) 32.2.16.60.03.102. Sekolah ini dikelola oleh Yayasan Airlangga yang berkedudukan di Balikpapan, Kalimantan Timur. Yayasan Airlangga juga mengelola SMK TI Airlangga di Balikpapan.

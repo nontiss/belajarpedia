@@ -1,11 +1,11 @@
 ---
 title: Sukamulya, Sail, Pekanbaru
 category: Ensiklopedia
-summary: Suka Mulia adalah salah satu kelurahan di Kecamatan Sail, Pekanbaru, Riau, Indonesia.Kelurahan Suka Mulia termasuk ke dalam wilayah Kecamatan Sail yang berada di Kota Pekanbaru. Kelurahan Suka Mulia memiliki luas sekitar +1, 18 KM 2 .
+summary: Suka Mulia adalah salah satu kelurahan di Kecamatan Sail, Pekanbaru, Riau, Indonesia.Kelurahan Suka Mulia termasuk ke dalam wilayah Kecamatan Sail yang berada di Kota Pekanbaru. Kelurahan Suka Mulia memiliki luas sekitar +1, 18 KM 2.
 tags: sukamulya, pekanbaru
 ---
 
-Suka Mulia adalah salah satu kelurahan di Kecamatan Sail, Pekanbaru, Riau, Indonesia.Kelurahan Suka Mulia termasuk ke dalam wilayah Kecamatan Sail yang berada di Kota Pekanbaru. Kelurahan Suka Mulia memiliki luas sekitar +1, 18 KM 2 . Penetapan Kelurahan Suka Mulia terbentuk secara bersamaan dengan pembentukan Kecamatan Sail Kota Pekanbaru. Yang mana, sebelum ditetapkan sebagai wilayah Administrasi Kelurahan, pada awalnya Kelurahan Suka Mulia termasuk bagian Wilayah Kepenghuluan Pekanbaru Timur yang dipimpin oleh seorang penghulu.
+Suka Mulia adalah salah satu kelurahan di Kecamatan Sail, Pekanbaru, Riau, Indonesia.Kelurahan Suka Mulia termasuk ke dalam wilayah Kecamatan Sail yang berada di Kota Pekanbaru. Kelurahan Suka Mulia memiliki luas sekitar +1, 18 KM 2. Penetapan Kelurahan Suka Mulia terbentuk secara bersamaan dengan pembentukan Kecamatan Sail Kota Pekanbaru. Yang mana, sebelum ditetapkan sebagai wilayah Administrasi Kelurahan, pada awalnya Kelurahan Suka Mulia termasuk bagian Wilayah Kepenghuluan Pekanbaru Timur yang dipimpin oleh seorang penghulu.
 Pada tahun 1960 Penghulu Pekanbaru Timur yang bernama Bapak Badrun (1960-1967), disaat itu wilayah yang saat ini disebut dengan Kelurahan Suka Mulia belum begitu banyak dihuni oleh penduduk. Di mana, sebagian besar Kelurahan Suka Mulia masih berupa perkebunan warga maupun tanah perkebunan yang masih belum diolah.
 Selanjutnya sekitar tahun 1967, Kepenghuluan Pekanbaru Timur berganti menjadi Kepenghuluan Suka Mulia di mana saat itu jabatan Penghulu I dipegang oleh Bapak Oegok. Masa Kepenghuluan Suka Mulia ini berlangsung sampai tahun 1981.
 Dan pada tahun 1981 seiring dengan perubahan Wilayah Administrasi Kota Pekanbaru, Kepenghuluan Suka Mulia berganti nama menjadi Kelurahan Suka Mulia, di mana Lurah pertama dijabat oleh bapak Bahar Umar.
@@ -28,8 +28,8 @@ Masa Kelurahan Suka Mulia
 13. Bapak Drs. Herman, M.Si (Tahun 2009)
 14. Ibu Rosmiati, S.Sos (Tahun 2013-2018)
 15. Bapak Rusmanto, S.Sos (Tahun 2018)
-16. Ibu Suci Trianingsih, S.H (Tahun 2018-2019 )
-17. Bapak Samsahid, S.Sos (Tahun 2019-2021 )
+16. Ibu Suci Trianingsih, S.H (Tahun 2018-2019)
+17. Bapak Samsahid, S.Sos (Tahun 2019-2021)
 18. Ibu R. Fardhania Isyaura, S.STP (Tahun 2021-2022)
 19. Bapak Azwar, S.H (Tahun 2022-Sekarang)
 ## Pelayanan Kelurahan Suka Mulia
@@ -40,15 +40,15 @@ Selain itu, Kantor Lurah Suka Mulia juga melayani urusan perizinan umum seperti 
 ## 1. SUMBER DAYA ALAM
 ## A. Gambaran Umum Keadaan Geografis
 ## 1. Batas-Batas Wilayah
-Sumber : Arsip Kelurahan Suka Mulia
+Sumber: Arsip Kelurahan Suka Mulia
 ## 2. Letak & Luas Wilayah
-Kelurahan Suka Mulia terletak di Kecamatan Sail Kota Pekanbaru dengan Luas Kelurahan Suka Mulia + 1,18 KM 2 , posisi Kelurahan Suka Mulia sangat strategis, karena terletak di Kota Pekanbaru yang merupakan Ibukota Provinsi Riau sekaligus Pusat Pemerintahan Provinsi Riau.
+Kelurahan Suka Mulia terletak di Kecamatan Sail Kota Pekanbaru dengan Luas Kelurahan Suka Mulia + 1,18 KM 2, posisi Kelurahan Suka Mulia sangat strategis, karena terletak di Kota Pekanbaru yang merupakan Ibukota Provinsi Riau sekaligus Pusat Pemerintahan Provinsi Riau.
 ## 3. Luas Wilayah Menurut Penggunaan
-Sumber : BPS Kota Pekanbaru
+Sumber: BPS Kota Pekanbaru
 ## 4. Iklim
-Sumber : BPS Kota Pekanbaru
+Sumber: BPS Kota Pekanbaru
 ## 5. Jenis Kesuburan Tanah
-Sumber : BPS Kota Pekanbaru
+Sumber: BPS Kota Pekanbaru
 ## B. Potensi Perikanan
 Di wilayah Kelurahan Suka Mulia terdapat beberapa kolam peternakan ikan yang dikembangan oleh warga Kelurahan Suka Mulia. Kolam-kolam ini merupakan usaha kecil yang dijadikan salah satu sumber penghasilan mereka, ikan yang dipelihara kebanyakan ikan yang biasa hidup di air tawar seperti Nila, Patin dan Ikan Lele. Kolam-kolam ikan warga ini jumlahnya tidak terlalu banyak yang mana terdapat di wilayah RW. VII Kelurahan Suka Mulia.
 ## C. Potensi Bahan Galian
@@ -87,7 +87,7 @@ B. Kepemilikan Aset Tanah (2020)
 9. Serta jumlah Kepala Keluarga pada tahun 2019 ialah sebanyak 2.725 kepala keluarga.
 C. Status Kepemilikan Rumah
 ## Sekilas mengenai Kecamatan Sail, Pekanbaru
-Kecamatan Sail merupakan salah satu dari 12 Kecamatan yang ada di Kota Pekanbaru. Dengan luas wilayah sebesar 3.26 KM 2 , Kecamatan Sail terbagi atas 3 (tiga) Keluarahan yaitu : Kelurahan Suka Maju, Suka Mulia, dan Cinta Raja.
+Kecamatan Sail merupakan salah satu dari 12 Kecamatan yang ada di Kota Pekanbaru. Dengan luas wilayah sebesar 3.26 KM 2, Kecamatan Sail terbagi atas 3 (tiga) Keluarahan yaitu: Kelurahan Suka Maju, Suka Mulia, dan Cinta Raja.
 Secara Spasial Kecamatan Sail memiliki lokasi yang sangat strategis sebagai kecamatan yang memiliki keunggulan sebagai pusat pendidikan. ini dapat dilihat dari beberapa sekolah negeri yang telah menjadi sekolah bertaraf internasional dikecamatan ini.
 ## Perkembangan Kesehatan Masyarakat Kelurahan Suka Mulia
 Prasarana dan Kesehatan Kelurahan Suka Mulia terdiri dari Puskesmas, Posyandu, Apotek, Balai Kesehatan ibu dan Anak. Lalu, untuk peran serta masyarakat dalam kesehatan ialah dengan menyediakan/mengaktifkan kegiatan Posyandu, Kegiatan Dasawisma di Lingkungan Kelurahan Suka Mulia, Kegiatan Pengobatan Gratis serta Kegiatan Melakukan Pembersihan Lingkungan/Gotong Royong.

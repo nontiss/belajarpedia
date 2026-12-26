@@ -2,7 +2,7 @@
 title: Shimazu Yoshihiro
 category: Daimyo
 summary: adalah daimyo pada masa perang sipil Jepang/ Periode Sengoku. Anak kedua dari Shimazu Takahisa dan adik dari Shimazu Yoshihisa, kepala klan Shimazu.
-tags: daimyo, shimazu, yoshihiro
+tags: shimazu, yoshihiro
 ---
 
 adalah daimyo pada masa perang sipil Jepang/ Periode Sengoku. Anak kedua dari Shimazu Takahisa dan adik dari Shimazu Yoshihisa, kepala klan Shimazu. Sejak muda telah memperlihatkan kehebatannya sebagai prajurit dan mengikuti kakaknya dalam berbagai pertempuran.
@@ -14,17 +14,17 @@ Pada Pertempuran Sekigahara (1600), Yoshihiro dengan pasukannya yang berjumlah s
 Untuk melawan Pasukan Timur di bawah pimpinan Tokugawa Ieyasu. Sepanjang pertempuran, pasukan klan Shimazu yang memilih untuk tetap diam dan tidak bergerak di posisinya karena perselisihan taktis sebelumnya dengan Mitsunari.
 Ketika Pasukan Barat akhirnya runtuh dan melarikan diri akibat pengkhianatan di garis depan, pasukan Shimazu menjadi satu-satunya unit yang tersisa dan terkepung sepenuhnya oleh puluhan ribu tentara Pasukan Timur.
 Namun Shimazu Yoshihiro meluncurkan serangan balik langsung yang menerobos jantung formasi pertahanan utama Tokugawa Ieyasu untuk mencari jalan keluar.
-Pasukan Shimazu pertama kali menerobos pasukan Fukushima Masanori, garda terdepan Tentara Timur. Selanjutnya, mereka menerobos pasukan Ii Naomasa , tepat ketika di saat mereka mendekati pasukan utama Tokugawa Ieyasu, mereka mengubah arah dan menuju selatan sepanjang jalan Ise.
-dan untuk menyukseskan pelarian ini, pasukan Shimazu menerapkan taktik ekstrem yang disebut Sutegamari ( ).
+Pasukan Shimazu pertama kali menerobos pasukan Fukushima Masanori, garda terdepan Tentara Timur. Selanjutnya, mereka menerobos pasukan Ii Naomasa, tepat ketika di saat mereka mendekati pasukan utama Tokugawa Ieyasu, mereka mengubah arah dan menuju selatan sepanjang jalan Ise.
+dan untuk menyukseskan pelarian ini, pasukan Shimazu menerapkan taktik ekstrem yang disebut Sutegamari.
 Keponakan Yoshihiro, yaitu Shimazu Toyohisa, dan bersama komandan-komandan setianya, mengorbankan nyawa mereka dalam formasi ini demi melindungi Yoshihiro.
 Pengejaran baru berhenti setelah jenderal utama Tokugawa, Ii Naomasa terluka parah akibat dari sisa pasukan Shimazu.
 dan dari 1.500 prajurit, hanya sekitar 60 hingga 80 orang yang termasuk Yoshihiro. Yang setelah lolos, dia lalu bersama orang-orang yang masih selamat, kembali ke Provinsi Satsuma dengan kapal dan berhasil selamat kembali melalui jalur laut.
-Tokugawa Ieyasu memilih untuk menyelesaikan masalah tersebut melalui negosiasi. Pertama, Tokugawa Ieyasu menarik pasukan yang dikirim untuk menaklukkan klan Shimazu, dan pada tahun 1602 , ia mendengarkan tuntutan klan Shimazu, menjamin wilayah mereka, dan mengampuni Shimazu Yoshihiro.
+Tokugawa Ieyasu memilih untuk menyelesaikan masalah tersebut melalui negosiasi. Pertama, Tokugawa Ieyasu menarik pasukan yang dikirim untuk menaklukkan klan Shimazu, dan pada tahun 1602, ia mendengarkan tuntutan klan Shimazu, menjamin wilayah mereka, dan mengampuni Shimazu Yoshihiro.
 Pada waktu yang sama, yaitu tahun 1602. Yoshihiro mendirikan sebuah altar penghormatan untuk menyemayamkan dua kucing yang berhasil selamat kembali ke Jepang. Sebagai bentuk penghargaan atas jasa dan kesetiaan kucing-kucing yang digunakan sebagai penunjuk waktu selama perang di Korea, yang menjadi cikal bakal dari kuil Nekogami Jinja.
 Di sisi lain, Yoshihiro menunjuk anaknya, Tadatsune, sebagai kepala klan berikutnya lalu memilih pensiun dan menghabiskan masa tuanya di Sakurajima untuk mengajar generasi muda. Pada tahun 1619, Yoshihiro meninggal dunia dan beberapa bawahannya melakukan junshi (bunuh diri demi mengikuti kematian tuannya).
-Yoshihiro memiliki reputasi militer yang terkenal yaitu "Oni-Shimazu" ( ). Dan memegang peranan penting bagi klan Shimazu. Dalam hal ini, Toyotomi dan Tokugawa bermaksud mengadu domba klan ini dengan memperlakukan Yoshihiro dengan baik sementara memperlakukan Yoshihisa dengan buruk, tetapi rencana ini tidak pernah berhasil. Yoshihiro adalah seorang penganut Budha yang taat, dia juga membangun monumen untuk penghormatan bagi musuh yang gugur dalam invasi Korea.
+Yoshihiro memiliki reputasi militer yang terkenal yaitu "Oni-Shimazu". Dan memegang peranan penting bagi klan Shimazu. Dalam hal ini, Toyotomi dan Tokugawa bermaksud mengadu domba klan ini dengan memperlakukan Yoshihiro dengan baik sementara memperlakukan Yoshihisa dengan buruk, tetapi rencana ini tidak pernah berhasil. Yoshihiro adalah seorang penganut Budha yang taat, dia juga membangun monumen untuk penghormatan bagi musuh yang gugur dalam invasi Korea.
 ## Penghargaan Anumerta Pangkat Ketiga Senior
-Pada Agustus 1918, Perdana Menteri Terauchi Masatake melalui Kantor Sekretaris Kabinet mengeluarkan Keputusan Kabinet No. 137 tertanggal 20 Agustus 1918 untuk memberikan penghormatan kepada almarhum Shimazu Yoshihiro. Atas pengajuan tersebut, Kaisar Taisho secara resmi mengeluarkan dekrit khusus Kekaisaran untuk menganugerahkan pangkat istana Peringkat Ketiga Senior ( , Shōsanmi ) secara anumerta kepada Yoshihiro. Dekrit ini disetujui pada 22 Agustus 1918, diserahkan keesokan harinya pada 23 Agustus, serta dicatat dalam buku registrasi pangkat ( , Iki ) dan dilaporkan dalam Lembaran Negara ( , Kanpō ) pada tanggal yang sama.
+Pada Agustus 1918, Perdana Menteri Terauchi Masatake melalui Kantor Sekretaris Kabinet mengeluarkan Keputusan Kabinet No. 137 tertanggal 20 Agustus 1918 untuk memberikan penghormatan kepada almarhum Shimazu Yoshihiro. Atas pengajuan tersebut, Kaisar Taisho secara resmi mengeluarkan dekrit khusus Kekaisaran untuk menganugerahkan pangkat istana Peringkat Ketiga Senior (Shōsanmi) secara anumerta kepada Yoshihiro. Dekrit ini disetujui pada 22 Agustus 1918, diserahkan keesokan harinya pada 23 Agustus, serta dicatat dalam buku registrasi pangkat (Iki) dan dilaporkan dalam Lembaran Negara (Kanpō) pada tanggal yang sama.
 ## Shimazu Yoshihiro dalam budaya populer
 - Dalam game Sengoku Basara (Devil King) produksi Capcom, dia adalah karakter yang bersenjatakan pedang besar.
 - Dalam game Samurai Warriors 2 sampai Samurai Warriors 4 produksi Koei, dia adalah karakter yang bisa dipakai bersenjatakan palu besar.

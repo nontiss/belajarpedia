@@ -1,11 +1,11 @@
 ---
 title: Ahmad Sahroni
 category: Wirausahawan Indonesia
-summary: Ahmad Sahroni ( ) adalah seorang pengusaha dan politikus Indonesia dari Partai Nasional Demokrat. Ia merupakan anggota DPR RI dua periode sejak tahun 2014 dari daerah pemilihan DKI Jakarta III.
-tags: wirausahawan indonesia, politikus minangkabau, saudagar minangkabau, ahmad, sahroni
+summary: Ahmad Sahroni adalah seorang pengusaha dan politikus Indonesia dari Partai Nasional Demokrat. Ia merupakan anggota DPR RI dua periode sejak tahun 2014 dari daerah pemilihan DKI Jakarta III.
+tags: politikus minangkabau, saudagar minangkabau, ahmad, sahroni
 ---
 
-Ahmad Sahroni ( ) adalah seorang pengusaha dan politikus Indonesia dari Partai Nasional Demokrat. Ia merupakan anggota DPR RI dua periode sejak tahun 2014 dari daerah pemilihan DKI Jakarta III. Pada November 2021, Gubernur DKI Jakarta Anies Baswedan menunjuknya sebagai Ketua Pelaksana Formula E 2022. Ia menjabat sebagai Wakil Ketua Komisi III DPR RI periode 2019–2024, 2026–sekarang. Meski sudah dinonaktifkan selama 4 bulan, ia kembali menjabat sebagai Wakil Ketua Komisi III DPR RI sejak 19 Februari 2026.
+Ahmad Sahroni adalah seorang pengusaha dan politikus Indonesia dari Partai Nasional Demokrat. Ia merupakan anggota DPR RI dua periode sejak tahun 2014 dari daerah pemilihan DKI Jakarta III. Pada November 2021, Gubernur DKI Jakarta Anies Baswedan menunjuknya sebagai Ketua Pelaksana Formula E 2022. Ia menjabat sebagai Wakil Ketua Komisi III DPR RI periode 2019–2024, 2026–sekarang. Meski sudah dinonaktifkan selama 4 bulan, ia kembali menjabat sebagai Wakil Ketua Komisi III DPR RI sejak 19 Februari 2026.
 Di Partai NasDem, ia menjabat sebagai Bendahara Umum Dewan Pimpinan Pusat (DPP) sejak 2019 sampai sekarang. Sebelumnya, ia merupakan pengurus di Dewan Pimpinan Wilayah (DPW) DKI Jakarta dengan jabatan sebagai Bendahara DPW (2013–2014) dan Ketua DPW (2014–2015).
 ## Riwayat hidup
 ## Kehidupan awal
@@ -22,7 +22,7 @@ Partai NasDem kemudian menonaktifkan Ahmad Sahroni bersama Nafa Urbach dan pimpi
 ## Kehidupan pribadi
 Ahmad Sahroni menikah dengan Feby Belinda dan mempunyai dua orang anak.
 Ia merupakan penggemar olahraga otomotif dan golf. Ia adalah pendiri dan Presiden Brotherhood Club Indonesia, Wakil Ketua Umum Pengurus Pusat Ikatan Motor Indonesia (PP IMI), Pembina Indonesia Karate-Do (INKADO), Presiden Mclaren Club Indonesia (MCI), Pembina Motor Besar Indonesia (MBI). dan saat ini dilantik menjadi Ketua Umum Harley Davidson Club Indonesia (HDCI) periode 2023-2028.
-Pada September 2013, ia meluncurkan biografinya berjudul Ahmad Sahroni: Anak Priok Meraih Mimpi . Buku tersebut ditulis oleh Fenty Effendy, seorang penulis dan mantan jurnalis TV.
+Pada September 2013, ia meluncurkan biografinya berjudul Ahmad Sahroni: Anak Priok Meraih Mimpi. Buku tersebut ditulis oleh Fenty Effendy, seorang penulis dan mantan jurnalis TV.
 ## Filmografi
 ## Film
 

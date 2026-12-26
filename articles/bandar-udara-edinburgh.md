@@ -1,11 +1,11 @@
 ---
 title: Bandar Udara Edinburgh
 category: Bandar udara di Skotlandia
-summary: Bandar Udara Edinburgh ( ) (juga disebut sebagai Turnhouse ) terletak di Edinburgh, Skotlandia, bandar udara terbesar ke-8 di Britania Raya. Bandar udara ini terletak 8 mil (13 km) barat pusat kota Edinburgh.
-tags: bandar udara di skotlandia, bandar, udara, edinburgh
+summary: Bandar Udara Edinburgh (juga disebut sebagai Turnhouse) terletak di Edinburgh, Skotlandia, bandar udara terbesar ke-8 di Britania Raya. Bandar udara ini terletak 8 mil (13 km) barat pusat kota Edinburgh.
+tags: bandar, udara, edinburgh
 ---
 
-Bandar Udara Edinburgh ( ) (juga disebut sebagai Turnhouse ) terletak di Edinburgh, Skotlandia, bandar udara terbesar ke-8 di Britania Raya. Bandar udara ini terletak 8 mil (13 km) barat pusat kota Edinburgh.
+Bandar Udara Edinburgh (juga disebut sebagai Turnhouse) terletak di Edinburgh, Skotlandia, bandar udara terbesar ke-8 di Britania Raya. Bandar udara ini terletak 8 mil (13 km) barat pusat kota Edinburgh.
 Bandar Udara Edinburgh dikelola oleh BAA Limited, perusahaan yang juga mengelola London Heathrow, London Gatwick, London Stansted, Glasgow International, Aberdeen, dan Southampton.
 Bangunan terminalnya didesain oleh Robert Matthew, dikonstruksi pada 1977 dan diperlengkapi beberapa tahun terakhir, dengan fasilitas tempat parkir baru dan perlebaran hall kedatangan. Sebuah ATC baru selesai dibangun pada 2005.
 Terdapat rencana untuk perluasan bandar udara, dengan jumlah penumpang yang ditargetkan mencapai 20 juta per annum pada 2030.

@@ -1,11 +1,11 @@
 ---
 title: Qaboos dari Oman
 category: Kelahiran 1940
-summary: Sayyid Qaboos bin Sa’id Al Bu Sa’id (Arab: قابوس بن سعيد آل بو سعيد ; ) adalah Sultan Oman dari tahun 1970 hingga kematiannya pada tahun 2020.
-tags: kelahiran 1940, sultan oman, meninggal usia 79, qaboos
+summary: Sayyid Qaboos bin Sa’id Al Bu Sa’id (Arab: قابوس بن سعيد آل بو سعيد) adalah Sultan Oman dari tahun 1970 hingga kematiannya pada tahun 2020.
+tags: sultan oman, meninggal usia 79, qaboos
 ---
 
-Sayyid Qaboos bin Sa’id Al Bu Sa’id (Arab: قابوس بن سعيد آل بو سعيد ; ) adalah Sultan Oman dari tahun 1970 hingga kematiannya pada tahun 2020. Keturunan generasi keempat belas pendiri Dinasti Al Bu Sa'id, ia adalah pemimpin terlama di Timur Tengah dan dunia Arab pada saat kematiannya.
+Sayyid Qaboos bin Sa’id Al Bu Sa’id (Arab: قابوس بن سعيد آل بو سعيد) adalah Sultan Oman dari tahun 1970 hingga kematiannya pada tahun 2020. Keturunan generasi keempat belas pendiri Dinasti Al Bu Sa'id, ia adalah pemimpin terlama di Timur Tengah dan dunia Arab pada saat kematiannya.
 Satu-satunya putra Sultan Sa'id bin Taimur dari Muscat dan Oman, Qaboos dididik di Inggris. Setelah lulus dari Akademi Militer Kerajaan Sandhurst, ia bertugas sebentar di Angkatan Darat Britania Raya. Dia kembali ke Oman pada tahun 1966 dan ditempatkan di bawah tahanan rumah virtual oleh ayahnya. Pada tahun 1970, Qaboos naik ke tahta Oman setelah menggulingkan ayahnya sendiri dalam kudeta dengan dukungan Inggris. Negara itu kemudian dinamai kembali Kesultanan Oman.
 Sebagai Sultan, Qaboos menerapkan kebijakan modernisasi dan mengakhiri isolasi internasional Oman. Pemerintahannya menyaksikan peningkatan standar hidup dan pembangunan di negara itu, penghapusan perbudakan, akhir Pemberontakan Dhofar dan diundangkannya konstitusi Oman. Menderita kesehatan yang buruk di kemudian hari, Qaboos meninggal pada tahun 2020, menyebut Haitham bin Tariq Al Sa'id sebagai pewarisnya.
 ## Kehidupan awal dan pendidikan

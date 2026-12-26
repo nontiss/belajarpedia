@@ -1,11 +1,11 @@
 ---
 title: Ulin
 category: Pohon kayu
-summary: Ulin ( Eusideroxylon zwageri ) atau disebut juga dengan bulian atau kayu besi adalah pohon berkayu dan merupakan tanaman khas Asia Tenggara meliputi Indonesia (Sumatera & Kalimantan), Malaysia (Sabah & Sarawak), Filipina (Kepulauan Sulu).
-tags: pohon kayu, lauraceae, pohon kalimantan
+summary: Ulin (Eusideroxylon zwageri) atau disebut juga dengan bulian atau kayu besi adalah pohon berkayu dan merupakan tanaman khas Asia Tenggara meliputi Indonesia (Sumatera & Kalimantan), Malaysia (Sabah & Sarawak), Filipina (Kepulauan Sulu).
+tags: lauraceae, pohon kalimantan
 ---
 
-Ulin ( Eusideroxylon zwageri ) atau disebut juga dengan bulian atau kayu besi adalah pohon berkayu dan merupakan tanaman khas Asia Tenggara meliputi Indonesia (Sumatera & Kalimantan), Malaysia (Sabah & Sarawak), Filipina (Kepulauan Sulu). Ulin digolongkan ke dalam suku Lauraceae. Ulin memiliki tinggi pohon umumnya 30–35 m, diameter setinggi dada (DBH) 60–120 cm. Batang lurus berbanir, tajuk berbentuk bulat dan rapat serta memiliki percabangan yang mendatar.
+Ulin (Eusideroxylon zwageri) atau disebut juga dengan bulian atau kayu besi adalah pohon berkayu dan merupakan tanaman khas Asia Tenggara meliputi Indonesia (Sumatera & Kalimantan), Malaysia (Sabah & Sarawak), Filipina (Kepulauan Sulu). Ulin digolongkan ke dalam suku Lauraceae. Ulin memiliki tinggi pohon umumnya 30–35 m, diameter setinggi dada (DBH) 60–120 cm. Batang lurus berbanir, tajuk berbentuk bulat dan rapat serta memiliki percabangan yang mendatar.
 Telah ditemukan 4 (empat) varietas ulin di Kalimantan Barat yang dibedakan berdasarkan kegunaan dan warna batang yaitu:
 - Ulin tando dengan warna batang coklat kemerahan
 - Ulin lilin dengan batang coklat gelap

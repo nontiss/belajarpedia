@@ -20,7 +20,7 @@ Setelah berjalan jauh, sampailah mereka di sebuah hutan yang amat luas. Alangkah
 Pada saat itulah, sepasang suami istri itu hendak mulai menjalankan recananya ingin meninggalkan ketujuh anak mereka di tengahhutan itu.
 “Wahai anak-anakku! Kalian semua beristirahatlah di sini dulu. Aku dan ibu kalian ingin mencari sungai di sekitar hutanini, karena persediaan air minum kita sudah habis,” ujar sang Ayah.
 “Baik, Ayah!” jawab ketujuh anak itu serentak.
-“Jangan lama-lama ya, Ayah ... Ibu ...!’” sahut si Bungsu.
+“Jangan lama-lama ya, Ayah... Ibu...!’” sahut si Bungsu.
 “Iya, Anakku!” jawab sang Ibu lalu pergi mengikuti suaminya.
 Sementara itu, setelah menunggu beberapa lama dan kedua orangtua mereka belum juga kembali, ketujuh anak itu mulai gelisah. Mereka cemas kalau-kalau kedua orang tua mereka mendapat musibah. Akhirnya, si sulung pun mengajak keenam adiknya untuk pergi menyusul kedua orangtua mereka. Namun, sebelum meninggalkan tempat itu, anak ketiga tiba-tiba angkat bicara.
 “Abang! Tidak ada gunanya kita menyusul ayah dan ibu. Mereka sudah pergi meninggalkan kita semua,” kata anak ketiga.
@@ -33,7 +33,7 @@ Akhirnya ketujuh anak itu tidak jadi pergi menyusul kedua orangtuanya, apalagi h
 “Kalian tunggu di sini! Aku akan memanjat sebuah pohon yang tinggi. Barangkali dari atas pohon itu aku dapat melihat kepulan asap. Jika ada, itu pertanda bahwa di sana ada perkampungan,” kata si Sulung.
 Ternyata benar, ketika berada di atas pohon, si Sulung melihat ada kepulan asap dari kejauhan. Ia pun segera turun dari pohon dan mengajak keenam adiknya menuju ke arah kepulan asap tersebut. Setelah berjalan jauh, akhirnya sampailah mereka di sebuah perkampungan. Alangkah terkejutnya mereka ketika melihat sebuah rumah yang sangat besar berdiri tegak di pinggir kampung.
 “Hei lihatlah! Besar sekali rumah itu,” seru anak keempat.
-“Waaahhh ... jangan-jangan itu rumah raksasa,” sahut anak keenam.
+“Waaahhh... jangan-jangan itu rumah raksasa,” sahut anak keenam.
 Baru saja kata-kata itu terlepas dari mulutnya, tiba-tiba terdengar suara keras dari dalam rumah itu meminta mereka masuk ke dalam rumah. Beberapa saat kemudian, penghuni rumah itu pun keluar. Rupanya, dia adalah raksasa betina.
 “Hei, anak manusia! Kalian siapa?” tanya Raksasa Betina itu.
 “Kami tersesat, Tuan Raksasa! Orang tua kami meninggalkan kami di tengah hutan,” jawab si Sulung.

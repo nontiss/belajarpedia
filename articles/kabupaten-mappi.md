@@ -2,7 +2,7 @@
 title: Kabupaten Mappi
 category: Kabupaten Mappi
 summary: Kabupaten Mappi adalah salah satu kabupaten di provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Kepi, distrik Obaa.
-tags: kabupaten mappi, papua selatan, kabupaten di papua selatan, kabupaten, mappi
+tags: papua selatan, kabupaten di papua selatan, kabupaten, mappi
 ---
 
 Kabupaten Mappi adalah salah satu kabupaten di provinsi Papua Selatan, Indonesia. Ibu kota kabupaten ini terletak di Kepi, distrik Obaa. Kabupaten ini memiliki penduduk pada tahun 2024 sebanyak 114.153 jiwa, dengan penduduk terbanyak di distrik atau kecamatan Obaa, dan paling sedikit di kecamatan Yakomi.

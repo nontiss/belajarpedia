@@ -1,11 +1,11 @@
 ---
 title: Zat alir
 category: Fisika
-summary: Zat alir , zalir , benda mengalir , bendalir , ( ) atau fluida adalah segala jenis zat yang dapat mengalir dalam wujud gas maupun cairan. Berdasarkan pergerakannya, fluida dibedakan menjadi fluida statik dan fluida dinamik.
-tags: fisika, mekanika fluida
+summary: Zat alir, zalir, benda mengalir, bendalir, atau fluida adalah segala jenis zat yang dapat mengalir dalam wujud gas maupun cairan. Berdasarkan pergerakannya, fluida dibedakan menjadi fluida statik dan fluida dinamik.
+tags: mekanika fluida
 ---
 
-Zat alir , zalir , benda mengalir , bendalir , ( ) atau fluida adalah segala jenis zat yang dapat mengalir dalam wujud gas maupun cairan. Berdasarkan pergerakannya, fluida dibedakan menjadi fluida statik dan fluida dinamik. Fluida adalah sub-himpunan dari fase benda, termasuk cairan, gas, plasma, dan padat plastik. Fluida memiliki sifat tidak menolak terhadap perubahan bentuk dan kemampuan untuk mengalir (atau umumnya kemampuannya untuk mengambil bentuk dari wadah mereka). Sifat ini biasanya karena sebuah fungsi dari ketidakmampuan mereka mengadakan tegangan geser dalam ekuilibrium statik. Konsekuensi dari sifat ini adalah hukum Pascal yang menekankan pentingnya tekanan dalam menggolongkan bentuk fluida. Fluida adalah zat atau entitas yang terdeformasi secara berkesinambungan apabila diberi tegangan geser walau sekecil apa pun tegangan geser itu.
+Zat alir, zalir, benda mengalir, bendalir, atau fluida adalah segala jenis zat yang dapat mengalir dalam wujud gas maupun cairan. Berdasarkan pergerakannya, fluida dibedakan menjadi fluida statik dan fluida dinamik. Fluida adalah sub-himpunan dari fase benda, termasuk cairan, gas, plasma, dan padat plastik. Fluida memiliki sifat tidak menolak terhadap perubahan bentuk dan kemampuan untuk mengalir (atau umumnya kemampuannya untuk mengambil bentuk dari wadah mereka). Sifat ini biasanya karena sebuah fungsi dari ketidakmampuan mereka mengadakan tegangan geser dalam ekuilibrium statik. Konsekuensi dari sifat ini adalah hukum Pascal yang menekankan pentingnya tekanan dalam menggolongkan bentuk fluida. Fluida adalah zat atau entitas yang terdeformasi secara berkesinambungan apabila diberi tegangan geser walau sekecil apa pun tegangan geser itu.
 Berdasarkan arah tekanan menuji garis alirnya, fluida dibagi menjadi 2 jenis, yaitu fluida Newtonian dan fluida non-Newtonian. Fluida juga dibagi menjadi cairan dan gas. Cairan membentuk permukaan bebas (yaitu, permukaan yang tidak diciptakan oleh bentuk wadahnya), sedangkan gas tidak dapat membentuk permukaan secara bebas.
 ## Besaran fisika
 ## Massa jenis

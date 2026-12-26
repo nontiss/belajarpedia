@@ -1,24 +1,24 @@
 ---
 title: Alpha
 category: Greek letters
-summary: Alpha (uppercase , lowercase ) is the first letter of the Greek alphabet. In the system of Greek numerals, it has a value of one. Alpha is derived from the Phoenician letter aleph , whose name comes from the West Semitic word for 'ox'.
-tags: greek letters, vowel letters, alpha
+summary: Alpha (uppercase, lowercase) is the first letter of the Greek alphabet. In the system of Greek numerals, it has a value of one. Alpha is derived from the Phoenician letter aleph, whose name comes from the West Semitic word for 'ox'.
+tags: vowel letters, alpha
 ---
 
-Alpha (uppercase , lowercase ) is the first letter of the Greek alphabet. In the system of Greek numerals, it has a value of one. Alpha is derived from the Phoenician letter aleph , whose name comes from the West Semitic word for 'ox'. Letters that arose from alpha include the Latin letter and the Cyrillic letter .
+Alpha (uppercase, lowercase) is the first letter of the Greek alphabet. In the system of Greek numerals, it has a value of one. Alpha is derived from the Phoenician letter aleph, whose name comes from the West Semitic word for 'ox'. Letters that arose from alpha include the Latin letter and the Cyrillic letter.
 ## Uses
 ## Greek
-In Ancient Greek, alpha was pronounced and could be either phonemically long ([aː]) or short ([a]). Where there is ambiguity, long and short alpha are sometimes written with a macron and breve today: .
+In Ancient Greek, alpha was pronounced and could be either phonemically long ([aː]) or short ([a]). Where there is ambiguity, long and short alpha are sometimes written with a macron and breve today:.
 - = "a time"
 - = "tongue"
-In Modern Greek, vowel length has been lost, and all instances of alpha simply represent the open front unrounded vowel .
-In the polytonic orthography of Greek, alpha, like other vowel letters, can occur with several diacritic marks: any of three accent symbols ( ), and either of two breathing marks ( ), as well as combinations of these. It can also combine with the iota subscript ( ).
+In Modern Greek, vowel length has been lost, and all instances of alpha simply represent the open front unrounded vowel.
+In the polytonic orthography of Greek, alpha, like other vowel letters, can occur with several diacritic marks: any of three accent symbols, and either of two breathing marks, as well as combinations of these. It can also combine with the iota subscript.
 ## Greek grammar
-In the Attic–Ionic dialect of Ancient Greek, long alpha fronted to (eta). In Ionic, the shift took place in all positions. In Attic, the shift did not take place after epsilon, iota, and rho ( ; ). In Doric and Aeolic, long alpha is preserved in all positions.
-- Doric, Aeolic, Attic – Ionic , "country"
-- Doric, Aeolic – Attic, Ionic , "report"
-Privative a is the Ancient Greek prefix or , added to words to negate them. It originates from the Proto-Indo-European (syllabic nasal) and is cognate with English un- .
-Copulative a is the Greek prefix or . It comes from Proto-Indo-European .
+In the Attic–Ionic dialect of Ancient Greek, long alpha fronted to (eta). In Ionic, the shift took place in all positions. In Attic, the shift did not take place after epsilon, iota, and rho. In Doric and Aeolic, long alpha is preserved in all positions.
+- Doric, Aeolic, Attic – Ionic, "country"
+- Doric, Aeolic – Attic, Ionic, "report"
+Privative a is the Ancient Greek prefix or, added to words to negate them. It originates from the Proto-Indo-European (syllabic nasal) and is cognate with English un-.
+Copulative a is the Greek prefix or. It comes from Proto-Indo-European.
 ## Mathematics and science
 The letter alpha represents various concepts in physics and chemistry, including alpha radiation, angular acceleration, alpha particles, alpha carbon and strength of electromagnetic interaction (as fine-structure constant). Alpha also stands for thermal expansion coefficient of a compound in physical chemistry. In ethology, it is used to name the dominant individual in a group of animals. In aerodynamics, the letter is used as a symbol for the angle of attack of an aircraft and the word "alpha" is used as a synonym for this property.
 In astronomy, α is often used to designate the brightest star in a constellation.
@@ -30,8 +30,8 @@ In the International Phonetic Alphabet, the letter ɑ, which looks similar to th
 ## History and symbolism
 ## Origin
 The Phoenician alphabet was adopted for Greek in the early 8th century BC, perhaps in Euboea.
-The majority of the letters of the Phoenician alphabet were adopted into Greek with much the same sounds as they had had in Phoenician, but ʼāleph , the Phoenician letter representing the glottal stop ,
-was adopted as representing the vowel ; similarly, hē and ʽayin are Phoenician consonants that became Greek vowels, epsilon and omicron , respectively.
+The majority of the letters of the Phoenician alphabet were adopted into Greek with much the same sounds as they had had in Phoenician, but ʼāleph, the Phoenician letter representing the glottal stop,
+was adopted as representing the vowel; similarly, hē and ʽayin are Phoenician consonants that became Greek vowels, epsilon and omicron, respectively.
 ## Alpha and Omega
 As the first letter of the alphabet, Alpha as a Greek numeral came to represent the number 1.
 Therefore, Alpha, both as a symbol and term, is used to refer to the "first", or "primary", or "principal" (most significant) occurrence or status of a thing.

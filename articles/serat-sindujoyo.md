@@ -2,7 +2,7 @@
 title: Serat Sindujoyo
 category: Sejarah Jawa
 summary: Serat Sindujoyo adalah naskah sastra Jawa pesisir yang menggambarkan kehidupan sosial, keagamaan, dan historis masyarakat di kawasan pesisir timur Jawa, khususnya wilayah Giri (kini termasuk Gresik), pada periode pasca abad ke-17.
-tags: sejarah jawa, serat, sindujoyo
+tags: serat, sindujoyo
 ---
 
 ## Serat Sindujoyo
@@ -16,7 +16,7 @@ Menurut Balai Bahasa Surabaya, naskah ditulis pada hari Minggu Legi, bulan Ramel
 Kolofon juga mencantumkan penanggalan Jawa secara lengkap, termasuk wuku Landep dan sengkalan “gajah pitu sapta tunggal” yang merujuk pada angka tahun tersebut.
 ## Struktur dan bahasa
 Serat Sindujoyo terdiri atas 16 pupuh tembang dengan total sekitar 498 bait. Teksnya disusun dalam bentuk macapat dengan berbagai jenis tembang, antara lain Asmaradhana, Dhandhanggula, Pangkur, Durma, Mijil, Megatruh, Girisa (Girinata), dan Kinanthi.
-Bahasa yang digunakan merupakan bahasa Jawa dialek pesisir timur, khususnya Gresik. Salah satu ciri khasnya adalah penggunaan kata ganti esun (dari ingsun ) untuk menyebut diri sendiri, yang masih digunakan dalam masyarakat pesisir Gresik hingga kini.
+Bahasa yang digunakan merupakan bahasa Jawa dialek pesisir timur, khususnya Gresik. Salah satu ciri khasnya adalah penggunaan kata ganti esun (dari ingsun) untuk menyebut diri sendiri, yang masih digunakan dalam masyarakat pesisir Gresik hingga kini.
 ## Isi
 Secara umum, Serat Sindujoyo mengisahkan perjalanan hidup tokoh Pangaskarta, yang kemudian dikenal sebagai Sindujoyo. Ia merupakan putra Kyai Kening dan menjadi murid Sunan Prapen di Giri Kedaton.
 Setelah wafatnya Sunan Prapen, Pangaskarta bersama Imam Sujono melakukan pengembaraan untuk menuntut ilmu. Dalam perjalanan tersebut, ia mengalami berbagai peristiwa penting, termasuk keterlibatan dalam penangkapan Adipati Banyumas atas perintah raja Kartasura serta penerimaan gelar “Sindujoyo”.

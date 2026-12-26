@@ -2,7 +2,7 @@
 title: Cheddar
 category: British products with protected designation of origin
 summary: Cheddar is a natural cheese that is relatively hard, off-white (or orange if colourings such as annatto are added), and sometimes sharp-tasting. It originates from the village of Cheddar in Somerset, South West England.
-tags: british products with protected designation of origin, cheeses with protected designation of origin in the european union, cow's-milk cheeses, cheddar
+tags: cheeses with protected designation of origin in the european union, cow's-milk cheeses, cheddar
 ---
 
 Cheddar is a natural cheese that is relatively hard, off-white (or orange if colourings such as annatto are added), and sometimes sharp-tasting. It originates from the village of Cheddar in Somerset, South West England.
@@ -24,7 +24,7 @@ Cheddar was sometimes (and still can be found) packaged in black wax, but was mo
 ## Original-cheddar designation
 The Slow Food Movement has created a cheddar presidium, arguing that only three cheeses should be called "original cheddar". Their specifications, which go further than the "West Country Farmhouse Cheddar" PDO, require that cheddar be made in Somerset and with traditional methods, such as using raw milk, traditional animal rennet, and a cloth wrapping.
 ## Nutrition
-Cheddar cheese is 37% water, 34% fat, 23% protein, and 2% carbohydrates (table). In a reference amount of , cheddar cheese supplies 409 calories of food energy, and is a rich source (20% or more of the Daily Value, DV) of vitamin B 12 , vitamin A, riboflavin, calcium, selenium, and other dietary minerals (table).
+Cheddar cheese is 37% water, 34% fat, 23% protein, and 2% carbohydrates (table). In a reference amount of, cheddar cheese supplies 409 calories of food energy, and is a rich source (20% or more of the Daily Value, DV) of vitamin B 12, vitamin A, riboflavin, calcium, selenium, and other dietary minerals (table).
 ## International production
 ## Australia
 As of 2013, cheddar accounts for over 55% of the Australian cheese market, with average annual consumption around per person. Cheddar is so commonly found that the name is rarely used: instead, cheddar is sold by strength alone as e.g. "mild", "tasty" or "sharp".
@@ -38,10 +38,10 @@ Furthermore, a Protected Geographical Indication (PGI) was registered for Orkney
 Cheddar is used to make processed cheeses in block or square, sliced, individually-wrapped forms. However, many individually-wrapped products have since been changed to "cheese foods", a less-regulated term. Many cheese products are "cheddar flavored". Examples include Easy Cheese, a cheese-food packaged in a pressurised spray can; also, as packs of thins.
 Cheddar is one of several products used by the United States Department of Agriculture to track the status of America's overall dairy industry; reports are issued weekly detailing prices and production quantities.
 ## Records
-U.S. President Andrew Jackson once held an open house party at the White House at which he served a block of cheddar. The White House is said to have smelled of cheese for weeks. The real-life event was mentioned several times in The West Wing , with the White House staff participating in "Big Block of Cheese Day", a fictional workday on which White House Chief of Staff Leo McGarry encourages his staff to meet with fringe special interest groups that normally would not get attention from the White House.
+U.S. President Andrew Jackson once held an open house party at the White House at which he served a block of cheddar. The White House is said to have smelled of cheese for weeks. The real-life event was mentioned several times in The West Wing, with the White House staff participating in "Big Block of Cheese Day", a fictional workday on which White House Chief of Staff Leo McGarry encourages his staff to meet with fringe special interest groups that normally would not get attention from the White House.
 A cheese of was produced in Ingersoll, Ontario, in 1866 and exhibited in New York and Britain; it was described in the poem "Ode on the Mammoth Cheese Weighing over 7,000 Pounds" by Canadian poet James McIntyre.
 In 1893, farmers from the town of Perth, Ontario, produced the "mammoth cheese", which weighed for the Chicago World's Fair. It was to be exhibited at the Canadian display, but the mammoth cheese fell through the floor and was placed on a reinforced concrete floor in the Agricultural Building. It received the most journalistic attention at the fair and was awarded the bronze medal. A larger, Wisconsin cheese of was made for the 1964 New York World's Fair. A cheese this size would use the equivalent of the daily milk production of 16,000 cows.
-Oregon members of the Federation of American Cheese-makers created the largest cheddar in 1989. The cheese weighed .
+Oregon members of the Federation of American Cheese-makers created the largest cheddar in 1989. The cheese weighed.
 In 2012, Wisconsin cheese shop owner Edward Zahn discovered and sold a batch of unintentionally aged cheddar up to 40 years old, possibly "the oldest collection of cheese ever assembled and sold to the public". The old cheese has extensive crystallization on the outside and is "creamier and overwhelmingly sharp" on the inside.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Cheddar

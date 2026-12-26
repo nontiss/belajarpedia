@@ -1,15 +1,15 @@
 ---
 title: Daegu
 category: Kota di Korea Selatan
-summary: Daegu ( ; ), sebelumnya dieja Taegu dan secara resmi bernama Kota Metropolitan Daegu ( ), adalah sebuah kota di wilayah tenggara Korea Selatan.
-tags: kota di korea selatan, daegu
+summary: Daegu, sebelumnya dieja Taegu dan secara resmi bernama Kota Metropolitan Daegu, adalah sebuah kota di wilayah tenggara Korea Selatan.
+tags: daegu
 ---
 
-Daegu ( ; ), sebelumnya dieja Taegu dan secara resmi bernama Kota Metropolitan Daegu ( ), adalah sebuah kota di wilayah tenggara Korea Selatan. Kota ini merupakan wilayah aglomerasi perkotaan terbesar ketiga di Korea Selatan setelah Seoul dan Busan; kota metropolitan terbesar keempat di negara tersebut dengan jumlah penduduk lebih dari 2,3 juta jiwa; serta kota terbesar kedua setelah Busan di kawasan Yeongnam. Daegu beserta wilayah Provinsi Gyeongsang Utara di sekelilingnya kerap disebut sebagai kawasan Daegu-Gyeongbuk, dengan total populasi melebihi 5 juta jiwa.
+Daegu, sebelumnya dieja Taegu dan secara resmi bernama Kota Metropolitan Daegu, adalah sebuah kota di wilayah tenggara Korea Selatan. Kota ini merupakan wilayah aglomerasi perkotaan terbesar ketiga di Korea Selatan setelah Seoul dan Busan; kota metropolitan terbesar keempat di negara tersebut dengan jumlah penduduk lebih dari 2,3 juta jiwa; serta kota terbesar kedua setelah Busan di kawasan Yeongnam. Daegu beserta wilayah Provinsi Gyeongsang Utara di sekelilingnya kerap disebut sebagai kawasan Daegu-Gyeongbuk, dengan total populasi melebihi 5 juta jiwa.
 Daegu terletak di pedalaman tenggara Korea, berjarak sekitar 80 km dari garis pantai, serta berdekatan dengan aliran Sungai Geumho dan anak sungai utamanya, Sungai Nakdong, di wilayah Gyeongsang. Cekungan Daegu merupakan dataran rendah utama di kawasan Yeongnam. Pada zaman kuno, wilayah Daegu merupakan bagian dari konfederasi proto-kerajaan Jinhan. Wilayah ini kemudian berada di bawah kekuasaan Silla, yang berhasil mempersatukan Semenanjung Korea. Selama era Joseon, Daegu berstatus sebagai ibu kota Provinsi Gyeongsang, salah satu dari delapan provinsi tradisional di Korea.
 Daegu pernah menjadi salah satu motor penggerak perekonomian Korea Selatan sepanjang era 1960-an hingga 1980-an. Iklim subtropis basah di Daegu sangat ideal bagi budidaya tanaman apel berkualitas tinggi, sehingga kota ini mendapat julukan "Kota Apel". Daegu juga dijuluki sebagai "Kota Tekstil" karena sektor tekstil sempat menjadi tulang punggung manufaktur utamanya. Melalui pembentukan Kawasan Ekonomi Bebas Daegu-Gyeongbuk, Daegu kini mengalihkan fokus pembangunannya pada pengembangan industri mode serta sektor industri berteknologi tinggi.
 ## Sejarah
-Daegu merupakan bekas ibu kota provinsi Gyeongsang dari tahun 1392 hingga tahun 1896. Pada tahun 1980-an, Daegu menjadi Kota Khusus Korea atau Kota yang Diperintah Langsung ( Jikhalsi ) tingkat provinsi yang dikelola secara terpisah, dan didesain ulang menjadi Kota Metropolitan ( Gwangyeoksi ) pada tahun 1995.
+Daegu merupakan bekas ibu kota provinsi Gyeongsang dari tahun 1392 hingga tahun 1896. Pada tahun 1980-an, Daegu menjadi Kota Khusus Korea atau Kota yang Diperintah Langsung (Jikhalsi) tingkat provinsi yang dikelola secara terpisah, dan didesain ulang menjadi Kota Metropolitan (Gwangyeoksi) pada tahun 1995.
 Daegu adalah kota terbesar di wilayah Gyeongsang Utara. Selama Dinasti Joseon, kota ini menjadi pusat administratif, ekonomi, dan budaya seluruh wilayah Gyeongsang, yang sebagian besar perannya sekarang diambil alih oleh Busan di Gyeongsang Selatan.
 Selama Perang Korea, banyak pertempuran sengit terjadi di sekitar Sungai Nakdong. Namun, Daegu berada di dalam Perimeter Busan, dan oleh karena itu tetap berada di tangan Korea Selatan selama perang. Setelah perang, kota ini mengalami pertumbuhan yang signifikan, dan populasinya meningkat lebih dari sepuluh kali lipat sejak saat itu.
 Pada 18 Februari, 2003, seorang pria membakar kereta Kereta Bawah Tanah Metropolitan Daegu yang berhenti di stasiun Jungangno. Kebakaran ini menewaskan sekitar 200 orang, menjadikannya sebagai kebakaran kereta bawah tanah Daegu dan salah satu bencana terburuk di Korea Selatan sejak akhir Perang Korea.
@@ -21,7 +21,7 @@ Karena terletak dalam "basin", Daegu lebih panas dari tempat di Korea lainnya pa
 Daegu merupakan kota yang konservatif. Pada pemilihan parlemen 2004, Daegu memilih anggota konservatif Grand National Party untuk setiap kursi di kota.
 Industri utama Daegu adalah tekstil, logam dan mesin. Kualitas apel yang dikembangkan di sini dikenal di sekitar Asia Timur.
 ## Taman Duryu
-Berada di area seluas 170 km 2 , dilengkapi dengan berbagai macam arena permainan, gedung pertunjukkan dan pameran seni dan budaya serta outdoor music hall.
+Berada di area seluas 170 km 2, dilengkapi dengan berbagai macam arena permainan, gedung pertunjukkan dan pameran seni dan budaya serta outdoor music hall.
 ## Gunung Palgong
 Gunung ini memiliki ketinggian 1.192 meter dpl. Di area gunung ini terdapat berbagai macam situs agama Budha (patung, kuil dan pagoda) dan benteng kuno. Terdapat patung Buddha yang bernama Gatbawi yang dipercaya bisa mendatangkan kesuburan sehingga banyak dikunjungi gadis-gadis.
 ## Pembagian administratif

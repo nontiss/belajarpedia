@@ -1,11 +1,11 @@
 ---
 title: Banjarsari, Ciamis
 category: Ensiklopedia
-summary: Banjarsari ( , ) adalah sebuah kecamatan di Kabupaten Ciamis, Jawa Barat, Indonesia. Pusat pemerintahan kecamatan terletak di Desa Sukasari. Kecamatan ini terdiri dari 12 desa.
+summary: Banjarsari adalah sebuah kecamatan di Kabupaten Ciamis, Jawa Barat, Indonesia. Pusat pemerintahan kecamatan terletak di Desa Sukasari. Kecamatan ini terdiri dari 12 desa.
 tags: banjarsari, ciamis
 ---
 
-Banjarsari ( , ) adalah sebuah kecamatan di Kabupaten Ciamis, Jawa Barat, Indonesia. Pusat pemerintahan kecamatan terletak di Desa Sukasari. Kecamatan ini terdiri dari 12 desa. Sebutan yang pernah populer untuk kecamatan ini adalah "Kota Nyari" yang merupakan akronim dari; "nyaman", "asri", "rindang", dan "indah". Kini istilah tersebut tidak lagi terlalu menggema. Sebagai bukti keberadaannya, didirikanlah Sekolah Dasar Negeri (SDN) Kotanyari yang merupakan nama lain dari Sekolah Dasar Negeri 2 Banjarsari, sebuah sekolah dasar yang cukup baik, menyusul SD Negeri 9 Banjarsari (sekarang dikenal sebagai SD Negeri 1 Banjarsari).
+Banjarsari adalah sebuah kecamatan di Kabupaten Ciamis, Jawa Barat, Indonesia. Pusat pemerintahan kecamatan terletak di Desa Sukasari. Kecamatan ini terdiri dari 12 desa. Sebutan yang pernah populer untuk kecamatan ini adalah "Kota Nyari" yang merupakan akronim dari; "nyaman", "asri", "rindang", dan "indah". Kini istilah tersebut tidak lagi terlalu menggema. Sebagai bukti keberadaannya, didirikanlah Sekolah Dasar Negeri (SDN) Kotanyari yang merupakan nama lain dari Sekolah Dasar Negeri 2 Banjarsari, sebuah sekolah dasar yang cukup baik, menyusul SD Negeri 9 Banjarsari (sekarang dikenal sebagai SD Negeri 1 Banjarsari).
 ## Geografi
 ## Batas wilayah
 Secara geografis, Kecamatan Banjarsari dikelilingi oleh beberapa kecamatan lainnya, baik itu yang masih berada dalam lingkup Kabupaten Ciamis, maupun Kabupaten Pangandaran, kecamatan-kecamatan tersebut di antaranya adalah:

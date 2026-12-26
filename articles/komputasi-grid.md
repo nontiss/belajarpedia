@@ -2,7 +2,7 @@
 title: Komputasi grid
 category: Komputasi terdistribusi
 summary: Komputasi grid adalah penggunaan sumber daya yang melibatkan banyak komputer yang terdistribusi dan terpisah secara geografis untuk memecahkan persoalan komputasi dalam skala besar.
-tags: komputasi terdistribusi, artikel yang perlu diperbaiki bertopik teknologi informasi, komputasi
+tags: artikel yang perlu diperbaiki bertopik teknologi informasi, komputasi
 ---
 
 Komputasi grid adalah penggunaan sumber daya yang melibatkan banyak komputer yang terdistribusi dan terpisah secara geografis untuk memecahkan persoalan komputasi dalam skala besar.

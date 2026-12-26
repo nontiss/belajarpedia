@@ -2,7 +2,7 @@
 title: 1903 World Series
 category: Boston Red Sox postseason
 summary: The 1903 World Series was the first modern World Series to be played in Major League Baseball.
-tags: boston red sox postseason, pittsburgh pirates postseason, world series, world, series
+tags: pittsburgh pirates postseason, world series, world, series
 ---
 
 The 1903 World Series was the first modern World Series to be played in Major League Baseball. It matched the American League (AL) champion Boston Americans (now the Boston Red Sox) against the National League (NL) champion Pittsburgh Pirates in a best-of-nine series, with Boston prevailing five games to three, winning the last four. This was the first major professional sports championship ever won by a Boston-based team. The first three games were played in Boston, the next four in Allegheny (home of the Pirates), and the eighth (last) game in Boston.
@@ -16,7 +16,7 @@ The Series brought the new American League prestige and proved its best could be
 ## A new league
 In 1901, Ban Johnson, president of the Western League, a minor league organization, formed the American League to take advantage of the National League's 1900 contraction from twelve teams to eight. Johnson and fellow owners raided the National League and signed away many star players, including Cy Young and Jimmy Collins. Johnson had a list of 46 National Leaguers he targeted for the American League; by 1902, all but one had made the jump.
 ## The teams
-The Pirates won their third straight pennant in 1903 thanks to a powerful lineup that included legendary shortstop Honus Wagner, who hit .355 and drove in 101 runs, player-manager Fred Clarke, who hit .351, and Ginger Beaumont, who hit .341 and led the league in hits and runs. The Pirates' pitching was weaker than it had been in previous years but boasted 24-game winner Deacon Phillippe and 25-game winner Sam Leever.
+The Pirates won their third straight pennant in 1903 thanks to a powerful lineup that included legendary shortstop Honus Wagner, who hit.355 and drove in 101 runs, player-manager Fred Clarke, who hit.351, and Ginger Beaumont, who hit.341 and led the league in hits and runs. The Pirates' pitching was weaker than it had been in previous years but boasted 24-game winner Deacon Phillippe and 25-game winner Sam Leever.
 ## Matchups
 ## Game 1
 The Pirates started Game 1 strong, scoring six runs in the first four innings, and held on to win the first World Series game in modern baseball history. They extended their lead to 7–0 on an inside-the-park home run by Jimmy Sebring in the seventh, the first home run in World Series history. Boston scored a few runs in the last three innings, but it was too little, too late; they ended up losing 7–3 in the first ever World Series game. Both Phillippe and Young threw complete games, with Phillippe striking out ten and Young fanning five, but Young also gave up twice as many hits and allowed three earned runs to Phillippe's two.

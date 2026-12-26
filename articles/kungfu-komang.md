@@ -2,7 +2,7 @@
 title: Kungfu Komang
 category: Manhwa
 summary: Kungfu Komang (무술소년 꼬망) adalah manhwa komedi yang dikarang oleh In Seo Park dan Sang Choi, pengarang dari Korea. Kungfu Komang saat ini telah terbit sampai volume 39 di Indonesia, diterbitkan oleh Elex Media Komputindo.
-tags: manhwa, kungfu, komang
+tags: kungfu, komang
 ---
 
 Kungfu Komang (무술소년 꼬망) adalah manhwa komedi yang dikarang oleh In Seo Park dan Sang Choi, pengarang dari Korea. Kungfu Komang saat ini telah terbit sampai volume 39 di Indonesia, diterbitkan oleh Elex Media Komputindo.

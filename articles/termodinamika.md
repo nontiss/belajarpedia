@@ -2,7 +2,7 @@
 title: Termodinamika
 category: Termodinamika
 summary: Termodinamika merupakan salah satu cabang fisika yang membahas mengenai perubahan energi panas menjadi bentuk energi lain. Hukum pertama termodinamika dan hukum termodinamika kedua menjadi acuan dalam membahas mengenai perubahan energi.
-tags: termodinamika, 1000 artikel penting wikipedia
+tags:
 ---
 
 Termodinamika merupakan salah satu cabang fisika yang membahas mengenai perubahan energi panas menjadi bentuk energi lain. Hukum pertama termodinamika dan hukum termodinamika kedua menjadi acuan dalam membahas mengenai perubahan energi. Pengukuran di dalam termodinamika tidak dinyatakan dengan besaran mikroskopis melainkan dengan besaran makroskopis. Termodinamika membahas mengenai hubungan antara energi, panas, kerja, entropi dan kespontanan proses. Termodinamika berhubungan dekat dengan mekanika statistika di mana hubungan termodinamika berasal. Asal kata termodinamika adalah dari dua kata bahasa Yunani yaitu thermos yang artinya panas dan dynamic yang artinya perubahan.

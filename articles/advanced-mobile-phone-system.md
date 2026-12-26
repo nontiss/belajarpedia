@@ -1,11 +1,11 @@
 ---
 title: Advanced Mobile Phone System
 category: First generation mobile telecommunications
-summary: Advanced Mobile Phone System ( AMPS ) was an analog mobile phone system standard originally developed by Bell Labs and later modified in a cooperative effort between Bell Labs and Motorola.
-tags: first generation mobile telecommunications, history of mobile phones, mobile radio telephone systems, advanced, mobile
+summary: Advanced Mobile Phone System (AMPS) was an analog mobile phone system standard originally developed by Bell Labs and later modified in a cooperative effort between Bell Labs and Motorola.
+tags: history of mobile phones, mobile radio telephone systems, advanced, mobile
 ---
 
-Advanced Mobile Phone System ( AMPS ) was an analog mobile phone system standard originally developed by Bell Labs and later modified in a cooperative effort between Bell Labs and Motorola. It was officially introduced in the Americas on October 13, 1983, and was deployed in many other countries, including Israel in 1986, Australia in 1987, Singapore in 1988, and Pakistan in 1990.
+Advanced Mobile Phone System (AMPS) was an analog mobile phone system standard originally developed by Bell Labs and later modified in a cooperative effort between Bell Labs and Motorola. It was officially introduced in the Americas on October 13, 1983, and was deployed in many other countries, including Israel in 1986, Australia in 1987, Singapore in 1988, and Pakistan in 1990.
 AMPS ran on the 800-850 MHz UHF radio spectrum band. Audio was transmitted using wide 30 kHz channels, although in later years a narrowband variant, also called NAMPS, was made with reduced 10 kHz channels. in North America (and other locales) through the 1980s and into the 2000s. As of February 18, 2008, carriers in the United States were no longer required to support AMPS, and companies such as AT&T and Verizon Communications have discontinued this service permanently. AMPS was discontinued in Australia in September 2000, in India in October 2004 in Israel in January 2010, and in Brazil in 2010.
 ## Standards
 AMPS was originally standardized by American National Standards Institute (ANSI) as EIA/TIA/IS-3. EIA/TIA/IS-3 was superseded by EIA/TIA-553 and TIA interim standard with digital technologies. The cost of wireless service became so low that phone cloning, an illegal method to bypass call charges, has virtually disappeared.

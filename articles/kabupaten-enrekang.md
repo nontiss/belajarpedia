@@ -2,7 +2,7 @@
 title: Kabupaten Enrekang
 category: Kabupaten Enrekang
 summary: Kabupaten Enrekang (اࣣنْرࣣيكَڠ)(ᨕᨙᨋᨙᨀ) adalah salah satu kabupaten di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Enrekang.
-tags: kabupaten enrekang, kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, enrekang
+tags: kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, enrekang
 ---
 
 Kabupaten Enrekang (اࣣنْرࣣيكَڠ)(ᨕᨙᨋᨙᨀ) adalah salah satu kabupaten di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Enrekang. Kabupaten ini memiliki luas wilayah 1.786,01 km2 dan jumlah penduduk tahun 2021 sebanyak 225.172 jiwa.

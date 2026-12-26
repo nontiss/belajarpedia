@@ -2,7 +2,7 @@
 title: Pasukan Gerak Umum
 category: Penegakan hukum di Malaysia
 summary: Pasukan Gerak Umum (Di Malaysia digelar sebagai Pasukan Gerakan Am, PGA) merupakan satuan paramiliter daripada jajaran Kepolisian Kerajaan Malaysia (PDRM).
-tags: penegakan hukum di malaysia, pasukan, gerak
+tags: pasukan, gerak
 ---
 
 Pasukan Gerak Umum (Di Malaysia digelar sebagai Pasukan Gerakan Am, PGA) merupakan satuan paramiliter daripada jajaran Kepolisian Kerajaan Malaysia (PDRM). Ia merupakan elemen tempur PDRM bagi mengandalkan operasi yang bersifat punitive dengan tujuan untuk memberi tekanan terhadap sebarang bentuk pakatan bersenapan, subversif, pemberontakan dan gangguan yang berlaku di dalam Malaysia. Satuan ini bermobilitas tinggi dengan kebolehan bergerak dalam apa jua keadaan persekitaran.

@@ -2,7 +2,7 @@
 title: Anak-anak Gebelawi
 category: Novel
 summary: Anak-anak Gebelawi adalah judul novel yang ditulis oleh seorang novelis Mesir, Naguib Mahfouz.
-tags: novel, gebelawi
+tags: gebelawi
 ---
 
 Anak-anak Gebelawi adalah judul novel yang ditulis oleh seorang novelis Mesir, Naguib Mahfouz. Seorang teolog Mesir, Sheik Omar Abdul Rahman, memberikan komentar bahwa seandainya Mahfouz telah dihukum karena menulis novel ini, maka Salman Rushdie tentunya tidak akan berani menerbitkan novelnya. Para ekstrimis Islam yang lantas menganggap komentar ini sebagai fatwa (sesuatu yang dibantah oleh Sheik Omar), berusaha membunuh Mahfouz. Namun Mahfouz bertahan dan terus menerus dikawal.
@@ -12,7 +12,7 @@ Nama Al-Gabalawi juga tidak sembarangan dipilih: ia berasal dari kata jabala yan
 Al-Gabalawi memiliki lima anak, Idris, Abbas, Ridlwan, Jalil, dan Adham (baca: Ad-ham). Mereka berasal dari satu ibu, kecuali ibu Adham, yang berasal dari budak yang dikawininya.
 Dan Al-Gabalawi memilih Adham, sang bungsu, sebagai pengelola wakaf. Idris, sebagai anak tertua, marah besar dan menentang!
 Dalam kisah kitab suci, Allah memilih manusia yang berasal dari tanah yang dalam dakwaan Iblis adalah unsur yang hina sebagai khalifah (pengganti) Allah di bumi (baca surat Al-Baqarah ayat 30), sebagaimana Al-Gabalawi memilih Adham yang lahir dari seorang budak yang dihinakan oleh saudara-saudara tirinya. Sebagai Iblis melawan Allah (surat Al-A'raf ayat 12), Idris pun menentang keras ayahnya. Ia merasa paling berhak atas jabatan sebagai pengelola tanah wakaf.
-Tuhan memilih Adam sebagai khalifahnya karena Ia telah mengajarinya ilmu pengetahuan (Surat Al-Baqarah 31-33) sebagaimana Al-Gabalawi memilih Adham karena ia bisa menulis dan berhitung. Mahfouz menuliskan kata-kata Al-Gabalawi, " Adham mengetahui tabiat penyewa (wakaf), hafal banyak nama mereka, dan yang lebih penting lagi, Adham bisa menulis dan berhitung ." Mendengar alasan itu, semua anak Al-Gabalawi taat, tapi Idris terus saja menentang (hlm. 14).
+Tuhan memilih Adam sebagai khalifahnya karena Ia telah mengajarinya ilmu pengetahuan (Surat Al-Baqarah 31-33) sebagaimana Al-Gabalawi memilih Adham karena ia bisa menulis dan berhitung. Mahfouz menuliskan kata-kata Al-Gabalawi, " Adham mengetahui tabiat penyewa (wakaf), hafal banyak nama mereka, dan yang lebih penting lagi, Adham bisa menulis dan berhitung." Mendengar alasan itu, semua anak Al-Gabalawi taat, tapi Idris terus saja menentang (hlm. 14).
 Dua kisah persidangan itu berakhir sama. Baik keputusan Allah maupun Al-Gabalawi tidak bisa dibantah. Adam menjadi khalifah di bumi, pun Adham menggantikan ayahnya mengurus wakaf. Iblis harus pergi dari surga, pun Idris diusir dari Rumah Besar itu.
 Di sinilah, para ulama agama tak bisa menerima Al-Gabalawi sebagai personifikasi Tuhan, sebagaimana pendukung Gamal Abd. Nasser tersengat marah jika Al-Gabalawi adalah personifikasi Nasser. Padahal pembaca sendiri bisa memilih tafsir apa yang hendak disampaikan novel ini.
 Setelah Idris diusir, Adham menjalani tugasnya menggantikan peran Al-Gabalawi di wakaf. Ia menikah dengan seorang gadis bernama Umaymah. Lagi-lagi Mahfouz tidak sembarangan memilih nama Umaymah, yang berasal dari kata umm, berarti ibu, sebagaimana Hawa (Eva) diyakini sebagai ibu umat manusia. Mereka menikmati kesenangan dan kedamaian di Rumah Besar.

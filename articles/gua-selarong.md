@@ -1,11 +1,11 @@
 ---
 title: Gua Selarong
 category: Kabupaten Bantul
-summary: Gua Selarong ( ) atau bisa disebut Gua Diponegoro , adalah gua bersejarah sekaligus tempat wisata alam dan religi yang terletak di Pajangan, Bantul, Daerah Istimewa Yogyakarta, Indonesia.
-tags: kabupaten bantul, tempat wisata di kabupaten bantul, gua di indonesia, selarong
+summary: Gua Selarong atau bisa disebut Gua Diponegoro, adalah gua bersejarah sekaligus tempat wisata alam dan religi yang terletak di Pajangan, Bantul, Daerah Istimewa Yogyakarta, Indonesia.
+tags: tempat wisata di kabupaten bantul, gua di indonesia, selarong
 ---
 
-Gua Selarong ( ) atau bisa disebut Gua Diponegoro , adalah gua bersejarah sekaligus tempat wisata alam dan religi yang terletak di Pajangan, Bantul, Daerah Istimewa Yogyakarta, Indonesia.
+Gua Selarong atau bisa disebut Gua Diponegoro, adalah gua bersejarah sekaligus tempat wisata alam dan religi yang terletak di Pajangan, Bantul, Daerah Istimewa Yogyakarta, Indonesia.
 Gua Selarong memiliki panjang 2,9 m, tinggi 1,12 m, serta lebar 92 cm. Terdapat dua gua pada Gua Selarong, yakni Gua Kakung untuk Pangeran Diponegoro, dan Gua Putri untuk selirnya Raden Ayu Ratnaningsih.
 ## Perjuangan Pangeran Diponegoro di Selarong
 Pada tanggal 21 Juli 1825, pasukan Belanda pimpinan asisten Residen Chevallier mengepung rumah Pangeran Diponegoro di Tegalrejo untuk menangkap Pangeran Diponegoro. Akan tetapi Pangeran Diponegoro berhasil meloloskan diri dan menuju ke Selarong. Di tempat tersebut secara diam-diam telah dipersiapkan untuk dijadikan markas besar. Selarong sendiri merupakan desa strategis yang terletak di kaki bukit kapur, berjarak sekitar enam pal (sekitar 9 km) dari Kota Yogyakarta. Setelah Peristiwa di Tegalrejo sampai ke Kraton, banyak kaum bangsawan yang meninggalkan istana dan bergabung dengan Pangeran Diponegoro. Mereka adalah anak cucu dari Sultan Hamengkubuwono I, Hamengkubuwono II, dan Hamengkubuwono III yang berjumlah tidak kurang dari 77 orang dan ditambah pengikutnya.

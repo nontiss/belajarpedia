@@ -1,11 +1,11 @@
 ---
 title: Grand Theft Auto: Vice City
 category: Buku pelajaran
-summary: Grand Theft Auto: Vice City ( GTA:VC ) adalah permainan video keempat dari waralaba Grand Theft Auto .
+summary: Grand Theft Auto: Vice City (GTA:VC) adalah permainan video keempat dari waralaba Grand Theft Auto.
 tags: grand, theft
 ---
 
-Grand Theft Auto: Vice City ( GTA:VC ) adalah permainan video keempat dari waralaba Grand Theft Auto .
+Grand Theft Auto: Vice City (GTA:VC) adalah permainan video keempat dari waralaba Grand Theft Auto.
 ## Kendaraan
 Secara total, ada sekitar 114 jenis kendaraan dalam permainan (termasuk non-bermanuver kendaraan dan dikendalikan dengan remote control kendaraan), dibandingkan dengan perkiraan 85 di GTA III. Taksi, mobil dan kapal kembali dari permainan (bersama dengan banyak orang lain), sedangkan tambahan baru termasuk helikopter dan sepeda motor (larangan seluruh kota pada tahun 2001 di GTA III dilarang penggunaannya di Liberty City). Fisika Mobil dan fitur relatif mirip dengan GTA III, dan beberapa mobil yang ditambahkan ke permainan, termasuk varian sporty dari mobil mewah, sementara beberapa kendaraan dari permainan yang sangat dimodifikasi.
 Pesawat Skimmer adalah satu-satunya yang dapat diterbangi pesawat sayap tetap di Vice City, dan karena fitur ponton dan biasanya ditemukan dalam air, itu adalah sebuah pesawat terbang air, jenis pesawat amfibi. Hal ini dapat mendarat di mana saja, berbeda dengan jet di Grand Theft Auto: San Andreas. Telah dicatat bahwa desain Skimmer adalah hampir persis seperti pesawat Dodo di GTA III. Performa kendaraan bervariasi dengan lokasi, beberapa kendaraan berperforma lebih baik off-road atau di jalan, sementara yang lain melakukan lebih baik di udara atau di darat.

@@ -1,11 +1,11 @@
 ---
 title: Toyota Starlet
 category: Kendaraan Toyota
-summary: Toyota Starlet adalah mobil yang diproduksi oleh Toyota Motor Corporation, Japan dari tahun 1973 sampai 1999. Pada awalnya Starlet merupakan versi lebih mahal dari Toyota Publica, dan disebut Publica Starlet .
-tags: kendaraan toyota, hatchback, toyota, starlet
+summary: Toyota Starlet adalah mobil yang diproduksi oleh Toyota Motor Corporation, Japan dari tahun 1973 sampai 1999. Pada awalnya Starlet merupakan versi lebih mahal dari Toyota Publica, dan disebut Publica Starlet.
+tags: hatchback, toyota, starlet
 ---
 
-Toyota Starlet adalah mobil yang diproduksi oleh Toyota Motor Corporation, Japan dari tahun 1973 sampai 1999. Pada awalnya Starlet merupakan versi lebih mahal dari Toyota Publica, dan disebut Publica Starlet .
+Toyota Starlet adalah mobil yang diproduksi oleh Toyota Motor Corporation, Japan dari tahun 1973 sampai 1999. Pada awalnya Starlet merupakan versi lebih mahal dari Toyota Publica, dan disebut Publica Starlet.
 Starlet yang sebenarnya (tanpa nama Publica) diluncurkan pada tahun 1978 berbentuk Hatchback 3 dan 5 pintu.
 Pasar yang besar untuk Starlet adalah Jepang, Indonesia, Amerika Tengah, dan beberapa negara Eropa seperti Belanda, Belgia, Swiss, dan Yunani.
 Setelah Starlet dihentikan produksinya pada tahun 1999, posisinya digantikan oleh Toyota Echo (1999) dan Toyota Yaris (2006). Di Indonesia, Starlet secara langsung diteruskan dengan sedan Toyota Soluna, sebelum munculnya Yaris pada 2006.
@@ -20,7 +20,7 @@ Untuk pasar export, Starlet hadir dalam model Standard and XL bermesin 1000 cc, 
 ## Starlet (Seri 80) (1990-1998)
 Model ini menggunakan platform P80 dengan design body yang lebih bulat dari model sebelumnya. Untuk pasar Jepang, Starlet mendapat mesin baru 16 valve 4E-F (karburator), 4E-FE (injection), dan 4E-FTE (injection, turbo). Starlet export tetap menggunakan mesin 1E, 2E, atau 2E-E. Mesin diesel 1N dipasang pada Starlet di Jepang dan beberapa negara di Eropa. Starlet untuk pasar Jepang dan Indonesia memiliki garnish pada bagasi sehingga pelat nomor belakang dipasang di bumper, sedangkan untuk negara-negara lainnya, pelat nomor dipasang pada panel bagasi karena tidak memiliki garnish.
 Model ini dikenal di Indonesia dengan sebutan Starlet Bakpao atau Starlet Kapsul karena bentuknya yang membulat. Sebutan "Bakpao" juga digunakan kembali untuk generasi pertama Toyota Yaris (2006-2012).
-Variant Starlet JDM (Japanese Domestic Market) adalah Soleil, Soleil L (yang paling laku), S, X Limited, Canvas Top, Gi, dan GT Turbo . Gi dan GT memiliki standard body kit dan jok depan bucket yang sporty, serta lampu belakang dan garnish yang berbeda dari model lainnya. Mulai tahun 1992, semua Starlet di Jepang menggunakan injection.
+Variant Starlet JDM (Japanese Domestic Market) adalah Soleil, Soleil L (yang paling laku), S, X Limited, Canvas Top, Gi, dan GT Turbo. Gi dan GT memiliki standard body kit dan jok depan bucket yang sporty, serta lampu belakang dan garnish yang berbeda dari model lainnya. Mulai tahun 1992, semua Starlet di Jepang menggunakan injection.
 Starlet versi export adalah 1.0 Standard, 1.0 XL, 1.3 XL, dan 1.3 S. Di Eropa Starlet menggunakan mesin 2E-E dengan injection, sehingga nama variant-nya 1.3 i, 1.3 XLi, dan 1.3 Si. Model 1.0 GL dan 1.3 GLi untuk pasar Inggris memiliki standar sunroof.
 Di Indonesia, Starlet dipasarkan dalam variant 1.0 XL, 1.3 SE, dan 1.3 SE Limited yang kemudian menjadi 1.3 SE-G pada tahun 1992. SE-G memiliki interior yang mewah seperti X Limited, serta lampu belakang dan garnish seperti Gi dan GT versi facelift.
 Pada tahun 1996, SE dan SE-G mendapat facelift kembali dengan kap mesin dan body kit yang sama seperti Gi. Model ini disebut Fantastic Starlet dan dijuluki "Turbo Look" karena bentuk kap mesinnya.

@@ -1,11 +1,11 @@
 ---
 title: Prangko
 category: Filateli
-summary: Prangko (dari , "dengan ongkos kirim yang dibayar oleh pengirim") adalah label atau carik, atau teraan di atas kertas dengan bentuk dan ukuran tertentu, baik bergambar maupun tidak bergambar, yang memuat nama negara penerbit atau tanda gamb
-tags: filateli, pos, prangko
+summary: Prangko (dari, "dengan ongkos kirim yang dibayar oleh pengirim") adalah label atau carik, atau teraan di atas kertas dengan bentuk dan ukuran tertentu, baik bergambar maupun tidak bergambar, yang memuat nama negara penerbit atau tanda gamb
+tags: pos, prangko
 ---
 
-Prangko (dari , "dengan ongkos kirim yang dibayar oleh pengirim") adalah label atau carik, atau teraan di atas kertas dengan bentuk dan ukuran tertentu, baik bergambar maupun tidak bergambar, yang memuat nama negara penerbit atau tanda gambar yang merupakan ciri khas negara penerbit, dan mempunyai nilai nominal tertentu berupa angka dan/atau huruf. Prangko ditempelkan pada amplop, kartu pos, atau benda pos lainnya sebelum dikirim. Pembayaran menggunakan prangko menjadi cara pembayaran yang paling populer dibanding cara lain, seperti menggunakan aerogram. Prangko pertama kali diperkenalkan pada tanggal 1 Mei 1840 di Britania Raya sebagai reformasi pos oleh Rowland Hill. Oleh karena itu sampai sekarang Britania Raya mendapat perlakuan khusus. Negara ini adalah satu-satunya negara yang tidak perlu mencantumkan nama negara di atas prangko.
+Prangko (dari, "dengan ongkos kirim yang dibayar oleh pengirim") adalah label atau carik, atau teraan di atas kertas dengan bentuk dan ukuran tertentu, baik bergambar maupun tidak bergambar, yang memuat nama negara penerbit atau tanda gambar yang merupakan ciri khas negara penerbit, dan mempunyai nilai nominal tertentu berupa angka dan/atau huruf. Prangko ditempelkan pada amplop, kartu pos, atau benda pos lainnya sebelum dikirim. Pembayaran menggunakan prangko menjadi cara pembayaran yang paling populer dibanding cara lain, seperti menggunakan aerogram. Prangko pertama kali diperkenalkan pada tanggal 1 Mei 1840 di Britania Raya sebagai reformasi pos oleh Rowland Hill. Oleh karena itu sampai sekarang Britania Raya mendapat perlakuan khusus. Negara ini adalah satu-satunya negara yang tidak perlu mencantumkan nama negara di atas prangko.
 Prangko pada hakikatnya adalah secarik kertas bergambar yang diterbitkan oleh pemerintah yang pada bagian belakang umumnya memuat perekat, sedangkan pada bagian depannya memuat suatu harga tertentu yang dimaksudkan untuk direkatkan pada kiriman pos. Dengan menempelkan prangko pada sepucuk surat berarti biaya pengiriman surat tersebut telah dilunasi oleh pengirim surat, dan sebagai imbalannya pos berkewajiban menyampaikan surat tersebut kepada alamatnya di tempat tujuan.
 Kegiatan surat-menyurat dan sistem perposan sebenarnya sudah dikenal manusia sebelum dikenalnya prangko. Dan setiap pemerintahan membangun sarana dan prasarana untuk menunjang kegiatan sistem perposan. Sebagai contoh, Jalan Raya Anyer-Panarukan yang dibangun oleh gubernur jenderal Hindia Belanda (Herman Willem Daendels), dikenal dengan nama Jalan Pos Raya.
 ## Sejarah
@@ -15,11 +15,11 @@ Sebelum tanggal tersebut sudah ada prangko pula tetapi tidak resmi, tidak dapat 
 - Dicetak dalam warna hitam.
 - Memuat kata postage pada bagian atasnya.
 - Memuat kata-kata one penny pada bagian bawahnya.
-Mengingat warna tintanya hitam serta tulisan one penny yang menunjukkan harga nominalnya, prangko tersebut kemudian dikenal oleh masyarakat luas dengan julukan Penny Black .
+Mengingat warna tintanya hitam serta tulisan one penny yang menunjukkan harga nominalnya, prangko tersebut kemudian dikenal oleh masyarakat luas dengan julukan Penny Black.
 Kisah timbulnya gagasan untuk menerbitkan prangko oleh Sir Rowland Hill ternyata cukup menarik. Suatu ketika dilihatnya seorang pengantar menyerahkan sepucuk surat kepada seorang gadis. Sejenak setelah mengamati surat itu dengan teliti, gadis itu pun segera mengembalikan surat itu kepada pengantar pos dan menolak melunasi biaya pengiriman surat dengan alasan bahwa ia tidak punya uang.
 Sir Rowland Hill mendekati gadis seraya bertanya apa sebab ia menolak menerima surat tersebut. Jawaban gadis tersebut ternyata mengejutkan. Surat yang ternyata datang dari kekasihnya itu memuat beberapa tanda/kode yang hanya diketahui oleh mereka berdua. Tanpa harus membuka surat itu pun gadis tersebut telah tahu apa sebenarnya maksud/isi surat. Jadi, buat apa ia harus susah-susah membayar ongkos kirim surat. Hal ini membuat Sir Rowland gusar, karena bila hal tersebut sering terjadi, alangkah ruginya dinas pos dan juga bagaimana nasib karyawan yang bekerja di dalamnya. Selain kasus tersebut, yang membuat Sir Rowland juga memikirkan prangko adalah ketika Sir Rowland menekuni bidang perpajakan dan ilmu administrasi, sekaligus mengamati perkembangan sosial ekonomi di Inggris pada masa itu.
 Pada tahun 1830, ketika negara Inggris berkembang menjadi negara industri, transportasi mengalami kemajuan yang cukup menggembirakan. Jalan kereta api mulai membentang dari Barat ke Timur dan dari Utara ke Selatan. Pada waktu itu, Rowland Hill memikirkan bagaimana mendapatkan pemasukan uang untuk kas-kerajaan dari pajak pengiriman surat-surat. Bahkan pikiran dari pajak pengiriman surat-surat. Bahkan pikiran Rowland Hill juga diganggu dengan pemberian hak bagi anggota Majelis Rendah dan Majelis Tinggi dalam parlemen untuk dapat mengirim surat secara cuma-cuma tanpa batas selain itu sistem pembayaran biaya pengiriman surat oleh penerima juga banyak merugikan dinas pos. Hal tersebut dilihat oleh Rowland Hill sebagai suatu pemborosan dan sangat merugikan kas kerajaan.
-Prangko dipergunakan untuk pertama kali oleh Sir Rowland Hill, di Inggris pada tanggal 6 Mei 1840, dan merupakan prangko pertama yang resmi di dunia. Sebelumnya pada tahun 1837, ia mengajukan proposal dalam bentuk pamflet dengan judul " Post Office Reform its Importance and Practibility " . Di dalamnya berisikan :
+Prangko dipergunakan untuk pertama kali oleh Sir Rowland Hill, di Inggris pada tanggal 6 Mei 1840, dan merupakan prangko pertama yang resmi di dunia. Sebelumnya pada tahun 1837, ia mengajukan proposal dalam bentuk pamflet dengan judul " Post Office Reform its Importance and Practibility ". Di dalamnya berisikan:
 - Biaya untuk mengirimkan surat menyurat, harus diturunkan. Dengan penuruan biaya, maka akan meningkatkan jumlah surat yang dikirimkan.
 - Tarif pos yang seragam, dengan tidak memandang jarak tempuh surat tersebut.
 - Biaya harus dibayar muka, agar tidak terjadi penyalahgunaan biaya pengiriman surat.
@@ -44,7 +44,7 @@ Prangko peringatan adalah prangko yang penerbitannya dikaitkan dengan penambahan
 ## Prangko amal
 Prangko Amal yaitu prangko yang penerbitannya dimaksudkan dengan penambahan fungsi sebagai media pengumpulan dana bantuan bagi penanganan masalah sosial seperti bencana amal atau penanggulangan masalah kesehatan seperti penyakit kanker dan jantung. Prangko jenis ini memiliki ciri khas dengan adanya penambahan nilai nominal pada face value dari prangkonya. Ketika tejadi bencana Tsunami di Aceh tahun 2004, Administrasi Pos Indonesia, menerbitkan prangko seri Bencana Alam Aceh 2004 untuk mengumpulkan dana bantuan dari masyrakat luas bagi penanggulangan bencananya.
 ## Prangko Prisma
-Prangko Identitas Milik Anda ( personalised stamps ), yang selanjutnya disebut PRISMA, adalah prangko yang bertuliskan Prisma dan menyediakan bidang kosong untuk memuat foto dan/ atau gambar. Prangko jenis ini biasanya berbasiskan olah pencetakan dijital.
+Prangko Identitas Milik Anda (personalised stamps), yang selanjutnya disebut PRISMA, adalah prangko yang bertuliskan Prisma dan menyediakan bidang kosong untuk memuat foto dan/ atau gambar. Prangko jenis ini biasanya berbasiskan olah pencetakan dijital.
 ## Bentuk, ukuran, dan komposisi prangko
 Pada mulanya prangko-prangko diterbitkan dalam bentuk persegi panjang sesuai dengan bingkai potret raja (yang dijadikan gambar prangko) dari negara penerbitnya. Kemudian digunakan bentuk persegi panjang mendatar yang lebih serasi untuk prangko-prangko peringatan. Beberapa bentuk prangko di antaranya ialah bentuk bujur sangkar yang pertama kali dipergunakan oleh Bavaria pada tahun 1849, bentuk segitiga yang pertama kali dipergunakan oleh Cape of Good Hope (Afrika Selatan) pada tahun 1853, bentuk segi delapan dipergunakan Yunani pada tahun 1898 dan masih ada lagi bentuk-bentuk lainnya.
 Prangko-prangko yang pernah digunakan di Indonesia diterbitkan dalam bentuk persegi panjang, segiempat sama sisi dan segitiga sama sisi (terbitan pemerintah Hindia Belanda).
@@ -60,10 +60,10 @@ Komposisi prangko atau susunan prangko biasanya berjajar, satu dengan yang lainn
 ## Data teknis prangko
 ## Teknik pencetakan prangko
 Pada umumnya prangko dicetak oleh percetakan negara. Di Indonesia, prangko dicetak oleh Perum Peruri. Dewasa ini, pencetakan dilakukan dengan menggunakan mesin-mesin modern namun secara garis besar tetap mengikuti prinsip-prinsip di bawah ini:
-- Cetak tinggi ( typography )
-- Cetak dalam ( engraving )
-- Cetak rata ( lithography )
-- Cetak limpah ( offset )
+- Cetak tinggi (typography)
+- Cetak dalam (engraving)
+- Cetak rata (lithography)
+- Cetak limpah (offset)
 Dalam keadaan darurat, ada prangko-prangko yang dicetak dengan klise terdiri dari huruf-huruf lepas (typeset) seperti halnya orang mencetak kartu nama sebagai contoh prangko yang dikeluarkan oleh Malta pada tahun 1925. Kadang-kadang masih disetai klise gambar seperti pada prangko milik British Guiana (1856) yang merupakan prangko termahal di dunia. Prangko-prangko yang dicetak dengan menggunakan cetaktindih umumnya menggunakan typeset sebagai contoh prangko edisi RIS, RIAU, UNTEA.
 Umumnya ada prangko-prangko yang tercetak menyimpang dari prangko umumnya. Karena jumlahnya sedikit, prangko-prangko yang cetakannya menyimpang menjadi incaran para filatelis, karena langka dan harganya sangat mahal. Sebagai gambaran bila prangko yang bergambar penari piring tercetak dengan piring yang menghadap ke atas, maka ada prangko yang bergambar penari piring tercetak dengan piring yang menghadap ke bawah, dan prangko inilah yang kemudian menjadi incaran para kolektor.
 ## Kertas
@@ -84,7 +84,7 @@ Dari teks yang terdapat pada prangko dapat diketahui bahwa beberapa prangko tert
 Pemberian warna pada prangko bertujuan untuk membedakan jenis maupun harga prangko. Selain itu, variasi warna pada prangko bertujuan untuk menarik perhatian konsumen.
 ## Tanda air
 Tanda air atau watermark adalah identitas yang diberikan oleh pembuat kertas berharga seperti uang, prangko atau sertifikat. Watermark adalah gambar yang khusus dilihat bila kertas tersebut dibentangkan cahaya atau detektor khusus, hal ini digunakan untuk menghindari pemalsuan.
-Prangko yang dikeluarkan oleh persemakmuran Inggris bertanda air "mahkota" yang bentuknya berlainan dan memakai huruf CC (Crown Colony) atau CA (Crown Agency). Prangko-prangko Jepang bertanda air garis-garis gelombang dan prangko Belanda bertanda air lingkara-lingkaran kecil , Jerman menggunakan garis-garis silang . Selain itu, gambar lambang negara juga diguanakan sebagai tanda air prangko. Prangko Republik Indonesia tidak bertanda air, hanya seri porto 1950 cetak tindih pada prangko Ned. Indie (Nederland Indie atau Hindia Belanda) bertanda air C of A karena prangko tersebut dicetak di Australia dengan kertas prangko negara tersebut yang bertanda air Cof A (Commonwealth of Australia).
+Prangko yang dikeluarkan oleh persemakmuran Inggris bertanda air "mahkota" yang bentuknya berlainan dan memakai huruf CC (Crown Colony) atau CA (Crown Agency). Prangko-prangko Jepang bertanda air garis-garis gelombang dan prangko Belanda bertanda air lingkara-lingkaran kecil, Jerman menggunakan garis-garis silang. Selain itu, gambar lambang negara juga diguanakan sebagai tanda air prangko. Prangko Republik Indonesia tidak bertanda air, hanya seri porto 1950 cetak tindih pada prangko Ned. Indie (Nederland Indie atau Hindia Belanda) bertanda air C of A karena prangko tersebut dicetak di Australia dengan kertas prangko negara tersebut yang bertanda air Cof A (Commonwealth of Australia).
 Prangko-prangko pada zaman revolusi Indonesia ada yang dicetak pada kertas bertanda air "Padalarang" atau "Made in USA" (1949).
 ## Perforasi
 Perforasi merupakan baris lubang-lubang di antara deretan prangko dalam lembaran, diadakan dengan maksud agar prangko-prangko tersebut mudah disobek. Preforasi yang disobek merupakan "gigi-gigi" pada prangko.
@@ -94,10 +94,10 @@ Perforasi ada 3 macam:
 - Perforasi sisir
 - Perforasi blok
 Perforasi sendiri tidakhanya berbentuk lubang, tetapi dapat berbentuk:
-- Tusuk jarum ( pin perporation )
-- Tusuk pisau ( roulette )
+- Tusuk jarum (pin perporation)
+- Tusuk pisau (roulette)
 ## Cetak tindih
-Prangko yang sudah beredar kemudian diberi tanda cetakan lagi disebut cetak tindih. Kadang-kadang tambahan cetakan ini dilakukan dengan mesin cetak yang sederhana yang dapat menimbulkan bermacam-macam perbedaan, penyimpangan dan kesalahan. Adapula yang hurufnya rusak (cetak tindih UNTEA 1962) . Adapula yang dilakukan dengan cap tangan/cap karet (Pendudukan Jepang dan masa Revolusi Indonesia). Prangko-prangko yang diberi cetak tindih berjumlah lebih sedikit daripada prangko aslinya, sehingga nilainya menjadi lebih tinggi dan menjadi incaran kolektor, dengan cetak tindih yang ada, para kolektor dapat memahami peristiwa sejarah yang dialami suatu negara atau wilayah. Umumnya, cetaktindih dilakukan secara darurat atau lokal oleh kantor pos setempat.
+Prangko yang sudah beredar kemudian diberi tanda cetakan lagi disebut cetak tindih. Kadang-kadang tambahan cetakan ini dilakukan dengan mesin cetak yang sederhana yang dapat menimbulkan bermacam-macam perbedaan, penyimpangan dan kesalahan. Adapula yang hurufnya rusak (cetak tindih UNTEA 1962). Adapula yang dilakukan dengan cap tangan/cap karet (Pendudukan Jepang dan masa Revolusi Indonesia). Prangko-prangko yang diberi cetak tindih berjumlah lebih sedikit daripada prangko aslinya, sehingga nilainya menjadi lebih tinggi dan menjadi incaran kolektor, dengan cetak tindih yang ada, para kolektor dapat memahami peristiwa sejarah yang dialami suatu negara atau wilayah. Umumnya, cetaktindih dilakukan secara darurat atau lokal oleh kantor pos setempat.
 ## Perubahan harga nominal yang mendadak
 Biasanya bila terjadi perubahan tarif pos untuk menghabiskan persediaan lama yang masih banyak. Sebagai contoh pada Desember 1965 prangko Indonesia dibubuhi cetak tindih "sen" menggantikan "rupiah" berhubung revaluasi mata uang rupiah. Pada masa revolusi, prangko di Sumatra banyak sekali prangko yang harga nominalnya diberi tindihan.
 ## Digunakan untuk daerah tertentu

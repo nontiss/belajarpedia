@@ -2,7 +2,7 @@
 title: Sandiwara
 category: Sandiwara
 summary: Sandiwara atau sering disebut juga tonil adalah suatu jenis cerita, bisa dalam bentuk tertulis ataupun tak tertulis, yang terutama lebih ditujukan untuk dipentaskan daripada dibaca.
-tags: sandiwara, genre teater
+tags: genre teater
 ---
 
 Sandiwara atau sering disebut juga tonil adalah suatu jenis cerita, bisa dalam bentuk tertulis ataupun tak tertulis, yang terutama lebih ditujukan untuk dipentaskan daripada dibaca. Sebuah lakon tertulis merupakan suatu jenis karya sastra yang terdiri dari dialog antar para pelakon dan latar belakang kejadian. Lakon tidak tertulis biasanya diambil dari cerita yang sudah umum diketahui dan hanya menjabarkan secara umum jalan cerita dan karakter-karakter dalam cerita tersebut. Contoh karya lakon tertulis yang terkenal misalnya adalah Romeo and Juliet dari William Shakespeare. Sebuah sandiwara bisa berdasarkan naskah (skenario) atau tidak. Apabila tidak, maka semuanya dipentaskan secara spontan dengan banyak improvisasi.

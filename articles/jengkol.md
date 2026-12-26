@@ -1,12 +1,12 @@
 ---
 title: Jengkol
 category: Bahan pewarna tumbuhan
-summary: Jengkol atau jering ( A. jiringa ) adalah tumbuhan khas di wilayah Asia Tenggara. Bijinya digemari di Malaysia (disebut "jering"), Myanmar (disebut "da nyin thee'"), dan Thailand (disebut "luk-nieng" atau "luk neang").
-tags: bahan pewarna tumbuhan, archidendron, sayur, jengkol
+summary: Jengkol atau jering (A. jiringa) adalah tumbuhan khas di wilayah Asia Tenggara. Bijinya digemari di Malaysia (disebut "jering"), Myanmar (disebut "da nyin thee'"), dan Thailand (disebut "luk-nieng" atau "luk neang").
+tags: archidendron, sayur, jengkol
 ---
 
-Jengkol atau jering ( A. jiringa ) adalah tumbuhan khas di wilayah Asia Tenggara. Bijinya digemari di Malaysia (disebut "jering"), Myanmar (disebut "da nyin thee'"), dan Thailand (disebut "luk-nieng" atau "luk neang"). Masyarakat Indonesia mengenalnya sebagai bahan pangan.
-Jengkol termasuk suku polong-polongan ( Fabaceae ). Buahnya berupa polong dan bentuknya gepeng berbelit membentuk spiral, berwarna lembayung tua. Biji buah berkulit ari tipis dengan warna cokelat mengilap. Jengkol dapat menimbulkan bau tidak sedap pada urin setelah diolah dan diproses oleh pencernaan, terutama bila dimakan segar sebagai lalap.
+Jengkol atau jering (A. jiringa) adalah tumbuhan khas di wilayah Asia Tenggara. Bijinya digemari di Malaysia (disebut "jering"), Myanmar (disebut "da nyin thee'"), dan Thailand (disebut "luk-nieng" atau "luk neang"). Masyarakat Indonesia mengenalnya sebagai bahan pangan.
+Jengkol termasuk suku polong-polongan (Fabaceae). Buahnya berupa polong dan bentuknya gepeng berbelit membentuk spiral, berwarna lembayung tua. Biji buah berkulit ari tipis dengan warna cokelat mengilap. Jengkol dapat menimbulkan bau tidak sedap pada urin setelah diolah dan diproses oleh pencernaan, terutama bila dimakan segar sebagai lalap.
 Jengkol diketahui dapat mencegah diabetes dan bersifat diuretik dan baik untuk kesehatan jantung. Tanaman jengkol diperkirakan juga mempunyai kemampuan menyerap air tanah yang tinggi sehingga bermanfaat dalam konservasi air di suatu tempat.
 ## Karakter biji
 Bijinya dalam keadaan matang keras, tetapi berubah menjadi lunak dan empuk setelah direbus atau sedikit liat setelah digoreng. Tekstur inilah yang membuatnya disukai, walaupun beberapa orang juga menyukai konsumsi biji mudanya dalam keadaan mentah yang jauh lebih keras dan pahit. Kulit biji memiliki getah berwarna keunguan yang meninggalkan jejak yang sulit dihapus dari pakaian. Makin tua warna biji akan mengarah ke warna kuning dan akhirnya merah atau cokelat setelah benar-benar matang.

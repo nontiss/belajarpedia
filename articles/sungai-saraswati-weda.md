@@ -2,11 +2,11 @@
 title: Sungai Saraswati Weda
 category: Hindu
 summary: Sungai Saraswatī adalah nama sebuah sungai yang disebut dalam kitab suci Hindu, Weda.
-tags: hindu, sungai di india, sungai, saraswati
+tags: sungai di india, sungai, saraswati
 ---
 
-- Artikel ini mengenai sungai Saraswati seperti tersebut dalam kitab suci Weda. Untuk penggunaan lain, lihat: Saraswati (disambiguasi) .
-Sungai Saraswatī adalah nama sebuah sungai yang disebut dalam kitab suci Hindu, Weda. Dalam bahasa Sanskerta saras yang artinya adalah sebuah danau atau genangan air, dan watī (dari wntī , bentuk tingkat nol sufiks -want ) yang berarti seorang wanita yang memilikinya. Menurut kitab Rgweda, Saraswati adalah yang terbesar dan paling penting dari tujuh sungai suci. Dalam kitab Rgweda, sungai Saraswati disebut limapuluh kali (misalkan Rgweda II.41.16; VI.61.8-13; I.3.12.), dan ada pulau beberapa rujukan yang menunjuk ke Saptasindhu, "negeri tujuh sungai". Dalam Rgweda (7:95:2) ditulis bahwa Saraswati keindahan dan kemegahannya melebihi semua sungai, dan Rgweda 7:36:6 menyebutnya “Induk dari semua sungai”.
+- Artikel ini mengenai sungai Saraswati seperti tersebut dalam kitab suci Weda. Untuk penggunaan lain, lihat: Saraswati (disambiguasi).
+Sungai Saraswatī adalah nama sebuah sungai yang disebut dalam kitab suci Hindu, Weda. Dalam bahasa Sanskerta saras yang artinya adalah sebuah danau atau genangan air, dan watī (dari wntī, bentuk tingkat nol sufiks -want) yang berarti seorang wanita yang memilikinya. Menurut kitab Rgweda, Saraswati adalah yang terbesar dan paling penting dari tujuh sungai suci. Dalam kitab Rgweda, sungai Saraswati disebut limapuluh kali (misalkan Rgweda II.41.16; VI.61.8-13; I.3.12.), dan ada pulau beberapa rujukan yang menunjuk ke Saptasindhu, "negeri tujuh sungai". Dalam Rgweda (7:95:2) ditulis bahwa Saraswati keindahan dan kemegahannya melebihi semua sungai, dan Rgweda 7:36:6 menyebutnya “Induk dari semua sungai”.
 ## Sungai Saraswati menurut para pakar
 Sungai ini telah diidentifikasikan dengan banyak sungai yang masih ada dan sungai historis, terutama dengan sungai Ghaggar-Hakra di India dan Pakistan yang alirannya diteruskan ke sungai Raini Nala. Usul lainnya ialah sungai Helmand di Afganistan, yang dahulu kala bernama Harahvaiti. Nama ini adalah "Sarasvati" dalam bahasa Avesta. Namun sungai Afghanistan ini mengalir ke sebuah danau kecil di dataran tinggi Iran, dan tidak tepat dengan gambaran yang diberikan dalam Rgweda tentang sebuah sungai yang "mengalir ke laut". Selain itu ada sebuah sungai lainnya di Iran dengan nama yang sama pula. Kadang kala, maksudnya adalah 'sungai' di angkasa atau sorga, - artinya Bima Suci–dan kadang kala dipersonifikasikan sebagai seorang dewi. Dewi Saraswati awalnya adalaha personifikasi sungai ini, dan kemudian mendapatkan identitas dan arti tersendiri, lepas dari sungai ini. Dewasa ini ada sebuah sungai Saraswati di India yang kelihatannya salah satu cabang sungai kuno ini.
 ## Citra satelit

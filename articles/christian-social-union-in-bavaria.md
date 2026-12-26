@@ -1,12 +1,12 @@
 ---
 title: Christian Social Union in Bavaria
 category: German organisations established in 1945
-summary: The Christian Social Union in Bavaria (German: , CSU ) is a Christian democratic and conservative political party in Germany.
-tags: german organisations established in 1945, anti-communist parties, bavarian nationalism, christian, social
+summary: The Christian Social Union in Bavaria (German: CSU) is a Christian democratic and conservative political party in Germany.
+tags: anti-communist parties, bavarian nationalism, christian, social
 ---
 
-The Christian Social Union in Bavaria (German: , CSU ) is a Christian democratic and conservative political party in Germany. Having a regionalist identity, the CSU operates only in Bavaria while its larger counterpart, the Christian Democratic Union (CDU), operates in the other 15 states of Germany. The CSU is considered more conservative than the CDU. Founded in 1945, the CSU is considered the de facto successor of the Weimar-era Catholic Bavarian People's Party.
-At the federal level, the CSU forms a common faction in the Bundestag with the CDU which is frequently referred to as the Union Faction ( die Unionsfraktion ) or simply CDU/CSU. The CSU has had 44 seats in the Bundestag since the 2025 federal election, making it currently the sixth largest of the seven parties represented and the largest parliamentary faction as part of CDU/CSU with 208 seats. The CSU is a member of the European People's Party and the International Democracy Union.
+The Christian Social Union in Bavaria (German: CSU) is a Christian democratic and conservative political party in Germany. Having a regionalist identity, the CSU operates only in Bavaria while its larger counterpart, the Christian Democratic Union (CDU), operates in the other 15 states of Germany. The CSU is considered more conservative than the CDU. Founded in 1945, the CSU is considered the de facto successor of the Weimar-era Catholic Bavarian People's Party.
+At the federal level, the CSU forms a common faction in the Bundestag with the CDU which is frequently referred to as the Union Faction (die Unionsfraktion) or simply CDU/CSU. The CSU has had 44 seats in the Bundestag since the 2025 federal election, making it currently the sixth largest of the seven parties represented and the largest parliamentary faction as part of CDU/CSU with 208 seats. The CSU is a member of the European People's Party and the International Democracy Union.
 Party leader Markus Söder serves as Minister-President of Bavaria, a position that CSU representatives have held from 1946 to 1954 and again since 1957. From 1962 to 2008 and from 2013 to 2018, the CSU had the absolute majority in the Bavarian Landtag.
 ## History
 The CSU has led the Bavarian state government since it came into existence in 1946, save from 1954 to 1957 when the SPD formed a state government in coalition with the Bavaria Party and the state branches of the GB/BHE and FDP.
@@ -28,7 +28,7 @@ In addition to that, the CSU offers various programs, such as the Political Acad
 ## Praesidium
 The handling of the day-to-day business and questions of economic activity of the party is the task of the party's praesidium, which, in addition to the party chairman and his deputies, the secretary general, the treasurers and secretaries, as well as the managing director and the chairman of the finance commission, have seven members elected by the board. The praesidium is considered the closest leadership circle of the CSU.
 ## State leadership
-The internal party administration and organisation is the responsibility of the so-called state leadership, which is based in the Franz-Josef-Strauß-Haus in Munich-Schwabing. It is led by the Secretary General (since 6 May 2022 Martin Huber ) and the managing director (since March 2020 Tobias Schmid ).
+The internal party administration and organisation is the responsibility of the so-called state leadership, which is based in the Franz-Josef-Strauß-Haus in Munich-Schwabing. It is led by the Secretary General (since 6 May 2022 Martin Huber) and the managing director (since March 2020 Tobias Schmid).
 ## Regional organisation
 Regionally, the CSU is subdivided into ten district associations, 105 county associations and almost 3,000 local associations.
 ## Ideology and platform
@@ -46,7 +46,7 @@ The CSU has been described as more conservative than the CDU.
 The CSU has contributed eleven of the twelve Ministers-President of Bavaria since 1945, with only Wilhelm Hoegner (1945–1946, 1954–1957) of the SPD also holding the office.
 ## Regional Leadership
 ## Election results
-## Federal parliament ( Bundestag )
+## Federal parliament (Bundestag)
 ## European Parliament
 ## Landtag of Bavaria
 

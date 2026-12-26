@@ -1,11 +1,11 @@
 ---
 title: Raja Asing
 category: Ceylon Britania
-summary: Teori Raja Asing ( ) memberikan kerangka kerja untuk memahami kolonialisme global.
-tags: ceylon britania, hindia belanda, neokolonialisme, asing
+summary: Teori Raja Asing memberikan kerangka kerja untuk memahami kolonialisme global.
+tags: hindia belanda, neokolonialisme, asing
 ---
 
-Teori Raja Asing ( ) memberikan kerangka kerja untuk memahami kolonialisme global. Teori ini berusaha menjelaskan sebab mudahnya masyarakat pribumi menerima bangsa kolonial asing dan menyerahkan urusan pembentukan negara kepada bangsa kolonial dalam lingkup (kontinuum) proses pribumi yang lebih kuno dan serupa.
+Teori Raja Asing memberikan kerangka kerja untuk memahami kolonialisme global. Teori ini berusaha menjelaskan sebab mudahnya masyarakat pribumi menerima bangsa kolonial asing dan menyerahkan urusan pembentukan negara kepada bangsa kolonial dalam lingkup (kontinuum) proses pribumi yang lebih kuno dan serupa.
 Teori tersebut menegaskan bahwa kolonialisme diterapkan bukan sebagai akibat dari patahnya semangat masyarakat lokal karena pemaksaan, atau cerminan keluguan kaum petani yang menerima kebohongan para pemimpinnya, melainkan sebagai bentuk penerimaan rasional dan produktif masyarakat terhadap kesempatan yang ditawarkan.
 Teori ini dikembangkan oleh Marshall Sahlins di kawasan Pasifik dan dideskripsikan oleh David Henley menggunakan contoh Sulawesi Utara di Indonesia sebagai studi kasus utamanya. Teori Raja Asing menunjukkan adanya persamaan dan perbedaan antara proses pembentukan negara pra-kolonial dan kolonial sesuai penelitian historiografi peralihan kolonial di kawasan Asia Pasifik.
 ## Teori

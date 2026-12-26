@@ -1,17 +1,17 @@
 ---
 title: Benteng Pendem Cilacap
 category: Benteng Hindia Belanda
-summary: Benteng Pendem Cilacap ( ), merupakan benteng pertahanan peninggalan pemerintah Hindia Belanda yang terletak di tepi pantai Cilacap, Jawa Tengah.
-tags: benteng hindia belanda, bangunan dan struktur di jawa tengah, benteng di jawa tengah, benteng, pendem
+summary: Benteng Pendem Cilacap, merupakan benteng pertahanan peninggalan pemerintah Hindia Belanda yang terletak di tepi pantai Cilacap, Jawa Tengah.
+tags: bangunan dan struktur di jawa tengah, benteng di jawa tengah, benteng, pendem
 ---
 
-Benteng Pendem Cilacap ( ), merupakan benteng pertahanan peninggalan pemerintah Hindia Belanda yang terletak di tepi pantai Cilacap, Jawa Tengah. Benteng Pendem bersebelahan dengan objek wisata Teluk Penyu dan dibangun pada tahun 1861 dan selasai tahun 1879 dengan luas wilayah 10,5 ha. Benteng ini kemudian ditemukan dan mulai digali pemerintah Cilacap tahun 1986. Saat ini, pemerintah Kabupaten Cilacap menjadikan benteng ini sebagai tempat wisata sejarah
+Benteng Pendem Cilacap, merupakan benteng pertahanan peninggalan pemerintah Hindia Belanda yang terletak di tepi pantai Cilacap, Jawa Tengah. Benteng Pendem bersebelahan dengan objek wisata Teluk Penyu dan dibangun pada tahun 1861 dan selasai tahun 1879 dengan luas wilayah 10,5 ha. Benteng ini kemudian ditemukan dan mulai digali pemerintah Cilacap tahun 1986. Saat ini, pemerintah Kabupaten Cilacap menjadikan benteng ini sebagai tempat wisata sejarah
 ## Sejarah
-Benteng Pendem atau Kusbatterij op de Landtong te Tjilatjap , merupakan benteng pertahanan milik pemerintah Hindia Belanda. Benteng Pendem terletak di tepi pantai Cilacap, Jawa Tengah.
+Benteng Pendem atau Kusbatterij op de Landtong te Tjilatjap, merupakan benteng pertahanan milik pemerintah Hindia Belanda. Benteng Pendem terletak di tepi pantai Cilacap, Jawa Tengah.
 Sebelum benteng ini dibangun, sebuah kapal Inggris Royal George pernah singgah di Pulau Nusakambangan hanya untuk mengambil air. Hal ini membuat Belanda khawatir jika sewaktu-waktu ada serangan musuh. Maka dari itu, pemerintah Hindia Belanda membangun markas di tepi pantai Cilacap.
 Selain itu juga, untuk menangkal pihak-pihak lain yang berusaha menguasai kota Cilacap, Benteng Pendem dibangun karena menurut pemerintah Hindia Belanda, kota Cilacap memiliki letak geografis yang strategis dan cocok untuk dijadikan kota pelabuhan. Kota pelabuhan ini nantinya menjadi sebuah pintu gerbang jalur perekonomian dari wilayah Banyumas ke Kerajaan Belanda.
 Masyarakat Jawa menyebut Benteng Kusbatterij op de Landtong te Tjilatjap dengan sebutan benteng “pendem” karena letak benteng yang terpendam atau tertimbun dengan tanah. Benteng Pendem dibangun pada tahun 1861 dan selasai tahun 1879 dengan luas wilayah 10,5 ha.
-Setelah Jepang menyerang pangkalan terbesar Angkatan Laut Amerika Serikat di Pearl Harbour , Hawaii, yang menyebabkan Perang Dunia ke II di kawasan Asia Pasifik tanggal 8 Desember 1941, Jendral Imamura, sang panglima tentara Jepang ke-16, mendarat di pantai barat laut Jawa pada tanggal 28 Februari 1942 malam. Dalam pidato Jendral Imamura dikatakan bahwa Hindia Belanda sudah tidak ada lagi.
+Setelah Jepang menyerang pangkalan terbesar Angkatan Laut Amerika Serikat di Pearl Harbour, Hawaii, yang menyebabkan Perang Dunia ke II di kawasan Asia Pasifik tanggal 8 Desember 1941, Jendral Imamura, sang panglima tentara Jepang ke-16, mendarat di pantai barat laut Jawa pada tanggal 28 Februari 1942 malam. Dalam pidato Jendral Imamura dikatakan bahwa Hindia Belanda sudah tidak ada lagi.
 Letnan Jenderal H. Ter Poorten sebagai Panglima Angkatan Perang Hindia Belanda, atas nama Angkatan Perang Serikat di Indonesia menyerah tanpa syarat kepada Jepang tanggal 8 Maret 1942. kemudian, Jepang mengambil alih seluruh wilayah kekuasaan pemerintah Hindia Belanda di Indonesia.
 Jepang memperkuat militer mereka dengan menduduki Benteng Pendem kota Cilacap dan menggunakannya sebagai markas pertahanan Tentara Jepang. Jepang menduduki Benteng Pendem dalam keadaan sudah tidak berpenghuni, sehingga tidak ada serah terima penyerahan Benteng Pendem.
 Selama Jepang menduduki Benteng Pendem, Jepang membangun sarana berupa bunker yang terletak di bagian atas benteng, dengan menggunakan sistem konstruksi dari beton dan kerangka besi yang berjumlah 4 buah. Benteng Pendem tidak mengalami perubahan yang signifikan selama Jepang mengambil alih dan menggunakannya. Fungsi benteng Pendem adalah sebagai tempat berlindung, bersembunyi, dan menyelamatkan diri dari serangan musuh.

@@ -1,11 +1,11 @@
 ---
 title: Sistem administrasi manunggal satu atap
 category: Administrasi kendaraan bermotor di Indonesia
-summary: Sistem Administrasi Manunggal Satu Atap (disingkat Samsat ) adalah suatu sistem administrasi yang dibentuk untuk memperlancar dan mempercepat pelayanan kepentingan masyarakat yang kegiatannya diselenggarakan dalam satu gedung.
-tags: administrasi kendaraan bermotor di indonesia, sistem, administrasi, manunggal
+summary: Sistem Administrasi Manunggal Satu Atap (disingkat Samsat) adalah suatu sistem administrasi yang dibentuk untuk memperlancar dan mempercepat pelayanan kepentingan masyarakat yang kegiatannya diselenggarakan dalam satu gedung.
+tags: sistem, administrasi, manunggal
 ---
 
-Sistem Administrasi Manunggal Satu Atap (disingkat Samsat ) adalah suatu sistem administrasi yang dibentuk untuk memperlancar dan mempercepat pelayanan kepentingan masyarakat yang kegiatannya diselenggarakan dalam satu gedung. Contoh dari samsat adalah dalam pengurusan dokumen kendaraan bermotor.
+Sistem Administrasi Manunggal Satu Atap (disingkat Samsat) adalah suatu sistem administrasi yang dibentuk untuk memperlancar dan mempercepat pelayanan kepentingan masyarakat yang kegiatannya diselenggarakan dalam satu gedung. Contoh dari samsat adalah dalam pengurusan dokumen kendaraan bermotor.
 ## Samsat di Indonesia
 Samsat merupakan suatu sistem kerjasama secara terpadu antara Polri, Dinas Pendapatan, dan PT. Jasa Raharja (Persero) dalam pelayanan untuk menerbitkan Surat Tanda Nomor Kendaraan Bermotor dan Tanda Nomor Kendaraan Bermotor yang dikaitkan dengan pemasukan uang ke kas negara baik melalui Pajak Kendaraan Bermotor (PKB), Bea Balik Nama Kendaraan Bermotor (BBN-KB), dan Sumbangan Wajib Dana Kecelakaan Lalu Lintas Jalan (SWDKLLJ), dan dilaksanakan pada satu kantor yang dinamakan "Kantor Bersama Samsat".
 Dalam hal ini, Polri memiliki fungsi penerbitan STNK, Dinas Pendapatan menetapkan besarnya Pajak Kendaraan Bermotor (PKB) dan Bea Balik Nama Kendaraan Bermotor (BBN-KB), sedangkan PT. Jasa Raharja mengelola Sumbangan Wajib Dana Kecelakaan Lalu Lintas Jalan (SWDKLLJ).

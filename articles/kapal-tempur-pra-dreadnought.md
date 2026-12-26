@@ -2,7 +2,7 @@
 title: Kapal tempur pra-dreadnought
 category: Kapal perang
 summary: Kapal tempur pra-Dreadnought adalah kapal tempur generasi sebelum diluncurkan oleh Inggris sekitar tahun 1906.
-tags: kapal perang, kapal, tempur, dreadnought
+tags: kapal, tempur, dreadnought
 ---
 
 Kapal tempur pra-Dreadnought adalah kapal tempur generasi sebelum diluncurkan oleh Inggris sekitar tahun 1906. Dijadikannya sebagai patokan pada masa itu karena kapal tersebut mencerminkan perubahan pada rancang bangun, konfigurasi senjata dan lain lain yang berbeda pada masa kapal sebelumnya. Pada masa itu, sebagaimana masa sekarang diperlukan eksperimen untuk memperoleh kapal perang terbaik.

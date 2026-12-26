@@ -1,11 +1,11 @@
 ---
 title: Sinta Nuriyah
 category: Pasangan Presiden Indonesia
-summary: Sinta Nuriyah Wahid ( ) adalah aktivis perempuan Indonesia yang menjabat sebagai Anggota Dewan Pertimbangan Presiden sejak 2 Oktober 2026.
-tags: pasangan presiden indonesia, aktivis hak perempuan indonesia, feminis indonesia, sinta, nuriyah
+summary: Sinta Nuriyah Wahid adalah aktivis perempuan Indonesia yang menjabat sebagai Anggota Dewan Pertimbangan Presiden sejak 2 Oktober 2026.
+tags: aktivis hak perempuan indonesia, feminis indonesia, sinta, nuriyah
 ---
 
-Sinta Nuriyah Wahid ( ) adalah aktivis perempuan Indonesia yang menjabat sebagai Anggota Dewan Pertimbangan Presiden sejak 2 Oktober 2026. Ia menjadi Ibu Negara Indonesia keempat dari tahun 1999 hingga tahun 2001 sebagai istri Presiden Abdurrahman Wahid.
+Sinta Nuriyah Wahid adalah aktivis perempuan Indonesia yang menjabat sebagai Anggota Dewan Pertimbangan Presiden sejak 2 Oktober 2026. Ia menjadi Ibu Negara Indonesia keempat dari tahun 1999 hingga tahun 2001 sebagai istri Presiden Abdurrahman Wahid.
 ## Kehidupan awal
 Sinta lahir di Kabupaten Jombang pada tahun 1948 sebagai putri sulung dari 18 bersaudara. Ia merupakan putri dari Abdussyakur dan Siti Anisah Syakur. Ia disekolahkan di pesantren. Pada usia 13 tahun, ia jatuh cinta dengan Wahid, gurunya di pesantren. Karena bapaknya, seorang penulis kaligrafi profesional, enggan menyetujui pernikahan mereka, Wahid pergi menuntut ilmu di luar negeri. Ketika Wahid melamar untuk kedua kalinya dari Baghdad, Sinta menerima dan menikahinya tiga tahun sebelum Wahid pulang ke Indonesia. Kakek Wahid, Bisri Syansuri, menjadi pengganti mempelai pria dalam upacara pernikahan mereka.
 Sejak suaminya dimakzulkan, Sinta menjadi aktivis pendukung Islam moderat. Ia memulai tradisi buka puasa lintas agama pada bulan Ramadan. Ia memuji keberanian Gubernur DKI Jakarta, Basuki Tjahaja Purnama, dan menyebut bahwa poligami selama ini tidak adil. Ia menerima gelar Doktor kehormatan dalam bidang sosiologi agama dari UIN Sunan Kalijaga Yogyakarta pada 18 Desember 2019.

@@ -1,11 +1,11 @@
 ---
 title: Paus Nikolaus II
 category: Pemimpin agama Katolik
-summary: Paus Nikolaus II ( ; c. 990/995 – 27 Juli 1061), atau dikenal sebagai Gerard dari Burgundy , adalah kepala Gereja Katolik dan penguasa Negara Kepausan sejak 24 Januari 1059 hingga kematiannya pada 27 Juli 1061.
-tags: pemimpin agama katolik, kematian 1061, paus, nikolaus
+summary: Paus Nikolaus II (c. 990/995 – 27 Juli 1061), atau dikenal sebagai Gerard dari Burgundy, adalah kepala Gereja Katolik dan penguasa Negara Kepausan sejak 24 Januari 1059 hingga kematiannya pada 27 Juli 1061.
+tags: kematian 1061, paus, nikolaus
 ---
 
-Paus Nikolaus II ( ; c. 990/995 – 27 Juli 1061), atau dikenal sebagai Gerard dari Burgundy , adalah kepala Gereja Katolik dan penguasa Negara Kepausan sejak 24 Januari 1059 hingga kematiannya pada 27 Juli 1061. Pada saat terpilih, ia adalah uskup Firenze. Selama masa kepausannya, Nikolaus II berhasil memperluas pengaruh kepausan di Milan dan Italia selatan. Ia juga bertanggung jawab atas pengesahan reformasi pemilihan Paus, yang paling signifikan di antaranya membatasi musyawarah kandidat hanya kepada para Kardinal Uskup, dengan demikian, dimulailah proses menyingkirkan para imam, biarawan, dan bangsawan tingkat rendah di Kota tersebut dari proses itu.
+Paus Nikolaus II (c. 990/995 – 27 Juli 1061), atau dikenal sebagai Gerard dari Burgundy, adalah kepala Gereja Katolik dan penguasa Negara Kepausan sejak 24 Januari 1059 hingga kematiannya pada 27 Juli 1061. Pada saat terpilih, ia adalah uskup Firenze. Selama masa kepausannya, Nikolaus II berhasil memperluas pengaruh kepausan di Milan dan Italia selatan. Ia juga bertanggung jawab atas pengesahan reformasi pemilihan Paus, yang paling signifikan di antaranya membatasi musyawarah kandidat hanya kepada para Kardinal Uskup, dengan demikian, dimulailah proses menyingkirkan para imam, biarawan, dan bangsawan tingkat rendah di Kota tersebut dari proses itu.
 ## Kehidupan Awal
 Gérard de Bourgogne lahir sekitar tahun 990 di wilayah Bourgogne, Prancis. Ia berasal dari keluarga bangsawan yang terhormat dan menunjukkan kecenderungan religius sejak usia muda. Gérard memulai pendidikannya di biara, di mana ia mendalami teologi dan hukum kanon. Kecerdasan serta kesalehannya membuatnya dihormati oleh komunitas gereja lokal. Sebelum menjadi paus, ia menjabat sebagai Uskup Firenze (Florence), di mana ia dikenal sebagai seorang reformator yang tegas dalam melawan korupsi gereja dan penyimpangan moral.
 ## Pemilihan Sebagai Paus

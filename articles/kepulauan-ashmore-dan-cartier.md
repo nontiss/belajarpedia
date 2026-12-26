@@ -2,14 +2,14 @@
 title: Kepulauan Ashmore dan Cartier
 category: Kepulauan Ashmore dan Cartier
 summary: Kepulauan Ashmore dan Cartier adalah dua kepulauan tropis kecil yang tidak berpenghuni di Samudera Hindia. Terletak di sebelah barat laut Australia dan sebelah selatan Pulau Rote, Provinsi Nusa Tenggara Timur.
-tags: kepulauan ashmore dan cartier, pulau tak berpenghuni, situs ramsar di australia, kepulauan, ashmore
+tags: pulau tak berpenghuni, situs ramsar di australia, kepulauan, ashmore
 ---
 
 Kepulauan Ashmore dan Cartier adalah dua kepulauan tropis kecil yang tidak berpenghuni di Samudera Hindia. Terletak di sebelah barat laut Australia dan sebelah selatan Pulau Rote, Provinsi Nusa Tenggara Timur. Nama lain dari kepulauan ini adalah "Pulau Pasir" dalam bahasa Indonesia dan "Nusa Solokaek" dalam bahasa Rote.
 ## Sejarah
 Menurut literatur Australia, Pulau Cartier dikunjungi oleh Kapten Nash pada tahun 1800, dan dinamai menurut kapalnya Cartier. Pulau Ashmore dilihat oleh Kapten Samuel Ashmore pada tahun 1811 dari kapalnya Hibernia dan dinamai menurut namanya. Pulau Ashmore dianeksasi oleh Britania Raya pada tahun 1878, seperti Pulau Cartier pada tahun 1909.
 Setelah aneksasi mereka, pemerintah Inggris kadang-kadang memberikan izin untuk memancing atau untuk mengekstraksi guano di pulau-pulau tersebut. Pada tahun 1920-an, pulau-pulau tersebut digunakan sebagai basis pemburu liar yang mengincar Industri mutiara Australia Barat. Kurangnya pemolisian yang efektif menyebabkan Australia melobi untuk transfer kendali.
-Pada tahun 1983, wilayah tersebut dinyatakan sebagai cagar alam di bawah Undang-Undang Taman Nasional dan Konservasi Margasatwa tahun 1975, namun sekarang diganti dengan Undang-Undang Konservasi Keragaman Hayati dan Perlindungan Lingkungan Hidup 1999 . Pulau Cartier, yang merupakan bekas tempat pengeboman, menjadi cadangan laut pada tahun 2000.
+Pada tahun 1983, wilayah tersebut dinyatakan sebagai cagar alam di bawah Undang-Undang Taman Nasional dan Konservasi Margasatwa tahun 1975, namun sekarang diganti dengan Undang-Undang Konservasi Keragaman Hayati dan Perlindungan Lingkungan Hidup 1999. Pulau Cartier, yang merupakan bekas tempat pengeboman, menjadi cadangan laut pada tahun 2000.
 Setelah kepulauan tersebut menjadi titik kontak pertama dengan zona migrasi Australia, pada bulan September 2001, pemerintah Australia mengeluarkan Kepulauan Ashmore dan Cartier dari zona migrasi Australia.
 ## Warisan dan memorandum Indonesia
 Ashmore secara teratur dikunjungi dan dipancing oleh para nelayan Indonesia sejak awal abad ke-18. Memorandum of Understanding (MOU) tahun 1974 antara Australia dan Indonesia menetapkan peraturan dimana nelayan tradisional dapat mengakses sumber daya di laut teritorial Australia di wilayah tersebut. Hal ini memungkinkan nelayan tradisional Indonesia untuk mengakses bagian dari Ashmore untuk berteduh, air tawar, dan mengunjungi situs kuburan. Area tersebut, yang dikenal sebagai Kotak MOU, berisi Wilayah Kepulauan Ashmore dan Cartier.

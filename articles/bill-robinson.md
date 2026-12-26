@@ -2,7 +2,7 @@
 title: Bill Robinson
 category: Artis Afrika-Amerika
 summary: Bill "Bojangles" Robinson (25 Mei 1878 – 25 November 1949) adalah perintis dan penari tap dance Afrika-Amerika yang paling terkemuka.
-tags: artis afrika-amerika, penari tap dance amerika, bintang musik broadway, robinson
+tags: penari tap dance amerika, bintang musik broadway, robinson
 ---
 
 Bill "Bojangles" Robinson (25 Mei 1878 – 25 November 1949) adalah perintis dan penari tap dance Afrika-Amerika yang paling terkemuka.

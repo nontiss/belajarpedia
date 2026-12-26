@@ -2,7 +2,7 @@
 title: Ibadah
 category: Islam
 summary: Ibadah ialah amalan-amalan yang dilakukan oleh muslim yang ditujukan sepenuhnya sebagai bentuk ketaatan terhadap perintah dan larangan Allah yang telah diatur dalam syariat Islam.
-tags: islam, ibadah
+tags: ibadah
 ---
 
 Ibadah ialah amalan-amalan yang dilakukan oleh muslim yang ditujukan sepenuhnya sebagai bentuk ketaatan terhadap perintah dan larangan Allah yang telah diatur dalam syariat Islam. Pemaknaan ibadah sebagai suatu bentuk ketaatan disampaikan oleh Allah di dalam Al-Qur'an pada Surah Al-Bayyinah ayat 5. Tujuan beribadah disampaikan oleh Allah dalam Surah Al-Baqarah ayat 21, yaitu sebagai bentuk meraih ketakwaan. Konsep ibadah di dalam Islam sesuai dengan konsep tujuan penciptaan manusia oleh Allah, yaitu untuk mengabdi kepada-Nya. Manfaat dari ibadah bagi manusia adalah memperoleh ridha Allah serta meningkatkan motivasi dan semangat hidup di dunia. Ibadah terbagi menjadi dua jenis yaitu ibadah umum dan ibadah khusus. Ibadah umum meliputi semua perbuatan kebaikan yang diniatkan untuk memperoleh ridha Allah. Sedangkan ibadah khusus ialah ibadah yang tata cara pelaksanaannya telah ditetapkan oleh Allah.

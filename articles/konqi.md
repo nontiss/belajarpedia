@@ -2,12 +2,12 @@
 title: Konqi
 category: KDE
 summary: Konqi adalah maskot dari KDE. Bentuknya seekor naga kecil berwarna hijau yang periang. Pertama kali diperkenalkan pada bulan April 1999 sebagai asisten animasi baru untuk KDE Help Center dan menjadi maskot KDE versi 3.x.
-tags: kde, maskot, maskot komputer, konqi
+tags: maskot, maskot komputer, konqi
 ---
 
 Konqi adalah maskot dari KDE. Bentuknya seekor naga kecil berwarna hijau yang periang. Pertama kali diperkenalkan pada bulan April 1999 sebagai asisten animasi baru untuk KDE Help Center dan menjadi maskot KDE versi 3.x. Sebagai bagian dari identitas komunitas KDE, ia muncul dalam jendela dialog tentang dari perangkat lunak KDE, media cetak, konferensi dan banyak situs KDE. Versi sebelumnya didesain oleh Stefan Spatz dan versi saat ini didesain oleh Tyson Tan.
 ## Nama
-Nama lengkap Konqi adalah Konqi Konqueror . Nama ini dipilih setelah Konqueror, penjelajah web baku KDE, yang saat itu juga sebagai manajer berkas baku KDE. Biasanya dia sering disebut "Konqi" atau "Konqi si naga hijau".
+Nama lengkap Konqi adalah Konqi Konqueror. Nama ini dipilih setelah Konqueror, penjelajah web baku KDE, yang saat itu juga sebagai manajer berkas baku KDE. Biasanya dia sering disebut "Konqi" atau "Konqi si naga hijau".
 Karena kesalahan pengetikan dan komunikasi, ia pernah keliru disebut sebagai "Konqui", terutama saat kontes perancangan ulang di akhir 2012. Kekeliruan itu kemudian diperbaiki dan "Konqi" telah digunakan sejak saat itu.
 ## Sejarah
 ## Kandalf

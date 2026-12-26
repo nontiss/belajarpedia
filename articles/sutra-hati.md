@@ -1,11 +1,11 @@
 ---
 title: Sutra Hati
 category: Buddhisme
-summary: Sutra Hati (Sanskrit: प्रज्ञापारमिताहृदयसूत्र ; Jawa: ꦥꦿꦘꦴꦥꦫꦴꦩꦶꦠꦴꦲꦽꦢꦪꦱꦹꦠꦿ; ) adalah sebuah sutra yang terkenal dalam Buddhisme Mahayana, yang merupakan inti sari dari Sutra Kesempurnaan Kebijaksanaan (Maha Prajna Sutra).
-tags: buddhisme, mahayana, sutra
+summary: Sutra Hati (Sanskrit: प्रज्ञापारमिताहृदयसूत्र, Jawa: ꦥꦿꦘꦴꦥꦫꦴꦩꦶꦠꦴꦲꦽꦢꦪꦱꦹꦠꦿ) adalah sebuah sutra yang terkenal dalam Buddhisme Mahayana, yang merupakan inti sari dari Sutra Kesempurnaan Kebijaksanaan (Maha Prajna Sutra).
+tags: mahayana, sutra
 ---
 
-Sutra Hati (Sanskrit: प्रज्ञापारमिताहृदयसूत्र ; Jawa: ꦥꦿꦘꦴꦥꦫꦴꦩꦶꦠꦴꦲꦽꦢꦪꦱꦹꦠꦿ; ) adalah sebuah sutra yang terkenal dalam Buddhisme Mahayana, yang merupakan inti sari dari Sutra Kesempurnaan Kebijaksanaan (Maha Prajna Sutra). Meskipun hanya ditulis dalam 260 aksara Mandarin, Sutra Hati mengandung kebijaksanaan paling mendalam dalam Buddhisme Mahayana. Maha Prajna Sutra yang lengkap dibabarkan oleh Guru Agung Shakyamuni Buddha selama 22 tahun (dari 49 tahun pengajaran-Nya), tersusun dalam 600 jilid. Sutra Hati yang diterjemahkan dari bahasa Sanskerta ke dalam bahasa Mandarin memiliki 14 versi, tetapi makna dan inti ajarannya semua sama. Terjemahan dari Maha Bhiksu Xuanzang dinilai efektif, sehingga terpilih, diambil, dan dipergunakan oleh seluruh kalangan Buddhis Mahayana. Menurut terjemahan Mahaguru Kumarajiva, sutra ini dibawakan sendiri oleh Sang Buddha. Sutra Hati ini disarikan dari Maha Prajna Paramita dan kata-kata sederhana di dalamnya dipilih secara saksama agar mudah dipahami.
+Sutra Hati (Sanskrit: प्रज्ञापारमिताहृदयसूत्र, Jawa: ꦥꦿꦘꦴꦥꦫꦴꦩꦶꦠꦴꦲꦽꦢꦪꦱꦹꦠꦿ) adalah sebuah sutra yang terkenal dalam Buddhisme Mahayana, yang merupakan inti sari dari Sutra Kesempurnaan Kebijaksanaan (Maha Prajna Sutra). Meskipun hanya ditulis dalam 260 aksara Mandarin, Sutra Hati mengandung kebijaksanaan paling mendalam dalam Buddhisme Mahayana. Maha Prajna Sutra yang lengkap dibabarkan oleh Guru Agung Shakyamuni Buddha selama 22 tahun (dari 49 tahun pengajaran-Nya), tersusun dalam 600 jilid. Sutra Hati yang diterjemahkan dari bahasa Sanskerta ke dalam bahasa Mandarin memiliki 14 versi, tetapi makna dan inti ajarannya semua sama. Terjemahan dari Maha Bhiksu Xuanzang dinilai efektif, sehingga terpilih, diambil, dan dipergunakan oleh seluruh kalangan Buddhis Mahayana. Menurut terjemahan Mahaguru Kumarajiva, sutra ini dibawakan sendiri oleh Sang Buddha. Sutra Hati ini disarikan dari Maha Prajna Paramita dan kata-kata sederhana di dalamnya dipilih secara saksama agar mudah dipahami.
 Sutra ini sangat terkenal dengan kalimat, “Wujud adalah kosong (śūnyatā), kosong adalah wujud.” Sutra ini disebut sebagai “teks yang paling sering digunakan dan dilafalkan dalam seluruh tradisi Buddhis Mahayana.” Sutra Hati ini telah diterjemahkan ke dalam berbagai bahasa dan dikenal di semua aliran Mahayana yang ada di dunia, mencakup Zen, Vajrayana, Tantrayana, dan aliran-aliran Buddha di Jepang dan Republik Rakyat Tiongkok.
 ## Asal Usul
 ## Terjemahan bahasa Mandarin paling awal
@@ -60,7 +60,7 @@ iti prajnaparamita hrdayam samaptam.
 ## Mantra Sutra Hati
 Beberapa variasi mantra Sutra Hati dalam berbagai bahasa di antaranya:
 - Devanāgarī: गते गते पारगते पारसंगते बोधि स्वाहा, IPA:
-- Sanskrit: IAST: ,
+- Sanskrit: IAST:
 - Terjemahan dalam Bahasa Indonesia: "Telah pergi, telah pergi; telah pergi lama; Benar benar telah pergi; Pujian akan pencerahan"
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sutra_Hati

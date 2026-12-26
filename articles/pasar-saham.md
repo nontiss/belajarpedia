@@ -2,7 +2,7 @@
 title: Pasar saham
 category: Pasar saham
 summary: Pasar saham adalah pasar yang mengadakan penjualan dan pembelian saham. Kegiatan di dalam pasar saham melibatkan penjual saham, pembeli saham serta lembaga dan pekerjaan yang memiliki kepentingan terhadap saham yang diperjualbelikan.
-tags: pasar saham, pasar, saham
+tags: pasar, saham
 ---
 
 Pasar saham adalah pasar yang mengadakan penjualan dan pembelian saham. Kegiatan di dalam pasar saham melibatkan penjual saham, pembeli saham serta lembaga dan pekerjaan yang memiliki kepentingan terhadap saham yang diperjualbelikan. Pihak utama yang terlibat di dalam pasar saham adalah investor, spekulan dan pemerintah. Masing-masing memiliki tujuan dan kepentingan yang berbeda, tetapi tujuan utamanya sama yaitu memperoleh laba maksimum melalui analisis fundamental maupun analisis teknikal. Pihak lain yang juga berkepentingan di dalam pasar saham ialah emiten, penjamin emisi dan pialang.

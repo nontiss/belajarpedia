@@ -1,11 +1,11 @@
 ---
 title: WAGs
 category: WAGs
-summary: WAGs (atau Wags ), singkatan untuk wives and girlfriends (Indonesia: istri dan kekasih ) adalah sebuah istilah untuk pacar dan istri dari pemain sepak bola, terutama pemain sepak bola dari Inggris.
-tags: wags
+summary: WAGs (atau Wags), singkatan untuk wives and girlfriends (Indonesia: istri dan kekasih) adalah sebuah istilah untuk pacar dan istri dari pemain sepak bola, terutama pemain sepak bola dari Inggris.
+tags:
 ---
 
-WAGs (atau Wags ), singkatan untuk wives and girlfriends (Indonesia: istri dan kekasih ) adalah sebuah istilah untuk pacar dan istri dari pemain sepak bola, terutama pemain sepak bola dari Inggris. Istilah ini menjadi populer ketika digunakan di Piala Dunia FIFA 2006. Salah satu pemicunya adalah kekalahan tim nasional Inggris di Piala Dunia tersebut yang oleh Jurnalis Inggris menghubungkannya dengan kehadiran WAGs. Sebenarnya istilah WAGs sudah diperkenalkan oleh Sunday Telegraph di tahun 2002 pada salah satu artikelnya ang memberi julukan pada istri dan kekasih pemain bola yang saat itu ada di sebuah hotel di Dubai.
+WAGs (atau Wags), singkatan untuk wives and girlfriends (Indonesia: istri dan kekasih) adalah sebuah istilah untuk pacar dan istri dari pemain sepak bola, terutama pemain sepak bola dari Inggris. Istilah ini menjadi populer ketika digunakan di Piala Dunia FIFA 2006. Salah satu pemicunya adalah kekalahan tim nasional Inggris di Piala Dunia tersebut yang oleh Jurnalis Inggris menghubungkannya dengan kehadiran WAGs. Sebenarnya istilah WAGs sudah diperkenalkan oleh Sunday Telegraph di tahun 2002 pada salah satu artikelnya ang memberi julukan pada istri dan kekasih pemain bola yang saat itu ada di sebuah hotel di Dubai.
 Di Indonesia, WAGs juga ikut menjadi pembahasan di media olahraga. Salah satunya Tabloid Soccer dalam kolom Soccer Babes dan Love Story.
 ## Leksikografi
 Terdapat anggapan umum bahwa penggunaan tercatat pertama istilah WAG terjadi pada tahun 2002: “Tidak pernah ada jaminan bahwa para istri dan pacar (atau ‘para Wags’, sebutan singkat yang digunakan staf di Jumeirah Beach Club) akan rukun. Salah satunya, lidah Mrs Beckham sebelumnya kerap berbicara tanpa kendali.” Jennifer Bullen juga mengemukakan bahwa novel Polo karya Jilly Cooper yang terbit pada tahun 1991 merupakan tempat pertama istilah tersebut dipublikasikan.

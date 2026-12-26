@@ -1,11 +1,11 @@
 ---
 title: Partai Demokrasi Rakyat Afganistan
 category: Partai politik di Afganistan
-summary: Partai Demokrasi Rakyat Afganistan ( , , PDPA) adalah partai komunis yang memimpin Afganistan dari tahun 1978 sampai tahun 1992.
-tags: partai politik di afganistan, partai politik yang didirikan tahun 1965, partai, demokrasi, rakyat
+summary: Partai Demokrasi Rakyat Afganistan (PDPA) adalah partai komunis yang memimpin Afganistan dari tahun 1978 sampai tahun 1992.
+tags: partai politik yang didirikan tahun 1965, partai, demokrasi, rakyat
 ---
 
-Partai Demokrasi Rakyat Afganistan ( , , PDPA) adalah partai komunis yang memimpin Afganistan dari tahun 1978 sampai tahun 1992.
+Partai Demokrasi Rakyat Afganistan (PDPA) adalah partai komunis yang memimpin Afganistan dari tahun 1978 sampai tahun 1992.
 Partai ini didirikan pada tanggal 1 Januari 1965. Pada tahun 1978, partai ini menyingkirkan pemerintahan Mohammed Daoud Khan (yang disebut Revolusi Saur). PDPA mendeklarasi didirikannya Republik Demokratis Afganistan. Segera setelah pengambilalihan PDPA, konflik bersenjata pecah di Afganistan. Selama pemerintahannya, 1000 pasukan Uni Soviet menyerang grup pemberontak di Afganistan.
 ## Aktivitas politik awal
 3 orang - Nur Mohammad Taraki, Hafizullah Amin, dan Babrak Karmal - memainkan peran utama dalam evolusi PDPA.

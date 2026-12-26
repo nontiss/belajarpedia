@@ -1,11 +1,11 @@
 ---
 title: Owa jawa
 category: Owa
-summary: Owa jawa ( Hylobates moloch ) adalah sejenis primata anggota famili Hylobatidae. Dengan populasi tersisa sekitar 4.000 ekor saja, kera ini adalah spesies owa yang paling langka di dunia.
-tags: owa, primata indonesia, hylobates
+summary: Owa jawa (Hylobates moloch) adalah sejenis primata anggota famili Hylobatidae. Dengan populasi tersisa sekitar 4.000 ekor saja, kera ini adalah spesies owa yang paling langka di dunia.
+tags: primata indonesia, hylobates
 ---
 
-Owa jawa ( Hylobates moloch ) adalah sejenis primata anggota famili Hylobatidae. Dengan populasi tersisa sekitar 4.000 ekor saja, kera ini adalah spesies owa yang paling langka di dunia. Owa jawa menyebar terbatas (endemik) di pulau Jawa bagian barat dan tengah.
+Owa jawa (Hylobates moloch) adalah sejenis primata anggota famili Hylobatidae. Dengan populasi tersisa sekitar 4.000 ekor saja, kera ini adalah spesies owa yang paling langka di dunia. Owa jawa menyebar terbatas (endemik) di pulau Jawa bagian barat dan tengah.
 ## Morfologi
 Owa jawa tidak memiliki ekor, dan tangannya relatif panjang dibandingkan dengan besar tubuhnya. Tangan yang panjang ini diperlukannya untuk berayun dan berpindah di antara dahan-dahan dan ranting di tajuk pohon yang tinggi, tempatnya beraktivitas sehari-hari. Warna tubuhnya keabu-abuan, dengan sisi atas kepala lebih gelap dan wajah kehitaman.
 ## Kebiasaan dan penyebaran
@@ -18,11 +18,11 @@ Suara owa jawa betina memiliki suara khas seperti alunan lagu, yang berfungsi un
 Spesies ini hanya didapati di bagian barat dan tengah Pulau Jawa, yakni di hutan-hutan dataran rendah dan hutan pegunungan bawah, seperti di wilayah Gunung Slamet jajaran Pegunungan Dieng, Pekalongan, Gunung Halimun-Salak, jajaran pegunungan Sanggabuana wilayah Karawang, Purwakarta dan Cianjur bagian utara.
 ## Subspesies
 Ada subspesies dari owa jawa, yakni:
-- Owa jawa barat, Hylobates moloch moloch ; dan
+- Owa jawa barat, Hylobates moloch moloch; dan
 - Owa jawa tengah, Hylobates moloch pongoalsoni
 ## Konservasi
-Hylobates moloch tergolong salah satu primata yang paling terancam kepunahan. Organisasi konservasi dunia IUCN memasukkannya ke dalam kategori Genting (EN, endangered ), Ancaman kepunahan terutama datang dari hilangnya habitat akibat pembukaan hutan untuk berbagai keperluan. Di samping itu, anak-anak owa kerap ditangkapi (jika perlu dengan membunuh induknya lebih dulu) untuk diperjual belikan di pasar gelap sebagai hewan timangan bergengsi.
-Di Indonesia, owa jawa telah dilindungi oleh Undang-undang Perlindungan Binatang Liar ( Dierenbescherming-ordonnantie ) semenjak tahun 1931.
+Hylobates moloch tergolong salah satu primata yang paling terancam kepunahan. Organisasi konservasi dunia IUCN memasukkannya ke dalam kategori Genting (EN, endangered), Ancaman kepunahan terutama datang dari hilangnya habitat akibat pembukaan hutan untuk berbagai keperluan. Di samping itu, anak-anak owa kerap ditangkapi (jika perlu dengan membunuh induknya lebih dulu) untuk diperjual belikan di pasar gelap sebagai hewan timangan bergengsi.
+Di Indonesia, owa jawa telah dilindungi oleh Undang-undang Perlindungan Binatang Liar (Dierenbescherming-ordonnantie) semenjak tahun 1931.
 ## Galeri foto
 ## Catatan kaki
 

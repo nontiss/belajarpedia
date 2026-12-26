@@ -1,11 +1,11 @@
 ---
 title: Daniel Ortega
 category: Presiden Nikaragua
-summary: José Daniel Ortega Saavedra ( ; ) adalah Presiden Nikaragua saat ini. Pada sebagian besar hidupnya, Ortega telah menjadi pemimpin penting dalam Front Pembebasan Nasional Sandinista ( Frente Sandinista de Liberación Nacional atau Sandinista
-tags: presiden nikaragua, marxis, revolusioner, daniel, ortega
+summary: José Daniel Ortega Saavedra adalah Presiden Nikaragua saat ini. Pada sebagian besar hidupnya, Ortega telah menjadi pemimpin penting dalam Front Pembebasan Nasional Sandinista Frente Sandinista de Liberación Nacional atau Sandinista
+tags: marxis, revolusioner, daniel, ortega
 ---
 
-José Daniel Ortega Saavedra ( ; ) adalah Presiden Nikaragua saat ini. Pada sebagian besar hidupnya, Ortega telah menjadi pemimpin penting dalam Front Pembebasan Nasional Sandinista ( Frente Sandinista de Liberación Nacional atau Sandinista National Liberation Front , disingkat FSLN ).
+José Daniel Ortega Saavedra adalah Presiden Nikaragua saat ini. Pada sebagian besar hidupnya, Ortega telah menjadi pemimpin penting dalam Front Pembebasan Nasional Sandinista (Frente Sandinista de Liberación Nacional atau Sandinista National Liberation Front, disingkat FSLN).
 Tampil sebagai pemimpin pemerintahan Marxis Nikaragua pada 1985 - 1990, ia kembali ke kekuasaan dalam sebuah upacara pelantikan sebagai presiden pada 10 Januari 2007. Acara pelantikan periode keduanya dihadiri oleh Presiden Venezuela Hugo Chavez dan Presiden Bolivia Evo Morales. Ia disumpah di Plaza Nonblok Omar Torrijos. Di alun-alun itu, Ortega mengakui kekalahannya dari Violeta Barrios de Chamorro setelah pemilu 25 Februari 1990.
 Ortega dengan suka rela melepaskan kekuasaannya setelah dikalahkan Violeta Barrios de Chamorro pada pemilihan umum presiden tahun 1990, tetapi kemudian tampil sebagai tokoh oposisi di negaranya. Setelah kalah dalam pemilihan umum presiden pada 1996 dan 2001, ia memenangi pemilihan presiden 2006.
 ## Kehidupan pribadi
@@ -15,7 +15,7 @@ Ortega dilahirkan di sebuah keluarga kelas menengah di La Libertad, departemen C
 Pada 1967, ia menjadi pemimpin FSLN, yang bertugas melakukan perang gerilya perkotaan, tetapi tak lama sesudah itu ia ditangkap karena merampok bank. Ia dipenjarakan hingga 1974, ketika ia dilepaskan sebagai bagian dari pertukaran sandera yang ada di tangan FSLN. Ia segera berkunjung ke Kuba, salah satu sumber bantuan utama Sandinista, dan kembali ke perannya sebagai komandan gerilya.
 ## Revolusi Sandinista (1979-1990)
 ## Junta Rekonstruksi Nasional
-Ketika Somoza digulingkan oleh FSLN pada Juli 1979, Ortega menjadi anggota Junta Rekonstruksi Nasional yang terdiri atas lima orang, yang juga mencakup militan Sandinista Moisés Hassan, novelis Sergio Ramírez Mercado, pengusaha Alfonso Robelo Callejas, dan istri dari seorang wartawan Violeta Barrios de Chamorro (yang terkait dengan surat kabar La Prensa ). FSLN kemudian mendominasi junta itu, Robelo dan Chamorro mengundurkan diri, dan Ortega menjadi pemimpin negara de facto .
+Ketika Somoza digulingkan oleh FSLN pada Juli 1979, Ortega menjadi anggota Junta Rekonstruksi Nasional yang terdiri atas lima orang, yang juga mencakup militan Sandinista Moisés Hassan, novelis Sergio Ramírez Mercado, pengusaha Alfonso Robelo Callejas, dan istri dari seorang wartawan Violeta Barrios de Chamorro (yang terkait dengan surat kabar La Prensa). FSLN kemudian mendominasi junta itu, Robelo dan Chamorro mengundurkan diri, dan Ortega menjadi pemimpin negara de facto.
 Pada November 1984, Ortega menyerukan diadakannya pemilihan umums nasional; ia memenangi jabatan presiden dengan 63% suara dan dilantik pada 10 Januari 1985. Sementara pengamat internasional umumnya menyatakan bahwa pemilihan umum itu adil dan terbuka, banyak partai oposisi memboikotnya, dan dinyatakan tidak adil oleh pemerintahan Reagan.
 Untuk rincian lebih jauh tentang kepresidenan Ortega, lihat Front Pembebasan Nasional Sandinista.
 ## Pasca-1990

@@ -2,7 +2,7 @@
 title: Penaklukan Petén oleh Spanyol
 category: Sejarah Guatemala
 summary: Penaklukan Petén oleh Spanyol adalah tahap akhir penaklukan Guatemala oleh Spanyol yang merupakan konflik panjang selama upaya kolonisasi Spanyol di Amerika.
-tags: sejarah guatemala, perang yang melibatkan spanyol, penaklukan amerika oleh spanyol, penaklukan, spanyol
+tags: perang yang melibatkan spanyol, penaklukan amerika oleh spanyol, penaklukan, spanyol
 ---
 
 Penaklukan Petén oleh Spanyol adalah tahap akhir penaklukan Guatemala oleh Spanyol yang merupakan konflik panjang selama upaya kolonisasi Spanyol di Amerika. Petén merupakan dataran rendah yang lebar dan dilapisi oleh hutan hujan yang tebal. Di wilayah ini juga terdapat cekungan dengan beberapa danau dan wilayah sabana. Selain itu, terdapat perbukitan karst rendah yang meninggi di wilayah selatan yang berada di dekat Dataran Tinggi Guatemala. Spanyol memerlukan waktu hampir satu abad untuk menaklukan Petén; penaklukan baru berakhir pada tahun 1697 dengan jatuhnya Nojpetén (ibu kota kerajaan Itza) ke tangan Martín de Ursúa y Arizmendi. Dengan kekalahan Itza, kerajaan merdeka terakhir di Guatemala pun jatuh ke tangan penjajah Spanyol.

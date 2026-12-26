@@ -2,7 +2,7 @@
 title: Augustin-Louis Cauchy
 category: Augustin-Louis Cauchy
 summary: Baron Augustin-Louis Cauchy (21 August 1789 – 23 May 1857) was a French mathematician, engineer, and physicist.
-tags: augustin-louis cauchy, 1789 births, 1857 deaths, augustin, louis
+tags: 1789 births, 1857 deaths, augustin, louis
 ---
 
 Baron Augustin-Louis Cauchy (21 August 1789 – 23 May 1857) was a French mathematician, engineer, and physicist. He was one of the first to rigorously state and prove the key theorems of calculus (thereby creating real analysis), pioneered the field of complex analysis, and the study of permutation groups in abstract algebra. Cauchy also contributed to a number of topics in mathematical physics, notably continuum mechanics.
@@ -22,7 +22,7 @@ In September 1812, at 23 years old, Cauchy returned to Paris after becoming ill 
 ## Professor at École Polytechnique
 In November 1815, Louis Poinsot, who was an associate professor at the École Polytechnique, asked to be exempted from his teaching duties for health reasons. Cauchy was by then a rising mathematical star. One of his great successes at that time was the proof of Fermat's polygonal number theorem. He quit his engineering job, and received a one-year contract for teaching mathematics to second-year students of the École Polytechnique. In 1816, this Bonapartist, non-religious school was reorganized, and several liberal professors were fired; Cauchy was promoted to full professor.
 When Cauchy was 28 years old, he was still living with his parents. His father found it time for his son to marry; he found him a suitable bride, Aloïse de Bure, five years his junior. The de Bure family were printers and booksellers, and published most of Cauchy's works. Aloïse and Augustin were married on April 4, 1818, with great Roman Catholic ceremony, in the Church of Saint-Sulpice. In 1819 the couple's first daughter, Marie Françoise Alicia, was born, and in 1823 the second and last daughter, Marie Mathilde.
-The conservative political climate that lasted until 1830 suited Cauchy perfectly. In 1824 Louis XVIII died, and was succeeded by his even more conservative brother Charles X. During these years Cauchy was highly productive, and published one important mathematical treatise after another. He received cross-appointments at the Collège de France, and the .
+The conservative political climate that lasted until 1830 suited Cauchy perfectly. In 1824 Louis XVIII died, and was succeeded by his even more conservative brother Charles X. During these years Cauchy was highly productive, and published one important mathematical treatise after another. He received cross-appointments at the Collège de France, and the.
 ## In exile
 In July 1830, the July Revolution occurred in France. Charles X fled the country, and was succeeded by Louis Philippe I. Riots, in which uniformed students of the École Polytechnique took an active part, raged close to Cauchy's home in Paris.
 These events marked a turning point in Cauchy's life, and a break in his mathematical productivity. Shaken by the fall of the government and moved by a deep hatred of the liberals who were taking power, Cauchy left France to go abroad, leaving his family behind. He spent a short time at Fribourg in Switzerland, where he had to decide whether he would swear a required oath of allegiance to the new regime. He refused to do this, and consequently lost all his positions in Paris, except his membership of the academy, for which an oath was not required. In 1831 Cauchy went to the Italian city of Turin, and after some time there, he accepted an offer from the King of Sardinia (who ruled Turin and the surrounding Piedmont region) for a chair of theoretical physics, which was created especially for him. He taught in Turin during 1832–1833. In 1831, he was elected a foreign member of the Royal Swedish Academy of Sciences, and the following year a Foreign Honorary Member of the American Academy of Arts and Sciences.
@@ -44,15 +44,15 @@ In the theory of light he worked on Fresnel's wave theory and on the dispersion 
 ## Number theory
 Other significant contributions include being the first to prove the Fermat polygonal number theorem.
 ## Complex functions
-Cauchy is most famous for his single-handed development of complex function theory. The first pivotal theorem proved by Cauchy, now known as Cauchy's integral theorem , was the following:
-where f ( z ) is a complex-valued function holomorphic on and within the non-self-intersecting closed curve C (contour) lying in the complex plane. The contour integral is taken along the contour C . The rudiments of this theorem can already be found in a paper that the 24-year-old Cauchy presented to the Académie des Sciences (then still called "First Class of the Institute") on August 11, 1814. In full form the theorem was given in 1825.
-In 1826 Cauchy gave a formal definition of a residue of a function. This concept concerns functions that have poles—isolated singularities, i.e., points where a function goes to positive or negative infinity. If the complex-valued function f ( z ) can be expanded in the neighborhood of a singularity a as
-where φ( z ) is analytic (i.e., well-behaved without singularities), then f is said to have a pole of order n in the point a . If n = 1, the pole is called simple.
-The coefficient B 1 is called by Cauchy the residue of function f at a . If f is non-singular at a then the residue of f is zero at a . Clearly, the residue is in the case of a simple pole equal to
+Cauchy is most famous for his single-handed development of complex function theory. The first pivotal theorem proved by Cauchy, now known as Cauchy's integral theorem, was the following:
+where f (z) is a complex-valued function holomorphic on and within the non-self-intersecting closed curve C (contour) lying in the complex plane. The contour integral is taken along the contour C. The rudiments of this theorem can already be found in a paper that the 24-year-old Cauchy presented to the Académie des Sciences (then still called "First Class of the Institute") on August 11, 1814. In full form the theorem was given in 1825.
+In 1826 Cauchy gave a formal definition of a residue of a function. This concept concerns functions that have poles—isolated singularities, i.e., points where a function goes to positive or negative infinity. If the complex-valued function f (z) can be expanded in the neighborhood of a singularity a as
+where φ( z) is analytic (i.e., well-behaved without singularities), then f is said to have a pole of order n in the point a. If n = 1, the pole is called simple.
+The coefficient B 1 is called by Cauchy the residue of function f at a. If f is non-singular at a then the residue of f is zero at a. Clearly, the residue is in the case of a simple pole equal to
 where we replaced B 1 by the modern notation of the residue.
 In 1831, while in Turin, Cauchy submitted two papers to the Academy of Sciences of Turin. In the first he proposed the formula now known as Cauchy's integral formula,
-where f ( z ) is analytic on C and within the region bounded by the contour C and the complex number a is somewhere in this region. The contour integral is taken counter-clockwise. Clearly, the integrand has a simple pole at z = a . In the second paper he presented the residue theorem,
-where the sum is over all the n poles of f ( z ) on and within the contour C . These results of Cauchy's still form the core of complex function theory as it is taught today to physicists and electrical engineers. For quite some time, contemporaries of Cauchy ignored his theory, believing it to be too complicated. Only in the 1840s the theory started to get response, with Pierre Alphonse Laurent being the first mathematician besides Cauchy to make a substantial contribution (his work on what are now known as Laurent series, published in 1843).
+where f (z) is analytic on C and within the region bounded by the contour C and the complex number a is somewhere in this region. The contour integral is taken counter-clockwise. Clearly, the integrand has a simple pole at z = a. In the second paper he presented the residue theorem,
+where the sum is over all the n poles of f (z) on and within the contour C. These results of Cauchy's still form the core of complex function theory as it is taught today to physicists and electrical engineers. For quite some time, contemporaries of Cauchy ignored his theory, believing it to be too complicated. Only in the 1840s the theory started to get response, with Pierre Alphonse Laurent being the first mathematician besides Cauchy to make a substantial contribution (his work on what are now known as Laurent series, published in 1843).
 ## Cours d'analyse
 In his book Cours d'analyse Cauchy stressed the importance of rigor in analysis. Rigor in this case meant the rejection of the principle of Generality of algebra (of earlier authors such as Euler and Lagrange) and its replacement by geometry and infinitesimals. Judith Grabiner wrote Cauchy was "the man who taught rigorous analysis to all of Europe". The book is frequently noted as being the first place that inequalities, and arguments were introduced into calculus. Here Cauchy defined continuity as follows: The function f(x) is continuous with respect to x between the given limits if, between these limits, an infinitely small increment in the variable always produces an infinitely small increment in the function itself.
 M. Barany claims that the École mandated the inclusion of infinitesimal methods against Cauchy's better judgement. Gilain notes that when the portion of the curriculum devoted to Analyse Algébrique was reduced in 1825, Cauchy insisted on placing the topic of continuous functions (and therefore also infinitesimals) at the beginning of the Differential Calculus. Laugwitz (1989) and Benis-Sinaceur (1973) point out that Cauchy continued to use infinitesimals in his own research as late as 1853.
@@ -63,19 +63,19 @@ He was the first to prove Taylor's theorem rigorously, establishing his well-kno
 In a paper published in 1855, two years before Cauchy's death, he discussed some theorems, one of which is similar to the "Principle of the argument" in many modern textbooks on complex analysis. In modern control theory textbooks, the Cauchy argument principle is quite frequently used to derive the Nyquist stability criterion, which can be used to predict the stability of negative feedback amplifier and negative feedback control systems. Thus Cauchy's work has a strong impact on both pure mathematics and practical engineering.
 ## Published works
 Cauchy was very productive, in number of papers second only to Leonhard Euler. It took almost a century to collect all his writings into 27 large volumes:
-- (Paris : Gauthier-Villars et fils, 1882–1974)
+- (Paris: Gauthier-Villars et fils, 1882–1974)
 His greatest contributions to mathematical science are enveloped in the rigorous methods which he introduced; these are mainly embodied in his three great treatises:
 - Le Calcul infinitésimal (1823)
-- Leçons sur les applications de calcul infinitésimal ; La géométrie (1826–1828)
+- Leçons sur les applications de calcul infinitésimal; La géométrie (1826–1828)
 His other works include:
 - Exercices d'analyse et de physique mathematique (Volume 1)
 - Exercices d'analyse et de physique mathematique (Volume 2)
 - Exercices d'analyse et de physique mathematique (Volume 3)
 - Exercices d'analyse et de physique mathematique (Volume 4) (Paris: Bachelier, 1840–1847)
 - Analyse algèbrique (Imprimerie Royale, 1821)
-- Nouveaux exercices de mathématiques (Paris : Gauthier-Villars, 1895)
+- Nouveaux exercices de mathématiques (Paris: Gauthier-Villars, 1895)
 - Courses of mechanics (for the École Polytechnique)
-- Higher algebra (for the )
+- Higher algebra (for the)
 - Mathematical physics (for the Collège de France).
 - Mémoire sur l'emploi des equations symboliques dans le calcul infinitésimal et dans le calcul aux différences finis CR Ac ad. Sci. Paris, t. XVII, 449–458 (1843) credited as originating the operational calculus.
 ## Politics and religious beliefs

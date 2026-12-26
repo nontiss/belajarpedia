@@ -2,25 +2,25 @@
 title: Akuntan
 category: Akuntansi
 summary: Akuntan adalah sebutan dan gelar profesional yang diberikan kepada seorang sarjana yang telah menempuh pendidikan di fakultas ekonomi jurusan akuntansi pada suatu universitas atau perguruan tinggi dan telah lulus Pendidikan Profesi Akuntans
-tags: akuntansi, audit, pekerjaan, akuntan
+tags: audit, pekerjaan, akuntan
 ---
 
 Akuntan adalah sebutan dan gelar profesional yang diberikan kepada seorang sarjana yang telah menempuh pendidikan di fakultas ekonomi jurusan akuntansi pada suatu universitas atau perguruan tinggi dan telah lulus Pendidikan Profesi Akuntansi (PPAk).
-Ketentuan mengenai praktik Akuntan di Indonesia diatur dengan Undang-Undang Nomor 34 Tahun 1954 tentang Pemakaian Gelar Akuntan ( Accountant ) yang mensyaratkan bahwa gelar akuntan hanya dapat dipakai oleh mereka yang telah menyelesaikan pendidikannya dari perguruan tinggi dan telah terdaftar pada Kementerian Keuangan Republik Indonesia.
+Ketentuan mengenai praktik Akuntan di Indonesia diatur dengan Undang-Undang Nomor 34 Tahun 1954 tentang Pemakaian Gelar Akuntan (Accountant) yang mensyaratkan bahwa gelar akuntan hanya dapat dipakai oleh mereka yang telah menyelesaikan pendidikannya dari perguruan tinggi dan telah terdaftar pada Kementerian Keuangan Republik Indonesia.
 Asosiasi profesi ini adalah Ikatan Akuntan Indonesia (IAI).
 ## PROFESI AKUNTANSI DENGAN BIDANG KERJANYA
 1. Akuntan Publik
-Bidang Kerja : Perpajakan, Penyusuanan sistem akuntansi, Pemeriksaan kewajaran laporan keuangan, konsultasi manajemen perusahaan dan penyusunan laporan keuangan dalam rangka pengajuan kredit.
+Bidang Kerja: Perpajakan, Penyusuanan sistem akuntansi, Pemeriksaan kewajaran laporan keuangan, konsultasi manajemen perusahaan dan penyusunan laporan keuangan dalam rangka pengajuan kredit.
 2. Akuntan Pemerintah
-Bidang Kerja : Yaitu lembaga seperti Badan Pemeriksaan Keuangan (BPK) dan Badan Pengawasan Keuangan dan Pembangunan (BPKP).
+Bidang Kerja: Yaitu lembaga seperti Badan Pemeriksaan Keuangan (BPK) dan Badan Pengawasan Keuangan dan Pembangunan (BPKP).
 3. Akuntan Pendidik
-Bidang Kerja : Yaitu berfokus pada bidang Pendidikan. Akuntan yang bertugas dalam bidang pendidikan akuntansi, melakukan penelitian dan pengembangan akuntansi, mengajar dan menyusun kurikulum pendidikan akuntansi di sebuah perguruan tinggi.
+Bidang Kerja: Yaitu berfokus pada bidang Pendidikan. Akuntan yang bertugas dalam bidang pendidikan akuntansi, melakukan penelitian dan pengembangan akuntansi, mengajar dan menyusun kurikulum pendidikan akuntansi di sebuah perguruan tinggi.
 4. Akuntan Internal
-Bidang Kerja : Layaknya susunan organisasi dalam perusahaan, akuntan internal juga menduduki suatu jabatan. Baik itu staf hingga kepala bagian akuntansi atau direktur keuangan. Tugas dari akuntan internal adalah menyusun sistem akuntansi perusahaan, menyusun laporan Untuk pihak luar, menyusun anggaran hingga menangani masalah pajak.
+Bidang Kerja: Layaknya susunan organisasi dalam perusahaan, akuntan internal juga menduduki suatu jabatan. Baik itu staf hingga kepala bagian akuntansi atau direktur keuangan. Tugas dari akuntan internal adalah menyusun sistem akuntansi perusahaan, menyusun laporan Untuk pihak luar, menyusun anggaran hingga menangani masalah pajak.
 5. Akuntan Syariah
-Bidang Kerja : Akuntan Syariah biasanya dipekerjakan pada perusahaan-perusahaan yang menerapkan hukum syariat islam dalam mengelola keuangannya. Mereka bekerja sesuai dengan Standar Akuntansi Syariah dan juga berpegang pada keputusan MUI.
+Bidang Kerja: Akuntan Syariah biasanya dipekerjakan pada perusahaan-perusahaan yang menerapkan hukum syariat islam dalam mengelola keuangannya. Mereka bekerja sesuai dengan Standar Akuntansi Syariah dan juga berpegang pada keputusan MUI.
 6. Akuntan Pajak
-Bidang Kerja : Akuntan Pajak hanya berfokus pada pencatatan dan pembukuan pajak. Seorang akuntan pajak akan mengatur keuangan yang akan dilaporkan kepada Direktorat Jenderal Pajak. Akuntan Pajak harus menempuh beberapa pendidiakan yang berhubungan dengan perpajakan.
+Bidang Kerja: Akuntan Pajak hanya berfokus pada pencatatan dan pembukuan pajak. Seorang akuntan pajak akan mengatur keuangan yang akan dilaporkan kepada Direktorat Jenderal Pajak. Akuntan Pajak harus menempuh beberapa pendidiakan yang berhubungan dengan perpajakan.
 ## KAITAN AKUNTANSI DENGAN BIDANG LAIN
 Pemahaman akuntansi tidaklah terbatas hanya pada dunia usaha semata. Banyak karyawan yang pendidikannya bukan dalam bidang bisnis juga menggunakan data akuntansi dan mereka itu perlu mengetahui prinsip-prinsip serta terminologi akuntansi. Semua orang akan berhubungan dengan transaksi usaha sehingga harus memperhatikan aspek keuangan yang terdapat dalam dirinya sendiri. Dalam dunia bisnis yang semakin modern, akuntansi memainkan peranan penting, dan dalam arti luas semua warga Negara akan berhubungan dengan dunia akuntansi pada kesempatan tertentu. Mereka yang bekerja di bagian keuangan, produksi, pemasaran, kepegawaian dan direksi tidak perlu seorang yang ahli di bidang akuntansi.Tetapi efektivitas mereka akan bertambah, bila mereka mengetahui tentang prinsip-prinsip akuntansi.Mereka yang terjun dalam kegiatan perusahaan dari pekerja paling rendah sampai pada manajemen dan pemilik, selalu berhubungan dengan akuntansi.Makin tinggi tingkat wewenang dan tanggung jawab seseorang dalam struktur organisasi perusahaan, makin banyak konsep-konsep dan istilah-istilah akuntansi yang perlu diketahui. Pihak-pihak yang tidak berkecimpung dalam dunia usaha juga menggunakan Informasi akuntansi.
 ## PEMAKAI INFORMASI AKUNTANSI
@@ -32,7 +32,7 @@ Pemakai informasi akuntansi juga dibagi menjadi dua, yakin internal dan eksterna
 Pihak pertama pemakai informasi internal adalah manajemen perusahaan. Pihak manajemen dianggap sebagai pemilik perusahaan karena mereka memiliki tanggung jawab atas berbagai kegiatan sehari-hari perusahaan.
 · Pemilik
 Dalam hal ini, pemilik utama perusahaan juga memiliki hak untuk menggunakan informasi akuntansi. Pemilik perusahaan akan menggunakan informasi akuntansi sebagai tools untuk menginvestasikan modal dalam memulai dan juga menjalankan bisnis agar sesuai dengan tujuan utama perusahaan.
-2. .Pemakai Eksternal
+2..Pemakai Eksternal
 · Investor
 Setiap investor wajib menggunakan informasi akuntansi perusahaan. Karena, nantinya mereka akan menanamkan dananya pada suatu perusahaan.Jika mereka tidak mengetahui penggunaan dana yang akan digunakan oleh perusahaan, maka modal yang mereka keluarkan pasti akan sia-sia. Untuk itu, para investor akan sangat membutuhkan informasi akuntansi teraktual untuk mengetahui kondisi keuangan perusahaan.
 · Kreditor atau Pemberi Pinjaman

@@ -2,7 +2,7 @@
 title: Pekerja migran Indonesia
 category: Ekonomi Indonesia
 summary: Pekerja migran Indonesia adalah sebutan bagi setiap warga negara Indonesia yang akan, sedang, atau telah melakukan pekerjaan dengan menerima upah di luar wilayah Republik Indonesia.
-tags: ekonomi indonesia, pekerjaan, pekerja migran, pekerja, migran
+tags: pekerjaan, pekerja migran, pekerja, migran
 ---
 
 Pekerja migran Indonesia adalah sebutan bagi setiap warga negara Indonesia yang akan, sedang, atau telah melakukan pekerjaan dengan menerima upah di luar wilayah Republik Indonesia. Istilah ini menggantikan istilah Tenaga Kerja Indonesia (TKI) dan Tenaga Kerja Wanita (TKW), yang saat ini sering dikonotasikan dengan pekerja kasar dan pekerja rumah tangga.

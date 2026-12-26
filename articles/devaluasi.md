@@ -2,7 +2,7 @@
 title: Devaluasi
 category: Kebijakan ekonomi
 summary: Devaluasi adalah kebijakan moneter yang diambil oleh pemerintah untuk melakukan penurunan nilai mata uang dalam negeri terhadap mata uang luar negeri khususnya pada mata uang asing yang sangat berpengaruh dalam perdagangan internasional.
-tags: kebijakan ekonomi, kebijakan moneter, devaluasi
+tags: kebijakan moneter, devaluasi
 ---
 
 Devaluasi adalah kebijakan moneter yang diambil oleh pemerintah untuk melakukan penurunan nilai mata uang dalam negeri terhadap mata uang luar negeri khususnya pada mata uang asing yang sangat berpengaruh dalam perdagangan internasional. Tujuan dari kebijakan moneter yang diambil oleh pemerintah dengan melakukan intervensi agar nilai mata uang dalam negeri tetap stabil dan menjaga nilai ekspor dan impor serta menjaga nilai devisa negara. Keputusan pemerintah untuk melakukan devaluasi menghasilkan pengendalian moneter bagi ekonomi negara pada periode kebijakan moneter saat penerapan dilakukan. Hasil devaluasi ini kemudian akan memengaruhi kembali kebijakan moneter pemerintah pada periode berikutnya. Istilah devaluasi lebih sering dikaitkan dengan menurunnya nilai uang satu negara terhadap nilai mata uang asing. Devaluasi juga merujuk kepada kebijakan pemerintah.

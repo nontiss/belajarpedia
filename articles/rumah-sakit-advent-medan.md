@@ -2,7 +2,7 @@
 title: Rumah Sakit Advent Medan
 category: Rumah sakit di Kota Medan
 summary: Rumah Sakit Advent Medan adalah sebuah yayasan rumah sakit yang dinaungi Organisasi Gereja Advent dan didirikan pada 1969.
-tags: rumah sakit di kota medan, rumah sakit protestan, rumah, sakit, advent
+tags: rumah sakit protestan, rumah, sakit, advent
 ---
 
 Rumah Sakit Advent Medan adalah sebuah yayasan rumah sakit yang dinaungi Organisasi Gereja Advent dan didirikan pada 1969.
@@ -21,7 +21,7 @@ Tahun 1989-1995: dr. Edi Antou
 Tahun 1995-1997: drg. Glinawaty Liwidjaja
 Tahun 1997-2008: dr. Reuben VT. Supit
 Tahun 2008-2011: drg. Glinawaty Liwidjaja
-Tahun 2012- : dr. Rudi Sitepu -
+Tahun 2012-: dr. Rudi Sitepu -
 Rumah Sakit Advent Medan pada tanggal 10 Juni 1998 diresmikan gedung Elisha berlantai 3 untuk pelayanan pasient dan administrasi rumah sakit dan memasuki tahap pengembangan Komprehensif dalam Rencana Strategi Tahun 2001 - 2005. Pada Tanggal 8 September 2002 diresmikan lagi ruangan Rawat Inap II yang diberi nama Executive Wing terdiri dari 9 kamar di mana kamar kelas 1, VIP dan Super VIP.
 Pada Tanggal 17 Agustus 2004 yang bertepatan dengan hari jadinya Republik Indonesia diresmikan Ruangan Perkantoran yang baru di Gedung Elisha Lantai II.
 ## Pelayanan medis

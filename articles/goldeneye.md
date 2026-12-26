@@ -2,7 +2,7 @@
 title: GoldenEye
 category: Film Britania Raya tahun 1995
 summary: GoldenEye adalah film mata-mata tahun 1995, film ke-17 dalam seri James Bond yang diproduksi oleh Eon Productions, dan yang pertama kali dibintangi oleh Pierce Brosnan sebagai agen MI6 fiksi James Bond.
-tags: film britania raya tahun 1995, film james bond, goldeneye
+tags: film james bond, goldeneye
 ---
 
 GoldenEye adalah film mata-mata tahun 1995, film ke-17 dalam seri James Bond yang diproduksi oleh Eon Productions, dan yang pertama kali dibintangi oleh Pierce Brosnan sebagai agen MI6 fiksi James Bond. Disutradarai oleh Martin Campbell, ini adalah film pertama dalam seri ini yang tidak menggunakan unsur-unsur cerita dari karya novelis Ian Fleming. Ini juga merupakan film James Bond pertama yang tidak diproduksi oleh Albert R. Broccoli, setelah ia mengundurkan diri dari Eon Productions dan digantikan oleh putrinya, Barbara Broccoli (bersama dengan Michael G. Wilson, meskipun Albert masih terlibat sebagai produser konsultan; ini adalah proyek film terakhirnya sebelum kematiannya pada tahun 1996). Cerita film ini dikonseptualisasikan dan ditulis oleh Michael France, dengan kolaborasi selanjutnya oleh penulis lainnya. Dalam film ini, Bond berjuang untuk mencegah seorang mantan agen MI6 yang menjadi penjahat (Sean Bean) menggunakan senjata satelit untuk menyerang London dan menyebabkan kehancuran keuangan global.

@@ -1,11 +1,11 @@
 ---
 title: Majulah Singapura
 category: Singapura
-summary: Majulah Singapura ( ; ; ) adalah lagu kebangsaan Singapura. Lagu ini digubah oleh Zubir Said pada tahun 1958 sebagai lagu untuk Dewan Kota Singapura.
-tags: singapura, lagu kebangsaan, lagu singapura, majulah
+summary: Majulah Singapura adalah lagu kebangsaan Singapura. Lagu ini digubah oleh Zubir Said pada tahun 1958 sebagai lagu untuk Dewan Kota Singapura.
+tags: lagu kebangsaan, lagu singapura, majulah
 ---
 
-Majulah Singapura ( ; ; ) adalah lagu kebangsaan Singapura. Lagu ini digubah oleh Zubir Said pada tahun 1958 sebagai lagu untuk Dewan Kota Singapura. Lagu ini terpilih sebagai lagu kebangsaan Singapura pada tahun 1959 ketika pemerintahan sendiri mulai berjalan. Setelah kemerdekaan penuh pada tahun 1965, "Majulah Singapura" secara resmi menjadi lagu kebangsaan Singapura. Menurut hukum, lagu ini hanya boleh dinyanyikan dalam lirik Melayu-nya.
+Majulah Singapura adalah lagu kebangsaan Singapura. Lagu ini digubah oleh Zubir Said pada tahun 1958 sebagai lagu untuk Dewan Kota Singapura. Lagu ini terpilih sebagai lagu kebangsaan Singapura pada tahun 1959 ketika pemerintahan sendiri mulai berjalan. Setelah kemerdekaan penuh pada tahun 1965, "Majulah Singapura" secara resmi menjadi lagu kebangsaan Singapura. Menurut hukum, lagu ini hanya boleh dinyanyikan dalam lirik Melayu-nya.
 Lagu ini awalnya digubah dalam kunci G mayor. Pada tahun 2001, lagu kebangsaan secara resmi dikumandangkan dengan kunci F mayor untuk mendapat "aransemen yang lebih megah dan mengilhami".
 Lagu kebangsaan biasanya dinyanyikan pada upacara di sekolah-sekolah dan kamp angkatan bersenjata. Orang Singapura diminta untuk menyanyikan lagu kebangsaan pada perayaan nasional seperti Parade Hari Nasional.
 ## Lirik

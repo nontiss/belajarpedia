@@ -1,11 +1,11 @@
 ---
 title: Pécs
 category: Kota di Hungaria
-summary: Pécs ( ) adalah sebuah kota di Hungaria yang didirikan pada awal abad ke-11 M. Lokasinya berada di lereng Pegunungan Mecsek yang dekat dengan perbatasan Hungaria dan Kroasia.
-tags: kota di hungaria
+summary: Pécs adalah sebuah kota di Hungaria yang didirikan pada awal abad ke-11 M. Lokasinya berada di lereng Pegunungan Mecsek yang dekat dengan perbatasan Hungaria dan Kroasia.
+tags:
 ---
 
-Pécs ( ) adalah sebuah kota di Hungaria yang didirikan pada awal abad ke-11 M. Lokasinya berada di lereng Pegunungan Mecsek yang dekat dengan perbatasan Hungaria dan Kroasia. Kota Pécs merupakan pusat pemerintahan dan ekonomi Kabupaten Baranya dan pusat Keuskupan Katolik Roma Pécs.
+Pécs adalah sebuah kota di Hungaria yang didirikan pada awal abad ke-11 M. Lokasinya berada di lereng Pegunungan Mecsek yang dekat dengan perbatasan Hungaria dan Kroasia. Kota Pécs merupakan pusat pemerintahan dan ekonomi Kabupaten Baranya dan pusat Keuskupan Katolik Roma Pécs.
 Penduduk Kota Pécs merupakan masyarakat majemuk hasil pencampuran kebudayaan Kroasia, Jerman dan 110 negara asal dari mahasiswa internasional di Universitas Pécs. Kota Pécs terkenal dengan teater, bar dan restoran.
 ## Sejarah
 Pada permulaan abad ke-2 M, kota Sopianae didirikan oleh Bangsa Romawi di wilayah yang dihuni oleh suku-suku Kelt dan Pannoni. Pada abad ke-4 M, Sopianae menjadi ibu kota dan pusat Kekristenan bagi Provinsi Pannonia Valeria. Sopianae kemudian ditaklukkan oleh Bangsa Magyar pada tahun 1009 M dalam masa pemerintahan Raja István I dari Hungaria. Bersamaan dengan penaklukan, didirikan Keuskupan Pécs.

@@ -1,11 +1,11 @@
 ---
 title: Fauna
 category: Fauna
-summary: Fauna , dari bahasa Latin, atau alam hewan artinya adalah khazanah segala macam jenis hewan yang hidup di bagian tertentu atau periode tertentu. Istilah yang sejenis untuk tumbuhan adalah flora / nabatah dan untuk fungi adalah funga .
-tags: fauna, ekologi, hewan
+summary: Fauna, dari bahasa Latin, atau alam hewan artinya adalah khazanah segala macam jenis hewan yang hidup di bagian tertentu atau periode tertentu. Istilah yang sejenis untuk tumbuhan adalah flora / nabatah dan untuk fungi adalah funga.
+tags: ekologi, hewan
 ---
 
-Fauna , dari bahasa Latin, atau alam hewan artinya adalah khazanah segala macam jenis hewan yang hidup di bagian tertentu atau periode tertentu. Istilah yang sejenis untuk tumbuhan adalah flora / nabatah dan untuk fungi adalah funga . Fauna, flora, funga, dan bentuk kehidupan lain dalam suatu kesatuan disebut biota. Penulisan flora dan fauna biasanya ditulis di depan nama geografis, misalnya fauna peralihan, fauna Asia, atau fauna Australia.
+Fauna, dari bahasa Latin, atau alam hewan artinya adalah khazanah segala macam jenis hewan yang hidup di bagian tertentu atau periode tertentu. Istilah yang sejenis untuk tumbuhan adalah flora / nabatah dan untuk fungi adalah funga. Fauna, flora, funga, dan bentuk kehidupan lain dalam suatu kesatuan disebut biota. Penulisan flora dan fauna biasanya ditulis di depan nama geografis, misalnya fauna peralihan, fauna Asia, atau fauna Australia.
 ## Subdivisi fauna
 ## Epifauna
 Epifauna adalah hewan yang hidup di atas permukaan sedimen atau tanah.
@@ -18,11 +18,11 @@ Macrofauna adalah organisme darat atau laut yang panjang tubuhnya lebih dari ata
 ## Megafauna
 Megafauna adalah hewan besar pada tempat dan zaman tertentu. Misalnya, megafauna Australia.
 ## Meiofauna
-Meiofauna adalah hewan invertebrata perairan berukuran kecil yang hidup di air tawar dan air laut (asin). Istilah Meiofauna diartikan sebagai kumpulan organisme yang lebih besar dari mikrofauna, tetapi lebih kecil dari makrofauna. Organisme ini bisa melewati saringan berukuran 1 mm, tetapi tidak dapat melewati saringan berukuran 45 ÃŽÂ1⁄4m (ukuran dapat berbeda-beda berdasarkan researcher ).
+Meiofauna adalah hewan invertebrata perairan berukuran kecil yang hidup di air tawar dan air laut (asin). Istilah Meiofauna diartikan sebagai kumpulan organisme yang lebih besar dari mikrofauna, tetapi lebih kecil dari makrofauna. Organisme ini bisa melewati saringan berukuran 1 mm, tetapi tidak dapat melewati saringan berukuran 45 ÃŽÂ1⁄4m (ukuran dapat berbeda-beda berdasarkan researcher).
 ## Mesofauna
 Mesofauna adalah hewan invertebrata daratan berukuran besar, seperti arthropoda, cacing tanah, and nematoda.
 ## Lain-Lain
-Meliputi avifauna , yang berarti "fauna unggas" dan piscifauna (atau ichthyofauna ), yang berarti "fauna ikan".
+Meliputi avifauna, yang berarti "fauna unggas" dan piscifauna (atau ichthyofauna), yang berarti "fauna ikan".
 ## Persebaran fauna di dunia
 Wilayah persebaran fauna pertama kali diperkenalkan oleh Sclater (1858) dan kemudian dikembangkan oleh Huxley (1868) dan Wallace (1876). Ada beberapa faktor alam yang memengaruhi persebaran fauna di dunia yang bersifat menghambat, yaitu faktor-faktor fisik yang berhubungan dengan keadaan di bumi, misalnya perairan (sungai, danau, laut), daratan (gunung, lembah, jurang, padang pasir, dll), iklim (suhu, tekanan udara, kelembapan, dll). Alfred Russel Wallace mengelompokkan persebaran fauna di dunia menjadi 6 wilayah, yaitu:
 ## Zona Australis
@@ -30,7 +30,7 @@ Wilayah ini mencakup kawasan Australia, Selandia baru, Papua, Maluku, dan pulau-
 ## Zona Ethiopian
 Wilayah persebarannya meliputi benua Afrika dari sebelah selatan Gurun Sahara, Madagaskar, dan Asia Barat. Hewan yang khas daerah ini adalah gajah afrika, badak afrika, gorila, babon, simpanse, jerapah, mamalia padang rumput seperti zebra, antilope, kijang, singa, dan mamalia pemakan serangga yaitu trenggiling. Mamalia endemik di wilayah ini adalah kuda nil yang hanya terdapat di sungai Nil, Mesir. Namun di Madagaskar juga terdapat kuda nil tetapi lebih kecil. Wilayah Ethiopian juga memiliki hewan yang hampir sama dengan di wilayah Oriental seperti golongan kucing, bajing, tikus, babi hutan, kelelawar, dan anjing.
 ## Zona Neartik
-Wilayah persebarannya meliputi kawasan Amerika Serikat, Amerika Utara dekat Kutub Utara, dan Greenland. Hewan khas daerah ini adalah kalkun liar, tikus berkantung, bison, muskox , caribou , domba gunung. Di daerah ini juga terdapat beberapa jenis hewan yang ada di wilayah Paleartik seperti kelinci, kelelawar, anjing, kucing, dan bajing.
+Wilayah persebarannya meliputi kawasan Amerika Serikat, Amerika Utara dekat Kutub Utara, dan Greenland. Hewan khas daerah ini adalah kalkun liar, tikus berkantung, bison, muskox, caribou, domba gunung. Di daerah ini juga terdapat beberapa jenis hewan yang ada di wilayah Paleartik seperti kelinci, kelelawar, anjing, kucing, dan bajing.
 ## Zona Neotropik
 Wilayah persebarannya meliputi kawasan Amerika Selatan, dan sebagian besar Meksiko. Iklim di wilayah ini sebagian besar beriklim tropis dan bagian selatan beriklim sedang. Hewan endemiknya ikan piranha dan belut listrik di sungai Amazon, ilama (sejenis unta) di padang pasir Atacama (Peru), tapir, dan kera hidung merah. Neotropikal sangat terkenal sebagai wilayah fauna vertebrata karena jenisnya yang sangat beragam dan spesifik seperti beberapa jenis monyet, trenggiling, beberapa jenis reptil seperti buaya, ular, kadal, beberapa spesies burung dan ada sejenis kelelawar pengisap darah.
 ## Zona Asiatis

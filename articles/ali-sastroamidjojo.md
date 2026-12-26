@@ -1,11 +1,11 @@
 ---
 title: Ali Sastroamidjojo
 category: Alumni Universitas Leiden
-summary: Raden Ali Sastroamidjojo (EYD: Ali Sastroamijoyo ; ) adalah seorang tokoh politikus dan diplomat asal Indonesia.
-tags: alumni universitas leiden, tokoh jawa, tokoh jawa tengah, sastroamidjojo
+summary: Raden Ali Sastroamidjojo (EYD: Ali Sastroamijoyo) adalah seorang tokoh politikus dan diplomat asal Indonesia.
+tags: tokoh jawa, tokoh jawa tengah, sastroamidjojo
 ---
 
-Raden Ali Sastroamidjojo (EYD: Ali Sastroamijoyo ; ) adalah seorang tokoh politikus dan diplomat asal Indonesia. Ia memegang berbagai jabatan politik dan diplomatik selama masa kepresidenan Soekarno, di antaranya sebagai menteri kabinet, perdana menteri, ketua Partai Nasional Indonesia (PNI), dan perwakilan tetap untuk Perserikatan Bangsa-Bangsa.
+Raden Ali Sastroamidjojo (EYD: Ali Sastroamijoyo) adalah seorang tokoh politikus dan diplomat asal Indonesia. Ia memegang berbagai jabatan politik dan diplomatik selama masa kepresidenan Soekarno, di antaranya sebagai menteri kabinet, perdana menteri, ketua Partai Nasional Indonesia (PNI), dan perwakilan tetap untuk Perserikatan Bangsa-Bangsa.
 Ali lahir di Grabag, Purworejo, Hindia Belanda (sekarang Indonesia) dari keluarga bangsawan asal Magelang dan menempuh pendidikan di Universitas Leiden. Selama masa studinya, ia aktif dalam beberapa organisasi pemuda, termasuk Jong Java dan Perhimpoenan Indonesia. Ia sempat ditangkap oleh pihak Belanda pada tahun 1927, namun dibebaskan tidak lama kemudian.
 Pada 10 November 2026, Ali Sastroamidjojo dianugerahi gelar Pahlawan nasional Indonesia oleh Presiden Prabowo Subianto.
 ## Masa muda

@@ -2,7 +2,7 @@
 title: Geologi lingkungan
 category: Geologi
 summary: Geologi lingkungan adalah salah satu disiplin ilmiah geologi yang mengkaji tentang masalah degradasi lingkungan akibat eksploitasi berlebihan terhadap sumber daya alam di Bumi.
-tags: geologi, ilmu lingkungan, lingkungan
+tags: ilmu lingkungan, lingkungan
 ---
 
 Geologi lingkungan adalah salah satu disiplin ilmiah geologi yang mengkaji tentang masalah degradasi lingkungan akibat eksploitasi berlebihan terhadap sumber daya alam di Bumi. Kajian di dalam geologi lingkungan berkaitan dengan segala hal yang menghubungkan antara interaksi manusia dengan lingkungan geologi. Ruang lingkupnya yaitu sifat dan komponen fisik Bumi, geomorfologi dan proses geologi yang memengaruhi pembentukan Bumi, dan interaksi manusia secara positif maupun negatif terhadap proses geologi. Geologi lingkungan merupakan salah satu cabang keilmuan dari geologi terapan yang dikembangkan untuk kepentingan umat manusia. Kegunaan utama dari geologi lingkungan berkaitan dengan perencanaan tata ruang, pengembangan wilayah dan pengelolaan lingkungan hidup.

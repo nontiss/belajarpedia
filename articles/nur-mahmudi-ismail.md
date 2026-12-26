@@ -1,12 +1,12 @@
 ---
 title: Nur Mahmudi Ismail
 category: Tokoh Jawa
-summary: Nur Mahmudi Ismail ( ) adalah seorang politikus asal Indonesia. Ia merupakan mantan Wali Kota Depok dari 2006 sampai 2016, sekaligus menjadi Wali Kota pertama yang terpilih berdasarkan pemilihan umum secara langsung di Kota Depok.
-tags: tokoh jawa, tokoh islam indonesia, tokoh dari depok, mahmudi, ismail
+summary: Nur Mahmudi Ismail adalah seorang politikus asal Indonesia. Ia merupakan mantan Wali Kota Depok dari 2006 sampai 2016, sekaligus menjadi Wali Kota pertama yang terpilih berdasarkan pemilihan umum secara langsung di Kota Depok.
+tags: tokoh islam indonesia, tokoh dari depok, mahmudi, ismail
 ---
 
-Nur Mahmudi Ismail ( ) adalah seorang politikus asal Indonesia. Ia merupakan mantan Wali Kota Depok dari 2006 sampai 2016, sekaligus menjadi Wali Kota pertama yang terpilih berdasarkan pemilihan umum secara langsung di Kota Depok. Sebelumnya, dia menjabat sebagai Menteri Kehutanan dan Perkebunan era Presiden Abdurrahman Wahid sebelum akhirnya diberhentikan akibat perbedaan visi dengan presiden. Selain itu, Nur Mahmudi memiliki pengalaman di parlemen sebagai anggota DPR RI untuk daerah pemilihan DKI Jakarta pada Oktober 1999 dan Presiden Partai Keadilan sejak 1999 hingga 2000.
-Selama menjabat Wali Kota Depok, Nur Mahmudi dikenal mengusung gagasan yang sangat kontroversial, seperti mengkampanyekan gerakan makan dan minum memakai tangan kanan hingga berlakunya program One Day No Rice ( ) dan One Day No Car .
+Nur Mahmudi Ismail adalah seorang politikus asal Indonesia. Ia merupakan mantan Wali Kota Depok dari 2006 sampai 2016, sekaligus menjadi Wali Kota pertama yang terpilih berdasarkan pemilihan umum secara langsung di Kota Depok. Sebelumnya, dia menjabat sebagai Menteri Kehutanan dan Perkebunan era Presiden Abdurrahman Wahid sebelum akhirnya diberhentikan akibat perbedaan visi dengan presiden. Selain itu, Nur Mahmudi memiliki pengalaman di parlemen sebagai anggota DPR RI untuk daerah pemilihan DKI Jakarta pada Oktober 1999 dan Presiden Partai Keadilan sejak 1999 hingga 2000.
+Selama menjabat Wali Kota Depok, Nur Mahmudi dikenal mengusung gagasan yang sangat kontroversial, seperti mengkampanyekan gerakan makan dan minum memakai tangan kanan hingga berlakunya program One Day No Rice dan One Day No Car.
 ## Karier politik
 Awalnya ia adalah seorang ilmuwan dalam bidang pangan dan dosen. Setelah Partai Keadilan didirikan pada tahun 1998, ia dipilih menjadi presiden pertama partai tersebut. Saat ditunjuk sebagai Menteri Kehutanan dan Perkebunan dalam Kabinet Persatuan Nasional pada tahun 2000, ia melepaskan jabatannya sebagai Presiden Partai Keadilan agar tidak merangkap jabatan. Jabatannya sebagai menteri tidak bertahan lama karena ia dicopot oleh Presiden Abdurrahman Wahid karena perbedaan visi.
 Nur Mahmudi Ismail maju dalam pemilihan walikota Depok pada tahun 2005 dengan menggandeng seorang birokrat kota Depok bernama Yuyun Wirasaputra yang juga merupakan mantan Sekretaris Kota Administratif Depok pada akhir tahun 1990an. Ia ditetapkan sebagai pemenang oleh KPUD Depok pada 6 Juli 2005, namun lawannya, pasangan Badrul Kamal dan Syihabuddin Achmad kemudian mengajukan gugatan terhadap hasil tersebut ke Pengadilan Tinggi Jawa Barat dan hasilnya, pasangan Badrul/Syihabudin dinyatakan sebagai pemenang.
@@ -17,7 +17,7 @@ Kasus tabrak lari Wali kota Depok Nur Mahmudi Ismail di jalan raya sawangan Kota
 ## Riwayat elektoral
 ## Penghargaan
 ## Tanda kehormatan
-- Lembaga Swadaya Masyarakat dan lainnya :
+- Lembaga Swadaya Masyarakat dan lainnya:
 - Peta Lempu oleh Kerukunan Keluarga Sulawesi Selatan Kota Depok — 2015
 ## Akademik
 - Profesor Riset Bidang Teknologi Pascapanen, Ketahanan Pangan Nasional Belum Kokoh oleh Badan Riset dan Inovasi Nasional (8 September 2021)

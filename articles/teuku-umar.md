@@ -2,7 +2,7 @@
 title: Teuku Umar
 category: Kelahiran 1854
 summary: Teuku Umar (ejaan lama: Teukoe Oemar; 1854 – 11 Februari 1899) adalah seorang bangsawan, uleebalang, dan panglima perang Aceh yang menjadi salah seorang pemimpin utama perlawanan terhadap ekspansi kolonial Hindia Belanda dalam Perang Aceh.
-tags: kelahiran 1854, kematian 1899, pahlawan nasional indonesia, teuku
+tags: kematian 1899, pahlawan nasional indonesia, teuku
 ---
 
 Teuku Umar (ejaan lama: Teukoe Oemar; 1854 – 11 Februari 1899) adalah seorang bangsawan, uleebalang, dan panglima perang Aceh yang menjadi salah seorang pemimpin utama perlawanan terhadap ekspansi kolonial Hindia Belanda dalam Perang Aceh. Ia terkenal karena kemampuannya memadukan perang gerilya, diplomasi, pembangunan jaringan antarpemimpin Aceh, serta hubungan taktis dengan pemerintah kolonial. Episode yang paling terkenal dalam kehidupannya terjadi ketika ia berada dalam dinas pemerintah Hindia Belanda pada 1893–1896 dengan gelar Teuku Johan Pahlawan dan kemudian meninggalkan pemerintah kolonial bersama pasukannya dengan membawa ratusan pucuk senjata, amunisi, uang, dan perlengkapan militer.
@@ -91,7 +91,7 @@ Klaim tersebut tidak ditemukan dalam sumber sejarah utama mengenai penyergapan d
 ## Tanggal kematian
 Tanggal yang paling luas didukung adalah 11 Februari 1899.
 Arsip Nasional Republik Indonesia juga mencantumkan 11 Februari 1899 sebagai tanggal gugurnya Teuku Umar.
-Sebuah artikel Belanda pada 1924 yang memperingati dua puluh lima tahun kematiannya secara eksplisit berjudul De dood van Toekoe Oemar (11 Februari 1899) .
+Sebuah artikel Belanda pada 1924 yang memperingati dua puluh lima tahun kematiannya secara eksplisit berjudul De dood van Toekoe Oemar (11 Februari 1899).
 Namun beberapa publikasi Indonesia menggunakan 10 Februari 1899.
 Perbedaan tersebut dapat dijelaskan karena gerakan menuju Meulaboh dan persiapan penyergapan berlangsung pada 10 Februari, sedangkan kontak senjata dan kematiannya terjadi pada malam yang melewati pergantian tanggal 10–11 Februari.
 Karena itu, 11 Februari 1899 merupakan tanggal yang lebih tepat untuk dicantumkan dalam infobox, sedangkan 10 Februari dapat dijelaskan sebagai tanggal awal rangkaian operasi terakhir.

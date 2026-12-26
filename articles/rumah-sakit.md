@@ -1,15 +1,15 @@
 ---
 title: Rumah sakit
 category: Rumah sakit
-summary: Rumah sakit (disingkat rumkit atau RS ) adalah lembaga pelayanan kesehatan yang menyelenggarakan pelayanan kesehatan secara paripurna yang menyediakan pelayanan rawat inap, rawat jalan, dan gawat darurat yang pelayanannya disediakan oleh do
-tags: rumah sakit, rumah, sakit
+summary: Rumah sakit (disingkat rumkit atau RS) adalah lembaga pelayanan kesehatan yang menyelenggarakan pelayanan kesehatan secara paripurna yang menyediakan pelayanan rawat inap, rawat jalan, dan gawat darurat yang pelayanannya disediakan oleh do
+tags: rumah, sakit
 ---
 
-Rumah sakit (disingkat rumkit atau RS ) adalah lembaga pelayanan kesehatan yang menyelenggarakan pelayanan kesehatan secara paripurna yang menyediakan pelayanan rawat inap, rawat jalan, dan gawat darurat yang pelayanannya disediakan oleh dokter, perawat, dan tenaga ahli kesehatan lainnya.
+Rumah sakit (disingkat rumkit atau RS) adalah lembaga pelayanan kesehatan yang menyelenggarakan pelayanan kesehatan secara paripurna yang menyediakan pelayanan rawat inap, rawat jalan, dan gawat darurat yang pelayanannya disediakan oleh dokter, perawat, dan tenaga ahli kesehatan lainnya.
 Perbandingan antara jumlah tempat tidur rumah sakit dengan jumlah penduduk Indonesia masih sangat rendah. Untuk 10 ribu penduduk cuma tersedia 6 ranjang rumah sakit.
 Rumah sakit di Indonesia saat ini sudah sudah cukup mudah diakses masyarakat Indonesia berkat BPJS
 ## Etimologi
-Rumah sakit dalam bahasa Indonesia merupakan terjemahan langsung dari istilah bahasa Belanda " ziekenhuis " yang secara harfiah berarti "rumah sakit" ( , 'sakit' + , 'rumah'). Penyerapan bahasa ini terjadi akibat masa kolonialisme Belanda di Indonesia dalam waktu yang cukup lama.
+Rumah sakit dalam bahasa Indonesia merupakan terjemahan langsung dari istilah bahasa Belanda " ziekenhuis " yang secara harfiah berarti "rumah sakit" ('sakit' +, 'rumah'). Penyerapan bahasa ini terjadi akibat masa kolonialisme Belanda di Indonesia dalam waktu yang cukup lama.
 ## Terminologi
 Selama abad pertengahan, rumah sakit juga melayani banyak fungsi di luar rumah sakit yang kita kenal pada zaman sekarang, misalnya sebagai penampungan orang miskin atau persinggahan musafir.
 Beberapa pasien bisa hanya datang untuk diagnosis atau terapi ringan untuk kemudian meminta perawatan jalan, atau bisa pula meminta rawat inap dalam hitungan hari, minggu, atau bulan. Rumah sakit dibedakan dari institusi kesehatan lain dari kemampuannya memberikan diagnosis dan perawatan medis secara menyeluruh kepada pasien.
@@ -22,7 +22,7 @@ Dalam sejarah kuno, kepercayaan dan pengobatan berhubungan sangat erat. Salah sa
 Institusi yang spesifik untuk pengobatan pertama kali, ditemukan di India. Rumah sakit Brahmanti pertama kali didirikan di Sri Lanka pada tahun 431 SM, kemudian Raja Ashoka juga mendirikan 18 rumah sakit di Hindustan pada 230 SM dengan dilengkapi tenaga medis dan perawat yang dibiayai anggaran kerajaan.
 Rumah sakit pertama yang melibatkan pula konsep pengajaran pengobatan, dengan mahasiswa yang diberikan pengajaran oleh tenaga ahli, adalah Akademi Gundishapur di Kerajaan Persia.
 Bangsa Romawi menciptakan valetudinaria untuk pengobatan budak, gladiator, dan prajurit sekitar 100 SM. Adopsi kepercayaan Kristiani turut memengaruhi pelayanan medis di sana. Konsili Nicea I pada tahun 325 memerintahkan pihak Gereja untuk juga memberikan pelayanan kepada orang-orang miskin, sakit, janda, dan musafir. Setiap satu katedral di setiap kota harus menyediakan satu pelayanan kesehatan. Salah satu yang pertama kali mendirikan adalah Saint Sampson di Konstantinopel dan Basil, bishop of Caesarea. Bangunan ini berhubungan langsung dengan bagunan gereja, dan disediakan pula tempat terpisah untuk penderita lepra.
-Rumah sakit abad pertengahan di Eropa juga mengikuti pola tersebut. Di setiap tempat peribadahan biasanya terdapat pelayanan kesehatan oleh pendeta dan suster (Frasa Prancis untuk rumah sakit adalah hôtel-Dieu , yang berarti "hostel of God."). Namun beberapa di antaranya bisa pula terpisah dari tempat peribadahan. Ditemukan pula rumah sakit yang terspesialisasi untuk penderita lepra, kaum miskin, atau musafir.
+Rumah sakit abad pertengahan di Eropa juga mengikuti pola tersebut. Di setiap tempat peribadahan biasanya terdapat pelayanan kesehatan oleh pendeta dan suster (Frasa Prancis untuk rumah sakit adalah hôtel-Dieu, yang berarti "hostel of God."). Namun beberapa di antaranya bisa pula terpisah dari tempat peribadahan. Ditemukan pula rumah sakit yang terspesialisasi untuk penderita lepra, kaum miskin, atau musafir.
 Rumah sakit dalam sejarah Islam memperkenalkan standar pengobatan yang tinggi pada abad 8 hingga 12. Rumah sakit pertama dibangun pada abad 9 hingga 10 mempekerjakan 25 staff pengobatan dan perlakuan pengobatan berbeda untuk penyakit yang berbeda pula. Rumah sakit yang didanai pemerintah muncul pula dalam sejarah Tiongkok pada awal abad 10.
 Perubahan rumah sakit menjadi lebih sekuler di Eropa terjadi pada abad 16 hingga 17. Namun, baru pada abad 18 rumah sakit modern pertama dibangun dengan hanya menyediakan pelayanan dan pembedahan medis. Inggris pertama kali memperkenalkan konsep ini. Guy's Hospital didirikan di London pada 1724 atas permintaan seorang saudagar kaya Thomas Guy. Rumah sakit yang dibiayai swasta seperti ini kemudian menjamur di seluruh Inggris Raya. Di koloni Inggris di Amerika kemudian berdiri Pennsylvania General Hospital di Philadelphia pada 1751. Setelah terkumpul sumbangan £2,000, di Eropa Daratan biasanya rumah sakit dibiayai dana publik. Namun secara umum pada pertengahan abad 19 hampir seluruh negara di Eropa dan Amerika Utara telah memiliki keberagaman rumah sakit.
 ## Rumah sakit dan perkembangannya di Indonesia

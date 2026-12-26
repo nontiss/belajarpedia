@@ -2,7 +2,7 @@
 title: Pengindra
 category: Komponen elektronik
 summary: Pengindra atau sensor adalah unsur yang mengubah sinyal fisik/kimia menjadi sinyal elektronik. Umumnya sensor dibentuk dari transduser yang telah mengubah besaran fisik atau kimia tersebut menjadi bentuk lain terlebih dahulu.
-tags: komponen elektronik, fisika, kimia, pengindra
+tags: fisika, kimia, pengindra
 ---
 
 Pengindra atau sensor adalah unsur yang mengubah sinyal fisik/kimia menjadi sinyal elektronik. Umumnya sensor dibentuk dari transduser yang telah mengubah besaran fisik atau kimia tersebut menjadi bentuk lain terlebih dahulu.

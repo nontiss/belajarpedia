@@ -1,11 +1,11 @@
 ---
 title: Doha
 category: Doha
-summary: Doha (bahasa Arab: الدوحة;, Ad-Dawḥah ) adalah ibu kota Qatar atau ibu kota Negara-negara Arab yang terletak di Teluk Persia. Doha memiliki populasi 1.351.000. Kota ini terletak di pantai Teluk Persia di bagian timur negara.
-tags: doha, kota di qatar
+summary: Doha (bahasa Arab: الدوحة, Ad-Dawḥah) adalah ibu kota Qatar atau ibu kota Negara-negara Arab yang terletak di Teluk Persia. Doha memiliki populasi 1.351.000. Kota ini terletak di pantai Teluk Persia di bagian timur negara.
+tags: kota di qatar
 ---
 
-Doha (bahasa Arab: الدوحة;, Ad-Dawḥah ) adalah ibu kota Qatar atau ibu kota Negara-negara Arab yang terletak di Teluk Persia. Doha memiliki populasi 1.351.000. Kota ini terletak di pantai Teluk Persia di bagian timur negara. Ini adalah kota dengan pertumbuhan tercepat di Qatar, dengan lebih dari 50% populasi negara ini tinggal di Doha atau sekitarnya, dan ini juga merupakan pusat ekonomi negara tersebut. Koordinatnya adalah . Di kota ini terdapat Bandara Internasional Doha dan industri-industri perminyakan dan perikanan yang besar.
+Doha (bahasa Arab: الدوحة, Ad-Dawḥah) adalah ibu kota Qatar atau ibu kota Negara-negara Arab yang terletak di Teluk Persia. Doha memiliki populasi 1.351.000. Kota ini terletak di pantai Teluk Persia di bagian timur negara. Ini adalah kota dengan pertumbuhan tercepat di Qatar, dengan lebih dari 50% populasi negara ini tinggal di Doha atau sekitarnya, dan ini juga merupakan pusat ekonomi negara tersebut. Koordinatnya adalah. Di kota ini terdapat Bandara Internasional Doha dan industri-industri perminyakan dan perikanan yang besar.
 Doha didirikan dengan nama Al-Bida pada tahun Pada tahun 1883, rakyat Qatar di bawah pimpinan Sheikh Qassim, mengalahkan pasukan Kerajaan Ottoman dalam sebuah pertempuran di kota ini. Pada tahun 1916, Doha menjadi ibu kota protektorat Britania di Qatar. Pengeksporan minyak dari Doha dimulai pada tahun 1949. Bangunan Government House yang kini dianggap sebagai lambang kota, dibuka pada tahun 1969. Saat Qatar merdeka pada tahun 1971, Doha tetap menjadi ibu kota.
 Doha menjadi tuan rumah Asian Games ke-15 pada Desember 2006.
 ## Geografi

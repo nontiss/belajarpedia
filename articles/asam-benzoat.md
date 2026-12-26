@@ -1,11 +1,11 @@
 ---
 title: Asam benzoat
 category: Asam organik
-summary: Asam benzoat , C 7 H 6 O 2 (atau C 6 H 5 COOH), adalah padatan kristal berwarna putih dan merupakan asam karboksilat aromatik yang paling sederhana.
-tags: halaman yang menggunakan chembox dengan parameter tidak dikenali, asam organik, benzoat
+summary: Asam benzoat, C 7 H 6 O 2 (atau C 6 H 5 COOH), adalah padatan kristal berwarna putih dan merupakan asam karboksilat aromatik yang paling sederhana.
+tags: halaman yang menggunakan chembox dengan parameter tidak dikenali, benzoat
 ---
 
-Asam benzoat , C 7 H 6 O 2 (atau C 6 H 5 COOH), adalah padatan kristal berwarna putih dan merupakan asam karboksilat aromatik yang paling sederhana. Nama asam ini berasal dari gum benzoin (getah kemenyan), yang dahulu merupakan satu-satunya sumber asam benzoat. Asam lemah ini beserta garam turunannya digunakan sebagai pengawet makanan. Asam benzoat adalah prekursor yang penting dalam sintesis banyak bahan-bahan kimia lainnya.
+Asam benzoat, C 7 H 6 O 2 (atau C 6 H 5 COOH), adalah padatan kristal berwarna putih dan merupakan asam karboksilat aromatik yang paling sederhana. Nama asam ini berasal dari gum benzoin (getah kemenyan), yang dahulu merupakan satu-satunya sumber asam benzoat. Asam lemah ini beserta garam turunannya digunakan sebagai pengawet makanan. Asam benzoat adalah prekursor yang penting dalam sintesis banyak bahan-bahan kimia lainnya.
 ## Penemuan
 Asam benzoat pertama kali ditemukan pada abad ke-16. Distilasi kering getah kemenyan pertama kali dideskripsikan oleh Nostradamus (1556), dan selanjutnya oleh Alexius Pedemontanus (1560) dan Blaise de Vigenère (1596).
 Justus von Liebig dan Friedrich Wöhler berhasil menentukan struktur asam benzoat pada tahun 1832. Mereka juga meneliti bagaimana asam hipurat berhubungan dengan asam benzoat.

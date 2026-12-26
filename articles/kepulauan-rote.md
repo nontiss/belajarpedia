@@ -1,11 +1,11 @@
 ---
 title: Kepulauan Rote
 category: Kepulauan Rote
-summary: Kepulauan Rote , juga disebut Kepulauan Roti , adalah sebuah kepulauan di Provinsi Nusa Tenggara Timur, Indonesia. Kepulauan ini merupakan wilayah paling selatan Indonesia.
-tags: kepulauan rote, pulau di nusa tenggara timur, kabupaten rote ndao, kepulauan
+summary: Kepulauan Rote, juga disebut Kepulauan Roti, adalah sebuah kepulauan di Provinsi Nusa Tenggara Timur, Indonesia. Kepulauan ini merupakan wilayah paling selatan Indonesia.
+tags: pulau di nusa tenggara timur, kabupaten rote ndao, kepulauan
 ---
 
-Kepulauan Rote , juga disebut Kepulauan Roti , adalah sebuah kepulauan di Provinsi Nusa Tenggara Timur, Indonesia. Kepulauan ini merupakan wilayah paling selatan Indonesia. Daerah ini terkenal dengan kekhasan budidaya lontar, wisata alam pantai, musik sasando, dan topi adat Ti'i langga. Kepulauan Rote dengan pulau terbesar, pulau Rote, beserta pulau-pulau kecil di sekitarnya berstatus sebagai kabupaten dengan nama Kabupaten Rote Ndao melalui Undang-Undang Nomor 9 Tahun 2002.
+Kepulauan Rote, juga disebut Kepulauan Roti, adalah sebuah kepulauan di Provinsi Nusa Tenggara Timur, Indonesia. Kepulauan ini merupakan wilayah paling selatan Indonesia. Daerah ini terkenal dengan kekhasan budidaya lontar, wisata alam pantai, musik sasando, dan topi adat Ti'i langga. Kepulauan Rote dengan pulau terbesar, pulau Rote, beserta pulau-pulau kecil di sekitarnya berstatus sebagai kabupaten dengan nama Kabupaten Rote Ndao melalui Undang-Undang Nomor 9 Tahun 2002.
 ## Geografi
 ## Kepulauan
 Kepulauan Rote terdiri atas 96 pulau, 6 di antaranya berpenghuni: Pulau Rote dengan luas 97.854 Ha, Pulau Usu di timur laut dengan luas 1.940 Ha, Pulau Nuse dengan luas 566 Ha dan Pulau Ndao dengan luas 863 Ha dan Pulau Do'o di barat dengan luas 192 Ha, Pulau Landu di selatan dengan luas 643 Ha, dan 90 pulau lainnya tidak dihuni manusia. Wilayah ini beriklim kering yang dipengaruhi angin muson dan musim hujan relatif pendek (3-4 bulan). Bagian utara dan selatan berupa pantai dengan dataran rendah, sementara bagian tengah merupakan lembah dan perbukitan. Pulau ini dapat dikelilingi dalam jangka waktu yang relatif singkat.

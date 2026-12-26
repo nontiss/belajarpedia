@@ -2,7 +2,7 @@
 title: Ular (shio)
 category: Shio
 summary: Shio ular (蛇) adalah salah satu dari ke-12 shio yang ada dalam penanggalan Tionghoa. Penempatan shio ular berada pada posisi ke-6 dalam daftar shio. Tahun dari ular dikaitkan dengan simbol 巳.
-tags: shio
+tags:
 ---
 
 Shio ular (蛇) adalah salah satu dari ke-12 shio yang ada dalam penanggalan Tionghoa. Penempatan shio ular berada pada posisi ke-6 dalam daftar shio. Tahun dari ular dikaitkan dengan simbol 巳.

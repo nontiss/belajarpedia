@@ -1,8 +1,8 @@
 ---
 title: Liem Seeng Tee
 category: Tionghoa-Indonesia
-summary: Liem Seeng Tee (1893 - 1956) adalah pendiri PT HM Sampoerna Tbk., salah satu perusahaan tembakau terbesar di Indonesia. Pada tahun 1930-an, Liem Seeng Tee mengadopsi Nama Indonesia Sampoerna (lih.
-tags: tionghoa-indonesia, wirausahawan indonesia, marga lin, seeng
+summary: Liem Seeng Tee (1893 - 1956) adalah pendiri PT HM Sampoerna Tbk., salah satu perusahaan tembakau terbesar di Indonesia. Pada tahun 1930-an, Liem Seeng Tee mengadopsi Nama Indonesia Sampoerna lih.
+tags: wirausahawan indonesia, marga lin, seeng
 ---
 
 Liem Seeng Tee (1893 - 1956) adalah pendiri PT HM Sampoerna Tbk., salah satu perusahaan tembakau terbesar di Indonesia. Pada tahun 1930-an, Liem Seeng Tee mengadopsi Nama Indonesia Sampoerna (lih. sempurna) yang berarti "kesempurnaan" sebagai nama keluarganya, sehingga menjadi nama perusahaan tersebut. Sampoerna memproduksi Dji Sam Soe pada tahun 1913 (direvolusi 1959), Panamas 1 pada tahun 1963, Sampoerna A pada tahun 1979 (Sampoerna Kretek) dan 1989 (A Mild), dan Dji Sam Soe Magnum Filter pada tahun 2004.

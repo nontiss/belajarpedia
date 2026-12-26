@@ -2,7 +2,7 @@
 title: Seismologi
 category: Seismologi
 summary: Seismologi (dari bahasa Yunani σεισμός seismos- "guncangan/gempa bumi" dan λογία -logí berarti "studi tentang/mempelajari").
-tags: seismologi, geologi
+tags: geologi
 ---
 
 Seismologi (dari bahasa Yunani σεισμός seismos- "guncangan/gempa bumi" dan λογία -logí berarti "studi tentang/mempelajari"). adalah bagian dari ilmu geofisika yang mempelajari mekanisme terjadinya gempa bumi yang disertai dengan gelombang seismik. Seismologi juga mencakup studi tentang dampak lingkungan dari gempa bumi seperti tsunami; sumber seismik lainnya seperti gunung berapi, lempeng tektonik, gletser, sungai, mikroseisme samudra, dan atmosfer; dan proses buatan seperti ledakan. Para ahli di bidang seismologi disebut sebagai seismolog. Seismologi memberikan kontribusi penting dalam pemberian data dan informasi bagi struktur bangunan dalam rekayasa bangunan serta struktur bagian dalam Bumi.

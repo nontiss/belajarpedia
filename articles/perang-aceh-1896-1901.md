@@ -2,7 +2,7 @@
 title: Perang Aceh (1896-1901)
 category: Perang Aceh
 summary: Perang Aceh (1896-1901) adalah masa operasi militer ofensif di bawah pimpinan JW. Stemfoort, Jan Jacob Karel de Moulin, Jacobus Augustinus Vetter dan Joannes Benedictus van Heutsz.
-tags: perang aceh, sejarah aceh, perang yang melibatkan belanda, perang
+tags: sejarah aceh, perang yang melibatkan belanda, perang
 ---
 
 Perang Aceh (1896-1901) adalah masa operasi militer ofensif di bawah pimpinan JW. Stemfoort, Jan Jacob Karel de Moulin, Jacobus Augustinus Vetter dan Joannes Benedictus van Heutsz.

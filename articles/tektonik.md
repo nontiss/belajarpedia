@@ -1,11 +1,11 @@
 ---
 title: Tektonik
 category: Tektonika
-summary: Tektonik (dari bahasa Yunani Kuno τεκτονικός tektonikós yang artinya "berkaitan dengan konstruksi", melalui bahasa Latin tectonicus ) adalah proses yang menghasilkan struktur dan sifat kerak bumi dan evolusinya dari waktu ke waktu.
-tags: tektonika, tektonik
+summary: Tektonik (dari bahasa Yunani Kuno τεκτονικός tektonikós yang artinya "berkaitan dengan konstruksi", melalui bahasa Latin tectonicus) adalah proses yang menghasilkan struktur dan sifat kerak bumi dan evolusinya dari waktu ke waktu.
+tags: tektonik
 ---
 
-Tektonik (dari bahasa Yunani Kuno τεκτονικός tektonikós yang artinya "berkaitan dengan konstruksi", melalui bahasa Latin tectonicus ) adalah proses yang menghasilkan struktur dan sifat kerak bumi dan evolusinya dari waktu ke waktu. Bidang tektonik planet memperluas konsep ini ke planet dan bulan lain.
+Tektonik (dari bahasa Yunani Kuno τεκτονικός tektonikós yang artinya "berkaitan dengan konstruksi", melalui bahasa Latin tectonicus) adalah proses yang menghasilkan struktur dan sifat kerak bumi dan evolusinya dari waktu ke waktu. Bidang tektonik planet memperluas konsep ini ke planet dan bulan lain.
 Proses-proses ini meliputi pembentukan gunung; pertumbuhan dan perilaku inti benua yang kuat dan tua yang dikenal sebagai "kraton"; dan cara lempeng-lempeng yang relatif kaku, yang membentuk lapisan luar bumi berinteraksi satu sama lain. Prinsip-prinsip tektonik juga memberikan kerangka kerja untuk memahami sabuk gempa bumi dan sabuk vulkanik yang secara langsung memengaruhi sebagian besar populasi global.
 Studi tektonik penting sebagai panduan bagi ahli geologi ekonomi yang mencari bahan bakar fosil dan endapan bijih sumber daya logam dan nonlogam. Pemahaman tentang prinsip-prinsip tektonik dapat membantu ahli geomorfologi untuk menjelaskan pola erosi dan fitur permukaan Bumi lainnya.
 ## Jenis-jenis utama rezim tektonik
@@ -33,6 +33,6 @@ Tektonika tumbukan adalah studi tentang modifikasi litosfer melalui peristiwa ka
 Teknik yang digunakan dalam analisis tektonik di Bumi juga telah diterapkan pada ilmu keplanetan dan bulan-bulannya, terutama bulan-bulan es.
 ## Bacaan lanjutan
 - Edward A. Keller (2001) Active Tectonics: Earthquakes, Uplift, and Landscape Prentice Hall; 2nd edition,
-- Stanley A. Schumm, Jean F. Dumont and John M. Holbrook (2002) Active Tectonics and Alluvial Rivers , Cambridge University Press; Reprint edition,
+- Stanley A. Schumm, Jean F. Dumont and John M. Holbrook (2002) Active Tectonics and Alluvial Rivers, Cambridge University Press; Reprint edition,
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Tektonik

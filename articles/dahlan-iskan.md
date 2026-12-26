@@ -1,11 +1,11 @@
 ---
 title: Dahlan Iskan
 category: Menteri Indonesia
-summary: Dahlan Iskan ( ), adalah mantan Direktur utama surat kabar Jawa Pos dan Jawa Pos Group yang bermarkas di Surabaya. Posisinya tersebut kemudian digantikan oleh putranya, Azrul Ananda.
-tags: menteri indonesia, menteri kabinet indonesia bersatu ii, wirausahawan indonesia, dahlan, iskan
+summary: Dahlan Iskan, adalah mantan Direktur utama surat kabar Jawa Pos dan Jawa Pos Group yang bermarkas di Surabaya. Posisinya tersebut kemudian digantikan oleh putranya, Azrul Ananda.
+tags: menteri kabinet indonesia bersatu ii, wirausahawan indonesia, dahlan, iskan
 ---
 
-Dahlan Iskan ( ), adalah mantan Direktur utama surat kabar Jawa Pos dan Jawa Pos Group yang bermarkas di Surabaya. Posisinya tersebut kemudian digantikan oleh putranya, Azrul Ananda. Ia juga adalah Direktur utama PLN sejak 23 Desember 2009. Pada tanggal 19 Oktober 2011, berkaitan dengan reshuffle Kabinet Indonesia Bersatu II, Dahlan Iskan diangkat sebagai Menteri Negara Badan Usaha Milik Negara menggantikan Mustafa Abubakar.
+Dahlan Iskan, adalah mantan Direktur utama surat kabar Jawa Pos dan Jawa Pos Group yang bermarkas di Surabaya. Posisinya tersebut kemudian digantikan oleh putranya, Azrul Ananda. Ia juga adalah Direktur utama PLN sejak 23 Desember 2009. Pada tanggal 19 Oktober 2011, berkaitan dengan reshuffle Kabinet Indonesia Bersatu II, Dahlan Iskan diangkat sebagai Menteri Negara Badan Usaha Milik Negara menggantikan Mustafa Abubakar.
 ## Karier
 ## Awal karier
 Karier Dahlan Iskan dimulai sebagai calon reporter sebuah surat kabar kecil di Samarinda, Kalimantan Timur pada tahun 1975. Tahun 1976, ia menjadi wartawan majalah Tempo. Sejak tahun 1982, Dahlan Iskan memimpin surat kabar Jawa Pos hingga tahun 2018. Harta kekayaan Dahlan Iskan mencapai 2, 3 Triliun.

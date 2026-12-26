@@ -1,11 +1,11 @@
 ---
 title: Michelangelo Buonarroti
 category: Michelangelo
-summary: Michelangelo Buonarroti atau nama lengkapnya dalam bahasa Italia Michelangelo di Lodovico Buonarroti Simoni (dalam bahasa Spanyol disebut Miguel Ángel ; dalam bahasa Prancis disebut Michel-Ange , yang kurang lebih berarti Malaikat Mikail )
-tags: michelangelo, arsitek italia, pelukis italia, buonarroti
+summary: Michelangelo Buonarroti atau nama lengkapnya dalam bahasa Italia Michelangelo di Lodovico Buonarroti Simoni (dalam bahasa Spanyol disebut Miguel Ángel; dalam bahasa Prancis disebut Michel-Ange, yang kurang lebih berarti Malaikat Mikail)
+tags: arsitek italia, pelukis italia, buonarroti
 ---
 
-Michelangelo Buonarroti atau nama lengkapnya dalam bahasa Italia Michelangelo di Lodovico Buonarroti Simoni (dalam bahasa Spanyol disebut Miguel Ángel ; dalam bahasa Prancis disebut Michel-Ange , yang kurang lebih berarti Malaikat Mikail ) ( ) adalah seorang pelukis, pemahat, pujangga, dan arsitek zaman Renaisans.
+Michelangelo Buonarroti atau nama lengkapnya dalam bahasa Italia Michelangelo di Lodovico Buonarroti Simoni (dalam bahasa Spanyol disebut Miguel Ángel; dalam bahasa Prancis disebut Michel-Ange, yang kurang lebih berarti Malaikat Mikail) adalah seorang pelukis, pemahat, pujangga, dan arsitek zaman Renaisans.
 Ia terkenal untuk sumbangan studi anatomi di dalam Seni Rupa. Karyanya yang dianggap terbaik adalah Patung David, Pietà, dan Fresko di langit-langit Kapel Sistina.
 ## Riwayat hidup
 Lahir dekat Arezzo, di Caprese, Toscana, Italia tahun 1475. Ayahnya Lodovico di Leonardo di Buonarotti di Simoni adalah seorang pegawai hukum di Caprese. Ibunya Francesca di Neri del Miniato di Siena yang mana keluarganya berstatus bangsawan rendah.

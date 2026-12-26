@@ -2,16 +2,16 @@
 title: Hitam
 category: Warna
 summary: Hitam dalam definisi ideal adalah representasi ketidakhadiran sedikit pun warna atau cahaya di dalam sebuah ruang gelap.
-tags: warna, kegelapan, kematian dalam budaya, hitam
+tags: kegelapan, kematian dalam budaya, hitam
 ---
 
 Hitam dalam definisi ideal adalah representasi ketidakhadiran sedikit pun warna atau cahaya di dalam sebuah ruang gelap. Dalam fotografi, hal ini berarti ketidakmampuan film atau sensor menangkap cahaya akibat intensitas pembakaran terlalu rendah. Hal ini bisa dicapai dengan melakukan pengukuran under exposure dalam penggunaan pengukur cahaya.
 ## Pengaruh
-Dalam banyak kebudayaan, hitam sering diasosiasikan sebagai hal buruk. Misalnya istilah ilmu hitam atau gelap mata . Namun ditemukan pula pengaruh positif dari penggunaan hitam seperti memperlihatkan ketegasan.
+Dalam banyak kebudayaan, hitam sering diasosiasikan sebagai hal buruk. Misalnya istilah ilmu hitam atau gelap mata. Namun ditemukan pula pengaruh positif dari penggunaan hitam seperti memperlihatkan ketegasan.
 Hitam juga bersifat kuat sehingga tidak mudah dikotori warna lain. Cahaya yang mengenai bidang hitam cenderung terserap maksimal.
 Warna hitam adalah warna yang paling dominan tetapi bisa juga bermakna kegelapan
 ## Fungsi
-Hitam adalah standar penulisan huruf di atas kertas putih. Karena itu tinta hitam sering dijual terpisah oleh produsen printer , karena lebih sering habis dibanding warna lain.
+Hitam adalah standar penulisan huruf di atas kertas putih. Karena itu tinta hitam sering dijual terpisah oleh produsen printer, karena lebih sering habis dibanding warna lain.
 Hitam juga digunakan untuk menaikkan value warna dalam sistem warna proses CMYK. Penambahan hitam dilakukan sesuai persentase yang diinginkan.
 Dalam seni rupa, hitam sering digunakan dalam penyajian karya, mengingat hitam yang didampingkan dengan warna lain mampu memperkuat kesan warna tersebut. Selain itu hitam sering digunakan sebagai cat ruangan yang sama sekali tidak boleh memantulkan cahaya, misalnya kamar gelap fotografi atau bioskop.
 ## Simbolisme warna hitam

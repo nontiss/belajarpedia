@@ -1,11 +1,11 @@
 ---
 title: Masjid Baiturrahman Banda Aceh
 category: Masjid di Kota Banda Aceh
-summary: Masjid Raya Baiturrahman Banda Aceh ( ; ) atau yang lebih dikenal dengan Masjid Raya Baiturrahman ( ) atau Masjid Kesultanan Aceh ( ) adalah sebuah masjid bersejarah yang berada di Kota Banda Aceh, Provinsi Aceh, Indonesia.
-tags: masjid di kota banda aceh, masjid, baiturrahman, banda
+summary: Masjid Raya Baiturrahman Banda Aceh atau yang lebih dikenal dengan Masjid Raya Baiturrahman atau Masjid Kesultanan Aceh adalah sebuah masjid bersejarah yang berada di Kota Banda Aceh, Provinsi Aceh, Indonesia.
+tags: masjid, baiturrahman, banda
 ---
 
-Masjid Raya Baiturrahman Banda Aceh ( ; ) atau yang lebih dikenal dengan Masjid Raya Baiturrahman ( ) atau Masjid Kesultanan Aceh ( ) adalah sebuah masjid bersejarah yang berada di Kota Banda Aceh, Provinsi Aceh, Indonesia. Masjid ini dibangun pada tahun 1879 dan merupakan simbol agama, budaya, semangat, kekuatan, perjuangan dan nasionalisme rakyat Aceh. Kemudian masjid ini adalah landmark Kota Banda Aceh sejak era Kesultanan Aceh dan Aceh saat ini. Masjid ini juga dikenal karena menjadi salah satu bangunan yang selamat dari gempa bumi dan tsunami tahun 2004.
+Masjid Raya Baiturrahman Banda Aceh atau yang lebih dikenal dengan Masjid Raya Baiturrahman atau Masjid Kesultanan Aceh adalah sebuah masjid bersejarah yang berada di Kota Banda Aceh, Provinsi Aceh, Indonesia. Masjid ini dibangun pada tahun 1879 dan merupakan simbol agama, budaya, semangat, kekuatan, perjuangan dan nasionalisme rakyat Aceh. Kemudian masjid ini adalah landmark Kota Banda Aceh sejak era Kesultanan Aceh dan Aceh saat ini. Masjid ini juga dikenal karena menjadi salah satu bangunan yang selamat dari gempa bumi dan tsunami tahun 2004.
 ## Sejarah
 Awalnya masjid yang asli dibangun pada tahun 1612 di masa pemerintahan Sultan Iskandar Muda. Ada juga yang mengatakan, bahwa masjid yang asli dibangun lebih awal pada tahun 1292 oleh Sultan Alaidin Mahmudsyah. Pada saat itu status masjid ini sebagai masjid kerajaan yang menampilkan atap jerami berlapis-lapis yang merupakan fitur khas arsitektur Aceh.
 Kemudian ketika Kolonial Hindia Belanda menyerang Kesultanan Aceh pada tanggal 10 April 1873, masyarakat Aceh menggunakan bangunan masjid yang asli sebagai benteng pertempuran, dan menyerang pasukan Kerajaan Belanda dari dalam masjid. Pasukan Kerajaan Belanda pun membalas dengan menembakkan suar ke atap jerami masjid, yang menyebabkan masjid terbakar. Ibadah salat dan lainnya saat itu direlokasi ke Masjid Baiturrahim Ulee Lheue. Jenderal Van Swieten pun menjanjikan pemimpin lokal bahwa dia akan membangun kembali masjid dan menciptakan tempat yang hangat untuk permintaan maaf.

@@ -2,7 +2,7 @@
 title: Klaustrofobia
 category: Fobia
 summary: Klaustrofobia (dari bahasa Latin claustrum "tempat tertutup" dan Yunani phóbos "takut") adalah sebuah fobia terhadap tempat-tempat sempit dan terjebak.
-tags: fobia, klaustrofobia
+tags: klaustrofobia
 ---
 
 Klaustrofobia (dari bahasa Latin claustrum "tempat tertutup" dan Yunani phóbos "takut") adalah sebuah fobia terhadap tempat-tempat sempit dan terjebak. Klaustrofobia umumnya dikategorikan sebagai neurosa kecemasan yang dapat menyebabkan serangan panik yang tiba-tiba, atau kecemasan saat berada di lift, kereta api atau pesawat udara. Sekitar 5-7% populasi dunia mengidap klaustrofobia, tetapi hanya sebagian kecil yang mendapatkan perawatan untuk kelainan ini.

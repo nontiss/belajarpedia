@@ -2,7 +2,7 @@
 title: The Open Boat
 category: Buku terbuka (Inggris)
 summary: A TALE INTENDED TO BE AFTER THE FACT. BEING THE EXPERIENCE OF FOUR MEN SUNK FROM THE STEAMER COMMODORE.
-tags: 
+tags:
 ---
 
 A TALE INTENDED TO BE AFTER THE FACT. BEING THE EXPERIENCE OF FOUR MEN SUNK FROM THE STEAMER COMMODORE.
@@ -80,7 +80,7 @@ The light-heartedness of a former time had completely faded. To their sharpened 
 "Well," said the captain, ultimately, "I suppose we'll have to make a try for ourselves. If we stay out here too long, we'll none of us have strength left to swim after the boat swamps."
 And so the oiler, who was at the oars, turned the boat straight for the shore. There was a sudden tightening of muscles. There was some thinking.
 "If we don't all get ashore -- " said the captain. "If we don't all get ashore, I suppose you fellows know where to send news of my finish?"
-They then briefly exchanged some addresses and admonitions. As for the reflections of the men, there was a great deal of rage in them. Perchance they might be formulated thus: "If I am going to be drowned -- if I am going to be drowned -- if I am going to be drowned, why, in the name of the seven mad gods who rule the sea, was I allowed to come thus far and contemplate sand and trees? Was I brought here merely to have my nose dragged away as I was about to nibble the sacred cheese of life? It is preposterous. If this old ninny-woman, Fate, cannot do better than this, she should be deprived of the management of men's fortunes. She is an old hen who knows not her intention. If she has decided to drown me, why did she not do it in the beginning and save me all this trouble. The whole affair is absurd. . . . But, no, she cannot mean to drown me. She dare not drown me. She cannot drown me. Not after all this work." Afterward the man might have had an impulse to shake his fist at the clouds: "Just you drown me, now, and then hear what I call you!"
+They then briefly exchanged some addresses and admonitions. As for the reflections of the men, there was a great deal of rage in them. Perchance they might be formulated thus: "If I am going to be drowned -- if I am going to be drowned -- if I am going to be drowned, why, in the name of the seven mad gods who rule the sea, was I allowed to come thus far and contemplate sand and trees? Was I brought here merely to have my nose dragged away as I was about to nibble the sacred cheese of life? It is preposterous. If this old ninny-woman, Fate, cannot do better than this, she should be deprived of the management of men's fortunes. She is an old hen who knows not her intention. If she has decided to drown me, why did she not do it in the beginning and save me all this trouble. The whole affair is absurd.... But, no, she cannot mean to drown me. She dare not drown me. She cannot drown me. Not after all this work." Afterward the man might have had an impulse to shake his fist at the clouds: "Just you drown me, now, and then hear what I call you!"
 The billows that came at this time were more formidable. They seemed always just about to break and roll over the little boat in a turmoil of foam. There was a preparatory and long growl in the speech of them. No mind unused to the sea would have concluded that the dingey could ascend these sheer heights in time. The shore was still afar. The oiler was a wily surfman. "Boys," he said, swiftly, "she won't live three minutes more and we're too far out to swim. Shall I take her to sea again, captain?"
 "Yes! Go ahead!" said the captain.
 This oiler, by a series of quick miracles, and fast and steady oarsmanship, turned the boat in the middle of the surf and took her safely to sea again.
@@ -107,7 +107,7 @@ When one exchanged the rowing-seat for a place in the bottom of the boat, he suf
 "He's going on. He's running. He's going up to that house there."
 The remote beach seemed lower than the sea, and it required a searching glance to discern the little black figure. The captain saw a floating stick and they rowed to it. A bath-towel was by some weird chance in the boat, and, tying this on the stick, the captain waved it. The oarsman did not dare turn his head, so he was obliged to ask questions.
 "What's he doing now?"
-"He's standing still again. He's looking, I think. . . . There he goes again. Toward the house. . . . Now he's stopped again."
+"He's standing still again. He's looking, I think.... There he goes again. Toward the house.... Now he's stopped again."
 "Is he waving at us?"
 "No, not now! he was, though."
 "Look! There comes another man!"
@@ -121,7 +121,7 @@ The remote beach seemed lower than the sea, and it required a searching glance t
 "No, it's on wheels."
 "Yes, so it is. Well, that must be the life-boat. They drag them along shore on a wagon."
 "That's the life-boat, sure."
-"No, by -- -- , it's -- it's an omnibus."
+"No, by -- --, it's -- it's an omnibus."
 "I tell you it's a life-boat."
 "It is not! It's an omnibus. I can see it plain. See? One of these big hotel omnibuses."
 "By thunder, you're right. It's an omnibus, sure as fate. What do you suppose they are doing with an omnibus? Maybe they are going around collecting the life-crew, hey?"
@@ -211,7 +211,7 @@ As the boat caroused on the waves, spray occasionally bumped over the side and g
 "Boys," said the cook, with the notes of every reluctance in his voice, "she's drifted in pretty close. I guess one of you had better take her to sea again." The correspondent, aroused, heard the crash of the toppled crests.
 As he was rowing, the captain gave him some whiskey and water, and this steadied the chills out of him. "If I ever get ashore and anybody shows me even a photograph of an oar -- "
 At last there was a short conversation.
-"Billie. . . . Billie, will you spell me?"
+"Billie.... Billie, will you spell me?"
 "Sure," said the oiler.
 ## VII
 WHEN the correspondent again opened his eyes, the sea and the sky were each of the gray hue of the dawning. Later, carmine and gold was painted upon the waters. The morning appeared finally, in its splendor with a sky of pure blue, and the sunlight flamed on the tips of the waves.

@@ -1,11 +1,11 @@
 ---
 title: Burrhus Frederic Skinner
 category: Psikolog Amerika Serikat
-summary: Burrhus Frederic Skinner ( ) adalah seorang psikolog Amerika Serikat terkenal dari aliran behaviorisme. Setiap makhluk hidup pasti selalu berada dalam proses bersinggungan dengan lingkungannya.
-tags: psikolog amerika serikat, psikolog behaviorisme, psikolog pendidikan, burrhus, frederic
+summary: Burrhus Frederic Skinner adalah seorang psikolog Amerika Serikat terkenal dari aliran behaviorisme. Setiap makhluk hidup pasti selalu berada dalam proses bersinggungan dengan lingkungannya.
+tags: psikolog behaviorisme, psikolog pendidikan, burrhus, frederic
 ---
 
-Burrhus Frederic Skinner ( ) adalah seorang psikolog Amerika Serikat terkenal dari aliran behaviorisme. Setiap makhluk hidup pasti selalu berada dalam proses bersinggungan dengan lingkungannya.
+Burrhus Frederic Skinner adalah seorang psikolog Amerika Serikat terkenal dari aliran behaviorisme. Setiap makhluk hidup pasti selalu berada dalam proses bersinggungan dengan lingkungannya.
 Skinner menempuh pendidikan dalam bidang Bahasa Inggris dari Hamilton College.
 ## Keluarga
 Burrhus Frederic Skinner dilahirkan pada tanggal 20 Maret 1904. Ia dilahirkan di Susquehanna, Pennsylvania. Skinner merupakan anak pertama. Ayah nya bernama William Skinner dan ibu nya bernama Grace Mange Burrhus Skinner. Ayahnya bekerja sebagai pengacara sekaligus politikus. Sementara ibunya hanya mengurus rumah tangga. Keluarga Skinner termasuk kelas menengah ke atas sehingga ia memiliki tempat tinggal yang nyaman dan tenteram. Sejak kecil, Skinner diajari tentang nilai-nilai pengendalian diri, pelayanan, kejujuran, dan kerja keras. Keluarganya menganut kepercayaan Gereja Presbiterian. Semasa kecilnya, Skinner dipanggil dengan nama panggilan "Fred". Ia sangat jarang dipanggil dengan nama Burrhus.

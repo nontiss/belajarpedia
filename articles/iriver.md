@@ -1,11 +1,11 @@
 ---
 title: IRiver
 category: Perusahaan elektronik
-summary: iRiver (nama lengkap iRiver Limited ), adalah merek elektronik konsumen Korea Selatan yang dioperasikan oleh Dreamus. Memasarkan musik dan aksesoris lainnya di pasar domestiknya.
-tags: perusahaan elektronik, produsen pemutar audio portabel, iriver
+summary: iRiver (nama lengkap iRiver Limited), adalah merek elektronik konsumen Korea Selatan yang dioperasikan oleh Dreamus. Memasarkan musik dan aksesoris lainnya di pasar domestiknya.
+tags: produsen pemutar audio portabel, iriver
 ---
 
-iRiver (nama lengkap iRiver Limited ), adalah merek elektronik konsumen Korea Selatan yang dioperasikan oleh Dreamus. Memasarkan musik dan aksesoris lainnya di pasar domestiknya. Secara internasional itu terkenal karena pemutar audio digital dan perangkat media portabel lainnya selama tahun 2000-an, ketika itu adalah pesaing iPod dari Apple. Itu dibuat pada tahun 1999 oleh tujuh mantan eksekutif Samsung, merilis pemutar CD portabel.
+iRiver (nama lengkap iRiver Limited), adalah merek elektronik konsumen Korea Selatan yang dioperasikan oleh Dreamus. Memasarkan musik dan aksesoris lainnya di pasar domestiknya. Secara internasional itu terkenal karena pemutar audio digital dan perangkat media portabel lainnya selama tahun 2000-an, ketika itu adalah pesaing iPod dari Apple. Itu dibuat pada tahun 1999 oleh tujuh mantan eksekutif Samsung, merilis pemutar CD portabel.
 ## Sejarah
 Pada tahun 1999, Duk-Jun Yang dan Rae-Hwan Lee meninggalkan Samsung Electronics, bersama lima rekannya. Mereka membentuk ReignCom, dengan Yang sebagai CEO, awalnya sebagai distributor semikonduktor, kemudian memutuskan untuk memanfaatkan pasar pemutar MP3 yang sedang berkembang. Mereka memutuskan untuk melakukan outsourcing manufaktur ke AV Chaseway, di Shenzhen, Cina, dan mengontrak desain produk ke INNO Design, sebuah perusahaan desain industri di Palo Alto, California, sambil tetap mempertahankan R&D di rumah.
 Pada tahun 2002, iriver berusaha keras untuk mengembangkan pemutar memori flash pertamanya untuk memenuhi permintaan dari rantai Pembelian Terbaik di Amerika Serikat. Setahun kemudian, pertama kali dipasarkan dengan 512 MB dan 1 GB pemutar, dan menyelesaikan IPO di KOSDAQ, bursa saham Korea. Pada saat itu, perusahaan juga menjual pemutar hard drive untuk bersaing dengan iPod. Itu juga menggunakan bintang film dewasa Jenna Jameson dan mirip Audrey Hepburn sebagai juru bicara yang mempromosikan produknya.

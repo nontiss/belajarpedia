@@ -2,7 +2,7 @@
 title: Ekor (pesawat udara)
 category: Komponen pesawat udara
 summary: Ekor adalah bagian belakang sebuah pesawat udara yang umumnya terdiri dari bidang ekor (penstabil melintang) dan sirip ekor (penstabil membujur).
-tags: komponen pesawat udara, pesawat, udara
+tags: pesawat, udara
 ---
 
 Ekor adalah bagian belakang sebuah pesawat udara yang umumnya terdiri dari bidang ekor (penstabil melintang) dan sirip ekor (penstabil membujur). Oleh karena itu, ekor merupakan salah satu bidang kendali yang berperan untuk mengatur arah gerak pesawat. Kebanyakan ekor mengatur pergerakan terhadap sumbu anggul dan sumbu geleng. Meskipun demikian, terdapat beberapa pesawat udara yang tidak memiliki ekor. Selain memberikan kendali, ekor juga berperan penting dalam trim dan kestabilan.
@@ -17,7 +17,7 @@ Bidang penyeimbang adalah salah satu perangkat penyeimbang yang paling awam dan 
 ## Susunan
 Terdapat berbagai susunan ekor, antara lain ekor biasa, silang, T, V dan bertiang.
 ## Ekor biasa
-Seperti namanya, ekor biasa atau ekor rendah adalah susunan ekor yang paling umum ditemui di pesawat udara, khususnya pesawat terbang. Ekor biasa terdiri dari bagian meluar yang terdiri dari bidang ekor di samping bawah dan sirip ekor di tengah dan atas bidang ekor. Pada pesawat baling bermesin satu, susunan biasa memanfaatkan bilas baling untuk mendapatkan dorongan tambahan saat lepas landas sehingga kecepatan putar ( ) dapat diperkecil. Terkadang pula bidang ekor diletakkan sedemikian rupa agar bilas sayap pada sudut serang tinggi mengenai ekor. Hal ini akan membuat ekor berayun sehingga tercipta umpan balik alami yang berperan sebagai peringatan bagi pilot bahwa hilang angkat akan terjadi.
+Seperti namanya, ekor biasa atau ekor rendah adalah susunan ekor yang paling umum ditemui di pesawat udara, khususnya pesawat terbang. Ekor biasa terdiri dari bagian meluar yang terdiri dari bidang ekor di samping bawah dan sirip ekor di tengah dan atas bidang ekor. Pada pesawat baling bermesin satu, susunan biasa memanfaatkan bilas baling untuk mendapatkan dorongan tambahan saat lepas landas sehingga kecepatan putar dapat diperkecil. Terkadang pula bidang ekor diletakkan sedemikian rupa agar bilas sayap pada sudut serang tinggi mengenai ekor. Hal ini akan membuat ekor berayun sehingga tercipta umpan balik alami yang berperan sebagai peringatan bagi pilot bahwa hilang angkat akan terjadi.
 ## Ekor silang
 Ekor silang umumunya digunakan oleh pesawat dengan mesin yang diletakkan di ekor. Dengan kata lain, ekor silang adalah jalan tengah antara pemenuhan kebutuhan ekor biasa dan ekor T. Susunan ini memungkinkan pesawat angkut untuk membongkar muat muatannya melalui ekor. Kekurangan dari susunan ini adalah beban puntir yang lebih besar dibandingkan dengan ekor biasa sehingga dibutuhkan bangun yang lebih berat (kukuh), walaupun tak seberat ekor T. Selain itu, kemudi tukik harus dirancang lebih kecil untuk meleluasakan pergerakan kemudi belok. Contoh pesawat yang menggunakan susunan ini adalah British Aerospace Jetstream.
 ## Ekor T

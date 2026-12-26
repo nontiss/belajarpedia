@@ -2,7 +2,7 @@
 title: Budaya Clovis
 category: Sejarah Amerika Serikat
 summary: Budaya Clovis adalah kebudayaan Paleo-Indian prasejarah, dinamai menurut lokasi penemuan perkakas batu di dekat Clovis, New Mexico, pada tahun 1920-an dan 1930-an.
-tags: sejarah amerika serikat, penduduk asli amerika, budaya, clovis
+tags: penduduk asli amerika, budaya, clovis
 ---
 
 Budaya Clovis adalah kebudayaan Paleo-Indian prasejarah, dinamai menurut lokasi penemuan perkakas batu di dekat Clovis, New Mexico, pada tahun 1920-an dan 1930-an. Kebudayaan Clovis muncul sekitar 11.500 RCYP (tahun radiokarbon sebelum sekarang), atau pada akhir periode glasial terakhir, yang dicirikan dengan pembuatan perkakas dari tulang dan gading. Para arkeolog menyatakan bahwa usia radiokarbon kebudayaan ini setara dengan 13.500 hingga 13.000 tahun yang lalu. Bangsa Clovis diduga sebagai nenek moyang bagi sebagian besar kebudayaan pribumi di Amerika Utara dan Selatan.

@@ -1,11 +1,11 @@
 ---
 title: FK Pobeda
 category: Klub sepak bola Makedonia Utara
-summary: FK Pobeda (Makedonia: ФК Победа ) merupakan sebuah tim sepak bola Makedonia Utara yang bermain di Divisi Utama Makedonia. Didirikan pada tahun 1941.
-tags: klub sepak bola makedonia utara, pobeda
+summary: FK Pobeda (Makedonia: ФК Победа) merupakan sebuah tim sepak bola Makedonia Utara yang bermain di Divisi Utama Makedonia. Didirikan pada tahun 1941.
+tags: pobeda
 ---
 
-FK Pobeda (Makedonia: ФК Победа ) merupakan sebuah tim sepak bola Makedonia Utara yang bermain di Divisi Utama Makedonia. Didirikan pada tahun 1941. Klub ini memainkan pertandingan kandangnya di Stadion Goce Delcev yang berkapasitas 15.000 penonton. Seragam mereka berwarna merah-putih.
+FK Pobeda (Makedonia: ФК Победа) merupakan sebuah tim sepak bola Makedonia Utara yang bermain di Divisi Utama Makedonia. Didirikan pada tahun 1941. Klub ini memainkan pertandingan kandangnya di Stadion Goce Delcev yang berkapasitas 15.000 penonton. Seragam mereka berwarna merah-putih.
 ## Sejarah
 Klub ini didirikan pada tahun 1941 dengan nama Goce Delčev dan berganti nama pada tahun 1950 menjadi FK Pobeda. FK Pobeda telah memenangkan Liga Utama Makedonia dua kali (delapan kali sebagai Liga Republik di Yugoslavia) dan sekali Piala Sepak Bola Makedonia (delapan kali sebagai Piala Republik di Yugoslavia).
 Periode penting pertama mereka dimulai pada 1950-an, ketika mereka memenangkan Piala Republik untuk pertama kalinya pada tahun 1951. Setahun kemudian, Pobeda memenangkan kejuaraan pertama mereka pada tahun 1952 dan yang kedua pada tahun 1954. Mereka menunggu 4 tahun untuk trofi berikutnya, mereka memenangkan Piala Republik untuk kedua kalinya pada tahun 1958. Tahun berikutnya 1959, mereka menjadi juara SR Makedonia lagi.

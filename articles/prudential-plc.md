@@ -2,7 +2,7 @@
 title: Prudential plc
 category: Perusahaan Britania Raya
 summary: Prudential plc adalah sebuah perusahaan asuransi multinasional yang berkantor pusat di London, Inggris. Perusahaan ini didirikan di London pada bulan Mei 1848 untuk menyediakan pinjaman bagi pekerja.
-tags: perusahaan britania raya, perusahaan yang didirikan tahun 1848, prudential
+tags: perusahaan yang didirikan tahun 1848, prudential
 ---
 
 Prudential plc adalah sebuah perusahaan asuransi multinasional yang berkantor pusat di London, Inggris. Perusahaan ini didirikan di London pada bulan Mei 1848 untuk menyediakan pinjaman bagi pekerja.

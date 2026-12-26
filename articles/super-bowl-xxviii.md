@@ -2,7 +2,7 @@
 title: Super Bowl XXVIII
 category: Super Bowl
 summary: Super Bowl XXVIII was an American football game between the National Football Conference (NFC) champion Dallas Cowboys and the American Football Conference (AFC) champion Buffalo Bills to decide the National Football League (NFL) champion f
-tags: super bowl, dallas cowboys postseason, buffalo bills postseason, super, xxviii
+tags: dallas cowboys postseason, buffalo bills postseason, super, xxviii
 ---
 
 Super Bowl XXVIII was an American football game between the National Football Conference (NFC) champion Dallas Cowboys and the American Football Conference (AFC) champion Buffalo Bills to decide the National Football League (NFL) champion for the 1993 season. The Cowboys defeated the Bills, for the second straight year, by a score of 30–13, winning their fourth Super Bowl in team history, tying the Pittsburgh Steelers and the San Francisco 49ers for most Super Bowl wins. The Buffalo Bills became the only team to both play and lose four consecutive Super Bowls (XXV, XXVI, XXVII, XXVIII) for a 0–4 franchise Super Bowl record, and as of 2026, remains the team's most recent Super Bowl appearance.
@@ -37,7 +37,7 @@ Vice President Al Gore attended the game.
 ## Broadcasting
 The game was broadcast in the United States by NBC, with play-by-play announcer Dick Enberg and color commentator Bob Trumpy. Jim Lampley hosted all the events with the help of analysts Mike Ditka and Joe Gibbs and sideline reporters O. J. Simpson (on Buffalo's sideline) and Will McDonough (on Dallas' sideline). While Lampley was busy covering the trophy presentation, Bob Costas (who also interviewed Dallas head coach Jimmy Johnson and Dallas owner/general manager Jerry Jones together prior to the game) covered for Lampley at the host and analysts' desk (and signed off the broadcast for NBC). NBC also introduced a new NFL theme music by composer John Colby that would be retained for the 1994 season. This would be Simpson's last NFL on NBC appearance before being charged with murder later in Summer 1994.
 This remains the only time a single network had held consecutive Super Bowls outright. The league normally alternated the Super Bowl broadcast among its television networks, except for Super Bowl I in which both NBC and CBS televised it simultaneously. The five-year NFL contract signed in 1989 had a provision where the last Super Bowl in the contract (XXVIII) would not be rotated, but would go to the highest bidder. NBC, which had held XXVII (according to the original rotation, NBC would have had XXVI and CBS XXVII, but the NFL allowed the networks to switch the two games in order to allow CBS a significant lead-in to its coverage of the 1992 Winter Olympics), was the only network to bid on XXVIII.
-NBC's Super Bowl lead-out programs were the fifth episode of The Good Life and the seventeenth episode of The John Larroquette Show .
+NBC's Super Bowl lead-out programs were the fifth episode of The Good Life and the seventeenth episode of The John Larroquette Show.
 ## Entertainment
 ## Pregame ceremonies
 The pregame show held before the game was titled "Georgia Music Makers" and featured performances by the rap music duo Kris Kross, the rock band The Georgia Satellites, country musician Charlie Daniels, and the Morehouse College Marching Band.

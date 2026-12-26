@@ -1,13 +1,13 @@
 ---
 title: Candi Kidal
 category: Candi Hindu
-summary: Candi Kidal , adalah salah satu candi warisan dari kerajaan Singasari. Candi ini dibangun sebagai bentuk penghormatan atas jasa besar Anusapati, Raja kedua dari Singhasari, yang memerintah selama 20 tahun (1227 - 1248).
-tags: candi hindu, candi di jawa timur, candi, kidal
+summary: Candi Kidal, adalah salah satu candi warisan dari kerajaan Singasari. Candi ini dibangun sebagai bentuk penghormatan atas jasa besar Anusapati, Raja kedua dari Singhasari, yang memerintah selama 20 tahun (1227 - 1248).
+tags: candi di jawa timur, candi, kidal
 ---
 
-Candi Kidal , adalah salah satu candi warisan dari kerajaan Singasari. Candi ini dibangun sebagai bentuk penghormatan atas jasa besar Anusapati, Raja kedua dari Singhasari, yang memerintah selama 20 tahun (1227 - 1248). Menurut Pararaton Kematian Anusapati dibunuh oleh Panji Tohjaya sebagai bagian dari perebutan kekuasaan Singhasari, juga diyakini sebagai bagian dari kutukan Mpu Gandring.
+Candi Kidal, adalah salah satu candi warisan dari kerajaan Singasari. Candi ini dibangun sebagai bentuk penghormatan atas jasa besar Anusapati, Raja kedua dari Singhasari, yang memerintah selama 20 tahun (1227 - 1248). Menurut Pararaton Kematian Anusapati dibunuh oleh Panji Tohjaya sebagai bagian dari perebutan kekuasaan Singhasari, juga diyakini sebagai bagian dari kutukan Mpu Gandring.
 Candi Kidal secara arsitektur, kental dengan budaya Jawa Timuran, telah mengalami pemugaran pada tahun 1990. Candi kidal juga memuat cerita Garudeya, cerita mitologi Hinduistik, yang berisi pesan moral pembebasan dari perbudakan. Sampai sekarang candi masih terjaga dan terawat.
-Saat ini, Candi Kidal berada di bawah pengelolaan Museum dan Cagar Budaya , Kementerian Kebudayaan Republik Indonesia .
+Saat ini, Candi Kidal berada di bawah pengelolaan Museum dan Cagar Budaya, Kementerian Kebudayaan Republik Indonesia.
 ## Sejarah
 Selain berasal dari nama desa, juga karena Candi Kidal berada di tengah halaman candi. Candi Kidal bersifat agama Hindu, dahulunya di ruangan candi (garbhagrha) merupakan tempat arca Siwa Mahadewa yang saat ini telah disimpan di Royal Tropical Institute di Amsterdam. Terdiri dari, arca perwujudan Raja kedua Kerajaan Singhasari dan raja Anuspati.
 ## Anusapati - Sang Garuda Yang Berbakti

@@ -2,7 +2,7 @@
 title: Trem di Paris
 category: Transportasi di Paris
 summary: Jalur trem dioperasikan di Paris oleh otoritas transportasi umum RATP, yang juga mengoperasikan Métro de Paris dan berbagai operasi bus. Kota ini memiliki empat jalur dan berencana menambah satu.
-tags: transportasi di paris, angkutan trem di prancis, jalur trem di paris paris, paris
+tags: angkutan trem di prancis, jalur trem di paris paris, paris
 ---
 
 Jalur trem dioperasikan di Paris oleh otoritas transportasi umum RATP, yang juga mengoperasikan Métro de Paris dan berbagai operasi bus. Kota ini memiliki empat jalur dan berencana menambah satu.
@@ -15,7 +15,7 @@ Generasi trem baru pertama di Paris, jalur T1 dibuka tahun 1992, dengan jalur T2
 ## T1
 Jalur T1 menghubungkan Saint-Denis dengan Noisy-le-Sec, paralel menuju batas utara kota Paris. Dibuka tahun 1992, dan perpanjangan menuju Noisy-le-Sec selesai bulan 2003. Perpanjangan barat menuju Asnières dan Gennevilliers dijadwalkan buka tahun 2010, dan lanjutan ke Nanterre direncanakan. Perpanjangan timur menuju Montreuil dan stasiun RER Val de Fontenay juga direncanakan.
 ## T2
-Jalur T2 ( Trans Val-de-Seine ) menghubungkan La Défense dengan Issy-les-Moulineaux di barat Paris. Dibuka tahun 1997, kebanyakan pada jalan-ke-kanan SNCF.
+Jalur T2 (Trans Val-de-Seine) menghubungkan La Défense dengan Issy-les-Moulineaux di barat Paris. Dibuka tahun 1997, kebanyakan pada jalan-ke-kanan SNCF.
 Karena kesuksesan jalur ini (65.000 penumpang setiap hari) trem tersebut ditambah panjangnya tahun 2005, menambah kapasitas setiap trem menjadi 440 penumpang.
 Dua proyek perpanjangan direncanakan selesai pada 2009: perpanjangan utara menuju Bezons, dan timur menuju Porte de Versailles, sebuah titik pindah ke dan dari Metro jalur 12 dan jalur T3.
 ## T3
@@ -28,7 +28,7 @@ Jalur T4 merupakan sebuah jalur trem-kereta api, beroperasi di sebagian jalur SN
 ## T8
 Rencana perpanjangan jalur trem selanjutnya adalah konstruksi jalur kelima - bernomor T8 - menghubungkan stasiun metro Châtillon - Montrouge dengan Viroflay Rive Droite di jalur rel Transilien Paris - Saint Lazare. Konstruksinya dijadwalkan mulai tahun 2006.
 ## TVM
-Jalur bus Trans-Val-de-Marne , yang membentang pada lajur bus khusus dan ditujukan untuk menyediakan angkutan cepat tenggara Paris di département Val-de-Marne, dioperasikan oleh RATP. Meskipun berawalan T , jalur ini bukanlah bagian dari jaringan trem.
+Jalur bus Trans-Val-de-Marne, yang membentang pada lajur bus khusus dan ditujukan untuk menyediakan angkutan cepat tenggara Paris di département Val-de-Marne, dioperasikan oleh RATP. Meskipun berawalan T, jalur ini bukanlah bagian dari jaringan trem.
 ## Proyek masa depan
 Jalur prospektif lainnya telah diajukan atau dalam pembangunan:
 - Jalur yang menghubungkan Saint-Denis, Épinay-sur-Seine dan Villetaneuse, termasuk jalur ke stasiun baru rue de l'Évangile di Paris, dijadwalkan untuk 2010 pada RER jalur E. Ini dibuat sebagai bagian dari pemilihan yang gagal untuk Olimpiade Paris 2012.

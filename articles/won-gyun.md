@@ -2,7 +2,7 @@
 title: Won Gyun
 category: Tokoh militer Korea
 summary: Won Gyun (Hanja: 元均, Hangul: 원균, 1540-1597) adalah seorang jenderal Korea pada masa Dinasti Joseon. Ia banyak memberi kontribusi dalam Perang Tujuh Tahun (Invasi Toyotomi Hideyoshi ke Korea) melawan Jepang.
-tags: tokoh militer korea, kematian akibat perang
+tags: kematian akibat perang
 ---
 
 Won Gyun (Hanja: 元均, Hangul: 원균, 1540-1597) adalah seorang jenderal Korea pada masa Dinasti Joseon. Ia banyak memberi kontribusi dalam Perang Tujuh Tahun (Invasi Toyotomi Hideyoshi ke Korea) melawan Jepang. Dalam perang itu pula, ia gugur sebagai pahlawan.

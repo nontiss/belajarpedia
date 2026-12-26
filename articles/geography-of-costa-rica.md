@@ -2,7 +2,7 @@
 title: Geography of Costa Rica
 category: Geography of Costa Rica
 summary: Costa Rica is located on the Central American Isthmus, surrounding the point 10° north of the equator and 84° west of the prime meridian. It has 212 km of Caribbean Sea coastline and 1,016 on the North Pacific Ocean.
-tags: geography of costa rica, geography, costa
+tags: geography, costa
 ---
 
 Costa Rica is located on the Central American Isthmus, surrounding the point 10° north of the equator and 84° west of the prime meridian. It has 212 km of Caribbean Sea coastline and 1,016 on the North Pacific Ocean.
@@ -13,7 +13,7 @@ The Caribbean Plate began its eastward migration during the Late Cretaceous. Dur
 Many earthquakes in Costa Rica have occurred.
 ## Political and human geography
 Costa Rica shares a border with Nicaragua to the north, and a 348-km border with Panama to the south.
-Costa Rica claims an exclusive economic zone of with and a territorial sea of .
+Costa Rica claims an exclusive economic zone of with and a territorial sea of.
 Land use: Arable land: 4.8%. Permanent crops: 6.66%. Other: 88.54%.
 Administrative divisions of Costa Rica include 7 provinces, 82 cantons, and 478 districts. There are also 24 indigenous territories.
 ## Physical geography
@@ -24,15 +24,15 @@ The nation's coastal plain is separated by the Cordillera Central and the Cordil
 The Cordillera de Guanacaste is in the north near the border with Nicaragua and forms part of the Continental Divide of the Americas.
 Much of the Cordillera de Talamanca is included in the La Amistad International Park, which is shared between Costa Rica and Panama. It contains the country's highest peaks: the Cerro Chirripó and the Cerro Kamuk. Much of the region is covered by the Talamancan montane forests. It also includes the Cerros de Escazú which borders the Costa Rican Central Valley to the south.
 ## Hydrology
-Interrogate land covers 1,031 km 2 . Rivers of Costa Rica all drain into the Caribbean or the Pacific.
+Interrogate land covers 1,031 km 2. Rivers of Costa Rica all drain into the Caribbean or the Pacific.
 ## Extreme points
 Cocos Island is the southwestern extreme of the country. Otherwise to the north it's Peñas Blancas, to the south and east one of manyPanama border, and to the west the Santa Elena Peninsula.
-The lowest point is sea level and the tallest is Cerro Chirripó at .
+The lowest point is sea level and the tallest is Cerro Chirripó at.
 ## Climate
 The climate is tropical. Hot season (December to April); rainy season (May to November); cooler in highlands.
 Because Costa Rica is located between 8 and 12 degrees north of the Equator, the climate is tropical year round. However, the country has many microclimates depending on elevation, rainfall, topography, and by the geography of each particular region.
-Costa Rica's seasons are defined by how much rain falls during a particular period. The year can be split into two periods, the dry season known to the residents as summer ( ), and the rainy season, known locally as winter ( ). The "summer" or dry season goes from December to April, and "winter" or rainy season goes from May to November, which almost coincides with the Atlantic hurricane season, and during this time, it rains constantly in some regions.
-The location receiving the most rain is the Caribbean slopes of the Cordillera Central mountains, with an annual rainfall of over . Humidity is also higher on the Caribbean side than on the Pacific side. The mean annual temperature on the coastal lowlands is around , in the main populated areas of the Cordillera Central, and below on the summits of the highest mountains.
+Costa Rica's seasons are defined by how much rain falls during a particular period. The year can be split into two periods, the dry season known to the residents as summer, and the rainy season, known locally as winter. The "summer" or dry season goes from December to April, and "winter" or rainy season goes from May to November, which almost coincides with the Atlantic hurricane season, and during this time, it rains constantly in some regions.
+The location receiving the most rain is the Caribbean slopes of the Cordillera Central mountains, with an annual rainfall of over. Humidity is also higher on the Caribbean side than on the Pacific side. The mean annual temperature on the coastal lowlands is around, in the main populated areas of the Cordillera Central, and below on the summits of the highest mountains.
 ## Climate change
 Costa Rica is highly vulnerable to extreme weather events, which can be exacerbated by climate change. The majority of Costa Rica's population (78%) and economic activity (80% of GDP) are concentrated in regions highly vulnerable to various natural hazards, such as floods, landslides, cyclones, storm surges, and rising sea levels. Sea levels are rising along both of Costa Rica's coasts, increasing the vulnerability of low-lying areas to storm surges and erosion with consequences for fisheries, port infrastructure and tourism.
 The country is facing increasing temperatures (especially at higher elevations), and changing rainfall patterns resulting in increased risk of drought along the Pacific slope and flooding in all regions of the country.
@@ -40,9 +40,9 @@ Costa Rica has committed to reducing its greenhouse gas emissions by 9.11 MtCO2e
 The diversity of wildlife in Costa Rica is very high; there are 441 species of amphibians and reptiles, 838 species of birds, 232 species of mammals and 181 species of fresh water fish. Costa Rica has high levels of endemism; 81 species of amphibians and reptiles, 17 species of birds and 7 species of mammals are endemic to the country. However, many species are endangered. According to the World Conservation Monitoring Centre, 209 species of birds, mammals, reptiles, amphibians and plants are endangered. Some of the country's most endangered species are the harpy eagle, the giant anteater, the golden toad, and the jaguar. The International Union for Conservation of Nature (IUCN) reports the golden toad as extinct.
 Over 25% of Costa Rica's national territory is protected by the National System of Conservation Areas (SINAC), which oversees all of the country's protected areas. There 29 national parks of Costa Rica many conservation areas of Costa Rica. Together protected areas comprise over one-fourth of Costa Rican territory. 9.3% of the country is protected under IUCN categories I-V. Around 25% of the country's land area is in protected national parks and protected areas, the largest percentage of protected areas in the world (developing world average 13%, developed world average 8%).
 Tortuguero National Park is home to monkeys, sloths, birds, and a variety of reptiles.
-The Monteverde Cloud Forest Reserve is home to about 2,000 plant species, including numerous orchids. Over 400 types of birds and more than 100 species of mammals can be found there. The Instituto Nacional de Biodiversidad is allowed to collect royalties on any biological discoveries of medical importance. Costa Rica is a center of biological diversity for reptiles and amphibians, including the world's fastest running lizard, the spiny-tailed iguana ( Ctenosaura similis ).
+The Monteverde Cloud Forest Reserve is home to about 2,000 plant species, including numerous orchids. Over 400 types of birds and more than 100 species of mammals can be found there. The Instituto Nacional de Biodiversidad is allowed to collect royalties on any biological discoveries of medical importance. Costa Rica is a center of biological diversity for reptiles and amphibians, including the world's fastest running lizard, the spiny-tailed iguana (Ctenosaura similis).
 ## Natural resources
-Hydropower is produced from Lake Arenal, the largest lake in Costa Rica. Total renewable water resources is 112.4 km 3 .
+Hydropower is produced from Lake Arenal, the largest lake in Costa Rica. Total renewable water resources is 112.4 km 3.
 Freshwater withdrawal is 5.77 km 3 /year (15%/9%/77%), or per capita: 1,582 m 3 /year. Agriculture is the largest water user demanding around 53% of total supplies while the sector contributes 6.5% to the Costa Rica GDP. Both total and per capita water usage is very high in comparison to other Central American countries but when measured against available freshwater sources, Costa Rica uses only 5% of its available supply.
 Increasing urbanization will put pressure on water resources management in Costa Rica.
 

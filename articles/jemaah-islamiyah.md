@@ -1,13 +1,13 @@
 ---
 title: Jemaah Islamiyah
 category: Jemaah Islamiyah
-summary: Jemaah Islamiyah , kadang kala dieja Jamaah Islamiah adalah sebuah organisasi militan Islam asal Indonesia yang berupaya mendirikan sebuah negara Islam raksasa di wilayah Asia Tenggara meliputi negara-negara tetangga mulai dari Brunei, Fili
-tags: jemaah islamiyah, organisasi islam di indonesia, jemaah, islamiyah
+summary: Jemaah Islamiyah, kadang kala dieja Jamaah Islamiah adalah sebuah organisasi militan Islam asal Indonesia yang berupaya mendirikan sebuah negara Islam raksasa di wilayah Asia Tenggara meliputi negara-negara tetangga mulai dari Brunei, Fili
+tags: organisasi islam di indonesia, jemaah, islamiyah
 ---
 
-Jemaah Islamiyah , kadang kala dieja Jamaah Islamiah adalah sebuah organisasi militan Islam asal Indonesia yang berupaya mendirikan sebuah negara Islam raksasa di wilayah Asia Tenggara meliputi negara-negara tetangga mulai dari Brunei, Filipina, Malaysia, Singapura, hingga Thailand. Pemerintah Amerika Serikat menganggap organisasi ini sebagai organisasi teroris, sementara di Indonesia organisasi ini telah dinyatakan sebagai "korporasi terlarang".
+Jemaah Islamiyah, kadang kala dieja Jamaah Islamiah adalah sebuah organisasi militan Islam asal Indonesia yang berupaya mendirikan sebuah negara Islam raksasa di wilayah Asia Tenggara meliputi negara-negara tetangga mulai dari Brunei, Filipina, Malaysia, Singapura, hingga Thailand. Pemerintah Amerika Serikat menganggap organisasi ini sebagai organisasi teroris, sementara di Indonesia organisasi ini telah dinyatakan sebagai "korporasi terlarang".
 Keberadaan organisasi ini disangkal oleh pemuka-pemuka agama dan para politikus seperti Hamzah Haz dan Amien Rais mengingat sulitnya memahami antara aksi dan tujuan yang hendak dicapai dari setiap aksi.
-Menurut informasi intelijen, Jemaah Islamiyah mendapat bantuan keuangan dari kelompok teroris lain seperti Abu Sayyaf dan Al Qaeda. Jemaah Islamiyah berarti "Kelompok Islam" atau "Masyarakat Islam" dan di pemberitaan surat kabar sering kali disebut JI .
+Menurut informasi intelijen, Jemaah Islamiyah mendapat bantuan keuangan dari kelompok teroris lain seperti Abu Sayyaf dan Al Qaeda. Jemaah Islamiyah berarti "Kelompok Islam" atau "Masyarakat Islam" dan di pemberitaan surat kabar sering kali disebut JI.
 ## Kontroversi
 Jemaah Islamiyah dicurigai melakukan aksi pengeboman Bali 2002 pada tanggal 12 Oktober 2002. Dalam serangan ini, pelaku bom bunuh diri dari Jemaah Islamiyah disebut-sebut menewaskan 202 orang melukai beberapa lainnya di sebuah klub malam di Bali.
 Lalu Jemaah Islamiyah juga melakukan teror bom di toilet lantai 2 mall ITC Depok, Jawa Barat. Hal ini membuat para pengunjung mall berlarian serta ketakutan. Polres Depok telah menyelidiki peristiwa ini dan menyatakan kalau ini ulah pelaku terorisme.

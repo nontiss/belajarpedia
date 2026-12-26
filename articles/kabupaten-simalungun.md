@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Simalungun
 category: Kabupaten Simalungun
-summary: Kabupaten Simalungun (Surat Batak: ) adalah sebuah wilayah kabupaten yang terletak di provinsi Sumatera Utara, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Raya.
-tags: kabupaten simalungun, kabupaten di sumatera utara, kabupaten, simalungun
+summary: Kabupaten Simalungun (Surat Batak) adalah sebuah wilayah kabupaten yang terletak di provinsi Sumatera Utara, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Raya.
+tags: kabupaten di sumatera utara, kabupaten, simalungun
 ---
 
-Kabupaten Simalungun (Surat Batak: ) adalah sebuah wilayah kabupaten yang terletak di provinsi Sumatera Utara, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Raya. Penduduk Kabupaten Simalungun berdasarkan data Badan Pusat Statistik tahun 2025 berjumlah 1.067.499 jiwa, dengan kepadatan 240 jiwa/km2.
+Kabupaten Simalungun (Surat Batak) adalah sebuah wilayah kabupaten yang terletak di provinsi Sumatera Utara, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Raya. Penduduk Kabupaten Simalungun berdasarkan data Badan Pusat Statistik tahun 2025 berjumlah 1.067.499 jiwa, dengan kepadatan 240 jiwa/km2.
 ## Geografi
 Kabupaten ini memiliki 32 kecamatan dengan luas 438.660 ha atau 6,12 % dari luas wilayah Provinsi Sumatera Utara. Kecamatan yang paling luas adalah Kecamatan Hatonduhan dengan luas 33.626 ha, sedangkan yang paling kecil adalah Kecamatan Jawa Maraja Bah Jambi dengan luas 3.897 ha. Keseluruhan kecamatan terdiri dari 386 desa/nagori dan 27 kelurahan (2021).
 ## Batas Wilayah

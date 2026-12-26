@@ -1,11 +1,11 @@
 ---
 title: Roman Abramovich
 category: Orang terkaya di dunia menurut Forbes
-summary: Roman Arkadievich Abramovich ( ) (bahasa Rusia: Рома́н Арка́дьевич Абрамо́вич ) ( ), adalah seorang miliarder Rusia dan pemilik perusahaan investasi Millhouse Capital, dianggap sebagai salah seorang oligarki Rusia.
-tags: orang terkaya di dunia menurut forbes, yahudi-rusia, roman, abramovich
+summary: Roman Arkadievich Abramovich (bahasa Rusia: Рома́н Арка́дьевич Абрамо́вич), adalah seorang miliarder Rusia dan pemilik perusahaan investasi Millhouse Capital, dianggap sebagai salah seorang oligarki Rusia.
+tags: yahudi-rusia, roman, abramovich
 ---
 
-Roman Arkadievich Abramovich ( ) (bahasa Rusia: Рома́н Арка́дьевич Абрамо́вич ) ( ), adalah seorang miliarder Rusia dan pemilik perusahaan investasi Millhouse Capital, dianggap sebagai salah seorang oligarki Rusia. Menurut majalah Forbes 2006, pada 13 Februari 2006 ia memiliki kekayaan bersih sebesar US$ 18.2 miliar dan menurut majalah Finance Rusia pada Januari 2007 kekayaannya mencapai US$ 21 miliar . Ia dianggap sebagai orang terkaya yang tinggal di Inggris Raya pada tahun 2003.
+Roman Arkadievich Abramovich (bahasa Rusia: Рома́н Арка́дьевич Абрамо́вич), adalah seorang miliarder Rusia dan pemilik perusahaan investasi Millhouse Capital, dianggap sebagai salah seorang oligarki Rusia. Menurut majalah Forbes 2006, pada 13 Februari 2006 ia memiliki kekayaan bersih sebesar US$ 18.2 miliar dan menurut majalah Finance Rusia pada Januari 2007 kekayaannya mencapai US$ 21 miliar. Ia dianggap sebagai orang terkaya yang tinggal di Inggris Raya pada tahun 2003.
 Penekanan pengucapan nama keluarganya sering pada suku kata kedua (Abr á movich) bila dilafalkan dalam Bahasa Inggris, sedangkan dalam bahasa asalnya Rusia ditekan pada suku kata ketiga (Abram ó vich).
 Di Rusia, Abramovich adalah seorang gubernur untuk provinsi Chukotka, ia terpilih pada tahun 2000. Di luar Rusia, ia terkenal sebagai pemilik klub sepak bola Liga Primer Inggris Chelsea, dan peranannya yang penting pada sepak bola Eropa. Selain hal-hal tersebut, kegiatan Abramovich lainnya tidak diketahui oleh publik.
 ## Masa Kecil dan Pendidikan

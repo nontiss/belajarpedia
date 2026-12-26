@@ -1,11 +1,11 @@
 ---
 title: Dīghanikāya
 category: Sutta Pitaka
-summary: Kitab Dīghanikāya (Pali untuk " Kumpulan Panjang "; disingkat DN ), juga ditulis sebagai Dīgha Nikāya , adalah sebuah kitab suci Buddhisme sebagai bagian pertama dari lima nikāya ("kumpulan") dalam Suttapiṭaka, yang merupakan salah satu dar
-tags: sutta pitaka, theravada, kitab buddhisme theravada, ghanik
+summary: Kitab Dīghanikāya (Pali untuk " Kumpulan Panjang "; disingkat DN), juga ditulis sebagai Dīgha Nikāya, adalah sebuah kitab suci Buddhisme sebagai bagian pertama dari lima nikāya ("kumpulan") dalam Suttapiṭaka, yang merupakan salah satu dar
+tags: theravada, kitab buddhisme theravada, ghanik
 ---
 
-Kitab Dīghanikāya (Pali untuk " Kumpulan Panjang "; disingkat DN ), juga ditulis sebagai Dīgha Nikāya , adalah sebuah kitab suci Buddhisme sebagai bagian pertama dari lima nikāya ("kumpulan") dalam Suttapiṭaka, yang merupakan salah satu dari "tiga keranjang" yang menyusun Tripitaka Pali sebagaimana dilestarikan oleh aliran Theravāda. Beberapa diskursus ( sutta ) yang sering dirujuk adalah Mahāparinibbāna Sutta (DN 16) yang menjelaskan saat-saat terakhir dan kematian Buddha; Sigālovāda Sutta (DN 31) yang berisi penjelasan Buddha tentang hal-hal yang perlu dilakukan oleh umat awam; Samaññaphala Sutta (DN 2) dan Brahmajāla Sutta (DN 1) yang menjelaskan dan membandingkan pandangan Sang Buddha dengan para petapa agama lain di India tentang alam dan waktu (masa lalu, masa kini, dan masa mendatang); dan Poṭṭhapāda Sutta (DN 9) yang menjelaskan manfaat dan pelaksanaan meditasi samatha .
+Kitab Dīghanikāya (Pali untuk " Kumpulan Panjang "; disingkat DN), juga ditulis sebagai Dīgha Nikāya, adalah sebuah kitab suci Buddhisme sebagai bagian pertama dari lima nikāya ("kumpulan") dalam Suttapiṭaka, yang merupakan salah satu dari "tiga keranjang" yang menyusun Tripitaka Pali sebagaimana dilestarikan oleh aliran Theravāda. Beberapa diskursus (sutta) yang sering dirujuk adalah Mahāparinibbāna Sutta (DN 16) yang menjelaskan saat-saat terakhir dan kematian Buddha; Sigālovāda Sutta (DN 31) yang berisi penjelasan Buddha tentang hal-hal yang perlu dilakukan oleh umat awam; Samaññaphala Sutta (DN 2) dan Brahmajāla Sutta (DN 1) yang menjelaskan dan membandingkan pandangan Sang Buddha dengan para petapa agama lain di India tentang alam dan waktu (masa lalu, masa kini, dan masa mendatang); dan Poṭṭhapāda Sutta (DN 9) yang menjelaskan manfaat dan pelaksanaan meditasi samatha.
 ## Kanonisitas
 ## Gambaran umum
 Bhikkhu Bodhi menjelaskan:
@@ -31,14 +31,14 @@ L. S. Cousins secara tentatif mengusulkan bahwa ini adalah sutta pertama yang di
 ## Bahasa Inggris
 ## Terjemahan lengkap
 - Dīgha Nikāya | The Long Collection oleh Ṭhānissaro Bhikkhu
-- Dialogues of the Buddha , tr T. W. dan C. A. F. Rhys Davids, 1899–1921, 3 volume, Pali Text Society, Vol. 1, Vol. 2, Vol. 3.
-- Thus Have I Heard: the Long Discourses of the Buddha , tr Maurice Walshe, Wisdom Pubs, 1987; kemudian diterbitkan ulang dengan subjudul aslinya;
+- Dialogues of the Buddha, tr T. W. dan C. A. F. Rhys Davids, 1899–1921, 3 volume, Pali Text Society, Vol. 1, Vol. 2, Vol. 3.
+- Thus Have I Heard: the Long Discourses of the Buddha, tr Maurice Walshe, Wisdom Pubs, 1987; kemudian diterbitkan ulang dengan subjudul aslinya;
 - The Long Discourses, tr Bhikkhu Sujato, 2018, diterbitkan secara daring di SuttaCentral dan dirilis ke domain publik
 ## Teks-teks pilihan
-- The Buddha's Philosophy of Man , Rhys Davids tr, rev Trevor Ling, Everyman, tidak lagi dicetak; 10 sutta termasuk DN 2, 16, 22, 31
-- Long Discourses of the Buddha , tr Mrs A. A. G. Bennett, Bombay, 1964; DN 1-16
-- Ten Suttas from Digha Nikaya , Burma Pitaka Association, Rangoon, 1984; DN 1, 2, 9, 15, 16, 22, 26, 28-29, 31
+- The Buddha's Philosophy of Man, Rhys Davids tr, rev Trevor Ling, Everyman, tidak lagi dicetak; 10 sutta termasuk DN 2, 16, 22, 31
+- Long Discourses of the Buddha, tr Mrs A. A. G. Bennett, Bombay, 1964; DN 1-16
+- Ten Suttas from Digha Nikaya, Burma Pitaka Association, Rangoon, 1984; DN 1, 2, 9, 15, 16, 22, 26, 28-29, 31
 ## Bahasa Indonesia
-- Khotbah-khotbah Panjang Sang Buddha, Dīgha Nikāya , diterjemahkan dari Pāli oleh Maurice Walshe, diterjemahkan ke dalam bahasa Indonesia oleh Team Giri Mangala Publication dan Team DhammaCitta Press, 2009, DhammaCitta Press; juga dapat diakses melalui situs DhammaCitta dan SuttaCentral
+- Khotbah-khotbah Panjang Sang Buddha, Dīgha Nikāya, diterjemahkan dari Pāli oleh Maurice Walshe, diterjemahkan ke dalam bahasa Indonesia oleh Team Giri Mangala Publication dan Team DhammaCitta Press, 2009, DhammaCitta Press; juga dapat diakses melalui situs DhammaCitta dan SuttaCentral
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Dīghanikāya

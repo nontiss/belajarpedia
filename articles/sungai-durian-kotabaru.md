@@ -20,13 +20,13 @@ Sungai Durian memiliki 1 puskesmas dan 2 Poliklinik. Jumlah tenaga medis yang ad
 Tempat peribadatan yang terdapat di kecamatan Sungai Durian adalah 14 mesjid, 10 mushola, 17 gereja protestan, 1 gereja katolik dan 4 wihara.
 Adapun fasilitas olahraga berupa lapangan/gedung yang terdapat di kecamatan ini adalah:
 ## Perekonomian
-Di Sungai Durian terdapat 3 pasar dengan bangunan permanen, 3 pasar dengan bangunan semi permanen, 1 pasar tanpa banguna, 1 bank umum pemerintah dan 1 KUD .
+Di Sungai Durian terdapat 3 pasar dengan bangunan permanen, 3 pasar dengan bangunan semi permanen, 1 pasar tanpa banguna, 1 bank umum pemerintah dan 1 KUD.
 ## Pertanian
 Adapun produksi terbesar kecamatan Sungai Durian dari sektor pertanian adalah cabai rawit dan sawi. Sementara untuk komoditas buah-buahan tahunan yang diproduksi antara lain semangka dan pisang. Kecamatan Sungai Durian pada Tahun 2018-2021 tidak menghasilkan tanaman hias dan tanaman biofarmaka.
 ## Transportasi dan komunikasi
 Pada Tahun 2021, Kecamatan Sungai Durian tidak memiliki sarana akomodasi. Seluruh desa di Kecamatan Sungai Durian dapat diakses melalui jalur darat, tetapi tidak ada angkutan umum yang dapat digunakan menjangkau desa-desa tersebut. Seluruh desa pada Kecamatan Sungai Durian sudah terjangkau sinyal internet, tetapi hanya terdapat 4 desa yang sudah terjangkau sinyal 4G/LTE yaitu Desa Kanibungan, Desa Belambus, Desa Sungai Bali, dan Desa Rampa. Sementara 4 Desa lainnya, yaitu Desa Sekapung, Desa Mandin, Desa Sarakaman, dan Desa Ujung hanya terdapat sinyal 2,5G/E/GRPS/H/H+/EVDO.
 ## Pariwisata
-Objek wisata yang terdapat di Kecamatan Sungai Durian adalah :
+Objek wisata yang terdapat di Kecamatan Sungai Durian adalah:
 - Pulau Haur
 - Pulau Manti
 

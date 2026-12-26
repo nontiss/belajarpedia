@@ -1,11 +1,11 @@
 ---
 title: James A. Garfield
 category: Presiden Amerika Serikat
-summary: James Abram Garfield ( ) adalah seorang mayor jenderal Tentara Amerika Serikat, anggota Kongres Amerika Serikat, Presiden Amerika Serikat yang ke-20. Dengan masa jabatan tahun 1881 selama empat bulan.
-tags: presiden amerika serikat, tokoh yang dibunuh, tokoh militer amerika serikat, james, garfield
+summary: James Abram Garfield adalah seorang mayor jenderal Tentara Amerika Serikat, anggota Kongres Amerika Serikat, Presiden Amerika Serikat yang ke-20. Dengan masa jabatan tahun 1881 selama empat bulan.
+tags: tokoh yang dibunuh, tokoh militer amerika serikat, james, garfield
 ---
 
-James Abram Garfield ( ) adalah seorang mayor jenderal Tentara Amerika Serikat, anggota Kongres Amerika Serikat, Presiden Amerika Serikat yang ke-20. Dengan masa jabatan tahun 1881 selama empat bulan. Ia terbunuh pada masa jabatannya dan digantikan oleh wakilnya, Chester Arthur.
+James Abram Garfield adalah seorang mayor jenderal Tentara Amerika Serikat, anggota Kongres Amerika Serikat, Presiden Amerika Serikat yang ke-20. Dengan masa jabatan tahun 1881 selama empat bulan. Ia terbunuh pada masa jabatannya dan digantikan oleh wakilnya, Chester Arthur.
 Garfield menjadi Presiden Amerika Serikat kedua yang meninggal karena dibunuh yaitu Abraham Lincoln, William McKinley dan John F. Kennedy.
 ## Masa kecil
 James Garfield lahir pada 19 November 1831 dalam sebuah pondok di negara bagian Ohio. Ia adalah anak bungsu dari empat bersaudara. Ayahnya, seorang petani, meninggal dunia pada saat Garfield berumur dua tahun. Garfield lalu bekerja di ladang hingga ia berumur 16 tahun dan kemudian pergi ke sebuah kota di dekat kampungnya dan bekerja di sebuah kapal terusan.

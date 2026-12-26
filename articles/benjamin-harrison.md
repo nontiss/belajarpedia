@@ -1,11 +1,11 @@
 ---
 title: Benjamin Harrison
 category: Presiden Amerika Serikat
-summary: Benjamin Harrison ( ) adalah Presiden Amerika Serikat ke-23, menjabat pada 1889-1893. Sebelumnya, ia adalah seorang senator asal Indiana. Harrison berasal dari partai Republik dan ia didampingi oleh wakil presiden Levi P. Morton.
-tags: presiden amerika serikat, senator amerika serikat, politikus partai republik (amerika serikat), benjamin, harrison
+summary: Benjamin Harrison adalah Presiden Amerika Serikat ke-23, menjabat pada 1889-1893. Sebelumnya, ia adalah seorang senator asal Indiana. Harrison berasal dari partai Republik dan ia didampingi oleh wakil presiden Levi P. Morton.
+tags: senator amerika serikat, politikus partai republik, benjamin, harrison
 ---
 
-Benjamin Harrison ( ) adalah Presiden Amerika Serikat ke-23, menjabat pada 1889-1893. Sebelumnya, ia adalah seorang senator asal Indiana. Harrison berasal dari partai Republik dan ia didampingi oleh wakil presiden Levi P. Morton. William Henry Harrison, presiden Amerika yang kesembilan, adalah kakeknya.
+Benjamin Harrison adalah Presiden Amerika Serikat ke-23, menjabat pada 1889-1893. Sebelumnya, ia adalah seorang senator asal Indiana. Harrison berasal dari partai Republik dan ia didampingi oleh wakil presiden Levi P. Morton. William Henry Harrison, presiden Amerika yang kesembilan, adalah kakeknya.
 ## Awal karier
 Benjamin Harrison lahir pada 20 Agustus 1833 di negara bagian Ohio. Setelah tamat sekolah hukum, ia pindah ke negara bagian Indiana, dan membuka praktik hukum. Ketika Perang Saudara di Amerika pecah, ia meninggalkan praktik hukumnya untuk sementara, dan bertugas dalam pasukan infanteri.
 Benjamin Harrison berusaha dipilih menjadi Gubernur negara bagian Ohio pada 1876, tetapi gagal. Kemudian, pada 1881 ia terpilih menjadi Senator Amerika.

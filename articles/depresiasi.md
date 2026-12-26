@@ -1,11 +1,11 @@
 ---
 title: Depresiasi
 category: Akuntansi
-summary: Depresiasi , penyusutan , atau susut nilai ( ) dalam akuntansi adalah alokasi sistematis jumlah yang dapat disusutkan dari suatu aset selama umur manfaatnya.
-tags: akuntansi, prinsip akuntansi yang berlaku umum, laporan laba rugi, depresiasi
+summary: Depresiasi, penyusutan, atau susut nilai dalam akuntansi adalah alokasi sistematis jumlah yang dapat disusutkan dari suatu aset selama umur manfaatnya.
+tags: prinsip akuntansi yang berlaku umum, laporan laba rugi, depresiasi
 ---
 
-Depresiasi , penyusutan , atau susut nilai ( ) dalam akuntansi adalah alokasi sistematis jumlah yang dapat disusutkan dari suatu aset selama umur manfaatnya. Penyusutan termasuk ke dalam biaya pada bisnis atau proyek yang tidak berbentuk tunai. Penyusutan merupakan hal penting dalam ekonomi teknik karena di Indonesia, Ditjen Pajak mengizinkan alokasi depresiasi sebagai pengurang laba. Hal ini berkaitan dengan jumlah pajak terutang di akhir periode pajak yang harus dibayarkan oleh pemilik bisnis atau penanggung jawab proyek sebagai wajib pajak. Depresiasi diakibatkan oleh aset yang mengalami kondisi fisik menurun dan terjadi keusangan seiring dengan berjalannya waktu.
+Depresiasi, penyusutan, atau susut nilai dalam akuntansi adalah alokasi sistematis jumlah yang dapat disusutkan dari suatu aset selama umur manfaatnya. Penyusutan termasuk ke dalam biaya pada bisnis atau proyek yang tidak berbentuk tunai. Penyusutan merupakan hal penting dalam ekonomi teknik karena di Indonesia, Ditjen Pajak mengizinkan alokasi depresiasi sebagai pengurang laba. Hal ini berkaitan dengan jumlah pajak terutang di akhir periode pajak yang harus dibayarkan oleh pemilik bisnis atau penanggung jawab proyek sebagai wajib pajak. Depresiasi diakibatkan oleh aset yang mengalami kondisi fisik menurun dan terjadi keusangan seiring dengan berjalannya waktu.
 ## Faktor
 Suatu depresiasi sangat dipengaruhi oleh 4 faktor berikut:
 - Harga perolehan merupakan uang yang perusahaan keluarkan untuk mendapatkan suatu aktiva agar bisa dipakai perusahaan dan memberikan manfaat tertentu bagi perusahaan.

@@ -1,12 +1,12 @@
 ---
 title: Nilai pari
 category: Keuangan
-summary: Nilai pari atau dalam bahasa Inggris disebut juga Par value , istilah ini digunakan dalam dunia keuangan dan akunting yang artinya "nilai yang ditetapkan" atau "nilai yang tampak".
-tags: keuangan, ekonomi, nilai
+summary: Nilai pari atau dalam bahasa Inggris disebut juga Par value, istilah ini digunakan dalam dunia keuangan dan akunting yang artinya "nilai yang ditetapkan" atau "nilai yang tampak".
+tags: ekonomi, nilai
 ---
 
-Nilai pari atau dalam bahasa Inggris disebut juga Par value , istilah ini digunakan dalam dunia keuangan dan akunting yang artinya "nilai yang ditetapkan" atau "nilai yang tampak". Dari istilah ini maka timbul pulalah istilah seperti "pada pari" (pada nilai pari), "di atas pari" (di atas nilai pari) dan " di bawah pari" (di bawah nilai pari).
-Istilah nilai pari ini memiliki banyak makna yang berbeda-beda tergantung pada konteks dan tempat penggunaannya .
+Nilai pari atau dalam bahasa Inggris disebut juga Par value, istilah ini digunakan dalam dunia keuangan dan akunting yang artinya "nilai yang ditetapkan" atau "nilai yang tampak". Dari istilah ini maka timbul pulalah istilah seperti "pada pari" (pada nilai pari), "di atas pari" (di atas nilai pari) dan " di bawah pari" (di bawah nilai pari).
+Istilah nilai pari ini memiliki banyak makna yang berbeda-beda tergantung pada konteks dan tempat penggunaannya.
 ## Saham
 Nilai pari adalah nilai nominal dari sekuriti yang ditentukan oleh perusahan penerbit saham pada harga minimumnya.
 Nilai pari dari saham adalah merupakan harga saham pada saat penawaran umum saham perdana; perusahan penerbit menjanjikan tidak akan menerbitkan saham kelak kemudian hari diwaha nilai pari, sehingga dengan demikian investor akan merasa yakin bahwa kelak tidak akan ada siapapun juga yang mendapatkan harga penerbitan saham yang lebih rendah. Hal ini kebanyakan lebih dipentingkan oleh pasar perdagangan saham yang tidak resmi dibandingkan pada model pasar modal resmi yang dikenal hari ini.

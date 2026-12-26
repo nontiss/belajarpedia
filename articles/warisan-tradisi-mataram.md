@@ -2,11 +2,11 @@
 title: Warisan Tradisi Mataram
 category: Budaya Jawa
 summary: Tradisi Mataram adalah ke khasan Style Mataram yang dipergunakan oleh para elite kerajaan yang kemudian diwariskan ke generasi selanjutnya.
-tags: budaya jawa, warisan, tradisi, mataram
+tags: warisan, tradisi, mataram
 ---
 
 Tradisi Mataram adalah ke khasan Style Mataram yang dipergunakan oleh para elite kerajaan yang kemudian diwariskan ke generasi selanjutnya. Ke khasan itu mencakup di dalam nya budaya yang khas dalam mengelola kepemilikan dan dalam mengelola kekuasaan. Warisan tradisi Mataram adalah warisan dari para pendahulu yang diwariskan ke generasi berikutnya secara turun temurun.
-Surakarta atau yang terkenal dengan sebutan Solo adalah kota Kraton Mataram yang pindah akibat kraton lama di Kartasura sudah diduduki oleh kelompok yang dalam istilah jawanya adalah Njongkeng Kawibawan lan Keprabon . Solo dipilih sebagai kota Kerajaan yang baru bagi Mataram
+Surakarta atau yang terkenal dengan sebutan Solo adalah kota Kraton Mataram yang pindah akibat kraton lama di Kartasura sudah diduduki oleh kelompok yang dalam istilah jawanya adalah Njongkeng Kawibawan lan Keprabon. Solo dipilih sebagai kota Kerajaan yang baru bagi Mataram
 ## Perjumpaan Kultur Belanda Dengan Jawa
 Belanda mendapatkan apa yang diinginkan sehingga hak dan kewenangan untuk mengelola Mataram berada ditangannya setelah Sunan Mataram berhasil diperdaya menandatangani perjanjian. Inilah gaya Belanda dalam mendapatkan kekuasaan di tanah Jawa.
 Sebagai kekuatan dagang di Nusantara, Belanda memiliki seperangkat hak dan wewenang tidak ubahnya bagai sebuah negara yang hadir dalam percaturan kekuasaan di tanah Jawa untuk tujuan tujuan dagangnya. Belanda berhasil menancapkan pengaruh dan kemauannya atas raja raja sesudah Sultan Agung.

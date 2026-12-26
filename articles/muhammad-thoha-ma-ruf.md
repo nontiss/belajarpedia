@@ -1,11 +1,11 @@
 ---
 title: Muhammad Thoha Ma'ruf
 category: Tokoh Islam Indonesia
-summary: Muhammad Thoha Ma'ruf ( ) adalah seorang ulama Nahdliyyin kharismatis yang merupakan keturunan ke-7 dari ulama Besar Nusantara asal Banjar Kalimantan, yakni Syekh Muhammad Arsyad al-Banjari.
-tags: tokoh islam indonesia, tokoh dari manado, tokoh banjar, muhammad, thoha
+summary: Muhammad Thoha Ma'ruf adalah seorang ulama Nahdliyyin kharismatis yang merupakan keturunan ke-7 dari ulama Besar Nusantara asal Banjar Kalimantan, yakni Syekh Muhammad Arsyad al-Banjari.
+tags: tokoh dari manado, tokoh banjar, muhammad, thoha
 ---
 
-Muhammad Thoha Ma'ruf ( ) adalah seorang ulama Nahdliyyin kharismatis yang merupakan keturunan ke-7 dari ulama Besar Nusantara asal Banjar Kalimantan, yakni Syekh Muhammad Arsyad al-Banjari. Mengingat silsilahnya maka jelas sekali ia dilahirkan dan dididik di tengah-tengah keluarga religius. Ayahnya bernama KH Mansur adalah seorang guru agama yang membangun sebuah keluarga di Kampung Banjar (Banjer) Manado, hingga di sanalah bayi Thaha Ma’ruf lahir tepat pada tanggal 25 Desember 1920.
+Muhammad Thoha Ma'ruf adalah seorang ulama Nahdliyyin kharismatis yang merupakan keturunan ke-7 dari ulama Besar Nusantara asal Banjar Kalimantan, yakni Syekh Muhammad Arsyad al-Banjari. Mengingat silsilahnya maka jelas sekali ia dilahirkan dan dididik di tengah-tengah keluarga religius. Ayahnya bernama KH Mansur adalah seorang guru agama yang membangun sebuah keluarga di Kampung Banjar (Banjer) Manado, hingga di sanalah bayi Thaha Ma’ruf lahir tepat pada tanggal 25 Desember 1920.
 ## Riwayat
 ## Masa kecil
 Di kampung Banjar, Manado pula Thoha Ma’ruf menghabiskan masa kecilnya. Hingga ketika ia mendekati usia dua puluh tahun, ia mulai melangkahkan kakinya untuk meniti sebuah pengembaraan hidup. Tanah Minanglah tujuannya. Di sanalah ia mengembangkan ilmunya untuk menjadi seorang ulama yang berpengaruh di kemudian hari.

@@ -2,7 +2,7 @@
 title: Ernst Reuter
 category: Wali Kota Berlin
 summary: Ernst Rudolf Johannes Reuter (29 Juli 1889–29 September 1953) adalah wali kota Berlin Barat dari 1948 sampai 1953, selama Perang Dingin.
-tags: wali kota berlin, ernst, reuter
+tags: ernst, reuter
 ---
 
 Ernst Rudolf Johannes Reuter (29 Juli 1889–29 September 1953) adalah wali kota Berlin Barat dari 1948 sampai 1953, selama Perang Dingin.

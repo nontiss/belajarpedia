@@ -2,7 +2,7 @@
 title: Terapi elektrokonvulsif
 category: Kesehatan
 summary: Terapi elektrokonvulsif yang disingkat ECT (electroconvulsive therapy) atau yang juga dikenal sebagai terapi kejut listrik (electroshock therapy) merupakan suatu jenis pengobatan untuk gangguan jiwa dengan menggunakan aliran listrik yang di
-tags: kesehatan, terapi, elektrokonvulsif
+tags: terapi, elektrokonvulsif
 ---
 
 Terapi elektrokonvulsif yang disingkat ECT (electroconvulsive therapy) atau yang juga dikenal sebagai terapi kejut listrik (electroshock therapy) merupakan suatu jenis pengobatan untuk gangguan jiwa dengan menggunakan aliran listrik yang dialirkan ke tubuhnya.

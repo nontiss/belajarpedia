@@ -1,13 +1,13 @@
 ---
 title: Winter wheat
 category: Wheat
-summary: Winter wheat (usually Triticum aestivum ) are strains of wheat that are planted in the autumn to germinate and develop into young plants that remain in the vegetative phase during the winter and resume growth in early spring.
-tags: wheat, german-russian culture in the united states, winter
+summary: Winter wheat (usually Triticum aestivum) are strains of wheat that are planted in the autumn to germinate and develop into young plants that remain in the vegetative phase during the winter and resume growth in early spring.
+tags: german-russian culture in the united states, winter
 ---
 
-Winter wheat (usually Triticum aestivum ) are strains of wheat that are planted in the autumn to germinate and develop into young plants that remain in the vegetative phase during the winter and resume growth in early spring. Classification into spring wheat versus winter wheat is common and traditionally refers to the season during which the crop is grown. For winter wheat, the physiological stage of heading (when the ear first emerges) is delayed until the plant experiences vernalization, a period of 30 to 60 days of cold winter temperatures ( ).
+Winter wheat (usually Triticum aestivum) are strains of wheat that are planted in the autumn to germinate and develop into young plants that remain in the vegetative phase during the winter and resume growth in early spring. Classification into spring wheat versus winter wheat is common and traditionally refers to the season during which the crop is grown. For winter wheat, the physiological stage of heading (when the ear first emerges) is delayed until the plant experiences vernalization, a period of 30 to 60 days of cold winter temperatures.
 Winter wheat is usually planted from September to November (in the Northern Hemisphere) and harvested in the summer or early autumn of the next year. Winter wheat usually yields more than spring wheat.
-So-called "facultative" wheat varieties need shorter periods of vernalization time (15–30 days) and temperatures of . In many areas, facultative varieties can be grown either as winter or as a spring wheat, depending on time of sowing.
+So-called "facultative" wheat varieties need shorter periods of vernalization time (15–30 days) and temperatures of. In many areas, facultative varieties can be grown either as winter or as a spring wheat, depending on time of sowing.
 In countries that experience mild winters, such as in South Asia (India, Pakistan, Nepal, Bangladesh), North Africa, the Middle East, and the lower latitudes (e.g. Sonora in Mexico), spring wheat (not requiring a period of vernalization) is also sown in the autumn (November–December) and harvested in late spring (April–May) the next year. This spring wheat planted in the autumn and grown over the winter is sometimes also incorrectly called "winter wheat", and is also known as a rabi crop.
 Hard winter wheats have a higher gluten protein content than other wheats. They are used to make flour for yeast breads, or are blended with soft spring wheats to make the all-purpose flour used in a wide variety of baked products. Pure soft wheat is used for specialty or cake flour. Durum, the hardest wheat, is primarily used for making pasta. Almost all durum wheat grown in North America is spring-planted.
 Winter wheat is grown throughout Eurasia and North America.

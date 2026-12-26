@@ -2,7 +2,7 @@
 title: Harimau jawa
 category: Harimau
 summary: Harimau Jawa adalah populasi Panthera tigris sondaica yang berasal dari pulau Jawa, Indonesia.
-tags: harimau, mamalia jawa, panthera
+tags: mamalia jawa, panthera
 ---
 
 Harimau Jawa adalah populasi Panthera tigris sondaica yang berasal dari pulau Jawa, Indonesia. Harimau ini adalah salah satu dari tiga populasi harimau yang hidup di Kepulauan Sunda selama periode glasial terakhir yakni 110.000–12.000 tahun yang lalu. Dahulu, harimau Jawa menghuni sebagian besar wilayah Jawa, namun habitat alaminya terus menyusut akibat konversi lahan untuk pertanian dan pembangunan infrastruktur. Menjelang tahun 1940, keberadaan mereka telah terdesak ke kawasan pegunungan dan hutan yang terpencil. Karena tidak ditemukan bukti keberadaan harimau Jawa dalam berbagai penelitian selama tahun 1980-an dan 1990-an, spesies ini dinyatakan punah pada tahun 2008.
@@ -18,7 +18,7 @@ Meskipun demikian banyak laporan penampakan harimau jawa di hutan Jateng dan Jat
 Pada akhir tahun 1998 telah diadakan Seminar Nasional harimau jawa di UC UGM yang berhasil menyepakati untuk dilakukan "peninjauan kembali" atas klaim punahnya satwa ini. Hal tersebut karena bukti-bukti temuan terbaru berupa jejak, guratan di pohon, dan rambut, yang diindikasikan sebagai milik harimau jawa. Secara mikroskopis, struktur morfologi rambut harimau jawa dapat dibedakan dengan rambut macan tutul. Oleh karena itu hingga sekarang masih dilakukan usaha pembuktian eksistensi satwa penyandang status punah ini.
 Di samping harimau jawa, ada dua jenis harimau yang punah pada abad ke-20, yaitu harimau bali dan harimau kaspia.
 ## Catatan taksonomis dan etimologis
-Secara tradisional, harimau jawa ditempatkan sebagai salah satu dari sembilan anak jenis Panthera tigris , yakni P.t. sondaica . Akan tetapi kajian baru-baru ini terhadap beberapa ciri pada tengkorak harimau jawa, dibandingkan dengan beberapa kerabat terdekatnya, menyimpulkan bahwa ia merupakan spesies yang tersendiri; dengan nama ilmiah Panthera sondaica . Di samping itu, kajian juga berpendapat bahwa harimau sumatera pun merupakan spesies penuh, P. sumatrae ; sementara harimau bali adalah anak jenis harimau jawa dengan nama trinomial P. sondaica balica .
+Secara tradisional, harimau jawa ditempatkan sebagai salah satu dari sembilan anak jenis Panthera tigris, yakni P.t. sondaica. Akan tetapi kajian baru-baru ini terhadap beberapa ciri pada tengkorak harimau jawa, dibandingkan dengan beberapa kerabat terdekatnya, menyimpulkan bahwa ia merupakan spesies yang tersendiri; dengan nama ilmiah Panthera sondaica. Di samping itu, kajian juga berpendapat bahwa harimau sumatera pun merupakan spesies penuh, P. sumatrae; sementara harimau bali adalah anak jenis harimau jawa dengan nama trinomial P. sondaica balica.
 Epitet spesifik sondaica merujuk pada pulau-pulau Sunda Besar, yaitu Sumatra, Jawa, dan Bali di mana ditemukan harimau. Ketika nama itu ditelurkan (1844), belum diketahui bahwa taksa dari Sumatra dan Bali berbeda dengan yang dari Jawa.
 Pada tahun 2017, Satuan Tugas Klasifikasi Kucing dari Cat Specialist Group merevisi taksonomi kucing sehingga populasi harimau yang hidup dan punah di Indonesia (harimau sumatera, jawa, dan bali) digolongkan sebagai P. t. sondaica
 ## Penelitian terakhir

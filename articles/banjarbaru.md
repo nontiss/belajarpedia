@@ -11,9 +11,9 @@ Banjarbaru dikenal dengan julukan Kota Idaman serta Kota Seribu Taman, dengan mo
 Secara administratif, Kota Banjarbaru terbagi menjadi 5 kecamatan yaitu Landasan Ulin, Liang Anggang, Cempaka, Banjarbaru Utara, dan Banjarbaru Selatan serta membawahi 20 kelurahan.
 ## Menuju ke sini
 ## Dengan pesawat
-Bandara Syamsudin Noor ( ) terletak di Kota Banjarbaru. Jaraknya sekitar 10 menit berkendara dari pusat kota.
+Bandara Syamsudin Noor terletak di Kota Banjarbaru. Jaraknya sekitar 10 menit berkendara dari pusat kota.
 ## Berkeliling
-Semua angkutan umum menggunakan plat kuning .
+Semua angkutan umum menggunakan plat kuning.
 ## Dengan angkutan kota
 Angkutan kota disini berupa van mini dengan warna hijau. Rutenya dari Liang Anggang ke Martapura (ibukota Kabupaten Banjar), melalui Banjarbaru dan sebaliknya.
 ## Dengan becak

@@ -2,7 +2,7 @@
 title: Katarak
 category: Penyakit mata
 summary: Katarak adalah lensa mata yang menjadi keruh, sehingga cahaya tidak dapat menembusnya, bervariasi sesuai tingkatannya dari sedikit sampai keburaman total.
-tags: penyakit mata, katarak
+tags: katarak
 ---
 
 Katarak adalah lensa mata yang menjadi keruh, sehingga cahaya tidak dapat menembusnya, bervariasi sesuai tingkatannya dari sedikit sampai keburaman total. Dalam perkembangannya, katarak yang terkait dengan usia penderita dapat menyebabkan pengerasan lensa, sehingga penderitanya mengalami penglihatan yang buram. Bahkan pada kondisi fatarak yang cukup parah, pendeita katarak mengalami kebutaan (tidak melihat sama sekali karena lensa yang keruh).

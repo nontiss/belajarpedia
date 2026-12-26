@@ -1,11 +1,11 @@
 ---
 title: Fahmi Idris
 category: Ekonom Indonesia
-summary: Prof. Dr. Fahmi Idris , S.E., M.H. ( ) adalah seorang wirausahawan asal Indonesia.
-tags: ekonom indonesia, filsuf indonesia, wirausahawan indonesia, fahmi, idris
+summary: Prof. Dr. Fahmi Idris, S.E., M.H. adalah seorang wirausahawan asal Indonesia.
+tags: filsuf indonesia, wirausahawan indonesia, fahmi, idris
 ---
 
-Prof. Dr. Fahmi Idris , S.E., M.H. ( ) adalah seorang wirausahawan asal Indonesia. Dia merupakan politikus dari Partai Golongan Karya yang mulai bergabung ke dunia politik sejak 1984 dan pernah menjabat sebagai Menteri Tenaga Kerja di Kabinet Reformasi Pembangunan pemerintahan Presiden Bacharuddin Jusuf Habibie. Kemudian, pada pemerintahan Presiden Susilo Bambang Yudhoyono, dia diberi amanat untuk menjabat Menteri Perindustrian, serta Menteri Tenaga Kerja dan Transmigrasi. Fahmi juga pernah menduduki kursi Dewan Perwakilan Rakyat–Gotong Royong mewakili kalangan mahasiswa, hingga mengetuai Fraksi Golongan Karya di Majelis Permusyawaratan Rakyat. Pada Februari 2017, ia ditunjuk menjadi Dewan Penasehat Organisasi Masyarakat dan Lembaga Bantuan Hukum Kebangkitan Jawara dan Pengacara atau Bang Japar.
+Prof. Dr. Fahmi Idris, S.E., M.H. adalah seorang wirausahawan asal Indonesia. Dia merupakan politikus dari Partai Golongan Karya yang mulai bergabung ke dunia politik sejak 1984 dan pernah menjabat sebagai Menteri Tenaga Kerja di Kabinet Reformasi Pembangunan pemerintahan Presiden Bacharuddin Jusuf Habibie. Kemudian, pada pemerintahan Presiden Susilo Bambang Yudhoyono, dia diberi amanat untuk menjabat Menteri Perindustrian, serta Menteri Tenaga Kerja dan Transmigrasi. Fahmi juga pernah menduduki kursi Dewan Perwakilan Rakyat–Gotong Royong mewakili kalangan mahasiswa, hingga mengetuai Fraksi Golongan Karya di Majelis Permusyawaratan Rakyat. Pada Februari 2017, ia ditunjuk menjadi Dewan Penasehat Organisasi Masyarakat dan Lembaga Bantuan Hukum Kebangkitan Jawara dan Pengacara atau Bang Japar.
 Pada 22 Mei 2022, Fahmi menghembuskan napas terakhir di Rumah Sakit Medistra setelah melakukan perawatan medis sejak sehari sebelumnya.
 ## Riwayat Hidup
 ## Latar belakang

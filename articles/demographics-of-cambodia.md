@@ -2,7 +2,7 @@
 title: Demographics of Cambodia
 category: Demographics of Cambodia
 summary: Demographic features of the population of Cambodia include population density, ethnicity, education level, health of the populace, economic status, religious affiliations and other aspects of the population.
-tags: demographics of cambodia, society of cambodia, demographics, cambodia
+tags: society of cambodia, demographics, cambodia
 ---
 
 Demographic features of the population of Cambodia include population density, ethnicity, education level, health of the populace, economic status, religious affiliations and other aspects of the population.
@@ -29,7 +29,7 @@ The largest of the ethnic groups in Cambodia are the Khmer, who comprise 95.8% o
 There are also small numbers of other minority groups. Tai peoples in Cambodia include the Lao along the Mekong at the northeast border, Thai (urban and rural), and the culturally Burmese Kola, who have visibly influenced the culture of Pailin Province. Even smaller numbers of recent Hmong immigrants reside along the Lao border and various Burmese peoples have immigrated to the capital, Phnom Penh.
 ## Languages
 - Official language
-Khmer is an Austroasiatic language spoken by over 90% of the Cambodian population. The vast majority of Khmer speakers use the Central Khmer dialect. Central Khmer is the variety spoken in the central plain where the ethnic Khmers most heavily concentrate. Other Khmer dialects include the Phnom Penh variety, as well as Northern Khmer ( Surin Khmer ), Western Khmer ( Cardamom Khmer ), Southern Khmer ( Khmer Krom ), and the Khmer Khe dialect in Stung Treng province.
+Khmer is an Austroasiatic language spoken by over 90% of the Cambodian population. The vast majority of Khmer speakers use the Central Khmer dialect. Central Khmer is the variety spoken in the central plain where the ethnic Khmers most heavily concentrate. Other Khmer dialects include the Phnom Penh variety, as well as Northern Khmer (Surin Khmer), Western Khmer (Cardamom Khmer), Southern Khmer (Khmer Krom), and the Khmer Khe dialect in Stung Treng province.
 The Northern Khmer dialect is also spoken by over a million Khmers in the southern regions of Northeast Thailand. Western Khmer displays features of the Middle Khmer language, and is considered a conservative dialect. Southern Khmer is the first language of the Khmer Krom people in the Mekong Delta region in Vietnam.
 - Minority languages:
 According to Glottolog, 22 languages other than Khmer are spoken in Cambodia, most of which are also Austroasiatic languages. Other Austroasiatic languages of Cambodia include Kuy, Por (Pear), Somray, Chong, Suoy, Sa'och, Tampuan, Kaco', Stieng, Mnong, Brao, Krung (Rade), and Sou (Laven).

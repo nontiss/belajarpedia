@@ -2,7 +2,7 @@
 title: Sistem pencernaan manusia
 category: Sistem pencernaan
 summary: Sistem pencernaan merupakan serangkaian jaringan organ yang memiliki fungsi untuk mencerna makanan. Makanan-makanan tersebut akan diproses secara mekanik ataupun secara kimia.
-tags: sistem pencernaan, fisiologi, sistem organ, sistem, pencernaan
+tags: fisiologi, sistem organ, sistem, pencernaan
 ---
 
 Sistem pencernaan merupakan serangkaian jaringan organ yang memiliki fungsi untuk mencerna makanan. Makanan-makanan tersebut akan diproses secara mekanik ataupun secara kimia. Pencernaan secara mekanik yaitu pencernaan yang terjadi di dalam mulut dan kerongkongan yang melibatkan gerakan fisik dalam mulut (mengunyah) dan kerongkongan (peristaltik). Tujuan pencernaan ini adalah untuk mengubah ukuran molekul makanan menjadi bentuk lebih kecil atau halus. Sementara itu, pencernaan secara kimia yaitu pencernaan yang melibatkan enzim yang terjadi di dalam lambung.

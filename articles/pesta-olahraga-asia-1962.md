@@ -2,7 +2,7 @@
 title: Pesta Olahraga Asia 1962
 category: Pesta Olahraga Musim Panas Asia
 summary: Pesta Olahraga Asia 1962 adalah Pesta Olahraga Asia yang ke-4 dan diselenggarakan di Jakarta, Indonesia dari tanggal 24 Agustus 1962 sampai 4 September 1962.
-tags: pesta olahraga musim panas asia, indonesia dalam tahun 1962, pesta, olahraga
+tags: indonesia dalam tahun 1962, pesta, olahraga
 ---
 
 Pesta Olahraga Asia 1962 adalah Pesta Olahraga Asia yang ke-4 dan diselenggarakan di Jakarta, Indonesia dari tanggal 24 Agustus 1962 sampai 4 September 1962. Sebanyak 1.460 atlet dari 17 negara berpartisipasi untuk memperebutkan medali pada 15 cabang olahraga yang dipertandingkan, termasuk badminton yang dipertandingkan untuk pertama kalinya di ajang ini.

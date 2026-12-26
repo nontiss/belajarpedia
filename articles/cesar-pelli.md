@@ -1,11 +1,11 @@
 ---
 title: César Pelli
 category: Meninggal usia 92
-summary: César Pelli ( ) adalah seorang arsitek Argentina-Amerika yang merancang beberapa bangunan tertinggi di dunia dan markah tanah kota besar lainnya.
-tags: meninggal usia 92, arsitek amerika serikat, pelli
+summary: César Pelli adalah seorang arsitek Argentina-Amerika yang merancang beberapa bangunan tertinggi di dunia dan markah tanah kota besar lainnya.
+tags: arsitek amerika serikat, pelli
 ---
 
-César Pelli ( ) adalah seorang arsitek Argentina-Amerika yang merancang beberapa bangunan tertinggi di dunia dan markah tanah kota besar lainnya. Beberapa kontribusinya yang paling menonjol di antaranya adalah Menara Kembar Petronas di Kuala Lumpur dan World Financial Center di Kota New York. Institut Arsitek Amerika menempatkannya sebagai salah satu dari sepuluh arsitek Amerika paling berpengaruh yang masih hidup pada tahun 1991 dan memberinya Medali Emas AIA pada tahun 1995. Pada tahun 2008, Dewan Bangunan Tinggi dan Hunian Kota memberinya Penghargaan Prestasi Seumur Hidup Lynn S. Beedle.
+César Pelli adalah seorang arsitek Argentina-Amerika yang merancang beberapa bangunan tertinggi di dunia dan markah tanah kota besar lainnya. Beberapa kontribusinya yang paling menonjol di antaranya adalah Menara Kembar Petronas di Kuala Lumpur dan World Financial Center di Kota New York. Institut Arsitek Amerika menempatkannya sebagai salah satu dari sepuluh arsitek Amerika paling berpengaruh yang masih hidup pada tahun 1991 dan memberinya Medali Emas AIA pada tahun 1995. Pada tahun 2008, Dewan Bangunan Tinggi dan Hunian Kota memberinya Penghargaan Prestasi Seumur Hidup Lynn S. Beedle.
 ## Kehidupan awal dan pendidikan
 Pelli lahir pada 12 Oktober 1926 di San Miguel de Tucumán, Argentina. Pelli mempelajari arsitektur di Universitas Nasional Tucumán. Dia lulus pada tahun 1949, setelah itu dia merancang proyek perumahan murah. Pada tahun 1952, ia melanjutkan pendidikan di Sekolah Arsitektur Universitas Illinois di Amerika Serikat untuk studi lanjutan dalam arsitektur, dan menerima gelar Master of Science dalam bidang Arsitektur pada tahun 1954.
 ## Karier

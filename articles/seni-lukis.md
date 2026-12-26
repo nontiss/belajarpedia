@@ -2,10 +2,10 @@
 title: Seni lukis
 category: Lukisan
 summary: Seni lukis adalah seni rupa, yang dicirikan oleh praktik pengaplikasian cat, pigmen, warna atau medium lain pada permukaan padat (disebut "matriks" atau "penyangga"). Medium ini umumnya diaplikasikan pada permukaan dasar dengan kuas.
-tags: lukisan, seni lukis, 1000 artikel penting wikipedia, lukis
+tags: seni lukis, lukis
 ---
 
-Seni lukis adalah seni rupa, yang dicirikan oleh praktik pengaplikasian cat, pigmen, warna atau medium lain pada permukaan padat (disebut "matriks" atau "penyangga"). Medium ini umumnya diaplikasikan pada permukaan dasar dengan kuas. Peralatan lain, seperti pisau palet, spons, kuas udara, jari seniman atau bahkan teknik menetes yang memanfaatkan gravitasi, juga dapat digunakan. Seseorang yang menghasilkan lukisan disebut Pelukis .
+Seni lukis adalah seni rupa, yang dicirikan oleh praktik pengaplikasian cat, pigmen, warna atau medium lain pada permukaan padat (disebut "matriks" atau "penyangga"). Medium ini umumnya diaplikasikan pada permukaan dasar dengan kuas. Peralatan lain, seperti pisau palet, spons, kuas udara, jari seniman atau bahkan teknik menetes yang memanfaatkan gravitasi, juga dapat digunakan. Seseorang yang menghasilkan lukisan disebut Pelukis.
 Melukis adalah kegiatan mengolah medium dua dimensi atau permukaan dari objek tiga dimensi untuk mendapat kesan tertentu. Medium lukisan bisa berbentuk apa saja, seperti kanvas, kertas, papan, dan bahkan film di dalam fotografi bisa dianggap sebagai media lukisan. Alat yang digunakan juga bisa bermacam-macam, dengan syarat bisa memberikan imaji tertentu kepada media yang digunakan.
 Lukisan adalah karya seni lukis yang proses pembuatannya dilakukan dengan memulaskan cat dengan alat kuas lukis, pisau palet atau peralatan lain, yaitu memulaskan berbagai warna dan nuansa gradasi warna, dengan kedalaman warna tertentu juga komposisi warna tertentu dari bahan warna pigmen warna dalam pelarut (atau medium) dan gen pengikat (lem) untuk pengencer air, gen pengikat berupa minyak linen untuk cat minyak dengan pengencer terpenthin, pada permukaan (penyangga) seperti kertas, kanvas, atau dinding. Ini dilakukan oleh seorang pelukis; dengan kedalaman warna dan cita rasa pelukis, definisi ini digunakan terutama jika ia merupakan pencipta suatu karya lukisan.
 ## Sejarah

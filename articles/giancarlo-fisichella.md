@@ -1,12 +1,12 @@
 ---
 title: Giancarlo Fisichella
 category: Pembalap Formula Satu Italia
-summary: Giancarlo Fisichella (akrab disapa Fisi atau Fisico , ) adalah seorang pembalap Formula 1 asal Italia. Ia saat ini membalap sebagai pembalap tes dan cadangan resmi bagi tim Scuderia Ferrari.
-tags: pembalap formula satu italia, tokoh dari roma, pembalap f1 tim ferrari, giancarlo, fisichella
+summary: Giancarlo Fisichella (akrab disapa Fisi atau Fisico) adalah seorang pembalap Formula 1 asal Italia. Ia saat ini membalap sebagai pembalap tes dan cadangan resmi bagi tim Scuderia Ferrari.
+tags: tokoh dari roma, pembalap f1 tim ferrari, giancarlo, fisichella
 ---
 
-Giancarlo Fisichella (akrab disapa Fisi atau Fisico , ) adalah seorang pembalap Formula 1 asal Italia. Ia saat ini membalap sebagai pembalap tes dan cadangan resmi bagi tim Scuderia Ferrari. Sebelum di Ferrari, Fisico telah kenyang membalap bersama tim Minardi, Jordan, Benetton/Renault, Sauber, dan Force India. Di luar F1, Fisico juga memiliki sebuah tim balap GP2 bernama FMS International. Ia juga sempat menjadi sponsor bagi tim Superleague Formula AS Roma.
-Sampai akhir kariernya di F1, Fisichella telah memenangi balapan sebanyak tiga kali. Kemenangan perdananya (GP Brazil 2003 ) terbilang sangat spesial dan unik, karena ia disahkan sebagai pemenang bukan di atas trek, melainkan lewat sidang pengadilan banding FIA di Paris lima hari seusai lomba. Fisico lantas mendapatkan piala kemenangannya setelah menunggu selama dua minggu di GP San Marino.
+Giancarlo Fisichella (akrab disapa Fisi atau Fisico) adalah seorang pembalap Formula 1 asal Italia. Ia saat ini membalap sebagai pembalap tes dan cadangan resmi bagi tim Scuderia Ferrari. Sebelum di Ferrari, Fisico telah kenyang membalap bersama tim Minardi, Jordan, Benetton/Renault, Sauber, dan Force India. Di luar F1, Fisico juga memiliki sebuah tim balap GP2 bernama FMS International. Ia juga sempat menjadi sponsor bagi tim Superleague Formula AS Roma.
+Sampai akhir kariernya di F1, Fisichella telah memenangi balapan sebanyak tiga kali. Kemenangan perdananya (GP Brazil 2003) terbilang sangat spesial dan unik, karena ia disahkan sebagai pemenang bukan di atas trek, melainkan lewat sidang pengadilan banding FIA di Paris lima hari seusai lomba. Fisico lantas mendapatkan piala kemenangannya setelah menunggu selama dua minggu di GP San Marino.
 ## Profil
 Lahir di Roma, Italia tanggal 14 Januari 1973, Fisichella kecil sempat memimpikan bermain sebagai pemain sepak bola di klub ibu kota, AS Roma. Karena postur tubuhnya yang terlalu kecil, Fisi lantas berubah pikiran, dan ia kemudian beralih ke ajang kebut-kebutan.
 Berbeda dengan pembalap-pembalap lainnya, Fisico sampai saat ini masih tinggal di negara kelahirannya Italia. Selain di Italia, Fisi juga memiliki sebuah apartemen di Monte Carlo dan London. Fisi sendiri memiliki hobi unik, di mana ia merupakan seorang koki masakan Italia handal. Ia jago memasak pizza tradisional Italia, dan juga risotto. Ia juga memiliki sebuah kebun anggur yang bertempat di daerah Milan. Saat ini Fisi dan istrinya, Luna (seorang mantan model) telah memiliki tiga anak. Satu laki-laki yang diberi nama Christopher, dan dua anak perempuan yang diberi nama Carlotta dan Carolina.

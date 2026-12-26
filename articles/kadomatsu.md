@@ -2,7 +2,7 @@
 title: Kadomatsu
 category: Budaya Jepang
 summary: adalah hiasan tahun baru di Jepang berupa ranting daun pinus dan potongan bambu yang dipasang di muka pintu masuk rumah atau gedung.
-tags: budaya jepang, tahun baru jepang, kadomatsu
+tags: tahun baru jepang, kadomatsu
 ---
 
 adalah hiasan tahun baru di Jepang berupa ranting daun pinus dan potongan bambu yang dipasang di muka pintu masuk rumah atau gedung. Kadomatsu dipajang secara berpasangan, kadomatsu laki-laki di sebelah kiri dan kadomatsu perempuan di sebelah kanan.
@@ -16,7 +16,7 @@ Kadomatsu pertama dengan bambu yang ujungnya dipotong diagonal dibuat oleh Tokug
 Di zaman sekarang, kadomatsu bisa dibeli di toko bunga, toko tanaman, dan toko perkakas rumah tangga, harga kadomatsu sering sudah termasuk pengantaran, pemasangan, dan penjemputan. Kadomatsu yang selesai dipajang biasanya dibuang, sehingga dikritik sebagai sebab perusakan alam dan sumber sampah. Poster bergambar kadomatsu belakangan ini sering digunakan sebagai pengganti kadomatsu.
 ## Persiapan
 Upacara untuk mengambil dahan pohon pinus dari gunung diselenggarakan sekitar tanggal 10 Desember. Upacara ini dipercaya untuk menyambut dewa tahun yang tinggal di gunung untuk pulang ke rumah masing-masing.
-Di zaman dulu, kadomatsu sudah dipajang sejak bulan 12 tanggal 20. Di zaman sekarang, kadomatsu baru dipasang sesudah hari Hari Natal. Menurut kepercayaan, kadomatsu harus dipasang pada hari baik dan tidak boleh dipasang pada hari sial. Tanggal 29 bila dibaca dalam bahasa Jepang berbunyi nijūku yang berarti , sehingga hiasan kadomatsu tidak boleh dipasang tanggal 29 Desember. Kadomatsu juga tidak dipasang sehari sebelum tahun baru pada tanggal 31 Desember, dewa tahun dipercaya bakal marah karena hiasan tahun baru diperlakukan seperti hiasan upacara pemakaman yang cuma dipajang semalam. Kadomatsu biasanya mulai dipajang sekitar tanggal 27, 28, atau 30 Desember.
+Di zaman dulu, kadomatsu sudah dipajang sejak bulan 12 tanggal 20. Di zaman sekarang, kadomatsu baru dipasang sesudah hari Hari Natal. Menurut kepercayaan, kadomatsu harus dipasang pada hari baik dan tidak boleh dipasang pada hari sial. Tanggal 29 bila dibaca dalam bahasa Jepang berbunyi nijūku yang berarti, sehingga hiasan kadomatsu tidak boleh dipasang tanggal 29 Desember. Kadomatsu juga tidak dipasang sehari sebelum tahun baru pada tanggal 31 Desember, dewa tahun dipercaya bakal marah karena hiasan tahun baru diperlakukan seperti hiasan upacara pemakaman yang cuma dipajang semalam. Kadomatsu biasanya mulai dipajang sekitar tanggal 27, 28, atau 30 Desember.
 Masa matsu no uchi adalah sebutan untuk masa hiasan kadomatsu masih boleh dipasang dan lamanya berbeda-beda menurut daerahnya di Jepang. Di sebagian daerah, masa matsu no uchi berakhir tanggal 7 Januari dan kadomatsu sudah harus dibersihkan tanggal 6 Januari sore hari. Di daerah Kansai, kadomatsu boleh dipasang hingga "tahun baru kecil" tanggal 15 Januari.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kadomatsu

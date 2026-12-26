@@ -2,7 +2,7 @@
 title: Micheline Calmy-Rey
 category: Anggota Dewan Federal Swiss
 summary: Micheline Anne-Marie Calmy-Rey (lahir 8 Juli 1945 di Sion, Valais) adalah Presiden Konfederasi.
-tags: anggota dewan federal swiss, kelahiran 1945, perempuan mantan menteri luar negeri, micheline, calmy
+tags: kelahiran 1945, perempuan mantan menteri luar negeri, micheline, calmy
 ---
 
 Micheline Anne-Marie Calmy-Rey (lahir 8 Juli 1945 di Sion, Valais) adalah Presiden Konfederasi. Selama periode 1 Januari 2003-31 Desember, dia menjabat kepala Departemen Urusan Luar Negeri Federal - yaitu, menteri luar negeri Swiss ketika menggantikan Joseph Deiss dan digantikan oleh Didier Burkhalter. Dia telah menjadi anggota Dewan Federal Swiss sejak 2003 dan menjabat Presiden Konfederasi pada 2007 serta kemudian 2011. Selama periode

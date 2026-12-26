@@ -1,11 +1,11 @@
 ---
 title: Sensus Penduduk Indonesia 2010
 category: Demografi Indonesia
-summary: Sensus Penduduk Indonesia 2010 (disingkat SP2010 Ada beberapa daerah yang sudah menyelesaikan sensus sebelum tanggal 31 Mei, ada juga yang selesai sebelum 15 Juni.
-tags: demografi indonesia, indonesia dalam tahun 2010, sensus di indonesia, sensus, penduduk
+summary: Sensus Penduduk Indonesia 2010 disingkat SP2010 Ada beberapa daerah yang sudah menyelesaikan sensus sebelum tanggal 31 Mei, ada juga yang selesai sebelum 15 Juni.
+tags: indonesia dalam tahun 2010, sensus di indonesia, sensus, penduduk
 ---
 
-Sensus Penduduk Indonesia 2010 (disingkat SP2010 Ada beberapa daerah yang sudah menyelesaikan sensus sebelum tanggal 31 Mei, ada juga yang selesai sebelum 15 Juni. Sumber lainnya menyatakan bahwa sensus penduduk secara resmi berakhir pada 30 Juni 2010. Sensus ini merupakan sensus penduduk Indonesia ke-6 setelah Indonesia merdeka. SP2010 menggunakan teknologi Intelligent Character Recognition / Optical Mark Reader (ICR/OMR). Dalam sensus ini, diajukan 43 pertanyaan mengenai kondisi dan fasilitas perumahan dan bangunan tempat tinggal, karakteristik rumah tangga dan keterangan individu anggota rumah tangga.
+Sensus Penduduk Indonesia 2010 disingkat SP2010 Ada beberapa daerah yang sudah menyelesaikan sensus sebelum tanggal 31 Mei, ada juga yang selesai sebelum 15 Juni. Sumber lainnya menyatakan bahwa sensus penduduk secara resmi berakhir pada 30 Juni 2010. Sensus ini merupakan sensus penduduk Indonesia ke-6 setelah Indonesia merdeka. SP2010 menggunakan teknologi Intelligent Character Recognition / Optical Mark Reader (ICR/OMR). Dalam sensus ini, diajukan 43 pertanyaan mengenai kondisi dan fasilitas perumahan dan bangunan tempat tinggal, karakteristik rumah tangga dan keterangan individu anggota rumah tangga.
 Biaya sensus ini Rp 3,3 triliun. BPS mengerahkan 700.000 tenaga pencacah. Hasil pengolahan Angka Sementara diumumkan oleh Presiden Susilo Bambang Yudhoyono pada pidato kenegaraan Presiden Republik Indonesia tanggal 16 Agustus 2010 di sidang paripurna DPR.
 ## Hasil Sensus
 ## Total Populasi

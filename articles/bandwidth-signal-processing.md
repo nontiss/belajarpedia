@@ -2,7 +2,7 @@
 title: Bandwidth (signal processing)
 category: Signal processing
 summary: Bandwidth is the difference between the upper and lower frequencies in a continuous band of frequencies. It is typically measured in unit of hertz (symbol Hz).
-tags: signal processing, telecommunication theory, filter frequency response, bandwidth, signal
+tags: telecommunication theory, filter frequency response, bandwidth, signal
 ---
 
 Bandwidth is the difference between the upper and lower frequencies in a continuous band of frequencies. It is typically measured in unit of hertz (symbol Hz).
@@ -16,36 +16,36 @@ In the context of, for example, the sampling theorem and Nyquist sampling rate, 
 The of a simple radar pulse is defined as the inverse of its duration. For example, a one-microsecond pulse has a Rayleigh bandwidth of one megahertz.
 The is defined as the portion of a signal spectrum in the frequency domain which contains most of the energy of the signal.
 ## x dB bandwidth
-In some contexts, the signal bandwidth in hertz refers to the frequency range in which the signal's spectral density (in W/Hz or V 2 /Hz) is nonzero or above a small threshold value. The threshold value is often defined relative to the maximum value, and is most commonly the , that is, the point where the spectral density is half its maximum value (or the spectral amplitude, in or , is 70.7% of its maximum). This figure, with a lower threshold value, can be used in calculations of the lowest sampling rate that will satisfy the sampling theorem.
-The bandwidth is also used to denote system bandwidth , for example in filter or communication channel systems. To say that a system has a certain bandwidth means that the system can process signals with that range of frequencies, or that the system reduces the bandwidth of a white noise input to that bandwidth.
+In some contexts, the signal bandwidth in hertz refers to the frequency range in which the signal's spectral density (in W/Hz or V 2 /Hz) is nonzero or above a small threshold value. The threshold value is often defined relative to the maximum value, and is most commonly the, that is, the point where the spectral density is half its maximum value (or the spectral amplitude, in or, is 70.7% of its maximum). This figure, with a lower threshold value, can be used in calculations of the lowest sampling rate that will satisfy the sampling theorem.
+The bandwidth is also used to denote system bandwidth, for example in filter or communication channel systems. To say that a system has a certain bandwidth means that the system can process signals with that range of frequencies, or that the system reduces the bandwidth of a white noise input to that bandwidth.
 The 3 dB bandwidth of an electronic filter or communication channel is the part of the system's frequency response that lies within 3 dB of the response at its peak, which, in the passband filter case, is typically at or near its center frequency, and in the low-pass filter is at or near its cutoff frequency. If the maximum gain is 0 dB, the 3 dB bandwidth is the frequency range where attenuation is less than 3 dB. 3 dB attenuation is also where power is half its maximum. This same half-power gain convention is also used in spectral width, and more generally for the extent of functions as full width at half maximum (FWHM).
 In electronic filter design, a filter specification may require that within the filter passband, the gain is nominally 0 dB with a small variation, for example within the ±1 dB interval. In the stopband(s), the required attenuation in decibels is above a certain level, for example >100 dB. In a transition band, the gain is not specified. In this case, the filter bandwidth corresponds to the passband width, which in this example is the 1 dB-bandwidth. If the filter shows amplitude ripple within the passband, the x dB point refers to the point where the gain is x dB below the nominal passband gain rather than x dB below the maximum gain.
 In signal processing and control theory, the bandwidth is the frequency at which the closed-loop system gain drops 3 dB below peak.
 In communication systems, in calculations of the Shannon–Hartley channel capacity, bandwidth refers to the 3 dB-bandwidth. In calculations of the maximum symbol rate, the Nyquist sampling rate, and maximum bit rate according to the Hartley's law, the bandwidth refers to the frequency range within which the gain is non-zero.
-The fact that in equivalent baseband models of communication systems, the signal spectrum consists of both negative and positive frequencies, can lead to confusion about bandwidth since they are sometimes referred to only by the positive half, and one will occasionally see expressions such as , where is the total bandwidth (i.e. the maximum passband bandwidth of the carrier-modulated RF signal and the minimum passband bandwidth of the physical passband channel), and is the positive bandwidth (the baseband bandwidth of the equivalent channel model). For instance, the baseband model of the signal would require a low-pass filter with cutoff frequency of at least to stay intact, and the physical passband channel would require a passband filter of at least to stay intact.
+The fact that in equivalent baseband models of communication systems, the signal spectrum consists of both negative and positive frequencies, can lead to confusion about bandwidth since they are sometimes referred to only by the positive half, and one will occasionally see expressions such as, where is the total bandwidth (i.e. the maximum passband bandwidth of the carrier-modulated RF signal and the minimum passband bandwidth of the physical passband channel), and is the positive bandwidth (the baseband bandwidth of the equivalent channel model). For instance, the baseband model of the signal would require a low-pass filter with cutoff frequency of at least to stay intact, and the physical passband channel would require a passband filter of at least to stay intact.
 ## Relative bandwidth
 The absolute bandwidth is not always the most appropriate or useful measure of bandwidth. For instance, in the field of antennas the difficulty of constructing an antenna to meet a specified absolute bandwidth is easier at a higher frequency than at a lower frequency. For this reason, bandwidth is often quoted relative to the frequency of operation, which gives a better indication of the structure and sophistication needed for the circuit or device under consideration.
-There are two different measures of relative bandwidth in common use: fractional bandwidth ( ) and ratio bandwidth ( ). In the following, the absolute bandwidth is defined as follows,
+There are two different measures of relative bandwidth in common use: fractional bandwidth and ratio bandwidth. In the following, the absolute bandwidth is defined as follows,
 where and are the upper and lower frequency limits, respectively, of the band in question.
 ## Fractional bandwidth
-Fractional bandwidth is defined as the absolute bandwidth divided by the center frequency ( ),
+Fractional bandwidth is defined as the absolute bandwidth divided by the center frequency,
 The center frequency is usually defined as the arithmetic mean of the upper and lower frequencies so that,
 and
 However, the center frequency is sometimes defined as the geometric mean of the upper and lower frequencies,
 and
 While the geometric mean is more rarely used than the arithmetic mean (and the latter can be assumed if not stated explicitly) the former is considered more mathematically rigorous. It more properly reflects the logarithmic relationship of fractional bandwidth with increasing frequency. For narrowband applications, there is only marginal difference between the two definitions. The geometric mean version is inconsequentially larger. For wideband applications, they diverge substantially, with the arithmetic mean version approaching 2 in the limit and the geometric mean version approaching infinity.
-Fractional bandwidth is sometimes expressed as a percentage of the center frequency ( percent bandwidth , ),
+Fractional bandwidth is sometimes expressed as a percentage of the center frequency (percent bandwidth),
 ## Ratio bandwidth
 Ratio bandwidth is defined as the ratio of the upper and lower limits of the band,
-Ratio bandwidth may be notated as . The relationship between ratio bandwidth and fractional bandwidth is given by,
+Ratio bandwidth may be notated as. The relationship between ratio bandwidth and fractional bandwidth is given by,
 and
 Percent bandwidth is a less meaningful measure in wideband applications. A percent bandwidth of 100% corresponds to a ratio bandwidth of 3:1. All higher ratios up to infinity are compressed into the range 100–200%.
 Ratio bandwidth is often expressed in octaves (i.e., as a frequency level) for wideband applications. An octave is a frequency ratio of 2:1 leading to this expression for the number of octaves,
 ## Noise equivalent bandwidth
-The noise equivalent bandwidth (or equivalent noise bandwidth (enbw) ) of a system of frequency response is the bandwidth of an ideal filter with rectangular frequency response centered on the system's central frequency that produces the same average power outgoing when both systems are excited with a white noise source.
-The value of the noise equivalent bandwidth depends on the ideal filter reference gain used. Typically, this gain equals at its center frequency, but it can also equal the peak value of .
-The noise equivalent bandwidth can be calculated in the frequency domain using or in the time domain by exploiting the Parseval's theorem with the system impulse response . If is a lowpass system with zero central frequency and the filter reference gain is referred to this frequency, then:
-The same expression can be applied to bandpass systems by substituting the equivalent baseband frequency response for .
+The noise equivalent bandwidth (or equivalent noise bandwidth (enbw)) of a system of frequency response is the bandwidth of an ideal filter with rectangular frequency response centered on the system's central frequency that produces the same average power outgoing when both systems are excited with a white noise source.
+The value of the noise equivalent bandwidth depends on the ideal filter reference gain used. Typically, this gain equals at its center frequency, but it can also equal the peak value of.
+The noise equivalent bandwidth can be calculated in the frequency domain using or in the time domain by exploiting the Parseval's theorem with the system impulse response. If is a lowpass system with zero central frequency and the filter reference gain is referred to this frequency, then:
+The same expression can be applied to bandpass systems by substituting the equivalent baseband frequency response for.
 The noise equivalent bandwidth is widely used to simplify the analysis of telecommunication systems in the presence of noise.
 ## Photonics
 In photonics, the term bandwidth carries a variety of meanings:

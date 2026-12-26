@@ -1,11 +1,11 @@
 ---
 title: Gertrude Ederle
 category: Perenang Amerika Serikat
-summary: Gertrude Caroline Ederle ( ) adalah perenang putri berkebangsaan Amerika Serikat yang pertama kali berenang menyeberangi Selat Inggris.
-tags: perenang amerika serikat, gertrude, ederle
+summary: Gertrude Caroline Ederle adalah perenang putri berkebangsaan Amerika Serikat yang pertama kali berenang menyeberangi Selat Inggris.
+tags: gertrude, ederle
 ---
 
-Gertrude Caroline Ederle ( ) adalah perenang putri berkebangsaan Amerika Serikat yang pertama kali berenang menyeberangi Selat Inggris.
+Gertrude Caroline Ederle adalah perenang putri berkebangsaan Amerika Serikat yang pertama kali berenang menyeberangi Selat Inggris.
 ## Biografi
 ## Masa kecil hingga menjadi perenang
 Gertrude adalah putri seorang imigran Jerman yang mengelola toko daging di Amsterdam Avenue, Manhattan. Trudy adalah nama panggilannya semasa kecil. Sang ayah hanya memberi izin bagi Trudy untuk memotong pendek rambutnya bila ia menyatakan minatnya jadi perenang.

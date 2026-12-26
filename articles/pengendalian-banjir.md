@@ -2,7 +2,7 @@
 title: Pengendalian banjir
 category: Pengendalian banjir
 summary: Pengendalian banjir mengacu pada semua metode yang digunakan untuk mengurangi atau mencegah efek merugikan dari air banjir.
-tags: pengendalian banjir, pengendalian bencana alam, pengendalian, banjir
+tags: pengendalian bencana alam, pengendalian, banjir
 ---
 
 Pengendalian banjir mengacu pada semua metode yang digunakan untuk mengurangi atau mencegah efek merugikan dari air banjir.

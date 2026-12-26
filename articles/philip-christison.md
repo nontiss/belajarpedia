@@ -1,11 +1,11 @@
 ---
 title: Philip Christison
 category: Tokoh Perang Dunia II
-summary: Jenderal Sir Alexander Frank Philip Christison, 4th Baronet , GBE, CB, DSO, MC* ( ) adalah seorang perwira Angkatan Darat Britania Raya yang bertugas dengan gemilang selama Perang Dunia.
-tags: tokoh perang dunia ii, tokoh skotlandia, tokoh militer britania raya, philip, christison
+summary: Jenderal Sir Alexander Frank Philip Christison, 4th Baronet, GBE, CB, DSO, MC* adalah seorang perwira Angkatan Darat Britania Raya yang bertugas dengan gemilang selama Perang Dunia.
+tags: tokoh skotlandia, tokoh militer britania raya, philip, christison
 ---
 
-Jenderal Sir Alexander Frank Philip Christison, 4th Baronet , GBE, CB, DSO, MC* ( ) adalah seorang perwira Angkatan Darat Britania Raya yang bertugas dengan gemilang selama Perang Dunia. Setelah bertugas sebagai perwira junior di Front Barat pada Perang Dunia I, ia kemudian menonjol selama Perang Dunia II, di mana ia memimpin Korps India XV, bagian dari Angkatan Darat Keempat Belas Sir William Slim, selama kampanye Burma. Ia kemudian melanjutkan karier pascaperang yang sukses dan hidup hingga usia 100 tahun.
+Jenderal Sir Alexander Frank Philip Christison, 4th Baronet, GBE, CB, DSO, MC* adalah seorang perwira Angkatan Darat Britania Raya yang bertugas dengan gemilang selama Perang Dunia. Setelah bertugas sebagai perwira junior di Front Barat pada Perang Dunia I, ia kemudian menonjol selama Perang Dunia II, di mana ia memimpin Korps India XV, bagian dari Angkatan Darat Keempat Belas Sir William Slim, selama kampanye Burma. Ia kemudian melanjutkan karier pascaperang yang sukses dan hidup hingga usia 100 tahun.
 ## Kehidupan awal
 Christison adalah anak tertua dari 5 bersaudara. Ayahnya adalah Sir Alexander Christison, 3rd Baronet dan ibunya bernama Florence. Philip dididik di Akademi Edinburgh dan University College, Oxford.
 Christison bertugas di Queen's Own Cameron Highlanders pada tahun 1914 dan selama Perang Dunia I ia terlibat dalam Pertempuran Loos, Somme, dan Arras. Atas jasanya di Loos, ia dianugerahi Military Cross.

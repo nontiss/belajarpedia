@@ -20,9 +20,9 @@ dimana:
 ## Kecepatan
 Mengukur kecepatan lalu lintas tidak semudah yang dibayangkan, kita dapat mengukur kecepatan suatu kendaraan berdasarkan waktu atau berdasarkan ruang, yang hasilnya dapat berbeda sedikit satu dengan lainnya
 ## Kecepatan rata-rata waktu/Time mean speed
-Kecepatan rata-rata waktu ( ) = Rata-rata aritmatika kecepatan kendaraan yang lewat suatu titik:
+Kecepatan rata-rata waktu = Rata-rata aritmatika kecepatan kendaraan yang lewat suatu titik:
 ## Kecepatan rata-rata ruang/Space mean speed
-Kecepatan rata-rata ruang ( ) Didefinisikan sebagai rata-rata harmonik kecepatan melewati suatu titik selama periode waktu. Hal ini juga sama dengan kecepatan rata-rata pada suatu panjang jalan tertentu.
+Kecepatan rata-rata ruang Didefinisikan sebagai rata-rata harmonik kecepatan melewati suatu titik selama periode waktu. Hal ini juga sama dengan kecepatan rata-rata pada suatu panjang jalan tertentu.
 ## Kaitan antara kecepatan rata-rata waktu dengan kecepatan rata-rata ruang
 Perhatikan bahwa kecepatan rata-rata waktu adalah kecepatan rata-rata melewati suatu titik yang berbeda dari kecepatan rata-rata ruang berarti kecepatan yang kecepatan rata-rata sepanjang panjang a.
 Dua kecepatan yang terkait sebagai
@@ -33,12 +33,12 @@ dimana:
 - = arus bebas (Kecepatan pada saat tidak macet)
 ## Headway
 ## Jarak antara
-Jarak antara ( ) = Adalah perbedaan jarak antara bagian depan kendaraan dengan bagian depan kendaraan berikutnya, yang dinyatakan dalam m.
-Jarak antara rata-rata ( )= Jarak antara rata-rata * Waktu antara rata-rata
+Jarak antara = Adalah perbedaan jarak antara bagian depan kendaraan dengan bagian depan kendaraan berikutnya, yang dinyatakan dalam m.
+Jarak antara rata-rata = Jarak antara rata-rata * Waktu antara rata-rata
 Keterkaitan antara kepadatan dengan jarak antara adalah sebagai berikut:
 ## Waktu antara
-Waktu antara ( ) = merupakan perbedaan waktu antara bagian depan dari sebuah kendaraan melewati suatu titik tertentu dengan kedatangan bagian depan kendaraan berikutnya dinyatakan dalam detik.
-Waktu antara rata-rata ( ) = Rata waktu tempuh untuk satuan waktu tertentu dikali Jarak antara rata-rata.
+Waktu antara = merupakan perbedaan waktu antara bagian depan dari sebuah kendaraan melewati suatu titik tertentu dengan kedatangan bagian depan kendaraan berikutnya dinyatakan dalam detik.
+Waktu antara rata-rata = Rata waktu tempuh untuk satuan waktu tertentu dikali Jarak antara rata-rata.
 Dimana:
 - = Waktu antara kendaraan n dan m
 - = Jarak antara kendaraan n dan m

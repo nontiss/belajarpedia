@@ -1,11 +1,11 @@
 ---
 title: Tahun kabisat
 category: Kalender
-summary: Tahun kabisat ( ) merupakan tahun yang mengalami penambahan satu hari dengan tujuan untuk menyesuaikan penanggalan dengan tahun astronomi.
-tags: kalender, satuan waktu, tahun, kabisat
+summary: Tahun kabisat merupakan tahun yang mengalami penambahan satu hari dengan tujuan untuk menyesuaikan penanggalan dengan tahun astronomi.
+tags: satuan waktu, tahun, kabisat
 ---
 
-Tahun kabisat ( ) merupakan tahun yang mengalami penambahan satu hari dengan tujuan untuk menyesuaikan penanggalan dengan tahun astronomi.
+Tahun kabisat merupakan tahun yang mengalami penambahan satu hari dengan tujuan untuk menyesuaikan penanggalan dengan tahun astronomi.
 Dalam satu tahun tidak secara persis terdiri dari 365 hari, tetapi 365 hari 5 jam 48 menit 45,1814 detik. Jika hal ini tidak dihiraukan, maka setiap empat tahun akan kekurangan hampir 1 hari (tepatnya 23 jam 15 menit 0,7256 detik).
 Maka untuk mengkompensasi hal ini, setiap 4 tahun sekali (tahun yang bisa dibagi 4), diberi 1 hari ekstra: 29 Februari. Namun, karena 5 jam 48 menit 45,1814 detik kurang dari 6 jam, maka tahun-tahun yang bisa dibagi 100 (seperti tahun 1900), bukan tahun kabisat, kecuali bisa dibagi dengan 400 (seperti tahun 2000).
 ## Algoritma
@@ -15,11 +15,11 @@ Terdapat algoritma mudah untuk menentukan apakah suatu tahun termasuk tahun kabi
 - Jika angka tahun itu tidak habis dibagi 400, tidak habis dibagi 100 akan tetapi habis dibagi 4, maka tahun itu merupakan tahun kabisat.
 - Jika angka tahun tidak habis dibagi 400, tidak habis dibagi 100, dan tidak habis dibagi 4, maka tahun tersebut bukan merupakan tahun kabisat.
 Tahun Kabisat menurut definisi ini ada sejak diluncurkannya kalender Gregorian (1582).
-Pseudocode untuk menentukan suatu tahun merupakan tahun kabisat atau bukan :
+Pseudocode untuk menentukan suatu tahun merupakan tahun kabisat atau bukan:
 atau
 ## Kalender Tionghoa serta Kalender Yahudi
 Kalender Tionghoa dan Yahudi menggunakan 19 tahun untuk 7 bulan dalam 19 matahari.
-Dalam tahun kabisat kalender Tionghoa menambah 1 bulan (30 hari) yang disebut Lun ( ) , sedangkan Yahudi 1 bulan (30 hari) pada tahun Adar.
+Dalam tahun kabisat kalender Tionghoa menambah 1 bulan (30 hari) yang disebut Lun, sedangkan Yahudi 1 bulan (30 hari) pada tahun Adar.
 Tahun kabisat dalam perhitungan shio adalah Shio Tikus, Shio Naga, dan Shio Monyet.
 ## Kalender Hijriyah
 Kalender Hijriyah menggunakan dasar revolusi bulan terhadap matahari. Bulan berevolusi selama 29,5 hari sama dengan lama bulan berotasi.

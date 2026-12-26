@@ -1,11 +1,11 @@
 ---
 title: Ryamizard Ryacudu
 category: Tokoh TNI
-summary: Ryamizard Ryacudu ( ; ) adalah seorang politikus Indonesia yang pernah menjabat sebagai Menteri Pertahanan Republik Indonesia pada Kabinet Kerja yang dipimpin Joko Widodo pada 27 Oktober 2014 hingga 20 Oktober 2019.
-tags: tokoh tni, tokoh militer indonesia, tokoh tentara nasional indonesia angkatan darat, ryamizard, ryacudu
+summary: Ryamizard Ryacudu adalah seorang politikus Indonesia yang pernah menjabat sebagai Menteri Pertahanan Republik Indonesia pada Kabinet Kerja yang dipimpin Joko Widodo pada 27 Oktober 2014 hingga 20 Oktober 2019.
+tags: tokoh militer indonesia, tokoh tentara nasional indonesia angkatan darat, ryamizard, ryacudu
 ---
 
-Ryamizard Ryacudu ( ; ) adalah seorang politikus Indonesia yang pernah menjabat sebagai Menteri Pertahanan Republik Indonesia pada Kabinet Kerja yang dipimpin Joko Widodo pada 27 Oktober 2014 hingga 20 Oktober 2019. Ia juga pernah menjabat sebagai Kepala Staf TNI Angkatan Darat dari tahun 2002 hingga 2005.
+Ryamizard Ryacudu adalah seorang politikus Indonesia yang pernah menjabat sebagai Menteri Pertahanan Republik Indonesia pada Kabinet Kerja yang dipimpin Joko Widodo pada 27 Oktober 2014 hingga 20 Oktober 2019. Ia juga pernah menjabat sebagai Kepala Staf TNI Angkatan Darat dari tahun 2002 hingga 2005.
 ## Kehidupan pribadi
 Ryamizard adalah putra dari Musannif Ryacudu, seorang perwira TNI AD yang dekat dengan Soekarno. Dia menikah dengan Nora Tristyana, putri dari Try Sutrisno dan juga merupakan abang dari Syamsurya Ryacudu.
 ## Pendidikan

@@ -2,13 +2,13 @@
 title: Amilum
 category: Amilum
 summary: Pati atau amilum (CAS# 9005-25-8) adalah karbohidrat kompleks yang tidak larut dalam air, berwujud bubuk putih, tawar dan tidak berbau.
-tags: halaman yang menggunakan chembox dengan parameter tidak dikenali, amilum
+tags: halaman yang menggunakan chembox dengan parameter tidak dikenali
 ---
 
 Pati atau amilum (CAS# 9005-25-8) adalah karbohidrat kompleks yang tidak larut dalam air, berwujud bubuk putih, tawar dan tidak berbau. Pati merupakan bahan utama yang dihasilkan oleh tumbuhan untuk menyimpan kelebihan glukosa (sebagai produk fotosintesis) dalam jangka panjang. Hewan dan manusia juga menjadikan pati sebagai sumber energi yang penting.
-Pati tersusun dari dua macam karbohidrat, amilosa dan amilopektin, dalam komposisi yang berbeda-beda. Amilosa memberikan sifat keras ( pera ) sedangkan amilopektin menyebabkan sifat lengket. Amilosa memberikan warna ungu pekat pada tes iodin sedangkan amilopektin tidak bereaksi.
+Pati tersusun dari dua macam karbohidrat, amilosa dan amilopektin, dalam komposisi yang berbeda-beda. Amilosa memberikan sifat keras (pera) sedangkan amilopektin menyebabkan sifat lengket. Amilosa memberikan warna ungu pekat pada tes iodin sedangkan amilopektin tidak bereaksi.
 ## Terminologi
-Dalam bahasa sehari-hari (bahkan kadang-kadang di khazanah ilmiah), istilah "pati" kerap dicampuradukkan dengan "tepung" serta "kanji". "Pati" (bahasa Inggris starch ) adalah penyusun (utama) tepung. Tepung bisa jadi tidak murni hanya mengandung pati, karena ter-/dicampur dengan protein, pengawet, dan sebagainya.
+Dalam bahasa sehari-hari (bahkan kadang-kadang di khazanah ilmiah), istilah "pati" kerap dicampuradukkan dengan "tepung" serta "kanji". "Pati" (bahasa Inggris starch) adalah penyusun (utama) tepung. Tepung bisa jadi tidak murni hanya mengandung pati, karena ter-/dicampur dengan protein, pengawet, dan sebagainya.
 Tepung beras mengandung pati beras, protein, vitamin, dan lain-lain bahan yang terkandung pada butir beras. Orang bisa juga mendapatkan tepung yang merupakan campuran dua atau lebih pati. Kata 'tepung lebih berkaitan dengan komoditas ekonomis. Kerancuan penyebutan pati dengan kanji tampaknya terjadi karena penerjemahan.
 Kata 'to starch' dari bahasa Inggris memang berarti 'menganji' ('memberi kanji') dalam bahasa Melayu/Indonesia, karena yang digunakan memang tepung kanji.
 ## Kegunaan

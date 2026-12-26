@@ -1,11 +1,11 @@
 ---
 title: Sumanto
 category: Tokoh Jawa
-summary: Sumanto ( ) adalah seorang pria Indonesia yang terkenal di kalangan masyarakat Indonesia karena tindakan kanibalisme yang dilakukannya, di mana ia mengkonsumsi tiga mayat dari lokasi yang berbeda, yaitu Lampung dan Purbalingga.
-tags: tokoh jawa, tokoh dari purbalingga, kanibal indonesia, sumanto
+summary: Sumanto adalah seorang pria Indonesia yang terkenal di kalangan masyarakat Indonesia karena tindakan kanibalisme yang dilakukannya, di mana ia mengkonsumsi tiga mayat dari lokasi yang berbeda, yaitu Lampung dan Purbalingga.
+tags: tokoh dari purbalingga, kanibal indonesia, sumanto
 ---
 
-Sumanto ( ) adalah seorang pria Indonesia yang terkenal di kalangan masyarakat Indonesia karena tindakan kanibalisme yang dilakukannya, di mana ia mengkonsumsi tiga mayat dari lokasi yang berbeda, yaitu Lampung dan Purbalingga. Setelah penyelidikan polisi terhadap hilangnya mayat seorang wanita berusia 81 tahun hanya beberapa jam setelah penguburannya, kanibalisme yang dilakukannya terungkap dan Sumanto ditangkap pada tanggal 13 Januari 2003, didakwa melakukan pencurian dengan pemberatan berdasarkan Pasal 363 KUHP dan dijatuhi hukuman lima tahun penjara pada tanggal 27 Juni 2003. Ia terakhir kali terlihat menerima suntikan vaksinasi pada tahun 2021 di sebuah klinik kesehatan.
+Sumanto adalah seorang pria Indonesia yang terkenal di kalangan masyarakat Indonesia karena tindakan kanibalisme yang dilakukannya, di mana ia mengkonsumsi tiga mayat dari lokasi yang berbeda, yaitu Lampung dan Purbalingga. Setelah penyelidikan polisi terhadap hilangnya mayat seorang wanita berusia 81 tahun hanya beberapa jam setelah penguburannya, kanibalisme yang dilakukannya terungkap dan Sumanto ditangkap pada tanggal 13 Januari 2003, didakwa melakukan pencurian dengan pemberatan berdasarkan Pasal 363 KUHP dan dijatuhi hukuman lima tahun penjara pada tanggal 27 Juni 2003. Ia terakhir kali terlihat menerima suntikan vaksinasi pada tahun 2021 di sebuah klinik kesehatan.
 ## Riwayat hidup
 ## Kehidupan awal
 Sumanto dilahirkan pada tanggal 3 Maret 1972. Ia merupakan anak sulung dari lima bersaudara—masing-masing bernama Mulyati, Karyono, Maryati, dan Mulyanto. Masa kecilnya termasuk berkecukupan karena warisan yang diperoleh ayahnya dari kakek dan neneknya. Sumanto menempuh pendidikan dasar di SD Negeri Pelumutan 1, dan ia dipanggil dengan nama Suman oleh teman-temannya. Sifatnya sebagai "anak badung" mulai terlihat pada periode ini, meski ia masih tetap mampu lulus sekolah dasar. Niatnya untuk masuk ke SMP Negeri 1 Kemangkon terhalang karena nilai ebtanas murni (NEM) yang diraihnya tidak mencukupi. Sumanto pada akhirnya mengulang kelas 6 di SD Negeri Pelumutan 2, dan ia lulus setahun berikutnya.

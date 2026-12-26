@@ -2,7 +2,7 @@
 title: Danau Tanganyika
 category: Danau di Burundi
 summary: Danau Tanganyika adalah danau yang luas di Afrika tengah (3° 20' to 8° 48' LS dan 29° 5' to 31° 15' BT). Danau ini diperkirakan merupakan danau kedua terdalam di dunia setelah Danau Baikal di Siberia, Rusia.
-tags: danau di burundi, danau di republik demokratik kongo, danau di tanzania, danau, tanganyika
+tags: danau di republik demokratik kongo, danau di tanzania, danau, tanganyika
 ---
 
 Danau Tanganyika adalah danau yang luas di Afrika tengah (3° 20' to 8° 48' LS dan 29° 5' to 31° 15' BT). Danau ini diperkirakan merupakan danau kedua terdalam di dunia setelah Danau Baikal di Siberia, Rusia. Beberapa pulau penting yang ada di Danau Tanganyika adalah Pulau Kumbula, Kibishie, Kavala, Milima, Mutondwe, dan Mamba-Kayenda.

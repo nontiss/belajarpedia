@@ -1,12 +1,12 @@
 ---
 title: Mahinda Rajapaksa
 category: Presiden Sri Lanka
-summary: Percy Mahendra 'Mahinda' Rajapaksa (juga dieja Rajapakse , ) adalah Presiden Republik Demokratik Sosialis Sri Lanka ke–6 yang menjabat dari 19 November 2005 hingga 9 Januari 2015.
-tags: presiden sri lanka, perdana menteri sri lanka, mahinda, rajapaksa
+summary: Percy Mahendra 'Mahinda' Rajapaksa (juga dieja Rajapakse) adalah Presiden Republik Demokratik Sosialis Sri Lanka ke–6 yang menjabat dari 19 November 2005 hingga 9 Januari 2015.
+tags: perdana menteri sri lanka, mahinda, rajapaksa
 ---
 
-Percy Mahendra 'Mahinda' Rajapaksa (juga dieja Rajapakse , ) adalah Presiden Republik Demokratik Sosialis Sri Lanka ke–6 yang menjabat dari 19 November 2005 hingga 9 Januari 2015. Rajapaksa memimpin negaranya sebagai Perdana Menteri pada 6 April 2004 hingga 19 November 2005. Ia menikah dengan Shiranthi Rajapaksa dan ayah dari tiga anak, yaitu Namal, Yoshitha, dan Rohitha.
-Rajapaksa bekerja di sebuah perpustakaan sebelum belajar hukum. Hal ini masih dilakukan meskipun terpilih sebagai anggota parlemen untuk Partai Kemerdekaan Sri Lanka (SLFP: Sri Lanka Freedom Party ) untuk wilayah pemilihan Beliatta di Distrik Hambantota. Ayahnya juga pernah mewakili daerah pemilihan yang sama pada periode 1947-1960. Pada tahun 1974, ia memperoleh gelar hukum dari Colombo Law College dan tampil sebagai pengacara hak asasi manusia.
+Percy Mahendra 'Mahinda' Rajapaksa (juga dieja Rajapakse) adalah Presiden Republik Demokratik Sosialis Sri Lanka ke–6 yang menjabat dari 19 November 2005 hingga 9 Januari 2015. Rajapaksa memimpin negaranya sebagai Perdana Menteri pada 6 April 2004 hingga 19 November 2005. Ia menikah dengan Shiranthi Rajapaksa dan ayah dari tiga anak, yaitu Namal, Yoshitha, dan Rohitha.
+Rajapaksa bekerja di sebuah perpustakaan sebelum belajar hukum. Hal ini masih dilakukan meskipun terpilih sebagai anggota parlemen untuk Partai Kemerdekaan Sri Lanka (SLFP: Sri Lanka Freedom Party) untuk wilayah pemilihan Beliatta di Distrik Hambantota. Ayahnya juga pernah mewakili daerah pemilihan yang sama pada periode 1947-1960. Pada tahun 1974, ia memperoleh gelar hukum dari Colombo Law College dan tampil sebagai pengacara hak asasi manusia.
 ## Latar Belakang
 Rajapaksa lahir dari sebuah keluarga suku Sinhala yang beragama Buddha di Weeraketiya, distrik pedalaman bagian selatan Hambantota. Ayahnya bernama Don Alwin Rajapakse adalah seorang politikus ternama dan ahli pidato kemerdekaan. Rajapaksa terdidik di Richmond College, Galle, Nalanda College dan Thurstan College di Colombo.
 ## Karier Politik

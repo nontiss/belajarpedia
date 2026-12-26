@@ -2,7 +2,7 @@
 title: Hipogeum Ħal-Saflieni
 category: Situs Prasejarah di Malta
 summary: Hipogeum di Paola, Malta, atau (Ipoġew dalam Bahasa Malta) secara harfiah berarti "bawah tanah" dalam bahasa Yunani, merupakan struktur bawah tanah yang memiliki penanggalan sejak masa Saflieni (3000-2500 SM) dalam prasejarah Malta.
-tags: situs prasejarah di malta, situs warisan dunia di malta, hipogeum, saflieni
+tags: situs warisan dunia di malta, hipogeum, saflieni
 ---
 
 Hipogeum di Paola, Malta, atau (Ipoġew dalam Bahasa Malta) secara harfiah berarti "bawah tanah" dalam bahasa Yunani, merupakan struktur bawah tanah yang memiliki penanggalan sejak masa Saflieni (3000-2500 SM) dalam prasejarah Malta. Pada awalnya lokasi ini merupakan sebuah makam yang kemudian berkembang menjadi nekropolis pada masa prasejarah. Pada lokasi ini ditemukan lebih dari 7000 individu. Hingga saat ini, Hypogeum ini merupakan satu-satunya letak kuil masa prasejarah yang terletak di bawah tanah di dunia. Hypogeum ini digambarkan dalam koin 2 sen yang dikeluarkan oleh pemerintah Malta pada tahun 1980 untuk memperingati masuknya struktur ini kedalam Daftar Warisan Dunia UNESCO. Situs ini tertutup untuk umum antara tahun 1992 hingga tahun 1996 karena adanya restorasi; sejak saat itu, situs ini hanya terbuka untuk 60 orang per hari.

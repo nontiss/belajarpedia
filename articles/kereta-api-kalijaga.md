@@ -2,7 +2,7 @@
 title: Kereta api Kalijaga
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Kalijaga adalah layanan kereta api lokal kelas ekonomi yang pernah dioperasikan oleh PT Kereta Api Indonesia (Persero) di Pulau Jawa dengan relasi Stasiun Solo Balapan–Stasiun Semarang Poncol pp melalui Stasiun Gundih.
-tags: kereta api penumpang bernama di indonesia, kereta api ekonomi, kereta, kalijaga
+tags: kereta api ekonomi, kereta, kalijaga
 ---
 
 Kereta api Kalijaga adalah layanan kereta api lokal kelas ekonomi yang pernah dioperasikan oleh PT Kereta Api Indonesia (Persero) di Pulau Jawa dengan relasi Stasiun Solo Balapan–Stasiun Semarang Poncol pp melalui Stasiun Gundih.
@@ -13,7 +13,7 @@ Dengan berlakunya grafik perjalanan kereta api (Gapeka) tahun 2019 yang efektif 
 Nama Kalijaga berasal dari sosok salah seorang Walisongo yang sangat terkenal, Sunan Kalijaga. Dalam konteks perkeretaapian, motto Kalijaga adalah "menjaga tradisi", yang berarti memberikan keberanian pada kereta api ini sekaligus menumbuhkan kebanggaan tersendiri bagi penumpangnya.
 ## Sejarah
 Kereta api Kalijaga merupakan penerus dari Kereta api Joglosemar yang menggunakan rangkaian kereta api Bengawan. Kereta api ini diluncurkan pada 15 Februari 2014 dengan tarif awal Rp25.000,00 oleh Wakil Menteri Perhubungan Bambang Susantono, Gubernur Jawa Tengah Ganjar Pranowo, dan Wali kota Surakarta F.X. Hadi Rudyatmo. Awalnya kereta api ini berjalan pada rute Stasiun Purwosari–Stasiun Semarang Poncol pp
-Seiring pesatnya transportasi non kereta api dan sepinya peminat, juga karena keuntungan yang ada tidak sebanding dengan biaya operasional untuk kereta jalur lintas ini, apalagi kereta ini bukan kereta komuter, kereta api ini hampir dihentikan operasionalnya, . Namun setelah PT Kereta Api Indonesia mengajukan public service obligation, kereta api ini mengalami reduksi tarif menjadi Rp10.000,00 per orang sekali jalan mulai 1 Oktober 2014. Pihak Pemerintah Provinsi Jawa Tengah lah yang meminta operasional kereta ini terus berjalan karena diharapkan kereta api Kalijaga ini dapat menghubungkan kota-kota besar di Jateng dan DIY, serta menjadi poros Joglosemar ke depannya.
+Seiring pesatnya transportasi non kereta api dan sepinya peminat, juga karena keuntungan yang ada tidak sebanding dengan biaya operasional untuk kereta jalur lintas ini, apalagi kereta ini bukan kereta komuter, kereta api ini hampir dihentikan operasionalnya,. Namun setelah PT Kereta Api Indonesia mengajukan public service obligation, kereta api ini mengalami reduksi tarif menjadi Rp10.000,00 per orang sekali jalan mulai 1 Oktober 2014. Pihak Pemerintah Provinsi Jawa Tengah lah yang meminta operasional kereta ini terus berjalan karena diharapkan kereta api Kalijaga ini dapat menghubungkan kota-kota besar di Jateng dan DIY, serta menjadi poros Joglosemar ke depannya.
 Mulai 1 April 2017, kereta api ini sedikit dipangkas rutenya menjadi sampai Stasiun Solo Balapan saja agar langsiran penyimpanan kereta dapat dilakukan dengan mudah mengingat sepur simpan kereta di daerah Solo berada di stasiun ini.
 Meskipun okupansi pada hari biasa tergolong sedikit ditambah pengoperasian tol Semarang-Solo yang memangkas waktu tempuh perjalanan menjadi 1 jam, layanan ini pada saat itu masih menjadi alternatif yang lebih diminati oleh masyarakat Kota Semarang maupun Surakarta dibandingkan dengan Kereta api Joglosemarkerto yang tarifnya relatif lebih mahal.
 

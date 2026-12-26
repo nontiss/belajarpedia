@@ -1,11 +1,11 @@
 ---
 title: Penyulingan
 category: Penemuan kuno
-summary: Penyulingan atau distilasi adalah suatu metode buat pemisahan bahan kimia berdasarkan perbedaan kecepatan atau kemudahan menguap (volatilitas) bahan. Sesuatu yang disuling disebut sulingan .
-tags: penemuan kuno, penyulingan, perubahan fase
+summary: Penyulingan atau distilasi adalah suatu metode buat pemisahan bahan kimia berdasarkan perbedaan kecepatan atau kemudahan menguap (volatilitas) bahan. Sesuatu yang disuling disebut sulingan.
+tags: penyulingan, perubahan fase
 ---
 
-Penyulingan atau distilasi adalah suatu metode buat pemisahan bahan kimia berdasarkan perbedaan kecepatan atau kemudahan menguap (volatilitas) bahan. Sesuatu yang disuling disebut sulingan .
+Penyulingan atau distilasi adalah suatu metode buat pemisahan bahan kimia berdasarkan perbedaan kecepatan atau kemudahan menguap (volatilitas) bahan. Sesuatu yang disuling disebut sulingan.
 Dalam penyulingan, campuran zat dididihkan sehingga menguap, dan uap ini kemudian didinginkan kembali ke dalam bentuk cairan. Penerapan proses ini didasarkan pada teori bahwa pada suatu larutan, masing-masing komponen akan menguap pada titik didihnya. dari manuskrip Yunani Bizantium Parisinus graces.
 Distilasi pertama kali ditemukan oleh kimiawan Yunani sekitar abad pertama masehi yang akhirnya perkembangannya dipicu terutama oleh tingginya permintaan akan spiritus. Hypathia dari Alexandria dipercaya telah menemukan rangkaian alat untuk distilasi dan Zosimos dari Panopolis-lah yang telah berhasil menggambarkan secara akurat tentang proses distilasi pada sekitar abad ke-3. Udara didistilasi menjadi komponen-komponen seperti oksigen untuk penggunaan medis dan helium untuk pengisi balon.
 ## Jenis
@@ -22,9 +22,9 @@ Secara teori, hasil distilasi dapat mencapai 100% dengan cara menurunkan tekanan
 ## Distilasi skala industri
 Umumnya proses distilasi dalam skala industri dilakukan dalam menara, oleh karena itu unit proses dari distilasi ini sering disebut sebagai menara distilasi (MD). Menara distilasi biasanya berukuran 2-5 meter dalam diameter dan tinggi berkisar antara 6-15 meter. Masukan dari menara distilasi biasanya berupa cair jenuh, yaitu cairan yang dengan berkurang tekanan sedikit saja sudah akan terbentuk uap dan memiliki dua arus keluaran, arus yang di atas adalah arus yang lebih volatil (mudah menguap) dan arus bawah yang terdiri dari komponen berat.
 Menara distilasi terbagi dalam 2 jenis kategori besar:
-- Menara Distilasi tipe Stagewise , menara ini terdiri dari banyak piringan yang memungkinkan kesetimbangan terbagi-bagi dalam setiap piringannya, dan
-- Menara Distilasi tipe Continous , yang terdiri dari pengemasan dan kesetimbangan cair-gasnya terjadi di sepanjang kolom menara.
+- Menara Distilasi tipe Stagewise, menara ini terdiri dari banyak piringan yang memungkinkan kesetimbangan terbagi-bagi dalam setiap piringannya, dan
+- Menara Distilasi tipe Continous, yang terdiri dari pengemasan dan kesetimbangan cair-gasnya terjadi di sepanjang kolom menara.
 ## Bacaan lebih lanjut
-- Needham, Joseph (1980). Science and Civilisation in China . Cambridge University Press. ISBN 0-521-08573-X.
+- Needham, Joseph (1980). Science and Civilisation in China. Cambridge University Press. ISBN 0-521-08573-X.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Penyulingan

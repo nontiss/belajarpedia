@@ -2,7 +2,7 @@
 title: Kereta api Tegal Arum
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Tegal Arum adalah kereta api ekonomi yang pernah melayani relasi – melalui lintas utara Jawa. Kereta api Tegal Arum merupakan kereta kelas ekonomi andalan.
-tags: kereta api penumpang bernama di indonesia, kereta api ekonomi, kereta, tegal
+tags: kereta api ekonomi, kereta, tegal
 ---
 
 Kereta api Tegal Arum adalah kereta api ekonomi yang pernah melayani relasi – melalui lintas utara Jawa. Kereta api Tegal Arum merupakan kereta kelas ekonomi andalan. Dikenal sebagai kereta api yang jarang terlambat, Tegal Arum merupakan salah satu pecahan dari kereta api Gunungjati yang sempat menggunakan KRD. KA Tegal Arum hanya berjalan 1 kali dalam sehari.

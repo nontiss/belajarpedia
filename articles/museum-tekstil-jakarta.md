@@ -2,7 +2,7 @@
 title: Museum Tekstil (Jakarta)
 category: Museum di Kota Administrasi Jakarta Barat
 summary: Museum Tekstil merupakan museum yang diresmikan pada tanggal 28 Juni 1976 oleh Ibu Tien Suharto. Letak museum menempati gedung tua di Jalan K.S. Tubun / Kota Bambu Selatan No. 4 Kecamatan Palmerah, Jakarta Barat.
-tags: museum di kota administrasi jakarta barat, museum tekstil, museum, tekstil, jakarta
+tags: museum tekstil, museum, tekstil, jakarta
 ---
 
 Museum Tekstil merupakan museum yang diresmikan pada tanggal 28 Juni 1976 oleh Ibu Tien Suharto. Letak museum menempati gedung tua di Jalan K.S. Tubun / Kota Bambu Selatan No. 4 Kecamatan Palmerah, Jakarta Barat. Pada masa revolusi 1945, bangunannya dipergunakan sebagai markas tentara pertama di Indonesia.

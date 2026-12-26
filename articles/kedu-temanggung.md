@@ -1,11 +1,11 @@
 ---
 title: Kedu, Temanggung
 category: Ensiklopedia
-summary: Kedu ( ) adalah sebuah kecamatan di Kabupaten Temanggung, Provinsi Jawa Tengah, Indonesia. Dari nama daerah inilah nama Karesidenan Kedu diambil. Kedu terdiri dari 14 desa dengan ibu kota kecamatan terletak di Desa Kedu.
+summary: Kedu adalah sebuah kecamatan di Kabupaten Temanggung, Provinsi Jawa Tengah, Indonesia. Dari nama daerah inilah nama Karesidenan Kedu diambil. Kedu terdiri dari 14 desa dengan ibu kota kecamatan terletak di Desa Kedu.
 tags: temanggung
 ---
 
-Kedu ( ) adalah sebuah kecamatan di Kabupaten Temanggung, Provinsi Jawa Tengah, Indonesia. Dari nama daerah inilah nama Karesidenan Kedu diambil. Kedu terdiri dari 14 desa dengan ibu kota kecamatan terletak di Desa Kedu.
+Kedu adalah sebuah kecamatan di Kabupaten Temanggung, Provinsi Jawa Tengah, Indonesia. Dari nama daerah inilah nama Karesidenan Kedu diambil. Kedu terdiri dari 14 desa dengan ibu kota kecamatan terletak di Desa Kedu.
 ## GEOGRAFI
 Kecamatan Kedu adalah salah satu dari 20 kecamatan di wilayah Kabupaten Temanggung, Jarak dari Kota Temanggung 6 Km dengan luas 3.498 Ha. Dengan rincian Lahan Sawah 2.190 Ha dan Bukan Lahan Sawah 1.308 Ha. Kecamatan Kedu Kabupaten Temanggung dalam pembagian wilayah Administrasi terbagi menjadi 14 Desa, 105 Dusun, 414 RT, 107 RW. dengan jumlah Kades -, perangkat desa - dan anggota BPD -.
 ## DEMOGRAFI
@@ -13,7 +13,7 @@ Berdasarkan Registrasi tahun 2012 Kecamatan Kedu dengan jumlah penduduk 55.368 j
 Jumlah penduduk menurut mata pencaharian masih didominasi oleh sektor pertanian yaitu 21.916 jiwa, bekerja di sektor Peternakan sebesar 571 jiwa, perkebunan sebesar 635 jiwa, kehutanan sebesar 104 jiwa, sektor pertambangan/penggalian sebesar 483 jiwa, yang bekerja pada sektor industri hanya 2.734 jiwa, sektor bangunan 2.577 jiwa, perdagangan 1.424 jiwa, yang bekerja pada sektor Pengangkutan sebesar 673 jiwa, Jasa 1.414 jiwa dan sektor lainnya 5.925 jiwa.
 banyaknya rumah tangga menurut sumber air minum yaitu sebanyak 1.856 jiwa menggunakan leding/PAM, yang menggunakan sumur sebanyak 10.988 jiwa dan 2.416 jiwa menggunakan mata air. Sedangkan sebanyak 15.260 jiwa menggunakan sarana penerangan PLN.
 ## Potensi
-Tanaman yang dapat dikembangkan di Kecamatan Kedu antara lain : Padi, Jagung, Ketela Pohon, Ketela Rambat, Kacang Tanah, Kacang Kedelai. Untuk Tanaman sayuran antara lain : cabe besar, cabe rawit, Kacang merah, Kacang tanah, Sawi, Kubis. Untuk Buah-buahan antara lain : Rambutan, Pepaya, Pisang, Mangga, Durian Jeruk dan Salak. Tanaman Perkebunan antara lain : Tembakau, Kopi Robusta, Panili, Cengkih, Kapulogo, Kelapa, Jahe, Kapok. Peternakan antara lain : Sapi, Kerbau, Kuda, Kambing/Domba, Ayam Buras, Ayam Ras, Itik. Perikanan antara lain : Karper, Nila, Tawes, Gabus, Lele, Udang, Kodok.
+Tanaman yang dapat dikembangkan di Kecamatan Kedu antara lain: Padi, Jagung, Ketela Pohon, Ketela Rambat, Kacang Tanah, Kacang Kedelai. Untuk Tanaman sayuran antara lain: cabe besar, cabe rawit, Kacang merah, Kacang tanah, Sawi, Kubis. Untuk Buah-buahan antara lain: Rambutan, Pepaya, Pisang, Mangga, Durian Jeruk dan Salak. Tanaman Perkebunan antara lain: Tembakau, Kopi Robusta, Panili, Cengkih, Kapulogo, Kelapa, Jahe, Kapok. Peternakan antara lain: Sapi, Kerbau, Kuda, Kambing/Domba, Ayam Buras, Ayam Ras, Itik. Perikanan antara lain: Karper, Nila, Tawes, Gabus, Lele, Udang, Kodok.
 ## PENDIDIKAN
 Banyaknya Sekolah dan Murid tahun ajaran 2012/2013 TK Swasta 37 buah, murid 1.422 orang dengan jumlah guru 102 orang. SD Negeri 26 buah, murid 3.747 orang dengan jumlah guru 216 orang, SD Swasta 12 buah, murid 1.533 orang dengan jumlah guru 128 orang. Untuk SLTP Negeri 4 buah, murid 1.972 orang dengan jumlah guru 110 orang, SLTP Swasta 3 buah, murid 359 orang dengan jumlah guru 37 orang. Untuk SLTA Negeri belum ada, SLTA Swasta 3 buah, murid 560 orang dengan jumlah guru 61 orang.
 ## KESEHATAN

@@ -2,7 +2,7 @@
 title: Kabupaten Siak
 category: Kabupaten Siak
 summary: Kabupaten Siak adalah sebuah wilayah kabupaten yang terletak di Provinsi Riau, Indonesia. Ibu kota Siak adalah Siak Sri Inderapura.
-tags: kabupaten siak, kabupaten di riau, kabupaten di indonesia, kabupaten
+tags: kabupaten di riau, kabupaten di indonesia, kabupaten
 ---
 
 Kabupaten Siak adalah sebuah wilayah kabupaten yang terletak di Provinsi Riau, Indonesia. Ibu kota Siak adalah Siak Sri Inderapura. Luas wilayah kabupaten Siak ini mencapai 8.556,09 km2 dan jumlah penduduk pada pertengahan tahun 2026 sebanyak 513.106 jiwa.

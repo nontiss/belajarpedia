@@ -2,7 +2,7 @@
 title: Termometer inframerah
 category: Termometer
 summary: Termometer inframerah adalah termometer yang menyimpulkan suhu dari sebagian radiasi termal (terkadang disebut radiasi benda-hitam) yang dipancarkan oleh objek yang diukur.
-tags: termometer, teknologi, sensor, inframerah
+tags: teknologi, sensor, inframerah
 ---
 
 Termometer inframerah adalah termometer yang menyimpulkan suhu dari sebagian radiasi termal (terkadang disebut radiasi benda-hitam) yang dipancarkan oleh objek yang diukur. Termometer ini juga kadang disebut termometer laser karena menggunakan laser untuk membantu mengarahkan termometer, serta termometer nonkontak atau termometer pistol untuk menggambarkan kemampuan perangkat ini untuk mengukur suhu dari jarak jauh. Dengan mengetahui jumlah energi inframerah yang dipancarkan oleh objek dan emisivitasnya, suhu suatu objek dapat diketahui dalam kisaran tertentu dari suhu aktualnya. Termometer inframerah merupakan bagian dari perangkat yang dikenal sebagai "termometer radiasi termal".

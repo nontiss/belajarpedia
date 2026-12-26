@@ -1,11 +1,11 @@
 ---
 title: Tunku Abdul Rahman
 category: Tokoh Islam Malaysia
-summary: Tunku Abdul Rahman (Jawi: تونكو عبد الرحمن ڤوترا الحاج ابن سلطان عبد الحميد حاليم شاه; ) adalah negarawan asal Malaysia yang merupakan Perdana Menteri Malaysia pertama sekaligus Bapak Kemerdekaan atau Bapak Malaysia ( ).
-tags: tokoh islam malaysia, tokoh melayu malaysia, tokoh dari kedah, tunku, abdul
+summary: Tunku Abdul Rahman (Jawi: تونكو عبد الرحمن ڤوترا الحاج ابن سلطان عبد الحميد حاليم شاه) adalah negarawan asal Malaysia yang merupakan Perdana Menteri Malaysia pertama sekaligus Bapak Kemerdekaan atau Bapak Malaysia.
+tags: tokoh melayu malaysia, tokoh dari kedah, tunku, abdul
 ---
 
-Tunku Abdul Rahman (Jawi: تونكو عبد الرحمن ڤوترا الحاج ابن سلطان عبد الحميد حاليم شاه; ) adalah negarawan asal Malaysia yang merupakan Perdana Menteri Malaysia pertama sekaligus Bapak Kemerdekaan atau Bapak Malaysia ( ). Sebelum menjadi perdana menteri, ia merupakan Ketua Menteri Federasi Malaya dari 1955 sampai 1957. Pemberian gelar "Tunku" pada umumnya digunakan untuk gelar kehormatan Melayu pada keturunan raja atau sultan. Ia merupakan adik dari Sultan Kedah ke-27, Sultan Badlishah.
+Tunku Abdul Rahman (Jawi: تونكو عبد الرحمن ڤوترا الحاج ابن سلطان عبد الحميد حاليم شاه) adalah negarawan asal Malaysia yang merupakan Perdana Menteri Malaysia pertama sekaligus Bapak Kemerdekaan atau Bapak Malaysia. Sebelum menjadi perdana menteri, ia merupakan Ketua Menteri Federasi Malaya dari 1955 sampai 1957. Pemberian gelar "Tunku" pada umumnya digunakan untuk gelar kehormatan Melayu pada keturunan raja atau sultan. Ia merupakan adik dari Sultan Kedah ke-27, Sultan Badlishah.
 Di kabinet, ia juga menjabat sebagai Menteri Dalam Negeri Malaysia sejak 9 Agustus 1955 hingga 30 Agustus 1957, Menteri Luar Negeri Malaysia selama dua kali menjabat dari 31 Agustus 1957 sampai 2 Februari 1959 dan dari 1 September 1960 sampai 22 September 1970. Selain itu, ia juga menjadi Menteri Pemuda dan Olahraga Malaysia pertama dalam sejarah (1964–1966).
 Pada 1963, ia menggabungkan Federasi Malaya, Koloni Mahkota Borneo Utara (sekarang bernama Sabah), Sarawak, dan Singapura menjadi negara bagian di Malaysia. Namun, ketegangan atas ras Melayu dan Tionghoa mengakibatkan Singapura didepak pada 1965. Kinerjanya yang kurang memuaskan selama kerusuhan ras di Kuala Lumpur pada 1969 menyebabkan dirinya mengundurkan diri sebagai perdana menteri pada 1970.
 ## Kehidupan peribadi

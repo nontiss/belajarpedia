@@ -1,13 +1,13 @@
 ---
 title: Bahasa Persia
 category: Bahasa Persia
-summary: Bahasa Persia ( ; ) adalah salah satu bahasa dari rumpun bahasa Iran. Dituturkan oleh minoritas di Iran, Tajikistan, Afganistan dan Uzbekistan. Jumlah penutur totalnya sekitar 35 juta orang.
-tags: bahasa persia, rumpun bahasa iran barat, 1000 artikel penting wikipedia, bahasa, persia
+summary: Bahasa Persia adalah salah satu bahasa dari rumpun bahasa Iran. Dituturkan oleh minoritas di Iran, Tajikistan, Afganistan dan Uzbekistan. Jumlah penutur totalnya sekitar 35 juta orang.
+tags: rumpun bahasa iran barat, bahasa, persia
 ---
 
-Bahasa Persia ( ; ) adalah salah satu bahasa dari rumpun bahasa Iran. Dituturkan oleh minoritas di Iran, Tajikistan, Afganistan dan Uzbekistan. Jumlah penutur totalnya sekitar 35 juta orang. Di Iran, penutur asli bahasa ini mencakup sekitar 25% penduduknya. Bahasa Dari Afghani telah banyak bercampur dengan bahasa-bahasa seperti Mongolia.
+Bahasa Persia adalah salah satu bahasa dari rumpun bahasa Iran. Dituturkan oleh minoritas di Iran, Tajikistan, Afganistan dan Uzbekistan. Jumlah penutur totalnya sekitar 35 juta orang. Di Iran, penutur asli bahasa ini mencakup sekitar 25% penduduknya. Bahasa Dari Afghani telah banyak bercampur dengan bahasa-bahasa seperti Mongolia.
 ## Nama
-Istilah Persia diserap dari bahasa Latin: , yang diserap dari bahasa Yunani Kuno: Persís ( ), merupakan bentuk helenisasi dari ( ) dalam bahasa Persia Kuno yang berarti "Persia" (suatu wilayah di Iran, yang mencakup hampir seluruh Provinsi Fars).
+Istilah Persia diserap dari bahasa Latin: yang diserap dari bahasa Yunani Kuno: Persís, merupakan bentuk helenisasi dari dalam bahasa Persia Kuno yang berarti "Persia" (suatu wilayah di Iran, yang mencakup hampir seluruh Provinsi Fars).
 Farsi merupakan endonim untuk bahasa ini, dan umum juga digunakan dalam bahasa-bahasa lain. Meskipun begitu, Akademi Bahasa dan Sastra Persia menyatakan bahwa kata Farsi sebaiknya tidak digunakan dalam bahasa-bahasa asing, dan menyarankan memakai kata yang lebih umum atau telah mapan dalam bahasa-bahasa lain karena sebagai tanda peran bahasa Persia yang sangat berpengaruh terhadap bahasa-bahasa lain.
 ## Sejarah
 Bahasa Persia tergolong anak cabang bahasa bahasa Indo-Iran. Para pakar bahasa dan sejarawan yakin bahwa perkembangan bahasa Persia melewati tahapan-tahapan sebagai berikut:

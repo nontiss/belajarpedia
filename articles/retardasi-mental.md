@@ -2,7 +2,7 @@
 title: Retardasi mental
 category: Penyakit
 summary: Retardasi mental adalah kondisi sebelum usia 18 tahun yang ditandai dengan rendahnya kecerdasan (biasanya nilai IQ-nya di bawah 70) dan sulit beradaptasi dengan kehidupan sehari-hari.
-tags: penyakit, kedokteran, kelainan psikiatri anak, retardasi, mental
+tags: kedokteran, kelainan psikiatri anak, retardasi, mental
 ---
 
 Retardasi mental adalah kondisi sebelum usia 18 tahun yang ditandai dengan rendahnya kecerdasan (biasanya nilai IQ-nya di bawah 70) dan sulit beradaptasi dengan kehidupan sehari-hari.
@@ -34,8 +34,8 @@ Adapun pencegahan yang mungkin dilakukan yaitu: a. Preventif primer: Memberikan 
 b. Preventif Sekunder: Mendeteksi penyakit sedini mungkin. Diagnosis dini PKU (fenilketonuria) dan hipotiroid ditanggulangi (untuk mencegah kerusakan lebih lanjut). Koreksi defek sensoris kemudian dilakukan stimulasi dini (stimulasi sensoris, speech therapist)
 2. Psikolog untuk menilai perkembangan mental terutama kognitif anak. 3. Pekerja sosial untuk menilai situasi keluarga bila dianggap perlu.
 Setelah dilakukan penilaian, dirancang strategi terapi, mungkin perlu dilibatkan lebih banyak
-ahli. Misalnya ahli saraf anak bila menderita epilepsy, palsi serebral dll. psikiater bila anaktersebut menderita kelainan tingkah laku ; fisioterapis untuk merangsang perkembangan
-motorik dan sensorik ; ahli terapi bicara serta guru pendidikan luar biasa.
+ahli. Misalnya ahli saraf anak bila menderita epilepsy, palsi serebral dll. psikiater bila anaktersebut menderita kelainan tingkah laku; fisioterapis untuk merangsang perkembangan
+motorik dan sensorik; ahli terapi bicara serta guru pendidikan luar biasa.
 ## Prognosis
 Seorang anak yang mengalami retardasi mental yang berat, prognosis kedepannya ditentukan oleh keadaan anak tersebut pada masa awal kanak-kanaknya. Retardasi mental yang ringan bisa jadi terjadi hanya sementara. Anak-anak mungkin akan didiagnosa sebagai retardasi mental pada awalnya, tetapi pada tahun-tahun usia berikutnya, mungkin kelainannya akan dapat lebih dispesifikan, contohnya gangguan komunikasi dan autisme.
 Efek jangka panjang dari setiap individu berbeda-beda, bergantung pada derajat deficit kognitif dan adaptif, gangguan perkembangan pada masa embrionik, dan dukungan keluarga serta lingkungan.

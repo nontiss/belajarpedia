@@ -1,17 +1,17 @@
 ---
 title: Komputer pribadi ultraseluler
 category: Komputer
-summary: Komputer pribadi ultraseluler ( ; juga disingkat UMPC ) adalah versi kecil dari komputer pena. UMPC bermula dari sebuah proyek yang dikembangkan oleh Microsoft yang dinamakan “proyek origami”.
-tags: komputer, microsoft, pribadi, ultraseluler
+summary: Komputer pribadi ultraseluler (juga disingkat UMPC) adalah versi kecil dari komputer pena. UMPC bermula dari sebuah proyek yang dikembangkan oleh Microsoft yang dinamakan “proyek origami”.
+tags: microsoft, pribadi, ultraseluler
 ---
 
-Komputer pribadi ultraseluler ( ; juga disingkat UMPC ) adalah versi kecil dari komputer pena. UMPC bermula dari sebuah proyek yang dikembangkan oleh Microsoft yang dinamakan “proyek origami”.
+Komputer pribadi ultraseluler (juga disingkat UMPC) adalah versi kecil dari komputer pena. UMPC bermula dari sebuah proyek yang dikembangkan oleh Microsoft yang dinamakan “proyek origami”.
 Microsoft merasa laptop yang ada saat ini mobilitasnya masih sangat kurang karena itu proyek origami ini bertujuan untuk mengembangkan sebuah komputer ekstra mini yang bisa dibawa ke mana-mana, berlayar sentuh, dapat memutar film dan lagu, bermain game, dapat digunakan untuk mengerjakan tugas kantor, dan berharga kurang dari 500 dollar Amerika Serikat. Ide ini kemudian dikembangkan Microsoft bekerja sama dengan ASUS, Samsung.
 ## Spesifikasi UMPC
 UMPC umumnya mempunyai layar berukuran antara 12,3 cm sampai 20 cm dan mempunyai layar sentuh dengan resolusi minimal 800 x 480 pixel. UMPC biasanya juga memiliki memori dengan kisaran 256 MB - 1 GB, dan hard disk sebesar 30 GB - 160 GB.
 Dari segi prosesor, UMPC umumnya menggunakan prosesor jenis ULV atau "Ultra Low Voltage" untuk memaksimalkan daya tahan baterai, dengan kecepatan prosesor mulai dari 500 MHz sampai dengan 1.5 GHz dapat ditemukan di perangkat UMPC dari berbagai vendor ternama seperti Intel, VIA dan AMD.
 Untuk UMPC vendor Intel menyediakan prosesor Intel Celeron M, Pentium M, Core Solo sedangkan VIA menyediakan prosesor C7-M dan AMD menyediakan prosesor Geod LX800.
-UMPC biasanya menggunakan jenis papan ketik virtual atau papan ketik on-screen . UMPC juga ditemukan dalam beberapa tipe menggunakan papan ketik jenis slider dan papan ketik jempol. Namun, karena umumnya UMPC mempunyai standar koneksi USB, kita dapat menambahkan papan ketik dan tetikus yang tersedia di pasaran. Dengan bobot kisaran dari 350 gram (teringan) sampai 900 gram (terberat). Semua UMPC mengusung fitur layar sentuh, baik itu layar sentuh aktif ataupun pasif. Dengan layar sentuh aktif, pengguna memerlukan stylus khusus untuk mengoperasikan UMPC. Sedangkan layar sentuh pasif adalah layar yang dapat disentuh dengan jari langsung, tanpa stylus khusus.
+UMPC biasanya menggunakan jenis papan ketik virtual atau papan ketik on-screen. UMPC juga ditemukan dalam beberapa tipe menggunakan papan ketik jenis slider dan papan ketik jempol. Namun, karena umumnya UMPC mempunyai standar koneksi USB, kita dapat menambahkan papan ketik dan tetikus yang tersedia di pasaran. Dengan bobot kisaran dari 350 gram (teringan) sampai 900 gram (terberat). Semua UMPC mengusung fitur layar sentuh, baik itu layar sentuh aktif ataupun pasif. Dengan layar sentuh aktif, pengguna memerlukan stylus khusus untuk mengoperasikan UMPC. Sedangkan layar sentuh pasif adalah layar yang dapat disentuh dengan jari langsung, tanpa stylus khusus.
 ## Fitur UMPC
 Beberapa fitur lainnya di UMPC yang dapat ditemukan adalah GPS, kamera CMOS, dan konektivitas HSDPA, Bluetooth, WLAN / Wi-Fi, pembaca sidik jari, speaker stereo, TV tuner, pembaca memory card dan Eternet.
 Keberadaan fitur-fitur tersebut semakin melengkapi UMPC, yang dilahirkan untuk menjadi sebuah gadget dengan mobilitas tinggi. UMPC dengan tambahan alat dapat dipasang di atas dashboard mobil dan menjadi pusat navigasi perjalanan, pengontrol audio dan video di dalam mobil.

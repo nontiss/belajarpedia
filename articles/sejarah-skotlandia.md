@@ -2,7 +2,7 @@
 title: Sejarah Skotlandia
 category: Sejarah Skotlandia
 summary: Sejarah Skotlandia mulai tercatat semenjak kedatangan bangsa Romawi pada abad pertama tarikh Masehi, manakala wilayah Provinsi Britania membentang ke arah utara sampai ke Tembok Antoninus.
-tags: sejarah skotlandia, sejarah, skotlandia
+tags: sejarah, skotlandia
 ---
 
 Sejarah Skotlandia mulai tercatat semenjak kedatangan bangsa Romawi pada abad pertama tarikh Masehi, manakala wilayah Provinsi Britania membentang ke arah utara sampai ke Tembok Antoninus. Kawasan di sebelah utara Tembok Antoninus disebut Kaledonia, negeri orang Pikti, suku bangsa yang bangkit melawan dan medesak mundur bangsa Romawi ke balik Tembok Hadrianus. Ketika bangsa Romawi meninggalkan Britania, gerombolan perampok Gael yang disebut orang Skoti mulai menduduki kawasan barat Skotlandia dan daerah Wales. Sebelum kedatangan bangsa Romawi, Zaman Prasejarah Skotlandia telah memasuki Zaman Batu Muda sekitar 4000 tahun SM, Zaman Perunggu sekitar 2000 tahun SM, dan Zaman Besi sekitar 700 tahun SM.

@@ -2,7 +2,7 @@
 title: Zakat profesi
 category: Zakat
 summary: Zakat Profesi adalah zakat yang dikeluarkan dari penghasilan profesi (hasil profesi) bila telah mencapai nisab. Profesi tersebut misalnya pegawai negeri atau swasta, konsultan, dokter, notaris, akuntan, artis, dan wiraswasta.
-tags: zakat, profesi
+tags: profesi
 ---
 
 Zakat Profesi adalah zakat yang dikeluarkan dari penghasilan profesi (hasil profesi) bila telah mencapai nisab. Profesi tersebut misalnya pegawai negeri atau swasta, konsultan, dokter, notaris, akuntan, artis, dan wiraswasta.

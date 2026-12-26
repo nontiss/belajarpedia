@@ -1,12 +1,12 @@
 ---
 title: BIND
 category: Perangkat lunak DNS
-summary: BIND (singkatan dari Berkeley Internet Name Domain ) adalah perangkat lunak server DNS yang paling banyak digunakan di Internet, khususnya pada sistem operasi bertipe Unix dan turunannya.
-tags: perangkat lunak dns, perangkat lunak bebas, perangkat lunak unix
+summary: BIND (singkatan dari Berkeley Internet Name Domain) adalah perangkat lunak server DNS yang paling banyak digunakan di Internet, khususnya pada sistem operasi bertipe Unix dan turunannya.
+tags: perangkat lunak bebas, perangkat lunak unix
 ---
 
-BIND (singkatan dari Berkeley Internet Name Domain ) adalah perangkat lunak server DNS yang paling banyak digunakan di Internet, khususnya pada sistem operasi bertipe Unix dan turunannya. BIND berfungsi sebagai sistem penerjemah nama domain menjadi alamat IP dan sebaliknya, sehingga memungkinkan komunikasi antar perangkat di jaringan komputer berjalan secara efisien dan terstruktur.
-BIND secara luas dianggap sebagai implementasi DNS yang berperan sebagai standar de facto , terutama pada lingkungan server dan jaringan skala menengah hingga besar. Perangkat lunak ini digunakan baik pada jaringan publik maupun privat, termasuk pusat data, jaringan perusahaan, institusi pendidikan, serta infrastruktur Internet global.
+BIND (singkatan dari Berkeley Internet Name Domain) adalah perangkat lunak server DNS yang paling banyak digunakan di Internet, khususnya pada sistem operasi bertipe Unix dan turunannya. BIND berfungsi sebagai sistem penerjemah nama domain menjadi alamat IP dan sebaliknya, sehingga memungkinkan komunikasi antar perangkat di jaringan komputer berjalan secara efisien dan terstruktur.
+BIND secara luas dianggap sebagai implementasi DNS yang berperan sebagai standar de facto, terutama pada lingkungan server dan jaringan skala menengah hingga besar. Perangkat lunak ini digunakan baik pada jaringan publik maupun privat, termasuk pusat data, jaringan perusahaan, institusi pendidikan, serta infrastruktur Internet global.
 ## Sejarah
 BIND pertama kali dikembangkan pada awal tahun 1980-an oleh Computer Systems Research Group (CSRG) di Universitas California, Berkeley. Versi awal BIND dirilis sebagai bagian dari sistem operasi Berkeley Software Distribution (BSD), tepatnya pada rilis 4.3BSD pada tahun 1986. Pada masa itu, BIND dirancang untuk menyediakan layanan DNS yang stabil dan fleksibel pada sistem Unix.
 Pada akhir dekade 1980-an, pengembangan BIND dilanjutkan dan diperluas oleh Paul Vixie ketika bekerja di Digital Equipment Corporation (DEC). Kontribusi ini menjadikan BIND semakin matang dan digunakan secara luas di berbagai lingkungan jaringan. Seiring berkembangnya Internet, BIND menjadi komponen penting dalam infrastruktur DNS global.

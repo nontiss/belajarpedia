@@ -1,11 +1,11 @@
 ---
 title: Grand Prix F1 Spanyol 2010
 category: Grand Prix Spanyol
-summary: Grand Prix Spanyol 2010 (dengan nama resmi: Formula 1 Gran Premio de España Telefónica 2010 ) merupakan seri kelima dari rangkaian 19 seri balapan mobil Formula 1 musim .
-tags: grand prix spanyol, grand prix f1 2010, spanyol dalam tahun 2010, grand, spanyol
+summary: Grand Prix Spanyol 2010 (dengan nama resmi: Formula 1 Gran Premio de España Telefónica 2010) merupakan seri kelima dari rangkaian 19 seri balapan mobil Formula 1 musim.
+tags: grand prix f1 2010, spanyol dalam tahun 2010, grand, spanyol
 ---
 
-Grand Prix Spanyol 2010 (dengan nama resmi: Formula 1 Gran Premio de España Telefónica 2010 ) merupakan seri kelima dari rangkaian 19 seri balapan mobil Formula 1 musim . Balapan ini digelar di sirkuit Catalunya, Barcelona, Spanyol, pada tanggal 9 Mei 2010. Balapan ini adalah balapan yang pertama di benua Eropa pada musim 2010, dan pada akhirnya berhasil dimenangkan oleh Mark Webber dari tim Red Bull, setelah pembalap asal Australia itu start dari posisi terdepan, dan memimpin jalannya balapan ini di setiap putaran balapan.
+Grand Prix Spanyol 2010 (dengan nama resmi: Formula 1 Gran Premio de España Telefónica 2010) merupakan seri kelima dari rangkaian 19 seri balapan mobil Formula 1 musim. Balapan ini digelar di sirkuit Catalunya, Barcelona, Spanyol, pada tanggal 9 Mei 2010. Balapan ini adalah balapan yang pertama di benua Eropa pada musim 2010, dan pada akhirnya berhasil dimenangkan oleh Mark Webber dari tim Red Bull, setelah pembalap asal Australia itu start dari posisi terdepan, dan memimpin jalannya balapan ini di setiap putaran balapan.
 ## Laporan
 ## Latar belakang sebelum lomba
 Menjelang sesi latihan bebas pertama, media fokus pada beberapa peningkatan besar yang telah diperkenalkan oleh berbagai tim pada awal musim di benua Eropa. Tim Mercedes meninggalkan penggunaan kotak udara yang dipasang di atas penutup mesin, dan memilih rollbar vertikal yang kaku dan dua saluran masuk udara tepat di belakang kokpit pembalap. Solusi dari tim Virgin untuk menyelesaikan masalah tangki bahan bakar yang terlalu kecil adalah dengan membawa sasis yang lebih panjang untuk menampung tangki bahan bakar yang lebih besar dan sistem pasokan bahan bakar baru yang memungkinkan mereka berjalan dengan seringan mungkin selama sesi kualifikasi. Mobil VR-01 juga diberi penutup mesin "sirip hiu". Namun, karena letusan gunung berapi di Islandia yang mengganggu perjalanan udara melintasi benua Eropa pada saat balapan sebelumnya, maka hanya satu sasis saja yang mampu mencapai Barcelona, untuk digunakan oleh Timo Glock. Menyusul beberapa masalah mesin dramatis yang memengaruhi mereka dan tim pelanggannya, maka tim Ferrari diberikan izin oleh FIA untuk memodifikasi mesin mereka. Di tengah kontroversi yang timbul dari tuduhan bahwa stiker "barcode" generik Marlboro mereka berisi iklan subliminal, tim Ferrari menghapus semua jejaknya dari mobil mereka pada akhir pekan. Di tempat yang lain, tim Hispania mengontrak mantan pembalap Jaguar, yaitu Christian Klien, sebagai pembalap tes, menggantikan posisi Karun Chandhok untuk sesi latihan bebas pertama. Lisensi Super FIA Klien – lisensi yang memperbolehkan seorang pembalap untuk balapan di dalam ajang Formula Satu – dilaporkan telah habis masa berlakunya karena dia tidak turun balapan selama lebih dari tiga tahun (penampilan terakhirnya adalah di Grand Prix Italia 2006), yang akan mencegahnya untuk meninggalkan jalur pit dan turun ke sirkuit. Klien mengambil bagian di dalam sesi tersebut, dengan laporan yang mengklaim bahwa lisensi balapannya telah diperbarui hanya sepuluh menit saja sebelum sesi ini dimulai.
@@ -38,6 +38,6 @@ Catatan:
 ## Klasemen sementara Kejuaraan Dunia setelah perlombaan
 - Klasemen Kejuaraan Dunia Pembalap
 - Klasemen Kejuaraan Dunia Konstruktor
-- Catatan : Hanya lima posisi teratas saja yang dimasukkan ke dalam tabel klasemen di atas ini.
+- Catatan: Hanya lima posisi teratas saja yang dimasukkan ke dalam tabel klasemen di atas ini.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Grand_Prix_F1_Spanyol_2010

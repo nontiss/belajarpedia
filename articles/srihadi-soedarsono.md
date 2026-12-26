@@ -1,11 +1,11 @@
 ---
 title: Srihadi Soedarsono
 category: Ekspresionisme abstrak
-summary: Prof. Drs. Kanjeng Raden Haryo Tumenggung H. Srihadi Soedarsono Adhikoesoemo , MA ( ) adalah seorang pelukis Indonesia yang karyanya banyak diburu kolektor dalam dan luar negeri.
-tags: ekspresionisme abstrak, pelukis indonesia, pelukis indonesia asal bandung, srihadi, soedarsono
+summary: Prof. Drs. Kanjeng Raden Haryo Tumenggung H. Srihadi Soedarsono Adhikoesoemo, MA adalah seorang pelukis Indonesia yang karyanya banyak diburu kolektor dalam dan luar negeri.
+tags: pelukis indonesia, pelukis indonesia asal bandung, srihadi, soedarsono
 ---
 
-Prof. Drs. Kanjeng Raden Haryo Tumenggung H. Srihadi Soedarsono Adhikoesoemo , MA ( ) adalah seorang pelukis Indonesia yang karyanya banyak diburu kolektor dalam dan luar negeri. Ia menikah dengan Farida Srihadi, seorang pelukis ulung yang belajar di ITB, serta di luar negeri di Belanda dan Inggris.
+Prof. Drs. Kanjeng Raden Haryo Tumenggung H. Srihadi Soedarsono Adhikoesoemo, MA adalah seorang pelukis Indonesia yang karyanya banyak diburu kolektor dalam dan luar negeri. Ia menikah dengan Farida Srihadi, seorang pelukis ulung yang belajar di ITB, serta di luar negeri di Belanda dan Inggris.
 ## Riwayat hidup
 ## Pendidikan seni
 Prof. KRHT H. Srihadi Soedarsono Adhikoesoemo, MA pernah diangkat menjadi anggota Tentara Pelajar pada rentang tahun 1945 hingga 1948 sebagai wartawan pelukis yang menciptakan poster-poster untuk Balai Penerangan Divisi IV BKR/TKR/TNI di Solo. Karier militernya berakhir tahun 1948 ketika terjadi rasionalisasi dengan pangkat sersan mayor dan bersekolah lagi di SMA Negeri 2 Surakarta
@@ -16,7 +16,7 @@ Pada tanggal 1 Mei 1969 ia diangkat menjadi pegawai negeri sipil. Pengangkatanny
 Selain sebagai pelukis, ia juga mengajar sebagai dosen di Institut Teknologi Bandung dan Institut Kesenian Jakarta.
 ## Karakteristik karya
 Karya Srihadi Soedarsono memiliki proses yang panjang dan berkelanjutan. Karya awal sangat dipengaruhi hasil pendidikan, yaitu geometris sintetik. Pada tahun 1960 mulai menuju eksperimentasi pada bentuk abstrak lewat tempelan potongan kertas dan spontanitas warna. Memasuki 1970 cenderung impresionis lewat cat air dan ekpresionis lewat cat miyak dan sering memasukkan unsur simbolis dalam lukisannya.
-Terakhir karyanya muncul dalam bentuk simplifikasi dengan garis horison yang kuat, selain juga lukisan figur-figur puitis yang terinspirasi ajaran Zen .
+Terakhir karyanya muncul dalam bentuk simplifikasi dengan garis horison yang kuat, selain juga lukisan figur-figur puitis yang terinspirasi ajaran Zen.
 ## Penghargaan
 Srihadi Soedarsono telah menerima beberapa penghargaan atas dedikasinya dalam bidang seni. Pada tahun 1971, ia menjadi salah satu penerima Anugerah Seni dari Pemerintah Indonesia. Kemudian pada tahun 1973, ia menerima Cultural Award dari Pemerintah Australia. Srihadi Soedarsono juga menerima hadiah untuk peserta terbaik pada ajang Biennale Jakarta III Seni Lukis Indonesia yang diadakan tahun 1978. Selain itu, ia menerima Fulbright Grant dari Pemerintah Amerika Serikat pada tahun 1980.
 ## Bibiliografi

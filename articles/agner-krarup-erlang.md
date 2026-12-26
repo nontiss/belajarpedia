@@ -2,7 +2,7 @@
 title: Agner Krarup Erlang
 category: 20th-century Danish mathematicians
 summary: Agner Krarup Erlang (1 January 1878 – 3 February 1929) was a Danish mathematician, statistician and engineer, who invented the fields of teletraffic engineering and queueing theory.
-tags: 20th-century danish mathematicians, 20th-century danish engineers, electrical engineers, agner, krarup
+tags: 20th-century danish engineers, electrical engineers, agner, krarup
 ---
 
 Agner Krarup Erlang (1 January 1878 – 3 February 1929) was a Danish mathematician, statistician and engineer, who invented the fields of teletraffic engineering and queueing theory.

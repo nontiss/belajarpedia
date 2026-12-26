@@ -1,11 +1,11 @@
 ---
 title: Lapangan Merah
 category: Markah tanah
-summary: Lapangan Merah ( ) adalah salah satu lapangan tertua dan terbesar di Moskow, Rusia. Lapangan ini terletak di pusat bersejarah Moskow, tepat di sepanjang dinding timur Kremlin.
-tags: markah tanah, moskow, situs warisan dunia unesco di rusia, lapangan, merah
+summary: Lapangan Merah adalah salah satu lapangan tertua dan terbesar di Moskow, Rusia. Lapangan ini terletak di pusat bersejarah Moskow, tepat di sepanjang dinding timur Kremlin.
+tags: moskow, situs warisan dunia unesco di rusia, lapangan, merah
 ---
 
-Lapangan Merah ( ) adalah salah satu lapangan tertua dan terbesar di Moskow, Rusia. Lapangan ini terletak di pusat bersejarah Moskow, tepat di sepanjang dinding timur Kremlin. Tempat ini merupakan tengara paling terkemuka di kota tersebut, dengan bangunan-bangunan terkenal seperti Katedral Santo Basil, Mausoleum Lenin, Museum Sejarah Negara, dan pusat perbelanjaan GUM. Lapangan ini telah ditetapkan sebagai Situs Warisan Dunia UNESCO sejak tahun 1990. Lapangan Merah pernah menjadi lokasi berbagai peristiwa, mulai dari eksekusi, demonstrasi, kerusuhan, hingga parade dan pidato. Dengan luas hampir 73.000 meter persegi, lapangan ini terletak tepat di sebelah timur Kremlin dan di sebelah utara Sungai Moskva. Sebuah parit yang sebelumnya memisahkan lapangan ini dari Kremlin telah ditutup dan diubah menjadi permukaan jalan pada tahun 1812.
+Lapangan Merah adalah salah satu lapangan tertua dan terbesar di Moskow, Rusia. Lapangan ini terletak di pusat bersejarah Moskow, tepat di sepanjang dinding timur Kremlin. Tempat ini merupakan tengara paling terkemuka di kota tersebut, dengan bangunan-bangunan terkenal seperti Katedral Santo Basil, Mausoleum Lenin, Museum Sejarah Negara, dan pusat perbelanjaan GUM. Lapangan ini telah ditetapkan sebagai Situs Warisan Dunia UNESCO sejak tahun 1990. Lapangan Merah pernah menjadi lokasi berbagai peristiwa, mulai dari eksekusi, demonstrasi, kerusuhan, hingga parade dan pidato. Dengan luas hampir 73.000 meter persegi, lapangan ini terletak tepat di sebelah timur Kremlin dan di sebelah utara Sungai Moskva. Sebuah parit yang sebelumnya memisahkan lapangan ini dari Kremlin telah ditutup dan diubah menjadi permukaan jalan pada tahun 1812.
 ## Sejarah
 ## Sebelum abad ke-18
 Sisi timur segitiga Kremlin, terletak berdekatan dengan Lapangan Merah dan terletak di antara sungai Moskva dan Sungai Neglinnaya, dianggap sebagai sisi Kremlin yang paling rentan untuk diserang, karena tidak dilindungi oleh sungai maupun alam lainnya. Oleh karena itu, tembok Kremlin dibangun dengan ketinggian tertinggi di sisi ini, dan arsitek Italia yang terlibat dalam pembangunan benteng ini meyakinkan Ivan III untuk membersihkan area di luar tembok untuk menciptakan lapangan menembak.

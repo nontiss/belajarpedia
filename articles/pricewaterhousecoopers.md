@@ -1,14 +1,14 @@
 ---
 title: PricewaterhouseCoopers
 category: PricewaterhouseCoopers
-summary: PricewaterhouseCoopers adalah sebuah jaringan jasa profesional multinasional, yang beroperasi sebagai sebuah kemitraan dengan merek PwC .
-tags: pricewaterhousecoopers, perusahaan britania raya, firma akuntansi
+summary: PricewaterhouseCoopers adalah sebuah jaringan jasa profesional multinasional, yang beroperasi sebagai sebuah kemitraan dengan merek PwC.
+tags: perusahaan britania raya, firma akuntansi
 ---
 
-PricewaterhouseCoopers adalah sebuah jaringan jasa profesional multinasional, yang beroperasi sebagai sebuah kemitraan dengan merek PwC . PwC adalah jaringan jasa profesional terbesar di dunia dan dianggap sebagai salah satu dari empat firma akuntansi terbesar di dunia, bersama Deloitte, EY, dan KPMG.
+PricewaterhouseCoopers adalah sebuah jaringan jasa profesional multinasional, yang beroperasi sebagai sebuah kemitraan dengan merek PwC. PwC adalah jaringan jasa profesional terbesar di dunia dan dianggap sebagai salah satu dari empat firma akuntansi terbesar di dunia, bersama Deloitte, EY, dan KPMG.
 PwC beroperasi di 742 lokasi yang tersebar di 157 negara, dengan 276.000 pegawai. Pendapatan PwC pada tahun fiskal 2019 adalah $42,4 miliar, dengan rincian $17,4 miliar didapatkan dari praktik Penjaminan, $10,7 miliar didapatkan dari praktik Pajak dan Hukum, dan $14,4 miliar didapatkan dari praktik Penasihatan.
 PricewaterhouseCoopers dibentuk pada tahun 1998 melalui penggabungan dua firma akuntansi, yakni Coopers & Lybrand dan Price Waterhouse.
-PricewaterhouseCoopers International Limited , yang berkantor pusat di London, Inggris, bertindak sebagai koordinator dari jaringan global PwC. Perusahaan tersebut mengelola merek PwC, serta mengembangkan kebijakan dan inisiatif untuk menciptakan pendekatan yang serupa dan terkoordinasi di sejumlah bidang, seperti risiko, kualitas, dan strategi. Perusahaan tersebut juga tidak menyediakan layanan untuk klien.
+PricewaterhouseCoopers International Limited, yang berkantor pusat di London, Inggris, bertindak sebagai koordinator dari jaringan global PwC. Perusahaan tersebut mengelola merek PwC, serta mengembangkan kebijakan dan inisiatif untuk menciptakan pendekatan yang serupa dan terkoordinasi di sejumlah bidang, seperti risiko, kualitas, dan strategi. Perusahaan tersebut juga tidak menyediakan layanan untuk klien.
 , PwC adalah perusahaan swasta terbesar kelima di Amerika Serikat.
 ## Sejarah
 Perusahaan ini dibentuk pada tahun 1998 saat Coopers & Lybrand bergabung dengan Price Waterhouse. Pada tahun 1980, Coopers & Lybrand mengembangkan keahliannya di bidang insolvensi dengan mengakuisisi Cork Gully, sebuah firma asal Britania Raya yang terkemuka di bidang tersebut. Pada tahun 1990, di sejumlah negara, termasuk di Britania Raya, Coopers & Lybrand bergabung dengan Deloitte, Haskins & Sells untuk membentuk Coopers & Lybrand Deloitte,
@@ -26,8 +26,8 @@ PwC lalu mulai membangun kembali praktik konsultansinya dengan mengakuisisi Para
 Pada tanggal 30 Oktober 2013, PwC mengumumkan bahwa mereka akan mengakuisisi Booz & Company, termasuk nama dan 300 mitranya, apabila pemungutan suara oleh mitra Booz & Company pada bulan Desember 2013 menyetujui rencana tersebut. Pada tanggal 3 April 2014, Booz & Company resmi digabung ke PwC untuk membentuk Strategy&.
 Pada tanggal 4 November 2013, PwC resmi mengakuisisi BGT Partners, sebuah konsultan digital yang baru berusia 17 tahun.
 ## Bacaan lebih lanjut
-- True and Fair: A History of Price Waterhouse , Jones, E., 1995, Hamish Hamilton,
-- An Early History of Coopers & Lybrand , 1984, Garland Publishing Inc.,
+- True and Fair: A History of Price Waterhouse, Jones, E., 1995, Hamish Hamilton,
+- An Early History of Coopers & Lybrand, 1984, Garland Publishing Inc.,
 - Accounting for Success: A History of Price Waterhouse in America 1890–1990 (1992)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/PricewaterhouseCoopers

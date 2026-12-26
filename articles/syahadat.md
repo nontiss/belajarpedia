@@ -1,15 +1,15 @@
 ---
 title: Syahadat
 category: Ucapan Islami
-summary: Syahadat ( ) adalah asas dan dasar dari lima rukun Islam, juga sebagai ruh, inti dan landasan seluruh ajaran Islam. Pengucapan dua kalimat syahadat menjadi syarat pertama bagi seseorang untuk menjadi muslim.
-tags: ucapan islami, rukun islam, tauhid, syahadat
+summary: Syahadat adalah asas dan dasar dari lima rukun Islam, juga sebagai ruh, inti dan landasan seluruh ajaran Islam. Pengucapan dua kalimat syahadat menjadi syarat pertama bagi seseorang untuk menjadi muslim.
+tags: rukun islam, tauhid, syahadat
 ---
 
-Syahadat ( ) adalah asas dan dasar dari lima rukun Islam, juga sebagai ruh, inti dan landasan seluruh ajaran Islam. Pengucapan dua kalimat syahadat menjadi syarat pertama bagi seseorang untuk menjadi muslim. Syahadat terbagi menjadi dua bagian, yaitu syahadat ketauhidan dan syahadat kerasulan. Syahadat mengandung nilai penetapan misi yang merupakan bagian dari prinsip ketangguhan pribadi. Pernyataan di dalam syahadat dapat menjadi batal oleh amalan tertentu. Jenis amalan ini dapat berbentuk perkataan, perbuatan, atau keyakinan yang menimbulkan keraguan atas syahadat itu sendiri.
+Syahadat adalah asas dan dasar dari lima rukun Islam, juga sebagai ruh, inti dan landasan seluruh ajaran Islam. Pengucapan dua kalimat syahadat menjadi syarat pertama bagi seseorang untuk menjadi muslim. Syahadat terbagi menjadi dua bagian, yaitu syahadat ketauhidan dan syahadat kerasulan. Syahadat mengandung nilai penetapan misi yang merupakan bagian dari prinsip ketangguhan pribadi. Pernyataan di dalam syahadat dapat menjadi batal oleh amalan tertentu. Jenis amalan ini dapat berbentuk perkataan, perbuatan, atau keyakinan yang menimbulkan keraguan atas syahadat itu sendiri.
 ## Etimologi
-Syahadat berasal dari kata bahasa Arab yaitu ( ) yang artinya " ia telah menyaksikan" . Kalimat itu dalam syariat Islam adalah sebuah pernyataan kepercayaan sekaligus pengakuan akan keesaan Tuhan (Allah) dan Muhammad sebagai rasulNya.
+Syahadat berasal dari kata bahasa Arab yaitu yang artinya " ia telah menyaksikan". Kalimat itu dalam syariat Islam adalah sebuah pernyataan kepercayaan sekaligus pengakuan akan keesaan Tuhan (Allah) dan Muhammad sebagai rasulNya.
 ## Kalimat
-Syahadat disebut juga dengan Syahadatain karena terdiri dari 2 kalimat (Dalam bahasa arab Syahadatain berarti 2 kalimat Syahadat). Kalimat pertama merupakan syahadah at-tauhid , dan kalimat kedua merupakan syahadah ar-rasul .
+Syahadat disebut juga dengan Syahadatain karena terdiri dari 2 kalimat (Dalam bahasa arab Syahadatain berarti 2 kalimat Syahadat). Kalimat pertama merupakan syahadah at-tauhid, dan kalimat kedua merupakan syahadah ar-rasul.
 Kedua kalimat syahadat itu adalah:
 - Kalimat pertama:
 - ʾašhadu ʾan lā ʾilāha ʾillā -llāh
@@ -74,7 +74,7 @@ Bagi penganut agama Islam, kedua kalimat syahadat memiliki makna sebagai berikut
 Dikutip dari kitab Nawaqidhul Islam (makna harfiah: pembatal-pembatal Islam) karya Syaikh Muhammad bin 'Abdul Wahhab, pembatal keislaman ada 10:
 1. Menyekutukan Allah (syirk).
 Yaitu menjadikan sekutu atau menjadikannya sebagai perantara antara dirinya dengan Allah.
-Contoh: Berdo’a, memohon syafa'at (kecuali Rasulullah SAW karena diizinkan Allah ), bertawakal, beristighatsah, bernadzar, menyembelih yang ditujukan kepada selain Allah, dengan keyakinan bahwa para sesembahan selain Allah itu dapat menolak bahaya atau dapat mendatangkan manfaat.
+Contoh: Berdo’a, memohon syafa'at (kecuali Rasulullah SAW karena diizinkan Allah), bertawakal, beristighatsah, bernadzar, menyembelih yang ditujukan kepada selain Allah, dengan keyakinan bahwa para sesembahan selain Allah itu dapat menolak bahaya atau dapat mendatangkan manfaat.
 Dalil: An-Nisa':48, Al-Ma'idah:72, dan lain-lain.
 2. Membuat perantara antara dirinya dengan Allah.
 Yaitu dengan berdo’a, memohon syafa’at, serta bertawakal kepada mereka.

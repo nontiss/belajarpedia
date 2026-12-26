@@ -2,7 +2,7 @@
 title: Trenggalek, Trenggalek
 category: DAS Brantas
 summary: Kecamatan Trenggalek, juga sering disebut Trenggalek Kota, adalah sebuah kecamatan yang menjadi ibu kota Kabupaten Trenggalek, Provinsi Jawa Timur, Indonesia.
-tags: das brantas, ibu kota kabupaten di jawa timur, trenggalek
+tags: ibu kota kabupaten di jawa timur, trenggalek
 ---
 
 Kecamatan Trenggalek, juga sering disebut Trenggalek Kota, adalah sebuah kecamatan yang menjadi ibu kota Kabupaten Trenggalek, Provinsi Jawa Timur, Indonesia. Kecamatan Trenggalek dilalui jalan nasional strategis yang menghubungkan Tulungagung dengan Pacitan dan Ponorogo. Dibandingkan dengan ibu kota daerah lain di Jawa Timur, Trenggalek tergolong kota yang kecil. Walaupun begitu, Trenggalek memiliki pemandangan yang indah karena dikelilingi lahan sawah dan perbukitan yang hijau seperti Bukit Sinawang dan Jaas. Walaupun kecil, Kecamatan Trenggalek memiliki infrastruktur yang lengkap seperti alun-alun dan taman kota, masjid agung, pusat perbelanjaan, fasilitas olahraga, Stadion Menak Sopal, sekolah unggulan, dan lainnya. Kecamatan ini juga terdapat Hutan Kota Trenggalek di kaki Bukit Jaas yang disebut-sebut sebagai hutan kota terbesar di Jawa Timur.

@@ -1,11 +1,11 @@
 ---
 title: Mahendradatta
 category: Wangsa Isyana
-summary: Mahendradatta , juga dikenal di Bali dengan sebutan Gunapriya Dharmapatni , adalah puteri raja Sri Makutawangsawardhana dari wangsa Isyana (Kerajaan Medang).
-tags: wangsa isyana, kerajaan medang, raja bedahulu, mahendradatta
+summary: Mahendradatta, juga dikenal di Bali dengan sebutan Gunapriya Dharmapatni, adalah puteri raja Sri Makutawangsawardhana dari wangsa Isyana (Kerajaan Medang).
+tags: kerajaan medang, raja bedahulu, mahendradatta
 ---
 
-Mahendradatta , juga dikenal di Bali dengan sebutan Gunapriya Dharmapatni , adalah puteri raja Sri Makutawangsawardhana dari wangsa Isyana (Kerajaan Medang). Ia menikah dengan Udayana, raja Bali dari wangsa Warmadewa, yang kemudian memiliki beberapa orang putra, yaitu Airlangga yang kemudian menjadi raja di Jawa (Kerajaan Kahuripan). Putra-putranya yang lebih muda adalah Marakata Pangkaja (kemudian menjadi raja Bali setelah kematian Udayana) dan Anak Wungsu (naik ke takhta Bali setelah kematian Marakata). Di Bali, Mahendradatta dikaitkan dengan makhluk legendaris rangda.
+Mahendradatta, juga dikenal di Bali dengan sebutan Gunapriya Dharmapatni, adalah puteri raja Sri Makutawangsawardhana dari wangsa Isyana (Kerajaan Medang). Ia menikah dengan Udayana, raja Bali dari wangsa Warmadewa, yang kemudian memiliki beberapa orang putra, yaitu Airlangga yang kemudian menjadi raja di Jawa (Kerajaan Kahuripan). Putra-putranya yang lebih muda adalah Marakata Pangkaja (kemudian menjadi raja Bali setelah kematian Udayana) dan Anak Wungsu (naik ke takhta Bali setelah kematian Marakata). Di Bali, Mahendradatta dikaitkan dengan makhluk legendaris rangda.
 ## Kehidupan awal
 Gunapriyadharmapatni lahir pada 961 M dan tumbuh di istana Watugaluh, Jawa Timur. Dia adalah putri Jawa dari Dinasti Isyana di Jawa Timur, putri raja Sri Makutawangsawarddhana dari periode Kerajaan Medang akhir. Dia juga adalah saudara perempuan Raja Dharmawangsa dari Medang. Dia kemudian bertunangan dengan raja Bali Udayana, dan pindah ke pulau itu sebagai permaisuri dan mengambil nama Mahendradatta.
 ## Pernikahan dan Pemerintahan
@@ -16,6 +16,6 @@ Cerita rakyat Bali kurang lebih menyebutkan kisah hidup Mahendradatta yang terka
 Mahendradatta dikenal karena pengabdiannya pada Durga. Dia dipercaya membawa sekte Durga ke Bali dari Jawa. Meskipun Durga dikenal sebagai pendamping Siwa, dalam tradisi Jawa dan Bali kuno, Durga digambarkan memiliki sifat yang sengit, berbeda dengan shakti dan dewa lainnya; permaisuri Wisnu yang baik Lakshmi. Kultus Durga secara tradisional dikaitkan dengan pengorbanan, ilmu hitam dan sihir. Ini menyebabkan penggambarannya yang tidak populer, yang kemudian dikaitkan dengan Rangda, penyihir jahat dalam mitologi Bali.
 Setelah kematiannya pada 1011 M, dia didewakan dan digambarkan sebagai Durga Mahisashuramardini (Durga sebagai pembunuh setan-Banteng), dimakamkan di kuil di dalam Pura Bukit Dharma Durga Kutri, yang terletak di desa Buruan, Blahbatuh, Kabupaten Gianyar, Bali. Di dalam kompleks Bali ini, terdapat beberapa patung Hindu-Buddha yang berasal dari sekitar abad ke-10 hingga ke-13 M. Patung-patung ini tidak terbatas daripada penggambaran Amoghapasa, Ganesha, Bhatara, Durga Mahisasuramardhini, dan Buddha.
 ## Pustaka
-- Willard A. Hanna (2004). Bali Chronicles . Periplus, Singapore. .
+- Willard A. Hanna (2004). Bali Chronicles. Periplus, Singapore..
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Mahendradatta

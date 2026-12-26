@@ -2,10 +2,10 @@
 title: Jing Ke
 category: Kematian 227 SM
 summary: Jing Ke (荆轲) (?-227 SM)adalah seorang pendekar yang terkenal karena usahanya membunuh kaisar Qin Shihuang dari Dinasti Qin yang gagal.
-tags: kematian 227 sm, tokoh dinasti qin, pembunuh
+tags: tokoh dinasti qin, pembunuh
 ---
 
-Jing Ke (荆轲) (?-227 SM)adalah seorang pendekar yang terkenal karena usahanya membunuh kaisar Qin Shihuang dari Dinasti Qin yang gagal. Kisahnya tertulis pada Catatan Sejarah Agung yang ditulis Sima Qian dalam bab berjudul Biografi Para Pembunuh .
+Jing Ke (荆轲) (?-227 SM)adalah seorang pendekar yang terkenal karena usahanya membunuh kaisar Qin Shihuang dari Dinasti Qin yang gagal. Kisahnya tertulis pada Catatan Sejarah Agung yang ditulis Sima Qian dalam bab berjudul Biografi Para Pembunuh.
 Jing Ke bekerja pada Putra Mahkota Dan dari Yan atas rekomendasi Tian Guang. Dia sendiri sebenarnya berasal dari negara Wei, tetapi dia meninggalkan negara itu karena raja Wei tidak menghargai bakatnya. Setelah berkelana ke sana-ke mari, dia tiba di negara Yan dan bertemu dengan Tian Guang dan pemusik Gao Jianli yang menjadi temannya. Di sana Pangeran Dan memperlakukannya dengan terhormat, memberikannya rumah besar dan harta berlimpah.
 Putra Mahkota Dan dari Yan pernah dijadikan sandera dan tinggal di negara Qin, di sana dia diperlakukan buruk oleh Qin Shihuang. Dia kabur dan kembali ke Yan ketika Qin sedang sibuk berperang melawan negara Zhao. Setelah menyelesaikan urusan dengan Zhao, pasukan Qin mulai mengincar Yan dan bergerak ke perbatasannya. Melihat pasukannya bukan tandingan pasukan Qin, Pangeran Dan mengkonsultasikan hal ini dengan Tian Guang, mereka memutuskan untuk membunuh Kaisar Qin. Di sanalah Tian merekomendasikan temannya, Jing Ke untuk penjadi pelaksananya.
 Jing bertemu dengan Putra Mahkota Dan dari Yan dan membahas apa saja yang harus dilakukan untuk bisa mendekati Kaisar Qin dan membunuhnya. Jing mengusulkan agar dirinya pura-pura menyerah dengan membawa peta negara Yan dan kepala Fan Yuqi, jendral Qin yang membelot ke Yan. Jendral Fan sendiri bersedia berkorban dan melakukan bunuh diri, dia meminta Jing Ke untuk membalaskan dendam keluarganya yang telah dibantai oleh Kaisar Qin. Kini dengan peta dan kepala jendral Fan, Jing telah mempunyai alasan yang cukup kuat untuk mendekati Kaisar Qin.

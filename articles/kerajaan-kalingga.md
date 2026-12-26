@@ -1,16 +1,16 @@
 ---
 title: Kerajaan Kalingga
 category: Kerajaan di Nusantara
-summary: Kerajaan Kalingga ( ) dalam sumber Tiongkok disebut dengan Kerajaan Holing adalah kerajaan bercorak Hindu-Buddha yang pertama muncul di pesisir utara Jawa Tengah pada abad ke-5 hingga ke-7 Masehi.
-tags: kerajaan di nusantara, kerajaan di jawa tengah, kerajaan di jawa, kerajaan, kalingga
+summary: Kerajaan Kalingga dalam sumber Tiongkok disebut dengan Kerajaan Holing adalah kerajaan bercorak Hindu-Buddha yang pertama muncul di pesisir utara Jawa Tengah pada abad ke-5 hingga ke-7 Masehi.
+tags: kerajaan di jawa tengah, kerajaan di jawa, kerajaan, kalingga
 ---
 
-Kerajaan Kalingga ( ) dalam sumber Tiongkok disebut dengan Kerajaan Holing adalah kerajaan bercorak Hindu-Buddha yang pertama muncul di pesisir utara Jawa Tengah pada abad ke-5 hingga ke-7 Masehi.
+Kerajaan Kalingga dalam sumber Tiongkok disebut dengan Kerajaan Holing adalah kerajaan bercorak Hindu-Buddha yang pertama muncul di pesisir utara Jawa Tengah pada abad ke-5 hingga ke-7 Masehi.
 ## Historiografi
 Banyak Temuan arkeologis dan catatan sejarah dari kerajaan Kalingga ini dan penemuan yang besar adalah candi Bubrah di Jepara, dan lokasi ibu kota kerajaan Diperkirakan ada di suatu daerah antara Pekalongan dan Jepara saat ini. Ibu kota di Keling atau Sebuah tempat bernama Kecamatan Keling ditemukan di pantai utara Kabupaten Jepara, tetapi beberapa temuan arkeologis di dekat Kabupaten Pekalongan dan Batang menunjukkan bahwa Kabupaten Pekalongan adalah pelabuhan kuno, nama Pekalongan mungkin merupakan nama yang diubah dari Pe-Kaling-an. Kalingga ada antara abad ke-6 dan ke-7, dan itu adalah salah satu kerajaan Hindu-Buddha paling awal yang didirikan di Jawa Tengah.
 ## Sejarah
 ## Sumber lokal
-Nama Ho-ling diperkirakan muncul pada abad ke-4 (kemudian disebut Keling ) yang diperkirakan terletak di utara Jawa Tengah. Keterangan tentang Kerajaan Ho-ling didapat Juga dari catatan dari Tiongkok. Tidak terdapat sumber lokal atau peninggalan prasasti atas klaim ini. Pernah berkunjung sekitar Pada tahun 752, Kerajaan Ho-ling menjadi pesaing Kerajaan Kutai Martapura dan Kedatuan Sriwijaya karena kerajaan ini menjadi bagian jaringan perdagangan, bersama Kerajaan Melayu dan Kerajaan Tarumanagara Ketiga kerajaan tersebut menjadi pesaing kuat jaringan perdagangan Sriwijaya.
+Nama Ho-ling diperkirakan muncul pada abad ke-4 (kemudian disebut Keling) yang diperkirakan terletak di utara Jawa Tengah. Keterangan tentang Kerajaan Ho-ling didapat Juga dari catatan dari Tiongkok. Tidak terdapat sumber lokal atau peninggalan prasasti atas klaim ini. Pernah berkunjung sekitar Pada tahun 752, Kerajaan Ho-ling menjadi pesaing Kerajaan Kutai Martapura dan Kedatuan Sriwijaya karena kerajaan ini menjadi bagian jaringan perdagangan, bersama Kerajaan Melayu dan Kerajaan Tarumanagara Ketiga kerajaan tersebut menjadi pesaing kuat jaringan perdagangan Sriwijaya.
 ## Kisah Ratu Shima
 Terdapat kisah yang berkembang di Jawa Tengah mengenai seorang ratu legendaris yang menjunjung tinggi prinsip 'keadilan' dan 'kebenaran' dengan keras tanpa pandang bulu. Kisah legenda ini bercerita mengenai Ratu Shima yang mendidik rakyatnya agar selalu berlaku jujur dan menindak tegas kejahatan pencurian. Ia menerapkan hukuman yang tegas yaitu pemotongan tangan bagi siapa saja yang mencuri.
 Pada suatu ketika seorang raja dari seberang lautan mendengar mengenai kemasyhuran rakyat Kalingga yang terkenal jujur dan taat hukum. Untuk mengujinya ia meletakkan sekantung uang emas di persimpangan jalan dekat pasar. Tak ada seorang pun rakyat Kalingga yang berani menyentuh apalagi mengambil barang yang bukan miliknya. Hingga tiga tahun kemudian kantung itu disentuh oleh putra mahkota dengan kakinya. Ratu Shima demi menjunjung hukum menjatuhkan hukuman mati kepada putranya. Dewan menteri memohon agar Ratu mengampuni kesalahan putranya. Karena kaki sang pangeranlah yang menyentuh barang yang bukan miliknya, maka sang pangeran dijatuhi hukuman potong kaki.

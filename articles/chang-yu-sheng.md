@@ -1,11 +1,11 @@
 ---
 title: Chang Yu-Sheng
 category: Artikel mengandung aksara Han
-summary: Chang Yu-Sheng ( ; ) adalah seorang penyanyi, komponis, dan produser musik asal Taiwan. Salah satu prestasi utama Chang sebagai produser musik adalah penyanyi pop wanita, yaitu A-mei.
-tags: artikel mengandung aksara han, kelahiran 1966, kematian 1997, chang, sheng
+summary: Chang Yu-Sheng adalah seorang penyanyi, komponis, dan produser musik asal Taiwan. Salah satu prestasi utama Chang sebagai produser musik adalah penyanyi pop wanita, yaitu A-mei.
+tags: kelahiran 1966, kematian 1997, chang, sheng
 ---
 
-Chang Yu-Sheng ( ; ) adalah seorang penyanyi, komponis, dan produser musik asal Taiwan. Salah satu prestasi utama Chang sebagai produser musik adalah penyanyi pop wanita, yaitu A-mei.
+Chang Yu-Sheng adalah seorang penyanyi, komponis, dan produser musik asal Taiwan. Salah satu prestasi utama Chang sebagai produser musik adalah penyanyi pop wanita, yaitu A-mei.
 Saat mengemudi dengan kondisi fisik yang letih pada malam hari tanggal 21 Oktober 1997, Chang mengalami kecelakaan mobil yang fatal dan mengalami koma. Semenjak saat itu, Chang tidak pernah sadarkan diri dan pada tanggal 12 November pukul 23.48 waktu setempat di Rumah Sakit Mackay Tamsui, Chang menghembuskan napas terakhir setelah dirawat inap selama beberapa minggu.
 Chang dikenal sebagai salah satu penyanyi pria dalam industri musik Taiwan yang memiliki kemampuan vokal yang sangat baik. Kelebihan musikalnya mencakup kemampuan untuk menyanyikan lagu-lagu yang bernada tinggi dengan jelas tanpa menggunakan teknik vokal falsetto, menciptakan, meng-aransemen dan juga memproduseri album-albumnya sendiri, seperti 帶我去月球 (1992), 卡拉OK‧Live‧台北‧我 (1994), dan album terakhirnya 口是心非 (1997). Album 卡拉OK‧Live‧台北‧我 dan 口是心非 dikenal publik sebagai album yang memilik tingkat artistik yang tinggi dengan musik, lirik dan vokal yang jauh meninggalkan standar musik pada waktu itu.
 Berdasarkan diskografinya, termasuk performa sewaktu konser, Chang mampu mencapai nada-nada tinggi seperti nada A pada oktaf kelima (A5) dan nada D# pada oktaf keenam (D#6). Nada terendah yang pernah dicapainya adalah nada E pada oktaf kedua (E2).

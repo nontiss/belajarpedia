@@ -2,7 +2,7 @@
 title: Suez Crisis
 category: Suez Crisis
 summary: French prime minister Guy Mollet, outraged by Nasser's move, determined that he would not get his way.
-tags: suez crisis, 1956 in all-palestine (gaza), 1956 in egypt, crisis
+tags: 1956 in all-palestine, 1956 in egypt, crisis
 ---
 
 ## French response
@@ -36,9 +36,9 @@ A group of paratroopers under Ariel Sharon advanced to meet the 1st Brigade. Sha
 Abu Uwayulah, the road hub of the Sinai, was a key Israeli target.
 ## Air
 In air combat, Israeli aircraft shot down seven to nine Egyptian jets and lost one plane. On 1 November, Nasser ordered his pilots to disengage and fly their planes to bases in southern Egypt.
-Israeli Dassault Mystère fighter jets attacked a British warship, the , two days later as it patrolled the approaches to the Gulf of Aqaba after it was mistaken for an Egyptian Navy warship. Three crewmen were wounded. The ship used heavy anti-aircraft fire, and accounts differ about whether it shot down an attacking jet.
+Israeli Dassault Mystère fighter jets attacked a British warship, the, two days later as it patrolled the approaches to the Gulf of Aqaba after it was mistaken for an Egyptian Navy warship. Three crewmen were wounded. The ship used heavy anti-aircraft fire, and accounts differ about whether it shot down an attacking jet.
 ## Navy
-The Egyptian Navy's Ibrahim el Awal , an ex-British , was damaged by the Israeli navy and captured on 31 October after shelling Haifa. That day, the Egyptian frigate Domiat was also destroyed by a British light cruiser. On 4 November, a squadron of Egyptian motor torpedo boats attacked a British destroyer off the northeast coast of the Nile delta. Three torpedo boats were sunk, and the rest retreated. Dayan ordered the IDF to focus on breaking through, rather than reducing every Egyptian strongpoint. On the morning of 1 November, Israeli tanks encircled the city. Egyptian commander General al-Abd ordered his forces to abandon their posts outside Rafah and retreat into the city.
+The Egyptian Navy's Ibrahim el Awal, an ex-British, was damaged by the Israeli navy and captured on 31 October after shelling Haifa. That day, the Egyptian frigate Domiat was also destroyed by a British light cruiser. On 4 November, a squadron of Egyptian motor torpedo boats attacked a British destroyer off the northeast coast of the Nile delta. Three torpedo boats were sunk, and the rest retreated. Dayan ordered the IDF to focus on breaking through, rather than reducing every Egyptian strongpoint. On the morning of 1 November, Israeli tanks encircled the city. Egyptian commander General al-Abd ordered his forces to abandon their posts outside Rafah and retreat into the city.
 With Rafah more or less cut off and Israeli forces controlling the northern and eastern roads into the city, the 27th Armored Brigade went west to take al-Arish. On 2 November, Bar-Lev's forces took al-Arish.
 The IDF attacked the Egyptian defences outside Gaza City late on 1 November.
 The UN estimated that 447 to 550 Palestinian civilians were killed by Israeli troops during the first weeks of Israeli occupation of the strip. The manner in which these people were killed is disputed. A number of Palestinians were killed after the town of Khan Yunis was taken on 3 November. The director of the United Nations Relief and Works Agency later reported that 275 people were killed.
@@ -115,11 +115,11 @@ Future Canadian prime minister Lester B. Pearson, who received the Nobel Peace P
 The military lesson reinforced by the Suez War was that the desert favoured fluid, mobile operations and aerial interdiction. To operate in open desert without air supremacy was suicidal for Egyptian forces in the Sinai, and the Royal Marine helicopter assault at Port Said "showed promise as a technique for transporting troops into small landing zones".
 ## Works cited
 - Bromberger, Merry and Serge Secrets of Suez Sidgwick & Jackson London 1957 (translated from French Les Secrets de l'Expedition d'Egypte by James Cameron)
-- Doran, Michael. Ike's Gamble , Free Press. Oct.2016.
+- Doran, Michael. Ike's Gamble, Free Press. Oct.2016.
 - Pearson, Jonathan. (2002) Sir Anthony Eden and the Suez Crisis: Reluctant Gamble (Springer, 2002). online
 - Shlaim, Avi. "The Protocol of Sevres, 1956: Anatomy of a War Plot." International Affairs 73#3 1997, pp. 509–530. online.
 - Smith, Simon C. ed. Reassessing Suez 1956: New perspectives on the crisis and its aftermath (Routledge, 2016).
 - Troen, S. Ilan. "The Protocol of Sèvres: British/French/Israeli Collusion Against Egypt, 1956." Israel Studies 1.2 (1996): 122-139 online.
-- . Chapter 24 is devoted entirely to the Suez Crisis.
+-. Chapter 24 is devoted entirely to the Suez Crisis.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Suez_Crisis

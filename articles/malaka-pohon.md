@@ -1,12 +1,12 @@
 ---
 title: Malaka (pohon)
 category: Phyllanthus
-summary: adalah nama sejenis pohon yang buah nya sering diolah menjadi manisan dari genus Phyllanthus . Dalam bahasa Jawa disebut mlåkå atau kemlåkå .
-tags: phyllanthus, buah-buahan, tumbuhan obat, malaka, pohon
+summary: adalah nama sejenis pohon yang buah nya sering diolah menjadi manisan dari genus Phyllanthus. Dalam bahasa Jawa disebut mlåkå atau kemlåkå.
+tags: buah-buahan, tumbuhan obat, malaka, pohon
 ---
 
-adalah nama sejenis pohon yang buah nya sering diolah menjadi manisan dari genus Phyllanthus . Dalam bahasa Jawa disebut mlåkå atau kemlåkå . Kemungkinan nama ini berasal dari bahasa Sanskerta amalaka , yang kemudian diadopsi oleh berbagai bahasa lain, proto-bahasa bahasa Melayu yang kemudiaan bahasa Malaysia dan bahasa Indonesia.
-Di daerah lain, ia juga disebut; rheum (Ach.), balaka , balangka (Mng.), melaka, malaka (Mly.,Mal.), kemlåkå, mlåkå (Jw.), kemlaké, melaké (Btw.), mlakah (Mdr.), amla (Bl.), dan karsinta (Flores). Nama lainnya juga di antaranya mamla , amlaki , ammalaki , amala , nillika , nellikya , nellikai , dan aneka lainnya di pelbagai bahasa di seputar anak benua India. Dalam bahasa Inggris disebut sebagai Indian gooseberry .
+adalah nama sejenis pohon yang buah nya sering diolah menjadi manisan dari genus Phyllanthus. Dalam bahasa Jawa disebut mlåkå atau kemlåkå. Kemungkinan nama ini berasal dari bahasa Sanskerta amalaka, yang kemudian diadopsi oleh berbagai bahasa lain, proto-bahasa bahasa Melayu yang kemudiaan bahasa Malaysia dan bahasa Indonesia.
+Di daerah lain, ia juga disebut; rheum (Ach.), balaka, balangka (Mng.), melaka, malaka (Mly.,Mal.), kemlåkå, mlåkå (Jw.), kemlaké, melaké (Btw.), mlakah (Mdr.), amla (Bl.), dan karsinta (Flores). Nama lainnya juga di antaranya mamla, amlaki, ammalaki, amala, nillika, nellikya, nellikai, dan aneka lainnya di pelbagai bahasa di seputar anak benua India. Dalam bahasa Inggris disebut sebagai Indian gooseberry.
 Para pakar di Malaysia menduga bahwa nama pohon inilah yang menjadi asal-usul nama Kota Melaka, yang belakangan lalu diambil menjadi nama selat, Selat Malaka.
 ## Pemerian
 Pohon malaka mirip dengan pohon cerme, hanya saja lebih besar dan dapat mencapai 18 m tingginya. Berbatang bengkang-bengkok, dengan tajuk terbuka.

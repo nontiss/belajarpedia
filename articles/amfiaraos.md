@@ -2,7 +2,7 @@
 title: Amfiaraos
 category: Raja dalam mitologi Yunani
 summary: Dalam mitologi Yunani, Amfiaraos adalah anak dari Oekles dan Hipermnestra, dan suami dari Erifile. Amfiaraos adalah raja Argos bersama dengan Adrastus— iparnya dan Ifis. Amfiaraos adalah seorang peramal yang dihormati pada masanya.
-tags: raja dalam mitologi yunani, pahlawan dalam mitologi yunani, peramal dalam mitologi yunani, amfiaraos
+tags: pahlawan dalam mitologi yunani, peramal dalam mitologi yunani, amfiaraos
 ---
 
 Dalam mitologi Yunani, Amfiaraos adalah anak dari Oekles dan Hipermnestra, dan suami dari Erifile. Amfiaraos adalah raja Argos bersama dengan Adrastus— iparnya dan Ifis. Amfiaraos adalah seorang peramal yang dihormati pada masanya. Baik oleh Zeus dan Apollo, bahkan Zeus memberikan bakat kemampuan ramalannya kepada Amfiaraos. Dalam generasi sebelum terjadinya Perang Troya, Amfiaraos adalah salah satu pahlawan dalam Perburuan Babi liar Kalidon.

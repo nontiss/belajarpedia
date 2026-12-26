@@ -1,11 +1,11 @@
 ---
 title: Zaid bin Tsabit
 category: Sahabat Nabi
-summary: Zaid bin Tsabit an-Najjari al-Anshari (Arabic : زيد بن ثابت) adalah salah seorang sahabat Nabi Muhammad SAW dan merupakan penulis wahyu dan surat-surat Nabi.
-tags: sahabat nabi, pendukung utsman bin affan, tsabit
+summary: Zaid bin Tsabit an-Najjari al-Anshari (Arabic: زيد بن ثابت) adalah salah seorang sahabat Nabi Muhammad SAW dan merupakan penulis wahyu dan surat-surat Nabi.
+tags: pendukung utsman bin affan, tsabit
 ---
 
-Zaid bin Tsabit an-Najjari al-Anshari (Arabic : زيد بن ثابت) adalah salah seorang sahabat Nabi Muhammad SAW dan merupakan penulis wahyu dan surat-surat Nabi. Nasabnya adalah Zaid bin Tsabit bin Adh-Dhahhak bin Zaid bin Ludzan bin Amr bin Abdu Auf bin Ghanam bin Malik bin Taymullah al-Najjar bin Tsa'labah. Ibunya bernama an-Nawar bin Malik.
+Zaid bin Tsabit an-Najjari al-Anshari (Arabic: زيد بن ثابت) adalah salah seorang sahabat Nabi Muhammad SAW dan merupakan penulis wahyu dan surat-surat Nabi. Nasabnya adalah Zaid bin Tsabit bin Adh-Dhahhak bin Zaid bin Ludzan bin Amr bin Abdu Auf bin Ghanam bin Malik bin Taymullah al-Najjar bin Tsa'labah. Ibunya bernama an-Nawar bin Malik.
 Zaid bin Tsabit merupakan keturunan Bani Najjar, perkampungan di sekitar masjid Nabawi, yang mulai tinggal bersama Nabi Muhammad ketika ia hijrah ke Madinah. Ibunya kerap mengirimkan makan malam ke rumah Muhammad sehingga ia mendapat doa berkah. Rumah Nawar yang tinggi menjadi tempat adzan Bilal sebelum didirikan masjid Nabawi dengan tiang adzannya. Ia dikenal paling ahli dalam ilmu Faraidh (warisan).
 ## Kehidupan
 Ayahnya terbunuh sebelum hijrah pada Perang Bu'ats saat ia berusia 6 tahun, sehingga Zaid tumbuh sebagai anak yatim. Ketika berusia berusia 11 tahun, Zaid bin Tsabit dikabarkan telah dapat menghafal 11 surah Alquran. Saat Pertempuran Badar, Zaid ingin terlibat namun karena usianya masih 13 tahun sehingga Muhammad menolaknya. Ia pulang dengan sedih namun ditenangkan ibunya, Nawar.
@@ -19,7 +19,7 @@ Lalu datanglah Abu Hayyah Al-Mazini bersama beberapa orang dari kaum Anshar dan 
 ## Ulama
 Zaid bin Tsabit telah meriwayatkan sembilan puluh dua hadist, yang lima daripadanya disepakati bersama oleh Iman Bukhari dan Imam Muslim. Bukhari juga meriwayatkan empat hadist yang lainnya bersumberkan dari Zaid bin Tsabit, sementara Muslim meriwayatkan satu hadist lainnya yang bersumberkan dari Zaid bin Tsabit. Zaid bin Tsabit diakui sebagai ulama di Madinah yang keahliannya meliputi bidang fiqih, fatwa dan faraidh (waris).
 Yang meriwayatkan darinya antara lain: Abu Hurairah, Ibnu Abbas (keduanya juga membaca Al-Qur'an kepadanya), Ibnu Umar, Abu Sa'id Al-Khudri, Anas bin Malik, Sahl bin Sa'd, Abu Umamah bin Sahl, Abdullah bin Yazid Al-Khatmi, Marwan bin Al-Hakam, Sa'id bin Al-Musayyab, Qabishah bin Dzuaib, dua putranya: ahli fikih Kharijah dan Sulaiman, Aban bin Utsman, Atha' bin Yasar beserta saudaranya Sulaiman bin Yasar, Ubaid bin As-Sabbaq, Al-Qasim bin Muhammad, Urwah, Hujr Al-Madri, Thawus, Busr bin Sa'id, dan masih banyak lagi.
-Abu Abdurrahman, ia berkata: "Aku tidak pernah berbeda dengan Ali dalam satu pun bacaannya. Aku selalu mengumpulkan huruf-huruf bacaan Ali lalu aku bawa menemuinya Zaid pada musim-musim di Madinah. Mereka berdua tidak pernah berbeda kecuali dalam kata At-Tabut: Zaid membacanya dengan ha ( تابو ه ), sedangkan Ali membacanya dengan ta ( تابو ت )."
+Abu Abdurrahman, ia berkata: "Aku tidak pernah berbeda dengan Ali dalam satu pun bacaannya. Aku selalu mengumpulkan huruf-huruf bacaan Ali lalu aku bawa menemuinya Zaid pada musim-musim di Madinah. Mereka berdua tidak pernah berbeda kecuali dalam kata At-Tabut: Zaid membacanya dengan ha (تابو ه), sedangkan Ali membacanya dengan ta (تابو ت)."
 Putra-putri Zaid antara lain: Kharijah, Sulaiman, Yahya, Umarah, Ismail, As'ad, Ubadah, Ishaq, Hasanah, Umrah, Ummu Ishaq, dan Ummu Kultsum. Ibu mereka adalah Ummu Sa'd binti Sa'd bin Ar-Rabi', salah seorang peserta Perang Badar.
 ## Kematian
 Zaid bin Tsabit meninggal tahun 45 Hijriyah. Putranya, Kharijah bin Zaid, menjadi seorang tabi'in besar dan salah satu di antara tujuh ulama fiqih Madinah pada masanya. Marwan telah menshalatkannya, para wanita dari kawasan Al-Awali turun, begitu pula para wanita Anshar berdatangan. Kharijah berusaha mengingatkan mereka kepada Allah: "Janganlah kalian menangisinya." Mereka menjawab: "Kami tidak akan mendengarkanmu, kami akan menangisinya selama tiga hari." Dan mereka pun mengalahkannya.

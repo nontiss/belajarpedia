@@ -2,7 +2,7 @@
 title: Penaklukan Inggris oleh Norman
 category: Sejarah Inggris
 summary: Penaklukan Inggris oleh Norman adalah invasi dan pendudukan Inggris yang dilancarkan oleh pasukan Norman, Breton, dan Prancis yang dipimpin oleh Adipati Normandy William II (yang kelak dijuluki William sang Penakluk) pada abad ke-11.
-tags: sejarah inggris, penaklukan, inggris, norman
+tags: penaklukan, inggris, norman
 ---
 
 Penaklukan Inggris oleh Norman adalah invasi dan pendudukan Inggris yang dilancarkan oleh pasukan Norman, Breton, dan Prancis yang dipimpin oleh Adipati Normandy William II (yang kelak dijuluki William sang Penakluk) pada abad ke-11.

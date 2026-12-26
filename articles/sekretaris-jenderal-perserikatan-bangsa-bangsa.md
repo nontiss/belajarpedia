@@ -2,7 +2,7 @@
 title: Sekretaris Jenderal Perserikatan Bangsa-Bangsa
 category: Sekretaris Jenderal Perserikatan Bangsa-Bangsa
 summary: Sekretaris Jenderal PBB adalah pimpinan Sekretariat PBB, yang menjalankan fungsi administratif dari PBB. Menurut Piagam PBB, Sekretaris Jenderal diangkat oleh Sidang Umum berdasarkan rekomendasi Dewan Keamanan.
-tags: sekretaris jenderal perserikatan bangsa-bangsa, sekretariat perserikatan bangsa-bangsa, daftar tokoh, sekretaris, jenderal
+tags: sekretariat perserikatan bangsa-bangsa, daftar tokoh, sekretaris, jenderal
 ---
 
 Sekretaris Jenderal PBB adalah pimpinan Sekretariat PBB, yang menjalankan fungsi administratif dari PBB. Menurut Piagam PBB, Sekretaris Jenderal diangkat oleh Sidang Umum berdasarkan rekomendasi Dewan Keamanan. Kualifikasi, proses, dan masa jabatannya tidak ditetapkan dan berlangsung berdasarkan tradisi yang berlangsung saja. Sekjen PBB saat ini adalah António Guterres yang diangkat pada 1 Januari 2017.

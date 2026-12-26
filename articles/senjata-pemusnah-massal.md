@@ -1,11 +1,11 @@
 ---
 title: Senjata pemusnah massal
 category: Senjata pemusnah massal
-summary: Senjata pemusnah massal (bahasa Inggris: weapon of mass destruction , disingkat WMD ) adalah senjata biologis, kimia, radiologis, nuklir, atau senjata lainnya yang dapat membunuh atau sangat membahayakan banyak orang atau menyebabkan kerusa
-tags: senjata pemusnah massal, pembunuhan massal, bencana akibat ulah manusia, senjata, pemusnah
+summary: Senjata pemusnah massal (bahasa Inggris: weapon of mass destruction, disingkat WMD) adalah senjata biologis, kimia, radiologis, nuklir, atau senjata lainnya yang dapat membunuh atau sangat membahayakan banyak orang atau menyebabkan kerusa
+tags: pembunuhan massal, bencana akibat ulah manusia, senjata, pemusnah
 ---
 
-Senjata pemusnah massal (bahasa Inggris: weapon of mass destruction , disingkat WMD ) adalah senjata biologis, kimia, radiologis, nuklir, atau senjata lainnya yang dapat membunuh atau sangat membahayakan banyak orang atau menyebabkan kerusakan besar pada struktur buatan (misalnya bangunan), struktur alam (misalnya gunung), atau biosfer. Ruang lingkup dan penggunaan istilah ini telah berevolusi dan diperdebatkan, sering kali lebih bermakna secara politis daripada teknis. Awalnya diciptakan untuk merujuk pada pengeboman udara dengan bahan peledak konvensional selama Perang Dunia II, istilah ini kemudian digunakan untuk merujuk pada persenjataan skala besar dari teknologi terkait peperangan, terutama biologis, kimia, radiologis, atau peperangan nuklir. Langkah-langkah perlindungan terhadap senjata pemusnah massal dikenal sebagai Pertahanan CBRN.
+Senjata pemusnah massal (bahasa Inggris: weapon of mass destruction, disingkat WMD) adalah senjata biologis, kimia, radiologis, nuklir, atau senjata lainnya yang dapat membunuh atau sangat membahayakan banyak orang atau menyebabkan kerusakan besar pada struktur buatan (misalnya bangunan), struktur alam (misalnya gunung), atau biosfer. Ruang lingkup dan penggunaan istilah ini telah berevolusi dan diperdebatkan, sering kali lebih bermakna secara politis daripada teknis. Awalnya diciptakan untuk merujuk pada pengeboman udara dengan bahan peledak konvensional selama Perang Dunia II, istilah ini kemudian digunakan untuk merujuk pada persenjataan skala besar dari teknologi terkait peperangan, terutama biologis, kimia, radiologis, atau peperangan nuklir. Langkah-langkah perlindungan terhadap senjata pemusnah massal dikenal sebagai Pertahanan CBRN.
 Sejarah peperangan biologis dan peperangan kimia berkisar dari zaman kuno hingga periode modern, dengan gas beracun yang digunakan dalam skala luas pada Perang Dunia I. Dalam Perang Dunia II, Amerika Serikat pertama kali mengembangkan senjata nuklir, dan menggunakannya dalam perang sebanyak dua kali, dalam pengeboman atom Hiroshima dan Nagasaki. Penggunaan gas oleh Nazi Jerman selama Holokaus menewaskan sekitar tiga juta orang, jumlah kematian terbesar akibat senjata kimia dalam sejarah. Kekaisaran Jepang menggunakan peperangan kimia dan biologis dalam skala besar di Tiongkok selama Perang Tiongkok-Jepang Kedua, menewaskan ratusan ribu orang.
 Selama Perang Dingin, Amerika Serikat dan Uni Soviet mengoperasikan program terbesar untuk senjata nuklir, kimia, dan biologis dalam sejarah. Perlombaan senjata nuklir menyaksikan produksi puluhan ribu senjata termonuklir dan sistem pengiriman seperti rudal balistik antarbenua. Program senjata kimia mereka berfokus pada sarin, VX/VR, dan gas mustard. Bioteknologi digunakan oleh kedua negara untuk meningkatkan patogen, seperti agen mematikan yang menyebabkan antraks dan agen pelumpuh yang menyebabkan glanders. Kedua negara sempat menguji senjata radiologis, tetapi tidak ada negara yang diketahui telah memproduksinya secara massal atau menggunakannya. Program Pengurangan Ancaman Koperasi Nunn–Lugar AS sebagian besar berhasil dalam mengamankan infrastruktur dan personel senjata pemusnah massal eks-Uni Soviet setelah pembubaran Uni Soviet, dan denuklirisasi Belarus, Ukraina, dan Kazakhstan.
 Serangan sarin kereta bawah tanah Tokyo 1995, Serangan 11 September, dan Serangan antraks 2001 membawa kekhawatiran yang meningkat terhadap senjata pemusnah massal dan terorisme. Irak Ba'atsis telah melakukan serangan agen mustard dan saraf dalam Perang Iran–Irak, menewaskan ribuan warga sipil dan tentara. Menyusul krisis perlucutan senjata Irak pada awal tahun 2000-an, klaim palsu oleh koalisi yang dipimpin AS bahwa Irak mempertahankan program senjata pemusnah massalnya memainkan peran utama dalam membenarkan invasi Irak 2003. Suriah Ba'atsis menggunakan senjata kimia selama perang saudara Suriah, menewaskan ribuan orang dan memicu serangan udara yang dipimpin AS pada 2017 dan 2018.
@@ -76,11 +76,11 @@ Pelaku Pengeboman Maraton Boston yang selamat, Dzhokhar Tsarnaev, didakwa pada J
 ## Hukum internasional
 Pengembangan dan penggunaan WMD diatur oleh beberapa konvensi dan perjanjian internasional.
 Legenda tabel:
-- A : Penggunaan kelas senjata dalam pertempuran ( Action/Use )
-- T : Pengujian kelas senjata ( Testing )
-- P : Kepemilikan/penimbunan/penempatan/pengerahan kelas senjata ( Possession )
-- : Penggunaan kelas senjata ini dilarang dalam beberapa keadaan bagi para pihak
-- : Penggunaan kelas senjata ini dilarang secara komprehensif bagi para pihak
+- A: Penggunaan kelas senjata dalam pertempuran (Action/Use)
+- T: Pengujian kelas senjata (Testing)
+- P: Kepemilikan/penimbunan/penempatan/pengerahan kelas senjata (Possession)
+-: Penggunaan kelas senjata ini dilarang dalam beberapa keadaan bagi para pihak
+-: Penggunaan kelas senjata ini dilarang secara komprehensif bagi para pihak
 ## Penggunaan, kepemilikan, dan akses
 ## Senjata nuklir
 Senjata nuklir menggunakan energi di dalam inti atom untuk menciptakan ledakan besar. Tujuan ini dicapai melalui fisi dan fusi nuklir.
@@ -96,7 +96,7 @@ Beberapa komentator mengklasifikasikan beberapa atau semua penggunaan senjata nu
 ## Politik Amerika Serikat
 Karena efek WMD yang berpotensi tidak pandang bulu, ketakutan akan serangan WMD telah membentuk kebijakan politik dan kampanye, memupuk gerakan sosial, dan telah menjadi tema sentral dari banyak film. Dukungan untuk tingkat pengembangan dan kontrol WMD yang berbeda bervariasi secara nasional dan internasional. Namun pemahaman tentang sifat ancaman tidak tinggi, sebagian karena penggunaan istilah tersebut yang tidak tepat oleh para politisi dan media.
 Ketakutan akan WMD, atau ancaman yang berkurang dengan kepemilikan WMD, telah lama digunakan untuk mengatalisasi dukungan publik terhadap berbagai kebijakan WMD. Mereka termasuk mobilisasi pengampanye pro- dan anti-WMD, dan menghasilkan dukungan politik populer. Istilah WMD dapat digunakan sebagai kata kunci yang kuat atau untuk menghasilkan budaya ketakutan. Istilah ini juga digunakan secara ambigu, terutama dengan tidak membedakan antara berbagai jenis WMD.
-Iklan komersial televisi yang disebut Daisy , yang mempromosikan pencalonan presiden dari Partai Demokrat Lyndon Johnson pada Pemilihan umum Presiden Amerika Serikat 1964, menggunakan ketakutan akan perang nuklir dan menjadi elemen dalam terpilihnya Johnson setelahnya.
+Iklan komersial televisi yang disebut Daisy, yang mempromosikan pencalonan presiden dari Partai Demokrat Lyndon Johnson pada Pemilihan umum Presiden Amerika Serikat 1964, menggunakan ketakutan akan perang nuklir dan menjadi elemen dalam terpilihnya Johnson setelahnya.
 Kemudian, Presiden Amerika Serikat George W. Bush menggunakan ancaman potensi WMD di Irak sebagai pembenaran untuk invasi Irak 2003. Referensi luas untuk WMD Irak secara umum dipandang sebagai elemen argumen Presiden Bush.
 Lebih dari 500 amunisi yang mengandung agen mustard dan sarin ditemukan di seluruh Irak sejak 2003; amunisi tersebut dibuat pada 1980-an dan tidak lagi dapat digunakan seperti tujuan semula karena korosi.
 American Heritage Dictionary mendefinisikan senjata pemusnah massal sebagai: "senjata yang dapat menyebabkan kehancuran luas atau membunuh sejumlah besar orang, terutama senjata nuklir, kimia, atau biologis." Dengan kata lain, itu tidak harus berupa senjata nuklir, biologis, atau kimia (NBC). Sebagai contoh, Dzhokhar Tsarnaev, salah satu pelaku Pengeboman Maraton Boston, didakwa berdasarkan undang-undang Amerika Serikat 18 U.S.C. 2332A karena menggunakan senjata pemusnah massal dan itu adalah sebuah bom panci presto. Dengan kata lain, itu adalah senjata yang menyebabkan kematian dan kehancuran skala besar, tanpa menjadi senjata NBC.
@@ -108,7 +108,7 @@ Dalam studi terpisah yang diterbitkan pada tahun 2005, sekelompok peneliti menil
 - Ketika orang mengabaikan koreksi, mereka melakukannya terlepas dari seberapa yakin mereka bahwa koreksi itu terjadi.
 Sebuah jajak pendapat yang dilakukan antara Juni dan September 2003 menanyakan kepada orang-orang apakah mereka berpikir bukti WMD telah ditemukan di Irak sejak perang berakhir. Mereka juga ditanya sumber media mana yang mereka andalkan. Mereka yang memperoleh berita terutama dari Fox News tiga kali lebih mungkin percaya bahwa bukti WMD telah ditemukan di Irak daripada mereka yang mengandalkan PBS dan NPR untuk berita mereka, dan sepertiga lebih mungkin daripada mereka yang terutama menonton CBS.
 Berdasarkan serangkaian jajak pendapat yang diambil dari Juni–September 2003.
-Pada tahun 2006, Fox News melaporkan klaim dari dua anggota parlemen dari Partai Republik bahwa WMD telah ditemukan di Irak, berdasarkan porsi yang tidak dirahasiakan dari laporan oleh Pusat Intelijen Darat Nasional. Mengutip dari laporan tersebut, Senator Rick Santorum mengatakan "Sejak 2003, pasukan koalisi telah memulihkan sekitar 500 munisi senjata yang mengandung agen saraf mustard atau sarin yang terdegradasi". Menurut David Kay, yang muncul di hadapan Komite Angkatan Bersenjata DPR AS untuk membahas munisi yang sangat berkarat ini, amunisi tersebut adalah sisa-sisa, berusia bertahun-tahun, disimpan secara tidak benar atau dihancurkan oleh orang Irak. Charles Duelfer setuju, menyatakan di acara NPR Talk of the Nation : "Ketika saya menjalankan ISG – Grup Survei Irak – kami menemukan beberapa dari mereka yang telah diubah menjadi IED ini, perangkat peledak rakitan. Tapi mereka adalah bahaya lokal. Mereka bukan, Anda tahu, senjata pemusnah massal yang utama."
+Pada tahun 2006, Fox News melaporkan klaim dari dua anggota parlemen dari Partai Republik bahwa WMD telah ditemukan di Irak, berdasarkan porsi yang tidak dirahasiakan dari laporan oleh Pusat Intelijen Darat Nasional. Mengutip dari laporan tersebut, Senator Rick Santorum mengatakan "Sejak 2003, pasukan koalisi telah memulihkan sekitar 500 munisi senjata yang mengandung agen saraf mustard atau sarin yang terdegradasi". Menurut David Kay, yang muncul di hadapan Komite Angkatan Bersenjata DPR AS untuk membahas munisi yang sangat berkarat ini, amunisi tersebut adalah sisa-sisa, berusia bertahun-tahun, disimpan secara tidak benar atau dihancurkan oleh orang Irak. Charles Duelfer setuju, menyatakan di acara NPR Talk of the Nation: "Ketika saya menjalankan ISG – Grup Survei Irak – kami menemukan beberapa dari mereka yang telah diubah menjadi IED ini, perangkat peledak rakitan. Tapi mereka adalah bahaya lokal. Mereka bukan, Anda tahu, senjata pemusnah massal yang utama."
 Kemudian, WikiLeaks akan menunjukkan bahwa WMD jenis ini terus ditemukan seiring berlanjutnya pendudukan Irak.
 Banyak agen berita, termasuk Fox News, melaporkan kesimpulan CIA bahwa, berdasarkan investigasi Grup Survei Irak, WMD belum ditemukan di Irak.
 ## Persepsi publik
@@ -126,7 +126,7 @@ Istilah; "Weapon of Mass Destruction", kata demi kata, disuarakan dalam acara te
 ## Simbol bahaya umum
 ## Senjata radioaktif atau simbol bahaya
 Simbol radioaktivitas internasional (juga dikenal sebagai trefoil) pertama kali muncul pada tahun 1946, di Laboratorium Radiasi Universitas California, Berkeley. Pada saat itu, simbol tersebut digambarkan dengan warna magenta, dan ditempatkan pada latar belakang biru.
-Simbol ini digambar dengan lingkaran pusat berjejari R , bilah-bilahnya memiliki jejari internal 1,5 R dan jejari eksternal 5 R , serta dipisahkan satu sama lain sebesar 60°. Simbol ini dimaksudkan untuk mewakili atom yang memancarkan radiasi.
+Simbol ini digambar dengan lingkaran pusat berjejari R, bilah-bilahnya memiliki jejari internal 1,5 R dan jejari eksternal 5 R, serta dipisahkan satu sama lain sebesar 60°. Simbol ini dimaksudkan untuk mewakili atom yang memancarkan radiasi.
 Badan Energi Atom Internasional menemukan bahwa simbol radiasi trefoil tidak intuitif dan dapat ditafsirkan secara bervariasi oleh mereka yang tidak berpendidikan tentang maknanya; oleh karena itu, perannya sebagai peringatan bahaya terkompromi karena tidak secara jelas menunjukkan "bahaya" bagi banyak orang non-Barat dan anak-anak yang menemukannya. Sebagai hasil dari penelitian, sebuah simbol bahaya radiasi baru (ISO 21482) dikembangkan pada tahun 2007 untuk ditempatkan di dekat bagian paling berbahaya dari sumber radiasi yang menampilkan tengkorak, seseorang yang berlari menjauh, dan menggunakan latar belakang merah daripada kuning.
 Latar belakang merah dimaksudkan untuk menyampaikan bahaya yang mendesak, dan tanda tersebut dimaksudkan untuk digunakan pada peralatan di mana radiasi pengion yang sangat kuat dapat ditemui jika perangkat tersebut dibongkar atau dirusak. Penggunaan tanda yang dimaksudkan bukan di tempat di mana pengguna normal akan melihatnya, tetapi di tempat di mana tanda itu akan dilihat oleh seseorang yang telah mulai membongkar perangkat atau peralatan yang memancarkan radiasi. Tujuan dari tanda tersebut adalah untuk memperingatkan orang-orang seperti pekerja logam rongsokan untuk menghentikan pekerjaan dan meninggalkan area tersebut.
 ## Senjata biologis atau simbol bahaya
@@ -135,8 +135,8 @@ Menurut Charles Dullin, seorang insinyur kesehatan lingkungan yang berkontribusi
 ## Definisi dan asal-usul
 - "WMD: Words of mass dissemination" (12 Februari 2003), BBC News.
 - Bentley, Michelle, "War and/of Worlds: Constructing WMD in U.S. Foreign Policy", Security Studies 22 (Jan. 2013), 68–97.
-- Michael Evans, "What makes a weapon one of mass destruction?" (6 Februari 2004), The Times .
-- Bruce Schneier, "Definition of 'Weapon of Mass Destruction'" (6 April 2009), Schneier on Security .
+- Michael Evans, "What makes a weapon one of mass destruction?" (6 Februari 2004), The Times.
+- Bruce Schneier, "Definition of 'Weapon of Mass Destruction'" (6 April 2009), Schneier on Security.
 - Stefano Felician, Le armi di distruzione di massa, CEMISS, Roma, 2010,
 ## Hukum internasional
 - Resolusi Dewan Keamanan Perserikatan Bangsa-Bangsa 1540
@@ -144,7 +144,7 @@ Menurut Charles Dullin, seorang insinyur kesehatan lingkungan yang berkontribusi
 - Joanne Mariner, "FindLaw Forum: Weapons of mass destruction and international law's principle that civilians cannot be targeted" (20 November 2001), CNN.
 ## Kepatuhan terhadap rezim SPM global
 ## Media
-- , oleh Susan D. Moeller, Center for International and Security Studies at Maryland, 2004.
+-, oleh Susan D. Moeller, Center for International and Security Studies at Maryland, 2004.
 ## Etika
 ## Persepsi publik
 - Steven Kull et al., Americans on WMD Proliferation (15 April 2004), survei Program on International Policy Attitudes/Knowledge Networks.

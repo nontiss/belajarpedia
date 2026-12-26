@@ -2,7 +2,7 @@
 title: Busra
 category: Suriah
 summary: Busra adalah sebuah kota di Suriah bagian selatan, wilayah provinsi Daraa. Berdasarkan sensus oleh Badan Pusat Statistik Syria (CBS), kota Busra asy-Syam memiliki populasi sebanyak 19.683 orang.
-tags: suriah, kota di timur tengah, busra
+tags: kota di timur tengah, busra
 ---
 
 Busra adalah sebuah kota di Suriah bagian selatan, wilayah provinsi Daraa. Berdasarkan sensus oleh Badan Pusat Statistik Syria (CBS), kota Busra asy-Syam memiliki populasi sebanyak 19.683 orang.

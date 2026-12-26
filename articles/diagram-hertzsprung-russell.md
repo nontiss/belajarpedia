@@ -1,11 +1,11 @@
 ---
 title: Diagram Hertzsprung-Russell
 category: Evolusi bintang
-summary: Diagram Hertzsprung-Russell atau diagram H-R (sering kali disebut juga sebagai diagram warna-magnitudo ) adalah diagram hubungan antara magnitudo mutlak/luminositas dan kelas spektrum bintang/indeks warna.
-tags: evolusi bintang, diagram, hertzsprung, russell
+summary: Diagram Hertzsprung-Russell atau diagram H-R (sering kali disebut juga sebagai diagram warna-magnitudo) adalah diagram hubungan antara magnitudo mutlak/luminositas dan kelas spektrum bintang/indeks warna.
+tags: diagram, hertzsprung, russell
 ---
 
-Diagram Hertzsprung-Russell atau diagram H-R (sering kali disebut juga sebagai diagram warna-magnitudo ) adalah diagram hubungan antara magnitudo mutlak/luminositas dan kelas spektrum bintang/indeks warna. Diagram ini dikembangkan secara terpisah oleh astronom Denmark, Eijnar Hertzsprung pada tahun 1911 dan astronom Amerika Serikat, Henry Norris Russell pada tahun 1913. Diagram ini sangat penting artinya dalam astrofisika terutama dalam bidang evolusi bintang.
+Diagram Hertzsprung-Russell atau diagram H-R (sering kali disebut juga sebagai diagram warna-magnitudo) adalah diagram hubungan antara magnitudo mutlak/luminositas dan kelas spektrum bintang/indeks warna. Diagram ini dikembangkan secara terpisah oleh astronom Denmark, Eijnar Hertzsprung pada tahun 1911 dan astronom Amerika Serikat, Henry Norris Russell pada tahun 1913. Diagram ini sangat penting artinya dalam astrofisika terutama dalam bidang evolusi bintang.
 ## Sejarah
 Pada awal abad 20, astronom sudah menyadari adanya keteraturan dalam klasifikasi Harvard sehingga bintang kelas O di satu ujung klasifikasi lebih terang secara intrinsik daripada bintang kelas lainnya hingga kelas M di ujung lainnya. Keteraturan ini mengarahkan astronom pada sebuah teori evolusi bintang (yang kini sudah tidak diakui lagi) yang menyatakan bahwa bintang memulai hidupnya sebagai bintang kelas O yang terang dan panas dan berakhir menjadi bintang kelas M yang dingin. Jika memang teori ini benar, maka pastilah ada keteraturan dalam hubungan antara luminositas/magnitudo mutlak dengan kelas spektrumnya.
 Ejnar Hertzsprung kemudian menganalisis bintang-bintang yang kelas spektrum dan magnitudo mutlaknya sudah diketahui dengan pasti, dan meng-konfirmasi hasilnya pada 1905. Hertzsprung menyajikan hasilnya hanya dalam bentuk tabel. Pada 1913, Henry Norris Russel, secara terpisah tiba pada kesimpulan yang sama dan menyajikan hasilnya dalam bentuk diagram. Lebih dari 200 bintang diplot dalam “diagram Russell”, dan hasilnya kebanyakan bintang berada dalam sebuah pita yang terentang dari kiri atas ke kanan bawah diagram.

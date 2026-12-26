@@ -2,7 +2,7 @@
 title: Kepala Staf TNI Angkatan Laut
 category: Tentara Nasional Indonesia Angkatan Laut
 summary: Kepala Staf TNI Angkatan Laut atau biasa disingkat sebagai KASAL atau KSAL adalah pejabat tertinggi di lingkungan Tentara Nasional Indonesia Angkatan Laut (TNI AL) yang berpusat di Markas Besar TNI Angkatan Laut.
-tags: tentara nasional indonesia angkatan laut, kepala staf tni angkatan laut, tokoh militer indonesia, kepala, angkatan
+tags: kepala staf tni angkatan laut, tokoh militer indonesia, kepala, angkatan
 ---
 
 Kepala Staf TNI Angkatan Laut atau biasa disingkat sebagai KASAL atau KSAL adalah pejabat tertinggi di lingkungan Tentara Nasional Indonesia Angkatan Laut (TNI AL) yang berpusat di Markas Besar TNI Angkatan Laut. Kepala Staf TNI Angkatan Laut bertanggung jawab kepada Panglima Tentara Nasional Indonesia.

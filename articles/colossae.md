@@ -1,23 +1,23 @@
 ---
 title: Colossae
 category: Colossae
-summary: Colossae ( ; ), sometimes called Colosse , also identified by medieval writers as Chonae (Greek: Χῶναι), was a city in Phrygia, in southern Asia Minor.
-tags: colossae, 1192 disestablishments, 1193 disestablishments
+summary: Colossae, sometimes called Colosse, also identified by medieval writers as Chonae (Greek: Χῶναι), was a city in Phrygia, in southern Asia Minor.
+tags: 1192 disestablishments, 1193 disestablishments
 ---
 
-Colossae ( ; ), sometimes called Colosse , also identified by medieval writers as Chonae (Greek: Χῶναι), was a city in Phrygia, in southern Asia Minor.
+Colossae, sometimes called Colosse, also identified by medieval writers as Chonae (Greek: Χῶναι), was a city in Phrygia, in southern Asia Minor.
 A significant city from the 5th century BC onwards, it was notable for its healing springs and, later, for its veneration of the Archangel Michael. The Epistle to the Colossians, an early Christian text which identifies its author as Paul the Apostle, is addressed to the church in Colossae. The city was part of the Roman and Byzantine province of Phrygia Pacatiana.
 ## Location and geography
 Colossae was in Phrygia, in Asia Minor. It was located southeast of Laodicea on the road through the Lycus Valley near the Lycus River at the foot of Mt. Cadmus, the highest mountain in Turkey's western Aegean Region, between the cities of Sardis and Celaenae, and southeast of the ancient city of Hierapolis. Herodotus said that at Colossae "the river Lycos falls into an opening of the earth and disappears from view, and then after an interval of about five furlongs it comes up to view again, and this river also flows into the Meander River". Ancient Colossae is situated in the modern province of Honaz, to the north of its later medieval counterpart of Chonae, with what remains of the buried ruins of Colossae ("the mound") lying to the north of Honaz.
 ## Origin and etymology of place name
-The medieval poet Manuel Philes incorrectly said that the name Colossae was connected to the Colossus of Rhodes. More recently, in an interpretation that ties Colossae to an Indo-European root that happens to be shared with the word kolossos , Jean-Pierre Vernant has connected the name to the idea of setting up a sacred space or shrine. Another proposal relates the name to the Greek kolazo 'to punish'.
+The medieval poet Manuel Philes incorrectly said that the name Colossae was connected to the Colossus of Rhodes. More recently, in an interpretation that ties Colossae to an Indo-European root that happens to be shared with the word kolossos, Jean-Pierre Vernant has connected the name to the idea of setting up a sacred space or shrine. Another proposal relates the name to the Greek kolazo 'to punish'.
 ## History
 ## Late Bronze Age
 The first mention of the city may be in a 17th-century BC Hittite inscription, which speaks of a city called Huwalušija, which some archeologists believe is a reference to early Colossae.
 ## Classical Age
 ## Persian period
 The 5th-century geographer Herodotus first mentions Colossae by name and said it was a "great city in Phrygia", which accommodates the Persian king Xerxes I while en route to wage war against the Greeks in the Greco-Persian Wars, showing the city had already reached a certain level of wealth and size by this time.
-Writing in the 5th century BC, Xenophon said Colossae was "a populous city, wealthy and of considerable magnitude". Strabo said the city drew great revenue from its sheep, and that the wool of Colossae gave its name to a colour, colossinus .
+Writing in the 5th century BC, Xenophon said Colossae was "a populous city, wealthy and of considerable magnitude". Strabo said the city drew great revenue from its sheep, and that the wool of Colossae gave its name to a colour, colossinus.
 In 396 BC, Colossae was the site of the execution of the rebellious Persian satrap Tissaphernes, who was lured there and slain by an agent of the party of Cyrus the Younger.
 ## Roman period
 By the 1st century it had dwindled greatly in size and significance. The city was decimated by an earthquake in the 60s AD, and was rebuilt independently of the support of Rome.
@@ -31,7 +31,7 @@ In 1070 Chonae was sacked by the Seljuk Afshin, who killed its residents, pillag
 In 1370 the metropolitanate of Chonae was assumed by Kytaion and in 1384 it was assumed by Laodicea, following the decline of its Christian population during the period of the Anatolian Beyliks.
 ## Modern study and archeology
 Most archeological attention has been focused on nearby Laodicea and Hierapolis. Excavations of Colossae began in 2021 led by Bariş Yener of Pammukale University in Denizli. The first several years involve surface surveys to analyze pottery and survey the landscape. They hope to start digging in 2023–24.
-The site exhibits a biconical acropolis almost high, and encompasses an area of almost . On the eastern slope there sits a theater which probably seated around 5,000 people, suggesting a total population of 25,000–30,000 people. The theater was probably built during the Roman period, and may be near an agora that abuts the cardo maximus , or the city's main north–south road. Ceramic finds around the theater confirm the city's early occupation in the third and second millennia BC. Northeast of the tell, and most likely outside the city walls, a necropolis displays Hellenistic tombs with two main styles of burial: one with an antecedent room connected to an inner chamber, and tumuli, or underground chambers accessed by stairs leading to the entrance. Outside the tell, there are also remains of sections of columns that may have marked a processional way, or the cardo . Today, the remains of one column marks the location where locals believe a church once stood, possibly that of Archangel Michael.
+The site exhibits a biconical acropolis almost high, and encompasses an area of almost. On the eastern slope there sits a theater which probably seated around 5,000 people, suggesting a total population of 25,000–30,000 people. The theater was probably built during the Roman period, and may be near an agora that abuts the cardo maximus, or the city's main north–south road. Ceramic finds around the theater confirm the city's early occupation in the third and second millennia BC. Northeast of the tell, and most likely outside the city walls, a necropolis displays Hellenistic tombs with two main styles of burial: one with an antecedent room connected to an inner chamber, and tumuli, or underground chambers accessed by stairs leading to the entrance. Outside the tell, there are also remains of sections of columns that may have marked a processional way, or the cardo. Today, the remains of one column marks the location where locals believe a church once stood, possibly that of Archangel Michael.
 ## Modern legacy
 The holiness and healing properties associated with the waters of Colossae during the Byzantine era continue to this day, particularly at a pool fed by the Lycus River at the Göz picnic grounds west of Colossae at the foot of Mt. Cadmus. Locals consider the water to be therapeutic.
 ## Notable people
@@ -39,7 +39,7 @@ The holiness and healing properties associated with the waters of Colossae durin
 - Archippus (died 1st century AD), Christian Saint, bishop of Laodicea and martyr
 - Philemon (died 68 AD), Christian Saint, bishop of Gaza and martyr
 - Apphia (died 68 AD), wife of Philemon, Christian Saint and martyr
-- Onesimus (died ), Christian Saint and martyr, possibly bishop of Ephesus and Byzantium
+- Onesimus (died), Christian Saint and martyr, possibly bishop of Ephesus and Byzantium
 - Michael Choniates (1138–1222), Byzantine chronicler, archbishop of Athens and Saint
 - Niketas Choniates (1155–1217), Byzantine historian and government official
 ## Notes and references

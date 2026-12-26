@@ -2,7 +2,7 @@
 title: Waterboys
 category: Film Jepang tahun 2001
 summary: adalah film Jepang produksi tahun 2001 yang bercerita tentang tim renang indah putra yang dibentuk 5 siswa SMA.
-tags: film jepang tahun 2001, waterboys
+tags: waterboys
 ---
 
 adalah film Jepang produksi tahun 2001 yang bercerita tentang tim renang indah putra yang dibentuk 5 siswa SMA. Film komedi ini antara lain dibintangi Satoshi Tsumabuki dan Naoto Takenaka dengan Shinobu Yaguchi sebagai sutradara sekaligus penulis skenario.

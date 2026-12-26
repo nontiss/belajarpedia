@@ -2,7 +2,7 @@
 title: Veritatis Splendor
 category: Ensiklik kepausan
 summary: Veritatis Splendor (bahasa Latin, yang berarti "Cahaya Kebenaran" atau "Keindahan Kebenaran") adalah nama sebuah ensiklik yang dikeluarkan oleh Paus Yohanes Paulus II.
-tags: ensiklik kepausan, veritatis, splendor
+tags: veritatis, splendor
 ---
 
 Veritatis Splendor (bahasa Latin, yang berarti "Cahaya Kebenaran" atau "Keindahan Kebenaran") adalah nama sebuah ensiklik yang dikeluarkan oleh Paus Yohanes Paulus II. Ensiklik ini mengungkapkan posisi Gereja Katolik Roma mengenai dasar-dasar peranan Gereja dalam pengajaran moral. Ensiklik ini adalah salah satu dari ajaran-ajaran teologi moral yang paling menyeluruh dan filosofis dalam tradisi Katolik. Ensiklik ini dirumuskan pada 6 Agustus 1993.

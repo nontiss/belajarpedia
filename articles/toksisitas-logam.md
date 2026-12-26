@@ -2,13 +2,13 @@
 title: Toksisitas logam
 category: Logam
 summary: Toksisitas logam adalah terjadinya keracunan dalam tubuh manusia yang diakibatkan oleh bahan berbahaya yang mengandung logam beracun. Zat-zat beracun dapat masuk ke dalam tubuh manusia melalui pernapasan, kulit, dan mulut.
-tags: logam, bahan toksisitas, toksisitas
+tags: bahan toksisitas, toksisitas
 ---
 
 Toksisitas logam adalah terjadinya keracunan dalam tubuh manusia yang diakibatkan oleh bahan berbahaya yang mengandung logam beracun. Zat-zat beracun dapat masuk ke dalam tubuh manusia melalui pernapasan, kulit, dan mulut. Walaupun kadar logam dalam tanah, air, dan udara rendah, tetapi dapat meningkat apabila manusia menggunakan produk-produk dan peralatan yang mengandung logam, pabrik-pabrik yang menggunakan logam, pertambangan logam, dan pemurnian logam.
 ## Faktor
 ## Tingkatan konsumsi dan banyaknya logam di alam
-Umumnya, makin tinggi kadar logam yang terdapat di alam, makin tinggi pula efek keracunan yang ditimbulkan oleh logam tersebut. Contohnya, kadmium dalam satu dosis tunggal dan besar dapat menginduksi gangguan saluran pencernaan. Hal ini disebabkan karena kepekaan dan tingkat penyerapan dalam saluran pencernaan pada mereka lebih besar. Selain itu, pada anak-anak yang mempunyai berat badan sangat kecil, lebih mudah diserang oleh racun logam. Senyawa merkuri anorganik tidak dapat memasuki susunan saraf dalam jumlah yang cukup banyak, sehingga tidak menimbulkan keracunan (neurotoksik) . Beberapa logam bersifat karsinogenik pada manusia dan hewan. Logam-logam tersebut adalah arsen, kromium, berilium, kadmium, dan sisplatin.
+Umumnya, makin tinggi kadar logam yang terdapat di alam, makin tinggi pula efek keracunan yang ditimbulkan oleh logam tersebut. Contohnya, kadmium dalam satu dosis tunggal dan besar dapat menginduksi gangguan saluran pencernaan. Hal ini disebabkan karena kepekaan dan tingkat penyerapan dalam saluran pencernaan pada mereka lebih besar. Selain itu, pada anak-anak yang mempunyai berat badan sangat kecil, lebih mudah diserang oleh racun logam. Senyawa merkuri anorganik tidak dapat memasuki susunan saraf dalam jumlah yang cukup banyak, sehingga tidak menimbulkan keracunan (neurotoksik). Beberapa logam bersifat karsinogenik pada manusia dan hewan. Logam-logam tersebut adalah arsen, kromium, berilium, kadmium, dan sisplatin.
 ## Gangguan fungsi imun
 Konsumsi makanan yang mempunyai bahan logam beracun dapat mengakibatkan penghambatan berbagai fungsi imun. Akibatnya, banyak organisasi dan individu yang mengurangi tingkat pemakaian peralatan dari alumimium. Barium yang tidak larut dalam air, tidak berbahaya dan sering digunakan oleh dokter untuk tujuan medis. Keracunan logam kadmium terdiri dari 15-50% penyerapan melalui sistem pernapasan dan 2-7% melalui sistem pencernaan. Konsumsi makanan yang mengandung besi dapat menimbulkan efek racun, karena besi diserap dengan cepat dalam saluran pencernaan. Target organ adalah tulang, otak, darah, ginjal, dan kelenjar tiroid.
 ## Kromium (Cr)

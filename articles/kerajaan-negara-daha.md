@@ -2,7 +2,7 @@
 title: Kerajaan Negara Daha
 category: Kerajaan Negara Daha
 summary: Kerajaan Negara Daha adalah salah satu kerajaan Hindu yang pernah berdiri di Kalimantan Selatan. Ibukota Kerajaan Negara Daha berada di Nagara, Kecamatan Daha Selatan, Kabupaten Hulu Sungai Selatan.
-tags: kerajaan negara daha, kerajaan di nusantara, kerajaan di kalimantan selatan, kerajaan, negara
+tags: kerajaan di nusantara, kerajaan di kalimantan selatan, kerajaan, negara
 ---
 
 Kerajaan Negara Daha adalah salah satu kerajaan Hindu yang pernah berdiri di Kalimantan Selatan. Ibukota Kerajaan Negara Daha berada di Nagara, Kecamatan Daha Selatan, Kabupaten Hulu Sungai Selatan. Kekuasaan di Wilayah Kerajaan Negara Daha kemudian diambil alih oleh Kerajaan Banjar pada tanggal 24 September 1526. Pada masa pemerintahan Kerajaan Negara Daha, semua keturunan rajanya bergelar Pangeran. setelah wilayah kerajaan ini menjadi kekuasaan dari Kerajaan Banjar, keturunan dari para penguasa Kerajaan Negara Daha memakai gelar Andin.

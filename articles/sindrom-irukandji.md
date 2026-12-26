@@ -1,13 +1,13 @@
 ---
 title: Sindrom Irukandji
 category: Penyakit parasitik
-summary: Sindrom Irukandji adalah suatu kondisi yang disebabkan masuknya bisa oleh sengatan Carukia barnesi , spesies ubur-ubur Irukandji, dan ubur-ubur kotak tertentu lainnya.
-tags: penyakit parasitik, sindrom, irukandji
+summary: Sindrom Irukandji adalah suatu kondisi yang disebabkan masuknya bisa oleh sengatan Carukia barnesi, spesies ubur-ubur Irukandji, dan ubur-ubur kotak tertentu lainnya.
+tags: sindrom, irukandji
 ---
 
-Sindrom Irukandji adalah suatu kondisi yang disebabkan masuknya bisa oleh sengatan Carukia barnesi , spesies ubur-ubur Irukandji, dan ubur-ubur kotak tertentu lainnya. Kondisi ini jarang berakibat fatal, tetapi jika tindakan medis tidak segera dilakukan, dalam waktu hanya 20 menit, korban bisa terkena serangan jantung dan tewas. Sindrom ini diberi nama pada tahun 1952 oleh Hugo Flecker, atas nama suku Aborigin, Irukandji, yang tinggal di Palm Cove, utara Cairns, Australia, di mana sengatan umum terjadi.
+Sindrom Irukandji adalah suatu kondisi yang disebabkan masuknya bisa oleh sengatan Carukia barnesi, spesies ubur-ubur Irukandji, dan ubur-ubur kotak tertentu lainnya. Kondisi ini jarang berakibat fatal, tetapi jika tindakan medis tidak segera dilakukan, dalam waktu hanya 20 menit, korban bisa terkena serangan jantung dan tewas. Sindrom ini diberi nama pada tahun 1952 oleh Hugo Flecker, atas nama suku Aborigin, Irukandji, yang tinggal di Palm Cove, utara Cairns, Australia, di mana sengatan umum terjadi.
 ## Awal percobaan
-Pada tahun 1964, Jack Barnes mengkonfirmasi penyebab sindrom ini adalah sengatan dari ubur-ubur kotak kecil: ubur-ubur Irukandji, yang dapat menembakkan sengatan bisa dari tubuhnya dan masuk ke dalam tubuh korban. Untuk membuktikan bahwa ubur-ubur adalah penyebab sindrom ini, ia menangkap satu dan sengaja menyengat dirinya. Anaknya dan penjaga pantai setempat, mengamati gejala yang dihasilkan. Cubozoa lain mungkin dapat menyebabkan sindrom Irukandji, tetapi hanya tujuh spesies ubur-ubur yang positif diidentifikasi ( Carukia barnesi , Alatina cf. mordens , Carybdea alata , Malo maximus , Malo kingi , Carybdea xaymacana , spesies yang belum diberi nama "ubur-ubur api", dan spesies yang tidak memiliki nama yang lain).
+Pada tahun 1964, Jack Barnes mengkonfirmasi penyebab sindrom ini adalah sengatan dari ubur-ubur kotak kecil: ubur-ubur Irukandji, yang dapat menembakkan sengatan bisa dari tubuhnya dan masuk ke dalam tubuh korban. Untuk membuktikan bahwa ubur-ubur adalah penyebab sindrom ini, ia menangkap satu dan sengaja menyengat dirinya. Anaknya dan penjaga pantai setempat, mengamati gejala yang dihasilkan. Cubozoa lain mungkin dapat menyebabkan sindrom Irukandji, tetapi hanya tujuh spesies ubur-ubur yang positif diidentifikasi (Carukia barnesi, Alatina cf. mordens, Carybdea alata, Malo maximus, Malo kingi, Carybdea xaymacana, spesies yang belum diberi nama "ubur-ubur api", dan spesies yang tidak memiliki nama yang lain).
 ## Toksisitas
 Bila ditangani dengan baik, sengatan tunggal biasanya tidak fatal, namun dua orang di Australia diyakini telah meninggal akibat sengatan Irukandji, yang telah sangat meningkatkan kesadaran masyarakat terkait sindrom Irukandji. Tidak diketahui berapa banyak kematian lain dari sindrom Irukandji telah salah dikaitkan dengan penyebab lain. Penelitian pada hewan tampaknya untuk mengkonfirmasi hubungan antara sengatan dan peningkatan sirkulasi noradrenalin dan adrenalin.
 ## Gejala

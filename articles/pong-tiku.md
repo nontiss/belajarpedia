@@ -1,11 +1,11 @@
 ---
 title: Pong Tiku
 category: Pahlawan nasional Indonesia
-summary: Pong Tiku (juga dieja Pontiku dan Pongtiku ; – 10 Juli 1907), dikenal oleh sekutu Bugis-nya sebagai Ne' Baso , adalah seorang penguasa Toraja dan pejuang gerilya yang beroperasi di wilayah selatan Sulawesi.
-tags: pahlawan nasional indonesia, tokoh sulawesi selatan, tokoh yang dihukum mati
+summary: Pong Tiku (juga dieja Pontiku dan Pongtiku; – 10 Juli 1907), dikenal oleh sekutu Bugis-nya sebagai Ne' Baso, adalah seorang penguasa Toraja dan pejuang gerilya yang beroperasi di wilayah selatan Sulawesi.
+tags: tokoh sulawesi selatan, tokoh yang dihukum mati
 ---
 
-Pong Tiku (juga dieja Pontiku dan Pongtiku ; – 10 Juli 1907), dikenal oleh sekutu Bugis-nya sebagai Ne' Baso , adalah seorang penguasa Toraja dan pejuang gerilya yang beroperasi di wilayah selatan Sulawesi.
+Pong Tiku (juga dieja Pontiku dan Pongtiku; – 10 Juli 1907), dikenal oleh sekutu Bugis-nya sebagai Ne' Baso, adalah seorang penguasa Toraja dan pejuang gerilya yang beroperasi di wilayah selatan Sulawesi.
 Sebagai putra penguasa Pangala', Tiku merebut wilayah tetangganya, Baruppu', dan menjadi pemimpinnya, kemudian memimpin Pangala' setelah kematian ayahnya. Melalui pemanfaatan perdagangan kopi dan persekutuan dengan masyarakat Bugis di dataran rendah, Tiku berhasil mengumpulkan kekayaan besar, memperluas wilayah kekuasaan, dan memperkuat pengaruhnya. Semasa Perang Kopi (1889–1890), ibu kotanya di Tondon sempat dibumihanguskan oleh penguasa lain, tetapi berhasil direbut kembali pada hari yang sama. Ketika pemerintah kolonial Hindia Belanda yang berpusat di Jawa menginvasi Sulawesi pada awal 1900-an, Tiku bersama pasukannya memanfaatkan benteng-benteng pertahanan untuk bertahan dan melancarkan serangan balasan. Ia sempat tertangkap pada Oktober 1906, tetapi berhasil melarikan diri pada Januari 1907 dan terus bergerilya hingga Juni, sebelum akhirnya dieksekusi mati beberapa hari setelah ditangkap kembali.
 Tiku merupakan salah satu pemimpin perlawanan yang paling gigih dan paling lama bertahan di Sulawesi, hingga Gubernur Jenderal J.B. van Heutsz menganggapnya sebagai ancaman serius bagi stabilitas kekuasaan Belanda di kawasan tersebut dan mengutus langsung Gubernur Sulawesi untuk memimpin penangkapannya. Sepeninggalnya, Tiku diabadikan sebagai simbol perlawanan masyarakat Toraja. Setelah sekian lama dihormati di Sulawesi, ia secara resmi dianugerahi gelar Pahlawan Nasional Indonesia pada tahun 2002.
 ## Kehidupan awal dan meraih kekuasaan

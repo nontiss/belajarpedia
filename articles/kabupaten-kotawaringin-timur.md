@@ -2,16 +2,16 @@
 title: Kabupaten Kotawaringin Timur
 category: Kabupaten Kotawaringin Timur
 summary: Kabupaten Kotawaringin Timur adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Tengah, Indonesia. Ibu Kota Kabupaten ini terletak di Sampit.
-tags: kabupaten kotawaringin timur, kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, kotawaringin
+tags: kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, kotawaringin
 ---
 
 Kabupaten Kotawaringin Timur adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Tengah, Indonesia. Ibu Kota Kabupaten ini terletak di Sampit. Kabupaten ini memiliki luas wilayah 16.496 km2 dan berpenduduk kurang lebih sebanyak 373.842 jiwa pada 2010 dan bertambah menjadi 460.064 jiwa pada semester pertama 2025.
 ## Sejarah
 Menurut laporan Radermacher, kepala daerah Sampit (Kotawaringin Timur) pada 1780 adalah Kyai Ingabei Sudi Ratu. Pada 13 Agustus 1787, wilayah Sampit (Kabupaten Kotawaringin Timur) sudah diserahkan Sultan Tahmidullah II kepada VOC Belanda, kemudian daerah ini berkembang menjadi sebuah Distrik yaitu Distrik Sampit.
 Penguasa selanjutnya adalah Kiai ngabei Djaija Kesuma (1834), Djoeragan Brahim (1847), Kiai Oeda Mengala, dan Haji Abdol Rachman (1850), Tiedke - penguasa Eropa (1859).
-Menurut Staatsblad van Nederlandisch Indië 1849, wilayah ini termasuk dalam zuid-ooster-afdeeling berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie , pada 27 Agustus 1849, No. 8 Pada tanggal 1 Mei 1859 pembukaan pelabuhan di Sampit. Pada 12 Agustus 1862, status pemerintahan sipil diberlakukan untuk daerah Sampit.
+Menurut Staatsblad van Nederlandisch Indië 1849, wilayah ini termasuk dalam zuid-ooster-afdeeling berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie, pada 27 Agustus 1849, No. 8 Pada tanggal 1 Mei 1859 pembukaan pelabuhan di Sampit. Pada 12 Agustus 1862, status pemerintahan sipil diberlakukan untuk daerah Sampit.
 ## Geografi
-Kabupaten Kotawaringin Timur memiliki wilayah seluas 16.796 km 2 . Titik koordinat untuk wilayah Kabupaten Kotawaringin Timur ialah di antara 111°0’50” - 113°0’46” BT dan 0°23’14”- 3°32’54” LS. Wilayah Kabupaten Kotawaringin Timur terbagi menjadi 17 Kecamatan, 168 desa dan 17 Kelurahan.
+Kabupaten Kotawaringin Timur memiliki wilayah seluas 16.796 km 2. Titik koordinat untuk wilayah Kabupaten Kotawaringin Timur ialah di antara 111°0’50” - 113°0’46” BT dan 0°23’14”- 3°32’54” LS. Wilayah Kabupaten Kotawaringin Timur terbagi menjadi 17 Kecamatan, 168 desa dan 17 Kelurahan.
 ## Batas Wilayah
 ## Topografi
 Wilayah Kabupaten Kotawaringin Timur memiliki topografi yang bervariasi, pada ketinggian antara 0-60 mdpl. Sebagian besar merupakan dataran rendah yang meliputi bagian selatan sampai bagian tengah memanjang dari timur ke barat, sedangkan bagian utara merupakan dataran tinggi yang berbukit. Jenis tanah yang mendominasi wilayah ini adalah tanah jenis podsolik merah kuning, walaupun ada beberapa bagian juga ditemui jenis tanah lainnya seperti aluvial, organosol, litosol dan lain-lain.

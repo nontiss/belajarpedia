@@ -1,12 +1,12 @@
 ---
 title: Bahasa Katalan
 category: Bahasa Katalan
-summary: Bahasa Katalan ( català ) adalah sebuah bahasa Roman yang dipertuturkan oleh sekitar 12 juta orang.
-tags: bahasa katalan, rumpun bahasa roman, bahasa, katalan
+summary: Bahasa Katalan (català) adalah sebuah bahasa Roman yang dipertuturkan oleh sekitar 12 juta orang.
+tags: rumpun bahasa roman, bahasa, katalan
 ---
 
-Bahasa Katalan ( català ) adalah sebuah bahasa Roman yang dipertuturkan oleh sekitar 12 juta orang. Merupakan bahasa resmi di Andorra dan bahasa resmi lainnya bersama bahasa Spanyol, di Katalonia, Valensia, Kepulauan Balearik dan kota Alghero (l'Alguer) di pulau Sardinia. Juga dituturkan di sebagian Aragon dan Murcia, Rousillon (Rosselló) di Prancis Selatan, meski tak memiliki status resmi.
-Bahasa di Valensia dikenal sebagai bahasa Valensia, meski beberapa penuturnya menolaknya sebagai bahasa berbeda. Kebanyakan ahli bahasa memandangnya sebagai varian bahasa Katalan .
+Bahasa Katalan (català) adalah sebuah bahasa Roman yang dipertuturkan oleh sekitar 12 juta orang. Merupakan bahasa resmi di Andorra dan bahasa resmi lainnya bersama bahasa Spanyol, di Katalonia, Valensia, Kepulauan Balearik dan kota Alghero (l'Alguer) di pulau Sardinia. Juga dituturkan di sebagian Aragon dan Murcia, Rousillon (Rosselló) di Prancis Selatan, meski tak memiliki status resmi.
+Bahasa di Valensia dikenal sebagai bahasa Valensia, meski beberapa penuturnya menolaknya sebagai bahasa berbeda. Kebanyakan ahli bahasa memandangnya sebagai varian bahasa Katalan.
 ## Sejarah
 Bahasa Katalan muncul sebagai bahasa yang berbeda selama abad ke-10 dan ke-11. Selama abad ke-12, bahasa Katalan mulai muncul dalam tulisan ilmiah, filsafat, keuangan, keagamaan, hukum, sastra dan dokumen sejarah. Saat itu, bahasa Latin dan Provençal ialah bahasa yang lebih dipilih buat teks sastra dan filsafat.
 Setelah Perang Suksesi Spanyol (1705-1715), Philippe V menghapuskan seluruh institusi pemerintahan yang saat itu ada di Katalonia dan hukum Spanyol yang dilaksanakan. Bahasa Katalan mengalami masa-masa berbeda dari larangan dan peristiwa penindasan.

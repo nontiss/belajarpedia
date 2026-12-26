@@ -1,15 +1,15 @@
 ---
 title: Esterifikasi
 category: Reaksi kimia
-summary: Suatu ester dapat dibentuk dengan reaksi langsung antara suatu asam karboksilat dan suatu alkohol melalui reaksi esterifikasi .
-tags: reaksi kimia, ester, esterifikasi
+summary: Suatu ester dapat dibentuk dengan reaksi langsung antara suatu asam karboksilat dan suatu alkohol melalui reaksi esterifikasi.
+tags: ester, esterifikasi
 ---
 
-Suatu ester dapat dibentuk dengan reaksi langsung antara suatu asam karboksilat dan suatu alkohol melalui reaksi esterifikasi . Ester asam karboksilat adalah suatu senyawa yang mengandung gugus -CO 2 R dengan R dapat berbentuk alkil maupun aril. Esterifikasi berkataliskan asam dan merupakan reaksi yang reversibel. Laju esterifikasi suatu asam karboksilat bergantung terutama pada halangan sterik dalam alkohol dan asam karboksilatnya. Kuat asam dari asam karboksilat hanya memainkan peranan kecil dalam laju pembentukan ester.
-Urutan bertambahnya kereaktivan alkohol terhadap esterifikasi :
-ROH tersier , ROH sekunder , ROH primer , dan CH 3 OH.
+Suatu ester dapat dibentuk dengan reaksi langsung antara suatu asam karboksilat dan suatu alkohol melalui reaksi esterifikasi. Ester asam karboksilat adalah suatu senyawa yang mengandung gugus -CO 2 R dengan R dapat berbentuk alkil maupun aril. Esterifikasi berkataliskan asam dan merupakan reaksi yang reversibel. Laju esterifikasi suatu asam karboksilat bergantung terutama pada halangan sterik dalam alkohol dan asam karboksilatnya. Kuat asam dari asam karboksilat hanya memainkan peranan kecil dalam laju pembentukan ester.
+Urutan bertambahnya kereaktivan alkohol terhadap esterifikasi:
+ROH tersier, ROH sekunder, ROH primer, dan CH 3 OH.
 ## Esterifikasi Fischer
-Esterifikasi Fischer yaitu jika asam karboksilat dan alkohol dan katalis asam (biasanya HCl atau H 2 SO 4 ) dipanaskan, terdapat kesetimbangan dengan ester dan air. Esterifikasi Fischer berdasarkan nama Emil Fischer, kimiawan organik abad 19 yang mengembangkan metode ini. Walaupun reaksi ini adalah reaksi kesetimbangan, dapat juga digunakan untuk membuat ester dengan hasil yang tinggi dengan menggeser kesetimbangan ke kanan. Hal ini dapat dicapai dengan beberapa teknik. Jika harga alkohol atau asam, murah, dapat digunakan jumlah berlebihan. Cara lain ialah dengan memisahkan ester dan/atau air yang terbentuk (dengan penyulingan), sehingga menggeser reaksi ke kanan.
+Esterifikasi Fischer yaitu jika asam karboksilat dan alkohol dan katalis asam (biasanya HCl atau H 2 SO 4) dipanaskan, terdapat kesetimbangan dengan ester dan air. Esterifikasi Fischer berdasarkan nama Emil Fischer, kimiawan organik abad 19 yang mengembangkan metode ini. Walaupun reaksi ini adalah reaksi kesetimbangan, dapat juga digunakan untuk membuat ester dengan hasil yang tinggi dengan menggeser kesetimbangan ke kanan. Hal ini dapat dicapai dengan beberapa teknik. Jika harga alkohol atau asam, murah, dapat digunakan jumlah berlebihan. Cara lain ialah dengan memisahkan ester dan/atau air yang terbentuk (dengan penyulingan), sehingga menggeser reaksi ke kanan.
 ## Mekanisme Esterifikasi
 Mekanisme reaksi esterifikasi merupakan reaksi substitusi asil nukleofil dengan katalisator asam. Gugus karbonil dari asam kaboksilat tidak cukup kuat sebagai elektrofil untuk diserang olah alkohol. Katalisator asam akan memprotonasi gugus karbonil dan mengaktivasinya ke arah penyerangan nukleofil. Pelepasan proton akan menghasilkan hidrat dari ester, kemudian terjadi transfer proton.
 Reaksi transesterifikasi pada dasarnya merupakan reaksi esterifikasi dengan mengganti alkohol R'-OH dengan jenis alkohol lain R"-OH. Reaksi dapat berlangsung dengan adanya asam mineral seperti H 2 SO 4 atau HCl. Reaksi Transesterifikasi merupakan reaksi dapat balik hingga alkohol R"-OH harus dalam keadaan berlebihan untuk memaksimalkan produk R-COOR".

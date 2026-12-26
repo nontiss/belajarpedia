@@ -1,21 +1,21 @@
 ---
 title: Frits Philips
 category: Wirausahawan Belanda
-summary: Frederik "Frits" Jacques Philips ( ) adalah pemimpin keempat perusahaan elektronik Belanda, Philips. Salah satu jasanya adalah keberhasilannya menumbuhkan rasa persaudaraan di kalangan karyawannya.
-tags: wirausahawan belanda, tokoh perang dunia ii belanda, orang yang benar di antara bangsa-bangsa, frits, philips
+summary: Frederik "Frits" Jacques Philips adalah pemimpin keempat perusahaan elektronik Belanda, Philips. Salah satu jasanya adalah keberhasilannya menumbuhkan rasa persaudaraan di kalangan karyawannya.
+tags: tokoh perang dunia ii belanda, orang yang benar di antara bangsa-bangsa, frits, philips
 ---
 
-Frederik "Frits" Jacques Philips ( ) adalah pemimpin keempat perusahaan elektronik Belanda, Philips. Salah satu jasanya adalah keberhasilannya menumbuhkan rasa persaudaraan di kalangan karyawannya.
+Frederik "Frits" Jacques Philips adalah pemimpin keempat perusahaan elektronik Belanda, Philips. Salah satu jasanya adalah keberhasilannya menumbuhkan rasa persaudaraan di kalangan karyawannya.
 ## Kehidupan
-Frits Philips dilahirkan di kota Eindhoven di selatan Belanda. Ia adalah anak satu-satunya pendiri Philips, Anton Philips dan istrinya Anna de Jongh. Frits mempunyai seorang kakak perempuan yang bernama Annetje dan seorang adik perempuan bernama Jettie . Pada 1923, ia mulai belajar di Universitas Teknologi Delft dan mendapatkan gelar dalam teknik mesin pada 1929. Ia lalu mulai bekerja di Philips. Pada 4 Juli 1929, ia menikah dengan Sylvia van Lennep yang juga berasal dari keluarga kaya. Pasangan ini dikaruniai 7 orang anak: Digna (lahir 14 September 1930), Anton Frederik (lahir Maret 1932), Annejet (lahir 1933), Sylvia , Warner , Frits dan Maria . Pada 18 Oktober 1935 ia diangkat menjadi wakil direktur dan anggota dewan direktur Philips.
+Frits Philips dilahirkan di kota Eindhoven di selatan Belanda. Ia adalah anak satu-satunya pendiri Philips, Anton Philips dan istrinya Anna de Jongh. Frits mempunyai seorang kakak perempuan yang bernama Annetje dan seorang adik perempuan bernama Jettie. Pada 1923, ia mulai belajar di Universitas Teknologi Delft dan mendapatkan gelar dalam teknik mesin pada 1929. Ia lalu mulai bekerja di Philips. Pada 4 Juli 1929, ia menikah dengan Sylvia van Lennep yang juga berasal dari keluarga kaya. Pasangan ini dikaruniai 7 orang anak: Digna (lahir 14 September 1930), Anton Frederik (lahir Maret 1932), Annejet (lahir 1933), Sylvia, Warner, Frits dan Maria. Pada 18 Oktober 1935 ia diangkat menjadi wakil direktur dan anggota dewan direktur Philips.
 Menurut seorang sejarawan, Marcel Metze, Frits mempunyai sifat yang berbeda dari ayahnya. Frits tidak setegas dan sekarismatik Anton. Ia juga lebih lemah lembut, tidak begitu dominan, sehingga tidak piawai dalam meyakinkan orang.
 ## Pendudukan Jerman
 Ketika Belanda diduduki oleh Jerman Nazi pada Perang Dunia II, Frans Otten dan Anton Philips, seorang manajer lainnya di perusahaan itu, melarikan diri ke Britania Raya. Namun, Frits tetap tinggal di Belanda. Dari 30 Mei hingga 20 September 1943, ia ditahan di kamp konsentrasi Vught karena sebuah pemogokan di pabrik Philips.
-Pada masa pendudukan itu, Frits menyelamatkan nyawa 382 orang Yahudi dengan menyatakan kepada pemerintah Nazi bahwa mereka sangat diperlukan dalam proses produksi di Philips. Pada 1996, Frits diberikan penghargaan Yad Vashem oleh duta besar Israel karena tindakan-tindakannya .
+Pada masa pendudukan itu, Frits menyelamatkan nyawa 382 orang Yahudi dengan menyatakan kepada pemerintah Nazi bahwa mereka sangat diperlukan dalam proses produksi di Philips. Pada 1996, Frits diberikan penghargaan Yad Vashem oleh duta besar Israel karena tindakan-tindakannya.
 ## Menjadi presiden komisaris
-Pada 1961, ia menggantikan Frans Otten sebagai presiden komisaris Philips dan menjabat selama sepuluh tahun; pada 1971 ia digantikan oleh Henk van Riemsdijk. Setelah lima tahun menjabat, ia mendirikan Evoluon , sebuah ruangan peraga penemuan teknik terakhir; di sini setiap orang bisa berkenalan dengan peralatan elektronik buatan Philips.
+Pada 1961, ia menggantikan Frans Otten sebagai presiden komisaris Philips dan menjabat selama sepuluh tahun; pada 1971 ia digantikan oleh Henk van Riemsdijk. Setelah lima tahun menjabat, ia mendirikan Evoluon, sebuah ruangan peraga penemuan teknik terakhir; di sini setiap orang bisa berkenalan dengan peralatan elektronik buatan Philips.
 Menurut Metze, Frits berulang kali melakukan salah perhitungan bisnis. Di bawah pimpinannya, Philips berkembang ke segala arah dan memulai berbagai aktivitas baru, yang sebagian besar akhirnya terbukti terlalu mahal dan tidak realistis.
-Pada 5 Desember 2005, ia meninggal dunia akibat komplikasi yang disebabkan oleh jatuhnya pada bulan November .
+Pada 5 Desember 2005, ia meninggal dunia akibat komplikasi yang disebabkan oleh jatuhnya pada bulan November.
 ## Mr. Frits
 Frits Philips sangat populer di Eindhoven. Warga kota Eindhoven biasanya menyapanya sebagai "Meneer Frits" (Tuan Frits)
 Frits tidak membeda-bedakan antara buruh pabrik dan para anggota dewan direktur perusahaan. Ia sering kali terlihat mengobrol dengan para buruh pabrik, sehingga ia jadi semakin populer.

@@ -1,12 +1,12 @@
 ---
 title: US History/Early Colonial Period
 category: Buku pelajaran (Inggris)
-summary: Christopher Columbus and three ships - the Niña , the Pinta , and the Santa Maria - set sail on August 3, 1492. On October 12, a lookout cried out that he had sighted land. The crew set foot on an island that day, naming it San Salvador.
+summary: Christopher Columbus and three ships - the Niña, the Pinta, and the Santa Maria - set sail on August 3, 1492. On October 12, a lookout cried out that he had sighted land. The crew set foot on an island that day, naming it San Salvador.
 tags: history, early, colonial
 ---
 
 ## The Arrival of Columbus
-Christopher Columbus and three ships - the Niña , the Pinta , and the Santa Maria - set sail on August 3, 1492. On October 12, a lookout cried out that he had sighted land. The crew set foot on an island that day, naming it San Salvador. It is unknown which exact island was discovered by Columbus. (Note that the island presently called San Salvador is so-called in honor of Columbus' discovery; it is not necessarily the one on which Columbus set foot.)
+Christopher Columbus and three ships - the Niña, the Pinta, and the Santa Maria - set sail on August 3, 1492. On October 12, a lookout cried out that he had sighted land. The crew set foot on an island that day, naming it San Salvador. It is unknown which exact island was discovered by Columbus. (Note that the island presently called San Salvador is so-called in honor of Columbus' discovery; it is not necessarily the one on which Columbus set foot.)
 The Native Americans inhabiting the islands were described as "Indians" by Columbus, who had believed that he had discovered the East Indies (modern Indonesia). In reality, he had found an island in the Caribbean. He continued to explore the area, returning to Spain. Columbus' misconception that he found Asia was corrected years later by the Italian explorer Amerigo Vespucci, after whom America may be named.
 ## The Protestant Reformation
 In Europe, the power of the Pope and the influence of Catholicism was undoubted. The Catholic religion affected every aspect of politics on the continent. However, in the sixteenth century, the conditions were ripe for reform. Gutenberg's printing press made the spread of ideas much easier. The influence of nationalism grew, and rulers began to resent the power possessed by the Pope.

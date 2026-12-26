@@ -1,12 +1,12 @@
 ---
 title: Abdurrahman bin Auf
 category: Kematian 652
-summary: Abdurrahman bin Auf (bahasa Arab: , lahir 10 tahun setelah Tahun Gajah – meninggal 652 pada umur 73 tahun) adalah salah seorang dari sahabat Nabi Muhammad yang terkenal.
-tags: kematian 652, bani zuhrah, abdurrahman
+summary: Abdurrahman bin Auf (bahasa Arab: lahir 10 tahun setelah Tahun Gajah – meninggal 652 pada umur 73 tahun) adalah salah seorang dari sahabat Nabi Muhammad yang terkenal.
+tags: bani zuhrah, abdurrahman
 ---
 
-Abdurrahman bin Auf (bahasa Arab: , lahir 10 tahun setelah Tahun Gajah – meninggal 652 pada umur 73 tahun) adalah salah seorang dari sahabat Nabi Muhammad yang terkenal. Ia adalah salah seorang dari delapan orang pertama ( As-Sabiqunal Awwalun ) yang menerima agama Islam, yaitu dua hari setelah Abu Bakar. Salah seorang sahabat Nabi lainnya, yaitu Sa'ad bin Abi Waqqas, adalah saudara sepupunya. Abdurrahman juga adalah suami dari saudara seibu Utsman bin Affan, yaitu anak perempuan dari Arwa binti Kuraiz (ibu Utsman) dengan suami keduanya.
-Kaum muslimin pada umumnya menganggap bahwa Abdurrahman adalah salah seorang dari Sepuluh Orang yang Dijamin Masuk Surga . Ia berkulit putih, tampan, bermata indah, tebal dan panjang bulu matanya, berleher jenjang, besar kedua pundaknya, gigi serinya tanggal karena luka perang uhud sehingga sedikit pincang. Abdurrahman bin Auf menjadi salah satu sahabat yang melakukan hijrah kem Abysina (Ethiopia) dan juga hijrah ke Madinah lalu dipersaudarakan dengan Anshar bernama Saad bin Rabi. Ketika hijrah, ia meninggalkan seluruh hartanya di Makkah. Kemudian ia menjadi pebisnis di Madinah yang menguasai pasar dalam sektor riil.
+Abdurrahman bin Auf (bahasa Arab: lahir 10 tahun setelah Tahun Gajah – meninggal 652 pada umur 73 tahun) adalah salah seorang dari sahabat Nabi Muhammad yang terkenal. Ia adalah salah seorang dari delapan orang pertama (As-Sabiqunal Awwalun) yang menerima agama Islam, yaitu dua hari setelah Abu Bakar. Salah seorang sahabat Nabi lainnya, yaitu Sa'ad bin Abi Waqqas, adalah saudara sepupunya. Abdurrahman juga adalah suami dari saudara seibu Utsman bin Affan, yaitu anak perempuan dari Arwa binti Kuraiz (ibu Utsman) dengan suami keduanya.
+Kaum muslimin pada umumnya menganggap bahwa Abdurrahman adalah salah seorang dari Sepuluh Orang yang Dijamin Masuk Surga. Ia berkulit putih, tampan, bermata indah, tebal dan panjang bulu matanya, berleher jenjang, besar kedua pundaknya, gigi serinya tanggal karena luka perang uhud sehingga sedikit pincang. Abdurrahman bin Auf menjadi salah satu sahabat yang melakukan hijrah kem Abysina (Ethiopia) dan juga hijrah ke Madinah lalu dipersaudarakan dengan Anshar bernama Saad bin Rabi. Ketika hijrah, ia meninggalkan seluruh hartanya di Makkah. Kemudian ia menjadi pebisnis di Madinah yang menguasai pasar dalam sektor riil.
 Abdurrahman mengikuti semua peperangan bersama Nabi dari Perang Badar dan seterusnya. Nabi sempat solat dengan imam Abdurrahman. Pada masa Abu Bakar, ia memimpin haji pada tahun 11 H dan juga pada tahun 13 H pada masa Umar. Saat Abu Bakar sakit menjelang wafat ia menjadi teman konsultasi untuk pengganti berikutnya yaitu Umar bin Khathab.
 ## Masa Umar bin Khathab
 Ketika harta rampasan dari Jalula' dibawa kepada Umar, ia berkata,

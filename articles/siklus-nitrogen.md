@@ -2,7 +2,7 @@
 title: Siklus nitrogen
 category: Ekologi
 summary: Daur Nitrogen adalah suatu proses konversi senyawa yang mengandung unsur nitrogen menjadi berbagai macam bentuk kimiawi yang lain. Transformasi ini dapat terjadi secara biologis maupun non-biologis.
-tags: ekologi, metabolisme, nitrogen, siklus
+tags: metabolisme, nitrogen, siklus
 ---
 
 Daur Nitrogen adalah suatu proses konversi senyawa yang mengandung unsur nitrogen menjadi berbagai macam bentuk kimiawi yang lain. Transformasi ini dapat terjadi secara biologis maupun non-biologis. Beberapa proses penting pada siklus nitrogen, antara lain fiksasi nitrogen, mineralisasi, nitrifikasi, denitrifikasi.
@@ -15,17 +15,17 @@ Nukleotida yang diperlukan dalam sintesis RNA maupun DNA dapat dihasilkan melalu
 Kelebihan asam amino yang tidak digunakan dalam proses metabolisme akan dioksidasi guna memperoleh energi. Biasanya kandungan atom karbon dan hidrogen lambat laun akan membentuk CO 2 atau H 2 O, dan kandungan atom nitrogen akan mengalami berbagai proses hingga menjadi urea untuk kemudian diekskresi.
 Setiap asam amino memiliki lintasan metabolismenya masing-masing, lengkap dengan perangkat enzimatiknya.
 ## Siklus urea
-Pada eukariota, siklus urea ( ) merupakan bagian dari siklus nitrogen, yang meliputi reaksi konversi amonia menjadi urea. Siklus ini ditemukan pertama kali oleh Hans Krebs dan Kurt Henseleit pada tahun 1932.
+Pada eukariota, siklus urea merupakan bagian dari siklus nitrogen, yang meliputi reaksi konversi amonia menjadi urea. Siklus ini ditemukan pertama kali oleh Hans Krebs dan Kurt Henseleit pada tahun 1932.
 Pada mamalia, siklus urea terjadi di dalam hati, produk urea kemudian dikirimkan ke organ ginjal untuk diekskresi. Dua jenjang reaksi pada siklus urea terjadi di dalam mitokondria. Ringkasan reaksi siklus urea adalah:
 ## Amonia
 Amonia merupakan produk dari reaksi deaminasi oksidatif yang bersifat toksik. Pada manusia, kegagalan salah satu jenjang pada siklus urea dapat berakibat fatal, karena tidak terdapat lintasan alternatif untuk menghilangkan sifat toksik tersebut selain mengubahnya menjadi urea. Defisiensi enzimatik pada siklus ini dapat mengakibatkan simtoma hiperamonemia yang dapat berujung pada kelainan mental, kerusakan hati dan kematian. Sirosis pada hati yang diakibatkan oleh konsumsi alkohol berlebih terjadi akibat defisiensi enzim yang menghasilkan Sarbamil fosfat pada jenjang reaksi pertama pada siklus ini.
 Ikan mempunyai rasio amonia yang rendah di dalam darah, karena amonia diekskresi sebagai gugus amida dalam senyawa glutamina. Reaksi hidrolisis pada glutamina akan menkonversinya menjadi asam glutamat dan melepaskan gugus amonia.
-Sedangkan manusia hanya mengekskresi sedikit sekali amonia, yang dikonversi oleh asam di dalam urin menjadi ion NH 4 + , sebagai respon terhadap asidosis karena amonia memiliki kapasitas seperti larutan penyangga yang menjaga pH darah dengan menetralkan kadar asam yang berlebih.
+Sedangkan manusia hanya mengekskresi sedikit sekali amonia, yang dikonversi oleh asam di dalam urin menjadi ion NH 4 +, sebagai respon terhadap asidosis karena amonia memiliki kapasitas seperti larutan penyangga yang menjaga pH darah dengan menetralkan kadar asam yang berlebih.
 ## Urea
-Urea merupakan zat diuretik higroskopik dengan menyerap air dari plasma darah menjadi urin. Kadar urea dalam darah manusia disebut BUN ( ). Peningkatan nilai BUN terjadi pada simtoma uremia dalam kondisi gagal ginjal akut dan kronis atau kondisi gagal jantung dengan konsekuensi tekanan darah menjadi rendah dan penurunan laju filtrasi pada ginjal. Pada kasus yang lebih buruk, hemodialisis ditempuh untuk menghilangkan larutan urea dan produk akhir metabolisme dari dalam darah.
+Urea merupakan zat diuretik higroskopik dengan menyerap air dari plasma darah menjadi urin. Kadar urea dalam darah manusia disebut BUN. Peningkatan nilai BUN terjadi pada simtoma uremia dalam kondisi gagal ginjal akut dan kronis atau kondisi gagal jantung dengan konsekuensi tekanan darah menjadi rendah dan penurunan laju filtrasi pada ginjal. Pada kasus yang lebih buruk, hemodialisis ditempuh untuk menghilangkan larutan urea dan produk akhir metabolisme dari dalam darah.
 Pada hewan seperti burung dan reptil yang harus mencadangkan air di dalam tubuhnya, nitrogen diekskresi sebagai asam urat yang bersenyawa dengan sedikit kandungan air. Sedang pada manusia, asam urat tidak disintesis dari amonia, melainkan dari adenina dan guanina yang terdapat pada berbagai nukleotida. Asam urat biasanya diekskresi dalam jumlah sedikit, melalui urin. Kadar asam urat dalam darah dapat meningkat pada penderita gangguan ginjal dan leukemia. Bentuk garam dari asam urat dapat mengendap menjadi batu ginjal maupun batu kemih. Pada artritis, endapan garam dari asam urat terjadi pada tulang rawan yang terdapat pada persendian.
 ## Jenjang reaksi
-Sarbamil fosfat sintetase, sebuah enzim, merupakan katalis pada reaksi dengan substrat NH 3 , CO 2 dan ATP menjadi sarbamil fosfat,
+Sarbamil fosfat sintetase, sebuah enzim, merupakan katalis pada reaksi dengan substrat NH 3, CO 2 dan ATP menjadi sarbamil fosfat,
 yang kemudian diaktivasi oleh asam N-asetilglutamat yang terbentuk dari asam glutamat dan asetil-KoA dengan enzim N-asetilglutamat sintetase. N-asetilglutamat merupakan regulator yang penting dalam ureagenesis selain arginina, kortikosteroid dan protein yang lain.
 Reaksi kondensasi yang terjadi pada ornitina lantas memicu konversi sarbamil fosfat menjadi sitrulina dengan bantuan enzim ornitina transarbamilase.
 Kemudian sitrulina dilepaskan dari dalam matriks menuju sitoplasma, dan kondensasi terjadi dengan asam aspartat dan enzim argininosuksinat sintetase, membentuk asam argininosuksinat, yang kemudian diiris oleh argininasuksinat liase menjadi asam fumarat dan arginina. Asam fumarat akan dioksidasi dalam siklus sitrat di dalam mitokondria, sedangkan arginina akan teriris menjadi urea dan ornitina dengan enzim arginase hepatik. Baik argininosuksinat liase maupun arginase diinduksi oleh rasa lapar, dibutiril cAMP dan kortikosteroid.

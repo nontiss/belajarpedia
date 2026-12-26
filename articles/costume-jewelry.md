@@ -2,14 +2,14 @@
 title: Costume jewelry
 category: Jewellery components
 summary: Costume or fashion jewelry includes a wide range of decorative articles worn for personal adornment that are made and used to complement a particular outfit or garment at lower expense than "real" (fine) jewelry, which is more costly and ma
-tags: jewellery components, costume, jewelry
+tags: costume, jewelry
 ---
 
 Costume or fashion jewelry includes a wide range of decorative articles worn for personal adornment that are made and used to complement a particular outfit or garment at lower expense than "real" (fine) jewelry, which is more costly and may be regarded primarily as collectibles, keepsakes, or investments rather than worn. From the outset, costume jewelry has paralleled the styles of its more precious fine counterparts.
 ## Terminology
-It is also known as artificial jewellery , imitation jewellery , imitated jewelry , trinkets , fashion jewelry , junk jewelry , fake jewelry , or fallalery .
+It is also known as artificial jewellery, imitation jewellery, imitated jewelry, trinkets, fashion jewelry, junk jewelry, fake jewelry, or fallalery.
 ## Etymology
-The term costume jewelry dates back to the early 20th century. It reflects the use of the word costume to refer to what is now called an outfit .
+The term costume jewelry dates back to the early 20th century. It reflects the use of the word costume to refer to what is now called an outfit.
 ## Components
 Originally, costume or fashion jewelry was made of inexpensive simulated gemstones, such as rhinestones or lucite, set in pewter, silver, nickel, or brass. During the depression years, some manufacturers even downgraded rhinestones to meet the cost of production.
 ## Historical expression
@@ -20,7 +20,7 @@ According to Schiffer, some of the characteristics of the costume jewelry in the
 ## General history
 Costume jewelry has been part of the culture for almost 300 years. During the 18th century, jewelers began making pieces with inexpensive glass. In the 19th century, costume jewelry made of semi-precious material came into the market. Jewels made of semi-precious material were more affordable, allowing common people to own costume jewelry.
 However, the real golden era for costume jewelry began in the middle of the 20th century. The new middle class wanted beautiful, but affordable jewelry. The demand for jewelry of this type coincided with the machine age and the Industrial Revolution. The revolution made the production of carefully executed replicas of admired heirloom pieces possible.
-A significant factor in the popularization of costume jewelry was Hollywood movies. The leading female stars of the 1940s and 1950s often wore and endorsed the pieces produced by various designers. If you admired a necklace worn by Bette Davis in The Private Lives of Elizabeth and Essex , you could buy a copy from Joseff of Hollywood, who made the original. Stars such as Vivien Leigh, Elizabeth Taylor, and Jane Russell appeared in adverts for the pieces and the availability of the collections in shops such as Woolworth made it possible for ordinary women to own and wear such jewelry.
+A significant factor in the popularization of costume jewelry was Hollywood movies. The leading female stars of the 1940s and 1950s often wore and endorsed the pieces produced by various designers. If you admired a necklace worn by Bette Davis in The Private Lives of Elizabeth and Essex, you could buy a copy from Joseff of Hollywood, who made the original. Stars such as Vivien Leigh, Elizabeth Taylor, and Jane Russell appeared in adverts for the pieces and the availability of the collections in shops such as Woolworth made it possible for ordinary women to own and wear such jewelry.
 Coco Chanel greatly popularized the use of faux jewelry in her years as a fashion designer, bringing costume jewelry to life with gold and faux pearls. Chanel's designs drew from various historical styles, including Byzantine and Renaissance influences, often featuring crosses and intricate metalwork. Her collaboration with glassmakers, such as the Gripoix family, introduced richly colored glass beads and simulated gemstones, which added depth to her creations without the high cost of traditional precious stones.
 Kenneth Jay Lane has since the 1960s been known for creating unique pieces for Jackie Onassis, Elizabeth Taylor, Diana Vreeland, and Audrey Hepburn. He is probably best known for his three-strand faux pearl necklace worn by Barbara Bush to her husband's inaugural ball. Celebrated names who wore Lane's creations include Jackie Kennedy, Babe Paley, the Duchess of Windsor, and Nancy Reagan.
 Elsa Schiaparelli brought surrealist influences into costume jewelry design, collaborating with artists such as Salvador Dalí.

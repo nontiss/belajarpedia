@@ -2,7 +2,7 @@
 title: Parvoviridae
 category: Parvoviridae
 summary: Parvoviridae merupakan virus DNA rantai tunggal, berukuran kecil, dan tidak berkapsul. CPV-2 berkerabat dekat dengan panleukopenia virus (FPV) dan mink enteritis virus (MEV).
-tags: parvoviridae, famili virus
+tags: famili virus
 ---
 
 Parvoviridae merupakan virus DNA rantai tunggal, berukuran kecil, dan tidak berkapsul. CPV-2 berkerabat dekat dengan panleukopenia virus (FPV) dan mink enteritis virus (MEV).
@@ -14,7 +14,7 @@ Ketika memasuki waktu 24 - 48 jam ini adalah fase penyesuaian tubuh terhadap vir
 Ketika memasuki waktu 48 - 72 jam, tubuh penderita mulai memproduksi zat antibodi hasil penyesuaian tubuh pada fase sebelumnya. Fase ini bisa disebut fase anti-klimaks (penyembuhan) tetapi tidak menutup kemungkinan ketidak-berhasilan tubuh beradaptasi yang mengakibatkan kematian.
 Setelah melewati tiga fase tersebut (lewat dari 72 jam terhitung dari buang air besar berdarah pertama) peningkatan kesehatan akan mulai terlihat secara signifikan.
 ## Gambaran Patologi
-Terdapat dua bentuk Parvovirus, yaitu tipe enteritis dan tipe miokardial . Pada tipe enteritis, sampel segar dari jejunum, limfonodus mesenterika, dan timus sangatlah penting. Sedangkan pada tipe miokardial sampel yang penting adalah miokard.
+Terdapat dua bentuk Parvovirus, yaitu tipe enteritis dan tipe miokardial. Pada tipe enteritis, sampel segar dari jejunum, limfonodus mesenterika, dan timus sangatlah penting. Sedangkan pada tipe miokardial sampel yang penting adalah miokard.
 ## Penanganan
 Tingkat keberhasilan penanganan infeksi CPV bergantung pada seberapa lama infeksi telah berlangsung. Penanganan yang umumnya dilakukan dokter hewan adalah terapi suportif cairan/ infus, suntikan anti muntah seperti metoclopramide, dolasetron, ondasetron, dan prochlorperazine, dan suntikan antibiotik seperti cefoxitin, timentin, enrofloxacin dan metronidazole.
 Cairan infus diberikan untuk menggantikan cairan tubuh yang hilang lewat muntah dan diare, dan diberikan lewat intravena. Banyaknya cairan yang dibutuhkan disesuiakan dengan berat tubuh, penurunan berat badan yang terjadi, dan tingkat dehidrasi anjing tersebut. Selain cairan infus, pemberian darah anjing lain yang sehat juga dapat membantu dalam pembentukan antibodi penderita, pendonor darah harus memiliki darah super-vaksin di mana pendonor telah di vaksin secara rutin dan berulang-ulang selama hidupnya, semakin banyak jumlah vaksinasi yang telah dijalani, semakin baik pula hasilnya. Pemberian darah super-vaksin dapat dilakukan dengan pemberian secara langsung ke dalam saluran pencernaan lewat mulut penderita. Tidak ada dosis tepat yang dapat menjadi panutan, dianjurkan secukupnya sesuai dengan berat tubuh penderita dan diberikan sekali dalam satu hari.

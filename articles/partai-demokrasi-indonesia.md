@@ -1,11 +1,11 @@
 ---
 title: Partai Demokrasi Indonesia
 category: Partai demokrat sosial
-summary: Partai Demokrasi Indonesia ( PDI ) adalah sebuah partai politik di Indonesia yang ada dari tahun 1973 hingga 2003.
-tags: partai demokrat sosial, partai sosialis, partai politik yang sudah bubar di indonesia, partai, demokrasi
+summary: Partai Demokrasi Indonesia (PDI) adalah sebuah partai politik di Indonesia yang ada dari tahun 1973 hingga 2003.
+tags: partai sosialis, partai politik yang sudah bubar di indonesia, partai, demokrasi
 ---
 
-Partai Demokrasi Indonesia ( PDI ) adalah sebuah partai politik di Indonesia yang ada dari tahun 1973 hingga 2003. Partai ini merupakan salah satu dari dua partai politik legal di Indonesia selama rezim Orde Baru Presiden Soeharto, yang lainnya adalah Partai Persatuan Pembangunan. Partai ini didirikan sebagai hasil penggabungan beberapa partai nasionalis dan Kristen yang dipaksakan oleh pemerintah.
+Partai Demokrasi Indonesia (PDI) adalah sebuah partai politik di Indonesia yang ada dari tahun 1973 hingga 2003. Partai ini merupakan salah satu dari dua partai politik legal di Indonesia selama rezim Orde Baru Presiden Soeharto, yang lainnya adalah Partai Persatuan Pembangunan. Partai ini didirikan sebagai hasil penggabungan beberapa partai nasionalis dan Kristen yang dipaksakan oleh pemerintah.
 ## Latar belakang
 Partai Demokrasi Indonesia (PDI) merupakan hasil penggabungan dari beberapa partai yaitu Partai Nasional Indonesia (PNI), Partai Kristen Indonesia, Partai Katolik, Partai Ikatan Pendukung Kemerdekaan Indonesia dan Partai Musyawarah Rakyat Banyak. Dalam tubuh PDI, massa terbesar adalah berasal dari PNI, partai yang didirikan oleh Soekarno dengan basis massa di Jawa Timur dan Jawa Tengah. IPKI adalah partai yang sangat anti-PKI pada zaman Orde Lama dalam hal ini posisinya adalah berseberangan dengan Partai Murba yang dibubarkan oleh Keputusan Presiden pada tanggal 21 September 1965. PDI mempunyai komitmen ideologi Pancasila sebagai prinsip dasar perjuangannya. Pada awal berdirinya, pada tahun 1973, PDI dipimpin oleh Mohammad Isnaeni.
 ## Faksi

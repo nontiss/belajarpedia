@@ -5,7 +5,7 @@ summary: Kalimat adalah satuan bahasa terkecil yang mengungkapkan pikiran yang u
 tags: bahasa indonesia, bahasa, indonesia, kalimat
 ---
 
-Kalimat adalah satuan bahasa terkecil yang mengungkapkan pikiran yang utuh, baik dengan cara lisan maupun tulisan. Dalam wujud lisan, kalimat diucapkan dengan suara naik turun dan keras lembut, disela jeda, dan di akhiri dengan intonasi akhir yang diikuti oleh kesenyapan yang mencegah terjadinya perpaduan ataupun asimilasi bunyi ataupun proses fonologis lain. Dalam wujud tulisan, kalimat dimulai dengan huruf kapital dan di akhiri dengan tanda titik (.), tanda tanya (?), atau tanda seru (!); dan di dalamnya dapat disertakan tanda baca seperti koma (,), titik dua (:), pisah (-), dan spasi. Tanda titik, tanda tanya, dan tanda seru pada wujud tulisan sepadan dengan intonasi akhir pada wujud lisan sedangkan spasi yang mengikuti mereka melambangkan kesenyapan. Tanda baca sepadan dengan jeda.
+Kalimat adalah satuan bahasa terkecil yang mengungkapkan pikiran yang utuh, baik dengan cara lisan maupun tulisan. Dalam wujud lisan, kalimat diucapkan dengan suara naik turun dan keras lembut, disela jeda, dan di akhiri dengan intonasi akhir yang diikuti oleh kesenyapan yang mencegah terjadinya perpaduan ataupun asimilasi bunyi ataupun proses fonologis lain. Dalam wujud tulisan, kalimat dimulai dengan huruf kapital dan di akhiri dengan tanda titik (.), tanda tanya (?), atau tanda seru (!); dan di dalamnya dapat disertakan tanda baca seperti koma, titik dua, pisah (-), dan spasi. Tanda titik, tanda tanya, dan tanda seru pada wujud tulisan sepadan dengan intonasi akhir pada wujud lisan sedangkan spasi yang mengikuti mereka melambangkan kesenyapan. Tanda baca sepadan dengan jeda.
 Pemirsa, demikian saya Efrida Nasution dari istana negara melaporkan, sampai jumpa dilain waktu.
 Kepada bapak ketua kami persilakan.
 ## Fungsi sintaksis unsur kalimat
@@ -40,9 +40,9 @@ PR harus kukerjakan. (pasif)
 ## Kalimat Langsung
 Kalimat langsung adalah kalimat yang secara cermat menirukan ucapan orang.
 Bagian kutipan dalam kalimat langsung dapat berupa kalimat tanya atau kalimat perintah.
-Biasanya ditandai dengan tanda petik ( “....” )
+Biasanya ditandai dengan tanda petik (“....”)
 Contoh:
-Ibu berkata, “Anis, jangan bermain-main saja, kamu harus belajar !”
+Ibu berkata, “Anis, jangan bermain-main saja, kamu harus belajar!”
 ## Kalimat Tidak Langsung
 Kalimat tidak langsung adalah kalimat yang menceritakan kembali ucapan orang lain.
 Bagian kutipan pada kalimat langsung berubah menjadi kalimat berita.
@@ -51,7 +51,7 @@ Ibu berkata bahwa aku harus rajin belajar.
 ## Kalimat Berita
 Kalimat berita adalah kalimat yang isinya memberitahukan sesuatu.
 Umumnya mendorong orang untuk memberikan tanggapan.
-Macam-macam kalimat berita :
+Macam-macam kalimat berita:
 1. Kalimat berita kepastian
 Contoh: Nenek akan datang dari Bandung besok pagi.
 2. Kalimat berita pengingkaran
@@ -64,16 +64,16 @@ Contoh: Kami tidak tahu mengapa dia datang terlambat.
 Kalimat perintah adalah kalimat yang bertujuan memberikan perintah kepada orang lain untuk melakukan sesuatu.
 Biasanya di akhiri dengan tanda seru (!).
 Dalam bentuk lisan, kalimat perintah ditandai dengan intonasi tinggi.
-Macam-macam kalimat perintah :
+Macam-macam kalimat perintah:
 1. Kalimat perintah biasa, ditandai dengan partikel lah.
-Contoh :
-Gantilah bajumu !
+Contoh:
+Gantilah bajumu!
 2. Kalimat larangan, ditandai dengan penggunaan kata jangan.
 Contoh
-Jangan membuang sampah sembarangan !
+Jangan membuang sampah sembarangan!
 3. Kalimat ajakan, ditandai dengan kata mohon, tolong, silakan.
-Contoh :
-Tolong temani nenekmu di rumah !
+Contoh:
+Tolong temani nenekmu di rumah!
 ## Kalimat Tanya
 Kalimat tanya adalah kalimat yang isinya menanyakan sesuatu atau seseorang sehingga diperoleh jawaban tentang suatu masalah.
 Biasanya di akhiri dengan tanda tanya (?).

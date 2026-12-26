@@ -2,10 +2,10 @@
 title: Barbican Estate
 category: Barbican Estate
 summary: Barbican Estate adalah kompleks gedung hunian yang dibangun pada tahun 1960-an dan 1970-an di City of London, Inggris, di kawasan yang dulu pernah rata oleh pengeboman saat Perang Dunia II.
-tags: barbican estate, arsitektur brutalis di britania raya, bangunan dan struktur di london, barbican, estate
+tags: arsitektur brutalis di britania raya, bangunan dan struktur di london, barbican, estate
 ---
 
-Barbican Estate adalah kompleks gedung hunian yang dibangun pada tahun 1960-an dan 1970-an di City of London, Inggris, di kawasan yang dulu pernah rata oleh pengeboman saat Perang Dunia II. Saat ini, Barbican Estate berpenduduk padat dan ditempati oleh sejumlah lembaga keuangan. Kawasan ini mencakup dan berbatasan dengan Barbican Arts Centre, Museum of London, Guildhall School of Music and Drama, perpustakaan umum Barbican, City of London School for Girls, dan YMCA (sekarang telah ditutup ), yang membentuk Kompleks Barbican .
+Barbican Estate adalah kompleks gedung hunian yang dibangun pada tahun 1960-an dan 1970-an di City of London, Inggris, di kawasan yang dulu pernah rata oleh pengeboman saat Perang Dunia II. Saat ini, Barbican Estate berpenduduk padat dan ditempati oleh sejumlah lembaga keuangan. Kawasan ini mencakup dan berbatasan dengan Barbican Arts Centre, Museum of London, Guildhall School of Music and Drama, perpustakaan umum Barbican, City of London School for Girls, dan YMCA (sekarang telah ditutup), yang membentuk Kompleks Barbican.
 Kompleks Barbican adalah salah satu contoh arsitektur brutalis Britania yang menonjol dan terdaftar sebagai bangunan kelas II, dengan pengecualian Milton Court. Milton Court dulunya digunakan sebagai kantor pemadam kebakaran dan fasilitas medis yang terdiri dari beberapa flat. Gedung ini kemudian dibongkar untuk memperluas pembangunan kompleks apartemen baru, termasuk gedung sekolah Guildhall School of Music and Drama.
 ## Sejarah
 Nama Barbican berasal dari kata Latin ‘Barbecana’, yang berarti benteng atau pintu gerbang; pada zaman dahulu, kawasan ini dikelilingi oleh benteng dan menara yang terletak di sekitar gerbang atau jembatan yang digunakan untuk tujuan pertahanan.
@@ -15,8 +15,8 @@ Kompleks gedung ini dimiliki, didanai, dan diatur oleh City of London Corporatio
 ## Blok tingkat
 Blok ini berlokasi di sekitar danau dan ruang terbuka hijau. Bangunan utama memiliki tingkat hingga tujuh lantai di atas tingkat podium, yang menghubungkan semua fasilitas di Barbican dan dilengkapi dengan jalur pejalan kaki. Beberapa gedung apartemen dibangun menyatu dengan struktur podium. Tak ada akses kendaraan di dalam kompleks, tetapi beberapa tempat parkir disediakan di luar kompleks bangunan. Sedangkan parkir mobil utama berlokasi di Barbican Centre.
 Blok apartemen bertingkat diberi nama sebagai berikut:
-- Shakespeare Tower , selesai pada 1976 dan dinamai menurut William Shakespeare; and
-- , selesai pada 1974 dan dinamai menurut Earl of Lauderdale.
+- Shakespeare Tower, selesai pada 1976 dan dinamai menurut William Shakespeare; and
+-, selesai pada 1974 dan dinamai menurut Earl of Lauderdale.
 Pernah memegang gelar sebagai menara hunian tertinggi di London, gedung ini dikalahkan oleh Pan Peninsula yang dibangun di Isle of Dogs.
 ## Kompleks Barbican
 Barbican Estate juga ditempati oleh Barbican Centre (sebuah tempat pertunjukan seni, drama, dan perkantoran), perpustakaan umum Barbican, City of London School for Girls, Museum of London, dan Guildhall School of Music and Drama. Gedung YMCA dibangun antara tahun 1965 dan 1971 untuk menghubungkan Barbican dengan Golden Lane Estate

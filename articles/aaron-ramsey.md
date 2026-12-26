@@ -2,7 +2,7 @@
 title: Aaron Ramsey
 category: Pemain sepak bola Wales
 summary: Aaron James Ramsey (lahir 26 Desember 1990) adalah mantan pemain sepak bola profesional Wales yang bermain sebagai gelandang. Saat ini ia menjabat sebagai pelatih kepala klub Liga Satu EFL, Oxford United.
-tags: pemain sepak bola wales, pemain cardiff city f.c., pemain arsenal f.c., aaron, ramsey
+tags: pemain cardiff city f.c., pemain arsenal f.c., aaron, ramsey
 ---
 
 Aaron James Ramsey (lahir 26 Desember 1990) adalah mantan pemain sepak bola profesional Wales yang bermain sebagai gelandang. Saat ini ia menjabat sebagai pelatih kepala klub Liga Satu EFL, Oxford United.
@@ -30,7 +30,7 @@ Pada 20 Oktober 2020, Ramsey mencatatkan penampilan ke-50 di Liga Champions dala
 ## Dipinjamkan ke Rangers
 Pada 31 Januari 2022, Ramsey bergabung ke klub Liga Utama Skotlandia, Rangers dengan status pemain pinjaman hingga akhir musim 2021–2022.
 ## Karier internasional
-Aaron Ramsey telah bermain 15 kali dan mencetak 2 gol untuk tim nasional , bermain 12 kali dan mencetak 2 gol untuk timnas Wales U-21, dan bermain 84 kali dan mencetak 21 gol untuk .
+Aaron Ramsey telah bermain 15 kali dan mencetak 2 gol untuk tim nasional, bermain 12 kali dan mencetak 2 gol untuk timnas Wales U-21, dan bermain 84 kali dan mencetak 21 gol untuk.
 ## Statistik karier
 ## Statistik kepelatihan
 !rowspan="2"|Tim

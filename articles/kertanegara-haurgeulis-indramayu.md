@@ -8,11 +8,11 @@ tags: kertanegara, haurgeulis, indramayu
 Desa Kertanegara adalah sebuah desa di Kecamatan Haurgeulis, Indramayu, Jawa Barat, Indonesia. Desa ini berada di arah sebelah barat Kota Kecamatan Haurgeulis dan dilewati jalur kereta api.
 ## Letak geografis
 Letak astronomis desa Kertanegara adalah dengan batas-batas wilayah sebagai berikut:
-- Sebelah Utara : Desa Cipancuh dan Desa Sumbermulya.
-- Sebelah Timur : Blok Kubangsari, Desa Cipancuh.
-- Sebelah Selatan : Blok Sukahati, Desa Sukajati dan Desa Wanakaya.
-- Sebelah Barat : Desa Karangtumaritis dan Desa Wanakaya.
-Desa ini juga dilintasi oleh Sungai (kali) Ciwidara, yang menurut cerita masyarakat setempat merupakan bekas lintasan dari ular lembu (sejenis naga). Kali ini berkelak-kelok membelah wilayah desa dari wilayah selatan (Blok Panyingkiran) hingga ke utara (Blok 19, berbatasan dengan Sumurbandung, Cipancuh.
+- Sebelah Utara: Desa Cipancuh dan Desa Sumbermulya.
+- Sebelah Timur: Blok Kubangsari, Desa Cipancuh.
+- Sebelah Selatan: Blok Sukahati, Desa Sukajati dan Desa Wanakaya.
+- Sebelah Barat: Desa Karangtumaritis dan Desa Wanakaya.
+Desa ini juga dilintasi oleh Sungai (kali) Ciwidara, yang menurut cerita masyarakat setempat merupakan bekas lintasan dari ular lembu (sejenis naga). Kali ini berkelak-kelok membelah wilayah desa dari wilayah selatan (Blok Panyingkiran) hingga ke utara Blok 19, berbatasan dengan Sumurbandung, Cipancuh.
 ## Pembagian Administratif
 Berbeda dengan desa/kelurahan lainnya, sistem pembagian wilayah di Desa Kertanegara tidak berdasarkan wilayah RT/RW. Pembagian wilayah di desa ini menggunakan sistem penamaan 'Blok'. Pembagian Blok diurutkan berdasarkan angka (contoh: Blok, 1, Blok 2, dst.) dan letak wilayahnya dengan jalan sebagai batas suatu 'blok'. Ada 22 blok di Desa Kertanegara. Sistem pem-blok-an ini mungkin terasa rumit bagi para pendatang atau warga desa lain di luar Kertanegara.
 Ada juga beberapa nama wilayah yang mempunyai sebutan tertentu untuk mewakili sebuah blok, seperti Bor (Blok 12 dan sekitarnya), Karangmingkrik (Blok 17), Kertayasa (Blok 21) dan Penyingkiran (Blok 22). Di beberapa tempat perlintasan kereta api tak berpintu juga mempunya sebutan tersendiri, yaitu Joaran (antara Blok 1 dan Blok 4), Sawoan (antara Blok 4 dan Blok 10) dan Blor (Blok 10).

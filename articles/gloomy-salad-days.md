@@ -1,11 +1,11 @@
 ---
 title: Gloomy Salad Days
 category: Seri televisi Taiwan tahun 2010
-summary: Gloomy Salad Days (死神少女; pinyin: Si Shen Shao Nv ) adalah serial televisi Taiwan yang dibintangi oleh Aaron Yan di Fahrenheit dan Serena Fang. Serial ini juga dikenal sebagai versi Taiwan dari Jigoku Shōjo.
-tags: seri televisi taiwan tahun 2010, drama televisi taiwan, program televisi berbahasa tionghoa, gloomy, salad
+summary: Gloomy Salad Days (死神少女; pinyin: Si Shen Shao Nv) adalah serial televisi Taiwan yang dibintangi oleh Aaron Yan di Fahrenheit dan Serena Fang. Serial ini juga dikenal sebagai versi Taiwan dari Jigoku Shōjo.
+tags: drama televisi taiwan, program televisi berbahasa tionghoa, gloomy, salad
 ---
 
-Gloomy Salad Days (死神少女; pinyin: Si Shen Shao Nv ) adalah serial televisi Taiwan yang dibintangi oleh Aaron Yan di Fahrenheit dan Serena Fang. Serial ini juga dikenal sebagai versi Taiwan dari Jigoku Shōjo. Serial ini ditayangkan di Public Television Service sebanyak 20 episode.
+Gloomy Salad Days (死神少女; pinyin: Si Shen Shao Nv) adalah serial televisi Taiwan yang dibintangi oleh Aaron Yan di Fahrenheit dan Serena Fang. Serial ini juga dikenal sebagai versi Taiwan dari Jigoku Shōjo. Serial ini ditayangkan di Public Television Service sebanyak 20 episode.
 ## Sinopsis
 Drama ini melibatkan 12 lantai berbeda yang terjadi pada remaja, diambil dari kasus-kasus sosial kehidupan nyata. Shen Qi (Wu Geng Lin) adalah seorang mahasiswa yang memiliki tumor otak, memberinya kemampuan untuk melihat Wanita Kematian (Serena Fang) ketika tidak ada orang lain bisa. Ketika dia saksi tugasnya dari mengangkut orang berbeda untuk akhirat, dia secara bertahap jatuh cinta dengan ia dan mulai untuk memahami transisi antara hidup dan mati.
 ## Lokasi

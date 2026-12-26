@@ -2,7 +2,7 @@
 title: Kastel Nijo
 category: Kastel di Jepang
 summary: Istana Nijo adalah sebuah kastil di Kyoto, Jepang. Kastil ini terdiri dari dua benteng berbentuk cincin konsentris (Kuruwa), Istana Ninomaru, reruntuhan Istana Honmaru, berbagai bangunan pendukung dan beberapa taman.
-tags: kastel di jepang, bangunan dan struktur di jepang, kastel
+tags: bangunan dan struktur di jepang, kastel
 ---
 
 Istana Nijo adalah sebuah kastil di Kyoto, Jepang. Kastil ini terdiri dari dua benteng berbentuk cincin konsentris (Kuruwa), Istana Ninomaru, reruntuhan Istana Honmaru, berbagai bangunan pendukung dan beberapa taman. Luas permukaan kastil adalah 275.000 meter persegi (27,5 ha; 68 hektar), di mana 8.000 meter persegi (86.000 kaki persegi) ditempati oleh bangunan.

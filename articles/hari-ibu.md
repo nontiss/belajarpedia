@@ -1,11 +1,11 @@
 ---
 title: Hari Ibu
 category: Hari raya
-summary: Hari Ibu ( ) adalah hari peringatan atau perayaan terhadap peran ibu dalam keluarganya, baik untuk suami, anak-anak, maupun lingkungan sosialnya.
-tags: hari raya, sejarah indonesia, peristiwa 1928
+summary: Hari Ibu adalah hari peringatan atau perayaan terhadap peran ibu dalam keluarganya, baik untuk suami, anak-anak, maupun lingkungan sosialnya.
+tags: sejarah indonesia, peristiwa 1928
 ---
 
-Hari Ibu ( ) adalah hari peringatan atau perayaan terhadap peran ibu dalam keluarganya, baik untuk suami, anak-anak, maupun lingkungan sosialnya.
+Hari Ibu adalah hari peringatan atau perayaan terhadap peran ibu dalam keluarganya, baik untuk suami, anak-anak, maupun lingkungan sosialnya.
 Peringatan dan perayaan biasanya dilakukan dengan membebastugaskan ibu dari tugas domestik yang sehari-hari dianggap merupakan kewajibannya, seperti memasak, merawat anak, dan urusan rumah tangga lainnya.
 Di Indonesia, hari ibu dirayakan setiap 22 Desember dan ditetapkan sebagai hari perayaan Nasional sebagai hasil dari Kongres Perempuan ke III tahun 1938. Sementara di Amerika dan lebih dari 75 negara, seperti Australia, Kanada, Jerman, Italia, Jepang, Belanda, Malaysia, Singapura, Taiwan, dan Hong Kong, Hari Ibu atau Mother's Day dirayakan pada hari Minggu pekan kedua Mei. Di beberapa negara Eropa dan Timur Tengah, Hari Perempuan Internasional atau International Women's Day diperingati setiap 8 Maret.
 ## Sejarah

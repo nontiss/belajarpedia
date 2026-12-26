@@ -1,11 +1,11 @@
 ---
 title: Sisingamangaraja XII
 category: Tokoh Batak
-summary: Raja Sisingamangaraja XII dengan nama lengkap Patuan Bosar Sinambela ginoar Ompu Pulo Batu (penulisan alternatif: Si Singamangaraja XII ) ( dibaca: Sisingamangaraja kedua belas ) ( ) adalah seorang Raja / Pandita Raja di Negeri Toba dan pej
-tags: tokoh batak, tokoh batak toba, marga sinambela, sisingamangaraja
+summary: Raja Sisingamangaraja XII dengan nama lengkap Patuan Bosar Sinambela ginoar Ompu Pulo Batu (penulisan alternatif: Si Singamangaraja XII) (dibaca: Sisingamangaraja kedua belas) adalah seorang Raja / Pandita Raja di Negeri Toba dan pej
+tags: tokoh batak toba, marga sinambela, sisingamangaraja
 ---
 
-Raja Sisingamangaraja XII dengan nama lengkap Patuan Bosar Sinambela ginoar Ompu Pulo Batu (penulisan alternatif: Si Singamangaraja XII ) ( dibaca: Sisingamangaraja kedua belas ) ( ) adalah seorang Raja / Pandita Raja di Negeri Toba dan pejuang yang berperang melawan Belanda. Ia diangkat oleh pemerintah Indonesia sebagai Pahlawan Nasional Indonesia pada tanggal 9 November 1961 berdasarkan SK Presiden RI No 590/1961.
+Raja Sisingamangaraja XII dengan nama lengkap Patuan Bosar Sinambela ginoar Ompu Pulo Batu (penulisan alternatif: Si Singamangaraja XII) (dibaca: Sisingamangaraja kedua belas) adalah seorang Raja / Pandita Raja di Negeri Toba dan pejuang yang berperang melawan Belanda. Ia diangkat oleh pemerintah Indonesia sebagai Pahlawan Nasional Indonesia pada tanggal 9 November 1961 berdasarkan SK Presiden RI No 590/1961.
 Semula, ia dimakamkan di Tarutung, Tapanuli Utara, lalu dipindahkan ke Soposurung, Balige, Toba pada tahun 1953.
 ## Nama dan gelar
 Sisingamangaraja XII dilahirkan dengan nama Patuan Bosar Sinambela. Ia naik takhta pada tahun 1876 untuk menggantikan ayahnya, Sisingamangaraja XI yang bernama Raja Sohahuaon Sinambela. Sebagai seorang Singamangaraja, Patuan Bosar Sinambela juga berperan sebagai raja-imam. Dari Patuan Anggi Sinambela, Sisingamangaraja XII mendapatkan pahompu panggoaran bernama Ompu Pulo Batu sehingga ia digelari sebagai Patuan Bosar Sinambela Ompu Pulo Batu.

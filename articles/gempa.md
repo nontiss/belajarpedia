@@ -2,7 +2,7 @@
 title: Gempa
 category: Seismologi
 summary: Gempa adalah fenomena yang terjadi ketika gelombang seismik merambat ke seluruh bagian suatu satelit, planet, atau bintang yang pada akhirnya menyebabkan guncangan hebat di permukaannya.
-tags: seismologi, ilmu keplanetan, matahari, gempa
+tags: ilmu keplanetan, matahari, gempa
 ---
 
 Gempa adalah fenomena yang terjadi ketika gelombang seismik merambat ke seluruh bagian suatu satelit, planet, atau bintang yang pada akhirnya menyebabkan guncangan hebat di permukaannya. Gempa seperti ini umumnya disebabkan oleh faktor geologi dalam atau peristiwa luar.

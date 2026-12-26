@@ -2,7 +2,7 @@
 title: Baguazhang
 category: Budaya Tionghoa
 summary: Baguazhang adalah seni bela diri Tiongkok yang mengambil prinsip dasar dari buku kuno I Ching.
-tags: budaya tionghoa, olahraga di tiongkok, seni bela diri, baguazhang
+tags: olahraga di tiongkok, seni bela diri, baguazhang
 ---
 
 Baguazhang adalah seni bela diri Tiongkok yang mengambil prinsip dasar dari buku kuno I Ching. Baguazhang adalah salah satu dari tiga ilmu bela diri Tiongkok yang melatih organ dalam dahulu dengan melatih kekuatan kuda-kuda dan tidak melatih diri dengan kekerasan yang juga disebut Neijia (dua lainnya adalah Xingyi dan Taijiquan)

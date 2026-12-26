@@ -2,7 +2,7 @@
 title: Grenada
 category: Grenada
 summary: Grenada adalah sebuah negara kepulauan yang terletak di bagian paling selatan Kepulauan Windward, Karibia. Letaknya sekitar 161 km di sebelah utara Venezuela.
-tags: grenada, negara anggota perserikatan bangsa-bangsa, negara anggota persemakmuran bangsa-bangsa
+tags: negara anggota perserikatan bangsa-bangsa, negara anggota persemakmuran bangsa-bangsa
 ---
 
 Grenada adalah sebuah negara kepulauan yang terletak di bagian paling selatan Kepulauan Windward, Karibia. Letaknya sekitar 161 km di sebelah utara Venezuela. Grenada merupakan negara terkecil kedua di belahan bumi Barat (setelah Saint Kitts dan Nevis). Grenada terdiri dari pulau Grenada sendiri, dua pulau kecil, Carriacou dan Petite Martinique, dan beberapa pulau kecil yang terletak di sebelah utara pulau utama dan merupakan bagian dari Grenadine. Itu terletak di barat laut Trinidad dan Tobago, timur laut Venezuela dan barat daya Saint Vincent dan Grenadine. Luasnya 348,5 kilometer persegi (134,6 sq mi), dan memiliki perkiraan populasi 112.523 pada Juli 2020. Ibukotanya adalah St. George's. Grenada juga dikenal sebagai "Pulau Rempah" karena produksi tanaman pala dan bunga pala.
@@ -16,7 +16,7 @@ Pada tanggal 6 Juli 1994 di Sherbourne Conference Center di St. Michael, Barbado
 ## Militer
 Grenada tidak memiliki militer tetap, menyerahkan fungsi militer yang khas kepada Kepolisian Kerajaan Grenada (termasuk Unit Layanan Khusus) dan Penjaga Pantai Grenada.
 ## Pembagian administratif
-Grenada dibagi menjadi 6 daerah atau Paroki :
+Grenada dibagi menjadi 6 daerah atau Paroki:
 - Saint Andrew
 - Saint David
 - Saint George
@@ -35,11 +35,11 @@ Grenada, seperti banyak pulau Karibia, tunduk pada migrasi keluar dalam jumlah b
 Budaya pulau sangat dipengaruhi oleh akar Afrika dari sebagian besar orang Grenadia, ditambah dengan pengalaman panjang pemerintahan kolonial di bawah Inggris. Meskipun pengaruh Prancis pada budaya Grenadian jauh lebih sedikit terlihat daripada di beberapa pulau Karibia lainnya, nama keluarga dan nama tempat tetap dalam bahasa Prancis, dan bahasa sehari-hari dicampur dengan kata-kata Prancis dan bahasa Kreol setempat, atau Patois.
 Teh kakao merupakan minuman andalan bagi masyarakat di sana. Masyarakat Grenada biasa meminum teh kakao saat pagi hari.
 ## Bacaan tambahan
-- Adkin, Mark. 1989. Urgent Fury: The Battle for Grenada: The Truth Behind the Largest US Military Operation Since Vietnam . Trans-Atlantic Publications.
-- Beck, Robert J. 1993. The Grenada Invasion: Politics, Law, and Foreign Policy Decisionmaking . Boulder: Westview Press.
-- Brizan, George 1984. Grenada Island of Conflict: From Amerindians to People's Revolution 1498–1979 . London, Zed Books Ltd., publisher; Copyright, George Brizan, 1984.
-- Martin, John Angus. 2007. A–Z of Grenada Heritage . Macmillan Caribbean.
-- Sinclair, Norma. 2003. Grenada: Isle of Spice (Caribbean Guides) . Interlink Publishing Group; 3rd edition.
-- Stark, James H. 1897. Stark's Guide-Book and History of Trinidad including Tobago, Grenada, and St. Vincent; also a trip up the Orinoco and a description of the great Venezuelan Pitch Lake . Boston, James H. Stark, publisher; London, Sampson Low, Marston & Company.
+- Adkin, Mark. 1989. Urgent Fury: The Battle for Grenada: The Truth Behind the Largest US Military Operation Since Vietnam. Trans-Atlantic Publications.
+- Beck, Robert J. 1993. The Grenada Invasion: Politics, Law, and Foreign Policy Decisionmaking. Boulder: Westview Press.
+- Brizan, George 1984. Grenada Island of Conflict: From Amerindians to People's Revolution 1498–1979. London, Zed Books Ltd., publisher; Copyright, George Brizan, 1984.
+- Martin, John Angus. 2007. A–Z of Grenada Heritage. Macmillan Caribbean.
+- Sinclair, Norma. 2003. Grenada: Isle of Spice (Caribbean Guides). Interlink Publishing Group; 3rd edition.
+- Stark, James H. 1897. Stark's Guide-Book and History of Trinidad including Tobago, Grenada, and St. Vincent; also a trip up the Orinoco and a description of the great Venezuelan Pitch Lake. Boston, James H. Stark, publisher; London, Sampson Low, Marston & Company.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Grenada

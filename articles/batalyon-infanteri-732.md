@@ -2,36 +2,36 @@
 title: Batalyon Infanteri 732
 category: Kodam XV/Pattimura
 summary: Batalyon Infanteri 732/Banau atau Yonif 732/Banau merupakan Batalyon Infanteri Raider Khussus yang berada di bawah komando Korem 152/Baabulah, Kodam XV/Pattimura. Markas batalyon dan Kompi Markas berkedudukan di Ds. Porniti Kec.
-tags: kodam xv/pattimura, batalyon, infanteri
+tags: batalyon, infanteri
 ---
 
 Batalyon Infanteri 732/Banau atau Yonif 732/Banau merupakan Batalyon Infanteri Raider Khussus yang berada di bawah komando Korem 152/Baabulah, Kodam XV/Pattimura. Markas batalyon dan Kompi Markas berkedudukan di Ds. Porniti Kec. Jailolo, Kabupaten Halmahera Barat, Maluku Utara, berdekatan dengan pusat pemerintahan Kabupaten Halmahera Barat.
 ## Satuan
-Batalyon Infanteri Raider Khusus 732/Banau memiliki 7 Kompi terpisah yakni :
-- Kompi Markas , berada di Porniti, Kec. Jailolo, Kabupaten Halmahera Barat.
-- Kompi Senapan A , berada di Labuha, Kabupaten Halmahera Selatan.
-- Kompi Senapan B , berada di Akelamo, Kabupaten Halmahera Barat.
-- Kompi Senapan C , berada di Tobelo, Kabupaten Halmahera Utara.
-- Kompi Senapan D , berada di Kota Ternate.
-- Kompi Bantuan , berada di Akediri, Kabupaten Halmahera Barat.
-- Kompi Khusus , berada di Sofifi, Kota Tidore Kepulauan.
+Batalyon Infanteri Raider Khusus 732/Banau memiliki 7 Kompi terpisah yakni:
+- Kompi Markas, berada di Porniti, Kec. Jailolo, Kabupaten Halmahera Barat.
+- Kompi Senapan A, berada di Labuha, Kabupaten Halmahera Selatan.
+- Kompi Senapan B, berada di Akelamo, Kabupaten Halmahera Barat.
+- Kompi Senapan C, berada di Tobelo, Kabupaten Halmahera Utara.
+- Kompi Senapan D, berada di Kota Ternate.
+- Kompi Bantuan, berada di Akediri, Kabupaten Halmahera Barat.
+- Kompi Khusus, berada di Sofifi, Kota Tidore Kepulauan.
 ## Struktur Organisasi
-Adapun struktur organisasi Batalyon Infanteri 732/Banau sebagai berikut :
-1. Danyonif 732/Banau : Letkol Inf Muhammad Nurul Chabibi, S.H.
-2. Wadanyonif 732/Banau : Kapten Inf Rendra, S.T.Han.
-3. Pasi Intel Yonif 732/Banau : Lettu Inf Angga Satria Ardi, S.T.Han.
-4. Pasi Ops Yonif 732/Banau : Lettu Inf Hanif Sebastian, S.T.Han.
-5. Pasi Pers Yonif 732/Banau : Lettu Inf Arief Subekti, S.T.Han, S. Hub. Int
-6. Pasi Log Yonif RK 732/Banau : Lettu Inf Ryan, S.T.Han.
-7. Pabintal Yonif RK 732/Banau : -
-8. Pajas Yonif RK 732/Banau (Pgs) : Lettu Inf Geri Fajar Alfian.
-9. Dankima Yonif RK 732/Banau (Pgs) : Lettu Inf Wiro.
-10. Dankipan A Yonif RK 732/Banau : Lettu Inf Syaiful Rahman Wael
-11. Dankipan B Yonif RK 732/Banau (Pgs) : Lettu Inf Tajudin.
-12. Dankipan C Yonif RK 732/Banau : Lettu Inf Henry Yanuar Emha, S.Tr.(Han).
-13. Dankipan D Yonif RK 732/Banau : Lettu Inf Mozes Victor Lekatompessy.
-14. Dankibant Yonif RK 732/Banau : Lettu Inf Ilham Hernanda S.Pd.
-15. Dankisus Yonif RK 732/Banau : Lettu Inf Frincen Sinaga
+Adapun struktur organisasi Batalyon Infanteri 732/Banau sebagai berikut:
+1. Danyonif 732/Banau: Letkol Inf Muhammad Nurul Chabibi, S.H.
+2. Wadanyonif 732/Banau: Kapten Inf Rendra, S.T.Han.
+3. Pasi Intel Yonif 732/Banau: Lettu Inf Angga Satria Ardi, S.T.Han.
+4. Pasi Ops Yonif 732/Banau: Lettu Inf Hanif Sebastian, S.T.Han.
+5. Pasi Pers Yonif 732/Banau: Lettu Inf Arief Subekti, S.T.Han, S. Hub. Int
+6. Pasi Log Yonif RK 732/Banau: Lettu Inf Ryan, S.T.Han.
+7. Pabintal Yonif RK 732/Banau: -
+8. Pajas Yonif RK 732/Banau (Pgs): Lettu Inf Geri Fajar Alfian.
+9. Dankima Yonif RK 732/Banau (Pgs): Lettu Inf Wiro.
+10. Dankipan A Yonif RK 732/Banau: Lettu Inf Syaiful Rahman Wael
+11. Dankipan B Yonif RK 732/Banau (Pgs): Lettu Inf Tajudin.
+12. Dankipan C Yonif RK 732/Banau: Lettu Inf Henry Yanuar Emha, S.Tr.(Han).
+13. Dankipan D Yonif RK 732/Banau: Lettu Inf Mozes Victor Lekatompessy.
+14. Dankibant Yonif RK 732/Banau: Lettu Inf Ilham Hernanda S.Pd.
+15. Dankisus Yonif RK 732/Banau: Lettu Inf Frincen Sinaga
 ## Sejarah
 Nama Banau diambil dari nama pahlawan dari Teluk Jailolo yang memimpin perlawanan pada zaman pendudukan Belanda. Nama aslinya sebenarnya adalah Baba dan berasal dari Desa Tuada. Banau adalah julukan yang berasal dari kata Baba dan Nonau yang brarti Laki-laki perkasa. Pada tanggal 12 September 1914, Banau membunuh Gezaaghebber (semacam Wakil Gubernur pada jaman Belanda) Jailolo yang bernama Agerbeek. Setelah itu Banau menjadi Buronan Belanda dan berkobarlah Perang Jailolo, yang oleh masyarakat setempat sering disebut "Perang Tuada se Tudowongi". Perlawanan yang dipimpin Banau dan sahabatnya Puaen, bermula dari wilayah Tuada dan Todowongi, menyebar ke Porniti, dan wilayah Jailolo lainnya. Banau akhirnya menyerahkan diri pada Sultan Ternate, Sultan Haji Muhammad Usman Syah, dan Sultan langsung menyerahkan Banau kepada Penguasa Belanda di Ternate untuk diadili. Mahkamah militer Belanda menghukum mati Banau di atas tiang gantungan.
 ## Pembentukan Raider

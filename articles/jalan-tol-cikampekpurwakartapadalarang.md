@@ -1,13 +1,13 @@
 ---
 title: Jalan Tol Cikampek–Purwakarta–Padalarang
 category: Jalan tol di Jawa Barat
-summary: Jalan Tol Cipularang , akronim dari Jalan Tol Cikampek–Purwakarta–Padalarang , adalah jalan tol di Indonesia yang menghubungkan Kecamatan Cikampek di Kabupaten Karawang dan Kecamatan Padalarang di Kabupaten Bandung Barat.
-tags: jalan tol di jawa barat, jalan, cikampek, purwakarta
+summary: Jalan Tol Cipularang, akronim dari Jalan Tol Cikampek–Purwakarta–Padalarang, adalah jalan tol di Indonesia yang menghubungkan Kecamatan Cikampek di Kabupaten Karawang dan Kecamatan Padalarang di Kabupaten Bandung Barat.
+tags: jalan, cikampek, purwakarta
 ---
 
-Jalan Tol Cipularang , akronim dari Jalan Tol Cikampek–Purwakarta–Padalarang , adalah jalan tol di Indonesia yang menghubungkan Kecamatan Cikampek di Kabupaten Karawang dan Kecamatan Padalarang di Kabupaten Bandung Barat. Jalan Tol ini melintasi Kabupaten Karawang, Kabupaten Purwakarta, dan Kabupaten Bandung Barat. Jalan tol ini selesai dibangun pada akhir April 2005.
+Jalan Tol Cipularang, akronim dari Jalan Tol Cikampek–Purwakarta–Padalarang, adalah jalan tol di Indonesia yang menghubungkan Kecamatan Cikampek di Kabupaten Karawang dan Kecamatan Padalarang di Kabupaten Bandung Barat. Jalan Tol ini melintasi Kabupaten Karawang, Kabupaten Purwakarta, dan Kabupaten Bandung Barat. Jalan tol ini selesai dibangun pada akhir April 2005.
 ## Sejarah
-Cikal bakal pembangunan Tol ini dimulai sejak tahun 1990an kala itu pemerintah pada awalnya berencana akan membuat jalan tol penghubung antara Jakarta dengan Bandung yang akan bercabang dari Tambun atau Cikarang Barat kemudian berbelok ke selatan menuju Jonggol, lalu Cianjur (Mande/Ciranjang) hingga Padalarang yang terhubung dengan Tol Padaleunyi. Rencana proyek ini sempat dinamakan Plan Tol Cigolarang ( Ci karang, Jong gol , Ci a nju r , dan Padalar ang ). Jarak antara Jakarta dengan Bandung dengan trayek tol via Jonggol atau Cigolarang lebih singkat dari Tol yang saat ini. Namun, akhirnya proyek ini gagal bersamaan dengan gagalnya rencana memindahkan Ibukota Indonesia ke Kawasan Jonggol. Akhirnya tol ini dibuat melintasi pegunungan timur Jatiluhur yang jalannya sebenarnya lebih curam dan diharuskan membangun banyak jembatan yang panjang dan tinggi untuk menyebrangi sungai dan jurang di trayek tersebut.
+Cikal bakal pembangunan Tol ini dimulai sejak tahun 1990an kala itu pemerintah pada awalnya berencana akan membuat jalan tol penghubung antara Jakarta dengan Bandung yang akan bercabang dari Tambun atau Cikarang Barat kemudian berbelok ke selatan menuju Jonggol, lalu Cianjur (Mande/Ciranjang) hingga Padalarang yang terhubung dengan Tol Padaleunyi. Rencana proyek ini sempat dinamakan Plan Tol Cigolarang (Ci karang, Jong gol, Ci a nju r, dan Padalar ang). Jarak antara Jakarta dengan Bandung dengan trayek tol via Jonggol atau Cigolarang lebih singkat dari Tol yang saat ini. Namun, akhirnya proyek ini gagal bersamaan dengan gagalnya rencana memindahkan Ibukota Indonesia ke Kawasan Jonggol. Akhirnya tol ini dibuat melintasi pegunungan timur Jatiluhur yang jalannya sebenarnya lebih curam dan diharuskan membangun banyak jembatan yang panjang dan tinggi untuk menyebrangi sungai dan jurang di trayek tersebut.
 Pembangunannya dibagi 2, yaitu:
 - Tahap 1: Cikampek-Sadang (dibuka pada 1 Agustus 2003) dan Padalarang-Cikamuning (dibuka pada 21 September 2003) (17,5 km)
 - Tahap 2: Sadang-Cikamuning (dibuka pada 26 April 2005) (41 km)

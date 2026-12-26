@@ -1,11 +1,11 @@
 ---
 title: Elang emas
 category: Aquila
-summary: Elang Emas atau biasa disebut Golden Eagle ( Nama Lain : Aquila Chrysaetos ) adalah salah satu burung Elang yang berada di Belahan Utara. Seperti semua elang, elang ini masuk ke dalam famili Accipitridae .
-tags: aquila, elang, burung eropa
+summary: Elang Emas atau biasa disebut Golden Eagle (Nama Lain: Aquila Chrysaetos) adalah salah satu burung Elang yang berada di Belahan Utara. Seperti semua elang, elang ini masuk ke dalam famili Accipitridae.
+tags: elang, burung eropa
 ---
 
-Elang Emas atau biasa disebut Golden Eagle ( Nama Lain : Aquila Chrysaetos ) adalah salah satu burung Elang yang berada di Belahan Utara. Seperti semua elang, elang ini masuk ke dalam famili Accipitridae . Elang ini menyebar di Benua Amerika terutama (Amerika Utara), Eropa, sebagian Asia & Afrika. Burung ini memiliki panjang tubuh lebih dari 1 meter. Pada kebudayaan populer, burung ini menjadi lambang nasional Mesir dan Meksiko.
+Elang Emas atau biasa disebut Golden Eagle (Nama Lain: Aquila Chrysaetos) adalah salah satu burung Elang yang berada di Belahan Utara. Seperti semua elang, elang ini masuk ke dalam famili Accipitridae. Elang ini menyebar di Benua Amerika terutama (Amerika Utara), Eropa, sebagian Asia & Afrika. Burung ini memiliki panjang tubuh lebih dari 1 meter. Pada kebudayaan populer, burung ini menjadi lambang nasional Mesir dan Meksiko.
 ## Deskripsi
 Ukuran tubuh elang emas ini berkisar antara 66 sampai 102 cm dari ujung paruh sampai ujung ekor dan rentang sayap berkisar antara 180 sampai 234 cm dengan berat tubuh sekitar 2,8 sampai 4,5 kg untuk jantan dan pada umumnya jenis burung pemangsa berat tubuh elang emas betina sekitar 3,7 sampai 6,6 kg. Elang emas memiliki corak bulu berwarna cokelat gelap dan bercorak emas pada bagian kepala hingga leher. Warna emas pada kepala inilah yang menjadikan raptor ini disebut elang emas. Pada masa remaja atau juvenile warna bulu cenderung sama dengan e
 ## Habitat

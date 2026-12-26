@@ -2,7 +2,7 @@
 title: Masjid Djami Keraton Landak
 category: Masjid di Kabupaten Landak
 summary: Masjid Djami Keraton Landak adalah sebuah masjid bersejarah di Provinsi Kalimantan Barat, Indonesia, yang berlokasi di kompleks Keraton Landak yang terletak di Ngabang, Kabupaten Landak.
-tags: masjid di kabupaten landak, artikel menggunakan foto wikiistanakalbar, masjid, djami, keraton
+tags: artikel menggunakan foto wikiistanakalbar, masjid, djami, keraton
 ---
 
 Masjid Djami Keraton Landak adalah sebuah masjid bersejarah di Provinsi Kalimantan Barat, Indonesia, yang berlokasi di kompleks Keraton Landak yang terletak di Ngabang, Kabupaten Landak. Kompleks keraton milik Kerajaan Landak ini terdiri dari tiga bagian yang saling melengkapi, yakni istana kerajaan, masjid, serta makam raja dan para kerabatnya. Terletak di utara istana, Masjid Djami' Keraton Landak masih terawat dengan baik sampai sekarang.

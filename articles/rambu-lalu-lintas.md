@@ -2,7 +2,7 @@
 title: Rambu lalu lintas
 category: Rambu lalu lintas
 summary: Rambu lalu lintas adalah bagian dari perlengkapan jalan yang memuat lambang, huruf, angka, kalimat dan/atau perpaduan di antaranya, yang digunakan untuk memberikan peringatan, larangan, perintah dan petunjuk bagi pemakai jalan.
-tags: rambu lalu lintas, hukum lalu lintas, rambu, lintas
+tags: hukum lalu lintas, rambu, lintas
 ---
 
 Rambu lalu lintas adalah bagian dari perlengkapan jalan yang memuat lambang, huruf, angka, kalimat dan/atau perpaduan di antaranya, yang digunakan untuk memberikan peringatan, larangan, perintah dan petunjuk bagi pemakai jalan. Rambu lalu lintas diatur menurut Peraturan Menteri Perhubungan Nomor 13 tahun 2014.
@@ -17,7 +17,7 @@ Yang dimaksud dengan rambu tetap adalah semua jenis rambu yang ditetapkan menuru
 Menurut alat pemasangannya rambu lalu lintas dikelompokkan sebagai berikut:
 - Rambu konvensional
 - Rambu elektronik
-Rambu konvensional adalah rambu lalu lintas yang berupa rambu dengan bahan yang dapat memantulkan cahaya atau retro-reflektif . Sedangkan rambu elektronik adalah rambu lalu lintas yang berupa rambu yang informasinya dapat diatur secara elektronik.
+Rambu konvensional adalah rambu lalu lintas yang berupa rambu dengan bahan yang dapat memantulkan cahaya atau retro-reflektif. Sedangkan rambu elektronik adalah rambu lalu lintas yang berupa rambu yang informasinya dapat diatur secara elektronik.
 ## Fungsi dan Perlengkapan Rambu
 ## Rambu Konvensional
 Rambu konvensional terdiri atas:

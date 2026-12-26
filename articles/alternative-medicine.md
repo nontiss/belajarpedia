@@ -2,7 +2,7 @@
 title: Alternative medicine
 category: Alternative medicine
 summary: Alternative medicine comprises practices that aim to achieve the healing effects of medicine, but that lack biological plausibility, testability, repeatability, or supporting evidence of effectiveness.
-tags: alternative medicine, pseudoscience, vitalism, alternative, medicine
+tags: pseudoscience, vitalism, alternative, medicine
 ---
 
 Alternative medicine comprises practices that aim to achieve the healing effects of medicine, but that lack biological plausibility, testability, repeatability, or supporting evidence of effectiveness. Such practices are not part of mainstream evidence-based medicine. Unlike modern medicine, which employs the scientific method to test plausible therapies by way of responsible and ethical clinical trials, producing repeatable evidence of either effect or of no effect, alternative therapies are not products of the scientific method, but instead rely on testimonials, anecdotes, religion, tradition, superstition, belief in supernatural "energies", pseudoscience, errors in reasoning, propaganda, fraud, or other unscientific sources. Alternative medicine practices are also called
@@ -20,7 +20,7 @@ Paul Offit proposed that "alternative medicine becomes quackery" in four ways: b
 Authors have speculated on the socio-cultural and psychological reasons for the appeal of alternative medicines among the minority using them in lieu of conventional medicine. There are several socio-cultural reasons for the interest in these treatments centered on the low level of scientific literacy among the public at large and a concomitant increase in antiscientific attitudes and new age mysticism.
 In developing nations, access to essential medicines is severely restricted by lack of resources and poverty. Traditional remedies, often closely resembling or forming the basis for alternative remedies, may comprise primary healthcare or be integrated into the healthcare system. In Africa, traditional medicine is used for 80% of primary healthcare, and in developing nations as a whole over one-third of the population lack access to essential medicines. Such exclusion exacerbates the inequities that minorities in Latin America already face. Consistently excluded from many systems of westernized care for socioeconomic and other reasons, low-income communities of color often turn to traditional medicine for care as it has proved reliable to them across generations.
 Commentators including David Horrobin have proposed adopting a prize system to reward medical research. As of 2011, the NCCIH's sister organization in the NIH Office of Cancer Complementary and Alternative Medicine had given out grants of around $105 million each year for several years. Testing alternative medicine that has no scientific basis (as in the aforementioned grants) has been called a waste of scarce research resources.
-That alternative medicine has been on the rise "in countries where Western science and scientific method generally are accepted as the major foundations for healthcare, and 'evidence-based' practice is the dominant paradigm" was described as an "enigma" in the Medical Journal of Australia .
+That alternative medicine has been on the rise "in countries where Western science and scientific method generally are accepted as the major foundations for healthcare, and 'evidence-based' practice is the dominant paradigm" was described as an "enigma" in the Medical Journal of Australia.
 ## In the United States
 In the United States, the 1974 Child Abuse Prevention and Treatment Act (CAPTA) required that for states to receive federal money, they had to grant religious exemptions to child neglect and abuse laws regarding religion-based healing practices. Thirty-one states have child-abuse religious exemptions.
 The use of alternative medicine in the US has increased, with a 50 percent increase in expenditures and a 25 percent increase in the use of alternative therapies between 1990 and 1997 in America.
@@ -36,13 +36,13 @@ Research into alternative therapies has been criticized for "diverting research 
 - Benchmarks for training in traditional / complementary and alternative medicine
 - Summary.
 ## Journals
-- Alternative Medicine Review: A Journal of Clinical Therapeutics. Sandpoint, Idaho : Thorne Research, c. 1996 NLM ID: 9705340
-- Alternative Therapies in Health and Medicine. Aliso Viejo, California : InnoVision Communications, c1995- NLM ID: 9502013
-- BMC Complementary and Alternative Medicine . London: BioMed Central, 2001 NLM ID: 101088661
-- Complementary Therapies in Medicine. Edinburgh; New York : Churchill Livingstone, c. 1993 NLM ID: 9308777
+- Alternative Medicine Review: A Journal of Clinical Therapeutics. Sandpoint, Idaho: Thorne Research, c. 1996 NLM ID: 9705340
+- Alternative Therapies in Health and Medicine. Aliso Viejo, California: InnoVision Communications, c1995- NLM ID: 9502013
+- BMC Complementary and Alternative Medicine. London: BioMed Central, 2001 NLM ID: 101088661
+- Complementary Therapies in Medicine. Edinburgh; New York: Churchill Livingstone, c. 1993 NLM ID: 9308777
 - Evidence Based Complementary and Alternative Medicine: eCAM. New York: Hindawi, c. 2004 NLM ID: 101215021
 - Forschende Komplementärmedizin / Research in Complementary Medicine
-- Journal for Alternative and Complementary Medicine New York : Mary Ann Liebert, c. 1995
+- Journal for Alternative and Complementary Medicine New York: Mary Ann Liebert, c. 1995
 - Scientific Review of Alternative Medicine (SRAM)
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Alternative_medicine

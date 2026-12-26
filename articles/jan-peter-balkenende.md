@@ -1,11 +1,11 @@
 ---
 title: Jan Peter Balkenende
 category: Perdana Menteri Belanda
-summary: Jan Peter Balkenende atau resminya Jan Pieter Balkenende ( ; ) adalah Perdana Menteri Belanda sejak 22 Juli 2002 hingga 13 Oktober 2011.
-tags: perdana menteri belanda, anggota dewan perwakilan belanda, politikus seruan demokrat kristen, peter, balkenende
+summary: Jan Peter Balkenende atau resminya Jan Pieter Balkenende adalah Perdana Menteri Belanda sejak 22 Juli 2002 hingga 13 Oktober 2011.
+tags: anggota dewan perwakilan belanda, politikus seruan demokrat kristen, peter, balkenende
 ---
 
-Jan Peter Balkenende atau resminya Jan Pieter Balkenende ( ; ) adalah Perdana Menteri Belanda sejak 22 Juli 2002 hingga 13 Oktober 2011.
+Jan Peter Balkenende atau resminya Jan Pieter Balkenende adalah Perdana Menteri Belanda sejak 22 Juli 2002 hingga 13 Oktober 2011.
 ## Kehidupan dan karier
 Balkenende memulai kariernya sebagai staf institut penelitian dari Partai Christen Democratisch Appel (CDA) dan sebagai anggota Dewan Kota di Amstelveen. Ia kemudian menjadi profesor khusus dalam "Pemikiran Sosial Kristen" di Vrije Universiteit di Amsterdam. Ia pertama kali masuk Tweede Kamer (Majelis Rendah) Parlemen Belanda pada 19 Mei 1998, sementara CDA menjadi oposisi. Ia menjadi juru bicara keuangan CDA dan juga terlibat dalam urusan sosial, keadilan, dan urusan dalam negeri. Dalam perannya ini, ia menyarankan pengurangan hutang nasional dan keuangan publik yang sehat.
 Ia adalah Ketua CDA terpilih untuk bidang Parlemen pada 1 Oktober 2001 yang menggantikan Jaap de Hoop Scheffer. Pada 3 November 2001, ia diangkat menjadi lijsttrekker (urutan pertama dalam daftar calon) untuk CDA pada pemilihan parlementer (Mei 2002). Pemilihan ini menjadi historis ketika Pim Fortuyn, seorang calon dari sayap kanan, ditembak mati dan kampanye pemilihan dihentikan. Hasil pemilihan ini memulihkan posisi CDA sebelumnya sebagai partai politik terbesar di Parlemen Belanda.

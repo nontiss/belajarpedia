@@ -1,11 +1,11 @@
 ---
 title: Jam tayang utama
 category: Istilah televisi
-summary: Jam tayang utama (atau lebih dikenal dengan ) adalah blok pemrograman siaran yang berlangsung selama petang hingga malam hari untuk program televisi.
-tags: istilah televisi, tayang, utama
+summary: Jam tayang utama (atau lebih dikenal dengan) adalah blok pemrograman siaran yang berlangsung selama petang hingga malam hari untuk program televisi.
+tags: tayang, utama
 ---
 
-Jam tayang utama (atau lebih dikenal dengan ) adalah blok pemrograman siaran yang berlangsung selama petang hingga malam hari untuk program televisi.
+Jam tayang utama (atau lebih dikenal dengan) adalah blok pemrograman siaran yang berlangsung selama petang hingga malam hari untuk program televisi.
 ## Hubungan jam tayang dengan pendapatan radio dan televisi
 Jam tayang utama adalah bagian hari (blok jadwal pemrograman sehari) dengan sebagian besar pemirsa dan umumnya di mana jaringan televisi dan stasiun lokal menuai banyak pendapatan iklan mereka. Dalam beberapa tahun terakhir di Amerika Serikat, misalnya, belanja iklan selama prime time paling tertinggi di antara drama televisi.
 Sistem Rating Nielsen secara eksplisit dirancang untuk mengukur jumlah penonton di berbagai bagian hari. Kebanyakan orang cenderung menonton televisi di jam tayang utama, yakni tepat sehabis jam kerja. Kebanyakan pemirsa juga menonton TV setelah makan malam. Ini biasanya merupakan alasan utama untuk peringkat tinggi untuk program televisi saat ini, serta daya tarik untuk pengiklan.
@@ -13,7 +13,7 @@ Jam tayang utama untuk radio disebut "Waktu Mengemudi", dengan rincian, di Waktu
 Survei Nielsen mengungkapkan bahwa pemirsa menonton hampir dua jam acara TV selama jam tayang utama.
 ## Asia
 ## Tiongkok
-Di Tiongkok, jam tayang utama berada pada jam 19:00 hingga 22:00, yang biasa disebut sebagai Golden Time .
+Di Tiongkok, jam tayang utama berada pada jam 19:00 hingga 22:00, yang biasa disebut sebagai Golden Time.
 ## Hong Kong dan Makau
 Di sini jam tayang utama juga berada di antara jam 19:00 hingga 22:00. Biasanya, yang ditayangkan pada jam ini adalah drama ataupun juga film. Setelah jam utama ini, program-program yang memiliki klasifikasi "BO" (Bimbingan Orangtua) baru boleh ditayangkan.
 ## India
@@ -24,7 +24,7 @@ Seperti negara mayoritas Muslim lainnya, ada juga “jam tayang utama tengah mal
 ## Irak
 Di Irak, jam tayang utama berada di jam 20:00 hingga 23:00. Program berita utama biasanya ditayangkan pada jam 20:00, dan program unggulan lainnya ditayangkan pada jam 21:00.
 ## Jepang
-Di Jepang, jam tayang utama berada di jam 19:00 hingga 22:00, yang biasa juga disebut .
+Di Jepang, jam tayang utama berada di jam 19:00 hingga 22:00, yang biasa juga disebut.
 ## Malaysia
 Jam tayang utama di Malaysia biasanya dimulai dengan program berita utama (pada jam 20:00 hingga 21:00), dan berakhir pada jam 23:00, 0:30, atau bahkan lebih. Biasanya, program yang ditayangkan pada jam ini adalah drama, film, atau program hiburan lainnya. Program yang diklasifikasikan sebagai "R13+" (Remaja dengan usia 13 tahun keatas) tidak boleh ditayangkan sebelum jam 22:00. Di RTM, sebagian besar program yang ditayangkan pada jam ini adalah program berklasifikasi SU (Semua Umur). Program yang ditayangkan pada jam ini biasanya memiliki waktu jeda yang lebih lama, karena jumlah iklan komersialnya lebih banyak.
 ## Filipina
@@ -43,7 +43,7 @@ Di Thailand, jam tayang utama dimulai pada jam 20:30 hingga 22:30. Program yang 
 Di Vietnam, jam tayang utama lebih dikenal dengan nama Giờ vàng (Waktu Emas), dimulai pada jam 20:00 hingga jam 23:00.
 ## Eropa
 ## Bosnia Herzegovina
-Di Bosnia Herzegovina, jam tayang utama dimulai pada jam 20.00 hingga jam 22.00. Program pada jam ini sebelumnya didahului oleh program berita harian ( Dnevnik ) pada jam 19.00, dan lalu diikuti oleh program berita malam ( Vijesti ) pada jam 22.00.
+Di Bosnia Herzegovina, jam tayang utama dimulai pada jam 20.00 hingga jam 22.00. Program pada jam ini sebelumnya didahului oleh program berita harian (Dnevnik) pada jam 19.00, dan lalu diikuti oleh program berita malam (Vijesti) pada jam 22.00.
 ## Kroasia
 Di Kroasia, jam tayang utama dimulai pada jam 20.00 ataupun 20.15. HRT biasanya menayangkan program berita harian pada jam 19.00 hingga 20.00. Jam tayang utama di sini biasanya diakhiri pada jam 22.00 dan 23.00, yang biasanya diisi dengan program berita malam dan program dewasa.
 ## Denmark
@@ -55,7 +55,7 @@ Di Prancis, jam tayang utama dimulai pada jam 20.45 (tepat setelah program berit
 ## Georgia
 Di Georgia, jam tayang utama dimulai di antara jam 18.45 hingga 20.00, dan biasanya berakhir pada jam 24.00. Tetapi, jam tayang utama pada hari Jum'at malam biasanya diperpanjang hingga jam 01.00 keesokan harinya.
 ## Jerman
-Pada jam 20.00 tiap malamnya, Das Erste menayangkan program berita Tagesschau . Lima belas menit kemudian, setelah program berita tersebut ditayangkan, jam tayang utama pun dimulai. Sebagian besar kanal juga memulai jam tayang utamanya pada jam yang sama. Pada dekade 1990an, Sat.1 pernah mengalami penurunan tingkat penonton yang cukup signifikan, akibat mencoba untuk memindahkan jam tayang utamanya ke jam 20.00.
+Pada jam 20.00 tiap malamnya, Das Erste menayangkan program berita Tagesschau. Lima belas menit kemudian, setelah program berita tersebut ditayangkan, jam tayang utama pun dimulai. Sebagian besar kanal juga memulai jam tayang utamanya pada jam yang sama. Pada dekade 1990an, Sat.1 pernah mengalami penurunan tingkat penonton yang cukup signifikan, akibat mencoba untuk memindahkan jam tayang utamanya ke jam 20.00.
 ## Yunani
 Di Yunani, jam tayang utama dimulai pada jam 21.00 (biasanya setelah program berita) hingga jam 24.00.
 ## Hungaria
@@ -67,7 +67,7 @@ Di Italia, jam tayang utama dimulai pada jam 21.15 hingga 23.30, dengan didahulu
 ## Belanda
 Hampir sama seperti di Jerman, jam tayang utama di Belanda biasanya dimulai pada jam 21.30, tepat setelah program berita dari NOS Journaal yang sangat populer, selesai ditayangkan.
 ## Norwegia
-Di Norwegia, jam tayang utama ( [waktu terbaik untuk menyiarkan]) dimulai pada jam 19:45. Di stasiun televisi NRK1, jam ini didahului oleh program berita harian Dagsrevyen pada jam 19:00., prime time is called
+Di Norwegia, jam tayang utama ([waktu terbaik untuk menyiarkan]) dimulai pada jam 19:45. Di stasiun televisi NRK1, jam ini didahului oleh program berita harian Dagsrevyen pada jam 19:00., prime time is called
 ## Polandia
 Di Polandia, jam tayang utama dimulai sekitar jam 20:00 (atau terkadang jam 20:30). Di stasiun televisi TVP 1, jam ini didahului dengan program berita harian pada jam 19:30.
 ## Rusia
@@ -91,11 +91,11 @@ Di Swedia, jam tayang utama dimulai pada jam 20.00, yang terlebih dulu didahului
 Di Inggris, jam tayang utamanya dibagi menjadi dua, yakni jam tayang utama awal, yang dimulai pada 17.30 hingga 20.00, serta jam tayang utama akhir yang dimulai pada jam 20:00 hingga jam 23:00.
 ## Amerika
 Di Amerika Serikat, istilah jam tayang utama sering didefinisikan dalam hal jangka waktu tetap - misalnya, 19:00-22:00 (Waktu Tengah dan Pegunungan) atau 20:00-23:00 (Waktu Pasifik dan Timur).
-Di negara-negara Amerika Latin, jam tayang utama biasanya dimulai pada jam 18.00 atau 19:00 hingga jam 22.00 atau 23.00. Jam tayang utama biasanya diisi dengan program berita, telenovela, dan sejenisnya. Di Meksiko, jam tayang utama disebut horario estelar , sementara di Brazil, jam tayang utama disebut horário nobre , di mana biasanya akan ditayangkan tiga telenovela paling populer disana.
+Di negara-negara Amerika Latin, jam tayang utama biasanya dimulai pada jam 18.00 atau 19:00 hingga jam 22.00 atau 23.00. Jam tayang utama biasanya diisi dengan program berita, telenovela, dan sejenisnya. Di Meksiko, jam tayang utama disebut horario estelar, sementara di Brazil, jam tayang utama disebut horário nobre, di mana biasanya akan ditayangkan tiga telenovela paling populer disana.
 ## Argentina
-Di Argentina, jam tayang utama biasanya dimulai pada jam 20.00 hingga 24.00, dan diisi dengan program-program telenovela (seperti Los Roldán dan Valientes ), dan program hiburan seperti CQC (Caiga Quien Caiga).
+Di Argentina, jam tayang utama biasanya dimulai pada jam 20.00 hingga 24.00, dan diisi dengan program-program telenovela (seperti Los Roldán dan Valientes), dan program hiburan seperti CQC (Caiga Quien Caiga).
 ## Chile
-Di Chile, jam tayang utama biasanya dimulai pada jam 22.30 hingga jam 01.00 keesokan harinya, dengan diisi program-program telenovela (seperti Socias dan Las Vega's ). Program hiburan (seperti Informe Especial , Contacto , Apuesto por tí ) juga biasa ditayangkan pada jam ini.
+Di Chile, jam tayang utama biasanya dimulai pada jam 22.30 hingga jam 01.00 keesokan harinya, dengan diisi program-program telenovela (seperti Socias dan Las Vega's). Program hiburan (seperti Informe Especial, Contacto, Apuesto por tí) juga biasa ditayangkan pada jam ini.
 ## Oseania
 ## Australia
 Jam tayang utama di Australia biasanya dimulai pada jam 18.00 hingga jam 24.00, dengan puncak penonton biasanya terjadi pada jam 18:00 hingga 21.00.

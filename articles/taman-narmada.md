@@ -2,7 +2,7 @@
 title: Taman Narmada
 category: Tempat wisata di Pulau Lombok
 summary: Taman Narmada terletak di Desa Lembuak, Kecamatan Narmada, Kabupaten Lombok Barat atau sekitar 10 kilometer sebelah timur Kota Mataram, Provinsi Nusa Tenggara Barat, Indonesia.
-tags: tempat wisata di pulau lombok, tempat wisata di kabupaten lombok barat, narmada  lombok barat, taman, narmada
+tags: tempat wisata di kabupaten lombok barat, narmada lombok barat, taman, narmada
 ---
 
 Taman Narmada terletak di Desa Lembuak, Kecamatan Narmada, Kabupaten Lombok Barat atau sekitar 10 kilometer sebelah timur Kota Mataram, Provinsi Nusa Tenggara Barat, Indonesia. Taman yang luasnya sekitar 2 ha(hektar are) ini dibangun pada tahun 1727 oleh Raja Mataram Lombok, Anak Agung Ngurah Karang Asem, sebagai tempat upacara Pakelem yang diselenggarakan setiap purnama kelima tahun śaka (Oktober-November). Selain tempat upacara, Taman Narmada juga digunakan sebagai tempat peristirahatan keluarga raja pada saat musim kemarau.

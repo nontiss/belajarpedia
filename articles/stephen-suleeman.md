@@ -1,11 +1,11 @@
 ---
 title: Stephen Suleeman
 category: Tokoh Wikipedia
-summary: Stephen Suleeman ( ) adalah seorang pendeta, akademisi, dan aktivis LGBTQIA asal Indonesia. Ia dikenal sebagai dosen di Sekolah Tinggi Filsafat Theologi Jakarta dan pendeta di Sinode GKI.
-tags: tokoh wikipedia, tokoh kristen indonesia, pendeta indonesia, stephen, suleeman
+summary: Stephen Suleeman adalah seorang pendeta, akademisi, dan aktivis LGBTQIA asal Indonesia. Ia dikenal sebagai dosen di Sekolah Tinggi Filsafat Theologi Jakarta dan pendeta di Sinode GKI.
+tags: tokoh kristen indonesia, pendeta indonesia, stephen, suleeman
 ---
 
-Stephen Suleeman ( ) adalah seorang pendeta, akademisi, dan aktivis LGBTQIA asal Indonesia. Ia dikenal sebagai dosen di Sekolah Tinggi Filsafat Theologi Jakarta dan pendeta di Sinode GKI. Selain itu, ia aktif berkontribusi di Wikipedia bahasa Indonesia dan merupakan salah satu pendiri Wikimedia Indonesia.
+Stephen Suleeman adalah seorang pendeta, akademisi, dan aktivis LGBTQIA asal Indonesia. Ia dikenal sebagai dosen di Sekolah Tinggi Filsafat Theologi Jakarta dan pendeta di Sinode GKI. Selain itu, ia aktif berkontribusi di Wikipedia bahasa Indonesia dan merupakan salah satu pendiri Wikimedia Indonesia.
 ## Biografi
 ## Kehidupan awal dan pendidikan
 Stephen merupakan anak ke-2 dari 4 bersaudara pasangan Clement Suleeman (1919-1988) dan Lies Gunawan (1926-2014). Ayahnya adalah seorang pendeta. Ia menyelesaikan pendidikan dasar di Jakarta pada tahun 1966, pendidikan menengah pertama pada tahun 1969, dan lulus dari SMA Kristen 1 PSKD Jakarta pada tahun 1972.

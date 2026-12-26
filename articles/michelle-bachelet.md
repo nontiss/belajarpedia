@@ -1,11 +1,11 @@
 ---
 title: Michelle Bachelet
 category: Tokoh keturunan Prancis
-summary: Verónica Michelle Bachelet Jeria /βeˈɾonika miˈtʃɛl batʃˈlet ˈçeɾja/ ( ) adalah seorang politikus Chili dari Partai Sosialis Chili. Ia adalah Presiden Chili antara tahun 2006-2010, dan presiden perempuan pertama di Chili.
-tags: tokoh keturunan prancis, presiden chili, penguasa perempuan, michelle, bachelet
+summary: Verónica Michelle Bachelet Jeria /βeˈɾonika miˈtʃɛl batʃˈlet ˈçeɾja/ adalah seorang politikus Chili dari Partai Sosialis Chili. Ia adalah Presiden Chili antara tahun 2006-2010, dan presiden perempuan pertama di Chili.
+tags: presiden chili, penguasa perempuan, michelle, bachelet
 ---
 
-Verónica Michelle Bachelet Jeria /βeˈɾonika miˈtʃɛl batʃˈlet ˈçeɾja/ ( ) adalah seorang politikus Chili dari Partai Sosialis Chili. Ia adalah Presiden Chili antara tahun 2006-2010, dan presiden perempuan pertama di Chili. Ia pernah menjabat sebagai Menteri Kesehatan dan Menteri Pertahanan di bawah Presiden Ricardo Lagos. Ia mendapatkan 45,9% suara dalam pemilihan presiden putaran pertama 11 Desember 2005. Ia mewakili Koalisi Partai-partai untuk Demokrasi dan maju pada pemilu presiden putaran kedua pada 15 Januari 2006 menghadapi Sebastián Piñera dari Pembaruan Nasional yang memperoleh 25,5% suara pada putaran pertama. Ia dilantik pada 11 Maret 2006.
+Verónica Michelle Bachelet Jeria /βeˈɾonika miˈtʃɛl batʃˈlet ˈçeɾja/ adalah seorang politikus Chili dari Partai Sosialis Chili. Ia adalah Presiden Chili antara tahun 2006-2010, dan presiden perempuan pertama di Chili. Ia pernah menjabat sebagai Menteri Kesehatan dan Menteri Pertahanan di bawah Presiden Ricardo Lagos. Ia mendapatkan 45,9% suara dalam pemilihan presiden putaran pertama 11 Desember 2005. Ia mewakili Koalisi Partai-partai untuk Demokrasi dan maju pada pemilu presiden putaran kedua pada 15 Januari 2006 menghadapi Sebastián Piñera dari Pembaruan Nasional yang memperoleh 25,5% suara pada putaran pertama. Ia dilantik pada 11 Maret 2006.
 Bachelet adalah ibu dari tiga orang anak. Ia berpisah dengan suaminya. Ia dapat berbahasa Spanyol, Inggris, Jerman, Portugis, Prancis, dan Rusia.
 Pada tanggal 15 Desember 2013, Bachelet terpilih kembali sebagai presiden Chili untuk kedua kalinya. Ia adalah presiden kedua yang menjabat lebih dari satu kali sejak Arturo Alessandri pada tahun 1938.
 ## Hidup dan karier
@@ -25,7 +25,7 @@ Pada 11 Desember 2005, Bachelet menghadapi Joaquín Lavín, seorang calon sayap 
 Bachelet menghadapi Sebastián Piñera dalam pemilihan kedua pada 15 Januari 2006 dan memenanginya. Dengan demikian, Bachelet merupakan perempuan kedua yang terpilih sebagai pemimpin di Amerika Selatan setelah Janet Jagan dari Guyana dan ketiga di Amerika Latin setelah Violeta Chamorro dari Nikaragua dan Mireya Moscoso dari Panama.
 Hasil pemilihan kedua yang meliputi 99,71% dari tempat pemungutan suara diumumkan pada hari pemilihan pk. 19.00 waktu setempat menunjukkan bahwa Bachelet telah memperoleh lebih dari 53% suara. Sebastián Piñera mengakui kekalahan langsung setelah hasil-hasil pendahuluan yang mencakup suara dari 97,52% TPS diumumkan.
 ## Kabinet
-Bachelet menyusun kabinetnya pada 30 Januari 2006 sesaat setelah dinyatakan menang oleh komisi pemilihan ( Tricel ). Kabinet ini terdiri dari 10 pria dan 10 wanita. Ini merupakan langkah penyetaraan gender antara pria dan wanita, di mana hak-hak wanita adalah sama dengan hak-hak laki-laki baik dalam sisi politik maupun sisi apa pun. Tujuh anggota diambil dari anggota Partai Kristen Demokrat Chili, lima dari Partai Demokrasi (PPD), empat dari Partai Sosialis (PS) Chili, seorang dari Partai Sosial Demokrat Radikal (PRSD), dan tiga orang kandidat independen.
+Bachelet menyusun kabinetnya pada 30 Januari 2006 sesaat setelah dinyatakan menang oleh komisi pemilihan (Tricel). Kabinet ini terdiri dari 10 pria dan 10 wanita. Ini merupakan langkah penyetaraan gender antara pria dan wanita, di mana hak-hak wanita adalah sama dengan hak-hak laki-laki baik dalam sisi politik maupun sisi apa pun. Tujuh anggota diambil dari anggota Partai Kristen Demokrat Chili, lima dari Partai Demokrasi (PPD), empat dari Partai Sosialis (PS) Chili, seorang dari Partai Sosial Demokrat Radikal (PRSD), dan tiga orang kandidat independen.
 ## Susunan Kabinet
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Michelle_Bachelet

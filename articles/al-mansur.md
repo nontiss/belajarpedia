@@ -1,11 +1,11 @@
 ---
 title: Al-Mansur
 category: Khalifah Abbasiyah
-summary: Abū Jaʿfar ʿAbd Allāh bin Muḥammad al-Manṣūr ( ; 95 H – 158 H/714 M – 6 Oktober 775 M) biasanya dikenal dengan nama laqab al-Manṣūr (المنصور) adalah khalifah Abbasiyah kedua, yang memerintah dari tahun 136 H hingga 158 H (754 M – 775 M) men
-tags: khalifah abbasiyah, kelahiran 714, kematian 775, mansur
+summary: Abū Jaʿfar ʿAbd Allāh bin Muḥammad al-Manṣūr (95 H – 158 H/714 M – 6 Oktober 775 M) biasanya dikenal dengan nama laqab al-Manṣūr (المنصور) adalah khalifah Abbasiyah kedua, yang memerintah dari tahun 136 H hingga 158 H (754 M – 775 M) men
+tags: kelahiran 714, kematian 775, mansur
 ---
 
-Abū Jaʿfar ʿAbd Allāh bin Muḥammad al-Manṣūr ( ; 95 H – 158 H/714 M – 6 Oktober 775 M) biasanya dikenal dengan nama laqab al-Manṣūr (المنصور) adalah khalifah Abbasiyah kedua, yang memerintah dari tahun 136 H hingga 158 H (754 M – 775 M) menggantikan saudaranya as-Saffah ( ). Ia dikenal karena mendirikan 'Kota Bundar' Madinat as-Salam , yang kemudian menjadi pusat kekhalifahan di Bagdad.
+Abū Jaʿfar ʿAbd Allāh bin Muḥammad al-Manṣūr (95 H – 158 H/714 M – 6 Oktober 775 M) biasanya dikenal dengan nama laqab al-Manṣūr (المنصور) adalah khalifah Abbasiyah kedua, yang memerintah dari tahun 136 H hingga 158 H (754 M – 775 M) menggantikan saudaranya as-Saffah. Ia dikenal karena mendirikan 'Kota Bundar' Madinat as-Salam, yang kemudian menjadi pusat kekhalifahan di Bagdad.
 Para sejarawan modern menganggap al-Mansur sebagai pendiri sebenarnya dari Kekhalifahan Abbasiyah, salah satu negara terbesar dalam sejarah dunia, karena perannya dalam menstabilkan dan melembagakan dinasti tersebut.
 ## Cikal bakal dan kehidupan awal
 Menurut Sejarah Para Khalifah karya Jalaluddin as-Suyuthi, al-Mansur hidup 95 H – 158 H (714 M – 6 Oktober 775 M). Al-Mansur lahir di rumah keluarga Abbasiyah di Humaimah (sekarang Yordania) setelah emigrasi mereka dari Hejaz pada 714 (95 H). Ibunya adalah Sallamah, seorang wanita budak. Al-Mansur adalah saudara as-Saffah. Keduanya bernama Abdullah, dan untuk membedakan keduanya, as-Saffah disebut dengan kunya Abu al-Abbas.

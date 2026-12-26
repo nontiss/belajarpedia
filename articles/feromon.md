@@ -1,24 +1,24 @@
 ---
 title: Feromon
 category: Ekologi kimia
-summary: Feromon (serapan dari ) adalah sejenis zat kimia yang berfungsi untuk merangsang dan memiliki daya pikat seksual pada jantan maupun betina.
-tags: ekologi kimia, endokrinologi, feromon
+summary: Feromon (serapan dari) adalah sejenis zat kimia yang berfungsi untuk merangsang dan memiliki daya pikat seksual pada jantan maupun betina.
+tags: endokrinologi, feromon
 ---
 
-Feromon (serapan dari ) adalah sejenis zat kimia yang berfungsi untuk merangsang dan memiliki daya pikat seksual pada jantan maupun betina.
+Feromon (serapan dari) adalah sejenis zat kimia yang berfungsi untuk merangsang dan memiliki daya pikat seksual pada jantan maupun betina.
 Zat ini berasal dari kelenjar endokrin dan digunakan oleh makhluk hidup untuk mengenali sesama jenis, individu lain, kelompok, dan untuk membantu proses reproduksi. Berbeda dengan hormon, feromon menyebar ke luar tubuh dan hanya dapat memengaruhi dan dikenali oleh individu lain yang sejenis (satu spesies).
 ## Penemuan feromon
 Feromon pertama ditemukan di Jerman oleh Adolph Butenandt, ilmuwan yang juga menemukan hormon seksual pada manusia yaitu estrogen, progesteron dan testosteron. Ketika pertama kali ditemukan pada serangga, feromon banyak dikaitkan dengan fungsi reproduksi serangga. Para ilmuwan mula-mula melihat feromon adalah sebagai padanan dari parfum di dunia manusia.
-Zat feromon pertama kalinya ditemukan oleh Jean-Henri Fabre pada serangga ketika musim semi tahun 1870-an. Ia mengamati ngengat jenis great peacock betina keluar dari kepompong dan diletakkan di kandang kawat di meja studinya, kemudian ia melihat pada malam harinya lusinan ngengat jantan berkumpul mengerubungi kandang kawat di meja studinya. "Mereka datang dari segala penjuru, tanpa aku tahu bagaimana mereka menemukan betina di mejaku ... " tulis Fabre.
+Zat feromon pertama kalinya ditemukan oleh Jean-Henri Fabre pada serangga ketika musim semi tahun 1870-an. Ia mengamati ngengat jenis great peacock betina keluar dari kepompong dan diletakkan di kandang kawat di meja studinya, kemudian ia melihat pada malam harinya lusinan ngengat jantan berkumpul mengerubungi kandang kawat di meja studinya. "Mereka datang dari segala penjuru, tanpa aku tahu bagaimana mereka menemukan betina di mejaku... " tulis Fabre.
 Fabre menghabiskan tahun-tahun berikutnya mempelajari bagaimana ngengat-ngengat jantan menemukan betina-betinanya. Fabre sampai pada kesimpulan kalau ngengat betina menghasilkan zat kimia tertentu yang aromanya menarik ngengat-ngengat jantan.
 Dengan kesimpulan Fabre ini, mulailah penelitian baru tentang feromon diteliti.
 ## Feromon pada hewan
 ## Kupu-kupu
 Ketika kupu-kupu jantan atau betina mengepakkan sayapnya, saat itulah feromon tersebar di udara dan mengundang lawan jenisnya untuk mendekat secara seksual. Feromon seksual memiliki sifat yang spesifik untuk aktivitas biologis di saat jantan atau betina dari spesies yang lain tidak akan merespons terhadap feromon yang dikeluarkan betina atau jantan dari spesies yang berbeda.
 ## Rayap
-Untuk dapat mendeteksi jalur yang dijelajahinya, individu rayap yang berada di depan mengeluarkan feromon penanda jejak ( trail following pheromone ) yang keluar dari kelenjar sternum ( sternal gland di bagian bawah, belakang abdomen), yang dapat dideteksi oleh rayap yang berada di belakangnya. Sifat kimiawi feromon ini sangat erat hubungannya dengan bau makanannya sehingga rayap mampu mendeteksi objek makanannya.
+Untuk dapat mendeteksi jalur yang dijelajahinya, individu rayap yang berada di depan mengeluarkan feromon penanda jejak (trail following pheromone) yang keluar dari kelenjar sternum (sternal gland di bagian bawah, belakang abdomen), yang dapat dideteksi oleh rayap yang berada di belakangnya. Sifat kimiawi feromon ini sangat erat hubungannya dengan bau makanannya sehingga rayap mampu mendeteksi objek makanannya.
 ## Feromon dasar
-Di samping feromon penanda jejak, para pakar etologi (perilaku) rayap juga menganggap bahwa pengaturan koloni berada di bawah kendali feromon dasar ( primer pheromones ). Misalnya, terhambatnya pertumbuhan/ pembentukan neoten disebabkan oleh adanya semacam feromon dasar yang dikeluarkan oleh ratu, yang berfungsi menghambat diferensiasi kelamin.
+Di samping feromon penanda jejak, para pakar etologi (perilaku) rayap juga menganggap bahwa pengaturan koloni berada di bawah kendali feromon dasar (primer pheromones). Misalnya, terhambatnya pertumbuhan/ pembentukan neoten disebabkan oleh adanya semacam feromon dasar yang dikeluarkan oleh ratu, yang berfungsi menghambat diferensiasi kelamin.
 Segera setelah ratu mati, feromon ini hilang sehingga terbentuk neoten-neoten pengganti ratu. Namun, kemudian neoten yang telah terbentuk kembali mengeluarkan feromon yang sama sehingga pembentukan neoten yang lebih banyak dapat dihambat.
 Feromon dasar juga berperan dalam diferensiasi pembentukan kasta pekerja dan kasta prajurit, yang dikeluarkan oleh kasta reproduktif.
 Dilihat dari biologinya, koloni rayap sendiri oleh beberapa pakar dianggap sebagai supra-organisma, yaitu koloni itu sendiri dianggap sebagai makhluk hidup, sedangkan individu-individu rayap dalam koloni hanya merupakan bagian-bagian dari anggota badan supra-organisma itu.

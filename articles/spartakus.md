@@ -1,11 +1,11 @@
 ---
 title: Spartakus
 category: Gladiator
-summary: Spartakus ( ; ) (sekitar tahun 109-71 SM) adalah seorang pemimpin budak terkemuka dalam Perang Budak Ketiga, sebuah pemberontakan budak besar melawan Republik Romawi.
-tags: gladiator, spartakus
+summary: Spartakus (sekitar tahun 109-71 SM) adalah seorang pemimpin budak terkemuka dalam Perang Budak Ketiga, sebuah pemberontakan budak besar melawan Republik Romawi.
+tags: spartakus
 ---
 
-Spartakus ( ; ) (sekitar tahun 109-71 SM) adalah seorang pemimpin budak terkemuka dalam Perang Budak Ketiga, sebuah pemberontakan budak besar melawan Republik Romawi. Sedikit yang diketahui tentang Spartakus di luar peristiwa perang, dan catatan sejarah hidupnya kadang-kadang kontradiktif dan mungkin tidak selalu dapat dipercaya. Ia adalah seorang pemimpin militer yang terampil.
+Spartakus (sekitar tahun 109-71 SM) adalah seorang pemimpin budak terkemuka dalam Perang Budak Ketiga, sebuah pemberontakan budak besar melawan Republik Romawi. Sedikit yang diketahui tentang Spartakus di luar peristiwa perang, dan catatan sejarah hidupnya kadang-kadang kontradiktif dan mungkin tidak selalu dapat dipercaya. Ia adalah seorang pemimpin militer yang terampil.
 Perjuangan Spartakus sering dilihat sebagai perjuangan orang-orang tertindas yang berjuang untuk kebebasan mereka terhadap aristokrasi pemilik budak, telah menemukan arti baru bagi para penulis modern sejak abad ke-19. Pemberontakan Spartakus telah terbukti menginspirasi banyak penulis sastra dan politik modern, menjadikannya sebagai pahlawan rakyat, baik di antara budaya kuno maupun modern.
 ## Asal-usul
 Sumber-sumber kuno sepakat bahwa Spartakus adalah seorang Thracia. Appian mengatakan, Spartakus adalah "seseorang kelahiran Thracia yang pernah bertugas sebagai prajurit dengan Romawi, tetapi sejak saat itu menjadi tahanan dan dijual untuk menjadi Gladiator". Florus (2.8.8) menggambarkannya sebagai salah seorang "tentara bayaran Thracia yang telah menjadi seorang prajurit Romawi, seorang tentara, desertir dan perampok, dan setelah itu dengan pertimbangan kekuatannya, menjadi seorang gladiator". Beberapa penulis mengacu pada suku Thracia dari Maedi, yang mana dalam sejarah menduduki daerah di pinggiran barat daya Trakia (sekarang barat daya Bulgaria). Plutarch juga menulis bahwa istri Spartakus bernama Sura, seorang nabiah dari suku Maedi, ikut diperbudak bersamanya.

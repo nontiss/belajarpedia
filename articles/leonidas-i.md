@@ -1,11 +1,11 @@
 ---
 title: Leonidas I
 category: Kematian 480 SM
-summary: Leonidas ( , Yunani: ; "anak Lion") adalah raja Sparta ke-17 dari dinasti Agiad, salah seorang anak dari Raja Anaxandridas II dari sparta, yang dipercayai sebagai keturunan dari Heracles karena kekuatan dan keberaniannya.
-tags: kematian 480 sm, jenderal, tokoh yunani kuno, leonidas
+summary: Leonidas (Yunani: "anak Lion") adalah raja Sparta ke-17 dari dinasti Agiad, salah seorang anak dari Raja Anaxandridas II dari sparta, yang dipercayai sebagai keturunan dari Heracles karena kekuatan dan keberaniannya.
+tags: jenderal, tokoh yunani kuno, leonidas
 ---
 
-Leonidas ( , Yunani: ; "anak Lion") adalah raja Sparta ke-17 dari dinasti Agiad, salah seorang anak dari Raja Anaxandridas II dari sparta, yang dipercayai sebagai keturunan dari Heracles karena kekuatan dan keberaniannya. Dia seorang yg memiliki karakter begitu kuat, Berkharisma, dan Jiwa kepemimpinan yang tinggi. Lahir pada tanggal 16 Agustus tahun 540-an SM, diperkirakan meninggal di Pertempuran Thermopylae pada bulan Agustus, 480 SM.
+Leonidas (Yunani: "anak Lion") adalah raja Sparta ke-17 dari dinasti Agiad, salah seorang anak dari Raja Anaxandridas II dari sparta, yang dipercayai sebagai keturunan dari Heracles karena kekuatan dan keberaniannya. Dia seorang yg memiliki karakter begitu kuat, Berkharisma, dan Jiwa kepemimpinan yang tinggi. Lahir pada tanggal 16 Agustus tahun 540-an SM, diperkirakan meninggal di Pertempuran Thermopylae pada bulan Agustus, 480 SM.
 Leonidas merupakan anak kedua dari tiga bersaudara. Kakaknya bernama Dorieus dan adiknya bernama Cleombrotus, yang sempat memimpin kekuasaan selama beberapa saat setelah kematian Leonidas, sebelum akhirnya digantikan oleh Paunsanias, anak Cleombrotus.
 ## Kehidupan
 Menurut Herodotus, ibu Leonidas bukan hanya istri ayahnya tapi juga keponakannya dan sudah mandul begitu lama sehingga para ephors, lima hakim pemerintahan konstitusi Spartan yang terpilih setiap lima tahun, mencoba menang atas Raja Anaxandridas II untuk menyingkirkannya dan ambil istri yang lain Anaxandridas menolak, dengan mengklaim bahwa istrinya tidak bersalah, kemudian para eponim setuju untuk mengizinkannya mengambil istri kedua tanpa menyisihkan yang pertama. Istri kedua ini, keturunan Kheilon dari Sparta (salah satu dari Tujuh Orang bijak Yunani), segera melahirkan seorang anak laki-laki, Kleomenes. Namun, satu tahun setelah kelahiran Kleomenes, istri pertama Anaxandridas juga melahirkan seorang anak laki-laki, Dorieus. Leonidas adalah putra kedua istri pertama Anaxandridas, dan kakak laki-laki atau kembar Cleombrotus. Karena Leonidas bukan pewaris takhta, dia tidak bebas menghadiri agoge, pendidikan sekolah umum yang harus diselesaikan semua putra Spartan agar memenuhi syarat untuk mendapatkan kewarganegaraan. Leonidas dengan demikian merupakan salah satu dari sedikit raja Spartan yang pernah menjalani pelatihan pemuda Spartan yang sangat kasar.

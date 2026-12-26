@@ -1,13 +1,13 @@
 ---
 title: Opium
 category: Narkotika
-summary: Opium , apiun , atau candu (slang ) adalah getah bahan baku narkotika yang diperoleh dari buah candu ( Papaver somniferum L. atau P. paeoniflorum ) yang belum matang.
-tags: narkotika, opium
+summary: Opium, apiun, atau candu (slang) adalah getah bahan baku narkotika yang diperoleh dari buah candu (Papaver somniferum L. atau P. paeoniflorum) yang belum matang.
+tags: opium
 ---
 
-Opium , apiun , atau candu (slang ) adalah getah bahan baku narkotika yang diperoleh dari buah candu ( Papaver somniferum L. atau P. paeoniflorum ) yang belum matang.
+Opium, apiun, atau candu (slang) adalah getah bahan baku narkotika yang diperoleh dari buah candu (Papaver somniferum L. atau P. paeoniflorum) yang belum matang.
 Opium merupakan tanaman semusim yang hanya bisa dibudidayakan di pegunungan kawasan subtropis. Tinggi tanamannya hanya sekitar satu meter. Daunnya jorong dengan tepi bergerigi. Bunga opium bertangkai panjang dan keluar dari ujung ranting. Satu tangkai hanya terdiri dari satu bunga dengan kuntum bermahkota putih, ungu, dengan pangkal putih serta merah cerah. Bunga opium sangat indah hingga beberapa spesies Papaver lazim dijadikan tanaman hias. Buah opium berupa bulatan sebesar bola pingpong bewarna hijau.
-Istilah untuk candu yang telah dimasak dan siap untuk diisap adalah madat . Istilah ini banyak digunakan di kalangan para penggunanya bukan hanya sebagai kata nomina tetapi juga kata kerja.
+Istilah untuk candu yang telah dimasak dan siap untuk diisap adalah madat. Istilah ini banyak digunakan di kalangan para penggunanya bukan hanya sebagai kata nomina tetapi juga kata kerja.
 ## Produksi
 Buah opium yang dilukai dengan pisau sadap akan mengeluarkan getah kental berwarna putih. Setelah kering dan berubah warna menjadi cokelat, getah ini dipungut dan dipasarkan sebagai opium mentah. Opium mentah ini bisa diproses secara sederhana hingga menjadi candu siap konsumsi. Kalau getah ini diekstrak lagi, akan dihasilkan morfin. Morfin yang diekstrak lebih lanjut akan menghasilkan heroin.
 Tanaman opium yang berasal dari kawasan pegunungan Eropa Tenggara ini sekarang telah menyebar sampai ke Afganistan dan "segitiga emas" perbatasan Myanmar, Thailand, dan Laos. Menurut Perserikatan Bangsa-Bangsa, Afganistan saat ini merupakan penghasil opium terbesar di dunia dengan 87%. Laos juga merupakan salah satu penghasil terbesar. Di Indonesia, bunga poppy yang tidak menghasilkan narkotik banyak ditanam di kawasan pegunungan seperti Cipanas, Bandungan, Batu, dan Ijen.
@@ -41,19 +41,19 @@ Sebab narkoba takkan memberimu apa-apa atau membuatmu menjadi siapa-siapa, bahka
 Buku tersebut mengangkat kisah sosial yang sebenarnya klasik dalam cerita-cerita fiksi, keluarga mapan yang kehilangan makna hidup sebagai keluarga dan anak-anak yang terjerumus pada narkoba (sebagai pelarian) dan menunjukkan kegagalan orang tua serta lembaga pemberantas narkoba dalam menyelesaikan persoalan narkoba.
 Perang (terhadap) candu masih terus bergulir dan diperlukan keseriusan untuk melakoninya dengan sungguh-sungguh.
 ## Referensi dan pranala luar
-- F. Rahardi, Ganja, Opium, dan Koka , Kolom Bahasa KOMPAS, 7 Mei 2005
+- F. Rahardi, Ganja, Opium, dan Koka, Kolom Bahasa KOMPAS, 7 Mei 2005
 - National Institute on Drug Abuse: Heroin dan related topik
-- Iowa Substance Abuse Information Center : Heroin and other opiates
-- DEA drug information : Opium, morphine, and heroin
+- Iowa Substance Abuse Information Center: Heroin and other opiates
+- DEA drug information: Opium, morphine, and heroin
 - Erowid: Opiates / Opioids
 - Hall of Opium Virtual museum (Macromedia Flash presentation)
 - Opium Museum: Opium paraphernalia and historical photos of opium smokers
-- : photos of Opium production and eradication in Afghanistan
-- Opium Made Easy by Michael Pollan (originally appeared in Harper's .)
+-: photos of Opium production and eradication in Afghanistan
+- Opium Made Easy by Michael Pollan (originally appeared in Harper's.)
 - Confessions of a Poppy Tea addict
-- Geopium: Opium politics, geography, and photos (site mostly in )
+- Geopium: Opium politics, geography, and photos (site mostly in)
 - Opium in India
-- From Flowers to Heroin , CIA publication
+- From Flowers to Heroin, CIA publication
 - BLTC Research: Speculations on the future of opioids
 - Thailex photo: Traditional method of using opium in Thailand
 - Aaron Huey, photographer: Photo Essay on Poppy Eradication in Afghanistan

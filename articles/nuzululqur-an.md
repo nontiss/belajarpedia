@@ -2,7 +2,7 @@
 title: Nuzululqur'an
 category: Al-Qur'an
 summary: Dalam tradisi Islam, Nuzululqur'an terjadi pada 610 M, saat Nabi Muhammad menerima wahyu pertama dari Malaikat Jibrīl, sebagai awal dari turunnya ayat-ayat Al-Qur’an. Peristiwa ini terjadi di Gua Hira, di kaki Jabal Nur, dekat Makkah.
-tags: al-qur'an, nuzululqur
+tags: nuzululqur
 ---
 
 Dalam tradisi Islam, Nuzululqur'an terjadi pada 610 M, saat Nabi Muhammad menerima wahyu pertama dari Malaikat Jibrīl, sebagai awal dari turunnya ayat-ayat Al-Qur’an. Peristiwa ini terjadi di Gua Hira, di kaki Jabal Nur, dekat Makkah. Tafsir Ibnu Katsir menyatakan bahwa peristiwa ini terjadi pada malam Lailatulqadar di bulan Ramadan, yang tanggal tepatnya tidak diketahui. Namun menurut Mubarakpuri, tanggal peristiwa ini terjadi pada 21 Ramadan sebelum Matahari terbit (10 Agustus 610) – saat Nabi Muhammad berusia 40 tahun, 6 bulan, dan 12 hari Hijriah, atau 39 tahun, 3 bulan, dan 22 hari Masehi.

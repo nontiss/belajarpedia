@@ -2,7 +2,7 @@
 title: Foreign relations of Cyprus
 category: Foreign relations of Cyprus
 summary: Cyprus is a member of the United Nations along with most of its agencies as well as the Commonwealth of Nations, World Bank, International Monetary Fund and Council of Europe.
-tags: foreign relations of cyprus, cyprus and the commonwealth of nations, foreign, relations, cyprus
+tags: cyprus and the commonwealth of nations, foreign, relations, cyprus
 ---
 
 Cyprus is a member of the United Nations along with most of its agencies as well as the Commonwealth of Nations, World Bank, International Monetary Fund and Council of Europe. In addition, the country has signed the General Agreement on Tariffs and Trade (GATT) and the Multilateral Investment Guarantee Agency Agreement (MIGA). Cyprus has been a member of the European Union since 2004. In the second half of 2012 and the first half of 2026 it held the Presidency of the Council of the European Union.

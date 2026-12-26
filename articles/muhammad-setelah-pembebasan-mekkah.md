@@ -2,7 +2,7 @@
 title: Muhammad setelah Pembebasan Mekkah
 category: Muhammad
 summary: Periode ketika Muhammad di Madinah yang dimulai dengan Pembebasan Mekkah tahun 630 dan berakhir dengan meninggalnya Muhammad pada tahun 632.
-tags: muhammad, islam, setelah, pembebasan
+tags: islam, setelah, pembebasan
 ---
 
 Periode ketika Muhammad di Madinah yang dimulai dengan Pembebasan Mekkah tahun 630 dan berakhir dengan meninggalnya Muhammad pada tahun 632.
@@ -16,7 +16,7 @@ Mekkah dibebaskan oleh pihak Muslim pada tahun 630. Pada tahun 628, Quraisy dan 
 Terjadi pada tahun 631 atau 632.
 ## 632
 ## Haji Wada'
-Haji Wada' berarti haji terakhir , merupakan haji pertama dan terakhir kalinya untuk Muhammad. Peristiwa ini diikuti oleh lebih dari 100.000 muslim saat itu, di mana Muhammad bergerak dari Madinah melewati jalan yang disebut Jalur Para Nabi menuju ke Mekkah untuk menjalankan ritual haji.
+Haji Wada' berarti haji terakhir, merupakan haji pertama dan terakhir kalinya untuk Muhammad. Peristiwa ini diikuti oleh lebih dari 100.000 muslim saat itu, di mana Muhammad bergerak dari Madinah melewati jalan yang disebut Jalur Para Nabi menuju ke Mekkah untuk menjalankan ritual haji.
 ## 16 Maret — Ghadir Khum
 Khum adalah suatu lembah sungai kering di antara Mekkah dan Madinah, riwayat menyebutkan bahwa pada tanggal 18 Djulhijjah atau 16 Maret, setelah Haji Wada', Nabi mengumpulkan seluruh umat muslim di tempat ini untuk menerima wahyu dari Allah yang terakhir, sekaligus menurut kalangan Syi'ah, pengangkatan Ali bin Abi Thalib sebagai pemimpin pengganti Nabi.
 ## Kamis, 4 Juni — Wasiat Muhammad

@@ -1,11 +1,11 @@
 ---
 title: Vientiane
 category: Vientiane
-summary: Vientiane ( , Viangchan , ) adalah ibu kota Laos yang terletak di Lembah Mekong. Vientiane merupakan bagian dari prefektur Vientiane ( kampheng nakhon Vientiane ) dan terletak di perbatasan dengan Thailand.
-tags: vientiane
+summary: Vientiane (Viangchan) adalah ibu kota Laos yang terletak di Lembah Mekong. Vientiane merupakan bagian dari prefektur Vientiane (kampheng nakhon Vientiane) dan terletak di perbatasan dengan Thailand.
+tags:
 ---
 
-Vientiane ( , Viangchan , ) adalah ibu kota Laos yang terletak di Lembah Mekong. Vientiane merupakan bagian dari prefektur Vientiane ( kampheng nakhon Vientiane ) dan terletak di perbatasan dengan Thailand. Penduduknya pada tahun 2020 diperkirakan berjumlah 948.447 jiwa. Vientiane terletak pada 17°58' LU, 102°36' BT (17.9667, 102.6).
+Vientiane (Viangchan) adalah ibu kota Laos yang terletak di Lembah Mekong. Vientiane merupakan bagian dari prefektur Vientiane (kampheng nakhon Vientiane) dan terletak di perbatasan dengan Thailand. Penduduknya pada tahun 2020 diperkirakan berjumlah 948.447 jiwa. Vientiane terletak pada 17°58' LU, 102°36' BT (17.9667, 102.6).
 Raja Setthathirath mendirikannya sebagai ibu kota Lan Xang pada tahun 1560. Saat Lan Xang jatuh pada tahun 1707, ia menjadi kerajaan yang merdeka. Pada tahun 1779, kerajaan tersebut dikuasai jenderal Siam Phraya Chakri dan dijadikan bagian dari Siam. Pada tahun 1827, Raja Anouvong melakukan pemberontakan tetapi berhasil dihadapi pasukan Siam. Vientiane akhirnya berpindah tangan ke kekuasaan Prancis pada tahun 1893 dan menjadi ibu kota protektorat Prancis, Laos pada tahun 1899.
 Kota ini menjadi tuan rumah Pesta Olahraga Asia Tenggara ke-25 pada bulan Desember 2009, merayakan 50 tahun Pesta Olahraga Asia Tenggara (SEA Games).
 ## Sejarah
@@ -24,7 +24,7 @@ Kota ini dibagi kepada beberapa distrik:
 - Sisattanak
 - Hadxaifong
 ## Iklim
-Kota Vientiane beriklim tropis basah dan kering ( Aw ) dengan perbedaan musim hujan dan musim kemarau yang jelas. Musim penghujan di wilayah ini berlangsung pada periode Mei–September dengan rata-rata curah hujan bulanan lebih dari 200 mm per bulan. Sementara itu, musim kemarau di wilayah Vientiane terjadi pada periode Oktober–April dengan rata-rata curah hujan bulanan kurang dari 90 mm per bulan.
+Kota Vientiane beriklim tropis basah dan kering (Aw) dengan perbedaan musim hujan dan musim kemarau yang jelas. Musim penghujan di wilayah ini berlangsung pada periode Mei–September dengan rata-rata curah hujan bulanan lebih dari 200 mm per bulan. Sementara itu, musim kemarau di wilayah Vientiane terjadi pada periode Oktober–April dengan rata-rata curah hujan bulanan kurang dari 90 mm per bulan.
 ## Ekonomi
 Vientiane adalah kekuatan pendorong di balik perubahan ekonomi di Laos. Dalam beberapa tahun terakhir, kota ini mengalami pertumbuhan ekonomi pesat yang berasal dari investasi asing. Pada tahun 2011, sebuah bursa efek dibuka dengan dua saham perusahaan tercatat, bekerjasama dengan Korea Selatan.
 ## Pariwisata
@@ -45,7 +45,7 @@ Terdapat pula layanan bus non-stop yang beroperasi setiap hari antara Vientiane 
 Jembatan Persahabatan Thailand-Laos Pertama dibangun pada 1990-an, melintasi sungai sepanjang 18 kilometer di hilir kota Nong Khai di Thailand, dan merupakan penyeberangan utama antara kedua negara. Jembatan Persahabatan Kedua yang menghubungkan Mukdahan di Thailand dengan Savannakhet di Laos dibuka pada awal tahun 2007.
 ## Rel
 Jalur kereta api di atas jembatan pertama diresmikan pada 5 Maret 2009, berakhir di Stasiun Kereta Api Thanaleng, 20 km sebelah timur Vientiane. Pada November 2010, Laos berencana untuk mengubah stasiun menjadi terminal kargo kereta api untuk kereta barang, yang memungkinkan kargo untuk diangkut dari Bangkok ke Laos dengan biaya lebih rendah.
-Kereta api Boten–Vientiane (disebut juga sebagai Kereta Api Tiongkok–Laos atau Kereta Api Laos–Tiongkok ) adalah sebuah jalur rel kereta api semi-cepat sejauh 414 kilometer di Laos, yang membentang antara ibukota Vientiane dan kota Boten di perbatasan dengan Tiongkok. Jalur rel ini resmi dibuka pada 3 Desember 2021.
+Kereta api Boten–Vientiane (disebut juga sebagai Kereta Api Tiongkok–Laos atau Kereta Api Laos–Tiongkok) adalah sebuah jalur rel kereta api semi-cepat sejauh 414 kilometer di Laos, yang membentang antara ibukota Vientiane dan kota Boten di perbatasan dengan Tiongkok. Jalur rel ini resmi dibuka pada 3 Desember 2021.
 ## Makanan khas
 Salah satu makanan khas di kota ini adalah Laap yaitu makanan yang berbahan dasar utama daging atau ikan cincang yang sudah direndam bumbu dan ditambah dengan sayuran rempah dan bumbu khas Laos. Makanan khas lainnya adalah Tam Mak Hoong atau Tam Som yakni salad pepaya muda. Selain itu Anda bisa juga mencoba Nam Khao yakni sejenis salad nasi yang digoreng lalu dimakan dengan dibungkus daun. Cicipi pula Khao Tom berupa beras yang dibungkus daun pisang kemudian direbus dan baru bisa disantap.
 ## Galeri

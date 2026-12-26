@@ -1,13 +1,13 @@
 ---
 title: Sakuntala
 category: Leluhur Pandawa dan Korawa
-summary: Sakuntala , dalam mitologi Hindu, adalah nama permaisuri Raja Duswanta, leluhur Pandawa dan Korawa dalam wiracarita Mahabharata . Ia merupakan Ibu dari Raja Bharata yang menurunkan keluarga Bharata.
-tags: leluhur pandawa dan korawa, tokoh dalam mitologi hindu, sakuntala
+summary: Sakuntala, dalam mitologi Hindu, adalah nama permaisuri Raja Duswanta, leluhur Pandawa dan Korawa dalam wiracarita Mahabharata. Ia merupakan Ibu dari Raja Bharata yang menurunkan keluarga Bharata.
+tags: tokoh dalam mitologi hindu, sakuntala
 ---
 
-Sakuntala , dalam mitologi Hindu, adalah nama permaisuri Raja Duswanta, leluhur Pandawa dan Korawa dalam wiracarita Mahabharata . Ia merupakan Ibu dari Raja Bharata yang menurunkan keluarga Bharata. Ia juga merupakan anak angkat Bagawan Kanwa. Konon Ibu kandungnya adalah bidadari Menaka dari kahyangan.
+Sakuntala, dalam mitologi Hindu, adalah nama permaisuri Raja Duswanta, leluhur Pandawa dan Korawa dalam wiracarita Mahabharata. Ia merupakan Ibu dari Raja Bharata yang menurunkan keluarga Bharata. Ia juga merupakan anak angkat Bagawan Kanwa. Konon Ibu kandungnya adalah bidadari Menaka dari kahyangan.
 ## Asal-usul
-Riwayat Sakuntala muncul sekilas dalam kitab Adiparwa . Dikisahkan ada seorang pertapa bernama Wiswamitra, dulu merupakan seorang Raja tetapi kemudian meninggalkan kehidupan istananya karena ingin mendapatkan kejayaan seperti Bagawan Wasistha. Tapanya sangat khusuk, tak tergoyahkan. Melihat hal tersebut, Dewa Indra mengutus bidadari Menaka agar menguji tapa Sang Wiswamitra. Bidadari Menaka terbang ke tempat Wiswamitra bertapa, diiringi Dewa Bayu dan Semara.
+Riwayat Sakuntala muncul sekilas dalam kitab Adiparwa. Dikisahkan ada seorang pertapa bernama Wiswamitra, dulu merupakan seorang Raja tetapi kemudian meninggalkan kehidupan istananya karena ingin mendapatkan kejayaan seperti Bagawan Wasistha. Tapanya sangat khusuk, tak tergoyahkan. Melihat hal tersebut, Dewa Indra mengutus bidadari Menaka agar menguji tapa Sang Wiswamitra. Bidadari Menaka terbang ke tempat Wiswamitra bertapa, diiringi Dewa Bayu dan Semara.
 Ketika sampai di tujuan, bidadari Menaka menjalankan tugasnya. Bidadari tersebut menggoda Sang Wiswamitra sehingga nafsu birahinya muncul. Bidadari Menaka kemudian dihamili oleh Sang Wiswamitra. Setelah merasa tugasnya telah diselesaikan dengan baik, bidadari Menaka terbang kembali ke kahyangan sementara Sang Wiswamitra pergi meninggalkan tempat pertapaannya karena gagal. Di tepi sungai Malini, Sang bidadari melahirkan bayi perempuan. Bayi tersebut ditinggalkan seorang diri di sana sementara ibunya terbang ke kahyangan tanpa cinta kasih. Kemudian sang bayi dirawat oleh burung Sakuni.
 Bagawan Kanwa yang sedang mencari kembang di sekitar sungai Malini terkejut melihat seorang bayi tergeletak, dirawat oleh burung Sakuni. Lalu bayi itu dipungut, diberkahi, dipelihara, dan diberi nama Sakuntala karena dirawat oleh burung Sakuni.
 ## Sakuntala dan Raja Duswanta

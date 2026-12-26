@@ -1,15 +1,15 @@
 ---
 title: Monica Lewinsky
 category: Wirausahawan Amerika Serikat
-summary: Monica Samille Lewinsky ( ) adalah wanita Amerika Serikat yang, pada tahun 1997, menjadi terkenal akibat skandal dengan Presiden Amerika saat itu, Bill Clinton.
-tags: wirausahawan amerika serikat, yahudi-amerika, tokoh dari san francisco  california, monica, lewinsky
+summary: Monica Samille Lewinsky adalah wanita Amerika Serikat yang, pada tahun 1997, menjadi terkenal akibat skandal dengan Presiden Amerika saat itu, Bill Clinton.
+tags: yahudi-amerika, tokoh dari san francisco california, monica, lewinsky
 ---
 
-Monica Samille Lewinsky ( ) adalah wanita Amerika Serikat yang, pada tahun 1997, menjadi terkenal akibat skandal dengan Presiden Amerika saat itu, Bill Clinton.
+Monica Samille Lewinsky adalah wanita Amerika Serikat yang, pada tahun 1997, menjadi terkenal akibat skandal dengan Presiden Amerika saat itu, Bill Clinton.
 Pada pertengahan 1990-an ia magang di Gedung Putih dan Pentagon. Skandalnya dengan Bill Clinton sering kali disebut sebagai Skandal Lewinsky atau "Monicagate".
 ## Kehidupan
 Lewinsky dilahirkan di San Francisco, dan dibesarkan di California Selatan di sebelah barat dari Los Angeles dan di Beverly Hills. Ayahnya berasal dari keturunan imigran Yahudi Jerman, sementara keluarga ibunya adalah imigran Yahudi Rusia. Setelah pindah dari universitas setempat, ia lulus dalam bidang psikologi dari Lewis & Clark College di Portland, Oregon pada 1995. Setelah itu ia pindah ke Washington, D.C. dan bekerja di Gedung Putih pada masa jabatan pertama Clinton sebagai presiden.
-Ketika bertugas di Gedung Putih, ia terlibat dalam hubungan seksual yang singkat dengan Presiden Clinton. Mereka berdua menyangkal bahwa hubungan itu mencakup hubungan seksual. Berita tentang skandal ini, dan penyelidikan yang dilakukan terhadapnya, serta usul pemecatan terhadap Bill Clinton, kemudian dikenal sebagai Skandal Lewinsky .
+Ketika bertugas di Gedung Putih, ia terlibat dalam hubungan seksual yang singkat dengan Presiden Clinton. Mereka berdua menyangkal bahwa hubungan itu mencakup hubungan seksual. Berita tentang skandal ini, dan penyelidikan yang dilakukan terhadapnya, serta usul pemecatan terhadap Bill Clinton, kemudian dikenal sebagai Skandal Lewinsky.
 Linda Tripp, seorang kepercayaan Lewinsky, diam-diam merekam percakapannya dengan Lewinsky sehubungan dengan skandalnya dengan Clinton. Belakangan Tripp menyerahkan pita-pita rekamannya kepada Kenneth Starr, seorang jaksa independen, yang mengalihkannya dari investigasi atas skandal Whitewater.
 Lewinsky mengakui bahwa dalam hubungannya dengan Clinton mereka melakukan seks oral di Oval Office. Hal ini dicatat dalam laporan Starr, yang akhirnya menyebabkan tuntutan pemecatan atas Bill Clinton dengan tuduhan berbohong di dalam keterangan di bawah sumpah dan menghalangi proses peradilan dalam skandal ini. Sebelumnya Clinton telah menghindari tuduhan-tuduhan tentang pelanggaran seksual, terutama sekali dalam kaitannya dengan penyanyi dan mantan pegawai pemerintah Arkansas Gennifer Flowers dan pegawai pemerintah Arkansas lainnya Paula Jones di sebuah kamar hotel di Little Rock. Skandal-skandal ini terjadi pada masa pemerintahan Clinton sebagai gubernur Arkansas. Nama Lewinsky sendiri baru muncul pada proses hukum yang terkait dengan masalah Jones, ketika para pengacara Jones mencari bukti-bukti pendukung bagi perilaku Clinton untuk mendukung tuduhan-tuduhan Jones.
 Clinton menyangkal telah melakukan hubungan seksual dengan Lewinsky dalam keterangan di bawah sumpah dalam sebuah proses pengadilan terpisah. Dalam sebuah kutipan berita yang disiarkan secara nasional dari sebuah konferensi pers White House, Clinton belakangan menyatakan " Saya tidak melakukan hubungan seksual dengan perempuan itu, Nn. Lewinsky."

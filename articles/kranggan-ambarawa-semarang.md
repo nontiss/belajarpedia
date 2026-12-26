@@ -6,7 +6,7 @@ tags: kranggan, ambarawa, semarang
 ---
 
 Kelurahan Kranggan adalah ibukota dari Kecamatan Ambarawa dengan jumlah penduduk sebanyak 2.910 jiwa. Jumlah penduduk laki-laki sebanyak 1.418 jiwa dan jumlah perempuan sebanyak 1.492 jiwa dengan rasio jenis kelamin 95,04. Laju pertumbuhan penduduk mencapai 0,17, yaitu dari 2.858 jiwa pada tahun 2010 menjadi 2.910 jiwa pada tahun 2020.
-Tata guna lahan Kelurahan Kranggan didominasi oleh guna lahan pemukiman. Lahan permukiman di Kelurahan Kranggan seluas 59.776 ha/m 2 sedangkan lahan pertanian seluas 2.052 ha/m 2 .
+Tata guna lahan Kelurahan Kranggan didominasi oleh guna lahan pemukiman. Lahan permukiman di Kelurahan Kranggan seluas 59.776 ha/m 2 sedangkan lahan pertanian seluas 2.052 ha/m 2.
 ## Visi misi
 Visi dari Kelurahan Kranggan ialah “BISA yang merupakan akronim dari Bersih Indah Sehat Aman. Adapun Misi dari kelurahan Kranggan adalah:
 - Mewujudkan lingkungan yang bersih dan indah
@@ -19,9 +19,9 @@ Visi dari Kelurahan Kranggan ialah “BISA yang merupakan akronim dari Bersih In
 Mayoritas penduduk Kelurahan Kranggan adalah tamatan D3/ sederajat. Namun, warga yang tidak tamat SD jumlahnya masih cukup banyak, sekitar 494 jiwa.
 Di Kranggan ada bangunan Taman Kanak-kanak Kartika Siwi, yang sekarang sudah menjadi Balai Desa Kranggan. Sedangkan TK Kartika Siwi telah dipindahkan ke sebuah bangunan di belakang Kantor Kecamatan Ambarawa.
 Selain itu, ada SD Negeri Kranggan 1 Ambarawa, yang merupakan gabungan dari SDN Kranggan 1 dan SDN Kranggan 2 dan terletak di Jln. Dr. Cipto. Masih di jalan yang sama, terdapat SMP-SMU Taman Siswa dan juga Sekolah Kristen Lentera yang melayani jenjang TK, SD dan SMP. Sedangkan Madrasah Ibtidaiyah Kranggan terdapat di kampung Jagalan.
-Berikut merupakan tabel tingkat pendidikan masyarakat di Kelurahan Kranggan :
+Berikut merupakan tabel tingkat pendidikan masyarakat di Kelurahan Kranggan:
 ## Agama dan Kepercayaan
-Mayoritas penduduk Kelurahan Kranggan beragama Islam dengan jumlah pemeluk 2.231 jiwa, agama Katolik dengan 367 jiwa, Protestan sebanyak 264 jiwa, Buddha 5 jiwa dan Konghucu 5 jiwa .
+Mayoritas penduduk Kelurahan Kranggan beragama Islam dengan jumlah pemeluk 2.231 jiwa, agama Katolik dengan 367 jiwa, Protestan sebanyak 264 jiwa, Buddha 5 jiwa dan Konghucu 5 jiwa.
 ## Kesehatan
 Menurut data Kecamatan Ambarawa dalam Angka tahun 2021, di Kelurahan Kranggan tidak terdapat warga penderita gizi buruk, namun terdapat 5 warga dengan penyandang cacat atau disabilitas terdiri dari penyandang tuna netra (buta) 1 jiwa, tuna daksa (cacat tubuh) 3 jiwa, tuna grahita (cacat mental) 2 jiwa.
 ## Ekonomi
@@ -32,11 +32,11 @@ Menurut data Kecamatan Ambarawa dalam Angka Tahun 2020, pada Kelurahan Kranggan 
 Pada RW 3, mayoritas merupakan pekerja industri. Komunitas umkm yang ada di Kelurahan Kranggan adalah UMKM Rarantas, umkm ini berdiri sejak tahun 2014. UMKM Rarantas merupakan komunitas umkm yang bergerak dibidang industri konveksi.Terdapat bermacam-macam klaster umkm yang ada, seperti klaster fashion, kopi, makanan (kuliner) dan kemasan. UMKM Rarantas memiliki sekitar 1.500 umkm, pada Kelurahan Kranggan sendiri terdapat 15 umkm yang menjadi anggota komunitas kabupaten. Omzet kotor yang diperoleh para pelaku umkm di Kelurahan Kranggan sekitar 20-25 juta.
 ## Sarana dan prasarana
 ## Sarana
-Sarana di Kelurahan Kranggan terdapat sarana pendidikan, kesehatan, peribadatan dan olahraga. Berikut rincian sarana yang terdapat di Kelurahan Kranggan :
+Sarana di Kelurahan Kranggan terdapat sarana pendidikan, kesehatan, peribadatan dan olahraga. Berikut rincian sarana yang terdapat di Kelurahan Kranggan:
 Selain sarana-sarana tersebut Kelurahan Kranggan juga didukung oleh sarana pemerintahan, yaitu, Kantor Kecamatan Ambarawa serta kantor kelurahan yang terletak di Kelurahan Kranggan.
 ## Prasarana
 ## Jalan raya
-Kondisi prasarana jalan di Kelurahan Kranggan sudah baik, sebagian besar jalan sudah aspal bukan rabat atau berbatu, selain itu jalanan tidak berlubang sehingga tidak menghambat mobilitas penduduk Kelurahan Kranggan. Berikut kondisi jalan di Kelurahan Kranggan :
+Kondisi prasarana jalan di Kelurahan Kranggan sudah baik, sebagian besar jalan sudah aspal bukan rabat atau berbatu, selain itu jalanan tidak berlubang sehingga tidak menghambat mobilitas penduduk Kelurahan Kranggan. Berikut kondisi jalan di Kelurahan Kranggan:
 ## Air Bersih
 Masyarakat Kelurahan Kranggan menggunakan sumber air bersih yang telah ada sejak tahun 2002. Sumber air bersih Kelurahan Kranggan berasal dari dari sumber air alam yang diambil dari Baran. Perhitungan pemakaian air tidak menggunakan meteran karena debitnya kecil tetapi aliran air terus mengalir dan tidak pernah mengalami mati. Untuk iuran air ini dibayarkan perbulan sebesar Rp.10.000,-. Meskipun terdapat sungai, masyarakat tidak menggunakan sungai tersebut sebagai sumber air bersih tetapi terkadang sering digunakan untuk mencuci pakaian.
 ## Listrik dan Telekomunikasi

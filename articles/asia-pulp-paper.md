@@ -1,11 +1,11 @@
 ---
 title: Asia Pulp & Paper
 category: Sinar Mas
-summary: Asia Pulp & Paper , juga dikenal di industri kertas sebagai APP, berbasis di Jakarta, adalah salah satu dari perusahaan produsen bubur kertas dan kertas terbesar di dunia.
-tags: sinar mas, perusahaan singapura, perusahaan yang berpusat di jakarta, paper
+summary: Asia Pulp & Paper, juga dikenal di industri kertas sebagai APP, berbasis di Jakarta, adalah salah satu dari perusahaan produsen bubur kertas dan kertas terbesar di dunia.
+tags: perusahaan singapura, perusahaan yang berpusat di jakarta, paper
 ---
 
-Asia Pulp & Paper , juga dikenal di industri kertas sebagai APP, berbasis di Jakarta, adalah salah satu dari perusahaan produsen bubur kertas dan kertas terbesar di dunia. Didirikan oleh Eka Tjipta Widjaja bersama Singgih Wahab Kwik (Kowik) yang juga penasehat dari pemilik sebelumnya Indah Kiat dan mantan kepala komisaris dan wakil dari Sinarmas Group. Dengan 14 pabrik besar di Indonesia, Tiongkok dan Kanada, APP memiliki kapasitas produksi bubur gabungan, kertas, dan kemasan-grade tahunan saat ini lebih dari 18 juta ton per tahun, dan memasarkan produk-produknya ke lebih dari 120 negara di enam benua.
+Asia Pulp & Paper, juga dikenal di industri kertas sebagai APP, berbasis di Jakarta, adalah salah satu dari perusahaan produsen bubur kertas dan kertas terbesar di dunia. Didirikan oleh Eka Tjipta Widjaja bersama Singgih Wahab Kwik (Kowik) yang juga penasehat dari pemilik sebelumnya Indah Kiat dan mantan kepala komisaris dan wakil dari Sinarmas Group. Dengan 14 pabrik besar di Indonesia, Tiongkok dan Kanada, APP memiliki kapasitas produksi bubur gabungan, kertas, dan kemasan-grade tahunan saat ini lebih dari 18 juta ton per tahun, dan memasarkan produk-produknya ke lebih dari 120 negara di enam benua.
 ## Sejarah
 Asia Pulp & Paper (APP) berdiri pada tahun 1972, ketika perusahaan Tjiwi Kimia didirikan oleh Eka Tjipta Widjaja sebagai produsen soda kaustik kecil. Pada tahun 1978, Tjiwi Kimia memulai produksi kertas sebanyak 12.000 ton/tahun. Pada bulan Desember 1976, Indah Kiat membentuk perusahaan patungan antara CV Berkat (perusahaan Indonesia), Chung Hwa Pulp Corporation dan Yuen Foong Yu Paper Manufacturing Company Ltd. dari Taiwan. Pada April 1979, mesin pabrik kertas 1 dan 2 milik Indah Kiat Tangerang memulai produksi kertas dari kayu sebanyak 100 ton/hari. Pada Maret 1984, mesin pabrik kertas 1 milik Indah Kiat Perawang mulai memproduksi kayu bubur kertas kraft putih dengan kapasitas awal 250 ton/hari.
 Pada bulan Mei 1986, Sinar Mas Group mengakuisisi 67% dari total saham Indah Kiat atas perintah Singgih Wahab Kwik (Kowik). Chung Hwa dan Yuen Foong Yu memiliki 23% dan 10% saham masing-masing. Pada tahun 1987, mesin coating cor pertama dipasang di Tjiwi Kimia, dan pada bulan April 1990 Tjiwi Kimia resmi mulai diperdagangkan sahamnya di Bursa Efek Jakarta dan Surabaya.

@@ -1,14 +1,14 @@
 ---
 title: Diageo
 category: Perusahaan minuman
-summary: Diageo plc ( ) adalah produsen minuman beralkohol multinasional yang berkantor pusat di London, Inggris. Perusahaan ini beroperasi di lebih dari 180 negara dan berproduksi di lebih dari 140 lokasi di seluruh dunia.
-tags: perusahaan minuman, perusahaan inggris, diageo
+summary: Diageo plc adalah produsen minuman beralkohol multinasional yang berkantor pusat di London, Inggris. Perusahaan ini beroperasi di lebih dari 180 negara dan berproduksi di lebih dari 140 lokasi di seluruh dunia.
+tags: perusahaan inggris, diageo
 ---
 
-Diageo plc ( ) adalah produsen minuman beralkohol multinasional yang berkantor pusat di London, Inggris. Perusahaan ini beroperasi di lebih dari 180 negara dan berproduksi di lebih dari 140 lokasi di seluruh dunia. Perusahaan ini adalah penyuling terbesar di dunia hingga disalip oleh Kweichow Moutai asal Tiongkok pada tanggal 9 April 2017. Perusahaan ini juga merupakan produsen wiski skotch terbesar di dunia.
+Diageo plc adalah produsen minuman beralkohol multinasional yang berkantor pusat di London, Inggris. Perusahaan ini beroperasi di lebih dari 180 negara dan berproduksi di lebih dari 140 lokasi di seluruh dunia. Perusahaan ini adalah penyuling terbesar di dunia hingga disalip oleh Kweichow Moutai asal Tiongkok pada tanggal 9 April 2017. Perusahaan ini juga merupakan produsen wiski skotch terbesar di dunia.
 Perusahaan ini melantai di Bursa Saham London dan merupakan salah satu komponen dari Indeks FTSE 100. Selain itu, perusahaan ini juga melantai di Bursa Saham New York.
 ## Nama
-Nama Diageo diciptakan oleh konsultan penjenamaan Wolff Olins pada tahun 1997. Nama Diageo berasal dari kata diēs yang berarti "hari" dalam bahasa Latin, dan kata geo- yang berarti "dunia" dalam akar Yunani. Nama tersebut terinspirasi dari slogan perusahaan ini, yakni "Merayakan Hidup, Tiap Hari, Dimanapun". Jasper Jolly, yang menulis untuk The Observer , pun mendeskripsikan nama tersebut sebagai sebuah "identitas perusahaan tanpa jiwa".
+Nama Diageo diciptakan oleh konsultan penjenamaan Wolff Olins pada tahun 1997. Nama Diageo berasal dari kata diēs yang berarti "hari" dalam bahasa Latin, dan kata geo- yang berarti "dunia" dalam akar Yunani. Nama tersebut terinspirasi dari slogan perusahaan ini, yakni "Merayakan Hidup, Tiap Hari, Dimanapun". Jasper Jolly, yang menulis untuk The Observer, pun mendeskripsikan nama tersebut sebagai sebuah "identitas perusahaan tanpa jiwa".
 ## Sejarah
 Diageo dibentuk pada tahun 1997 melalui penggabungan Guinness Brewery dan Grand Metropolitan. Penggabungan tersebut digagas oleh Anthony Greener dan Philip Yea dari Guinness, serta George Bull dan John McGrath dari Grand Metropolitan. Anthony Greener kemudian menjadi chairman eksekutif pertama perusahaan ini. Pada tanggal 17 Desember 1997, saham Diageo mulai diperdagangkan di Bursa Saham London. Pada tahun yang sama, Diageo menjual Bombay Sapphire ke Bacardi.
 Diageo memiliki Pillsbury hingga tahun 2000 saat perusahaan tersebut dijual ke General Mills. Pada tahun 2002, Diageo menjual jaringan restoran cepat saji Burger King ke sebuah konsorsium yang dipimpin oleh Texas Pacific asal Amerika Serikat dengan harga $1,5 miliar.
@@ -33,37 +33,37 @@ Pada bulan Agustus 2019, Diageo membeli mayoritas saham Seedlip, sebuah merek mi
 Pada bulan Januari 2020, Diageo setuju untuk membayar sebesar $5 juta untuk menutup tuntutan yang diajukan oleh Komisi Sekuritas dan Bursa Amerika Serikat yang menuduh perusahaan ini telah menekan distributor untuk membeli produknya melebihi permintaan agar dapat mencapai target performa.
 ## Merek
 Merek minuman milik Diageo meliputi:
-Wiski Skotch :
+Wiski Skotch:
 Johnnie Walker, Buchanan's, Cardhu, Justerini & Brooks, Bell's, Black & White, White Horse, Logan, Caol Ila, Vat 69, Oban, Talisker, Lagavulin, Glenkinchie, Dalwhinnie, Cragganmore, Clynelish, Singleton including Glen Ord, Dimple, Royal Lochnagar, Glen Elgin, Knockando, Windsor, Grand Old Parr, Auchroisk, Benrinnes, Blair Athol, Dailuaine, Glenlossie, Glen Spey, Inchgower, Linkwood, Mannochmore, Mortlach, Strathmill, Teaninich.
-Wiski Irlandia :
+Wiski Irlandia:
 Roe & Co
-Wiski Amerika :
+Wiski Amerika:
 Bulleit, Seagram's Seven Crown
-Wiski Kanada :
+Wiski Kanada:
 Crown Royal, Piehole Whiskey
-Brandy :
+Brandy:
 Cîroc VS
-Vodka :
+Vodka:
 Smirnoff, Cîroc, Ketel One
-Rum :
+Rum:
 Captain Morgan, Bundaberg, Pampero, Cacique, Myers's, Zacapa
-Minuman campuran :
+Minuman campuran:
 Smirnoff Cocktails
-Minuman keras :
+Minuman keras:
 Baileys, Sheridan's
-Tequila :
+Tequila:
 Don Julio, DeLeón, Casamigos
-Gin :
+Gin:
 Gordon's, Tanqueray, Gilbey's, Aviation Gin
-Various :
+Various:
 McDowell's
-Baijiu :
+Baijiu:
 Shui Jing Fang,
-Rakı :
+Rakı:
 Yeni Rakı
-Cachaça :
+Cachaça:
 Ypioca
-Bir :
+Bir:
 Guinness, Tusker, Harp Lager, Kilkenny, Senator, Meta Abo, Smithwick's
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Diageo

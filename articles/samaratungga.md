@@ -2,7 +2,7 @@
 title: Samaratungga
 category: Raja Sriwijaya
 summary: Sri Maharaja Samaratungga merupakan Maharaja Medang dari keturunan Kerajaan Kalingga Wangsa Syailendra Jawa Tengah yang memerintah pada tahun 802 - 842.
-tags: raja sriwijaya, wangsa sailendra, kerajaan sriwijaya, samaratungga
+tags: wangsa sailendra, kerajaan sriwijaya, samaratungga
 ---
 
 Sri Maharaja Samaratungga merupakan Maharaja Medang dari keturunan Kerajaan Kalingga Wangsa Syailendra Jawa Tengah yang memerintah pada tahun 802 - 842. Tidak seperti pendahulunya yang ekspansionis, pada masa pemerintahannya, Samaratungga lebih mengedepankan pengembangan agama dan budaya.

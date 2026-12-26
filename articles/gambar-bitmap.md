@@ -1,11 +1,11 @@
 ---
 title: Gambar bitmap
 category: Format gambar
-summary: Dalam grafis komputer, gambar bitmap (atau gambar raster ) adalah sebuah struktur data yang mewakili susunan piksel warna yang ditampilkan pada layar monitor, kertas atau media tampilan lainnya.
-tags: format gambar, gambar, bitmap
+summary: Dalam grafis komputer, gambar bitmap (atau gambar raster) adalah sebuah struktur data yang mewakili susunan piksel warna yang ditampilkan pada layar monitor, kertas atau media tampilan lainnya.
+tags: gambar, bitmap
 ---
 
-Dalam grafis komputer, gambar bitmap (atau gambar raster ) adalah sebuah struktur data yang mewakili susunan piksel warna yang ditampilkan pada layar monitor, kertas atau media tampilan lainnya. Secara teknis gambar bitmap digambarkan dengan lebar dan tinggi dalam piksel dan dalam angka bit per piksel. Beberapa format gambar bitmap yang sering dijumpai: GIF, JPEG, BMP dan PNG.
+Dalam grafis komputer, gambar bitmap (atau gambar raster) adalah sebuah struktur data yang mewakili susunan piksel warna yang ditampilkan pada layar monitor, kertas atau media tampilan lainnya. Secara teknis gambar bitmap digambarkan dengan lebar dan tinggi dalam piksel dan dalam angka bit per piksel. Beberapa format gambar bitmap yang sering dijumpai: GIF, JPEG, BMP dan PNG.
 Dalam komputer grafik, gambar raster adalah struktur data dot matrix, yang mewakili kotak grid pixel pada umumnya, atau warna poin, yang dapat di lihat via monitor, kertas, atau media lainnya. Raster images di simpan di data image dengan format yang beragam.
 Sebuah bitmap, yang berarti sebuah raster bit tunggal, berhubungan bit-per-bit dengan gambar yang terlihat di layar, biasanya dalam bentuk format data untuk penyimpanan dalam memori video layar, atau bisa sebagai bitmap yang independen dari peranti. Raster diciri-cirikan dengan tinggi dan lebar sebuah gambar di dalam piksel dan dengan angka untuk bit per piksel (atau kedalaman warna, yang menentukan berapa warna yang dapat diwakili).
 Industri percetakan dan prepress mengenal gambar raster sebagai contones (dari “ continuous tones ”). Berlawanan dari contones adalah “ line work ”, yang biasanya mengimplementasi grafik vektor dalam sistem digital.

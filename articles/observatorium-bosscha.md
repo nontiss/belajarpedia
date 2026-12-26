@@ -2,7 +2,7 @@
 title: Observatorium Bosscha
 category: Bangunan cagar budaya di Indonesia
 summary: Observatorium Bosscha adalah observatorium astronomi tertua di Indonesia yang terletak di Lembang, Kabupaten Bandung Barat, Jawa Barat.
-tags: bangunan cagar budaya di indonesia, cagar budaya peringkat nasional, cagar budaya di jawa barat, observatorium, bosscha
+tags: cagar budaya peringkat nasional, cagar budaya di jawa barat, observatorium, bosscha
 ---
 
 Observatorium Bosscha adalah observatorium astronomi tertua di Indonesia yang terletak di Lembang, Kabupaten Bandung Barat, Jawa Barat. Observatorium Bosscha mengoperasikan sekitar 12 teleskop termasuk tiga buah teleskop radio dengan Teleskop Refraktor Ganda Zeiss 0.6 meter sebagai teleskop terbesar yang dipasang di kubah. Kode observatorium Persatuan Astronomi Internasional (IAU) untuk Observatorium Bosscha adalah 299.
@@ -19,8 +19,8 @@ Teleskop ini merupakan teleskop Matahari yang terdiri dari 3 buah telekop Corona
 Teleskop radio Bosscha 2,3m adalah adalah instrumen radio jenis SRT (Small Radio Telescope) yang didesain oleh Observatorium MIT-Haystack dan dibuat oleh Cassi Corporation. Teleskop ini bekerja pada panjang gelombang 21 cm atau dalam rentang frekuensi 1400-1440 MHz. Dalam rentang frekluensi tersebut terdapat transisi garis hidrogen netral, sehingga teleskop ini sangat sesuai untuk pengamatan hidrogen netral, misalnya dalam galaksi kita, Bima Sakti. Selain itu, teleskop ini dapat digunakan untuk mengamati objek-objek jauh seperti ekstragalaksi dan kuasar. Matahari juga merupakan objek yang menarik untuk ditelaah dalam panjang gelombang radio ini. Objek eksotik, seperti pulsar, juga akan menjadi taget pengamatan dengan teleskop radio ini.
 ## Dalam budaya populer
 Observatorium Bosscha menjadi latar sebuah adegan dalam film Petualangan Sherina yang tayang pada tahun 2000. Film tersebut mengisahkan keluarga yang merantau menuju Bandung. Sepanjang perjalanan dari kota asalnya, Jakarta, tokoh utama melintasi kawasan Lembang, termasuk Bosscha dan perkebunan teh di sekitarnya.
-Sebuah serial televisi berjudul The Amazing Race 23 yang tayang di Amerika Serikat pada 2013 menggunakan Observatorium Bosscha sebagai pemberhentian babak ke-9. Episode yang menggunakan latar observatorium ini dinominasikan oleh Penghargaan Emmy untuk beberapa kategori dan memenangi penghargaan Outstanding Reality-Competition Program .
-Pada 2022, gambaran Observatorium Bosscha muncul sebagai latar awal film Pengabdi Setan 2: Communion . Observatorium ini dikisahkan sebagai tempat penemuan sekte penyembah setan di Indonesia. Menanggapi hal itu, pihak Bosscha menegaskan bahwa film tersebut tidak direkam di kawasan observatorium dan mereka tidak mengetahui perihal adanya gambaran Observatorium Bosscha.
+Sebuah serial televisi berjudul The Amazing Race 23 yang tayang di Amerika Serikat pada 2013 menggunakan Observatorium Bosscha sebagai pemberhentian babak ke-9. Episode yang menggunakan latar observatorium ini dinominasikan oleh Penghargaan Emmy untuk beberapa kategori dan memenangi penghargaan Outstanding Reality-Competition Program.
+Pada 2022, gambaran Observatorium Bosscha muncul sebagai latar awal film Pengabdi Setan 2: Communion. Observatorium ini dikisahkan sebagai tempat penemuan sekte penyembah setan di Indonesia. Menanggapi hal itu, pihak Bosscha menegaskan bahwa film tersebut tidak direkam di kawasan observatorium dan mereka tidak mengetahui perihal adanya gambaran Observatorium Bosscha.
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Observatorium_Bosscha

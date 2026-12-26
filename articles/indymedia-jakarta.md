@@ -2,7 +2,7 @@
 title: Indymedia Jakarta
 category: Indymedia
 summary: Sebagaimana kolektif-kolektif Indymedia lokal lainnya, Indymedia Jakarta juga merupakan kolektif yang menjalankan pemberitaan yang independent dan bebas tanpa adanya tekanan dari pihak luar (baik itu korporasi, maupun pemerintah).
-tags: indymedia, anti-globalisasi, situs web berita, jakarta
+tags: anti-globalisasi, situs web berita, jakarta
 ---
 
 Sebagaimana kolektif-kolektif Indymedia lokal lainnya, Indymedia Jakarta juga merupakan kolektif yang menjalankan pemberitaan yang independent dan bebas tanpa adanya tekanan dari pihak luar (baik itu korporasi, maupun pemerintah).
@@ -22,6 +22,6 @@ Saat ini Indymedia Jakarta memiliki 2 Kelompok Kerja, yaitu:
 - Kelompok kerja editorial
 - Bertugas untuk mengontrol berita-berita yang masuk, dan juga mengambil keputusan berita mana saja yang harus diangkat kekolom berita utama situs Indymedia Jakarta. Kelompok kerja ini juga bekerja sama dengan kelompok kerja serupa pada kolektif-kolektif Indymedia lainnya diseluruh dunia, dalam memberikan kontribusi pada situs Indymedia global.
 - Kelompok kerja teknikal
-- Kelompok kerja ini lebih mengkonsentrasikan dirinya kepada hal-hal teknikal yang akan mendukung operasional Indymedia Jakarta, seperti pengadaan software berita, server, database , kamera digital, dll. Kelompok kerja ini juga bekerja sama dengan kelompok kerja serupa pada kolektif-kolektif Indymedia lainnya untuk mengusahakan fasilitas-fasilitas teknologi bagi Indymedia.
+- Kelompok kerja ini lebih mengkonsentrasikan dirinya kepada hal-hal teknikal yang akan mendukung operasional Indymedia Jakarta, seperti pengadaan software berita, server, database, kamera digital, dll. Kelompok kerja ini juga bekerja sama dengan kelompok kerja serupa pada kolektif-kolektif Indymedia lainnya untuk mengusahakan fasilitas-fasilitas teknologi bagi Indymedia.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Indymedia_Jakarta

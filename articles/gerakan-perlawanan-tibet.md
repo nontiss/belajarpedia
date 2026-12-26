@@ -2,10 +2,10 @@
 title: Gerakan Perlawanan Tibet
 category: Tibet
 summary: Serangan yang dilancarkan Republik Rakyat Tiongkok terhadap Tibet pada tahun 1950 berpuncak pada pengungsian Dalai Lama ke-14 Tenzin Gyatso ke India pada tanggal 17 Maret 1959 dari Istananya. Hal ini menyengsarakan rakyat Tibet.
-tags: tibet, gerakan perlawanan, gerakan, perlawanan
+tags: gerakan perlawanan, gerakan, perlawanan
 ---
 
-Serangan yang dilancarkan Republik Rakyat Tiongkok terhadap Tibet pada tahun 1950 berpuncak pada pengungsian Dalai Lama ke-14 Tenzin Gyatso ke India pada tanggal 17 Maret 1959 dari Istananya. Hal ini menyengsarakan rakyat Tibet. Ditambah penindasan dan pembantaian sejumlah pendeta ( Lama ) dan kepala suku yang dianggap membangkang terhadap tentara pendudukan Tiongkok itu.
+Serangan yang dilancarkan Republik Rakyat Tiongkok terhadap Tibet pada tahun 1950 berpuncak pada pengungsian Dalai Lama ke-14 Tenzin Gyatso ke India pada tanggal 17 Maret 1959 dari Istananya. Hal ini menyengsarakan rakyat Tibet. Ditambah penindasan dan pembantaian sejumlah pendeta (Lama) dan kepala suku yang dianggap membangkang terhadap tentara pendudukan Tiongkok itu.
 ## Perlawanan
 Semua tindakan represif yang digelar pasukan Tiongkok memang tidak serta merta mematahkan perlawanan rakyat Tibet meski kalah dari segi teknik senjata dan pengalaman peperangan. Beberapa saudagar Tibet pimpinan Gompo Tashi Andrugtsang mendirikan kelompok perlawanan Chushi Gandrug (Empat Sungai, Enam Gunung). Kelompok perlawanan ini beberapa kali sukses melancarkan serangan yang menimbulkan banyak korban di tengah pasukan Tiongkok.
 Perasaan antipati warga Tibet terhadap Tiongkok mencapai puncaknya pada Februari 1956 ketika Angkatan Udara (AU) Tiongkok membom kompleks biara di Chatreng dan Litang yang menewaskan ribuan pendeta dan pengungsi sipil. Sadar lawan lebih kuat, kelompok Chushi gandrig mencoba mencari bantuan. Gyalo Thondup, kaka kandung Dalai Lama, segera mengontak konsulat Amerika Serikat (AS) di India, meski seperti kebanyakan warga Tibet, dia tidak mengetahui sedikitpun tentang AS. Pihak AS yang sejak lama memang ingin turut campur di Tibet segera memenuhi permintaan itu.

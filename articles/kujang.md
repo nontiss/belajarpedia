@@ -1,16 +1,16 @@
 ---
 title: Kujang
 category: Senjata tajam
-summary: Kujang (aksara Sunda: ) adalah sebuah senjata khas Sunda. Kujang mulai dibuat sekitar abad ke-8 atau ke-9, terbuat dari besi, baja, dan bahan pamor. Panjang kujang umumnya sekitar 20 sampai 25 cm dan beratnya sekitar 300 gram.
-tags: senjata tajam, budaya sunda, senjata dari indonesia, kujang
+summary: Kujang (aksara Sunda) adalah sebuah senjata khas Sunda. Kujang mulai dibuat sekitar abad ke-8 atau ke-9, terbuat dari besi, baja, dan bahan pamor. Panjang kujang umumnya sekitar 20 sampai 25 cm dan beratnya sekitar 300 gram.
+tags: budaya sunda, senjata dari indonesia, kujang
 ---
 
-Kujang (aksara Sunda: ) adalah sebuah senjata khas Sunda. Kujang mulai dibuat sekitar abad ke-8 atau ke-9, terbuat dari besi, baja, dan bahan pamor. Panjang kujang umumnya sekitar 20 sampai 25 cm dan beratnya sekitar 300 gram.
+Kujang (aksara Sunda) adalah sebuah senjata khas Sunda. Kujang mulai dibuat sekitar abad ke-8 atau ke-9, terbuat dari besi, baja, dan bahan pamor. Panjang kujang umumnya sekitar 20 sampai 25 cm dan beratnya sekitar 300 gram.
 Kujang merupakan perkakas yang merefleksikan ketajaman dan daya kritis dalam kehidupan juga melambangkan kekuatan dan keberanian untuk melindungi hak dan kebenaran. Menjadi ciri khas, baik sebagai senjata, alat pertanian, perlambang, hiasan, ataupun cindera mata.
 Menurut Sanghyang Siksa Kandang Karesian pupuh XVII, kujang adalah senjata kaum petani dan memiliki akar pada budaya pertanian masyarakat Sunda.
 ## Deskripsi
 Secara etimologis, istilah "kujang" berasal dari kata kudihyang. Kudi merupakan kata dalam bahasa Sunda Kuno yang berarti senjata dengan kekuatan gaib dan sakti. Kata Hyang juga berasal dari bahasa Sunda Kuno yang berarti dewa/dewi. Sumber lain menyatakan bahwa Kujang berasal dari kata Ujang, yang berarti manusia.
-Secara umum, Kujang mempunyai pengertian sebagai pusaka yang mempunyai kekuatan tertentu yang berasal dari para dewa ( Hyang ), dan sebagai sebuah senjata, sejak dahulu hingga saat ini Kujang menempati satu posisi yang sangat khusus di kalangan masyarakat Sunda. Sebagai lambang atau simbol dengan nilai-nilai filosofis yang terkandung di dalamnya, Kujang dipakai sebagai salah satu estetika dalam beberapa lambang organisasi serta pemerintahan. Di samping itu, Kujang pun dipakai pula sebagai sebuah nama dari berbagai organisasi, kesatuan dan tentunya dipakai pula oleh Pemerintah Daerah (Pemda) Provinsi Jawa Barat.
+Secara umum, Kujang mempunyai pengertian sebagai pusaka yang mempunyai kekuatan tertentu yang berasal dari para dewa (Hyang), dan sebagai sebuah senjata, sejak dahulu hingga saat ini Kujang menempati satu posisi yang sangat khusus di kalangan masyarakat Sunda. Sebagai lambang atau simbol dengan nilai-nilai filosofis yang terkandung di dalamnya, Kujang dipakai sebagai salah satu estetika dalam beberapa lambang organisasi serta pemerintahan. Di samping itu, Kujang pun dipakai pula sebagai sebuah nama dari berbagai organisasi, kesatuan dan tentunya dipakai pula oleh Pemerintah Daerah (Pemda) Provinsi Jawa Barat.
 Pada masa lalu Kujang tidak dapat dipisahkan dari kehidupan masyarakat Sunda karena fungsinya sebagai peralatan pertanian. Pernyataan ini tertera dalam naskah kuno Sanghyang Siksa Kandang Karesian (1518 M) maupun tradisi lisan yang berkembang di beberapa daerah di antaranya di daerah Rancah, Ciamis. Bukti yang memperkuat pernyataan bahwa kujang sebagai peralatan berladang masih dapat kita saksikan hingga saat ini pada masyarakat Badui di Kabupaten Lebak, Provinsi Banten dan Pancer Pangawinan di Sukabumi, Provinsi Jawa Barat.
 Dengan perkembangan kemajuan, teknologi, budaya, sosial dan ekonomi masyarakat Sunda, Kujang pun mengalami perkembangan dan pergeseran bentuk, fungsi dan makna. Dari sebuah peralatan pertanian, kujang berkembang menjadi sebuah benda yang memiliki karakter tersendiri dan cenderung menjadi senjata yang bernilai simbolik dan sakral. Wujud baru kujang tersebut seperti yang kita kenal saat ini diperkirakan lahir antara abad 9 sampai abad 12.
 ## Bagian-bagian

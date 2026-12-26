@@ -2,7 +2,7 @@
 title: Tata bahasa
 category: Linguistik
 summary: Tata bahasa atau gramatika adalah jenis kaidah bahasa yang mengatur kriteria penggunaan kata dan kalimat. Kedudukan kajian tata bahasa merupakan yang utama dalam pembelajaran bahasa, khususnya pada pendekatan struktural.
-tags: linguistik, bahasa, 1000 artikel penting wikipedia
+tags: bahasa
 ---
 
 Tata bahasa atau gramatika adalah jenis kaidah bahasa yang mengatur kriteria penggunaan kata dan kalimat. Kedudukan kajian tata bahasa merupakan yang utama dalam pembelajaran bahasa, khususnya pada pendekatan struktural. Tata bahasa merupakan bahan kajian bagi para pengajar dan pembelajar bahasa. Sementara itu, pada abad ke-16 dan ke-17 yang merupakan Abad Pencerahan, para sarjana banyak mengkaji mengenai pembahasan, penyusunan dan perbandingan tata bahasa. Tata bahasa juga merupakan salah satu masalah utama dalam kegiatan pembelajaran membaca dan menulis.
@@ -31,7 +31,7 @@ Tata bahasa merupakan salah satu struktur dasar dalam penulisan yang harus diken
 Penyunting wajib menguasai tata bahasa di dalam melakukan penyuntingan. Penguasaan tata bahasa berperan untuk mencegah terjadinya penerbitan naskah yang tidak efektif di bagian penulisan kalimatnya. Selain itu, penguasaan tata bahasa juga mencegah penggunaan kata yang tidak baku, ketidaktepatan diksi dan kesalahan dalam pemakaian konjungsi.
 ## Aliran pemikiran
 ## Aliran generatif-transformasi
-Aliran generatif-transformatif dirintis oleh Noam Chomsky melalui buku nya yang berjudul Language Structures . Buku ini dipublikasikan pada tahun 1957. Aliran ini mengemukakan tentang tata bahasa generatif-transformasi. Tata bahasa ini membagi struktur bahasa menjadi dua yaitu struktur dalam dan struktur luar. Struktur luar merupakan manifestasi dari struktur dalam dengan bentuk ujaran yang diucapkan atau ditulis oleh penutur. Makna yang dimiliki oleh ujaran pada struktur luar sama dengan struktur dalam, tetapi hanya berbeda bentuk.
+Aliran generatif-transformatif dirintis oleh Noam Chomsky melalui buku nya yang berjudul Language Structures. Buku ini dipublikasikan pada tahun 1957. Aliran ini mengemukakan tentang tata bahasa generatif-transformasi. Tata bahasa ini membagi struktur bahasa menjadi dua yaitu struktur dalam dan struktur luar. Struktur luar merupakan manifestasi dari struktur dalam dengan bentuk ujaran yang diucapkan atau ditulis oleh penutur. Makna yang dimiliki oleh ujaran pada struktur luar sama dengan struktur dalam, tetapi hanya berbeda bentuk.
 ## Postulat pragmatik
 Geoffrey Leech menggunakan istilah "postulat pragmatik" untuk menjelaskan teori-teorinya pada tahun 1983. Dalam penjelasannya, ia membagi postulat pragmatik menjadi delapan bagian yang tiga di antaranya berkaitan dengan tata bahasa. Pertama, tata bahasa memilik kaidah yang bersifat konvensional, tetapi memiliki prinsip pragmatik non-konvensional. Dalam prinsip ini, motivasi dari tata bahasa adalah untuk memenuhi tujuan percakapan. Kedua, tata bahasa bersifat idesional dengan sifat pragmatik melingkupi sifat interpersonal dan tekstual. Ketiga, pemerian tata bahasa dilakukan dengan melakukan kategorisasi menjadi diskrit dan pasti. Prinsip pragmatiknya dibangun menggunakan nilai-nilai yang tidak pasti tetapi berkesinambungan.
 

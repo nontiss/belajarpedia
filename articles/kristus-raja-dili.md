@@ -1,11 +1,11 @@
 ---
 title: Kristus Raja Dili
 category: Bangunan dan struktur di Timor Leste
-summary: Kristus Raja Dili ( , ) adalah patung kolosal Yesus Kristus setinggi 27 meter yang terletak di atas bola dunia di Tanjung Fatucama di Dili, Timor Leste. Tempat ini merupakan salah satu atraksi wisata utama di Timor Leste.
-tags: bangunan dan struktur di timor leste, kristus
+summary: Kristus Raja Dili adalah patung kolosal Yesus Kristus setinggi 27 meter yang terletak di atas bola dunia di Tanjung Fatucama di Dili, Timor Leste. Tempat ini merupakan salah satu atraksi wisata utama di Timor Leste.
+tags: kristus
 ---
 
-Kristus Raja Dili ( , ) adalah patung kolosal Yesus Kristus setinggi 27 meter yang terletak di atas bola dunia di Tanjung Fatucama di Dili, Timor Leste. Tempat ini merupakan salah satu atraksi wisata utama di Timor Leste.
+Kristus Raja Dili adalah patung kolosal Yesus Kristus setinggi 27 meter yang terletak di atas bola dunia di Tanjung Fatucama di Dili, Timor Leste. Tempat ini merupakan salah satu atraksi wisata utama di Timor Leste.
 Patung ini dirancang dan diawasi pembangunannya oleh Mochamad Syailillah, yang lebih dikenal dengan nama "Bolil". Patung ini diresmikan oleh Presiden Soeharto pada tahun 1996 sebagai hadiah dari Pemerintah Indonesia untuk rakyat Timor Timur, provinsi yang saat itu masih bagian dari Indonesia.
 ## Sejarah
 José Abílio Osório Soares, yang pada waktu itu menjabat sebagai Gubernur Timor Timur, mengajukan ide pembangunan patung Cristo Rei kepada Presiden Soeharto. Patung ini direncanakan sebagai hadiah untuk memperingati 20 tahun integrasi Timor Timur ke dalam Indonesia, yang akan dirayakan pada 17 Juli 1996.

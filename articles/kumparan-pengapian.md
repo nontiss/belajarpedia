@@ -1,15 +1,15 @@
 ---
 title: Kumparan pengapian
 category: Mesin
-summary: Kumparan pengapian , atau lebih dikenal sebagai ignition coil adalah sistem kumparan yang berfungsi untuk mengubah tegangan primer dari baterai kendaraan bemotor menjadi tegangan sekunder sebesar 15000 - 30000 volt yang cukup kuat untuk mem
-tags: mesin, teknik otomotif, sistem pengapian, kumparan, pengapian
+summary: Kumparan pengapian, atau lebih dikenal sebagai ignition coil adalah sistem kumparan yang berfungsi untuk mengubah tegangan primer dari baterai kendaraan bemotor menjadi tegangan sekunder sebesar 15000 - 30000 volt yang cukup kuat untuk mem
+tags: teknik otomotif, sistem pengapian, kumparan, pengapian
 ---
 
-Kumparan pengapian , atau lebih dikenal sebagai ignition coil adalah sistem kumparan yang berfungsi untuk mengubah tegangan primer dari baterai kendaraan bemotor menjadi tegangan sekunder sebesar 15000 - 30000 volt yang cukup kuat untuk membantu pengapian motor.
+Kumparan pengapian, atau lebih dikenal sebagai ignition coil adalah sistem kumparan yang berfungsi untuk mengubah tegangan primer dari baterai kendaraan bemotor menjadi tegangan sekunder sebesar 15000 - 30000 volt yang cukup kuat untuk membantu pengapian motor.
 ## Cara kerja
 Saat kunci starter diputar ke tanda on sumbu "Nr. 15" (angka 15 menunjukkan kode elektrik di Eropa utk sumbu positif yg dinyalakan) akan terhubung dengan baterai. Pada saat ini siklus listrik akan menjadi tertutup dan aliran listrik akan mengalir ke kumparan primer.
 Kumparan ini sebagaimana bisa dilihat di dalam dinamo dililitkan di sebatang magnet. Dan dengan rekayasa gerak, arus DC yang dihasilkan berubah menjadi arus AC. Kemudian sesuai perbandingan jumlah lilitan di kumparan primer dengan sekunder, dihasilkan listrik bertegangan tinggi.
-Tegangan yang tinggi dari kumparan sekunder kemudian dialirkan ke distributor pengapian (atau lebih dikenal dengan nama ignition distributor ), lalu ke busi yang mampu menghasilkan percikan api.
+Tegangan yang tinggi dari kumparan sekunder kemudian dialirkan ke distributor pengapian (atau lebih dikenal dengan nama ignition distributor), lalu ke busi yang mampu menghasilkan percikan api.
 ## Pengapian tanpa distributor
 Koil pengapian pada mesin mobil juga dikenal dengan sebutan bobin atau bobbin. Mesin mobil dengan pengapian tanpa distributor artinya untuk mendistribusikan listrik tegangan tinggi ke masing-masing busi tidak lagi menggunakan distributor, tetapi pengapian secara langsung yang biasa di sebut DIS (Direct Ignition System).
 Direct ignition Coil digunakan pada kendaraan model terbaru yang menggunakan sistem injeksi.

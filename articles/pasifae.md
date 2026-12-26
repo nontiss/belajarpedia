@@ -2,7 +2,7 @@
 title: Pasifae
 category: Tokoh dalam mitologi Yunani
 summary: Dalam mitologi Yunani, Pasifaë (Yunani: Πασιφάη, "menyebarkan cahaya") adalah anak dari Helios, dewa matahari dan Perse (yang tertua di antara para Okeanid). Pasifae adalah saudara Aietes dan Kirke.
-tags: tokoh dalam mitologi yunani, pasifae
+tags: pasifae
 ---
 
 Dalam mitologi Yunani, Pasifaë (Yunani: Πασιφάη, "menyebarkan cahaya") adalah anak dari Helios, dewa matahari dan Perse (yang tertua di antara para Okeanid). Pasifae adalah saudara Aietes dan Kirke. Menurut Diodoros Sikolos, ibu Pasifae adalah seorang nimfa dari Kreta. Pasifae berasal dari timur yaitu Kolkhis, tempat istana Matahari; dia dinikahkan dengan raja Minos dari Kreta. Dengan Minos, dia menjadi ibu dari Ariadne, Androgios, Glaukos, Deukalion, Faidra, dan Katreus. Pasifae juga merupakan ibu Minotaur. Minos mengingkari janji yang telah dia buat pada Poseidon sehingga Poseidon marah dan membuat Pasifae jatuh cinta pada seekor banteng putih sehingga lahirlah Minotaur.
@@ -54,7 +54,7 @@ Ars amatoria menunjukkan kecemburuan Pasifae terhadap sapi. Ia berdandan di depa
 Di daratan Yunani, Pasifae disembah sebagai dewi ramalan di Thalamae, salah satu koine asli Sparta. Ahli geografi Pausanias menggambarkan kuil itu kecil, terletak di dekat sungai yang jernih, dan diapit oleh patung perunggu Helios dan Pasifae. Catatannya juga menyamakan Pasifae dengan Ino dan dewi bulan Selene.
 Cicero menulis dalam De Divinatione 1.96 bahwa ephor Spartan akan tidur di kuil Pasifae, mencari mimpi kenabian untuk membantu mereka dalam pemerintahan. Menurut Plutarch, masyarakat Sparta dua kali mengalami pergolakan besar yang dipicu oleh mimpi ephor di kuil selama era Helenistik. Dalam satu kasus, seorang ephor bermimpi bahwa beberapa kursi rekan-rekannya dipindahkan dari agora, dan sebuah suara berseru "ini lebih baik untuk Sparta". Terinspirasi oleh ini, Raja Kleomenes bertindak untuk mengkonsolidasikan kekuasaan kerajaan. Sekali lagi pada masa pemerintahan Raja Agis, beberapa efor membawa rakyat memberontak dengan orakel dari kuil Pasifae yang menjanjikan pengampunan hutang dan redistribusi tanah.
 ## Dewa surgawi
-Dalam Description of Greece , Pausanias menyamakan Pasifae dengan Selene, menyiratkan bahwa sosok itu disembah sebagai dewa bulan. Namun, studi lebih lanjut tentang agama Minoa menunjukkan bahwa matahari adalah sosok perempuan, yang menunjukkan bahwa Pasifae pada awalnya adalah dewi matahari, sebuah interpretasi yang konsisten dengan penggambarannya sebagai putri Helios. Banteng Poseidon pada gilirannya mungkin merupakan sisa dari banteng lunar yang lazim dalam agama Mesopotamia Kuno.
+Dalam Description of Greece, Pausanias menyamakan Pasifae dengan Selene, menyiratkan bahwa sosok itu disembah sebagai dewa bulan. Namun, studi lebih lanjut tentang agama Minoa menunjukkan bahwa matahari adalah sosok perempuan, yang menunjukkan bahwa Pasifae pada awalnya adalah dewi matahari, sebuah interpretasi yang konsisten dengan penggambarannya sebagai putri Helios. Banteng Poseidon pada gilirannya mungkin merupakan sisa dari banteng lunar yang lazim dalam agama Mesopotamia Kuno.
 Saat ini, Pasifae dan putranya Minotaur dikaitkan dengan tanda astrologi Taurus.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pasifae

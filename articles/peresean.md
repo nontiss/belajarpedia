@@ -2,10 +2,10 @@
 title: Peresean
 category: Olahraga tradisional Indonesia
 summary: Peresean atau perisean adalah pertarungan antara dua lelaki yang bersenjatakan tongkat rotan (penjalin) dan berperisai kulit kerbau yang tebal dan keras (perisai disebut ende).
-tags: olahraga tradisional indonesia, pulau lombok, budaya sasak, peresean
+tags: pulau lombok, budaya sasak, peresean
 ---
 
-Peresean atau perisean adalah pertarungan antara dua lelaki yang bersenjatakan tongkat rotan (penjalin) dan berperisai kulit kerbau yang tebal dan keras (perisai disebut ende). Tradisi ini dilakukan oleh masyarakat suku Sasak, Lombok, Nusa Tenggara Barat, Indonesia. Petarung dalam Peresean biasanya disebut pepadu dan wasit disebut pakembar .
+Peresean atau perisean adalah pertarungan antara dua lelaki yang bersenjatakan tongkat rotan (penjalin) dan berperisai kulit kerbau yang tebal dan keras (perisai disebut ende). Tradisi ini dilakukan oleh masyarakat suku Sasak, Lombok, Nusa Tenggara Barat, Indonesia. Petarung dalam Peresean biasanya disebut pepadu dan wasit disebut pakembar.
 ## Sejarah
 Permainan ini diklaim sudah dimainkan sejak abad ke-13 meskipun tidak ada sumber catatan yang benar benar menulisnya, Sumber lain mengatakan bahwa seni ini berawal dari kesenian Bali, Gebug Ende, saat ekspedisi Karangasem ke Lombok pada 1692 Masehi, saat itu Sang Raja Karangasem yang pasukannya berjumlah lebih sedikit daripada pasukan Sasak memohon kepada Sang Hyang Widhi/Tuhan yang Maha Esa agar diberikan pertolongan, saat hari peperangan turunlah hujan lebat yang menguntungkan pasukan Bali dan akhirnya mengalahkan pasukan Sasak, kemudian masyarakat Karangasem melakukan ritual ini untuk mendatangkan hujan pada musim kemarau.
 ## Proses permainan

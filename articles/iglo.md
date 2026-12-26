@@ -1,13 +1,13 @@
 ---
 title: Iglo
 category: Bangunan dan struktur
-summary: Iglo atau igloo (bahasa Inuktitut: iglu / ᐃᒡᓗ, "rumah", bentuk jamak: iglooit atau igluit ) adalah rumah atau tempat tinggal sementara, berbentuk kubah dan dibangun dari balok-balok salju.
-tags: bangunan dan struktur
+summary: Iglo atau igloo (bahasa Inuktitut: iglu / ᐃᒡᓗ, "rumah", bentuk jamak: iglooit atau igluit) adalah rumah atau tempat tinggal sementara, berbentuk kubah dan dibangun dari balok-balok salju.
+tags:
 ---
 
-Iglo atau igloo (bahasa Inuktitut: iglu / ᐃᒡᓗ, "rumah", bentuk jamak: iglooit atau igluit ) adalah rumah atau tempat tinggal sementara, berbentuk kubah dan dibangun dari balok-balok salju. Walaupun iglo identik dengan tempat tinggal orang Inuit, iglo banyak dibangun orang Kanada yang tinggal di Arktik Tengah dan wilayah Thule di Greenland. Salju juga digunakan sebagian orang Inuit untuk melapisi rumah yang dibangun dari tulang ikan paus dan kulit hewan. Salju cocok digunakan sebagai insulator (bahan penyekat) dari cuaca dingin. Suhu ruangan di dalam iglo jauh lebih hangat, dan memungkinkan manusia untuk hidup walaupun suhu di luar bisa mencapai -46 °C. Bahkan dinding-dinding iglo yang sepenuhnya dibuat dari salju, lebih sanggup bertahan menghadapi artileri modern daripada barikade tembok. Karena dinding iglo dapat menyerap ledakan artileri, hampir tidak terlihat dari angkasa, dan tak dapat ditemukan oleh sensor infra merah yang membimbing peluru kendali.
+Iglo atau igloo (bahasa Inuktitut: iglu / ᐃᒡᓗ, "rumah", bentuk jamak: iglooit atau igluit) adalah rumah atau tempat tinggal sementara, berbentuk kubah dan dibangun dari balok-balok salju. Walaupun iglo identik dengan tempat tinggal orang Inuit, iglo banyak dibangun orang Kanada yang tinggal di Arktik Tengah dan wilayah Thule di Greenland. Salju juga digunakan sebagian orang Inuit untuk melapisi rumah yang dibangun dari tulang ikan paus dan kulit hewan. Salju cocok digunakan sebagai insulator (bahan penyekat) dari cuaca dingin. Suhu ruangan di dalam iglo jauh lebih hangat, dan memungkinkan manusia untuk hidup walaupun suhu di luar bisa mencapai -46 °C. Bahkan dinding-dinding iglo yang sepenuhnya dibuat dari salju, lebih sanggup bertahan menghadapi artileri modern daripada barikade tembok. Karena dinding iglo dapat menyerap ledakan artileri, hampir tidak terlihat dari angkasa, dan tak dapat ditemukan oleh sensor infra merah yang membimbing peluru kendali.
 ## Asal usul kata
-Dalam bahasa Inuktitut, igloo atau iglu adalah nama umum. Sejak abad ke-20, istilah igluvigaq (bentuk jamak: igluvigait ) sering digunakan untuk rumah yang dibangun dari salju, agar berbeda dengan istilah untuk rumah biasa.
+Dalam bahasa Inuktitut, igloo atau iglu adalah nama umum. Sejak abad ke-20, istilah igluvigaq (bentuk jamak: igluvigait) sering digunakan untuk rumah yang dibangun dari salju, agar berbeda dengan istilah untuk rumah biasa.
 ## Jenis iglo
 Iglo terdiri dari 3 jenis yang dibedakan menurut besar ruangan dan kegunaan:
 - iglo tipe kecil untuk tempat berlindung sementara (semalam atau dua malam) yang sering dibangun pemburu sewaktu berburu di padang atau lautan es.

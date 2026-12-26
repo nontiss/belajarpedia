@@ -2,7 +2,7 @@
 title: Bahan bakar gas
 category: Bahan bakar
 summary: Bahan bakar gas adalah semua jenis bahan bakar yang berbentuk gas, biasanya bahan bakar gas ini termasuk golongan bahan bakar fosil.
-tags: bahan bakar, bahan, bakar
+tags: bahan, bakar
 ---
 
 Bahan bakar gas adalah semua jenis bahan bakar yang berbentuk gas, biasanya bahan bakar gas ini termasuk golongan bahan bakar fosil.

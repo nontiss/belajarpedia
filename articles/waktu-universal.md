@@ -1,11 +1,11 @@
 ---
 title: Waktu Universal
 category: Skala waktu
-summary: Waktu Universal (bahasa Inggris: Universal Time , disingkat UT) adalah satu ukuran waktu yang didasari oleh rotasi bumi.
-tags: skala waktu, waktu, universal
+summary: Waktu Universal (bahasa Inggris: Universal Time, disingkat UT) adalah satu ukuran waktu yang didasari oleh rotasi bumi.
+tags: waktu, universal
 ---
 
-Waktu Universal (bahasa Inggris: Universal Time , disingkat UT) adalah satu ukuran waktu yang didasari oleh rotasi bumi. Satuan ini adalah kelanjutan modern dari Waktu Greenwich (GMT) yaitu rata-rata Waktu Matahari pada meridian Greenwich di Inggris yang secara lazim dianggap sebagai bujur geografis 0 derajat.
+Waktu Universal (bahasa Inggris: Universal Time, disingkat UT) adalah satu ukuran waktu yang didasari oleh rotasi bumi. Satuan ini adalah kelanjutan modern dari Waktu Greenwich (GMT) yaitu rata-rata Waktu Matahari pada meridian Greenwich di Inggris yang secara lazim dianggap sebagai bujur geografis 0 derajat.
 GMT sering secara keliru dianggap sebagai kesamaan dari UTC. Sebenarnya, GMT yang dulu telah dibagi dua, menjadi UTC dan UTT.
 ## Waktu universal dan standar waktu
 Sebelum diperkenalkannya standar waktu, setiap kota menyetel waktunya sesuai dengan posisi matahari di tempat masing-masing. Sistem ini bekerja dengan baik sampai diperkenalkannya kereta api, yang memungkinkan untuk bepergian dengan cepat tetapi memerlukan seseorang untuk terus-menerus mencocokan jamnya dengan waktu lokal yang berbeda-beda dari satu kota ke kota lain. Standard waktu, di mana semua jam di dalam satu daerah menggunakan waktu yang sama, dibuat untuk memecahkan masalah perbedaan waktu seperti dalam perjalanan kereta api di atas.

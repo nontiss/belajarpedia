@@ -2,18 +2,18 @@
 title: Peserta didik
 category: Pendidikan
 summary: Peserta didik adalah anggota masyarakat yang berusaha mengembangkan potensi diri melalui proses pembelajaran pada jalur pendidikan baik pendidikan informal, pendidikan formal maupun pendidikan nonformal, pada jenjang pendidikan n jenis pend
-tags: pendidikan, peserta, didik
+tags: peserta, didik
 ---
 
 Peserta didik adalah anggota masyarakat yang berusaha mengembangkan potensi diri melalui proses pembelajaran pada jalur pendidikan baik pendidikan informal, pendidikan formal maupun pendidikan nonformal, pada jenjang pendidikan n jenis pendidikan tertentu.
 ## Istilah lain
-- Murid , yaitu istilah untuk menyebut peserta didik di jenjang pendidikan dini dan dasar, yaitu taman kanak-kanak dan sekolah dasar.
+- Murid, yaitu istilah untuk menyebut peserta didik di jenjang pendidikan dini dan dasar, yaitu taman kanak-kanak dan sekolah dasar.
 - Pelajar adalah istilah lain yang digunakan bagi peserta didik yang mengikuti pendidikan formal tingkat dasar maupun pendidikan formal tingkat menengah.
 - Siswa atau siswi adalah istilah bagi peserta didik pada jenjang pendidikan dasar dan menengah. Siswa adalah komponen masukan dalam sistem pendidikan, yang selanjutnya diproses dalam proses pendidikan, sehingga menjadi manusia yang berkualitas sesuai dengan tujuan pendidikan nasional. Sebagai suatu komponen pendidikan, siswa dapat ditinjau dari berbagai pendekatan, antara lain: pendekatan sosial, pendekatan psikologis, dan pendekatan edukatif/pedagogis.
 - Santri atau Santriwati adalah istilah bagi peserta didik suatu pesantren atau sekolah-sekolah salafiyah yang sangat mempunyai potensi.
-- Mahasiswa atau mahasiswi , yaitu istilah untuk menyebut peserta didik di jenjang pendidikan perguruan tinggi atau sekolah tinggi.
-- Taruna , Banyak digunakan Sekolah Militer atau yang menganut sistem militer, menurut KBBI berarti “pelajar (siswa) sekolah calon perwira”, beberapa Perguruan Tinggi Kedinasan juga menggunakan kata Taruna untuk menyebut Peserta Didik, diantaranya STPN Yogyakarta, STIP Jakarta.
-- Warga belajar , yaitu istilah bagi peserta didik yang mengikuti jalur pendidikan nonformal, misalnya warga belajar pendidikan keaksaraan fungsional.
+- Mahasiswa atau mahasiswi, yaitu istilah untuk menyebut peserta didik di jenjang pendidikan perguruan tinggi atau sekolah tinggi.
+- Taruna, Banyak digunakan Sekolah Militer atau yang menganut sistem militer, menurut KBBI berarti “pelajar (siswa) sekolah calon perwira”, beberapa Perguruan Tinggi Kedinasan juga menggunakan kata Taruna untuk menyebut Peserta Didik, diantaranya STPN Yogyakarta, STIP Jakarta.
+- Warga belajar, yaitu istilah bagi peserta didik yang mengikuti jalur pendidikan nonformal, misalnya warga belajar pendidikan keaksaraan fungsional.
 ## Kewajiban dan hak
 Kewajiban peserta didik di instansi pendidikan adalah segala sesuatu yang wajib dilakukan mereka ketika berada di dalamnya, sedangkan hak peserta didik adalah segala sesuatu yang pantas dan mutlak untuk mereka dapatkan ketika sedang berada di dalam instansi pendidikan. Kewajiban dan hak tersebut kemudian tidak dapat dipisahkan satu sama lain.
 ## Kewajiban

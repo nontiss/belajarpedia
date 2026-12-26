@@ -2,7 +2,7 @@
 title: Perguruan Tinggi Keagamaan Islam Negeri
 category: Daftar perguruan tinggi di Indonesia
 summary: Perguruan Tinggi Keagamaan Islam Negeri (PTKIN) adalah perguruan tinggi di Indonesia dan merupakan bagian dari Perguruan Tinggi Keagamaan Negeri yang pengelolaannya berada di bawah Kementerian Agama.
-tags: daftar perguruan tinggi di indonesia, perguruan tinggi islam di indonesia, perguruan, tinggi, keagamaan
+tags: perguruan tinggi islam di indonesia, perguruan, tinggi, keagamaan
 ---
 
 Perguruan Tinggi Keagamaan Islam Negeri (PTKIN) adalah perguruan tinggi di Indonesia dan merupakan bagian dari Perguruan Tinggi Keagamaan Negeri yang pengelolaannya berada di bawah Kementerian Agama. Secara teknis akademik, pembinaan perguruan tinggi keagamaan Islam negeri dilakukan oleh Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek), sedangkan secara fungsional dilakukan oleh Kementerian Agama. Saat ini Perguruan Tinggi Keagamaan Islam Negeri terdiri atas 3 jenis:

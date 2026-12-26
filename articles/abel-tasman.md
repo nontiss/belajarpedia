@@ -1,16 +1,16 @@
 ---
 title: Abel Tasman
 category: 17th-century Dutch explorers
-summary: Abel Janszoon Tasman ( ; 1603 10 October 1659) was a Dutch seafarer and explorer, best known for his voyages of 1642 and 1644 in the service of the Dutch East India Company (VOC).
-tags: 17th-century dutch explorers, 1603 births, 1659 deaths, tasman
+summary: Abel Janszoon Tasman (1603 10 October 1659) was a Dutch seafarer and explorer, best known for his voyages of 1642 and 1644 in the service of the Dutch East India Company (VOC).
+tags: 1603 births, 1659 deaths, tasman
 ---
 
-Abel Janszoon Tasman ( ; 1603 10 October 1659) was a Dutch seafarer and explorer, best known for his voyages of 1642 and 1644 in the service of the Dutch East India Company (VOC). He was the first European to reach New Zealand, which he named Staten Landt . He also discovered and was the eponym of Tasmania.
+Abel Janszoon Tasman (1603 10 October 1659) was a Dutch seafarer and explorer, best known for his voyages of 1642 and 1644 in the service of the Dutch East India Company (VOC). He was the first European to reach New Zealand, which he named Staten Landt. He also discovered and was the eponym of Tasmania.
 Likely born in 1602 or 1603 A proclamation of his second marriage, given in December 1631 at Amsterdam, describes him as a widower and sailor.
 In 1633, Tasman sailed from Texel in the Netherlands to Batavia (now Jakarta), using the southern Brouwer Route. While based in Batavia, he later joined a voyage to Seram Island, in what is now Indonesia's Maluku Province. The expedition was sent after local traders sold spices to European merchants other than the Dutch. Tasman docked to find wood for repairs and was separated from the other ships; a fight broke out with local villagers and at least two of Tasman's men were killed.
 In 1634, freshly appointed as skipper, he went on a two-year voyage to the Maluku Islands under the command of Frans Valck.
 By August 1637, Tasman had returned to Amsterdam, and in 1638 he signed on for another ten years and took his wife with him to Batavia via a six-month journey.
-One of the objectives was to obtain knowledge of "all the totally unknown" Provinces of Beach. This was a purported yet phantom island said to have plentiful gold, which had appeared on European maps since the 15th century, as a result of an error in some editions of Marco Polo's works. The expedition was to use two small ships, Heemskerck and Zeehaen .
+One of the objectives was to obtain knowledge of "all the totally unknown" Provinces of Beach. This was a purported yet phantom island said to have plentiful gold, which had appeared on European maps since the 15th century, as a result of an error in some editions of Marco Polo's works. The expedition was to use two small ships, Heemskerck and Zeehaen.
 ## Mauritius
 Tasman sailed from Batavia on 14 August 1642 and reached Mauritius 22 days later, on 5 September 1642, according to the captain's journal. He named his discovery Van Diemen's Land, after Antonio van Diemen, Governor-General of the Dutch East Indies.
 He tried to work his two ships into Adventure Bay on the east coast of South Bruny Island, but he was blown out to sea by a storm. This area he named Storm Bay. Two days later, on 1 December, Tasman anchored to the north of Cape Frederick Hendrick just north of the Forestier Peninsula. On 2 December, two ship's boats under the command of the Pilot, Major Visscher, rowed through the Marion Narrows into Blackman Bay, and then west to the outflow of Boomer Creek where they gathered some edible "greens". Tasman named the bay, Frederick Hendrik Bay, which included the present North Bay, Marion Bay and what is now Blackman Bay. (Tasman's original naming, Frederick Henrick Bay, was mistakenly transferred to its present location by Marion Dufresne in 1772). Tasman formally claimed the land on 3 December 1642.

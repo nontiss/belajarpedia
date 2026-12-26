@@ -2,7 +2,7 @@
 title: Tapan
 category: Kabupaten Pesisir Selatan
 summary: Tapan (bahasa Minangkabau, Bahasa Tapan = N'ghing) adalah sebuah kawasan di bagian selatan Kabupaten Pesisir Selatan Provinsi Sumatera Barat, Indonesia. Luasnya 677,50 km2 dengan jumlah penduduk 25.350 jiwa.
-tags: kabupaten pesisir selatan, tapan
+tags: tapan
 ---
 
 Tapan (bahasa Minangkabau, Bahasa Tapan = N'ghing) adalah sebuah kawasan di bagian selatan Kabupaten Pesisir Selatan Provinsi Sumatera Barat, Indonesia. Luasnya 677,50 km2 dengan jumlah penduduk 25.350 jiwa.

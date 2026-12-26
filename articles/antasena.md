@@ -1,11 +1,11 @@
 ---
 title: Antasena
 category: Tokoh wayang
-summary: Anantasena , atau sering disingkat Antasena adalah nama salah satu tokoh pewayangan Jawa.
-tags: tokoh wayang, antasena
+summary: Anantasena, atau sering disingkat Antasena adalah nama salah satu tokoh pewayangan Jawa.
+tags: antasena
 ---
 
-Anantasena , atau sering disingkat Antasena adalah nama salah satu tokoh pewayangan Jawa. Tokoh ini merupakan ciptaan para pujangga Jawa yang disisipkan ke dalam kisah Mahabharata , suatu wiracarita kuno karya Krishna Dwaipayana Byasa dari India, yang sering diadaptasi menjadi cerita pewayangan. Nama Anantasena maupun Antasena tidak ditemukan dalam naskah asli Mahabharata berbahasa Sanskerta (diterjemahkan oleh Kisari Mohan Ganguli).
+Anantasena, atau sering disingkat Antasena adalah nama salah satu tokoh pewayangan Jawa. Tokoh ini merupakan ciptaan para pujangga Jawa yang disisipkan ke dalam kisah Mahabharata, suatu wiracarita kuno karya Krishna Dwaipayana Byasa dari India, yang sering diadaptasi menjadi cerita pewayangan. Nama Anantasena maupun Antasena tidak ditemukan dalam naskah asli Mahabharata berbahasa Sanskerta (diterjemahkan oleh Kisari Mohan Ganguli).
 Dalam pewayangan, tokoh ini dikenal sebagai putra bungsu Bimasena, serta saudara lain ibu dari Antareja dan Gatotkaca. Dalam pewayangan klasik versi Surakarta, Antasena merupakan nama lain dari Antareja, yaitu putra sulung Bimasena. Sementara menurut versi Yogyakarta, Antasena dan Antareja adalah dua orang tokoh yang berbeda. Akan tetapi dalam pewayangan zaman sekarang, para dalang Surakarta sudah biasa memisahkan tokoh Antasena dengan Antareja, sebagaimana yang dilakukan oleh para dalang Yogyakarta.
 ## Asal-Usul
 Antasena adalah putra bungsu Bimasena atau Werkudara, yaitu Pandawa nomor dua. Ia lahir dari seorang ibu bernama Dewi Urangayu / Batari Urangayu putri Sang Hyang Batara Baruna. Bima menikah dengan Urangayu dalam cerita Kali Serayu Binangun, yaitu saat Pandawa dan Kurawa berlomba untuk membuat sungai tembus ke samudra. Bima meninggalkan Urangayu dalam keadaan mengandung ketika ia harus kembali ke negeri Amarta.

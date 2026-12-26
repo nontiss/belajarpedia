@@ -1,11 +1,11 @@
 ---
 title: Persiter Ternate
 category: Klub sepak bola Indonesia
-summary: Persiter (singkatan dari Persatuan Sepak Bola Indonesia Ternate ) adalah klub sepak bola Indonesia yang berasal dari Ternate, Maluku Utara. Tim ini berkompetisi di Liga 4 Zona Maluku Utara.
-tags: klub sepak bola indonesia, klub sepak bola di maluku utara, persiter, ternate
+summary: Persiter (singkatan dari Persatuan Sepak Bola Indonesia Ternate) adalah klub sepak bola Indonesia yang berasal dari Ternate, Maluku Utara. Tim ini berkompetisi di Liga 4 Zona Maluku Utara.
+tags: klub sepak bola di maluku utara, persiter, ternate
 ---
 
-Persiter (singkatan dari Persatuan Sepak Bola Indonesia Ternate ) adalah klub sepak bola Indonesia yang berasal dari Ternate, Maluku Utara. Tim ini berkompetisi di Liga 4 Zona Maluku Utara.
+Persiter (singkatan dari Persatuan Sepak Bola Indonesia Ternate) adalah klub sepak bola Indonesia yang berasal dari Ternate, Maluku Utara. Tim ini berkompetisi di Liga 4 Zona Maluku Utara.
 ## Sejarah
 Klub ini didirikan pada tahun 1958 dan secara resmi menjadi anggota PSSI pada tahun 1961. Saat ini, Persiter diketuai oleh Drs. Hi. Syamsir Andili bersama Sekretaris Umum M. Asgar Saleh yang akrab disapa Gaco yang juga merupakan Wali kota Ternate.
 ## Pemain

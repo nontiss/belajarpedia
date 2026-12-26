@@ -2,7 +2,7 @@
 title: Strange Fruit
 category: Lagu tahun 1939
 summary: "Strange Fruit" adalah sebuah lagu yang paling terkenal dibawakan oleh Billie Holiday yang mengutuk rasialisme di Amerika, khususnya dalam praktik lynching (memukuli orang hingga mati) dan pembakaran terhadap orang-orang Afrika Amerika yang
-tags: lagu tahun 1939, rasisme, united states national recording registry, strange, fruit
+tags: rasisme, united states national recording registry, strange, fruit
 ---
 
 "Strange Fruit" adalah sebuah lagu yang paling terkenal dibawakan oleh Billie Holiday yang mengutuk rasialisme di Amerika, khususnya dalam praktik lynching (memukuli orang hingga mati) dan pembakaran terhadap orang-orang Afrika Amerika yang banyak terjadi di Selatan pada saat lagu ini dikarang.
@@ -40,10 +40,10 @@ Membusuk di terik matahari, dan gugur dari pohon itu
 Inilah panen yang aneh dan pahit.
 (disajikan dalam "fair use" dan pedoman hak cipta untuk puisi)
 ## Makna
-"Buah aneh" yang dimaksudkan dalam lagu ini adalah tubuh orang-orang Afrika-Amerika yang digantung pada waktu lynching . Mereka mengkontraskan pemandangan padang rumput Selatan dengan kebusukan kekerasan rasialis. Liriknya begitu mendirikan bulu roma sehingga Holiday belakangan berkata "Pertama kali aku menyanyikannya, aku pikir ada kesalahan. Ketika selesai tak seorang pun bertepuk tangan. Kemudian seseorang mulai bertepuk tangan dengan galau. Kemudian tiba-tiba semua orang bertepuk tangan."
+"Buah aneh" yang dimaksudkan dalam lagu ini adalah tubuh orang-orang Afrika-Amerika yang digantung pada waktu lynching. Mereka mengkontraskan pemandangan padang rumput Selatan dengan kebusukan kekerasan rasialis. Liriknya begitu mendirikan bulu roma sehingga Holiday belakangan berkata "Pertama kali aku menyanyikannya, aku pikir ada kesalahan. Ketika selesai tak seorang pun bertepuk tangan. Kemudian seseorang mulai bertepuk tangan dengan galau. Kemudian tiba-tiba semua orang bertepuk tangan."
 ## Dampak
 Si pemilik klab malam itu segera menyadari dampak lagu tersebut atas para penontonnya dan mendesak agar Holiday selalu mengakhiri pertunjukkan dengan lagu tersebut. Tepat ketika lagu itu akan dibawakan, para pelayan di klab itu akan berhenti melayani, lampu-lampu dimatikan, dan sebuah cahaya akan menyoroti Holiday di panggung. Pada saat intro dimainkan, Holiday akan berdiri dengan kedua matanya terpejam, seolah-olah ia sedang berdoa.
-Lagu ini akhirnya menjadi semacam lagu tema gerakan anti lynching . Gambaran gelap dari liriknya menimbulkan kesan mendalam dan dapat dikatakan telah menanamkan benih pertama dari apa yang belakangan menjadi gerakan hak-hak sipil. "Strange Fruit" jelas jauh mendahului zamannya, karena gerakan hak-hak sipil baru muncul 25 tahun setelah munculnya lagu ini.
+Lagu ini akhirnya menjadi semacam lagu tema gerakan anti lynching. Gambaran gelap dari liriknya menimbulkan kesan mendalam dan dapat dikatakan telah menanamkan benih pertama dari apa yang belakangan menjadi gerakan hak-hak sipil. "Strange Fruit" jelas jauh mendahului zamannya, karena gerakan hak-hak sipil baru muncul 25 tahun setelah munculnya lagu ini.
 Lagu ini segera menjadi sukses dan paling diidentikkan dengan Holiday, meskipun banyak penyanyi lain yang juga pernah membawakannya seperti Josh White, UB40, Tori Amos, Pete Seeger, Siouxsie and the Banshees, Cassandra Wilson, Nina Simone, Jeff Buckley, Cocteau Twins, Sounds of Blackness, dan The Twilight Singers serta dibuat kembali oleh Tricky.
 Pada 2002, lagu ini menjadi salah satu dari 50 rekaman yang terpilih oleh Library of Congress untuk dimasukkan ke dalam Daftar Rekaman Nasional (National Recording Registry).
 ## Inspirasi
@@ -65,7 +65,7 @@ Sebelum pohon itu menghasilkan buahnya!
 - Clarke, Donald: Billie Holiday. Wishing on the Moon. München, Piper 1995. ISBN 3-492-03756-9
 - Davis, Angela: Blues Legacies and Black Feminism. Diverse Ausgaben, z. B. Vintage Books 1999 ISBN 0-679-77126-3
 - Margolick, David and Hilton Als: Strange Fruit. Billie Holiday, Café Society and an Early Cry for Civil Rights. Running Press, 2000. ISBN 0-7624-0677-1
-- Margolick, David und Hilton Als: Strange Fruit. The Biography of a Song. , Ecco 2001. ISBN 0-06-095956-8
-- Holiday, Billie: Lady sings the blues , Autobiographie. Aufgezeichnet von William Dufty. Edition Nautilus, 1992. ISBN 3-89401-110-6
+- Margolick, David und Hilton Als: Strange Fruit. The Biography of a Song., Ecco 2001. ISBN 0-06-095956-8
+- Holiday, Billie: Lady sings the blues, Autobiographie. Aufgezeichnet von William Dufty. Edition Nautilus, 1992. ISBN 3-89401-110-6
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Strange_Fruit

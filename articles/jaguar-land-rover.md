@@ -1,11 +1,11 @@
 ---
 title: Jaguar Land Rover
 category: Jaguar Land Rover
-summary: Jaguar Land Rover Automotive PLC adalah induk dari Jaguar Land Rover Ltd , dan merupakan sebuah produsen mobil multinasional asal Britania Raya yang memproduksi kendaraan mewah dan SUV.
-tags: jaguar land rover, perusahaan yang didirikan tahun 2008, produsen mobil inggris, jaguar, rover
+summary: Jaguar Land Rover Automotive PLC adalah induk dari Jaguar Land Rover Ltd, dan merupakan sebuah produsen mobil multinasional asal Britania Raya yang memproduksi kendaraan mewah dan SUV.
+tags: perusahaan yang didirikan tahun 2008, produsen mobil inggris, jaguar, rover
 ---
 
-Jaguar Land Rover Automotive PLC adalah induk dari Jaguar Land Rover Ltd , dan merupakan sebuah produsen mobil multinasional asal Britania Raya yang memproduksi kendaraan mewah dan SUV. Jaguar Land Rover adalah anak usaha dari Tata Motors dan berkantor pusat di Whitley, Coventry, Britania Raya. Bisnis utama dari Jaguar Land Rover Ltd adalah merancang, mengembangkan, memproduksi, dan menjual kendaraan bermerek Jaguar dan Land Rover.
+Jaguar Land Rover Automotive PLC adalah induk dari Jaguar Land Rover Ltd, dan merupakan sebuah produsen mobil multinasional asal Britania Raya yang memproduksi kendaraan mewah dan SUV. Jaguar Land Rover adalah anak usaha dari Tata Motors dan berkantor pusat di Whitley, Coventry, Britania Raya. Bisnis utama dari Jaguar Land Rover Ltd adalah merancang, mengembangkan, memproduksi, dan menjual kendaraan bermerek Jaguar dan Land Rover.
 Dua merek tersebut memiliki sejarah yang cukup panjang sebelum bergabung. Jaguar memulai sejarahnya pada dekade 1930-an, sementara Land Rover memulai sejarahnya pada dekade 1940-an. Dua merek tersebut pertama kali bergabung pada tahun 1968 sebagai bagian dari konglomerat British Leyland, tetapi kemudian kembali berdiri sendiri-sendiri. Land Rover lalu menjadi anak usaha BMW, sementara Jaguar menjadi anak usaha Ford Motor Company. Pada tahun 2000, BMW memecah Rover Group, dan Land Rover pun dijual ke Ford Motor Company. Ford kemudian memasukkan Land Rover ke dalam Premier Automotive Group.
 Jaguar Land Rover telah menjadi anak usaha dari Tata Motors sejak didirikan sebagai sebuah perusahaan induk untuk mengakuisisi Jaguar Cars Ltd dan Land Rover Ltd dari Ford pada tahun 2008. Pada tanggal 1 Januari 2013, operasional Jaguar Cars Ltd dan Land Rover Ltd digabung menjadi Jaguar Land Rover Ltd. Perusahaan induknya, yakni Jaguar Land Rover Ltd, juga diubah namanya menjadi Jaguar Land Rover Automotive PLC.
 ## Sejarah

@@ -9,7 +9,7 @@ Bangkala Barat adalah sebuah kecamatan di Kabupaten Jeneponto. Wilayah Kecamatan
 ## Sejarah
 Pada abad ke-14 M, lembah-lembah di sekitar empat sungai utama di wilayah Kabupaten Jeneponto telah dimukimi oleh penduduk untuk pertanian. Bentangan sungai ini dimulai dari Sungai Topa di barat, lalu Sungai Allu, Sungai Tamanroya dan berakhir di Sungai Jeneponto di timur. Daerah-daerah ini merupakan dataran rendah yang dijadikan sebagai lahan basah untuk pertanian padi secara terus-menerus. Pada abad ke-15 M, Kerajaan Bangkala terbentuk dengan pemerintahan yang berpusat di sekitar Sungai Topa dan Sungai Allu.
 ## Pembagian wilayah
-Kecamatan Bangkala Barat adalah salah satu dari sebelas kecamatan di Kabupaten Jeneponto. Luas wilayah Kecamatan Bangkala Barat adalah 153 km 2 . Nama-nama desa dan kelurahan di Kecamatan Bangkala Barat adalah:
+Kecamatan Bangkala Barat adalah salah satu dari sebelas kecamatan di Kabupaten Jeneponto. Luas wilayah Kecamatan Bangkala Barat adalah 153 km 2. Nama-nama desa dan kelurahan di Kecamatan Bangkala Barat adalah:
 - Desa Tuju
 - Desa Pappalluang
 - Desa Pattiro

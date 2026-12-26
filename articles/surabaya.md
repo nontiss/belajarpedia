@@ -1,11 +1,11 @@
 ---
 title: Surabaya
 category: Panduan perjalanan
-summary: Surabaya (bahasa Jawa: ꦯꦸꦫꦧꦪ Suroboyo ) adalah ibu kota provinsi Jawa Timur sekaligus kota terbesar kedua di Indonesia setelah Jakarta.
+summary: Surabaya (bahasa Jawa: ꦯꦸꦫꦧꦪ Suroboyo) adalah ibu kota provinsi Jawa Timur sekaligus kota terbesar kedua di Indonesia setelah Jakarta.
 tags: surabaya
 ---
 
-Surabaya (bahasa Jawa: ꦯꦸꦫꦧꦪ Suroboyo ) adalah ibu kota provinsi Jawa Timur sekaligus kota terbesar kedua di Indonesia setelah Jakarta. Kota ini dikenal sebagai Kota Pahlawan karena perannya yang penting dalam sejarah perjuangan kemerdekaan Indonesia, terutama pada peristiwa 10 November 1945. Sebagai kota pelabuhan dan gerbang menuju Jawa Timur serta kawasan Indonesia Timur, Surabaya memiliki infrastruktur transportasi yang lengkap, mulai dari bandara internasional, jaringan kereta api, hingga pelabuhan laut. Kota ini juga sering menjadi titik transit bagi wisatawan yang akan melanjutkan perjalanan ke Malang, Gunung Bromo, Madura, atau Bali.
+Surabaya (bahasa Jawa: ꦯꦸꦫꦧꦪ Suroboyo) adalah ibu kota provinsi Jawa Timur sekaligus kota terbesar kedua di Indonesia setelah Jakarta. Kota ini dikenal sebagai Kota Pahlawan karena perannya yang penting dalam sejarah perjuangan kemerdekaan Indonesia, terutama pada peristiwa 10 November 1945. Sebagai kota pelabuhan dan gerbang menuju Jawa Timur serta kawasan Indonesia Timur, Surabaya memiliki infrastruktur transportasi yang lengkap, mulai dari bandara internasional, jaringan kereta api, hingga pelabuhan laut. Kota ini juga sering menjadi titik transit bagi wisatawan yang akan melanjutkan perjalanan ke Malang, Gunung Bromo, Madura, atau Bali.
 ## Pahami
 Surabaya adalah kota metropolitan dengan ritme kehidupan yang cepat. Sebagai pusat ekonomi dan pemerintahan Jawa Timur, kota ini lebih dikenal sebagai kota kerja dan transit dibandingkan destinasi wisata utama. Sebagai kota pelabuhan penting sejak masa kolonial, Surabaya berkembang pesat dan memainkan peran besar dalam sejarah Indonesia, terutama pada peristiwa 10 November 1945 yang melatarbelakangi julukannya sebagai Kota Pahlawan. Jejak sejarah tersebut masih dapat ditemukan melalui bangunan kolonial, monumen, dan kawasan kota lama.
 ## Iklim
@@ -14,7 +14,7 @@ Disini beriklim angat tropis, sehingga Anda perlu mengenakan pakaian kasual dan 
 Surabaya merupakan kota dengan masyarakat yang beragam, baik dari sisi etnis, budaya, maupun latar belakang sosial. Mayoritas penduduknya adalah suku Jawa dan Madura, dengan komunitas Tionghoa dan Arab yang telah lama menetap dan berperan penting dalam perkembangan perdagangan, budaya, serta kehidupan keagamaan kota. Keberagaman ini terlihat jelas pada kawasan permukiman, tempat ibadah, hingga ragam kuliner yang tersebar di berbagai penjuru Surabaya.
 ## Menuju ke sini
 ## Dengan pesawat
-Surabaya memiliki satu bandara internasional yaitu Bandara Internasional Juanda ( , ) yang terletak di Kecamatan Waru, Kabupaten Sidoarjo, 20km di sebelah selatan kota Surabaya. Bandara Juanda merupakan bandar udara kedua tersibuk di Indonesia setelah Soekarno-Hatta di Jakarta, jadi dapat dipastikan bandara ini memiliki rute penerbangan dari hampir seluruh kota di Indonesia. Bandara Juanda memiliki 2 terminal yaitu terminal 1 untuk penerbangan Internasional dan Garuda Indonesia serta terminal 2 yang ditujukan untuk penerbangan domestik.
+Surabaya memiliki satu bandara internasional yaitu Bandara Internasional Juanda yang terletak di Kecamatan Waru, Kabupaten Sidoarjo, 20km di sebelah selatan kota Surabaya. Bandara Juanda merupakan bandar udara kedua tersibuk di Indonesia setelah Soekarno-Hatta di Jakarta, jadi dapat dipastikan bandara ini memiliki rute penerbangan dari hampir seluruh kota di Indonesia. Bandara Juanda memiliki 2 terminal yaitu terminal 1 untuk penerbangan Internasional dan Garuda Indonesia serta terminal 2 yang ditujukan untuk penerbangan domestik.
 Untuk menuju Kota Surabaya, Bandara Juanda menyediakan layanan taksi Wings Juanda dengan harga yang dibagi-bagi berdasarkan wilayah. Namun, dapat diakui oleh sebagian orang bahwa harga taksi ini cukup mahal. Opsi lainnya adalah anda dapat menggunakan Bus Damri dengan tujuan Terminal Bungurasih dengan biaya Rp15.000.
 ## Dengan kereta api
 Surabaya memiliki 2 stasiun kereta api besar, yaitu Stasiun Pasar Turi dan Stasiun Gubeng.

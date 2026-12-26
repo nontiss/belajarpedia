@@ -30,8 +30,8 @@ Untuk pilihan yang lebih banyak dan rasa higienis, terdapat sejumlah restoran pi
 Kios minuman terdapat di mana-mana di sepanjang jalan setapak.
 ## Tidur
 Hanya ada pilihan akomodasi yang sangat mendasar di sekitar sini.
-Kamboja : Terdapat wisma kayu sederhana (pancuran dan toilet di luar) di kaki tangga, tempat tinggal penduduk setempat. Pancuran airnya berasal dari tong air hujan dan ember. Sangat sederhana, tetapi sangat bersih. Listrik hanya tersedia pukul 18:00-22:00.
-Thailand : tempat terdekat dengan berbagai akomodasi adalah kota Kantharalak, yang juga merupakan tempat terdekat dengan layanan bus langsung ke Bangkok, Si Saket, Ubon Ratchathani, dan lain-lain.
+Kamboja: Terdapat wisma kayu sederhana (pancuran dan toilet di luar) di kaki tangga, tempat tinggal penduduk setempat. Pancuran airnya berasal dari tong air hujan dan ember. Sangat sederhana, tetapi sangat bersih. Listrik hanya tersedia pukul 18:00-22:00.
+Thailand: tempat terdekat dengan berbagai akomodasi adalah kota Kantharalak, yang juga merupakan tempat terdekat dengan layanan bus langsung ke Bangkok, Si Saket, Ubon Ratchathani, dan lain-lain.
 ## Tetap aman
 Preah Vihear merupakan subjek sengketa wilayah yang telah berlangsung lama antara Thailand dan Kamboja, dan beberapa tentara dari kedua belah pihak meninggal dalam bentrokan pada tahun 2008, 2009, dan 2011. Pada November 2013, Mahkamah Internasional PBB memutuskan bahwa area candi dan sebagian besar wilayah yang disengketakan tersebut merupakan wilayah kedaulatan Kamboja. Para pejabat Thailand berjanji untuk mematuhi putusan tersebut.
 Ranjau darat masih menjadi ancaman nyata di area tersebut, meskipun kuil itu sendiri dan jalur aksesnya telah dibersihkan dengan cermat oleh HALO Trust. Tetaplah di jalur yang biasa dilalui, jangan memasuki vegetasi yang belum dibersihkan baru-baru ini, dan patuhi rambu peringatan berwarna merah, batu yang dicat, dan tali yang menandai batas area yang telah dijinakkan.

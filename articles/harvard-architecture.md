@@ -2,7 +2,7 @@
 title: Harvard architecture
 category: Computer architecture
 summary: The Harvard architecture is a computer architecture with separate storage and signal pathways for instructions and data.
-tags: computer architecture, classes of computers, harvard, architecture
+tags: classes of computers, harvard, architecture
 ---
 
 The Harvard architecture is a computer architecture with separate storage and signal pathways for instructions and data. It is often contrasted with the von Neumann architecture, where program instructions and data share the same memory and pathways. The Harvard architecture is often used in real-time processing or low-power applications.

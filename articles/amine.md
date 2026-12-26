@@ -1,11 +1,11 @@
 ---
 title: Amine
 category: Amines
-summary: In chemistry, amines ( , ) are organic compounds that contain carbon–nitrogen bonds. Amines are formed when one or more hydrogen atoms in ammonia are replaced by alkyl or aryl groups.
-tags: amines, functional groups, amine
+summary: In chemistry, amines are organic compounds that contain carbon–nitrogen bonds. Amines are formed when one or more hydrogen atoms in ammonia are replaced by alkyl or aryl groups.
+tags: functional groups, amine
 ---
 
-In chemistry, amines ( , ) are organic compounds that contain carbon–nitrogen bonds. Amines are formed when one or more hydrogen atoms in ammonia are replaced by alkyl or aryl groups. The nitrogen atom in an amine possesses a lone pair of electrons. Amines can also exist as heterocyclic compounds. Aniline is the simplest aromatic amine, consisting of a benzene ring bonded to an amino group.
+In chemistry, amines are organic compounds that contain carbon–nitrogen bonds. Amines are formed when one or more hydrogen atoms in ammonia are replaced by alkyl or aryl groups. The nitrogen atom in an amine possesses a lone pair of electrons. Amines can also exist as heterocyclic compounds. Aniline is the simplest aromatic amine, consisting of a benzene ring bonded to an amino group.
 The functional group present in primary amines is called the amino group.
 ## Classification of amines
 Amines can be classified according to the nature and number of substituents on nitrogen. Aliphatic amines contain only H and alkyl substituents. Aromatic amines have the nitrogen atom connected to an aromatic ring.
@@ -14,7 +14,7 @@ Amines, alkyl and aryl alike, are organized into three subcategories based on th
 - Secondary (2°) amines —Secondary amines have two organic substituents (alkyl, aryl or both) bound to the nitrogen together with one hydrogen. Important representatives include dimethylamine, while an example of an aromatic amine would be diphenylamine. but prefers the alkanamine form, e.g. butan-2-amine.
 ## Physical properties
 Hydrogen bonding significantly influences the properties of primary and secondary amines. For example, methyl and ethyl amines are gases under standard conditions, whereas the corresponding methyl and ethyl alcohols are liquids. Amines possess a characteristic ammonia smell, liquid amines have a distinctive "fishy" and foul smell.
-The nitrogen atom features a lone electron pair that can bind H + to form an ammonium ion R 3 NH + . The lone electron pair is represented in this article by two dots above or next to the N. The water solubility of simple amines is enhanced by hydrogen bonding involving these lone electron pairs. Typically salts of ammonium compounds exhibit the following order of solubility in water: primary ammonium ( ) > secondary ammonium ( ) > tertiary ammonium (R 3 NH + ). Small aliphatic amines display significant solubility in many solvents, whereas those with large substituents are lipophilic. Aromatic amines, such as aniline, have their lone pair electrons conjugated into the benzene ring, thus their tendency to engage in hydrogen bonding is diminished. Their boiling points are high and their solubility in water is low.
+The nitrogen atom features a lone electron pair that can bind H + to form an ammonium ion R 3 NH +. The lone electron pair is represented in this article by two dots above or next to the N. The water solubility of simple amines is enhanced by hydrogen bonding involving these lone electron pairs. Typically salts of ammonium compounds exhibit the following order of solubility in water: primary ammonium > secondary ammonium > tertiary ammonium (R 3 NH +). Small aliphatic amines display significant solubility in many solvents, whereas those with large substituents are lipophilic. Aromatic amines, such as aniline, have their lone pair electrons conjugated into the benzene ring, thus their tendency to engage in hydrogen bonding is diminished. Their boiling points are high and their solubility in water is low.
 ## Structure
 ## Alkyl amines
 Alkyl amines characteristically feature tetrahedral nitrogen centers. C-N-C and C-N-H angles are near 109°. C-N distances are slightly shorter than C-C distances. The energy barrier for the nitrogen inversion of the stereocenter is about 7 kcal/mol for a trialkylamine. The interconversion has been compared to the inversion of an open umbrella into a strong wind.
@@ -42,7 +42,7 @@ Disubstituted alkenes react with HCN in the presence of strong acids to give for
 ## Alkylation, acylation, and sulfonation, etc.
 Aside from their basicity, the dominant reactivity of amines is their nucleophilicity. Most primary amines are good ligands for metal ions to give coordination complexes. Amines are alkylated by alkyl halides. Acyl chlorides and acid anhydrides react with primary and secondary amines to form amides (the "Schotten–Baumann reaction").
 Similarly, with sulfonyl chlorides, one obtains sulfonamides. This transformation, known as the Hinsberg reaction, is a chemical test for the presence of amines.
-Because amines are basic, they neutralize acids to form the corresponding ammonium salts . When formed from carboxylic acids and primary and secondary amines, these salts thermally dehydrate to form the corresponding amides.
+Because amines are basic, they neutralize acids to form the corresponding ammonium salts. When formed from carboxylic acids and primary and secondary amines, these salts thermally dehydrate to form the corresponding amides.
 Amines undergo sulfamation upon treatment with sulfur trioxide or sources thereof:
 - R2NH + SO3 -> R2NSO3H
 ## Diazotization
@@ -58,9 +58,9 @@ Mercuric ions reversibly oxidize tertiary amines with an α hydrogen to iminium 
 ## Overview
 An overview of the reactions of amines is given below:
 ## Biological activity
-Amines are ubiquitous in biology. The breakdown of amino acids releases amines, famously in the case of decaying fish which smell of trimethylamine. Many neurotransmitters are amines, including epinephrine, norepinephrine, dopamine, serotonin, and histamine. Protonated amino groups (– ) are the most common positively charged moieties in proteins, specifically in the amino acid lysine. The anionic polymer DNA is typically bound to various amine-rich proteins. Additionally, the terminal charged primary ammonium on lysine forms salt bridges with carboxylate groups of other amino acids in polypeptides, which is one of the primary influences on the three-dimensional structures of proteins.
+Amines are ubiquitous in biology. The breakdown of amino acids releases amines, famously in the case of decaying fish which smell of trimethylamine. Many neurotransmitters are amines, including epinephrine, norepinephrine, dopamine, serotonin, and histamine. Protonated amino groups (–) are the most common positively charged moieties in proteins, specifically in the amino acid lysine. The anionic polymer DNA is typically bound to various amine-rich proteins. Additionally, the terminal charged primary ammonium on lysine forms salt bridges with carboxylate groups of other amino acids in polypeptides, which is one of the primary influences on the three-dimensional structures of proteins.
 ## Amine hormones
-Hormones derived from the modification of amino acids are referred to as amine hormones. Typically, the original structure of the amino acid is modified such that a –COOH, or carboxyl, group is removed, whereas the – , or amine, group remains. Amine hormones are synthesized from the amino acids tryptophan or tyrosine.
+Hormones derived from the modification of amino acids are referred to as amine hormones. Typically, the original structure of the amino acid is modified such that a –COOH, or carboxyl, group is removed, whereas the –, or amine, group remains. Amine hormones are synthesized from the amino acids tryptophan or tyrosine.
 ## Application of amines
 ## Dyes
 Primary aromatic amines are used as a starting material for the manufacture of azo dyes. It reacts with nitrous acid to form diazonium salt, which can undergo coupling reaction to form an azo compound. As azo-compounds are highly coloured, they are widely used in dyeing industries, such as:
@@ -80,7 +80,7 @@ Most drugs and drug candidates contain amine functional groups:
 - Substituted tryptamines and phenethylamines are key basic structures for a large variety of psychedelic drugs.
 - Opiate analgesics such as morphine, codeine, and heroin are tertiary amines.
 ## Gas treatment
-Aqueous monoethanolamine (MEA), diglycolamine (DGA), diethanolamine (DEA), diisopropanolamine (DIPA) and methyldiethanolamine (MDEA) are widely used industrially for removing carbon dioxide ( ) and hydrogen sulfide (H 2 S) from natural gas and refinery process streams. They may also be used to remove from combustion gases and flue gases and may have potential for abatement of greenhouse gases. Related processes are known as sweetening.
+Aqueous monoethanolamine (MEA), diglycolamine (DGA), diethanolamine (DEA), diisopropanolamine (DIPA) and methyldiethanolamine (MDEA) are widely used industrially for removing carbon dioxide and hydrogen sulfide (H 2 S) from natural gas and refinery process streams. They may also be used to remove from combustion gases and flue gases and may have potential for abatement of greenhouse gases. Related processes are known as sweetening.
 ## Epoxy resin curing agents
 Amines are often used as epoxy resin curing agents. These include dimethylethylamine, cyclohexylamine, and a variety of diamines such as 4,4-diaminodicyclohexylmethane. The reaction proceeds by the lone pair of electrons on the amine nitrogen attacking the outermost carbon on the oxirane ring of the epoxy resin. This relieves ring strain on the epoxide and is the driving force of the reaction. Molecules with tertiary amine functionality are often used to accelerate the epoxy-amine curing reaction and include substances such as 2,4,6-Tris(dimethylaminomethyl)phenol. It has been stated that this is the most widely used room temperature accelerator for two-component epoxy resin systems.
 ## Safety

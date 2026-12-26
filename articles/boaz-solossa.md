@@ -2,14 +2,14 @@
 title: Boaz Solossa
 category: Pemain sepak bola Indonesia
 summary: Boaz Theofilus Erwin Solossa (lahir 16 Maret 1986) adalah pemain sepak bola profesional Indonesia yang bermain sebagai penyerang untuk klub Liga 2 Persipura Jayapura.
-tags: pemain sepak bola indonesia, tokoh dari papua, tokoh dari papua barat daya, solossa
+tags: tokoh dari papua, tokoh dari papua barat daya, solossa
 ---
 
 Boaz Theofilus Erwin Solossa (lahir 16 Maret 1986) adalah pemain sepak bola profesional Indonesia yang bermain sebagai penyerang untuk klub Liga 2 Persipura Jayapura.
 ## Karier
 Boaz merupakan salah satu striker dan pemain terbaik sepanjang masa sepak bola Indonesia. Dia dikenal memiliki naluri mencetak gol yang tinggi, akurasi umpan yang baik, tendangan dengan kaki kiri, serta teknik dribbling di atas rata-rata.
 Dalam urusan mencetak gawang, Boaz juga satu-satunya pemain sepak bola nasional yang mampu bersaing dengan striker asing untuk menjadi top scorer ISL.
-Dia pernah dijuluki sebagai anak ajaib , ketika dibawa oleh Peter Withe dan menampilkan penampilan memukau di Ho Chi Minh, saat ia tampil bersama Tim Nasional Indonesia di ajang Piala Tiger 2004. Kini ia sedang berstatus tanpa klub setelah hengkang dari Persipura.
+Dia pernah dijuluki sebagai anak ajaib, ketika dibawa oleh Peter Withe dan menampilkan penampilan memukau di Ho Chi Minh, saat ia tampil bersama Tim Nasional Indonesia di ajang Piala Tiger 2004. Kini ia sedang berstatus tanpa klub setelah hengkang dari Persipura.
 Pada tahun 2011, Boaz mendapat tawaran untuk bermain di klub Belanda VVV-Venlo, tetapi karena keluarga dia memilih untuk tetap bermain di Persipura Jayapura.
 ## PS Putra Yohan
 Boaz membela PS Putra Yohan, sebuah Klub amatir yang berada di Papua dengan status pemain binaan, pada tahun 1999 sampai 2000.

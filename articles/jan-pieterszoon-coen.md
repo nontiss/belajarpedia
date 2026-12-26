@@ -1,11 +1,11 @@
 ---
 title: Jan Pieterszoon Coen
 category: Gubernur Jenderal Hindia Belanda
-summary: Jan Pieterszoon Coen ( ; ) adalah seorang perwira angkatan laut Belanda dari Perusahaan Hindia Timur Belanda (VOC) pada awal abad ke-17, yang menjabat dua kali masa jabatan sebagai Gubernur Jenderal Hindia Belanda.
-tags: gubernur jenderal hindia belanda, voc, tokoh dari hoorn, pieterszoon
+summary: Jan Pieterszoon Coen adalah seorang perwira angkatan laut Belanda dari Perusahaan Hindia Timur Belanda (VOC) pada awal abad ke-17, yang menjabat dua kali masa jabatan sebagai Gubernur Jenderal Hindia Belanda.
+tags: voc, tokoh dari hoorn, pieterszoon
 ---
 
-Jan Pieterszoon Coen ( ; ) adalah seorang perwira angkatan laut Belanda dari Perusahaan Hindia Timur Belanda (VOC) pada awal abad ke-17, yang menjabat dua kali masa jabatan sebagai Gubernur Jenderal Hindia Belanda.
+Jan Pieterszoon Coen adalah seorang perwira angkatan laut Belanda dari Perusahaan Hindia Timur Belanda (VOC) pada awal abad ke-17, yang menjabat dua kali masa jabatan sebagai Gubernur Jenderal Hindia Belanda.
 ## Kehidupan awal
 J. P. Coen lahir di Hoorn, Noord Holland, kemungkinan pada penghujung tahun 1586. Catatan gereja menunjukkan bahwa ia dibaptis pada tanggal 8 Januari 1587 dengan nama ayah Pieter Janszoon van Twisk tetapi tidak disebutkan tanggal lahirnya. Tidak diketahui pula bagaimana ia memperoleh nama keluarga "Coen". Di tahun 1607, ketika ia memulai tugasnya di VOC, ia terdaftar sebagai J. Pn. Coen. Pada usia 13 tahun, ia magang di Roma di kantor seorang pedagang bernama Joost de Visscher (Justus Pescatore dalam bahasa Italia). Di Roma, Coen memperoleh pendidikan dalam perdagangan, pembukuan, serta beberapa bahasa-bahasa Eropa.
 ## Karier
@@ -22,7 +22,7 @@ Jan Pieterszoon Coen meninggal di Batavia pada tanggal 21 September 1629. Terdap
 Jasad Coen awalnya dimakamkan di Stadhuis (kini Museum Sejarah Jakarta), kemudian dipindahkan ke De Oude Hollandsche Kerk (kini Museum Wayang). Namun, beberapa sejarawan meragukan jasad J. P. Coen terdapat di tempat tersebut. Untuk mengenang Coen sebagai gubernur jenderal, pemerintah kolonial Hindia Belanda telah mendirikan sebuah monumen dan patung pendiri Kota Batavia itu. Patungnya dibuat pada tahun 1869, bertepatan dengan hari peringatan 250 tahun Kota Batavia oleh Gubernur Jenderal Pieter Mijer (1866-1872). Patung Coen tersebut berdiri dengan raut angkuh sambil menunjuk jari telunjuknya dengan mottonya yang terkenal: Dispereert Niet ("pantang berputus asa").
 Setelah berdiri selama 74 tahun di depan Gedung Putih yang kini menjadi Gedung Kementerian Keuangan di Lapangan Banteng, Jakarta Pusat, patung dari tembaga ini pun digusur dan dihancurkan pada 7 Maret 1943 pada masa pendudukan Jepang. Pada masa kolonial Belanda, ulang tahun Jakarta selalu diperingati pada 30 Mei, ketika pada tanggal tersebut di tahun 1619 Coen menaklukan Jayakarta.
 ## Warisan
-Coen dikenang sebagai pendiri Hindia Belanda di Belanda. Namanya banyak dipakai sebagai nama-nama jalan dan bahkan di Amsterdam terdapat sebuah gedung yang dinamai dengan namanya ( Coengebouw ).
+Coen dikenang sebagai pendiri Hindia Belanda di Belanda. Namanya banyak dipakai sebagai nama-nama jalan dan bahkan di Amsterdam terdapat sebuah gedung yang dinamai dengan namanya (Coengebouw).
 Di Batavia sendiri, Coen semasa hidupnya dikenal sebagai seorang yang religius namun berperilaku kejam. Ia dikenal karena tercatat menggunakan cara-cara yang biadab dalam memperluas jaringan perdagangan Perusahaan Hindia Timur Belanda di Asia. Namun cara-cara biadab yang dilakukannya selalu memperoleh pembenaran.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Jan_Pieterszoon_Coen

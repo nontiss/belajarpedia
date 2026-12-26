@@ -1,12 +1,12 @@
 ---
 title: Gudeg
 category: Gudeg
-summary: Gudeg ( ) adalah hidangan khas Daerah Istimewa Yogyakarta dan Jawa Tengah, yang terbuat dari nangka muda ( gori ) yang dimasak dengan santan. Cita rasa dominan pada masakan ini adalah manis.
-tags: gudeg, hidangan jawa, hidangan jawa tengah
+summary: Gudeg adalah hidangan khas Daerah Istimewa Yogyakarta dan Jawa Tengah, yang terbuat dari nangka muda (gori) yang dimasak dengan santan. Cita rasa dominan pada masakan ini adalah manis.
+tags: hidangan jawa, hidangan jawa tengah
 ---
 
-Gudeg ( ) adalah hidangan khas Daerah Istimewa Yogyakarta dan Jawa Tengah, yang terbuat dari nangka muda ( gori ) yang dimasak dengan santan. Cita rasa dominan pada masakan ini adalah manis.
-Pembuatan gudeg memerlukan waktu hingga berjam-jam. Warna cokelat dari gudeg biasanya dihasilkan oleh daun jati yang dimasak secar bersamaan. Biasanya, gudeg dimakan dengan nasi dan disajikan dengan kuah santan kental ( areh ), ayam kampung, Bebek, telur, tempe, tahu, dan sambal goreng krecek.
+Gudeg adalah hidangan khas Daerah Istimewa Yogyakarta dan Jawa Tengah, yang terbuat dari nangka muda (gori) yang dimasak dengan santan. Cita rasa dominan pada masakan ini adalah manis.
+Pembuatan gudeg memerlukan waktu hingga berjam-jam. Warna cokelat dari gudeg biasanya dihasilkan oleh daun jati yang dimasak secar bersamaan. Biasanya, gudeg dimakan dengan nasi dan disajikan dengan kuah santan kental (areh), ayam kampung, Bebek, telur, tempe, tahu, dan sambal goreng krecek.
 Gudeg merupakan makanan khas di Jawa yang biasanya dihidangkan sebagai masakan rumahan atau hidangan jalanan. Saat ini, gudeg juga diproduksi secara industri sebagai makanan kaleng. Gudeg juga dapat ditemui di luar Indonesia, khususnya di negara tetangga, seperti Malaysia dan Singapura.
 ## Asal-usul
 Gudeg dibuat dari buah nangka yang tumbuh di banyak pulau di Indonesia, khususnya di Jawa dan merupakan tanaman pangan yang cukup penting. Rempah-rempah dan bumbu tertentu digunakan untuk merebus nangka muda. Rempah-rempah yang dipakai dalam gudeg ini juga dapat meningkatkan masa simpan gudeg.

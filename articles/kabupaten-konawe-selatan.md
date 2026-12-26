@@ -2,7 +2,7 @@
 title: Kabupaten Konawe Selatan
 category: Kabupaten Konawe Selatan
 summary: Kabupaten Konawe Selatan adalah salah satu kabupaten yang berada di provinsi Sulawesi Tenggara, Indonesia. Ibukota kabupaten ini terletak di kecamatan Andoolo.
-tags: kabupaten konawe selatan, kabupaten di sulawesi tenggara, kabupaten di indonesia, kabupaten, konawe
+tags: kabupaten di sulawesi tenggara, kabupaten di indonesia, kabupaten, konawe
 ---
 
 Kabupaten Konawe Selatan adalah salah satu kabupaten yang berada di provinsi Sulawesi Tenggara, Indonesia. Ibukota kabupaten ini terletak di kecamatan Andoolo. Kabupaten ini berasal dari hasil pemekaran kabupaten Kendari yang disahkan dengan UU Nomor 4 tahun 2003, tanggal 25 Februari 2003.
@@ -25,7 +25,7 @@ Pada Pemilu tahun 2009 Kabupaten Konawe Selatan menghasilkan wakil-wakil rakyat 
 Berdasarkan hasil registrasi penduduk tahun 2005 penduduk berjumlah 231.534 jiwa. Laju pertumbuhan penduduk sebesar 2,71 persen per tahun atau sedikit lebih rendah dari pertumbuhan penduduk dalam dasawarsa 1980-1990, yaitu sekitar 4,37 persen, juga lebih rendah jika dibandingkan dengan pertumbuhan penduduk Sulawesi Tenggara dalam kurun waktu yang sama, yaitu sebesar 2,86 persen.
 ## Kepadatan dan Rasio Penduduk
 Secara umum kepadatan penduduk mengalami penurunan dari 51,7 jiwa per kilometer persegi pada tahun 2004 menjadi 51,3 jiwa pada tahun 2005.
-Dari 231.534 jiwa penduduk kabupaten Konawe Selatan, 51,44 persen atau 119.111 jiwa adalah laki-laki dan 48,56 persen atau 112.423 jiwa adalah perempuan. Berarti rasio jenis kelamin ( sex ratio ) penduduk adalah sebesar 106 yang artinya dalam setiap 206 penduduk terdapat 100 penduduk perempuan dan 106 penduduk laki-laki.
+Dari 231.534 jiwa penduduk kabupaten Konawe Selatan, 51,44 persen atau 119.111 jiwa adalah laki-laki dan 48,56 persen atau 112.423 jiwa adalah perempuan. Berarti rasio jenis kelamin (sex ratio) penduduk adalah sebesar 106 yang artinya dalam setiap 206 penduduk terdapat 100 penduduk perempuan dan 106 penduduk laki-laki.
 ## Ketenagakerjaan
 Berdasarkan hasil sensus tahun 2005, penduduk yang berusia 10 tahun ke atas sekitar 75,09 persen atau 173.742 jiwa, terdiri dari angkatan kerja yang meliputi bekerja sebesar 59,85 persen dan mencari kerja sebesar 40,15 persen atau 69.759 jiwa.
 Jumlah pencari kerja yang terdaftar pada dinas tenaga kerja dan transmigrasi tahun 2005 sebanyak 2.764 jiwa. Dari 2.764 jiwa pencari kerja, 1.326 jiwa atau sekitar 47,97 persen berpendidikan SLTA, 954 jiwa atau sekitar 34,52 persen berpendidikan sarjana ke atas, 467 jiwa atau sekitar 16,90 persen berpendidikan DIII/sarjana muda dan untuk tingkat pendidikan yang lainnya masing-masing di bawah 10 persen.

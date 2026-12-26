@@ -1,11 +1,11 @@
 ---
 title: Sebastian Kehl
 category: Pemain sepak bola Jerman
-summary: Sebastian Kehl ( ) adalah seorang pemain sepak bola Jerman yang saat ini bermain untuk Borussia Dortmund sebagai gelandang bertahan. Ia juga menjabat kapten tim tersebut.
-tags: pemain sepak bola jerman, kelahiran 1980, pemain borussia dortmund, sebastian
+summary: Sebastian Kehl adalah seorang pemain sepak bola Jerman yang saat ini bermain untuk Borussia Dortmund sebagai gelandang bertahan. Ia juga menjabat kapten tim tersebut.
+tags: kelahiran 1980, pemain borussia dortmund, sebastian
 ---
 
-Sebastian Kehl ( ) adalah seorang pemain sepak bola Jerman yang saat ini bermain untuk Borussia Dortmund sebagai gelandang bertahan. Ia juga menjabat kapten tim tersebut.
+Sebastian Kehl adalah seorang pemain sepak bola Jerman yang saat ini bermain untuk Borussia Dortmund sebagai gelandang bertahan. Ia juga menjabat kapten tim tersebut.
 ## Karier Klub
 Lahir di Fulda, Hesse, Kehl bergabung dengan sistem pemuda Hannover 96 pada tahun 1996 pada usia 15 tahun, kemudian tampil dalam dua musim 2. Bundesliga bersama tim utama. Pada musim panas tahun 2000, ia bergabung dengan SC Freiburg di Bundesliga, melakukan debutnya dalam kompetisi pada tanggal 12 Agustus dengan bermain penuh 90 menit dalam kemenangan kandang 4–0 melawan VfB Stuttgart, dan mencetak gol pertamanya pada tanggal 12 Desember tahun itu untuk membantu kemenangan tandang 2–1 atas VfL Wolfsburg.
 Di bawah manajer Volker Finke, Kehl sebagian besar tampil sebagai sweeper, membantu klub Black Forest lolos ke 2001–02 UEFA Cup pada musim pertamanya, sebelum klub itu terdegradasi pada musim keduanya. Namun, ia tidak lagi menjadi bagian dari skuad, karena ia telah meninggalkan klub pada jendela transfer Januari 2002 untuk bergabung dengan Borussia Dortmund, yang kemudian menjadi juara dengan 15 pertandingan dan satu gol dari pemain tersebut. Sebelumnya, pada musim panas 2001, ia dengan kontroversial menyetujui persyaratan dasar dengan FC Bayern Munich, bahkan menerima pembayaran muka sebesar 1,5 juta Deutsche Mark, yang dikembalikan pada bulan November ketika Bayern mengancam untuk mengambil tindakan hukum.

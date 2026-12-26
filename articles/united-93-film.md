@@ -2,7 +2,7 @@
 title: United 93 (film)
 category: Serangan 11 September
 summary: United 93 adalah sebuah film drama dokumentasi 2006 yang mengisahkan detik-detik kejadian yang sesungguhnya di dalam pesawat United Airlines Penerbangan 93 yang dibajak pada serangan 11 September 2001.
-tags: serangan 11 september, film amerika serikat tahun 2006, film drama, united
+tags: film amerika serikat tahun 2006, film drama, united
 ---
 
 United 93 adalah sebuah film drama dokumentasi 2006 yang mengisahkan detik-detik kejadian yang sesungguhnya di dalam pesawat United Airlines Penerbangan 93 yang dibajak pada serangan 11 September 2001. Film ini mencoba mengisahkan kembali seakurat mungkin (namun disertai catatan bahwa mau tak mau imajinasi pun digunakan), dalam waktu yang sesungguhnya, apa yang dikenal sebagai momen kepahlawanan yang menjadi simbol. Film ini dibuat dengan kerja sama penuh dari semua keluarga dari orang-orang yang ada dalam pesawat tersebut.

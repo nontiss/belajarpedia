@@ -2,7 +2,7 @@
 title: Insiden 13 Mei
 category: Kerusuhan
 summary: Insiden 13 Mei adalah istilah untuk kerusuhan rasial antara etnis Tionghoa dan orang Melayu yang terjadi di Kuala Lumpur, Malaysia pada tanggal 13 Mei 1969. yang telah merenggut nyawa sebanyak 184 orang.
-tags: kerusuhan, 1969, sejarah malaysia, insiden
+tags: sejarah malaysia, insiden
 ---
 
 - Untuk kerusuhan yang terjadi di Indonesia pada tahun 1998, lihat Kerusuhan Mei 1998. Untuk kerusuhan yang terjadi di Singapura pada tahun 1964, lihat Kerusuhan rasial Singapura 1964 — peristiwa yang bertepatan dengan hari raya Maulid Nabi Muhammad yang sedang berlangsung di seluruh Malaysia.
@@ -48,7 +48,7 @@ Sebagian orang menyalahkan Dato' Harun Idris atas tragedi 13 Mei itu. Namun oleh
 Angka resmi menunjukkan 196 mati, 439 cedera, 39 hilang dan 9.143 ditahan, 211 kendaraan musnah. Namun spekulasi mengatakan 700 orang mati terbunuh.
 Insiden 13 Mei ini memicu kemarahan di negara tetangga Singapura. Orang-orang Tionghoa Singapura yang merasa tidak senang atas apa yang terjadi terhadap orang-orang Tionghoa Malaysia di Malaysia, mulai melakukan kerusuhan terhadap orang-orang Melayu Singapura di Kampong Glam dan daerah Pecinan (Chinatown). Barikade-barikade jalan dipasang oleh militer untuk mencegah kekerasan lebih jauh. Namun korban yang jatuh tidak setinggi yang di Malaysia.
 ## Akibat kerusuhan
-Segera setelah kerusuhan terjadi, pemerintah memberlakukan Undang-undang Darurat dan membekukan parlemen (yang baru terbentuk kembali pada 1971). Pers juga dibekukan dan Dewan Operasi Nasional dibentuk. Kerusuhan ini menyebabkan Mahathir Mohamad, tokoh nasionalis Melayu saat itu, dipecat dari UMNO. Namun kejadian ini pun mendorongnya untuk menulis karya pentingnya The Malay Dilemma , (Dilema Melayu). Dalam buku ini ia mengusulkan pemecahan terhadap ketegangan rasial di Malaysia.
+Segera setelah kerusuhan terjadi, pemerintah memberlakukan Undang-undang Darurat dan membekukan parlemen (yang baru terbentuk kembali pada 1971). Pers juga dibekukan dan Dewan Operasi Nasional dibentuk. Kerusuhan ini menyebabkan Mahathir Mohamad, tokoh nasionalis Melayu saat itu, dipecat dari UMNO. Namun kejadian ini pun mendorongnya untuk menulis karya pentingnya The Malay Dilemma, (Dilema Melayu). Dalam buku ini ia mengusulkan pemecahan terhadap ketegangan rasial di Malaysia.
 Dalam perebutan kekuasaan yang menyusul di lingkungan UMNO, Tunku Abdul Rahman digulingkan. Pemerintahan yang baru didominasi oleh kelompok "ultra-Melayu" yang dengan segera bertindak untuk menenangkan masyarakat Melayu dengan Kebijakan Ekonomi Baru Malaysia (NEP) yang mengandung kebijakan-kebijakan yang melindungi kaum bumiputra (Melayu). Banyak undang-undang pers Malaysia yang keras yang berusaha untuk mengendalikan ketegangan rasial, juga berasal dari masa ini.
 ## Jumlah korban
 Tragedi 13 Mei ini menyebabkan banyak jiwa yang tidak berdosa jadi korban dan harta benda musnah. Untuk menangani keadaan itu pemerintahan mengumumkan undang-undang darurat ke seluruh negara dan Parlemen dibubarkan. Sebuah badan pemerintah yang diketuai oleh Wakil Perdana Menteri Tun Abdul Razak dibentuk pada 16 Mei 1969 dan dikenal sebagai Majlis Gerakan Negara atau MAGERAN.

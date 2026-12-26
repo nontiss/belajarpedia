@@ -5,7 +5,7 @@ summary: Kecamatan Hampang adalah salah satu kecamatan yang berada di wilayah Ka
 tags: hampang, kotabaru
 ---
 
-Kecamatan Hampang adalah salah satu kecamatan yang berada di wilayah Kabupaten Kotabaru, Kalimantan Selatan. Jarak tempuh dari Banjarmasin menuju kecamatan ini yaitu 365 KM atau sekitar 8 (delapan) jam perjalanan darat menuju arah Tenggara Kalimantan dan berjarak 70 KM dari ibukota kabupaten, sedangkan luas wilayah kecamatannya yaitu 1.899,29 KM 2 .
+Kecamatan Hampang adalah salah satu kecamatan yang berada di wilayah Kabupaten Kotabaru, Kalimantan Selatan. Jarak tempuh dari Banjarmasin menuju kecamatan ini yaitu 365 KM atau sekitar 8 (delapan) jam perjalanan darat menuju arah Tenggara Kalimantan dan berjarak 70 KM dari ibukota kabupaten, sedangkan luas wilayah kecamatannya yaitu 1.899,29 KM 2.
 Kecamatan Hampang yang dipimpin oleh camat saat ini memiliki 9 (sembilan) desa yang tersebar, di antaranya Desa Hampang, Lalapin, Limbungan, Cantung Kanan, Cantung Kiri Hulu, Pramasan Dua Kali Sanga, Muara Urie, Limbur, dan Hulu Sampanahan.
 ## Geografis
 ## Letak

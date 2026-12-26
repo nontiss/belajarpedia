@@ -2,7 +2,7 @@
 title: Lee Kuan Yew
 category: Kutipan
 summary: Lee Kuan Yew adalah seorang publik figur asal Singapura yang menjadi perdana menteri dari tahun 1959–1990.
-tags: 
+tags:
 ---
 
 Lee Kuan Yew adalah seorang publik figur asal Singapura yang menjadi perdana menteri dari tahun 1959–1990.

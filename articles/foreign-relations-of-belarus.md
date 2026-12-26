@@ -2,7 +2,7 @@
 title: Foreign relations of Belarus
 category: Foreign relations of Belarus
 summary: The Byelorussian SSR was one of only two Soviet republics to be separate members of the United Nations (the other being the Ukrainian SSR). Both republics and the Soviet Union joined the UN when the organization was founded in 1945.
-tags: foreign relations of belarus, foreign, relations, belarus
+tags: foreign, relations, belarus
 ---
 
 The Byelorussian SSR was one of only two Soviet republics to be separate members of the United Nations (the other being the Ukrainian SSR). Both republics and the Soviet Union joined the UN when the organization was founded in 1945.

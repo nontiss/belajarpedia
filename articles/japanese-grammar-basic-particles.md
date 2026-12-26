@@ -1,11 +1,11 @@
 ---
 title: Japanese/Grammar/Basic Particles
 category: Buku pelajaran (Inggris)
-summary: The Japanese language uses post-position particles (助詞; じょし) to denote the direction of an action and who is performing the action. They consistently come after the word that they modify.
+summary: The Japanese language uses post-position particles to denote the direction of an action and who is performing the action. They consistently come after the word that they modify.
 tags: japanese, grammar, basic
 ---
 
-The Japanese language uses post-position particles (助詞; じょし) to denote the direction of an action and who is performing the action. They consistently come after the word that they modify.
+The Japanese language uses post-position particles to denote the direction of an action and who is performing the action. They consistently come after the word that they modify.
 There are three particles used very frequently in the language: は, を and が. This module covers these along with a few other common ones but an exhaustive list would run very long.
 ## The topic and subject markers は and が
 The particle "は" (pronounced as "わ" when used as a particle) is the topic marker denoting topic of discussion, while "が" is the subject marker and marks a noun that performs an action. The difference between the two tends to cause confusion among beginners but their usage can be summed up as matter of focus.
@@ -28,11 +28,11 @@ The particle "へ" described below is used exclusively for marking the destinati
 へ (pronounced "え" when used as a particle) indicates the direction of an action, roughly the equivalent of "to" or "toward" in English.
 ## The question marker か
 Placing か at the end of a sentence changes a statement into a question. Use it at the end of a verb to make it a question, or at the end of an interrogative pro-form to make it into a demonstrative pronoun.
-For more on the question marker, see: ../Sentence ending particles/.
+For more on the question marker, see:../Sentence ending particles/.
 ## The possessive marker の
 "の", is most commonly used as a possessive marker (similar to the English " 's ").
 The particle can also function as a noun link, indicating that the preceding noun (or adjectival noun) modifies the following noun.
-It can also be used for nominalisation , converting verbs and (proper) adjectives into nouns.
+It can also be used for nominalisation, converting verbs and (proper) adjectives into nouns.
 Note that in this last example two particles are used together: の and が: the first makes the action a noun, and the second tells that this action is what the sentence is all about.
 ## The exhaustive list conjunction と
 This particle acts as a conjunction on the words it separates. Unlike conjunctions of more than two words in English, where only the last two are separated with an "and" and the rest with commas, the Japanese conjunction separates each word and commas are not used.

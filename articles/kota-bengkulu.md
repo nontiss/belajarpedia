@@ -1,11 +1,11 @@
 ---
 title: Kota Bengkulu
 category: Kota Bengkulu
-summary: Kota Bengkulu ( ; Surat Ulu: ꤷꥍꥏꤰꥈꤾꥈ, abjad Jawi: كوتا بڠكولو) adalah sebuah kota sekaligus menjadi ibu kota provinsi di Provinsi Bengkulu, Indonesia.
-tags: kota bengkulu, ibu kota provinsi di indonesia, kota di bengkulu, bengkulu
+summary: Kota Bengkulu (Surat Ulu: ꤷꥍꥏꤰꥈꤾꥈ, abjad Jawi: كوتا بڠكولو) adalah sebuah kota sekaligus menjadi ibu kota provinsi di Provinsi Bengkulu, Indonesia.
+tags: ibu kota provinsi di indonesia, kota di bengkulu, bengkulu
 ---
 
-Kota Bengkulu ( ; Surat Ulu: ꤷꥍꥏꤰꥈꤾꥈ, abjad Jawi: كوتا بڠكولو) adalah sebuah kota sekaligus menjadi ibu kota provinsi di Provinsi Bengkulu, Indonesia. Kota ini merupakan kota terbesar kedua di pantai barat Pulau Sumatra, setelah Kota Padang. Sebelumnya kawasan ini suatu kesatuan dengan Kesultanan Palembang Darussalam, Kemudian dikuasai Inggris sebelum diserahkan kepada Belanda. Kota ini juga menjadi tempat pengasingan Bung Karno dalam kurun tahun 1939–1942 pada masa pemerintahan Hindia Belanda dan menjadi kota kelahiran salah satu istrinya, Fatmawati.
+Kota Bengkulu (Surat Ulu: ꤷꥍꥏꤰꥈꤾꥈ, abjad Jawi: كوتا بڠكولو) adalah sebuah kota sekaligus menjadi ibu kota provinsi di Provinsi Bengkulu, Indonesia. Kota ini merupakan kota terbesar kedua di pantai barat Pulau Sumatra, setelah Kota Padang. Sebelumnya kawasan ini suatu kesatuan dengan Kesultanan Palembang Darussalam, Kemudian dikuasai Inggris sebelum diserahkan kepada Belanda. Kota ini juga menjadi tempat pengasingan Bung Karno dalam kurun tahun 1939–1942 pada masa pemerintahan Hindia Belanda dan menjadi kota kelahiran salah satu istrinya, Fatmawati.
 Kota Bengkulu memiliki luas wilayah sebesar 152,00 km2 dengan jumlah penduduk pada semester pertama tahun 2025 sebesar 403.871 jiwa. Kota Bengkulu berbatasan dengan Kabupaten Seluma di bagian selatan, Samudra Hindia di bagian barat dan Kabupaten Bengkulu Tengah di bagian utara dan timur.
 ## Sejarah
 Pada awal abad ke-17, daerah Bengkulu berada di bawah penguasa dari Minangkabau. Kedatangan orang Eropa ke kepulauan Indonesia disebabkan oleh keinginan memperoleh langsung rempah-rempah dari sumbernya. Di sejumlah negara Eropa didirikan maskapai yang tujuannya adalah mencari rempah-rempah dan menjualnya di pasar Eropa. Orang Belanda mendirikan VOC atau Verenigde Oost Indië Compagnie atau "maskapai serikat untuk Hindia Timur". Orang Inggris mendirikan East India Company atau "maskapai untuk Hindia Timur".
@@ -24,7 +24,7 @@ Kota ini dilayani oleh Pelabuhan Pulau Baai yang merupakan pelabuhan samudera sa
 ## Kecamatan
 ## Pariwisata
 Pada kota ini terdapat beberapa bangunan dan benteng peninggalan Inggris, di antaranya Fort Marlborough yang didirikan tahun 1713 pada Pantai Panjang, Monumen Hamilton dan Monumen Parr pada kawasan pusat kota, Objek wisata Rumah Pengasingan Bung Karno terletak di jalan Soekarno-Hatta. Dan Masjid Jamik yang didesain oleh Ir. Soekarno.
-Kota Bengkulu juga memiliki sejumlah andalan tempat wisata lain seperti, Kampung China, Pantai Tapak Paderi, Pantai Jakat, Danau Dendam Tak Sudah dan wisata Pelabuhan Pulau Baai .
+Kota Bengkulu juga memiliki sejumlah andalan tempat wisata lain seperti, Kampung China, Pantai Tapak Paderi, Pantai Jakat, Danau Dendam Tak Sudah dan wisata Pelabuhan Pulau Baai.
 Tak cuma itu, sejumlah potensi kuliner Kota Bengkulu juga menarik. Beberapa di antaranya seperti Pendap, Lempuk Durian, Pondok Durian Bengkulu, Bai Tat, dan lain sebagainya.
 Salah satu yang bisa menjadi rujukan untuk berbelanja oleh-oleh, para pelancong bisa mendatangi daerah Anggut Kota Bengkulu. Kawasan ini sudah ditetapkan pemerintah lokal menjadi sentra khas oleh-oleh.
 ## Pendidikan

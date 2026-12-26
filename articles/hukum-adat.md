@@ -2,14 +2,14 @@
 title: Hukum adat
 category: Hukum
 summary: Hukum adat atau hukum kebiasaan adalah aturan yang tumbuh dari kebiasaan suatu masyarakat dan diikuti sebagai hukum, biasanya tanpa dituliskan. Uraian tentang hukum adat yang berlaku di Indonesia ada di artikel Hukum adat Indonesia.
-tags: hukum, hukum adat, hukum di indonesia
+tags: hukum adat, hukum di indonesia
 ---
 
 Hukum adat atau hukum kebiasaan adalah aturan yang tumbuh dari kebiasaan suatu masyarakat dan diikuti sebagai hukum, biasanya tanpa dituliskan. Uraian tentang hukum adat yang berlaku di Indonesia ada di artikel Hukum adat Indonesia.
 ## Pengenalan
 Kebiasaan hukum umum ialah pola perilaku yang mapan yang dapat diverifikasi secara objektif dalam lingkungan sosial masyarakat setempat. Gugatan dapat dilakukan untuk membela "apa yang selalu dilakukan dan diterima oleh hakim".
 Sebagian besar hukum umum berurusan dengan standar masyarakat yang telah lama berdiri di suatu tempat tertentu. Namun istilah ini juga dapat diterapkan pada bidang hukum nasional dan internasional di mana standar tertentu telah hampir universal dalam penerimaannya sebagai dasar tindakan yang benar - misalnya, undang-undang menentang pembajakan atau perbudakan. Dalam banyak kasus, meskipun tidak semua kasus, hukum adat memiliki putusan pengadilan yang mendukung dan hukum kasus, hukum umum yang telah berkembang dari waktu ke waktu untuk memberikan bobot tambahan pada aturan mereka sebagai hukum dan juga untuk menunjukkan lintasan evolusi dalam interpretasi hukum tersebut. Oleh pengadilan terkait.
-Hukum adat sering pula disebut sebagai Hukum umum hukum yang hidup dalam masyarakat adat ( living law ).
+Hukum adat sering pula disebut sebagai Hukum umum hukum yang hidup dalam masyarakat adat (living law).
 ## Sifat, definisi, dan sumber
 Isu sentral mengenai pengakuan adat adalah menentukan metodologi yang tepat untuk mengetahui praktik dan norma apa yang sebenarnya merupakan hukum adat. Tidak segera jelas bahwa teori-teori yurisprudensi Barat klasik dapat didamaikan dengan cara yang berguna dengan analisis konseptual hukum adat, dan dengan demikian beberapa sarjana (seperti John Comaroff dan Simon Roberts) telah mengkarakterisasi norma-norma hukum adat dalam istilah mereka sendiri. Namun, jelas masih ada beberapa ketidaksepakatan, yang terlihat dalam kritik John Hund terhadap teori Comaroff dan Roberts, dan preferensi untuk kontribusi H. L. A. Hart. Hund berpendapat bahwa The Concept of Law karya Hart memecahkan masalah konseptual yang dengannya para sarjana yang mencoba mengartikulasikan bagaimana prinsip-prinsip hukum adat dapat diidentifikasi, didefinisikan, dan bagaimana prinsip-prinsip tersebut beroperasi dalam mengatur perilaku sosial dan menyelesaikan perselisihan.
 ## Sebagai repertoar norma yang tidak terbatas
@@ -19,6 +19,6 @@ Hund menemukan tesis fleksibilitas Comar off dan Roberts tentang 'repertoar norm
 ## Kodifikasi
 Kodifikasi hukum perdata modern berkembang dari tradisi adat abad pertengahan, kumpulan hukum adat lokal yang berkembang dalam yurisdiksi manorial atau borough tertentu, dan perlahan-lahan disatukan terutama dari hukum kasus perdata dan pidana serta kemudian ditulis oleh ahli hukum lokal. Di Jerman, misalnya, hukum adat berada di bawah pengaruh hukum Romawi sejak hukum Romawi diresepsi pada abad ke-15 untuk menyistematisasi kebiasaan setempat.
 ## Hukum kebiasaan internasional
-Dalam hukum internasional, kebiasaan menjadi hukum bila praktik negara-negara disertai keyakinan bahwa praktik itu diwajibkan oleh hukum ( opinio juris ). Statuta Mahkamah Internasional menyebut kebiasaan internasional, sebagai bukti praktik umum yang diterima sebagai hukum, sebagai salah satu sumber hukum internasional.
+Dalam hukum internasional, kebiasaan menjadi hukum bila praktik negara-negara disertai keyakinan bahwa praktik itu diwajibkan oleh hukum (opinio juris). Statuta Mahkamah Internasional menyebut kebiasaan internasional, sebagai bukti praktik umum yang diterima sebagai hukum, sebagai salah satu sumber hukum internasional.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Hukum_adat

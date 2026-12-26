@@ -2,7 +2,7 @@
 title: Mukhsin
 category: Film Malaysia tahun 2007
 summary: Mukhsin merupakan film keempat dari sutradara Yasmin Ahmad buatan tahun 2007 dan juga merupakan sekuel ketiga dalam trilogi "Orked".. Pada film sebelumnya adalah mengenai keluarga Orked, Pak Atan dan Mak Inom.
-tags: film malaysia tahun 2007, mukhsin
+tags: mukhsin
 ---
 
 Mukhsin merupakan film keempat dari sutradara Yasmin Ahmad buatan tahun 2007 dan juga merupakan sekuel ketiga dalam trilogi "Orked".. Pada film sebelumnya adalah mengenai keluarga Orked, Pak Atan dan Mak Inom. Film ini dimainkan oleh Mohd Shafie Naswip sebagai Mukhsin, Sharifah Aryana, Sharifah Aleya, Sharifah Amani, Rozie Rashid, Ho Yu Hang, Ng Choo Seong (pemeran watak Jason dalam Sepet) dan Noor Khiriah.

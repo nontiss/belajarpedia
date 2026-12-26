@@ -2,7 +2,7 @@
 title: Tuanku Nan Tuo
 category: Ulama Minangkabau
 summary: Tuanku Nan Tuo (lahir di Koto Tuo, Balai Gurah, IV Angkek, Agam, Minangkabau, tahun 1723 - meninggal tahun 1830, pada umur 107 tahun) adalah salah seorang ulama Minangkabau terkemuka.
-tags: ulama minangkabau, ulama agam, syattariyah, tuanku
+tags: ulama agam, syattariyah, tuanku
 ---
 
 Tuanku Nan Tuo (lahir di Koto Tuo, Balai Gurah, IV Angkek, Agam, Minangkabau, tahun 1723 - meninggal tahun 1830, pada umur 107 tahun) adalah salah seorang ulama Minangkabau terkemuka. Ia dikenal sebagai ulama yang moderat, yang banyak melakukan pembaruan serta pemurnian Islam di kawasan Agam, Sumatera Barat. Selain sebagai seorang sufi, Tuanku Nan Tuo juga dikenal sebagai tokoh yang cukup berpengaruh dalam kelahiran kaum Padri. Meskipun begitu ia tidak setuju dengan pandangan radikal golongan Padri yang dipimpin oleh Tuanku Nan Renceh, salah satu muridnya.

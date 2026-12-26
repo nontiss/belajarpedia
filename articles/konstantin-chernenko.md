@@ -1,11 +1,11 @@
 ---
 title: Konstantin Chernenko
 category: Pemimpin Perang Dingin
-summary: Konstantin Ustinovich Chernenko (bahasa Rusia: Константи́н Усти́нович Черне́нко, Konstantín Ustínovich Chernénko ; –10 Maret 1985) adalah seorang politikus berkebangsaan Uni Soviet.
-tags: pemimpin perang dingin, konstantin, chernenko
+summary: Konstantin Ustinovich Chernenko (bahasa Rusia: Константи́н Усти́нович Черне́нко, Konstantín Ustínovich Chernénko; –10 Maret 1985) adalah seorang politikus berkebangsaan Uni Soviet.
+tags: konstantin, chernenko
 ---
 
-Konstantin Ustinovich Chernenko (bahasa Rusia: Константи́н Усти́нович Черне́нко, Konstantín Ustínovich Chernénko ; –10 Maret 1985) adalah seorang politikus berkebangsaan Uni Soviet. Ia menjabat sebagai Sekretaris Jenderal Partai Komunis Uni Soviet yang keempat sejak tanggal 13 Februari 1984 hingga kematiannya tiga belas bulan kemudian pada tanggal 10 Maret 1985. Selain itu, Chernenko juga pernah menjabat sebagai Ketua Presidium Majelis Agung Uni Soviet sejak tanggal 11 April 1984 hingga kematiannya.
+Konstantin Ustinovich Chernenko (bahasa Rusia: Константи́н Усти́нович Черне́нко, Konstantín Ustínovich Chernénko; –10 Maret 1985) adalah seorang politikus berkebangsaan Uni Soviet. Ia menjabat sebagai Sekretaris Jenderal Partai Komunis Uni Soviet yang keempat sejak tanggal 13 Februari 1984 hingga kematiannya tiga belas bulan kemudian pada tanggal 10 Maret 1985. Selain itu, Chernenko juga pernah menjabat sebagai Ketua Presidium Majelis Agung Uni Soviet sejak tanggal 11 April 1984 hingga kematiannya.
 Pada tgl 5 Mei 1984, Saat Makan Malam bersama Pemimpin Komunis Polandia, Wojciech Jaruzelski yang sedang berkunjung ke Istana Kremlin Moskow, Pemimpin Soviet, Konstantin Chernenko beberapa kali menentang kebijakan AS selama Kerusuhan di Polandia pada tahun 1980-an.
 Pada Oktober 1984, bersama Presiden Suriah, Hafez al-Assad saat berkunjung ke Istana Kremlin, Moskow, Chernenko mengecam langkah-langkah Amerika Serikat dan Israel selama intervensi di Timur-Tengah.
 Pada masa kepemimpinannya, Chernenko menyerukan dukungan untuk Organisasi Pembebasan Palestina (PLO) sebagai wakil sah satu-satunya rakyat Arab Palestina, tetapi gagasan tersebut ditolak oleh Amerika Serikat dan Israel.

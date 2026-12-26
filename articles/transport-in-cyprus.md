@@ -2,7 +2,7 @@
 title: Transport in Cyprus
 category: Transport in Cyprus
 summary: Transport in Cyprus consists of land, water and air transport. Road transport is the primary mode for most Cypriot citizens, and Cyprus's road transport systems are well-developed and extensively used across the island.
-tags: transport in cyprus, transport, cyprus
+tags: transport, cyprus
 ---
 
 Transport in Cyprus consists of land, water and air transport. Road transport is the primary mode for most Cypriot citizens, and Cyprus's road transport systems are well-developed and extensively used across the island.

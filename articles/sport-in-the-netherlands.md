@@ -2,11 +2,11 @@
 title: Sport in the Netherlands
 category: Sport in the Netherlands
 summary: Approximately 5 million of the 17 million people in the Netherlands are registered to one of the 35,000 sports clubs in the country. About two thirds of the population older than 15 years participates in sports weekly.
-tags: sport in the netherlands, sport, netherlands
+tags: sport, netherlands
 ---
 
 Approximately 5 million of the 17 million people in the Netherlands are registered to one of the 35,000 sports clubs in the country. About two thirds of the population older than 15 years participates in sports weekly.
-Football is the most popular sport in the Netherlands , with field hockey (including indoor hockey) and volleyball as the second and third most popular team sports. Speed skating, cycling, tennis and golf are the four most widely played individual sports. A number of native Dutch sports are also practiced, such as fierljeppen (polsstokverspringen), beugelen, kaatsen, klootschieten, kolven and korfball.
+Football is the most popular sport in the Netherlands, with field hockey (including indoor hockey) and volleyball as the second and third most popular team sports. Speed skating, cycling, tennis and golf are the four most widely played individual sports. A number of native Dutch sports are also practiced, such as fierljeppen (polsstokverspringen), beugelen, kaatsen, klootschieten, kolven and korfball.
 Organization of sports began at the end of the 19th century and the beginning of the 20th century. Federations for sports were established (such as the speed skating federation in 1882), rules were unified and sports clubs came into existence. A Dutch National Olympic Committee was established in 1912. Thus far, the nation has won 356 medals at the Summer Olympic Games and another 147 medals at the Winter Olympic Games.
 An influential figure in Dutch sport was Pim Mulier. In 1879, he founded the first rugby union and football club in the Netherlands, and he was involved in forming the first tennis club in 1884. He also established the predecessor of the Royal Dutch Football Association five years later, and introduced field hockey in 1896, as well as bandy. His hometown Haarlem and the English Bury Fen Bandy Club played the first international match.
 ## Team sports
@@ -24,7 +24,7 @@ In 2009, the Netherlands twice upset the Dominican Republic in the 2009 World Ba
 ## Field hockey
 The Royal Dutch Hockey Federation was formed on 8 October 1898 and is, with 185,923 members (in 2005), the fifth largest sports federation.
 ## Cricket
-The Royal Dutch Cricket Federation was formed in 1883. In 2021 the federation had 5000 members, which indicates that cricket is a minority sport in the Netherland yet still growing. The premier division is called the Topklasse , in which ten teams compete for the national championships.
+The Royal Dutch Cricket Federation was formed in 1883. In 2021 the federation had 5000 members, which indicates that cricket is a minority sport in the Netherland yet still growing. The premier division is called the Topklasse, in which ten teams compete for the national championships.
 The Netherlands national cricket team qualified for the cricket World Cup on five occasions; 1996, 2003, 2007, 2011 and 2023. The country has been considered one of the stronger associate in the world and in Europe alongside Scotland. Netherlands is ranked within the top 15 teams in the world and has co-hosted the ICC Cricket World Cup in 1999.
 Most recently at the 2009 World Twenty20 in England, the Dutch team made a name for themselves by their victory over hosts, England, in the opening match of the tournament. Though they failed to qualify for the Super Eight stage afterward, their win against England, considered one of the biggest wins in Dutch cricket history. Recently the Dutch have managed to beat two time world champions West Indies in the ICC Men's Cricket World Cup Qualifiers Zimbabwe 2023 considered ones of the biggest upsets in Cricket history due to it eventually leading to the West Indies not being able to qualify for the World Cup in India 2023.
 In ICC Men's Cricket World Cup 2023 Dutch team led by captain Scott Edwards has surprised the cricket world by beating South Africa and Bangladesh by big margins.

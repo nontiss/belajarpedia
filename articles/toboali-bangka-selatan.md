@@ -2,7 +2,7 @@
 title: Toboali, Bangka Selatan
 category: Toboali, Bangka Selatan
 summary: Toboali adalah ibu kota Kabupaten Bangka Selatan. Toboali juga merupakan sebuah wilayah kecamatan di Kabupaten Bangka Selatan, yang berada di pulau Bangka, provinsi Kepulauan Bangka Belitung, Indonesia.
-tags: toboali  bangka selatan, ibu kota kabupaten di kepulauan bangka belitung, toboali, bangka, selatan
+tags: toboali bangka selatan, ibu kota kabupaten di kepulauan bangka belitung, toboali, bangka, selatan
 ---
 
 Toboali adalah ibu kota Kabupaten Bangka Selatan. Toboali juga merupakan sebuah wilayah kecamatan di Kabupaten Bangka Selatan, yang berada di pulau Bangka, provinsi Kepulauan Bangka Belitung, Indonesia. Jumlah penduduk kecamatan kota ini sebanyak 77.987 jiwa (2021), dengan kepadatan 98 jiwa/km2. Wilayahnya berbatasan dengan Kecamatan Air Gegas di sebelah utara dan barat, Selat Bangka di sebelah selatan kemudian di sebelah timur berbatasan dengan Selat Gaspar dan Kecamatan Tukak Sadai. Lokasi yang berbatasan dengan laut tersebut, menjadikan 5 dari 11 desa di Kecamatan Toboali merupakan desa pesisir. Namun apabila dilihat dari topografi, semua desa/kelurahan mempunyai topografi datar.

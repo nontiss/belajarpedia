@@ -2,7 +2,7 @@
 title: Istana Basa Pagaruyung
 category: Istana di Indonesia
 summary: Istano Basa Pagaruyung yang lebih terkenal dengan nama Istana Besar Kerajaan Pagaruyung adalah museum berupa replika istana Kerajaan Pagaruyung terletak di Nagari Pagaruyung, Kecamatan Tanjung Emas, Kabupaten Tanah Datar, Sumatera Barat.
-tags: istana di indonesia, museum di kabupaten tanah datar, kerajaan pagaruyung, istana, pagaruyung
+tags: museum di kabupaten tanah datar, kerajaan pagaruyung, istana, pagaruyung
 ---
 
 Istano Basa Pagaruyung yang lebih terkenal dengan nama Istana Besar Kerajaan Pagaruyung adalah museum berupa replika istana Kerajaan Pagaruyung terletak di Nagari Pagaruyung, Kecamatan Tanjung Emas, Kabupaten Tanah Datar, Sumatera Barat. Istana ini berjarak lebih kurang 5 kilometer dari Batusangkar. Istana ini merupakan objek wisata budaya yang terkenal di Sumatera Barat.
@@ -22,7 +22,7 @@ Museum Istano Basa Pagaruyung ini dibuka untuk umum setiap hari dari pukul 08:00
 ## Koleksi museum
 Museum Istano Basa Pagaruyung menyimpan berbagai koleksi barang antik yang mencerminkan sejarah dan budaya Minangkabau. Beberapa koleksi penting yang ada antara lain:
 - Kapak batu kuno ditemukan di lereng Gunung Marapi Pariangan, kapak ini berasal dari awal abad masehi.
-- Bendera lilipan ( Sipasan Jantan ), Ukiran yang dominan di istana ini adalah ornamen ukiran bunga-bunga dan dedaunan.
+- Bendera lilipan (Sipasan Jantan), Ukiran yang dominan di istana ini adalah ornamen ukiran bunga-bunga dan dedaunan.
 Istana ini memiliki tiga lantai dengan 72 tiang dan gonjong sebagaimana pada umumnya Rumah Gadang, yang dilengkungkan serupa tanduk dari 26 ton serat ijuk. Istana ini juga dilengkapi dengan lebih dari 100 replika furnitur dan artefak antik Minang, yang bertujuan agar istana dihidupkan kembali sebagai pusat budaya Minangkabau serta objek wisata di Sumatera Barat.
 ## Galeri
 

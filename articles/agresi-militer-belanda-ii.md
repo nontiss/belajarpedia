@@ -1,13 +1,13 @@
 ---
 title: Agresi Militer Belanda II
 category: Sejarah Indonesia
-summary: Agresi Militer Belanda II ( ) adalah serangan militer Belanda yang dilancarkan pada Desember 1948 terhadap Republik Indonesia, setelah kegagalan negosiasi dengan pemerintah Republik.
-tags: sejarah indonesia, sejarah yogyakarta, peristiwa 1948, agresi, militer
+summary: Agresi Militer Belanda II adalah serangan militer Belanda yang dilancarkan pada Desember 1948 terhadap Republik Indonesia, setelah kegagalan negosiasi dengan pemerintah Republik.
+tags: sejarah yogyakarta, peristiwa 1948, agresi, militer
 ---
 
-Agresi Militer Belanda II ( ) adalah serangan militer Belanda yang dilancarkan pada Desember 1948 terhadap Republik Indonesia, setelah kegagalan negosiasi dengan pemerintah Republik. Operasi ini merupakan salah satu dari dua serangan besar yang dilancarkan oleh Belanda selama Revolusi Nasional Indonesia, yang lainnya adalah Operasi Produk, dan keduanya secara kolektif disebut sebagai Aksi Polisionil.
+Agresi Militer Belanda II adalah serangan militer Belanda yang dilancarkan pada Desember 1948 terhadap Republik Indonesia, setelah kegagalan negosiasi dengan pemerintah Republik. Operasi ini merupakan salah satu dari dua serangan besar yang dilancarkan oleh Belanda selama Revolusi Nasional Indonesia, yang lainnya adalah Operasi Produk, dan keduanya secara kolektif disebut sebagai Aksi Polisionil.
 Dengan memanfaatkan unsur kejutan, Belanda berhasil merebut ibu kota sementara Republik Indonesia, Yogyakarta, beserta banyak pemimpinnya, termasuk Presiden Soekarno dan Perdana Menteri Mohammad Hatta. Serangan awal tersebut diikuti oleh berbulan-bulan perang gerilya melawan Belanda yang dilakukan oleh Angkatan Darat Indonesia yang dipimpin oleh Jenderal Soedirman. Ditambah dengan tekanan diplomatik dari dunia internasional, hal ini mengarah pada negosiasi yang menghasilkan Perjanjian Roem–Van Roijen. Perjanjian tersebut kemudian diikuti oleh Konferensi Meja Bundar Belanda–Indonesia yang menghasilkan pengakuan kedaulatan Indonesia oleh Belanda dan pembentukan Republik Indonesia Serikat.
-Operasi Kraai sering disebut oleh Belanda sebagai Aksi Polisionil Kedua ( ), sedangkan serangan militer lebih dikenal sebagai Agresi Militer Belanda II dalam buku-buku sejarah dan catatan militer Indonesia.
+Operasi Kraai sering disebut oleh Belanda sebagai Aksi Polisionil Kedua, sedangkan serangan militer lebih dikenal sebagai Agresi Militer Belanda II dalam buku-buku sejarah dan catatan militer Indonesia.
 ## Pertempuran
 ## Serangan pertama
 Serangan pertama dimulai pada dini hari tanggal 19 Desember. Pukul 04.30, pesawat Belanda lepas landas dari Bandung menuju Yogyakarta melalui Samudra Hindia. Sementara itu, Komisaris Tinggi Belanda Beel mengumumkan bahwa Belanda tidak lagi terikat oleh Perjanjian Renville melalui radio. Operasi dimulai saat Belanda menyerang pusat-pusat utama Indonesia di Jawa dan Sumatra. Pukul 05.30, lapangan terbang Maguwo dan stasiun radio di pesawat militer termasuk Yogyakarta dibom oleh Militaire Luchtvaart van het Koninklijk Nederlandsch-Indisch Leger (ML-KNIL).

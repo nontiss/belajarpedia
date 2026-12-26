@@ -2,7 +2,7 @@
 title: Rakai Pikatan
 category: Wangsa Sailendra
 summary: Rakai Pikatan adalah Raja Medang ketujuh yang memerintah sekitar tahun 847–855. Dalam Prasasti Wanua Tengah III (908), ia memerintah antara 6 Maret 847 s.d. 27 April 855. Ia adalah raja setelah Rakai Garung dan sebelum Rakai Kayuwangi.
-tags: wangsa sailendra, raja medang, kerajaan medang, rakai, pikatan
+tags: raja medang, kerajaan medang, rakai, pikatan
 ---
 
 Rakai Pikatan adalah Raja Medang ketujuh yang memerintah sekitar tahun 847–855. Dalam Prasasti Wanua Tengah III (908), ia memerintah antara 6 Maret 847 s.d. 27 April 855. Ia adalah raja setelah Rakai Garung dan sebelum Rakai Kayuwangi.

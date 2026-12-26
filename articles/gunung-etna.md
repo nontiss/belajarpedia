@@ -1,11 +1,11 @@
 ---
 title: Gunung Etna
 category: Gunung berapi di Italia
-summary: Gunung Etna (atau Aetna , dan dikenal secara lokal dengan nama Mongibello yang berarti gunung yang indah) adalah gunung berapi aktif di pesisir timur Sisilia, dekat Messina dan Catania, Italia.
-tags: gunung berapi di italia, gunung di italia, gunung
+summary: Gunung Etna (atau Aetna, dan dikenal secara lokal dengan nama Mongibello yang berarti gunung yang indah) adalah gunung berapi aktif di pesisir timur Sisilia, dekat Messina dan Catania, Italia.
+tags: gunung di italia, gunung
 ---
 
-Gunung Etna (atau Aetna , dan dikenal secara lokal dengan nama Mongibello yang berarti gunung yang indah) adalah gunung berapi aktif di pesisir timur Sisilia, dekat Messina dan Catania, Italia. Gunung ini memiliki ketinggian sekitar 3.320 Mdpl. Tingginya tiga kali lebih besar dari pesaing terdekatnya, Vesuvius sehingga membuatnya menjadi gunung tertinggi di Italia di selatan Alpen.
+Gunung Etna (atau Aetna, dan dikenal secara lokal dengan nama Mongibello yang berarti gunung yang indah) adalah gunung berapi aktif di pesisir timur Sisilia, dekat Messina dan Catania, Italia. Gunung ini memiliki ketinggian sekitar 3.320 Mdpl. Tingginya tiga kali lebih besar dari pesaing terdekatnya, Vesuvius sehingga membuatnya menjadi gunung tertinggi di Italia di selatan Alpen.
 Gunung Etna adalah yang terbesar di antara gunung-gunung berapi di Italia dengan keliling dasar sepanjang 140 km dan mencakup wilayah seluas 1.190 km2. Etna adalah salah satu gunung teraktif di dunia dan hampir selalu dalam keadaan meletus. Meski demikian, gunung ini tidak terlalu dianggap berbahaya.
 Ahli vulkanologi yang meneliti aktivitas Gunung Etna adalah Salvatore Caffo. Dia bekerja mengamati aktivitas gunung dari kantornya di Taman Nasional Gunung Etna. Caffo tumbuh besar di Kota Catania yang terletak 30 mil di bawah kawah Gunung Etna. Kota Nicolosi hanya terletak 12 mil di bawah kawah. Kota ini dibangun lebih dari 800 tahun yang lalu, dan letusan Etna telah membuatnya hancur selama dua kali. Tidak hanya Nicolosi yang terkena dampak dari letusan Etna, ada lebih 20 kota kecil lainnya juga terletak di sekelilingnya. Salah satunya adalah kota Zafferana Etnea berjarak 8 mil dari Nicolosi, pada sisi tengggara Gunung Etna. Kota-kota lain yaitu Linguaglossa dan Randazzo.
 ## Geologi

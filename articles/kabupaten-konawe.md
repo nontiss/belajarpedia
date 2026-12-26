@@ -2,7 +2,7 @@
 title: Kabupaten Konawe
 category: Kabupaten Konawe
 summary: Kabupaten Konawe adalah salah satu Daerah Tingkat II di Provinsi Sulawesi Tenggara, Indonesia. Ibu kota kabupaten ini terletak di Unaaha. Dulu kabupaten ini bernama Kabupaten Kendari.
-tags: kabupaten konawe, kabupaten di sulawesi tenggara, kabupaten di indonesia, kabupaten, konawe
+tags: kabupaten di sulawesi tenggara, kabupaten di indonesia, kabupaten, konawe
 ---
 
 Kabupaten Konawe adalah salah satu Daerah Tingkat II di Provinsi Sulawesi Tenggara, Indonesia. Ibu kota kabupaten ini terletak di Unaaha. Dulu kabupaten ini bernama Kabupaten Kendari. Kabupaten ini memiliki luas wilayah 5.781,08 km2 dan berpenduduk sebanyak 257.011 jiwa (2020).
@@ -11,7 +11,7 @@ Secara keseluruhan, merupakan daerah bersuhu tropis. Menurut data yang diperoleh
 Untuk memudahkan pelayanan kepada masyarakat serta berbagai pertimbangan lainnya, dari 22 wilayah kecamatan tahun 2004 dimekarkan menjadi 30 wilayah, dengan 405 desa/kelurahan atau tepatnya 322 desa definif, 38 desa persiapan dan 45 kelurahan pada tahun 2005. Dalam melaksanakan tugasnya dibantu 3 perangkat staf pemerintah daerah yaitu Sekretaris Daerah (SEKDA), Badan Perencanaan Pembangunan Daerah (BAPPEDA) dan Badan Pengawas.
 ## Daftar Bupati
 ## Dewan Perwakilan
-Kabupaten Konawe memiliki wakil wakil rakyat sebanyak 30 orang dengan komposisi sebagai berikut: fraksi Golkar memperoleh 11 kursi atau 36,67 persen, fraksi Demokrat memperoleh 5 kursi atau 16,67 persen, fraksi PKS 3 kursi atau 10 persen, fraksi Pembangunan 5 kursi atau 16,67 persen dan sisanya 6 kursi atau 20 persen adalah fraksi Amanat Kemerdekaan. Dari 30 kursi yang disediakan 3 kursi (10 persen ) di antaranya adalah perempuan, yaitu wakil dari 3 (tiga fraksi).
+Kabupaten Konawe memiliki wakil wakil rakyat sebanyak 30 orang dengan komposisi sebagai berikut: fraksi Golkar memperoleh 11 kursi atau 36,67 persen, fraksi Demokrat memperoleh 5 kursi atau 16,67 persen, fraksi PKS 3 kursi atau 10 persen, fraksi Pembangunan 5 kursi atau 16,67 persen dan sisanya 6 kursi atau 20 persen adalah fraksi Amanat Kemerdekaan. Dari 30 kursi yang disediakan 3 kursi (10 persen) di antaranya adalah perempuan, yaitu wakil dari 3 (tiga fraksi).
 ## Kecamatan
 ## Penduduk
 ## Jumlah dan laju pertumbuhan
@@ -19,7 +19,7 @@ Hasil sensus penduduk tahun 2000 jumlah penduduk sebanyak 235.925 jiwa atau dipe
 ## Kepadatan dan penyebaran
 Kepadatan penduduk Kabupaten Konawe mengalami peningkatan dari 22,0 jiwa per kilometer persegi tahun 2004 menjadi 22,6 jiwa pada tahun 2005. Penyebarannya yang tidak merata masih merupakan ciri yang paling menonjol dari penduduk Kabupaten Konawe. Hal ini ditandai dengan besarnya perbedaan kepadatan antara kecamatan satu dengan yang lainnya. Kecamatan Unaaha, Sampara, Wonggeduku, Soropia dan Wawotobi merupakan wilayah dengan tingkat kepadatan jauh di atas rata-rata, masing-masing 5,6 jiwa, 1,9 jiwa, 1,1 jiwa dan 3,0 jiwa per kilometer persegi. Sementara kecamatan Asera, Langgikima, Wiwirano, Routa dan Latoma memilki tingkat kepadatan masing-masing di bawah 0,1 jiwa per kilometer persegi.
 ## Struktur usia dan jenis kelamin
-Dari 263.189 jiwa penduduk Kabupaten Konawe, 51,08 persen atau 134.437 jiwa adalah laki-laki dan 48,92 persen atau 128,752 jiwa adalah perempuan. Berarti rasio jenis kelamin ( sex ratio ) penduduk adalah sebesar 104,4, artinya dalam setiap 204 penduduk terdapat 100 penduduk perempuan dan 104 penduduk laki-laki.
+Dari 263.189 jiwa penduduk Kabupaten Konawe, 51,08 persen atau 134.437 jiwa adalah laki-laki dan 48,92 persen atau 128,752 jiwa adalah perempuan. Berarti rasio jenis kelamin (sex ratio) penduduk adalah sebesar 104,4, artinya dalam setiap 204 penduduk terdapat 100 penduduk perempuan dan 104 penduduk laki-laki.
 ## Ketenagakerjaan
 Berdasarkan hasil sensus pada tahun 2005, penduduk yang berusia 10 tahun ke atas sekitar 76,30 persen atau 200.803 jiwa, terdiri dari angkatan kerja yang meliputi bekerja sebesar 93,63 persen dan mencari kerja sebesar 39,37 persen serta bukan angkatan kerja yang meliputi sekolah 51.41 persen, mengurus rumah tangga sebesar 35,10 persen dan lainnya 13,50 persen.
 Menurut status pekerja utama bagian terbesar penduduk adalah sebagai pekerja tidak dibayar (37,7 persen) kemudian diikuti secara berturut-turut, yaitu usaha/pekerja dibantu buruh tidak dibayar (29,6 persen), usaha atau bekerja sendiri (16,4 persen), buruh/karyawan (13,8 persen) usaha dibantu buruh dibayar (1,8 persen), pekerja bebas non pertanian (0,47 persen) dan pekerja bebas non pertanian (0,2 persen).

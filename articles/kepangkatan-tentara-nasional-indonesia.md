@@ -2,7 +2,7 @@
 title: Kepangkatan Tentara Nasional Indonesia
 category: Tentara Nasional Indonesia
 summary: Kepangkatan pada Tentara Nasional Indonesia adalah susunan sebutan dan keselarasan jenjang pangkat militer dalam Tentara Nasional Indonesia yang terdiri dari TNI Angkatan Darat, TNI Angkatan Laut, dan TNI Angkatan Udara mulai dari tingkat y
-tags: tentara nasional indonesia, pangkat militer, kepangkatan, tentara, nasional
+tags: pangkat militer, kepangkatan, tentara, nasional
 ---
 
 Kepangkatan pada Tentara Nasional Indonesia adalah susunan sebutan dan keselarasan jenjang pangkat militer dalam Tentara Nasional Indonesia yang terdiri dari TNI Angkatan Darat, TNI Angkatan Laut, dan TNI Angkatan Udara mulai dari tingkat yang tertinggi (Perwira), Bintara, hingga yang terendah (Tamtama). Setiap prajurit diberikan pangkat sesuai dengan keabsahan wewenang dan tanggung jawab dalam hierarki keprajuritan.

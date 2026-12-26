@@ -1,24 +1,24 @@
 ---
 title: Amati
 category: Amati instruments
-summary: Amati ( , ) is the surname of a family of Italian violin makers who lived at Cremona from about 1538 to 1740. Their importance is considered equal to those of the Bergonzi, Guarneri, and Stradivari families.
-tags: amati instruments, luthiers from cremona, italian families, amati
+summary: Amati is the surname of a family of Italian violin makers who lived at Cremona from about 1538 to 1740. Their importance is considered equal to those of the Bergonzi, Guarneri, and Stradivari families.
+tags: luthiers from cremona, italian families, amati
 ---
 
-Amati ( , ) is the surname of a family of Italian violin makers who lived at Cremona from about 1538 to 1740. Their importance is considered equal to those of the Bergonzi, Guarneri, and Stradivari families. Today, violins created by Nicolò Amati are valued at around $600,000. Because of their age and rarity, Amati instruments are mostly kept in museums or private collections and are rarely played in public.
+Amati is the surname of a family of Italian violin makers who lived at Cremona from about 1538 to 1740. Their importance is considered equal to those of the Bergonzi, Guarneri, and Stradivari families. Today, violins created by Nicolò Amati are valued at around $600,000. Because of their age and rarity, Amati instruments are mostly kept in museums or private collections and are rarely played in public.
 ## Family members
 ## Andrea Amati
-Andrea Amati ( 20 December 1577) designed and created the violin, viola and cello known as the "violin family". Based in Cremona, Italy, he standardized the basic form, shape, size, materials and method of construction. Makers from nearby Brescia experimented, such as Gasparo da Salò, Micheli, Zanetto and Pellegrino, but it was Andrea Amati who gave the modern violin family their definitive profile.
+Andrea Amati (20 December 1577) designed and created the violin, viola and cello known as the "violin family". Based in Cremona, Italy, he standardized the basic form, shape, size, materials and method of construction. Makers from nearby Brescia experimented, such as Gasparo da Salò, Micheli, Zanetto and Pellegrino, but it was Andrea Amati who gave the modern violin family their definitive profile.
 An assertion that Andrea Amati received the first order for a violin from Lorenzo de' Medici in 1555 is invalid as Lorenzo de' Medici died in 1492. A number of Andrea Amati's instruments survived for some time, dating between 1538 (Amati made the first Cello called "The King" in 1538) and 1574. The largest number of these are from 1560, a set for an entire orchestra of 38 ordered by Catherine de Médicis the regent queen of France and bore hand painted royal French decorations in gold including the motto and coat of arms of her son Charles IX of France. Of these 38 instruments ordered, Amati created violins of two sizes, violas of two sizes and large-sized cellos. They were in use until the French revolution of 1789 and only 14 of these instruments survived. His work is marked by selection of the finest materials, great elegance in execution, soft clear amber, soft translucent varnish, and an in depth use of acoustic and geometrical principles in design.
 ## Antonio and Girolamo Amati
-Andrea Amati was succeeded by his sons Antonio Amati ( –1607) and Girolamo Amati ( –1630). "The Brothers Amati", as they were known, implemented far-reaching innovations in design, including the perfection of the shape of the f-holes. They are also thought to have pioneered the modern alto format of viola, in contrast to older tenor violas, but the widespread belief that they were the first ones to do so
+Andrea Amati was succeeded by his sons Antonio Amati (–1607) and Girolamo Amati (–1630). "The Brothers Amati", as they were known, implemented far-reaching innovations in design, including the perfection of the shape of the f-holes. They are also thought to have pioneered the modern alto format of viola, in contrast to older tenor violas, but the widespread belief that they were the first ones to do so
 ## Nicolò Amati
 Nicolò Amati (3 December 1596 12 April 1684) was the son of Girolamo Amati. Often considered the most eminent violin maker of the family, he improved the model adopted by the rest of the Amatis and produced instruments capable of yielding greater power of tone. His pattern was unusually small, but he also made a wider model now known as the "Grand Amati", which have become his most sought-after violins.
 Of his pupils, the most famous were Antonio Stradivari and Andrea Guarneri, While the label on Stradivari's first known violin states that he was a pupil of Amati, the validity of his statement is questioned.
 ## Girolamo Amati (Hieronymus II)
 The last maker of the family was Nicolò's son, Girolamo Amati, known as Hieronymus II (26 February 1649 21 February 1740). He improved the arching of his father's instruments.
 ## Extant Amati instruments
-Amati instruments include some of the oldest extant examples of the violin family, dating to as far back as the mid-16th century. , they are only occasionally played in public.
+Amati instruments include some of the oldest extant examples of the violin family, dating to as far back as the mid-16th century., they are only occasionally played in public.
 ## United Kingdom
 Instruments in the UK include Andrea Amati violins from the set delivered to Charles IX of France in 1564.
 - Amati instruments at the Ashmolean Museum, Oxford.
@@ -37,7 +37,7 @@ Instruments in the UK include Andrea Amati violins from the set delivered to Cha
 - Violin,
 - Nicolò Amati:
 - Violin, 1669
-- Amati instruments at the National Music Museum (University of South Dakota) :
+- Amati instruments at the National Music Museum (University of South Dakota):
 - Andrea Amati:
 - "The King", circa 1545, the world's oldest extant cello
 - Viola, 1560
@@ -80,7 +80,7 @@ Tarisio
 Antonio & Girolamo Amati ca 1620
 Northern Italian viola attributed to Andrea Amati. Made, in our opinion, circa 1620 by a member of the Amati school. The head by another maker. The back is from one piece of slab cut maple with faint irregular flames. The sides are from slab cut maple similar to the back. The scroll is from quarter cut maple with faint narrow flames. The top is from two pieces of spruce with medium and narrow grain. The dimensions are somewhat reduced. The varnish has a golden brown color. Labelled "ANDREAS AMATIUS CREMONA 1567".
 Christie's
-Featured in .
+Featured in.
 ## The Violetta ca 1570
 Andrea Amati ca 1570
 Two-piece back. The painted decoration is the coat of arms of the Spanish crown. Top with two small wings in the lower bouts. Scroll not original. Labeled "Niccolaus & Antonius Fratres Amati, Cremonem Fes...1649."
@@ -90,12 +90,12 @@ Antonio & Girolamo Amati ca 1580–90
 This instrument was cut down in size around 1800 from an original length of about 47 cm. The ribs are painted with the inscription: "Non AEtesin Homine sed Virtus Consideramus".
 Although the instrument comes with a certificate from Simone F. Sacconi attributing it to the Brothers Amati circa 1620, both Charles Beare and Jacques Francais believe it to be a work of Andrea Amati, possibly completed by the Brothers Amati, in which case its date would be closer to 1580.
 Tarisio
-Featured in .
+Featured in.
 ## The Henry IV ca 1590
 Girolamo Amati ca 1590
 One-piece back, covered with a painting of the armorial bearings of Henry IV supported on each side by an angel. Top of spruce with an open and well-defined grain. Scroll: of faint narrow curl. Ribs of wood similar to back, inscribed in gilt letters "Dvo Proteci Tvnvs". Red-brown varnish.
 Tarisio
-Featured in .
+Featured in.
 ## The Crocfisso, The Medecia ca 1594
 Antonio & Girolamo Amati, ca 1594
 Commissioned for the Medici family, known as the 'Viola Medicea' or the 'Viola del Crocifisso' after the crucifix decoration on its back.
@@ -161,10 +161,10 @@ Tarisio
 - Antonio & Girolamo Amati ca 1620
 - Antonio & Girolamo Amati ca 1628
 ## In popular culture
-- Patrick O'Brian's fictional British sea captain Jack Aubrey is described as owning a "fiddle far above his station, an Amati no less", in The Surgeon's Mate. In the Wine-Dark Sea , book fifteen of the series, Stephen Maturin now has a Girolamo Amati and Aubrey a Guarneri.
-- In Satyajit Ray's short story Bosepukure Khoonkharapi , the fictional detective Feluda deduces that a character was murdered because he owned an Amati violin.
-- In the manga and anime series Gunslinger Girl , Henrietta carries an Amati violin case. It contains a Fabrique Nationale P90 when on a mission, otherwise it contains a real violin.
-- On the radio show, Yours Truly, Johnny Dollar , the January 1956 episode "The Ricardo Amerigo Matter" centered on a stolen Amati violin.
-- In the 2022 Cormac McCarthy novels, The Passenger and Stella Maris , Alicia Western purchases an Amati violin for more than $200,000 while she is in her mid- to late teens, paying in cash from money she inherited. In Stella Maris , she relates this to her psychiatrist while in a psychiatric hospital, describing the details of the purchase and some history of the Amati instruments. McCarthy, C., The Passenger and Stella Maris , New York: Knopf (2022).
+- Patrick O'Brian's fictional British sea captain Jack Aubrey is described as owning a "fiddle far above his station, an Amati no less", in The Surgeon's Mate. In the Wine-Dark Sea, book fifteen of the series, Stephen Maturin now has a Girolamo Amati and Aubrey a Guarneri.
+- In Satyajit Ray's short story Bosepukure Khoonkharapi, the fictional detective Feluda deduces that a character was murdered because he owned an Amati violin.
+- In the manga and anime series Gunslinger Girl, Henrietta carries an Amati violin case. It contains a Fabrique Nationale P90 when on a mission, otherwise it contains a real violin.
+- On the radio show, Yours Truly, Johnny Dollar, the January 1956 episode "The Ricardo Amerigo Matter" centered on a stolen Amati violin.
+- In the 2022 Cormac McCarthy novels, The Passenger and Stella Maris, Alicia Western purchases an Amati violin for more than $200,000 while she is in her mid- to late teens, paying in cash from money she inherited. In Stella Maris, she relates this to her psychiatrist while in a psychiatric hospital, describing the details of the purchase and some history of the Amati instruments. McCarthy, C., The Passenger and Stella Maris, New York: Knopf (2022).
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Amati

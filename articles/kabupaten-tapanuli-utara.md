@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Tapanuli Utara
 category: Kabupaten Tapanuli Utara
-summary: Kabupaten Tapanuli Utara (diakronimkan sebagai Taput ) (Surat Batak: ) adalah sebuah kabupaten yang berada di Provinsi Sumatera Utara, Indonesia dan ibu kotanya berada di Kecamatan Tarutung.
-tags: kabupaten tapanuli utara, kabupaten di sumatera utara, kabupaten, tapanuli, utara
+summary: Kabupaten Tapanuli Utara (diakronimkan sebagai Taput) (Surat Batak) adalah sebuah kabupaten yang berada di Provinsi Sumatera Utara, Indonesia dan ibu kotanya berada di Kecamatan Tarutung.
+tags: kabupaten di sumatera utara, kabupaten, tapanuli, utara
 ---
 
-Kabupaten Tapanuli Utara (diakronimkan sebagai Taput ) (Surat Batak: ) adalah sebuah kabupaten yang berada di Provinsi Sumatera Utara, Indonesia dan ibu kotanya berada di Kecamatan Tarutung. Jumlah penduduk Kabupaten Tapanuli Utara akhir tahun 2024 sebanyak 331.475 jiwa, dengan kepadatan penduduk 87 jiwa/km2 dan kabupaten ini merupakan kawasan yang mayoritas penduduknya adalah etnis Batak (Batak Toba).
+Kabupaten Tapanuli Utara (diakronimkan sebagai Taput) (Surat Batak) adalah sebuah kabupaten yang berada di Provinsi Sumatera Utara, Indonesia dan ibu kotanya berada di Kecamatan Tarutung. Jumlah penduduk Kabupaten Tapanuli Utara akhir tahun 2024 sebanyak 331.475 jiwa, dengan kepadatan penduduk 87 jiwa/km2 dan kabupaten ini merupakan kawasan yang mayoritas penduduknya adalah etnis Batak (Batak Toba).
 Sebelum dimekarkan, Kabupaten Dairi, Kabupaten Toba (sebelumnya bernama Kabupaten Toba Samosir), dan Kabupaten Humbang Hasundutan adalah bagian dari Kabupaten Tapanuli Utara.
 - Onder Afdeling Silindung (Wilayah Silindung) ibu kotanya Tarutung.
 - Onder Afdeling Hoovlakte Van Toba (Wilayah Humbang) ibu kotanya Siborongborong.

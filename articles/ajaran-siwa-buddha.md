@@ -2,7 +2,7 @@
 title: Ajaran Siwa-Buddha
 category: Hindu
 summary: Ajaran Siwa-Buddha adalah campuran (sinkretisme) agama Hindu dan Buddha di Indonesia.
-tags: hindu, sekte hindu, aliran buddhisme, ajaran, buddha
+tags: sekte hindu, aliran buddhisme, ajaran, buddha
 ---
 
 Ajaran Siwa-Buddha adalah campuran (sinkretisme) agama Hindu dan Buddha di Indonesia. Pada zaman Majapahit ajaran Siwa dan Buddha berpadu menjadi satu, dan ini bisa dilihat dalam beberapa karya sastra antara lain Kakawin Sutasoma dan Kakawin Arjunawijaya. Pada zaman sekarang di pulau Bali dan Lombok, ajaran Hindu Dharma yang beraliran Siwa dan ajaran Buda (Siwa-Buddha) ini dianggap sebagai dua mazhab berbeda dari satu agama yang sama. Di Bali ada sebuah desa yang bernama Budakeling di Kabupaten Karangasem, yang mana seluruh penduduknya menganut mazhab ini.

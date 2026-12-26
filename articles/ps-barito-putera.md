@@ -1,11 +1,11 @@
 ---
 title: PS Barito Putera
 category: Klub sepak bola di Kalimantan Selatan
-summary: Persatuan Sepak Bola Barito Putera (biasa disebut sebagai PS Barito Putera , atau hanya Barito Putera saja) adalah klub sepak bola profesional Indonesia yang berbasis di Kota Banjarmasin, Kalimantan Selatan.
-tags: klub sepak bola di kalimantan selatan, klub sepak bola indonesia, kota banjarmasin, barito, putera
+summary: Persatuan Sepak Bola Barito Putera (biasa disebut sebagai PS Barito Putera, atau hanya Barito Putera saja) adalah klub sepak bola profesional Indonesia yang berbasis di Kota Banjarmasin, Kalimantan Selatan.
+tags: klub sepak bola indonesia, kota banjarmasin, barito, putera
 ---
 
-Persatuan Sepak Bola Barito Putera (biasa disebut sebagai PS Barito Putera , atau hanya Barito Putera saja) adalah klub sepak bola profesional Indonesia yang berbasis di Kota Banjarmasin, Kalimantan Selatan. Barito Putera bermain di Kejuaraan mulai musim 2025-26 karena hanya mampu duduk di posisi 17 klasemen di akhir musim Liga 1 musim 2024-25.
+Persatuan Sepak Bola Barito Putera (biasa disebut sebagai PS Barito Putera, atau hanya Barito Putera saja) adalah klub sepak bola profesional Indonesia yang berbasis di Kota Banjarmasin, Kalimantan Selatan. Barito Putera bermain di Kejuaraan mulai musim 2025-26 karena hanya mampu duduk di posisi 17 klasemen di akhir musim Liga 1 musim 2024-25.
 Barito Putera didirikan pada tahun 1988 dan bermarkas di Stadion 17 Mei yang terletak di Kota Banjarmasin dan juga bermarkas di Stadion Demang Lehman yang terletak di Kabupaten Banjar.
 ## Sejarah
 ## Masa Awal
@@ -43,9 +43,9 @@ Indonesia Soccer Championship A merupakan kompetisi tidak resmi menggantikan Ind
 Liga 1 2020-21 dihentikan karena terjadi pandemi Covid-19
 ## Prestasi
 - Divisi Utama Liga Indonesia
-- Juara (1) : 2011-12
+- Juara (1): 2011-12
 - Divisi Dua Liga Indonesia
-- Juara (1) : 2008-09
+- Juara (1): 2008-09
 ## Ranking Klub
 Ranking Klub Dunia
 Ranking Klub Asia

@@ -2,7 +2,7 @@
 title: Kombinasi dan permutasi
 category: Kombinatorika
 summary: Kombinasi adalah menggabungkan beberapa objek dari suatu grup tanpa memperhatikan urutan. Di dalam kombinasi, urutan tidak diperhatikan.
-tags: kombinatorika, kombinasi, permutasi
+tags: kombinasi, permutasi
 ---
 
 Kombinasi adalah menggabungkan beberapa objek dari suatu grup tanpa memperhatikan urutan. Di dalam kombinasi, urutan tidak diperhatikan.
@@ -21,10 +21,10 @@ di mana n adalah banyaknya objek yang dapat dipilih dan k adalah jumlah yang har
 Sebagai contoh, jika kamu memiliki huruf A, B, C, dan D dan kamu ingin mencari tahu ada berapa cara untuk menyusunnya dalam suatu grup yang berisi tiga angka maka kamu akan menemukan bahwa ada 4 3 atau 64 cara untuk menyusunnya. Beberapa cara untuk menyusunnya adalah: AAA, BBB, CCC, DDD, ABB, CBB, DBB, dst.
 ## Permutasi tanpa pengulangan
 Jika urutan diperhatikan dan setiap objek yang tersedia hanya bisa dipilih atau dipakai sekali maka jumlah permutasi yang ada adalah:
-di mana n adalah jumlah objek yang dapat kamu pilih, k adalah jumlah yang harus dipilih dan ! adalah simbol faktorial.
+di mana n adalah jumlah objek yang dapat kamu pilih, k adalah jumlah yang harus dipilih dan! adalah simbol faktorial.
 Sebagai contoh, ada sebuah pemungutan suara dalam suatu organisasi. Kandidat yang bisa dipilih ada lima orang. Yang mendapat suara terbanyak akan diangkat menjadi ketua organisasi tersebut. Yang mendapat suara kedua terbanyak akan diangkat menjadi wakil ketua. Dan yang mendapat suara ketiga terbanyak akan menjadi sekretaris. Ada berapa banyak hasil pemungutan suara yang mungkin terjadi? Dengan menggunakan rumus di atas maka ada 5!/(5-3)! = 60 permutasi.
 Umpamakan jika n = k (yang menandakan bahwa jumlah objek yang bisa dipilih sama dengan jumlah yang harus dipilih) maka rumusnya menjadi:
-- , karena 0! = 1! = 1
+-, karena 0! = 1! = 1
 Sebagai contoh, ada lima kotak kosong yang tersedia. Kelima kotak kosong itu harus diisi (tidak boleh ada yang kosong). Kelima kotak kosong itu hanya boleh diisi dengan angka 1,2,3,4,5. Ada berapa banyak cara untuk mengisi kotak kosong? Dengan menggunakan rumus n! maka ada 5! = 120 permutasi.
 ## Rumus Kombinasi
 ## Kombinasi pengulangan

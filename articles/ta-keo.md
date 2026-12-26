@@ -1,11 +1,11 @@
 ---
 title: Ta Keo
 category: Candi di Kamboja
-summary: Ta Keo ( ) adalah candi berbentuk gunung di kota kuno Angkor, Kamboja. Mungkin candi ini adalah candi pertama di Kerajaan Khmer yang dibangun seluruhnya dari bahan batu pasir.
-tags: candi di kamboja
+summary: Ta Keo adalah candi berbentuk gunung di kota kuno Angkor, Kamboja. Mungkin candi ini adalah candi pertama di Kerajaan Khmer yang dibangun seluruhnya dari bahan batu pasir.
+tags:
 ---
 
-Ta Keo ( ) adalah candi berbentuk gunung di kota kuno Angkor, Kamboja. Mungkin candi ini adalah candi pertama di Kerajaan Khmer yang dibangun seluruhnya dari bahan batu pasir.
+Ta Keo adalah candi berbentuk gunung di kota kuno Angkor, Kamboja. Mungkin candi ini adalah candi pertama di Kerajaan Khmer yang dibangun seluruhnya dari bahan batu pasir.
 ## Situs
 Ta Keo adalah candi kerajaan pada masa pemerintahan raja Jayawarman V, putra Rajendrawarman, yang membangun candit Pre Rup. Seperti Pre Rup, candi ini memiliki lima menara tempat suci disusun dengan satu menara dikelilingi empat menara lainnya dalam susunan kwinkunks di pelataran puncaknya. Struktur candi ini berupa piramida bertingkat dengan lima undakan dengan teras-teras yang bersusun dan dikelilingi parit. Struktur seperti ini secara simbolis melambangkan Gunung Meru, tempat bersemayamnya para dewa. Bangunan ini terkesan masif dan besar karena dinding luarnya banyak yang dibiarkan polos, tampaknya ketika kerja pengukiran dimulai, proyek pembangunan candi ini malah dihentikan, meskipun demikian candi ini menampilkan keterampilan luarbiasa dalam menerapkan efek perspektif. Candi ini disebut sebagai candi bergaya Khleang.
 Sumbu utama candi ini adalah poros Timur-Barat dan sebuah jalan sepanjang 500 meter menghubungkan gerbang timur candi dengan pelabuhan di tepi Baray Timur, yang sangat terkait dengan cfandi Ta Keo. Tparit keliling kini sudah kering dan tidak ada, aslinya berukuran 255 m by 195 m.

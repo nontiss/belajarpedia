@@ -1,11 +1,11 @@
 ---
 title: Sheikh Muszaphar Shukor
 category: Kelahiran 1972
-summary: Sheikh Muszaphar Shukor Al Masrie bin Sheikh Mustapha ( ) adalah seorang pakar kesehatan Malaysia. Beliau merupakan orang Malaysia pertama yang pergi ke luar angkasa, diumumkan oleh Perdana Menteri Abdullah Badawi pada 25 September 2007.
-tags: kelahiran 1972, antariksawan malaysia, tokoh malaysia, sheikh, muszaphar
+summary: Sheikh Muszaphar Shukor Al Masrie bin Sheikh Mustapha adalah seorang pakar kesehatan Malaysia. Beliau merupakan orang Malaysia pertama yang pergi ke luar angkasa, diumumkan oleh Perdana Menteri Abdullah Badawi pada 25 September 2007.
+tags: antariksawan malaysia, tokoh malaysia, sheikh, muszaphar
 ---
 
-Sheikh Muszaphar Shukor Al Masrie bin Sheikh Mustapha ( ) adalah seorang pakar kesehatan Malaysia. Beliau merupakan orang Malaysia pertama yang pergi ke luar angkasa, diumumkan oleh Perdana Menteri Abdullah Badawi pada 25 September 2007.
+Sheikh Muszaphar Shukor Al Masrie bin Sheikh Mustapha adalah seorang pakar kesehatan Malaysia. Beliau merupakan orang Malaysia pertama yang pergi ke luar angkasa, diumumkan oleh Perdana Menteri Abdullah Badawi pada 25 September 2007.
 Ia, bersama Yuri Malenchenko (Rusia) dan Peggy Whitson (AS), telah lepas landas pada 10 Oktober 2007 dengan Soyuz TMA-11 yang diluncurkan menuju Stasiun Luar Angkasa Internasional (ISS) dalam program kerjasama dengan Rusia dan akan kembali ke Bumi bersama Fyodor Yurchikhin dan Oleg Kotov.
 ## Biodata
 Ia dilahirkan di Kuala Lumpur, Malaysia, Sheikh Muszaphar menamatkan pendidikan sekolah tinggi di MARA di Muar, kemudian melanjutkan ke Kolej Perubatan Kasturba, Manipal. Ia menjadi doktor ortopedi di Universiti Kebangsaan Malaysia, dan sebelum itu di Hospital Seremban (1998), Hospital Besar Kuala Lumpur (1999), dan Hospital Selayang (2000-2001).

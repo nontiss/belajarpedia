@@ -1,13 +1,13 @@
 ---
 title: Selai kacang tanah
 category: Reka cipta Kanada
-summary: Selai kacang tanah , mentega kacang tanah ( ), atau pindakas ( ) adalah makanan dibuat dari kacang tanah yang disangrai dan dihaluskan setelah diberi gula dan garam.
-tags: reka cipta kanada, selai, hidangan kacang tanah, kacang, tanah
+summary: Selai kacang tanah, mentega kacang tanah, atau pindakas adalah makanan dibuat dari kacang tanah yang disangrai dan dihaluskan setelah diberi gula dan garam.
+tags: selai, hidangan kacang tanah, kacang, tanah
 ---
 
-Selai kacang tanah , mentega kacang tanah ( ), atau pindakas ( ) adalah makanan dibuat dari kacang tanah yang disangrai dan dihaluskan setelah diberi gula dan garam. Selai kacang tanah dijual dalam kemasan toples plastik atau gelas dengan berbagai macam variasi rasa. Jenis selai kacang tanah yang halus disebut creamy atau smooth , sedangkan selai kacang tanah yang ditambah kacang tanah yang digiling kasar disebut crunchy . Variasi lain berupa selai kacang tanah dicampur coklat dan honey roasted yang mengandung madu.
+Selai kacang tanah, mentega kacang tanah, atau pindakas adalah makanan dibuat dari kacang tanah yang disangrai dan dihaluskan setelah diberi gula dan garam. Selai kacang tanah dijual dalam kemasan toples plastik atau gelas dengan berbagai macam variasi rasa. Jenis selai kacang tanah yang halus disebut creamy atau smooth, sedangkan selai kacang tanah yang ditambah kacang tanah yang digiling kasar disebut crunchy. Variasi lain berupa selai kacang tanah dicampur coklat dan honey roasted yang mengandung madu.
 Selai kacang tanah merupakan makanan populer di seluruh dunia, sedangkan di Eropa selai kacang tanah bersaingan dengan selai hazelnut merek nutella. Selai kacang tanah digunakan sebagai olesan roti, permen rasa kacang tanah, dan perasa pada kue kering rasa kacang tanah.
-Selai kacang tanah sangat enak dimakan dengan selai buah yang disebut jelly. Sandwich dengan paduan selai kacang tanah dan jelly disebut di Amerika Serikat sebagai peanut butter and jelly sandwich .
+Selai kacang tanah sangat enak dimakan dengan selai buah yang disebut jelly. Sandwich dengan paduan selai kacang tanah dan jelly disebut di Amerika Serikat sebagai peanut butter and jelly sandwich.
 Pada orang yang mengidap alergi kacang tanah, selai kacang tanah bisa memicu reaksi alergi akut anafilaksis dan kematian.
 Selai kacang bisa juga dibuat dari kacang almond, kacang mede dan hazelnut.
 ## Sejarah
@@ -23,10 +23,10 @@ Kacang tanah dengan biji kacang berukuran kecil cocok untuk dibuat minyak kacang
 Setelah dipanen, kacang tanah dikirim ke pabrik untuk diperiksa dan dipanggang di dalam oven. Setelah dioven, kacang tanah segera didinginkan dengan tiupan angin agar tidak terlalu matang, maksudnya agar warna tidak berubah dan kadar minyak tidak berkurang.
 Kulit kacang tanah yang sudah matang dibuang dengan cara menggesek-gesekkan kacang di antara ban dari karet. Biji kacang kemudian dibelah dua untuk mengeluarkan tunas dan dikirim ke penggilingan setelah dibersihkan dan disortir.
 Kacang tanah digiling sebanyak dua kali. Gilingan pertama membuat kacang menjadi butiran-butiran kecil dan diteruskan dengan gilingan kedua setelah ditambah garam, gula dan zat penstabil agar minyak tidak keluar. Selai kacang tradisional biasanya tidak mengandung zat penstabil, akibatnya minyak keluar dari selai kacang yang telah disimpan beberapa lama. Selai kacang tanpa zat penstabil harus disimpan di dalam lemari es agar minyak tidak keluar.
-Di Amerika Serikat, selai kacang ( peanut butter ) harus mengandung 90% kacang tanah dan tidak diizinkan menggunakan pemanis buatan, bahan pewarna, dan zat pengawet. Beberapa merek selai kacang yang menawarkan produk rendah kalori dan rendah lemak menyebutnya sebagai peanut spread .
+Di Amerika Serikat, selai kacang (peanut butter) harus mengandung 90% kacang tanah dan tidak diizinkan menggunakan pemanis buatan, bahan pewarna, dan zat pengawet. Beberapa merek selai kacang yang menawarkan produk rendah kalori dan rendah lemak menyebutnya sebagai peanut spread.
 ## Jenis
-· Crunchy : Selainya diproses sebagian, dan dapat terlihat serpihan-serpihan kacang yang telah digiling secara kasar
-· Halus : Kacang diproses sepenuhnya dan teksturnya halus dan homogen
+· Crunchy: Selainya diproses sebagian, dan dapat terlihat serpihan-serpihan kacang yang telah digiling secara kasar
+· Halus: Kacang diproses sepenuhnya dan teksturnya halus dan homogen
 Selain itu, selai kacang majemuk juga ada, yang biasanya dicampur dengan coklat, jeli buah, susu kental manis, herba aromatik, vanila, dan lainnya.
 Di Amerika Serikat, setiap produk yang dijual dengan nama selai kacang harus ada kandungan kacang lebih dari 90%, 10% sisanya adalah bahan-bahan tambahan, seperti garam, pemanis, pengawet atau pewarna. Beberapa merek menjual krim ini tanpa pengemulsi; Tujuannya adalah untuk menyatukan minyak kacang tanah dan pasta kacangnya. Jika tidak ada, mentega harus sering diaduk atau dikocok untuk menyatukan kedua komponen. Selai kacang biasanya dimaniskan dengan gula putih, tetapi versi lain menyarankan melakukannya dengan gula tebu atau gula palem, madu, sirop, pemanis, stevia; dua yang terakhir ini, untuk mengurangi jumlah karbohidrat sederhana.
 ## Ekologis

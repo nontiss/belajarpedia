@@ -1,12 +1,12 @@
 ---
 title: Etanol
 category: Alkohol primer
-summary: Etanol , disebut juga etil alkohol , alkohol murni , alkohol absolut , atau alkohol saja, adalah cairan yang mudah menguap, mudah terbakar, tak berwarna, dan merupakan alkohol yang paling sering digunakan dalam kehidupan sehari-hari.
-tags: artikel chembox dan drugbox dengan templat chemobot yang rusak, alkohol primer, alkanol, etanol
+summary: Etanol, disebut juga etil alkohol, alkohol murni, alkohol absolut, atau alkohol saja, adalah cairan yang mudah menguap, mudah terbakar, tak berwarna, dan merupakan alkohol yang paling sering digunakan dalam kehidupan sehari-hari.
+tags: artikel chembox dan drugbox dengan templat chemobot yang rusak, alkanol, etanol
 ---
 
-Etanol , disebut juga etil alkohol , alkohol murni , alkohol absolut , atau alkohol saja, adalah cairan yang mudah menguap, mudah terbakar, tak berwarna, dan merupakan alkohol yang paling sering digunakan dalam kehidupan sehari-hari. Senyawa ini merupakan obat psikoaktif dan dapat ditemukan pada minuman beralkohol dan termometer modern. Etanol adalah salah satu obat rekreasi yang paling tua.
-Etanol termasuk ke dalam alkohol rantai tunggal, dengan rumus kimia C 2 H 5 OH dan rumus empiris C 2 H 6 O. Etanol merupakan isomer konstitusional dari dimetil eter. Etanol sering disingkat menjadi EtOH , dengan "Et" merupakan singkatan dari gugus etil (C 2 H 5 ).
+Etanol, disebut juga etil alkohol, alkohol murni, alkohol absolut, atau alkohol saja, adalah cairan yang mudah menguap, mudah terbakar, tak berwarna, dan merupakan alkohol yang paling sering digunakan dalam kehidupan sehari-hari. Senyawa ini merupakan obat psikoaktif dan dapat ditemukan pada minuman beralkohol dan termometer modern. Etanol adalah salah satu obat rekreasi yang paling tua.
+Etanol termasuk ke dalam alkohol rantai tunggal, dengan rumus kimia C 2 H 5 OH dan rumus empiris C 2 H 6 O. Etanol merupakan isomer konstitusional dari dimetil eter. Etanol sering disingkat menjadi EtOH, dengan "Et" merupakan singkatan dari gugus etil (C 2 H 5).
 Fermentasi gula menjadi etanol merupakan salah satu reaksi organik paling awal yang pernah dilakukan manusia. Efek dari konsumsi etanol yang memabukkan juga telah diketahui sejak dulu. Pada zaman modern, etanol yang ditujukan untuk kegunaan industri sering kali dihasilkan dari etilena.
 Etanol banyak digunakan sebagai pelarut berbagai bahan kimia yang ditujukan untuk konsumsi dan kegunaan manusia, misalnya pada parfum, perasa, pewarna makanan, dan obat-obatan. Dalam bidang kimia, etanol merupakan pelarut yang penting sekaligus bahan baku (stok umpan) untuk sintesis senyawa kimia lainnya. Secara historis, etanol telah lama digunakan sebagai bahan bakar.
 ## Sejarah
@@ -25,12 +25,12 @@ Ikatan hidrogen menyebabkan etanol murni sangat higroskopis, sedemikiannya ia ak
 Penambahan beberapa persen etanol dalam air akan menurunkan tegangan permukaan air secara drastis. Campuran etanol dengan air yang lebih dari 50% etanol bersifat mudah terbakar dan mudah menyala. Campuran yang kurang dari 50% etanol juga dapat menyala apabila larutan tersebut dipanaskan terlebih dahulu.
 Indeks refraksi etanol adalah 1,36242 (pada λ =589,3 nm dan 18,35 °C). Hidrogen klorida dengan keberadaan seng klorida dikenal sebagai reagen Lucas.
 - CH 3 CH 2 OH + HBr → CH 3 CH 2 Br + H 2 O
-Reaksi dengan HBr memerlukan proses refluks dengan katalis asam sulfat. )
+Reaksi dengan HBr memerlukan proses refluks dengan katalis asam sulfat.
 ## Pembuatan
 Etanol dapat diproduksi secara petrokimia melalui hidrasi etilena ataupun secara biologis melalaui fermentasi gula dengan ragi.
 ## Hidrasi etilena
 Etanol yang digunakan untuk kebutuhan industri sering kali dibuat dari senyawa petrokimia, utamanya adalah melalui hidrasi etilena:
-- C 2 H 4 (g) + H 2 O (g) → CH 3 CH 2 OH (l) .
+- C 2 H 4 (g) + H 2 O (g) → CH 3 CH 2 OH (l).
 Katalisa yang digunakan umumnya adalah asam fosfat. Katalis ini digunakan pertama kali untuk produksi skala besar etanol oleh Shell Oil Company pada tahun 1947. Reaksi ini dijalankan dengan tekanan uap berlebih pada suhu 300 °C.
 Proses lama yang pernah digunakan pada tahun 1930 oleh Union Carbide adalah dengan menghidrasi etilena secara tidak langsung dengan mereaksikannya dengan asam sulfat pekat untuk mendapatkan etil sulfat. Etil sulfat kemudian dihidrolisis dan menghasilkan etanol:
 Untuk menghasilkan etanol dari bahan-bahan pati, misalnya serealia, pati tersebut haruslah diubah terlebih dahulu menjadi gula. Dalam pembuatan bir, ini dapat dilakukan dengan merendam biji gandum dalam air dan membiarkannya berkecambah. Biji gandum yang beru berkecambah tersebut akan menghasilkan enzim amilase. Biji kecambah gandum ditumbuk, dan amilase yang ada akan mengubah pati menjadi gula.
@@ -45,6 +45,6 @@ Etanol telah banyak dibuktikan menyebabkan kelainan pada metabolisme lipoprotein
 - The National Institute on Alcohol Abuse and Alcoholism maintains a database of alcohol-related health effects. ETOH Archival Database (1972–2003) Alcohol and Alcohol Problems Science Database.
 - Boyce, John M., and Pittet Didier. (2003). "Hand Hygiene in Healthcare Settings". Centers for Disease Control, Atlanta, Georgia, United States.
 - Sci-toys website explanation of US denatured alcohol designations
-- Smith, M.G., and M. Snyder. (2005). "Ethanol-induced virulence of Acinetobacter baumannii ". American Society for Microbiology meeting . Volume 1 June 5 – June 9. Atlanta.
+- Smith, M.G., and M. Snyder. (2005). "Ethanol-induced virulence of Acinetobacter baumannii ". American Society for Microbiology meeting. Volume 1 June 5 – June 9. Atlanta.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Etanol

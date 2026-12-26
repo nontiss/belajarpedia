@@ -1,11 +1,11 @@
 ---
 title: Johannes Hevelius
 category: Astronom
-summary: Johannes Hevelius (Bahasa Latin), juga dikenal sebagai Johann Hewelke , Johannes Höwelcke atau Johannes Hewel (dalam Bahasa Jerman), atau Jan Heweliusz (dalam Bahasa Polandia) adalah seorang anggota dewan dan wali kota Danzig (Gdańsk), Pola
-tags: astronom, johannes, hevelius
+summary: Johannes Hevelius (Bahasa Latin), juga dikenal sebagai Johann Hewelke, Johannes Höwelcke atau Johannes Hewel (dalam Bahasa Jerman), atau Jan Heweliusz (dalam Bahasa Polandia) adalah seorang anggota dewan dan wali kota Danzig (Gdańsk), Pola
+tags: johannes, hevelius
 ---
 
-Johannes Hevelius (Bahasa Latin), juga dikenal sebagai Johann Hewelke , Johannes Höwelcke atau Johannes Hewel (dalam Bahasa Jerman), atau Jan Heweliusz (dalam Bahasa Polandia) adalah seorang anggota dewan dan wali kota Danzig (Gdańsk), Polandia.
+Johannes Hevelius (Bahasa Latin), juga dikenal sebagai Johann Hewelke, Johannes Höwelcke atau Johannes Hewel (dalam Bahasa Jerman), atau Jan Heweliusz (dalam Bahasa Polandia) adalah seorang anggota dewan dan wali kota Danzig (Gdańsk), Polandia.
 Sebagai astronom ia memperoleh reputasi sebagai " perintis topografi Bulan ".
 ## Latar belakang
 Johannes Hevelius lahir pada 28 Januari 1611, ayahnya adalah Abraham Hewelke (1576-1649), dan ibunya bernama Kordula Hecker (1576-1655). Mereka adalah keluarga pedagang brewery kaya berasal dari Bohemia.

@@ -1,13 +1,13 @@
 ---
 title: Ajaran Samin
 category: Agama di Indonesia
-summary: Ajaran Samin (disebut juga Pergerakan Samin atau Saminisme ) adalah salah satu kepercayaan yang ada di Pulau Jawa Indonesia.
-tags: agama di indonesia, kepercayaan tradisional indonesia, gerakan agama baru, ajaran, samin
+summary: Ajaran Samin (disebut juga Pergerakan Samin atau Saminisme) adalah salah satu kepercayaan yang ada di Pulau Jawa Indonesia.
+tags: kepercayaan tradisional indonesia, gerakan agama baru, ajaran, samin
 ---
 
-Ajaran Samin (disebut juga Pergerakan Samin atau Saminisme ) adalah salah satu kepercayaan yang ada di Pulau Jawa Indonesia.
-Samin Surosentiko Merupakan Tokoh Terkenal yang mengajarkan sedulur sikep , di mana mereka mengobarkan semangat perlawanan terhadap Belanda dalam bentuk lain di luar kekerasan. Bentuk yang dilakukan adalah menolak membayar pajak, menolak segala peraturan yang dibuat pemerintah kolonial. Masyarakat ini acap memusingkan pemerintah Belanda maupun penjajahan Jepang karena sikap itu, sikap yang hingga sekarang dianggap menjengkelkan oleh kelompok di luarnya.
-Masyarakat Samin sendiri juga mengisolasi diri hingga baru pada tahun '70-an, mereka baru tahu Indonesia telah merdeka. Kelompok Samin ini tersebar sampai Jawa Tengah, tetapi konsentrasi terbesarnya berada di kawasan Blora dan Bojonegoro, yang masing-masing bermukim di perbatasan kedua wilayah Jawa Tengah dan Jawa Timur. Jumlah mereka tidak banyak dan tinggal di kawasan pegunungan Kendeng di perbatasan dua provinsi Jawa Tengah dan Jawa Timur. Kelompok Samin lebih suka disebut wong sikep , karena kata samin bagi mereka mengandung makna negatif. Orang luar Samin sering menganggap mereka sebagai kelompok yang lugu, tidak suka mencuri, menolak membayar pajak, dan acap menjadi bahan lelucon terutama di kalangan masyarakat Bojonegoro. Pokok ajaran Samin Surosentiko, yang nama aslinya Raden Kohar, kelahiran Desa Ploso Kedhiren, Randublatung, tahun 1859, dan meninggal saat diasingkan ke Padang, 1914.
+Ajaran Samin (disebut juga Pergerakan Samin atau Saminisme) adalah salah satu kepercayaan yang ada di Pulau Jawa Indonesia.
+Samin Surosentiko Merupakan Tokoh Terkenal yang mengajarkan sedulur sikep, di mana mereka mengobarkan semangat perlawanan terhadap Belanda dalam bentuk lain di luar kekerasan. Bentuk yang dilakukan adalah menolak membayar pajak, menolak segala peraturan yang dibuat pemerintah kolonial. Masyarakat ini acap memusingkan pemerintah Belanda maupun penjajahan Jepang karena sikap itu, sikap yang hingga sekarang dianggap menjengkelkan oleh kelompok di luarnya.
+Masyarakat Samin sendiri juga mengisolasi diri hingga baru pada tahun '70-an, mereka baru tahu Indonesia telah merdeka. Kelompok Samin ini tersebar sampai Jawa Tengah, tetapi konsentrasi terbesarnya berada di kawasan Blora dan Bojonegoro, yang masing-masing bermukim di perbatasan kedua wilayah Jawa Tengah dan Jawa Timur. Jumlah mereka tidak banyak dan tinggal di kawasan pegunungan Kendeng di perbatasan dua provinsi Jawa Tengah dan Jawa Timur. Kelompok Samin lebih suka disebut wong sikep, karena kata samin bagi mereka mengandung makna negatif. Orang luar Samin sering menganggap mereka sebagai kelompok yang lugu, tidak suka mencuri, menolak membayar pajak, dan acap menjadi bahan lelucon terutama di kalangan masyarakat Bojonegoro. Pokok ajaran Samin Surosentiko, yang nama aslinya Raden Kohar, kelahiran Desa Ploso Kedhiren, Randublatung, tahun 1859, dan meninggal saat diasingkan ke Padang, 1914.
 ## Ajaran
 Pengikut ajaran Samin mempunyai lima ajaran:
 - Belajar Di Rumah (Tidak Bersekolah Di Luar),
@@ -28,7 +28,7 @@ Pokok ajaran Samin adalah sebagai berikut:
 ## Kebudayaan
 Sebagaimana paham lain yang dianggap oleh pendukungnya sebagai agama, orang Samin juga memiliki "kitab suci". "Kitab suci"' itu adalah Serat Jamus Kalimasada yang terdiri atas beberapa buku, antara lain Serat Punjer Kawitan, Serat Pikukuh Kasajaten, Serat Uri-uri Pambudi, Serat Jati Sawit, Serat Lampahing Urip, dan merupakan nama-nama kitab yang amat populer dan dimuliakan oleh orang Samin.
 Ajaran dalam buku Serat Pikukuh Kasajaten (pengukuhan kehidupan sejati) ditulis dalam bentuk puisi tembang, yaitu suatu genre puisi tradisional kesusasteraan Jawa.
-Dengan mempedomani kitab itulah, orang Samin hendak membangun sebuah negara batin yang jauh dari sikap drengki srei, tukar padu, dahpen kemeren . Sebaliknya, mereka hendak mewujudkan perintah " Lakonana sabar trokal. Sabare dieling-eling. Trokali dilakoni ."
+Dengan mempedomani kitab itulah, orang Samin hendak membangun sebuah negara batin yang jauh dari sikap drengki srei, tukar padu, dahpen kemeren. Sebaliknya, mereka hendak mewujudkan perintah " Lakonana sabar trokal. Sabare dieling-eling. Trokali dilakoni."
 ## Sikap
 Walaupun masa penjajahan Belanda dan Jepang telah berakhir, orang Samin tetap menilai pemerintah Indonesia saat itu tidak jujur. Oleh karenanya, ketika menikah mereka tidak mencatatkan dirinya baik di Kantor Urusan Agama/(KUA) atau di catatan sipil.
 Secara umum, perilaku orang Samin/ 'Sikep' sangat jujur dan polos tetapi kritis.

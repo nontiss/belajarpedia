@@ -1,11 +1,11 @@
 ---
 title: Badan Antidoping Dunia
 category: Organisasi olahraga internasional
-summary: Badan Antidoping Dunia ( , disingkat WADA ; , AMA) adalah sebuah badan yang dibentuk atas prakarsa Komite Olimpiade Internasional (IOC) pada 10 November 1999 di Lausanne, Swiss untuk memerangi penggunaan obat-obatan terlarang dalam olahraga
-tags: organisasi olahraga internasional, badan, antidoping, dunia
+summary: Badan Antidoping Dunia (disingkat WADA, AMA) adalah sebuah badan yang dibentuk atas prakarsa Komite Olimpiade Internasional (IOC) pada 10 November 1999 di Lausanne, Swiss untuk memerangi penggunaan obat-obatan terlarang dalam olahraga
+tags: badan, antidoping, dunia
 ---
 
-Badan Antidoping Dunia ( , disingkat WADA ; , AMA) adalah sebuah badan yang dibentuk atas prakarsa Komite Olimpiade Internasional (IOC) pada 10 November 1999 di Lausanne, Swiss untuk memerangi penggunaan obat-obatan terlarang dalam olahraga. Ketuanya sekarang ini adalah Richard Pound, mantan wakil presiden IOC. Dalam suatu pemungutan suara tahun 2001, WADA memutuskan untuk memindahkan markasnya ke Montreal, Kanada.
+Badan Antidoping Dunia (disingkat WADA, AMA) adalah sebuah badan yang dibentuk atas prakarsa Komite Olimpiade Internasional (IOC) pada 10 November 1999 di Lausanne, Swiss untuk memerangi penggunaan obat-obatan terlarang dalam olahraga. Ketuanya sekarang ini adalah Richard Pound, mantan wakil presiden IOC. Dalam suatu pemungutan suara tahun 2001, WADA memutuskan untuk memindahkan markasnya ke Montreal, Kanada.
 WADA membantu federasi-federasi olahraga untuk melakukan prosedur pengujian dan mengeluarkan daftar yang berisi substansi yang dilarang untuk dikonsumsi seorang atlet. WADA awalnya didanai oleh Komite Olimpiade Internasional. Sekarang ini IOC hanya mendanai setengah dari kebutuhan WADA yang setengahnya lagi berasal dari sejumlah negara.
 Pada 2004, sebuah peraturan anti-obat-obatan terlarang diimplementasikan oleh organisasi-organisasi olahraga sebelum Olimpiade Athena 2004 di Yunani dimulai, dengan demikian memberikan standardisasi peraturan dan regulasi anti-obat-obatan terlarang untuk semua cabang olahraga di seluruh negara untuk pertama kalinya.
 WADA pernah mengancam FIFA dengan meminta IOC untuk menghapus sepak bola dari cabang yang diperlombakan di Olimpiade menyusul sanksi yang diberikan FIFA kepada pemain sepak bola yang dianggap terlalu ringan, contohnya Adrian Mutu yang diberi sanksi 7 bulan dan Rio Ferdinand yang diberi sanksi 8 bulan.

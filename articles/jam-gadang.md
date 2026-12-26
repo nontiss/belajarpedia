@@ -2,7 +2,7 @@
 title: Jam Gadang
 category: Menara jam
 summary: Jam Gadang adalah menara jam setinggi 27 meter yang menjadi penanda atau ikon Kota Bukittinggi, Sumatera Barat, Indonesia. Namanya merupakan sebutan bahasa Minangkabau yang berarti "jam besar".
-tags: menara jam, markah tanah di indonesia, tempat wisata di kota bukittinggi, gadang
+tags: markah tanah di indonesia, tempat wisata di kota bukittinggi, gadang
 ---
 
 Jam Gadang adalah menara jam setinggi 27 meter yang menjadi penanda atau ikon Kota Bukittinggi, Sumatera Barat, Indonesia. Namanya merupakan sebutan bahasa Minangkabau yang berarti "jam besar". Menurut penelusuran penulis Rahmat Irfan Denas, pembangunannya dimulai pada 27 Mei 1926 dan diresmikan pada 25 Juli 1927.
@@ -10,7 +10,7 @@ Jam Gadang menjadi lokasi peristiwa penting pada masa sekitar kemerdekaan Indone
 Terdapat empat jam dengan diameter masing-masing 80 cm pada Jam Gadang. Jam tersebut digerakkan secara mekanik oleh mesin yang didatangkan langsung dari Rotterdam, Belanda melalui pelabuhan Teluk Bayur. Mesin jam dan permukaan jam terletak pada satu tingkat di bawah tingkat paling atas. Pada bagian lonceng tertera pabrik pembuat jam yaitu Vortmann Recklinghausen. Vortman adalah nama belakang pembuat jam, Benhard Vortmann, sedangkan Recklinghausen adalah nama kota di Jerman yang merupakan tempat diproduksinya mesin jam pada tahun 1892.
 ## Sejarah
 Jam Gadang dibangun pada 1925–1927 atas inisiatif Hendrik Roelof Rookmaaker, controleur atau sekretaris kota Fort de Kock (sekarang Kota Bukittinggi) pada masa pemerintahan Hindia Belanda. Seorang arsitek asal Koto Gadang, Yazid Rajo Mangkuto bertindak sebagai penanggung jawab pembangunan, sementara pelaksana pembangunan ditangani oleh Haji Moran dengan mandornya St. Gigi Ameh.
-Peletakan batu pertama pembangunan dilakukan oleh putra pertama Rookmaker yang pada saat itu masih berusia enam tahun. Pembangunannya menghabiskan biaya sekitar 15.000 Gulden di luar biaya upah pekerja sebesar 6.000 Gulden. Biaya itu bersumber dari Pasar Fonds , badan pengelola dan pengumpul pajak atas pasar-pasar di Bukittinggi.
+Peletakan batu pertama pembangunan dilakukan oleh putra pertama Rookmaker yang pada saat itu masih berusia enam tahun. Pembangunannya menghabiskan biaya sekitar 15.000 Gulden di luar biaya upah pekerja sebesar 6.000 Gulden. Biaya itu bersumber dari Pasar Fonds, badan pengelola dan pengumpul pajak atas pasar-pasar di Bukittinggi.
 Jam Gadang sedang dalam tahap kontruksi ketika terjadinya gempa bumi Padang Panjang pada Juni 1926. Gempa mengakibatkan bangunan menara miring 30 derajat sehingga diperbaiki seperti keadaan semula. Pada awal Februari 1927, Gubernur Jenderal Hindia Belanda Andries Cornelies Dirk de Graeff meninjau pembangunan Jam Gadang dalam kunjungannya ke Fort de Kock.
 Sejak didirikan, menara jam ini telah mengalami tiga kali perubahan pada bentuk atapnya. Awal didirikan pada masa pemerintahan Hindia Belanda, atapnya berbentuk bulat dengan patung ayam jantan menghadap ke arah timur di atasnya. Bentuk ini sebagai sindiran agar orang Kurai, Banuhampu, sampai Sungai Puar bangun pagi apabila ayam sudah berkokok.
 Pada masa pendudukan Jepang, bentuk atap diubah menyerupai Kuil Shinto. Pada 1953, setelah Indonesia merdeka, atap pada Jam Gadang diubah menjadi bentuk gonjong atau atap pada rumah adat Minangkabau, Rumah Gadang.

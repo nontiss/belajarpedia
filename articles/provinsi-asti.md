@@ -1,11 +1,11 @@
 ---
 title: Provinsi Asti
 category: Provinsi Asti
-summary: Provinsi Asti (bahasa Italia: Provincia di Asti ) adalah sebuah provinsi yang terletak di Region Piemonte, Italia. Luas wilayah Provinsi Asti adalah 1.511 km 2 . Ibu kota Provinsi Asti terletak di Kota Asti.
-tags: provinsi asti, provinsi di italia, provinsi
+summary: Provinsi Asti (bahasa Italia: Provincia di Asti) adalah sebuah provinsi yang terletak di Region Piemonte, Italia. Luas wilayah Provinsi Asti adalah 1.511 km 2. Ibu kota Provinsi Asti terletak di Kota Asti.
+tags: provinsi di italia, provinsi
 ---
 
-Provinsi Asti (bahasa Italia: Provincia di Asti ) adalah sebuah provinsi yang terletak di Region Piemonte, Italia. Luas wilayah Provinsi Asti adalah 1.511 km 2 . Ibu kota Provinsi Asti terletak di Kota Asti. Pada tahun 1992, jumlah penduduk di Provinsi Asti mencapai sebanyak 208.000 orang dan bertambah menjadi sebanyak 214.000 orang pada tahun 2006. Kawasan perbukitan di wilayah bagian selatan Provinsi Asti merupakan lahan perkebunan anggur varietas Moscato Blanco yang menghasilkan minuman anggur bersoda yaitu yaitu Asti Spumante dan Moscato d’Asti.
+Provinsi Asti (bahasa Italia: Provincia di Asti) adalah sebuah provinsi yang terletak di Region Piemonte, Italia. Luas wilayah Provinsi Asti adalah 1.511 km 2. Ibu kota Provinsi Asti terletak di Kota Asti. Pada tahun 1992, jumlah penduduk di Provinsi Asti mencapai sebanyak 208.000 orang dan bertambah menjadi sebanyak 214.000 orang pada tahun 2006. Kawasan perbukitan di wilayah bagian selatan Provinsi Asti merupakan lahan perkebunan anggur varietas Moscato Blanco yang menghasilkan minuman anggur bersoda yaitu yaitu Asti Spumante dan Moscato d’Asti.
 ## Wilayah administratif dan kondisi geografi
 Provinsi Asti dibentuk pada tahun 1935 dari hasil pemekaran wilayah Provinsi Alessandria dalam wilayah Italia. Luas wilayah Provinsi Asti adalah 1.511 km 2 atau sekitar 583 mil persegi. Wilayah Provinsi Asti termasuk bagian dari Region Piemonte yang terletak di bagian barat laut Italia. Ibu kota Provinsi Asti terletak di Kota Asti. Wilayah Provinsi Asti terbagi menjadi 120 komune. Sebagian besar wilayah Provinsi Asti merupakan perbukitan. Sungai utama yang mengalir di wilayah Provinsi Asti adalah sungai Po yang memiliki anak sungai dengan aliran juga melalui wilayah Provinsi Asti.
 ## Penduduk

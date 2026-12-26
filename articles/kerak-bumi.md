@@ -2,7 +2,7 @@
 title: Kerak Bumi
 category: Geologi
 summary: Kerak Bumi adalah lapisan terluar Bumi yang terbagi menjadi dua kategori, yaitu kerak samudra dan kerak benua. Kerak samudra mempunyai ketebalan sekitar 5–10 km sedangkan kerak benua mempunyai ketebalan sekitar 20–70 km.
-tags: geologi, tektonika lempeng, struktur bumi, kerak
+tags: tektonika lempeng, struktur bumi, kerak
 ---
 
 Kerak Bumi adalah lapisan terluar Bumi yang terbagi menjadi dua kategori, yaitu kerak samudra dan kerak benua. Kerak samudra mempunyai ketebalan sekitar 5–10 km sedangkan kerak benua mempunyai ketebalan sekitar 20–70 km. Penyusun kerak samudra yang utama adalah batuan basalt, sedangkan batuan penyusun kerak benua yang utama adalah granit, yang tidak sepadat batuan basalt. Kerak Bumi dan sebagian mantel luar Bumi membentuk lapisan litosfer dengan ketebalan total kurang lebih 80 km. Karena konveksi pada mantel bagian atas dan astenosfer, litosfer dipecah menjadi lempeng tektonik yang bergerak. Temperatur meningkat 30 o C setiap km, tetapi gradien panas Bumi akan semakin rendah pada lapisan kerak yang lebih dalam.

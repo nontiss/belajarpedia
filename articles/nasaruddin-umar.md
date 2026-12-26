@@ -1,12 +1,12 @@
 ---
 title: Nasaruddin Umar
 category: Ahli fikih Indonesia
-summary: Nasaruddin Umar ( ) adalah ulama dan profesor tafsir Al-Quran Indonesia yang menjabat sebagai Menteri Agama Indonesia ke-25 sejak 21 Oktober 2024 pada Kabinet Merah Putih serta Imam Besar Masjid Istiqlal, Jakarta.
-tags: ahli fikih indonesia, aktivis hak perempuan indonesia, alumni universitas islam negeri alauddin, nasaruddin
+summary: Nasaruddin Umar adalah ulama dan profesor tafsir Al-Quran Indonesia yang menjabat sebagai Menteri Agama Indonesia ke-25 sejak 21 Oktober 2024 pada Kabinet Merah Putih serta Imam Besar Masjid Istiqlal, Jakarta.
+tags: aktivis hak perempuan indonesia, alumni universitas islam negeri alauddin, nasaruddin
 ---
 
-Nasaruddin Umar ( ) adalah ulama dan profesor tafsir Al-Quran Indonesia yang menjabat sebagai Menteri Agama Indonesia ke-25 sejak 21 Oktober 2024 pada Kabinet Merah Putih serta Imam Besar Masjid Istiqlal, Jakarta. Sebelumnya ia menjabat sebagai Wakil Menteri Agama Indonesia dari tahun 2011 sampai 2014. Ia pernah menjabat sebagai Dirjen pada Direktorat Jenderal Bimbingan Masyarakat Islam di Kementerian Agama Republik Indonesia dari tahun 2006 hingga 2011.
-Ia juga merupakan pendiri organisasi lintas agama untuk Masyarakat Dialog antar Umat Beragama . Ia juga adalah anggota dari Tim Penasehat Inggris-Indonesia yang didirikan oleh mantan perdana menteri Inggris, Tony Blair. Lalu pada tanggal 3 November 2019, dalam Musyawarah Nasional (Munas) BP4 XVI di Jakarta, Nasaruddin Umar terpilih sebagai Ketua Umum BP4 periode 2019-2024.
+Nasaruddin Umar adalah ulama dan profesor tafsir Al-Quran Indonesia yang menjabat sebagai Menteri Agama Indonesia ke-25 sejak 21 Oktober 2024 pada Kabinet Merah Putih serta Imam Besar Masjid Istiqlal, Jakarta. Sebelumnya ia menjabat sebagai Wakil Menteri Agama Indonesia dari tahun 2011 sampai 2014. Ia pernah menjabat sebagai Dirjen pada Direktorat Jenderal Bimbingan Masyarakat Islam di Kementerian Agama Republik Indonesia dari tahun 2006 hingga 2011.
+Ia juga merupakan pendiri organisasi lintas agama untuk Masyarakat Dialog antar Umat Beragama. Ia juga adalah anggota dari Tim Penasehat Inggris-Indonesia yang didirikan oleh mantan perdana menteri Inggris, Tony Blair. Lalu pada tanggal 3 November 2019, dalam Musyawarah Nasional (Munas) BP4 XVI di Jakarta, Nasaruddin Umar terpilih sebagai Ketua Umum BP4 periode 2019-2024.
 Ia juga menjabat sebagai salah satu Rais Pengurus Besar Nahdlatul Ulama masa khidmat 2022-2027. Ia terpilih sebagai Ketua Umum Pengurus Pusat Pondok Pesantren As'adiyah pada Muktamar As'adiyah ke XV di Sengkang tahun 2022. Pada tahun 2024, Nasaruddin Umar menandatangani dokumen Deklarasi Bersama Istiqlal 2024 bersama pemimpin tertinggi Gereja Katolik sedunia, Paus Fransiskus yang sedang mengadakan kunjungan historisnya ke Indonesia.
 ## Kehidupan awal dan pendidikan
 Nasaruddin Umar dilahirkan di Ujung, Kabupaten Bone, Sulawesi pada 23 Juni 1959. Setelah menamatkan pendidikan di SD Negeri Ujung, Bone pada 1970, ia menamatkan pendidikan di Pesantren As'adiyah Sengkang pada jenjang Madrasah Ibtidaiyah pada 1971, Pendidikan Guru Agama (PGA) 4 Tahun pada 1974, dan PGA 6 Tahun pada 1976. Ia meraih gelar Sarjana Muda pada 1980 dan Sarjana Lengkap pada 1984, kedua-duanya dari IAIN Ujung Pandang.

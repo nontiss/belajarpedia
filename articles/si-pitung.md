@@ -1,11 +1,11 @@
 ---
 title: Si Pitung
 category: Betawi
-summary: Si Pitung (lahir di Rawa Belong, Palmerah, Batavia, Hindia Belanda (kini Jakarta, Indonesia), 1866 - meninggal di Kecamatan Tanah Abang, Batavia, Hindia Belanda, 1893; ejaan lama: Si Pitoeng ) atau Pitung adalah seorang pahlawan betawi abad
-tags: betawi, tokoh betawi, budaya indonesia, pitung
+summary: Si Pitung (lahir di Rawa Belong, Palmerah, Batavia, Hindia Belanda (kini Jakarta, Indonesia), 1866 - meninggal di Kecamatan Tanah Abang, Batavia, Hindia Belanda, 1893; ejaan lama: Si Pitoeng) atau Pitung adalah seorang pahlawan betawi abad
+tags: tokoh betawi, budaya indonesia, pitung
 ---
 
-Si Pitung (lahir di Rawa Belong, Palmerah, Batavia, Hindia Belanda (kini Jakarta, Indonesia), 1866 - meninggal di Kecamatan Tanah Abang, Batavia, Hindia Belanda, 1893; ejaan lama: Si Pitoeng ) atau Pitung adalah seorang pahlawan betawi abad ke-19 di Batavia, Hindia Belanda (sekarang Jakarta, Indonesia). Sepak terjangnya telah menciptakan berbagai legenda tentang riwayat hidup, petualangan, dan kematiannya.
+Si Pitung (lahir di Rawa Belong, Palmerah, Batavia, Hindia Belanda (kini Jakarta, Indonesia), 1866 - meninggal di Kecamatan Tanah Abang, Batavia, Hindia Belanda, 1893; ejaan lama: Si Pitoeng) atau Pitung adalah seorang pahlawan betawi abad ke-19 di Batavia, Hindia Belanda (sekarang Jakarta, Indonesia). Sepak terjangnya telah menciptakan berbagai legenda tentang riwayat hidup, petualangan, dan kematiannya.
 ## Riwayat hidup
 Si Pitung lahir pada tahun 1866 di kampung Pengumben, sebuah permukiman kumuh di Rawabelong, dekat Stasiun Palmerah sekarang ini. Putra keempat pasangan Bang Piung dan Mbak Pinah ini bernama asli Salihoen. Menurut riwayat lisan, julukan "Si Pitung" berasal dari frasa Jawa "pituan pitulung" yang berarti "tujuh sekawan tolong-menolong". Semasa kanak-kanak, Salihoen berguru di pesantren Hadji Naipin, tempat ia diajari mengaji, dilatih pencak silat, dan dibiasakan untuk selalu waspada terhadap keadaan di sekitarnya.
 Hikayat Si Pitung dituturkan masyarakat Indonesia hingga saat ini, sehingga menjadi bagian dari legenda serta warisan budaya Betawi pada khususnya dan Indonesia pada umumnya. Hikayat Si Pitung kadang-kadang dituturkan dalam bentuk rancak (sejenis balada), syair, atau cerita Lenong. Dalam versi Koesasi (1992), Si Pitung dicitrakan sebagai tokoh Betawi yang merakyat, seorang muslim yang saleh, dan suri teladan bagi penegakan keadilan sosial.

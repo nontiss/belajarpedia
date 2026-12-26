@@ -1,13 +1,13 @@
 ---
 title: Marwan bin Muhammad
 category: Khalifah Umayyah
-summary: Marwan bin Muhammad bin Marwan ( ; 692 – 6 Agustus 750), yang umumnya dikenal sebagai Marwan II , adalah khalifah keempat belas dan terakhir dari Kekhalifahan Umayyah, yang memerintah dari tahun 744 hingga kematiannya.
-tags: khalifah umayyah, gubernur umayyah di arminiya, gubernur umayyah di mosul, marwan, muhammad
+summary: Marwan bin Muhammad bin Marwan (692 – 6 Agustus 750), yang umumnya dikenal sebagai Marwan II, adalah khalifah keempat belas dan terakhir dari Kekhalifahan Umayyah, yang memerintah dari tahun 744 hingga kematiannya.
+tags: gubernur umayyah di arminiya, gubernur umayyah di mosul, marwan, muhammad
 ---
 
-Marwan bin Muhammad bin Marwan ( ; 692 – 6 Agustus 750), yang umumnya dikenal sebagai Marwan II , adalah khalifah keempat belas dan terakhir dari Kekhalifahan Umayyah, yang memerintah dari tahun 744 hingga kematiannya. Pemerintahannya didominasi oleh perang saudara, dan dia adalah penguasa Umayyah terakhir yang memerintah Kekhalifahan bersatu sebelum Revolusi Abbasiyah menggulingkan dinasti Umayyah.
+Marwan bin Muhammad bin Marwan (692 – 6 Agustus 750), yang umumnya dikenal sebagai Marwan II, adalah khalifah keempat belas dan terakhir dari Kekhalifahan Umayyah, yang memerintah dari tahun 744 hingga kematiannya. Pemerintahannya didominasi oleh perang saudara, dan dia adalah penguasa Umayyah terakhir yang memerintah Kekhalifahan bersatu sebelum Revolusi Abbasiyah menggulingkan dinasti Umayyah.
 ## Kelahiran dan latar belakang
-Marwan bin Muhammad adalah anggota keluarga Marwani dari Kekhalifahan Umayyah. Neneknya bernama Zainab. Ayah Marwan adalah Muhammad bin Marwan, yang merupakan putra dari Khalifah Umayyah keempat Marwan I ( ), dan karenanya merupakan saudara tiri dari Khalifah Umayyah kelima Abdul Malik bin Marwan ( ).
+Marwan bin Muhammad adalah anggota keluarga Marwani dari Kekhalifahan Umayyah. Neneknya bernama Zainab. Ayah Marwan adalah Muhammad bin Marwan, yang merupakan putra dari Khalifah Umayyah keempat Marwan I, dan karenanya merupakan saudara tiri dari Khalifah Umayyah kelima Abdul Malik bin Marwan.
 Ibunya adalah seorang wanita yang sebagian besar tidak disebutkan namanya, tetapi kadang-kadang disebut Rayya atau Tarubah, dan kemungkinan berasal dari non-Arab (Kurdi menurut sebagian besar catatan). Beberapa orang merujuk bahwa ibunya telah mengandung Marwan sebelum ayah sahnya, Muhammad, menidurinya, sehingga menjadikan anak itu bukan anaknya. Beberapa sumber melaporkan bahwa Muhammad telah menawannya selama penindasan pemberontakan Ibnu az-Zubair, sebelum penangkapannya dia adalah budak Ibnu az-Zubair atau juru masaknya, Zumri. Kedua pria ini diyakini sebagai ayah biologis Marwan yang sebenarnya oleh para pesaing Umayyah. Ada banyak keraguan dan perselisihan tentang nama ibunya tetapi dia paling dikenal sebagai Umm Marwan (yang berarti "Ibu Marwan"). Marwan lahir di Al-Jazirah (الجزيرة), salah satu provinsi Kekhalifahan Umayyah, pada tahun 692.
 ## Kehidupan awal
 Pada tahun 732–733, Khalifah Hisyam mengangkat Marwan sebagai gubernur Armenia. Pada tahun 735–736, Marwan menyerbu Georgia, menghancurkannya, lalu merebut tiga benteng milik suku Alan dan berdamai dengan Tumanshah. Pada tahun 739–740, ia melancarkan serangan lebih lanjut dan memperoleh upeti.

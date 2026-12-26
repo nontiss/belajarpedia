@@ -2,7 +2,7 @@
 title: Raden Patah
 category: Tionghoa-Indonesia
 summary: Raden Patah merupakan tokoh penting dalam sejarah berdirinya Kesultanan Demak dan dikenal sebagai pendiri sekaligus sultan pertama Demak.
-tags: tionghoa-indonesia, raja demak, kerajaan demak, raden, patah
+tags: raja demak, kerajaan demak, raden, patah
 ---
 
 Raden Patah merupakan tokoh penting dalam sejarah berdirinya Kesultanan Demak dan dikenal sebagai pendiri sekaligus sultan pertama Demak. Ia mengembangkan wilayah Bintara atau Gelagah Wangi menjadi pusat pemerintahan yang kemudian dikenal sebagai Demak. Pada masa kepemimpinannya, Demak berkembang sebagai kerajaan Islam yang memiliki peranan penting dalam bidang politik, perdagangan, dan penyebaran Islam di Jawa. Raden Patah juga memperkuat pemerintahan dan hubungan dengan para ulama, termasuk Wali Songo, sehingga Demak semakin kuat sebagai pusat kekuasaan Islam setelah melemahnya Kerajaan Majapahit.
@@ -11,11 +11,11 @@ Dia merupakan Putra dari Sri Maharaja Prabu Singhanegara Wijayakusuma dengan seo
 Kiprahnya semakin cemerlang setelah menjadi Murid sekaligus menantu Sunan Ampel, kemudian menjadi Adipati Demak hingga masuk ke Jajaran anggota dewan Walisongo.
 Setelah ayahnya dikudeta oleh Dyah Ranawijaya dari takhta Majapahit, ia pun melepaskan Demak menjadi negara yang merdeka.
 ## Gelar
-- Kanjeng Sultan Alam Akbar Sirullah Khalifatullah Amirul Mukminin Sirojudin Abdul Hamid Khan Surya Alam ( Menurut Serat Candrakanta )
-- Senapati Jimbun Ningrat Ngabdurahman Panembahan Palembang Sayidin Panatagama ( Menurut Babad Tanah Jawi )
-- Sultan Syah Alam Akbar ( Menurut Serat Pranitiradya )
-- Sultan Surya Alam ( Menurut Hikayat Banjar )
-- Pate Rodim ( Menurut Suma Oriental )
+- Kanjeng Sultan Alam Akbar Sirullah Khalifatullah Amirul Mukminin Sirojudin Abdul Hamid Khan Surya Alam (Menurut Serat Candrakanta)
+- Senapati Jimbun Ningrat Ngabdurahman Panembahan Palembang Sayidin Panatagama (Menurut Babad Tanah Jawi)
+- Sultan Syah Alam Akbar (Menurut Serat Pranitiradya)
+- Sultan Surya Alam (Menurut Hikayat Banjar)
+- Pate Rodim (Menurut Suma Oriental)
 ## Asal-usul
 ## Menurut Suma Oriental
 Menurut Suma Oriental yang ditulis Tome Pires, pendiri Demak bernama Pate Rodim, cucu seorang masyarakat kelas rendah dari Gresik.
@@ -29,7 +29,7 @@ Diketahui bahwa istri Arya Damar bernama Retna Subanci, merupakan putri asal Tio
 Sang Putri melahirkan bayi laki-laki yang diberi nama Raden Praba.
 Lalu, Raden Ali Murtadho menamai Raden Fatah. Raden Rahmat menamai Raden Hasan. Dan Raden Alim menamai Raden Yusuf.
 Menurut Buku Asal Usul Raja-Raja Palembang & Hikayat Nahkoda Asyiq Dalam Naskah Kuno
-Silsilah Sultan Demak : Maulana/h/ Ibrahim, beranakkan Sesuhunan Mahdum Ampel Denta, beranakkan Nyai Gede Meloko, beranakkan istri Panembahan Palembang, beranakkan Sultan Demak.
+Silsilah Sultan Demak: Maulana/h/ Ibrahim, beranakkan Sesuhunan Mahdum Ampel Denta, beranakkan Nyai Gede Meloko, beranakkan istri Panembahan Palembang, beranakkan Sultan Demak.
 Siapa Panembahan Palembang yang menjadi ayah kandung Raden Fatah? Tidak disebutkan dalam buku itu, namun yang pasti Buku tersebut tidak mencantumkannya sebagai anak angkat atau anak asuh atau anak dari suami sebelumnya. Artinya klaim bahwa Raden Fatah anak kandung dari Bhre Kertabhumi terbantahkan. Raden Fatah pun sampai mati tidak mau menggunakan gelar Bhre atau gelar hadiah ataupun gelar lain dari keturunan langsung Raja Majapahit.
 Lalu siapa atau darimana asal Panembahan Palembang ayah kandung Raden Fatah? Berdasarkan Sulalatus Salatin, versi A. Samad Ahmad (2), hal 36 "Demang Mangku Raja dititahkan Seri Teri Buana pulang ke Palembang menjadi kerajaan di hulu. Kata sahibul hikayat ialah asal raja Palembang yang ada sekarang ini", Sulalatus Salatin ditulis sekitar abad ke 15-16 (Sumber Primer sezaman), artinya ayah kandung Raden Fatah adalah keturunan Demang Mangku Raja.
 Siapa Demang Mangku Raja? Saudara nya Demang Lebar Daun keturunan raja Sriwijaya sebelum invansi Suran menurut Sulalatus Salatin, hal 9, 10 dan 19 (2).
@@ -39,17 +39,17 @@ Cocoklogi Arya Damar versi 1 terbantahkan, maka dimunculkan Cocoklogi Arya Damar
 Dari keempat sumber tersebut, semuanya menunjukkan riwayat yang hampir sama dan diperkuat dengan naskah Sezaman yakni serat Walisana karya Sunan Dalem dan juga berita Luar Negeri Sezaman yakni Suma Oriental karya Tome Pires.
 Maka, dapat ditarik kesimpulan awal bahwa Raden Fatah fix putra dari prabu kertabhumi dengan Dewi Kian serta Cucu dari Syekh Bentong, kesimpulan awal ini terbantahkan dengan bukti bukti baru dari sumber primer sezaman yang menyimpulkan Raden Fatah adalah putra kandung dari Panembahan Palembang Ariodillah dan Putri Nyai Gede Meloko bin Sunan Ampel.
 ## Keluarga Raden Fatah
-Berdasarkan Serat Chandrakanta, berikut adalah daftar Keluarga Raden Fatah :
+Berdasarkan Serat Chandrakanta, berikut adalah daftar Keluarga Raden Fatah:
 Ayah: Prabu Brawijaya V (Bhre Kertabhumi), raja Majapahit.
 Ibu: Siu Ban Ci / Wandan Sari
-- Pernikahan dengan Dewi Murthasimah :
+- Pernikahan dengan Dewi Murthasimah:
 - Pati Unus
 - Raden Sasongka
 - Trenggana
 - Ayu Kirana
 - Ayu Wulan
 - Pangeran Surowiyoto
-- Pernikahan dengan Putri Adipati Kanduruwan :
+- Pernikahan dengan Putri Adipati Kanduruwan:
 - Pangeran Pamekas
 - Raden Kanduruwan
 - Raden Jaladara
@@ -59,7 +59,7 @@ Sejauh ini belum ada catatan sejarah yang sezaman dengan Raden Patah yang mengga
 Makin lama Pesantren Glagahwangi semakin maju. Brawijaya di Majapahit khawatir kalau Raden Patah berniat memberontak. Raden Kusen yang kala itu sudah diangkat menjadi Adipati Terung diperintah untuk memanggil Raden Patah.
 Raden Kusen menghadapkan Raden Patah ke Majapahit. Brawijaya (sering disebut dalam cerita rakyat sebagai Brawijaya V) merasa terkesan dan akhirnya mau mengakui Raden Patah sebagai putranya. Raden Patah pun diangkat sebagai bupati, sedangkan Glagahwangi diganti nama menjadi Demak, dengan ibu kota bernama Bintara.
 ## Konflik Demak dan Majapahit
-Versi perang antara Demak dan Majapahit diberitakan dalam naskah babad dan serat , terutama Babad Tanah Jawi dan Serat Kanda . Dikisahkan, Sunan Ampel melarang Raden Patah memberontak pada Majapahit karena meskipun berbeda agama, Brawijaya V tetaplah ayah Raden Patah. Namun sepeninggal Sunan Ampel, Raden Patah tetap menyerang Majapahit yang saat itu dipimpin Girindrawardhana Ranawijaya ,Girindrawardana ranawijaya tewas dalam serangan itu. Untuk menetralisasi pengaruh agama lama, Sunan Giri menduduki takhta Majapahit selama 40 hari.
+Versi perang antara Demak dan Majapahit diberitakan dalam naskah babad dan serat, terutama Babad Tanah Jawi dan Serat Kanda. Dikisahkan, Sunan Ampel melarang Raden Patah memberontak pada Majapahit karena meskipun berbeda agama, Brawijaya V tetaplah ayah Raden Patah. Namun sepeninggal Sunan Ampel, Raden Patah tetap menyerang Majapahit yang saat itu dipimpin Girindrawardhana Ranawijaya,Girindrawardana ranawijaya tewas dalam serangan itu. Untuk menetralisasi pengaruh agama lama, Sunan Giri menduduki takhta Majapahit selama 40 hari.
 Versi Prof. Dr. N. J. Krom dalam buku “Javaansche Geschiedenis” dan Prof. Moh. Yamin dalam buku “Gajah Mada” mengatakan bahwa bukanlah Demak yg menyerang Majapahit pada masa Prabu Brawijaya V, tetapi adalah Prabu Girindrawardhana. Kemudian pasca serangan Girindrawardhana atas Majapahit pada tahun 1478 M, Girindrawardhana kemudian mengangkat dirinya menjadi raja Majapahit bergelar Prabu Brawijaya VI, Kekuasaan Girindrawardhana tidak begitu lama, karena Patihnya melakukan kudeta dan mengangkat dirinya sebagai Prabu Brawijaya VI. Perang antar Demak dan Majapahit terjadi pada masa pemerintahan Prabu Brawijaya VI bukan pada masa Raden Fatah dan Prabu Brawijaya V.
 Tokoh Pa-bu-ta-la ini identik dengan Prabu Natha Girindrawardhana alias Dyah Ranawijaya yang menerbitkan prasasti Jiyu tahun 1486 dan mengaku sebagai penguasa Majapahit, Janggala, dan Kadiri.
 Selain itu, Dyah Ranawijaya juga mengeluarkan prasasti Petak yang berkisah tentang perang melawan Daerah Ibukota Majapahit (Kadipaten Kertabhumi/Mojokerto). Berita ini melahirkan pendapat kalau ibukota Majapahit di trowulan runtuh tahun 1478 bukan karena serangan Demak, melainkan karena serangan keluarga Girindrawardhana.

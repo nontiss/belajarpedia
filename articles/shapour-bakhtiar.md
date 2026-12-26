@@ -1,13 +1,13 @@
 ---
 title: Shapour Bakhtiar
 category: Pemakaman Montparnasse
-summary: Dr. Shapour Bakhtiar (juga dieja Shapur Bakhtiar ) (1914 atau 1915-6 Agustus 1991) adalah seorang politikus Iran dan Perdana Menteri Iran terakhir di bawah Shah Mohammad Reza Pahlavi.
-tags: pemakaman montparnasse, perdana menteri iran, shapour, bakhtiar
+summary: Dr. Shapour Bakhtiar (juga dieja Shapur Bakhtiar) (1914 atau 1915-6 Agustus 1991) adalah seorang politikus Iran dan Perdana Menteri Iran terakhir di bawah Shah Mohammad Reza Pahlavi.
+tags: perdana menteri iran, shapour, bakhtiar
 ---
 
-Dr. Shapour Bakhtiar (juga dieja Shapur Bakhtiar ) (1914 atau 1915-6 Agustus 1991) adalah seorang politikus Iran dan Perdana Menteri Iran terakhir di bawah Shah Mohammad Reza Pahlavi.
+Dr. Shapour Bakhtiar (juga dieja Shapur Bakhtiar) (1914 atau 1915-6 Agustus 1991) adalah seorang politikus Iran dan Perdana Menteri Iran terakhir di bawah Shah Mohammad Reza Pahlavi.
 ## Masa muda
-Shapour Bakhtiar dilahirkan pada 1914 atau 1915 di Iran barat daya. Orangtuanya adalah Mohammad Reza ( Sardar-e-Fateh ) dan Naz-Baygom, keduanya Bakhtiari. Kakek Bakhtiar dari pihak ibunya, Najaf-Gholi Samsam ol-Saltaneh, dua kali diangkat sebagai perdana menteri, pada 1912 dan 1918. Ibu Bakhtiar meninggal dunia ketika ia baru berusia tujuh tahun. Pendidikan Sekolah Dasarnya ditempuhnya di Shahr-e Kord sementara sekolah menengah mula-mula di Isfahan dan belakangan di Beirut, Lebanon. Dari sini ia mendapatkan ijazah Sekolah Menengah Atas dari sebuah sekolah berbahasa Prancis.
+Shapour Bakhtiar dilahirkan pada 1914 atau 1915 di Iran barat daya. Orangtuanya adalah Mohammad Reza (Sardar-e-Fateh) dan Naz-Baygom, keduanya Bakhtiari. Kakek Bakhtiar dari pihak ibunya, Najaf-Gholi Samsam ol-Saltaneh, dua kali diangkat sebagai perdana menteri, pada 1912 dan 1918. Ibu Bakhtiar meninggal dunia ketika ia baru berusia tujuh tahun. Pendidikan Sekolah Dasarnya ditempuhnya di Shahr-e Kord sementara sekolah menengah mula-mula di Isfahan dan belakangan di Beirut, Lebanon. Dari sini ia mendapatkan ijazah Sekolah Menengah Atas dari sebuah sekolah berbahasa Prancis.
 ## Di Prancis
 Pada 1936 ia berangkat ke Prancis. Ia mendapat gelar PhD dalam ilmu politik dari Sorbonne pada 1939 serta gelar dalam ilmu hukum dan filsafat. Sebagai lawan yang gigih terhadap semua bentuk pemerintahan totaliter, ia menjadi relawan untuk Tentara Prancis dan kemudian berperang bersama kaum pemberontak melawan pendudukan oleh Jerman di batalyon Orleans.
 ## Karier politik di Iran
@@ -16,6 +16,6 @@ Pada akhir 1978, ketika kekuasaan Shah semakin memudar, karena Bakhtiar merupaka
 ## Pembuangan di Prancis
 Dari Paris, Shapour Bakhtiar memimpin Gerakan Perlawanan Nasional Iran, yang berjuang melawan Republik Islam di tanah airnya. Pada Juli 1980 ia lolos dari sebuah usaha pembunuhan di rumahnya di sebuah pinggiran kota Paris, Suresnes, yang menyebabkan kematian seorang polisi dan seorang tetangga. Namun pada 7 Agustus 1991, Bakhtiar dibunuh bersama dengan sekretarisnya Soroush Katibeh oleh tiga orang pembunuh, di rumahnya. Salah seorang pembunuhnya belakangan ditangkap di Swiss dan diekstradisi ke Prancis. Pada pengadilannya pada 1994, ia mengakui bahwa ia dikirim oleh pemerintah Iran untuk membunuh Bakhtiar. Ada tuduhan yang mengatakan bahwa Dinas rahasia Prancis ikut serta dalam pembunuhan tersebut.
 ## Karya yang diterbitkan
-- Memoirs of Shapour Bakhtiar , Harvard University Press, 1996 (disunting oleh Habib Ladjevardi)
+- Memoirs of Shapour Bakhtiar, Harvard University Press, 1996 (disunting oleh Habib Ladjevardi)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Shapour_Bakhtiar

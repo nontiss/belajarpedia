@@ -2,7 +2,7 @@
 title: Kaca
 category: Kaca
 summary: Kaca berasal dari bahan yang bersifat cair namun memiliki kepadatan tinggi, dan struktur amorf. Atom-atom di dalamnya tidak membentuk suatu jalinan yang beraturan, seperti kristal, atau biasa disebut gelas.
-tags: kaca, bahan kemasan, bahan patung
+tags: bahan kemasan, bahan patung
 ---
 
 Kaca berasal dari bahan yang bersifat cair namun memiliki kepadatan tinggi, dan struktur amorf. Atom-atom di dalamnya tidak membentuk suatu jalinan yang beraturan, seperti kristal, atau biasa disebut gelas. Sifat dari polikristalin, secara bertentangan, tidak memiliki kemampuan untuk menghantarkan cahaya. Kristal, dalam bentuk yang terpisah mungkin transparan, tetapi butiran-butiran pembatas dari kristal tersebut mampu merefleksikan atau memancarkan cahaya dan menghasilkan refleksi yang menyebar. Kaca tidak mengandung bagian internal yang berasosiasi dengan butiran pembatas pada polikristal dan tidak mampu memancarkan cahaya sebagaimana polikristalin. Permukaan kaca sering kali lembut, karena semenjak tahap pembentukannya, molekul dari cairan yang didinginkan tidak dipaksa untuk membuang kristal dengan kondisi geometris yang kasar dan dapat mengikuti tekanan permukaan, sehingga secara mikroskopis menjadi lembut. Bahan-bahan tersebut yang membuat kebeningan kaca dapat bertahan meskipun beberapa bagian dari kaca dapat menyerap cahaya.

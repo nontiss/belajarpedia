@@ -2,7 +2,7 @@
 title: Kliring Penjaminan Efek Indonesia
 category: Organisasi regulator mandiri
 summary: PT Kliring Penjaminan Efek Indonesia (KPEI) didirikan berdasarkan Undang-Undang Pasar Modal Indonesia tahun 1995 untuk menyediakan jasa kliring dan penjaminan penyelesaian transaksi bursa yang teratur, wajar dan efisien.
-tags: organisasi regulator mandiri, kliring, perusahaan indonesia, penjaminan, indonesia
+tags: kliring, perusahaan indonesia, penjaminan, indonesia
 ---
 
 PT Kliring Penjaminan Efek Indonesia (KPEI) didirikan berdasarkan Undang-Undang Pasar Modal Indonesia tahun 1995 untuk menyediakan jasa kliring dan penjaminan penyelesaian transaksi bursa yang teratur, wajar dan efisien.

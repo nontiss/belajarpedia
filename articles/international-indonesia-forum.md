@@ -1,13 +1,13 @@
 ---
 title: International Indonesia Forum
 category: Pendirian tahun 2008
-summary: International Indonesia Forum ( IIF ) adalah organisasi yang mengadakan seminar interdisipliner tahunan di Indonesia untuk "memfasilitasi kegiatan interaktif serta partisipasi mahasiswa dan pengajar" baik di dalam maupun luar Indonesia.
-tags: pendirian tahun 2008, konferensi akademik, international, indonesia, forum
+summary: International Indonesia Forum (IIF) adalah organisasi yang mengadakan seminar interdisipliner tahunan di Indonesia untuk "memfasilitasi kegiatan interaktif serta partisipasi mahasiswa dan pengajar" baik di dalam maupun luar Indonesia.
+tags: konferensi akademik, international, indonesia, forum
 ---
 
-International Indonesia Forum ( IIF ) adalah organisasi yang mengadakan seminar interdisipliner tahunan di Indonesia untuk "memfasilitasi kegiatan interaktif serta partisipasi mahasiswa dan pengajar" baik di dalam maupun luar Indonesia. Awalnya dikembangkan sebagai program turunan Yale Indonesia Forum, IIF sekarang dikelola secara independen. Seminar ini pertama kali diadakan di Universitas Atma Jaya Yogyakarta pada tahun 2008. Konferensi ke-7 diadakan di UIN Sunan Gunung Djati, Bandung.
+International Indonesia Forum (IIF) adalah organisasi yang mengadakan seminar interdisipliner tahunan di Indonesia untuk "memfasilitasi kegiatan interaktif serta partisipasi mahasiswa dan pengajar" baik di dalam maupun luar Indonesia. Awalnya dikembangkan sebagai program turunan Yale Indonesia Forum, IIF sekarang dikelola secara independen. Seminar ini pertama kali diadakan di Universitas Atma Jaya Yogyakarta pada tahun 2008. Konferensi ke-7 diadakan di UIN Sunan Gunung Djati, Bandung.
 ## Tentang
-International Indonesia Forum dijalankan secara sukarela. Para pemateri acara tidak dikenakan biaya. Pesertanya berasal dari kalangan akademik dan umum, termasuk organisasi non-akademik. , lima buku telah diterbitkan berdasarkan makalah yang dipaparkan di konferensi ini.
+International Indonesia Forum dijalankan secara sukarela. Para pemateri acara tidak dikenakan biaya. Pesertanya berasal dari kalangan akademik dan umum, termasuk organisasi non-akademik., lima buku telah diterbitkan berdasarkan makalah yang dipaparkan di konferensi ini.
 ## Sejarah
 Pada tahun 2003, Yale University di New Haven, Connecticut, membentuk forum diskusi interdisipliner untuk para akademisi yang memiliki ketertarikan profesional tentang Indonesia dan topik-topik terkaitnya. Forum ini dibentuk oleh tiga mahasiswa, Frank Dhont, YoonSeok Lee, Thomas Pepinsky, dan satu penasihat dari kalangan anggota fakultas, Indriyo Sukmono. Awalnya forum ini dikhususkan bagi "anggota komunitas Yale", tetapi ukurannya terus berkembang. Pada 2006, forum ini berhasil mengadakan konferensinya sendiri.
 Tahun 2007, muncul diskusi soal penyelenggaraan konferensi selanjutnya. Konferensinya akan bertempat di Indonesia untuk membantu kehadiran para Indonesianis dari luar Amerika Serikat, terutama yang menetap di Indonesia. Konferensi kedua ini diharapkan mampu "memfasilitasi kegiatan interaktif serta partisipasi mahasiswa dan pengajar" dari Indonesia dan luar negeri.

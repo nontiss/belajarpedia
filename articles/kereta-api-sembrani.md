@@ -2,13 +2,13 @@
 title: Kereta api Sembrani
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Sembrani merupakan layanan kereta api penumpang kelas eksekutif dan luxury yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui lintas utara Jawa.
-tags: kereta api penumpang bernama di indonesia, kereta api eksekutif, kereta, sembrani
+tags: kereta api eksekutif, kereta, sembrani
 ---
 
 Kereta api Sembrani merupakan layanan kereta api penumpang kelas eksekutif dan luxury yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui lintas utara Jawa. Nama Sembrani berasal dari sosok kuda bersayap di mana hewan mitologi tersebut menjadi hewan tunggangan Batara Kresna yang saat ini bagian dari cerita rakyat Tanah Jawa.
 ## Sejarah
 ## Kereta api Mutiara Utara (1971 – 1995)
-Mutiara merupakan layanan kereta api penumpang milik Perusahaan Negara Kereta Api (PNKA) yang pernah melayani rute Surabaya–Jakarta via Semarang. Kereta api ini diluncurkan pada 26 September 1971. Di awal era peluncurannya, menggunakan layanan KA kelas I yang hanya membawa kereta kelas satu dan kereta makan. Dalam iklan yang dimuat dalam Berita Buana edisi 25 September 1971, PNKA menawarkan fasilitas AC dan hiburan audio dan menggunakan kursi yang dapat direbahkan ( reclining seat ) dan pelayanan makan pagi, makan malam, dan makanan ringan.
+Mutiara merupakan layanan kereta api penumpang milik Perusahaan Negara Kereta Api (PNKA) yang pernah melayani rute Surabaya–Jakarta via Semarang. Kereta api ini diluncurkan pada 26 September 1971. Di awal era peluncurannya, menggunakan layanan KA kelas I yang hanya membawa kereta kelas satu dan kereta makan. Dalam iklan yang dimuat dalam Berita Buana edisi 25 September 1971, PNKA menawarkan fasilitas AC dan hiburan audio dan menggunakan kursi yang dapat direbahkan (reclining seat) dan pelayanan makan pagi, makan malam, dan makanan ringan.
 Belakangan, nama kereta api ini diubah menjadi Mutiara Utara, karena munculnya kereta api Mutiara Selatan. Pada pertengahan dekade 1980-an, Mutiara Utara diubah menjadi kelas I dan II. Pada tanggal 9 Juni 1990, Perusahaan Jawatan Kereta Api (PJKA) meresmikan kereta kelas eksekutif (saat itu merupakan kelas di atas kelas I eksisting), ditambahkan untuk KA Bima dan Mutiara Utara. Anwar Suprijadi, yang saat itu menjadi Direktur Operasional PJKA, menargetkan pendapatan sebesar Rp6 miliar dari penjualan tiket kelas eksekutif.
 Pada tanggal 11 Maret 1992, Perumka mengubah format kelas kereta api eksekutif, menjadi Eksekutif-A dan Eksekutif-B, yang kelak disederhanakan menjadi "Eksekutif" saja. Mutiara Utara sempat dihilangkan sejenak saat Perumka meluncurkan Suryajaya pada tahun 1994. Namun, Mutiara Utara dimunculkan kembali oleh Perumka. Tidak bertahan lama, layanan Mutiara Utara pun berakhir pada bulan Oktober 1995 dan digantikan oleh Sembrani dengan kelas Eksekutif Satwa.
 ## Kereta api Sembrani (1995 – sekarang)

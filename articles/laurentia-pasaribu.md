@@ -1,11 +1,11 @@
 ---
 title: Laurentia Pasaribu
 category: Tokoh Indonesia keturunan Belanda
-summary: Laurentia Pasaribu yang dikenal sebagai Mama Lauren ( ) adalah putri pasangan Anna Breche dan Lau van Hooff ini adalah peramal terkenal di Indonesia yang sering meramal nasib Indonesia pada masa depan. Mama Lauren berasal dari Eropa.
-tags: tokoh indonesia keturunan belanda, paranormal indonesia, peramal indonesia, laurentia, pasaribu
+summary: Laurentia Pasaribu yang dikenal sebagai Mama Lauren adalah putri pasangan Anna Breche dan Lau van Hooff ini adalah peramal terkenal di Indonesia yang sering meramal nasib Indonesia pada masa depan. Mama Lauren berasal dari Eropa.
+tags: paranormal indonesia, peramal indonesia, laurentia, pasaribu
 ---
 
-Laurentia Pasaribu yang dikenal sebagai Mama Lauren ( ) adalah putri pasangan Anna Breche dan Lau van Hooff ini adalah peramal terkenal di Indonesia yang sering meramal nasib Indonesia pada masa depan. Mama Lauren berasal dari Eropa. Ia memiliki putra bernama Mario Laurens Natakusuma dan cucunya yang bernama Nuh Prabawa dan Krisna Mantra Prabawa. Mama Lauren pernah meramal berbagai hal, seperti Pulau Jawa terbelah dua, Pulau Madura tenggelam, dan prediksi akan terjadinya gempa besar.
+Laurentia Pasaribu yang dikenal sebagai Mama Lauren adalah putri pasangan Anna Breche dan Lau van Hooff ini adalah peramal terkenal di Indonesia yang sering meramal nasib Indonesia pada masa depan. Mama Lauren berasal dari Eropa. Ia memiliki putra bernama Mario Laurens Natakusuma dan cucunya yang bernama Nuh Prabawa dan Krisna Mantra Prabawa. Mama Lauren pernah meramal berbagai hal, seperti Pulau Jawa terbelah dua, Pulau Madura tenggelam, dan prediksi akan terjadinya gempa besar.
 ## Kehidupan
 Mama Lauren ditinggal pergi oleh sang ibu, Anna Breche, kala ia berusia tiga tahun. Inilah yang membuatnya tak begitu mengenal seperti apa sosok sang ibu.
 Hal yang sama juga dirasakannya terhadap sang ayah, Lau van Hoof, yang berasal dari Belgia. Ia tak terlalu mendapat kasih sayang yang berlebih darinya. Sebelum menikah dengan ibunya, Hoof pernah menikah dan memiliki tiga anak. Belum lagi kesibukannya sebagai seorang arsitek membuatnya kerap bepergian ke sejumlah tempat. Hoof pernah memboyong keluarganya ke Belanda dan kemudian kembali lagi ke Belgia.

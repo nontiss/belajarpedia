@@ -1,11 +1,11 @@
 ---
 title: Region Amazonas
 category: Region Amazonas
-summary: Region Amazonas ( ) merupakan sebuah region di Peru yang berbatasan dengan Ekuador di utara dan barat. Region ini memiliki luas wilayah 39.249 km2 dan ibu kotanya terletak di Chachapoyas.
-tags: region amazonas, region di peru, region, amazonas
+summary: Region Amazonas merupakan sebuah region di Peru yang berbatasan dengan Ekuador di utara dan barat. Region ini memiliki luas wilayah 39.249 km2 dan ibu kotanya terletak di Chachapoyas.
+tags: region di peru, region, amazonas
 ---
 
-Region Amazonas ( ) merupakan sebuah region di Peru yang berbatasan dengan Ekuador di utara dan barat. Region ini memiliki luas wilayah 39.249 km2 dan ibu kotanya terletak di Chachapoyas.
+Region Amazonas merupakan sebuah region di Peru yang berbatasan dengan Ekuador di utara dan barat. Region ini memiliki luas wilayah 39.249 km2 dan ibu kotanya terletak di Chachapoyas.
 Dengan bentang alam berupa ngarai sungai dan pegunungan yang curam, Amazonas merupakan lokasi Kuelap, benteng batu besar yang membungkus lebih dari 400 bangunan batu; benteng ini dibangun di atas gunung setinggi sekitar 3.000 meter, dimulai sekitar tahun 500 M dan dihuni hingga pertengahan abad ke-16. Benteng ini merupakan salah satu situs arkeologi utama di Peru.
 ## Sejarah
 Beberapa penggalian situs arkeologi yang tertutup hutan hujan telah membuktikan keberadaan manusia di daerah tersebut sejak zaman kuno. Sebagian besar budaya pra-Hispanik yang berkembang di daerah tersebut masih menjadi misteri karena kurangnya penelitian. Jauh di pedalaman, Benteng Kuélap adalah kota bertembok kuno dan situs arkeologi di pegunungan. Kompleks batu terbesar di Amerika Selatan ini terletak 3.000 meter di atas permukaan laut, lebih tinggi dari situs Machu Picchu. Terletak di atas Sungai Amazon, tempat sungai itu berbelok sebelum memasuki cekungan dataran rendah yang luas. Benteng Kuélap, yang merupakan bangunan besar dengan arsitektur militer, mencakup reruntuhan sekitar 450 rumah.
@@ -31,9 +31,9 @@ Penduduk Chachapoyas terlibat dalam gerakan kemerdekaan pada bulan April 1821, d
 Region Amazonas dibentuk berdasarkan undang-undang yang dikeluarkan oleh pemerintah marshal Agustín Gamarra, yang diumumkan secara resmi pada tanggal 21 November 1832. Inisiatif ini dilakukan oleh dua anak Chachapoyas yang terkenal: Modesto de la Vega dan José Braulio de Camporredondo. Camporredondo bertanggung jawab atas kepresidenan republik, tanpa adanya marshall Gamarra. Empat tahun kemudian, departemen dengan nama yang sama didirikan bersama dengan Konfederasi Peru-Bolivia.
 Undang-undang yang sama memuat serangkaian norma untuk mendorong pembangunan ekonomi jaringan Hindu baru, termasuk pembebasan hak-hak dalam perdagangannya dengan Ekuador atau Brasil. Sesuai dengan undang-undang ini, wilayah Pataz, Chachapoyas, dan Maynas akan tetap berada di dalam batas-batas Wilayah Amazonas.
 ## Geografi
-Region Amazonas terdiri dari wilayah-wilayah yang ditutupi oleh hutan hujan dan pegunungan . Zona hutan hujan mendominasi (72,93%) dan meluas ke utara melewati lereng timurnya hingga perbatasan dengan Ekuador di puncak Pegunungan Cordillera del Cóndor. Zona pegunungan terletak di provinsi selatan Wilayah Amazonas dan hanya mencakup 27,07% dari seluruh permukaan teritorialnya.
+Region Amazonas terdiri dari wilayah-wilayah yang ditutupi oleh hutan hujan dan pegunungan. Zona hutan hujan mendominasi (72,93%) dan meluas ke utara melewati lereng timurnya hingga perbatasan dengan Ekuador di puncak Pegunungan Cordillera del Cóndor. Zona pegunungan terletak di provinsi selatan Wilayah Amazonas dan hanya mencakup 27,07% dari seluruh permukaan teritorialnya.
 Salah satu faktor yang membantu memberi perhatian besar pada geografi wilayah ini bukan hanya karena lembah-lembah besar dan dataran zona hutan hujannya yang paling dekat dengan Samudra Pasifik, tetapi juga karena koneksinya dengan rute-rute pantai yang terendah. Ini karena mereka menggunakan Paso de Porculla (jalur pegunungan Porculla) yang terletak di ketinggian 2.144 m. Jalur ini adalah jalur terendah dari seluruh Andes Peru yang menuju ke Jalan Raya Pan-Amerika.
-Lembah Marañón yang luas dan dalam merupakan salah satu fitur morfologi terpenting di wilayah tersebut. Lembah Marañón melintasi sebagian besar wilayahnya dan meluas dari selatan ke utara. Lembah ini mencapai posisi terlebarnya di provinsi Bagua. Lembah ini menyempit saat melintasi Cordillera Oriental (bahasa Spanyol untuk "pegunungan timur") dalam rute terberatnya ke arah timur, menuju bagian terendah Amazon. Lembah ini melintasi ngarai dan beranda alami yang disebut punku , kata Quechua yang berarti pintu.
+Lembah Marañón yang luas dan dalam merupakan salah satu fitur morfologi terpenting di wilayah tersebut. Lembah Marañón melintasi sebagian besar wilayahnya dan meluas dari selatan ke utara. Lembah ini mencapai posisi terlebarnya di provinsi Bagua. Lembah ini menyempit saat melintasi Cordillera Oriental (bahasa Spanyol untuk "pegunungan timur") dalam rute terberatnya ke arah timur, menuju bagian terendah Amazon. Lembah ini melintasi ngarai dan beranda alami yang disebut punku, kata Quechua yang berarti pintu.
 Lembah Utkupampa yang merupakan poros sebenarnya dari departemen Amazonas terletak di antara 5° dan 6° lintang selatan dan 78° dan 79° bujur barat. Lembah ini berkembang secara membujur hingga ke Sungai Marañón yang mengalir sejauh 400 m.
 ## Rute ke Huallaga Tengah: Dataran Bagua
 Lembah Utkupampa yang terbentuk di dataran tinggi jalcas Provinsi Chachapoyas dan membentang dari tenggara ke barat laut hingga bercampur dengan air Sungai Marañón, membentuk dataran Bagua yang sangat luas. Dataran ini beriklim hangat, dengan suhu maksimum mencapai 40 °C, sedangkan suhu minimumnya 21 °C.
@@ -48,10 +48,10 @@ Mayoritas penduduknya adalah orang-orang yang berdarah campuran Eropa dan Indian
 ## Ekonomi
 Departemen ini meliputi wilayah antar-Andes dan hutan dengan memiliki potensi hutan dan energi hidro yang kuat. Karena faktor geografisnya, provinsi Bagua memiliki pengembangan pertanian yang menghasilkan tanaman komoditas seperti beras, kopi, biji kakao, pohon buah, dan ternak.
 Amazonas memiliki perekonomian utamanya yaitu dibidang agraris. Daerah ini juga memiliki pertambangan dan energi, khususnya pengembangan tenaga air dan minyak. Departemen ini memiliki kondisi yang sangat baik dan menguntungkan dalam hal iklim dan ketersediaan padang rumput untuk pengembangan pertanian-peternakan. Informasi tentang struktur permukaan pertanian, ukuran unit pertanian, budidaya utama, dan populasi ternak diambil dari catatan dalam Sensus Pertanian Nasional III 1994 (III CENAGRO), yang dibuat oleh Instituto Nacional de Estadística e Informática (INEI) (Institut Statistik dan Informatika Nasional).
-Departemen Amazonas memiliki 48.173 unit pertanian (UA) dengan luas . 99,9% dari UA memiliki lahan dan 0,1% tidak memilikinya. 0,1% ini secara eksklusif didedikasikan untuk pengembangbiakan hewan.
+Departemen Amazonas memiliki 48.173 unit pertanian (UA) dengan luas. 99,9% dari UA memiliki lahan dan 0,1% tidak memilikinya. 0,1% ini secara eksklusif didedikasikan untuk pengembangbiakan hewan.
 ## Struktur wilayah pertanian
 - Yang diperhitungkan hanya luas unit pertanian yang telah digarap.
-Dari total lahan pertanian (9750,34 km 2 ), hanya 16,4% yang termasuk lahan pertanian dan 83,6% yang termasuk lahan nonpertanian.
+Dari total lahan pertanian (9750,34 km 2), hanya 16,4% yang termasuk lahan pertanian dan 83,6% yang termasuk lahan nonpertanian.
 ## Ukuran unit pertanian dan budidaya utama
 - Yang diperhitungkan hanya luasan unit pertanian yang telah menggarap lahan.
 ## Populasi ternak menurut spesies

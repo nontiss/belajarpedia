@@ -1,11 +1,11 @@
 ---
 title: Modal intelektual
 category: Kekayaan intelektual
-summary: Modal intelektual (Bahasa Inggris: intellectual capital ) adalah suatu istilah yang memiliki berbagai definisi dalam teori-teori ekonomi yang berbeda.
-tags: kekayaan intelektual, modal, intelektual
+summary: Modal intelektual (Bahasa Inggris: intellectual capital) adalah suatu istilah yang memiliki berbagai definisi dalam teori-teori ekonomi yang berbeda.
+tags: modal, intelektual
 ---
 
-Modal intelektual (Bahasa Inggris: intellectual capital ) adalah suatu istilah yang memiliki berbagai definisi dalam teori-teori ekonomi yang berbeda. Karenanya, satu-satunya definisinya yang paling netral adalah suatu debat mengenai "aktiva tak berwujud" ( intangibles ) dalam ekonomi dan asumsi modal yang menciptakan kekayaan intelektual. Jenis modal ini jarang atau tak pernah muncul dalam praktik akuntansi.
+Modal intelektual (Bahasa Inggris: intellectual capital) adalah suatu istilah yang memiliki berbagai definisi dalam teori-teori ekonomi yang berbeda. Karenanya, satu-satunya definisinya yang paling netral adalah suatu debat mengenai "aktiva tak berwujud" (intangibles) dalam ekonomi dan asumsi modal yang menciptakan kekayaan intelektual. Jenis modal ini jarang atau tak pernah muncul dalam praktik akuntansi.
 Istilah ini terutama dipergunakan oleh ahli teori dalam teknologi informasi, riset inovasi, transfer teknologi, dan bidang-bidang lain yang terutama menyangkut teknologi, standar, dan modal ventura. Populer pada periode 1995-2000, istilah ini terutama digunakan oleh teori-teori untuk menjelaskan " dotcom boom " dan valuasi tinggi yang terjadi pada saat itu.
 Menurut Cut Zurnali (2008), istilah modal intektual (intellectual capital) digunakan untuk semua yang merupakan asset dan sumberdaya non-tangible atau non-physical dari sebuah organisasi, yaitu mencakup proses, kapasitas inovasi, pola-pola, dan pengetahuan yang tidak kelihatan dari para anggotanya dan jaringan koloborasi serta hubungan organisasi. Intellectual capital juga didefinisikan sebagai kombinasi dari sumberdaya-sumberdaya intangible dan kegiatan-kegiatan yang membolehkan organisasi mentransformasi sebuah bundelan material, keuangan dan sumberdaya manusia dalam sebuah kecakapan sistem untuk menciptakan stakeholder value.
 ## Klasifikasi modal intelektual
@@ -29,12 +29,12 @@ Menurut Cut Zurnali, dalam kaitannya dengan organisasi publik seperti instansi-i
 Sebagai tambahan, menurut Cut Zurnali (2008), organisasi-organisasi publik mempunyai permintaan eksternal yang terus-menerus untuk transparansi dan informasi yang lebih besar dalam hal penggunaan dana publik. Dan dengan adanya otonomi daerah atau otonomi kampus, tuntutan ini menjadi lebih besar lagi terhadap organisasi, manajemen dan alokasi anggaran mereka. Situasi ini memerlukan sistem pelaporan dan manajemen yang baru (new management and reporting systems).
 Mengacu pada pendapat Elena (2004), Cut Zurnali (2008) menjelaskan bahwa intellectual capital management dan knowledge management menyediakan metodologi yang efisien untuk mengidentifikasi, mengukur, mengelola dan menyebarkan pengetahuan, inilah yang disebut dengan suatu cara yang pantas (a proper way) untuk memperbaiki transparansi dan manajemen internal. Intellectual capital management (ICM) dan * Manajemen pengetahuan (KM) adalah seperangkat kegiatan manajerial yang ditujukan pada pengidentifikasian dan pemberian nilai asset-aset pengetahuan (knowledge assets) organisasi. Pengaruh asset-aset ini melalui pembagian pengetahuan dan menciptakan pengetahuan baru (Easterby-Smith and Lyles, 2003; Holsapple, 2003).
 Menurut Cut Zurnali (2008), sistem pelaporan dan manajemen baru akan membolehkan organisasi berada dalam posisi:
-- Menciptakan transparansi dalam penggunaan dana publik ;
+- Menciptakan transparansi dalam penggunaan dana publik;
 - Menjelaskan pencapaian riset, pelatihan, inovasi dan manfaat lainnya kepada para stakeholder;
 - Mengilustrasikan pengembangan asset tak terlihat.
 ## Bacaan lanjutan
-- Stewart, T. A. (1999), Intellectual Capital: The New Wealth of Organizations , Currency/Doubleday, New York, NY.
-- Stewart, T. A. (2001), The Wealth of Knowledge Intellectual Capital and the Twenty-First Century Organization , Nicholas Brealey, London.
-- Sveiby, K. E. (1997), The New Organizational Wealth: Managing & Measuring Knowledge-Based Assets , Berrett-Koehler Publishers, San Francisco.
+- Stewart, T. A. (1999), Intellectual Capital: The New Wealth of Organizations, Currency/Doubleday, New York, NY.
+- Stewart, T. A. (2001), The Wealth of Knowledge Intellectual Capital and the Twenty-First Century Organization, Nicholas Brealey, London.
+- Sveiby, K. E. (1997), The New Organizational Wealth: Managing & Measuring Knowledge-Based Assets, Berrett-Koehler Publishers, San Francisco.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Modal_intelektual

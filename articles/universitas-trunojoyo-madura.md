@@ -1,11 +1,11 @@
 ---
 title: Universitas Trunojoyo Madura
 category: Perguruan tinggi negeri di Jawa Timur
-summary: Universitas Trunodjoyo Madura (disingkat UTM ; sebelumnya bernama Universitas Trunojoyo Madura ; aksara Madura: ꦈꦤꦶꦮꦼꦂꦱꦶꦠꦱ꧀ ꦠꦿꦸꦤꦗꦪ ꦩꦢꦸꦫ ) adalah sebuah Perguruan Tinggi Negeri yang berlokasi di Jalan Raya Telang, Kamal, Bangkalan, Jawa Timu
-tags: perguruan tinggi negeri di jawa timur, perguruan tinggi di jawa timur, perguruan tinggi di madura, universitas, trunojoyo
+summary: Universitas Trunodjoyo Madura (disingkat UTM; sebelumnya bernama Universitas Trunojoyo Madura; aksara Madura: ꦈꦤꦶꦮꦼꦂꦱꦶꦠꦱ꧀ ꦠꦿꦸꦤꦗꦪ ꦩꦢꦸꦫ) adalah sebuah Perguruan Tinggi Negeri yang berlokasi di Jalan Raya Telang, Kamal, Bangkalan, Jawa Timu
+tags: perguruan tinggi di jawa timur, perguruan tinggi di madura, universitas, trunojoyo
 ---
 
-Universitas Trunodjoyo Madura (disingkat UTM ; sebelumnya bernama Universitas Trunojoyo Madura ; aksara Madura: ꦈꦤꦶꦮꦼꦂꦱꦶꦠꦱ꧀ ꦠꦿꦸꦤꦗꦪ ꦩꦢꦸꦫ ) adalah sebuah Perguruan Tinggi Negeri yang berlokasi di Jalan Raya Telang, Kamal, Bangkalan, Jawa Timur, di Pulau Madura, Indonesia.
+Universitas Trunodjoyo Madura (disingkat UTM; sebelumnya bernama Universitas Trunojoyo Madura; aksara Madura: ꦈꦤꦶꦮꦼꦂꦱꦶꦠꦱ꧀ ꦠꦿꦸꦤꦗꦪ ꦩꦢꦸꦫ) adalah sebuah Perguruan Tinggi Negeri yang berlokasi di Jalan Raya Telang, Kamal, Bangkalan, Jawa Timur, di Pulau Madura, Indonesia.
 Perguruan tinggi ini pada awalnya berstatus sebagai universitas swasta sebelum kemudian beralih status menjadi universitas negeri melalui Keputusan Presiden pada tanggal 5 Juli 2001. Peresmian sebagai perguruan tinggi negeri dilakukan pada 23 Juli 2001 oleh Presiden Abdurrahman Wahid.
 Sebagai salah satu perguruan tinggi negeri di Jawa Timur, Universitas Trunodjoyo Madura merupakan PTN ke-7 di provinsi tersebut. Perkembangan kualitas institusi ini ditandai dengan diraihnya akreditasi nasional peringkat "Unggul" dari Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) pada tahun 2024, sebagaimana tercantum dalam SK BAN-PT Nomor 1819/SK/BAN-PT/Ak/PT/IX/2024.
 Universitas Trunodjoyo Madura dibangun di atas lahan seluas 28,5 hektare, yang terletak lima kilometer dari Pelabuhan Kamal Madura dan 15 km dari Bangkalan.
@@ -18,7 +18,7 @@ Dalam perkembangannya, pertumbuhan UTM turut didukung oleh integrasi kawasan, kh
 ## Lambang
 Lambang Universitas Trunojoyo Madura merupakan representasi nilai filosofis yang mencerminkan jati diri, sejarah, serta semangat perjuangan sivitas akademika. Setiap unsur dalam lambang memiliki makna sebagai berikut:
 - Bingkai segi lima melambangkan Pancasila sebagai dasar negara dan pedoman utama dalam kehidupan berbangsa dan bernegara.
-- Bintang berpenjuru delapan melambangkan kebesaran Majapahit dalam konsep Cakra Surya Kencana , yang mencerminkan wawasan Nusantara. Hal ini selaras dengan semangat perjuangan Pangeran Trunojoyo dalam memperjuangkan persatuan wilayah.
+- Bintang berpenjuru delapan melambangkan kebesaran Majapahit dalam konsep Cakra Surya Kencana, yang mencerminkan wawasan Nusantara. Hal ini selaras dengan semangat perjuangan Pangeran Trunojoyo dalam memperjuangkan persatuan wilayah.
 - Tombak melambangkan keberanian dan semangat juang Pangeran Trunojoyo dalam melawan penjajahan.
 - Luk tiga melambangkan pelaksanaan Tridharma Perguruan Tinggi, yaitu pendidikan, penelitian, dan pengabdian kepada masyarakat.
 - Cakra melambangkan kebesaran wilayah Bangkalan sebagai identitas lokal universitas.

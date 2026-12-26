@@ -2,7 +2,7 @@
 title: Pubertas
 category: Pubertas
 summary: Pubertas adalah proses perubahan fisik saat tubuh anak berubah menjadi tubuh dewasa (datang dewasa) yang mampu melakukan reproduksi seksual.
-tags: pubertas, perkembangan manusia
+tags: perkembangan manusia
 ---
 
 Pubertas adalah proses perubahan fisik saat tubuh anak berubah menjadi tubuh dewasa (datang dewasa) yang mampu melakukan reproduksi seksual. Proses ini dimulai dengan sinyal hormonal dari otak ke gonad: ovarium pada anak perempuan, testis pada anak laki-laki. Menanggapi sinyal tersebut, gonad memproduksi hormon yang merangsang libido dan pertumbuhan, fungsi, dan transformasi otak, tulang, otot, darah, kulit, rambut, payudara, dan organ seks. Pertumbuhan fisik (tinggi dan berat badan) meningkat pada paruh pertama masa pubertas dan selesai saat tubuh orang dewasa telah berkembang. Sebelum pubertas, organ seks luar yang dikenal sebagai ciri seksual primer merupakan ciri seks yang membedakan laki-laki dan perempuan. Pubertas mengarah pada dimorfisme seksual melalui pengembangan karakteristik seks sekunder, yang selanjutnya membedakan jenis kelamin.
@@ -57,8 +57,8 @@ Jumlah penggantian hormon disesuaikan dengan kadar hormon seks normal pada renta
 - Colburn, T., Dumanoski, D. and Myers, J.P. Our Stolen Future, 1996, Plume: New York.
 - Ducros, A. and Pasquet, P. "Evolution de l'âge d'apparition des premières règles (ménarche) en France". Biométrie Humaine (1978), 13, 35–43.
 - Newer data suggesting that lower age thresholds for evaluation should be used.
-- Plant TM, Lee PA, eds. The Neurobiology of Puberty . Bristol: Society for Endocrinology, 1995. Proceedings of the latest (4th) International Conference on the Control of the Onset of Puberty, containing summaries of current theories of physiological control, as well as GnRH analog treatment.
+- Plant TM, Lee PA, eds. The Neurobiology of Puberty. Bristol: Society for Endocrinology, 1995. Proceedings of the latest (4th) International Conference on the Control of the Onset of Puberty, containing summaries of current theories of physiological control, as well as GnRH analog treatment.
 - Highly useful growth charts with integrated standards for stages of puberty.
-- Sizonenko, PC. Role of sex steroids during development—integration. in Bourguignon, Jean Pierre & Tony M. Plant. The Onset of Puberty in Perspective: Proceedings of the 5th International Conference on the Control of the Onset of Puberty, Held in Liège, Belgium, 26–28 September 1999. Elsevier. Amsterdam & New York 2000. . pp 299–306.
+- Sizonenko, PC. Role of sex steroids during development—integration. in Bourguignon, Jean Pierre & Tony M. Plant. The Onset of Puberty in Perspective: Proceedings of the 5th International Conference on the Control of the Onset of Puberty, Held in Liège, Belgium, 26–28 September 1999. Elsevier. Amsterdam & New York 2000.. pp 299–306.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pubertas

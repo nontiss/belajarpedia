@@ -1,11 +1,11 @@
 ---
 title: Bagindo Aziz Chan
 category: Pahlawan nasional Indonesia
-summary: Bagindo Aziz Chan atau juga ditulis dengan ejaan Bagindo Azizchan ( ) adalah seorang guru dan pejuang kemerdekaan Indonesia.
-tags: pahlawan nasional indonesia, pejuang kemerdekaan indonesia, tokoh yang dibunuh di indonesia, bagindo
+summary: Bagindo Aziz Chan atau juga ditulis dengan ejaan Bagindo Azizchan adalah seorang guru dan pejuang kemerdekaan Indonesia.
+tags: pejuang kemerdekaan indonesia, tokoh yang dibunuh di indonesia, bagindo
 ---
 
-Bagindo Aziz Chan atau juga ditulis dengan ejaan Bagindo Azizchan ( ) adalah seorang guru dan pejuang kemerdekaan Indonesia. Ia merupakan Wali Kota Padang kedua setelah kemerdekaan, yang dilantik pada tanggal 15 Agustus 1946 menggantikan Mr. Abubakar Jaar.
+Bagindo Aziz Chan atau juga ditulis dengan ejaan Bagindo Azizchan adalah seorang guru dan pejuang kemerdekaan Indonesia. Ia merupakan Wali Kota Padang kedua setelah kemerdekaan, yang dilantik pada tanggal 15 Agustus 1946 menggantikan Mr. Abubakar Jaar.
 Ia meninggal dalam usia 36 tahun setelah terlibat dalam sebuah pertempuran melawan Belanda. Jasadnya dikebumikan di Taman Makam Pahlawan Bahagia, Bukittinggi. Melalui Surat Keputusan Presiden Republik Indonesia Nomor 082/TK/2005, tanggal 7 November 2005, Bagindo Aziz Chan menerima Bintang Mahaputera Adipradana dan Gelar Pahlawan Nasional Indonesia pada 9 November 2005.
 ## Riwayat hidup
 ## Kehidupan awal dan pendidikan
@@ -15,7 +15,7 @@ Kembali ke kampung halamannya pada tahun 1935, ia mengabdi sebagai guru di beber
 Dari pernikahannya dengan Siti Zaura Oesman, Bagindo Aziz dikaruniai anak Ineke Azizchan Nafis.
 ## Perjuangan
 Setelah proklamasi kemerdekaan, ia ditunjuk sebagai Wakil Wali Kota Padang pada 24 Januari 1946 dan pada 15 Agustus 1946 dilantik sebagai wali kota menggantikan Mr. Abubakar Jaar, yang pindah tugas menjadi residen di Sumatera Utara.
-Di tengah situasi pasca-kedatangan Sekutu di Padang pada 10 Oktober 1945, ia menolak tunduk terhadap kekuatan militer Belanda yang berada di belakang tentara Sekutu. Ia terus melakukan perlawanan dengan menulis di surat kabar perjuangan Tjahaja Padang , bahkan turun langsung memimpin perlawanan terhadap Belanda sampai akhirnya meninggal pada tanggal 19 Juli 1947. Ia juga berpidato di depan umum, "Langkahilah dulu mayatku, baru Kota Padang saya serahkan".
+Di tengah situasi pasca-kedatangan Sekutu di Padang pada 10 Oktober 1945, ia menolak tunduk terhadap kekuatan militer Belanda yang berada di belakang tentara Sekutu. Ia terus melakukan perlawanan dengan menulis di surat kabar perjuangan Tjahaja Padang, bahkan turun langsung memimpin perlawanan terhadap Belanda sampai akhirnya meninggal pada tanggal 19 Juli 1947. Ia juga berpidato di depan umum, "Langkahilah dulu mayatku, baru Kota Padang saya serahkan".
 ## Meninggal dunia
 Pada 19 Juli 1947 sore hari, Bagindo dan keluarga bertolak dari Padang menuju Padang Panjang. Di daerah Purus, rombongannya dicegat oleh Letnan Kolonel Van Erps yang memberitahukan telah terjadi insiden di Nanggalo yang merupakan daerah garis demarkasi Belanda.
 Menurut versi Belanda, ketika Bagindo turun itu dari mobil Jeep yang mengantarkannya di daerah Nanggalo itu, ia tertembak di lehernya dan dibawa ke sebuah rumah sakit di Padang. Momumen ini memiliki tinggi 2,75 meter. Diresmikan oleh Wali Kota Padang Hasan Basri Durin pada 19 Juli 1973.

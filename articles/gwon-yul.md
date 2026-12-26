@@ -2,7 +2,7 @@
 title: Gwon Yul
 category: Tokoh militer Korea
 summary: Gwon Yul (Hangul: 권율, Hanzi: 權慄, 1537-1599) adalah seorang jenderal Korea dari Dinasti Joseon yang terkenal dalam Pertempuran Haengju melawan Jepang.
-tags: tokoh militer korea, tokoh dinasti joseon
+tags: tokoh dinasti joseon
 ---
 
 Gwon Yul (Hangul: 권율, Hanzi: 權慄, 1537-1599) adalah seorang jenderal Korea dari Dinasti Joseon yang terkenal dalam Pertempuran Haengju melawan Jepang.

@@ -2,7 +2,7 @@
 title: Hukum Gerakan Planet Kepler
 category: Astronomi
 summary: Hukum gerakan planet Kepler merupakan tiga hukum sistematis yang menjelaskan mengenai pergerakan planet-planet.
-tags: astronomi, hukum, gerakan, planet
+tags: hukum, gerakan, planet
 ---
 
 Hukum gerakan planet Kepler merupakan tiga hukum sistematis yang menjelaskan mengenai pergerakan planet-planet. Penyusunan hukum ini dilakukan oleh Johannes Kepler pada abad ke-16 Masehi berdasarkan kepada data hasil pengamatan yang dilakukannya sendiri. Di dalam astronomi, tiga Hukum Gerakan Planet Kepler adalah:
@@ -35,9 +35,9 @@ Konstant proporsionalitasnya adalah semua sama untuk planet yang mengedar Mataha
 ## Sejarah
 Pada tahun 1601 Kepler berusaha mencocokkan berbagai bentuk kurva geometri pada data-data posisi Planet Mars yang dikumpulkan oleh Tycho Brahe. Hingga tahun 1606, setelah hampir setahun menghabiskan waktunya hanya untuk mencari penyelesaian perbedaan sebesar 8 menit busur (mungkin bagi kebanyakan orang hal ini akan diabaikan), Kepler mendapatkan orbit planet Mars. Menurut Kepler, lintasan berbentuk elips adalah gerakan yang paling sesuai untuk orbit planet yang mengitari matahari. Pada tahun 1609, dia memublikasikan Astronomia Nova yang menyatakan dua hukum gerak planet. Hukum ketiga tertulis dalam Harmonices Mundi yang dipublikasikan sepuluh tahun kemudian.
 ## Bacaan lanjutan
-- Bate, Roger R., Mueller, Donald D. dan White, Jerry E. Fundamentals of Astrodynamics , New York, Dover Publications, Inc., 1971.
-- Kepler's life is summarized on pages 627–623 and Book Five of his magnum opus , Harmonice Mundi ( harmonies of the world ), is reprinted on pages 635–732 of On the Shoulders of Giants : The Great Works of Physics and Astronomy (works by Copernicus, Kepler, Galileo, Newton, and Einstein). Stephen Hawking, ed. 2002 ISBN 0-7624-1348-4
-- A derivation of Kepler's third law of planetary motion is a standard topic in engineering mechanics classes. See, for example, pages 161–164 of .
+- Bate, Roger R., Mueller, Donald D. dan White, Jerry E. Fundamentals of Astrodynamics, New York, Dover Publications, Inc., 1971.
+- Kepler's life is summarized on pages 627–623 and Book Five of his magnum opus, Harmonice Mundi (harmonies of the world), is reprinted on pages 635–732 of On the Shoulders of Giants: The Great Works of Physics and Astronomy (works by Copernicus, Kepler, Galileo, Newton, and Einstein). Stephen Hawking, ed. 2002 ISBN 0-7624-1348-4
+- A derivation of Kepler's third law of planetary motion is a standard topic in engineering mechanics classes. See, for example, pages 161–164 of.
 - Murray and Dermott, Solar System Dynamics, Cambridge University Press 1999, ISBN-10 0-521-57597-4
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Hukum_Gerakan_Planet_Kepler

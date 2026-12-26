@@ -1,11 +1,11 @@
 ---
 title: Handojo Tjandrakusuma
 category: Kelahiran 1938
-summary: Handojo Tjandrakusuma (terlahir Tjan Dhiam Bo ; adalah seorang dokter yang mengabdikan dirinya bagi rehabilitasi para penderita cacat tubuh. Ia belajar kedokteran di Universitas Airlangga, Surabaya, lulus 1966.
-tags: kelahiran 1938, tionghoa-indonesia, alumni universitas airlangga, handojo, tjandrakusuma
+summary: Handojo Tjandrakusuma terlahir Tjan Dhiam Bo; adalah seorang dokter yang mengabdikan dirinya bagi rehabilitasi para penderita cacat tubuh. Ia belajar kedokteran di Universitas Airlangga, Surabaya, lulus 1966.
+tags: tionghoa-indonesia, alumni universitas airlangga, handojo, tjandrakusuma
 ---
 
-Handojo Tjandrakusuma (terlahir Tjan Dhiam Bo ; adalah seorang dokter yang mengabdikan dirinya bagi rehabilitasi para penderita cacat tubuh. Ia belajar kedokteran di Universitas Airlangga, Surabaya, lulus 1966.
+Handojo Tjandrakusuma terlahir Tjan Dhiam Bo; adalah seorang dokter yang mengabdikan dirinya bagi rehabilitasi para penderita cacat tubuh. Ia belajar kedokteran di Universitas Airlangga, Surabaya, lulus 1966.
 ## Menangani orang cacat
 Sebagai dokter muda, ia diperhadapkan dengan pilihan: bekerja di kota besar atau memikul tanggung jawab dan menemani orangtuanya yang sudah lanjut usia yang saat itu tinggal di Solo. Ia memutuskan untuk ke Solo. Untuk memudahkan mencari kerja, ia melamar untuk bekerja di RC (Rehabilitation Center) Solo. Dasar pilihannya sederhana saja, hanya karena tidak banyak dokter yang berminat akan bidang ini.
 Di RC, Handojo bekerja di bawah dr. Soeharso, direktur pusat rehabilitasi itu. Lama-kelamaan ia semakin tertarik akan pelayanan itu, dan akhirnya jatuh cinta untuk berkarya di RC dan YPAC (Yayasan Penderita Anak-anak Cacat). Setelah tiga bulan melayani di RC, Handojo akhirnya bertekad untuk menutup praktik pribadinya di sore hari. Padahal praktiknya itu cukup laris. Setiap hari tidak kurang dari 30 orang pasien yang datang berobat. Handojo menutup praktiknya setelah ia berunding dengan istrinya. Kini kehidupannya sepenuhnya bergantung kepada gaji pegawai negeri. Ibunya dan teman-teman dekatnya menganggap Handojo agak sinting.

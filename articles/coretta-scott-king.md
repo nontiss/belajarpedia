@@ -1,15 +1,15 @@
 ---
 title: Coretta Scott King
 category: Afrika-Amerika
-summary: Coretta Scott King ( ) adalah janda dari pemimpin perjuangan hak sipil Dr. Martin Luther King, Jr. dan seorang pemimpin masyarakat terkemuka.
-tags: afrika-amerika, aktivis amerika serikat, coretta, scott
+summary: Coretta Scott King adalah janda dari pemimpin perjuangan hak sipil Dr. Martin Luther King, Jr. dan seorang pemimpin masyarakat terkemuka.
+tags: aktivis amerika serikat, coretta, scott
 ---
 
-Coretta Scott King ( ) adalah janda dari pemimpin perjuangan hak sipil Dr. Martin Luther King, Jr. dan seorang pemimpin masyarakat terkemuka.
+Coretta Scott King adalah janda dari pemimpin perjuangan hak sipil Dr. Martin Luther King, Jr. dan seorang pemimpin masyarakat terkemuka.
 ## Masa Kanak-Kanak
 Scott dilahirkan di tanah pertanian di Heiberger, di Kabupaten Perry Alabama dari ayahnya, Obadiah (Obie) dan ibunya Bernice McMurry Scott. Meskipun keluarganya memiliki tanah itu sendiri, hidup mereka sering kali sangat berat. Semua anak harus membantu memetik kapas pada masa Depresi Besar untuk menolong memenuhi kebutuhan keluarga.
 Scott lulus dari Sekolah Menengah Atas Lincoln (9 mil dari Heiberger) sebagai siswa terbaik di kelasnya, tahun 1945, lalu melanjutkan studi di Antioch College.
-Setelah lulus, ia pindah ke Boston dan di sana bertemu dengan Martin Luther King Jr. (lihat ).
+Setelah lulus, ia pindah ke Boston dan di sana bertemu dengan Martin Luther King Jr. (lihat).
 ## Masa dewasa
 Coretta menikah dengan Martin Luther King, Jr., pada 18 Juni 1953. Kebaktian pemberkatan nikahnya dipimpin oleh ayah King sendiri, yang juga seorang pendeta. Upacara ini diadakan di taman di rumah orang tua Coretta. Coretta mendapat gelar sarjana dalam menyanyi dan biola di Konservatorium New England, lalu pindah bersama suaminya ke Montgomery, Alabama pada September 1954 setelah Martyn diangkat menjadi pendeta di Gereja Baptis Dexter Avenue.
 Coretta Scott King adalah anggota Alpha Kappa Alpha, sebuah perhimpunan persaudaraan perempuan Afrika-Amerika terkemuka. Ia juga menerima sejumlah gelar kehormatan dari berbagai lembaga, termasuk Universitas Princeton dan Bates College.

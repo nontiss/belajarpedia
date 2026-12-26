@@ -1,12 +1,12 @@
 ---
 title: Cali
 category: Kota di Kolombia
-summary: Santiago de Cali (diucapkan:san'tja?o ð?e 'kali), atau biasa disebut Kali , adalah kota utama dan ibu kota dari Valle del Cauca, provinsi di sebelah barat Kolombia. Dengan populasi 2,227,642 penduduk.
-tags: kota di kolombia
+summary: Santiago de Cali (diucapkan:san'tja?o ð?e 'kali), atau biasa disebut Kali, adalah kota utama dan ibu kota dari Valle del Cauca, provinsi di sebelah barat Kolombia. Dengan populasi 2,227,642 penduduk.
+tags:
 ---
 
-Santiago de Cali (diucapkan:san'tja?o ð?e 'kali), atau biasa disebut Kali , adalah kota utama dan ibu kota dari Valle del Cauca, provinsi di sebelah barat Kolombia. Dengan populasi 2,227,642 penduduk. Santiago de Cali adalah kota terbesar ketiga di Kolombia. Merupakan Referensi di Kolombia karena perkembangan industri dan komersialnya karena letak geografisnya. Kali ditemukan tanggal 25 Juli 1536 oleh penjelajah Spanyol Sebastián de Belalcázar.
-Nama Santiago de Cali untuk menghormati Saint James, nabi ( Santiago dalam Spanyol) yang kematiannya dirayakan tanggal 25 Juli. Nama "Kali" kemungkinan berasal dari nama "Lili", nama dari penduduk lokal. Yang lain percaya kata "Cali" adalah nama asli dari 'quechua' yang dibawa oleh penduduk Indian Yanacona yang datang dari Quito untuk melayani Sebastián de Belalcázar. Teori ini ditimbulkan karena dekat kota Quito terdapat kota kecil dengan nama asli yaitu Cali Cali .
+Santiago de Cali (diucapkan:san'tja?o ð?e 'kali), atau biasa disebut Kali, adalah kota utama dan ibu kota dari Valle del Cauca, provinsi di sebelah barat Kolombia. Dengan populasi 2,227,642 penduduk. Santiago de Cali adalah kota terbesar ketiga di Kolombia. Merupakan Referensi di Kolombia karena perkembangan industri dan komersialnya karena letak geografisnya. Kali ditemukan tanggal 25 Juli 1536 oleh penjelajah Spanyol Sebastián de Belalcázar.
+Nama Santiago de Cali untuk menghormati Saint James, nabi (Santiago dalam Spanyol) yang kematiannya dirayakan tanggal 25 Juli. Nama "Kali" kemungkinan berasal dari nama "Lili", nama dari penduduk lokal. Yang lain percaya kata "Cali" adalah nama asli dari 'quechua' yang dibawa oleh penduduk Indian Yanacona yang datang dari Quito untuk melayani Sebastián de Belalcázar. Teori ini ditimbulkan karena dekat kota Quito terdapat kota kecil dengan nama asli yaitu Cali Cali.
 Santiago ditemukan pada akhir abad 1530s dengan populasi sebesar 17 orang.
 ## Sejarah
 Sebelum kedatangan orang Spanyol, daerah Kali dihuni oleh penduduk asli, yang kebanyakan berbahasa Karibia. Di area antara sungai Kauka dan sebelah barat, yaitu Gorrones yang terbentuk antara yang sekarang disebut Roldanillo dan Kali. Kota Morron terbesar berada di Sungai Pescador dekat kota Zarzal dan Bugalagrande. Walaupun mereka kanibal, orang Morrone berdagang dengan masyarakat Quimbayas yang menghuni sisi utara Valle del Cauca.
@@ -31,11 +31,11 @@ Iklim lokal adalah semi tropis di mana pegunungan menjadi filter bagi kelembaban
 Karena kedekatannya dengan garis katulistiwa terdapat variasi musim. Penduduk lokal menyebut musim kering sebagai musim panas dan musim hujan sebagai musim dingin. Musim hujan biasanya dari April - Mei dan Oktober - November. Meskipun begitu hujan bisa turun kapan saja yang menyebabkan kota tetap hijau dan dipenuhi tumbuhan.
 ## Pariwisata
 ## Pariwisata sejarah
-Santiago de Cali menawarkan banyak sejarah dengan berbagai atraksi. DI pusat kota Kali terdapat gereja bersejarah seperti La Merced dan La Ermita. Daerah La plaza de Caycedo , dianggap sebagai pusat kota yang dikelilingi gedung bersejarah seperti El edificio Otero, La Catedral dan El Palacio de Justicia; Plaza ini dekat dengan gereja Saint Francis yang terkenal dengan nama Spanyol-nya Iglesia de San Francisco . Patung kota yang terkenal adalah Cristo Rey dengan ketinggian 42 meter, terletak di daerah gunung; Sebastian de Belalcazar, penemu kota dan Las tres Cruces, tempat ziarah selama minggu Agung.
+Santiago de Cali menawarkan banyak sejarah dengan berbagai atraksi. DI pusat kota Kali terdapat gereja bersejarah seperti La Merced dan La Ermita. Daerah La plaza de Caycedo, dianggap sebagai pusat kota yang dikelilingi gedung bersejarah seperti El edificio Otero, La Catedral dan El Palacio de Justicia; Plaza ini dekat dengan gereja Saint Francis yang terkenal dengan nama Spanyol-nya Iglesia de San Francisco. Patung kota yang terkenal adalah Cristo Rey dengan ketinggian 42 meter, terletak di daerah gunung; Sebastian de Belalcazar, penemu kota dan Las tres Cruces, tempat ziarah selama minggu Agung.
 ## Turis Regular
 Kota Kali memiliki banyak tempat yang nyaman bagi turis, sebagai contoh, Granada adalah area tradisional yang penuh dengan restoran, toko baju dan butik. Tempat lain adalah "La sexta" di jalan no 16 yang dipenuhi dengan klub malam, juga dikenal sebagai "zona rosa" atau zona merah muda dan dekat dengan mall Chpichape.
 Pusat turis:
-- Parque del perro: terletak di area San Fernando , merupakan area terkenal di kota.
+- Parque del perro: terletak di area San Fernando, merupakan area terkenal di kota.
 - Monumen Sebastian de Belalcazar: Tempat paling dikunjungi di kota, di tempat ini pula bisa ditemui makanan seperti "Mazorca asada," jagung panggang.
 - Sungai Kali: Area yang tenang di kota, dan dikelilingi resto dan museum seperti "La Tertulia,".
 - Cristo Rey: Monumen religi yang terletak di bukit dengan pemandangan kota yang spektakuler.

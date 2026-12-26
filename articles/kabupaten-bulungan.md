@@ -2,7 +2,7 @@
 title: Kabupaten Bulungan
 category: Kabupaten Bulungan
 summary: Kabupaten Bulungan adalah salah satu kabupaten yang berada di provinsi Kalimantan Utara, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Tanjung Selor, yang juga merupakan ibu kota provinsi Kalimantan Utara.
-tags: kabupaten bulungan, kabupaten di kalimantan utara, kabupaten, bulungan
+tags: kabupaten di kalimantan utara, kabupaten, bulungan
 ---
 
 Kabupaten Bulungan adalah salah satu kabupaten yang berada di provinsi Kalimantan Utara, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Tanjung Selor, yang juga merupakan ibu kota provinsi Kalimantan Utara.

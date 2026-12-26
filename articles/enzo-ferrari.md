@@ -1,11 +1,11 @@
 ---
 title: Enzo Ferrari
 category: Tokoh Italia
-summary: Enzo Ferrari ( ) merupakan seorang pendiri tim balap Scuderia Ferrari yang kemudian menjadi produsen mobil super Ferrari.
-tags: tokoh italia, tokoh formula satu, tokoh ferrari, ferrari
+summary: Enzo Ferrari merupakan seorang pendiri tim balap Scuderia Ferrari yang kemudian menjadi produsen mobil super Ferrari.
+tags: tokoh formula satu, tokoh ferrari, ferrari
 ---
 
-Enzo Ferrari ( ) merupakan seorang pendiri tim balap Scuderia Ferrari yang kemudian menjadi produsen mobil super Ferrari.
+Enzo Ferrari merupakan seorang pendiri tim balap Scuderia Ferrari yang kemudian menjadi produsen mobil super Ferrari.
 ## Biografi
 Dia dilahirkan di Modena, tetapi pada tahun 1916, ayahnya meninggal dunia karena wabah flu. Ia membangun perusahaannya dengan membuat beberapa mobil super, mobil sport dan mobil balap yang menggunakan namanya dan diberi lambang 'Kuda Jingkrak'.
 Lambang kuda jingkrak itu terinspirasi dari sebuah lukisan yang menghiasi badan sebuah pesawat tempur yang diterbangkan oleh Francesco Baracca dalam Perang Dunia I. Awalnya Ferrari menempatkan mesin di bagian depan mobil, seperti mobil-mobil lainnya. Namun, sejak tahun 1961, mesin mobil-mobil Ferrari ditempatkan di belakang.

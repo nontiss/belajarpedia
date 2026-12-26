@@ -2,7 +2,7 @@
 title: Irigasi
 category: Teknik sipil
 summary: Irigasi atau pengairan merupakan upaya yang dilakukan manusia untuk mengairi lahan pertanian.
-tags: teknik sipil, teknik pertanian, manajemen lahan, irigasi
+tags: teknik pertanian, manajemen lahan, irigasi
 ---
 
 Irigasi atau pengairan merupakan upaya yang dilakukan manusia untuk mengairi lahan pertanian. Pada zaman dahulu, jika persediaan air melimpah karena tempat yang dekat dengan sungai atau sumber mata air, maka irigasi dilakukan dengan mengalirkan air tersebut ke lahan pertanian. Namun, irigasi dapat dilakukan dengan membawa air dengan menggunakan wadah kemudian menuangkan pada tanaman satu per satu. Di Indonesia, irigasi model seperti ini biasa disebut menyiram. Irigasi telah berlangsung sejak zaman Mesir Kuno, hingga saat ini telah banyak metode irigasi.
@@ -20,11 +20,11 @@ Isu TVA adalah mengenai: produksi tenaga listrik, navigasi, pengendalian banjir,
 Waduk Jatiluhur terletak di Kecamatan Jatiluhur, Kabupaten Purwakarta (±9 km dari pusat Kota Purwakarta). Bendungan itu dinamakan oleh pemerintah Waduk Ir. H. Juanda, dengan panorama danau yang luasnya 8.300 ha. Bendungan ini mulai dibangun sejak tahun 1957 oleh kontraktor asal Prancis, dengan potensi air yang tersedia sebesar 12,9 miliar m3/tahun dan merupakan waduk serbaguna pertama di Indonesia.
 ## Jenis Irigasi
 ## Irigasi Permukaan
-Irigasi permukaan adalah pengaliran air di atas permukaan dengan ketinggian air sekitar 10–15 cm di atas permukaan tanah. Irigasi permukaan merupakan sistem irigasi yang menyadap air langsung di sungai melalui bangunan bendung maupun melalui bangunan pengambilan bebas ( free intake ) kemudian air irigasi dialirkan secara gravitasi melalui saluran sampai ke lahan pertanian. Di sini dikenal saluran primer, sekunder, dan tersier. Pengaturan air ini dilakukan dengan pintu air. Prosesnya adalah gravitasi, tanah yang tinggi akan mendapat air lebih dulu.
+Irigasi permukaan adalah pengaliran air di atas permukaan dengan ketinggian air sekitar 10–15 cm di atas permukaan tanah. Irigasi permukaan merupakan sistem irigasi yang menyadap air langsung di sungai melalui bangunan bendung maupun melalui bangunan pengambilan bebas (free intake) kemudian air irigasi dialirkan secara gravitasi melalui saluran sampai ke lahan pertanian. Di sini dikenal saluran primer, sekunder, dan tersier. Pengaturan air ini dilakukan dengan pintu air. Prosesnya adalah gravitasi, tanah yang tinggi akan mendapat air lebih dulu.
 ## Irigasi Lokal
 Sistem ini air disalurkan dengan cara pemipaan. Di sini juga berlaku gravitasi, di mana lahan yang tinggi mendapat air lebih dahulu. Namun, air yang disebar hanya terbatas sekali atau secara lokal.
 ## Irigasi dengan Penyemprotan
-Penyemprotan biasanya dipakai penyemprot air atau sprinkle . Air yang disemprot akan seperti kabut, sehingga tanaman mendapat air dari atas, daun akan basah lebih dahulu, kemudian menetes ke akar.
+Penyemprotan biasanya dipakai penyemprot air atau sprinkle. Air yang disemprot akan seperti kabut, sehingga tanaman mendapat air dari atas, daun akan basah lebih dahulu, kemudian menetes ke akar.
 ## Irigasi Tradisional dengan Ember
 Di sini diperlukan tenaga kerja secara perorangan yang banyak sekali. Di samping itu juga pemborosan tenaga kerja yang harus menenteng ember.
 ## Irigasi Pompa Air
@@ -33,20 +33,20 @@ Air diambil dari sumur dalam dan dinaikkan melalui pompa air, kemudian dialirkan
 Di Afrika yang kering dipakai sistem ini, terasisasi dipakai untuk penyaluran air.
 ## Pengalaman Penerapan Jenis Irigasi Khusus
 ## Irigasi Pasang-Surut di Sumatra, Kalimantan, dan Papua
-Dengan memanfaatkan pasang-surut air di wilayah Sumatra, Kalimantan, dan Papua dikenal apa yang dinamakan Irigasi Pasang-Surut ( Tidal Irrigation ).
+Dengan memanfaatkan pasang-surut air di wilayah Sumatra, Kalimantan, dan Papua dikenal apa yang dinamakan Irigasi Pasang-Surut (Tidal Irrigation).
 Teknologi yang diterapkan di sini adalah: pemanfaatan lahan pertanian di dataran rendah dan daerah rawa-rawa, di mana air diperoleh dari sungai pasang-surut di mana pada waktu pasang air dimanfaatkan. Di sini dalam dua minggu diperoleh empat sampai lima waktu pada air pasang. Teknologi ini telah dikenal sejak Abad XIX. Pada waktu itu, pendatang di Pulau Sumatra memanfaatkan rawa sebagai kebun kelapa. Di Indonesia terdapat 5,6 juta Ha dari 34 Ha yang ada cocok untuk dikembangkan. Hal ini bisa dihubungkan dengan pengalaman Jepang di wilayah Sungai Chikugo untuk wilayah Kyushu, di mana di sana dikenal dengan sistem irigasi Ao-Shunsui yang mirip.
 ## Irigasi Tanah Kering
 Di lahan kering, air sangat langka dan pemanfaatannya harus efisien. Jumlah air irigasi yang diberikan ditetapkan berdasarkan kebutuhan tanaman, kemampuan tanah memegang air, serta sarana irigasi yang tersedia.
 Ada beberapa sistem irigasi untuk tanah kering, yaitu:
-- Irigasi tetes ( drip irrigation ),
-- Irigasi curah ( sprinkler irrigation ),
-- Irigasi saluran terbuka ( open ditch irrigation ), dan
-- Irigasi bawah permukaan ( subsurface irrigation ).
+- Irigasi tetes (drip irrigation),
+- Irigasi curah (sprinkler irrigation),
+- Irigasi saluran terbuka (open ditch irrigation), dan
+- Irigasi bawah permukaan (subsurface irrigation).
 Untuk penggunaan air yang efisien, irigasi tetes merupakan salah satu alternatif. Misal sistem irigasi tetes adalah pada tanaman cabai.
-Ketersediaan sumber air irigasi sangat penting. Salah satu upaya mencari potensi sumber air irigasi adalah dengan melakukan deteksi air bawah permukaan ( groundwater ) melalui pemetaan karakteristik air bawah tanah. Cara ini dapat memberikan informasi mengenai sebaran, volume dan kedalaman sumber air untuk mengembangkan irigasi suplemen.
+Ketersediaan sumber air irigasi sangat penting. Salah satu upaya mencari potensi sumber air irigasi adalah dengan melakukan deteksi air bawah permukaan (groundwater) melalui pemetaan karakteristik air bawah tanah. Cara ini dapat memberikan informasi mengenai sebaran, volume dan kedalaman sumber air untuk mengembangkan irigasi suplemen.
 Deteksi air bawah permukaan dapat dilakukan dengan menggunakan Terameter.
 ## Pengalaman Sistem Irigasi Pertanian di Niigata Jepang
-Sistem irigasi pertanian milik Mr. Nobutoshi Ikezu di Niigata Prefecture . Di sini terlihat adanya manajemen persediaan air yang cukup pada pengelolaan pertaniannya. Sekitar 3 kilometer dari tempat tersebut tedapat sungai besar yang debit airnya cukup dan tidak berlebih. Air sungai dinaikkan ke tempat penampungan air menggunakan pompa berkekuatan besar.
+Sistem irigasi pertanian milik Mr. Nobutoshi Ikezu di Niigata Prefecture. Di sini terlihat adanya manajemen persediaan air yang cukup pada pengelolaan pertaniannya. Sekitar 3 kilometer dari tempat tersebut tedapat sungai besar yang debit airnya cukup dan tidak berlebih. Air sungai dinaikkan ke tempat penampungan air menggunakan pompa berkekuatan besar.
 Air dari tempat penampungan dialirkan menggunakan pipa-pipa air bawah tanah berdiameter 30 cm ke pertanian di sekitarnya.
 Pada setiap pemilik sawah terdapat tempat pembukaan air irigasi tersebut. Pembagian air ini bergilir berselang sehari, yang berarti sehari keluar, sehari tutup. Penggunaannya sesuai dengan kebutuhan sawah setempat yang dapat diatur menggunakan tuas yang dapat dibuka tutup secara manual.
 Dari pintu pengeluaran air tersebut dialirkan ke sawahnya melalui pipa yang berada di bawah permukaan sawahnya. Kalau di tanah air kita pada umumnya air dialirkan melalui permukaan sawah.
@@ -54,6 +54,6 @@ Sedangkan untuk mengatur ketinggian air dilakukan dengan cara menaikkan dan menu
 Pembuangan air dari sawah masuk saluran irigasi yang terbuat dari beton sehingga air dengan mudah kembali ke sungai kecil, tanpa merembes terbuang ke bawah tanah. Pencegahan perembesan air dilakukan dengan sangat efisien.
 ## Pengalaman Irigasi Perkebunan Kelapa Sawit
 Ketersediaan air merupakan salah satu faktor pembatas utama bagi produksi kelapa sawit. Kekeringan menyebabkan penurunan laju fotosintesis dan distribusi asimilat terganggu, berdampak negatif pada pertumbuhan tanaman baik fase vegetatif maupun fase generatif. Pada fase vegetatif kekeringan pada tanaman kelapa sawit ditandai oleh kondisi daun tombak tidak membuka dan terhambatnya pertumbuhan pelepah. Pada keadaan yang lebih parah kekurangan air menyebabkan kerusakan jaringan tanaman yang dicerminkan oleh daun pucuk dan pelepah yang mudah patah. Pada fase generatif kekeringan menyebabkan terjadinya penurunan produksi tanaman akibat terhambatnya pembentukan bunga, meningkatnya jumlah bunga jantan, pembuahan terganggu, gugur buah muda, bentuk buah kecil dan rendemen minyak buah rendah.
-Manajemen irigasi perkebunan kelapa sawit, yaitu: membuat bak pembagi, pembangunan alat pengukur debit manual di jalur sungai, membuat jaringan irigasi di lapang untuk meningkatkan daerah layanan irigasi suplementer bagi tanaman kelapa sawit seluas kurang lebih 1 ha, percobaan lapang untuk mengkaji pengaruh irigasi suplementer (volume dan waktu pemberian) terhadap pertumbuhan vegetatif kelapa sawit dan dampak peningkatan aliran dasar ( base flow ) terhadap performa kelapa sawit pada musim kemarau, identifikasi lokasi pengembangan dan membuat untuk empat buah dam parit dan upscalling pengembangan dam parit di daerah aliran sungai.
+Manajemen irigasi perkebunan kelapa sawit, yaitu: membuat bak pembagi, pembangunan alat pengukur debit manual di jalur sungai, membuat jaringan irigasi di lapang untuk meningkatkan daerah layanan irigasi suplementer bagi tanaman kelapa sawit seluas kurang lebih 1 ha, percobaan lapang untuk mengkaji pengaruh irigasi suplementer (volume dan waktu pemberian) terhadap pertumbuhan vegetatif kelapa sawit dan dampak peningkatan aliran dasar (base flow) terhadap performa kelapa sawit pada musim kemarau, identifikasi lokasi pengembangan dan membuat untuk empat buah dam parit dan upscalling pengembangan dam parit di daerah aliran sungai.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Irigasi

@@ -2,7 +2,7 @@
 title: Perubahan budaya
 category: Budaya
 summary: Perubahan budaya sebenarnya mengacu pada sebuah perubahan dalam proses tata sosial dalam masyarakat. Beberapa perubahan budaya ini termasuk juga perubahan dalam lingkungan, lembaga, perilaku dan hubungan sosial.
-tags: budaya, kebijakan, perubahan
+tags: kebijakan, perubahan
 ---
 
 Perubahan budaya sebenarnya mengacu pada sebuah perubahan dalam proses tata sosial dalam masyarakat. Beberapa perubahan budaya ini termasuk juga perubahan dalam lingkungan, lembaga, perilaku dan hubungan sosial. Selain itu, perubahan budaya juga bisa mengacu pada gagasan untuk sebuah kemajuan sosial dan evolusi sosial dan budaya.
@@ -10,11 +10,11 @@ Perubahan budaya sendiri dapat berlangsung dengan cepat atau lambat, dan biasany
 Perubahan budaya dalam kehidupan masyarakat biasanya dapat terjadi jika masyarakat itu sendiri menginginkan sebuah perubahan.
 ## Dampak perubahan budaya
 ## Cara berkomunikasi
-Berkembangnya teknologi informasi dan komunikasi mengubah cara kita dalam berkomunikasi. Dulu komunikasi dilakukan dengan surat-menyurat, tetapi saat ini dilakuan dengan SMS atau surel. Dulu juga ada yang namanya telegram dan telegraf, akan tetapi saat ini perannya digantikan dengan telepon, handphone , dan jejaring sosial. Ini membuktikan bahwa perkembangan teknologi dapat menyebabkan perubahan budaya dimasyarakat.
+Berkembangnya teknologi informasi dan komunikasi mengubah cara kita dalam berkomunikasi. Dulu komunikasi dilakukan dengan surat-menyurat, tetapi saat ini dilakuan dengan SMS atau surel. Dulu juga ada yang namanya telegram dan telegraf, akan tetapi saat ini perannya digantikan dengan telepon, handphone, dan jejaring sosial. Ini membuktikan bahwa perkembangan teknologi dapat menyebabkan perubahan budaya dimasyarakat.
 ## Cara berpakaian
 Dulu, orang-orang bangga mengenakan pakaian adat dari daerah masing-masing. Namun, saat ini rasanya hal itu sangat sulit dijumpai kecuali kalau ada acara-acara adat. Cara berpakaian dipengaruhi dari informasi-informasi yang didapatkan dari berbagai media seperti TV dan Internet. Saat ini, cara berpakaian sebagian masyarakat banyak dipengaruhi oleh budaya barat.
 ## Gaya hidup
-Sebagian masyarakat menerapkan gaya hidup yang baik di dalam kehidupannya seperti menjadi vegetarian, workaholic , dan lainnya. Namun, ada juga sebagian besar juga dapat membuat masyarakat yang terjerumus kedalam gaya hidup yang tidak baik yang tentu tidak sesuai dengan kepribadian bangsa seperti narkoba dan pergaulan bebas.
+Sebagian masyarakat menerapkan gaya hidup yang baik di dalam kehidupannya seperti menjadi vegetarian, workaholic, dan lainnya. Namun, ada juga sebagian besar juga dapat membuat masyarakat yang terjerumus kedalam gaya hidup yang tidak baik yang tentu tidak sesuai dengan kepribadian bangsa seperti narkoba dan pergaulan bebas.
 ## Emansipasi wanita
 Salah satu bentuk perubahan budaya budaya yang terjadi di masyarakat adalah emansipasi wanita, artinya wanita memiliki derajat yang sama dengan pria. Dulu kita jarang sekali melihat wanita yang menjadi pimpinan, bahkan ada kalimat orang tua yang menyatakan bahwa kehidupan wanita adalah disekitar dapur, sumur, dan kasur. Saat ini tentu berbeda, banyak wanita yang menjabat peran penting di negeri ini seperti anggota parlemen, pimpinan perusahaan, dll.
 ## Masyarakat semakin kritis

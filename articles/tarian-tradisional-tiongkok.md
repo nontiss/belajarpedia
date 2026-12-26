@@ -1,14 +1,14 @@
 ---
 title: Tarian tradisional Tiongkok
 category: Artikel mengandung aksara Han
-summary: Tarian Tradisional Tiongkok atau secara singkat Tarian Tiongkok ( ): adalah kumpulan tarian dari negeri Tiongkok yang awalnya adalah ritual pemujaan dan penghormatan Dewa Mitologi Tiongkok seperti tercatat pada Sejarah Musim Semi dan Gugur
-tags: artikel mengandung aksara han, tari di tiongkok, tari, tarian, tradisional
+summary: Tarian Tradisional Tiongkok atau secara singkat Tarian Tiongkok: adalah kumpulan tarian dari negeri Tiongkok yang awalnya adalah ritual pemujaan dan penghormatan Dewa Mitologi Tiongkok seperti tercatat pada Sejarah Musim Semi dan Gugur
+tags: tari di tiongkok, tari, tarian, tradisional
 ---
 
-Tarian Tradisional Tiongkok atau secara singkat Tarian Tiongkok ( ): adalah kumpulan tarian dari negeri Tiongkok yang awalnya adalah ritual pemujaan dan penghormatan Dewa Mitologi Tiongkok seperti tercatat pada Sejarah Musim Semi dan Gugur oleh Tuan Lu oleh Lu Buwei. Tujuan keagamaan itu kemudian berkembang menjadi bentuk hiburan dalam bentuk sekelompok wanita yang menghibur tamu pada acara jamuan kenegaraan dan akhirnya menjadi bentuknya yang sekarang.
+Tarian Tradisional Tiongkok atau secara singkat Tarian Tiongkok: adalah kumpulan tarian dari negeri Tiongkok yang awalnya adalah ritual pemujaan dan penghormatan Dewa Mitologi Tiongkok seperti tercatat pada Sejarah Musim Semi dan Gugur oleh Tuan Lu oleh Lu Buwei. Tujuan keagamaan itu kemudian berkembang menjadi bentuk hiburan dalam bentuk sekelompok wanita yang menghibur tamu pada acara jamuan kenegaraan dan akhirnya menjadi bentuknya yang sekarang.
 Tiongkok adalah negara dengan banyak ragam budaya yang memiliki 56 suku. Setiap suku memiliki kebudayaan dan tarian masing-masing. Seiring berjalannya waktu tarian mulai terjadi penggabungan tarian, lagu dan cerita. Ini adalah cikal bakal dari teater Tiongkok. Pada tarian Zhumu Lama yang mengagumi gunung Everest dan dataran tinggi Tiongkok, mempunyai gerakan-gerakan menjulur dan mengibas lengan pakaian sesuai irama. Fresko-fresko itu menginspirasikan terbentuknya jenis Tari Dunhuang, terutama tari Dunhuang Meng yang menggambarkan tentang kemurnian, kerendahan hati, dan kepercayaan si pembuat fresko kepada dewa dan Buddha yang menyebabkan ia bermimpi akan kemegahan dewa dan Buddha.
 Wu Daozi, seorang pelukis pada zaman pemerintahan Kaisar Xuanzong dari dinasti Tang melukis sebuah lukisan yang diberi judul Fei Tian (dalam bahasa Indonesia berarti Dewi Terbang) menjadi inspirasi dari karya tarian bernama sama. Gerakan dan lekukan tubuh wanita serta lengan pakaian yang panjang merupakan ciri khas tarian dinasti Tang.
-Setelah dinasti Tang, tarian mulai mengalami kemunduran. Hal ini disebabkan oleh mulai maraknya tradisi mengkikat kaki, sebuah kebiasaan mengikat kaki wanita sebagai simbol kecantikan . Hal ini menyulitkan penari untuk bergerak.
+Setelah dinasti Tang, tarian mulai mengalami kemunduran. Hal ini disebabkan oleh mulai maraknya tradisi mengkikat kaki, sebuah kebiasaan mengikat kaki wanita sebagai simbol kecantikan. Hal ini menyulitkan penari untuk bergerak.
 ## Tarian menurut daerah dan suku
 Dengan 56 suku minoritas dan besarnya luas wilayah Tiongkok menyebabkan banyaknya macam tarian yang tersebar di seluruh negeri. Tiap daerah dan tiap suku memiliki ciri khas masing-masing yang menarik untuk diketahui.
 Tarian di timur laut Tiongkok berciri khas maskulin sedangkan pada daerah daratan tengah Tiongkok tepatnya sekitar daerah Shaanxi menggunakan pita merah yang enerjik dan drum. Lain halnya di daerah selatan yang terkenal dengan tari Kipas. Di daerah Yunnan tarian terkenal memiliki semangat dan kerap menghiasi festival-festival.

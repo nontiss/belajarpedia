@@ -2,7 +2,7 @@
 title: Dyah Wawa
 category: Raja Mataram Kuno
 summary: Sri Maharaja Rakai Sumba Dyah Wawa Sri Wijayalokanamottungga adalah raja terakhir yang memerintah Kerajaan Medang periode Jawa Tengah (atau lazim disebut Kerajaan Mataram Kuno) yang berkuasa antara sekitar tahun 927–929.
-tags: raja mataram kuno, tokoh jawa
+tags: tokoh jawa
 ---
 
 Sri Maharaja Rakai Sumba Dyah Wawa Sri Wijayalokanamottungga adalah raja terakhir yang memerintah Kerajaan Medang periode Jawa Tengah (atau lazim disebut Kerajaan Mataram Kuno) yang berkuasa antara sekitar tahun 927–929.
@@ -19,7 +19,7 @@ Letusan Gunung Merapi tersebut disertai gempa bumi dan hujan material vulkanik b
 Sejarawan Boechari berpendapat bahwa bencana alam Gunung Merapi tersebut terjadi sebagai hukuman Tuhan atas perebutan takhta yang sering terjadi di antara keluarga Kerajaan Medang sejak zaman pemerintahan Rakai Pikatan.
 Prasasti tertua atas nama Mpu Sindok yang sudah ditemukan ditulis tahun 929, sedangkan prasasti Dyah Wawa ditulis tahun 928. Perpindahan istana Kerajaan Medang dari Jawa Tengah menuju Jawa Timur dipastikan terjadi pada salah satu tahun tersebut.
 ## Kepustakaan
-- Marwati Poesponegoro & Nugroho Notosusanto. 1990. Sejarah Nasional Indonesia Jilid II . Jakarta: Balai Pustaka
+- Marwati Poesponegoro & Nugroho Notosusanto. 1990. Sejarah Nasional Indonesia Jilid II. Jakarta: Balai Pustaka
 - Slamet Muljana. 2005. Menuju Puncak Kemegahan (terbitan ulang 1965). Yogyakarta: LKIS
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Dyah_Wawa

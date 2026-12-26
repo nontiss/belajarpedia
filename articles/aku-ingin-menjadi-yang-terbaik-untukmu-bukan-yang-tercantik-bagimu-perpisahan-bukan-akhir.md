@@ -2,7 +2,7 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Perpisahan Bukan Akhir Segalanya
 category: Buku pelajaran
 summary: Tidak terasa sudah Sembilan bulan lamanya Neza dan Akbar satu sekolah. Hampir setiap hari mereka bertemu. Hari-hari Neza pun terlihat ceria karena kehadiran Akbar.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Tidak terasa sudah Sembilan bulan lamanya Neza dan Akbar satu sekolah. Hampir setiap hari mereka bertemu. Hari-hari Neza pun terlihat ceria karena kehadiran Akbar. Walau pun kadang kala Neza dibuat cemburu oleh Akbar, tapi Neza tetap bertahan karena dia yakin Akbar adalah yang terbaik untuknya.
@@ -34,7 +34,7 @@ Halin memasuki kamar Akbar untuk memberitahu Akbar bahwa besok adalah hari ulang
 “Okey, sip lah..” Akbar mengacungkan jempol tangan kanannya.
 Keesokan harinya, saat pulang sekolah. Deta dan Tari sengaja menahan Neza di kantin supaya Neza gak pulang dulu. Deta dan Tari menunggu sekolah sampai rada sepi. Sementara Akbar telah menyiapkan kejutan untuk Neza.
 Melihat suasana sekolah yang mulai rada sepi, kemudian Tari memulai rencana mereka dengan meminta Neza untuk mengambil buku Tari yang tertinggal di kolong bangkunya, “Nez, aku lupa bawa buku matem aku yang tadi.. kayaknya ketinggalan di kolong bangku deh..” ucap Tari sambil mengodok-ngodok isi tasnya, “bisa tolong ambilin ga??” pinta Tari kemudian.
-“Oh ya,, bentar aku ambil ke kelas dulu ya..” Neza kemudian beranjak dari kantin ke kelasnya.
+“Oh ya, bentar aku ambil ke kelas dulu ya..” Neza kemudian beranjak dari kantin ke kelasnya.
 Sementara itu di kelas Neza sudah ada Akbar yang menunggu Neza. Saat Neza tiba di depan pintu kelasnya, dia rada heran karena melihat pintu kelasnya yang tertutup.
 “loh, kok pintu kelasnya ketutup gini sih??” tanya Neza dalam hati.
 Kemudian Neza pun membuka pintu lalu masuk. Begitu masuk Neza kaget karena di dalam kelas sudah ada Akbar yang tengah duduk sambil memegang gitar.
@@ -114,7 +114,7 @@ Sementara di tempat bimbel, Akbar duduk di dekat kantin.
 “Ya nih, gue juga ga tahu dia tahu dari siapa klo warna kesukaan gue tu cokelat” jawab Akbar.
 “Eh, buka donk.. gue pengen lihat..” pinta Irvan.
 “Ya nih, gue juga penasaran euy..” ucap Akbar, kemudian membuka kotak itu.
-Dan begitu mereka berdua membuka kado itu, ternyata ada sebuah buku yang di depannya tertulis “HAPPY BIRTHDAY yg ke-18 To : Akbar” selain itu di depan buku itu juga terpampang foto Akbar.
+Dan begitu mereka berdua membuka kado itu, ternyata ada sebuah buku yang di depannya tertulis “HAPPY BIRTHDAY yg ke-18 To: Akbar” selain itu di depan buku itu juga terpampang foto Akbar.
 “cieeee sejak kapan lo jadi cover boy??” canda Irvan.
 “Hahaha.. sejak dia ngasih buku ini..” balas Akbar.
 Akbar pun membuka lembar demi lembar buku gallery itu. Akbar jadi terharu melihat Neza yang begitu perhatiannya pada Akbar. Akbar tidak menyangka, kalau ternyata Neza banyak tahu tentang dirinya lebih dari yang Akbar tahu. Apalagi saat melihat foto-foto Akbar yang dia juga tidak tahu kapan Neza mengambil foto itu. Tapi ada juga beberapa foto yang ternyata foto itu dari Halin.
@@ -130,7 +130,7 @@ Saat membuka halaman terakhir, yaitu bagian dimana Neza mengungkapkan isi hatiny
 “Eh, bentar ya.. gue mau ngucapin makasih dulu ma si Neza..” kata Akbar kemudian mengambil ponselnya yang ia letakan di dalam saku celananya.
 Akbar pun kemudian mengetik sebuah pesan untuk Neza.
 Neza yang tengah becanda dengan sahabat-sahabatnya itu kemudian meraih ponselnya yang berbunyi di atas bantal. Begitu Neza membuka ponselnya, ternyata ada pesan dari Akbar, Neza pun segera membuka ponselnya.
-From : Kak Akbar
+From: Kak Akbar
 Mksh bnyk yah.... Doa2ny, kdony, ckltny... ma sms td mlm, ju2r cm km aj yg sms td mlm.mksh...
 “Hah!! Kak Akbar sms aku!!!” jerit Neza histeris.
 “Ah Neza... ngagetin aja deh...” protes Tari.
@@ -143,12 +143,12 @@ Mksh bnyk yah.... Doa2ny, kdony, ckltny... ma sms td mlm, ju2r cm km aj yg sms t
 “Ehem!! Dapet sms dari sang pangeran tuh.. seneng banget..” ucap Deta.
 Neza pun mengetik pesan di ponselnya lalu mengirimkan pesan itu ke Akbar.
 Akbar yang merasakan ponselnya bergetar langsung membuka ponselnya dan membaca pesan dari Neza.
-From : Neza
+From: Neza
 Ya kak, sama2... gimana suka gak ma kdonya???
 “Wah, si Neza ngebales nih..” ucap Akbar.
 Akbar pun kemudian membalas singkat pesan dari Neza.
 Neza kembali mengambil ponselnya yang berbunyi di atas bantal.
-From : kak Akbar
+From: kak Akbar
 Suka....
 “Alhamdulillah.. ternyata kak Akbar bener-bener suka ma kado dari aku...” ucap Neza.
 Neza dan sahabatnya pun kembali tertawa dan becanda.
@@ -160,11 +160,11 @@ Yang Neza tunggu-tunggu itu tak lain adalah jawaban dari pertanyaan Neza untuk A
 Akbar tahu akan kegelisahan Neza yang sedang menunggu jawaban darinya. Akbar pun kadang bingung harus bagaimana dihadapan Neza. Dia kadang terlihat salah tingkah di depan Neza. Neza pun sebaliknya begitu.
 Detik-detik yang ditunggu Akbar pun tiba. Yaitu detik-detik pengumuman hasil kelulusannya. Ternyata Akbar lulus UN. Neza yang mengetahui hal tersebut langsung memberi selamat pada Akbar melalui sms.
 Akbar membuka ponselnya yang ia taro di saku celananya. Ketika membuka ponselnya, ternyata ada sms dari Neza.
-From : Neza
+From: Neza
 Kak, selamet yaph.. udah lulus UN..
 “Hm,.. si Neza emang perhatian banget ma gue” ucap Akbar pelan.
 Kemudian Akbar pun membalas sms Neza.
-From : kak Akbar
+From: kak Akbar
 Ya Nez.. mksih..
 Setelah meng-Sms Neza Akbar jadi teringat kalau dia harus memberikan jawaban pada Neza. Tapi Akbar bingung, bagaimana untuk memulai bicara pada Neza.
 Dua hari kemudian Akbar baru datang lagi ke sekolah. Neza baru melihat Akbar lagi. Rasanya jantung Neza berdebar kencang saat melihat Akbar. Neza kangen banget dengan Akbar.
@@ -227,23 +227,23 @@ Neza tampak kecewe, karena Akbar tadi tidak memberikan jawabannya. Neza pun bert
 [malam hari...]
 Neza tampak gelisah. Dari tadi dia bolak-balik dari tempat tidurnya ke meja belajar. Tampaknya hatinya tak tenang. Neza jadi penasaran dengan jawaban Akbar. Neza berfikir sekaranglah moment yang tepat untuk menagih jawabannya. Kerena sebentar lagi Akbar akan melakukan perpisahan. Dan itu berarti Neza sulit untuk mendapatkan jawaban dari Akbar.
 Neza pun memberanikan diri untuk mengirimkan pesan ke Akbar. Tangan Neza tampak gugup saat mengetik pesan diponselnya.
-To : Kak Akbar
+To: Kak Akbar
 Kk akbr.. kmren kkak ngomngin ttg jwbn tu loh.. btw jwbn’y apa kak??
 Akbar sedang duduk di ruang keluarganya bersama Halin dan orang tuanya. Tiba-tiba terdengar ponsel Akbar berbunyi. Ketika Akbar membuka ponselnya ternyata ada pesan dari Neza.
 “Hah!! Sms dari Neza.. akhirnya dia nanya jawaban itu ke aku.. hm,... aku pengen ngetes dulu deh... hehe..” ucap Akbar dalam hati.
 Akbar pun mengetik balasan untuk Neza.
 Neza tampak gelisah menunggu jawaban dari Akbar. Tak sampai satu menit Neza pun mendapat balasan dari Akbar. Tangan Neza tampak gemetar saat akan membuka sms itu. Akhirnya sms itu pun terbuka, dan.....
-From : kak Akbar
+From: kak Akbar
 Mksh...tas smuany...tp kak g bsa.. ngblz prsaan nza..cz kak dh pny pcr n mank kak gda prsan ma nza... mav bgt...
 Neza langsung tersungkur jatuh. Kakinya terasa lemes. Neza bingung dia harus membalas sms Akbar seperti apa.
 Sementara Akbar tengah mengetik sms lagi buat Neza. Akbar menunggu hampir lima menit. Namun balasan dari Neza tak kunjung ada. Akbar sadar, tampaknya Neza sedih mendapat sms tadi. Maka Akbar pun segera mengirim sms yang barusan ia ketik.
 Lima menit berlalu, Neza masih terduduk di lantai kamarnya. Namun ternyata ada sms masuk lagi, sms itu dari Akbar. Kali ini Neza tak sanggup membuka sms itu. Tapi hati Neza berkata Neza harus membuka sms itu. Dan ternyata....
-From : kak Akbar
+From: kak Akbar
 He...ngtez doank..mav...kak suka koq ma nza...kak syg koq ma nza...tp cm sbtas sbgai ade klas... mav yah... n jgn kcwa sm kptusan kkak... qta bs lbh enak koq tnpa pcrn...
 “Hah!!! Kak Akbaaaarrr... ih, ternyata tadi boong... huh, gak tahu apa aku sampe lemes gini..” gerutu Neza.
 “Ngomong-ngomong aku kan gak minta kak Akbar buat jadi pacar aku.. aku Cuma minta jawaban dia suka gak ma aku.. wah, Alhamdulillah dia ternyata suka ma aku, walaupun hanya sebagai adik kelas.. tapi dia juga sayang ma aku..” Neza tampak girang.
 Neza sangat senang dengan sms kedua Akbar. Neza pun segera membalas sms dari Akbar tersebut.
-To : kak Akbar
+To: kak Akbar
 Ih,.. kak akbr... ngejailin Nza ja deh.. ya sih.. mnrt nza jga bgsan qta ky gtu dlu..
 Akhirnya Neza pun legah mendapat jawaban dari Akbar yang tak mengecewakan itu.
 Seminggu kemudian diadakan acara pelepasan siswa kelas tiga yang bertempat di aula sekolah. Neza berusaha untuk bisa masuk ke acara itu. Untung saja Neza mengikuti ekskul jurnal, sehingga dia bisa masuk mengabadikan moment perpisahan Akbar dengan leluasa.

@@ -2,7 +2,7 @@
 title: Sunan Drajat
 category: Wali Sanga
 summary: Sunan Drajat Atau Sayyid Raden Qosim adalah salah satu sunan dari sembilan sunan Wali Songo. Nama kecilnya adalah Raden Hasyim, kemudian mendapat gelar Raden Syarifudin. Sunan Drajat diperkirakan lahir pada tahun 1470 Masehi.
-tags: wali sanga, kelahiran 1470, tokoh penyebar islam di indonesia, sunan, drajat
+tags: kelahiran 1470, tokoh penyebar islam di indonesia, sunan, drajat
 ---
 
 Sunan Drajat Atau Sayyid Raden Qosim adalah salah satu sunan dari sembilan sunan Wali Songo. Nama kecilnya adalah Raden Hasyim, kemudian mendapat gelar Raden Syarifudin. Sunan Drajat diperkirakan lahir pada tahun 1470 Masehi. Dia adalah putra dari Sunan Ampel yang terkenal karena kecerdasannya, dan ia merupakan saudara dari Sunan Bonang.
@@ -25,8 +25,8 @@ Filosofi Sunan Drajat dalam pengentasan kemiskinan kini terabadikan dalam sap ta
 ## Penghargaan
 Dalam sejarahnya Sunan Drajat juga dikenal sebagai seorang Wali pencipta tembang Mocopat yakni Pangkur. Sisa-sisa gamelannya Sunan Drajat—yang bernama Singo Mengkok kini tersimpan di Museum Daerah.
 Untuk menghormati jasa-jasa Sunan Drajat sebagai seorang Wali penyebar agama Islam di wilayah Lamongan dan untuk melestarikan budaya serta benda-benda bersejarah peninggalannya Sunan Drajat, keluarga dan para sahabatnya yang berjasa pada penyiaran agama Islam, Pemerintah Kabupaten Lamongan mendirikan Museum Daerah Sunan Drajat disebelah timur Makam. Museum ini telah diresmikan oleh Gubernur Jawa Timur tanggal 1 Maret 1992.
-Upaya Bupati Lamongan R. Mohamad Faried, S.H. untuk menyelamatkan dan melestarikan warisan sejarah bangsa ini mendapat dukungan penuh Gubernur Jawa Timur dengan alokasi dana APBD I yaitu pada tahun 1992 dengan pemugaran Cungkup dan pembangunan Gapura Paduraksa senilai Rp98.000.000 dan anggaran Rp100.202.000 untuk pembangunan kembali Masjid Sunan Drajat yang diresmikan oleh Menteri Penerangan RI tanggal 27 Juni 1993. Pada tahun 1993 sampai 1994 pembenahan dan pembangunan Situs Makam Sunan Drajat dilanjutkan dengan pembangunan pagar kayu berukir, renovasi paséban , balé ranté serta Cungkup Sitinggil dengan dana APBD I Jawa Timur sebesar Rp131.000.000 yang diresmikan Gubernur Jawa Timur M. Basofi Sudirman tanggal 14 Januari 1994.
+Upaya Bupati Lamongan R. Mohamad Faried, S.H. untuk menyelamatkan dan melestarikan warisan sejarah bangsa ini mendapat dukungan penuh Gubernur Jawa Timur dengan alokasi dana APBD I yaitu pada tahun 1992 dengan pemugaran Cungkup dan pembangunan Gapura Paduraksa senilai Rp98.000.000 dan anggaran Rp100.202.000 untuk pembangunan kembali Masjid Sunan Drajat yang diresmikan oleh Menteri Penerangan RI tanggal 27 Juni 1993. Pada tahun 1993 sampai 1994 pembenahan dan pembangunan Situs Makam Sunan Drajat dilanjutkan dengan pembangunan pagar kayu berukir, renovasi paséban, balé ranté serta Cungkup Sitinggil dengan dana APBD I Jawa Timur sebesar Rp131.000.000 yang diresmikan Gubernur Jawa Timur M. Basofi Sudirman tanggal 14 Januari 1994.
 ## Bacaan lanjutan
-- Sunyoto, Agus (2014). Atlas Wali Songo: Buku Pertama yang Mengungkap Wali Songo Sebagai Fakta Sejarah . Edisi VI. Depok: Pustaka IIMaN.
+- Sunyoto, Agus (2014). Atlas Wali Songo: Buku Pertama yang Mengungkap Wali Songo Sebagai Fakta Sejarah. Edisi VI. Depok: Pustaka IIMaN.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sunan_Drajat

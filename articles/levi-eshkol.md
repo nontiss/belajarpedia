@@ -2,7 +2,7 @@
 title: Levi Eshkol
 category: Kelahiran 1895
 summary: (לֵוִי אֶשְׁכּוֹל, lahir Levi Školnik (לֵוִי שׁקוֹלנִיק) pada tanggal 25 Oktober 1895, meninggal 26 Februari 1969) menjabat Perdana Menteri Israel ketiga dari tahun 1963 sampai kematiannya dari serangan jantung pada tahun 1969.
-tags: kelahiran 1895, kematian 1969, yahudi-israel, eshkol
+tags: kematian 1969, yahudi-israel, eshkol
 ---
 
 (לֵוִי אֶשְׁכּוֹל, lahir Levi Školnik (לֵוִי שׁקוֹלנִיק) pada tanggal 25 Oktober 1895, meninggal 26 Februari 1969) menjabat Perdana Menteri Israel ketiga dari tahun 1963 sampai kematiannya dari serangan jantung pada tahun 1969. Dia adalah Perdana Menteri Israel pertama yang meninggal di kala sedang menjabat.

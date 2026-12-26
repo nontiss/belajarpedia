@@ -2,7 +2,7 @@
 title: Chung Ju-yung
 category: Tokoh Korea Selatan
 summary: Chung Ju-Yung (25 November 1915 — 21 Maret 2001) selalu diasosikan dengan grup Hyundai. Sebagai pelopor dalam globalisasi Korea, ia memainkan peranan penting dalam sejarah Korea modern.
-tags: tokoh korea selatan, chung
+tags: chung
 ---
 
 Chung Ju-Yung (25 November 1915 — 21 Maret 2001) selalu diasosikan dengan grup Hyundai. Sebagai pelopor dalam globalisasi Korea, ia memainkan peranan penting dalam sejarah Korea modern.
@@ -17,7 +17,7 @@ Pada tahun 1937, Jepang melancarkan agresi militer ke Cina. Sehingga untuk keper
 ## Tahun 1940-an
 Pada tanggal 1 Februari 1940 ia membuka bengkel mobil dengan nama " A do Service ". Ia membeli tanah seharga 5.000 won baik dari tabungannya dan pinjaman dari konsumennya. Namun baru lima hari dibuka, bengkelnya sudah terbakar. Tak kenal menyerah, Chung meminjam 3.000 won dari konsumennya kembali dan menjalankan A do Service-nya di tempat baru dengan 50 pekerja. Namun ia sering mendapat masalah dengan polisi Jepang. Untuk menghindari masalah, ia menarik hati para polisi itu dan usahanya kembali berjalan lancar.
 Bengkelnya juga menerapkan strategi baru yang berfokus pada efisiensi kerja dan ketepatan waktu. Dengan pendekatan ini, mereka mampu menyelesaikan berbagai pekerjaan secara lebih cepat dan terorganisir dibandingkan para pesaingnya. Efektivitas strategi tersebut tidak hanya meningkatkan performa bengkel, tetapi juga menarik perhatian kalangan internal Hyundai. Strategi itu kemudian diadaptasi menjadi semacam kode rahasia perusahaan, yang kelak menjadi dasar penting dalam merumuskan budaya kerja dan sistem produksi Hyundai Motor Company di masa mendatang.
-Pada akhir 1941, Jepang memulai perang Pasifik (Perang Asia Timur Raya atau Dai toa senso ) dalam Perang Dunia II. Di sini Jepang mengerahkan dan memobilisasi segala sumber daya Korea. Banyak perusahaan Korea mengalami gulung tikar termasuk perusahaan Chung Ju-Yung yang terpaksa harus merger dengan perusahaan-perusahaan Jepang. Ini merupakan cobaan berat untuk Chung.
+Pada akhir 1941, Jepang memulai perang Pasifik (Perang Asia Timur Raya atau Dai toa senso) dalam Perang Dunia II. Di sini Jepang mengerahkan dan memobilisasi segala sumber daya Korea. Banyak perusahaan Korea mengalami gulung tikar termasuk perusahaan Chung Ju-Yung yang terpaksa harus merger dengan perusahaan-perusahaan Jepang. Ini merupakan cobaan berat untuk Chung.
 ## Tahun 1950-an
 Pada 15 September 1950, prajurit Amerika Serikat (AS) mendarat di Inchon dan mengarah ke utara dan terlibat dalam Perang Korea. Prajurit AS banyak membutuhkan pengerjaan-pengerjaan dalam bidang konstruksi. Chung Ju-Yung melibatkan diri di dalamnya dan dibantu oleh seorang letnan AS bernama McAllister. Namun suatu hari Ju-Yung mengerjakan proyek di Jembatan Golyong (Golyong Bridge) di atas sungai Nakdong yang dimulai pada bulan Oktober 1953 dan selesai pada Mei 1955 dengan anggaran 50 juta Won tetapi dia mengalami kerugian 70 juta Won. Defisit sangat tinggi ini hampir membuat Hyundai bangkrut. Di sini ia tidak menyerah, dia mengatakan "Ini bukan kekalahan tetapi percobaan baru". Di sinilah saatnya untuk menetapkan reputasi perusahaan yang lebih baik sebagai salah satu strateginya. Hyundai memenangkannya sekalipun diperlukan 20 tahun untuk membayar utang-utangnya.
 ## Tahun 1960-an

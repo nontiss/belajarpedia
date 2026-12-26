@@ -1,11 +1,11 @@
 ---
 title: Adnan Kapau Gani
 category: Dokter Indonesia
-summary: Adnan Kapau Gani atau yang lebih dikenal A.K. Gani ( ) adalah seorang dokter, politikus, aktor, dan tokoh militer Indonesia. Ia pernah menjabat sebagai Wakil Perdana Menteri pada Kabinet Amir Sjarifuddin I dan Kabinet Amir Sjarifuddin II.
-tags: dokter indonesia, tokoh militer indonesia, tokoh militer minangkabau, adnan, kapau
+summary: Adnan Kapau Gani atau yang lebih dikenal A.K. Gani adalah seorang dokter, politikus, aktor, dan tokoh militer Indonesia. Ia pernah menjabat sebagai Wakil Perdana Menteri pada Kabinet Amir Sjarifuddin I dan Kabinet Amir Sjarifuddin II.
+tags: tokoh militer indonesia, tokoh militer minangkabau, adnan, kapau
 ---
 
-Adnan Kapau Gani atau yang lebih dikenal A.K. Gani ( ) adalah seorang dokter, politikus, aktor, dan tokoh militer Indonesia. Ia pernah menjabat sebagai Wakil Perdana Menteri pada Kabinet Amir Sjarifuddin I dan Kabinet Amir Sjarifuddin II.
+Adnan Kapau Gani atau yang lebih dikenal A.K. Gani adalah seorang dokter, politikus, aktor, dan tokoh militer Indonesia. Ia pernah menjabat sebagai Wakil Perdana Menteri pada Kabinet Amir Sjarifuddin I dan Kabinet Amir Sjarifuddin II.
 ## Latar belakang
 A.K. Gani lahir di Palembayan, Sumatera Barat, pada tanggal 16 September 1905. Ia terlahir sebagai putra ranah minang. Ayahnya bernama Abdul Gani Sutan Mangkuto merupakan seorang guru yang mengabdi pada Sekolah Rakyat dan ibunya bernama Rabayah yang meninggal tahun 1915 di Sugihwaras. Setelah ibunya meninggal, ayahnya menikah lagi dengan Aminatul Habibi yang berasal dari Sungai Taleh, Palembayan. Ibu sambung inilah yang mengasuh AK. Gani dan keempat saudara kandungnya, yaitu Rohana (kakak wanita) dan adik-adiknya (Anwar, Masri dan Siti Mahyar). Kemudian dari ibu sambungnya, AK. Gani mempunyai delapan saudara. Ia menyelesaikan pendidikan awalnya di Bukittinggi pada tahun 1923. Kemudian ia pergi ke Batavia untuk menempuh pendidikan menengah dan mengambil sekolah kedokteran. Adnan meneruskan ke sekolah tinggi kedokteran STOVIA di Jakarta. Sayangnya, sekolah ini pada tahun 1927 ditutup, sehingga Adnan harus melanjutkan sekolah ke AMS (Algemeene Middelbare School/setingkat SMA zaman Belanda) hingga lulus pada tahun 1928. Setahun kemudian, Adnan masuk Sekolah Tinggi Kedokteran GHS (Geneeskundige Hoge School) Jakarta, dan baru lulus pada tahun 1940.
 ## Kehidupan

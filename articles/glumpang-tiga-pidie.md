@@ -1,11 +1,11 @@
 ---
 title: Glumpang Tiga, Pidie
 category: Kecamatan di Kabupaten Pidie
-summary: Glumpang Tiga , juga dieja Geulumpang Tiga , adalah sebuah kecamatan di Kabupaten Pidie, Aceh, Indonesia.
-tags: kecamatan di kabupaten pidie, glumpang tiga  pidie, glumpang, pidie
+summary: Glumpang Tiga, juga dieja Geulumpang Tiga, adalah sebuah kecamatan di Kabupaten Pidie, Aceh, Indonesia.
+tags: glumpang tiga pidie, glumpang, pidie
 ---
 
-Glumpang Tiga , juga dieja Geulumpang Tiga , adalah sebuah kecamatan di Kabupaten Pidie, Aceh, Indonesia. Kecamatan ini terdiri atas 34 gampong yang tergabung dalam empat mukim, dengan pusat pemerintahan kecamatan berada di Glumpang Minyeuk.
+Glumpang Tiga, juga dieja Geulumpang Tiga, adalah sebuah kecamatan di Kabupaten Pidie, Aceh, Indonesia. Kecamatan ini terdiri atas 34 gampong yang tergabung dalam empat mukim, dengan pusat pemerintahan kecamatan berada di Glumpang Minyeuk.
 Dalam pembagian wilayah administrasi Indonesia, Glumpang Tiga memiliki kode wilayah 11.07.06. Kode pos untuk gampong-gampong di kecamatan ini adalah 24183.
 Pada pertengahan 2025, jumlah penduduk Glumpang Tiga diperkirakan sebanyak 20.356 jiwa. Dengan luas wilayah sekitar 54,84 km2, kepadatan penduduknya mencapai sekitar 371 jiwa per km2.
 - Simpang
@@ -20,7 +20,7 @@ Pada pertengahan 2025, jumlah penduduk Glumpang Tiga diperkirakan sebanyak 20.35
 ## Mukim Teupin Raya
 Mukim Teupin Raya terdiri atas sebelas gampong:
 ## Demografi
-Menurut Sensus Penduduk 2010, Glumpang Tiga memiliki 16.888 penduduk . Jumlah tersebut meningkat menjadi 19.348 jiwa pada Sensus Penduduk 2020.
+Menurut Sensus Penduduk 2010, Glumpang Tiga memiliki 16.888 penduduk. Jumlah tersebut meningkat menjadi 19.348 jiwa pada Sensus Penduduk 2020.
 Aktivitas perdagangan dan jasa terutama berkembang di sepanjang jalur nasional Banda Aceh–Medan dan kawasan Glumpang Minyeuk serta Teupin Raya.
 ## Pendidikan
 Fasilitas pendidikan di Glumpang Tiga terdiri atas sekolah dasar, sekolah menengah pertama, sekolah menengah atas atau madrasah, serta sejumlah dayah.

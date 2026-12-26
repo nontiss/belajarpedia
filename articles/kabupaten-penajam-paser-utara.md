@@ -1,18 +1,18 @@
 ---
 title: Kabupaten Penajam Paser Utara
 category: Kabupaten Penajam Paser Utara
-summary: Kabupaten Penajam Paser Utara (disingkat: PPU ) adalah sebuah kabupaten yang terletak di Provinsi Kalimantan Timur, Indonesia. Ibu kotanya terletak di Penajam.
-tags: kabupaten penajam paser utara, kabupaten di kalimantan timur, kabupaten di indonesia, kabupaten, penajam
+summary: Kabupaten Penajam Paser Utara (disingkat: PPU) adalah sebuah kabupaten yang terletak di Provinsi Kalimantan Timur, Indonesia. Ibu kotanya terletak di Penajam.
+tags: kabupaten di kalimantan timur, kabupaten di indonesia, kabupaten, penajam
 ---
 
-Kabupaten Penajam Paser Utara (disingkat: PPU ) adalah sebuah kabupaten yang terletak di Provinsi Kalimantan Timur, Indonesia. Ibu kotanya terletak di Penajam. Jumlah penduduk kabupaten ini pada akhir tahun 2024 berjumlah 202.067 jiwa, dengan kepadatan 61 jiwa/km 2 .
+Kabupaten Penajam Paser Utara (disingkat: PPU) adalah sebuah kabupaten yang terletak di Provinsi Kalimantan Timur, Indonesia. Ibu kotanya terletak di Penajam. Jumlah penduduk kabupaten ini pada akhir tahun 2024 berjumlah 202.067 jiwa, dengan kepadatan 61 jiwa/km 2.
 Kabupaten ini berbatasan dengan Kabupaten Kutai Kartanegara di sebelah Utara, sebelah timur berbatasan dengan Selat Makassar dan sebelah selatan berbatasan dengan Kabupaten Paser serta sebelah barat berbatasan dengan Kabupaten Kutai Barat.
 Penajam Paser Utara merupakan kabupaten hasil pemekaran dari Kabupaten Pasir (kini Paser) pada tahun 2002. Sebagian dari daerah kabupaten ini dan Kabupaten Kutai Kartanegara telah ditetapkan sebagai lokasi Ibu Kota Nusantara, yakni ibu kota baru negara Indonesia yang direncanakan menggantikan Jakarta. Rencananya lokasi pusat pemerintahan negara akan berdiri di Kecamatan Sepaku yang secara geografis berdekatan dengan Kota Balikpapan.
 ## Sejarah
 ## Bagian dari Kabupaten Paser
 Daerah Penajam Paser Utara secara formal awalnya masuk dalam wilayah Kabupaten Paser, tetapi atas inisiatif dan prakarsa sejumlah masyarakat yang akhirnya mengkristal menjadi sebuah tim yang bernama Tim Sukses Wilayah Utara Menuju Kabupaten yang menginginkan agar masyarakat di empat wilayah kecamatan yang ada di wilayah ini dapat hidup lebih aman, makmur dan sejahtera lahir batin, akhirnya tim ini mendesak pada Pemerintah pusat dan DPR-RI untuk menetapkan daerah ini menjadi sebuah kabupaten baru di Kalimantan Timur dan terpisah dari kabupaten induk.
 ## Kabupaten termuda kedua di Kalimantan Timur
-Akhirnya setelah melalui perjuangan panjang yang dilakukan oleh masyarakat yang bercita–cita untuk dapat hidup lebih sejahtera dapat tercapai. Ini ditandai dengan terbentuknya Pemerintah Kabupaten Penajam Paser Utara secara yuridis formal berdasarkan UU No. 7 tahun 2002 yang berisi tentang Pembentukan Kabupaten Penajam Paser Utara . Dengan dikeluarkannya Undang-undang nomor 7 tahun 2002 ini, maka empat kecamatan, yakni Kecamatan Penajam, Waru, Babulu dan Sepaku telah resmi menjadi satu dalam wilayah kabupaten, yakni Kabupaten Penajam Paser Utara yang merupakan Kabupaten ke-13 di Provinsi Kalimantan Timur.
+Akhirnya setelah melalui perjuangan panjang yang dilakukan oleh masyarakat yang bercita–cita untuk dapat hidup lebih sejahtera dapat tercapai. Ini ditandai dengan terbentuknya Pemerintah Kabupaten Penajam Paser Utara secara yuridis formal berdasarkan UU No. 7 tahun 2002 yang berisi tentang Pembentukan Kabupaten Penajam Paser Utara. Dengan dikeluarkannya Undang-undang nomor 7 tahun 2002 ini, maka empat kecamatan, yakni Kecamatan Penajam, Waru, Babulu dan Sepaku telah resmi menjadi satu dalam wilayah kabupaten, yakni Kabupaten Penajam Paser Utara yang merupakan Kabupaten ke-13 di Provinsi Kalimantan Timur.
 ## Motto daerah
 , yang artinya Daerah Kita atau Kampung Halaman Kita adalah kata semboyan pada lambang daerah Kabupaten Penajam Paser Utara. Semboyan ini mengadopsi dari bahasa Suku Paser yang bermakna bahwa Kabupaten Penajam Paser Utara terdiri dari berbagai suku, ras, agama dan budaya tetapi tetap merupakan satu kesatuan ikatan kekeluargaan.
 Pemerintah Kabupaten Penajam Paser Utara dibentuk melalui UU No. 7 Tahun 2002 tanggal 10 April 2002 tentang Pembentukan Kabupaten Penajam Paser Utara di Kalimantan Timur.
@@ -48,7 +48,7 @@ Pantai Tanjung Jumlai memiliki lebar pantai kurang lebih 100-150 meter dengan be
 - Pantai Sipakario (Nipah-Nipah)
 Pantai Sipakario yang oleh masyarakat Kabupaten Penajam Paser Utara biasa disebut dengan "Pantai Nipah-Nipah" mempunyai letak yang strategis karena berada tepat diteluk Balikpapan dan berjarak 8 km dari pusat pemerintahan Kabupaten Penajam Paser Utara. Matahari terbit juga dapat dinikmati dari Pantai Sipakario.
 - Pulau Gusung
-Objek Wisata Pulau Gusung berada di kawasan Pantai Tanjung Jumlai memiliki 4 gugusan Pasir Gusung atau timbunan pasir laut yang dikelilingi areal terumbu karang ( coral reef ) yang terdiri dari 56 jenis karang dan 47 jenis ikan, baik ikan yang dapat dikonsumsi maupun ikan hias. Selain itu, diperairan Pulau Gusung juga terdapat salah satu jenis ikan langka yang dilindungi yaitu Ikan Napoleon. Menariknya, sekitar 80% terumbu karang yang ditemukan di kawasan Pulau Pusung adalah terumbu karang hidup yang langka dan kini sulit ditemukan.
+Objek Wisata Pulau Gusung berada di kawasan Pantai Tanjung Jumlai memiliki 4 gugusan Pasir Gusung atau timbunan pasir laut yang dikelilingi areal terumbu karang (coral reef) yang terdiri dari 56 jenis karang dan 47 jenis ikan, baik ikan yang dapat dikonsumsi maupun ikan hias. Selain itu, diperairan Pulau Gusung juga terdapat salah satu jenis ikan langka yang dilindungi yaitu Ikan Napoleon. Menariknya, sekitar 80% terumbu karang yang ditemukan di kawasan Pulau Pusung adalah terumbu karang hidup yang langka dan kini sulit ditemukan.
 - Air Terjun Tembinus IKN
 - Penangkaran rusa, Waru
 - Taman bunga Rozeline
@@ -58,7 +58,7 @@ Penduduk asli dari Kabupaten Penajam Paser Utara adalah Suku Dayak Paser. Namun 
 - Pesta Adat Nondoi
 Nondoi merupakan pesta adat suku Dayak Paser. Pesta Adat Nondoi dilaksanakan 2 tahun sekali. Dalam Pesta Adat Nondoi dilaksanakan upacara pesta panen, syukuran, pagelaran tari dan lain-lain.
 - Pesta Pantai Sipakario
-Pesta Pantai Sipakario diadakan dalam rangka memperingati HUT Kabupaten Penajam Paser Utara. Pesta Pantai Sipakario diadakan setiap tahun. Adapun materi acara adalah Festival Layang-layang dan Lomba Perahu Hias, Parade Band , pagelaran tari dan lain-lain.
+Pesta Pantai Sipakario diadakan dalam rangka memperingati HUT Kabupaten Penajam Paser Utara. Pesta Pantai Sipakario diadakan setiap tahun. Adapun materi acara adalah Festival Layang-layang dan Lomba Perahu Hias, Parade Band, pagelaran tari dan lain-lain.
 - Pesta Pantai Lango
 Pesta Adat Pantai Lango diadakan dalam rangka memperingati bulan Safar. Rangkaian upacara yang diadakan adalah pelarungan sesaji ke laut dengan tujuan agar penduduk yang bermata pencaharian sebagai nelayan diberi kelimpahan hasil laut.
 ## Seni Tari

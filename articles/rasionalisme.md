@@ -2,7 +2,7 @@
 title: Rasionalisme
 category: Filsafat
 summary: Rasionalisme atau gerakan rasionalis adalah aliran filsafat yang menyatakan bahwa kebenaran dapat diperoleh hanya melalui hasil pembuktian, logika dan analisis terhadap fakta.
-tags: filsafat, rasionalisme
+tags: rasionalisme
 ---
 
 Rasionalisme atau gerakan rasionalis adalah aliran filsafat yang menyatakan bahwa kebenaran dapat diperoleh hanya melalui hasil pembuktian, logika dan analisis terhadap fakta. Segala sumber pengetahuan dalam rasionalisme berasal dari akal pikiran atau harus bersifat rasional realistis. Tanpa adanya rasio, manusia tidak akan dapat memperoleh pengetahuan. Dengan demikian, fungsi pancaindra manusia di dalam aliran filsafat rasionalisme adalah mendukung akal dalam memperoleh pengetahuan. Rasionalisme berkembang di dunia Barat, dunia Islam, dan ateisme. Aliran yang berkembang pada rasionalisme meliputi rasionalisme radikal, rasionalisme kritis dan rasionalisme moderat. Pemikir utama yang mengembangkan rasionalisme antara lain René Descartes (1596–1650), Baruch de Spinoza (1632−1677), dan Gottfried Leibniz (1646−1716). Sementara itu, ada pula pemikir yang mengembangankan rasionalisme dengan menggabungkannya dengan aliran filsafat lain. Salah satunya ialah Georg Wilhelm Friedrich Hegel (1770–1831) yang menggabungkan rasionalisme dengan romantisisme.

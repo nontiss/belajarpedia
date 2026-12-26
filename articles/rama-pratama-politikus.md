@@ -1,11 +1,11 @@
 ---
 title: Rama Pratama (politikus)
 category: Tokoh PSI
-summary: Rama Pratama ( ) adalah salah seorang aktivis dan politikus Indonesia. Ia merupakan pimpinan aktivis mahasiswa pada masa reformasi (1998) yang kemudian terjun ke dunia politik dan menjadi Anggota DPR-RI dari 2004 hingga 2009 mewakili daerah
-tags: tokoh psi, alumni universitas indonesia, aktivis indonesia, pratama, politikus
+summary: Rama Pratama adalah salah seorang aktivis dan politikus Indonesia. Ia merupakan pimpinan aktivis mahasiswa pada masa reformasi (1998) yang kemudian terjun ke dunia politik dan menjadi Anggota DPR-RI dari 2004 hingga 2009 mewakili daerah
+tags: alumni universitas indonesia, aktivis indonesia, pratama, politikus
 ---
 
-Rama Pratama ( ) adalah salah seorang aktivis dan politikus Indonesia. Ia merupakan pimpinan aktivis mahasiswa pada masa reformasi (1998) yang kemudian terjun ke dunia politik dan menjadi Anggota DPR-RI dari 2004 hingga 2009 mewakili daerah pemilihan DKI Jakarta I.
+Rama Pratama adalah salah seorang aktivis dan politikus Indonesia. Ia merupakan pimpinan aktivis mahasiswa pada masa reformasi (1998) yang kemudian terjun ke dunia politik dan menjadi Anggota DPR-RI dari 2004 hingga 2009 mewakili daerah pemilihan DKI Jakarta I.
 ## Riwayat Hidup
 Ia pernah bersekolah di SD 05 Pagi Tanjung Barat, SMP Negeri 98 dan SMA Negeri 28. Ia memulai kiprahnya ketika ia menjadi Ketua Senat Mahasiswa Universitas Indonesia (SM UI) periode 1997—1998. Bersama rekan-rekannya dari SM UI dan perguruan tinggi lain rama bergabung dengan Forum Komunikasi Senat Mahasiswa se-Jakarta (FKSMJ) dan menuntut reformasi dengan tuntutan meminta mundur Presiden RI saat itu, Soeharto. Tidak heran kemudian Rama menjadi salah satu aktivis gerakan mahasiswa yang di belakangnya terkait dengan partai politik zaman orde lama (Partai Sosialis Indonesia) yang mencuat pada tahun 1998. pemikiran-pemikiran dan ide-ide rama tentang terbentuknya sebuah masyarakat sosialis cukup cemerlang sehingga dirinya dilirik oleh PKS.
 ## Bekerja dan masuk partai

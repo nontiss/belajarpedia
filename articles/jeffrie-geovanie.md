@@ -1,11 +1,11 @@
 ---
 title: Jeffrie Geovanie
 category: Alumni Universitas Nasional
-summary: Jeffrie Geovanie ( ), merupakan pengusaha dan politikus Indonesia yang menjabat Ketua Dewan Pembina Partai Solidaritas Indonesia.
-tags: alumni universitas nasional, alumni universitas prof. dr. moestopo (beragama), saudagar minangkabau, jeffrie, geovanie
+summary: Jeffrie Geovanie, merupakan pengusaha dan politikus Indonesia yang menjabat Ketua Dewan Pembina Partai Solidaritas Indonesia.
+tags: alumni universitas prof. dr. moestopo, saudagar minangkabau, jeffrie, geovanie
 ---
 
-Jeffrie Geovanie ( ), merupakan pengusaha dan politikus Indonesia yang menjabat Ketua Dewan Pembina Partai Solidaritas Indonesia. Ia pernah duduk sebagai Anggota Dewan Perwakilan Daerah dari daerah pemilihan Sumatera Barat hasil Pemilu Legislatif 2014. Ia juga pernah menjabat Anggota Dewan Perwakilan Rakyat melalui Partai Golongan Karya dari daerah pemilihan Sumatera Barat I hasil Pemilu Legislatif 2009.
+Jeffrie Geovanie, merupakan pengusaha dan politikus Indonesia yang menjabat Ketua Dewan Pembina Partai Solidaritas Indonesia. Ia pernah duduk sebagai Anggota Dewan Perwakilan Daerah dari daerah pemilihan Sumatera Barat hasil Pemilu Legislatif 2014. Ia juga pernah menjabat Anggota Dewan Perwakilan Rakyat melalui Partai Golongan Karya dari daerah pemilihan Sumatera Barat I hasil Pemilu Legislatif 2009.
 ## Riwayat Hidup
 ## Latar belakang
 Jeffrie dilahirkan di Jakarta dari kedua orang tua yang sama-sama berasal dari Kabupaten Lima Puluh Kota, Sumatera Barat.

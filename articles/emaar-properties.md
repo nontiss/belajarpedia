@@ -2,7 +2,7 @@
 title: Emaar Properties
 category: Perusahaan Uni Emirat Arab
 summary: Emaar Properties merupakan perusahaan pengembang properti yang berbasis di Dubai, Uni Emirat Arab dan merupakan salah satu perusahaan real estate terbesar di dunia.
-tags: perusahaan uni emirat arab, perusahaan lahan yasan, emaar, properties
+tags: perusahaan lahan yasan, emaar, properties
 ---
 
 Emaar Properties merupakan perusahaan pengembang properti yang berbasis di Dubai, Uni Emirat Arab dan merupakan salah satu perusahaan real estate terbesar di dunia. Perusahaan ini terdaftar pada Dubai Financial Market dan merupakan bagian dari Dow Jones Arabia Titans Index. Sampai dengan Juni 2021, perusahaan ini memiliki valuasi senilai US$ 15,5 miliar.
@@ -20,7 +20,7 @@ Tahun lalu, pembangun properti mengumumkan rencana untuk memperluas sektor toko 
 Saat melanjutkan untuk memperluas inti bisnis dari pembangunan real estate, Emaar telah membuat variasi kepada bisnis terdekat. Emaar memiliki dan mengurus EMRILL, sebuah usaha bersama dengan Carillion berbasis di Britania Raya yang mana menyediakan properti dan layanan fasilitas manajemen. Emaar juga memegang 30% sahamnya di Dubai bank, memfokus kepada toko eceran dan bank perdagangan dan merupakan pemegang saham terbesar di Amlak Finance, perusahaan keuangan Islam di UAE.
 ## Mohamed Ali Alabbar
 Mohamed Ali Alabbar, seorang Direktur Jendral Dubai Department of Economic Development dan Ketua Emaar Properties, sebagai anggota Dubai Executive Council, badan pemerintah tertinggi dengan mandat untuk menggabungkan semua inisiatif pertumbuhan di Dubai.
-Mr Alabbar adalah seorang penemu anggota Arab Business Council, diresmikan oleh World Economic Forum. Euromoney Magazine memasukannya sebagai 1 dari 5 orang Arab terpenting di antara 50 pemimpin ekonomi global, saat Advertising Age memilihnya sebagai salah satu International Marketing Superstar of the Year (19960. Arabian Business Magazine, tahun 2006, memasukkan Mr Alabbar peringkat ke-6 di antara 50 orang Arab terpenting.
+Mr Alabbar adalah seorang penemu anggota Arab Business Council, diresmikan oleh World Economic Forum. Euromoney Magazine memasukannya sebagai 1 dari 5 orang Arab terpenting di antara 50 pemimpin ekonomi global, saat Advertising Age memilihnya sebagai salah satu International Marketing Superstar of the Year 19960. Arabian Business Magazine, tahun 2006, memasukkan Mr Alabbar peringkat ke-6 di antara 50 orang Arab terpenting.
 Lulusan Finance and Business Administration dari Seattle University, Amerika Serikat (1981), Mr Alabbar memulai pekerjaannya dengan [http;//www.centralbank.ae/] UAE Central bank, sebelum meresmikan kehadirannya secara internasional dengan bertugas 5 tahun sebagai Direktur dan Jendral Manajer Dubai Government-dimiliki oleh Al Khaleej Investments di Singapura.
 Dibawah panduan Mr Alabbar, Department of Economic Development, yang mana ia atur pada tahun 1992, merintis kebijakan publik yang menguatkan perdagangan dan segmen bisnis di Dubai saat melayani kebudayaan yang jelas dan terbuka. Meninggalkan capnya dalam perumusan Dubai Quality Award dan pembuatan pertunjukkan besar terkenal di dunia, Dubai Shopping Festival dan Dubai Summer Surprises, Mr Alabbar telah melayani sebagai Wakil Ketua Dubai Aluminium Company Ltd (DUBAL) dan Dubai World Trade Centre (DWTC).
 Sebagai ketua Emaar Properties, salah satu perusahaan real estate terbesar di dunia, Mr Alabbar telah mengubah lingkungan real estate di Dubai.

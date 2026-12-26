@@ -2,7 +2,7 @@
 title: Baltic languages
 category: Balto-Slavic languages
 summary: The Baltic languages are a branch of the Indo-European language family spoken natively or as a second language by a population of about 6.5–7.0 million people mainly in areas extending east and southeast of the Baltic Sea in Europe.
-tags: balto-slavic languages, baltic languages, baltic, languages
+tags: baltic languages, baltic, languages
 ---
 
 The Baltic languages are a branch of the Indo-European language family spoken natively or as a second language by a population of about 6.5–7.0 million people mainly in areas extending east and southeast of the Baltic Sea in Europe. Together with the Slavic languages, they form the Balto-Slavic branch of the Indo-European family.

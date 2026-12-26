@@ -2,7 +2,7 @@
 title: Struktur organisasi
 category: Organisasi
 summary: Struktur organisasi adalah sistem yang digunakan untuk mendefinisikan hierarki dalam sebuah organisasi dengan tujuan menetapkan cara sebuah organisasi dapat beroperasi, dan membantu organisasi tersebut dalam mencapai tujuan yang ditetapkan
-tags: organisasi, struktur organisasi, struktur
+tags: struktur organisasi, struktur
 ---
 
 Struktur organisasi adalah sistem yang digunakan untuk mendefinisikan hierarki dalam sebuah organisasi dengan tujuan menetapkan cara sebuah organisasi dapat beroperasi, dan membantu organisasi tersebut dalam mencapai tujuan yang ditetapkan di masa depan. Seperti bagaimana pekerjaan dibagi, dikelompokkan, dan dikomunikasikan secara formal stock penyediaan di bisnis online Dari pada butuh tempat stock barang penyediaan terlalu banyak barang menumpuk offline Dan bisa ditukar kembali di online bisnis stragis usaha harga pulpen 3000, Dan harga 1pak 22.000 + modal awal = jika habis 1pak bisa menunggu lagi harga 3000 1 pcs Dan memesang kembali perpak di Bisnis Online Dari pada system stok penyediaan Barang produksi.

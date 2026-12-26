@@ -1,11 +1,11 @@
 ---
 title: Akuarium Churaumi Okinawa
 category: Akuarium di Jepang
-summary: adalah akuarium yang terletak di Taman Ocean Expo, barat laut Okinawa, Jepang. Dalam bahasa Okinawa, chura (美ら) berarti indah , dan umi (海) berarti laut .
-tags: akuarium di jepang, prefektur okinawa, akuarium, churaumi, okinawa
+summary: adalah akuarium yang terletak di Taman Ocean Expo, barat laut Okinawa, Jepang. Dalam bahasa Okinawa, chura (美ら) berarti indah, dan umi (海) berarti laut.
+tags: prefektur okinawa, akuarium, churaumi, okinawa
 ---
 
-adalah akuarium yang terletak di Taman Ocean Expo, barat laut Okinawa, Jepang. Dalam bahasa Okinawa, chura (美ら) berarti indah , dan umi (海) berarti laut . Akuarium Churaumi adalah akuarium terbesar nomor dua di dunia setelah dibukanya Akuarium Georgia di Atlanta pada tahun 2005.
+adalah akuarium yang terletak di Taman Ocean Expo, barat laut Okinawa, Jepang. Dalam bahasa Okinawa, chura (美ら) berarti indah, dan umi (海) berarti laut. Akuarium Churaumi adalah akuarium terbesar nomor dua di dunia setelah dibukanya Akuarium Georgia di Atlanta pada tahun 2005.
 Akuarium ini memamerkan kehidupan biologi laut di terumbu karang, laut dalam, dan arus Kuroshio yang mengalir melintasi Kepulauan Jepang. Dari keseluruhan 77 tangki akuarium, atau setara dengan kapasitas tiga kolam renang ukuran Olimpiade. Dari balik kaca akrilik dinding akuarium berukuran tinggi 8,2 m, lebar 22,5 m, tebal 60 cm, dan berat 135 ton, pengunjung dapat menyaksikan sejumlah 70 spesies ikan, di antaranya ikan hiu paus, hiu, dan pari manta sebagai atraksi utama. Akuarium lainnya di Laboratorium Riset Hiu berisi hiu banteng dan hiu harimau.
 Kelahiran pari manta di dalam Akuarium Laut Kuroshio pada bulan Juni 2007 merupakan peristiwa pertama di dunia. Kelahiran pari manta yang kedua terjadi pada Juni 2008, diikuti kelahiran pari manta yang ketiga pada 24 Juni 2009. Keduanya merupakan pari manta kedua dan ketiga di dunia yang dilahirkan di dalam akuarium.
 ## Sejarah

@@ -2,7 +2,7 @@
 title: Yan Zhenqing
 category: Tokoh Dinasti Tang
 summary: Yan Zhenqing (Hanzi: 颜真卿, 709-785) adalah seorang pejabat setia dan ahli kaligrafi pada pertengahan Dinasti Tang. Prestasinya dalam seni kaligrafi Tiongkok sejajar dengan para ahli kaligrafi ulung dalam sejarah.
-tags: tokoh dinasti tang, tokoh yang dihukum mati, zhenqing
+tags: tokoh yang dihukum mati, zhenqing
 ---
 
 Yan Zhenqing (Hanzi: 颜真卿, 709-785) adalah seorang pejabat setia dan ahli kaligrafi pada pertengahan Dinasti Tang. Prestasinya dalam seni kaligrafi Tiongkok sejajar dengan para ahli kaligrafi ulung dalam sejarah. Gaya tulisannya, yaitu Gaya Yan, banyak ditiru oleh para pencinta seni kaligrafi hingga kini. Yan menemui ajalnya dengan mulia saat menjalankan tugas terakhirnya sebagai utusan kekaisaran Tang untuk bernegosiasi dengan pemberontak.

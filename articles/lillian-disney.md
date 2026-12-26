@@ -1,11 +1,11 @@
 ---
 title: Lillian Disney
 category: Filantropis Amerika Serikat
-summary: Lillian Disney ( ) adalah istri dari Walt Disney. Ia menikah dengannya dari tahun 1925 hingga kematian Disney pada tahun 1966. Setelah Walt meninggal, ia menikah dengan John L. Truyens (Mei 1969 - Februari 1981).
-tags: filantropis amerika serikat, walt disney, tokoh dari los angeles  california, lillian, disney
+summary: Lillian Disney adalah istri dari Walt Disney. Ia menikah dengannya dari tahun 1925 hingga kematian Disney pada tahun 1966. Setelah Walt meninggal, ia menikah dengan John L. Truyens (Mei 1969 - Februari 1981).
+tags: walt disney, tokoh dari los angeles california, lillian, disney
 ---
 
-Lillian Disney ( ) adalah istri dari Walt Disney. Ia menikah dengannya dari tahun 1925 hingga kematian Disney pada tahun 1966. Setelah Walt meninggal, ia menikah dengan John L. Truyens (Mei 1969 - Februari 1981).
+Lillian Disney adalah istri dari Walt Disney. Ia menikah dengannya dari tahun 1925 hingga kematian Disney pada tahun 1966. Setelah Walt meninggal, ia menikah dengan John L. Truyens (Mei 1969 - Februari 1981).
 ## Tahun awal
 Lillian lahir Lillian Bounds Marie di Spalding, Idaho. Dia dibesarkan di Lapwai, Idaho, pada Reservasi Indian Nez Perce tempat ayahnya bekerja sebagai pandai besi dan polisi federal. Lillian bekerja di Disney Studio di "tinta dan cat" sebagai sekretaris ketika ia bertemu Walt. Dia memiliki rambut cokelat pendek, ramping, dan dianggap sangat stylish. Dia bangga mendalam bahwa ia (Walt Disney), akan mendorong gadis-gadis lain rumah sebelum dia, meskipun menghentikannya adalah yang paling dekat.
 ## Menikah dengan Walt Disney

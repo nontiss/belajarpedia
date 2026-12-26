@@ -2,7 +2,7 @@
 title: Pertempuran Hastings
 category: Sejarah Sussex Timur
 summary: Pertempuran Hastings adalah kemenangan Normandia yang menentukan, tetapi mahal dalam Penaklukan Inggris oleh Normandia. Pertempuran terjadi di Bukit Senlac, kira-kira di sebelah utara Hastings.
-tags: sejarah sussex timur, pertempuran, hastings
+tags: pertempuran, hastings
 ---
 
 Pertempuran Hastings adalah kemenangan Normandia yang menentukan, tetapi mahal dalam Penaklukan Inggris oleh Normandia. Pertempuran terjadi di Bukit Senlac, kira-kira di sebelah utara Hastings. Pertempuran ini terjadi pada tanggal 14 Oktober 1066, antara tentara Normandia yang dipimpin William sang Penakluk dari Prancis melawan pasukan Inggris yang dipimpin oleh Raja Harold II. Harold tewas dalam pertempuran ini. Dipercaya bahwa matanya tertusuk oleh panah.

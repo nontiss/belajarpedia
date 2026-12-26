@@ -2,7 +2,7 @@
 title: Asimtomatik
 category: Istilah kedokteran
 summary: Asimtomatik adalah suatu kondisi penyakit yang sudah positif diderita, tetapi tidak memberikan gejala klinis apapun terhadap orang tersebut.
-tags: istilah kedokteran, asimtomatik
+tags: asimtomatik
 ---
 
 Asimtomatik adalah suatu kondisi penyakit yang sudah positif diderita, tetapi tidak memberikan gejala klinis apapun terhadap orang tersebut. Kondisi asimtomatik mungkin tidak akan ditemukan sampai seseorang melakukan tes medis berupa sinar-X, pemeriksaan laboratorium klinik, dan jenis pemeriksaan lainnya. Beberapa penyakit tetap tidak diketahui gejalanya untuk waktu yang panjang, termasuk beberapa jenis kanker. Asimtomatik juga umum terjadi pada penularan TORCH oleh ibu ke janin dengan risiko tinggi terhadap kelainan bawaan atau kematian bayi baru lahir. Kondisi asimtomatik juga terjadi pada zoonosis, khususnya toksoplasmosis. Kondisi yang tampak sama dengan manusia yaitu infeksi yang bersifat asimtomatik. Kondisi asimtomatik ini umumnya diterjadi pada domba, kucing, kambing, babi, dan anjing.

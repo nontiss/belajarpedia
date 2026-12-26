@@ -1,11 +1,11 @@
 ---
 title: Ejakulasi dini
 category: Andrologi
-summary: Ejakulasi dini (bahasa Inggris: Premature ejaculation , bahasa Latin: ejaculatio praecox ) adalah kejadian pria mengalami orgasme dan mengeluarkan air mani setelah melakukan aktivitas seksual atau mengalami stimulasi penis dalam waktu singk
-tags: andrologi, gangguan alat kelamin laki-laki, penis manusia, ejakulasi
+summary: Ejakulasi dini (bahasa Inggris: Premature ejaculation, bahasa Latin: ejaculatio praecox) adalah kejadian pria mengalami orgasme dan mengeluarkan air mani setelah melakukan aktivitas seksual atau mengalami stimulasi penis dalam waktu singk
+tags: gangguan alat kelamin laki-laki, penis manusia, ejakulasi
 ---
 
-Ejakulasi dini (bahasa Inggris: Premature ejaculation , bahasa Latin: ejaculatio praecox ) adalah kejadian pria mengalami orgasme dan mengeluarkan air mani setelah melakukan aktivitas seksual atau mengalami stimulasi penis dalam waktu singkat (minimal). Hal tersebut dapat disebut juga klimaks cepat, atau klimaks dini .
+Ejakulasi dini (bahasa Inggris: Premature ejaculation, bahasa Latin: ejaculatio praecox) adalah kejadian pria mengalami orgasme dan mengeluarkan air mani setelah melakukan aktivitas seksual atau mengalami stimulasi penis dalam waktu singkat (minimal). Hal tersebut dapat disebut juga klimaks cepat, atau klimaks dini.
 Meskipun pria yang mengalami ejakulasi dini menganggap dirinya tidak memiliki tenaga setelah ejakulasi, ternyata menurut penelitian banyak dari pria yang berharap bisa bertahan lebih lama. Dibandingkan dengan pria, wanita tidak terlalu mempermasalahkan ejakulasi dini yang dialami pasangannya, tetapi dari beberapa penelitian menunjukkan kondisi tersebut yang menyebabkan ketidakharmonisan.
 ## Penyebab
 Penyebab dari ejakulasi dini tidak terlalu jelas. Banyak teori yang dikeluarkan, termasuk bahwa ejakulasi dini terjadi karena hasil dari melakukan masturbasi yang terlalu cepat ketika masa remaja untuk menghindari pengawasan orang tua, demam panggung, konflik oidipal, agresivitas pasif, dan kurang melakukan aktivitas seksual — tetapi tidak ada satupun teori yang pasti dan bisa menjelaskan gejala tersebut.

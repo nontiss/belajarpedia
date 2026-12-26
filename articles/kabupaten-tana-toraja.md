@@ -2,7 +2,7 @@
 title: Kabupaten Tana Toraja
 category: Kabupaten Tana Toraja
 summary: Kabupaten Tana Toraja adalah salah satu kabupaten yang berada di Provinsi Sulawesi Selatan, Indonesia. Ibu kota dari kabupaten ini ada di kecamatan Makale.
-tags: kabupaten tana toraja, kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, toraja
+tags: kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, toraja
 ---
 
 Kabupaten Tana Toraja adalah salah satu kabupaten yang berada di Provinsi Sulawesi Selatan, Indonesia. Ibu kota dari kabupaten ini ada di kecamatan Makale. Tana Toraja memiliki luas wilayah 2.054,30 km2 dan pada tahun 2023 memiliki penduduk sebanyak 257.901 jiwa dengan kepadatan 130 jiwa/km2. Dan pada pertengahan 2024, penduduk Tana Toraja sebanyak 258.257 jiwa.

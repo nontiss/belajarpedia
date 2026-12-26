@@ -1,11 +1,11 @@
 ---
 title: Persepolis
 category: Situs Warisan Dunia UNESCO di Iran
-summary: Parsa ( , bahasa Persia Baru: , ) , disebut oleh bangsa Yunani sebagai ( , "Kota Bangsa Persia"), adalah ibu kota seremonial dari Kekaisaran Akhemeniyah, terletak 60 km timur laut Shiraz, Iran.
-tags: situs warisan dunia unesco di iran, persepolis
+summary: Parsa (bahasa Persia Baru), disebut oleh bangsa Yunani sebagai ("Kota Bangsa Persia"), adalah ibu kota seremonial dari Kekaisaran Akhemeniyah, terletak 60 km timur laut Shiraz, Iran.
+tags: persepolis
 ---
 
-Parsa ( , bahasa Persia Baru: , ) , disebut oleh bangsa Yunani sebagai ( , "Kota Bangsa Persia"), adalah ibu kota seremonial dari Kekaisaran Akhemeniyah, terletak 60 km timur laut Shiraz, Iran. Kota ini juga disebut dengan Takht-e Jamsyid ( , "Takhta (Raja) Jamsyid") atau Chehel Minar ( , "Empat Puluh Menara").
+Parsa (bahasa Persia Baru), disebut oleh bangsa Yunani sebagai ("Kota Bangsa Persia"), adalah ibu kota seremonial dari Kekaisaran Akhemeniyah, terletak 60 km timur laut Shiraz, Iran. Kota ini juga disebut dengan Takht-e Jamsyid ("Takhta (Raja) Jamsyid") atau Chehel Minar ("Empat Puluh Menara").
 Kegunaan Parsa masih belum jelas. Tempat ini bukan salah satu kota terbesar di Persia, apalagi bila dibandingkan kota lain di sepenjuru Kekaisaran Iran, tetapi tampaknya merupakan kompleks seremonial besar yang hanya ditempati secara musiman; masih belum sepenuhnya jelas tempat tinggal pribadi kaisar sebenarnya.
 Sisa terawal Parsa berasal sekitar tahun 515 SM. Pada tahun 1979, UNESCO mendeklarasikan kota Parsa sebagai Situs Warisan Dunia.
 ## Pembangunan
@@ -13,7 +13,7 @@ Bukti arkeologi menunjukkan bahwa reruntuhan Parsa yang paling awal berasal dari
 André Godard, seorang arkeolog Prancis pada awal 1930-an menyatakan bahwa Koresy Agung memilih lokasi Parsa, tetapi Darius Agunglah yang membangun teras pelataran dan kompleks bangunan istananya.
 Darius memerintahkan pembangunan Balai Apadana dan Balai Konsul (Tripylon atau Balai Tiga Gerbang), yang menjadi bangunan Perbendaharaan Kekaisaran, serta beberapa bangunan di sekelilingnya. Pembangunan ini dirampungkan pada masa pemerintahan putranya, Xerxes Agung. Pembangunan lebih lanjut pada bangunan dan teras terus dilanjutkan hingga masa keruntuhan Kekaisaran Akhemeniyah.
 ## Penelitian Arkeologi
-Odorico da Pordenone singgah di Parsa sekitar tahun 1320 dalam perjalanannya ke Tiongkok. Pada 1474, Giosafat Barbaro mengunjungi reruntuhan Parsa dan secara keliru mengira bahwa ini adalah reruntuhan kota Yahudi. Antonio de Gouveia dari Portugal menulis tentang prasasti beraksara paku pada saat kunjungannya tahun 1602. Laporan pertamanya tentang Persia, Jornada , diterbitkan pada 1606.
+Odorico da Pordenone singgah di Parsa sekitar tahun 1320 dalam perjalanannya ke Tiongkok. Pada 1474, Giosafat Barbaro mengunjungi reruntuhan Parsa dan secara keliru mengira bahwa ini adalah reruntuhan kota Yahudi. Antonio de Gouveia dari Portugal menulis tentang prasasti beraksara paku pada saat kunjungannya tahun 1602. Laporan pertamanya tentang Persia, Jornada, diterbitkan pada 1606.
 Penggalian ilmiah pertama di Parsa dilakukan oleh Ernst Herzfeld dan Erich F. Schmidt mewakili Oriental Institute dan Universitas Chicago. Penggalian arkeologi dilakukan selama delapan musim, dimulai tahun 1930 dan mencakup situs-situs di sekitarnya.
 Sejak 1946, dokumen asli, catatan, foto, serta tembikar dari penggalian Parsa oleh Herzfeld, pada 1923, 1928, dan antara 1931 dan 1934 disimpan di Freer Gallery of Art, Institusi Smithsonian, di Washington, DC.
 Herzfeld meyakini bahwa pembangunan Parsa bertujuan untuk menciptakan atmosfer dan citra keagungan, sebagai lambang kejayaan kemaharajaan Persia, serta sebagai tempat menggelar upacara dan perayaan khusus, terutama “Nowruz”. Sebagai alasan historis, Parsa dibangun di tanah air Dinasti Akhemeniyah, meskipun pada saat itu tidak terletak tepat di tengah jantung kemaharajaan.

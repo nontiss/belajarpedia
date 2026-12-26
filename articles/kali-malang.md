@@ -2,7 +2,7 @@
 title: Kali Malang
 category: Sungai di Jawa Barat
 summary: Kalimalang atau Saluran Irigasi Tarum Barat adalah sebuah saluran irigasi buatan yang membentang dari Bendung Curug di Kabupaten Karawang, Jawa Barat, hingga ke Sungai Cipinang di Jakarta Timur.
-tags: sungai di jawa barat, das citarum, das bekasi, malang
+tags: das citarum, das bekasi, malang
 ---
 
 Kalimalang atau Saluran Irigasi Tarum Barat adalah sebuah saluran irigasi buatan yang membentang dari Bendung Curug di Kabupaten Karawang, Jawa Barat, hingga ke Sungai Cipinang di Jakarta Timur. Saluran ini dibangun oleh Pemerintah Indonesia dengan tujuan mengalirkan air bersih dari Sungai Citarum untuk memenuhi kebutuhan air masyarakat di Jakarta dan sekitarnya.
@@ -49,7 +49,7 @@ Nama " Kalimalang " berasal dari kata dalam Bahasa Jawa, yaitu malang yang berar
 "type": "Point",
 "coordinates": [ 106.997476, -6.249891 ]
 ## Jalan Kali Malang
-Di sepanjang sisi kanan dan kiri Kalimalang terdapat Jalan Kalimalang, jalan arteri utama yang membentang sepanjang kurang lebih 20 kilometer , melintasi wilayah Jakarta Timur hingga Bekasi . Jalan ini melewati sejumlah kawasan padat seperti:
+Di sepanjang sisi kanan dan kiri Kalimalang terdapat Jalan Kalimalang, jalan arteri utama yang membentang sepanjang kurang lebih 20 kilometer, melintasi wilayah Jakarta Timur hingga Bekasi. Jalan ini melewati sejumlah kawasan padat seperti:
 - Cawang
 - Pondok Bambu
 - Cipinang Melayu

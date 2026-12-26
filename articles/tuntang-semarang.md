@@ -1,11 +1,11 @@
 ---
 title: Tuntang, Semarang
 category: Ensiklopedia
-summary: Tuntang ( ) adalah sebuah kecamatan di Kabupaten Semarang, Jawa Tengah, Indonesia. Kecamatan ini berjarak sekitar 20 Km dari ibu kota Kabupaten Semarang. Ibu kotanya berada di Desa Tuntang.
+summary: Tuntang adalah sebuah kecamatan di Kabupaten Semarang, Jawa Tengah, Indonesia. Kecamatan ini berjarak sekitar 20 Km dari ibu kota Kabupaten Semarang. Ibu kotanya berada di Desa Tuntang.
 tags: tuntang, semarang
 ---
 
-Tuntang ( ) adalah sebuah kecamatan di Kabupaten Semarang, Jawa Tengah, Indonesia. Kecamatan ini berjarak sekitar 20 Km dari ibu kota Kabupaten Semarang. Ibu kotanya berada di Desa Tuntang. Wilayah barat Kecamatan Tuntang berada di tepian Danau Rawa Pening.
+Tuntang adalah sebuah kecamatan di Kabupaten Semarang, Jawa Tengah, Indonesia. Kecamatan ini berjarak sekitar 20 Km dari ibu kota Kabupaten Semarang. Ibu kotanya berada di Desa Tuntang. Wilayah barat Kecamatan Tuntang berada di tepian Danau Rawa Pening.
 ## Batas wilayah
 Batas-batas wilayahnya adalah sebagai berikut:
 ## Pembagian administratif
@@ -19,6 +19,6 @@ Harga tiket sangat terjangkau hanya Rp.15.000/orang dan memiliki banyak spot sel
 ## Agrowisata Tlogo Tuntang
 Agro Wisata Tlogo Tuntang berada di Dusun Delik, Kecamatan Tuntang, Kabupaten Semarang. Dengan luas sekitar 415 hektare, Agro Wisata Tlogo Tuntang memiliki beberapa koleksi tanaman yang menjadi unggulan, di antaranya karet, kopi, cengkih dan tanaman buah lainnya. Plantation tour yang memikat di alam yang asri dan sejuk. Tlogo terkenal dengan makanan Gecok atau masakan yang beraroma khas daging kambing dengan bumbu pedas
 ## Saloka Park
-Saloka Park adalah taman hiburan tematik yang terletak di Kabupaten Semarang, Jawa Tengah. Nama Saloka terinspirasi dari tokoh legenda rakyat Rawa Pening, yaitu Ki Hajar Salokantara yang memiliki anak bernama Baru Klinthing. Pada 22 Juni 2019, Saloka Park dibuka secara resmi oleh Menteri Pariwisata, Arief Yahya, dan Gubernur Jawa Tengah Ganjar Pranowo. Menteri Pariwisata, Arief Yahya menyatakan bahwa tempat ini masuk dalam daftar destinasi wisata Pesona Indonesia, di kawasan Jogja, Solo, dan Semarang (Joglosemar). Saloka Park terdiri dari 25 wahana yang terbagi dalam 5 zona. Selain menyediakan wahana permainan, Saloka Park juga menghadirkan hiburan pertunjukan animasi laser Baru Klinting. Pertunjukan ini merupakan yang pertama dan satu-satunya ada di Indonesia. Saloka Park juga dilengkapi dengan beberapa tempat kuliner yaitu berupa restoran, kafe, dan food truck .
+Saloka Park adalah taman hiburan tematik yang terletak di Kabupaten Semarang, Jawa Tengah. Nama Saloka terinspirasi dari tokoh legenda rakyat Rawa Pening, yaitu Ki Hajar Salokantara yang memiliki anak bernama Baru Klinthing. Pada 22 Juni 2019, Saloka Park dibuka secara resmi oleh Menteri Pariwisata, Arief Yahya, dan Gubernur Jawa Tengah Ganjar Pranowo. Menteri Pariwisata, Arief Yahya menyatakan bahwa tempat ini masuk dalam daftar destinasi wisata Pesona Indonesia, di kawasan Jogja, Solo, dan Semarang (Joglosemar). Saloka Park terdiri dari 25 wahana yang terbagi dalam 5 zona. Selain menyediakan wahana permainan, Saloka Park juga menghadirkan hiburan pertunjukan animasi laser Baru Klinting. Pertunjukan ini merupakan yang pertama dan satu-satunya ada di Indonesia. Saloka Park juga dilengkapi dengan beberapa tempat kuliner yaitu berupa restoran, kafe, dan food truck.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Tuntang,_Semarang

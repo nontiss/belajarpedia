@@ -1,21 +1,21 @@
 ---
 title: Sea of Marmara
 category: Sea of Marmara
-summary: The Sea of Marmara , also known as the Sea of Marmora , the Marmara Sea , or Propontis (/prəˈpɒntɪs/; ancient Greek: Προποντίς /pro.ponˈdis/), is a small inland sea entirely within the borders of Turkey.
-tags: sea of marmara, geography of ancient greece, seas of the mediterranean sea, marmara
+summary: The Sea of Marmara, also known as the Sea of Marmora, the Marmara Sea, or Propontis (/prəˈpɒntɪs/; ancient Greek: Προποντίς /pro.ponˈdis/), is a small inland sea entirely within the borders of Turkey.
+tags: geography of ancient greece, seas of the mediterranean sea, marmara
 ---
 
-The Sea of Marmara , also known as the Sea of Marmora , the Marmara Sea , or Propontis (/prəˈpɒntɪs/; ancient Greek: Προποντίς /pro.ponˈdis/), is a small inland sea entirely within the borders of Turkey. It links the Black Sea and the Aegean Sea via the Bosporus and Dardanelles straits, separating Turkey's European and Asian sides. It has an area of , and its dimensions are roughly , considered as the smallest sea in the world. Its greatest depth is .
+The Sea of Marmara, also known as the Sea of Marmora, the Marmara Sea, or Propontis (/prəˈpɒntɪs/; ancient Greek: Προποντίς /pro.ponˈdis/), is a small inland sea entirely within the borders of Turkey. It links the Black Sea and the Aegean Sea via the Bosporus and Dardanelles straits, separating Turkey's European and Asian sides. It has an area of, and its dimensions are roughly, considered as the smallest sea in the world. Its greatest depth is.
 ## Name
-The Sea of Marmara is named after the largest island on its south side, called Marmara Island because it is rich in marble (Greek , mármaron "marble").
-In classical antiquity, it was known as the Propontis , from the Greek pro "in front of" + pontos "sea", specifically the Black Sea, since the Ancient Greeks sailed through it to reach the Black Sea.
+The Sea of Marmara is named after the largest island on its south side, called Marmara Island because it is rich in marble (Greek, mármaron "marble").
+In classical antiquity, it was known as the Propontis, from the Greek pro "in front of" + pontos "sea", specifically the Black Sea, since the Ancient Greeks sailed through it to reach the Black Sea.
 ## Mythology
 In Greek mythology, a storm on the Propontis brought the Argonauts back to an island they had left, precipitating a battle in which either Jason or Heracles killed King Cyzicus, who had mistaken them for his Pelasgian enemies.
 ## Geography and hydrology
 The International Hydrographic Organization defines the limits of the Sea of Marmara as:
-On the West . The Dardanelles limit of the Aegean Sea [A line joining Kum Kale (26°11'E) and Cape Helles].
-On the Northeast . A line joining Cape Rumili with Cape Anatoli (41°13′N).
-The sea's south coast is heavily indented and includes the Gulf of İzmit ( ), the Gulf of Gemlik ( ), the Gulf of Bandırma ( ), and the Gulf of Erdek ( ).
+On the West. The Dardanelles limit of the Aegean Sea [A line joining Kum Kale (26°11'E) and Cape Helles].
+On the Northeast. A line joining Cape Rumili with Cape Anatoli (41°13′N).
+The sea's south coast is heavily indented and includes the Gulf of İzmit, the Gulf of Gemlik, the Gulf of Bandırma, and the Gulf of Erdek.
 The surface salinity of the Marmara averages about 22 parts per thousand, which is slightly more than that of the Black Sea, but only about two-thirds that of most oceans. The water is much more saline at the bottom of the sea, averaging a salinity around 38 parts per thousand, similar to that of the Mediterranean Sea. This high-density saline water does not migrate to the surface, as is also the case with the Black Sea. Water from the Susurluk, Biga (Granicus), and Gönen Rivers also reduces the salinity of the sea, though with less effect than on the Black Sea. With little land in Thrace draining southward, almost all of these rivers flow from Anatolia.
 ## Islands
 Two main groups of islands are in the Sea of Marmara. To the north lie the Princes' Islands, an archipelago made up of the inhabited islands of Kınaliada, Burgazada, Heybeliada, Büyükada, and Sedef Adası, and several uninhabited islands, including Sivriada, Yassıada, Kaşıkadası and Tavşanadası. The inhabited islands are readily accessible by ferry from both the European and Asian shores of İstanbul, and the entire archipelago forms part of the conurbation.

@@ -2,7 +2,7 @@
 title: Pondok Pesantren Langitan
 category: Pesantren di Jawa Timur
 summary: Pondok Pesantren Langitan adalah salah satu lembaga pendidikan Islam tertua di Indonesia.
-tags: pesantren di jawa timur, widang  tuban, pondok, pesantren, langitan
+tags: widang tuban, pondok, pesantren, langitan
 ---
 
 Pondok Pesantren Langitan adalah salah satu lembaga pendidikan Islam tertua di Indonesia. Berdirinya lembaga ini jauh sebelum Indonesia merdeka yaitu tepatnya pada tahun 1852, di Dusun Mandungan, Desa Widang, Kecamatan Widang, Kabupaten Tuban, Jawa Timur. Komplek Pondok Pesantren Langitan terletak di samping bengawan Solo dan berada di atas areal tanah seluas kurang lebih 7 hektare.

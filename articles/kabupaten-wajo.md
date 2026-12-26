@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Wajo
 category: Kabupaten Wajo
-summary: Kabupaten Wajo (Bugis: ) adalah sebuah wilayah kabupaten yang terletak di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di Sengkang yang secara administratif dalam wilayah Kecamatan Tempe.
-tags: kabupaten wajo, kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten
+summary: Kabupaten Wajo (Bugis) adalah sebuah wilayah kabupaten yang terletak di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di Sengkang yang secara administratif dalam wilayah Kecamatan Tempe.
+tags: kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten
 ---
 
-Kabupaten Wajo (Bugis: ) adalah sebuah wilayah kabupaten yang terletak di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di Sengkang yang secara administratif dalam wilayah Kecamatan Tempe. Kabupaten ini memiliki luas wilayah 2.506,19 km2 dan berpenduduk sebanyak 400.878 jiwa pada semester pertama tahun 2025.
+Kabupaten Wajo (Bugis) adalah sebuah wilayah kabupaten yang terletak di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di Sengkang yang secara administratif dalam wilayah Kecamatan Tempe. Kabupaten ini memiliki luas wilayah 2.506,19 km2 dan berpenduduk sebanyak 400.878 jiwa pada semester pertama tahun 2025.
 ## Sejarah
 ## Pembentukan Kerajaan Wajo
 Wajo berarti bayangan atau bayang-bayang (wajo-wajo). Kata Wajo dipergunakan sebagai identitas masyarakat sekitar 605 tahun yang lalu yang menunjukkan kawasan merdeka dan berdaulat dari kerajaan-kerajaan besar pada saat itu.
@@ -19,7 +19,7 @@ Akibatnya pertempuran dilanjutkan dengan drama pengepungan Wajo, tepatnya Benten
 Setelah Wajo ditaklukkan, tibalah Wajo pada titik nadirnya. Banyak orang Wajo yang merantau meninggalkan tanah kelahirannya karena tidak sudi dijajah.
 Hingga saat datangnya La Maddukkelleng Arung Matowa Wajo, Arung Peneki, Arung Sengkang, Sultan Pasir, dialah yang memerdekakan Wajo sehingga mendapat gelar Petta Pamaradekangngi Wajo (Tuan yang memerdekakan Wajo).
 ## Masa Hindia Belanda
-Politik pasifikasi, yang dilancarkan Belanda. memaksa semua kerajaan di Sulawesi Selatan untuk tunduk. Dua sasaran utama Belanda, yaitu Kerajaan Gowa dan Kerajaan Bone. Saat itu Kerajaan Wajo bersekutu dengan Kerajaan Bone. Wajo mengirim pasukan yang dipimpin oleh Jenerala Cakunu dan La Mappa Daeng Jeppu untuk membantu Kerajaan Bone. Pasukan gabungan berbagai kerajaan sekutu Bone dan Bone akhirnya kalah. Belanda kemudian berperang melawan Ranreng Tuwa. Arung Matowa saat itu, Ishak Manggabarani dipaksa oleh Belanda untuk membayar Sebbu Kati yaitu denda perang dan menandatangani perjanjian pendek. Isi dari Perjanjian pendek tersebut ( korte veklaring ) adalah tunduknya kerajaan lokal (Kerajaan Wajo) pada pemerintah Belanda.
+Politik pasifikasi, yang dilancarkan Belanda. memaksa semua kerajaan di Sulawesi Selatan untuk tunduk. Dua sasaran utama Belanda, yaitu Kerajaan Gowa dan Kerajaan Bone. Saat itu Kerajaan Wajo bersekutu dengan Kerajaan Bone. Wajo mengirim pasukan yang dipimpin oleh Jenerala Cakunu dan La Mappa Daeng Jeppu untuk membantu Kerajaan Bone. Pasukan gabungan berbagai kerajaan sekutu Bone dan Bone akhirnya kalah. Belanda kemudian berperang melawan Ranreng Tuwa. Arung Matowa saat itu, Ishak Manggabarani dipaksa oleh Belanda untuk membayar Sebbu Kati yaitu denda perang dan menandatangani perjanjian pendek. Isi dari Perjanjian pendek tersebut (korte veklaring) adalah tunduknya kerajaan lokal (Kerajaan Wajo) pada pemerintah Belanda.
 Belanda kemudian menjadikan Wajo sebagai onderafdeling dengan ibu kota Sengkang. Saat itu, terjadi pemindahan ibu kota dari Tosora ke Sengkang. onderafdeling Wajo (ibu kota Sengkang) bersama onderafdeling Bone (ibu kota Watampone) dan onderafdeling Soppeng (ibu kota Watangsoppeng) dibawahi oleh afdeling Bone (ibu kota Pompanua). Sedang afdeling Bone merupakan salah satu dari beberapa afdeling (Makassar, Gowa, Bonthain, Pare-pare, Palopo) yang dibawahi oleh Provinsi Groote Oost. Sedang Provinsi Groote Oost dibawahi oleh pemerintah Hindia Belanda. Adapun onderafdeling Wajo, membawahi 4 distrik yaitu, Distrik Majauleng, Distrik Sabbamparu, Distrik Takkalalla, dan Distrik Pitumpanua. Tiap Distrik membawahi Wanua.
 ## Kontroversi
 Arung Matowa Wajo masih kontroversi, yaitu:

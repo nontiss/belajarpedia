@@ -1,11 +1,11 @@
 ---
 title: Sudewo
 category: Alumni Universitas Sebelas Maret
-summary: Sudewo ( ) adalah politikus Indonesia yang menjabat sebagai Bupati Pati untuk periode 2025 hingga 2030. Ia pernah menjabat sebagai anggota DPR-RI selama dua periode (2009–2013 dan 2019–2024).
-tags: alumni universitas sebelas maret, alumni universitas diponegoro, tokoh jawa, sudewo
+summary: Sudewo adalah politikus Indonesia yang menjabat sebagai Bupati Pati untuk periode 2025 hingga 2030. Ia pernah menjabat sebagai anggota DPR-RI selama dua periode (2009–2013 dan 2019–2024).
+tags: alumni universitas diponegoro, tokoh jawa, sudewo
 ---
 
-Sudewo ( ) adalah politikus Indonesia yang menjabat sebagai Bupati Pati untuk periode 2025 hingga 2030. Ia pernah menjabat sebagai anggota DPR-RI selama dua periode (2009–2013 dan 2019–2024).
+Sudewo adalah politikus Indonesia yang menjabat sebagai Bupati Pati untuk periode 2025 hingga 2030. Ia pernah menjabat sebagai anggota DPR-RI selama dua periode (2009–2013 dan 2019–2024).
 Dalam periode keduanya di DPR-RI, ia mewakili Partai Gerindra dan daerah pemilihan Jawa Tengah III, yang meliputi Kabupaten Grobogan, Kabupaten Blora, Kabupaten Rembang, dan Kabupaten Pati dan bertugas di Komisi V.
 Ia terpilih sebagai Bupati Pati untuk masa jabatan 2025–2030 dalam pemilihan umum, berpasangan dengan Wakil Bupati Risma Ardhi Chandra. Selama masa pemerintahannya, kebijakan kenaikan Pajak Bumi dan Bangunan Perdesaan dan Perkotaan (PBB-P2) hingga 250 persen menuai penolakan dari sebagian masyarakat. Penolakan tersebut diwujudkan melalui aksi demonstrasi yang menuntut pemakzulan bupati, namun upaya tersebut tidak berlanjut setelah rapat paripurna DPRD Kabupaten Pati.
 Pada 19 Januari 2026, ia ditangkap dalam operasi tangkap tangan oleh Komisi Pemberantasan Korupsi (KPK). Ia ditetapkan sebagai pelaku kasus suap DJKA saat dia masih menjadi anggota DPR, dan kasus suap jual beli jabatan saat menjadi Bupati Pati.

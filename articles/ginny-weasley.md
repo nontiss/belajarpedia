@@ -1,11 +1,11 @@
 ---
 title: Ginny Weasley
 category: Keluarga Weasley
-summary: Ginevra Molly Weasley atau Ginny Weasley (lahir pada tanggal 11 Agustus 1981) adalah seorang tokoh fiksi di buku cerita berseri Harry Potter .
-tags: keluarga weasley, gryffindor, pemain quidditch, ginny, weasley
+summary: Ginevra Molly Weasley atau Ginny Weasley (lahir pada tanggal 11 Agustus 1981) adalah seorang tokoh fiksi di buku cerita berseri Harry Potter.
+tags: gryffindor, pemain quidditch, ginny, weasley
 ---
 
-Ginevra Molly Weasley atau Ginny Weasley (lahir pada tanggal 11 Agustus 1981) adalah seorang tokoh fiksi di buku cerita berseri Harry Potter . Dia adalah anak paling bungsu dari tujuh bersaudara di keluarga Arthur Weasley dan Molly Weasley, dan juga satu-satunya anak perempuan mereka.
+Ginevra Molly Weasley atau Ginny Weasley (lahir pada tanggal 11 Agustus 1981) adalah seorang tokoh fiksi di buku cerita berseri Harry Potter. Dia adalah anak paling bungsu dari tujuh bersaudara di keluarga Arthur Weasley dan Molly Weasley, dan juga satu-satunya anak perempuan mereka.
 Ginny Weasley memiliki perawakan kecil, dengan rambut merah menyala (turun-temurun dalam keluarga Weasley) dan juga berbola mata kecokelatan. Dia juga dikategorikan sebagai penyihir yang berbakat pada usianya, terutama dalam keahlian khususnya yaitu Kutukan-Kepak Kelelawar.
 ## Ginny dalam seri
 ## Episode pertama hingga ketiga

@@ -1,19 +1,19 @@
 ---
 title: Mercusuar
 category: Reka cipta Yunani
-summary: Mercusuar ( ) adalah sebuah bangunan menara dengan sumber cahaya di puncaknya untuk membantu pandu arah kapal laut. Sumber cahaya yang digunakan beragam mulai dari lampu sampai lensa dan (pada zaman dahulu) api.
-tags: reka cipta yunani, mercusuar
+summary: Mercusuar adalah sebuah bangunan menara dengan sumber cahaya di puncaknya untuk membantu pandu arah kapal laut. Sumber cahaya yang digunakan beragam mulai dari lampu sampai lensa dan (pada zaman dahulu) api.
+tags: mercusuar
 ---
 
-Mercusuar ( ) adalah sebuah bangunan menara dengan sumber cahaya di puncaknya untuk membantu pandu arah kapal laut. Sumber cahaya yang digunakan beragam mulai dari lampu sampai lensa dan (pada zaman dahulu) api.
+Mercusuar adalah sebuah bangunan menara dengan sumber cahaya di puncaknya untuk membantu pandu arah kapal laut. Sumber cahaya yang digunakan beragam mulai dari lampu sampai lensa dan (pada zaman dahulu) api.
 Karena saat ini navigasi kapal laut telah berkembang pesat dengan bantuan GPS, jumlah mercusuar di dunia telah merosot menjadi kurang dari 1.500 buah. Mercusuar biasanya digunakan untuk menandai daerah-daerah yang berbahaya, misalnya karang dan daerah laut yang dangkal.
 Salah satu mercusuar yang paling terkenal di dunia adalah Pharos di Alexandria, yang merupakan salah satu dari Tujuh Keajaiban Dunia.
 ## Sejarah
 ## Periode Kuno
 Mercusuar paling terkenal dalam sejarah dunia kuno adalah mercusuar dari Alexandria, yang dibangun di pulau Pharos di Mesir Helenistik. Nama Pharos masih digunakan sebagai kata benda untuk "mercusuar" dalam beberapa bahasa, misalnya:
-Albania, Katalan, dan Rumania ( far ), Prancis ( Phare ), Italia, Spanyol, dan Galicia ( Faro ), Portugis ( Farol ), Denmark, Norwegia, dan Swedia ( fyr ), Bulgaria ( фар ), dan Yunani ( φάρος ). Istilah " pharology " (yang digunakaan dalam kajian mercusuar) juga diambil dari nama pulau tersebut.
+Albania, Katalan, dan Rumania (far), Prancis (Phare), Italia, Spanyol, dan Galicia (Faro), Portugis (Farol), Denmark, Norwegia, dan Swedia (fyr), Bulgaria (фар), dan Yunani (φάρος). Istilah " pharology " (yang digunakaan dalam kajian mercusuar) juga diambil dari nama pulau tersebut.
 Mercusuar Iskandariyah dibangun pada 280 SM untuk melayani sebagai pengawas pelabuhan. Dengan ketinggian beragam yang diperkirakan antara 115 dan 135 meter (383-440 kaki) itu, mercusuar ini merupakan salah satu di antara struktur tertinggi buatan manusia di bumi selama berabad-abad, dan telah diidentifikasi sebagai salah satu dari Tujuh Keajaiban Dunia oleh penulis klasik.
-Dua mercusuar, masing-masing disebut Pharos , dibangun di Dover segera setelah penaklukan Romawi di Inggris. Mereka berlokasi pada dua ketinggian (Ketinggian Timur dan Ketinggian Barat) dan model yang dibangun untuk invasi dibatalkan Caligula di Boulogne.
+Dua mercusuar, masing-masing disebut Pharos, dibangun di Dover segera setelah penaklukan Romawi di Inggris. Mereka berlokasi pada dua ketinggian (Ketinggian Timur dan Ketinggian Barat) dan model yang dibangun untuk invasi dibatalkan Caligula di Boulogne.
 Penulis dari Cina pada masa Dinasti Tang, Jia Dan, menulis dalam bukunya (yang ditulis antara tahun 785-805) bahwa dalam rute laut yang membentuk bukan mulut di Teluk Persia, Iran abad pertengahan, telah didirikan menara-menara besar yang berfungsi sebagai mercusuar. Mengkonfirmasikan laporan dari tulisan Cina tersebut, seabad kemudian, penulis Arab al-Mas'udi dan al-Muqaddasi menulis tentang mercusuar yang sama.
 Di Cina, masjid abad pertengahan di Kanton memiliki menara yang berfungsi sebagai mercusuar. Kemudian, Dinasti Song membuat menara Cina Pagoda yang dibangun di Hangzhou pada abad pertengahan, yang dikenal sebagai Pagoda Liuhe (didirikan pada 1165), juga menjabat sebagai mercusuar bagi pelaut di sepanjang Sungai Qiantang.
 Selama Zaman Kegelapan, mercusuar Romawi akhirnya terbengkalai dan tidak lagi digunakan, namun beberapa di antaranya tetap fungsional, seperti "Farum Brigantium" yang sekarang dikenal sebagai Menara Hercules di A Coruña, Spanyol, dan lainnya yang masih berdiri di Laut Mediterania.
@@ -38,7 +38,7 @@ Penemuan Dalen's, elektrifikasi dan pengubah lampu otomatis mulai membuat penjag
 Sering kali di lokasi yang terpencil dan sulit untuk mendapatkan akses, mercusuar modern bekerja jauh lebih fungsional namun juga tidak terlalu artistic dan indah, karena biasanya mereka menggunakan baterai surya yang dapat diisi ulang dan memiliki sebuah lampu sorot tunggal yang tidak dapat berubah tempat yang berdiri di kerangka baja menara mercusuar.
 Mercusuar terakhir yang masih menggunakan petugas manusia dibangun di Amerika Serikat, yaitu Charleston Light pada tahun 1962. Menyerupai menara kendali lalu-lintas udara, menara ini memiliki bentuk segitiga modern, dengan paduan lapisan aluminium, penyejuk udara, dan lift.
 ## Peristilahan
-Bangunan mercusuar juga dapat disebut sebagai menara suar , menara api , atau rumah api (serap terjemah dari lighthouse ).
+Bangunan mercusuar juga dapat disebut sebagai menara suar, menara api, atau rumah api (serap terjemah dari lighthouse).
 ## Galeri
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Mercusuar

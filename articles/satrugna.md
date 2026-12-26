@@ -1,11 +1,11 @@
 ---
 title: Satrugna
 category: Tokoh Ramayana
-summary: Satrugna adalah seorang tokoh daripada wiracarita Ramayana . Ia merupakan putera Raja Dasarata dari Kerajaan Kosala yang beribu kota Ayodhya.
-tags: tokoh ramayana, satrugna
+summary: Satrugna adalah seorang tokoh daripada wiracarita Ramayana. Ia merupakan putera Raja Dasarata dari Kerajaan Kosala yang beribu kota Ayodhya.
+tags: satrugna
 ---
 
-Satrugna adalah seorang tokoh daripada wiracarita Ramayana . Ia merupakan putera Raja Dasarata dari Kerajaan Kosala yang beribu kota Ayodhya. Ia memiliki saudara kembar bernama Laksmana dan ia adalah yang paling bungsu di antara para putera Dasarata.
+Satrugna adalah seorang tokoh daripada wiracarita Ramayana. Ia merupakan putera Raja Dasarata dari Kerajaan Kosala yang beribu kota Ayodhya. Ia memiliki saudara kembar bernama Laksmana dan ia adalah yang paling bungsu di antara para putera Dasarata.
 ## Kelahiran dan keluarga
 Satrugna lahir dari permaisuri Raja Dasarata yang bernama Sumitra. Ia memiliki tiga saudara bernama Rama yang lahir dari permaisuri Kosalya, Bharata yang lahir dari permaisuri Kekayi, dan Laksmana yang merupakan saudara kembarnya, lahir dari permaisuri Sumitra. Ramayana mendeskripsikan bahwa keempat saudara tersebut saling rukun dan menyayangi. Mereka dididik oleh orang suci di keraton Ayodhya yang bernama Resi Wasista. Saat menginjak dewasa, Satrugna menikahi Srutakirti, saudara sepupu Sita.
 ## Pembuangan Rama

@@ -1,11 +1,11 @@
 ---
 title: Aisyah
 category: Kelahiran 610-an
-summary: Aisyah binti Abi Bakar (bahasa Arab : عائشة بنت أبي بكر , sekitar 613/614 – Juli 678 Masehi) adalah seorang komandan, politikus, ahli hadis dan istri ketiga juga termuda dari Nabi Muhammad.
-tags: kelahiran 610-an, kematian 678, tokoh arab abad ke-7, aisyah
+summary: Aisyah binti Abi Bakar (bahasa Arab: عائشة بنت أبي بكر, sekitar 613/614 – Juli 678 Masehi) adalah seorang komandan, politikus, ahli hadis dan istri ketiga juga termuda dari Nabi Muhammad.
+tags: kematian 678, tokoh arab abad ke-7, aisyah
 ---
 
-Aisyah binti Abi Bakar (bahasa Arab : عائشة بنت أبي بكر , sekitar 613/614 – Juli 678 Masehi) adalah seorang komandan, politikus, ahli hadis dan istri ketiga juga termuda dari Nabi Muhammad.
+Aisyah binti Abi Bakar (bahasa Arab: عائشة بنت أبي بكر, sekitar 613/614 – Juli 678 Masehi) adalah seorang komandan, politikus, ahli hadis dan istri ketiga juga termuda dari Nabi Muhammad.
 Aisyah memiliki peran penting dalam sejarah Islam awal, baik selama hidup Muhammad maupun setelah kematiannya. Dalam tradisi Sunni, Aisyah digambarkan sebagai seorang yang terpelajar, cerdas, dan ingin tahu. Ia berkontribusi dalam penyebaran pesan Muhammad dan mengabdi kepada masyarakat Muslim selama 44 tahun setelah kematian Muhammad.
 Aisyah meriwayatkan 2.210 hadis sepanjang hidupnya, tidak hanya pada hal-hal yang berkaitan dengan kehidupan pribadi Muhammad, tetapi juga pada topik-topik seperti hukum waris, haji, fikih shalat, dan eskatologi. Kecerdasan dan pengetahuannya dalam berbagai subjek, termasuk puisi dan kedokteran, sangat dipuji oleh para ulama dan tokoh terkemuka awal seperti al-Zuhri dan muridnya Urwah bin az-Zubair. Tidak ada sumber yang memberi informasi lebih banyak terkait masa kecilnya. Beberapa sumber klasik menyatakan bahwa Aisyah berusia enam atau tujuh tahun pada saat pernikahannya, dan dikawinkan saat berusia sembilan tahun. Namun, umur tepat Aisyah saat pernikahannya masih menjadi sumber perdebatan oleh beberapa tokoh. Menurut buku Shahih Bukhari, setahun kemudian Aisyah kemudian bertunangan dengan Muhammad pada usia enam tahun. karena ketidakkonsistenan dalam narasi tentang masa mudanya. Meskipun demikian, secara keilmuan hadis, narasi awal merupakan posisi yang lebih kuat.
 Dilaporkan bahwa Muhammad bercerita kalau dirinya dua kali bermimpi melihat Aisyah, diselimuti dengan kain sutra dan digendong oleh malaikat, dibawakan ke dirinya. Menganggap itu adalah ketentuan dari Allah yang harus dijalankan, ia pun meminta kepada ayahnya Aisyah, yaitu Abu Bakar, untuk memberikan putrinya untuk dijadikan istri. Awalnya, Abu Bakar ragu untuk menikahkan putrinya kepada Muhammad, karena ia menganggap Muhammad dan dirinya adalah saudara. Namun setelah diyakinkan bahwa dirinya dan Muhammad hanya saudara dalam agama, dan Aisyah adalah halal untuk Muhammad nikahi, rasa ragu di dalam hati Abu Bakar pun terangkat. Pertunangan Aisha dengan Jubair pun kemudian dibatalkan. William Montgomery Watt, seorang orientalis, berpendapat bahwa Muhammad berharap untuk memperkuat hubungannya dengan Abu Bakar;
@@ -44,10 +44,10 @@ Semasa Khalifah Mu'awiyah, Aisyah menegur keras Muawiyah atas perlakukannya pada
 Kalangan Syi'ah umumnya memandang buruk Aisyah. Hal ini terutama disebabkan oleh apa yang mereka anggap sebagai kebencian Aisyah terhadap Ahlul Bait (keluarga Nabi Muhammad) dan tindakan Aisyah dalam Perang Saudara Islam I. Partisipasi Aisyah dalam Perang Jamal secara luas dianggap sebagai tanda kebenciannya yang paling signifikan. Mereka juga tidak percaya bahwa Aisyah berperilaku sebagaimana mestinya dalam perannya sebagai istri Muhammad. Beberapa riwayat di kalangan Sy'iah yang terkemuka bahkan melaporkan bahwa Aisyah, bersama dengan Hafshah, menyebabkan kematian Nabi Muhammad dengan cara meracuni beliau.
 ## Catatan kaki
 ## Bacaan lanjutan
-- Guillaume, A. -- The Life of Muhammad , Oxford University Press, 1955
-- Rodinson, Maxime -- Muhammad , 1980 Random House reprint of English translation
-- Spellberg, D.A. -- Politics, Gender, and the Islamic Past: the Legacy of A'isha bint Abi Bakr , Columbia University Press, 1994
-- Aisha bint Abi Bakr , The Concise Oxford Dictionary of World Religions, Oxford University Press, 2000
-- Rizvi, Syed Saeed Akhtar. -- The Life of Muhammad The Prophet , Darul Tabligh North America, 1971.
+- Guillaume, A. -- The Life of Muhammad, Oxford University Press, 1955
+- Rodinson, Maxime -- Muhammad, 1980 Random House reprint of English translation
+- Spellberg, D.A. -- Politics, Gender, and the Islamic Past: the Legacy of A'isha bint Abi Bakr, Columbia University Press, 1994
+- Aisha bint Abi Bakr, The Concise Oxford Dictionary of World Religions, Oxford University Press, 2000
+- Rizvi, Syed Saeed Akhtar. -- The Life of Muhammad The Prophet, Darul Tabligh North America, 1971.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Aisyah

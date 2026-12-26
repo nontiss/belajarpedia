@@ -2,7 +2,7 @@
 title: Liga Champions UEFA 2009–2010
 category: Liga Champions UEFA 2009–2010
 summary: Liga Champions UEFA 2009–2010 adalah musim ke-55 turnamen klub utama sepak bola Eropa yang diselenggarakan oleh UEFA, dan ke-18 dalam format Liga Champions UEFA saat ini.
-tags: liga champions uefa 2009–2010, musim liga champions uefa, sepak bola dalam tahun 2009, champions
+tags: musim liga champions uefa, sepak bola dalam tahun 2009, champions
 ---
 
 Liga Champions UEFA 2009–2010 adalah musim ke-55 turnamen klub utama sepak bola Eropa yang diselenggarakan oleh UEFA, dan ke-18 dalam format Liga Champions UEFA saat ini. Final dimainkan pada tanggal 22 Mei 2010 di Stadion Santiago Bernabéu di Madrid, Spanyol. Final dimenangkan oleh klub Italia Inter Milan, yang mengalahkan tim Jerman Bayern Munich 2–0. Inter Milan kemudian mewakili Eropa di Piala Dunia Antarklub FIFA 2010, mengalahkan tim Kongo TP Mazembe 3–0 di final, dan bermain di Piala Super UEFA 2010 melawan pemenang Liga Eropa, Atlético Madrid, kalah 2–0.
@@ -39,11 +39,11 @@ Babak kualifikasi ketiga dibagi menjadi dua bagian terpisah: satu untuk juara da
 Babak kualifikasi tambahan yaitu babak play-off, diperkenalkan mulai musim ini. Tim dibagi menjadi dua bagian terpisah: satu untuk juara dan satu untuk non-juara. Hasil pengundian untuk putaran play-off, yang dilakukan oleh Sekretaris Umum UEFA David Taylor dan Direktur Kompetisi UEFA Giorgio Marchetti, diadakan pada tanggal 7 Agustus 2009. Untuk undian, klub dipisahkan menjadi tim unggulan dan tidak diunggulkan berdasarkan koefisien klub mereka. Leg Pertama dimainkan pada 18 dan 19 Agustus, dan leg kedua dimainkan pada tanggal 25 dan 26 Agustus 2009. Tim yang kalah di kedua bagian memasuki babak grup Liga Eropa UEFA 2009–2010.
 ## Babak grup
 Pengundian untuk fase grup digelar di Grimaldi Forum, Monako pada 27 Agustus 2009. Sebanyak 32 klub di undi kedalam delapan grup berisikan masing-masing empat klub. Klub-klub dipisahkan kedalam empat pot, berdasarkan koefisien klub mereka masing-masing. Klub-klub yang berada di dalam pot yang sama atau asosiasi yang sama, tidak bisa di undi ke dalam satu grup yang sama.
-Di dalam masing-masing grup, setiap klub bertanding dengan sistem kandang-tandang. Jadwal Tanding ( Matchday) yang ditetapkan adalah (#1) 15–16 September, (#2) 29–30 September, (#3) 20–21 October, (#4) 3–4 November, (#5) 24–25 November, dan (#6) 8–9 December 2009. Dua klub ranking teratas di masing-masing grup berhak melaju ke babak gugur, dan semua klub yang berada di ranking ketiga masing-masing grup, mengikuti Babak 32 Besar Liga Eropa UEFA 2009-2010
-Berdasarkan artikel 7.06 dalam regulasi UEFA, jika ada dua atau lebih klub memiliki poin yang sama pada akhir fase grup, untuk penentuan ranking berlaku kriteria-kriteria sebagai berikut :
-- Poin tertinggi yang didapat selama pertandingan fase grup di antara klub-klub tersebut ( Head-to-Head )
-- Selisih goal yang didapat selama pertandingan fase grup di antara klub-klub tersebut ( Head-to-Head )
-- Jumlah goal yang dicetak selama pertandingan fase grup di antara klub-klub tersebut ( Head-to-Head )
+Di dalam masing-masing grup, setiap klub bertanding dengan sistem kandang-tandang. Jadwal Tanding (Matchday) yang ditetapkan adalah (#1) 15–16 September, (#2) 29–30 September, (#3) 20–21 October, (#4) 3–4 November, (#5) 24–25 November, dan (#6) 8–9 December 2009. Dua klub ranking teratas di masing-masing grup berhak melaju ke babak gugur, dan semua klub yang berada di ranking ketiga masing-masing grup, mengikuti Babak 32 Besar Liga Eropa UEFA 2009-2010
+Berdasarkan artikel 7.06 dalam regulasi UEFA, jika ada dua atau lebih klub memiliki poin yang sama pada akhir fase grup, untuk penentuan ranking berlaku kriteria-kriteria sebagai berikut:
+- Poin tertinggi yang didapat selama pertandingan fase grup di antara klub-klub tersebut (Head-to-Head)
+- Selisih goal yang didapat selama pertandingan fase grup di antara klub-klub tersebut (Head-to-Head)
+- Jumlah goal yang dicetak selama pertandingan fase grup di antara klub-klub tersebut (Head-to-Head)
 - Selisih gol terbaik secara keseluruhan;
 - Jumlah gol yang dicetak secara keseluruhan;
 - Nilai koefisien tertinggi yang diakumulasikan selama lima musim, di antara klub-klub tersebut (dan juga asosiasi nya).
@@ -70,9 +70,9 @@ Leg pertama dimainkan pada 20 dan 21 April, dan Leg kedua dimainkan pada 27 dan 
 ## Final
 Pertandingan Final Liga Champions UEFA 2010 digelar di Santiago Bernabéu, Madrid pada 22 Mei 2010, antara wakil Jerman Bayern Munich dan wakil Italia Inter Milan. Stadion yang merupakan kandang klub Real Madrid itu, sudah pernah menggelar tiga pertandingan Final European Cup pada tahun 1957,1969 dan 1980. Ini merupakan pertandingan Final pertama Liga Champions yang dimainkan pada hari Sabtu Malam (waktu eropa). Wasit asal Inggris, Howard Webb, ditunjuk sebagai wasit di pertandingan Final tersebut. Kedua klub yang bertanding di Final, sebelumnya telah mendapatkan gelar Juara Liga dan Juara Kompetisi Piala di Liga Domestik nya masing-masing, yang berarti bahwa siapapun pemenang dari Final nanti akan berpeluang menjadi klub ke-enam di eropa yang mampu meraih gelar Treble Winner di benua nya dan tentu saja yang pertama di negara nya. Dan itu juga menjadi Treble Winner kedua (secara berturut-turut) dalam kompetisi Liga Champions, menyusul F.C Barcelona di musim sebelumnya.
 ## Statistik
-Berikut statistik kompetisi diluar babak kualifikasi dan play-off .
+Berikut statistik kompetisi diluar babak kualifikasi dan play-off.
 ## Pencetak gol terbanyak
-- Sumber: Top Scorers – Final – Saturday 22 May 2010 (after match) . Retrieved 23 April 2010
+- Sumber: Top Scorers – Final – Saturday 22 May 2010 (after match). Retrieved 23 April 2010
 ## Pengumpan gol terbanyak
 Sumber:
 ## Lihat juga

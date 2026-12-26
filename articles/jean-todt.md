@@ -1,11 +1,11 @@
 ---
 title: Jean Todt
 category: Tokoh Prancis
-summary: Jean Henri Todt ( ; lahir 25 Februari 1946) adalah seorang eksekutif balap motor Prancis dan mantan co-driver reli.
-tags: tokoh prancis, tokoh ferrari, tokoh formula satu
+summary: Jean Henri Todt (lahir 25 Februari 1946) adalah seorang eksekutif balap motor Prancis dan mantan co-driver reli.
+tags: tokoh ferrari, tokoh formula satu
 ---
 
-Jean Henri Todt ( ; lahir 25 Februari 1946) adalah seorang eksekutif balap motor Prancis dan mantan co-driver reli. Sebelumnya ia menjabat sebagai direktur Peugeot Talbot Sport dan kemudian kepala tim Formula 1 Scuderia Ferrari, sebelum diangkat menjadi kepala eksekutif Ferrari dari tahun 2004 hingga 2008. Dari tahun 2009 hingga 2021 ia menjabat sebagai presiden kesembilan Fédération Internationale de l'Automobile (FIA).
+Jean Henri Todt (lahir 25 Februari 1946) adalah seorang eksekutif balap motor Prancis dan mantan co-driver reli. Sebelumnya ia menjabat sebagai direktur Peugeot Talbot Sport dan kemudian kepala tim Formula 1 Scuderia Ferrari, sebelum diangkat menjadi kepala eksekutif Ferrari dari tahun 2004 hingga 2008. Dari tahun 2009 hingga 2021 ia menjabat sebagai presiden kesembilan Fédération Internationale de l'Automobile (FIA).
 Pada tahun 1966, Todt memulai kariernya sebagai co-driver reli dan berpartisipasi dalam reli Kejuaraan Dunia hingga tahun 1981 ketika, dengan Guy Fréquelin, ia memenangkan Kejuaraan Reli Dunia Konstruktor dengan Talbot Lotus. Di bawah kepemimpinan Todt, Peugeot memenangkan empat gelar Kejuaraan Reli Dunia (pembalap dan pabrikan), memenangkan Reli Paris-Dakar empat kali, dan dua kali memenangkan Le Mans 24 Hours. Selama masa jabatannya di Ferrari, tim mereka memenangkan 13 gelar Kejuaraan Dunia Formula Satu (pembalap dan pabrikan). Juga di bawah kepemimpinan Todt, Michael Schumacher memenangkan lima Kejuaraan Pembalap Dunia berturut-turut, dari tahun 2000 hingga 2004, dan 72 dari 91 kemenangannya.
 Pada bulan Oktober 2009, Todt terpilih sebagai Presiden Fédération Internationale de l'Automobile (FIA); ia terpilih kembali pada bulan Desember 2013 dan Desember 2017. Masa jabatan terakhir Todt sebagai Presiden FIA berakhir pada bulan Desember 2021. Pada tanggal 29 April 2015, Todt ditunjuk sebagai Utusan Khusus Perserikatan Bangsa-Bangsa untuk Keselamatan Jalan Raya.
 ## Profil

@@ -2,7 +2,7 @@
 title: Moresnet
 category: Bekas negara di Eropa
 summary: Moresnet atau Moresnet Netral adalah sebuah negara kecil di Eropa seluas kira-kira 3.5 km2 yang pernah ada dari tahun 1816 hingga 1919.
-tags: bekas negara di eropa, moresnet
+tags: moresnet
 ---
 
 Moresnet atau Moresnet Netral adalah sebuah negara kecil di Eropa seluas kira-kira 3.5 km2 yang pernah ada dari tahun 1816 hingga 1919. Negara ini muncul semata-mata karena kedua negara tetangganya tidak bisa sepakat siapa yang berhak memilikinya; sehingga akhirnya mereka memutuskan untuk menjadikannya sebuah kawasan netral di mana keduanya memiliki kedaulatan yang sama. Moresnet terletak kira-kira 7 km di barat daya Aachen, dan di sebelah selatan dari tempat bertemunya perbatasan negara-negara Jerman, Belgia dan Belanda di bukit Vaalserberg.

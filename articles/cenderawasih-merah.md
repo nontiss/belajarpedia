@@ -2,7 +2,7 @@
 title: Cenderawasih merah
 category: Burung Indonesia
 summary: adalah spesies burung dari marga Paradisaea yang berukuran sedang dengan panjang sekitar 33 cm. Burung ini merupakan burung pengicau dengan warna kulit kuning dan coklat, serta berparuh kuning.
-tags: burung indonesia, paradisaea, satwa liar dilindungi di indonesia, cenderawasih, merah
+tags: paradisaea, satwa liar dilindungi di indonesia, cenderawasih, merah
 ---
 
 adalah spesies burung dari marga Paradisaea yang berukuran sedang dengan panjang sekitar 33 cm. Burung ini merupakan burung pengicau dengan warna kulit kuning dan coklat, serta berparuh kuning.

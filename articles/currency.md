@@ -2,7 +2,7 @@
 title: Currency
 category: Currency
 summary: A currency is a standardized form of money used as a medium of exchange. Under this definition, the US dollar, the euro, the yen, sterling, and the renminbi are examples of (government-issued) fiat currencies.
-tags: currency, foreign exchange market
+tags: foreign exchange market
 ---
 
 A currency is a standardized form of money used as a medium of exchange. Under this definition, the US dollar, the euro, the yen, sterling, and the renminbi are examples of (government-issued) fiat currencies. Currencies may act as stores of value and be traded between nations in foreign exchange markets, which determine the relative values of the different currencies.
@@ -34,7 +34,7 @@ Mauritania and Madagascar are the only remaining countries that have theoretical
 Subject to variation around the world, local currency can be converted to another currency or vice versa with or without central bank/government intervention. Such conversions take place in the foreign exchange market. Based on the above restrictions or free and readily conversion features, currencies are classified as:
 - Fully convertible: When there are no restrictions or limitations on the amount of currency that can be traded on the international market, and the government does not artificially impose a fixed value or minimum value on the currency in international trade. The US dollar is one of the main fully convertible currencies.
 - Partially convertible: Central banks control international investments flowing into and out of a country. While most domestic transactions are handled without any special requirements, there are significant restrictions on international investing, and special approval is often required in order to convert into other currencies. The Indian rupee and the renminbi are examples of partially convertible currencies.
-- Nonconvertible: A government neither participates in the international currency market nor allows the conversion of its currency by individuals or companies. These currencies are also known as blocked , e.g. the North Korean won and the Cuban peso.
+- Nonconvertible: A government neither participates in the international currency market nor allows the conversion of its currency by individuals or companies. These currencies are also known as blocked, e.g. the North Korean won and the Cuban peso.
 According to the three aspects of trade in goods and services, capital flows and national policies, the supply-demand relationship of different currencies determines the exchange ratio between currencies.
 Trade in goods and services
 Through cost transfer, goods and services circulating in the country (such as hotels, tourism, catering, advertising, household services) will indirectly affect the trade cost of goods and services and the price of export trade. Therefore, services and goods involved in international trade are not the only reason affecting the exchange rate. The large number of international tourists and overseas students has resulted in the flow of services and goods at home and abroad. It also represents that the competitiveness of global goods and services directly affects the change of international exchange rates.

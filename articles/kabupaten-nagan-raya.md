@@ -2,7 +2,7 @@
 title: Kabupaten Nagan Raya
 category: Kabupaten Nagan Raya
 summary: Kabupaten Nagan Raya adalah sebuah kabupaten di Provinsi Aceh, Indonesia. Ibu kotanya Suka Makmue, yang berjarak sekitar 287 km atau 6 jam perjalanan dari Banda Aceh.
-tags: kabupaten nagan raya, kabupaten di aceh, kabupaten di indonesia, kabupaten, nagan
+tags: kabupaten di aceh, kabupaten di indonesia, kabupaten, nagan
 ---
 
 Kabupaten Nagan Raya adalah sebuah kabupaten di Provinsi Aceh, Indonesia. Ibu kotanya Suka Makmue, yang berjarak sekitar 287 km atau 6 jam perjalanan dari Banda Aceh. Kabupaten ini berdiri berdasarkan UU Nomor 4 Tahun 2002, tanggal 2 Juli 2002 sebagai hasil pemekaran Kabupaten Aceh Barat. Pada pertengahan tahun 2024, jumlah penduduk Nagan Raya sebanyak 179.108 jiwa.

@@ -2,7 +2,7 @@
 title: Henry Ford
 category: Kelahiran 1863
 summary: Henry Ford (Dearborn, 30 Juli 1863 - 7 April 1947) adalah pendiri Ford Motor Company dan dianggap menciptakan kelas menengah di masyarakat Amerika.
-tags: kelahiran 1863, kematian 1947, wirausahawan amerika serikat, henry
+tags: kematian 1947, wirausahawan amerika serikat, henry
 ---
 
 Henry Ford (Dearborn, 30 Juli 1863 - 7 April 1947) adalah pendiri Ford Motor Company dan dianggap menciptakan kelas menengah di masyarakat Amerika. Ia termasuk yang pertama menerapkan sistem produksi ban berjalan dalam produksi massal mobil yang terjangkau harganya. Selain itu, ia juga memiliki kepedulian yang besar dengan mendirikan Ford Foundation, sebuah yayasan sosial besar di dunia. Prestasi ini tak hanya merevolusi produksi industrial, tetapi juga memberi pengaruh besar pada budaya modern, sehingga banyak teoritikus sosial menamai fase sejarah ekonomi dan sosial ini sebagai "Fordisme".

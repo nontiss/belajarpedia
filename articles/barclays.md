@@ -1,11 +1,11 @@
 ---
 title: Barclays
 category: Barclays Group
-summary: Barclays plc ( ) adalah sebuah bank universal multinasional yang berkantor pusat di London, Inggris. Barclays beroperasi melalui dua divisi, yakni Barclays UK dan Barclays International, dengan didukung oleh Barclays Execution Services.
-tags: barclays group, bank yang didirikan tahun 1690, bank di britania raya, barclays
+summary: Barclays plc adalah sebuah bank universal multinasional yang berkantor pusat di London, Inggris. Barclays beroperasi melalui dua divisi, yakni Barclays UK dan Barclays International, dengan didukung oleh Barclays Execution Services.
+tags: bank yang didirikan tahun 1690, bank di britania raya, barclays
 ---
 
-Barclays plc ( ) adalah sebuah bank universal multinasional yang berkantor pusat di London, Inggris. Barclays beroperasi melalui dua divisi, yakni Barclays UK dan Barclays International, dengan didukung oleh Barclays Execution Services.
+Barclays plc adalah sebuah bank universal multinasional yang berkantor pusat di London, Inggris. Barclays beroperasi melalui dua divisi, yakni Barclays UK dan Barclays International, dengan didukung oleh Barclays Execution Services.
 Barclays memulai sejarahnya sebagai sebuah bisnis perbankan pandai emas yang didirikan di Kota London pada tahun 1690. James Barclay kemudian menjadi mitra di bisnis tersebut pada tahun 1736. Pada tahun 1896, sejumlah bank di London dan provinsi lain di Inggris, seperti Goslings Bank, Backhouse's Bank, Gurney's Bank, bergabung untuk membentuk Barclays and Co. Lambat laun, Barclays berkembang menjadi sebuah bank nasional. Pada tahun 1967, Barclays mulai mengoperasikan anjungan tunai mandiri pertama di dunia. Barclays pun telah melakukan sejumlah akuisisi, termasuk terhadap London, Provincial and South Western Bank pada tahun 1918, British Linen Bank pada tahun 1919, Mercantile Credit pada tahun 1975, the Woolwich pada tahun 2000, serta terhadap bisnis Lehman Brothers di Amerika Utara pada tahun 2008.
 Barclays melantai di London Stock Exchange dan merupakan salah satu komponen dari Indeks FTSE 100. Barclays juga melantai di New York Stock Exchange. Barclays dianggap sebagai sebuah bank sistemik oleh Financial Stability Board.
 Berdasarkan sebuah paparan pada tahun 2011, Barclays adalah perusahaan transnasional terkuat dalam hal kepemilikan dan kendali perusahaan atas stabilitas keuangan global dan kompetisi pasar, dengan Axa dan State Street Corporation masing-masing menempati peringkat kedua dan ketiga.
@@ -25,6 +25,6 @@ Pada bulan Agustus 1975, pasca krisis perbankan sekunder, Barclays mengakuisisi 
 ## 1980 - 2000
 Pada tahun 1980, Barclays Bank International mengembangkan bisnisnya ke kredit komersial dan mengambil alih American Credit Corporation, yang kemudian diubah namanya menjadi Barclays American Corporation.
 Pada tahun 1985, Barclays Bank plc dan Barclays Bank International digabung. Sebagai bagian dari reorganisasi, Barclays Bank plc dijadikan perusahaan induk, untuk membentuk Barclays de Zoete Wedd (BZW), yang kini dikenal sebagai Barclays Investment Bank, dan untuk memanfaatkan Big Bang di London Stock Exchange.
-Pada bulan Juni 1987, Barclays memperkenalkan kartu Connect , kartu debit pertama di Britania Raya.
+Pada bulan Juni 1987, Barclays memperkenalkan kartu Connect, kartu debit pertama di Britania Raya.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Barclays

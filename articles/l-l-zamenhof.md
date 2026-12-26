@@ -1,11 +1,11 @@
 ---
 title: L.L. Zamenhof
 category: Tokoh dari Białystok
-summary: Ludwik Lejzer Zamenhof ( ; ; – ) adalah seorang oftalmologi, linguis dan penemu bahasa internasional Esperanto, bahasa perantara internasional buatan yang paling banyak digunakan di dunia.
-tags: tokoh dari białystok, linguis, esperantis, zamenhof
+summary: Ludwik Lejzer Zamenhof adalah seorang oftalmologi, linguis dan penemu bahasa internasional Esperanto, bahasa perantara internasional buatan yang paling banyak digunakan di dunia.
+tags: linguis, esperantis, zamenhof
 ---
 
-Ludwik Lejzer Zamenhof ( ; ; – ) adalah seorang oftalmologi, linguis dan penemu bahasa internasional Esperanto, bahasa perantara internasional buatan yang paling banyak digunakan di dunia.
+Ludwik Lejzer Zamenhof adalah seorang oftalmologi, linguis dan penemu bahasa internasional Esperanto, bahasa perantara internasional buatan yang paling banyak digunakan di dunia.
 Zamenhof pertama kali mengembangkan bahasa pada tahun 1873 ketika masih di sekolah. Ia tumbuh terpesona oleh gagasan dunia tanpa perang. Ia percaya bahwa hal ini dapat terjadi dengan bantuan bahasa perantara internasional baru. Ia berhasil membentuk komunitas yang berlanjut hingga hari ini meskipun terdapat Perang Dunia pada abad ke-20. Juga, bahasa tersebut telah berkembang seperti bahasa lain melalui interaksi dan kreativitas penuturnya.
 Mengingat pencapaian dan dukungannya terhadap dialog antarbudaya, UNESCO memilih Zamenhof sebagai salah satu tokoh terkemuka tahun 2017 pada peringatan 100 tahun kematiannya.
 ## Biografi

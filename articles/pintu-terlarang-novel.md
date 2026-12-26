@@ -2,14 +2,14 @@
 title: Pintu Terlarang (novel)
 category: Novel Indonesia
 summary: Pintu Terlarang adalah sebuah novel karya Sekar Ayu Asmara yang ber genre thriller. Novel seharga 49,000 rupiah ini berhalaman 232 halaman dan diterbitkan oleh Penerbit Akoer pada tahun 2004. Lalu segera dicetak ulang pada April 2005.
-tags: novel indonesia, novel tahun 2004, pintu, terlarang, novel
+tags: novel tahun 2004, pintu, terlarang, novel
 ---
 
 Pintu Terlarang adalah sebuah novel karya Sekar Ayu Asmara yang ber genre thriller. Novel seharga 49,000 rupiah ini berhalaman 232 halaman dan diterbitkan oleh Penerbit Akoer pada tahun 2004. Lalu segera dicetak ulang pada April 2005. Novel ini diadaptasi ke bentuk film oleh Joko Anwar dengan judul yang sama pada tahun 2009.
 ## Plot
 Cerita novel ini terbagi atas tiga cerita. Masing-masing berkaitan pada akhirnya dan ditulis secara silih berganti.
 ## Cerita seorang anak
-Dinarasikan lewat narasi orang pertama, yaitu sang anak, kita mendapatkan cerita tentang penganiayaan terhadap anak/ child abuse .
+Dinarasikan lewat narasi orang pertama, yaitu sang anak, kita mendapatkan cerita tentang penganiayaan terhadap anak/ child abuse.
 Sang anak berumur sembilan tahun. Ia mempunyai ibu bernama Melati yang seorang kembang desa dan seorang ayah bernama dr. Koentoro. Mereka adalah tipe orang tua yang menganiaya anak mereka sendiri kendati sebenarnya kesalahan sang anak cukup sepele. Pernah ia dipaksa menelan kecoa, diikat di pohon dan ditumpahkan setoples penuh berisi semut merah, ditenggelamkan, ditendang, dan berbagai penganiayaan tak bermoral lainnya. Sang anak didoktrin bahwa segala perlakuan itu dilakukan karena itu adalah bentuk kasih sayang orang tua. Sang anak menjadi sosok yang penyendiri, lama kelamaan dirinya mulai sering berimajinasi bahwa ia adalah sesuatu yang bukan dirinya, agar ia tidak perlu merasakan pahitnya penderitaan. Cerita ini berakhir dengan sang anak yang di sekolahnya, diam-diam mencuri sebilah pisau di kantin sekolah dan pada malamnya, ia seperti dibisikkan oleh benda-benda di sekelilingnya untuk menggunakan pisau tersebut. Sang anak akhirnya membunuh kedua orangtuanya sendiri, tetapi suara-suara kembali membisikannya untuk memotong tangan kirinya yang telah menghunjamkan pisau di tubuh Melati dan Koentoro. Iapun memotong tangan berikut setengah lengan kirinya.
 ## Cerita seorang pematung
 Dinarasikan lewat narasi orang ketiga, yaitu seorang pematung bernama Gambir. Ini adalah cerita sentral dari novel ini.

@@ -2,7 +2,7 @@
 title: Surat Izin Mengemudi Indonesia
 category: Surat izin mengemudi
 summary: Di Indonesia, surat izin mengemudi (SIM) merupakan bukti registrasi dan identifikasi yang diberikan oleh Korps Lalu Lintas Kepolisian Negara Republik Indonesia (Korlantas Polri) kepada seseorang yang telah memenuhi persyaratan administrasi,
-tags: surat izin mengemudi, administrasi kendaraan bermotor di indonesia, perizinan, surat, mengemudi
+tags: administrasi kendaraan bermotor di indonesia, perizinan, surat, mengemudi
 ---
 
 Di Indonesia, surat izin mengemudi (SIM) merupakan bukti registrasi dan identifikasi yang diberikan oleh Korps Lalu Lintas Kepolisian Negara Republik Indonesia (Korlantas Polri) kepada seseorang yang telah memenuhi persyaratan administrasi, sehat jasmani dan rohani, memahami peraturan lalu lintas, dan terampil mengemudikan kendaraan bermotor. Setiap orang yang mengemudikan kendaraan bermotor wajib memiliki SIM sesuai dengan jenis kendaraan bermotor yang dikemudikan. Orang yang kedapatan tidak membawa SIM saat berkendara dapat dikenakan tilang.

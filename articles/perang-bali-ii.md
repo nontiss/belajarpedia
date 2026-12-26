@@ -2,7 +2,7 @@
 title: Perang Bali II
 category: Perang yang melibatkan Belanda
 summary: Perang Bali II disebut juga Perang Jagaraga terjadi pada tahun 1848. Perang tersebut berlangsung antara pasukan Belanda melawan pasukan Bali.
-tags: perang yang melibatkan belanda, hindia belanda dalam tahun 1848, perang
+tags: hindia belanda dalam tahun 1848, perang
 ---
 
 Perang Bali II disebut juga Perang Jagaraga terjadi pada tahun 1848. Perang tersebut berlangsung antara pasukan Belanda melawan pasukan Bali. Belanda memanfaatkan isu hak tawan karang, di mana raja-raja Bali dapat merampas kapal yang karam di perairannya, yang tak dapat disetujui oleh hukum internasional.

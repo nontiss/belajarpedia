@@ -1,11 +1,11 @@
 ---
 title: M. Busyro Muqoddas
 category: Pengacara Indonesia
-summary: Muhammad Busyro Muqoddas ( ) adalah wakil ketua Komisi Pemberantasan Korupsi Indonesia yang pernah menjabat sebagai ketua Komisi Pemberantasan Korupsi Indonesia Menggantikan Ketua KPK Antasari Azhar, Busyro dilantik dan diambil sumpah oleh
-tags: pengacara indonesia, anggota komisi yudisial, ketua komisi pemberantasan korupsi, busyro, muqoddas
+summary: Muhammad Busyro Muqoddas adalah wakil ketua Komisi Pemberantasan Korupsi Indonesia yang pernah menjabat sebagai ketua Komisi Pemberantasan Korupsi Indonesia Menggantikan Ketua KPK Antasari Azhar, Busyro dilantik dan diambil sumpah oleh
+tags: anggota komisi yudisial, ketua komisi pemberantasan korupsi, busyro, muqoddas
 ---
 
-Muhammad Busyro Muqoddas ( ) adalah wakil ketua Komisi Pemberantasan Korupsi Indonesia yang pernah menjabat sebagai ketua Komisi Pemberantasan Korupsi Indonesia Menggantikan Ketua KPK Antasari Azhar, Busyro dilantik dan diambil sumpah oleh Presiden RI pada 20 Desember 2010. Sebelumnya, Busyro merupakan ketua merangkap anggota Komisi Yudisial RI periode 2005-2010.
+Muhammad Busyro Muqoddas adalah wakil ketua Komisi Pemberantasan Korupsi Indonesia yang pernah menjabat sebagai ketua Komisi Pemberantasan Korupsi Indonesia Menggantikan Ketua KPK Antasari Azhar, Busyro dilantik dan diambil sumpah oleh Presiden RI pada 20 Desember 2010. Sebelumnya, Busyro merupakan ketua merangkap anggota Komisi Yudisial RI periode 2005-2010.
 ## Riwayat Hidup
 ## Pendidikan
 M. Busyro Muqoddas lulus Sarjana Hukum dari Fakultas Hukum Universitas Islam Indonesia pada tahun 1977. Ia pernah menjadi anggota Majelis Permusyawaratan Mahasiswa Universitas Islam Indonesia (MPM UII) Sekarang sudah menjadi Dewan Permusyawaratan Mahasiswa Universitas Islam Indonesia (DPM UII).
@@ -21,7 +21,7 @@ Pada 25 November 2010, Busyro Muqoddas terpilih sebagai pimpinan Komisi Pemberan
 Pada tanggal 20 Desember 2010, Busyro Muqoddas dilantik oleh Presiden Indonesia menjadi ketua Komisi Pemberantasan Korupsi. Busyro Muqoddas menggantikan Antasari Azhar. Selama menjabat sebagai ketua, Busyro Muqoddas sering memberikan kritik kepada Dewan Perwakilan Rakyat Republik Indonesia. Salah satunya mengenai hedonisme para anggota DPR RI.
 Pada tanggal 2 Desember 2011, diadakan pemilihan pimpinan Komisi Pemberantasan Korupsi. Calon ketuanya ada dua yakni Abraham Samad dan Busyro Muqoddas. Dalam pemilihan ini, Abraham Samad terpilih menjadi Ketua KPK dengan perolehan suar sebanyak 43 suara. Sedangkan Busyro Muqoddas terpilih menjadi Wakil Ketua Komisi Pemberantasan Korupsi karena hanya memperoleh 5 suara. Penggantian posisi Busyro Muqoddas dari ketua menjadi wakil ketua dimulai sejak pelantikan Abraham Samad sebagai ketua KPK pada tanggal 16 Desember 2011. Jabatan Busyro Muqoddas sebagai Wakil Ketua Komisi Pemberantasan Korupsi berakhir pada tahun 2014. Posisinya digantikan oleh Indriyanto Seno Adji sebagai pelaksana tugas untuk periode tahun 2015.
 ## Penghargaan
-Bapak dari tiga anak ini pernah mengikuti Pelatihan Investigasi Pelanggaran HAM Berat (2004) dan peserta pra-pelatihan internasional dalam bidang Human Rights, Conflict Transformation and Peace Promotion in Norwegia yang diselenggarakan oleh Dirjen Perlindungan HAM, Departemen Hukum dan HAM RI bersama dengan Institute of Human Rights , University of Oslo Norwegia, di Bogor (2004). Busyro yang memiliki hobi membaca buku dan olahraga, pada 2008 meraih penghargaan Bung Hatta Anti Corruption Award (BHACA).
+Bapak dari tiga anak ini pernah mengikuti Pelatihan Investigasi Pelanggaran HAM Berat (2004) dan peserta pra-pelatihan internasional dalam bidang Human Rights, Conflict Transformation and Peace Promotion in Norwegia yang diselenggarakan oleh Dirjen Perlindungan HAM, Departemen Hukum dan HAM RI bersama dengan Institute of Human Rights, University of Oslo Norwegia, di Bogor (2004). Busyro yang memiliki hobi membaca buku dan olahraga, pada 2008 meraih penghargaan Bung Hatta Anti Corruption Award (BHACA).
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/M._Busyro_Muqoddas

@@ -1,12 +1,12 @@
 ---
 title: Poligami
 category: Pernikahan
-summary: Poligami (dari bahasa Yunani Akhir ( ) yang artinya "perkawinan dengan banyak pasangan") adalah praktik menikah dengan banyak pasangan. Para sosiolog menyebut bahwa seorang pria yang menikah dengan lebih dari satu istri disebut poligini.
-tags: pernikahan, agama dan politik, poligami
+summary: Poligami (dari bahasa Yunani Akhir yang artinya "perkawinan dengan banyak pasangan") adalah praktik menikah dengan banyak pasangan. Para sosiolog menyebut bahwa seorang pria yang menikah dengan lebih dari satu istri disebut poligini.
+tags: agama dan politik, poligami
 ---
 
-Poligami (dari bahasa Yunani Akhir ( ) yang artinya "perkawinan dengan banyak pasangan") adalah praktik menikah dengan banyak pasangan. Para sosiolog menyebut bahwa seorang pria yang menikah dengan lebih dari satu istri disebut poligini. Sedangkan seorang perempuan yang menikah dengan lebih dari satu suami disebut poliandri. Dalam sosiobiologi dan zoologi, peneliti menggunakan poligami dalam arti luas yang berarti segala bentuk perkawinan ganda.
-Berbeda dengan poligami, monogami adalah perkawinan yang hanya terdiri dari dua pihak. Seperti halnya "monogami", istilah "poligami" sering digunakan dalam pengertian de facto , diterapkan terlepas dari apakah suatu negara mengakui hubungan tersebut. Di banyak negara, undang-undang hanya mengakui perkawinan monogami (seseorang hanya boleh memiliki satu pasangan, sedangkan bigami adalah ilegal), tetapi perselingkuhan bukan merupakan tindak pidana, sehingga menyebabkan situasi de facto poligami dilakukan tanpa pengakuan hukum bagi “pasangan” non-resmi."
+Poligami (dari bahasa Yunani Akhir yang artinya "perkawinan dengan banyak pasangan") adalah praktik menikah dengan banyak pasangan. Para sosiolog menyebut bahwa seorang pria yang menikah dengan lebih dari satu istri disebut poligini. Sedangkan seorang perempuan yang menikah dengan lebih dari satu suami disebut poliandri. Dalam sosiobiologi dan zoologi, peneliti menggunakan poligami dalam arti luas yang berarti segala bentuk perkawinan ganda.
+Berbeda dengan poligami, monogami adalah perkawinan yang hanya terdiri dari dua pihak. Seperti halnya "monogami", istilah "poligami" sering digunakan dalam pengertian de facto, diterapkan terlepas dari apakah suatu negara mengakui hubungan tersebut. Di banyak negara, undang-undang hanya mengakui perkawinan monogami (seseorang hanya boleh memiliki satu pasangan, sedangkan bigami adalah ilegal), tetapi perselingkuhan bukan merupakan tindak pidana, sehingga menyebabkan situasi de facto poligami dilakukan tanpa pengakuan hukum bagi “pasangan” non-resmi."
 ## Jenis poligami
 Terdapat tiga bentuk poligami, yaitu:
 - Poligini, yaitu praktik dengan seorang laki-laki mempunyai banyak istri.
@@ -17,9 +17,9 @@ Ketiga bentuk poligami tersebut ditemukan dalam sejarah, tetapi poligini merupak
 ## Hindu
 Poligini dan poliandri dilakukan oleh sekalangan masyarakat Hindu pada zaman dulu. Namun, pada praktiknya dalam sejarah, hanya raja dan kasta tertentu yang melakukan poligami. Poligami mungkin juga terjadi karena terpaksa yang dilakukan karena berbagai alasan, misalnya karena tidak mempunyai keturunan atau tujuan politik Raja-Raja Hindu.
 ## Kitab Hindu
-Kitab-kitab Hindu secara jelas melarang poligami. Manawa Dharmasastra yang digunakan sebagai pegangan hukum Hindu, Buku ke-3 ( Tritiyo ‘dhayayah ) pasal 5 berbunyi:
-- " Asapinda ca ya matura, sagotra ca ya pituh, sa prasasta dwijatinam, dara karmani maithune ."
-- "Seorang gadis yang bukan sapinda dari garis-garis ibu, juga tidak dari keluarga yang sama dari garis bapak dianjurkan untuk dapat dikawini oleh seorang lelaki dwijati ."
+Kitab-kitab Hindu secara jelas melarang poligami. Manawa Dharmasastra yang digunakan sebagai pegangan hukum Hindu, Buku ke-3 (Tritiyo ‘dhayayah) pasal 5 berbunyi:
+- " Asapinda ca ya matura, sagotra ca ya pituh, sa prasasta dwijatinam, dara karmani maithune."
+- "Seorang gadis yang bukan sapinda dari garis-garis ibu, juga tidak dari keluarga yang sama dari garis bapak dianjurkan untuk dapat dikawini oleh seorang lelaki dwijati."
 Tafsirnya adalah, perkawinan yang dianjurkan adalah antara satu orang gadis dan satu orang lelaki di mana keduanya tidak mempunyai hubungan darah yang dekat. Istilah dwijati ditafsirkan sebagai seorang lelaki yang telah menyelesaikan pelajaran (kuliah) dan mendapat pekerjaan atau mandiri.
 Buddha Sidharta Gautama tidak menetapkan hukum religius yang berkaitan dengan kehidupan rumah tangga, melainkan memberikan nasihat tentang bagaimana menjalani kehidupan rumah tangga yang terpuji. Walaupun Buddha tidak menyebutkan apa pun tentang jumlah istri yang dapat dimiliki seorang pria, ia dengan tegas menyatakan bahwa seorang pria yang telah menikah kemudian pergi ke wanita lainnya yang tidak dalam ikatan perkawinan, hal tersebut dapat menjadi sebab keruntuhannya sendiri. Ia akan menghadapi berbagai masalah dan rintangan lainnya.
 ## Kristiani

@@ -2,7 +2,7 @@
 title: Kabupaten Tolitoli
 category: Kabupaten Tolitoli
 summary: Kabupaten Tolitoli adalah salah satu kabupaten di Provinsi Sulawesi Tengah, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Baolan.
-tags: kabupaten tolitoli, kabupaten, tolitoli
+tags: kabupaten, tolitoli
 ---
 
 Kabupaten Tolitoli adalah salah satu kabupaten di Provinsi Sulawesi Tengah, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Baolan. Kabupaten ini memiliki luas wilayah 4.079,77 km2, dan berpenduduk sebanyak 242.783 jiwa pada akhir 2024.

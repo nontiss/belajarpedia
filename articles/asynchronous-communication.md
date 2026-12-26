@@ -2,7 +2,7 @@
 title: Asynchronous communication
 category: Synchronization
 summary: In telecommunications, asynchronous communication is transmission of data, generally without the use of an external clock signal, where data can be transmitted intermittently rather than in a steady stream.
-tags: synchronization, telecommunications techniques, asynchronous, communication
+tags: telecommunications techniques, asynchronous, communication
 ---
 
 In telecommunications, asynchronous communication is transmission of data, generally without the use of an external clock signal, where data can be transmitted intermittently rather than in a steady stream. Any timing required to recover data from the communication symbols is encoded within the symbols.

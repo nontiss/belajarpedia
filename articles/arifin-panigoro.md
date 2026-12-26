@@ -1,11 +1,11 @@
 ---
 title: Arifin Panigoro
 category: Wirausahawan minyak dan gas Indonesia
-summary: Arifin Panigoro ( ) adalah seorang Politisi dan pengusaha Indonesia berdarah Gorontalo yang dijuluki "Raja Minyak Indonesia". Orang tuanya berasal dari Gorontalo yang merantau ke Pulau Jawa sebelum kemerdekaan.
-tags: wirausahawan minyak dan gas indonesia, wirausahawan konstruksi indonesia, wirausahawan manufaktur indonesia, arifin, panigoro
+summary: Arifin Panigoro adalah seorang Politisi dan pengusaha Indonesia berdarah Gorontalo yang dijuluki "Raja Minyak Indonesia". Orang tuanya berasal dari Gorontalo yang merantau ke Pulau Jawa sebelum kemerdekaan.
+tags: wirausahawan konstruksi indonesia, wirausahawan manufaktur indonesia, arifin, panigoro
 ---
 
-Arifin Panigoro ( ) adalah seorang Politisi dan pengusaha Indonesia berdarah Gorontalo yang dijuluki "Raja Minyak Indonesia". Orang tuanya berasal dari Gorontalo yang merantau ke Pulau Jawa sebelum kemerdekaan. Keluarga besar Panigoro berasal dari Potanga sebuah Desa di wilayah Kabupaten Gorontalo, Provinsi Gorontalo.
+Arifin Panigoro adalah seorang Politisi dan pengusaha Indonesia berdarah Gorontalo yang dijuluki "Raja Minyak Indonesia". Orang tuanya berasal dari Gorontalo yang merantau ke Pulau Jawa sebelum kemerdekaan. Keluarga besar Panigoro berasal dari Potanga sebuah Desa di wilayah Kabupaten Gorontalo, Provinsi Gorontalo.
 Arifin Panigoro dikenal sebagai pendiri dan pemilik MedcoEnergi yaitu perusahaan pertambangan minyak dan gas bumi swasta terbesar di Indonesia. Saat ini, ia turut bergabung dalam mendirikan partai baru yang bernama Partai Demokrasi Pembaruan bersama dengan Sophan Sophiaan, Laksamana Sukardi, Roy B.B. Janis, Sukowaluyo Mintorahardjo, Noviantika Nasution, Didi Supriyanto, Tjiandra Wijaya, Postdam Hutasoit, dan RO Tambunan. Sebelumnya, ia pernah bergabung dengan PDI-P.
 ## Pendidikan
 - SR Bandung (1957)
@@ -19,7 +19,7 @@ Perkenalannya lebih mendalam dengan dunia politik adalah ketika partai-partai ba
 ## Kehidupan pribadi
 ## Keluarga
 Keluarga besar Panigoro berasal dari Provinsi Gorontalo, sebuah provinsi di bagian utara pulau Sulawesi. Panigoro itu sendiri merupakan salah satu Marga Gorontalo asli yang tercatat telah digunakan sejak lama di Gorontalo.
-Jusuf Panigoro yang beretnis Gorontalo (Ayah dari Arifin Panigoro) kemudian memutuskan untuk merantau ke Bandung untuk berdagang kopiah. Dari usaha kopiah, bisnis keluarga Panigoro semakin sukses dan terus berkembang, mulai dari agen penjualan barang elektronik Phillips hingga produk tekstil Ratatex . Jusuf Panigoro menikah dengan Soehanna dan kemudian dikaruniai 11 orang anak, dimana salah satunya adalah Arifin Panigoro itu sendiri.
+Jusuf Panigoro yang beretnis Gorontalo (Ayah dari Arifin Panigoro) kemudian memutuskan untuk merantau ke Bandung untuk berdagang kopiah. Dari usaha kopiah, bisnis keluarga Panigoro semakin sukses dan terus berkembang, mulai dari agen penjualan barang elektronik Phillips hingga produk tekstil Ratatex. Jusuf Panigoro menikah dengan Soehanna dan kemudian dikaruniai 11 orang anak, dimana salah satunya adalah Arifin Panigoro itu sendiri.
 ## Olahraga
 Di dunia olahraga, Arifin turut berkontribusi dalam persepak bolaan nasional. Ia menghelat turnamen Piala Medco dan tercatat sebagai penggagas Liga Primer Indonesia (LPI).
 ## Filmografi

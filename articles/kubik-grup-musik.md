@@ -2,7 +2,7 @@
 title: Kubik (grup musik)
 category: Grup musik rok alternatif Indonesia
 summary: Kubik berdiri sejak tahun 1995, dengan formasi Lusi Mersiana alias Deluciva (bas, vokal), FX. Adam Joswara alias Vladvamp (gitar, vokal), dan Iman Taufik (drums).
-tags: grup musik rok alternatif indonesia, grup musik indonesia, grup musik tahun 1990-an, kubik, musik
+tags: grup musik indonesia, grup musik tahun 1990-an, kubik, musik
 ---
 
 Kubik berdiri sejak tahun 1995, dengan formasi Lusi Mersiana alias Deluciva (bas, vokal), FX. Adam Joswara alias Vladvamp (gitar, vokal), dan Iman Taufik (drums). Pada awalnya ada satu personel lagi yaitu Vict yang menjadi vokalis tetapi akhirnya harus mengundurkan diri karena kepindahannya ke kota lain untuk meneruskan studinya, maka dari itu posisi vokalis diambil alih oleh Lusi dan Adam. Semenjak itu mereka terus bereksperimen dan membuat lagu di studio milik Iman, sampai terkumpul sekitar 20 lagu, yang akhirnya dirangkum menjadi 10 lagu.

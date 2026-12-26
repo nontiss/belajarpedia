@@ -2,10 +2,10 @@
 title: Kabupaten Kupang
 category: Kabupaten Kupang
 summary: Kabupaten Kupang adalah salah satu kabupaten di provinsi Nusa Tenggara Timur, Indonesia. Ibu kota kabupaten ini berlokasi di Kota Oelamasi sejak 22 Oktober 2010, setelah sebelumnya berlokasi di Kota Kupang sejak tahun 1958.
-tags: kabupaten kupang, kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, kupang
+tags: kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, kupang
 ---
 
-Kabupaten Kupang adalah salah satu kabupaten di provinsi Nusa Tenggara Timur, Indonesia. Ibu kota kabupaten ini berlokasi di Kota Oelamasi sejak 22 Oktober 2010, setelah sebelumnya berlokasi di Kota Kupang sejak tahun 1958. Penduduk kabupaten Kupang tahun 2020 berjumlah 379.464 jiwa, dengan kepadatan 72 jiwa/km 2 , dan pada pertengahan tahun 2024 berjumlah 390.210 jiwa.
+Kabupaten Kupang adalah salah satu kabupaten di provinsi Nusa Tenggara Timur, Indonesia. Ibu kota kabupaten ini berlokasi di Kota Oelamasi sejak 22 Oktober 2010, setelah sebelumnya berlokasi di Kota Kupang sejak tahun 1958. Penduduk kabupaten Kupang tahun 2020 berjumlah 379.464 jiwa, dengan kepadatan 72 jiwa/km 2, dan pada pertengahan tahun 2024 berjumlah 390.210 jiwa.
 ## Sejarah
 Pada mulanya, Pemerintah Daerah Kabupaten Kupang ingin dibangun di kota kecil Sulamu yang berjarak 70 kilometer di sebelah Timur laut kota Kupang.
 ## Geografis
@@ -23,7 +23,7 @@ Per tanggal 29 Oktober 2009, Kabupaten Kupang memiliki batas-batas wilayah sebag
 Secara topografis, relief muka tanah di wilayah Kabupaten Kupang didominasi wilayah perbukitan dan dataran tinggi, yang kemudian disusul wilayah dataran rendah dan pesisir. Berdasarkan tingkat kemiringan lereng, wilayah Kabupaten Kupang dominan berlereng agak curam hingga curam (15%-40%) yang luasnya adalah 3.247,71 km2, kemudian disusul kemiringan lereng datar hingga landai (0-15%) yang luasnya adalah 2.316,07 km2, dan diikuti oleh tingkat kemiringan lereng sangat curam (>40%) yang luasnya adalah 1.374,94 km2.
 Berdasarkan ketinggian permukaan tanah, wilayah Kabupaten Kupang sebagian besar adalah wilayah perbukitan dan dataran tinggi (ketinggian 150-500 mdpl) yang luasnya adalah 3.019,60 km2, kemudian disusul wilayah dataran rendah dan pesisir (ketinggian 0-150 mdpl) yang luasnya adalah 2.574,03 km2, kemudian diikuti oleh wilayah pegunungan (ketinggian >500 mdpl) yang luasnya adalah 745,09 km2.
 ## Iklim
-Seperti wilayah lain di Nusa Tenggara Timur, Kabupaten Kupang beriklim sabana tropis ( Aw ) dengan dua musim, yakni musim kemarau yang panjang dan musim hujan yang relatif singkat. Suhu udara di wilayah Kabupaten Kupang bervariasi berdasarkan tingkat elevasi atau ketinggian muka tanah, tetapi pada umumnya suhu udara di Kabupaten Kupang berkisar antara 20°–34 °C dengan tingkat kelembapan antara 64–83%.
+Seperti wilayah lain di Nusa Tenggara Timur, Kabupaten Kupang beriklim sabana tropis (Aw) dengan dua musim, yakni musim kemarau yang panjang dan musim hujan yang relatif singkat. Suhu udara di wilayah Kabupaten Kupang bervariasi berdasarkan tingkat elevasi atau ketinggian muka tanah, tetapi pada umumnya suhu udara di Kabupaten Kupang berkisar antara 20°–34 °C dengan tingkat kelembapan antara 64–83%.
 Musim penghujan di wilayah Kabupaten Kupang berlangsung cukup singkat, yaitu pada periode bulan-bulan basah Desember–Maret dengan rerata curah hujan lebih dari 170 mm per bulan. Sementara bulan-bulan lainnya terbilang kering dengan curah hujan yang sangat rendah. Curah hujan tahunan di wilayah ini berkisar antara 800–1400 mm per tahun dengan jumlah hari hujan bervariasi antara 60–120 hari hujan.
 ## Pemerintahan
 ## Kepala daerah

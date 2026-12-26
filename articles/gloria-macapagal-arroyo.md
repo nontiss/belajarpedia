@@ -2,7 +2,7 @@
 title: Gloria Macapagal-Arroyo
 category: Presiden Filipina
 summary: Maria Gloria Macaraeg Macapagal-Arroyo (lahir 5 April 1947) adalah politikus dan ekonom Filipina yang menjabat sebagai anggota Dewan Perwakilan Rakyat dari daerah pemilihan II Pampanga sejak 2022.
-tags: presiden filipina, wakil presiden filipina, ketua dewan perwakilan filipina, gloria, macapagal
+tags: wakil presiden filipina, ketua dewan perwakilan filipina, gloria, macapagal
 ---
 
 Maria Gloria Macaraeg Macapagal-Arroyo (lahir 5 April 1947) adalah politikus dan ekonom Filipina yang menjabat sebagai anggota Dewan Perwakilan Rakyat dari daerah pemilihan II Pampanga sejak 2022. Ia juga menjabat sebagai ketua Komite Pengentasan Kemiskinan Dewan Perwakilan sejak Agustus 2025.

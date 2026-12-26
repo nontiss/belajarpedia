@@ -1,12 +1,12 @@
 ---
 title: Samudra
 category: Samudra
-summary: Samudra ( ; bentuk tidak baku: samudera ) adalah laut yang luas dan merupakan massa air asin yang sambung-menyambung meliputi permukaan bumi yang dibatasi oleh benua ataupun kepulauan yang besar.
-tags: samudra, ekosistem bahari, perairan
+summary: Samudra (bentuk tidak baku: samudera) adalah laut yang luas dan merupakan massa air asin yang sambung-menyambung meliputi permukaan bumi yang dibatasi oleh benua ataupun kepulauan yang besar.
+tags: ekosistem bahari, perairan
 ---
 
-Samudra ( ; bentuk tidak baku: samudera ) adalah laut yang luas dan merupakan massa air asin yang sambung-menyambung meliputi permukaan bumi yang dibatasi oleh benua ataupun kepulauan yang besar.
-Samudra melingkupi 71% permukaan bumi, dengan luas wilayah sekitar 361 juta km 2 . Sedangkan isi samudra memiliki volume sekitar 1.370 juta km3, dengan kedalaman rata-rata 3.790 meter. Bagian yang lebih kecil dari samudra adalah laut, selat, dan teluk.
+Samudra (bentuk tidak baku: samudera) adalah laut yang luas dan merupakan massa air asin yang sambung-menyambung meliputi permukaan bumi yang dibatasi oleh benua ataupun kepulauan yang besar.
+Samudra melingkupi 71% permukaan bumi, dengan luas wilayah sekitar 361 juta km 2. Sedangkan isi samudra memiliki volume sekitar 1.370 juta km3, dengan kedalaman rata-rata 3.790 meter. Bagian yang lebih kecil dari samudra adalah laut, selat, dan teluk.
 ## Pembagian
 ## Samudra Pasifik
 Samudra Pasifik merupakan samudra terbesar dari semua samudra, kira-kira 13 kali luas Samudra Arktik. Samudra Pasifik merupakan samudra terluas di dunia dengan luas 28% dari seluruh perairan bumi. Samudra ini memiliki sekitar 20.000-30.000 pulau, dan dikelilingi oleh "Cincin Api" di mana patahan tektonik bumi sering bergeser ke dalam dasar samudra yang menyebabkan tingginya aktivitas gunung berapi dan gempa bumi.

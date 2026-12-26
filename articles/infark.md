@@ -1,11 +1,11 @@
 ---
 title: Infark
 category: Penyakit kardiovaskular
-summary: Infark ( ) adalah nekrosis iskemik pada satu tempat di otak, karena perubahan sirkulasi darah, atau kurangnya pasokan oksigen. Infark biasanya terjadi karena penyumbatan aliran pembuluh nadi dan kadang bisa terjadi pada pembuluh balik.
-tags: penyakit kardiovaskular, infark
+summary: Infark adalah nekrosis iskemik pada satu tempat di otak, karena perubahan sirkulasi darah, atau kurangnya pasokan oksigen. Infark biasanya terjadi karena penyumbatan aliran pembuluh nadi dan kadang bisa terjadi pada pembuluh balik.
+tags: infark
 ---
 
-Infark ( ) adalah nekrosis iskemik pada satu tempat di otak, karena perubahan sirkulasi darah, atau kurangnya pasokan oksigen. Infark biasanya terjadi karena penyumbatan aliran pembuluh nadi dan kadang bisa terjadi pada pembuluh balik.
+Infark adalah nekrosis iskemik pada satu tempat di otak, karena perubahan sirkulasi darah, atau kurangnya pasokan oksigen. Infark biasanya terjadi karena penyumbatan aliran pembuluh nadi dan kadang bisa terjadi pada pembuluh balik.
 Sumbatan bisa saja terjadi secara pelan atau cepat. Sumbatan sering terjadi karena embolus dan trombus.
 Infark menurut bentuknya dapat dibagi menjadi:
 - Infark anemik, terjadi karena penyumbatan pembuluh nadi dan pada alat tubuh padat seperti jantung dan ginjal;
@@ -15,11 +15,11 @@ Paling tidak terdapat 20 sindrom akibat infark lakunar, yang telah diteliti dan 
 ## Infark splenik
 Menurut etiologi, infark splenik meliputi kelainan hematologik seperti anemia (53%), leukositosis (49%), dan trombositosis (7%); kelainan tromboembolik; dan endokarditis bakterial.
 ## Infark otot lurik
-Infark otot lurik merupakan komplikasi yang sangat jarang terjadi oleh karena penyakit diabetes mellitus yang tidak mendapatkan perawatan sehingga menyebabkan multiple end organ microvascular sequelae , dan nefropati. Simtoma klinis infark otot lurik berupa nekrosis pada sel otot dan edema, juga dapat ditimbulkan oleh tromboflebitis, rabdomiolisis atau piomiositis.
+Infark otot lurik merupakan komplikasi yang sangat jarang terjadi oleh karena penyakit diabetes mellitus yang tidak mendapatkan perawatan sehingga menyebabkan multiple end organ microvascular sequelae, dan nefropati. Simtoma klinis infark otot lurik berupa nekrosis pada sel otot dan edema, juga dapat ditimbulkan oleh tromboflebitis, rabdomiolisis atau piomiositis.
 ## Infark miokardial
 Penyakit ini merupakan salah satu penyakit jantung yang banyak menimbulkan kematian, bahkan sering kali menimbulkan kematian mendadak bila tidak segera mendapatkan penanganan serta pengobatan yang tepat dan cepat. Infark miokard akut atau disebut juga dengan AMI (akut miokard infark) adalah sebuah kondisi kematian pada miokard (otot jantung) akibat dari aliran darah ke bagian otot jantung terhambat atau juga terganggu. Infark miokard akut ini disebabkan adanya penyempitan ataupun sumbatan pembuluh darah koroner. Dan pembuluh darah koroner ini adalah pembuluih darah yang memberikan makan serta nutrisi ke otot jantung untuk menjalankan fungsinya.
 Etiologi
-Pada umumnya etiologi dari infark miokard akut didasari oleh adanya aterosklerotik pembuluh darah koroner. Nekrosis miokard akut hampir selalu terjadi akibat penyumbatan total arteri koronaria oleh trombus yang terbentuk pada plak aterosklerosis yang tidak stabil, juga sering mengikuti ruptur plak pada arteri koroner dengan stenosis ringan ( 50-60% )
+Pada umumnya etiologi dari infark miokard akut didasari oleh adanya aterosklerotik pembuluh darah koroner. Nekrosis miokard akut hampir selalu terjadi akibat penyumbatan total arteri koronaria oleh trombus yang terbentuk pada plak aterosklerosis yang tidak stabil, juga sering mengikuti ruptur plak pada arteri koroner dengan stenosis ringan (50-60%)
 Kerusakan miokard terjadi dari endokardium ke epikardium, menjadi komplet dan irreversibel dalam 3 – 4 jam. Secara morfologis, infark miokard akut ini dapat terjadi secara transmural atau subendocardial. Akut Miokard Infark transmural mengenai seluruh bagian dari dinding miokard dan juga terjadi pada daerah distribusi suatu arteri koroner. Sebaliknya pada kejadian Akut Miokard Infark subendocardial nekrosis terjadi hanya pada bagian dalam dinding ventrikel jantung.
 Infark miokard akut ini pada dasarnya terjadi bila suplai oksigen yang tidak sesuai dengan kebutuhan dan tidak tertangani dengan baik sehingga hal tersebut bisa menyebabkan kematian daripada sel-sel jantung.
 Gangguan oksigenasi dapat terjadi karena beberapa faktor dan diantaranya yaitu:

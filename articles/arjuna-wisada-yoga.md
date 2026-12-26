@@ -1,14 +1,14 @@
 ---
 title: Arjuna Wisada Yoga
 category: Bhagawadgita
-summary: Arjuna Wisada Yoga adalah sebuah bab dalam kitab Bhagawadgita . Bab ini menceritakan keragu-raguan dalam diri Arjuna, setelah ia menyaksikan saudara, guru, sahabat dan kerabatnya yang siap untuk bertempur di Kurukshetra.
-tags: bhagawadgita, arjuna, wisada
+summary: Arjuna Wisada Yoga adalah sebuah bab dalam kitab Bhagawadgita. Bab ini menceritakan keragu-raguan dalam diri Arjuna, setelah ia menyaksikan saudara, guru, sahabat dan kerabatnya yang siap untuk bertempur di Kurukshetra.
+tags: arjuna, wisada
 ---
 
-Arjuna Wisada Yoga adalah sebuah bab dalam kitab Bhagawadgita . Bab ini menceritakan keragu-raguan dalam diri Arjuna, setelah ia menyaksikan saudara, guru, sahabat dan kerabatnya yang siap untuk bertempur di Kurukshetra. Ia menyadari dampak peperangan yang akan terjadi, dan dianggap bertentangan dengan ajaran Dharma. Bab ini juga menggambaran situasi dan kondisi yang berlangsung menjelang perang di Kurukshetra.
+Arjuna Wisada Yoga adalah sebuah bab dalam kitab Bhagawadgita. Bab ini menceritakan keragu-raguan dalam diri Arjuna, setelah ia menyaksikan saudara, guru, sahabat dan kerabatnya yang siap untuk bertempur di Kurukshetra. Ia menyadari dampak peperangan yang akan terjadi, dan dianggap bertentangan dengan ajaran Dharma. Bab ini juga menggambaran situasi dan kondisi yang berlangsung menjelang perang di Kurukshetra.
 Pertentangan ajaran dharma yang terjadi dalam diri Arjuna, antara lain adalah:
 - Ahimsa
-- larangan membunuh guru sebagai dosa besar ( mahāpataka )
+- larangan membunuh guru sebagai dosa besar (mahāpataka)
 - ajaran Wairagya, sebagai sistem pencapaian tujuan moksa
 - kemerosotan moral dan musnahnya tradisi leluhur, sebagai ekses terjadinya peperangan
 - kekacauan dalam sistem warnasrama-dharma termasuk persepsi timbulnya kekacauan dalam jatidharma dan dharma
@@ -20,7 +20,7 @@ Dengan melihat putra–putra Drestarastra yang telah teratur pada tempatnya siap
 "O Achyuta, tempatkanlah keretaku di antara kedua tentara itu supaya aku dapat melihat mereka yang berdiri di sini dan mempunyai keinginan untuk berperang di medan perang ini, dengan siapa aku harus mengadu jiwa. Karena aku ingin melihat mereka yang berkumpul di sini, siap untuk berperang dan berhajat, benar untuk mencapai kemenangan di dalam peperangan ini demi cinta mereka pada putra Drestarastra yang berpikiran jahat itu."
 Jadi dengan ucapan Arjuna ini, Kresna lalu menarik kereta yang terbaik ke antara dua pasukan tentara. Di sana Arjuna melihat berdiri pada kedua belah pihak, nenek–nenek, mertua–mertua dan paman–paman, kakak–kakak, dan saudara sepupu, kepunyaannya sendiri anak–anak dan cucu–cucu, teman–teman, guru–guru dan juga teman–teman yang lainnya. Jadi setelah melihat semua kaum keluarga berdiri teratur, Arjuna lalu berbicara dengan berduka–cita, diliputi dengan penuh rasa belas kasihan. Ia diliputi oleh rasa maha kasih dan menyatakan ini dalam kesedihan.
 Dukacita Arjuna:
-"O Kresna, setelah aku melihat kaum keluargaku hadir di sini, ingin berperang anggota badanku tidak berdaya lagi dan mulut menjadi kering dan rambut tak bergerak lagi. Panah Gandiwa tergelincir dari tanganku dan kulit terbakar. Juga aku tak dapat berdiri tegak dan pikiranku goncang. ...Untuk kepentingan mereka kita mengingini kerajaan, kenikmatan dan kepuasan, kini semua mereka itu pada berdiri di sini di dalam medan perang, mempertaruhkan jiwa dan kekayaannya. Guru, putra, paman dan mertua, cucu dan ipar dan keluarga lainnya. Aku tak ingin membunuh mereka, meskipun aku terbunuh olehnya."
+"O Kresna, setelah aku melihat kaum keluargaku hadir di sini, ingin berperang anggota badanku tidak berdaya lagi dan mulut menjadi kering dan rambut tak bergerak lagi. Panah Gandiwa tergelincir dari tanganku dan kulit terbakar. Juga aku tak dapat berdiri tegak dan pikiranku goncang....Untuk kepentingan mereka kita mengingini kerajaan, kenikmatan dan kepuasan, kini semua mereka itu pada berdiri di sini di dalam medan perang, mempertaruhkan jiwa dan kekayaannya. Guru, putra, paman dan mertua, cucu dan ipar dan keluarga lainnya. Aku tak ingin membunuh mereka, meskipun aku terbunuh olehnya."
 Sanjaya berkata, "Jadi setelah berbicara di medan perang, Arjuna sambil membuang panah dan busurnya lalu terhenyak di atas tempat duduk kereta dengan pikiran yang susah dan sedih."
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Arjuna_Wisada_Yoga

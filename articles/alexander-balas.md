@@ -1,11 +1,11 @@
 ---
 title: Alexander Balas
 category: 146 BC deaths
-summary: Alexander I Theopator Euergetes , who used the epitaph Balas ( ), was the ruler of the Seleucid Empire from 150 BC to August 145 BC.
-tags: 146 bc deaths, 2nd-century bc seleucid monarchs, ptolemaic dynasty, alexander, balas
+summary: Alexander I Theopator Euergetes, who used the epitaph Balas, was the ruler of the Seleucid Empire from 150 BC to August 145 BC.
+tags: 2nd-century bc seleucid monarchs, ptolemaic dynasty, alexander, balas
 ---
 
-Alexander I Theopator Euergetes , who used the epitaph Balas ( ), was the ruler of the Seleucid Empire from 150 BC to August 145 BC.
+Alexander I Theopator Euergetes, who used the epitaph Balas, was the ruler of the Seleucid Empire from 150 BC to August 145 BC.
 Picked from obscurity and supported by the neighboring Roman-allied Kingdom of Pergamon, Alexander landed in Phoenicia in 152 BC and started a civil war against Seleucid king Demetrius I Soter. Backed by mercenaries and factions of the Seleucid Empire unhappy with the existing government, he defeated Demetrius and took the crown in 150 BC. He married the princess Cleopatra Thea to seal an alliance with the neighboring Ptolemaic kingdom. His reign saw the steady retreat of the Seleucid Empire's eastern border, with important eastern satrapies such as Media being lost to the nascent Parthian Empire. In 147 BC, Demetrius II Nicator, the young son of Demetrius I, began a campaign to overthrow Balas, and civil war resumed. Alexander's ally, Ptolemaic king Ptolemy VI Philometor, moved troops into Coele-Syria to support Alexander, but then switched sides and threw his support behind Demetrius II. At the Battle of the Oenoparus River in Syria, he was defeated by Ptolemy VI and he died shortly afterward.
 ## Life
 ## Origins and mission to Rome
@@ -23,7 +23,7 @@ Alexander is not recorded to do anything of note to stem the steady erosion of S
 ## War with Demetrius II and death (147–145 BC)
 In early 147 BC Demetrius' son Demetrius II returned to Syria with a force of Cretan mercenaries led by a man called Lasthenes. Much of Coele Syria was lost to him immediately, possibly as a result of the succession of the regional commander. Jonathan attacked Demetrius's position from the south, seizing Jaffa and Ashdod, while Alexander Balas was occupied with a revolt in Cilicia. In 145 BC Ptolemy VI of Egypt invaded Syria, ostensibly in support of Alexander Balas. In practice, Ptolemy's intervention came at a heavy cost; with Alexander's permission, he took control of all the Seleucid cities along the coast, including Seleucia Pieria. He may also have started minting his own coinage in the Syrian cities. Ptolemy remarried his daughter Cleopatra Thea to Demetrius II and continued his march northward. Alexander's commanders of Antioch, Diodotus and Hierax, surrendered the city to Ptolemy.
 Alexander returned from Cilicia with his army, but Ptolemy VI and Demetrius II defeated his forces in a Battle of the Oenoparus River. Earlier, Alexander had sent his infant son Antiochus to an Arabian dynast called Zabdiel Diocles. Alexander now fled to Arabia in order to join up with Zabdiel, but he was killed. Sources disagree about whether the killer was a pair of his own generals who had decided to switch sides or Zabdiel himself. Alexander's severed head was brought to Ptolemy, who also died shortly after from wounds sustained in the battle.
-Zabdiel continued to look after Alexander's infant son Antiochus, until 145 BC when the general Diodotus declared him king, in order to serve as the figurehead of a rebellion against Demetrius II. In 130 BC, another claimant to the throne, Alexander Zabinas, would also claim to be Alexander Balas' son; almost certainly spuriously. Alexander is the title character of the oratorio Alexander Balus , written in 1747 by George Frideric Handel.
+Zabdiel continued to look after Alexander's infant son Antiochus, until 145 BC when the general Diodotus declared him king, in order to serve as the figurehead of a rebellion against Demetrius II. In 130 BC, another claimant to the throne, Alexander Zabinas, would also claim to be Alexander Balas' son; almost certainly spuriously. Alexander is the title character of the oratorio Alexander Balus, written in 1747 by George Frideric Handel.
 ## Epithets
 On some of his coins he is called "Epiphanes" (splendid, glorious) and "Nicephorus" (bringer of victory) after his pretended father and on others "Euergetes" (benefactor) and "Theopator" (of divine descent). In Septuagint it was also called "Epiphanes".
 

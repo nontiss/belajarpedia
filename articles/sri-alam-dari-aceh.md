@@ -2,7 +2,7 @@
 title: Sri Alam dari Aceh
 category: Sultan Aceh
 summary: Sri Alam Firman Syah atau Sultan Mughal adalah Sultan Aceh ke-10 yang memerintah dari tahun 1575 hingga tahun 1576, menurut Denys Lombard, ia hanya berkuasa pada tahun 1579.
-tags: sultan aceh, tokoh aceh, kesultanan aceh
+tags: tokoh aceh, kesultanan aceh
 ---
 
 Sri Alam Firman Syah atau Sultan Mughal adalah Sultan Aceh ke-10 yang memerintah dari tahun 1575 hingga tahun 1576, menurut Denys Lombard, ia hanya berkuasa pada tahun 1579. Sri Alam merupakan putera dari Sultan Alauddin al-Qahhar, Sultan Aceh ke-3, selain itu ia juga menjabat sebagai Raja Priaman atau Pariaman.

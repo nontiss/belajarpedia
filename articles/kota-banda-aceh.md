@@ -2,7 +2,7 @@
 title: Kota Banda Aceh
 category: Kota Banda Aceh
 summary: Kota Banda Aceh (bahasa Aceh Jawoë: بندر اچيه) merupakan sebuah kota sekaligus menjadi ibu kota provinsi di Provinsi Aceh, Indonesia.
-tags: kota banda aceh, kota di aceh, ibu kota provinsi di indonesia, banda
+tags: kota di aceh, ibu kota provinsi di indonesia, banda
 ---
 
 Kota Banda Aceh (bahasa Aceh Jawoë: بندر اچيه) merupakan sebuah kota sekaligus menjadi ibu kota provinsi di Provinsi Aceh, Indonesia. Sebagai pusat pemerintahan provinsi, Kota Banda Aceh menjadi pusat kegiatan ekonomi, politik, sosial dan budaya. Kota Banda Aceh juga merupakan kota Islam yang paling tua di Asia Tenggara, di mana Kota Banda Aceh merupakan ibu kota dari Kesultanan Aceh pada masa dahulunya, dan saat ini dikenal sebagai Kota Serambi Mekkah.

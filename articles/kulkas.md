@@ -1,11 +1,11 @@
 ---
 title: Kulkas
 category: Reka cipta Australia
-summary: Kulkas (serapan dari bahasa Belanda: koelkast ), juga disebut sebagai lemari es atau lemari pendingin adalah sebuah alat rumah tangga listrik yang menggunakan refrigerasi (proses pendingin) untuk mendukung proses pengawetan makanan.
-tags: reka cipta australia, kulkas, pengawetan makanan
+summary: Kulkas (serapan dari bahasa Belanda: koelkast), juga disebut sebagai lemari es atau lemari pendingin adalah sebuah alat rumah tangga listrik yang menggunakan refrigerasi (proses pendingin) untuk mendukung proses pengawetan makanan.
+tags: kulkas, pengawetan makanan
 ---
 
-Kulkas (serapan dari bahasa Belanda: koelkast ), juga disebut sebagai lemari es atau lemari pendingin adalah sebuah alat rumah tangga listrik yang menggunakan refrigerasi (proses pendingin) untuk mendukung proses pengawetan makanan. Sekitar 99,5% rumah di Amerika Serikat memiliki kulkas. Kulkas bekerja menggunakan pompa panas pengubah fase beroperasi dalam sebuah putaran refrigeration. Kulkas industri adalah kulkas yang digunakan untuk kebutuhan industri, seperti di restoran atau supermarket.
+Kulkas (serapan dari bahasa Belanda: koelkast), juga disebut sebagai lemari es atau lemari pendingin adalah sebuah alat rumah tangga listrik yang menggunakan refrigerasi (proses pendingin) untuk mendukung proses pengawetan makanan. Sekitar 99,5% rumah di Amerika Serikat memiliki kulkas. Kulkas bekerja menggunakan pompa panas pengubah fase beroperasi dalam sebuah putaran refrigeration. Kulkas industri adalah kulkas yang digunakan untuk kebutuhan industri, seperti di restoran atau supermarket.
 ## Sejarah
 Pada zaman dahulu sebelum adanya kulkas, untuk mengawetkan makanan orang-orang akan membawa makanan mereka kepinggir danau yang bersalju. Tradisi ini biasanya dilakukan oleh orang eropa yang bertujuan untuk menjaga agar bahan makanan dapat tetap awet dan tahan lama.
 ## Penemuan oleh William Cullen
@@ -20,7 +20,7 @@ untuk mensiasatinya, muncullah teknologi baru pengganti freon, yaitu teknologi H
 ## Jenis
 - Lemari es non-pembeku, lemari es jenis ini biasa digunakan pada rumah dan memiliki beberapa rak yang memungkinkan untuk menampung berbagai jenis bahan makanan, seperti sayuran, buah-buahan, daging, dan masih banyak lagi. Lemari es jenis ini biasanya terdiri dari lemari es satu pintu. Walaupun mungkin ada pula yang memiliki dua atau tiga pintu. Lemari es jenis ini disebut non freezer karena evaporator pada lemari es bisanya hanya sepertiga dari besarnya lemari es.
 - Lemari es pembeku, lemari es jenis ini dapat membekukan es dalam waktu yang relatif singkat dan hampir semua rak dalam freezer terdapat evaporator. Pada umumnya jenis lemari es freezer digunakan untuk kegiatan usaha, seperti es batu, pendingin sosis, maupun membuat es lilin.
-- Lemari es Door Glass Refrigerator , kulkas jenis ini biasa dijumpai di toko swalayan maupun di toko penjual minuman. Lemari es ini memiliki pintu yang terbuat dari kaca transparan, sehingga memungkinkan botol minuman terlihat dari luar. Temperatur yang dihasilkan lemari es kaca ini berkisar antara 9°-15° celcius. Kulkas jenis ini tidak akan membekukan minuman yang berada di dalamnya, tetapi hanya menyegarkan dan mendinginkan saja.
+- Lemari es Door Glass Refrigerator, kulkas jenis ini biasa dijumpai di toko swalayan maupun di toko penjual minuman. Lemari es ini memiliki pintu yang terbuat dari kaca transparan, sehingga memungkinkan botol minuman terlihat dari luar. Temperatur yang dihasilkan lemari es kaca ini berkisar antara 9°-15° celcius. Kulkas jenis ini tidak akan membekukan minuman yang berada di dalamnya, tetapi hanya menyegarkan dan mendinginkan saja.
 ## Prinsip kerja
 Kulkas terdiri dari lemari pendingin atau lemari pembeku atau keduanya. Sistem dua lemari ini diperkenalkan pertama kali oleh General Electric pada 1939. Beberapa kulkas sekarang dibagi menjadi empat ruang untuk penyimpanan jenis makanan yang berbeda:
 - –18 °C (–64,4 °F) (pembeku),

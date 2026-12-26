@@ -2,7 +2,7 @@
 title: Kereta api Gumarang
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Gumarang merupakan layanan kereta api penumpang kelas eksekutif dan ekonomi yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – melalui lintas utara Jawa.
-tags: kereta api penumpang bernama di indonesia, kereta api eksekutif, kereta api ekonomi, kereta, gumarang
+tags: kereta api eksekutif, kereta api ekonomi, kereta, gumarang
 ---
 
 Kereta api Gumarang merupakan layanan kereta api penumpang kelas eksekutif dan ekonomi yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi – melalui lintas utara Jawa.

@@ -2,7 +2,7 @@
 title: Ondel-ondel
 category: Jakarta
 summary: Ondel-ondel adalah bentuk pertunjukan seni khas Betawi yang sering ditampilkan dalam pesta rakyat. Tampaknya ondel-ondel memerankan leluhur atau nenek moyang yang senantiasa menjaga anak cucunya atau penduduk suatu desa.
-tags: jakarta, seni pertunjukan betawi, budaya betawi, ondel
+tags: seni pertunjukan betawi, budaya betawi, ondel
 ---
 
 Ondel-ondel adalah bentuk pertunjukan seni khas Betawi yang sering ditampilkan dalam pesta rakyat. Tampaknya ondel-ondel memerankan leluhur atau nenek moyang yang senantiasa menjaga anak cucunya atau penduduk suatu desa.
@@ -25,6 +25,6 @@ Pada umumnya, pementasan ondel-ondel diiringi oleh musik pengiring dan pencak si
 - 1 buah rebana/kecrekan yang dimainkan oleh 1 orang
 - 1 buah gong yang dimainkan oleh 1 orang
 - 1 buah kong'ahyan/tehyan yang dimainkan oleh 1 orang
-- 1 orang yang melakukan pencak silat yaitu Pencak Bunga Kembang .
+- 1 orang yang melakukan pencak silat yaitu Pencak Bunga Kembang.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Ondel-ondel

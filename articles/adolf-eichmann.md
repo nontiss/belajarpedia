@@ -1,11 +1,11 @@
 ---
 title: Adolf Eichmann
 category: Pelaku Holokaus
-summary: Otto Adolf Eichmann ( , dikenal sebagai Adolf Eichmann ) adalah Obersturmbannführer (setara dengan letnan kolonel) Schutzstaffel dan Nazi berpangkat tinggi.
-tags: pelaku holokaus, peserta konferensi wannsee, penjahat perang jerman nazi yang dihukum mati, adolf, eichmann
+summary: Otto Adolf Eichmann (dikenal sebagai Adolf Eichmann) adalah Obersturmbannführer (setara dengan letnan kolonel) Schutzstaffel dan Nazi berpangkat tinggi.
+tags: peserta konferensi wannsee, penjahat perang jerman nazi yang dihukum mati, adolf, eichmann
 ---
 
-Otto Adolf Eichmann ( , dikenal sebagai Adolf Eichmann ) adalah Obersturmbannführer (setara dengan letnan kolonel) Schutzstaffel dan Nazi berpangkat tinggi. Karena bakat organisasi dan kecakapan ideologisnya, ia ditugaskan oleh Obergruppenführer Reinhard Heydrich memfasilitasi dan mengatur logistik deportasi massal ke ghetto-ghetto dan kamp konsentrasi di Eropa Timur yang diduduki Nazi. Setelah perang ia berjalan ke Argentina menggunakan laisser-passer (sejenis paspor) yang didapatkan secara curang yang dikeluarkan oleh Palang Merah Internasional dan tinggal di sana dengan identitas palsu. Ia ditangkap oleh agen Mossad dari Israel di Argentina dan diadili di pengadilan Israel atas 15 dakwaan kriminal, termasuk kejahatan terhadap kemanusiaan dan kejahatan perang. Ia dijatuhi hukuman gantung.
+Otto Adolf Eichmann (dikenal sebagai Adolf Eichmann) adalah Obersturmbannführer (setara dengan letnan kolonel) Schutzstaffel dan Nazi berpangkat tinggi. Karena bakat organisasi dan kecakapan ideologisnya, ia ditugaskan oleh Obergruppenführer Reinhard Heydrich memfasilitasi dan mengatur logistik deportasi massal ke ghetto-ghetto dan kamp konsentrasi di Eropa Timur yang diduduki Nazi. Setelah perang ia berjalan ke Argentina menggunakan laisser-passer (sejenis paspor) yang didapatkan secara curang yang dikeluarkan oleh Palang Merah Internasional dan tinggal di sana dengan identitas palsu. Ia ditangkap oleh agen Mossad dari Israel di Argentina dan diadili di pengadilan Israel atas 15 dakwaan kriminal, termasuk kejahatan terhadap kemanusiaan dan kejahatan perang. Ia dijatuhi hukuman gantung.
 ## Kehidupan awal
 Otto Adolf Eichmann lahir pada 19 Maret 1906 di Solingen, Kekaisaran Jerman. Pada tahun 1913, keluarga Eichmann pindah ke Linz (Austria-Hungaria), di mana Adolf Eichmann dididik. Pendidikannya tidak selesai sehingga ia meninggalkan sekolah pada 1921. Ia melakoni berbagai pekerjaan, yang paling berhasil adalah wakil penjual untuk Vacuum Oil Company. Atas dorongan kawan keluarga, Ernst Kaltenbrunner, ia menjadi anggota Partai Nazi pada April 1932 (nomor NSDAP 899895). Ia dipecat dari jabatannya di Vacuum Oil Company pada tahun 1933, karena saat itu ia sudah menjadi anggota SS (nomor SS 45326).
 ## Bekerja dengan Nazi dan SS

@@ -1,11 +1,11 @@
 ---
 title: Korea Selatan
 category: Korea Selatan
-summary: Korea Selatan , atau yang dikenal dengan nama resmi Republik Korea ( ), adalah sebuah negara di Asia Timur yang meliputi wilayah selatan Semenanjung Korea.
-tags: korea selatan, negara g20, korea, selatan
+summary: Korea Selatan, atau yang dikenal dengan nama resmi Republik Korea, adalah sebuah negara di Asia Timur yang meliputi wilayah selatan Semenanjung Korea.
+tags: negara g20, korea, selatan
 ---
 
-Korea Selatan , atau yang dikenal dengan nama resmi Republik Korea ( ), adalah sebuah negara di Asia Timur yang meliputi wilayah selatan Semenanjung Korea. Di sebelah utara, Korea Selatan berbatasan dengan Korea Utara, di mana keduanya bersatu sebagai sebuah negara hingga tahun 1948. Laut Kuning di sebelah barat, Jepang berada di seberang Laut Jepang, dan Selat Korea berada di bagian tenggara. Negara ini dikenal dengan nama Hanguk (한국) oleh penduduk Korea Selatan, dan disebut Nam Chosŏn (남조선) oleh orang Korea Utara. Ibu kota Korea Selatan adalah Seoul (서울).
+Korea Selatan, atau yang dikenal dengan nama resmi Republik Korea, adalah sebuah negara di Asia Timur yang meliputi wilayah selatan Semenanjung Korea. Di sebelah utara, Korea Selatan berbatasan dengan Korea Utara, di mana keduanya bersatu sebagai sebuah negara hingga tahun 1948. Laut Kuning di sebelah barat, Jepang berada di seberang Laut Jepang, dan Selat Korea berada di bagian tenggara. Negara ini dikenal dengan nama Hanguk (한국) oleh penduduk Korea Selatan, dan disebut Nam Chosŏn (남조선) oleh orang Korea Utara. Ibu kota Korea Selatan adalah Seoul (서울).
 Penemuan arkeologis menunjukkan bahwa Semenanjung Korea telah dihuni sejak Zaman Batu Tua. Sejarah Korea dimulai dari pembentukan Dinasti Gojoseon pada 2333 SM, oleh Dangun. Setelah penyatuan Tiga Kerajaan Korea di bawah Silla pada 668 M, Korea menjadi satu di bawah Dinasti Goryeo dan Dinasti Joseon, hingga akhir Kekaisaran Korea Raya pada 1910 karena dianeksasi oleh Jepang. Setelah dilakukan Pembagian Korea oleh Uni Soviet dan Amerika Serikat pada akhir Perang Dunia Kedua, wilayah Korea akhirnya terbagi menjadi dua.
 ## Sejarah
 Korea dimulai dengan pembentukan Joseon (atau lebih sering disebut dengan Gojoseon untuk menghindari persamaan nama dengan Dinasti Joseon pada abad ke 14) pada 2333 SM oleh Dangun. Gojoseon berkembang hingga bagian utara Korea dan Manchuria. Setelah beberapa kali berperang dengan Dinasti Han Gojoseon mulai mengalami disintegrasi.
@@ -15,33 +15,33 @@ Pada tahun 1392, Taejo dari Joseon mendirikan Dinasti Joseon setelah menumbangka
 Pada awal tahun 1870-an, Jepang kembali berusaha merebut Korea yang berada dalam pengaruh Tiongkok. Pada tahun 1895, Maharani Myeongseong dibunuh oleh mata-mata Jepang. Pada tahun 1905, Jepang memaksa Korea untuk menandatangani Perjanjian Eulsa yang menjadikan Korea sebagai protektorat Jepang dan pada 1910 Jepang mulai menjajah Korea. Perjuangan rakyat Korea terhadap penjajahan Jepang dimanifestasikan dalam Pergerakan 1 Maret dengan tanpa kekerasan. Pergerakan kemerdekaan Korea yang dilakukan Pemerintahan Sementara Republik Korea lebih banyak aktif di luar Korea seperti di Manchuria, Tiongkok dan Siberia.
 Dengan menyerahnya Jepang pada tahun 1945, PBB membuat rencana administrasi bersama Uni Soviet dan Amerika Serikat, tetapi rencana tersebut tidak terlaksana. Pada tahun 1948, pemerintahan baru terbentuk: Korea demokratik (Korea Selatan) dan komunis (Korea Utara) yang dibagi oleh garis lintang 38 derajat. Pada 1950, Korea Utara menginvasi Korea Selatan yang dikenal dengan nama Perang Korea.
 ## Geografi
-Luas Korea Selatan adalah 100.339 km 2 , lebih kecil dibanding Korea Utara. Keadaan topografinya sebagian besar berbukit dan tidak rata. Pegunungan di wilayah timur umumnya menjadi hulu sungai-sungai besar, seperti sungai Han dan sungai Naktong. Sementara wilayah barat merupakan bagian rendah yang terdiri dari daratan pantai yang berlumpur. Di wilayah barat dan selatan yang terdapat banyak teluk terdapat banyak pelabuhan yang baik seperti Incheon, Yeosu, Gimhae, dan Busan.
-Korea Selatan memiliki sekitar 3.000 pulau, sebagian besar adalah pulau kecil dan tidak berpenghuni. Pulau - pulau ini tersebar dari barat hingga selatan Korea Selatan. Pulau Jeju yang terletak sekitar 100 kilometer di bagian selatan Korea Selatan adalah pulau terbesar dengan luas area 1.845 km 2 . Gunung Halla adalah gunung berapi tertinggi sekaligus sebagai titik tertinggi di Korea Selatan yang terletak di Pulau Jeju. Pulau yang terletak di wilayah paling timur Korea Selatan adalah Uileungdo dan Batu Liancourt sementara Marado dan Batu Socotra merupakan pulau yang berada paling selatan di wilayah Korea Selatan. Seperti pada negara-negara demokrasi lainnya, Korea Selatan membagi pemerintahannya dalam tiga bagian: eksekutif, yudikatif dan legislatif. Lembaga eksekutif dipegang oleh presiden yang dipilih berdasarkan hasil pemilu untuk masa jabatan 5 tahun dan dibantu oleh Perdana Menteri yang ditunjuk oleh presiden dengan persetujuan Majelis Nasional . Presiden bertindak sebagai kepala negara dan Perdana Menteri sebagai kepala pemerintahan.
+Luas Korea Selatan adalah 100.339 km 2, lebih kecil dibanding Korea Utara. Keadaan topografinya sebagian besar berbukit dan tidak rata. Pegunungan di wilayah timur umumnya menjadi hulu sungai-sungai besar, seperti sungai Han dan sungai Naktong. Sementara wilayah barat merupakan bagian rendah yang terdiri dari daratan pantai yang berlumpur. Di wilayah barat dan selatan yang terdapat banyak teluk terdapat banyak pelabuhan yang baik seperti Incheon, Yeosu, Gimhae, dan Busan.
+Korea Selatan memiliki sekitar 3.000 pulau, sebagian besar adalah pulau kecil dan tidak berpenghuni. Pulau - pulau ini tersebar dari barat hingga selatan Korea Selatan. Pulau Jeju yang terletak sekitar 100 kilometer di bagian selatan Korea Selatan adalah pulau terbesar dengan luas area 1.845 km 2. Gunung Halla adalah gunung berapi tertinggi sekaligus sebagai titik tertinggi di Korea Selatan yang terletak di Pulau Jeju. Pulau yang terletak di wilayah paling timur Korea Selatan adalah Uileungdo dan Batu Liancourt sementara Marado dan Batu Socotra merupakan pulau yang berada paling selatan di wilayah Korea Selatan. Seperti pada negara-negara demokrasi lainnya, Korea Selatan membagi pemerintahannya dalam tiga bagian: eksekutif, yudikatif dan legislatif. Lembaga eksekutif dipegang oleh presiden yang dipilih berdasarkan hasil pemilu untuk masa jabatan 5 tahun dan dibantu oleh Perdana Menteri yang ditunjuk oleh presiden dengan persetujuan Majelis Nasional. Presiden bertindak sebagai kepala negara dan Perdana Menteri sebagai kepala pemerintahan.
 Lembaga legislatif dipegang oleh dewan perwakilan yang menjabat selama 4 tahun. Pelaksanaan sidang paripurna diadakan setiap setahun sekali atau berdasarkan permintaan presiden. Sidang ini terbuka untuk umum tetapi dapat berlangsung tertutup.
 Pengadilan konstitusional menjadi lembaga tertinggi pemegang kekuasaan yudikatif yang terdiri atas 9 hakim yang direkomendasikan oleh presiden dan dewan perwakilan. Hakim akan menjabat selama enam tahun dan usianya tidak boleh melebihi 65 tahun pada saat terpilih.
 ## Pembagian administratif
-Korea Selatan terdiri dari 1 kota khusus ( Teukbyeolsi ; 특별시; 特別市), 6 Kota Metropolitan ( Gwangyeoksi ; 광역시; 廣域市), dan 9 Provinsi ( do ; 도; 道). Nama-nama di bawah ini diberikan dalam bahasa Inggris, Alihaksara yang Disempurnakan, Hangul, dan Hanja.
+Korea Selatan terdiri dari 1 kota khusus (Teukbyeolsi; 특별시; 特別市), 6 Kota Metropolitan (Gwangyeoksi; 광역시; 廣域市), dan 9 Provinsi (do; 도; 道). Nama-nama di bawah ini diberikan dalam bahasa Inggris, Alihaksara yang Disempurnakan, Hangul, dan Hanja.
 ## Kota istimewa/khusus
-- Kota Istimewa/Khusus Seoul ( Seoul Teukbyeolsi; 서울특별시; --特別市)
+- Kota Istimewa/Khusus Seoul (Seoul Teukbyeolsi; 서울특별시; --特別市)
 ## Kota khusus otonom
 - Kota khusus otonom Sejong (Sejong-do; 세종도; 世宗道)
 ## Kota metropolitan
-- Kota Metropolitan Busan ( Busan Gwangyeoksi; 부산광역시; 釜山廣域市)
-- Kota Metropolitan Daegu ( Daegu Gwangyeoksi; 대구광역시; 大邱廣域市)
-- Kota Metropolitan Incheon ( Incheon Gwangyeoksi; 인천광역시; 仁川廣域市)
-- Kota Metropolitan Gwangju ( Gwangju Gwangyeoksi; 광주광역시; 光州廣域市)
-- Kota Metropolitan Daejeon ( Daejeon Gwangyeoksi; 대전광역시; 大田廣域市)
-- Kota Metropolitan Ulsan ( Ulsan Gwangyeoksi; 울산광역시; 蔚山廣域市)
+- Kota Metropolitan Busan (Busan Gwangyeoksi; 부산광역시; 釜山廣域市)
+- Kota Metropolitan Daegu (Daegu Gwangyeoksi; 대구광역시; 大邱廣域市)
+- Kota Metropolitan Incheon (Incheon Gwangyeoksi; 인천광역시; 仁川廣域市)
+- Kota Metropolitan Gwangju (Gwangju Gwangyeoksi; 광주광역시; 光州廣域市)
+- Kota Metropolitan Daejeon (Daejeon Gwangyeoksi; 대전광역시; 大田廣域市)
+- Kota Metropolitan Ulsan (Ulsan Gwangyeoksi; 울산광역시; 蔚山廣域市)
 ## Provinsi
-- Provinsi Gyeonggi ( Gyeonggi-do; 경기도; 京畿道)
-- Provinsi Gangwon ( Gangwon-do; 강원도; 江原道)
-- Provinsi Chungcheong Utara ( Chungcheongbuk-do; 충청북도; 忠淸北道)
-- Provinsi Chungcheong Selatan ( Chungcheongnam-do; 충청남도; 忠淸南道)
-- Provinsi Jeolla Utara ( Jeollabuk-do; 전라 북도; 全羅北道)
-- Provinsi Jeolla Selatan ( Jeollanam-do; 전라 남도; 全羅南道)
-- Provinsi Gyeongsang Utara ( Gyeongsangbuk-do; 경상 북도; 慶尙北道)
-- Provinsi Gyeongsang Selatan ( Gyeongsangnam-do; 경상 남도; 慶尙南道)
-- Provinsi Jeju ( Jeju-do; 제주도; 濟州道)
+- Provinsi Gyeonggi (Gyeonggi-do; 경기도; 京畿道)
+- Provinsi Gangwon (Gangwon-do; 강원도; 江原道)
+- Provinsi Chungcheong Utara (Chungcheongbuk-do; 충청북도; 忠淸北道)
+- Provinsi Chungcheong Selatan (Chungcheongnam-do; 충청남도; 忠淸南道)
+- Provinsi Jeolla Utara (Jeollabuk-do; 전라 북도; 全羅北道)
+- Provinsi Jeolla Selatan (Jeollanam-do; 전라 남도; 全羅南道)
+- Provinsi Gyeongsang Utara (Gyeongsangbuk-do; 경상 북도; 慶尙北道)
+- Provinsi Gyeongsang Selatan (Gyeongsangnam-do; 경상 남도; 慶尙南道)
+- Provinsi Jeju (Jeju-do; 제주도; 濟州道)
 ## Hubungan luar negeri dan militer
 Korea Selatan melakukan hubungan diplomatik lebih dari 188 negara. Korea Selatan juga tergabung dalam PBB sejak tahun 1991, bersamaan dengan bergabungnya Korea Utara. Pada 1 Januari 2007, Menteri Luar Negeri Korea Selatan pada saat itu, Ban Ki-moon resmi menjadi Sekretaris Jenderal PBB menggantikan Kofi Annan. Selain itu, Korea Selatan juga menjadi mitra stratergis ASEAN sebagai anggota Asean Plus 3 dan aktif dalam forum ekonomi dunia lainnya seperti G-20, APEC dan Konferensi Tingkat Tinggi Asia Timur.
 Korea Selatan menjalin hubungan erat dengan RRT, terutama sejak Korea Selatan memutuskan hubungan dengan Republik Tiongkok. Uni Eropa menjadi mitra penting perdagangan Korea Selatan dan menjadi tujuan utama ekspor Korea Selatan. Hubungan diplomatik dengan Jepang tidak pernah dicatatkan secara formal sejak Perang Dunia II, tetapi Traktat Hubungan Dasar antara Jepang dan Korea Selatan yang ditandatangani tahun 1965 menjadi dasar utama hubungan kedua negara. Korea Selatan dan Jepang mengalami persengketaan mengenai masalah Batu Liancourt, tetapi secara administratif, kepulauan ini dimiliki oleh Korea Selatan karena Pengawal Pantai Korea Selatan bermarkas di pulau ini.
@@ -52,7 +52,7 @@ Korea Selatan memiliki ekonomi pasar dan menempat urutan kelima belas berdasarka
 Kesuksesan ekonomi Korea Selatan dicapai pada akhir 1980-an ketika PDB berkembang dari rata–rata 8% per tahun (US$2,7 miliar) pada tahun 1962 menjadi US$230 miliar pada 1989. Jumlah ini kira - kira 20 kali lipat dari Korea Utara dan sama dengan ekonomi–ekonomi menengah di Uni Eropa. Kemajuan ekonomi ini dikenal dengan nama Keajaiban di Sungai Han.
 Krisis Finansial Asia 1997 membuka kelemahan dari model pengembangan Korea Selatan, termasuk rasio utang/persamaan yang besar, pinjaman luar yang besar, dan sektor finansial yang tidak disiplin. Pertumbuhan jatuh sekitar 6,6% pada 1998, kemudian pulih dengan cepat ke 10,8% pada 1999 dan 9,2% pada 2000. Pertumbuhan kembali jatuh ke 3,3% pada 2001 karena perlambatan ekonomi dunia, ekspor yang menurun, dan persepsi bahwa pembaruan finansial dan perusahaan yang dibutuhkan tidak bertumbuh. Dipimpin oleh industri dan konstruksi, ekonomi Korea Selatan mulai bangkit pada 2002 dengan pertumbuhan sebesar 5,8%. Jumlah penduduk di bawah garis kemiskinan sebesar 15% pada tahun 2003. Indeks gini menunjukkan perbaikan, dari angka 35.8 menjadi 31.3 pada tahun 2007. semikonduktor memori, monitor layar-datar dan telepon genggam, Korea Selatan berada dalam peringkat pertama dalam pembuatan kapal, ketiga dalam produksi ban, keempat dalam serat sintetis, kelima dalam otomotif dan keenam dalam baja. Negara ini juga menempati peringkat ke tiga puluh enam dalam hal tingkat pengangguran, kesembilan belas dalam Indeks Kemudahan Berbisnis dan ketiga puluh satu dari 179 negara dalam Indeks Kebebasan Ekonomi berdasarkan data tahun 2010.
 Ekspor bergerak dalam bidang semi konduktor, peralatan telekomunikasi nirkabel, kendaraan bermotor, komputer, baja, kapal dan petrokimia dengan mitra ekspor utama RRT 21,5%, Amerika Serikat 10,9%, Jepang 6,6% dan Hong Kong 4,6%.
-Ekonomi Korea Selatan dipimpin oleh konglomerat besar yang dikenal dengan sebutan chaebol . Beberapa chaebol yang terbesar antara lain: Samsung Electronics, POSCO, Hyundai Motor Company, KB Financial Group, Korea Electric Company, Samsung Life Insurance, Shinhan Financial Group, LG Electronics, Hyundai dan LG Chem.
+Ekonomi Korea Selatan dipimpin oleh konglomerat besar yang dikenal dengan sebutan chaebol. Beberapa chaebol yang terbesar antara lain: Samsung Electronics, POSCO, Hyundai Motor Company, KB Financial Group, Korea Electric Company, Samsung Life Insurance, Shinhan Financial Group, LG Electronics, Hyundai dan LG Chem.
 ## Transportasi
 Transportasi di Korea Selatan terdiri dari kereta api, bus, kapal ferry dan penerbangan udara. Jalur kereta api terdiri dari subway yang berada di enam kota: Seoul, Busan, Daegu, Gwangju, Daejon dan Incheon. Operator kereta api Korail menyediakan pelayanan kereta api hampir keseluruh kota besar di Korea Selatan.
 Korea Selatan memiliki 103 bandar udara dengan Bandar Udara Internasional Incheon sebagai bandar terbesar. Bandar udara Incheon pernah dinobatkan sebagai bandar udara terbaik di dunia oleh Airport Council International. Bandar udara internasional lainnya yang terdapat di Korea Selatan antara lain berada di Gimpo, Busan dan Jeju.

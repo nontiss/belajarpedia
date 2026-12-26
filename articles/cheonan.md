@@ -1,11 +1,11 @@
 ---
 title: Cheonan
 category: Cheonan
-summary: Cheonan ( Cheonan-si , kadang-kadang dieja Chonan atau Ch'onan ) adalah kota yang terletak di sudut timur laut Chungcheong Selatan, sebuah provinsi di Korea Selatan, dan 83,6 km selatan ibukota, Seoul.
-tags: cheonan, kota di chungcheong selatan
+summary: Cheonan (Cheonan-si, kadang-kadang dieja Chonan atau Ch'onan) adalah kota yang terletak di sudut timur laut Chungcheong Selatan, sebuah provinsi di Korea Selatan, dan 83,6 km selatan ibukota, Seoul.
+tags: kota di chungcheong selatan
 ---
 
-Cheonan ( Cheonan-si , kadang-kadang dieja Chonan atau Ch'onan ) adalah kota yang terletak di sudut timur laut Chungcheong Selatan, sebuah provinsi di Korea Selatan, dan 83,6 km selatan ibukota, Seoul. Suhu rata-rata di kota adalah 12,5 o C, dengan tinggi tercatat 34,2 o C dan rendah tercatat -13,4 o C.
+Cheonan (Cheonan-si, kadang-kadang dieja Chonan atau Ch'onan) adalah kota yang terletak di sudut timur laut Chungcheong Selatan, sebuah provinsi di Korea Selatan, dan 83,6 km selatan ibukota, Seoul. Suhu rata-rata di kota adalah 12,5 o C, dengan tinggi tercatat 34,2 o C dan rendah tercatat -13,4 o C.
 Cheonan disebut sebagai “kota inti bangsa” karena merupakan pintu gerbang ke daerah sekitar wilayah ibukota nasional dan barat Chungcheong, serta pusat transportasi utama untuk jalan nasional (Hwy 1, 21), kereta api, dan jalan bebas hambatan (IC 1 - Gyeongbu Expressway, 25 - Honam Expressway). Pada Korail stasiun di tengah pusat kota, Gyeongbu Line utara ke selatan, dan Janghang Line meluas ke selatan-barat. Jalur darat terbuka di segala penjuru, termasuk utara ke Seoul, barat ke Asan, selatan ke Gwangju dan Daejeon, dan timur ke Daegu dan Busan.
 ## Sejarah
 Cheonan has always been a major transportation hub of Korea because of its proximity to Seoul and its location near a gap in the eastern mountain range (Charyeong Range) that allows passage through to the major southeast centers of Daegu and Busan. Cheonan’s Samgeori (meaning “3 way intersection”) park has been noted as a strategic point of transportation and a place where culture has spread for a long time. It is the place where Samnamdaero, which starts in Seoul, parts, leading one branch of the road through to the south-eastern Yeongnam region (which includes Gimcheon, Daegu, Gyeongju and Dongnae), and leading the other through Gongju and Nonsan to the Honam region (which includes Jeonju, Gwangju, Suncheon, and Yeosu).
@@ -52,7 +52,7 @@ Kota ini sangat baik terhubung ke Seoul melalui jalan darat, tetapi juga dengan 
 ## Ekonomi
 Ekonomi lokal didorong untuk sebagian besar oleh perusahaan-perusahaan sektor teknologi di daerah tersebut. Perusahaan nasional besar seperti Samsung, LG Group, dan beberapa perusahaan teknologi semua memiliki operasi di Cheonan. Banyaknya perguruan tinggi juga berkontribusi terhadap masuknya belanja, karena mahasiswa dari seluruh Korea berkumpul di sini selama delapan bulan dalam setahun.
 ## Pembagian distrik dan divisi
-Cheonan terdiri dari 2 gu , dan 16 administratif dong (dibagi menjadi 30 hukum yang berbeda dong ), 4 eup dan 8 myeon .
+Cheonan terdiri dari 2 gu, dan 16 administratif dong (dibagi menjadi 30 hukum yang berbeda dong), 4 eup dan 8 myeon.
 Pembagian divisi di Dongnam-gu (Tenggara) dan Seobuk-gu (Barat Daya) adalah sebagai berikut:
 ## Keragaman populasi
 Bahkan dengan puluhan mahasiswa Korea lulus dari banyak program teknologi di universitas-universitas lokal, permintaan untuk karyawan sektor teknologi masih sangat tinggi, dan banyak permintaan yang diisi oleh karyawan asing. Kota ini sekarang rumah bagi populasi asing yang besar, yang telah tiga kali lipat selama 5 tahun terakhir. Ada lebih dari 9000 orang asing yang berada di wilayah Cheonan.

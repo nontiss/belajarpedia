@@ -2,7 +2,7 @@
 title: Hasanuddin HM
 category: Tokoh Banjar
 summary: Hasanuddin Bin Haji Madjedi (lahir di Banjarmasin, Kalimantan Selatan Desember 1945 – meninggal di Banjarmasin, Kalimantan Selatan 10 Februari 1966 pada umur 20 tahun) adalah mahasiswa Universitas Lambung Mangkurat yang meninggal karena dit
-tags: tokoh banjar, tokoh kalimantan selatan, tokoh angkatan 66, hasanuddin
+tags: tokoh kalimantan selatan, tokoh angkatan 66, hasanuddin
 ---
 
 Hasanuddin Bin Haji Madjedi (lahir di Banjarmasin, Kalimantan Selatan Desember 1945 – meninggal di Banjarmasin, Kalimantan Selatan 10 Februari 1966 pada umur 20 tahun) adalah mahasiswa Universitas Lambung Mangkurat yang meninggal karena ditembak sewaktu berlangsungnya demonstrasi mahasiswa yang menuntut Tritura atas pemerintahan Orde Lama di bawah Presiden Soekarno di Banjarmasin pada tanggal 10 Februari 1966. Ia diangkat sebagai Pahlawan Amanat Pembelaan Rakyat (AMPERA) dari Banjarmasin dan dimakamkan berdampingan dengan Pangeran Antasari, yaitu di Kompleks Makam Pangeran Antasari di Kuburan Muslimin Banjarmasin.

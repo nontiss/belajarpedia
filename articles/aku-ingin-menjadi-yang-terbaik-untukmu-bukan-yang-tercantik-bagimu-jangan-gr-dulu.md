@@ -2,7 +2,7 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Jangan GR Dulu
 category: Buku pelajaran
 summary: Neza melangkah kan kakinya ke arah kelasnya. Dia tampak berseri-seri. Dari raut wajahnya terlihat kalau dia sedang bahagia. Sedangkan Akbar yang datang dari tempat parkiran juga sedang menuju kelasnya.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Neza melangkah kan kakinya ke arah kelasnya. Dia tampak berseri-seri. Dari raut wajahnya terlihat kalau dia sedang bahagia. Sedangkan Akbar yang datang dari tempat parkiran juga sedang menuju kelasnya. Mereka berdua berpapasan di dekat lapangan upacara. Akbar tersenyum ke Neza, dan Neza pun membalas senyum Akbar. Mereka berdua beranjak ke kelasnya masing-masing.

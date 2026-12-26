@@ -2,7 +2,7 @@
 title: Politics of Cameroon
 category: Politics of Cameroon
 summary: The politics of Cameroon takes place in the context of an electoral autocracy where multi-party elections have been held since 1992, the ruling party wins every election, and Paul Biya has been president since 1982.
-tags: politics of cameroon, politics, cameroon
+tags: politics, cameroon
 ---
 
 The politics of Cameroon takes place in the context of an electoral autocracy where multi-party elections have been held since 1992, the ruling party wins every election, and Paul Biya has been president since 1982. Since Cameroon's independence in 1960, it has been a single-party state and ruled only by two presidents: Ahmadou Ahidjo and Paul Biya. Legislative power belongs to the Senate and the National Assembly of Cameroon, the lower house of Parliament and the Senate the upper house. Political opposition is repressed, and elections are manipulated in favor of the ruling party.
@@ -22,8 +22,8 @@ The 180-member National Assembly meets in ordinary session three times a year (M
 Following government pledges to reform the strongly centralized 1972 constitution, the National Assembly adopted a number of amendments in December 1995 which were promulgated in January 1996. The amendments call for the establishment of a 100-member senate as part of a bicameral legislature, the creation of regional councils, and the fixing of the presidential term to 7 years, renewable once. One-third of senators are to be appointed by the president, and the remaining two-thirds are to be chosen by indirect elections. The government has established the Senate in 2013.
 ## Political parties and elections
 In the late 1960s, political parties were unified within the Cameroon National Union. In 1985, this single party became the Cameroon People's Democratic Movement, which had 153 members of parliament in 2007. In 1991, multiparty politics was introduced.
-Officially, as of , 369 political parties have been legalized in Cameroon.
-Following the legislative elections of February 9, 2020 , the Cameroonian political system is dominated by the ruling party, the CPDM, which holds 152 seats. The Social Democratic Front, led by Joshua Osih, has 13 seats in 2022; the Cameroon Democratic Union, led by Hermine Patricia Tomaïno Ndam Njoya, has 4 seats; the National Union for Democracy and Progress (Cameroon), led by Bello Bouba Maigari, has 7 seats; Cameroonian Party for National Reconciliation, led by Cabral Libii, has 5 seats; the Cameroon National Salvation Front, led by Issa Tchiroma Bakary, has 3 seats; the Movement for the Defence of the Republic, led by Paulin Djorwé, has 2 seats; and the Union of Socialist Movements, led by Pierre Kwemo, has 2 seats. These are the opposition parties represented in the National Assembly.
+Officially, as of, 369 political parties have been legalized in Cameroon.
+Following the legislative elections of February 9, 2020, the Cameroonian political system is dominated by the ruling party, the CPDM, which holds 152 seats. The Social Democratic Front, led by Joshua Osih, has 13 seats in 2022; the Cameroon Democratic Union, led by Hermine Patricia Tomaïno Ndam Njoya, has 4 seats; the National Union for Democracy and Progress (Cameroon), led by Bello Bouba Maigari, has 7 seats; Cameroonian Party for National Reconciliation, led by Cabral Libii, has 5 seats; the Cameroon National Salvation Front, led by Issa Tchiroma Bakary, has 3 seats; the Movement for the Defence of the Republic, led by Paulin Djorwé, has 2 seats; and the Union of Socialist Movements, led by Pierre Kwemo, has 2 seats. These are the opposition parties represented in the National Assembly.
 ## Judicial branch
 The judiciary is subordinate to the executive branch's Ministry of Justice. The Supreme Court may review the constitutionality of a law only at the president's request.
 ## The role of women

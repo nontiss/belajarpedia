@@ -2,7 +2,7 @@
 title: Spouse
 category: Family
 summary: A spouse is a significant other in a marriage. A female spouse is called a wife while a male spouse is called a husband.
-tags: family, spouses, spouse
+tags: spouses, spouse
 ---
 
 A spouse is a significant other in a marriage. A female spouse is called a wife while a male spouse is called a husband.

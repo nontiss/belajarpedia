@@ -1,11 +1,11 @@
 ---
 title: Petualangan Vampir Sussex
 category: Sherlock Holmes
-summary: Petualangan Vampir Sussex ( ) adalah salah satu cerita pendek Sherlock Holmes yang ditulis Arthur Conan Doyle dalam buku Koleksi Kasus Sherlock Holmes. Cerita ini pertama kali dipublikasikan dalam The Strand Magazine pada Januari 1924.
-tags: sherlock holmes, petualangan, vampir, sussex
+summary: Petualangan Vampir Sussex adalah salah satu cerita pendek Sherlock Holmes yang ditulis Arthur Conan Doyle dalam buku Koleksi Kasus Sherlock Holmes. Cerita ini pertama kali dipublikasikan dalam The Strand Magazine pada Januari 1924.
+tags: petualangan, vampir, sussex
 ---
 
-Petualangan Vampir Sussex ( ) adalah salah satu cerita pendek Sherlock Holmes yang ditulis Arthur Conan Doyle dalam buku Koleksi Kasus Sherlock Holmes. Cerita ini pertama kali dipublikasikan dalam The Strand Magazine pada Januari 1924.
+Petualangan Vampir Sussex adalah salah satu cerita pendek Sherlock Holmes yang ditulis Arthur Conan Doyle dalam buku Koleksi Kasus Sherlock Holmes. Cerita ini pertama kali dipublikasikan dalam The Strand Magazine pada Januari 1924.
 ## Plot
 Holmes menerima surat aneh mengenai vampir. Tuan Robert Ferguson, yang datang ke 221B Baker Street pagi berikutnya, merasa yakin bahwa istri keduanya yang berasal dari Peru telah mengisap darah bayi putra mereka. Dari istri pertamanya, ia memiliki anak lelaki berumur 15 tahun bernama Jack, yang pernah jatuh waktu kecil hingga tulang belakangnya melengkung, tetapi masih bisa berjalan. Sejak insiden pengisapan darah terjadi, tangan Jack telah dua kali dipukul oleh ibu tirinya, meskipun Tuan Ferguson tidak tahu apa alasannya. Sejak perbuatannya diketahui oleh suaminya, istrinya mengunci diri di kamarnya dan menolak untuk keluar. Hanya pembantunya dari Peru, Dolores, yang diizinkan masuk untuk membawakan makanan Ny. Ferguson.
 Bahkan sebelum Holmes dan Watson berangkat ke rumah Tuan Ferguson di Sussex, Holmes telah menyimpulkan apa yang sebenarnya terjadi, dan itu tidak ada hubungannya dengan vampir. Perjalanan Holmes dilakukan hanya untuk mengamati dan mengonfirmasi apa yang telah disimpulkannya.

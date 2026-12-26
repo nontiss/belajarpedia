@@ -2,7 +2,7 @@
 title: Bumerang
 category: Reka cipta Australia
 summary: Bumerang adalah senjata lempar khas suku Aborigin dari Australia yang digunakan untuk berburu.
-tags: reka cipta australia, senjata, peralatan olahraga, bumerang
+tags: senjata, peralatan olahraga, bumerang
 ---
 
 Bumerang adalah senjata lempar khas suku Aborigin dari Australia yang digunakan untuk berburu. Sementara senjata serupa Throwing Stick (tongkat lempar) juga diketahui dibuat oleh kebudayaan-kebudayaan lain di seluruh dunia, kebanyakan orang mengasosiasikan bumerang dengan Australia karena konsistensi sejarah dan ragam contohnya. Gerakan bumerang adalah kombinasi translasi dan rotasi mirip baling-baling helikopter. Bumerang digunakan sebagai alat berburu oleh suku Aborigin pada masa lampau. Sejak kecil, anak-anak dari suku Aborigin sudah dilatih menggunakan bumerang. Mulai dilatih dari bumerang yang terbuat dari kayu kemudian bumerang dengan logam yang ujungnya tumpul dan dilatih menggunakan logam yang ujungnya tajam.

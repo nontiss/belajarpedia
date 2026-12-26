@@ -2,7 +2,7 @@
 title: Wideok dari Baekje
 category: Kelahiran 525
 summary: Wideok dari Baekje (525-598, bertahta pada tahun 554-598) adalah raja kedua puluh tujuh kerajaan Baekje, salah satu dari Tiga Kerajaan Korea. Ia adalah putra tertua dari Raja Seong dan naik keatas tahta setelah kematian ayahnya.
-tags: kelahiran 525, penguasa di asia pada abad ke-6, penguasa baekje, wideok, baekje
+tags: penguasa di asia pada abad ke-6, penguasa baekje, wideok, baekje
 ---
 
 Wideok dari Baekje (525-598, bertahta pada tahun 554-598) adalah raja kedua puluh tujuh kerajaan Baekje, salah satu dari Tiga Kerajaan Korea. Ia adalah putra tertua dari Raja Seong dan naik keatas tahta setelah kematian ayahnya.

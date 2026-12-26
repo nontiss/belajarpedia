@@ -2,7 +2,7 @@
 title: Super Bowl XX
 category: Chicago Bears postseason
 summary: Super Bowl XX was an American football game between the National Football Conference (NFC) champion Chicago Bears and the American Football Conference (AFC) champion New England Patriots to decide the National Football League (NFL) champion
-tags: chicago bears postseason, new england patriots postseason, super bowl, super
+tags: new england patriots postseason, super bowl, super
 ---
 
 Super Bowl XX was an American football game between the National Football Conference (NFC) champion Chicago Bears and the American Football Conference (AFC) champion New England Patriots to decide the National Football League (NFL) champion for the 1985 season. The Bears defeated the Patriots by the score of 46–10, capturing their first (and to date, only) Super Bowl and first NFL championship since 1963, ending a 23-year championship drought for not just the Bears, but the city of Chicago in general. Super Bowl XX was played on January 26, 1986, at the Louisiana Superdome in New Orleans.

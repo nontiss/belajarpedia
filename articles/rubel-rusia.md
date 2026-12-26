@@ -1,13 +1,13 @@
 ---
 title: Rubel Rusia
 category: Mata uang Eropa
-summary: Rubel Rusia ( , kurs: ₽ , kode: RUB ) adalah mata uang Federasi Rusia (dan juga Kekaisaran Rusia dan Uni Soviet pada masa lalu). Satu rubel dibagikan kepada 100 kopek ( копейка ).
-tags: mata uang eropa, ekonomi rusia, ekonomi uni soviet, rubel, rusia
+summary: Rubel Rusia (kurs: ₽, kode: RUB) adalah mata uang Federasi Rusia (dan juga Kekaisaran Rusia dan Uni Soviet pada masa lalu). Satu rubel dibagikan kepada 100 kopek (копейка).
+tags: ekonomi rusia, ekonomi uni soviet, rubel, rusia
 ---
 
-Rubel Rusia ( , kurs: ₽ , kode: RUB ) adalah mata uang Federasi Rusia (dan juga Kekaisaran Rusia dan Uni Soviet pada masa lalu). Satu rubel dibagikan kepada 100 kopek ( копейка ).
+Rubel Rusia (kurs: ₽, kode: RUB) adalah mata uang Federasi Rusia (dan juga Kekaisaran Rusia dan Uni Soviet pada masa lalu). Satu rubel dibagikan kepada 100 kopek (копейка).
 Rubel merupakan mata uang Rusia selama beberapa abad. Pembuatan uang koin rubel bermula pada tahun 1704. Rubel yang pertama adalah perak. Pada abad ke-19, beberapa koin rubel bersifat platinum. Rubel jenis emas diperkenalkan pada 1897 dan mempunyai berat setara dengan 0,774235 g emas. Rubel pada era Soviet tahun 1961 mempunyai berat setara dengan 0,987412 g emas. Kini, mata uang rubel tak lagi mempunyai kaitan dengan emas.
-Kode mata uang ISO 4217 untuk Rubel Rusia saat ini adalah RUB ; kode sebelumnya, RUR, merujuk kepada mata uang sebelum denominasi 1997.
+Kode mata uang ISO 4217 untuk Rubel Rusia saat ini adalah RUB; kode sebelumnya, RUR, merujuk kepada mata uang sebelum denominasi 1997.
 Rubel adalah mata uang mengambang dan terbagi menjadi 100 kopek yang tidak lagi digunakan karena inflasi. Pada tahun 2023, rubel digital diperkenalkan. Rubel Rusia juga digunakan sebagai alat pembayaran yang sah secara de facto di Baykonur, Abkhazia, dan Ossetia Selatan.
 ## Sejarah
 Rubel telah digunakan di wilayah Rusia sejak abad ke-14. Rubel Rusia modern diciptakan pada bulan Desember 1991 dan digunakan secara paralel dengan rubel Soviet, yang tetap beredar hingga September 1993. Semua koin Soviet yang diterbitkan antara tahun 1961 dan 1991, serta koin 1, 2, dan 3 kopek, dikeluarkan sebelum 1961, secara resmi tetap menjadi alat pembayaran yang sah hingga 31 Desember 1998, dan pada 1999–2001 ditukar dengan rubel Rusia dengan perbandingan 1000:1

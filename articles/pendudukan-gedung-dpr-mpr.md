@@ -2,7 +2,7 @@
 title: Pendudukan Gedung DPR/MPR
 category: Kerusuhan Mei 1998
 summary: Pendudukan Gedung DPR/MPR RI adalah peristiwa monumental dalam proses pelengseran Soeharto dari tampuk kekuasaan Presiden dan tuntutan reformasi.
-tags: kerusuhan mei 1998, indonesia dalam tahun 1998, orde baru, pendudukan, gedung
+tags: indonesia dalam tahun 1998, orde baru, pendudukan, gedung
 ---
 
 Pendudukan Gedung DPR/MPR RI adalah peristiwa monumental dalam proses pelengseran Soeharto dari tampuk kekuasaan Presiden dan tuntutan reformasi. Dalam peristiwa ini, ribuan mahasiswa dari berbagai kampus bergabung menduduki gedung DPR/MPR untuk mendesak Soeharto mundur.

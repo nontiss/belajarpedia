@@ -1,11 +1,11 @@
 ---
 title: Abdullah bin Rawahah
 category: Kematian 629
-summary: Abdullah bin Rawahah ( ) adalah salah seorang dari sahabat Muhammad yang dikenal sebagai penyair dan terbunuh dalam Pertempuran Mu'tah melawan Bizantium dan Arab Ghassan di Yordania.
-tags: kematian 629, syuhada, pertempuran mu'tah, abdullah, rawahah
+summary: Abdullah bin Rawahah adalah salah seorang dari sahabat Muhammad yang dikenal sebagai penyair dan terbunuh dalam Pertempuran Mu'tah melawan Bizantium dan Arab Ghassan di Yordania.
+tags: syuhada, pertempuran mu'tah, abdullah, rawahah
 ---
 
-Abdullah bin Rawahah ( ) adalah salah seorang dari sahabat Muhammad yang dikenal sebagai penyair dan terbunuh dalam Pertempuran Mu'tah melawan Bizantium dan Arab Ghassan di Yordania.
+Abdullah bin Rawahah adalah salah seorang dari sahabat Muhammad yang dikenal sebagai penyair dan terbunuh dalam Pertempuran Mu'tah melawan Bizantium dan Arab Ghassan di Yordania.
 ## Asal-usul
 Abdullah bin Rawahah bin Tsa'labah bin Imrul Qais bin Amr bin Imrul Qais bin Malik al-Aghar bin Tsa'labah bin Ka'ab bin al-Khazraj berasal dari Bani al-Harits, salah satu cabang suku Khazraj dari Bani Azad. Ibunya bernama Kabsyah binti Waqid bin Amr bin al-Ithnabah bin Amir bin Zaid Manah bin Malik al-Aghar juga berasal dari Bani al-Harits.
 Ia memiliki kunyah Abu Amr, sementara riwayat lain menunjukkan kunyahnya adalah Abu Muhammad atau Abu Rawahah. Abdullah merupakan paman dari sahabat lain yang bernama an-Nu'man bin Basyir, Beliau adalah seorang juru tulis dan penyair dari kalangan Anshar, padahal pada saat itu menulis bukan keahlian umum. Abdullah masuk Islam setelah mendengar bacaan Quran dari Mushab bin Umair.

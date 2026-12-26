@@ -2,7 +2,7 @@
 title: Perubahan Pertama Undang-Undang Dasar Negara Republik Indonesia Tahun 1945
 category: Undang-Undang Dasar Republik Indonesia
 summary: Perubahan Pertama Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah perubahan (amendemen) pertama terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
-tags: undang-undang dasar republik indonesia, perubahan, pertama, undang
+tags: perubahan, pertama, undang
 ---
 
 Perubahan Pertama Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah perubahan (amendemen) pertama terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Perubahan pertama disahkan dalam Rapat Majelis Permusyawaratan Rakyat ke-12 pada tanggal 19 Oktober 1999, yang merupakan rangkaian dari Sidang Umum (Tahunan) Majelis Permusyawaratan Rakyat Tahun 1999 yang berlangsung pada tanggal 14–21 Oktober 1999.

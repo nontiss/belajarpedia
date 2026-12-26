@@ -2,7 +2,7 @@
 title: Bandar Udara Internasional John F. Kennedy
 category: Bandar udara di New York
 summary: Bandara Internasional John F. Kennedy adalah bandara internasional yang terletak di Jamaica, Queens, Kota New York, Negara Bagian New York, Amerika Serikat.
-tags: bandar udara di new york, transportasi di kota new york, port authority of new york and new jersey, bandar, udara
+tags: transportasi di kota new york, port authority of new york and new jersey, bandar, udara
 ---
 
 Bandara Internasional John F. Kennedy adalah bandara internasional yang terletak di Jamaica, Queens, Kota New York, Negara Bagian New York, Amerika Serikat.
@@ -19,7 +19,7 @@ Untuk mengingat peristiwas pembunuhan presiden John F. Kennedy oleh Lee Harvey O
 Pada 1970-an, Terminal 3 dan 5 dimodifikasi agar dapat menampung Boeing 747. Pada tahun 1988, AirTrain JFK dibangun. Kereta cepat tersebut menghubungkan setiap terminal dengan sistem kereta bawah tanah kota New York, kereta komuter Howard Beach, dan Jamaica, Queens.
 Terminal 4 dibuka untuk menggantikan Bangunan Kedatangan Internasional pada tahun 2001. Proyek tersebut menghabiskan $1.4 miliar. Terminal-terminal lain juga mulai dibangun ulang, seperti Terminal 1 (selesai pada tahun 1998), Terminal 7 (renovasi gedung pada tahun 1991 dan 2003), dan Terminal 8 dan 9 (segera akan dirobohkan dan dibangun ulang).
 JFK merupakan salah satu bandara di Amerika Serikat yang ditutup sementara setelah serangan 11 September 2001.
-## Terminal, Maskapai Penerbangan , dan Tujuan
+## Terminal, Maskapai Penerbangan, dan Tujuan
 Dua pasang landasan pacu paralel, empat semuanya, mengelilingi terminal bandara. Landasan pacu 13R-31L merupakan kedua yang terpanjang di Amerika Utara, dengan panjang 4441 meter.
 ## Tujuan dan Penerbangan Baru
 - Azerbaijan Airlines Baku (2010)

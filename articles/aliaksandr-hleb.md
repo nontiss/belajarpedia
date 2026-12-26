@@ -1,11 +1,11 @@
 ---
 title: Aliaksandr Hleb
 category: Pemain sepak bola Belarus
-summary: Aliaksandr Paulavich Hleb (Belarus: Аляксандр Паўлавіч Глеб; Rusia: Александр Павлович Глеб; ), atau lebih dikenal sebagai Alexander Hleb , adalah seorang mantan pemain sepak bola profesional asal Belarus yang bermain sebagai gelandang sera
-tags: pemain sepak bola belarus, pemain vfb stuttgart, pemain arsenal f.c., aliaksandr
+summary: Aliaksandr Paulavich Hleb (Belarus: Аляксандр Паўлавіч Глеб, Rusia: Александр Павлович Глеб), atau lebih dikenal sebagai Alexander Hleb, adalah seorang mantan pemain sepak bola profesional asal Belarus yang bermain sebagai gelandang sera
+tags: pemain vfb stuttgart, pemain arsenal f.c., aliaksandr
 ---
 
-Aliaksandr Paulavich Hleb (Belarus: Аляксандр Паўлавіч Глеб; Rusia: Александр Павлович Глеб; ), atau lebih dikenal sebagai Alexander Hleb , adalah seorang mantan pemain sepak bola profesional asal Belarus yang bermain sebagai gelandang serang.
+Aliaksandr Paulavich Hleb (Belarus: Аляксандр Паўлавіч Глеб, Rusia: Александр Павлович Глеб), atau lebih dikenal sebagai Alexander Hleb, adalah seorang mantan pemain sepak bola profesional asal Belarus yang bermain sebagai gelandang serang.
 ## Awal kehidupan
 Hleb lahir dan dibesarkan di Minsk. Ibunya bekerja di lokasi konstruksi, sementara ayahnya mengemudikan truk tangki bahan bakar. Ayahnya juga pernah menjadi relawan untuk membantu merobohkan rumah-rumah di Ukraina yang tidak layak huni akibat bencana nuklir Chernobyl. Hleb meyakini paparan radiasi tersebut menjadi penyebab kondisi kesehatan ayahnya yang buruk. Sebelum menekuni sepak bola, dia sempat aktif sebagai perenang dan pesenam.
 ## Karier klub
@@ -30,7 +30,7 @@ Hleb mencatatkan 24 penampilan bersama tim nasional U-21 Belarus. Dia menjalani 
 Pada November 2006, mantan kapten Belarus Sergei Gurenko mengkritik Hleb karena dinilai kurang bekerja keras saat membela tim nasional. Namun, Hleb menolak anggapan bahwa dirinya bersikap arogan seperti itu. Pada Agustus 2007, pelatih baru tim nasional, Bernd Stange, tetap menunjuknya sebagai kapten tim meskipun ada kritik tersebut. Pada 22 Agustus 2007, Hleb pertama kali mengenakan ban kapten dalam kemenangan 2–1 atas Israel. Dia juga menjadi bagian dari tim yang menjuarai Malta International Football Tournament 2008.
 Secara keseluruhan, Hleb mencatatkan 80 penampilan internasional dan mencetak enam gol untuk Belarus.
 ## Kehidupan pribadi
-Pada tahun 2003, Hleb terlibat dalam kecelakaan mobil di Minsk, yang mengakibatkan seorang penumpang dari mobil lain meninggal dunia di rumah sakit. Namun, Hleb dinyatakan tidak bersalah atas kejadian tersebut. Dalam wawancara tahun 2009 dengan The Guardian , Hleb mengakui bahwa penyesalan terbesar dalam hidupnya adalah meninggalkan Arsenal untuk bergabung dengan Barcelona.
+Pada tahun 2003, Hleb terlibat dalam kecelakaan mobil di Minsk, yang mengakibatkan seorang penumpang dari mobil lain meninggal dunia di rumah sakit. Namun, Hleb dinyatakan tidak bersalah atas kejadian tersebut. Dalam wawancara tahun 2009 dengan The Guardian, Hleb mengakui bahwa penyesalan terbesar dalam hidupnya adalah meninggalkan Arsenal untuk bergabung dengan Barcelona.
 Hleb menikah dengan Anastasia Kosenkova, mantan penyanyi grup pop Belarus Topless, dari tahun 2008 hingga 2014. Pada musim panas 2016, dia menikah lagi dengan Sviatlana. Anak pertamanya, seorang putri, lahir pada Desember tahun tersebut,
 ## Statistik karier
 ## Klub

@@ -2,14 +2,14 @@
 title: Tenaga dalam
 category: Tenaga dalam
 summary: Tenaga dalam adalah suatu konsep yang populer di dalam masyarakat Melayu di Asia Tenggara terutamanya di Indonesia dan Malaysia.
-tags: tenaga dalam, olahraga, tenaga, dalam
+tags: olahraga, tenaga, dalam
 ---
 
 Tenaga dalam adalah suatu konsep yang populer di dalam masyarakat Melayu di Asia Tenggara terutamanya di Indonesia dan Malaysia.
 Menurut Kamus Besar Bahasa Indonesia (KBBI), tenaga dalam adalah kekuatan yang dahsyat atau hebat pada seseorang yang bersumber dari jiwa (tenaga batin).
 Tenaga dalam dianggap suatu tenaga manusia yang mempunyai kekuatan luar biasa. Tenaga dalam dibedakan dari tenaga luar manusia (yang biasanya disebut secara ringkas sebagai "tenaga" saja) yang berbentuk tenaga fisik seperti kekuatan otot tangan mengangkat barang.
 Pada dasarnya setiap orang memiliki apa yang disebut dengan tenaga dalam, hanya saja mereka tidak mengetahui bagaimana cara membangkitkan atau mengembangkannya. Tenaga dalam itu itu sudah ada sejak manusia dilahirkan. Namun, tenaga itu masih pasif dan sewaktu-waktu akan bangkit bila orang tersebut dalam keadaan panik, tidur berjalan, terhipnosis atau ketakutan yang luar biasa.
-Contoh :
+Contoh:
 Seseorang yang takut kepada anjing akan memiliki kemampuan yang luar biasa dalam berlari menghindari kejaran anjing yang berlari cepat. Bila terdesak, orang tersebut dapat melompati tembok setinggi 2 m dengan sekali lompat. Rasa takut yang berlebihan tersebut dapat membangkitkan tenaga dalamnya yang sedang 'tidur'. Secara otomatis tenaga dalam tersebut bangkit dan tersalur pada kedua kakinya yang sedang dipergunakan untuk berlari, tetapi setelah berhasil menyelamatkan diri kekuatan itu reda dan energi itu 'tidur' kembali. Kemudian orang itu baru menyadari bahwa dirinya telah melakukan sesuatu yang luar biasa.
 ## Sejarah
 Pada 4000 SM, tenaga dalam sudah dikenal oleh orang-orang Mesir kuno. Dalam sebuah buku Papyrus "Yedimesish Ontologia" yang sudah disalin dalam bahasa Gri Kuno, menceritakan, bila otot bahu digerakkan akan mengeluarkan tenaga aneh sehingga dapat merobohkan orang yang sedang marah

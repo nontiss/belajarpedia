@@ -2,7 +2,7 @@
 title: Kabupaten Aceh Tengah
 category: Kabupaten Aceh Tengah
 summary: Kabupaten Aceh Tengah adalah salah satu kabupaten di provinsi Aceh, Indonesia. Ibu kotanya adalah Takengon, yang berada di lembah Gayo di pegunungan Bukit Barisan yang membentang sepanjang Pulau Sumatra.
-tags: kabupaten aceh tengah, kabupaten di aceh, kabupaten di indonesia, kabupaten, tengah
+tags: kabupaten di aceh, kabupaten di indonesia, kabupaten, tengah
 ---
 
 Kabupaten Aceh Tengah adalah salah satu kabupaten di provinsi Aceh, Indonesia. Ibu kotanya adalah Takengon, yang berada di lembah Gayo di pegunungan Bukit Barisan yang membentang sepanjang Pulau Sumatra. Pada akhir tahun 2024, jumlah penduduk Aceh Tengah sebanyak 232.606 jiwa. Aceh tengah merupakan penghasil kopi terbaik di Indonesia.
@@ -27,7 +27,7 @@ Penduduk Aceh Tengah Merupakan Suku Gayo. Masyarakat Aceh Tengah beragama Islam.
 ## Pendidikan
 Kabupaten Aceh Tengah memiliki beberapa perguruan tinggi negeri dan swasta, di antaranya, Sekolah Tinggi Agama Negeri Gajah Putih Takengon, Universitas Gajah Putih Takengon, Sekolah Tinggi Ilmu Hukum Muhammadiyah (STIHMAD), Sekolah Tinggi Ilmu Kependidikan Muhammadiyah, dan Perguruan Tinggi Al-Wasliyah.
 ## Pariwisata, Adat, dan Budaya
-Beberapa objek wisata di Kabupaten Aceh Tengah adalah Danau Laut Tawar, Pantan Terong (Atraksi Pemandangan), Taman Buru Linge Isak (Berburu), Gua Loyang Koro, Loyang Pukes, Loyang Datu, Burni Klieten ( hiking ), Gayo Waterpark (Wahana Wisata Keluarga) dan Krueng Peusangan Arum Jeram.
+Beberapa objek wisata di Kabupaten Aceh Tengah adalah Danau Laut Tawar, Pantan Terong (Atraksi Pemandangan), Taman Buru Linge Isak (Berburu), Gua Loyang Koro, Loyang Pukes, Loyang Datu, Burni Klieten (hiking), Gayo Waterpark (Wahana Wisata Keluarga) dan Krueng Peusangan Arum Jeram.
 Didong merupakan salah satu kesenian asli yang berasal dari daerah dataran tinggi ini. Sekelompok orang duduk bersila membentuk lingkaran. Salah seorang ceh akan mendendangkan syair-syair dalam Bahasa Gayo dan anggota yang lain akan mengiringi dengan tepukan tangan dan tepukan bantal kecil dengan ritme yang harmonis.
 Masyarakat Aceh Tengah memiliki tradisi tahunan pada saat perayaan proklamasi Indonesia yaitu pacu kuda tradisional. Hal yang unik dari pacu kuda tradisional ini adalah jokinya yang muda berumur antara 10-16 tahun. Selain itu, joki juga tidak menggunakan sadel dan mulai tahun 2011, Pacuan Kuda diselengarakan 2 kali dalam setahun, pada bulan Agustus pada saat perayaan Proklamasi Kemerdekaan Indonesia, dan bulan Februari untuk memperingati hari ulang tahun kota Takengon yang jatuh pada tanggal 17 Februari setiap tahunnya.
 Pariwisata di Aceh Tengah terus dikembangkan. Proses pengembangan pariwisata di Kabupaten Aceh Tengah meliputi pembuatan fasilitas pelayanan wisata, promosi peningkatan kualitas SDM melalui peran Kepala Dinas, pengadaan sarana dan prasarana pemanfaatan teknologi informasi. Adapun faktor pendukung berupa atraksi, transportasi, infrastruktur, fasilitas dan keramahtamahan dari masyarakatnya.

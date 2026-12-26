@@ -1,16 +1,16 @@
 ---
 title: Baluwarti, Pasar Kliwon, Surakarta
 category: Pasar Kliwon, Surakarta
-summary: Kelurahan Baluwarti ( ) adalah sebuah kelurahan di kecamatan Pasar Kliwon, Surakarta. Kelurahan ini mempunyai kode pos 57114. Pada tahun 2020, kelurahan ini berpenduduk 6.508 jiwa.
-tags: pasar kliwon  surakarta, kelurahan di kota surakarta, baluwarti, pasar, kliwon
+summary: Kelurahan Baluwarti adalah sebuah kelurahan di kecamatan Pasar Kliwon, Surakarta. Kelurahan ini mempunyai kode pos 57114. Pada tahun 2020, kelurahan ini berpenduduk 6.508 jiwa.
+tags: pasar kliwon surakarta, kelurahan di kota surakarta, baluwarti, pasar, kliwon
 ---
 
-Kelurahan Baluwarti ( ) adalah sebuah kelurahan di kecamatan Pasar Kliwon, Surakarta. Kelurahan ini mempunyai kode pos 57114. Pada tahun 2020, kelurahan ini berpenduduk 6.508 jiwa.
+Kelurahan Baluwarti adalah sebuah kelurahan di kecamatan Pasar Kliwon, Surakarta. Kelurahan ini mempunyai kode pos 57114. Pada tahun 2020, kelurahan ini berpenduduk 6.508 jiwa.
 Di Kelurahan ini antara lain terdapat Keraton Kasunanan Surakarta, sekolah-sekolah kratonan, dan bangunan-bangunan bersejarah lainnya di Surakarta yang menjadikannya salah satu tujuan wisata di Solo.
 Kelurahan ini istimewa sebab berada di dalam lingkungkan benteng Keraton Surakarta. Baluwarti juga adalah satu-satunya kelurahan yang seluruh penduduknya menempati tanah milik keraton.
 Kini Baluwarti merupakan salah satu kampung wisata budaya di Surakarta. Keberhasilan dalam penataan PKL dan kemantapan pemberdayaan masyarakat menjadikan lingkungan Baluwarti asri dan kondusif.
 ## Pembagian wilayah
-Kelurahan Baluwarti terdiri dari beberapa kampung :
+Kelurahan Baluwarti terdiri dari beberapa kampung:
 - Carangan
 - Gambuhan
 - Gondorasan

@@ -2,7 +2,7 @@
 title: Turbin
 category: Turbin
 summary: Turbin adalah sebuah mesin berputar yang mengambil energi dari aliran fluida. Turbin sederhana memiliki satu bagian yang bergerak, "asembli rotor-blade".
-tags: turbin
+tags:
 ---
 
 Turbin adalah sebuah mesin berputar yang mengambil energi dari aliran fluida. Turbin sederhana memiliki satu bagian yang bergerak, "asembli rotor-blade". Fluida yang bergerak menjadikan baling-baling berputar dan menghasilkan energi untuk menggerakkan rotor. Contoh turbin awal adalah kincir angin dan roda air.

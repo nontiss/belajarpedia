@@ -2,7 +2,7 @@
 title: Piala Thomas dan Uber 2008
 category: Piala Thomas dan Uber 2008
 summary: Piala Thomas dan Uber 2008 adalah penyelenggaraan bersama turnamen bulu tangkis Piala Thomas dan Piala Uber. Kompetisi ini menjadi edisi ke-25 Piala Thomas dan edisi ke-22 Piala Uber.
-tags: piala thomas dan uber 2008, piala thomas dan uber, bulu tangkis dalam tahun 2008, piala, thomas
+tags: piala thomas dan uber, bulu tangkis dalam tahun 2008, piala, thomas
 ---
 
 Piala Thomas dan Uber 2008 adalah penyelenggaraan bersama turnamen bulu tangkis Piala Thomas dan Piala Uber. Kompetisi ini menjadi edisi ke-25 Piala Thomas dan edisi ke-22 Piala Uber. Putaran final turnamen ini diselenggarakan di Istora Gelora Bung Karno, Jakarta, Indonesia, sejak tanggal 11 hingga 18 Mei 2008. 12 tim putra dan 12 tim putri berpartisipasi pada putaran final.
@@ -13,7 +13,7 @@ Amerika Serikat, Indonesia, dan Tiongkok mengajukan diri sebagai tuan rumah peny
 ## Kualifikasi
 Dua belas negara untuk masing-masing Piala Thomas dan Piala Uber dari lima benua berpartisipasi pada putaran final. Terdapat 8 negara yang lolos baik untuk Piala Thomas maupun Piala Uber, sehingga total terdapat 16 negara yang turut serta. Juara bertahan Tiongkok dan tuan rumah Indonesia lolos otomatis tanpa bermain dalam babak kualifikasi.
 ## Pengundian
-Pengundian berlangsung pada 12 Maret 2008 pada pukul . Pengundian ini disiarkan langsung oleh Trans TV selaku media penyiaran resmi. Pengudian didasarkan pada daftar unggulan menurut Peringkat Dunia tanggal 28 Februari 2008. Empat tim unggulan teratas berada pada pot pertama, diikuti oleh empat tim berikutnya pada pot kedua, dan empat tim terbawah ditempatkan pada pot ketiga.
+Pengundian berlangsung pada 12 Maret 2008 pada pukul. Pengundian ini disiarkan langsung oleh Trans TV selaku media penyiaran resmi. Pengudian didasarkan pada daftar unggulan menurut Peringkat Dunia tanggal 28 Februari 2008. Empat tim unggulan teratas berada pada pot pertama, diikuti oleh empat tim berikutnya pada pot kedua, dan empat tim terbawah ditempatkan pada pot ketiga.
 ## Skuad
 ## Lokasi penyelenggaraan
 Istora Gelora Bung Karno menjadi tunggal lokasi penyelenggaraan pertandingan pada putaran final.

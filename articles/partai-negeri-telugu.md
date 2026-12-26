@@ -1,11 +1,11 @@
 ---
 title: Partai Negeri Telugu
 category: Partai politik di India
-summary: Partai Negeri Telugu ( Telugu Desam Party ) adalah sebuah sebuah partai politik regional di negara bagian Andra Pradesh, India. Partai itu didirikan oleh N.T. Rama Rao, seorang bekas bintang film Telugu pada 29 Maret 1982.
-tags: partai politik di india, partai politik di india-andhra pradesh, partai, negeri, telugu
+summary: Partai Negeri Telugu (Telugu Desam Party) adalah sebuah sebuah partai politik regional di negara bagian Andra Pradesh, India. Partai itu didirikan oleh N.T. Rama Rao, seorang bekas bintang film Telugu pada 29 Maret 1982.
+tags: partai politik di india-andhra pradesh, partai, negeri, telugu
 ---
 
-Partai Negeri Telugu ( Telugu Desam Party ) adalah sebuah sebuah partai politik regional di negara bagian Andra Pradesh, India. Partai itu didirikan oleh N.T. Rama Rao, seorang bekas bintang film Telugu pada 29 Maret 1982. Rama Rao menginginkan kehadiran sebuah partai alternatif bagi Partai Kongres di negara bagian itu. Setelah mendirikan partainya, ia melakukan Sanyasa (atau penyangkalan diri) dan bersumpah untuk mengabdikan dirinya bagi rakyat Telugu dan menghidupkan kembali kebanggaan Telugu.
+Partai Negeri Telugu (Telugu Desam Party) adalah sebuah sebuah partai politik regional di negara bagian Andra Pradesh, India. Partai itu didirikan oleh N.T. Rama Rao, seorang bekas bintang film Telugu pada 29 Maret 1982. Rama Rao menginginkan kehadiran sebuah partai alternatif bagi Partai Kongres di negara bagian itu. Setelah mendirikan partainya, ia melakukan Sanyasa (atau penyangkalan diri) dan bersumpah untuk mengabdikan dirinya bagi rakyat Telugu dan menghidupkan kembali kebanggaan Telugu.
 Pada Lok Sabha ke-13 (1999-2004), partai ini merupakan partai keempat terbsar dengan 29 kursi.
 Pemimpin partai adalah N. Chandrababu Naidu.
 Organisasi pemuda partai ialah Telugu Yuvatha.

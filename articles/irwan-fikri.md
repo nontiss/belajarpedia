@@ -1,11 +1,11 @@
 ---
 title: Irwan Fikri
 category: Wirausahawan Indonesia
-summary: Irwan Fikri , S.H. gelar Datuak Nagari Batuah atau Datuak Parpatiah ( ) adalah seorang pengusaha dan politikus Indonesia dari Partai Demokrat. Ia menjabat sebagai Wakil Bupati Agam periode 2013–2015 dan 2021—2023.
-tags: wirausahawan indonesia, alumni universitas andalas, politikus minangkabau, irwan, fikri
+summary: Irwan Fikri, S.H. gelar Datuak Nagari Batuah atau Datuak Parpatiah adalah seorang pengusaha dan politikus Indonesia dari Partai Demokrat. Ia menjabat sebagai Wakil Bupati Agam periode 2013–2015 dan 2021—2023.
+tags: alumni universitas andalas, politikus minangkabau, irwan, fikri
 ---
 
-Irwan Fikri , S.H. gelar Datuak Nagari Batuah atau Datuak Parpatiah ( ) adalah seorang pengusaha dan politikus Indonesia dari Partai Demokrat. Ia menjabat sebagai Wakil Bupati Agam periode 2013–2015 dan 2021—2023. Sebelum menjabat sebagai Wakil Bupati Agam, Irwan duduk sebagai anggota Dewan Perwakilan Rakyat Daerah (DPRD) Kota Padang periode 2009–2013.
+Irwan Fikri, S.H. gelar Datuak Nagari Batuah atau Datuak Parpatiah adalah seorang pengusaha dan politikus Indonesia dari Partai Demokrat. Ia menjabat sebagai Wakil Bupati Agam periode 2013–2015 dan 2021—2023. Sebelum menjabat sebagai Wakil Bupati Agam, Irwan duduk sebagai anggota Dewan Perwakilan Rakyat Daerah (DPRD) Kota Padang periode 2009–2013.
 Namun, pada tanggal 12 Mei 2023, Irwan Fikri memutuskan untuk mengajukan surat pengunduran diri sebagai Wakil Bupati Agam kepada DPRD Kabupaten Agam. Pengunduran dirinya ini dilatarbelakangi oleh tidak bagusnya hubungan kerja dengan Bupati Agam Andri Warman. Ia resmi mundur pada 3 November 2023 setelah resmi ditetapkan dalam daftar calon tetap anggota DPRD Sumbar.
 ## Pendidikan
 Irwan Fikri dilahirkan di Bayur, Maninjau, Kabupaten Agam pada 3 November 1968 dan dibesarkan di Kota Padang. Ayahnya bernama Anas. Ia menyelesaikan pendidikan di SD Negeri 57 Padang (1975–1982), SMP Negeri 3 Padang (1982–1985), dan SMA Negeri 3 Padang (1985–1988). Pada 1988 ia berkuliah di program studi Ilmu Hukum program kekhususan Hukum Ekonomi dari Fakultas Hukum Universitas Andalas hingga meraih gelar Sarjana Hukum pada tahun 1994.

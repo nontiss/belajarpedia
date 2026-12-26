@@ -1,13 +1,13 @@
 ---
 title: Kebun binatang
 category: Kebun binatang
-summary: Kebun binatang (disingkat bunbin ) atau taman margasatwa adalah tempat hewan dipelihara dalam lingkungan buatan, dan dipertunjukkan kepada publik.
-tags: kebun binatang, kesejahteraan hewan, zoologi, kebun, binatang
+summary: Kebun binatang (disingkat bunbin) atau taman margasatwa adalah tempat hewan dipelihara dalam lingkungan buatan, dan dipertunjukkan kepada publik.
+tags: kesejahteraan hewan, zoologi, kebun, binatang
 ---
 
-Kebun binatang (disingkat bunbin ) atau taman margasatwa adalah tempat hewan dipelihara dalam lingkungan buatan, dan dipertunjukkan kepada publik. Selain sebagai tempat rekreasi, kebun binatang berfungsi sebagai tempat pendidikan, riset, dan tempat konservasi untuk satwa terancam punah. Binatang yang dipelihara di kebun binatang sebagian besar adalah hewan yang hidup di darat, sedangkan satwa air dipelihara di akuarium.
+Kebun binatang (disingkat bunbin) atau taman margasatwa adalah tempat hewan dipelihara dalam lingkungan buatan, dan dipertunjukkan kepada publik. Selain sebagai tempat rekreasi, kebun binatang berfungsi sebagai tempat pendidikan, riset, dan tempat konservasi untuk satwa terancam punah. Binatang yang dipelihara di kebun binatang sebagian besar adalah hewan yang hidup di darat, sedangkan satwa air dipelihara di akuarium.
 Kebun binatang yang memungkinkan pengunjung masuk dengan mobil atau bus disebut taman safari. Binatang dilepas di kawasan luas dan terbuka, serta tidak dikurung di kandang-kandang sempit, melainkan dibatasi dengan pagar atau parit. Kebun binatang sering dilengkapi dengan kebun binatang anak untuk mempertontonkan hewan ternak atau spesies satwa liar yang belum dewasa dan jinak untuk dipegang-pegang atau diberi makan, termasuk oleh anak-anak. Ada pula taman bermain yang bertemakan hewan, misalnya SeaWorld dan Disney's Animal Kingdom.
-Kebun Binatang London adalah kebun binatang ilmiah yang tertua, dibuka 27 April 1828 untuk anggota Perhimpunan Zoologi London (Zoological Society of London) yang didirikan Stamford Raffles pada 1826. Sewaktu didirikan, kebun binatang ini bernama Taman dan Menagerie Perhimpunan Zoologi London ( Gardens and Menagerie of the Zoological Society of London ), dan mulai dibuka untuk publik yang membayar tiket masuk sejak tahun 1847.
+Kebun Binatang London adalah kebun binatang ilmiah yang tertua, dibuka 27 April 1828 untuk anggota Perhimpunan Zoologi London (Zoological Society of London) yang didirikan Stamford Raffles pada 1826. Sewaktu didirikan, kebun binatang ini bernama Taman dan Menagerie Perhimpunan Zoologi London (Gardens and Menagerie of the Zoological Society of London), dan mulai dibuka untuk publik yang membayar tiket masuk sejak tahun 1847.
 ## Sejarah
 ## Zaman kuno
 Kebun binatang berawal dari kandang-kandang berisi koleksi hewan liar yang disebut menagerie. Pada abad ke-2 SM, Maharani Tanki dari Cina membangun "rumah untuk rusa", dan Raja Wen dari Zhou memiliki kebun binatang Ling-Yu atau Taman Kecerdasan seluas 600 hektare. Di antara tokoh terkenal yang juga kolektor binatang adalah Raja Solomon dari Kerajaan Israel dan Yehuda Bersatu, Raja Semirami and Ashurbanipal dari Assyria, dan Raja Nebukadnezar dari Babilonia. Pada abad ke-4 SM, hampir semua kota-kota besar di Yunani memiliki kebun binatang. Sewaktu melakukan ekspedisi militer, Alexander Agung diketahui sering mengirimkan binatang-binatang yang ditemuinya ke Yunani. Kaisar-kaisar Romawi memiliki koleksi hewan pribadi untuk penelitian sekaligus diadu di arena.

@@ -1,11 +1,11 @@
 ---
 title: Jero Wacik
 category: Insinyur mesin Indonesia
-summary: Jero Wacik ( ) adalah pengusaha dan politikus Indonesia. Ia dikenal pernah memegang berbagai jabatan menteri, yaitu Menteri Kebudayaan dan Pariwisata (2004–2011) dan Menteri Energi dan Sumber Daya Mineral (2011–2014).
-tags: insinyur mesin indonesia, alumni universitas indonesia, alumni institut teknologi bandung, wacik
+summary: Jero Wacik adalah pengusaha dan politikus Indonesia. Ia dikenal pernah memegang berbagai jabatan menteri, yaitu Menteri Kebudayaan dan Pariwisata (2004–2011) dan Menteri Energi dan Sumber Daya Mineral (2011–2014).
+tags: alumni universitas indonesia, alumni institut teknologi bandung, wacik
 ---
 
-Jero Wacik ( ) adalah pengusaha dan politikus Indonesia. Ia dikenal pernah memegang berbagai jabatan menteri, yaitu Menteri Kebudayaan dan Pariwisata (2004–2011) dan Menteri Energi dan Sumber Daya Mineral (2011–2014). Pada tahun 2014, ia ditangkap atas kasus korupsi di kementeriannya dan dihukum 8 tahun penjara.
+Jero Wacik adalah pengusaha dan politikus Indonesia. Ia dikenal pernah memegang berbagai jabatan menteri, yaitu Menteri Kebudayaan dan Pariwisata (2004–2011) dan Menteri Energi dan Sumber Daya Mineral (2011–2014). Pada tahun 2014, ia ditangkap atas kasus korupsi di kementeriannya dan dihukum 8 tahun penjara.
 ## Kehidupan awal
 Jero Wacik lahir pada tahun 1949 di Singaraja, Bali. Ia kemudian mengenyam pendidikansarjana Teknik Mesin di Institut Teknologi Bandung pada tahun 1974. Setelah lulus, ia kemudian bekerja di United Tractors dari tahun 1981 hingga 1990. Selagi bekerja, ia kembali mengenyam pendidikan sarjana pemasaran di Universitas Indonesia sejak tahun 1983.
 Pada tahun 1992, Jero tercatat mulai membangun usahanya sendiri. Diketahui, ia memiliki 4 perusahaan, di mana 3 di antaranya bergerak di bidang pariwisata, sementara satu usahanya bergerak di bidang tekstil.

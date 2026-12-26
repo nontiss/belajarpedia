@@ -2,7 +2,7 @@
 title: Gertrude Elion
 category: Pemenang Hadiah Nobel dalam bidang fisiologi atau kedokteran
 summary: Gertrude Belle Elion lahir pada (New York City, 1918 – 1999) ialah biokimiawati Amerika Serikat.
-tags: pemenang hadiah nobel dalam bidang fisiologi atau kedokteran, ahli biokimia amerika serikat, yahudi-amerika, gertrude, elion
+tags: ahli biokimia amerika serikat, yahudi-amerika, gertrude, elion
 ---
 
 Gertrude Belle Elion lahir pada (New York City, 1918 – 1999) ialah biokimiawati Amerika Serikat. Ia adalah salah satu penerima Hadiah Nobel Kedokteran (1988), bersama dengan James Whyte Black dan George Hitchings, atas jasanya merancang studi yang menimbulkan perumusan banyak obat-obatan baru yang kini digunakan untuk menghambat proses leukemia.

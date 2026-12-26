@@ -2,7 +2,7 @@
 title: Konstitusi Republik Indonesia Serikat
 category: Undang-Undang Dasar Republik Indonesia
 summary: Konstitusi Republik Indonesia Serikat menggantikan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 ketika kedaulatan secara resmi dialihkan dari Belanda ke Indonesia setelah Konferensi Meja Bundar Belanda-Indonesia.
-tags: undang-undang dasar republik indonesia, konstitusi, republik, indonesia
+tags: konstitusi, republik, indonesia
 ---
 
 Konstitusi Republik Indonesia Serikat menggantikan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 ketika kedaulatan secara resmi dialihkan dari Belanda ke Indonesia setelah Konferensi Meja Bundar Belanda-Indonesia. Konstitusi ini mulai berlaku pada tanggal 27 Desember 1949 dan digantikan oleh Undang-Undang Dasar Sementara Republik Indonesia pada tanggal 17 Agustus 1950.

@@ -2,7 +2,7 @@
 title: Approval voting
 category: Electoral systems
 summary: Approval voting is a single-winner rated voting system where voters approve of any number of candidates named on a ballot, and the candidate with the most votes is victorious.
-tags: electoral systems, single-winner electoral systems, cardinal electoral systems, approval, voting
+tags: single-winner electoral systems, cardinal electoral systems, approval, voting
 ---
 
 Approval voting is a single-winner rated voting system where voters approve of any number of candidates named on a ballot, and the candidate with the most votes is victorious. The method is designed to eliminate vote-splitting while keeping election administration simple and easy to count, requiring only a single score for each candidate. Proponents of approval voting argue that the system more accurately represents candidates not belonging to a major party.
@@ -16,7 +16,7 @@ Some variants and generalizations of approval voting are:
 - Multiwinner approval voting — voters elect multiple candidates, instead of just one.
 - Fractional approval voting — the election outcome is a distribution - assigning a fraction to each candidate.
 - Score voting (also called range voting) — is simply approval voting where voters can give a wider range of scores than 0 or 1 (e.g. 0-5 or 0–7).
-- Combined approval voting — form of score voting with three levels that uses a scale of (-1, 0, +1) or (0, .5, 1).
+- Combined approval voting — form of score voting with three levels that uses a scale of (-1, 0, +1) or (0,.5, 1).
 - D21 – Janeček method — limited to two approval and one negative vote per voter.
 - Unified primary — a nonpartisan primary that uses approval voting for the first round.
 ## Examples
@@ -27,7 +27,7 @@ The Latvian parliament uses a modified version of approval voting within open li
 In November 2020, St. Louis, Missouri, passed Proposition D with 70% voting to authorize a variant of approval (unified primary) for municipal offices. In 2021, the first mayoral election with approval voting saw Tishaura Jones and Cara Spencer move on to the general with 57% and 46% support. Lewis Reed and Andrew Jones were eliminated with 39% and 14% support, resulting in an average of 1.6 candidates supported by each voter in the 4 person race.
 ## Use by organizations
 Approval has been used in privately administered nomination contests by the Independent Party of Oregon in 2011, 2012, 2014, and 2016. Oregon is a fusion voting state, and the party has cross-nominated legislators and statewide officeholders using this method; its 2016 presidential preference primary did not identify a potential nominee due to no candidate earning more than 32% support. The party switched to using STAR voting in 2020.
-It is also used in internal elections by the American Solidarity Party; the Green Parties of Texas and Ohio; the Libertarian National Committee; the Libertarian parties of Texas, Colorado, Arizona, and New York; Alliance 90/The Greens in Germany; and the Czech and German Pirate Party .
+It is also used in internal elections by the American Solidarity Party; the Green Parties of Texas and Ohio; the Libertarian National Committee; the Libertarian parties of Texas, Colorado, Arizona, and New York; Alliance 90/The Greens in Germany; and the Czech and German Pirate Party.
 Approval has been adopted by several societies: the Society for Social Choice and Welfare (1992), Mathematical Association of America (1986), the American Mathematical Society, the Institute of Management Sciences (1987) (now the Institute for Operations Research and the Management Sciences), the American Statistical Association (1987), and the Institute of Electrical and Electronics Engineers (1987-2002).
 Approval voting was used for Dartmouth Alumni Association elections for seats on the College Board of Trustees until it was replaced with traditional runoff elections by an alumni vote of 82% to 18% in 2009. Dartmouth students used approval voting to elect their student body president from 2011-2016. The winner secured the support of 41% of voters (2011), 32% (2012), and under 40% (2013, 2014 and 2016). In the 2014 and 2016 elections, over 80 percent of voters selected only one candidate. It was more fully published in 1978 by political scientist Steven Brams and mathematician Peter Fishburn.
 Historically, several voting methods that incorporate aspects of approval have been used:
@@ -76,7 +76,7 @@ Other strategies are also available and coincide with the optimal strategy in sp
 ## Compliance with voting system criteria
 Most of the mathematical criteria by which voting systems are compared were formulated for voters with ordinal preferences. In this case, approval voting requires voters to make an additional decision of where to put their approval cutoff (see examples above). Depending on how this decision is made, approval satisfies different sets of criteria.
 There is no ultimate authority on which criteria should be considered, but the following are criteria that many voting theorists accept and consider desirable:
-! Voting model: !! Majority!! Monotone and Participation !! Condorcet and Smith !! IIA !! Clone independence !! Reversal symmetry
+! Voting model:!! Majority!! Monotone and Participation!! Condorcet and Smith!! IIA!! Clone independence!! Reversal symmetry
 !Sincere favorite
 !Strategyproof
 ! Zero information

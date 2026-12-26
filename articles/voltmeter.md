@@ -2,7 +2,7 @@
 title: Voltmeter
 category: Alat pengukur
 summary: Voltmeter adalah alat ukur yang digunakan untuk mengukur beda potensial atau tegangan listrik dari dua titik potensial listrik. Pada peralatan elektronik, voltmeter digunakan sebagai pengawasan nilai tegangan kerja.
-tags: alat pengukur, alat ukur listrik, voltmeter
+tags: alat ukur listrik, voltmeter
 ---
 
 Voltmeter adalah alat ukur yang digunakan untuk mengukur beda potensial atau tegangan listrik dari dua titik potensial listrik. Pada peralatan elektronik, voltmeter digunakan sebagai pengawasan nilai tegangan kerja. Voltmeter tersusun atas beberapa bagian yaitu terminal positif dan negatif, batas ukur, setup pengatur fungsi, jarum penunjuk serta skala tinggi dan skala rendah.

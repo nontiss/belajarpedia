@@ -2,10 +2,10 @@
 title: Tragedi Semanggi
 category: Indonesia dalam tahun 1998
 summary: Tragedi Semanggi di Jakarta, Indonesia adalah dua insiden ketika pasukan negara menembaki warga sipil tak bersenjata dan para pengunjuk rasa selama sesi khusus parlemen.
-tags: indonesia dalam tahun 1998, pelanggaran hak asasi manusia, gerakan mahasiswa, tragedi, semanggi
+tags: pelanggaran hak asasi manusia, gerakan mahasiswa, tragedi, semanggi
 ---
 
-Tragedi Semanggi di Jakarta, Indonesia adalah dua insiden ketika pasukan negara menembaki warga sipil tak bersenjata dan para pengunjuk rasa selama sesi khusus parlemen. Insiden pertama, yang dikenal sebagai Semanggi I , terjadi pada tanggal 13 November 1998 yang menewaskan 17 orang dan 109 orang lainnya terluka. Insiden kedua, Semanggi II , terjadi pada tanggal 24 September 1999 dan menewaskan 12 orang dan melukai lebih dari 200 orang.
+Tragedi Semanggi di Jakarta, Indonesia adalah dua insiden ketika pasukan negara menembaki warga sipil tak bersenjata dan para pengunjuk rasa selama sesi khusus parlemen. Insiden pertama, yang dikenal sebagai Semanggi I, terjadi pada tanggal 13 November 1998 yang menewaskan 17 orang dan 109 orang lainnya terluka. Insiden kedua, Semanggi II, terjadi pada tanggal 24 September 1999 dan menewaskan 12 orang dan melukai lebih dari 200 orang.
 ## Tragedi I
 Pada bulan November 1998 pemerintahan transisi Indonesia mengadakan Sidang Istimewa untuk menentukan Pemilu berikutnya dan membahas agenda-agenda pemerintahan yang akan dilakukan. Mahasiswa bergolak kembali karena mereka tidak mengakui pemerintahan Bacharuddin Jusuf Habibie dan tidak percaya dengan para anggota DPR/MPR Orde Baru. Mereka juga mendesak untuk menyingkirkan militer dari politik serta pembersihan pemerintahan dari orang-orang Orde Baru.
 Masyarakat dan mahasiswa menolak Sidang Istimewa MPR 1998 dan juga menentang dwifungsi ABRI/TNI. Sepanjang diadakannya Sidang Istimewa itu masyarakat bergabung dengan mahasiswa setiap hari melakukan demonstrasi ke jalan-jalan di Jakarta dan kota-kota besar lainnya di Indonesia. Peristiwa ini mendapat perhatian sangat besar dari seluruh Indonesia dan dunia internasional. Hampir seluruh sekolah dan universitas di Jakarta, tempat diadakannya Sidang Istimewa tersebut, diliburkan untuk mencegah mahasiswa berkumpul. Apapun yang dilakukan oleh mahasiswa mendapat perhatian ekstra ketat dari pimpinan universitas masing-masing karena mereka di bawah tekanan aparat yang tidak menghendaki aksi mahasiswa.
@@ -24,11 +24,11 @@ Mahasiswa dari Universitas Indonesia, Yun Hap meninggal dengan luka tembak di de
 Selain di Jakarta, pada aksi penolakan UU PKB ini korban juga berjatuhan di Lampung dan Palembang. Pada Tragedi Lampung 28 September 1999, 2 orang mahasiswa Universitas Lampung, Muhammad Yusuf Rizal dan Saidatul Fitriah, tewas tertembak di depan Koramil Kedaton.
 Di Palembang, 5 Oktober 1999, Meyer Ardiansyah (Universitas IBA Palembang) tewas karena tertusuk di depan Markas Kodam II/Sriwijaya.
 ## Film dokumenter
-- Student Movement in Indonesia , produksi Jakarta Media Syndication, 1999 (Youtube)
-Film dokumenter tentang gerakan mahasiswa Indonesia selama tahun 1998. Versi aslinya dengan narasi dan teks berbahasa Inggris. Diputar di bioskop-bioskop di Indonesia dengan judul Tragedi Jakarta 1998 .
-- Perjuangan Tanpa Akhir , produksi Aliansi Korban Kekerasan Negara (AKKRa), 2005
+- Student Movement in Indonesia, produksi Jakarta Media Syndication, 1999 (Youtube)
+Film dokumenter tentang gerakan mahasiswa Indonesia selama tahun 1998. Versi aslinya dengan narasi dan teks berbahasa Inggris. Diputar di bioskop-bioskop di Indonesia dengan judul Tragedi Jakarta 1998.
+- Perjuangan Tanpa Akhir, produksi Aliansi Korban Kekerasan Negara (AKKRa), 2005
 Film dokumenter berdurasi 28 menit ini bercerita tentang perjuangan orang tua korban Tragedi Trisakti (1998), Semanggi I (1998), dan II (1999) dalam upaya mereka meraih keadilan.
-- Indonesian Student Revolt. Don’t Follow Leaders , produksi Offstream , 2001
+- Indonesian Student Revolt. Don’t Follow Leaders, produksi Offstream, 2001
 Film dokumenter tentang perjalanan gerakan mahasiswa Indonesia dari 1966–1998.
 ## Peringatan
 Pada tanggal 14 November 2005, para mahasiswa menaburkan bunga di Jl. Sudirman tepat di depan kampus Universitas Atma Jaya untuk memperingati tujuh tahun Tragedi Semanggi I. Sehari sebelumnya, peringatan Tujuh Tahun Tragedi Semanggi I diadakan di Sekretariat Jaringan Solidaritas Keluarga Korban Pelanggaran HAM (JSKK), Jalan Binong 1A, samping kompleks Tugu Proklamasi. Dimulai dengan konferensi pers, diskusi, dan ditutup dengan pemutaran film dokumenter Perjuangan Tanpa Akhir karya AKKRa (Aliansi Korban Kekerasan Negara).

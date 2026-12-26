@@ -2,7 +2,7 @@
 title: Radang paru-paru
 category: Penyakit
 summary: Radang paru-paru atau pneumonia adalah kondisi inflamasi pada paru—utamanya memengaruhi kantung-kantung udara mikroskopik yang dikenal sebagai alveolus.
-tags: penyakit, pulmonologi, pneumonia, radang
+tags: pulmonologi, pneumonia, radang
 ---
 
 Radang paru-paru atau pneumonia adalah kondisi inflamasi pada paru—utamanya memengaruhi kantung-kantung udara mikroskopik yang dikenal sebagai alveolus. Kondisi ini biasanya disebabkan oleh infeksi virus atau bakteri dan lebih jarang mikroorganisme lainnya, obat-obatan tertentu, dan kondisi lain seperti penyakit autoimun.

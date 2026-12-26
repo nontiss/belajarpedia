@@ -1,11 +1,11 @@
 ---
 title: Déjà vu
 category: Kata dan frasa Prancis
-summary: Déjà vu , ( ) dari bahasa Prancis, secara harfiah "pernah dilihat", adalah fenomena merasakan sensasi kuat bahwa suatu peristiwa atau pengalaman yang saat ini sedang dialami sudah pernah dialami di masa lalu.
-tags: kata dan frasa prancis, persepsi
+summary: Déjà vu, dari bahasa Prancis, secara harfiah "pernah dilihat", adalah fenomena merasakan sensasi kuat bahwa suatu peristiwa atau pengalaman yang saat ini sedang dialami sudah pernah dialami di masa lalu.
+tags: persepsi
 ---
 
-Déjà vu , ( ) dari bahasa Prancis, secara harfiah "pernah dilihat", adalah fenomena merasakan sensasi kuat bahwa suatu peristiwa atau pengalaman yang saat ini sedang dialami sudah pernah dialami di masa lalu.
+Déjà vu, dari bahasa Prancis, secara harfiah "pernah dilihat", adalah fenomena merasakan sensasi kuat bahwa suatu peristiwa atau pengalaman yang saat ini sedang dialami sudah pernah dialami di masa lalu.
 Déjà vu adalah suatu perasaan telah mengetahui dan déjà vécu (perasaan "pernah hidup melalui" sesuatu) adalah sebuah perasaan mengingat kembali.
 Pendekatan ilmiah menolak penjelasan bahwa déjà vu adalah "prekognisi" atau "ramalan". Pendekatan ilmiah menjelaskan bahwa déjà vu adalah anomali ingatan, yang membuat kesan berbeda bahwa suatu pengalaman "diingat kembali". Penjelasan ini didukung oleh fakta bahwa arti dari "mengingat" pada waktu itu sangat kuat dalam banyak kasus, tetapi keadaan pengalaman "sebelumnya" (kapan, di mana, dan bagaimana pengalaman sebelumnya terjadi) tidak pasti atau diyakini tidak mungkin. Dua jenis déjà vu yang diperkirakan ada adalah jenis patologis dari déjà vu yang biasanya berhubungan dengan epilepsi dan non-patologis yang merupakan sebuah karakteristik dari orang yang sehat dan fenomena psikologis.
 Sebuah survei tahun 2004 menyebutkan bahwa sekitar dua pertiga populasi pernah mengalami déjà vu. Studi lain menguatkan bahwa déjà vu adalah pengalaman yang umum dialami oleh individu-individu yang sehat, dengan antara 31% dan 96% individu melaporkan pernah mengalaminya. Pengalaman déjà vu yang terjadi berkepanjangan atau sering (merupakan hal yang tidak umum), atau berhubungan dengan gejala lain, seperti halusinasi, mungkin menjadi indikator penyakit neurologis atau psikiatris.

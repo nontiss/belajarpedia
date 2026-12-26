@@ -1,19 +1,19 @@
 ---
 title: Seroja
 category: Tumbuhan air
-summary: Seroja , Lotus , atau Padma ( Nelumbo nucifera Gaertn) adalah spesies tumbuhan air tahunan dari genus Nelumbo yang berasal dari India.
-tags: tumbuhan air, tumbuhan termogenik, nelumbo, seroja
+summary: Seroja, Lotus, atau Padma (Nelumbo nucifera Gaertn) adalah spesies tumbuhan air tahunan dari genus Nelumbo yang berasal dari India.
+tags: tumbuhan termogenik, nelumbo, seroja
 ---
 
-Seroja , Lotus , atau Padma ( Nelumbo nucifera Gaertn) adalah spesies tumbuhan air tahunan dari genus Nelumbo yang berasal dari India. Di Indonesia tanaman ini sering kali disebut teratai ( Nymphaea ) walaupun sebenarnya keduanya tidak berkerabat dan berbeda jauh. Bunga Seroja memiliki tangkai panjang yang menjulang di permukaan air, sedangkan tangkai bunga Teratai berada dalam air, sehingga kelopak bunganya seolah-olah terapung di permukaan air. Seroja memiliki tangkai bunga tegak dan bunganya tidak mengapung di permukaan air, sebagaimana pada teratai.
+Seroja, Lotus, atau Padma (Nelumbo nucifera Gaertn) adalah spesies tumbuhan air tahunan dari genus Nelumbo yang berasal dari India. Di Indonesia tanaman ini sering kali disebut teratai (Nymphaea) walaupun sebenarnya keduanya tidak berkerabat dan berbeda jauh. Bunga Seroja memiliki tangkai panjang yang menjulang di permukaan air, sedangkan tangkai bunga Teratai berada dalam air, sehingga kelopak bunganya seolah-olah terapung di permukaan air. Seroja memiliki tangkai bunga tegak dan bunganya tidak mengapung di permukaan air, sebagaimana pada teratai.
 Seroja pernah dikenal dengan nama binomial Nelumbium speciosum (Willd.) atau Nymphaea nelumbo.
 Tangkai berbentuk tabung yang kosong di tengahnya untuk jalan lewat udara. Daun terdapat di permukaan air, keluar dari tangkai yang berasal dari rimpang yang berada di dalam lumpur pada dasar kolam, sungai, atau rawa. Tinggi tanaman sekitar satu meter hingga satu setengah meter.
 Daun tumbuh ke atas, tinggi di atas permukaan air. Daun berbentuk bundar penuh tanpa potongan, bergelombang di bagian tepi, dengan urat daun berkumpul ke tengah daun. Diameter daun dapat mencapai 60 cm. Permukaan daun mengandung lapisan lilin sehingga air yang jatuh ke permukaan daun membentuk butiran air.
 Bunga dengan diameter sampai 20 cm. berwarna putih bersih, kuning atau merah jambu (pink), keluar dari tangkai yang kuat menjulang di atas permukaan air. Bunga mekar di bulan Juli hingga Agustus.
-Ada beberapa kultivar seroja dengan bentuk dan warna bunga yang beragam. Lotus (genus Nelumbo ) merupakan lambang negara India.
+Ada beberapa kultivar seroja dengan bentuk dan warna bunga yang beragam. Lotus (genus Nelumbo) merupakan lambang negara India.
 ## Manfaat
 Bunga Seroja indah dipandang, sehingga banyak digunakan sebagai penghias kolam di taman-taman. Rimpangnya enak dimakan dan banyak digunakan dalam masakan Jepang, masakan Tionghoa, dan masakan India. Rimpang yang dimakan mentah dapat menjadi sumber penularan parasit Trematoda.
-Biji kaya dengan tepung sehingga bisa dimakan atau diolah menjadi bahan makanan. Biji yang direbus, dihaluskan dan dicampur gula menjadi isi Kue Bulan yang dimakan pada Festival Pertengahan Musim Gugur ( Mooncake festival ). Di Tiongkok, biji yang masih muda diminum sebagai pengganti teh. Bongkol yang berlubang-lubang seperti sarang lebah dijual dalam bentuk kering sebagai pelengkap dalam seni merangkai bunga kering.
+Biji kaya dengan tepung sehingga bisa dimakan atau diolah menjadi bahan makanan. Biji yang direbus, dihaluskan dan dicampur gula menjadi isi Kue Bulan yang dimakan pada Festival Pertengahan Musim Gugur (Mooncake festival). Di Tiongkok, biji yang masih muda diminum sebagai pengganti teh. Bongkol yang berlubang-lubang seperti sarang lebah dijual dalam bentuk kering sebagai pelengkap dalam seni merangkai bunga kering.
 Daunnya lebar sehingga sering digunakan sebagai pembungkus, terutama pembungkus ikan di pasar tradisional sebelum penggunaan kantong plastik menjadi populer.
 ## Teknik Penanaman
 Tanaman Seroja dapat berkembang biak dari biji yang sudah tua atau rimpang. Seroja dapat ditanam di pot berisi tanah berlumpur yang berair.

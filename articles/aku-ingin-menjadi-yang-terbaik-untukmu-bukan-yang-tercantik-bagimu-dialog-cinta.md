@@ -2,7 +2,7 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Dialog Cinta
 category: Buku pelajaran
 summary: Keesokan harinya, kebetulan hari ini adalah hari sabtu. Setiap ekskul mengadakan latihan bersama dihari ini. Neza masuk ekskul sastra.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Keesokan harinya, kebetulan hari ini adalah hari sabtu. Setiap ekskul mengadakan latihan bersama dihari ini. Neza masuk ekskul sastra. Karena dia memang suka membuat puisi juga kebetulan ternyata Akbar mengikuti ekskul yang sama dengan Neza.

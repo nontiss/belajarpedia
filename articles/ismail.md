@@ -1,14 +1,14 @@
 ---
 title: Ismail
 category: Tokoh yang disebutkan dalam Al-Qur'an
-summary: Isma'il atau Ismail ( ) adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dalam Islam, dia dipandang sebagai nabi dan rasul. Isma'il juga dikaitkan dengan Makkah dan pembangunan Ka'bah.
-tags: tokoh yang disebutkan dalam al-qur'an, rasul, ismail
+summary: Isma'il atau Ismail adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dalam Islam, dia dipandang sebagai nabi dan rasul. Isma'il juga dikaitkan dengan Makkah dan pembangunan Ka'bah.
+tags: rasul, ismail
 ---
 
-Isma'il atau Ismail ( ) adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dalam Islam, dia dipandang sebagai nabi dan rasul. Isma'il juga dikaitkan dengan Makkah dan pembangunan Ka'bah. Isma'il merupakan anak pertama Ibrahim dan moyang Muhammad. Keturunannya disebut Arab al-Musta ribah ("Arab yang di-Arab-kan"), karena mereka bukan asli Arab dan mempelajari bahasa Arab dari penduduk asli setempat. Dalam agama Yahudi dan Kristen, tokoh ini disebut Ismael .
+Isma'il atau Ismail adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dalam Islam, dia dipandang sebagai nabi dan rasul. Isma'il juga dikaitkan dengan Makkah dan pembangunan Ka'bah. Isma'il merupakan anak pertama Ibrahim dan moyang Muhammad. Keturunannya disebut Arab al-Musta ribah ("Arab yang di-Arab-kan"), karena mereka bukan asli Arab dan mempelajari bahasa Arab dari penduduk asli setempat. Dalam agama Yahudi dan Kristen, tokoh ini disebut Ismael.
 ## Ayat
 ## Nama
-Isma'il berasal dari dua kata yakni "dengarlah!" ( isma ٱسْمَعْ ) dan "Tuhan" ( al/il إيل ), yang artinya "Dengarlah (doa kami wahai) Tuhan."
+Isma'il berasal dari dua kata yakni "dengarlah!" (isma ٱسْمَعْ) dan "Tuhan" (al/il إيل), yang artinya "Dengarlah (doa kami wahai) Tuhan."
 Doa nabi Ibrahim kepada Tuhan yang terdapat dalam Qur'an
 رَبِّ هَبْ لِي مِنَ ٱلصّٰلِحِيْنَ
 , artinya "Wahai Tuhanku anugerahkanlah kepadaku (seorang anak laki-laki) yang termasuk golongan orang-orang yang salih"

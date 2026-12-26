@@ -1,11 +1,11 @@
 ---
 title: Baihakki Khaizan
 category: Pemain sepak bola Singapura
-summary: Baihakki bin Khaizan ( ) adalah seorang mantan pemain sepak bola profesional asal Singapura yang bermain pada posisi bek tengah.
-tags: pemain sepak bola singapura, pemain persija jakarta, pemain persib bandung, baihakki, khaizan
+summary: Baihakki bin Khaizan adalah seorang mantan pemain sepak bola profesional asal Singapura yang bermain pada posisi bek tengah.
+tags: pemain persija jakarta, pemain persib bandung, baihakki, khaizan
 ---
 
-Baihakki bin Khaizan ( ) adalah seorang mantan pemain sepak bola profesional asal Singapura yang bermain pada posisi bek tengah. Baihakki dikenal sebagai salah satu bek terbaik di kawasan Asia Tenggara selama masa kariernya sebagai pemain sepak bola. Dia telah meniti kariernya bermain di Indonesia, Malaysia, dan Thailand.
+Baihakki bin Khaizan adalah seorang mantan pemain sepak bola profesional asal Singapura yang bermain pada posisi bek tengah. Baihakki dikenal sebagai salah satu bek terbaik di kawasan Asia Tenggara selama masa kariernya sebagai pemain sepak bola. Dia telah meniti kariernya bermain di Indonesia, Malaysia, dan Thailand.
 Bersama Khairul Amri, Shahril Ishak, dan Hassan Sunny, Baihakki termasuk dalam angkatan perintis National Football Academy pada tahun 2000.
 Baihakki adalah pemain asing pertama dan satu-satunya yang memenangkan penghargaan 'Pemain Bertahan Terbaik' FAM Football Awards pada tahun 2013, di mana dia memenangkan Liga Super Malaysia 2013 bersama LionsXII. Dia juga telah memenangkan 3 gelar Kejuaraan AFF bersama tim nasional Singapura dan masuk dalam Tim Terbaik Kejuaraan AFF Sepanjang Masa.
 ## Karier klub

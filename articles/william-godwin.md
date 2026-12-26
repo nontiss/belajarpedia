@@ -2,7 +2,7 @@
 title: William Godwin
 category: Anarkis
 summary: William Godwin (Lahir: 3 Maret 1756 – Meninggal: 7 April 1836) adalah seorang penulis ilmu politik dan juga seorang novelis asal Inggris.
-tags: anarkis, anarkis inggris, pendidikan, william, godwin
+tags: anarkis inggris, pendidikan, william, godwin
 ---
 
 William Godwin (Lahir: 3 Maret 1756 – Meninggal: 7 April 1836) adalah seorang penulis ilmu politik dan juga seorang novelis asal Inggris.

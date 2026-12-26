@@ -1,11 +1,11 @@
 ---
 title: Uni Emirat Arab
 category: Uni Emirat Arab
-summary: Uni Emirat Arab (disingkat UEA ) atau Emirat Arab , secara resmi bernama Perserikatan Emirat Arab (disingkat PEA ; ) adalah negara feredasi keamiran di Asia Barat.
-tags: uni emirat arab, negara di timur tengah, negara di asia, emirat
+summary: Uni Emirat Arab (disingkat UEA) atau Emirat Arab, secara resmi bernama Perserikatan Emirat Arab (disingkat PEA) adalah negara feredasi keamiran di Asia Barat.
+tags: negara di timur tengah, negara di asia, emirat
 ---
 
-Uni Emirat Arab (disingkat UEA ) atau Emirat Arab , secara resmi bernama Perserikatan Emirat Arab (disingkat PEA ; ) adalah negara feredasi keamiran di Asia Barat. Negara ini terletak di sebelah timur Jazirah Arab dan berbatasan dengan Oman dan Arab Saudi, dan memiliki perbatasan maritim di Teluk Persia dengan Qatar dan Iran. Abu Dhabi adalah ibu kota negara ini, sementara Dubai menjadi kota yang paling padat.
+Uni Emirat Arab (disingkat UEA) atau Emirat Arab, secara resmi bernama Perserikatan Emirat Arab (disingkat PEA) adalah negara feredasi keamiran di Asia Barat. Negara ini terletak di sebelah timur Jazirah Arab dan berbatasan dengan Oman dan Arab Saudi, dan memiliki perbatasan maritim di Teluk Persia dengan Qatar dan Iran. Abu Dhabi adalah ibu kota negara ini, sementara Dubai menjadi kota yang paling padat.
 Emirat Arab merupakan sebuah Monarki terpilih yang terbentuk atas federasi dari tujuh emirat, yaitu Abu Dhabi, Ajman, Dubai, Fujairah, Ras al-Khaimah, Sharjah dan Umm al-Qaiwain. Setiap keamiran diperintah oleh seorang Syekh dan bersama-sama, membentuk Dewan Federal Tertinggi; salah satu dari syekh tersebut bertugas sebagai Presiden Perserikatan Emirat Arab. Pada 2013, negara ini memiliki populasi 9.2 juta, akan tetapi hanya 1.4 juta (±15 %) penduduknya adalah warga negara asli dan 7.8 juta (±85 %) termasuk kelompok warga asing ekspatriat. Sampai 2020, Emirat Arab diperkirakan memiliki penduduk sebesar 9.9 juta jiwa.
 Islam adalah agama resmi sedangkan bahasa Arab menjadi bahasa resmi. Cadangan minyak dan gas alam Emirat Arab, masing-masing adalah yang terbesar keenam dan ketujuh di dunia. Zayed bin Sultan Al Nahyan, penguasa Abu Dhabi dan presiden pertama negara itu, mengawasi perkembangan Emirat Arab dengan menginvestasikan pendapatan minyak ke dalam perawatan kesehatan, pendidikan, dan infrastruktur.
 ## Sejarah
@@ -46,7 +46,7 @@ Berdasarkan sensus Kementerian Perekonomian pada tahun 2005, 70% dari total popu
 ## Kota terbesar
 Kota terbesar di negara ini adalah kota Dubai.
 ## Bahasa
-Bahasa Arab adalah bahasa nasional Emirat Arab. Dialek Teluk bahasa Arab dituturkan secara asli oleh orang-orang Emirat . Karena daerah itu diduduki oleh Inggris hingga 1971, bahasa Inggris adalah bahasa utama di UAE. Dengan demikian, pengetahuan tentang bahasa adalah persyaratan ketika melamar untuk sebagian besar pekerjaan lokal. Bahasa dunia lainnya diwakili oleh populasi ekspatriat yang diambil dari campuran beragam kebangsaan.
+Bahasa Arab adalah bahasa nasional Emirat Arab. Dialek Teluk bahasa Arab dituturkan secara asli oleh orang-orang Emirat. Karena daerah itu diduduki oleh Inggris hingga 1971, bahasa Inggris adalah bahasa utama di UAE. Dengan demikian, pengetahuan tentang bahasa adalah persyaratan ketika melamar untuk sebagian besar pekerjaan lokal. Bahasa dunia lainnya diwakili oleh populasi ekspatriat yang diambil dari campuran beragam kebangsaan.
 ## Budaya
 Emirat Arab mempunyai hubungan yang cukup kuat dengan masyarakat Arab lain di seluruh dunia. Pemerintah berdedikasi untuk mempertahankan unsur-unsur tradisional dalam kesenian dan kebudayaan termasuk melalui Yayasan Kebudayaan Abu Dhabi. Perubahan dalam kehidupan sosial juga mengalami perubahan dan olahraga-olahraga baru mulai terkenal di samping balap unta.
 

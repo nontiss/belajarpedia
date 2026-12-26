@@ -2,7 +2,7 @@
 title: Biosphere 2
 category: Ekosistem buatan
 summary: Biosphere 2 adalah sebuah sistem ekologikal tertutup buatan manusia di Oracle, Arizona dibangun oleh Edward P. Bass, Space Biosphere Ventures, dan lainnya.
-tags: ekosistem buatan, rumah kaca, eksperimen ekologis, biosphere
+tags: rumah kaca, eksperimen ekologis, biosphere
 ---
 
 Biosphere 2 adalah sebuah sistem ekologikal tertutup buatan manusia di Oracle, Arizona dibangun oleh Edward P. Bass, Space Biosphere Ventures, dan lainnya. Dibangun antara 1987 dan 1989, dia digunakan untuk menguji apakah dan bagaimana manusia dapat hidup dan bekerja dalam sebuah biosphere tertutup, selagi melakukan eksperimen ilmiah. Dia digunakan untuk meneliti kemungkinan penggunaan biosphere tertutup dalam kolonisasi angkasa, dan juga mengizinkan untuk penelitian dan manipulasi sebuah biosphere tanpa merugikan Bumi. Nama ini berasal dari Biosphere 1, Bumi.

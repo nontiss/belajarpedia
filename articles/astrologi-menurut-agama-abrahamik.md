@@ -2,7 +2,7 @@
 title: Astrologi menurut agama Abrahamik
 category: Akidah
 summary: Astrologi menurut agama Abrahamik adalah hal yang terlarang didasarkan pada catatan di dalam Alkitab.
-tags: akidah, astrologi, menurut, agama
+tags: astrologi, menurut, agama
 ---
 
 Astrologi menurut agama Abrahamik adalah hal yang terlarang didasarkan pada catatan di dalam Alkitab. Hal ini disebabkan karena dalam ilmu astrologi meyakini bahwa posisi benda-benda langit dan pergerakannya memiliki pengaruh terhadap nasib seseorang atau kejadian yang akan terjadi di bumi. Adanya sebagian penyandaran Astrologi kepada Agama Abrahamik (seperti Astrologi Yahudi atau Astrologi Islam) adalah suatu kesalahan, baik karena ketidak-mampuan membedakan definisi astrologi dengan astronomi yang diperbolehkan, atau juga karena terjadinya penyimpangan dari akidah yang jelas tertulis di dalam Alkitab.
@@ -12,11 +12,11 @@ Astrologi merupakan hal yang tercela dan keji dalam akidah Yahudi setara dengan 
 ## Menurut akidah Islam
 Ilmu Astrologi (juga Ilmu nujum, horoskop, zodiak atau ramalan bintang) dalam akidah Islam adalah hal yang terlarang dan merupakan dosa besar yang digolongkan ke dalam kategori ilmu sihir dan bentuk kesyirikan. Karena di dalamnya mengajarkan ramalan tentang kejadian yang belum dan akan terjadi juga pengakuan mengetahui ilmu gaib yang menjadi kekhususan Allah, seperti rejeki, jodoh, umur, dll.
 ## Definisi
-Dalam syariat dibedakan antara At-Tanjim ( ilmu Ta'tsir ) yaitu berdalil dengan keadaan bintang-bintang terhadap kejadian-kejadian di bumi, berbeda dengan Ilmu Taisir yakni mencari arah kiblat, waktu-waktu shalat, dan mengetahui pergantian musim dengan meneliti kedudukan bintang. maka ilmu Astronomi yang seperti ini tidaklah terlarang.
+Dalam syariat dibedakan antara At-Tanjim (ilmu Ta'tsir) yaitu berdalil dengan keadaan bintang-bintang terhadap kejadian-kejadian di bumi, berbeda dengan Ilmu Taisir yakni mencari arah kiblat, waktu-waktu shalat, dan mengetahui pergantian musim dengan meneliti kedudukan bintang. maka ilmu Astronomi yang seperti ini tidaklah terlarang.
 ## Jenis keyakinan terhadap Astrologi
 Ada tiga jenis keyakinan terhadap Astrologi dan ketiga jenis tersebut haram:
 - Keyakinan bahwa posisi benda langit yang menciptakan segala kejadian yang ada di alam semesta dan segala kejadian berasal dari pergerakan benda langit. Maka keyakinan seperti ini mengingkari Allah sebagai pencipta.
-- Keyakinan bahwa posisi benda langit yang ada hanyalah sebagai sebab ( ta’tsir ) dan tidak menciptakan segala kejadian yang ada. Tetap meyakini bahwa yang menciptakan setiap kejadian hanyalah Allah, sedangkan posisi benda langit tersebut hanyalah sebab semata. Maka keyakinan seperti ini tetap keliru dan termasuk syirik asghar karena Allah tidak menjadikan benda langit tersebut sebagai sebab.
+- Keyakinan bahwa posisi benda langit yang ada hanyalah sebagai sebab (ta’tsir) dan tidak menciptakan segala kejadian yang ada. Tetap meyakini bahwa yang menciptakan setiap kejadian hanyalah Allah, sedangkan posisi benda langit tersebut hanyalah sebab semata. Maka keyakinan seperti ini tetap keliru dan termasuk syirik asghar karena Allah tidak menjadikan benda langit tersebut sebagai sebab.
 - Posisi benda langit sebagai petunjuk untuk peristiwa masa akan datang. Keyakinan semacam ini berarti pengakuan atas ilmu gaib yang termasuk perdukunan dan sihir.
 ## Tentang Gerhana
 Muhammad menegaskan bahwa Gerhana tidak ada hubungannya dengan kelahiran maupun kematian seseorang, melainkan hanya salah satu di antara tanda kebesaran Allah.

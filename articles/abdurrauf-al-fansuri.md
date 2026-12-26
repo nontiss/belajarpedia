@@ -1,18 +1,18 @@
 ---
 title: Abdurrauf al-Fansuri
 category: Kelahiran abad ke-17
-summary: Syekh Abdurrauf bin Ali al-Jawi al-Fansuri al-Singkili ( ; sekitar 1024 H/1615 M – 1105 H/1693 M), sering ditulis Abdurrauf Singkel , Abdurrauf al-Singkili , atau Abdurrauf al-Fansuri , adalah seorang ulama, ahli fikih, tafsir, hadis, tasaw
-tags: kelahiran abad ke-17, kematian 1693, kesultanan aceh, abdurrauf, fansuri
+summary: Syekh Abdurrauf bin Ali al-Jawi al-Fansuri al-Singkili (sekitar 1024 H/1615 M – 1105 H/1693 M), sering ditulis Abdurrauf Singkel, Abdurrauf al-Singkili, atau Abdurrauf al-Fansuri, adalah seorang ulama, ahli fikih, tafsir, hadis, tasaw
+tags: kematian 1693, kesultanan aceh, abdurrauf, fansuri
 ---
 
-Syekh Abdurrauf bin Ali al-Jawi al-Fansuri al-Singkili ( ; sekitar 1024 H/1615 M – 1105 H/1693 M), sering ditulis Abdurrauf Singkel , Abdurrauf al-Singkili , atau Abdurrauf al-Fansuri , adalah seorang ulama, ahli fikih, tafsir, hadis, tasawuf, dan pemimpin Tarekat Syattariyah dari Kesultanan Aceh pada abad ke-17. Dalam tradisi Aceh ia lebih dikenal dengan gelar Teungku Syiah Kuala atau Teungku di Kuala , yang berkaitan dengan tempat ia tinggal, mengajar, dan akhirnya dimakamkan di kawasan kuala atau muara Krueng Aceh.
+Syekh Abdurrauf bin Ali al-Jawi al-Fansuri al-Singkili (sekitar 1024 H/1615 M – 1105 H/1693 M), sering ditulis Abdurrauf Singkel, Abdurrauf al-Singkili, atau Abdurrauf al-Fansuri, adalah seorang ulama, ahli fikih, tafsir, hadis, tasawuf, dan pemimpin Tarekat Syattariyah dari Kesultanan Aceh pada abad ke-17. Dalam tradisi Aceh ia lebih dikenal dengan gelar Teungku Syiah Kuala atau Teungku di Kuala, yang berkaitan dengan tempat ia tinggal, mengajar, dan akhirnya dimakamkan di kawasan kuala atau muara Krueng Aceh.
 Abdurrauf merupakan salah satu figur terpenting dalam pembentukan tradisi intelektual Islam Melayu pada abad ke-17. Ia menghabiskan sekitar sembilan belas tahun belajar di berbagai pusat keilmuan di Arabia dan Haramain, berhubungan dengan sedikitnya sembilan belas guru serta puluhan ulama lain, sebelum kembali ke Aceh sekitar 1661. Di Madinah ia berguru terutama kepada Ahmad al-Qushashi dan Ibrahim al-Kurani, dua ulama yang memainkan peranan penting dalam jaringan keilmuan Haramain abad ke-17.
 Sepulang ke Aceh, Abdurrauf memperoleh kedudukan penting di lingkungan istana dan dalam berbagai sumber disebut menjabat sebagai Qadi Malik al-Adil, mufti, atau otoritas utama keagamaan Kesultanan Aceh. Ia hidup sepanjang pemerintahan empat sultanah Aceh—Tajul Alam Safiatuddin Syah, Nurul Alam Naqiatuddin Syah, Inayat Zakiatuddin Syah, dan sebagian masa Kamalat Syah Zinatuddin—dan menulis beberapa karya atas permintaan istana.
-Karya terkenalnya, Tarjumān al-Mustafīd , merupakan tafsir lengkap Al-Qur'an berbahasa Melayu paling awal yang masih diketahui. Karya tersebut beredar luas dalam bentuk manuskrip dan kemudian dicetak di Istanbul pada 1884, disusul penerbitan di Bulaq, Mekkah, Istanbul, Kairo, Singapura, dan tempat lainnya. Karya fikihnya, Mirʾāt al-Ṭullāb , menjadi salah satu teks hukum Islam Melayu paling penting abad ke-17, sedangkan berbagai risalah seperti Tanbīh al-Māsyī , ʿUmdat al-Muhtājīn , Kifāyat al-Muhtājīn , dan Daqāʾiq al-Ḥurūf menunjukkan kedudukannya sebagai salah satu pemikir tasawuf utama Nusantara.
+Karya terkenalnya, Tarjumān al-Mustafīd, merupakan tafsir lengkap Al-Qur'an berbahasa Melayu paling awal yang masih diketahui. Karya tersebut beredar luas dalam bentuk manuskrip dan kemudian dicetak di Istanbul pada 1884, disusul penerbitan di Bulaq, Mekkah, Istanbul, Kairo, Singapura, dan tempat lainnya. Karya fikihnya, Mirʾāt al-Ṭullāb, menjadi salah satu teks hukum Islam Melayu paling penting abad ke-17, sedangkan berbagai risalah seperti Tanbīh al-Māsyī, ʿUmdat al-Muhtājīn, Kifāyat al-Muhtājīn, dan Daqāʾiq al-Ḥurūf menunjukkan kedudukannya sebagai salah satu pemikir tasawuf utama Nusantara.
 Jaringan muridnya kemudian berperan dalam penyebaran Syattariyah dan tradisi keilmuan Aceh ke berbagai kawasan Nusantara. Di antaranya adalah Burhanuddin Ulakan di Minangkabau, Abdul Muhyi Pamijahan di Jawa Barat, Abdul Malik bin Abdullah atau Tok Pulau Manis di Terengganu, serta Baba Daud al-Rumi di Aceh.
 ## Nama dan gelar
 Bentuk nama yang paling lazim dijumpai dalam kajian akademik adalah:
-- ʿAbd al-Raʾūf ibn ʿAlī al-Jāwī al-Fanṣūrī al-Sinkilī .
+- ʿAbd al-Raʾūf ibn ʿAlī al-Jāwī al-Fanṣūrī al-Sinkilī.
 Peter G. Riddell menggunakan bentuk ʿAbd al-Raʾūf b. ʿAlī al-Jāwī al-Fanṣūrī al-Singkilī.
 Namun terdapat perkiraan lain, antara lain sekitar 1593 dan sekitar 1620. Tidak terdapat dokumen kelahiran sezaman yang memungkinkan tanggal tertentu dipastikan.
 Karena itu, sekitar 1615 lebih tepat digunakan daripada memberikan tanggal dan bulan kelahiran yang pasti.
@@ -110,7 +110,7 @@ Isinya menerangkan dasar untuk mengetahui:
 - bulan;
 - serta konversi atau penentuan kalender sederhana.
 Teks dimulai dengan seruan kepada seorang murid untuk mengetahui bilangan tahun Hijriah sebelum menentukan huruf tahun.
-Karena baru diketahui melalui satu salinan dan atribusinya perlu terus diuji secara filologis, karya ini sebaiknya disebut sebagai risalah yang diatribusikan kepada Abdurrauf, bukan ditempatkan setara dengan karya yang atribusinya telah sangat kuat seperti Tarjumān al-Mustafīd atau Mirʾāt al-Ṭullāb .
+Karena baru diketahui melalui satu salinan dan atribusinya perlu terus diuji secara filologis, karya ini sebaiknya disebut sebagai risalah yang diatribusikan kepada Abdurrauf, bukan ditempatkan setara dengan karya yang atribusinya telah sangat kuat seperti Tarjumān al-Mustafīd atau Mirʾāt al-Ṭullāb.
 ## Karya-karya
 Jumlah pasti karya Abdurrauf masih diperdebatkan.
 Azyumardi Azra, dengan merujuk Voorhoeve dan Ali Hasjmy, menyebut sekitar 22 karya.
@@ -213,7 +213,7 @@ A.H. Johns memberi perhatian pada hubungan Abdurrauf dengan tradisi Ibn Arabi da
 Peter G. Riddell melakukan kajian mendalam terhadap Tarjumān al-Mustafīd dan menunjukkan peran dominan Tafsir al-Jalalayn sebagai sumber dasarnya.
 Oman Fathurahman melalui kajian filologis Tanbīh al-Māsyī dan manuskrip Syattariyah memberikan rekonstruksi lebih terperinci tentang respons Abdurrauf terhadap kontroversi wujudiyyah dan transmisi tarekatnya.
 Kajian mutakhir juga mengembangkan penelitian mengenai:
-- kontribusi Baba Daud al-Rumi terhadap Tarjumān al-Mustafīd ;
+- kontribusi Baba Daud al-Rumi terhadap Tarjumān al-Mustafīd;
 - sejarah cetak Ottoman;
 - ilmu falak;
 - kepemimpinan perempuan;

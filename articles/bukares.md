@@ -1,21 +1,21 @@
 ---
 title: Bukares
 category: Ibu kota negara
-summary: Bukares , juga dieja Bucharest ( ), adalah ibu kota dan kota terbesar di Rumania. Kota ini merupakan pusat industri, budaya dan finansial Rumania. Kota ini terletak di tepi sungai Dâmboviţa.
-tags: ibu kota negara, kota di rumania, ibu kota negara di eropa, bukares
+summary: Bukares, juga dieja Bucharest, adalah ibu kota dan kota terbesar di Rumania. Kota ini merupakan pusat industri, budaya dan finansial Rumania. Kota ini terletak di tepi sungai Dâmboviţa.
+tags: kota di rumania, ibu kota negara di eropa, bukares
 ---
 
-Bukares , juga dieja Bucharest ( ), adalah ibu kota dan kota terbesar di Rumania. Kota ini merupakan pusat industri, budaya dan finansial Rumania. Kota ini terletak di tepi sungai Dâmboviţa.
-Kota București pertama kali disebut dalam sebuah dokumen tahun 1459. Sejak saat itu, kota ini mengalami berbagai perubahan. Bukares menjadi ibu kota Rumania pada tahun 1862 dan menjadi pusat media massa, budaya dan seni Rumania. Arsitektur Bukares merupakan gabungan dari gaya historis, komunis dan modern. Pada periode antar dua perang dunia, arsitektur kota ini membuat Bukares dijuluki sebagai "Paris Kecil di Timur" ( Micul Paris ). Meskipun banyak bangunan yang mengalami kerusakan akibat perang, gempa bumi dan program sistematisasi Nicolae Ceaușescu, banyak bangunan bersejarah yang hingga kini masih bertahan.
+Bukares, juga dieja Bucharest, adalah ibu kota dan kota terbesar di Rumania. Kota ini merupakan pusat industri, budaya dan finansial Rumania. Kota ini terletak di tepi sungai Dâmboviţa.
+Kota București pertama kali disebut dalam sebuah dokumen tahun 1459. Sejak saat itu, kota ini mengalami berbagai perubahan. Bukares menjadi ibu kota Rumania pada tahun 1862 dan menjadi pusat media massa, budaya dan seni Rumania. Arsitektur Bukares merupakan gabungan dari gaya historis, komunis dan modern. Pada periode antar dua perang dunia, arsitektur kota ini membuat Bukares dijuluki sebagai "Paris Kecil di Timur" (Micul Paris). Meskipun banyak bangunan yang mengalami kerusakan akibat perang, gempa bumi dan program sistematisasi Nicolae Ceaușescu, banyak bangunan bersejarah yang hingga kini masih bertahan.
 Per bulan Januari 2023, terdapat 1,74 juta penduduk yang tinggal di dalam batas kota Bukares, dan jika ditambahkan dengan kota-kota satelit di sekitar wilayah perkotaan, wilayah metropolitan Bukares memiliki populasi 2,3 juta orang. Bukares adalah kota terbesar kedelapan di Uni Eropa berdasarkan jumlah penduduk dalam batas kota, setelah Hamburg di Jerman dan sebelum Budapest di Hongaria.
 Bukares merupakan kota paling sejahtera di Rumania dan merupakan pusat industri dan transportasi di Eropa Timur. Kota ini memiliki berbagai fasilitas konvensi, pendidikan, budaya, pusat perbelanjaan dan tempat rekreasi.
-Kota ini secara administratif dikenal sebagai "Kotamadya Bukares" ( ), dan memiliki tingkat administratif yang sama dengan tingkat kabupaten nasional, yang selanjutnya dibagi lagi menjadi enam sektor, yang masing-masing diatur oleh wali kota setempat.
+Kota ini secara administratif dikenal sebagai "Kotamadya Bukares", dan memiliki tingkat administratif yang sama dengan tingkat kabupaten nasional, yang selanjutnya dibagi lagi menjadi enam sektor, yang masing-masing diatur oleh wali kota setempat.
 ## Sejarah
 Menurut legenda, Bucureşti didirikan oleh seorang gembala yang bernama Bucur.
 Kota Bukares pertama kali disebut sebagai "Benteng București" pada tahun 1459. București menjadi tempat kediaman pangeran Wallachia Vlad III. Istana Curtea Veche kemudian didirikan oleh pangeran Mircea Ciobanul dan pada perkembangan berikutnya, Bukares menjadi kediaman musim panas. Kota ini bersaing memperebutkan status ibu kota dengan Târgovişte karena meningkatnya kepentingan Bukares di Muntenia.
 Setelah dibakar oleh Utsmaniyah pada abad ke-17, Bukares direstorasi dan terus berkembang. Pusat kota Bukares saat itu berada di sekitar jalan "Uliţa Mare". Sebelum tahun 1700-an, Bukares menjadi pusat perdagangan paling penting di Wallachia dan menjadi lokasi permanen istana Wallachia setelah tahun 1698 (dimulai pada era Constantin Brâncoveanu).
 Kota ini diambil dari kekuasaan Utsmaniyah dan diduduki oleh Monarki Habsburg (1716, 1737, 1789) dan Kekaisaran Rusia (tiga kali antara 1768 dan 1806). Pada tahun 1848, revolusi Wallachia 1848 meletus di Bukares. București tetap berada dibawah pendudukan asing hingga April 1851, dan diduduki kembali oleh tentara Rusia selama Perang Krimea.
-Pada tahun 1861, ketika Wallachia dan Moldavia bersatu membentuk Kepangeranan Rumania, Bukares menjadi ibu kota negara; pada tahun 1881, kota ini menjadi pusat politik Kerajaan Rumania. Populasi Bukares meningkat tajam karena status barunya. Arsitektur Bukares pada masa ini memberikannya gelar "Paris di Timur" (atau "Paris Kecil", Micul Paris ).
+Pada tahun 1861, ketika Wallachia dan Moldavia bersatu membentuk Kepangeranan Rumania, Bukares menjadi ibu kota negara; pada tahun 1881, kota ini menjadi pusat politik Kerajaan Rumania. Populasi Bukares meningkat tajam karena status barunya. Arsitektur Bukares pada masa ini memberikannya gelar "Paris di Timur" (atau "Paris Kecil", Micul Paris).
 Antara 6 Desember 1916 dan November 1918, Bukares diduduki oleh tentara Jerman. Setelah Perang Dunia I, Bukares menjadi ibu kota Rumania Raya. Sebagai ibu kota negara anggota Blok Poros, Bukares mengalami kerusakan berat selama Perang Dunia II akibat pengeboman oleh Sekutu. Pada 23 Agustus 1944, kudeta yang membawa Rumania bergabung dengan Sekutu menyebabkan terjadinya pengeboman oleh Luftwaffe yang destruktif.
 Selama kepemimpinan Nicolae Ceaușescu (1965–1989), banyak bangunan bersejarah di kota ini hancur dan digantikan dengan bangunan bergaya komunis. Pada tahun 1977, gempa bumi berkekuatan 7,4 skala Richter menewaskan 1.500 orang dan menghancurkan banyak bangunan tua.
 Revolusi Rumania 1989 yang bermula di Timişoara menyebar ke Bukares. Revolusi ini berhasil menjatuhkan rezim Ceauşescu. Tidak puas dengan kepemimpinan setelah revolusi, liga pelajar dan kelompok oposisi melancarkan demonstrasi besar tahun 1990 (peristiwa ini disebut Golaniada), yang dihentikan dengan kekerasan oleh penambang di Valea Jiului (peristiwa ini disebut Mineriadă).
@@ -24,13 +24,13 @@ Pada tahun 2015, 64 orang tewas dalam kebakaran klub malam Colectiv. Kemudian di
 ## Geografi
 Bukares terletak di tepi sungai Dâmboviţa. Beberapa danau dengan yang paling penting adalah Danau Herăstrău, Floreasca, Tei dan Colentina berada di kota ini. Selain itu, di Bukares juga terdapat danau buatan kecil Danau Cișmigiu yang dikelilingi oleh Taman Cişmigiu.
 Kota ini terletak di bagian tenggara Rumania. Dahulu, wilayah tempat Bukares berdiri dipenuhi oleh hutan Vlăsiei.
-București memiliki luas sebesar . Ketinggian kota ini bervariasi dari di jembatan Dâmboviţa hingga di gereja Militari.
+București memiliki luas sebesar. Ketinggian kota ini bervariasi dari di jembatan Dâmboviţa hingga di gereja Militari.
 ## Iklim
-Iklim Bukares adalah iklim kontinental (klasifikasi iklim Koppen Dfa ). Suhu di kota ini pada musim dingin dapat mencapai , kadang-kadang turun hingga dibawah ; suhu dapat mencapai -20 C, tetapi jarang terjadi. Pada musim panas, rata-rata suhu di Bukares adalah . Selama musim semi dan gugur, rata-rata suhu harian bervariasi antara hingga , dengan tingkat presipitasi yang cenderung lebih tinggi daripada musim panas.
+Iklim Bukares adalah iklim kontinental (klasifikasi iklim Koppen Dfa). Suhu di kota ini pada musim dingin dapat mencapai, kadang-kadang turun hingga dibawah; suhu dapat mencapai -20 C, tetapi jarang terjadi. Pada musim panas, rata-rata suhu di Bukares adalah. Selama musim semi dan gugur, rata-rata suhu harian bervariasi antara hingga, dengan tingkat presipitasi yang cenderung lebih tinggi daripada musim panas.
 ## Pemerintahan
-Bukares memiliki status yang setingkat dengan provinsi dan dipimpin oleh seorang wali kota. Kota ini memiliki status yang unik karena merupakan satu-satunya munisipalitas di Rumania yang tidak menjadi bagian dari sebuah provinsi. ( judeţe )
+Bukares memiliki status yang setingkat dengan provinsi dan dipimpin oleh seorang wali kota. Kota ini memiliki status yang unik karena merupakan satu-satunya munisipalitas di Rumania yang tidak menjadi bagian dari sebuah provinsi. (judeţe)
 ## Sektor
-Kota ini terbagi menjadi enam sektor ( sectoare ), dengan tiap sektor memiliki dewan sektor, balai kota dan wali kota-nya sendiri. Sektor tersebut adalah:
+Kota ini terbagi menjadi enam sektor (sectoare), dengan tiap sektor memiliki dewan sektor, balai kota dan wali kota-nya sendiri. Sektor tersebut adalah:
 - Sektor 1 (populasi 227.717): Dorobanţi, Băneasa, Aviaţiei, Pipera, Aviatorilor, Primăverii, Romană, Victoriei, Herăstrău Park, Bucureștii Noi, Dămăroaia, Strǎuleşti, Griviţa, 1 Mai, Pădurea Băneasa, Pajura, Domenii dan sebagian kecil Giuleşti.
 - Sektor 2 (populasi 357.338): Pantelimon, Colentina, Iancului, Tei, Floreasca, Moşilor, Obor, Vatra Luminoasă, Fundeni, Plumbuita, Ştefan cel Mare, Baicului.
 - Sektor 3 (populasi 399.231): Vitan, Dudeşti, Titan, Centrul Civic, Dristor, Lipscani, Muncii, Unirii.
@@ -51,7 +51,7 @@ Perusahaan Amazon, Microsoft, Ubisoft, Oracle Corporation, atau IBM, semuanya ad
 ## Transportasi
 Bukares dilintasi oleh dua rute internasional utama: koridor transportasi Pan-Eropa IV dan IX.
 ## Transportasi umum
-Jaringan transportasi umum Bukares adalah yang terbesar di Rumania dan salah satu yang terbesar di Eropa. Terdiri dari Metro Bukares yang dijalankan oleh Metrorex, serta sistem transportasi darat yang dijalankan oleh STB ( Societatea de Transport București , sebelumnya dikenal sebagai RATB), yang terdiri dari bus, bus troli, trem, dan rel ringan. Selain itu, sistem minibus pribadi juga beroperasi di Bukares. Pada tahun 2007, batasan 10.000 izin taksi diberlakukan.
+Jaringan transportasi umum Bukares adalah yang terbesar di Rumania dan salah satu yang terbesar di Eropa. Terdiri dari Metro Bukares yang dijalankan oleh Metrorex, serta sistem transportasi darat yang dijalankan oleh STB (Societatea de Transport București, sebelumnya dikenal sebagai RATB), yang terdiri dari bus, bus troli, trem, dan rel ringan. Selain itu, sistem minibus pribadi juga beroperasi di Bukares. Pada tahun 2007, batasan 10.000 izin taksi diberlakukan.
 ## Udara
 Bukares memiliki dua bandar udara:
 - Bandar Udara Internasional Henri Coandă (IATA: OTP, ICAO: LROP), terletak 16,5 km di utara pusat kota Bukares, di kota Otopeni, Ilfov. Ini adalah bandara tersibuk di Rumania dalam hal lalu lintas penumpang, melayani 12.807.032 penumpang pada tahun 2017.
@@ -76,7 +76,7 @@ Lebih dari 450 sekolah dasar dan menengah negeri berada di Bukares, semuanya dik
 Sepak bola adalah olahraga yang paling diikuti di Bukares. Kota ini memiliki berbagai klub yang terkenal di Eropa, termasuk beberapa yang paling terkenal seperti CSA Steaua București, FC Dinamo București, dan FC Rapid București.
 Arena Națională adalah stadion baru di Bukares yang diresmikan pada 6 September 2011. Stadion ini adalah tuan rumah Final Liga Europa 2012 dan memiliki kapasitas 55.600 kursi, menjadikannya salah satu stadion terbesar di Eropa Tenggara dan salah satu dari sedikit stadion yang memiliki atap.
 Selain itu, di Bukares juga terdapat klub hoki es, rugby, basket, bola tangan, polo air dan voli.
-Sejak 2007, diadakan balapan tahunan di tempat yang disebut Bucharest Ring. Kompetisi ini disebut Bucharest City Challenge .
+Sejak 2007, diadakan balapan tahunan di tempat yang disebut Bucharest Ring. Kompetisi ini disebut Bucharest City Challenge.
 Setiap musim gugur, di Bukares juga diadakan turnamen tenis Rumania Terbuka.
 ## Kota kembar
 Kota-kota yang memiliki hubungan kota kembar dengan Bukares adalah:

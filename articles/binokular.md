@@ -1,11 +1,11 @@
 ---
 title: Binokular
 category: Optika
-summary: Binokular atau teropong (dari bahasa Latin, bi- , "dua-", dan oculus , "mata") adalah alat yang dipegang dengan tangan dan dipakai untuk membesarkan benda jauh dengan melewati tampilan dua rentetan lensa dan prisma yang berdampingan.
-tags: optika, binokular
+summary: Binokular atau teropong (dari bahasa Latin, bi-, "dua-", dan oculus, "mata") adalah alat yang dipegang dengan tangan dan dipakai untuk membesarkan benda jauh dengan melewati tampilan dua rentetan lensa dan prisma yang berdampingan.
+tags: binokular
 ---
 
-Binokular atau teropong (dari bahasa Latin, bi- , "dua-", dan oculus , "mata") adalah alat yang dipegang dengan tangan dan dipakai untuk membesarkan benda jauh dengan melewati tampilan dua rentetan lensa dan prisma yang berdampingan. Prisma dipergunakan untuk mengembalikan tampilan dan memantulkan cahaya lewat pantulan internal total. Binokular menghasilkan bayangan yang benar dan tidak terbalik seperti teleskop.
+Binokular atau teropong (dari bahasa Latin, bi-, "dua-", dan oculus, "mata") adalah alat yang dipegang dengan tangan dan dipakai untuk membesarkan benda jauh dengan melewati tampilan dua rentetan lensa dan prisma yang berdampingan. Prisma dipergunakan untuk mengembalikan tampilan dan memantulkan cahaya lewat pantulan internal total. Binokular menghasilkan bayangan yang benar dan tidak terbalik seperti teleskop.
 Dapat dikatakan binokular adalah dua teleskop yang dijadikan satu, menghasilkan penglihatan 3 dimensi bagi pemakainya.
 ## Sejarah Binokular
 Seperti mikroskop, teleskop juga ditemukan di Belanda, tetapi penemuannya setelah mikroskop. Pada tahun 1608, segera setelah penemuan mikroskop, Hans Lippershy dari Middleburg seorang pembuat lensa tanpa sengaja menemukan teleskop untuk mengamati objek yang jauh agar terlihat dekat. Dunia astronomi diungkapkan kepada manusia melalui Galileo Galilei pada tahun 1609. Planet dengan pengamatan mata melalui teleskop Galileo tidak lagi menjadi objek yang asing di angkasa tetapi berupa objek berbentuk bola yang keberadaannya sudah pasti. Empat bulan yang paling besar dari Jupiter dan cincin Saturnus ditemukan oleh Galileo.

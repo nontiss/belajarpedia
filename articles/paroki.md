@@ -1,11 +1,11 @@
 ---
 title: Paroki
 category: Paroki
-summary: Paroki berasal dari bahasa Yunani parokein artinya musafir, pengembara. Paroki (Bahasa Inggris: parish ) pada umumnya mengesankan suatu tipe pembagian administratif.
-tags: paroki, pembagian administratif, istilah dalam gereja katolik roma
+summary: Paroki berasal dari bahasa Yunani parokein artinya musafir, pengembara. Paroki (Bahasa Inggris: parish) pada umumnya mengesankan suatu tipe pembagian administratif.
+tags: pembagian administratif, istilah dalam gereja katolik roma
 ---
 
-Paroki berasal dari bahasa Yunani parokein artinya musafir, pengembara. Paroki (Bahasa Inggris: parish ) pada umumnya mengesankan suatu tipe pembagian administratif. Istilah ini digunakan pada beberapa gereja Kristen, terutama Gereja Katolik Roma, Komuni Anglikan, dan Gereja Ortodoks. Pemerintahan sipil pada beberapa negara seperti Inggris, Irlandia, dan Estonia, juga menggunakan istilah ini, yang lebih dikenal dengan "paroki sipil".
+Paroki berasal dari bahasa Yunani parokein artinya musafir, pengembara. Paroki (Bahasa Inggris: parish) pada umumnya mengesankan suatu tipe pembagian administratif. Istilah ini digunakan pada beberapa gereja Kristen, terutama Gereja Katolik Roma, Komuni Anglikan, dan Gereja Ortodoks. Pemerintahan sipil pada beberapa negara seperti Inggris, Irlandia, dan Estonia, juga menggunakan istilah ini, yang lebih dikenal dengan "paroki sipil".
 ## Paroki dalam gereja Katolik
 Paroki adalah komunitas kaum beriman yang dibentuk secara tetap dengan batas-batas kewilayahan tertentu dalam Keuskupan (Gereja Partikular). Sebagaimana Gereja terutama adalah himpunan umat beriman, bukan gedung, maka pengertian paroki pun pertama-tama adalah himpunan orang, bukan sekadar wilayah, walaupun sifat kewilayahan sebagai aspek yang tetap juga inheren padanya (Kitab Hukum Kanonik Gereja Katolik, kanon 515 art. 1). Uskuplah yang berwenang mendirikan, membubarkan atau mengubah Paroki (Kitab Hukum Kanonik kanon 515 art 2). Pada umumnya Paroki bersifat teritorial, bukan personal, bukan kategorial, di dalam prinsip organisasinya.
 ## Reksa pastoral paroki

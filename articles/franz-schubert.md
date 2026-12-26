@@ -1,11 +1,11 @@
 ---
 title: Franz Schubert
 category: Komponis zaman Klasik
-summary: Franz Peter Schubert ( ; ) adalah seorang komposer Austria yang terkenal. Hidupnya cukup singkat, ia hidup hanya 31 tahun, dari tahun 1797 hingga 1828.
-tags: komponis zaman klasik, komponis romantik, komponis opera, franz, schubert
+summary: Franz Peter Schubert adalah seorang komposer Austria yang terkenal. Hidupnya cukup singkat, ia hidup hanya 31 tahun, dari tahun 1797 hingga 1828.
+tags: komponis romantik, komponis opera, franz, schubert
 ---
 
-Franz Peter Schubert ( ; ) adalah seorang komposer Austria yang terkenal. Hidupnya cukup singkat, ia hidup hanya 31 tahun, dari tahun 1797 hingga 1828. Namun dalam waktu yang singkat ini, ia memberikan kontribusi besar bagi perkembangan budaya musik dunia. Hal ini dapat dilihat dengan mempelajari biografi dan karya Schubert. Komposer luar biasa ini dianggap sebagai salah satu pendiri paling cerdas dari arah romantis dalam seni musik. Setelah membiasakan diri dengan peristiwa terpenting dalam biografi Schubert, Anda dapat lebih memahami karyanya.
+Franz Peter Schubert adalah seorang komposer Austria yang terkenal. Hidupnya cukup singkat, ia hidup hanya 31 tahun, dari tahun 1797 hingga 1828. Namun dalam waktu yang singkat ini, ia memberikan kontribusi besar bagi perkembangan budaya musik dunia. Hal ini dapat dilihat dengan mempelajari biografi dan karya Schubert. Komposer luar biasa ini dianggap sebagai salah satu pendiri paling cerdas dari arah romantis dalam seni musik. Setelah membiasakan diri dengan peristiwa terpenting dalam biografi Schubert, Anda dapat lebih memahami karyanya.
 ## Biografi
 ## Keluarga
 Biografi Franz Schubert dimulai pada 31 Januari 1797. Ia dilahirkan dalam keluarga miskin di Lichtental, pinggiran kota Wina. Ayahnya, yang berasal dari keluarga petani, adalah seorang guru sekolah. Dia dibedakan oleh ketekunan dan integritas. Dia membesarkan anak-anak, menanamkan dalam diri mereka bahwa kerja adalah dasar dari keberadaan. Ibu adalah putri seorang tukang kunci. Keluarga itu memiliki empat belas anak, tetapi sembilan di antaranya meninggal saat masih bayi.

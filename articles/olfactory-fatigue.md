@@ -2,7 +2,7 @@
 title: Olfactory fatigue
 category: Pemanasan, sirkulasi, dan pendinginan udara
 summary: Olfactory fatigue atau olfactory adaptation adalah ketidakmampuan sementara untuk membedakan bau tertentu setelah menciumnya beberapa lama.
-tags: pemanasan  sirkulasi  dan pendinginan udara, pengecapan, olfactory, fatigue
+tags: pemanasan sirkulasi dan pendinginan udara, pengecapan, olfactory, fatigue
 ---
 
 Olfactory fatigue atau olfactory adaptation adalah ketidakmampuan sementara untuk membedakan bau tertentu setelah menciumnya beberapa lama. Misalnya, bila memasuki rumah makan aroma makanan tercium kuat, tapi setelah beberapa saat kesadaran akan bau itu memudar sampai akhirnya tidak disadari sama sekali. Setelah meninggalkan daerah berbau, kepekaan kembali dengan waktu. Anosmia adalah hilangnya daya penciuman secara tetap, dan berbeda dari olfactory fatigue.

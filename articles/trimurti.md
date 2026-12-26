@@ -2,7 +2,7 @@
 title: Trimurti
 category: Hindu
 summary: Trimurti adalah kelompok tiga dewa yang merupakan manifestasi Tuhan Yang Maha Esa menurut kepercayaan Hindu, dan menjadi personifikasi dari tata kerja alam semesta yang meliputi penciptaan, pemeliharaan, dan peleburan.
-tags: hindu, dewa hindu, 1000 artikel penting wikipedia, trimurti
+tags: dewa hindu, trimurti
 ---
 
 Trimurti adalah kelompok tiga dewa yang merupakan manifestasi Tuhan Yang Maha Esa menurut kepercayaan Hindu, dan menjadi personifikasi dari tata kerja alam semesta yang meliputi penciptaan, pemeliharaan, dan peleburan. Secara umum, Brahma berperan sebagai pencipta, Wisnu pemelihara, dan Siwa pelebur.

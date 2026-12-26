@@ -1,11 +1,11 @@
 ---
 title: Umar Wirahadikusumah
 category: Tokoh TNI
-summary: Umar Wirahadikusumah ( ) adalah seorang tokoh politikus Indonesia dan Perwira Tinggi Angkatan Darat, yang menjadi Wakil Presiden Indonesia keempat pada masa waktu menjabat dari tahun 1983-1988.
-tags: tokoh tni, tokoh militer indonesia, tokoh tentara nasional indonesia angkatan darat, wirahadikusumah
+summary: Umar Wirahadikusumah adalah seorang tokoh politikus Indonesia dan Perwira Tinggi Angkatan Darat, yang menjadi Wakil Presiden Indonesia keempat pada masa waktu menjabat dari tahun 1983-1988.
+tags: tokoh militer indonesia, tokoh tentara nasional indonesia angkatan darat, wirahadikusumah
 ---
 
-Umar Wirahadikusumah ( ) adalah seorang tokoh politikus Indonesia dan Perwira Tinggi Angkatan Darat, yang menjadi Wakil Presiden Indonesia keempat pada masa waktu menjabat dari tahun 1983-1988. Sebelumnya, ia Ketua Badan Pemeriksa Keuangan dari 1973 sampai 1983, dan sebagai Kepala Staf Tentara Nasional Indonesia Angkatan Darat dari 1969 sampai 1973.
+Umar Wirahadikusumah adalah seorang tokoh politikus Indonesia dan Perwira Tinggi Angkatan Darat, yang menjadi Wakil Presiden Indonesia keempat pada masa waktu menjabat dari tahun 1983-1988. Sebelumnya, ia Ketua Badan Pemeriksa Keuangan dari 1973 sampai 1983, dan sebagai Kepala Staf Tentara Nasional Indonesia Angkatan Darat dari 1969 sampai 1973.
 Lahir dari keluarga bangsawan Sunda, ia menempuh pendidikan di Europeesche Lagere School Tasikmalaya dan Meer Uitgebreid Lager Onderwijs Pasundan. Ia mulai berkarier di karier militer pada tahun 1943, semasa pendudukan Jepang. Ia kemudian bertugas di Angkatan Darat Indonesia selama dan setelah Revolusi Nasional Indonesia, serta terlibat dalam pertempuran saat Peristiwa Madiun dan Pemberontakan PRRI. Setelah mendengar kabar mengenai penculikan enam jenderal dan melihat pasukan tak dikenal menduduki Medan Merdeka, Umar melaporkan peristiwa tersebut kepada Panglima Kostrad, Mayor Jenderal Soeharto, dan meminta bantuannya. Umar menerima keputusan Soeharto untuk mengambil alih komando Angkatan Darat serta mendukung upayanya dalam menumpas percobaan kudeta tersebut, sehingga ia mendapat kepercayaan dari Soeharto. Pada tahun 1967, Umar menjabat sebagai Wakil Kepala Staf Angkatan Darat sebelum akhirnya menjadi Kepala Staf Angkatan Darat pada tahun 1969. Karier militer aktifnya berakhir pada tahun 1973, dan ia kemudian menjabat sebagai Ketua Badan Pemeriksa Keuangan (BPK), posisi yang dipegangnya hingga tahun 1983.
 Pada tahun 1983, ia dipilih oleh Soeharto untuk menjabat sebagai wakil presiden. Selama menjabat sebagai wakil presiden, ia memberantas korupsi dan menglaksanakan ibadah di Istana Wakil Presiden. Masa jabatannya sebagai wakil presiden berakhir pada Maret 1988 ketika ia digantikan oleh Soedharmono. Ia wafat pada 21 Maret 2003 akibat masalah jantung dan paru-paru. Jenazahnya dimakamkan di Taman Makaman Pahlawan Kalibata, Jakarta.
 ## Kehidupan awal dan edukasi

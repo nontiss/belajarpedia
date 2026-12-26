@@ -22,7 +22,7 @@ He drew forth a letter and handed it to Tom. 'Read it fur me, sonny, read it,' h
 Tom took the letter and leaned back against the railings. As he opened it and prepared to read, the old man wriggled like a child at a forbidden feast.
 Thundering trucks made frequent interruptions and seven men in a hurry jogged Tom's elbow, but he succeeded in reading what follows:
 'Office of Ketchum R. Jones, Attorney-at-Law,
-'Tin Can, Nevada, May 19, 18 -- .
+'Tin Can, Nevada, May 19, 18 --.
 'RUFUS WILKINS, ESQ.
 'DEAR SIR, --
 I have as yet received no acknowledgment of the draft from the sale of the north section lots, which I forwarded to you on June 25. I would request an immediate reply concerning it.

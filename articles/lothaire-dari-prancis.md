@@ -1,11 +1,11 @@
 ---
 title: Lothaire dari Prancis
 category: Wangsa Karoling
-summary: Lothaire ; 941 – 2 Maret 986), terkadang disebut Lothaire III atau Lothaire IV , merupakan seorang raja Karolingia Franka Barat dari tanggal 10 September 954 sampai kematiannya.
-tags: wangsa karoling, penguasa monarki prancis, kelahiran 941, lothaire, prancis
+summary: Lothaire; 941 – 2 Maret 986, terkadang disebut Lothaire III atau Lothaire IV, merupakan seorang raja Karolingia Franka Barat dari tanggal 10 September 954 sampai kematiannya.
+tags: penguasa monarki prancis, kelahiran 941, lothaire, prancis
 ---
 
-Lothaire ; 941 – 2 Maret 986), terkadang disebut Lothaire III atau Lothaire IV , merupakan seorang raja Karolingia Franka Barat dari tanggal 10 September 954 sampai kematiannya.
+Lothaire; 941 – 2 Maret 986, terkadang disebut Lothaire III atau Lothaire IV, merupakan seorang raja Karolingia Franka Barat dari tanggal 10 September 954 sampai kematiannya.
 ## Kehidupan
 ## Kenaikan Takhta
 Lahir di Laon pada sekitar tahun 941, Lothaire merupakan putra Louis IV dan Gerberga dari Sachsen. Ia menggantikan ayahandanya pada tanggal 10 September 954 pada usia tiga belas tahun dan dimahkotai di Biara Saint-Remi oleh Artaud dari Reims, Keuskupan Agung Katolik Roma di Reims pada tanggal 12 November pada tahun itu. Lothair telah dikaitkan dengan takhta sejak tahun 951, hal baru di dalam suksesi kerajaan sejak berdirinya Kerajaan Franka oleh Dinasti Meroving.
@@ -17,7 +17,7 @@ Pada tahun 977, Charles menuduh Ratu Emma telah berzinah dengan Uskup Adalbéron
 Bagaimanapun, Otto II melakukan kesalahan memulihkan Provinsi Hainaut kepada Régnier IV dan Lambert I dan menunjuk Charles sebagai Adipati Lorraine Hilir, sebuah wilayah yang sesuai dengan wilayah utara Lotharingia, yang terpisah dari Lotharingia Hulu sejak akhir tahun 950.
 ## Rekonsiliasi dengan Kekaisaran Romawi Suci
 Serikat Franka melawan Kaisar Jerman memiliki konsekuensi dari menempatkan Robertian di tempat yang menonjol di dalam pribadi Hugues Capet, yang kontemporer merasa telah melayani Raja Lothair dengan setia. Pertarungan dengan Raja Jerman juga memperkuat kekuasaan Hugues Capet, yang muncul pada tahun 980 ketika ia menangkap Montreuil-sur-Mer dengan mengorbankan Arnoul II dari Flandria.
-Lothair ingin menggagalkan ambisi saudaranya, Charles, dan memutuskan untuk mengikuti jejak ayahandanya untuk mengamankan suksesi kerajaan untuk putranya sendiri. Pada tanggal 8 Juni 979 Pangeran Louis dimahkotai sebagai rekan-pemimpin atau Raja Muda ( iunior rex ) tapi tidak benar-benar berkuasa sampai kematian Lothair pada tahun 986. –meskipun ia tidak benar-benar berkuasa sampai kematian Lothair pada tahun 986–, adalah yang kedua kalinya praktik baru ini dilakukan di Kerajaan Franka Barat, yang kemudian diambil oleh Kapetia.
+Lothair ingin menggagalkan ambisi saudaranya, Charles, dan memutuskan untuk mengikuti jejak ayahandanya untuk mengamankan suksesi kerajaan untuk putranya sendiri. Pada tanggal 8 Juni 979 Pangeran Louis dimahkotai sebagai rekan-pemimpin atau Raja Muda (iunior rex) tapi tidak benar-benar berkuasa sampai kematian Lothair pada tahun 986. –meskipun ia tidak benar-benar berkuasa sampai kematian Lothair pada tahun 986–, adalah yang kedua kalinya praktik baru ini dilakukan di Kerajaan Franka Barat, yang kemudian diambil oleh Kapetia.
 Setelah ini, Lothair mulai mendekati Kekaisaran Romawi Suci. Uskup-uskup Reims dan Laon, dengan Wangsa Ardennes, mendukung pemulihan hubungan tersebut. Pada bulan Juli 980 Lothair dan Otto II bertemu di Margut-sur-Chiers di perbatasan Franka-Jerman, dan menyimpulkan perjanjian damai. Khawatir terperangkap di antara raja-raja Karoling dan Ottonian, Hugues Capet pergi ke Roma pada tahun 981 untuk berhubungan dengan Otto II di dalam rangka membangun aliansinya sendiri. Lothair kemudian memberikan petunjuk untuk penangkapannya setelah ia kembali.
 ## Pernikahan ahli waris
 Untuk mengatasi kekuasaan Hugues Capet sebagai Adipati Franka, Lothair –mengikuti saran-saran istrinya Emma dan Geoffroy I dari Anjou– memutuskan untuk menikahkan putranya dan ahli waris Louis dengan Adelaide-Blanche, saudari Geoffroy I Geoffrey I dan janda kedua maharaja selatan, Comte Stephen dari Gévaudan dan Comte Raymond III. Proyek ambisius Lothair: restorasi kehadiran Karoling di selatan Kerajaan Franka, dan menurut Richer dari Reims– dukungan mereka di dalam perjuangannya melawan Robertines.
@@ -29,6 +29,6 @@ Lothaire menikahi Emma dari Italia, putri Raja Lothaire II dari Italia
 - Richard († setelah 991)
 ## Leluhur
 ## Referensi Tambahan
-- Gwatkin, H. M., Whitney, J. P. (ed) et al. The Cambridge Medieval History: Volume III . Cambridge: Cambridge University Press, 1926.
+- Gwatkin, H. M., Whitney, J. P. (ed) et al. The Cambridge Medieval History: Volume III. Cambridge: Cambridge University Press, 1926.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Lothaire_dari_Prancis

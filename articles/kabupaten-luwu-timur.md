@@ -2,7 +2,7 @@
 title: Kabupaten Luwu Timur
 category: Kabupaten Luwu Timur
 summary: Kabupaten Luwu Timur adalah sebuah wilayah kabupaten yang terletak di Provinsi Sulawesi Selatan, Indonesia. Kabupaten ini berasal dari pemekaran Kabupaten Luwu Utara yang disahkan dengan UU Nomor 7 Tahun 2003 pada tanggal 25 Februari 2003.
-tags: kabupaten luwu timur, kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, timur
+tags: kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, timur
 ---
 
 Kabupaten Luwu Timur adalah sebuah wilayah kabupaten yang terletak di Provinsi Sulawesi Selatan, Indonesia. Kabupaten ini berasal dari pemekaran Kabupaten Luwu Utara yang disahkan dengan UU Nomor 7 Tahun 2003 pada tanggal 25 Februari 2003. Malili adalah ibu kota dari Kabupaten Luwu Timur yang terletak di ujung utara Teluk Bone. Kabupaten ini memiliki luas wilayah 6.944,98 km 2 dengan jumlah penduduk akhir tahun 2025 berjumlah 331.704 jiwa.

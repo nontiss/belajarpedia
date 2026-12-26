@@ -2,7 +2,7 @@
 title: Kabupaten Pohuwato
 category: Kabupaten Pohuwato
 summary: Kabupaten Pohuwato adalah kabupaten yang terbentuk dari hasil pemekaran dari Kabupaten Boalemo, di Gorontalo, Indonesia.
-tags: kabupaten pohuwato, kabupaten di gorontalo, kabupaten di indonesia, kabupaten, pohuwato
+tags: kabupaten di gorontalo, kabupaten di indonesia, kabupaten, pohuwato
 ---
 
 Kabupaten Pohuwato adalah kabupaten yang terbentuk dari hasil pemekaran dari Kabupaten Boalemo, di Gorontalo, Indonesia. Kabupaten ini dibentuk berdasarkan Undang-Undang Nomor 6 Tahun 2003 tanggal 25 Februari 2003 yang ditandatangani oleh presiden Megawati Soekarnoputri. Daerah ini dimekarkan dari daerah induk yaitu Kabupaten Boalemo yang saat itu baru berusia 3,5 tahun. Jumlah penduduk Pohuwato pada pertengahan tahun 2024 sebanyak 161.727 jiwa.

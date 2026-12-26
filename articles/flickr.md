@@ -2,13 +2,13 @@
 title: Flickr
 category: Situs web
 summary: Flickr adalah situs web untuk berbagi foto dan situs komunitas daring yang merupakan contoh dari aplikasi Web 2.0.
-tags: situs web, yahoo!, penginangan video, flickr
+tags: yahoo!, penginangan video, flickr
 ---
 
 Flickr adalah situs web untuk berbagi foto dan situs komunitas daring yang merupakan contoh dari aplikasi Web 2.0. Sebagai situs web yang populer untuk berbagi foto pribadi, layanan ini dimanfaatkan oleh banyak blogger sebagai tempat penyimpanan foto. Popularitasnya bertambah seiring peralatan komunitas online yang inovatif yang memperbolehkan foto-foto diberi tanda dan dicari secara folksonomi.
 ## Sejarah
 Flickr dikembangkan oleh Ludicorp, sebuah perusahaan yang berbasiskan di Vancouver, Kanada yang dibangun pada tahun 2002. Ludicorp meluncurkan Flickr pada Februari 2004. Layanan ini dikembangkan pada awalnya untuk membuat Game Neverending, sebuah MMORPG. Flickr dianggap sebagai sebuah proyek yang lebih masuk akal dan Game Neverending ditunda pembuatannya.
-Bentuk awal dari Flickr difokuskan sebagai chat room dengan banyak pengguna dengan nama FlickrLive dengan kemampuan berbagi foto secara langsung ( real time ). Yang lebih banyak terjadi adalah membagi foto atau gambar yang ditemukan di web daripada foto yang dibuat oleh para pengguna sendiri. Eveolusi berikutnya lebih ditekankan untuk uploading dan chat room menghilang dari peta situsnya.
+Bentuk awal dari Flickr difokuskan sebagai chat room dengan banyak pengguna dengan nama FlickrLive dengan kemampuan berbagi foto secara langsung (real time). Yang lebih banyak terjadi adalah membagi foto atau gambar yang ditemukan di web daripada foto yang dibuat oleh para pengguna sendiri. Eveolusi berikutnya lebih ditekankan untuk uploading dan chat room menghilang dari peta situsnya.
 Pada tahun 2005, Yahoo! Inc. mengambil alih Ludicorp dan Flickr. Pada 28 Juni 2005, semua daftar isi dari server Kanada dipindahkan ke server yang berada di Amerika Serikat, yang menyebabkan semua data yang ada berada di bawah hukum federal Amerika Serikat.
 Pada 16 Mei 2006, Flickr memperbaharui layanannya dari Beta ke "Gamma" dengan perubahan pada desain dan struktur. Berdasarkan FAQ pada situsnya, maksud dari "gamma", yang jarang digunakan dalam tahap perkembangan perangkat lunak, adalah bahwa layanan ini selalu dicoba oleh para penggunanya dan dalam kondisi pengembangan secara berkelanjutan. Secara keseluruhan, layanan ini berada dalam tahap stabil.
 ## Fitur
@@ -29,7 +29,7 @@ Flickr semakin banyak digunakan oleh pengguna web sebagai tempat penyimpanan fot
 Dengan sebuah akun gratis yang aktif, pengguna hanya dapat memiliki akses ke 200 gambar terakhir yang ia kirimkan.
 Gambar yang lama tidak dihapus dan tetap dapat diakses melalui URL-nya (contohnya bila terhubung dengan situs web lain). Akan tetapi, gambar-gambar tersebut tak dapat lagi diakses untuk dikutip atau di-edit dari akun pengguna Flickr tersebut.
 ## Lisensi
-Flickr menawarkan pengguna kemampuan untuk menyebarkan gambar mereka di bawah beberapa lisensi penggunaan yang umum. Pilihan lisensi utama adalah lisensi dasar atribut Kreativitas Umum ( Creativity Common ) dan sebagian kecil kontrol isi. Dengan "tags", situs ini mempermudah pencarian hanya gambar-gambar yang berada di bawah lisensi tertentu.
+Flickr menawarkan pengguna kemampuan untuk menyebarkan gambar mereka di bawah beberapa lisensi penggunaan yang umum. Pilihan lisensi utama adalah lisensi dasar atribut Kreativitas Umum (Creativity Common) dan sebagian kecil kontrol isi. Dengan "tags", situs ini mempermudah pencarian hanya gambar-gambar yang berada di bawah lisensi tertentu.
 ## Integritas dengan Yahoo! Web Search
 Sejak Agustus 2006, pencarian web dengan beberapa judul, misalnya "Funny picture" menampilkan beberapa hasil dalam Flickr.
 ## Arsitektur perangkat lunak

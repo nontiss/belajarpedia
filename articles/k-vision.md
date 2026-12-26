@@ -1,11 +1,11 @@
 ---
 title: K-Vision
 category: MNC Vision Networks
-summary: PT Digital Vision Nusantara , beroperasi dengan merek dagang K-Vision , merupakan penyedia layanan televisi satelit berlangganan yang diresmikan pada 18 April 2014.
-tags: mnc vision networks, penyedia televisi berlangganan di indonesia, pendirian tahun 2014 di indonesia, vision
+summary: PT Digital Vision Nusantara, beroperasi dengan merek dagang K-Vision, merupakan penyedia layanan televisi satelit berlangganan yang diresmikan pada 18 April 2014.
+tags: penyedia televisi berlangganan di indonesia, pendirian tahun 2014 di indonesia, vision
 ---
 
-PT Digital Vision Nusantara , beroperasi dengan merek dagang K-Vision , merupakan penyedia layanan televisi satelit berlangganan yang diresmikan pada 18 April 2014.
+PT Digital Vision Nusantara, beroperasi dengan merek dagang K-Vision, merupakan penyedia layanan televisi satelit berlangganan yang diresmikan pada 18 April 2014.
 K-Vision dipancarkan melalui Satelit Palapa D dan Measat 3a. Mulai 1 Juli 2020, K-Vision bersiaran di Satelit Telkom-4 (C-band) dan uji coba Measat 3b (Ku-band) pada Februari 2024.
 ## Sejarah
 K-Vision diluncurkan oleh Kompas Gramedia (KG) pada 18 April 2014, dengan menawarkan konten olahraga unggulan seperti Piala Dunia FIFA 2014 dan Liga Super Indonesia. Dengan modal Rp 1 triliun, KG meyakini bahwa K-Vision mampu berkembang hingga memiliki 1 juta pelanggan. Pendirian K-Vision juga dimaksudkan agar meningkatkan kepemirsaan Kompas TV, yang menurut KG "dihalang-halangi" untuk masuk ke TV berlangganan lain. Sebagai contoh, K-Vision saat itu menjanjikan dengan hanya membayar 1 bulan, pelanggannya bisa terus-menerus menikmati Kompas TV secara gratis. Sayang, investasi KG dalam merintis televisi berlangganannya ini kurang membuahkan hasil yang positif. Sama seperti pemain sejenis, K-Vision kemudian banyak bergantung dari hak siar acara olahraga, seperti Copa America, dan Piala Dunia FIFA 2018.

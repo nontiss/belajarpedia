@@ -2,7 +2,7 @@
 title: Dasar laut
 category: Ilmu perikanan
 summary: Dasar laut adalah bagian terbawah dari permukaan laut. Bentuk dasar laut mirip dengan di daratan. Isi dari dasar laut diketahui melalui eksplorasi dan survei hidrografi.
-tags: ilmu perikanan, oseanografi, dasar
+tags: oseanografi, dasar
 ---
 
 Dasar laut adalah bagian terbawah dari permukaan laut. Bentuk dasar laut mirip dengan di daratan. Isi dari dasar laut diketahui melalui eksplorasi dan survei hidrografi. Di dalam dasar laut terdapat terumbu karang, padang lamun dan tambang yang bervariasi. Konfigurasi dasar laut menggunakan peta batimetri. Kajian mengenai dasar laut menjadi bagian dari oseanografi.

@@ -114,7 +114,7 @@ The answer was a sudden furious chatter of Spanish, eloquent with hatred, callin
 Presently he began to grow angry. His hidden enemies called him nine kinds of coward, a man who could fight only in the dark, a baby who would run from the shadows of such noble Mexican gentlemen, a dog that sneaked. They described the affair of the previous night, and informed him of the base advantage he had taken of their friend. In fact, they in all sincerity endowed him with every quality which he no less earnestly believed them to possess. One could have seen the phrases bite him as he lay there on the ground fingering his revolver.
 ## VI
 IT is sometimes taught that men do the furious and desperate thing from an emotion that is as even and placid as the thoughts of a village clergyman on Sunday afternoon. Usually, however, it is to be believed that a panther is at the time born in the heart, and that the subject does not resemble a man picking mulberries.
-"B' G -- !" said Bill, speaking as from a throat filled with dust, "I'll go after 'em in a minute."
+"B' G --!" said Bill, speaking as from a throat filled with dust, "I'll go after 'em in a minute."
 "Don't you budge an inch!" cried the stranger, sternly. "Don't you budge!"
 "Well," said Bill, glaring at the bushes -- "well -- "
 "Put your head down!" suddenly screamed the stranger, in white alarm. As the guns roared, Bill uttered a loud grunt, and for a moment leaned panting on his elbow, while his arm shook like a twig. Then he upreared like a great and bloody spirit of vengeance, his face lighted with the blaze of his last passion. The Mexicans came swiftly and in silence.

@@ -1,11 +1,11 @@
 ---
 title: Perm (kota)
 category: Kota dan kota kecil di Rusia
-summary: Perm (bahasa Rusia:Пермь, IPA: ) adalah sebuah kota dan pusat administrasi di Krai Perm, Rusia. Kota ini terletak di tepi Sungai Kama, di kaki Pegunungan Ural. Lokasi geografisnya adalah .
-tags: kota dan kota kecil di rusia
+summary: Perm (bahasa Rusia:Пермь, IPA) adalah sebuah kota dan pusat administrasi di Krai Perm, Rusia. Kota ini terletak di tepi Sungai Kama, di kaki Pegunungan Ural. Lokasi geografisnya adalah.
+tags:
 ---
 
-Perm (bahasa Rusia:Пермь, IPA: ) adalah sebuah kota dan pusat administrasi di Krai Perm, Rusia. Kota ini terletak di tepi Sungai Kama, di kaki Pegunungan Ural. Lokasi geografisnya adalah .
+Perm (bahasa Rusia:Пермь, IPA) adalah sebuah kota dan pusat administrasi di Krai Perm, Rusia. Kota ini terletak di tepi Sungai Kama, di kaki Pegunungan Ural. Lokasi geografisnya adalah.
 Perm adalah salah satu kota terbesar dan paling padat penduduk nya di Rusia. Jumlah penduduknya adalah 1.001.653 (menurut Sensus 2002), 989.500 (perkiraan 2005).
 Dalam geologi, periode Permia mendapatkan namnya dari wilayah ini.
 ## Pembagian administrasi

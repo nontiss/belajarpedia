@@ -2,7 +2,7 @@
 title: Suku Tolaki
 category: Suku bangsa di Sulawesi Tenggara
 summary: Suku Tolaki adalah etnis terbesar di Provinsi Sulawesi Tenggara. Etnis ini mendiami jazirah tenggara Pulau Sulawesi dan merupakan suku asli di wilayah daratan tenggara pulau tersebut.
-tags: suku bangsa di sulawesi tenggara, kelompok etnik di indonesia, tolaki
+tags: kelompok etnik di indonesia, tolaki
 ---
 
 Suku Tolaki adalah etnis terbesar di Provinsi Sulawesi Tenggara. Etnis ini mendiami jazirah tenggara Pulau Sulawesi dan merupakan suku asli di wilayah daratan tenggara pulau tersebut. Suku Tolaki dipengaruhi oleh budaya Melayu yang membedakannya dari suku-suku lain di Sulawesi.

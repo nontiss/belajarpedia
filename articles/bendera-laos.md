@@ -2,7 +2,7 @@
 title: Bendera Laos
 category: Laos
 summary: Bendera Laos terdiri dari tiga garis horizontal, dengan garis tengah berwarna biru dua kali tinggi garis atas dan bawah garis merah. Di bagian tengah adalah lingkaran putih dengan diameter tinggi garis biru. Rasio bendera adalah 2:3.
-tags: laos, bendera nasional, bendera
+tags: bendera nasional, bendera
 ---
 
 Bendera Laos terdiri dari tiga garis horizontal, dengan garis tengah berwarna biru dua kali tinggi garis atas dan bawah garis merah. Di bagian tengah adalah lingkaran putih dengan diameter tinggi garis biru. Rasio bendera adalah 2:3. Bendera nasional Laos pertama kali diadopsi pada tahun 1945 di bawah pemerintahan singkat Lao Issara 1945–46, kemudian oleh Pathet Lao. Ini adalah satu dari sedikit bendera negara komunis saat ini (selain Kuba) yang tidak menggunakan simbolisme komunis apa pun pada bendera nasional dan satu-satunya negara komunis saat ini yang tidak menggunakan bintang berujung lima di bendera sebagai lambang. Bendera saat ini diadopsi pada tanggal 2 Desember 1975 ketika menjadi negara sosialis.

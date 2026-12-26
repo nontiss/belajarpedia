@@ -5,7 +5,7 @@ summary: Haloalkanes are otherwise simple alkanes that contain one or more membe
 tags: organic, chemistry, haloalkanes
 ---
 
-Haloalkanes are otherwise simple alkanes that contain one or more members of the halogen family. In practice, the halogens found in organic molecules are chlorine (Cl), bromine (Br), fluorine (F), and iodine (I). Some texts refer to this class of compounds as halogenoalkanes or alkyl halides . This text (and the chemical literature) will frequently use the terms haloalkane and alkyl halide interchangeably.
+Haloalkanes are otherwise simple alkanes that contain one or more members of the halogen family. In practice, the halogens found in organic molecules are chlorine (Cl), bromine (Br), fluorine (F), and iodine (I). Some texts refer to this class of compounds as halogenoalkanes or alkyl halides. This text (and the chemical literature) will frequently use the terms haloalkane and alkyl halide interchangeably.
 Note: The X in R-X represents a generic halogen atom.
 ## Preparation
 Methods for preparation are found elsewhere in this text:
@@ -40,7 +40,7 @@ Answer:
 OR
 Any halogen could be used instead of Br
 ## Reaction mechanisms
-Nucleophilic substitution can occur in two different ways. S N 2 involves a backside attack . S N 1 involves a carbocation intermediate .
+Nucleophilic substitution can occur in two different ways. S N 2 involves a backside attack. S N 1 involves a carbocation intermediate.
 S N 2 mechanism
 S N 1 mechanism
 ## Comparison of S N 1 and S N 2 mechanism
@@ -52,7 +52,7 @@ S N 2 - Rate depends on concentrations of both the haloalkane and the nucleophil
 S N 1 - Rate depends only on the concentration of the haloalkane. The carbocation forms much slower than it reacts with other molecules. This makes S N 1 reactions slow.
 Role of solvent:
 S N 2 - Polar aprotic solvents favored. Examples: Acetone, THF (an ether), dimethyl sulfoxide, n,n-dimethylformamide, hexamethylphosphoramide (HMPA).
-Nonpolar solvents will also work, such as carbon tetrachloride (CCl 4 )
+Nonpolar solvents will also work, such as carbon tetrachloride (CCl 4)
 Protic solvents are the worst type for S N 2 reactions because they "cage," or solvate, the nucleophile, making it much less reactive.
 S N 1 - Polar protic solvents favored. Examples: H 2 O, Formic acid, methanol.
 Aprotic solvents will work also, but protic solvents are better because they will stabilize the leaving group, which is usually negatively charged, by solvating it. Nonpolar solvents are the worst solvent for S N 1 reactions because they do nothing to stabilize the carbocation intermediate.

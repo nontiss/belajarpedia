@@ -1,11 +1,11 @@
 ---
 title: Steven Gerrard
 category: Pemain sepak bola Inggris
-summary: Steven George Gerrard MBE ( ) adalah mantan pemain sepak bola profesional Inggris yang bermain sebagai gelandang tengah.
-tags: pemain sepak bola inggris, pelatih sepak bola inggris, pemain piala dunia fifa 2006, steven, gerrard
+summary: Steven George Gerrard MBE adalah mantan pemain sepak bola profesional Inggris yang bermain sebagai gelandang tengah.
+tags: pelatih sepak bola inggris, pemain piala dunia fifa 2006, steven, gerrard
 ---
 
-Steven George Gerrard MBE ( ) adalah mantan pemain sepak bola profesional Inggris yang bermain sebagai gelandang tengah. Digambarkan oleh para pakar dan rekan profesional sebagai salah satu pemain terhebat di generasinya, Gerrard menghabiskan sebagian besar karier bermainnya sebagai gelandang tengah untuk Liverpool dan tim nasional Inggris, kapten keduanya.
+Steven George Gerrard MBE adalah mantan pemain sepak bola profesional Inggris yang bermain sebagai gelandang tengah. Digambarkan oleh para pakar dan rekan profesional sebagai salah satu pemain terhebat di generasinya, Gerrard menghabiskan sebagian besar karier bermainnya sebagai gelandang tengah untuk Liverpool dan tim nasional Inggris, kapten keduanya.
 Lahir di Merseyside, Gerrard bermain untuk Liverpool dari tahun 1998 hingga 2015, memenangkan sembilan trofi, termasuk Liga Champions UEFA, dua Piala FA dan tiga Piala EFL. Dia adalah Man of the Match di final Liga Champions UEFA 2005, di mana Liverpool membalikkan defisit 3-0 menjadi kekalahan melalui adu penalti, dan final Piala FA 2006, yang disebut Final Gerrard sebagai penghormatan atas penampilannya. Meskipun sukses di kompetisi piala, dia tidak pernah memenangkan Premier League. Gerrard memenangkan 114 caps Inggris antara tahun 2000 dan 2014, menjadi kapten tim 38 kali dan mencetak 21 gol. Dia bermain di tiga Kejuaraan Eropa UEFA, di 2000, 2004 dan 2012 (di mana dia disebutkan dalam Tim Turnamen) dan tiga Piala Dunia FIFA, di 2006, 2010 dan 2014. Dia menghabiskan dua tahun di klub Major League Soccer LA Galaxy dan pensiun pada tahun 2016.
 Gerrard memulai karier manajerialnya dengan mengelola tim U-18 Liverpool Youth Academy, sebelum memulai karier manajerial seniornya pada tahun 2018 bersama klub Liga Utama Skotlandia, Rangers. Pada musim penuh ketiganya sebagai pelatih, pasukan Gerrard tidak terkalahkan di liga untuk memenangkan gelar liga pertama Rangers dalam sepuluh tahun. Pada November 2021, ia menjadi manajer Aston Villa, tetapi setelah hanya sebelas bulan bertugas, ia dipecat karena hasil yang buruk.
 ## Kehidupan awal

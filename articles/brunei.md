@@ -1,11 +1,11 @@
 ---
 title: Brunei
 category: Panduan perjalanan
-summary: Kesultanan Brunei (Nama lengkap: Negara Brunei Darussalam ) adalah negara yang kecil tapi - berkat gas alam dan sumber daya minyak bumi - negara ini menjadi sangat kaya yang terletak di Asia Tenggara.
+summary: Kesultanan Brunei (Nama lengkap: Negara Brunei Darussalam) adalah negara yang kecil tapi - berkat gas alam dan sumber daya minyak bumi - negara ini menjadi sangat kaya yang terletak di Asia Tenggara.
 tags: brunei
 ---
 
-Kesultanan Brunei (Nama lengkap: Negara Brunei Darussalam ) adalah negara yang kecil tapi - berkat gas alam dan sumber daya minyak bumi - negara ini menjadi sangat kaya yang terletak di Asia Tenggara. Negara ini dikelilingi oleh Malaysia dan memiliki dua bagian terpisah secara fisik oleh Malaysia, hampir menjadi sebuah enklaf.
+Kesultanan Brunei (Nama lengkap: Negara Brunei Darussalam) adalah negara yang kecil tapi - berkat gas alam dan sumber daya minyak bumi - negara ini menjadi sangat kaya yang terletak di Asia Tenggara. Negara ini dikelilingi oleh Malaysia dan memiliki dua bagian terpisah secara fisik oleh Malaysia, hampir menjadi sebuah enklaf.
 ## Wilayah
 ## Kota
 - – ibu kotanya, terkadang dikenal sebagai "Bandar" atau disingkat "BSB".
@@ -22,7 +22,7 @@ Deskripsi tentang "kesultanan kaya minyak" mungkin membangkitkan gambaran Dubai 
 Kalau ada daya tarik khusus di Brunei, barangkali adalah tidak adanya keramaian, suasana yang nyaman namun santai, dan cara masyarakatnya tetap religius dan konservatif, menolak merangkul modernitas dan globalisasi meskipun memiliki kekayaan materi untuk melakukannya.
 ## Sejarah
 Kesultanan Brunei mencapai puncak kejayaannya pada abad ke-15 hingga abad ke-17, saat kekuasaannya meluas hingga wilayah pesisir Kalimantan barat laut dan Filipina selatan. Brunei kemudian memasuki masa kemunduran yang disebabkan oleh pertikaian internal atas suksesi kerajaan, ekspansi kolonial kekuatan Eropa, dan pembajakan. Pada tahun 1888, Brunei menjadi protektorat Inggris. Brunei ditawari kesempatan untuk bergabung dengan Malaysia sebagai negara bagian pada tahun 1963, tetapi memilih keluar dari federasi karena ketidaksepakatan mengenai jumlah pendapatan minyaknya yang harus diberikan kepada pemerintah pusat di Kuala Lumpur. Setelah pemberontakan yang didukung Indonesia gagal pada tahun 1962, Sultan mengkonsolidasikan kekuasaan sebagai raja absolut, dan negara tersebut berada dalam keadaan darurat konstan yang diperbarui setiap 2 tahun. Kemerdekaan dicapai pada tahun 1984. Satu keluarga telah memerintah Brunei selama lebih dari enam abad.
-Setelah merdeka, Badan Investasi Brunei menginvestasikan sekitar US$40 miliar dari dana Brunei di dana Amedeo milik Menteri Keuangan Pangeran Jefri Bolkiah. Ketika krisis keuangan Asia melanda pada tahun 1998, ternyata Jefri telah mengambil sekitar $14,8 miliar dari jumlah tersebut untuk dirinya sendiri, menggunakan dana tersebut untuk mengumpulkan 2.000 mobil, sebuah pesawat jet jumbo Boeing 747 pribadi, sebuah kapal pesiar bernama Tits , dan patung emas seukuran dirinya yang sedang berhubungan seks. Sultan Hassanal Bolkiah mengirim Jefri ke sudut nakal dan secara pribadi mengawasi keuangan kesultanan tersebut sejak saat itu.
+Setelah merdeka, Badan Investasi Brunei menginvestasikan sekitar US$40 miliar dari dana Brunei di dana Amedeo milik Menteri Keuangan Pangeran Jefri Bolkiah. Ketika krisis keuangan Asia melanda pada tahun 1998, ternyata Jefri telah mengambil sekitar $14,8 miliar dari jumlah tersebut untuk dirinya sendiri, menggunakan dana tersebut untuk mengumpulkan 2.000 mobil, sebuah pesawat jet jumbo Boeing 747 pribadi, sebuah kapal pesiar bernama Tits, dan patung emas seukuran dirinya yang sedang berhubungan seks. Sultan Hassanal Bolkiah mengirim Jefri ke sudut nakal dan secara pribadi mengawasi keuangan kesultanan tersebut sejak saat itu.
 ## Masyarakat
 - Bahasa Resmi: Melayu (nasional) dan Inggris (diakui).
 - Agama: Mayoritas Muslim Sunni
@@ -60,7 +60,7 @@ Tidak banyak industri kerajinan lokal di Brunei. Anda akan melihat beberapa jeni
 ## Minum
 Brunei adalah negara yang "kering": alkohol tidak dijual di mana pun dan konsumsi alkohol di tempat umum dilarang oleh hukum. Meskipun demikian, non-muslim tetap diizinkan membawa hingga dua liter alkohol (anggur atau minuman keras) ditambah hingga dua belas kaleng bir setiap 48 jam untuk konsumsi pribadi, lalu ada banyak toko bebas bea di seberang perbatasan Malaysia untuk memenuhi permintaan ini. Namun, membawa alkohol harus dilaporkan saat tiba di Brunei saat melewati bea cukai. Ada juga banyak bar dan klub malam di Tedungan, di seberang perbatasan di distrik Limbang Malaysia, Sarawak, yang merupakan tempat banyak warga Brunei pergi untuk bersenang-senang di malam hari.
 Banyak restoran kelas atas yang mengizinkan tamu mereka membawa minuman beralkohol mereka sendiri dan biaya corkage tidak dikenakan, meskipun sebenarnya ini ilegal dan sebaiknya Anda tidak mencolok jika memilih untuk minum di tempat umum. Di tempat kelas bawah (terutama restoran Tionghoa), banyak restoran menyediakan yang minuman beralkohol ilegal dengan eufemisme seperti "teh spesial".
-Anda wajib mencoba teh tarik , teh susu manis. Serta berbagai macam kopi tersedia di berbagai restoran.
+Anda wajib mencoba teh tarik, teh susu manis. Serta berbagai macam kopi tersedia di berbagai restoran.
 ## Tidur
 Akomodasi di Brunei dulunya sangat mahal, tetapi kini beberapa wisma dan hostel yang cukup murah dapat ditemukan di mana-mana. Lihat Bandar Seri Begawan untuk senarai lengkapnya.
 ## Belajar

@@ -2,7 +2,7 @@
 title: Kabupaten Kepulauan Aru
 category: Kabupaten Kepulauan Aru
 summary: Kabupaten Kepulauan Aru adalah sebuah wilayah kabupaten yang terletak di provinsi Maluku, Indonesia. Ibukota kabupaten ini terletak di Dobo, kecamatan Pulau-pulau Aru.
-tags: kabupaten kepulauan aru, kabupaten di maluku, kabupaten di indonesia, kabupaten, kepulauan
+tags: kabupaten di maluku, kabupaten di indonesia, kabupaten, kepulauan
 ---
 
 Kabupaten Kepulauan Aru adalah sebuah wilayah kabupaten yang terletak di provinsi Maluku, Indonesia. Ibukota kabupaten ini terletak di Dobo, kecamatan Pulau-pulau Aru. Penduduk Kepulauan Aru pada akhir tahun 2024 berjumlah 112.531 jiwa dengan kepadatan 18 jiwa/km2, dan penduduk asli daerah ini adalah Suku Aru.
@@ -11,7 +11,7 @@ Secara geografis, Kabupaten Kepulauan Aru terletak antara 5°-8° Lintang Selata
 ## Batas Wilayah
 Secara geografis, Kabupaten Kepulauan Aru berbatasan dengan:
 ## Iklim
-Berdasarkan klasifikasi iklim, sebagian besar wilayah Kabupaten Kepulauan Aru beriklim tropis muson ( Am ). Terdapat dua musim di wilayah ini, yaitu musim kemarau pada umumnya berlangsung bulan April hingga September, dan musim hujan berlangsung bulan Oktober hingga Maret.
+Berdasarkan klasifikasi iklim, sebagian besar wilayah Kabupaten Kepulauan Aru beriklim tropis muson (Am). Terdapat dua musim di wilayah ini, yaitu musim kemarau pada umumnya berlangsung bulan April hingga September, dan musim hujan berlangsung bulan Oktober hingga Maret.
 ## Dewan Perwakilan
 ## Kecamatan, Kelurahan, dan Desa
 ## Kependudukan

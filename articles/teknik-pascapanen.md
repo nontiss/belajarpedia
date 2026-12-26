@@ -2,7 +2,7 @@
 title: Teknik pascapanen
 category: Teknik pertanian
 summary: Teknik pascapanen adalah pemanfaatan ilmu teknik dalam kegiatan pensortiran, pengemasan, pengaturan temperatur, transportasi, dan penyimpanan sementara bahan biologis pertanian.
-tags: teknik pertanian, teknik, pascapanen
+tags: teknik, pascapanen
 ---
 
 Teknik pascapanen adalah pemanfaatan ilmu teknik dalam kegiatan pensortiran, pengemasan, pengaturan temperatur, transportasi, dan penyimpanan sementara bahan biologis pertanian. Aktivitas pascapanen melindungi kualitas produk pertanian yang dipanen. Pensortiran misalnya, diperlukan agar mengetahui apakah produk memenuhi kriteria standar kualitas untuk dipasarkan, dan memisahkan antara bahan yang berbeda kualitasnya. Secara singkat, pascapanen adalah aktivitas yang dilakukan terhadap hasil pertanian yang telah dipanen tanpa mengubah susunan kimiawinya dan wujud fisiknya secara signifikan.

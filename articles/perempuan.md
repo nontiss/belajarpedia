@@ -2,11 +2,11 @@
 title: Perempuan
 category: Perempuan
 summary: Perempuan adalah istilah untuk jenis kelamin manusia yang berlawanan dengan laki-laki. Perempuan memiliki organ sistem reproduksi wanita yaitu ovarium, uterus, dan vagina, serta mampu menghasilkan sel gamet yang disebut sel telur.
-tags: perempuan, jenis kelamin, 1000 artikel penting wikipedia
+tags: jenis kelamin
 ---
 
 Perempuan adalah istilah untuk jenis kelamin manusia yang berlawanan dengan laki-laki. Perempuan memiliki organ sistem reproduksi wanita yaitu ovarium, uterus, dan vagina, serta mampu menghasilkan sel gamet yang disebut sel telur. Perempuan juga memiliki kemampuan untuk menstruasi, hamil, melahirkan anak, dan menyusui.
-Istilah "perempuan" umumnya digunakan untuk manusia segala umur dan segala golongan. Sebutan umum untuk orang dewasa berjenis kelamin perempuan disebut wanita . Sementara itu, istilah untuk anak yang berjenis kelamin perempuan disebut " anak perempuan ", " cewek ", atau " gadis ".
+Istilah "perempuan" umumnya digunakan untuk manusia segala umur dan segala golongan. Sebutan umum untuk orang dewasa berjenis kelamin perempuan disebut wanita. Sementara itu, istilah untuk anak yang berjenis kelamin perempuan disebut " anak perempuan ", " cewek ", atau " gadis ".
 Di Indonesia, sapaan yang lebih sopan ataupun panggilan untuk wanita yang dihormati atau yang lebih tua adalah " ibu ", atau sapaan-sapaan lainnya menurut bahasa daerah masing-masing wilayah.
 ## Etimologi
 Menurut teori populer, kata "perempuan" berasal dari kata " empu " dalam Bahasa Jawa Kuno, yang kemudian diserap dalam Bahasa Melayu, yang berarti "tuan, mulia, hormat". Kata empu tersebut mengalami pengimbuhan dengan penambahan " per- " dan " -an " yang kemudian membentuk kata " perempuan ". Beberapa sumber juga menyebutkan bahwa kata empu dalam perempuan berhubungan dengan kata ampu yang berarti "sokong, penyangga".

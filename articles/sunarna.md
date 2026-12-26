@@ -1,11 +1,11 @@
 ---
 title: Sunarna
 category: Tokoh Jawa
-summary: Sunarna ( ) adalah seorang politikus Indonesia yang saat ini menjabat sebagai Anggota Dewan Perwakilan Rakyat mewakili daerah pemilihan Jawa Tengah VIII.
-tags: tokoh jawa, tokoh jawa tengah, tokoh dari klaten, sunarna
+summary: Sunarna adalah seorang politikus Indonesia yang saat ini menjabat sebagai Anggota Dewan Perwakilan Rakyat mewakili daerah pemilihan Jawa Tengah VIII.
+tags: tokoh jawa tengah, tokoh dari klaten, sunarna
 ---
 
-Sunarna ( ) adalah seorang politikus Indonesia yang saat ini menjabat sebagai Anggota Dewan Perwakilan Rakyat mewakili daerah pemilihan Jawa Tengah VIII. Beliau pernah menjabat sebagai Bupati Klaten selama dua periode yakni 2005—2010 dan 2010—2015. Pada pilkada Klaten 2005 ia berhasil memperoleh 221.262 suara bersama wakilnya Samiadji. Sedangkan pada pilkada Klaten 2010, dengan pasangannya Sri Hartini ia berhasil memperoleh suara sebesar lebih dari 65 persen. Ia menjadi bupati yang menangani Klaten saat terkena dampak dari Gempa Bumi Yogyakarta 2006 dan erupsi Gunung Merapi 2010.
+Sunarna adalah seorang politikus Indonesia yang saat ini menjabat sebagai Anggota Dewan Perwakilan Rakyat mewakili daerah pemilihan Jawa Tengah VIII. Beliau pernah menjabat sebagai Bupati Klaten selama dua periode yakni 2005—2010 dan 2010—2015. Pada pilkada Klaten 2005 ia berhasil memperoleh 221.262 suara bersama wakilnya Samiadji. Sedangkan pada pilkada Klaten 2010, dengan pasangannya Sri Hartini ia berhasil memperoleh suara sebesar lebih dari 65 persen. Ia menjadi bupati yang menangani Klaten saat terkena dampak dari Gempa Bumi Yogyakarta 2006 dan erupsi Gunung Merapi 2010.
 ## Impian Masa Kecil
 Sunarna waktu itu menjadi Bupati Klaten begitu getol menggerakkan usah kecil di Klaten. Tak berlebihan jika pada 2007 ia mendapatkan penghargaan dari Persatuan Wartwan Indonesia (PWI) sebagai bupati pemerhati usaha kecil dan kebebasan pers.
 Keberhasilannya itu tak lain karena sejak kecil anak kelima dari enam bersaudara pasangan Tri Widodo dan Sumiyem ini memang sudah mempunyai impian kuat; menjadi orang kaya. Makanya, sejak belia naluri bisnisnya sudah terasah.

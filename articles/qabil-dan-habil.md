@@ -1,11 +1,11 @@
 ---
 title: Qabil dan Habil
 category: Tokoh yang disebutkan dalam Al-Qur'an
-summary: Qabil dan Habil (Arab: قابيل وهابيل, Latin: Qābīl wa Hābīl ) adalah dua orang anak laki-laki dari Adam dan Hawa. Kedudukan sebagai kakak dimiliki oleh Qabil dengan Habil sebagai adik dalam persaudaraan keduanya.
-tags: tokoh yang disebutkan dalam al-qur'an, anak adam dan hawa, kain dan habel, qabil, habil
+summary: Qabil dan Habil (Arab: قابيل وهابيل, Latin: Qābīl wa Hābīl) adalah dua orang anak laki-laki dari Adam dan Hawa. Kedudukan sebagai kakak dimiliki oleh Qabil dengan Habil sebagai adik dalam persaudaraan keduanya.
+tags: anak adam dan hawa, kain dan habel, qabil, habil
 ---
 
-Qabil dan Habil (Arab: قابيل وهابيل, Latin: Qābīl wa Hābīl ) adalah dua orang anak laki-laki dari Adam dan Hawa. Kedudukan sebagai kakak dimiliki oleh Qabil dengan Habil sebagai adik dalam persaudaraan keduanya. Ada pendapat yang menyatakan bahwa Qabil dilahirkan di Surga sedangkan Habil dilahirkan di Bumi. Namun pendapat lainnya menyatakan bahwa keduanya dilahirkan di Bumi. Pekerjaan Qabil di Bumi sebagai petani, sedangkan Habil sebagai peternak dan penggembala.
+Qabil dan Habil (Arab: قابيل وهابيل, Latin: Qābīl wa Hābīl) adalah dua orang anak laki-laki dari Adam dan Hawa. Kedudukan sebagai kakak dimiliki oleh Qabil dengan Habil sebagai adik dalam persaudaraan keduanya. Ada pendapat yang menyatakan bahwa Qabil dilahirkan di Surga sedangkan Habil dilahirkan di Bumi. Namun pendapat lainnya menyatakan bahwa keduanya dilahirkan di Bumi. Pekerjaan Qabil di Bumi sebagai petani, sedangkan Habil sebagai peternak dan penggembala.
 Qabil dan Habil dikisahkan di dalam Al-Qur'an mulai terlibat perseteruan akibat ketetapan Allah kepada Adam sebagai nabi untuk melaksanakan perkawinan silang di antara anak-anak kembar yang dimilikinya. Perseteruan awalnya berakhir dengan penerimaan kurban oleh Habil kepada Allah dan penolakan Allah atas kurban yang dipersembahkan oleh Qabil. Namun perseteruan kembali dilanjutkan oleh Qabil yang berakibat kepada terbunuhnya Habil.
 Kisah Qabil dan Habil merupakan konflik pertama di dunia menurut ajaran Islam. Pengisahannya mengajarkan tentang tabiat manusia terutama kedengkian yang menghasilkan kezaliman terbesar atas kemanusiaan yakni pembunuhan. Selain itu, terdapat pengajaran berupa perintah berkurban dan belajar dengan meniru.
 ## Hubungan keluarga

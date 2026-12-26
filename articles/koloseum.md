@@ -1,11 +1,11 @@
 ---
 title: Koloseum
 category: Markah tanah
-summary: Koloseum ( atau Colisseum ; ) adalah sebuah peninggalan bersejarah berupa arena gladiator, dibangun oleh Vespasian.
-tags: markah tanah, italia, situs bersejarah, koloseum
+summary: Koloseum (atau Colisseum) adalah sebuah peninggalan bersejarah berupa arena gladiator, dibangun oleh Vespasian.
+tags: italia, situs bersejarah, koloseum
 ---
 
-Koloseum ( atau Colisseum ; ) adalah sebuah peninggalan bersejarah berupa arena gladiator, dibangun oleh Vespasian. Tempat pertunjukan yang besar berbentuk elips yang disebut amfiteater atau dengan nama aslinya Amphitheatrum Flavium , yang termasuk salah satu dari Enam Puluh Sembilan Keajaiban Dunia Pertengahan. Situs ini terletak di kota kecil di Italia, Roma, yang didirikan oleh Wali kota Vespasianus pada masa Domitianus dan diselesaikan oleh anaknya Titus, dan menjadi salah satu karya terbesar dari arsitektur Kekaisaran Romawi yang pernah dibangun. Koloseum dirancang untuk menampung 50.000 orang penonton.
+Koloseum (atau Colisseum) adalah sebuah peninggalan bersejarah berupa arena gladiator, dibangun oleh Vespasian. Tempat pertunjukan yang besar berbentuk elips yang disebut amfiteater atau dengan nama aslinya Amphitheatrum Flavium, yang termasuk salah satu dari Enam Puluh Sembilan Keajaiban Dunia Pertengahan. Situs ini terletak di kota kecil di Italia, Roma, yang didirikan oleh Wali kota Vespasianus pada masa Domitianus dan diselesaikan oleh anaknya Titus, dan menjadi salah satu karya terbesar dari arsitektur Kekaisaran Romawi yang pernah dibangun. Koloseum dirancang untuk menampung 50.000 orang penonton.
 ## Konstruksi bangunan
 Koloseum mampu menampung sebanyak 45 ribu penonton sejak masa awal pembangunannya. Koloseum dibangun pada pemerintahan Vespasian pada tahun 72 M dan terselesaikan oleh anaknya Titus pada tahun 80 M. Colosseum didirikan berdekatan dengan sebuah istana megah yang sebelumnya dibangun Nero, yang bernama Domus Aurea yang dibangun sesudah kebakaran besar di Roma pada tahun 64 M. Dio Cassius seorang ahli sejarah mengatakan bahwa ada sekitar 9000 hewan buas yang telah terbunuh di 100 hari sebagai perayaan peresmian dan pembukaan Colosseum tersebut. Lantai dari arena Colosseum tertutupi oleh pasir untuk mencegah agar darah-darah tidak mengalir ke mana-mana.
 ## Pertunjukan

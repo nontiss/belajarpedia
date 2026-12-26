@@ -2,7 +2,7 @@
 title: Bill Walsh
 category: 1931 births
 summary: William Ernest Walsh (November 30, 1931 – July 30, 2007) was an American professional and college football coach.
-tags: 1931 births, 2007 deaths, 20th-century american memoirists, walsh
+tags: 2007 deaths, 20th-century american memoirists, walsh
 ---
 
 William Ernest Walsh (November 30, 1931 – July 30, 2007) was an American professional and college football coach. He served as head coach of the San Francisco 49ers and the Stanford Cardinal, during which time he popularized the West Coast offense. After retiring from the 49ers, Walsh worked as a sports broadcaster for several years and then returned as head coach at Stanford for three seasons.
@@ -12,7 +12,7 @@ Walsh was born in Los Angeles. He attended Hayward High School in Hayward in the
 Walsh played quarterback at the College of San Mateo for two seasons. (Both John Madden and Walsh played and coached at the College of San Mateo early in their careers.) After playing at the College of San Mateo, Walsh transferred to San José State University, where he played tight end and defensive end. He also participated in intercollegiate boxing, winning the golden glove.
 Walsh graduated from San Jose State with a bachelor's degree in physical education in 1955. After two years in the U.S. Army participating on their boxing team, Walsh built a championship team at Washington High School in Fremont before becoming an assistant coach at Cal, Stanford and then the Oakland Raiders in 1966.
 ## College coaching career
-He served under Bob Bronzan as a graduate assistant coach on the Spartans football coaching staff and graduated with a master's degree in physical education from San Jose State in 1959. His master's thesis was entitled Flank Formation Football -- Stress: Defense . Thesis 796.W228f.
+He served under Bob Bronzan as a graduate assistant coach on the Spartans football coaching staff and graduated with a master's degree in physical education from San Jose State in 1959. His master's thesis was entitled Flank Formation Football -- Stress: Defense. Thesis 796.W228f.
 Following graduation, Walsh coached the football and swim teams at Washington High School in Fremont, California. While there he interviewed for an assistant coaching position with the new head coach of the University of California, Berkeley California Golden Bears football team, Marv Levy.
 "I was very impressed, individually, by his knowledge, by his intelligence, by his personality, and hired him," Levy said. Levy and Walsh, two future NFL Hall of Famers, would never produce a winning season for the Golden Bears.
 Leaving Berkeley, Walsh did a stint at Stanford University as an assistant coach of its Cardinal football team before beginning his pro coaching career.
@@ -66,8 +66,8 @@ Bill Walsh died of leukemia on July 30, 2007, at his home in Woodside, Californi
 ## College
 ## NFL
 ## Books
-- Bill Walsh and Glenn Dickey, Building a Champion: On Football and the Making of the 49ers . St Martin's Press, 1990. ( ).
-- Bill Walsh, Brian Billick and James A. Peterson, Finding the Winning Edge . Sports Publishing, 1998. ( ).
-- Bill Walsh with Steve Jamison and Craig Walsh, The Score Takes Care of Itself: My Philosophy of Leadership . Penguin Group Publishing, 2009 ( ).
+- Bill Walsh and Glenn Dickey, Building a Champion: On Football and the Making of the 49ers. St Martin's Press, 1990..
+- Bill Walsh, Brian Billick and James A. Peterson, Finding the Winning Edge. Sports Publishing, 1998..
+- Bill Walsh with Steve Jamison and Craig Walsh, The Score Takes Care of Itself: My Philosophy of Leadership. Penguin Group Publishing, 2009.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Bill_Walsh

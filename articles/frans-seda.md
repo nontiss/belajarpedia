@@ -1,11 +1,11 @@
 ---
 title: Frans Seda
 category: Pejuang kemerdekaan Indonesia
-summary: Franciscus Xaverius Seda ( ) adalah seorang politikus, menteri, tokoh gereja dan pengusaha dari Flores Tengah, Indonesia.
-tags: pejuang kemerdekaan indonesia, rektor indonesia, tokoh flores, frans
+summary: Franciscus Xaverius Seda adalah seorang politikus, menteri, tokoh gereja dan pengusaha dari Flores Tengah, Indonesia.
+tags: rektor indonesia, tokoh flores, frans
 ---
 
-Franciscus Xaverius Seda ( ) adalah seorang politikus, menteri, tokoh gereja dan pengusaha dari Flores Tengah, Indonesia.
+Franciscus Xaverius Seda adalah seorang politikus, menteri, tokoh gereja dan pengusaha dari Flores Tengah, Indonesia.
 Ia pernah ditunjuk di beberapa pos kementerian antara lain adalah Menteri Perkebunan Kabinet Kerja IV (1963-1964) dan Menteri Keuangan (1966-1968) sewaktu awal Orde Baru, serta Menteri Perhubungan (1968-1973) dalam Kabinet Pembangunan I.
 ## Kehidupan awal
 Franciscus Xaverius Seda yang lebih dikenal dengan panggilan Frans Seda dilahirkan di Lekebai, Kecamatan Mego, Flores, Provinsi Nusa Tenggara Timur, 4 Oktober 1926. Ia belajar di Kolese Xaverius Muntilan dan HBS (Hollandsche Burgerschool) di Surabaya. Gelar sarjana ekonomi diraih dari Katolieke Economische Hogeschool, Tilburg, Nederland (1956).
@@ -19,7 +19,7 @@ Dalam dunia usaha, ia menjabat sebagai Presiden Dewan Komisaris PT. Narisa, Pres
 Dalam bidang pendidikan, ia adalah Pendiri dan Perintis Yayasan Atma Jaya dan Universitas Katolik Indonesia Atma Jaya (Unika Atma Jaya) yang juga tercatat sebagai Dekan pertama Fakultas Ekonomi Universitas Katolik Indonesia Atma Jaya (1961-1964) sekaligus Rektor pertama Unika Atma Jaya. Kemudian ia menjabat sebagai Ketua Umum Yayasan Atma Jaya (1962-1996), kemudian menjadi Ketua Kehormatan Yayasan Atma Jaya, dan bahkan pada saat Frans Seda meninggal pada akhir tahun 2009, ia masih tercatat sebagai Ketua Pembina Yayasan Atma Jaya. Frans Seda juga pernah menjadi Penasihat Asosiasi Perguruan Tinggi Katolik (APTIK) dan Ketua Yayasan Pendidikan dan Pembinaan Manajemen (PPM).
 ## Kegiatan sosial dan keagamaan
 Frans Seda juga mendampingi Sri Paus Paulus VI dalam kunjungan ke Indonesia pada tahun 1970. Selanjutnya Frans Seda menjadi Ketua Organizing Committee pada kunjungan Sri Paus Yohanes Paulus II ke Indonesia pada tahun 1989.
-Ia juga pernah menjabat sebagai Ketua Bidang Dana Komite Olahraga Nasional Indonesia (1980-1982), anggota Dewan Harian Nasional Angkatan 1945, anggota Komisi Kepausan untuk Keadilan dan Perdamaian ( Iustitia et Pax ) di Vatican, Roma (1984-1989), serta anggota Dewan Pertimbangan Palang Merah Indonesia (PMI) Pusat, Ketua Dewan Pembina Yayasan Kebun Raya Indonesia (YKRI), Anggota Dewan Penyantun Pusat Kajian Australia, Universitas Indonesia (PKA-UI), dan Ketua Forum Indonesia-Nederland (FINED).
+Ia juga pernah menjabat sebagai Ketua Bidang Dana Komite Olahraga Nasional Indonesia (1980-1982), anggota Dewan Harian Nasional Angkatan 1945, anggota Komisi Kepausan untuk Keadilan dan Perdamaian (Iustitia et Pax) di Vatican, Roma (1984-1989), serta anggota Dewan Pertimbangan Palang Merah Indonesia (PMI) Pusat, Ketua Dewan Pembina Yayasan Kebun Raya Indonesia (YKRI), Anggota Dewan Penyantun Pusat Kajian Australia, Universitas Indonesia (PKA-UI), dan Ketua Forum Indonesia-Nederland (FINED).
 ## Penghargaan
 ## Dalam Negeri
 - (Bintang Mahaputera Adipradana) (10 Maret 1973)

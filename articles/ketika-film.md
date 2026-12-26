@@ -2,7 +2,7 @@
 title: Ketika (film)
 category: Film Indonesia tahun 2005
 summary: Ketika adalah sebuah film drama Indonesia tahun 2004 yang dibintangi oleh Deddy Mizwar, Lydia Kandou, Senandung Nacita, dan Dewi Yull. Skenarionya ditulis oleh Musfar Yasin. Kisah ini suatu keadilan sosial dan ditegakan hukum.
-tags: film indonesia tahun 2005, film citra sinema, film drama, ketika
+tags: film citra sinema, film drama, ketika
 ---
 
 Ketika adalah sebuah film drama Indonesia tahun 2004 yang dibintangi oleh Deddy Mizwar, Lydia Kandou, Senandung Nacita, dan Dewi Yull. Skenarionya ditulis oleh Musfar Yasin. Kisah ini suatu keadilan sosial dan ditegakan hukum. Semua barang-barang dalam rumah yang milik negara dan maka habis bahkan sudah bangkrut karena disita oleh negara setelah awalnya seorang konglomerat akibat bunuh diri dan tewas seketika karena sedang nekat terjun dari atas gedung tertinggi sampai jatuh.
@@ -15,12 +15,12 @@ Tajir Saldono sedang menelpon di parkir kantor tiba-tiba dia mengatakan "semua a
 Tajir Saldono bawa pulang ke rumah, namun dia melihat Pak Mardongo di atas gedung, melompat sampai terjauh maut dan tidak teriak lagi. Berikutnya Mutiara sedang makan di restoran Jepang.
 Tajir sedang melihat barang-barang makanan beku di kulkas, namun tiba-tiba mengacak menggunakan tangan kosong hingga berantakan terjadi. Setelah itu, pukul 00.00 WIB (lewat 3 detik) keluarga dan saudara Tajir Saldono harus keluar dari rumah mewah. Tajir Saldono mengatakan wanita berpakaian ini tidak boleh diambil dan terlanjang, ibu Tajir teriak berkarta "diadab kalian??!" kepada petugas milik negera dan ibu saling benci kepada kelompok itu sambil langsung membuka baju, celana, terus dilempar yang kencang. Sikap Ibu Tajir pamer teriak dan penuh kesedihan oleh Tajir Saldono. Tenyata keluarga dan saudara Tajir Saldono keluar ke tempat lain dan rumah mewah ini telah disita. Keluarga dan saudara Tajir Saldono keluar dari rumah, pintu telah ditutup, sampai menempel yang bertulis "DISITA NEGERA".
 Sayangnya Tajir Saldono sangat sedih karena rumah ini sudah dikosongkan. Keluarga dan saudara sedang pergi ke kota saat dini hari sampai tiba ke tempat rakyat miskin pada larut pagi. Sedang bekerja sampah di kota, tetapi tiba-tiba ada trantib datang sambil dia berteriak dan pengumuman anak-anak telantar dan fakir miskin dipelihara oleh negara apabila tidak mau sekolah dan bekerja akhirnya saudara miskin berdamai dan bebas tinggal naik truk, kemudian Purek sedang menaiki truk malah ketelaluan karena pengangguran pakai dasi terus langsung keluar.
-Tiba-tiba terjatuh sekali, dia dapat sebuah tai lembu dari hewan sapi, Mutiara terasa bau dan ditakuti oleh Ical kemudian sedang kejar-kejaran dan berlari sambil bilang ucap I love you Mutiara atau i love you .
+Tiba-tiba terjatuh sekali, dia dapat sebuah tai lembu dari hewan sapi, Mutiara terasa bau dan ditakuti oleh Ical kemudian sedang kejar-kejaran dan berlari sambil bilang ucap I love you Mutiara atau i love you.
 ## Daftar pemain
 ## Pemain utama
 ## Pemain jurusan
 ## Pemain tambahan
-- Direktur Yang Terjun : Djohan Djehan, Iyan, Sobar, Wahyu
+- Direktur Yang Terjun: Djohan Djehan, Iyan, Sobar, Wahyu
 ## Produksi
 ## Lokasi
 Lokasi syuting film Ketika adalah gedung Indosat, Jakarta Pusat bakal dibuat "Saldono Corporation" di ruang pekerjaan. Menggambarkan gedung ini sering lakukan akting yaitu seorang konglomerat menjadi terjun di atas gedung bertingkat sangat panik dan ketakutan dengan fungsi teriak maut lebih kencang terkenal sebagai tragedi bunuh diri dalam cerita film pertama.

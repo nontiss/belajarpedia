@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Takalar
 category: Kabupaten Takalar
-summary: Kabupaten Takalar ( , ) adalah sebuah kabupaten di provinsi Sulawesi Selatan, Indonesia. Ibu kotanya terletak di Pattallassang. Kabupaten ini memiliki luas wilayah 566,51 km2 dan berpenduduk sebanyak 304.856 jiwa (2021).
-tags: kabupaten takalar, kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, takalar
+summary: Kabupaten Takalar adalah sebuah kabupaten di provinsi Sulawesi Selatan, Indonesia. Ibu kotanya terletak di Pattallassang. Kabupaten ini memiliki luas wilayah 566,51 km2 dan berpenduduk sebanyak 304.856 jiwa (2021).
+tags: kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, takalar
 ---
 
-Kabupaten Takalar ( , ) adalah sebuah kabupaten di provinsi Sulawesi Selatan, Indonesia. Ibu kotanya terletak di Pattallassang. Kabupaten ini memiliki luas wilayah 566,51 km2 dan berpenduduk sebanyak 304.856 jiwa (2021).
+Kabupaten Takalar adalah sebuah kabupaten di provinsi Sulawesi Selatan, Indonesia. Ibu kotanya terletak di Pattallassang. Kabupaten ini memiliki luas wilayah 566,51 km2 dan berpenduduk sebanyak 304.856 jiwa (2021).
 ## Sejarah
 Kabupaten Takalar yang hari jadinya pada tanggal 10 Februari 1960. Sebelumnya, Takalar sebagai Onder afdeling yang tergabung dalam daerah Swatantra MAKASSAR bersama-sama dengan Onder afdeling Makassar, Gowa, Maros, Pangkadjene dan Djeneponto.
 Onder afdeling Takalar, membawahi beberapa district (adat gemen chap) yaitu: District Polombangkeng, District Galesong, District Topedjawa, District Takalar, District Laikang, District Sanrobone. Setiap District diperintah oleh seorang Kepala Pemerintahan yang bergelar Karaeng, kecuali District Topedjawa diperintah oleh Kepala Pemerintahan yang bergelar Lo’mo.
@@ -18,7 +18,7 @@ Keadaan Geografi wilayah Kabupaten Takalar terdiri dari pantai, daratan dan perb
 ## Penggunaan Lahan
 Kabupaten Takalar terletak antara 5°031' sampai 5°0381' Lintang Selatan dan antara 199°0221' sampai 199°0391' Bujur Timur dengan luas wilayah 566,51 Km2, yang terdiri dari kawasan hutan seluas 8.254. Ha (14,57%), sawah seluas 16.436, 22 Ha (29,01%), perkebunan tebu PT. XXXII seluas 5.333,45 Ha (9,41%), tambak seluas 4.233,20 Ha (7,47%), tegalan seluas 3.639,90 Ha (6,47%), kebun campuran seluas 8.932,11 Ha (15,77%), pekarangan seluas 1,929,90 Ha (3,41%) dan lain-lain seluas 7.892,22 Ha (13,93%).
 ## Iklim
-Berdasarkan klasifikasi iklim Koppen, wilayah kabupaten Takalar beriklim muson tropis ( Am ) dengan dua musim yang dipengaruhi oleh pergerakan angi muson, yaitu musim penghujan dan musim kemarau. Musim kemarau di wilayah kabupaten ini dipengaruhi oleh angin muson timur–tenggara yang bersifat kering serta dingin dan periode angin muson ini berlangsung pada bulan Mei hingga bulan Oktober dengan bulan terkering adalah Agustus yang curah hujan bulanannya bernilai kurang dari 15 mm per bulan. Sementara itu, musim penghujan di wilayah kabupaten Takalar diakibatkan oleh angin muson barat laut–barat daya yang bersifat lembab dan basah dan periode angin muson ini terjadi pada bulan November hingga bulan April dengan bulan terbasah adalah Januari yang curah hujan bulanannya lebih dari 600 mm per bulan. Curah hujan tahunan di wilayah Takalar berkisar antara 2.300–3.100 mm per tahun dengan jumlah hari hujan berkisar antara 100–180 hari hujan per tahun. Suhu udara di wilayah Takalar berada pada angka 21°–33 °C dengan tingkat kelembapan nisbi sebesar ±81%.
+Berdasarkan klasifikasi iklim Koppen, wilayah kabupaten Takalar beriklim muson tropis (Am) dengan dua musim yang dipengaruhi oleh pergerakan angi muson, yaitu musim penghujan dan musim kemarau. Musim kemarau di wilayah kabupaten ini dipengaruhi oleh angin muson timur–tenggara yang bersifat kering serta dingin dan periode angin muson ini berlangsung pada bulan Mei hingga bulan Oktober dengan bulan terkering adalah Agustus yang curah hujan bulanannya bernilai kurang dari 15 mm per bulan. Sementara itu, musim penghujan di wilayah kabupaten Takalar diakibatkan oleh angin muson barat laut–barat daya yang bersifat lembab dan basah dan periode angin muson ini terjadi pada bulan November hingga bulan April dengan bulan terbasah adalah Januari yang curah hujan bulanannya lebih dari 600 mm per bulan. Curah hujan tahunan di wilayah Takalar berkisar antara 2.300–3.100 mm per tahun dengan jumlah hari hujan berkisar antara 100–180 hari hujan per tahun. Suhu udara di wilayah Takalar berada pada angka 21°–33 °C dengan tingkat kelembapan nisbi sebesar ±81%.
 ## Pemerintahan
 ## Daftar Bupati
 Berikut daftar Pelaksana Tugas Bupati yang menggantikan Bupati petahana yang sedang cuti kampanye atau dalam masa transisi.

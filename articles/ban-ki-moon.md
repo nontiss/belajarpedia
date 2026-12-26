@@ -1,11 +1,11 @@
 ---
 title: Ban Ki-moon
 category: Diplomat Korea Selatan
-summary: Ban Ki-moon (Hangeul: 반기문, Hanja: 潘基文, Ban Gimun , pelafalan IPA: [pan.gi.mun]; ) adalah seorang diplomat Korea Selatan dan pernah menjadi Sekretaris Jenderal Perserikatan Bangsa-Bangsa.
-tags: diplomat korea selatan, sekretaris jenderal perserikatan bangsa-bangsa, tokoh dari chungju
+summary: Ban Ki-moon (Hangeul: 반기문, Hanja: 潘基文, Ban Gimun, pelafalan IPA: [pan.gi.mun]) adalah seorang diplomat Korea Selatan dan pernah menjadi Sekretaris Jenderal Perserikatan Bangsa-Bangsa.
+tags: sekretaris jenderal perserikatan bangsa-bangsa, tokoh dari chungju
 ---
 
-Ban Ki-moon (Hangeul: 반기문, Hanja: 潘基文, Ban Gimun , pelafalan IPA: [pan.gi.mun]; ) adalah seorang diplomat Korea Selatan dan pernah menjadi Sekretaris Jenderal Perserikatan Bangsa-Bangsa. Ia menggantikan Kofi Annan yang telah menyelesaikan masa jabatannya pada 1 Januari 2007.
+Ban Ki-moon (Hangeul: 반기문, Hanja: 潘基文, Ban Gimun, pelafalan IPA: [pan.gi.mun]) adalah seorang diplomat Korea Selatan dan pernah menjadi Sekretaris Jenderal Perserikatan Bangsa-Bangsa. Ia menggantikan Kofi Annan yang telah menyelesaikan masa jabatannya pada 1 Januari 2007.
 Ban pernah menjabat sebagai menteri luar negeri Republik Korea pada periode Januari 2004 hingga 1 November 2006. Pada 13 Oktober 2006, ia terpilih menjadi Sekretaris Jenderal Perserikatan Bangsa-Bangsa yang kedelapan pada Sidang Umum PBB dan dilantik pada 14 Desember 2006. Pada 21 Juni 2011, Ban terpilih untuk menjalankan periode keduanya sebagai Sekretaris Jenderal Perserikatan Bangsa-Bangsa lewat hasil Sidang Umum untuk masa jabatan 2012 hingga 2016.
 ## Biografi
 Ban lahir di Eumseong di sebuah desa kecil di Chungcheong Utara pada tahun 1944 di akhir masa Penjajahan Jepang di Korea. Ia dan keluarganya pindah ke kota kecil dekat Chungju di mana ia dibesarkan di sana. Setelah perang usai, keluarganya kembali lagi ke Chungju.

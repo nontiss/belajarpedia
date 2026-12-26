@@ -2,7 +2,7 @@
 title: Aegean civilization
 category: Aegean civilizations
 summary: Aegean civilization is a general term for the Bronze Age civilizations of Greece around the Aegean Sea.
-tags: aegean civilizations, aegean, civilization
+tags: aegean, civilization
 ---
 
 Aegean civilization is a general term for the Bronze Age civilizations of Greece around the Aegean Sea. It encompasses the Minoan civilization of Crete, the Cycladic culture on the Cyclades, and the Helladic cultures of the mainland, whose later phases are known as the Mycenaean civilization.

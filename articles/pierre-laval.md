@@ -1,11 +1,11 @@
 ---
 title: Pierre Laval
 category: Perdana Menteri Prancis
-summary: Pierre Laval ( ) adalah aktivis, pengacara, dan politikus Prancis yang pernah menjabat sebagai Perdana Menteri Prancis sebanyak 4 kali (dua kali pada masa Republik Prancis Ketiga, dua kali pada masa Prancis Vichy).
-tags: perdana menteri prancis, tokoh perang dunia ii, tokoh tahun ini, pierre, laval
+summary: Pierre Laval adalah aktivis, pengacara, dan politikus Prancis yang pernah menjabat sebagai Perdana Menteri Prancis sebanyak 4 kali (dua kali pada masa Republik Prancis Ketiga, dua kali pada masa Prancis Vichy).
+tags: tokoh perang dunia ii, tokoh tahun ini, pierre, laval
 ---
 
-Pierre Laval ( ) adalah aktivis, pengacara, dan politikus Prancis yang pernah menjabat sebagai Perdana Menteri Prancis sebanyak 4 kali (dua kali pada masa Republik Prancis Ketiga, dua kali pada masa Prancis Vichy). Laval dihukum mati setelah divonis bersalah atas tindakan kolaboratifnya dengan Jerman selama Perang Dunia II.
+Pierre Laval adalah aktivis, pengacara, dan politikus Prancis yang pernah menjabat sebagai Perdana Menteri Prancis sebanyak 4 kali (dua kali pada masa Republik Prancis Ketiga, dua kali pada masa Prancis Vichy). Laval dihukum mati setelah divonis bersalah atas tindakan kolaboratifnya dengan Jerman selama Perang Dunia II.
 ## Riwayat
 Dalam struktur pemerintahan Prancis Vichy, Laval merupakan orang kedua setelah Philippe Pétain. Sebelum Perang Dunia II meletus, Laval adalah seorang pengacara dan aktivis sosialis yang tergabung dalam Section Française de I'Internationale Ouvriére, sebuah partai politik berhaluan sosialis.
 Saat masih menjabat sebagai perdana menteri di era Republik Ketiga Prancis (sebelum penaklukan Jerman), Laval pernah dipaksa mundur dari jabatannya, karena ia terindikasi mendukung diktator Italia, Benito Mussolini. Pada saat itu, Laval memutuskan untuk mundur dari dunia politik dan menjadi pengusaha media.

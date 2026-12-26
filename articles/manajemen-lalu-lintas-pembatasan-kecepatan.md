@@ -10,7 +10,7 @@ Kurang lebih sepertiga korban kecelakaan yang meninggal karena pelanggaran kecep
 ## Hubungan kecepatan dengan jarak kendaraan berhenti
 Semakin cepat berjalan semakin jauh pengereman bisa dilakukan. Komponen yang terkait dengan itu adalah waktu reaksi mulai dari objek terlihat oleh mata, diolah otak untuk kemudian mulai menginjak rem yang besarnya sekitar 2 detik, kemudian setelah rem diinjak masih ada jarak yang ditempuh sampai dengan kendaraan berhenti.
 ## Waktu reaksi
-Waktu reaksi ini dipengaruhi oleh berbagai faktor seperti :
+Waktu reaksi ini dipengaruhi oleh berbagai faktor seperti:
 - Usia, pengemudi muda biasanya lebih pendek waktu reaksinya. Pembalap membutuhkan waktu reaksi yang sangat cepat, sehingga biasanya pembalap berusia muda.
 - Kesehatan atau
 - Pengaruh obat/alkohol/narkotik.

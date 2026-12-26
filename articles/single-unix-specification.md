@@ -1,11 +1,11 @@
 ---
 title: Single UNIX Specification
 category: IEEE standards
-summary: The Single UNIX Specification ( SUS ) is a standard for computer operating systems, compliance with which is required to qualify for using the "UNIX" trademark.
-tags: ieee standards, open group standards, posix, single, specification
+summary: The Single UNIX Specification (SUS) is a standard for computer operating systems, compliance with which is required to qualify for using the "UNIX" trademark.
+tags: open group standards, posix, single, specification
 ---
 
-The Single UNIX Specification ( SUS ) is a standard for computer operating systems, compliance with which is required to qualify for using the "UNIX" trademark. The standard specifies programming interfaces for the C language, a command-line shell, and user commands. The core specifications of the SUS known as Base Specifications are developed and maintained by the Austin Group, which is a joint working group of IEEE, ISO/IEC JTC 1/SC 22/WG 15 and The Open Group. If an operating system is submitted to The Open Group for certification and passes conformance tests, then it is deemed to be compliant with a UNIX standard such as UNIX 98 or UNIX 03.
+The Single UNIX Specification (SUS) is a standard for computer operating systems, compliance with which is required to qualify for using the "UNIX" trademark. The standard specifies programming interfaces for the C language, a command-line shell, and user commands. The core specifications of the SUS known as Base Specifications are developed and maintained by the Austin Group, which is a joint working group of IEEE, ISO/IEC JTC 1/SC 22/WG 15 and The Open Group. If an operating system is submitted to The Open Group for certification and passes conformance tests, then it is deemed to be compliant with a UNIX standard such as UNIX 98 or UNIX 03.
 Very few BSD and Linux-based operating systems are submitted for compliance with the Single UNIX Specification, although system developers generally aim for compliance with POSIX standards, which form the core of the Single UNIX Specification.
 The latest SUS consists of two parts: the base specifications technically identical to POSIX, and the X/Open Curses specification.
 Some parts of the SUS are optional.
@@ -15,7 +15,7 @@ The SUS emerged from multiple 1980s efforts to standardize operating system inte
 In 1984, the UNIX user group called /usr/group published the results of their standardization effort for programming interfaces in their 1984 /usr/group standard, which became basis for what would become the POSIX.1-1988 standard.
 In 1985, AT&T published System V Interface Definition (SVID), a specification of UNIX System V programming interfaces.
 ## 1988: POSIX
-In 1988, standardization efforts resulted in IEEE 1003 (also registered as ISO/IEC 9945 ), or POSIX.1-1988 , which loosely stands for Portable Operating System Interface .
+In 1988, standardization efforts resulted in IEEE 1003 (also registered as ISO/IEC 9945), or POSIX.1-1988, which loosely stands for Portable Operating System Interface.
 ## 1980s and 1990s: X/Open Portability Guide
 The X/Open Portability Guide (XPG) was a precursor to the SUS, published by the X/Open Company, a consortium of companies established in 1984. The guides were published in the following years.
 - XPG1: X/Open Portability Guide Issue 1: 1985
@@ -29,7 +29,7 @@ Sources differ on whether X/Open Curses, Issue 4, Version 2 was part of this SUS
 In October 1994, X/Open indicated they were going to refer to Spec 1170 as '"Single-Unix" specification'.
 The SUS was at the core of the UNIX 95 brand.
 This version had 1168 programming interfaces.
-In 1997, the Open Group released the Single UNIX Specification, Version 2 .
+In 1997, the Open Group released the Single UNIX Specification, Version 2.
 This specification consisted of:
 - System Interface Definitions, Issue 5
 - System Interfaces and Headers, Issue 5
@@ -46,7 +46,7 @@ This SUS consisted of:
 - Rationale (Informative)
 - X/Open Curses, Issue 4, Version 2
 and is at the core of the UNIX 03 brand.
-The Base Specifications are technically identical to POSIX.1-2001 , which is IEEE Std 1003.1-2001.
+The Base Specifications are technically identical to POSIX.1-2001, which is IEEE Std 1003.1-2001.
 An authorized guide is available for the version.
 ## 2004 Edition
 In 2004, a new edition of the POSIX.1-2001 standard was released, incorporating two technical corrigenda. It is called IEEE Std 1003.1, 2004 Edition. but this is not an official identification.
@@ -59,23 +59,23 @@ This SUS consists of:
 - Shell and Utilities, Issue 7
 - Rationale, Issue 7, (Informative)
 - X/Open Curses, Issue 7
-The Base Specifications are technically identical to POSIX.1-2008 , which is IEEE Std 1003.1-2008.
+The Base Specifications are technically identical to POSIX.1-2008, which is IEEE Std 1003.1-2008.
 ## 2013 Edition
 Technical Corrigendum 1 mostly targeted internationalization, and also introduced a role-based access model. A trademark UNIX V7 (not to be confused with V7 UNIX, the version of Research Unix from 1979) was created to mark compliance with SUS Version 4.
 ## 2016 Edition
-Technical Corrigendum 2 was published in September 2016, leading into IEEE Std 1003.1-2008, 2016 Edition and Single UNIX Specification, Version 4, 2016 Edition .
+Technical Corrigendum 2 was published in September 2016, leading into IEEE Std 1003.1-2008, 2016 Edition and Single UNIX Specification, Version 4, 2016 Edition.
 ## 2018 Edition, POSIX.1-2017
 In January 2018, an "administrative rollup" edition was released. It incorporates Single UNIX Specification version 4 TC1 and TC2, and is technically identical to the 2016 edition.
-The Base Specifications are technically identical to POSIX.1-2017 , which is IEEE Std 1003.1-2017.
+The Base Specifications are technically identical to POSIX.1-2017, which is IEEE Std 1003.1-2017.
 ## 2024: Single UNIX Specification, version 5, POSIX.1-2024
-In January 2025, the Single UNIX® Specification Version 5 was published as POSIX®.1-2024 also simultaneously IEEE Std 1003.1TM-2024 Edition, the Open Group Base Specifications Issue 8 , and in 2026 adopted as ISO®/IEC/IEEE 9945:2026 Information technology - Portable Operating System Interface (POSIX®) base specifications - Issue 8 (Edition 2, 2026) .
+In January 2025, the Single UNIX® Specification Version 5 was published as POSIX®.1-2024 also simultaneously IEEE Std 1003.1TM-2024 Edition, the Open Group Base Specifications Issue 8, and in 2026 adopted as ISO®/IEC/IEEE 9945:2026 Information technology - Portable Operating System Interface (POSIX®) base specifications - Issue 8 (Edition 2, 2026).
 ## Specification
 SUSv3 totals some 3700 pages, which are divided into four main parts:
 - Base Definitions (XBD) – a list of definitions and conventions used in the specifications and a list of C header files which must be provided by compliant systems. 84 header files in total are provided.
 - Shell and Utilities (XCU) – a list of utilities and a description of the shell, sh. 160 utilities in total are specified.
 - System Interfaces (XSH) – contains the specification of various functions which are implemented as system calls or library functions. 1123 system interfaces in total are specified.
 - Rationale (XRAT) – the explanation behind the standard.
-The standard user command line and scripting interface is the POSIX shell, an extension of the Bourne Shell based on an early version of the Korn Shell. Other user-level programs, services and utilities include awk, echo, ed, vi, and hundreds of others. Required program-level services include basic I/O (file, terminal, and network) services. A test suite accompanies the standard. It is called PCTS or the POSIX Certification Test Suite .
+The standard user command line and scripting interface is the POSIX shell, an extension of the Bourne Shell based on an early version of the Korn Shell. Other user-level programs, services and utilities include awk, echo, ed, vi, and hundreds of others. Required program-level services include basic I/O (file, terminal, and network) services. A test suite accompanies the standard. It is called PCTS or the POSIX Certification Test Suite.
 Additionally, SUS includes CURSES (XCURSES) specification, which specifies 372 functions and 3 header files. All in all, SUSv3 specifies 1742 interfaces.
 Note that a system need not include source code derived in any way from AT&T Unix to meet the specification. For instance, IBM OS/390, now z/OS, qualifies as UNIX despite having no code in common.
 ## Marks for compliant systems
@@ -105,9 +105,9 @@ OpenServer 5 and 6 are registered as UNIX 93 compliant.
 IBM z/OS 1.2 and higher is registered as UNIX 95 compliant. z/OS 1.9, released on September 28, 2007, and subsequent releases "better align" with UNIX 03.
 ## Previously registered UNIX systems
 ## EulerOS
-EulerOS 2.0 for the x86-64 architecture was registered as UNIX 03 compliant. The UNIX 03 conformance statement shows that the standard C compiler is from the GNU Compiler Collection ( ), and that the system is a Linux distribution of the Red Hat Enterprise Linux family. The UNIX 03 certification expired in September 2022 and has not been renewed.
+EulerOS 2.0 for the x86-64 architecture was registered as UNIX 03 compliant. The UNIX 03 conformance statement shows that the standard C compiler is from the GNU Compiler Collection, and that the system is a Linux distribution of the Red Hat Enterprise Linux family. The UNIX 03 certification expired in September 2022 and has not been renewed.
 ## Inspur K-UX
-Inspur K-UX 2.0 and 3.0 for the x86-64 architecture were certified as UNIX 03 compliant. The UNIX 03 conformance statement for Inspur K-UX 2.0 and 3.0 shows that the standard C compiler is from the GNU Compiler Collection ( ), and that the system is a Linux distribution of the Red Hat family.
+Inspur K-UX 2.0 and 3.0 for the x86-64 architecture were certified as UNIX 03 compliant. The UNIX 03 conformance statement for Inspur K-UX 2.0 and 3.0 shows that the standard C compiler is from the GNU Compiler Collection, and that the system is a Linux distribution of the Red Hat family.
 ## IRIX
 SGI IRIX 6.5 was registered as UNIX 95 compliant.
 ## OS/390

@@ -2,7 +2,7 @@
 title: Batik Gedog
 category: Batik
 summary: Batik Gedog adalah batik khas masyarakat Kabupaten Tuban. Kainnya dibuat dengan cara ditenun. Motifnya berbentuk kotak-kotak atau garis hitam putih.
-tags: batik, kabupaten tuban, gedog
+tags: kabupaten tuban, gedog
 ---
 
 Batik Gedog adalah batik khas masyarakat Kabupaten Tuban. Kainnya dibuat dengan cara ditenun. Motifnya berbentuk kotak-kotak atau garis hitam putih.

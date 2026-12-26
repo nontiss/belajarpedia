@@ -1,11 +1,11 @@
 ---
 title: Perubahan Keempat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945
 category: Undang-Undang Dasar Republik Indonesia
-summary: Perubahan Keempat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 , adalah perubahan (amendemen) keempat terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
-tags: undang-undang dasar republik indonesia, perubahan, keempat, undang
+summary: Perubahan Keempat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, adalah perubahan (amendemen) keempat terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+tags: perubahan, keempat, undang
 ---
 
-Perubahan Keempat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 , adalah perubahan (amendemen) keempat terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Perubahan keempat disahkan dalam Rapat Paripurna Majelis Permusyawaratan Rakyat ke-6 pada tanggal 10 Agustus 2002, yang merupakan rangkaian dari Sidang Umum (Tahunan) Majelis Permusyawaratan Rakyat Tahun 2002 yang berlangsung pada tanggal 1–11 Agustus 2002.
+Perubahan Keempat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, adalah perubahan (amendemen) keempat terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Perubahan keempat disahkan dalam Rapat Paripurna Majelis Permusyawaratan Rakyat ke-6 pada tanggal 10 Agustus 2002, yang merupakan rangkaian dari Sidang Umum (Tahunan) Majelis Permusyawaratan Rakyat Tahun 2002 yang berlangsung pada tanggal 1–11 Agustus 2002.
 ## Ikhtisar
 Dalam perubahan keempat ini, MPR menetapkan beberapa hal, antara lain sebagai berikut.
 - Pernyataan MPR mengenai naskah UUD 1945.

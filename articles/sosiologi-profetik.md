@@ -2,7 +2,7 @@
 title: Sosiologi Profetik
 category: Sosiologi
 summary: Sosiologi Profetik secara sederhana dapat dijelaskan sebagai sosiologi berparadigma Ilmu Sosial Profetik (ISP).
-tags: sosiologi, profetik
+tags: profetik
 ---
 
 Sosiologi Profetik secara sederhana dapat dijelaskan sebagai sosiologi berparadigma Ilmu Sosial Profetik (ISP). ISP dicetuskan oleh Kuntowijoyo sebagai alternatif pengembangan Ilmu Sosial yang mampu mengintegrasikan antara ilmu sosial dan nilai-nilai transendental. Sebagai sebuah tawaran, Sosiologi Profetik mulai banyak dikaji. Salah satunya adalah penelitian Husnul Muttaqin, "Menuju Sosiologi Profetik: Telaah Atas Gagasan Kuntowijoyo tentang Ilmu Sosial Profetik dan Relevansinya bagi Pengembangan Sosiologi di Indonesia".

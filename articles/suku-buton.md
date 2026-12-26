@@ -1,11 +1,11 @@
 ---
 title: Suku Buton
 category: Kelompok etnik di Indonesia
-summary: Suku Buton (Jawi: سوكو بوتون ) adalah suku bangsa yang menempati wilayah Sulawesi Tenggara tepatnya di Kepulauan Buton.
-tags: kelompok etnik di indonesia, suku bangsa di sulawesi tenggara, buton
+summary: Suku Buton (Jawi: سوكو بوتون) adalah suku bangsa yang menempati wilayah Sulawesi Tenggara tepatnya di Kepulauan Buton.
+tags: suku bangsa di sulawesi tenggara, buton
 ---
 
-Suku Buton (Jawi: سوكو بوتون ) adalah suku bangsa yang menempati wilayah Sulawesi Tenggara tepatnya di Kepulauan Buton. Suku Buton juga dapat ditemui dengan jumlah yang signifikan di luar Sulawesi Tenggara seperti di Maluku Utara, Kalimantan Timur, Kepulauan Riau, Maluku, dan Papua karena migrasi orang Buton di akhir tahun 1920-an. Suku Buton merupakan suku bangsa besar yang mencakup orang-orang yang tinggal di wilayah kekuasaan Kesultanan Buton seperti Suku Wolio, Suku Ciacia, Suku Kulisusu, dan Suku Lasalimu.
+Suku Buton (Jawi: سوكو بوتون) adalah suku bangsa yang menempati wilayah Sulawesi Tenggara tepatnya di Kepulauan Buton. Suku Buton juga dapat ditemui dengan jumlah yang signifikan di luar Sulawesi Tenggara seperti di Maluku Utara, Kalimantan Timur, Kepulauan Riau, Maluku, dan Papua karena migrasi orang Buton di akhir tahun 1920-an. Suku Buton merupakan suku bangsa besar yang mencakup orang-orang yang tinggal di wilayah kekuasaan Kesultanan Buton seperti Suku Wolio, Suku Ciacia, Suku Kulisusu, dan Suku Lasalimu.
 Seperti suku-suku di Sulawesi kebanyakan, suku Buton juga merupakan suku pelaut. Orang-orang Buton sejak lama merantau ke seluruh pelosok Nusantara dengan menggunakan perahu berukuran kecil yang hanya dapat menampung lima orang, hingga perahu besar yang dapat memuat barang sekitar 150 ton.
 ## Persebaran
 Secara umum, orang Buton adalah masyarakat yang mendiami wilayah kekuasaan Kesultanan Buton. Daerah-daerah itu kini telah menjadi beberapa kabupaten dan kota di Sulawesi Tenggara, diantaranya Kota Baubau, Kabupaten Buton, Kabupaten Buton Selatan, Kabupaten Buton Tengah, Kabupaten Buton Utara, Kabupaten Wakatobi, Kabupaten Bombana, Kabupaten Muna, dan Kabupaten Muna Barat.

@@ -1,11 +1,11 @@
 ---
 title: Muhammad Farhan
 category: Pembawa acara Indonesia
-summary: Muhammad Farhan ( ) adalah seorang pemeran, pembawa acara, penyiar radio, dan politikus Indonesia yang saat ini menjabat sebagai Wali Kota Bandung sejak 20 Februari 2025.
-tags: pembawa acara indonesia, pembawa acara televisi indonesia, penyiar radio indonesia, muhammad, farhan
+summary: Muhammad Farhan adalah seorang pemeran, pembawa acara, penyiar radio, dan politikus Indonesia yang saat ini menjabat sebagai Wali Kota Bandung sejak 20 Februari 2025.
+tags: pembawa acara televisi indonesia, penyiar radio indonesia, muhammad, farhan
 ---
 
-Muhammad Farhan ( ) adalah seorang pemeran, pembawa acara, penyiar radio, dan politikus Indonesia yang saat ini menjabat sebagai Wali Kota Bandung sejak 20 Februari 2025.
+Muhammad Farhan adalah seorang pemeran, pembawa acara, penyiar radio, dan politikus Indonesia yang saat ini menjabat sebagai Wali Kota Bandung sejak 20 Februari 2025.
 Sebelumnya, Farhan merupakan anggota Dewan Perwakilan Rakyat Republik Indonesia dari Fraksi Partai NasDem dan menjabat sejak 1 Oktober 2019 hingga 30 September 2024.
 ## Riwayat Hidup
 ## Kehidupan awal dan pendidikan
@@ -15,7 +15,7 @@ Ia sempat mengikuti "Fellowship Unity in Diversity" di MIT Sloan School of Manag
 Setelah lulus kuliah, Farhan menjadi penyiar di radio Hard Rock FM. Sebagian besar hidupnya ia lebih dikenal sebagai presenter di televisi. Namun kemudian beralih menjadi Wakil Direktur klub sepak bola Persib Bandung, lalu menjadi politikus sejak tahun 2019 hingga kini.
 Farhan juga menjadi pengelola radiobobotoh.com sejak 2015. Pada Januari 2016, Farhan menjadi presenter program Nite Time di Metro TV.
 ## Karier profesional
-Ia memulai karier di dunia penyiaran sebagai announcer di Radio KLCBS, Bandung pada tahun 1983 – 1984. Tahun 1994 – 1995, ia menjadi tenaga creative di Broadcast Design Indonesia di Jakarta. Ia sempat pindah bidang ke dunia advertising dengan menjadi account executive di Go Ad. Ia mulai masuk ke dunia televisi di RCTI di acara Aksi, Galaksi, Candid Camera pada tahun 1996 – 1997. Ia pindah ke SCTV sebagai main presenter pada periode 1997 – 1998. Tahun 1999 – 2002, ia menjadi main presenter di Pentas Sejuta Aksi (Pesta) Indosiar. Tahun 1999 – 2002, ia mulai dikenal sebagai main announcer di Good Morning Hard Rockers , Hard Rock FM. Tahun 2002 ia menjadi main presenter di acara The Price is Right di Trans TV. Tahun berikutnya ia menjadi presenter Lowongan Kerja di TV7 dan acara Bantal RCTI bersama dengan alm Indra Safera. Pada tahun 2004, ia menjadi presenter 7 Suara di TV 7 dan Lion Air di Metro TV. Pada tahun 2004 – 2006 ia aktif di Trans TV, sebagai host dan creative di acara Lepas Malam, creative dan content di Extravaganza, content di So What Gitu Lho , hingga host di Good Morning on the Weekend . Tahun 2006 – 2007, ia menjadi host dan creative di Om Farhan dan creative dan content di Tawa Sutra di ANTV.
+Ia memulai karier di dunia penyiaran sebagai announcer di Radio KLCBS, Bandung pada tahun 1983 – 1984. Tahun 1994 – 1995, ia menjadi tenaga creative di Broadcast Design Indonesia di Jakarta. Ia sempat pindah bidang ke dunia advertising dengan menjadi account executive di Go Ad. Ia mulai masuk ke dunia televisi di RCTI di acara Aksi, Galaksi, Candid Camera pada tahun 1996 – 1997. Ia pindah ke SCTV sebagai main presenter pada periode 1997 – 1998. Tahun 1999 – 2002, ia menjadi main presenter di Pentas Sejuta Aksi (Pesta) Indosiar. Tahun 1999 – 2002, ia mulai dikenal sebagai main announcer di Good Morning Hard Rockers, Hard Rock FM. Tahun 2002 ia menjadi main presenter di acara The Price is Right di Trans TV. Tahun berikutnya ia menjadi presenter Lowongan Kerja di TV7 dan acara Bantal RCTI bersama dengan alm Indra Safera. Pada tahun 2004, ia menjadi presenter 7 Suara di TV 7 dan Lion Air di Metro TV. Pada tahun 2004 – 2006 ia aktif di Trans TV, sebagai host dan creative di acara Lepas Malam, creative dan content di Extravaganza, content di So What Gitu Lho, hingga host di Good Morning on the Weekend. Tahun 2006 – 2007, ia menjadi host dan creative di Om Farhan dan creative dan content di Tawa Sutra di ANTV.
 Ia kembali ke dunia radio dengan menjadi announcer di Radio Delta Jakarta, sebagai Announcer. Ia juga merambah dunia olahraga dengan menjadi Direktur PT. Persib Bandung. Ia juga sempat menjadi head trainer media plan for public information office di Kementerian Pemberantasan Narkotika di Afghanistan.
 Tahun 2012 ia kembali muncul di dunia televisi dengan menjadi presenter Indonesia Cinta Sehat di MetroTV. Ia juga sempat satu panggung dengan Steve Wozniak saat menjadi moderator di acara Workshop Innovation & Creativity. Tahun 2014 ia menjadi presenter di Keluarga Masa Kini di Net TV.
 ## Karier Politik

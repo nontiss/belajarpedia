@@ -1,11 +1,11 @@
 ---
 title: Marí Alkatiri
 category: Perdana Menteri Timor Leste
-summary: Mari bin Amude Alkatiri , GCIH ( ; ) adalah seorang politikus Timor Leste. Dia adalah Perdana Menteri Timor Timur dari Mei 2002 hingga pengunduran dirinya pada 26 Juni 2006 setelah berminggu-minggu kerusuhan politik di negara itu, dan sekal
-tags: perdana menteri timor leste, politikus fretilin, alkatiri
+summary: Mari bin Amude Alkatiri, GCIH adalah seorang politikus Timor Leste. Dia adalah Perdana Menteri Timor Timur dari Mei 2002 hingga pengunduran dirinya pada 26 Juni 2006 setelah berminggu-minggu kerusuhan politik di negara itu, dan sekal
+tags: politikus fretilin, alkatiri
 ---
 
-Mari bin Amude Alkatiri , GCIH ( ; ) adalah seorang politikus Timor Leste. Dia adalah Perdana Menteri Timor Timur dari Mei 2002 hingga pengunduran dirinya pada 26 Juni 2006 setelah berminggu-minggu kerusuhan politik di negara itu, dan sekali lagi dari September 2017 hingga Mei 2018. Ia adalah Sekretaris Jenderal Partai Fretilin dan mantan Presiden Daerah Administratif Khusus Oecusse.
+Mari bin Amude Alkatiri, GCIH adalah seorang politikus Timor Leste. Dia adalah Perdana Menteri Timor Timur dari Mei 2002 hingga pengunduran dirinya pada 26 Juni 2006 setelah berminggu-minggu kerusuhan politik di negara itu, dan sekali lagi dari September 2017 hingga Mei 2018. Ia adalah Sekretaris Jenderal Partai Fretilin dan mantan Presiden Daerah Administratif Khusus Oecusse.
 Dia adalah seorang Arab Hadhrami berdasarkan etnis dan berasal dari suku Al-Kathiri, cabang yang memerintah kesultanan Kathiri di Hadhramaut, yang sekarang menjadi bagian dari Yaman. Dia adalah salah satu dari sedikit politikus Muslim di negara yang 97%-nya Kristen. Masalah utama yang dihadapi masa jabatan keduanya sebagai perdana menteri adalah pelestarian lingkungan, pelestarian budaya, aksesi Timor Leste ke Perhimpunan Bangsa-Bangsa Asia Tenggara, pendidikan publik gratis dan layanan kesehatan masyarakat, dan pembangunan ekonomi negara, terutama sektor jasa dan manufaktur yang tertinggal.
 ## Latar belakang
 Nenek moyang Alkatiri adalah Hadhrami pedagang yang tinggal di Timor Portugis, ia lahir di Dili, dan mempunyai 10 saudara kandung lainnya. Ia meninggalkan Timor Timur pada tahun 1970 untuk studi pasca-sekolah menengah di Angola Portugis, kembali ke Timor Timur sebagai salah satu pendiri Fretilin, dan menjadi Menteri Urusan Politik Fretilin. Setelah Fretilin mendeklarasikan kemerdekaan Republik Demokratik Timor-Leste pada tanggal 28 November 1975, Alkatiri dikirim ke luar negeri sebagai bagian dari misi diplomatik tingkat tinggi. Setelah Indonesia menginvasi negara yang baru lahir ini pada tanggal 7 Desember 1975, Alkatiri dan rekan-rekannya tidak dapat kembali, dan ia mendirikan markas besar Delegasi Eksternal Fretilin di Maputo, Mozambik.

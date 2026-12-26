@@ -2,7 +2,7 @@
 title: Kekristenan di Mesir
 category: Kekristenan menurut negara
 summary: Kekristenan di Mesir sudah ada tidak lama setelah Kekristenan muncul pertama kalinya. Saat ini Kekristenan adalah agama minoritas di Mesir.
-tags: kekristenan menurut negara, mesir, kekristenan
+tags: mesir, kekristenan
 ---
 
 Kekristenan di Mesir sudah ada tidak lama setelah Kekristenan muncul pertama kalinya. Saat ini Kekristenan adalah agama minoritas di Mesir. Orang Kristen Mesir, hampir semua adalah golongan Koptik (penganut Gereja Ortodoks Koptik atau gereja-gereja Koptik lainnya), berjumlah antara 5% dan 20% dari keseluruhan penduduk. Meskipun orang Kristen hanya sebagian kecil dari penduduk Mesir, orang Kristen Mesir merupakan komunitas Kristen terbesar dalam hal jumlahnya di wilayah Timur Tengah dan Afrika Utara. Sejarah kekristenan di Mesir dimulai pada era Romawi. Alexandria merupakan pusat awal Kekristenan sejak saat itu pula.

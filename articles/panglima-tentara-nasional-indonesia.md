@@ -2,7 +2,7 @@
 title: Panglima Tentara Nasional Indonesia
 category: Panglima Tentara Nasional Indonesia
 summary: Panglima Tentara Nasional Indonesia atau biasa disebut Panglima TNI adalah jabatan tinggi dalam Tentara Nasional Indonesia.
-tags: panglima tentara nasional indonesia, tentara nasional indonesia, daftar tokoh militer indonesia, panglima, tentara
+tags: tentara nasional indonesia, daftar tokoh militer indonesia, panglima, tentara
 ---
 
 Panglima Tentara Nasional Indonesia atau biasa disebut Panglima TNI adalah jabatan tinggi dalam Tentara Nasional Indonesia. Jabatan tersebut diemban oleh perwira tinggi bintang empat dengan pangkat Jenderal/Laksamana/Marsekal yang diangkat dan bertanggung jawab langsung kepada Presiden Republik Indonesia. Panglima TNI ialah pejabat yang menjadi pucuk pimpinan dari Tentara Nasional Indonesia yang terdiri atas TNI Angkatan Darat, TNI Angkatan Laut, dan TNI Angkatan Udara.
@@ -27,7 +27,7 @@ Soedirman wafat pada 29 Januari 1950. T.B. Simatupang telah menjalankan tugas se
 Pada 2 November 1953, pemerintah menetapkan Peraturan Pemerintah Nomor 35 Tahun 1953 tentang susunan dan pimpinan Kementerian Pertahanan. Peraturan yang mulai berlaku pada 3 November 1953 itu menetapkan susunan kementerian yang tidak lagi mencantumkan jabatan KSAP sebagaimana susunan 1948. Dalam penjelasannya dinyatakan bahwa Gabungan Kepala-Kepala Staf tetap ada dan akan diatur dalam peraturan pertahanan.
 ## Gabungan Kepala-Kepala Staf (1953–1959)
 Peraturan Pemerintah Nomor 35 Tahun 1953 menetapkan susunan baru Kementerian Pertahanan. Dalam penjelasannya, Gabungan Kepala-Kepala Staf (GKS) disebut sebagai badan yang tetap ada dan pengaturannya akan dimuat dalam undang-undang pertahanan.
-Peraturan Pemerintah Nomor 7 Tahun 1957 mengatur susunan GKS dan pergiliran ketuanya. Abdul Haris Nasution menjabat ketua GKS di samping kedudukannya sebagai Kepala Staf Angkatan Darat. . Soerjadi Soerjadarma menjabat Ketua Gabungan Kepala-Kepala Staf ketika memimpin Angkatan Udara. Keputusan Presiden Nomor 245 Tahun 1960 mengangkatnya sebagai ketua, terhitung sejak 17 Juli 1960, sesudah masa giliran yang ditetapkan melalui Keputusan Presiden Nomor 156 Tahun 1959.
+Peraturan Pemerintah Nomor 7 Tahun 1957 mengatur susunan GKS dan pergiliran ketuanya. Abdul Haris Nasution menjabat ketua GKS di samping kedudukannya sebagai Kepala Staf Angkatan Darat.. Soerjadi Soerjadarma menjabat Ketua Gabungan Kepala-Kepala Staf ketika memimpin Angkatan Udara. Keputusan Presiden Nomor 245 Tahun 1960 mengangkatnya sebagai ketua, terhitung sejak 17 Juli 1960, sesudah masa giliran yang ditetapkan melalui Keputusan Presiden Nomor 156 Tahun 1959.
 UU Pertahanan Tahun 1954 juga mengatur kedudukan Panglima Besar pada masa perang. Pasal 21 dan 22 menetapkan pengangkatan Panglima Besar oleh pemerintah serta pengalihan kewenangan penggunaan kesatuan tempur tertentu kepadanya.
 ## Era Demokrasi Terpimpin (1959–1966)
 ## Menjadi Angkatan Bersenjata Republik Indonesia
@@ -70,7 +70,7 @@ Konferensi TKR pada 12 November 1945 memilih Soedirman sebagai Panglima Besar. I
 ## Kepala Staf Angkatan Perang
 Dalam susunan organisasi setelah masa revolusi, terdapat jabatan Kepala Staf Angkatan Perang, Ketua Gabungan Kepala-Kepala Staf, dan Kepala Staf Angkatan Bersenjata.
 Jabatan kepala staf angkatan perang pertama diadakan pada tahun 1948 dengan Komodor Udara Soerjadi Soerjadarma sebagai Kepala Staf Angkatan Perang yang pertama. Jabatan ini awalnya adalah badan staf yang membantu Panglima Besar, menggantikan peran staf MBT (Markas Besar TNI) yang dipimpin oleh Letnan Jenderal Oerip Soemohardjo.
-Setelah Panglima Besar Letnan Jenderal Soedirman wafat, tidak dipilih panglima baru. Sebagai gantinya ditunjuk Kolonel T.B. Simatupang sebagai Kepala Staf Angkatan Perang (KASAP), yang sejak bulan Januari 1950 sudah menjadi Pejabat Pelaksana ( ) Kepala Staf Angkatan Perang. Pada awal tahun 1952 pangkatnya dinaikan satu tingkat menjadi Djenderal Major.
+Setelah Panglima Besar Letnan Jenderal Soedirman wafat, tidak dipilih panglima baru. Sebagai gantinya ditunjuk Kolonel T.B. Simatupang sebagai Kepala Staf Angkatan Perang (KASAP), yang sejak bulan Januari 1950 sudah menjadi Pejabat Pelaksana Kepala Staf Angkatan Perang. Pada awal tahun 1952 pangkatnya dinaikan satu tingkat menjadi Djenderal Major.
 ## Gabungan Kepala-Kepala Staf
 Pada tahun 1955 jabatan KASAP dihapus dan diganti dengan gabungan kepala-kepala staf yang ketuanya dijabat secara bergiliran dari setiap angkatan. Gabungan Kepala-Kepala Staf merupakan badan penasihat dan perencana Menteri Pertahanan. Peraturan Pemerintah Nomor 11 Tahun 1955 tidak memberikan kekuasaan komando kepada badan tersebut.
 ## Kepala Staf Angkatan Bersenjata
@@ -79,7 +79,7 @@ Pada tahun 1962 jabatan ketua gabungan kepala-kepala staf dihapus dan diganti ja
 Sejak reorganisasi pertahanan dan keamanan pada 1967, susunan organisasi ABRI mengenal jabatan Menteri Pertahanan dan Keamanan/Panglima Angkatan Bersenjata (Menhankam/Pangab).
 ## Panglima TNI
 Setelah pemisahan Kepolisian Negara dari ABRI, jabatan pimpinan TNI menggunakan nomenklatur Panglima TNI.
-Catatan :
+Catatan:
 - Pangkat yang tercantum adalah pangkat tertinggi saat sedang menjabat.
 - Panglima TNI bertanggung jawab langsung kepada Presiden Indonesia.
 ## Keterangan

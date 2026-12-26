@@ -1,11 +1,11 @@
 ---
 title: Sutoyo Siswomiharjo
 category: Pahlawan nasional Indonesia
-summary: Sutoyo Siswomiharjo ( ) adalah Pahlawan Revolusi Indonesia yang merupakan salah satu dari enam jenderal angkatan darat yang diculik dan kemudian dibunuh selama upaya kudeta oleh Gerakan 30 September.
-tags: pahlawan nasional indonesia, tokoh yang dibunuh di indonesia, tokoh tni, sutoyo, siswomiharjo
+summary: Sutoyo Siswomiharjo adalah Pahlawan Revolusi Indonesia yang merupakan salah satu dari enam jenderal angkatan darat yang diculik dan kemudian dibunuh selama upaya kudeta oleh Gerakan 30 September.
+tags: tokoh yang dibunuh di indonesia, tokoh tni, sutoyo, siswomiharjo
 ---
 
-Sutoyo Siswomiharjo ( ) adalah Pahlawan Revolusi Indonesia yang merupakan salah satu dari enam jenderal angkatan darat yang diculik dan kemudian dibunuh selama upaya kudeta oleh Gerakan 30 September.
+Sutoyo Siswomiharjo adalah Pahlawan Revolusi Indonesia yang merupakan salah satu dari enam jenderal angkatan darat yang diculik dan kemudian dibunuh selama upaya kudeta oleh Gerakan 30 September.
 ## Kehidupan awal
 Sutoyo lahir di Karanganyar, Kebumen, Jawa Tengah. Ia menyelesaikan sekolahnya sebelum invasi Jepang pada tahun 1942, dan selama masa pendudukan Jepang, ia belajar administrasi pemerintahan di Jakarta. Ia kemudian bekerja sebagai pegawai negeri di Purworejo, tetapi mengundurkan diri pada tahun 1944.
 ## Karier militer

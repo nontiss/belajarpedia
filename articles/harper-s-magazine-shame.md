@@ -28,7 +28,7 @@ Jimmie loitered.
 "Where I used to work b'fore, there was some reason in 'em. I never heard tell of no picnics right on top of your mother bein'away on a visit an' your father comin' home soon to his lunch. It's all foolishness."
 Little Jimmie leaned his head flat against the wall and beganto weep. She stared at him scornfully. "Cryin', eh? Cryin'? What are you cryin' fer?"
 "N-n-nothin'," sobbed Jimmie.
-There was a silence, save for Jimmie's convulsive breathing. At length the cook said: "Stop that blubberin', now. Stop it! This kitchen ain't no place fer it. Stop it! . . . Very well! If you don't stop, I won't give you nothin' to go to the picnic with -- there!"
+There was a silence, save for Jimmie's convulsive breathing. At length the cook said: "Stop that blubberin', now. Stop it! This kitchen ain't no place fer it. Stop it!... Very well! If you don't stop, I won't give you nothin' to go to the picnic with -- there!"
 For the moment he could not end his tears. "You never said,"he sputtered -- "you never said you'd give me anything."
 "An' why would I?" she cried, angrily. "Why would I -- with youin here a-cryin' an' a-blubberin' an' a-bleatin' round? Enough to drive a woman crazy! I don't see how you could expect me to! The idea!"
 Suddenly Jimmie announced: "I've stopped cryin'. I ain't goin' to cry no more 'tall."

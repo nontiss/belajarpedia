@@ -1,11 +1,11 @@
 ---
 title: Abertillery
 category: Abertillery
-summary: Abertillery ( ; ) is a town and community in Blaenau Gwent County Borough, Wales. It is located in the Ebbw Fach valley, and the historic county of Monmouthshire.
-tags: abertillery, towns in blaenau gwent
+summary: Abertillery is a town and community in Blaenau Gwent County Borough, Wales. It is located in the Ebbw Fach valley, and the historic county of Monmouthshire.
+tags: towns in blaenau gwent
 ---
 
-Abertillery ( ; ) is a town and community in Blaenau Gwent County Borough, Wales. It is located in the Ebbw Fach valley, and the historic county of Monmouthshire.
+Abertillery is a town and community in Blaenau Gwent County Borough, Wales. It is located in the Ebbw Fach valley, and the historic county of Monmouthshire.
 The surrounding landscape borders the Brecon Beacons National Park and the Blaenavon World heritage Site. Formerly a major coal mining centre the Abertillery area was transformed in the 1990s using EU and other funding to return to a greener environment.
 Situated on the A467 the town is north of the M4 and south of the A465 "Heads of the Valleys" trunk road. It is about by road from Cardiff and from Bristol.
 According to the 2011 Census, 4.8% of the ward's 4,416 (212 residents) resident-population can speak, read, and write Welsh. This is below the county's figure of 5.5% of 67,348 (3,705 residents) who can speak, read, and write Welsh.
@@ -29,7 +29,7 @@ There are very few written historical records relating to the area before the to
 - The ruins of two more recent, probably 14th century, castles lie on private land to the northeast of St Illtyd's Church.
 - There are several ruined mediaeval farmhouses in the Abertillery area.
 - The Local Blaenau Gwent Baptist church can trace its roots back to Tŷ Nest Llewellyn, a ruined 17th-century dwelling place often used by non-conformists to escape from the religious persecution of the times.
-Before the coming of major industry, Abertillery was little more than an area of scattered farms in the ancient parish of Aberystruth. In 1779 the parish minister Edmund Jones described the area thus: "The valley of Tyleri ... is the most delightful. The trees ... especially the beech trees, abounding about rivers great and small, the hedges and lanes make these places exceeding pleasant and the passing by them delightful and affecting ... in these warm valleys, with the prospect of the grand high mountains about them would make very delightful habitations." In 1799 clergyman and historian Archdeacon William Coxe toured the area and in writing a diary of his travels described it as "... richly wooded, and highly cultivated...we looked down with delight upon numerous valleys ... with romantic scenery". The entire population of Aberystruth parish at the turn of the 19th century was just a little over 800. It is not known what the population of Abertillery was at the time but it was probably in the very low hundreds, all of whom would have spoken Welsh only.
+Before the coming of major industry, Abertillery was little more than an area of scattered farms in the ancient parish of Aberystruth. In 1779 the parish minister Edmund Jones described the area thus: "The valley of Tyleri... is the most delightful. The trees... especially the beech trees, abounding about rivers great and small, the hedges and lanes make these places exceeding pleasant and the passing by them delightful and affecting... in these warm valleys, with the prospect of the grand high mountains about them would make very delightful habitations." In 1799 clergyman and historian Archdeacon William Coxe toured the area and in writing a diary of his travels described it as "... richly wooded, and highly cultivated...we looked down with delight upon numerous valleys... with romantic scenery". The entire population of Aberystruth parish at the turn of the 19th century was just a little over 800. It is not known what the population of Abertillery was at the time but it was probably in the very low hundreds, all of whom would have spoken Welsh only.
 ## From the mid-nineteenth century
 ## Industrialisation
 The area's first deep coal mine was sunk in 1843.
@@ -49,7 +49,7 @@ The local museum has displays showing what life was like in the area in its heyd
 The Metropole theatre holds musical and drama events – from Blues to amateur dramatics and dance.
 The Guardian memorial is a destination for visitors to South Wales and amateur photographers. The visitor centre Tŷ Ebbw Fach stands nearby and provides cafe and visitor "mining valley" experience facilities.
 ## Notable people
-- See also :Category:People from Abertillery .
+- See also:Category:People from Abertillery.
 Local people of note in the fields of civil engineering, sport, science, medicine, religion and art:
 - Beatrice Green, labour activist and orator
 - Chris Hill, professional tennis player

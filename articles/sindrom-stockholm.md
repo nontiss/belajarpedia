@@ -2,7 +2,7 @@
 title: Sindrom Stockholm
 category: Sindrom
 summary: Sindrom Stockholm adalah kondisi ketika terbentuk ikatan psikologis dalam diri para sandera kepada para penyanderanya.
-tags: sindrom, psikologi, stockholm
+tags: psikologi, stockholm
 ---
 
 Sindrom Stockholm adalah kondisi ketika terbentuk ikatan psikologis dalam diri para sandera kepada para penyanderanya. Sindrom ini dihasilkan dari serangkaian keadaan yang cukup spesifik, yakni ketimpangan relasi kuasa selama masa penyanderaan, penculikan, atau hubungan yang kasar. Nama sindrom ini diambil dari kejadian perampokan Sveriges Kreditbank di Stockholm pada tahun 1973. Perampok bank tersebut, Jan-Erik Olsson dan Clark Olofsson, memiliki senjata dan menyandera karyawan bank dari 23 Agustus sampai 28 Agustus 1973. Ketika akhirnya korban dapat dibebaskan, reaksi mereka malah memeluk dan mencium para perampok yang telah menyandera mereka.
@@ -16,6 +16,6 @@ Patty Hearst, cucu dari penerbit William Randolph Hearst, ditawan dan disandera 
 ## Robbins dan Anthony (1982)
 Robbins dan Anthony pernah mempelajari kondisi yang secara historis mirip dengan sindrom Stockholm. Kondisi yang dipelajari oleh Robbins dan Anthony dikenal sebagai gangguan kultus destruktif. Mereka mengamati dalam penelitian mereka tahun 1982 bahwa pada tahun 1970-an, banyak orang memiliki kekhawatiran seputar potensi risiko cuci otak. Mereka menegaskan bahwa perhatian media terhadap cuci otak selama ini mengakibatkan penerimaan anggapan bahwa sindrom Stockholm adalah bagian dari kondisi psikologis.
 ## Jess Hill (2019)
-Dalam karyanya pada tahun 2019 tentang kekerasan dalam rumah tangga yang berjudul See What You Made Me Do , jurnalis Australia Jess Hill menggambarkan sindrom tersebut sebagai "patologi yang meragukan tanpa kriteria diagnostik". Dia juga mencatat bahwa tinjauan literatur tahun 2008 mengungkapkan bahwa "sebagian besar diagnosis (sindrom Stockholm) dibuat oleh media, bukan oleh psikolog atau psikiater." Secara khusus, analisis Hill mengungkapkan bahwa pihak berwenang Stockholm yang berada di bawah bimbingan langsung dari Bejerot membuat polisi memiliki risiko besar untuk melukai para sandera daripada penculik mereka. Dia juga mengamati bahwa diagnosis Bejerot terhadap Enmark tidak hanya dibuat tanpa pernah berbicara dengannya, tetapi juga sebagai tanggapan langsung terhadap kritik publiknya atas tindakan Enmark selama pengepungan.
+Dalam karyanya pada tahun 2019 tentang kekerasan dalam rumah tangga yang berjudul See What You Made Me Do, jurnalis Australia Jess Hill menggambarkan sindrom tersebut sebagai "patologi yang meragukan tanpa kriteria diagnostik". Dia juga mencatat bahwa tinjauan literatur tahun 2008 mengungkapkan bahwa "sebagian besar diagnosis (sindrom Stockholm) dibuat oleh media, bukan oleh psikolog atau psikiater." Secara khusus, analisis Hill mengungkapkan bahwa pihak berwenang Stockholm yang berada di bawah bimbingan langsung dari Bejerot membuat polisi memiliki risiko besar untuk melukai para sandera daripada penculik mereka. Dia juga mengamati bahwa diagnosis Bejerot terhadap Enmark tidak hanya dibuat tanpa pernah berbicara dengannya, tetapi juga sebagai tanggapan langsung terhadap kritik publiknya atas tindakan Enmark selama pengepungan.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sindrom_Stockholm

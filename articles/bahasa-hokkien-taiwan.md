@@ -2,7 +2,7 @@
 title: Bahasa Hokkien Taiwan
 category: Bahasa Hokkien
 summary: Bahasa Hokkien Taiwan merupakan dialek bahasa Min Selatan yang dituturkan di Taiwan. Walaupun bahasa ini merupakan cabang dari bahasa Min selatan, bahasa Hokkien Taiwan bukanlah bahasa yang berdiri sendiri.
-tags: bahasa hokkien, bahasa di taiwan, bahasa, hokkien, taiwan
+tags: bahasa di taiwan, bahasa, hokkien, taiwan
 ---
 
 Bahasa Hokkien Taiwan merupakan dialek bahasa Min Selatan yang dituturkan di Taiwan. Walaupun bahasa ini merupakan cabang dari bahasa Min selatan, bahasa Hokkien Taiwan bukanlah bahasa yang berdiri sendiri.

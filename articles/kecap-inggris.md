@@ -1,11 +1,11 @@
 ---
 title: Kecap inggris
 category: Peningkat rasa gurih
-summary: Kecap inggris ( atau ) adalah bahan penyedap berbentuk cairan encer berwarna gelap dengan rasa sedikit asin dan aroma yang harum.
-tags: peningkat rasa gurih, kecap, inggris
+summary: Kecap inggris (atau) adalah bahan penyedap berbentuk cairan encer berwarna gelap dengan rasa sedikit asin dan aroma yang harum.
+tags: kecap, inggris
 ---
 
-Kecap inggris ( atau ) adalah bahan penyedap berbentuk cairan encer berwarna gelap dengan rasa sedikit asin dan aroma yang harum. Kecap inggris dibuat dari cuka, molase, gula jagung, air, cabai, kecap asin, lada hitam, asam jawa, teri, bawang bombay, bawang merah, cengkih dan bawang putih.
+Kecap inggris (atau) adalah bahan penyedap berbentuk cairan encer berwarna gelap dengan rasa sedikit asin dan aroma yang harum. Kecap inggris dibuat dari cuka, molase, gula jagung, air, cabai, kecap asin, lada hitam, asam jawa, teri, bawang bombay, bawang merah, cengkih dan bawang putih.
 Kecap inggris merupakan penyedap utama untuk masakan daging sapi dan berbagai macam makanan yang dimasak maupun tidak dimasak. Kecap inggris merupakan penyedap untuk selada caesar, welsh rarebit (roti panggang dengan keju) dan minuman koktail bernama Bloody Mary. Perusahaan Lea & Perrins merupakan produsen kecap inggris terbesar di dunia yang mengekspor kecap inggris dalam bentuk konsentrat untuk dibotolkan di negara tujuan.
 Kecap inggris merupakan peninggalan hubungan Inggris dengan India pada zaman kolonial yang menjadi populer sekitar tahun 1830-an, walaupun saus hasil fermentasi ikan teri sudah populer di Eropa sejak abad ke-17. Kecap inggris berbeda dengan hasil fermentasi ikan teri yang disebut saus garum yang merupakan penyedap masakan Romawi-Yunani dan komoditas penting Kekaisaran Romawi di kawasan Mediterania.
 ## Sejarah
@@ -15,10 +15,10 @@ Versi yang lebih akurat tentang penciptaan kecap inggris ditulis Thomas Smith da
 Setelah saus racikan dari bubuk kari selesai, saus yang dihasilkan ternyata beraroma terlalu tajam untuk dikonsumsi. Satu barel saus disimpan begitu saja di lantai bawah tanah gudang miliki Lea dan Perrins. Beberapa tahun kemudian sewaktu berbenah untuk mencari ruang kosong di gudang, Lea dan Perrins mencicipi lagi saus yang disimpannya (mungkin sekadar memastikan rasanya yang pasti sudah tidak enak). Saus yang disimpan ternyata sudah mengalami fermentasi sehingga tidak lagi berbau tajam dan bisa dikonsumsi. Botol saus pertama yang diberi merek "Lea & Perrins Worcestershire Sauce" diluncurkan tahun 1838 dan mendapat sambutan hangat dari masyarakat Inggris. Kecap inggris Lea & Perrins diproduksi dan dibotolkan di Worcester sejak 16 Oktober 1897.
 ## Makanan dengan kecap inggris
 Masakan Indonesia yang menggunakan kecap inggris antara lain ayam goreng mentega, burung dara saus mentega, udang goreng mentega, bistik, dan sapi lada hitam. Perpaduan antara kecap manis, kecap inggris dan jeruk lemon (limau) menghasilkan aroma yang harum. Di Filipina, kecap inggris juga dipakai untuk merendam daging, terutama daging babi.
-Di restoran dim sum di Hong Kong, kecap inggris yang disebut gip jup dalam bahasa Kanton merupakan penyedap untuk makan bola daging yang dikukus dan bistik daging. Di Shanghai juga dikenal saus mirip kecap inggris yang disebut lajiangyou .
-Di negara asalnya di Inggris, promosi yang dilakukan perusahaan Lea & Perrins mendorong kepopuleran kecap inggris sebagai penyedap untuk makan spaghetti bolognese , kentang goreng, sosis, dan ditambahkan pada saus gravy atau roti panggang keju.
+Di restoran dim sum di Hong Kong, kecap inggris yang disebut gip jup dalam bahasa Kanton merupakan penyedap untuk makan bola daging yang dikukus dan bistik daging. Di Shanghai juga dikenal saus mirip kecap inggris yang disebut lajiangyou.
+Di negara asalnya di Inggris, promosi yang dilakukan perusahaan Lea & Perrins mendorong kepopuleran kecap inggris sebagai penyedap untuk makan spaghetti bolognese, kentang goreng, sosis, dan ditambahkan pada saus gravy atau roti panggang keju.
 ## Saus uster
-adalah sebutan untuk kecap inggris di Jepang tetapi dengan rasa yang sudah disesuaikan dengan selera lokal. Saus uster dibuat dari sari sayur-sayuran dan sari buah-buahan, garam, gula, cuka dan rempah-rempah yang difermentasi. Uster ( ustā ) merupakan lafal bahasa Jepang untuk .
+adalah sebutan untuk kecap inggris di Jepang tetapi dengan rasa yang sudah disesuaikan dengan selera lokal. Saus uster dibuat dari sari sayur-sayuran dan sari buah-buahan, garam, gula, cuka dan rempah-rempah yang difermentasi. Uster (ustā) merupakan lafal bahasa Jepang untuk.
 Saus tonkatsu, saus okonomiyaki, saus yakisoba, dan saus takoyaki semuanya merupakan variasi dari saus uster dengan kekentalan dan rasa yang berbeda-beda. Saus uster diciptakan di Jepang pada era Meiji dan berkembang menjadi saus tonkatsu di akhir Perang Dunia II. Saus uster dipakai sebagai penyedap sewaktu menikmati makanan seperti tonkatsu, kushikatsu, yakisoba, sobameshi, kroket, kari, sara udon, tempura dan katsudon.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kecap_inggris

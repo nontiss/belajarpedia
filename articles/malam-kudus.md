@@ -2,7 +2,7 @@
 title: Malam Kudus
 category: Lagu Natal
 summary: " Malam Kudus " adalah sebuah Kidung Natal Katolik tradisional yang populer. Kata-kata lagu ini aslinya yang berjudul Stille Nacht ditulis dalam bahasa Jerman oleh seorang pastor Austria Fr.
-tags: lagu natal, kidung natal, hari raya dan festival kristiani, malam, kudus
+tags: kidung natal, hari raya dan festival kristiani, malam, kudus
 ---
 
 " Malam Kudus " adalah sebuah Kidung Natal Katolik tradisional yang populer. Kata-kata lagu ini aslinya yang berjudul Stille Nacht ditulis dalam bahasa Jerman oleh seorang pastor Austria Fr. Josef Mohr sementara lagunya disusun oleh pemimpin paduan suara Austria Franz X. Gruber. Versi melodinya yang biasanya dinyanyikan sekarang agak berbeda sedikit (khususnya dalam bagian akhirnya) dari lagu aslinya karangan Gruber.

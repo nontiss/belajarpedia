@@ -2,14 +2,14 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Senyuman Pertama Bukan Pandangan Pertama
 category: Buku pelajaran
 summary: Neza berdiri tengah-tengah kerumunan orang. Semua orang tampak ribut. Terlihat di depan Neza berdiri seorang lelaki yang sudah tak asing lagi. Lelaki itu bernama Akbar. Dengan mata penuh makna Akbar memandang mata Neza.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Neza berdiri tengah-tengah kerumunan orang. Semua orang tampak ribut. Terlihat di depan Neza berdiri seorang lelaki yang sudah tak asing lagi. Lelaki itu bernama Akbar. Dengan mata penuh makna Akbar memandang mata Neza. Neza pun tak kalah tajamnya menatap mata Akbar.
 “Neza...” Akbar memanggil Neza. Semua orang pun terdiam, sejenak suasana tampak hening. Dari balik kerumunan orang terdengar musik klasik yang mengalun lembut. Suasana mendadak romantis.
 Neza mendadak bingung apa yang sedang terjadi. Kenapa Akbar memanggil namanya. Dan sekarang Akbar mau memegang tangan Neza.
 “Oh my God... dia mau ngapain??? Jangan-jangan mau nembak gue... duh, tuh tangannya nyentuh tangan gue...” neza berkata dalam hati. Keringat dingin pun keluar dari tubuh Neza.
-Neza tampak seperti orang kebingungan. Melihat tingkah Akbar yang menurutnya aneh itu. Akbar pun menggenggam kedua tangan Neza . suasana pun semakin romantis.
+Neza tampak seperti orang kebingungan. Melihat tingkah Akbar yang menurutnya aneh itu. Akbar pun menggenggam kedua tangan Neza. suasana pun semakin romantis.
 “NEZAAAAA, woi bangun...!!!! Udah jam 6, kamu mau sekolah jam berapa? Jam segini belum bangun.” Omel Gina, kakak Neza dari balik pintu.
 Neza gadis berkulit kuning langsat ini segera bangun karena mendengar suara kakaknya yang sangat nyaring itu.
 “Iya kak,..” Neza yang terbangun menjawab sekenanya.

@@ -1,11 +1,11 @@
 ---
 title: Departemen Penerangan Republik Indonesia
 category: Bekas kementerian Indonesia
-summary: Departemen Penerangan (disingkat Deppen ) adalah sebuah departemen, dan kemudian kementerian, pemerintah Indonesia yang bertugas mengatur dan mengembangkan pers, media massa seperti televisi, film, radio, surat kabar, grafis, percetakan, da
-tags: bekas kementerian indonesia, departemen, penerangan, republik
+summary: Departemen Penerangan (disingkat Deppen) adalah sebuah departemen, dan kemudian kementerian, pemerintah Indonesia yang bertugas mengatur dan mengembangkan pers, media massa seperti televisi, film, radio, surat kabar, grafis, percetakan, da
+tags: departemen, penerangan, republik
 ---
 
-Departemen Penerangan (disingkat Deppen ) adalah sebuah departemen, dan kemudian kementerian, pemerintah Indonesia yang bertugas mengatur dan mengembangkan pers, media massa seperti televisi, film, radio, surat kabar, grafis, percetakan, dan informasi publik. Departemen ini didirikan pada tahun 1945 oleh Presiden Soekarno. Kemudian berkembang menjadi sayap propaganda pemerintah Orde Baru.
+Departemen Penerangan (disingkat Deppen) adalah sebuah departemen, dan kemudian kementerian, pemerintah Indonesia yang bertugas mengatur dan mengembangkan pers, media massa seperti televisi, film, radio, surat kabar, grafis, percetakan, dan informasi publik. Departemen ini didirikan pada tahun 1945 oleh Presiden Soekarno. Kemudian berkembang menjadi sayap propaganda pemerintah Orde Baru.
 ## Sejarah
 1945–1956
 Setelah proklamasi kemerdekaan dibentuk Departemen Penerangan bersamaan dengan dilantiknya Menteri Penerangan pertama yang secara fungsional menjalankan kebijakan, pola dan pedoman penerangan.

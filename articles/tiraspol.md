@@ -1,14 +1,14 @@
 ---
 title: Tiraspol
 category: Kota di Moldova
-summary: Tiraspol ( , , juga Tirișpolea , Тиришполя; ; ) adalah ibu kota dan kota terbesar di Transnistria, wilayah yang memisahkan diri dari Moldova, di mana kota ini merupakan kota terbesar ketiga. Kota ini terletak di tepi timur Sungai Dniester.
-tags: kota di moldova, tiraspol
+summary: Tiraspol (juga Tirișpolea, Тиришполя) adalah ibu kota dan kota terbesar di Transnistria, wilayah yang memisahkan diri dari Moldova, di mana kota ini merupakan kota terbesar ketiga. Kota ini terletak di tepi timur Sungai Dniester.
+tags: tiraspol
 ---
 
-Tiraspol ( , , juga Tirișpolea , Тиришполя; ; ) adalah ibu kota dan kota terbesar di Transnistria, wilayah yang memisahkan diri dari Moldova, di mana kota ini merupakan kota terbesar ketiga. Kota ini terletak di tepi timur Sungai Dniester. Tiraspol adalah pusat regional budaya, ekonomi, pariwisata, dan industri ringan, seperti produksi furnitur dan barang-barang listrik.
+Tiraspol (juga Tirișpolea, Тиришполя) adalah ibu kota dan kota terbesar di Transnistria, wilayah yang memisahkan diri dari Moldova, di mana kota ini merupakan kota terbesar ketiga. Kota ini terletak di tepi timur Sungai Dniester. Tiraspol adalah pusat regional budaya, ekonomi, pariwisata, dan industri ringan, seperti produksi furnitur dan barang-barang listrik.
 Kota Tiraspol modern didirikan oleh generalissimo Rusia Aleksandr Suvorov pada tahun 1792, meskipun daerah tersebut telah dihuni selama ribuan tahun oleh berbagai kelompok etnis. Kota ini merayakan hari jadinya setiap tahun pada tanggal 14 Oktober.
 ## Etimologi
-Nama tempat ini terdiri dari dua kata bahasa Yunani kuno: Τύρας, Tyras , nama kuno untuk Sungai Dniester, dan polis , yaitu kota (negara).
+Nama tempat ini terdiri dari dua kata bahasa Yunani kuno: Τύρας, Tyras, nama kuno untuk Sungai Dniester, dan polis, yaitu kota (negara).
 ## Sejarah
 Pada Abad Pertengahan, Tiraspol merupakan zona penyangga bagi kaum Tartar dan etnik Moldova. Pada 1812, Kekaisaran Rusia menguasai Moldova Timur, termasuk Tiraspol, yang diberi nama Bessarabia. Pada 1847, penduduk etnik Yahudi di Tiraspol mencapai 1.406 jiwa. Angka tersebut meningkat menjadi 8.668 jiwa 50 tahun kemudian.
 Setelah berakhirnya Perang Dunia I, Bessarabia berada dalam kekuasaan Romania. Pada 1924, Stalin, pemimpin Uni Soviet, membentuk ASSR Moldavia. Tiraspol menjadi ibu kota republik otonomi Soviet tersebut tahun 1929 – 1940.

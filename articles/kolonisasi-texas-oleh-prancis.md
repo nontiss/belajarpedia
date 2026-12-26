@@ -2,7 +2,7 @@
 title: Kolonisasi Texas oleh Prancis
 category: Bekas koloni Prancis
 summary: Fort Saint Louis adalah koloni Prancis yang didirikan pada tahun 1685 di dekat Arenosa Creek dan Teluk Matagorda di wilayah yang kini disebut Texas. Koloni ini didirikan oleh penjelajah Prancis Robert Cavelier de La Salle.
-tags: bekas koloni prancis, sejarah texas, sejarah prancis, kolonisasi, texas
+tags: sejarah texas, sejarah prancis, kolonisasi, texas
 ---
 
 Fort Saint Louis adalah koloni Prancis yang didirikan pada tahun 1685 di dekat Arenosa Creek dan Teluk Matagorda di wilayah yang kini disebut Texas. Koloni ini didirikan oleh penjelajah Prancis Robert Cavelier de La Salle. Ia awalnya bermaksud mendirikan koloni di mulut Sungai Mississippi, tetapi peta yang tidak akurat dan kesalahan navigasi membuat kapalnya mendarat 400 mil (650 km) di sebelah barat. Koloni ini bertahan hingga tahun 1688. Kota Inez nantinya berkembang di wilayah tersebut.

@@ -1,11 +1,11 @@
 ---
 title: Alfonsus Maria de Liguori
 category: Orang kudus
-summary: Santo Alfonsus Liguori (dikenal sebagai Alphonsus Maria de' Liguori, C.Ss.R. ; ), adalah seorang Uskup, Pujangga Gereja, dan pendiri Kongregasi Redemptorist.
-tags: orang kudus, pujangga gereja, orang kudus italia, alfonsus, maria
+summary: Santo Alfonsus Liguori (dikenal sebagai Alphonsus Maria de' Liguori, C.Ss.R.), adalah seorang Uskup, Pujangga Gereja, dan pendiri Kongregasi Redemptorist.
+tags: pujangga gereja, orang kudus italia, alfonsus, maria
 ---
 
-Santo Alfonsus Liguori (dikenal sebagai Alphonsus Maria de' Liguori, C.Ss.R. ; ), adalah seorang Uskup, Pujangga Gereja, dan pendiri Kongregasi Redemptorist. Santo Alfonsus lahir di sebuah kota dekat Napoli, Italia, pada tanggal 27 September 1696. Sewaktu kecil, ia dibaptis dengan nama Alfonsus Mary Antony John Francis Cosmas Damian Michael Caspar, tetapi ia lebih suka dipanggil Alfonsus Maria.
+Santo Alfonsus Liguori (dikenal sebagai Alphonsus Maria de' Liguori, C.Ss.R.), adalah seorang Uskup, Pujangga Gereja, dan pendiri Kongregasi Redemptorist. Santo Alfonsus lahir di sebuah kota dekat Napoli, Italia, pada tanggal 27 September 1696. Sewaktu kecil, ia dibaptis dengan nama Alfonsus Mary Antony John Francis Cosmas Damian Michael Caspar, tetapi ia lebih suka dipanggil Alfonsus Maria.
 ## Riwayat Hidup
 Keluarga Alfonsus adalah keluarga bangsawan katolik yang bijaksana, saleh dan terhormat. Ayahnya, Don Joseph de Ligouri, seorang laksamana militer kerajaan Napoli dan ibunya, Donna Anna Cavalieri, mendidik Alfonsus dengan disiplin yang tinggi terutama dalam hal iman dan cara hidup katolik. Orang tuanya juga mendidiknya ala militer. Alfonsus adalah anak sulung dari tujuh bersaudara.
 Dengan disiplin yang tinggi, seminggu sekali ia diwajibkan tidur di lantai tanpa alas. Hal ini membuatnya tidak manja dan terbiasa dengan pola hidup yang keras. Don Joseph menyekolahkan anaknya pada usia yang sangat dini dan muda. Dengan bakat dan kemampuan yang luar biasa, Alfonsus mulai belajar hukum pada usia tiga belas tahun dan pada usia enam belas tahun ia memperoleh gelar Doktor Hukum dengan predikat “Magna cum Laude”.

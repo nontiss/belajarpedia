@@ -2,7 +2,7 @@
 title: Ryan Lalisang
 category: Kelahiran 1980
 summary: Ryan Leonard Lalisang (lahir 21 Agustus 1980 di Balikpapan), adalah atlet boling putra Indonesia. Ryan adalah anak dari pasangan Robert J. Lalisang (ayah) dan Yvonne I. Kalesaran (ibu) dan anak ke-3 dari 3 bersaudara.
-tags: kelahiran 1980, atlet boling indonesia, lalisang
+tags: atlet boling indonesia, lalisang
 ---
 
 Ryan Leonard Lalisang (lahir 21 Agustus 1980 di Balikpapan), adalah atlet boling putra Indonesia. Ryan adalah anak dari pasangan Robert J. Lalisang (ayah) dan Yvonne I. Kalesaran (ibu) dan anak ke-3 dari 3 bersaudara. Pria yang berpostur 169 cm ini sempat kuliah di Fakultas Hukum Universitas Katolik Atmajaya sampai semester 4 tetapi putus di tengah jalan karena kesibukannya sebagai atlet boling, surat izin dari KONI Pusat tak bisa berlaku untuk kuliahnya. Pria yang hobinya games dan wisata ini adalah alumnus SMAN 3 Jakarta yang terletak di daerah Setiabudi, Jakarta. Ryan adalah peraih medali emas di Sea Games 2005 Manila, Filipina, Kejuaraan Boling Asia 2006 dan Asian Games 2006 Doha, Qatar.

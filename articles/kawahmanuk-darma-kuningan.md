@@ -5,7 +5,7 @@ summary: Kawahmanuk adalah desa di kecamatan Darma, Kuningan, Jawa Barat, Indone
 tags: kawahmanuk, darma, kuningan
 ---
 
-Kawahmanuk adalah desa di kecamatan Darma, Kuningan, Jawa Barat, Indonesia. Desa ini berjarak sekitar 15 Km berkendara dari ibu kota Kabupaten Kuningan ke arah barat. Desa Kawahmanuk terbagi menjadi 2 dusun, 4 RW, dan 12 RT. Jumlah penduduknya sekitar 1.612 jiwa (786 Laki-laki dan 849 Perempuan) pada tahun 2015. Desa Kawahmanuk berada di kaki Bukit Panenjoan dan di tepi Waduk Darma. asal-usul nama Desa Kawah Manuk karena desa kawah manuk di berada persis dibawah bukit panenjoan, dan terdapat bayak burung ( manuk ),.
+Kawahmanuk adalah desa di kecamatan Darma, Kuningan, Jawa Barat, Indonesia. Desa ini berjarak sekitar 15 Km berkendara dari ibu kota Kabupaten Kuningan ke arah barat. Desa Kawahmanuk terbagi menjadi 2 dusun, 4 RW, dan 12 RT. Jumlah penduduknya sekitar 1.612 jiwa (786 Laki-laki dan 849 Perempuan) pada tahun 2015. Desa Kawahmanuk berada di kaki Bukit Panenjoan dan di tepi Waduk Darma. asal-usul nama Desa Kawah Manuk karena desa kawah manuk di berada persis dibawah bukit panenjoan, dan terdapat bayak burung (manuk),.
 Desa Kawahmanuk merupakan Bagian dari Kecamatan Darma Kabupaten Kuningan dan merupakan Desa yang unik di kaki gunung Ciremai di lembah panenjoan. sekalipun ada pembagian wilayah untuk penataan dan pemetaan lokasi namun di Desa ini ada nama nama tempat begitu banyak bahkan di setiap jengkal lokasi dalam satu hamparan bisas jadi memakai nama yang berbeda
 adapun nama nama tempat itu jika di urut dari sebelah timur (perbatasan dengan desa cikupa) adalah sebagai berikut
 - cireungit
@@ -32,23 +32,23 @@ itulah nama nama sebagian lokasi yang penulis ingat bahkan mungkin masih banyak 
 walaupun nama Desa Ini adalah Kawahmanuk secara ilmiah tidak bisa di simpulkan sebagai kawah pada umumnya, mungkin saja ini merupakan siloka atau perumpamaan saja seperti dalam pewayangan ada kata kawah candra dimuka yang artinya tempat penggemblengan belajar ilmu ilmu dan lain lain/
 dan ada kemungkinan nama Kawahmanuk juga seperti itu dahulunya merupakan tempat penggemblenagan ilmu agama atau ilmu ilmu lainnya dansetelah mencapai kesempurnaan maka di sevbarlah muris murid yang telah mumpuni dengan keilmuan nya untuk pergi meninggalkan sarang nya seperti burung burung yang berterbangan. terlepas dari kebenaran nya mungkin itulah salah satu pendapat dari banyak caerita yang beredar di masyarakat.
 Lokasi & Asal-Usul Nama
-Desa Kawahmanuk terletak ~15 km ke arah barat dari ibu kota Kabupaten Kuningan, berada di kaki Bukit Panenjoan dan di tepi Waduk Darma . Desa ini terdiri dari 2 dusun (Kaliwon dan Wage), 4 RW, dan 12 RT, dengan populasi sekitar 1.612 jiwa pada tahun 2015 . Nama “Kawah Manuk” dulu diambil karena banyaknya burung (manuk) yang bermukim di lereng bukit — meskipun sekarang jumlahnya jauh berkurang karena alih fungsi lahan dan pembangunan .
+Desa Kawahmanuk terletak ~15 km ke arah barat dari ibu kota Kabupaten Kuningan, berada di kaki Bukit Panenjoan dan di tepi Waduk Darma. Desa ini terdiri dari 2 dusun (Kaliwon dan Wage), 4 RW, dan 12 RT, dengan populasi sekitar 1.612 jiwa pada tahun 2015. Nama “Kawah Manuk” dulu diambil karena banyaknya burung (manuk) yang bermukim di lereng bukit — meskipun sekarang jumlahnya jauh berkurang karena alih fungsi lahan dan pembangunan.
 🌄 Potensi Wisata Desa
 1. Taman Kukupu Panenjoan
-Spot wisata baru yang populer sejak akhir 2021. Spot ini merupakan taman bertema kupu-kupu (Kukupu Panenjoan) dengan patung dan instalasi Instagramable, gazebo, saung, dan pemandangan lembah sekitarnya. Suasananya sejuk dan cocok untuk foto keluarga maupun wisata alam ringan .
+Spot wisata baru yang populer sejak akhir 2021. Spot ini merupakan taman bertema kupu-kupu (Kukupu Panenjoan) dengan patung dan instalasi Instagramable, gazebo, saung, dan pemandangan lembah sekitarnya. Suasananya sejuk dan cocok untuk foto keluarga maupun wisata alam ringan.
 2. Bukit Panenjoan
-Bukit ini menjadi lokasi pendakian ringan (sekitar 60 menit). Dari puncaknya, pengunjung dapat menikmati panorama Waduk Darma, Kabupaten Majalengka, bahkan lampu kota di malam hari .
+Bukit ini menjadi lokasi pendakian ringan (sekitar 60 menit). Dari puncaknya, pengunjung dapat menikmati panorama Waduk Darma, Kabupaten Majalengka, bahkan lampu kota di malam hari.
 🌱 Pemberdayaan Masyarakat & UMKM
 Desa ini memiliki program aktif untuk ketahanan pangan dan ekonomi lokal:
-Saung Hidroponik: Inisiatif dari Pemdes dikembangkan oleh Kelompok Wanita Tani (KWT) Melati sebagai respons pandemi dan keterbatasan lahan pertanian, diapresiasi oleh Bupati Kuningan pada November 2023 .
+Saung Hidroponik: Inisiatif dari Pemdes dikembangkan oleh Kelompok Wanita Tani (KWT) Melati sebagai respons pandemi dan keterbatasan lahan pertanian, diapresiasi oleh Bupati Kuningan pada November 2023.
 UMKM Lokal:
 Keripik Becak (singkong) oleh Teh Yuni (produksi manual).
 Emak 5 Anak (bubur tradisional & minuman), kreatif dengan promosi via TikTok live.
-Kripik Tempe oleh Ibu Nova .
-Tim KKN dari Universitas Majalengka beberapa kali melakukan survei dan pendampingan, termasuk di Posyandu, pembinaan UMKM, serta gotong royong lingkungan dari RW ke RW setiap Jumat pagi (Jumat Bersih) .
+Kripik Tempe oleh Ibu Nova.
+Tim KKN dari Universitas Majalengka beberapa kali melakukan survei dan pendampingan, termasuk di Posyandu, pembinaan UMKM, serta gotong royong lingkungan dari RW ke RW setiap Jumat pagi (Jumat Bersih).
 ⚠️ Tantangan & Kondisi Lingkungan
 Longsor & Infrastruktur:
-Pada Oktober 2022, tembok penahan tebing di dua dusun mengalami kerusakan akibat hujan deras, tapi beruntung tidak ada korban jiwa dan segera ditangani BPBD dan masyarakat . Sebelumnya pada 2017 akses jalan utama sempat terganggu akibat longsor, tetapi telah diperbaiki sehingga kendaraan dari Majalengka ke Darma kembali lancar .
+Pada Oktober 2022, tembok penahan tebing di dua dusun mengalami kerusakan akibat hujan deras, tapi beruntung tidak ada korban jiwa dan segera ditangani BPBD dan masyarakat. Sebelumnya pada 2017 akses jalan utama sempat terganggu akibat longsor, tetapi telah diperbaiki sehingga kendaraan dari Majalengka ke Darma kembali lancar.
 📋 Ringkasan Singkat
 Aspek Detail
 Lokasi Kecamatan Darma, Kuningan, Jawa Barat (~15 km barat Kota Kuningan)

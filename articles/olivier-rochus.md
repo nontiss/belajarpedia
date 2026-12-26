@@ -1,11 +1,11 @@
 ---
 title: Olivier Rochus
 category: Petenis Belgia
-summary: Olivier Rochus ( ) adalah petenis profesional asal Belgia yang memulai kariernya pada tahun 1999. Sekarang, ia tinggal di Auvelais, Belgia.
-tags: petenis belgia, kelahiran 1981, peserta olimpiade asal belgia, olivier, rochus
+summary: Olivier Rochus adalah petenis profesional asal Belgia yang memulai kariernya pada tahun 1999. Sekarang, ia tinggal di Auvelais, Belgia.
+tags: kelahiran 1981, peserta olimpiade asal belgia, olivier, rochus
 ---
 
-Olivier Rochus ( ) adalah petenis profesional asal Belgia yang memulai kariernya pada tahun 1999. Sekarang, ia tinggal di Auvelais, Belgia. Dengan tinggi badannya yang mencapai , maka Olivier adalah petenis yang memiliki ukuran terkecil sepanjang sejarah ATP.
+Olivier Rochus adalah petenis profesional asal Belgia yang memulai kariernya pada tahun 1999. Sekarang, ia tinggal di Auvelais, Belgia. Dengan tinggi badannya yang mencapai, maka Olivier adalah petenis yang memiliki ukuran terkecil sepanjang sejarah ATP.
 ## Karier
 ## Junior
 Pada karier junior-nya, Olivier merupakan rekan satu tim ganda dari Roger Federer, yang sering menjadi petenis nomor satu dunia. Di kariernya tersebut, ia berhasil memenangkan 2 kejuaraan dengan kategori tunggal dan pada tahun 2004, memenangkan Prancis Terbuka dengan kategori ganda bersama dengan rekan senegaranya yaitu Xavier Malisse. Perlu diketahui bahwa Olivier merupakan adik dari Christophe Rochus, sesama pemain tenis asal Belgia.

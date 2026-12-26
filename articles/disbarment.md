@@ -1,21 +1,21 @@
 ---
 title: Disbarment
 category: Disbarred lawyers
-summary: Disbarment , also known as striking off , is the removal of a lawyer from a bar association or the practice of law, thus revoking their law license or admission to practice law.
-tags: disbarred lawyers, legal ethics, practice of law, disbarment
+summary: Disbarment, also known as striking off, is the removal of a lawyer from a bar association or the practice of law, thus revoking their law license or admission to practice law.
+tags: legal ethics, practice of law, disbarment
 ---
 
-Disbarment , also known as striking off , is the removal of a lawyer from a bar association or the practice of law, thus revoking their law license or admission to practice law. Disbarment is usually a punishment for unethical or criminal conduct but may also be imposed for incompetence or incapacity. Procedures vary depending on the law society; temporary disbarment may be called suspension.
+Disbarment, also known as striking off, is the removal of a lawyer from a bar association or the practice of law, thus revoking their law license or admission to practice law. Disbarment is usually a punishment for unethical or criminal conduct but may also be imposed for incompetence or incapacity. Procedures vary depending on the law society; temporary disbarment may be called suspension.
 ## Australia
 In Australia, states regulate the Legal Profession under state law despite many participating in a uniform scheme. Admission as a lawyer is the business of the admissions board and the Supreme Court. Disciplinary proceedings may be commenced by the Bar Association, the Law Society of which one is a member, or the board itself.
 ## Germany
 In Germany, a Berufsverbot is a ban on practicing a profession, which the government can issue to a lawyer for misconduct, Volksverhetzung or for serious mismanagement of personal finances.
-In April 1933, the Nazi government issued a Berufsverbot forbidding the practice of law by Jews, Communists, and other political opponents, except for those protected by the Frontkämpferprivileg .
+In April 1933, the Nazi government issued a Berufsverbot forbidding the practice of law by Jews, Communists, and other political opponents, except for those protected by the Frontkämpferprivileg.
 ## United Kingdom
 In the United Kingdom, the removal of the licence to practise of a barrister or Scottish advocate is called being "disbarred", whilst the removal of a solicitor from the rolls in England and Wales, Scotland, or Northern Ireland is called being "struck off".
 ## United States
 ## Overview
-Generally, disbarment is imposed as a sanction for conduct indicating that an attorney is not fit to practice law, willfully disregarding a client's interests, commingling funds, or engaging in fraud that impedes the administration of justice. In some states, any lawyer who is convicted of a felony is automatically suspended pending further disciplinary proceedings, or, in New York, automatically disbarred. Automatic disbarment, although opposed by the American Bar Association, has been described as a convicted felon's just deserts .
+Generally, disbarment is imposed as a sanction for conduct indicating that an attorney is not fit to practice law, willfully disregarding a client's interests, commingling funds, or engaging in fraud that impedes the administration of justice. In some states, any lawyer who is convicted of a felony is automatically suspended pending further disciplinary proceedings, or, in New York, automatically disbarred. Automatic disbarment, although opposed by the American Bar Association, has been described as a convicted felon's just deserts.
 In the United States legal system, disbarment is specific to regions; one can be disbarred from some courts while still being a member of the bar in another jurisdiction. However, under the American Bar Association's Model Rules of Professional Conduct, which have been adopted in most states, disbarment in one state or court is grounds for disbarment in a jurisdiction which has adopted the Model Rules.
 Disbarment is quite rare: in 2011, only 1,046 lawyers were disbarred. Instead, lawyers are usually sanctioned by their clients through civil malpractice proceedings, or via fine, censure, suspension, or other punishments from the disciplinary boards. To be disbarred is considered a great embarrassment and shame, even if one no longer wishes to continue a career in law.
 Because disbarment rules vary by area, different rules can apply depending on where a lawyer is disbarred. Notably, most US states have no procedure for permanently disbarring a person. Depending on the jurisdiction, a lawyer may reapply to the bar immediately, after five to seven years, or be banned for life.

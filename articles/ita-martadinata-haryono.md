@@ -1,11 +1,11 @@
 ---
 title: Ita Martadinata Haryono
 category: Aktivis perempuan Indonesia
-summary: Ita Martadinata Haryono alias Margaretha Martadinata Haryono ( ) adalah siswi kelas III SMA Paskalis yang kala itu berusia 17 tahun menjadi seorang aktivis HAM Indonesia yang tewas dibunuh secara misterius, tak lama sebelum ia berencana ber
-tags: aktivis perempuan indonesia, aktivis hak perempuan, aktivis ham, martadinata, haryono
+summary: Ita Martadinata Haryono alias Margaretha Martadinata Haryono adalah siswi kelas III SMA Paskalis yang kala itu berusia 17 tahun menjadi seorang aktivis HAM Indonesia yang tewas dibunuh secara misterius, tak lama sebelum ia berencana ber
+tags: aktivis hak perempuan, aktivis ham, martadinata, haryono
 ---
 
-Ita Martadinata Haryono alias Margaretha Martadinata Haryono ( ) adalah siswi kelas III SMA Paskalis yang kala itu berusia 17 tahun menjadi seorang aktivis HAM Indonesia yang tewas dibunuh secara misterius, tak lama sebelum ia berencana bersaksi di Sidang PBB, New York terkait pemerkosaan massal di Indonesia pada masa Reformasi. Ia ditemukan tewas di kamarnya di Sumur Batu, Jakarta Pusat.
+Ita Martadinata Haryono alias Margaretha Martadinata Haryono adalah siswi kelas III SMA Paskalis yang kala itu berusia 17 tahun menjadi seorang aktivis HAM Indonesia yang tewas dibunuh secara misterius, tak lama sebelum ia berencana bersaksi di Sidang PBB, New York terkait pemerkosaan massal di Indonesia pada masa Reformasi. Ia ditemukan tewas di kamarnya di Sumur Batu, Jakarta Pusat.
 ## Latar belakang
 Kerusuhan Mei 1998 adalah penjarahan dan pemerkosaan yang mengandung sentimen rasial dan secara khusus menarget etnis Tionghoa-Indonesia. Tim Gabungan Pencari Fakta mencatat ada 168 korban kekerasan seksual massal yang melapor sampai 3 Juli 1998 (152 dari Jakarta dan sekitarnya, 16 dari Solo, Medan, Palembang dan Surabaya). Ita Martadinata, seorang siswi kelas III SMA Paskalis yang kala itu berusia 17 tahun, adalah salah satu korban pemerkosaan. Akan tetapi, Ita adalah satu-satunya korban yang berani bersuara, memberi konseling untuk sesama korban, dan menyatakan siap bertestimoni di sidang PBB.
 ## Pembunuhan

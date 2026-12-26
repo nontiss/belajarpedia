@@ -2,7 +2,7 @@
 title: Gangguan perjalanan udara setelah letusan Eyjafjallajökull 2010
 category: Bencana alam tahun 2010
 summary: Telah terjadi gangguan perjalanan udara secara ekstensif dan berlanjut di sebagian besar Eropa sejak letusan kedua gunung api Eyjafjallajökull di Islandia pada tanggal 14 April 2010, menelantarkan jutaan wisatawan.
-tags: bencana alam tahun 2010, kecelakaan dan insiden penerbangan tahun 2010, penerbangan di eropa, gangguan, perjalanan
+tags: kecelakaan dan insiden penerbangan tahun 2010, penerbangan di eropa, gangguan, perjalanan
 ---
 
 Telah terjadi gangguan perjalanan udara secara ekstensif dan berlanjut di sebagian besar Eropa sejak letusan kedua gunung api Eyjafjallajökull di Islandia pada tanggal 14 April 2010, menelantarkan jutaan wisatawan. Peristiwa ini menjadi penghentian lalu lintas udara terbesar sejak Perang Dunia II.

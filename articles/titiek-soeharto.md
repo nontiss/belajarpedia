@@ -1,14 +1,14 @@
 ---
 title: Titiek Soeharto
 category: Prabowo Subianto
-summary: Siti Hediati Hariyadi ( ), lebih dikenal dengan nama Titiek Soeharto , adalah pengusaha dan politikus Indonesia. Ia merupakan putri dari Presiden ke-2 Republik Indonesia, Soeharto.
-tags: prabowo subianto, wirausahawan media massa indonesia, wirausahawan jawa, titiek, soeharto
+summary: Siti Hediati Hariyadi, lebih dikenal dengan nama Titiek Soeharto, adalah pengusaha dan politikus Indonesia. Ia merupakan putri dari Presiden ke-2 Republik Indonesia, Soeharto.
+tags: wirausahawan media massa indonesia, wirausahawan jawa, titiek, soeharto
 ---
 
-Siti Hediati Hariyadi ( ), lebih dikenal dengan nama Titiek Soeharto , adalah pengusaha dan politikus Indonesia. Ia merupakan putri dari Presiden ke-2 Republik Indonesia, Soeharto. Saat ini ia adalah Ketua Komisi IV Dewan Perwakilan Rakyat Republik Indonesia (Pertanian, Lingkungan Hidup dan Kehutanan, Kelautan). Dari 13 Komisi yang ada di DPR, ia memimpin salah satu dari hanya 4 komisi yang dipimpin oleh seorang wanita.
+Siti Hediati Hariyadi, lebih dikenal dengan nama Titiek Soeharto, adalah pengusaha dan politikus Indonesia. Ia merupakan putri dari Presiden ke-2 Republik Indonesia, Soeharto. Saat ini ia adalah Ketua Komisi IV Dewan Perwakilan Rakyat Republik Indonesia (Pertanian, Lingkungan Hidup dan Kehutanan, Kelautan). Dari 13 Komisi yang ada di DPR, ia memimpin salah satu dari hanya 4 komisi yang dipimpin oleh seorang wanita.
 ## Kehidupan awal dan pendidikan
 Titiek Soeharto lahir di Semarang, Jawa Tengah pada tahun 1959. Ia adalah anak keempat (dan putri kedua) dari pasangan Soeharto dan Siti Hartinah (Ibu Tien). Saat Titiek lahir, sang ayah masih berpangkat Kolonel dan menjabat sebagai Panglima Tentara Teritorium IV/Diponegoro di Semarang. Ia juga merupakan keturunan Mangkunegara III dari garis ibu.
-Titiek mulai pendidikannya di SD Cikini. Ia kemudian mengenyam pendidikan di SMP Negeri 1 Jakarta dan SMA Negeri 3 Jakarta (pada tahun 1974–1977). Titiek pernah mengaku bahwa semasa kecil ia sedikit bandel dan ibundanya mendidiknya sedikit keras. Bila sekali-sekali ia ingin bolos sekolah, Ibu Tien pasti bilang: "Kalau kamu tidak sekolah berarti kamu sakit kan? Kalau sakit, berarti kamu tidak boleh keluar kamar" .
+Titiek mulai pendidikannya di SD Cikini. Ia kemudian mengenyam pendidikan di SMP Negeri 1 Jakarta dan SMA Negeri 3 Jakarta (pada tahun 1974–1977). Titiek pernah mengaku bahwa semasa kecil ia sedikit bandel dan ibundanya mendidiknya sedikit keras. Bila sekali-sekali ia ingin bolos sekolah, Ibu Tien pasti bilang: "Kalau kamu tidak sekolah berarti kamu sakit kan? Kalau sakit, berarti kamu tidak boleh keluar kamar".
 Titiek lulus dari FEUI pada tahun 1985 dan meraih gelar Sarjana Ekonomi. Upacara wisudanya dihadiri oleh anggota keluarganya, termasuk ibunya (yang saat itu menjabat sebagai
 Ibu Negara) dan suaminya, Prabowo (yang saat itu berpangkat Mayor).
 ## Karier
@@ -28,7 +28,7 @@ Pada tahun 2021, di tengah Pandemi Covid-19, Titiek menyumbang sampel darah untu
 Sejak tahun 2023, Titiek tercatat sebagai Ketua Umum Himpunan Ratna Busana (HRB), sebuah komunitas dengan misi untuk melestarikan, memasyarakatkan dan menumbuhkan rasa cinta pada busana daerah dan busana Nasional Indonesia.
 ## Kehidupan pribadi
 Titiek menikah dengan Prabowo Subianto pada 8 Mei 1983. Saat itu Prabowo berusia 32 tahun dan Titiek berusia 24 tahun.
-Pernikahan Titiek dan Prabowo berakhir dengan perpisahan pada tahun 1998. 2019, dan 2024 ). Keduanya bahkan memilih untuk tidak menikah lagi dengan orang lain hingga kini.
+Pernikahan Titiek dan Prabowo berakhir dengan perpisahan pada tahun 1998. 2019, dan 2024. Keduanya bahkan memilih untuk tidak menikah lagi dengan orang lain hingga kini.
 Pada 22 Desember 2025, bertepatan dengan 97 tahun Kongres Perempuan Indonesia, Titiek menerima penghargaan Anugerah Srikandi Indonesia 2025 dalam kategori Srikandi Pengabdi Negeri yang diselenggarakan oleh Kompas TV. Ia dianugerahkan pada malam tersebut bersama dengan Gusti Kanjeng Ratu Hemas, Retno Marsudi, Susi Pudjiastuti, Puan Maharani dan tokoh-tokoh perempuan lain.
 ## Jabatan politik
 - Ketua Bidang Pertanian dan Nelayan DPP Partai Golkar (2012–2014)

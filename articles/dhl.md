@@ -2,7 +2,7 @@
 title: DHL
 category: Perusahaan Jerman
 summary: DHL (Dalsey, Hillblom and Lynn) International GmbH adalah sebuah penyedia jasa kurir, parsel, dan pos kilat yang merupakan salah satu divisi dari Deutsche Post DHL. Perusahaan ini mengantarkan lebih dari 1,3 miliar parsel per tahun.
-tags: perusahaan jerman
+tags:
 ---
 
 DHL (Dalsey, Hillblom and Lynn) International GmbH adalah sebuah penyedia jasa kurir, parsel, dan pos kilat yang merupakan salah satu divisi dari Deutsche Post DHL. Perusahaan ini mengantarkan lebih dari 1,3 miliar parsel per tahun.

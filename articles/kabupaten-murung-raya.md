@@ -2,12 +2,12 @@
 title: Kabupaten Murung Raya
 category: Kabupaten Murung Raya
 summary: Kabupaten Murung Raya adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Tengah, Indonesia. Ibu kotanya adalah Puruk Cahu.
-tags: kabupaten murung raya, kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, murung
+tags: kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, murung
 ---
 
-Kabupaten Murung Raya adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Tengah, Indonesia. Ibu kotanya adalah Puruk Cahu. Kabupaten ini merupakan pemekaran dari Kabupaten Barito Utara pada tahun 2002 dengan luas wilayah 23.700 km2 dan berpenduduk sebanyak 124.291 jiwa, pada akhir tahun 2024. Semboyan kabupaten ini adalah "Tira Tangka Balang" .
+Kabupaten Murung Raya adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Tengah, Indonesia. Ibu kotanya adalah Puruk Cahu. Kabupaten ini merupakan pemekaran dari Kabupaten Barito Utara pada tahun 2002 dengan luas wilayah 23.700 km2 dan berpenduduk sebanyak 124.291 jiwa, pada akhir tahun 2024. Semboyan kabupaten ini adalah "Tira Tangka Balang".
 ## Sejarah
-Menurut Staatsblad van Nederlandisch Indië tahun 1849, wilayah Dusun Hulu termasuk daerah ini merupakan bagian dari zuid-ooster-afdeeling berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie , pada 27 Agustus 1849, No. 8.
+Menurut Staatsblad van Nederlandisch Indië tahun 1849, wilayah Dusun Hulu termasuk daerah ini merupakan bagian dari zuid-ooster-afdeeling berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie, pada 27 Agustus 1849, No. 8.
 ## Geografis
 Secara geografis, Kabupaten Murung Raya terletak di 0°47" Lintang Utara – 0°51" Lintang Selatan dan 113°12"–115°08" Bujur Timur. Kabupaten Murung Raya merupakan kabupaten paling utara di Provinsi Kalimantan Tengah yang berbatasan langsung dengan Provinsi Kalimantan Timur dan Provinsi Kalimantan Barat. Ibu kota kabupaten ini yakni Puruk Cahu berjarak sekitar 330 km dari Kota Palangka Raya melalui Kabupaten Gunung Mas dan 403 km dari Kota Palangkaraya melalui Kabupaten Barito Utara.
 ## Batas Wilayah

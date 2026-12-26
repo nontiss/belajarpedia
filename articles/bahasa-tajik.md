@@ -1,11 +1,11 @@
 ---
 title: Bahasa Tajik
 category: Bahasa Persia
-summary: Bahasa Tajik (Latin: , Kiril: , Arab: ) adalah bahasa yang dipertuturkan di Tajikistan dan Afganistan. Bahasa ini merupakan salah satu dari tiga dialek baku bahasa Persia, selain bahasa Persia Iran dan bahasa Persia Afganistan.
-tags: bahasa persia, bahasa di tajikistan, bahasa di rusia, bahasa, tajik
+summary: Bahasa Tajik (Latin: Kiril: Arab) adalah bahasa yang dipertuturkan di Tajikistan dan Afganistan. Bahasa ini merupakan salah satu dari tiga dialek baku bahasa Persia, selain bahasa Persia Iran dan bahasa Persia Afganistan.
+tags: bahasa di tajikistan, bahasa di rusia, bahasa, tajik
 ---
 
-Bahasa Tajik (Latin: , Kiril: , Arab: ) adalah bahasa yang dipertuturkan di Tajikistan dan Afganistan. Bahasa ini merupakan salah satu dari tiga dialek baku bahasa Persia, selain bahasa Persia Iran dan bahasa Persia Afganistan.
+Bahasa Tajik (Latin: Kiril: Arab) adalah bahasa yang dipertuturkan di Tajikistan dan Afganistan. Bahasa ini merupakan salah satu dari tiga dialek baku bahasa Persia, selain bahasa Persia Iran dan bahasa Persia Afganistan.
 Bahasa Tajik merupakan bahasa resmi di Tajikistan. Di Afganistan bahasa Tajik dikenal sebagai Bahasa Dari, bahasa ini juga dituturkan oleh penduduk prefektur Taxkorgan di Xinjiang Uighur, Republik Rakyat Tiongkok.
 ## Fonologi
 ## Huruf hidup

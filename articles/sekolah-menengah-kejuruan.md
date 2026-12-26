@@ -1,11 +1,11 @@
 ---
 title: Sekolah menengah kejuruan
 category: Sekolah menengah kejuruan
-summary: Sekolah Menengah Kejuruan (disingkat SMK ) adalah sekolah formal yang menyelenggarakan pendidikan kejuruan pada jenjang pendidikan menengah setara dengan SMA/MA.
-tags: sekolah menengah kejuruan, pendidikan formal, pendidikan kejuruan, sekolah, menengah
+summary: Sekolah Menengah Kejuruan (disingkat SMK) adalah sekolah formal yang menyelenggarakan pendidikan kejuruan pada jenjang pendidikan menengah setara dengan SMA/MA.
+tags: pendidikan formal, pendidikan kejuruan, sekolah, menengah
 ---
 
-Sekolah Menengah Kejuruan (disingkat SMK ) adalah sekolah formal yang menyelenggarakan pendidikan kejuruan pada jenjang pendidikan menengah setara dengan SMA/MA.
+Sekolah Menengah Kejuruan (disingkat SMK) adalah sekolah formal yang menyelenggarakan pendidikan kejuruan pada jenjang pendidikan menengah setara dengan SMA/MA.
 Sekolah Menengah Kejuruan adalah pendidikan formal yang menyelenggarakan pendidikan kejuruan pada jenjang pendidikan menengah, sebagai lanjutan dari SMP, MTs, atau bentuk lainnya yang sederajat. Tujuan pendidikan di SMK adalah membentuk setiap lulusan agar siap memasuki dunia kerja, dipekerjakan, atau sebagai wiraswasta. Untuk memenuhi tujuan tersebut diperlukan percepatan dan peningkatan kompetensi siswa.
 ## Sejarah
 Pendidikan di Indonesia berawal dari pendidikan berbasis keagamaan yang diselenggarakan oleh para pemuka dan penyebar agama Hindu, Buddha, dan Islam. Pada zamannya, mereka telah mengembangkan sistem pendidikan yang relatif “terstruktur” dari segi isi maupun tingkat-tingkatnya. Namun, sistem pendidikan dalam bentuk sekolah atau menyerupai sekolah sekarang baru dimulai pada abad ke-16. Sekolah pertama di Indonesia didirikan oleh penguasa Portugis di Maluku, Altonio Galvano, pada tahun 1536 berupa sekolah seminari untuk anak-anak dari pemuka pribumi.

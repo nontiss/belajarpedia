@@ -2,7 +2,7 @@
 title: Kereta api Sidomukti
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Sidomukti merupakan layanan kereta api penumpang kelas eksekutif dan ekonomi plus yang pernah dioperasikan oleh PT Kereta Api Indonesia untuk melayani relasi Yogyakarta–Solo Balapan dan sebaliknya.
-tags: kereta api penumpang bernama di indonesia, kereta api ekonomi, kereta api eksekutif, kereta, sidomukti
+tags: kereta api ekonomi, kereta api eksekutif, kereta, sidomukti
 ---
 
 Kereta api Sidomukti merupakan layanan kereta api penumpang kelas eksekutif dan ekonomi plus yang pernah dioperasikan oleh PT Kereta Api Indonesia untuk melayani relasi Yogyakarta–Solo Balapan dan sebaliknya.

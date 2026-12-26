@@ -1,11 +1,11 @@
 ---
 title: Usman Janatin
 category: Pahlawan nasional Indonesia
-summary: Sersan Dua (Anumerta) Usman bin Haji Muhammad Ali ( ), juga dieja Osman bin Haji Mohamed Ali , adalah seorang marinir Indonesia.
-tags: pahlawan nasional indonesia, tokoh indonesia yang dieksekusi, tokoh tni, usman, janatin
+summary: Sersan Dua (Anumerta) Usman bin Haji Muhammad Ali, juga dieja Osman bin Haji Mohamed Ali, adalah seorang marinir Indonesia.
+tags: tokoh indonesia yang dieksekusi, tokoh tni, usman, janatin
 ---
 
-Sersan Dua (Anumerta) Usman bin Haji Muhammad Ali ( ), juga dieja Osman bin Haji Mohamed Ali , adalah seorang marinir Indonesia. Ia menggunakan nama samaran Janatin atau Usman Janatin selama aksinya meledakkan MacDonald House, yang menewaskan tiga orang dan melukai 33 orang lainnya. Usman dieksekusi bersama rekan seperjuangannya Harun Thohir dalam ledakan MacDonald House.
+Sersan Dua (Anumerta) Usman bin Haji Muhammad Ali, juga dieja Osman bin Haji Mohamed Ali, adalah seorang marinir Indonesia. Ia menggunakan nama samaran Janatin atau Usman Janatin selama aksinya meledakkan MacDonald House, yang menewaskan tiga orang dan melukai 33 orang lainnya. Usman dieksekusi bersama rekan seperjuangannya Harun Thohir dalam ledakan MacDonald House.
 Ia dimakamkan di TMP Kalibata, Jakarta Selatan dan kini nama dia diabadikan menjadi nama Jalan di depan Markas Korps Marinir (Jalan Prajurit KKO Usman dan Harun), Kwitang, Jakarta Pusat. Kapal Republik Indonesia, KRI Usman-Harun (359).
 Sekarang pun nama Janatin diabadikan menjadi nama sebuah masjid di daerah Cilandak, Jakarta Selatan. Usman diangkat sebagai pahlawan nasional Indonesia berdasarkan Surat Keputusan Presiden 050/TK/1968.
 ## Karier Militer

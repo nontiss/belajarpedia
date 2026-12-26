@@ -2,16 +2,16 @@
 title: Gangwon (Korea Selatan)
 category: Gangwon
 summary: Gangwon merupakan sebuah Provinsi di Korea Selatan. Ibu kota provinsi ini berada di Chuncheon. Provinsi ini terletak di bagian timur laut negara itu dekat perbatasan Korea Utara.
-tags: gangwon, provinsi di korea selatan, korea, selatan
+tags: provinsi di korea selatan, korea, selatan
 ---
 
 Gangwon merupakan sebuah Provinsi di Korea Selatan. Ibu kota provinsi ini berada di Chuncheon. Provinsi ini terletak di bagian timur laut negara itu dekat perbatasan Korea Utara. Provinsi ini memiliki luas wilayah 16.894 km2 dengan memiliki jumlah penduduk 1.592.000 jiwa (2004). Kepadatan penduduk 94 jiwa/km2.
 ## Sejarah
-Gangwon-do adalah salah satu dari Delapan Provinsi Korea pada masa Dinasti Joseon, yang dibentuk pada tahun 1395, namanya diambil dari nama kota-kota utama Gangneung ( ) dan ibu kota provinsi Wonju ( ).
-Pada tahun 1895, Gangwon-do digantikan oleh distrik Chuncheon ( Chuncheon-bu; ) di barat dan Gangneung ( Gangneung-bu; ) di timur, dan Wonju menjadi bagian dari distrik Chungju.
+Gangwon-do adalah salah satu dari Delapan Provinsi Korea pada masa Dinasti Joseon, yang dibentuk pada tahun 1395, namanya diambil dari nama kota-kota utama Gangneung dan ibu kota provinsi Wonju.
+Pada tahun 1895, Gangwon-do digantikan oleh distrik Chuncheon (Chuncheon-bu) di barat dan Gangneung (Gangneung-bu) di timur, dan Wonju menjadi bagian dari distrik Chungju.
 Kemudian pada tahun 1896, Korea dibagi kembali menjadi tiga belas provinsi, dan kedua distrik tersebut digabungkan untuk membentuk kembali Provinsi Gangwon-do. Meskipun Wonju kembali bergabung dengan Gangwon-do, ibu kota provinsi dipindahkan ke Chuncheon, hingga kini masih ada. Selama pemerintahan Jepang di Korea, itu dikenal sebagai Kōgen-dō.
 Tahun 1945, Gangwon-do bersama dengan wilayah Korea lainnya, dibagi menjadi 38 derajat lintang utara pada tahun 1945, untuk menciptakan zona pendudukan Amerika dan Uni Soviet di bagian selatan dan utara, sehingga Wonsan bergabung dengan bagian utara pada tahun 1946 untuk dijadikan sebagai pusat administrasinya. Pada tahun 1948, separuh bagian selatan provinsi ini menjadi bagian dari Republik Korea yang baru. Sebagai akibat dari Perang Korea Perjanjian Gencatan Senjata tahun 1953, batas antara bagian provinsi Korea Selatan dan Utara dipindahkan ke utara, ke Garis Demarkasi Militer.
-Dan pada tanggal 11 Juni 2023, Gangwon menjadi provinsi dengan pemerintahan khusus, yang memiliki nama resmi dalam bahasa Inggris yakni Gangwon State . Meskipun disebut sebuah negara bagian, Negara Bagian Gangwon dianggap sebagai provinsi dengan pemerintahan sendiri, bukan negara bagian dengan pemerintahan sendiri.
+Dan pada tanggal 11 Juni 2023, Gangwon menjadi provinsi dengan pemerintahan khusus, yang memiliki nama resmi dalam bahasa Inggris yakni Gangwon State. Meskipun disebut sebuah negara bagian, Negara Bagian Gangwon dianggap sebagai provinsi dengan pemerintahan sendiri, bukan negara bagian dengan pemerintahan sendiri.
 ## Pembagian administrasi
 Kota-kota utama di provinsi ini adalah Chuncheon (ibu kota provinsi), Gangneung, Sokcho, Wonju, dan Donghae. Saat ini Provinsi Gangwon memiliki 7 kota dan 11 kabupaten.
 ## Diklaim

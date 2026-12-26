@@ -43,10 +43,10 @@ Tugu dengan tinggi 11 meter dan lebar 16 meter ini, berdiri tegak tepat di perba
 15. Supriyanto (2001 - 2003)
 16. Tri Endah P.,M.Si. (2003 - 2010)
 17. Drs. Sariyono, MM (2010 - 2013)
-18. Susanto ,S.H (2013 - 2014)
+18. Susanto,S.H (2013 - 2014)
 19. Hj Lista Ariyani,SH (2014 - 2019)
 20. Ringga D.H. Irawan, S.STP, M.SI. (2019 - 2021)
-21. Sugeng Prasetyo, S.Sos, MM (2021 - 2023 )
-22. Muhammad Muhlas, S.Sos, MM ( 2023 - Sekarang)
+21. Sugeng Prasetyo, S.Sos, MM (2021 - 2023)
+22. Muhammad Muhlas, S.Sos, MM (2023 - Sekarang)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Badegan,_Ponorogo

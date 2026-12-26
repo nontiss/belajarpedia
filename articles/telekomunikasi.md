@@ -2,7 +2,7 @@
 title: Telekomunikasi
 category: Telekomunikasi
 summary: Telekomunikasi adalah teknik pengiriman atau penyampaian informasi jarak jauh dari suatu tempat ke tempat lain. Informasi tersebut bisa berupa tulisan, suara, gambar, ataupun objek lainnya.
-tags: telekomunikasi
+tags:
 ---
 
 Telekomunikasi adalah teknik pengiriman atau penyampaian informasi jarak jauh dari suatu tempat ke tempat lain. Informasi tersebut bisa berupa tulisan, suara, gambar, ataupun objek lainnya.

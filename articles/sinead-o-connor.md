@@ -1,11 +1,11 @@
 ---
 title: Sinéad O'Connor
 category: Penyanyi Irlandia
-summary: Shuhada' Sadaqat , (lahir dengan nama Sinéad Marie Bernadette O'Connor , ) atau dikenal secara profesional sebagai Sinéad O'Connor adalah seorang penyanyi dan penulis lagu asal Irlandia yang mulai terkenal pada akhir 1980-an dengan album de
-tags: penyanyi irlandia, tokoh vegetarianisme, pemenang penghargaan grammy, connor
+summary: Shuhada' Sadaqat, (lahir dengan nama Sinéad Marie Bernadette O'Connor) atau dikenal secara profesional sebagai Sinéad O'Connor adalah seorang penyanyi dan penulis lagu asal Irlandia yang mulai terkenal pada akhir 1980-an dengan album de
+tags: tokoh vegetarianisme, pemenang penghargaan grammy, connor
 ---
 
-Shuhada' Sadaqat , (lahir dengan nama Sinéad Marie Bernadette O'Connor , ) atau dikenal secara profesional sebagai Sinéad O'Connor adalah seorang penyanyi dan penulis lagu asal Irlandia yang mulai terkenal pada akhir 1980-an dengan album debutnya The Lion and the Cobra . Ia mencapai kesuksesan di seluruh dunia pada tahun 1990 lewat lagu "Nothing Compares 2 U" yang diciptakan oleh Prince.
+Shuhada' Sadaqat, (lahir dengan nama Sinéad Marie Bernadette O'Connor) atau dikenal secara profesional sebagai Sinéad O'Connor adalah seorang penyanyi dan penulis lagu asal Irlandia yang mulai terkenal pada akhir 1980-an dengan album debutnya The Lion and the Cobra. Ia mencapai kesuksesan di seluruh dunia pada tahun 1990 lewat lagu "Nothing Compares 2 U" yang diciptakan oleh Prince.
 Sejak saat itu, sambil mempertahankan karier bernyanyinya, ia kadang-kadang menimbulkan kontroversi, sebagian besar karena pernyataan dan gerak-geriknya — seperti menahbiskan dirinya sebagai seorang imam padahal ia adalah seorang wanita meskipun mempunyai latar belakang Katolik — dan pandangannya yang kuat mengekspresikan tentang agama yang terorganisir, hak perempuan, perang, dan kekerasan terhadap anak. Selain sepuluh album solonya, karyanya mencakup banyak single, lagu untuk film, kolaborasi dengan banyak artis lain, dan penampilan di konser penggalangan dana amal.
 Pada tahun 2017, O'Connor mengatakan bahwa ia mengubah nama resminya menjadi Magda Davitt, dan masuk Islam pada tahun 2018, mengubah namanya lagi menjadi Shuhada' Davitt.
 ## Kehidupan pribadi
@@ -18,7 +18,7 @@ Pada Oktober 2018, O'Connor mengumumkan bahwa ia menjadi mualaf dan masuk Islam,
 ## Nama
 Pada tahun 2017, O'Connor mengubah nama resminya menjadi Magda Davitt, ia mengatakan dalam sebuah wawancara bahwa ia ingin "bebas dari kutukan orang tua". Dengan perubahan keyakinan tersebut pada Oktober 2018, ia mengatakan bahwa akan menggunakan nama Shuhada' Davitt.
 ## Bacaan lebih lanjut
-- Guterman, Jimmy. Sinéad: Her Life and Music . Warner Books, 1991. .
-- Hayes, Dermott. Sinéad O'Connor: So Different . Omnibus Press, 1991. .
+- Guterman, Jimmy. Sinéad: Her Life and Music. Warner Books, 1991..
+- Hayes, Dermott. Sinéad O'Connor: So Different. Omnibus Press, 1991..
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sinéad_O'Connor

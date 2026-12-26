@@ -1,11 +1,11 @@
 ---
 title: Panji Surachman Cokroadisuryo
 category: Anggota BPUPKI
-summary: Raden Mas Pandji Soerachman Tjokroadisoerjo (EYD: Panji Surahman Cokroadisuryo ) ( ) adalah insinyur teknik kimia pribumi pertama yang pernah menjabat Menteri Kemakmuran pada Kabinet Presidensial, Menteri Keuangan pada Kabinet Sjahrir I, da
-tags: anggota bpupki, insinyur indonesia, rektor indonesia, panji, surachman
+summary: Raden Mas Pandji Soerachman Tjokroadisoerjo (EYD: Panji Surahman Cokroadisuryo) adalah insinyur teknik kimia pribumi pertama yang pernah menjabat Menteri Kemakmuran pada Kabinet Presidensial, Menteri Keuangan pada Kabinet Sjahrir I, da
+tags: insinyur indonesia, rektor indonesia, panji, surachman
 ---
 
-Raden Mas Pandji Soerachman Tjokroadisoerjo (EYD: Panji Surahman Cokroadisuryo ) ( ) adalah insinyur teknik kimia pribumi pertama yang pernah menjabat Menteri Kemakmuran pada Kabinet Presidensial, Menteri Keuangan pada Kabinet Sjahrir I, dan Presiden Universitas Indonesia yang pertama setelah penyerahan kedaulatan RI.
+Raden Mas Pandji Soerachman Tjokroadisoerjo (EYD: Panji Surahman Cokroadisuryo) adalah insinyur teknik kimia pribumi pertama yang pernah menjabat Menteri Kemakmuran pada Kabinet Presidensial, Menteri Keuangan pada Kabinet Sjahrir I, dan Presiden Universitas Indonesia yang pertama setelah penyerahan kedaulatan RI.
 ## Riwayat hidup
 Raden Mas Pandji Soerachman Tjokroadisoerjo lahir di Wonosobo, Jawa Tengah pada tanggal 30 Agustus 1894. Ia lahir dari keluarga Bupati di Wonosobo, ayahnya bernama Raden Mas Toemenggong Soerjohadikoesoemo, bupati Wonosobo ketiga. Kakeknya adalah Raden Mas Adipati Ario Tjokroadisoerjo, bupati Wonosobo kedua. Jika ditelusuri lebih lanjut, Soerachman merupakan keturunan generasi ke-5 dari Hamengkubuwana II.
 Soerachman menikah dengan R.Aj. Soenarti (Putri tunggal dari Bupati Kabupaten Grobogan, R.A.A. Pangeran Soenarto) yang masih berusia 16 tahun pada tahun 1922. Perkawinan terjadi akibat kemauan orang tua dari kedua belah pihak yang sesama Bupati. Dari hasil pernikahannya, ia memiliki 3 orang putri dan 1 orang putra:
@@ -14,7 +14,7 @@ Soerachman menikah dengan R.Aj. Soenarti (Putri tunggal dari Bupati Kabupaten Gr
 - R.A. Isbadi, menikah dua kali: dengan T.W. Mulia (Putra dari Todung Sutan Gunung Mulia) dan dengan Letkol. H. Daan Jahja (Gubernur (Militer) Jakarta dan Panglima Divisi Siliwangi);
 - R.M. Soenarto, meninggal sewaktu remaja.
 ## Pendidikan
-Soerachman menjalani pendidikan dasarnya di sekolah Belanda ELS ( Europeesche Lagere School ). Semasa sekolah, Soerachman sangat menonjol dalam bidang ilmu pengetahuan hingga lulus dengan nilai yang sangat memuaskan. Setamatnya dari ELS, Soerachman melanjutkan pendidikan menengahnya di Hogere Burger School (HBS). Pada tahun 1915, ia dikirim oleh pemerintah ke negeri Belanda dan diterima di Technische Hoogeschool Delft . Meskipun pada waktu itu Perang Dunia I sedang berlangsung, tetapi berkat ketekunannya ia dapat menyelesaikan studinya selama tepat 5 tahun dengan gelar Insinyur Kimia tepatnya pada tahun 1920. Ia merupakan satu-satunya dan insinyur Teknik kimia pribumi di Indonesia pada saat itu.
+Soerachman menjalani pendidikan dasarnya di sekolah Belanda ELS (Europeesche Lagere School). Semasa sekolah, Soerachman sangat menonjol dalam bidang ilmu pengetahuan hingga lulus dengan nilai yang sangat memuaskan. Setamatnya dari ELS, Soerachman melanjutkan pendidikan menengahnya di Hogere Burger School (HBS). Pada tahun 1915, ia dikirim oleh pemerintah ke negeri Belanda dan diterima di Technische Hoogeschool Delft. Meskipun pada waktu itu Perang Dunia I sedang berlangsung, tetapi berkat ketekunannya ia dapat menyelesaikan studinya selama tepat 5 tahun dengan gelar Insinyur Kimia tepatnya pada tahun 1920. Ia merupakan satu-satunya dan insinyur Teknik kimia pribumi di Indonesia pada saat itu.
 ## Karier
 Dalam memulai karier untuk pertama kalinya, Soerachman ditempatkan di Kota Bandung. Di sana, ia mendapat tugas untuk memimpin Laboratorium Kimia. Sebenarnya orang tua Soerachman mengharapkan ia dapat menggantikan posisinya sebagai Bupati, tetapi jabatan itu tidak menarik perhatian Soerachman. Soerachman juga menolak ketika ia akan diangkat menjadi Mantri Polisi setelah menerima gelar Insinyur-nya. Ia lebih tertarik untuk mengabdikan dirinya dalam bidang ilmu pengetahuan.
 ## Masa Penjajahan Belanda

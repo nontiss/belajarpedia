@@ -10,7 +10,7 @@ Jakarta Timur adalah kawasan industri di Jakarta. Daya tariknya antara lain Tama
 ## Dengan pesawat
 Bandara Soekarno-Hatta, yang ukurannya lebih besar serta melayani banyak penerbangan domestik dan internasional, berada di sisi lain kota Jakarta.
 ## Dengan kereta
-Ada tujuh stasiun kereta di Jakarta Timur, semuanya terhubung jaringan kereta api komuter Jakarta ( KA Commuter Jabodetabek ). Stasiun utama di Jakarta Timur adalah , yang melayani jalur komuter melalui jalur kuning (menuju Depok/Bogor) dan jalur biru (menuju Bekasi), serta berbagai kereta kelas ekonomi, bisnis, dan eksekutif ke berbagai tujuan di seluruh pulau Jawa, termasuk Bandung, Yogyakarta, dan Surabaya.
+Ada tujuh stasiun kereta di Jakarta Timur, semuanya terhubung jaringan kereta api komuter Jakarta (KA Commuter Jabodetabek). Stasiun utama di Jakarta Timur adalah, yang melayani jalur komuter melalui jalur kuning (menuju Depok/Bogor) dan jalur biru (menuju Bekasi), serta berbagai kereta kelas ekonomi, bisnis, dan eksekutif ke berbagai tujuan di seluruh pulau Jawa, termasuk Bandung, Yogyakarta, dan Surabaya.
 Kereta LRT Jabodebek melewati sebagian besar bagian selatan Jakarta Timur menuju ke Bekasi dan Depok, mulai dari Cawang, Taman Mini, Kampung Rambutan, Ciracas, Halim, dan Jatibening. Stasiun LRT Halim terhubung langsung dengan Stasiun Whoosh Halim menuju ke Bandung.
 Selain itu, terdapat satu jalur LRT Jakarta (rute Kelapa Gading-Manggarai) yang melewati daerah Pulomas dan Rawamangun. Saat ini, terdapat beberapa stasiun LRT Jakarta yang termasuk di Jakarta Timur, yaitu Pulomas, Equestrian, Velodrome, dan Rawamangun. Beberapa stasiun lain LRT terletak diantara Jakarta Timur dan Jakarta Pusat, yaitu Pramuka, Matraman, dan Proklamasi.
 ## Dengan kereta cepat (Whoosh)
@@ -49,7 +49,7 @@ Ada beberapa hotel yang tersedia di sini. Sebagian besar lahan dipergunakan untu
 Nomor darurat:
 - Ambulan: 118.
 - Polisi: 110.
-- Polres : Jl. Matraman Raya No. 224, Tel.: +62 21 819 1476, +62 21 8191478.
+- Polres: Jl. Matraman Raya No. 224, Tel.: +62 21 819 1476, +62 21 8191478.
 Daftar rumah sakit dengan unit gawat darurat (UGD) 24 jam:
 ## Tujuan berikutnya
 - Bekasi ada dekat di arah timur, dengan lebih banyak mal.

@@ -1,11 +1,11 @@
 ---
 title: Summer of Love
 category: 1967 in American music
-summary: The Summer of Love was a major social phenomenon that occurred in San Francisco during the summer of 1967 .
-tags: 1967 in american music, 1967 in san francisco, counterculture of the 1960s, summer
+summary: The Summer of Love was a major social phenomenon that occurred in San Francisco during the summer of 1967.
+tags: 1967 in san francisco, counterculture of the 1960s, summer
 ---
 
-The Summer of Love was a major social phenomenon that occurred in San Francisco during the summer of 1967 . As many as 100,000 people, mostly young people, hippies, beatniks, and 1960s counterculture figures, converged in San Francisco's Haight-Ashbury district and Golden Gate Park.
+The Summer of Love was a major social phenomenon that occurred in San Francisco during the summer of 1967. As many as 100,000 people, mostly young people, hippies, beatniks, and 1960s counterculture figures, converged in San Francisco's Haight-Ashbury district and Golden Gate Park.
 More broadly, the Summer of Love encompassed hippie culture, spiritual awakening, hallucinogenic drugs, anti-war sentiment, and free love throughout the West Coast of the United States, and as far away as New York City.
 Hippies, sometimes called flower children, were an eclectic group. Many opposed the Vietnam War, were suspicious of government, and rejected consumerist values. In the United States, counterculture groups rejected suburbia and the American way and instead opted for a communal lifestyle. Some hippies were active in political organization, whereas others were passive and more concerned with art (music, painting, poetry in particular) or spiritual and meditative practices. Many hippies took interest in Indian religions, such as Hinduism and Buddhism.
 ## Background
@@ -14,20 +14,20 @@ Inspired by Jack Kerouac s On the Road The Diggers established a Free Store, and
 ## Human Be-In and inspiration
 The prelude to the Summer of Love was a celebration known as the Human Be-In at Golden Gate Park on January 14, 1967, which was produced and organized by artist Michael Bowen.
 It was at this event that Timothy Leary voiced his phrase, "turn on, tune in, drop out". This phrase helped shape the entire hippie counterculture, as it voiced the key ideas of 1960s rebellion. These ideas included experimenting with psychedelics, communal living, political decentralization, and dropping out of society. The term "dropping out" became popular among many high school and college students, many of whom would abandon their conventional education for a summer or more of hippie culture.
-The event was announced by the Haight-Ashbury's hippie newspaper, the San Francisco Oracle :
+The event was announced by the Haight-Ashbury's hippie newspaper, the San Francisco Oracle:
 A new concept of celebration beneath the human underground must emerge, become conscious, and be shared, so a revolution can be formed with a renaissance of compassion, awareness, and love, and the revelation of unity for all mankind.
 The gathering of approximately 30,000 at the Human Be-In helped publicize hippie fashions.
 ## Planning
-The term "Summer of Love" originated with the formation of the Council for the Summer of Love during the spring of 1967 as a response to the convergence of young people on the Haight-Ashbury district. The council was composed of the Family Dog hippie commune, The Straight Theatre, The Diggers, The San Francisco Oracle , and approximately 25 other people, who sought to alleviate some of the problems anticipated from the influx of young people expected during the summer. The council also assisted the Free Clinic and organized housing, food, sanitation, music and arts, along with maintaining coordination with local churches and other social groups. Psychedelic poster artist Bob Schnepf was commissioned by Chet Helms to create the official Summer of Love poster, which became a lasting icon of the era.
+The term "Summer of Love" originated with the formation of the Council for the Summer of Love during the spring of 1967 as a response to the convergence of young people on the Haight-Ashbury district. The council was composed of the Family Dog hippie commune, The Straight Theatre, The Diggers, The San Francisco Oracle, and approximately 25 other people, who sought to alleviate some of the problems anticipated from the influx of young people expected during the summer. The council also assisted the Free Clinic and organized housing, food, sanitation, music and arts, along with maintaining coordination with local churches and other social groups. Psychedelic poster artist Bob Schnepf was commissioned by Chet Helms to create the official Summer of Love poster, which became a lasting icon of the era.
 ## Beginning
 ## Youth arrivals
-College students, high school students, and runaways began streaming into the Haight during the spring break of 1967. John F. Shelley, the then-Mayor of San Francisco and the San Francisco Board of Supervisors, responded by forming the Council of the Summer of Love , giving the event a name.
+College students, high school students, and runaways began streaming into the Haight during the spring break of 1967. John F. Shelley, the then-Mayor of San Francisco and the San Francisco Board of Supervisors, responded by forming the Council of the Summer of Love, giving the event a name.
 "You only had to walk out your door to join the fun"—Mike Lafavore
 ## Popularization
-The media's coverage of hippie afflux in the Haight-Ashbury drew the attention of youth from all over America. Hunter S. Thompson termed the district "Hashbury" in The New York Times Magazine .
+The media's coverage of hippie afflux in the Haight-Ashbury drew the attention of youth from all over America. Hunter S. Thompson termed the district "Hashbury" in The New York Times Magazine.
 On February 6, 1967, Newsweek printed a four-page four-color article titled "Dropouts on a Mission".
 On March 17, 1967, Time magazine printed an article "Love on Haight".
-The event was also reported by the counterculture's own media, particularly the San Francisco Oracle , the pass-around readership of which is thought to have exceeded a half-million people that summer, and the Berkeley Barb .
+The event was also reported by the counterculture's own media, particularly the San Francisco Oracle, the pass-around readership of which is thought to have exceeded a half-million people that summer, and the Berkeley Barb.
 The media's reportage of the "counterculture" included other events in California, such as the Fantasy Fair and Magic Mountain Music Festival in Marin County and the Monterey Pop Festival, both during June 1967. As many as 40,000 people may have attended the Magic Mountain festival. At Monterey, approximately 30,000 people gathered for the first day of the music festival, with the number increasing to 60,000 on the final day. Additionally, media coverage of the Monterey Pop Festival facilitated the Summer of Love as large numbers of hippies traveled to California to hear favorite bands such as the Who, Grateful Dead, the Animals, Jefferson Airplane, Quicksilver Messenger Service, the Jimi Hendrix Experience, Otis Redding, the Byrds, and Big Brother and the Holding Company featuring Janis Joplin.
 In August of 1967, George Harrison visited San Francisco to visit the group of Haight-Ashbury hippies. He walked around the area strumming his guitar and interacted with the group. Many of the hippies asked him questions and were very excited to meet him as well as feeling that they had a kinship to him. He later described this experience in not the best light, as to him this environment was horrible and filled with bums.
 ## "San Francisco (Be Sure to Wear Flowers in Your Hair)"
@@ -45,7 +45,7 @@ Haight Ashbury was a ghetto of bohemians who wanted to do anything—and we did 
 After losing his untenured position as an instructor on the Psychology faculty at Harvard University, Timothy Leary became a major advocate for the recreational use of psychedelic drugs. however, their efforts at repeal were unsuccessful.
 ## Funeral and aftermath
 By the end of summer, many participants had left the scene to join the back-to-the-land movement of the late 1960s, to resume school studies, or simply to "get a job". Those remaining in the Haight wanted to commemorate the conclusion of the event. A mock funeral entitled "The Death of the Hippie" ceremony was staged on October 6, 1967, and organizer Mary Kasper explained the intended message:
-In New York, the rock musical drama Hair , which told the story of the hippie counterculture and sexual revolution of the 1960s, began Off-Broadway on October 17, 1967.
+In New York, the rock musical drama Hair, which told the story of the hippie counterculture and sexual revolution of the 1960s, began Off-Broadway on October 17, 1967.
 ## Legacy
 ## Second Summer of Love
 The "Second Summer of Love" (a term which generally refers to the summers of both 1988 and 1989) was a renaissance of acid house music and rave parties in Britain. The culture supported MDMA use and some LSD use. The art had a generally psychedelic emotion reminiscent of the 1960s.
@@ -57,6 +57,6 @@ During the summer of 2007, San Francisco celebrated the 40th anniversary of the 
 In 2016, 2b1 Multimedia and The Council of Light, once again, began the planning for the 50th Anniversary of the Summer of Love in Golden Gate Park in San Francisco. By the beginning of 2017, the council had gathered about 25 poster artists, about 10 of whom submitted their finished art, but it was never printed. The council was also contacted by many bands and musicians who wanted to be part of this historic event, all were waiting for the date to be determined before a final commitment. New rules enforced by the San Francisco Parks and Recreational Department (PRD) prohibited the council from holding a free event of the proposed size. There were many events planned for San Francisco in 2017, many of which were 50th Anniversary-themed. However, there was no free concert. The PRD later hosted an event originally called "Summer Solstice Party," but it was later renamed "50th Anniversary of the Summer of Love" two weeks before commencement. The event had fewer than 20,000 attendees from the local Bay Area.
 In frustration, producer Boots Hughston put the proposal of what was by then to be a 52nd anniversary free concert into the form of an initiative intended for the November 6, 2018, ballot. The issue did not make the ballot; however, a more generic Proposition E provides for directing hotel tax fees to a $32 million budget for "arts and cultural organizations and projects in the city."
 During the summer of 2017, San Francisco celebrated the 50th anniversary of the Summer of Love by holding numerous events and art exhibitions.
-In Liverpool, the city has staged a 50 Summers of Love festival based on the 50th anniversary of the June 1, 1967, release of the album Sgt Pepper's Lonely Hearts Club Band , by the Beatles.
+In Liverpool, the city has staged a 50 Summers of Love festival based on the 50th anniversary of the June 1, 1967, release of the album Sgt Pepper's Lonely Hearts Club Band, by the Beatles.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Summer_of_Love

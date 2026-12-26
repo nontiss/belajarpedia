@@ -1,11 +1,11 @@
 ---
 title: Korea International Cooperation Agency
 category: Korea
-summary: Korea International Cooperation Agency ( KOICA , bahasa Korea: 한국 국제 협력단) adalah Badan Pemerintah Korea Selatan yang didirikan untuk memaksimalkan efektivitas bantuan Korea pada negara-negara berkembang.
-tags: korea, international, cooperation
+summary: Korea International Cooperation Agency (KOICA, bahasa Korea: 한국 국제 협력단) adalah Badan Pemerintah Korea Selatan yang didirikan untuk memaksimalkan efektivitas bantuan Korea pada negara-negara berkembang.
+tags: international, cooperation
 ---
 
-Korea International Cooperation Agency ( KOICA , bahasa Korea: 한국 국제 협력단) adalah Badan Pemerintah Korea Selatan yang didirikan untuk memaksimalkan efektivitas bantuan Korea pada negara-negara berkembang. Bantuan itu bisa berupa hibah maupun program kerjasama teknis. Dalam Bahasa Indonesia, bisa diterjemahkan sebagai Badan Kerjasama Internasional Korea . Badan ini didirikan Departemen Luar Negeri dan Perdagangan Korea Selatan pada 1 April 1991.
+Korea International Cooperation Agency (KOICA, bahasa Korea: 한국 국제 협력단) adalah Badan Pemerintah Korea Selatan yang didirikan untuk memaksimalkan efektivitas bantuan Korea pada negara-negara berkembang. Bantuan itu bisa berupa hibah maupun program kerjasama teknis. Dalam Bahasa Indonesia, bisa diterjemahkan sebagai Badan Kerjasama Internasional Korea. Badan ini didirikan Departemen Luar Negeri dan Perdagangan Korea Selatan pada 1 April 1991.
 ## Misi
 Di masa lalu, kerja sama pembangunan difokuskan pada pemenuhan Kebutuhan Dasar Manusia dan Pengembangan Sumber Daya Manusia. Saat ini fokus diperluas untuk mempromosikan pembangunan berkelanjutan, memperkuat kemitraan dengan mitra pembangunan, dan meningkatkan kepemilikan lokal dari penerima manfaat. Selain itu, kekhawatiran global seperti lingkungan, pengentasan kemiskinan, dan masalah gender, telah mendapatkan arti penting di masyarakat internasional.
 KOICA beradaptasi dengan secara efektif menggunakan sumber daya keuangan yang terbatas untuk memfokuskan bantuan pada area di mana Korea memiliki keunggulan komparatif.
@@ -21,7 +21,7 @@ Bantuan asing pada tahun 1960 berfungsi sebagai sumber utama modal dan investasi
 Setelah berhasil mengatasi krisis keuangan tahun 1997-98 dan resesi ekonomi, Korea saat ini diakui sebagai kisah sukses.
 Melalui strategi pembangunan dengan menggunakan bantuan asing yang dirancang dengan baik dan efektif, Korea telah tumbuh menjadi ekonomi terbesar ke-11 dunia dan merupakan produsen utama kapal, baja, mobil dan semikonduktor.
 Pada tahun 1996, Korea bergabung dengan Organization for Economic Cooperation and Development (OECD). Belum pernah terjadi sebelumnya bahwa suatu negara bisa maju sedemikian pesat dalam waktu yang singkat.
-Selama periode pembangunan ekonomi yang pesat, terjadi peningkatan permintaan dari masyarakat internasional untuk kerjasama ekonomi dan teknis dengan Korea .
+Selama periode pembangunan ekonomi yang pesat, terjadi peningkatan permintaan dari masyarakat internasional untuk kerjasama ekonomi dan teknis dengan Korea.
 Sejarah Korea sebagai penyumbang (donor) diawali pada pertengahan 1960-an ketika pemerintah Korea memberikan pelatihan kepada staf teknis undangan dari negara-negara berkembang di bawah sponsor dari USAID. Sejak itu, beberapa program lain untuk kerjasama pembangunan telah dimulai, termasuk berbagi keahlian pada tahun 1967, bantuan dalam bentuk pada tahun 1977, dan studi kelayakan pada tahun 1984.
 Pada awal 1980-an, pemerintah Korea merancang program dengan tujuan untuk berbagi pengalamannya perkembangan yang cepat dan dinamis berdasarkan semangat kerjasama Selatan-Selatan. Banyak yang percaya bahwa pengalaman Korea bisa sangat membantu dalam membantu negara-negara berkembang lainnya.
 Pada tahun 1982, International Development Exchange Program (IDEP) mulai mengundang pejabat pemerintah dan pembuat kebijakan untuk berpartisipasi dalam program pelatihan yang terdiri dari kuliah, seminar, lokakarya, dan kunjungan lapangan.
@@ -32,11 +32,11 @@ Pada tahun 1991, Korea International Cooperation Agency (KOICA) didirikan untuk 
 ## Proyek
 Program bantuan berupa proyek yang mendukung pembangunan sekolah, rumah sakit, balai latihan kerja, dan fasilitas lainnya, telah menjadi salah satu program terkemuka KOICA. Selain aspek fisik, KOICA juga menawarkan pelatihan dan keahlian untuk mendukung pengembangan negara-negara mitra.
 Dalam menentukan proyek, KOICA menempatkan perhatian khusus pada daerah di mana keahlian dan pengalaman Korea dapat memberikan kontribusi penting. Daerah ini termasuk pendidikan dan pelatihan kejuruan, kesehatan dan perawatan medis, administrasi publik, pertanian dan perikanan, serta teknologi informasi.
-Untuk lebih memperluas efektivitas program ini, KOICA berencana untuk memperkenalkan pendekatan sektor-lebar ( wide-sector approach ) dan memperkuat pengawasan serta evaluasi program.
+Untuk lebih memperluas efektivitas program ini, KOICA berencana untuk memperkenalkan pendekatan sektor-lebar (wide-sector approach) dan memperkuat pengawasan serta evaluasi program.
 ## World Friends Korea
 World Friends Korea (WFK) adalah program bagi relawan yang dikirim ke luar negeri oleh pemerintah Korea. Program ini mirip dengan program American Peace Corps.
 Sebelumnya, pengiriman program relawan ini dilakukan oleh tiga departemen yang berbeda. Untuk meningkatkan efektivitas, Pada tahun 2009, pemerintah Korea menyatukan program relawan tersebut ke dalam satu nama "WFK". Pada 2010, dua lagi program pengiriman relawan bergabung dalam WFK. Lebih dari 20.000 WFK relawan akan dikirim 2009-2013. Mereka akan memberikan kontribusi pada pembangunan sosial ekonomi negara-negara berkembang dan menyebarkan citra baik Korea.
 ## Kerjasama Masyarakat Sipil
-Program ini dirancang untuk memberikan bantuan bagi organisasi masyarakat yang melakukan kegiatan bantuan pembangunan luar negeri. Tujuannya tujuan untuk mengurangi kemiskinan dan meningkatkan kesejahteraan. Program kerjasama berbasis masyarakat sipil ini melengkapi Bantuan Pembangunan Resmi yang diterapkan pada proyek-proyek pemerintah. KOICA juga mendukung proyek-proyek di daerah di mana proyek-proyek tersebut tidak mungkin terjadi pada tingkat antar-pemerintah. Selain itu juga terdapat proyek-proyek yang berfokus pada masalah lokal, dengan tujuan untuk meningkatkan kondisi kehidupan (pendidikan, pelayanan medis, dan pendapatan) dari penduduk lokal di negara berkembang .
+Program ini dirancang untuk memberikan bantuan bagi organisasi masyarakat yang melakukan kegiatan bantuan pembangunan luar negeri. Tujuannya tujuan untuk mengurangi kemiskinan dan meningkatkan kesejahteraan. Program kerjasama berbasis masyarakat sipil ini melengkapi Bantuan Pembangunan Resmi yang diterapkan pada proyek-proyek pemerintah. KOICA juga mendukung proyek-proyek di daerah di mana proyek-proyek tersebut tidak mungkin terjadi pada tingkat antar-pemerintah. Selain itu juga terdapat proyek-proyek yang berfokus pada masalah lokal, dengan tujuan untuk meningkatkan kondisi kehidupan (pendidikan, pelayanan medis, dan pendapatan) dari penduduk lokal di negara berkembang.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Korea_International_Cooperation_Agency

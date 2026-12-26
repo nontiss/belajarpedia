@@ -1,11 +1,11 @@
 ---
 title: Persatuan Islam Tionghoa Indonesia
 category: Organisasi Islam di Indonesia
-summary: Persatuan Islam Tionghoa Indonesia (disingkat PITI ) adalah organisasi Islam berbasis etnis Tionghoa di Indonesia yang berorientasi pada integrasi keislaman, budaya Tionghoa, dan kebangsaan Indonesia.
-tags: organisasi islam di indonesia, tionghoa-indonesia, sejarah tionghoa-indonesia, persatuan, islam
+summary: Persatuan Islam Tionghoa Indonesia (disingkat PITI) adalah organisasi Islam berbasis etnis Tionghoa di Indonesia yang berorientasi pada integrasi keislaman, budaya Tionghoa, dan kebangsaan Indonesia.
+tags: tionghoa-indonesia, sejarah tionghoa-indonesia, persatuan, islam
 ---
 
-Persatuan Islam Tionghoa Indonesia (disingkat PITI ) adalah organisasi Islam berbasis etnis Tionghoa di Indonesia yang berorientasi pada integrasi keislaman, budaya Tionghoa, dan kebangsaan Indonesia. PITI berperan sebagai ruang persatuan, dakwah, dan pengembangan sosial-ekonomi, dengan menekankan nilai Islam moderat, inklusif, dan toleran.
+Persatuan Islam Tionghoa Indonesia (disingkat PITI) adalah organisasi Islam berbasis etnis Tionghoa di Indonesia yang berorientasi pada integrasi keislaman, budaya Tionghoa, dan kebangsaan Indonesia. PITI berperan sebagai ruang persatuan, dakwah, dan pengembangan sosial-ekonomi, dengan menekankan nilai Islam moderat, inklusif, dan toleran.
 ## Sejarah
 Persatuan Islam Tionghoa Indonesia (PITI) adalah organisasi kemasyarakatan Islam yang mewadahi umat Islam keturunan Tionghoa di Indonesia. Organisasi ini bergerak di bidang dakwah, pendidikan keislaman, pembinaan mualaf, serta kegiatan sosial kemasyarakatan, dengan tujuan memperkuat peran Muslim Tionghoa dalam kehidupan berbangsa dan bernegara.
 PITI didirikan di Jakarta pada 14 April 1961. Organisasi ini antara lain didirikan oleh Abdul Karim Oei Tjeng Hien, Abdusomad Yap A Siong, dan Kho Goan Tjin. PITI merupakan hasil penggabungan dua organisasi, yaitu Persatuan Islam Tionghoa (PIT) yang dipimpin Abdusomad Yap A Siong dan Persaudaraan Muslim Tionghoa (PMT) yang dipimpin Kho Goan Tjin. Sebelum penggabungan tersebut, PIT dan PMT telah berdiri di berbagai wilayah di Sumatra, antara lain Sumatra Utara, Sumatra Barat, Riau, Kepulauan Riau, Jambi, Bengkulu, Sumatra Selatan, dan Lampung. Pada masa itu, kedua organisasi masih bersifat lokal sehingga keberadaannya belum banyak dikenal secara luas, baik oleh masyarakat Muslim Tionghoa maupun masyarakat Muslim Indonesia secara umum. Untuk memperkuat ukhuwah Islamiyah di kalangan Muslim Tionghoa, PIT dan PMT kemudian memusatkan kegiatannya di Jakarta dan bergabung dalam satu organisasi, yaitu PITI.

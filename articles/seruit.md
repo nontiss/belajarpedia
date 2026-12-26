@@ -2,15 +2,15 @@
 title: Seruit
 category: Hidangan Lampung
 summary: Seruit adalah makanan tradisional Lampung yang terdiri atas ikan yang diolah dengan cara dibakar, digoreng, atau dimasak dengan cara lain, kemudian disantap bersama sambal, tempoyak, buah-buahan, dan berbagai jenis lalapan.
-tags: hidangan lampung, hidangan ikan indonesia, warisan budaya takbenda indonesia, seruit
+tags: hidangan ikan indonesia, warisan budaya takbenda indonesia, seruit
 ---
 
-Seruit adalah makanan tradisional Lampung yang terdiri atas ikan yang diolah dengan cara dibakar, digoreng, atau dimasak dengan cara lain, kemudian disantap bersama sambal, tempoyak, buah-buahan, dan berbagai jenis lalapan. Seruit tidak hanya merujuk pada komposisi makanan, tetapi juga berkaitan dengan praktik makan bersama yang dalam masyarakat Lampung dikenal sebagai nyeruit .
+Seruit adalah makanan tradisional Lampung yang terdiri atas ikan yang diolah dengan cara dibakar, digoreng, atau dimasak dengan cara lain, kemudian disantap bersama sambal, tempoyak, buah-buahan, dan berbagai jenis lalapan. Seruit tidak hanya merujuk pada komposisi makanan, tetapi juga berkaitan dengan praktik makan bersama yang dalam masyarakat Lampung dikenal sebagai nyeruit.
 Dalam penerapannya, penggunaan bahan serta teknik penyajian Seruit memiliki variasi yang berbeda-beda sesuai dengan kebiasaan masyarakat masing-masing daerah. Ikan yang digunakan antara lain ikan air tawar seperti ikan nila, baung, patin, dan belida. Sambalnya dapat menggunakan cabai, terasi, tomat rampai, bawang, serta bahan lain seperti tempoyak atau mangga. Lalapan dan sayuran pelengkap juga menjadi bagian dari hidangan.
 Seruit ditetapkan sebagai salah satu Warisan Budaya Takbenda Indonesia dari Lampung pada tahun 2015.
 ## Istilah
 Dalam konteks kuliner Lampung, istilah nyeruit digunakan untuk menyebut kegiatan menikmati Seruit secara bersama-sama. Praktik tersebut tidak hanya berkaitan dengan makanan, tetapi juga dengan hubungan sosial antarkeluarga, kerabat, dan anggota masyarakat.
-Dalam penelitian terbaru mengenai Seruit, proses mencampur bahan disebut pijok-pijok , sedangkan kegiatan makan bersama disebut nyeruit . Kedua praktik tersebut menjadi bagian penting dari karakter Seruit sebagai tradisi kuliner Lampung.
+Dalam penelitian terbaru mengenai Seruit, proses mencampur bahan disebut pijok-pijok, sedangkan kegiatan makan bersama disebut nyeruit. Kedua praktik tersebut menjadi bagian penting dari karakter Seruit sebagai tradisi kuliner Lampung.
 ## Bahan
 Bahan utama Seruit adalah ikan. Jenis ikan yang digunakan dapat berbeda menurut daerah dan ketersediaan bahan. Penelitian mengenai Seruit di Lampung mencatat penggunaan ikan nila, baung, patin, dan belida, serta jenis ikan lainnya.
 Ikan dapat diolah dengan berbagai cara, antara lain dibakar, digoreng, atau dipepes. Dengan demikian, penggunaan ikan bakar merupakan salah satu bentuk penyajian Seruit, bukan satu-satunya cara pengolahan.
@@ -18,7 +18,7 @@ Sambal merupakan komponen penting dalam Seruit. Bahan sambal yang umum digunakan
 Lalapan dan sayuran juga disajikan sebagai pelengkap. Jenisnya dapat mencakup terung, mentimun, kemangi, daun singkong, petai, jengkol, kol, serta berbagai sayuran lain yang tersedia secara lokal.
 ## Pembuatan
 Pembuatan Seruit terdiri atas beberapa tahap yang dapat berbeda menurut resep dan kebiasaan daerah. Ikan terlebih dahulu dibersihkan dan kemudian diolah dengan cara dibakar, digoreng, atau dimasak dengan teknik lainnya.
-Sambal dibuat dengan menghaluskan cabai dan bahan lainnya. Tempoyak atau buah seperti mangga dapat ditambahkan sesuai dengan jenis Seruit yang dibuat. Ikan kemudian dicampurkan dengan sambal dan bahan pelengkap melalui proses yang dalam sejumlah penelitian disebut pijok-pijok .
+Sambal dibuat dengan menghaluskan cabai dan bahan lainnya. Tempoyak atau buah seperti mangga dapat ditambahkan sesuai dengan jenis Seruit yang dibuat. Ikan kemudian dicampurkan dengan sambal dan bahan pelengkap melalui proses yang dalam sejumlah penelitian disebut pijok-pijok.
 Setelah tercampur, Seruit dapat langsung disantap bersama lalapan dan makanan pendamping lainnya. Cara mencampur bahan dan cara makan dapat berbeda antara satu kelompok masyarakat dengan kelompok lainnya.
 ## Variasi
 Seruit tidak memiliki satu resep tunggal yang berlaku di seluruh Lampung. Variasi dapat muncul pada jenis ikan, teknik pengolahan ikan, jenis sambal, buah yang digunakan, serta sayuran pelengkap.

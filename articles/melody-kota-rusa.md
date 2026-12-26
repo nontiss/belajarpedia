@@ -2,7 +2,7 @@
 title: Melody Kota Rusa
 category: Film berbahasa Indonesia
 summary: Melody Kota Rusa adalah film komersial pertama yang dibuat di kota Merauke, Papua.
-tags: film berbahasa indonesia, film indonesia tahun 2010, melody
+tags: film indonesia tahun 2010, melody
 ---
 
 Melody Kota Rusa adalah film komersial pertama yang dibuat di kota Merauke, Papua. Dibuat oleh 2 bersaudara putra kelahiran Muting sebuah desa kecil di daerah perbatasan Indonesia - Papua Nugini, wilayah Kabupaten Merauke, Iwan memproduseri film ini sedangkan Acho sebagai sutradaranya.
@@ -31,8 +31,8 @@ Untunglah Suroso berhasil memberikan pernyataan yang membuat mereka terharu bahw
 Semenjak bergabungnya Suroso, terjadi akulturasi budaya di dalam musik mereka. Suroso berhasil memasukkan unsur irama dangdut ke dalam lagu lagu mereka sehingga lebih enak didengar. Dan latihan mereka pun menjadi lebih bersemangat setiap harinya.
 Suasana hati mereka menjadi senang ketika mendengar sebuah berita bahwa Bapak Bupati Merauke mengundang mereka untuk tampil dalam sebuah pagelaran seni besar di kota Merauke bahkan 3 terbaiknya akan dibuatkan album rekaman. Maka berangkatlah mereka menuju ke kota Merauke untuk menjemput impiannya. Dengan bekal uang yang terkumpul selama ini mereka berhasil tiba di kota merauke dengan penuh perjuangan di jalan.
 Namun kembali sebuah musibah menimpa mereka hanya gara gara Dodi dan Yosep yang tukang mabok membuat mereka terlibat sebuah perkelahian besar dipusat Kota Merauke. Uang mereka juga hilang karena dompet Enob jatuh saat berkelahi. Akibat perkelahian itu, mereka semua ditangkap polisi.
-Apakah mereka akan berhasil naik panggung di Hasanab Sai dan mewujudkan impian mereka di kota Merauke ?
-Dan di manakah tempat yang dimaksud Kota Rusa itu dalam film ini ?
+Apakah mereka akan berhasil naik panggung di Hasanab Sai dan mewujudkan impian mereka di kota Merauke?
+Dan di manakah tempat yang dimaksud Kota Rusa itu dalam film ini?
 ## Catatan kaki
 - Arafura News (Hal. 3 edisi Jumat 20 November 2010) "Film Melody Kota Rusa siap launching"
 - Arafura News (Hal. 5 edisi Jumat 15 Januari 2010) "Tiket Melody Kota Rusa diserbu penonton"
@@ -41,9 +41,9 @@ Dan di manakah tempat yang dimaksud Kota Rusa itu dalam film ini ?
 - Arafura News (Hal. 5 edisi Jumat 19 Februari 2010) "Sponsori MKR, penjualan Aqlaa meningkat"
 - Arafura News (Hal. 3 edisi Jumat 29 Januari 2010) "Penonton membludak tidak berarti raih untung"
 - Arafura News (Hal. 5 edisi Selasa 26 Januari 2010) " MKR Siap gandeng produser Ibu kota"
-- Tabloid Merauke Ekpress ( edisi Bulan November 2009)"Melody Kota Rusa Garapan Duo Saudara"
+- Tabloid Merauke Ekpress (edisi Bulan November 2009)"Melody Kota Rusa Garapan Duo Saudara"
 - Tabloid Musamus edisi 149 Februari 2010 Hal. 11 "Dua sejoli dilirik produser Jakarta"
-- Papua Pos (Hal. 3 edisi Senin 26 Januari 2010) "Ketika Sinema Gaya Papua ditampilkan !"
+- Papua Pos (Hal. 3 edisi Senin 26 Januari 2010) "Ketika Sinema Gaya Papua ditampilkan!"
 - Papua Pos (Hal. 3 edisi 2 Februari 2010) " Acho dielus, Acho ditantang pasca penayangan MKR"
 - Papua Selatan Pos (Hal. 8 edisi Senin 18 Januari 2010)
 

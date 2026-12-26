@@ -2,7 +2,7 @@
 title: Gravimetri (kimia)
 category: Kimia
 summary: Gravimetri dalam ilmu kimia merupakan salah satu metode kimia analitik untuk menentukan kuantitas suatu zat atau komponen yang telah diketahui dengan cara mengukur berat komponen dalam keadaan murni setelah melalui proses pemisahan.
-tags: kimia, kimia analisis, gravimetri
+tags: kimia analisis, gravimetri
 ---
 
 Gravimetri dalam ilmu kimia merupakan salah satu metode kimia analitik untuk menentukan kuantitas suatu zat atau komponen yang telah diketahui dengan cara mengukur berat komponen dalam keadaan murni setelah melalui proses pemisahan. Analisis gravimetri melibatkan proses isolasi dan pengukuran berat suatu unsur atau senyawa tertentu. Metode gravimetri memakan waktu yang cukup lama, adanya pengotor pada konstituen dapat diuji dan bila perlu faktor-faktor koreksi dapat digunakan.
@@ -22,17 +22,17 @@ Air amonia ditambahkan ke larutan garam besi, hidroksida yang diendapkan (bentuk
 - (reaksi dasar amonia)
 - (bentuk presipitasi)
 - (bentuk penimbangan)
-Massa yang dicari dari elemen yang akan ditentukan (dalam contoh besi kami) sebanding dengan massa seimbang A dari bentuk penimbangan (di sini ). Faktor proporsionalitas (faktor gravimetri) menunjukkan proporsi di mana massa a terkandung dalam massa seimbang A.
+Massa yang dicari dari elemen yang akan ditentukan (dalam contoh besi kami) sebanding dengan massa seimbang A dari bentuk penimbangan (di sini). Faktor proporsionalitas (faktor gravimetri) menunjukkan proporsi di mana massa a terkandung dalam massa seimbang A.
 Dari massa seimbang hasil dari perkalian dengan faktor massa a dari elemen yang akan ditentukan.
-- bzw. .
-berisi rasio massa molar elemen yang akan ditentukan, , dengan massa molar panci penimbang, . Selain itu, juga harus memperhitungkan "seberapa sering" satuan rumus zat yang dicari pada akhirnya ditemukan dalam bentuk penimbangan per satuan rumus. Dalam contoh ini ada 2 atom besi per unit formula dari produk penimbangan. Ini diungkapkan oleh koefisien stoikiometrik k, di sini k = 2:
+- bzw..
+berisi rasio massa molar elemen yang akan ditentukan, dengan massa molar panci penimbang,. Selain itu, juga harus memperhitungkan "seberapa sering" satuan rumus zat yang dicari pada akhirnya ditemukan dalam bentuk penimbangan per satuan rumus. Dalam contoh ini ada 2 atom besi per unit formula dari produk penimbangan. Ini diungkapkan oleh koefisien stoikiometrik k, di sini k = 2:
 di mana k adalah koefisien stoikiometrik, berat molekul zat yang Anda cari berat molekul wajan.
 Dalam contoh kami, kami menganggap bahwa kami memiliki berat 1,25 g Fe2O3. Berapa banyak zat besi yang awalnya mengandung larutan garam Fe (III) kami?
 Penyisipan
-- A = m( )= 1,25 g
+- A = m= 1,25 g
 - k = 2
 - = M(Fe) = 55,845 g/mol
-- = M( ) = 159,69 g/mol
+- = M = 159,69 g/mol
 menghasilkan:
 a = m (Fe) = 0,874 g.
 Ini berarti bahwa larutan garam Fe (III) mengandung 874 mg zat besi.
@@ -44,7 +44,7 @@ Larutan alkohol dimetilglioksim ditambahkan tetes demi tetes ke dalam larutan sa
 ## Metode gravimetri untuk pengukuran kadar air
 Metode yang paling umum digunakan untuk mengukur kadar air sampel material adalah metode gravimetri. Kadar air dari sampel bahan ditentukan oleh penurunan berat badan selama pengeringan.
 Sampel bahan dikemas kedap udara setelah ditimbang dan ditimbang. Sampel kemudian dikeringkan dalam oven pengeringan sekitar 105 °C sampai berat konstan tercapai selama penimbangan berturut-turut. Waktu dan suhu pengeringan tergantung pada bahan dan ditentukan dalam standar yang relevan. Tidak ada air yang terikat secara kimia mungkin dilepaskan selama pengeringan. Oleh karena itu suhu pengeringan gipsum hanya 40 °C. Setelah kering, sampel material ditimbang lagi. Kadar air dari sampel bahan dapat ditentukan dari perbedaan dalam penimbangan.
-Kadar air gravimetrik hasil dari massa sampel basah dan massa sampel kering :
+Kadar air gravimetrik hasil dari massa sampel basah dan massa sampel kering:
 ## Kelebihan
 Prosedur untuk mengambil sampel dan prosedur pengeringan diakui sebagai metode referensi. Banyak metode lain dibandingkan dengan metode ini atau metode tidak langsung dikalibrasi. Kelebihan dari metode ini adalah penanganan yang relatif sederhana dan akurasi yang umumnya baik
 ## Kekurangan

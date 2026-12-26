@@ -1,11 +1,11 @@
 ---
 title: The Manchurian Candidate (1962 film)
 category: 1962 films
-summary: The Manchurian Candidate is a 1962 American psychological political thriller film directed and produced by John Frankenheimer. The screenplay is by George Axelrod, based on the 1959 Richard Condon novel The Manchurian Candidate .
-tags: 1962 films, 1962 spy films, 1960s psychological thriller films, manchurian, candidate
+summary: The Manchurian Candidate is a 1962 American psychological political thriller film directed and produced by John Frankenheimer. The screenplay is by George Axelrod, based on the 1959 Richard Condon novel The Manchurian Candidate.
+tags: 1962 spy films, 1960s psychological thriller films, manchurian, candidate
 ---
 
-The Manchurian Candidate is a 1962 American psychological political thriller film directed and produced by John Frankenheimer. The screenplay is by George Axelrod, based on the 1959 Richard Condon novel The Manchurian Candidate . The film's leading actors are Frank Sinatra, Laurence Harvey, and Janet Leigh, with co-stars Angela Lansbury, Henry Silva, and James Gregory.
+The Manchurian Candidate is a 1962 American psychological political thriller film directed and produced by John Frankenheimer. The screenplay is by George Axelrod, based on the 1959 Richard Condon novel The Manchurian Candidate. The film's leading actors are Frank Sinatra, Laurence Harvey, and Janet Leigh, with co-stars Angela Lansbury, Henry Silva, and James Gregory.
 The plot centers on Korean War veteran Raymond Shaw, part of a prominent political family. Shaw is brainwashed by communists after his Army platoon is captured. He returns to civilian life in the United States, where he becomes an unwitting assassin in an international communist conspiracy. The group, which includes representatives of the People’s Republic of China and the Soviet Union, plans to assassinate the presidential nominee of an American political party, with the death leading to the overthrow of the U.S. government.
 The film was released in the United States on October 24, 1962, at the height of U.S.–Soviet hostility during the Cuban Missile Crisis. It was widely acclaimed by Western critics and was nominated for two Academy Awards: Best Supporting Actress (Angela Lansbury) and Best Editing. Lansbury also won the Golden Globe Award for Best Supporting Actress. It was selected in 1994 for preservation in the United States National Film Registry by the Library of Congress as being "culturally, historically, or aesthetically significant".
 ## Plot

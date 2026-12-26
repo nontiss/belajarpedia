@@ -1,12 +1,12 @@
 ---
 title: Tanda tangan
 category: Metode autentikasi
-summary: Tanda tangan ( , berasal dari Latin: signare yang berarti "tanda") atau Singnatur atau juga Teken adalah tulisan tangan yang kadang diberi gaya tulisan tertentu dari nama seseorang atau tanda identifikasi lainnya yang ditulis di dokumen seb
-tags: metode autentikasi, tanda identitas, biometrika, tanda, tangan
+summary: Tanda tangan (berasal dari Latin: signare yang berarti "tanda") atau Singnatur atau juga Teken adalah tulisan tangan yang kadang diberi gaya tulisan tertentu dari nama seseorang atau tanda identifikasi lainnya yang ditulis di dokumen seb
+tags: tanda identitas, biometrika, tanda, tangan
 ---
 
-Tanda tangan ( , berasal dari Latin: signare yang berarti "tanda") atau Singnatur atau juga Teken adalah tulisan tangan yang kadang diberi gaya tulisan tertentu dari nama seseorang atau tanda identifikasi lainnya yang ditulis di dokumen sebagai sebuah bukti dari identitas dan kemauan. Tanda tangan atau Singnatur berlaku sebagai segel.
-Terdapat pula tanda tangan yang diperpendek disebut paraf . Dalam beberapa kasus, hal itu sudah sah.
+Tanda tangan (berasal dari Latin: signare yang berarti "tanda") atau Singnatur atau juga Teken adalah tulisan tangan yang kadang diberi gaya tulisan tertentu dari nama seseorang atau tanda identifikasi lainnya yang ditulis di dokumen sebagai sebuah bukti dari identitas dan kemauan. Tanda tangan atau Singnatur berlaku sebagai segel.
+Terdapat pula tanda tangan yang diperpendek disebut paraf. Dalam beberapa kasus, hal itu sudah sah.
 ## Sejarah
 ## Zaman Kuno
 Tanda tangan pertama kali muncul dalam bentuk simbol atau cap pribadi yang digunakan oleh orang Mesir kuno dan masyarakat Mesopotamia. Dalam budaya Mesir, orang-orang menggunakan cap pribadi yang terbuat dari segel untuk menandai barang-barang pribadi atau dokumen penting, sering kali dengan menorehkan simbol atau gambar tertentu yang menggambarkan identitas atau status mereka.

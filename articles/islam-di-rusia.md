@@ -2,7 +2,7 @@
 title: Islam di Rusia
 category: Islam di Rusia
 summary: Islam di Rusia adalah agama minoritas. Menurut Departemen Luar Negeri Amerika Serika t per 2017, jumlah muslim di Rusia adalah 14 juta jiwa atau hampir 10 persen dari populasi Rusia.
-tags: islam di rusia, islam, rusia
+tags: islam, rusia
 ---
 
 Islam di Rusia adalah agama minoritas. Menurut Departemen Luar Negeri Amerika Serika t per 2017, jumlah muslim di Rusia adalah 14 juta jiwa atau hampir 10 persen dari populasi Rusia. Menurut Mufti Agung Rusia, Rawil Gaynetdin, jumlah muslim di Rusia adalah 25 juta jiwa per tahun 2018. Untuk pertama kalinya dalam sejarah Rusia, pemimpin Rusia (Vladimir Putin) memasukkan menteri Muslim dalam kabinetnya dan mengakui eksistensi Muslim Rusia.
@@ -12,7 +12,7 @@ Kievan Rus juga telah mendapat kesempatan untuk memeluk Islam dari misionaris Vo
 Mayoritas Muslim di Rusia mengikuti ajaran Islam Sunni. Dalam beberapa kawasan, terutama di Dagestan dan Chechnya, ada tradisi Sufisme, yang diwakili oleh tarekat Naqsyabandi dan Shazili yang dipimpin oleh Shaykh Said Afandi al-Chirkawi ad-Daghestani.
 Amalan sufi memberikan orang Kaukasus semangat kuat untuk menolak tekanan orang asing, dan telah menjadi legenda di antara pasukan Rusia yang melawan orang Kaukasus pada zaman Tsar. Orang Azeri menganut Syiah, pada saat mereka bukanlah merupakan rakyat Uni Soviet, banyak orang Azeri yang merantau ke Rusia untuk mencari pekerjaan.
 Qur'an pertama yang dicetak diterbitkan di Kazan, Rusia pada 1801. Satu lagi fenomena yang terjadi adalah gerakan Wäisi.
-Pada era 1990-an, jumlah percetakan risalah Islam telah meningkat. Antaranya ialah beberapa buah majalah dalam bahasa Rusia, "Ислам" (transliteration: Islam ), "Эхо Кавказа" ( Ekho Kavkaza ) dan "Исламский вестник" ( Islamsky Vestnik ), dan beberapa suratkhabar berbahasa Rusia seperti "Ассалам" ( Assalam ), dan "Нуруль Ислам" ( Nurul Islam ), yang diterbitkan di Makhachkala, Dagestan.
+Pada era 1990-an, jumlah percetakan risalah Islam telah meningkat. Antaranya ialah beberapa buah majalah dalam bahasa Rusia, "Ислам" (transliteration: Islam), "Эхо Кавказа" (Ekho Kavkaza) dan "Исламский вестник" (Islamsky Vestnik), dan beberapa suratkhabar berbahasa Rusia seperti "Ассалам" (Assalam), dan "Нуруль Ислам" (Nurul Islam), yang diterbitkan di Makhachkala, Dagestan.
 ## Demografi
 Menurut United States Department of State, terdapat sekitar 25 - 31 juta jumlah penduduk Muslim di Rusia, sekurang-kurangnya 29-41 persen jumlah penduduk negara ini dan membentukkan agama mayoritas yang terbesar. Masyarakat besar Islam dikonsentrasikan di antara warga negara minoritas yang tinggal di antara Laut Hitam dan Laut Kaspia: Avar, Adyghe, Balkar, Nogai, Orang Chechnya, Circassian, Ingush, Kabardin, Karachay, dan banyak bilangan warga negara Dagestan. Di Volga Basin tengah ada penduduk besar Tatar dan Bashkir, kebanyakan mereka Muslim. Banyak Muslim juga tinggal di Perm Krai dan Ulyanovsk, Samara, Nizhny Novgorod, Moscow, Tyumen, dan Leningrad Oblast (kebanyakannya kaum Tatar).
 Misalnya, saat ini terdapat lebih dari dua juta penduduk beragama Islam di Moskow.

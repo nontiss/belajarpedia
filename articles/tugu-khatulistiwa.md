@@ -1,11 +1,11 @@
 ---
 title: Tugu Khatulistiwa
 category: Monumen di Kalimantan Barat
-summary: Tugu Khatulistiwa ( ) adalah sebuah bangunan yang berfungsi sebagai penanda area atau titik yang dilewati garis khatulistiwa.
-tags: monumen di kalimantan barat, bangunan dan struktur di kota pontianak, markah tanah di indonesia, khatulistiwa
+summary: Tugu Khatulistiwa adalah sebuah bangunan yang berfungsi sebagai penanda area atau titik yang dilewati garis khatulistiwa.
+tags: bangunan dan struktur di kota pontianak, markah tanah di indonesia, khatulistiwa
 ---
 
-Tugu Khatulistiwa ( ) adalah sebuah bangunan yang berfungsi sebagai penanda area atau titik yang dilewati garis khatulistiwa. Tugu ini juga merupakan salah satu tempat bersejarah yang terdapat di Kalimantan Barat, serta menjadi objek wisata di Kota Pontianak. Selain sebagai tempat wisata, tugu ini berfungsi sebagai sumber pembelajaran karena merupakan lokasi penelitian astronomi dan juga untuk wisata edukasi.
+Tugu Khatulistiwa adalah sebuah bangunan yang berfungsi sebagai penanda area atau titik yang dilewati garis khatulistiwa. Tugu ini juga merupakan salah satu tempat bersejarah yang terdapat di Kalimantan Barat, serta menjadi objek wisata di Kota Pontianak. Selain sebagai tempat wisata, tugu ini berfungsi sebagai sumber pembelajaran karena merupakan lokasi penelitian astronomi dan juga untuk wisata edukasi.
 Tugu ini berada di Jalan Khatulistiwa, Pontianak Utara, Provinsi Kalimantan Barat. Lokasinya berada sekitar 3 km dari pusat Kota Pontianak, ke arah Kota Mempawah dan Singkawang.
 ## Sejarah
 Sejarah mengenai pembangunan tugu ini dapat dibaca pada catatan yang terdapat di dalam gedung. Berdasarkan catatan yang diperoleh pada tahun 1941 dari V. en. W oleh Opzichter Wiese dikutip dari Bijdragen tot de geographie dari Chef Van den topographischen dienst in Nederlandsch-Indië: Den 31 sten Maart 1928 telah datang di Pontianak satu ekspedisi Internasional yang dipimpin oleh seorang ahli Geografi berkebangsaan Belanda untuk menentukan titik/tonggak garis equator di Kota Pontianak dengan konstruksi sebagai berikut:

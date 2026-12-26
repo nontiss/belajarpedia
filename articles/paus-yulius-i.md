@@ -2,7 +2,7 @@
 title: Paus Yulius I
 category: Pemimpin agama Katolik
 summary: Paus Yulius I adalah pemimpin Gereja Katolik Roma yang menjabat sebagai paus dari tahun 337 hingga 352.
-tags: pemimpin agama katolik, paus, yulius
+tags: paus, yulius
 ---
 
 Paus Yulius I adalah pemimpin Gereja Katolik Roma yang menjabat sebagai paus dari tahun 337 hingga 352. Ia lahir di Roma, sekitar awal abad ke-4, pada masa ketika Kekristenan mulai mendapatkan kebebasan untuk berkembang di Kekaisaran Romawi. Informasi mengenai masa muda Yulius tidak banyak tercatat, tetapi ia dikenal sebagai seorang yang beriman teguh dan memiliki pengetahuan mendalam tentang ajaran Kristus.
@@ -17,7 +17,7 @@ Selain menangani isu doktrin, Paus Yulius I juga dikenal karena kontribusinya da
 Paus Yulius mendorong perayaan hari raya Natal pada tanggal 25 Desember sebagai peringatan kelahiran Kristus, menggantikan tradisi pagan yang sebelumnya dirayakan pada waktu yang sama. Penetapan ini bertujuan untuk memperkuat identitas Kristen dalam kehidupan masyarakat.
 Terdapat klaim yang salah, yang menyatakan bahwa Paus Yulius menetapkan tanggal tersebut setelah Patriarkh Sirilus dari Yerusalem meminta kepastian atas tanggal kelahiran Yesus. Bukti terkait klaim tersebut ada pada sebuah catatan yang tersimpan di Roma.
 ## Akhir Hidup dan Warisan
-Paus Yulius I meninggal dunia pada tanggal 12 April 352. Ia dimakamkan di Pemakaman Kalepodius di Via Aurelia , Roma. Setelah wafat, Yulius dihormati sebagai santo oleh Gereja Katolik, dengan hari peringatannya jatuh pada tanggal 12 April.
+Paus Yulius I meninggal dunia pada tanggal 12 April 352. Ia dimakamkan di Pemakaman Kalepodius di Via Aurelia, Roma. Setelah wafat, Yulius dihormati sebagai santo oleh Gereja Katolik, dengan hari peringatannya jatuh pada tanggal 12 April.
 Kepemimpinan Paus Yulius I meninggalkan warisan penting dalam sejarah Gereja, terutama dalam hal pembelaan terhadap ajaran Ortodoks dan penguatan otoritas paus sebagai pemimpin tertinggi umat Kristen. Ia dikenang sebagai seorang gembala yang setia kepada Kristus dan sebagai pembela iman yang teguh dalam menghadapi tantangan besar pada zamannya.
 ## Lihat juga
 - Daftar orang suci Katolik

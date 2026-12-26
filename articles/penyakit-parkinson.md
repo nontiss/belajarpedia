@@ -1,11 +1,11 @@
 ---
 title: Penyakit Parkinson
 category: Penyakit saraf
-summary: Penyakit Parkinson ( ) adalah penyakit degeneratif saraf yang pertama ditemukan pada tahun 1817 ( An Essay on the Shaking Palsy ) oleh Dr.
-tags: penyakit saraf, cacat sitoskeletal, penyakit yang dinamai berdasarkan penemunya, penyakit, parkinson
+summary: Penyakit Parkinson adalah penyakit degeneratif saraf yang pertama ditemukan pada tahun 1817 (An Essay on the Shaking Palsy) oleh Dr.
+tags: cacat sitoskeletal, penyakit yang dinamai berdasarkan penemunya, penyakit, parkinson
 ---
 
-Penyakit Parkinson ( ) adalah penyakit degeneratif saraf yang pertama ditemukan pada tahun 1817 ( An Essay on the Shaking Palsy ) oleh Dr. James Parkinson dengan gejala yang paling sering dijumpai adalah adanya tremor pada saat beristirahat di satu sisi badan, kemudian kesulitan untuk memulai pergerakan dan kekakuan otot. Parkinson menyerang sekitar 1 di antara 250 orang yang berusia di atas 40 tahun dan sekitar 1 dari 100 orang yang berusia di atas 65 tahun. Parkinson primer disebabkan berkurangnya dopamin, karena bertambahnya usia, sedangkan Parkinson sekunder disebabkan terhambatnya pengaliran dopamin yang bisa saja disebabkan oleh tumor, stroke, gangguan pembuluh darah dan trauma.
+Penyakit Parkinson adalah penyakit degeneratif saraf yang pertama ditemukan pada tahun 1817 (An Essay on the Shaking Palsy) oleh Dr. James Parkinson dengan gejala yang paling sering dijumpai adalah adanya tremor pada saat beristirahat di satu sisi badan, kemudian kesulitan untuk memulai pergerakan dan kekakuan otot. Parkinson menyerang sekitar 1 di antara 250 orang yang berusia di atas 40 tahun dan sekitar 1 dari 100 orang yang berusia di atas 65 tahun. Parkinson primer disebabkan berkurangnya dopamin, karena bertambahnya usia, sedangkan Parkinson sekunder disebabkan terhambatnya pengaliran dopamin yang bisa saja disebabkan oleh tumor, stroke, gangguan pembuluh darah dan trauma.
 ## Patofisiologi
 Penyebab terjadinya penyakit Parkinson adalah kurangnya jumlah neurotransmitter dopamin di dalam susunan saraf.
 Jika otak memerintahkan suatu aktivitas (misalnya mengangkat lengan), maka sel-sel saraf di dalam ganglia basalis akan membantu menghaluskan gerakan tersebut dan mengatur perubahan sikap tubuh.

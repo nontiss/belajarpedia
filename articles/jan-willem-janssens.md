@@ -1,11 +1,11 @@
 ---
 title: Jan Willem Janssens
 category: Gubernur Jenderal Hindia Belanda
-summary: Jan Willem Janssens ( ) adalah Gubernur-Jenderal Hindia Belanda yang ke-37. Dia menggantikan Herman Willem Daendels pada tanggal 20 Februari 1811 dan tiba di Istana Bogor (Buitenzorg) pada tanggal 15 Mei 1811.
-tags: gubernur jenderal hindia belanda, gubernur koloni tanjung belanda, menteri belanda, willem, janssens
+summary: Jan Willem Janssens adalah Gubernur-Jenderal Hindia Belanda yang ke-37. Dia menggantikan Herman Willem Daendels pada tanggal 20 Februari 1811 dan tiba di Istana Bogor (Buitenzorg) pada tanggal 15 Mei 1811.
+tags: gubernur koloni tanjung belanda, menteri belanda, willem, janssens
 ---
 
-Jan Willem Janssens ( ) adalah Gubernur-Jenderal Hindia Belanda yang ke-37. Dia menggantikan Herman Willem Daendels pada tanggal 20 Februari 1811 dan tiba di Istana Bogor (Buitenzorg) pada tanggal 15 Mei 1811.
+Jan Willem Janssens adalah Gubernur-Jenderal Hindia Belanda yang ke-37. Dia menggantikan Herman Willem Daendels pada tanggal 20 Februari 1811 dan tiba di Istana Bogor (Buitenzorg) pada tanggal 15 Mei 1811.
 Lahir di Nijmegen, Belanda, ia memulai karier militernya di usia kesembilan ketika ia menjadi kadet di tentara Belanda. Pada tahun 1793, karier militernya meningkat pesat dan di awal Revolusi Prancis, ia meraih jabatan kolonel, di mana ia terluka dalam pertempuran.
 ## Kehidupan awal
 Jan Willem Janssens lahir pada 12 Oktober 1762 di kota Nijmegen, di bagian timur Republik Belanda. Ia memulai karier militernya sebagai kadet di Resimen Infanteri 'Van Aylva' Angkatan Darat Belanda pada 1771 saat baru berusia sembilan tahun. Saat ia berusia 11 tahun, resimen itu berganti nama menjadi 'Van Burmania' dan Janssens pun resmi berkarier di militer.

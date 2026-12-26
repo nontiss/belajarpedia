@@ -2,12 +2,12 @@
 title: Amicable numbers
 category: Arithmetic dynamics
 summary: In mathematics, amicable numbers are two different natural numbers related in such a way that the sum of the proper divisors of each is equal to the other number.
-tags: arithmetic dynamics, divisor function, integer sequences, amicable, numbers
+tags: divisor function, integer sequences, amicable, numbers
 ---
 
-In mathematics, amicable numbers are two different natural numbers related in such a way that the sum of the proper divisors of each is equal to the other number. That is, s ( a )= b and s ( b )= a , where s ( n )=σ( n ) − n is equal to the sum of positive divisors of n except n itself (see also divisor function).
+In mathematics, amicable numbers are two different natural numbers related in such a way that the sum of the proper divisors of each is equal to the other number. That is, s (a)= b and s (b)= a, where s (n)=σ( n) − n is equal to the sum of positive divisors of n except n itself (see also divisor function).
 The smallest pair of amicable numbers is (220, 284). They are amicable because the proper divisors of 220 are 1, 2, 4, 5, 10, 11, 20, 22, 44, 55 and 110, of which the sum is 284; and the proper divisors of 284 are 1, 2, 4, 71 and 142, of which the sum is 220.
-The first ten amicable pairs are: (220, 284), (1184, 1210), (2620, 2924), (5020, 5564), (6232, 6368), (10744, 10856), (12285, 14595), (17296, 18416), (63020, 76084), and (66928, 66992) . It is unknown if there are infinitely many pairs of amicable numbers.
+The first ten amicable pairs are: (220, 284), (1184, 1210), (2620, 2924), (5020, 5564), (6232, 6368), (10744, 10856), (12285, 14595), (17296, 18416), (63020, 76084), and (66928, 66992). It is unknown if there are infinitely many pairs of amicable numbers.
 A pair of amicable numbers constitutes an aliquot sequence of period 2. A related concept is that of a perfect number, which is a number that equals the sum of its own proper divisors, in other words a number which forms an aliquot sequence of period 1. Numbers that are members of an aliquot sequence with period greater than 2 are known as sociable numbers.
 ## History
 Amicable numbers were known to the Pythagoreans, who credited them with many mystical properties. A general formula by which some of these numbers could be derived was invented circa 850 by the Iraqi mathematician Thābit ibn Qurra (826–901). Other Arab mathematicians who studied amicable numbers are al-Majriti (died 1007), al-Baghdadi (980–1037), and al-Fārisī (1260–1320). The Iranian mathematician Muhammad Baqir Yazdi (16th century) discovered the pair (9363584, 9437056), though this has often been attributed to Descartes. Much of the work of Eastern mathematicians in this area has been forgotten.
@@ -23,42 +23,42 @@ Euler's rule is a generalization of the Thâbit ibn Qurra theorem. It states tha
 where are integers and are prime numbers, then and are a pair of amicable numbers.
 Note that
 thus
-Thābit ibn Qurra's theorem corresponds to the case . Euler's rule creates additional amicable pairs for with no others being known. Euler (1747 & 1750) overall found 58 new pairs increasing the number of pairs that were then known to 61.
+Thābit ibn Qurra's theorem corresponds to the case. Euler's rule creates additional amicable pairs for with no others being known. Euler (1747 & 1750) overall found 58 new pairs increasing the number of pairs that were then known to 61.
 ## Regular pairs
-Let ( , ) be a pair of amicable numbers with , and write and where is the greatest common divisor of and . If and are both coprime to and square free then the pair ( , ) is said to be regular ; otherwise, it is called irregular or exotic . If ( , ) is regular and and have and prime factors respectively, then is said to be of type .
-For example, with , the greatest common divisor is and so and . Therefore, is regular of type .
+Let be a pair of amicable numbers with, and write and where is the greatest common divisor of and. If and are both coprime to and square free then the pair is said to be regular; otherwise, it is called irregular or exotic. If is regular and and have and prime factors respectively, then is said to be of type.
+For example, with, the greatest common divisor is and so and. Therefore, is regular of type.
 ## Twin amicable pairs
-An amicable pair is twin if there are no integers between and belonging to any other amicable pair .
+An amicable pair is twin if there are no integers between and belonging to any other amicable pair.
 ## Other results
-In every known case, the numbers of a pair are either both even or both odd. It is not known whether an even-odd pair of amicable numbers exists, but if it does, the even number must either be a square number or twice one, and the odd number must be a square number. However, amicable numbers where the two members have different smallest prime factors do exist: there are seven such pairs known. Also, every known pair shares at least one common prime factor. It is not known whether a pair of coprime amicable numbers exists, though if any does, the product of the two must be greater than 10 67 . Also, a pair of co-prime amicable numbers cannot be generated by Thabit's formula (above), nor by any similar formula.
+In every known case, the numbers of a pair are either both even or both odd. It is not known whether an even-odd pair of amicable numbers exists, but if it does, the even number must either be a square number or twice one, and the odd number must be a square number. However, amicable numbers where the two members have different smallest prime factors do exist: there are seven such pairs known. Also, every known pair shares at least one common prime factor. It is not known whether a pair of coprime amicable numbers exists, though if any does, the product of the two must be greater than 10 67. Also, a pair of co-prime amicable numbers cannot be generated by Thabit's formula (above), nor by any similar formula.
 In 1955 Paul Erdős showed that the density of amicable numbers, relative to the positive integers, was 0.
 In 1968 Martin Gardner noted that most even amicable pairs have sums divisible by 9, and that a rule for characterizing the exceptions was obtained.
-According to the sum of amicable pairs conjecture, as the number of the amicable numbers approaches infinity, the percentage of the sums of the amicable pairs divisible by ten approaches 100% .
+According to the sum of amicable pairs conjecture, as the number of the amicable numbers approaches infinity, the percentage of the sums of the amicable pairs divisible by ten approaches 100%.
 Although all amicable pairs up to 10,000 are even pairs, the proportion of odd amicable pairs increases steadily towards higher numbers, and presumably there are more of them than of the even amicable pairs (sequence A360054 in OEIS).
 There are amicable pairs where the sum of one number from the first pair and one number from the second pair equals the sum of the remaining two numbers, e.g. 67212 = 220 + 66992 = 284 + 66928 where (220, 284) and (66928, 66992) are two amicable pairs (sequence A359334 in OEIS).
 Gaussian integer amicable pairs exist, e.g.
-s(8008 + 3960 i ) = 4232 − 8280 i and s(4232 − 8280 i ) = 8008 + 3960 i .
+s(8008 + 3960 i) = 4232 − 8280 i and s(4232 − 8280 i) = 8008 + 3960 i.
 ## Generalizations
 ## Amicable tuples
-Amicable numbers satisfy and which can be written together as . This can be generalized to larger tuples, say , where we require
-For example, (1980, 2016, 2556) is an amicable triple , and (3270960, 3361680, 3461040, 3834000) is an amicable quadruple .
-Amicable multisets are defined analogously and generalizes this a bit further .
+Amicable numbers satisfy and which can be written together as. This can be generalized to larger tuples, say, where we require
+For example, (1980, 2016, 2556) is an amicable triple, and (3270960, 3361680, 3461040, 3834000) is an amicable quadruple.
+Amicable multisets are defined analogously and generalizes this a bit further.
 ## Sociable numbers
 Sociable numbers are the numbers in cyclic lists of numbers (with a length greater than 2) where each number is the sum of the proper divisors of the preceding number. For example, are sociable numbers of order 4.
 ## Searching for sociable numbers
-The aliquot sequence can be represented as a directed graph, , for a given integer , where denotes the
-sum of the proper divisors of .
-Cycles in represent sociable numbers within the interval . Two special cases are loops that represent perfect numbers and cycles of length two that represent amicable pairs.
+The aliquot sequence can be represented as a directed graph, for a given integer, where denotes the
+sum of the proper divisors of.
+Cycles in represent sociable numbers within the interval. Two special cases are loops that represent perfect numbers and cycles of length two that represent amicable pairs.
 ## References in popular culture
 - Amicable numbers are featured in the book The Man Who Counted by Malba Tahan.
 - Amicable numbers are featured in the novel The Housekeeper and the Professor by Yōko Ogawa, and in the Japanese film based on it.
 - Paul Auster's collection of short stories entitled True Tales of American Life contains a story ('Mathematical Aphrodisiac' by Alex Galt) in which amicable numbers play an important role.
 - Amicable numbers are featured briefly in the novel The Stranger House by Reginald Hill.
 - Amicable numbers are mentioned in the French novel The Parrot's Theorem by Denis Guedj.
-- Amicable numbers are mentioned in the JRPG Persona 4 Golden .
-- Amicable numbers are featured in the visual novel Rewrite .
+- Amicable numbers are mentioned in the JRPG Persona 4 Golden.
+- Amicable numbers are featured in the visual novel Rewrite.
 - Amicable numbers (220, 284) are referenced in episode 13 of the 2017 Korean drama Andante.
-- Amicable numbers are featured in the Greek movie The Other Me (2016 film) .
+- Amicable numbers are featured in the Greek movie The Other Me (2016 film).
 - Amicable numbers are discussed in the book Are Numbers Real? by Brian Clegg.
 - Amicable numbers are mentioned in the 2020 novel Apeirogon by Colum McCann.
 - Amicable numbers are featured in the 2022 visual novel Heaven Burns Red by Key.

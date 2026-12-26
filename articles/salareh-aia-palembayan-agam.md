@@ -7,11 +7,11 @@ tags: salareh, palembayan
 
 Salareh Aia merupakan salah satu nagari yang terdapat dalam kecamatan Palembayan, kabupaten Agam, provinsi Sumatera Barat, Indonesia. Nagari ini dibentuk pada tanggal 31 Mei 1946, dan dasar hukum pembentukannya adalah Maklumat Residen Sumatera Barat Nomor 20 dan 21 Tahun 1946 tentang Penetapan Struktur Nagari, Wali Nagari, Dewan Perwakilan dan Dewan Harian Nagari.
 ## Batas Wilayah dan Koordinat
-Batas Wilayah dan Koordinat : Posisi Koordinat 00° 07’ 03,6” LS dan 100° 05’ 10,3” BT
-a. Sebelah Utara : Kabupaten Pasaman
-b. Sebelah Selatan : Kecamatan Ampek Nagari
-c. Sebelah Barat : Kecamatan Kinali ( Pasaman Barat) dan Kecamatan Ampek Nagari (Agam)
-d. Sebelah Timur : Nagari Tigo Koto Silungkang
+Batas Wilayah dan Koordinat: Posisi Koordinat 00° 07’ 03,6” LS dan 100° 05’ 10,3” BT
+a. Sebelah Utara: Kabupaten Pasaman
+b. Sebelah Selatan: Kecamatan Ampek Nagari
+c. Sebelah Barat: Kecamatan Kinali (Pasaman Barat) dan Kecamatan Ampek Nagari (Agam)
+d. Sebelah Timur: Nagari Tigo Koto Silungkang
 ## Topografi
 Topografi Nagari Salareh Aia ini mempunyai wilayah yang relatif datar dan sebagian daerah lainya mempunyai banyak perbukitan dan juga ada rawa-rawa atau palung-palung sungai. Topografi Salareh Aia mempunyai banyak sungai dan mata air, mulai dari sungai besar, seperti Batang Masang dan banyak sungai-sungai kecil lainya.
 ## Curah Hujan
@@ -21,7 +21,7 @@ Sumber air yang ada di Salareh Aia sangat banyak, seperti banyak sungai dan mata
 ## Penggunaan Lahan
 Penggunaan lahan yang ada di Salareh Aia berupa penggunaan lahan seperti pemukiman yang digunakan untuk tempat tinggal penduduk, penggunaan lahan untuk persawahan dan perkebunan yang di mana penduduknya masih banyak yang bermata pencaharian sebagai petani, dan juga ada wilayah yang tidak digunakan sebagai lahan seperti semak belukar, padang rumput dan hutan.
 ## Jumlah Penduduk
-Pada tahun 2018 jumlah penduduk yang ada di nagari Salareh Aia adalah sebanyak 12.266 penduduk dengan kepadatan penduduk 133,17 orang perkilometer dan luas wilayah 91,31 km 2 . Jumlah penduduk laki-laki terdapat 6.186 orang penduduk, sedangkan penduduk perempuan terdapat 6.080 orang penduduk.
+Pada tahun 2018 jumlah penduduk yang ada di nagari Salareh Aia adalah sebanyak 12.266 penduduk dengan kepadatan penduduk 133,17 orang perkilometer dan luas wilayah 91,31 km 2. Jumlah penduduk laki-laki terdapat 6.186 orang penduduk, sedangkan penduduk perempuan terdapat 6.080 orang penduduk.
 ## Jumlah Sekolah dan Tingkatan
 Jumlah sekolah yang ada di nagari Salareh Aia terdapat 13 Sekolah Dasar Negeri, 2 Sekolah Menengah Pertama, 4 Madrasah Tsanawiyah, 2 Madrasah Tsanawiyah Negeri dan 2 Swasta dan 2 Sekolah Menengah Atas, 1 Negeri dan 1 Swasta. Tingkatan sekolah yang ada di Salareh Aia mulai dari PAUD, TK, SD, SMP dan SMA.
 ## Budaya Lokal

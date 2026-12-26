@@ -2,7 +2,7 @@
 title: Gunung Bawakaraeng
 category: Gunung di Sulawesi Selatan
 summary: Gunung Bawakaraeng (2.830 Mdpl) adalah sebuah gunung yang terletak di wilayah Kabupaten Gowa, Provinsi Sulawesi Selatan, Indonesia.
-tags: gunung di sulawesi selatan, das jeneberang, gunung, bawakaraeng
+tags: das jeneberang, gunung, bawakaraeng
 ---
 
 ## Letak dan Karakteristik

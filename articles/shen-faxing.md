@@ -1,11 +1,11 @@
 ---
 title: Shen Faxing
 category: Kematian 620
-summary: Shen Faxing (Hanzi: 沈法兴, ?-621) adalah seorang panglima perang pada masa Dinasti Sui, Tiongkok.
-tags: kematian 620, tokoh dinasti sui, tokoh yang bunuh diri, faxing
+summary: Shen Faxing (Hanzi: 沈法兴,?-621) adalah seorang panglima perang pada masa Dinasti Sui, Tiongkok.
+tags: tokoh dinasti sui, tokoh yang bunuh diri, faxing
 ---
 
-Shen Faxing (Hanzi: 沈法兴, ?-621) adalah seorang panglima perang pada masa Dinasti Sui, Tiongkok. Setelah Kaisar Yang dari Sui dibunuh oleh bawahannya, Yuwen Huaji pada tahun 618, Shen menduduki wilayah yang sekarang meliputi Zhejiang dan selatan Jiangsu dan mengangkat dirinya sebagai Pangeran Liang. Ia dikalahkan oleh salah satu pemimpin pemberontak pada akhir Dinasti Sui, Li Zitong (Kaisar Wu). Merasa harapannya telah pupus, ia bunuh diri dengan terjun ke sungai.
+Shen Faxing (Hanzi: 沈法兴,?-621) adalah seorang panglima perang pada masa Dinasti Sui, Tiongkok. Setelah Kaisar Yang dari Sui dibunuh oleh bawahannya, Yuwen Huaji pada tahun 618, Shen menduduki wilayah yang sekarang meliputi Zhejiang dan selatan Jiangsu dan mengangkat dirinya sebagai Pangeran Liang. Ia dikalahkan oleh salah satu pemimpin pemberontak pada akhir Dinasti Sui, Li Zitong (Kaisar Wu). Merasa harapannya telah pupus, ia bunuh diri dengan terjun ke sungai.
 ## Kehidupan awal
 Shen berasal dari Huzhou (sekarang Zhejiang) sebagai putra dari Shen Ke, seorang jenderal Dinasti Chen (salah satu dinasti pada Zaman Dinasti Selatan dan Utara) yang melayani kelima kaisar Chen hingga wafatnya pada usia 73 (tahun 583). Setelah kematian ayahnya, Shen Faxing mewarisi gelar terakhirnya yaitu Marquis Dongxing, tetapi tak lama kemudian Dinasti Chen ditaklukkan oleh Yang Jian yang mempersatukan negara dan mendirikan Dinasti Sui.
 Dibawah Dinasti Sui, Shen menjabat sebagai gubernur militer Wuxing (bekas wilayah Huzhou) hingga terbunuhnya Kaisar Yang pada tahun 618. Shen sedang sibuk menumpas pemberontakan petani yang dipimpin oleh Lou Shigan ketika tersiar berita yang mengatakan bahwa kaisar telah dibunuh di Jiangdu (sekarang Yangzhou, Jiangsu) dalam kudeta militer yang dipimpin Yuwen Huaji. Kemudian Shen mengklaim dirinya diserang oleh Yuwen, ia menghimpun prajurit setempat sejumlah kurang lebih 60.000 prajurit dan mencaplok lebih dari sepuluh wilayah militer, termasuk Yuhang (sekarang Hangzhou, Zhejiang), Piling (sekarang Changzhou, Jiangsu), dan Danyang (sekarang Nanjing, Jiangsu). Ia mendeklarasikan dirinya sebagai komandan tertinggi Jiangnan (wilayah selatan Sungai Yangtze) dan memakai kuasa kekaisaran.

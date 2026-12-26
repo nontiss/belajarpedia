@@ -1,11 +1,11 @@
 ---
 title: Yohannes Bosco
 category: Orang kudus
-summary: Santo Yohannes Bosco ( , ) atau lebih akrab dipanggil Don Bosco adalah seorang pendidik dan pastor Katolik. Ia mendirikan Kongregasi istimewa untuk melayani kaum muda yang bernama Serikat Salesian.
-tags: orang kudus, orang kudus italia, yohannes, bosco
+summary: Santo Yohannes Bosco atau lebih akrab dipanggil Don Bosco adalah seorang pendidik dan pastor Katolik. Ia mendirikan Kongregasi istimewa untuk melayani kaum muda yang bernama Serikat Salesian.
+tags: orang kudus italia, yohannes, bosco
 ---
 
-Santo Yohannes Bosco ( , ) atau lebih akrab dipanggil Don Bosco adalah seorang pendidik dan pastor Katolik. Ia mendirikan Kongregasi istimewa untuk melayani kaum muda yang bernama Serikat Salesian. Nama tersebut diambil atas Santo Fransiskus dari Sales, supaya mereka meneladani kebaikan hati dan kelemahlembutannya. Kini Kongregasi ini tersebar di seluruh dunia dan mengelola berbagai lembaga pendidikan khususnya dibidang pertukangan.
+Santo Yohannes Bosco atau lebih akrab dipanggil Don Bosco adalah seorang pendidik dan pastor Katolik. Ia mendirikan Kongregasi istimewa untuk melayani kaum muda yang bernama Serikat Salesian. Nama tersebut diambil atas Santo Fransiskus dari Sales, supaya mereka meneladani kebaikan hati dan kelemahlembutannya. Kini Kongregasi ini tersebar di seluruh dunia dan mengelola berbagai lembaga pendidikan khususnya dibidang pertukangan.
 Pengalaman hidupnya membuat dia bertekad untuk menjadi bapak, sahabat dan guru bagi anak-anak yang diasuhnya. Ia kehilangan ayahnya, kehilangan Luigi Comollo sahabat karibnya dan kehilangan Don Calosso yang menjadi gurunya. Karena itu selain dijuluki sebagai 'Bapak Kaum Muda', Don Bosco juga dijuluki sebagai 'Bapa, Guru dan Sahabat kaum muda'.
 Yohanes Bosco merupakan satu-satunya Orang Kudus (Santo) yang mempunyai hampir 20 orang pengikut berusia muda (kurang dari 20 tahun) yang diakui oleh gereja dan sedang menjalani proses untuk menjadi orang kudus. Tidak heran jika gereja pun mengangkatnya sebagai Pelindung Kaum Muda.
 Salah satu pengikut dari Don Bosco yang cukup terkenal adalah St. Dominic Savio yang merupakan Orang Kudus non-martir yang paling muda usianya ketika ia wafat. Dominic Savio wafat ketika berusia 14 tahun dan merupakan salah seorang murid yang mendapat pengajaran langsung dari Yohanes Bosco. Salah satu orang kudus lain yang menjadi pengikut dari Yohanes Bosco adalah Laura Carmen Vicuna yang lebih dikenal dengan Laura Vicuna yang juga wafat pada usia 13 tahun.

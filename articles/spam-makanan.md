@@ -2,10 +2,10 @@
 title: SPAM (makanan)
 category: Hidangan Amerika Serikat
 summary: SPAM adalah sebuah merek daging kaleng yang diproduksi oleh perusahaan Amerika yaitu Hormel Foods Corporation.
-tags: hidangan amerika serikat, merek hormel, daging yang dikalengkan, makanan
+tags: merek hormel, daging yang dikalengkan, makanan
 ---
 
-SPAM adalah sebuah merek daging kaleng yang diproduksi oleh perusahaan Amerika yaitu Hormel Foods Corporation. SPAM muncul pada tahun 1936 yang merupakan akronim dari bahasa Inggris S houlder of P ork and h AM dan menurut sumber lain bisa juga SP iced h AM . Perusahaan mengatakan bahwa "hanya lingkaran sempit mantan direktur yang mengetahui akronim yang tepat." Di Indonesia makanan ini tidak beredar karena mengandung daging babi.
+SPAM adalah sebuah merek daging kaleng yang diproduksi oleh perusahaan Amerika yaitu Hormel Foods Corporation. SPAM muncul pada tahun 1936 yang merupakan akronim dari bahasa Inggris S houlder of P ork and h AM dan menurut sumber lain bisa juga SP iced h AM. Perusahaan mengatakan bahwa "hanya lingkaran sempit mantan direktur yang mengetahui akronim yang tepat." Di Indonesia makanan ini tidak beredar karena mengandung daging babi.
 ## Sejarah
 Pada tahun 1936, Hormel Foods mulai kehilangan tempat di pasar makanan kaleng. Sebagai langkah pemasaran, dia mengganti nama makanan kalengnya menjadi SPAM. Peluncuran merek baru di pasar disertai dengan kampanye iklan yang heboh; radio memainkan lagu-lagu seperti ini:
 Translate:
@@ -31,7 +31,7 @@ SPAM biasanya dimakan dengan nasi (biasanya nasi goreng bawang putih) dan telur 
 Popularitas SPAM di Filipina melampaui kelas ekonomi dan set hadiah SPAM bahkan digunakan sebagai hadiah liburan. Setidaknya ada sepuluh jenis SPAM yang berbeda saat ini tersedia di negara ini dan diperkirakan 1,25 juta kilo daging dijual setiap tahun di Filipina. Popularitas di antara orang Filipina telah menyebabkan pembuatan versi dengan gula dan annatto, SPAM rasa Tocino, dibuat untuk pasar Filipina luar negeri di Amerika Serikat dan Kanada. Selama upaya penyelamatan setelah bencana Badai Ketsana pada tahun 2009, Hormel Foods menyumbangkan lebih dari 30.000 ton SPAM ke Palang Merah Nasional Filipina.
 ## Asia Timur
 ## Tiongkok
-Di daratan Tiongkok, Hormel memutuskan untuk mengadopsi strategi yang berbeda untuk memasarkan SPAM ( ), mempromosikannya sebagai produk makanan premium asing dan mengubah formula SPAM menjadi lebih daging untuk mengakomodasi selera lokal Tiongkok. Produk daging babi kalengan seperti spam juga diproduksi oleh perusahaan makanan lain di Tiongkok sebagai Luncheon Meat ( ).
+Di daratan Tiongkok, Hormel memutuskan untuk mengadopsi strategi yang berbeda untuk memasarkan SPAM, mempromosikannya sebagai produk makanan premium asing dan mengubah formula SPAM menjadi lebih daging untuk mengakomodasi selera lokal Tiongkok. Produk daging babi kalengan seperti spam juga diproduksi oleh perusahaan makanan lain di Tiongkok sebagai Luncheon Meat.
 ## Hong Kong
 Di Hong Kong setelah Perang Dunia II, daging langka dan mahal, jadi SPAM adalah alternatif yang dapat diakses dan terjangkau. Daging makan siang telah dimasukkan ke dalam hidangan seperti makaroni dengan telur goreng dan spam dalam sup ayam, serta ramen.
 ## Jepang

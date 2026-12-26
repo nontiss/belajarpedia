@@ -2,7 +2,7 @@
 title: Peristiwa Rengasdengklok
 category: Sejarah Indonesia
 summary: Peristiwa Rengasdengklok adalah peristiwa dibawanya Soekarno dan Mohammad Hatta oleh sejumlah pemuda dari Jakarta ke Rengasdengklok, Karawang, pada sekitar pukul 04.00 pagi tanggal 16 Agustus 1945.
-tags: sejarah indonesia, indonesia dalam tahun 1945, sejarah jawa barat, peristiwa, rengasdengklok
+tags: indonesia dalam tahun 1945, sejarah jawa barat, peristiwa, rengasdengklok
 ---
 
 Peristiwa Rengasdengklok adalah peristiwa dibawanya Soekarno dan Mohammad Hatta oleh sejumlah pemuda dari Jakarta ke Rengasdengklok, Karawang, pada sekitar pukul 04.00 pagi tanggal 16 Agustus 1945. Tujuan utama kelompok pemuda adalah menjauhkan kedua pemimpin nasional tersebut dari pengaruh pemerintahan pendudukan Jepang dan mendesak agar Proklamasi Kemerdekaan Indonesia dilaksanakan secepatnya, tanpa menunggu sidang Panitia Persiapan Kemerdekaan Indonesia (PPKI). Peristiwa ini merupakan puncak perbedaan pendapat antara kelompok pemuda dan kelompok pemimpin yang lebih tua mengenai waktu, cara, dan landasan politik pelaksanaan proklamasi.
@@ -21,14 +21,14 @@ Dalam narasi sejarah lokal juga disebut bahwa Bendera Merah Putih telah dikibark
 Menghadapi desakan pemuda, Soekarno dan Hatta tidak segera mengubah pendirian. Sekretariat Negara mengutip kesaksian yang menggambarkan perdebatan panas tentang kapan saat paling tepat melakukan proklamasi. Dalam salah satu dialog yang kemudian terkenal, Soekarno menyatakan bahwa ia telah merencanakan pelaksanaan pada tanggal 17 dan mengaitkannya pula dengan makna simbolik angka 17 dalam keyakinannya.
 ## Perumusan dan pembacaan Proklamasi
 ## Dari Rengasdengklok ke rumah Maeda
-Rangkaian peristiwa setelah kembali ke Jakarta menunjukkan bahwa naskah Proklamasi tidak disusun di Rengasdengklok . ANRI secara eksplisit menempatkan Peristiwa Rengasdengklok sebagai tahap "pengamanan" Soekarno dan Hatta yang kemudian dilanjutkan dengan penyusunan teks proklamasi di kediaman Maeda.
+Rangkaian peristiwa setelah kembali ke Jakarta menunjukkan bahwa naskah Proklamasi tidak disusun di Rengasdengklok. ANRI secara eksplisit menempatkan Peristiwa Rengasdengklok sebagai tahap "pengamanan" Soekarno dan Hatta yang kemudian dilanjutkan dengan penyusunan teks proklamasi di kediaman Maeda.
 ANRI juga menyimpan dan menginventarisasi naskah tulisan tangan Soekarno serta naskah ketikan Proklamasi sebagai bagian dari khazanah arsip kemerdekaan.
 ## Pengetikan naskah
 Setelah rumusan disetujui, Sayuti Melik mengetik naskah tersebut. Artikel yang telah ada sebelumnya menyebut mesin tik itu "dipinjam"—pada kenyataannya diambil untuk keperluan sementara—dari kantor perwakilan atau fasilitas Angkatan Laut Jerman yang terkait dengan pejabat Kriegsmarine di Jakarta. Kesaksian yang dihimpun ANRI menyebut mesin tik diambil dari Konsulat Jerman karena di rumah Maeda tidak tersedia mesin dengan huruf Latin yang sesuai.
 ## Tempat pembacaan
 Dalam sejumlah narasi, Lapangan Ikada sempat dipertimbangkan sebagai tempat pembacaan proklamasi agar dapat dihadiri massa, sedangkan pilihan lain adalah rumah Soekarno di Jalan Pegangsaan Timur No. 56. Akhirnya rumah Soekarno dipilih untuk mengurangi risiko bentrokan dengan tentara Jepang. Setelah proses perumusan selesai sekitar subuh, para pemimpin sepakat proklamasi dibacakan di Pegangsaan Timur pada pukul 10.00.
 ## Peran Jepang
-Hubungan antara nasionalis Indonesia dan pejabat Jepang menjelang proklamasi tidak dapat digambarkan hanya sebagai dukungan atau penolakan yang seragam. Angkatan Darat Jepang secara resmi terikat pada syarat penyerahan dan mempertahankan status quo . Karena itu, Mayor Jenderal Nishimura menolak memberi izin bagi langkah yang dapat dipandang mengubah keadaan politik. Sebaliknya, Maeda dan sejumlah staf angkatan laut memberi ruang serta perlindungan kepada tokoh Indonesia, termasuk penggunaan rumah Maeda untuk perumusan teks.
+Hubungan antara nasionalis Indonesia dan pejabat Jepang menjelang proklamasi tidak dapat digambarkan hanya sebagai dukungan atau penolakan yang seragam. Angkatan Darat Jepang secara resmi terikat pada syarat penyerahan dan mempertahankan status quo. Karena itu, Mayor Jenderal Nishimura menolak memberi izin bagi langkah yang dapat dipandang mengubah keadaan politik. Sebaliknya, Maeda dan sejumlah staf angkatan laut memberi ruang serta perlindungan kepada tokoh Indonesia, termasuk penggunaan rumah Maeda untuk perumusan teks.
 Konteks internasional ini membantu menjelaskan mengapa kelompok pemuda menilai waktu pada pertengahan Agustus sangat mendesak: kekalahan Jepang telah diketahui, tetapi bentuk pemerintahan pascaperang dan kedatangan Sekutu—beserta kemungkinan kembalinya administrasi Belanda—masih belum pasti.
 ## Tokoh yang terlibat
 Daftar ini tidak mencakup seluruh individu yang terlibat. Sejumlah anggota PETA, pemuda Menteng 31, staf Kaigun Bukanfu, dan tokoh lain ikut berperan dalam rangkaian peristiwa.
@@ -42,7 +42,7 @@ Dari sisi simbolik, Rengasdengklok kemudian dipahami sebagai representasi kebera
 ## Sumber Indonesia
 Sumber Indonesia mengenai Rengasdengklok mencakup memoar Soekarno, Hatta, Achmad Soebardjo, Adam Malik, Oemar Bahsan, serta penyusunan sejarah nasional. Sumber resmi modern seperti Sekretariat Negara dan ANRI menggabungkan kesaksian tersebut dengan arsip dan koleksi sejarah. Keterangan mereka sangat penting untuk kronologi domestik, tetapi seperti semua memoar, kesaksian para pelaku perlu dibandingkan karena ditulis pada waktu dan dari posisi politik yang berbeda.
 ## Sumber Belanda
-Kajian Belanda yang penting antara lain artikel H. J. de Graaf (1959) dan penelitian Han Bing Siong (2000) dalam jurnal Leiden Bijdragen tot de Taal-, Land- en Volkenkunde . De Graaf merupakan salah satu sejarawan Belanda awal yang menelaah detail Proklamasi, sedangkan Han melakukan kritik sumber yang terperinci terhadap perbedaan kesaksian mengenai penculikan, "Persetujuan Rengasdengklok", berita penyerahan Jepang, dan posisi Soekarno-Hatta.
+Kajian Belanda yang penting antara lain artikel H. J. de Graaf (1959) dan penelitian Han Bing Siong (2000) dalam jurnal Leiden Bijdragen tot de Taal-, Land- en Volkenkunde. De Graaf merupakan salah satu sejarawan Belanda awal yang menelaah detail Proklamasi, sedangkan Han melakukan kritik sumber yang terperinci terhadap perbedaan kesaksian mengenai penculikan, "Persetujuan Rengasdengklok", berita penyerahan Jepang, dan posisi Soekarno-Hatta.
 ## Sumber Inggris
 Sejarah resmi Inggris oleh S. Woodburn Kirby dan koleksi Imperial War Museums memberikan konteks mengenai penyerahan Jepang serta tugas pasukan Inggris di Asia Tenggara. Sumber-sumber tersebut lebih berguna untuk memahami kerangka Sekutu dan jeda sebelum kedatangan pasukan Inggris daripada untuk detail internal peristiwa Rengasdengklok.
 ## Sumber Amerika Serikat

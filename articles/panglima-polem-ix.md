@@ -1,11 +1,11 @@
 ---
 title: Panglima Polem IX
 category: Tokoh Aceh
-summary: Teuku Panglima Polem Sri Muda Setia Perkasa Muhammad Daud (juga ditulis Panglima Polim , Panglima Polèm , atau dalam sumber Belanda Teukoe Panglima Polim Sri Moeda Perkasa Mohamad Daoed ; wafat 1940) adalah seorang bangsawan, panglima sagi,
-tags: tokoh aceh, bangsawan aceh, tokoh perang aceh, panglima, polem
+summary: Teuku Panglima Polem Sri Muda Setia Perkasa Muhammad Daud (juga ditulis Panglima Polim, Panglima Polèm, atau dalam sumber Belanda Teukoe Panglima Polim Sri Moeda Perkasa Mohamad Daoed; wafat 1940) adalah seorang bangsawan, panglima sagi,
+tags: bangsawan aceh, tokoh perang aceh, panglima, polem
 ---
 
-Teuku Panglima Polem Sri Muda Setia Perkasa Muhammad Daud (juga ditulis Panglima Polim , Panglima Polèm , atau dalam sumber Belanda Teukoe Panglima Polim Sri Moeda Perkasa Mohamad Daoed ; wafat 1940) adalah seorang bangsawan, panglima sagi, dan pemimpin politik-militer Kesultanan Aceh pada fase akhir Perang Aceh. Ia menjadi kepala Sagi XXII Mukim di pedalaman Aceh Besar setelah wafatnya Panglima Polem generasi sebelumnya pada 1891 dan kemudian tampil sebagai salah seorang pendamping utama Sultan Muhammad Daud Syah.
+Teuku Panglima Polem Sri Muda Setia Perkasa Muhammad Daud (juga ditulis Panglima Polim, Panglima Polèm, atau dalam sumber Belanda Teukoe Panglima Polim Sri Moeda Perkasa Mohamad Daoed; wafat 1940) adalah seorang bangsawan, panglima sagi, dan pemimpin politik-militer Kesultanan Aceh pada fase akhir Perang Aceh. Ia menjadi kepala Sagi XXII Mukim di pedalaman Aceh Besar setelah wafatnya Panglima Polem generasi sebelumnya pada 1891 dan kemudian tampil sebagai salah seorang pendamping utama Sultan Muhammad Daud Syah.
 Sebagai kepala Sagi XXII Mukim, Panglima Polem berada dalam salah satu jabatan aristokrasi terpenting di Aceh Besar. Sumber-sumber kolonial menggambarkan Sagi XXII sebagai sagi terbesar dan paling padat penduduknya serta menyebut pemimpinnya dengan gelar turun-temurun Panglima Polim atau Sri Muda Perkasa.
 Muhammad Daud memimpin perlawanan terhadap ekspansi Belanda terutama sejak dekade 1890-an. Ia berhubungan erat dengan Sultan Muhammad Daud Syah, Tuanku Hasyim Banta Muda, Teuku Umar, Tuanku Raja Keumala, serta jaringan uleebalang dan ulama yang masih mempertahankan Kesultanan Aceh. Setelah Teuku Umar gugur pada 1899 dan Sultan semakin terdesak oleh operasi Marsose, Panglima Polem menjadi salah seorang pemimpin politik-militer terpenting yang masih berada bersama Sultan.
 Pada 1903 Belanda menangkap sejumlah anggota keluarga Panglima Polem untuk memaksanya menghentikan perlawanan. Setelah mengalami tekanan militer yang terus-menerus, ia bersama Tuanku Raja Keumala dan sekitar 150 pengikut datang kepada Kapten Hendrikus Colijn di Lhokseumawe pada 6 September 1903. Sesudah itu pemerintah kolonial mengembalikannya ke jabatan turun-temurunnya sebagai kepala Sagi XXII Mukim.
@@ -53,7 +53,7 @@ Menjelang invasi Jepang pada 1942, Muhammad Ali menjadi salah seorang pemimpin p
 Dengan demikian, dalam dua generasi berturut-turut keluarga Panglima Polem memainkan peranan yang berbeda tetapi tetap penting dalam sejarah perlawanan kolonial: Muhammad Daud dalam Perang Aceh terhadap ekspansi Belanda pada akhir abad ke-19, dan putranya Muhammad Ali dalam gerakan anti-Belanda menjelang pendudukan Jepang serta Revolusi Kemerdekaan Indonesia.
 ## Foto dan dokumentasi
 Panglima Polem Muhammad Daud termasuk pemimpin Aceh yang relatif banyak didokumentasikan oleh fotografi kolonial setelah 1903.
-Salah satu foto memperlihatkan Panglima Polem bersama pejabat Belanda Friedrich Wilhelm Stammeshaus pada 1910. Foto tersebut kini tersedia di Wikimedia Commons dengan nama Stammeshaus met Polim.jpg .
+Salah satu foto memperlihatkan Panglima Polem bersama pejabat Belanda Friedrich Wilhelm Stammeshaus pada 1910. Foto tersebut kini tersedia di Wikimedia Commons dengan nama Stammeshaus met Polim.jpg.
 Terdapat pula foto yang memperlihatkan Sultan Muhammad Daud Syah dan para pembesar Aceh setelah fase penyerahan 1903. Dalam keterangan koleksi Nationaal Archief, tokoh yang membelakangi kamera diidentifikasi dari kiri sebagai Tuanku Pangeran Usan, Tuanku Raja Keumala, Panglima Polem, dan Tuanku Mahmud.
 Koleksi Tropenmuseum/Wereldmuseum menyimpan beberapa foto keluarga Panglima Polem dari sekitar 1903, termasuk:
 - ibu, saudara perempuan, dan istrinya;

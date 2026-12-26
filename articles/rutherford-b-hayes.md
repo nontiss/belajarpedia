@@ -1,11 +1,11 @@
 ---
 title: Rutherford B. Hayes
 category: Presiden Amerika Serikat
-summary: Rutherford Birchard Hayes ( ) adalah politikus Amerika, pengacara, pimpinan militer, dan Presiden Amerika Serikat (1877–1881) yang ke-19 (1877–1881).
-tags: presiden amerika serikat, tokoh militer amerika serikat, gubernur ohio, rutherford, hayes
+summary: Rutherford Birchard Hayes adalah politikus Amerika, pengacara, pimpinan militer, dan Presiden Amerika Serikat (1877–1881) yang ke-19 (1877–1881).
+tags: tokoh militer amerika serikat, gubernur ohio, rutherford, hayes
 ---
 
-Rutherford Birchard Hayes ( ) adalah politikus Amerika, pengacara, pimpinan militer, dan Presiden Amerika Serikat (1877–1881) yang ke-19 (1877–1881).
+Rutherford Birchard Hayes adalah politikus Amerika, pengacara, pimpinan militer, dan Presiden Amerika Serikat (1877–1881) yang ke-19 (1877–1881).
 ## Masa kecil dan karier
 Hayes dilahirkan pada tanggal 4 Oktober 1822. Ayahnya seorang petani dan meninggal dunia sebelum ia dilahirkan. Rutherford Hayes menamatkan sekolah hukumnya di Universitas Harvard pada usia 23 tahun. Setelah lulus ia menjalankan praktik hukum selama beberapa tahun hingga Perang Saudara Amerika pecah. Ia lalu bergabung dengan dinas Angkatan Darat Amerika dan pangkatnya naik hingga Mayor Jenderal Brevet, yang berarti walaupun berpangkat Mayor Jenderal gajinya setara dengan Brigadir Jenderal.
 ## Masa Kepresidenan

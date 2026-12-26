@@ -1,11 +1,11 @@
 ---
 title: Karl Landsteiner
 category: Pemenang Hadiah Nobel dalam bidang fisiologi atau kedokteran
-summary: Karl Landsteiner ( ) adalah seorang ilmuwan berkebangsaan Austria-Amerika. Lahir sebagai seorang Yahudi, Karl Landsteiner mengubah kepercayaan agamanya menjadi seorang Katolik Roma pada tahun 1890.
-tags: pemenang hadiah nobel dalam bidang fisiologi atau kedokteran, ilmuwan austria, ilmuwan amerika serikat, landsteiner
+summary: Karl Landsteiner adalah seorang ilmuwan berkebangsaan Austria-Amerika. Lahir sebagai seorang Yahudi, Karl Landsteiner mengubah kepercayaan agamanya menjadi seorang Katolik Roma pada tahun 1890.
+tags: ilmuwan austria, ilmuwan amerika serikat, landsteiner
 ---
 
-Karl Landsteiner ( ) adalah seorang ilmuwan berkebangsaan Austria-Amerika. Lahir sebagai seorang Yahudi, Karl Landsteiner mengubah kepercayaan agamanya menjadi seorang Katolik Roma pada tahun 1890. Ialah tokoh yang menemukan bahwa darah manusia terbagi menjadi 4 jenis golongan yang sekarang dikenal dengan golongan darah O, A, B, dan AB. Dengan penemuannya tersebut, orang dapat mentransfusi darahnya dengan aman dan tidak sembarangan dalam mentransfusi darah.
+Karl Landsteiner adalah seorang ilmuwan berkebangsaan Austria-Amerika. Lahir sebagai seorang Yahudi, Karl Landsteiner mengubah kepercayaan agamanya menjadi seorang Katolik Roma pada tahun 1890. Ialah tokoh yang menemukan bahwa darah manusia terbagi menjadi 4 jenis golongan yang sekarang dikenal dengan golongan darah O, A, B, dan AB. Dengan penemuannya tersebut, orang dapat mentransfusi darahnya dengan aman dan tidak sembarangan dalam mentransfusi darah.
 ## Kehidupan Pribadi
 Landsteiner menikah dengan Helen Wlasto pada 1916. Sebelum menikah, dia adalah anak seorang hakim yang juga bekas wartawan terkenal. Dia mendapat pendidikan dalam bidang pengobatan di Universitas of Vienna. Minatnya terhadap pengobatan sudah dirasakannya sejak sekolah. Hingga tahun 1891, dia menerbitkan kertas kajiannya mengenai pengaruh diet terhadap komposisi darah. Untuk mendalami pengetahuannya dalam bidang kimia, Landsteiner melanjutkan pelajarannya di Zurich dan juga di Munich selama lima tahun.
 Karl Landsteiner meninggal pada 26 Juni 1943 (umur 75) di New York City setelah diserang penyakit jantung.

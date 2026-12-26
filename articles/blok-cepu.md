@@ -2,7 +2,7 @@
 title: Blok Cepu
 category: Ladang minyak
 summary: Blok Cepu adalah wilayah kontrak minyak dan gas bumi yang meliputi wilayah Kabupaten Blora di Provinsi Jawa Tengah, dan wilayah Kabupaten Bojonegoro dan Kabupaten Tuban di Provinsi Jawa Timur.
-tags: ladang minyak, cepu  blora
+tags: cepu blora
 ---
 
 Blok Cepu adalah wilayah kontrak minyak dan gas bumi yang meliputi wilayah Kabupaten Blora di Provinsi Jawa Tengah, dan wilayah Kabupaten Bojonegoro dan Kabupaten Tuban di Provinsi Jawa Timur. Sebelum penemuan terbaru cadangan minyak yang cukup besar di wilayah Cepu dan sekitarnya yaitu di Kabupaten Bojonegoro dan Tuban. Salah satunya adalah proyek Banyu Urip yang dinaungi oleh Exxon Mobil Cepu Limited di Kabupaten Bojonegoro.
@@ -24,7 +24,7 @@ Peraturan Pemerintah No. 35 / 2004 menyebutkan bahwa prioritas dalam penawaran P
 Ke empat (4) BUMD tersebut adalah PT Sarana Patra Hulu Cepu (Provinsi Jawa Tengah), PT Asri Dharma Sejahtera (Kabupaten Bojonegoro), PT Blora Patragas Hulu (Kabupaten Blora), PT Petro Gas Jatim Utama Cendana (Provinsi Jawa Timur) Ke empat BUMD ini bekerja dibawah satu konsorsium yang dinamakan Badan Kerja Sama (BKS).
 Blok Cepu masih berusaha memberikan peningkatan yang signifikan terutama dalam pengganda bidang industri pendukung di pulau Jawa, yang dampaknya pada peningkatan ekonomi, bertambahnya lapangan pekerjaan dan peningkatan dalam program pengembangan masyarakat. Semua hal tersebut akan memberikan peningkatan pada dampak positif proyek bagi masyarakat sekitar lokasi.
 ## Lapangan Banyu Urip
-Kontrak Kerja Sama (KKS) Cepu ditandatangani pada 17 September 2005 dan meliputi wilayah Area Kontrak Cepu, di area Jawa Tengah dan Jawa Timur. Mobil Cepu Ltd. (MCL), Ampolex (Cepu) Pte. Ltd. dan Pertamina EP Cepu bersama-sama merumuskan komposisi Kontraktor dibawah KKS Cepu. KKS Cepu ini memiliki kewenangan atas 10% modal serta keuntungan yang ditujukan kepada Badan Usaha Milik Daerah (BUMD. KKS Cepu akan berlaku selama 30 tahun.
+Kontrak Kerja Sama (KKS) Cepu ditandatangani pada 17 September 2005 dan meliputi wilayah Area Kontrak Cepu, di area Jawa Tengah dan Jawa Timur. Mobil Cepu Ltd. (MCL), Ampolex (Cepu) Pte. Ltd. dan Pertamina EP Cepu bersama-sama merumuskan komposisi Kontraktor dibawah KKS Cepu. KKS Cepu ini memiliki kewenangan atas 10% modal serta keuntungan yang ditujukan kepada Badan Usaha Milik Daerah BUMD. KKS Cepu akan berlaku selama 30 tahun.
 Berdasarkan Perjanjian Operasi Bersama – Joint Operating Agreement (JOA) yang dirumuskan oleh pihak Kontraktor, MCL bertindak sebagai operator dari KKS Cepu sebagai wakil dari para Kontraktor.
 Proyek Banyu Urip adalah proyek pertama yang dikembangkan pada masa setelah penandatanganan KKS, yang termasuk didalamnya pengembangan lapangan minyak Banyu Urip. Penemuan Lapangan Minyak Banyu Urip diumumkan pada April 2001 dan diperkirakan memiliki kandungan minyak lebih dari 250 juta barel. Pada masa produksi puncak, lapangan minyak Banyu Urip memiliki desain kapasitas produksi hingga 165 ribu barel minyak per hari.
 

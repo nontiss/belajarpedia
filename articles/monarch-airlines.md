@@ -2,7 +2,7 @@
 title: Monarch Airlines
 category: Maskapai penerbangan Britania Raya
 summary: Monarch Airlines merupakan sebuah maskapai penerbangan charter yang berbasis di Luton, England, Britania Raya.
-tags: maskapai penerbangan britania raya, monarch, airlines
+tags: monarch, airlines
 ---
 
 Monarch Airlines merupakan sebuah maskapai penerbangan charter yang berbasis di Luton, England, Britania Raya. Maskapai ini merupakan operator charter terbesar di Britania Raya, dan mengoperasikan penerbangan menuju Eropa, Amerika Serikat, Kepulauan Karibia, India dan Afrika. Maskapai ini juga mengoperasikan penerbangan terjadwal (di bawah merek Monarch Scheduled) menuju beberapa destinasi di Mediterania, termasuk Kepulauan Canary dan Siprus. Basis utamanya terletak di Bandar Udara London Luton, dengan hub di Bandar Udara Internasional Birmingham, Bandar Udara London Gatwick dan Bandara Internasional Manchester.

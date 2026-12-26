@@ -16,12 +16,12 @@ Dari Simpang Sari Manis itu nenek-nenek kita nan 12 orang tsb bersimpang turun (
 3. Nenek Tumbasa.
 4.Nenek Rangkayo Basa.
 Keempat orang Nenek tersebut melewangi daerah sekitar Danau Maninjau sekarang.
-3 (tiga) orang Nenek turun ke Garagahan Padang Sialang, bernama :
+3 (tiga) orang Nenek turun ke Garagahan Padang Sialang, bernama:
 1.Nenek Tuan Pandak Suku Caniago.
 2.Nenek Patih Pahlawan Suku Tanjung.
 3.Nenek Majo Lelo Suku Piliang.
 Ketiga orang Nenek tersebut melewangi daerah semenjak dari Gunung Memelintang hilir, kebarat sampai ke laut nan sedidih dan mearah rantau Pasaman ke Topek Tapian Kandis sekarang.
-5 (lima) orang nenek turun ke Kota Bimo, mearah Pasir Laut. Yaitu Nagari-nagari dalam XII Koto Kabupaten Padang Pariaman sekarang, bernama :
+5 (lima) orang nenek turun ke Kota Bimo, mearah Pasir Laut. Yaitu Nagari-nagari dalam XII Koto Kabupaten Padang Pariaman sekarang, bernama:
 1.Nenek Bandaharo.
 2.Nenek Tundaro
 3.Nenek Sunaro
@@ -37,7 +37,7 @@ Batang kayu2an yang besar.
 Lubuk air yang dalam.
 Batu yang besar-besar.
 Maka oleh karena dalam Nagari ini banyak yang agahan, maka bernamalah Nagari Garagahan yang asal katanya Agahan.
-Semboyannya ;
+Semboyannya;
 Laut sakti – rantau batuah.
 Sakti di nan bana – tuah di nan sakato.
 Kira-kita abad ke 15 masehi datanglah daulat2 dari Pagaruyuang menjalani daerah Rantau Geragahan ini, bertemu dengan Nenek-nenek kita di Garagahan. Oleh karena anak kemenakan (rakyat) sudah mulai banyak, maka disuruhlah Nenek-nenek kita dalam Nagari ini mendirikan Penghulu-penghulu untuk mengatur rakyat Nagari.
@@ -62,19 +62,19 @@ b. Sebelah Selatan dengan daerah XII Koto Kabupaten Padang Pariaman sekarang.
 c. Sebelah Timur dengan Bukit Barisan Gunung Silayang dan daerah XII Koto Kabupaten Padang Pariaman sekarng.
 d. Sebelah Barat dengan Pantai Lautan Hindia.
 Raja-raja adatnya sebagai Pucuk Adat yang disebutkan sebagai Rajo-rajo nan 3 (tigo) selo, yaitu:
-I. Di Nagari Garagahan :
+I. Di Nagari Garagahan:
 1. Datuk Siaga
 2. Datuk Rangkayo Tanpalawan
 3. Datuk Mudo
-II. Di Nagarai Manggopoh :
+II. Di Nagarai Manggopoh:
 1. Datuk Rajo Bandaro
 2. Datuk Basa
 3. Datuk Tambijo
-III. Di Nagari Bawan :
+III. Di Nagari Bawan:
 1. Datuk Rangkayo Kacik
 2. Datuk Palimo Dirajo
 3. Datuk Bagindo Basa
-IV. Di Nagari Tiku :
+IV. Di Nagari Tiku:
 1. Datuk Rangkayo Basa
 2. Datuk Rangkayo Bungsu
 3. Datuk Rangkayo Kacik
@@ -103,7 +103,7 @@ Kemudian kira-kira pada abad ke 17 masehi Nagari Garagahan menjadi 2 Nagari yait
 Disebutkan Garagahan baru karena penduduknya yang baru datang nenek-nenek 7 suku, dinanti pula oleh nenek-nenek nan 7 suku di Nagari Garagahan yang lama. Secara menurut adat. Kok datangnyo tampak muko, dan kok perginyo tampak punggung – kan pergi bertanya dan pulangnyo berberito dengan nenek-nenek nan 7 suku di Nagari Garagahan lama, yaitu pendatang berasal dari tanah Daek, Sitingkai Tilatang Kamang dan Padang Gadut.
 Kira-kira pada abad ke 18 masehi datang pula penduduk dari Tanah Darek Sianok – Koto Gadang, meminta diam pula di Nagari Garagahan ini cara menurut adat.
 Maka oleh Nenek-nenek mamak Garagahan lama dan Garagahan baru, semufakat pula menerimanya, dan diunjukan pulalah tanah-tanah kosong yang akan didiaminya, yaitu tanah-tanah sekitar Bukik Caliak dan Batang Piarau, yang sekarang menjadi Nagari “Kampung Pinang”.
-Dengan demikian maka Nagari Garagahan sekarang sudah menjadi 3 Nagari, yaitu :
+Dengan demikian maka Nagari Garagahan sekarang sudah menjadi 3 Nagari, yaitu:
 1. Garagahan,
 2. Lubuk Basung,
 3. Kampung Pinang.

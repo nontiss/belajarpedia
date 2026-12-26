@@ -2,7 +2,7 @@
 title: Ekskul
 category: Film Indonesia tahun 2006
 summary: Ekskul adalah sebuah film drama-seru Indonesia yang disutradarai Nayato Fio Nuala dan diproduksi pada tahun 2006, dibintangi antara lain oleh Ramon Y. Tungka, Metha Yunatria dan Sheila Marcia.
-tags: film indonesia tahun 2006, film berbahasa indonesia, film kriminal, ekskul
+tags: film berbahasa indonesia, film kriminal, ekskul
 ---
 
 Ekskul adalah sebuah film drama-seru Indonesia yang disutradarai Nayato Fio Nuala dan diproduksi pada tahun 2006, dibintangi antara lain oleh Ramon Y. Tungka, Metha Yunatria dan Sheila Marcia. Plot film ini adalah usaha balas dendam seorang pelajar yang mengalami bullying kepada pelaku bullying.

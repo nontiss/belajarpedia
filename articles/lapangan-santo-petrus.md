@@ -1,11 +1,11 @@
 ---
 title: Lapangan Santo Petrus
 category: Bangunan dan struktur di Vatikan
-summary: Lapangan Santo Petrus ( , bahasa Italia: Piazza San Pietro ) adalah alun-alun besar yang terletak tepat di depan Basilika Santo Petrus di Vatikan, sebuah enklave Kepausan di dalam kota Roma, Italia.
-tags: bangunan dan struktur di vatikan, vatikan, gereja katolik roma, lapangan, santo
+summary: Lapangan Santo Petrus (bahasa Italia: Piazza San Pietro) adalah alun-alun besar yang terletak tepat di depan Basilika Santo Petrus di Vatikan, sebuah enklave Kepausan di dalam kota Roma, Italia.
+tags: vatikan, gereja katolik roma, lapangan, santo
 ---
 
-Lapangan Santo Petrus ( , bahasa Italia: Piazza San Pietro ) adalah alun-alun besar yang terletak tepat di depan Basilika Santo Petrus di Vatikan, sebuah enklave Kepausan di dalam kota Roma, Italia. Alun-alun dan basilika diberi nama Santo Petrus, seorang rasul Yesus yang oleh umat Katolik yang merupakan Paus Gereja Katolik pertama.
+Lapangan Santo Petrus (bahasa Italia: Piazza San Pietro) adalah alun-alun besar yang terletak tepat di depan Basilika Santo Petrus di Vatikan, sebuah enklave Kepausan di dalam kota Roma, Italia. Alun-alun dan basilika diberi nama Santo Petrus, seorang rasul Yesus yang oleh umat Katolik yang merupakan Paus Gereja Katolik pertama.
 Di tengah alun-alun terdapat sebuah obelisk Mesir kuno, didirikan di tempatnya sekarang pada tahun 1586. Gian Lorenzo Bernini merancang alun-alun hampir 100 tahun kemudian, termasuk tiang-tiang besar Doric, sedalam empat kolom, yang menerima pengunjung dalam "lengan keibuan Gereja Induk". Air mancur granit yang dibangun oleh Bernini pada tahun 1675 cocok dengan air mancur lain yang dirancang oleh Carlo Maderno pada tahun 1613. Gian Lorenzo Bernini merancang Lapangan Santo Petrus dari 1656 hingga 1667, di bawah arahan Paus Aleksander VII, "agar dapat menampung jumlah orang-orang terbanyak, yang datang untuk melihat sang Paus memberikan rahmatnya, baik dari tengah fasade gereja maupun dari jendela di Istana Vatikan"
 ## Sejarah
 Ruang terbuka yang terletak di depan basilika didesain ulang oleh Gian Lorenzo Bernini dari tahun 1656 hingga 1667, di bawah arahan Paus Aleksander VII. Bernini telah mengerjakan interior Basilika Santo Petrus selama beberapa dekade; sekarang dia menertibkan ruang dengan pilar-pilarnya yang terkenal, menggunakan tatanan Doric yang disederhanakan, untuk menghindari persaingan dengan fasad mirip istana oleh Carlo Maderno, tetapi Bernini menggunakannya dalam skala kolosal yang belum pernah terjadi sebelumnya agar sesuai dengan ruang dan membangkitkan rasa kagum.

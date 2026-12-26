@@ -2,7 +2,7 @@
 title: Transport in Antarctica
 category: Transport in Antarctica
 summary: Transport in Antarctica has transformed from explorers crossing the isolated remote area of Antarctica by foot to a more open era due to human technologies enabling more convenient and faster transport, predominantly by air and water, but a
-tags: transport in antarctica, transport, antarctica
+tags: transport, antarctica
 ---
 
 Transport in Antarctica has transformed from explorers crossing the isolated remote area of Antarctica by foot to a more open era due to human technologies enabling more convenient and faster transport, predominantly by air and water, but also by land as well.
@@ -14,12 +14,12 @@ Important parts of Antarctic transport include ships, but unlike warmer areas ac
 ## Roads and traverses
 Winds continuously blow snow on roads in Antarctica.
 The South Pole Traverse (McMurdo–South Pole highway) is approximately long and links the United States McMurdo Station on the coast to the Amundsen–Scott South Pole Station. It was constructed by leveling snow and in crevasses, but is not paved. There are flags to mark the road.
-Also, the United States Antarctic Program maintains two ice roads during the summer. One provides access to Pegasus Field on the Ross Ice Shelf. The ice road between Pegasus Field and McMurdo Station is about . The other road provides access to the Ice Runway, which is on sea ice. The road between the Ice Runway and McMurdo Station varies in length from year to year depending on many factors, including ice stability. These roads are critical for resupplying McMurdo Station, Scott Base, and Amundsen–Scott South Pole Station.
+Also, the United States Antarctic Program maintains two ice roads during the summer. One provides access to Pegasus Field on the Ross Ice Shelf. The ice road between Pegasus Field and McMurdo Station is about. The other road provides access to the Ice Runway, which is on sea ice. The road between the Ice Runway and McMurdo Station varies in length from year to year depending on many factors, including ice stability. These roads are critical for resupplying McMurdo Station, Scott Base, and Amundsen–Scott South Pole Station.
 ## Vehicles
 The scarcity and poor quality of road infrastructure limits land transportation by conventional vehicles.
 A normal car on tires has very limited capability in Antarctic conditions. Scientific bases are often built on snow-free areas (oases) close to the
 ocean. Around these stations and on a hard packed snow or ice, tire based vehicles can drive but on deeper and softer snow, a normal tire-based vehicle cannot travel. Due to these limitations, vehicles on belts have been the preferred option in Antarctica. In 1997, two specialized cars with very large tires running tire pressure as low as travelled onto the high Antarctica Plateau, giving strong indication that tire based vehicles could be an option for efficient travelling in Antarctica.
-Mawson Station used classic Volkswagen Beetles, the first production cars to be utilized in Antarctica, from 1963 to 1970. The first of these was named the Antarctica 1 .
+Mawson Station used classic Volkswagen Beetles, the first production cars to be utilized in Antarctica, from 1963 to 1970. The first of these was named the Antarctica 1.
 In December 1997 into February 1998 two AT44, 4x4 cars (built in Iceland by Arctic Trucks with tire size of 44-inch tall) joined an expedition by the Swedish Polar Institution (SWEA). The cars got used to transport people and supplies from the Ice shelf to WASA station, to perform scanning of the snow and support a drilling expedition to on the Antarctica Plateau 76°S 8°03'W. This is the first time tire based vehicles successfully travel on the Antarctica high plateau.
 In 2005, a team of six people took part in the Ice Challenger Expedition. Travelling in a specially designed six wheel drive vehicle, the team completed the journey from the Antarctic coast at Patriot Hills to the geographic South Pole in 69 hours. In doing so they easily beat the previous record of 24 days. They arrived at the South Pole on December 12, 2005.
 The team members on that expedition were Andrew Regan, Jason De Carteret, Andrew Moon, Richard Griffiths, Gunnar Egilsson and Andrew Miles. The expedition successfully showed that wheeled transport on the continent is not only possible but also often more practical. The expedition also hoped to raise awareness about global warming and climate change.
@@ -28,7 +28,7 @@ From 2008 to date (Dec 2015) tire based cars, AT44 4x4 and AT44 6x6 have been us
 A second expedition led by Andrew Regan and Andrew Moon departed in November 2010. The Moon-Regan Trans Antarctic Expedition this time traversed the entire continent twice, using two six-wheel-drive vehicles and a Concept Ice Vehicle designed by Lotus. This time the team used the expedition to raise awareness about the global environmental importance of the Antarctic region and to show that biofuel can be a viable and environmentally friendly option.
 ## Water transport
 Antarctica's only harbour is at McMurdo Station. Most coastal stations have offshore anchorages, and supplies are transferred from ship to shore by small boats, barges, and helicopters. A few stations have a basic wharf facility. All ships at port are subject to inspection in accordance with Article 7, Antarctic Treaty. Offshore anchorage is sparse and intermittent, but poses no problem to sailboats designed for the ice, typically with lifting keels and long shorelines.
-McMurdo Station ( ), Palmer Station ( ); government use only except by permit (see Permit Office under "Legal System"). A number of tour boats, ranging from large motorized vessels to small sailing yachts, visit the Antarctic Peninsula during the summer months (January–March). Most are based in Ushuaia, Argentina.
+McMurdo Station, Palmer Station; government use only except by permit (see Permit Office under "Legal System"). A number of tour boats, ranging from large motorized vessels to small sailing yachts, visit the Antarctic Peninsula during the summer months (January–March). Most are based in Ushuaia, Argentina.
 ## Air transport
 Transport in Antarctica takes place by air, using fixed-wing aircraft and helicopters.
 Runways and helicopter pads have to be kept snow-free to ensure safe take off and landing conditions.

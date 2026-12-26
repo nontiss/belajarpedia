@@ -2,10 +2,10 @@
 title: Kabupaten Kepulauan Siau Tagulandang Biaro
 category: Kabupaten Kepulauan Siau Tagulandang Biaro
 summary: Kabupaten Kepulauan Siau Tagulandang Biaro (singkatan: Kabupaten Sitaro) adalah sebuah kabupaten di provinsi Sulawesi Utara, Indonesia dengan Ibukota Ondong Siau.
-tags: kabupaten kepulauan siau tagulandang biaro, kabupaten di sulawesi utara, kabupaten di indonesia, kabupaten, kepulauan
+tags: kabupaten di sulawesi utara, kabupaten di indonesia, kabupaten, kepulauan
 ---
 
-Kabupaten Kepulauan Siau Tagulandang Biaro (singkatan: Kabupaten Sitaro) adalah sebuah kabupaten di provinsi Sulawesi Utara, Indonesia dengan Ibukota Ondong Siau. Pembentukan Kabupaten Kepulauan Siau Tagulandang Biaro merupakan sebuah perjuangan bersama antara masyarakat, pemerintah dan panitia pembentukan, Kabupaten Kepulauan Siau Tagulandang Biaro di bentuk dari hasil pemekaran wilayah Kabupaten Kepulauan Sangihe dan Talaud ( SATAL ) pada tahun 2007. Jumlah penduduk Kabupaten Kepulauan Siau Tagulandang Biaro hingga pertengahan tahun 2025 sebanyak 70.000 jiwa.
+Kabupaten Kepulauan Siau Tagulandang Biaro (singkatan: Kabupaten Sitaro) adalah sebuah kabupaten di provinsi Sulawesi Utara, Indonesia dengan Ibukota Ondong Siau. Pembentukan Kabupaten Kepulauan Siau Tagulandang Biaro merupakan sebuah perjuangan bersama antara masyarakat, pemerintah dan panitia pembentukan, Kabupaten Kepulauan Siau Tagulandang Biaro di bentuk dari hasil pemekaran wilayah Kabupaten Kepulauan Sangihe dan Talaud (SATAL) pada tahun 2007. Jumlah penduduk Kabupaten Kepulauan Siau Tagulandang Biaro hingga pertengahan tahun 2025 sebanyak 70.000 jiwa.
 Nama Kabupaten Kepulauan Siau Tagulandang Biaro merupakan nama kabupaten terpanjang di Indonesia dengan 32 karakter dan 29 huruf.
 Pembentukan Kabupaten Kepulauan Siau Tagulandang Biaro berdasarkan Undang-Undang Nomor 15 Tahun 2007 yang diterbitkan pada tanggal 2 Januari 2007. Kabupaten Kepulauan Siau Tagulandang Biaro secara resmi didirikan pada tanggal 23 Mei 2007 bersamaan dengan pelantikan Idrus Mokodompit sebagai Pejabat Bupati Kepulauan Siau Tagulandang Biaro.
 ## Geologi

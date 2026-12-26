@@ -2,7 +2,7 @@
 title: Gajayana TV
 category: Stasiun televisi di Jawa Timur
 summary: Gajayana TV adalah salah satu dari stasiun televisi lokal di Indonesia yang menyelenggarakan siaran di Kota Malang, Jawa Timur. Gajayana TV bermarkas di Ruko Dinoyo, Jl. MT. Haryono No. 167 Kav 11 Malang.
-tags: stasiun televisi di jawa timur, gajayana
+tags: gajayana
 ---
 
 Gajayana TV adalah salah satu dari stasiun televisi lokal di Indonesia yang menyelenggarakan siaran di Kota Malang, Jawa Timur. Gajayana TV bermarkas di Ruko Dinoyo, Jl. MT. Haryono No. 167 Kav 11 Malang. Gajayana TV berada dibawah naungan PT Gajayana Media Karya sebagai perusahaan induk yang bergerak dibidang Penyelenggaraan Penyiaran Radio dan Televisi. Pada perkembangannya Gajayana TV akan menjadi stasiun televisi swasta lokal, sesuai dengan proses pengajuan perizinannya untuk mengajukan Izin Penyelenggaraan Penyiaran Lembaga Penyiaran Swasta. "Lebih Dekat & Inspiratif" merupakan pilihan yang diambil oleh media ini.

@@ -12,7 +12,7 @@ Pak Kapten mulai membagi-bagi uang tersebut sementara Parto melangkah pela-pelan
 “Thanks, Letnan...”, ucap salah satu opsir polisi yang menjadi operator.
 “Sama-sama...”, balas Parto berpura-pura senyum.
 Di saat operator lengah dan yang lainnya sibuk dengan menghitung-hitung uang, Parto langsung menekan beberapa tombol khusus tanpa diketahui. Dia berhasil melumpuhkan sistem keamanan dengan dengan cara tetap menampilkan gambar luar dan dalam hotel pada monitor, namun itu hanya gambar mati.
-Parto mangambil seluler-nya dari saku kiri celananya, lalu segera meng-SMS Jarot : Sistem Keamanan Lumpuh...! Segera Menyerang. Tapi, ia bingung menekan tombol OKE.
+Parto mangambil seluler-nya dari saku kiri celananya, lalu segera meng-SMS Jarot: Sistem Keamanan Lumpuh...! Segera Menyerang. Tapi, ia bingung menekan tombol OKE.
 Sebenarnya Parto tidak berniat untuk melakukan hal itu dan tidak tega melihat orang-orang hotel dianiaya. Ternyata Parto masih memiliki hati yang baik dan mau menolong orang. Ia bingung, ibarat sebuah malakama yang diperhadapkan di antara dua pilihan yang harus dipilihnya. Ia ingin menyelamatkan nyawa orang, namun ia juga harus membalas jasa-jasa Jarot terhadapnya. Akhirnya....
 “Tuhan, maafkan aku....”, terpaksa Parto menekan tombol OKE, dan SMS pun terkirim.
 Seluler Jarot bergetar tanpa suara, dan ia melihat pesan masuk serta langsung memberikan perintah.

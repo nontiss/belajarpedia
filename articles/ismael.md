@@ -1,16 +1,16 @@
 ---
 title: Ismael
 category: Kitab Kejadian
-summary: Ismael ( ISO 259-3 Yišmaˁel ; Ismaēl ; ; ; ) adalah tokoh dalam Tanakh, dan Alkitab. Ia adalah putra tertua Abraham yang lahir dari istri keduanya, Hagar, seorang Mesir, hamba perempuan Sara, istri Abraham.
-tags: kitab kejadian, tokoh perjanjian lama, abraham, ismael
+summary: Ismael (ISO 259-3 Yišmaˁel, Ismaēl) adalah tokoh dalam Tanakh, dan Alkitab. Ia adalah putra tertua Abraham yang lahir dari istri keduanya, Hagar, seorang Mesir, hamba perempuan Sara, istri Abraham.
+tags: tokoh perjanjian lama, abraham, ismael
 ---
 
-Ismael ( ISO 259-3 Yišmaˁel ; Ismaēl ; ; ; ) adalah tokoh dalam Tanakh, dan Alkitab. Ia adalah putra tertua Abraham yang lahir dari istri keduanya, Hagar, seorang Mesir, hamba perempuan Sara, istri Abraham. Ia lahir ketika Abraham berusia 86 tahun dan meninggal pada usia 137 tahun. Ismael adalah mertua dari Esau. Dalam agama Islam, tokoh ini disebut Isma'il .
+Ismael (ISO 259-3 Yišmaˁel, Ismaēl) adalah tokoh dalam Tanakh, dan Alkitab. Ia adalah putra tertua Abraham yang lahir dari istri keduanya, Hagar, seorang Mesir, hamba perempuan Sara, istri Abraham. Ia lahir ketika Abraham berusia 86 tahun dan meninggal pada usia 137 tahun. Ismael adalah mertua dari Esau. Dalam agama Islam, tokoh ini disebut Isma'il.
 ## Ayat
 ## Kisah
 Dalam Tanakh (kitab suci Yahudi) dan Alkitab (kitab suci Kristen), keterangan mengenai Isma'il terdapat dalam Kitab Kejadian pasal 16, 17, 21, dan 25. Keterangan mengenai Ismael dalam Al-Qur'an disebutkan pada surah Al-Baqarah (02): 127, 136, 140; An-Nisa' (04): 163; Maryam (19): 54-55; dan Al-Anbiya' (21): 85-86; juga dalam Ash-Shaffat (37): 101-107 menurut pendapat sebagian ulama.
 ## Kelahiran
-Karena lama tidak mempunyai anak, Sara (yang saat itu masih bernama Sarai, istri Abraham (yang saat itu bernama Abram, disebut Ibrahim dalam Islam), memberikan pelayannya yang dari Mesir bernama Hagar (disebut Hajar dalam Islam) kepada Abraham untuk dijadikan istri atau selirnya. Ketika itu Abraham (waktu itu masih bernama Abram) telah 10 tahun tinggal di tanah Kanaan Hal ini merupakan usaha Sara untuk memenuhi janji Tuhan bagi Abram mengenai putranya (sesuai yang dicatat di Kitab .
+Karena lama tidak mempunyai anak, Sara yang saat itu masih bernama Sarai, istri Abraham (yang saat itu bernama Abram, disebut Ibrahim dalam Islam), memberikan pelayannya yang dari Mesir bernama Hagar (disebut Hajar dalam Islam) kepada Abraham untuk dijadikan istri atau selirnya. Ketika itu Abraham (waktu itu masih bernama Abram) telah 10 tahun tinggal di tanah Kanaan Hal ini merupakan usaha Sara untuk memenuhi janji Tuhan bagi Abram mengenai putranya sesuai yang dicatat di Kitab.
 Namun setelah Hagar mengandung, dia jadi memandang rendah Sarai. Lalu Sarai berkata pada Abram, "Penghinaan yang kuderita ini adalah tanggung jawabmu; akulah yang memberikan hambaku ke pangkuanmu, tetapi baru saja ia tahu, bahwa ia mengandung, ia memandang rendah akan aku; Tuhan kiranya yang menjadi Hakim antara aku dan engkau." Abram membalas, "Hambamu itu di bawah kekuasaanmu, perbuatlah kepadanya apa yang kaupandang baik." Lalu Sarai menindas Hagar, sehingga ia lari meninggalkannya.
 Malaikat kemudian menemui Hagar dekat suatu mata air di padang gurun, yakni dekat mata air di jalan ke Syur, dan berkata pada Hagar, "Hagar, hamba Sarai, dari manakah datangmu dan ke manakah pergimu?" Hagar menjawab, "Aku lari meninggalkan Sarai, nyonyaku." Malaikat tersebut membalas, "Kembalilah kepada nyonyamu, biarkanlah engkau ditindas di bawah kekuasaannya. Aku akan membuat sangat banyak keturunanmu, sehingga tidak dapat dihitung karena banyaknya. Engkau mengandung dan akan melahirkan seorang anak laki-laki dan akan menamainya Ismael, sebab Tuhan telah mendengar tentang penindasan atasmu itu."
 Hagar menamakan Tuhan yang telah berfirman kepadanya itu dengan sebutan, "Engkaulah El-Roi." Sebab katanya, "Bukankah di sini kulihat Dia yang telah melihat aku?" dan orang menamakan sumur tempat pertemuan itu, sumur Lahai-Roi, terletak di antara Kadesh dan Bered. Lalu Hagar melahirkan seorang putra saat Abram berusia 86 tahun dan anak itu dinamai Ismael.

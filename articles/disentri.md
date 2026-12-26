@@ -2,7 +2,7 @@
 title: Disentri
 category: Penyakit pencernaan
 summary: Kata Disentri berasal dari bahasa Yunani, yaitu dys (gangguan) dan enteron (usus), yang berarti radang usus yang menimbulkan gejala meluas, tinja lendir bercampur darah. Gejala-gejala disentri antara lain adalah:
-tags: penyakit pencernaan, penyakit bakterial, penyakit menular usus, disentri
+tags: penyakit bakterial, penyakit menular usus, disentri
 ---
 
 Kata Disentri berasal dari bahasa Yunani, yaitu dys (gangguan) dan enteron (usus), yang berarti radang usus yang menimbulkan gejala meluas, tinja lendir bercampur darah. Gejala-gejala disentri antara lain adalah:
@@ -12,11 +12,11 @@ Kata Disentri berasal dari bahasa Yunani, yaitu dys (gangguan) dan enteron (usus
 - Nyeri saat buang air besar (tenesmus)
 ## Etiologi
 - Bakteri (Disentri basiler)
-- Shigella , penyebab disentri yang terpenting dan tersering (±60% kasus disentri yang dirujuk serta hampir semua kasus disentri yang berat dan mengancam jiwa disebabkan oleh Shigella ).
+- Shigella, penyebab disentri yang terpenting dan tersering (±60% kasus disentri yang dirujuk serta hampir semua kasus disentri yang berat dan mengancam jiwa disebabkan oleh Shigella).
 - Escherichia coli enteroinvasif (EIEC)
 - Salmonella
-- Campylobacter jejuni , terutama pada bayi
-- Amoeba (Disentri amoeba), disebabkan Entamoeba hystolitica , lebih sering pada anak usia > 5 tahun
+- Campylobacter jejuni, terutama pada bayi
+- Amoeba (Disentri amoeba), disebabkan Entamoeba hystolitica, lebih sering pada anak usia > 5 tahun
 ## Patofisiologi
 - Referensi:
 Transmisi: fecal-oral, melalui: makanan / air yang terkontaminasi, kontak dari orang ke orang.

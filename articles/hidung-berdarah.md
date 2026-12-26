@@ -1,12 +1,12 @@
 ---
 title: Hidung berdarah
 category: Cedera
-summary: Hidung berdarah (Kedokteran: epistaksis atau Inggris: epistaxis ) atau mimisan adalah satu keadaan pendarahan dari hidung yang keluar melalui lubang hidung.
-tags: cedera, radang, hidung, berdarah
+summary: Hidung berdarah (Kedokteran: epistaksis atau Inggris: epistaxis) atau mimisan adalah satu keadaan pendarahan dari hidung yang keluar melalui lubang hidung.
+tags: radang, hidung, berdarah
 ---
 
 - ALIH Mimisan
-Hidung berdarah (Kedokteran: epistaksis atau Inggris: epistaxis ) atau mimisan adalah satu keadaan pendarahan dari hidung yang keluar melalui lubang hidung.
+Hidung berdarah (Kedokteran: epistaksis atau Inggris: epistaxis) atau mimisan adalah satu keadaan pendarahan dari hidung yang keluar melalui lubang hidung.
 Ada dua tipe pendarahan pada hidung:
 - Tipe anterior (bagian depan). Merupakan tipe yang biasa terjadi.
 - Tipe posterior (bagian belakang).

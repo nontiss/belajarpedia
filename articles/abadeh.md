@@ -1,11 +1,11 @@
 ---
 title: Abadeh
 category: Populated places in Abadeh County
-summary: Abadeh ( ) is a city in the Central District of Abadeh County, Fars province, Iran, serving as capital of both the county and the district.
-tags: populated places in abadeh county, cities in fars province, abadeh
+summary: Abadeh is a city in the Central District of Abadeh County, Fars province, Iran, serving as capital of both the county and the district.
+tags: cities in fars province, abadeh
 ---
 
-Abadeh ( ) is a city in the Central District of Abadeh County, Fars province, Iran, serving as capital of both the county and the district.
+Abadeh is a city in the Central District of Abadeh County, Fars province, Iran, serving as capital of both the county and the district.
 Abadeh is the largest city in the Northern Fars Region (South-Central Iran), which is famed for its carved wood-work, made of the wood of pear and box trees.
 ## Demographics
 ## Population
@@ -16,9 +16,9 @@ With the spread of the Babi movement and later the Baha'i faith in Iran, Abadeh 
 ## Geography
 ## Location
 Abadeh is at an elevation of in a fertile plain on the high road between Isfahan and Shiraz, from the former and from the latter.
-Abadeh is in the northernmost point of Fars province. The city is connected to Isfahan province from the north and west, Safacity and Eqlid from the south, and Yazd province from the east. The city is located north of Shiraz, south of Tehran, south of Isfahan, and southwest of Yazd. The geographical area of Abadeh is , which is about 11% of the total area of the province.
+Abadeh is in the northernmost point of Fars province. The city is connected to Isfahan province from the north and west, Safacity and Eqlid from the south, and Yazd province from the east. The city is located north of Shiraz, south of Tehran, south of Isfahan, and southwest of Yazd. The geographical area of Abadeh is, which is about 11% of the total area of the province.
 ## Climate
-Abadeh features an arid climate (Köppen climate classification BWk ) with heat and dryness over summer, and cold (extreme at times) and relatively wetter winters, with huge variations between daytime and nighttime throughout the year. The area can experience severely cold weather due to its high elevation.
+Abadeh features an arid climate (Köppen climate classification BWk) with heat and dryness over summer, and cold (extreme at times) and relatively wetter winters, with huge variations between daytime and nighttime throughout the year. The area can experience severely cold weather due to its high elevation.
 ## Economy
 ## Air defense base
 In 2012 Iran announced it had started the construction of an air defense site in the city of Abadeh. The site is planned to be the largest in the country and will house 6,000 personnel for a variety of duties, including educational ones.

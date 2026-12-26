@@ -1,11 +1,11 @@
 ---
 title: Kaligrafi
 category: Kaligrafi
-summary: Kaligrafi , (berasal dari bahasa Yunani καλλιγραφία ( kalligraphía ) yang merupakan kombinasi dari dua kata dalam bahasa Yunani: κάλλος (kállos) yang artinya "keindahan", dan γράφω (gráfo) yang artinya "tulisan") yang berarti tulisan yang i
-tags: kaligrafi, seni rupa, seni rupa islam
+summary: Kaligrafi, (berasal dari bahasa Yunani καλλιγραφία (kalligraphía) yang merupakan kombinasi dari dua kata dalam bahasa Yunani: κάλλος (kállos) yang artinya "keindahan", dan γράφω (gráfo) yang artinya "tulisan") yang berarti tulisan yang i
+tags: seni rupa, seni rupa islam
 ---
 
-Kaligrafi , (berasal dari bahasa Yunani καλλιγραφία ( kalligraphía ) yang merupakan kombinasi dari dua kata dalam bahasa Yunani: κάλλος (kállos) yang artinya "keindahan", dan γράφω (gráfo) yang artinya "tulisan") yang berarti tulisan yang indah. Kaligrafi adalah seni dan teknik menata huruf untuk membuat sebuah bahasa telihat dan menarik perhatian orang yang membacanya. Pengaturan jenis huruf melibatkan pemilihan jenis huruf, ukuran titik, panjang garis, leading (jarak baris), mengatur jarak antar kelompok huruf ( tracking ) dan menyesuaikan ruang antara pasangan huruf. Praktik kaligrafi kontemporer dapat didefinisikan sebagai "seni memberikan bentuk pada huruf atau tanda-tanda dengan cara yang ekspresif, harmonis, dan terampil". Kaligrafi merupakan sebuah gaya penulisan yang digambarkan melalui sebuah aksara, tulisan tangan atau alfabet.
+Kaligrafi, (berasal dari bahasa Yunani καλλιγραφία (kalligraphía) yang merupakan kombinasi dari dua kata dalam bahasa Yunani: κάλλος (kállos) yang artinya "keindahan", dan γράφω (gráfo) yang artinya "tulisan") yang berarti tulisan yang indah. Kaligrafi adalah seni dan teknik menata huruf untuk membuat sebuah bahasa telihat dan menarik perhatian orang yang membacanya. Pengaturan jenis huruf melibatkan pemilihan jenis huruf, ukuran titik, panjang garis, leading (jarak baris), mengatur jarak antar kelompok huruf (tracking) dan menyesuaikan ruang antara pasangan huruf. Praktik kaligrafi kontemporer dapat didefinisikan sebagai "seni memberikan bentuk pada huruf atau tanda-tanda dengan cara yang ekspresif, harmonis, dan terampil". Kaligrafi merupakan sebuah gaya penulisan yang digambarkan melalui sebuah aksara, tulisan tangan atau alfabet.
 Meskipun kaligrafi dalam huruf arab lebih dikenal, tetapi banyak pula penerapan aplikasi ke dalam tulisan latin.
 ## Sejarah Kaligrafi
 Kaligrafi adalah sebuah bentuk ekspresi visual tertua yang telah dipraktikkan selama berabad-abad di berbagai budaya di dunia. Awal mula kaligrafi dapat ditelusuri kembali ke peradaban awal seperti Mesir kuno, Mesopotamia, dan Cina. Ketiga peradaban ini telah mengenal kekuatan baca tulis dan berusaha untuk meningkatkannya melalui penggunaan keindahan dan naskah yang rumit.
@@ -16,7 +16,7 @@ Ketika kaligrafi menyebar ke berbagai wilayah, setiap budaya mengembangkan gaya 
 Selama masa Renaisans di Eropa, kaligrafi mengalami kebangkitan. Penemuan mesin cetak oleh Johannes Gutemberg pada abat ke-15 membawa era baru dalam produksi massal materi tertulis. Namun, kaligrafi terus dihargai karena kualitas estetikanya dan sering digunakan dalam desain buku dan huruf hias.
 Di era modern, kaligrafi telah berevolusi untuk merangkul gaya dan teknik baru. Dengan munculnya alat digital, para kaligrafer sekarang dapat membuat dan membagikan karya mereka dengan lebih mudah daripada sebelumnya. Namun, seni kaligrafi tradisional tetap sangat dihormati dan dihargai, karena seni ini memiliki hubungan yang mendalam dengan sejarah dan budaya.
 ## Kaligrafi Islam
-Artikel utama halaman ini : Kaligrafi Islam
+Artikel utama halaman ini: Kaligrafi Islam
 Di dalam seni rupa Islam, tulisan arab sering kali dibuat kaligrafi. Biasanya isinya disadur ayat-ayat Al-Quran. Bentuknya bermacam-macam, tidak selalu pena di atas kertas, tetapi sering kali juga ditatahkan di atas logam atau kulit.
 Salah satu bentuk penerapan kaligrafi Islam sebagai seni hias adalah di Istana Al Hamra, Spanyol.
 ## Kaligrafi Masjid

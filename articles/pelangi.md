@@ -2,7 +2,7 @@
 title: Pelangi
 category: Fenomena optis atmosfer
 summary: Pelangi adalah fenomena meteorologi yang disebabkan oleh pantulan, pembiasan, dan difraksi (lenturan) cahaya dalam tetesan air hujan yang menghasilkan spektrum cahaya yang muncul di langit.
-tags: fenomena optis atmosfer, pelangi
+tags: pelangi
 ---
 
 Pelangi adalah fenomena meteorologi yang disebabkan oleh pantulan, pembiasan, dan difraksi (lenturan) cahaya dalam tetesan air hujan yang menghasilkan spektrum cahaya yang muncul di langit. Pelangi biasanya berbentuk busur melingkar yang berwarna-warni. Pelangi yang disebabkan oleh sinar matahari selalu muncul di bagian langit yang berhadapan langsung dengan matahari.
@@ -17,7 +17,7 @@ Pelangi bisa disebabkan oleh berbagai bentuk air di udara. Ini termasuk tidak ha
 Pelangi dapat diamati setiap kali ada tetesan air di udara dan sinar matahari bersinar dari belakang pengamat pada sudut ketinggian rendah. Karena itu, pelangi biasanya terlihat di langit barat pada pagi hari dan di langit timur pada sore hari. Tampilan pelangi paling spektakuler terjadi saat separuh langit masih gelap dengan awan hujan dan pengamat berada di tempat dengan langit cerah ke arah matahari. Hasilnya adalah pelangi bercahaya yang kontras dengan latar belakang yang digelapkan. Selama kondisi jarak pandang yang baik, pelangi sekunder yang lebih besar tetapi lebih redup sering terlihat. Pelangi sekunder muncul sekitar 10° di luar batas pelangi primer, dengan urutan warna yang terbalik.
 Efek pelangi juga biasa terlihat di dekat air terjun atau air mancur. Selain itu, efeknya dapat dibuat secara artifisial dengan menyebarkan tetesan air ke udara selama hari yang cerah. Meski jarang terjadi, moonbow (pelangi bulan) atau pelangi malam hari, dapat terlihat pada malam bulan yang terang benderang. Karena persepsi visual manusia terhadap warna buruk dalam cahaya redup, moonbow sering terlihat berwarna putih.
 Sulit untuk memotret setengah lingkaran lengkap pelangi dalam satu bingkai, karena hal ini membutuhkan sudut pandang 84°. Untuk kamera 35 mm, diperlukan lensa sudut lebar dengan panjang fokus 19 mm atau kurang. Sekarang perangkat lunak untuk menggabungkan beberapa gambar menjadi panorama tersedia, gambar seluruh busur dan bahkan busur sekunder dapat dibuat dengan cukup mudah dari serangkaian bingkai yang tumpang tindih.
-Dari atas bumi seperti di dalam pesawat terbang, terkadang pelangi dapat dilihat sebagai lingkaran penuh. Fenomena ini dapat disalahartikan dengan fenomena optik glory , tetapi glory biasanya jauh lebih kecil, hanya mencakup 5–20°.
+Dari atas bumi seperti di dalam pesawat terbang, terkadang pelangi dapat dilihat sebagai lingkaran penuh. Fenomena ini dapat disalahartikan dengan fenomena optik glory, tetapi glory biasanya jauh lebih kecil, hanya mencakup 5–20°.
 Langit di dalam pelangi primer lebih terang dari langit di luar busur pelangi. Ini terjadi karena setiap tetesan hujan berbentuk bola dan menyebarkan cahaya ke seluruh cakram melingkar di langit. Jari-jari cakram bergantung pada panjang gelombang cahaya, dengan cahaya merah tersebar pada sudut yang lebih besar daripada cahaya biru. Di sebagian besar cakram, cahaya yang tersebar di semua panjang gelombang saling tumpang tindih, menghasilkan cahaya putih yang menerangi langit. Di bagian tepinya, pengaruh panjang gelombang dari hamburan cahaya akan memunculkan pelangi.
 Cahaya busur pelangi primer 96% terpolarisasi bersinggungan dengan lengkungan. Cahaya busur sekunder terpolarisasi 90%.
 ## Bacaan lanjutan

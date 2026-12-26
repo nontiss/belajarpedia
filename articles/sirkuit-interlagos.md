@@ -1,11 +1,11 @@
 ---
 title: Sirkuit Interlagos
 category: São Paulo
-summary: Sirkuit Interlagos , secara resmi bernama Autódromo José Carlos Pace , merupakan salah satu sirkuit balap yang terletak di São Paulo, Brasil. Sirkuit ini memiliki panjang 4,309 km.
-tags: são paulo, sirkuit formula satu, grand prix brasil, sirkuit, interlagos
+summary: Sirkuit Interlagos, secara resmi bernama Autódromo José Carlos Pace, merupakan salah satu sirkuit balap yang terletak di São Paulo, Brasil. Sirkuit ini memiliki panjang 4,309 km.
+tags: sirkuit formula satu, grand prix brasil, sirkuit, interlagos
 ---
 
-Sirkuit Interlagos , secara resmi bernama Autódromo José Carlos Pace , merupakan salah satu sirkuit balap yang terletak di São Paulo, Brasil. Sirkuit ini memiliki panjang 4,309 km. Sirkuit ini dinamai menurut nama pembalap Formula Satu asal brazil, Carlos Pace. Jumlah tikungannya ada 15. Sirkuit ini biasanya dipakai untuk balap Formula Satu. Pada tahun 2003, balapan ini dihentikan pada lap ke-55 karena ada kecelakaan. Giancarlo Fisichella meraih kemenangan pertama di sirkuit ini pada tahun 2003.
+Sirkuit Interlagos, secara resmi bernama Autódromo José Carlos Pace, merupakan salah satu sirkuit balap yang terletak di São Paulo, Brasil. Sirkuit ini memiliki panjang 4,309 km. Sirkuit ini dinamai menurut nama pembalap Formula Satu asal brazil, Carlos Pace. Jumlah tikungannya ada 15. Sirkuit ini biasanya dipakai untuk balap Formula Satu. Pada tahun 2003, balapan ini dihentikan pada lap ke-55 karena ada kecelakaan. Giancarlo Fisichella meraih kemenangan pertama di sirkuit ini pada tahun 2003.
 ## Sejarah
 Tanah tempat sirkuit ini dibeli pada tahun 1926 oleh pengembang properti yang ingin membangun pemukiman. karena kesulitan ekonomi yang sebagian disebabkan oleh jatuhnya pasar saham 1929, diputuskan untuk membangun trek balapan sebagai gantinya. Pembangunan sirkuit dimulai dari tahun 1938 dan diresmikan pada Mei 1940. desain sirkuit tersebut didasarkan pada Roosevelt Raceway di kota New York (tata letak 1937).
 Nama tradisional sirkuit ini (secara harfiah, "di antara danau") berasal dari lokasinya di daerah Interlagos, yang merupakan sebuah daerah yang berada di antara 2 danau buatan besar, Guarapiranga dan Billings, yang dibangun pada awal abad ke-20 untuk menyuplai kota dengan air dan tenaga listrik. sirkuit ini diganti namanya pada 1985 dari "Autódromo de Interlagos" ke "Autódromo Jose Carlos Pace" untuk menghormati pembalap Formula Satu asal Brasil José Carlos Pace, yang meninggal dunia akibat kecelakaan pesawat di tahun 1977.

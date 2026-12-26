@@ -2,7 +2,7 @@
 title: Kabupaten Tapin
 category: Kabupaten Tapin
 summary: Kabupaten Tapin adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Selatan, Indonesia. Ibu kotanya adalah Rantau, yang merupakan bagian dari kecamatan Tapin Utara.
-tags: kabupaten tapin, kabupaten di kalimantan selatan, kabupaten di indonesia, kabupaten, tapin
+tags: kabupaten di kalimantan selatan, kabupaten di indonesia, kabupaten, tapin
 ---
 
 Kabupaten Tapin adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Selatan, Indonesia. Ibu kotanya adalah Rantau, yang merupakan bagian dari kecamatan Tapin Utara. Kabupaten Tapin memiliki luas wilayah 2.174,95 km2 dan jumlah penduduk sebanyak 203.660 jiwa (2025), dengan kepadatan penduduk 93 jiwa/km2.
@@ -17,7 +17,7 @@ Lahan pada pantai di Kabupaten Tapin berupa rawa pasang surut. Apabila dilihat d
 Jika dilihat dari kelas kemiringannya, Kabupaten Tapin merupakan daerah yang landai dengan kemiringan 0-2% yang meliputi 82,93% dari luas daerah di Kabupaten Tapin, sedangkan pada kelas kemiringan antara 2,1-8% hanya meliputi 0,62% dari luas wilayah Kabupaten Tapin.
 ## Sejarah
 ## Wilayah Kesultanan Banjar dan Hindia Belanda
-Status Kesultanan Banjar setelah dihapuskan pada tahun 1860 masuk ke dalam Gouverment van Borneo , yaitu termasuk dalam Karesidenan Afdeeling Selatan dan Timur Borneo. Wilayah ini dibagi dalam 4 afdeeling , salah satunya adalah afdeeling Martapura (di bawah regent Pangeran Jaya Pemenang) yang terbagi dalam 5 distrik, yaitu Distrik Martapura, Distrik Riam Kanan, Distrik Riam Kiwa, Distrik Benua Empat dan Distrik Margasari.
+Status Kesultanan Banjar setelah dihapuskan pada tahun 1860 masuk ke dalam Gouverment van Borneo, yaitu termasuk dalam Karesidenan Afdeeling Selatan dan Timur Borneo. Wilayah ini dibagi dalam 4 afdeeling, salah satunya adalah afdeeling Martapura (di bawah regent Pangeran Jaya Pemenang) yang terbagi dalam 5 distrik, yaitu Distrik Martapura, Distrik Riam Kanan, Distrik Riam Kiwa, Distrik Benua Empat dan Distrik Margasari.
 Selanjutnya terjadi perubahan dalam keorganisasian pemerintahan Hindia Belanda. Di bawah afdeeling terdapat onderafdeeling dan distrik. Distrik Benua Ampat dan Distrik Margasari kemudian berada di bawah Onderafdeeling Benua Ampat en Margasari dan digabungkan ke dalam Afdeeling Kandangan yang baru dibentuk. Afdeeling Kandangan terdiri 3 onderafdeeling (dengan 6 distrik), salah satunya adalah Onderafdeeling Benua Ampat en Margasari dengan distriknya, yaitu Benua Ampat dan Margasari.
 ## Pembentukan Kabupaten
 Era 1950-1960-an wilayah Tapin berbentuk Kawedanan, yaitu Kawedanan Tapin dengan ibu kota Kota Rantau yang juga masih dalam daerah Kabupaten Hulu Sungai Selatan (HSS) beribu kota di Kandangan. Kewedanan Tapin kala itu hanya mempunyai 3 wilayah kecamatan yakni kecamatan Tapin Utara yang beribu kota Rantau, Kecamatan Tapin Selatan yang beribu kota di Tambarangan dan Kecamatan Tapin Hilir yang beribu kota di Margasari.

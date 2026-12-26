@@ -1,11 +1,11 @@
 ---
 title: Andrew Jackson
 category: Presiden Amerika Serikat
-summary: Andrew Jackson ( ) adalah Presiden Amerika Serikat yang ke-7. Ia memegang dua kali masa jabatan presiden berturut turut tahun 1829 - 1837.
-tags: presiden amerika serikat, politikus partai demokrat (amerika serikat), freemason, andrew, jackson
+summary: Andrew Jackson adalah Presiden Amerika Serikat yang ke-7. Ia memegang dua kali masa jabatan presiden berturut turut tahun 1829 - 1837.
+tags: politikus partai demokrat, freemason, andrew, jackson
 ---
 
-Andrew Jackson ( ) adalah Presiden Amerika Serikat yang ke-7. Ia memegang dua kali masa jabatan presiden berturut turut tahun 1829 - 1837. Amerika memasuki masa penting selama 8 tahun pemerintahan Presiden Andrew Jackson, berkatnya Amerika Serikat menjadi lebih kuat. Slogannya yang terkenal adalah
+Andrew Jackson adalah Presiden Amerika Serikat yang ke-7. Ia memegang dua kali masa jabatan presiden berturut turut tahun 1829 - 1837. Amerika memasuki masa penting selama 8 tahun pemerintahan Presiden Andrew Jackson, berkatnya Amerika Serikat menjadi lebih kuat. Slogannya yang terkenal adalah
 ## Biografi & Karier
 Andrew Jackson lahir pada 15 Maret 1767 di sebuah dusun, Waxhaw, South Carolina. Dua minggu sebelum kelahirannya, ayahnya meninggal dunia. Andrew Jackson yatim sejak lahir.
 Andrew Jackson diasuh oleh ibunya yang tinggal bersama iparnya. Pada masa itu ia tidak memiliki banyak kesempatan untuk bersekolah, tetapi ia memiliki kemauan keras, semangat merdeka, dan keberanian besar yang hidup dalam dirinya.

@@ -2,7 +2,7 @@
 title: Kabupaten Seluma
 category: Kabupaten Seluma
 summary: Kabupaten Seluma adalah sebuah wilayah kabupaten di Provinsi Bengkulu, Indonesia. Ibu kotanya adalah Pasar Tais. Kabupaten Seluma terbentuk berdasarkan Undang-Undang Nomor 3 Tahun 2003.
-tags: kabupaten seluma, kabupaten di bengkulu, kabupaten di indonesia, kabupaten, seluma
+tags: kabupaten di bengkulu, kabupaten di indonesia, kabupaten, seluma
 ---
 
 Kabupaten Seluma adalah sebuah wilayah kabupaten di Provinsi Bengkulu, Indonesia. Ibu kotanya adalah Pasar Tais. Kabupaten Seluma terbentuk berdasarkan Undang-Undang Nomor 3 Tahun 2003.

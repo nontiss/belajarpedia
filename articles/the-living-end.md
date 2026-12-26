@@ -2,10 +2,10 @@
 title: The Living End
 category: Grup musik Australia
 summary: The Living End adalah band Punkability asal Melbourne, Australia yang terbentuk sekitar tahun 1994. Band ini sudah 2 kali meraih posisi pertama di ARIA chart ampuh.
-tags: grup musik australia, living
+tags: living
 ---
 
-The Living End adalah band Punkability asal Melbourne, Australia yang terbentuk sekitar tahun 1994. Band ini sudah 2 kali meraih posisi pertama di ARIA chart ampuh. Band ini juga sukses di U.K dan U.S, Selain itu band pernah menerima penghargaan Drummer terbaik , Aksi panggung terbaik , Penampilan konser terbaik di TV and Band terbaik , pada tahun 2006 di Jack Awards.
+The Living End adalah band Punkability asal Melbourne, Australia yang terbentuk sekitar tahun 1994. Band ini sudah 2 kali meraih posisi pertama di ARIA chart ampuh. Band ini juga sukses di U.K dan U.S, Selain itu band pernah menerima penghargaan Drummer terbaik, Aksi panggung terbaik, Penampilan konser terbaik di TV and Band terbaik, pada tahun 2006 di Jack Awards.
 ## Sejarah
 The Living End terbentuk pada 1994 sesudah Chris Cheney menemui Scott Owen.
 Dua orang anak laki-laki itu terlebih dulu diperkenalkan kepada satu sama lain oleh kakak mereka di Wheelers Hill Secondary College di Melbourne.
@@ -22,7 +22,7 @@ Sesudah tahun yang mengelilingi Australia, Hidup lagi Berakhir menuju ke dalam s
 Hasil adalah Second Solution/Prisoner of Society
 sekarang berganti aliran
 ## Breakout
-Second Solution/Prisoner of Society dengan cepat menjadi pukulan nasional, pengganti-sampingan menjadi orang Australia menjual yang paling tinggi tunggal 90 's, memetakan #1 dan menerima Pengahargaan NYANYIAN 1998 bagi Highest Selling Single .
+Second Solution/Prisoner of Society dengan cepat menjadi pukulan nasional, pengganti-sampingan menjadi orang Australia menjual yang paling tinggi tunggal 90 's, memetakan #1 dan menerima Pengahargaan NYANYIAN 1998 bagi Highest Selling Single.
 Gerombolan melamar kepada Modular Recordings untuk pengeluaran mereka debut self bergelar album.
 Album mendapat sambutan hangat dari hadirin Australia.
 The Living End di waktu menjual paling tinggi debut batu album di sejarah musik Australia, sekarang 5 kali platina, dan memetakan di #1.

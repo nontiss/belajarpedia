@@ -1,11 +1,11 @@
 ---
 title: Perumpamaan perjamuan kawin
 category: Injil Matius
-summary: Perumpamaan tentang perjamuan kawin adalah sebuah perumpamaan yang diajarkan oleh Yesus Kristus kepada murid-muridnya. Kisah ini tercantum di dalam Injil Matius yaitu bagian Perjanjian Baru di Alkitab Kristen pada .
-tags: injil matius, perumpamaan yesus, perumpamaan, perjamuan, kawin
+summary: Perumpamaan tentang perjamuan kawin adalah sebuah perumpamaan yang diajarkan oleh Yesus Kristus kepada murid-muridnya. Kisah ini tercantum di dalam Injil Matius yaitu bagian Perjanjian Baru di Alkitab Kristen pada.
+tags: perumpamaan yesus, perumpamaan, perjamuan, kawin
 ---
 
-Perumpamaan tentang perjamuan kawin adalah sebuah perumpamaan yang diajarkan oleh Yesus Kristus kepada murid-muridnya. Kisah ini tercantum di dalam Injil Matius yaitu bagian Perjanjian Baru di Alkitab Kristen pada . Perumpamaan ini hampir sama dengan perumpamaan yang terdapat dalam Injil Lukas pasal 14 yang bertajuk perumpamaan orang-orang yang berdalih.
+Perumpamaan tentang perjamuan kawin adalah sebuah perumpamaan yang diajarkan oleh Yesus Kristus kepada murid-muridnya. Kisah ini tercantum di dalam Injil Matius yaitu bagian Perjanjian Baru di Alkitab Kristen pada. Perumpamaan ini hampir sama dengan perumpamaan yang terdapat dalam Injil Lukas pasal 14 yang bertajuk perumpamaan orang-orang yang berdalih.
 ## Perjamuan kawin
 ## Penjelasan
 Raja tersebut melambangkan Allah, dan perjamuan kawin tersebut melambangkan Surga. Para undangan melambangkan umat pilihan Allah, yakni bangsa Israel. Allah mengundang umat pilihannya, tetapi mereka tidak mau datang. Allah lalu mengutus Yesus kepada orang Israel, tetapi orang Israel tetap tidak mau percaya, dan bahkan menangkap, menyiksa dan membunuh Yesus. Maka Allah lalu menghukum mereka dengan menghancurkan Israel oleh bangsa Romawi dan bangsa-bangsa lainnya sehingga bangsa Israel tercerai-berai hingga abad ke-20.
@@ -15,7 +15,7 @@ Gambaran eskatologis suatu perjamuan (terutama perjamuan pernikahan) juga muncul
 Sasaran perumpamaan ini adalah orang-orang beragama yang tidak punya waktu untuk Allah; mereka digambarkan sebagai orang-orang yang menerima undangan, tetapi saat hidangan sudah siap, menyatakan terlalu sibuk untuk hadir.
 Augustinus berpendapat bahwa pakaian pesta itu sebenarnya disediakan oleh sang pengundang, tetapi tampaknya bukan implikasi yang dimaksudkan. tetapi penafsiran ini tidak diterima luas sekalipun pada zaman kuno.
 Martin Luther menafsirkan pakaian itu melambangkan Yesus Kristus sendiri.
-John Calvin merujuk kepada penafsiran lain dalam komentarnya: Mengenai pakaian pesta (perjamuan pernikaha) , itukah iman, atau hidup yang kudus? Ini adalah kontroversi yang tidak berguna; karena iman tidak dapat dipisahkan dari perbuatan baik, maupun perbuatan baik tidak dapat muncul dari sumber-sumber selain iman.
+John Calvin merujuk kepada penafsiran lain dalam komentarnya: Mengenai pakaian pesta (perjamuan pernikaha), itukah iman, atau hidup yang kudus? Ini adalah kontroversi yang tidak berguna; karena iman tidak dapat dipisahkan dari perbuatan baik, maupun perbuatan baik tidak dapat muncul dari sumber-sumber selain iman.
 ## Karya seni
 Perumpamaan ini telah digambarkan oleh sejumlah seniman termasuk Bernardo Cavallino, Jan Luyken, dan John Everett Millais.
 Berbagai nyanyian Kristen telah dibuat dengan ilham dari perumpamaan ini, misalnya "All is ready" karya Fanny Crosby, dan "All Things are Ready" karya Charles H. Gabriel

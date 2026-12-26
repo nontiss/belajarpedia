@@ -1,11 +1,11 @@
 ---
 title: Tentena
 category: Kota di Sulawesi Tengah
-summary: Tentena ( ), adalah sebuah kota kecil di Kabupaten Poso, Sulawesi Tengah, Indonesia. Tentena merupakan ibu kota kecamatan Pamona Puselemba.
-tags: kota di sulawesi tengah, kabupaten poso, tentena
+summary: Tentena, adalah sebuah kota kecil di Kabupaten Poso, Sulawesi Tengah, Indonesia. Tentena merupakan ibu kota kecamatan Pamona Puselemba.
+tags: kabupaten poso, tentena
 ---
 
-Tentena ( ), adalah sebuah kota kecil di Kabupaten Poso, Sulawesi Tengah, Indonesia. Tentena merupakan ibu kota kecamatan Pamona Puselemba. Kota ini terletak di pinggiran Danau Poso, sekitar 54 km sebelah tenggara dari ibu kota kabupaten Poso dan 258 km sebelah tenggara Kota Palu, ibu kota provinsi Sulawesi Tengah.
+Tentena, adalah sebuah kota kecil di Kabupaten Poso, Sulawesi Tengah, Indonesia. Tentena merupakan ibu kota kecamatan Pamona Puselemba. Kota ini terletak di pinggiran Danau Poso, sekitar 54 km sebelah tenggara dari ibu kota kabupaten Poso dan 258 km sebelah tenggara Kota Palu, ibu kota provinsi Sulawesi Tengah.
 Tentena memiliki total luas 82.49 km 2 dengan populasi mencapai 11.233 jiwa. Tentena adalah kota terbesar kedua di Kabupaten Poso, setelah ibu kota kabupaten. Kawasan urban Tentena umumnya terdiri dari tiga kelurahan, yaitu kelurahan Tentena, Sangele, dan Pamona.
 Tentena merupakan pusat dari Gereja Kristen Sulawesi Tengah. Tentena juga merupakan lokasi penyelenggaraan dari festival pariwisata tahunan yang digelar sejak tahun 1991, Festival Danau Poso.
 ## Etimologi
@@ -19,7 +19,7 @@ Pada tahun 1940, Raja Talasa tua mengutus putra sulungnya, Wongko Talasa, sebaga
 Jumlah penduduk di Tentena sangat fleksibel, setiap tahun mengalami pertambahan jumlah penduduk akibat arus migrasi dari daerah lain, tidak hanya berasal dari Sulawesi tetapi berasal dari luar Sulawesi, dengan persentase yang meningkat dengan sangat tajam.
 Sebelum konflik, wilayah kelurahan Sangele merupakan wilayah terpadat penduduk dengan tingkat persentase kepadatan penduduk sebesar 36.61%, disusul persentase penduduk pada kelurahan Pamona dengan jumlah 34.53%, kemudian kelurahan Tentena dengan jumlah persentase kepadatan penduduk sebesar 28.84%. Saat ini, jumlah penduduk terpadat berada di Kelurahan Pamona dengan persentase 50.79%.
 ## Agama
-Penduduk kota ini mayoritas memeluk agama Kristen, sedangkan pemeluk Islam telah berkurang sejak kerusuhan dan hanya sedikit yang kembali pasca kerusuhan. Suku asli yang mendiami kota ini adalah suku Pamona. Suku Pamona juga tersebar hampir di seluruh provinsi Sulawesi Tengah. Tentena adalah pusat Gereja Kristen Sulawesi Tengah (GKST). Agama Kristen diterima sebagai agama rakyat ( public religion ). Anggota gereja ini tersebar di seluruh kabupaten di Sulawesi Tengah dan sebagian Sulawesi Selatan (Kabupaten Luwu Timur).
+Penduduk kota ini mayoritas memeluk agama Kristen, sedangkan pemeluk Islam telah berkurang sejak kerusuhan dan hanya sedikit yang kembali pasca kerusuhan. Suku asli yang mendiami kota ini adalah suku Pamona. Suku Pamona juga tersebar hampir di seluruh provinsi Sulawesi Tengah. Tentena adalah pusat Gereja Kristen Sulawesi Tengah (GKST). Agama Kristen diterima sebagai agama rakyat (public religion). Anggota gereja ini tersebar di seluruh kabupaten di Sulawesi Tengah dan sebagian Sulawesi Selatan (Kabupaten Luwu Timur).
 ## Ekonomi
 Migrasi penduduk asal kota Poso (eks-pengungsi) pada masa konflik memberikan pengaruh terhadap perkembangan pusat aktivitas ekonomi. Perkembangan pusat aktivitas ekonomi yang terjadi adalah kemunculan titik-titik dari aktivitas ekonomi yang baru.
 Dulu, pusat aktivitas ekonomi berada di kelurahan Sangele, dan kini bergeser pada wilayah kelurahan Pamona. Wilayah kelurahan Pamona, selain keberadaan Pasar Sentral Tentena II, juga memiliki pusat pelayanan publik lainnya seperti Kantor Urusan Agama dan lembaga-lembaga penyelenggara pendidikan di jenjang pendidikan menengah hingga pendidikan tinggi.

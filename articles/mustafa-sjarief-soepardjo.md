@@ -1,11 +1,11 @@
 ---
 title: Mustafa Sjarief Soepardjo
 category: Tokoh Indonesia yang dieksekusi
-summary: Brigadir Jenderal Mustafa Sjarief Soepardjo ( ), juga dikenal sebagai Supardjo , adalah seorang Brigadir Jenderal di TNI Angkatan Darat.
-tags: tokoh indonesia yang dieksekusi, tokoh yang tidak memiliki informasi tahun kelahiran, tokoh militer indonesia, mustafa, sjarief
+summary: Brigadir Jenderal Mustafa Sjarief Soepardjo, juga dikenal sebagai Supardjo, adalah seorang Brigadir Jenderal di TNI Angkatan Darat.
+tags: tokoh yang tidak memiliki informasi tahun kelahiran, tokoh militer indonesia, mustafa, sjarief
 ---
 
-Brigadir Jenderal Mustafa Sjarief Soepardjo ( ), juga dikenal sebagai Supardjo , adalah seorang Brigadir Jenderal di TNI Angkatan Darat. Ia adalah salah satu pemimpin Gerakan 30 September, sebuah kelompok yang membunuh enam jenderal tertinggi TNI Angkatan Darat dan melancarkan upaya kudeta yang gagal pada 1 Oktober 1965.
+Brigadir Jenderal Mustafa Sjarief Soepardjo, juga dikenal sebagai Supardjo, adalah seorang Brigadir Jenderal di TNI Angkatan Darat. Ia adalah salah satu pemimpin Gerakan 30 September, sebuah kelompok yang membunuh enam jenderal tertinggi TNI Angkatan Darat dan melancarkan upaya kudeta yang gagal pada 1 Oktober 1965.
 ## Biografi
 Soepardjo adalah komandan resimen Divisi Siliwangi yang ditempatkan di Jawa Barat. Sebagai akibat dari simpati dan tindakan pro-Komunisnya, ia dikirim ke Kalimantan, jauh dari pusat kekuasaan di Jawa, dan ikut serta dalam aksi-aksi Indonesia melawan pasukan Inggris dan Malaysia di Kalimantan (Konfrontasi Indonesia-Malaysia). Berbasis di Menggaian di Kalimantan Barat, ia memimpin Komando Tempur Keempat KOSTRAD, pasukan cadangan strategis Angkatan Darat.
 Pada tanggal 28 September 1965, ia meninggalkan jabatannya tanpa sepengetahuan Panglima KOSTRAD saat itu, Soeharto (yang kemudian menjadi Presiden Indonesia). Ia menerima telegram dari istrinya yang menyatakan bahwa anaknya sakit. Pada persidangan Soepardjo di tahun 1967, seorang mantan pejabat Komunis bersaksi bahwa kabel tersebut merupakan kode antara Soepardjo dan orang-orang Komunis yang ikut serta dalam kudeta, dan bahwa alasan sebenarnya dari kembalinya Soepardjo ke Jawa adalah untuk membantu memimpin kudeta.

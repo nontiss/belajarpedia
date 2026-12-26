@@ -2,7 +2,7 @@
 title: Abner Doubleday
 category: 1819 births
 summary: Abner Doubleday (June 26, 1819 – January 26, 1893) was a career United States Army officer and Union major general in the American Civil War.
-tags: 1819 births, 1893 deaths, people from ballston spa  new york, abner, doubleday
+tags: 1893 deaths, people from ballston spa new york, abner, doubleday
 ---
 
 Abner Doubleday (June 26, 1819 – January 26, 1893) was a career United States Army officer and Union major general in the American Civil War. He fired the first shot in defense of Fort Sumter, the opening battle of the war, and had a pivotal role in the early fighting at the Battle of Gettysburg. Gettysburg was his finest hour, but his relief by Maj. Gen. George Meade caused lasting enmity between the two men. In San Francisco, after the war, he obtained a patent on the cable car railway that still runs there. In his final years in New Jersey, he was a prominent member and later president of the Theosophical Society.
@@ -33,14 +33,14 @@ The Abner Doubleday Society erected a monument to Doubleday in Iron Spring Park 
 - William Webb Ellis, sometimes apocryphally credited with inventing rugby football
 ## Notes
 ## References
-- Gomes, Michael. "Abner Doubleday and Theosophy in America: 1879–1884". Sunrise , April/May 1991.
-- "Doubleday, Abner" in The Handbook of Texas .
+- Gomes, Michael. "Abner Doubleday and Theosophy in America: 1879–1884". Sunrise, April/May 1991.
+- "Doubleday, Abner" in The Handbook of Texas.
 ## Further reading
-- Silkenat, David. Raising the White Flag: How Surrender Defined the American Civil War . Chapel Hill: University of North Carolina Press, 2019. .
+- Silkenat, David. Raising the White Flag: How Surrender Defined the American Civil War. Chapel Hill: University of North Carolina Press, 2019..
 ## External links
 - Defense of Madame Blavatsky
 - Baseball Hall of Fame
-- Photo of Abner Doubleday and wife Mary , taken by Mathew Brady, owned by University of Michigan Museum of Art
+- Photo of Abner Doubleday and wife Mary, taken by Mathew Brady, owned by University of Michigan Museum of Art
 - Ulysses Freeman Doubleday – McLean County Museum of History
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Abner_Doubleday

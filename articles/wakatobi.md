@@ -7,7 +7,7 @@ tags: wakatobi
 
 Wakatobi adalah kepulauan kecil, kabupaten, dan taman nasional di Sulawesi Tenggara, Indonesia. Area ini terkenal di kalangan penyelam sebagai salah satu lokasi penyelaman terbaik di dunia.
 ## Pahami
-Wakatobi terkenal di kalangan penyelam sebagai salah satu tempat menyelam terbaik dunia . Nama tersebut merupakan akronim dari empat pulau terbesar disini: Wa ngiwangi, Ka ledupa, To mea, dan Bi nongko. Wakatobi membentuk sebuah kabupaten yang beribukota di Wangiwangi. Kabupaten ini juga merupakan taman nasional.
+Wakatobi terkenal di kalangan penyelam sebagai salah satu tempat menyelam terbaik dunia. Nama tersebut merupakan akronim dari empat pulau terbesar disini: Wa ngiwangi, Ka ledupa, To mea, dan Bi nongko. Wakatobi membentuk sebuah kabupaten yang beribukota di Wangiwangi. Kabupaten ini juga merupakan taman nasional.
 ## Menuju ke sini
 ## Dengan pesawat
 ## Dengan kapal

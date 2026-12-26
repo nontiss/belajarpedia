@@ -2,19 +2,19 @@
 title: Sanggar Cerita
 category: Sastra Indonesia
 summary: Sanggar Cerita adalah cerita yang berisikan tentang pesan dan pendidikan yang ditujukan untuk anak-anak, menceritakan sebuah dongeng, baik dari khazanah tradisional Indonesia maupun internasional.
-tags: sastra indonesia, sanggar, cerita
+tags: sanggar, cerita
 ---
 
 Sanggar Cerita adalah cerita yang berisikan tentang pesan dan pendidikan yang ditujukan untuk anak-anak, menceritakan sebuah dongeng, baik dari khazanah tradisional Indonesia maupun internasional. Selain ditayangkan di radio, Sanggar Cerita juga dapat diperoleh dalam bentuk kaset audio. Beberapa contoh kisah yang pernah diangkat adalah "Timun Mas" dan "Si Kancil".
 Bukan hanya cerita legenda dan dongeng karya penulis ternama dunia. Sanggar Cerita juga menampilkan dongeng karya penulisnya. Seperti, Jelita Putri Awan, Boneka Putri Santani, Cecep dan Raja Kera, dan lain-lain.
 ## Kaset
 Kaset Sanggar Cerita di rekam dan diproduksi oleh:
-PT. Swadaya Prathivi ( SC Record ) berdiri tahun 1974
+PT. Swadaya Prathivi (SC Record) berdiri tahun 1974
 Jalan Pasar Baru Timur 11. Jakarta Pusat
 Jalan Pasar Baru Selatan No. 23, Jakarta Pusat
 ## Tokoh
 Tokoh - tokoh dalam Sanggar Cerita diperankan oleh para anggota Sanggar Prathivi
-Sanggar Prathivi ( Penggemar Radio, Theater, Film dan Televisi ) adalah sebuah studio yang bergerak di bidang pelayanan sosial dan berdiri tahun 1967. Ide didirikannya ini dicetuskan oleh Pater V. Daniels, S.J. Orang Belanda yang menjadi Warga Negara Indonesia
+Sanggar Prathivi (Penggemar Radio, Theater, Film dan Televisi) adalah sebuah studio yang bergerak di bidang pelayanan sosial dan berdiri tahun 1967. Ide didirikannya ini dicetuskan oleh Pater V. Daniels, S.J. Orang Belanda yang menjadi Warga Negara Indonesia
 Sejak awal tahun berdirinya, Sanggar Prathivi telah mendominasi 75% tayangan film iklan maupun radio. Mulai dari iklan Radio/TV hingga dubbing, dan dari Video Dokumenter hingga Film dan Showbiz.
 Banyak judul cerita Sandiwara Radio yang begitu digemari dan belum ada tandingannya hingga saat ini diantaranya yaitu Serial Sandiwara Radio Tutur Tinular, Nini Pelet, Mahkota Mayangkara, Babad Tanah Leluhur, Mistery Gandrung Arum, Serigala Setan, dll
 Sanggar Prathivi adalah satu-satunya sanggar yang bergerak dalam bidang radio, televisi, dan film yang tetap eksis hingga saat ini. Tak terhitung berapa banyak artis yang pernah malang melintang menimba ilmu di sanggar Prathivi. Sebut saja Dedy Sutomo, S. Tijab, Tan Tjeng Bok, Sukarno M Noor, Neno Warisman, Armand Donida, Asriati, Ivonne Rose, Elly Kusuma, Novia Kolopaking, Hana Pertiwi, Elly Ermawatie, Ferry Fadli, Eddy Dhosa, AP. Burhan, Mario Kulon, Lukman Tambose, M. Abud, Asdi Suhastra, Maria Oentoe, Anna Sambayon, Wenda Lubis, Elias, Agus Nurhasan, Virgo Anjani Putro, Siwi Dwi Iswanti dan masih banyak lagi yang tak terhitung jumlahnya. Sanggar Prathivi pulalah yang merupakan salah satu pelopor dari sulih suara film asing. Bisa dibilang hampir 50% insan penyulih suara yang ada di Indonesia saat ini pernah mengenyam pendidikan di Sanggar Prathivi.

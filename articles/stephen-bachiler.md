@@ -2,7 +2,7 @@
 title: Stephen Bachiler
 category: 1561 births
 summary: Stephen Bachiler (About 1561 – 28 October 1656) was an English clergyman who was an early proponent of the separation of church and state in the American Colonies. He was also among the first settlers of Hampton, New Hampshire.
-tags: 1561 births, 1656 deaths, people from hampton  new hampshire, stephen, bachiler
+tags: 1656 deaths, people from hampton new hampshire, stephen, bachiler
 ---
 
 Stephen Bachiler (About 1561 – 28 October 1656) was an English clergyman who was an early proponent of the separation of church and state in the American Colonies. He was also among the first settlers of Hampton, New Hampshire.
@@ -16,10 +16,10 @@ Bachiler was accompanied to America, on the ship William & Francis (5 June 1632)
 Bachiler was 70 years old when he reached Boston in 1632, and gathered his followers to establish the First Church of Lynn (then Saugus). He incurred the hostility of the Puritan theocracy in Boston, being believed to have cast the only dissenting vote among ministers against the expulsion of Roger Williams. Despite his age, he was uncommonly energetic, and throughout some two decades pursued settlement and church endeavors, always engaged in controversy and confrontation with Bay Colony leaders.
 By 1636, Bachiler had moved to Newbury, Massachusetts, with his son-in-law Captain Christopher Hussey. The men were following their cousin Richard Dummer who had taken up a large farm. Bachiler and Hussey like-wise received similar grants of land.
 ## Hampton, New Hampshire
-In 1638, Bachiler and others, including his son-in-law Christopher Hussey, successfully petitioned to begin a new plantation at Winnacunnet, to which he gave the name Hampton when the town was incorporated in 1639. There are scholars who believe that she was the model of the character of Hester Prynne in The Scarlet Letter .
+In 1638, Bachiler and others, including his son-in-law Christopher Hussey, successfully petitioned to begin a new plantation at Winnacunnet, to which he gave the name Hampton when the town was incorporated in 1639. There are scholars who believe that she was the model of the character of Hester Prynne in The Scarlet Letter.
 ## Emigration to England and death
 Denied a divorce by the Massachusetts Court, Bachiler finally returned to England about 1653. His children who had stayed in England were well off and able to take care of him. Bachiler died near London, and the burial register of All Hallows Staining records that he was buried on 31 October 1656 at the New Churchyard.
 ## Legacy
-The biographical entry in Robert Charles Anderson's look at the early immigrants says of Bachiler: "Among the many remarkable lives lived by early New Englanders, Bachiler's is the most remarkable." The Metropolitan Museum of Art in New York holds the (Bachiler-Hussey) Joined armchair , dated 1650–1700. The chair was possibly commissioned prior to Bachiler's voyage back to England and is made from white oak. Bachiler's son-in-law, Captain Christopher Hussey acquired the chair when Bachiler, "gave him (Hussey) all of his estate"; this was owing to the absence of any dowry accompanying Theodate Hussey, Bachiler's daughter. The chair subsequently remained in Bachiler's family for generations, being given to the museum in 2010.
+The biographical entry in Robert Charles Anderson's look at the early immigrants says of Bachiler: "Among the many remarkable lives lived by early New Englanders, Bachiler's is the most remarkable." The Metropolitan Museum of Art in New York holds the (Bachiler-Hussey) Joined armchair, dated 1650–1700. The chair was possibly commissioned prior to Bachiler's voyage back to England and is made from white oak. Bachiler's son-in-law, Captain Christopher Hussey acquired the chair when Bachiler, "gave him (Hussey) all of his estate"; this was owing to the absence of any dowry accompanying Theodate Hussey, Bachiler's daughter. The chair subsequently remained in Bachiler's family for generations, being given to the museum in 2010.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Stephen_Bachiler

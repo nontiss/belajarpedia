@@ -1,12 +1,12 @@
 ---
 title: To an illustrious friend on his wearisome Chatterer
 category: Buku terbuka (Inggris)
-summary: Latin translation from the Collected Works of Sir Thomas Browne , vol. 4 ed. Simon Wilkins Fletcher and Sons 1835-6 Norwich
+summary: Latin translation from the Collected Works of Sir Thomas Browne, vol. 4 ed. Simon Wilkins Fletcher and Sons 1835-6 Norwich
 tags: illustrious, friend, wearisome
 ---
 
 - Source British Museum MS 1827
-Latin translation from the Collected Works of Sir Thomas Browne , vol. 4 ed. Simon Wilkins Fletcher and Sons 1835-6 Norwich
+Latin translation from the Collected Works of Sir Thomas Browne, vol. 4 ed. Simon Wilkins Fletcher and Sons 1835-6 Norwich
 A ventriloquist stretches me to the fifth hole and tortures me on the cruellest rack; yours is a parasite, a busy-body of the Sacred Way, who wearies me with his stories, trifles and unceasing word-nonsense when I am looking for quiet, does not spare me when I am going to bed, hands me over half-asleep to the torturer.
 I bring the day to its close with a murderous weariness of words, I lie sleepless at night, my wakeful nose snores in vain. The moon will die before that lunatic is silent; unless Mercury soothes him down with his wand or turns him into a fish, it is hopeless to think of sleep.
 It is useless for you to spread your table, vain to invite your guests; where that pea and nut merchant dines, the cross-river walker or anyone from the bridge will refuse. Even those who cultivate the long shadow are less afraid of a shade from the dead than of your shadower. Starving men would rather dine at home than face his inanities and even those who lick the salt at home will flee unfed, except the chairman pounce on him when he fools at the feast.

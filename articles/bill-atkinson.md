@@ -2,7 +2,7 @@
 title: Bill Atkinson
 category: 1951 births
 summary: William Dana Atkinson regions, marching ants, the menu bar, the selection lasso, MacPaint (FatBits), HyperCard, Atkinson dithering, and the PhotoCard application program.
-tags: 1951 births, 2025 deaths, american computer programmers, atkinson
+tags: 2025 deaths, american computer programmers, atkinson
 ---
 
 William Dana Atkinson regions, marching ants, the menu bar, the selection lasso, MacPaint (FatBits), HyperCard, Atkinson dithering, and the PhotoCard application program.

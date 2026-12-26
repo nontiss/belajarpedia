@@ -2,11 +2,11 @@
 title: The Valley
 category: The Valley, Anguilla
 summary: The Valley adalah ibu kota Anguilla. Penduduknya berjumlah 1.169 jiwa (2001). Kota ini merupakan tempat utama administrasi St. Kitts pada tahun 1825. Kota ini didirikan pada tahun 1787.
-tags: the valley  anguilla, populated places in anguilla, capitals in the caribbean, valley
+tags: the valley anguilla, populated places in anguilla, capitals in the caribbean, valley
 ---
 
 The Valley adalah ibu kota Anguilla. Penduduknya berjumlah 1.169 jiwa (2001). Kota ini merupakan tempat utama administrasi St. Kitts pada tahun 1825. Kota ini didirikan pada tahun 1787. Kota ini terbilang kecil dan digunakan sebagai tempat pariwisata di dunia.
-The Valley adalah capital dariAnguilla, salah satu dari empat belas districts, and kota utama di pulau itu. , tu memiliki populasi 1,067.
+The Valley adalah capital dariAnguilla, salah satu dari empat belas districts, and kota utama di pulau itu., tu memiliki populasi 1,067.
 ## Sejarah
 ## Landmark bersejarah
 Lembah ini memiliki sedikit contoh arsitektur kolonial karena relokasi administrasi Anguilla ke St. Kitts pada 1825, meskipun Wallblake House, dibangun pada tahun 1787, masih berdiri dan digunakan sebagai pastoran oleh gereja yang berdekatan. Toko-toko baru telah dibuka di gedung-gedung baru dan pondok-pondok bergaya India Barat yang telah direnovasi. Toko-toko tua telah dimodernisasi dan telah memperbesar persediaan serta ruang mereka.

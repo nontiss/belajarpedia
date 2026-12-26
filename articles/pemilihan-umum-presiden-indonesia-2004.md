@@ -2,7 +2,7 @@
 title: Pemilihan umum Presiden Indonesia 2004
 category: Pemilihan umum Presiden Indonesia 2004
 summary: Pemilihan umum Presiden dan Wakil Presiden Indonesia 2004 yang diselenggarakan untuk memilih pasangan Presiden dan Wakil Presiden Indonesia untuk periode tahun 2004 hingga 2009.
-tags: pemilihan umum presiden indonesia 2004, pemilihan presiden di indonesia, pemilihan umum di indonesia tahun 2004, pemilihan, presiden
+tags: pemilihan presiden di indonesia, pemilihan umum di indonesia tahun 2004, pemilihan, presiden
 ---
 
 Pemilihan umum Presiden dan Wakil Presiden Indonesia 2004 yang diselenggarakan untuk memilih pasangan Presiden dan Wakil Presiden Indonesia untuk periode tahun 2004 hingga 2009. Pemilihan umum ini adalah yang pertama kalinya diselenggarakan di Indonesia. Pemilihan umum ini diselenggarakan selama 2 putaran pada 5 Juli dan 20 September 2004, dan dimenangkan oleh pasangan Presiden Susilo Bambang Yudhoyono dan Wakil Presiden Muhammad Jusuf Kalla.
@@ -38,8 +38,8 @@ Kombinasi dari dua calon dengan latar belakang yang berbeda menambah ketetarikan
 Seorang tokoh yang relatif tidak dikenal di kancah politik, Agum Gumelar menjabat sebagai Menteri Perhubungan di bawah Abdurrahman Wahid dan Megawati.
 Kedua kandidat berasal dari luar Jawa; oleh karena itu, mereka berkemungkinan menarik suara dari daerah pemilihan di luar Jawa. Masa kampanye dimulai.
 - 1 Juli 2004: Masa kampanye berakhir.
-- 5 Juli 2004: Pemilihan putaran pertama .
-- 20 September 2004: Pemilihan putaran kedua .
+- 5 Juli 2004: Pemilihan putaran pertama.
+- 20 September 2004: Pemilihan putaran kedua.
 - 4 Oktober 2004: Pengumuman hasil resmi putaran kedua.
 - 20 Oktober 2004: Pelantikan Presiden dan Wakil Presiden terpilih.
 ## Hasil

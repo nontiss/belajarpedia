@@ -1,13 +1,13 @@
 ---
 title: Kamang Hilia, Kamang Magek, Agam
 category: Ensiklopedia
-summary: Kamang Hilia (atau Kamang Hilir ) merupakan salah satu nagari yang terdapat pada kecamatan Kamang Magek, Agam, Sumatera Barat, Indonesia.
+summary: Kamang Hilia (atau Kamang Hilir) merupakan salah satu nagari yang terdapat pada kecamatan Kamang Magek, Agam, Sumatera Barat, Indonesia.
 tags: kamang, hilia
 ---
 
-Kamang Hilia (atau Kamang Hilir ) merupakan salah satu nagari yang terdapat pada kecamatan Kamang Magek, Agam, Sumatera Barat, Indonesia. Nagari ini terletak sebelah timur laut Kota Bukittinggi dan berjarak sekitar 12 km dari kota tersebut. Nagari ini terletak di kaki Bukit Barisan yang membelah Pulau Sumatera. Secara geografis letak Nagari Kamang Hilir membujur sepanjang Bukit Barisan.
+Kamang Hilia (atau Kamang Hilir) merupakan salah satu nagari yang terdapat pada kecamatan Kamang Magek, Agam, Sumatera Barat, Indonesia. Nagari ini terletak sebelah timur laut Kota Bukittinggi dan berjarak sekitar 12 km dari kota tersebut. Nagari ini terletak di kaki Bukit Barisan yang membelah Pulau Sumatera. Secara geografis letak Nagari Kamang Hilir membujur sepanjang Bukit Barisan.
 Hampir seluruh masyarakat Nagari Kamang Hilir mengidentifikasi diri mereka sebagai Urang Kamang (Orang Kamang) tanpa embel-embel kata "Hilir". Hal ini karena identitas dari sejarah mereka yang mengakui bahwa hanya ada satu Kamang. Hingga saat ini, polemik mengenai Kamang Hilir vs Kamang Mudik belum tuntas. Terkesan didiamkan untuk menghindari konfrontasi lebih lanjut karena masing-masing fihak bersikeras dengan pendirian mereka masing-masing.
-Nagari Kamang Hilir menganut sistem kelarasan Koto Piliang dengan mengambil falsafah Nan Kuriak Kundi dan Nan Sirah Sago, Nan Baiak Budi dan Nan Indah Bahaso . Terdiri atas 17 (tujuh belas) jorong serta dibagi kepada tiga patah (bagian) yakni: Patah Mudiak, Patah Tangah, dan Patah Hilia.
+Nagari Kamang Hilir menganut sistem kelarasan Koto Piliang dengan mengambil falsafah Nan Kuriak Kundi dan Nan Sirah Sago, Nan Baiak Budi dan Nan Indah Bahaso. Terdiri atas 17 (tujuh belas) jorong serta dibagi kepada tiga patah (bagian) yakni: Patah Mudiak, Patah Tangah, dan Patah Hilia.
 ## Demografi
 Nagari ini merupakan nagari nan Baampek Suku (nagari yang memiliki empat suku) dengan menganut Sistem Kelarasan koto Piliang. Keempat suku adat itu ialah, Suku Ampek Ibu (Pisang, Bodi - Chaniago, Simabua - Payobada, Guci), Jambak, Koto, dan Sikumbang.
 Nagari Kamang Hilia terletak di dataran tinggi sekitar ± 800 mdpl, dengan topografi yang terdiri dari dataran dan perbukitan dalam perbandingan 40:60. Tanah di dataran berupa humus yang cocok untuk pertanian, sementara perbukitan terdiri dari tanah dan batuan karst. Dua sungai, Sungai Batang Agam dan Sungai Batang Tangalau, melintasi wilayah ini.

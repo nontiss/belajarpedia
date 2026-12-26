@@ -2,7 +2,7 @@
 title: Timur Dekat Kuno
 category: Timur Dekat Kuno
 summary: Timur Dekat Kuno merujuk kepada sebuah peradaban awal di dalam daerah Timur Tengah modern saat sekarang.
-tags: timur dekat kuno, timur, dekat
+tags: timur, dekat
 ---
 
 Timur Dekat Kuno merujuk kepada sebuah peradaban awal di dalam daerah Timur Tengah modern saat sekarang. Terdiri dari Mesopotamia (Iraq dan timurlaut Syria), Mesir Kuno, Persia Kuno (Elam, Media, Parthia dan Persis), Armenia, Anatolia (Turki) dan Levant (Syria, Lebanon, Israel, Palestine, Jordan, Cyprus, dan Kreta).

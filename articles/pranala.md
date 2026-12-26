@@ -1,18 +1,18 @@
 ---
 title: Pranala
 category: Internet
-summary: Pranala atau hipertaut ( ) adalah sebuah acuan dalam dokumen hiperteks ke dokumen yang lain atau sumber lain. Seperti halnya suatu kutipan di dalam literatur.
-tags: internet, pranala
+summary: Pranala atau hipertaut adalah sebuah acuan dalam dokumen hiperteks ke dokumen yang lain atau sumber lain. Seperti halnya suatu kutipan di dalam literatur.
+tags: pranala
 ---
 
-Pranala atau hipertaut ( ) adalah sebuah acuan dalam dokumen hiperteks ke dokumen yang lain atau sumber lain. Seperti halnya suatu kutipan di dalam literatur. Dikombinasikan dengan sebuah jaringan data dan sesuai dengan protokol akses, sebuah komputer dapat diminta untuk memperoleh sumber yang direferensikan.
+Pranala atau hipertaut adalah sebuah acuan dalam dokumen hiperteks ke dokumen yang lain atau sumber lain. Seperti halnya suatu kutipan di dalam literatur. Dikombinasikan dengan sebuah jaringan data dan sesuai dengan protokol akses, sebuah komputer dapat diminta untuk memperoleh sumber yang direferensikan.
 Ada beberapa cara (format) untuk menampilkan pranala pada halaman web. Sebuah embedded link (pranala yang tersimpan) adalah salah satu dari beberapa cara yang biasa digunakan: satu atau lebih dari kata-kata yang menggunakan tipe / gaya teks khusus.
 ## Pranala pada HTML
-Tim Berners-Lee melihat kemungkinan dari penggunaan pranala untuk setiap bagian tautan informasi ke bagian informasi yang lain melalui internet. Dalam HTML tautan dilambangkan oleh elemen ( anchor ).
+Tim Berners-Lee melihat kemungkinan dari penggunaan pranala untuk setiap bagian tautan informasi ke bagian informasi yang lain melalui internet. Dalam HTML tautan dilambangkan oleh elemen (anchor).
 ## Pranala pada XML
 Sebuah rekomendasi khusus dari W3C disebut XML Linking Language (Bahasa link XML), Xlink menguraikan pranala yang menawarkan fungsi yang lebih luas daripada yang terdapat pada HTML. "Pranala yang diperluas" bisa multiarah, artinya dapat memautkan dari, dalam dan antara dokumen-dokumen XML. Rekomendasi ini juga menjelaskan tautan sederhana. Ini bersifat searah dan karena itu tidak menawarkan fungsionalitas lebih dari tautan HTML.
 ## Cara kerja dalam HTML
-Sebuah pranala memiliki dua bagian, disebut jangkar ( anchor ), dan tujuan . Sebuah pranala dimulai pada jangkar sumber dan menunjuk pada jangkar tujuan.
+Sebuah pranala memiliki dua bagian, disebut jangkar (anchor), dan tujuan. Sebuah pranala dimulai pada jangkar sumber dan menunjuk pada jangkar tujuan.
 Kebanyakan jangkar tujuan adalah URL yang digunakan pada Waring Wera Wanua. Ini dapat merujuk kepada sebuah dokumen, contohnya halaman web, atau sumber yang lain, atau sebuah posisi pada halaman web. Yang terakhir ini dilakukan melalui elemen HTML dengan atribut name atau id pada posisi dokumen HTML dokumen tersebut. URL posisi tersebut adalah URL halaman web dengan menambahkan "# nama atribut ".
 ## Gaya dalam penjelajah web
 Sebuah penjelajah web biasanya ditampilkan sebuah pranala dengan cara yang berbeda, misalnya dengan perbedaan warna, huruf, atau gaya. Gaya pranala dapat dispesifikasikan menggunakan bahasa CSS (Cascading Style Sheet).
@@ -34,9 +34,9 @@ Umumnya, sebuah pranala akan membuka frame atau jendela sebelumnya, tetapi sebua
 Pembuatan jendela baru biasanya menggunakan karakter " target ". Untuk mencegah penggunaan jendela yang berulang-ulang, sasaran jendela khusus dengan nama " _blank " dan " new ", karakter ini akan selalu memunculkan jendela baru. Terutama untuk melihat tipe pranala ini adalah ketika suatu halaman website berputan pada halaman halaman lain. Tujuannya adalah untuk memastikan pengguna tidak kebingungan saat menjelajah pada situs yang telah dipautkan dengan situs lain. Terkadang karakter ini sering digunakan secara berlebihan sehingga dapat menyebabkan banyaknya jendela yang terbuat saat menjelajah pada sebuah situs.
 Karakter untuk sasaran halaman khusus yang lain adalah " _top ", ini adalah karakter frame yang berguna untuk menghapus jendela lama sehingga penjelajahan dapat dilanjutkan dengan jendela yang penuh.
 ## Pranala sebagai kurensi dari Waring Wera Wanua
-Mesin Pencari Google menggunakan PageRank (halaman untuk merangking), untuk mengukur popularitas sebuah pranala untuk menentukan halaman mana yang menduduki barisan teratas. Semakin banyak pranala yang dimiliki untuk merujuk ke halaman lain, maka akan mendapat rangking yang lebih tinggi. Faktor-faktor lain yang sama pentingnya ; melihat PageRank untuk mendapat informasi yang lebih.
+Mesin Pencari Google menggunakan PageRank (halaman untuk merangking), untuk mengukur popularitas sebuah pranala untuk menentukan halaman mana yang menduduki barisan teratas. Semakin banyak pranala yang dimiliki untuk merujuk ke halaman lain, maka akan mendapat rangking yang lebih tinggi. Faktor-faktor lain yang sama pentingnya; melihat PageRank untuk mendapat informasi yang lebih.
 ## Sejarah
-Istilah pranala ( hyperlink ) telah dipakai pada tahun 1965 (atau mungkin 1964) oleh Ted Nelson dan dimulai pada Project Xanadu. Nelson telah berinspirasi dengan “As We May Think” sebuah karangan yang popular oleh Vannevar Bush. Di dalam karangannya, Bush mendeskripsikan sebuah dasar mesin mikrofilm yang dapat menghubungkan 2 halaman informasi ke dalam sebuah trail dari informasi yang berhubungan, dan kemudian di scroll bolak-balik antarhalaman. Pantas jika mereka menyebutnya sebagai sebuah single microfilm . Analogi saat ini adalah membangun sebuah daftar (barisan) petunjuk halaman buku mengenai pokok-pokok yang berhubungan dengan halaman web kemudian mengizinkan pengguna menggulung maju dan mundur sesuai urutan.
+Istilah pranala (hyperlink) telah dipakai pada tahun 1965 (atau mungkin 1964) oleh Ted Nelson dan dimulai pada Project Xanadu. Nelson telah berinspirasi dengan “As We May Think” sebuah karangan yang popular oleh Vannevar Bush. Di dalam karangannya, Bush mendeskripsikan sebuah dasar mesin mikrofilm yang dapat menghubungkan 2 halaman informasi ke dalam sebuah trail dari informasi yang berhubungan, dan kemudian di scroll bolak-balik antarhalaman. Pantas jika mereka menyebutnya sebagai sebuah single microfilm. Analogi saat ini adalah membangun sebuah daftar (barisan) petunjuk halaman buku mengenai pokok-pokok yang berhubungan dengan halaman web kemudian mengizinkan pengguna menggulung maju dan mundur sesuai urutan.
 Di dalam seri buku dan artikelnya yang dipublikasikan dari 1964 sampai 1980, Nelson mengubah konsep Bush dengan cross-referencing diotomatiskan ke dalam konteks computer, dibuat dengan barisan teks spesifik menjadi sebuah halaman yang utuh, memasyarakatkannya dari mesin desk-sized (berukuran desk) lokal ke suatu jaringan komputer diseluruh dunia, dan didukung dengan ciptaan sebuah jaringan seperti itu. Sementara itu, sebuah team led oleh Douglas Engelbart (dengan Jeff Rulifson sebagai programernya) pertamakali mengimplementasikan konsep parnala untuk scrolling dengan sebuah dokumen singel (1966), segera setelah itu untuk menghubungkan paragraf dengan salinan dokumen yang lain (1968). Lihat NLS
 ## Undang-undang dan moral yang dikeluarkan mengenai pranala
 Pranala antar-isi halaman intenet harus mempertimbangkan fitur intrinsik di internet, beberapa situs web telah mengklaim bahwa mereka tidak boleh menghubungkan tanpa izin.
@@ -45,8 +45,8 @@ Di Jepang, hal itu merupakan suatu tindakan yang tidak sopan menghubungkan suatu
 Pada tahun 2000, British Telecom menuntut Prodigy bahwa Prodigy telah melanggar hak patennya (US Patent 4.873.662) tentang pranala di situs web. Setelah membayar mahal, pengadilan menemukan bahwa hak paten British Telecom tidaklah aktual pada halaman situs web.
 ## Istilah dalam bahasa Indonesia
 Kata pranala diambil dari bahasa Kawi atau Bahasa Jawa Kuno yang pada gilirannya mengambil dari bahasa Sanskerta: praṇāla yang berarti "anak sungai", saluran, terusan dari kolam dan sebagainya. Kata yang mirip dalam bahasa Sanskerta adalah: praṇālikâ yang berarti terusan atau perantara.
-Dalam bahasa Jawa Kuno, kata ini berarti penyangga, sandaran, lapik atau alas patung. Selain itu kata ini bisa pula berarti, yoṇi atau alas lingga .
+Dalam bahasa Jawa Kuno, kata ini berarti penyangga, sandaran, lapik atau alas patung. Selain itu kata ini bisa pula berarti, yoṇi atau alas lingga.
 ## Bacaan lanjutan
-- P.J. Zoetmulder dan S.O. Robson, 1995, Kamus Jawa Kuno-Indonesia , Jakarta: PT Gramedia Pustaka Umum. Diterjemahkan oleh Darusuprapta dan Sumarti Suprayitna.
+- P.J. Zoetmulder dan S.O. Robson, 1995, Kamus Jawa Kuno-Indonesia, Jakarta: PT Gramedia Pustaka Umum. Diterjemahkan oleh Darusuprapta dan Sumarti Suprayitna.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pranala

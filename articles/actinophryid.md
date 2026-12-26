@@ -2,13 +2,13 @@
 title: Actinophryid
 category: Amoebas
 summary: The actinophryids are an order of heliozoa, a polyphyletic array of amoebae. They are common in fresh water and occasionally found in marine and soil habitats.
-tags: amoebas, actinophryid
+tags: actinophryid
 ---
 
 The actinophryids are an order of heliozoa, a polyphyletic array of amoebae. They are common in fresh water and occasionally found in marine and soil habitats. Actinophryids are unicellular and roughly spherical in shape, with many axopodia that radiate outward from the cell body. Axopodia are a type of pseudopodia that are supported by hundreds of microtubules arranged in interlocking spirals and forming a needle-like internal structure or axoneme. Small granules, extrusomes, that lie under the membrane of the body and axopodia capture flagellates, ciliates and small metazoa that make contact with the arms.
 ## Description
 Actinophryids are largely aquatic protozoa with a spherical cell body and many needle-like axopodia. They resemble the shape of a sun due to this structure, which is the inspiration for their common name: heliozoa, or "sun-animalcules". Their bodies, without arms, range in size from a few tens of micrometers to slightly under a millimeter across.
-The outer region of cell body is often vacuolated. The endoplasm of actinophryids is less vacuolated than the outer layer, and a sharp boundary layer may be seen by light microscopy. The organisms can be either mononucleate, with a single, well defined nucleus in the center of the cell body, or multinucleate, with 10 or more nuclei located under the outer vacuolated layer of cytoplasm. The cytoplasm of actinophryids is often granular, similar to that of Amoeba .
+The outer region of cell body is often vacuolated. The endoplasm of actinophryids is less vacuolated than the outer layer, and a sharp boundary layer may be seen by light microscopy. The organisms can be either mononucleate, with a single, well defined nucleus in the center of the cell body, or multinucleate, with 10 or more nuclei located under the outer vacuolated layer of cytoplasm. The cytoplasm of actinophryids is often granular, similar to that of Amoeba.
 Actinophryid cells may fuse when feeding, creating larger aggregated organisms. Fine granules that occur just under the cell membrane are used up when food vacuoles form to enclose prey. Actinophryids may also form cysts when food is not readily available. A layer of siliceous plates is deposited under the cell membrane during the encystment process.
 Contractile vacuoles are common in these organisms, which are presumed to use them to maintain body volume by expelling fluids to compensate for the entry of water by osmosis. Contractile vacuoles are visible as clear bulges from the surface of the cell body that slowly fill then rapidly deflate, expelling their contents into the environment.
 ## Axopodia
@@ -21,6 +21,6 @@ Actinophryids also undergo autogamy during times of food scarcity. This is bette
 Plastogamy has also been extensively documented in actinophryids, especially in multinucleate ones. Actinosphaerium were observed to combine freely without the combination of nuclei, and this process sometimes resulted in more or less individuals than originally combined. This process is not caused merely by contact between two individuals but can be caused by damage to the cell body. This cyst then divides until only uninucleate cells remain. The cyst wall is thickly layered 7–8 times and includes gelatinous layers, layers of silica plates, and iron.
 ## Taxonomy
 Originally placed in Heliozoa (Sarcodina), the actinophryids are now understood to be part of the stramenopiles. They are unrelated to centrohelid and desmothoracid heliozoa with which they had been previously classified.
-There are several genera included within this classification. A third genus, Camptonema , has a debated status. It has been observed once and was treated as a junior subjective synonym of Actinosphaerium by Mikrjukov & Patterson in 2001,
+There are several genera included within this classification. A third genus, Camptonema, has a debated status. It has been observed once and was treated as a junior subjective synonym of Actinosphaerium by Mikrjukov & Patterson in 2001,
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Actinophryid

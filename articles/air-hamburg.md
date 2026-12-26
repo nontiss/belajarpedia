@@ -1,11 +1,11 @@
 ---
 title: Air Hamburg
 category: Maskapai penerbangan Jerman
-summary: Air Hamburg Luftverkehrsgesellschaft mbH (Bahasa Jerman untuk Air Hamburg Air Transport Ltd. ) adalah sebuah maskapai penerbangan Jerman yang berbasis di Hamburg.
-tags: maskapai penerbangan jerman, hamburg
+summary: Air Hamburg Luftverkehrsgesellschaft mbH (Bahasa Jerman untuk Air Hamburg Air Transport Ltd.) adalah sebuah maskapai penerbangan Jerman yang berbasis di Hamburg.
+tags: hamburg
 ---
 
-Air Hamburg Luftverkehrsgesellschaft mbH (Bahasa Jerman untuk Air Hamburg Air Transport Ltd. ) adalah sebuah maskapai penerbangan Jerman yang berbasis di Hamburg. Maskapai ini menawarkan penerbangan berjadwal dari Bandar Udara Hamburg menuju kepulauan Laut Utara Jerman dan juga penerbangan charter.
+Air Hamburg Luftverkehrsgesellschaft mbH (Bahasa Jerman untuk Air Hamburg Air Transport Ltd.) adalah sebuah maskapai penerbangan Jerman yang berbasis di Hamburg. Maskapai ini menawarkan penerbangan berjadwal dari Bandar Udara Hamburg menuju kepulauan Laut Utara Jerman dan juga penerbangan charter.
 ## Perusahaan
 Sejak bulan April 2001 Air Hamburg menjasi sebuah kontraktor lengkap dalam departemen penerbangan, yang berlokasi di Hamburg.
 Perusahaan menengah ini mempekerjakan 54 karyawan dan memiliki armada sebanyak 25 pesawat. Maskapai ini mengoperasikan empat bisnis sebagai berikut:

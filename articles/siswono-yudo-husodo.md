@@ -1,11 +1,11 @@
 ---
 title: Siswono Yudo Husodo
 category: Alumni Institut Teknologi Bandung
-summary: Siswono Yudo Husodo ( ) adalah seorang pengusaha dan politikus Indonesia asli Kebumen yang lahir di Kalimantan Timur. Ia pernah menjadi calon Wakil Presiden Indonesia pada Pemilu 2004 sebagai pasangan dari capres Amien Rais.
-tags: alumni institut teknologi bandung, wirausahawan indonesia, tokoh jawa, siswono, husodo
+summary: Siswono Yudo Husodo adalah seorang pengusaha dan politikus Indonesia asli Kebumen yang lahir di Kalimantan Timur. Ia pernah menjadi calon Wakil Presiden Indonesia pada Pemilu 2004 sebagai pasangan dari capres Amien Rais.
+tags: wirausahawan indonesia, tokoh jawa, siswono, husodo
 ---
 
-Siswono Yudo Husodo ( ) adalah seorang pengusaha dan politikus Indonesia asli Kebumen yang lahir di Kalimantan Timur. Ia pernah menjadi calon Wakil Presiden Indonesia pada Pemilu 2004 sebagai pasangan dari capres Amien Rais. Mereka berdua kalah pada pemilu ini. Yudo Husodo menjabat sebagai Menteri Negara Perumahan Rakyat pada Kabinet Pembangunan V (1988-1993) dan Menteri Transmigrasi pada Kabinet Pembangunan VI (1993-1998).
+Siswono Yudo Husodo adalah seorang pengusaha dan politikus Indonesia asli Kebumen yang lahir di Kalimantan Timur. Ia pernah menjadi calon Wakil Presiden Indonesia pada Pemilu 2004 sebagai pasangan dari capres Amien Rais. Mereka berdua kalah pada pemilu ini. Yudo Husodo menjabat sebagai Menteri Negara Perumahan Rakyat pada Kabinet Pembangunan V (1988-1993) dan Menteri Transmigrasi pada Kabinet Pembangunan VI (1993-1998).
 ## Kehidupan awal dan pendidikan
 Siswono dilahirkan di Long Iram, Kabupaten Kutai Barat pada tanggal 4 Juli 1943, pada masa pendudukan Jepang di Indonesia. Dia adalah keturunan Jawa. Anak ketiga dari sepuluh bersaudara, ayahnya Soewondo adalah seorang dokter yang ditugaskan di Kalimantan. Sebagai seorang anak, ia mengikuti perubahan tugas ayahnya, pindah ke Tenggarong dan kemudian Palu, di mana ia bersekolah di taman kanak-kanak. Pada tahun 1949, keluarganya pindah ke Kendal di mana dia bersekolah di sekolah dasar. Pada tahun 1958, ia pindah ke Jakarta untuk melanjutkan sekolah menengah, dan pada tahun 1961 ia mendaftar di Institut Teknologi Bandung (ITB).
 Selama kuliah di ITB, Siswono adalah bagian dari Gerakan Mahasiswa Nasional Indonesia (GMNI) dan Barisan Soekarno - sebuah organisasi yang mendukung Soekarno, yang dikecam ketika Soeharto mengambil alih kekuasaan. Akibatnya, ia diskors dari studinya selama empat tahun. Selama ini, ia bergerak di bidang perdagangan hasil bumi, yaitu menjual bawang putih dari Jawa Timur ke Jakarta dan Palembang. Dia diizinkan untuk kembali ke studinya pada tahun 1968. Dia dianggap sebagai calon wakil presiden dalam pemilihan 1999, tetapi memenangkan suara paling sedikit dari lima calon (31 dari 613) dan dijatuhkan pada putaran pertama pemungutan suara. Saat itu, dia adalah anggota Golkar.

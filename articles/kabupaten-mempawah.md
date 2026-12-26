@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Mempawah
 category: Kabupaten Mempawah
-summary: Kabupaten Mempawah (Melayu Jawi: كابوڤاتين ممڤاوه ), sebelumnya bernama Kabupaten Pontianak , adalah salah satu kabupaten di provinsi Kalimantan Barat, Indonesia. Ibu kotanya adalah Mempawah Hilir.
-tags: kabupaten mempawah, kabupaten di kalimantan barat, kabupaten di indonesia, kabupaten, mempawah
+summary: Kabupaten Mempawah (Melayu Jawi: كابوڤاتين ممڤاوه), sebelumnya bernama Kabupaten Pontianak, adalah salah satu kabupaten di provinsi Kalimantan Barat, Indonesia. Ibu kotanya adalah Mempawah Hilir.
+tags: kabupaten di kalimantan barat, kabupaten di indonesia, kabupaten, mempawah
 ---
 
-Kabupaten Mempawah (Melayu Jawi: كابوڤاتين ممڤاوه ), sebelumnya bernama Kabupaten Pontianak , adalah salah satu kabupaten di provinsi Kalimantan Barat, Indonesia. Ibu kotanya adalah Mempawah Hilir. Kabupaten ini memiliki luas wilayah 2.797,88 km2 dan memiliki penduduk sebanyak 307.742 jiwa (2020).
+Kabupaten Mempawah (Melayu Jawi: كابوڤاتين ممڤاوه), sebelumnya bernama Kabupaten Pontianak, adalah salah satu kabupaten di provinsi Kalimantan Barat, Indonesia. Ibu kotanya adalah Mempawah Hilir. Kabupaten ini memiliki luas wilayah 2.797,88 km2 dan memiliki penduduk sebanyak 307.742 jiwa (2020).
 ## Geografi
 Secara geografis Kabupaten Mempawah terletak pada posisi 0°44’ LU dan 0°0,4’ LS serta 108°24’ - 109°21,5’ BT. Karakter fisik wilayah terdiri dari daerah daratan dan pulau-pulau pesisir yang memiliki lautan. Lahan pada pantai di Kabupaten Mempawah berupa rawa pasang surut.
 ## Batas Wilayah

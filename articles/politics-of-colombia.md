@@ -2,7 +2,7 @@
 title: Politics of Colombia
 category: Politics of Colombia
 summary: Colombia is a presidential representative democratic republic with a multi-party system, where the President of Colombia is both head of state and head of government.
-tags: politics of colombia, politics, colombia
+tags: politics, colombia
 ---
 
 Colombia is a presidential representative democratic republic with a multi-party system, where the President of Colombia is both head of state and head of government. The national government has separate executive, legislative, and judicial branches. The legislative power is held by the two chambers of the Congress of Colombia, the Senate and the Chamber of Representatives. The judiciary is independent of the executive and the legislature, with the four high courts for each jurisdiction of law: the Constitutional Court of Colombia, Supreme Court of Justice of Colombia, Council of State, and Superior Council of Judicature.

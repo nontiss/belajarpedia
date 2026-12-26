@@ -2,7 +2,7 @@
 title: Kontes optimasi mesin pencari
 category: Mesin pencari internet
 summary: Kontes SEO atau kontes optimasi mesin pencari adalah perlombaan dalam mengoptimasi sebuah kata kunci yang sudah ditentukan oleh penyelenggara pembuat kontes dengan menggunakan situs yang dimiliki para peserta di sebuah mesin pencari dan dib
-tags: mesin pencari internet, kontes, optimasi, mesin
+tags: kontes, optimasi, mesin
 ---
 
 Kontes SEO atau kontes optimasi mesin pencari adalah perlombaan dalam mengoptimasi sebuah kata kunci yang sudah ditentukan oleh penyelenggara pembuat kontes dengan menggunakan situs yang dimiliki para peserta di sebuah mesin pencari dan dibatasi waktu yang telah ditentukan penyelenggara kontes. Pada umumnya, perlombaan ini di targetkan pada Google Indonesia, Bing Indonesia, dan Yahoo Indonesia.

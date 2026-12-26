@@ -2,7 +2,7 @@
 title: Bubuhan
 category: Budaya Banjar
 summary: Bubuhan adalah sistem kekerabatan pada masyarakat Banjar dan Dayak Meratus yang bersandar pada kesamaan garis keturunan, tempat tinggal atau kesejarahan.
-tags: budaya banjar, bubuhan
+tags: bubuhan
 ---
 
 Bubuhan adalah sistem kekerabatan pada masyarakat Banjar dan Dayak Meratus yang bersandar pada kesamaan garis keturunan, tempat tinggal atau kesejarahan.
@@ -13,7 +13,7 @@ Ketika terbentuk pusat kekuasaan, kelompok masyarakat bubuhan diintegrasikan ke 
 Untuk mengkoordinasikan beberapa buah kampung ditetapkan seorang lurah, suatu jabatan Kesultanan di daerah yang dahulu disebut banua, yaitu biasanya seorang kepala bubuhan yang berwibawa pula.
 Beberapa lurah dikoordinasikan oleh seorang lalawangan, suatu jabatan yang mungkin dapat disamakan dengan jabatan bupati di Jawa pada kurun yang sama. Dengan sendirinya seorang yang menduduki jabatan yang formal sebagai mantri atau penghulu merupakan tokoh pula dalam lingkungan bubuhannya.
 Dengan demikian dapat dinyatakan bahwa sistem pemerintahan pada masa kesultanan, dan mungkin rezim-rezim sebelumnya, diatur secara hirarkis sebagai pemerintahan bubuhan. Di tingkat pusat yang berkuasa ialah bubuhan raja-raja, yang terdiri dari sultan dan kerabatnya ditambah pembesar-pembesar kerajaan (mantri-mantri).
-Pada tingkat daerah memerintah tokoh-tokoh bubuhan , mulai dari lurah-lurah, yang dikoordinasikan oleh seorang lalawangan; berikutnya ialah kepala-kepala kampung, yang adalah seorang tokoh bubuhan , semuanya yang paling berwibawa di dalam lingkungannya, dan membawahi beberapa kelompok rakyat jelata pada tingkat paling bawah.
+Pada tingkat daerah memerintah tokoh-tokoh bubuhan, mulai dari lurah-lurah, yang dikoordinasikan oleh seorang lalawangan; berikutnya ialah kepala-kepala kampung, yang adalah seorang tokoh bubuhan, semuanya yang paling berwibawa di dalam lingkungannya, dan membawahi beberapa kelompok rakyat jelata pada tingkat paling bawah.
 Peranan bubuhan ini sangat dominan pada zaman sultan-sultan. dan masih sangat kuat pada permulaan pemerintahan Hindia Belanda. Belakangan memang dilakukan perombakan-perombakan; jabatan kepala pemerintahan di desa tidak lagi melalui keturunan, melainkan melalui pendidikan.
 ## Bubuhan dalam Dunia Politik
 Segala aspek kehidupan masyarakat Banjar berkelindan pada dua hal utama, agama dan kekerabatan. Apa pun konflik personal dan komunitas yang terjadi dalam etnis terbesar di Kalimantan Selatan tersebut dapat dirembuk lewat pendekatan bubuhan.

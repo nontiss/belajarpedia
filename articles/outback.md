@@ -2,7 +2,7 @@
 title: Outback
 category: Rural geography
 summary: The Outback is a remote, vast, sparsely populated area of Australia. It is more remote than what Australians call "the bush".
-tags: rural geography, regions of australia, deserts of australia, outback
+tags: regions of australia, deserts of australia, outback
 ---
 
 The Outback is a remote, vast, sparsely populated area of Australia. It is more remote than what Australians call "the bush". While often envisaged as being arid, the Outback regions extend from the northern to southern Australian coastlines and encompass a number of climatic zones, including tropical and monsoonal climates in northern areas, arid areas in the "red centre" and semi-arid and temperate climates in southerly regions. The total population is estimated at 607,000 people.
@@ -19,7 +19,7 @@ Exploration of the Outback continued in the 1950s when Len Beadell explored, sur
 ## Environment
 ## Global significance
 The paucity of industrial land use has led to the Outback being recognised globally as one of the largest remaining intact natural areas on Earth. and wilderness reviews highlight the importance of Outback Australia as one of the world's large natural areas, along with the Boreal forests and Tundra regions in North America, the Sahara and Gobi deserts and the tropical forests of the Amazon and Congo Basins.
-The savanna (or grassy woodlands) of northern Australia are the largest, intact savanna regions in the world. In the south, the Great Western Woodlands, which occupy , an area larger than all of England and Wales, are the largest remaining temperate woodland left on Earth.
+The savanna (or grassy woodlands) of northern Australia are the largest, intact savanna regions in the world. In the south, the Great Western Woodlands, which occupy, an area larger than all of England and Wales, are the largest remaining temperate woodland left on Earth.
 ## Major ecosystems
 Reflecting the wide climatic and geological variation, the Outback contains a wealth of distinctive and ecologically rich ecosystems. Major land types include:
 - the Kimberley and Pilbara regions in northern Western Australia,
@@ -38,9 +38,9 @@ Riversleigh, in Queensland, is one of Australia's most renowned fossil sites and
 ## Industry
 ## Pastoralism
 The largest industry across the Outback, in terms of the area occupied, is pastoralism, in which cattle, sheep, and sometimes goats are grazed in mostly intact, natural ecosystems. Widespread use of bore water, obtained from underground aquifers, including the Great Artesian Basin, has enabled livestock to be grazed across vast areas in which no permanent surface water exists naturally.
-Capitalising on the lack of pasture improvement and absence of fertiliser and pesticide use, many Outback pastoral properties are certified as organic livestock producers. In 2014, , most of which is in Outback Australia, was fully certified as organic farm production, making Australia the largest certified organic production area in the world.
+Capitalising on the lack of pasture improvement and absence of fertiliser and pesticide use, many Outback pastoral properties are certified as organic livestock producers. In 2014, most of which is in Outback Australia, was fully certified as organic farm production, making Australia the largest certified organic production area in the world.
 ## Tourism
-Tourism is a major industry across the Outback, and commonwealth and state tourism agencies explicitly target Outback Australia as a desirable destination for domestic and international travellers. There is no breakdown of tourism revenues for the "Outback" per se . However, regional tourism is a major component of national tourism incomes. Tourism Australia explicitly markets nature-based and Indigenous-led experiences to tourists. In the 2015–2016 financial year, 815,000 visitors spent $988 million while on holidays in the Northern Territory alone.
+Tourism is a major industry across the Outback, and commonwealth and state tourism agencies explicitly target Outback Australia as a desirable destination for domestic and international travellers. There is no breakdown of tourism revenues for the "Outback" per se. However, regional tourism is a major component of national tourism incomes. Tourism Australia explicitly markets nature-based and Indigenous-led experiences to tourists. In the 2015–2016 financial year, 815,000 visitors spent $988 million while on holidays in the Northern Territory alone.
 There are many popular tourist attractions in the Outback. Some of the well known destinations include Devils Marbles, Kakadu National Park, Kata Tjuta (The Olgas), MacDonnell Ranges and Uluru (Ayers Rock).
 ## Mining
 Other than agriculture and tourism, the main economic activity in this vast and sparsely settled area is mining. Owing to the almost complete absence of mountain building and glaciation since the Permian (in many areas since the Cambrian) periods, the outback is extremely rich in iron, aluminium, manganese and uranium ores, and also contains major deposits of gold, nickel, copper, lead and zinc ores. Because of its size, the value of grazing and mining is considerable. Major mines and mining areas in the Outback include opals at Coober Pedy, Lightning Ridge and White Cliffs, metals at Broken Hill, Tennant Creek, Olympic Dam and the remote Challenger Mine. Oil and gas are extracted in the Cooper Basin around Moomba.

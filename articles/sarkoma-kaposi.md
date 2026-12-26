@@ -1,11 +1,11 @@
 ---
 title: Sarkoma Kaposi
 category: AIDS
-summary: Sarkoma Kaposi adalah tumor yang disebabkan oleh virus human herpesvirus 8 ( HHV8 ). Sarkoma Kaposi pertama kali dideskripsikan oleh Moritz Kaposi, seorang ahli ilmu penyakit kulit Hungaria di Universitas Wina tahun 1872.
-tags: aids, kondisi kulit terkait virus, kanker langka, sarkoma, kaposi
+summary: Sarkoma Kaposi adalah tumor yang disebabkan oleh virus human herpesvirus 8 (HHV8). Sarkoma Kaposi pertama kali dideskripsikan oleh Moritz Kaposi, seorang ahli ilmu penyakit kulit Hungaria di Universitas Wina tahun 1872.
+tags: kondisi kulit terkait virus, kanker langka, sarkoma, kaposi
 ---
 
-Sarkoma Kaposi adalah tumor yang disebabkan oleh virus human herpesvirus 8 ( HHV8 ). Sarkoma Kaposi pertama kali dideskripsikan oleh Moritz Kaposi, seorang ahli ilmu penyakit kulit Hungaria di Universitas Wina tahun 1872. Sarkoma Kaposi secara luas diketahui sebagai salah satu penyakit yang muncul akibat dari AIDS pada tahun 1980-an.
+Sarkoma Kaposi adalah tumor yang disebabkan oleh virus human herpesvirus 8 (HHV8). Sarkoma Kaposi pertama kali dideskripsikan oleh Moritz Kaposi, seorang ahli ilmu penyakit kulit Hungaria di Universitas Wina tahun 1872. Sarkoma Kaposi secara luas diketahui sebagai salah satu penyakit yang muncul akibat dari AIDS pada tahun 1980-an.
 ## Keanekaragaman epidemiologi
 Seperti yang dideskripsikan, sarkoma kaposi klasik adalah penyakit yang relatif lamban menyerang orang tua dari wilayah laut Tengah, atau keturunan Eropa Timur.
 Sarkoma Kaposi endemik dideskripsikan belakangan pada orang Afrika muda, terutama dari Afrika Sub-Sahara, sebagai penyakit yang lebih agresif dan menyerang kulit, terutama anggota badan yang letaknya di bawah. Terdapat catatan bahwa penyakit ini tidak berhubungan dengan infeksi HIV.
@@ -13,7 +13,7 @@ Sarkoma Kaposi yang berhubungan dengan transplantasi telah dideskripsikan, tetap
 Sarkoma Kaposi endemik dideskripsikan selama tahun 1980-an sebagai penyakit agresif pada pasien AIDS (HIV juga menyebabkan kerusakan imunitas sel T). Penyakit ini 300 kali lebih mudah menyerang pasien AIDS daripada pada resipien transplantasi ginjal.
 Terdapat catatan bahwa HHV-8 menyebabkan berbagai jenis Sarkoma Kaposi.
 ## Fitur klinis
-Lesi Sarkoma Kaposi berbentuk nodul atau bisul yang berwarna merah, ungu, coklat atau hitam, dan biasanya bersifat papular .
+Lesi Sarkoma Kaposi berbentuk nodul atau bisul yang berwarna merah, ungu, coklat atau hitam, dan biasanya bersifat papular.
 Sarkoma Kaposi dapat ditemui pada kulit, tetapi biasanya dapat menyebar kemanapun, terutama pada mulut, saluran pencernaan dan saluran pernapasan. Perkembangan sarkoma dapat terjadi lambat sampai sangat cepat, dan berhubungan dengan mortalitas dan morbiditas yang penting.
 ## Kulit
 Lesi pada kulit biasanya menyerang anggota tubuh bagian bawah, wajah, mulut dan alat kelamin. Lesi biasanya berbentuk nodul atau bisul yang dapat berwarna merah, ungu, coklat atau hitam, tetapi kadang-kadang berbentuk seperti plak (sering ada pada telapak kaki), atau bahkan menyebabkan kerusakan kulit. Pembengkakan mungkin dapat berasal dari peradangan atau limfedema (kerusakan sistem limfatik yang disebabkan oleh lesi). Lesi pada kulit memperburuk penampilan penderita, dan menyebabkan patologi psikososial.
@@ -45,7 +45,7 @@ Infeksi KSHV tidak selalu menyebabkan sarkoma Kaposi. Masih tidak jelas faktor l
 ## Kesadaran sarkoma Kaposi
 Pada pasien AIDS, sarkoma Kaposi dianggap merupakan infeksi oportunistik (penyakit yang dapat menular pada manusia karena melemahnya sistem kekebalan tubuh). Dengan meningkatnya AIDS di Afrika, tempat virus KSHV menyebar, sarkoma Kaposi merupakan salah satu kanker yang paling sering menyerang negara seperti Zimbabwe.
 Pemimpin grup musik Nigeria Fela Kuti meninggal akibat penyakit ini pada tahun 1997.
-Sarkoma Kaposi sangat terlihat sehingga lesi eksternal kadang-kadang merupakan gejala AIDS. Sarkoma Kaposi memasuki kesadaran umum dengan dirilisnya film Philadelphia , yang karakter utamanya dipecat setelah majikannya menemukan bahwa ia positif HIV karena lesi yang terlihat. Pada saat lesi sarkoma Kaposi muncul, terlihat bahwa sistem kekebalan tubuh tokoh utama melemah.
+Sarkoma Kaposi sangat terlihat sehingga lesi eksternal kadang-kadang merupakan gejala AIDS. Sarkoma Kaposi memasuki kesadaran umum dengan dirilisnya film Philadelphia, yang karakter utamanya dipecat setelah majikannya menemukan bahwa ia positif HIV karena lesi yang terlihat. Pada saat lesi sarkoma Kaposi muncul, terlihat bahwa sistem kekebalan tubuh tokoh utama melemah.
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sarkoma_Kaposi

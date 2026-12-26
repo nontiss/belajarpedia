@@ -36,7 +36,7 @@ Adapun produksi terbesar kecamatan Pulau Sebuku dari sektor pertanian adalah cab
 ## Transportasi dan komunikasi
 Pada Tahun 2021, Kecamatan Pulau Sebuku tidak memiliki sarana akomodasi. Seluruh desa di Kecamatan Pulau Sebuku dapat diakses melalui jalur darat, tetapi tidak ada angkutan umum yang dapat digunakan menjangkau desa-desa tersebut. Seluruh desa pada Kecamatan Pulau Sebuku sudah terjangkau sinyal internet, tetapi hanya terdapat 4 desa yang sudah terjangkau sinyal 4G/LTE yaitu Desa Kanibungan, Desa Belambus, Desa Sungai Bali, dan Desa Rampa. Sementara 4 Desa lainnya, yaitu Desa Sekapung, Desa Mandin, Desa Sarakaman, dan Desa Ujung hanya terdapat sinyal 2,5G/E/GRPS/H/H+/EVDO.
 ## Pariwisata
-Objek wisata yang terdapat di kecamatan Pulau Sebuku adalah :
+Objek wisata yang terdapat di kecamatan Pulau Sebuku adalah:
 - Pulau Haur
 - Pulau Manti
 

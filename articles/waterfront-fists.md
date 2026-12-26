@@ -57,7 +57,7 @@ Well, Mike, he shook hands with her but he wasn't particular enthusiastic. He ai
 I thought she was going to cry for a minute, then she kind of sighed and smiled: "It's all in a lifetime, isn't it?"
 "You're a brave kid," I said, touched to my shoe soles, "and I wanta see more of you. I'm fightin' some guy at the American Arena in a little while. How about holdin' down a nice ringside seat there, and then havin' supper and a little dancin' afterwards? I can't dance much, but I'm a bear at the supper table."
 "Oh," said she, "you're the man that's going to fight Red Roach?"
-"Is that his name?" I asked. "Yeah, if he's the man from the Ruffian ."
+"Is that his name?" I asked. "Yeah, if he's the man from the Ruffian."
 "I'd like to go," she said, "but I have to go on in another dance number in half an hour."
 "Well," I said, "the fight can't last more'n three or four rounds, not with me in there. How 'bout me droppin' around the Striped Cat afterwards? If you ain't through then, I'll wait for you."
 "That's fine," she said, and noting my slightly unsatisfied expression, she said: "If I'd known you were going to fight so soon, I wouldn't have let you eat that ice cream."

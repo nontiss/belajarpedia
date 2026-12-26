@@ -1,11 +1,11 @@
 ---
 title: Hukum
 category: Hukum
-summary: Hukum (serapan dari ) adalah kumpulan peraturan yang terdiri atas norma dan sanksi-sanksi.
-tags: hukum, 1000 artikel penting wikipedia
+summary: Hukum (serapan dari) adalah kumpulan peraturan yang terdiri atas norma dan sanksi-sanksi.
+tags:
 ---
 
-Hukum (serapan dari ) adalah kumpulan peraturan yang terdiri atas norma dan sanksi-sanksi. Hukum merupakan keseluruhan kaidah-kaidah serta asas-asas yang mengatur ketertiban yang meliputi lembaga-lembaga dan proses-proses guna mewujudkan berlakunya kaidah itu sebagai kenyataan dalam masyarakat. Hukum adalah sesuatu yang berkaitan erat dengan kehidupan manusia merujuk pada sistem yang terpenting dalam pelaksanaan atas rangkaian kekuasaan penegakan hukum oleh kelembagaan penegak hukum karena segala kehidupan manusia dibatasi oleh hukum.
+Hukum (serapan dari) adalah kumpulan peraturan yang terdiri atas norma dan sanksi-sanksi. Hukum merupakan keseluruhan kaidah-kaidah serta asas-asas yang mengatur ketertiban yang meliputi lembaga-lembaga dan proses-proses guna mewujudkan berlakunya kaidah itu sebagai kenyataan dalam masyarakat. Hukum adalah sesuatu yang berkaitan erat dengan kehidupan manusia merujuk pada sistem yang terpenting dalam pelaksanaan atas rangkaian kekuasaan penegakan hukum oleh kelembagaan penegak hukum karena segala kehidupan manusia dibatasi oleh hukum.
 Hukum mengatur sanksi bagi penyalahgunaan kekuasaan dalam bidang politik, ekonomi, dan masyarakat dalam berbagai cara dan bertindak sebagai perantara utama dalam hubungan sosial antar masyarakat terhadap pelanggaran hak individu dalam hukum perdata, dan hukum pidana yang mengupayakan cara negara untuk menuntut pelaku pelanggaran hukum publik.
 Administratif hukum digunakan untuk meninjau kembali dari pemerintah, sementara hukum internasional mengatur persoalan antara berdaulat negara dalam kegiatan mulai dari perdagangan, lingkungan, peraturan atau tindakan militer. Filsuf Aristotles menyatakan bahwa "sebuah supremasi hukum akan jauh lebih baik dibandingkan dengan peraturan tirani yang merajalela."
 ## Etimologi
@@ -44,7 +44,7 @@ Indonesia adalah negara yang menganut sistem hukum campuran dengan sistem hukum 
 ## Macam-macam sistem hukum
 Manusia yang hidup di atas dunia ini memerlukan hukum, sebab hukum selain mencegah terjadinya konflik juga dapat menanggulanginya secara profesional tanpa melibatkan intervensi dari pejabat penguasa politik apabila konflik itu telah terjadi, berikut beberapa sistem hukum yang berlaku:
 - Sistem Hukum Eropa Kontinental adalah sistem hukum yang berkembang di negara-negara eropa Jerman, Belanda, Prancis, Italia, dan Asia termasuk indonesia pada Zaman penjajahan Belanda hingga Tahun 1964 Masehi.
-- Sistem Hukum Anglo-Saxon adalah sistem hukum mula-mula yang berkembang di Negara Inggris, dan dikenal dengan Istilah Rule of Law Common Law atau Unwritten Law (Hukum tidak tertulis) atau sering pula disebut dengan istilah Case Law .
+- Sistem Hukum Anglo-Saxon adalah sistem hukum mula-mula yang berkembang di Negara Inggris, dan dikenal dengan Istilah Rule of Law Common Law atau Unwritten Law (Hukum tidak tertulis) atau sering pula disebut dengan istilah Case Law.
 - Sistem Hukum Adat adalah yang terdapat dan berkembang di lingkungan kehidupan sosial masyarakat di Indonesia, Tiongkok, India, Jepang, dan negara lain.
 - Sistem Hukum Islam adalah yang berasal dari Arab, kemudian berkembang ke negara-negara Indonesia sejak Tahun 1289 Masehi Abad ke-7 Hijriyah 688 Hujarood Rosulullah SAW yang dibawa oleh mujahid penyebar agama Islam, Asia, Afrika, Eropa, Amerika secara individu maupun secara kelompok.
 - Sistem Hukum Kanonik adalah sistem hukum yang dianut oleh negara-negara yang tunduk kepada peraturan-peraturan gereja.

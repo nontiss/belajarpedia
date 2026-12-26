@@ -1,11 +1,11 @@
 ---
 title: Idris
 category: Tokoh yang disebutkan dalam Al-Qur'an
-summary: Idris ( ) adalah nabi kedua dalam Islam setelah nabi Adam AS, tokoh yang namanya disebut dalam Al-Qur'an 2 ayat yang merujuk pada nabi Idris selaku karakternya.
-tags: tokoh yang disebutkan dalam al-qur'an, nabi islam, idris
+summary: Idris adalah nabi kedua dalam Islam setelah nabi Adam AS, tokoh yang namanya disebut dalam Al-Qur'an 2 ayat yang merujuk pada nabi Idris selaku karakternya.
+tags: nabi islam, idris
 ---
 
-Idris ( ) adalah nabi kedua dalam Islam setelah nabi Adam AS, tokoh yang namanya disebut dalam Al-Qur'an 2 ayat yang merujuk pada nabi Idris selaku karakternya. Dalam daftar 25 nabi dalam Islam, nama Idris biasanya ditempatkan di urutan kedua, setelah Adam dan sebelum Nuh.
+Idris adalah nabi kedua dalam Islam setelah nabi Adam AS, tokoh yang namanya disebut dalam Al-Qur'an 2 ayat yang merujuk pada nabi Idris selaku karakternya. Dalam daftar 25 nabi dalam Islam, nama Idris biasanya ditempatkan di urutan kedua, setelah Adam dan sebelum Nuh.
 Al-Qur'an tidak menjabarkan kisah Idris dan hanya menyebut namanya dua kali. Kisah Idris yang biasanya termaktub dalam berbagai literatur Muslim bersumber dari sumber non-Qur'an, seperti hadits, riwayat sahabat Nabi, dan tafsiran para ulama. Pendapat paling masyhur menyatakan bahwa Idris adalah orang yang sama dengan tokoh dalam Alkitab bernama Henokh yang merupakan kakek buyut Nuh.
 ## Ayat
 ## Nama
@@ -21,7 +21,7 @@ Riwayat masyhur menyatakan bahwa Idris wafat di langit keempat. Ka'ab al-Ahbar m
 Dalam hadits mengenai isra' mi'raj, diterangkan bahwa Nabi Muhammad bertemu dengan Idris di langit keempat. Diriwayatkan dari 'Abbas bin Malik,
 ## Nabi yang masih hidup
 Ada kepercayaan di sebagian kalangan Muslim bahwa ada empat orang nabi yang masih hidup sampai sekarang: dua hidup di bumi dan dua di langit. Dua nabi yang ada di bumi yang dimaksud adalah Nabi Khidir dan Nabi Ilyas, sementara dua yang ada di langit adalah Nabi Idris dan Nabi 'Isa.
-Tentang ayat, "Dan Kami telah mengangkatnya ke martabat yang tinggi," Mujahid menyatakan bahwa Idris diangkat ke langit dan belum meninggal dunia sebagaimana 'Isa diangkat ke langit. Ibnu Katsir menanggapi perkataan Mujahid, "Jika dia mengatakan bahwa Idris sampai saat ini belum meninggal, maka pendapatnya perlu dikaji ulang. Namun jika dia mengatakan bahwa Idris diangkat ke langit dalam keadaan hidup, kemudian nyawanya dicabut di sana, maka pendapat tersebut tidak bertentangan dengan yang dikatakan oleh Ka'ab al-Ahbar di atas. Wallahu a'lam ."
+Tentang ayat, "Dan Kami telah mengangkatnya ke martabat yang tinggi," Mujahid menyatakan bahwa Idris diangkat ke langit dan belum meninggal dunia sebagaimana 'Isa diangkat ke langit. Ibnu Katsir menanggapi perkataan Mujahid, "Jika dia mengatakan bahwa Idris sampai saat ini belum meninggal, maka pendapatnya perlu dikaji ulang. Namun jika dia mengatakan bahwa Idris diangkat ke langit dalam keadaan hidup, kemudian nyawanya dicabut di sana, maka pendapat tersebut tidak bertentangan dengan yang dikatakan oleh Ka'ab al-Ahbar di atas. Wallahu a'lam."
 ## Padanan
 Penyebutan singkat Idris dalam Al-Qur'an hanya mengenai pujian Allah atasnya, bukan mengenai kisahnya. Dengan minimnya keterangan, beberapa pihak mengaitkan Idris dengan beberapa tokoh tertentu.
 ## Henokh

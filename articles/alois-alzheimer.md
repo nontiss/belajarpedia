@@ -1,11 +1,11 @@
 ---
 title: Alois Alzheimer
 category: 1864 births
-summary: Alois Alzheimer ( , ; 14 June 1864 – 19 December 1915) was a German psychiatrist, neuropathologist and colleague of Emil Kraepelin.
-tags: 1864 births, 1915 deaths, people from marktbreit, alois, alzheimer
+summary: Alois Alzheimer (14 June 1864 – 19 December 1915) was a German psychiatrist, neuropathologist and colleague of Emil Kraepelin.
+tags: 1915 deaths, people from marktbreit, alois, alzheimer
 ---
 
-Alois Alzheimer ( , ; 14 June 1864 – 19 December 1915) was a German psychiatrist, neuropathologist and colleague of Emil Kraepelin. He is credited with identifying the first published case of "presenile dementia", which Kraepelin later identified as Alzheimer's disease.
+Alois Alzheimer (14 June 1864 – 19 December 1915) was a German psychiatrist, neuropathologist and colleague of Emil Kraepelin. He is credited with identifying the first published case of "presenile dementia", which Kraepelin later identified as Alzheimer's disease.
 ## Early life and education
 Alzheimer was born in Marktbreit, Bavaria, on 14 June 1864, the son of Anna Johanna Barbara Sabina and Eduard Román Alzheimer. His father served in the office of notary public in the family's hometown. The family was devoutly Catholic.
 The Alzheimers moved to Aschaffenburg when Alois was still young in order to give their children an opportunity to attend the Royal Humanistic Gymnasium (high school). After graduating with Abitur in 1883, Alzheimer studied medicine at University of Berlin, University of Tübingen, and University of Würzburg. In his final year at university, he was a member of a fencing fraternity, and even received a fine for disturbing the peace while out with his team. In 1887, Alzheimer graduated from Würzburg as Doctor of Medicine.

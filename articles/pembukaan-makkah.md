@@ -1,11 +1,11 @@
 ---
 title: Pembukaan Makkah
 category: Peristiwa 630
-summary: Pembukaan Makkah ( ) atau Penaklukkan Mekah, merupakan peristiwa yang terjadi pada tahun 630 tepatnya pada tanggal 20 Ramadan 8 H, di mana nabi Islam Muhammad beserta 10.000 pasukan bergerak dari Madinah menuju Makkah, dan kemudian menguasa
-tags: peristiwa 630, sejarah islam, pertempuran muhammad, pembukaan, makkah
+summary: Pembukaan Makkah atau Penaklukkan Mekah, merupakan peristiwa yang terjadi pada tahun 630 tepatnya pada tanggal 20 Ramadan 8 H, di mana nabi Islam Muhammad beserta 10.000 pasukan bergerak dari Madinah menuju Makkah, dan kemudian menguasa
+tags: sejarah islam, pertempuran muhammad, pembukaan, makkah
 ---
 
-Pembukaan Makkah ( ) atau Penaklukkan Mekah, merupakan peristiwa yang terjadi pada tahun 630 tepatnya pada tanggal 20 Ramadan 8 H, di mana nabi Islam Muhammad beserta 10.000 pasukan bergerak dari Madinah menuju Makkah, dan kemudian menguasai Mekkah secara keseluruhan setelah pasukan Islam memenangkan perang Mu’tah sekaligus menghancurkan berhala yang ditempatkan di dalam dan sekitar Ka'bah.
+Pembukaan Makkah atau Penaklukkan Mekah, merupakan peristiwa yang terjadi pada tahun 630 tepatnya pada tanggal 20 Ramadan 8 H, di mana nabi Islam Muhammad beserta 10.000 pasukan bergerak dari Madinah menuju Makkah, dan kemudian menguasai Mekkah secara keseluruhan setelah pasukan Islam memenangkan perang Mu’tah sekaligus menghancurkan berhala yang ditempatkan di dalam dan sekitar Ka'bah.
 ## Penyebab
 Pada tahun 628 M, Quraisy dan Muslim dari Madinah menandatangani Perjanjian Hudaybiyah. Meskipun hubungan yang lebih baik terjadi antara Mekkah dan Madinah setelah penandatanganan Perjanjian Hudaybiyah, 10 tahun gencatan senjata dirusak oleh Quraisy, dengan sekutunya Bani Bakr, menyerang Bani Khuza'ah yang merupakan sekutu Muslim. Pada saat itu musyrikin Quraisy ikut membantu Bani Bakr, padahal berdasarkan kesepakatan damai dalam perjanjian tersebut di mana Bani Khuza'ah telah bergabung ikut dengan Nabi Muhammad dan sejumlah dari mereka telah memeluk islam, sedangkan Bani Bakr bergabung dengan musyrikin Quraisy. Utusan Bani Bakr datang meminta bantuan Muhammad di Madinah.
 Abu Sufyan, kepala suku Quraisy di Mekkah, pergi ke Madinah untuk memperbaiki perjanjian yang telah dirusak itu, tetapi nabi Muhammad menolak, ia melobi Abu Bakar, Umar dan Ali, namun semua menolak membantu, Abu Sufyan pun pulang dengan tangan kosong.

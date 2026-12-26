@@ -1,11 +1,11 @@
 ---
 title: Dewan Perwakilan Rakyat Daerah Provinsi Sumatra Barat
 category: Dewan Perwakilan Rakyat Daerah Provinsi Sumatera Barat
-summary: Dewan Perwakilan Rakyat Daerah Provinsi Sumatera Barat (disingkat DPRD Sumatera Barat atau DPRD Sumbar , ) adalah lembaga perwakilan rakyat daerah yang berkedudukan sebagai unsur penyelenggara Pemerintahan Daerah di Provinsi Sumatera Barat,
-tags: dewan perwakilan rakyat daerah provinsi sumatera barat, dewan perwakilan rakyat daerah provinsi, politik sumatera barat, dewan, perwakilan
+summary: Dewan Perwakilan Rakyat Daerah Provinsi Sumatera Barat (disingkat DPRD Sumatera Barat atau DPRD Sumbar) adalah lembaga perwakilan rakyat daerah yang berkedudukan sebagai unsur penyelenggara Pemerintahan Daerah di Provinsi Sumatera Barat,
+tags: dewan perwakilan rakyat daerah provinsi, politik sumatera barat, dewan, perwakilan
 ---
 
-Dewan Perwakilan Rakyat Daerah Provinsi Sumatera Barat (disingkat DPRD Sumatera Barat atau DPRD Sumbar , ) adalah lembaga perwakilan rakyat daerah yang berkedudukan sebagai unsur penyelenggara Pemerintahan Daerah di Provinsi Sumatera Barat, Indonesia.
+Dewan Perwakilan Rakyat Daerah Provinsi Sumatera Barat (disingkat DPRD Sumatera Barat atau DPRD Sumbar) adalah lembaga perwakilan rakyat daerah yang berkedudukan sebagai unsur penyelenggara Pemerintahan Daerah di Provinsi Sumatera Barat, Indonesia.
 DPRD Sumbar beranggotakan 65 orang yang dipilih melalui pemilihan umum setiap lima tahun sekali. Berdasarkan UU Nomor 27 tahun 2009, struktur pimpinan DPRD Sumatera Barat terdiri atas satu orang ketua dan tiga orang wakil ketua yang dipilih dari partai politik berdasarkan urutan perolehan kursi terbanyak.
 Anggota DPRD Sumbar yang sedang menjabat saat ini adalah hasil Pemilu 2019 yang dilantik pada 28 Agustus 2019. Komposisi anggota DPRD Sumbar periode 2019-2024 terdiri dari sembilan partai politik dengan Partai Gerindra sebagai pemilik kursi terbanyak yaitu 14 kursi, disusul oleh Partai Keadilan Sejahtera, Partai Demokrat, dan Partai Amanat Nasional yang masing-masing memiliki 10 kursi.
 Sebelum 2014, jumlah kursi untuk DPRD Sumatera Barat adalah 55 kursi. Anggota DPRD Provinsi Sumatera Barat periode 2014–2019 terdiri dari perwakilan 11 partai politik hasil pemilihan umum legislatif 2014. Perwakilan Partai Golkar mengisi perolehan kursi terbanyak.

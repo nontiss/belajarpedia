@@ -1,16 +1,16 @@
 ---
 title: Spanyol
 category: Spanyol
-summary: Spanyol , dengan nama resmi Kerajaan Spanyol , adalah negara di Eropa barat daya yang bersama Portugal, terdapat di Semenanjung Iberia. Batas geografis Spanyol di Eropa adalah Pegunungan Pirenia dengan Prancis dan Andorra.
-tags: spanyol, negara anggota perserikatan bangsa-bangsa, negara dan wilayah berbahasa spanyol
+summary: Spanyol, dengan nama resmi Kerajaan Spanyol, adalah negara di Eropa barat daya yang bersama Portugal, terdapat di Semenanjung Iberia. Batas geografis Spanyol di Eropa adalah Pegunungan Pirenia dengan Prancis dan Andorra.
+tags: negara anggota perserikatan bangsa-bangsa, negara dan wilayah berbahasa spanyol
 ---
 
-Spanyol , dengan nama resmi Kerajaan Spanyol , adalah negara di Eropa barat daya yang bersama Portugal, terdapat di Semenanjung Iberia. Batas geografis Spanyol di Eropa adalah Pegunungan Pirenia dengan Prancis dan Andorra. Teritorinya yaitu kota Ceuta dan Melilla di Afrika Utara, Kepulauan Canarias di Samudra Atlantik, dan berbagai pulau di Laut Tengah. Spanyol memiliki Pelabuhan Algeciras yang merupakan salah satu pelabuhan tersibuk di Eropa dan berperan penting dalam perdagangan internasional.
+Spanyol, dengan nama resmi Kerajaan Spanyol, adalah negara di Eropa barat daya yang bersama Portugal, terdapat di Semenanjung Iberia. Batas geografis Spanyol di Eropa adalah Pegunungan Pirenia dengan Prancis dan Andorra. Teritorinya yaitu kota Ceuta dan Melilla di Afrika Utara, Kepulauan Canarias di Samudra Atlantik, dan berbagai pulau di Laut Tengah. Spanyol memiliki Pelabuhan Algeciras yang merupakan salah satu pelabuhan tersibuk di Eropa dan berperan penting dalam perdagangan internasional.
 Wilayah Spanyol juga termasuk Kepulauan Baleares di Laut Tengah, Kepulauan Canarias di Samudra Atlantik lepas pantai Afrika, dan dua kota otonomi di Afrika Utara, yaitu Ceuta dan Melilla, yang berbatasan dengan Maroko, ditambah Alboran, Kepulauan Chafarinas, Alhucemas, Vélez de la Gomera dan pulau kecil lainnya termasuk Perejil. Selain itu, kota Llívia adalah eksklave Spanyol terletak di dalam wilayah Prancis. Dengan luas 505.992 kilometer persegi (195.365 mil persegi), Spanyol adalah negara terbesar kedua di Eropa Barat dan Uni Eropa dan negara terbesar kelima di Eropa.
 Manusia modern pertama kali tiba di Semenanjung Iberia sekitar 35.000 tahun yang lalu. Ini berada di bawah kekuasaan Romawi sekitar 200 SM, setelah wilayah itu bernama Hispania. Pada Abad Pertengahan wilayah itu ditaklukkan oleh suku-suku Jermanik dan kemudian oleh bangsa Moor yang beragama Islam ke selatan. Spanyol muncul sebagai negara bersatu pada abad ke-15, menyusul pernikahan Monarki Katolik dan penyelesaian penaklukan semenanjung selama berabad-abad, atau Reconquista, dari Moor pada 1492. Spanyol menjadi imperium global berpengaruh pada periode modern awal, menjadi salah satu negara pertama yang menjajah Dunia Baru dan meninggalkan warisan lebih dari 500 juta penutur bahasa Spanyol di zaman sekarang, merupakan bahasa utama kedua yang paling banyak dituturkan di dunia.
 Spanyol adalah negara demokrasi yang diselenggarakan dalam bentuk pemerintahan parlementer di bawah monarki konstitusional. Ia adalah negara maju dengan ekonomi terbesar ketiga belas di dunia dengan PDB nominal. Spanyol juga memiliki standar hidup yang tinggi dengan kualitas kehidupan kesepuluh tertinggi peringkat indeks di dunia pada 2005. Ini adalah anggota PBB, NATO, OECD, dan WTO.
 ## Etimologi
-Asal-usul nama Romawi dari Hispania, dari mana nama modern España berasal, tidak pasti dan mungkin tidak diketahui karena bukti tidak memadai. Hispania mungkin berasal dari penggunaan puitis istilah Hesperia, mencerminkan persepsi Yunani dari Italia sebagai "tanah Barat" atau "tanah matahari terbenam" (Hesperia, Ἑσπερία dalam bahasa Yunani) dan Spanyol, yang masih lebih jauh ke barat, seperti Hesperia ultima .
+Asal-usul nama Romawi dari Hispania, dari mana nama modern España berasal, tidak pasti dan mungkin tidak diketahui karena bukti tidak memadai. Hispania mungkin berasal dari penggunaan puitis istilah Hesperia, mencerminkan persepsi Yunani dari Italia sebagai "tanah Barat" atau "tanah matahari terbenam" (Hesperia, Ἑσπερία dalam bahasa Yunani) dan Spanyol, yang masih lebih jauh ke barat, seperti Hesperia ultima.
 Ini juga mungkin derivasi dari Punisia I-Shpania (אי שפניא), yang berarti "pulau kelinci", "tanah kelinci" atau "ujung", sebuah referensi untuk lokasi Spanyol pada akhir Mediterania, koin Romawi melanda di wilayah dari pemerintahan Hadrian menunjukkan sosok perempuan dengan kelinci di kakinya. Ada juga mengklaim bahwa Hispania berasal dari Basque kata Ezpanna berarti "ujung" atau "perbatasan", referensi lain untuk fakta bahwa semenanjung Iberia merupakan barat daya dari benua Eropa.
 ## Sejarah
 Spanyol merupakan salah satu negara bekas jajahan kekaisaran Romawi pada 218 SM – 400 Masehi dalam misi mereka untuk memperluas wilayah kekuasaan.
@@ -30,15 +30,15 @@ Iklim Spanyol terbagi menjadi empat bagian:
 ## Pembagian administratif
 Spanyol dibagi menjadi 50 provinsi, dikelompokkan dalam 17 wilayah otonomi dan 2 kota otonom yang mempunyai otonomi yang luas.
 ## Wilayah otonomi
-Spanyol terdiri dari 17 wilayah otonomi ( comunidades autónomas ) dan dua kota otonom ( ciudades autónomas ; Ceuta dan Melilla).
-- Andalusia (atau Andalucía )
+Spanyol terdiri dari 17 wilayah otonomi (comunidades autónomas) dan dua kota otonom (ciudades autónomas; Ceuta dan Melilla).
+- Andalusia (atau Andalucía)
 - Aragon
 - Asturias
 - Kepulauan Baleares
-- País Vasco (atau Euskadi )
-- Kepulauan Canary ( Islas Canarias )
+- País Vasco (atau Euskadi)
+- Kepulauan Canary (Islas Canarias)
 - Cantabria
-- Castile-La Mancha ( Castilla-La Mancha )
+- Castile-La Mancha (Castilla-La Mancha)
 - Castile dan Leon
 - Katalonia
 - Extremadura
@@ -49,16 +49,16 @@ Spanyol terdiri dari 17 wilayah otonomi ( comunidades autónomas ) dan dua kota 
 - Navarre
 - Valencia
 ## Provinsi
-Kerajaan Spanyol juga dibagi kepada 50 provinsi ( provincias ). Wilayah otonomi mengelompokkan beberapa provinsi (Extremadura, contohnya, terdiri dari dua provinsi: Cáceres dan Badajoz). Wilayah otonomi Asturias, Kepulauan Baleares, Cantabria, La Rioja, Navarre, Murcia, dan Madrid masing-masing terdiri dari satu provinsi. Secara tradisional, provinsi-provinsi tersebut dibagi lagi kepada wilayah bersejarah ( comarcas ).
+Kerajaan Spanyol juga dibagi kepada 50 provinsi (provincias). Wilayah otonomi mengelompokkan beberapa provinsi (Extremadura, contohnya, terdiri dari dua provinsi: Cáceres dan Badajoz). Wilayah otonomi Asturias, Kepulauan Baleares, Cantabria, La Rioja, Navarre, Murcia, dan Madrid masing-masing terdiri dari satu provinsi. Secara tradisional, provinsi-provinsi tersebut dibagi lagi kepada wilayah bersejarah (comarcas).
 ## Wilayah kedaulatan
-Terdapat lima enklave ( plazas de soberanía ) di lepas pesisir Afrika: kota Ceuta dan Melilla diperintah sebagai kota-kota otonom, sebuah status yang berada di antara kota dan wilayah otonomi; kepulauan Islas Chafarinas, Peñón de Alhucemas, dan Peñón de Vélez de la Gomera berada di bawah pemerintahan langsung Spanyol.
+Terdapat lima enklave (plazas de soberanía) di lepas pesisir Afrika: kota Ceuta dan Melilla diperintah sebagai kota-kota otonom, sebuah status yang berada di antara kota dan wilayah otonomi; kepulauan Islas Chafarinas, Peñón de Alhucemas, dan Peñón de Vélez de la Gomera berada di bawah pemerintahan langsung Spanyol.
 Ceuta dan Melilla, meskipun bukan merupakan wilayah bersejarah secara resmi, juga mempunyai status istimewa.
 ## Ekonomi
 ## Sekilas
 Ekonomi kapitalis Spanyol berada pada posisi ke-14 terbesar di dunia dan ke-5 terbesar di Uni Eropa.
 Pemerintahan terpusat dari mantan perdana menteri José María Aznar sukses dalam membuat negara ini meluncurkan mata uang bersama euro tahun 1999. Pengangguran berada pada angka 7,6% bulan Oktober 2006, tingkat yang rendah apabila dibandingkan dengan negara-negara tetangganya. Titik kelemahannya adalah inflasi tinggi, ekonomi bawah tanah besar, dan sistem pendidikan yang paling buruk di antara negara-negara maju, menurut laporan OECD.
 Sejak tahun 1990-an, beberapa perusahaan asal Spanyol memperoleh status multinasional. Mereka mengembangkan ke pasar Amerika Latin yang dekat secara kultur. Spanyol merupakan investor asing terbesar kedua di kawasan itu setelah Amerika Serikat. Di Asia, perusahaan-perusahaan Spanyol mencari pasar di Tiongkok dan India. Perusahaan-perusahaan ini kompetitif untuk bersaing dengan perusahaan lain di Eropa. Selain itu, juga disebabkan karena meningkatnya ketertarikan terhadap budaya dan bahasa Spanyol.
-Perusahaan Spanyol berinvestasi di banyak bidang, seperti komersialisasi energi terbaharui (Iberdrola adalah operator energi terbarui terbesar sedunia ), perusahaan teknologi seperti Telefónica, Abengoa, Mondragon Corporation, Movistar, Hisdesat, Indra, produsen kereta api seperti CAF, Talgo, perusahaan tekstil seperti Inditex, perusahaan minyak seperti Repsol, serta firma konstruksi transportasi seperti Ferrovial, Acciona, ACS, OHL dan FCC.
+Perusahaan Spanyol berinvestasi di banyak bidang, seperti komersialisasi energi terbaharui (Iberdrola adalah operator energi terbarui terbesar sedunia), perusahaan teknologi seperti Telefónica, Abengoa, Mondragon Corporation, Movistar, Hisdesat, Indra, produsen kereta api seperti CAF, Talgo, perusahaan tekstil seperti Inditex, perusahaan minyak seperti Repsol, serta firma konstruksi transportasi seperti Ferrovial, Acciona, ACS, OHL dan FCC.
 ## Pariwisata
 Pada tahun 2017, Spanyol adalah negara paling banyak dikunjungi kedua di dunia, tercatat 82 juta wisatawan yang ditandai lima tahun bertutut-turut pada pemecahan rekor nomor.
 Lokasi geografis Spanyol, garis pantai yang terkenal, bentang daratan yang beragam, warisan sejarah, budaya yang dinamis, dan infrastruktur yang sangat baik telah menjadikan industri pariwisata internasional di antara yang terbesar di dunia. Dalam lima dekade terakhir, pariwisata internasional di Spanyol telah tumbuh menjadi yang terbesar kedua di dunia dalam hal pembelanjaan, bernilai sekitar 40 miliar Euro atau sekitar 5% dari PDB pada tahun 2006.

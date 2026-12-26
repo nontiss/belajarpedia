@@ -1,16 +1,16 @@
 ---
 title: Purwareja Klampok, Banjarnegara
 category: Ensiklopedia
-summary: Purwareja Klampok ( ) adalah sebuah kecamatan di Kabupaten Banjarnegara, Provinsi Jawa Tengah, Indonesia. Pusat pemerintahan kecamatan berada di desa Klampok
+summary: Purwareja Klampok adalah sebuah kecamatan di Kabupaten Banjarnegara, Provinsi Jawa Tengah, Indonesia. Pusat pemerintahan kecamatan berada di desa Klampok
 tags: purwareja, klampok, banjarnegara
 ---
 
-Purwareja Klampok ( ) adalah sebuah kecamatan di Kabupaten Banjarnegara, Provinsi Jawa Tengah, Indonesia. Pusat pemerintahan kecamatan berada di desa Klampok
+Purwareja Klampok adalah sebuah kecamatan di Kabupaten Banjarnegara, Provinsi Jawa Tengah, Indonesia. Pusat pemerintahan kecamatan berada di desa Klampok
 ## Sejarah
 Dalam sistem administratif pemerintahan Kolonial Belanda, dahulu terdapat Kawedanan, di mana pemangku jabatan wilayah tersebut adalah Wedana. Kawedanan strukturnya berada di bawah Kabupaten, dan di atas Kecamatan. Jadi kawedanan adalah 'sekumpulan beberapa kecamatan'. Bentuk pemerintahan kawedanan juga pernah ada di Kabupaten Banjarnegara, salah satunya adalah Kawedanan Purwareja-Klampok.
 Saksi bisu berdirinya Kawedanan Purwareja-Klampok yaitu sebuah bangunan besar 'eks kantor kawedanan' yang masih berdiri dengan kokoh. Meskipun kurang terawat, tetapi bangunan tua tersebut masih bisa digunakan sebagai tempat 'Kelompok Bermain atau PAUD.
 Purwareja-Klampok dulunya ditengarai sebagai kota yang sibuk dan ramai. Salah satu bukti dari keramaian wilayah ini adalah, sebuah peninggalan bangunan pabrik gula, tetapi saat ini pabrik gula tersebut sudah tidak beroperasi lagi dan sekarang digunakan sebagai gudang semen.
-selain itu juga ada beberapa bangunan bersejarah lain, diantaranya adalah :
+selain itu juga ada beberapa bangunan bersejarah lain, diantaranya adalah:
 - Komplek Perumahan BLK Pertanian.
 Menurut sejarahnya komplek perumahan ini dulunya merupakan rumah pembesar Hindia Belanda, sedangkan Kantor BLK difungsikan sebagai 'camp tentara' Belanda.
 - Kantor Kecamatan Purwareja Klampok.

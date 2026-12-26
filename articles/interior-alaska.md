@@ -2,7 +2,7 @@
 title: Interior Alaska
 category: Regions of Alaska
 summary: Interior Alaska is the central region of Alaska's territory, roughly bounded by the Alaska Range to the south and the Brooks Range to the north. It is largely wilderness.
-tags: regions of alaska, tourism regions of alaska, alaskan athabaskans, interior, alaska
+tags: tourism regions of alaska, alaskan athabaskans, interior, alaska
 ---
 
 Interior Alaska is the central region of Alaska's territory, roughly bounded by the Alaska Range to the south and the Brooks Range to the north. It is largely wilderness. Mountains include Denali in the Alaska Range, the Wrangell Mountains, and the Ray Mountains. The native people of the interior are Alaskan Athabaskans. The largest city in the interior is Fairbanks, Alaska's second-largest city, in the Tanana Valley. Other towns include North Pole, just southeast of Fairbanks, Eagle, Tok, Glennallen, Delta Junction, Nenana, Anderson, Healy, and Cantwell. The interior region has an estimated population of 113,154.

@@ -2,7 +2,7 @@
 title: Sistem kendali
 category: Teknik
 summary: Sistem kendali atau sistem kontrol adalah suatu sistem yang menghasilkan nilai tertentu sebagai keluarannya melalui pengendalian ataupun pengubahan ketentuan dari masukan sistem.
-tags: teknik, teori kendali, sistem, kendali
+tags: teori kendali, sistem, kendali
 ---
 
 Sistem kendali atau sistem kontrol adalah suatu sistem yang menghasilkan nilai tertentu sebagai keluarannya melalui pengendalian ataupun pengubahan ketentuan dari masukan sistem. Bentuk dasar dari suatu sistem kendali ada dua jenis, yaitu sistem kalang-terbuka dan sistem kalang-tertutup. Pada prinsipnya ada dua macam sistem kendali, yaitu sistem kontrol sekuensial atau logika dan sistem kontrol linear atau umpan balik. Sistem kendali berbasis logika kabur akhir-akhir ini banyak diperkenalkan sebagai gabungan di antara kedua sistem tersebut.

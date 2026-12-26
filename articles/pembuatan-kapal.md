@@ -2,7 +2,7 @@
 title: Pembuatan kapal
 category: Pembuat kapal
 summary: Pembuatan kapal adalah suatu proses pembuatan kapal. Biasanya pembuatan ini dilakukan di tempat khusus, misalnya di galangan kapal. Pembuat kapal merupakan pekerjaan yang sudah ada sebelum adanya tulisan.
-tags: pembuat kapal, konstruksi kapal, pembuatan, kapal
+tags: konstruksi kapal, pembuatan, kapal
 ---
 
 Pembuatan kapal adalah suatu proses pembuatan kapal. Biasanya pembuatan ini dilakukan di tempat khusus, misalnya di galangan kapal. Pembuat kapal merupakan pekerjaan yang sudah ada sebelum adanya tulisan.

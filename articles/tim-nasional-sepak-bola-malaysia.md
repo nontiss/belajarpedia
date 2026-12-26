@@ -1,11 +1,11 @@
 ---
 title: Tim nasional sepak bola Malaysia
 category: Tim nasional sepak bola Malaysia
-summary: Tim nasional sepak bola Malaysia ( ) adalah tim nasional yang mewakili Malaysia dalam sepak bola internasional senior pria.
-tags: tim nasional sepak bola malaysia, tim nasional sepak bola asia, tim nasional olahraga malaysia, nasional, sepak
+summary: Tim nasional sepak bola Malaysia adalah tim nasional yang mewakili Malaysia dalam sepak bola internasional senior pria.
+tags: tim nasional sepak bola asia, tim nasional olahraga malaysia, nasional, sepak
 ---
 
-Tim nasional sepak bola Malaysia ( ) adalah tim nasional yang mewakili Malaysia dalam sepak bola internasional senior pria. Tim ini dikendalikan oleh Asosiasi Sepak Bola Malaysia, yang merupakan anggota FIFA dan juga anggota Konfederasi Sepak Bola Asia. Tim nasional ini diakui oleh FIFA sebagai penerus dari tim nasional sepak bola Malaya. Julukan resmi tim ini adalah Harimau Malaya .
+Tim nasional sepak bola Malaysia adalah tim nasional yang mewakili Malaysia dalam sepak bola internasional senior pria. Tim ini dikendalikan oleh Asosiasi Sepak Bola Malaysia, yang merupakan anggota FIFA dan juga anggota Konfederasi Sepak Bola Asia. Tim nasional ini diakui oleh FIFA sebagai penerus dari tim nasional sepak bola Malaya. Julukan resmi tim ini adalah Harimau Malaya.
 Tahun-tahun terbaik persepak bolaan Malaysia terjadi dari awal 1970-an hingga awal 1980-an, yang bersama dengan Korea Selatan merupakan rival utama di kawasan Asia Timur.
 Malaysia belum pernah tampil dalam Piala Dunia FIFA. Malaysia pernah tampil dalam Olimpiade 1972. Meskipun lolos untuk Olimpiade 1980, Malaysia kemudian mengundurkan diri karena mengikuti anjuran Amerika Serikat untuk memboikot Olimpiade tersebut oleh sebab invasi Uni Soviet ke Afganistan. Pada tingkat regional Asia, Malaysia pernah tampil dalam tiga edisi Piala Asia AFC, tetapi tidak pernah lolos dari babak grup. Mereka juga pernah tampil pada Pesta Olahraga Asia 1974 dan berhasil meraih medali perunggu. Pada tingkat Asia Tenggara, Malaysia mampu menjadi juara pada Kejuaraan AFF 2010.
 ## Sejarah

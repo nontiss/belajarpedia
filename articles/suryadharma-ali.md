@@ -1,11 +1,11 @@
 ---
 title: Suryadharma Ali
 category: Alumni UIN Syarif Hidayatullah Jakarta
-summary: Suryadharma Ali ( ) adalah politikus Indonesia yang menjabat sebagai Menteri Agama Indonesia dari 2009 hingga 2014 dan Menteri Negara Koperasi dan Usaha Kecil Menengah dari 2004 hingga 2009.
-tags: alumni uin syarif hidayatullah jakarta, tokoh dari jakarta, tokoh ikatan cendekiawan muslim indonesia, suryadharma
+summary: Suryadharma Ali adalah politikus Indonesia yang menjabat sebagai Menteri Agama Indonesia dari 2009 hingga 2014 dan Menteri Negara Koperasi dan Usaha Kecil Menengah dari 2004 hingga 2009.
+tags: tokoh dari jakarta, tokoh ikatan cendekiawan muslim indonesia, suryadharma
 ---
 
-Suryadharma Ali ( ) adalah politikus Indonesia yang menjabat sebagai Menteri Agama Indonesia dari 2009 hingga 2014 dan Menteri Negara Koperasi dan Usaha Kecil Menengah dari 2004 hingga 2009. Ia juga merupakan Ketua Umum Partai Persatuan Pembangunan dari 2007 hingga 2014. Pada tahun 2014, KPK menetapkan dirinya sebagai tersangka atas kasus korupsi penyelenggaraan haji tahun 2010-2013. Kemudian ia divonis 6 tahun penjara dan didenda Rp 300 juta.
+Suryadharma Ali adalah politikus Indonesia yang menjabat sebagai Menteri Agama Indonesia dari 2009 hingga 2014 dan Menteri Negara Koperasi dan Usaha Kecil Menengah dari 2004 hingga 2009. Ia juga merupakan Ketua Umum Partai Persatuan Pembangunan dari 2007 hingga 2014. Pada tahun 2014, KPK menetapkan dirinya sebagai tersangka atas kasus korupsi penyelenggaraan haji tahun 2010-2013. Kemudian ia divonis 6 tahun penjara dan didenda Rp 300 juta.
 ## Pendidikan
 Suryadharma Ali memiliki lima orang adik. Ia mengenyam pendidikan di SD Negeri Tanjung Priok, Pesantren Darul Qur'an Cisarua Bogor, SLTA, dan Pesantren Al Falak Pegentongan Bogor. Ia menyelesaikan pendidikan sarjananya (Drs.) pada Program Studi Pendidikan Agama Islam, Fakultas Tarbiyah IAIN Syarif Hidayatullah Jakarta pada 1984 dan Magister Sains S-2 sosiologi pada Fakultas Ilmu Sosial dan Ilmu Politik Universitas Indonesia pada 2003. Saat menjadi mahasiswa, ia menjabat sebagai Ketua Umum Pergerakan Mahasiswa Islam Indonesia (PMII) Cabang Ciputat. Setelah lulus kuliah, pada kongres VII PMII di Bandung ia terpilih sebagai Ketua Umum Pengurus Besar PMII periode 1985–1988 mengalahkan Iqbal Assegaf dengan selisih satu suara.
 ## Karier profesional

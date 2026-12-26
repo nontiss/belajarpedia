@@ -2,7 +2,7 @@
 title: Desentralisasi
 category: Bentuk pemerintahan
 summary: Desentralisasi atau pemencaran merupakan suatu bentuk pemberian kewenangan kepada unit-unit atau pengelola-pengelola dengan tingkat kewenangan yang lebih rendah di dalam suatu struktur organisasi.
-tags: bentuk pemerintahan, desain organisasi, desentralisasi
+tags: desain organisasi, desentralisasi
 ---
 
 Desentralisasi atau pemencaran merupakan suatu bentuk pemberian kewenangan kepada unit-unit atau pengelola-pengelola dengan tingkat kewenangan yang lebih rendah di dalam suatu struktur organisasi. Tujuannya untuk membentuk delegasi yang mampu mengadakan pengambilan keputusan secara mandiri. Desentralisasi dapat diterapkan dalam organisasi berskala besar maupun dalam pemerintahan suatu negara. Produk yang dihasilkan dari desentralisasi adalah kearifan setempat.

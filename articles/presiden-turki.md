@@ -1,13 +1,13 @@
 ---
 title: Presiden Turki
 category: Presiden Turki
-summary: Presiden Turki , secara resmi Presiden Republik Türkiye ( ), adalah kepala negara dan kepala pemerintahan Turki. Presiden memimpin cabang eksekutif pemerintahan nasional dan merupakan panglima tertinggi militer Turki.
-tags: presiden turki, didirikan tahun 1923 di turki, pemerintahan turki, presiden, turki
+summary: Presiden Turki, secara resmi Presiden Republik Türkiye, adalah kepala negara dan kepala pemerintahan Turki. Presiden memimpin cabang eksekutif pemerintahan nasional dan merupakan panglima tertinggi militer Turki.
+tags: didirikan tahun 1923 di turki, pemerintahan turki, presiden, turki
 ---
 
-Presiden Turki , secara resmi Presiden Republik Türkiye ( ), adalah kepala negara dan kepala pemerintahan Turki. Presiden memimpin cabang eksekutif pemerintahan nasional dan merupakan panglima tertinggi militer Turki. Presiden juga mengepalai Dewan Keamanan Nasional.
+Presiden Turki, secara resmi Presiden Republik Türkiye, adalah kepala negara dan kepala pemerintahan Turki. Presiden memimpin cabang eksekutif pemerintahan nasional dan merupakan panglima tertinggi militer Turki. Presiden juga mengepalai Dewan Keamanan Nasional.
 Jabatan presiden Turki dibentuk bersamaan dengan proklamasi Republik Türkiye pada 29 Oktober 1923, dengan presiden pertama sekaligus pendirinya adalah Mustafa Kemal Atatürk. Secara tradisional, kepresidenan sebagian besar merupakan jabatan seremonial, dengan kewenangan eksekutif yang sebenarnya dijalankan oleh perdana menteri Turki. Namun, amendemen konstitusi yang disetujui dalam referendum konstitusi 2017 menghapus jabatan perdana menteri dan memberikan kekuasaan eksekutif penuh kepada presiden, yang berlaku setelah pemilihan umum 2018. Presiden dipilih secara langsung oleh pemilih Turki yang memenuhi syarat untuk masa jabatan lima tahun.
-Presiden Turki disebut ("Pemimpin Republik"), dan sebelumnya secara arkais disebut atau , yang juga berarti "kepala republik/rakyat".
+Presiden Turki disebut ("Pemimpin Republik"), dan sebelumnya secara arkais disebut atau, yang juga berarti "kepala republik/rakyat".
 Recep Tayyip Erdoğan adalah presiden Turki ke-12 dan saat ini, yang telah menjabat sejak 28 Agustus 2014.
 ## Sejarah
 Jabatan presiden dibentuk bersamaan dengan proklamasi republik pada 29 Oktober 1923. Dalam pemungutan suara yang diadakan pada hari yang sama, Mustafa Kemal Atatürk dengan suara bulat terpilih sebagai presiden pertama. Sejak saat itu hingga 2014, semua presiden kecuali Kenan Evren dipilih oleh Majelis Agung Nasional Turki.

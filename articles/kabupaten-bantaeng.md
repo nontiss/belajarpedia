@@ -1,18 +1,18 @@
 ---
 title: Kabupaten Bantaeng
 category: Kabupaten Bantaeng
-summary: Kabupaten Bantaeng (Makassar: , ) adalah sebuah kabupaten yang berada di provinsi Sulawesi Selatan, Indonesia dan ibu kota kabupaten Bantaeng adalah kecamatan Bantaeng.
-tags: kabupaten bantaeng, kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, bantaeng
+summary: Kabupaten Bantaeng (Makassar) adalah sebuah kabupaten yang berada di provinsi Sulawesi Selatan, Indonesia dan ibu kota kabupaten Bantaeng adalah kecamatan Bantaeng.
+tags: kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten, bantaeng
 ---
 
-Kabupaten Bantaeng (Makassar: , ) adalah sebuah kabupaten yang berada di provinsi Sulawesi Selatan, Indonesia dan ibu kota kabupaten Bantaeng adalah kecamatan Bantaeng. Berdasarkan data Badan Pusat Statistik kabupaten Bantaeng tahun 2021, penduduk kabupaten ini pada tahun 2020 berjumlah 196.716 jiwa, dengan kepadatan 497 jiwa/km 2 .
+Kabupaten Bantaeng (Makassar) adalah sebuah kabupaten yang berada di provinsi Sulawesi Selatan, Indonesia dan ibu kota kabupaten Bantaeng adalah kecamatan Bantaeng. Berdasarkan data Badan Pusat Statistik kabupaten Bantaeng tahun 2021, penduduk kabupaten ini pada tahun 2020 berjumlah 196.716 jiwa, dengan kepadatan 497 jiwa/km 2.
 Bantaeng saat ini sedang dibangun Kawasan Industri Bantaeng (KIBA), Salah satu pelaku utama dalam pengembangan kawasan Industri Bantaeng adalah PT Huadi Nickel Alloy Indonesia, yang bergerak di bidang hilirisasi nikel dan pengolahan logam. Kawasan industri ini bertujuan untuk memajukan sektor pengolahan nikel di Indonesia.
 Bupati Bantaeng saat ini dijabat oleh M. Fathul Fauzy Nurdin M, Ikom dan wakil bupati, Drs, H. Sahabuddin. Keduanya dilantik pada 20 Februari 2025. Dengan peroleh suara
 ## Geografi
 Secara geografis Kabupaten Bantaeng terletak pada titik 5°21'23" - 5°35'26" Lintang Selatan dan 119°51'42" - 120°5'26" Bujur Timur. Kabupaten ini berada dibagian selatan provinsi Sulawesi Selatan yang berjarak 125 Km kearah selatan dari Makassar.
 ## Batas wilayah
 Batas-batas wilayahnya adalah sebagai berikut:
-Luas wilayah Kabupaten Bantaeng adalah 395.83 km 2 . Kabupaten Bantaeng terletak pada garis lintang antara 5°21’13’’ - 5°35’26’’ Lintang Selatan dan 119°51’42’’ - 120°05’27’’ Bujur Timur. Bagian utara berbatasan dengan Kabupaten Gowa, sedangkan bagian selatan berbatasan dengan laut Flores. Bagian timur berbatasan dengan Kabupaten Bulukumba, sedangkan bagian barat berbatasan dengan Kabupaten Jeneponto. Wilayah Kabupaten Bantaeng terbagi menjadi pegunungan, dataran, dan pantai yang aman sebagai pelabuhan. Perkembangan wilayah Kabupaten Bantaeng merupakan akibat baik dari ketersediaan air dari pegunungan melalui sungai, terhubungnya wilayah Bantaeng dengan wilayah lain melalui laut, dan tersedianya lahan yang memadai bagi pemukiman masyarakat. Pengembangan komoditas pertanian dan perkebunan terjadi karena ruang daratan yang subur. Pada masa kerajaan di Sulawesi Selatan, wilayah Kabupaten Bantaeng menjadi daerah yang diperebutkan antara Kerajaan Gowa dan Kerajaan Bone.
+Luas wilayah Kabupaten Bantaeng adalah 395.83 km 2. Kabupaten Bantaeng terletak pada garis lintang antara 5°21’13’’ - 5°35’26’’ Lintang Selatan dan 119°51’42’’ - 120°05’27’’ Bujur Timur. Bagian utara berbatasan dengan Kabupaten Gowa, sedangkan bagian selatan berbatasan dengan laut Flores. Bagian timur berbatasan dengan Kabupaten Bulukumba, sedangkan bagian barat berbatasan dengan Kabupaten Jeneponto. Wilayah Kabupaten Bantaeng terbagi menjadi pegunungan, dataran, dan pantai yang aman sebagai pelabuhan. Perkembangan wilayah Kabupaten Bantaeng merupakan akibat baik dari ketersediaan air dari pegunungan melalui sungai, terhubungnya wilayah Bantaeng dengan wilayah lain melalui laut, dan tersedianya lahan yang memadai bagi pemukiman masyarakat. Pengembangan komoditas pertanian dan perkebunan terjadi karena ruang daratan yang subur. Pada masa kerajaan di Sulawesi Selatan, wilayah Kabupaten Bantaeng menjadi daerah yang diperebutkan antara Kerajaan Gowa dan Kerajaan Bone.
 ## Topografi
 Kabupaten Bantaeng terletak di daerah pantai yang memanjang pada bagian barat dan timur sepanjang 21,5 kilometer yang cukup potensial untuk perkembangan perikanan dan rumput laut. Pada bagian utara daerah ini terdapat dataran tinggi yang meliputi pegunungan Lompobattang. Sedangkan di bagian selatan membujur dari barat ke timur terdapat dataran rendah yang meliputi pesisir pantai dan persawahan.
 ## Penggunaan Lahan

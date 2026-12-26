@@ -1,11 +1,11 @@
 ---
 title: Francisco Franco
 category: Politikus Spanyol
-summary: Francisco Franco Bahamonde (lahir Francisco Paulino Hermenegildo Teódulo Franco Bahamonde ; ) adalah seorang jenderal dan diktator Spanyol yang memimpin pasukan Nasionalis dalam menggulingkan Republik Spanyol Kedua selama Perang Saudara Spa
-tags: politikus spanyol, diktator, tokoh perang dunia ii, francisco, franco
+summary: Francisco Franco Bahamonde (lahir Francisco Paulino Hermenegildo Teódulo Franco Bahamonde) adalah seorang jenderal dan diktator Spanyol yang memimpin pasukan Nasionalis dalam menggulingkan Republik Spanyol Kedua selama Perang Saudara Spa
+tags: diktator, tokoh perang dunia ii, francisco, franco
 ---
 
-Francisco Franco Bahamonde (lahir Francisco Paulino Hermenegildo Teódulo Franco Bahamonde ; ) adalah seorang jenderal dan diktator Spanyol yang memimpin pasukan Nasionalis dalam menggulingkan Republik Spanyol Kedua selama Perang Saudara Spanyol dan selanjutnya memerintah Spanyol dari tahun 1939 hingga 1975, dengan gelar Caudillo . Periode ini dalam sejarah Spanyol, dari kemenangan Nasionalis hingga kematian Franco, secara umum dikenal sebagai Spanyol Franco atau kediktatoran Franco.
+Francisco Franco Bahamonde (lahir Francisco Paulino Hermenegildo Teódulo Franco Bahamonde) adalah seorang jenderal dan diktator Spanyol yang memimpin pasukan Nasionalis dalam menggulingkan Republik Spanyol Kedua selama Perang Saudara Spanyol dan selanjutnya memerintah Spanyol dari tahun 1939 hingga 1975, dengan gelar Caudillo. Periode ini dalam sejarah Spanyol, dari kemenangan Nasionalis hingga kematian Franco, secara umum dikenal sebagai Spanyol Franco atau kediktatoran Franco.
 ## Biografi
 ## Masa Awal
 Ia merupakan putra kedua dari keluarga angkatan laut kelas menengah yang lahir pada tanggal 4 Desember 1892. Franco memasuki akademi militer di Toledo di usia 14 tahun. Setelah tamat 3 tahun kemudian secara cepat ia menjadi sukarelawan dinas aktif dalam koloni Spanyol di Maroko, menarik rasa hormat dan kenaikan sebagai kapten muda dalam ketentaraan Spanyol. Kenaikannya berlanjut saat ia menjadi komandan Legiun Asing, kemudian Brigadir Jenderal pada usia 34 dan akhirnya direputasikan sebagai direktur Akademi Militer Umum yang baru terbentuk.
@@ -14,6 +14,6 @@ Nuevo Estado didirikan menurut jalur dasar fasisme, meski Spanyol bersikap netra
 Walau akhirnya kerusakan seluruhnya dari daerah Spanyol menyisakan negara fasis menyusul PD II dan meski awalnya dihindari pemerintahan baru Franco secara bertahap mengatur rehabilitasi melalui kerukunan dengan Vatikan, perjanjian bantuan dengan Amerika Serikat dengan kunjungan Presiden Eisenhower guna mencari sekutu baru untuk melawan Uni Soviet dan masuk PBB terlambat (1955). Orang-orang fasis kehilangan pegangan di Spanyol, meski amat sangat lambat sepanjang 1950-an dan 1960-an, dengan pernyataan pada 1969 dari Raja Juan Carlos, cucu mantan raja, sebagai pengganti Franco. Keadaan sakit memaksa penghentian Franco sebagai perdana menteri pada 1973 (meski ia menyisakan kepala negara dan kepala angkatan bersenjata) selama 1974 melihat pemogokan di seluruh negeri dan protes universitas meluas di seluruh negara. Kematiannya pada 20 November 1975 oleh karena itu menimbulkan kelegaan yang tersebar luas dan perubahan radikal, dengan raja baru secara cepat yang menjungkirbalikkan mesin-mesin negara fasis dan dalam 3 tahun Spanyol mengadakan pemilihan yang mengantar masa kini menjadi periode sarat pluralitas.
 Selama memerintah, kehidupan negeri Spanyol ini berjalan tenang. Setenang kehidupan di penjara.
 ## Kutipan
-- Rezim kami berdasarkan pada bayonet dan darah, bukan pada pemilihan yang munafik .
+- Rezim kami berdasarkan pada bayonet dan darah, bukan pada pemilihan yang munafik.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Francisco_Franco

@@ -1,11 +1,11 @@
 ---
 title: Aslan Maskhadov
 category: Chechnya
-summary: Aslan (Khalid) Aliyevich Maskhadov ( ; ; ) adalah pemimpin gerakan separatis di Republik Chechnya, Rusia.
-tags: chechnya, tokoh yang dibunuh, aslan, maskhadov
+summary: Aslan (Khalid) Aliyevich Maskhadov adalah pemimpin gerakan separatis di Republik Chechnya, Rusia.
+tags: tokoh yang dibunuh, aslan, maskhadov
 ---
 
-Aslan (Khalid) Aliyevich Maskhadov ( ; ; ) adalah pemimpin gerakan separatis di Republik Chechnya, Rusia. Ia dipuji oleh beberapa kalangan berkat kemenangan Chechnya di Perang Chechnya Pertama, yang menjamin kemerdekaan de facto sementara bagi Chechnya. Pada Januari 1997, Maskhadov terpilih sebagai Presiden Chechnya dengan janjinya untuk merdeka dari Moskow. Menyusul mulainya Perang Chechnya Kedua, Maskhadov kembali memimpin gerakan gerilya melawan pasukan Rusia. Ia dilaporkan tewas di sebuah desa di utara Chechnya pada Maret 2005.
+Aslan (Khalid) Aliyevich Maskhadov adalah pemimpin gerakan separatis di Republik Chechnya, Rusia. Ia dipuji oleh beberapa kalangan berkat kemenangan Chechnya di Perang Chechnya Pertama, yang menjamin kemerdekaan de facto sementara bagi Chechnya. Pada Januari 1997, Maskhadov terpilih sebagai Presiden Chechnya dengan janjinya untuk merdeka dari Moskow. Menyusul mulainya Perang Chechnya Kedua, Maskhadov kembali memimpin gerakan gerilya melawan pasukan Rusia. Ia dilaporkan tewas di sebuah desa di utara Chechnya pada Maret 2005.
 ## Kehidupan awal
 Maskhadov lahir di Kazakhstan tahun 1941, saat masyarakat Chechnya mengungsi ke wilayah tersebut. Keluarganya kembali ke Chechnya tahun 1957. Maskhadov bergabung dengan Tentara Merah, berlatih di negara tetangga Georgia dan lulus dari Sekolah Artileri Tbilisi pada 1972. Ia lulus dari Akademi Militer Leningrad pada 1981 dan dia menjadi seorang yang ditugaskan untuk pertama kalinya ke Hungaria bersama sebuah regimen artileri gerak sendiri. Pada tahun 1990, Maskhadev menjabat sebagai komando lokal pasukan roket dan altileri Soviet di Vilnius, Lithuania, di mana ia membantu penindasan gerakan kemerdekaan Lithuania yang gagal. Ia pensiun dari tentara Rusia pada 1992, dengan pangkat kolonel dan kembali ke kampung halamannya di Chechnya.
 ## Perang Chechnya Pertama

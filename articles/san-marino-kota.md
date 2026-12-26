@@ -2,7 +2,7 @@
 title: San Marino (kota)
 category: Ibu kota negara
 summary: Kota San Marino merupakan ibu kota Republik San Marino di semenanjung Italia, dekat Laut Adriatik. Kota ini memiliki populasi sebesar 4.493 jiwa. Letaknya di lembah barat titik tertinggi San Marino, Monte Titano.
-tags: ibu kota negara, kota di san marino, ibu kota negara di eropa, marino
+tags: kota di san marino, ibu kota negara di eropa, marino
 ---
 
 Kota San Marino merupakan ibu kota Republik San Marino di semenanjung Italia, dekat Laut Adriatik. Kota ini memiliki populasi sebesar 4.493 jiwa. Letaknya di lembah barat titik tertinggi San Marino, Monte Titano.

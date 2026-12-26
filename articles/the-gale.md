@@ -2,7 +2,7 @@
 title: The Gale
 category: Buku terbuka (Inggris)
 summary: We were now off Point Conception, -- the Cape Horn of California, where, the sailors say, it begins to blow the fist of January, and blows until the last of December.
-tags: 
+tags:
 ---
 
 We were now off Point Conception, -- the Cape Horn of California, where, the sailors say, it begins to blow the fist of January, and blows until the last of December. Toward the latter part of the afternoon, however, the regular northwest wind, as usual, set in, which brought in our studding-sails, and gave us the chance of beating round the Point, which we were now just abreast of, and which stretched off into the Pacific, high, rocky, and barren, forming the central point of the coast for hundreds of miles north and south. A cap-full of wind will be a bag-full here, and before night our royals were furled, and the ship was laboring hard under her top-gallant-sails. At eight bells our watch went below, leaving her with as much sail as she could stagger under, the water flying over the forecastle at every plunge. It was evidently blowing harder, but then there was not a cloud in the sky, and the sun had gone down bright.

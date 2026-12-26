@@ -2,7 +2,7 @@
 title: Indonesian Idol (musim 3)
 category: Indonesian Idol
 summary: Indonesian Idol Musim Ketiga adalah acara bakat musik kontes bernyanyi yang ada di Indonesia yang diadakan pada tahun 2006.
-tags: indonesian idol, musim televisi indonesia tahun 2006, indonesian, musim
+tags: musim televisi indonesia tahun 2006, indonesian, musim
 ---
 
 Indonesian Idol Musim Ketiga adalah acara bakat musik kontes bernyanyi yang ada di Indonesia yang diadakan pada tahun 2006.
@@ -56,7 +56,7 @@ Finalis menyanyikan dua lagu dalam Bahasa Indonesia dan Bahasa Inggris.
 ## Spektakuler Show 10
 ## Grand Final & Result and Reunion Show
 ## Tabel Eliminasi
-- Elisabeth Depe yang membawakan lagu "Rahasia Perempuan" tersisih pada malam Spektakuler Show pertama . Ia jatuh dari panggung saat ia menyanyi lagunya setelah diumumkan tersisih. Beruntungnya, ia diselamatkan oleh para kru RCTI sambil dibantu finalis yang lain, dan masih meneruskan menyanyi. Insiden itu menyebabkan patah pada jari kelingking kaki kanannya.
+- Elisabeth Depe yang membawakan lagu "Rahasia Perempuan" tersisih pada malam Spektakuler Show pertama. Ia jatuh dari panggung saat ia menyanyi lagunya setelah diumumkan tersisih. Beruntungnya, ia diselamatkan oleh para kru RCTI sambil dibantu finalis yang lain, dan masih meneruskan menyanyi. Insiden itu menyebabkan patah pada jari kelingking kaki kanannya.
 - Ilham, yang tersisih pada malam Spektakuler ke 7 bertemakan "Audisiku", adalah finalis yang di"angkat" dan dijatuhkan kembali oleh lagu "Kupu-Kupu Malam" karya Titiek Puspa.
 ## Statistik
 ## Peserta Yang Pernah Mengikuti Kompetisi Lainnya

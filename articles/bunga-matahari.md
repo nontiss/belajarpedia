@@ -1,16 +1,16 @@
 ---
 title: Bunga matahari
 category: Helianthus
-summary: Bunga matahari ( Helianthus annuus L.) adalah tumbuhan semusim dari suku kenikir-kenikiran (Asteraceae) yang populer, baik sebagai tanaman hias maupun tanaman penghasil minyak.
-tags: helianthus, tumbuhan semusim, tanaman energi, bunga, matahari
+summary: Bunga matahari (Helianthus annuus L.) adalah tumbuhan semusim dari suku kenikir-kenikiran (Asteraceae) yang populer, baik sebagai tanaman hias maupun tanaman penghasil minyak.
+tags: tumbuhan semusim, tanaman energi, bunga, matahari
 ---
 
-Bunga matahari ( Helianthus annuus L.) adalah tumbuhan semusim dari suku kenikir-kenikiran (Asteraceae) yang populer, baik sebagai tanaman hias maupun tanaman penghasil minyak. Bunga tanaman ini sangat khas: besar, biasanya berwarna kuning terang, dengan kepala bunga yang besar (diameter bisa mencapai 30 cm).
+Bunga matahari (Helianthus annuus L.) adalah tumbuhan semusim dari suku kenikir-kenikiran (Asteraceae) yang populer, baik sebagai tanaman hias maupun tanaman penghasil minyak. Bunga tanaman ini sangat khas: besar, biasanya berwarna kuning terang, dengan kepala bunga yang besar (diameter bisa mencapai 30 cm).
 Bunga matahari merupakan bunga nasional Ukraina dan bunga resmi negara bagian Kansas, Amerika Serikat.
 ## Karakteristik
 Bunga matahari merupakan tumbuhan terna semusim yang berasal dari Amerika Tropik bagian utara (Meksiko), tinggi 3m sampai 5m tergantung varietasnya. Bunga ini memiliki daun tunggal lebar dan batang yang ditumbuhi rambut kasar, tegak, dan jarang bercabang.
 Bunga matahari tersusun majemuk. Terdapat dua tipe bunga: bunga tepi atau bunga lidah yang membawa satu kelopak besar berwarna kuning cerah dan steril, dan bunga tabung yang fertil dan menghasilkan biji. Bunga tabung ini jumlahnya bisa mencapai 2000 kuntum dalam satu tandan bunga. Penyerbukan terbuka (silang) dan dibantu oleh serangga. Pada hari yang cerah, tandan bunga majemuk mengikuti pergerakan harian matahari (asal nama tumbuhan ini), yang gejalanya disebut heliotropisme. Tumbuhan mendapat keuntungan 10% lebih fotosintesis karena pergerakan ini.
-Buahnya bertipe buah kurung ( achene ). Buah kering berdinding agak keras dan tak terlalu tebal ini sering disangka 'biji' bunga Matahari, karena memang tidak dapat dengan mudah dibedakan. Biji yang sesungguhnya terletak di dalam, terlindung oleh buah yang serupa tempurung.
+Buahnya bertipe buah kurung (achene). Buah kering berdinding agak keras dan tak terlalu tebal ini sering disangka 'biji' bunga Matahari, karena memang tidak dapat dengan mudah dibedakan. Biji yang sesungguhnya terletak di dalam, terlindung oleh buah yang serupa tempurung.
 ## Kelompok budidaya
 Ada empat kelompok budidaya bunga matahari yang dibedakan berdasarkan kegunaannya. yakni Kultivar yang dirakit biasanya diarahkan pada salah satu kegunaan tertentu saja.
 - Kelompok penghasil minyak dimanfaatkan minyak bijinya. Biji kelompok ini memiliki cangkang biji yang tipis. Kandungan minyaknya berkisar 48% hingga 52%. Untuk menghasilkan satu liter minyak diperlukan biji dari kira-kira 60 tandan bunga majemuk.

@@ -1,13 +1,13 @@
 ---
 title: Theys Hiyo Eluay
 category: Aktivis Indonesia
-summary: Dortheys Hiyo Eluay ( ) adalah mantan ketua Presidium Dewan Papua (PDP), yang didirikan oleh mantan presiden Indonesia Abdurrahman Wahid sebagai perwujudan daripada status otonomi istimewa yang diberikan kepada provinsi Papua.
-tags: aktivis indonesia, tokoh yang dibunuh di indonesia, tokoh dari papua, theys, eluay
+summary: Dortheys Hiyo Eluay adalah mantan ketua Presidium Dewan Papua (PDP), yang didirikan oleh mantan presiden Indonesia Abdurrahman Wahid sebagai perwujudan daripada status otonomi istimewa yang diberikan kepada provinsi Papua.
+tags: tokoh yang dibunuh di indonesia, tokoh dari papua, theys, eluay
 ---
 
-Dortheys Hiyo Eluay ( ) adalah mantan ketua Presidium Dewan Papua (PDP), yang didirikan oleh mantan presiden Indonesia Abdurrahman Wahid sebagai perwujudan daripada status otonomi istimewa yang diberikan kepada provinsi Papua.
+Dortheys Hiyo Eluay adalah mantan ketua Presidium Dewan Papua (PDP), yang didirikan oleh mantan presiden Indonesia Abdurrahman Wahid sebagai perwujudan daripada status otonomi istimewa yang diberikan kepada provinsi Papua.
 ## Pendidikan dan awal hidup
-Eluay dididik di sekolah dasar lanjutan ( Jongensvervolgschool ) di Yoka, pada masa kolonial Belanda. Dia mempelajari meteorologi dan lalu bekerja sebagai asisten ahli meteorologi di Badan Metereologi dan Geofisika Pemerintah Hindia Belanda. Keluarganya merupakan kepala adat ( ondoafi ) di Kampung Sereh. Eluay sendiri kemudian menjadi ondoafi berkat pendidikannya yang lumayan tinggi.
+Eluay dididik di sekolah dasar lanjutan (Jongensvervolgschool) di Yoka, pada masa kolonial Belanda. Dia mempelajari meteorologi dan lalu bekerja sebagai asisten ahli meteorologi di Badan Metereologi dan Geofisika Pemerintah Hindia Belanda. Keluarganya merupakan kepala adat (ondoafi) di Kampung Sereh. Eluay sendiri kemudian menjadi ondoafi berkat pendidikannya yang lumayan tinggi.
 Pada tahun 1962, Indonesia mengambil alih wilayah Papua dari Belanda. Theys membantu TNI dan polisi Indonesia untuk menemukan orang Papua yang anti-Indonesia. Hal ini menyebabkan banyaknya korban jiwa di daerah Sentani. Pada tahun 1969, Theys adalah salah satu dari sedikit orang Papua yang dipilih untuk ambil bagian dalam PEPERA ("Penentuan Pendapat Rakyat") yang diawasi oleh PBB, yang akhirnya dengan suara bulat memilih integrasi Papua ke dalam Indonesia.
 ## Karier politik
 Pada tahun 1971, Theys menjadi anggota DPRD Provinsi Irian Jaya dari Partai Kristen Indonesia (Parkindo) hingga Theys pindah ke Golkar tahun 1977. Ia menjadi anggota DPRD I Irian Jaya hingga tahun 1992. Dalam pemilu berikutnya ia tidak dicalonkan lagi sehingga ia kecewa, dan bersuara lantang terhadap Jakarta. Tahun 1992, dibentuk Lembaga Musyawarah Adat (LMA) yang menyatukan 250 suku Papua. Theys terpilih dan dinobatkan selaku Pemimpin Besar LMA Papua. Ia kemudian menobatkan diri jadi Pemimpin Besar Dewan Papua Merdeka.

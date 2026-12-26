@@ -6,7 +6,7 @@ tags: organic, chemistry, foundational
 ---
 
 When an atom or ion receives electrons into its orbitals, the orbitals and shells fill up in a particular manner.
-There are three principles that govern this process: 1) the Aufbau (build-up) principle, 2) the Pauli exclusion principle, and 3) Hund's rule.
+There are three principles that govern this process: 1 the Aufbau (build-up) principle, 2 the Pauli exclusion principle, and 3) Hund's rule.
 ## Exclusion principle
 No more than one electron can have all four quantum numbers the same. What this translates to in terms of our pictures of orbitals is that each orbital can only hold two electrons, one "spin up" and one "spin down".
 ## Build-up principle
@@ -15,7 +15,7 @@ However, the three p orbitals of a given shell all occur at the same energy leve
 ## Hund's rule
 This rule is applicable only for those elements that have d electrons, and so is less important in organic chemistry (though it is important in organometallic chemistry). It says that filled and half-filled shells tend to have additional stability. In some instances, then, for example, the 4s orbitals will be filled before the 3d orbitals.
 ## Building atoms with quantum mechanics (advanced topic)
-The equations (like the Legendre polynomials that describe spherical harmonics, and thus the shapes of orbitals) of quantum mechanics are distinguished by four types of numbers. The first of these quantum numbers is referred to as the principal quantum number, and is indicated by n . This merely represents which shell electrons occupy, and shows up in the periodic chart as the rows of the periodic chart. It has integral values, n=1,2,3 . . . . The highest energy electrons of the atoms in the first row all have n=1. Those in the atoms in the second row all have n=2. As one gets into n=3, Hund's rule mixes it up a little bit, but when one gets to the end of the third row, at least, the electrons with the highest energy have n=3.
+The equations (like the Legendre polynomials that describe spherical harmonics, and thus the shapes of orbitals) of quantum mechanics are distinguished by four types of numbers. The first of these quantum numbers is referred to as the principal quantum number, and is indicated by n. This merely represents which shell electrons occupy, and shows up in the periodic chart as the rows of the periodic chart. It has integral values, n=1,2,3.... The highest energy electrons of the atoms in the first row all have n=1. Those in the atoms in the second row all have n=2. As one gets into n=3, Hund's rule mixes it up a little bit, but when one gets to the end of the third row, at least, the electrons with the highest energy have n=3.
 The next quantum number is indicated by the letter m and indicates how many different types of shells an atom can have. Those elements in the first row can have just one, the s orbital. The elements in the second row can have two, the s and the p orbitals. The elements in the third row can have three, the s, p, and d orbitals. And so on. It may be funny to think of s, p and d as
 "numbers", but these are used as an historical and geometrical convenience.
 The third kind of quantum number m l specifies, for those kinds of orbitals that can have different shapes, which of the possible shapes one is referring to. So, for example, a 2p z orbital indicates three quantum numbers, represented respectively by the 2, the p and the z.

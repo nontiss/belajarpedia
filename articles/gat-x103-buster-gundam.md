@@ -2,7 +2,7 @@
 title: GAT-X103 Buster Gundam
 category: Gundam Seed
 summary: GAT-X103 adalah salah satu karakter robot / mobile suit dalam cerita anime fiksi Mobile Suit Gundam SEED. Mobile suit ini merupakan salah satu prototipe buatan Earth Alliance yang dilakukan oleh Morganraete, Inc.
-tags: gundam seed, buster, gundam
+tags: buster, gundam
 ---
 
 GAT-X103 adalah salah satu karakter robot / mobile suit dalam cerita anime fiksi Mobile Suit Gundam SEED. Mobile suit ini merupakan salah satu prototipe buatan Earth Alliance yang dilakukan oleh Morganraete, Inc. di koloni luar angkasa Heliopolis, bersama-sama dengan empat buah mobile suit lainnya, yakni GAT-X103, GAT-X105, GAT-X207, dan GAT-X303. Mobile suit ini dicuri dari pihak Earth Alliance oleh ZAFT dan kemudian dipiloti oleh Dearka Elthman yang memodifikasi sistem operasi mesin ini sehingga dapat digunakan secara maksimal. Disebut juga dengan " Buster Gundam ".

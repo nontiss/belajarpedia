@@ -2,7 +2,7 @@
 title: Hemofilia
 category: Hemofilia
 summary: Hemofilia adalah kelainan genetik pada darah yang disebabkan adanya kekurangan faktor pembekuan darah. Hemofilia A timbul jika ada kelainan pada gen yang menyebabkan kurangnya faktor pembekuan VIII (FVII).
-tags: hemofilia, darah, penyakit darah
+tags: darah, penyakit darah
 ---
 
 Hemofilia adalah kelainan genetik pada darah yang disebabkan adanya kekurangan faktor pembekuan darah. Hemofilia A timbul jika ada kelainan pada gen yang menyebabkan kurangnya faktor pembekuan VIII (FVII). Sedangkan, hemofilia B disebabkan kurangnya faktor pembekuan IX (FIX). Hemofilia A dan B tidak dapat dibedakan karena mempunyai tampilan klinis yang mirip dan pola pewarisan gen yang serupa.

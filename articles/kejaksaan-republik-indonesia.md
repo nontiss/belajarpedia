@@ -1,8 +1,8 @@
 ---
 title: Kejaksaan Republik Indonesia
 category: Kejaksaan Indonesia
-summary: Kejaksaan Republik Indonesia adalah lembaga pemerintahan yang fungsinya berkaitan dengan kekuasaan kehakiman dan melaksanakan kekuasaan negara di bidang penuntutan serta kewenangan lain berdasarkan undang-undang (Pasal 1 angka 1 UU Kejaksaa
-tags: kejaksaan indonesia, kejaksaan, republik, indonesia
+summary: Kejaksaan Republik Indonesia adalah lembaga pemerintahan yang fungsinya berkaitan dengan kekuasaan kehakiman dan melaksanakan kekuasaan negara di bidang penuntutan serta kewenangan lain berdasarkan undang-undang Pasal 1 angka 1 UU Kejaksaa
+tags: kejaksaan, republik, indonesia
 ---
 
 Kejaksaan Republik Indonesia adalah lembaga pemerintahan yang fungsinya berkaitan dengan kekuasaan kehakiman dan melaksanakan kekuasaan negara di bidang penuntutan serta kewenangan lain berdasarkan undang-undang (Pasal 1 angka 1 UU Kejaksaan). Undang-undang itu diubah dengan Undang-Undang Nomor 11 Tahun 2021.
@@ -22,9 +22,9 @@ Dalam Undang-Undang No.16 Tahun 2004 tentang Kejaksaan RI, Pasal 2 ayat (1) dite
 Mengacu pada UU tersebut, maka pelaksanaan kekuasaan negara yang diemban oleh Kejaksaan, harus dilaksanakan secara merdeka. Penegasan ini tertuang dalam Pasal 2 ayat (2) UU No. 16 Tahun 2004, bahwa Kejaksaan adalah lembaga pemerintah yang melaksanakan kekuasaan negara di bidang penuntutan secara merdeka. Artinya, bahwa dalam melaksanakan fungsi, tugas dan wewenangnya terlepas dari pengaruh kekuasaan pemerintah dan pengaruh kekuasaan lainnya. Ketentuan ini bertujuan melindungi profesi jaksa dalam melaksanakan tugas profesionalnya.
 Undang-Undang Nomor 16 Tahun 2004 diubah dengan Undang-Undang Nomor 11 Tahun 2021, yang disahkan dan diundangkan pada tanggal 31 Desember 2021. Perubahan itu menegaskan kedudukan Kejaksaan sebagai lembaga pemerintahan yang fungsinya berkaitan dengan kekuasaan kehakiman, menambahkan Cabang Kejaksaan Negeri sebagai bagian dari susunan Kejaksaan, dan menambahkan kewenangan di bidang pemulihan aset dan intelijen penegakan hukum.
 ## Motto
-Tri Krama Adhyaksa , adalah doktrin Kejaksaan:
-- Satya , yang artinya kesetiaan yang bersumber pada rasa jujur, baik terhadap Tuhan Yang Maha Esa, terhadap diri pribadi dan keluarga, maupun kepada sesama manusia.
-- Adhi , yang artinya kesempurnaan dalam bertugas dan berunsur utama pemilikan rasa tanggung jawab, baik terhadap Tuhan Yang Maha Esa, terhadap keluarga, dan terhadap sesama manusia.
-- Wicaksana , yang artinya bijaksana dalam tutur kata dan tingkah laku, khususnya dalam pengetrapan kekuasaan dan kewenangannya.
+Tri Krama Adhyaksa, adalah doktrin Kejaksaan:
+- Satya, yang artinya kesetiaan yang bersumber pada rasa jujur, baik terhadap Tuhan Yang Maha Esa, terhadap diri pribadi dan keluarga, maupun kepada sesama manusia.
+- Adhi, yang artinya kesempurnaan dalam bertugas dan berunsur utama pemilikan rasa tanggung jawab, baik terhadap Tuhan Yang Maha Esa, terhadap keluarga, dan terhadap sesama manusia.
+- Wicaksana, yang artinya bijaksana dalam tutur kata dan tingkah laku, khususnya dalam pengetrapan kekuasaan dan kewenangannya.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kejaksaan_Republik_Indonesia

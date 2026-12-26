@@ -2,7 +2,7 @@
 title: Kabupaten Raja Ampat
 category: Kabupaten Raja Ampat
 summary: Kabupaten Raja Ampat adalah salah satu kabupaten di Provinsi Papua Barat Daya, Indonesia. Ibu kota kabupaten ini terletak di Waisai, di mana Waisai menjadi pusat pemerintahan Kabupaten Raja Ampat.
-tags: kabupaten raja ampat, papua barat daya, tempat wisata di papua barat daya, kabupaten, ampat
+tags: papua barat daya, tempat wisata di papua barat daya, kabupaten, ampat
 ---
 
 Kabupaten Raja Ampat adalah salah satu kabupaten di Provinsi Papua Barat Daya, Indonesia. Ibu kota kabupaten ini terletak di Waisai, di mana Waisai menjadi pusat pemerintahan Kabupaten Raja Ampat. Kabupaten ini memiliki 610 pulau, termasuk kepulauan Raja Ampat. Empat di antaranya, yakni Pulau Misool, Salawati, Batanta dan Waigeo, merupakan pulau-pulau besar. Dari seluruh pulau, hanya 35 pulau yang berpenghuni sedangkan pulau lainnya tidak berpenghuni dan sebagian besar belum memiliki nama. Kabupaten ini memiliki total luas 67.379,60 km2 dengan rincian luas daratan 7.559,60 km2 dan luas lautan 59.820,00 km2.

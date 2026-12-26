@@ -1,11 +1,11 @@
 ---
 title: Abdel Aziz al-Rantisi
 category: Pejuang Palestina
-summary: Dr. Abdel Aziz al-Rantissi ( ; 23, ) adalah seorang yang ikut mendirikan militer Islam Palestina dan organisasi politik Hamas.
-tags: pejuang palestina, tokoh yang dibunuh, hamas, abdel, rantisi
+summary: Dr. Abdel Aziz al-Rantissi (23) adalah seorang yang ikut mendirikan militer Islam Palestina dan organisasi politik Hamas.
+tags: tokoh yang dibunuh, hamas, abdel, rantisi
 ---
 
-Dr. Abdel Aziz al-Rantissi ( ; 23, ) adalah seorang yang ikut mendirikan militer Islam Palestina dan organisasi politik Hamas. Ia merupakan pemimpin politik Hamas dan Jubir di Jalur Gaza menyusul pembunuhan yang dilakukan Israel terhadap pemimpin spiritual Syekh Ahmad Yassin, walau pemisahan antara sayap politik dan militer Hamas dikatakan sejumlah orang informal. Seperti kebanyakan anggota Hamas, Rantissi menentang kompromi dengan Israel meneriakkan pembebasan seluruh daerah Palestina (termasuk keseluruhan Israel) melalui jihad melawan Israel.
+Dr. Abdel Aziz al-Rantissi (23) adalah seorang yang ikut mendirikan militer Islam Palestina dan organisasi politik Hamas. Ia merupakan pemimpin politik Hamas dan Jubir di Jalur Gaza menyusul pembunuhan yang dilakukan Israel terhadap pemimpin spiritual Syekh Ahmad Yassin, walau pemisahan antara sayap politik dan militer Hamas dikatakan sejumlah orang informal. Seperti kebanyakan anggota Hamas, Rantissi menentang kompromi dengan Israel meneriakkan pembebasan seluruh daerah Palestina (termasuk keseluruhan Israel) melalui jihad melawan Israel.
 ## Kehidupan Awal dan Asal Mula Hamas
 Rantissi dilahirkan di Yubna, desa yang termasuk Yavne modern yang tak ditempati pada 1948, dekat Jaffa. Menyusul Perang Arab-Israel 1948, keluarganya mengungsi ke Jalur Gaza. Ia mempelajari ilmu kesehatan anak di Mesir selama 9 tahun dan merupakan dokter berijazah, walaupun tak pernah berpraktik. Pada 1976 ia kembali ke Gaza, anggota yang meyakinkan dari Ikhwanul Muslimin, di luar yang Hamas tumbuh.
 Pada 1987, 4 penduduk kamp pengungsian Jabalya tewas dalam kecelakaan LaLin. Menurut Rantissi, ia bergabung dengan Syekh Ahmad Yassin, 'Abdel Fattah Dukhan, Mohammed Shama', Dr. Ibrahim al-Yazour, Issa al-Najjar, dan Salah Shehadeh dan orang-orang yang diinstruksikan keluar masjid meneriakkan Allahu Akbar ("Allah Maha Besar"). Inilah saat dimulainya Intifadah pertama, menurut Rantissi, di bawah yang kpemimpinan organisasinya yang lantas terkenal sebagai Hamas terbentuk kemudian pada tahun itu. Akhirnya saingan PLO mengikat kekuatan dengan mereka, dan kepemimpinan bersatu terbentuk.

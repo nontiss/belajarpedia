@@ -2,7 +2,7 @@
 title: Taman Nasional Gunung Merapi
 category: Taman nasional di Indonesia
 summary: Taman Nasional Gunung Merapi adalah sebuah taman nasional (sering disingkat TN) yang terletak di Jawa bagian tengah.
-tags: taman nasional di indonesia, jawa, gunung merapi, taman, nasional
+tags: jawa, gunung merapi, taman, nasional
 ---
 
 Taman Nasional Gunung Merapi adalah sebuah taman nasional (sering disingkat TN) yang terletak di Jawa bagian tengah. Secara administrasi kepemerintahan, wilayah taman nasional ini masuk ke dalam wilayah dua provinsi, yakni Jawa Tengah dan Yogyakarta. Penunjukan kawasan TN Gunung Merapi dilakukan dengan SK Menhut 134/Menhut-II/2004 tanggal 4 Mei 2004. Tujuan pengelolaannya adalah perlindungan bagi sumber-sumber air, sungai dan penyangga sistem kehidupan kabupaten/kota-kota Sleman, Yogyakarta, Klaten, Boyolali, dan Magelang. Sementara ini, sebelum terbentuknya balai pengelola taman nasional, TN G Merapi berada di bawah pengelolaan Balai KSDA (Konservasi Sumber Daya Alam) Yogyakarta.
@@ -25,6 +25,6 @@ Tipe iklim di wilayah ini adalah tipe C menurut klasifikasi curah hujan Schmidt 
 ## Hidrologi
 Kawasan TN Gunung Merapi merupakan hulu bagi tiga DAS (daerah aliran sungai), yakni DAS Progo di bagian barat; DAS Opak di bagian selatan dan DAS Bengawan Solo di sebelah timur. Keseluruhan, terdapat sekitar 27 sungai di seputar Gunung Merapi yang mengalir ke tiga DAS tersebut.
 ## Kekayaan biologis
-Ekosistem Merapi secara alami merupakan hutan tropis pegunungan yang terpengaruh aktivitas gunung berapi. Beberapa jenis endemik di antaranya adalah saninten ( Castanopsis argentea ), anggrek Vanda tricolor , dan elang jawa ( Spizaetus bartelsi ). Taman nasional ini juga merupakan tempat hidup macan tutul ( Panthera pardus ).
+Ekosistem Merapi secara alami merupakan hutan tropis pegunungan yang terpengaruh aktivitas gunung berapi. Beberapa jenis endemik di antaranya adalah saninten (Castanopsis argentea), anggrek Vanda tricolor, dan elang jawa (Spizaetus bartelsi). Taman nasional ini juga merupakan tempat hidup macan tutul (Panthera pardus).
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Taman_Nasional_Gunung_Merapi

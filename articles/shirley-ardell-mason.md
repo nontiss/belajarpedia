@@ -2,7 +2,7 @@
 title: Shirley Ardell Mason
 category: Penulis Amerika Serikat
 summary: Shirley Ardell Mason (Dodge Center, Minnesota, 25 Januari 1923 – 26 Februari 1998), adalah seorang wanita yang kehidupannya didokumentasikan di buku dan film dengan nama Sybil Isabel Dorsett untuk melindungi identitas aslinya.
-tags: penulis amerika serikat, seniman amerika serikat, shirley, ardell, mason
+tags: seniman amerika serikat, shirley, ardell, mason
 ---
 
 Shirley Ardell Mason (Dodge Center, Minnesota, 25 Januari 1923 – 26 Februari 1998), adalah seorang wanita yang kehidupannya didokumentasikan di buku dan film dengan nama Sybil Isabel Dorsett untuk melindungi identitas aslinya. Buku itu ditulis oleh Flora Rheta Schreiber dan diterbitkan pada tahun 1973 (diterbitkan di Indonesia tahun 1982 oleh PT. Sinar Harapan). Filmnya pun sudah dibuat dan diudarakan tahun 1976 di CBS.

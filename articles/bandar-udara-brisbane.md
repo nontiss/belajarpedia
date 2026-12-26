@@ -2,7 +2,7 @@
 title: Bandar Udara Brisbane
 category: Bandar udara di Queensland
 summary: Bandar Udara Brisbane adalah satu-satunya bandara yang melayani kota Brisbane dan merupakan bandar udara tersibuk ketiga di Australia setelah Melbourne dan Sydney. Bandar Udara Brisbane telah memenangkan banyak penghargaan.
-tags: bandar udara di queensland, transportasi di brisbane, bandar, udara, brisbane
+tags: transportasi di brisbane, bandar, udara, brisbane
 ---
 
 Bandar Udara Brisbane adalah satu-satunya bandara yang melayani kota Brisbane dan merupakan bandar udara tersibuk ketiga di Australia setelah Melbourne dan Sydney. Bandar Udara Brisbane telah memenangkan banyak penghargaan. Berlokasi di wilayah kota yang bernama sama, bandara melayani kota Brisbane dan wilayah metropolitan di sekitarnya. Brisbane saat ini melayani 44 destinasi di seluruh negara bagian dan teritori dari Australia.

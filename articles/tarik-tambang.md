@@ -2,7 +2,7 @@
 title: Tarik tambang
 category: Permainan tradisional di Indonesia
 summary: Tarik tambang adalah merupakan salah satu jenis permainan tradisional. Perlengkapan yang diperlukan dalam permainan tarik tambang pada dasarnya cukup sederhana, yaitu hanya menggunakan sebuah tali yang kuat dan panjang agar mampu menahan ta
-tags: permainan tradisional di indonesia, cabang olahraga, tarik, tambang
+tags: cabang olahraga, tarik, tambang
 ---
 
 Tarik tambang adalah merupakan salah satu jenis permainan tradisional. Perlengkapan yang diperlukan dalam permainan tarik tambang pada dasarnya cukup sederhana, yaitu hanya menggunakan sebuah tali yang kuat dan panjang agar mampu menahan tarikan dari kedua kelompok pemain. Meskipun alat yang digunakan sangat sederhana, permainan ini tetap membutuhkan kekompakan, kekuatan, dan strategi dari para pemain. Tarik tambang dimainkan secara beregu oleh dua tim yang saling berhadapan dan masing-masing berusaha menarik tali ke arah kelompoknya agar lawan melewati batas yang telah ditentukan. Oleh karena itu, permainan ini tidak hanya mengandalkan kekuatan fisik, tetapi juga kerja sama dan koordinasi antarpemain agar dapat meraih kemenangan.

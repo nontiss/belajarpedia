@@ -1,16 +1,16 @@
 ---
 title: Monosakarida
 category: Monosakarida
-summary: Monosakarida (dari Bahasa Yunani mono : satu, sacchar : gula) adalah senyawa karbohidrat dalam bentuk gula yang paling sederhana. Gugus fungsi yang menyusun monosakarida adalah satu unit aldehid atau keton.
-tags: monosakarida
+summary: Monosakarida (dari Bahasa Yunani mono: satu, sacchar: gula) adalah senyawa karbohidrat dalam bentuk gula yang paling sederhana. Gugus fungsi yang menyusun monosakarida adalah satu unit aldehid atau keton.
+tags:
 ---
 
-Monosakarida (dari Bahasa Yunani mono : satu, sacchar : gula) adalah senyawa karbohidrat dalam bentuk gula yang paling sederhana. Gugus fungsi yang menyusun monosakarida adalah satu unit aldehid atau keton. Dalam bentuk stereoisomer, monosakarida memiliki sedikitnya satu atom karbon asimetrik. Monosakarida terbentuk dari hasil sintesis senyawa sederhana melalui proses glukoneogenesis. Pembentukan monosakarida juga dapat dilakukan melalui fotosintesis pada tumbuhan dan bakteri tertentu. Dalam lipid kompleks, monosakarida merupakan komponen pembentuk asam nukleat dan senyawa-senyawa penting. Beberapa monosakarida mempunyai rasa manis. Sifat umum dari monosakarida adalah larut air, tidak berwarna, dan berbentuk padat kristal. Contoh dari monosakarida adalah glukosa (dekstrosa), fruktosa (levulosa), galaktosa, xilosa, dan ribosa. Bahan makanan alami yang sebagian besar mengandung monosakarida khususnya fruktosa dan glukosa ialah madu. Monosakarida merupakan senyawa pembentuk disakarida (seperti sukrosa) dan polisakarida (seperti selulosa dan amilum).
+Monosakarida (dari Bahasa Yunani mono: satu, sacchar: gula) adalah senyawa karbohidrat dalam bentuk gula yang paling sederhana. Gugus fungsi yang menyusun monosakarida adalah satu unit aldehid atau keton. Dalam bentuk stereoisomer, monosakarida memiliki sedikitnya satu atom karbon asimetrik. Monosakarida terbentuk dari hasil sintesis senyawa sederhana melalui proses glukoneogenesis. Pembentukan monosakarida juga dapat dilakukan melalui fotosintesis pada tumbuhan dan bakteri tertentu. Dalam lipid kompleks, monosakarida merupakan komponen pembentuk asam nukleat dan senyawa-senyawa penting. Beberapa monosakarida mempunyai rasa manis. Sifat umum dari monosakarida adalah larut air, tidak berwarna, dan berbentuk padat kristal. Contoh dari monosakarida adalah glukosa (dekstrosa), fruktosa (levulosa), galaktosa, xilosa, dan ribosa. Bahan makanan alami yang sebagian besar mengandung monosakarida khususnya fruktosa dan glukosa ialah madu. Monosakarida merupakan senyawa pembentuk disakarida (seperti sukrosa) dan polisakarida (seperti selulosa dan amilum).
 ## Penggolongan
 Monosakarida digolongkan berdasarkan jumlah atom karbon yang dikandungnya (triosa, tetrosa, pentosa, heksosa, dan heptosa) dan gugus aktifnya, yang bisa berupa aldehida atau keton. Ini kemudian bergabung, menjadi misalnya aldoheksosa dan ketotriosa.
 Selanjutnya, tiap atom karbon yang mengikat gugus hidroksil (kecuali pada kedua ujungnya) bersifat optik aktif, sehingga menghasilkan beberapa karbohidrat yang berlainan meskipun struktur dasarnya sama. Sebagai contoh, galaktosa adalah aldoheksosa, tetapi memiliki sifat yang berbeda dari glukosa karena atom-atomnya disusun berlainan.
 ## Struktur dan penamaan
-Dengan beberapa pengecualian (contohnya deoksribosa), monosakarida mempunyai rumus kimia umum C x (H 2 O) y , di mana x minimal 3. Monosakarida dapat dikelompokkan berdasarkan jumlah atom karbon (atau jumlah x ) yang terkandung: diosa (2) triosa (3) tetrosa (4), pentosa (5), heksosa (6), heptosa (7), dan seterusnya.
+Dengan beberapa pengecualian (contohnya deoksribosa), monosakarida mempunyai rumus kimia umum C x (H 2 O) y, di mana x minimal 3. Monosakarida dapat dikelompokkan berdasarkan jumlah atom karbon (atau jumlah x) yang terkandung: diosa (2) triosa (3) tetrosa (4), pentosa (5), heksosa (6), heptosa (7), dan seterusnya.
 Jenis monosakarida yang paling penting, glukosa, merupakan heksosa. Contoh dari heptosa adalah manoheptulosa ketosa dan sedoheptulosa. Monosakarida dengan atom karbon 8 atau lebih jarang ditemukan karena agak tidak seimbang.
 Contoh lainnya:
 - triosa: gliseraldehida dan dihidroksiaseton
@@ -18,7 +18,7 @@ Contoh lainnya:
 - pentosa: liksosa, ribosa, dan deoksiribosa
 - heksosa: idosa, glukosa, fruktosa, dan galaktosa
 ## Monosakarida rantai lurus
-Monosakarida sederhana mempunyai rantai karbon yang lurus dan tidak bercabang dengan satu grup fungsional karbonil (C=O), dan satu grup hidroksil (OH) di setiap atom karbon yang tersisa. Maka, struktur molekuler dari monosakarida sederhana dapat dituliskan sebagai H(CHOH) n (C=O)(CHOH) m H, di mana n +1+ m = x ; maka, rumus elemennya adalah C x H 2 x O x .
+Monosakarida sederhana mempunyai rantai karbon yang lurus dan tidak bercabang dengan satu grup fungsional karbonil (C=O), dan satu grup hidroksil (OH) di setiap atom karbon yang tersisa. Maka, struktur molekuler dari monosakarida sederhana dapat dituliskan sebagai H(CHOH) n (C=O)(CHOH) m H, di mana n +1+ m = x; maka, rumus elemennya adalah C x H 2 x O x.
 ## Sifat fisik
 Kebanyakan monosakarida tidak berwarna, dan padat kristalin (manis).
 ## Struktur

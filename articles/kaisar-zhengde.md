@@ -2,7 +2,7 @@
 title: Kaisar Zhengde
 category: Kaisar Dinasti Ming
 summary: Kaisar Zhengde (Hanzi: 正德, 1491-1521) adalah kaisar Dinasti Ming yang memerintah dari tahun 1505 sampai 1521. Dia adalah satu-satunya putra Kaisar Hongzhi yang tersisa, saudaranya meninggal saat masih bayi.
-tags: kaisar dinasti ming, kaisar, zhengde
+tags: kaisar, zhengde
 ---
 
 Kaisar Zhengde (Hanzi: 正德, 1491-1521) adalah kaisar Dinasti Ming yang memerintah dari tahun 1505 sampai 1521. Dia adalah satu-satunya putra Kaisar Hongzhi yang tersisa, saudaranya meninggal saat masih bayi. Terlahir dengan nama Zhu Houzhao (朱厚照). Tidak seperti ayahnya yang bijak, Zhengde dikatakan sebagai kaisar Ming yang bermoral paling bejat.
@@ -15,7 +15,7 @@ Selama masa pemerintahannya dia menempatkan delapan kasim dalam posisi penting, 
 Liu Jin adalah orang yang berpendidikan rendah, dokumen-dokumen itu selalu dibawanya pada saudara iparnya, Zhang Wenmian, seorang sarjana gagal untuk ditanganinya. Saat itu ada sebuah sindiran populer di antara rakyat ibu kota yang mengatakan bahwa ada seorang kaisar lain bermarga Liu di samping Zhengde. Tahun 1510, Liu Jin dihukum mati setelah melakukan kudeta yang gagal. Zhengde merazia kediaman Liu Jin dan menyita sejumlah besar barang berharga.
 ## Kaisar yang konyol
 Selain dikenal sebagai kaisar yang gila wanita, Zhengde dikenal kekonyolannya. Suatu ketika dia pernah mengadakan inspeksi perbatasan di Datong. Saat itu 50.000 orang Tartar menyerbu perbatasan. Bersama pasukannya dia turut bertempur melawan mereka. Setelah melalui perjuangan yang berat pasukan penyerbu itu pada akhirnya memang berhasil dihalau.
-Zhengde dan orang-orangnya hanya terlibat dalam pertempuran kecil dengan pasukan garis belakang musuh. Dalam pertempuran itu 16 Tartar terbunuh sementara korban dipihaknya mencapai ratusan. Lepas dari semua itu, Zhengde merasa dia telah menang dengan gemilang, dia menyombongkan diri pada para pejabatnya. “Tahukah kalian aku telah membunuh seorang prajurit musuh dengan tanganku sendiri ?” katanya dengan sombong. Beberapa orang dari mereka merasa hal ini tidak pantas dan menasehatinya agar tidak bersikap demikian. Sebagai jawabannya Zhengde mengirim mereka ke penjara, dipecat atau dihukum mati.
+Zhengde dan orang-orangnya hanya terlibat dalam pertempuran kecil dengan pasukan garis belakang musuh. Dalam pertempuran itu 16 Tartar terbunuh sementara korban dipihaknya mencapai ratusan. Lepas dari semua itu, Zhengde merasa dia telah menang dengan gemilang, dia menyombongkan diri pada para pejabatnya. “Tahukah kalian aku telah membunuh seorang prajurit musuh dengan tanganku sendiri?” katanya dengan sombong. Beberapa orang dari mereka merasa hal ini tidak pantas dan menasehatinya agar tidak bersikap demikian. Sebagai jawabannya Zhengde mengirim mereka ke penjara, dipecat atau dihukum mati.
 ## Ekspedisi ke selatan dan akhir hayat
 Juni 1519, Zhu Chenhao, Pangeran Ning memberontak terhadapnya yang kemudian ditumpas. Zhengde memakai kesempatan ini untuk mengadakan ekspedisi ke selatan. Sepanjang rute yang dilewatinya ke Nanjing dia sering menangkapi wanita. Takut ditangkap Zhengde dan dijadikan gundik, banyak wanita buru-buru menikah untuk menghindari hal ini. Dia terkena penyakit berat sekembalinya dari perjalanan itu dan akhirnya wafat tahun 1521 tanpa meninggalkan keturunan.
 

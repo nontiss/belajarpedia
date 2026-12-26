@@ -2,7 +2,7 @@
 title: Persik Kendal
 category: Klub sepak bola di Jawa Tengah
 summary: Persik Kendal atau Persatuan Sepak Bola Indonesia Kendal adalah Tim sepak bola yang berasal dari Kabupaten Kendal, Jawa Tengah yang bermain di Liga 3 pada musim kompetisi 2021.
-tags: klub sepak bola di jawa tengah, klub sepak bola indonesia, persik, kendal
+tags: klub sepak bola indonesia, persik, kendal
 ---
 
 Persik Kendal atau Persatuan Sepak Bola Indonesia Kendal adalah Tim sepak bola yang berasal dari Kabupaten Kendal, Jawa Tengah yang bermain di Liga 3 pada musim kompetisi 2021. Persik Kendal bermain di kandang pada Stadion Utama Kebondalem kota Kendal.
@@ -16,7 +16,7 @@ Pada awal dekade 2000-an, Persik Kendal memiliki kelompok suporter bernama Bahur
 Pada tahun 2006, muncul kelompok suporter baru bernama The Black Mania, dengan warna identik hitam. Kelompok ini didominasi oleh anak-anak muda dari wilayah Ringinarum serta komunitas Snex Kaliwungu. Seiring berjalannya waktu, The Black Mania mulai mengalami penurunan aktivitas.
 Pada tahun 2012, seiring meredupnya The Black Mania, lahir kelompok suporter baru bernama Ultras Bombers. Kelompok ini didirikan oleh para pemuda Kendal pada masa berkembangnya budaya ultras di kalangan suporter sepak bola Indonesia. Nama Ultras Bombers dicetuskan oleh Agustinus Ponco (Weleri) dan Teguh EP (Semarang).
 Ultras Bombers menggunakan warna merah, menyesuaikan dengan warna kostum Persik Kendal pada periode tersebut. Sebelumnya, kelompok ini sempat menggunakan nama Ultras Green Bois, tetapi nama tersebut ditentang oleh manajemen klub karena pada musim itu Persik Kendal mengganti warna jersei dari hijau menjadi merah.
-Pada awal tahun 2021, terbentuk pula kelompok suporter yang berbasis di tribun barat (VIP) Stadion Bahurekso, yang terdiri dari beberapa firm , dengan nama West Gate Crew.
+Pada awal tahun 2021, terbentuk pula kelompok suporter yang berbasis di tribun barat (VIP) Stadion Bahurekso, yang terdiri dari beberapa firm, dengan nama West Gate Crew.
 ## Musim
 ## 2013
 Persik Kendal berkompetisi dalam Liga Indonesia Divisi Satu. Pada babak penyisihan, Persik Kendal tergabung dalam Grup VI yang terdiri dari enam kesebelasan dari Jawa Tengah dan Jawa Barat. Seluruh pertandingan dalam grup ini dilaksanakan di Stadion M Sarengat, Batang.

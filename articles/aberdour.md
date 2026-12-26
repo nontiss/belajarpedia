@@ -1,15 +1,15 @@
 ---
 title: Aberdour
 category: Aberdour
-summary: Aberdour ( ; Scots: , ) is a scenic and historic village on the south coast of Fife, Scotland. It is on the north shore of the Firth of Forth, looking south to the island of Inchcolm and its Abbey, and to Leith and Edinburgh beyond.
-tags: aberdour, villages in fife, parishes in fife
+summary: Aberdour (Scots) is a scenic and historic village on the south coast of Fife, Scotland. It is on the north shore of the Firth of Forth, looking south to the island of Inchcolm and its Abbey, and to Leith and Edinburgh beyond.
+tags: villages in fife, parishes in fife
 ---
 
-Aberdour ( ; Scots: , ) is a scenic and historic village on the south coast of Fife, Scotland. It is on the north shore of the Firth of Forth, looking south to the island of Inchcolm and its Abbey, and to Leith and Edinburgh beyond. According to the 2011 census, the village has a population of 1,633.
+Aberdour (Scots) is a scenic and historic village on the south coast of Fife, Scotland. It is on the north shore of the Firth of Forth, looking south to the island of Inchcolm and its Abbey, and to Leith and Edinburgh beyond. According to the 2011 census, the village has a population of 1,633.
 The village's winding High Street lies a little inland from the coast. Narrow lanes run off it, providing access to the more hidden parts of the village and the shoreline itself. The village nestles between the bigger coastal towns of Burntisland to the east and Dalgety Bay to the west.
 The parish of Aberdour takes its name from this village, and had a population of 1,972 at the 2011 Census.
 ## Etymology
-Aberdour means 'mouth of the Dour'. The first element is the Pictish word aber 'river mouth'. The name of the Dour Burn, which enters the River Forth at the village's harbour, is from Pictish 'water'. A cognate of this word is also seen in Dover and Andover. The Pictish name was subsequently adapted into Gaelic as obar dhobhair . Aberdour is recorded in 1179 as Abirdoure and in 1126 as "Abirdaur".
+Aberdour means 'mouth of the Dour'. The first element is the Pictish word aber 'river mouth'. The name of the Dour Burn, which enters the River Forth at the village's harbour, is from Pictish 'water'. A cognate of this word is also seen in Dover and Andover. The Pictish name was subsequently adapted into Gaelic as obar dhobhair. Aberdour is recorded in 1179 as Abirdoure and in 1126 as "Abirdaur".
 ## History
 For much of its history Aberdour was two villages, Wester Aberdour and Easter Aberdour, on either side of the Dour Burn; however this distinction was blurred by the 19th century arrival of the railway.
 The original church was dedicated to St Fillan in 1178 but only was given parish status in 1640 when the area was disjunctioned from the parish of Beath and Dalgety.
@@ -34,7 +34,7 @@ The Black Sands (also known as the West Beach), as the contrasting name would su
 Silver Sands is becoming more popular with open water swimmers, who swim daily in the sea, both as a leisure pursuit, and as training for open water competition. The bay provides safety from the currents, although only the adventurous swim round to the harbour.
 Several scenes of Richard Jobson's 2003 movie 16 Years of Alcohol were filmed at the Black Sands in Aberdour.
 ## Inchcolm
-The island of Inchcolm, or Island (Gaelic innis ) of Columba, from the shore, forms part of the parish of Aberdour. Its name implies associations dating back to the time of Columba and, although undocumented before the 12th century, it may have served the monks of the Columban family as an 'Iona of the east' from early times.
+The island of Inchcolm, or Island (Gaelic innis) of Columba, from the shore, forms part of the parish of Aberdour. Its name implies associations dating back to the time of Columba and, although undocumented before the 12th century, it may have served the monks of the Columban family as an 'Iona of the east' from early times.
 During the First and Second World Wars, Inchcolm was occupied by the army as part of the defences of the Firth of Forth. There are extensive remains of gun emplacements, barracks, etc. from these periods.
 The island is notable for its wildlife, especially seabirds and seals. These draw many visitors in summer, along with the remains of the historic Abbey, and is a popular setting for weddings.
 ## Notable residents

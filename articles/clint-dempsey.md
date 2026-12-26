@@ -1,11 +1,11 @@
 ---
 title: Clint Dempsey
 category: Pemain sepak bola Amerika Serikat
-summary: Clinton Drew "Clint" Dempsey ( ) adalah mantan pemain sepak bola Amerika Serikat yang berposisi sebagai gelandang serang atau penyerang.
-tags: pemain sepak bola amerika serikat, pemain piala dunia fifa 2006, pemain piala dunia fifa 2010, clint, dempsey
+summary: Clinton Drew "Clint" Dempsey adalah mantan pemain sepak bola Amerika Serikat yang berposisi sebagai gelandang serang atau penyerang.
+tags: pemain piala dunia fifa 2006, pemain piala dunia fifa 2010, clint, dempsey
 ---
 
-Clinton Drew "Clint" Dempsey ( ) adalah mantan pemain sepak bola Amerika Serikat yang berposisi sebagai gelandang serang atau penyerang.
+Clinton Drew "Clint" Dempsey adalah mantan pemain sepak bola Amerika Serikat yang berposisi sebagai gelandang serang atau penyerang.
 Dempsey adalah pemain sepak bola Amerika Serikat pertama yang berhasil mencetak hat-trick di Liga Utama Inggris.
 ## Karier
 ## New England Revolution
@@ -23,7 +23,7 @@ Pada tanggal 3 Agustus 2013, Dempsey menandatangani kontrak dengan klub MLS Seat
 Clint Dempsey telah bermain 101 kali untuk dan telah mencetak 36 gol. Ia merupakan anggota skuad dalam Piala Dunia FIFA 2006 di Jerman. Clint Dempsey menciptakan goal tercepat di Piala Dunia FIFA 2014 di Brasil dengan waktu 35 detik
 ## Gol internasional
 ## Gaya bermain
-Dempsey adalah gelandang kaki kanan serbaguna, ia biasanya bermain di kanan atau di depan sebagai second striker untuk Tottenham, dan di posisi sebelah kiri untuk timnas Amerika Serikat, beberapa waktu ia melepaskan tendangan dari jarak jauh dan bahkan mencetak gol di level klub dari tembakan jarak jauh. Namun, ia juga telah terbukti menjadi ancaman lebih ketika dekat ke mulut gawang dalam kesempatan yang didapatnya. Gol melawan Mesir dan Spanyol di Piala Konfederasi datang segera setelah bergerak maju dengan substitusi dari Bob Bradley .
+Dempsey adalah gelandang kaki kanan serbaguna, ia biasanya bermain di kanan atau di depan sebagai second striker untuk Tottenham, dan di posisi sebelah kiri untuk timnas Amerika Serikat, beberapa waktu ia melepaskan tendangan dari jarak jauh dan bahkan mencetak gol di level klub dari tembakan jarak jauh. Namun, ia juga telah terbukti menjadi ancaman lebih ketika dekat ke mulut gawang dalam kesempatan yang didapatnya. Gol melawan Mesir dan Spanyol di Piala Konfederasi datang segera setelah bergerak maju dengan substitusi dari Bob Bradley.
 Dikenal karena ketangguhan dan ketahanan nya, Dempsey memainkan dua pertandingan untuk New England Revolution dengan rahang patah pada tahun 2004 sebelum pelatih tim mendiagnosisnya. Dan sekembalinya, ia bermain melalui rasa sakit karena pergelangan kaki terkilir. Meski biasanya bermain di posisi sayap lebar, ia sering mencetak gol dari jarak lebih dekat dan telah mencetak berulang-ulang dengan diving header dalam situasi ramai.
 Kegigihan di lini tengah dikombinasikan dengan keterampilan kontrol dribbling beraninya sering mengakibatkan lawan melakukan pelanggaran terhadapnya, dan Dempsey telah memperoleh reputasi untuk bermain sengit. Hal ini telah beberapa kali masuk ke dalam perilaku kekerasan. Ia pernah diskors oleh New England Revolution selama dua minggu pada bulan Maret 2006 karena pertarungan tinju dengan rekan setimnya Joe Franchino selama pertandingan latihan dan dua kali diskors oleh MLS selama musim 2006 untuk melakukan kekerasan terhadap lawan, termasuk siku yang membuat pecah rahang rekan tim nasionalnya Jimmy Conrad. Dalam insiden serupa dengan Fulham pada 2007, Dempsey mematahkan tulang pipi bek Chelsea John Terry dalam duel udara tetapi tidak dihukum. Sebuah insiden serupa pada Desember 2011, berlangsung dalam pertandingan melawan Manchester United, saat Dempsey menyikut lawan Phil Jones di sisi kepala dan menyebabkan indikasi tulang pipi patah. Tidak ada tindakan yang diambil oleh wasit atas kejadian tersebut.
 ## Gelar

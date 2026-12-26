@@ -2,7 +2,7 @@
 title: Dong Wu
 category: Zaman Tiga Negara
 summary: Dong Wu (Hanzi: 東吳) (222 - 280) atau juga dikenal dengan nama Wu Timur atau Sun Wu adalah sebuah negara pada Zaman Tiga Negara dalam sejarah Tiongkok.
-tags: zaman tiga negara
+tags:
 ---
 
 Dong Wu (Hanzi: 東吳) (222 - 280) atau juga dikenal dengan nama Wu Timur atau Sun Wu adalah sebuah negara pada Zaman Tiga Negara dalam sejarah Tiongkok. Dong Wu didirikan setelah 2 negara lainnya, Cao Wei dan Shu Han mengklaim sebagai penerus Dinasti Han. Sun Wu didirikan oleh Sun Quan sebagai kaisar pertama dengan gelar Dadi (Hanzi: 大帝). Negara ini menguasai sebagian besar wilayah pesisir di Tiongkok bagian selatan dan tenggara atau yang kita kenal sekarang sebagai daerah Jiangnan (Hanzi: 江南, bahasa Minnan: kanglam).

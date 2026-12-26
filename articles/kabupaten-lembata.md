@@ -2,14 +2,14 @@
 title: Kabupaten Lembata
 category: Kabupaten Lembata
 summary: Kabupaten Lembata adalah sebuah kabupaten di Provinsi Nusa Tenggara Timur, Indonesia.
-tags: kabupaten lembata, kabupaten di nusa tenggara timur, kabupaten, lembata
+tags: kabupaten di nusa tenggara timur, kabupaten, lembata
 ---
 
-Kabupaten Lembata adalah sebuah kabupaten di Provinsi Nusa Tenggara Timur, Indonesia. Berdasarkan data Badan Pusat Statistik kabupaten Lembata tahun 2021, penduduk di kabupaten ini berjumlah 135.930 jiwa (2020), dengan kepadatan 107 jiwa/km 2 , dan pada pertengahan tahun 2025 berjumlah 151.571 jiwa. Ibu kota kabupaten Lembata berada di kelurahan Lewoleba, bagian dari kecamatan Nubatukan.
+Kabupaten Lembata adalah sebuah kabupaten di Provinsi Nusa Tenggara Timur, Indonesia. Berdasarkan data Badan Pusat Statistik kabupaten Lembata tahun 2021, penduduk di kabupaten ini berjumlah 135.930 jiwa (2020), dengan kepadatan 107 jiwa/km 2, dan pada pertengahan tahun 2025 berjumlah 151.571 jiwa. Ibu kota kabupaten Lembata berada di kelurahan Lewoleba, bagian dari kecamatan Nubatukan.
 Lembata adalah kabupaten yang berada di Pulau Lembata yang beriklim tropis basah dan kering. Pulau ini terdapat gunung berapi aktif yaitu Ile Lewotolok. Masyarakat Lembata dikenal memiliki tradisi perburuan paus.
 ## Sejarah
 Lembata Merupakan salah satu nama dari gugus kepulauan di Kabupaten Flores Timur yang sudah memasyarakat sejak tahun 1965. Namun, sebelum dikenal dengan nama Lembata, dahulu pada masa pemerintahan Hindia Belanda hingga kini dikenal dalam peta Indonesia dengan nama "Pulau Lomblen". Pada tanggal 24 Juni 1967 dilaksanakan Musyawarah Kerja Luar Biasa Panitia Pembentukan Kabupaten Lembata yang diselenggarakan di Lewoleba yang kemudian mengukuhkan nama Lembata. Pengukuhan nama "Lembata" ini sesuai sejarah asal masyarakatnya dari pulau "Lepanbatan", sehingga mulai 01 Juli 1967 sebutan untuk penduduk yang semula "Orang Lomblen" berubah menjadi "Orang Lembata".
-Rencana ke arah terbentuknya Kabupaten Lembata bertolak pada 2 (dua) pernyataan/ statement , yaitu:
+Rencana ke arah terbentuknya Kabupaten Lembata bertolak pada 2 (dua) pernyataan/ statement, yaitu:
 - Pernyataan/ statement tanggal 7 Maret 1954
 - Pernyataan/memorandum tanggal 7 Maret 1999
 ## Geografi
@@ -17,7 +17,7 @@ Lembata adalah sebuah pulau gugusan kepulauan Solor dengan pulau utama Lomblen y
 ## Batas Wilayah
 Batas-batas wilayah sebagai berikut:
 ## Iklim
-Kabupaten Lembata merupakan daerah beriklim sabana tropis ( Aw ). Seperti wilayah beriklim tropis lainnya, hanya ada dua musim di wilayah ini, yaitu musim hujan dan musim kemarau. Musim penghujan berlangsung singkat dari bulan Desember sampai dengan bulan Maret, sedangkan musim kemarau berlangsung sangat panjang dari bulan April hingga bulan November setiap tahunnya. Rata-rata curah hujan per tahun di kabupaten ini adalah 500–1500 milimeter. Tingkat kelembapan di wilayah ini berkisar antara 72% sampai dengan 84%.
+Kabupaten Lembata merupakan daerah beriklim sabana tropis (Aw). Seperti wilayah beriklim tropis lainnya, hanya ada dua musim di wilayah ini, yaitu musim hujan dan musim kemarau. Musim penghujan berlangsung singkat dari bulan Desember sampai dengan bulan Maret, sedangkan musim kemarau berlangsung sangat panjang dari bulan April hingga bulan November setiap tahunnya. Rata-rata curah hujan per tahun di kabupaten ini adalah 500–1500 milimeter. Tingkat kelembapan di wilayah ini berkisar antara 72% sampai dengan 84%.
 ## Pemerintahan
 ## Bupati
 ## Dewan Perwakilan

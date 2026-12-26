@@ -2,7 +2,7 @@
 title: Australian Democrats
 category: Australian Democrats
 summary: The Australian Democrats are a centrist Founded in 1977 from a merger of the Australia Party and the New Liberal Movement, both of which were descended from Liberal Party splinter groups, it was Australia's largest minor party from its form
-tags: australian democrats, 1977 establishments in australia, centrist parties in australia, australian, democrats
+tags: 1977 establishments in australia, centrist parties in australia, australian, democrats
 ---
 
 The Australian Democrats are a centrist Founded in 1977 from a merger of the Australia Party and the New Liberal Movement, both of which were descended from Liberal Party splinter groups, it was Australia's largest minor party from its formation in 1977 through to 2004 and frequently held the balance of power in the Senate during that time. In 2018 the Democrats merged with CountryMinded, a small, also unregistered agrarian political party. On 7 April 2019, the party regained registration with the Australian Electoral Commission.
@@ -49,10 +49,10 @@ The party polled fewer than 1.4% of first preference votes in the 2024 Dunkley b
 Return to Victorian politics in 2026
 In 2026, the party regained registration with the Victorian Electoral Commission, having last contested a Victorian state election in 2006. City of Melbourne councillor Andrew Rowse and former Victorian Legislative Council member Andy Meddick subsequently joined the party, with both standing as candidates for the Legislative Council at the 2026 Victorian State Election.
 The party ran on the campaign "Fixing Politics Together/Change Politics Together". It promised making Victoria's Upper House the "Citizen's House of Review", creating "Safety & Prevention Hubs" to disrupt repeat offending, addressing corruption in big infrastructure projects and 6 other key policies.
-For the legislative assembly, it ran two candidates. Jack-Pead Phillipson ran for Richmond and received 443 votes (1.4%) and Karen Loyslop for Lowan with 578 votes (2%) , their best result for this election.
-As of 30th November 2026, the party has received 1,021 votes ( or 0.0% vote share ) in the Lower House, placing 18th out of 21 parties and Independents.
+For the legislative assembly, it ran two candidates. Jack-Pead Phillipson ran for Richmond and received 443 votes (1.4%) and Karen Loyslop for Lowan with 578 votes (2%), their best result for this election.
+As of 30th November 2026, the party has received 1,021 votes (or 0.0% vote share) in the Lower House, placing 18th out of 21 parties and Independents.
 ## Overview
-The party was founded on principles of honesty, tolerance, compassion and direct democracy through postal ballots of all members, so that "there should be no hierarchical structure ... by which a carefully engineered elite could make decisions for the members." From the outset, members' participation was fiercely protected in national and divisional constitutions prescribing internal elections, regular meeting protocols, annual conferences—and monthly journals for open discussion and balloting. Dispute resolution procedures were established, with final recourse to a party ombudsman and membership ballot.
+The party was founded on principles of honesty, tolerance, compassion and direct democracy through postal ballots of all members, so that "there should be no hierarchical structure... by which a carefully engineered elite could make decisions for the members." From the outset, members' participation was fiercely protected in national and divisional constitutions prescribing internal elections, regular meeting protocols, annual conferences—and monthly journals for open discussion and balloting. Dispute resolution procedures were established, with final recourse to a party ombudsman and membership ballot.
 Policies determined by the unique participatory method promoted environmental awareness and sustainability, opposition to the primacy of economic rationalism (Australian neoliberalism), preventative approaches to human health and welfare, animal rights, rejection of nuclear technology and weapons.
 The Australian Democrats were the first representatives of green politics at the federal level in Australia. They "were in the vanguard of environmentalism in Australia. From the early 1980s they were unequivocally opposed to the building of the Franklin Dam in Tasmania and they opposed the mining and export of uranium and the development of nuclear power plants in Australia."
 ! 2025

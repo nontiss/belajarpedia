@@ -1,11 +1,11 @@
 ---
 title: Uzbekistan
 category: Uzbekistan
-summary: Uzbekistan , dengan nama resmi Republik Uzbekistan (bahasa Uzbek: O‘zbekiston Respublikasi atau O‘zbekiston Jumhuriyati ), adalah sebuah negara berdaulat yang terletak di Asia Tengah dan sebelumnya merupakan bagian dari Uni Soviet.
-tags: uzbekistan, negara mayoritas muslim, stan
+summary: Uzbekistan, dengan nama resmi Republik Uzbekistan (bahasa Uzbek: O‘zbekiston Respublikasi atau O‘zbekiston Jumhuriyati), adalah sebuah negara berdaulat yang terletak di Asia Tengah dan sebelumnya merupakan bagian dari Uni Soviet.
+tags: negara mayoritas muslim, stan
 ---
 
-Uzbekistan , dengan nama resmi Republik Uzbekistan (bahasa Uzbek: O‘zbekiston Respublikasi atau O‘zbekiston Jumhuriyati ), adalah sebuah negara berdaulat yang terletak di Asia Tengah dan sebelumnya merupakan bagian dari Uni Soviet. Negara terkurung daratan ini berbatasan dengan Kazakhstan di sebelah barat dan utara, Kirgizstan dan Tajikistan di timur dan Afganistan dan Turkmenistan di selatan. Bahasa resmi di Uzbekistan adalah bahasa Uzbek, sebuah bahasa dari rumpun Turkik, dan bahasa Rusia, sisa peninggalan pemerintahan Uni Soviet. Sekitar 1 juta orang Tajik, sebuah kelompok etnis yang masih serumpun dengan orang Persia menghuni negara ini dan merupakan 4,8% dari seluruh jumlah penduduknya. Kata Ozbek terbentuk dari oz ("sejati/asli") dan bek ("pemimpin/bangsawan") sehingga "Ozbek" berarti "bangsawan" atau "pemimpin sejati".
+Uzbekistan, dengan nama resmi Republik Uzbekistan (bahasa Uzbek: O‘zbekiston Respublikasi atau O‘zbekiston Jumhuriyati), adalah sebuah negara berdaulat yang terletak di Asia Tengah dan sebelumnya merupakan bagian dari Uni Soviet. Negara terkurung daratan ini berbatasan dengan Kazakhstan di sebelah barat dan utara, Kirgizstan dan Tajikistan di timur dan Afganistan dan Turkmenistan di selatan. Bahasa resmi di Uzbekistan adalah bahasa Uzbek, sebuah bahasa dari rumpun Turkik, dan bahasa Rusia, sisa peninggalan pemerintahan Uni Soviet. Sekitar 1 juta orang Tajik, sebuah kelompok etnis yang masih serumpun dengan orang Persia menghuni negara ini dan merupakan 4,8% dari seluruh jumlah penduduknya. Kata Ozbek terbentuk dari oz ("sejati/asli") dan bek ("pemimpin/bangsawan") sehingga "Ozbek" berarti "bangsawan" atau "pemimpin sejati".
 ## Sejarah
 Wilayah Uzbekistan telah dihuni sejak milenium kedua SM. Ada temuan-temuan perkakas purba manusia serta monumen-monumen di daerah Ferghana, Tashkent, Bukhara, Khorezm (Khwarezm, Khorasmia) dan Samarkand.
 Alexander Agung menaklukkan Sogdiana dan Baktria pada 327 SM, menikahi Roxana, anak seorang ketua suku Baktria setempat. Namun, penaklukan ini rupanya tidak banyak menolong Alexander karena rakyat melawan dengan sengit, sehingga tentara Alexander akhirnya terpukul di wilayah ini.
@@ -22,7 +22,7 @@ Oliy Majlis, atau Majelis Tertinggi, merupakan badan legislatif bikameral di neg
 Menurut konstitusi, cabang yudikatif bersifat independen. Akan tetapi, Presiden menunjuk para hakim, dan karenanya, beberapa pihak berpendapat bahwa independensi peradilan terancam. Mahkamah Agung berperan sebagai lembaga peradilan tertinggi di negara itu, dengan otoritas untuk meninjau ulang keputusan hukum serta memberikan putusan akhir atas perkara banding dari pengadilan tingkat bawah. Selain itu, Presiden juga memiliki kewenangan untuk menunjuk Jaksa Agung, yang memimpin Kantor Kejaksaan—lembaga yang bertugas melakukan penyelidikan terhadap tindak pidana dan menuntut para pelanggar hukum.
 Meskipun reformasi yang diadopsi sejak Presiden Shavkat Mirziyoyev menjabat pada tahun 2016 telah membawa perbaikan terbatas, terutama dalam kebebasan berekspresi, kebebasan beragama, dan supremasi hukum, namun negara ini tetap otoriter tanpa partai oposisi legal, lembaga legislatif dan yudikatif tunduk pada eksekutif, serta media masih dikendalikan pemerintah. Uzbekistan juga mencatat kinerja rendah dalam indeks demokrasi global. Freedom House menyatakan Uzbekistan sebagai negara “tidak bebas”.
 ## Pembagian administratif
-Uzbekistan terbagi dalam 12 provinsi (disebut dengan Viloyat ), satu republik otonom dan satu kota independen.
+Uzbekistan terbagi dalam 12 provinsi (disebut dengan Viloyat), satu republik otonom dan satu kota independen.
 ## Ekonomi
 ## Demografi
 Mayoritas warga Uzbekistan beragama Islam dengan minoritas Ortodoks Timur.

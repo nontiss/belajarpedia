@@ -2,10 +2,10 @@
 title: Kompas Emas
 category: Novel tahun 1995
 summary: Kompas Emas adalah buku pertama trilogi His Dark Materials karya pengarang Inggris, Philip Pullman.
-tags: novel tahun 1995, his dark materials, kompas
+tags: his dark materials, kompas
 ---
 
-Kompas Emas adalah buku pertama trilogi His Dark Materials karya pengarang Inggris, Philip Pullman. Novel fantasi ini menceritakan petulangan Lyra Belacqua dalam mencari teman-temannya yang hilang, ayahnya yang dipenjara, Lord Asriel, dimana yang melakukan eksperimen terhadap materi misterius bernama Debu. Edisi Inggris buku ini berjudul Northern Lights , sedangkan di Amerika Utara diganti dengan The Golden Compass . Pemenang Carnegie Medal 1996, novel ini telah diadaptasi menjadi film Hollywood berjudul The Golden Compass. Di Indonesia, Kompas Emas diterbitkan oleh PT Gramedia Pustaka Utama pada November 2007.
+Kompas Emas adalah buku pertama trilogi His Dark Materials karya pengarang Inggris, Philip Pullman. Novel fantasi ini menceritakan petulangan Lyra Belacqua dalam mencari teman-temannya yang hilang, ayahnya yang dipenjara, Lord Asriel, dimana yang melakukan eksperimen terhadap materi misterius bernama Debu. Edisi Inggris buku ini berjudul Northern Lights, sedangkan di Amerika Utara diganti dengan The Golden Compass. Pemenang Carnegie Medal 1996, novel ini telah diadaptasi menjadi film Hollywood berjudul The Golden Compass. Di Indonesia, Kompas Emas diterbitkan oleh PT Gramedia Pustaka Utama pada November 2007.
 Baik novel maupun filmnya mendapatkan kritik keras mengenai penulisan negatif novel ini terhadap institusi agama dan agama secara umum.
 ## Lokasi Cerita
 Latar trilogi His Dark Materials bergerak dalam dunia paralel yang saling berhubungan. Kompas Emas berlokasi di salah satu dunia tersebut, yang memliki kemiripan dengan dunia kita, tetapi juga berbeda. Ada tiga tempat yang disebutkan di sini, yaitu: Oxford, di mana terdapat Akademi Jordan yang menjadi lokasi awal cerita; Bolvangar, tempat Magisterium membuat eksperimen mengenai Debu; dan Svalbard, kerajaan para Panserbjørne, beruang berbaju besi. Kedua tempat terakhir berlokasi di Kutub Utara seperti sebagian besar lokasi cerita.
@@ -20,7 +20,7 @@ Terlempar keluar dari balon udara, Lyra mendapati dirinya ditawan oleh para beru
 Lyra segera menyusul mereka, mendapati kenyataan mengerikan. Ia memang berhasil mengantarkan hal yang dibutuhkan ayahnya, tetapi alih-alih alethiometer, sesuatu itu adalah Roger: Pemutusan anak-anak dengan dæmon melepaskan energi besar yang akan membantu eksperimen Lord Asriel. Dalam peperangan antara Magisterium dan pemberontak, Lyra mengkonfrontasi ayahnya dan berusaha menyelamatkan Roger. Namun malang, Roger tewas saat Pemutusan berhasil dilakukan Lord Asriel. Dengan energi yang terlepas Lord Asriel berhasil menyelesaikan eksperimennya: membuka sebuah lubang di langit yang menjadi jembatan menuju dunia-dunia paralel. Lord Asriel pergi melewati jembatan tersebut. Disemangati oleh saran Pantalaimon, Lyra mengikuti ayahnya melalui jembatan itu, untuk melakukan hal yang berlawanan dari ayahnya: untuk menyelamatkan debu.
 Hal ini menjadi akhir buku pertama trilogi His Dark Materials, dilanjutkan ke buku kedua, Pisau Gaib (buku).
 ## Adaptasi film dan game
-Kompas Emas telah diadaptasi dalam bentuk film berjudul The Golden Compass , diproduksi oleh New Line Cinema dengan budget $ 180 juta. Film tersebut rilis 5 Desember 2007. Disutradarai oleh Chris Weitz, film ini dibintangi oleh debutan Dakota Blue Richards, serta sederet artis papan atas Hollywood seperti Nicole Kidman, Daniel Craig, Eva Green, Ian McKellen, Sam Elliott, Derek Jacobi dan Christopher Lee.
+Kompas Emas telah diadaptasi dalam bentuk film berjudul The Golden Compass, diproduksi oleh New Line Cinema dengan budget $ 180 juta. Film tersebut rilis 5 Desember 2007. Disutradarai oleh Chris Weitz, film ini dibintangi oleh debutan Dakota Blue Richards, serta sederet artis papan atas Hollywood seperti Nicole Kidman, Daniel Craig, Eva Green, Ian McKellen, Sam Elliott, Derek Jacobi dan Christopher Lee.
 Buku ini juga diadaptasi menjadi video game berjudul sama, dipublikasikan oleh Sega dan dikembangkan Shiny Entertainment, rilis 4 Desember 2007.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kompas_Emas

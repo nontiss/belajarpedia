@@ -1,11 +1,11 @@
 ---
 title: Theo Toemion
 category: Ekonom Indonesia
-summary: Theodorus Fransisco Toemion atau lebih populer dikenal sebagai Theo Toemion ( ) adalah seorang ekonom dan politikus Indonesia yang pernah menjabat Kepala Badan Koordinasi Penanaman Modal sejak 2001 hingga 2005.
-tags: ekonom indonesia, tokoh minahasa, marga tumion, toemion
+summary: Theodorus Fransisco Toemion atau lebih populer dikenal sebagai Theo Toemion adalah seorang ekonom dan politikus Indonesia yang pernah menjabat Kepala Badan Koordinasi Penanaman Modal sejak 2001 hingga 2005.
+tags: tokoh minahasa, marga tumion, toemion
 ---
 
-Theodorus Fransisco Toemion atau lebih populer dikenal sebagai Theo Toemion ( ) adalah seorang ekonom dan politikus Indonesia yang pernah menjabat Kepala Badan Koordinasi Penanaman Modal sejak 2001 hingga 2005. Sebelumnya ia menjabat Anggota DPR-RI sejak 1999 dari PDI-P.
+Theodorus Fransisco Toemion atau lebih populer dikenal sebagai Theo Toemion adalah seorang ekonom dan politikus Indonesia yang pernah menjabat Kepala Badan Koordinasi Penanaman Modal sejak 2001 hingga 2005. Sebelumnya ia menjabat Anggota DPR-RI sejak 1999 dari PDI-P.
 ## Riwayat Hidup
 ## Pendidikan
 Theo Toemion dilahirkan di dalam keluarga Katolik yang taat. Ia memasuki Seminarium Xaveriana Kakaskasen di Tomohon pada usia 13 tahun agar menjadi pendeta. Ketika akan memasuki kelas tiga SMA, kepala sekolah seminarinya menyarankannya untuk tidak menjadi pendeta karena Theo akan sukses di luar kehidupan gereja. Ia akhirnya pindah ke sekolah umum dan lulus dari SMA Rex Mundi di Manado pada 1975.

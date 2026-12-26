@@ -2,7 +2,7 @@
 title: Glasiologi
 category: Geologi
 summary: Glasiologi (dari bahasa Prancis glace yang berarti es dan bahasa Yunani Λoγος (logos) yang berarti ilmu) adalah ilmu yang mempelajari tentang sifat-sifat fisika dan kimia dari es dan salju (gletser), pembentukan formasi, pergerakan dan juga
-tags: geologi, glasiologi
+tags: glasiologi
 ---
 
 Glasiologi (dari bahasa Prancis glace yang berarti es dan bahasa Yunani Λoγος (logos) yang berarti ilmu) adalah ilmu yang mempelajari tentang sifat-sifat fisika dan kimia dari es dan salju (gletser), pembentukan formasi, pergerakan dan juga evolusinya. Studi tentang glasiologi juga mencakup aspek ilmu

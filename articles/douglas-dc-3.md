@@ -2,7 +2,7 @@
 title: Douglas DC-3
 category: Pesawat terbang sipil
 summary: Dalam dunia penerbangan, pesawat DC-3 Dakota atau dalam versi militer disebut C-47 merupakan pesawat penumpang sipil (airliner) sayap rendah (low wing) legendaris.
-tags: pesawat terbang sipil, pesawat penumpang sipil, pesawat terbang berbadan sempit, douglas
+tags: pesawat penumpang sipil, pesawat terbang berbadan sempit, douglas
 ---
 
 Dalam dunia penerbangan, pesawat DC-3 Dakota atau dalam versi militer disebut C-47 merupakan pesawat penumpang sipil (airliner) sayap rendah (low wing) legendaris. Tidak ada pesawat jenis lain yang paling banyak ikut serta dalam kancah peperangan selain Dakota. DC-3 digunakan semasa Perang Dunia II, Perang Korea, Perang Vietnam dan juga peperangan di berbagai belahan dunia pada tahun 1930-1970-an.
@@ -13,7 +13,7 @@ DC-3 memang populer sebagai angkutan udara komersial karena aman, ekonomis dan n
 Negara-negara Eropa juga meliriknya. Prancis memproduksi Bloch 220s pada 1938, pesawat 22 penumpang seperti DC-3. Italia mencoba, walau gagal. Douglas pun memberi lisensi pada tiga negara, Belanda, Rusia dan Jepang untuk memproduksinya. DC-3 milik Belanda pula yang pertama terbang ke Indonesia pada tahun 1940.
 Populasinya sampai tahun 1946 saat produksi dihentikan 10.629 pesawat, tersebar di seluruh belahan dunia. Lebih 50 tahun DC-3 masih dioperasikan komersial oleh berbagai maskapai di dunia. Comair sampai 1989 masih mengoperasikan DC-3. Pada Juni 1989, Provincetown-Boston Airlines masih menerbangkan DC-3 yang airframe-nya memiliki 92.000 jam.
 Di Indonesia ada DC-3 "Seulawah" yang memiliki panjang badan 19,66 meter dan rentang sayap 28.96 m, ditenagai dua mesin Pratt & Whitney berbobot 8.030 kg serta mampu terbang dengan kecepatan maksimum 346 km/jam. Dengan bahan bakar penuh, Dakota mampu terbang sejauh 2.430 km.
-Yang unik dan menarik, Dakota memiliki banyak julukan. Paling banyak dibandingkan pesawat-pesawat jenis lain. Sebutan 'Dakota' sendiri karena penamaan dari Royal Air Force (angkatan udara Britania Raya). Julukan pertama The Flying Vagrant karena kedua sayapnya yang panjang itu tak mendukungnya sama sekali. Selain itu, ada pula yang menjulukinya Grand Old Lady , juga Skytrain . Dakota memang terkesan 'gemuk dan bodoh', tak heran julukan Gajah Terbang ( The Flying Elephant ) pun disandangnya, di samping julukan Gooney Bird , Dumbo atau Taby . Julukan Biscuit Bomber pernah melekat setelah si pesawat melakukan dropping ransum 5.000 karton biskuit.
+Yang unik dan menarik, Dakota memiliki banyak julukan. Paling banyak dibandingkan pesawat-pesawat jenis lain. Sebutan 'Dakota' sendiri karena penamaan dari Royal Air Force (angkatan udara Britania Raya). Julukan pertama The Flying Vagrant karena kedua sayapnya yang panjang itu tak mendukungnya sama sekali. Selain itu, ada pula yang menjulukinya Grand Old Lady, juga Skytrain. Dakota memang terkesan 'gemuk dan bodoh', tak heran julukan Gajah Terbang (The Flying Elephant) pun disandangnya, di samping julukan Gooney Bird, Dumbo atau Taby. Julukan Biscuit Bomber pernah melekat setelah si pesawat melakukan dropping ransum 5.000 karton biskuit.
 Dakota adalah pesawat legendaris. Di berbagai museum di AS, pesawat DC-3 ini menjadi kenangan. Indonesia pun tak ketinggalan. Untuk mengenang perjuangan rakyat Aceh, replika "Seulawah" dibangun di Balai Kota Banda Aceh, juga satu DC-3 di anjungan Aceh Taman Mini Indonesia Indah di Jakarta.
 ## Deskripsi
 Douglas DC-3 adalah pesawat buatan Amerika Serikat tipe Fixed Propeler Driven Airliner yang ketangguhannya sangat terkenal sepanjang masa.

@@ -1,11 +1,11 @@
 ---
 title: Heinrich Himmler
 category: Tokoh NSDAP
-summary: Heinrich Luitpold Himmler ( ; ) ialah komandan Schutzstaffel (SS) Jerman dan salah satu tokoh yang paling berpengaruh di Jerman Nazi. Sebagai Reichsführer-SS, ia mengendalikan SS dan Gestapo. Ia juga menjadi organisator utama Holokaus.
-tags: tokoh nsdap, tokoh sa, reichsführer-ss, heinrich, himmler
+summary: Heinrich Luitpold Himmler ialah komandan Schutzstaffel (SS) Jerman dan salah satu tokoh yang paling berpengaruh di Jerman Nazi. Sebagai Reichsführer-SS, ia mengendalikan SS dan Gestapo. Ia juga menjadi organisator utama Holokaus.
+tags: tokoh sa, reichsführer-ss, heinrich, himmler
 ---
 
-Heinrich Luitpold Himmler ( ; ) ialah komandan Schutzstaffel (SS) Jerman dan salah satu tokoh yang paling berpengaruh di Jerman Nazi. Sebagai Reichsführer-SS, ia mengendalikan SS dan Gestapo. Ia juga menjadi organisator utama Holokaus. Sebagai pendiri dan opsir yang bertugas di kamp konsentrasi Nazi dan regu kematian Einsatzgruppen , Himmler bertanggung jawab atas pengimplementasian pembasmian skala industri antara '6-12 juta' jiwa. Korban-korbannya ialah orang Yahudi, Slavia, Gipsi, homoseksual, komunis, liberal, Freemason, Polandia, bangsa kulit hitam dan orang dari banyak bangsa lain.
+Heinrich Luitpold Himmler ialah komandan Schutzstaffel (SS) Jerman dan salah satu tokoh yang paling berpengaruh di Jerman Nazi. Sebagai Reichsführer-SS, ia mengendalikan SS dan Gestapo. Ia juga menjadi organisator utama Holokaus. Sebagai pendiri dan opsir yang bertugas di kamp konsentrasi Nazi dan regu kematian Einsatzgruppen, Himmler bertanggung jawab atas pengimplementasian pembasmian skala industri antara '6-12 juta' jiwa. Korban-korbannya ialah orang Yahudi, Slavia, Gipsi, homoseksual, komunis, liberal, Freemason, Polandia, bangsa kulit hitam dan orang dari banyak bangsa lain.
 ## Kehidupan awal
 Heinrich Himmler dilahirkan di München sebagai putra kedua dari kepala sekolah Katholik Roma yang saleh Gebhard Himmler. Nama Hienrich diambil dari nama ayah baptisnya, yaitu pangeran Heinrich of Wittelsbach yang masih keluarga Kerajaan Bavaria. Menerima pendidikan dasar di Landshut, Himmler menjabat sebagai kadet perwira di Resimen Bavaria XI di akhir PD I, walau ia tidak pernah aktif berdinas.
 ## Karier awal di Partai Nazi

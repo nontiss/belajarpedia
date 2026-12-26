@@ -1,11 +1,11 @@
 ---
 title: Taumatawhakatangi­hangakoauauotamatea­turipukakapikimaunga­horonukupokaiwhen­uakitanatahu
 category: Bentang alam Region Hawke's Bay
-summary: adalah sebuah bukit yang terletak di dekat Porangahau, bagian selatan Waipukurau yang berada di selatan Hawke's Bay, Selandia Baru. Bukit ini memiliki tinggi mencapai .
-tags: bentang alam region hawke's bay, bukit di selandia baru, kata yang panjang, taumatawhakatangi, hangakoauauotamatea
+summary: adalah sebuah bukit yang terletak di dekat Porangahau, bagian selatan Waipukurau yang berada di selatan Hawke's Bay, Selandia Baru. Bukit ini memiliki tinggi mencapai.
+tags: bukit di selandia baru, kata yang panjang, taumatawhakatangi, hangakoauauotamatea
 ---
 
-adalah sebuah bukit yang terletak di dekat Porangahau, bagian selatan Waipukurau yang berada di selatan Hawke's Bay, Selandia Baru. Bukit ini memiliki tinggi mencapai . Bukit ini pada umumnya dikenal karena nama panjang yang dimilikinya, yang berasal dari bahasa Māori; nama ini sering dipendekkan sebagai Taumata oleh penduduk setempat agar mudah dilafalkan. Bukit ini meraih kepopuleran sebagai nama terpanjang yang ditemukan di negara berbahasa Inggris, dan nama tempat terpanjang kedua di dunia, menurut Wises New Zealand Guide and The New Zealand Herald . Nama bukit ini (yang terdiri dari 85 huruf) juga telah terdaftar di Guinness World Records sebagai nama tempat terpanjang. Versi lain dari namanya, termasuk yang lebih panjang lagi, kadang-kadang juga digunakan.
+adalah sebuah bukit yang terletak di dekat Porangahau, bagian selatan Waipukurau yang berada di selatan Hawke's Bay, Selandia Baru. Bukit ini memiliki tinggi mencapai. Bukit ini pada umumnya dikenal karena nama panjang yang dimilikinya, yang berasal dari bahasa Māori; nama ini sering dipendekkan sebagai Taumata oleh penduduk setempat agar mudah dilafalkan. Bukit ini meraih kepopuleran sebagai nama terpanjang yang ditemukan di negara berbahasa Inggris, dan nama tempat terpanjang kedua di dunia, menurut Wises New Zealand Guide and The New Zealand Herald. Nama bukit ini (yang terdiri dari 85 huruf) juga telah terdaftar di Guinness World Records sebagai nama tempat terpanjang. Versi lain dari namanya, termasuk yang lebih panjang lagi, kadang-kadang juga digunakan.
 ## Pengejaan
 Dibagi menurut suku kata, nama lengkap tempat ini diucapkan menjadi: Tau-ma-ta-wha-ka-ta-ngi-ha-nga-ko-au-au-o-ta-ma-te-a-tu-ri-pu-ka-ka-pi-ki-mau-nga-ho-ro-nu-ku-po-kai-whe-nu-a-ki-ta-na-ta-hu (40 suku kata).
 ## Arti dan makna
@@ -18,7 +18,7 @@ Tamatea-pōkai-whenua (Tamatea sang penjelajah daratan) adalah ayah dari Kahungu
 Dalam tradisi dari wilayah Bay of Plenty, dia meninggalkan seorang putra, Ranginui, yang merupakan nenek moyang Ngāti Ranginui dari Tauranga. Legenda dari Pantai Timur Pulau Utara menceritakan tentang penjelajahannya di Tūranga-nui (Gisborne), Māhia, Wairoa, Ahuriri (Napier), Heretaunga (dekat Hastings) dan Pōrangahau. Dia melakukan perjalanan melalui Sungai Mangakopikopiko, melewati celah Tītī-o-kura melalui Pohokura ke Danau Taupo. Sungai Ōtamatea dan rawa di sana dinamai menurut namanya. Tamatea juga merupakan nama sebuah tempat di Napier.
 Legenda awal di Pulau Selatan mengatakan bahwa Tamatea berlayar menyusuri pantai timur. Perahu kano-nya hancur di ujung selatan, dan berubah menjadi pegunungan Tākitimu. Tamatea kemudian kembali ke Pulau Utara, dan melakukan perjalanan melalui Sungai Whanganui.
 ## Dalam budaya populer
-Nama ini ditampilkan dalam lagu Mountain Dew dan sebuah iklan TV SEEK Learning di Australia. Nama ini juga muncul pada lagu tahun 1976 (dirilis ulang pada tahun 1979) "The Lone Ranger" oleh grup musik Inggris Quantum Jump, yang ditampilkan dalam rangkaian judul seri kedua dari The Kenny Everett Video Show . Nama ini merupakan inspirasi utama dari lagu tahun 1960 oleh penyanyi balada Selandia Baru, Peter Cape.
+Nama ini ditampilkan dalam lagu Mountain Dew dan sebuah iklan TV SEEK Learning di Australia. Nama ini juga muncul pada lagu tahun 1976 (dirilis ulang pada tahun 1979) "The Lone Ranger" oleh grup musik Inggris Quantum Jump, yang ditampilkan dalam rangkaian judul seri kedua dari The Kenny Everett Video Show. Nama ini merupakan inspirasi utama dari lagu tahun 1960 oleh penyanyi balada Selandia Baru, Peter Cape.
 Bintang tenis Martina Navratilova belajar mengucapkan nama ini ketika dirinya berusia sepuluh tahun.
 ## Lihat juga
 - Daftar nama tempat panjang

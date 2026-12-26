@@ -2,7 +2,7 @@
 title: Cospas-Sarsat
 category: Penyelamatan
 summary: Cospas-Sarsat merupakan sistem search and Rescue (SAR) berbasis satelit internasional yang pertama kali digagas oleh empat negara yaitu Prancis, Kanada, Amerika Serikat dan Rusia (dahulu Uni Soviet) pada tahun 1979.
-tags: penyelamatan, komunikasi darurat, hukum laut, cospas, sarsat
+tags: komunikasi darurat, hukum laut, cospas, sarsat
 ---
 
 Cospas-Sarsat merupakan sistem search and Rescue (SAR) berbasis satelit internasional yang pertama kali digagas oleh empat negara yaitu Prancis, Kanada, Amerika Serikat dan Rusia (dahulu Uni Soviet) pada tahun 1979. Misi program Cospas-Sarsat adalah untuk memberikan bantuan pelaksanaan SAR dengan menyediakan distress alert dan data lokasi secara akurat, terukur serta dapat dipercaya kepada seluruh komonitas internasional. Tujuannya agar dikuranginya sebanyak mungkin keterlambatan dalam melokasi suatu distress alert sehingga operasi akan berdampak besar dalam peningkangkatan probabilitas keselamatan korban.

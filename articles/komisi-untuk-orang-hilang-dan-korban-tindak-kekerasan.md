@@ -1,11 +1,11 @@
 ---
 title: Komisi untuk Orang Hilang dan Korban Tindak Kekerasan
 category: Lembaga hukum di Indonesia
-summary: Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (disingkat KontraS ) adalah organisasi hak asasi manusia (HAM) Indonesia yang didirikan pada 1998 untuk menyelidiki penghilangan paksa dan tindak kekerasan.
-tags: lembaga hukum di indonesia, organisasi nirlaba di indonesia, lembaga swadaya masyarakat di indonesia, komisi, untuk
+summary: Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (disingkat KontraS) adalah organisasi hak asasi manusia (HAM) Indonesia yang didirikan pada 1998 untuk menyelidiki penghilangan paksa dan tindak kekerasan.
+tags: organisasi nirlaba di indonesia, lembaga swadaya masyarakat di indonesia, komisi, untuk
 ---
 
-Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (disingkat KontraS ) adalah organisasi hak asasi manusia (HAM) Indonesia yang didirikan pada 1998 untuk menyelidiki penghilangan paksa dan tindak kekerasan. Lembaga ini didirikan oleh advokat dan aktivis HAM Munir Said Thalib.
+Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (disingkat KontraS) adalah organisasi hak asasi manusia (HAM) Indonesia yang didirikan pada 1998 untuk menyelidiki penghilangan paksa dan tindak kekerasan. Lembaga ini didirikan oleh advokat dan aktivis HAM Munir Said Thalib.
 ## Sejarah dan pendirian
 KontraS didirikan pada 20 Maret 1998 sebagai respons atas maraknya kasus penghilangan paksa dan kekerasan yang menargetkan para aktivis pro-demokrasi menjelang berakhirnya Orde Baru. Lembaga ini merupakan pengembangan dari Komisi Aksi Solidaritas untuk Korban Hak Asasi Manusia (KASUM) yang sebelumnya telah berfokus pada kasus-kasus tersebut sejak tahun 1997.
 Pendirian KontraS tidak lepas dari peran penting para aktivis HAM terkemuka, terutama Munir Said Thalib, yang menjabat sebagai koordinator pertamanya. KontraS didirikan dengan tujuan utama untuk memberikan dukungan dan advokasi bagi para korban serta keluarga mereka, serta mendokumentasikan pelanggaran HAM yang terjadi di masa itu.

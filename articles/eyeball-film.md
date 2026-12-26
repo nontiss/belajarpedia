@@ -1,11 +1,11 @@
 ---
 title: Eyeball (film)
 category: 1975 crime thriller films
-summary: Eyeball ( ) is a 1975 giallo film co-written and directed by Umberto Lenzi, and starring John Richardson, Martine Brochard, Ines Pellegrini, Andrés Mejuto, Mirta Miller, George Rigaud, Raf Baldassarre, Silvia Solar and Daniele Vargas.
-tags: 1975 crime thriller films, 1970s serial killer films, films directed by umberto lenzi, eyeball
+summary: Eyeball is a 1975 giallo film co-written and directed by Umberto Lenzi, and starring John Richardson, Martine Brochard, Ines Pellegrini, Andrés Mejuto, Mirta Miller, George Rigaud, Raf Baldassarre, Silvia Solar and Daniele Vargas.
+tags: 1970s serial killer films, films directed by umberto lenzi, eyeball
 ---
 
-Eyeball ( ) is a 1975 giallo film co-written and directed by Umberto Lenzi, and starring John Richardson, Martine Brochard, Ines Pellegrini, Andrés Mejuto, Mirta Miller, George Rigaud, Raf Baldassarre, Silvia Solar and Daniele Vargas. It was an international co-production between Italy and Spain, and follows a group of American tourists in Barcelona who are stalked by a killer who removes their victims' eyes.
+Eyeball is a 1975 giallo film co-written and directed by Umberto Lenzi, and starring John Richardson, Martine Brochard, Ines Pellegrini, Andrés Mejuto, Mirta Miller, George Rigaud, Raf Baldassarre, Silvia Solar and Daniele Vargas. It was an international co-production between Italy and Spain, and follows a group of American tourists in Barcelona who are stalked by a killer who removes their victims' eyes.
 ## Plot
 Alma Burton, whose marriage to Mark, the owner of a marketing company in Vermont, is on the verge of divorce, is supposed to go to a mental institution in New York for treatment. However, at the airport she changes her plans at short notice and travels to Barcelona.
 While in the Spanish city, a tour group of American tourists, which includes the secretary Paulette Stone, the lesbian photographer Lisa Sanders and her model girlfriend Naiba, as well as several wealthy entrepreneurs, are exploring Barcelona's sights by bus. However, the traveling party is soon shaken by a gruesome incident: the mysterious murder of a local woman. The victim, a young girl, is brutally killed by a murderer wearing a red raincoat who also gouges out her left eye. Soon after, the attractive American Peggy becomes the unknown serial killer's next victim, causing consternation among the travelers.

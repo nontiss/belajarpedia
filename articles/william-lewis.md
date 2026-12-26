@@ -2,7 +2,7 @@
 title: William Lewis
 category: Kelahiran 1787
 summary: William Lewis (1787–1870) adalah seorang pemain catur dan penulis asal Inggris, yang terkenal karena Lewis Countergambit. Dia mungkin adalah pemain pertama yang digambarkan sebagai seorang Grandmaster catur.
-tags: kelahiran 1787, kematian 1870, william, lewis
+tags: kematian 1870, william, lewis
 ---
 
 William Lewis (1787–1870) adalah seorang pemain catur dan penulis asal Inggris, yang terkenal karena Lewis Countergambit. Dia mungkin adalah pemain pertama yang digambarkan sebagai seorang Grandmaster catur.

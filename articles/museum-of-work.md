@@ -1,13 +1,13 @@
 ---
 title: Museum of Work
 category: Museums in Östergötland County
-summary: The Museum of Work ( Arbetets museum ) is a museum located in Norrköping, Sweden. The museum is located in , a former weaving mill in the old industrial area on the Motala ström river in the city centre of Norrköping.
-tags: museums in östergötland county, buildings and structures in norrköping, industry museums in sweden, museum
+summary: The Museum of Work (Arbetets museum) is a museum located in Norrköping, Sweden. The museum is located in, a former weaving mill in the old industrial area on the Motala ström river in the city centre of Norrköping.
+tags: buildings and structures in norrköping, industry museums in sweden, museum
 ---
 
-The Museum of Work ( Arbetets museum ) is a museum located in Norrköping, Sweden. The museum is located in , a former weaving mill in the old industrial area on the Motala ström river in the city centre of Norrköping. The former textile factory operated in the building from 1917 to 1962.
+The Museum of Work (Arbetets museum) is a museum located in Norrköping, Sweden. The museum is located in, a former weaving mill in the old industrial area on the Motala ström river in the city centre of Norrköping. The former textile factory operated in the building from 1917 to 1962.
 The museum documents work and everyday life by collecting personal stories about people's professional lives from both the past and the present. The museum's archive contain material from memory collections and documentation projects.
-Since 2009, the museum also houses the EWK – Center for Political Illustration Art, which is based on work of the satirist Ewert Karlsson (1918–2004). For decades he was frequently published in the Swedish tabloid, Aftonbladet .
+Since 2009, the museum also houses the EWK – Center for Political Illustration Art, which is based on work of the satirist Ewert Karlsson (1918–2004). For decades he was frequently published in the Swedish tabloid, Aftonbladet.
 ## Overview
 The museum is a national central museum with the task of preserving and telling about work and everyday life. It has, among other things, exhibitions on the terms and conditions of the work and the history of the industrial society. The museum is also known to highlight gender perspective in their exhibitions.
 The work museum documents work and everyday life by collecting personal stories, including people's professional life from both the past and present. In the museum's archive, there is a rich material of memory collections and documentation projects – over 2600 interviews, stories and photodocumentations have been collected since the museum opened.

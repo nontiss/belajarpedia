@@ -1,25 +1,25 @@
 ---
 title: Ablative case
 category: Grammatical cases
-summary: In grammar, the ablative case (pronounced ; abbreviated ) is a grammatical case for nouns, pronouns, and adjectives in the grammars of various languages. It is used to indicate motion away from something.
-tags: grammatical cases, ablative
+summary: In grammar, the ablative case (pronounced; abbreviated) is a grammatical case for nouns, pronouns, and adjectives in the grammars of various languages. It is used to indicate motion away from something.
+tags: ablative
 ---
 
-In grammar, the ablative case (pronounced ; abbreviated ) is a grammatical case for nouns, pronouns, and adjectives in the grammars of various languages. It is used to indicate motion away from something. In different languages it can additionally serve various other purposes, e.g. , to make comparisons (in Armenian). The word "ablative" derives from the Latin , the (suppletive) perfect, passive participle of auferre "to carry away".
+In grammar, the ablative case (pronounced; abbreviated) is a grammatical case for nouns, pronouns, and adjectives in the grammars of various languages. It is used to indicate motion away from something. In different languages it can additionally serve various other purposes, e.g., to make comparisons (in Armenian). The word "ablative" derives from the Latin, the (suppletive) perfect, passive participle of auferre "to carry away".
 The ablative case is found in several language families, such as Indo-European (e.g. Sanskrit, Latin, Albanian, Armenian, Punjabi), Turkic (e.g. Turkish, Turkmen, Azerbaijani, Uzbek, Kazakh, Kyrgyz, Tatar), Tungusic (e.g. Manchu, Evenki), Uralic (e.g. Hungarian), and the Dravidian languages. There is no ablative case in modern Germanic languages such as German and English. There was an ablative case in the early stages of Ancient Greek, but it quickly fell into disuse by the classical period.
 ## Indo-European languages
 ## Latin
-The ablative case in Latin ( ) appears in various grammatical constructions, including following various prepositions, in an ablative absolute clause, and adverbially. The Latin ablative case was derived from three Proto-Indo-European cases: ablative (from), instrumental (with), and locative (in/at).
+The ablative case in Latin appears in various grammatical constructions, including following various prepositions, in an ablative absolute clause, and adverbially. The Latin ablative case was derived from three Proto-Indo-European cases: ablative (from), instrumental (with), and locative (in/at).
 ## Greek
-In Ancient Greek, there was an ablative case ( ) which was used in the Homeric, pre-Mycenaean, and Mycenean periods. It fell into disuse during the classical period and thereafter with some of its functions taken by the genitive and others by the dative. The genitive case with the prepositions and is an example.
+In Ancient Greek, there was an ablative case which was used in the Homeric, pre-Mycenaean, and Mycenean periods. It fell into disuse during the classical period and thereafter with some of its functions taken by the genitive and others by the dative. The genitive case with the prepositions and is an example.
 ## German
-German does not have an ablative case but, exceptionally, Latin ablative case-forms were used from the seventeenth to the nineteenth century after some prepositions, for example after in : ablative of the Latin loanword . Grammarians at that time, Justus Georg Schottel, Kaspar von Stieler, Johann Balthasar von Antesperg and Johann Christoph Gottsched, listed an ablative case (as the sixth case after nominative, genitive, dative, accusative and vocative) for German words. They considered the dative case after some prepositions to be an ablative, as in and , while they considered the dative case after other prepositions or without a preposition, as in , to be a dative.
+German does not have an ablative case but, exceptionally, Latin ablative case-forms were used from the seventeenth to the nineteenth century after some prepositions, for example after in: ablative of the Latin loanword. Grammarians at that time, Justus Georg Schottel, Kaspar von Stieler, Johann Balthasar von Antesperg and Johann Christoph Gottsched, listed an ablative case (as the sixth case after nominative, genitive, dative, accusative and vocative) for German words. They considered the dative case after some prepositions to be an ablative, as in and, while they considered the dative case after other prepositions or without a preposition, as in, to be a dative.
 ## Albanian
-The ablative case is found in Albanian; it is the fifth case, .
+The ablative case is found in Albanian; it is the fifth case,.
 ## Sanskrit
-In Sanskrit, the ablative case is the fifth case ( ) and has a similar function to that in Latin. Sanskrit nouns in the ablative often refer to a subject "out of" which or "from" whom something (an action, an object) has arisen or occurred: . It is also used for nouns in several other senses, as for actions occurring "because of" or "without" a certain noun, indicating distance or direction. When it appears with a comparative adjective, ( ), the ablative is used to refer to what the adjective is comparing: .
+In Sanskrit, the ablative case is the fifth case and has a similar function to that in Latin. Sanskrit nouns in the ablative often refer to a subject "out of" which or "from" whom something (an action, an object) has arisen or occurred:. It is also used for nouns in several other senses, as for actions occurring "because of" or "without" a certain noun, indicating distance or direction. When it appears with a comparative adjective, the ablative is used to refer to what the adjective is comparing:.
 ## Armenian
-The modern Armenian ablative has different markers for each main dialect, both originating from Classical Armenian. The Western Armenian affix (definite ) derives from the classical singular; the Eastern Armenian affix (both indefinite and definite) derives from the classical plural. For both dialects, those affixes are singular, with the corresponding plurals being and .
+The modern Armenian ablative has different markers for each main dialect, both originating from Classical Armenian. The Western Armenian affix (definite) derives from the classical singular; the Eastern Armenian affix (both indefinite and definite) derives from the classical plural. For both dialects, those affixes are singular, with the corresponding plurals being and.
 The ablative case has several uses. Its principal function is to show "motion away" from a location, point in space or time:
 It also shows the agent when it is used with the passive voice of the verb:
 It is also used for comparative statements in colloquial Armenian (including infinitives and participles):
@@ -27,26 +27,26 @@ Finally, it governs certain postpositions:
 ## Uralic languages
 ## Finnish
 In Finnish, the ablative case is the sixth of the locative cases with the meaning "from, off, of": pöytä – pöydältä "table – off from the table". It is an outer locative case, used like the adessive and allative cases, to denote both being on top of something and "being around the place" (as opposed to the inner locative case, the elative, which means "from out of" or "from the inside of"). With the locative, the receding object was near the other place or object, not inside it.
-The Finnish ablative is also used in time expressions to indicate times of something happening ( kymmeneltä "at ten") as well as with verbs expressing feelings or emotions.
-The Finnish ablative has the ending -lta or -ltä , depending on vowel harmony.
+The Finnish ablative is also used in time expressions to indicate times of something happening (kymmeneltä "at ten") as well as with verbs expressing feelings or emotions.
+The Finnish ablative has the ending -lta or -ltä, depending on vowel harmony.
 ## Usage
 - away from a place:
-- katolta : off the roof
-- pöydältä : off the table
-- rannalta : from the beach
-- maalta : from the land
-- mereltä : from the sea
+- katolta: off the roof
+- pöydältä: off the table
+- rannalta: from the beach
+- maalta: from the land
+- mereltä: from the sea
 - from a person, object or other entity:
-- häneltä : from him/her/them
+- häneltä: from him/her/them
 - with the verb lähteä (stop):
-- lähteä tupakalta : stop smoking (in the sense of putting out the cigarette one is smoking now, lit. 'leave from the tobacco')
-- lähteä hippasilta : stop playing tag ( hippa =tag, olla hippasilla =playing tag)
+- lähteä tupakalta: stop smoking (in the sense of putting out the cigarette one is smoking now, lit. 'leave from the tobacco')
+- lähteä hippasilta: stop playing tag (hippa =tag, olla hippasilla =playing tag)
 - to smell/taste/feel/look/sound like something:
-- haisee pahalta : smells bad
-- maistuu hyvältä : tastes good
-- tuntuu kamalalta : feels awful
-- näyttää tyhmältä : looks stupid
-- kuulostaa mukavalta : sounds nice
+- haisee pahalta: smells bad
+- maistuu hyvältä: tastes good
+- tuntuu kamalalta: feels awful
+- näyttää tyhmältä: looks stupid
+- kuulostaa mukavalta: sounds nice
 ## Estonian
 The ablative case in Estonian is the ninth case and has a similar function to that in Hungarian.
 ## Hungarian
@@ -54,21 +54,21 @@ The ablative case in Hungarian is used to describe movement away from, as well a
 - a barátom tól jövök (I am coming (away) from my friend).
 - a barátom tól kaptam egy ajándékot (I got a gift from my friend).
 When used to describe movement away from a location, the case may only refer to movement from the general vicinity of the location and not from inside of it. Thus, a postától jövök would mean one had been standing next to the post office before, not inside the building.
-When the case is used to refer to the origin of a possible act or event, the act/event may be implied while not explicitly stated, such as : I will defend you from the robber.
-The application of vowel harmony gives two different suffixes: -tól and -től . These are applied to back-vowel and front-vowel words, respectively.
-Hungarian has a narrower delative case, similar to ablative, but more specific: movement off/from a surface of something, with suffixes -ról and -ről .
+When the case is used to refer to the origin of a possible act or event, the act/event may be implied while not explicitly stated, such as: I will defend you from the robber.
+The application of vowel harmony gives two different suffixes: -tól and -től. These are applied to back-vowel and front-vowel words, respectively.
+Hungarian has a narrower delative case, similar to ablative, but more specific: movement off/from a surface of something, with suffixes -ról and -ről.
 ## Turkic languages
 ## Azerbaijani
-The ablative in Azerbaijani ( ) is expressed through the suffixes or :
+The ablative in Azerbaijani is expressed through the suffixes or:
 ## Tatar
-The ablative in Tatar ( ) is expressed through the suffixes , , , , , or :
+The ablative in Tatar is expressed through the suffixes, or:
 ## Turkish
-The ablative in Turkish ( or ) is expressed through the suffix (which changes to , , or to accommodate the vowel and voicing harmony):
-In some situations simple ablative can have a "because of" meaning; in these situations, ablative can be optionally followed by the postposition .
+The ablative in Turkish (or) is expressed through the suffix (which changes to, or to accommodate the vowel and voicing harmony):
+In some situations simple ablative can have a "because of" meaning; in these situations, ablative can be optionally followed by the postposition.
 ## Tungusic languages
 ## Manchu
 The ablative in Manchu is expressed through the suffix and can also be used to express comparisons. It is usually not directly attached to its parent word.
 ## Evenki
-The ablative in Evenki is expressed with the suffix .
+The ablative in Evenki is expressed with the suffix.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Ablative_case

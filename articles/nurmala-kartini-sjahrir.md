@@ -1,11 +1,11 @@
 ---
 title: Nurmala Kartini Sjahrir
 category: Alumni Universitas Indonesia
-summary: Nurmala Kartini Sjahrir (nama lahir: Kartini boru Panjaitan ; ) adalah seorang peneliti antropologi dan diplomat Indonesia, yang saat ini menjabat sebagai Duta Besar Indonesia untuk Jepang.
-tags: alumni universitas indonesia, antropolog indonesia, duta besar indonesia untuk argentina, nurmala, kartini
+summary: Nurmala Kartini Sjahrir (nama lahir: Kartini boru Panjaitan) adalah seorang peneliti antropologi dan diplomat Indonesia, yang saat ini menjabat sebagai Duta Besar Indonesia untuk Jepang.
+tags: antropolog indonesia, duta besar indonesia untuk argentina, nurmala, kartini
 ---
 
-Nurmala Kartini Sjahrir (nama lahir: Kartini boru Panjaitan ; ) adalah seorang peneliti antropologi dan diplomat Indonesia, yang saat ini menjabat sebagai Duta Besar Indonesia untuk Jepang. Ia merupakan ketua lembaga Asosiasi Antropologi Indonesia. Ia juga merupakan mantan ketua umum Partai Perjuangan Indonesia Baru, serta adik dari Luhut Binsar Panjaitan.
+Nurmala Kartini Sjahrir (nama lahir: Kartini boru Panjaitan) adalah seorang peneliti antropologi dan diplomat Indonesia, yang saat ini menjabat sebagai Duta Besar Indonesia untuk Jepang. Ia merupakan ketua lembaga Asosiasi Antropologi Indonesia. Ia juga merupakan mantan ketua umum Partai Perjuangan Indonesia Baru, serta adik dari Luhut Binsar Panjaitan.
 ## Latar belakang
 Dia anak dari pasangan Bonar Pandjaitan (Op.Paulina) dan Siti Frida Naiborhu dari Huta Parranggitingan, Kartini remaja adalah penggemar olahraga, tercatat ia pernah mengikuti kejuaraan renang antar provinsi tahun 1959, pernah menjadi peserta di cabang renang PON V, tahun 1960. Ia kini menjadi Pengurus PRSI (Persatuan Renang Seluruh Indonesia) Hubungan Luar Negeri. Ia juga adalah adik dari Luhut Binsar Pandjaitan.
 Kartini lulus Sarjana Antropologi dari Universitas Indonesia tahun 1976. Semasa mahasiswa di Universitas Indonesia pernah menjadi ketua Mahasiswa Pencinta Alam (Mapala) UI. Pada tahun 1974-1975, menempuh pendidikan S2 di Boston University-Amerika dan memperoleh gelar Master tahun 1981. Tahun 1982 lulus ujian kandidat Doktor S3. Tahun 1983, kembali ke Jakarta, bekerja sebagai dosen S1 Antropologi di Universitas Indonesia, dan sebagai Chief Editor pada penerbitan buku Yayasan Obor Indonesia (1983-1986). Selain itu juga menjadi peneliti bidang sosial-ekonomi pada CPIS (Center for Policy and Implementation Studies) yang bekerja sama dengan Harvard University dan berafiliasi dengan Departemen Keuangan Republik Indonesia (1986-1992). Pada 1988, Kartini Sjahrir kembali ke Boston menyelesaikan doktoral-nya, dan tahun 1990 dinyatakan lulus. Disertasinya telah dibukukan oleh PT. Grafiti Press tahun 1995 dengan judul: "Pasar Tenaga Kerja Indonesia: Kasus Sektor Konstruksi". Hingga sekarang ia tercatat sebagai pengajar tidak tetap pada program pasca-sarjana Universitas Indonesia.

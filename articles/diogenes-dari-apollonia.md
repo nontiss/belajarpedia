@@ -2,11 +2,11 @@
 title: Diogenes dari Apollonia
 category: Filsafat Yunani
 summary: Diogenes dari Apollonia adalah seorang filsuf zaman pra-Sokratik. Dia diketahui sebagai filsuf alam terakhir pada era pra-sokratik.
-tags: filsafat yunani, filsuf yunani, diogenes, apollonia
+tags: filsuf yunani, diogenes, apollonia
 ---
 
 Diogenes dari Apollonia adalah seorang filsuf zaman pra-Sokratik. Dia diketahui sebagai filsuf alam terakhir pada era pra-sokratik.
-Fragmen dari tulisan Diogenes yang masih tersimpan hingga kini paling banyak berasal dari buku yang berjudul "Perihal Ilmu Alam" ( On Natural Science ). Ia berasal dari kota Apollonia, tetapi tidak diketahui apakah kota Apollonia di pulau Kreta ataukah Apollonia di Laut Hitam. Udara dipandang sebagai tak terbatas dan abadi. Segala sesuatu dijadikan dari udara melalui prinsip pemadatan dan pencairan. Kemudian segala benda akan kembali lagi menjadi udara. Hal ini karena ia berpikir bahwa "apa yang ada tidak mungkin dijadikan dari yang tidak ada, karena itu apa yang ada tidak mungkin menjadi tidak ada."
+Fragmen dari tulisan Diogenes yang masih tersimpan hingga kini paling banyak berasal dari buku yang berjudul "Perihal Ilmu Alam" (On Natural Science). Ia berasal dari kota Apollonia, tetapi tidak diketahui apakah kota Apollonia di pulau Kreta ataukah Apollonia di Laut Hitam. Udara dipandang sebagai tak terbatas dan abadi. Segala sesuatu dijadikan dari udara melalui prinsip pemadatan dan pencairan. Kemudian segala benda akan kembali lagi menjadi udara. Hal ini karena ia berpikir bahwa "apa yang ada tidak mungkin dijadikan dari yang tidak ada, karena itu apa yang ada tidak mungkin menjadi tidak ada."
 ## Tentang Alam Semesta
 Menurut Diogenes dari Apollonia, segala sesuatu terjadi karena proses pemadatan dan pencairan dari udara, termasuk alam semesta. Bumi berbentuk lingkaran dan berpusat di bagian tengah. Bumi tercipta karena perputaran yang hawa panas dan pendinginan. Selain itu, ia berpendapat bahwa terdapat dunia-dunia yang tak terbatas dan juga ruang kosong yang tak terbatas.
 ## Tentang Makhluk Hidup

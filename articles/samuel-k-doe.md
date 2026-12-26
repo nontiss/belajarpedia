@@ -2,7 +2,7 @@
 title: Samuel K. Doe
 category: Presiden Liberia
 summary: Samuel Kanyon Doe (6 Mei 1950/1951 – 9 September 1990) adalah presiden di wilayah Afrika Barat untuk negara Liberia pada periode 1980 hingga 1990.
-tags: presiden liberia, presiden yang dihukum mati, pemimpin yang dikudeta, samuel
+tags: presiden yang dihukum mati, pemimpin yang dikudeta, samuel
 ---
 
 Samuel Kanyon Doe (6 Mei 1950/1951 – 9 September 1990) adalah presiden di wilayah Afrika Barat untuk negara Liberia pada periode 1980 hingga 1990. Rezimnya diwarnai oleh pemerintahan diktatur yang berbasis etnis serta penindasan terhadap pihak oposisi.

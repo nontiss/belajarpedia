@@ -1,11 +1,11 @@
 ---
 title: Caribbean Bay
 category: Yongin
-summary: Caribbean Bay adalah taman air indoor/outdoor yang terletak di Yongin, Korea Selatan. Dibuka pada tahun 1996, merupakan taman air yang terbesar indoor/outdoor di dunia, dengan luas total sekitar . Koordinat
-tags: yongin, taman air di korea selatan, caribbean
+summary: Caribbean Bay adalah taman air indoor/outdoor yang terletak di Yongin, Korea Selatan. Dibuka pada tahun 1996, merupakan taman air yang terbesar indoor/outdoor di dunia, dengan luas total sekitar. Koordinat
+tags: taman air di korea selatan, caribbean
 ---
 
-Caribbean Bay adalah taman air indoor/outdoor yang terletak di Yongin, Korea Selatan. Dibuka pada tahun 1996, merupakan taman air yang terbesar indoor/outdoor di dunia, dengan luas total sekitar . Koordinat
+Caribbean Bay adalah taman air indoor/outdoor yang terletak di Yongin, Korea Selatan. Dibuka pada tahun 1996, merupakan taman air yang terbesar indoor/outdoor di dunia, dengan luas total sekitar. Koordinat
 Taman Caribbean Bay mereproduksi sebuah teluk khas dalam Caribbean Sea tersebut. Caribbean Bay merupakan bagian dari taman Everland, dan terletak berdekatan dengan Everland, tetapi membutuhkan biaya masuk terpisah. Caribbean Bay terletak di pinggiran Seoul.
 Dengan dibukanya pada tahun 2008 daya tarik terbarunya, "Wild River Zone", Caribbean Bay meningkatkan kapasitas sebesar 30%. Taman mencakup wave pool, lazy river dengan naik terpanjang di dunia, kolam berpasir, kolam rendam untuk anak-anak, berbagai water slide, dan sauna garam.
 Kolam renang anak-anak juga memiliki kolam renang bayi yang sangat dangkal untuk orang dewasa tetapi sempurna untuk bayi. Kolam renang anak-anak tidak terlalu dangkal untuk orang dewasa tetapi sempurna untuk anak-anak.Caribbean Bay menerima "Must-see Waterpark Awards" dari International Association of Amusement Park Attractions.

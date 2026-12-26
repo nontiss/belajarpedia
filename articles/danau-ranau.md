@@ -2,7 +2,7 @@
 title: Danau Ranau
 category: Tempat wisata di Lampung
 summary: Danau Ranau adalah danau terbesar kedua di Sumatra setelah Danau Toba. Danau ini terletak di perbatasan Kabupaten Ogan Komering Ulu Selatan Provinsi Sumatera Selatan dan Kabupaten Lampung Barat Provinsi Lampung.
-tags: tempat wisata di lampung, kabupaten lampung barat, danau di lampung, danau, ranau
+tags: kabupaten lampung barat, danau di lampung, danau, ranau
 ---
 
 Danau Ranau adalah danau terbesar kedua di Sumatra setelah Danau Toba. Danau ini terletak di perbatasan Kabupaten Ogan Komering Ulu Selatan Provinsi Sumatera Selatan dan Kabupaten Lampung Barat Provinsi Lampung. Danau ini tercipta dari gempa besar dan letusan vulkanik dari gunung berapi yang membuat cekungan besar.
@@ -20,7 +20,7 @@ Danau Ranau adalah danau vulkanik terbesar kedua di Pulau Sumatera setelah Danau
 Selain keindahan panoramanya, Danau Ranau kaya akan biodiversitas dengan berbagai jenis ikan endemik dan sering menjadi venue event olahraga seperti Sriwijaya Ranau Gran Fondo (SRGF) serta Festival Danau Ranau yang rutin digelar setiap tahun. Pada 2025, event-event ini semakin mempromosikan pariwisata, dengan ribuan peserta yang datang untuk menikmati keindahan alam sambil bersepeda atau menikmati seni budaya lokal.
 Adapun beberapa objek wisata utama lainnya di sekitar Danau Ranau antara lain:
 - Pulau Marisa,merupakan satu-satunya pulau yang terletak di tengah Danau Ranau. Pulau ini menawarkan pemandangan alam berupa persawahan dan perbukitan hijau, serta menjadi habitat bagi satwa primata.
-- Air Terjun Subik Tuha, terletak di tepi danau sebelum area penginapan Pusri . Air terjun ini memiliki ketinggian puluhan meter dan menjadi salah satu bentang alam pendukung di sekitar danau.
+- Air Terjun Subik Tuha, terletak di tepi danau sebelum area penginapan Pusri. Air terjun ini memiliki ketinggian puluhan meter dan menjadi salah satu bentang alam pendukung di sekitar danau.
 - Ranau Rafting, wahana olahraga arus deras yang memanfaatkan aliran sungai dari Kecamatan Mekakau Ilir menuju ke Danau Ranau.
 ## Ekosistem dan Zonasi Perairan
 Struktur ekosistem Danau Ranau terbagi berdasarkan kedalaman dan jarak dari tepi perairan:

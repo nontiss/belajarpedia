@@ -2,13 +2,13 @@
 title: Berenang
 category: Berenang
 summary: Berenang adalah gerakan sewaktu bergerak di air. Berenang biasanya dilakukan tanpa perlengkapan buatan. Kegiatan ini dapat dimanfaatkan untuk rekreasi dan olahraga.
-tags: berenang, cabang olahraga, pertahanan hidup
+tags: cabang olahraga, pertahanan hidup
 ---
 
 Berenang adalah gerakan sewaktu bergerak di air. Berenang biasanya dilakukan tanpa perlengkapan buatan. Kegiatan ini dapat dimanfaatkan untuk rekreasi dan olahraga. Berenang dipakai sewaktu bergerak dari satu tempat ke tempat lainnya di air, mencari ikan, mandi, atau melakukan olahraga air.
 Berenang sangat berguna sebagai alat pendidikan, sebagai rekreasi yang sehat, menanamkan keberanian, percaya diri, dan sebagai terapi yang terkadang dianjurkan oleh dokter, serta untuk keselamatan diri atau orang lain. Berenang untuk keperluan rekreasi dan kompetisi dilakukan di kolam renang. Manusia juga berenang di sungai, danau, dan laut sebagai bentuk rekreasi. Olahraga renang membuat tubuh sehat karena hampir semua otot tubuh dipakai sewaktu berenang.
 ## Etimologi
-Kata berenang dalam bahasa Indonesia mungkin berasal dari bahasa Melayu kuno yaitu nangi, yaitu turunan kata Proto-Malayo-Polinesia laŋuy atau naŋuy. Hal ini kognat dengan "langi" dalam bahasa Jawa, "lange" dalam bahasa Batak, "nange" dalam bahasa Bugis dan bahasa Austronesia lainnya. Kata "nangi" ini kemudian terimbuh dengan ber- sehingga membentuk kata "bernangi" , lama kelamaan kata i pada akhiran menjadi hilang , dan menyisakan kata "bernang". Dan akhirnya masyarakat Melayu pun menganggap renang sebagai kata dasarnya dan be- sebagai imbuhannya.
+Kata berenang dalam bahasa Indonesia mungkin berasal dari bahasa Melayu kuno yaitu nangi, yaitu turunan kata Proto-Malayo-Polinesia laŋuy atau naŋuy. Hal ini kognat dengan "langi" dalam bahasa Jawa, "lange" dalam bahasa Batak, "nange" dalam bahasa Bugis dan bahasa Austronesia lainnya. Kata "nangi" ini kemudian terimbuh dengan ber- sehingga membentuk kata "bernangi", lama kelamaan kata i pada akhiran menjadi hilang, dan menyisakan kata "bernang". Dan akhirnya masyarakat Melayu pun menganggap renang sebagai kata dasarnya dan be- sebagai imbuhannya.
 ## Kolam
 ## Ukuran
 Standar ukuran kolarn renang lebar jalur kolam 2,25 m, jangkauan tolakan berenang ± 1,50 m, panjang tubuh dan empat tolakan renang adalah 8 m, kedalaman air setinggi dagu dari ibu-ibu, bukan anak-anak. Kedalaman bak kolam berbeda dengan kedalaman air.
@@ -24,7 +24,7 @@ Kacamata renang dapat mencegah mata orang yang memakainya dari iritasi. Berenang
 ## Perlengkapan
 Berenang secara alami tidak membutuhkan perlengkapan atau pakaian khusus. Manusia dapat berenang tanpa perlengkapan apapun dalam kondisi apapun. Berenang yang ditujukan untuk rekreasi dan olahraga terkadang membutuhkan pakaian dan perlengkapan khusus untuk membantu memudahkan bergerak di air.
 Pakaian yang digunakan untuk berenang dirancang untuk memudahkan manusia bergerak di air. Pakaian renang biasanya terbuat dari bahan karet yang mengikuti bentuk tubuh untuk menghindari masuknya udara ke dalam pakaian. Pakaian renang juga dirancang untuk mempercepat pergerakan manusia di air, rancangan seperti ini ditujukan bagi kegiatan berenang untuk kompetisi.
-Selain pakaian yang dirancang khusus, dalam berenang terkadang membutuhkan perlengkapan khusus seperti kacamata renang, ban renang, penutup telinga dan hidung, penutup kepala, papan pelampung, hand paddle, pull buoy . Secara umum perlengkapan renang tersebut ditujukan untuk memudahkan berenang dan menghindari risiko yang timbul akibat berenang.
+Selain pakaian yang dirancang khusus, dalam berenang terkadang membutuhkan perlengkapan khusus seperti kacamata renang, ban renang, penutup telinga dan hidung, penutup kepala, papan pelampung, hand paddle, pull buoy. Secara umum perlengkapan renang tersebut ditujukan untuk memudahkan berenang dan menghindari risiko yang timbul akibat berenang.
 ## Lihat juga
 - Renang musim dingin
 - Berenang dalam Islam

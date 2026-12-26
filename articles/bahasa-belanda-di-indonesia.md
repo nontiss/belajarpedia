@@ -2,7 +2,7 @@
 title: Bahasa Belanda di Indonesia
 category: Bahasa Belanda
 summary: Bahasa Belanda sempat digunakan sebagai bahasa resmi di Nusantara ketika Belanda menjajah sebagian wilayah kepulauan ini.
-tags: bahasa belanda, hindia belanda, bahasa indonesia, bahasa, belanda
+tags: hindia belanda, bahasa indonesia, bahasa, belanda
 ---
 
 Bahasa Belanda sempat digunakan sebagai bahasa resmi di Nusantara ketika Belanda menjajah sebagian wilayah kepulauan ini. Bahasa Belanda bukan merupakan bahasa resmi lagi sejak Jepang masuk ke Indonesia pada 1942 serta di Papua setelah diserahkan ke Indonesia pada 1963.
@@ -24,22 +24,22 @@ Setelah Aksi Polisionil Belanda, orang Indonesia menentang Belanda dengan sengit
 Di Kota Malang, pemerintah setempat melestarikan nama-nama jalan pada masa penjajahan Belanda yang masih menggunakan bahasa Belanda, seperti Idjenstraat. Termasuk ke dalamnya, nama-nama orang penting berkebangsaan Belanda yang menjadi nama jalan, seperti Daendelsboulevard dan Riebeekstraat Van.
 ## Pengaruh bahasa Belanda terhadap bahasa Indonesia
 Bahasa Belanda juga banyak memengaruhi bahasa Indonesia dan bahasa Jawa serta bahasa-bahasa Nusantara lainnya. Kata-kata pinjaman dalam bahasa Indonesia antara lain adalah:
-- Knalpot, bekleding, vermaak, achteruit, absurd, afdruk, belasting, bestek, bom, bretel, debat, degen, drama, elan, fabel, flop, fotomodel, fraude, garasi, giro, gratis, handel, harem, hutspot, inklaring, jas, kabinet, kanker, kansel, krat, lading, loket, marmer, masker, matras, mondeling, nota, oma, onderneming, opa, pan, pater, punt, rekening, rimpel, salaris, seks, sigaret, skelet, spoor, tank, testikel, tol, urine, vla, wastafel, wortel .
-- Namun beberapa kata-kata memang tidak digunakan lagi. Kata hutspot tidak banyak lagi dipergunakan, dan kata sigaret sudah diganti dengan kata rokok , tetapi yang ini berasal dari roken .
+- Knalpot, bekleding, vermaak, achteruit, absurd, afdruk, belasting, bestek, bom, bretel, debat, degen, drama, elan, fabel, flop, fotomodel, fraude, garasi, giro, gratis, handel, harem, hutspot, inklaring, jas, kabinet, kanker, kansel, krat, lading, loket, marmer, masker, matras, mondeling, nota, oma, onderneming, opa, pan, pater, punt, rekening, rimpel, salaris, seks, sigaret, skelet, spoor, tank, testikel, tol, urine, vla, wastafel, wortel.
+- Namun beberapa kata-kata memang tidak digunakan lagi. Kata hutspot tidak banyak lagi dipergunakan, dan kata sigaret sudah diganti dengan kata rokok, tetapi yang ini berasal dari roken.
 Selain itu, ada juga beberapa kata yang dieja berbeda namun pelafalannya masih sama atau mirip dalam bahasa Belanda:
 - adopsi, apel, asprak, bagasi, bandit, baterai, bioskop, debil, demisioner, duane, ekonomi, energi, ereksi, finansiil, frustrasi, garansi, generasi, granat, higiene, ideologi, imbesil, impoten, inflasi, jenewer, kampiun, kantor, kardiolog, kartu, kastrasi, kelom, kondom, korting, kristen, kuitansi, langsam, losion, makelar, marsepen, menstruasi, monarki, opas, operasi, overproduksi, panekuk, parlemen, pesimis, polisi, resesi, revolusi, segregasi, sigar, sirop, setrup, skorsing, selop, spanduk, tabu, taksi, tanpasta, toleran, vegetarir, verkoper, verplehster, wanprestasi.
-Setelah kemerdekaan Indonesia, beberapa kata ini berubah. Misalkan kata universitet dan kwalitet diganti dengan universitas dan kualitas , sehingga ciri khas Belandanya berkurang.
+Setelah kemerdekaan Indonesia, beberapa kata ini berubah. Misalkan kata universitet dan kwalitet diganti dengan universitas dan kualitas, sehingga ciri khas Belandanya berkurang.
 Beberapa kata-kata yang sangat jelas diambil dari bahasa Belanda. Beberapa contoh dengan ejaannya dalam bahasa Belanda:
 - abésé (alfabet), air ledeng (leidingwater), arbai (aardbei), ateret (achteruit), besenegeng (bezuiniging), buku (boek), dasi (stropdas), dopercis (doperwten), dus (douche), efisien (efficiënt), amplop (enveloppe), gaji (gage), gemente (gemeente), hasyis (hasjies), hopagen (hoofdagent), insinyur (ingenieur), kakus (kakhuis), keker (verrekijker), keroket (kroket), klep knalpot (uitlaatklep), komunis (communist), kopor (koffer), koterek (kurketrekker), lengseng (lezing), netral (neutraal), om (oom), ongkos (onkosten), otobus (autobus), pakansi (vakantie), pasasi (passage), pijat (massage), pipa (pijp), puisi (poëzie), rebewes (rijbewijs), sakelek (zakelijk), stasiun (station), teh (thee), wese (wc), zeni (genie).
 ## Pengaruh bahasa Indonesia/Melayu Hindia Belanda pada bahasa Belanda dan Afrikaans
 Di sisi lain, bahasa Belanda juga mengenal kata-kata pinjaman dari bahasa Indonesia/Melayu Hindia Belanda. Beberapa di antaranya ada hubungannya dengan makanan:
 - nasi, saté, sambal, pi(e)sang (juga terdapat dalam bahasa Afrikaans).
 Kemudian ada juga kata-kata lain:
-- kaki , piekeren (Mel. pikir , pienter (Jawa. pintar ).
+- kaki, piekeren Mel. pikir, pienter (Jawa. pintar).
 Juga dalam bahasa Afrikaans ada pula beberapa kata yang diambil dari bahasa Melayu Hindia Belanda.
-- baar (dari "baru"), piesang , baie (dari kata "banyak").
+- baar (dari "baru"), piesang, baie (dari kata "banyak").
 ## Bahasa Kreol Belanda di Jawa
-Ada pula beberapa bahasa kreol yang saat ini terutama dipertuturkan di Belanda. Namun akan punah, karena generasi pertama bangsa Indo di Belanda mulai habis. Bahasa-bahasa ini adalah Petjoh dan Javindo .
+Ada pula beberapa bahasa kreol yang saat ini terutama dipertuturkan di Belanda. Namun akan punah, karena generasi pertama bangsa Indo di Belanda mulai habis. Bahasa-bahasa ini adalah Petjoh dan Javindo.
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Bahasa_Belanda_di_Indonesia

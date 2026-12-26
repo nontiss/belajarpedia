@@ -1,11 +1,11 @@
 ---
 title: Kamla Persad-Bissessar
 category: Ketua Persemakmuran
-summary: Kamla Persad-Bissessar ( ) adalah Perdana Menteri Republik Trinidad dan Tobago, orang ketujuh untuk memegang posisi ini. Dia dilantik sebagai Perdana Menteri pada 26 Mei 2010 dan merupakan wanita pertama negara Perdana Menteri.
-tags: ketua persemakmuran, anggota dpr trinidad dan tobago, perdana menteri trinidad dan tobago, kamla, persad
+summary: Kamla Persad-Bissessar adalah Perdana Menteri Republik Trinidad dan Tobago, orang ketujuh untuk memegang posisi ini. Dia dilantik sebagai Perdana Menteri pada 26 Mei 2010 dan merupakan wanita pertama negara Perdana Menteri.
+tags: anggota dpr trinidad dan tobago, perdana menteri trinidad dan tobago, kamla, persad
 ---
 
-Kamla Persad-Bissessar ( ) adalah Perdana Menteri Republik Trinidad dan Tobago, orang ketujuh untuk memegang posisi ini. Dia dilantik sebagai Perdana Menteri pada 26 Mei 2010 dan merupakan wanita pertama negara Perdana Menteri.
+Kamla Persad-Bissessar adalah Perdana Menteri Republik Trinidad dan Tobago, orang ketujuh untuk memegang posisi ini. Dia dilantik sebagai Perdana Menteri pada 26 Mei 2010 dan merupakan wanita pertama negara Perdana Menteri.
 Persad-Bissessar adalah pemimpin politik dari Kongres Nasional Amerika dan memimpin Rakyat Kemitraan, sebuah koalisi lima partai, yang dibentuk untuk pemilihan umum 24 Mei 2010. Dia adalah wanita pertama yang menjabat sebagai Jaksa Agung, bertindak Perdana Menteri, Pemimpin Oposisi Trinidad dan Tobago. Dia menjadi Pemimpin Politik Kongres Nasional Amerika dan Oposisi pada 2010.
 ## Pendidikan dan Awal Karier
 Kamla Persad-Bissessar lulus dari Sekolah Tinggi Iere dan melanjutkan untuk melanjutkan studi-nya di Universitas Hindia Barat, Norwood Technical College (Inggris), dan Hugh Wooding Sekolah Hukum. Akibatnya, dia diberikan sebuah B.A. (Hons.), Diploma dalam Pendidikan, B.A. sebuah Hukum (Hons.) dan Sertifikat Pendidikan Hukum. Pada tahun 2006 dia memperoleh Master Administrasi Bisnis Eksekutif (EMBA) dari Sekolah Lok Arthur Jack Pascasarjana Bisnis, Trinidad.

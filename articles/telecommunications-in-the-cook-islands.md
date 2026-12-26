@@ -2,7 +2,7 @@
 title: Telecommunications in the Cook Islands
 category: Communications in the Cook Islands
 summary: Telecommunications in the Cook Islands is limited by the country's low population and isolation, like most countries and territories in Oceania.
-tags: communications in the cook islands, telecommunications in oceania, telecommunications, islands
+tags: telecommunications in oceania, telecommunications, islands
 ---
 
 Telecommunications in the Cook Islands is limited by the country's low population and isolation, like most countries and territories in Oceania. until February 2015, when Spark sold its 60% interest for approximately NZ$23 million (US$17.3 million) to Teleraro Limited, which was 75% owned by Bluesky Samoa. In 2019 Amalgamated Telecom Holdings (ATH) of Fiji bought a controlling stake in the Bluesky group, which gives ATH control of Telecom Cook Islands. Since 2020 Telecom Cook Islands has had the trading name of Vodafone Cook Islands.

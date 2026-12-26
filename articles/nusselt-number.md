@@ -2,7 +2,7 @@
 title: Nusselt number
 category: Convection
 summary: The Nusselt number is a nondimensionalization of the convective heat transfer coefficient.
-tags: convection, dimensionless numbers of fluid mechanics, dimensionless numbers of thermodynamics, nusselt, number
+tags: dimensionless numbers of fluid mechanics, dimensionless numbers of thermodynamics, nusselt, number
 ---
 
 The Nusselt number is a nondimensionalization of the convective heat transfer coefficient. Like the heat transfer coefficient, the Nusselt number may be defined locally, at a single position on a surface, or as an average value that represents the heat flow from the entire surface.
@@ -11,18 +11,18 @@ Analytical results and empirical correlations allow the Nusselt number to be est
 The mass transfer analog of the Nusselt number is the Sherwood number.
 ## History
 The group now known as the Nusselt number was first identified by Wilhelm Nusselt in a 1915 paper. In that paper, he also identified the groups that became the Grashof number, the Prandtl number, and the Reynolds number. Nusselt used these groups effectively to correlate data for natural convection and, in a 1917 paper, forced convection.
-In 1931, the Association of German Engineers formally named the dimensionless group the Nusselt number . The term was quickly adopted internationally.
+In 1931, the Association of German Engineers formally named the dimensionless group the Nusselt number. The term was quickly adopted internationally.
 ## Definition
-The heat transfer coefficient, , at a surface cooled by a fluid is the ratio of the heat flux [W/m 2 ] from the surface to the temperature difference [K]
-between the surface and the fluid far from the surface: [W/(m 2 ·K)]. The Nusselt number, , is formed by nondimensionalizing with a characteristic length [m] and the thermal conductivity of the fluid [W/(m·K)]:
-The Nusselt number is a dimensionless group. The subscript, L , indicates which characteristic length is used.
+The heat transfer coefficient, at a surface cooled by a fluid is the ratio of the heat flux [W/m 2 ] from the surface to the temperature difference [K]
+between the surface and the fluid far from the surface: [W/(m 2 ·K)]. The Nusselt number, is formed by nondimensionalizing with a characteristic length [m] and the thermal conductivity of the fluid [W/(m·K)]:
+The Nusselt number is a dimensionless group. The subscript, L, indicates which characteristic length is used.
 ## Selection of characteristic length
-The characteristic length should be related to the thickness of the thermal boundary layer. In a tube, the thermal boundary layer will be limited by the tube diameter, , so that the diameter represents the scale of the boundary layer. On a flat plate, the length of the plate, , determines the average thickness of the boundary layer on the plate. On the other hand, the local thickness of the flat plate boundary layer, at a position , is determined by the value of , so that is the characteristic length for the local heat transfer coefficient on the plate.
+The characteristic length should be related to the thickness of the thermal boundary layer. In a tube, the thermal boundary layer will be limited by the tube diameter, so that the diameter represents the scale of the boundary layer. On a flat plate, the length of the plate, determines the average thickness of the boundary layer on the plate. On the other hand, the local thickness of the flat plate boundary layer, at a position, is determined by the value of, so that is the characteristic length for the local heat transfer coefficient on the plate.
 Some additional examples of characteristic length are: the outer diameter of a cylinder in (external) crossflow (perpendicular to the cylinder axis), the height of a vertical plate undergoing natural convection, or the diameter of a sphere. For complex shapes, the length may be defined as the volume of the fluid body divided by the surface area.
 ## Local and average Nusselt numbers
-At a location on a surface, the local heat transfer coefficient, , relates the local heat flux, , to the local temperature difference :
+At a location on a surface, the local heat transfer coefficient, relates the local heat flux, to the local temperature difference:
 The local heat transfer coefficient varies along the surface of a body. It becomes lower as the thermal boundary layer becomes thicker. It increases suddenly where the boundary layer transitions from laminar to turbulent flow.
-The local Nusselt number is a nondimensionalization of the local heat transfer coefficient, , at a position on a surface:
+The local Nusselt number is a nondimensionalization of the local heat transfer coefficient, at a position on a surface:
 The average heat transfer coefficient relates the average temperature difference to the average heat flux over the body. For an isothermal body the temperature difference is constant, and if the body has length the average heat flux is
 The average Nusselt number is then defined as
 For a uniform flux surface, the temperature difference is not constant, and so the temperature difference must be averaged to find the average heat transfer coefficient:
@@ -39,7 +39,7 @@ An understanding of convection boundary layers is necessary to understand convec
 The local heat transfer rate can be written using Newton's law of cooling as
 At the surface of the body, the fluid velocity is zero as a result of the no-slip condition, so heat transfer in the fluid at the surface is by conduction alone:
 These two terms are equal; thus
-For a laminar boundary layer (see figure), the temperature gradient at the surface has a temperature change over a distance proportional to the thermal boundary layer thickness, , so a crude approximation is:
+For a laminar boundary layer (see figure), the temperature gradient at the surface has a temperature change over a distance proportional to the thermal boundary layer thickness, so a crude approximation is:
 Hence, the laminar Nusselt number is greater when the thermal boundary layer is thinner:
 ## Analytical results and empirical correlations for Nu
 For forced convection, the Nusselt number is generally a function of the Reynolds number and the Prandtl number, or
@@ -52,7 +52,7 @@ When calculating the Nusselt number, the thermal conductivity, the Prandtl numbe
 ## Free, or natural, convection
 ## Free convection at a vertical wall
 Churchill and Chu correlated a wide range of data with the following expression, which includes both laminar and turbulent flow:
-The transition from a laminar to a turbulent boundary occurs at . For laminar flows, Churchill and Chu recommended the following, slightly more accurate correlation:
+The transition from a laminar to a turbulent boundary occurs at. For laminar flows, Churchill and Chu recommended the following, slightly more accurate correlation:
 ## Free convection from horizontal plates
 If the characteristic length is defined
 where is the surface area of the plate and is its perimeter.
@@ -70,7 +70,7 @@ The Gnielinski correlation is valid for:
 This correlation is much more accurate than 1930s power-law correlations such as the Dittus–Boelter equation.
 ## Gnielinski's simplified correlations
 Gnielinski also developed power-law correlations for limited ranges of Prandtl number, which agree very closely with his full-range correlation. These equations are simpler to use, while remaining accurate:
-These equations apply for smooth tubes with .
+These equations apply for smooth tubes with.
 ## Dittus–Boelter equation
 The Dittus–Boelter equation (for turbulent flow in smooth-walled tubes), as introduced by W.H. McAdams, is one of several power-law correlations that were published in the 1930s. These equations are based on smaller data sets than the Gnielinski correlations, represent smaller ranges of Reynolds and Prandtl number, and are generally less accurate. The Dittus–Boelter equation is:
 where:
@@ -79,12 +79,12 @@ where:
 - for the fluid being heated, and for the fluid being cooled.
 The Dittus–Boelter equation is valid for
 ## Sieder–Tate correlation
-The Sieder–Tate correlation for turbulent pipe flow (1936) takes account of the change in viscosity ( and ) due to temperature change between the average bulk temperature of the fluid and wall temperature. The Sieder–Tate correlation may need to be solved iteratively if the bulk or wall temperature is unknown.
+The Sieder–Tate correlation for turbulent pipe flow (1936) takes account of the change in viscosity (and) due to temperature change between the average bulk temperature of the fluid and wall temperature. The Sieder–Tate correlation may need to be solved iteratively if the bulk or wall temperature is unknown.
 where:
 - is the fluid viscosity at the bulk fluid temperature
 - is the fluid viscosity at tube wall
 The Sieder–Tate correlation is valid for
-Taking water with a bulk fluid average temperature of , viscosity and a heat transfer surface temperature of (viscosity , a viscosity correction factor for can be obtained as 1.45. This increases to 3.57 with a heat transfer surface temperature of (viscosity ), making a significant difference to the Nusselt number and the heat transfer coefficient.
+Taking water with a bulk fluid average temperature of, viscosity and a heat transfer surface temperature of viscosity, a viscosity correction factor for can be obtained as 1.45. This increases to 3.57 with a heat transfer surface temperature of (viscosity), making a significant difference to the Nusselt number and the heat transfer coefficient.
 ## Forced convection in fully developed laminar flow in a tube
 Solution of the governing equations for fully developed, laminar pipe flow leads to very simple results. The Nusselt numbers tend towards a constant value for long tubes:
 where:
@@ -93,7 +93,7 @@ where:
 - h = convective heat transfer coefficient
 ## Convection with uniform wall temperature for circular tubes
 From Incropera & DeWitt,
-OEIS sequence gives this value as .
+OEIS sequence gives this value as.
 ## Convection with uniform wall heat flux for circular tubes
 For the case of constant surface heat flux,
 

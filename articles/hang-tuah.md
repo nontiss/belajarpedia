@@ -2,7 +2,7 @@
 title: Hang Tuah
 category: Sastra Melayu
 summary: Hang Tuah merupakan seorang tokoh pahlawan pada suatu hikayat berlatar pada masa pemerintahan Kesultanan Malaka pada masa pemerintahan Sultan Mansur Shah pada abad ke-15.
-tags: sastra melayu
+tags:
 ---
 
 Hang Tuah merupakan seorang tokoh pahlawan pada suatu hikayat berlatar pada masa pemerintahan Kesultanan Malaka pada masa pemerintahan Sultan Mansur Shah pada abad ke-15. Dia lebih dikenal sebagai seorang laksamana, tetapi dalam beberapa redaksi penceritaan oleh penulis lainnya ditampilkan sisi seorang diplomat dan ahli silat yang cukup cenderung dominan. Hang Tuah adalah salah satu tokoh yang masyhur dalam dunia sastra Indonesia yang amat masif terkendala kontroversi dan perselisihan tentang hikayat faktualnya.

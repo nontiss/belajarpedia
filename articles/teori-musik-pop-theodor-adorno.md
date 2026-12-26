@@ -2,7 +2,7 @@
 title: Teori Musik Pop Theodor Adorno
 category: Filsafat
 summary: Budaya merupakan hal yang hidup dalam masyarakat serta memiliki nilai-nilai yang umumnya tidak dapat diperjual belikan.
-tags: filsafat, teori, musik, theodor
+tags: teori, musik, theodor
 ---
 
 Budaya merupakan hal yang hidup dalam masyarakat serta memiliki nilai-nilai yang umumnya tidak dapat diperjual belikan. Nilai-nilai tersebutlah yang menjadi pedoman diri individu dalam masyarakat sebagai filter diri terhadap hal-hal yang dinilai jauh dari tindakan, katakanlah, tidak bermoral dan sejenisnya. Budaya dengan nilai-nilai yang dikandungnya, merupakan proses berpikir yang tidak dapat dipertukarkan dan lebih memiliki asas manfaat ketimbang asas tukar.

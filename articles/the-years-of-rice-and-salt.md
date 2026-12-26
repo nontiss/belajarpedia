@@ -2,13 +2,13 @@
 title: The Years of Rice and Salt
 category: Novel tahun 2002
 summary: The Years of Rice and Salt (Tahun-tahun beras dan garam) (2002) adalah sebuah novel sejarah alternatif yang dikarang oleh Kim Stanley Robinson.
-tags: novel tahun 2002, novel sejarah alternative, novel fiksi ilmiah, years
+tags: novel sejarah alternative, novel fiksi ilmiah, years
 ---
 
 The Years of Rice and Salt (Tahun-tahun beras dan garam) (2002) adalah sebuah novel sejarah alternatif yang dikarang oleh Kim Stanley Robinson. Novel ini menceritakan tentang dunia tanpa peradaban Kristen dan Eropa seperti yang kita ketahui sekarang. Novel ini dicalonkan pada tahun 2003 dalam Hugo Award untuk kategori novel terbaik.
 ## Ringkasan Jalan Cerita
 Jalan cerita buku ini terentang dari tahun 1405 (708 tahun matahari setelah Hijriah) sampai 2002 (1423 Setelah Hijriah). Pada abad kedelapan Islam, hampir semua penduduk Eropa tewas oleh wabah Maut Hitam (pada dunia kita, hanya 30 sampai 60 persen yang tewas). Sebagai pengganti dari Eropa, terdapat dua peradaban utama yang mendominasi dunia di dalam novel ini, yaitu Kekaisaran Tiongkok dan Darul Islam (Kumpulan dari Bangsa Bangsa Muslim). Keduanya saling antagonis satu sama lain layaknya yin dan yang. Pada abad-abad terakhir tetapi, muncul kekuatan lain seperti Liga India dan Gabungan Suku-suku Amerika utara.
-Pada bab terakhir, novel ini menjadi refleksif, mengutip ilmuwan dan filsuf fiktif yang telah diperkenalkan pada bab sebelumnya, dan juga merujuk kepada Old Red Ink , yang menulis riwayat hidup sekelompok jāti yang bereinkarnasi.
+Pada bab terakhir, novel ini menjadi refleksif, mengutip ilmuwan dan filsuf fiktif yang telah diperkenalkan pada bab sebelumnya, dan juga merujuk kepada Old Red Ink, yang menulis riwayat hidup sekelompok jāti yang bereinkarnasi.
 Jalan cerita di dalam novel dibagi menjadi sepuluh "buku" (bab) masing masing dimulai pada sebuah waktu tertentu yang dituliskan di sini pertama-tama dalam tahun Hijriyah kemudian dalam tahun Gregori.
 ## Buku Satu - Kebangkitan Menuju Kehampaan
 783 H / 1381 M

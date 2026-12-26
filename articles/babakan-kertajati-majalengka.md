@@ -5,7 +5,7 @@ summary: Desa Babakan adalah merupakan bagian dari wilayah administrasi Kecamata
 tags: babakan, kertajati, majalengka
 ---
 
-Desa Babakan adalah merupakan bagian dari wilayah administrasi Kecamatan Kertajati Kabupaten Majalengka dengan luas wilayah ± 1.081.847 hektar yang terdiri atas 4 Dusun, 7 RW dan 19 RT. Batas wilayah administrasi Desa Babakan adalah sebelah barat berbatasan dengan Desa Palasah, sebelah Utara Desa Kertajati sebelah Selatan Desa Kertawinangun dan sebelah Timur Desa Sukawana . Sedangkan Jarak dari Desa Babakan ke Ibu Kota Kecamatan ± 0,50 km, ke Ibu Kota Kabupaten ± 26 km, dan ke Ibu Kota Provinsi ± 90 km.
+Desa Babakan adalah merupakan bagian dari wilayah administrasi Kecamatan Kertajati Kabupaten Majalengka dengan luas wilayah ± 1.081.847 hektar yang terdiri atas 4 Dusun, 7 RW dan 19 RT. Batas wilayah administrasi Desa Babakan adalah sebelah barat berbatasan dengan Desa Palasah, sebelah Utara Desa Kertajati sebelah Selatan Desa Kertawinangun dan sebelah Timur Desa Sukawana. Sedangkan Jarak dari Desa Babakan ke Ibu Kota Kecamatan ± 0,50 km, ke Ibu Kota Kabupaten ± 26 km, dan ke Ibu Kota Provinsi ± 90 km.
 Secara geografis, Desa Babakan adalah merupakan wilayah dataran dengan ketinggian 25 – 40 m di atas permukaan laut yang terdiri dari persawahan dan tegalan.
 Desa Babakan adalah sebuah desa di wilayah Kecamatan Kertajati Kabupaten Majalengka, terletak ± 0,50 Km dari Desa Kertajati dan dilewati poros jalan Kadipaten Jatitujuh.
 ## Penduduk

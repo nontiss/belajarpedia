@@ -2,7 +2,7 @@
 title: Kapital sosial
 category: Sosiologi
 summary: Modal sosial adalah konsep yang digunakan dalam sosiologi dan ekonomi untuk mendefinisikan jaringan hubungan yang produktif dalam memajukan tujuan individu maupun kelompok.
-tags: sosiologi, ilmu sosial, teori ekonomi, kapital, sosial
+tags: ilmu sosial, teori ekonomi, kapital, sosial
 ---
 
 Modal sosial adalah konsep yang digunakan dalam sosiologi dan ekonomi untuk mendefinisikan jaringan hubungan yang produktif dalam memajukan tujuan individu maupun kelompok. Konsep ini melibatkan berfungsinya kelompok sosial secara efektif melalui hubungan antarindividu, rasa identitas bersama, pemahaman bersama, norma dan nilai bersama, serta kepercayaan, kerja sama, dan timbal balik. Sebagian pihak menggambarkannya sebagai bentuk modal yang menghasilkan barang publik demi tujuan bersama, meskipun hal ini tidak sejalan dengan cara konsep tersebut diukur selama ini.
@@ -29,7 +29,7 @@ Menurut Fukuyama, ada dua definisi yang bisa ditemukan dalam dua sumber yaitu,
 a. kapital sosial menunjuk pada kapabilitas yang muncul dari kepercayaan umum di dalam sebuah masyarakat atau bagian-bagian tertentu darinya. (Trust;1993)
 b. kapital sosial adalah serangkaian nilai atau norma informal yang dimiliki bersama di antara para anggota suatu kelompok yang memungkinkan terjalinnya kerjasama di antara mereka. (The Great; 1999)
 • Dalam bukunya yang berjudul "Trust: the social virtues and the creation of prosperity", pembahasan tentang kapital sosial lebih banyak melihat hubungan dengan pebedaan yang sangat mencolok antara negara atau masyarakat yang memiliki tingkat kepercayaan yang tinggi dan yang memiliki tingkat kepercayaan yang rendah.
-• Di sisi lain, buku nya yang berjudul "The Great Disruption: human nature and the reconstitution of social order" memusatkan perhatian terhadap kekacauan ( disruption ) yang ditimbulkan oleh rendahnya kapital sosial.
+• Di sisi lain, buku nya yang berjudul "The Great Disruption: human nature and the reconstitution of social order" memusatkan perhatian terhadap kekacauan (disruption) yang ditimbulkan oleh rendahnya kapital sosial.
 ## Definisi Bank Dunia
 Rumusan dari Bank Dunia ini adalah hasil dari para ahli yang tergabung dalam kelompok Advisory Council to the Vice Presidency for Environmentally Sustainable Development.
 • Ada dua definisi kapital sosial menurut bank dunia yaitu:

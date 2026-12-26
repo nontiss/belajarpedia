@@ -1,11 +1,11 @@
 ---
 title: Grand Prix F1 Kanada 2005
 category: Grand Prix Kanada
-summary: Grand Prix F1 Kanada 2005 (secara resmi bernama Formula 1 Grand Prix du Canada 2005 ) adalah sebuah balapan mobil Formula Satu yang diadakan pada tanggal 12 Juni 2005 di Sirkuit Gilles Villeneuve di Montreal, Quebec, Kanada.
-tags: grand prix kanada, grand prix f1 2005, grand, kanada
+summary: Grand Prix F1 Kanada 2005 (secara resmi bernama Formula 1 Grand Prix du Canada 2005) adalah sebuah balapan mobil Formula Satu yang diadakan pada tanggal 12 Juni 2005 di Sirkuit Gilles Villeneuve di Montreal, Quebec, Kanada.
+tags: grand prix f1 2005, grand, kanada
 ---
 
-Grand Prix F1 Kanada 2005 (secara resmi bernama Formula 1 Grand Prix du Canada 2005 ) adalah sebuah balapan mobil Formula Satu yang diadakan pada tanggal 12 Juni 2005 di Sirkuit Gilles Villeneuve di Montreal, Quebec, Kanada. Balapan yang berlangsung selama 70 putaran ini merupakan ronde kedelapan dari ajang Formula Satu musim 2005, dan menandai Grand Prix Kanada yang ke-43, dan ronde ke-37 dari Kejuaraan Dunia. Balapan ini memecahkan rekor rating dan menjadi balapan F1 yang paling banyak ditonton sepanjang sejarah dengan 51 juta pemirsa. Balapan ini merupakan salah satu dari dua lomba F1 yang di gelar di kawasan Amerika Utara, di mana keduanya digelar dalam kurun waktu dua pekan secara berturut-turut.
+Grand Prix F1 Kanada 2005 (secara resmi bernama Formula 1 Grand Prix du Canada 2005) adalah sebuah balapan mobil Formula Satu yang diadakan pada tanggal 12 Juni 2005 di Sirkuit Gilles Villeneuve di Montreal, Quebec, Kanada. Balapan yang berlangsung selama 70 putaran ini merupakan ronde kedelapan dari ajang Formula Satu musim 2005, dan menandai Grand Prix Kanada yang ke-43, dan ronde ke-37 dari Kejuaraan Dunia. Balapan ini memecahkan rekor rating dan menjadi balapan F1 yang paling banyak ditonton sepanjang sejarah dengan 51 juta pemirsa. Balapan ini merupakan salah satu dari dua lomba F1 yang di gelar di kawasan Amerika Utara, di mana keduanya digelar dalam kurun waktu dua pekan secara berturut-turut.
 Balapan ini berhasil dimenangkan oleh pembalap McLaren, yaitu Kimi Räikkönen, yang berhasil meraih kemenangan ketiganya dari empat balapan. Dua mobil Ferrari berhasil melengkapi posisi podium, dengan Michael Schumacher yang finis di posisi kedua dan Rubens Barrichello yang finis di posisi ketiga. Kedua pembalap Renault gagal menyelesaikan balapan, tetapi tim tersebut tetap mempertahankan keunggulan mereka di dalam klasemen sementara Kejuaraan Dunia Konstruktor; pembalap mereka, yaitu Fernando Alonso, juga tetap mempertahankan keunggulannya di dalam klasemen sementara Kejuaraan Dunia Pembalap, meskipun selisih antara dirinya dan rival terdekatnya Räikkönen menipis menjadi hanya sepuluh poin saja.
 ## Laporan
 ## Latar belakang sebelum lomba
@@ -34,6 +34,6 @@ __FORCETOC__
 ## Klasemen sementara Kejuaraan Dunia setelah perlombaan
 - Klasemen Kejuaraan Dunia Pembalap
 - Klasemen Kejuaraan Dunia Konstruktor
-- Catatan : Hanya lima posisi teratas saja yang dimasukkan ke dalam tabel klasemen di atas ini.
+- Catatan: Hanya lima posisi teratas saja yang dimasukkan ke dalam tabel klasemen di atas ini.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Grand_Prix_F1_Kanada_2005

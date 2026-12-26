@@ -1,11 +1,11 @@
 ---
 title: Sicco Mansholt
 category: Anggota Dewan Perwakilan Belanda
-summary: Sicco Leendert Mansholt ( ) adalah Presiden Komisi Eropa ke-4 antara tahun 1972-1973. Sebelumnya, ia menjabat Komisaris Pertanian Eropa antara tahun 1958-1972.
-tags: anggota dewan perwakilan belanda, menteri pertanian belanda, wali kota di belanda, sicco, mansholt
+summary: Sicco Leendert Mansholt adalah Presiden Komisi Eropa ke-4 antara tahun 1972-1973. Sebelumnya, ia menjabat Komisaris Pertanian Eropa antara tahun 1958-1972.
+tags: menteri pertanian belanda, wali kota di belanda, sicco, mansholt
 ---
 
-Sicco Leendert Mansholt ( ) adalah Presiden Komisi Eropa ke-4 antara tahun 1972-1973. Sebelumnya, ia menjabat Komisaris Pertanian Eropa antara tahun 1958-1972.
+Sicco Leendert Mansholt adalah Presiden Komisi Eropa ke-4 antara tahun 1972-1973. Sebelumnya, ia menjabat Komisaris Pertanian Eropa antara tahun 1958-1972.
 Mansholt berasal dari keluarga petani sosialis dari Groningen. Ayah dan kakeknya adalah pendukung tokoh sosialis awal seperti Multatuli, Domela Nieuwenhuis dan Troelstra. Ayahnya Lambertus H. Mansholt adalah delegasi untuk Partai Buruh Sosial Demokrat di dewan provinsi Groningen. Ibunya Wabien Andreae, puteri seorang hakim di It Hearrenfean, adalah wanita pertama yang belajar ilmu politik. Sang ibu mengatur pertemuan politik untuk wanita, biasanya di rumahnya sendiri. SL. Mansholt masuk sekolah menengah di Groningen dan kemudian pindah ke Dèventer untuk belajar Sekolah Pertanian Tropis karena hendak menjadi petani tembakau.
 Ia pindah ke Jawa di Hindia Belanda (sekarang Indonesia) dan mulai bekerja di perkebunan teh. Ia kembali ke Belanda pada tahun 1936 karena tak betah dengan sistem kolonial. Ia ingin menjadi petani dan pindah ke Wieringermeer, sebuah polder yang direklamasi pada tahun reclaimed in 1937. Di sana, ia mulai bertani sendiri.
 Di sana, ia menjadi anggota Sociaal-Democratische Arbeiderspartij, sebagai sekretaris lokal. Ia menduduki beberapa jabatan umum untuk SDAP di Wieringermeer, termasuk wali kota sementara di sana. Pada Perang Dunia II, ia aktif dalam gerakan perlawanan terhadap Jerman Nazi. Ia membantu orang yang sedang dalam bahaya untuk bersembunyi di Wieringermeerpolder; ia mengorganisir distribusi makanan gelap untuk provinsi-provinsi di barat. Segera setelah perang, PM PvdA yang berhaluan sosialis Wim Schermerhorn memintanya menduduki jabatan menteri pertanian, perikanan, dan distribusi makanan dalam kabinetnya. Mansholt menjadi anggota termuda di kabinet itu yang baru berusia 36.

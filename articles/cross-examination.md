@@ -2,7 +2,7 @@
 title: Cross-examination
 category: Criminal procedure
 summary: In law, cross-examination is the interrogation of a witness by one's opponent. It is preceded by direct examination (known as examination-in-chief in Ireland, the United Kingdom, Australia, Canada, South Africa, India and Pakistan) and may
-tags: criminal procedure, civil procedure, evidence law, cross, examination
+tags: civil procedure, evidence law, cross, examination
 ---
 
 In law, cross-examination is the interrogation of a witness by one's opponent. It is preceded by direct examination (known as examination-in-chief in Ireland, the United Kingdom, Australia, Canada, South Africa, India and Pakistan) and may be followed by a redirect (known as re-examination in the aforementioned countries). A redirect examination, performed by the attorney or pro se individual who performed the direct examination, clarifies the witness' testimony provided during cross-examination including any subject matter raised during cross-examination but not discussed during direct examination. Recross examination addresses the witness' testimony discussed in redirect by the opponent. Depending on the judge's discretion, opponents are allowed multiple opportunities to redirect and recross examine witnesses (this may vary by jurisdiction).

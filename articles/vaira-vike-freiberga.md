@@ -1,11 +1,11 @@
 ---
 title: Vaira Vīķe-Freiberga
 category: Presiden Latvia
-summary: Vaira Vīķe-Freiberga (juga dikenal dengan Vaira Vikis-Freibergs ; lahir 1 Desember 1937 di Riga, Latvia) adalah Presiden Latvia yang keenam dan Presiden wanita pertama di Latvia.
-tags: presiden latvia, kelahiran 1937, penguasa perempuan, vaira, freiberga
+summary: Vaira Vīķe-Freiberga (juga dikenal dengan Vaira Vikis-Freibergs; lahir 1 Desember 1937 di Riga, Latvia) adalah Presiden Latvia yang keenam dan Presiden wanita pertama di Latvia.
+tags: kelahiran 1937, penguasa perempuan, vaira, freiberga
 ---
 
-Vaira Vīķe-Freiberga (juga dikenal dengan Vaira Vikis-Freibergs ; lahir 1 Desember 1937 di Riga, Latvia) adalah Presiden Latvia yang keenam dan Presiden wanita pertama di Latvia. Ia terpilih menjadi presiden pada 1999 dan terpilih kembali pada 2003. Ia digantikan Valdis Zatlers yang terpilih pada 31 Mei 2007.
+Vaira Vīķe-Freiberga (juga dikenal dengan Vaira Vikis-Freibergs; lahir 1 Desember 1937 di Riga, Latvia) adalah Presiden Latvia yang keenam dan Presiden wanita pertama di Latvia. Ia terpilih menjadi presiden pada 1999 dan terpilih kembali pada 2003. Ia digantikan Valdis Zatlers yang terpilih pada 31 Mei 2007.
 ## Biografi
 Ketika keluarganya mengungsi dari serangan Soviet pada hari akhir Perang Dunia II, ia masih berumur tujuh tahun. Perjalanannya dari Latvia sangat berbahaya, karena beberapa kapal yang melalui rute yang sama selalu gagal dan tenggelam. Keluarganya meninggalkan Latvia tahun 1944 dan hidup di beberapa negara. Setelah hidup di kamp pengungsi yang dipenuhi penyakit di Jerman, ia kemudian menetap dan bekerja di Kanada sebagai teller bank.
 Ia belajar di Universitas Toronto di Mississauga dan Universitas McGill hingga meraih gelar Ph.D bidang psikologi tahun 1965. Ia bekerja sebagai professor psikologi di Universitas Montreal dari tahun 1965-1998. Periode 1965-1998, ia menjabat sebagai Wakil Ketua Dewan Ilmu Pengetahuan Kanada dan presiden beberapa organisasi profesional di ilmu pengetahuan sosial. Ia juga aktif di lingkungan komunitas Latvia di Kanada. Sebagian besar penelitiannya terpusat pada sastra rakyat Latvia.

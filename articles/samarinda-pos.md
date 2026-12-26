@@ -2,7 +2,7 @@
 title: Samarinda Pos
 category: Surat kabar daerah di Indonesia
 summary: Samarinda Pos adalah surat kabar harian yang terbit di Kota Samarinda, Kalimantan Timur. Samarinda Pos adalah perusahaan dari kelompok usaha Kaltim Post Group, juga salah satu kelompok media Jawa Pos.
-tags: surat kabar daerah di indonesia, surat kabar di kalimantan timur, jawa pos group, samarinda
+tags: surat kabar di kalimantan timur, jawa pos group, samarinda
 ---
 
 Samarinda Pos adalah surat kabar harian yang terbit di Kota Samarinda, Kalimantan Timur. Samarinda Pos adalah perusahaan dari kelompok usaha Kaltim Post Group, juga salah satu kelompok media Jawa Pos. Samarinda Pos memiliki kantor pusat di kota Samarinda, Kalimantan Timur.

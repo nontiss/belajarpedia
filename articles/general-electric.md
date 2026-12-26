@@ -1,15 +1,15 @@
 ---
 title: General Electric
 category: Perusahaan Amerika Serikat
-summary: General Electric Company ( GE ) adalah sebuah konglomerat multinasional yang didirikan di New York dan berkantor pusat di Boston.
-tags: perusahaan amerika serikat, perusahaan fortune 500, perusahaan yang didirikan tahun 1890, general, electric
+summary: General Electric Company (GE) adalah sebuah konglomerat multinasional yang didirikan di New York dan berkantor pusat di Boston.
+tags: perusahaan fortune 500, perusahaan yang didirikan tahun 1890, general, electric
 ---
 
-General Electric Company ( GE ) adalah sebuah konglomerat multinasional yang didirikan di New York dan berkantor pusat di Boston. Hingga tahun 2018, perusahaan ini berbisnis di bidang aviasi, perawatan kesehatan, tenaga, energi terbarukan, industri digital, produksi aditif, serta modal ventura dan keuangan.
+General Electric Company (GE) adalah sebuah konglomerat multinasional yang didirikan di New York dan berkantor pusat di Boston. Hingga tahun 2018, perusahaan ini berbisnis di bidang aviasi, perawatan kesehatan, tenaga, energi terbarukan, industri digital, produksi aditif, serta modal ventura dan keuangan.
 Pada tahun 2020, GE menempati peringkat ke-33 dalam daftar Fortune 500. Pada tahun 2011, GE menempati peringkat ke-14 dalam daftar Fortune 20, tetapi sejak saat itu, performa perusahaan ini memburuk, karena profitabilitasnya juga menurun. Ada dua pegawai GE yang pernah menerima Hadiah Nobel, yakni Irving Langmuir (1932) dan Ivar Giaever (1973).
 ## Sejarah
 ## Pembentukan
-Hingga tahun 1889, Thomas Edison memiliki saham dari sejumlah perusahaan yang terkait dengan listrik, yakni Edison Lamp Company, sebuah produsen lampu asal East Newark, New Jersey; Edison Machine Works, sebuah produsen dinamo dan motor listrik besar asal Schenectady, New York; Bergmann & Company, sebuah produsen lampu listrik, soket lampu, dan perangkat pencahayaan listrik lainnya; serta Edison Electric Light Company , perusahaan pemegang paten lampu, yang keuangannya didukung oleh J. P. Morgan dan keluarga Vanderbilt.
+Hingga tahun 1889, Thomas Edison memiliki saham dari sejumlah perusahaan yang terkait dengan listrik, yakni Edison Lamp Company, sebuah produsen lampu asal East Newark, New Jersey; Edison Machine Works, sebuah produsen dinamo dan motor listrik besar asal Schenectady, New York; Bergmann & Company, sebuah produsen lampu listrik, soket lampu, dan perangkat pencahayaan listrik lainnya; serta Edison Electric Light Company, perusahaan pemegang paten lampu, yang keuangannya didukung oleh J. P. Morgan dan keluarga Vanderbilt.
 Pada tahun 1889, Drexel, Morgan & Co. yang didirikan oleh J.P. Morgan dan Anthony J. Drexel, membiayai riset Edison dan membantu menggabungkan perusahaan-perusahaan tersebut untuk membentuk Edison General Electric Company di New York pada tanggal 24 April 1889. Edison General Electric kemudian juga mengakuisisi Sprague Electric Railway & Motor Company.
 Pada tahun 1880, Gerald Waldo Hart membentuk American Electric Company di New Britain, Connecticut, yang kemudian digabung dengan Thomson-Houston Electric Company, yang dipimpin oleh Charles Coffin. Pada tahun 1887, Hart keluar dari perusahaan tersebut untuk menjadi penyelia di Edison Electric Company di Kansas City, Missouri. General Electric kemudian dibentuk pada tahun 1892 melalui penggabungan antara Edison General Electric Company asal Schenectady, New York dan Thomson-Houston Electric Company asal Lynn, Massachusetts, dengan dukungan dari Drexel, Morgan & Co. Perusahaan ini didaftarkan sebagai sebuah badan hukum di New York, dengan pabrik di Schenectady juga difungsikan sebagai kantor pusat selama beberapa tahun. Pada saat yang hampir bersamaan, Canadian General Electric dibentuk di Kanada.
 Pada tahun 1893, General Electric membeli perusahaan milik Rudolf Eickemeyer di Yonkers, New York, beserta seluruh paten dan rancangannya. Salah satu pegawai dari perusahaan tersebut adalah Charles Proteus Steinmetz. Saat baru tiba di Amerika Serikat, Steinmetz telah memublikasikan karya ilmiah di bidang histeresis magnetik dan telah mendapat pengakuan profesional dunia. Dipimpin oleh Steinmetz, perusahaan Eickemeyer telah mengembangkan transformator untuk digunakan dalam transmisi tenaga listrik, serta sejumlah perangkat mekanis dan elektrik. Steinmetz kemudian dikenal sebagai ahli rekayasa di komunitas rekayasa GE. dan tetap menjadi bagian dari bursa saham tersebut selama 122 tahun, walaupun tidak berturut-turut.
@@ -24,8 +24,8 @@ Dipimpin oleh Sanford Alexander Moss, GE beralih ke bisnis produksi turbosuperch
 - Carlson, W. Bernard. Innovation as a Social Process: Elihu Thomson and the Rise of General Electric, 1870–1900 (Cambridge: Cambridge University Press, 1991).
 - Woodbury, David O. Elihu Thomson, Beloved Scientist (Boston: Museum of Science, 1944)
 - Haney, John L. The Elihu Thomson Collection American Philosophical Society Yearbook 1944.
-- Hammond, John W. Men and Volts: The Story of General Electric , published 1941, 436 pages.
-- Mill, John M. Men and Volts at War: The Story of General Electric in World War II , published 1947.
+- Hammond, John W. Men and Volts: The Story of General Electric, published 1941, 436 pages.
+- Mill, John M. Men and Volts at War: The Story of General Electric in World War II, published 1947.
 - Irmer, Thomas. Gerard Swope. In Immigrant Entrepreneurship: German-American Business Biographies, 1720 to the Present, vol. 4, edited by Jeffrey Fear. German Historical Institute.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/General_Electric

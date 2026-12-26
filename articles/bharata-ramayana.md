@@ -1,11 +1,11 @@
 ---
 title: Bharata (Ramayana)
 category: Tokoh Ramayana
-summary: Bharata (Sanskerta: भरट; Bharaṭa ) adalah tokoh protagonis dari wiracarita Ramayana. Ia adalah putera prabu Dasarata dengan permaisuri Kekayi, dan merupakan adik Rama.
-tags: tokoh ramayana, bharata, ramayana
+summary: Bharata (Sanskerta: भरट; Bharaṭa) adalah tokoh protagonis dari wiracarita Ramayana. Ia adalah putera prabu Dasarata dengan permaisuri Kekayi, dan merupakan adik Rama.
+tags: bharata, ramayana
 ---
 
-Bharata (Sanskerta: भरट; Bharaṭa ) adalah tokoh protagonis dari wiracarita Ramayana. Ia adalah putera prabu Dasarata dengan permaisuri Kekayi, dan merupakan adik Rama. Konon Bharata adalah raja dari golongan Suryawangsa yang sangat baik dan bijaksana setelah Rama. Menurut pandangan Hindu, Bharata lahir dari aspek Sudarshana Chakra yang terletak di tangan kanan Dewa Wisnu.
+Bharata (Sanskerta: भरट; Bharaṭa) adalah tokoh protagonis dari wiracarita Ramayana. Ia adalah putera prabu Dasarata dengan permaisuri Kekayi, dan merupakan adik Rama. Konon Bharata adalah raja dari golongan Suryawangsa yang sangat baik dan bijaksana setelah Rama. Menurut pandangan Hindu, Bharata lahir dari aspek Sudarshana Chakra yang terletak di tangan kanan Dewa Wisnu.
 ## Kelahiran dan keluarga
 Bharata merupakan putera dari Kekayi, istri ketiga Raja Dasarata dari Ayodhya. Ia memiliki tiga saudara lelaki, yang sulung bernama Rama dari permaisuri Kosalya, dan yang bungsu adalah si kembar Laksmana dan Satrugna dari permaisuri Sumitra. Bersama dengan saudaranya yang lain, Bharata dididik oleh Resi Wasistha. Meskipun Ramayana mendeskripsikan bahwa keempat putera Dasarata tersebut saling menyayangi satu sama lain, umumnya Satrugna cenderung dekat dengan Bharata sementara Laksmana dekat dengan Rama. Saat Bharata dewasa, ia menikah dengan Mandawi yang merupakan saudara sepupu Sita, dan juga merupakan puteri saudara Raja Janaka yang bernama Kusadwaja. Dengan Mandawi, Bharata memiliki dua putera bernama Taksa dan Puskala.
 ## Pembuangan Rama

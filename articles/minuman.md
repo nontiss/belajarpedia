@@ -2,7 +2,7 @@
 title: Minuman
 category: Minuman
 summary: Minuman adalah cairan yang dimaksudkan untuk dikonsumsi manusia. Selain fungsi dasar mereka untuk memuaskan dahaga, minuman memainkan peran penting dalam budaya manusia.
-tags: minuman
+tags:
 ---
 
 Minuman adalah cairan yang dimaksudkan untuk dikonsumsi manusia. Selain fungsi dasar mereka untuk memuaskan dahaga, minuman memainkan peran penting dalam budaya manusia. Jenis minuman yang umum termasuk air minum biasa, susu, jus, smoothie, dan minuman-minuman bersoda. Minuman hangat tradisional termasuk kopi, teh, dan cokelat panas. Minuman berkafein yang mengandung kafein stimulan memiliki sejarah yang panjang.
@@ -16,14 +16,14 @@ Manfaat minum air putih terbagi menjadi tiga yaitu:
 - Mengatasi sembelit
 - Menjaga kesehatan jantung
 - Melancarkan pencernaan
-Selain yang disebutkan di atas, minuman juga mencakup beraneka ragam hidangan yang disajikan baik dalam acara-acara resmi, rehat atau break , ataupun acara santai, baik di rumah bersama keluarga maupun pada pertemuan-pertemuan. Setiap suku bangsa memiliki minuman khas masing-masing.
+Selain yang disebutkan di atas, minuman juga mencakup beraneka ragam hidangan yang disajikan baik dalam acara-acara resmi, rehat atau break, ataupun acara santai, baik di rumah bersama keluarga maupun pada pertemuan-pertemuan. Setiap suku bangsa memiliki minuman khas masing-masing.
 Minuman yang lazim disajikan antara lain:
 - Susu
 - Teh
 - Kopi
 - Jus
 - Cokelat
-- Anggur ( wine )
+- Anggur (wine)
 - Vodka
 ## Minuman khas Indonesia
 Minuman khas di Indonesia memiliki banyak variasi. Setiap daerah memiliki minuman khas masing-masing dan disajikan dalam dua bentuk. Ada yang disajikan selagi panas yang biasanya terdapat di daerah bersuhu dingin atau disajikan saat cuaca sedang dingin. Ada juga minuman yang disajikan menggunakan es agar menambah kesegaran dari minuman tersebut. Biasanya terdapat di daerah yang bersuhu panas atau sebagai sajian buka puasa juga saat perayaan tertentu.
@@ -79,7 +79,7 @@ Minuman khas Sulawesi Barat adalah Es Kelacin
 ## Minumah khas Sulawesi Tenggara
 Minuman khas Sulawesi Tenggara adalah Jus Patikala, Kameko, Pongasi, Konau, Ballo, Arak Mata, Ineawi atau Sagueru, O'uro dan Pine Wulele
 ## Minumah khas Sulawesi Selatan
-Minuman khas Sulawesi Selatan adalah Sarabba, Sirup Markisa , Sirup Pisang Ambon, Es Pisang Ijo dan Es Pallu Butung.
+Minuman khas Sulawesi Selatan adalah Sarabba, Sirup Markisa, Sirup Pisang Ambon, Es Pisang Ijo dan Es Pallu Butung.
 ## Minumah khas Maluku dan Maluku Utara
 Minuman khas Maluku dan Maluku Utara adalah Guraka, Sarabati, Kopi Sibu-sibu, Jus Buah Pala, Sopi dan Kopi Rarobang.
 ## Minumah khas Papua dan Papua Barat

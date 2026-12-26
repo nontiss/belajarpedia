@@ -1,11 +1,11 @@
 ---
 title: Partai Komunis Tiongkok
 category: Partai Komunis Tiongkok
-summary: Partai Komunis Tiongkok ( PKT ) adalah partai pendiri dan berkuasa Republik Rakyat Tiongkok (RRT).
-tags: partai komunis tiongkok, partai politik yang didirikan tahun 1921, perang saudara tiongkok, partai, komunis
+summary: Partai Komunis Tiongkok (PKT) adalah partai pendiri dan berkuasa Republik Rakyat Tiongkok (RRT).
+tags: partai politik yang didirikan tahun 1921, perang saudara tiongkok, partai, komunis
 ---
 
-Partai Komunis Tiongkok ( PKT ) adalah partai pendiri dan berkuasa Republik Rakyat Tiongkok (RRT). Didirikan pada tahun 1921, PKT memenangkan Perang Saudara Tiongkok melawan Kuomintang dan mengumumkan pendirian RRT di bawah kepemimpinan Mao Zedong pada Oktober 1949. Sejak saat itu, PKT telah memerintah Tiongkok dan memiliki kendali penuh atas angkatan bersenjata dan penegak hukum negara. Hingga tahun 2024, PKT memiliki lebih dari 100 juta anggota, menjadikannya partai politik terbesar kedua di dunia berdasarkan jumlah anggota.
+Partai Komunis Tiongkok (PKT) adalah partai pendiri dan berkuasa Republik Rakyat Tiongkok (RRT). Didirikan pada tahun 1921, PKT memenangkan Perang Saudara Tiongkok melawan Kuomintang dan mengumumkan pendirian RRT di bawah kepemimpinan Mao Zedong pada Oktober 1949. Sejak saat itu, PKT telah memerintah Tiongkok dan memiliki kendali penuh atas angkatan bersenjata dan penegak hukum negara. Hingga tahun 2024, PKT memiliki lebih dari 100 juta anggota, menjadikannya partai politik terbesar kedua di dunia berdasarkan jumlah anggota.
 Sejak bubarnya rezim komunis Eropa Timur pada tahun 1989–1990 dan bubarnya Uni Soviet pada tahun 1991, Partai Komunis Tiongkok telah menjalin hubungan antar partai dengan partai partai yang memimpin di negara-negara sosialis yang masih ada.
 ## Sejarah
 ## Pendirian dan sejarah awal (1921–1927)

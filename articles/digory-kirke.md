@@ -2,11 +2,11 @@
 title: Digory Kirke
 category: Karakter The Chronicles of Narnia
 summary: Digory Kirke adalah salah satu tokoh fiksi dalam cerita The Chronicles of Narnia yang ditulis oleh C. S. Lewis.
-tags: karakter the chronicles of narnia, digory, kirke
+tags: digory, kirke
 ---
 
-Digory Kirke adalah salah satu tokoh fiksi dalam cerita The Chronicles of Narnia yang ditulis oleh C. S. Lewis. Ia muncul dalam tiga buku dari tujuh buku yaitu: The Lion, the Witch and the Wardrobe , The Magician's Nephew , dan The Last Battle . Ia juga disebut dalam cerita The Voyage of the Dawn Treader .
-Dalam film The Chronicles of Narnia: The Lion, the Witch and the Wardrobe , ia diperankan sebagai Jim Broadbent.
+Digory Kirke adalah salah satu tokoh fiksi dalam cerita The Chronicles of Narnia yang ditulis oleh C. S. Lewis. Ia muncul dalam tiga buku dari tujuh buku yaitu: The Lion, the Witch and the Wardrobe, The Magician's Nephew, dan The Last Battle. Ia juga disebut dalam cerita The Voyage of the Dawn Treader.
+Dalam film The Chronicles of Narnia: The Lion, the Witch and the Wardrobe, ia diperankan sebagai Jim Broadbent.
 ## Biografi
 ## Keponakan Penyihir
 Digory Kirke adalah seorang anak kecil yang tinggal di London bersama ibunya yang sedang sakit keras, Mabel Ketterley-Kirke, serta pamannya yang aneh Andrew Ketterley dan Letitia Keterley. Sang ibu dikatakan sudah tidak ada harapan lagi untuk sembuh sementara sang ayah bertugas di India. Pada suatu hari, Digory berkenalan dengan seorang gadis sebaya bernama Polly Plummer. Mereka berdua mempunyai ketertarikan terhadap petualangan dan dengan lorong rahasia di antara atap-atap rumah mereka, mereka menemukan sebuah ruangan nyaman di loteng sebuah rumah yang tidak berpenghuni. Ternyata ruangan itu adalah milik Paman Andrew yang menginginkan Digory serta Polly mencoba cincin yang diwariskan kepadanya oleh ibu tiri Andrew. Polly menyentuh sebuah cincin dan cincin itu menghilangkannya. Dengan sedikit ancaman, Digory membawa cincin kuning untuk pergi dan hijau untuk pulang bersamanya ke Polly. Setelah bereuni di Hutan di Antara Dunia-Dunia, mereka pergi dan malah berada di negara Charn. Di negara itu, dengan rasa penasaran mereka malah membangunkan Jadis, sang penyihir yang telah membuat negara itu hancur. Dengan sedikit nalar, mereka tahu Jadis jahat dan malah membawa penyihir itu ke London dan ia membuat kekacauan. Digory dan Polly kemudian menyeret Jadis pergi ke dunia lain (dan secara tidak sengaja menyeret seorang kusir dan kudanya, potongan lampu jalan, dan Paman Andrew) yang ternyata adalah Narnia yang diciptakan oleh Aslan sang singa. Digory lalu meminta Aslan untuk menyembuhkan ibunya. Aslanpun menyuruhnya pergi ke suatu tempat dan mengambil apel ajaib. Apel itu kemudian ditanam Digory di Narnia dan memetik sebuah untuk ibunya. Kemudian ibunya sembuh.

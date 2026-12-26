@@ -1,11 +1,11 @@
 ---
 title: Al-Musta'in
 category: Kelahiran 836
-summary: Abū al-ʿAbbās Aḥmad bin Muḥammad bin Muḥammad al-Mustaʿīn bi-ʾllāh ( ; 836 – 17 Oktober 866), lebih dikenal dengan gelar pemerintahannya al-Mustaʿīn (836 – 17 Oktober 866) adalah khalifah Abbasiyah dari tahun 862 hingga 866, pada masa "Anar
-tags: kelahiran 836, kematian 866, khalifah abbasiyah, musta
+summary: Abū al-ʿAbbās Aḥmad bin Muḥammad bin Muḥammad al-Mustaʿīn bi-ʾllāh (836 – 17 Oktober 866), lebih dikenal dengan gelar pemerintahannya al-Mustaʿīn (836 – 17 Oktober 866) adalah khalifah Abbasiyah dari tahun 862 hingga 866, pada masa "Anar
+tags: kematian 866, khalifah abbasiyah, musta
 ---
 
-Abū al-ʿAbbās Aḥmad bin Muḥammad bin Muḥammad al-Mustaʿīn bi-ʾllāh ( ; 836 – 17 Oktober 866), lebih dikenal dengan gelar pemerintahannya al-Mustaʿīn (836 – 17 Oktober 866) adalah khalifah Abbasiyah dari tahun 862 hingga 866, pada masa "Anarki di Samarra". Setelah kematian Khalifah sebelumnya, al-Muntashir (yang belum menunjuk penerusnya), para pemimpin militer Turki mengadakan dewan untuk memilih penggantinya. Mereka tidak rela memiliki al-Mu'tazz atau saudara-saudaranya; jadi mereka memilih Ahmad bin Muhammad ( ), keponakan al-Mutawakkil, yang mengambil nama pemerintahan al-Mustaʿīn bi-ʾllāh ( "dia yang mencari pertolongan kepada Tuhan").
+Abū al-ʿAbbās Aḥmad bin Muḥammad bin Muḥammad al-Mustaʿīn bi-ʾllāh (836 – 17 Oktober 866), lebih dikenal dengan gelar pemerintahannya al-Mustaʿīn (836 – 17 Oktober 866) adalah khalifah Abbasiyah dari tahun 862 hingga 866, pada masa "Anarki di Samarra". Setelah kematian Khalifah sebelumnya, al-Muntashir (yang belum menunjuk penerusnya), para pemimpin militer Turki mengadakan dewan untuk memilih penggantinya. Mereka tidak rela memiliki al-Mu'tazz atau saudara-saudaranya; jadi mereka memilih Ahmad bin Muhammad, keponakan al-Mutawakkil, yang mengambil nama pemerintahan al-Mustaʿīn bi-ʾllāh ("dia yang mencari pertolongan kepada Tuhan").
 Pasukan Arab dan pasukan lain yang bermarkas di Bagdad, tidak senang dengan pilihan itu, menyerang majelis, membobol penjara, dan menjarah gudang senjata. Mereka diserang oleh tentara Turki dan Berber, dan setelah beberapa pertempuran yang mengakibatkan banyak orang tewas, mereka menyerah.
 ## Kelahiran dan latar belakang
 Ahmad bin Muhammad (bakal al-Musta'in) adalah putra pangeran Abbasiyah Muhammad bin al-Mu'tashim dan ibunya adalah seorang selir dari provinsi Sisilia yang bernama Makhariq. Al-Musta'in adalah cucu khalifah al-Mu'tashim (memerintah 833–842). Ia adalah keponakan khalifah al-Watsiq (memerintah 842–847) dan khalifah al-Mutawakkil (memerintah 847–861).

@@ -2,7 +2,7 @@
 title: Mini (mini sinetron)
 category: Sinetron Indonesia
 summary: Mini adalah serial televisi Indonesia produksi SinemArt yang ditayangkan perdana pada 10 Juni 2007 di RCTI. Serial ini disutradarai oleh O'ok Cemenk dan dibintangi oleh Paola Tobing, Mischa Chandrawinata dan Rio Reifan.
-tags: sinetron indonesia, seri sinemart, sinetron
+tags: seri sinemart, sinetron
 ---
 
 Mini adalah serial televisi Indonesia produksi SinemArt yang ditayangkan perdana pada 10 Juni 2007 di RCTI. Serial ini disutradarai oleh O'ok Cemenk dan dibintangi oleh Paola Tobing, Mischa Chandrawinata dan Rio Reifan.

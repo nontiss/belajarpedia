@@ -1,11 +1,11 @@
 ---
 title: Banjar Agung, Tulang Bawang
 category: Ensiklopedia
-summary: Banjar Agung (aksara Lampung: ) adalah sebuah kecamatan yang terletak di Kabupaten Tulang Bawang, Provinsi Lampung, Indonesia.
+summary: Banjar Agung (aksara Lampung) adalah sebuah kecamatan yang terletak di Kabupaten Tulang Bawang, Provinsi Lampung, Indonesia.
 tags: banjar, agung, tulang
 ---
 
-Banjar Agung (aksara Lampung: ) adalah sebuah kecamatan yang terletak di Kabupaten Tulang Bawang, Provinsi Lampung, Indonesia.
+Banjar Agung (aksara Lampung) adalah sebuah kecamatan yang terletak di Kabupaten Tulang Bawang, Provinsi Lampung, Indonesia.
 Kecamatan Banjar Agung merupakan wilayah dengan pertumbuhan tercepat di Kabupaten Tulang Bawang. Kecamatan ini terletak di Jalan Nasional (Jalan Raya Lintas Timur Sumatra) yang menghubungkan Kota Bandar Lampung dengan Kota Palembang.
 Keistimewaan Banjar Agung terletak pada perannya sebagai pusat perekonomian dan perdagangan terbesar di Kabupaten Tulang Bawang, yang ditandai dengan keberadaan Pasar Unit 2 Banjar Agung yang sudah dikenal secara luas.
 Saat ini, Kecamatan Banjar Agung telah berkembang pesat dan menjelma menjadi wilayah perkotaan yang modern dan dinamis.
@@ -21,7 +21,7 @@ Kecamatan Banjar Agung terbagi menjadi 11 wilayah kampung, meliputi:
 ## Ekonomi
 Terdapat tiga pusat kegiatan ekonomi di Kecamatan Banjar Agung, yaitu Pasar Unit 2 Banjar Agung, Jalan Ethanol, dan Pasar Unit 3 Banjar Agung.
 ## Pasar Unit 2
-Pasar Unit 2 terletak di Jalan Raya Lintas Timur Sumatra, Di kawasan ini berdiri puluhan pertokoan (rumah toko), pasar swalayan, rumah makan, bank, hotel, serta fasilitas penting lainnya seperti kantor Telkom , kantor POS Indonesia, dan rumah sakit. Pasar Unit 2 menjadi pusat perdagangan utama di Kecamatan Banjar Agung dan memiliki peran strategis dalam mendukung perekonomian daerah.
+Pasar Unit 2 terletak di Jalan Raya Lintas Timur Sumatra, Di kawasan ini berdiri puluhan pertokoan (rumah toko), pasar swalayan, rumah makan, bank, hotel, serta fasilitas penting lainnya seperti kantor Telkom, kantor POS Indonesia, dan rumah sakit. Pasar Unit 2 menjadi pusat perdagangan utama di Kecamatan Banjar Agung dan memiliki peran strategis dalam mendukung perekonomian daerah.
 ## Jalan Ethanol
 Jalan Ethanol merupakan salah satu pusat pertumbuhan ekonomi baru di Kecamatan Banjar Agung. Di sepanjang jalan ini terdapat puluhan pertokoan yang berjejer rapi. Jalan ini telah diperlebar menjadi empat lajur dengan pembatas jalan di tengah, menjadikannya jalur yang representatif dan nyaman bagi aktivitas perdagangan dan transportasi.
 Beberapa fasilitas penting yang berada di Jalan Ethanol antara lain bank, hotel, Puskesmas, rumah sakit, taman lapangan dan Masjid Raya. Selain itu, jalan ini juga dikenal sebagai pusat kuliner, distro, dan berbagai jenis jajanan modern, menjadikannya destinasi favorit masyarakat untuk berbelanja dan bersantai.

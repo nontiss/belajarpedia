@@ -2,7 +2,7 @@
 title: Klee Kai Alaska
 category: Ras anjing
 summary: Klee Kai Alaska adalah salah satu ras anjing jenis spitz yang dikembangkan pada tahun 1970-an sebagai anjing kompanyon menyerupai Alaskan Husky.
-tags: ras anjing, alaska
+tags: alaska
 ---
 
 Klee Kai Alaska adalah salah satu ras anjing jenis spitz yang dikembangkan pada tahun 1970-an sebagai anjing kompanyon menyerupai Alaskan Husky. Anjing ras ini memiliki sifat yang aktif, pintar, dan sesuai untuk kehidupan apartemen dengan penampilan yang mencerminkan garis keturunan anjing utara.

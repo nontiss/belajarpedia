@@ -2,7 +2,7 @@
 title: Louis Armstrong
 category: Pemusik jazz
 summary: Louis Daniel Armstrong (4 Agustus 1901 – 6 Juli 1971), dipanggil " Satchmo ", " Satch ", dan " Pops ", adalah seorang pemain terompet dan vokalis Amerika. Dia adalah salah satu tokoh paling berpengaruh di jazz.
-tags: pemusik jazz, 1000 artikel penting wikipedia, louis, armstrong
+tags: louis, armstrong
 ---
 
 Louis Daniel Armstrong (4 Agustus 1901 – 6 Juli 1971), dipanggil " Satchmo ", " Satch ", dan " Pops ", adalah seorang pemain terompet dan vokalis Amerika. Dia adalah salah satu tokoh paling berpengaruh di jazz. Kariernya berlangsung selama lima dekade dan beberapa era dalam sejarah jazz. Armstrong menerima banyak penghargaan termasuk Grammy Award untuk Penampilan Vokal Pria Terbaik atas Hello, Dolly! pada tahun 1965, serta kemenangan anumerta untuk Grammy Lifetime Achievement Award pada tahun 1972. Pengaruhnya melintasi genre musik, dengan penganugrahannya ke dalam DownBeat Jazz Hall of Fame, Rock and Roll Hall of Fame, dan National Rhythm & Blues Hall of Fame, dan lainnya.

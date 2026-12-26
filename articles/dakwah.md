@@ -1,11 +1,11 @@
 ---
 title: Dakwah
 category: Hukum Islam
-summary: Dakwah (Arab: دعوة, da‘wah ; "ajakan") adalah kegiatan yang bersifat menyeru, mengajak dan memanggil manusia untuk beriman dan taat kepada Allah sesuai dengan akidah, akhlak dan syariat Islam secara sadar dan terencana.
-tags: hukum islam, dakwah
+summary: Dakwah (Arab: دعوة, da‘wah; "ajakan") adalah kegiatan yang bersifat menyeru, mengajak dan memanggil manusia untuk beriman dan taat kepada Allah sesuai dengan akidah, akhlak dan syariat Islam secara sadar dan terencana.
+tags: dakwah
 ---
 
-Dakwah (Arab: دعوة, da‘wah ; "ajakan") adalah kegiatan yang bersifat menyeru, mengajak dan memanggil manusia untuk beriman dan taat kepada Allah sesuai dengan akidah, akhlak dan syariat Islam secara sadar dan terencana.
+Dakwah (Arab: دعوة, da‘wah; "ajakan") adalah kegiatan yang bersifat menyeru, mengajak dan memanggil manusia untuk beriman dan taat kepada Allah sesuai dengan akidah, akhlak dan syariat Islam secara sadar dan terencana.
 ## Etimologi dan terminologi
 Dakwah adalah ciri khas dari agama Islam. Keberhasilan penegakan Islam ditentukan oleh keberhasilan dakwah. Dakwah dapat dimaknai secara bahasa dan secara istilah. Dalam bahasa Arab, kata dakwah merupakan kata benda dari kata kerja da'a yad'u yang berarti panggilan, seruan, ajakan atau jamuan.
 Kata dakwah merupakan isim masdar dari kata da'a yang diartikan sebagai ajakan kepada Islam. Di dalam Al-Qur'an, kata da'a disebutkan sebanyak 5 kali, kata ya'du sebanyak 8 kali dan kata dakwah terulang sebanyak 4 kali. Dalam berbagai bentuk kata, kata-kata yang bermakna dakwah disebutkan sebanyak 203 kali di dalam Al-Qur'an.
@@ -49,14 +49,14 @@ Memasuki zaman global seperti saat sekarang ini, pola dakwah bit at-tadwin (dakw
 Keuntungan lain dari dakwah model ini tidak menjadi musnah meskipun sang dai, atau penulisnya sudah wafat. Menyangkut dakwah bit-Tadwim ini Muhammad bersabda, "Sesungguhnya tinta para ulama adalah lebih baik dari darahnya para syuhada".
 ## Dakwah melalui kebijaksanaan
 Dakwah melalui kebijaksanaan adalah menyampaikan dakwah dengan kearifan. Metode ini sesuai untuk diterapkan kepada para cendekiawan. Mereka mencari kebenaran dan mampu berpikir kritis. Karena itu, tiap persoalan yang dibahas dapat dengan mudah mereka mengerti. Dakwah dilakukan dengan pendekatan yang sedemikian rupa sehingga pihak objek dakwah mampu melaksanakan dakwah atas kemauannya sendiri, tidak merasa ada paksaan, tekanan maupun konflik. Dengan kata lain dakwah bi al-hikmah merupakan suatu metode pendekatan komunikasi dakwah yang dilakukan atas dasar persuasif.
-Dalam kitab al-Hikmah fi ad-Dakwah Ilallah Ta'ala oleh Said bin Ali bin Wahif al-Qathani diuraikan lebih jelas tentang pengertian al-Hikmah , antara lain Menurut bahasa:
+Dalam kitab al-Hikmah fi ad-Dakwah Ilallah Ta'ala oleh Said bin Ali bin Wahif al-Qathani diuraikan lebih jelas tentang pengertian al-Hikmah, antara lain Menurut bahasa:
 - Adil, ilmu, sabar, kenabian, Al-Qur'an dan Injil
 - Memperbaiki (membuat manjadi lebih baik atau pas) dan terhindar dari kerusakan
 - Ungkapan untuk mengetahui sesuatu yang utama dengan ilmu yang utama
-- Objek kebenaran ( al-haq ) yang didapat melalui ilmu dan akal
+- Objek kebenaran (al-haq) yang didapat melalui ilmu dan akal
 - Pengetahuan atau ma'rifat.
 Menurut istilah Syar'i:
-- Valid dalam perkataan dan perbuatan, mengetahui yang benar dan mengamalkannya, wara' dalam dinullah , meletakkan sesuatu pada tempatnya dan menjawab dengan tegas dan tepat.
+- Valid dalam perkataan dan perbuatan, mengetahui yang benar dan mengamalkannya, wara' dalam dinullah, meletakkan sesuatu pada tempatnya dan menjawab dengan tegas dan tepat.
 ## Dakwah kultural
 Dakwah kultural merupakan metode dakwah yang menilai penerima dakwah sebagai makhluk yang berbudaya. Kesuksesan metode dakwah kultural bergantung kepada penerimaan masyarakat budaya atas pesan-pesan yang disampaikan oleh pendakwah. Dakwah kultural digunakan pada masyarakat pedesaan. Penyetaraan keagamaan melalui dakwah kultural dibagi menjadi dua metode. Pertama, menggunakan bahasa ibu dari kaum yang didakwahi. Metode ini menggunakan pendekatan struktur dan kultur yang relevan dengan masyarakat kota. Karakteristik dakwah bersifat dinamis, rasional, dan demokratis. Sedangkan yang kedua menggunakan bahasa lisan atau bahasa tulisan. Pemilihan bahasa disesuaikan dengan pola pikir masyarakat perkotaan yang peka terhadap informasi.
 ## Dakwah partisipatif
@@ -65,7 +65,7 @@ Dakwah partisipatif adalah dakwah yanf dilakukan dengan memanfaatkan partisipasi
 ## Perilaku tolong-menolong dalam kebaikan
 Dakwah akan memperoleh kemudahan dalam pelaksanaannya melalui perilaku tolong-menolong dalam kebaikan. Karena tolong-menolong membentuk suatu hubungan keakraban di antara sesama muslim. Risalah dari Allah dan Muhammad-Nya kemudian menjadi lebih mudah untuk disampaikan akibat adanya keakraban ini.
 ## Fikih
-Ilmu yang memahami aspek hukum dan tatacara yang berkaitan dengan dakwah, sehingga para muballigh bukan saja paham tentang kebenaran Islam akan tetapi mereka juga didukung oleh kemampuan yang baik dalam menyampaikan Risalah al Islamiyah .
+Ilmu yang memahami aspek hukum dan tatacara yang berkaitan dengan dakwah, sehingga para muballigh bukan saja paham tentang kebenaran Islam akan tetapi mereka juga didukung oleh kemampuan yang baik dalam menyampaikan Risalah al Islamiyah.
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Dakwah

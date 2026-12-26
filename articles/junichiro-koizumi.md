@@ -1,11 +1,11 @@
 ---
 title: Junichirō Koizumi
 category: Kelahiran 1942
-summary: Junichiro Koizumi (小泉 純一郎 Koizumi Jun'ichirō , ) adalah seorang politikus Jepang dan Perdana Menteri Jepang ke-56 (urutan ke-89 jika menghitung setiap masa jabatan), menjabat dari tahun 2001 hingga 2006.
-tags: kelahiran 1942, perdana menteri jepang, alumni universitas keio, junichir, koizumi
+summary: Junichiro Koizumi (小泉 純一郎 Koizumi Jun'ichirō) adalah seorang politikus Jepang dan Perdana Menteri Jepang ke-56 (urutan ke-89 jika menghitung setiap masa jabatan), menjabat dari tahun 2001 hingga 2006.
+tags: perdana menteri jepang, alumni universitas keio, junichir, koizumi
 ---
 
-Junichiro Koizumi (小泉 純一郎 Koizumi Jun'ichirō , ) adalah seorang politikus Jepang dan Perdana Menteri Jepang ke-56 (urutan ke-89 jika menghitung setiap masa jabatan), menjabat dari tahun 2001 hingga 2006. Ia juga adalah Presiden Partai Demokrat Liberal Jepang dari 2001-2006.
+Junichiro Koizumi (小泉 純一郎 Koizumi Jun'ichirō) adalah seorang politikus Jepang dan Perdana Menteri Jepang ke-56 (urutan ke-89 jika menghitung setiap masa jabatan), menjabat dari tahun 2001 hingga 2006. Ia juga adalah Presiden Partai Demokrat Liberal Jepang dari 2001-2006.
 ## Kehidupan awal
 Koizumi lahir di kota Yokosuka pada 8 Januari 1942. Ia dididik di SMU Yokosuka. Untuk ilmu ekonomi, Koizumi menempuh pendidikan di Sekolah Menengah Yokosuka dan Universitas Keio. Ia memang datang dari keluarga politikus. Matajiro Koizumi (kakeknya) adalah tukang kayu yang terjun ke dunia politik dan menjadi anggota majelis rendah parlemen. Sebelum Perang Dunia II, Matajiro menjadi Menteri Pos dan Telekomunikasi. Sedang, Junya Koizumi (ayahnya) juga anggota parlemen yang kemudian menjadi Direktur Jenderal Badan Pertahanan pada zaman Perdana Menteri Hayato Ikeda (tahun 1960-an).
 Pendidikannya di University College London dijalani sangat singkat atas kematian ayahnya pada Desember 1969. Koizumi pernah membantu Takeo Fukuda sebagai sekretaris yunior. Ia harus meninggalkan rumahnya di Yokosuka pagi-pagi ke kantor Fukuda di Tokyo. Setiap hari ia menjaga pintu masuk, mengurus orang yang ingin memasukkan petisi, dan mengatur telepon. Waktu yang tersisa tak banyak untuk bisa bergaul dengan pendukung di konstituennya. Pernikahannya pada tahun 1978 berakhir dengan perceraian empat tahun kemudian 1982 akibat begitu besarnya pengabdiannya terhadap dunia politik.
@@ -28,7 +28,7 @@ Koizumi dikenal memiliki seorang sepupu di Brasil. Saat melakukan kunjungan kerj
 ## Hobi
 Koizumi adalah penggemar Richard Wagner, X Japan, dan grup musik pop Jepang Morning Musume.
 Koizumi juga merupakan penggemar komposer Finlandia Jean Sibelius. Pada 8 September 2006, ia dan Perdana Menteri Finlandia Matti Vanhanen mengunjungi rumah Sibelius, di mana Koizumi kemudian mengheningkan cipta untuk memberi hormat kepada mendiang Sibelius. Dia memiliki reproduksi naskah ketujuh simfoni karya Sibelius.
-Pada 2009, Koizumi menjadi seorang pengisi suara di sebuah film Ultraman, Mega Monster Battle: Ultra Galaxy Legend The Movie , memainkan peran sebagai Ultraman King. Koizumi sendiri menyatakan bahwa ia dibujuk oleh anak bungsunya, Shinjirō Koizumi. Karir politiknya diparodikan dalam manga seinen, Mudazumo Naki Kaikaku , yang menafsirkan kembali kehidupannya sebagai master mahjong.
+Pada 2009, Koizumi menjadi seorang pengisi suara di sebuah film Ultraman, Mega Monster Battle: Ultra Galaxy Legend The Movie, memainkan peran sebagai Ultraman King. Koizumi sendiri menyatakan bahwa ia dibujuk oleh anak bungsunya, Shinjirō Koizumi. Karir politiknya diparodikan dalam manga seinen, Mudazumo Naki Kaikaku, yang menafsirkan kembali kehidupannya sebagai master mahjong.
 ## Penghargaan
 - Grand Collar of the Order of Sikatuna, Rank of Raja (GCS) (3 Desember 2002)
 

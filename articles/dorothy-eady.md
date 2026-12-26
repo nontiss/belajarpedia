@@ -1,11 +1,11 @@
 ---
 title: Dorothy Eady
 category: Kelahiran 1904
-summary: Dorothy Louise Eady , atau yang dikenal juga sebagai Omm Sety atau Om Seti (16 Januari 1904 – 21 April 1981) adalah seorang wanita Inggris yang mengklaim dirinya sebagai reinkarnasi dengan seorang pelayan kuil Osiris pada zaman Firaun Seti
-tags: kelahiran 1904, kematian 1981, reinkarnasi, dorothy
+summary: Dorothy Louise Eady, atau yang dikenal juga sebagai Omm Sety atau Om Seti (16 Januari 1904 – 21 April 1981) adalah seorang wanita Inggris yang mengklaim dirinya sebagai reinkarnasi dengan seorang pelayan kuil Osiris pada zaman Firaun Seti
+tags: kematian 1981, reinkarnasi, dorothy
 ---
 
-Dorothy Louise Eady , atau yang dikenal juga sebagai Omm Sety atau Om Seti (16 Januari 1904 – 21 April 1981) adalah seorang wanita Inggris yang mengklaim dirinya sebagai reinkarnasi dengan seorang pelayan kuil Osiris pada zaman Firaun Seti I Mesir Kuno dari masa 1320–1200 sebelum Masehi.
+Dorothy Louise Eady, atau yang dikenal juga sebagai Omm Sety atau Om Seti (16 Januari 1904 – 21 April 1981) adalah seorang wanita Inggris yang mengklaim dirinya sebagai reinkarnasi dengan seorang pelayan kuil Osiris pada zaman Firaun Seti I Mesir Kuno dari masa 1320–1200 sebelum Masehi.
 ## Kehidupan awal
 Semua itu berawal dari sebuah tempat di London, Inggris, saat ia berusia 3 tahun. Dalam sebuah insiden, Dorothy kecil terjatuh dari lantai atas rumahnya. Ia mengalami koma dan akhirnya tim dokter yang merawatnya menjatuhkan vonis meninggal dunia. Saat itu tanda-tanda kehidupan dan seluruh organ vital Dorothy memang berhenti beraktivitas.
 Saat tubuh Dorothy akan disemayamkan, ternyata anak perempuan kecil itu tiba-tiba bangkit kembali dari kematian dalam kondisi segar bugar. Seluruh keluarga terperanjat. Namun, tak ada yang tahu bahwa sebuah pintu dimensi dari masa lalu telah terbuka dan sebuah jiwa dari masa Mesir Kuno merangsek masuk ke tubuh Dorothy kecil yang hampir kaku.
@@ -36,6 +36,6 @@ Delapan tahun kemudian di usia 77 tahun (1981), Dorothy Eady alias Omm Sety wafa
 - "A Question of Names", 1970, American Research Centre in Egypt, Newsletter 71, p. 10-15
 - "Abydos: Holy City of Ancient Egypt", 1981, with H. El Zeini
 - "Survivals from Ancient Egypt"
-- "Pharaoh: Democrat or Despot", with Hanny El Zeini, unpublished .
+- "Pharaoh: Democrat or Despot", with Hanny El Zeini, unpublished.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Dorothy_Eady

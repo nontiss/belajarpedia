@@ -1,11 +1,11 @@
 ---
 title: Muhammad Rachman
 category: Kelahiran 1971
-summary: Muhammad Rachman ( ) adalah seorang petinju asal Indonesia. Ia adalah mantan juara dunia kelas terbang mini 47,6 kilogram versi IBF dan WBA.
-tags: kelahiran 1971, petinju indonesia, juara dunia tinju kelas terbang mini, muhammad, rachman
+summary: Muhammad Rachman adalah seorang petinju asal Indonesia. Ia adalah mantan juara dunia kelas terbang mini 47,6 kilogram versi IBF dan WBA.
+tags: petinju indonesia, juara dunia tinju kelas terbang mini, muhammad, rachman
 ---
 
-Muhammad Rachman ( ) adalah seorang petinju asal Indonesia. Ia adalah mantan juara dunia kelas terbang mini 47,6 kilogram versi IBF dan WBA.
+Muhammad Rachman adalah seorang petinju asal Indonesia. Ia adalah mantan juara dunia kelas terbang mini 47,6 kilogram versi IBF dan WBA.
 ## Kehidupan awal
 Rachman adalah anak ketiga dari sembilan bersaudara dari pasangan H. Suhaimat (ayah, seorang PNS di Merauke) dan Siti Maryam (ibu, petani di Merauke). Semasa kecil, Rachman adalah seorang anak yang bandel. Berkelahi, tidur di jalan, menggelandang di pasar, bahkan pengalaman dipenjara sudah bukan hal asing bagi Rachman saat itu. Kemudian, suatu saat dia berpikir, kenapa kenakalannya tersebut tidak disalurkan lewat olahraga tinju.
 ## Karier

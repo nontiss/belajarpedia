@@ -1,11 +1,11 @@
 ---
 title: Pembalakan liar
 category: Hutan
-summary: Pembalakan liar atau penebangan liar ( ) merupakan kegiatan pemanenan, pengangkutan, pembelian, atau penjualan kayu yang dilakukan dengan melanggar hukum.
-tags: hutan, kejahatan, lingkungan, pembalakan
+summary: Pembalakan liar atau penebangan liar merupakan kegiatan pemanenan, pengangkutan, pembelian, atau penjualan kayu yang dilakukan dengan melanggar hukum.
+tags: kejahatan, lingkungan, pembalakan
 ---
 
-Pembalakan liar atau penebangan liar ( ) merupakan kegiatan pemanenan, pengangkutan, pembelian, atau penjualan kayu yang dilakukan dengan melanggar hukum. Proses penebangannya sendiri dapat bersifat ilegal, termasuk melalui cara-cara koruptif untuk memperoleh akses ke kawasan hutan; melakukan penebangan tanpa izin atau di dalam area yang dilindungi; menebang spesies pohon yang dilindungi; atau mengambil kayu melebihi batas yang telah disepakati. Pembalakan liar menjadi salah satu pendorong berbagai persoalan lingkungan, seperti deforestasi, erosi tanah, dan hilangnya keanekaragaman hayati, yang pada gilirannya dapat memicu krisis lingkungan berskala lebih besar seperti perubahan iklim serta bentuk-bentuk degradasi lingkungan lainnya.
+Pembalakan liar atau penebangan liar merupakan kegiatan pemanenan, pengangkutan, pembelian, atau penjualan kayu yang dilakukan dengan melanggar hukum. Proses penebangannya sendiri dapat bersifat ilegal, termasuk melalui cara-cara koruptif untuk memperoleh akses ke kawasan hutan; melakukan penebangan tanpa izin atau di dalam area yang dilindungi; menebang spesies pohon yang dilindungi; atau mengambil kayu melebihi batas yang telah disepakati. Pembalakan liar menjadi salah satu pendorong berbagai persoalan lingkungan, seperti deforestasi, erosi tanah, dan hilangnya keanekaragaman hayati, yang pada gilirannya dapat memicu krisis lingkungan berskala lebih besar seperti perubahan iklim serta bentuk-bentuk degradasi lingkungan lainnya.
 Tindakan ilegal juga dapat terjadi pada tahap pengangkutan, seperti pemrosesan dan ekspor kayu secara tidak sah (misalnya melalui deklarasi palsu kepada pihak bea cukai); penghindaran pajak dan biaya lain; serta upaya memperoleh sertifikasi kayu secara curang. Praktik-praktik tersebut sering disebut sebagai "pencucian kayu".
 Pembalakan liar didorong oleh berbagai faktor ekonomi, antara lain tingginya permintaan bahan baku, perampasan lahan, dan kebutuhan akan lahan penggembalaan ternak. Upaya pengaturan dan pencegahan dapat dilakukan baik dari sisi pasokan—melalui penegakan hukum yang lebih kuat terhadap perlindungan lingkungan—maupun dari sisi permintaan, seperti peningkatan regulasi perdagangan dalam industri kayu internasional.
 ## Fakta penebangan liar

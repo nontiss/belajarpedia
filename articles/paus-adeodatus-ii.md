@@ -1,13 +1,13 @@
 ---
 title: Paus Adeodatus II
 category: Pemimpin agama Katolik
-summary: Paus Adeodatus II ( 621–17 Juni 676), kadang-kadang disebut Deodatus , adalah uskup Roma dari tahun 672 hingga kematiannya pada 17 Juni 676.
-tags: pemimpin agama katolik, paus, paus italia, adeodatus
+summary: Paus Adeodatus II (621–17 Juni 676), kadang-kadang disebut Deodatus, adalah uskup Roma dari tahun 672 hingga kematiannya pada 17 Juni 676.
+tags: paus, paus italia, adeodatus
 ---
 
-Paus Adeodatus II ( 621–17 Juni 676), kadang-kadang disebut Deodatus , adalah uskup Roma dari tahun 672 hingga kematiannya pada 17 Juni 676. Ia mencurahkan sebagian besar masa kepausannya untuk memperbaiki gereja-gereja dan memerangi monotelitisme.
+Paus Adeodatus II (621–17 Juni 676), kadang-kadang disebut Deodatus, adalah uskup Roma dari tahun 672 hingga kematiannya pada 17 Juni 676. Ia mencurahkan sebagian besar masa kepausannya untuk memperbaiki gereja-gereja dan memerangi monotelitisme.
 ## Kehidupan Awal
-Adeodatus II dilahirkan di Roma, meskipun rincian tentang keluarganya dan masa mudanya sangat sedikit diketahui. Ia memilih kehidupan religius sejak usia muda dan menjadi seorang rahib di biara Benediktus . Sebagai seorang rahib, ia dikenal karena kesalehan hidupnya, kedalaman pengetahuan Alkitab, dan komitmennya terhadap doa dan pelayanan kepada sesama.
+Adeodatus II dilahirkan di Roma, meskipun rincian tentang keluarganya dan masa mudanya sangat sedikit diketahui. Ia memilih kehidupan religius sejak usia muda dan menjadi seorang rahib di biara Benediktus. Sebagai seorang rahib, ia dikenal karena kesalehan hidupnya, kedalaman pengetahuan Alkitab, dan komitmennya terhadap doa dan pelayanan kepada sesama.
 ## Pemilihan Sebagai Paus
 Adeodatus II terpilih menjadi Paus pada tahun 672, menggantikan Paus Vitalianus. Pemilihannya terjadi pada masa di mana Gereja sedang menghadapi perpecahan dalam menghadapi ajaran sesat Monotelitisme, yang mengajarkan bahwa Kristus memiliki satu kehendak ilahi saja. Gereja Roma dengan tegas menentang ajaran ini, dan Adeodatus II melanjutkan perjuangan para pendahulunya untuk mempertahankan ajaran Gereja yang ortodoks.
 ## Kepemimpinan Paus

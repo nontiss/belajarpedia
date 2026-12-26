@@ -1,11 +1,11 @@
 ---
 title: Muhammad Ardans
 category: Pegawai negeri sipil Indonesia
-summary: Muhammad Ardans ( ) adalah politikus dan Gubernur Kalimantan Timur selama dua periode, yakni antara 1988-1993 dan 1993-1998.
-tags: pegawai negeri sipil indonesia, alumni universitas gadjah mada, tokoh banjar, muhammad, ardans
+summary: Muhammad Ardans adalah politikus dan Gubernur Kalimantan Timur selama dua periode, yakni antara 1988-1993 dan 1993-1998.
+tags: alumni universitas gadjah mada, tokoh banjar, muhammad, ardans
 ---
 
-Muhammad Ardans ( ) adalah politikus dan Gubernur Kalimantan Timur selama dua periode, yakni antara 1988-1993 dan 1993-1998. Dia menggantikan Kolonel Soewandi Roestam sebagai gubernur karena Soewandi tak lagi dapat menjalankan tugasnya akibat sakit yang ia derita.
+Muhammad Ardans adalah politikus dan Gubernur Kalimantan Timur selama dua periode, yakni antara 1988-1993 dan 1993-1998. Dia menggantikan Kolonel Soewandi Roestam sebagai gubernur karena Soewandi tak lagi dapat menjalankan tugasnya akibat sakit yang ia derita.
 ## Riwayat Hidup
 ## Awal kehidupan
 Ardans lahir di Sangasanga pada tanggal 1 Maret 1936. Ia menempuh pendidikan tinggi di Fakultas Hukum Universitas Gadjah Mada (UGM) dan lulus pada tahun 1962 sebagai kandidat sarjana Ilmu Hukum. Saat menjadi mahasiswa, Ardans juga menjadi kader Gerakan Mahasiswa Nasional Indonesia (GMNI), yang kala itu berafiliasi dengan Partai Nasional Indonesia (PNI).
@@ -23,8 +23,8 @@ Pada tahun 1992 Ardans mendapatkan pengangkatan sebagai Pemangku Adat Kutai Kart
 - Bintang Veteran (dari Legiun Veteran Republik Indonesia) (1989)
 - Diangkat oleh Suku Dayak Bahau sebagai Kepala Adat Besar (1993)
 - Bintang Mahaputera Utama (dari Presiden) (1997).
-- Perwira Besar ( Grootofficier ) Orde Oranye-Nassau (dari Belanda)
-Selain itu, namanya juga diabadikan menjadi nama jalan lingkar ( ring road ) yang terletak di Kecamatan Samarinda Ulu, Kota Samarinda.
+- Perwira Besar (Grootofficier) Orde Oranye-Nassau (dari Belanda)
+Selain itu, namanya juga diabadikan menjadi nama jalan lingkar (ring road) yang terletak di Kecamatan Samarinda Ulu, Kota Samarinda.
 ## Akhir kehidupan
 Ardans sempat masuk ke RS di Jakarta selama enam hari untuk operasi kepala bagian belakang. Ardans meninggal dunia sekitar pukul 13.30 WIB di Rumah Sakit Pondok Indah, Jakarta, pada hari Selasa, 23 April 2003. Jenazahnya diterbangkan dari Jakarta pada hari itu juga sekitar pukul 17.00 WIB untuk dibawa ke rumah duka di Samarinda. Dia dimakamkan di Taman Makam Pahlawan (TMP) Kusuma Bangsa di Samarinda. Makamnya sering dikunjungi masyarakat Kalimantan Timur, terutama kader-kader Partai Golkar, sebab dia merupakan salah satu tokoh partai tersebut.
 ## Keluarga

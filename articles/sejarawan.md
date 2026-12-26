@@ -2,7 +2,7 @@
 title: Sejarawan
 category: Sejarawan
 summary: Sejarawan adalah orang yang mempelajari dan menulis mengenai masa lalu, dan dianggap sebagai narasumber tepercaya di bidang tersebut.
-tags: sejarawan, pekerjaan humaniora
+tags: pekerjaan humaniora
 ---
 
 Sejarawan adalah orang yang mempelajari dan menulis mengenai masa lalu, dan dianggap sebagai narasumber tepercaya di bidang tersebut. Sejarawan memperhatikan narasi dan penelitian yang berkelanjutan dan metodis mengenai masa lalu yang berkaitan dengan umat manusia, serta kajian semua sejarah pada masanya. Jika seorang sejarawan tertarik dengan peristiwa sebelum sejarah tertulis, dia adalah sejarawan prasejarah. Sebagian sejarawan diakui berdasarkan publikasi atau pelatihan dan pengalamannya. "Sejarawan" menjadi pekerjaan profesional pada akhir abad ke-19 setelah universitas riset bermunculan di Jerman dan wilayah lainnya.
@@ -16,7 +16,7 @@ Sejarawan akan cenderung mengurangi kebenaran sejarah ketika berkaitan dengan pe
 ## Prediksi
 Pekerjaan utama sejarawan adalam menyusun ulang peristiwa-peristiwa yang terjadi pada masa lampau. Peristiwa ini berkaitan dengan manusia. Sejarawan melakukannya dengan menggunakan metode sejarah dan historiografi. Masa lampau dari manusia dapat dijadikan sebagai sejarah jika rumusan atas pertanyaan pokok kesejarahan telah ditetapkan. Sejarawan tetap mengalami kesulitan-kesulitan dalam menetapkan sejarah. Karena kejadian-kejadian pada masa lampau sama sekali tidak dapat diceritakan sama persis seperti aslinya.
 ## Penafsiran hubungan
-Sejarawan berusaha menafsirkan mengenai apa dan bagaimana suatu peristiwa sejarah dapat terjadi. Dalam penafsiran ini, sejarawan membedakan antara yang menjadi dan yang terjadi . Sejarawan menetapkan yang menjadi dari sesuatu hal yang sifatnya berubah atau dapat muncul. Sementara yang terjadi ditetapkan berdasarkan sesuatu yang sifatnya tidak berubah.
+Sejarawan berusaha menafsirkan mengenai apa dan bagaimana suatu peristiwa sejarah dapat terjadi. Dalam penafsiran ini, sejarawan membedakan antara yang menjadi dan yang terjadi. Sejarawan menetapkan yang menjadi dari sesuatu hal yang sifatnya berubah atau dapat muncul. Sementara yang terjadi ditetapkan berdasarkan sesuatu yang sifatnya tidak berubah.
 Tiap sejarawan dapat mengisahkan sebuah peristiwa sejarah yang sama dengan kisah yang berbeda. Perbedaan ini tidak terletak pada sumber-sumber data sejarah yang digunakan. Namun, berbeda pada cara penafsiran dan penyimpulan dari sumber-sumber data sejarah tersebut.
 ## Kategorisasi
 Sejarawan dapat dikategorikan menjadi sejarawan informal dan sejarawan akademis. Sejarawan akademis disebut juga sebagai sejarawan profesional. Mereka menempuh pendidikan formal di dalam lembaga pendidikan sejarah. Ilmu yang mereka pelajari berasal dari metodologi ilmiah dan teori-teori ilmiah di bidang sejarah. Sementara sejarawan informal disebut juga sejarawan amatir. Mereka tidak menempuh pendidikan formal di dalam lembaga pendidikan sejarah. Namun, mereka menempuh pendidikan formal lain seperti hukum, eksakta atau agama. Sejarawan informal disebut sejarawan jika mereka meminati bidang ilmu sejarah. Sejarawan dari masyarakat umum juga disebut sebagai sejarawan informal.
@@ -47,16 +47,16 @@ Sejarawan profesional biasanya bekerja di perguruan tinggi, pusat kearsipan, age
 - Allison, William Henry. A guide to historical literature (1931) bibligrafi komprehensif untuk kesarjanaan sampai 1930. edisi daring
 - Barnes, Harry Elmer A history of historical writing (1962)
 - Barraclough, Geoffrey. History: Main Trends of Research in the Social and Human Sciences, (1978)
-- Bentley, Michael. ed., Companion to Historiography , Routledge, 1997, pp; 39 bab oleh ahli
+- Bentley, Michael. ed., Companion to Historiography, Routledge, 1997, pp; 39 bab oleh ahli
 - Bender, Thomas, et al. The Education of Historians for Twenty-first Century (2003) laporan oleh Committee on Graduate Education of the American Historical Association
-- Breisach, Ernst. Historiography: Ancient, Medieval and Modern , 3rd edition, 2007,
-- Boia, Lucian et al. , eds. Great Historians of the Modern Age: An International Dictionary (1991)
-- Cannon, John, et al., eds. The Blackwell Dictionary of Historians . Blackwell Publishers, 1988 .
-- Gilderhus, Mark T. History an Historiographical Introduction , 2002,
+- Breisach, Ernst. Historiography: Ancient, Medieval and Modern, 3rd edition, 2007,
+- Boia, Lucian et al., eds. Great Historians of the Modern Age: An International Dictionary (1991)
+- Cannon, John, et al., eds. The Blackwell Dictionary of Historians. Blackwell Publishers, 1988.
+- Gilderhus, Mark T. History an Historiographical Introduction, 2002,
 - Iggers, Georg G. Historiography in the 20th Century: From Scientific Objectivity to the Postmodern Challenge (2005)
-- Kelly, Boyd, ed. Encyclopedia of Historians and Historical Writing . (1999). Fitzroy Dearborn
-- Kramer, Lloyd, and Sarah Maza, eds. A Companion to Western Historical Thought Blackwell 2006. 520pp; .
-- Todd, Richard B. ed. Dictionary of British Classicists, 1500–1960 , (2004). Bristol: Thoemmes Continuum, 2004 .
+- Kelly, Boyd, ed. Encyclopedia of Historians and Historical Writing. (1999). Fitzroy Dearborn
+- Kramer, Lloyd, and Sarah Maza, eds. A Companion to Western Historical Thought Blackwell 2006. 520pp;.
+- Todd, Richard B. ed. Dictionary of British Classicists, 1500–1960, (2004). Bristol: Thoemmes Continuum, 2004.
 - Woolf D. R. A Global Encyclopedia of Historical Writing (Garland Reference Library of the Humanities) (2 vol 1998) kutipan dan pencarian teks
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sejarawan

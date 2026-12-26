@@ -1,11 +1,11 @@
 ---
 title: Andronikos II Palaiologos
 category: 1259 births
-summary: Andronikos II Palaiologos ( ; 25 March 1259 – 13 February 1332), Latinized as Andronicus II Palaeologus , reigned as Byzantine emperor from 1282 to 1328. His reign marked the beginning of the recently restored empire's final decline.
-tags: 1259 births, 1332 deaths, palaiologos dynasty, andronikos, palaiologos
+summary: Andronikos II Palaiologos (25 March 1259 – 13 February 1332), Latinized as Andronicus II Palaeologus, reigned as Byzantine emperor from 1282 to 1328. His reign marked the beginning of the recently restored empire's final decline.
+tags: 1332 deaths, palaiologos dynasty, andronikos, palaiologos
 ---
 
-Andronikos II Palaiologos ( ; 25 March 1259 – 13 February 1332), Latinized as Andronicus II Palaeologus , reigned as Byzantine emperor from 1282 to 1328. His reign marked the beginning of the recently restored empire's final decline. The Turks conquered most of Byzantium's remaining Anatolian territories, and Andronikos spent the last years of his reign fighting his own grandson in the First Palaiologan Civil War. The war ended in Andronikos' forced abdication in 1328, after which he retired to a monastery for the remainder of his life.
+Andronikos II Palaiologos (25 March 1259 – 13 February 1332), Latinized as Andronicus II Palaeologus, reigned as Byzantine emperor from 1282 to 1328. His reign marked the beginning of the recently restored empire's final decline. The Turks conquered most of Byzantium's remaining Anatolian territories, and Andronikos spent the last years of his reign fighting his own grandson in the First Palaiologan Civil War. The war ended in Andronikos' forced abdication in 1328, after which he retired to a monastery for the remainder of his life.
 ## Life
 ## Early life
 Andronikos was born on 25 March 1259, at Nicaea. He was the eldest surviving son of Michael VIII Palaiologos and Theodora Palaiologina, grandniece of John III Doukas Vatatzes.
@@ -16,7 +16,7 @@ In 1283, the first military action of Andronikos II's reign occurred, against th
 Andronikos II Palaiologos sought to resolve some of the problems facing the Byzantine Empire through diplomacy. After the death of his first wife, Anne of Hungary, he married Yolanda (renamed Irene) of Montferrat, putting an end to the Montferrat claim to the Kingdom of Thessalonica.
 Andronikos II also attempted to marry off his son and co-emperor Michael IX Palaiologos to the Latin Empress Catherine I of Courtenay, thus seeking to eliminate Western agitation for a restoration of the Latin Empire. Another marriage alliance attempted to resolve the potential conflict with Serbia in Macedonia, as Andronikos II married off his five-year-old daughter Simonis to King Stefan Milutin in 1298.
 In spite of the resolution of problems in Europe, Andronikos II was faced with the collapse of the Byzantine frontier in Asia Minor, despite the successful, but short, governorships of Alexios Philanthropenos and John Tarchaneiotes. The military victories of Philanthropenos and Tarchaneiotes against the Turks were largely dependent on a considerable contingent of Cretan escapees, or exiles from Venetian-occupied Crete, headed by Hortatzis, whom Michael VIII had repatriated to Byzantium through a treaty agreement with the Venetians ratified in 1277. Andronikos II had resettled those Cretans in the region of Meander river, the southeastern Asia Minor frontier of Byzantium with the Turks.
-After the failure of the co-emperor Michael IX to stem the Turkish advance in Asia Minor in 1302 and the disastrous Battle of Bapheus, the Byzantine government hired the Catalan Company of Almogavars (adventurers from Catalonia) led by Roger de Flor to clear Byzantine Asia Minor of the enemy. In spite of some successes, the Catalans were unable to secure lasting gains. Being more ruthless and savage than the enemy they intended to subdue, they quarrelled with Michael IX and eventually turned on their Byzantine employers after the murder of Roger de Flor in 1305. Together with a party of willing Turks they devastated Thrace, Macedonia, and Thessaly on their road to Latin occupied southern Greece. There they conquered the Duchy of Athens and Thebes. The Empire's problems were exploited by Theodore Svetoslav of Bulgaria, who defeated Michael IX and conquered much of northeastern Thrace in . The conflict ended with yet another dynastic marriage, between Michael IX's daughter Theodora and the Bulgarian emperor.
+After the failure of the co-emperor Michael IX to stem the Turkish advance in Asia Minor in 1302 and the disastrous Battle of Bapheus, the Byzantine government hired the Catalan Company of Almogavars (adventurers from Catalonia) led by Roger de Flor to clear Byzantine Asia Minor of the enemy. In spite of some successes, the Catalans were unable to secure lasting gains. Being more ruthless and savage than the enemy they intended to subdue, they quarrelled with Michael IX and eventually turned on their Byzantine employers after the murder of Roger de Flor in 1305. Together with a party of willing Turks they devastated Thrace, Macedonia, and Thessaly on their road to Latin occupied southern Greece. There they conquered the Duchy of Athens and Thebes. The Empire's problems were exploited by Theodore Svetoslav of Bulgaria, who defeated Michael IX and conquered much of northeastern Thrace in. The conflict ended with yet another dynastic marriage, between Michael IX's daughter Theodora and the Bulgarian emperor.
 Meanwhile, the Anatolian beyliks continued to penetrate Byzantine territory. Prusa fell to the Ottoman Turks in 1326, and by the end of Andronikos II's reign much of Bithynia was in the hands of Osman I and his son and heir Orhan. Karasids conquered Mysia-region with Paleokastron after 1296, Germiyan conquered Simav in 1328, Saruhan captured Magnesia in 1313, and Aydinids captured Smyrna in 1310.
 ## Military policy
 The military policy of Andronikos II was fundamentally shaped by the financial constraints of the empire he inherited from Michael VIII. The treasury was empty, and the grand designs of Michael were simply no longer achievable. Nonetheless, Andronikos attempted to continue his father's military policies to the best of his abilities.
@@ -42,14 +42,14 @@ When, in the summer of 1293, Andronikos returned from a visit to his swiftly-dwi
 ## Family
 On 8 November 1273 Andronikos II married as his first wife Anna of Hungary, daughter of Stephen V of Hungary and Elizabeth the Cuman, with whom he had two sons:
 - Michael IX Palaiologos (17 April 1277 12 October 1320).
-- Constantine Palaiologos, despotes ( 1335). Constantine was forced to become a monk by his nephew Andronikos III Palaiologos.
+- Constantine Palaiologos, despotes (1335). Constantine was forced to become a monk by his nephew Andronikos III Palaiologos.
 Anna died in 1281, and in 1284 Andronikos married Yolanda (renamed Irene), a daughter of William VII of Montferrat, with whom he had:
-- John Palaiologos ( –1308), despotēs .
+- John Palaiologos (–1308), despotēs.
 - Bartholomaios Palaiologos (born 1289), died young.
 - Theodore I, Marquis of Montferrat (1291–1338).
 - Simonis Palaiologina (1294 – after 1336), who married King Stefan Milutin of Serbia.
 - Theodora Palaiologina (born 1295), died young.
-- Demetrios Palaiologos (1297–1343), despotēs .
+- Demetrios Palaiologos (1297–1343), despotēs.
 - Isaakios Palaiologos (born 1299), died young.
 Andronikos II also had at least three illegitimate daughters:
 - Irene, who first married Ghazan, Khan of Persia, and later John II Doukas, ruler of Thessaly.

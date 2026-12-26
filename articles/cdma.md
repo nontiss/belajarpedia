@@ -1,11 +1,11 @@
 ---
 title: CDMA
 category: CDMA
-summary: Code division multiple access (disingkat CDMA ; ) adalah sebuah bentuk multipleksan (bukan sebuah skema pemodulasian) dan sebuah metode akses secara bersama yang membagi kanal tidak berdasarkan waktu (seperti pada TDMA) atau frekuensi (sepe
-tags: cdma
+summary: Code division multiple access (disingkat CDMA) adalah sebuah bentuk multipleksan (bukan sebuah skema pemodulasian) dan sebuah metode akses secara bersama yang membagi kanal tidak berdasarkan waktu (seperti pada TDMA) atau frekuensi sepe
+tags:
 ---
 
-Code division multiple access (disingkat CDMA ; ) adalah sebuah bentuk multipleksan (bukan sebuah skema pemodulasian) dan sebuah metode akses secara bersama yang membagi kanal tidak berdasarkan waktu (seperti pada TDMA) atau frekuensi (seperti pada FDMA), tetapi dengan cara mengkodekan data dengan sebuah kode khusus yang diasosiasikan dengan tiap kanal yang ada dan menggunakan sifat-sifat interferensi konstruktif dari kode-kode khusus itu untuk melakukan pemultipleksan..
+Code division multiple access (disingkat CDMA) adalah sebuah bentuk multipleksan (bukan sebuah skema pemodulasian) dan sebuah metode akses secara bersama yang membagi kanal tidak berdasarkan waktu (seperti pada TDMA) atau frekuensi (seperti pada FDMA), tetapi dengan cara mengkodekan data dengan sebuah kode khusus yang diasosiasikan dengan tiap kanal yang ada dan menggunakan sifat-sifat interferensi konstruktif dari kode-kode khusus itu untuk melakukan pemultipleksan..
 Dalam perkembangan teknologi telekomunikasi telepon seluler terutama yang berkaitan dengan generasi ketiga (3G), CDMA menjadi teknologi pilihan masa depan yang memudahkan hubungan jarak jauh.
 ## Kelebihan
 Teknologi CDMA sendiri memiliki berbagai keuntungan jika diaplikasikan dalam sistem seluler. Keuntungan-keuntungan tersebut antara lain:
@@ -18,15 +18,15 @@ Teknologi CDMA sendiri memiliki berbagai keuntungan jika diaplikasikan dalam sis
 ## Penggunaan di dalam telepon bergerak
 Sejumlah istilah yang berbeda digunakan untuk mengacu pada penerapan CDMA. Standar pertama yang diprakarsai oleh QUALCOMM dikenal sebagai IS-95, IS mengacu pada sebuah Standar Interim dari Asosiasi Industri Telekomunikasi (Telecommunications Industry Association, TIA) yang terakreditasi oleh "American National Standards Institute" (ANSI). IS-95 sering disebut sebagai 2G atau seluler generasi kedua. Merk dagang cdmaOne dari QUALCOMM juga digunakan untuk menyebut standar 2G CDMA.
 Setelah beberapa kali revisi, IS-95 digantikan oleh standar IS-2000. Standar ini diperkenalkan untuk memenuhi beberapa kriteria yang ada dalam spesifikasi IMT-2000 untuk 3G, atau seluler generasi ketiga. Standar ini juga disebut sebagai 1xRTT yang secara sederhana berarti "1 times Radio Transmission Technology" yang mengindikasikan bahwa IS-2000 menggunakan kanal bersama 1.25-MHz sebagaimana yang digunakan standar IS-95 yang asli. Suatu skema terkait yang disebut 3xRTT menggunakan tiga kanal pembawa 1.25-MHz menjadi sebuah lebar pita 3.75-MHz yang memungkinkan laju letupan data (data burst rates) yang lebih tinggi untuk seorang pengguna individual, tetapi skema 3xRTT belum digunakan secara komersial. Yang terbaru, QUALCOMM telah memimpin penciptaan teknologi baru berbasis CDMA yang dinamakan 1xEV-DO, atau IS-856, yang mampu menyediakan laju transmisi paket data yang lebih tinggi seperti yang dipersyaratkan oleh IMT-2000 dan diinginkan oleh para operator jaringan nirkabel.
-System CDMA QUALCOMM meliputi sinyal waktu yang sangat akurat (biasanya mengacu pada sebuah receiver GPS pada stasiun pusat sel ("cell base station"), sehingga jam berbasis telepon seluler CDMA adalah jenis jam radio yang semakin populer untuk digunakan pada jaringan komputer.
+System CDMA QUALCOMM meliputi sinyal waktu yang sangat akurat biasanya mengacu pada sebuah receiver GPS pada stasiun pusat sel ("cell base station"), sehingga jam berbasis telepon seluler CDMA adalah jenis jam radio yang semakin populer untuk digunakan pada jaringan komputer.
 Keuntungan utama menggunakan sinyal telepon seluler CDMA untuk keperluan jam referensi adalah bahwa mereka akan bekerja lebih baik di dalam bangunan, sehingga menghilangkan kebutuhan untuk memasang sebuah antena GPS di luar bangunan.
 Yang juga sering dikacaukan dengan CDMA adalah W-CDMA. Teknik CDMA digunakan sebagai prinsip dari antarmuka udara W-CDMA, dan antarmuka udara W-CDMA digunakan di dalam Standar 3G global UMTS dan standar 3G Jepang FOMA, oleh NTT DoCoMo and Vodafone; tetapi bagaimanapun, keluarga standar CDMA (termasuk cdmaOne dan CDMA2000) tidaklah compatible dengan keluarga standar W-CDMA.
 Aplikasi penting lain daripada CDMA, mendahului dan seluruhnya berbeda dengan seluler CDMA, adalah Global Positioning System, GPS.
 ## Detail teknis 123
 ## Dasar Matematis
-CDMA menggunakan orthogonality sebagai inti dari kandungan matematisnya. Misal kita menampilkan sinyal data sebagai vector. Sebagai contoh, rangkaian biner "1011" akan diwakili oleh vektor (1, 0, 1, 1). Kita bisa memberi nama kepada vektor ini, dengan memakai huruf tebal, misal a . Kita juga bisa memakai operasi pada vektor-vektor ini, diketahui sebagai dot product, untuk "mengalikan" vektor-vektor, dengan cara menjumlahkan hasil dari masing2 komponen. Sebagai contoh, dot product dari (1, 0, 1, 1) dan (1, -1, -1, 0) menghasilkan (1)(1)+(0)(-1)+(1)(-1)+(1)(0)=1+-1=0. Di mana dot product dari vector a dan b adalah 0, kita bisa mengatakan dua vektor ini adalah orthogonal .
-Hasil dot memiliki beberapa sifat, dan salah satunya akan menolong kita memahami bagaimana CDMA bekerja. Untuk vektor-vektor a , b , c :
-Akar pangkat dua dari a . a adalah bilangan real , dan ini sangat penting. Kita bisa menulis
+CDMA menggunakan orthogonality sebagai inti dari kandungan matematisnya. Misal kita menampilkan sinyal data sebagai vector. Sebagai contoh, rangkaian biner "1011" akan diwakili oleh vektor (1, 0, 1, 1). Kita bisa memberi nama kepada vektor ini, dengan memakai huruf tebal, misal a. Kita juga bisa memakai operasi pada vektor-vektor ini, diketahui sebagai dot product, untuk "mengalikan" vektor-vektor, dengan cara menjumlahkan hasil dari masing2 komponen. Sebagai contoh, dot product dari (1, 0, 1, 1) dan (1, -1, -1, 0) menghasilkan (1)(1)+(0)(-1)+(1)(-1)+(1)(0)=1+-1=0. Di mana dot product dari vector a dan b adalah 0, kita bisa mengatakan dua vektor ini adalah orthogonal.
+Hasil dot memiliki beberapa sifat, dan salah satunya akan menolong kita memahami bagaimana CDMA bekerja. Untuk vektor-vektor a, b, c:
+Akar pangkat dua dari a. a adalah bilangan real, dan ini sangat penting. Kita bisa menulis
 Asumsi vektor2 a dan b adalah orthogonal. Maka:
 ## Implementasi
 Misalkan sekarang kita memiliki satu set vektor yang saling ortogonal satu sama lain. Biasanya vektor ini khusus dibuat untuk kemudahan decoding - mereka adalah kolom atau baris dari matriks Walsh yang dibangun dari fungsi Walsh - tetapi tegas secara matematis batasan hanya pada vektor ini adalah bahwa mereka ortogonal. Contoh fungsi ortogonal ditampilkan dalam gambar di sebelah kanan. Sekarang, bergaul dengan satu pengirim vektor dari himpunan ini, katakanlah v, yang disebut kode chip. Associate angka nol dengan vektor-v, dan satu digit dengan vektor v. Sebagai contoh, jika v = (1, -1), maka vektor biner (1, 0, 1, 1) akan sesuai dengan (1, -1, -1,1,1, -1,1, -1). Untuk keperluan artikel ini, kita sebut dibangun ini vektor vektor yang ditransmisikan.
@@ -46,7 +46,7 @@ Apabila handphone CDMA menjelajah melalui jaringan, ia mengenali offset PN dari 
 Begitu juga,jika sebuah sinyal sel melemah,maka handset akan secara langsung diputus hubungannya. Dalam hal ini, handset dapat bergerak dari sel ke sel dan menambah dan membuang jika diperlukan dengan tujuan untuk menjaga call hingga tanpa memutuskan hubungan.
 Dalam praktiknya,ada batasan-batasan frekuensi, sering antara sinyal pembawa yang berbeda atau sub-jaringan. Pada keadaan ini, handset CDMA akan menggunakan jalan yang sama seperti dalam TDMA atau analog dan menjalankan sebuah perpindahan yang ekstrem di mana hal ini akan memutus hubungan dan mencoba mengambil frekuensi baru di mana ia baru saja mati.
 ## Fitur CDMA
-- Sinyal pesan pita sempit (narrowband) akan digandakan dengan penyebaran sinyal pita lebar ( wideband ) atau pseudonoise code
+- Sinyal pesan pita sempit (narrowband) akan digandakan dengan penyebaran sinyal pita lebar (wideband) atau pseudonoise code
 - Setiap pengguna mempunyai kode pseudonoise (PN) sendiri-sendiri.
 - Soft capacity limit: performansi sistem akan berubah untuk semua pengguna begitu jumlah pengguna meningkat.
 - Near-far problem (masalah dekat-jauh)

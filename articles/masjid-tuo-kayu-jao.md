@@ -2,7 +2,7 @@
 title: Masjid Tuo Kayu Jao
 category: Masjid di Kabupaten Solok
 summary: Masjid Nurul Islam Koto Kayu Jao adalah salah satu masjid tertua di Indonesia yang terletak di Jorong Kayu Jao, Nagari Batang Barus, Kecamatan Gunung Talang, Kabupaten Solok, Sumatera Barat.
-tags: masjid di kabupaten solok, masjid
+tags: masjid
 ---
 
 Masjid Nurul Islam Koto Kayu Jao adalah salah satu masjid tertua di Indonesia yang terletak di Jorong Kayu Jao, Nagari Batang Barus, Kecamatan Gunung Talang, Kabupaten Solok, Sumatera Barat. Masjid ini diperkirakan merupakan peninggalan abad ke-17 dan menjadi masjid tertua di Kabupaten Solok.

@@ -2,18 +2,18 @@
 title: Zhang Fei
 category: Tokoh Zaman Tiga Negara
 summary: Zhang Fei (Hanzi: 張飛; wafat 221 M), nama gaya Yide (益德), adalah seorang jenderal militer terkenal dari akhir Dinasti Han dan periode Tiga Kerajaan di Tiongkok.
-tags: tokoh zaman tiga negara, marga zhang, tokoh militer tiongkok, zhang
+tags: marga zhang, tokoh militer tiongkok, zhang
 ---
 
 Zhang Fei (Hanzi: 張飛; wafat 221 M), nama gaya Yide (益德), adalah seorang jenderal militer terkenal dari akhir Dinasti Han dan periode Tiga Kerajaan di Tiongkok. Ia adalah salah satu dari "Lima Jenderal Macan" dari negara Shu Han, yang dipimpin oleh Liu Bei.
 Zhang Fei dikenal karena keberanian, kekuatan, dan kesetiaannya kepada Liu Bei, serta persahabatannya dengan Guan Yu. Namun, ia juga memiliki sifat temperamental yang sering memengaruhi hubungannya dengan pasukan dan pejabat bawahannya.
 ## Kehidupan Awal
-Informasi tentang kehidupan awal Zhang Fei relatif sedikit. Ia berasal dari Zhuo County (涿郡), di wilayah modern Zhuozhou, Provinsi Hebei. Zhang Fei dideskripsikan sebagai seseorang yang memiliki kekuatan fisik luar biasa sejak muda. Ia bergabung dengan Liu Bei sejak masa awal pemberontakan melawan Pemberontakan Serban Kuning pada akhir Dinasti Han. Zhang Fei segera menjadi salah satu sekutu terdekat Liu Bei bersama Guan Yu, membentuk ikatan persaudaraan yang terkenal melalui sumpah di Taman Persik ( Taoyuan Jieyi ).
+Informasi tentang kehidupan awal Zhang Fei relatif sedikit. Ia berasal dari Zhuo County (涿郡), di wilayah modern Zhuozhou, Provinsi Hebei. Zhang Fei dideskripsikan sebagai seseorang yang memiliki kekuatan fisik luar biasa sejak muda. Ia bergabung dengan Liu Bei sejak masa awal pemberontakan melawan Pemberontakan Serban Kuning pada akhir Dinasti Han. Zhang Fei segera menjadi salah satu sekutu terdekat Liu Bei bersama Guan Yu, membentuk ikatan persaudaraan yang terkenal melalui sumpah di Taman Persik (Taoyuan Jieyi).
 ## Peran dalam Perang
 ## Pertempuran Melawan Pemberontakan Serban Kuning
 Zhang Fei pertama kali menunjukkan keberaniannya selama kampanye melawan Pemberontakan Serban Kuning. Ia bertempur di bawah komando Liu Bei, yang saat itu masih seorang pejabat kecil. Keberaniannya membantu membangun reputasi Liu Bei di kalangan rakyat.
 ## Periode Pelarian Liu Bei
-Ketika Liu Bei terusir dari wilayah bawahannya oleh Cao Cao, Zhang Fei tetap setia. Pada salah satu insiden terkenal, Zhang Fei berhasil menahan pasukan Cao Cao di Jembatan Changban ( Changban Qiao ). Ia dilaporkan berdiri di atas jembatan, mengintimidasi pasukan Cao Cao dengan seruan kerasnya hingga pasukan musuh mundur, meskipun ia berada dalam posisi kalah jumlah.
+Ketika Liu Bei terusir dari wilayah bawahannya oleh Cao Cao, Zhang Fei tetap setia. Pada salah satu insiden terkenal, Zhang Fei berhasil menahan pasukan Cao Cao di Jembatan Changban (Changban Qiao). Ia dilaporkan berdiri di atas jembatan, mengintimidasi pasukan Cao Cao dengan seruan kerasnya hingga pasukan musuh mundur, meskipun ia berada dalam posisi kalah jumlah.
 ## Perang Melawan Sun Quan dan Cao Cao
 Zhang Fei juga berperan penting dalam sejumlah pertempuran melawan musuh Shu Han, termasuk Sun Quan dan Cao Cao. Salah satu perannya yang paling signifikan adalah membantu menaklukkan wilayah Hanzhong, yang menjadi benteng strategis negara Shu.
 ## Perencanaan Ekspansi di Sichuan

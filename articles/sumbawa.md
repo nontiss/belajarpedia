@@ -24,7 +24,7 @@ Bahasa Indonesia dipakai secara luas di Sumbawa.
 ## Menuju ke sini
 Sumbawa dianggap tempat yang agak jauh bahkan menurut standar Indonesia, serta perjalanan darat-dan-laut dari Bali memakan waktu 15 jam dimulai dari Singaraja, Bali, dan berakhir di Poto Tano, pelabuhan di sisi barat Sumbawa.
 ## Dengan pesawat
-Hanya kota Sumbawa Besar ( ) di sisi barat pulau dan Bima ( ) di sisi timur pulau yang memiliki layanan udara reguler. Transnusa terbang ke kedua kota tersebut dari Denpasar (Bali) dan Lombok sekitar empat kali seminggu. Sekongkang juga memiliki bandara, tetapi penerbangan dihentikan sampai waktu yang tidak ditentukan setelah sebuah maskapai penerbangan kecil bernama Tropical Air berhenti beroperasi.
+Hanya kota Sumbawa Besar di sisi barat pulau dan Bima di sisi timur pulau yang memiliki layanan udara reguler. Transnusa terbang ke kedua kota tersebut dari Denpasar (Bali) dan Lombok sekitar empat kali seminggu. Sekongkang juga memiliki bandara, tetapi penerbangan dihentikan sampai waktu yang tidak ditentukan setelah sebuah maskapai penerbangan kecil bernama Tropical Air berhenti beroperasi.
 ## Dengan feri
 Untuk sampai ke Sumbawa dari Bali, kebanyakan orang naik feri dari Bali ke Lombok. Perjalanan darat ke pelabuhan timur di Lombok (Labuhan Lombok) dan kemudian naik feri lagi ke Sumbawa, berakhir di Poto Tano.
 Di arah lain, ada feri dari Labuanbajo, Flores menuju Sape. Tapi feri ini tidak pergi setiap hari dan Anda mungkin harus menunggu beberapa hari.

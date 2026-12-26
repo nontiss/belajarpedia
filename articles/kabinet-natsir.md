@@ -2,7 +2,7 @@
 title: Kabinet Natsir
 category: Kabinet Indonesia
 summary: Kabinet Natsir adalah kabinet pertama yang dibentuk setelah pembubaran negara Republik Indonesia Serikat, dan kembali menjadi Negara Kesatuan Republik Indonesia.
-tags: kabinet indonesia, pendirian tahun 1950 di indonesia, pembubaran tahun 1951 di indonesia, kabinet, natsir
+tags: pendirian tahun 1950 di indonesia, pembubaran tahun 1951 di indonesia, kabinet, natsir
 ---
 
 Kabinet Natsir adalah kabinet pertama yang dibentuk setelah pembubaran negara Republik Indonesia Serikat, dan kembali menjadi Negara Kesatuan Republik Indonesia. Kabinet ini diumumkan pada 22 Agustus 1950 dan bertugas sejak 7 September 1950 hingga 21 Maret 1951.

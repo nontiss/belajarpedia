@@ -1,11 +1,11 @@
 ---
 title: Rendra Kresna
 category: Tokoh Jawa Timur
-summary: Rendra Kresna ( ) adalah seorang politikus yang pernah menjabat sebagai Wakil Bupati Malang periode 2005–2010 dan Bupati Malang selama dua periode, yakni 2010–2015 dan 2016–2021.
-tags: tokoh jawa timur, tokoh dari pamekasan, tokoh malang, rendra, kresna
+summary: Rendra Kresna adalah seorang politikus yang pernah menjabat sebagai Wakil Bupati Malang periode 2005–2010 dan Bupati Malang selama dua periode, yakni 2010–2015 dan 2016–2021.
+tags: tokoh dari pamekasan, tokoh malang, rendra, kresna
 ---
 
-Rendra Kresna ( ) adalah seorang politikus yang pernah menjabat sebagai Wakil Bupati Malang periode 2005–2010 dan Bupati Malang selama dua periode, yakni 2010–2015 dan 2016–2021. Ia pertama kali dilantik pada 26 Oktober 2010, menggantikan Sujud Pribadi yang telah mengakhiri masa jabatannya.
+Rendra Kresna adalah seorang politikus yang pernah menjabat sebagai Wakil Bupati Malang periode 2005–2010 dan Bupati Malang selama dua periode, yakni 2010–2015 dan 2016–2021. Ia pertama kali dilantik pada 26 Oktober 2010, menggantikan Sujud Pribadi yang telah mengakhiri masa jabatannya.
 Berpasangan dengan Sanusi, dia kembali maju untuk posisi yang sama di Pilkada Malang 2015 yang dilaksanakan pada 9 Desember 2015 yang lalu.
 ## Karier
 Rendra menjabat sebagai Ketua DPD Golkar Kabupaten Malang sejak 2004 hingga 2016. Selama di Golkar, Rendra pernah menjadi anggota DPRD Kabupaten Malang sejak 1997 sampai 2005. dan pada 2005–2010 menjadi Wakil Bupati Malang. Setelah itu, pada 2010–2015 terpilih menjadi Bupati Malang untuk periode pertama. Rendra Kresna terpilih lagi menjadi Bupati Malang untuk periode 2016–2021 dengan wakilnya Sanusi. Saat Pilkada Serentak 2015, Rendra mendapatkan dukungan dari 9 partai politik, yaitu Partai Golkar, Gerindra, Partai Demokrat, PAN, PKB, PPP, PKS, Nasdem dan Hanura. Sejak 14 Agustus 2016, Rendra resmi hengkang dari Partai Golkar dan dilantik menjadi Ketua DPW Partai Nasdem Jawa Timur oleh Surya Paloh. menggantikan Hasan Aminuddin. dan yang terakhir adalah RK Menjadi tersangka kasus Korupsi DAK Tahun 2011 Demi membayar Dana pencalonnya sebagai Bupati Kabupaten Malang.

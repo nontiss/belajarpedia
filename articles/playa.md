@@ -1,13 +1,13 @@
 ---
 title: Playa
 category: Geografi
-summary: Playa (berasal dari bahasa Spanyol playa yang berarti 'pantai'; juga disebut dataran alkali ) adalah dasar danau yang kering, sebuah danau endorheic.
-tags: geografi, playa
+summary: Playa (berasal dari bahasa Spanyol playa yang berarti 'pantai'; juga disebut dataran alkali) adalah dasar danau yang kering, sebuah danau endorheic.
+tags: playa
 ---
 
-Playa (berasal dari bahasa Spanyol playa yang berarti 'pantai'; juga disebut dataran alkali ) adalah dasar danau yang kering, sebuah danau endorheic. Pada beberapa daerah lain seperti Llano Estacado dan bagian lain dari daerah Southern High Plains di Amerika Serikat dan Tangerang, Playa mengacu pada "Danau Playa", yaitu dataran rendah kecil yang bersifat musiman.
+Playa (berasal dari bahasa Spanyol playa yang berarti 'pantai'; juga disebut dataran alkali) adalah dasar danau yang kering, sebuah danau endorheic. Pada beberapa daerah lain seperti Llano Estacado dan bagian lain dari daerah Southern High Plains di Amerika Serikat dan Tangerang, Playa mengacu pada "Danau Playa", yaitu dataran rendah kecil yang bersifat musiman.
 ## Terbentuknya playa
-Proses terbentuknya Playa dimulai oleh air yang membawa berbagai mineral mengalir kedataran rendah berupa danau yang terkurung oleh daratan tinggi di sekitarnya. Apabila air yang masuk ke dalam danau amat sedikit sementara kecepatan penguapan (evaporasi) di daerah tersebut sangat tinggi, air akan menguap dengan cepat dan meninggalkan mineral-mineral garam di permukaan danau tersebut, akibatnya terbentuklah sebuah playa .
+Proses terbentuknya Playa dimulai oleh air yang membawa berbagai mineral mengalir kedataran rendah berupa danau yang terkurung oleh daratan tinggi di sekitarnya. Apabila air yang masuk ke dalam danau amat sedikit sementara kecepatan penguapan (evaporasi) di daerah tersebut sangat tinggi, air akan menguap dengan cepat dan meninggalkan mineral-mineral garam di permukaan danau tersebut, akibatnya terbentuklah sebuah playa.
 ## Tumbuhan pada playa
 Dataran tersebut terdiri atas butiran-butiran sedimen yang tercampur garam alkali. Permukaan dataran tersebut secara umum sangat kering, keras dan licin dalam musim panas, tetapi basah dan sangat lembut dalam bulan-bulan musim dingin. Pada playa tidak terdapat tumbuh-tumbuhan, tetapi pada musim dingin dapat ditumbuhi oleh tanaman shadscale dan saltbrush yang mampu menolerir kadar garam sehingga penyediakan semacam kebutuhan makanan dalam musim dingin bagi kehidupan hewan-hewan pemakan tumbuhan.
 ## Pengaruh air pada playa

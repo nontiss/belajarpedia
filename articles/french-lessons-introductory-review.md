@@ -20,19 +20,19 @@ In French, “il est” is used to express the time; though it would literally t
 - The days of the week are not capitalized in French.
 - For phrases relating to the day of the week, see the phrasebook.
 Notes:
-- What day is it today? is equivalent to Quel jour sommes-nous ? .
-- Quel jour sommes-nous ? can be answered with Nous sommes... , C'est... or On est... (last two are less formal).
-- Nous sommes... is not used with hier , aujourd’hui , or demain . C'était (past) or C'est (present/future) must be used accordingly.
+- What day is it today? is equivalent to Quel jour sommes-nous?.
+- Quel jour sommes-nous? can be answered with Nous sommes..., C'est... or On est... (last two are less formal).
+- Nous sommes... is not used with hier, aujourd’hui, or demain. C'était (past) or C'est (present/future) must be used accordingly.
 ## V: The months of the year
 ## V: Relative date and time
 ## V: Seasons
 ## =
-Bien... is an adverb meaning well . Its adjective equivalent is bon(ne) , which means good . Since je vais , meaning I go , uses an action verb,
-the adverb bien is used. In English, I'm good, which uses the linking verb am , is followed by an adjective rather than an adverb.
+Bien... is an adverb meaning well. Its adjective equivalent is bon(ne), which means good. Since je vais, meaning I go, uses an action verb,
+the adverb bien is used. In English, I'm good, which uses the linking verb am, is followed by an adjective rather than an adverb.
 Est-ce que... doesn't mean anything (like the Spanish upside down question mark) and is used to start a question.
-This can be used in a similar manner to do in English. Instead of You want it? , one can say Do you want it?
-chez... is a preposition meaning at the house of... . Chez moi is used to say at my place . Chez [ name ] is used to say at [ name s] place .
-on... can mean we or one .
+This can be used in a similar manner to do in English. Instead of You want it?, one can say Do you want it?
+chez... is a preposition meaning at the house of.... Chez moi is used to say at my place. Chez [ name ] is used to say at [ name s] place.
+on... can mean we or one.
 Review
 
 Sumber: Wikibooks Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikibooks.org/wiki/French/Lessons/Introductory/Review

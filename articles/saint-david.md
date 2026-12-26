@@ -1,11 +1,11 @@
 ---
 title: Saint David
 category: Saint David
-summary: David ( ; ; ) was a Welsh Christian prelate who served as Bishop of Mynyw during the 6th century. He is the patron saint of Wales.
-tags: saint david, 589 deaths, 6th-century welsh bishops, saint, david
+summary: David was a Welsh Christian prelate who served as Bishop of Mynyw during the 6th century. He is the patron saint of Wales.
+tags: 589 deaths, 6th-century welsh bishops, saint, david
 ---
 
-David ( ; ; ) was a Welsh Christian prelate who served as Bishop of Mynyw during the 6th century. He is the patron saint of Wales.
+David was a Welsh Christian prelate who served as Bishop of Mynyw during the 6th century. He is the patron saint of Wales.
 David was a native of Wales, and tradition has preserved a large amount of detail about his life. His birth date, however, is uncertain: suggestions range from 462 to 512. He is traditionally believed to be the son of Non and the grandson of Ceredig ap Cunedda, king of Ceredigion. The Welsh annals placed his death 569 years after the birth of Christ, but Phillimore's dating revised this to 601.
 ## Hagiography
 Many of the traditional tales about David are found in the Buchedd Dewi ("Life of David"), a hagiography written by Rhygyfarch around 1090. Rhygyfarch claimed it was based on documents found in the cathedral archives. Modern historians are sceptical of some of its claims: one of Rhygyfarch's aims was to establish some independence for the Welsh church, which had refused the Roman rite until the 8th century and now sought a metropolitan status equal to that of Canterbury (this may apply to the supposed pilgrimage to Jerusalem where he is said to have been anointed as an archbishop by the patriarch).
@@ -20,7 +20,7 @@ David was buried at St David's Cathedral at St Davids, Pembrokeshire, where his 
 ## Veneration
 David was officially recognised at the Holy See by Pope Callixtus II in 1120, thanks to the work of Bernard, Bishop of St David's. Music for his Liturgy of the Hours has been edited by O. T. Edwards in Matins, Lauds and Vespers for St David's Day: the Medieval Office of the Welsh Patron Saint in National Library of Wales MS 20541 E (Cambridge, 1990). David was also canonized by the Eastern Orthodox Church at an unknown date.
 Over 50 churches in South Wales were dedicated to him in pre-Reformation days. one near Wayne, Pennsylvania, and a Saint David of Wales Episcopal Church in Portland, Oregon.
-In the 2004 edition of the Roman Martyrology, David is listed under 1 March with the Latin name Dávus . He is recognised as bishop of Menevia in Wales who governed his monastery following the example of the Eastern Fathers. Through his leadership, many monks went forth to evangelise Wales, Ireland, Cornwall and Armorica (Brittany and surrounding provinces).
+In the 2004 edition of the Roman Martyrology, David is listed under 1 March with the Latin name Dávus. He is recognised as bishop of Menevia in Wales who governed his monastery following the example of the Eastern Fathers. Through his leadership, many monks went forth to evangelise Wales, Ireland, Cornwall and Armorica (Brittany and surrounding provinces).
 The restored Shrine of Saint David was unveiled and rededicated by the Right Reverend Wyn Evans, Bishop of St David's, at a Choral Eucharist on Saint David's Day, 2012.
 A broadside ballad published around 1630 claimed that the Welsh wore a leek in their hats to commemorate a battle fought on St David's Day. So as to recognise friend from foe, the Welsh had pulled up leeks from a garden and put them in their hats, before going on to win the battle.
 Saint David is usually represented standing on a hill with a dove on his shoulder.
@@ -28,7 +28,7 @@ Saint David is usually represented standing on a hill with a dove on his shoulde
 He was not explicitly named by contemporary sources although David may have been criticised without being named by Gildas the first explicit reference is in the Irish Martyrology of Tallaght in the early ninth century.
 David's popularity in Wales is shown by the Armes Prydein of around 930, a poem which prophesied that in the future, when all might seem lost, the Cymry (Welsh people) would unite behind the standard of David to defeat the English; " A lluman glân Dewi a ddyrchafant " ("And they will raise the pure banner of Dewi").
 David is said to have played a role in spreading Christianity on the continent, inspiring numerous place names in Brittany including Saint-Divy, Saint-Yvi and Landivy.
-David's life and teachings have inspired a choral work by Welsh composer Karl Jenkins, Dewi Sant . It is a seven-movement work best known for the classical crossover series Adiemus, which intersperses movements reflecting the themes of David's last sermon with those drawing from three Psalms. An oratorio by another Welsh composer Arwel Hughes, also entitled Dewi Sant , was composed in 1950.
+David's life and teachings have inspired a choral work by Welsh composer Karl Jenkins, Dewi Sant. It is a seven-movement work best known for the classical crossover series Adiemus, which intersperses movements reflecting the themes of David's last sermon with those drawing from three Psalms. An oratorio by another Welsh composer Arwel Hughes, also entitled Dewi Sant, was composed in 1950.
 Saint David is also thought to be associated with corpse candles, lights that would warn of the imminent death of a member of the community. The story goes that David prayed for his people to have some warning of their death, so that they could prepare themselves. In a vision, David's wish was granted and told that from then on, people who lived in the land of Dewi Sant (Saint David) "would be forewarned by the dim light of mysterious tapers when and where the death might be expected". The colour and size of the tapers indicated whether the person to die would be a woman, man, or child.
 He was also mentioned in Irish writings in connection with Irish saints.
 ## Citations

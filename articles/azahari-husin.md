@@ -1,13 +1,13 @@
 ---
 title: Azahari Husin
 category: Teroris Malaysia
-summary: Azahari bin Husin ( ) juga dikenal sebagai Dr. Azahari adalah seorang insinyur Malaysia yang diduga kuat merupakan otak peristiwa Bom Bali 2002, Bom JW Marriott 2003, dan Bom Bali 2005 serta serangan-serangan lainnya yang dilakukan Jemaah I
-tags: teroris malaysia, islamis malaysia, azahari, husin
+summary: Azahari bin Husin juga dikenal sebagai Dr. Azahari adalah seorang insinyur Malaysia yang diduga kuat merupakan otak peristiwa Bom Bali 2002, Bom JW Marriott 2003, dan Bom Bali 2005 serta serangan-serangan lainnya yang dilakukan Jemaah I
+tags: islamis malaysia, azahari, husin
 ---
 
-Azahari bin Husin ( ) juga dikenal sebagai Dr. Azahari adalah seorang insinyur Malaysia yang diduga kuat merupakan otak peristiwa Bom Bali 2002, Bom JW Marriott 2003, dan Bom Bali 2005 serta serangan-serangan lainnya yang dilakukan Jemaah Islamiyah. Bersama dengan Noordin Mohammad Top, mereka adalah salah satu dari buronan yang paling dicari di Indonesia dan Malaysia.
+Azahari bin Husin juga dikenal sebagai Dr. Azahari adalah seorang insinyur Malaysia yang diduga kuat merupakan otak peristiwa Bom Bali 2002, Bom JW Marriott 2003, dan Bom Bali 2005 serta serangan-serangan lainnya yang dilakukan Jemaah Islamiyah. Bersama dengan Noordin Mohammad Top, mereka adalah salah satu dari buronan yang paling dicari di Indonesia dan Malaysia.
 ## Pendidikan dan awal hidup
-Azahari tinggal di Australia selama empat tahun sejak tahun 1975. Ia menyelesaikan pendidikan menengahnya di Norwood High School . Ia lalu melanjutkan diri ke Universitas Adelaide, mempelajari teknik mesin, tetapi tidak sempat lulus dan kemudian di Universitas Teknologi Malaysia di Johor, Malaysia. Setelah memperoleh gelar Ph.D. dari Universitas Reading di Inggris dalam bidang valuasi properti ( property valuation ), ia mengajar di Universitas Teknologi Malaysia.
+Azahari tinggal di Australia selama empat tahun sejak tahun 1975. Ia menyelesaikan pendidikan menengahnya di Norwood High School. Ia lalu melanjutkan diri ke Universitas Adelaide, mempelajari teknik mesin, tetapi tidak sempat lulus dan kemudian di Universitas Teknologi Malaysia di Johor, Malaysia. Setelah memperoleh gelar Ph.D. dari Universitas Reading di Inggris dalam bidang valuasi properti (property valuation), ia mengajar di Universitas Teknologi Malaysia.
 ## Menuju radikalisme
 Disebutkan bahwa Azahari mulai tertarik dengan gerakan Islam radikal saat ia bertemu dengan pemimpin-pemimpin Jemaah Islamiyah, termasuk Abu Bakar Ba'asyir. Ia lalu mendapatkan pelatihan pembuatan bom di Afganistan dan diperkirakan bahwa ialah yang menulis panduan-panduan pembuatan bom milik Jemaah Islamiyah, yang digunakan dalam Pengeboman konsulat Filipina 2000, Bom Bursa Efek Jakarta, Bom Malam Natal 2000, Bom Plaza Atrium 2001, Bom Gereja Santa Anna dan HKBP 2001, Bom Bali 2002, Bom Bandar Udara Soekarno-Hatta 2003 dan Bom JW Marriott 2003. Pada tahun 1999, Azahari mulai berlatih dalam kamp-kamp gerakan separatis Muslim di Mindanao, Filipina. Pada tahun 2001, ia dan beberapa orang lainnya berhasil melarikan diri dari Malaysia saat polisi melancarkan serangan terhadap Kumpulan Militan Malaysia dan Jemaah Islamiyah.
 ## Pasca aksi-aksi terorisme

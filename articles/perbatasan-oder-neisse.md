@@ -1,11 +1,11 @@
 ---
 title: Perbatasan Oder-Neisse
 category: Sejarah Jerman
-summary: Perbatasan Oder-Neisse (Jerman: Oder-Neiße-Grenze ; bahasa Polandia: Granica na Odrze i Nysie Łużyckiej ) adalah batas di antara Jerman dan Polandia.
-tags: sejarah jerman, sejarah polandia, perbatasan, neisse
+summary: Perbatasan Oder-Neisse (Jerman: Oder-Neiße-Grenze; bahasa Polandia: Granica na Odrze i Nysie Łużyckiej) adalah batas di antara Jerman dan Polandia.
+tags: sejarah polandia, perbatasan, neisse
 ---
 
-Perbatasan Oder-Neisse (Jerman: Oder-Neiße-Grenze ; bahasa Polandia: Granica na Odrze i Nysie Łużyckiej ) adalah batas di antara Jerman dan Polandia.
+Perbatasan Oder-Neisse (Jerman: Oder-Neiße-Grenze; bahasa Polandia: Granica na Odrze i Nysie Łużyckiej) adalah batas di antara Jerman dan Polandia.
 Garis perbatasan ini kebanyakan menurut aliran sungai Oder/Odra dan Neisse/Nysa Łużycka, tetapi menyimpang di sebelah utara untuk memasukkan kota Szczecin/Stettin, di Tepi Barat Oder/Odra di Polandia.
 ## Sejarah perbatasan
 Sebelum Perang Dunia II, batas Barat Polandia dengan Jerman sudah diperbaiki di bawah syarat-syarat Perjanjian Versailles 1919 dan secara umum menyusuri batas provinsi Polandia Besar, tetapi dengan penyesuaian tertentu yang dimaksudkan untuk memantulkan susunan etnik yang lebih sesuai. Namun Pomerania, Silesia dan Masuria dibagi, membiarkan wilayah besar di daerah pedesaan yang dihuni penduduk-penduduk Slavia berada di wilayah Jerman sementara beberapa pusat perkotaan yang sebagian besar dihuni etnik Jerman berada di pihak Polandia.
@@ -18,7 +18,7 @@ Alasan perubahan batas Jerman-Polandia, adalah pencaplokan Jerman pada 1939 yang
 Karena peristiwa baru pendudukan Polandia oleh Jerman, termasuk deportasi brutal sebanyak 800.000 jiwa yang masip tersisa hidup di antara puing Warsawa setelah Pemberontakan Warsawa, tidak banyak orang yang menentang perubahan perbatasan Polandia-Jerman ini.
 ## Sekutu menentukan perbatasan Polandia
 Keputusan tak bisa diganggu-gugat untuk memindahkan batas Barat Polandia ke barat dibuat oleh AS, Britania dan Soviet pada Konferensi Yalta, tetapi tanpa keterlibatan atau izin pihak Polandia, sesaat sebelum akhir Perang Dunia II. Lokasi persis perbatasan dibiarkan terbuka; Sekutu Barat juga menyetujui prinsip umum garis Oder-Neisse sebagai perbatasan barat Polandia pada masa depan dan deportasi atau peralihan penduduk sebagai cara untuk mencegah perselisihan perbatasan pada masa depan.
-Pertanyaan yang masih terbuka ialah apakah sebaiknya sungai Neisse timur ( Glatzer Neiße ) atau barat ( Lausitzer Neiße ) yang dijadikan perbatasan dan apakah kota Stettin diberikan kepada Polandia atau tidak.
+Pertanyaan yang masih terbuka ialah apakah sebaiknya sungai Neisse timur (Glatzer Neiße) atau barat (Lausitzer Neiße) yang dijadikan perbatasan dan apakah kota Stettin diberikan kepada Polandia atau tidak.
 Semestinya Jerman tetap memegang Stettin dan orang Polandia seharusnya mendapatkan Prusia Timur termasuk Königsberg dan sekitarnya, tetapi Stalin menentukan bahwa dia memerlukan Königsberg sebagai pelabuhan air hangat yang sepanjang tahun bisa dipakai. Lalu orang Polandia Stettin yang lalu disebut Szczecin sebagai kompensasi.
 Orang Polandia juga bersikeras untuk tetap menguasai Lwów di Galicia, tetapi Stalin menolak dan menawarkan Silesia dengan Breslau sebagai gantinya (sebagai catatan menarik untuk dikemukakan bahwa banyak mantan warga Lwów dipindahkan ke Wrocław, selain ke Gdańsk).
 Di Konferensi Potsdam Amerika Serikat, Britania Raya, dan Uni Soviet memutuskan untuk menyita wilayah Jerman di sebelah timur garis Oder-Neisse dan membaginya kepada Polandia dan Uni Soviet (propaganda Partai Komunis Uni Soviet di Polandia merujuknya sebagai "Wilayah Barat" atau "Wilayah Yang Dimenangkan Kembali").

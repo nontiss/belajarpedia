@@ -1,11 +1,11 @@
 ---
 title: Taman Nasional Bali Barat
 category: Taman nasional di Indonesia
-summary: Taman Nasional Bali Barat ( TNBB ) merupakan sebuah taman nasional yang terletak di ujung barat dari Pulau Bali.
-tags: taman nasional di indonesia, bali, das tukad tenggulun 1, taman, nasional
+summary: Taman Nasional Bali Barat (TNBB) merupakan sebuah taman nasional yang terletak di ujung barat dari Pulau Bali.
+tags: bali, das tukad tenggulun 1, taman, nasional
 ---
 
-Taman Nasional Bali Barat ( TNBB ) merupakan sebuah taman nasional yang terletak di ujung barat dari Pulau Bali. Taman nasional ini ditujukan untuk melindungi hewan serta tumbuhan yang ada di Bali, sekitar 160 spesies hewan dan tumbuhan dilindungi di taman nasional ini. Hewan-hewan seperti Banteng, Rusa, lutung, kalong dan aneka burung. Taman Nasional Bali Barat merupakan tempat terakhir untuk menemukan satu-satunya hewan endemik di pulau Bali yang terancam punah yaitu Jalak Bali.
+Taman Nasional Bali Barat (TNBB) merupakan sebuah taman nasional yang terletak di ujung barat dari Pulau Bali. Taman nasional ini ditujukan untuk melindungi hewan serta tumbuhan yang ada di Bali, sekitar 160 spesies hewan dan tumbuhan dilindungi di taman nasional ini. Hewan-hewan seperti Banteng, Rusa, lutung, kalong dan aneka burung. Taman Nasional Bali Barat merupakan tempat terakhir untuk menemukan satu-satunya hewan endemik di pulau Bali yang terancam punah yaitu Jalak Bali.
 Taman nasional ini mempunyai luas 19.002,89 Ha yang terdiri dari kawasan terestrial seluas 15.587,89 ha. dan kawasan perairan selaus 3.415 ha dan sebagai salah satu kawasan kawasan konservasi, pengelolaan Taman Nasional Bali Barat ditujukan untuk:
 - Perlindungan populasi Jalak Bali beserta ekosistem lainnya seperti ekosistem terumbu karang, ekosistem mangrove, ekosistem hutan pantai dan ekosistem hutan daratan rendah sampai pegunungan sebagai sistem penyangga kehidupan terutama ditujukan untuk menjaga keaslian, keutuhan dan keragaman suksesi alam dalam unit-unit ekosistem yang mantap dan mampu mendukung kehidupan secara optimal.
 - Pengawetan keragaman jenis flora dan fauna serta ekosistemnya ditujukan untuk melindungi, memulihkan keaslian, mengembangkan populasi dan keragaman genetik dalam kawasan TNBB dari gangguan manusia.
@@ -25,9 +25,9 @@ Letaknya yang berada di pusat tujuan wisata (Pulau Bali), dan didukung oleh fasi
 ## Topografi
 Topografi kawasan terdiri dari dataran landai (sebagian besar datar), agak curam, dengan ketinggian tempat antara 0 s.d 1.414 mdpl. Terdapat 4 buah gunung yang cukup dikenal dalam kawasan, yaitu Gunung Prapat Agung setinggi ± 310 mdpl, Gunung Banyuwedang ± 430 mdpl, Gunung Klatakan ± 698 mdpl dan Gunung Sangiang yang tertinggi yaitu ± 1002 mdpl. Di perairan laut terdapat 4 pulau yang masuk dalam kawasan TNBB yaitu P. Menjangan ± 175 Ha, P. Burung, P. Gadung, dan P. Kalong.
 ## Tanah dan Geologi
-Jenis tanah di kawasan Taman Nasional Bali Barat berbeda-beda. Hal ini disebabkan karena batuan induk pembentuknya tidak sama. Menurut peta tanah tinjau Pulau Bali, jenis-jenis tanah di kawasan ini meliputi aluvial, latosol, dan mediteran. Berdasarkan Peta Tanah Tinjau P. Bali skala 1 : 250.000 (Pola Rehabilitasi Lahan dan Konservasi Tanah Wilayah DAS Pancoran, Teluk Terima, Balingkang Anyar Unda dan Sema Bor) tahun 1984 formasi Geologi, TNBB sebagian besar terdiri dari Latosol.
+Jenis tanah di kawasan Taman Nasional Bali Barat berbeda-beda. Hal ini disebabkan karena batuan induk pembentuknya tidak sama. Menurut peta tanah tinjau Pulau Bali, jenis-jenis tanah di kawasan ini meliputi aluvial, latosol, dan mediteran. Berdasarkan Peta Tanah Tinjau P. Bali skala 1: 250.000 (Pola Rehabilitasi Lahan dan Konservasi Tanah Wilayah DAS Pancoran, Teluk Terima, Balingkang Anyar Unda dan Sema Bor) tahun 1984 formasi Geologi, TNBB sebagian besar terdiri dari Latosol.
 ## DAS/Sub DAS
-DAS : Burung, Kalong, Menjangan, Pangkung Awen, Tukad Bajera 1, Tukad Bajera 2, Tukad Lembah Berumbun, Tukad Lembah Lampu Merah 1, Tukad Lembah Lampu Merah 2, Tukad Melaya, Tukad Sumbersari, Tukad Teluk Terima, Tukad Tenggulun, Tukad Tenggulun 2
+DAS: Burung, Kalong, Menjangan, Pangkung Awen, Tukad Bajera 1, Tukad Bajera 2, Tukad Lembah Berumbun, Tukad Lembah Lampu Merah 1, Tukad Lembah Lampu Merah 2, Tukad Melaya, Tukad Sumbersari, Tukad Teluk Terima, Tukad Tenggulun, Tukad Tenggulun 2
 ## Tipe Iklim
 Menurut klasifikasi iklim Schmidt dan Ferguson, kawasan Taman Nasional Bali Barat termasuk ke dalam iklim E dengan rata-rata curah hujan sekitar 1480 mm/tahun serta memiliki kelembapan sekitar 0–85% dan Temperatur bulanan kawasan suhu sekitar 15–30 °C.
 ## Pengunjung

@@ -2,10 +2,10 @@
 title: Arraignment
 category: Legal terminology
 summary: Arraignment is a formal reading of a criminal charging document in the presence of the defendant, to inform them of the criminal charges against them.
-tags: legal terminology, prosecution, united states criminal procedure, arraignment
+tags: prosecution, united states criminal procedure, arraignment
 ---
 
-Arraignment is a formal reading of a criminal charging document in the presence of the defendant, to inform them of the criminal charges against them. In response to arraignment, in some jurisdictions, the accused is expected to enter a plea; in other jurisdictions, no plea is required. Acceptable pleas vary among jurisdictions, but they generally include guilty , not guilty , and the peremptory pleas (pleas in bar) setting out reasons why a trial cannot proceed. Pleas of nolo contendere ('no contest') and the Alford plea are allowed in some circumstances.
+Arraignment is a formal reading of a criminal charging document in the presence of the defendant, to inform them of the criminal charges against them. In response to arraignment, in some jurisdictions, the accused is expected to enter a plea; in other jurisdictions, no plea is required. Acceptable pleas vary among jurisdictions, but they generally include guilty, not guilty, and the peremptory pleas (pleas in bar) setting out reasons why a trial cannot proceed. Pleas of nolo contendere ('no contest') and the Alford plea are allowed in some circumstances.
 ## By country
 ## Australia
 In the Australian legal system, arraignment is the first stage in a criminal trial. The indictment is read to the defendant, who is asked to plead guilty or not guilty. Arraignment procedures vary somewhat among jurisdictions. In New South Wales, the arraignment takes place before the judge only. In South Australian practice, the jury hears the arraignment. In Queensland the indictment is read to the defendant by the judge's associate prior to the empanelling of the jury.

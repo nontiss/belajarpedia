@@ -2,7 +2,7 @@
 title: Kaisar Hongzhi
 category: Kaisar Dinasti Ming
 summary: Kaisar Hongzhi (Hanzi: 弘治, 30 Juli 1470-8 Juni 1505) adalah kaisar Dinasti Ming yang memerintah dari tahun 1487 sampai 1505. Terlahir dengan nama Zhu Youtang (朱祐樘), adalah anak dari Kaisar Chenghua dari selirnya yang bermarga Ji.
-tags: kaisar dinasti ming, kaisar, hongzhi
+tags: kaisar, hongzhi
 ---
 
 Kaisar Hongzhi (Hanzi: 弘治, 30 Juli 1470-8 Juni 1505) adalah kaisar Dinasti Ming yang memerintah dari tahun 1487 sampai 1505. Terlahir dengan nama Zhu Youtang (朱祐樘), adalah anak dari Kaisar Chenghua dari selirnya yang bermarga Ji. Ia adalah kaisar masa pertengahan Ming yang bijaksana dan cinta damai, selama masa pemerintahannya Tiongkok stabil dan makmur sehingga masa ini disebut abad perak Hongzhi.

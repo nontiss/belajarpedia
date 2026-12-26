@@ -1,11 +1,11 @@
 ---
 title: Gerald Ridsdale
 category: Tokoh kriminal
-summary: Gerald Francis Ridsdale ( ) adalah seorang pastor Katolik pendeta dan pelaku seks yang produktif di Australia.
-tags: tokoh kriminal, gerald, ridsdale
+summary: Gerald Francis Ridsdale adalah seorang pastor Katolik pendeta dan pelaku seks yang produktif di Australia.
+tags: gerald, ridsdale
 ---
 
-Gerald Francis Ridsdale ( ) adalah seorang pastor Katolik pendeta dan pelaku seks yang produktif di Australia. Ia dihukum antara tahun 1993 dan 2017 atas sejumlah besar tuduhan pelecehan seksual anak dan serangan tidak senonoh terhadap 65 anak berusia empat tahun. Pelanggaran tersebut terjadi dari tahun 1960-an hingga 1980-an saat Ridsdale bekerja sebagai pendeta sekolah di Sekolah Dasar St Alipius, sekolah asrama putra di kota regional Ballarat.
+Gerald Francis Ridsdale adalah seorang pastor Katolik pendeta dan pelaku seks yang produktif di Australia. Ia dihukum antara tahun 1993 dan 2017 atas sejumlah besar tuduhan pelecehan seksual anak dan serangan tidak senonoh terhadap 65 anak berusia empat tahun. Pelanggaran tersebut terjadi dari tahun 1960-an hingga 1980-an saat Ridsdale bekerja sebagai pendeta sekolah di Sekolah Dasar St Alipius, sekolah asrama putra di kota regional Ballarat.
 Komisi Kerajaan mengenai Tanggapan Institusional terhadap Pelecehan Seksual Anak menemukan bahwa tokoh-tokoh senior di gereja, termasuk Kardinal George Pell, mengetahui tentang pelecehan seksual anak-anak yang dilakukan Ridsdale namun melindunginya. Ridsdale ditahbiskan di Katedral St. Patrick, Ballarat, pada tahun 1961. Keluhan pertama tentang perilakunya terhadap anak-anak diterima oleh gereja pada tahun yang sama. Ridsdale memegang 16 jabatan berbeda selama 29 tahun sebagai pendeta, dengan rata-rata 1,8 tahun per jabatan.
 ## Karier dan tuduhan pelanggaran
 Ridsdale lahir di St Arnaud di Victoria bagian tengah dan tumbuh di Ballarat. Pada tahun 2013, Ridsdale dituduh melakukan pelecehan seksual terhadap anak laki-laki sejak tahun 1955, saat ia berusia 21 tahun.

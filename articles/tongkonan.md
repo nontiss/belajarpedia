@@ -1,11 +1,11 @@
 ---
 title: Tongkonan
 category: Rumah adat di Indonesia
-summary: Tongkonan ( ᨈᨚᨃᨚᨊ ) adalah rumah adat masyarakat suku Toraja yang berada di Provinsi Sulawesi Selatan, Indonesia.
-tags: rumah adat di indonesia, suku toraja, warisan budaya takbenda indonesia, tongkonan
+summary: Tongkonan (ᨈᨚᨃᨚᨊ) adalah rumah adat masyarakat suku Toraja yang berada di Provinsi Sulawesi Selatan, Indonesia.
+tags: suku toraja, warisan budaya takbenda indonesia, tongkonan
 ---
 
-Tongkonan ( ᨈᨚᨃᨚᨊ ) adalah rumah adat masyarakat suku Toraja yang berada di Provinsi Sulawesi Selatan, Indonesia. Arsitektur tongkonan dikenal dengan bentuknya yang khas melalui struktur bawah, tengah dan atas yang memiliki keindahan estetika struktur dan konstruksinya. Mekanika sistem struktur membentuk suatu sistem estetika arsitektural. Tongkonan tidak lagi dijadikan rumah tempat tinggal, tetapi sudah tidak dihuni lagi karena setiap keluarga yang mendiami Tongkonan pada umumnya telah membangun rumah tinggal sendiri. Rumah adat Tongkonan yang sarat dengan ukiran mengandung makna yaitu melambangkan status sosial pemilik Tongkonan menempati lapisan atas.
+Tongkonan (ᨈᨚᨃᨚᨊ) adalah rumah adat masyarakat suku Toraja yang berada di Provinsi Sulawesi Selatan, Indonesia. Arsitektur tongkonan dikenal dengan bentuknya yang khas melalui struktur bawah, tengah dan atas yang memiliki keindahan estetika struktur dan konstruksinya. Mekanika sistem struktur membentuk suatu sistem estetika arsitektural. Tongkonan tidak lagi dijadikan rumah tempat tinggal, tetapi sudah tidak dihuni lagi karena setiap keluarga yang mendiami Tongkonan pada umumnya telah membangun rumah tinggal sendiri. Rumah adat Tongkonan yang sarat dengan ukiran mengandung makna yaitu melambangkan status sosial pemilik Tongkonan menempati lapisan atas.
 ## Pembahasan
 Tongkonan dalam bahasa Toraja diartikan sebagai tempat duduk (tongkon= duduk). Tongkonan merupakan rumah panggung tradisional Masyarakat Toraja berbentuk persegi empat panjang. Dibuat sebagai rumah panggung, agar penghuni tidak mudah diganggu oleh binatang buas.
 Kata tongkonan berasal dari kata tongkon yang berarti 'duduk', mendapat akhiran 'an' maka menjadi tongkonan yang artinya tempat duduk dan ongan berarti bernaung. Duduk dan bernaung merupakan perpaduan pengertian kata Tongkonan. Arti kata tongkon dapat digunakan dalan sistem konstruksi dengan padanan kata meletakkan bagian satu dengan lainnya dalam istilah struktur disebut dengan menyusun bagian satu dengan lainnya.
@@ -29,7 +29,7 @@ Ruang pada bagian badan Tongkonan terbagi atas tiga bagian, yaitu:
 - Ruang tengah (Sali) lebih luas dan agak rendah dari ruang lainnya. Terbagi atas bagian kiri (barat) tempat sajian kurban hewan dalam upacara Aluk Rambu Solo' dan bagian kanan (timur) tempat sajian kurban persembahan dalam upacara Aluk Rambu Tuka'.
 - Ruang belakang (Sumbung) disebut pollo banua (ekor rumah) berada dibagian selatan, tempat masuknya penyakit.
 Rumah Tongkonan merupakan tatanan simbol keberadaan keluarga penghuni dan sebagai tempat (pusat) berkumpulnya rumpun keluarga. Selain berfungsi sebagai rumah adat dan simbol status sosial, Tongkonan juga berfungsi sebagai tempat penyelenggaraan upacara adat yang religius.
-Rumah tradisional atau rumah adat yang disebut Tongkonan harus menghadap ke utara, letak pintu di bagian depan rumah, dengan keyakinan bumi dan langit merupakan satu kesatuan dan bumi dibagi dalam 4 penjuru, yaitu :
+Rumah tradisional atau rumah adat yang disebut Tongkonan harus menghadap ke utara, letak pintu di bagian depan rumah, dengan keyakinan bumi dan langit merupakan satu kesatuan dan bumi dibagi dalam 4 penjuru, yaitu:
 1. Bagian utara disebut ulunna langi, yang paling mulia;
 2. Bagian timur disebut mataallo, tempat matahari terbit, tempat asalnya kebahagiaan atau kehidupan;
 3. Bagian barat disebut matampu, tempat matahari terbenam, lawan dari kebahagiaan atau kehidupan, yaitu kesusahan atau kematian; dan

@@ -2,7 +2,7 @@
 title: Dataran tinggi Gayo
 category: Dataran tinggi di Indonesia
 summary: Dataran Tinggi Gayo atau Tanah Gayo adalah dataran tinggi yang berada di salah satu bagian punggung pegunungan Bukit Barisan yang membentang sepanjang Pulau Sumatra.
-tags: dataran tinggi di indonesia, bentang alam aceh, dataran, tinggi
+tags: bentang alam aceh, dataran, tinggi
 ---
 
 Dataran Tinggi Gayo atau Tanah Gayo adalah dataran tinggi yang berada di salah satu bagian punggung pegunungan Bukit Barisan yang membentang sepanjang Pulau Sumatra. Secara administratif dataran tinggi Gayo meliputi wilayah Kabupaten Aceh Tengah, Bener Meriah, dan Gayo Lues.

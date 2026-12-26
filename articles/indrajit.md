@@ -1,11 +1,11 @@
 ---
 title: Indrajit
 category: Tokoh Ramayana
-summary: Indrajit (Sanskerta: इन्द्रजीत; Indrajīt ) atau Megananda (Sanskerta: मेघनाद; Méghanāda ) adalah nama seorang tokoh antagonis dalam wiracarita Ramayana yang dikenal sebagai putra sulung Rahwana sekaligus putra mahkota Kerajaan Alengka.
-tags: tokoh ramayana, indrajit
+summary: Indrajit (Sanskerta: इन्द्रजीत; Indrajīt) atau Megananda (Sanskerta: मेघनाद; Méghanāda) adalah nama seorang tokoh antagonis dalam wiracarita Ramayana yang dikenal sebagai putra sulung Rahwana sekaligus putra mahkota Kerajaan Alengka.
+tags: indrajit
 ---
 
-Indrajit (Sanskerta: इन्द्रजीत; Indrajīt ) atau Megananda (Sanskerta: मेघनाद; Méghanāda ) adalah nama seorang tokoh antagonis dalam wiracarita Ramayana yang dikenal sebagai putra sulung Rahwana sekaligus putra mahkota Kerajaan Alengka. Indrajit merupakan ksatria yang sakti mandraguna. Dalam perang melawan pasukan Wanara, ia pernah melepaskan senjata Nagapasa yang keampuhannya mampu melumpuhkan Sri Rama. Setelah melalui pertempuran seru, ia akhirnya tewas di tangan Laksmana adik Rama.
+Indrajit (Sanskerta: इन्द्रजीत; Indrajīt) atau Megananda (Sanskerta: मेघनाद; Méghanāda) adalah nama seorang tokoh antagonis dalam wiracarita Ramayana yang dikenal sebagai putra sulung Rahwana sekaligus putra mahkota Kerajaan Alengka. Indrajit merupakan ksatria yang sakti mandraguna. Dalam perang melawan pasukan Wanara, ia pernah melepaskan senjata Nagapasa yang keampuhannya mampu melumpuhkan Sri Rama. Setelah melalui pertempuran seru, ia akhirnya tewas di tangan Laksmana adik Rama.
 ## Asal-usul
 Indrajit adalah putra Rahwana, raja bangsa Rakshasa dari Kerajaan Alengka. Ibunya bernama Mandodari putri Asura Maya. Sewaktu lahir, Indrajit diberi nama Megananda karena tangisan pertamanya diiringi suara petir menggelegar, pertanda kelak ia akan tumbuh menjadi seorang kesatria besar.
 Ketika dewasa, Megananda pernah membantu ayahnya bertempur melawan para dewa kahyangan. Dalam pertempuran itu, Megananda berhasil menangkap dan menawan Indra, raja para dewa. Dewa Brahma muncul melerai. Indra pun dibebaskan oleh Megananda. Sebagai gantinya ia mendapatkan pusaka ampuh dari Brahma bernama Brahmasta. Brahma juga memberikan julukan Indrajit kepada Megananda yang bermakna "Penakluk Indra".
@@ -22,7 +22,7 @@ Menurut versi pewayangan Jawa, Indrajit bukan putra kandung Rahwana, melainkan h
 Ketika Kanung melahirkan, Rahwana sedang berada di luar istana. Wibisana segera mengambil bayi perempuan tersebut dan dihanyutkan ke sungai dalam sebuah peti. Bayi itu terbawa arus sampai ke Kerajaan Mantili dan ditemukan oleh raja negeri tersebut yang bernama Janaka. Janaka memungut bayi putri Rahwana tersebut sebagai anak angkat dengan diberi nama Sinta.
 Sementara itu, Wibisana menciptakan bayi laki-laki dari segumpal awan yang diberi nama Indrajit. Bayi Indrajit diserahkan kepada Rahwana. Rahwana kecewa dan berniat membunuh Indrajit. Ternyata semakin dihajar Indrajit justru semakin tumbuh dewasa. Rahwana berubah pikiran dan mengakuinya sebagai anak.
 Indrajit kemudian bertempat tinggal di Kasatrian Bikukungpura. Istrinya seorang bidadari bernama Dewi Indrarum.
-Dalam perang besar melawan bala tentara Sri Rama, Indrajit mengerahkan pusaka Nagapasa. Muncul ribuan ular menyerang pasukan Wanara. Namun semua itu dapat ditaklukkan oleh burung Garuda ciptaan Laksmana. Indrajit kemudian mengerahkan ilmu Sirep Begananda , membuat Rama, Laksmana, dan seluruh pengikut mereka roboh tak berdaya. Mereka tertidur bagaikan orang mati.
+Dalam perang besar melawan bala tentara Sri Rama, Indrajit mengerahkan pusaka Nagapasa. Muncul ribuan ular menyerang pasukan Wanara. Namun semua itu dapat ditaklukkan oleh burung Garuda ciptaan Laksmana. Indrajit kemudian mengerahkan ilmu Sirep Begananda, membuat Rama, Laksmana, dan seluruh pengikut mereka roboh tak berdaya. Mereka tertidur bagaikan orang mati.
 Hanya Wibisana dan Hanoman yang tetap terjaga. Hanoman berangkat ke Gunung Maliyawan untuk mengambil tanaman Sandilata, sedangkan Wibisana menghadapi Indrajit. Wibisana menceritakan asal-usul Indrajit yang sebenarnya. Indrajit akhirnya sadar bahwa selama ini ia bersalah telah membela angkara murka Rahwana. Ia pun meminta agar Wibisana mengembalikan dirinya ke asal-muasalnya.
 Indrajit kemudian mengheningkan cipta, sedangkan Wibisana melepaskan pusaka Dipasanjata ke arahnya. Tubuh Indrajit pun musnah seketika, dan kembali menjadi awan putih di angkasa.
 

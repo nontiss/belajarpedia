@@ -1,11 +1,11 @@
 ---
 title: Yekaterina yang Agung
 category: Permaisuri Rusia
-summary: Yekaterina II ( , ; – ), juga dikenal dengan Yekaterina yang Agung ( , Yekaterina Velikaya , ) adalah seorang Maharani (kaisar wanita) Rusia yang berkuasa selama 34 tahun, yakni dari tahun 1762 sampai mangkatnya karena stroke pada tahun 179
-tags: permaisuri rusia, kaisar dan maharani rusia, tokoh rusia, yekaterina, agung
+summary: Yekaterina II, juga dikenal dengan Yekaterina yang Agung (Yekaterina Velikaya) adalah seorang Maharani (kaisar wanita) Rusia yang berkuasa selama 34 tahun, yakni dari tahun 1762 sampai mangkatnya karena stroke pada tahun 179
+tags: kaisar dan maharani rusia, tokoh rusia, yekaterina, agung
 ---
 
-Yekaterina II ( , ; – ), juga dikenal dengan Yekaterina yang Agung ( , Yekaterina Velikaya , ) adalah seorang Maharani (kaisar wanita) Rusia yang berkuasa selama 34 tahun, yakni dari tahun 1762 sampai mangkatnya karena stroke pada tahun 1796. Sebelum duduk di takhta, dia adalah seorang permaisuri sebagai istri dari Kaisar Pyotr III.
+Yekaterina II, juga dikenal dengan Yekaterina yang Agung (Yekaterina Velikaya) adalah seorang Maharani (kaisar wanita) Rusia yang berkuasa selama 34 tahun, yakni dari tahun 1762 sampai mangkatnya karena stroke pada tahun 1796. Sebelum duduk di takhta, dia adalah seorang permaisuri sebagai istri dari Kaisar Pyotr III.
 Masa pemerintahan Yekaterina dikenal sebagai masa keemasan kekaisaran dan bangsawan Rusia. Dia membangun banyak kota dan melanjutkan untuk memodernisasi Rusia sejalan dengan Eropa Barat. Pada masa kekuasaannya pula, wilayah Rusia meluas berkali-kali lipat karena penaklukan dan diplomasi. Kekhanan Krimea berhasil ditaklukan menyusul dengan kemenangan Rusia dalam peperangan melawan Kekaisaran Utsmaniyah. Di barat, Yekaterina menjadikan Persemakmuran Polandia-Lituania sebagai negara satelit Rusia dan mengangkat kekasihnya, Stanisław August Poniatowski, sebagai raja di negara tersebut. Di timur, Rusia juga menduduki Alaska.
 ## Masa kecil
 Yekaterina lahir di Szczecin, Pommern, Kerajaan Prusia dengan nama Sophie Friederike Auguste von Anhalt-Zerbst-Domburg. Ayahnya adalah Christian August, pangeran Jerman dari wangsa Askania yang memerintah Kepangeranan Anhalt-Dornburg dari tahun 1742 sampai 1747. Ibunya adalah Johanna Elisabeth dari wangsa Holstein-Gottorp. Keluarganya adalah bangsawan papa, dan semasa kecilnya Sophie harus bergantung pada relasi dan keluarga jauh sang ibu untuk pendidikan serta masa depannya.

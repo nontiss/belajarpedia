@@ -1,16 +1,16 @@
 ---
 title: Mangkunegara IX
 category: Mangkunegara
-summary: Kangjeng Gusti Pangeran Adipati Arya Mangkunegara IX ( ) adalah penguasa Pura Mangkunegaran yang kesembilan dan merupakan putra laki-laki kedua dari KGPAA. Mangkunegara VIII.
-tags: mangkunegara, tokoh dari surakarta, tokoh jawa tengah
+summary: Kangjeng Gusti Pangeran Adipati Arya Mangkunegara IX adalah penguasa Pura Mangkunegaran yang kesembilan dan merupakan putra laki-laki kedua dari KGPAA. Mangkunegara VIII.
+tags: tokoh dari surakarta, tokoh jawa tengah
 ---
 
-Kangjeng Gusti Pangeran Adipati Arya Mangkunegara IX ( ) adalah penguasa Pura Mangkunegaran yang kesembilan dan merupakan putra laki-laki kedua dari KGPAA. Mangkunegara VIII.
+Kangjeng Gusti Pangeran Adipati Arya Mangkunegara IX adalah penguasa Pura Mangkunegaran yang kesembilan dan merupakan putra laki-laki kedua dari KGPAA. Mangkunegara VIII.
 Pada masa remajanya ia bernama Gusti Pangeran Harya Sujiwakusuma dan awam menyebutnya sebagai "Gusti Jiwo". Ia adalah mantan menantu dari presiden pertama Republik Indonesia, karena menikah dengan Sukmawati Soekarnoputri; pernikahan ini berakhir dengan perceraian.
 Penobatan GPH. Sujiwakusuma dalam sejarah Pura Mangkunegaran merupakan yang pertama kali di alam Republik Indonesia, setelah semua pendahulunya dinobatkan di bawah pemerintahan VOC maupun Hindia Belanda.
 KGPAA. Mangkunegara IX meninggal pada tanggal 13 Agustus 2021 di Jakarta, lima hari sebelum ulang tahunnya yang ke-70. dan dimakamkan di kompleks pemakaman Astana Girilayu, Matesih, Karanganyar, Jawa Tengah.
 ## Biografi
-Adipati yang kesembilan pada dinasti KGPAA. Mangkunegara I ini dilahirkan di Surakarta sebagai putra KGPAA. Mangkunegara VIII dan bersaudara dengan : GPH. Raditya Prabukusuma, BRAj. Retno Satuti Rahadiyan Yamin, BRAj. Retno Rosati Hudiono Kadarisman, BRM. Susaktyo, BRM. Herwasto, BRM. Kumiyakto, BRAj. Retno Astrini. GPH. Sujiwakusuma sendiri adalah putra KGPAA. Mangkunegara VIII yang kedua.
+Adipati yang kesembilan pada dinasti KGPAA. Mangkunegara I ini dilahirkan di Surakarta sebagai putra KGPAA. Mangkunegara VIII dan bersaudara dengan: GPH. Raditya Prabukusuma, BRAj. Retno Satuti Rahadiyan Yamin, BRAj. Retno Rosati Hudiono Kadarisman, BRM. Susaktyo, BRM. Herwasto, BRM. Kumiyakto, BRAj. Retno Astrini. GPH. Sujiwakusuma sendiri adalah putra KGPAA. Mangkunegara VIII yang kedua.
 ## Putra Mahkota
 GPH. Sujiwakusuma menjadi putra mahkota menggantikan GPH. Raditya Prabukusuma karena telah wafat mendahului karena kecelakaan di Ampel, Boyolali. Kemudian dilantik menjadi Adipati di Pura Mangkunegaran sebagai Adipati yang kesembilan.
 ## Dilema Eksistensi
@@ -25,7 +25,7 @@ Pura Mangkunegaran Surakarta pagi itu menampakan situasi gawat dan tegang, bahka
 ## Adipati Ke IX
 Pada tanggal 19 Januari 1988, KGPAA. Mangkunegara IX genap 22 tahun bertakhta (jumeneng) sebagai Adipati kesembilan di Pura Mangkunegaran.
 ## Kebijakan dan Keberadaan Dalam Negara Kesatuan Republik Indonesia
-Lewat Surat Keputusan Presiden RI, 6 Februari 1991, Pura Mangkunegaran menerima kembali sebagian kekayaannya yang selama ini dikelola oleh pemerintah. Hotel Dana Solo yang bernilai, pabrik obat nyamuk di Tawangmangu, sebidang tanah di barat Solo, villa di Tawangmangu dikembalikan kepada Pura Mangkunegaran (Lihat: Tempo 12 Oktober 1991 )
+Lewat Surat Keputusan Presiden RI, 6 Februari 1991, Pura Mangkunegaran menerima kembali sebagian kekayaannya yang selama ini dikelola oleh pemerintah. Hotel Dana Solo yang bernilai, pabrik obat nyamuk di Tawangmangu, sebidang tanah di barat Solo, villa di Tawangmangu dikembalikan kepada Pura Mangkunegaran (Lihat: Tempo 12 Oktober 1991)
 ## Haru Biru Dalam Dinasti
 Dinasti Mangkunegaran baik yang di dalam jajaran pura maupun di luar pura mencapai haru biru dalam menatap dan perbedaan pendapat untuk menampilkan yang terbaik bagi Pura Mangkunegaran. Dilantiknya GPH. Sujiwakusuma sebagai KGPAA. Mangkunegara IX menandai awal dari babak baru bahwa segala kemelut dan perbedaan pendapat telah selesai. GPH. Sujiwakusuma sah menjadi Adipati kesembilan pada dinasti Mangkunegaran.
 ## Seni Tari Istana

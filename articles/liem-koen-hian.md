@@ -1,20 +1,20 @@
 ---
 title: Liem Koen Hian
 category: Tionghoa-Indonesia
-summary: Liem Koen Hian (林群賢) ( ) adalah seorang wartawan dan politikus Hindia Belanda yang mendirikan Partai Tionghoa Indonesia (PTI).
-tags: tionghoa-indonesia, anggota bpupki, marga lin
+summary: Liem Koen Hian (林群賢) adalah seorang wartawan dan politikus Hindia Belanda yang mendirikan Partai Tionghoa Indonesia (PTI).
+tags: anggota bpupki, marga lin
 ---
 
-Liem Koen Hian (林群賢) ( ) adalah seorang wartawan dan politikus Hindia Belanda yang mendirikan Partai Tionghoa Indonesia (PTI).
+Liem Koen Hian (林群賢) adalah seorang wartawan dan politikus Hindia Belanda yang mendirikan Partai Tionghoa Indonesia (PTI).
 ## Keluarga dan pendidikan
 Liem Koen Hian lahir dalam keluarga pedagang kecil Tionghoa peranakan. Ia tidak lulus sekolah di Hollandsche Chineesche School dan hanya menempuhnya sampai kelas 6 dari 7 kelas. Alasannya karena menantang berkelahi seorang gurunya yang berkebangsaan Belanda, sehingga ia dikeluarkan dari sekolah.
 ## Karier
 ## Jurnalis
-Setelah berhenti sekolah, Liem Koen Hian bekerja sebagai pegawai kecil di sebuah perusahaan. Akan tetapi minatnya pada jurnalisme membuatnya beralih pekerjaan ke sebuah harian di Balikpapan. Sulit dipastikan, apakah ia bekerja di surat kabar (SK) Penimbang , SK Pengharepan , atau Borneo Post . Dia mendirikan dan menjadi motor beberapa penerbitan di Hindia Belanda pada masa kolonialisme Belanda.
+Setelah berhenti sekolah, Liem Koen Hian bekerja sebagai pegawai kecil di sebuah perusahaan. Akan tetapi minatnya pada jurnalisme membuatnya beralih pekerjaan ke sebuah harian di Balikpapan. Sulit dipastikan, apakah ia bekerja di surat kabar (SK) Penimbang, SK Pengharepan, atau Borneo Post. Dia mendirikan dan menjadi motor beberapa penerbitan di Hindia Belanda pada masa kolonialisme Belanda.
 ## Menjadi wartawan
-Pada 1915 ia pindah ke Surabaya dan bekerja di harian Tjhoen Tjhioe . Pada 1917 ia menerbitkan mandblad (bulanan) Soe Liem Poo , tetapi penerbitan itu tidak bertahan lama, karena Liem kemudian pindah ke Aceh untuk berdagang. Pada akhir 1918, Liem pindah ke Padang dan menjadi pemimpin redaksi Sinar Soematra hingga 1921, ketika ia diminta untuk memimpin redaksi Pewarta Soerabaia oleh The Kian Sing. Tahun 1925, Liem mengundurkan diri dari surat kabar ini, lalu pada 1 April 1925 mendirikan Soeara Poeblik yang juga terbit di Surabaya hingga 1929.
-Sekeluarnya dari Soeara Poebliek , Liem Koen Hian (dan Kwee Thiam Tjing) sempat bergabung dengan Nanyang Societie, suatu perkumpulan judi orang-orang Tionghoa.
-Tindakannya yang paling monumental adalah mengubah Sin Jit Po menjadi Sin Tit Po pada tanggal 19 Desember 1929. Pada masa inilah Liem mulai mengembangkan visinya tentang "Indesche Burgerschap yang harus menjadi Indonesierschap bagi para hoakiauw di Lam Yang (tanah Indonesia)" .
+Pada 1915 ia pindah ke Surabaya dan bekerja di harian Tjhoen Tjhioe. Pada 1917 ia menerbitkan mandblad (bulanan) Soe Liem Poo, tetapi penerbitan itu tidak bertahan lama, karena Liem kemudian pindah ke Aceh untuk berdagang. Pada akhir 1918, Liem pindah ke Padang dan menjadi pemimpin redaksi Sinar Soematra hingga 1921, ketika ia diminta untuk memimpin redaksi Pewarta Soerabaia oleh The Kian Sing. Tahun 1925, Liem mengundurkan diri dari surat kabar ini, lalu pada 1 April 1925 mendirikan Soeara Poeblik yang juga terbit di Surabaya hingga 1929.
+Sekeluarnya dari Soeara Poebliek, Liem Koen Hian (dan Kwee Thiam Tjing) sempat bergabung dengan Nanyang Societie, suatu perkumpulan judi orang-orang Tionghoa.
+Tindakannya yang paling monumental adalah mengubah Sin Jit Po menjadi Sin Tit Po pada tanggal 19 Desember 1929. Pada masa inilah Liem mulai mengembangkan visinya tentang "Indesche Burgerschap yang harus menjadi Indonesierschap bagi para hoakiauw di Lam Yang (tanah Indonesia)".
 ## Perpolitikan
 ## Terjun ke politik
 Dengan visi tentang kewarganegaraan Indonesia itu, Liem bersama Ko Kwat Tiong kemudian mendirikan Partai Tionghoa Indonesia (PTI) yang mendukung gerakan dan perjuangan kemerdekaan Indonesia. Di samping itu, Liem tetap bekerja sebagai wartawan, memimpin redaksi Sin Tit Po (Desember 1929—1932). Ia pindah sebentar ke Kong Hoa Po (April 1937—November 1938), lalu kembali lagi ke Sin Tit Po pada awal 1938.

@@ -2,7 +2,7 @@
 title: County town
 category: Capital cities
 summary: In Great Britain and Ireland, a county town is usually the location of administrative or judicial functions within a county, and the place where public representatives are elected to parliament.
-tags: capital cities, towns in ireland, towns in the united kingdom, county
+tags: towns in ireland, towns in the united kingdom, county
 ---
 
 In Great Britain and Ireland, a county town is usually the location of administrative or judicial functions within a county, and the place where public representatives are elected to parliament. Following the establishment of county councils in England in 1889, the headquarters of the new councils were usually established in the county town of each county; however, the concept of a county town pre-dates these councils.

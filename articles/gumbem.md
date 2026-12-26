@@ -1,11 +1,11 @@
 ---
 title: Gumbem
 category: Gumbem
-summary: Gumbem , atau dalam Bahasa Inggris disebut quoll (genus Dasyurus ) adalah marsupial karnivora yang merupakan spesies asli Australia dan Pulau Papua.
-tags: gumbem, mamalia australia, mamalia indonesia
+summary: Gumbem, atau dalam Bahasa Inggris disebut quoll (genus Dasyurus) adalah marsupial karnivora yang merupakan spesies asli Australia dan Pulau Papua.
+tags: mamalia australia, mamalia indonesia
 ---
 
-Gumbem , atau dalam Bahasa Inggris disebut quoll (genus Dasyurus ) adalah marsupial karnivora yang merupakan spesies asli Australia dan Pulau Papua. Gumbem dewasa memiliki panjang 25 sampai 75 cm, dengan ekor berambut sepanjang 20–35 cm.Gumbem betina memiliki enam sampai delapan puting susu dan memiliki kantong. Bayi gumbem besarnya sama dengan butir padi. Gumbem hidup di hutan dan lembang terbuka.
+Gumbem, atau dalam Bahasa Inggris disebut quoll (genus Dasyurus) adalah marsupial karnivora yang merupakan spesies asli Australia dan Pulau Papua. Gumbem dewasa memiliki panjang 25 sampai 75 cm, dengan ekor berambut sepanjang 20–35 cm.Gumbem betina memiliki enam sampai delapan puting susu dan memiliki kantong. Bayi gumbem besarnya sama dengan butir padi. Gumbem hidup di hutan dan lembang terbuka.
 Bukti genetik menunjukkan bahwa gumbem berevolusi sekitar 15 juta tahun yang lalu pada masa Miosen, dan nenek moyang keenam spesies tersebut semuanya telah menyimpang sekitar empat juta tahun yang lalu. Keenam spesies tersebut memiliki berat dan ukuran yang bervariasi, mulai dari 300 g (11 oz) hingga 7 kg (15 lb). Mereka memiliki bulu berwarna coklat atau hitam dan hidung berwarna merah muda. Mereka umumnya menyendiri, tetapi berkumpul untuk beberapa interaksi sosial seperti kawin yang terjadi selama Plistosen dan Pliosen dan menghabiskan sebagian besar waktunya di lingkungannya. Dari enam spesies gumbem, empat ditemukan di Australia dan dua di Papua. Dua spesies lainnya diketahui dari sisa-sisa fosil pada endapan aktif di malam hari. Mereka terutama Papua dan Australia berasal dari.
 Gumbem memakan mamalia kecil, burung kecil, kadal, dan serangga. Semua spesies telah menurun drastis jumlahnya sejak Australasia dijajah oleh bangsa Eropa, dengan satu spesies, yang beracun, predator seperti kucing dan rubah liar, pembangunan perkotaan, dan umpan racun. Upaya konservasi meliputi program penangkaran dan reintroduksi. Katak tebu adalah ancaman utama terhadap kelangsungan hidup mereka termasuk, contohnya gumbem Tasmania punah di daratan Australia pada tahun 1960an.
 ## Deskripsi
@@ -23,12 +23,12 @@ Gumbem berburu dengan menguntit. Gumbem menjepit mangsa kecil dengan cakar depan
 Di Australia, perkawinan terjadi selama bulan-bulan musim dingin. Setelah gumbem betina dihamili, lipatan di perutnya berubah menjadi kantong yang terbuka di bagian belakang. Masa kehamilan ~21 hari (tergantung spesies). Bayi gumbem, berukuran sebesar sebutir beras saat lahir. Hingga 30 gumbem (tergantung spesies) dapat dilahirkan dalam setiap kelahiran, tetapi jumlah yang dapat dibesarkan dibatasi oleh jumlah puting susu. Yang selamat menyatu dengan puting susu dan menyusu susu di kantong ibu mereka selama 6–8 minggu. Setelah itu, anak-anaknya akan melepaskan putingnya dan induknya dapat menyimpannya di sarang di mana mereka dapat tinggal selama lebih dari sebulan.
 Gumbem mencapai kematangan pada usia satu tahun, dan memiliki umur alami 1–5 tahun (tergantung spesies). Sebuah studi tahun 2008 tentang kantong gumbem macan melaporkan bahwa penampilan mereka merupakan indikator status reproduksi yang dapat diandalkan; selama fase folikuler kantong berwarna merah dan mengeluarkan sekret, dan setelah ovulasi kantong dalam dan basah. Hal ini dapat menentukan posisi gumbem betina dalam siklus ovariumnya, yang diharapkan dapat membantu dalam manajemen perkembangbiakan.
 ## Taksonomi
-Pada genus Dasyurus , terdapat spesies:
-- Gumbem jen, Dasyurus albopunctatus , Pulau Papua
-- Gumbem australia barat, Dasyurus geoffroii , Australia Barat
-- Gumbem australia utara, Dasyurus hallucatus , Australia Utara
-- Gumbem macan, Dasyurus maculatus , Australia Timur
-- Gumbem besar, Dasyurus spartacus , Pulau Papua
-- Gumbem tasmania, Dasyurus viverrinus , Tasmania (sebelumnya di Australia Timur)
+Pada genus Dasyurus, terdapat spesies:
+- Gumbem jen, Dasyurus albopunctatus, Pulau Papua
+- Gumbem australia barat, Dasyurus geoffroii, Australia Barat
+- Gumbem australia utara, Dasyurus hallucatus, Australia Utara
+- Gumbem macan, Dasyurus maculatus, Australia Timur
+- Gumbem besar, Dasyurus spartacus, Pulau Papua
+- Gumbem tasmania, Dasyurus viverrinus, Tasmania (sebelumnya di Australia Timur)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Gumbem

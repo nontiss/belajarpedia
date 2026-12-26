@@ -2,7 +2,7 @@
 title: Sesat logika
 category: Logika
 summary: Kesesatan atau kekeliruan adalah kesalahan yang terjadi dalam aktivitas berpikir karena penyalahgunaan bahasa (verbal) dan/atau relevansi (materi).
-tags: logika, informasi, kesalahan logika, sesat
+tags: informasi, kesalahan logika, sesat
 ---
 
 Kesesatan atau kekeliruan adalah kesalahan yang terjadi dalam aktivitas berpikir karena penyalahgunaan bahasa (verbal) dan/atau relevansi (materi). Kesesatan merupakan bagian dari logika yang mempelajari beberapa jenis kesesatan penalaran sebagai lawan dari argumentasi logis. Kesalahan yang disebabkan oleh bahasa yang salah antara lain karena pemilihan istilah yang salah, sedangkan relevansi yang salah dapat disebabkan oleh (1) pemilihan premis yang salah (pembuatan premis dari proposisi yang salah), atau (2) prosesnya dalam mendeduksi premis yang salah (premis tidak terkait dengan proposisi salah pada kesimpulan yang harus dicari). Suatu kesalahan yang kejadiannya terdapat dalam kesalahan penalaran disebut kesalahan logika.
@@ -14,7 +14,7 @@ Kekeliruan juga diartikan sebagai kecacatan yang melemahkan argumen. Argumen yan
 ## Klasifikasi kesesatan
 Karena struktur dan penerapannya yang beragam, kekeliruan sulit untuk diklasifikasikan agar dapat memuaskan semua praktisi. Kekeliruan dapat diklasifikasikan secara ketat oleh struktur atau isinya, seperti mengklasifikasikannya sebagai kekeliruan logika formal atau kekeliruan logika informal, masing-masing. Klasifikasi kekeliruan informal dapat dibagi lagi ke dalam kategori seperti meragukan apakah yang pernyataan asli berarti, hal inilah yang disebut 'analisis linguistik'. Linguistik merupakan analisis untuk mengakui kesalahan, relevansi melalui penghilangan, relevansi melalui intrusi, dan relevansi melalui anggapan. Dalam perkembangan sejarah logika filosofis, ada berbagai jenis kesalahan inferensi. Meskipun model klasifikasi kesesatan yang dianggap standar sejauh ini belum diterima oleh para ahli, mengingat cara penalaran manusia sangat menyimpang, dalam istilah awam, kesalahan atau kesesatan dapat dibagi menjadi dua jenis yakni kesesatan formal, kesesatan informal dan kesesatan material.
 ## Kesesatan formal
-Kekeliruan formal atau kesesatan formal, kesalahan deduktif, kesalahan logis atau non sequitur ( bahasa Latin artinya "tidak mengikuti") didefiniskan kesalahan yang berasal dari suatu kecacatan dalam struktur argumen deduktif yang membuat argumen tidak valid. Kecacatan dapat dengan rapi diekspresikan dalam sistem logika standar. Struktur yang mendasari argumen formal bagaimanapun juga akan melibatkan pola kesimpulan. Kehadiran kekeliruan formal tidak menyiratkan apa pun tentang premis argumen atau kesimpulannya. Keduanya mungkin benar-benar benar, atau bahkan lebih mungkin sebagai akibat dari argumen tersebut; tetapi argumen deduktif masih tidak valid karena kesimpulannya tidak mengikuti premis dengan cara yang dijelaskan. Kesesatan formal adalah kesalahan yang disebabkan oleh bentuk argumen yang salah atau tidak valid. Kesalahan ini terjadi karena pelanggaran prinsip logis tentang istilah dan klausa dalam suatu argumen. Sebuah kesimpulan mungkin menjadi kesimpulan dari suatu argumen, tetapi banyak kesimpulan tidak akan.
+Kekeliruan formal atau kesesatan formal, kesalahan deduktif, kesalahan logis atau non sequitur (bahasa Latin artinya "tidak mengikuti") didefiniskan kesalahan yang berasal dari suatu kecacatan dalam struktur argumen deduktif yang membuat argumen tidak valid. Kecacatan dapat dengan rapi diekspresikan dalam sistem logika standar. Struktur yang mendasari argumen formal bagaimanapun juga akan melibatkan pola kesimpulan. Kehadiran kekeliruan formal tidak menyiratkan apa pun tentang premis argumen atau kesimpulannya. Keduanya mungkin benar-benar benar, atau bahkan lebih mungkin sebagai akibat dari argumen tersebut; tetapi argumen deduktif masih tidak valid karena kesimpulannya tidak mengikuti premis dengan cara yang dijelaskan. Kesesatan formal adalah kesalahan yang disebabkan oleh bentuk argumen yang salah atau tidak valid. Kesalahan ini terjadi karena pelanggaran prinsip logis tentang istilah dan klausa dalam suatu argumen. Sebuah kesimpulan mungkin menjadi kesimpulan dari suatu argumen, tetapi banyak kesimpulan tidak akan.
 ## Kesesatan informal
 Berbeda dengan kekeliruan formal, kekeliruan informal atau kesesatan informal didefiniskan kesalahan yang berasal dari kesalahan penalaran selain cacat dalam bentuk logis dari argumen. tetapi masih tetap tidak meyakinkan secara rasional. Namun demikian, kekeliruan informal berlaku untuk argumen deduktif dan non-deduktif. Dalam analsis kekeliruan informal berdasarkan karakteristik adalah tertuju pada satu peserta untuk membujuk yang lain bahwa proposisi tertentu harus diterima. Meskipun bentuk argumen yang mungkin relevan, kekeliruan jenis ini diibaratkan sebagai jenis kesalahan dalam penalaran yang muncul dari kesalahan penanganan isi proposisi yang membentuk argumen.
 ## Kesesatan material
@@ -61,7 +61,7 @@ Contoh lainnya: Ayam makan cacing mati.
 - Arti 1: Ayam makan, lalu cacing mati
 - Arti 2: Ayam makan cacing lalu ayam tersebut mati
 - Arti 3: Ayam sedang memakan seekor cacing yang sudah mati.
-Panda eat shoots and leaves .
+Panda eat shoots and leaves.
 - Arti 1: Panda makan, lalu nembak, kemudian pergi.
 - Arti 2: Seekor panda makan pucuk bambu dan daun-daun.
 “Dinda sedang berencana untuk pulang ke desa dengan saudarinya meninggal”
@@ -69,16 +69,16 @@ dari kalimat di atas terdapat dua hal yang mungkin dapat dipahami:
 - Dinda meninggal dengan saudarinya.
 - Dinda orang yang telah meninggal, akan pulang ke desa bersama saudarinya.
 ## Kesesatan Metaforis
-Disebut juga ( fallacy of metaphorization ) adalah kesesatan yang terjadi karena pencampur adukkan arti kiasan dan arti sebenarnya. Artinya terdapat persamaan dan perbedaan antara kedua pengertian tersebut. Namun, jika dalam suatu argumen makna kiasan disamakan dengan makna sebenarnya sehingga terjadi kesalahan metafora, yang juga dikenal sebagai kesalahan yang bersumber dari analogi palsu.
+Disebut juga (fallacy of metaphorization) adalah kesesatan yang terjadi karena pencampur adukkan arti kiasan dan arti sebenarnya. Artinya terdapat persamaan dan perbedaan antara kedua pengertian tersebut. Namun, jika dalam suatu argumen makna kiasan disamakan dengan makna sebenarnya sehingga terjadi kesalahan metafora, yang juga dikenal sebagai kesalahan yang bersumber dari analogi palsu.
 Misalnya, Pemuda merupakan tulang punggung negara. Kesesatan dalam tafsir: pemuda di sini adalah arti sebenarnya dari pemuda, dan tulang punggung adalah kiasan karena keadaan tidak ada organisme hidup dan tidak ada tulang punggung seperti vertebrata.
 Pencampur adukkan makna sebenarnya dan kiasan dari sebuah kata atau frasa sering disengaja seperti yang terjadi di dunia komedi. Kesesatan metaforis serinig kali dikenal dengan nama kesesatan karena analogi palsu.
 Contoh dari kesesatan metaforis dalam sebuah lelucon di bawah ini.
 Pembicara 1: Hewan apa yang haram?
 Pembicara 2: Babi
 P 1: Hewan apa yang lebih haram dari hewan yang haram?
-P 2: ?
-P 1: Babi hamil! Karena mengandung babi . Nah, sekarang hewan apa yang paling haram? Lebih haram daripada babi hamil?
-P 2: ?
+P 2:?
+P 1: Babi hamil! Karena mengandung babi. Nah, sekarang hewan apa yang paling haram? Lebih haram daripada babi hamil?
+P 2:?
 P 1: Babi hamil di luar nikah! Karena anak babinya anak haram.
 ## Kesesatan Relevansi
 Kesesatan relevansi adalah sesat pikir yang dapat terjadi karena argumentasi yang dibuat tidak diarahkan pada masalah yang sebenarnya tetapi pada situasi pribadi dan karakteristik pribadi seseorang (lawan bicara) yang sebenarnya tidak berhubungan dengan kebenaran atau kesalahan isi argumentasi.
@@ -168,7 +168,7 @@ Contoh:
 Guru: "Kelas dimulai jam 7:30 kenapa kamu datang jam 8:30?"
 Murid: "Ya, karena saya terlambat.."
 Kesesatan petitio principii juga dikenal karena pernyataan berupa pengulangan prinsip dengan prinsip.
-## Kesesatan non causa pro causa (post hoc ergo propter hoc/ false cause )
+## Kesesatan non causa pro causa (post hoc ergo propter hoc/ false cause)
 Kesesatan yang dilakukan karena penarikan penyimpulan sebab-akibat dari apa yang terjadi sebelumnya adalah penyebab sesungguhnya suatu kejadian berdasarkan dua peristiwa yang terjadi secara berurutan. Orang lalu cenderung berkesimpulan bahwa peristiwa pertama merupakan penyeab bagi peristiwa kedua, atau peristiwa kedua adalah akiat dari peristiwa pertama - padahal urutan waktu saja tidak dengan sendirinya menunjukkan hubungan sebab-akibat.
 Kesesatan ini dikenal pula dengan nama kesesatan post-hoc ergo propter hoc (sesudahnya maka karenanya)
 Contoh:
@@ -184,7 +184,7 @@ Kesesatan komposisi terjadi karena keterlibatan dengan ambil bagian suatu atribu
 Ini bukanlah kasus bahwa apa yang benar untuk bagian-bagian tidak bisa juga benar untuk keseluruhan. Hal ini dimungkinkan untuk membuat argumen serupa dengan di atas yang tidak keliru dan yang memiliki kesimpulan yang mengikuti secara sah dari premis. Adapun contoh-contoh lainnya yaitu:
 - Karena atom uang logam memiliki massa, maka uang logam itu sendiri pasti memiliki massa.
 - Karena semua komponen mesin ini seluruhnya berwarna putih, maka mesin itu sendiri juga harus seluruhnya berwarna putih.
-Contoh lainnya :
+Contoh lainnya:
 - Sebagian orang di kepermerintahan korupsi. Si A merupakan anggota dewan perwakilan rakyat, maka Si A juga melakukan korupsi.
 - Kenyataan banyak pasangan muda-mudi yang telah menikah cepat berpisah. Si Yani dan si Dimas adalah pasangan muda-mudi yang telah menikah, pasti dalam waktu dekat mereka berpisah.
 ## Kesesatan karena pertanyaan yang kompleks

@@ -2,7 +2,7 @@
 title: Kabinet Reformasi Pembangunan
 category: Kabinet Indonesia
 summary: Kabinet Reformasi Pembangunan adalah kabinet pemerintahan Presiden ke-3 Republik Indonesia, B. J. Habibie. Kabinet ini diumumkan pada 22 Mei 1998 dan bertugas sejak 23 Mei 1998 hingga masa baktinya berakhir pada 20 Oktober 1999.
-tags: kabinet indonesia, pendirian tahun 1998 di indonesia, kabinet yang didirikan tahun 1998, kabinet, reformasi
+tags: pendirian tahun 1998 di indonesia, kabinet yang didirikan tahun 1998, kabinet, reformasi
 ---
 
 Kabinet Reformasi Pembangunan adalah kabinet pemerintahan Presiden ke-3 Republik Indonesia, B. J. Habibie. Kabinet ini diumumkan pada 22 Mei 1998 dan bertugas sejak 23 Mei 1998 hingga masa baktinya berakhir pada 20 Oktober 1999. Kabinet ini terdiri dari sejumlah menteri koordinator, sejumlah menteri pemimpin departemen, sejumlah menteri negara, Sekretaris Negara, dan Jaksa Agung.

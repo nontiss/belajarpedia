@@ -1,11 +1,11 @@
 ---
 title: Gervais Yao Kouassi
 category: Pemain sepak bola Pantai Gading
-summary: Gervais Yao Kouassi ( ) dikenal sebagai Gervinho , adalah mantan pemain sepak bola profesional Pantai Gading yang dahulu biasa bermain sebagai penyerang.
-tags: pemain sepak bola pantai gading, pemain arsenal f.c., pemain le mans fc, gervais, kouassi
+summary: Gervais Yao Kouassi dikenal sebagai Gervinho, adalah mantan pemain sepak bola profesional Pantai Gading yang dahulu biasa bermain sebagai penyerang.
+tags: pemain arsenal f.c., pemain le mans fc, gervais, kouassi
 ---
 
-Gervais Yao Kouassi ( ) dikenal sebagai Gervinho , adalah mantan pemain sepak bola profesional Pantai Gading yang dahulu biasa bermain sebagai penyerang.
+Gervais Yao Kouassi dikenal sebagai Gervinho, adalah mantan pemain sepak bola profesional Pantai Gading yang dahulu biasa bermain sebagai penyerang.
 Gervinho memulai kariernya di ASEC Mimosas dan Toumodi, sebelum pindah ke Belgia pada tahun 2004 untuk bermain untuk Beveren. Antara tahun 2007 dan 2011, dia bermain di Ligue 1 Perancis, awalnya di Le Mans dan kemudian di Lille. Di musim terakhirnya di Prancis, ia membantu klubnya memenangkan liga dan Coupe de France. Dia dijual ke Arsenal pada tahun 2011 seharga £10,8 juta dan pindah ke AS Roma pada tahun 2013 seharga €8 juta. Pada Januari 2016, Gervinho berpindah ke Hebei China Fortune. Pada Agustus 2018, ia bergabung dengan Parma.
 Gervinho adalah pensiunan pemain internasional Pantai Gading. Ia telah mencatatkan lebih dari 80 penampilan untuk timnas sejak debutnya pada 2007 hingga 2021, dengan mencetak 23 gol. Dia adalah bagian dari skuad di lima turnamen Piala Negara-Negara Afrika dan dua Piala Dunia FIFA
 ## Karier klub

@@ -1,11 +1,11 @@
 ---
 title: Chichén Itzá
 category: Situs Warisan Dunia UNESCO di Meksiko
-summary: Chichén Itzá ( ); adalah suatu Situs Peradaban Maya di Meksiko pada abad 800 SM. Piramida Kukulcan di kompleks situs bersejarah ini dipercaya sebagai pusat kegiatan politik dan ekonomi peradaban bangsa Maya yang terletak di Semenanjung Yuca
-tags: situs warisan dunia unesco di meksiko, situs maya, piramida mesoamerika, chich
+summary: Chichén Itzá; adalah suatu Situs Peradaban Maya di Meksiko pada abad 800 SM. Piramida Kukulcan di kompleks situs bersejarah ini dipercaya sebagai pusat kegiatan politik dan ekonomi peradaban bangsa Maya yang terletak di Semenanjung Yuca
+tags: situs maya, piramida mesoamerika, chich
 ---
 
-Chichén Itzá ( ); adalah suatu Situs Peradaban Maya di Meksiko pada abad 800 SM. Piramida Kukulcan di kompleks situs bersejarah ini dipercaya sebagai pusat kegiatan politik dan ekonomi peradaban bangsa Maya yang terletak di Semenanjung Yucatan (kini wilayah Meksiko). Itza merupkan titik sentral kompleks bangunan lainnya seperti Piramida Kukulcan, Candi Chac Mool, dan bangunan Seribu Tiang.
+Chichén Itzá; adalah suatu Situs Peradaban Maya di Meksiko pada abad 800 SM. Piramida Kukulcan di kompleks situs bersejarah ini dipercaya sebagai pusat kegiatan politik dan ekonomi peradaban bangsa Maya yang terletak di Semenanjung Yucatan (kini wilayah Meksiko). Itza merupkan titik sentral kompleks bangunan lainnya seperti Piramida Kukulcan, Candi Chac Mool, dan bangunan Seribu Tiang.
 ## Pusat kebudayaan Suku Maya
 Candi Chichen Itza merupakan peninggalan arkeologi suku Maya yang paling lengkap serta masih terawat dengan baik. Situs peradaban Maya di Meksiko ini, pada 7 Juli 2007, terpilih sebagai salah satu dari tujuh keajaiban dunia hasil pilihan 100 juta orang via email dan sms (layanan pesan singkat) yang diadakan oleh Swiss Foundation.
 Menurut buku budaya suku Maya dari Chilam Balam, kompleks candi ini dibangun antara tahun 502-522 Masehi. Suku Maya hanya menempatinya selama 200 tahun, kemudian mereka berpindah ke daerah pantai di Campeche. Namun versi lain mengatakan, Chichen Itza dibangun sekitar 800 tahun sebelum masehi.

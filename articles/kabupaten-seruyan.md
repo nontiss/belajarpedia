@@ -2,15 +2,15 @@
 title: Kabupaten Seruyan
 category: Kabupaten Seruyan
 summary: Kabupaten Seruyan adalah salah satu kabupaten yang berada di provinsi Kalimantan Tengah, Indonesia. Ibu kota kabupaten ini terletak di Kuala Pembuang.
-tags: kabupaten seruyan, kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, seruyan
+tags: kabupaten di kalimantan tengah, kabupaten di indonesia, kabupaten, seruyan
 ---
 
-Kabupaten Seruyan adalah salah satu kabupaten yang berada di provinsi Kalimantan Tengah, Indonesia. Ibu kota kabupaten ini terletak di Kuala Pembuang. Pada semester 1 tahun 2024, penduduk kabupaten ini berjumlah 158.282 jiwa, dengan kepadatan 10 jiwa/km 2 .
+Kabupaten Seruyan adalah salah satu kabupaten yang berada di provinsi Kalimantan Tengah, Indonesia. Ibu kota kabupaten ini terletak di Kuala Pembuang. Pada semester 1 tahun 2024, penduduk kabupaten ini berjumlah 158.282 jiwa, dengan kepadatan 10 jiwa/km 2.
 ## Sejarah
 ## Sejarah awal
 Menurut laporan Radermacher, pada tahun 1780 yang menjabat sebagai kepala daerah Pembuang (sekarang Kabupaten Seruyan) adalah Raden Jaya, yang memerintah di bawah otoritas Kesultanan Banjar.
 Pada tanggal 13 Agustus 1787, kekuasaan atas wilayah Pembuang Banjar diserahkan oleh Sultan Tahmidullah II dari Banjar kepada Perusahaan Hindia Timur Belanda (VOC). Pada tahun 1834, Kjai ngabei Djaja-negara menjabat sebagai kepala daerah Pambuang.
-Menurut Staatsblad van Nederlandisch Indië pada tahun 1849, wilayah ini termasuk dalam Zuid-ooster-afdeeling berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie , pada 27 Agustus 1849, No. 8 Kemudian, pada tahun 1855, daerah ini dimasukkan ke dalam De zuider-afdeeling van Borneo.
+Menurut Staatsblad van Nederlandisch Indië pada tahun 1849, wilayah ini termasuk dalam Zuid-ooster-afdeeling berdasarkan Bêsluit van den Minister van Staat, Gouverneur-Generaal van Nederlandsch-Indie, pada 27 Agustus 1849, No. 8 Kemudian, pada tahun 1855, daerah ini dimasukkan ke dalam De zuider-afdeeling van Borneo.
 Selama masa pemerintahan Distrik Pembuang, wilayah Seruyan terdiri dari 13 Kampung yang waktu itu disebut "Shoofd", dan pejabat pemerintahannya disebut "Asisten Kjai", sedangkan kedudukan pemerintahannya langsung dari Sampit. Kampung-kampung tersebut adalah Kampung Beratih (sekarang Kuala Pembuang), Kampung Telaga Pulang, Kampung Sembuluh, Kampung Pembuang Hulu, Kampung Asam, Kampung Durian Kait, Kampung Sandul, Kampung Sukamandang, Kampung Rantau Pulut, Kampung Tumbang Kale, Kampung Tumbang Manjul, Kampung Sepundu Hantu, Kampung Tumbang Darap.
 Pada tahun 1902, terjadi perpindahan pusat Pemerintahan "Onderdistrict" dari Telaga Pulang ke Pembuang Hulu. Kemudian, pada tahun 1905, ibu kota distrik dipindahkan lagi ke Kuala Pembuang, karena letaknya di pesisir selatan, sehingga dianggap strategis terutama bagi kegiatan pemerintahan, perhubungan dan perekonomian saat itu.
 ## Kecamatan Seruyan
@@ -20,7 +20,7 @@ Sejak pemerintahan Darwan Ali sebagai bupati, ekonomi Kabupaten Seruyan sebagian
 Pada pertengahan tahun 2023, sempat terjadi bentrokan antara massa dengan perusahaan sawit di wilayah utara dan tengah Kabupaten Seruyan. Masyarakat menuntut agar perusahaan segera memberikan plasma kelapa sawit yang dijanjikan akan diberikan oleh perusahaan. Tercatat ada 13 mobil yang dirusak oleh masyarakat pada bentrokan ini, sementara Bupati Seruyan saat itu, Yulhaidir dikabarkan jatuh sakit. Meskipun begitu, kepolisian telah memastikan bahwa keadaan saat ini telah kondusif.
 ## Geografi
 Secara astronomis, Kabupaten Seruyan terletak antara 111°49′ sampai dengan 112°84′ Bujur Timur, dan mulai 0°77′ sampai dengan
-3°56′ Lintang Selatan. Kabupaten Seruyan merupakan kabupaten pemekaran dari Kabupaten Kotawaringin Timur. Kabupaten ini memiliki luas wilayah sebesar 16.404 km 2 .
+3°56′ Lintang Selatan. Kabupaten Seruyan merupakan kabupaten pemekaran dari Kabupaten Kotawaringin Timur. Kabupaten ini memiliki luas wilayah sebesar 16.404 km 2.
 ## Hidrologi
 Secara umum, pola sungai di Kabupaten Seruyan memiliki pola dendritik dengan salah satu sifat utamanya yaiitu apabila terjadi hujan merata di semua daerah aliran sungai, maka puncak banjirnya akan demikian tinggi sehingga mempunyai potensi besar untuk menggenangi daerah yang ada di sekitar aliran sungai, khususnya di bagian hilir sungai. Sungai Seruyan dengan panjang ±350 km, merupakan sungai utama yang mengalir dari pegunungan Schwaner di utara sampai Laut Jawa di selatan. Pada Sungai Seruyan, terdapat 6 (enam) buah anak sungai besar dan dapat digunakan sebagai sumber air dan sarana transportasi. Keenam anak sungai tersebut meliputi Danau Sembuluh, Kuala Besar, Manjui, Salau, Pukun dan Sungai Kale. Air sungai tersebut telah dimanfaatkan oleh masyarakat untuk mandi, cuci, kakus (MCK), air minum, serta irigasi persawahan. Selain air sungai, masyarakat juga memanfaatkan air tanah dengan kedalaman berkisar antara 1-7 meter pada sistem lahan daratan seperti yang terdapat di Kecamatan Seruyan Hilir.
 ## Pemerintahan

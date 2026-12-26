@@ -2,7 +2,7 @@
 title: Benteng Kuto Besak
 category: Kota Palembang
 summary: Kuto Besak ("Kota Besar") atau yang secara tautologis sering disebut Benteng Kuto Besak (“Benteng Kota Besar”) adalah salah satu peninggalan bersejarah yang terdapat di Kota Palembang, Sumatera Selatan.
-tags: kota palembang, tempat wisata di sumatera selatan, benteng di sumatera selatan, benteng, besak
+tags: tempat wisata di sumatera selatan, benteng di sumatera selatan, benteng, besak
 ---
 
 Kuto Besak ("Kota Besar") atau yang secara tautologis sering disebut Benteng Kuto Besak (“Benteng Kota Besar”) adalah salah satu peninggalan bersejarah yang terdapat di Kota Palembang, Sumatera Selatan. Benteng ini terletak di tepian Sungai Musi, di Jalan Sultan Mahmud Badarudin, 19 Ilir, Bukit Kecil, Kota Palembang. Benteng ini dibangun oleh pribumi, bukan oleh kolonial Belanda.

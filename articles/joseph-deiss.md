@@ -2,7 +2,7 @@
 title: Joseph Deiss
 category: Kelahiran 1946
 summary: Joseph Deiss (lahir 18 Januari 1946) adalah ekonom, politikus, dan anggota Partai Rakyat Demokrat Kristen (CVP/PDC).
-tags: kelahiran 1946, orang dari fribourg (kota), anggota dewan federal swiss, joseph, deiss
+tags: orang dari fribourg, anggota dewan federal swiss, joseph, deiss
 ---
 
 - Untuk Penulis Amerika (1912-1999), lihat Joseph Jay Deiss.

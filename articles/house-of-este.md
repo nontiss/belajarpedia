@@ -1,11 +1,11 @@
 ---
 title: House of Este
 category: House of Este
-summary: The House of Este ( , , ) is a European dynasty of Longobard origin whose members ruled parts of Italy and Germany for many centuries.
-tags: house of este, italian noble families, italian nobility, house
+summary: The House of Este is a European dynasty of Longobard origin whose members ruled parts of Italy and Germany for many centuries.
+tags: italian noble families, italian nobility, house
 ---
 
-The House of Este ( , , ) is a European dynasty of Longobard origin whose members ruled parts of Italy and Germany for many centuries.
+The House of Este is a European dynasty of Longobard origin whose members ruled parts of Italy and Germany for many centuries.
 The original House of Este's elder branch, which is known as the House of Welf, included dukes of Bavaria and of Brunswick. This branch produced Britain's Hanoverian monarchs, as well as one Emperor of Russia (Ivan VI) and one Holy Roman Emperor (Otto IV).
 The original House of Este's younger branch, which is simply called the House of Este, included rulers of Ferrara This branch's male line became extinct with the death of Ercole III in 1803.
 ## Origins
@@ -21,7 +21,7 @@ After the peace ending the Napoleonic Wars reshaped Europe, ushering in the mode
 The senior branch of the House of Welf continued to be ruled by the princes of Brunswick-Wolfenbüttel, as undisputed until the death of the ruling duke of Brunswick Prince William VIII, in 1884. Prior to his death, his brother Charles II from Geneva, as exiled de jure ruler of the house, had declared the Prussian annexation of the crown and the earlier Hanoverian usurpation absolutely illegal acts of usurpation inside of the German House. At his death, his grandson continued internationally recognized appeals. Hanover formed the Guelph Party (or German Party) to continue political appeals against the Prussian and German annexations of the crown.
 ## Younger branch – Margraves of Este
 All later generations of the Italian branch are descendants of Fulco d'Este. From 1171 on, his descendants were titled Margraves of Este.
-Obizzo I (d. 1193), the first margrave, battled against Emperor Frederick I Barbarossa. His nephew Azzo d'Este VI (1170–1212) became podestà of Mantua and Verona. As the dowry of his niece the Marchesella , Ferrara passed to Azzo VI d'Este In 1146, with the last of the Adelardi. In 1242 Azzo VII Novello was nominated podestà for his lifetime.
+Obizzo I (d. 1193), the first margrave, battled against Emperor Frederick I Barbarossa. His nephew Azzo d'Este VI (1170–1212) became podestà of Mantua and Verona. As the dowry of his niece the Marchesella, Ferrara passed to Azzo VI d'Este In 1146, with the last of the Adelardi. In 1242 Azzo VII Novello was nominated podestà for his lifetime.
 The lordship of Ferrara was made hereditary by Obizzo II (d. 1293), who was proclaimed Lord of Ferrara in 1264, Lord of Modena in 1288, and Lord of Reggio in 1289. Ferrara was a papal fief and the Este family were given the position of hereditary papal vicars in 1332.
 Ferrara became a significant center of culture under Niccolò d'Este III (1384–1441), who received several popes with great magnificence, especially Eugene IV. He held a Council in Ferrara in 1438, later known as the Council of Florence.
 His successors were his illegitimate sons Leonello (1407–1450) and Borso (1413–1471), who was elevated to Duke of Modena and Reggio by Emperor Frederick III in 1452, receiving these duchies as imperial fiefs. In 1471, he received the duchy of Ferrara as papal fief from Pope Paul II, for which occasion splendid frescoes were executed at Palazzo Schifanoia.

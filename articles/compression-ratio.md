@@ -2,10 +2,10 @@
 title: Compression ratio
 category: Engine technology
 summary: The compression ratio is the ratio between the maximum and minimum volume during the compression stage of the power cycle in a piston or Wankel engine. A fundamental specification for such engines, it can be measured in two different ways.
-tags: engine technology, engineering ratios, piston engines, compression, ratio
+tags: engineering ratios, piston engines, compression, ratio
 ---
 
-The compression ratio is the ratio between the maximum and minimum volume during the compression stage of the power cycle in a piston or Wankel engine. A fundamental specification for such engines, it can be measured in two different ways. The simpler way is the static compression ratio : in a reciprocating engine, this is the ratio of the volume of the cylinder when the piston is at the bottom of its stroke to that volume when the piston is at the top of its stroke. The dynamic compression ratio is a more advanced calculation which also takes into account gases entering and exiting the cylinder during the compression phase.
+The compression ratio is the ratio between the maximum and minimum volume during the compression stage of the power cycle in a piston or Wankel engine. A fundamental specification for such engines, it can be measured in two different ways. The simpler way is the static compression ratio: in a reciprocating engine, this is the ratio of the volume of the cylinder when the piston is at the bottom of its stroke to that volume when the piston is at the top of its stroke. The dynamic compression ratio is a more advanced calculation which also takes into account gases entering and exiting the cylinder during the compression phase.
 ## Effect and typical ratios
 A high compression ratio is desirable because it allows an engine to extract more mechanical energy from a given amount of fuel due to its higher thermal efficiency. This occurs because internal combustion engines are heat engines, and higher compression ratios allow more energy to be converted into useful work from the same amount of fuel, while giving a longer expansion cycle, creating more mechanical power output and potentially lowering exhaust gas temperatures.
 ## Petrol engines
@@ -22,7 +22,7 @@ The compression ratio may be higher in engines running exclusively on liquefied 
 ## Motorsport engines
 Motorsport engines often run on high-octane petrol and can therefore use higher compression ratios. For example, motorcycle racing engines can use compression ratios as high as 14.7:1, and it is common to find motorcycles with compression ratios above 12.0:1 designed for 95 or higher octane fuel. Ethanol and methanol can take significantly higher compression ratios than gasoline. Racing engines burning methanol and ethanol fuel often have a compression ratio of 14:1 to 16:1.
 ## Mathematical formula
-In a reciprocating engine, the static compression ratio ( ) is the ratio between the volume of the cylinder and combustion chamber when the piston is at the bottom of its stroke, and the volume of the combustion chamber when the piston is at the top of its stroke. It is therefore calculated by the formula
+In a reciprocating engine, the static compression ratio is the ratio between the volume of the cylinder and combustion chamber when the piston is at the bottom of its stroke, and the volume of the combustion chamber when the piston is at the top of its stroke. It is therefore calculated by the formula
 where
 - is the displacement volume. This is the volume inside the cylinder displaced by the piston from the beginning of the compression stroke to the end of the stroke.
 - is the clearance volume. This is the volume of the space in the cylinder left at the end of the compression stroke.

@@ -2,7 +2,7 @@
 title: Kim Simin
 category: Tokoh Dinasti Joseon
 summary: Kim Simin (Hangul: 김시민, Hanzi: 金時敏, 1554-1592) adalah seorang jenderal dan patriot Korea pada masa Dinasti Joseon.
-tags: tokoh dinasti joseon, tokoh militer korea, kematian akibat perang, simin
+tags: tokoh militer korea, kematian akibat perang, simin
 ---
 
 Kim Simin (Hangul: 김시민, Hanzi: 金時敏, 1554-1592) adalah seorang jenderal dan patriot Korea pada masa Dinasti Joseon. Ia terkenal akan kepahlawanannya dalam perjuangannya yang heroik mempertahankan Kastil Jinju dari serbuan Jepang ketika Toyotomi Hideyoshi menginvasi Korea yang dikenal dalam sejarah sebagai Perang Tujuh Tahun atau Perang Imjin.
@@ -19,6 +19,6 @@ Pasukan Jepang menyerbu kastil itu, mereka memakai tangga untuk memanjat tembok,
 ## Kematian
 Pada hari ketiga pertempuran, Kim gugur setelah sebuah peluru mengenai dahinya. Pasukan Jepang terus menyerang dengan sengit pasukan Korea yang baru kehilangan komandannya itu., mereka mempergencar serangan untuk menjatuhkan moral pasukan Korea. Namun sisa pasukan Kim terus bertahan, upaya Jepang untuk menaiki tembok masih belum membuahkan hasil sekalipun dengan bantuan pasukan senapan. Situasi di kastil semakin kritis sejak gugurnya Kim ditambah lagi amunisi makin lama makin menipis.
 Untunglah, pasukan milisi pimpinan Gwak Jae-u tiba pada suatu malam dengan 3000an gerilyawannya. Namun bagaimanapun jumlah mereka belum cukup untuk menandingi pasukan lawan. Maka Gwak memerintahkan anak buahnya untuk mengalihkan perhatian musuh dengan membunyikan trompet dan membuat suara-suara gaduh. Pasukan Jepang mengira musuhnya mendapat bala bantuan besar sehingga tidak berani untuk mengambil risiko, mereka memutuskan untuk mundur dan membubarkan kepungan terhadap Kastil Jinju. Mundurnya pasukan Jepang membangkitkan semangat pasukan Korea, moral mereka untuk mengusir pasukan asing semakin membara.
-Tahun 1604, setelah berakhirnya perang dengan Jepang, Kim secara anumerta mendapat gelar Sangnakgun (상락군; 上洛君) dan nama kehormatan Chungmu (충무; 忠武) bersama dengan laksamana Yi Sunsin, pahlawan besar Korea lainnya.
+Tahun 1604, setelah berakhirnya perang dengan Jepang, Kim secara anumerta mendapat gelar Sangnakgun dan nama kehormatan Chungmu bersama dengan laksamana Yi Sunsin, pahlawan besar Korea lainnya.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kim_Simin

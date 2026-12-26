@@ -2,7 +2,7 @@
 title: Taman Nasional Siberut
 category: Pulau Siberut
 summary: Taman Nasional Siberut adalah taman nasional yang terletak di Pulau Siberut, Kabupaten Kepulauan Mentawai, Sumatera Barat. Luas lahan yang ditempatinya adalah 190.500 hektare.
-tags: pulau siberut, taman nasional di indonesia, kawasan strategis pariwisata nasional, taman, nasional
+tags: taman nasional di indonesia, kawasan strategis pariwisata nasional, taman, nasional
 ---
 
 Taman Nasional Siberut adalah taman nasional yang terletak di Pulau Siberut, Kabupaten Kepulauan Mentawai, Sumatera Barat. Luas lahan yang ditempatinya adalah 190.500 hektare. Penetapannya sebagai taman nasional berdasarkan Surat Keputusan Menteri Kehutanan Nomor 407/Kpts-II/1993. Sebelum ditetapakan sebagai taman nasional, Pulau Siberut sudah ditetapkan sebagai cagar biosfer melalui Proyek Manusia dan Biosfer yang diadakan oleh UNESCO pada tahun 1981.

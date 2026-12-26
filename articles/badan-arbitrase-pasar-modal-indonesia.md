@@ -1,11 +1,11 @@
 ---
 title: Badan Arbitrase Pasar Modal Indonesia
 category: Organisasi regulator mandiri
-summary: Badan Arbitrase Pasar Modal Indonesia (BAPMI) atau dalam bahasa Inggris disebut Indonesian Capital Market Arbitration Board , didirikan oleh Organisasi Regulator Mandiri (Self Regulatory Organization - SROs) yaitu Bursa Efek Jakarta(BEJ), B
-tags: organisasi regulator mandiri, pasar modal di indonesia, badan, arbitrase, pasar
+summary: Badan Arbitrase Pasar Modal Indonesia (BAPMI) atau dalam bahasa Inggris disebut Indonesian Capital Market Arbitration Board, didirikan oleh Organisasi Regulator Mandiri (Self Regulatory Organization - SROs) yaitu Bursa Efek Jakarta(BEJ), B
+tags: pasar modal di indonesia, badan, arbitrase, pasar
 ---
 
-Badan Arbitrase Pasar Modal Indonesia (BAPMI) atau dalam bahasa Inggris disebut Indonesian Capital Market Arbitration Board , didirikan oleh Organisasi Regulator Mandiri (Self Regulatory Organization - SROs) yaitu Bursa Efek Jakarta(BEJ), Bursa Efek Surabaya (BES), P.T. Kliring Penjaminan Efek Indonesia (KPEI), dan P.T. Kustodian Sentral Efek Indonesia (KSEI) serta asosiasi-asosiasi di lingkungan pasar modal Indonesia untuk menjadi tempat menyelesaikan persengketaan perdata di bidang pasar modal melalui mekanisme penyelesaian di luarpengadilan.
+Badan Arbitrase Pasar Modal Indonesia (BAPMI) atau dalam bahasa Inggris disebut Indonesian Capital Market Arbitration Board, didirikan oleh Organisasi Regulator Mandiri (Self Regulatory Organization - SROs) yaitu Bursa Efek Jakarta(BEJ), Bursa Efek Surabaya (BES), P.T. Kliring Penjaminan Efek Indonesia (KPEI), dan P.T. Kustodian Sentral Efek Indonesia (KSEI) serta asosiasi-asosiasi di lingkungan pasar modal Indonesia untuk menjadi tempat menyelesaikan persengketaan perdata di bidang pasar modal melalui mekanisme penyelesaian di luarpengadilan.
 ## Sejarah pendirian BAPMI
 BAPMI didirikan dengan akta pendirian berdasarkan akta No. 15 yang dibuat oleh Notaris Fathiah Helmy SH dan ditandatangani di Jakarta pada tanggal 9 Agustus 2002 dengan disaksikan oleh Menteri Keuangan Republik Indonesia dalam suatu upacara di Departemen Keuangan Republik Indonesia.
 Selanjutnya BAPMI memperoleh pengesahan sebagai badan hukum melalui Keputusan Menteri Hukum dan Hak Azasi Manusia Republik Indonesia No: C-2620 HT.01.03.TH 2002, tanggal 29 Agustus 2002, dan pengesahan tersebut telah diumumkan dalam Berita Negara Republik Indonesia tanggal 18 Oktober 2002, Nomor 84/2002, Tambahan Berita Negara Nomor 5/PN/2002.
@@ -36,6 +36,6 @@ BAPMI telah mengeluarkan berbagai peraturan yang digunakan sebagai dasar bagi pr
 - Peraturan tentang biaya dan imbalan penyelesaian sengketa atau beda pendapat BAPMI: peraturan ini disahkan melalui keputusan BAPMI Nomor: Kep-01/BAPMI/07.2005, tanggal 21 Juli 2005, sebagai amendemen terhadap Keputusan BAPMI Nomor: Kep-02/BAPMI/11.2002, tanggal 19 November 2002.
 - Peraturan BAPMI tentang arbiter BAPMI: peraturan ini disahkan melalui keputusan BAPMI nomor: Kep-03/BAPMI/11.2002, tanggal 19 November 2002.
 - Pedoman benturan kepentingan dan afiliasi bagi arbiter dan mediator BAPMI: peraturan ini disahkan melalui keputusan BAPMI nomor: Kep-05/BAPMI/12.2002, tanggal 20 Desember 2002.
-- Etika perilaku ( Code of Conduct ) arbiter/mediator BAPMI: yang disahkan oleh rapat umum anggota tahunan BAPMI, tanggal 30 Juni 2004.
+- Etika perilaku (Code of Conduct) arbiter/mediator BAPMI: yang disahkan oleh rapat umum anggota tahunan BAPMI, tanggal 30 Juni 2004.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Badan_Arbitrase_Pasar_Modal_Indonesia

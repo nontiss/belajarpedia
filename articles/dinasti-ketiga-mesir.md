@@ -2,7 +2,7 @@
 title: Dinasti ketiga Mesir
 category: Dinasti Mesir Kuno
 summary: Dinasti Ketiga dari Mesir Kuno adalah dinasti pertama dari Kerajaan Lama. Dinasti lain dari Kerajaan Lama meliputi dinasti keempat, kelima, dan keenam. Ibu kota pada periode Kerajaan Lama terletak di Memphis.
-tags: dinasti mesir kuno, dinasti, ketiga, mesir
+tags: dinasti, ketiga, mesir
 ---
 
 Dinasti Ketiga dari Mesir Kuno adalah dinasti pertama dari Kerajaan Lama. Dinasti lain dari Kerajaan Lama meliputi dinasti keempat, kelima, dan keenam. Ibu kota pada periode Kerajaan Lama terletak di Memphis.

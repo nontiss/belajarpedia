@@ -2,7 +2,7 @@
 title: Atom (standar web)
 category: Standar berbasis XML
 summary: Nama Atom merujuk pada dua standar yang terkait. Atom Syndication Format adalah suatu bahasa XML yang dipergunakan untuk umpan web, sementara Atom Publishing Protocol (AtomPub or APP) adalah HTTP sederhana yang mendasari protokol untuk pemb
-tags: standar berbasis xml, bahasa markah, standar
+tags: bahasa markah, standar
 ---
 
 Nama Atom merujuk pada dua standar yang terkait. Atom Syndication Format adalah suatu bahasa XML yang dipergunakan untuk umpan web, sementara Atom Publishing Protocol (AtomPub or APP) adalah HTTP sederhana yang mendasari protokol untuk pembuatan dan pembaruan sumber daya web.
@@ -15,7 +15,7 @@ Umpan web dipergunakan oleh komunitas blogging untuk berbagi masukan headlines t
 Umumnya ini untuk menemukan umpan web pada Situs utama, juga sesuatu yang lebih kecil. Beberapa situs web membiarkan orang-orang memilih di antara RSS atau Atom untuk format umpan web; penawaran lain hanya RSS atau hanya Atom. Khususnya, banyak blog dan situs wiki menawarkan pengumpan web mereka pada format Atom.
 Pembaca umpan atau "aggregator" program biasanya digunakan untuk mengecek umpan dan memperlihatkan artikel baru. Sisi klien pembaca juga boleh didisain sebagai program standalone atau seperti ekstensi untuk program yang sudah ada seperti web browser. Browser mengarahkan ke arah diintegrasikannya fungsi pembaca umpan.
 Web mendasari pembaca umpan dan news aggregators tidak memerlukan instalasi perangkat lunak dan membuat pengguna "pengumpan" siap pada setiap komputer dengan Akses web. Beberapa aggregators syndicate (kombinasi) web mengumpan ke dalam pengumpan baru, misalnya, mengambil semua data sepak bola dari beberapa umpan olahraga dan menyediakan satu umpan sepak bola baru. Di sana juga ada beberapa mesin pencari untuk konten pengumpan web.
-Pada Halaman Web, pengumpan web (Atom dan RSS) secara khas dihubungkan dengan kata "Berlangganan" atau dengan web tidak resmi memberi logo pengumpan ( ).
+Pada Halaman Web, pengumpan web (Atom dan RSS) secara khas dihubungkan dengan kata "Berlangganan" atau dengan web tidak resmi memberi logo pengumpan.
 ## Contoh Umpan Atom 1.0
 Contoh dari dokumen pada Atom Syndication Format:
 ## Termasuk Dalam HTML

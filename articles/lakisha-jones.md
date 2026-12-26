@@ -1,13 +1,13 @@
 ---
 title: LaKisha Jones
 category: American idol
-summary: LaKisha Jones ( ) adalah seorang penyanyi dan pemeran wanita asal Amerika Serikat. Namanya mulai dikenal luas setelah berhasil menduduki posisi empat besar dalam American idol musim keenam.
-tags: american idol, penyanyi amerika serikat, lakisha, jones
+summary: LaKisha Jones adalah seorang penyanyi dan pemeran wanita asal Amerika Serikat. Namanya mulai dikenal luas setelah berhasil menduduki posisi empat besar dalam American idol musim keenam.
+tags: penyanyi amerika serikat, lakisha, jones
 ---
 
-LaKisha Jones ( ) adalah seorang penyanyi dan pemeran wanita asal Amerika Serikat. Namanya mulai dikenal luas setelah berhasil menduduki posisi empat besar dalam American idol musim keenam. LaKisha Jones merupakan ibu dari satu orang anak yang telah menggeluti dunia tarik suara sejak berusia lima tahun, dan terus mengasah bakatnya dalam menyanyikan bermacam-macam lagu.
-Dia mengikuti homeschooling di Flint, kemudian bersekolah di Flint Central High School, di mana, dalam salah satu pertunjukan paling awal, dia tampil dalam sebuah drama berjudul Lead Poisoning . Sementara di sekolah menengah atas, Jones tampil dengan salah satu kelompok di departemen paduan suara: Madrigal Singers. Jones lulus pada tahun 1998 dan melanjutkan studinya di University of Michigan-Flint, dengan jurusan musik. Selama kuliah, dia tampil di drama Godspell . Jones menyatakan dalam wawancara Idol bahwa Flint, Michigan adalah rumahnya. Dia adalah seorang ibu tunggal dengan seorang anak perempuan berusia lima tahun yang mendorongnya untuk mencoba Idol .
-Jones pindah ke Houston, Texas, di mana dia tinggal selama enam tahun. Salah satu pekerjaan paling awal di Houston adalah menjadi seorang sekretaris di Abundant Life Cathedral, sebuah gereja dengan 7,000 umat paroki. Sebelum bekerja di gereja, Jones bernyanyi dalam paduan suara beranggotakan 70 orang. Paduan suara telah menghasilkan penyanyi gospel terkenal Yolanda Adams, antara lain. Pada tahun 2006, Jones pindah ke Fort Meade, Maryland, untuk lebih dekat dengan sepupu dan kerabat lainnya. Pada saat itu, Jones memperoleh pekerjaan sebagai teller bank di Millersville, Maryland, yang dia tinggalkan saat pindah ke Hollywood untuk bersaing dalam American Idol .
+LaKisha Jones adalah seorang penyanyi dan pemeran wanita asal Amerika Serikat. Namanya mulai dikenal luas setelah berhasil menduduki posisi empat besar dalam American idol musim keenam. LaKisha Jones merupakan ibu dari satu orang anak yang telah menggeluti dunia tarik suara sejak berusia lima tahun, dan terus mengasah bakatnya dalam menyanyikan bermacam-macam lagu.
+Dia mengikuti homeschooling di Flint, kemudian bersekolah di Flint Central High School, di mana, dalam salah satu pertunjukan paling awal, dia tampil dalam sebuah drama berjudul Lead Poisoning. Sementara di sekolah menengah atas, Jones tampil dengan salah satu kelompok di departemen paduan suara: Madrigal Singers. Jones lulus pada tahun 1998 dan melanjutkan studinya di University of Michigan-Flint, dengan jurusan musik. Selama kuliah, dia tampil di drama Godspell. Jones menyatakan dalam wawancara Idol bahwa Flint, Michigan adalah rumahnya. Dia adalah seorang ibu tunggal dengan seorang anak perempuan berusia lima tahun yang mendorongnya untuk mencoba Idol.
+Jones pindah ke Houston, Texas, di mana dia tinggal selama enam tahun. Salah satu pekerjaan paling awal di Houston adalah menjadi seorang sekretaris di Abundant Life Cathedral, sebuah gereja dengan 7,000 umat paroki. Sebelum bekerja di gereja, Jones bernyanyi dalam paduan suara beranggotakan 70 orang. Paduan suara telah menghasilkan penyanyi gospel terkenal Yolanda Adams, antara lain. Pada tahun 2006, Jones pindah ke Fort Meade, Maryland, untuk lebih dekat dengan sepupu dan kerabat lainnya. Pada saat itu, Jones memperoleh pekerjaan sebagai teller bank di Millersville, Maryland, yang dia tinggalkan saat pindah ke Hollywood untuk bersaing dalam American Idol.
 Jones adalah pemenang dari pertunjukan bakat amatir Flint tahun 1997, The Supershow, yang sekarang-tidak diadakan lagi. Saat tinggal di Houston, dia menempati posisi kedua dalam kompetisi Gimme the Mic tahun 2005.
 Pada tanggal 5 Oktober 2008 di Beverly Hills, California, dia menikahi Larry Davis, penasihat keuangan. Dia memiliki seorang anak perempuan, Brionne (lahir 20 Februari 2003) dari hubungan masa lalu; pasangan tersebut menyambut anak pertama mereka, anak perempuan Ava LaRynn, pada bulan September 2009.
 ## American Idol
@@ -18,7 +18,7 @@ Dia juga membawakan lagu "Before You Come Back To Me" dari Stevie Wonder di sala
 ## Penampilan American Idol
 - Ketika Ryan Seacrest mengumumkan hasil untuk malam ini, Jones dinyatakan aman dalam posisi tiga besar.
 - Ketika Ryan Seacrest mengumumkan hasilnya pada malam itu, Jones termasuk di antara tiga terbawah, namun dinyatakan aman kedua saat Sanjaya Malakar dieliminasi.
-- Karena penampilannya di Idol Giving Back , Top 6 tetap utuh selama seminggu lagi.
+- Karena penampilannya di Idol Giving Back, Top 6 tetap utuh selama seminggu lagi.
 ## Diskografi
 ## Album
 ## EP

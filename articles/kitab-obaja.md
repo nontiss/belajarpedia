@@ -1,21 +1,21 @@
 ---
 title: Kitab Obaja
 category: Kitab Obaja
-summary: Kitab Obaja (disingkat Obaja ; akronim Ob. ) merupakan salah satu kitab yang termasuk dalam kelompok kitab-kitab kenabian dan khususnya dalam kelompok nabi-nabi kecil pada Perjanjian Lama di dalam Alkitab Kristen.
-tags: kitab obaja, kitab perjanjian lama, tanakh, kitab, obaja
+summary: Kitab Obaja (disingkat Obaja; akronim Ob.) merupakan salah satu kitab yang termasuk dalam kelompok kitab-kitab kenabian dan khususnya dalam kelompok nabi-nabi kecil pada Perjanjian Lama di dalam Alkitab Kristen.
+tags: kitab perjanjian lama, tanakh, kitab, obaja
 ---
 
-Kitab Obaja (disingkat Obaja ; akronim Ob. ) merupakan salah satu kitab yang termasuk dalam kelompok kitab-kitab kenabian dan khususnya dalam kelompok nabi-nabi kecil pada Perjanjian Lama di dalam Alkitab Kristen. Dalam Tanakh atau Alkitab Ibrani, kitab ini menjadi bagian dari kitab kolektif yang bernama "Dua Belas Nabi", yang termasuk dalam kelompok Nevi'im, atau yang lebih tepatnya dalam kelompok nabi-nabi akhir.
+Kitab Obaja (disingkat Obaja; akronim Ob.) merupakan salah satu kitab yang termasuk dalam kelompok kitab-kitab kenabian dan khususnya dalam kelompok nabi-nabi kecil pada Perjanjian Lama di dalam Alkitab Kristen. Dalam Tanakh atau Alkitab Ibrani, kitab ini menjadi bagian dari kitab kolektif yang bernama "Dua Belas Nabi", yang termasuk dalam kelompok Nevi'im, atau yang lebih tepatnya dalam kelompok nabi-nabi akhir.
 Kitab ini merupakan kitab terpendek dari seluruh kitab di dalam Perjanjian Lama, dengan hanya satu pasal dan 21 ayat.
 ## Isi
 Kitab Obaja menceritakan mengenai relasi Israel dengan Edom dan mengenai Hari Tuhan.
 ## Struktur
-Analisis terhadap nubuat kitab ini menunjukkan dua bagian utama :
-- Penglihatan mengenai Edom (1-14) : Pengumuman mengenai jatuhnya Edom (1-4), Penghancuran total (5-9), Kekejaman Edom terhadap Yehuda (10-14).
-- Hari Tuhan (15-21) : Penghakiman atas bangsa-bangsa (15-16), Pembebasan Yehuda (17-20), Kerajaan Allah (21).
+Analisis terhadap nubuat kitab ini menunjukkan dua bagian utama:
+- Penglihatan mengenai Edom (1-14): Pengumuman mengenai jatuhnya Edom (1-4), Penghancuran total (5-9), Kekejaman Edom terhadap Yehuda (10-14).
+- Hari Tuhan (15-21): Penghakiman atas bangsa-bangsa (15-16), Pembebasan Yehuda (17-20), Kerajaan Allah (21).
 ## Garis besar
 Secara garis besar isi dari kitab Obaja terdiri atas tiga bagian. Bagian pertama kitab Obaja terbagi atas beberapa bagian. Ayat 5-6 menggambarkan kehancuran total dari banga Edom.
-- 4Q82 g (4QXII g )
+- 4Q82 g (4QXII g)
 - Wadi Murabba’at Minor Prophets (MurXII)
 ## Kepengarangan
 Kitab ini ditulis sesudah kota Yerusalem jatuh, sekitar tahun 586-587 SM. Ini ditunjukkan dalam ayat 11 sampai ayat 14. Kemungkinan besar nama 'Obaja' sebenarnya bukan nama seorang nabi melainkan hanya sebagai simbol saja.
@@ -37,9 +37,9 @@ Salah satu tema teologis yang diangkat dalam kitab Obaja adalah keadilan Allah. 
 ## Hubungan dengan kitab lain
 Nubuatan yang terdapat dalam kitab Obaja juga berhubungan dengan nubuatan beberapa kitab seperti kitab Yeremia, kitab Amos, kitab Ratapan, kitab Yoël, kitab Yehezkiel, dan kitab Yesaya. Hubungan antara kitab Obaja dengan kitab-kitab lainya, secara khusus, kitab Yeremia telah menjadi fokus bagi banyak penelitian. Perbandingan antara kitab Obaja, Yeremia, dan Yoël menunjukkan adanya indikasi bahwa para nabi tersebut menggunakan nubuatan melawan Edom yang berbentuk tulisan maupun oral untuk mengembangkan pesan mereka sendiri.
 ## Kitab Yeremia
-Dalam kitab Obaja 1:1-9 terdapat suatu frasa yang sama dengan kitab . Baik Yeremia maupun Obaja sama-sama menyampaikan sebuah nubuatan ilahi yang menentang Edom.
+Dalam kitab Obaja 1:1-9 terdapat suatu frasa yang sama dengan kitab. Baik Yeremia maupun Obaja sama-sama menyampaikan sebuah nubuatan ilahi yang menentang Edom.
 ## Kitab Yoël
-Beberapa frasa dalam kitab Obaja juga berkaitan dengan kitab Yoël. Hal ini ditunjukkan pada beberapa bagian dari kitab Obaja berkaitan dengan kitab Yoël yaitu dengan , dengan , dengan , dan dengan .
+Beberapa frasa dalam kitab Obaja juga berkaitan dengan kitab Yoël. Hal ini ditunjukkan pada beberapa bagian dari kitab Obaja berkaitan dengan kitab Yoël yaitu dengan, dengan, dengan, dan dengan.
 ## Kitab Amos dan Kitab Yehezkiel
 Penelitian dari kitab Obaja juga menunjukkan adanya hubungan tema dan sastra dengan beberapa nabi yaitu Amos dan Yehezkiel, di mana kesamaan dan paralel antara Obaja dan kedua kitab tersebut terlihat dari isi nubuatan Obaja yang menentang bangsa lain; suatu hal yang biasa beredar dalam kelompok kenabian dan ibadat di Yerusalem.
 

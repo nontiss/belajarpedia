@@ -1,11 +1,11 @@
 ---
 title: Sagara, Argapura, Majalengka
 category: Ensiklopedia
-summary: Desa Sagara (aksara sunda: ᮞᮌᮛ) terletak di Kecamatan Argapura , Kabupaten Majalengka dengan koordinat 6°55’04.3”S 108°19’03.2”E pada kaki gunung ciremai, memilliki luas wilayah 4,35 km2 .
+summary: Desa Sagara (aksara sunda: ᮞᮌᮛ) terletak di Kecamatan Argapura, Kabupaten Majalengka dengan koordinat 6°55’04.3”S 108°19’03.2”E pada kaki gunung ciremai, memilliki luas wilayah 4,35 km2.
 tags: sagara, argapura, majalengka
 ---
 
-Desa Sagara (aksara sunda: ᮞᮌᮛ) terletak di Kecamatan Argapura , Kabupaten Majalengka dengan koordinat 6°55’04.3”S 108°19’03.2”E pada kaki gunung ciremai, memilliki luas wilayah 4,35 km2 . Sebelah utara berbatasan dengan Desa Tejamulya, Desa Sukasari Kidul, dan Desa Tegalsari, disebelah selatan berbatasan dengan Desa Wanahayu, disebelah timur berbatasan dengan Desa Aggrawati dan Desa Wanahayu, disebelah barat berbatasan dengan Desa Tejamulya. Jumlah penduduk Desa Sagara yaitu 1667 jiwa . Proporsi jenis kelamin penduduk Desa Sagara ini yaitu 826 jiwa laki-laki dan 841 jiwa perempuan .
+Desa Sagara (aksara sunda: ᮞᮌᮛ) terletak di Kecamatan Argapura, Kabupaten Majalengka dengan koordinat 6°55’04.3”S 108°19’03.2”E pada kaki gunung ciremai, memilliki luas wilayah 4,35 km2. Sebelah utara berbatasan dengan Desa Tejamulya, Desa Sukasari Kidul, dan Desa Tegalsari, disebelah selatan berbatasan dengan Desa Wanahayu, disebelah timur berbatasan dengan Desa Aggrawati dan Desa Wanahayu, disebelah barat berbatasan dengan Desa Tejamulya. Jumlah penduduk Desa Sagara yaitu 1667 jiwa. Proporsi jenis kelamin penduduk Desa Sagara ini yaitu 826 jiwa laki-laki dan 841 jiwa perempuan.
 Desa Sagara terdiri dari 4 dusun yaitu Dusun Mekarjaya, Dusun Mekarsari, Dusun Cintapada, dan Dusun Galasri. Selain itu, Desa Sagara juga terdiri dari 4 RW dan 13 RT yang tersebar di seluruh Desa Sagara.
 ## Sejarah
 Dari keturunan orang-orang pendatang itu yaitu dari keturunan Anggelung Nachoda kurang lebih pada tahun 1734 M diangkat menjadi Kuwu yang pertama yang bernama Ngabeui yang memerintah pada tahun 1734 M - 1773 M. Menurut cerita dalam masa pemerintahannya cukup maju, aman dan sudah mengenal bercocok tanam yaitu padi, jagung, dll.

@@ -2,14 +2,14 @@
 title: Candi Badut
 category: Candi di Jawa Timur
 summary: Candi Badut adalah sebuah candi yang terletak di kawasan Tidar, di bagian barat Kabupaten Malang. Secara administratif candi badut terletak di Desa Karangwidoro, Kecamatan Dau, Kabupaten Malang, Jawa Timur.
-tags: candi di jawa timur, kota malang, kerajaan kanjuruhan, candi, badut
+tags: kota malang, kerajaan kanjuruhan, candi, badut
 ---
 
 Candi Badut adalah sebuah candi yang terletak di kawasan Tidar, di bagian barat Kabupaten Malang. Secara administratif candi badut terletak di Desa Karangwidoro, Kecamatan Dau, Kabupaten Malang, Jawa Timur.
-Lokasi candi ini berada di dekat Universitas Ma Chung, sekitar 15 menit berjalan kaki dari sana ke arah Timur. Candi ini berjarak sekitar 16 km dari Pura Bhuvana Kertha di Singosari. Lokasi ini juga dapat ditempuh dengan angkot jurusan AT, terminal Arjosari-Tidar. Lokasi tersebut dapat dilihat di .
+Lokasi candi ini berada di dekat Universitas Ma Chung, sekitar 15 menit berjalan kaki dari sana ke arah Timur. Candi ini berjarak sekitar 16 km dari Pura Bhuvana Kertha di Singosari. Lokasi ini juga dapat ditempuh dengan angkot jurusan AT, terminal Arjosari-Tidar. Lokasi tersebut dapat dilihat di.
 Tidak seperti arsitektur candi Jawa Timur lainnya seperti Candi Singasari atau Candi Kidal, candi ini mengikuti arsitektur yang lebih tua di Jawa Tengah.
 Diperkirakan dibangun pada 760 M, oleh karena itu dianggap sebagai yang tertua di Jawa Timur.
-Saat ini, Candi Badut berada di bawah pengelolaan Museum dan Cagar Budaya , Kementerian Kebudayaan Republik Indonesia .
+Saat ini, Candi Badut berada di bawah pengelolaan Museum dan Cagar Budaya, Kementerian Kebudayaan Republik Indonesia.
 ## Etimologi
 Kata Badut diduga berasal dari bahasa Sanskerta Bha-dyut yang berarti sorot Bintang Canopus atau Sorot Agastya.
 ## Sejarah

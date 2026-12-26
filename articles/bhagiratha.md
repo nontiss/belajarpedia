@@ -1,11 +1,11 @@
 ---
 title: Bhagiratha
 category: Raja dalam mitologi Hindu
-summary: Dalam mitologi Hindu, Bhagiratha (Sanskerta: भाघीरथ ; Bhāgīratha ) adalah nama seorang raja keturunan Ikswaku, putra Dilipa, yang memerintah Ayodhya sebelum masa pemerintahan dan kejayaan Dasarata, ayah Rama.
-tags: raja dalam mitologi hindu, bhagiratha
+summary: Dalam mitologi Hindu, Bhagiratha (Sanskerta: भाघीरथ; Bhāgīratha) adalah nama seorang raja keturunan Ikswaku, putra Dilipa, yang memerintah Ayodhya sebelum masa pemerintahan dan kejayaan Dasarata, ayah Rama.
+tags: bhagiratha
 ---
 
-Dalam mitologi Hindu, Bhagiratha (Sanskerta: भाघीरथ ; Bhāgīratha ) adalah nama seorang raja keturunan Ikswaku, putra Dilipa, yang memerintah Ayodhya sebelum masa pemerintahan dan kejayaan Dasarata, ayah Rama. Ia dikenal karena jasanya yang besar telah mengantarkan air Gangga ke muka bumi.
+Dalam mitologi Hindu, Bhagiratha (Sanskerta: भाघीरथ; Bhāgīratha) adalah nama seorang raja keturunan Ikswaku, putra Dilipa, yang memerintah Ayodhya sebelum masa pemerintahan dan kejayaan Dasarata, ayah Rama. Ia dikenal karena jasanya yang besar telah mengantarkan air Gangga ke muka bumi.
 ## Latar belakang
 Sebelum Bhagiratha naik tahta, raja pendahulunya selalu wafat dalam kesedihan. Hal itu karena roh para leluhur Bhagiratha tidak dapat beristirahat dengan tenang semenjak mereka tewas dengan mengenaskan karena terbakar oleh sorot mata Resi Kapila yang sedang marah. Saat meninggal, abu mereka tidak mendapatkan upacara kematian yang layak sehingga tidak dapat mencapai surga.
 Saat Bhagiratha dilantik menjadi raja, Dilipa membeberkan masalah tersebut kepadanya. Dilipa mengatakan bahwa abu para leluhurnya harus disucikan dengan air Gangga. Setelah Bhagiratha tahu, ia bersumpah akan membawa air Gangga turun ke bumi. Akhirnya ia memutuskan untuk menurunkan air Gangga dari surga dengan cara melakukan penebusan dosa. Ia menitipkan kerajaan kepada para menterinya.

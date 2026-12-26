@@ -1,11 +1,11 @@
 ---
 title: Christiaan Snouck Hurgronje
 category: Tokoh keturunan Prancis
-summary: Christiaan Snouck Hurgronje ( ) adalah seorang sarjana Belanda bidang budaya Oriental dan bahasa serta Penasehat Urusan Pribumi untuk pemerintah kolonial Hindia Belanda (sekarang Indonesia).
-tags: tokoh keturunan prancis, penjelajah belanda, antropolog belanda, christiaan, snouck
+summary: Christiaan Snouck Hurgronje adalah seorang sarjana Belanda bidang budaya Oriental dan bahasa serta Penasehat Urusan Pribumi untuk pemerintah kolonial Hindia Belanda (sekarang Indonesia).
+tags: penjelajah belanda, antropolog belanda, christiaan, snouck
 ---
 
-Christiaan Snouck Hurgronje ( ) adalah seorang sarjana Belanda bidang budaya Oriental dan bahasa serta Penasehat Urusan Pribumi untuk pemerintah kolonial Hindia Belanda (sekarang Indonesia).
+Christiaan Snouck Hurgronje adalah seorang sarjana Belanda bidang budaya Oriental dan bahasa serta Penasehat Urusan Pribumi untuk pemerintah kolonial Hindia Belanda (sekarang Indonesia).
 Lahir di Oosterhout pada 1857, ia menjadi mahasiswa teologi kristen di Universitas Leiden pada tahun 1874. Ia menerima gelar doktor di Leiden pada tahun 1880 dengan disertasinya 'Het Mekkaansche feest ' ("Perayaan Mekah"). Ia menjadi profesor di Sekolah Pegawai Kolonial Sipil Leiden pada 1881.
 Snouck, yang fasih berbahasa Arab, melalui mediasi dengan gubernur Ottoman di Jeddah, menjalani pemeriksaan oleh delegasi ulama dari Mekkah pada tahun 1884 sebelum masuk. Setelah berhasil menyelesaikan pemeriksaan diizinkan untuk memulai ziarah ke kota suci muslim Mekkah pada 1885. Di Mekkah, keramahannya dan naluri intelektualnya membuat para ulama tak segan membimbingnya. Dia adalah salah satu sarjana budaya Oriental Barat pertama yang melakukannya & ia mengajarkan Islam Sekuler. / Islam dan sekularisme
 Pada 1889, ia menjadi profesor Melayu di Universitas Leiden dan penasehat resmi kepada pemerintah Belanda untuk urusan kolonial. Dia menulis lebih dari 1.400 makalah tentang situasi di Aceh dan posisi Islam di Hindia Belanda, serta pada layanan sipil kolonial dan nasionalisme.
@@ -14,7 +14,7 @@ Kesuksesannya dalam Perang Aceh memberinya kekuasaan dalam membentuk kebijakan p
 ## Latar belakang
 Ketika koloni Hindia Belanda (sekarang: Indonesia) didirikan pada 1800, agama monoteistik dominan bagi sebagian besar masyarakat adat di Hindia Belanda adalah Islam. Karena sinkretisme agama yang kuat, bentuk Islam dicampur dengan unsur-unsur dari agama yang lebih tua. Pedagang Arab dan peziarah haji yang kembali dari Mekkah, banyak dinyatakan interpretasi Islam yang lebih ortodoks. Hal ini menyebabkan munculnya varian ketat dari Islam dengan sebutan 'santri' dengan muslim lainnya yang disebut "abangan".
 Kebanyakan gereja-gereja Kristen berpegang pada pedoman yang ditetapkan oleh pemerintah kolonial. Protestan dan Katolik misi menunjukkan interpretasi dalam mengikuti strategi pemerintah, tetapi tetap menikmati otonomi yang cukup. Selain itu kolonialisme Belanda tidak pernah didasarkan pada kefanatikan agama. Namun selama abad ke-19 misionaris Kristen menjadi semakin aktif, secara teratur mengarah ke bentrokan atau gesekan, antara Kristen dan Islam dan antara denominasi Kristen yang berbeda. Dalam soal ini, Snouck juga membagi Islam dalam 3 aspek: ibadah, sosial-masyarakat, dan politik. Netralitas menurutnya hanya berlaku pada aspek satu dan dua. Namun aspek ketiga dia anggap berbahaya, apalagi jika ianya terkait pada paham Pan Islamisme, yang menurutnya harus dilibas sejak dini.
-Selama tujuh bulan Snouck berada di Aceh, sejak 8 Juli 1891 dia dibantu beberapa orang pelayannya. Baru pada 23 Mei 1892, Snouck mengajukan Atjeh Verslag , laporannya kepada pemerintah Belanda tentang pendahuluan budaya dan keagamaan, dalam lingkup nasihat strategi kemiliteran Snouck. Sebagian besar Atjeh Verslag kemudian diterbitkan dalam De Atjeher dalam dua jilid yang terbit 1893 dan 1894. Dalam Atjeh Verslag-lah pertama disampaikan agar kotak kekuasaan di Aceh dipecah-pecah. Itu berlangsung lama, karena sampai 1898, Snouck masih saja berkutat pada perang kontra-gerilya.
+Selama tujuh bulan Snouck berada di Aceh, sejak 8 Juli 1891 dia dibantu beberapa orang pelayannya. Baru pada 23 Mei 1892, Snouck mengajukan Atjeh Verslag, laporannya kepada pemerintah Belanda tentang pendahuluan budaya dan keagamaan, dalam lingkup nasihat strategi kemiliteran Snouck. Sebagian besar Atjeh Verslag kemudian diterbitkan dalam De Atjeher dalam dua jilid yang terbit 1893 dan 1894. Dalam Atjeh Verslag-lah pertama disampaikan agar kotak kekuasaan di Aceh dipecah-pecah. Itu berlangsung lama, karena sampai 1898, Snouck masih saja berkutat pada perang kontra-gerilya.
 Snouck mendekati ulama untuk bisa memberi fatwa agama. Namun fatwa-fatwa itu berdasarkan politik Divide et impera. Demi kepentingan keagamaan, ia berkotbah untuk menjauhkan agama dan politik. Selama di Aceh Snouck meneliti cara berpikir orang-orang secara langsung. Dalam suratnya kepada Van der Maaten (29 Juni 1933), Snouck mengatakan bahwa ia bergaul dengan orang-orang Aceh yang menyingkir ke Penang.
 Pada tahun 1898 Snouck menjadi penasihat terdekat Kolonel Van Heutsz dalam "menenangkan" Aceh dan nasihatnya berperan dalam membalikkan keberuntungan Belanda dalam mengakhiri Perang Aceh yang berlarut-larut. Hubungan antara Heutsz dan Snouck memburuk ketika Heutsz terbukti tidak mau menerapkan ide Snouck untuk administrasi dan etika tercerahkan.
 Pada 1903, kesultanan Aceh takluk. Namun persoalan Aceh tetap tak selesai. Snouck terpaksa membalikkan metode dengan mengusulkan agar di Aceh diterapkan kebijakan praktis yang dapat mendorong hilangnya rasa benci masyarakat Aceh karena tindakan penaklukkan secara bersenjata. Ini menyebabkan sejarah panjang ambivalensi dialami dalam menyelesaikan Aceh. Snouck pula yang menyatakan bahwa takluknya kesultanan Aceh, bukan berarti seluruh Aceh takluk. Pada tahun yang sama, Snouck menikahi wanita pribumi lain dan memiliki seorang putra pada tahun 1905. Kecewa dengan kebijakan kolonial, ia kembali ke Belanda tahun depan untuk melanjutkan karier akademis yang sukses.
@@ -30,7 +30,7 @@ Pemain sepak bola Belanda, Albert Snouck Hurgronje, adalah keponakan Christiaan 
 ## Lihat juga
 - Daniel van der Meulen
 ## Karya
-- . v.2
+-. v.2
 ## Catatan dan kutipan
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Christiaan_Snouck_Hurgronje

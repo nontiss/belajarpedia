@@ -1,12 +1,12 @@
 ---
 title: Teungku Chik di Tiro
 category: Pahlawan nasional Indonesia
-summary: Muhammad Saman bin Teungku Syekh Abdullah di Tiro (1836 – 21 Januari 1891), lebih dikenal sebagai Teungku Chik di Tiro Muhammad Saman atau Teungku Chik di Tiro , adalah seorang ulama dan salah seorang pemimpin utama Perang Aceh melawan peme
-tags: pahlawan nasional indonesia, tokoh dari pidie, tokoh yang dibunuh di nusantara, teungku
+summary: Muhammad Saman bin Teungku Syekh Abdullah di Tiro (1836 – 21 Januari 1891), lebih dikenal sebagai Teungku Chik di Tiro Muhammad Saman atau Teungku Chik di Tiro, adalah seorang ulama dan salah seorang pemimpin utama Perang Aceh melawan peme
+tags: tokoh dari pidie, tokoh yang dibunuh di nusantara, teungku
 ---
 
-Muhammad Saman bin Teungku Syekh Abdullah di Tiro (1836 – 21 Januari 1891), lebih dikenal sebagai Teungku Chik di Tiro Muhammad Saman atau Teungku Chik di Tiro , adalah seorang ulama dan salah seorang pemimpin utama Perang Aceh melawan pemerintah kolonial Hindia Belanda. Sejak 1880–1881 ia tampil sebagai pemimpin yang menyatukan kembali kelompok-kelompok perlawanan Aceh yang sebelumnya tercerai-berai dan membentuk suatu kekuatan yang dalam sejumlah sumber disebut Angkatan Perang Sabil.
-Di bawah kepemimpinannya, pusat-pusat pertahanan Belanda di Aceh Besar mendapat tekanan berat. Pasukannya merebut dan menyerang sejumlah benteng serta memutus hubungan antara pos-pos Belanda, sementara Muhammad Saman melakukan perjalanan ke berbagai daerah untuk menyerukan perang sabil , menghimpun dukungan ulama, uleebalang, serta rakyat. Perlawanan yang dipimpinnya sejak 1881 dianggap sebagai salah satu fase yang menghidupkan kembali Perang Aceh setelah perlawanan terorganisasi melemah pada akhir dasawarsa 1870-an.
+Muhammad Saman bin Teungku Syekh Abdullah di Tiro (1836 – 21 Januari 1891), lebih dikenal sebagai Teungku Chik di Tiro Muhammad Saman atau Teungku Chik di Tiro, adalah seorang ulama dan salah seorang pemimpin utama Perang Aceh melawan pemerintah kolonial Hindia Belanda. Sejak 1880–1881 ia tampil sebagai pemimpin yang menyatukan kembali kelompok-kelompok perlawanan Aceh yang sebelumnya tercerai-berai dan membentuk suatu kekuatan yang dalam sejumlah sumber disebut Angkatan Perang Sabil.
+Di bawah kepemimpinannya, pusat-pusat pertahanan Belanda di Aceh Besar mendapat tekanan berat. Pasukannya merebut dan menyerang sejumlah benteng serta memutus hubungan antara pos-pos Belanda, sementara Muhammad Saman melakukan perjalanan ke berbagai daerah untuk menyerukan perang sabil, menghimpun dukungan ulama, uleebalang, serta rakyat. Perlawanan yang dipimpinnya sejak 1881 dianggap sebagai salah satu fase yang menghidupkan kembali Perang Aceh setelah perlawanan terorganisasi melemah pada akhir dasawarsa 1870-an.
 Dalam sejumlah tradisi historiografi mengenai Wali Nanggroe, Muhammad Saman juga ditempatkan sebagai pemegang jabatan Wali Negara Aceh pada masa pemerintahan Sultan Muhammad Daud Syah. Kedudukan, masa jabatan, dan penomorannya tidak disebut secara seragam dalam historiografi Perang Aceh; sebagian literatur Wali Nanggroe menyebutnya sebagai Wali Nanggroe pertama, sedangkan susunan lain menempatkannya setelah Tuanku Hasyim Banta Muda.
 Muhammad Saman terus memimpin perlawanan hingga meninggal pada Januari 1891 setelah menurut riwayat yang paling luas beredar mengalami keracunan. Kepemimpinannya kemudian diteruskan oleh putranya, Teungku Muhammad Amin. Pada 6 November 1973, pemerintah Republik Indonesia menganugerahinya gelar Pahlawan Nasional Indonesia berdasarkan Keputusan Presiden Republik Indonesia Nomor 087/TK/Tahun 1973.
 ## Riwayat
@@ -35,7 +35,7 @@ Salah satu langkah pertamanya adalah membangun kembali hubungan dengan tokoh-tok
 Muhammad Saman juga mencari dukungan keuangan, senjata, serta mengumpulkan kembali pejuang-pejuang yang tersebar di berbagai daerah.
 ## Pembentukan Angkatan Perang Sabil
 Dari pasukan-pasukan yang berhasil dikumpulkannya, Muhammad Saman membentuk kekuatan yang kemudian dikenal sebagai Angkatan Perang Sabil. Mureu di kawasan Indrapuri dijadikan salah satu pusat pertahanan. Benteng-benteng dibangun di sekitarnya, senjata dikumpulkan, dan pemimpin-pemimpin pasukan ditunjuk.
-Unsur penting kepemimpinannya adalah penyatuan fungsi ulama dan panglima perang. Ia berkeliling ke berbagai tempat untuk memberikan ceramah, mengajak penduduk membantu perjuangan, dan menjelaskan perang terhadap Belanda dalam kerangka jihad atau prang sabi . Ia juga mengirimkan surat kepada ulama serta uleebalang untuk memperoleh dukungan mereka.
+Unsur penting kepemimpinannya adalah penyatuan fungsi ulama dan panglima perang. Ia berkeliling ke berbagai tempat untuk memberikan ceramah, mengajak penduduk membantu perjuangan, dan menjelaskan perang terhadap Belanda dalam kerangka jihad atau prang sabi. Ia juga mengirimkan surat kepada ulama serta uleebalang untuk memperoleh dukungan mereka.
 Muhammad Saman juga bekerja bersama ulama seperti Teungku Chik Pante Kulu. Dalam sejumlah tradisi, pembacaan Hikayat Prang Sabi digunakan sebagai salah satu sarana membangkitkan semangat pasukan. Ketika Muhammad Saman menyampaikan ceramah mengenai perang, syair-syair perang dibacakan kepada masyarakat dan pasukan untuk memperkuat mobilisasi.
 ## Serangan tahun 1881
 Pada April 1881, jabatan Gubernur Aceh berpindah dari Karel van der Heijden kepada Abraham Pruijs van der Hoeven. Pemerintah Belanda ketika itu menganggap keadaan Aceh Besar mulai terkendali. Dalam laporan 10 Mei 1881, Pruijs van der Hoeven bahkan menggambarkan keadaan relatif tenang. Persiapan besar yang dilakukan Muhammad Saman di sekitar Mureu belum diketahui secara penuh oleh pemerintah kolonial.
@@ -48,7 +48,7 @@ Pada 12 Juni 1882, pasukan Aceh dibagi menjadi tiga kelompok yang bergerak masin
 Pertempuran juga berlangsung di Pulau Breueh. Pasukan Belanda yang dikirim ke sana mengalami kerugian, sementara kelompok Muhammad Saman dapat berpindah sebelum bala bantuan berikutnya tiba. Meskipun serangan langsung terhadap Kutaraja belum berhasil, tekanan terhadap jaringan pertahanan Belanda terus berlangsung.
 Pada 1883, pasukan Aceh dapat meningkatkan pengaruhnya di sebagian daerah Sagi XXII Mukim dan Sagi XXV Mukim. Belanda kemudian menarik sejumlah pos maju: pasukan dari Aneuk Galong mundur menuju Lambaro, dari wilayah Sagi XXVI/XXVII menuju kawasan yang lebih dekat dengan pusat pertahanan, dan dari Sagi XXV menuju Keutapang.
 ## Lini konsentrasi Belanda
-Tekanan pasukan Aceh ikut mendorong Belanda memperkuat sistem pertahanan yang kemudian dikenal sebagai lini konsentrasi (Belanda: concentratiestelsel ). Alih-alih mempertahankan terlalu banyak pos terpencil, Belanda memusatkan pertahanan di kawasan sekitar Kutaraja dan menghubungkan benteng-benteng tersebut dalam suatu garis pertahanan.
+Tekanan pasukan Aceh ikut mendorong Belanda memperkuat sistem pertahanan yang kemudian dikenal sebagai lini konsentrasi (Belanda: concentratiestelsel). Alih-alih mempertahankan terlalu banyak pos terpencil, Belanda memusatkan pertahanan di kawasan sekitar Kutaraja dan menghubungkan benteng-benteng tersebut dalam suatu garis pertahanan.
 Garis pertahanan itu diperkuat untuk menghambat masuknya pasukan Aceh ke pusat kekuasaan kolonial. Muhammad Saman kemudian menyesuaikan strateginya. Selain serangan langsung terhadap benteng, jalur menuju Kutaraja berusaha ditutup dan pasokan makanan ke kawasan pertahanan Belanda dibatasi.
 Pasukan-pasukan kecil juga disusupkan ke kawasan yang dikuasai Belanda untuk melakukan serangan mendadak. Perang karena itu tidak hanya berbentuk pertempuran terbuka, tetapi juga pengepungan, pemutusan jalur komunikasi, mobilisasi masyarakat, dan perang gerilya.
 ## Hubungan dengan Sultan Muhammad Daud Syah
@@ -98,14 +98,14 @@ Tanggal wafatnya tidak sepenuhnya seragam dalam sumber. Tanggal yang banyak digu
 Demikian pula lokasi terakhir kehidupannya disebut secara berbeda dalam sejumlah riwayat, antara Lamteuba, Mureu, dan benteng Aneuk Galong. Keterangan yang konsisten adalah bahwa ia meninggal di wilayah Aceh Besar ketika perang masih berlangsung.
 Muhammad Saman kemudian dimakamkan di kompleks makam keluarga di Mureu, Indrapuri, Aceh Besar.
 ## Penerus perjuangan
-Kematian Muhammad Saman pada 1891 tidak mengakhiri keterlibatan keluarga Tiro dalam Perang Aceh. Kepemimpinan jaringan perlawanan yang dibangunnya mula-mula diteruskan oleh putranya, Teungku Muhammad Amin, yang lebih dikenal sebagai Teungku Mat Amin Tiro . Ia meneruskan peperangan melawan pemerintah kolonial Belanda hingga gugur pada 26 Maret 1896 dalam pertempuran di Benteng Aneuk Galong.
+Kematian Muhammad Saman pada 1891 tidak mengakhiri keterlibatan keluarga Tiro dalam Perang Aceh. Kepemimpinan jaringan perlawanan yang dibangunnya mula-mula diteruskan oleh putranya, Teungku Muhammad Amin, yang lebih dikenal sebagai Teungku Mat Amin Tiro. Ia meneruskan peperangan melawan pemerintah kolonial Belanda hingga gugur pada 26 Maret 1896 dalam pertempuran di Benteng Aneuk Galong.
 Selain Muhammad Amin, putra-putra Muhammad Saman lainnya juga terlibat langsung dalam perlawanan. Berdasarkan silsilah keluarga Tiro, mereka adalah:
-- Mahyiddin atau Teungku Chik Maad , yang gugur pada 5 September 1910 di kawasan Gunung Halimon;
-- Ubaidillah atau Teungku Bet , yang gugur pada 5 September 1899 di Lhok Panah;
-- Zainal Abidin atau Teungku Buket , yang gugur pada 21 Mei 1910 di kawasan Gunung Halimon; dan
-- Sulaiman atau Teungku Lambada , yang gugur pada 1904 di Keune, Geumpang.
-Dengan demikian, perlawanan keluarga Tiro berlangsung melalui beberapa generasi. Setelah putra-putra Muhammad Saman gugur secara berturut-turut, perjuangan masih diteruskan oleh generasi cucunya. Salah seorang yang paling dikenal adalah Ma'ad atau Maat bin Muhammad Amin , cucu Muhammad Saman dari garis Teungku Muhammad Amin. Ia gugur pada 3 Desember 1911 di Rimba Alue Bhot, Tangse, pada fase akhir operasi militer Belanda terhadap kelompok-kelompok perlawanan keluarga Tiro.
-Dalam sejumlah sumber ia disebut dengan berbagai ejaan, antara lain Ma'ad , Maat , Maaz , dan Muaz . Tokoh ini tidak boleh disamakan dengan Mahyiddin, putra Muhammad Saman, yang dalam silsilah keluarga juga memakai gelar yang hampir serupa, yaitu Teungku Chik Maad .
+- Mahyiddin atau Teungku Chik Maad, yang gugur pada 5 September 1910 di kawasan Gunung Halimon;
+- Ubaidillah atau Teungku Bet, yang gugur pada 5 September 1899 di Lhok Panah;
+- Zainal Abidin atau Teungku Buket, yang gugur pada 21 Mei 1910 di kawasan Gunung Halimon; dan
+- Sulaiman atau Teungku Lambada, yang gugur pada 1904 di Keune, Geumpang.
+Dengan demikian, perlawanan keluarga Tiro berlangsung melalui beberapa generasi. Setelah putra-putra Muhammad Saman gugur secara berturut-turut, perjuangan masih diteruskan oleh generasi cucunya. Salah seorang yang paling dikenal adalah Ma'ad atau Maat bin Muhammad Amin, cucu Muhammad Saman dari garis Teungku Muhammad Amin. Ia gugur pada 3 Desember 1911 di Rimba Alue Bhot, Tangse, pada fase akhir operasi militer Belanda terhadap kelompok-kelompok perlawanan keluarga Tiro.
+Dalam sejumlah sumber ia disebut dengan berbagai ejaan, antara lain Ma'ad, Maat, Maaz, dan Muaz. Tokoh ini tidak boleh disamakan dengan Mahyiddin, putra Muhammad Saman, yang dalam silsilah keluarga juga memakai gelar yang hampir serupa, yaitu Teungku Chik Maad.
 Silsilah keluarga Tiro memperlihatkan bahwa keterlibatan keluarga Muhammad Saman dalam perang berlangsung sejak masa kepemimpinannya pada akhir abad ke-19 hingga gugurnya Ma'ad/Maat pada 1911. Oleh karena itu, keluarga Tiro menjadi salah satu keluarga ulama Aceh yang paling lama mempertahankan kesinambungan kepemimpinan bersenjata dalam Perang Aceh.
 Dalam historiografi Wali Nanggroe atau Wali Negara Aceh, kesinambungan tersebut kemudian juga ditafsirkan sebagai suatu garis suksesi kepemimpinan. Beberapa kajian menghubungkan jabatan yang pernah dipegang Muhammad Saman dengan sejumlah putra dan cucunya. Namun, susunan, penomoran, dan masa jabatan para penerus tersebut berbeda-beda dalam berbagai sumber sehingga perlu dibedakan dari silsilah keluarga dan kronologi militer yang lebih dapat dipastikan.
 ## Keturunan
@@ -119,26 +119,26 @@ Fathimah merupakan putri Muhammad Saman. Dalam silsilah keluarga ia disebut meni
 Muhammad Amin atau Teungku Mat Amin Tiro merupakan putra Muhammad Saman yang meneruskan kepemimpinan perjuangan ayahnya. Ia mempunyai anak:
 - Maneh, meninggal pada 1 Agustus 1962;
 - Muhammad Saman, gugur pada 21 Mei 1910 di kawasan Gunung Halimon; dan
-- Ma'ad/Maat bin Muhammad Amin, dikenal pula sebagai Teungku Chik Maat , yang gugur pada 3 Desember 1911 di Rimba Alue Bhot, Tangse.
+- Ma'ad/Maat bin Muhammad Amin, dikenal pula sebagai Teungku Chik Maat, yang gugur pada 3 Desember 1911 di Rimba Alue Bhot, Tangse.
 Ma'ad/Maat menjadi salah seorang anggota generasi ketiga keluarga Tiro yang tetap melanjutkan perlawanan terhadap Belanda. Dalam sejumlah historiografi Wali Nanggroe, ia juga ditempatkan sebagai salah seorang penerus terakhir garis kepemimpinan keluarga Tiro pada masa Perang Aceh.
 ## Keturunan Mahyiddin
 Mahyiddin atau Teungku Chik Maad mempunyai tiga orang anak yang dicantumkan dalam silsilah keluarga:
-- Teungku Umar atau Teungku Umar Tiro , meninggal pada 15 Ramadan 1400 H atau 26 Juli 1980;
-- Fathimah atau Teungku Po Tjut , meninggal pada 28 Mei 1964; dan
-- Abdullah atau Teungku Amin Tiro , meninggal pada 17 April 1972.
+- Teungku Umar atau Teungku Umar Tiro, meninggal pada 15 Ramadan 1400 H atau 26 Juli 1980;
+- Fathimah atau Teungku Po Tjut, meninggal pada 28 Mei 1964; dan
+- Abdullah atau Teungku Amin Tiro, meninggal pada 17 April 1972.
 Teungku Umar Tiro mempunyai sejumlah anak, yaitu Ainsiah, Zainab, Zubaidah, Rahimah, Safiah, Teungku Abdul Wahab, Teungku Ubaidillah, dan Maryam.
 Fathimah atau Teungku Po Tjut mempunyai keturunan antara lain:
 - Teungku Zainal Abidin, meninggal pada 1975; dan
 - Dr. Teungku Hasan Muhammad di Tiro (1925–2010).
 Dengan demikian, Hasan di Tiro merupakan cicit Muhammad Saman melalui garis:
-Muhammad Saman → Mahyiddin → Fathimah (Teungku Po Tjut) → Hasan Muhammad di Tiro .
+Muhammad Saman → Mahyiddin → Fathimah (Teungku Po Tjut) → Hasan Muhammad di Tiro.
 Abdullah atau Teungku Amin Tiro juga mempunyai sejumlah keturunan yang dicantumkan dalam bagan keluarga, antara lain Teungku Abdurrahman atau Abu Keune, Teungku Muhammad Ali, Teungku Aziz, Hurriah, Teungku Ziauddin, Teungku Zainal Abidin, Fauziah, dan Teungku Hanisullah.
 ## Keturunan Ubaidillah
 Ubaidillah atau Teungku Bet mempunyai seorang anak yang dicantumkan dalam silsilah keluarga:
-- Maryam , meninggal pada 1942 di Tungkob, Pidie.
+- Maryam, meninggal pada 1942 di Tungkob, Pidie.
 ## Keturunan Zainal Abidin
 Zainal Abidin atau Teungku Buket mempunyai seorang anak yang dicantumkan dalam silsilah keluarga:
-- Khadijah , meninggal pada 1993 di Tiro, Pidie.
+- Khadijah, meninggal pada 1993 di Tiro, Pidie.
 ## Keturunan Sulaiman
 Sulaiman atau Teungku Lambada merupakan putra Muhammad Saman yang meneruskan perjuangan melawan Belanda hingga gugur pada 1904 di Keune, Geumpang. Bagan silsilah keluarga tahun 1970 tidak mencantumkan keturunannya dalam garis yang ditampilkan.
 ## Pahlawan Nasional dan warisan
@@ -147,14 +147,14 @@ Nama Teungku Chik di Tiro kemudian diabadikan sebagai nama berbagai jalan dan fa
 Kompleks makamnya di Mureu, Indrapuri, menjadi salah satu situs yang berkaitan dengan sejarah Perang Aceh. Makam tersebut juga menjadi tempat pemakaman sejumlah keturunannya.
 Salah satu cicit Muhammad Saman adalah Hasan di Tiro, pendiri dan pemimpin Gerakan Aceh Merdeka. Hubungan genealogis dengan Muhammad Saman kemudian memperoleh arti penting dalam pemikiran politik Hasan di Tiro mengenai kesinambungan sejarah Aceh. Setelah meninggal pada 2010, Hasan di Tiro dimakamkan di kompleks keluarga yang sama di Mureu.
 ## Historiografi
-Riwayat Muhammad Saman berasal dari beberapa tradisi sumber yang tidak selalu memberikan keterangan yang sama. Karya Ismail Jakub, Tengku Tjhik Di-Tiro (Muhammad Saman): Pahlawan Besar dalam Perang Atjeh (1881–1891) , merupakan salah satu biografi awal yang secara khusus membahas kehidupannya. Karya tersebut kemudian banyak digunakan oleh penulis-penulis sejarah Aceh.
+Riwayat Muhammad Saman berasal dari beberapa tradisi sumber yang tidak selalu memberikan keterangan yang sama. Karya Ismail Jakub, Tengku Tjhik Di-Tiro (Muhammad Saman): Pahlawan Besar dalam Perang Atjeh (1881–1891), merupakan salah satu biografi awal yang secara khusus membahas kehidupannya. Karya tersebut kemudian banyak digunakan oleh penulis-penulis sejarah Aceh.
 Kamajaya dalam Lima Putera-Puteri Aceh Pahlawan Nasional memberikan narasi mengenai pendidikan, pengembaraan ilmunya, perjalanan ke Mekkah, pembentukan Angkatan Perang Sabil, operasi militer, hingga kematiannya.
 Sementara itu, Ibrahim Alfian menempatkan Muhammad Saman dalam konteks yang lebih luas mengenai penggunaan ideologi perang sabil dan transformasi Perang Aceh dari perang kerajaan menjadi perlawanan yang semakin kuat dipimpin oleh jaringan ulama.
 Dokumen kolonial dan surat-surat Muhammad Saman sendiri memberikan sumber lain. Surat September 1885 kepada para uleebalang serta kepada K.F.H. van Langen antara lain digunakan oleh H.C. Zentgraaff, Christiaan Snouck Hurgronje, dan sejarawan modern seperti Anthony Reid untuk memahami pandangan politik dan agama pemimpin Tiro tersebut.
 Di samping itu terdapat tradisi historiografi Wali Nanggroe yang memberikan kedudukan politik lebih formal kepada Muhammad Saman sejak 1874. Tradisi ini tidak sepenuhnya sama dengan kronologi biografi yang menjelaskan kemunculannya sebagai panglima perang pada 1880–1881. Karena itu, penulisan mengenai jabatan Wali Negara, tanggal pengangkatan, serta urutan penerusnya perlu memperhatikan perbedaan antar-sumber.
 ## Bacaan lebih lanjut
-- Jakub, Ismail. 1960. Tengku Tjhik Di-Tiro (Muhammad Saman): Pahlawan Besar dalam Perang Atjeh (1881–1891) . Jakarta: Bulan Bintang.
-- Ishak, Jauhari. 1984. Pahlawan-pahlawan Nasional dari Aceh: Teuku Umar, Cut Nyak Dien, Teungku Chik Di Tiro, Panglima Polem, Cut Meutia, Teuku Nyak Arif . Jakarta: Meudanghara Putra.
-- Alfian, Ibrahim. 1987. Perang di Jalan Allah: Perang Aceh 1873–1912 . Jakarta: Pustaka Sinar Harapan.
+- Jakub, Ismail. 1960. Tengku Tjhik Di-Tiro (Muhammad Saman): Pahlawan Besar dalam Perang Atjeh (1881–1891). Jakarta: Bulan Bintang.
+- Ishak, Jauhari. 1984. Pahlawan-pahlawan Nasional dari Aceh: Teuku Umar, Cut Nyak Dien, Teungku Chik Di Tiro, Panglima Polem, Cut Meutia, Teuku Nyak Arif. Jakarta: Meudanghara Putra.
+- Alfian, Ibrahim. 1987. Perang di Jalan Allah: Perang Aceh 1873–1912. Jakarta: Pustaka Sinar Harapan.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Teungku_Chik_di_Tiro

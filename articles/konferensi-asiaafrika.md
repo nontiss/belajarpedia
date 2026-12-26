@@ -1,11 +1,11 @@
 ---
 title: Konferensi Asia–Afrika
 category: Perang Dingin
-summary: Konferensi Tingkat Tinggi Asia–Afrika (disingkat KTT Asia–Afrika atau KAA ; juga dikenal sebagai Konferensi Bandung ) adalah pertemuan negara-negara Asia dan Afrika yang sebagian besar baru saja merdeka, yang berlangsung pada tanggal 18–24
-tags: perang dingin, kota bandung, konferensi internasional di indonesia, konferensi, afrika
+summary: Konferensi Tingkat Tinggi Asia–Afrika (disingkat KTT Asia–Afrika atau KAA; juga dikenal sebagai Konferensi Bandung) adalah pertemuan negara-negara Asia dan Afrika yang sebagian besar baru saja merdeka, yang berlangsung pada tanggal 18–24
+tags: kota bandung, konferensi internasional di indonesia, konferensi, afrika
 ---
 
-Konferensi Tingkat Tinggi Asia–Afrika (disingkat KTT Asia–Afrika atau KAA ; juga dikenal sebagai Konferensi Bandung ) adalah pertemuan negara-negara Asia dan Afrika yang sebagian besar baru saja merdeka, yang berlangsung pada tanggal 18–24 April 1955 di Bandung, Jawa Barat, Indonesia. Dua puluh sembilan negara yang berpartisipasi mewakili total populasi 1,5 miliar orang, 54% dari populasi dunia. Konferensi ini diselenggarakan oleh Indonesia, Burma (Myanmar), India, Ceylon (Sri Lanka), dan Pakistan dan dikoordinasikan oleh Roeslan Abdulgani, sekretaris jenderal Kementerian Luar Negeri Republik Indonesia.
+Konferensi Tingkat Tinggi Asia–Afrika (disingkat KTT Asia–Afrika atau KAA; juga dikenal sebagai Konferensi Bandung) adalah pertemuan negara-negara Asia dan Afrika yang sebagian besar baru saja merdeka, yang berlangsung pada tanggal 18–24 April 1955 di Bandung, Jawa Barat, Indonesia. Dua puluh sembilan negara yang berpartisipasi mewakili total populasi 1,5 miliar orang, 54% dari populasi dunia. Konferensi ini diselenggarakan oleh Indonesia, Burma (Myanmar), India, Ceylon (Sri Lanka), dan Pakistan dan dikoordinasikan oleh Roeslan Abdulgani, sekretaris jenderal Kementerian Luar Negeri Republik Indonesia.
 Tujuan konferensi ini adalah untuk mempromosikan kerja sama ekonomi dan budaya Afrika-Asia dan untuk menentang kolonialisme atau neokolonialisme oleh negara mana pun. Konferensi ini merupakan langkah menuju pembentukan Gerakan Nonblok (GNB), tetapi kedua inisiatif ini berjalan secara paralel selama tahun 1960-an, bahkan sempat saling bertentangan sebelum Konferensi GNB ke-2 Kairo pada tahun 1964.
 Pada tahun 2005, pada peringatan 50 tahun konferensi tersebut, para pemimpin negara-negara Asia dan Afrika bertemu di Jakarta dan Bandung untuk meluncurkan Kemitraan Strategis Asia–Afrika Baru (NAASP) guna mempromosikan kerja sama politik, ekonomi, dan budaya antara kedua benua.
 ## Sejarah
@@ -25,24 +25,24 @@ Zakaria bin Muhammad Amin, delegasi dari Bengkalis, Riau, yang sebelumnya berpar
 - 25 April–2 Mei 1954 – Berlangsung Konferensi Kolombo di Sri Lanka. Hadir dalam pertemuan tersebut para pemimpin dari India, Pakistan, Burma (sekarang Myanmar), dan Indonesia. Dalam konferensi ini Indonesia memberikan usulan perlunya adanya Konferensi Asia-Afrika.
 Beberapa negara diberi "status pengamat". Salah satunya adalah Brasil, yang mengirim Duta Besar Bezerra de Menezes.
 ## Deklarasi
-Sepuluh poin deklarasi mengenai dukungan bagi kedamaian dan kerja sama dunia, dinamakan Dasasila Bandung , yang menggabungkan prinsip-prinsip Piagam PBB diadopsi dengan suara bulat:
+Sepuluh poin deklarasi mengenai dukungan bagi kedamaian dan kerja sama dunia, dinamakan Dasasila Bandung, yang menggabungkan prinsip-prinsip Piagam PBB diadopsi dengan suara bulat:
 Komunike akhir dari konferensi ini menggarisbawahi perlunya negara-negara berkembang untuk melonggarkan ketergantungan ekonomi mereka pada negara-negara industri terkemuka dengan memberikan bantuan teknis satu sama lain melalui pertukaran ahli dan bantuan teknis untuk proyek-proyek pembangunan, pertukaran pengetahuan teknologi, dan pembentukan lembaga pelatihan dan penelitian regional.
 ## Dampak dan peninggalan
 Konferensi ini diikuti oleh Konferensi Solidaritas Rakyat Afro-Asia di Kairo pada September (1957) dan Konferensi Beograd (1961), yang mengarah pada pembentukan Gerakan Non-Blok. Pada tahun-tahun kemudian, konflik antara negara-negara yang tidak tergoyahkan mengikis solidaritas yang diekspresikan dalam konferensi ini.
 ## Pertemuan kedua (2005)
 Untuk memperingati lima puluh tahun sejak pertemuan bersejarah tersebut, para Kepala Negara negara-negara Asia dan Afrika telah diundang untuk mengikuti sebuah pertemuan baru di Bandung dan Jakarta antara 19-24 April 2005. Sebagian dari pertemuan itu dilaksanakan di Gedung Merdeka, lokasi pertemuan lama pada 50 tahun lalu.
-Sekjen PBB, Kofi Annan, Perdana Menteri Jepang, Junichiro Koizumi, Presiden Tiongkok, Hu Jintao, Presiden Pakistan, Pervez Musharraf, Presiden Afganistan, Hamid Karzai, Perdana Menteri Malaysia, Abdullah Ahmad Badawi, Sultan Brunei, Hassanal Bolkiah dan Presiden Afrika Selatan, Thabo Mbeki ikut hadir di Bandung dalam pertemuan ini. KTT Asia-Afrika 2005 menghasilkan NAASP ( New Asian-African Strategic Partnership , Kemitraan Strategis Baru Asia-Afrika), yang diharapkan akan membawa Asia dan Afrika menuju masa depan yang lebih baik berdasarkan ketergantungan-sendiri yang kolektif dan untuk memastikan adanya lingkungan internasional untuk kepentingan para rakyat Asia dan Afrika.
+Sekjen PBB, Kofi Annan, Perdana Menteri Jepang, Junichiro Koizumi, Presiden Tiongkok, Hu Jintao, Presiden Pakistan, Pervez Musharraf, Presiden Afganistan, Hamid Karzai, Perdana Menteri Malaysia, Abdullah Ahmad Badawi, Sultan Brunei, Hassanal Bolkiah dan Presiden Afrika Selatan, Thabo Mbeki ikut hadir di Bandung dalam pertemuan ini. KTT Asia-Afrika 2005 menghasilkan NAASP (New Asian-African Strategic Partnership, Kemitraan Strategis Baru Asia-Afrika), yang diharapkan akan membawa Asia dan Afrika menuju masa depan yang lebih baik berdasarkan ketergantungan-sendiri yang kolektif dan untuk memastikan adanya lingkungan internasional untuk kepentingan para rakyat Asia dan Afrika.
 ## Pertemuan ketiga (2015)
 Konferensi Asia-Afrika ke-60 dilaksanakan di 2 kota yaitu Jakarta pada 19-23 April 2015 dan Bandung pada 24 April 2015 dengan agenda meliputi " Asia-Africa Business Summit " dan " Asia-Africa Carnival ". Tema yang dibawa adalah peningkatan kerja sama negara-negara di kawasan Selatan, kesejahteraan, serta perdamaian. KTT Asia-Afrika 2015 diikuti sebanyak 89 kepala negara/pemerintahan dari 109 negara di kawasan Asia dan Afrika, 17 negara pengamat dan 20 organisasi internasional, dan 1.426 perwakilan media domestik dan asing.
 Para peserta di antaranya adalah Perdana Menteri Jepang, Shinzo Abe, Presiden Tiongkok, Xi Jinping, Perdana Menteri Singapura, Lee Hsien Loong, Raja Yordania, Abdullah II dari Yordania, Perdana Menteri Malaysia, Najib Razak, Presiden Myanmar, Thein Sein, Raja Swaziland, Mswati III dan Perdana Menteri Nepal, Sushil Koirala.
-Konferensi Asia Afrika 2015 telah menghasilkan 3 dokumen yaitu Pesan Bandung ( Bandung Message ), Deklarasi Penguatan Kemitraan Strategis Baru Asia Afrika (NAASP) dan Deklarasi kemerdekaan Palestina.
+Konferensi Asia Afrika 2015 telah menghasilkan 3 dokumen yaitu Pesan Bandung (Bandung Message), Deklarasi Penguatan Kemitraan Strategis Baru Asia Afrika (NAASP) dan Deklarasi kemerdekaan Palestina.
 ## Bacaan lebih lanjut
 - Asia-Africa Speaks From Bandung. Jakarta: Departemen Luar Negeri, Republik Indonesia, 1955.
 - Ampiah, Kweku. The Political and Moral Imperatives of the Bandung Conference of 1955: the Reactions of the US, UK and Japan. Folkestone, UK: Global Oriental, 2007.
-- Brown, Colin. 2012. "The Bandung Conference and Indonesian Foreign Policy", Bab 9 dalam Anne Booth, Chris Manning dan Thee Kian Wie, 2012, Essays in Honour of Joan Hardjono , Jakarta: Yayasan Pustaka Obor Indonesia.
+- Brown, Colin. 2012. "The Bandung Conference and Indonesian Foreign Policy", Bab 9 dalam Anne Booth, Chris Manning dan Thee Kian Wie, 2012, Essays in Honour of Joan Hardjono, Jakarta: Yayasan Pustaka Obor Indonesia.
 - Kahin, George McTurnan. The Asian-African Conference: Bandung, Indonesia, April 1955. Ithaca: Cornell University Press, 1956.
-- Lee, Christopher J., ed, Making a World After Empire: The Bandung Moment and Its Political Afterlives . Athens, OH: Ohio University Press, 2010.
+- Lee, Christopher J., ed, Making a World After Empire: The Bandung Moment and Its Political Afterlives. Athens, OH: Ohio University Press, 2010.
 - Mackie, Jamie. Bandung 1955: Non-Alignment and Afro-Asian Solidarity. Singapore: Editions Didier Millet, 2005.
-- Finnane, Antonia, dan Derek McDougall, eds, Bandung 1955: Little Histories . Melbourne: Monash Asia Institute, 2010.
+- Finnane, Antonia, dan Derek McDougall, eds, Bandung 1955: Little Histories. Melbourne: Monash Asia Institute, 2010.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Konferensi_Asia–Afrika

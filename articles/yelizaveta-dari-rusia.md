@@ -1,11 +1,11 @@
 ---
 title: Yelizaveta dari Rusia
 category: Kaisar dan Maharani Rusia
-summary: Yelizaveta (Yelisavet) Petrovna ( , ) (29 Desember 1709 – 5 Januari 1762) adalah Maharani (kaisar wanita) Rusia yang memerintah pada tahun 1741 sampai 1762.
-tags: kaisar dan maharani rusia, wangsa romanov, penguasa ortodoks, yelizaveta, rusia
+summary: Yelizaveta (Yelisavet) Petrovna (29 Desember 1709 – 5 Januari 1762) adalah Maharani (kaisar wanita) Rusia yang memerintah pada tahun 1741 sampai 1762.
+tags: wangsa romanov, penguasa ortodoks, yelizaveta, rusia
 ---
 
-Yelizaveta (Yelisavet) Petrovna ( , ) (29 Desember 1709 – 5 Januari 1762) adalah Maharani (kaisar wanita) Rusia yang memerintah pada tahun 1741 sampai 1762. Di masanya, Yelizaveta membawa Rusia ke dalam dua perselisihan besar di Eropa kala itu: Perang Pewaris Austria (1740 – 1748) dan Perang Tujuh Tahun (1756 – 1763). Yelizaveta adalah penguasa Rusia terakhir yang merupakan anggota Wangsa Romanov dari jalur ayah.
+Yelizaveta (Yelisavet) Petrovna (29 Desember 1709 – 5 Januari 1762) adalah Maharani (kaisar wanita) Rusia yang memerintah pada tahun 1741 sampai 1762. Di masanya, Yelizaveta membawa Rusia ke dalam dua perselisihan besar di Eropa kala itu: Perang Pewaris Austria (1740 – 1748) dan Perang Tujuh Tahun (1756 – 1763). Yelizaveta adalah penguasa Rusia terakhir yang merupakan anggota Wangsa Romanov dari jalur ayah.
 Politik dalam negerinya mengizinkan para bangsawan untuk dominan di pemerintahan lokal dengan memperpendek masa pelayanan mereka untuk negara. Ia mendorong pendirian Universitas Moskow oleh Mikhail Lomonosov dan pendirian Akademi Seni Kekaisaran oleh Ivan Shuvalov di Sankt Peterburg. Ia juga menghabiskan banyak uang untuk proyek agung barok dari arsitek favoritnya, Bartolomeo Rastrelli, terutama di Istana Peterhof dan Tsarskoye Selo. Istana Musim Dingin dan Katedral Smolny merupakan peninggalan utama dari masa pemerintahannya di Sankt Peterburg. Ia merupakan salah satu penguasa Rusia yang paling dicintai oleh rakyatnya karena perlawanannya yang kuat terhadap kebijakan Prusia dan keputusannya untuk tidak menghukum mati seorangpun pada masa kekuasaannya.
 ## Latar belakang
 Yelizaveta lahir di Kolomenskoye, dekat Moskow, pada 29 Desember 1709 (kalender Julius: 18 Desember). Ayahnya adalah Pyotr, Tsar Rusia terakhir dan Kaisar Rusia pertama. Ibunya adalah Yekaterina, seorang pelayan yang menjadi istri kedua Pyotr, dan kemudian naik takhta sebagai maharani sepeninggal suaminya.

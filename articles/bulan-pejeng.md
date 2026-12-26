@@ -1,11 +1,11 @@
 ---
 title: Bulan Pejeng
 category: Cagar budaya di Bali
-summary: Bulan Pejeng adalah sebutan terhadap sebuah genderang (nekara ) perunggu purbakala yang terdapat di Desa Pejeng, Pulau Bali.
-tags: cagar budaya di bali, mitologi bali, nekara, bulan, pejeng
+summary: Bulan Pejeng adalah sebutan terhadap sebuah genderang (nekara) perunggu purbakala yang terdapat di Desa Pejeng, Pulau Bali.
+tags: mitologi bali, nekara, bulan, pejeng
 ---
 
-Bulan Pejeng adalah sebutan terhadap sebuah genderang (nekara ) perunggu purbakala yang terdapat di Desa Pejeng, Pulau Bali. Nekara ini diyakini sebagai yang terbesar ukurannya di dunia, dan juga merupakan artefak tinggalan Zaman Perunggu yang terbesar yang masih ada.
+Bulan Pejeng adalah sebutan terhadap sebuah genderang (nekara) perunggu purbakala yang terdapat di Desa Pejeng, Pulau Bali. Nekara ini diyakini sebagai yang terbesar ukurannya di dunia, dan juga merupakan artefak tinggalan Zaman Perunggu yang terbesar yang masih ada.
 Nekara ini tersimpan di Pura Penataran Sasih di Desa Pejeng, Tampak Siring, Gianyar dan dipercaya orang Bali memiliki kekuatan supranatural. Nekara ini dianggap suci dan diceritakan bahwa genderang ini bukan dibuat oleh manusia melainkan jatuh dari langit. Diperkirakan bahwa dahulunya nekara ini dipergunakan dalam upacara meminta hujan. Sejak November 2019, Bulan Pejeng telah berstatus Benda Cagar Budaya.
 ## Bentuk dan ukuran
 "Bulan Pejeng" ini memiliki ukuran dan pola hiasan yang unik. Bentuknya mirip dandang, dengan pinggang yang agak sempit, tetapi dengan bagian yang terbuka di sebelah bawah. Hanya saja ukurannya luar biasa, tinggi 186,5 cm dan garis tengah bidang pukulnya 160 cm.

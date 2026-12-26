@@ -2,7 +2,7 @@
 title: Analog signal
 category: Analog circuits
 summary: An analog signal (American English) or analogue signal (British and Commonwealth English) is any signal, typically a continuous-time signal, representing some other quantity, i.e., analogous to another quantity.
-tags: analog circuits, electronic design, television terminology, analog, signal
+tags: electronic design, television terminology, analog, signal
 ---
 
 An analog signal (American English) or analogue signal (British and Commonwealth English) is any signal, typically a continuous-time signal, representing some other quantity, i.e., analogous to another quantity. For example, in an analog audio signal, the instantaneous signal voltage varies in a manner analogous to the pressure of the sound waves.

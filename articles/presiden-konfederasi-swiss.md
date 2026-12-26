@@ -1,12 +1,12 @@
 ---
 title: Presiden Konfederasi Swiss
 category: Pemerintahan Swiss
-summary: Presiden Konfederasi Swiss ( , , , ) adalah anggota Dewan Federal Swiss yang menjabat sebagai ketua atas tujuh anggota untuk jabatan eksekutif Swiss.
-tags: pemerintahan swiss, presiden swiss, presiden, konfederasi, swiss
+summary: Presiden Konfederasi Swiss adalah anggota Dewan Federal Swiss yang menjabat sebagai ketua atas tujuh anggota untuk jabatan eksekutif Swiss.
+tags: presiden swiss, presiden, konfederasi, swiss
 ---
 
-Presiden Konfederasi Swiss ( , , , ) adalah anggota Dewan Federal Swiss yang menjabat sebagai ketua atas tujuh anggota untuk jabatan eksekutif Swiss. Dipilih oleh Majelis Federal untuk masa jabatan satu tahun, Presiden Konfederasi memimpin rapat Dewan Federal dan melaksanakan tugas representasi khusus. Primus inter pares , Presiden tidak memiliki kekuasaan di atas dewan lainnya dan terus mengepalai departemennya. Secara tradisional, tugas berputar di antara para anggota dalam rangka senioritas dan tahun sebelumnya Wakil Presiden menjadi Presiden.
-Seperti yang pertama di antara yang sederajat ( primus inter pares ), anggota Dewan Federal yang menjabat sebagai Presiden Konfederasi tidak dianggap kepala Negara Swiss. Sebaliknya, seluruh Dewan Federal dianggap sebagai kepala negara kolektif.
+Presiden Konfederasi Swiss adalah anggota Dewan Federal Swiss yang menjabat sebagai ketua atas tujuh anggota untuk jabatan eksekutif Swiss. Dipilih oleh Majelis Federal untuk masa jabatan satu tahun, Presiden Konfederasi memimpin rapat Dewan Federal dan melaksanakan tugas representasi khusus. Primus inter pares, Presiden tidak memiliki kekuasaan di atas dewan lainnya dan terus mengepalai departemennya. Secara tradisional, tugas berputar di antara para anggota dalam rangka senioritas dan tahun sebelumnya Wakil Presiden menjadi Presiden.
+Seperti yang pertama di antara yang sederajat (primus inter pares), anggota Dewan Federal yang menjabat sebagai Presiden Konfederasi tidak dianggap kepala Negara Swiss. Sebaliknya, seluruh Dewan Federal dianggap sebagai kepala negara kolektif.
 Ketentuan konstitusional yang berkaitan dengan organisasi Pemerintah Federal dan Federal Administration ditetapkan dalam ayat 1 Bab 3 dari Konstitusi Federal Swiss pada artikel 174-179. Pasal 176 khusus berkaitan dengan Kepresidenan.
 ## Kompetensi
 Presiden Swiss bukanlah - seperti yang, misalnya, Presiden di Austria atau Jerman - Kepala Negara. Konstitusi Federal Swiss tidak mengetahui seorang Kepala Negara atau Kepala Pemerintah. Kedua fungsi-fungsi ini dikelola oleh Dewan Federal secara kolektif. Jika suara diikat terjadi di dewan (yang tidak terjadi terlalu sering, jumlah Federal dewan menjadi angka ganjil), Presiden, sedang yang Ketua, melemparkan suara menentukan.

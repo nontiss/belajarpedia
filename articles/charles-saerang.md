@@ -1,26 +1,26 @@
 ---
 title: Charles Saerang
 category: Marga Wang
-summary: Charles Saerang ( ) adalah generasi ketiga keturunan Nyonya Meneer, wirausahawan produk jamu ternama di Indonesia, yang pernah menjabat sebagai Presiden Direktur PT Nyonya Meneer hingga penutupannya pada 4 Agustus 2017.
-tags: marga wang, wirausahawan indonesia, tionghoa-indonesia, charles, saerang
+summary: Charles Saerang adalah generasi ketiga keturunan Nyonya Meneer, wirausahawan produk jamu ternama di Indonesia, yang pernah menjabat sebagai Presiden Direktur PT Nyonya Meneer hingga penutupannya pada 4 Agustus 2017.
+tags: wirausahawan indonesia, tionghoa-indonesia, charles, saerang
 ---
 
-Charles Saerang ( ) adalah generasi ketiga keturunan Nyonya Meneer, wirausahawan produk jamu ternama di Indonesia, yang pernah menjabat sebagai Presiden Direktur PT Nyonya Meneer hingga penutupannya pada 4 Agustus 2017. Ia adalah seorang pemerhati perkembangan jamu tanah air dan wirausahawan Indonesia.
+Charles Saerang adalah generasi ketiga keturunan Nyonya Meneer, wirausahawan produk jamu ternama di Indonesia, yang pernah menjabat sebagai Presiden Direktur PT Nyonya Meneer hingga penutupannya pada 4 Agustus 2017. Ia adalah seorang pemerhati perkembangan jamu tanah air dan wirausahawan Indonesia.
 ## Riwayat hidup
-Charles Saerang adalah anak bungsu dari tiga bersaudara. Ayahnya Ong Han How atau nama lain Hans Ramana (almarhum) adalah anak laki-laki Nyonya Meneer. Pada April 1976 setelah lulus dengan gelar Bachelor of Science dari Business School Miami University, Ohio, Amerika Serikat (setaraf sarjana atau S1 ) Ia diminta ayahnya untuk ikut mengelola perusahaan jamu milik keluarga Jamu Potret Cap Nyonya Meneer. Ia menikah dengan dr Lindawati Suryadinata dan memiliki dua putri yaitu Vanessa Kalani dan Claudia Alana yang bersekolah di Garden International School, Kuala Lumpur, Malaysia . Charles meraih gelar doktor ilmu pemasaran di Universitas Kensington, AS, 1981. Disertasinya berjudul Jamu Awet Memiliki Peranan Penting dalam Memperluas Pemasaran Industri Farmasi dan Herbal Nyonya Meneer ( Jamu Awet Plays a Very Important Role in Expanding the Sales of the Pharmaceutical & Herbs Industry Nyonya Meneer )
+Charles Saerang adalah anak bungsu dari tiga bersaudara. Ayahnya Ong Han How atau nama lain Hans Ramana (almarhum) adalah anak laki-laki Nyonya Meneer. Pada April 1976 setelah lulus dengan gelar Bachelor of Science dari Business School Miami University, Ohio, Amerika Serikat (setaraf sarjana atau S1) Ia diminta ayahnya untuk ikut mengelola perusahaan jamu milik keluarga Jamu Potret Cap Nyonya Meneer. Ia menikah dengan dr Lindawati Suryadinata dan memiliki dua putri yaitu Vanessa Kalani dan Claudia Alana yang bersekolah di Garden International School, Kuala Lumpur, Malaysia. Charles meraih gelar doktor ilmu pemasaran di Universitas Kensington, AS, 1981. Disertasinya berjudul Jamu Awet Memiliki Peranan Penting dalam Memperluas Pemasaran Industri Farmasi dan Herbal Nyonya Meneer (Jamu Awet Plays a Very Important Role in Expanding the Sales of the Pharmaceutical & Herbs Industry Nyonya Meneer)
 ## Pendidikan
 Pendidikan Formal
-1981 : Doktor Philosophy Marketing, Kensington University, California, USA
+1981: Doktor Philosophy Marketing, Kensington University, California, USA
 1979: Master of Science, Kensington University California, USA
-1976 : Sarjana Ilmu Bisnis, Miami University, Ohio
+1976: Sarjana Ilmu Bisnis, Miami University, Ohio
 Pendidikan Informal
 1997: “Acquisition and Merger at Wharton School of Business”, University of Pennsylvania, USA,
-1988 : “Competitive Marketing Strategies Program“, University of California, Berkeley, USA.
-1987 : “Strategic Planning in Asia” INSEAD, Switzerland,
+1988: “Competitive Marketing Strategies Program“, University of California, Berkeley, USA.
+1987: “Strategic Planning in Asia” INSEAD, Switzerland,
 1982: “Executive Pacific Asian Management Institute, Program on International Business”, University of Hawaii, USA.
-1981 : “Modern Concepts in Finance”, Massachusetts Institute of Technology ( MIT ) Boston, USA.
-1980 : “Young Executive Program”, Pennsylvania State University, USA.
-1977 : “An Executive Education Program on Agribusiness”, Harvard Business School, USA.
+1981: “Modern Concepts in Finance”, Massachusetts Institute of Technology (MIT) Boston, USA.
+1980: “Young Executive Program”, Pennsylvania State University, USA.
+1977: “An Executive Education Program on Agribusiness”, Harvard Business School, USA.
 ## Bisnis Jamu
 Pada tahun 1976 pada usia 24 tahun, Charles diminta ayahnya untuk ikut mengelola perusahaan keluarganya, PT Nyonya Meneer. Ayahnya kemudian meninggal pada tahun yang sama. Kematian ayahnya dirahasiakan dari Nyonya Meneer yang saat itu memang sedang sakit-sakitan, karena khawatir akan mengganggu kesehatannya. Sepeninggalan Nyonya Meneer pada tahun 1978, bisnis jamu keluarga itu diterpa konflik internal dan selama kurun waktu 1984–2000, anak-anak Nyonya Meneer saling berebut kekuasaan, karena Nyonya Meneer tidak pernah menunjuk penggantinya.
 Keluarga keturunan Nyonya Meneer pun terancam pecah dan sempat dibawa ke pengadilan. Begitu sengitnya pertikaian di tubuh PT Nyonya Meneer, Menaker Cosmas Batubara saat itu ikut turun tangan, karena pertikaian antar keluarga sampai melibatkan ribuan pekerja perusahaan itu. Beruntung kisruh bisnis keluarga terselesaikan. Anggota-anggota keluarga yang lain sepakat menjual kepemilikannya di Nyonya Meneer kepada Charles.
@@ -30,25 +30,25 @@ Di bawah kepemimpinannya, perusahaan jamu keluarga yang telah melewati tiga gene
 Pada tahun 2000, Nyonya Meneer membuat terobosan dengan mengeluarkan produk fitofarmaka bermerek Rheumaneer untuk mengobati penyakit reumatik. Fitofarmaka adalah obat-obatan dari tumbuh-tumbuhan dan lulus uji klinis. Di Indonesia hanya ada lima perusahaan yang mengeluarkan fitofarmaka, dan Nyonya Meneer satu-satunya perusahaan jamu sementara sisanya adalah perusahaan farmasi. Rheumaneer adalah jawaban Charles menanggapi dunia kedokteran terhadap khasiat jamu. Biaya untuk riset hingga menghasilkan produk menghabiskan 3 miliar rupiah dan memakan waktu delapan tahun, tetapi menjadi bukti bagaimana jamu dapat sejajar dengan obat-obatan kimia.
 ## Penghargaan
 PENGHARGAAN DAN PENCAPAIAN
-2012 : Penghargaan Satyalencana Pembangunan Tahun 2012, Kategori “ Pembina Lingkungan Hidup “
-2012 : Apresiasi CSR Sejahtera Indonesia 2012, PT Nyonya Meneer Sebagai Pemenang Kategori Budaya
-2012 : Penghargaan Sebagai Penggerak Kewirausahaan dari Menteri Negara Koperasi dan UKM RI
-2003 : Finalis Entrepreneur of The Year, Ernest & Young Indonesia
-2002 : Kalpataru Awards 2002, Kategori Category “Lingkungan Hidup”
-2002 : Properti Awards dari Organisasi Konvensi Hak Kekayaan Intelektual Dunia
-2002 : Penganugerahan Pangkat Kaningratan Sebagai Bupati Sepuh Keraton Surakarta Hadi Ningrat, dengan Gelar Kaningratan:
+2012: Penghargaan Satyalencana Pembangunan Tahun 2012, Kategori “ Pembina Lingkungan Hidup “
+2012: Apresiasi CSR Sejahtera Indonesia 2012, PT Nyonya Meneer Sebagai Pemenang Kategori Budaya
+2012: Penghargaan Sebagai Penggerak Kewirausahaan dari Menteri Negara Koperasi dan UKM RI
+2003: Finalis Entrepreneur of The Year, Ernest & Young Indonesia
+2002: Kalpataru Awards 2002, Kategori Category “Lingkungan Hidup”
+2002: Properti Awards dari Organisasi Konvensi Hak Kekayaan Intelektual Dunia
+2002: Penganugerahan Pangkat Kaningratan Sebagai Bupati Sepuh Keraton Surakarta Hadi Ningrat, dengan Gelar Kaningratan:
 “ KANJENG PANGERAN CHARLES ONGKOWIDJOYO HADININGRAT “.
-2001 : “ Best Executive” Awards, Certificate of ASEAN
-1995 : Male Enterpreneur Award, Indonesian Awards Presentation Program.
-1992 : Penghargaan Kehormatan Seumur Hidup dari World ABI – USA
+2001: “ Best Executive” Awards, Certificate of ASEAN
+1995: Male Enterpreneur Award, Indonesian Awards Presentation Program.
+1992: Penghargaan Kehormatan Seumur Hidup dari World ABI – USA
 ## Jabatan dan kegiatan lain
 1990 – Sekarang: Presiden Direktur dan C.E.O PT. Nyonya Meneer
 2012: Advisor PT Metro Garmin (Metro Garment Industries, Ltd.)
 2004 – 2005: Gubernur Distrik Lions Clubs Indonesia Distrik 307B
-2001 – Sekarang: Anggota Komisi Nasional Akreditasi Pranata Penelitian dan Pengembangan ( KNAPPP )
-2009 – 2011: Anggota Komisi Teknis Teknologi Kesehatan dan Obat, Dewan Riset Nasional ( DRN )
-2010 – 2015: Ketua Komite Tetap Industri Obat Tradisional Kamar Dagang dan Industri ( KADIN INDONESIA )
-2011 – 2015: Ketua Umum Asosiasi Gabungan Pengusaha Jamu dan Obat Tradisional Indonesia ( GP Jamu )
+2001 – Sekarang: Anggota Komisi Nasional Akreditasi Pranata Penelitian dan Pengembangan (KNAPPP)
+2009 – 2011: Anggota Komisi Teknis Teknologi Kesehatan dan Obat, Dewan Riset Nasional (DRN)
+2010 – 2015: Ketua Komite Tetap Industri Obat Tradisional Kamar Dagang dan Industri (KADIN INDONESIA)
+2011 – 2015: Ketua Umum Asosiasi Gabungan Pengusaha Jamu dan Obat Tradisional Indonesia (GP Jamu)
 2013 - 2014: Council Chairperson Lions Clubs Indonesia MD 307
 ## KEANGGOTAAN PROFESIONAL
 Anggota “Association Fundraising Professionals”, Indonesia

@@ -1,18 +1,18 @@
 ---
 title: Marissa Haque
 category: Pemeran perempuan Indonesia
-summary: Marissa Grace Haque ( ) adalah seorang pemeran dan politikus berkebangsaan Indonesia, ia meninggal pada usia 61 tahun.
-tags: pemeran perempuan indonesia, alumni sma negeri 8 jakarta, alumni universitas trisakti, marissa, haque
+summary: Marissa Grace Haque adalah seorang pemeran dan politikus berkebangsaan Indonesia, ia meninggal pada usia 61 tahun.
+tags: alumni sma negeri 8 jakarta, alumni universitas trisakti, marissa, haque
 ---
 
-Marissa Grace Haque ( ) adalah seorang pemeran dan politikus berkebangsaan Indonesia, ia meninggal pada usia 61 tahun. Sulung dari keluarga Haque, ia merupakan kakak dari model dan pemeran Indonesia, Soraya Haque serta pemeran dan pembawa acara televisi Indonesia, Shahnaz Haque. Memulai kariernya sebagai seorang pemeran film, ia telah membintangi berbagai film layar lebar, di antaranya dalam drama romantis seperti Tinggal Landas Buat Kekasih (1984) dan Biarkan Bulan Itu (1986). Aktingnya yang mengesankan di kedua film tersebut membuatnya mendapatkan nominasi Piala Citra di Festival Film Indonesia, dan memenangkan satu di antaranya untuk perannya di film Tinggal Landas Buat Kekasih sebagai Aktris Pendukung Terbaik.
+Marissa Grace Haque adalah seorang pemeran dan politikus berkebangsaan Indonesia, ia meninggal pada usia 61 tahun. Sulung dari keluarga Haque, ia merupakan kakak dari model dan pemeran Indonesia, Soraya Haque serta pemeran dan pembawa acara televisi Indonesia, Shahnaz Haque. Memulai kariernya sebagai seorang pemeran film, ia telah membintangi berbagai film layar lebar, di antaranya dalam drama romantis seperti Tinggal Landas Buat Kekasih (1984) dan Biarkan Bulan Itu (1986). Aktingnya yang mengesankan di kedua film tersebut membuatnya mendapatkan nominasi Piala Citra di Festival Film Indonesia, dan memenangkan satu di antaranya untuk perannya di film Tinggal Landas Buat Kekasih sebagai Aktris Pendukung Terbaik.
 ## Kehidupan pribadi
 Marissa lahir di Balikpapan dan menjalani masa kecil berpindah-pindah dari TK dan SD di Palembang, Sumatra, dan kemudian pindah ke Jakarta serta melanjutkan pendidikan dasarnya di SD Tebet Timur Pagi III. Marissa kemudian tinggal di Jakarta mengikuti ayahnya yang berprofesi sebagai karyawan PT Pertamina. Ia kemudian melanjutkan pendidikan menengah pertama di SMP Negeri 73, Tebet, Jakarta dan menengah atas di SMA Negeri 8, Bukit Duri, Jakarta Selatan. Pasangan Marissa-Ikang dikaruniai dua orang anak perempuan Isabella Muliawati Fawzi dan Chikita Fawzi.
 ## Pendidikan
 Marissa adalah alumnnus Fakultas Hukum Universitas Trisakti dalam bidang hukum perdata. Ia kemudian menamatkan studi S2 dalam bidang bahasa anak tuna rungu di Universitas Atma Jaya Yogyakarta. Marissa mendapat gelar doktor pada Februari 2012 dari Pusat Studi Lingkungan Institut Pertanian Bogor.
 ## Karier
 ## Seni dan hiburan
-Perkenalannya dengan dunia hiburan dimulai saat ia aktif mengisi waktu luangnya dengan menyanyi dan menari dalam sanggar "Swara Mahardika" pimpinan Guruh Soekarnoputera. Pada tahun 1980 sutradara film M.T. Risyaf menawarkan peran untuk Marissa dalam film Kembang Semusim . Marissa dikenal masyarakat sebagai bintang iklan sabun Lux, salah satunya adalah iklan pada tahun 1985 saat Marissa memenangkan Piala Citra sebagai Aktris Pembantu Terbaik di film Tinggal Landas Buat Kekasih pada tahun 1984 yang disutradarai oleh Sophan Sophian.
+Perkenalannya dengan dunia hiburan dimulai saat ia aktif mengisi waktu luangnya dengan menyanyi dan menari dalam sanggar "Swara Mahardika" pimpinan Guruh Soekarnoputera. Pada tahun 1980 sutradara film M.T. Risyaf menawarkan peran untuk Marissa dalam film Kembang Semusim. Marissa dikenal masyarakat sebagai bintang iklan sabun Lux, salah satunya adalah iklan pada tahun 1985 saat Marissa memenangkan Piala Citra sebagai Aktris Pembantu Terbaik di film Tinggal Landas Buat Kekasih pada tahun 1984 yang disutradarai oleh Sophan Sophian.
 ## Politik
 ## PDIP
 Marissa mengawali karier politiknya sebagai anggota DPR pada tahun 2004 dari Partai Demokrasi Indonesia Perjuangan (PDIP) untuk daerah pemilihan Jawa Barat II, yang meliputi Kabupaten Bandung. Pada bulan Juni 2006, ia menjadi Duta Badak dari WWF Indonesia.

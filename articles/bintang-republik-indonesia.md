@@ -2,7 +2,7 @@
 title: Bintang Republik Indonesia
 category: Penghargaan yang dibentuk tahun 1959
 summary: Bintang Republik Indonesia adalah tanda kehormatan yang tertinggi yang diberikan oleh Pemerintah Republik Indonesia. Anugerah kehormatan ini dibentuk secara resmi pada tahun 1959.
-tags: penghargaan yang dibentuk tahun 1959, bintang republik indonesia, tanda kehormatan indonesia, bintang, republik
+tags: bintang republik indonesia, tanda kehormatan indonesia, bintang, republik
 ---
 
 Bintang Republik Indonesia adalah tanda kehormatan yang tertinggi yang diberikan oleh Pemerintah Republik Indonesia. Anugerah kehormatan ini dibentuk secara resmi pada tahun 1959.

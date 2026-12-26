@@ -1,12 +1,12 @@
 ---
 title: Suzhou
 category: Kota di Tiongkok
-summary: Suzhou (aksara Tionghoa Tradisional: 蘇州; aksara Tionghoa Sederhana: 苏州; Pinyin: Sūzhōu; Wade-Giles: Su-chou ; kadang-kadang ditulis Su-chow , Suchow , or Soochow ) adalah salah satu kota yang paling terkenal di Republik Rakyat Tiongkok.
-tags: kota di tiongkok, situs warisan dunia unesco di tiongkok, suzhou
+summary: Suzhou (aksara Tionghoa Tradisional: 蘇州; aksara Tionghoa Sederhana: 苏州; Pinyin: Sūzhōu; Wade-Giles: Su-chou; kadang-kadang ditulis Su-chow, Suchow, or Soochow) adalah salah satu kota yang paling terkenal di Republik Rakyat Tiongkok.
+tags: situs warisan dunia unesco di tiongkok, suzhou
 ---
 
-- Untuk artikel tentang kota di provinsi Anhui, lihat Suzhou, Anhui .
-Suzhou (aksara Tionghoa Tradisional: 蘇州; aksara Tionghoa Sederhana: 苏州; Pinyin: Sūzhōu; Wade-Giles: Su-chou ; kadang-kadang ditulis Su-chow , Suchow , or Soochow ) adalah salah satu kota yang paling terkenal di Republik Rakyat Tiongkok. Suzhou, terkenal dengan jembatan batu melengkung, pagoda yang menakjubkan dan taman-tamannya yang indah, merupakan tempat utama industri sutera sejak Dinasti Song (960-1279), dan tetap menjadi pusat sutera di Tiongkok hingga kini. Kota ini terletak di daerah bawah sungai Yangtze atau Changjiang, tepatnya di pesisir danau Taihu, di provinsi Jiangsu, yang termasuk daerah segitiga emas. Suzhou memiliki geografi yang menarik serta transportasi darat, laut, udara yang sangat baik. PDB per kapita kota ini ¥57.992 (setara US$7.249) pada tahun 2005, dan berperingkat ke-5 di antara 659 kota di Tiongkok.
+- Untuk artikel tentang kota di provinsi Anhui, lihat Suzhou, Anhui.
+Suzhou (aksara Tionghoa Tradisional: 蘇州; aksara Tionghoa Sederhana: 苏州; Pinyin: Sūzhōu; Wade-Giles: Su-chou; kadang-kadang ditulis Su-chow, Suchow, or Soochow) adalah salah satu kota yang paling terkenal di Republik Rakyat Tiongkok. Suzhou, terkenal dengan jembatan batu melengkung, pagoda yang menakjubkan dan taman-tamannya yang indah, merupakan tempat utama industri sutera sejak Dinasti Song (960-1279), dan tetap menjadi pusat sutera di Tiongkok hingga kini. Kota ini terletak di daerah bawah sungai Yangtze atau Changjiang, tepatnya di pesisir danau Taihu, di provinsi Jiangsu, yang termasuk daerah segitiga emas. Suzhou memiliki geografi yang menarik serta transportasi darat, laut, udara yang sangat baik. PDB per kapita kota ini ¥57.992 (setara US$7.249) pada tahun 2005, dan berperingkat ke-5 di antara 659 kota di Tiongkok.
 ## Sejarah
 Suzhou, sebagai penggerak kebudayaan Wu, adalah kota tertua di sepanjang sungai Yangtze. Pemukim lokal yang menamai diri mereka "Gou Wu" telah menempati daerah ini sejak 2500 tahun lalu di akhir Dinasti Shang.
 Tahun 514 SM, di saat Periode Musim Semi dan Gugur, Raja Helu (阖闾) dari Wu mendirikan "Kota Helu Raya", nama kuno Suzhou, sebagai ibu kota.

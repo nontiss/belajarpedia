@@ -1,11 +1,11 @@
 ---
 title: Bintang Kartika Eka Paksi
 category: Penerima Bintang Kartika Eka Paksi
-summary: Bintang Kartika Eka Pakçi (ditulis juga dengan Bintang Kartika Eka Paksi ) adalah tanda kehormatan yang diberikan oleh Pemerintah Republik Indonesia untuk menghormati jasa seorang prajurit yang luar biasa untuk kemajuan dan pembangunan TNI
-tags: penerima bintang kartika eka paksi, penghargaan yang dibentuk tahun 1968, tanda kehormatan indonesia, bintang, kartika
+summary: Bintang Kartika Eka Pakçi (ditulis juga dengan Bintang Kartika Eka Paksi) adalah tanda kehormatan yang diberikan oleh Pemerintah Republik Indonesia untuk menghormati jasa seorang prajurit yang luar biasa untuk kemajuan dan pembangunan TNI
+tags: penghargaan yang dibentuk tahun 1968, tanda kehormatan indonesia, bintang, kartika
 ---
 
-Bintang Kartika Eka Pakçi (ditulis juga dengan Bintang Kartika Eka Paksi ) adalah tanda kehormatan yang diberikan oleh Pemerintah Republik Indonesia untuk menghormati jasa seorang prajurit yang luar biasa untuk kemajuan dan pembangunan TNI Angkatan Darat. Penghargaan ini ditetapkan secara resmi pada tahun 1968. Bintang ini berada setingkat di bawah Bintang Yudha Dharma.
+Bintang Kartika Eka Pakçi (ditulis juga dengan Bintang Kartika Eka Paksi) adalah tanda kehormatan yang diberikan oleh Pemerintah Republik Indonesia untuk menghormati jasa seorang prajurit yang luar biasa untuk kemajuan dan pembangunan TNI Angkatan Darat. Penghargaan ini ditetapkan secara resmi pada tahun 1968. Bintang ini berada setingkat di bawah Bintang Yudha Dharma.
 Bintang Kartika Eka Paksi diberikan kepada mereka yang telah menunjukkan kemampuan, kebijaksanaan, dan jasa luar biasa melebihi panggilan kewajiban untuk kemajuan dan pembangunan TNI Angkatan Darat. Bintang ini dapat diberikan juga kepada WNI bukan anggota TNI Angkatan Darat yang telah memenuhi persyaratan tersebut.
 Bintang Kartika Eka Paksi berbentuk bintang bersudut 17 yang berwarna emas. Di atas bintang tersebut, dilukiskan bintang bersudut 7 berwarna perak yang di tengah-tengahnya dilukiskan lambang TNI Angkatan Darat. Di sekitar bintang bersudut tujuh tersebut, melingkar setangkai padi dan kapas yang berwarna emas dan masing-masing ujungnya bertemu di bagian atas dan bawah bintang. Dalam setangkai padi tersebut terdiri atas 45 butir padi dan dalam setangkai kapas tersebut terdiri atas 8 bunga kapas.
 ## Bintang Kartika Eka Pakçi Pratama

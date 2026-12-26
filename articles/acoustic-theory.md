@@ -2,14 +2,14 @@
 title: Acoustic theory
 category: Fluid dynamics
 summary: Acoustic theory is a scientific field that relates to the description of sound waves. It derives from fluid dynamics. See acoustics for the engineering approach.
-tags: fluid dynamics, acoustics, acoustic, theory
+tags: acoustics, acoustic, theory
 ---
 
 Acoustic theory is a scientific field that relates to the description of sound waves. It derives from fluid dynamics. See acoustics for the engineering approach.
 For sound waves of any magnitude of a disturbance in velocity, pressure, and density we have
 In the case that the fluctuations in velocity, density, and pressure are small, we can approximate these as
 Where is the perturbed velocity of the fluid, is the pressure of the fluid at rest, is the perturbed pressure of the system as a function of space and time, is the density of the fluid at rest, and is the variance in the density of the fluid over space and time.
-In the case that the velocity is irrotational ( ), we then have the acoustic wave equation that describes the system:
+In the case that the velocity is irrotational, we then have the acoustic wave equation that describes the system:
 Where we have
 ## Derivation for a medium at rest
 Starting with the Continuity Equation and the Euler Equation:
@@ -18,7 +18,7 @@ Then the equations of the system are
 Noting that the equilibrium pressures and densities are constant, this simplifies to
 ## A Moving Medium
 Starting with
-We can have these equations work for a moving medium by setting , where is the constant velocity that the whole fluid is moving at before being disturbed (equivalent to a moving observer) and is the fluid velocity.
+We can have these equations work for a moving medium by setting, where is the constant velocity that the whole fluid is moving at before being disturbed (equivalent to a moving observer) and is the fluid velocity.
 In this case the equations look very similar:
 Note that setting returns the equations at rest.
 ## Linearized Waves
@@ -30,13 +30,13 @@ Under this condition, we see that we now have
 Defining the speed of sound of the system:
 Everything becomes
 ## For Irrotational Fluids
-In the case that the fluid is irrotational, that is , we can then write and thus write our equations of motion as
+In the case that the fluid is irrotational, that is, we can then write and thus write our equations of motion as
 The second equation tells us that
 And the use of this equation in the continuity equation tells us that
 This simplifies to
 Thus the velocity potential obeys the wave equation in the limit of small disturbances. The boundary conditions required to solve for the potential come from the fact that the velocity of the fluid must be 0 normal to the fixed surfaces of the system.
 Taking the time derivative of this wave equation and multiplying all sides by the unperturbed density, and then using the fact that tells us that
-Similarly, we saw that . Thus we can multiply the above equation appropriately and see that
+Similarly, we saw that. Thus we can multiply the above equation appropriately and see that
 Thus, the velocity potential, pressure, and density all obey the wave equation. Moreover, we only need to solve one such equation to determine all other three. In particular, we have
 ## For a moving medium
 Again, we can derive the small-disturbance limit for sound waves in a moving medium. Again, starting with
@@ -45,9 +45,9 @@ We can linearize these into
 Given that we saw that
 If we make the previous assumptions of the fluid being ideal and the velocity being irrotational, then we have
 Under these assumptions, our linearized sound equations become
-Importantly, since is a constant, we have , and then the second equation tells us that
+Importantly, since is a constant, we have, and then the second equation tells us that
 Or just that
-Now, when we use this relation with the fact that , alongside cancelling and rearranging terms, we arrive at
+Now, when we use this relation with the fact that, alongside cancelling and rearranging terms, we arrive at
 We can write this in a familiar form as
 This differential equation must be solved with the appropriate boundary conditions. Note that setting returns us the wave equation. Regardless, upon solving this equation for a moving medium, we then have
 

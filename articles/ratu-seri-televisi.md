@@ -2,7 +2,7 @@
 title: Ratu (seri televisi)
 category: Seri SinemArt
 summary: Ratu adalah serial televisi Indonesia produksi SinemArt yang ditayangkan perdana pada 16 Juli 2007 pukul 21.00 WIB di RCTI. Serial ini disutradarai oleh Komaruddin M.T dan dibintangi oleh Nabila Syakieb, Christian Sugiono, dan Farah Debby.
-tags: seri sinemart, seri televisi indonesia tahun 2007, televisi
+tags: seri televisi indonesia tahun 2007, televisi
 ---
 
 Ratu adalah serial televisi Indonesia produksi SinemArt yang ditayangkan perdana pada 16 Juli 2007 pukul 21.00 WIB di RCTI. Serial ini disutradarai oleh Komaruddin M.T dan dibintangi oleh Nabila Syakieb, Christian Sugiono, dan Farah Debby.

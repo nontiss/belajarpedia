@@ -1,17 +1,17 @@
 ---
 title: Chemistry of ascorbic acid
 category: Antioxidants
-summary: Ascorbic acid is an organic compound with the formula , originally called hexuronic acid . It is a white solid, but impure samples can appear yellowish. It dissolves freely in water to give mildly acidic solutions.
-tags: antioxidants, dietary antioxidants, dihydrofurans, chemistry, ascorbic
+summary: Ascorbic acid is an organic compound with the formula, originally called hexuronic acid. It is a white solid, but impure samples can appear yellowish. It dissolves freely in water to give mildly acidic solutions.
+tags: dietary antioxidants, dihydrofurans, chemistry, ascorbic
 ---
 
-Ascorbic acid is an organic compound with the formula , originally called hexuronic acid . It is a white solid, but impure samples can appear yellowish. It dissolves freely in water to give mildly acidic solutions. It is a mild reducing agent.
+Ascorbic acid is an organic compound with the formula, originally called hexuronic acid. It is a white solid, but impure samples can appear yellowish. It dissolves freely in water to give mildly acidic solutions. It is a mild reducing agent.
 Ascorbic acid exists as two enantiomers (mirror-image isomers), commonly denoted " " (for "levo") and " " (for "dextro"). The isomer is the one most often encountered: it occurs naturally in many foods, and is one form ("vitamer") of vitamin C, an essential nutrient for humans and many animals. Deficiency of vitamin C causes scurvy, formerly a major disease of sailors in long sea voyages. It is used as a food additive and a dietary supplement for its antioxidant properties. The " " form (erythorbic acid) can be made by chemical synthesis, but has no major biological role.
 ## Etymology
 The term ascorbic means "without scurvy" ("a-" meaning "without" and "scorbutic" meaning "of scurvy") and denotes the ability to fight off scurvy.
 ## History
 The antiscorbutic properties of certain foods were demonstrated in the 18th century by James Lind. In 1907, Axel Holst and Theodor Frølich discovered that the antiscorbutic factor was a water-soluble chemical substance, distinct from the one that prevented beriberi. Between 1928 and 1932, Albert Szent-Györgyi isolated a candidate for this substance, which he called "hexuronic acid", first from plants and later from animal adrenal glands. In 1932 Charles Glen King confirmed that it was indeed the antiscorbutic factor.
-In 1933, sugar chemist Walter Norman Haworth, working with samples of "hexuronic acid" (now called ascorbic acid ) that Szent-Györgyi had isolated from paprika and sent him in the previous year, deduced the correct structure and optical-isomeric nature of the compound, and in 1934 reported its first synthesis. In reference to the compound's antiscorbutic properties, Haworth and Szent-Györgyi proposed to rename it "a-scorbic acid" for the compound, and later specifically -ascorbic acid. Because of their work, in 1937 two Nobel Prizes: in Chemistry and in Physiology or Medicine were awarded to Haworth and Szent-Györgyi, respectively.
+In 1933, sugar chemist Walter Norman Haworth, working with samples of "hexuronic acid" (now called ascorbic acid) that Szent-Györgyi had isolated from paprika and sent him in the previous year, deduced the correct structure and optical-isomeric nature of the compound, and in 1934 reported its first synthesis. In reference to the compound's antiscorbutic properties, Haworth and Szent-Györgyi proposed to rename it "a-scorbic acid" for the compound, and later specifically -ascorbic acid. Because of their work, in 1937 two Nobel Prizes: in Chemistry and in Physiology or Medicine were awarded to Haworth and Szent-Györgyi, respectively.
 ## Chemical properties
 ## Acidity
 Ascorbic acid is a furan-based lactone of 2-ketogluconic acid. It contains an adjacent enediol adjacent to the carbonyl. This −C(OH)=C(OH)−C(=O)− structural pattern is characteristic of reductones, and increases the acidity of one of the enol hydroxyl groups. The deprotonated conjugate base is the ascorbate anion, which is stabilized by electron delocalization that results from resonance between two forms:
@@ -30,7 +30,7 @@ Ascorbate readily donates a hydrogen atom to free radicals, forming the radical 
 Loss of an electron from semidehydroascorbate to produce the 1,2,3-tricarbonyl pseudodehydroascorbate is thermodynamically disfavored, which helps prevent propagation of free radical chain reactions such as autoxidation:
 ## Other reactions
 It creates volatile compounds when mixed with glucose and amino acids at 90 °C.
-It is a cofactor in tyrosine oxidation, though because a crude extract of animal liver is used, it is unclear which reaction catalyzed by which enzyme is being helped here. For known roles in enzymatic reactions, see .
+It is a cofactor in tyrosine oxidation, though because a crude extract of animal liver is used, it is unclear which reaction catalyzed by which enzyme is being helped here. For known roles in enzymatic reactions, see.
 Because it reduces iron(III) and chelates iron ions, it enhances the oral absorption of non-heme iron. This property also applies to its enantiomer.
 ## Conversion to oxalate
 In 1958, it was discovered that ascorbic acid can be converted to oxalate, a key component of calcium oxalate kidney stones. The process begins with the formation of dehydroascorbic acid (DHA) from the ascorbyl radical. While DHA can be recycled back to ascorbic acid, a portion irreversibly degrades to 2,3-diketogulonic acid (DKG), which then breaks down to both oxalate and the sugars L-erythrulose and threosone. Research conducted in the 1960s suggested ascorbic acid could substantially contribute to urinary oxalate content (possibly over 40%), but these estimates have been questioned due to methodological limitations. Subsequent large cohort studies have yielded conflicting results regarding the link between vitamin C intake and kidney stone formation. The overall clinical significance of ascorbic acid consumption to kidney stone risk, however, remains inconclusive, although several studies have suggested a potential association, especially with high-dose supplementation in men.
@@ -50,7 +50,7 @@ Another major use of -ascorbic acid is as a dietary supplement. It is on the Wor
 Natural biosynthesis of vitamin C occurs through various processes in many plants and animals.
 ## Industrial preparation
 Seventy percent of the world's supply of ascorbic acid is produced in China.
-A biotechnological process, first developed in China in the 1960s but further developed in the 1990s, bypasses acetone-protecting groups. A second genetically modified microbe species, such as mutant Erwinia , among others, oxidises sorbose into 2-ketogluconic acid (2-KGA), which can then undergo ring-closing lactonization via dehydration. This method is used in the predominant process used by the ascorbic acid industry. Researchers are exploring means for one-step fermentation.
+A biotechnological process, first developed in China in the 1960s but further developed in the 1990s, bypasses acetone-protecting groups. A second genetically modified microbe species, such as mutant Erwinia, among others, oxidises sorbose into 2-ketogluconic acid (2-KGA), which can then undergo ring-closing lactonization via dehydration. This method is used in the predominant process used by the ascorbic acid industry. Researchers are exploring means for one-step fermentation.
 ## Determination
 The traditional way to analyze the ascorbic acid content is by titration with an oxidizing agent, and several procedures have been developed.
 The popular iodometry approach uses iodine in the presence of a starch indicator. Iodine is reduced by ascorbic acid, and when all the ascorbic acid has reacted, the iodine is in excess, forming a blue-black complex with the starch indicator. This indicates the end-point of the titration.

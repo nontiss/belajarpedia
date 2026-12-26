@@ -1,11 +1,11 @@
 ---
 title: Juliana dari Belanda
 category: Ratu Belanda
-summary: Juliana ( ; Juliana Louise Emma Marie Wilhelmina; ) adalah Ratu Belanda dari tahun 1948 hingga turun takhta pada tahun 1980.
-tags: ratu belanda, kerabat kerajaan belanda, perempuan belanda, juliana, belanda
+summary: Juliana (Juliana Louise Emma Marie Wilhelmina) adalah Ratu Belanda dari tahun 1948 hingga turun takhta pada tahun 1980.
+tags: kerabat kerajaan belanda, perempuan belanda, juliana, belanda
 ---
 
-Juliana ( ; Juliana Louise Emma Marie Wilhelmina; ) adalah Ratu Belanda dari tahun 1948 hingga turun takhta pada tahun 1980.
+Juliana (Juliana Louise Emma Marie Wilhelmina) adalah Ratu Belanda dari tahun 1948 hingga turun takhta pada tahun 1980.
 Juliana adalah anak tunggal dari Ratu Wilhelmina dan Pangeran Hendrik dari Mecklenburg-Schwerin. Ia menerima pendidikan swasta dan belajar hukum internasional di Universitas Leiden. Pada tahun 1937, ia menikah dengan Pangeran Bernhard dari Lippe-Biesterfeld dan dikaruniai empat orang putri: Beatrix, Irene, Margriet, dan Christina. Selama invasi Jerman ke Belanda pada Perang Dunia II, keluarga kerajaan dievakuasi ke Inggris. Juliana kemudian pindah ke Kanada bersama anak-anaknya, sementara Wilhelmina dan Bernhard tetap tinggal di Inggris. Keluarga kerajaan kembali ke Belanda setelah pembebasannya pada tahun 1945.
 Karena kesehatan Wilhelmina yang memburuk, Juliana mengambil alih tugas kerajaan secara singkat pada tahun 1947 dan 1948. Pada bulan September 1948, Wilhelmina turun takhta dan Juliana naik takhta Belanda. Masa pemerintahannya ditandai dengan dekolonisasi dan kemerdekaan Hindia Belanda (sekarang Indonesia) dan Suriname, serta pembentukan dan pembubaran Uni Belanda-Indonesia, di mana ia menjabat sebagai kepala negara. Terlepas dari serangkaian kontroversi yang melibatkan keluarga kerajaan, Juliana tetap menjadi sosok yang populer di kalangan orang Belanda.
 Pada bulan April 1980, Juliana turun takhta demi putri sulungnya, Beatrix. Setelah kematiannya pada tahun 2004 pada usia 94 tahun, ia adalah mantan raja yang hidup paling lama di dunia.

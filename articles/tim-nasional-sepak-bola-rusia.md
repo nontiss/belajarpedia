@@ -1,17 +1,17 @@
 ---
 title: Tim nasional sepak bola Rusia
 category: Tim nasional sepak bola Rusia
-summary: Tim nasional sepak bola Rusia ( ) adalah tim yang mewakili Rusia dalam sepak bola Internasional. Tim ini sebelumnya merupakan pecahan dari Uni Soviet.
-tags: tim nasional sepak bola rusia, tim nasional sepak bola eropa, tim nasional olahraga rusia, nasional, sepak
+summary: Tim nasional sepak bola Rusia adalah tim yang mewakili Rusia dalam sepak bola Internasional. Tim ini sebelumnya merupakan pecahan dari Uni Soviet.
+tags: tim nasional sepak bola eropa, tim nasional olahraga rusia, nasional, sepak
 ---
 
-Tim nasional sepak bola Rusia ( ) adalah tim yang mewakili Rusia dalam sepak bola Internasional. Tim ini sebelumnya merupakan pecahan dari Uni Soviet.
+Tim nasional sepak bola Rusia adalah tim yang mewakili Rusia dalam sepak bola Internasional. Tim ini sebelumnya merupakan pecahan dari Uni Soviet.
 Meskipun menjadi anggota FIFA sejak 1912 (sebagai Kekaisaran Rusia sebelum 1917 dan sebagai Uni Soviet pada tahun 1924–1991), Rusia pertama kali ikut serta dalam Piala Dunia FIFA di 1958. Mereka lolos sebanyak 11 kali, dengan hasil terbaik mereka adalah finis keempat di 1966. Rusia telah menjadi anggota UEFA sejak 1954. Mereka memenangkan edisi pertama European Championship di tahun 1960 dan menjadi runner-up di tahun 1964, 1972 dan 1988. Sejak pembubaran Uni Soviet, hasil terbaik Rusia adalah di ajang Euro 2008, ketika tim memenangkan medali perunggu.
 Pada 28 Februari 2022, menyusul invasi Rusia ke Ukraina dan sesuai dengan "rekomendasi" dari Komite Olimpiade Internasional (IOC), FIFA dan UEFA menangguhkan partisipasi Rusia dalam kompetisi mereka. Uni Sepak Bola Rusia mengajukan banding terhadap larangan yang dijatuhkan oleh FIFA dan UEFA ke Pengadilan Arbitrase Olahraga, namun banding tersebut ditolak, dan larangan tersebut tetap berlaku. Sejak saat itu, mereka telah memainkan beberapa laga persahabatan, sebagian besar melawan negara-negara non-Barat.
 ## Sejarah
 Setelah pecahnya Uni Soviet (yang juga menyebabkan pecahnya Tim nasional sepak bola Uni Soviet), Rusia memainkan pertandingan internasional pertamanya melawan Meksiko pada 16 Agustus 1992 dan menang 2-0 dengan menggunakan para pemain mantan Uni Soviet, termasuk beberapa yang lahir di bekas republik Soviet.
 ## Awal
-Dipimpin oleh pelatih Pavel Sadyrin, Rusia berada di Grup 5 untuk babak kualifikasi Piala Dunia FIFA 1994 yang diadakan di Amerika Serikat bersama Yunani, Islandia, Hungaria dan Luksemburg. Berdasarkan Resolusi dari Dewan Keamanan Perserikatan Bangsa-Bangsa no. 757 tentang suspensi dari FR Yugoslavia mengurangi grup menjadi lima tim. Rusia akhirnya lolos bersama Yunani dengan enam kemenangan dan dua kali seri. Rusia pergi ke AS untuk memulai era baru sepak bola Rusia sebagai negara merdeka. Skuad Rusia terdiri dari beberapa pemain veteran seperti penjaga gawang Stanislav Cherchesov, Aleksandr Borodyuk dan pemain seperti Viktor Onopko, Oleg Salenko, Dmitri Cheryshev, Aleksandr Mostovoi, Vladimir Beschastnykh, dan Valeri Karpin (beberapa pemain Rusia ini bisa saja memilih untuk bermain di Tim nasional sepak bola Ukraina tetapi Asosiasi Sepak Bola Ukraina gagal mengamankan pengakuan pada waktunya untuk bersaing di kualifikasi Piala Dunia FIFA 1994 ).
+Dipimpin oleh pelatih Pavel Sadyrin, Rusia berada di Grup 5 untuk babak kualifikasi Piala Dunia FIFA 1994 yang diadakan di Amerika Serikat bersama Yunani, Islandia, Hungaria dan Luksemburg. Berdasarkan Resolusi dari Dewan Keamanan Perserikatan Bangsa-Bangsa no. 757 tentang suspensi dari FR Yugoslavia mengurangi grup menjadi lima tim. Rusia akhirnya lolos bersama Yunani dengan enam kemenangan dan dua kali seri. Rusia pergi ke AS untuk memulai era baru sepak bola Rusia sebagai negara merdeka. Skuad Rusia terdiri dari beberapa pemain veteran seperti penjaga gawang Stanislav Cherchesov, Aleksandr Borodyuk dan pemain seperti Viktor Onopko, Oleg Salenko, Dmitri Cheryshev, Aleksandr Mostovoi, Vladimir Beschastnykh, dan Valeri Karpin (beberapa pemain Rusia ini bisa saja memilih untuk bermain di Tim nasional sepak bola Ukraina tetapi Asosiasi Sepak Bola Ukraina gagal mengamankan pengakuan pada waktunya untuk bersaing di kualifikasi Piala Dunia FIFA 1994).
 Di turnamen final, Rusia diundi dan masuk ke dalam Grup B bersama Kamerun, Swedia, dan Brasil. Grup ini dianggap sebagai grup yang kuat dengan Rusia memiliki peluang terbatas untuk lolos ke putaran kedua. Dalam dua pertandingan pertama mereka di Detroit, Rusia kalah 2-0 dari Brasil dan 3-1 dari Swedia. Tertatih-tatih pada babak eliminasi, Rusia mengalahkan Kamerun 6-1 di San Francisco dengan Oleg Salenko mencetak lima gol dalam satu pertandingan. Rusia tersingkir dari turnamen dengan tiga poin dari satu kemenangan dan dua kekalahan. Sadyrin kemudian dipecat menyusul penampilan yang buruk.
 ## Euro 1996
 Setelah Sadyrin dipecat, Oleg Romantsev ditunjuk sebagai pelatih untuk memimpin Rusia ke UEFA Euro 1996. Romantsev diharapkan dapat membawa Rusia lolos ke turnamen final dan tampil baik. Dalam skuadnya ia memilih banyak pemain dari Piala Dunia FIFA 1994 seperti Viktor Onopko, Aleksandr Mostovoi, Vladimir Beschastnykh, dan Valeri Karpin. Selama kualifikasi, Rusia mengalahkan Skotlandia, Yunani, Finlandia, San Marino, dan Kepulauan Faroe untuk finis di peringkat pertama dengan delapan kemenangan dan dua hasil imbang.
@@ -87,7 +87,7 @@ Terpaksa bertahan di Liga B karena menyia-nyiakan pertandingan terakhir yang men
 - *Seri termasuk pertandingan babak gugur yang ditentukan dengan adu penalti.
 ## Piala Konfederasi FIFA
 ## Piala Eropa
-- Dimenangkan sebagai .
+- Dimenangkan sebagai.
 ## Liga Negara UEFA
 ## Manajemen
 Statistik benar sampai pada 9 Juli 2018

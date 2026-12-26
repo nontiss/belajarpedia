@@ -2,7 +2,7 @@
 title: Tallung Penanian, Sanggalangi, Toraja Utara
 category: Sanggalangi, Toraja Utara
 summary: Tallung Penanian adalah nama sebuah lembang di Kecamatan Sanggalangi, Kabupaten Toraja Utara, Provinsi Sulawesi Selatan, Indonesia.
-tags: sanggalangi  toraja utara, kabupaten toraja utara, tallung, penanian, sanggalangi
+tags: sanggalangi toraja utara, kabupaten toraja utara, tallung, penanian, sanggalangi
 ---
 
 Tallung Penanian adalah nama sebuah lembang di Kecamatan Sanggalangi, Kabupaten Toraja Utara, Provinsi Sulawesi Selatan, Indonesia. Lembang Tallung Penanian merupakan salah satu lembang dari wilayah pemerintahan administratif dari 5 lembang dan 1 kelurahan dalam wilayah Kecamatan Sanggalangi. Dari segi pendekatan adat, nama Tallung Penanian merupakan salah satu bagian dari empat wilayah adat yang tergabung dalam wilayah adat Tallung Penanian. Di mana jauh sebelum pemerintahan Kecamatan Sanggalangi maupun Kabupaten Toraja Utara terbentuk, sistem pemerintahan adat jauh lebih awal telah lahir dan diterapkan saat itu, yang mengatur kehidupan masyarakat dalam bentuk aturan adat, aluk dan pemali.
@@ -31,24 +31,24 @@ Adapun Kepemilikan Ternak yang ada pada lembang tallung penanian yaitu ayam/itik
 1. Pembagian Wilayah Lembang
 Lembang Tallung Penanian terletak di Kecamatan Sanggalangi’ Kabupaten Toraja Utara yang secara keseluruhan, lembang ini terbagi atas 5 dusun yaitu Dusun Tambunan, Dusun Sarongkila', Dusun Ne'Ao, Dusun Mengngape, dan Dusun
 Surakan dengan masing-masing dusun dipimpin oleh seorang kepala dusun dan dibantu dengan perangkat desa lainnya. Jumlah penduduk/KK, Jiwa, = 1.490 Jiwa
-- Dusun Mangape : 321 Jiwa
-- Dusun Tambunan : 521 Jiwa
-- Dusun Sarongkila' : 255 Jiwa
-- Dusun Ne'Ao : 163 Jiwa
-- Dusun Surakan : 230 Jiwa
+- Dusun Mangape: 321 Jiwa
+- Dusun Tambunan: 521 Jiwa
+- Dusun Sarongkila': 255 Jiwa
+- Dusun Ne'Ao: 163 Jiwa
+- Dusun Surakan: 230 Jiwa
 2. Struktur Organisasi Pemerintahan
-Kepala Lembang : Antonius Teko Pakalla
-Sekretaris Lembang : Rainal
-Kaur Umum dan Perencanaan : Irma Yanti Katutung
-Kaur Keuangan : Marcelany Rani P
-Kep. Seksi Pemerintahan : Natalia Tandilino’
-Kep. Seksi Kesejahteraan : Sisilia Tandipau’
-Kep. Seksi Pelayanan : Herlina Pasang
-Kep. Dusun Tambunan : Petronely Rante Lempang
-Kep. Dusun Mangape : Bastianus Kondo Bungin
-Kep. Dusun Sarongkila’ : Simon Petrus Marampa’
-Kep. Dusun Surakan : Ronaldi Saka
-Kep. Dusun Ne’Ao’ : Yohanis Darandang
+Kepala Lembang: Antonius Teko Pakalla
+Sekretaris Lembang: Rainal
+Kaur Umum dan Perencanaan: Irma Yanti Katutung
+Kaur Keuangan: Marcelany Rani P
+Kep. Seksi Pemerintahan: Natalia Tandilino’
+Kep. Seksi Kesejahteraan: Sisilia Tandipau’
+Kep. Seksi Pelayanan: Herlina Pasang
+Kep. Dusun Tambunan: Petronely Rante Lempang
+Kep. Dusun Mangape: Bastianus Kondo Bungin
+Kep. Dusun Sarongkila’: Simon Petrus Marampa’
+Kep. Dusun Surakan: Ronaldi Saka
+Kep. Dusun Ne’Ao’: Yohanis Darandang
 Selain struktur di atas masih ada lembaga-lembaga yang menjadi pelaku pembangunan dalam Lembang Tallung Penanian diantaranya BPL, Lembaga Adat, Lembaga Keagamaan, BUMLEM, Kerukunan Pemuda, Poskesdes, Posyandu, Puskesmas, Kelompok Tani, Karang Taruna, PKK, Gereja, Sekolah, Kecamatan Sanggalangi, Polsek Sanggalangi’, Koramil, Koperasi CU, Marendeng, BRI Kur, dan Balo’ Toraya
 ## Sosial Budaya
 Kehidupan sosial budaya adalah kehidupan masyarakat yang berkaitan dengan budaya yang terdapat di dalam suatu masyarakat yang saling berinteraksi sehingga dapat memengaruhi nilai-nilai sosial yang menjadi ciri masyarakatnya. Kehidupan masyarakat Desa Tallung Penanian memiliki rasa kekelurgaan dan sifat kegotong-royongan begitu kental dalam kehidupan sehari-hari. Saling tolong menolong antara sesama warga terlihat secara langsung terutama pada saat ada warga yang melakukan upacara adat. Terdapat kegiatan masyarakat di Desa tallung Penaninan yang sering dilakukan yaitu Rambu Solo’ dan Rambu Tuka’ dalam kegiatan ini masyarakat setempat berpartisipasi dalam melaksanakan upacara adat seperti aktifnya anggota PKK Desa Tallung Penanian dalam menyiapkan makanan dan minuman bagi para tamu yang datang.

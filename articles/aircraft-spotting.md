@@ -2,7 +2,7 @@
 title: Aircraft spotting
 category: Aviation photography
 summary: Aircraft spotting or planespotting is a hobby consisting of observing and tracking civil or military aircraft, often accompanied with photography or videography.
-tags: aviation photography, observation hobbies, aircraft, spotting
+tags: observation hobbies, aircraft, spotting
 ---
 
 Aircraft spotting or planespotting is a hobby consisting of observing and tracking civil or military aircraft, often accompanied with photography or videography. Besides monitoring aircraft, planespotters also frequently monitor or record information regarding airports, air traffic control communications, airline routes, and associated aviation information.

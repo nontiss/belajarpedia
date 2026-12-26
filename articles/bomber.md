@@ -2,7 +2,7 @@
 title: Bomber
 category: Bomber aircraft
 summary: A bomber is a military combat aircraft that utilizes air-to-ground weaponry to drop bombs, launch torpedoes, or deploy air-launched cruise missiles.
-tags: bomber aircraft, bomber
+tags: bomber
 ---
 
 A bomber is a military combat aircraft that utilizes air-to-ground weaponry to drop bombs, launch torpedoes, or deploy air-launched cruise missiles.
@@ -16,7 +16,7 @@ Strategic bombing is done by heavy bombers primarily designed for long-range bom
 ## Tactical
 Tactical bombing, aimed at countering enemy military activity and in supporting offensive operations, is typically assigned to smaller aircraft operating at shorter ranges, typically near the troops on the ground or against enemy shipping. This role is filled by tactical bomber class, which crosses and blurs with various other aircraft categories: light bombers, medium bombers, dive bombers, interdictors, fighter-bombers, attack aircraft, multirole combat aircraft, and others.
 - Current examples: Xian JH-7, Dassault Mirage 2000D, and the Panavia Tornado IDS
-- Historical examples: Ilyushin Il-2 Shturmovik , Junkers Ju 87 Stuka , Republic P-47 Thunderbolt, Hawker Typhoon and Mikoyan MiG-27.
+- Historical examples: Ilyushin Il-2 Shturmovik, Junkers Ju 87 Stuka, Republic P-47 Thunderbolt, Hawker Typhoon and Mikoyan MiG-27.
 ## History
 The first use of an air-dropped bomb (actually four hand grenades specially manufactured by the Italian naval arsenal) was carried out by Italian Second Lieutenant Giulio Gavotti on 1 November 1911 during the Italo-Turkish War in Libya – although his plane was not designed for the task of bombing, and his improvised attacks on Ottoman positions had little impact. These picric acid-filled steel spheres were nicknamed "ballerinas" from the fluttering fabric ribbons attached. Turks carried out the first anti-airplane operation in history during the Italo-Turkish War. Although lacking anti-aircraft weapons, they were the first to shoot down an airplane by rifle fire. The first aircraft to crash in a war was the one of Lieutenant Piero Manzini, shot down on 25 August 1912.
 ## Early bombers
@@ -28,7 +28,7 @@ The Caproni Ca 30 was built by Gianni Caproni in Italy. It was a twin-boom bipla
 While mainly used as a trainer, Avro 504s were also briefly used as bombers at the start of the First World War by the Royal Naval Air Service (RNAS) when they were used for raids on the German airship sheds.
 ## Strategic bombing
 Bombing raids and interdiction operations were mainly carried out by French and British forces during the War as the German air arm was forced to concentrate its resources on a defensive strategy. Notably, bombing campaigns formed a part of the British offensive at the Battle of Neuve Chapelle in 1915, with Royal Flying Corps squadrons attacking German railway
-stations in an attempt to hinder the logistical supply of the German army. The early, improvised attempts at bombing that characterized the early part of the war slowly gave way to a more organized and systematic approach to strategic and tactical bombing, pioneered by various air power strategists of the Entente, especially Major Hugh Trenchard; he was the first to advocate that there should be "... sustained [strategic bombing] attacks with a view to interrupting the enemy's railway communications ... in conjunction with the main operations of the Allied Armies." The B-21 would be capable of loitering near target areas for extended periods of time.
+stations in an attempt to hinder the logistical supply of the German army. The early, improvised attempts at bombing that characterized the early part of the war slowly gave way to a more organized and systematic approach to strategic and tactical bombing, pioneered by various air power strategists of the Entente, especially Major Hugh Trenchard; he was the first to advocate that there should be "... sustained [strategic bombing] attacks with a view to interrupting the enemy's railway communications... in conjunction with the main operations of the Allied Armies." The B-21 would be capable of loitering near target areas for extended periods of time.
 ## Other uses
 Occasionally, military aircraft have been used to bomb ice jams with limited success as part of an effort to clear them. In 2018, the Swedish Air Force dropped bombs on a forest fire, snuffing out flames with the aid of the blast waves. The fires had been raging in an area contaminated with unexploded ordnance, rendering them difficult to extinguish for firefighters.
 

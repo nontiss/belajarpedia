@@ -2,7 +2,7 @@
 title: Kabupaten Majene
 category: Kabupaten Majene
 summary: Kabupaten Majene (Lontara: ᨆ ᨙᨍ ᨙᨊ) adalah sebuah wilayah kabupaten yang terletak di Provinsi Sulawesi Barat, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Banggae.
-tags: kabupaten majene, kabupaten di sulawesi barat, kabupaten di indonesia, kabupaten, majene
+tags: kabupaten di sulawesi barat, kabupaten di indonesia, kabupaten, majene
 ---
 
 Kabupaten Majene (Lontara: ᨆ ᨙᨍ ᨙᨊ) adalah sebuah wilayah kabupaten yang terletak di Provinsi Sulawesi Barat, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Banggae. Kabupaten ini memiliki luas wilayah 947,84 km2, tahun 2020 berpenduduk sebanyak 173.844 jiwa, dan pada pertengahan 2024 berpenduduk 188.780 jiwa.
@@ -26,7 +26,7 @@ Penduduk Kabupaten Majene sebagian besar berasal dari Suku Mandar yang merupakan
 ## Peristiwa
 ## Gempa 15 Januari 2021
 Pada tanggal 15 Januari 2021, terjadi gempa bumi dini hari sekitar pukul 1.30 Waktu Indonesia Tengah di kabupaten Majene. Menurut informasi dari Badan Meteorologi, Klimatologi, dan Geofisika (BMKG), gempa ini berpusat sekitar 6 kilometer arah Timur Laut kota Majene. Gempa ini tergolong sangat dangkal dengan hiposenter di kedalaman 10 kilometer. Dan gempa berpusat sekitar 6 kilometer timur laut kota Majene. Gempa ini tergolong sangat dangkal dengan hiposenter di kedalaman 10 kilometer.
-Dampak gempa, menurut analisis BMKG, menunjukkan guncangan dengan skala IV-V MMI ( Modified Mercalli Intensity ) di Majene, III MMI di Palu, Sulawesi Tengah, dan II MMI di Makassar, Sulawesi Selatan. Skala V MMI menunjukkan getaran dirasakan oleh hampir semua penduduk, banyak warga terbangun, gerabah pecah, barang-barang terpelanting, tiang-tiang dan barang besar tampak bergoyang, dan bandul lonceng dapat berhenti.
+Dampak gempa, menurut analisis BMKG, menunjukkan guncangan dengan skala IV-V MMI (Modified Mercalli Intensity) di Majene, III MMI di Palu, Sulawesi Tengah, dan II MMI di Makassar, Sulawesi Selatan. Skala V MMI menunjukkan getaran dirasakan oleh hampir semua penduduk, banyak warga terbangun, gerabah pecah, barang-barang terpelanting, tiang-tiang dan barang besar tampak bergoyang, dan bandul lonceng dapat berhenti.
 - Permandian Puncak Raja Bunga Baruga
 - Pantai Munu
 - Vila Andatama

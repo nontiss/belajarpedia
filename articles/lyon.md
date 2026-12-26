@@ -1,15 +1,15 @@
 ---
 title: Lyon
 category: Lyon
-summary: Lyon (bahasa Prancis: , atau dibaca kurang lebih seperti kata lie-eyong ) adalah sebuah kota perdagangan, pariwisata, hiburan dan perindustrian yang besar. Lyon dikenal sebagai pusat coklat, es krim dan kota terbesar ke-2 di Prancis.
-tags: lyon, kota di prancis, komune di rhône
+summary: Lyon (bahasa Prancis: atau dibaca kurang lebih seperti kata lie-eyong) adalah sebuah kota perdagangan, pariwisata, hiburan dan perindustrian yang besar. Lyon dikenal sebagai pusat coklat, es krim dan kota terbesar ke-2 di Prancis.
+tags: kota di prancis, komune di rhône
 ---
 
-Lyon (bahasa Prancis: , atau dibaca kurang lebih seperti kata lie-eyong ) adalah sebuah kota perdagangan, pariwisata, hiburan dan perindustrian yang besar. Lyon dikenal sebagai pusat coklat, es krim dan kota terbesar ke-2 di Prancis. Kota Lyon berada di sebelah timur laut negara Prancis. Kota ini merupakan wilayah ibu kota bagi région Rhone-Alpes serta merupakan ibu kota departemen Rhone. Lokasi Lyon secara lebih rinci ialah terletak pada pinggiran atau tepi bagian utara Sungai Rhone.
+Lyon (bahasa Prancis: atau dibaca kurang lebih seperti kata lie-eyong) adalah sebuah kota perdagangan, pariwisata, hiburan dan perindustrian yang besar. Lyon dikenal sebagai pusat coklat, es krim dan kota terbesar ke-2 di Prancis. Kota Lyon berada di sebelah timur laut negara Prancis. Kota ini merupakan wilayah ibu kota bagi région Rhone-Alpes serta merupakan ibu kota departemen Rhone. Lokasi Lyon secara lebih rinci ialah terletak pada pinggiran atau tepi bagian utara Sungai Rhone.
 Kota Lyon dikenal sebagai pusat wisata musim panas dengan skyline langit malam hari yang benar-benar menakjubkan. Selain itu, setiap malam tahun baru di Lyon selalu diadakan pesta cahaya laser yang tentu saja menarik minat ribuan pengunjung baik dalam negeri maupun luar negeri.
 Populasi kotanya adalah 4.567.000 (sensus 2012), daerah sub-urban disekitarnya memiliki penduduk hampir 4 juta jiwa serta penduduk di wilayah metropolitannya mempunyai sekitar 6,6 juta penduduk. Departemen Rhone adalah salah satu yang terkecil di Prancis, dengan luas sebesar 1.600 km2, dan salah satu yang terpadat, dengan memiliki populasi sebanyak 6.785.000 pada sensus 2005. Lyon sendiri hanya memiliki luas 56 km2.
 Lyon mempunyai klub sepak bola yang terkenal, Olympique Lyonnais. Selain itu, Lyon juga adalah tempat pengalengan daging serta lokasi Festival keju yang terkenal.
-Di kota Lyon terletak kantor pusat Interpol (EN: International Criminal Police Organization , ICPO , FR: Organisation internationale de police criminelle , OIPC , ID: Organisasi Polisi Kriminalitas Internasional) .
+Di kota Lyon terletak kantor pusat Interpol (EN: International Criminal Police Organization, ICPO, FR: Organisation internationale de police criminelle, OIPC, ID: Organisasi Polisi Kriminalitas Internasional).
 ## Demografi
 Populasi kota Lyon yang tepat adalah 491.268 pada sensus Januari 2011, 14% di antaranya lahir di luar Metropolitan Prancis.
 Colors=

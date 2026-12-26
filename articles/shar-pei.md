@@ -2,7 +2,7 @@
 title: Shar Pei
 category: Ras anjing
 summary: Sharpei adalah jenis anjing yang hampir seluruh tekstur tubuhnya berbentuk keriput. Nama Sharpei sendiri berasal dari Tiongkok, yang menyebutnya Sha Pi (Hanzi: 沙皮) yang berarti "Kulit Pasir".
-tags: ras anjing
+tags:
 ---
 
 Sharpei adalah jenis anjing yang hampir seluruh tekstur tubuhnya berbentuk keriput. Nama Sharpei sendiri berasal dari Tiongkok, yang menyebutnya Sha Pi (Hanzi: 沙皮) yang berarti "Kulit Pasir". Ketika masih bayi, Sharpei memiliki banyak sekali keriput. Namun, menginjak usia dewasa, keriput mulai berkurang dan menjadi satu dengan kulitnya. Jenis ini tidak diakui oleh American Kennel Club sampai tahun 1991.
@@ -20,7 +20,7 @@ Ketika Mao Zedong berkuasa, ia menumpas semua hal yang berhubungan dengan keraja
 Seorang tokoh bernama Matgo Law berupaya menyelamatkan ras anjing yang hampir punah ini. Ia menyelundupkan 200 anjing Sharpei ke Amerika dan mengembangbiakkan mereka. Kemudian Law mengajukan agar Sharpei dibuat standardisasi ras oleh American Kennel Club. Usaha ini berhasil dan sejak 1992 mulai diakui oleh AKC.
 Sharpei kini populer di dunia sebagai anjing rumah yang baik, sebagai bukti bahwa ras ini sebenarnya merupakan anjing keluarga ketimbang anjing petarung.
 ## Standardisasi Ras
-Standardisasi ras ( breed standard ) adalah deskripsi mengenai hipotesis karakteristik atau contoh ideal dari sebuah ras hewan. Deskripsi tersebut meliputi rincian fisik atau morfologis, kriteria genetik, kriteria atletis, atau produktivitas. Federation Cynologique Internationale adalah organisasi internasional yang membuat standar regulasi tentang ras anjing. Sementara itu American Kennel Club adalah organisasi yang memiliki catatan terbesar mengenai silsilah anjing-anjing ras di dunia.
+Standardisasi ras (breed standard) adalah deskripsi mengenai hipotesis karakteristik atau contoh ideal dari sebuah ras hewan. Deskripsi tersebut meliputi rincian fisik atau morfologis, kriteria genetik, kriteria atletis, atau produktivitas. Federation Cynologique Internationale adalah organisasi internasional yang membuat standar regulasi tentang ras anjing. Sementara itu American Kennel Club adalah organisasi yang memiliki catatan terbesar mengenai silsilah anjing-anjing ras di dunia.
 Menurut Matgo Law, terdapat 5 standar ras anjing Sharpei:
 - Bulu ditubuhnya bersifat kasar, lurus, dan berdiri tegak. Tipe bulunya mirip dengan bulu kuda.
 - Ukuran kepalanya besar, namun tidak terlalu besar. Bagian atas kepala harus datar di bawah keriput-keriputnya. Jarak dari hidung ke atas kepala kurang lebih sama dengan jarak antara atas kepala dengan tengkuk

@@ -2,7 +2,7 @@
 title: Daerah Istimewa Surakarta
 category: Sejarah Kota Surakarta
 summary: Daerah Istimewa Surakarta (DIS) merupakan daerah otonom tingkat provinsi de facto di Indonesia yang ada antara Agustus 1945 dan Juli 1946.
-tags: sejarah kota surakarta, daerah, istimewa, surakarta
+tags: daerah, istimewa, surakarta
 ---
 
 Daerah Istimewa Surakarta (DIS) merupakan daerah otonom tingkat provinsi de facto di Indonesia yang ada antara Agustus 1945 dan Juli 1946. Penetapan status otonomi khusus pada periode ini tidak pernah ditetapkan oleh undang-undang terpisah berdasarkan Pasal 18 Konstitusi asli, tetapi hanya melalui Piagam Penetapan Presiden 19 Agustus 1945 dan Undang-Undang Nomor 1 Tahun 1945 tentang Kedudukan Komite Nasional Daerah.
@@ -10,8 +10,8 @@ Daerah Istimewa Surakarta (DIS) merupakan daerah otonom tingkat provinsi de fact
 Kasunanan Surakarta Hadiningrat dan Kadipaten Mangkunegaran Surakarta pada 18-19 Agustus 1945 mengirimkan kawat ucapan selamat kepada Sukarno-Hatta atas kemerdekaan Indonesia. Selanjutnya pada 1 September 1945, empat hari sebelum Yogyakarta, Susuhunan Pakubuwana XII dan Pangeran Adipati Mangkunegara VIII, secara terpisah mengeluarkan dekrit resmi yang menyatakan bahwa kedua monarki mendukung dan berada di belakang pemerintah Republik Indonesia. Lima hari kemudian, 6 September 1945, kedua monarki mendapat Piagam Penetapan dari Presiden Indonesia.
 ## Wilayah Daerah Istimewa
 Wilayah DIS meliputi:
-- Wilayah Kasunanan yang terdiri atas: a. Kabupaten Surakarta (Kota Surakarta sekarang (dikurangi kecamatan Banjarsari, kelurahan Kerten, kelurahan Jajar dan kelurahan Karangasem di kecamatan Laweyan, kelurahan Mojosongo di kecamatan Jebres) ditambah Kabupaten Sukoharjo), b. Kabupaten Klaten (termasuk eksklave Kotagede dan Imogiri ), c. Kabupaten Boyolali, d. Kabupaten Sragen, .
-- Wilayah Mangkunegaran yang terdiri atas: a. Kabupaten Karanganyar (dikurangi kecamatan Colomadu dan kecamatan Gondangrejo), b. Kabupaten Wonogiri (termasuk eksklave Ngawen
+- Wilayah Kasunanan yang terdiri atas: a. Kabupaten Surakarta (Kota Surakarta sekarang (dikurangi kecamatan Banjarsari, kelurahan Kerten, kelurahan Jajar dan kelurahan Karangasem di kecamatan Laweyan, kelurahan Mojosongo di kecamatan Jebres) ditambah Kabupaten Sukoharjo), b. Kabupaten Klaten (termasuk eksklave Kotagede dan Imogiri), c. Kabupaten Boyolali, d. Kabupaten Sragen,.
+- Wilayah Mangkunegaran yang terdiri atas: a. Kabupaten Karanganyar (dikurangi kecamatan Colomadu dan kecamatan Gondangrejo), b. Kabupaten Wonogiri termasuk eksklave Ngawen
 ## Kedudukan Daerah Istimewa
 Tidak pernah ada suatu peraturan yang menyebutkan mengenai kedudukan Daerah Istimewa Surakarta, apakah setingkat provinsi (seperti Daerah Istimewa Yogyakarta) ataukah setingkat kabupaten (seperti Daerah Istimewa Kutai, Daerah Istimewa Berau, dan Daerah Istimewa Bulungan). Dengan demikian tidak dapat diketahui secara jelas bagaimana kedudukan DIS. Jika mengacu pada kedudukan wilayah Surakarta-Mangkunegaran pada masa Hindia Belanda sejak tahun 1928 (yang kemudian tetap dipertahankan pada masa pendudukan Jepang), wilayah Surakarta-Mangkunegaran berkedudukan sebagai kegubernuran setingkat provinsi, sama seperti wilayah Yogyakarta-Pakualaman (kemudian menjadi Daerah Istimewa Yogyakarta yang setingkat provinsi).
 ## Pemerintahan Daerah Istimewa

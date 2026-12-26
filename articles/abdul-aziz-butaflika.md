@@ -1,11 +1,11 @@
 ---
 title: Abdul Aziz Butaflika
 category: Presiden Aljazair
-summary: Abdul Aziz Butaflika ( ; ; ) juga disebut sebagai Abdelaziz Bouteflika dalam bahasa Prancis, adalah seorang politikus Aljazair yang menjabat sebagai Presiden Aljazair selama hampir 20 tahun, dari tahun 1999 hingga pengunduran dirinya pada 2
-tags: presiden aljazair, presiden majelis umum perserikatan bangsa-bangsa, abdul, butaflika
+summary: Abdul Aziz Butaflika juga disebut sebagai Abdelaziz Bouteflika dalam bahasa Prancis, adalah seorang politikus Aljazair yang menjabat sebagai Presiden Aljazair selama hampir 20 tahun, dari tahun 1999 hingga pengunduran dirinya pada 2
+tags: presiden majelis umum perserikatan bangsa-bangsa, abdul, butaflika
 ---
 
-Abdul Aziz Butaflika ( ; ; ) juga disebut sebagai Abdelaziz Bouteflika dalam bahasa Prancis, adalah seorang politikus Aljazair yang menjabat sebagai Presiden Aljazair selama hampir 20 tahun, dari tahun 1999 hingga pengunduran dirinya pada 2019.
+Abdul Aziz Butaflika juga disebut sebagai Abdelaziz Bouteflika dalam bahasa Prancis, adalah seorang politikus Aljazair yang menjabat sebagai Presiden Aljazair selama hampir 20 tahun, dari tahun 1999 hingga pengunduran dirinya pada 2019.
 Bouteflika bertugas selama Perang Kemerdekaan Aljazair sebagai anggota Front Pembebasan Nasional. Setelah Aljazair memperoleh kemerdekaannya dari Prancis, ia menjabat sebagai Menteri Luar Negeri antara tahun 1963 hingga 1979. Ia menjabat sebagai Presiden Majelis Umum Perserikatan Bangsa-Bangsa selama sesi 1974–1975.
 Pada tahun 1999, Bouteflika terpilih sebagai Presiden Aljazair dengan kemenangan telak. Ia kembali memenangkan pemilihan presiden pada tahun 2004, 2009 dan 2014. Sebagai Presiden, ia mengakhiri Perang Saudara Aljazair yang berdarah pada tahun 2002 dan mengakhiri pemerintahan darurat pada bulan Februari 2011 di tengah kerusuhan regional. Setelah terserang strok pada tahun 2013, Bouteflika hanya tampil beberapa kali di hadapan publik sepanjang masa jabatan keempatnya, penampilan terakhirnya terjadi pada tahun 2017. Setelah pengunduran dirinya, Bouteflika mengasingkan dirinya dari sorotan publik dan meninggal dunia pada September 2021.
 ## Keluarga

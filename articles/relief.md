@@ -2,7 +2,7 @@
 title: Relief
 category: Seni
 summary: Relief adalah seni pahat dan ukiran 3-dimensi yang biasanya dibuat di atas batu. Bentuk ukiran ini biasanya dijumpai pada bangunan candi, kuil, monumen dan tempat bersejarah kuno.
-tags: seni, candi, relief
+tags: candi, relief
 ---
 
 Relief adalah seni pahat dan ukiran 3-dimensi yang biasanya dibuat di atas batu. Bentuk ukiran ini biasanya dijumpai pada bangunan candi, kuil, monumen dan tempat bersejarah kuno. Di Indonesia, relief pada dinding candi Borobudur merupakan salah satu contoh yang digunakan untuk menggambarkan kehidupan sang Buddha dan ajaran-ajarannya. Di Eropa, ukiran pada kuil kuno Parthenon juga masih bisa dilihat sampai sekarang sebagai peninggalan sejarah Yunani Kuno.
@@ -10,11 +10,11 @@ Relief ini bisa merupakan ukiran yang berdiri sendiri, maupun sebagai bagian dar
 ## Jenis
 Relief biasanya dibuat di atas batu Karena batu sangat kuat untuk melukis relief kalau di kayu mudah hancur kalau kita melukis relief dan kalau kita pakai logam kita akan kesulitan untuk melukis sebab logam itu tidak bisa dibuat melukis dan satu yang kalian ingat kalau Dinding tidak kuat untuk melukis relief di dinding karena kalau kita melukis relief di dinding maka dindingnya jadi kotor dan kita harus bersihin
 ## Relief rendah
-Relief rendah atau ( , , ) adalah jenis relief dengan ukiran yang sedikit menonjol dari dasar permukaan dinding. Tonjolan atau kedalaman ukirannya bervariasi dan biasanya hanya beberapa sentimeter atau kurang dari 50 persen kedalaman dimensi ukiran. Contoh dari relief rendah atau bas-relief adalah relief-relief pada candi periode klasik Jawa kuno, misalnya relief candi Borobudur.
+Relief rendah atau adalah jenis relief dengan ukiran yang sedikit menonjol dari dasar permukaan dinding. Tonjolan atau kedalaman ukirannya bervariasi dan biasanya hanya beberapa sentimeter atau kurang dari 50 persen kedalaman dimensi ukiran. Contoh dari relief rendah atau bas-relief adalah relief-relief pada candi periode klasik Jawa kuno, misalnya relief candi Borobudur.
 ## Relief dangkal
-Relief dangkal atau ( atau ) adalah jenis relief yang lebih dangkal dari relief rendah. Ukiran relief hanya berupa guratan-guratan tipis untuk menghilangkan material latar.
+Relief dangkal atau (atau) adalah jenis relief yang lebih dangkal dari relief rendah. Ukiran relief hanya berupa guratan-guratan tipis untuk menghilangkan material latar.
 ## Relief tenggelam
-Relief tenggelam atau ( ) adalah jenis relief di mana latar permukaan dinding dibiarkan utuh dan rata, sementara ukiran figur digambarkan tenggelam dicukil dalam permukaan dinding. Jenis relief seperti ini lazim dalam kesenian Mesir kuno.
+Relief tenggelam atau adalah jenis relief di mana latar permukaan dinding dibiarkan utuh dan rata, sementara ukiran figur digambarkan tenggelam dicukil dalam permukaan dinding. Jenis relief seperti ini lazim dalam kesenian Mesir kuno.
 ## Yunani kuno
 Seniman Yunani biasanya membuat relief yang menggambarkan eksploitasi militer melalui perumpamaan mitologi, misalnya relief-relief mengenai pertempuran antara bangsa Athena melawan ras Kentaur yang melambangkan penaklukan kaum berperadaban atas bangsa tak beradab. Orang Yunani juga sering membuat relief tentang para dewa dan para pahlawan.
 ## Romawi

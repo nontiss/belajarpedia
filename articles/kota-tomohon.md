@@ -2,11 +2,11 @@
 title: Kota Tomohon
 category: Kota Tomohon
 summary: Kota Tomohon adalah kota di provinsi Sulawesi Utara, Indonesia, yang merupakan enklave dari Kabupaten Minahasa. Sebelum tahun 2003, Tomohon merupakan salah satu kecamatan di Kabupaten Minahasa.
-tags: kota tomohon, kota di sulawesi utara, kota di indonesia, tomohon
+tags: kota di sulawesi utara, kota di indonesia, tomohon
 ---
 
 Kota Tomohon adalah kota di provinsi Sulawesi Utara, Indonesia, yang merupakan enklave dari Kabupaten Minahasa. Sebelum tahun 2003, Tomohon merupakan salah satu kecamatan di Kabupaten Minahasa. Dalam perkembangannya, Tomohon mengalami kemajuan, sehingga ada aspirasi dari warga Tomohon untuk meningkatkan status Tomohon menjadi sebuah kota.
-Tomohon menjadi daerah otonom (kota) dengan disahkannya Undang-Undang Nomor 10 Tahun 2003 tentang Pembentukan Kabupaten Minahasa Selatan dan Kota Tomohon di Provinsi Sulawesi Utara oleh DPR RI, tetapi peresmiannya baru pada tanggal 4 Agustus 2003. Berdasarkan data Badan Pusat Statistik kota Tomohon tahun 2021, jumlah penduduk kota Tomohon tahun 2020 berjumlah 100.587 jiwa, dengan kepadatan 683 jiwa/km 2 , dan pada akhir tahun 2024 berjumlah 103.812 jiwa.
+Tomohon menjadi daerah otonom (kota) dengan disahkannya Undang-Undang Nomor 10 Tahun 2003 tentang Pembentukan Kabupaten Minahasa Selatan dan Kota Tomohon di Provinsi Sulawesi Utara oleh DPR RI, tetapi peresmiannya baru pada tanggal 4 Agustus 2003. Berdasarkan data Badan Pusat Statistik kota Tomohon tahun 2021, jumlah penduduk kota Tomohon tahun 2020 berjumlah 100.587 jiwa, dengan kepadatan 683 jiwa/km 2, dan pada akhir tahun 2024 berjumlah 103.812 jiwa.
 ## Sejarah
 Tomohon sejak dahulu telah dituliskan dalam beberapa catatan sejarah. Salah satunya terdapat dalam karya etnografis Pendeta N. Graafland yang ketika pada tanggal 14 Januari 1864 di atas kapal Queen Elisabeth, ia menuliskan tentang suatu negeri yang bernama Tomohon yang dikunjunginya pada sekitar tahun 1850.
 Menurut beberapa sumber, Tomohon asal kata (Tou mu'ung) dalam bahasa tombulu. Dikatakan bahwa Tomohon adalah salah satu daerah yang termasuk dalam etnis tombulu, ialah salah satu dari delapan etnis asli minahasa. Perkembangan peradaban dan dinamika penyelenggaraan pembangunan dan kemasyarakatan dari tahun ke tahun menjadikan Tomohon sebagai salah satu ibu kota kecamatan di Kabupaten Minahasa.
@@ -37,7 +37,7 @@ Musik bambu juga adalah musik tradisional dari Minahasa satu regu terdiri 30-40 
 ## Mapalus
 Masyarakat Kota Tomohon sama seperti masyarakat Minahasa pada umumnya memiliki adat istiadat dan budaya yang dikenal dengan sebutan Mapalus. Budaya Mapalus atau bekerja bersama dan saling bantu ini telah berakar dan membudaya di kalangan masyarakat Minahasa. Budaya tersebut sampai saat ini masih terjaga dan terpelihara. Pada kehidupan sehari-hari masih bisa dirasakan sikap suka membantu dan bekerjasama. Kecuali beberapa kegiatan yang merupakan rangkaian dari Mapalus seperti memakai alat tiup ketika mengajak kelompok untuk ber-Mapalus sudah mulai hilang. Perlahan keaslian mulai terkikis dengan modernisasi.
 ## Ekonomi
-Tomohon dikenal sebagai sentra produksi bahan makanan sayur-sayuran, kini predikat itu telah beralih ke Kecamatan Modoinding, Kabupaten Minahasa Selatan. Tomohon kini dikenal sebagai produsen bunga (kembang) dan sentra industri Rumah Kayu yang terletak di Desa Woloan . Tidak hanya itu, letaknya yang diapit oleh tiga gunung aktif, yaitu: Lokon, Mahawu dan Masarang menjadikan wilayah ini sebagai daerah yang subur dan sebagai daerah wisata karena hawanya yang sejuk.
+Tomohon dikenal sebagai sentra produksi bahan makanan sayur-sayuran, kini predikat itu telah beralih ke Kecamatan Modoinding, Kabupaten Minahasa Selatan. Tomohon kini dikenal sebagai produsen bunga (kembang) dan sentra industri Rumah Kayu yang terletak di Desa Woloan. Tidak hanya itu, letaknya yang diapit oleh tiga gunung aktif, yaitu: Lokon, Mahawu dan Masarang menjadikan wilayah ini sebagai daerah yang subur dan sebagai daerah wisata karena hawanya yang sejuk.
 Pasar Tomohon adalah pasar tradisional ekstrem terbesar di Sulawesi Utara. Pasar ini menjual berbagai macam jenis daging antara lain: daging sapi, babi, anjing, ular sanca, tikus pohon, kelelawar dan ayam. Daging yang dijual sangat segar, karena baru di sembelih di rumah potong hewan di pasar itu. Selain itu, pasar Tomohon juga menjual berbagai jenis ikan laut dan ikan air tawar yang dipasok dari daerah Bitung, Tanawangko dan Tondano. Karena Pasar Tomohon lebih lengkap, sehingga banyak pedagang lain yang malah khusus datang berbelanja di Pasar Tomohon dalam jumlah besar.
 ## Pariwisata
 ## Objek Wisata
@@ -78,7 +78,7 @@ Waruga adalah kubur atau makam leluhur orang Minahasa yang terbuat dari batu dan
 Berdiri megah di Kelurahan Kaskasken Dua, Pagoda 8 lantai ini menjadi salah satu ikon penting bagi Kota Tomohon. Selain sebagai tempat beribadah bagi umat Budha, para pengurus Vihara Ekayana juga berhasil menyatukan keselarasan alam dan lingkungan mereka dengan sangat baik.
 - Tomohon Flower Festival
 Yang paling menarik dari pariwisata di Tomohon adalah kegiatan Tomohon Flower Festival yang diselenggarakan tiap 1 tahun sekali. Dalam festival tersebut ada kegiatan yang menarik banyak wisatawan untuk datang melihat, yaitu Tournament of Flower (ToF).
-Kota Tomohon sering mengadakan pawai untuk memperingati hari kemerdekaan Indonesia pada tanggal 17 Agustus dan pawai tersebut menarik wisatawan untuk melihat pawai pertunjukan drum band / marching band .
+Kota Tomohon sering mengadakan pawai untuk memperingati hari kemerdekaan Indonesia pada tanggal 17 Agustus dan pawai tersebut menarik wisatawan untuk melihat pawai pertunjukan drum band / marching band.
 ## Pendidikan
 Sejak dulu Tomohon dikenal sebagai kota pendidikan dan kota agama, karena di sinilah para misionaris dari negeri Belanda menetap dan membuka sekolah-sekolah, rumah sakit dan menjadi pusat penyebaran agama Kristen di Tanah Minahasa. Tomohon memiliki fasilitas pendidikan mulai dari TK hingga perguruan tinggi atau universitas. Fasilitas pendidikan ini dikelola oleh pemerintah dan swasta. SMA Lokon Santo Nikolaus merupakan salah satu SMA swasta yang berada di kelurahan kakaskasen II dan SMA Kristen 2 Tomohon, Kampus UKI-Tomohon serta Universitas Sariputra Indonesia Tomohon merupakan perguruan tinggi swasta yang terletak di Kota Tomohon. Selain itu terdapat pula tempat pendidikan untuk para calon imam yakni SMA Seminari Fransiskus Xaverius Kakaskasen.
 ## Kesehatan
@@ -87,8 +87,8 @@ Sejak dulu Tomohon dikenal sebagai kota pendidikan dan kota agama, karena di sin
 ## Keanekaragaman Hayati
 Iklim Tomohon yang sejuk merupakan ciri tersendiri di Provinsi Sulawesi Utara. Keanekaragaman hayati ini menjadi tantangan untuk di dalami. Melalui salah satu yayasan yang bergerak di bidang penyelamatan lingkungan dilakukanlah sebuah ekspedisi pencarian tanaman asli Tomohon. Setelah dilakukan ekspedisi penelitian ke pedalaman Gunung Masarang oleh Yayasan Masarang bekerja sama dengan Universitas Sam Ratulangi (UNSRAT) Manado, telah ditemukan berbagai spesies flora dan fauna langka yang hanya terdapat di Sulawesi. Sebagian tanaman langka tersebut kini telah disemaikan di persemaian Yayasan Masarang yang nantinya akan dijadikan bagian dari kebun raya baru di Gunung Masarang. Kebun raya ini diharapkan akan menjadi penyedia benih, fasilitas pendidikan lingkungan hidup, proyek kerja sama serta objek ekowisata untuk turis lokal dan manca negara.
 Jenis flora dan fauna yang berhasil ditemukan antara lain:
-- Nepenthes masarangense , bufo celebensis (katak bertanduk), oleh penduduk setempat sering disebut karaksungean.
-- Ficus minahassae , schefflera actinophylla yang merupakan salah satu flora asli Tomohon.
+- Nepenthes masarangense, bufo celebensis (katak bertanduk), oleh penduduk setempat sering disebut karaksungean.
+- Ficus minahassae, schefflera actinophylla yang merupakan salah satu flora asli Tomohon.
 ## Potensi Daerah
 Pada 8 Februari 2006 untuk pertama kalinya diadakan Parade Bunga di Tomohon untuk merangsang wisata dan budi daya bunga. Parade bunga ini oleh Wali kota Tomohon dijadikan kalender tetap tahunan. Pada bulan Juni 2008 diselenggarakan Tomohon Flowers Festival (TFF) sebagai kelanjutan dari Parade Bunga yang diadakan 8 Februari 2006.
 ## Transportasi

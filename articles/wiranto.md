@@ -1,11 +1,11 @@
 ---
 title: Wiranto
 category: Tokoh TNI
-summary: Wiranto ( ) adalah seorang mantan perwira tinggi militer dan politikus senior berkebangsaan Indonesia. Saat ini, ia diberi mandat oleh Presiden Prabowo Subianto menjabat sebagai Penasihat Khusus Presiden bidang Politik, Hukum, dan Keamanan
-tags: tokoh tni, tokoh militer indonesia, tokoh tentara nasional indonesia angkatan darat, wiranto
+summary: Wiranto adalah seorang mantan perwira tinggi militer dan politikus senior berkebangsaan Indonesia. Saat ini, ia diberi mandat oleh Presiden Prabowo Subianto menjabat sebagai Penasihat Khusus Presiden bidang Politik, Hukum, dan Keamanan
+tags: tokoh militer indonesia, tokoh tentara nasional indonesia angkatan darat, wiranto
 ---
 
-Wiranto ( ) adalah seorang mantan perwira tinggi militer dan politikus senior berkebangsaan Indonesia. Saat ini, ia diberi mandat oleh Presiden Prabowo Subianto menjabat sebagai Penasihat Khusus Presiden bidang Politik, Hukum, dan Keamanan
+Wiranto adalah seorang mantan perwira tinggi militer dan politikus senior berkebangsaan Indonesia. Saat ini, ia diberi mandat oleh Presiden Prabowo Subianto menjabat sebagai Penasihat Khusus Presiden bidang Politik, Hukum, dan Keamanan
 Kiprahnya di politik di awali ketika dirinya ditunjuk menjadi Menteri Pertahanan dan Keamanan menjelang berakhirnya masa Orde Baru. Saat itu, Wiranto tergabung dalam Golongan Karya hingga akhirnya ia membentuk partai baru bernama Partai Hati Nurani Rakyat pada tahun 2006.
 Wiranto merupakan lulusan Akademi Militer Nasional 1968 berhasil meniti karier militer sampai puncak jabatan di ABRI (sekarang TNI) sebagai Panglima merangkap Menhankam. Jabatan rangkap sebagai Menhankam/Pangab, kecuali Wiranto juga pernah dijabat oleh Jenderal TNI (Purn.) M. Jusuf. Pada pergantian Orde Baru ke Orde Reformasi tahun 1998/1999, Wiranto sebagai Menhankam/Pangab memiliki peran yang sangat menentukan dalam mengawal proses pergantian tersebut.
 Selain Menhankam, ia juga pernah dipercaya sebagai Menko Polhukam di era dua presiden, yakni Presiden Abdurrahman Wahid dan Presiden Joko Widodo. Setelah merampungkan tugasnya sebagai Menko Polhukam, sejak 13 Desember 2019, ia dipercaya oleh Presiden Joko Widodo sebagai Ketua Dewan Pertimbangan Presiden.

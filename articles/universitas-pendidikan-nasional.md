@@ -1,18 +1,18 @@
 ---
 title: Universitas Pendidikan Nasional
 category: Perguruan tinggi di Bali
-summary: Universitas Pendidikan Nasional , disingkat Undiknas adalah sebuah perguruan tinggi swasta di Denpasar, Bali. Perguruan tinggi ini didirikan oleh Prof. Dr. IGN Gorda, M.S. dan Drs. Ketut Sambereg, M.M.
-tags: perguruan tinggi di bali, perguruan tinggi swasta di bali, universitas, pendidikan, nasional
+summary: Universitas Pendidikan Nasional, disingkat Undiknas adalah sebuah perguruan tinggi swasta di Denpasar, Bali. Perguruan tinggi ini didirikan oleh Prof. Dr. IGN Gorda, M.S. dan Drs. Ketut Sambereg, M.M.
+tags: perguruan tinggi swasta di bali, universitas, pendidikan, nasional
 ---
 
-Universitas Pendidikan Nasional , disingkat Undiknas adalah sebuah perguruan tinggi swasta di Denpasar, Bali. Perguruan tinggi ini didirikan oleh Prof. Dr. IGN Gorda, M.S. dan Drs. Ketut Sambereg, M.M. Sebelum berubah nama menjadi Universitas Pendidikan Nasional, dulu bernama AKABA (Akademi Keuangan dan Perbankan) yang berdiri pada tahun 17 Februari 1969 oleh Yayasan Pendidikan Kejuruan Nasional (YPKN). Dalam rangka memperluas cakupan program pendidikan yang diselenggarakan oleh AKABA, pegembangan kelembagaan kembali dilakukan pada tahun 1980 dengan perubahan AKABA menjadi Sekolah Tinggi Ilmu Keuangan (STIK) Denpasar. Selanjutnya, guna menjawab tantangan dunia pendidikan di tingkat perguruan tinggi yang semakin dinamis pada tahun 1980-an, serta untuk mengakomodasi visi dan misi STIK Denpasar yang terus berkembang, pada tahun 1984 STIK Denpasar meningkatkan status kelembagaannya menjadi universitas, yaitu Universitas Pendidikan Nasional (Undiknas), sebuah lembaga pendidikan tinggi yang beroperasi hingga saat ini.
+Universitas Pendidikan Nasional, disingkat Undiknas adalah sebuah perguruan tinggi swasta di Denpasar, Bali. Perguruan tinggi ini didirikan oleh Prof. Dr. IGN Gorda, M.S. dan Drs. Ketut Sambereg, M.M. Sebelum berubah nama menjadi Universitas Pendidikan Nasional, dulu bernama AKABA (Akademi Keuangan dan Perbankan) yang berdiri pada tahun 17 Februari 1969 oleh Yayasan Pendidikan Kejuruan Nasional (YPKN). Dalam rangka memperluas cakupan program pendidikan yang diselenggarakan oleh AKABA, pegembangan kelembagaan kembali dilakukan pada tahun 1980 dengan perubahan AKABA menjadi Sekolah Tinggi Ilmu Keuangan (STIK) Denpasar. Selanjutnya, guna menjawab tantangan dunia pendidikan di tingkat perguruan tinggi yang semakin dinamis pada tahun 1980-an, serta untuk mengakomodasi visi dan misi STIK Denpasar yang terus berkembang, pada tahun 1984 STIK Denpasar meningkatkan status kelembagaannya menjadi universitas, yaitu Universitas Pendidikan Nasional (Undiknas), sebuah lembaga pendidikan tinggi yang beroperasi hingga saat ini.
 Saat ini Undiknas memiliki 15 program studi, dengan komposisi
-9 Program studi di tingkat sarjana ( S1 )
-3 Program studi di tingkat magister ( S2 )
+9 Program studi di tingkat sarjana (S1)
+3 Program studi di tingkat magister (S2)
 1 Program Profesi
-1 Program Sarjana Terapan ( D4 )
-1 Program Doktoral ( S3 )
-Sembilan Program Studi di tingkat sarjana, Program Profesi, dan Sarjana Terapan dikelola melalui Empat ( 4 ) fakultas, yaitu:
+1 Program Sarjana Terapan (D4)
+1 Program Doktoral (S3)
+Sembilan Program Studi di tingkat sarjana, Program Profesi, dan Sarjana Terapan dikelola melalui Empat (4) fakultas, yaitu:
 - Fakultas Ekonomi dan Bisnis
 - Fakultas Ilmu Hukum
 - Faskultas Ilmu Sosial dan Humaniora
@@ -23,11 +23,11 @@ Program studi di tingkat Magister, Program Insinyur dan Doktoral dikelola melalu
 ## Fakultas Ekonomi dan Bisnis
 Unggul dalam menghasilkan lulusan berintegritas, profesional, berjiwa entrepreneur, dan berdaya saing global (“Empowering globally competitive professional-preneur with integrity”).
 STRUKTUR ORGANISASI FEB UNIVERSITAS PENDIDIKAN NASIONAL
-Dean Faculty Of Economics & Bussiness : Prof. Dr. I.B. Raka Suardana, SE.,M.M.
-Secretary Dean of FEB : Ni Made Muliani S.E.
-Vice Dean for Academic at FEB : Dr. I Made Suidarma , S.E., M.M.
-Vice Dean for Financial Affairs at FEB : Dr. I Nyoman Sunarta, S.E., M.Si., Ak., CA.
-Vice Dean for Student Affairs at FEB : Desak Made Febri Purnama Sari, S.E., M.M.
+Dean Faculty Of Economics & Bussiness: Prof. Dr. I.B. Raka Suardana, SE.,M.M.
+Secretary Dean of FEB: Ni Made Muliani S.E.
+Vice Dean for Academic at FEB: Dr. I Made Suidarma, S.E., M.M.
+Vice Dean for Financial Affairs at FEB: Dr. I Nyoman Sunarta, S.E., M.Si., Ak., CA.
+Vice Dean for Student Affairs at FEB: Desak Made Febri Purnama Sari, S.E., M.M.
 ## Fakultas Ilmu Hukum
 Pada Program Studi Ilmu Hukum Fakultas Ilmu Hukum Universitas Pendidikan Nasional, menjadi satu-satunya program studi di kampus yang memberikan Program Pendidikan dan Pelatihan (PENLAT) langsung Advokat, yang isinya Konsultasi Hukum, Hukum Bisnis, Peradilan dan Pengacara di Bali.
 Praktik yang di berikan dalam Laboratorium Ilmu Hukum adalah praktik Peradilan semu, yang di mana isinya pengaplikasian semua hasil dari PENLAT, diantaranya peradilan Pidana, Peradilan Perdata, Peradilan Tata Usaha Negara, dan Acara Peradilan MK.
@@ -39,7 +39,7 @@ Mengusung tagline Techno Research-preneur University program studi Ilmu komunika
 Berkerjasama dengan Kementrian Luar Negeri, Program studi ini berhasil mengundang langsung beberapa Konsulat Jendral dan Duta Besar Negara-Negara Eropa yang tergabung dalam VISEGRAD Eropa yang memberikan ilmu seputar ilmu komunikasi. Yang di mana kegiatan ini akan terus akan dilakukan dengan bekerjasama dengan negara-negara lainnya.
 Ada 2 konsentrasi di program studi Ilmu Komunikasi, Public Relation dan Jurnalistik. berbeda dengan kampus-kampus lainnya, Undiknas University memberikan kesempatan kepada seluruh mahasiswa program studi Ilmu komunikasi untuk langsung terjun ke Radio-radio dan televisi swasta untuk menambah wawasan para mahasiswa.
 ## Program Studi Ilmu Administrasi Negara
-Program Studi Ilmu Administrasi Negara, menawarkan program-program yang bersifat global, dengan salah satunya membangun kerjasama bilateral antara Indonesia dengan USA ( United States of America) dan mahasiswa program studi ini salah satunya berhasil mengikuti kegiatan “INDONESIA USA 70TH YOUTH AMBASSADOR” pada Juni 2019 lalu.
+Program Studi Ilmu Administrasi Negara, menawarkan program-program yang bersifat global, dengan salah satunya membangun kerjasama bilateral antara Indonesia dengan USA (United States of America) dan mahasiswa program studi ini salah satunya berhasil mengikuti kegiatan “INDONESIA USA 70TH YOUTH AMBASSADOR” pada Juni 2019 lalu.
 Selain itu Program Studi Administrasi Negara bekerja sama juga dengan Indonesian Association for Public Administration (IAPA) yang beranggotakan para Akademisi dan Praktisi dalam bidang Administrasi Publik yang aktif melakukan kajian-kajian dan penelitian untuk menciptakan tata kelola pemerintahan yang lebih baik berdasarkan isu-isu yang up to date membuat program studi ini jauh lebih menjanjikan.
 Dan lulusan program Studi ini sudah sangat diakui di Dunia kerja, salah satu contohnya bekerja di Kedutaan Timor Leste.
 ## Fakultas Teknik dan Informatika

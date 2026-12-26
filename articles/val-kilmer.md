@@ -2,7 +2,7 @@
 title: Val Kilmer
 category: Pemeran Amerika Serikat
 summary: Val Edward Kilmer (31 Desember 1959 – 1 April 2025) adalah seorang aktor Amerika. Awalnya seorang aktor panggung, ia kemudian menemukan ketenaran sebagai pemeran utama dalam film dalam berbagai genre termasuk film komedi, drama, petualangan
-tags: pemeran amerika serikat, kilmer
+tags: kilmer
 ---
 
 Val Edward Kilmer (31 Desember 1959 – 1 April 2025) adalah seorang aktor Amerika. Awalnya seorang aktor panggung, ia kemudian menemukan ketenaran sebagai pemeran utama dalam film dalam berbagai genre termasuk film komedi, drama, petualangan aksi, film barat, film sejarah, drama kriminal, film fiksi ilmiah, dan fantasi yang dibintangi Kilmer, meraup keuntungan lebih dari $3,8 miliar di seluruh dunia. Pada tahun 1992, kritikus film Roger Ebert berkomentar, "jika ada penghargaan untuk pemeran utama pria yang paling tidak dikenal di generasinya, Kilmer seharusnya mendapatkannya."
@@ -10,7 +10,7 @@ Kilmer memulai karier filmnya di film komedi Top Secret! (1984) dan Real Genius 
 Di atas panggung, Kilmer membuat debut teater Broadway-nya dengan berakting dalam drama kelas pekerja John Byrne The Slab Boys (1983). Ia juga berakting dalam produksi drama sejarah William Shakespeare Henry IV, Part 1 (1981) dan dalam tragedi John Ford Tis Pity She's a Whore (1992) keduanya di The Public Theater. Ia memerankan Mark Twain dalam pertunjukan tunggal yang ia tulis berjudul Citizen Twain dalam produksi tahun 2012 di Los Angeles.
 Pada tahun 2015, Kilmer didiagnosis menderita kanker tenggorokan. Dia kemudian menjalani prosedur trakea yang merusak pita suaranya, membuatnya mengalami kesulitan berbicara yang parah. Ia juga menjalani kemoterapi dan dua trakeotomi, dan meninggal karena pneumonia pada tahun 2025. Dia merilis memoarnya, I'm Your Huckleberry: A Memoir (2020), dan dokumenternya Val (2021), keduanya merinci perjuangan karier dan kesehatan sang aktor.
 ## Kehidupan pribadi
-Kilmer menikahi Joanne Whalley, seorang aktris dan mantan ketua penyanyi Cindy & the Saffrons, dari Maret 1988 sampai Februari 1996. Mereka berdua bekerja sama dalam film Willow . Mereka mempunyai 2 anak, seorang putri Mercedes, lahir 1991, dan Jack, putra yang lahir 1995.
+Kilmer menikahi Joanne Whalley, seorang aktris dan mantan ketua penyanyi Cindy & the Saffrons, dari Maret 1988 sampai Februari 1996. Mereka berdua bekerja sama dalam film Willow. Mereka mempunyai 2 anak, seorang putri Mercedes, lahir 1991, dan Jack, putra yang lahir 1995.
 ## Filmografi
 ## Kematian dan penghormatan terakhir
 Pada tanggal 1 April 2025, Kilmer meninggal karena pneumonia di Los Angeles pada usia 65 tahun. Saat kematiannya, pembuat film Michael Mann menulis:

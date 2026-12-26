@@ -1,11 +1,11 @@
 ---
 title: DNA mitokondria
 category: Biologi
-summary: DNA mitokondria ( Mitochondrial DNA ; mtDNA atau mDNA ) ) adalah materi genetik DNA yang berada di dalam mitokondria.
-tags: biologi, mitokondria
+summary: DNA mitokondria (Mitochondrial DNA; mtDNA atau mDNA) adalah materi genetik DNA yang berada di dalam mitokondria.
+tags: mitokondria
 ---
 
-DNA mitokondria ( Mitochondrial DNA ; mtDNA atau mDNA ) ) adalah materi genetik DNA yang berada di dalam mitokondria. Mitokondria adalah organel dalam sel eukariotik yang mengubah energi kimia dari makanan dalam bentuk yang dapat digunakan oleh sel, adenosin trifosfat (ATP). DNA mitokondria hanya sebagian kecil DNA dalam suatu sel eukariotik; sebagian besar DNA didapati pada nukleus sel, dan pada tumbuhan, juga dalam kloroplas. Berbeda dengan organel sel lainnya, mitokondria memiliki materi genetik sendiri yang karakteristiknya berbeda dengan materi genetik di inti sel. Mitokondria, sesuai dengan namanya, merupakan rantai DNA yang terletak di bagian sel yang bernama mitokondria. DNA mitokondria memiliki ciri-ciri yang berbeda dari DNA nukleus ditinjau dari ukuran, jumlah gen, dan bentuk. Di antaranya adalah memiliki laju mutasi yang lebih tinggi, yaitu sekitar 10-17 kali DNA inti.
+DNA mitokondria (Mitochondrial DNA; mtDNA atau mDNA) adalah materi genetik DNA yang berada di dalam mitokondria. Mitokondria adalah organel dalam sel eukariotik yang mengubah energi kimia dari makanan dalam bentuk yang dapat digunakan oleh sel, adenosin trifosfat (ATP). DNA mitokondria hanya sebagian kecil DNA dalam suatu sel eukariotik; sebagian besar DNA didapati pada nukleus sel, dan pada tumbuhan, juga dalam kloroplas. Berbeda dengan organel sel lainnya, mitokondria memiliki materi genetik sendiri yang karakteristiknya berbeda dengan materi genetik di inti sel. Mitokondria, sesuai dengan namanya, merupakan rantai DNA yang terletak di bagian sel yang bernama mitokondria. DNA mitokondria memiliki ciri-ciri yang berbeda dari DNA nukleus ditinjau dari ukuran, jumlah gen, dan bentuk. Di antaranya adalah memiliki laju mutasi yang lebih tinggi, yaitu sekitar 10-17 kali DNA inti.
 Besar genom pada DNA mitokondria relatif kecil apabila dibandingkan dengan genom DNA pada nukleus. Ukuran genom DNA mitokondria pada tiap tiap organisme sangatlah bervariasi. Pada manusia ukuran DNA mitokondria adalah 16,6 kb, sedangkan pada Drosophila melanogaster kurang lebih 18,4 kb. Pada khamir, ukuran genom relatif lebih besar yaitu 84 kb.
 Tidak seperti DNA nukleus yang berbentuk linear, mtDNa berbentuk lingkaran. Sebagian besar mtDNA membawa gene yang berfungsi dalam proses respirasi sel. Eksperimen yang dilakukan dengan menghilangkan mtDNA pada Saccharomyces cerevisiae menunjukan penurunan tingkat pertumbuhan yang signifikan yang ditandai dengan mengecilnya ukuran sel.
 ## Struktur DNA Mitokondria

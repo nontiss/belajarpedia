@@ -2,7 +2,7 @@
 title: Pegunungan
 category: Pegunungan
 summary: Pegunungan merupakan suatu area geografis berupa rentetan dari beberapa gunung-gunung atau bukit yang terkait secara geologis yang membentuk suatu deret atau bentangan.
-tags: pegunungan
+tags:
 ---
 
 Pegunungan merupakan suatu area geografis berupa rentetan dari beberapa gunung-gunung atau bukit yang terkait secara geologis yang membentuk suatu deret atau bentangan. Pegunungan yang dibatasi oleh dataran tinggi atau terpisah dari pegunungan lain dengan melewati punggung gunung atau lembah. Di Bumi, pegunungan biasanya terbentuk dari pergerakan lempeng tektonik melalui sederetan proses. Pegunungan juga ditemukan di planet selain Bumi di Tata Surya dan merupakan bentang alam yang umum dijumpai pada Planet kebumian.

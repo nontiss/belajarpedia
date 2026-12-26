@@ -2,7 +2,7 @@
 title: Kabupaten Pamekasan
 category: Kabupaten Pamekasan
 summary: Kabupaten Pamekasan (Pèghu: ڤامۤكّاسۤا࣪ن atau مۤكّاسۤا࣪ن, Carakan: ꦥꦩꦼꦏꦱꦤ꧀, pelafalan dalam bahasa Indonesia: [paˈməkːasan]) adalah sebuah wilayah kabupaten di Pulau Madura. Kabupaten ini juga terletak di provinsi Jawa Timur, Indonesia.
-tags: kabupaten pamekasan, kabupaten di jawa timur, kabupaten di indonesia, kabupaten, pamekasan
+tags: kabupaten di jawa timur, kabupaten di indonesia, kabupaten, pamekasan
 ---
 
 Kabupaten Pamekasan (Pèghu: ڤامۤكّاسۤا࣪ن atau مۤكّاسۤا࣪ن, Carakan: ꦥꦩꦼꦏꦱꦤ꧀, pelafalan dalam bahasa Indonesia: [paˈməkːasan]) adalah sebuah wilayah kabupaten di Pulau Madura. Kabupaten ini juga terletak di provinsi Jawa Timur, Indonesia. Ibu kotanya adalah Kecamatan Pamekasan. Kabupaten ini berbatasan dengan Laut Jawa di utara, Selat Madura di selatan, Kabupaten Sampang di barat, dan Kabupaten Sumenep di timur.

@@ -2,7 +2,7 @@
 title: Gua Maria Sendangsono
 category: Gua Maria di Indonesia
 summary: Gua Maria Sendangsono adalah tempat ziarah Goa Maria yang terletak di Desa Banjaroyo, Kecamatan Kalibawang, Kabupaten Kulon Progo, DI Yogyakarta. Gua Maria Sendangsono dikelola oleh Paroki St.
-tags: gua maria di indonesia, kalibawang  kulon progo, maria, sendangsono
+tags: kalibawang kulon progo, maria, sendangsono
 ---
 
 Gua Maria Sendangsono adalah tempat ziarah Goa Maria yang terletak di Desa Banjaroyo, Kecamatan Kalibawang, Kabupaten Kulon Progo, DI Yogyakarta. Gua Maria Sendangsono dikelola oleh Paroki St. Maria Lourdes di Promasan, barat laut Yogyakarta.
@@ -14,7 +14,7 @@ Keberadaan Sendangsono tak luput dari peran Romo Van Lith SJ, rohaniawan Belanda
 ## Sejarah
 Pada 14 Desember 1904 silam Romo Van Lith membaptis 171 warga setempat dengan air bersumber di bawah kedua pohon Sono. Pembaptisan ini adalah buah-buah karya Barnabas Sarikromo sebagai katekumen pertama di wilayah ini, yang sudah lebih dahulu dibaptis oleh Van Lith pada 20 Mei 1904 di pusat misi Muntilan. 25 tahun kemudian, tepatnya 8 Desember 1929, Sendangsono dinyatakan resmi menjadi tempat peziarahan oleh Romo JB Prennthaler SJ.
 Patung Bunda Maria di Sendangsono dipersembahkan oleh Ratu Spanyol yang dengan begitu susahnya diangkat beramai-ramai naik dari bawah Desa Sentolo oleh umat Kalibawang.
-Pada 1945 Pemuda Katolik Indonesia berkesempatan berziarah ke Lourdes, dari sana mereka membawa batu tempat penampakan Bunda Maria untuk ditanamkan di bawah kaki patung Bunda Maria Sendangsono sebagai relikui sehingga Sendangsono disebut Gua Maria Lourdes Sendang Sono .
+Pada 1945 Pemuda Katolik Indonesia berkesempatan berziarah ke Lourdes, dari sana mereka membawa batu tempat penampakan Bunda Maria untuk ditanamkan di bawah kaki patung Bunda Maria Sendangsono sebagai relikui sehingga Sendangsono disebut Gua Maria Lourdes Sendang Sono.
 Sendangsono dibangun secara bertahap sejak 1974 hanya dengan mengandalkan sumbangan umat. Budayawan, rohaniawan, dan arsitek YB Mangunwijaya memberikan sentuhan arsitektur vernakular yang khas, dengan konsep bangunan kompleks Sendangsono bernuansa Jawa, dengan semangat ketukangan yang tinggi, serta penggunaan material bahan bangunan memanfaatkan sumber daya setempat yang ramah lingkungan.
 Pada 1991, kompleks bangunan Sendangsono mendapat penghargaan arsitektur terbaik dari Ikatan Arsitek Indonesia, untuk kategori kelompok bangunan khusus.
 Pada 17 Oktober 2004, diadakan suatu prosesi dan misa ekaristi kudus pada pukul 10.00 WIB oleh Mgr Ignatius Suharyo Pr untuk memperingati 100 tahun Sendangsono.

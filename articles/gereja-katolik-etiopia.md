@@ -2,7 +2,7 @@
 title: Gereja Katolik Etiopia
 category: Gereja di Etiopia
 summary: Gereja Katolik Etiopia merupakan suatu Gereja Partikular Ritus Timur sui iuris dalam Gereja Katolik yang dipimpin oleh seorang Metropolitan (Uskup Agung).
-tags: gereja di etiopia, gereja katolik ritus timur, gereja, katolik, etiopia
+tags: gereja katolik ritus timur, gereja, katolik, etiopia
 ---
 
 Gereja Katolik Etiopia merupakan suatu Gereja Partikular Ritus Timur sui iuris dalam Gereja Katolik yang dipimpin oleh seorang Metropolitan (Uskup Agung). Gereja ini menggunakan ritus peribadatan Etiopia (Lihat: Bahasa Ge'ez); jemaahnya mencakup para penduduk Etiopia dan Eritrea.

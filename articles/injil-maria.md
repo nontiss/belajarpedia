@@ -2,7 +2,7 @@
 title: Injil Maria
 category: Apokrif Gnostik
 summary: Injil Maria adalah salah satu dari injil-injil gnostik, dan termasuk kedalam tulisan-tulisan apokrif. Injil ini ditemukan dalam Kodeks Akhmim, sebuah teks gnostik dari apokrif Perjanjian Baru yang diperoleh Dr.
-tags: apokrif gnostik, teks kristen, injil, maria
+tags: teks kristen, injil, maria
 ---
 
 Injil Maria adalah salah satu dari injil-injil gnostik, dan termasuk kedalam tulisan-tulisan apokrif. Injil ini ditemukan dalam Kodeks Akhmim, sebuah teks gnostik dari apokrif Perjanjian Baru yang diperoleh Dr. Rheinhardt di Kairo pada 1896.
@@ -18,7 +18,7 @@ Penglihatannya tidak disetujui umum:
 - "Petrus juga menentang (Maria) sehubungan dengan bahan-bahan ini dan bertanya kepada mereka tentang Juru Selamat. "Jadi, apakah Ia berbicara secara rahasia kepada seorang perempuan, dan bukan kepada kita, dan bukan secara terbuka? Apakah kita semua harus berbalik dan semuanya mendengarkan dia? Apakah [Juru Selamat] lebih memilih dia [Maria] daripada kita?"
 Namun Matius membela Maria dan meredakan serangan Petrus kepadanya. Dalam teks ini, masalah Petrus tampaknya ialah bahwa Yesus memilih Maria lebih daripada murid-murid yang lain untuk menafsirkan ajaran-ajarannya. Petrus melihat Maria sebagai saingan dalam kepemimpinan kelompok itu sendiri.
 ## Implikasi Injil ini
-Karen King mengamati bahwa, "Konfrontasi antara Maria dengan Petrus, sebuah skenario yang juga ditemukan dalam Injil Tomas , Pistis Sofia , dan Injil Koptik orang Mesir , mencerminkan sejumlah ketegangan dalam Kekristenan abad kedua. Petrus dan Andreas mewakili posisi-posisi ortodoks yang menyangkal keabsahan penyataan esoterik dan menolak otoritas perempuan untuk mengajar." (pengantar, Perpustakaan Nag Hammadi )
+Karen King mengamati bahwa, "Konfrontasi antara Maria dengan Petrus, sebuah skenario yang juga ditemukan dalam Injil Tomas, Pistis Sofia, dan Injil Koptik orang Mesir, mencerminkan sejumlah ketegangan dalam Kekristenan abad kedua. Petrus dan Andreas mewakili posisi-posisi ortodoks yang menyangkal keabsahan penyataan esoterik dan menolak otoritas perempuan untuk mengajar." (pengantar, Perpustakaan Nag Hammadi)
 Teks ini terutama terkait dengan
 - Kefanaan dan asal-usul kefanaan sebagai akibat dari demiurgos
 - Kenaikan Yesus ke surga

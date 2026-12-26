@@ -1,11 +1,11 @@
 ---
 title: Putera Sampoerna
 category: Wirausahawan Indonesia
-summary: Putera Sampoerna ( ) adalah seorang pengusaha Indonesia yang dikenal sebagai bos perusahaan rokok PT HM Sampoerna Tbk. Putera adalah generasi ketiga dari keluarga Sampoerna di Indonesia.
-tags: wirausahawan indonesia, tionghoa-indonesia, filantropis, putera, sampoerna
+summary: Putera Sampoerna adalah seorang pengusaha Indonesia yang dikenal sebagai bos perusahaan rokok PT HM Sampoerna Tbk. Putera adalah generasi ketiga dari keluarga Sampoerna di Indonesia.
+tags: tionghoa-indonesia, filantropis, putera, sampoerna
 ---
 
-Putera Sampoerna ( ) adalah seorang pengusaha Indonesia yang dikenal sebagai bos perusahaan rokok PT HM Sampoerna Tbk. Putera adalah generasi ketiga dari keluarga Sampoerna di Indonesia. Dia adalah putra dari Liem Swie Ling (Aga Sampoerna) dan cucu dari Liem Seeng Tee.
+Putera Sampoerna adalah seorang pengusaha Indonesia yang dikenal sebagai bos perusahaan rokok PT HM Sampoerna Tbk. Putera adalah generasi ketiga dari keluarga Sampoerna di Indonesia. Dia adalah putra dari Liem Swie Ling (Aga Sampoerna) dan cucu dari Liem Seeng Tee.
 Pada 2011, Forbes merilis daftar orang terkaya di Indonesia, Putera Sampoerna menduduki peringkat ke-9 dengan total kekayaan US$ 2,4 miliar
 ## Awal kehidupan
 Putera memperoleh pendidikan internasional pertama di Diocesan Boys' School, Hong Kong, dan kemudian di Carey Baptist Grammar School, Melbourne. Dia kemudian melanjutkan pendidikan tinggi di University of Houston, Texas, Amerika Serikat.

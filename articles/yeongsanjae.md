@@ -2,20 +2,20 @@
 title: Yeongsanjae
 category: Mahakarya Warisan Budaya Lisan dan Takbenda Manusia
 summary: Yeongsanjae adalah upacara ritual agama Buddha yang dilaksanakan di Kuil Bongwon, Seoul, Korea Selatan.
-tags: mahakarya warisan budaya lisan dan takbenda manusia, budaya korea, warisan budaya takbenda korea selatan, yeongsanjae
+tags: budaya korea, warisan budaya takbenda korea selatan, yeongsanjae
 ---
 
-Yeongsanjae adalah upacara ritual agama Buddha yang dilaksanakan di Kuil Bongwon, Seoul, Korea Selatan. Upacara dalam kepercayaan Buddhisme ini dimaksudkan untuk memberi persembahan kepada Buddha agar ia menuntun manusia, baik yang hidup dan yang sudah tiada menuju kedamaian dan pencerahan. Upacara ini diadakan dengan ritual bompae yakni melantunkan sutra Buddha, dilanjutkan dengan menarikan tarian ritual Nabichum , Barachum , Beobgochum dan Tajuchum . Upacara ini merupakan bentuk Warisan Budaya Nonbendawi Korea Selatan Nomor 50 tahun 1973 dan juga diakui sebagai Karya Agung Warisan Budaya Lisan dan Nonbendawi Manusia UNESCO pada tahun 2005.
+Yeongsanjae adalah upacara ritual agama Buddha yang dilaksanakan di Kuil Bongwon, Seoul, Korea Selatan. Upacara dalam kepercayaan Buddhisme ini dimaksudkan untuk memberi persembahan kepada Buddha agar ia menuntun manusia, baik yang hidup dan yang sudah tiada menuju kedamaian dan pencerahan. Upacara ini diadakan dengan ritual bompae yakni melantunkan sutra Buddha, dilanjutkan dengan menarikan tarian ritual Nabichum, Barachum, Beobgochum dan Tajuchum. Upacara ini merupakan bentuk Warisan Budaya Nonbendawi Korea Selatan Nomor 50 tahun 1973 dan juga diakui sebagai Karya Agung Warisan Budaya Lisan dan Nonbendawi Manusia UNESCO pada tahun 2005.
 ## Sejarah
-Menurut kepercayaan Buddhisme Korea, Yeongsanjae adalah upacara yang didasarkan pada saat peristiwa Buddha memberi khotbah Sutra Saddharma Pundarica ( Sutra Teratai ) di Gunung Yeongsan (Gunung Gridhakuta), semua muridnya, mahluk hidup di bumi dan langit menjadi sangat gembira setelah mendengarkan khotbahnya. Bunga Mandala turun dari langit, Sakradevanan Indra dari seluruh dunia, para Bodhisattva, dewa dan dewi ikut turun ke bumi untuk memberikan bunga dan dupa serta menari untuk sang Buddha.
+Menurut kepercayaan Buddhisme Korea, Yeongsanjae adalah upacara yang didasarkan pada saat peristiwa Buddha memberi khotbah Sutra Saddharma Pundarica (Sutra Teratai) di Gunung Yeongsan (Gunung Gridhakuta), semua muridnya, mahluk hidup di bumi dan langit menjadi sangat gembira setelah mendengarkan khotbahnya. Bunga Mandala turun dari langit, Sakradevanan Indra dari seluruh dunia, para Bodhisattva, dewa dan dewi ikut turun ke bumi untuk memberikan bunga dan dupa serta menari untuk sang Buddha.
 ## Prosedur
 Terdapat beberapa proses Yeongsanjae yang dilakukan selama 3 hari.
 ## Hari pertama
-- Ritual Penyambutan ( siryeon ), bertujuan untuk menyambut semua jiwa dan orang suci dari surga dan bumi dengan tuntunan Bodhisattva penuntun jiwa. Ritual Beompae terdiri dari mantra anchabi dan geotchaebi . Anchabi merupakan empat nada musik Buddha dan suara rendah, sementara geotchaebi adalah mantra panjang.
+- Ritual Penyambutan (siryeon), bertujuan untuk menyambut semua jiwa dan orang suci dari surga dan bumi dengan tuntunan Bodhisattva penuntun jiwa. Ritual Beompae terdiri dari mantra anchabi dan geotchaebi. Anchabi merupakan empat nada musik Buddha dan suara rendah, sementara geotchaebi adalah mantra panjang.
 ## Tarian
 Tarian yang dipentaskan dalam Yeongsanjae berjumlah 3 buah tarian yang diiringi mantra dan alunan alat musik yakni trompet (taepyeongso), gong (jing), genderang (buk), simbal dan moktak. Tarian yang ditampilkan adalah Nabichum, Barachum, Beopgochum.
 ## Nabichum
-Nabichum ( Tari Kupu-kupu ) adalah tarian yang dipentaskan oleh para biksuni. Para penari ini memegang bunga peoni kertas di salah satu tangan dan mengenakan penutup kepala serta jubah putih panjang. Tarian ini menyimbolkan transformasi seekor ulat menjadi kupu-kupu.
+Nabichum (Tari Kupu-kupu) adalah tarian yang dipentaskan oleh para biksuni. Para penari ini memegang bunga peoni kertas di salah satu tangan dan mengenakan penutup kepala serta jubah putih panjang. Tarian ini menyimbolkan transformasi seekor ulat menjadi kupu-kupu.
 ## Barachum
 Barachum atau Tari Simbal adalah tarian yang dipentaskan oleh para biksu yang memainkan simbal dalam gerakan-gerakan ritme yang diikuti oleh mantra-mantra dan permainan alat musik. Tarian ini menyimbolkan pembersihan dan pensucian kekuatan jahat.
 ## Beopgochum

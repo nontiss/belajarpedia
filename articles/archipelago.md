@@ -1,16 +1,16 @@
 ---
 title: Archipelago
 category: Archipelagoes
-summary: An archipelago ( ), sometimes called an island group or island chain , is a chain, cluster, or collection of islands. An archipelago may be in an ocean, a sea, or a smaller body of water.
-tags: archipelagoes, coastal and oceanic landforms, oceanographical terminology, archipelago
+summary: An archipelago, sometimes called an island group or island chain, is a chain, cluster, or collection of islands. An archipelago may be in an ocean, a sea, or a smaller body of water.
+tags: coastal and oceanic landforms, oceanographical terminology, archipelago
 ---
 
-An archipelago ( ), sometimes called an island group or island chain , is a chain, cluster, or collection of islands. An archipelago may be in an ocean, a sea, or a smaller body of water. The largest archipelago country in the world is Indonesia, whose territory comprises most of the Indonesian Archipelago. Examples of archipelagos include the Aegean Islands (the origin of the term archipelago ), the Canadian Arctic Archipelago, the Stockholm Archipelago, the Lucayan (Bahamian) Archipelago, the Japanese archipelago, the Hawaiian Archipelago, and the Galapagos.
+An archipelago, sometimes called an island group or island chain, is a chain, cluster, or collection of islands. An archipelago may be in an ocean, a sea, or a smaller body of water. The largest archipelago country in the world is Indonesia, whose territory comprises most of the Indonesian Archipelago. Examples of archipelagos include the Aegean Islands (the origin of the term archipelago), the Canadian Arctic Archipelago, the Stockholm Archipelago, the Lucayan (Bahamian) Archipelago, the Japanese archipelago, the Hawaiian Archipelago, and the Galapagos.
 ## Etymology
-The word archipelago is derived from the Italian (used as a proper name for the Aegean Sea), itself perhaps a deformation of the Greek . Usage later shifted to refer to the Aegean Islands (since the sea has a large number of islands). The erudite paretymology, deriving the word from Ancient Greek - ( -, "chief") and ( , "sea"), proposed by Buondelmonti, can still be found.
+The word archipelago is derived from the Italian (used as a proper name for the Aegean Sea), itself perhaps a deformation of the Greek. Usage later shifted to refer to the Aegean Islands (since the sea has a large number of islands). The erudite paretymology, deriving the word from Ancient Greek - (-, "chief") and ("sea"), proposed by Buondelmonti, can still be found.
 ## Geographic types
 Archipelagos may be found isolated in large bodies of water or neighboring a large land mass. For example, Scotland has more than 700 islands surrounding its mainland, which form an archipelago.
-Depending on their geological origin, islands forming archipelagos can be referred to as oceanic islands , continental fragments , or continental islands .
+Depending on their geological origin, islands forming archipelagos can be referred to as oceanic islands, continental fragments, or continental islands.
 ## Oceanic islands
 These are landmasses that are typically formed due to volcanic activity. Oceanic islands rise from the seafloor and do not have any underlying continental rock.
 The Hawaiian Islands and Galapagos Islands in the Pacific, and Mascarene Islands in the south Indian Ocean are examples.

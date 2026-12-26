@@ -1,11 +1,11 @@
 ---
 title: Bahasa Prancis
 category: Bahasa Prancis
-summary: Bahasa Prancis ( le français , la langue française ) adalah salah satu bahasa paling penting dari kelompok bahasa Roman setelah bahasa Spanyol dan bahasa Portugis.
-tags: bahasa prancis, bahasa inflektif, bahasa yang dibuktikan kebenarannya dari abad ke-9, bahasa, prancis
+summary: Bahasa Prancis (le français, la langue française) adalah salah satu bahasa paling penting dari kelompok bahasa Roman setelah bahasa Spanyol dan bahasa Portugis.
+tags: bahasa inflektif, bahasa yang dibuktikan kebenarannya dari abad ke-9, bahasa, prancis
 ---
 
-Bahasa Prancis ( le français , la langue française ) adalah salah satu bahasa paling penting dari kelompok bahasa Roman setelah bahasa Spanyol dan bahasa Portugis. Bahasa Prancis merupakan bahasa yang paling banyak dituturkan ke-11 di dunia. Hingga tahun 1999, bahasa ini dituturkan oleh lebih dari 77 juta penduduk di dunia sebagai bahasa ibu dan oleh 128 juta jiwa lainnya sebagai bahasa kedua.
+Bahasa Prancis (le français, la langue française) adalah salah satu bahasa paling penting dari kelompok bahasa Roman setelah bahasa Spanyol dan bahasa Portugis. Bahasa Prancis merupakan bahasa yang paling banyak dituturkan ke-11 di dunia. Hingga tahun 1999, bahasa ini dituturkan oleh lebih dari 77 juta penduduk di dunia sebagai bahasa ibu dan oleh 128 juta jiwa lainnya sebagai bahasa kedua.
 Bahasa Prancis juga dipakai sebagai bahasa resmi atau bahasa pemerintahan oleh beberapa komunitas dan organisasi, seperti Uni Eropa, IOC, PBB, dan FIFA.
 ## Fonologi
 Bahasa Prancis mempunyai 26 fonem yaitu 21 huruf mati dan 5 huruf hidup. Di samping itu sistem tata bahasanya sederhana, di antaranya:
@@ -32,7 +32,7 @@ Komponen kata dalam bahasa Prancis terdiri atas:
 ## Pronomina (kata ganti)
 Pengenalan kata dalam bahasa Prancis dapat dimulai dengan pronomina, yang terdiri atas pronomina persona (kata ganti orang), pronomina komplemen (kata ganti pelengkap), pronomina posesif (kata ganti kepemilikan), pronomina demonstratif (kata ganti tunjuk), pronomina indefini (kata ganti tak tentu), pronomina relatif (kata ganti relasi), dan pronomina interogatif (kata ganti tanya).
 ## Kata ganti orang
-Bahasa Prancis membagi persona subjek (S) menjadi enam yang terdiri atas tiga persona tunggal dan tiga persona jamak yang selalu ditempatkan sebagai subjek langsung. Persona kedua tunggal ( tu ) dipakai untuk menegur lawan bicara secara akrab (kamu). Persona kedua jamak ( vous ) digunakan baik untuk menegur beberapa lawan lawan bicara (kalian) maupun satu lawan bicara saja dengan cara umum atau sopan (Anda). Pronomina on sama maknanya dengan nous , tetapi konjugasi verbanya sesuai dengan persona ketiga tunggal ( il ).
+Bahasa Prancis membagi persona subjek (S) menjadi enam yang terdiri atas tiga persona tunggal dan tiga persona jamak yang selalu ditempatkan sebagai subjek langsung. Persona kedua tunggal (tu) dipakai untuk menegur lawan bicara secara akrab (kamu). Persona kedua jamak (vous) digunakan baik untuk menegur beberapa lawan lawan bicara (kalian) maupun satu lawan bicara saja dengan cara umum atau sopan (Anda). Pronomina on sama maknanya dengan nous, tetapi konjugasi verbanya sesuai dengan persona ketiga tunggal (il).
 - Je = saya
 - Tu = kamu, kau
 - Il / elle = Dia pria/wanita
@@ -44,22 +44,22 @@ Selain sebagai subjek langsung, kata ganti orang dalam bahasa Prancis dapat juga
 - Bahasa Prancis: français /fʁɑ̃ sɛ/ ("fran-seh")
 - Halo: bonjour /bɔ̃ ʒuʁ/ ("bon-zhuur")
 - Selamat jalan: au revoir /o ʁə vwaʁ/ ("o-ruh-vwar")
-- Tolong: s'il vous plaît /sil vu plɛ/ ("sill vuu pleh" )
+- Tolong: s'il vous plaît /sil vu plɛ/ ("sill vuu pleh")
 - Terima kasih: merci /mɛʁ si/ ("merr-sii")
 - Sama-sama: de rien /də ʁjɛ̃/ ("deh ryeh") (Prancis); bienvenue /bjɛ̃v(ə) ny/ ("byeh-venuh") (Quebec)
-- Itu: celui-là /səlɥi la/ ("sell-wii la") , informal. /sɥi la/ ("swee la") , atau celle-là (feminin) /sɛl la/ ("sell-la")
+- Itu: celui-là /səlɥi la/ ("sell-wii la"), informal. /sɥi la/ ("swee la"), atau celle-là (feminin) /sɛl la/ ("sell-la")
 - Seberapa banyak?: combien /kɔ̃ bjɛ̃/ ("kom-byen")
 - Bahasa Inggris: anglais /ɑ̃ glɛ/ ("ahng-gleh")
 - Bahasa Indonesia: indonésien
-- Ya: oui /wi/ ("wii") , informal. ouais (jarang ditulis) /wɛ/ ("wei")
+- Ya: oui /wi/ ("wii"), informal. ouais (jarang ditulis) /wɛ/ ("wei")
 - Tidak: non /nɔ̃/ ("non")
-- Maafkan saya: Je suis désolé /ʒə sɥi de zo le/ ("zeh swii deh-zo-leh") , informal. /ʃsɥi de zo le/ ("shswee deh-zo-leh")
-- Saya tidak mengerti: Je ne comprends pas /ʒə nə kɔ̃ pʁɑ̃ pa/ ("zheh neh kompren pa") , informal Je comprends pas /ʃkɔ̃ pʁɑ̃ pa/ (dengan menghilangkan "ne") ("shkomfren pa")
+- Maafkan saya: Je suis désolé /ʒə sɥi de zo le/ ("zeh swii deh-zo-leh"), informal. /ʃsɥi de zo le/ ("shswee deh-zo-leh")
+- Saya tidak mengerti: Je ne comprends pas /ʒə nə kɔ̃ pʁɑ̃ pa/ ("zheh neh kompren pa"), informal Je comprends pas /ʃkɔ̃ pʁɑ̃ pa/ (dengan menghilangkan "ne") ("shkomfren pa")
 - Di mana toiletnya?: Où sont les toilettes? /u sɔ̃ le twa lɛt/ ("uu san leh twa-let")
-- Apa Anda bisa berbicara bahasa Inggris?: Parlez-vous anglais ? /paʁ le vu zɑ̃ glɛ/ ("par-leh vuu ahng-gleh") atau Vous parlez anglais ? /vu paʁ le zɑ̃ glɛ/ ("vuu par-leh ahng-leh")
-- Apa Anda bisa berbicara bahasa Indonesia?: Parlez-vous indonésien? atau vous parlez indonésien ?
-- Apa kabar?: Comment ça va ? (Komen sa va ?)
-- Baik, terima kasih!: Très bien, merci ! (tréh bien, mèrsi !)
+- Apa Anda bisa berbicara bahasa Inggris?: Parlez-vous anglais? /paʁ le vu zɑ̃ glɛ/ ("par-leh vuu ahng-gleh") atau Vous parlez anglais? /vu paʁ le zɑ̃ glɛ/ ("vuu par-leh ahng-leh")
+- Apa Anda bisa berbicara bahasa Indonesia?: Parlez-vous indonésien? atau vous parlez indonésien?
+- Apa kabar?: Comment ça va? (Komen sa va?)
+- Baik, terima kasih!: Très bien, merci! (tréh bien, mèrsi!)
 ## Persebaran geografis
 ## Sebagai bahasa resmi
 Negara

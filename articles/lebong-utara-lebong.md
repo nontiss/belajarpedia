@@ -7,7 +7,7 @@ tags: lebong, utara
 
 Lebong Utara adalah sebuah kecamatan di Kabupaten Lebong, Bengkulu, Indonesia. Kecamatan ini merupakan satu dari lima kecamatan terawal yang dimiliki Lebong saat dimekarkan dari Rejang Lebong sebagai kabupaten tersendiri. Dengan luas 32,10 km 2 atau 1,93% dari luas total kabupaten, Lebong Utara adalah kecamatan dengan luas terkecil kedua, setelah Kecamatan Amen. Kecamatan ini merupakan kecamatan dengan penduduk terbanyak di Kabupaten Lebong.
 ## Sejarah dan perkembangan
-Lebong Utara pada masa lalu merupakan wilayah kediaman Petulai Tubei , satu dari empat petulai Rejang. Pasca perpecahan di tubuh Petulai Tubei menjadi Marga Suku IX dan Marga Suku VIII, wilayah Lebong Utara yang berpusat di Muara Aman dialokasikan sebagai tanah Marga Suku IX.
+Lebong Utara pada masa lalu merupakan wilayah kediaman Petulai Tubei, satu dari empat petulai Rejang. Pasca perpecahan di tubuh Petulai Tubei menjadi Marga Suku IX dan Marga Suku VIII, wilayah Lebong Utara yang berpusat di Muara Aman dialokasikan sebagai tanah Marga Suku IX.
 Saat Kabupaten Rejang Lebong dengan ibu kota di Curup diresmikan, seluruh kabupaten Lebong yang sekarang menjadi bagiannya dan terdiri dari dua kecamatan, yaitu Lebong Utara dan Lebong Selatan. Lebong Utara beribu kota di Muara Aman, sementara Lebong Selatan beribu kota di Tes.
 Lebong Utara awalnya sangat luas. Namun, berdasarkan Perda Kabupaten Lebong No. 11 Tahun 2008 tentang Pembentukan Kecamatan dalam Kabupaten Lebong, kecamatan ini dimekarkan menjadi tiga kecamatan, yaitu Lebong Utara selaku kecamatan induk, serta Amen dan Uram Jaya.
 ## Kondisi wilayah

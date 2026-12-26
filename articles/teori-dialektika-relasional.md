@@ -2,7 +2,7 @@
 title: Teori dialektika relasional
 category: Teori komunikasi
 summary: Teori dialektika relasional adalah sebuah konsep dalam teori komunikasi. Konsep ini bisa ditafsirkan sebagai "simpul kontradiksi dalam hubungan pribadi atau interaksi terus-menerus antara kebalikan atau kecenderungan untuk menentang." Teori
-tags: teori komunikasi, komunikasi antarpribadi, teori, dialektika, relasional
+tags: komunikasi antarpribadi, teori, dialektika, relasional
 ---
 
 Teori dialektika relasional adalah sebuah konsep dalam teori komunikasi. Konsep ini bisa ditafsirkan sebagai "simpul kontradiksi dalam hubungan pribadi atau interaksi terus-menerus antara kebalikan atau kecenderungan untuk menentang." Teori ini, pertama kali diusulkan masing-masing oleh Leslie Baxter dan WK Rawlins pada tahun 1988, mendefinisikan pola komunikasi antara mitra hubungan sebagai akibat dari ketegangan dialektis endemik. Yang menyatakan bahwa hidup berhubungan dicirikan oleh ketegangan-ketegangan atau konflik antar individu. Konflik tersebut terjadi ketika seseorang mencoba memaksakan keinginannya satu terhadap yang lain.

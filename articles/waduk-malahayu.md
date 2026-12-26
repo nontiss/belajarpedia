@@ -2,7 +2,7 @@
 title: Waduk Malahayu
 category: Kabupaten Brebes
 summary: Waduk Malahayu adalah sebuah waduk yang dibangun di dekat perbatasan Jawa Tengah dan Jawa Barat, tepatnya di Kecamatan Banjarharjo, Kabupaten Brebes, Provinsi Jawa Tengah, Indonesia.
-tags: kabupaten brebes, tempat wisata di jawa tengah, waduk di indonesia, waduk, malahayu
+tags: tempat wisata di jawa tengah, waduk di indonesia, waduk, malahayu
 ---
 
 Waduk Malahayu adalah sebuah waduk yang dibangun di dekat perbatasan Jawa Tengah dan Jawa Barat, tepatnya di Kecamatan Banjarharjo, Kabupaten Brebes, Provinsi Jawa Tengah, Indonesia. Awalnya, waduk ini menggenangi sebagian wilayah Desa Malahayu, Desa Cipajang, dan Desa Penanggapan, tetapi karena pendangkalan, kini secara umum waduk ini hanya menggenangi sebagian wilayah Desa Malahayu, yang juga menjadi lokasi bendungan utamanya. Waduk Malahayu berjarak ± 6 km dari pusat Kecamatan Kecamatan Banjarharjo atau 17 km dari Kecamatan Tanjung.

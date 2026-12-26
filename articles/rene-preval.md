@@ -1,11 +1,11 @@
 ---
 title: René Préval
 category: Presiden Haiti
-summary: René Garcia Préval ( ; ) adalah seorang politikus dan agronomis asal Haiti yang dua kali menjabat sebagai Presiden Haiti, dari 7 Februari 1996 hingga 7 Februari 2001, dan sekali lagi pada 14 Mei 2006 sampai 14 Mei 2011.
-tags: presiden haiti, perdana menteri haiti
+summary: René Garcia Préval adalah seorang politikus dan agronomis asal Haiti yang dua kali menjabat sebagai Presiden Haiti, dari 7 Februari 1996 hingga 7 Februari 2001, dan sekali lagi pada 14 Mei 2006 sampai 14 Mei 2011.
+tags: perdana menteri haiti
 ---
 
-René Garcia Préval ( ; ) adalah seorang politikus dan agronomis asal Haiti yang dua kali menjabat sebagai Presiden Haiti, dari 7 Februari 1996 hingga 7 Februari 2001, dan sekali lagi pada 14 Mei 2006 sampai 14 Mei 2011. Ia juga adalah Perdana Menteri Haiti yang menjabat sejak Februari 1991 hingga 11 Oktober 1991. Préval adalah kepala negara pertama yang terpilih secara damai dalam sejarah Haiti, kepala negara pertama yang terpilih dalam sejarah Haiti sejak kemerdekaan yang menjabat selama periode penuh, ia juga kepala negara pertama yang terpilih untuk dua periode jabatan secara tidak berturut-turut, dan mantan Perdana Menteri pertama yang terpilih sebagai Presiden. Masa kepresidenannya ditandai dengan keributan di dalam negeri dan upaya stabilisasi ekonomi, serta keadaan negara yang rusak karena terjadinya gempa bumi Haiti 2010.
+René Garcia Préval adalah seorang politikus dan agronomis asal Haiti yang dua kali menjabat sebagai Presiden Haiti, dari 7 Februari 1996 hingga 7 Februari 2001, dan sekali lagi pada 14 Mei 2006 sampai 14 Mei 2011. Ia juga adalah Perdana Menteri Haiti yang menjabat sejak Februari 1991 hingga 11 Oktober 1991. Préval adalah kepala negara pertama yang terpilih secara damai dalam sejarah Haiti, kepala negara pertama yang terpilih dalam sejarah Haiti sejak kemerdekaan yang menjabat selama periode penuh, ia juga kepala negara pertama yang terpilih untuk dua periode jabatan secara tidak berturut-turut, dan mantan Perdana Menteri pertama yang terpilih sebagai Presiden. Masa kepresidenannya ditandai dengan keributan di dalam negeri dan upaya stabilisasi ekonomi, serta keadaan negara yang rusak karena terjadinya gempa bumi Haiti 2010.
 ## Karier
 Préval memiliki gelar agronomi dari College of Gembloux dan Universitas Louvain di Belgia. Ia juga mempunyai latar belakang dalam teknik dan geotermal. Ia dipaksa meninggalkan Haiti bersama keluarganya pada 1963 setelah dicari-cari oleh diktator François Duvalier alias "Papa Doc".
 Ayahnya juga seorang agronom dan pernah menjabat sebagai menteri Pertanian pada masa pemerintahan Jenderal Paul Magloire, yang menggantikan Duvalier. Ia diasingkan dari Haiti karena latar belakang politiknya yang menghubungkannya dengan kaum oposan, kemudian bekerja di sebuah badan PBB di Afrika.

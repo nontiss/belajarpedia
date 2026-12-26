@@ -2,7 +2,7 @@
 title: Fukubukuro
 category: Budaya Jepang
 summary: adalah kantong berisi berbagai barang yang dijual toko serba ada atau pusat perbelanjaan di Jepang pada hari pertama toko mulai dibuka setelah libur tahun baru.
-tags: budaya jepang, kata dan frasa jepang, tahun baru jepang, fukubukuro
+tags: kata dan frasa jepang, tahun baru jepang, fukubukuro
 ---
 
 adalah kantong berisi berbagai barang yang dijual toko serba ada atau pusat perbelanjaan di Jepang pada hari pertama toko mulai dibuka setelah libur tahun baru.

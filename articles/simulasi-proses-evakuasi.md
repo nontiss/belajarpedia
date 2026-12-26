@@ -2,7 +2,7 @@
 title: Simulasi proses evakuasi
 category: Darurat
 summary: Simulasi evakuasi adalah metode menentukan waktu evakuasi untuk daerah, bangunan, atau kapal yang didasarkan pada simulasi dinamika kerumunan dan gerak pejalan kaki.
-tags: darurat, simulasi, proses, evakuasi
+tags: simulasi, proses, evakuasi
 ---
 
 Simulasi evakuasi adalah metode menentukan waktu evakuasi untuk daerah, bangunan, atau kapal yang didasarkan pada simulasi dinamika kerumunan dan gerak pejalan kaki.

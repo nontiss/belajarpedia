@@ -1,11 +1,11 @@
 ---
 title: Sarihusada Generasi Mahardhika
 category: Perusahaan yang berpusat di Jakarta
-summary: PT Sarihusada Generasi Mahardhika (disingkat SGM ) atau Sarihusada (sebelumnya dieja sebagai Sari Husada ) adalah Produsen Susu yang merupakan bagian dari Danone Specialized Nutrition di Indonesia.
-tags: perusahaan yang berpusat di jakarta, perusahaan makanan dan minuman indonesia, perusahaan yang didirikan tahun 1954, sarihusada, generasi
+summary: PT Sarihusada Generasi Mahardhika (disingkat SGM) atau Sarihusada (sebelumnya dieja sebagai Sari Husada) adalah Produsen Susu yang merupakan bagian dari Danone Specialized Nutrition di Indonesia.
+tags: perusahaan makanan dan minuman indonesia, perusahaan yang didirikan tahun 1954, sarihusada, generasi
 ---
 
-PT Sarihusada Generasi Mahardhika (disingkat SGM ) atau Sarihusada (sebelumnya dieja sebagai Sari Husada ) adalah Produsen Susu yang merupakan bagian dari Danone Specialized Nutrition di Indonesia. Sarihusada memproduksi aneka jenis produk nutrisi untuk anak-anak, ibu hamil, dan ibu menyusui yang terdiri dari susu SGM Bunda Hamil & Menyusui, SGM Eksplor 1 PLUS, SGM Eksplor 3 PLUS, SGM Eksplor 5 PLUS, dan SGM Eksplor Advance+ SOYA .
+PT Sarihusada Generasi Mahardhika (disingkat SGM) atau Sarihusada (sebelumnya dieja sebagai Sari Husada) adalah Produsen Susu yang merupakan bagian dari Danone Specialized Nutrition di Indonesia. Sarihusada memproduksi aneka jenis produk nutrisi untuk anak-anak, ibu hamil, dan ibu menyusui yang terdiri dari susu SGM Bunda Hamil & Menyusui, SGM Eksplor 1 PLUS, SGM Eksplor 3 PLUS, SGM Eksplor 5 PLUS, dan SGM Eksplor Advance+ SOYA.
 Saat ini Sarihusada menaungi lebih dari 1.000 karyawan di Indonesia dan mengoperasikan fasilitas produksi di Daerah Istimewa Yogyakarta, Klaten, Ciracas, dan Sentul dengan kantor pusat di Jakarta.
 Sarihusada awalnya didirikan pada tahun 1954 dengan nama NV. Saridele sebagai upaya bersama antara pemerintah Indonesia dan Perserikatan Bangsa-Bangsa (PBB) untuk mengatasi masalah malanutrisi yang terjadi saat itu. Setelah mengalami beberapa kali pergantian kepemilikan, sejak tahun 2008 Sarihusada bergabung dalam kelompok usaha Danone di Indonesia. Pada tahun 2018, Sarihusada menjadi bagian dari kelompok usaha Danone Specialized Nutrition Indonesia bersama PT Nutricia Indonesia Sejahtera, PT Sugizindo, dan PT Nutricia Medical Nutrition.
 ## Sejarah

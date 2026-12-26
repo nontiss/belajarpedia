@@ -2,7 +2,7 @@
 title: Paus Valentinus
 category: Pemimpin agama Katolik
 summary: Paus Valentinus adalah seorang Uskup Roma dan Paus Gereja Katolik yang masa kepemimpinannya masih diperdebatkan oleh sejarawan.
-tags: pemimpin agama katolik, kematian 827, paus, valentinus
+tags: kematian 827, paus, valentinus
 ---
 
 Paus Valentinus adalah seorang Uskup Roma dan Paus Gereja Katolik yang masa kepemimpinannya masih diperdebatkan oleh sejarawan. Meskipun tidak banyak catatan yang memuat tentang kehidupannya, Paus Valentinus sering dikaitkan dengan peran penting dalam perkembangan Gereja perdana, khususnya pada masa transisi dari penganiayaan terhadap umat Kristen menuju masa konsolidasi kekristenan sebagai agama yang diakui di Kekaisaran Romawi.

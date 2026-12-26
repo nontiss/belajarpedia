@@ -2,7 +2,7 @@
 title: Tamalanrea, Makassar
 category: Kecamatan di Kota Makassar
 summary: Tamalanrea (Makassar: ᨈᨆᨒᨋᨙᨕ) adalah sebuah kecamatan di Kota Makassar, Sulawesi Selatan, Indonesia. Kecamatan ini terbentuk pada tahun 1998 sebagai hasil pemekaran wilayah Kecamatan Biringkanaya. Wilayahnya seluas 31,84 km2.
-tags: kecamatan di kota makassar, tamalanrea, makassar
+tags: tamalanrea, makassar
 ---
 
 Tamalanrea (Makassar: ᨈᨆᨒᨋᨙᨕ) adalah sebuah kecamatan di Kota Makassar, Sulawesi Selatan, Indonesia. Kecamatan ini terbentuk pada tahun 1998 sebagai hasil pemekaran wilayah Kecamatan Biringkanaya. Wilayahnya seluas 31,84 km2. Hingga bulan Mei 2015, jumlah penduduknya sekitar 142.000 jiwa.
@@ -11,7 +11,7 @@ Tamalanrea pada awalnya merupakan salah satu desa di Kecamatan Mandai dalam wila
 Status Tamalanrea berubah menjadi kecamatan perwakilan Tamalanrea pada tahun 1998. Kecamatan perwakilan Tamalanrea kemudian diubah statusnya sebagai kecamatan definitif pada tanggal 22 Januari 2001 sehingga resmi menjadi Kecamatan Tamalanrea.
 ## Wilayah administratif
 ## Luas dan batas wilayah
-Letak wilayah Kecamatan Tamalanrea berada di bagian utara Kota Makassar. Luas wilayah Kecamatan Tamalanrea adalah 31,84 km 2 . Persentase luas Kecamatan Tamalanrea terhadap luas Kota Makassar adalah 18,12%.
+Letak wilayah Kecamatan Tamalanrea berada di bagian utara Kota Makassar. Luas wilayah Kecamatan Tamalanrea adalah 31,84 km 2. Persentase luas Kecamatan Tamalanrea terhadap luas Kota Makassar adalah 18,12%.
 Di bagian utara dan timur, Kecamatan Tamalanrea berbatasan dengan Kecamatan Biringkanaya. Bagian barat berbatasan dengan Selat Makassar dan bagian selatan berbatasan dengan Kecamatan Panakkukang.
 ## Pembagian wilayah
 Pada tahun 2020, wilayah Kecamatan Tamalanrea terbagi menjadi 8 kelurahan yaitu: Peruntukan lahan di Kecamatan Tamalanrea utamanya untuk pembangunan perumahan.

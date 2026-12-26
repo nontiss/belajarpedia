@@ -1,12 +1,12 @@
 ---
 title: Enkripsi
 category: Kriptografi
-summary: Salah satu bentuk enkripsi tertua dalam sejarah dan masih sederhana adalah enkripsi menggunakan algoritma Caesar Cipher, di mana cara ini menggunakan penukaran karakter huruf pada plainteks menjadi tepat satu karakter pada cipherteks .
-tags: kriptografi, perlindungan data, enkripsi
+summary: Salah satu bentuk enkripsi tertua dalam sejarah dan masih sederhana adalah enkripsi menggunakan algoritma Caesar Cipher, di mana cara ini menggunakan penukaran karakter huruf pada plainteks menjadi tepat satu karakter pada cipherteks.
+tags: perlindungan data, enkripsi
 ---
 
 ## Sejarah
-Salah satu bentuk enkripsi tertua dalam sejarah dan masih sederhana adalah enkripsi menggunakan algoritma Caesar Cipher, di mana cara ini menggunakan penukaran karakter huruf pada plainteks menjadi tepat satu karakter pada cipherteks .
+Salah satu bentuk enkripsi tertua dalam sejarah dan masih sederhana adalah enkripsi menggunakan algoritma Caesar Cipher, di mana cara ini menggunakan penukaran karakter huruf pada plainteks menjadi tepat satu karakter pada cipherteks.
 Pada tahun 1790, Thomas Jefferson merancang metode untuk menyandikan dan memecahkan kode pesan menggunakan alat khusus berupa cakram berhuruf yang dikenal dengan Jefferson disk yang terdiri dari 36 potongan kayu silinder. Selama perang dunia kedua, blok poros menggunakan alat penyandi yang lebih kompleks dibanding Jefferson disk yang disebut dengan mesin enigma.
 Hingga saat ini enkripsi digunakan salah satunya untuk melindungi informasi hak kekayaan intelektual seseorang yang sewaktu-waktu dapat menghadapi kemungkinan pencurian data.
 ## Penyandian

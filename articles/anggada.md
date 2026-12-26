@@ -1,12 +1,12 @@
 ---
 title: Anggada
 category: Tokoh Ramayana
-summary: Anggada atau Hanggada adalah seorang tokoh dalam wiracarita Ramayana . Ia adalah wanara muda yang sangat tangkas dan gesit. Kekuatannya sangat dahsyat, sama seperti ayahnya, yakni Subali.
-tags: tokoh ramayana, anggada
+summary: Anggada atau Hanggada adalah seorang tokoh dalam wiracarita Ramayana. Ia adalah wanara muda yang sangat tangkas dan gesit. Kekuatannya sangat dahsyat, sama seperti ayahnya, yakni Subali.
+tags: anggada
 ---
 
-Anggada atau Hanggada adalah seorang tokoh dalam wiracarita Ramayana . Ia adalah wanara muda yang sangat tangkas dan gesit. Kekuatannya sangat dahsyat, sama seperti ayahnya, yakni Subali. Dalam kitab Ramayana disebutkan bahwa ia dapat melompat sejauh sembilan ratus mil. Anggada dilindungi oleh Rama dan akhirnya membantu Rama, berperang melawan Rahwana merebut kembali Dewi Sinta, istri Rama.
-Anggada juga merupakan nama salah satu putra Laksmana dalam wiracarita Ramayana .
+Anggada atau Hanggada adalah seorang tokoh dalam wiracarita Ramayana. Ia adalah wanara muda yang sangat tangkas dan gesit. Kekuatannya sangat dahsyat, sama seperti ayahnya, yakni Subali. Dalam kitab Ramayana disebutkan bahwa ia dapat melompat sejauh sembilan ratus mil. Anggada dilindungi oleh Rama dan akhirnya membantu Rama, berperang melawan Rahwana merebut kembali Dewi Sinta, istri Rama.
+Anggada juga merupakan nama salah satu putra Laksmana dalam wiracarita Ramayana.
 ## Keluarga
 Ayah Anggada adalah Raja Wanara bernama Subali, ibunya adalah Tara. Anggada memiliki paman bernama Sugriwa, yaitu adik Subali. Subali dan Sugriwa memiliki kakak perempuan bernama Anjani. Hanoman adalah putra Anjani, maka Anggada bersaudara sepupu dengan Hanoman. Saat masih muda, Subali tewas karena panah Rama. Setelah itu, Anggada dirawat oleh Sugriwa.
 ## Petualangan mencari Sinta

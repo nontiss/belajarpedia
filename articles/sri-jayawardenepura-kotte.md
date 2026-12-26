@@ -1,11 +1,11 @@
 ---
 title: Sri Jayawardenepura Kotte
 category: Sri Jayawardenapura Kotte
-summary: Sri Jayewardenepura-Kotte, ( , juga dikenal sebagai Kotte, ialah ibu kota legislatif Sri Lanka. Terletak di 6° 54' LU, 79° 54' BT (6.9, 79.9), melampaui pinggiran timur ibu kota bisnis Kolombo.
-tags: sri jayawardenapura kotte, kota di sri lanka, jayawardenepura, kotte
+summary: Sri Jayewardenepura-Kotte, juga dikenal sebagai Kotte, ialah ibu kota legislatif Sri Lanka. Terletak di 6° 54' LU, 79° 54' BT (6.9, 79.9), melampaui pinggiran timur ibu kota bisnis Kolombo.
+tags: kota di sri lanka, jayawardenepura, kotte
 ---
 
-Sri Jayewardenepura-Kotte, ( , juga dikenal sebagai Kotte, ialah ibu kota legislatif Sri Lanka. Terletak di 6° 54' LU, 79° 54' BT (6.9, 79.9), melampaui pinggiran timur ibu kota bisnis Kolombo. Parlemen Sri Lanka telah dibangun di sini sejak pelantikan resmi bangunan barunya pada 29 April 1982. Penduduknya ialah 115.826 (sensus 2001).
+Sri Jayewardenepura-Kotte, juga dikenal sebagai Kotte, ialah ibu kota legislatif Sri Lanka. Terletak di 6° 54' LU, 79° 54' BT (6.9, 79.9), melampaui pinggiran timur ibu kota bisnis Kolombo. Parlemen Sri Lanka telah dibangun di sini sejak pelantikan resmi bangunan barunya pada 29 April 1982. Penduduknya ialah 115.826 (sensus 2001).
 ## Sejarah
 Kotte (berarti 'benteng') ialah ibu kota kerajaan kuno Kotte dari abad ke-14 hingga abad ke-16. Terletak di sebuah tanah rawa, didirikan di bantaran sungai Diyawanna Oya sebagai benteng terhadap serangan Kerajaan Jaffna Arya Chakaravarthi pada abad ke-13 oleh tokoh Tamil yang bernama Alagakkonara. Alagakkonara disebutkan oleh Ibnu Batutah berkuasa di Kurunegala, tetapi sumber lain mengindikasikan bahwa ia adalah Bandara (Pengawal) Korale (kabupaten) Raigama di Distrik Kalutara modern. Pasukan Arya Chakravarthy dipegang oleh Alagakkonara di depan Kotte, sementara ia mengalahkan iring-iringan serangan musuh di Panadura ke barat daya.
 Kotte ialah jala durgha (benteng air) berbentuk segitiga dengan rawa Diyawanna Oya yang membentuk 2 sisi panjang; sepanjang sisi (tanah) ketiga yang lebih pendek parit (dalam) besar digali. Diperkuat dengan benteng kabook atau cadas laterit di sekelilingnya. Wilayah di luar parit bagian dalam disebut Pitakotte (benteng luar), daerah di dalamnya ialah Ethul Kotte (benteng dalam).

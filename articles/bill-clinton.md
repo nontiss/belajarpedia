@@ -1,11 +1,11 @@
 ---
 title: Bill Clinton
 category: Presiden Amerika Serikat
-summary: William Jefferson Clinton ( dengan nama William Jefferson Blythe III ) adalah Presiden Amerika Serikat ke-42. Ia menjabat dua kali masa jabatan periode 20 Januari 1993 hingga 20 Januari 2001.
-tags: presiden amerika serikat, tokoh tahun ini, politikus partai demokrat (amerika serikat), clinton
+summary: William Jefferson Clinton (dengan nama William Jefferson Blythe III) adalah Presiden Amerika Serikat ke-42. Ia menjabat dua kali masa jabatan periode 20 Januari 1993 hingga 20 Januari 2001.
+tags: tokoh tahun ini, politikus partai demokrat, clinton
 ---
 
-William Jefferson Clinton ( dengan nama William Jefferson Blythe III ) adalah Presiden Amerika Serikat ke-42. Ia menjabat dua kali masa jabatan periode 20 Januari 1993 hingga 20 Januari 2001. Ia merupakan anggota dari Partai Demokrat dan beraliran sentris kiri dengan filosofi "Jalan Ketiga" atau yang dikenal dengan Clintonisme.
+William Jefferson Clinton (dengan nama William Jefferson Blythe III) adalah Presiden Amerika Serikat ke-42. Ia menjabat dua kali masa jabatan periode 20 Januari 1993 hingga 20 Januari 2001. Ia merupakan anggota dari Partai Demokrat dan beraliran sentris kiri dengan filosofi "Jalan Ketiga" atau yang dikenal dengan Clintonisme.
 Sebelum terpilih menjadi presiden, Clinton pernah menjadi Jaksa Agung Negara Bagian Arkansas dari tahun 1977-1979. Setelah itu Clinton terpilih menjadi Gubernur Arkansas yang ke-40 dan ke-42. Istrinya, Hillary Rodham Clinton, adalah Senator dari daerah pemilihan New York. Clinton mendirikan yayasan William J. Clinton Foundation dan menjadi ketuanya.
 Bill Clinton dikenal dengan kemampuannya menangani ekonomi. Selama masa jabatnya, Clinton membawa surplus APBN pertama setelah pemerintahan federal Amerika Serikat selalu defisit sejak 1969. Di era Clinton, Amerika mencatatkan surplus terbesar sepanjang sejarahnya diangka $237 milliar dollar AS.
 Pada tahun 1998, Clinton hendak dimakzulkan oleh Dewan Perwakilan Rakyat Amerika Serikat, menjadi Presiden AS ke-2 yang hendak dimakzulkan setelah Andrew Johnson. Pemakzulannya gagal dalam perhitungan suara senat dengan suara 45-55, sehingga ia menyelesaikan masa jabatannya kedua secara utuh.

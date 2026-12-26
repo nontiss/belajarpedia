@@ -1,11 +1,11 @@
 ---
 title: Mohamed Hashim Mohamad Ali
 category: Tokoh Malaysia
-summary: Jenderal Tan Sri Mohamed Hashim bin Mohamad Ali ( ) adalah mantan Panglima Angkatan Tentera Malaysia (ATM) ke-7 yang menjabat dari 6 Oktober 1987 hingga 10 April 1992.
-tags: tokoh malaysia, minangkabau malaysia, tokoh malaysia keturunan indonesia, mohamed, hashim
+summary: Jenderal Tan Sri Mohamed Hashim bin Mohamad Ali adalah mantan Panglima Angkatan Tentera Malaysia (ATM) ke-7 yang menjabat dari 6 Oktober 1987 hingga 10 April 1992.
+tags: minangkabau malaysia, tokoh malaysia keturunan indonesia, mohamed, hashim
 ---
 
-Jenderal Tan Sri Mohamed Hashim bin Mohamad Ali ( ) adalah mantan Panglima Angkatan Tentera Malaysia (ATM) ke-7 yang menjabat dari 6 Oktober 1987 hingga 10 April 1992. Sebelumnya ia merupakan Panglima Tentara Darat Malaysia (TDM) ke-10, periode 1 November 1985 - 5 Oktober 1987.
+Jenderal Tan Sri Mohamed Hashim bin Mohamad Ali adalah mantan Panglima Angkatan Tentera Malaysia (ATM) ke-7 yang menjabat dari 6 Oktober 1987 hingga 10 April 1992. Sebelumnya ia merupakan Panglima Tentara Darat Malaysia (TDM) ke-10, periode 1 November 1985 - 5 Oktober 1987.
 ## Latar belakang
 Mohamed Hashim lahir dari pasangan Mohamad Ali bin Taib dan Siti Khatijah binti Ahmad. Keluarganya merupakan perantau dari Koto Rajo, Rao, Pasaman, Sumatera Barat. Ia mendapat pendikan awal di Sekolah Kebangsaan Kampung Pandan, Kuala Lumpur. Kemudian ia melanjutkan pendidikannya di Institut Victoria, Kuala Lumpur (1948-1953). Pada masa ini ia menjadi ketua tim hoki dan juga menjadi wakil sekolah dalam acara renang.
 ## Kehidupan

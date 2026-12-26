@@ -2,7 +2,7 @@
 title: Stasiun Prabumulih
 category: Stasiun kereta api di Sumatera Selatan
 summary: Stasiun Prabumulih (PBM) adalah stasiun kereta api kelas besar tipe C yang terletak di Pasar Prabumulih, Prabumulih Utara, Prabumulih.
-tags: stasiun kereta api di sumatera selatan, kota prabumulih, stasiun, prabumulih
+tags: kota prabumulih, stasiun, prabumulih
 ---
 
 Stasiun Prabumulih (PBM) adalah stasiun kereta api kelas besar tipe C yang terletak di Pasar Prabumulih, Prabumulih Utara, Prabumulih. Stasiun yang terletak pada ketinggian +43 m (sebelumnya +36 m) ini termasuk dalam Divisi Regional III Palembang. Stasiun ini terletak pada jalur pertemuan kereta dari arah Tanjungkarang di Bandar Lampung dan Lubuk Linggau dengan Kertapati di Palembang serta merupakan stasiun yang letaknya paling timur di Kota Prabumulih.

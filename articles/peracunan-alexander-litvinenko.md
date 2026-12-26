@@ -2,7 +2,7 @@
 title: Peracunan Alexander Litvinenko
 category: Dugaan pembunuhan politik
 summary: Pada 1 November 2006, Alexander Litvinenko mendadak jatuh sakit dan dirawat di rumah sakit. Ia meninggal dunia tiga minggu kemudian dan diketahui menjadi korban kedua dari peristiwa keracunan radiasi polonium-210 yang mematikan.
-tags: dugaan pembunuhan politik, kejadian 2006 di britania raya, kejadian 2006 di rusia, peracunan, alexander
+tags: kejadian 2006 di britania raya, kejadian 2006 di rusia, peracunan, alexander
 ---
 
 Pada 1 November 2006, Alexander Litvinenko mendadak jatuh sakit dan dirawat di rumah sakit. Ia meninggal dunia tiga minggu kemudian dan diketahui menjadi korban kedua dari peristiwa keracunan radiasi polonium-210 yang mematikan. Kenyataan bahwa penyingkapan rahasia oleh Litvinenko tentang kejahatan-kejahatan FSB yang kemudian diikuti oleh peracunannya — dan tuduhan-tuduhan terbukanya bahwa pemerintah Rusia berada di balik penderitaannya — menyebabkan kasus ini diberitakan di media di seluruh dunia.

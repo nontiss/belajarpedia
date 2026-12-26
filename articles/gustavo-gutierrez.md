@@ -1,11 +1,11 @@
 ---
 title: Gustavo Gutiérrez
 category: Teolog Peru
-summary: Gustavo Gutiérrez Merino , O.P. ( ) adalah seorang teolog Peru dan imam Dominikan yang dianggak sebagai pendiri Teologi Pembebasan. Ia menjabat sebagai Profesor John Cardinal O'Hara dalam bidang Teologi di Universitas Notre Dame.
-tags: teolog peru, sosialis kristen, dominikan, gustavo
+summary: Gustavo Gutiérrez Merino, O.P. adalah seorang teolog Peru dan imam Dominikan yang dianggak sebagai pendiri Teologi Pembebasan. Ia menjabat sebagai Profesor John Cardinal O'Hara dalam bidang Teologi di Universitas Notre Dame.
+tags: sosialis kristen, dominikan, gustavo
 ---
 
-Gustavo Gutiérrez Merino , O.P. ( ) adalah seorang teolog Peru dan imam Dominikan yang dianggak sebagai pendiri Teologi Pembebasan. Ia menjabat sebagai Profesor John Cardinal O'Hara dalam bidang Teologi di Universitas Notre Dame. Ia pernah menjadi profesor di Universitas Katolik Kepausan di Peru dan profesor tamu di banyak universitas terkemuka di Amerika Utara dan Eropa. Ia adalah anggota Akademi Bahasa Peru, dan pada 1993 ia dianugerahi Legiun Kehormatan oleh pemerintah Prancis untuk karyanya yang tak mengenal lelah.
+Gustavo Gutiérrez Merino, O.P. adalah seorang teolog Peru dan imam Dominikan yang dianggak sebagai pendiri Teologi Pembebasan. Ia menjabat sebagai Profesor John Cardinal O'Hara dalam bidang Teologi di Universitas Notre Dame. Ia pernah menjadi profesor di Universitas Katolik Kepausan di Peru dan profesor tamu di banyak universitas terkemuka di Amerika Utara dan Eropa. Ia adalah anggota Akademi Bahasa Peru, dan pada 1993 ia dianugerahi Legiun Kehormatan oleh pemerintah Prancis untuk karyanya yang tak mengenal lelah.
 Ia juga telah menerbitkan dan menjadi anggota dewan direktur dari jurnal internasional, Concilium.
 ## Pendidikan
 Gutiérrez pernah belajar kedokteran dan sastra (Peru), psikologi dan filsafat (Leuven), dan mendapat gelar doktor dari Institut Pastoral d'Etudes Religieuses (IPER), Université Catholique di Lyon.

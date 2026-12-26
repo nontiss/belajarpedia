@@ -2,7 +2,7 @@
 title: Devisa
 category: Ekonomi
 summary: Devisa adalah istilah yang erat kaitannya dengan ekonomi sebuah negara. Dalam Kamus Besar Bahasa Indonesia (KBBI) devisa adalah alat pembayaran luar negeri yang dapat ditukarkan dengan uang luar negeri.
-tags: ekonomi, devisa
+tags: devisa
 ---
 
 Devisa adalah istilah yang erat kaitannya dengan ekonomi sebuah negara. Dalam Kamus Besar Bahasa Indonesia (KBBI) devisa adalah alat pembayaran luar negeri yang dapat ditukarkan dengan uang luar negeri.
@@ -32,7 +32,7 @@ dapat dimiliki oleh yang menghasilkan.
 ## Devisa Ekspor
 Devisa ekpor adalah devisa yang dimilki oleh swasta tetapi penggunaanya diawasi dan diatur oleh pemerintah yaitu sebagian tertentu dari devisa hasil ekspor barang yang menurut peraturan devisa yang berlaku saat itu dapat dimiliki oleh eksportir yang bersangkutan sebagai perangsang ekspor.
 ## Cadangan Devisa
-Cadangan devisa yaitu simpanan mata uang asing oleh bank sentral dan otoritas moneter. Simpanan ini merupakan asset bank sentral yang tersimpan dalam beberapa mata uang cadangan ( reserve currency ) seperti US Dollar, Euro, atau Yen, dan digunakan untuk menjamin kewajibannya, yaitu mata uang lokal yang diterbitkan dan cadangan berbagai bank yang disimpan di bank sentral oleh pemerintah atau lembaga keuangan.
+Cadangan devisa yaitu simpanan mata uang asing oleh bank sentral dan otoritas moneter. Simpanan ini merupakan asset bank sentral yang tersimpan dalam beberapa mata uang cadangan (reserve currency) seperti US Dollar, Euro, atau Yen, dan digunakan untuk menjamin kewajibannya, yaitu mata uang lokal yang diterbitkan dan cadangan berbagai bank yang disimpan di bank sentral oleh pemerintah atau lembaga keuangan.
 ## Fungsi Devisa
 Devisa memiliki beberapa fungsi meliputi:
 - Alat pembayaran hutang luar negeri
@@ -64,13 +64,13 @@ Bea masuk yang diperoleh dari pungutan biaya barang-barang luar negeri yang dima
 - Membiayai perjalanan dinas luar negeri
 - Menutup defisit negara
 ## Mekanisme Devisa
-Pejabat sementara (Pjs.) Gubernur Bank Indonesia, Darmin Nasution, meresmikan secara langsung penyelenggaraan mekanisme setelmen United State Dollar/Indonesian Rupiah Payment-Versus-Payment (USD/IDR PVP) pada sistem BI-RTGS (Bank Indonesia – Real Time Gross Settlement ), pada Rabu, 9 Juni 2010, di Jakarta.
+Pejabat sementara (Pjs.) Gubernur Bank Indonesia, Darmin Nasution, meresmikan secara langsung penyelenggaraan mekanisme setelmen United State Dollar/Indonesian Rupiah Payment-Versus-Payment (USD/IDR PVP) pada sistem BI-RTGS (Bank Indonesia – Real Time Gross Settlement), pada Rabu, 9 Juni 2010, di Jakarta.
 “Mekanisme setelmen USD/IDR PVP dapat memberikan manfaat utama bagi perbankan berupa mitigasi risiko kegagalan setelmen pada salah satu mata uang atau foreign exchange settlement risk “, demikian Darmin dalam sambutannya. Dijelaskan juga bahwa mekanisme ini dapat
 mendukung peningkatan manajemen risiko, permodalan dan likuiditas yang semakin baik, serta operasional kegiatan back office yang semakin efisien di bank umum devisa yang menggunakannya
-Implementasi mekanisme USD/IDR PVP diperkirakan akan menghasilkan pula spilling over effect positif pada pasar valuta asing terbesar di Indonesia, berupa tersedianya pilihan counterparty di pasar USD/IDR domestik yang semakin banyak, termasuk dari segmen bank umum devisa skala menengah dan bahkan kecil yang dapat menyediakan tambahan supply yang semakin mencukupi untuk memenuhi dinamika demand di pasar USD/IDR. “Penyelenggaraan mekanisme setelmen PVP untuk penyelesaian transaksi jual-beli USD/IDR juga sejalan dengan Peraturan Bank Indonesia (PBI) No.10/37/2008 yang mengatur penyelesaian setiap Transaksi Valuta Asing terhadap Rupiah harus dilakukan dengan pemindahan dana secara penuh atau dilakukan secara trade-by-trade" , tambah Darmin.
+Implementasi mekanisme USD/IDR PVP diperkirakan akan menghasilkan pula spilling over effect positif pada pasar valuta asing terbesar di Indonesia, berupa tersedianya pilihan counterparty di pasar USD/IDR domestik yang semakin banyak, termasuk dari segmen bank umum devisa skala menengah dan bahkan kecil yang dapat menyediakan tambahan supply yang semakin mencukupi untuk memenuhi dinamika demand di pasar USD/IDR. “Penyelenggaraan mekanisme setelmen PVP untuk penyelesaian transaksi jual-beli USD/IDR juga sejalan dengan Peraturan Bank Indonesia (PBI) No.10/37/2008 yang mengatur penyelesaian setiap Transaksi Valuta Asing terhadap Rupiah harus dilakukan dengan pemindahan dana secara penuh atau dilakukan secara trade-by-trade", tambah Darmin.
 Pada saat ini terdapat 28 bank umum devisa yang terdaftar pada Sistem BI-RTGS sebagai pengguna mekanisme setelmen USD/IDR PVP. Sebagiandiantaranya, atau 18 bank telah aktif menggunakan mekanisme tersebut. Sementara bank-bank umum devisa lainnya masih dalam proses pendaftaran untuk dapat menggunakan fasilitas tersebut.
 ## Fungsi devisa
-Pada dasarnya devisa dapat berfungsi sebagai :
+Pada dasarnya devisa dapat berfungsi sebagai:
 - Alat pembayaran luar negeri (perdagangan, ekspor, impor, dan seterusnya).
 - Alat pembayaran utang luar negeri.
 - Alat pembiayaan hubungan luar negeri, misalnya perjalanan dinas, biaya korps diplomatik kedutaan dan konsultan, serta hibah (hadiah, bantuan) luar negeri.

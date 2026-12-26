@@ -2,7 +2,7 @@
 title: Perjanjian Salatiga
 category: Traktat yang melibatkan Hindia Belanda
 summary: Perjanjian Salatiga adalah perjanjian yang ditandatangani pada tanggal 17 Maret 1757 di Salatiga. Perjanjian ini diadakan untuk menyelesaikan perselisihan atas Perjanjian Giyanti tahun 1755.
-tags: traktat yang melibatkan hindia belanda, sejarah kota surakarta, sejarah yogyakarta, perjanjian, salatiga
+tags: sejarah kota surakarta, sejarah yogyakarta, perjanjian, salatiga
 ---
 
 Perjanjian Salatiga adalah perjanjian yang ditandatangani pada tanggal 17 Maret 1757 di Salatiga. Perjanjian ini diadakan untuk menyelesaikan perselisihan atas Perjanjian Giyanti tahun 1755.
@@ -15,7 +15,7 @@ VOC tidak tinggal diam mereka menyarankan kepada Sambernyawa untuk menyerah kepa
 VOC yang saat itu sedang mengalami kesulitan finansial dan ingin mengamankan posisinya di Jawa akibat perang yang tak kunjung usai. VOC berencana untuk memberikan tawaran perdamaian kepada Sambernyawa.
 ## Perundingan
 Perjanjian Salatiga pada 17 Maret 1757 di Salatiga adalah solusi dari konflik yang tak kunjung usai untuk mengakhiri peperangan di Jawa. Pakubuwana III dan Hamengkubuwana I yang sama-sama ingin mempertahankan posisinya dengan berat hati melepaskan beberapa wilayahnya untuk Pangeran Sambernyawa.
-Perjanjian ini ditengahi oleh VOC dan ditandatangani oleh Pangeran Sambernyawa, Pakubuwana III, dan Hamengkubuwana I yang diwakili oleh Patih Danureja. Perjanjian ini memberi Pangeran Sambernyawa separuh wilayah Surakarta 4000 karya , mencakup daerah yang sekarang adalah Kabupaten Wonogiri dan Kabupaten Karanganyar, eksklave di wilayah Yogyakarta dan menjadi penguasa Kadipaten Mangkunegaran dengan gelar Mangkunegara I. Pangeran Sambernyawa tidak diperbolehkan menyandang gelar susuhunan atau sultan, dan hanya berhak atas gelar adipati.
+Perjanjian ini ditengahi oleh VOC dan ditandatangani oleh Pangeran Sambernyawa, Pakubuwana III, dan Hamengkubuwana I yang diwakili oleh Patih Danureja. Perjanjian ini memberi Pangeran Sambernyawa separuh wilayah Surakarta 4000 karya, mencakup daerah yang sekarang adalah Kabupaten Wonogiri dan Kabupaten Karanganyar, eksklave di wilayah Yogyakarta dan menjadi penguasa Kadipaten Mangkunegaran dengan gelar Mangkunegara I. Pangeran Sambernyawa tidak diperbolehkan menyandang gelar susuhunan atau sultan, dan hanya berhak atas gelar adipati.
 ## Isi perjanjian
 Setelah disepakati bersama pada tanggal 17 Maret 1757 isi Perjanjian Salatiga mengakui Raden Mas Said sebagai Adipati Mangkunegaran yang memiliki kedaulatan tersendiri. Berikut merupakan isi daripada Perjanjian Salatiga:
 ## Pasal 1

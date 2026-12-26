@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>C programming/Arrays and strings - BelajarPedia</title>
-<meta name="description" content="Strings, like from the intro exercise, aren&#x27;t their own data type in C. They are arrays of . So, what are arrays?">
-<meta property="og:description" content="Strings, like from the intro exercise, aren&#x27;t their own data type in C. They are arrays of . So, what are arrays?">
+<meta name="description" content="Strings, like from the intro exercise, aren&#x27;t their own data type in C. They are arrays of. So, what are arrays?">
+<meta property="og:description" content="Strings, like from the intro exercise, aren&#x27;t their own data type in C. They are arrays of. So, what are arrays?">
 <meta property="og:title" content="C programming/Arrays and strings - BelajarPedia">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/c-programming-arrays-and-strings.html">
@@ -15,37 +15,37 @@
 <body>
 <header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
 <main>
-<p><a href="../index.html">Semua artikel</a></p><p class="lead">Strings, like from the intro exercise, aren&#x27;t their own data type in C. They are arrays of . So, what are arrays?</p><p>Strings, like from the intro exercise, aren&#x27;t their own data type in C. They are arrays of . So, what are arrays?</p>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">Strings, like from the intro exercise, aren&#x27;t their own data type in C. They are arrays of. So, what are arrays?</p><p>Strings, like from the intro exercise, aren&#x27;t their own data type in C. They are arrays of. So, what are arrays?</p>
 <h2>Arrays</h2>
 <p>Arrays let you store many values of the same type in a contiguous block of memory.</p>
 <h2>Declaration</h2>
 <p>C arrays are declared in the following form:</p>
 <p>For example, if we want an array of six integers (or whole numbers), we write in C:</p>
-<p>For a six character array called letters ,</p>
+<p>For a six character array called letters,</p>
 <p>and so on.</p>
 <h2>Initialization</h2>
 <p>You can also initialize as you declare. Just put the initial elements in curly brackets separated by commas as the initial value.</p>
 <p>If we want to initialize an array with four integers, with 3, 1, 4, and 1 as the initial values:</p>
-<p>Each value, or element , in an array is stored right next to each other in memory. The array can&#x27;t be broken up by other data in memory; if we declared another variable i , its value would have to be stored either before or after all of a .</p>
+<p>Each value, or element, in an array is stored right next to each other in memory. The array can&#x27;t be broken up by other data in memory; if we declared another variable i, its value would have to be stored either before or after all of a.</p>
 <p>It&#x27;s possible to put the dimension of the array in the initialization:</p>
 <p>Usually, this is redundant. But, if we are initializing a huge array where we want the first few elements to be something and the rest to be zero, we can specify a dimension greater than the number of values we&#x27;re initializing with:</p>
 <p>The above example sets the first value of the array to 245, and the rest to 0.</p>
 <h2>Accessing values</h2>
-<p>If we want to access a variable stored in an array, for example with the above declaration, the following code will store a 1 in the variable x :</p>
-<p>Arrays in C are indexed starting at 0, as opposed to starting at 1. The first element of the array above is point . The index to the last value in the array is the array size minus one.</p>
+<p>If we want to access a variable stored in an array, for example with the above declaration, the following code will store a 1 in the variable x:</p>
+<p>Arrays in C are indexed starting at 0, as opposed to starting at 1. The first element of the array above is point. The index to the last value in the array is the array size minus one.</p>
 <p>In the example above the subscripts run from 0 through 5. C does not guarantee bounds checking on array accesses. The compiler may not complain about the following (though the best compilers do):</p>
-<p>During program execution, an out of bounds array access does not always cause a run time error. Your program may happily continue after retrieving a value from point[-1]. To alleviate indexing problems, the sizeof() expression is commonly used when coding loops that process arrays.</p>
-<p>Many people use a macro that in turn uses sizeof() to find the number of elements in an array,</p>
+<p>During program execution, an out of bounds array access does not always cause a run time error. Your program may happily continue after retrieving a value from point[-1]. To alleviate indexing problems, the sizeof expression is commonly used when coding loops that process arrays.</p>
+<p>Many people use a macro that in turn uses sizeof to find the number of elements in an array,</p>
 <p>a macro variously named</p>
-<p>&quot;lengthof()&quot;,</p>
-<p>&quot;MY_ARRAY_SIZE()&quot; or &quot;NUM_ELEM()&quot;,</p>
-<p>&quot;SIZEOF_STATIC_ARRAY()&quot;,</p>
+<p>&quot;lengthof&quot;,</p>
+<p>&quot;MY_ARRAY_SIZE&quot; or &quot;NUM_ELEM&quot;,</p>
+<p>&quot;SIZEOF_STATIC_ARRAY&quot;,</p>
 <p>etc.</p>
-<p>Notice in the above example, the size of the array was not explicitly specified. The compiler knows to size it at 5 because of the five values in the initializer list. Adding an additional value to the list will cause it to be sized to six, and because of the sizeof expression in the for loop, the code automatically adjusts to this change. Good programming practice is to declare a variable size , and store the number of elements in the array in it.</p>
+<p>Notice in the above example, the size of the array was not explicitly specified. The compiler knows to size it at 5 because of the five values in the initializer list. Adding an additional value to the list will cause it to be sized to six, and because of the sizeof expression in the for loop, the code automatically adjusts to this change. Good programming practice is to declare a variable size, and store the number of elements in the array in it.</p>
 <p>size = sizeof(anArray)/sizeof(short)</p>
 <h2>Multidimensional arrays</h2>
 <p>C also supports multi dimensional arrays (or, rather, arrays of arrays). The simplest type is a two dimensional array. This creates a rectangular array - each row has the same number of columns. To get a char array with 3 rows and 5 columns we write in C</p>
-<p>char two_d ;</p>
+<p>char two_d;</p>
 <p>To access/modify a value in this array we need two subscripts:</p>
 <p>or</p>
 <p>Similarly, a multi-dimensional array can be initialized like this:</p>

@@ -2,7 +2,7 @@
 title: Geologi tambang
 category: Geologi
 summary: Geologi tambang adalah salah satu cabang ilmu geologi yang termasuk dalam geologi terapan. Dalam sejarah perkembangannya, geologi tambang awalnya merupakan pendukung kegiatan pertambangan dan evaluasi proyek pertambangan.
-tags: geologi, tambang
+tags: tambang
 ---
 
 Geologi tambang adalah salah satu cabang ilmu geologi yang termasuk dalam geologi terapan. Dalam sejarah perkembangannya, geologi tambang awalnya merupakan pendukung kegiatan pertambangan dan evaluasi proyek pertambangan. Geologi tambang bertujuan untuk memberikan informasi rinci tentang geologi, studi teknis dan ekonomi yang berguna dalam evaluasi proyek pertambangan. Manfaat dari geologi tambang adalah adanya dukungan geologi yang dapat memastikan penghematan biaya operasional, pengaturan metode pertambangan dan peningkatan akurasi ekstraksi mineral berharga selama berlangsungnya kegiatan pertambangan.

@@ -1,13 +1,13 @@
 ---
 title: Bob Tutupoly
 category: Pembawa acara Indonesia
-summary: Bobby Willem Tutupoly ( ) atau yang lebih dikenal sebagai Bob Tutupoly adalah seorang penyanyi, pembawa acara, dan aktor Indonesia. Ia mulai rekaman di Jakarta pada tahun 1965 bersama Pattie Bersaudara.
-tags: pembawa acara indonesia, pemeran laki-laki indonesia, tokoh indonesia keturunan belanda, tutupoly
+summary: Bobby Willem Tutupoly atau yang lebih dikenal sebagai Bob Tutupoly adalah seorang penyanyi, pembawa acara, dan aktor Indonesia. Ia mulai rekaman di Jakarta pada tahun 1965 bersama Pattie Bersaudara.
+tags: pemeran laki-laki indonesia, tokoh indonesia keturunan belanda, tutupoly
 ---
 
-Bobby Willem Tutupoly ( ) atau yang lebih dikenal sebagai Bob Tutupoly adalah seorang penyanyi, pembawa acara, dan aktor Indonesia. Ia mulai rekaman di Jakarta pada tahun 1965 bersama Pattie Bersaudara. Selanjutnya, ia dikenal dengan lagu-lagu Lidah Tak Bertulang , Tiada Maaf Bagimu , Tinggi Gunung Seribu Janji , dan lain-lain.
+Bobby Willem Tutupoly atau yang lebih dikenal sebagai Bob Tutupoly adalah seorang penyanyi, pembawa acara, dan aktor Indonesia. Ia mulai rekaman di Jakarta pada tahun 1965 bersama Pattie Bersaudara. Selanjutnya, ia dikenal dengan lagu-lagu Lidah Tak Bertulang, Tiada Maaf Bagimu, Tinggi Gunung Seribu Janji, dan lain-lain.
 Karier bernyanyinya dimulai pada saat ia bergabung dengan Bill Saragih di band The Jazz Riders pada 1960.
-Pada tahun 1969 ia pergi ke Amerika Serikat dan memimpin sebuah restoran milik Pertamina di kota New York. Setelah kembali ke Indonesia pada 1977, ia menjadi populer karena membawakan lagu Widuri , ciptaan Slamet Adriyadi, yang menjadi sangat terkenal hingga saat ini. Ia juga memandu banyak acara kuis di TVRI.
+Pada tahun 1969 ia pergi ke Amerika Serikat dan memimpin sebuah restoran milik Pertamina di kota New York. Setelah kembali ke Indonesia pada 1977, ia menjadi populer karena membawakan lagu Widuri, ciptaan Slamet Adriyadi, yang menjadi sangat terkenal hingga saat ini. Ia juga memandu banyak acara kuis di TVRI.
 ## Masa kecil
 Bob Tutupoly adalah anak kedua dari lima bersaudara, pasangan perantau asal Negeri Ouw, Maluku, Adolf Laurens Tutupoly dan Elisabeth Wilhemmina Henket-Sahusilawane. Ia dilahirkan di RS William Booth, Jalan Diponegoro, Surabaya pada tanggal 13 November 1939. Pada tahun 1969, Bob Tutupoly pindah ke Amerika Serikat atas tawaran dari grup Venturas (grup yang berisi orang Indonesia dan bermarkas di Los Angeles) yang berjanji akan mencarikan produser dan melakukan rekaman di negara tersebut. Sayangnya kedua hal tersebut tidak terwujud dan Bob malah bekerja paruh waktu di Yamaha Buena Park dan bergabung dengan "The Midnighters" untuk bernyanyi di San Fransisco dan Los Angeles.
 Bob pun akhirnya berpindah ke Las Vegas untuk bernyanyi di klub malam dan kasino-kasino yang ada di sana. Di sana, ia sempat merekam beberapa lagu seperti Hello LA dan Bye-Bye Birmingham yang tidak diedarkan.

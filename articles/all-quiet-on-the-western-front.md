@@ -1,15 +1,15 @@
 ---
 title: All Quiet on the Western Front
 category: All Quiet on the Western Front
-summary: All Quiet on the Western Front ( ) is a semi-autobiographical novel by Erich Maria Remarque, a German veteran of World War I.
-tags: all quiet on the western front, 1928 german novels, 1928 german-language novels, quiet, western
+summary: All Quiet on the Western Front is a semi-autobiographical novel by Erich Maria Remarque, a German veteran of World War I.
+tags: 1928 german novels, 1928 german-language novels, quiet, western
 ---
 
-All Quiet on the Western Front ( ) is a semi-autobiographical novel by Erich Maria Remarque, a German veteran of World War I. The book describes the German soldiers' extreme physical and mental trauma during the war as well as the detachment from civilian life felt by many upon returning home from the war. It is billed by some as "the greatest war novel of all time".
+All Quiet on the Western Front is a semi-autobiographical novel by Erich Maria Remarque, a German veteran of World War I. The book describes the German soldiers' extreme physical and mental trauma during the war as well as the detachment from civilian life felt by many upon returning home from the war. It is billed by some as "the greatest war novel of all time".
 The novel was first published in November and December 1928 in the German newspaper and in book form in late January 1929. The book and its sequel, The Road Back (1931), were among the books banned and burned in Nazi Germany. All Quiet on the Western Front sold 2.5 million copies in 22 languages in its first 18 months in print.
 Three film adaptations of the book have been made, each of which was lauded. The 1930 American adaptation, directed by Lewis Milestone, won two Academy Awards. The 1979 British-American adaptation, a television film by Delbert Mann, won a Golden Globe Award and an Emmy Award. The 2022 German adaptation, directed by Edward Berger, won four Academy Awards.
 ## Title and translation
-The 1929 English translation by Arthur Wesley Wheen gives the title as All Quiet on the Western Front . The literal translation of " " is "Nothing New in the West", with "West" being the Western Front; the phrase refers to the content of an official communiqué at the end of the novel.
+The 1929 English translation by Arthur Wesley Wheen gives the title as All Quiet on the Western Front. The literal translation of " " is "Nothing New in the West", with "West" being the Western Front; the phrase refers to the content of an official communiqué at the end of the novel.
 Brian Murdoch's 1993 translation rendered the phrase as "there was nothing new to report on the Western Front" within the narrative. However, in the foreword, he explains his retention of the original translation’s title:
 Although it does not match the German exactly, Wheen's title has justly become part of the English language and is retained here with gratitude.
 The phrase " " has become a colloquial expression meaning stagnation, or lack of visible change, in any context.

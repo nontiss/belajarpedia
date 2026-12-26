@@ -1,15 +1,15 @@
 ---
 title: Lais, Bengkulu Utara
 category: Ensiklopedia
-summary: Lais atau dalam bahasa Rejang dikenal sebagai Lai , adalah adalah salah satu dari 19 kecamatan di Kabupaten Bengkulu Utara, Bengkulu, Indonesia.
+summary: Lais atau dalam bahasa Rejang dikenal sebagai Lai, adalah adalah salah satu dari 19 kecamatan di Kabupaten Bengkulu Utara, Bengkulu, Indonesia.
 tags: bengkulu, utara
 ---
 
-Lais atau dalam bahasa Rejang dikenal sebagai Lai , adalah adalah salah satu dari 19 kecamatan di Kabupaten Bengkulu Utara, Bengkulu, Indonesia. Kecamatan ini mewarisi nama dan sebagian wilayah salah satu marga Rejang yang berada di kawasan pesisir, yaitu marga Lais.
+Lais atau dalam bahasa Rejang dikenal sebagai Lai, adalah adalah salah satu dari 19 kecamatan di Kabupaten Bengkulu Utara, Bengkulu, Indonesia. Kecamatan ini mewarisi nama dan sebagian wilayah salah satu marga Rejang yang berada di kawasan pesisir, yaitu marga Lais.
 ## Etimologi
-Kata Lais merupakan nama Melayu yang berakar dari nama asli daerah ini dalam bahasa Rejang, Lai . Lai secara bahasa bermakna besar atau agung. Menurut Austronesian Comparative Dictionary, kata lai berakar dari kata *Raya dalam Proto-Austronesia (PAN), dan berbagi asal-usul yang sama dengan kata seperti gazo dalam Kadazan-Dusun atau raya dalam bahasa Melayu.
-Diduga Lai awalnya dipakai oleh orang Rejang bukan untuk menyebut nama permukiman, melainkan nama sungai yang cukup besar di daerah itu. Sungai Lais atau penduduk setempat menyebutnya Bioa Lai , secara harfiah bermakna "sungai besar", adalah sungai yang berhulu di Tebo Lai, kawasan Ulau Bioa (Bukit Barisan). Sungai tersebut bermuara ke Samudra Hindia dan permukiman Rejang mula-mula di daerah itu adalah Talang Rasau yang terletak di sempadan sungai.
-The History of Sumatra , sebuah monograf monumental karangan William Marsden boleh jadi merupakan catatan tertulis tertua mengenai daerah Lais serta Rejang Country pada umumnya. Marsden menuliskan bahwa kawasan Rejang Pesisir memiliki tiga sungai utama, yaitu Laye (Lais), Pally (Palik/Paliak), dan Soongeylamo (Sungai Lemau). Disebutkan pula bahwa EIC memiliki kantor dagang atau factories di ketiga muara sungai, dengan seorang residen kepala yang berkedudukan di Lais.
+Kata Lais merupakan nama Melayu yang berakar dari nama asli daerah ini dalam bahasa Rejang, Lai. Lai secara bahasa bermakna besar atau agung. Menurut Austronesian Comparative Dictionary, kata lai berakar dari kata *Raya dalam Proto-Austronesia (PAN), dan berbagi asal-usul yang sama dengan kata seperti gazo dalam Kadazan-Dusun atau raya dalam bahasa Melayu.
+Diduga Lai awalnya dipakai oleh orang Rejang bukan untuk menyebut nama permukiman, melainkan nama sungai yang cukup besar di daerah itu. Sungai Lais atau penduduk setempat menyebutnya Bioa Lai, secara harfiah bermakna "sungai besar", adalah sungai yang berhulu di Tebo Lai, kawasan Ulau Bioa (Bukit Barisan). Sungai tersebut bermuara ke Samudra Hindia dan permukiman Rejang mula-mula di daerah itu adalah Talang Rasau yang terletak di sempadan sungai.
+The History of Sumatra, sebuah monograf monumental karangan William Marsden boleh jadi merupakan catatan tertulis tertua mengenai daerah Lais serta Rejang Country pada umumnya. Marsden menuliskan bahwa kawasan Rejang Pesisir memiliki tiga sungai utama, yaitu Laye (Lais), Pally (Palik/Paliak), dan Soongeylamo (Sungai Lemau). Disebutkan pula bahwa EIC memiliki kantor dagang atau factories di ketiga muara sungai, dengan seorang residen kepala yang berkedudukan di Lais.
 ## Kondisi wilayah
 ## Geografi dan iklim
 Kecamatan ini memiliki bentuk wilayah seperti huruf L terbalik. Desa-desanya seperti Lubuk Lesung, Durian Daun, Dusun Raja, dan Air Padang berada memanjang di daerah pesisir dan sekaligus membuat kecamatan Air Padang sebagai kecamatan terkurung daratan. Disebabkan oleh bentuk wilayahnya, Lais memiliki topografi yang sangat beragam. Kawasan pesisir umumnya rendah dan datar dengan beberapa muara sungai yang agak besar. Sementara kawasan pedalaman umumnya berbukit-bukit dan terdiri dari lereng-lereng. Kontras wilayah ini tecermin dari rerata ketinggian medan yang berkisar 0–500 m.dpl.

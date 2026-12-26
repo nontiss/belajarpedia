@@ -2,7 +2,7 @@
 title: Hafizullah Amin
 category: Presiden Afganistan
 summary: Hafizullah Amin (Pashtun: حفيظ الله امين) adalah Presiden kedua Afganistan selama periode komunis Republik Demokratis Afganistan.
-tags: presiden afganistan, perdana menteri afganistan, tokoh yang dibunuh, hafizullah
+tags: perdana menteri afganistan, tokoh yang dibunuh, hafizullah
 ---
 
 Hafizullah Amin (Pashtun: حفيظ الله امين) adalah Presiden kedua Afganistan selama periode komunis Republik Demokratis Afganistan.
@@ -18,7 +18,7 @@ Setelah Taraki kembali ke Kabul, dia meminta Amin bertemu dia. Amin setuju hanya
 Namun Amin mengetahui keinginan Taraki, dan permintaan terhadap duta besar Soviet untuk mempertanggungjawabkan keamanannya mungkin adalah rencana liciknya dalam bagian rencana Amin untuk menyesatkan Taraki.
 Saat Amin tiba di Istana, sebuah tembakan terjadi. Amin lolos dan tidak terluka, nantinya dia kembali ke Istana dengan beberapa pendukungnya dan menggunakan penjaga istana untuk mengambil Taraki sebagai tawanan.
 Pada tanggal 14 September 1979, Amin mengambil alih pemerintah. Beberapa hari kemudian, pemerintahan Amin mengumumkan kalau Taraki meninggal dunia karena sakit.
-## Presiden Afganistan ( September 1979 – Desember 1979 )
+## Presiden Afganistan (September 1979 – Desember 1979)
 Kepemimpinannya dikenal akan kebrutalannya. Soviet mengakui kalau barangkali 500 anggota PDPA harus membayar denda hidupnya. Keinginan untuk menenangkan populasi, dia mengeluarkan daftar dari 18.000 orang yang telah dieksekusi dan menuduh pengeksekusian Taraki. Pejabat Negara Afganistan mengatakan lebih besar dari 15.000 sampai 45.000.
 Karena itu, Amin bukan orang yang disenangi. Dia dengan cepat mengumpulkan musuh, dan anggota PDPA harus tinggal dalam ketakutan kematian.
 Selama periode ini, banyak orang Afganistan yang melarikan diri ke Iran dan Pakistan dan mulai membuat pergerakan perlawanan melawan rezim komunis yang atheis dan kafir yang didukung Uni Soviet. Meskipun grup itu menyusun perlawanan di kota Peshawar di Pakistan nantinya, setelah invasi Soviet terhadap Afganistan, disebut oleh kantor berita negara-negara Barat sebagai "pejuang kebebasan".
@@ -30,12 +30,12 @@ Karena kebencian akan hal ini, Amin mencoba untuk memperkuat militer Afganistan.
 Gerilya di pedesaan-pedesaan mengusik pasukan Afganistan di mana pemerintahan Presiden Hafizullah Amin membalik kepada Uni Soviet untuk meminta bantuan yang besar.
 Soviet memutuskan untuk meningkatkan bantuannya kepada Afganistan untuk mempertahankan pemerintahan komunis di Afganistan, tetapi mereka diyakinkan oleh Amin sebagai pemimpin mampu untuk menyelesaikan tujuannya. Pemimpin Soviet, berdasarkan informasi dari KGB, percaya kalau Amin menstabilisasi situasi di Afganistan.
 Perdebatan terakhir adalah untuk menurunkan Amin diperoleh oleh KGB dari agennya di Kabul. Dilaporkan kalau 2 penjaga Amin membunuh Presiden sebelumnya, Nur Muhammad Taraki dan Amin ada dalam pertemuan rahasia dengan agen CIA. Namun, beberapa orang di antara penasehat Soviet di Afganistan, seperti Jendral Vasily Zaplatin, seorang penasehat politik pada waktu itu, yang mengklaim kalau 4 menteri muda Taraki bertanggung jawab atas penstabilisasi.
-Amin takut kalau tentara Uni Soviet akan digunakan untuk memberhentikannya. Takut akan hal ini dan berpikir siapa yang akan dipercaya, dia mulai menaruh rekan-rekannya dalam jabatan penting. Amin menaruh salah satu keponakannya untuk mengurus polisi rahasia, tetapi dia dibunuh. Untuk keselamatannya, Amin memindahkan bentengnya keluar Kabul .
+Amin takut kalau tentara Uni Soviet akan digunakan untuk memberhentikannya. Takut akan hal ini dan berpikir siapa yang akan dipercaya, dia mulai menaruh rekan-rekannya dalam jabatan penting. Amin menaruh salah satu keponakannya untuk mengurus polisi rahasia, tetapi dia dibunuh. Untuk keselamatannya, Amin memindahkan bentengnya keluar Kabul.
 ## Pembunuhan
 Pada 22 Desember, penasehat Soviet terhadap Pasukan Afganistan menasehati mereka untuk menjalani pemeliharaan tank dan peralatan penting lainnya. Sementara itu, hubungan telekomunikasi ke daerah di luar Kabul diputuskan, mengisolasi ibu kota. Karena ini, Amin memindahkan kantor Presiden ke Istana Tajbeg, percaya kalau tempat ini lebih aman dan lebih mudah dipertahankan melawan invasi.
 5 hari kemudian, pada 27 December, elemen KGB OSNAZ (Grup Alpha), memakai seragam Afganistan, memasuki Istana Presiden, membunuh Presiden Hafizullah dan 200 penjaganya dalam proses.
 Spetsnaz Soviet meledakkan hubungan komunikasi Kabul, membuat lumpuh komando militer Afganistan pada pukul 7:00. Pada 7:15, mereka telah menangkap Menteri Dalam Negeri.Komando militer Soviet di Termez tidak menunggu sampai ditangkapnya Amin dan mengumumkan di Radio Kabul (dalam siaran radio direkam sebelumnya oleh Babrak Karmal) kalau Afganistan telah dibebaskan dari kepemimpinan Amin.
-Menurut Politburo Soviet, mereka hanya mengikuti Perjanjian persahabatan, kooperasi dan ketetanggaan yang baik taun 1978 yang ditandatangani Presiden Taraki. Setelah itu, Komite Pusat Revolusi Afganistan ( Afghan Revolutionary Central Committee ) memilih Babrak Karmal, yang diasingkan ke Moskow, sebagai kepala pemerintahan.
+Menurut Politburo Soviet, mereka hanya mengikuti Perjanjian persahabatan, kooperasi dan ketetanggaan yang baik taun 1978 yang ditandatangani Presiden Taraki. Setelah itu, Komite Pusat Revolusi Afganistan (Afghan Revolutionary Central Committee) memilih Babrak Karmal, yang diasingkan ke Moskow, sebagai kepala pemerintahan.
 ## Penuduhan Sebagai Agen CIA
 Pemerintah Soviet dan media masa menyatakan Amin sebagai agen CIA, pernyataan yang sangat diragukan oleh Amerika Serikat. 1 argumen besar melawan kepercayaan itu, adalah dia selalu menunjukan kebaikannya dengan Uni Soviet. Setelah pembunuhan Amin dan 2 anaknya, istrinya mengklaim kalau dia dan anaknya yang tersisa hanya ingin pergi ke Uni Soviet, karena suaminya selalu setia padanya sampai akhir. Dia akhirnya pergi ke Uni Soviet untuk hidup.
 

@@ -2,7 +2,7 @@
 title: Orang Hakka
 category: Hakka
 summary: Hakka (Kèjiā 客家) adalah salah satu kelompok Tionghoa Han yang terbesar di Republik Rakyat Tiongkok.
-tags: hakka, orang
+tags: orang
 ---
 
 Hakka (Kèjiā 客家) adalah salah satu kelompok Tionghoa Han yang terbesar di Republik Rakyat Tiongkok. Hakka merupakan kelompok Han terakhir yang bermigrasi ke selatan dari Tiongkok Utara secara bertahap semenjak abad ke-4 M karena bencana alam, perang, dan konflik. Migrasi Hakka keluar dari Tiongkok juga terjadi secara besar-besaran, sehingga sekarang komunitas Hakka tersebar di berbagai provinsi di Tiongkok dan negara-negara di dunia. Orang Hakka merupakan salah satu kelompok terbesar Tionghoa di luar Tiongkok.
@@ -18,7 +18,7 @@ Ganzhou yang memiliki nama lain "Qian" merupakan pintu masuk ke wilayah Provinsi
 ## Tingzhou
 Tingzhou atau Minxi, merupakan daerah pemukiman Hakka di bagian barat Provinsi Fujian. Tingzhou terbagi atas kabupaten Changting, Liancheng, Wuping, Shanghang, Yongding, Ninghua, Qingliu dan Mingxi.
 ## Bahasa
-Bahasa Hakka (Hakka-fa;客家話) merupakan salah satu dari tujuh bahasa utama di Republik Rakyat Tiongkok. Walau saling terpisah-pisah, para penutur Bahasa Hakka yang berbeda logat dan dialek dapat berbicara satu sama lain. Kemana pun mereka pindah, orang Hakka masih mempertahankan kebudayaan, terutama bahasa. Bahasa Hakka memiliki kekerabatan yang lebih dekat dengan Bahasa Mandarin daripada bahasa Tionghoa lain. Bahasa Hakka Meixian ( Moiyan Hakka-fa ;梅县客家話) yang terdiri dari 6 nada menjadi bahasa standar.
+Bahasa Hakka (Hakka-fa;客家話) merupakan salah satu dari tujuh bahasa utama di Republik Rakyat Tiongkok. Walau saling terpisah-pisah, para penutur Bahasa Hakka yang berbeda logat dan dialek dapat berbicara satu sama lain. Kemana pun mereka pindah, orang Hakka masih mempertahankan kebudayaan, terutama bahasa. Bahasa Hakka memiliki kekerabatan yang lebih dekat dengan Bahasa Mandarin daripada bahasa Tionghoa lain. Bahasa Hakka Meixian (Moiyan Hakka-fa;梅县客家話) yang terdiri dari 6 nada menjadi bahasa standar.
 Kontak dengan berbagai kelompok tuturan berbeda-beda di tempat yang mereka tempati menghasilkan logat dan dialek yang dipengaruhi bahasa setempat. Di Jiangxi bagian selatan terdapat penutur bahasa Hakka yang dipengaruhi Bahasa Gan, selain itu terdapat pula Hakka-Fuxi (Fujian Barat), Hakka-Tiochiu, Raoping, Hongkong, Guangxi, Siyen (Taiwan), Chuanxiang (Hunan-Sichuan) dan Pulau Hainan. Selain itu, varian lain muncul di Asia Tenggara yang umumnya merupakan kumpulan penutur cabang dari wilayah utama Tiongkok, antara lain, "Ngai" (kawasan teluk Tonkin, Vietnam), Malaysia (Kuala Lumpur, Sabah, Sarawak), Thailand, Aceh, Bangka-Belitung, Jawa, Kalimantan Barat dan Timor. Penutur Hakka lain terdapat di Mauritius, India, Jamaika, Suriname, Inggris, Kanada dan sebagainya. Di Indonesia, ragam Bahasa Hakka tercipta sebagai hasil dari pergaulan dengan etnis Nusantara.
 ## Arsitektur
 Tempat tinggal orang Hakka dikenal dengan sebutan Tulou (土楼, rumah tanah). Tulou terdiri dari berbagai jenis bentuk, ada yang berbentuk bulat, persegi empat, bentuk U, setengah bulat, bentuk segi delapan seperti bentuk bagua dan sebagainya.

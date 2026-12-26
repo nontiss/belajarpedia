@@ -2,7 +2,7 @@
 title: Buenaventura Durruti
 category: Tokoh yang dibunuh
 summary: Buenaventura Durruti Dumange (14 Juli 1896 - 20 November 1936) merupakan seorang tokoh utama dalam gerakan anarkisme di Spanyol selama Perang Saudara Spanyol.
-tags: tokoh yang dibunuh, anarkis spanyol, buenaventura, durruti
+tags: anarkis spanyol, buenaventura, durruti
 ---
 
 Buenaventura Durruti Dumange (14 Juli 1896 - 20 November 1936) merupakan seorang tokoh utama dalam gerakan anarkisme di Spanyol selama Perang Saudara Spanyol.

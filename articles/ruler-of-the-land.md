@@ -2,7 +2,7 @@
 title: Ruler of the Land
 category: Manhwa
 summary: Ruler of the Land (judul asli: 'Yul-Hyul-Kang-Ho ') merupakan manhwa karya Jeon Keuk-Jin berdasarkan cerita yang dikarang oleh Yang Jae-Hyun, genre dari manhwa ini adalah silat klasik namun dibumbui dengan humor dan kekonyolan yang cukup ke
-tags: manhwa, ruler
+tags: ruler
 ---
 
 Ruler of the Land (judul asli: 'Yul-Hyul-Kang-Ho ') merupakan manhwa karya Jeon Keuk-Jin berdasarkan cerita yang dikarang oleh Yang Jae-Hyun, genre dari manhwa ini adalah silat klasik namun dibumbui dengan humor dan kekonyolan yang cukup kental. Pertama kali dipublikasikan di Korea oleh Daiwon C.I. Inc., pada tahun 2006. Di Indonesia telah diterbitkan oleh Elex Media Komputindo sejak 2008.

@@ -2,7 +2,7 @@
 title: Julius Lothar Meyer
 category: Ilmuwan Jerman
 summary: Julius Lothar Meyer, (19 Agustus 1830 - 11 April 1895) adalah seorang kimiawan Jerman yang turut mengembangkan klasifikasi periodik unsur-unsur kimia, selain Dmitry Mendeleyev.
-tags: ilmuwan jerman, kimiawan jerman, penemu jerman, julius, lothar
+tags: kimiawan jerman, penemu jerman, julius, lothar
 ---
 
 Julius Lothar Meyer, (19 Agustus 1830 - 11 April 1895) adalah seorang kimiawan Jerman yang turut mengembangkan klasifikasi periodik unsur-unsur kimia, selain Dmitry Mendeleyev.

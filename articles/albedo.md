@@ -1,21 +1,21 @@
 ---
 title: Albedo
 category: Land surface effects on climate
-summary: Albedo ( ; ) is the fraction of sunlight that is diffusely reflected by a body. It is measured on a scale from 0 (corresponding to a black body that absorbs all incident radiation) to 1 (corresponding to a white body that reflects all incid
-tags: land surface effects on climate, climate change feedbacks, climate forcing, albedo
+summary: Albedo is the fraction of sunlight that is diffusely reflected by a body. It is measured on a scale from 0 (corresponding to a black body that absorbs all incident radiation) to 1 corresponding to a white body that reflects all incid
+tags: climate change feedbacks, climate forcing, albedo
 ---
 
-Albedo ( ; ) is the fraction of sunlight that is diffusely reflected by a body. It is measured on a scale from 0 (corresponding to a black body that absorbs all incident radiation) to 1 (corresponding to a white body that reflects all incident radiation). Surface albedo is defined as the ratio of radiosity J e to the irradiance E e (flux per unit area) received by a surface. The proportion reflected is not only determined by properties of the surface itself, but also by the spectral and angular distribution of solar radiation reaching the Earth's surface. These factors vary with atmospheric composition, geographic location, and time (see position of the Sun).
+Albedo is the fraction of sunlight that is diffusely reflected by a body. It is measured on a scale from 0 (corresponding to a black body that absorbs all incident radiation) to 1 (corresponding to a white body that reflects all incident radiation). Surface albedo is defined as the ratio of radiosity J e to the irradiance E e (flux per unit area) received by a surface. The proportion reflected is not only determined by properties of the surface itself, but also by the spectral and angular distribution of solar radiation reaching the Earth's surface. These factors vary with atmospheric composition, geographic location, and time (see position of the Sun).
 While directional-hemispherical reflectance factor is calculated for a single angle of incidence (i.e., for a given position of the Sun), albedo is the directional integration of reflectance over all solar angles in a given period. The temporal resolution may range from seconds (as obtained from flux measurements) to daily, monthly, or annual averages.
 Unless given for a specific wavelength (spectral albedo), albedo refers to the entire spectrum of solar radiation. Due to measurement constraints, it is often given for the spectrum in which most solar energy reaches the surface (between 0.3 and 3 μm). This spectrum includes visible light (0.4–0.7 μm), which explains why surfaces with a low albedo appear dark (e.g., trees absorb most radiation), whereas surfaces with a high albedo appear bright (e.g., snow reflects most radiation).
 Ice–albedo feedback is a positive feedback climate process where a change in the area of ice caps, glaciers, and sea ice alters the albedo and surface temperature of a planet. Ice is very reflective, therefore it reflects far more solar energy back to space than the other types of land area or open water. Ice–albedo feedback plays an important role in global climate change. Albedo is an important concept in climate science.
 ## Terrestrial albedo
 The albedo in visible light ranges from about 0.9 to 0.95 for fresh snow to about 0.04 for charcoal, one of the darkest substances. Deeply shadowed cavities can achieve an effective albedo approaching the zero of a black body. When seen from a distance, the ocean surface has a low albedo, as do most forests, whereas desert areas have some of the highest albedos among landforms. Most land areas are in an albedo range of 0.1 to 0.4. The average albedo of Earth is about 0.3.
-Earth's average surface temperature due to its albedo and the greenhouse effect is currently about . If Earth were frozen entirely (and hence be more reflective), the average temperature of the planet would drop below .
+Earth's average surface temperature due to its albedo and the greenhouse effect is currently about. If Earth were frozen entirely (and hence be more reflective), the average temperature of the planet would drop below.
 ## White-sky, black-sky, and blue-sky albedo
 For land surfaces, it has been shown that the albedo at a particular solar zenith angle θ i can be approximated by the proportionate sum of two terms:
-- the directional-hemispherical reflectance at that solar zenith angle, , sometimes referred to as black-sky albedo, and
-- the bi-hemispherical reflectance, , sometimes referred to as white-sky albedo.
+- the directional-hemispherical reflectance at that solar zenith angle, sometimes referred to as black-sky albedo, and
+- the bi-hemispherical reflectance, sometimes referred to as white-sky albedo.
 with being the proportion of direct radiation from a given solar angle, and being the proportion of diffuse illumination, the actual albedo (also called blue-sky albedo) can then be given as:
 This formula is important because it allows the albedo to be calculated for any given illumination conditions from a knowledge of the intrinsic properties of the surface.
 Human activities (e.g., deforestation, farming, and urbanization) change the albedo of various areas around the globe. Human impacts to "the physical properties of the land surface can perturb the climate by altering the Earth's radiative energy balance" even on a small scale or when undetected by satellites.
@@ -57,7 +57,7 @@ Albedo and climate in some areas are affected by artificial clouds, such as thos
 ## Aerosol effects
 Aerosols (very fine particles/droplets in the atmosphere) have both direct and indirect effects on Earth's radiative balance. The direct (albedo) effect is generally to cool the planet; the indirect effect (the particles act as cloud condensation nuclei and thereby change cloud properties) is less certain.
 ## Black carbon
-Another albedo-related effect on the climate is from black carbon particles. The size of this effect is difficult to quantify: the Intergovernmental Panel on Climate Change estimates that the global mean radiative forcing for black carbon aerosols from fossil fuels is +0.2 W m −2 , with a range +0.1 to +0.4 W m −2 . Black carbon is a bigger cause of the melting of the polar ice cap in the Arctic than carbon dioxide due to its effect on the albedo.
+Another albedo-related effect on the climate is from black carbon particles. The size of this effect is difficult to quantify: the Intergovernmental Panel on Climate Change estimates that the global mean radiative forcing for black carbon aerosols from fossil fuels is +0.2 W m −2, with a range +0.1 to +0.4 W m −2. Black carbon is a bigger cause of the melting of the polar ice cap in the Arctic than carbon dioxide due to its effect on the albedo.
 ## Astronomical albedo
 In astronomy, the term albedo can be defined in several different ways, depending upon the application and the wavelength of electromagnetic radiation involved.
 ## Optical or visual albedo
@@ -67,12 +67,12 @@ The overall albedo of the Moon is measured to be around 0.14, but it is strongly
 where is the astronomical albedo, is the diameter in kilometers, and is the absolute magnitude.
 ## Radar albedo
 In planetary radar astronomy, a microwave (or radar) pulse is transmitted toward a planetary target (e.g. Moon, asteroid, etc.) and the echo from the target is measured. In most instances, the transmitted pulse is circularly polarized and the received pulse is measured in the same sense of polarization as the transmitted pulse (SC) and the opposite sense (OC).
-The echo power is measured in terms of radar cross-section, , , or (total power, SC + OC) and is equal to the cross-sectional area of a metallic sphere (perfect reflector) at the same distance as the target that would return the same echo power.
+The echo power is measured in terms of radar cross-section, or (total power, SC + OC) and is equal to the cross-sectional area of a metallic sphere (perfect reflector) at the same distance as the target that would return the same echo power.
 The values reported for the Moon, Mercury, Mars, Venus, and Comet P/2005 JQ5 are derived from the total (OC+SC) radar albedo reported in those references.
 ## Relationship to surface bulk density
-In the event that most of the echo is from first surface reflections ( or so), the OC radar albedo is a first-order approximation of the Fresnel reflection coefficient (aka reflectivity)
+In the event that most of the echo is from first surface reflections (or so), the OC radar albedo is a first-order approximation of the Fresnel reflection coefficient (aka reflectivity)
 ## History
-The term albedo was introduced into optics by Johann Heinrich Lambert in his 1760 work Photometria .
+The term albedo was introduced into optics by Johann Heinrich Lambert in his 1760 work Photometria.
 ## See also
 - Bio-geoengineering
 - Cool roof

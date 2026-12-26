@@ -1,16 +1,16 @@
 ---
 title: Gerakan Pramuka Indonesia
 category: Pramuka Indonesia
-summary: Gerakan Kepanduan Praja Muda Karana , lebih dikenal sebagai Gerakan Pramuka Indonesia , adalah nama organisasi pendidikan nonformal yang menyelenggarakan pendidikan kepanduan di Indonesia.
-tags: pramuka indonesia, kepanduan di indonesia, gerakan, pramuka, indonesia
+summary: Gerakan Kepanduan Praja Muda Karana, lebih dikenal sebagai Gerakan Pramuka Indonesia, adalah nama organisasi pendidikan nonformal yang menyelenggarakan pendidikan kepanduan di Indonesia.
+tags: kepanduan di indonesia, gerakan, pramuka, indonesia
 ---
 
-Gerakan Kepanduan Praja Muda Karana , lebih dikenal sebagai Gerakan Pramuka Indonesia , adalah nama organisasi pendidikan nonformal yang menyelenggarakan pendidikan kepanduan di Indonesia.
+Gerakan Kepanduan Praja Muda Karana, lebih dikenal sebagai Gerakan Pramuka Indonesia, adalah nama organisasi pendidikan nonformal yang menyelenggarakan pendidikan kepanduan di Indonesia.
 Pramuka merupakan sebutan bagi anggota Gerakan Pramuka, yang meliputi; Pramuka Siaga (7–10 tahun), Pramuka Penggalang (11–15 tahun), Pramuka Penegak (16–20 tahun) dan Pramuka Pandega (21-25 tahun). Kelompok anggota yang lain yaitu Pembina Pramuka, Andalan Pramuka, Korps Pelatih Pramuka, Pamong Saka Pramuka, Staf Kwartir dan Majelis Pembimbing.
 Kepramukaan adalah proses pendidikan di luar lingkungan sekolah dan di luar lingkungan keluarga dalam bentuk kegiatan menarik, menyenangkan, sehat, teratur, terarah, praktis yang dilakukan di alam terbuka dengan Prinsip Dasar Kepramukaan dan Metode Kepramukaan, yang sasaran akhirnya pembentukan watak, akhlak, dan budi pekerti luhur. Kepramukaan adalah sistem pendidikan kepanduan yang disesuaikan dengan keadaan, kepentingan, dan perkembangan masyarakat, dan bangsa Indonesia.
 Gerakan Pramuka dipimpin oleh Ketua Kwartir Nasional, yang saat ini dijabat Komisaris Jenderal Polisi (Purn.) Budi Waseso.
 ## Etimologi
-Kata "pramuka" merupakan akronim dari "praja muda karana", yang berarti "jiwa muda yang suka berkarya". Namun, sebelum singkatan ini ditetapkan, kata "pramuka" asalnya diambil oleh Sultan Hamengkubuwono IX dari istilah bahasa Jawa pramuka (dibaca /pramukɔ/) yang berarti "pasukan terdepan dalam perang". Dalam Kamus Bausastra Jawa karya W.J.S Poerwadarminta tahun 1939, pramuka berarti pangarep atau lelurah , yang artinya "pemimpin".
+Kata "pramuka" merupakan akronim dari "praja muda karana", yang berarti "jiwa muda yang suka berkarya". Namun, sebelum singkatan ini ditetapkan, kata "pramuka" asalnya diambil oleh Sultan Hamengkubuwono IX dari istilah bahasa Jawa pramuka (dibaca /pramukɔ/) yang berarti "pasukan terdepan dalam perang". Dalam Kamus Bausastra Jawa karya W.J.S Poerwadarminta tahun 1939, pramuka berarti pangarep atau lelurah, yang artinya "pemimpin".
 ## Sejarah
 Gerakan Pramuka atau Kepanduan di Indonesia telah dimulai sejak tahun 1923 yang ditandai dengan didirikannya Nationale Padvinderij Organisatie (NPO) di Bandung. Di Jakarta, didirikan Jong Indonesische Padvinders-Organisatie (JIPO) pada tahun yang sama. Kedua organisasi cikal bakal kepanduan di Indonesia ini meleburkan diri menjadi satu, bernama Indonesische Nationale Padvinderij Organisatie (INPO) di Bandung pada tahun 1926.
 Pada tanggal 26 Oktober 2010, Dewan Perwakilan Rakyat mengabsahkan Undang-Undang Nomor 12 Tahun 2010 tentang Gerakan Pramuka. Berdasarkan Undang Undang ini, maka Pramuka bukan lagi satu-satunya organisasi yang boleh menyelenggarakan pendidikan kepramukaan, organisasi profesi juga diperbolehkan untuk menyelenggarakan kegiatan kepramukaan.

@@ -1,11 +1,11 @@
 ---
 title: Action Against Hunger
 category: Development charities based in France
-summary: Action Against Hunger ( ) is a global humanitarian organization which originated in France and is committed to ending world hunger.
-tags: development charities based in france, hunger relief organizations, international charities, action, against
+summary: Action Against Hunger is a global humanitarian organization which originated in France and is committed to ending world hunger.
+tags: hunger relief organizations, international charities, action, against
 ---
 
-Action Against Hunger ( ) is a global humanitarian organization which originated in France and is committed to ending world hunger. The organization helps malnourished children and provides communities with access to safe water and sustainable solutions to hunger.
+Action Against Hunger is a global humanitarian organization which originated in France and is committed to ending world hunger. The organization helps malnourished children and provides communities with access to safe water and sustainable solutions to hunger.
 Action Against Hunger worked in 56 countries around the world with more than 8,990 employees helping 28 million people in need.
 Action Against Hunger was established in 1979 by a group of French doctors, scientists, and writers. Nobel Prize-winning physicist Alfred Kastler served as the organization's first chairman. Currently, Mumbai-based businessman and philanthropist Ashwini Kakkar serves as International President of Action Against Hunger network.
 The group initially provided assistance to Afghan refugees in Pakistan, famine-stricken Ugandan communities, and Cambodian refugees in Thailand. It expanded to address additional humanitarian concerns in Africa, the Middle East, Southeast Asia, the Balkans, and elsewhere during the 1980s and 1990s. Action Against Hunger's Scientific Committee pioneered the therapeutic milk formula (F100), now used by all major humanitarian aid organizations to treat acute malnutrition. Early results showed that treatment with F100 has the capacity to reduce the mortality rate of severely malnourished children to below 5%, with a median hospital fatality rate quoted of 23.5%. A few years later, the therapeutic milk was repackaged as ready-to-use therapeutic foods (RUTFs), a peanut-based paste packaged like a power bar. These bars allow for the treatment of malnutrition at home and do not require any preparation or refrigeration.
@@ -17,7 +17,7 @@ The integrated approaches with various sectors of intervention are:
 - Emergency Response
 In 2022, Action Against Hunger USA is leading a USAID-funded project to address health and nutrition challenges associated with policy, advocacy, financing, and governance in communities around the world, and will work in partnership with leading organizations such as Pathfinder International, Amref Health Africa, Global Communities, Humanity & Inclusion, Kupenda for the Children, and Results for Development.
 ## Restaurants against hunger
-Action Against Hunger partners with leaders from the food and beverage industry to bring attention to global hunger. Each year, several campaigns are run by the network to raise funds and support the organisation's programs : Restaurants Against Hunger and Love Food Give Food.
+Action Against Hunger partners with leaders from the food and beverage industry to bring attention to global hunger. Each year, several campaigns are run by the network to raise funds and support the organisation's programs: Restaurants Against Hunger and Love Food Give Food.
 ## Countries of intervention
 In 2022, Action Against Hunger International Network is present in 56 countries:
 ## Africa

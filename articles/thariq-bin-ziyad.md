@@ -1,11 +1,11 @@
 ---
 title: Thariq bin Ziyad
 category: Tokoh Maroko
-summary: Thariq bin Ziyad ( ), dikenal dalam sejarah Spanyol sebagai legenda dengan sebutan Taric el Tuerto adalah seorang komandan militer dari dinasti Umayyah yang memimpin penaklukan muslim atas wilayah Al-Andalus (Spanyol, Portugal, Andorra, Gib
-tags: tokoh maroko, kematian 720, wali al-andalus, thariq, ziyad
+summary: Thariq bin Ziyad, dikenal dalam sejarah Spanyol sebagai legenda dengan sebutan Taric el Tuerto adalah seorang komandan militer dari dinasti Umayyah yang memimpin penaklukan muslim atas wilayah Al-Andalus Spanyol, Portugal, Andorra, Gib
+tags: kematian 720, wali al-andalus, thariq, ziyad
 ---
 
-Thariq bin Ziyad ( ), dikenal dalam sejarah Spanyol sebagai legenda dengan sebutan Taric el Tuerto adalah seorang komandan militer dari dinasti Umayyah yang memimpin penaklukan muslim atas wilayah Al-Andalus (Spanyol, Portugal, Andorra, Gibraltar dan sekitarnya) pada tahun 711 M.
+Thariq bin Ziyad, dikenal dalam sejarah Spanyol sebagai legenda dengan sebutan Taric el Tuerto adalah seorang komandan militer dari dinasti Umayyah yang memimpin penaklukan muslim atas wilayah Al-Andalus (Spanyol, Portugal, Andorra, Gibraltar dan sekitarnya) pada tahun 711 M.
 Musim panas tahun 711 M (92 H), Thariq bin Ziyad berangkat menuju Al-Andalus. Pada tanggal 29 April 711, pasukan Thariq mendarat di Gibraltar (nama Gibraltar berasal dari bahasa Arab, Jabal Tariq yang artinya Gunung Thariq).
 Pasukan Tariq menyerbu wilayah Andalusia dan di musim panas tahun 711 berhasil meraih kemenangan yang menentukan atas kerajaan Visigoth, di mana rajanya, Roderick terbunuh pada tanggal 19 Juli 711 dalam pertempuran Guadalete. Setelah itu, Thariq menjadi gubernur wilayah Andalusia sebelum akhirnya dipanggil pulang ke Damaskus oleh Khalifah Walid I.
 ## Tahun-tahun Awal
@@ -110,7 +110,7 @@ Musa memerintahkan Abdul Aziz bin Musa bin Nushair, anaknya yang lain, untuk men
 ## Pembebasan Kota Sagunto
 Kemudian, Abdul Aziz bin Musa menuju Sagunto. Ia dan pasukannya berhasil membuka gerbang kota.
 ## Pembebasan Kota Murcia
-Abdul Aziz bin Musa menuju Kota Murcia. Theodomir (Arab: Tudmir ) sejauh ini berhasil mempertahankan kotanya dengan baik walau dengan sedikit prajurit. Ia meminta seluruh wanita untuk berpakaian baju besi dan mengangkat busur di puncak-puncak benteng mereka. Ini membuat Abdul Aziz mengira bahwa mereka sedang bertempur melawan pasukan yang sangat banyak.
+Abdul Aziz bin Musa menuju Kota Murcia. Theodomir (Arab: Tudmir) sejauh ini berhasil mempertahankan kotanya dengan baik walau dengan sedikit prajurit. Ia meminta seluruh wanita untuk berpakaian baju besi dan mengangkat busur di puncak-puncak benteng mereka. Ini membuat Abdul Aziz mengira bahwa mereka sedang bertempur melawan pasukan yang sangat banyak.
 Berkat siasat itu, Abdul Aziz pun meminta kesepakatan damai dan Theodomir menyetujuinya. Theodomir diperbolehkan tetap menguasai Murcia dengan hukum yang ditetapkannya asalkan membayar pajak tahunan dalam bentuk uang, biji-bijian, cuka, madu, minyak, dan anggur. Di kemudian hari, kaum Muslim Al-Andalus menyebut tempat itu Bilad Tudmir (Negeri Tudmir). Berikut ini adalah perjanjian antara Theodomir dan Kaum Muslim:
 "[Tudmir] tidak akan:
 - Memberikan perlindungan bagi buronan dan musuh-musuh kita
@@ -158,7 +158,7 @@ Pasukan Thariq berpikir tidak perlu mengejar Pelayo lagi karena ia dan pengikutn
 Awalnya, kondisi hubungan antaragama cukup baik di Visigoth. Namun, semua berubah ketika Dewan Toledo Ketujuh mendeklarasikan sebuah dekret, "Raja tidak akan menoleransi seorang pun yang tidak Katolik dalam kerajaannya". Bangsa Yahudi dipaksa untuk pindah agama menjadi Katolik dan dijadikan budak sementara Kristen Unitarian dianggap bid'ah oleh kerajaan. Perayaan agama seperti Paskah, pelaksanaan hukum makanan, dan pernikahan agamais dilarang. Akhirnya, ribuan orang Yahudi banyak yang kabur ke Pyrennes di barat daya Prancis. Kaum Yahudi adalah kelompok yang paling tersiksa, oleh karena itu saat pasukan Thariq datang, mereka senang karena berarti Visigoth telah runtuh. Mereka juga membantu Thariq membukakan pintu gerbang kota.
 ## Kondisi Setelah Pembebasan
 Terdapat sebuah perjanjian damai yang banyak membicarakan tentang toleransi agama. Teks ini tertanggal 713 M, disusun oleh Abdul Aziz bin Musa dan Theodomir. Berikut adalah teksnya yang berhubungan dengan toleransi agama:
-- " Umat Kristen diperbolehkan untuk tetap mempertahankan gereja-gereja dan biara-biara mereka, demikian pula kaum Yahudi diperbolehkan mempertahankan sinagog-sinagog mereka.. ."
+- " Umat Kristen diperbolehkan untuk tetap mempertahankan gereja-gereja dan biara-biara mereka, demikian pula kaum Yahudi diperbolehkan mempertahankan sinagog-sinagog mereka..."
 - "Komunitas-komunitas Kristen dan Yahudi tetap memegang dan menerapkan hak hukum otonom dalam setiap perselisihan yang tidak melibatkan hak-hak kaum Muslim. Mereka juga mempunyai pemimpin-pemimpin mereka sendiri, uskup-uskup, serta comite (bangsawan yang ditunjuk) untuk mewakili mereka dalam pemerintahan Muslim"
 ## Kasus Meja Sulaiman
 Thariq menemukan Meja Sulaiman di kota Medinat Al-Maida. Namun, Musa meminta Thariq untuk menyerahkan Meja Sulaiman dan seluruh harta rampasan perang kepadanya. Thariq pun memotong salah satu kaki meja dan menyembunyikannya. Saat Musa bertanya soal kaki meja yang hilang, Thariq berkata saat ditemukan memang sudah seperti itu. Musa pun mengklaim ke Al-Walid bahwa ia yang menemukan Meja Sulaiman dan harta rampasan yang lain.
@@ -181,9 +181,9 @@ Setelah beberapa saat menjadi gubernur Al-Andalus, Thariq bin Ziyad dipanggil ke
 - "Saat cahaya kebenaran menyinari Spanyol, realitas otentik negeri ini terungkap dalam alur yang paling terang" (Americo Castro)
 - "Mereka (Visigoth) segera digantikan oleh 'Elang-Elang Arab dan Afrika' yang tidak hanya merebut Semenanjung Iberia dari tangan bangsa Visigoth, tetapi juga mengukir salah satu mozaik terindah dalam peradaban dunia" (Alwi Alatas)
 ## Bacaan lanjutan
-- Alatas, Alwi. 2007. Sang Penakluk Andalusia: Thariq ibn Ziyad dan Musa ibn Nusayr . Zikrul: Jakarta.
-- Coppee, Henry. 1881. History of the Conquest of Spain by the Arab-Moors: With a Sketch of the Civilization which They Achieved, and Imparted to Europe . Little Brown & Company: Boston.
+- Alatas, Alwi. 2007. Sang Penakluk Andalusia: Thariq ibn Ziyad dan Musa ibn Nusayr. Zikrul: Jakarta.
+- Coppee, Henry. 1881. History of the Conquest of Spain by the Arab-Moors: With a Sketch of the Civilization which They Achieved, and Imparted to Europe. Little Brown & Company: Boston.
 - Lewis, David Levering. 2008. The Greatness of Al-Andalus: Ketika Islam Mewarnai Peradaban Barat. Serambi: Jakarta.
-- Thomson, Ahmad dan Muhammad 'Ata' Ur Rahim. 2004. Islam Andalusia: Sejarah Kebangkitan dan Keruntuhan . Gaya Media Pratama: Ciputat.
+- Thomson, Ahmad dan Muhammad 'Ata' Ur Rahim. 2004. Islam Andalusia: Sejarah Kebangkitan dan Keruntuhan. Gaya Media Pratama: Ciputat.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Thariq_bin_Ziyad

@@ -2,7 +2,7 @@
 title: Bloomington, Minnesota
 category: Bloomington, Minnesota
 summary: Bloomington adalah sebuah kota di Kabupaten Hennepin, Minnesota, dan kota suburban di selatan Minneapolis.
-tags: bloomington  minnesota, kota di minnesota, kabupaten hennepin  minnesota, bloomington, minnesota
+tags: bloomington minnesota, kota di minnesota, kabupaten hennepin minnesota, bloomington, minnesota
 ---
 
 Bloomington adalah sebuah kota di Kabupaten Hennepin, Minnesota, dan kota suburban di selatan Minneapolis. Pada 2005, kota ini berpenduduk 84.347, sehingga ia menjadi suburban terbesar dari kota Twin Cities, dan kelima terbesar di negara bagian ini. Di kota ini terdapat pusat perbelanjaan terbesar di Amerika Serikat dan yang paling banyak dikunjungi di dunia, yaitu Mall of America.
@@ -15,7 +15,7 @@ Perairan di kota ini termasuk Sungai Minnesota, Danau Long Meadow, Danau Bush, D
 ## Demografi
 Menurut sensus2 tahun 2000, di kota ini tinggal 85.172 orang, 36.400 kepala keluarga, dan 22.750 keluarga. Kepadatan penduduknya adalah 926,9/km2. Ada 37.104 rumah dengan kepadatan rata-rata 403,8/km2. Dari segi ras, di kota ini terdapat 88,12% warga kulit putih, 3,42% Afrika Amerika, 0,35% Indian, 5,09% Asia, 0,03% warga Pasifik, 1,25% dari ras-ras lainnya, dan 1,72% dari campuran dua atau lebih ras. Hispanik atau Latino dari ras manapun jumlahnya 2,69% dari seluruh populasi.
 Ada 36.400 keluarga dan dari jumlah itu 25,1% mempunyai anak-anak di bawah 18 tahun yang tinggal bersama mereka, 51,2% adalah pasangan suami-istri yang hidup bersama, 8,2% adalah rumah tangga yang dikepalai oleh seorang perempuan tanpa suami, dan 37,5% adalah bukan keluarga. 29,6% dari semua rumah tangga terdiri dari individu dan 9,9% mempunyai seseorang yang tinggal sendirian yang usianya 65 tahun atau lebih. Rata-rata rumah tangga besarnya 2,30 orang dan ukuran keluarga rata-rata adalah 2,87.
-Di kota, jumlah penduduknya tersebar dengan 20,6% di bawah usia 18 tahun, 8,0% dari 18 hingga 24 tahun, 29,4% dari 25 hingga 44 tahun. 26,3% dari 45 hingga 64 tahun, dan 15,7% berusia 65 tahun atau lebih. Usia rata-rata penduduk di sini adalah 40 tahun. Untuk setiap 100 orang perempuan ada 93,4 laki-laki. Untuk setiap 100 orang perempuan berusia 18 dan lebih, ada 90,5 laki-laki .
+Di kota, jumlah penduduknya tersebar dengan 20,6% di bawah usia 18 tahun, 8,0% dari 18 hingga 24 tahun, 29,4% dari 25 hingga 44 tahun. 26,3% dari 45 hingga 64 tahun, dan 15,7% berusia 65 tahun atau lebih. Usia rata-rata penduduk di sini adalah 40 tahun. Untuk setiap 100 orang perempuan ada 93,4 laki-laki. Untuk setiap 100 orang perempuan berusia 18 dan lebih, ada 90,5 laki-laki.
 Median pendapatan untuk satu keluarga di kota ini adalah $54.628, sementara median pendapatan untuk satu keluarga adalah $67.135. Median pendapatan laki-laki adalah $42.924 dibandingkan $32.606 untuk perempuan. Pendapatan per kapita untuk kota ini adalah $29.782. Sekitar 2,3% dari keluarga 4,0% dari seluruh penduduknya berada di bawah garis kemiskinan, termasuk 4,2% dari mereka yang berusia di bawah 18 tahun dan 3,4% dari mereka yang berusia 65 atau lebih.
 ## Statistik penduduk
 Selama 20 tahun dari 1950 hingga 1970, Bloomington mengalami pertumbuhan penduduk yang besar, dengan pertambahan lebih dari 70.000 orang. Pada 1998, jumlah penduduknya mencapai puncaknya dan sejak itu kemudian menurun dengan jumlah orang yang lebih kecil dalam setiap keluarga.

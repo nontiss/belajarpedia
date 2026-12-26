@@ -1,21 +1,21 @@
 ---
 title: Transformator
 category: Reka cipta Hungaria
-summary: Transformator atau trafo (disebut juga pengubah arus ) adalah peralatan listrik yang mengubah bentuk energi listrik menjadi suatu bentuk energi listrik yang lainnya.
-tags: reka cipta hungaria, listrik, komponen elektronik, transformator
+summary: Transformator atau trafo (disebut juga pengubah arus) adalah peralatan listrik yang mengubah bentuk energi listrik menjadi suatu bentuk energi listrik yang lainnya.
+tags: listrik, komponen elektronik, transformator
 ---
 
-Transformator atau trafo (disebut juga pengubah arus ) adalah peralatan listrik yang mengubah bentuk energi listrik menjadi suatu bentuk energi listrik yang lainnya. Nilai tegangan listrik yang dihasilkan oleh transformator ditentukan oleh kebutuhan energi listrik. Jenis transformator meliputi transformator penaik tegangan, transformator penurun tegangan, transformator pengukuran dan transformator elektronik. Transformator dapat dipasang dari satu rangkaian listrik ke yang lain, atau beberapa rangkaian. Arus yang bervariasi dalam setiap kumparan transformator menghasilkan fluks magnet yang bervariasi dalam inti transformator, yang menginduksi gaya gerak listrik yang bervariasi pada kumparan lain yang melilit pada inti yang sama. Energi listrik dapat ditransfer antara kumparan yang terpisah tanpa koneksi logam (konduktif) antara kedua sirkuit. Hukum induksi Faraday, ditemukan pada tahun 1831, menjelaskan efek tegangan yang diinduksi dalam setiap kumparan karena perubahan fluks magnet yang dikelilingi oleh kumparan.
+Transformator atau trafo (disebut juga pengubah arus) adalah peralatan listrik yang mengubah bentuk energi listrik menjadi suatu bentuk energi listrik yang lainnya. Nilai tegangan listrik yang dihasilkan oleh transformator ditentukan oleh kebutuhan energi listrik. Jenis transformator meliputi transformator penaik tegangan, transformator penurun tegangan, transformator pengukuran dan transformator elektronik. Transformator dapat dipasang dari satu rangkaian listrik ke yang lain, atau beberapa rangkaian. Arus yang bervariasi dalam setiap kumparan transformator menghasilkan fluks magnet yang bervariasi dalam inti transformator, yang menginduksi gaya gerak listrik yang bervariasi pada kumparan lain yang melilit pada inti yang sama. Energi listrik dapat ditransfer antara kumparan yang terpisah tanpa koneksi logam (konduktif) antara kedua sirkuit. Hukum induksi Faraday, ditemukan pada tahun 1831, menjelaskan efek tegangan yang diinduksi dalam setiap kumparan karena perubahan fluks magnet yang dikelilingi oleh kumparan.
 Transformer paling umum digunakan untuk meningkatkan tegangan AC rendah pada arus tinggi (transformator step-up) atau mengurangi voltase AC tinggi pada arus rendah (transformator step-down) dalam aplikasi tenaga listrik, dan untuk menyambungkan tahapan sirkuit pemrosesan sinyal. Transformer juga dapat digunakan untuk isolasi, di mana tegangan sama dengan tegangan keluar, dengan kumparan terpisah tidak terikat secara elektrik satu sama lain.
-Sejak penemuan transformator potensial konstan pertama pada tahun 1885, transformer telah menjadi penting untuk transmisi, distribusi, dan pemanfaatan dari alternatif tenaga arus listrik . Berbagai macam desain transformator ditemukan dalam aplikasi daya elektronik dan listrik. Ukuran transformator berkisar dari transformer RF dengan volume kurang dari satu sentimeter kubik, hingga unit dengan berat ratusan ton yang digunakan untuk menghubungkan jaringan listrik.
+Sejak penemuan transformator potensial konstan pertama pada tahun 1885, transformer telah menjadi penting untuk transmisi, distribusi, dan pemanfaatan dari alternatif tenaga arus listrik. Berbagai macam desain transformator ditemukan dalam aplikasi daya elektronik dan listrik. Ukuran transformator berkisar dari transformer RF dengan volume kurang dari satu sentimeter kubik, hingga unit dengan berat ratusan ton yang digunakan untuk menghubungkan jaringan listrik.
 ## Prinsip
 Persamaan transformator ideal
 Menurut hukum induksi Faraday:
-. . . (eq. 1)
-. . . (eq. 2)
-di mana adalah tegangan sesaat, adalah jumlah belokan dalam belitan, dΦ/dt adalah turunan dari fluks magnet Φ melalui satu putaran belitan dari waktu ke waktu ( t ), dan garis bawah P dan S menunjukkan primer dan sekunder.
+... (eq. 1)
+... (eq. 2)
+di mana adalah tegangan sesaat, adalah jumlah belokan dalam belitan, dΦ/dt adalah turunan dari fluks magnet Φ melalui satu putaran belitan dari waktu ke waktu (t), dan garis bawah P dan S menunjukkan primer dan sekunder.
 Menggabungkan rasio persamaan. 1 & eq. 2:
-Rasio menajdi . . . (eq. 3)
+Rasio menajdi... (eq. 3)
 Di mana untuk transformator step-down a> 1, untuk transformator step-up a
 ## Transformator
 Transformator yang ideal adalah tranformator linier teoretis yang lossless dan digabungkan dengan sempurna. Kopling sempurna menyiratkan permeabilitas magnetik inti tak terhingga tinggi dan induktansi berliku dan gaya magnetomotive nol bersih (i.e. i p n p - i s n s = 0).
@@ -25,7 +25,7 @@ Menurut hukum Faraday, karena fluks magnet yang sama melewati belitan primer dan
 Identitas transformator ideal ditunjukkan dalam persamaan. Gambar 5 adalah perkiraan yang masuk akal untuk transformator komersial tipikal, dengan rasio tegangan dan rasio belitan berliku keduanya berbanding terbalik dengan rasio arus yang sesuai.
 Impedansi beban yang dirujuk ke sirkuit primer sama dengan rasio belokan yang dikuadratkan dengan impedans beban sirkit sekunder.
 ## Persamaan EMF transformator
-Jika fluks pada inti murni sinusoidal, hubungan keduanya berliku di antara tegangan rms-nya E rms dari belitan, dan frekuensi suplai f , jumlah belokan N , luas penampang inti a dalam m 2 dan puncak kepadatan fluks magnetik B peak dalam Wb/m 2 atau T (tesla) diberikan oleh persamaan EMF universal:
+Jika fluks pada inti murni sinusoidal, hubungan keduanya berliku di antara tegangan rms-nya E rms dari belitan, dan frekuensi suplai f, jumlah belokan N, luas penampang inti a dalam m 2 dan puncak kepadatan fluks magnetik B peak dalam Wb/m 2 atau T (tesla) diberikan oleh persamaan EMF universal:
 ## Polaritas
 Suatu konvensi titik sering digunakan dalam diagram sirkuit transformator, nameplates atau marka terminal untuk menentukan polaritas relatif dari belitan transformator. Arus sesaat yang meningkat secara positif memasuki ujung ‘titik belitan primer menginduksi tegangan polaritas positif yang keluar dari ujung‘ titik inding belitan sekunder. Transformator tiga fase yang digunakan dalam sistem tenaga listrik akan memiliki papan nama yang menunjukkan hubungan fase antara terminal mereka. Ini mungkin dalam bentuk diagram fasor, atau menggunakan kode alfanumerik untuk menunjukkan jenis koneksi internal (wye atau delta) untuk setiap belitan.
 ## Jenis
@@ -43,16 +43,16 @@ Isolasi inter-turn dari transformator kecil mungkin merupakan lapisan pernis ins
 Transformator yang lebih besar dilengkapi dengan bushing berinsulasi tegangan tinggi yang terbuat dari polimer atau porselen. Bushing besar dapat menjadi struktur yang kompleks karena harus memerlukan pengendalian yang hati-hati terhadap gradien medan listrik tanpa membiarkan oli transformator bocor.
 ## Parameter klasifikasi
 Transformer dapat diklasifikasikan dalam banyak cara, seperti berikut ini:
-- Nilai daya : Dari sebagian kecil volt-ampere (VA) hingga lebih dari seribu MVA.
-- Tugas transformator : Berkelanjutan, waktu singkat, intermiten, periodik, bervariasi.
-- Rentang frekuensi : Frekuensi daya, frekuensi audio, atau frekuensi radio.
-- Kelas tegangan : Dari beberapa volt hingga ratusan kilovolt.
-- Jenis pendingin : Kering atau direndam cairan; didinginkan sendiri, didinginkan udara paksa; didinginkan minyak paksa, pendinginan air.
-- Penerapan : suplai daya, pencocokan impedansi, tegangan keluaran dan stabilisator arus, pulsa, isolasi sirkuit, distribusi daya, penyearah, tungku busur, output amplifier, dll.
-- Bentuk magnetik dasar : Bentuk inti, bentuk pelindung, konsentris, sandwich.
-- Deskriptor transformator konstan-potensial : Step-up, step-down, isolasi.
+- Nilai daya: Dari sebagian kecil volt-ampere (VA) hingga lebih dari seribu MVA.
+- Tugas transformator: Berkelanjutan, waktu singkat, intermiten, periodik, bervariasi.
+- Rentang frekuensi: Frekuensi daya, frekuensi audio, atau frekuensi radio.
+- Kelas tegangan: Dari beberapa volt hingga ratusan kilovolt.
+- Jenis pendingin: Kering atau direndam cairan; didinginkan sendiri, didinginkan udara paksa; didinginkan minyak paksa, pendinginan air.
+- Penerapan: suplai daya, pencocokan impedansi, tegangan keluaran dan stabilisator arus, pulsa, isolasi sirkuit, distribusi daya, penyearah, tungku busur, output amplifier, dll.
+- Bentuk magnetik dasar: Bentuk inti, bentuk pelindung, konsentris, sandwich.
+- Deskriptor transformator konstan-potensial: Step-up, step-down, isolasi.
 - Konfigurasi gulungan umum: Oleh grup vektor IEC, kombinasi dua-belitan dari penetapan fase delta, wye atau star, dan zigzag; autotransfomator, Scott-T
-- Konfigurasi belitan fase-shift rectifier : 2-belitan, 6-pulsa; 3-berliku, 12-pulsa; . . . n-belitan, [n-1]*6-pulsa; poligon; dll ..
+- Konfigurasi belitan fase-shift rectifier: 2-belitan, 6-pulsa; 3-berliku, 12-pulsa;... n-belitan, [n-1]*6-pulsa; poligon; dll..
 ## Pengujian
 Pengujian transformator bertujuan untuk mengetahui karakteristik operasi dari transformator. Paramater yang digunakan untuk mengetahuinya ada empat, yaitu resistansi ekuivalen, reaktansi bocor, konduktansi rugi inti, dan suseptibilitas magnetik. Pengukuran resistansi ekuivalen dan reaktansi bocor didasarkan kepada kumparan primer maupun kumparan sekunder di dalam transformator. Sedangkan pengukuran konduktansi rugi inti berkebalikan dengan resistansi ekuvalen, dan pengukuran suseptibiitas magnetik berkebalikan dengan reaktansi rugi inti. Jenis pengujian yang diberikan kepada empat paramater ini ada dua, yaitu pengujian beban nol dan pengujian hubung singkat.
 ## Efisiensi

@@ -1,11 +1,11 @@
 ---
 title: Ganja
 category: Cannabis
-summary: Ganja atau mariyuana (dari marijuana Ing. ) adalah psikotropika mengandung tetrahidrokanabinol sebagai senyawa kimia utama yang membuat penggunanya mengalami euforia.
-tags: cannabis, ganja
+summary: Ganja atau mariyuana (dari marijuana Ing.) adalah psikotropika mengandung tetrahidrokanabinol sebagai senyawa kimia utama yang membuat penggunanya mengalami euforia.
+tags: ganja
 ---
 
-Ganja atau mariyuana (dari marijuana Ing. ) adalah psikotropika mengandung tetrahidrokanabinol sebagai senyawa kimia utama yang membuat penggunanya mengalami euforia. Selain tetrahidrokanabinol, ganja juga menghasilkan kanabidiol dan kanabinol. Selain 3 kanabinoid tersebut, masih ada 80 hingga 100 kanabinoid lainnya yang terkandung dalam tumbuhan ini. Ganja biasanya dijadikan lintingan untuk diisap supaya efek dari zatnya cepat bereaksi daripada penggunaan dengan cara dicampur dengan makanan atau minuman.
+Ganja atau mariyuana (dari marijuana Ing.) adalah psikotropika mengandung tetrahidrokanabinol sebagai senyawa kimia utama yang membuat penggunanya mengalami euforia. Selain tetrahidrokanabinol, ganja juga menghasilkan kanabidiol dan kanabinol. Selain 3 kanabinoid tersebut, masih ada 80 hingga 100 kanabinoid lainnya yang terkandung dalam tumbuhan ini. Ganja biasanya dijadikan lintingan untuk diisap supaya efek dari zatnya cepat bereaksi daripada penggunaan dengan cara dicampur dengan makanan atau minuman.
 Tanaman semusim ini tingginya dapat mencapai 2 meter. Berdaun menjari dengan bunga jantan dan betina ada di tanaman berbeda (tumbuhan berumah dua). Bunganya kecil-kecil dalam dompolan di ujung ranting. Ganja hanya tumbuh di pegunungan tropis dengan ketinggian di atas 1.000 meter di atas permukaan laut.
 Ganja menjadi simbol budaya hippie yang pernah populer di Amerika Serikat. Hal ini biasanya dilambangkan dengan daun ganja yang berbentuk khas. Selain itu, ganja dan opium juga didengungkan sebagai simbol perlawanan terhadap arus globalisasi yang dipaksakan negara kapitalis terhadap negara berkembang. Di India, sebagian Sadu yang menyembah dewa Siwa menggunakan produk derivatif ganja untuk melakukan ritual penyembahan dengan cara mengisap hasis melalui bong dan minum bhang.
 Sejak 10 Desember 2013, Uruguay melegalkan ganja untuk diperjualbelikan dan dikonsumsi di negara tersebut.

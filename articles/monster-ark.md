@@ -2,7 +2,7 @@
 title: Monster Ark
 category: Film triler
 summary: Monster Ark adalah sebuah film televisi bergenre thriller/sci-fi yang ditayangkan di Sci-Fi Channel pada tanggal 9 Agustus 2008. Film ini disutradarai oleh Declan O'Brien dan Renée O'Connor
-tags: film triler, film berbahasa inggris, film amerika serikat tahun 2008, monster
+tags: film berbahasa inggris, film amerika serikat tahun 2008, monster
 ---
 
 Monster Ark adalah sebuah film televisi bergenre thriller/sci-fi yang ditayangkan di Sci-Fi Channel pada tanggal 9 Agustus 2008. Film ini disutradarai oleh Declan O'Brien dan Renée O'Connor

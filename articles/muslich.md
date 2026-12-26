@@ -2,7 +2,7 @@
 title: Muslich
 category: Pejuang kemerdekaan Indonesia
 summary: K.H. Muslich (Tambaknegara, Rawalo, Banyumas, 1910 - 28 Desember 1998) adalah seorang ulama Indonesia dan tokoh Nahdlatul Ulama, sebuah organisasi Islam di Indonesia.
-tags: pejuang kemerdekaan indonesia, tokoh jawa, tokoh dari kabupaten banyumas, muslich
+tags: tokoh jawa, tokoh dari kabupaten banyumas, muslich
 ---
 
 K.H. Muslich (Tambaknegara, Rawalo, Banyumas, 1910 - 28 Desember 1998) adalah seorang ulama Indonesia dan tokoh Nahdlatul Ulama, sebuah organisasi Islam di Indonesia.

@@ -2,7 +2,7 @@
 title: Masjid Jami Tuhfaturroghibin
 category: Masjid di Kota Banjarmasin
 summary: Masjid Jami' Tuhfaturroghibin atau lebih populer dengan nama Masjid Kanas adalah sebuah masjid bersejarah yang berlokasi di kawasan Alalak Tengah, Banjarmasin, Kalimantan Selatan. Masjid menjadi khas karena terdapat hiasan buah nenas.
-tags: masjid di kota banjarmasin, tempat ibadah di kota banjarmasin, masjid, tuhfaturroghibin
+tags: tempat ibadah di kota banjarmasin, masjid, tuhfaturroghibin
 ---
 
 Masjid Jami' Tuhfaturroghibin atau lebih populer dengan nama Masjid Kanas adalah sebuah masjid bersejarah yang berlokasi di kawasan Alalak Tengah, Banjarmasin, Kalimantan Selatan. Masjid menjadi khas karena terdapat hiasan buah nenas. Lantaran berarsitektur Timur Tengah campur Banjar, sekilas masjid ini mirip Masjid Jami Sungai Jingah. Masjid ini menjadi simbol kebanggaan warga Alalak, warga yang dikenal asli Banjar.

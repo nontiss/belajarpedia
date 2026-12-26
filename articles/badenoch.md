@@ -1,14 +1,14 @@
 ---
 title: Badenoch
 category: Geography of Highland (council area)
-summary: Badenoch ( ; ) is a district of the Scottish Highlands centred on the upper reaches of the River Spey, above Strathspey.
-tags: geography of highland (council area), badenoch and strathspey, badenoch
+summary: Badenoch is a district of the Scottish Highlands centred on the upper reaches of the River Spey, above Strathspey.
+tags: geography of highland, badenoch and strathspey, badenoch
 ---
 
-Badenoch ( ; ) is a district of the Scottish Highlands centred on the upper reaches of the River Spey, above Strathspey. The name Badenoch means the drowned land, with most of the population living close to the River Spey or its tributaries.
+Badenoch is a district of the Scottish Highlands centred on the upper reaches of the River Spey, above Strathspey. The name Badenoch means the drowned land, with most of the population living close to the River Spey or its tributaries.
 The area is bounded on the north by the Monadhliath Mountains, on the east by the Cairngorms and Braemar, on the south by Atholl and the Grampians, and on the west by Lochaber. The capital of Badenoch is Kingussie, although historically Ruthven was the market town, and later site of the British Army's Ruthven Barracks.
 ## Geography
-The somewhat undefined area of Badenoch covers from northeast to southwest and from north to south, comprising . Excepting the strath of the Spey and the great glens, it consists almost entirely of wild mountainous country, many mountains exceeding in height (i.e., Munros), and contains in the deer forests of Alder, Drumochter, Gaick and Feshie, some of the best deer country in the Highlands.
+The somewhat undefined area of Badenoch covers from northeast to southwest and from north to south, comprising. Excepting the strath of the Spey and the great glens, it consists almost entirely of wild mountainous country, many mountains exceeding in height (i.e., Munros), and contains in the deer forests of Alder, Drumochter, Gaick and Feshie, some of the best deer country in the Highlands.
 The principal lochs in Badenoch are Loch Laggan, Loch Insh and Loch Ericht. The River Spey and its numerous tributaries water the district abundantly. South of Loch Insh, the Spey extends into the Insh Marshes.
 Badenoch is within the Cairngorms National Park, and is part of the Badenoch and Strathspey ward of Highland Council.
 ## Population

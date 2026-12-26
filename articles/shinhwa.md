@@ -1,11 +1,11 @@
 ---
 title: Shinhwa
 category: Shinhwa
-summary: Shinhwa ( ) adalah boy band asal Korea Selatan. Grup ini memiliki enam anggota, dan muncul pertama kali pada tanggal 24 Maret 1998. Shinhwa adalah bahasa Korea dari mitologi atau legenda. Shinhwa debut di bawah SM Entertainment.
-tags: shinhwa, grup musik korea selatan, grup musik k-pop
+summary: Shinhwa adalah boy band asal Korea Selatan. Grup ini memiliki enam anggota, dan muncul pertama kali pada tanggal 24 Maret 1998. Shinhwa adalah bahasa Korea dari mitologi atau legenda. Shinhwa debut di bawah SM Entertainment.
+tags: grup musik korea selatan, grup musik k-pop
 ---
 
-Shinhwa ( ) adalah boy band asal Korea Selatan. Grup ini memiliki enam anggota, dan muncul pertama kali pada tanggal 24 Maret 1998. Shinhwa adalah bahasa Korea dari mitologi atau legenda. Shinhwa debut di bawah SM Entertainment. Namun mereka memutuskan pindah agensi setelah kontrak dengan SM Entertainment berakhir.
+Shinhwa adalah boy band asal Korea Selatan. Grup ini memiliki enam anggota, dan muncul pertama kali pada tanggal 24 Maret 1998. Shinhwa adalah bahasa Korea dari mitologi atau legenda. Shinhwa debut di bawah SM Entertainment. Namun mereka memutuskan pindah agensi setelah kontrak dengan SM Entertainment berakhir.
 Keenam member Shinhwa adalah Eric, Minwoo, Dongwan, Hyesung, Junjin, dan Andy.
 ## Sejarah
 ## 1998-1999: Debut

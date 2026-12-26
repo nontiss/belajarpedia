@@ -13,10 +13,10 @@ Batas wilayah Kecamatan Jatisrono adalah sebagai berikut:
 Kecamatan Jatisrono terdiri dari 2 kelurahan dan 15 desa yang dibagi menjadi beberapa dusun / dukuh / lingkungan, yakni sebagai berikut:
 ## Tempat terkenal
 ## Monumen dan Situs Bersejarah
-- Tugu Bintang Pahlawan Jatisrono : Monumen peringatan berbentuk tugu bintang perjuangan ini didirikan pada tanggal 17 Agustus 1960 untuk mengenang heroisme masyarakat dan militer yang gugur dalam mempertahankan kedaulatan NKRI ketika dalam masa agresi militer Belanda 2 di wilayah teritorial Jatisrono.
-- Makam Pahlawan Jatisrono : Kompleks pemakaman lokal khusus tempat peristirahatan terakhir para pejuang, angkatan bersenjata, dan veteran kemerdekaan RI yang gugur atau berjasa di wilayah Jatisrono. Di kompleks pemakaman ini terdapat 8 Makam pahlawan yang gugur dalam memperjuangkan wilayah Jatisrono.
-- Eks Kantor Kawedanan Jatisrono : Bangunan cagar budaya sisa pembagian wilayah Kabupaten Wonogiri masa lampau, di mana Jatisrono sempat menjadi 1 dari 5 distrik pusat administrasi kawedanan sejak era Mangkunegaran.
-- Candi Mas Pasiraman : Sebuah pemandian zaman Mangkunegaran yang lokasinya cukup dekat dengan kantor kawedanan.
+- Tugu Bintang Pahlawan Jatisrono: Monumen peringatan berbentuk tugu bintang perjuangan ini didirikan pada tanggal 17 Agustus 1960 untuk mengenang heroisme masyarakat dan militer yang gugur dalam mempertahankan kedaulatan NKRI ketika dalam masa agresi militer Belanda 2 di wilayah teritorial Jatisrono.
+- Makam Pahlawan Jatisrono: Kompleks pemakaman lokal khusus tempat peristirahatan terakhir para pejuang, angkatan bersenjata, dan veteran kemerdekaan RI yang gugur atau berjasa di wilayah Jatisrono. Di kompleks pemakaman ini terdapat 8 Makam pahlawan yang gugur dalam memperjuangkan wilayah Jatisrono.
+- Eks Kantor Kawedanan Jatisrono: Bangunan cagar budaya sisa pembagian wilayah Kabupaten Wonogiri masa lampau, di mana Jatisrono sempat menjadi 1 dari 5 distrik pusat administrasi kawedanan sejak era Mangkunegaran.
+- Candi Mas Pasiraman: Sebuah pemandian zaman Mangkunegaran yang lokasinya cukup dekat dengan kantor kawedanan.
 ## Lainnya
 - Pasar Jatisrono
 - Terminal Jatisrono

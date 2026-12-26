@@ -2,7 +2,7 @@
 title: Kabupaten Bone Bolango
 category: Kabupaten Bone Bolango
 summary: Kabupaten Bone Bolango adalah sebuah kabupaten di Provinsi Gorontalo, Indonesia. Kabupaten ini merupakan hasil pemekaran Kabupaten Gorontalo tahun 2003.
-tags: kabupaten bone bolango, kabupaten di gorontalo, kabupaten di indonesia, kabupaten, bolango
+tags: kabupaten di gorontalo, kabupaten di indonesia, kabupaten, bolango
 ---
 
 Kabupaten Bone Bolango adalah sebuah kabupaten di Provinsi Gorontalo, Indonesia. Kabupaten ini merupakan hasil pemekaran Kabupaten Gorontalo tahun 2003. Pada waktu dimekarkan, Kabupaten Bone Bolango hanya terdiri atas 4 wilayah kecamatan, yaitu: Bone Pantai, Kabila, Suwawa, dan Tapa.

@@ -1,11 +1,11 @@
 ---
 title: Takwa
 category: Islam
-summary: Takwa ( / ) adalah istilah dalam Islam yang merujuk kepada kepercayaan akan adanya Allah, membenarkannya, dan takut akan Allah.
-tags: islam, takwa
+summary: Takwa (/) adalah istilah dalam Islam yang merujuk kepada kepercayaan akan adanya Allah, membenarkannya, dan takut akan Allah.
+tags: takwa
 ---
 
-Takwa ( / ) adalah istilah dalam Islam yang merujuk kepada kepercayaan akan adanya Allah, membenarkannya, dan takut akan Allah. Istilah ini sering ditemukan dalam Al-Qur'an, Al-Muttaqin ( ) yang merujuk kepada orang-orang yang bertakwa, atau dalam perkataan Ibnu Abbas, "orang-orang yang meyakini (Allah) dengan menjauhkan diri dari perbuatan syirik dan patuh akan segala perintah-Nya."
+Takwa (/) adalah istilah dalam Islam yang merujuk kepada kepercayaan akan adanya Allah, membenarkannya, dan takut akan Allah. Istilah ini sering ditemukan dalam Al-Qur'an, Al-Muttaqin yang merujuk kepada orang-orang yang bertakwa, atau dalam perkataan Ibnu Abbas, "orang-orang yang meyakini (Allah) dengan menjauhkan diri dari perbuatan syirik dan patuh akan segala perintah-Nya."
 ## Penafsiran secara agama
 Menurut Tafsir Ibnu Katsir, arti dasar dari "takwa" adalah menaati Allah dan tidak bermaksiat kepada-Nya. Umar bin Khattab bertanya kepada Ubay bin Ka'ab mengenai takwa. Ubay bertanya, "Pernahkah kamu berjalan di jalan yang penuh dengan duri?" Umar menjawab, "Ya." Ubay bertanya lagi, "Apa yang engkau lakukan?" Umar menjawab, "Aku menggulung lengan bajuku dan berusaha (melintasinya)." Ubay berkata, "Inilah (makna) takwa, melindungi seseorang dari dosa dalam perjalanan kehidupan yang berbahaya sehingga ia mampu melewati jalan itu tanpa terkena dosa."
 ## Dalil

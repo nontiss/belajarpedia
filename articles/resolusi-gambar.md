@@ -2,12 +2,12 @@
 title: Resolusi gambar
 category: Grafika komputer
 summary: Resolusi gambar atau ukuran citra mendeskripsikan tentang banyaknya detail gambar yang tersimpan. Resolusi gambar dapat digunakan untuk mendefinisikan tentang gambar digital (citra), video, dan lain-lain.
-tags: grafika komputer, pengolahan citra, resolusi, gambar
+tags: pengolahan citra, resolusi, gambar
 ---
 
 Resolusi gambar atau ukuran citra mendeskripsikan tentang banyaknya detail gambar yang tersimpan. Resolusi gambar dapat digunakan untuk mendefinisikan tentang gambar digital (citra), video, dan lain-lain.
 Resolusi gambar dapat diukur dengan berbagai macam cara. Pada dasarnya, resolusi mengukur seberapa dekatnya suatu garis dapat dibedakan dengan lainnya.
-Resolusi dapat dinyatakan dalam berbagai macam ukuran, seperti baris per milimeter dan garis per tinggi gambar, atau yang lebih dikenal hanya dengan garis .
+Resolusi dapat dinyatakan dalam berbagai macam ukuran, seperti baris per milimeter dan garis per tinggi gambar, atau yang lebih dikenal hanya dengan garis.
 ## Resolusi dari gambar digital
 Resolusi sering digunakan sebagai jumlah piksel dalam pencitraan digital, walaupun standar Amerika, Jepang, serta internasional jelas melarang penggunaan hal ini, setidaknya untuk bidang kamera digital.
 Sebuah gambar dengan tinggi sejumlah N piksel dan lebar M piksel dapat memiliki resolusi garis yang kurang dari itu. Namun, jika jumlah piksel digunakan sebagai pengukur resolusi, metode yang digunakan adalah mengambil dua buah bilangan bulat yang menunjukkan berapa piksel tinggi gambar tersebut dan berapa piksel lebarnya, kemudian mengalikan angka ini, dan membaginya dengan satu juta untuk mendapatkan angka megapiksel.

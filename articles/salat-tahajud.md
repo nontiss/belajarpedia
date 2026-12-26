@@ -1,11 +1,11 @@
 ---
 title: Salat Tahajud
 category: Salat sunah
-summary: Salat Tahajud ( ) adalah salat sunah muakad yang didirikan pada malam hari atau malam menjelang pagi/ sepertiga malam (dini hari) setelah terjaga dari tidur.
-tags: salat sunah, salat, tahajud
+summary: Salat Tahajud adalah salat sunah muakad yang didirikan pada malam hari atau malam menjelang pagi/ sepertiga malam (dini hari) setelah terjaga dari tidur.
+tags: salat, tahajud
 ---
 
-Salat Tahajud ( ) adalah salat sunah muakad yang didirikan pada malam hari atau malam menjelang pagi/ sepertiga malam (dini hari) setelah terjaga dari tidur. Salat ini bukanlah bagian dari salat lima waktu yang diwajibkan bagi umat Muslim dan dapat dikerjakan sedikitnya dua rakaat dan sebanyak-banyaknya tidak terbatas.
+Salat Tahajud adalah salat sunah muakad yang didirikan pada malam hari atau malam menjelang pagi/ sepertiga malam (dini hari) setelah terjaga dari tidur. Salat ini bukanlah bagian dari salat lima waktu yang diwajibkan bagi umat Muslim dan dapat dikerjakan sedikitnya dua rakaat dan sebanyak-banyaknya tidak terbatas.
 ## Bukti dalam al-Qur'an
 Pada mula-mula, salat ini diwajibkan oleh Allah, pada firmannya di Surah Al-Muzzammil ayat 2:
 Namun, setelah turunnya ayat 20 dalam surah ini, Allah meringankannya sebagai sunah. Dalam karyanya yang terkenal, Fiqh As-Sunnah, Sayyid Sabiq Sheikh menguraikan tentang salat tahajjud sebagai berikut:
@@ -14,7 +14,7 @@ Perintah ini secara khusus ditujukan kepada Muhammad, tetapi juga mengacu kepada
 Selain itu, melakukan salat Tahajud teratur memenuhi syarat sebagai salah satu dari orang-orang benar dan seseorang yang mendapatkan karunia dan kemurahan Allah. Dalam memuji mereka yang melakukan salat malam, Allah berfirman:
 ## Dalam hadis
 Selain ayat-ayat al-Qur'an, hadis juga menjelaskan keutamaan salat Tahajud:
-Dalam beragam riwayat hadis, salat ini juga disebut sebagai Qiyamul Layl (berdiri [pada waktu] malam), Ṣ alatul Layl (salat malam), dan Tahajjud .
+Dalam beragam riwayat hadis, salat ini juga disebut sebagai Qiyamul Layl (berdiri [pada waktu] malam), Ṣ alatul Layl (salat malam), dan Tahajjud.
 ## Waktu
 Tahajud dilakukan setelah bangun tidur pada waktu malam. Tahajud dapat didirikan saat sepertiga malam awal, tengah, maupun akhir, tetapi dasarnya didirikan setelah mendirikan salat wajib Isyak. Ibnu Hajar mengatakan sebagai berikut:
 "Waktu terbaik mendirikan tahajud adalah sepertiga malam terakhir." (Abu Hurairah: Fiqh)

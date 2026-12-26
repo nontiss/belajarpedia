@@ -2,7 +2,7 @@
 title: Subduksi
 category: Geologi
 summary: Subduksi adalah proses geologi wilayah kerak bumi di mana terdapat pada batas dua lempeng tektonik litosfer, lempeng dengan kerak samudra yang lebih tipis menunjam ke bawah lempeng yang dengan kerak benua yang lebih tebal secara konvergen.
-tags: geologi, tektonika lempeng, proses geologis, subduksi
+tags: tektonika lempeng, proses geologis, subduksi
 ---
 
 Subduksi adalah proses geologi wilayah kerak bumi di mana terdapat pada batas dua lempeng tektonik litosfer, lempeng dengan kerak samudra yang lebih tipis menunjam ke bawah lempeng yang dengan kerak benua yang lebih tebal secara konvergen. Zona subduksi dapat terjadi baik antara dua lempeng benua, antar dua lempeng samudra maupun antara lempeng benua dan samudra. Kerak samudra biasanya tenggelam ke dalam mantel di bawah kerak benua yang lebih ringan. Penghancuran kerak samudra akibat subduksi dapat membentuk kerak benua. Akibat perbedaan massa jenis antara kedua jenis lempeng tersebut, satu lempeng yang lebih ringan harus naik di atas yang lain, memaksa lempeng yang lebih berat ke bawah mantel. Lempeng tersebut masuk ke dalam magma dan akhirnya meleleh seluruhnya. Perbedaan densitas ini dapat terjadi karena perbedaan komposisi, umur, jenis batuan penyusun lempeng bumi. Zona subduksi adalah area di mana dua lempeng bertemu yang membentuk deretan gunung berapi dan gempa bumi. Daerah pertemuan antarlempeng di lokasi zona subduksi disebut sebagai Gempa bumi berdorongan besar, atau sebuah megathrust.

@@ -1,11 +1,11 @@
 ---
 title: Kawin
 category: Seks
-summary: Dalam biologi, kawin (untuk proses kejadiannya disebut perkawinan ) adalah proses pemaduan dan penggabungan sifat-sifat genetika untuk mewariskan ciri-ciri suatu spesies agar tetap lestari (disebut reproduksi).
-tags: seks, biologi, biologi perkembangan, kawin
+summary: Dalam biologi, kawin (untuk proses kejadiannya disebut perkawinan) adalah proses pemaduan dan penggabungan sifat-sifat genetika untuk mewariskan ciri-ciri suatu spesies agar tetap lestari (disebut reproduksi).
+tags: biologi, biologi perkembangan, kawin
 ---
 
-Dalam biologi, kawin (untuk proses kejadiannya disebut perkawinan ) adalah proses pemaduan dan penggabungan sifat-sifat genetika untuk mewariskan ciri-ciri suatu spesies agar tetap lestari (disebut reproduksi). Proses ini sering kali menghasilkan dimorfisme seksual dalam suatu spesies sehingga dikenal adanya jenis kelamin jantan dan betina. Karena dalam perkembangan terbentuk pula sel-sel yang terspesialisasi berdasarkan tipe seksual, dikenalkan istilah sel kelamin (gametosit). Pada jantan biasanya disebut sel sperma (spermatozoid), dan pada betina disebut sebagai sel telur (ovum).
+Dalam biologi, kawin (untuk proses kejadiannya disebut perkawinan) adalah proses pemaduan dan penggabungan sifat-sifat genetika untuk mewariskan ciri-ciri suatu spesies agar tetap lestari (disebut reproduksi). Proses ini sering kali menghasilkan dimorfisme seksual dalam suatu spesies sehingga dikenal adanya jenis kelamin jantan dan betina. Karena dalam perkembangan terbentuk pula sel-sel yang terspesialisasi berdasarkan tipe seksual, dikenalkan istilah sel kelamin (gametosit). Pada jantan biasanya disebut sel sperma (spermatozoid), dan pada betina disebut sebagai sel telur (ovum).
 Reproduksi yang memerlukan tahap perkawinan dikatakan sebagai reproduksi seksual, sedangkan yang tidak memerlukan proses ini disebut sebagai reproduksi aseksual, reproduksi somatik, atau reproduksi vegetatif.
 ## Hewan
 Perkawinan pada hewan-hewan primitif atau berada pada posisi filogenetik dasar biasanya tidak melibatkan kopulasi. Sepasang individu yang kawin meletakkan telur-telur di suatu tempat dan kemudian dibuahi dengan spermatozoa. Perkembangan lebih lanjut ada spesies yang mengembangkan kantung untuk melindungi telur-telur yang dikeluarkan.

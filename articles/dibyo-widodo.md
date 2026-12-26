@@ -1,11 +1,11 @@
 ---
 title: Dibyo Widodo
 category: Kepala Kepolisian Negara Republik Indonesia
-summary: Jenderal Polisi (Purn.) Dr. Drs. Dibyo Widodo ( ) adalah perwira tinggi Kepolisian Negara Republik Indonesia yang menjabat sebagai Kepala Staf Angkatan Kepolisian Republik Indonesia (Kapolri) antara 1996 dan 1998.
-tags: kepala kepolisian negara republik indonesia, tokoh jawa, tokoh dari kabupaten banyumas, dibyo, widodo
+summary: Jenderal Polisi (Purn.) Dr. Drs. Dibyo Widodo adalah perwira tinggi Kepolisian Negara Republik Indonesia yang menjabat sebagai Kepala Staf Angkatan Kepolisian Republik Indonesia (Kapolri) antara 1996 dan 1998.
+tags: tokoh jawa, tokoh dari kabupaten banyumas, dibyo, widodo
 ---
 
-Jenderal Polisi (Purn.) Dr. Drs. Dibyo Widodo ( ) adalah perwira tinggi Kepolisian Negara Republik Indonesia yang menjabat sebagai Kepala Staf Angkatan Kepolisian Republik Indonesia (Kapolri) antara 1996 dan 1998. Di masa kepemimpinannya digelar pemekaran Polda di 27 Provinsi, pemilihan umum 1997 dan terjadi kerusuhan Mei 1998 yang berujung pada pengunduran diri Presiden Soeharto dan peralihan kekuasaan kepada wakilnya, B. J. Habibie.
+Jenderal Polisi (Purn.) Dr. Drs. Dibyo Widodo adalah perwira tinggi Kepolisian Negara Republik Indonesia yang menjabat sebagai Kepala Staf Angkatan Kepolisian Republik Indonesia (Kapolri) antara 1996 dan 1998. Di masa kepemimpinannya digelar pemekaran Polda di 27 Provinsi, pemilihan umum 1997 dan terjadi kerusuhan Mei 1998 yang berujung pada pengunduran diri Presiden Soeharto dan peralihan kekuasaan kepada wakilnya, B. J. Habibie.
 ## Profil
 Jenderal Dibyo Widodo lahir di Purwokerto dari pasangan Soekardi dan Toerniati Sukardi. Ia merupakan anak pertama. Ia mengenyam bangku pendidikan hingga SMA pada tahun 1965 dan melanjutkan ke Akademi Kepolisian. Ia menikah dengan Dewi Purnomo Aryanti dan memiliki 3 anak serta 9 cucu.
 ## Karier

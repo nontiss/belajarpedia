@@ -1,11 +1,11 @@
 ---
 title: Nursultan Nazarbayev
 category: Nursultan Nazarbayev
-summary: Nursultan Nazarbayev atau memiliki nama lengkap Nursultan Abishuly Nazarbayev (bahasa Kazakh: Нұрсұлтан Әбішұлы Назарбаев; Nūrsūltan Ábıshūly Nazarbaev ) (lahir 6 Juli 1940) adalah presiden pertama Kazakhstan sejak bubarnya Uni Soviet dan k
-tags: nursultan nazarbayev, kelahiran 1940, politikus partai komunis kazakhstan, nursultan, nazarbayev
+summary: Nursultan Nazarbayev atau memiliki nama lengkap Nursultan Abishuly Nazarbayev (bahasa Kazakh: Нұрсұлтан Әбішұлы Назарбаев; Nūrsūltan Ábıshūly Nazarbaev) (lahir 6 Juli 1940) adalah presiden pertama Kazakhstan sejak bubarnya Uni Soviet dan k
+tags: kelahiran 1940, politikus partai komunis kazakhstan, nursultan, nazarbayev
 ---
 
-Nursultan Nazarbayev atau memiliki nama lengkap Nursultan Abishuly Nazarbayev (bahasa Kazakh: Нұрсұлтан Әбішұлы Назарбаев; Nūrsūltan Ábıshūly Nazarbaev ) (lahir 6 Juli 1940) adalah presiden pertama Kazakhstan sejak bubarnya Uni Soviet dan kemerdekaan negara itu pada tahun 1991 hingga pengunduran dirinya pada 2019.
+Nursultan Nazarbayev atau memiliki nama lengkap Nursultan Abishuly Nazarbayev (bahasa Kazakh: Нұрсұлтан Әбішұлы Назарбаев; Nūrsūltan Ábıshūly Nazarbaev) (lahir 6 Juli 1940) adalah presiden pertama Kazakhstan sejak bubarnya Uni Soviet dan kemerdekaan negara itu pada tahun 1991 hingga pengunduran dirinya pada 2019.
 Ia memimpin wilayah itu sejak tahun 1989 dan berlanjut hingga setelah Kazakhstan memisahkan diri dari Uni Soviet tahun 1990. Ia juga menjabat sebagai Ketua Dewan Menteri RSS Kazakhstan (1984-1989) dan Sekretaris Pertama Partai Komunis Kazakhstan (1989-1991).
 Di bawah kepemimpinan Mikhail Gorbachev, status Kazakhstan diubah menjadi Republik Soviet Sosialis Kazakh. Pernikahannya dengan Sara Alpysovna Nazarbayeva membuahkan tiga anak perempuan, yaitu Dariga, Dinara, dan Aliya. Ia memindahkan ibu kota administrasi pemerintahan dari Almaty ke Astana.
 Semula, ia dipilih hanya untuk menjabat selama empat tahun. Pada tahun 1998, ia mengeluarkan dekret yang membuatnya tetap berkuasa hingga sekurang-kurangnya 7 tahun ke depan. Ia mengambil kebijakan jalur seimbang, yaitu pro-barat sambil berupaya mempertahankan dukungan dari Rusia.

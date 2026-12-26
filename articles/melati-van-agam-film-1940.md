@@ -2,7 +2,7 @@
 title: Melati van Agam (film 1940)
 category: Film Hindia Belanda
 summary: Melati van Agam adalah film romansa tahun 1940 yang disutradarai Tan Tjoei Hock dan diproduseri The Teng Chun. Dibintangi S. Soekarti dan A.B. Rachman, film ini mengisahkan sepasang kekasih muda bernama Norma dan Idrus.
-tags: film hindia belanda, film berbahasa melayu, film yang disutradarai tan tjoei hock, melati
+tags: film berbahasa melayu, film yang disutradarai tan tjoei hock, melati
 ---
 
 Melati van Agam adalah film romansa tahun 1940 yang disutradarai Tan Tjoei Hock dan diproduseri The Teng Chun. Dibintangi S. Soekarti dan A.B. Rachman, film ini mengisahkan sepasang kekasih muda bernama Norma dan Idrus. Film ini diduga hilang.

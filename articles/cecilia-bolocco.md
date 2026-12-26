@@ -1,12 +1,12 @@
 ---
 title: Cecilia Bolocco
 category: Peserta Miss Universe 1987
-summary: Cecilia Bolocco ( ) adalah seorang entertainer, presenter televisi dan ratu kecantikan Chili yang menyandang gelar Miss Universe pada tahun 1987.
-tags: peserta miss universe 1987, pemenang miss universe, tokoh chili, cecilia, bolocco
+summary: Cecilia Bolocco adalah seorang entertainer, presenter televisi dan ratu kecantikan Chili yang menyandang gelar Miss Universe pada tahun 1987.
+tags: pemenang miss universe, tokoh chili, cecilia, bolocco
 ---
 
-Cecilia Bolocco ( ) adalah seorang entertainer, presenter televisi dan ratu kecantikan Chili yang menyandang gelar Miss Universe pada tahun 1987.
-Ia bekerja sebagai jurnalis pada edisi bahasa Spanyol dari CNN, pada Telemundo dan pada berbagai program untuk televisi Chili dan ia berperan dalam telenovela Morelia .
+Cecilia Bolocco adalah seorang entertainer, presenter televisi dan ratu kecantikan Chili yang menyandang gelar Miss Universe pada tahun 1987.
+Ia bekerja sebagai jurnalis pada edisi bahasa Spanyol dari CNN, pada Telemundo dan pada berbagai program untuk televisi Chili dan ia berperan dalam telenovela Morelia.
 Antara tahun 2001 dan 2011, ia menikah dengan mantan presiden Argentina, Carlos Menem.
 ## Kehidupan awal
 Bolocco lahir di Santiago, Chili dari pasangan Enzo Bolocco Cintolesi, pengusaha, dan Rose Marie Fonck Assler. Dia belajar di sekolah dasar dan menengah di Santiago College. Dia kemudian menjalani studi di bidang Teknik Sipil selama satu tahun di Universitas Santiago de Chile, sebelum keluar untuk mengejar studi Desain Kostum di Institut INCA-CEA.

@@ -2,7 +2,7 @@
 title: Insiden Alastlogo
 category: Indonesia dalam tahun 2007
 summary: Insiden Alastlogo adalah peristiwa penembakan oleh Marinir TNI AL terhadap warga petani pada tanggal 30 Mei 2007 di Desa Alastlogo, Kecamatan Lekok, Kabupaten Pasuruan, Jawa Timur. Peristiwa ini dipicu sengketa tanah seluas 539 hektare.
-tags: indonesia dalam tahun 2007, pelanggaran hak asasi manusia, sejarah jawa timur, insiden, alastlogo
+tags: pelanggaran hak asasi manusia, sejarah jawa timur, insiden, alastlogo
 ---
 
 Insiden Alastlogo adalah peristiwa penembakan oleh Marinir TNI AL terhadap warga petani pada tanggal 30 Mei 2007 di Desa Alastlogo, Kecamatan Lekok, Kabupaten Pasuruan, Jawa Timur. Peristiwa ini dipicu sengketa tanah seluas 539 hektare.
@@ -18,7 +18,7 @@ Bupati Pasuruan Jusbakir yang datang ke Desa Alas Tlogo bersama Panglima Kodam V
 Menurut Komandan Korps Marinir Mayor Jenderal Safzen Noerdin, kejadian berawal saat 13 personel yang dipimpin Letnan Satu (Mar) Budi Santoso berpatroli selepas apel pagi, sekitar pukul 08.00. Anggota tersebut membawa 10 senjata laras panjang dan dua senjata laras pendek, sedangkan pemimpin regu tidak membawa senjata. Sekitar pukul 09.30, regu patroli melintas Desa Alas Tlogo yang terdapat kerumunan warga seperti hendak berunjuk rasa. Letnan Budi meminta warga mengurungkan niat unjuk rasa.
 Namun, sekitar 10 menit kemudian muncul massa dengan membawa celurit, kayu, dan batu. Massa tampak beringas, berteriak-teriak, dan menyerang. Sebanyak lima anggota patroli pun terluka. Menghadapi situasi tidak terkontrol itu, anggota Marinir menembakkan senjata ke atas sebagai peringatan. "Tapi, ada yang meminta warga untuk tidak takut. Jangan takut, itu peluru hampa, peluru bohongan,serang terus," kata Safzen menirukan teriakan warga.
 Untuk menunjukkan peluru yang digunakan adalah peluru tajam, senjata ditembakkan ke tanah. "Mungkin ada peluru recoset yang kena batu dan memantul terkena warga. Setelah ada warga yang terkena, warga mundur dan anggota segera melapor ke markas. Marinir jelas dalam posisi membela diri," tutur Safzen yang didampingi Komandan Pasukan Marinir I Brigadir Jenderal Mar Arief Suherman dan Komandan Komando Latihan Marinir Kolonel Dedi Suhendar.
-Akibat peristiwa tersebut Komandan Pusat Latihan Tempur Grati pada 31 Mei 2007 ini diganti dari Mayor (Mar) Husni Sukarwo kepada Mayor (Mar) Ludi Prasetyo . Semua personelnya, sekitar 140 orang, diperintahkan tetap berada dalam kesatriaan agar tidak menyulut konflik baru. Ke-13 personel yang berpatroli Rabu dan terlibat insiden dengan warga juga diperiksa.
+Akibat peristiwa tersebut Komandan Pusat Latihan Tempur Grati pada 31 Mei 2007 ini diganti dari Mayor (Mar) Husni Sukarwo kepada Mayor (Mar) Ludi Prasetyo. Semua personelnya, sekitar 140 orang, diperintahkan tetap berada dalam kesatriaan agar tidak menyulut konflik baru. Ke-13 personel yang berpatroli Rabu dan terlibat insiden dengan warga juga diperiksa.
 Seminggu kemudian giliran Komandan Korps Marinir (Dankomar) yang diganti. Mayjen (Mar) Safzen Noerdin digantikan Mayjen (Mar) Nono Sampono di Bumi Marinir Cilandak, Jaksel, pada hari Rabu 6 Juni 2007.
 ## Korban
 ## Warga
@@ -26,7 +26,7 @@ Empat warga tewas dan 8 warga mengalami luka tembak. Keempat korban tewas terseb
 Korban yang terluka tembak sebanyak delapan orang, tiga di antaranya dirujuk ke RSSA karena lukanya parah yakni Khoirul (bocah berusia 4 tahun), Rohman (23), dan Erwanto (18). Lima lainnya luka ringan, Tosan (30), Nasum (34), Rohman (29), Kampung Misdi (40), dan Satikun (47).
 Keempat korban meninggal semuanya dibawa ke RSSA Malang, tetapi masih ada korban luka lainnya yang dibawa ke Puskesmas Grati dan RS Soedarsono, Pasuruan.
 ## Marinir
-Lima personel Marinir yang berpatroli terluka. Mereka adalah Kopral Dua Mar Warsim , Kopral Dua Mar Helmi , Sersan Dua Mar Abdurahman , Prajurit Satu Mar Suyatno , dan Prajurit Kepala Mar Sariman .
+Lima personel Marinir yang berpatroli terluka. Mereka adalah Kopral Dua Mar Warsim, Kopral Dua Mar Helmi, Sersan Dua Mar Abdurahman, Prajurit Satu Mar Suyatno, dan Prajurit Kepala Mar Sariman.
 ## Wartawan
 Sebanyak empat wartawan yang hendak meliput pemblokadean jalan sempat dipukuli. Menurut Anas Muslimin, salah seorang wartawan, keempat wartawan itu adalah kontributor Trans TV Irsa Priyongko, kontributor Metro TV Krisna, wartawan Radar Bromo Zaenal Arif, dan kontributor SCTV Jandi Ari. Irsa dipukul punggungnya dengan kayu sedangkan Krisna kakinya keseleo setelah terjatuh menghindari konflik.
 ## Anggota marinir yang terlibat

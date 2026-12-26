@@ -2,7 +2,7 @@
 title: Kereta api Gajayana
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Gajayana merupakan layanan kereta api penumpang kelas eksekutif & luxury yang dioperasikan oleh PT Kereta Api Indonesia (Persero) untuk melayani relasi Malang–Gambir melalui lintas selatan Pulau Jawa.
-tags: kereta api penumpang bernama di indonesia, kereta api eksekutif, kereta, gajayana
+tags: kereta api eksekutif, kereta, gajayana
 ---
 
 Kereta api Gajayana merupakan layanan kereta api penumpang kelas eksekutif & luxury yang dioperasikan oleh PT Kereta Api Indonesia (Persero) untuk melayani relasi Malang–Gambir melalui lintas selatan Pulau Jawa. Perjalanan kereta api ini menempuh jarak 905 km dalam waktu sekitar 12 jam 13 menit dan kereta api ini merupakan rute dengan jarak tempuh terpanjang di jalur selatan Jawa.
@@ -11,10 +11,10 @@ Nama Gajayana berasal dari nama yang diambil dari gelar raja Kerajaan Kanjuruhan
 ## Sejarah
 Kereta api Gajayana pertama kali beroperasi pada 28 Oktober 1999 yang bertepatan dengan Hari Sumpah Pemuda ke-71, dengan dua layanan kelas, yaitu kelas eksekutif dan bisnis. Kereta kelas bisnis yang digunakan saat itu merupakan limpahan dari rangkaian kereta api Turangga—kereta api Turangga mendapat rangkaian baru dari PT INKA sehingga ia melayani kelas bisnis dan eksekutif pada tahun yang sama.
 Sejak Oktober 2008, kereta api Gajayana sempat beroperasi menggunakan rangkaian kereta eksekutif hasil penyehatan dari PT INKA, sebelum menggunakan rangkaian kereta keluaran tahun 2009—rangkaian kereta hasil penyehatan tersebut sempat digunakan untuk pengoperasian kereta api Bangunkarta.
-Saat ini, kereta api Gajayana beroperasi menggunakan rangkaian kereta kelas eksekutif stainless steel New Generation 2025, sedangkan rangkaian kereta lama (buatan 2009 dan 2016/2017 dan 2018) dimutasi ke depo kereta lain, seperti Solo Balapan (SLO) dan Purwokerto (PWT) , dan Jakarta Kota (JAKK), kecuali kereta pembangkit dan kereta makan. Sejak 26 Mei 2019, Kereta api Gajayana melayani kelas luxury .
+Saat ini, kereta api Gajayana beroperasi menggunakan rangkaian kereta kelas eksekutif stainless steel New Generation 2025, sedangkan rangkaian kereta lama (buatan 2009 dan 2016/2017 dan 2018) dimutasi ke depo kereta lain, seperti Solo Balapan (SLO) dan Purwokerto (PWT), dan Jakarta Kota (JAKK), kecuali kereta pembangkit dan kereta makan. Sejak 26 Mei 2019, Kereta api Gajayana melayani kelas luxury.
 ## Rangkaian kereta api
-Kereta api Gajayana membawa kereta penumpang kelas eksekutif dan luxury .
-Pada kelas luxury , kereta api Gajayana menggunakan kereta luxury generasi kedua. Kelas kereta ini memiliki kapasitas 26 tempat duduk untuk penumpang dengan formasi 2-1. Arah kursi dapat diatur mengikuti arah perjalanan kereta api dan dapat direbahkan hingga 140 derajat. Berbeda dengan kelas eksekutif, kelas luxury yang digunakan oleh kereta api Gajayana memiliki penyandar kaki dan televisi pada tiap kursinya.
+Kereta api Gajayana membawa kereta penumpang kelas eksekutif dan luxury.
+Pada kelas luxury, kereta api Gajayana menggunakan kereta luxury generasi kedua. Kelas kereta ini memiliki kapasitas 26 tempat duduk untuk penumpang dengan formasi 2-1. Arah kursi dapat diatur mengikuti arah perjalanan kereta api dan dapat direbahkan hingga 140 derajat. Berbeda dengan kelas eksekutif, kelas luxury yang digunakan oleh kereta api Gajayana memiliki penyandar kaki dan televisi pada tiap kursinya.
 Per 1 Juni 2023, kereta api Gajayana menggunakan rangkaian yang dikelola oleh Depo Induk Malang. Tiap rangkaian ini memiliki kapasitas 426 tempat duduk yang terdiri dari 8 kereta eksekutif New dan 1 kereta luxury generasi 2, tidak termasuk tempat duduk di kereta makan.
 Mulai 19 Desember 2023, Kereta api Gajayana sudah menggunakan rangkaian kereta eksekutif baja nirkarat yang merupakan lungsuran dari Kereta api Argo Lawu dan Kereta api Argo Dwipangga, yang kini Kereta api Argo Lawu dan Argo Dwipangga sudah mendapatkan rangkaian baja nirkarat generasi terbaru buatan PT INKA Madiun tahun 2023, sedangkan bekas rangkaian kereta ini dimutasi ke Depo Kereta Jakarta Kota untuk Kereta api Pandalungan.
 Setiba di Jakarta, rangkaian kereta api Gajayana ini akan dipakai untuk layanan kereta api Parahyangan dengan relasi Gambir–Bandung dan sebaliknya.

@@ -2,7 +2,7 @@
 title: Aset lancar
 category: Prinsip akuntansi yang berlaku umum
 summary: Aset lancar atau aktiva lancar adalah aset yang masa penggunaannya hanya dalam jangka waktu yang singkat. Masa pakai aset lancar yang umum adalah kurang dari satu tahun.
-tags: prinsip akuntansi yang berlaku umum, manajemen keuangan, laporan keuangan, lancar
+tags: manajemen keuangan, laporan keuangan, lancar
 ---
 
 Aset lancar atau aktiva lancar adalah aset yang masa penggunaannya hanya dalam jangka waktu yang singkat. Masa pakai aset lancar yang umum adalah kurang dari satu tahun. Aset lancar umumnya terdiri dari kas, sekuritas, piutang, persediaan, pembayaran di muka, dan pendapatan. Laporan posisi keuangan atau neraca selalu menyajikan informasi tentang aset lancar dan komponen-komponennya.
@@ -31,7 +31,7 @@ Pengukuran kecepatan perusahaan dalam mengubah aset lancar menjadi penjualan dap
 ## Perencanaan likuiditas
 Jumlah aset lancar perlu diketahui agar perusahaan dapat menerencanakan tingkat likuiditasnya. Aset lancar dianalisis untuk mengetahui kebutuhan utama terhadap likuiditas. Dalam analisis, aset lancar menjadi pembanding terhadap kebutuhan utama tersebut.
 ## Bacaan lanjutan
-- James Wilson & John Campbell, Controllership: The Work of the Managerial Accountant . Wiley Trans. ISBN 0-471-05711-8
-- Suwartoyo dan Bambang Kussriyanto, Teknik Manajemen Keuangan , Pustaka Binaman Pressindo.
+- James Wilson & John Campbell, Controllership: The Work of the Managerial Accountant. Wiley Trans. ISBN 0-471-05711-8
+- Suwartoyo dan Bambang Kussriyanto, Teknik Manajemen Keuangan, Pustaka Binaman Pressindo.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Aset_lancar

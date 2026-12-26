@@ -1,11 +1,11 @@
 ---
 title: Yang Hao (dinasti Sui)
 category: Kematian 618
-summary: Yang Hao (Hanzi: 杨浩, ?-618), Pangeran Qin, adalah pangeran Dinasti Sui yang diangkat sebagai kaisar boneka oleh Jenderal Yuwen Huaji setelah kudeta berdarah yang menewaskan pamannya, Kaisar Yang dari Sui.
-tags: kematian 618, tokoh dinasti sui, tokoh yang dibunuh, dinasti
+summary: Yang Hao (Hanzi: 杨浩,?-618), Pangeran Qin, adalah pangeran Dinasti Sui yang diangkat sebagai kaisar boneka oleh Jenderal Yuwen Huaji setelah kudeta berdarah yang menewaskan pamannya, Kaisar Yang dari Sui.
+tags: tokoh dinasti sui, tokoh yang dibunuh, dinasti
 ---
 
-Yang Hao (Hanzi: 杨浩, ?-618), Pangeran Qin, adalah pangeran Dinasti Sui yang diangkat sebagai kaisar boneka oleh Jenderal Yuwen Huaji setelah kudeta berdarah yang menewaskan pamannya, Kaisar Yang dari Sui. Belakangan ia dibunuh oleh Yuwen yang lalu mengangkat dirinya sebagai kaisar.
+Yang Hao (Hanzi: 杨浩,?-618), Pangeran Qin, adalah pangeran Dinasti Sui yang diangkat sebagai kaisar boneka oleh Jenderal Yuwen Huaji setelah kudeta berdarah yang menewaskan pamannya, Kaisar Yang dari Sui. Belakangan ia dibunuh oleh Yuwen yang lalu mengangkat dirinya sebagai kaisar.
 ## Latar belakang
 Yang Hao adalah cucu Kaisar Wen, sang pendiri Dinasti Sui. Ayahnya bernama Yang Jun dan ibunya adalah Putri Cui. Pada tahun 957, Putri Cui meracuni suaminya dengan melon beracun karena cemburu ia lebih menyayangi selirnya. Yang Jun pun jatuh sakit keracunan, ia harus meninggalkan posnya di Bingzhou (sekarang Taiyuan, Shanxi) ke ibu kota Chang’an (sekarang Xi'an, Shaanxi) untuk menjalani pengobatan. Setelah diagnosis, perbuatan Putri Cui akhirnya terkuak. Kaisar Wen menceraikannya dari suaminya dan memulangkan ke rumah kakaknya, Cui Hongdu, belakangan ia dipaksa bunuh diri.
 Yang Jun tidak pernah sembuh sepenuhnya, ia meninggal tahun 600. Karena dosa Putri Cui, Kaisar Wen menyatakan Yang Hao dan adiknya, Yang Dan, tidak pantas mewarisi gelar kebangsawanan ayahnya. Keduanya bahkan dilarang menghadiri pemakaman ayah mereka, sebagai gantinya Kaisar Wen memerintahkan para bawahan Yang Jun bertindak sebagai pengiring menuju pemakamannya.

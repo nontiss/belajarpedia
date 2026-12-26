@@ -2,7 +2,7 @@
 title: Pondok Pesantren Al-Islam
 category: Pesantren di Indonesia
 summary: Pondok Pesantren Al-Islam adalah sebuah pesantren yang berkedudukan di desa Joresan kecamatan Mlarak kabupaten Ponorogo. Didirikan pada tahun 1966 oleh MWC NU Mlarak.
-tags: pesantren di indonesia, pesantren di jawa timur, pesantren di ponorogo, pondok, pesantren
+tags: pesantren di jawa timur, pesantren di ponorogo, pondok, pesantren
 ---
 
 Pondok Pesantren Al-Islam adalah sebuah pesantren yang berkedudukan di desa Joresan kecamatan Mlarak kabupaten Ponorogo. Didirikan pada tahun 1966 oleh MWC NU Mlarak. Memiliki unit pendidikan Madrasah Tsanawiyah (setingkat SMP), Madrasah Aliyah (setingkat SMA), dan Sekolah Menengah Kejuruan.

@@ -2,7 +2,7 @@
 title: Ekonomi makro
 category: Ekonomi makro
 summary: Ekonomi makro atau makroekonomi adalah studi tentang ekonomi secara keseluruhan. Makroekonomi menjelaskan perubahan ekonomi yang memengaruhi banyak masyarakat, perusahaan, dan pasar.
-tags: ekonomi makro, wikipediawan yang bergabung bulan september 2010, ekonomi, makro
+tags: wikipediawan yang bergabung bulan september 2010, ekonomi, makro
 ---
 
 Ekonomi makro atau makroekonomi adalah studi tentang ekonomi secara keseluruhan. Makroekonomi menjelaskan perubahan ekonomi yang memengaruhi banyak masyarakat, perusahaan, dan pasar. Ekonomi makro dapat digunakan untuk menganalisis cara terbaik untuk memengaruhi target-target kebijaksanaan seperti pertumbuhan ekonomi, stabilitas harga, tenaga kerja dan pencapaian keseimbangan neraca yang berkesinambungan.

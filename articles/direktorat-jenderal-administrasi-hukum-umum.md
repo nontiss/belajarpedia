@@ -1,11 +1,11 @@
 ---
 title: Direktorat Jenderal Administrasi Hukum Umum
 category: Direktorat jenderal kementerian Indonesia
-summary: Direktorat Jenderal Administrasi Hukum Umum (disingkat Ditjen AHU ) adalah unit organisasi di lingkungan Kementerian Hukum yang berada di bawah dan bertanggung jawab kepada Menteri Hukum.
-tags: direktorat jenderal kementerian indonesia, kementerian hukum indonesia, direktorat, jenderal, administrasi
+summary: Direktorat Jenderal Administrasi Hukum Umum (disingkat Ditjen AHU) adalah unit organisasi di lingkungan Kementerian Hukum yang berada di bawah dan bertanggung jawab kepada Menteri Hukum.
+tags: kementerian hukum indonesia, direktorat, jenderal, administrasi
 ---
 
-Direktorat Jenderal Administrasi Hukum Umum (disingkat Ditjen AHU ) adalah unit organisasi di lingkungan Kementerian Hukum yang berada di bawah dan bertanggung jawab kepada Menteri Hukum. Ditjen AHU dipimpin oleh seorang Direktur Jenderal dan mempunyai tugas menyelenggarakan perumusan dan pelaksanaan kebijakan di bidang pelayanan administrasi hukum umum sesuai dengan ketentuan peraturan perundang-undangan.
+Direktorat Jenderal Administrasi Hukum Umum (disingkat Ditjen AHU) adalah unit organisasi di lingkungan Kementerian Hukum yang berada di bawah dan bertanggung jawab kepada Menteri Hukum. Ditjen AHU dipimpin oleh seorang Direktur Jenderal dan mempunyai tugas menyelenggarakan perumusan dan pelaksanaan kebijakan di bidang pelayanan administrasi hukum umum sesuai dengan ketentuan peraturan perundang-undangan.
 Layanan Ditjen AHU diselenggarakan antara lain melalui AHU Online, yaitu sistem pelayanan publik berbasis elektronik yang diselenggarakan oleh Ditjen AHU. Ditjen AHU juga membawahi lima Balai Harta Peninggalan (BHP) sebagai unit pelaksana teknis.
 ## Tugas dan fungsi
 Dalam melaksanakan tugasnya, Ditjen AHU menyelenggarakan fungsi perumusan kebijakan, pelaksanaan kebijakan, pemberian bimbingan teknis, serta pemantauan, analisis, evaluasi, dan pelaporan. Fungsi itu meliputi bidang badan usaha, hukum perdata, hukum pidana dan grasi, amnesti, abolisi, rehabilitasi, daktiloskopi, penyidik pegawai negeri sipil, otoritas pusat dan hukum internasional, hukum tata negara, status kewarganegaraan dan pewarganegaraan, partai politik, serta teknologi informasi administrasi hukum umum. Ditjen AHU juga melaksanakan administrasi direktorat jenderal dan fungsi lain yang diberikan oleh Menteri. Menurut JDIH BPK, pencabutan itu mengenai ketentuan yang mengatur unit organisasi Kementerian dalam peraturan tersebut.

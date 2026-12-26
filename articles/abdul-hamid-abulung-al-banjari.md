@@ -2,7 +2,7 @@
 title: Abdul Hamid Abulung al-Banjari
 category: Ulama sufi
 summary: Syekh Abdul Hamid Al-Banjari atau lebih dikenal dengan Datu Abulung adalah salah satu ulama Banjar yang berpengaruh pada masanya. Beliau juga yang pernah menggemparkan Kalimantan dengan paham Wahdatul Wujud.
-tags: ulama sufi, datuk-datuk di kalimantan, ulama banjar, abdul, hamid
+tags: datuk-datuk di kalimantan, ulama banjar, abdul, hamid
 ---
 
 Syekh Abdul Hamid Al-Banjari atau lebih dikenal dengan Datu Abulung adalah salah satu ulama Banjar yang berpengaruh pada masanya. Beliau juga yang pernah menggemparkan Kalimantan dengan paham Wahdatul Wujud. Ia dihukum mati oleh keputusan Sultan Tahmidillah, atas pertimbangan Syekh Muhammad Arsyad al-Banjari yang waktu itu menjabat sebagai mufti besar.

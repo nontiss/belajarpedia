@@ -2,7 +2,7 @@
 title: Surya (surat kabar)
 category: Tribun Network
 summary: Harian Surya adalah surat kabar harian yang terbit di Surabaya, Jawa Timur sejak 10 November 1989. Sebelumnya terbit dalam format majalah. Kini, Harian Surya terbit 24 halaman dan fokus melayani pembaca di Jawa Timur.
-tags: tribun network, surat kabar di surabaya, surya, surat, kabar
+tags: surat kabar di surabaya, surya, surat, kabar
 ---
 
 Harian Surya adalah surat kabar harian yang terbit di Surabaya, Jawa Timur sejak 10 November 1989. Sebelumnya terbit dalam format majalah. Kini, Harian Surya terbit 24 halaman dan fokus melayani pembaca di Jawa Timur. Meski media berbasis kertas, Surya juga serius mengembangkan divisi pemberitaan online.

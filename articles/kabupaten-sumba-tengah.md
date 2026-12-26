@@ -2,7 +2,7 @@
 title: Kabupaten Sumba Tengah
 category: Kabupaten Sumba Tengah
 summary: Kabupaten Sumba Tengah adalah kabupaten di Provinsi Nusa Tenggara Timur, Indonesia. Ibu kotanya berada di Waibakul. Kabupaten ini adalah pemekaran dari Kabupaten Sumba Barat.
-tags: kabupaten sumba tengah, kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, sumba
+tags: kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, sumba
 ---
 
 Kabupaten Sumba Tengah adalah kabupaten di Provinsi Nusa Tenggara Timur, Indonesia. Ibu kotanya berada di Waibakul. Kabupaten ini adalah pemekaran dari Kabupaten Sumba Barat. Peresmian kabupaten ini dilakukan pada tanggal 22 Mei 2007 oleh penjabat pemerintah provinsi Nusa Tenggara Timur, Bayang Amahu. Pada akhir tahun 2024, jumlah penduduk Sumba Tengah sebanyak 92.138 jiwa.
@@ -13,7 +13,7 @@ Batas-batas wilayah Kabupaten Sumba Tengah adalah sebagai berikut:
 ## Topografi
 Bagian utara dan selatan wilayah Kabupaten Sumba Tengah merupakan pesisir meliputi Kecamatan Katikutana Selatan, Kecamatan Mamboro dan Kecamatan Umbu Ratu Nggay. Sedangkan bagian tengah berupa perbukitan dan dataran tinggi. Wilayahnya berada di ketinggian antara 0-900 meter di atas permukaan air laut (Mdpl) dengan puncak tertingginya berada di Gunung Taculur (913 mdpl). Hampir sebagian wilayahnya memiliki kemiringan lahan 14°-40° dengan kemiringan ke arah utara. Seperti wilayah Pulau Sumba pada umumnya, jenis tanah dan batuan di Kabupaten Sumba Tengah didominasi oleh tanah mediteran serta batuan jenis batu gamping.
 ## Iklim dan Hidrologi
-Kabupaten Sumba Tengah beriklim sabana tropis ( Aw ) dengan dua musim yaitu musim kemarau dan musim hujan. Iklimnya tergolong kering dengan curah hujan rendah karena hanya 5 bulan yaitu Januari sampai dengan April dan Desember yang keadaannya relatif basah. Sedangkan 7 bulan sisanya relatif kering dan gersang. Meski demikian, Kabupaten Sumba Tengah memiliki sungai-sungai maupun sumber-sumber mata air yang cukup. Sungai yang melewati wilayah Kabupaten Sumba Tengah di antaranya adalah Sungai Labariri, Bewi dan Pamalar. Sebagian besar sungai-sungai besar di wilayah ini mengalir ke utara.
+Kabupaten Sumba Tengah beriklim sabana tropis (Aw) dengan dua musim yaitu musim kemarau dan musim hujan. Iklimnya tergolong kering dengan curah hujan rendah karena hanya 5 bulan yaitu Januari sampai dengan April dan Desember yang keadaannya relatif basah. Sedangkan 7 bulan sisanya relatif kering dan gersang. Meski demikian, Kabupaten Sumba Tengah memiliki sungai-sungai maupun sumber-sumber mata air yang cukup. Sungai yang melewati wilayah Kabupaten Sumba Tengah di antaranya adalah Sungai Labariri, Bewi dan Pamalar. Sebagian besar sungai-sungai besar di wilayah ini mengalir ke utara.
 ## Pemerintahan
 ## Kepala daerah
 Pada pemilihan umum bupati Sumba Tengah 2024, pasangan Paulus Limu dan Marthinus Umbu Djoka menjadi pemenang. Mereka dilantik oleh Presiden Prabowo Subianto pada 20 Februari 2025 di Istana Negara Jakarta.

@@ -2,10 +2,10 @@
 title: Es cendol
 category: Minuman Indonesia
 summary: adalah minuman yang terbuat dari tepung beras dan sebagainya yang dibentuk dengan penyaring, kemudian dicampur dengan air gula dan santan.
-tags: minuman indonesia, minuman dingin, jajanan jalanan di indonesia, cendol
+tags: minuman dingin, jajanan jalanan di indonesia, cendol
 ---
 
-adalah minuman yang terbuat dari tepung beras dan sebagainya yang dibentuk dengan penyaring, kemudian dicampur dengan air gula dan santan. Cendol merupakan minuman penutup es manis yang mengandung tetesan tepung beras hijau, santan, dan sirop gula aren. Es Cendol berasal dari Jawa , Indonesia dan merambah ke negara-negara Asia Tenggara lainnya seperti Brunei Darussalam, Filipina, Kamboja, Malaysia, Singapura, Thailand hingga Vietnam.
+adalah minuman yang terbuat dari tepung beras dan sebagainya yang dibentuk dengan penyaring, kemudian dicampur dengan air gula dan santan. Cendol merupakan minuman penutup es manis yang mengandung tetesan tepung beras hijau, santan, dan sirop gula aren. Es Cendol berasal dari Jawa, Indonesia dan merambah ke negara-negara Asia Tenggara lainnya seperti Brunei Darussalam, Filipina, Kamboja, Malaysia, Singapura, Thailand hingga Vietnam.
 Es Cendol sebagai minuman tradisional khas Jawa yang memiliki rasa manis dan gurih ini, merupakan inovasi dari dawet yang ditemukan oleh orang-orang Jawa, di sekitar abad 9 hingga awal abad 10. Pada awalnya terbuat dari tepung hunkue, tetapi kini cendol terbuat dari tepung beras, disajikan dengan es parut serta gula merah cair dan santan.
 Nama "Cendol" berasal dari serapan bahasa Jawa "Cèndhol".
 Pada saat membuat cendol, tepung beras diolah dengan diberi pewarna hijau dan dicetak melalui alat khusus, sehingga berbentuk buliran. Pewarna yang digunakan awalnya adalah pewarna alami dari daun pandan, tetapi saat ini telah digunakan pewarna makanan buatan. Es cendol merambah hingga ke Penang Malaysia, cendol dibuat dengan cara mengayak kukusan tepung beras yang diwarnai dengan daun suji sehingga diperoleh bentuk bulat lonjong yang lancip di ujungnya. Di penang, minum cendol disebut 'nyendol'.

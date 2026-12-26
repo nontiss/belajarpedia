@@ -1,11 +1,11 @@
 ---
 title: Assaat
 category: Politikus Minangkabau
-summary: Assaat Datuk Mudo ( ) adalah seorang politikus dan pejuang kemerdekaan Indonesia. Ia pernah dipercaya sebagai pemangku sementara jabatan Presiden Republik Indonesia periode 27 Desember 1949–15 Agustus 1950 pada masa pemerintahan Republik In
-tags: politikus minangkabau, tokoh sumatera barat, cerdik pandai minangkabau, assaat
+summary: Assaat Datuk Mudo adalah seorang politikus dan pejuang kemerdekaan Indonesia. Ia pernah dipercaya sebagai pemangku sementara jabatan Presiden Republik Indonesia periode 27 Desember 1949–15 Agustus 1950 pada masa pemerintahan Republik In
+tags: tokoh sumatera barat, cerdik pandai minangkabau, assaat
 ---
 
-Assaat Datuk Mudo ( ) adalah seorang politikus dan pejuang kemerdekaan Indonesia. Ia pernah dipercaya sebagai pemangku sementara jabatan Presiden Republik Indonesia periode 27 Desember 1949–15 Agustus 1950 pada masa pemerintahan Republik Indonesia Serikat yang berkedudukan di Yogyakarta.
+Assaat Datuk Mudo adalah seorang politikus dan pejuang kemerdekaan Indonesia. Ia pernah dipercaya sebagai pemangku sementara jabatan Presiden Republik Indonesia periode 27 Desember 1949–15 Agustus 1950 pada masa pemerintahan Republik Indonesia Serikat yang berkedudukan di Yogyakarta.
 ## Kehidupan
 ## Pendidikan dan praktik advokat
 Assaat mula belajar di Perguruan Adabiah dan MULO di Padang.

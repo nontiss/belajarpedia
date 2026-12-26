@@ -1,11 +1,11 @@
 ---
 title: Dana alokasi umum
 category: Pemerintahan daerah di Indonesia
-summary: Dana Alokasi Umum ( DAU ) adalah sejumlah dana yang harus dialokasikan Pemerintah Pusat kepada setiap Daerah Otonom (Provinsi/Kabupaten/Kota) di Indonesia setiap tahunnya sebagai dana pembangunan.
-tags: pemerintahan daerah di indonesia, keuangan pemerintahan indonesia, anggaran pendapatan dan belanja daerah, alokasi
+summary: Dana Alokasi Umum (DAU) adalah sejumlah dana yang harus dialokasikan Pemerintah Pusat kepada setiap Daerah Otonom (Provinsi/Kabupaten/Kota) di Indonesia setiap tahunnya sebagai dana pembangunan.
+tags: keuangan pemerintahan indonesia, anggaran pendapatan dan belanja daerah, alokasi
 ---
 
-Dana Alokasi Umum ( DAU ) adalah sejumlah dana yang harus dialokasikan Pemerintah Pusat kepada setiap Daerah Otonom (Provinsi/Kabupaten/Kota) di Indonesia setiap tahunnya sebagai dana pembangunan. DAU merupakan salah satu komponen belanja pada APBN, dan menjadi salah satu komponen pendapatan pada APBD. Dana Alokasi Umum (DAU) dialokasikan untuk provinsi dan kabupaten/kota. Jumlah keseluruhan DAU ditetapkan sekurang-kurangnya 26% dari Pendapatan Dalam Negeri Neto dan ditetapkan dalam APBN. Proporsi DAU antara provinsi dan kabupaten/kota dihitung dari perbandingan antara bobot urusan pemerintahan yang menjadi kewenangan provinsi dan kabupaten/kota. Dalam hal penentuan proporsi dimaksud belum dapat dihitung secara kuantitatif, maka proporsi DAU antara provinsi dan kabupaten/kota ditetapkan dengan imbangan 10% dan 90%.
+Dana Alokasi Umum (DAU) adalah sejumlah dana yang harus dialokasikan Pemerintah Pusat kepada setiap Daerah Otonom (Provinsi/Kabupaten/Kota) di Indonesia setiap tahunnya sebagai dana pembangunan. DAU merupakan salah satu komponen belanja pada APBN, dan menjadi salah satu komponen pendapatan pada APBD. Dana Alokasi Umum (DAU) dialokasikan untuk provinsi dan kabupaten/kota. Jumlah keseluruhan DAU ditetapkan sekurang-kurangnya 26% dari Pendapatan Dalam Negeri Neto dan ditetapkan dalam APBN. Proporsi DAU antara provinsi dan kabupaten/kota dihitung dari perbandingan antara bobot urusan pemerintahan yang menjadi kewenangan provinsi dan kabupaten/kota. Dalam hal penentuan proporsi dimaksud belum dapat dihitung secara kuantitatif, maka proporsi DAU antara provinsi dan kabupaten/kota ditetapkan dengan imbangan 10% dan 90%.
 ## Mekanisme Pengalokasian
 ## Formula dan Penghitungan Alokasi DAU
 Dewan Pertimbangan Otonomi Daerah (DPOD) memberikan pertimbangan atas rancangan kebijakan formula dan perhitungan DAU kepada Presiden sebelum penyampaian Nota Keuangan dan RAPBN tahun anggaran berikutnya. Menteri Keuangan kemudian melakukan perumusan formula dan penghitungan alokasi DAU dengan memperhatikan pertimbangan DPOD dimaksud. Formula dan perhitungan DAU disampaikan oleh Menteri Keuangan sebagai bahan penyusunan RAPBN.
@@ -28,11 +28,11 @@ Secara Umum DAU terdiri dari:
 - Dana Alokasi Umum untuk Daerah Provinsi
 - Dana Alokasi Umum untuk Daerah Kabupaten/Kota
 ## Rumusan Formulasi DAU
-Persentase Pembagian DAU antara Provinsi dan Kabupaten/Kota adalah 10% dari total DAU Nasional dialokasikan kepada Provinsi dan 90% dari total DAU Nasional dialokasikan kepada Kabupaten/Kota. Perhitungan besaran DAU secara nasional adalah minimal 26% dari Pendapatan Dalam Negeri Netto ( PDN Netto ). PDN Netto adalah Pendapatan Dalam Negeri dikurangi dengan Bagi Hasil yang diberikan Pusat kepada Daerah. Besaran alokasi DAU per daerah dihitung menggunakan rumus/formulasi yang tertuang dalam Undang-Undang Nomor 33 Tahun 2004 dan Peraturan Pemerintah Nomor 55 Tahun 2005.
+Persentase Pembagian DAU antara Provinsi dan Kabupaten/Kota adalah 10% dari total DAU Nasional dialokasikan kepada Provinsi dan 90% dari total DAU Nasional dialokasikan kepada Kabupaten/Kota. Perhitungan besaran DAU secara nasional adalah minimal 26% dari Pendapatan Dalam Negeri Netto (PDN Netto). PDN Netto adalah Pendapatan Dalam Negeri dikurangi dengan Bagi Hasil yang diberikan Pusat kepada Daerah. Besaran alokasi DAU per daerah dihitung menggunakan rumus/formulasi yang tertuang dalam Undang-Undang Nomor 33 Tahun 2004 dan Peraturan Pemerintah Nomor 55 Tahun 2005.
 Rumusan Formula DAU adalah sebagai berikut:
-- DAU = Alokasi Dasar ( AD ) + Celah Fiskal ( CF )
+- DAU = Alokasi Dasar (AD) + Celah Fiskal (CF)
 - AD = Proyeksi Belanja Gaji Pegawai Negeri Sipil Daerah (PNSD) dalam setahun kedepan
-- CF = Kebutuhan Fiskal ( KbF ) - Kapasitas Fiskal ( KpF )
+- CF = Kebutuhan Fiskal (KbF) - Kapasitas Fiskal (KpF)
 - KbF = Total Belanja Daerah (TBD) x (% Jumlah Penduduk) + (% Luas Wilayah) + (% Invers Indeks Pembangunan Manusia (IPM)) + (% Indeks Kemahalan Konstruksi (IKK)) + (% Pendapatan Domestik Regional Bruto)
 - KpF = (% Pendapatan Asli Daerah) + (% Dana Bagi Hasil)
 Jumlah Dana Alokasi Umum setiap tahun ditentukan berdasarkan Keputusan Presiden. Setiap Provinsi/Kabupaten/Kota berhak menerima DAU dengan besaran yang tidak sama. Daerah dimungkinkan mendapatkan DAU lebih besar atau lebih kecil atau sama dengan DAU tahun sebelumnya. Bahkan di beberapa daerah yang memiliki Kapasitas Fiskal sangat besar dimungkinkan untuk tidak mendapat DAU (DAU = 0)

@@ -1,11 +1,11 @@
 ---
 title: Michael Faraday
 category: Michael Faraday
-summary: Michael Faraday ( ) ialah ilmuwan Inggris yang mendapat julukan "Bapak Listrik", karena berkat usahanya listrik menjadi teknologi yang banyak gunanya.
-tags: michael faraday, fisikawan inggris, otodidak, michael, faraday
+summary: Michael Faraday ialah ilmuwan Inggris yang mendapat julukan "Bapak Listrik", karena berkat usahanya listrik menjadi teknologi yang banyak gunanya.
+tags: fisikawan inggris, otodidak, michael, faraday
 ---
 
-Michael Faraday ( ) ialah ilmuwan Inggris yang mendapat julukan "Bapak Listrik", karena berkat usahanya listrik menjadi teknologi yang banyak gunanya. Ia mempelajari berbagai bidang ilmu pengetahuan, termasuk elektromagnetisme dan elektrokimia. Dia juga menemukan alat yang nantinya menjadi pembakar Bunsen, yang digunakan hampir di seluruh laboratorium sains sebagai sumber panas yang praktis.
+Michael Faraday ialah ilmuwan Inggris yang mendapat julukan "Bapak Listrik", karena berkat usahanya listrik menjadi teknologi yang banyak gunanya. Ia mempelajari berbagai bidang ilmu pengetahuan, termasuk elektromagnetisme dan elektrokimia. Dia juga menemukan alat yang nantinya menjadi pembakar Bunsen, yang digunakan hampir di seluruh laboratorium sains sebagai sumber panas yang praktis.
 Efek magnetisme menuntunnya menemukan ide-ide yang menjadi dasar teori medan magnet. Ia banyak memberi ceramah untuk memopulerkan ilmu pengetahuan pada masyarakat umum. Pendekatan rasionalnya dalam mengembangkan teori dan menganalisis hasilnya amat mengagumkan.
 ## Masa Kecil
 Michael Faraday dilahirkan di Newington Butts, London, Britania Raya. Keluarganya pindah ke London pada musim dingin tahun 1790. Dan pada musim semi tahun itu, Faraday dilahirkan. Faraday adalah anak ketiga dari 4 bersaudara yang hanya sedikit mengenyam pendidikan formal. Pada usia 14 tahun, ia magang sebagai penjual dan penjilid buku. Selama tujuh tahun bekerja sebagai penjual dan penjilid buku, beliau mendapatkan banyak kesempatan untuk membaca banyak buku dan pada masa inilah ia mengembangkan rasa keingintahuannya pada sains.

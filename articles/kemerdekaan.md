@@ -2,7 +2,7 @@
 title: Kemerdekaan
 category: Politik
 summary: Kemerdekaan merupakan keadaan suatu bangsa atau negara yang pemerintahannya diatur oleh bangsanya sendiri tanpa intervensi pihak asing. Kemerdekaan suatu negara erat kaitannya dengan kedaulatan terhadap wilayah teritorial negara.
-tags: politik, nasionalisme, kemerdekaan
+tags: nasionalisme, kemerdekaan
 ---
 
 Kemerdekaan merupakan keadaan suatu bangsa atau negara yang pemerintahannya diatur oleh bangsanya sendiri tanpa intervensi pihak asing. Kemerdekaan suatu negara erat kaitannya dengan kedaulatan terhadap wilayah teritorial negara.

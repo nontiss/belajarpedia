@@ -2,7 +2,7 @@
 title: Meteorologi
 category: Meteorologi
 summary: Meteorologi atau ilmu cuaca adalah cabang dari ilmu atmosfer yang mencakup kimia atmosfer dan fisika atmosfer, dengan fokus utama berada pada ilmu prakiraan cuaca.
-tags: meteorologi, fisika terapan, oseanografi
+tags: fisika terapan, oseanografi
 ---
 
 Meteorologi atau ilmu cuaca adalah cabang dari ilmu atmosfer yang mencakup kimia atmosfer dan fisika atmosfer, dengan fokus utama berada pada ilmu prakiraan cuaca. Studi di bidang ini telah dilakukan selama ribuan tahun meski kemajuan yang signifikan baru terjadi pada abad ke-18. Pada abad ke-19, sebuah gebrakan besar terjadi setelah pengamatan terkoordinasi yang dilakukan lintas negara. Setelah pengembangan komputer di pertengahan abad ke-20, prakiraan cuaca dapat dilakukan.
@@ -10,7 +10,7 @@ Fenomena meteorologi juga bagian dari aktivitas cuaca yang dapat diamati dan dij
 ## Secara Etimologi
 Meteorologi, klimatologi, fisika atmosfer, dan kimia atmosfer adalah subdisiplin sains atmosfer. Meteorologi dan hidrologi membentuk bidang interdisipliner hidrometeorologi. Meteorologi memiliki banyak aplikasi di berbagai bidang, seperti militer, produksi energi, transportasi, pertanian, dan konstruksi. Peramalan cuaca dibuat dengan mengumpulkan data kuantitatif mengenai kondisi terkini dari atmosfer menggunakan pemahaman ilmiah dari proses atmosfer untuk memproyeksikan bagaimana atomsfer berubah.
 Dulu peramalan cuaca amat bergantung pada perubahan tekanan udara, kondisi cuaca terkini, dan kondisi langit, permodelan cuaca kini digunakan untuk menentukan kondisi pada masa depan.
-Terdapat keragaman penggunaan ramalan cuaca. Peringatan cuaca menjadi penting karena digunakan untuk melindungi nyawa dan properti milik masyarakat. Peramalan berdasarkan temperatur dan presipitasi penting bagi pertanian, dan juga kepada pedagang komoditas di stock market . Peramalan temperatur digunakan perusahaan utilitas (misalnya suplayer gas, listrik) untuk menentukan jumlah permintaan konsumen yang akan datang. Dalam kehidupan sehari-hari, peramalan cuaca menentukan apa yang akan dipakai orang ketika itu (payung, jaket, ban rantai, dan sebagainya).
+Terdapat keragaman penggunaan ramalan cuaca. Peringatan cuaca menjadi penting karena digunakan untuk melindungi nyawa dan properti milik masyarakat. Peramalan berdasarkan temperatur dan presipitasi penting bagi pertanian, dan juga kepada pedagang komoditas di stock market. Peramalan temperatur digunakan perusahaan utilitas (misalnya suplayer gas, listrik) untuk menentukan jumlah permintaan konsumen yang akan datang. Dalam kehidupan sehari-hari, peramalan cuaca menentukan apa yang akan dipakai orang ketika itu (payung, jaket, ban rantai, dan sebagainya).
 ## Meteorologi penerbangan
 Meteorologi penerbangan berhubungan dengan dampak cuaca pada lalu lintas udara. Meteorologi penerbangan penting bagi kru penerbangan untuk memahami implikasi dari cuaca untuk rencana penerbangan dan pesawat mereka.
 ## Meteorologi pertanian

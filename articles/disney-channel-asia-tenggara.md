@@ -2,7 +2,7 @@
 title: Disney Channel (Asia Tenggara)
 category: Disney Channel
 summary: Disney Channel adalah saluran televisi berbayar anak-anak yang berskala pan-Asia, dimiliki dan dioperasikan oleh The Walt Disney Company Southeast Asia.
-tags: disney channel, children's television channels in the asia pacific, english-language television stations in singapore, disney, channel
+tags: children's television channels in the asia pacific, english-language television stations in singapore, disney, channel
 ---
 
 Disney Channel adalah saluran televisi berbayar anak-anak yang berskala pan-Asia, dimiliki dan dioperasikan oleh The Walt Disney Company Southeast Asia.
@@ -46,9 +46,9 @@ Disney Channel Asia mulai menggunakan sebagian elemen rebranding "Social Media" 
 Disney Junior adalah saluran televisi prasekolah 24 jam, dan saluran saudara Disney Channel, yang ditujukan untuk anak-anak dan balita berusia 2â€“7 tahun. Awalnya diluncurkan sebagai blok pagi di Disney Channel dengan nama Playhouse Disney pada tahun 2000; Malaysia, Brunei, Thailand, antara tahun 2004 dan 2005.
 Pada 11 Juli 2011, Playhouse Disney berganti nama menjadi Disney Junior, baik untuk blok pagi maupun saluran televisi itu sendiri. Blok tersebut dihentikan pada 31 Juli 2018, sedangkan saluran televisinya sepenuhnya ditutup di kawasan ini pada 1 Oktober 2021 bersama Disney Channel; kecuali Singapura dan Malaysia, yang sudah lebih dulu ditutup pada 1 Juni 2020 dan 1 Januari 2021.
 ## Disney XD
-Disney XD adalah saluran televisi Asia Tenggara yang ditujukan untuk anak-anak yang lebih besar dan remaja berusia 6â€“15 tahun. Saluran ini diluncurkan pada 15 September 2012 di Malaysia, 16 Maret 2013 di Singapura, 19 Oktober 2013 di Indonesia dan Thailand, dan 31 Mei 2014 di Filipina, . Saluran ini ditutup pada 1 Januari 2021, kecuali Singapura yang sudah lebih dulu ditutup pada 1 Juni 2020.
+Disney XD adalah saluran televisi Asia Tenggara yang ditujukan untuk anak-anak yang lebih besar dan remaja berusia 6â€“15 tahun. Saluran ini diluncurkan pada 15 September 2012 di Malaysia, 16 Maret 2013 di Singapura, 19 Oktober 2013 di Indonesia dan Thailand, dan 31 Mei 2014 di Filipina,. Saluran ini ditutup pada 1 Januari 2021, kecuali Singapura yang sudah lebih dulu ditutup pada 1 Juni 2020.
 ## Pemrograman
-Saat peluncuran, saluran ini menampilkan film-film perdana seperti The Lion King II: Simba's Pride , Sleeping Beauty , Mary Poppins , Hercules , George of the Jungle , The Parent Trap , dan versi live action dari 101 Dalmatians , termasuk serial The Wonderful World of Disney . Juga menampilkan serial televisi Amerika seperti Hercules The Series , Timon and Pumbaa , Bear in the Big Blue House , dan The New Adventures of Winnie the Pooh , serta serial drama anak-anak Crash Zone dan Flash Forward . Saluran ini juga memiliki konten lokal, dengan Disney Buzz ( Studio Disney ), dan blok pagi Playhouse Disney (Disney Junior).
+Saat peluncuran, saluran ini menampilkan film-film perdana seperti The Lion King II: Simba's Pride, Sleeping Beauty, Mary Poppins, Hercules, George of the Jungle, The Parent Trap, dan versi live action dari 101 Dalmatians, termasuk serial The Wonderful World of Disney. Juga menampilkan serial televisi Amerika seperti Hercules The Series, Timon and Pumbaa, Bear in the Big Blue House, dan The New Adventures of Winnie the Pooh, serta serial drama anak-anak Crash Zone dan Flash Forward. Saluran ini juga memiliki konten lokal, dengan Disney Buzz (Studio Disney), dan blok pagi Playhouse Disney (Disney Junior).
 ## Blok Pemrograman
 ## Terkini
 ## Movies Unlimited
@@ -57,7 +57,7 @@ Saat peluncuran, saluran ini menampilkan film-film perdana seperti The Lion King
 ## Monstober
 "Monstober" adalah blok pemrograman Halloween dengan maraton spesial setiap Oktober. Berakhir pada tahun 2020.
 ## Disney Junior
-"Disney Junior" adalah blok pagi anak-anak prasekolah di Disney Channel, dimulai saat peluncuran tahun 2000 dengan nama "Playhouse Disney" . Diubah nama menjadi "Disney Junior on Disney Channel" pada 11 Juli 2011 dan dihentikan pada 31 Juli 2018.
+"Disney Junior" adalah blok pagi anak-anak prasekolah di Disney Channel, dimulai saat peluncuran tahun 2000 dengan nama "Playhouse Disney". Diubah nama menjadi "Disney Junior on Disney Channel" pada 11 Juli 2011 dan dihentikan pada 31 Juli 2018.
 ## Disney Channel Movie
 "Disney Channel Movie" adalah blok pemrograman berorientasi film di Disney Channel dari tahun 2005 hingga 2021, menggantikan The Wonderful World of Disney.
 ## The Wonderful World of Disney

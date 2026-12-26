@@ -2,7 +2,7 @@
 title: ESCP Business School
 category: Sekolah bisnis
 summary: ESCP Business School adalah sebuah sekolah bisnis Eropa yang memiliki kampus di Paris, London, Berlin, Madrid, dan Torino. Sekolah yang didirikan pada tahun 1819 ini merupakan sekolah bisnis tertua di dunia.
-tags: sekolah bisnis, business, school
+tags: business, school
 ---
 
 ESCP Business School adalah sebuah sekolah bisnis Eropa yang memiliki kampus di Paris, London, Berlin, Madrid, dan Torino. Sekolah yang didirikan pada tahun 1819 ini merupakan sekolah bisnis tertua di dunia. ESCP berada di peringkat ke-10 di antara Sekolah-Sekolah Bisnis Eropa pada tahun 2012 menurut the Financial Times. Pada tahun 2010, program tingkat Master-nya dalam jurusan Manajemen didudukkan pada peringkat pertama di seluruh dunia oleh the Financial Times, sementara pada tahun 2013 menduduki peringkat ke-2. Untuk jurusan Executive MBA (Magister Administrasi Bisnis Eksekutif) sekolah ini masuk di peringkat ke-21 di seluruh dunia. Program MEB (Master in European Business/Magister dalam Bisnis Eropa) sekolah ini mirip dengan program purnawaktu MBA tetapi dengan menyertakan pendekatan lintas budaya. ESCP juga memiliki program PhD (S3) serta sejumlah program Master (Magister) dalam bidang-bidang manajemen khusus seperti Pemasaran, Keuangan atau Kewirausahaan.

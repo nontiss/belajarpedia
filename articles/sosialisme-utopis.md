@@ -2,7 +2,7 @@
 title: Sosialisme Utopis
 category: Sosialisme
 summary: Sosialisme Utopis atau Sosialisme Utopia adalah sebuah istilah untuk mendefinisikan awal mula pemikiran sosialisme modern.
-tags: sosialisme, ideologi, utopis
+tags: ideologi, utopis
 ---
 
 Sosialisme Utopis atau Sosialisme Utopia adalah sebuah istilah untuk mendefinisikan awal mula pemikiran sosialisme modern. Para sosialis utopis tidak pernah benar-benar menggunakan ini untuk menyebut diri mereka; istilah "Sosialisme Utopis" awalnya diperkenalkan oleh Karl Marx dan kemudian digunakan oleh pemikir-pemikir sosialis setelahnya, untuk menggambarkan awal kaum sosialis intelektual yang menciptakan hipotetis masa datang dari penganut paham egalitarian dan masyarakat komunal tanpa semata-mata memperhatikan diri mereka sendiri dengan suatu cara di mana komunitas masyarakat seperti itu bisa diciptakan atau diperjuangkan.
@@ -15,7 +15,7 @@ Robert Owen (1771-1858) adalah seorang pelaku bisnis sukses yang menyumbangkan b
 Étienne Cabet (1788–1856) dipengaruhi oleh pemikiran Robert Owen. Di dalam bukunya Travel and adventures of Lord William Carisdall in Icaria (1840) ia memaparkan suatu masyarakat komunal idealis. Usaha nya untuk membuatnya kembali (gerakan Icarian) gagal.
 Charles Fourier (1772-1837) sejauh ini adalah seorang sosialis yang paling utopis. Menolak semua tentang Revolusi Industri dan semua permasalahan yang timbul menyertainya, ia membuat berbagai pendapat fantastis tentang dunia yang ideal yang ia impikan. Selain beberapa kecenderungan yang jelas-jelas tidak sosialis, ia tetap memberi kontribusi berarti bagi gerakan sosialis. Tulisan-tulisannya membantu Karl Marx muda dan membantunya memikirkan teori alienasi-nya. Fourier juga seorang feminisme radikal.
 ## Sosialisme Utopis dalam kultur modern
-Salah satu yang paling terkenal adalah United Federation of Planets yang dilukiskan pada kisah Star Trek - The Next Generation . Tidak ada kekurangan, tidak ada kemiskinan, tidak ada kejahatan, tidak ada penyakit atau ketidakpedulian di dunia; semua orang bekerja untuk kemajuan bagi semua umat manusia, bukan bagi
+Salah satu yang paling terkenal adalah United Federation of Planets yang dilukiskan pada kisah Star Trek - The Next Generation. Tidak ada kekurangan, tidak ada kemiskinan, tidak ada kejahatan, tidak ada penyakit atau ketidakpedulian di dunia; semua orang bekerja untuk kemajuan bagi semua umat manusia, bukan bagi
 kekayaan dirinya sendiri, sesuai dengan ketetapan federasi.
 ## Kritik terhadap Sosialisme Utopis
 Marx dan Engels percaya bahwa Sosialisme Utopis adalah suatu jebakan politik, yang diskusi nya menyia-nyiakan waktu bila mengonstruksikan suatu masyarakat yang ideal secara teoretis dan kapasitas relatif nya untuk diwujudkan di masyarakat. Kritik ini mempermasalahkan 'terbuangnya' waktu dan energi yang berharga untuk sekadar memikirkan teori konsep ini yang masih sangat idealistis pada masa itu. Selain itu, Marx and Engles juga percaya bahwa cara yang ditempuh oleh Sosialis Utopis tidaklah cukup. Hal ini karena Sosialis Utopis tidak menempuh jalur revolusi yang berusaha menghapuskan struktur kelas, yang tidak seperti komunisme, dengan menyatakan bahwa Sosialisme Utopis tidak akan terjadi selama masih ada kelas borjuis dalam struktur masyarakat.

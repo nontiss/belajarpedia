@@ -1,11 +1,11 @@
 ---
 title: Sirkuit Internasional Shanghai
 category: Gelanggang otomotif di Tiongkok
-summary: Sirkuit Internasional Shanghai ( ) adalah sebuah sirkuit balap yang terletak di Distrik Jiading, Shanghai, Tiongkok. Sirkuit ini pertama kali dibuka pada tahun dengan menggelar Grand Prix Tiongkok.
-tags: gelanggang otomotif di tiongkok, grand prix tiongkok, rintisan bertopik olahraga, sirkuit, internasional
+summary: Sirkuit Internasional Shanghai adalah sebuah sirkuit balap yang terletak di Distrik Jiading, Shanghai, Tiongkok. Sirkuit ini pertama kali dibuka pada tahun dengan menggelar Grand Prix Tiongkok.
+tags: grand prix tiongkok, rintisan bertopik olahraga, sirkuit, internasional
 ---
 
-Sirkuit Internasional Shanghai ( ) adalah sebuah sirkuit balap yang terletak di Distrik Jiading, Shanghai, Tiongkok. Sirkuit ini pertama kali dibuka pada tahun dengan menggelar Grand Prix Tiongkok. Pada awalnya, balapan Grand Prix Tiongkok merupakan balapan akhir musim dalam kalender F1, tetapi sejak musim 2009, Grand Prix Tiongkok digeser menjadi balapan awal musim karena cuaca di sirkuit Shanghai kerap kali dilanda hujan di bulan Oktober.
+Sirkuit Internasional Shanghai adalah sebuah sirkuit balap yang terletak di Distrik Jiading, Shanghai, Tiongkok. Sirkuit ini pertama kali dibuka pada tahun dengan menggelar Grand Prix Tiongkok. Pada awalnya, balapan Grand Prix Tiongkok merupakan balapan akhir musim dalam kalender F1, tetapi sejak musim 2009, Grand Prix Tiongkok digeser menjadi balapan awal musim karena cuaca di sirkuit Shanghai kerap kali dilanda hujan di bulan Oktober.
 Untuk MotoGP, sirkuit Shanghai menggelar balapan dari musim 2005 sampai dengan musim 2008.
 ## Sejarah
 Sirkuit Internasional Shanghai disusun oleh otoritas Shanghai sebagai cara untuk memamerkan kota ini kepada dunia. Lokasi seluas 5,3 km persegi dipilih di Distrik Jiading di barat laut kota, dekat dengan fasilitas manufaktur suku cadang mobil utama dan anggaran sebesar 2,6 miliar yuan ($450 juta) yang dikumpulkan melalui perusahaan patungan yang didanai oleh pemerintah, yaitu Shanghai Jiushi Group.

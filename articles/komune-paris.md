@@ -1,11 +1,11 @@
 ---
 title: Komune Paris
 category: Revolusi Prancis
-summary: Komune Paris ( ) sebutan untuk pemerintahan kota Paris selama Revolusi Prancis. Istilah ini sudah biasa merujuk pada pemerintahan sosialis yang secara singkat memerintah kota Paris sejak tanggal 18 Maret (formalnya dimulai pada tanggal 26 M
-tags: revolusi prancis, anarkisme, sejarah anarkisme, komune, paris
+summary: Komune Paris sebutan untuk pemerintahan kota Paris selama Revolusi Prancis. Istilah ini sudah biasa merujuk pada pemerintahan sosialis yang secara singkat memerintah kota Paris sejak tanggal 18 Maret formalnya dimulai pada tanggal 26 M
+tags: anarkisme, sejarah anarkisme, komune, paris
 ---
 
-Komune Paris ( ) sebutan untuk pemerintahan kota Paris selama Revolusi Prancis. Istilah ini sudah biasa merujuk pada pemerintahan sosialis yang secara singkat memerintah kota Paris sejak tanggal 18 Maret (formalnya dimulai pada tanggal 26 Maret) sampai tanggal 28 Mei 1871.
+Komune Paris sebutan untuk pemerintahan kota Paris selama Revolusi Prancis. Istilah ini sudah biasa merujuk pada pemerintahan sosialis yang secara singkat memerintah kota Paris sejak tanggal 18 Maret (formalnya dimulai pada tanggal 26 Maret) sampai tanggal 28 Mei 1871.
 Komune Paris merupakan pemerintahan pertama yang dikuasai oleh kelas buruh. Karl Marx melukiskannya sebagai "hasil perjuangan kaum produsen melawan kelas penghisap, sebuah bentuk politik yang akhirnya ditemukan yang dibawahnya kita dapat menjalankan emansipasi ekonomis kaum buruh."
 ## Latar belakang
 Tahun 1871 Prancis berperang melawan Prussia dan ternyata mengalami kekalahan. Kepala pemerintahan nasional, Adolphe Thiers, telah bernegosiasi detail tentang perdamaian dengan Prussia. Setelah melakukan semua ini, dia dihadapkan dengan masalah pengambilalihan ibu kota Prancis, Paris, dan meyakinkan Paris bahwa perang dengan Prussia telah berakhir serta pembubaran Garda Nasional. Thiers hanya memiliki 12.000 pasukan setelah gencatan senjata melawan ribuan pasukan nasional. Pos keluar kota yang terbesar telah berpindah dari Bordeaux— tempat pertemuan penyelenggaraan pembersihan dari Prussia—ke Versailles, dekat Paris.

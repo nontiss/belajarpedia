@@ -1,11 +1,11 @@
 ---
 title: Inseminasi buatan
 category: Inseminasi buatan
-summary: Inseminasi buatan atau inseminasi artifisial ( ) adalah pemasukan secara sengaja sel sperma ke dalam rahim atau serviks seorang wanita dengan tujuan memperoleh kehamilan melalui inseminasi (fertilisasi in vivo ) dengan cara selain hubungan
-tags: inseminasi buatan, hewan ternak, kedokteran fertilitas, inseminasi, buatan
+summary: Inseminasi buatan atau inseminasi artifisial adalah pemasukan secara sengaja sel sperma ke dalam rahim atau serviks seorang wanita dengan tujuan memperoleh kehamilan melalui inseminasi (fertilisasi in vivo) dengan cara selain hubungan
+tags: hewan ternak, kedokteran fertilitas, inseminasi, buatan
 ---
 
-Inseminasi buatan atau inseminasi artifisial ( ) adalah pemasukan secara sengaja sel sperma ke dalam rahim atau serviks seorang wanita dengan tujuan memperoleh kehamilan melalui inseminasi (fertilisasi in vivo ) dengan cara selain hubungan seksual. Metode ini merupakan salah satu cara penanganan fertilitas pada manusia. Selain itu, termasuk suatu praktik umum dalam pemuliaan hewan seperti sapi perah dan babi.
+Inseminasi buatan atau inseminasi artifisial adalah pemasukan secara sengaja sel sperma ke dalam rahim atau serviks seorang wanita dengan tujuan memperoleh kehamilan melalui inseminasi (fertilisasi in vivo) dengan cara selain hubungan seksual. Metode ini merupakan salah satu cara penanganan fertilitas pada manusia. Selain itu, termasuk suatu praktik umum dalam pemuliaan hewan seperti sapi perah dan babi.
 Inseminasi buatan dapat menggunakan teknik-teknik peternakan, donasi sperma, dan teknologi reproduksi berbantuan. Teknik-teknik inseminasi buatan yang tersedia meliputi inseminasi intraservikal (ICI) dan inseminasi intrauterin (IUI). Inseminasi buatan utamanya diharapkan oleh para wanita yang ingin melahirkan anak mereka sendiri. Mereka mungkin saja berada dalam hubungan heteroseksual tetapi pasangan prianya mengalami infertilitas, dalam hubungan lesbian, atau adalah wanita lajang. ICI dianggap sebagai teknik inseminasi paling mudah dan paling umum serta mungkin saja digunakan di rumah untuk inseminasi diri sendiri tanpa bantuan praktisi medis. Dibandingkan dengan inseminasi alami (yaitu inseminasi dengan hubungan seksual), inseminasi buatan dipandang lebih mahal dan lebih berbahaya, serta memerlukan bantuan profesional.
 Terdapat hukum di sejumlah negara yang membatasi serta mengatur siapa saja yang dapat menyumbangkan sperma dan siapa saja yang dapat menerima inseminasi buatan, juga konsekuensi-konsekuensi dari inseminasi tersebut.(lih. wisata fertilitas)
 ## Pada manusia
@@ -51,20 +51,20 @@ Jumlah sampel yang diperlukan untuk menghasilkan seorang anak sangat bervariasi 
 Untuk inseminasi intraservikal (ICI):
 - N adalah berapa banyak anak yang dapat dihasilkan satu sampel tunggal.
 - V s adalah volume suatu sampel, biasanya antara 1,0 mL dan 6,5 mL
-- c adalah konsentrasi sperma motil dalam suatu sampel setelah pembekuan dan pencairan , sekitar 5–20 juta per ml tetapi sangat bervariasi
+- c adalah konsentrasi sperma motil dalam suatu sampel setelah pembekuan dan pencairan, sekitar 5–20 juta per ml tetapi sangat bervariasi
 - r s adalah tingkat kehamilan per siklus antara 10-35%
 - n r adalah jumlah total sperma motil yang direkomendasikan untuk inseminasi pada vagina (VI) atau inseminasi intra-servikal (ICI), sekitar 20 juta per ml.
 Tingkat kehamilan akan meningkat seiring dengan peningkatan jumlah sperma motil yang digunakan, tetapi hanya sampai tingkat tertentu karena faktor-faktor lainnya menjadi penghalang.
 Berdasarkan angka-angka tersebut, satu sampel secara rata-rata dapat menghasilkan 0,1–0,6 anak, yaitu, sebenarnya membutuhkan rata-rata 2–5 sampel untuk menghasilkan seorang anak.
-Untuk inseminasi intrauterin (IUI), suatu fraksi sentrifugasi ( f c ) dapat ditambahkan ke dalam persamaan tersebut:
+Untuk inseminasi intrauterin (IUI), suatu fraksi sentrifugasi (f c) dapat ditambahkan ke dalam persamaan tersebut:
 - f c adalah fraksi volume yang tersisa setelah sentrifugasi sampel, yang mungkin sekitar setengah (0,5) hingga sepertiga (0,33).
-Di sisi lain, mungkin hanya diperlukan 5 juta sperma motil per siklus dengan IUI ( n r =5 juta). Bank sperma dikembangkan di Iowa sejak tahun 1920-an dalam penelitian yang dilakukan oleh Jerome Sherman dan Raymond Bunge, peneliti-peneliti dari sekolah kedokteran Universitas Iowa.
+Di sisi lain, mungkin hanya diperlukan 5 juta sperma motil per siklus dengan IUI (n r =5 juta). Bank sperma dikembangkan di Iowa sejak tahun 1920-an dalam penelitian yang dilakukan oleh Jerome Sherman dan Raymond Bunge, peneliti-peneliti dari sekolah kedokteran Universitas Iowa.
 Pada tahun 1980-an, inseminasi intraperitoneal langsung (DIPI) terkadang digunakan, di mana dokter menyuntikkan sperma ke dalam abdomen bawah melalui suatu insisi atau lubang bedah, dengan tujuan membiarkan mereka menemukan oosit pada ovarium atau setelah memasuki saluran reproduksi melalui ostium tuba falopi.
 ## Implikasi sosial
 Salah satu masalah utama yang timbul dari maraknya ketergantungan pada teknologi reproduksi berbantuan (ART) adalah tekanan pada pasangan untuk hamil, "di mana anak-anak sangat dikehendaki, menjadi orang tua merupakan keharusan secara kultural, dan keadaan tanpa anak tidak dapat diterima secara sosial".
-Medikalisasi infertilitas atau ketidaksuburan menciptakan suatu struktur bahwa manusia di didorong untuk berpikir mengenai infertilitas secara sangat negatif. Dalam banyak budaya, khususnya yang dengan populasi Muslim besar, inseminasi donor dilarang secara keagamaan dan kultural, biasanya berarti bahwa ketiadaan akses pada ART yang mahal dan "berteknologi tinggi", seperti fertilisasi in vitro , adalah satu-satunya solusi.
+Medikalisasi infertilitas atau ketidaksuburan menciptakan suatu struktur bahwa manusia di didorong untuk berpikir mengenai infertilitas secara sangat negatif. Dalam banyak budaya, khususnya yang dengan populasi Muslim besar, inseminasi donor dilarang secara keagamaan dan kultural, biasanya berarti bahwa ketiadaan akses pada ART yang mahal dan "berteknologi tinggi", seperti fertilisasi in vitro, adalah satu-satunya solusi.
 Ketergantungan berlebihan pada teknologi-teknologi reproduksi dalam penanganan infertilitas mencegah banyak orang—contohnya secara khusus di "sabuk infertilitas" Afrika tengah dan selatan—untuk mendapatkan penanganan atas banyaknya penyebab utama infertilitas yang seharusnya dapat ditangani tanpa inseminasi buatan; yaitu infeksi-infeksi yang dapat dicegah, pengaruh gaya hidup dan pola makan.
 ## Bacaan lanjutan
-- Hammond, John, et al. , The Artificial Insemination of Cattle (Cambridge, Heffer, 1947, 61pp)
+- Hammond, John, et al., The Artificial Insemination of Cattle (Cambridge, Heffer, 1947, 61pp)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Inseminasi_buatan

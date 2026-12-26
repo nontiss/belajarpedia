@@ -2,7 +2,7 @@
 title: Musik populer
 category: Musik
 summary: Musik populer merujuk kepada berbagai genre musik yang "memiliki daya tarik yang luas" dan umumnya didistribusikan secara komersial ke khalayak, serta bagian dari industri musik.
-tags: musik, genre musik, populer
+tags: genre musik, populer
 ---
 
 Musik populer merujuk kepada berbagai genre musik yang "memiliki daya tarik yang luas" dan umumnya didistribusikan secara komersial ke khalayak, serta bagian dari industri musik. Istilah ini berlawanan atau sebagai pembeda dengan musik klasik dan musik tradisional, yang biasanya disebarluaskan secara akademis, penonton lokal atau secara oral dengan lingkup lebih kecil. sedangkan musik pop biasanya mengacu pada genre musik yang lebih spesifik.
@@ -10,7 +10,7 @@ Musik populer merujuk kepada berbagai genre musik yang "memiliki daya tarik yang
 ## Sejarah Musik Klasik sejak Musik Gregorian tahun 590
 Musik Klasik dimulai dengan penemuan Notasi Gregorian tahun 590 oleh Paus Agung Gregori, berupa balok not dengan 4 garis, tetapi notasi belum ada ritmenya. Paus Gregory semasa hidupnya telah mencatat lagu-lagu Gereja dengan Notasi Gregorian tersebut sebelum tahun 590 musik mengalami kegelapan tidak ada peninggalan tertulis yang dapat dibaca.
 ## Notasi Gregorian Tahun 590
-Notasi musik lahir pada tahun 590 yang disebut Notasi Gregorian, yang ditemukan oleh Paus Agung Gregori, di mana sebelumnya musik mengalami kegelapan tidak ada peninggalan tertulis. Pada masa hidupnya Paus Gregori telah menyalin ratusan lagu-lagu Gereja dalam Notasi Gregorian tersebut. Notasi ini memekai 4 garis sebagai balok not, tetapi belum ada notasi iramanya (hitungan berdasarkan perasaan penyanyi. Di sini sifat lagu masih sebagai lagu tunggal atau monofoni.Notasi gregorian biasanya digunakan sebagai notasi untuk memainkan lagu gereja
+Notasi musik lahir pada tahun 590 yang disebut Notasi Gregorian, yang ditemukan oleh Paus Agung Gregori, di mana sebelumnya musik mengalami kegelapan tidak ada peninggalan tertulis. Pada masa hidupnya Paus Gregori telah menyalin ratusan lagu-lagu Gereja dalam Notasi Gregorian tersebut. Notasi ini memekai 4 garis sebagai balok not, tetapi belum ada notasi iramanya hitungan berdasarkan perasaan penyanyi. Di sini sifat lagu masih sebagai lagu tunggal atau monofoni.Notasi gregorian biasanya digunakan sebagai notasi untuk memainkan lagu gereja
 ## Musik Organum 1150-1400
 Pada awalnya orang menyanyi dengan nada yang sama, atau disebut dengan organum, nada atas dinyanyikan oleh wanita atau anak-anak, sedangkan nada rendah dinyanyikan oleh laki-laki. Di sini terjadi susunan lagu berjarak oktaf, suara tinggi (wanita/anak-anak) dan suara rendah (laki-laki).dan beberapa teknik suara lainya.
 ## Musik Diafoni 1400-1600
@@ -18,7 +18,7 @@ Ternyata tidak semua dapat mengikuti suara tinggi atau suara rendah.Oleh sebab i
 ## Basso Ostinato Tahun 1600
 Orang-orang Italia pada tahun sekitar 1600 menemukan apa yang disebut Basso Ostinato atau Bass yang bergerak gendeng atau gila, berupa rangkaian nada-nada yang bergerak selangkah demi selangkah ke bawah atau ke atas, kemudian diulang pada rangkaian nada lain.
 ## Musik Polifoni Era Barok (1600–1750)
-Ternyata suara yang mengikuti sama dengan melodi menjadi membosankan, maka mulailah suara tidak bergerak secara sejajar, maka mulailah dengan arah yang berlawanan. Komponis Giovanni Pierluigi da Palestrina (1515–1594) adalah perintis tentang hal ini, dan disusun teori mengenai musik melodi banyak (polifoni), sehingga setiap nada atau titik (punctus=point) bergerak secara mandiri atau berlawanan ( counter ), di sinilah lahir teori kontrapun (counterpoint=kontrapunt).
+Ternyata suara yang mengikuti sama dengan melodi menjadi membosankan, maka mulailah suara tidak bergerak secara sejajar, maka mulailah dengan arah yang berlawanan. Komponis Giovanni Pierluigi da Palestrina (1515–1594) adalah perintis tentang hal ini, dan disusun teori mengenai musik melodi banyak (polifoni), sehingga setiap nada atau titik (punctus=point) bergerak secara mandiri atau berlawanan (counter), di sinilah lahir teori kontrapun (counterpoint=kontrapunt).
 Johan Sebastian Bach (1685-1750) adalah salah satu empu musik polifoni dengan teknik kontrapun yang sangat tinggi, karema disusun seperti matematik. Hampir semua komponis Era Barok (1600–1750) menyusun dengan teknik kontrapun, misalnya George Frederic Handle dari Inggris, Jean Remeau dari Prancis, Correli dari Itali, dlsb. Lagu rakyat dengan gaya polifoni adalah Papa Yakob.
 Pada awalnya orang menyusun dengan Kontrapun Terikat atau Strict Counterpoint, tetapi kemudian menadapat kebebasan berdasarkan teori Kontrapun Bebas atau Free Counterpoint.
 ## Musik Homofoni Era Klasik 1750-1825

@@ -2,28 +2,28 @@
 title: Bugzilla
 category: Perangkat lunak bebas
 summary: Bugzilla adalah sebuah perangkat lunak untuk penanganan bug yang awalnya dikembangkan dan digunakan oleh Yayasan Mozilla.
-tags: perangkat lunak bebas, perangkat lunak pelacakan isu, perangkat lunak perl, bugzilla
+tags: perangkat lunak pelacakan isu, perangkat lunak perl, bugzilla
 ---
 
 Bugzilla adalah sebuah perangkat lunak untuk penanganan bug yang awalnya dikembangkan dan digunakan oleh Yayasan Mozilla. Karena Bugzilla adalah perangkat lunak gratis dan berbasis web dan juga perangkat lunak bebas, menyebabkan Bugzilla menjadi salah satu pilihan utama untuk penanganan bug di dunia.
-Bugzilla membutuhkan web server seperti Apache dan sistem basis data seperti MySQL atau PostgreSQL agar bisa berfungsi. Bug dapat didaftarkan oleh siapa saja dan akan dianalisis oleh pengembang perangkat lunak. Bugzilla memiliki banyak fitur-fitur seperti pemilihan status bug, contoh tampilan ( screenshot ) dan lain sebagainya.
+Bugzilla membutuhkan web server seperti Apache dan sistem basis data seperti MySQL atau PostgreSQL agar bisa berfungsi. Bug dapat didaftarkan oleh siapa saja dan akan dianalisis oleh pengembang perangkat lunak. Bugzilla memiliki banyak fitur-fitur seperti pemilihan status bug, contoh tampilan (screenshot) dan lain sebagainya.
 ## Sejarah
 Bugzilla pada awalnya ditulis oleh Terry Weissman pada tahun 1998 untuk digunakan oleh proyek-proyek Mozilla.org. Bugzilla kemudian digunakan oleh Netscape Communication sebagai sistem pelacak kesalahan dari Netscape Communicator. Bugzilla awalnya ditulis dengan Tcl, kemudian Terry memutuskan untuk menulisnya dengan Perl dengan pertimbangan dan harapan akan lebih banyaknya kontribusi dari pemrogram lainnya mengingat Perl adalah bahasa pemrograman yang lebih populer pada saat itu.
 Bugzilla 2.0 sebagai hasil dari penulisan ulang kode program dengan Perl, dan merupakan versi pertama yang dirilis ke publik melalui CVS. Pada April 2000, Weissman menyerahkan kontrol atas proyek Bugzilla ke Tara Hernandez. Di bawah Tara, pengembangan Bugzilla menjadi lebih ke arah kontrol komunitas. Pada Juli 2001, Tara menyerahkan kontrol proyek ke Dave Miller yang masih memimpin per April 2007.
 Bugzilla 3.0 dirilis pada 10 Mei 2007 dengan pengembangan antara lain antarmuka pengguna yang lebih bagus, kemampuan XML-RPC, field-field dan resolusi suai, dukungan mod perl, pencarian tersimpan berbagi, pengembangan UTF8 dsb.
 Bugzilla telah digunakan di sejumlah proyek besar antara lain:
-- MediaWiki (
-- Mozilla (
-- Kernel Linux (
-- Gnome (
-- KDE (
-- Apache (
-- OpenOffice (
-- Red Hat ( )
-- Mandrake ( )
-- Gentoo (
-- Novell (
-- NASA ( )
+- MediaWiki 
+- Mozilla 
+- Kernel Linux 
+- Gnome 
+- KDE 
+- Apache 
+- OpenOffice 
+- Red Hat 
+- Mandrake 
+- Gentoo 
+- Novell 
+- NASA 
 ## Timeline
 Define $now = 24/01/2011
 Define $width = 556

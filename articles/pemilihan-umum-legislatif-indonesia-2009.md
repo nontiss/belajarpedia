@@ -1,11 +1,11 @@
 ---
 title: Pemilihan umum legislatif Indonesia 2009
 category: Pemilihan umum legislatif di Indonesia
-summary: Pemilihan umum Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah dan Dewan Perwakilan Rakyat Daerah 2009 (biasa disingkat Pemilu Legislatif 2009 atau Pileg 2009 ) diselenggarakan untuk memilih 560 anggota Dewan Perwakilan Rakyat (DPR), 132 a
-tags: pemilihan umum legislatif di indonesia, pemilihan umum di indonesia tahun 2009, indonesia dalam tahun 2009, pemilihan, legislatif
+summary: Pemilihan umum Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah dan Dewan Perwakilan Rakyat Daerah 2009 (biasa disingkat Pemilu Legislatif 2009 atau Pileg 2009) diselenggarakan untuk memilih 560 anggota Dewan Perwakilan Rakyat (DPR), 132 a
+tags: pemilihan umum di indonesia tahun 2009, indonesia dalam tahun 2009, pemilihan, legislatif
 ---
 
-Pemilihan umum Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah dan Dewan Perwakilan Rakyat Daerah 2009 (biasa disingkat Pemilu Legislatif 2009 atau Pileg 2009 ) diselenggarakan untuk memilih 560 anggota Dewan Perwakilan Rakyat (DPR), 132 anggota Dewan Perwakilan Daerah (DPD), serta anggota Dewan Perwakilan Rakyat Daerah (DPRD Provinsi maupun DPRD Kabupaten/Kota) se-Indonesia periode 2009-2014. Pemungutan suara diselenggarakan secara serentak di hampir seluruh wilayah Indonesia pada tanggal 9 April 2009, kecuali Flores Timur dan Lembata yang ditunda pelaksanaannya karena bertepatan dengan Kamis Putih, sehingga baru dilaksanakan pada 14 April 2009 (sebelumnya dijadwalkan berlangsung pada 5 April, tetapi kemudian diundur ).
+Pemilihan umum Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah dan Dewan Perwakilan Rakyat Daerah 2009 (biasa disingkat Pemilu Legislatif 2009 atau Pileg 2009) diselenggarakan untuk memilih 560 anggota Dewan Perwakilan Rakyat (DPR), 132 anggota Dewan Perwakilan Daerah (DPD), serta anggota Dewan Perwakilan Rakyat Daerah (DPRD Provinsi maupun DPRD Kabupaten/Kota) se-Indonesia periode 2009-2014. Pemungutan suara diselenggarakan secara serentak di hampir seluruh wilayah Indonesia pada tanggal 9 April 2009, kecuali Flores Timur dan Lembata yang ditunda pelaksanaannya karena bertepatan dengan Kamis Putih, sehingga baru dilaksanakan pada 14 April 2009 (sebelumnya dijadwalkan berlangsung pada 5 April, tetapi kemudian diundur).
 38 partai memenuhi kriteria untuk ikut serta dalam pemilu 2009. Partai Demokrat memenangkan suara terbanyak, diikuti dengan Golkar dan Partai Demokrasi Indonesia Perjuangan (PDI-P).
 ## Latar belakang
 5 Oktober 2004, tiga kabupaten di provinsi Sulawesi Selatan dimekarkan untuk membentuk provinsi Sulawesi Barat. Pemekaran ini dilakukan setelah pemilu legislatif 2004, sehingga Sulawesi Barat tidak diwakilkan dalam DPR hingga tahun 2009.

@@ -2,7 +2,7 @@
 title: Liam Neeson
 category: Pemeran Irlandia Utara
 summary: William John Neeson (lahir 7 Juni 1952) adalah seorang aktor dari Irlandia Utara. Dia telah menerima beberapa penghargaan, termasuk nominasi untuk Academy Award, BAFTA Award, tiga Golden Globe Awards, dan dua Tony Awards.
-tags: pemeran irlandia utara, pemeran film laki-laki irlandia utara, neeson
+tags: pemeran film laki-laki irlandia utara, neeson
 ---
 
 William John Neeson (lahir 7 Juni 1952) adalah seorang aktor dari Irlandia Utara. Dia telah menerima beberapa penghargaan, termasuk nominasi untuk Academy Award, BAFTA Award, tiga Golden Globe Awards, dan dua Tony Awards. Pada tahun 2020, ia ditempatkan di posisi ketujuh dalam daftar The Irish Times dari 50 Aktor Film Terhebat di Irlandia. Neeson diangkat sebagai Officer of the Order of the British Empire (OBE) pada tahun 2000.

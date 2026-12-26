@@ -2,7 +2,7 @@
 title: Antigua and Barbuda
 category: Antigua and Barbuda
 summary: Antigua and Barbuda is an archipelagic country in the Caribbean composed of Antigua, Barbuda, and dozens of other small islands.
-tags: antigua and barbuda, countries in the caribbean, island countries, antigua, barbuda
+tags: countries in the caribbean, island countries, antigua, barbuda
 ---
 
 Antigua and Barbuda is an archipelagic country in the Caribbean composed of Antigua, Barbuda, and dozens of other small islands. Antigua and Barbuda has a total area of 440 km 2 (170 sq mi), making it one of the smallest countries in the Caribbean. The country is mostly flat, with the highest points on Antigua being in the Shekerley Mountains and on Barbuda the Highlands. The country has a tropical savanna climate, with pockets of tropical monsoon in Antigua's southwest. Its most populated city is St. John's, followed by All Saints and Bolans. The sole settlement in Barbuda is Codrington. Most of the country resides in the Central Plain that stretches from St. John's to English Harbour.
@@ -14,7 +14,7 @@ Antigua and Barbuda is a high-income country and is the most developed country i
 is Spanish for 'ancient' and is Spanish for 'bearded'. The term is a corrupted form of the original Arawak name, emerging from a misspelling in a popular 1970s song. The term is sometimes used in Antiguan and Barbudan Creole to refer to the island's original name. is the Creole endonym for the country, deriving from the English name.
 ## History
 ## Pre-colonial period
-Archaic-period hunter-gatherers called the Ciboney were the first culture present in Antigua and Barbuda. Carbon dating has established the earliest settlements started around 3700 BC. They were succeeded by the ceramic age pre-Columbian Arawak-speaking Saladoid people who migrated from the lower Orinoco River. They introduced agriculture, raising, among other crops, the Antigua black pineapple ( Ananas comosus ), corn, sweet potatoes, chillies, guava, tobacco, and cotton. Later on the Caribs settled the island.
+Archaic-period hunter-gatherers called the Ciboney were the first culture present in Antigua and Barbuda. Carbon dating has established the earliest settlements started around 3700 BC. They were succeeded by the ceramic age pre-Columbian Arawak-speaking Saladoid people who migrated from the lower Orinoco River. They introduced agriculture, raising, among other crops, the Antigua black pineapple (Ananas comosus), corn, sweet potatoes, chillies, guava, tobacco, and cotton. Later on the Caribs settled the island.
 ## European rule and slavery
 Christopher Columbus was the first European to sight the islands in 1493.
 The English settled on Antigua in 1632; Slavery was abolished in the British Empire in 1833, affecting the economy.
@@ -27,9 +27,9 @@ Limestone formations, rather than volcanic activity, have had the most impact on
 ## Islands
 Antigua and Barbuda consists mostly of its two namesake islands, Antigua, and Barbuda. Other than that, Antigua and Barbuda's biggest islands are Guiana Island and Long Island off the coast of Antigua, and Redonda island, which is far from both of the main islands.
 ## Climate
-Rainfall averages per year, with the amount varying widely from season to season. In general, the wettest period is between September and November. The islands generally experience low humidity and recurrent droughts. Temperatures average , with a range from to in the winter to from to in the summer and autumn. The coolest period is between December and February.
+Rainfall averages per year, with the amount varying widely from season to season. In general, the wettest period is between September and November. The islands generally experience low humidity and recurrent droughts. Temperatures average, with a range from to in the winter to from to in the summer and autumn. The coolest period is between December and February.
 Hurricanes are common, including the powerful Category 5 Hurricane Irma, on 6 September 2017, which damaged 95% of the structures on Barbuda. Some 1,800 people were evacuated to Antigua.
-Officials quoted by Time indicated that over $100 million would be required to rebuild homes and infrastructure. Philmore Mullin, Director of Barbuda's National Office of Disaster Services, said that "all critical infrastructure and utilities are non-existent – food supply, medicine, shelter, electricity, water, communications, waste management". He summarised the situation as follows: "Public utilities need to be rebuilt in their entirety... It is optimistic to think anything can be rebuilt in six months ... In my 25 years in disaster management, I have never seen something like this."
+Officials quoted by Time indicated that over $100 million would be required to rebuild homes and infrastructure. Philmore Mullin, Director of Barbuda's National Office of Disaster Services, said that "all critical infrastructure and utilities are non-existent – food supply, medicine, shelter, electricity, water, communications, waste management". He summarised the situation as follows: "Public utilities need to be rebuilt in their entirety... It is optimistic to think anything can be rebuilt in six months... In my 25 years in disaster management, I have never seen something like this."
 ## Environmental issues
 ## Government and politics
 ## Government
@@ -91,7 +91,7 @@ Association football is the second most popular sport in the country, with the A
 - Thomas Hearne. Southampton.
 ## External links
 - Antigua and Barbuda, United States Library of Congress
-- Antigua and Barbuda. The World Factbook . Central Intelligence Agency.
+- Antigua and Barbuda. The World Factbook. Central Intelligence Agency.
 - Antigua and Barbuda from UCB Libraries GovPubs
 - Antigua and Barbuda from the BBC News
 - World Bank's country data profile for Antigua and Barbuda

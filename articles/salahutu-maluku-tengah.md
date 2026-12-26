@@ -18,21 +18,21 @@ Salahutu memiliki batas-batas sebagai berikut.
 ## Bencana Alam
 Salahutu memiliki potensi gempa yang cukup besar. Kecamatan ini adalah daerah terdampak paling parah dalam Gempa bumi Maluku 2019. Dua negeri yang paling parah terkena gempa bumi baru-baru ini adalah Liang dan Waai. Ada lebih kurang 106 buah rumah yang roboh dan rata dengan tanah di kedua negeri. Selain kerugian harta benda dan korban jiwa, hingga tanggal 6 Oktober 2019 wilayah Negeri Tenga-Tenga masih gelap gulita karena listrik yang terputus akibat terjadi longsor yang cukup hebat di pertengahan jalan antara Tial dengan Tenga-Tenga.
 ## Geografi
-Semua negeri di Salahutu tergolong sebagai negeri pesisir. Ketinggian rata-rata negeri di kecamatan ini adalah 20,83 mdpl. Dengan ketinggian rata-rata 34 mdpl., Tenga-Tenga adalah negeri dengan ketinggian tertinggi. Sementara itu, Liang yang berada di pesisir Selat Seram memiliki ketinggian rata-rata paling rendah yaitu 8 mdpl. Puncak tertinggi di kecamatan ini adalah gunung yang bernama sama. Gunung Salahutu bukan merupakan gunung berapi. Dengan ketinggian 1.086 mdpl, puncak ini sekaligus merupakan puncak tertinggi di Pulau Ambon. Daerah di sekitar Gunung Salahutu adalah hulu dari belasan sungai dan sungai kecil yang mengaliri negeri-negeri di Kecamatan Salahutu. Pada konflik Ambon 1998, ribuan hektare hutan di sekitar gunung ini habis terbakar. Pada 19 Desember 2010, sejumlah kelompok pencinta alam se-Ambon yang didukung oleh Dinas Kehutanan Kecamatan Salahutu serta BKSDA Maluku mengadakan reboisasi hutan-hutan di sekitar Gunung Salahutu. Mereka menanami lahan gundul dengan 1.000 pohon mangga, rambutan, dan linggua .
+Semua negeri di Salahutu tergolong sebagai negeri pesisir. Ketinggian rata-rata negeri di kecamatan ini adalah 20,83 mdpl. Dengan ketinggian rata-rata 34 mdpl., Tenga-Tenga adalah negeri dengan ketinggian tertinggi. Sementara itu, Liang yang berada di pesisir Selat Seram memiliki ketinggian rata-rata paling rendah yaitu 8 mdpl. Puncak tertinggi di kecamatan ini adalah gunung yang bernama sama. Gunung Salahutu bukan merupakan gunung berapi. Dengan ketinggian 1.086 mdpl, puncak ini sekaligus merupakan puncak tertinggi di Pulau Ambon. Daerah di sekitar Gunung Salahutu adalah hulu dari belasan sungai dan sungai kecil yang mengaliri negeri-negeri di Kecamatan Salahutu. Pada konflik Ambon 1998, ribuan hektare hutan di sekitar gunung ini habis terbakar. Pada 19 Desember 2010, sejumlah kelompok pencinta alam se-Ambon yang didukung oleh Dinas Kehutanan Kecamatan Salahutu serta BKSDA Maluku mengadakan reboisasi hutan-hutan di sekitar Gunung Salahutu. Mereka menanami lahan gundul dengan 1.000 pohon mangga, rambutan, dan linggua.
 ## Hidrologi
-Ada lebih kurang 17 buah sungai dan sungai kecil yang mengaliri di Salahutu. Sungai dan sungai kecil ini dalam bahasa sehari-hari masyarakat di Salahutu disebut kali atau wae (ejaan lain: wai ). Negeri Suli dialiri tiga buah sungai yakni Sungai Waetatiri, Waeyari, dan Wae Lorihua. Tial dan Tenga-Tenga masing-masing dialiri satu sungai yaitu Sungai Wae Ratesina dan Waebong. Kemudian di Tulehu ada tiga sungai yaitu Wae Latu, Wae Mareta, dan Wae Rutung; Waai dialiri empat sungai yaitu Wae Atua, Wae Nusa, Wai Selaka, dan Wae Tasoi.
+Ada lebih kurang 17 buah sungai dan sungai kecil yang mengaliri di Salahutu. Sungai dan sungai kecil ini dalam bahasa sehari-hari masyarakat di Salahutu disebut kali atau wae (ejaan lain: wai). Negeri Suli dialiri tiga buah sungai yakni Sungai Waetatiri, Waeyari, dan Wae Lorihua. Tial dan Tenga-Tenga masing-masing dialiri satu sungai yaitu Sungai Wae Ratesina dan Waebong. Kemudian di Tulehu ada tiga sungai yaitu Wae Latu, Wae Mareta, dan Wae Rutung; Waai dialiri empat sungai yaitu Wae Atua, Wae Nusa, Wai Selaka, dan Wae Tasoi.
 Liang sebagai negeri terluas di kecamatan ini mempunyai jumlah aliran sungai yang juga lebih banyak dibanding negeri-negeri lain. Tercatat ada lima sungai dan sungai kecil yang mengaliri negeri ini, masing-masing adalah Sungai Wae Huhu, Wae Meten, Wae Osa, Wae Tomol, Wela.
 ## Iklim
 Salahutu dipengaruhi oleh iklim musim dan iklim laut tropis. Temperatur dalam derajat celcius tertinggi dirasakan pada bulan Februari. Pada bulan Februari temperatur rata-rata mencapai 28,5 0 C dan temperatur maksimum mencapai 34,3 0 C. Ada pula temperatur minimum tertinggi mencapai 24,7 0 C, tercatat pada bulan Maret dan Mei.
 Februari tercatat sebagai bulan dengan curah hujan terendah (34 mm). Bulan lain dengan curah hujan yang rendah antara lain November (37 mm) dan Januari (71 mm). Bulan terbasah di Salahutu berlangsung dari bulan Juli hingga September dengan curah hujan masing-masing mencapai 914 mm, 347 mm, dan 342 mm.
 ## Negeri-negeri di Salahutu dan Pemerintahannya
 Salahutu terdiri dari enam buah negeri, yakni sebagai berikut.
-- Liang (teun Uli Sailesi )
-- Suli ( Aman Surit Nuku Pati Ata Risanai )
-- Tenga-Tenga ( Louruhu Mowae )
-- Tial ( Uli Solemata )
-- Tulehu ( Aman Tuirehui )
-- Waai ( Hunimua Risinai Waitutuitu Labuhan Saheut )
+- Liang (teun Uli Sailesi)
+- Suli (Aman Surit Nuku Pati Ata Risanai)
+- Tenga-Tenga (Louruhu Mowae)
+- Tial (Uli Solemata)
+- Tulehu (Aman Tuirehui)
+- Waai (Hunimua Risinai Waitutuitu Labuhan Saheut)
 Di antara keenam negeri tersebut Baru Negeri Waai yang sudah memiliki raja definitif, sedangkan 5 negeri lainnya belum memiliki raja definitif, sehingga kekosongan posisi atau jabatan raja diisi oleh pejabat yang berkedudukan sebagai kepala pemerintahan. Berikut nama-nama pejabat di tiap negeri di Salahutu.
 ## Satuan Lingkungan di Bawah Negeri
 Berikut adalah data mengenai satuan lingkungan di bawah negeri di Kecamatan Salahutu.

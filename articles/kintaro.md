@@ -2,12 +2,12 @@
 title: Kintarō
 category: Cerita rakyat Jepang
 summary: adalah tokoh cerita rakyat Jepang berupa anak laki-laki bertenaga superkuat. Ia digambarkan sebagai anak laki-laki sehat yang memakai rompi merah bertuliskan aksara kanji (emas).
-tags: cerita rakyat jepang, kintar
+tags: kintar
 ---
 
-adalah tokoh cerita rakyat Jepang berupa anak laki-laki bertenaga superkuat. Ia digambarkan sebagai anak laki-laki sehat yang memakai rompi merah bertuliskan aksara kanji (emas). Di tangannya, Kintaro membawa kapak ( masakari ) yang disandarkan ke bahu. Ia juga kadang-kadang digambarkan sedang menunggang beruang.
-Cerita Kintaro dikaitkan dengan perayaan hari anak laki-laki di Jepang. Kintaro dijadikan tema boneka bulan lima (五月人形 gogatsu ningyō ) yang dipajang untuk merayakan Hari Anak-anak. Orang tua yang memajang boneka Kintaro berharap anak laki-lakinya tumbuh sehat, kuat, dan berani seperti Kintaro. Selain itu, Kintaro sering digambarkan menunggang ikan koi pada koinobori.
-Cerita Kintaro konon berasal dari kisah masa kecil seorang samurai bernama dari zaman Heian. Menurut legenda, ibunya adalah seorang Yama-uba (wanita dari gunung, atau yamamba ) yang hamil akibat perbuatan dewa petir Raijin. Kisah lain mengatakan, ibunya melahirkan bayi Kintaro dari hasil hubungannya dengan seekor naga merah.
+adalah tokoh cerita rakyat Jepang berupa anak laki-laki bertenaga superkuat. Ia digambarkan sebagai anak laki-laki sehat yang memakai rompi merah bertuliskan aksara kanji (emas). Di tangannya, Kintaro membawa kapak (masakari) yang disandarkan ke bahu. Ia juga kadang-kadang digambarkan sedang menunggang beruang.
+Cerita Kintaro dikaitkan dengan perayaan hari anak laki-laki di Jepang. Kintaro dijadikan tema boneka bulan lima (五月人形 gogatsu ningyō) yang dipajang untuk merayakan Hari Anak-anak. Orang tua yang memajang boneka Kintaro berharap anak laki-lakinya tumbuh sehat, kuat, dan berani seperti Kintaro. Selain itu, Kintaro sering digambarkan menunggang ikan koi pada koinobori.
+Cerita Kintaro konon berasal dari kisah masa kecil seorang samurai bernama dari zaman Heian. Menurut legenda, ibunya adalah seorang Yama-uba (wanita dari gunung, atau yamamba) yang hamil akibat perbuatan dewa petir Raijin. Kisah lain mengatakan, ibunya melahirkan bayi Kintaro dari hasil hubungannya dengan seekor naga merah.
 ## Legenda
 Menurut catatan Kuil Kintaro di kota Oyama, Shizuoka, Kintaro konon lahir bulan 5 tahun 965. Ibunya bernama Yaegiri, putri dari ahli ukir bernama Jūbei yang bekerja di Kyoto. Kintaro adalah anaknya dengan pekerja istana bernama Sakata Kurando. Setelah mengandung, Yaegiri pulang ke kampung halaman untuk melahirkan Kintaro. Namun setelah itu, Yaegiri tidak lagi kembali ke Kyoto karena ayah Kintaro sudah meninggal dunia.
 Kintaro dibesarkan ibunya di kampung halamannya di Gunung Ashigara. Kintaro tumbuh sebagai anak yang kuat, tetapi ramah dan berbakti kepada ibunya. Setelah besar, Kintaro bergulat sumo melawan beruang di Gunung Ashigara.

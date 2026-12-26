@@ -1,12 +1,12 @@
 ---
 title: Dallara DW12
 category: Seri IndyCar
-summary: Dallara DW12 (dengan nama asli Dallara IR-12 ) merupakan model mobil balap IndyCar Series yang digunakan oleh seluruh tim dan pembalap IndyCar Series.
-tags: seri indycar, dallara
+summary: Dallara DW12 (dengan nama asli Dallara IR-12) merupakan model mobil balap IndyCar Series yang digunakan oleh seluruh tim dan pembalap IndyCar Series.
+tags: dallara
 ---
 
-Dallara DW12 (dengan nama asli Dallara IR-12 ) merupakan model mobil balap IndyCar Series yang digunakan oleh seluruh tim dan pembalap IndyCar Series.
-Mobil ini dibangun oleh Dallara sebagai bagian proyek tender pembangunan sasis yang ditetapkan oleh IndyCar. Proyek tersebut dikenal dengan nama ICONIC, singkatan dari Innovative, Competitive, Open-Wheel, New, Industry-Relevant, Cost-Effective . Proyek pembangunan sasis ini diluncurkan sebagai respon tindakan dari krisis keuangan dunia yang dampaknya mulai terasa di dunia olahraga, khususnya balap mobil. Diharapkan dengan proyek ICONIC ini selain seri IndyCar bisa lebih kompetitif, biaya pengeluaran tim juga bisa ditekan dan bisa menghemat bahan bakar dengan spek mesin baru. Selain itu balapan juga bisa lebih enak untuk ditonton dengan beragam aksi menarik dan tentu saja mobil aman untuk pembalap yang mengendarainya. Harapan-harapan tersebut jelas tidak akan bisa terpenuhi jika IndyCar hanya memperbaiki dan merevisi sasis IR-05 yang digunakan di IndyCar sejak 2003.
+Dallara DW12 (dengan nama asli Dallara IR-12) merupakan model mobil balap IndyCar Series yang digunakan oleh seluruh tim dan pembalap IndyCar Series.
+Mobil ini dibangun oleh Dallara sebagai bagian proyek tender pembangunan sasis yang ditetapkan oleh IndyCar. Proyek tersebut dikenal dengan nama ICONIC, singkatan dari Innovative, Competitive, Open-Wheel, New, Industry-Relevant, Cost-Effective. Proyek pembangunan sasis ini diluncurkan sebagai respon tindakan dari krisis keuangan dunia yang dampaknya mulai terasa di dunia olahraga, khususnya balap mobil. Diharapkan dengan proyek ICONIC ini selain seri IndyCar bisa lebih kompetitif, biaya pengeluaran tim juga bisa ditekan dan bisa menghemat bahan bakar dengan spek mesin baru. Selain itu balapan juga bisa lebih enak untuk ditonton dengan beragam aksi menarik dan tentu saja mobil aman untuk pembalap yang mengendarainya. Harapan-harapan tersebut jelas tidak akan bisa terpenuhi jika IndyCar hanya memperbaiki dan merevisi sasis IR-05 yang digunakan di IndyCar sejak 2003.
 ## Perkembangan dan perakitan
 Dallara berhasil memenangkan kembali tender kontrak pengadaan sasis IndyCar, dengan proyek DW12 (dinamai untuk menghormati Dan Wheldon, salah satu pembalap IndyCar yang telah memberikan begitu banyak untuk pengembangan mobil balap untuk Dallara yang tewas secara tragis dalam balapan terakhir musim 2011 yang berlangsung di Las Vegas Motor Speedway).
 Secara teknis, sasis ini lebih menonjol (gemuk) dari sais sebelumnya yaitu model IR-05. Sasis DW12 ini didesain ulang dari nol. Kelebihannya terletak pada sistem pengamanan kokpit pembalap yang baru dan fitur aero yang bagus. Sasis ini diklaim mampu mencegah mobil melayang saat bersentuhan dengan roda mobil yang ada di depannya.

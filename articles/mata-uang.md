@@ -2,7 +2,7 @@
 title: Mata uang
 category: Mata uang
 summary: Mata uang adalah satuan nilai alat pembayaran berupa uang yang diterima dan berlaku sebagai alat pembayaran yang sah dan melakukan transaksi ekonomi di suatu negara. Masing-masing negara mempunyai satuan nilai mata uang yang berbeda.
-tags: mata uang, sistem pembayaran, 1000 artikel penting wikipedia
+tags: sistem pembayaran
 ---
 
 Mata uang adalah satuan nilai alat pembayaran berupa uang yang diterima dan berlaku sebagai alat pembayaran yang sah dan melakukan transaksi ekonomi di suatu negara. Masing-masing negara mempunyai satuan nilai mata uang yang berbeda. Mata uang mencakup uang kertas dan uang logam yang dikeluarkan oleh bank sentral atau otoritas keuangan suatu negara yang bertindak sebagai pemasok tunggal sekaligus memantau peredaran uang di dalam sistem perekonomian yang berlaku.

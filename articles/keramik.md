@@ -2,7 +2,7 @@
 title: Keramik
 category: Kriya
 summary: Keramik merupakan jenis produk yang dibuat dengan bahan utama tanah liat yang dibentuk dan dibakar dengan suhu 600o Celcius hingga lebih dari 1300o Celcius sehingga terjadi perubahan sifat tanah liat menjadi lebih kuat.
-tags: kriya, bahan keramik, keramik
+tags: bahan keramik, keramik
 ---
 
 Keramik merupakan jenis produk yang dibuat dengan bahan utama tanah liat yang dibentuk dan dibakar dengan suhu 600o Celcius hingga lebih dari 1300o Celcius sehingga terjadi perubahan sifat tanah liat menjadi lebih kuat. Keramik sudah dikenal sejak zaman neolitikum. Sejumlah penemuan purbakala seperti pecahan kecil tembikar di bukit kulit kerang Sumatera menjadi bukti keberadaan keramik di masa lampau.

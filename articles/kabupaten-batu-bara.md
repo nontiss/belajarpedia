@@ -2,7 +2,7 @@
 title: Kabupaten Batu Bara
 category: Kabupaten Batu Bara
 summary: Kabupaten Batu Bara adalah salah satu kabupaten yang berada di Provinsi Sumatera Utara, Indonesia. Dewan Perwakilan Rakyat Republik Indonesia menyetujui rancangan undang-undang pembentukannya tanggal 2 Januari 2007.
-tags: kabupaten batu bara, kabupaten di sumatera utara, kabupaten
+tags: kabupaten di sumatera utara, kabupaten
 ---
 
 Kabupaten Batu Bara adalah salah satu kabupaten yang berada di Provinsi Sumatera Utara, Indonesia. Dewan Perwakilan Rakyat Republik Indonesia menyetujui rancangan undang-undang pembentukannya tanggal 2 Januari 2007.

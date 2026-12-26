@@ -2,7 +2,7 @@
 title: Prasasti Tugu
 category: Kerajaan Tarumanagara
 summary: Prasasti Tugu adalah salah satu prasasti yang berasal dari Kerajaan Tarumanagara. Prasasti tersebut isinya menerangkan penggalian Sungai Candrabaga oleh Rajadirajaguru dan penggalian Sungai Gomati oleh Purnawarman pada tahun ke-22 masa peme
-tags: kerajaan tarumanagara, prasasti di jakarta, situs arkeologi sunda, prasasti
+tags: prasasti di jakarta, situs arkeologi sunda, prasasti
 ---
 
 Prasasti Tugu adalah salah satu prasasti yang berasal dari Kerajaan Tarumanagara. Prasasti tersebut isinya menerangkan penggalian Sungai Candrabaga oleh Rajadirajaguru dan penggalian Sungai Gomati oleh Purnawarman pada tahun ke-22 masa pemerintahannya. Penggalian sungai tersebut merupakan gagasan untuk menghindari bencana alam berupa banjir yang sering terjadi pada masa pemerintahan Purnawarman, dan kekeringan yang terjadi pada musim kemarau.

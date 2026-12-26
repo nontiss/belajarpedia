@@ -1,11 +1,11 @@
 ---
 title: Daerah Karlovy Vary
 category: Daerah di Ceko
-summary: Daerah Karlovy Vary ( ) adalah unit administratif ( kraj ) dari Ceko, yang terletak di bagian paling barat dari Ceko. Dinamai berdasarkan ibu kotanya Karlovy Vary. Daerah ini dikenal dengan spa, termasuk Karlovy Vary dan Mariánské Lázně.
-tags: daerah di ceko, daerah karlovy vary, daerah, karlovy
+summary: Daerah Karlovy Vary adalah unit administratif (kraj) dari Ceko, yang terletak di bagian paling barat dari Ceko. Dinamai berdasarkan ibu kotanya Karlovy Vary. Daerah ini dikenal dengan spa, termasuk Karlovy Vary dan Mariánské Lázně.
+tags: daerah karlovy vary, daerah, karlovy
 ---
 
-Daerah Karlovy Vary ( ) adalah unit administratif ( kraj ) dari Ceko, yang terletak di bagian paling barat dari Ceko. Dinamai berdasarkan ibu kotanya Karlovy Vary. Daerah ini dikenal dengan spa, termasuk Karlovy Vary dan Mariánské Lázně.
+Daerah Karlovy Vary adalah unit administratif (kraj) dari Ceko, yang terletak di bagian paling barat dari Ceko. Dinamai berdasarkan ibu kotanya Karlovy Vary. Daerah ini dikenal dengan spa, termasuk Karlovy Vary dan Mariánské Lázně.
 Daerah Karlovy Vary, sebagai unit pemerintahan sendiri teritorial yang lebih tinggi, dibentuk pada tahun 2000 di bagian utara Daerah Bohemia Barat. Ibu kota daerah ini adalah Karlovy Vary. Dalam hal ukuran, jumlah kotamadya, dan jumlah penduduk, daerah ini termasuk di antara daerah terkecil di Ceko. Luas wilayahnya (3.314 km2) mencakup 4,25% wilayah Ceko. Daerah Karlovy Vary merupakan daerah terkecil ketiga berdasarkan luas wilayah, tepat setelah Praha dan Daerah Liberec. Berdasarkan jumlah penduduk, Daerah Karlovy Vary merupakan daerah dengan jumlah penduduk terkecil di Ceko, dengan sekitar 279.000 penduduk.
 ## Geografi
 Sebesar 43,1% dari Daerah Karlovy Vary ditutupi oleh hutan. Secara geomorfologis, daerah ini termasuk dalam Sistem Pegunungan Erzgebirge, dengan bentang alam meliputi Pegunungan Erzgebirge (Dataran Tinggi Klínovec), Smrčiny (Dataran Tinggi Aš, Perbukitan Hazlov, dan Perbukitan Cheb), Cekungan Cheb, Cekungan Sokolov, Pegunungan Doupov, serta Dataran Tinggi Karlovy Vary (Hutan Slavkov, Dataran Tinggi Teplá, dan Dataran Tinggi Bezdružice). Dari arah barat ke timur, daerah ini dialiri oleh sungai Ohře, yang mengalirkan air dari sebagian besar daerah dan dikenal memiliki kualitas air yang sangat bersih.

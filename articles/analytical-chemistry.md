@@ -1,11 +1,11 @@
 ---
 title: Analytical chemistry
 category: Analytical chemistry
-summary: Analytical chemistry (or chemical analysis ) is the branch of chemistry concerned with the development and application of methods to identify the chemical composition of materials and quantify the amounts of components in mixtures.
-tags: analytical chemistry, materials science, analytical, chemistry
+summary: Analytical chemistry (or chemical analysis) is the branch of chemistry concerned with the development and application of methods to identify the chemical composition of materials and quantify the amounts of components in mixtures.
+tags: materials science, analytical, chemistry
 ---
 
-Analytical chemistry (or chemical analysis ) is the branch of chemistry concerned with the development and application of methods to identify the chemical composition of materials and quantify the amounts of components in mixtures. It focuses on methods to identify unknown compounds, possibly in a mixture or solution, and quantify a compound's presence in terms of amount of substance (in any phase), concentration (in aqueous or solution phase), percentage by mass or number of moles in a mixture of compounds (or partial pressure in the case of gas phase).
+Analytical chemistry (or chemical analysis) is the branch of chemistry concerned with the development and application of methods to identify the chemical composition of materials and quantify the amounts of components in mixtures. It focuses on methods to identify unknown compounds, possibly in a mixture or solution, and quantify a compound's presence in terms of amount of substance (in any phase), concentration (in aqueous or solution phase), percentage by mass or number of moles in a mixture of compounds (or partial pressure in the case of gas phase).
 It encompasses both classical techniques (e.g. titration, gravimetric analysis) and modern instrumental approaches (e.g. spectroscopy, chromatography, mass spectrometry, electrochemical methods). Modern analytical chemistry is deeply intertwined with data analysis and chemometrics, and is increasingly shaped by trends such as automation, miniaturization, and real-time sensing, with applications across fields as diverse as biochemistry, medicinal chemistry, forensic science, archaeology, nutritional science, agricultural chemistry, chemical synthesis, metallurgy, chemical engineering and materials science.
 In the age of "big data", analytical chemistry, along with chemometrics and bioinformatics, has become central to interpreting complex results from high-throughput techniques like gas chromatography-mass spectrometry (GCMS), high-performance liquid chromatography, inductively coupled plasma mass spectrometry, and high-resolution mass spectrometry. There is also a strong trend towards miniaturization, automation, and the development of real-time, point-of-care diagnostic sensors.
 ## History
@@ -58,9 +58,9 @@ where
 - is the true value.
 - is the observed value.
 An error of a measurement is an inverse measure of accurate measurement (i.e., smaller the error greater the accuracy of the measurement).
-Errors can be expressed relatively. Given the relative error ( ):
+Errors can be expressed relatively. Given the relative error:
 The percent error can also be calculated:
-To use these values in a function, it may be useful to calculate the error of the function. If is a function with variables, the propagation of uncertainty must be calculated in order to know the error in :
+To use these values in a function, it may be useful to calculate the error of the function. If is a function with variables, the propagation of uncertainty must be calculated in order to know the error in:
 ## Standards
 ## Standard curve
 A general method for analysis of concentration involves the creation of a calibration curve. This allows for the determination of the amount of a chemical in a material by comparing the results of an unknown sample to those of a series of known standards. If the concentration of an element or compound in a sample exceeds the detection range of the technique, it can simply be diluted in a pure solvent. If the amount in the sample is below an instrument's range of measurement, the method of addition can be used. In this method, a known quantity of the element or compound under study is added, and the difference between the concentration added and the concentration observed is the amount actually in the sample.

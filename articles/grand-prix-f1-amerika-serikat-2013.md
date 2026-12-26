@@ -1,16 +1,16 @@
 ---
 title: Grand Prix F1 Amerika Serikat 2013
 category: Grand Prix Amerika Serikat
-summary: Grand Prix Amerika Serikat 2013 (dengan nama resmi: 2013 Formula 1 United States Grand Prix ) adalah sebuah balapan mobil Formula Satu yang diadakan di Sirkuit Internasional Austin pada tanggal 17 November 2013.
-tags: grand prix amerika serikat, grand prix f1 2013, grand, amerika, serikat
+summary: Grand Prix Amerika Serikat 2013 (dengan nama resmi: 2013 Formula 1 United States Grand Prix) adalah sebuah balapan mobil Formula Satu yang diadakan di Sirkuit Internasional Austin pada tanggal 17 November 2013.
+tags: grand prix f1 2013, grand, amerika, serikat
 ---
 
-Grand Prix Amerika Serikat 2013 (dengan nama resmi: 2013 Formula 1 United States Grand Prix ) adalah sebuah balapan mobil Formula Satu yang diadakan di Sirkuit Internasional Austin pada tanggal 17 November 2013. Balapan tersebut merupakan putaran yang kedelapan belas dan kedua dari terakhir dari musim 2013, dan menandai putaran yang kedua dari Grand Prix Amerika Serikat di Austin. Perlombaan ini dimenangkan oleh pembalap Red Bull-Renault, yaitu Sebastian Vettel, untuk kemenangan kedelapan secara berturut-turut, yang merupakan sebuah rekor F1 yang baru untuk kemenangan berturut-turut dalam satu musim.
+Grand Prix Amerika Serikat 2013 (dengan nama resmi: 2013 Formula 1 United States Grand Prix) adalah sebuah balapan mobil Formula Satu yang diadakan di Sirkuit Internasional Austin pada tanggal 17 November 2013. Balapan tersebut merupakan putaran yang kedelapan belas dan kedua dari terakhir dari musim 2013, dan menandai putaran yang kedua dari Grand Prix Amerika Serikat di Austin. Perlombaan ini dimenangkan oleh pembalap Red Bull-Renault, yaitu Sebastian Vettel, untuk kemenangan kedelapan secara berturut-turut, yang merupakan sebuah rekor F1 yang baru untuk kemenangan berturut-turut dalam satu musim.
 Ini akan menjadi kemenangan yang terakhir bagi tim Red Bull di Circuit of the Americas hingga Grand Prix Amerika Serikat 2021.
 ## Laporan
 ## Latar belakang sebelum lomba
 ## Perubahan pembalap
-Kimi Räikkönen secara resmi mengumumkan seminggu sebelum Grand Prix ini berlangsung bahwa dia akan melewatkan dua balapan terakhir di musim 2013, untuk menjalani operasi punggung. Dia ingin menunda operasi hingga akhir musim, tetapi mengalami ketidaknyamanan yang semakin parah dibandingkan dengan balapan sebelumnya. Keputusan Räikkönen berarti bahwa balapan sebelumnya adalah balapan terakhirnya yang mana dia berkompetisi untuk tim Lotus, setelah setuju untuk bergabung kembali bersama dengan tim Ferrari untuk musim . Tempatnya digantikan oleh rekan senegaranya, yaitu Heikki Kovalainen, yang menandatangani kontrak berdurasi selama dua balapan dengan tim.
+Kimi Räikkönen secara resmi mengumumkan seminggu sebelum Grand Prix ini berlangsung bahwa dia akan melewatkan dua balapan terakhir di musim 2013, untuk menjalani operasi punggung. Dia ingin menunda operasi hingga akhir musim, tetapi mengalami ketidaknyamanan yang semakin parah dibandingkan dengan balapan sebelumnya. Keputusan Räikkönen berarti bahwa balapan sebelumnya adalah balapan terakhirnya yang mana dia berkompetisi untuk tim Lotus, setelah setuju untuk bergabung kembali bersama dengan tim Ferrari untuk musim. Tempatnya digantikan oleh rekan senegaranya, yaitu Heikki Kovalainen, yang menandatangani kontrak berdurasi selama dua balapan dengan tim.
 ## Ban
 Sama seperti di Grand Prix Amerika Serikat pada musim sebelumnya, pemasok ban Pirelli akan menghadirkan ban kompon keras berpita oranye sebagai ban "prima" yang lebih keras dan ban kompon medium berpita putih sebagai ban ban "opsi" yang lebih lembut.
 ## Sesi latihan bebas

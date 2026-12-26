@@ -2,7 +2,7 @@
 title: Spektrum elektromagnetik
 category: Spektrum elektromagnetik
 summary: Spektrum elektromagnetik adalah rentang frekuensi gelombang elektromagnetik dalam semua radiasi elektromagnetik.
-tags: spektrum elektromagnetik, radiasi elektromagnetik, spektrum, elektromagnetik
+tags: radiasi elektromagnetik, spektrum, elektromagnetik
 ---
 
 Spektrum elektromagnetik adalah rentang frekuensi gelombang elektromagnetik dalam semua radiasi elektromagnetik. Pengamatan spektrum elektromagnetik terjadi di dalam sinyal radio, sinyal televisi, sinyal radar, cahaya tak terlihat, sinar-xX dan sinar gama dengan kecepatan cahaya. Spektrum elektromagnetik dapat dijelaskan dalam panjang gelombang, frekuensi, atau tenaga per foton. Spektrum ini secara langsung berkaitan dengan panjang gelombang dikalikan dengan frekuensi, hasilnya kecepatan cahaya, yatiu 300 Mm/s (300 MmHz), energi dari foton sebesar 4.1 feV per Hz, yaitu 4.1μeV/GH dan panjang gelombang dikalikan dengan energi per foton adalah 1.24 μeVm
@@ -29,7 +29,7 @@ Dalam ilmu astronomi, piringan akresi di sekeliling bintang neutron dan lubang h
 ## Sinar gama
 Sinar gama ditemukan oleh Paul Ulrich Villard pada tahun 1900. Sinar gama merupakan foton yang memiliki energi paling tinggi dan tidak memiliki batas bawah panjang gelombang. Dalam astronomi, sinar gama digunakan untuk meneliti objek atau wilayah berenergi tinggi. Meskipun demikian, sama seperti teleskop sinar-X, penelitian yang melibatkan sinar gama dari ruang angkasa hanya dapat dilakukan menggunakan teleskop di luar atmosfer Bumi. Dalam kedokteran nuklir, sinar gama digunakan dalam teknologi pemindai PET.
 ## Properti fisik
-Gelombang elektromagnetik biasanya didefinisikan menggunakan properti fisik frekuensi f , panjang gelombang λ, atau energi foton E . Panjang gelombang berbanding terbalik terhadap frekuensi, contohnya sinar gama yang memiliki panjang gelombang lebih kecil daripada atom tetapi memiliki frekuensi yang besar. Sementara itu, energi foton berbanding lurus terhadap frekuensi gelombang. Hubungan-hubungan di atas dapat dinyatakan sebagai persamaan:
+Gelombang elektromagnetik biasanya didefinisikan menggunakan properti fisik frekuensi f, panjang gelombang λ, atau energi foton E. Panjang gelombang berbanding terbalik terhadap frekuensi, contohnya sinar gama yang memiliki panjang gelombang lebih kecil daripada atom tetapi memiliki frekuensi yang besar. Sementara itu, energi foton berbanding lurus terhadap frekuensi gelombang. Hubungan-hubungan di atas dapat dinyatakan sebagai persamaan:
 dengan:
 - c = atau kecepatan cahaya di ruang vakum
 - h = adalah konstanta Planck.

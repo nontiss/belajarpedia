@@ -1,12 +1,12 @@
 ---
 title: Shuffle!
 category: Permainan komputer
-summary: adalah novel visual hentai pertama produksi Navel. Selain versi komputer pribadi, Shuffle! juga memiliki versi Playstation 2 dengan judul Shuffle On The Stage .
-tags: permainan komputer, permainan playstation 2, shuffle
+summary: adalah novel visual hentai pertama produksi Navel. Selain versi komputer pribadi, Shuffle! juga memiliki versi Playstation 2 dengan judul Shuffle On The Stage.
+tags: permainan playstation 2, shuffle
 ---
 
-adalah novel visual hentai pertama produksi Navel. Selain versi komputer pribadi, Shuffle! juga memiliki versi Playstation 2 dengan judul Shuffle On The Stage . Versi Windows diterjemahkan dalam bahasa Inggris oleh MangaGamer pada tahun 2009, dan versi PS2 dilokalisasi ke dalam bahasa Inggris oleh YumeHaven pada tahun 2016 di Steam. Shuffle! begitu populer sebagai permainan video hingga dibuat versi animenya sebanyak 24 episode, ditambah Shuffle! Memories (berisi memori-memori para tokoh utama) sebanyak 12 episode.
-Sebagai kelanjutan dari Shuffle!, Navel membuat permainan video dengan judul Tick! Tack! , Really?Really! , dan karakter-karakter yang ada di Shuffle! juga akan muncul pada game keluaran terbaru ね~PON?×らいPON! juga karakter-karakter Soul Link, proyek kedua Navel. Seniman dari Shuffle! adalah Aoi Nishimata dan Hiro Suzuhira, yang juga mewarnai karya seni dalam pembuatan permainan keluaran Navel lainnya.
+adalah novel visual hentai pertama produksi Navel. Selain versi komputer pribadi, Shuffle! juga memiliki versi Playstation 2 dengan judul Shuffle On The Stage. Versi Windows diterjemahkan dalam bahasa Inggris oleh MangaGamer pada tahun 2009, dan versi PS2 dilokalisasi ke dalam bahasa Inggris oleh YumeHaven pada tahun 2016 di Steam. Shuffle! begitu populer sebagai permainan video hingga dibuat versi animenya sebanyak 24 episode, ditambah Shuffle! Memories (berisi memori-memori para tokoh utama) sebanyak 12 episode.
+Sebagai kelanjutan dari Shuffle!, Navel membuat permainan video dengan judul Tick! Tack!, Really?Really!, dan karakter-karakter yang ada di Shuffle! juga akan muncul pada game keluaran terbaru ね~PON?×らいPON! juga karakter-karakter Soul Link, proyek kedua Navel. Seniman dari Shuffle! adalah Aoi Nishimata dan Hiro Suzuhira, yang juga mewarnai karya seni dalam pembuatan permainan keluaran Navel lainnya.
 ## SHUFFLE! On The Stage
 SHUFFLE! On The Stage adalah game dengan alur cerita yang sama seperti SHUFFLE! biasa produksi Navel. Bedanya disini adalah jika pada versi pc Rin akan memilih antara Lishianthus, Nerine, Kaede Fuyou, Asa Shigure, dan Primula, maka dalam versi playstation2 ia dapat memilih 3 anggota tambahan yakni Kareha, Mayumi Thyme, dan Tsubomi, adik Kareha. Dan yang jika dalam versi pc SHUFFLE! adalah game hentai, maka dalam versi playstation2 SHUFFLE! On The Stage memiliki cg hentai yang dikurangi dan lebih sedikit. Rencananya Kadokawa juga akan merilis game SHUFFLE! versi playstation2-nya, yang berjudul SHUFFLE! On The Stage, Kadokawa The Best dan storyline-nya akan dibuat dalam VN dalam PC dengan judul Shuffle! Essence+.
 ## Tick! Tack!

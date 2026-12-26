@@ -2,7 +2,7 @@
 title: Kode etik jurnalistik
 category: Etika
 summary: Kode Etik Jurnalistik adalah himpunan etika profesi kewartawanan. Wartawan selain dibatasi oleh ketentuan hukum, seperti Undang-Undang Pers Nomor 40 Tahun 1999, juga harus berpegang kepada kode etik jurnalistik.
-tags: etika, kewartawanan, wartawan, jurnalistik
+tags: kewartawanan, wartawan, jurnalistik
 ---
 
 Kode Etik Jurnalistik adalah himpunan etika profesi kewartawanan. Wartawan selain dibatasi oleh ketentuan hukum, seperti Undang-Undang Pers Nomor 40 Tahun 1999, juga harus berpegang kepada kode etik jurnalistik. Tujuannya adalah agar wartawan bertanggung jawab dalam menjalankan profesinya, yaitu mencari dan menyajikan informasi.

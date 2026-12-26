@@ -2,13 +2,13 @@
 title: Resistor
 category: Komponen elektronik
 summary: Resistor atau penghambat merupakan komponen elektronik yang memiliki dua pin dan dirancang untuk mengatur tegangan listrik dan arus listrik.
-tags: komponen elektronik, komponen kelistrikan, 1000 artikel penting wikipedia, resistor
+tags: komponen kelistrikan, resistor
 ---
 
 Resistor atau penghambat merupakan komponen elektronik yang memiliki dua pin dan dirancang untuk mengatur tegangan listrik dan arus listrik. Resistor mempunyai nilai resistansi (tahanan) tertentu yang dapat memproduksi tegangan listrik di antara kedua pin di mana nilai tegangan terhadap resistansi tersebut berbanding lurus dengan arus yang mengalir, berdasarkan persamaan hukum Ohm:
 Resistor digunakan sebagai bagian dari rangkaian elektronik dan merupakan salah satu komponen yang paling sering digunakan. Resistor dapat dibuat dari bermacam-macam komponen dan film, bahkan kawat resistansi (kawat yang dibuat dari paduan resistivitas tinggi seperti nikel-kromium).
-Karakteristik utama dari resistor adalah resistansinya dan daya listrik yang dapat dihantarkan. Karakteristik lain termasuk koefisien suhu, derau listrik ( noise ), dan induktansi.
-Resistor dapat dipadukan ke dalam rangkaian kacukan ( hybrid circuit ) dan papan sirkuit cetak (PCB), bahkan rangkaian terpadu (IC). Ukuran dan letak kaki bergantung pada rancangan rangkaian, kebutuhan daya resistor harus cukup dan disesuaikan dengan kebutuhan arus rangkaian agar tidak terbakar.
+Karakteristik utama dari resistor adalah resistansinya dan daya listrik yang dapat dihantarkan. Karakteristik lain termasuk koefisien suhu, derau listrik (noise), dan induktansi.
+Resistor dapat dipadukan ke dalam rangkaian kacukan (hybrid circuit) dan papan sirkuit cetak (PCB), bahkan rangkaian terpadu (IC). Ukuran dan letak kaki bergantung pada rancangan rangkaian, kebutuhan daya resistor harus cukup dan disesuaikan dengan kebutuhan arus rangkaian agar tidak terbakar.
 ## Satuan
 Ohm (simbol: Ω) adalah satuan SI untuk resistansi listrik, diambil dari nama Georg Ohm.
 Satuan yang digunakan prefix:
@@ -52,9 +52,9 @@ Resistor pasang-permukaan saat ini biasanya terlalu kecil untuk ditandai.
 ## Penandaan tipe industri
 Format:
 XX YYYZ
-- X : kode tipe
-- Y : nilai resistansi
-- Z : toleransi
+- X: kode tipe
+- Y: nilai resistansi
+- Z: toleransi
 Rentang suhu operasional membedakan komponen kelas komersial, kelas industri dan kelas militer.
 - Kelas komersial: 0 °C hingga 70 °C
 - Kelas industri: −40 °C hingga 85 °C (sering kali −25 °C hingga 85 °C)

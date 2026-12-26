@@ -2,11 +2,11 @@
 title: Sistem bilangan biner
 category: Sistem bilangan
 summary: Sistem bilangan biner atau sistem bilangan basis dua adalah sistem penulisan angka untuk dengan menggunakan dua simbol, umumnya "0" (nol) dan "1" (satu). Bilangan yang dituliskan dengan cara ini disebut dengan bilangan biner.
-tags: sistem bilangan, sistem, bilangan, biner
+tags: sistem, bilangan, biner
 ---
 
 Sistem bilangan biner atau sistem bilangan basis dua adalah sistem penulisan angka untuk dengan menggunakan dua simbol, umumnya "0" (nol) dan "1" (satu). Bilangan yang dituliskan dengan cara ini disebut dengan bilangan biner. Bilangan biner juga dapat merujuk pada bilangan rasional yang memiliki representasi terbatas dalam sistem bilangan biner.
-Sistem bilangan biner adalah suatu notasi posisional dengan nilai basis 2. Setiap digit pada sistem ini disebut bit ( binary digit ). Karena penerapannya yang mudah sebagai gerbang logika dalam rangkaian-rangkaian elektronik, sistem biner digunakan oleh hampir semua perangkat komputer dan berbasis-komputer karena kesederhanaan bahasa dan kekebalannya terhadap derau ( noise ) dalam penerapan dunia nyata.
+Sistem bilangan biner adalah suatu notasi posisional dengan nilai basis 2. Setiap digit pada sistem ini disebut bit (binary digit). Karena penerapannya yang mudah sebagai gerbang logika dalam rangkaian-rangkaian elektronik, sistem biner digunakan oleh hampir semua perangkat komputer dan berbasis-komputer karena kesederhanaan bahasa dan kekebalannya terhadap derau (noise) dalam penerapan dunia nyata.
 ## Sejarah
 Sistem bilangan biner modern dipelajari di Eropa pada abad ke-16 dan ke-17 oleh Thomas Harriot dan Gottfried Leibniz. Namun, sistem yang berkaitan dengan bilangan biner telah muncul lebih awal di berbagai budaya termasuk Mesir kuno, Tiongkok, Eropa, dan India.
 ## Mesir
@@ -36,24 +36,24 @@ pendahuluan
 ## Konversi dari dan ke sistem bilangan lainnya
 ## Dari Biner ke Desimal
 Untuk setiap bilangan biner dengan digit:
-Bilangan desimalnya adalah hasil penjumlahan dari digit biner ( ) dikalikan dengan pangkat 2 nya ( ):
+Bilangan desimalnya adalah hasil penjumlahan dari digit biner dikalikan dengan pangkat 2 nya:
 Contoh:
 Tabel dibawah ini menunjukkan konversi bilangan biner 01010101 menjadi desimal.
-Diperoleh hasil akhir bahwa 01010101 2 = 85 10 .
+Diperoleh hasil akhir bahwa 01010101 2 = 85 10.
 ## Dari Desimal ke Biner
 Desimal = 10
-Bilangan yang mendekati 10 adalah 8 (2 3 ), selanjutnya hasil pengurangan 10-8 = 2 (2 1 ), sehingga dapat dijabarkan seperti berikut:
-10 = ( 1 x 2 3 ) + ( 0 x 2 2 ) + ( 1 x 2 1 ) + ( 0 x 2 0 )
+Bilangan yang mendekati 10 adalah 8 (2 3), selanjutnya hasil pengurangan 10-8 = 2 (2 1), sehingga dapat dijabarkan seperti berikut:
+10 = (1 x 2 3) + (0 x 2 2) + (1 x 2 1) + (0 x 2 0)
 Dari perhitungan di atas bilangan biner dari 10 adalah 1010.
 Dapat juga dengan cara lain yaitu 10: 2 = 5 sisa 0 (0 akan menjadi angka terakhir dalam bilangan biner),
 5 (hasil pembagian pertama): 2 = 2 sisa 1 (1 akan menjadi angka kedua terakhir dalam bilangan biner),
 2 (hasil pembagian kedua): 2 = 1 sisa 0 (0 akan menjadi angka ketiga terakhir dalam bilangan biner),
-1(hasil pembagian ketiga): 2 = 0 sisa 1 (1 akan menjadi angka pertama dalam bilangan biner) karena hasil bagi sudah 0 atau habis, sehingga bilangan biner dari 10 = 1010 .
+1(hasil pembagian ketiga): 2 = 0 sisa 1 (1 akan menjadi angka pertama dalam bilangan biner) karena hasil bagi sudah 0 atau habis, sehingga bilangan biner dari 10 = 1010.
 Atau dengan cara yang singkat:
-10:2=5( 0 ),
-5:2=2( 1 ),
-2:2=1( 0 ),
-1:2=0( 1 ) sisa hasil bagi dibaca dari belakang menjadi 1010 .
+10:2=5( 0),
+5:2=2( 1),
+2:2=1( 0),
+1:2=0( 1) sisa hasil bagi dibaca dari belakang menjadi 1010.
 ## Desimal ke biner
 ## Biner ke desimal
 ## Heksadesimal

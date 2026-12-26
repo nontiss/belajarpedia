@@ -1,11 +1,11 @@
 ---
 title: Gereja Katolik Armenia
 category: Takhta Apostolik
-summary: Gereja Katolik Armenia ( , Hay Kat’ołikē Ekełec’i ; ) adalah salah satu Gereja Timur partikular sui iuris di dalam Gereja Katolik.
-tags: takhta apostolik, organisasi agama yang didirikan tahun 1742, gereja, katolik, armenia
+summary: Gereja Katolik Armenia (Hay Kat’ołikē Ekełec’i) adalah salah satu Gereja Timur partikular sui iuris di dalam Gereja Katolik.
+tags: organisasi agama yang didirikan tahun 1742, gereja, katolik, armenia
 ---
 
-Gereja Katolik Armenia ( , Hay Kat’ołikē Ekełec’i ; ) adalah salah satu Gereja Timur partikular sui iuris di dalam Gereja Katolik. Gereja ini menjunjung kepemimpinan Uskup Roma, yang dikenal dengan istilah Supremasi Paus, dan oleh karena itu bersatu secara paripurna dengan Gereja Katolik. Tata laksana Gereja Katolik Armenia didasarkan atas hukum-hukum kanon khusus Gereja-Gereja Katolik Timur, yaitu Kitab Hukum Kanon Gereja-Gereja Timur .
+Gereja Katolik Armenia (Hay Kat’ołikē Ekełec’i) adalah salah satu Gereja Timur partikular sui iuris di dalam Gereja Katolik. Gereja ini menjunjung kepemimpinan Uskup Roma, yang dikenal dengan istilah Supremasi Paus, dan oleh karena itu bersatu secara paripurna dengan Gereja Katolik. Tata laksana Gereja Katolik Armenia didasarkan atas hukum-hukum kanon khusus Gereja-Gereja Katolik Timur, yaitu Kitab Hukum Kanon Gereja-Gereja Timur.
 Kepala Gereja Katolik Armenia sui iuris menyandang gelar Batrik Kilikia dan bermarkas di Gereja Katedral Santo Elias dan Santo Gregorius Sang Pencerah, Beirut, Libanon.
 ## Sejarah
 Setelah Gereja Apostolik Armenia, bersama Gereja-Gereja Ortodoks Oriental, secara resmi keluar dari persekutuan dengan gereja-gereja Kalsedon (Gereja-gereja yang menerima keputusan Konsili Kalsedon), banyak uskup Armenia mencoba memulihkan persekutuan penuh dengan Gereja Katolik. Pada tahun 1195 selama Perang Salib, gereja kerajaan Armenia di Kilikia bersatu dengan Gereja Katolik Roma. Persatuan ini bertahan sampai Kilikia ditaklukkan Kesultanan Mameluk pada tahun 1375.
@@ -20,11 +20,11 @@ Kebatrikan Takhta Kilikia adalah kewenangan tertinggi Gereja Katolik Armenia. Ja
 Berikut ini adalah yurisdiksi-yurisdiksi Gereja Katolik Armenia berikut jumlah umat masing-masing.
 ## Media cetak
 Gereja Katolik Armenia menerbitkan sejumlah media cetak:
-- Avedik , majalah resmi Gereja Katolik Armenia
-- Avedaper Verelk , majalah keagamaan, kerohanian, dan kebudayaan terbitan Gereja Katolik Armenia Santo Gregorius
-- Avedaper , buletin mingguan keuskupan-keuskupan Katolik Armenia
-- Gantch Hrechdagabedin , majalah resmi Rumah Religius Bunda Maria Bzommar
-- Massis , majalah bulanan umum
+- Avedik, majalah resmi Gereja Katolik Armenia
+- Avedaper Verelk, majalah keagamaan, kerohanian, dan kebudayaan terbitan Gereja Katolik Armenia Santo Gregorius
+- Avedaper, buletin mingguan keuskupan-keuskupan Katolik Armenia
+- Gantch Hrechdagabedin, majalah resmi Rumah Religius Bunda Maria Bzommar
+- Massis, majalah bulanan umum
 - Buletin-buletin gereja
 Gereja Katolik Armenia memiliki usaha-usaha percetakan yang sudah menerbitkan buku-buku ibadat, buku-buku rohani, majalah, selebaran, dan terjemahan-terjemahan dari media-media cetak Katolik.
 ## Galeri

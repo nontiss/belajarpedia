@@ -1,7 +1,7 @@
 ---
 title: Jane Eyre - CHAPTER I
 category: Buku domain publik
-summary: There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but since dinner (Mrs.
+summary: There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but since dinner Mrs.
 tags: buku, domain publik, charlotte bronte
 ---
 

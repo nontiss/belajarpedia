@@ -2,13 +2,13 @@
 title: Pulau Nain
 category: Pulau di Sulawesi Utara
 summary: Kata Nain dalam bahasa bajo penyebutannya adalah Naen. Jadi sering terjadi kesalahan penyebutan, ada yang menyebut ‘Nain’ dan ada yang menyebutnya ‘Naen’. Tidak terdapat perbedaan makna di antaranya.
-tags: pulau di sulawesi utara, pulau
+tags: pulau
 ---
 
 Kata Nain dalam bahasa bajo penyebutannya adalah Naen. Jadi sering terjadi kesalahan penyebutan, ada yang menyebut ‘Nain’ dan ada yang menyebutnya ‘Naen’. Tidak terdapat perbedaan makna di antaranya.
 ## Letak Geografis dan Luas Wilayah
 Desa Nain termasuk dalam wilayah Kecamatan Wori Kabupaten Minahasa Propinsi Sulawesi utara. Desa Nain merupakan suatu pulau. Jadi hanya ada satu desa di pulau ini, yaitu Desa Nain. Namun, daerah perkampungan (permukiman) penduduknya tersebar di sepanjang daerah Pulau Nain. Terdapat 3 perkampungan utama, yaitu Kampung Nain (Bajo-Siau), Kampung Tampi, dan Kampung Tarente. Di wilayah tanah Minahasa, tidak mengenai sistem desa, yang ada adalah istilah kampung. Kalaupun dinamakan Desa nain, itu adalah untuk keperluan administrasi tata negara Indonesia yang mengharuskan ada istilah desa atau kelurahan di bawah kecamatan. Ketiga kampung tersebut bukanlah daerah pemekaran dari satu buah desa. Atau dalam analogi sistem yang berlaku di Pulau Jawa, ketiga kampung itu berarti 3 buah desa. Namun, untuk memenuhi sistem desa, maka ketiga kampung itu disatukan dalam satu nama yaitu Desa Naen (sekadar formalitas semata). Tidak ada pemekaran Desa Nain pada tahun 2009.
-Pulau Nain masuk dalam wilayah Bagian Utara ( Northen Sections ) dari kawasan TN Bunaken bersama dengan 4 pulau lainnya (Bunaken, Manado Tua, Mantehage, Siladen dan pesisir Molas-Wori), di mana kawasan ini berada di antara 1o35’41’’ - 1o35’16’’ LU dan 124o50’50’’ - 124o49’22” BT.
+Pulau Nain masuk dalam wilayah Bagian Utara (Northen Sections) dari kawasan TN Bunaken bersama dengan 4 pulau lainnya (Bunaken, Manado Tua, Mantehage, Siladen dan pesisir Molas-Wori), di mana kawasan ini berada di antara 1o35’41’’ - 1o35’16’’ LU dan 124o50’50’’ - 124o49’22” BT.
 Pulau Nain merupakan pulau terjauh dalam kawasan TN Bunaken. Bisa ditempuh dengan perahu motor selama 1,5 jam dengan speedboad, atau selama 2,5 jam dengan perahu motor kecil 2 mesin 40 PK.
 ## Tofografi, Geologi, dan Kondisi Iklim
 Desa Nain (Pulau Nain) merupakan bagian dari Taman Nasional Bunaken. Luas Pulau Nain, dengan luas areal 166 Ha atau sekitar 4,98 Km2. Pulau Nain memiliki kemiringan sekitar 20o - 40o dengan ketinggian 139 meter di atas permukaan laut, jika dilihat dari timur atau barat berbentuk “sadel”.

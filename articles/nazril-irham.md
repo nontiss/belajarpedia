@@ -19,7 +19,7 @@ Bahkan sebelum kau dilahirkan
 Itu adalah pelengkap hidupmu.
 Itu adalah gurumu, maka cintailah dia.
 Penilaian Tuhan tidak dimulai saat kau menerimanya
-Karena semua orang akan menerimanya, tanpa terkecualiSelayaknya seperti orang-orang sebelumnya ..
+Karena semua orang akan menerimanya, tanpa terkecualiSelayaknya seperti orang-orang sebelumnya..
 Jangan pernah berusaha menolak kesalahanmu
 Terimalah itu sebagai bekalmu, untuk perjalanan panjangmuJustru kesalahanmu dimulai ketika kau menolak menerima kesalahanmu
 Sedangkan kau menyadarinya

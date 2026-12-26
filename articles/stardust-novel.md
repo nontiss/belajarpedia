@@ -2,14 +2,14 @@
 title: Stardust (novel)
 category: Buku tahun 1998
 summary: Stardust adalah sebuah buku fantasi bagi dewasa karangan Neil Gaiman, dengan ilustrasi karya Charles Vess. Buku ini diterbitkan di Inggris pada tahun 1998, dan di Indonesia pada tahun 2007 oleh PT Gramedia Pustaka Utama.
-tags: buku tahun 1998, buku tahun 2007, neil gaiman, stardust, novel
+tags: buku tahun 2007, neil gaiman, stardust, novel
 ---
 
 Stardust adalah sebuah buku fantasi bagi dewasa karangan Neil Gaiman, dengan ilustrasi karya Charles Vess. Buku ini diterbitkan di Inggris pada tahun 1998, dan di Indonesia pada tahun 2007 oleh PT Gramedia Pustaka Utama.
 Pada tahun yang sama (th. 2007) film yang berdasarkan pada buku ini dibuat. Film tersebut rilis di dunia internasional pada tanggal 10 Agustus 2007, dan mendapat sambutan yang baik.
 ## Lokasi Cerita
 Stardust berlokasi di sebuah desa bernama desa Tembok, berjarak sehari jauhnya dari London. Desa itu dinamakan begitu karena sebuah tembok yang melingkupinya. Pada sisi timur tembok itu terdapat sebuah lubang keluar, di mana dua penjaga selalu berpatroli. Tidak ada yang boleh melewati tembok itu; karena sesungguhnya jika kita keluar dari tembok itu, ke timur, sampailah kita ke Negeri Peri.
-Negeri Peri, sebuah negeri yang juga muncul di karya Gaiman yang lain, seperti The Sandman dan The Books of Magic , adalah sebuah negeri yang tidak bisa dipetakan saking tersembunyi dan luasnya, dihuni oleh makhluk-makhluk mitos. Kebanyakan lokasi di Stardust berlokasi di Stormhold, kerajaan dalam Negeri Peri yang didasarkan pada nama Stormhold, sebuah benteng di puncak tertinggi Gunung Huon.
+Negeri Peri, sebuah negeri yang juga muncul di karya Gaiman yang lain, seperti The Sandman dan The Books of Magic, adalah sebuah negeri yang tidak bisa dipetakan saking tersembunyi dan luasnya, dihuni oleh makhluk-makhluk mitos. Kebanyakan lokasi di Stardust berlokasi di Stormhold, kerajaan dalam Negeri Peri yang didasarkan pada nama Stormhold, sebuah benteng di puncak tertinggi Gunung Huon.
 Kisah bermula di akhir April 1839, saat Henry Draper baru saja memfoto Bulan dan Charles Dickens baru saja memulai Oliver Twist sebagai serial. Bagian utama buku ini sendiri baru terjadi tujuhbelas tahun kemudian, sekitar Oktober 1856.
 ## Tokoh-tokoh Utama
 - Tristran Thorn: Seorang pemuda pemalu, cerdas lagi pandai. Ia merupakan putra dari Dunstan Thorn yang kabarnya pernah menghamili seorang Peri. Ia jatuh cinta pada Victoria, kembang desa, dan demi cintanya itu ia rela menyeberang ke Negeri Peri untuk meraih sebuah bintang jatuh. Kelak Tristran menyadari bahwa si bintang jatuh berubah menjadi manusia, yaitu Yvaine. Meski begitu ia tetap bertekad membawanya ke desa Tembok.

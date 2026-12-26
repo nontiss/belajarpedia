@@ -2,10 +2,10 @@
 title: Balon udara panas
 category: Aeronautika
 summary: Balon udara panas adalah sebuah teknologi penerbangan pertama oleh manusia, ditemukan oleh Montgolfier bersaudara di Annonay, Prancis pada 1783.
-tags: aeronautika, balon (aeronautik), istilah penerbangan, balon, udara
+tags: balon, istilah penerbangan, udara
 ---
 
-Balon udara panas adalah sebuah teknologi penerbangan pertama oleh manusia, ditemukan oleh Montgolfier bersaudara di Annonay, Prancis pada 1783. Penerbangan pertama dengan manusia diadakan pada 21 November 1783, di Paris oleh Pilâtre de Rozier dan Marquis d'Arlandes. Balon udara panas dapat dikendalikan dan bukan hanya dibawa angin yang dikenal dengan airship atau thermal airship .
+Balon udara panas adalah sebuah teknologi penerbangan pertama oleh manusia, ditemukan oleh Montgolfier bersaudara di Annonay, Prancis pada 1783. Penerbangan pertama dengan manusia diadakan pada 21 November 1783, di Paris oleh Pilâtre de Rozier dan Marquis d'Arlandes. Balon udara panas dapat dikendalikan dan bukan hanya dibawa angin yang dikenal dengan airship atau thermal airship.
 ## Pendahuluan
 Ide awal dibalik balon udara panas yang kita kenal sekarang telah ada sejak lama. Archimedes, seorang ahli matematika Yunani kuno telah menggambarkan prinsip mengapung lebih dari 2000 tahun yang lalu. Pada abad ke-13, peneliti Inggris Roger bacon dan filsuf jerman Albertus Magnus, keduanya pernah menyampaikan teori tentang mesin terbang.
 Namun belum ada yang menjadi kenyataan sampai akhirnya pada musim panas 19 Sept 1783, di hadapan Raja Louis XVI, Montgolfier bersaudara, Joseph dan Etienne menjadikan domba, bebek dan ayam sebagai penumpang pada penerbangan perdana di atas Prancis selama delapan menit. Dua bulan kemudian Marquis Francois dan Pilatre menjadi dua manusia pertama yang terbang.

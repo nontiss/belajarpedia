@@ -33,7 +33,7 @@ Di lapangan teman-temannya sudah mulai membentuk barisan. Joko segera menempatka
 Semua mengikuti aba-aba Joko, menghormat pada bendera yang sedang dikibarkan. Joko memimpin upacara dengan gagah. Joko duduk di kelas 5 SD Karangwaru. Walaupun berasal dari keluarga tidak mampu, tapi Joko berprestasi. Dia selalu menjadi juara kelas dan sering menjadi petugas upacara.
 ## Pelajaran Bahasa Jawa
 “Sekarang pelajaran Bahasa Jawa,” kata Pak Budi, guru wali kelas mereka.
-“Siapa yang hapal huruf lengkap Aksara Jawa?” tanya Pak Budi .
+“Siapa yang hapal huruf lengkap Aksara Jawa?” tanya Pak Budi.
 “Saya, Pak!” Joko mengacungkan tangan.
 “Coba Joko sebutkan dengan urut dan lengkap!” perintah Pak Budi.
 “Hana Caraka-Data Sawala-Padha Jayanya-Maga Bathanga,”
@@ -53,7 +53,7 @@ Kebetulan saat itu bel istirahat berbunyi. Joko bergegas mengantarakan pesanan J
 ## Jualan Jamu
 “Segeran..segeran..ayo beli jamu..,” seru Joko. Dia mulai menggelar dagangannya. Teman-temannya lalu mengerubungi Joko.
 “Joko, Beras Kencur dibuat dari apa dan apa manfaatnya?” tanya Danang.
-“Jamu Beras Kencur itu dibuat dari beras, kencur dan gula jawa. Kalau minum jamu ini badan menjadi hangat, mencegah flu, batuk , pusing dan badan menjadi segar bugar!” Joko memberi penjelasan dengan semangat.
+“Jamu Beras Kencur itu dibuat dari beras, kencur dan gula jawa. Kalau minum jamu ini badan menjadi hangat, mencegah flu, batuk, pusing dan badan menjadi segar bugar!” Joko memberi penjelasan dengan semangat.
 “Kalau Jamu Kunyit Asam bagaimana, Joko?” Mira ikut bertanya. Dia sangat menggemari jamu kunyit asam.
 “Jamu Kunyit Asam dibuat dari kunyit, asam dan gula jawa. Jamu ini bisa menyembuhkan Sariawan, mengusir bermacam bakteri dan virus yang masuk ke dalam tubuh. Untuk anak perempuan dapat juga menyembuhkan sakit perut saat Menstruasi dan membuat badan menjadi singset dan langsing,” Joko berkata sambil bergaya lucu seperti peragawati untuk menggambarkan badan wanita singset. Teman-temannya menjadi tertawa melihat gaya Joko.
 “Aku mau Wedang Uwuh saja, Joko. Bapakku kalau habis menarik angkot paling suka minum Wedang Uwuh,”celetuk Bimo yang bapaknya adalah sopir angkot.
@@ -77,14 +77,14 @@ Kebetulan saat itu bel istirahat berbunyi. Joko bergegas mengantarakan pesanan J
 “Iya, benar! Raja Dewata Cengkar berhasil dikalahkan oleh Raja Ajisaka. Raja Dewata cengkar lalu lari ke laut dan berubah wujud menjadi seekor buaya putih. Walaupun sudah berubah wujud menjadi buaya, tapi kesaktiannya masih ada. Buaya itu suka menenggelamkan perahu yang berlayar di laut. Orang-orang menjadi ketakutan berlayar di laut. Banyak yang memburu buaya putih itu. Tapi tidak ada senjata yang mampu membunuhnya.”
 “Wah, kalau tidak dibunuh, orang-orang tidak dapat melaut, dong. Apa tindakan Raja Ajisaka?” Agus bertanya ingin tahu.
 “Raja Ajisaka tahu bahwa yang dapat membubuh buaya putih itu hanya keris pusakanya. Dia lalu mengutus Dora untuk pergi ke Bumi Mijeti mengambil kerisnya,”ucap Joko.
-“Menurut kalian, apakah akhirnya Dora dapat membawa keris itu kepada Raja Ajisaka ?” Joko menyelipkan pertanyaan pada pendengarnya. Dia memandang berkeliling, pada muka-muka temannya yang penasaran pada kelanjutan ceritanya.
+“Menurut kalian, apakah akhirnya Dora dapat membawa keris itu kepada Raja Ajisaka?” Joko menyelipkan pertanyaan pada pendengarnya. Dia memandang berkeliling, pada muka-muka temannya yang penasaran pada kelanjutan ceritanya.
 “ Iyalah, keris itu harus dibawa untuk membunuh Raja yang kejam!” cetus Mira.
 “Tapi yang datang mengambil kok Dora, bukan Raja Ajisaka. Jangan-jangan Sembada tidak mau menyerahkan kerisnya,” Danang berkata cermat.
 “Nah itu dia masalahnya,” sahut Joko.
 “Ini pula yang menjadi awal terciptanya sejarah aksara Jawa. Sembada malah mencurigai Dora bermaksud menguasai keris sakti itu untuk dimilikinya sendiri. Dia tidak percaya ketika Dora mengatakan bahwa dia menerima pesan dari Raja Ajisaka. Sementara Sembada tetap teguh pada pesan Raja Ajisaka yang pertama kali, bahwa keris itu tidak boleh diberikan kepada siapapun, kecuali Raja Ajisaka sendiri yang mengambilnya. Keduanya sama-sama teguh pada pesan yang diterimanya.”
 Anak-anak mendengarkan dengan penuh perhatian. Dongeng ini sudah memasuki babak ketegangan. Mereka seakan dapat membayangkan pertengkaran yang seru antara Sembada dan Dora.
 “Akhirnya Sembada dan Dora berkelahi. Mereka adalah dua orang prajurit yang sama-sama tangguh. Keduanya lalu saling membunuh dengan kerisnya, dan mati bersamaan.”
-“Kenapa begitu ?” celetuk Mira. Dia terlihat sedih. Mira sangat menyayangkan kenapa sebuah kesalahpahaman kecil dapat berujung pada kematian.
+“Kenapa begitu?” celetuk Mira. Dia terlihat sedih. Mira sangat menyayangkan kenapa sebuah kesalahpahaman kecil dapat berujung pada kematian.
 “ Iya memang sangat disayangkan kematian mereka,” kata Joko dengan ekspresi ikut sedih.
 “Raja Ajisaka lama menunggu, tapi keris pusakanya tidak kunjung datang. Akhirnya Raka Ajisaka memutuskan untuk datang sendiri ke Bumi Mijeti. Raja Ajisaka terkejut melihat 2 prajurit kepercayaannya meninggal secara bersamaan. Raja Ajisaka lalu menyadari kesalahannya. Dua orang prajuritnya itu pasti sama-sama setia dan teguh dengan amanah yang diembannya. Untuk mengenang jasa dua orang prajuritnya yang setia, Raja Ajisaka lalu menciptakan baris-baris puisi yang menjadi dasar pembentukan aksara jawa.”
 “Jadi Maga Bathanga itu artinya Sembada dan Dora yang mati bersama-sama, ya,” Bimo magut-magut.

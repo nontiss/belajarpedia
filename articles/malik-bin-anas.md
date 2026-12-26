@@ -1,13 +1,13 @@
 ---
 title: Malik bin Anas
 category: Cendekiawan Muslim
-summary: Mālik ibn Anas bin Malik bin 'Āmr al-Asbahi atau Malik bin Anas (lengkapnya: Malik bin Anas bin Malik bin Amr, al-Imam, Abu Abd Allah al-Humyari al-Asbahi al-Madani ), Bahasa Arab: مالك بن أنس , lahir di Madinah pada tahun 711 M / 90H dan m
-tags: cendekiawan muslim, perawi hadis, mazhab maliki, malik
+summary: Mālik ibn Anas bin Malik bin 'Āmr al-Asbahi atau Malik bin Anas (lengkapnya: Malik bin Anas bin Malik bin Amr, al-Imam, Abu Abd Allah al-Humyari al-Asbahi al-Madani), Bahasa Arab: مالك بن أنس, lahir di Madinah pada tahun 711 M / 90H dan m
+tags: perawi hadis, mazhab maliki, malik
 ---
 
-Mālik ibn Anas bin Malik bin 'Āmr al-Asbahi atau Malik bin Anas (lengkapnya: Malik bin Anas bin Malik bin Amr, al-Imam, Abu Abd Allah al-Humyari al-Asbahi al-Madani ), Bahasa Arab: مالك بن أنس , lahir di Madinah pada tahun 711 M / 90H dan meninggal pada tahun 795M / 174H. Ia adalah pakar ilmu fikih dan hadis, serta pendiri Mazhab Maliki. Juga merupakan guru dari Muhammad bin Idris pendiri Madzhab Syafi'i.
+Mālik ibn Anas bin Malik bin 'Āmr al-Asbahi atau Malik bin Anas (lengkapnya: Malik bin Anas bin Malik bin Amr, al-Imam, Abu Abd Allah al-Humyari al-Asbahi al-Madani), Bahasa Arab: مالك بن أنس, lahir di Madinah pada tahun 711 M / 90H dan meninggal pada tahun 795M / 174H. Ia adalah pakar ilmu fikih dan hadis, serta pendiri Mazhab Maliki. Juga merupakan guru dari Muhammad bin Idris pendiri Madzhab Syafi'i.
 ## Biografi
-Abu Abdullah Malik bin Anas bin Malik bin Abi Amir bin Amr bin al-Haris bin Ghaiman bin Jutsail bin Amr bin al-Haris Dzi Ashbah . Imam Malik dilahirkan di kota Madinah. sedangkan mengenai masalah tahun kelahirannya terdapat perbedaaan riwayat. Al-Yafii dalam kitabnya Thabaqat fuqoha meriwayatkan bahwa Imam Malik dilahirkan pada 94 H. Ibn Khalikan dan yang lain berpendapat bahwa Imam Malik dilahirkan pada 95 H. Sedangkan Imam Adz-Dzahabi meriwayatkan Imam Malik dilahirkan 90 H. Imam Yahya bin Bakir meriwayatkan bahwa ia mendengar Malik berkata, "Aku dilahirkan pada 93 H," dan inilah riwayat yang paling benar (menurut al-Sam'ani dan ibn farhun).
+Abu Abdullah Malik bin Anas bin Malik bin Abi Amir bin Amr bin al-Haris bin Ghaiman bin Jutsail bin Amr bin al-Haris Dzi Ashbah. Imam Malik dilahirkan di kota Madinah. sedangkan mengenai masalah tahun kelahirannya terdapat perbedaaan riwayat. Al-Yafii dalam kitabnya Thabaqat fuqoha meriwayatkan bahwa Imam Malik dilahirkan pada 94 H. Ibn Khalikan dan yang lain berpendapat bahwa Imam Malik dilahirkan pada 95 H. Sedangkan Imam Adz-Dzahabi meriwayatkan Imam Malik dilahirkan 90 H. Imam Yahya bin Bakir meriwayatkan bahwa ia mendengar Malik berkata, "Aku dilahirkan pada 93 H," dan inilah riwayat yang paling benar (menurut al-Sam'ani dan ibn farhun).
 Imam Malik bin Anas dikenal luas akan kecerdasannya. Suatu waktu ia pernah dibacakan 31 buah Hadis Rasulullah dan mampu mengulanginya dengan baik dan benar tanpa harus menuliskannya terlebih dahulu.
 Ia menyusun kitab Al Muwaththa', dan dalam penyusunannya ia menghabiskan waktu 40 tahun, selama waktu itu, ia menunjukan kepada 70 ahli fiqh Madinah.
 Kitab tersebut menghimpun 100.000 hadis, dan yang meriwayatkan Al Muwaththa’ lebih dari seribu orang, karena itu naskahnya berbeda beda dan seluruhnya berjumlah 30 naskah, tetapi yang terkenal hanya 20 buah. Dan yang paling masyur adalah riwayat dari Yahya bin Yahyah al-Laitsi al-Andalusi al-Mashmudi.

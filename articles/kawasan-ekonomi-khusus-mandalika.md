@@ -2,7 +2,7 @@
 title: Kawasan Ekonomi Khusus Mandalika
 category: Ekonomi Nusa Tenggara Barat
 summary: Mandalika adalah kawasan wisata seluas 20.035 ha yang berlokasi di Kabupaten Lombok Tengah, Nusa Tenggara Barat.
-tags: ekonomi nusa tenggara barat, kawasan ekonomi khusus di indonesia, tempat wisata di kabupaten lombok tengah, kawasan, ekonomi
+tags: kawasan ekonomi khusus di indonesia, tempat wisata di kabupaten lombok tengah, kawasan, ekonomi
 ---
 
 Mandalika adalah kawasan wisata seluas 20.035 ha yang berlokasi di Kabupaten Lombok Tengah, Nusa Tenggara Barat. Sejak 2017, Mandalika sudah diresmikan sebagai Kawasan Ekonomi Khusus pariwisata yang direncanakan dapat menjadi kawasan wisata. Nama Mandalika berasal dari nama seorang putri dalam cerita rakyat yang terkait dengan perayaan Nyale di Lombok.

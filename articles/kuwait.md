@@ -1,11 +1,11 @@
 ---
 title: Kuwait
 category: Kuwait
-summary: Kuwait , dengan nama resmi Negara Kuwait ( ), adalah negara monarki yang kaya akan minyak di pesisir Teluk Persia, Timur Tengah. Negara ini berbatasan dengan Arab Saudi di sebelah selatan dan Irak di utara.
-tags: kuwait, negara di timur tengah, negara di asia
+summary: Kuwait, dengan nama resmi Negara Kuwait, adalah negara monarki yang kaya akan minyak di pesisir Teluk Persia, Timur Tengah. Negara ini berbatasan dengan Arab Saudi di sebelah selatan dan Irak di utara.
+tags: negara di timur tengah, negara di asia
 ---
 
-Kuwait , dengan nama resmi Negara Kuwait ( ), adalah negara monarki yang kaya akan minyak di pesisir Teluk Persia, Timur Tengah. Negara ini berbatasan dengan Arab Saudi di sebelah selatan dan Irak di utara. Pada tahun 2014, Kuwait memiliki penduduk dengan jumlah 4,2 juta jiwa; 1,3 juta jiwa merupakan warga negara Kuwait, dan 2,9 juta jiwa merupakan pendatang.
+Kuwait, dengan nama resmi Negara Kuwait, adalah negara monarki yang kaya akan minyak di pesisir Teluk Persia, Timur Tengah. Negara ini berbatasan dengan Arab Saudi di sebelah selatan dan Irak di utara. Pada tahun 2014, Kuwait memiliki penduduk dengan jumlah 4,2 juta jiwa; 1,3 juta jiwa merupakan warga negara Kuwait, dan 2,9 juta jiwa merupakan pendatang.
 Pada tahun 2001 hingga 2009, Kuwait menempati urutan tertinggi dalam Indeks Pembangunan Manusia di seluruh Jazirah Arab.
 ## Sejarah
 ## Geografi

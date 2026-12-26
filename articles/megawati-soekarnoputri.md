@@ -1,11 +1,11 @@
 ---
 title: Megawati Soekarnoputri
 category: Politikus perempuan Indonesia
-summary: Diah Permata Megawati Setiawati Soekarnoputri ( ) adalah Presiden Indonesia kelima yang menjabat dari tahun 2001 sampai 2004, menggantikan Abdurrahman Wahid yang dicopot dari jabatannya.
-tags: politikus perempuan indonesia, politikus partai demokrasi indonesia perjuangan, ketua partai demokrasi indonesia perjuangan, megawati, soekarnoputri
+summary: Diah Permata Megawati Setiawati Soekarnoputri adalah Presiden Indonesia kelima yang menjabat dari tahun 2001 sampai 2004, menggantikan Abdurrahman Wahid yang dicopot dari jabatannya.
+tags: politikus partai demokrasi indonesia perjuangan, ketua partai demokrasi indonesia perjuangan, megawati, soekarnoputri
 ---
 
-Diah Permata Megawati Setiawati Soekarnoputri ( ) adalah Presiden Indonesia kelima yang menjabat dari tahun 2001 sampai 2004, menggantikan Abdurrahman Wahid yang dicopot dari jabatannya. Ia merupakan presiden wanita Indonesia pertama dan satu-satunya hingga saat ini. Ia mencalonkan diri kembali dalam Pemilu Presiden 2004 dan 2009, tetapi dikalahkan oleh Susilo Bambang Yudhoyono (SBY).
+Diah Permata Megawati Setiawati Soekarnoputri adalah Presiden Indonesia kelima yang menjabat dari tahun 2001 sampai 2004, menggantikan Abdurrahman Wahid yang dicopot dari jabatannya. Ia merupakan presiden wanita Indonesia pertama dan satu-satunya hingga saat ini. Ia mencalonkan diri kembali dalam Pemilu Presiden 2004 dan 2009, tetapi dikalahkan oleh Susilo Bambang Yudhoyono (SBY).
 Megawati Soekarnoputri berperan penting dalam menciptakan Komisi Pemberantasan Korupsi, sebuah lembaga yang bertugas untuk melawan korupsi di Indonesia. Ia juga menetapkan sistem pemilihan umum untuk pertama kalinya di mana rakyat Indonesia dapat memilih presiden dan wakil presiden secara langsung, selain memilih calon anggota legislatif. Akibatnya, ia diberi julukan "Ibu Penegak Konstitusi".
 Megawati juga merupakan ketua umum Partai Demokrasi Indonesia Perjuangan (PDI-P) sejak memisahkan diri dari Partai Demokrasi Indonesia pada tahun 1999. Ia adalah putri sulung presiden pertama Indonesia, Soekarno.
 ## Nama
@@ -22,7 +22,7 @@ Pada tahun 1986, Soeharto memberikan status Pahlawan Proklamasi kepada Soekarno 
 Megawati tidak terpilih kembali, tetapi tetap menjadi anggota PDI. Pada bulan Desember 1993, PDI mengadakan kongres nasional. Seperti yang selalu terjadi ketika partai-partai oposisi Orde Baru mengadakan kongres, pemerintah aktif ikut campur. Menjelang Kongres, tiga orang bersaing untuk menjadi ketua PDI. Petahana, Soerjadi, menjadi kritis terhadap pemerintah. Kedua, Budi Harjono sosok ramah pemerintah yang didukung pemerintah. Yang ketiga adalah Megawati. Pencalonannya mendapat dukungan luar biasa sehingga pemilihannya di Kongres menjadi formalitas.
 Ketika kongres berkumpul, pemerintah terhenti dan menunda upaya untuk mengadakan pemilihan.
 ## Perpecahan partai
-Pemerintah marah karena gagal mencegah kebangkitan Megawati. Mereka tidak pernah mengakui Megawati meskipun pengangkatannya sendiri disahkan pada tahun 1994. Pada tahun 1996, pemerintah mengadakan kongres nasional khusus di Medan yang memilih kembali Soerjadi sebagai ketua. Megawati dan kubunya menolak untuk mengakui hasil dan PDI dibagi menjadi kubu pro-Megawati dan anti-Megawati .
+Pemerintah marah karena gagal mencegah kebangkitan Megawati. Mereka tidak pernah mengakui Megawati meskipun pengangkatannya sendiri disahkan pada tahun 1994. Pada tahun 1996, pemerintah mengadakan kongres nasional khusus di Medan yang memilih kembali Soerjadi sebagai ketua. Megawati dan kubunya menolak untuk mengakui hasil dan PDI dibagi menjadi kubu pro-Megawati dan anti-Megawati.
 ## Peristiwa 27 Juli 1996
 Soerjadi mulai mengancam akan merebut kembali Markas Besar PDI di Jakarta. Ancaman ini dilakukan pada pagi hari 27 Juli 1996. Pendukung Soerjadi (dilaporkan dengan dukungan Pemerintah) menyerang Markas Besar PDI dan menghadapi perlawanan dari pendukung Megawati yang ditempatkan di sana. Dalam pertarungan berikutnya, pendukung Megawati bertahan di markas. Kerusuhan terjadi, diikuti oleh tindakan keras pemerintah. Pemerintah kemudian menyalahkan kerusuhan itu pada Partai Rakyat Demokratik (PRD), dan tetap mengakui fraksi Soerjadi sebagai partai resmi.
 ## Pemilu legislatif 1997

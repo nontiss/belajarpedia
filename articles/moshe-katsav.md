@@ -1,11 +1,11 @@
 ---
 title: Moshe Katsav
 category: Presiden Israel
-summary: Moshe Katsav (Ibrani: מֹשֶׁה קַצָּב ), ( dengan nama Mussa Ghassab ) tampil ke-8 sebagai Presiden Israel saat ini, suatu jabatan yang diperolehnya pada tahun 2000. Ia menikah dengan Gila Katsav.
-tags: presiden israel, politikus likud, tokoh kriminal israel, moshe, katsav
+summary: Moshe Katsav (Ibrani: מֹשֶׁה קַצָּב), (dengan nama Mussa Ghassab) tampil ke-8 sebagai Presiden Israel saat ini, suatu jabatan yang diperolehnya pada tahun 2000. Ia menikah dengan Gila Katsav.
+tags: politikus likud, tokoh kriminal israel, moshe, katsav
 ---
 
-Moshe Katsav (Ibrani: מֹשֶׁה קַצָּב ), ( dengan nama Mussa Ghassab ) tampil ke-8 sebagai Presiden Israel saat ini, suatu jabatan yang diperolehnya pada tahun 2000. Ia menikah dengan Gila Katsav.
+Moshe Katsav (Ibrani: מֹשֶׁה קַצָּב), (dengan nama Mussa Ghassab) tampil ke-8 sebagai Presiden Israel saat ini, suatu jabatan yang diperolehnya pada tahun 2000. Ia menikah dengan Gila Katsav.
 ## Biografi
 Moshe Katsav dilahirkan di Yazd, Iran. Ia pindah dengan keluarganya ke Teheran ketika ia masih kecil; pada Agustus 1951, mereka beremigrasi ke Israel. Ia menjadi anggota Partai Likud dan menjadi wali kota Kiryat Malachi, sebuah kota kecil di Israel. Kemudian ia diangkat sebagai anggota Knesset.
 Setelah menjadi Deputi Perdana Menteri pada pemerintahan Benjamin Netanyahu, Katsav bersaing dalam posisi presiden, berpacu melawan Shimon Peres. Dalam sebuah proses yang menakjubkan, ia mengalahkan Peres untuk menjadi presiden Israel, diangkat Knesset pada 31 Juli 2000. Ia mendapat 63 suara (melebihi 57 untuk Peres), 2 lebih daripada mayoritas yang dihendaki 61, dan disumpah pada 1 Agustus. Ialah Presiden Israel yang pertama kali telah disumpah selama masa 7 tahun dan juga kandidat pertama dari Partai Likud yang diangkat pada jabatan itu.

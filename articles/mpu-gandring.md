@@ -2,11 +2,11 @@
 title: Mpu Gandring
 category: Tokoh yang dibunuh di Nusantara
 summary: Mpu Gandring adalah tokoh dalam Pararaton yang dikisahkan sebagai seorang pembuat senjata ampuh. Keris buatannya konon telah menewaskan Ken Arok pendiri Kerajaan Singosari.
-tags: tokoh yang dibunuh di nusantara, kerajaan singhasari, empu keris, gandring
+tags: kerajaan singhasari, empu keris, gandring
 ---
 
 Mpu Gandring adalah tokoh dalam Pararaton yang dikisahkan sebagai seorang pembuat senjata ampuh. Keris buatannya konon telah menewaskan Ken Arok pendiri Kerajaan Singosari.
-Murid Mpu Gandring yang tercatat dalam sejarah adalah Mpu Bango dan Mpu Sasi, meskipun ada variasi cerita. Mpu Sasi sendiri kemudian memiliki murid-murid seperti Mpu Lunggah, Mpu Ranubhaya, dan Mpu Hanggareksa ayah Kamandanu. Berikut adalah silsilahnya secara lebih rinci :Generasi I: Mpu Gandring Generasi II: Mpu Bango (sahabat sekaligus murid Mpu Gandring) Generasi III: Mpu Sasi (murid Mpu Bango, atau ada versi lain sebagai murid tunggal Mpu Gandring) Generasi IV: Mpu Lunggah, Mpu Ranubhaya, dan Mpu Hanggareksa (murid-murid Mpu Sasi) Generasi V: Arya Kamandanu dan Wirot (murid-murid Mpu Ranubhaya)
+Murid Mpu Gandring yang tercatat dalam sejarah adalah Mpu Bango dan Mpu Sasi, meskipun ada variasi cerita. Mpu Sasi sendiri kemudian memiliki murid-murid seperti Mpu Lunggah, Mpu Ranubhaya, dan Mpu Hanggareksa ayah Kamandanu. Berikut adalah silsilahnya secara lebih rinci:Generasi I: Mpu Gandring Generasi II: Mpu Bango (sahabat sekaligus murid Mpu Gandring) Generasi III: Mpu Sasi (murid Mpu Bango, atau ada versi lain sebagai murid tunggal Mpu Gandring) Generasi IV: Mpu Lunggah, Mpu Ranubhaya, dan Mpu Hanggareksa (murid-murid Mpu Sasi) Generasi V: Arya Kamandanu dan Wirot (murid-murid Mpu Ranubhaya)
 ## Asal-Usul
 Mpu Gandring berasal dari desa Lulumbang atau Palumbangan atau Desa Plumbangan, Kecamatan Doko, dekat Wlingi-Blitar. Ia merupakan sahabat dari Bango Samparan,ayah angkat Ken Arok. Dikisahkan dalam Pararaton bahwa Ken Arok berniat mencari senjata ampuh untuk membunuh majikannya, yaitu Tunggul Ametung akuwu Tumapel. Ia ingin memiliki sebilah keris yang dapat membunuh hanya sekali tusuk.
 Bango Samparan dari Karuman (Garum-Blitar) pun memperkenalkan Ken Arok pada Mpu Gandring. Untuk mewujudkan pesanan Ken Arok, Mpu Gandring meminta waktu setahun. Ken Arok tidak sabar. Ia berjanji akan datang lagi setelah lima bulan.
@@ -22,7 +22,7 @@ Gelar mpu atau empu merupakan gelar Nusantara asli yang kini identik dengan isti
 Pada zaman Kerajaan Medang, pengguna gelar mpu tidak harus laki-laki. Misalnya, permaisuri Mpu Sindok menurut data-data prasasti bernama Mpu Kebi. Pada zaman Singhasari dan Majapahit, gelar mpu hanya dipakai oleh golongan terhormat tetapi bukan bangsawan, dan itu hanya berlaku untuk laki-laki, misalnya Mpu Nambi atau Mpu Sora.
 Pada zaman Kesultanan Mataram gelar mpu tergeser oleh gelar kyai. Gelar mpu kemudian hanya dipakai oleh para pembuat senjata saja, dan ini diperkirakan berasal dari popularitas tokoh Mpu Gandring dalam Pararaton atau Empu Supa dari naskah-naskah babad.
 ## Kepustakaan
-- R.M. Mangkudimedja. 1979. Serat Pararaton Jilid 2 . Jakarta: Departemen Pendidikan dan Kebudayaan, Proyek Penerbitan Buku Sastra Indonesia dan Daerah
+- R.M. Mangkudimedja. 1979. Serat Pararaton Jilid 2. Jakarta: Departemen Pendidikan dan Kebudayaan, Proyek Penerbitan Buku Sastra Indonesia dan Daerah
 - Sukatman.2012. "Mitos Asal-usul Ken Arok-Raja Singasari: Kajian Tradisi Lisan". Laporan Penelitian. Jember: FKIP Universitas Jember.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Mpu_Gandring

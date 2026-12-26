@@ -1,15 +1,15 @@
 ---
 title: Bandar Udara Internasional Radin Inten II
 category: Bandar udara di Indonesia
-summary: Bandar Udara Internasional Radin Inten II , sebelumnya Bandar Udara Branti, adalah bandara internasional yang melayani Kota Bandar Lampung dan sekitarnya di Provinsi Lampung, Indonesia.
-tags: bandar udara di indonesia, bandar udara di sumatra, bandar udara di lampung, bandar, udara
+summary: Bandar Udara Internasional Radin Inten II, sebelumnya Bandar Udara Branti, adalah bandara internasional yang melayani Kota Bandar Lampung dan sekitarnya di Provinsi Lampung, Indonesia.
+tags: bandar udara di sumatra, bandar udara di lampung, bandar, udara
 ---
 
-Bandar Udara Internasional Radin Inten II , sebelumnya Bandar Udara Branti, adalah bandara internasional yang melayani Kota Bandar Lampung dan sekitarnya di Provinsi Lampung, Indonesia. Nama bandara ini diambil dari nama tokoh yaitu Radin Intan II yang merupakan bagian dari Kesultanan (Kerajaan) Lampung terakhir yang juga salah seorang Pahlawan Nasional asal Lampung. Sedangkan kode TKG diambil dari nama lama Kota Bandar Lampung, yaitu Kota Tanjung Karang. Bandar udara ini berlokasi di Jalan Alamsyah Ratu Perwiranegara di Desa Branti Raya, Kecamatan Natar, Kabupaten Lampung Selatan berada di barat laut Kota Bandar Lampung. Dan pada tahun 2021 bandara ini sudah memiliki 12 parking stand
+Bandar Udara Internasional Radin Inten II, sebelumnya Bandar Udara Branti, adalah bandara internasional yang melayani Kota Bandar Lampung dan sekitarnya di Provinsi Lampung, Indonesia. Nama bandara ini diambil dari nama tokoh yaitu Radin Intan II yang merupakan bagian dari Kesultanan (Kerajaan) Lampung terakhir yang juga salah seorang Pahlawan Nasional asal Lampung. Sedangkan kode TKG diambil dari nama lama Kota Bandar Lampung, yaitu Kota Tanjung Karang. Bandar udara ini berlokasi di Jalan Alamsyah Ratu Perwiranegara di Desa Branti Raya, Kecamatan Natar, Kabupaten Lampung Selatan berada di barat laut Kota Bandar Lampung. Dan pada tahun 2021 bandara ini sudah memiliki 12 parking stand
 Bandara internasional ini mengadopsi gaya futuristik dan memiliki gedung parkir berlantai empat di bawah pengelolaan PT Angkasa Pura II. Pembangunan gedung parkir berkapasitas 800 hingga 1000 kendaraan ini bertujuan untuk mengantisipasi peningakatan arus wisatawan menuju destinasi utama Lampung. Di antaranya arena berselancar Pantai Tanjung Setia, Taman Nasional Way Kambas (ASEAN Heritage Park Way Kambas), habitat alam lumba-lumba Teluk Kiluan, dan pesona bawah laut di Pulau Pahawang.
 ## Sejarah Bandar Udara
 Bandar Udara Internasional Radin Inten II Lampung sebelumnya bernama Pelabuhan Udara Branti adalah peninggalan Pemerintahan Jepang yang dibangun pada tahun 1943.
-Pada tahun 1946 diserahkan kepada Pemerintahan Republik Indonesia Cq. Detasemen Angkatan Udara / AURI . Dari tahun 1946-1955 Pelabuhan Udara Branti dikelola oleh Detasemen Angkatan Udara / AURI dan pada saat itu belum ada penerbangan komersial/ reguler.
+Pada tahun 1946 diserahkan kepada Pemerintahan Republik Indonesia Cq. Detasemen Angkatan Udara / AURI. Dari tahun 1946-1955 Pelabuhan Udara Branti dikelola oleh Detasemen Angkatan Udara / AURI dan pada saat itu belum ada penerbangan komersial/ reguler.
 Pada tahun 1955, pengelolaan Pelabuhan Udara Branti dikelola oleh Djawatan Penerbangan Sipil (DPS) karena pada tahun tersebut Detasemen Angkatan Udara / AURI memiliki pangkalan udara di Menggala Kabupaten Lampung Utara.
 Pada tahun 1956 Garuda Indonesian Airways merintis membuka jalur penerbangan yang pertama kali dengan rute Jakarta – Tanjung Karang PP, dengan menggunakan pesawat jenis Barron dan pada tahun itu juga penerbangan komersial dimulai dengan frekuensi penerbangan 3 kali/minggu (jenis pesawat Barron diganti Dakota) dengan panjang landasan pacu ± 900 meter.
 Pada tahun 1963 secara resmi Bandar Udara Branti dari AURI diserahterimakan kepada Residen Lampung dan pada tahun 1964 diserahkan pengelolaannya kepada Djawatan Penerbangan Sipil (DPS).
@@ -18,7 +18,7 @@ Pada tahun 1976 pembangunan landasan beserta Apron yang baru telah selesai dan d
 Pada tanggal 1 September 1985 istilah Pelabuhan Udara Branti diubah menjadi Bandar Udara Branti dengan singkatan Bandara Branti, sesuai dengan Telex Sekretaris Jenderal Departemen Perhubungan No. 378/TLX/DEPHUB/VIII/85 Tanggal 22 Agustus 1985.
 Sejak tanggal 11 Agustus 1989 PT GIA tidak melayani jalur penerbangan Jakarta – Tanjung Karang PP dialihkan kepada PT MNA diterbangi 7 Flight/hari dengan pesawat CN-235, di samping itu juga ada insidentil Flight / Penerbangan Carter. Selain untuk Jakarta – Bandar Lampung PP, dilayani juga rute Palembang – Bandar Lampung PP.
 Terminal baru yang selesai dibangun tahun 1995 diresmikan dalam pengoperasian oleh Menteri Perhubungan pada tanggal 22 Mei 1995.
-Bandara Branti diubah menjadi Bandar Udara Radin Inten II berdasarkan SK. Menteri Perhubungan No. KM. 10 Tahun 1997 , tanggal 10 April 1997 diresmikan oleh Menteri Perhubungan pada tanggal 21 April 1997.
+Bandara Branti diubah menjadi Bandar Udara Radin Inten II berdasarkan SK. Menteri Perhubungan No. KM. 10 Tahun 1997, tanggal 10 April 1997 diresmikan oleh Menteri Perhubungan pada tanggal 21 April 1997.
 Terhitung mulai tanggal 29 April 2004 PT MNA yang tadinya mengoperasikan pesawat jenis Fokker F28 diganti dengan pesawat berbadan lebar jenis Boeing 737-200 (MZ – 202 / Flight II).
 Pada Tahun Anggaran 2004 landasan pacu diperpanjang dari 1,85 km×30 m menjadi 2 km×30 m.
 Maskapai penerbangan Sriwijaya Air mulai membuka jalur penerbangan pada tanggal 3 Mei 2005 dan Adam Air pada tanggal 5 September 2005 dengan jenis pesawat yang sama yaitu Boeing 737 Series 200, sedangkan Riau Airlines pada tanggal 6 November 2006 dengan jenis pesawat Fokker F50.

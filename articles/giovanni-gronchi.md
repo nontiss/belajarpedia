@@ -2,7 +2,7 @@
 title: Giovanni Gronchi
 category: Presiden Italia
 summary: Giovanni Gronchi (10 September 1887-17 Oktober 1978) adalah politikus Italia yang menjadi Presiden Republik Italia kedua 1955-1962, menggantikan Luigi Einaudi.
-tags: presiden italia, giovanni, gronchi
+tags: giovanni, gronchi
 ---
 
 Giovanni Gronchi (10 September 1887-17 Oktober 1978) adalah politikus Italia yang menjadi Presiden Republik Italia kedua 1955-1962, menggantikan Luigi Einaudi. Kepresidenannya ditandai oleh upaya yang kontroversial dan gagal untuk menciptakan "keterbukaan kepada pihak kiri" dalam politik Italia.
@@ -23,8 +23,8 @@ Eksperimen Tambroni yang tidak menggembirkan ini menodai reputasi Gronchi selama
 Untuk pertimbangan historis menyeluruh atas masa jabatan kepresidenannya, kita harus mengingat kegagalan Tambroni, dengan usulnya untuk melakukan pendekatan otoriter. Namun "keterbukaan kepada pihak kiri" seperti ini memangt erjadi tak lama setelah mandatnya berakhir. Memang, koalisi pertama kiri-tengah dibentuk oleh Aldo Moro pada 1964, ketika kaum Sosialis (tetapi tidak termasuk kaum Komunis) masuk ke dalam pemerintahan. Pada 1970-an, kaum Kristen Demokrat dan Komunis berusaha mencapai apa yang disebut Kompromi Historis. Berdasarkan hal ini, ia mungkin dapat dipuji karena mempunyai pandangan ke depan yang penting, dan pengaruh yang berdampak lama.
 Namun, sulit mengatakan bahwa proyek politiknya benar-benar berkaitan erat dengan pemerintah-pemerintah kiri-tengah yang silih berganti berkuasa antara 1964 dan 1992. Pada sebagian besar masa ini, kaum Komunis diisolasi semakin kettat daripada yang sudah-sudah, karena kekalahan mereka atas bekas sekutu Sosialis mereka dan karena konflik yang getir yang terjadi sesudahnya dengan mereka, khususnya setelah Bettino Craxi menjadi pemimpin Sosialis. Pengaru-pengaruh luar belakangan terbukti ikut bermain pula. Sebuah Laporan Parlemen tahun 2000 menyimpulkan bahwa operasi-operasi gelap oleh Gladio "yang tinggal di belakang" yang didukung oleh AS dirancang untuk "menghentikan PCI, dan sampai batas tertentu juga PSI (Partai Sosialis Italia), agar tidak memperoleh kekuasaan eksekutif di negara itu." Betapapun juga, Italia mempertahankan struktur sosial-ekonominya sebagai sebuah ekonomi pasar dan garis kebijakan luar negerinya.
 ## Buku
-- Paul Ginsborg, A History of Contemporary Italy , Penguin Books, 1990 (laporan panjang tentang kejadian-kejadian pasca-perang di Italia dari sudut pandang sayap kiri yang sangat bias; pemilihan Gronchi dan situasi politik di sekitarnya yang khas tidak dibahas. Kasus Tambroni dilaporkan, tetapi peranan Gronchi di dalamnya ditutup-tutupi).
-- Indro Montanelli and Mario Cervi, L'Italia del Novecento , Rizzoli, 1998 (bahasa Italia; laporan jurnalistik tentang Italia abad ke-20, dari sudut pandang liberal).
-- S. Bertelli (ed.) Scritti e discorsi su Giovanni Gronchi a vent'anni dalla morte (1998) , Giardini, 2000 (bahasa Italia; kebanyakan pujian setelah kematiannya oleh teman-teman lama).
+- Paul Ginsborg, A History of Contemporary Italy, Penguin Books, 1990 (laporan panjang tentang kejadian-kejadian pasca-perang di Italia dari sudut pandang sayap kiri yang sangat bias; pemilihan Gronchi dan situasi politik di sekitarnya yang khas tidak dibahas. Kasus Tambroni dilaporkan, tetapi peranan Gronchi di dalamnya ditutup-tutupi).
+- Indro Montanelli and Mario Cervi, L'Italia del Novecento, Rizzoli, 1998 (bahasa Italia; laporan jurnalistik tentang Italia abad ke-20, dari sudut pandang liberal).
+- S. Bertelli (ed.) Scritti e discorsi su Giovanni Gronchi a vent'anni dalla morte (1998), Giardini, 2000 (bahasa Italia; kebanyakan pujian setelah kematiannya oleh teman-teman lama).
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Giovanni_Gronchi

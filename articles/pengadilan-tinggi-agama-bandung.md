@@ -1,11 +1,11 @@
 ---
 title: Pengadilan Tinggi Agama Bandung
 category: Pengadilan Tinggi Agama
-summary: Pengadilan Tinggi Agama Bandung (disingkat PTA Bandung ) adalah Lembaga Peradilan tingkat banding yang berwenang mengadili perkara yang menjadi kewenangan Pengadilan Agama dalam tingkat banding di wilayah hukum Provinsi Jawa Barat.
-tags: pengadilan tinggi agama, pemerintahan jawa barat, pengadilan, tinggi, agama
+summary: Pengadilan Tinggi Agama Bandung (disingkat PTA Bandung) adalah Lembaga Peradilan tingkat banding yang berwenang mengadili perkara yang menjadi kewenangan Pengadilan Agama dalam tingkat banding di wilayah hukum Provinsi Jawa Barat.
+tags: pemerintahan jawa barat, pengadilan, tinggi, agama
 ---
 
-Pengadilan Tinggi Agama Bandung (disingkat PTA Bandung ) adalah Lembaga Peradilan tingkat banding yang berwenang mengadili perkara yang menjadi kewenangan Pengadilan Agama dalam tingkat banding di wilayah hukum Provinsi Jawa Barat.
+Pengadilan Tinggi Agama Bandung (disingkat PTA Bandung) adalah Lembaga Peradilan tingkat banding yang berwenang mengadili perkara yang menjadi kewenangan Pengadilan Agama dalam tingkat banding di wilayah hukum Provinsi Jawa Barat.
 ## Sejarah
 Pengadilan Tinggi Agama Bandung dibentuk berdasarkan Keputusan Gubernur Jenderal Hindia Belanda Nomor 18 Tahun 1937 tanggal 12 Nopember 1937 dengan nama “Hoof Voor Islamietische Zaken“.
 Berdasarkan Staatsblad 1937 Nomor 610, menyebutkan bahwa penyelenggaraan Peradilan Agama Tingkat Banding untuk Jawa dan Madura dilaksanakan oleh Mahkamah Islam Tinggi yang berkedudukan di Surakarta, kemudian dengan berlakunya Undang-undang Nomor 1 Tahun 1974 tentang Perkawinan, maka beban kerja Mahkamah Islam Tinggi Surakarta menjadi meningkat.

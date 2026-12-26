@@ -1,11 +1,11 @@
 ---
 title: Sevilla
 category: Kota di Spanyol
-summary: Sevilla ( ) ( ) merupakan kota terbesar keempat di Spanyol. Penduduknya berjumlah 704.154 jiwa (2005). Kota ini merupakan ibu kota komunitas otonom Andalucía. Bermuara di Sungai Guadalquivir.
-tags: kota di spanyol, sevilla
+summary: Sevilla merupakan kota terbesar keempat di Spanyol. Penduduknya berjumlah 704.154 jiwa (2005). Kota ini merupakan ibu kota komunitas otonom Andalucía. Bermuara di Sungai Guadalquivir.
+tags: sevilla
 ---
 
-Sevilla ( ) ( ) merupakan kota terbesar keempat di Spanyol. Penduduknya berjumlah 704.154 jiwa (2005). Kota ini merupakan ibu kota komunitas otonom Andalucía. Bermuara di Sungai Guadalquivir. Dengan memiliki luas wilayah 140 km2 dengan memiliki angka kepadatan penduduk 5.029 jiwa/km2.
+Sevilla merupakan kota terbesar keempat di Spanyol. Penduduknya berjumlah 704.154 jiwa (2005). Kota ini merupakan ibu kota komunitas otonom Andalucía. Bermuara di Sungai Guadalquivir. Dengan memiliki luas wilayah 140 km2 dengan memiliki angka kepadatan penduduk 5.029 jiwa/km2.
 Sevilla mempunyai iklim Mediterania dengan beberapa iklim kontinental. Suhu rata-rata tahunan 18,6 °C, sehingga dianggap sebagai salah satu kota terpanas di Eropa. Musim dingin yang ringan yang berarti bahwa di musim dingin suhu maksimum harian rata-rata 15,9 °C di musim panas dan 35,3 °C. Curah hujan tahunan adalah 534 mm (kebanyakan antara Oktober dan April). Para terbasah bulan Desember, ketika rata-rata 95 mm dari curah hujan jatuh. Sekitar 3.000 jam sinar matahari per tahun.
 Sevilla memiliki klub sepak bola bertajuk Sevilla Futbol Club, SAD yang bermarkas di Stadion Ramon Sanchez Pizjuan.
 ## Sejarah

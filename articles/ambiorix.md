@@ -1,11 +1,11 @@
 ---
 title: Ambiorix
 category: 1st-century BC monarchs in Europe
-summary: Ambiorix (Gaulish "king of the surroundings", or "king-protector") ( 54–53 BC) was, together with Cativolcus, prince of the Eburones, leader of a Belgic tribe of north-eastern Gaul (Gallia Belgica), where modern Belgium is located.
-tags: 1st-century bc monarchs in europe, belgae, celtic warriors, ambiorix
+summary: Ambiorix (Gaulish "king of the surroundings", or "king-protector") (54–53 BC) was, together with Cativolcus, prince of the Eburones, leader of a Belgic tribe of north-eastern Gaul (Gallia Belgica), where modern Belgium is located.
+tags: belgae, celtic warriors, ambiorix
 ---
 
-Ambiorix (Gaulish "king of the surroundings", or "king-protector") ( 54–53 BC) was, together with Cativolcus, prince of the Eburones, leader of a Belgic tribe of north-eastern Gaul (Gallia Belgica), where modern Belgium is located. In the 19th century, Ambiorix became a Belgian national hero because of his resistance against Julius Caesar, as written in Caesar's Commentarii de Bello Gallico .
+Ambiorix (Gaulish "king of the surroundings", or "king-protector") (54–53 BC) was, together with Cativolcus, prince of the Eburones, leader of a Belgic tribe of north-eastern Gaul (Gallia Belgica), where modern Belgium is located. In the 19th century, Ambiorix became a Belgian national hero because of his resistance against Julius Caesar, as written in Caesar's Commentarii de Bello Gallico.
 ## Name
 It is generally accepted that Ambiorix is a Gaulish personal name formed with the prefix ambio- attached to rix ('king'), but the meaning of the first element is debated. Some scholars translate Ambiorix as the 'king of the surroundings' or 'king of the enclosure', by interpreting ambio- as a thematized form of ambi- ('around, on both sides') meaning 'surroundings' or else 'enclosure' (cf. Old Irish imbe 'enclosure'). Alternatively, Fredrik Otto Lindeman renders Ambiorix as the 'protector-king', by deriving ambio- from the Proto-Indo-European compound ('protector'; cf. Old Indic adhi-pá- 'protector, ruler, master, king').
 ## Biography
@@ -19,9 +19,9 @@ Meanwhile, Indutiomarus, a leader of the Treveri, began to harass Labienus's cam
 ## Caesar's revenge
 When the Roman Senate became aware of the latest events, Caesar swore to destroy all the Belgic tribes. Ambiorix had killed fifteen cohorts. A Belgic attack on Cicero, then stationed with a legion in the territory of the Nervii, failed due to the timely appearance of Caesar. The Roman campaigns against the Belgae took a few years, but eventually the tribes were slaughtered or driven out and their fields burned. The Eburones disappeared from history after this genocidal event. According to the writer Florus, Ambiorix and his men succeeded in escaping across the Rhine and vanished from history.
 ## Legacy
-Caesar wrote about Ambiorix in his commentary about his battles against the Gauls, De Bello Gallico . In this text he also famously wrote: "Of these [three regions], the Belgae are the bravest." ("... Horum omnium fortissimi sunt Belgae ...").
-Ambiorix remained a relatively obscure figure until the nineteenth century. The independence of Belgium in 1830 spurred a search for national heroes. In Caesar's De Bello Gallico , Ambiorix and his deeds were rediscovered. In 1841, the Belgian poet Joannes Nolet de Brauwere Van Steeland wrote a lyrical epic about Ambiorix. Furthermore, on 5 September 1866 a statue of Ambiorix was erected on the main market square in Tongeren, Belgium, referred to by Caesar as Atuatuca, i.e. Atuatuca Tungrorum.
-Today, Ambiorix is one of the most famous characters in Belgian history. Many companies, bars and friteries have named themselves after him, and in many Belgian comics such as Suske en Wiske and Jommeke he plays a guest role. There was also a short-lived comic called Ambionix , which featured a scientist teleporting a Belgic chief, loosely based on Ambiorix, to modern-day Belgium.
+Caesar wrote about Ambiorix in his commentary about his battles against the Gauls, De Bello Gallico. In this text he also famously wrote: "Of these [three regions], the Belgae are the bravest." ("... Horum omnium fortissimi sunt Belgae...").
+Ambiorix remained a relatively obscure figure until the nineteenth century. The independence of Belgium in 1830 spurred a search for national heroes. In Caesar's De Bello Gallico, Ambiorix and his deeds were rediscovered. In 1841, the Belgian poet Joannes Nolet de Brauwere Van Steeland wrote a lyrical epic about Ambiorix. Furthermore, on 5 September 1866 a statue of Ambiorix was erected on the main market square in Tongeren, Belgium, referred to by Caesar as Atuatuca, i.e. Atuatuca Tungrorum.
+Today, Ambiorix is one of the most famous characters in Belgian history. Many companies, bars and friteries have named themselves after him, and in many Belgian comics such as Suske en Wiske and Jommeke he plays a guest role. There was also a short-lived comic called Ambionix, which featured a scientist teleporting a Belgic chief, loosely based on Ambiorix, to modern-day Belgium.
 ## Primary sources
 - Caesar, De Bello Gallico v. 26–51, vi. 29–43, viii. 24; Dio Cassius xl. 7–11; Florus iii. 10.
 

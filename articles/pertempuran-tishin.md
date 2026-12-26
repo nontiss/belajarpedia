@@ -1,11 +1,11 @@
 ---
 title: Pertempuran Tishin
 category: Perang yang melibatkan Bosnia dan Herzegovina
-summary: Pertempuran Tishin , adalah salah satu dari beberapa pertempuran penting yang terjadi selama Perang Bosnia (1992-1995).
-tags: perang yang melibatkan bosnia dan herzegovina, bosnia dan herzegovina, pertempuran, tishin
+summary: Pertempuran Tishin, adalah salah satu dari beberapa pertempuran penting yang terjadi selama Perang Bosnia (1992-1995).
+tags: bosnia dan herzegovina, pertempuran, tishin
 ---
 
-Pertempuran Tishin , adalah salah satu dari beberapa pertempuran penting yang terjadi selama Perang Bosnia (1992-1995). Terjadi pada hari Jumat Pagi di bulan Oktober 1992 antara 25 mujahidin Bosnia yang ditugasi mempertahankan bukit Bandera di kota Tazlaj, dekat Tishin dan Doboj di Bosnia Utara melawan pasukan khusus Serbia yang ingin merebutnya.
+Pertempuran Tishin, adalah salah satu dari beberapa pertempuran penting yang terjadi selama Perang Bosnia (1992-1995). Terjadi pada hari Jumat Pagi di bulan Oktober 1992 antara 25 mujahidin Bosnia yang ditugasi mempertahankan bukit Bandera di kota Tazlaj, dekat Tishin dan Doboj di Bosnia Utara melawan pasukan khusus Serbia yang ingin merebutnya.
 ## Jalannya Pertempuran
 Letak Bukit Bandera sangatlah strategis karena terletak di antara garis depan pasukan Serbia, Kroasia dan Bosnia saat itu. Siapa yang bisa menguasai bukit tersebut maka ia dapat dengan leluasa menguasai dan mengontrol kota-kota dan desa disekitarnya. Pada bulan Oktober 1992, pasukan darat Bosnia membuat garis pertahanan di puncak bukit yang akan dijaga oleh 25 mujahidin yang kebanyakan berasal dari kota Mekkah, Arab Saudi. Ke-25 orang ini merupakan rombongan pertama mujahidin asing yang datang ke medan perang Bosnia dan semuanya adalah veterang perang Afganistan.
 Pertempuran dimulai dengan gempuran artileri dari tentara Serbia selama 3 hari. Karena hebatnya gempuran ini memaksa tentara Bosnia yang menjaga di kaki bukit mengundurkan diri sehingga hanya tersisa 25 orang saja diatas bukit. Pada akhir hari ketiga, setelah para mujahidin yang tersisa ini berhasil menyerang garis supply Serbia dan membunuh 3 orang tentaranya serta merampas 2 kuda yang penuh perbekalan, barulah mereka menyadari bahwa mereka telah terkepung dan tidak ada lagi bantuan dari pasukan Bosnia lainnya.

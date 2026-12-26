@@ -2,7 +2,7 @@
 title: Transport in Burkina Faso
 category: Transport in Burkina Faso
 summary: Transport in Burkina Faso consists primarily of road, air and rail transportation. The World Bank classified country's transportation as underdeveloped but noted that Burkina Faso is a natural geographic transportation hub for West Africa.
-tags: transport in burkina faso, transport, burkina
+tags: transport, burkina
 ---
 
 Transport in Burkina Faso consists primarily of road, air and rail transportation. The World Bank classified country's transportation as underdeveloped but noted that Burkina Faso is a natural geographic transportation hub for West Africa.
@@ -15,7 +15,7 @@ There are international airports at Ouagadougou and Bobo-Dioulasso and numerous 
 Ouagadougou airport handles about 98% percent of all scheduled commercial air traffic in Burkina Faso. Air Burkina and Air France handle about 60% of all scheduled passenger traffic. approximately 35 km northeast of Ouagadougou. The new airport is expected to be completed around 2018 and the government received an $85 million loan from the World Bank to help finance the construction.
 ## Railways
 There are 622 kilometres of railway in Burkina Faso, of which 517 km run from Ouagadougou to Abidjan, Ivory Coast; and 105 km from Ouagadougou to Kaya. As of June 2014 Sitarail operates a passenger train three times a week along the route from Ouagadougou to Abidjan via Banfora, Bobo-Dioulasso and Koudougou.
-All of the railways in the country are of . Only Ivory Coast is connected to Burkina Faso by rail.
+All of the railways in the country are of. Only Ivory Coast is connected to Burkina Faso by rail.
 Instability in Ivory Coast in 2003 forced a rerouting of rail freight from the Abidjan corridor to ports in Togo, Benin, and Ghana via the road network. A proposed rail link between Ouagadougou and Pô in Burkina Faso and Kumasi and Boankra in Ghana, is progressing in 2025. Burkina Faso and Ghana will both use Standard gauge
 In 2006, an Indian proposal surfaced to link the railways in Benin and Togo with landlocked Niger and Burkina Faso. Additionally, a Czech proposal also surfaced to link Ghana railways with Burkina Faso. The manganese deposits near Dori are one source of traffic. Burkina Faso would also be a participant in the AfricaRail project.
 In May, 2011 the World Bank reported that Sitarail had recovered well from the political crisis in Ivory Coast but was experiencing financial distress, needed to re-balance its financial structure and find alternative funding for rehabilitation backlog.

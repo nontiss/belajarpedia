@@ -2,7 +2,7 @@
 title: Kadilangu, Demak, Demak
 category: Demak, Demak
 summary: Kadilangu adalah kelurahan di Kecamatan Demak, Kabupaten Demak, Jawa Tengah, Indonesia. Di kelurahan ini terdapat Masjid Sunan Kalijaga, yang didirikan pada tahun 1532. Di dekat masjid ini terdapat makam Sunan Kalijaga.
-tags: demak  demak, kadilangu, demak
+tags: demak demak, kadilangu, demak
 ---
 
 Kadilangu adalah kelurahan di Kecamatan Demak, Kabupaten Demak, Jawa Tengah, Indonesia. Di kelurahan ini terdapat Masjid Sunan Kalijaga, yang didirikan pada tahun 1532. Di dekat masjid ini terdapat makam Sunan Kalijaga.

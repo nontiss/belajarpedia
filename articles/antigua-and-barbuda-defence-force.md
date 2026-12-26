@@ -1,11 +1,11 @@
 ---
 title: Antigua and Barbuda Defence Force
 category: Military of Antigua and Barbuda
-summary: The Antigua and Barbuda Defence Force ( ABDF ) is the armed forces of Antigua and Barbuda.
-tags: military of antigua and barbuda, national security of antigua and barbuda, military units and formations established in 1981, antigua, barbuda
+summary: The Antigua and Barbuda Defence Force (ABDF) is the armed forces of Antigua and Barbuda.
+tags: national security of antigua and barbuda, military units and formations established in 1981, antigua, barbuda
 ---
 
-The Antigua and Barbuda Defence Force ( ABDF ) is the armed forces of Antigua and Barbuda. The ABDF has responsibility for several different roles: internal security, prevention of drug smuggling, the protection and support of fishing rights, prevention of marine pollution, search and rescue, ceremonial duties, assistance to government programs, provision of relief during natural disasters, assistance in the maintenance of essential services, and support of the police in maintaining law and order. The force entered its current form on 20 December 1995.
+The Antigua and Barbuda Defence Force (ABDF) is the armed forces of Antigua and Barbuda. The ABDF has responsibility for several different roles: internal security, prevention of drug smuggling, the protection and support of fishing rights, prevention of marine pollution, search and rescue, ceremonial duties, assistance to government programs, provision of relief during natural disasters, assistance in the maintenance of essential services, and support of the police in maintaining law and order. The force entered its current form on 20 December 1995.
 The ABDF is one of the world's smallest militaries, consisting of 245 personnel. The first militia in Antigua was established in the 1600s, having fought against the French capture of the island in 1666. The governor oversaw the force, and by 1820 the island had a 945-man militia. The island continued to maintain this force for much of the colonial era, and by 1 September 1981 the Antigua Volunteer Defence Force was renamed to the Antigua and Barbuda Defence Force preceding independence. The force has undergone various reforms, and the present force was reestablished on 1 June 1956.
 ## Officers
 A person cannot be appointed to the force unless they have received a recommendation from a board, known as the Commissions Board in the Defence Act. This board is made up of the chairman, who is appointed by the Chief of Defence Staff; the Chairman of the Public Service Commission, or in his absence, the Vice Chairman of the Public Service Commission; and an individual appointed by the Defence Board for a duration determined by the Board. His Majesty has the authority to appoint people to the Antigua and Barbuda Defence Force, and the Governor-General may act in that capacity. A commission may be awarded for a predetermined amount of time or for an unlimited amount of time.

@@ -1,11 +1,11 @@
 ---
 title: Museum Nasional Sejarah Alam
 category: Museum di Amerika Serikat
-summary: Museum Nasional Sejarah Alam (bahasa Inggris: National Museum of Natural History ) adalah museum yang dikelola Lembaga Smithsonian, terletak di sisi utara National Mall, Washington, D.C., Amerika Serikat.
-tags: museum di amerika serikat, institusi smithsonian, national mall, museum, nasional
+summary: Museum Nasional Sejarah Alam (bahasa Inggris: National Museum of Natural History) adalah museum yang dikelola Lembaga Smithsonian, terletak di sisi utara National Mall, Washington, D.C., Amerika Serikat.
+tags: institusi smithsonian, national mall, museum, nasional
 ---
 
-Museum Nasional Sejarah Alam (bahasa Inggris: National Museum of Natural History ) adalah museum yang dikelola Lembaga Smithsonian, terletak di sisi utara National Mall, Washington, D.C., Amerika Serikat.
+Museum Nasional Sejarah Alam (bahasa Inggris: National Museum of Natural History) adalah museum yang dikelola Lembaga Smithsonian, terletak di sisi utara National Mall, Washington, D.C., Amerika Serikat.
 Museum memamerkan lebih dari 125 juta spesimen tumbuhan, binatang, fosil, mineral, batu, meteorit, dan peninggalan budaya. Museum ini merupakan museum terpopuler nomor dua dari seluruh museum yang dikelola Lembaga Smithsonian. Sejumlah 185 ilmuwan sejarah alam berada di bawah naungan museum sebagai tenaga peneliti. Mereka tercatat sebagai kelompok ilmuwan dengan anggota terbanyak di dunia untuk bidang penelitian sejarah alam dan budaya.
 ## Sejarah
 Museum ini didirikan pada tahun 1910, gedungnya dirancang oleh arsitek Hornblower & Marshall. Gedungnya dirancang dengan gaya arsitektur neoklasisisme, dan dibangun di sebelah utara National Mall di Constitution Avenue sebagai bagian dari rencana pembangunan Washington D.C. yang dibuat oleh Komisi McMillan tahun 1901. Pada tahun 2000, Kenneth E. Behring menyumbangkan uang sejumlah AS$80 juta (sumbangan terbesar yang pernah diterima museum). Sebelumnya Behring juga pernah menyumbangkan AS$20 juta untuk modernisasi gedung.

@@ -2,7 +2,7 @@
 title: Pertanaman campuran
 category: Permakultur
 summary: Pertanaman campuran atau polikultur adalah usaha pertanian yang membudidayakan berbagai jenis tanaman pertanian pada lahan yang sama. Sistem ini meniru keanekaragaman ekosistem alami dan menghindari pertanaman tunggal atau monokultur.
-tags: permakultur, pertanian berkelanjutan, pertanian organik, pertanaman, campuran
+tags: pertanian berkelanjutan, pertanian organik, pertanaman, campuran
 ---
 
 Pertanaman campuran atau polikultur adalah usaha pertanian yang membudidayakan berbagai jenis tanaman pertanian pada lahan yang sama. Sistem ini meniru keanekaragaman ekosistem alami dan menghindari pertanaman tunggal atau monokultur. Tumpang sari dan wanatani termasuk ke dalam praktik pertanaman campuran. Polikultur merupakan salah satu prinsip permakultur.

@@ -1,16 +1,16 @@
 ---
 title: Alexander Kerensky
 category: Politikus Imperial Rusia
-summary: Alexander Fyodorovich Kerensky (nama belakangnya juga dieja Kerenski ; bahasa Rusia: Алекса́ндр Фёдорович Ке́ренский) ( ) adalah seorang pengacara dan revolusioner Rusia yang memimpin Pemerintahan Sementara Rusia dan Republik Rusia yang ber
-tags: politikus imperial rusia, people of the russian revolution, sosialis rusia, alexander, kerensky
+summary: Alexander Fyodorovich Kerensky (nama belakangnya juga dieja Kerenski; bahasa Rusia: Алекса́ндр Фёдорович Ке́ренский) adalah seorang pengacara dan revolusioner Rusia yang memimpin Pemerintahan Sementara Rusia dan Republik Rusia yang ber
+tags: people of the russian revolution, sosialis rusia, alexander, kerensky
 ---
 
-Alexander Fyodorovich Kerensky (nama belakangnya juga dieja Kerenski ; bahasa Rusia: Алекса́ндр Фёдорович Ке́ренский) ( ) adalah seorang pengacara dan revolusioner Rusia yang memimpin Pemerintahan Sementara Rusia dan Republik Rusia yang berumur pendek selama tiga bulan, dari akhir Juli hingga awal November 1917 (N.S.).
+Alexander Fyodorovich Kerensky (nama belakangnya juga dieja Kerenski; bahasa Rusia: Алекса́ндр Фёдорович Ке́ренский) adalah seorang pengacara dan revolusioner Rusia yang memimpin Pemerintahan Sementara Rusia dan Republik Rusia yang berumur pendek selama tiga bulan, dari akhir Juli hingga awal November 1917 (N.S.).
 Setelah Revolusi Februari 1917, ia bergabung dengan pemerintahan sementara yang baru dibentuk, pertama sebagai Menteri Kehakiman, kemudian sebagai Menteri Perang, dan setelah Juli sebagai Menteri-Ketua kedua pemerintahan tersebut. Ia adalah pemimpin faksi Trudovik yang berhaluan sosial-demokrat dari Partai Revolusioner Sosialis. Kerensky juga merupakan wakil ketua Soviet Petrograd, sebuah posisi yang memegang kekuasaan yang cukup besar. Kerensky menjadi perdana menteri Pemerintahan Sementara, dan masa jabatannya dipenuhi dengan Perang Dunia I. Meskipun menghadapi penentangan besar-besaran terhadap perang, Kerensky memilih untuk melanjutkan partisipasi Rusia. Pemerintahannya menindak sentimen anti-perang dan perbedaan pendapat pada tahun 1917, yang membuat pemerintahannya semakin tidak populer.
 Kerensky tetap berkuasa hingga Revolusi Oktober. Revolusi ini menyaksikan Bolshevik membentuk pemerintahan yang dipimpin oleh mereka dalam koalisi dengan SR Kiri, untuk menggantikan pemerintahan Kerensky. Kerensky melarikan diri dari Rusia dan menghabiskan sisa hidupnya di pengasingan, sebagian besar di Paris dan New York City. Ia juga bekerja untuk Hoover Institution di Universitas Stanford, California.
 Ia meninggal dunia di New York pada 11 Juni 1970, dalam usia 89 tahun. Gereja Ortodoks Rusia dan Serbia setempat menolak jenazahnya karena keyakinannya terhadap Freemasonry, dan karena mereka menganggapnya sebagai pihak yang paling bertanggung jawab atas perebutan kekuasaan oleh Bolshevik. Akhirnya, jenazahnya diterbangkan ke London dan dimakamkan di Pemakaman Putney Vale yang non-sektarian.
 ## Masa muda
-Kerensky lulus dari Universitas Santo Petersburg dalam bidang hukum pada tahun 1904. Masuk parlemen ( Duma ) pada tahun 1912 sebagai anggota Trudovik, sebuah partai buruh moderat, ia kemudian menjadi anggota Komite Duma Sementara sebagai seorang pendukung Revolusi Sosialis dan pemimpin oposisi sosialis terhadap rezim Nikolai II.
+Kerensky lulus dari Universitas Santo Petersburg dalam bidang hukum pada tahun 1904. Masuk parlemen (Duma) pada tahun 1912 sebagai anggota Trudovik, sebuah partai buruh moderat, ia kemudian menjadi anggota Komite Duma Sementara sebagai seorang pendukung Revolusi Sosialis dan pemimpin oposisi sosialis terhadap rezim Nikolai II.
 ## Revolusi Rusia
 Saat Revolusi Februari pecah pada tahun 1917, Kerensky menjadi salah satu pemimpin revolusi yang terpenting, dan dilantik sebagai wakil ketua umum Soviet Petrograd (majelis buruh). Saat Pemerintahan Sementara Rusia 1917 dibentuk, ia awalnya dipilih menjadi Menteri Kehakiman, tetapi menjadi Menteri Peperangan pada bulan Mei dan Perdana Menteri pada bulan Juli 1917. Setelah kudeta yang gagal yang dilakukan Jenderal Lavr Kornilov pada bulan Agustus dan pengunduran diri para menteri, Kerensky juga melantik dirinya sebagai Panglima Tertinggi.
 Masalah bagi Kerensky adalah ketidak inginannya untuk menarik Rusia dari perang karena ingin memenuhi kewajiban dengan sekutu Rusia untuk melanjutkan perang serta khawatir bahwa Jerman akan meminta konsesi wilayah yang besar sebagai harga bagi perdamaian, sementara Lenin dan partai Bolsheviknya menawarkan "perdamaian, tanah, dan makanan" di bawah sistem komunis kepada warga Rusia yang telah lelah karena terus berperang.
@@ -28,6 +28,6 @@ Ia lalu pindah ke Amerika Serikat pada tahun 1940 dan menetap di New York City. 
 ## Lain-lain
 - Kerensky lahir di tempat yang sama dengan rivalnya; Vladimir Lenin.
 ## Bacaan lanjutan
-R. Abraham, Kerensky: First Love of the Revolution , Columbia University Press, 1987. ISBN 0-231-06108-0
+R. Abraham, Kerensky: First Love of the Revolution, Columbia University Press, 1987. ISBN 0-231-06108-0
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Alexander_Kerensky

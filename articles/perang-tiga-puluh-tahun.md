@@ -2,7 +2,7 @@
 title: Perang Tiga Puluh Tahun
 category: Perang Tiga Puluh Tahun
 summary: Perang Tiga Puluh Tahun adalah sebuah konflik yang terjadi antara tahun 1618 hingga 1648, khususnya di wilayah yang sekarang menjadi negara Jerman, dan melibatkan sebagian besar kekuatan-kekuatan di kawasan tersebut.
-tags: perang tiga puluh tahun, perang abad pertengahan, sejarah jerman, perang, puluh
+tags: perang abad pertengahan, sejarah jerman, perang, puluh
 ---
 
 Perang Tiga Puluh Tahun adalah sebuah konflik yang terjadi antara tahun 1618 hingga 1648, khususnya di wilayah yang sekarang menjadi negara Jerman, dan melibatkan sebagian besar kekuatan-kekuatan di kawasan tersebut. Ada beberapa sebab mengapa perang ini terjadi. Meskipun tampak sebagai konflik keagamaan antara kaum Protestan dan Katolik, persaingan antara Dinasti Habsburg dan kekuatan lainnya juga merupakan salah satu motif penting terjadinya perang ini, hal ini dapat terlihat dari fakta kaum Katolik Prancis mendukung pihak Protestan, yang meningkatkan persaingan Kekaisaran Prancis dan Wangsa Habsburg. Perang ini sendiri mungkin hanya berlangsung tiga puluh tahun, tetapi konflik yang dipicunya tetap berlanjut hingga waktu yang lama. Perang ini diakhiri melalui Perjanjian Westfalen.

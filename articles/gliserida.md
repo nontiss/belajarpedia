@@ -1,11 +1,11 @@
 ---
 title: Gliserida
 category: Lipid
-summary: Gliserida yang dikenal juga sebagai asilgliserida atau asilgliserol ( ) adalah lemak sederhana dalam bentuk senyawa ester. Ia terbentuk dari reaksi kimia antara gliserol dan asam lemak.
-tags: lipid, gliserida
+summary: Gliserida yang dikenal juga sebagai asilgliserida atau asilgliserol adalah lemak sederhana dalam bentuk senyawa ester. Ia terbentuk dari reaksi kimia antara gliserol dan asam lemak.
+tags: gliserida
 ---
 
-Gliserida yang dikenal juga sebagai asilgliserida atau asilgliserol ( ) adalah lemak sederhana dalam bentuk senyawa ester. Ia terbentuk dari reaksi kimia antara gliserol dan asam lemak. Fungsi utama gliserida adalah sebagai molekul penyimpanan lemak, maka pengklasifikasiannya tidak terlepas dari jumlah asam lemak yang terikat. Senyawa ini tersebar luas di alam dan merupakan komponen utama lemak hewan dan minyak nabati. Gliserida juga bersifat hidrofobik.
+Gliserida yang dikenal juga sebagai asilgliserida atau asilgliserol adalah lemak sederhana dalam bentuk senyawa ester. Ia terbentuk dari reaksi kimia antara gliserol dan asam lemak. Fungsi utama gliserida adalah sebagai molekul penyimpanan lemak, maka pengklasifikasiannya tidak terlepas dari jumlah asam lemak yang terikat. Senyawa ini tersebar luas di alam dan merupakan komponen utama lemak hewan dan minyak nabati. Gliserida juga bersifat hidrofobik.
 ## Klasifikasi dan Sifat Kimia
 Gliserol memiliki tiga gugus hidroksil (-OH) yang bisa bereaksi dengan asam lemak membentuk gugus asil dalam ikatan ester. Jumlah asam lemak ini yang menentukan pengelompokan dan penamaan gliserida sesuai dengan jumlah alkohol yang teresterifikasi dan posisi gugus asilnya.
 - Monoasilgliserol (monogliserida)

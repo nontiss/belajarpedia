@@ -1,13 +1,13 @@
 ---
 title: Bagong
 category: Punakawan
-summary: Ki Lurah Bagong ( ) adalah nama salah satu tokoh punakawan dalam kisah pewayangan yang berkembang di Jawa Tengah, Yogyakarta, dan Jawa Timur. Tokoh ini dikisahkan sebagai anak dari Semar.
-tags: punakawan, bagong
+summary: Ki Lurah Bagong adalah nama salah satu tokoh punakawan dalam kisah pewayangan yang berkembang di Jawa Tengah, Yogyakarta, dan Jawa Timur. Tokoh ini dikisahkan sebagai anak dari Semar.
+tags: bagong
 ---
 
-Ki Lurah Bagong ( ) adalah nama salah satu tokoh punakawan dalam kisah pewayangan yang berkembang di Jawa Tengah, Yogyakarta, dan Jawa Timur. Tokoh ini dikisahkan sebagai anak dari Semar. Dalam pewayangan Sunda juga terdapat tokoh panakawan yang identik dengan Bagong, yaitu Cepot atau Astrajingga . Namun bedanya, menurut versi ini, Cepot adalah anak tertua Semar. Dalam wayang banyumasan Bagong lebih dikenal dengan sebutan Bawor.
+Ki Lurah Bagong adalah nama salah satu tokoh punakawan dalam kisah pewayangan yang berkembang di Jawa Tengah, Yogyakarta, dan Jawa Timur. Tokoh ini dikisahkan sebagai anak dari Semar. Dalam pewayangan Sunda juga terdapat tokoh panakawan yang identik dengan Bagong, yaitu Cepot atau Astrajingga. Namun bedanya, menurut versi ini, Cepot adalah anak tertua Semar. Dalam wayang banyumasan Bagong lebih dikenal dengan sebutan Bawor.
 ## Ciri fisik
-Sebagai seorang panakawan yang sifatnya menghibur penonton wayang, tokoh Bagong pun dilukiskan dengan ciri-ciri fisik yang mengundang kelucuan. Tubuhnya bulat, matanya lebar, bibirnya tebal dan terkesan memble . Dalam figur wayang kulit, Bagong membawa senjata kudi.
+Sebagai seorang panakawan yang sifatnya menghibur penonton wayang, tokoh Bagong pun dilukiskan dengan ciri-ciri fisik yang mengundang kelucuan. Tubuhnya bulat, matanya lebar, bibirnya tebal dan terkesan memble. Dalam figur wayang kulit, Bagong membawa senjata kudi.
 Gaya bicara Bagong terkesan semaunya sendiri. Dibandingkan dengan ketiga panakawan lainnya, yaitu Semar, Gareng, dan Petruk, maka Bagong adalah sosok yang paling lugu dan kurang mengerti tata krama. Meskipun demikian majikannya tetap bisa memaklumi.
 ## Asal-usul
 Beberapa versi menyebutkan bahwa, sesungguhnya Bagong bukan anak kandung Semar. Dikisahkan Semar merupakan penjelmaan seorang dewa bernama Batara Ismaya yang diturunkan ke dunia bersama kakaknya, yaitu Togog atau Batara Antaga untuk mengasuh keturunan adik mereka, yaitu Batara Guru.
@@ -23,7 +23,7 @@ Akhirnya, pada zaman kemerdekaan Bagong bukan lagi milik Yogyakarta saja. Para d
 ## Bagong versi Jawa Timur
 Dalam pewayangan gaya Jawa Timuran, yang berkembang di daerah Surabaya, Sidoarjo, Gresik, Mojokerto, Jombang, Malang dan sekitarnya, tokoh Semar hanya memiliki dua orang anak, yaitu Bagong dan Sarangaja. Bagong sendiri memiliki anak bernama Besut.Dalam versi ini adik Bagong memang jarang di pentaskan tetapi ada lakon tertentu di mana Sarangaja keluar seperti lakon Adeg'e Khayangan Suralaya di mana pada cerita ini menceritakan Asal-usul Bagong dalam versi Jawa Timur.
 Tentu saja Bagong gaya Jawa Timuran memiliki peran yang sangat penting sebagai panakawan utama dalam setiap pementasan wayang. Ucapannya yang penuh humor khas timur membuatnya sebagai tokoh wayang yang paling ditunggu kemunculannya.
-Dalam versi ini, Bagong memiliki nama sebutan lain, yaitu Jamblahita .
+Dalam versi ini, Bagong memiliki nama sebutan lain, yaitu Jamblahita.
 ## Bagong versi Wayang Golek Menak
 Dalam pementasan Wayang Golek Menak, Bagong versi ini memang bentuk wajahnya menyerupai Cepot. Mulai dari wajah, tangan dan busananya persis seperti Cepot, tetapi Bagong versi Wayang Golek Menak ini memiliki wajah berwarna hitam, berjubah hitam, memakai kaus belang merah putih, dan berhidung mbangir. Bagong yang seperti ini disebut Lupit atau nama lengkapnya Kyai Lurah Lupit dari Desa Karang Sembung. Dia memiliki seorang adik yang bernama Slenteng, Slenteng sendiri adalah perwujudan Gareng versi Wayang Golek Menak. Dalam pakeliran, Lupit adalah seorang punakawan yang hidup pada zaman kerajaan-kerajaan Islam di pulau Jawa, Misalnya sebagai abdi dalem Sultan Trenggono pada zaman Kesultanan Demak.
 ## Iklan

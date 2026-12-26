@@ -2,7 +2,7 @@
 title: Paus Marselinus
 category: Pemimpin agama Katolik
 summary: Paus Marselinus adalah Paus Gereja Katolik ke-29 yang menjabat dari tahun 296 hingga tahun 304 M.
-tags: pemimpin agama katolik, paus, marselinus
+tags: paus, marselinus
 ---
 
 Paus Marselinus adalah Paus Gereja Katolik ke-29 yang menjabat dari tahun 296 hingga tahun 304 M. Ia memimpin Gereja Katolik pada masa Kekaisaran Romawi di bawah pemerintahan Kaisar Diokletianus, yang dikenal dengan penganiayaan besar terhadap umat Kristen. Pemerintahan Paus Marselinus merupakan salah satu periode yang paling sulit dalam sejarah Gereja karena penganiayaan yang dahsyat, tetapi juga menjadi awal dari pengakuan iman yang kokoh di tengah ancaman.

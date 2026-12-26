@@ -1,11 +1,11 @@
 ---
 title: Paus Adrianus I
 category: Pemimpin agama Katolik
-summary: Paus Adrianus I ( ; 700 – 25 December 795) adalah uskup Roma dan penguasa Negara Kepausan sejak 1 Februari 772 hingga kematiannya pada 25 Desember 795.
-tags: pemimpin agama katolik, kematian 795, paus, adrianus
+summary: Paus Adrianus I (700 – 25 December 795) adalah uskup Roma dan penguasa Negara Kepausan sejak 1 Februari 772 hingga kematiannya pada 25 Desember 795.
+tags: kematian 795, paus, adrianus
 ---
 
-Paus Adrianus I ( ; 700 – 25 December 795) adalah uskup Roma dan penguasa Negara Kepausan sejak 1 Februari 772 hingga kematiannya pada 25 Desember 795. Berasal dari keluarga bangsawan militer Roma yang dikenal sebagai domini de via Lata , ia adalah putra Theodore, yang meninggal ketika Hadrian masih sangat muda; ia disambut oleh paman dari pihak ayahnya, Theodotus (atau Theodatus) consul, dux et primicerius Sanctae Romanae Ecclesiae .
+Paus Adrianus I (700 – 25 December 795) adalah uskup Roma dan penguasa Negara Kepausan sejak 1 Februari 772 hingga kematiannya pada 25 Desember 795. Berasal dari keluarga bangsawan militer Roma yang dikenal sebagai domini de via Lata, ia adalah putra Theodore, yang meninggal ketika Hadrian masih sangat muda; ia disambut oleh paman dari pihak ayahnya, Theodotus (atau Theodatus) consul, dux et primicerius Sanctae Romanae Ecclesiae.
 Adrianus dan para pendahulunya harus menghadapi upaya berkala dari kaum Lombard untuk memperluas wilayah kekuasaan mereka di Italia dengan mengorbankan kepausan. Karena tidak menerima dukungan apa pun dari Konstantinopel, para paus mencari bantuan kepada bangsa Frank. Masa jabatan Adrian menyaksikan puncak dari perselisihan teritorial yang berkelanjutan antara Charlemagne dan saudaranya Carloman I. Raja Lombardia Desiderius mendukung klaim putra-putra Carloman atas tanah mendiang ayah mereka, dan meminta Paus Adrian untuk menobatkan putra-putra Carloman sebagai "Raja-raja Frank". Ketika Paus gagal melakukannya, Desiderius menyerbu wilayah Kepausan dan merebut Kadipaten Pentapolis. Charlemagne mengepung Pavia dan merebut mahkota Lombardia untuk dirinya sendiri. Kemudian, ia mengembalikan Pentapolis kepada Kepausan serta sebagian wilayah Lombardia yang direbut.
 ## Pemilihan sebagai Paus
 Adrianus terpilih menjadi Paus pada tanggal 1 Februari 772 setelah wafatnya Paus Stefanus III. Masa pemilihannya terjadi pada periode yang penuh tantangan karena ancaman invasi dari suku-suku Lombard serta konflik internal di Roma. Ia dipilih oleh para uskup dan pemimpin Roma karena kepemimpinannya yang tegas, kebijaksanaannya yang mendalam, serta kesetiaannya pada Gereja.

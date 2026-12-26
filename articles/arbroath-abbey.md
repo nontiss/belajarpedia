@@ -1,11 +1,11 @@
 ---
 title: Arbroath Abbey
 category: 1178 establishments
-summary: Arbroath Abbey , in the Scottish town of Arbroath, was founded in 1178 by King William the Lion for a group of Tironensian Benedictine monks from Kelso Abbey.
-tags: 1178 establishments, 12th century in scotland, christian monasteries established in the 1170s, arbroath, abbey
+summary: Arbroath Abbey, in the Scottish town of Arbroath, was founded in 1178 by King William the Lion for a group of Tironensian Benedictine monks from Kelso Abbey.
+tags: 12th century in scotland, christian monasteries established in the 1170s, arbroath, abbey
 ---
 
-Arbroath Abbey , in the Scottish town of Arbroath, was founded in 1178 by King William the Lion for a group of Tironensian Benedictine monks from Kelso Abbey. It was consecrated in 1197 with a dedication to the deceased Saint Thomas Becket, whom the king had met at the English court. It was William's only personal foundation — he was buried before the high altar of the church in 1214.
+Arbroath Abbey, in the Scottish town of Arbroath, was founded in 1178 by King William the Lion for a group of Tironensian Benedictine monks from Kelso Abbey. It was consecrated in 1197 with a dedication to the deceased Saint Thomas Becket, whom the king had met at the English court. It was William's only personal foundation — he was buried before the high altar of the church in 1214.
 The last Abbot was Cardinal David Beaton, who in 1522 succeeded his uncle James to become Archbishop of St Andrews. The Abbey is cared for by Historic Environment Scotland and is open to the public throughout the year (entrance charge). The distinctive red sandstone ruins stand at the top of the High Street in Arbroath.
 ## History
 King William gave the Abbey independence from its founding abbey, Kelso Abbey, and endowed it generously, including income from 24 parishes, land in every royal burgh and more. The Abbey's monks were allowed to run a market and build a harbour. Humphrey de Berkeley, Laird of Gartley, granted the monks and their tenants free access to his wood at Balfieth in the Mearns for building and fuel needs, supplemented by rights to cut peat for fuel. The abbey's charcoal burners had seasonal access to woodland around Edzell. King John of England gave the Abbey permission to buy and sell goods anywhere in England (except London) toll-free. The Abbey fell into ruin after the Reformation. From 1590 onward, its stones were raided for buildings in the town of Arbroath. This continued until 1815 when steps were taken to preserve the remaining ruins.

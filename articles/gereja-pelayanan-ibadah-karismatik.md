@@ -2,7 +2,7 @@
 title: Gereja Pelayanan Ibadah Karismatik
 category: Gereja di Indonesia
 summary: Gereja Pelayanan Ibadah Karismatik merupakan gereja Kristen Protestan di Indonesia yang termasuk di bawah denominasi Gereja Sidang-Sidang Jemaat Allah. Kantor Pusat dan sekaligus Gereja Pusat CWS terletak di Gedung Kenanga Jl.
-tags: gereja di indonesia, gerakan karismatik dan pentakosta, gereja, pelayanan, ibadah
+tags: gerakan karismatik dan pentakosta, gereja, pelayanan, ibadah
 ---
 
 Gereja Pelayanan Ibadah Karismatik merupakan gereja Kristen Protestan di Indonesia yang termasuk di bawah denominasi Gereja Sidang-Sidang Jemaat Allah. Kantor Pusat dan sekaligus Gereja Pusat CWS terletak di Gedung Kenanga Jl. Senen Raya No. 46 Jakarta Pusat dengan Gembala Senior Pdt. Jimmy Samuel Mailangkay sejak 2023. CWS mempunyai lebih 30 cabang yang tersebar di kota-kota: Jakarta, Tangerang, Karawaci, Serpong (BSD), Bekasi, Cibinong, Depok, Sentul, Medan, Bandarlampung, Semarang, Solo, Surabaya, Manado, Sorong, Kendari (Indonesia), serta Kota Perth dan Sidney (Australia).

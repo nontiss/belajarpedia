@@ -2,7 +2,7 @@
 title: Grand Prix F1 Amerika Serikat 2002
 category: Grand Prix Amerika Serikat
 summary: Grand Prix F1 Amerika Serikat 2002 merupakan balapan Formula 1 pada 29 September 2002 di Indianapolis. Balapan dimenangkan oleh Rubens Barrichello.
-tags: grand prix amerika serikat, grand prix f1 2002, grand, amerika, serikat
+tags: grand prix f1 2002, grand, amerika, serikat
 ---
 
 Grand Prix F1 Amerika Serikat 2002 merupakan balapan Formula 1 pada 29 September 2002 di Indianapolis. Balapan dimenangkan oleh Rubens Barrichello.

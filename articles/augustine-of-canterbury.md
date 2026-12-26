@@ -1,11 +1,11 @@
 ---
 title: Augustine of Canterbury
 category: 6th-century births
-summary: Augustine of Canterbury (early 6th century – ) was a Christian monk who became the first Archbishop of Canterbury in the year 597.
-tags: 6th-century births, 604 deaths, 6th-century archbishops, augustine, canterbury
+summary: Augustine of Canterbury (early 6th century –) was a Christian monk who became the first Archbishop of Canterbury in the year 597.
+tags: 604 deaths, 6th-century archbishops, augustine, canterbury
 ---
 
-Augustine of Canterbury (early 6th century – ) was a Christian monk who became the first Archbishop of Canterbury in the year 597. He was the prior of a Benedictine monastery in Rome when Pope Gregory I chose him in 595 to lead a mission, usually known as the Gregorian mission, to Britain to Christianize King Æthelberht and his Kingdom of Kent from Anglo-Saxon paganism.
+Augustine of Canterbury (early 6th century –) was a Christian monk who became the first Archbishop of Canterbury in the year 597. He was the prior of a Benedictine monastery in Rome when Pope Gregory I chose him in 595 to lead a mission, usually known as the Gregorian mission, to Britain to Christianize King Æthelberht and his Kingdom of Kent from Anglo-Saxon paganism.
 Kent was likely chosen because Æthelberht commanded major influence over neighbouring Anglo-Saxon kingdoms in addition to his marriage to Bertha, a Frankish princess and Christian, who was expected to exert some influence over her husband. Before reaching Kent, the missionaries had considered turning back, but Gregory urged them on, and in 597 Augustine landed on the Isle of Thanet and proceeded to Æthelberht's main town, Canterbury.
 King Æthelberht converted to Christianity and allowed the missionaries to preach freely, giving them land to found a monastery outside the city walls. Augustine was consecrated as a bishop and converted many of the king's subjects, including thousands during a mass baptism on Christmas Day in 597. Pope Gregory sent more missionaries in 601, along with encouraging letters and gifts for the churches, although attempts to persuade the native British bishops to submit to Augustine's authority failed. Roman bishops were established at London, and Rochester in 604, and a school was founded to train Anglo-Saxon priests and missionaries. Augustine also arranged the consecration of his successor, Laurence of Canterbury. The archbishop probably died in 604 and was soon revered as a saint.
 ## Background to the mission

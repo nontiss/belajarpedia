@@ -1,11 +1,11 @@
 ---
 title: Volkswagen Polo
 category: Hatchback
-summary: Volkswagen Polo adalah sebuah mobil mini ( Volkswagen ) produksi perusahaan otomotif, Jerman Volkswagen AG.
-tags: hatchback, kendaraan volkswagen, volkswagen
+summary: Volkswagen Polo adalah sebuah mobil mini (Volkswagen) produksi perusahaan otomotif, Jerman Volkswagen AG.
+tags: kendaraan volkswagen, volkswagen
 ---
 
-Volkswagen Polo adalah sebuah mobil mini ( Volkswagen ) produksi perusahaan otomotif, Jerman Volkswagen AG. Dari awal peluncuran mobil Jerman ini pada tahun 1975 hingga sekarang, Volkswagen Polo telah memasuki generasi kelima, dan volkswagen seiring bergabungnya beberapa merek dalam volkswagen group seperti SEAT, Skoda, dan Audi, Volkswagen Polo Mk.II juga menggunakan platform yang sama dengan SEAT Ibiza.
+Volkswagen Polo adalah sebuah mobil mini (Volkswagen) produksi perusahaan otomotif, Jerman Volkswagen AG. Dari awal peluncuran mobil Jerman ini pada tahun 1975 hingga sekarang, Volkswagen Polo telah memasuki generasi kelima, dan volkswagen seiring bergabungnya beberapa merek dalam volkswagen group seperti SEAT, Skoda, dan Audi, Volkswagen Polo Mk.II juga menggunakan platform yang sama dengan SEAT Ibiza.
 ## Generasi-genarasi mobil Volkswagen Polo
 ## Generasi pertama (86)
 Generasi pertama Volkswagen Polo merupakan penamaan ulang dari Audi 50, diperkenalkan pada tahun 1975 dan dijual sampai 1981. Perbedaan dengan Audi 50 hanya perubahan sampingan saja. Pada saat itu Volkswagen Polo dijual dengan lebih murah dengan kelengkapan yang lebih sedikit sedangkan Audi 50 sendiri dijual sampai 1978. VW Polo Mk I diproduksi di pabrik Volkswagen di Wolfsburg. Sampai tahun 1979, 500.000 unit Polo telah terjual di seluruh dunia.
@@ -27,8 +27,8 @@ Polo Mk.II mengalami perubahan minor tahun 1990.
 ## Generasi ketiga (6N/6KV)
 Mark III Polo atau Typ 6N diperkenalkan pada tahun 1994 yang merupakan model baru (menggunakan sasis baru) yang tersedia dalam versi hatchback 3 dan 5 pintu. Menggunakan platform yang sama dengan SEAT Ibiza Mark 2.
 ## Generasi keempat (6Q/9N/9N3)
-Mark IV Diperkenalkan pada September 2001, Polo Mark IV ( Typ 9N ) mulai dijual awal tahun 2002. Uitenhage, Afrika Selatan Kaluga, Rusia hatchback 5 pintu
-Volkswagen meluncurkan Polo generasi kelima (kode Typ 6R ) pada ajang Geneva Motor Show bulan Maret 2009. Untuk pertama kalinya juga, Polo memenangkan penghargaan European Car of the Year pada tahun 2010. Polo juga memenangkan penghargaan World Car of the Year pada ajang New York International Auto Show bulan April 2010.
+Mark IV Diperkenalkan pada September 2001, Polo Mark IV (Typ 9N) mulai dijual awal tahun 2002. Uitenhage, Afrika Selatan Kaluga, Rusia hatchback 5 pintu
+Volkswagen meluncurkan Polo generasi kelima (kode Typ 6R) pada ajang Geneva Motor Show bulan Maret 2009. Untuk pertama kalinya juga, Polo memenangkan penghargaan European Car of the Year pada tahun 2010. Polo juga memenangkan penghargaan World Car of the Year pada ajang New York International Auto Show bulan April 2010.
 Polo Mk5 menggunakan platform yang sama dengan SEAT Ibiza Mk4 dan Audi A1. Produksi untuk pasar Inggris dimulai musim panas 2009 dan diantarkan ke konsumen mulai Oktober 2009.
 Official images released show the new Polo follows styling cues from the Golf VI.
 Polo Mark V lebih panjang 44 mm dan lebih lebar 32 mm dari Polo generasi sebelumnya. Kapasitas bagasinya meningkat 10 liter menjadi 280 liter dan menjadi 952 liter ketika kursi dilipat. Mobil ini juga lebih ringan 7,5% dari Mk4. Polo mendapatkan rating 5 bintang dari Euro NCAP.

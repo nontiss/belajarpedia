@@ -2,7 +2,7 @@
 title: Festival Film Indonesia 2007
 category: Festival Film Indonesia
 summary: Festival Film Indonesia 2007 adalah Festival Film Indonesia yang ke-27. Malam Puncak FFI 2007 dilangsungkan pada tanggal 14 Desember 2007 di Gedung Anjung Seni Idrus Tintin di Kompleks Bandar Seni Raja Ali Haji (Serai), Kota Pekanbaru, Riau
-tags: festival film indonesia, indonesia dalam tahun 2007, festival, indonesia
+tags: indonesia dalam tahun 2007, festival, indonesia
 ---
 
 Festival Film Indonesia 2007 adalah Festival Film Indonesia yang ke-27. Malam Puncak FFI 2007 dilangsungkan pada tanggal 14 Desember 2007 di Gedung Anjung Seni Idrus Tintin di Kompleks Bandar Seni Raja Ali Haji (Serai), Kota Pekanbaru, Riau. Pekanbaru menjadi tempat pertama di luar Jakarta untuk menggelar hajatan FFI setelah 22 tahun terakhir. Ajang penghargaan ini digelar di luar Jakarta terakhir pada tahun 1985 di Kota Bandung. Festival Film Indonesia 2007 diikuti oleh 29 film nasional yang turut serta di ajang ini.
@@ -18,7 +18,7 @@ Piala Khusus dari Dewan Juri Film Cerita untuk Penyutradaraan diraih Deddy Mizwa
 ## Film multi-nominasi dan multi-penghargaan
 ## Kontroversi
 ## Boikot MFI
-Menjelang pelaksanaan FFI di Riau, Masyarakat Film Indonesia (MFI) pada tanggal 10 Desember 2007 membuat pernyataan sikap yang tidak mendukung penyelenggaraan festival film tahunan tersebut. Pernyataan sikap itu dituangkan dalam selembar kertas berjudul Pernyataan Sikap MFI tentang Nominasi pada FFI 2007 . Beberapa sineas yang namanya masuk nominasi FFI 2007 menolak dengan alasan tuntutan akan sebuah skema industri perfilman Indonesia yang kondusif masih sedang diperjuangkan. Bahkan sebanyak 21 unggulan yang tergabung dalam Masyarakat Film Indonesia, memastikan tidak akan datang mengikuti acara puncak penyelenggaraan FFI 2007 di Riau.
+Menjelang pelaksanaan FFI di Riau, Masyarakat Film Indonesia (MFI) pada tanggal 10 Desember 2007 membuat pernyataan sikap yang tidak mendukung penyelenggaraan festival film tahunan tersebut. Pernyataan sikap itu dituangkan dalam selembar kertas berjudul Pernyataan Sikap MFI tentang Nominasi pada FFI 2007. Beberapa sineas yang namanya masuk nominasi FFI 2007 menolak dengan alasan tuntutan akan sebuah skema industri perfilman Indonesia yang kondusif masih sedang diperjuangkan. Bahkan sebanyak 21 unggulan yang tergabung dalam Masyarakat Film Indonesia, memastikan tidak akan datang mengikuti acara puncak penyelenggaraan FFI 2007 di Riau.
 ## Demo mahasiswa
 Elemen mahasiswa yang tergabung dalam Badan Eksekutif Mahasiswa (BEM) Universitas Islam Negeri Sultan Syarif Kasim (UIN Suska) serta BEM (Badan Eksekutif Mahasiswa) Universitas Riau dan Universitas Islam Riau dengan tegas menolak kegiatan yang dinilai menghamburkan dana APBD Riau tahun 2007 senilai Rp 7,2 miliar karena seharusnya dapat digunakan untuk program lainnya yang terkait langsung dengan peningkatan kesejahteraan rakyat miskin di Riau. Sementara itu, panitia FFI daerah Riau merasa keberatan dengan nilai kontrak siaran langsung penyelenggaraan FFI oleh SCTV sebesar Rp 2 miliar yang harus ditanggung pemerintah provinsi. Mereka menginginkan transparansi karena tidak ada kompensasi yang didapat oleh Riau dengan membayar siaran langsung, padahal seharusnya keuntungan iklan yang masuk ke televisi swasta dalam siaran langsung tersebut menjadi keuntungan penyelenggara. Ketua panitia FFI Pusat, Deddy Mizwar kemudian menanggapi masalah ini dengan membantah bahwa SCTV menerima pembayaran uang sebesar Rp 2 miliar tersebut.
 

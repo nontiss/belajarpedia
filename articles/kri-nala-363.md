@@ -2,11 +2,11 @@
 title: KRI Nala (363)
 category: Kapal perang Indonesia
 summary: KRI Nala (363) merupakan kapal ketiga dari kapal perang jenis Perusak Kawal Berpeluru Kendali kelas Fatahillah milik TNI AL.
-tags: kapal perang indonesia
+tags:
 ---
 
 KRI Nala (363) merupakan kapal ketiga dari kapal perang jenis Perusak Kawal Berpeluru Kendali kelas Fatahillah milik TNI AL.
-KRI Nala merupakan sebuah fregat yang dibuat oleh galangan kapal Wilton-Fijenoord , Schiedam, Belanda pada tahun 1980 khusus untuk TNI-AL.
+KRI Nala merupakan sebuah fregat yang dibuat oleh galangan kapal Wilton-Fijenoord, Schiedam, Belanda pada tahun 1980 khusus untuk TNI-AL.
 Bertugas sebagai armada pemukul dengan kemampuan anti kapal permukaan, anti kapal selam dan anti pesawat udara.
 Termasuk dalam kelas Fatahillah bersama KRI Nala antara lain KRI Fatahillah (361), dan KRI Malahayati (362).
 Saat ini, Komandan KRI Nala-363 adalah Letnan Kolonel Laut (P) Agung Maulana, S.T.,
@@ -20,7 +20,7 @@ KRI Nala dipersenjatai dengan berbagai jenis persenjataan modern untuk mengawal 
 - 2 kanon Penangkis Serangan Udara Rheinmetall kaliber 20 mm dengan kecepatan tembakan 1000 rpm, jangkauan 2 km untuk target udara.
 - Mortir anti kapal selam Bofors 375 mm laras ganda.
 ## Sensor dan elektronis
-KRI Nala diperlengkapi radar Racal Decca AC 1229 untuk surface search dan Signaal DA 05 untuk air and surface search . Serta pemandu tembakan Signaal WM 28. Sistem sonarnya menngunakan Signaal PHS 32 (Hull Mounted). Sistem pengecoh menggunakan 2 Knebworth Corvus 8-tubed launchers dan 1 T-Mk 6 torpedo decoy.
+KRI Nala diperlengkapi radar Racal Decca AC 1229 untuk surface search dan Signaal DA 05 untuk air and surface search. Serta pemandu tembakan Signaal WM 28. Sistem sonarnya menngunakan Signaal PHS 32 (Hull Mounted). Sistem pengecoh menggunakan 2 Knebworth Corvus 8-tubed launchers dan 1 T-Mk 6 torpedo decoy.
 ## Penerbangan
 Memiliki dek untuk 1 helikopter yang sebelumnya adalah Westland Wasp HAS 1 (kini pensiun) dengan fungsi sebagai heli anti kapal selam. Mungkin kini diganti dengan NBO-105.
 ## Operasi

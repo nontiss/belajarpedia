@@ -1,13 +1,13 @@
 ---
 title: Kuweni
 category: Buah-buahan
-summary: Kuweni atau kuini ( Mangifera × odorata ) adalah sejenis pohon buah keluarga mangga-manggaan yang masih berkerabat dekat dengan bacang. Tumbuhan ini memiliki buah yang harum dan daging buah yang lembut.
-tags: buah-buahan, pohon buah, pohon kayu, kuweni
+summary: Kuweni atau kuini (Mangifera × odorata) adalah sejenis pohon buah keluarga mangga-manggaan yang masih berkerabat dekat dengan bacang. Tumbuhan ini memiliki buah yang harum dan daging buah yang lembut.
+tags: pohon buah, pohon kayu, kuweni
 ---
 
-Kuweni atau kuini ( Mangifera × odorata ) adalah sejenis pohon buah keluarga mangga-manggaan yang masih berkerabat dekat dengan bacang. Tumbuhan ini memiliki buah yang harum dan daging buah yang lembut. Konsistensi daging buah kuweni lebih padat daripada bacang dan seratnya lebih halus. Karakternya berada di antara mangga dan bacang, dan para ahli juga menganggapnya sebagai hibrida antarspesifik alami antara mangga dan bacang.
-Buah ini dikenal dengan nama-nama yang serupa di pelbagai bahasa daerah: kweni, asam membacang, macang, lekup (Mly.); kuwini, ambacang, embacang, lakuik (Mink.); kuweni, kebembem (Btw.); kaweni, kawini, bembem (Sd.); kaweni, kuweni, kweni (Jw.); kabeni, beni, bine, pao kabine (Mdr.); pao kaeni (P. Sapudi); kuwini (Bjr.); weni (Bl . ); paok perawe (Sas.); mangga kuini (Sulut.); kuini, guin, koini, kowini, koine, guawe stinki, sitingki, hitingki (aneka sebutan di Maluku) .
-Di Sabah ia disebut huani atau wani , sedangkan di Filipina dinamai huani, uani atau juani .
+Kuweni atau kuini (Mangifera × odorata) adalah sejenis pohon buah keluarga mangga-manggaan yang masih berkerabat dekat dengan bacang. Tumbuhan ini memiliki buah yang harum dan daging buah yang lembut. Konsistensi daging buah kuweni lebih padat daripada bacang dan seratnya lebih halus. Karakternya berada di antara mangga dan bacang, dan para ahli juga menganggapnya sebagai hibrida antarspesifik alami antara mangga dan bacang.
+Buah ini dikenal dengan nama-nama yang serupa di pelbagai bahasa daerah: kweni, asam membacang, macang, lekup (Mly.); kuwini, ambacang, embacang, lakuik (Mink.); kuweni, kebembem (Btw.); kaweni, kawini, bembem (Sd.); kaweni, kuweni, kweni (Jw.); kabeni, beni, bine, pao kabine (Mdr.); pao kaeni (P. Sapudi); kuwini (Bjr.); weni (Bl.); paok perawe (Sas.); mangga kuini (Sulut.); kuini, guin, koini, kowini, koine, guawe stinki, sitingki, hitingki (aneka sebutan di Maluku).
+Di Sabah ia disebut huani atau wani, sedangkan di Filipina dinamai huani, uani atau juani.
 ## Pemerian
 Pohon berukuran sedang, dengan tinggi antara 10-15 (jarang hingga 20) m. Berbatang lurus dengan tajuk bundar atau bundar telur melebar. Seluruh bagian tanaman, apabila dilukai, akan mengeluarkan getah berbau terpentin, yang mula-mula bening tetapi lama kelamaan akan menjadi cokelat kehitaman. Getah ini bersifat menggatalkan bila terkena kulit.
 Daun tunggal tersebar, bentuk lonjong sampai lanset, 12-35 x 4-10 cm, dengan ujung daun meluncip pendek, bertangkai 3–7 cm yang pangkalnya menggembung. Helai daun menjangat, dengan urat-urat daun yang tampak jelas terutama di sisi bawah.

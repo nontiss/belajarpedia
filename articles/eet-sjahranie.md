@@ -1,11 +1,11 @@
 ---
 title: Eet Sjahranie
 category: Pemusik Indonesia
-summary: Eet Sjahranie ( ) yang bernama asli Zahedi Riza Sjahranie , adalah musikus (gitaris) Indonesia. Saat ini Eet tergabung dalam grup musik hard rock EdanE.
-tags: pemusik indonesia, tokoh banjar, tokoh dari bandung, sjahranie
+summary: Eet Sjahranie yang bernama asli Zahedi Riza Sjahranie, adalah musikus (gitaris) Indonesia. Saat ini Eet tergabung dalam grup musik hard rock EdanE.
+tags: tokoh banjar, tokoh dari bandung, sjahranie
 ---
 
-Eet Sjahranie ( ) yang bernama asli Zahedi Riza Sjahranie , adalah musikus (gitaris) Indonesia. Saat ini Eet tergabung dalam grup musik hard rock EdanE. Sebelumnya dia sempat memperkuat beberapa grup band antara lain God Bless (menggantikan Ian Antono), Superdigi, dan Cynomadeus. Permainan gitar Eet lebih dipengaruhi oleh gitaris, Eddie Van Halen, Trevor Rabin, Angus Young, Tony Iommi dan Dimebag Darrell.
+Eet Sjahranie yang bernama asli Zahedi Riza Sjahranie, adalah musikus (gitaris) Indonesia. Saat ini Eet tergabung dalam grup musik hard rock EdanE. Sebelumnya dia sempat memperkuat beberapa grup band antara lain God Bless (menggantikan Ian Antono), Superdigi, dan Cynomadeus. Permainan gitar Eet lebih dipengaruhi oleh gitaris, Eddie Van Halen, Trevor Rabin, Angus Young, Tony Iommi dan Dimebag Darrell.
 ## Kehidupan pribadi
 Meski sejak usia 5 tahun, Eet sudah mendengarkan lagu-lagu barat seperti Deep Purple, Jimi Hendrix, Led Zeppelin, The Beatles, dan Bee Gees, yang membangkitkan keinginan untuk bermain gitar adalah justru grup band Indonesia, Koes Plus, kala melihat permainan Yok Koeswoyo atau Yon Koeswoyo. Awalnya ia belajar gitar kepada seorang juru parkir di depan sekolahnya, di Samarinda, Kalimantan Timur. Sehabis pulang sekolah, ia selalu mengajak kawan-kawannya belajar gitar bersama. Sejak itu secara alamiah belajar sendiri.
 Pada masa kecil, sesekali Eet sering diajak ayahnya, Abdoel Wahab Sjahranie, mantan Gubernur Kalimantan Timur 1967-1977, ke Jakarta, mengunjungi kakaknya yang sedang studi di Ibu kota. Sang kakak kebetulan mahir bermain gitar klasik. Kesempatan itu tidak disia-siakan Eet untuk mencuri ilmunya. Sekembali dari Jakarta, Eet menunjukan kebolehannya di hadapan teman-temannya. Merasa mendapat perhatian lebih dari kawan-kawannya, Eet kian percaya diri untuk lebih mendalami teknik permainan gitar. Keinginannya pun semakin menggebu ketika orang tuanya membelikan gitar elektrik. Berbeda yang ia alami saat memetik gitar akustik, dengan gitar elektrik ia mulai mengenal sound accessories. Referensi musiknya sedikit demi sedikit mulai bertambah ketika ia mulai merambah ke lagu-lagu barat.

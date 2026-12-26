@@ -1,11 +1,11 @@
 ---
 title: Fauzi Bowo
 category: Alumni Kolese Kanisius
-summary: Fauzi Bowo ( ) dikenal dengan sapaan Foke adalah Duta Besar RI untuk Republik Federal Jerman antara 24 Desember 2013 dan 20 Februari 2018. Ia menjabat Gubernur DKI Jakarta dari 15 Oktober 2007 hingga 15 Oktober 2012.
-tags: alumni kolese kanisius, alumni universitas indonesia, duta besar indonesia untuk jerman, fauzi
+summary: Fauzi Bowo dikenal dengan sapaan Foke adalah Duta Besar RI untuk Republik Federal Jerman antara 24 Desember 2013 dan 20 Februari 2018. Ia menjabat Gubernur DKI Jakarta dari 15 Oktober 2007 hingga 15 Oktober 2012.
+tags: alumni universitas indonesia, duta besar indonesia untuk jerman, fauzi
 ---
 
-Fauzi Bowo ( ) dikenal dengan sapaan Foke adalah Duta Besar RI untuk Republik Federal Jerman antara 24 Desember 2013 dan 20 Februari 2018. Ia menjabat Gubernur DKI Jakarta dari 15 Oktober 2007 hingga 15 Oktober 2012. Ia terpilih pada pemilu kepala daerah DKI Jakarta tahun 2007 berpasangan dengan Prijanto. Pasangan ini mengalahkan pasangan Adang Daradjatun dan Dani Anwar, yang pada waktu itu didukung oleh satu partai saja. Sebelum menjadi gubernur, Fauzi Bowo menjabat wakil gubernur selama lima tahun mendampingi Sutiyoso. Fauzi Bowo digantikan oleh Joko Widodo yang terpilih pada pemilu kepala daerah DKI Jakarta tahun 2012.
+Fauzi Bowo dikenal dengan sapaan Foke adalah Duta Besar RI untuk Republik Federal Jerman antara 24 Desember 2013 dan 20 Februari 2018. Ia menjabat Gubernur DKI Jakarta dari 15 Oktober 2007 hingga 15 Oktober 2012. Ia terpilih pada pemilu kepala daerah DKI Jakarta tahun 2007 berpasangan dengan Prijanto. Pasangan ini mengalahkan pasangan Adang Daradjatun dan Dani Anwar, yang pada waktu itu didukung oleh satu partai saja. Sebelum menjadi gubernur, Fauzi Bowo menjabat wakil gubernur selama lima tahun mendampingi Sutiyoso. Fauzi Bowo digantikan oleh Joko Widodo yang terpilih pada pemilu kepala daerah DKI Jakarta tahun 2012.
 ## Kehidupan awal dan pendidikan
 Pria berdarah Jawa-Betawi putra dari pasangan Djohari Adiputro Bowo asal Jawa Timur dan Nuraini binti Abdul Manaf asal Jakarta ini menamatkan pendidikan tingkat sekolah dasar di SD St. Bellarminus. Kemudian ia melanjutkan jenjang pendidikan tingkat menengah dan atas di Kolese Kanisius Jakarta. Setelah menamatkan pendidikan SMA, ia mengambil studi Arsitektur bidang Perencanaan Kota dan Wilayah dari Technische Universität Braunschweig Jerman dan tamat 1976 sebagai Diplom-Ingenieur. Program Doktor-Ingenieur dari Technische Universität Kaiserslautern bidang perencanaan diselesaikannya pada tahun 2000.
 ## Karier awal

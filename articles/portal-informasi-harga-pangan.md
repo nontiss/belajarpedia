@@ -2,7 +2,7 @@
 title: Portal Informasi Harga Pangan
 category: Indeks harga
 summary: Portal Informasi Harga Pangan (PRIANGAN) adalah sebuah situs yang menyediakan informasi harga pangan untuk wilayah Jawa Barat dan Banten.
-tags: indeks harga, ekonomika pertanian, situs web indonesia, portal, informasi
+tags: ekonomika pertanian, situs web indonesia, portal, informasi
 ---
 
 Portal Informasi Harga Pangan (PRIANGAN) adalah sebuah situs yang menyediakan informasi harga pangan untuk wilayah Jawa Barat dan Banten. Situs ini diluncurkan oleh Forum Koordinasi Pengendalian Inflasi Jawa Barat yang diresmikan oleh Wakil Gubernur Jawa Barat Deddy Mizwar pada tanggal 11 November 2013. Portal ini dibuat untuk menyediakan informasi harga pangan terkini secara akurat di seluruh pasar tradisional Jawa Barat sebagai upaya menjaga daya beli masyarakat, meningkatkan nilai tambah petani dan stabilitas harga pangan, serta memperbaiki manajemen pengendalian inflasi di Jawa Barat. Dikatakan oleh Kepala Kantor Perwakilan Bank Indonesia Wilayah VI (Jabar dan Banten), Dian Ediana Rae, bahwa dengan "Adanya Priangan, masyarakat dan petani akan lebih mudah memperoleh informasi harga pangan secara akurat,"

@@ -2,7 +2,7 @@
 title: Wisanggeni
 category: Tokoh wayang
 summary: Wisanggeni adalah nama seorang tokoh pewayangan Jawa. Tokoh ini merupakan sisipan dalam kisah Mahabharata versi pewayangan, karena kisahnya tidak terdapat dalam naskah wiracarita Mahabharata karya Krishna Dwaipayana Byasa dari India, dan na
-tags: tokoh wayang, wisanggeni
+tags: wisanggeni
 ---
 
 Wisanggeni adalah nama seorang tokoh pewayangan Jawa. Tokoh ini merupakan sisipan dalam kisah Mahabharata versi pewayangan, karena kisahnya tidak terdapat dalam naskah wiracarita Mahabharata karya Krishna Dwaipayana Byasa dari India, dan nama "Wisanggeni" tidak ditemukan dalam naskah Mahabrata versi India berbahasa Sanskerta (terjemahan Kisari Mohan Ganguli). Tokoh Wisanggeni hanya ada dalam tradisi Jawa Nuswantara. Dalam kisah pewayangan, Wisanggeni dikenal sebagai putra Arjuna yang lahir dari seorang bidadari bernama Batari Dresanala, putri Batara Brama dan Dewi Saraswati. Wisanggeni merupakan tokoh istimewa dalam pewayangan Jawa. Ia dikenal pemberani, tegas dalam bersikap, serta memiliki kesaktian luar biasa.
@@ -22,6 +22,6 @@ Kesaktian Wisanggeni dikisahkan melebihi putra-putra Pandawa lainnya, misalnya A
 Menjelang meletusnya perang Baratayuda, Wisanggeni dan Antasena naik ke Kahyangan Alang-alang Kumitir meminta restu kepada Sanghyang Wenang sebelum mereka bergabung di pihak Pandawa. Akan tetapi, Sanghyang Wenang telah meramalkan, pihak Pandawa justru akan mengalami kekalahan apabila Wisanggeni dan Antasena ikut bertempur.
 Setelah melalui beberapa pertimbangan, akhirnya Wisanggeni dan Antasena memutuskan untuk tidak kembali ke perkemahan Pandawa. Keduanya rela menjadi tumbal demi kemenangan para Pandawa. Mereka pun mengheningkan cipta. Beberapa waktu kemudian keduanya pun mencapai moksa, musnah bersama jasad mereka.
 ## Lakon yang diperankan
-Wisanggeni Racut : Guguré Wisanggeni Lan Antasena
+Wisanggeni Racut: Guguré Wisanggeni Lan Antasena
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Wisanggeni

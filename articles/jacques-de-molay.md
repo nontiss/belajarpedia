@@ -1,11 +1,11 @@
 ---
 title: Jacques de Molay
 category: Kesatria Haikal
-summary: Jacques de Molay adalah mahaguru ( Grand Master ) Kesatria Haikal ke-23 dan yang terakhir. Molay memimpin tarekat sekitar tanggal 20 April 1292 sebelum dibubarkan oleh perintah Paus Klemens V pada tahun 1312.
-tags: kesatria haikal, jacques, molay
+summary: Jacques de Molay adalah mahaguru (Grand Master) Kesatria Haikal ke-23 dan yang terakhir. Molay memimpin tarekat sekitar tanggal 20 April 1292 sebelum dibubarkan oleh perintah Paus Klemens V pada tahun 1312.
+tags: jacques, molay
 ---
 
-Jacques de Molay adalah mahaguru ( Grand Master ) Kesatria Haikal ke-23 dan yang terakhir. Molay memimpin tarekat sekitar tanggal 20 April 1292 sebelum dibubarkan oleh perintah Paus Klemens V pada tahun 1312.
+Jacques de Molay adalah mahaguru (Grand Master) Kesatria Haikal ke-23 dan yang terakhir. Molay memimpin tarekat sekitar tanggal 20 April 1292 sebelum dibubarkan oleh perintah Paus Klemens V pada tahun 1312.
 ## Kehidupan awal
 Sedikit yang diketahui dari kehidupan awalnya, namun Jacques de Molay kemungkinan lahir di desa Molay, Haute-Saône, Kadipaten Bourgogne, yang merupakan teritori yang berada di bawah kekuasaan Kaisar Romawi Suci, Otto III.
 ## Mahaguru

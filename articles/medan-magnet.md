@@ -2,7 +2,7 @@
 title: Medan magnet
 category: Elektromagnetisme
 summary: Medan magnet atau medan semberani dalam ilmu fisika, adalah suatu medan yang dibentuk dengan menggerakkan muatan listrik (arus listrik) yang menyebabkan munculnya gaya di muatan listrik yang bergerak lainnya.
-tags: elektromagnetisme, 1000 artikel penting wikipedia, medan, magnet
+tags: medan, magnet
 ---
 
 Medan magnet atau medan semberani dalam ilmu fisika, adalah suatu medan yang dibentuk dengan menggerakkan muatan listrik (arus listrik) yang menyebabkan munculnya gaya di muatan listrik yang bergerak lainnya. (Putaran mekanika kuantum dari satu partikel membentuk medan magnet dan putaran itu dipengaruhi oleh dirinya sendiri seperti arus listrik; inilah yang menyebabkan medan magnet dari feromagnet "permanen"). Sebuah medan magnet adalah medan vektor: yaitu berhubungan dengan setiap titik dalam ruang vektor yang dapat berubah menurut waktu. Arah dari medan ini adalah seimbang dengan arah jarum kompas yang diletakkan di dalam medan tersebut. Ada dua jenis sumber magnet yang menghasilkan medan magnet yakni sumber alamiah dan sumber buatan.

@@ -2,7 +2,7 @@
 title: Gereja Santa Maria Tak Bercela, Surabaya
 category: Paroki di Keuskupan Surabaya
 summary: Gereja Katolik Santa Maria Tak Bercela adalah sebuah gereja yang berada di dalam Keuskupan Surabaya. Gereja ini berada di Jalan Ngagel Madya Nomor 1, Surabaya sehingga juga dikenal dengan nama Paroki Ngagel.
-tags: paroki di keuskupan surabaya, bangunan gereja katolik di jawa timur, gereja di kota surabaya, gereja, santa
+tags: bangunan gereja katolik di jawa timur, gereja di kota surabaya, gereja, santa
 ---
 
 Gereja Katolik Santa Maria Tak Bercela adalah sebuah gereja yang berada di dalam Keuskupan Surabaya. Gereja ini berada di Jalan Ngagel Madya Nomor 1, Surabaya sehingga juga dikenal dengan nama Paroki Ngagel.

@@ -2,7 +2,7 @@
 title: Mikroskop cahaya
 category: Mikroskop
 summary: Mikroskop cahaya atau mikroskop cahaya majemuk adalah sebuah mikroskop yang menggunakan cahaya lampu sebagai pengganti cahaya matahari sebagaimana yang digunakan pada mikroskop konvensional.
-tags: mikroskop, cahaya
+tags: cahaya
 ---
 
 Mikroskop cahaya atau mikroskop cahaya majemuk adalah sebuah mikroskop yang menggunakan cahaya lampu sebagai pengganti cahaya matahari sebagaimana yang digunakan pada mikroskop konvensional.
@@ -32,12 +32,12 @@ Pada ujung bawah mikroskop terdapat tempat dudukan lensa objektif yang bisa dipa
 Sistem lensa yang ketiga adalah kondensor. Kondensor berperan untuk menerangi objek dan lensa-lensa mikroskop yang lain.
 ## Cara kerja
 - Lensa objektif berfungsi dalam pembentukan bayangan pertama dan menentukan struktur serta bagian renik yang akan terlihat pada bayangan akhir serta berkemampuan untuk memperbesar bayangan objek sehingga dapat memiliki nilai "apertura" yaitu suatu ukuran daya pisah suatu lensa objektif yang akan menentukan daya pisah spesimen, sehingga mampu menunjukkan struktur renik yang berdekatan sebagai dua benda yang terpisah.
-- Lensa okuler , adalah lensa mikroskop yang terdapat di bagian ujung atas tabung berdekatan dengan mata pengamat, dan berfungsi untuk memperbesar bayangan yang dihasilkan oleh lensa objektif berkisar antara 4 hingga 25 kali.
-- Lensa kondensor , adalah lensa yang berfungsi guna mendukung terciptanya pencahayaan pada objek yang akan dilihat sehingga dengan pengaturan yang tepat maka akan diperoleh daya pisah maksimal.
+- Lensa okuler, adalah lensa mikroskop yang terdapat di bagian ujung atas tabung berdekatan dengan mata pengamat, dan berfungsi untuk memperbesar bayangan yang dihasilkan oleh lensa objektif berkisar antara 4 hingga 25 kali.
+- Lensa kondensor, adalah lensa yang berfungsi guna mendukung terciptanya pencahayaan pada objek yang akan dilihat sehingga dengan pengaturan yang tepat maka akan diperoleh daya pisah maksimal.
 ## Preparasi sediaan
 Persiapan preparat di dalam mikroskop cahaya terbagi menjadi dua jenis, yaitu:
-- Preparat Non-permanen , yang dapat diperoleh dengan menambahkan air pada sel hidup di atas kaca objek, kemudian diamati di bawah mikroskop.
-- Preparat permanen , yang dapat diperoleh dengan melakukan fiksasi yang bertujuan untuk membuat sel dapat menyerap warna, membuat sel tidak bergerak, mematikan sel, dan mengawetkannya.
-- Tahap selanjutnya , yaitu pembuatan sayatan, yang bertujuan untuk memotong sayatan hingga setipis mungkin agar mudah diamati di bawah mikroskop. preparat dilapisi dengan monomer resin melalui proses pemanasan karena pada umumnya jaringan memiliki tekstur yang lunak dan mudah pecah setelah mengalami fiksasi, kemudian dilanjutkan dengan pemotongan menggunakan mikrotom. Umumnya mata pisau mikrotom terbuat dari berlian karena berlian tersusun dari atom karbon yang padat. Oleh karena itu, sayatan yang terbentuk lebih rapi. Setelah dilakukan penyayatan, dilanjutkan dengan pewarnaan, yang bertujuan untuk memperbesar kontras antara preparat yang akan diamati dengan lingkungan sekitarnya. Setiap pewarna mengikat molekul yang memiliki kespesifikan tertentu, contohnya: Hematoksilin, yang mampu mengikat asam amino basa (lisin dan arginin) pada berbagai protein, dan eosin, yang mampu mengikat molekul asam (DNA dan rantai samping pada aspartat dan glutamat).
+- Preparat Non-permanen, yang dapat diperoleh dengan menambahkan air pada sel hidup di atas kaca objek, kemudian diamati di bawah mikroskop.
+- Preparat permanen, yang dapat diperoleh dengan melakukan fiksasi yang bertujuan untuk membuat sel dapat menyerap warna, membuat sel tidak bergerak, mematikan sel, dan mengawetkannya.
+- Tahap selanjutnya, yaitu pembuatan sayatan, yang bertujuan untuk memotong sayatan hingga setipis mungkin agar mudah diamati di bawah mikroskop. preparat dilapisi dengan monomer resin melalui proses pemanasan karena pada umumnya jaringan memiliki tekstur yang lunak dan mudah pecah setelah mengalami fiksasi, kemudian dilanjutkan dengan pemotongan menggunakan mikrotom. Umumnya mata pisau mikrotom terbuat dari berlian karena berlian tersusun dari atom karbon yang padat. Oleh karena itu, sayatan yang terbentuk lebih rapi. Setelah dilakukan penyayatan, dilanjutkan dengan pewarnaan, yang bertujuan untuk memperbesar kontras antara preparat yang akan diamati dengan lingkungan sekitarnya. Setiap pewarna mengikat molekul yang memiliki kespesifikan tertentu, contohnya: Hematoksilin, yang mampu mengikat asam amino basa (lisin dan arginin) pada berbagai protein, dan eosin, yang mampu mengikat molekul asam (DNA dan rantai samping pada aspartat dan glutamat).
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Mikroskop_cahaya

@@ -1,11 +1,11 @@
 ---
 title: James Buchanan
 category: Presiden Amerika Serikat
-summary: James Buchanan ( ) adalah Presiden Amerika Serikat (1857–1861) yang ke-15. Ia menjabat pada tahun 1857 - 1861. Buchanan berasal dari partai Demokrat dan didampingi oleh wakil presiden John C. Breckinridge.
-tags: presiden amerika serikat, menteri luar negeri amerika serikat, sejarah amerika serikat (1849–1865), james, buchanan
+summary: James Buchanan adalah Presiden Amerika Serikat (1857–1861) yang ke-15. Ia menjabat pada tahun 1857 - 1861. Buchanan berasal dari partai Demokrat dan didampingi oleh wakil presiden John C. Breckinridge.
+tags: menteri luar negeri amerika serikat, sejarah amerika serikat, james, buchanan
 ---
 
-James Buchanan ( ) adalah Presiden Amerika Serikat (1857–1861) yang ke-15. Ia menjabat pada tahun 1857 - 1861. Buchanan berasal dari partai Demokrat dan didampingi oleh wakil presiden John C. Breckinridge.
+James Buchanan adalah Presiden Amerika Serikat (1857–1861) yang ke-15. Ia menjabat pada tahun 1857 - 1861. Buchanan berasal dari partai Demokrat dan didampingi oleh wakil presiden John C. Breckinridge.
 Ia dianggap kontroversial karena mendukung gerakan pro perbudakan di Amerika, yang kemudian memuncak menjadi Perang Saudara Amerika.
 Pada tahun 1857, kala Buchanan mulai menjabat menjadi Presiden, Amerika Serikat dengan cepat mulai terpecah belah karena masalah perbudakan orang-orang Negro. Untuk menutup perpecahan yang semakin besar itu (yang kemudian pecah menjadi Perang Saudara), Presiden James Buchanan bersandar pada ketetapan Konstitusi, tanpa menyadari bahwa bagian Utara yang anti perbudakan tidak akan menerima keputusan-keputusan konstitusi yang menguntungkan bagian selatan yang pro-perbudakan.
 ## Awal Karier

@@ -2,7 +2,7 @@
 title: Credit Suisse
 category: Bank investasi
 summary: Credit Suisse Group AG adalah sebuah perusahaan bank investasi dan jasa keuangan global yang didirikan dan berkantor pusat di Swiss.
-tags: bank investasi, bank di swiss, pedagang primer, credit, suisse
+tags: bank di swiss, pedagang primer, credit, suisse
 ---
 
 Credit Suisse Group AG adalah sebuah perusahaan bank investasi dan jasa keuangan global yang didirikan dan berkantor pusat di Swiss. Selain kantor pusat di Zürich, bank ini memiliki kantor di semua pusat keuangan besar di dunia dan merupakan salah satu dari sembilan bank "Bulge Bracket" global, yang menyediakan layanan perbankan investasi, perbankan privat, manajemen aset, serta layanan bersama. Bank ini terkenal akan kerahasiaannya yang ketat. Financial Stability Board menganggap bank ini sebagai sebuah bank sistemik.
@@ -15,6 +15,6 @@ Credit Suisse Group AG didaftarkan sebagai sebuah badan hukum di Zürich. Credit
 ## Dewan eksekutif
 ## Sejarah
 ## Awal mula
-Pendiri Credit Suisse, Alfred Escher, disebut sebagai "bapak spiritual dari Undang-Undang Perkeretaapian tahun 1852", atas kontribusinya mengalahkan ide sistem perkeretaapian yang dioperasikan oleh negara dengan sistem perkeretaapian yang dioperasikan oleh swasta. Escher mendirikan Credit Suisse (awalnya diberi nama Schweizerische Kreditanstalt ) bersama Allgemeine Deutsche Credit-Anstalt pada tahun 1856 terutama guna menyediakan pendanaan untuk proyek perkeretaapian di Swiss, agar bank asal Prancis tidak memengaruhi sistem perkeretaapian di Swiss. Pada tahun pertamanya, seperempat pendapatan bank ini berasal dari Swiss Northeastern Railway yang dibangun oleh perusahaan milik Escher, yakni Nordostbahn. mendanai pengusaha, Berdasarkan The Handbook on the History of European Banks , "Dukungan untuk industri ketenagalistrikan Swiss menjadi sama pentingnya dengan dukungan untuk industri perkeretaapian." Pasca perang, Credit Suisse telah menjadi bank terbesar di Swiss.
+Pendiri Credit Suisse, Alfred Escher, disebut sebagai "bapak spiritual dari Undang-Undang Perkeretaapian tahun 1852", atas kontribusinya mengalahkan ide sistem perkeretaapian yang dioperasikan oleh negara dengan sistem perkeretaapian yang dioperasikan oleh swasta. Escher mendirikan Credit Suisse (awalnya diberi nama Schweizerische Kreditanstalt) bersama Allgemeine Deutsche Credit-Anstalt pada tahun 1856 terutama guna menyediakan pendanaan untuk proyek perkeretaapian di Swiss, agar bank asal Prancis tidak memengaruhi sistem perkeretaapian di Swiss. Pada tahun pertamanya, seperempat pendapatan bank ini berasal dari Swiss Northeastern Railway yang dibangun oleh perusahaan milik Escher, yakni Nordostbahn. mendanai pengusaha, Berdasarkan The Handbook on the History of European Banks, "Dukungan untuk industri ketenagalistrikan Swiss menjadi sama pentingnya dengan dukungan untuk industri perkeretaapian." Pasca perang, Credit Suisse telah menjadi bank terbesar di Swiss.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Credit_Suisse

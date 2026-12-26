@@ -2,10 +2,10 @@
 title: Sungnyemun
 category: Bangunan dan struktur di Korea Selatan
 summary: Namdaemun atau Sungnyemun adalah sebuah pintu gerbang bersejarah yang berlokasi di jantung kota Seoul, ibu kota Korea Selatan.
-tags: bangunan dan struktur di korea selatan, tempat wisata di korea selatan, seoul, sungnyemun
+tags: tempat wisata di korea selatan, seoul, sungnyemun
 ---
 
-Namdaemun atau Sungnyemun adalah sebuah pintu gerbang bersejarah yang berlokasi di jantung kota Seoul, ibu kota Korea Selatan. Bangunan ini disebut juga dengan nama Sungnyemun , yang berarti Gerbang Upacara Agung , yang tertulis pada papan gerbang. Penyebutan Namdaemun secara luas digunakan karena letaknya yang berada di bagian selatan dari gerbang-gerbang yang melindungi Hanyang (nama Seoul pada waktu itu). Namdaemun berarti "Gerbang Besar Selatan".
+Namdaemun atau Sungnyemun adalah sebuah pintu gerbang bersejarah yang berlokasi di jantung kota Seoul, ibu kota Korea Selatan. Bangunan ini disebut juga dengan nama Sungnyemun, yang berarti Gerbang Upacara Agung, yang tertulis pada papan gerbang. Penyebutan Namdaemun secara luas digunakan karena letaknya yang berada di bagian selatan dari gerbang-gerbang yang melindungi Hanyang (nama Seoul pada waktu itu). Namdaemun berarti "Gerbang Besar Selatan".
 Pada malam hari tanggal 10 Februari 2008, atap gerbang kayu ini terbakar oleh api yang sepanjang malam melalap seluruh bagian atap dan struktur kayunya.
 ## Sejarah
 Sebelum musibah kebakaran tahun 2008, Namdaemun adalah bangunan kayu tertua di Seoul. Dengan arsitektur dari kayu dan batu dengan atap 2 tingkat, gerbang ini diselesaikan tahun 1398 dan dipergunakan sebagai pintu masuk ke pusat kota, juga untuk penyambutan tamu-tamu negara, serta untuk melindungi kota dari harimau Korea yang sejak lama punah dari Korea Selatan. Konstruksi dimulai pada tahun 1395 selama tahun ke-4 masa pemerintahan Raja Taejo dan diselesaikan tahun 1398. Strukturnya dibangun lagi tahun 1447 dan direnovasi beberapa kali sejak itu.

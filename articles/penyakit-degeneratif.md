@@ -2,7 +2,7 @@
 title: Penyakit degeneratif
 category: Penyakit dan gangguan
 summary: Penyakit degeneratif adalah penyakit tidak menular yang terjadi akibat penurunan fungsi organ tubuh dan penuaan. Penyebab penyakit degeneratif yang utama adalah pola makan yang tidak sehat.
-tags: penyakit dan gangguan, penyakit, degeneratif
+tags: penyakit, degeneratif
 ---
 
 Penyakit degeneratif adalah penyakit tidak menular yang terjadi akibat penurunan fungsi organ tubuh dan penuaan. Penyebab penyakit degeneratif yang utama adalah pola makan yang tidak sehat. Teori yang berkaitan dengan penyakit degeneratif adalah radikal bebas dan hambatan pertumbuhan. Beberapa jenis penyakit degeneratif yaitu tekanan darah tinggi, kegemukan, diabetes melitus, kanker dan penyakit kardiovaskular.

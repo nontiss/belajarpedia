@@ -1,13 +1,13 @@
 ---
 title: Kabupaten Gowa
 category: Kabupaten Gowa
-summary: Kabupaten Gowa ( , ) adalah salah satu kabupaten di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di Kelurahan Sungguminasa ( Kecamatan Sombaopu) .
-tags: kabupaten gowa, kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten
+summary: Kabupaten Gowa adalah salah satu kabupaten di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di Kelurahan Sungguminasa (Kecamatan Sombaopu).
+tags: kabupaten di sulawesi selatan, kabupaten di indonesia, kabupaten
 ---
 
-Kabupaten Gowa ( , ) adalah salah satu kabupaten di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di Kelurahan Sungguminasa ( Kecamatan Sombaopu) . Kabupaten ini memiliki luas wilayah 1.883,33 km2 dan jumlah penduduk pada akhir 2024 sebanyak 825.369 jiwa.
+Kabupaten Gowa adalah salah satu kabupaten di Provinsi Sulawesi Selatan, Indonesia. Ibu kota kabupaten ini terletak di Kelurahan Sungguminasa (Kecamatan Sombaopu). Kabupaten ini memiliki luas wilayah 1.883,33 km2 dan jumlah penduduk pada akhir 2024 sebanyak 825.369 jiwa.
 ## Iklim
-Wilayah kabupaten Gowa menurut klasifikasi iklim Koppen beriklim muson tropis ( Am ) dengan dua musim yang dipengaruhi oleh pergerakan angin muson, yaitu musim penghujan dan musim kemarau. Musim kemarau di wilayah Gowa disebabkan oleh hembusan angin muson timur–tenggara yang bersifat kering dan tidak banyak membawa uap air dan terjadi pada periode Mei hingga Oktober. Sementara itu, musim penghujan di wilayah kabupaten ini diakibatkan oleh hembusan angin muson barat laut–barat daya yang bersifat basah dan lembab. Musim penghujan di wilayah Gowa berlangsung pada periode November hingga April dengan bulan terbasah adalah Januari yang curah hujan bulanannya lebih dari 500 mm per bulan. Curah hujan tahunan di wilayah kabupaten Gowa berkisar pada angka 2.000–3.000 mm per tahun dengan jumlah hari hujan berkisar antara 100–180 hari hujan per tahun. Suhu udara di wilayah kabupaten Gowa berkisar pada angka 22°–33 °C dengan tingkat kelembapan nisbi ±81%.
+Wilayah kabupaten Gowa menurut klasifikasi iklim Koppen beriklim muson tropis (Am) dengan dua musim yang dipengaruhi oleh pergerakan angin muson, yaitu musim penghujan dan musim kemarau. Musim kemarau di wilayah Gowa disebabkan oleh hembusan angin muson timur–tenggara yang bersifat kering dan tidak banyak membawa uap air dan terjadi pada periode Mei hingga Oktober. Sementara itu, musim penghujan di wilayah kabupaten ini diakibatkan oleh hembusan angin muson barat laut–barat daya yang bersifat basah dan lembab. Musim penghujan di wilayah Gowa berlangsung pada periode November hingga April dengan bulan terbasah adalah Januari yang curah hujan bulanannya lebih dari 500 mm per bulan. Curah hujan tahunan di wilayah kabupaten Gowa berkisar pada angka 2.000–3.000 mm per tahun dengan jumlah hari hujan berkisar antara 100–180 hari hujan per tahun. Suhu udara di wilayah kabupaten Gowa berkisar pada angka 22°–33 °C dengan tingkat kelembapan nisbi ±81%.
 ## Pemerintahan
 ## Bupati
 ## Dewan Perwakilan

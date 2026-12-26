@@ -1,11 +1,11 @@
 ---
 title: Richardus Kardis Sandjaja
 category: Tokoh Katolik
-summary: Richardus Kardis Sandjaja ( ) adalah seorang pastor (romo) Projo yang berkarya di Kuskupan Agung Semarang dan terbunuh pada masa perjuangan kemerdekaan Republik Indonesia.
-tags: tokoh katolik, tokoh dari magelang, richardus, kardis, sandjaja
+summary: Richardus Kardis Sandjaja adalah seorang pastor (romo) Projo yang berkarya di Kuskupan Agung Semarang dan terbunuh pada masa perjuangan kemerdekaan Republik Indonesia.
+tags: tokoh dari magelang, richardus, kardis, sandjaja
 ---
 
-Richardus Kardis Sandjaja ( ) adalah seorang pastor (romo) Projo yang berkarya di Kuskupan Agung Semarang dan terbunuh pada masa perjuangan kemerdekaan Republik Indonesia.
+Richardus Kardis Sandjaja adalah seorang pastor (romo) Projo yang berkarya di Kuskupan Agung Semarang dan terbunuh pada masa perjuangan kemerdekaan Republik Indonesia.
 ## Riwayat hidup
 Sandjaja (dibaca: Sanjoyo) dilahirkan di desa Sedan, Muntilan, Provinsi Jawa Tengah, Indonesia, pada tanggal 20 Mei 1914. Ayahnya bernama Willem Kromosendjojo, bekerja sebagai pembantu perawat di sebuah klinik Katolik yang dipimpin oleh misionaris Yesuit di Muntilan. Ibunya bernama Richarda Kasijah, dari keluarga katolik. Sandjaja mempunyai dua kakak perempuan dan seorang kakak laki-laki. Salah satu dari kakak perempuannya menjadi suster Fransiskan.
 Sejak masa kanak-kanak Sandjaja sangat terkenal disekolahnya karena kepandaiannya. Dia masuk di SD Katolik yang dipimpin oleh para Bruder. Karena kecerdasannya, maka ia dikenal lebih suka belajar daripada bermain dalam hari-hari senggangnya. Sandjaja seorang yang berkepribadian sederhana, rendah hati, jujur dan terbuka terhadap satu sama lain. Sandjaja sangat suka memperhatikan hidup doanya, rajin mengikuti misa harian di gereja, dan sering mengunjungi gua Maria di Desa Sendangsono, untuk berdoa dan berefleksi. Ketertarikannya untuk menjadi imam berkembang ketika ia masih di SD.

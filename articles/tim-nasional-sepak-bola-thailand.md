@@ -1,15 +1,15 @@
 ---
 title: Tim nasional sepak bola Thailand
 category: Tim nasional sepak bola Thailand
-summary: Tim nasional sepak bola Thailand ( , , ) adalah tim nasional yang mewakili Thailand dalam sepak bola internasional senior pria.
-tags: tim nasional sepak bola thailand, tim nasional sepak bola asia, tim nasional olahraga thailand, nasional, sepak
+summary: Tim nasional sepak bola Thailand adalah tim nasional yang mewakili Thailand dalam sepak bola internasional senior pria.
+tags: tim nasional sepak bola asia, tim nasional olahraga thailand, nasional, sepak
 ---
 
-Tim nasional sepak bola Thailand ( , , ) adalah tim nasional yang mewakili Thailand dalam sepak bola internasional senior pria. Tim ini dikendalikan oleh Asosiasi Sepak Bola Thailand, yang merupakan anggota FIFA dan juga anggota Konfederasi Sepak Bola Asia.
+Tim nasional sepak bola Thailand adalah tim nasional yang mewakili Thailand dalam sepak bola internasional senior pria. Tim ini dikendalikan oleh Asosiasi Sepak Bola Thailand, yang merupakan anggota FIFA dan juga anggota Konfederasi Sepak Bola Asia.
 Thailand belum pernah tampil dalam Piala Dunia FIFA. Pada tingkat regional, Thailand telah tujuh kali tampil dalam Piala Asia AFC, dengan hasil terbaik mereka adalah menjadi juara ketiga pada tahun 1972, saat mereka menjadi tuan rumah penyelenggara. Pada tingkat Asia Tenggara, Thailand telah berhasil menjadi juara dalam 7 edisi Kejuaraan AFF, yakni pada tahun 1996, 2000, 2002, 2014, 2016, 2020 dan 2022
 ## Sejarah
 ## 1915–1995: pendirian dinasti
-Tim pendahulu tim nasional sepak bola Thailand, yang beroperasi dengan nama Siam , didirikan pada tahun 1915 dan memainkan pertandingan tidak resmi pertamanya melawan tim orang Eropa di Stadion Royal Bangkok Sports Club pada tanggal 20 Desember tahun itu. Tim ini memainkan pertandingan internasional pertamanya pada tahun 1930 melawan tim nasional Indochina, yang terdiri dari pemain dari Vietnam Selatan dan orang-orang Prancis.
+Tim pendahulu tim nasional sepak bola Thailand, yang beroperasi dengan nama Siam, didirikan pada tahun 1915 dan memainkan pertandingan tidak resmi pertamanya melawan tim orang Eropa di Stadion Royal Bangkok Sports Club pada tanggal 20 Desember tahun itu. Tim ini memainkan pertandingan internasional pertamanya pada tahun 1930 melawan tim nasional Indochina, yang terdiri dari pemain dari Vietnam Selatan dan orang-orang Prancis.
 Thailand tampil dalam Olimpiade Musim Panas 1956 di Melbourne, di mana mereka kalah 0–9 dari Britania Raya, yang menjadi kekalahan terbesar hingga saat ini, dan gagal melaju ke babak perempat final. Pada tahun 1959, Thailand sebagai tuan rumah memenangkan medali perak dalam Southeast Asian Peninsular Games 1959 setelah kalah 1–3 dari Vietnam Selatan di final. Pada tahun 1965, Thailand meraih gelar pertamanya: tempat pertama dalam Southeast Asian Games. Mereka membuat penampilan kedua dan terakhir mereka pada Olimpiade Musim Panas tahun 1968, kalah dalam ketiga pertandingan dengan selisih gol minimal 3 gol dari Bulgaria, Guatemala, dan Cekoslovakia, sehingga tereliminasi di babak pertama.
 Selama kualifikasi Piala Asia AFC 1992, Thailand meraih kesuksesan yang signifikan dengan mengalahkan Korea Selatan 2–1 dan Bangladesh 1–0 untuk menjadi juara grup dan lolos ke Piala Asia AFC 1992. Penampilan tim pada turnamen final adalah dengan bermain imbang pada dua pertandingan pertama melawan Qatar dan Tiongkok yang pada akhirnya meraih posisi ketiga, dan kemudian kalah 0–4 dari Arab Saudi. Pada tahun 1994, manajer Thawatchai Sartjakul menyusun sebuah tim yang dijuluki sebagai "tim impian" dengan pemain-pemain seperti Kiatisuk Senamuang, Tawan Sripan, dan Dusit Chalermsan.
 ## 1996–2016: panji Asia Tenggara

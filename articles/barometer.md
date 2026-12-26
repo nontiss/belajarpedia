@@ -2,7 +2,7 @@
 title: Barometer
 category: Alat pengukur
 summary: Barometer atau pengukur tekanan udara adalah sebuah alat yang digunakan untuk mengukur tekanan udara.
-tags: alat pengukur, sensor, barometer
+tags: sensor, barometer
 ---
 
 Barometer atau pengukur tekanan udara adalah sebuah alat yang digunakan untuk mengukur tekanan udara. Barometer umum digunakan dalam peramalan cuaca, di mana tekanan udara yang tinggi menandakan cuaca yang "bersahabat", sedangkan tekanan udara rendah menandakan kemungkinan badai.

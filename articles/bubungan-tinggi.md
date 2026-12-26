@@ -2,7 +2,7 @@
 title: Bubungan Tinggi
 category: Rumah Banjar
 summary: Atap Bubungan Tinggi adalah bumbungan atap rumah Banjar yang merupakan atap pelana dengan sudut 45° yang relatif curam dengan posisi melintang.
-tags: rumah banjar, warisan budaya takbenda indonesia, budaya banjar, bubungan, tinggi
+tags: warisan budaya takbenda indonesia, budaya banjar, bubungan, tinggi
 ---
 
 Atap Bubungan Tinggi adalah bumbungan atap rumah Banjar yang merupakan atap pelana dengan sudut 45° yang relatif curam dengan posisi melintang. Atap pelana dengan posisi melintang ini juga sering disebut atap model Rumah Kampung atau Rumah Lipat Kajang (Rumah Kajang Pedati).
@@ -26,7 +26,7 @@ Rumah yang menggunakan atap Bubungan Tinggi:
 - Rumah Bubungan Tinggi
 - Rumah Gajah Baliku
 ## Bubungan Cacak Burung
-Sementara itu dalam perkembangannya juga dikenal adanya jenis rumah Cacak Burung, di mana pada dasarnya atap sebuah rumah dalam posisi memanjang ke belakang (membujur) kemudian diberi suatu atap berbentuk trapesium atau menyerupai atap limas dalam posisi melintang sehingga berbentuk tanda Cacak Burung ( + ). Dalam hal ini posisi atap limas yang melintang ( bahalang ) lebih tinggi daripada posisi atap yang membujur ke belakang.
-Rumah Cacak Burung menggunakan suatu bentuk atap limas yang memanjang dalam posisi melintang ( bahalang ) yang sekaligus menutupi ruang Palidangan dan kedua buah Anjung. Bubungan Cacak Burung ini merupakan suatu perkembangan bentuk dari Bubungan Tinggi yang disederhanakan, jadi posisinya sama dengan Bubungan Tinggi. Posisi Nok Atap ( pamuung/wuwungan ) Bubungan Cacak Burung yang menutup ruang Palidangan dan kedua anjung ini lebih tinggi dari dari Nok Atap atap pelana yang menutupi ruang Paluaran/Ambin Sayup.
+Sementara itu dalam perkembangannya juga dikenal adanya jenis rumah Cacak Burung, di mana pada dasarnya atap sebuah rumah dalam posisi memanjang ke belakang (membujur) kemudian diberi suatu atap berbentuk trapesium atau menyerupai atap limas dalam posisi melintang sehingga berbentuk tanda Cacak Burung (+). Dalam hal ini posisi atap limas yang melintang (bahalang) lebih tinggi daripada posisi atap yang membujur ke belakang.
+Rumah Cacak Burung menggunakan suatu bentuk atap limas yang memanjang dalam posisi melintang (bahalang) yang sekaligus menutupi ruang Palidangan dan kedua buah Anjung. Bubungan Cacak Burung ini merupakan suatu perkembangan bentuk dari Bubungan Tinggi yang disederhanakan, jadi posisinya sama dengan Bubungan Tinggi. Posisi Nok Atap (pamuung/wuwungan) Bubungan Cacak Burung yang menutup ruang Palidangan dan kedua anjung ini lebih tinggi dari dari Nok Atap atap pelana yang menutupi ruang Paluaran/Ambin Sayup.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Bubungan_Tinggi

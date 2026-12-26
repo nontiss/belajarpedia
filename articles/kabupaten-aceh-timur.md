@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Aceh Timur
 category: Kabupaten Aceh Timur
-summary: Kabupaten Aceh Timur ( ) adalah sebuah wilayah kabupaten yang terletak di provinsi Aceh, Indonesia. Pada akhir tahun 2023, jumlah penduduk Aceh Timur sebanyak 449.796 jiwa.
-tags: kabupaten aceh timur, kabupaten di aceh, kabupaten di indonesia, kabupaten, timur
+summary: Kabupaten Aceh Timur adalah sebuah wilayah kabupaten yang terletak di provinsi Aceh, Indonesia. Pada akhir tahun 2023, jumlah penduduk Aceh Timur sebanyak 449.796 jiwa.
+tags: kabupaten di aceh, kabupaten di indonesia, kabupaten, timur
 ---
 
-Kabupaten Aceh Timur ( ) adalah sebuah wilayah kabupaten yang terletak di provinsi Aceh, Indonesia. Pada akhir tahun 2023, jumlah penduduk Aceh Timur sebanyak 449.796 jiwa.
+Kabupaten Aceh Timur adalah sebuah wilayah kabupaten yang terletak di provinsi Aceh, Indonesia. Pada akhir tahun 2023, jumlah penduduk Aceh Timur sebanyak 449.796 jiwa.
 Kabupaten ini juga termasuk kabupaten kaya minyak selain Aceh Utara dan Aceh Tamiang. Kawasan ini juga termasuk markas Gerakan Aceh Merdeka sebelum diberlakukannya Darurat Militer sejak Mei 2003. Sebelum penerapan Darurat Militer ini, kawasan Aceh Timur termasuk kawasan hitam, terutama di kawasan Peureulak dan sekitarnya.
 ## Sejarah
 ## Masa Prasejarah-Kerajaan
@@ -25,7 +25,7 @@ Secara geografis Kabupaten Aceh Timur terletak antara 4 ̊09’21,08” - 5 ̊06
 ## Batas wilayah
 Wilayah Kabupaten Aceh Timur berbeatasang langsung dengan beberapa wilayah berikut:
 ## Iklim
-Berdasarkan klasifikasi iklim Köppen, wilayah Aceh Timur beriklim hutan hujan tropis ( Af ). Selain itu, menurut data BMKG, wilayah kabupaten ini memiliki pola curah hujan ekuatorial dengan karakteristik curah hujan yang tinggi hampir sepanjang tahunnya dengan dua puncak periode penghujan. Suhu udara di wilayah kabupaten ini bervariasi antara 21°–33°C, sedangkan di wilayah pegunungan suhu dapat lebih rendah dari 21°C.
+Berdasarkan klasifikasi iklim Köppen, wilayah Aceh Timur beriklim hutan hujan tropis (Af). Selain itu, menurut data BMKG, wilayah kabupaten ini memiliki pola curah hujan ekuatorial dengan karakteristik curah hujan yang tinggi hampir sepanjang tahunnya dengan dua puncak periode penghujan. Suhu udara di wilayah kabupaten ini bervariasi antara 21°–33°C, sedangkan di wilayah pegunungan suhu dapat lebih rendah dari 21°C.
 ## Pemerintahan
 ## Bupati
 ## Dewan Perwakilan

@@ -1,11 +1,11 @@
 ---
 title: Ani Idrus
 category: Wartawan Indonesia
-summary: Ani Idrus ( ) adalah seorang wartawati senior yang mendirikan Harian Waspada bersama suaminya H. Mohamad Said pada tahun 1947.
-tags: wartawan indonesia, alumni universitas islam sumatera utara, jurnalis minangkabau, idrus
+summary: Ani Idrus adalah seorang wartawati senior yang mendirikan Harian Waspada bersama suaminya H. Mohamad Said pada tahun 1947.
+tags: alumni universitas islam sumatera utara, jurnalis minangkabau, idrus
 ---
 
-Ani Idrus ( ) adalah seorang wartawati senior yang mendirikan Harian Waspada bersama suaminya H. Mohamad Said pada tahun 1947.
+Ani Idrus adalah seorang wartawati senior yang mendirikan Harian Waspada bersama suaminya H. Mohamad Said pada tahun 1947.
 Ani Idrus dimakamkan di Pemakaman Umum Jalan Thamrin, Medan. Terakhir ia menjabat Pemimpin Umum/Pemimpin Redaksi Harian Waspada dan Majalah Dunia Wanita di Medan.
 Selain berkecimpung dalam dunia jurnalistik, ia juga mendirikan dan memimpin lembaga pendidikan yang bernaung dalam Yayasan Pendidikan Ani Idrus. Pada akhir hayatnya, ia juga menjabat Ketua Umum Sekolah Sepak Bola WASPADA, Medan, Direktur PT Prakarsa Abadi Press, Medan, dan Ketua Yayasan Asma Cabang Sumatera Utara.
 ## Awal kehidupan
@@ -13,7 +13,7 @@ Ani Idrus lahir di Kota Sawahlunto, Sumatera Barat pada tanggal 25 November 1918
 Ia menyelesaikan pendidikan dasar di tempat lahirnya dan melanjutkan pendidikannya di madrasah untuk meningkatkan pengetahuannya tentang agama Islam.
 Kemudian tahun 1962-1965 menjadi mahasiswa pada fakultas hukum Universitas Islam Sumatera Utara (UISU) dan tahun 1975 sebagai mahasiswa Fakultas Ilmu Sosial dan Ilmu Politik Universitas Indonesia di perguruan tinggi yang sama. Pada tanggal 19 Juli 1990, Ani menyelesaikan sidang akhir dalam rangka memperoleh gelar doktoranda untuk jurusan ilmu sosial politik di UISU.
 ## Karier
-Ia memulai profesi sebagai wartawan tahun 1930 dengan mulai menulis di majalah Panji Pustaka Jakarta. Kemudian, tahun 1936 bekerja pada Sinar Deli Medan sebagai pembantu pada majalah Politik Penyedar . Selanjutnya, tahun 1938 ia menerbitkan majalah politik Seruan Kita bersama-sama H. Moh. Said dan 1947 menerbitkan Harian Waspada juga bersama H. Moh. Said. Dua tahun kemudian, 1949, menerbitkan majalah 'Dunia Wanita'.
+Ia memulai profesi sebagai wartawan tahun 1930 dengan mulai menulis di majalah Panji Pustaka Jakarta. Kemudian, tahun 1936 bekerja pada Sinar Deli Medan sebagai pembantu pada majalah Politik Penyedar. Selanjutnya, tahun 1938 ia menerbitkan majalah politik Seruan Kita bersama-sama H. Moh. Said dan 1947 menerbitkan Harian Waspada juga bersama H. Moh. Said. Dua tahun kemudian, 1949, menerbitkan majalah 'Dunia Wanita'.
 Ia menjabat Pemimpin Umum/Pemimpin Redaksi Harian Umum Nasional 'Waspada', Majalah 'Dunia Wanita' dan edisi Koran Masuk Desa (KMD, dan Koran Masuk Sekolah) sejak tahun 1969 sampai 1999. Pada tahun 1988 ia menerima anugerah 'Satya Penegak Pers Pancasila dari Menteri Penerangan R.I. (H. Harmoko), di Jakarta, dimana hanya diberikan pada 12 tokoh pers nasional. Selain itu, tahun 1990, ia juga menerima penghargaan dari Menteri Penerangan R.I. sebagai wartawan yang masih aktif mengabdikan diri di atas 70 thn di Ujung Pandang.
 Pada tahun 1990 ia menyampaikan makalah pada seminar Peranan Surat Kabar Sebagai Pers Pembangunan di Daerah yang di selenggarakan oleh FISIPOL UISU dan diikuti mahasiswa/i dari berbagai perguruan tinggi, dengan pembanding malah Bapak H. Yoesoef Sou'yb.
 Sebagai wartawati senior, ia juga ikut mendirikan dan membina organisasi PWI. Tahun 1951 turut mendirikan organisasi P.W.I. Medan, dan menjadi pengurus. Tahun 1953-1963, berturut-turut menjabat sebagai Ketua PWI Kring Medan. Tahun 1959 mendirikan 'Yayasan Balai Wartawan' Cabang Medan, dan dipilih sebagai Ketua, selanjutnya mendirikan 'Yayasan Akademi Pers Indonesia' (A.P.I.) dan menjabat sebagai Wakil Ketua.

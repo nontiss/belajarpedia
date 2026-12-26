@@ -1,11 +1,11 @@
 ---
 title: André Villas-Boas
 category: Pelatih sepak bola Portugal
-summary: Luís André de Pina Cabral e Villas-Boas ( ) atau lebih dikenal sebagai André Villas-Boas adalah seorang eksekutif olahraga Portugal dan mantan pelatih sepak bola yang kini menjabat sebagai presiden Porto.
-tags: pelatih sepak bola portugal, pelatih chelsea f.c., pelatih tottenham hotspur f.c., villas
+summary: Luís André de Pina Cabral e Villas-Boas atau lebih dikenal sebagai André Villas-Boas adalah seorang eksekutif olahraga Portugal dan mantan pelatih sepak bola yang kini menjabat sebagai presiden Porto.
+tags: pelatih chelsea f.c., pelatih tottenham hotspur f.c., villas
 ---
 
-Luís André de Pina Cabral e Villas-Boas ( ) atau lebih dikenal sebagai André Villas-Boas adalah seorang eksekutif olahraga Portugal dan mantan pelatih sepak bola yang kini menjabat sebagai presiden Porto. Ia termasuk di antara banyak pelatih terkenal yang tidak pernah bermain sepak bola profesional, dan salah satu dari sedikit pelatih yang tidak pernah bermain di luar sepak bola usia muda.
+Luís André de Pina Cabral e Villas-Boas atau lebih dikenal sebagai André Villas-Boas adalah seorang eksekutif olahraga Portugal dan mantan pelatih sepak bola yang kini menjabat sebagai presiden Porto. Ia termasuk di antara banyak pelatih terkenal yang tidak pernah bermain sepak bola profesional, dan salah satu dari sedikit pelatih yang tidak pernah bermain di luar sepak bola usia muda.
 Villas-Boas pernah menjadi pelatih Académica de Coimbra selama sembilan bulan dan manajer Porto selama satu tahun. Bersama Porto, ia meraih empat gelar juara dan menjadi pelatih termuda yang pernah meraih gelar juara Liga Eropa UEFA. Ia kemudian menjadi manajer Chelsea pada bulan Juni 2011. Setelah mengalami sejumlah hasil dan penampilan tim yang buruk, Villas-Boas dipecat Chelsea pada 4 Maret 2012. Empat bulan kemudian, pada 4 Juli 2012, Villas-Boas ditunjuk menjadi manajer Tottenham Hotspur.
 Villas-Boas tidak pernah menjadi seorang pemain sepak bola profesional.
 ## Karier sebagai pelatih
@@ -19,7 +19,7 @@ Villas Boas mengantarkan Porto juara Liga Portugal musim 2011 disaat liga masih 
 Villas-Boas melatih FC Porto sejak 2 Juni 2010
 ## Chelsea
 Villas-Boas kembali ke Stamford Bridge sebagai manajer pada 22 Juni 2011 menggantikan Carlo Ancelotti. Ia dikontrak selama tiga tahun. Chelsea harus membayar kompensasi secara tidak langsung (melalui Villas-Boas sendiri) €15 juta (£13.3 juta) untuk melepas kontrak Villas-Boas bersama Porto. Villas-Boas menjadi manajer paling muda dalam perhelatan Liga Primer Inggris musim 2011-12. Dia adalah pelatih Portugal kedua yang menjadi manajer Chelsea setelah Mourinho.
-Setelah mengalami sejumlah hasil dan penampilan tim yang buruk, dengan hanya memperoleh tiga kemenangan dari dua belas pertandingan liga, satu hari setelah kekalahan tandang 0–1 dari , Villas-Boas dipecat pada 4 Maret 2012.
+Setelah mengalami sejumlah hasil dan penampilan tim yang buruk, dengan hanya memperoleh tiga kemenangan dari dua belas pertandingan liga, satu hari setelah kekalahan tandang 0–1 dari, Villas-Boas dipecat pada 4 Maret 2012.
 ## Tottenham Hotspur
 Pada 3 Juli 2012, Villas-Boas ditunjuk menjadi manajer Tottenham Hotspur dengan menandatangani kontrak berdurasi tiga tahun.
 ## Karier sebagai pembalap

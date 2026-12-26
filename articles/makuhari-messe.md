@@ -2,7 +2,7 @@
 title: Makuhari Messe
 category: Tempat bola basket di Jepang
 summary: adalah pusat konvensi Jepang di luar Tokyo, terletak di Mihama-ku distrik dari Kota Chiba, di sudut barat laut Prefektur Chiba. Dirancang oleh Fumihiko Maki, dapat diakses dengan sistem kereta komuter Tokyo.
-tags: tempat bola basket di jepang, tempat olimpiade musim panas 2020, tempat gulat olimpiade, makuhari, messe
+tags: tempat olimpiade musim panas 2020, tempat gulat olimpiade, makuhari, messe
 ---
 
 adalah pusat konvensi Jepang di luar Tokyo, terletak di Mihama-ku distrik dari Kota Chiba, di sudut barat laut Prefektur Chiba. Dirancang oleh Fumihiko Maki, dapat diakses dengan sistem kereta komuter Tokyo. Makuhari adalah nama daerah tersebut, dan Messe adalah kata Bahasa Jerman yang berarti "pameran perdagangan".
@@ -31,7 +31,7 @@ Festival Metal "Knotfest Japan" diadakan di sini pada tanggal 15 dan 16 November
 Sebagai penutup peringatan 25 tahun mereka, Laut Luna menjadi tuan rumah festival rock Lunatic Fest pada 27 dan 28 Juni 2015. Tindakan lainnya termasuk Siam Shade, Dir en grey, 9mm Parabellum Bullet dan Fear, and Loathing in Las Vegas yang pertama malam dan Glay, Mucc dan Alexandros yang kedua.
 Grup Techno-Pop Perfume tampil di konser tanggal 16, 18, dan 19 Juni 2016.
 Tempat ini telah menjadi tempat diadakannya Magical Mirai, pameran dan konser tahunan Vocaloid yang biasanya diadakan pada akhir Agustus atau awal September, menampilkan Hatsune Miku sejak 2016.
-Pada tanggal 2 dan 3 Desember 2017, duo trance-pop fripSide tampil di venue untuk “tur persimpangan 2017-2018” mereka. Pada tahun 2017 dan 2018, acara ini mengadakan acara rintangan Kunoichi .
+Pada tanggal 2 dan 3 Desember 2017, duo trance-pop fripSide tampil di venue untuk “tur persimpangan 2017-2018” mereka. Pada tahun 2017 dan 2018, acara ini mengadakan acara rintangan Kunoichi.
 Ariana Grande memainkan 3 pertunjukan di arena untuk Dangerous Woman Tour 2017-nya yang tampil di lebih dari 52.000 orang.
 Makuhari Messe menjadi tempat penyelenggaraan empat cabang olahraga selama Olimpiade Tokyo 2020. Olahraga anggar, taekwondo, karate, dan gulat pada awalnya akan dipentaskan di Tokyo Big Sight. Langkah ini merupakan bagian dari langkah-langkah pemotongan biaya yang diterapkan oleh penyelenggara. Karate telah dipindahkan ke Nippon Budokan. Aula yang ditugaskan untuk Olimpiade adalah:
 - Aula A: Untuk Olimpiade, taekwondo dan gulat; kemudian untuk Paralimpiade, bola voli duduk;

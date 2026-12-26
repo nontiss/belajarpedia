@@ -2,7 +2,7 @@
 title: Invasi
 category: Invasi
 summary: Invasi adalah tindakan militer yang di mana angkatan bersenjata suatu negara memasuki daerah yang dikuasai oleh suatu negara lain, dengan tujuan menguasai daerah tersebut atau mengubah pemerintahan yang berkuasa.
-tags: invasi
+tags:
 ---
 
 Invasi adalah tindakan militer yang di mana angkatan bersenjata suatu negara memasuki daerah yang dikuasai oleh suatu negara lain, dengan tujuan menguasai daerah tersebut atau mengubah pemerintahan yang berkuasa. Invasi bisa menjadi penyebab perang, dan langkah untuk menyelesaikan perang oleh pihak tertentu, atau bisa menjadi inti dari perang itu sendiri.

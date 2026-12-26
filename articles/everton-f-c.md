@@ -1,11 +1,11 @@
 ---
 title: Everton F.C.
 category: Everton F.C.
-summary: Everton Football Club ( ) adalah sebuah klub sepak bola profesional yang bermarkas di Kota Liverpool, Inggris yang saat ini berkompetisi di Liga Premier, divisi teratas Liga Inggris. Klub ini merupakan rival dari klub sekota Liverpool.
-tags: everton f.c., klub sepak bola inggris, pemenang piala fa, everton
+summary: Everton Football Club adalah sebuah klub sepak bola profesional yang bermarkas di Kota Liverpool, Inggris yang saat ini berkompetisi di Liga Premier, divisi teratas Liga Inggris. Klub ini merupakan rival dari klub sekota Liverpool.
+tags: klub sepak bola inggris, pemenang piala fa, everton
 ---
 
-Everton Football Club ( ) adalah sebuah klub sepak bola profesional yang bermarkas di Kota Liverpool, Inggris yang saat ini berkompetisi di Liga Premier, divisi teratas Liga Inggris. Klub ini merupakan rival dari klub sekota Liverpool. Klub ini adalah salah satu pendiri dari Liga Sepak bola Inggris dan telah berkompetisi di divisi teratas selama 117 musim sejak diciptakannya Liga Sepak bola Inggris, hanya melewatkan empat musim kompetisi papan atas (1930–31, 1951–52, 1952–53, 1953 –54). Klub ini juga merupakan salah satu pendiri Liga Premier ketika dibentuk pada tahun 1992.
+Everton Football Club adalah sebuah klub sepak bola profesional yang bermarkas di Kota Liverpool, Inggris yang saat ini berkompetisi di Liga Premier, divisi teratas Liga Inggris. Klub ini merupakan rival dari klub sekota Liverpool. Klub ini adalah salah satu pendiri dari Liga Sepak bola Inggris dan telah berkompetisi di divisi teratas selama 117 musim sejak diciptakannya Liga Sepak bola Inggris, hanya melewatkan empat musim kompetisi papan atas (1930–31, 1951–52, 1952–53, 1953 –54). Klub ini juga merupakan salah satu pendiri Liga Premier ketika dibentuk pada tahun 1992.
 Didirikan pada tahun 1878, Everton pertama kali memenangkan Divisi Pertama pada musim 1890-91. Setelah memenangkan lagi empat Divisi Pertama dan dua Piala FA, pretasi Everton seperti berhenti pasca-Perang Dunia II dan baru bangkit lagi pada tahun 1960-an. Periode keemasan berikutnya datang pada pertengahan 1980-an, ketika Everton memenangkan dua Divisi Pertama, satu Piala FA, dan Piala Winners UEFA 1985. Trofi besar terakhir klub adalah Piala FA 1995.
 ## Sejarah
 Pada saat didirikan klub ini bernama St. Domingo F.C. dengan tujuan agar jemaah disekitar Gereja St. Domingo dapat mengikuti olahraga di luar musim panas saat mereka jeda bermain kriket. Diawal pembentukan Everton, tim ini bermain lapangan Stanley Park tanpa ada ruang ganti dan harus membawa tiang gawang sendiri ke lapangan. Klub berubah nama menjadi Everton setahun kemudian, agar bisa menampung orang dari luar jamaah yang ingin berpartisipasi. Seragam “Royal Blue” baru dikampanyekan penggunaannya pada musim 1901/1902.

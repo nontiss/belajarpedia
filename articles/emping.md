@@ -1,11 +1,11 @@
 ---
 title: Emping
 category: Makanan ringan Indonesia
-summary: Emping adalah sejenis camilan atau makanan ringan Indonesia berupa kerupuk yang terbuat dari biji melinjo atau belinjo ( Gnetum gnemon ). Emping memiliki rasa sedikit pahit.
-tags: makanan ringan indonesia, kerupuk, hidangan vegetarian indonesia, emping
+summary: Emping adalah sejenis camilan atau makanan ringan Indonesia berupa kerupuk yang terbuat dari biji melinjo atau belinjo (Gnetum gnemon). Emping memiliki rasa sedikit pahit.
+tags: kerupuk, hidangan vegetarian indonesia, emping
 ---
 
-Emping adalah sejenis camilan atau makanan ringan Indonesia berupa kerupuk yang terbuat dari biji melinjo atau belinjo ( Gnetum gnemon ). Emping memiliki rasa sedikit pahit. Emping tersedia di pasaran dalam berbagai varian rasa, seperti polos (asli), asin, pedas atau manis, tergantung dari penambahan garam atau karamel gula.
+Emping adalah sejenis camilan atau makanan ringan Indonesia berupa kerupuk yang terbuat dari biji melinjo atau belinjo (Gnetum gnemon). Emping memiliki rasa sedikit pahit. Emping tersedia di pasaran dalam berbagai varian rasa, seperti polos (asli), asin, pedas atau manis, tergantung dari penambahan garam atau karamel gula.
 Adapun proses pembuatan emping secara tradisional ada beberapa tahapan. Mulanya biji melinjo di kupas dari kulitnya terlebih dahulu kemudian dimasukkan dalam wajan tanah/besi yang sudah terisi pasir halus,lalu di nyalakan api, tunggu kurang lebih 5 menit(sesuai ukuran/suhu api) lalu pisahkan biji dalam dengan kulit keras melinjo, kemudian ditimpa di atas kayu yang datar dan licin supaya mudah dipindahkan, setelah proses pemindahannya dilakukan, kemudian dijemur di bawah sinar matahari langsung agar cepat mengering.
 ## Produksi
 Emping diproduksi dalam industri rumahan, dibuat secara tradisional dengan tangan dalam proses padat karya. Biji melinjo disangrai dengan api sedang tanpa minyak, atau kadang menggunakan pasir sebagai media. Beberapa orang merebus biji melinjo untuk memudahkan proses pengelupasan. Kulit luar yang lembut maupun kulit dalam yang lebih keras dikupas dengan tangan. Satu-persatu biji melinjo dipukul dengan alat mirip palu dari kayu atau ditekan dengan silinder batu untuk menjadikan emping pipih dan bulat, setelah ditumbuk, emping kemudian disusun dalam nampan yang terbuat dari bambu berkelap dan dikeringkan selama seharian.

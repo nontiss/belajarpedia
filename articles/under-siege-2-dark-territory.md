@@ -1,11 +1,11 @@
 ---
 title: Under Siege 2: Dark Territory
 category: Film Amerika Serikat tahun 1995
-summary: Under Siege 2: Dark Territory merupakan sebuah film dirilis pada tahun 1995 dan merupakan sambungan ke Under Siege . Pemain utamanya di film ini ialah Steven Seagal, Eric Bogosian, Katherine Hegi, dan masih banyak lagi.
-tags: film amerika serikat tahun 1995, film laga, film warner bros., under, siege
+summary: Under Siege 2: Dark Territory merupakan sebuah film dirilis pada tahun 1995 dan merupakan sambungan ke Under Siege. Pemain utamanya di film ini ialah Steven Seagal, Eric Bogosian, Katherine Hegi, dan masih banyak lagi.
+tags: film laga, film warner bros., under, siege
 ---
 
-Under Siege 2: Dark Territory merupakan sebuah film dirilis pada tahun 1995 dan merupakan sambungan ke Under Siege . Pemain utamanya di film ini ialah Steven Seagal, Eric Bogosian, Katherine Hegi, dan masih banyak lagi. Film ini disutradarai oleh Geoff Murphy.
+Under Siege 2: Dark Territory merupakan sebuah film dirilis pada tahun 1995 dan merupakan sambungan ke Under Siege. Pemain utamanya di film ini ialah Steven Seagal, Eric Bogosian, Katherine Hegi, dan masih banyak lagi. Film ini disutradarai oleh Geoff Murphy.
 ## Sinopsis
 Seperti film sebelumnya, Steven Seagal memerankan tokoh utama Casey Ryback yang merupakan mantan anggota angkatan laut, dan kini bekerja sebagai koki di Mile High Café, Denver, Colorado.
 Casey kemudian mengajak keponakannya yaitu Sarah Ryback (Katherine Heigl) untuk pergi ke Los Angeles, California, untuk mengunjungi makam kakak Casey yang merupakan ayah Sarah. Mereka lalu menggunakan kereta api (KA) yang melintasi Pegunungan Rocky dari Denver ke Los Angeles.

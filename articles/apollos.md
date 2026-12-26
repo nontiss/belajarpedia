@@ -1,15 +1,15 @@
 ---
 title: Apollos
 category: 1st-century bishops in Roman Achaea
-summary: Apollos ( ) was a 1st-century Alexandrian Jewish Christian mentioned several times in the New Testament.
-tags: 1st-century bishops in roman achaea, biblical apostles, christianity in roman corinth, apollos
+summary: Apollos was a 1st-century Alexandrian Jewish Christian mentioned several times in the New Testament.
+tags: biblical apostles, christianity in roman corinth, apollos
 ---
 
-Apollos ( ) was a 1st-century Alexandrian Jewish Christian mentioned several times in the New Testament. A contemporary and colleague of Paul the Apostle, he played an important role in the early development of the churches of Ephesus and Corinth.
+Apollos was a 1st-century Alexandrian Jewish Christian mentioned several times in the New Testament. A contemporary and colleague of Paul the Apostle, he played an important role in the early development of the churches of Ephesus and Corinth.
 ## Biblical account
 ## Acts of the Apostles
 Apollos is first mentioned as a Christian preacher who had come to Ephesus (probably in AD 52 or 53), where he is described as "being fervent in spirit: he spoke and taught accurately the things concerning Jesus, though he knew only the baptism of John".
-Apollos was a devout Jew born in Alexandria. Apollos' origin in Alexandria has led to speculations that he would have preached in the allegorical style of Philo. Theologian Jerome Murphy-O'Connor, for example, commented: "It is difficult to imagine that an Alexandrian Jew ... could have escaped the influence of Philo, the great intellectual leader ... particularly since the latter seems to have been especially concerned with education and preaching." Stephen Patterson raises the issue that "just how an Alexandrian Jew like Apollos might have become acquainted with the teachings and practices" of Jesus and John the Baptist, two "Galilean rustics". He makes two "reasonable guesses", one that Apollos had made a pilgrimage to Jerusalem where he learned of these matters; the other that followers of Jesus and John had come to Alexandria "and initiated Apollos into their ways."
+Apollos was a devout Jew born in Alexandria. Apollos' origin in Alexandria has led to speculations that he would have preached in the allegorical style of Philo. Theologian Jerome Murphy-O'Connor, for example, commented: "It is difficult to imagine that an Alexandrian Jew... could have escaped the influence of Philo, the great intellectual leader... particularly since the latter seems to have been especially concerned with education and preaching." Stephen Patterson raises the issue that "just how an Alexandrian Jew like Apollos might have become acquainted with the teachings and practices" of Jesus and John the Baptist, two "Galilean rustics". He makes two "reasonable guesses", one that Apollos had made a pilgrimage to Jerusalem where he learned of these matters; the other that followers of Jesus and John had come to Alexandria "and initiated Apollos into their ways."
 Priscilla and Aquila, a Jewish Christian couple who had come to Ephesus with the Apostle Paul, instructed Apollos:
 - When Priscilla and Aquila heard him, they took him aside and explained to him the way of God more adequately.
 The differences between the two understandings probably related to the Christian baptism, since Apollos "knew only the baptism of John". Later, during Apollos' absence, the writer of the Acts of the Apostles recounts an encounter between Paul and some disciples at Ephesus:

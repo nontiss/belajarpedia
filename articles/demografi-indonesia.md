@@ -2,7 +2,7 @@
 title: Demografi Indonesia
 category: Demografi Indonesia
 summary: Demografi Indonesia mencakup statistik populasi Indonesia, seperti jumlah, distribusi, dan kepadatan penduduk, serta data demografis lainnya.
-tags: demografi indonesia, demografi, indonesia
+tags: demografi, indonesia
 ---
 
 Demografi Indonesia mencakup statistik populasi Indonesia, seperti jumlah, distribusi, dan kepadatan penduduk, serta data demografis lainnya. Populasi Indonesia berdasarkan sensus penduduk tahun 2020 yaitu sebesar 270,2 juta jiwa, meningkat dibandingkan sensus penduduk 2010 yang menghasilkan angka 237,64 juta jiwa. Populasi Indonesia diperkirakan akan terus bertambah dan diproyeksikan mencapai 305 juta jiwa pada tahun 2035. Sebanyak 56% penduduk tinggal di Pulau Jawa, yang merupakan pulau terpadat di dunia. Indonesia sendiri adalah negara dengan penduduk terbanyak keempat di dunia.
@@ -25,7 +25,7 @@ Komposisi umur penduduk Indonesia berdasarkan sensus penduduk 1971 hingga 2020 d
 ## Agama
 Pemerintah Indonesia hanya mengakui enam agama resmi: Islam, Kristen Katolik, Kristen Protestan, Hindu, Buddha, dan Konghucu. Menurut data Kementerian Agama tahun 2018, sebanyak 86,7% dari 267.670.543 penduduk Indonesia adalah pemeluk Islam; 7,6% adalah Protestan; 3,12% adalah Katolik; 1,74% adalah Hindu; 0,77% adalah Buddha; dan 0,03% adalah Konghucu.
 ## Bahasa
-Bahasa Indonesia adalah bahasa nasional di Indonesia. Selain bahasa nasional, masyarakat Indonesia setidaknya juga menguasai satu bahasa daerah, dan sering kali bahasa ibu mereka adalah bahasa daerah tersebut, sedangkan bahasa Indonesia menjadi bahasa kedua mereka. Menurut Ethnologue , ada 737 bahasa yang masih hidup di Indonesia dan bahasa daerah yang paling banyak dipakai di Indonesia adalah bahasa Jawa.
+Bahasa Indonesia adalah bahasa nasional di Indonesia. Selain bahasa nasional, masyarakat Indonesia setidaknya juga menguasai satu bahasa daerah, dan sering kali bahasa ibu mereka adalah bahasa daerah tersebut, sedangkan bahasa Indonesia menjadi bahasa kedua mereka. Menurut Ethnologue, ada 737 bahasa yang masih hidup di Indonesia dan bahasa daerah yang paling banyak dipakai di Indonesia adalah bahasa Jawa.
 Jumlah pengguna bahasa sehari-hari di Indonesia menurut sensus 2010 sebagai berikut:
 ## Pendidikan
 Setiap warga negara yang berusia tujuh sampai dengan lima belas tahun wajib mengikuti pendidikan dasar (Pasal 6 UU No. 20 tahun 2003). Berdasarkan hasil SP2010, persentase penduduk 7–15 tahun yang belum atau tidak sekolah sebesar 2,51 persen dan yang tidak sekolah lagi sebesar 6,04 persen.

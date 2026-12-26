@@ -2,7 +2,7 @@
 title: Panel surya
 category: Energi terbarukan
 summary: Panel surya adalah sebuah alat yang terdiri dari sel surya yang terbuat dari bahan semikonduktor untuk mengubah energi surya menjadi energi listrik. Prinsip kerjanya didasari oleh pertemuan semikonduktor jenis P dan semikonduktor jenis N.
-tags: energi terbarukan, perangkat bertenaga surya, fotovoltaik, panel, surya
+tags: perangkat bertenaga surya, fotovoltaik, panel, surya
 ---
 
 Panel surya adalah sebuah alat yang terdiri dari sel surya yang terbuat dari bahan semikonduktor untuk mengubah energi surya menjadi energi listrik. Prinsip kerjanya didasari oleh pertemuan semikonduktor jenis P dan semikonduktor jenis N. Panel surya tersusun dari modul surya yang dirangkai secara seri maupun paralel sesuai dengan kebutuhan daya listrik tertentu. Pemasangan panel surya pada suatu bangunan komersial atau pada bangunan perusahaan ditentukan oleh kebijakan mengenai penggunaan instalasi listrik yang memanfaatkan energi surya. Panel surya hanya menghasilkan arus listrik berjenis arus searah. Pemenuhan pencatu daya bagi pemakai energi listrik memerlukan konverter dari arus searah menjadi arus bolak-balik. Penyediaan ruang bagi panel surya merupakan salah satu pertimbangan penting bagi optimalisasi sistem tenaga listrik dengan energi dasar berupa energi surya. Pembangkit listrik tenaga surya merupakan penerapan langsung dari kegiatan transformasi energi surya yang dilakukan oleh panel surya. Panel surya rata-rata memiliki usia pakai selama 30 tahun sebelum mengalami kerusakan.

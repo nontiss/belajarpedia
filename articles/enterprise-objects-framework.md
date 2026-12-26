@@ -1,11 +1,11 @@
 ---
 title: Enterprise Objects Framework
 category: Data management
-summary: The Enterprise Objects Framework , or simply EOF , was introduced by NeXT in 1994 as a pioneering object–relational mapping product for its NeXTSTEP and OpenStep development platforms.
-tags: data management, next, apple inc. software, enterprise, objects
+summary: The Enterprise Objects Framework, or simply EOF, was introduced by NeXT in 1994 as a pioneering object–relational mapping product for its NeXTSTEP and OpenStep development platforms.
+tags: next, apple inc. software, enterprise, objects
 ---
 
-The Enterprise Objects Framework , or simply EOF , was introduced by NeXT in 1994 as a pioneering object–relational mapping product for its NeXTSTEP and OpenStep development platforms. EOF abstracts the process of interacting with a relational database by mapping database rows to Java or Objective-C objects. This largely relieves developers from writing low-level SQL code.
+The Enterprise Objects Framework, or simply EOF, was introduced by NeXT in 1994 as a pioneering object–relational mapping product for its NeXTSTEP and OpenStep development platforms. EOF abstracts the process of interacting with a relational database by mapping database rows to Java or Objective-C objects. This largely relieves developers from writing low-level SQL code.
 EOF enjoyed some niche success in the mid-1990s among financial institutions who were attracted to the rapid application development advantages of NeXT's object-oriented platform. Since Apple Inc's merger with NeXT in 1996, EOF has evolved into a fully integrated part of WebObjects, an application server also originally from NeXT. Many of the core concepts of EOF re-emerged as part of Core Data, which further abstracts the underlying data formats to allow it to be based on non-SQL stores.
 ## History
 In the early 1990s NeXT Computer recognized that connecting to databases was essential to most businesses and yet also potentially complex. Every data source has a different data-access language (or API), driving up the costs to learn and use each vendor's product. The NeXT engineers wanted to apply the advantages of object-oriented programming, by getting objects to "talk" to relational databases. As the two technologies are very different, the solution was to create an abstraction layer, insulating developers from writing the low-level procedural code (SQL) specific to each data source.

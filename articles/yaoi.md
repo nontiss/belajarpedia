@@ -1,11 +1,11 @@
 ---
 title: Yaoi
 category: Yaoi
-summary: juga dikenal dengan nama Boy's love ( BL ) adalah genre yang menampilkan hubungan homoerotis antar sesama karakter pria.
-tags: yaoi, genre sastra, istilah anime dan manga
+summary: juga dikenal dengan nama Boy's love (BL) adalah genre yang menampilkan hubungan homoerotis antar sesama karakter pria.
+tags: genre sastra, istilah anime dan manga
 ---
 
-juga dikenal dengan nama Boy's love ( BL ) adalah genre yang menampilkan hubungan homoerotis antar sesama karakter pria.
+juga dikenal dengan nama Boy's love (BL) adalah genre yang menampilkan hubungan homoerotis antar sesama karakter pria.
 Sebagian orang Barat menganggap yaoi sama dengan shōnen-ai, yang berisi tema-tema yang hampir sama; walau demikian, materi shōnen-ai tidak eksplisit secara seksual. Fenomena yaoi telah menyebar ke luar Jepang: contohnya yaitu, munculnya kini apa yang disebut "yaoi Amerika".
 Sebagian besar yaoi dibuat oleh perempuan, untuk perempuan. Setidaknya seorang antropolog menyebutkan bahwa yaoi adalah sebuah produk persilangan antara dua budaya tabu yang cukup universal: homoseksualitas dan kebebasan perempuan atas ekspresi seksual.
 Isi yaoi beragam mulai dari situasi romantis dengan materi dewasa yang sedang hingga subgenre yang mengandung fetishisme, meliputi anthropomorphisme, cosplay, seks tidak konsensual atau "non-con", monster, incest, orgies, shotacon, dan ilustrasi-ilustrasi tabu lain yang beragam mengenai homoseksualitas.

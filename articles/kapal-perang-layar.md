@@ -2,7 +2,7 @@
 title: Kapal perang layar
 category: Kapal perang
 summary: Kapal perang layar adalah kapal perang masa lampau yang tenaga penggeraknya dengan bantuan angin dan layar. lazim digunakan pada masa lampau pada abad abad tumbuhnya peradaban, abad pertengahan, perdagangan, sampai abad penjelajahan.
-tags: kapal perang, jenis kapal layar, kapal, perang, layar
+tags: jenis kapal layar, kapal, perang, layar
 ---
 
 Kapal perang layar adalah kapal perang masa lampau yang tenaga penggeraknya dengan bantuan angin dan layar. lazim digunakan pada masa lampau pada abad abad tumbuhnya peradaban, abad pertengahan, perdagangan, sampai abad penjelajahan. Tercatat pertempuran-pertempuran terjadi pada masa lampau di antaranya perang laut antara armada Romawi dan Karthago, pertempuran Lepanto, pertempuran laut Inggris-Spanyol serta pertempuran Trafalgar.
@@ -21,7 +21,7 @@ sebagai " Viking Longship ".
 Selain menggunakan pendobrak pada haluan kapal, pada kapal tertentu menggunakan
 penyembur api, yang dikenal kemudian dikenal sebagai "api Yunani", dan pada masa
 peperangan antara Romawi-Karthago, kapal-kapal Romawi dilengkapi dengan
-jembatan yang disebut dengan corvus .Dalam perkembangan selanjutnya, kapal dilengkapi dengan bangunan di tempat yang agak tinggi sebagai pemanah, yang pada perkembangan selanjutnya dikenal sebagai bridge atau anjungan, yang nantinya berfungsi sebagai pusat komando. Selain bridge, kapal juga dilengkapi castle atau semacam benteng pada haluan dan buritan kapal. Tujuannya adalah agar para pemanah lawan tidak dapat melumpuhkan kapal baik dari haluan kapal maupun buritan kapal. Dari konsep inilah, kapal kemudian dipertebal dan diperkuat. Konsep ini diterapkan diawali oleh Angkatan Laut Kerajaan di kawasan Eropa Utara.
+jembatan yang disebut dengan corvus.Dalam perkembangan selanjutnya, kapal dilengkapi dengan bangunan di tempat yang agak tinggi sebagai pemanah, yang pada perkembangan selanjutnya dikenal sebagai bridge atau anjungan, yang nantinya berfungsi sebagai pusat komando. Selain bridge, kapal juga dilengkapi castle atau semacam benteng pada haluan dan buritan kapal. Tujuannya adalah agar para pemanah lawan tidak dapat melumpuhkan kapal baik dari haluan kapal maupun buritan kapal. Dari konsep inilah, kapal kemudian dipertebal dan diperkuat. Konsep ini diterapkan diawali oleh Angkatan Laut Kerajaan di kawasan Eropa Utara.
 Selain Eropa, bangsa China juga menganut konsep kapal jenis ini termasuk masa Laksamana Cheng Ho yang melakukan ekspedisi pada abad ke-15. Berbeda dengan bangsa-bangsa Eropa. Bangsa China tidak mengembangkan kapalnya, yang masih berupa kapal jung tersebut menjadi kapal perang yang didesain khusus.
 Perkembangan lain adalah masuknya senjata api dan meriam dalam kapal. Tercatat pada Pertempuran Lepanto, merupakan akhir penggunaan panah yang masih dipakai oleh angkatan laut Kekaisaran Utsmaniyah, dibandingkan pelaut Eropa yang sudah mulai menggunakan senjata api. Dipakainya senjata meriam, membuat kecepatan kapal menjadi relatif melambat karena kecepatan kapal tidak dapat mengimbangi kecepatan peluru meriam. Tenaga dayung akhirnya diganti dengan tenaga layar.
 ## Galiung
@@ -36,7 +36,7 @@ Kapal fregat memiliki ukuran lebih kecil daripada galiung namun memiliki tiga ti
 ## Taktik dan strategi pertempuran dengan kapal perang layar
 Pada masa itu, kapal perang dibagi tingkatannya menjadi beberapa kelas sesuai dengan tingkat persenjataannya di mana fregat menjadi kapal kelas lima, selain itu ada kapal lebih kecil yakni untuk pengintaian atau sloops/sloops of war yang digolongkan menjadi kapal kelas enam.
 Pada abad ke-17 digunakan teknik baru dalam pertempuran laut. Pada masa sebelumnya kapal-kapal membentuk gugus tempur dan menyerang secara acak ke posisi lawan. Maka sejak itu digunakan formasi berbaris tunggal di mana kekuatan diatur sedemikian rupa. Sehingga satu kapal bisa memproteksi kapal lain di belakangnya. Demikian pula bagian haluan dan buritan menjadi terlindungi, utamanya kapal-kapal yang berada di barisan belakang.
-Konsep ini yang kemudian disebut sebagai line-of -battle . Kapal-kapal perang yang dikerahkan dalam formasi ini, dipilih dari yang terkuat. Teknik ini bertahan hingga akhir abad ke-18 hingga para laksamana Inggris menemukan taktik baru yang lebih dahsyat. Taktik ini sesuai dengan kapal-kapal yang memiliki turret atau kubah meriam putar pada kapal perangnya. Teknik ini sangat digemari dan digunakan oleh banyak angkatan laut di dunia.
+Konsep ini yang kemudian disebut sebagai line-of -battle. Kapal-kapal perang yang dikerahkan dalam formasi ini, dipilih dari yang terkuat. Teknik ini bertahan hingga akhir abad ke-18 hingga para laksamana Inggris menemukan taktik baru yang lebih dahsyat. Taktik ini sesuai dengan kapal-kapal yang memiliki turret atau kubah meriam putar pada kapal perangnya. Teknik ini sangat digemari dan digunakan oleh banyak angkatan laut di dunia.
 Pada masa ini juga dikenal dengan istilah "di atas angin" dalam hal ini kapal-kapal perang layar mendapat posisi yang cukup baik, dari segi angin untuk kapal layarnya sekaligus juga untuk menembak. Kapal kapal layar yang mendapat posisi yang cukup baik ini umumnya akan memenangkan pertempuran.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kapal_perang_layar

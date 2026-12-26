@@ -2,7 +2,7 @@
 title: Lê Lợi
 category: Kelahiran 1384
 summary: Le Loi (Hanzi: 黎利, 1384/1385? – 1433) adalah kaisar pertama dan pendiri Dinasti Le di Vietnam. Ia merupakan salah satu tokoh paling berpengaruh dan pahlawan besar Vietnam yang membebaskan negerinya dari penjajahan Tiongkok.
-tags: kelahiran 1384, tokoh vietnam
+tags: tokoh vietnam
 ---
 
 Le Loi (Hanzi: 黎利, 1384/1385? – 1433) adalah kaisar pertama dan pendiri Dinasti Le di Vietnam. Ia merupakan salah satu tokoh paling berpengaruh dan pahlawan besar Vietnam yang membebaskan negerinya dari penjajahan Tiongkok.

@@ -2,7 +2,7 @@
 title: Kabinet Persatuan Nasional
 category: Kabinet Indonesia
 summary: Kabinet Persatuan Nasional adalah kabinet pemerintahan Indonesia pimpinan Presiden Abdurrahman Wahid dan Wakil Presiden Megawati Soekarnoputri. Kabinet ini dilantik pada 29 Oktober 1999 dan masa baktinya berakhir pada 23 Juli 2001.
-tags: kabinet indonesia, pendirian tahun 1999 di indonesia, kabinet yang didirikan tahun 1999, kabinet, persatuan
+tags: pendirian tahun 1999 di indonesia, kabinet yang didirikan tahun 1999, kabinet, persatuan
 ---
 
 Kabinet Persatuan Nasional adalah kabinet pemerintahan Indonesia pimpinan Presiden Abdurrahman Wahid dan Wakil Presiden Megawati Soekarnoputri. Kabinet ini dilantik pada 29 Oktober 1999 dan masa baktinya berakhir pada 23 Juli 2001. Kabinet ini terdiri dari sejumlah menteri koordinator, sejumlah menteri pemimpin departemen, sejumlah menteri negara, Sekretaris Negara, dan Jaksa Agung. Kabinet ini didasarkan pada Keputusan Presiden Republik Indonesia No. 355/M Tahun 1999, tertanggal 26 Oktober 1999, tentang Pembentukan Kabinet periode tahun 1999–2004, ditandatangani oleh Presiden Abdurrahman Wahid dan dilantik pada 29 Oktober 1999.

@@ -2,7 +2,7 @@
 title: Promosi kesehatan
 category: Kesehatan masyarakat
 summary: Promosi kesehatan adalah proses yang memungkinkan orang-orang untuk meningkatkan kontrol atas kesehatan mereka dan penentu-penentunya, dan dengan demikian meningkatkan kesehatan mereka.
-tags: kesehatan masyarakat, promosi, kesehatan
+tags: promosi, kesehatan
 ---
 
 Promosi kesehatan adalah proses yang memungkinkan orang-orang untuk meningkatkan kontrol atas kesehatan mereka dan penentu-penentunya, dan dengan demikian meningkatkan kesehatan mereka. Definisi ini dinyatakan dalam Piagam Bangkok tentang Promosi Kesehatan di Dunia Global yang diterbitkan oleh Organisasi Kesehatan Dunia (WHO) pada tahun 2005.

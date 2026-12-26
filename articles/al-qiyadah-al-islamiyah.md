@@ -2,7 +2,7 @@
 title: Al-Qiyadah Al-Islamiyah
 category: Islam di Indonesia
 summary: Al-Qiyadah al-Islamiyah adalah sebuah aliran kepercayaan di Indonesia yang melakukan sinkretisme ajaran dari Quran, Perjanjian Lama dan Baru, juga wahyu yang diakui turun kepada pemimpinnya.
-tags: islam di indonesia, qiyadah, islamiyah
+tags: qiyadah, islamiyah
 ---
 
 Al-Qiyadah al-Islamiyah adalah sebuah aliran kepercayaan di Indonesia yang melakukan sinkretisme ajaran dari Quran, Perjanjian Lama dan Baru, juga wahyu yang diakui turun kepada pemimpinnya. Aliran ini didirikan dan dipimpin oleh Ahmad Moshaddeq alias Abdussalam yang juga menyatakan diri sebagai nabi atau mesias.
@@ -14,7 +14,7 @@ Dalam rekaman ta'lim Moshaddeq pada tahun 2007, Moshaddeq sendiri menjelaskan,
 Dikatakan wahyu yang diterima Moshaddeq bukan berupa kitab tetapi pemahaman yang benar dan aplikatif mengenai ayat-ayat Quran yang menurut pendapat Moshaddeq telah menyimpang. Gerakan ini sempat disorot secara besar-besaran pada akhir tahun 2006 yang kemudian mengakibatkan keluarnya stempel sesat dari Majelis Ulama Indonesia (MUI) pada 4 Oktober 2007 karena menyimpang dari ajaran Islam dan melakukan sinkretisme agama.
 Pada 2008, Pengadilan Negeri Jakarta Selatan memvonis Moshaddeq 4 tahun penjara dipotong masa tahanan atas pasal penodaan agama. Meski pernah menyatakan diri bertobat, Ahmad Moshaddeq hingga saat ini dianggap masih menyebarkan ajarannya dengan menggunakan nama lain diantaranya Milah Abraham dan Gerakan Fajar Nusantara (Gafatar) yang masih aktif di beberapa wilayah di Indonesia.
 ## Keorganisasian
-Aliran ini memercayai bahwa Moshaddeq adalah Al-Masih Al-Maw'ud , Mesias Yang Dijanjikan untuk umat Millah Ibrahim menggantikan Muhammad.
+Aliran ini memercayai bahwa Moshaddeq adalah Al-Masih Al-Maw'ud, Mesias Yang Dijanjikan untuk umat Millah Ibrahim menggantikan Muhammad.
 Menteri Agama M. Maftuh Basyuni mendukung langkah kepolisian untuk menindak tegas para tokoh Al-Qiyadah Al-Islamiyah. Ia juga menjamin adanya pembinaan keagamaan bagi para pengikut aliran tersebut, yang di antaranya telah kembali mengucapkan kalimat syahadat..
 ## Kegiatan saat ini
 Al-Qiyadah Al-Islamiyah sudah membubarkan diri secara kelembagaan, namun karena faktor-faktor (antara lain sistem ekonomi yang terus berputar) secara de facto kegiatan masih berjalan dalam pengawasan KH Agus Miftach dari Wahdatul Ummah dan KH Said Agil Siradj dari NU. Jamaah dipimpin oleh rekan seperjuangan Ahmad Moshaddeq yaitu Ustadz Mudzakkir.

@@ -2,7 +2,7 @@
 title: Kabupaten Kutai Barat
 category: Kabupaten Kutai Barat
 summary: Kabupaten Kutai Barat adalah sebuah wilayah kabupaten yang terletak di provinsi Kalimantan Timur, Indonesia. Ibu kota kabupaten ini terletak di Sendawar.
-tags: kabupaten kutai barat, kabupaten di kalimantan timur, kabupaten di indonesia, kabupaten, kutai
+tags: kabupaten di kalimantan timur, kabupaten di indonesia, kabupaten, kutai
 ---
 
 Kabupaten Kutai Barat adalah sebuah wilayah kabupaten yang terletak di provinsi Kalimantan Timur, Indonesia. Ibu kota kabupaten ini terletak di Sendawar. Kutai Barat merupakan pemekaran dari wilayah Kabupaten Kutai yang telah ditetapkan berdasarkan UU. Nomor 47 Tahun 1999.
@@ -34,14 +34,14 @@ Lamin ini merupakan lamin Suku Dayak Benuaq, Lamin ini terletak di Kampung Lambi
 ## Danau Jempang dan danau-danau lainnya
 Danau Jempang terletak di Kecamatan Jempang dengan luas kurang lebih 150 km2 (15.000 ha). Danau yang ada di Kojo (100 ha), Danau Berambai (30 ha), Danau Malinau (25 ha), dan Danau Loa Maong (100 ha). Semua danau-danau ini merupakan penghasil ikan air tawar yang memasok sebagian besar ikan air tawar di Kalimantan Timur.
 ## Kersik Luway
-Letaknya di Kecamatan Sekolaq Darat, lebih kurang 15 Km dari Desa Melak. Luas area taman ini 50 km2. Tiga jenis anggrek yang terdapat di tempat ini antara lain: Anggrek Hitam ( Coelogyne Pandurata ), Erya Vania, Erya Florida, ( Coelogyne Rocus Soini ) dan ( Bulpophylum Mututina ) serta beberapa jenis kantung semar.
+Letaknya di Kecamatan Sekolaq Darat, lebih kurang 15 Km dari Desa Melak. Luas area taman ini 50 km2. Tiga jenis anggrek yang terdapat di tempat ini antara lain: Anggrek Hitam (Coelogyne Pandurata), Erya Vania, Erya Florida, (Coelogyne Rocus Soini) dan (Bulpophylum Mututina) serta beberapa jenis kantung semar.
 Fasilitas di lokasi terdapat ruang informasi, fasilitas kebutuhan bagi wisatawan tersedia di Melak. Untuk berkunjung ke tempat ini dapat dicapai dengan kapal sungai dari Samarinda-Melak, dilanjutkan dengan kendaraan roda empat atau roda dua.
 ## Kampung adat Dayak
 Mencimai, Benung, Engkuni Pasek dan Pepas Eheng adalah desa-desa yang didiami oleh Suku Dayak Benuaq, terdapat lamin yang jaraknya 7 km dari Terminal Kampung Tongkok dan sebagai pusat seni Suku Benuaq. Di Desa Mencimai terdapat Museum Mencimai. Koleksi Museum Mencimai menjelaskan tentang kehidupan dalam aspek kesenian dan kebudayaan pada desa-desa yag dihuni oleh suku Dayak Benuaq. Museum Mencimai dibangun atas bantuan biaya seorang wisatawan Jepang. Lamin yang dihuni oleh masyarakat di desa-desa ini adalah Lamin Mencimai, Lamin Benung, Lamin Engkuni dan Lamin Eheng.
 ## Air Terjun Jantur Gemuruh
 Objek wisata air terjun Jantur Gemuruh terletak di desa Mapan. Keistimewaan Air Terjun Jantur Gemuruh ini terdapat candi peninggalan Hindu yang dikenal dengan batu Begulur. Terdapat juga lorong-lorong yang dibuat di bawah tanah dengan lapisan batu yang panjangnya 50 meter. Lokasi ini cocok untuk dijadikan lokasi penelitian pihak kepurbakalaan.
 ## Desa Tering
-Terletak di tepi Sungai Mahakam Kecamatan Long Iram. Di desa Tering bermukim masyarakat Suku Dayak Bahau yang ramah menerima tamu dengan kesenian Hudoq . Fasilitas yang tersedia antara lain Lamin adat dan Warung Art Shop . Upacara yang terkenal adalah Lamelah Tenan, Laliq Iqbal dan Hudoq Apah.
+Terletak di tepi Sungai Mahakam Kecamatan Long Iram. Di desa Tering bermukim masyarakat Suku Dayak Bahau yang ramah menerima tamu dengan kesenian Hudoq. Fasilitas yang tersedia antara lain Lamin adat dan Warung Art Shop. Upacara yang terkenal adalah Lamelah Tenan, Laliq Iqbal dan Hudoq Apah.
 Untuk mengunjungi tempat ini dapat dicapai dengan kapal sungai dari Samarinda ke Datah Bilang selama 2 hari.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kabupaten_Kutai_Barat

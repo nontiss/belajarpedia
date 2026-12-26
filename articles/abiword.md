@@ -1,11 +1,11 @@
 ---
 title: AbiWord
 category: 1998 software
-summary: AbiWord ( ) is a free and open-source word processor. It is written in C++ and since version 3 it is based on GTK+ 3. The name "AbiWord" is derived from the root of the Spanish word " abierto ", meaning "open".
-tags: 1998 software, cross-platform free software, free software programmed in c++, abiword
+summary: AbiWord is a free and open-source word processor. It is written in C++ and since version 3 it is based on GTK+ 3. The name "AbiWord" is derived from the root of the Spanish word " abierto ", meaning "open".
+tags: cross-platform free software, free software programmed in c++, abiword
 ---
 
-AbiWord ( ) is a free and open-source word processor. It is written in C++ and since version 3 it is based on GTK+ 3. The name "AbiWord" is derived from the root of the Spanish word " abierto ", meaning "open".
+AbiWord is a free and open-source word processor. It is written in C++ and since version 3 it is based on GTK+ 3. The name "AbiWord" is derived from the root of the Spanish word " abierto ", meaning "open".
 AbiWord was originally started by SourceGear Corporation as the first part of a proposed AbiSuite but was adopted by open source developers after SourceGear changed its business focus and ceased development. It now runs on Linux, ReactOS, Solaris, AmigaOS 4.0 (through its Cygwin X11 engine), MeeGo (on the Nokia N9 smartphone), Maemo (on the Nokia N810), QNX and other operating systems. Development of a version for Microsoft Windows ended due to lack of maintainers (the latest released versions are 2.8.6 and 2.9.4 beta).
 The macOS port has remained on version 2.4 since 2005, although the current version does run non-natively on macOS through XQuartz.
 AbiWord is part of the AbiSource project which develops a number of office-related technologies.
@@ -16,7 +16,7 @@ AbiWord generally works similarly to classic versions (pre-Office 2007) of Micro
 ## Collaboration
 AbiWord allows users to share and collaborate on documents in a similar manner to Google Docs, using a system known as GOCollab. Users can collaborate using a varitety of different protocols including TCP and XMPP, and formerly over AbiCollab.net, a web based service that facilitated collaboration between users.
 ## File formats
-AbiWord comes with several import and export filters providing partial support for such formats as HTML, Microsoft Word (.doc), Office Open XML (.docx), OpenDocument Text (.odt), Rich Text Format (.rtf), and text documents (.txt). LaTeX is supported for export only. Plug-in filters are available to deal with many other formats, notably WordPerfect documents. The native file format, .abw, uses XML, so as to mitigate vendor lock-in concerns with respect to interoperability and digital archiving.
+AbiWord comes with several import and export filters providing partial support for such formats as HTML, Microsoft Word (.doc), Office Open XML (.docx), OpenDocument Text (.odt), Rich Text Format (.rtf), and text documents (.txt). LaTeX is supported for export only. Plug-in filters are available to deal with many other formats, notably WordPerfect documents. The native file format,.abw, uses XML, so as to mitigate vendor lock-in concerns with respect to interoperability and digital archiving.
 ## Grammar checking
 The AbiWord project includes a US English-only grammar checking plugin using Link Grammar. AbiWord had grammar checking before any other open source word processor.
 Version 0.7.0 – May 19th, 1999 – first binary release.

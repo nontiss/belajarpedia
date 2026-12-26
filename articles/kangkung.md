@@ -2,7 +2,7 @@
 title: Kangkung
 category: Sayuran daun
 summary: adalah tumbuhan yang termasuk jenis sayur-sayuran dan dibudidayakan sebagai tanaman hortikultura. Selain itu, kangkung juga dapat tumbuh liar di rawa-rawa, bahkan dianggap gulma karena pertumbuhannya yang cepat.
-tags: sayuran daun, ipomoea, kangkung
+tags: ipomoea, kangkung
 ---
 
 adalah tumbuhan yang termasuk jenis sayur-sayuran dan dibudidayakan sebagai tanaman hortikultura. Selain itu, kangkung juga dapat tumbuh liar di rawa-rawa, bahkan dianggap gulma karena pertumbuhannya yang cepat. Kangkung banyak dijual di pasar-pasar. Kangkung banyak terdapat di kawasan Asia. Negeri asalnya tidak diketahui dan merupakan tumbuhan yang dapat dijumpai hampir di mana-mana terutama di kawasan berair.
@@ -15,7 +15,7 @@ Jenis kedua adalah dengan daun sempit memanjang (kangkung tanah atau kangkung da
 Kangkung yang dibudidayakan terbagi ke dalam empat kelompok kultivar. Kangkung sawah (kelompok Lowland) adalah kelompok yang paling dikenal, tumbuh liar di rawa-rawa dangkal dan areal sawah yang terbengkalai. Kangkung jenis ini banyak dikonsumsi secara tradisional.
 Kelompok berikutnya adalah kangkung darat atau kelompok Alba, pernah dikenal sebagai Ipomoea reptans Poir. Namun, nama ini sekarang dianggap tidak valid. Kangkung darat berdaun lebih sempit dan lebih adaptif pada lahan kering, sehingga dapat ditanam di tegalan atau bahkan kebun. Kangkung darat lebih mudah dibudidayakan.
 Kelompok ketiga adalah kangkung berdaun keunguan atau kelompok Rubra. Kelompok ini daun dan bunganya memiliki warna merah atau ungu, berdaun agak lebar. Kangkung jenis ini juga adaptif pada lahan kering.
-Kelompok terakhir adalah kangkung kering atau kelompok Upland, dikenal dalam bahasa Kanton sebagai hon ngung choi . Menurut Rahmad Hidayatulloh Permana kangkung kering merupakan hasil samping dari usaha pertanian produksi biji kangkung. Petani yang membudidayakan kakung hanya untuk mendapatkan biji dari buah kangkung akan menghasilkan kangung kering. Kangkung kering itu sering menjadi limbah karena tidak dimanfaatkan secara maksimal, padahal dapat dijadikan sebagai alternatif hijauan pakan ternak.
+Kelompok terakhir adalah kangkung kering atau kelompok Upland, dikenal dalam bahasa Kanton sebagai hon ngung choi. Menurut Rahmad Hidayatulloh Permana kangkung kering merupakan hasil samping dari usaha pertanian produksi biji kangkung. Petani yang membudidayakan kakung hanya untuk mendapatkan biji dari buah kangkung akan menghasilkan kangung kering. Kangkung kering itu sering menjadi limbah karena tidak dimanfaatkan secara maksimal, padahal dapat dijadikan sebagai alternatif hijauan pakan ternak.
 ## Produksi
 Ada dua jenis cara budidaya kangkung, yaitu secara kering dan basah. Dalam keduanya, sejumlah besar bahan organik (kompos) dan air diperlukan agar tanaman ini dapat tumbuh dengan subur.
 Dalam penanaman kering, kangkung ditanam pada jarak 5 inci pada batas dan ditunjang dengan kayu sangga. Kangkung dapat ditanam dari biji benih atau keratan akar. Ia sering ditanam pada semaian sebelum dipindahkan di kebun. Daun kangkung dapat dipanen setelah 6 minggu ia ditanam.

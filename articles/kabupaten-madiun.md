@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Madiun
 category: Kabupaten Madiun
-summary: Kabupaten Madiun ( translit. Madhiyun ; pengucapan bahasa Jawa: [maˈɖijʊn]) adalah sebuah wilayah kabupaten yang terletak di Provinsi Jawa Timur, Indonesia.
-tags: kabupaten madiun, kabupaten di jawa timur, kabupaten di indonesia, kabupaten, madiun
+summary: Kabupaten Madiun (translit. Madhiyun; pengucapan bahasa Jawa: [maˈɖijʊn]) adalah sebuah wilayah kabupaten yang terletak di Provinsi Jawa Timur, Indonesia.
+tags: kabupaten di jawa timur, kabupaten di indonesia, kabupaten, madiun
 ---
 
-Kabupaten Madiun ( translit. Madhiyun ; pengucapan bahasa Jawa: [maˈɖijʊn]) adalah sebuah wilayah kabupaten yang terletak di Provinsi Jawa Timur, Indonesia. Ibu kota kabupaten ini terletak di Caruban sesuai dengan Peraturan Pemerintah Nomor 3 Tahun 2019. Sebagian gedung-gedung pemerintahan sudah berada di wilayah Caruban yang merupakan bagian dari Kecamatan Mejayan. Jumlah penduduk kabupaten ini pada akhir tahun 2024 sebanyak 737.875 jiwa.
+Kabupaten Madiun (translit. Madhiyun; pengucapan bahasa Jawa: [maˈɖijʊn]) adalah sebuah wilayah kabupaten yang terletak di Provinsi Jawa Timur, Indonesia. Ibu kota kabupaten ini terletak di Caruban sesuai dengan Peraturan Pemerintah Nomor 3 Tahun 2019. Sebagian gedung-gedung pemerintahan sudah berada di wilayah Caruban yang merupakan bagian dari Kecamatan Mejayan. Jumlah penduduk kabupaten ini pada akhir tahun 2024 sebanyak 737.875 jiwa.
 Kabupaten Madiun dilintasi jalur utama Surabaya-Yogyakarta dengan kode Jalan Nasional Rute 17 dari Kota Surabaya hingga Kecamatan Mejayan dan Jalan Nasional Rute 32 dari Kecamatan Mejayan hingga Kecamatan Madiun. Kabupaten ini juga dilintasi jalur kereta api lintas selatan dan tengah Pulau Jawa. Wilayah yang dilintasi termasuk wilayah Caruban, Saradan, Dolopo, Dagangan dan Balerejo.
 Kabupaten Madiun terdiri atas 15 kecamatan, yang terbagi dalam 206 terdiri dari 198 desa dan 8 kelurahan. Bahasa yang digunakan dalam kehidupan sehari-hari penduduk Kabupaten Madiun yakni menggunakan Bahasa Jawa dengan Dialek Madiun.
 ## Sejarah
@@ -37,7 +37,7 @@ Kabupaten Madiun dilintasi jalur utama Surabaya-Yogyakarta dengan kode Jalan Nas
 ## Angkutan Kereta Api
 Kabupaten Madiun juga dilintasi jalur kereta api lintas selatan Pulau Jawa Daerah Operasi VII Madiun yang dilayani di Stasiun Caruban dan beberapa stasiun kecil seperti Stasiun Babadan dan Stasiun Saradan.
 ## Angkutan Kereta api nonaktif
-Kabupaten madiun juga punya rel kereta api nonaktif Jalur Kereta api Madiun–Ponorogo–Slahung berikut adalah stasiun stasiun non di Kabupaten Madiun :
+Kabupaten madiun juga punya rel kereta api nonaktif Jalur Kereta api Madiun–Ponorogo–Slahung berikut adalah stasiun stasiun non di Kabupaten Madiun:
 - Stasiun Pagotan
 - Stasiun Kanigoro
 - Stasiun Dolopo

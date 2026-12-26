@@ -1,11 +1,11 @@
 ---
 title: The Clash of Triton
 category: SpongeBob SquarePants
-summary: The Clash of Triton , juga dikenal dengan nama Neptune's Party , adalah episode ke-26 dari musim keenam dan episode ke-126 dari keseluruhan seri animasi Amerika SpongeBob SquarePants .
-tags: spongebob squarepants, episode spongebob squarepants, episode televisi tahun 2010, clash, triton
+summary: The Clash of Triton, juga dikenal dengan nama Neptune's Party, adalah episode ke-26 dari musim keenam dan episode ke-126 dari keseluruhan seri animasi Amerika SpongeBob SquarePants.
+tags: episode spongebob squarepants, episode televisi tahun 2010, clash, triton
 ---
 
-The Clash of Triton , juga dikenal dengan nama Neptune's Party , adalah episode ke-26 dari musim keenam dan episode ke-126 dari keseluruhan seri animasi Amerika SpongeBob SquarePants . Episode ini pertama kali ditayangkan di Nickelodeon di Amerika Serikat pada 5 July 2010.
+The Clash of Triton, juga dikenal dengan nama Neptune's Party, adalah episode ke-26 dari musim keenam dan episode ke-126 dari keseluruhan seri animasi Amerika SpongeBob SquarePants. Episode ini pertama kali ditayangkan di Nickelodeon di Amerika Serikat pada 5 July 2010.
 Dalam episode ini, Raja Neptunus ingin merayakan ulang tahunnya yang ke 5.000 di Krusty Krab, tetapi dia merindukan anaknya yang dia kurung, Triton. Untuk membahagiakan Neptunus, SpongeBob pergi untuk mencari Triton dan membawanya ke pesta.
 Episode ini ditulis oleh Casey Alexander, Zeus Cervas, Aaron Springer, Steven Banks, dan Paul Tibbitt, dan disutradarai oleh Andrew Overtoom dan Alan Smart. Episode ini berisi bintang tamu yaitu John O'Hurley, Victoria Beckham, dan Sebastian Bach. Ketika ditayangkan, episode ini ditonton 5,2 juta penonton, dan mendapat ulasan positif.
 ## Produksi

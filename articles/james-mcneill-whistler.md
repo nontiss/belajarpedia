@@ -1,11 +1,11 @@
 ---
 title: James McNeill Whistler
 category: Pelukis Amerika Serikat
-summary: James Abbott McNeill Whistler atau James Whistler ( ) adalah seorang pelukis terkenal dari Massachusetts, Amerika Serikat. Sebagian besar karya lukisannya dihasilkan di Eropa. Pada tahun 1842 ia bersama keluarganya pindah ke St.
-tags: pelukis amerika serikat, james, mcneill, whistler
+summary: James Abbott McNeill Whistler atau James Whistler adalah seorang pelukis terkenal dari Massachusetts, Amerika Serikat. Sebagian besar karya lukisannya dihasilkan di Eropa. Pada tahun 1842 ia bersama keluarganya pindah ke St.
+tags: james, mcneill, whistler
 ---
 
-James Abbott McNeill Whistler atau James Whistler ( ) adalah seorang pelukis terkenal dari Massachusetts, Amerika Serikat. Sebagian besar karya lukisannya dihasilkan di Eropa. Pada tahun 1842 ia bersama keluarganya pindah ke St. Petersburg, Rusia, ketika ayahnya bekerja menjadi pekerja konstruksi rel kereta api. Whistler kembali ke Amerika Serikat pada tahun 1849 dan mencoba masuk ke akademi militer di West Point, tetapi ditolak. Lalu pada tahun 1844 ia memutuskan untuk pergi ke Eropa untuk mendalami seni rupa walaupun ditentang oleh keluarganya. Sampai akhir hayatnya Whistler tinggal dan hidup di Eropa.
+James Abbott McNeill Whistler atau James Whistler adalah seorang pelukis terkenal dari Massachusetts, Amerika Serikat. Sebagian besar karya lukisannya dihasilkan di Eropa. Pada tahun 1842 ia bersama keluarganya pindah ke St. Petersburg, Rusia, ketika ayahnya bekerja menjadi pekerja konstruksi rel kereta api. Whistler kembali ke Amerika Serikat pada tahun 1849 dan mencoba masuk ke akademi militer di West Point, tetapi ditolak. Lalu pada tahun 1844 ia memutuskan untuk pergi ke Eropa untuk mendalami seni rupa walaupun ditentang oleh keluarganya. Sampai akhir hayatnya Whistler tinggal dan hidup di Eropa.
 Karya terbaik Whistler yang sangat dikenal adalah Arrangement in Gray and Black: Portrait of the Artist's Mother atau Whistler's Mother (lukisan ibunya). Lukisan ini saat ini berada di Musée d'Orsay di Paris.
 ## Biografi
 Whistler lahir di Lowell, Massachusetts, tahun 1834. Whistler pertama kali diperkenalkan tentang seni oleh saudara iparnya, Francis Haden, yang adalah seorang fisikawan sekaligus seniman berbakat. Haden mengajak Whistler untuk mengunjungi koleksi-koleksi seni dan juga memberinya seperangkat cat dan palet. Whistler pernah dilukis oleh Sir William Boxall tahun 1848, ia menganggap lukisannya sangat mirip dirinya, permukaannya lembut, dan tampak begitu kaya. ia mulai mengumpulkan buku-buku tentang seni. Dari situlah, saat ia umur 15, antusiasmenya pada seni berkembang. Namun sepeninggalan ayahnya, karier dan masa depannya terhadap senipun menjadi kian suram.

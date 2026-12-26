@@ -2,7 +2,7 @@
 title: Sabhaparwa
 category: Kitab Mahabharata
 summary: Sabhaparwa adalah buku kedua Mahabharata. Buku ini menceritakan alasan mengapa sang Pandawa Lima ketika diasingkan dan harus masuk ke hutan serta tinggal di sana selama 12 tahun dan menyamar selama 1 tahun.
-tags: kitab mahabharata, sabhaparwa
+tags: sabhaparwa
 ---
 
 Sabhaparwa adalah buku kedua Mahabharata. Buku ini menceritakan alasan mengapa sang Pandawa Lima ketika diasingkan dan harus masuk ke hutan serta tinggal di sana selama 12 tahun dan menyamar selama 1 tahun. Di dalam buku ini diceritakan bagaimana mereka berjudi dan kalah dari Duryodana.
@@ -31,6 +31,6 @@ Sebagai kaum ksatria, Pandawa tidak menolak undangan Duryodana untuk yang kedua 
 ## Sabhaparwa di Indonesia
 Kitab Sabhaparwa juga dikenal dalam khazanah Sastra Jawa Kuno.
 ## Bacaan lebih lanjut
-- Sabhaparwa , ditulis oleh Krishna Dwaipayana Wyasa , buku kedua dari seri Astadasaparwa kitab Mahābhārata .
+- Sabhaparwa, ditulis oleh Krishna Dwaipayana Wyasa, buku kedua dari seri Astadasaparwa kitab Mahābhārata.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sabhaparwa

@@ -1,13 +1,13 @@
 ---
 title: Ulupi
 category: Tokoh Mahabharata
-summary: Ulupi , dalam wiracarita Mahabharata , merupakan salah satu istri Arjuna dari kaum naga. Ia adalah putri dari Korawya, seorang raja naga. Ia merupakan ibu bagi Irawan, salah satu putra Arjuna.
-tags: tokoh mahabharata, ulupi
+summary: Ulupi, dalam wiracarita Mahabharata, merupakan salah satu istri Arjuna dari kaum naga. Ia adalah putri dari Korawya, seorang raja naga. Ia merupakan ibu bagi Irawan, salah satu putra Arjuna.
+tags: ulupi
 ---
 
-Ulupi , dalam wiracarita Mahabharata , merupakan salah satu istri Arjuna dari kaum naga. Ia adalah putri dari Korawya, seorang raja naga. Ia merupakan ibu bagi Irawan, salah satu putra Arjuna. Tidak banyak yang diketahui tentang Ulupi dalam kitab Mahabharata . Ia terutama disebutkan dalam kitab bagian pertama, Adiparwa (bagian tentang pengembaraan Arjuna), lalu Aswamedhikaparwa (bagian tentang pertarungan antara Arjuna melawan Babruwahana—putra kandung Arjuna dengan Citrānggadā). Ia merupakan orang yang menghidupkan Arjuna setelah dibunuh oleh Babruwahana. Setelah menghidupkan Arjuna, Ulupi tinggal bersama keluarga Kuru di Hastinapura. Saat para Pandawa dan Dropadi memutuskan untuk melakukan perjalanan terakhir mereka, Ulupi kembali ke tempat asalnya di sungai Gangga.
+Ulupi, dalam wiracarita Mahabharata, merupakan salah satu istri Arjuna dari kaum naga. Ia adalah putri dari Korawya, seorang raja naga. Ia merupakan ibu bagi Irawan, salah satu putra Arjuna. Tidak banyak yang diketahui tentang Ulupi dalam kitab Mahabharata. Ia terutama disebutkan dalam kitab bagian pertama, Adiparwa (bagian tentang pengembaraan Arjuna), lalu Aswamedhikaparwa (bagian tentang pertarungan antara Arjuna melawan Babruwahana—putra kandung Arjuna dengan Citrānggadā). Ia merupakan orang yang menghidupkan Arjuna setelah dibunuh oleh Babruwahana. Setelah menghidupkan Arjuna, Ulupi tinggal bersama keluarga Kuru di Hastinapura. Saat para Pandawa dan Dropadi memutuskan untuk melakukan perjalanan terakhir mereka, Ulupi kembali ke tempat asalnya di sungai Gangga.
 ## Nama dan wujud
-Dalam bahasa Sanskerta, kata Ulupi secara harfiah berarti "muka yang memesona". Ulupi juga dikenal dengan sejumlah nama dalam kitab Mahabharata : Bujagatmaja, Bujagendrakanyaka, Bujagotama, Korawi, Korawyaduhita, Korawyakulanandini, Panaganandini, Panagasuta, Panagatmaja, Panageswarakanya, Panagi, dan Uragatmaja.
+Dalam bahasa Sanskerta, kata Ulupi secara harfiah berarti "muka yang memesona". Ulupi juga dikenal dengan sejumlah nama dalam kitab Mahabharata: Bujagatmaja, Bujagendrakanyaka, Bujagotama, Korawi, Korawyaduhita, Korawyakulanandini, Panaganandini, Panagasuta, Panagatmaja, Panageswarakanya, Panagi, dan Uragatmaja.
 Ulupi diceritakan berwujud sebagai Nagakanya (putri naga), separuh wanita dan separuh ular. Michael Mott dalam buku Caverns, Cauldrons, and Concealed Creatures menceritakan kembali bahwa Ulupi berwujud separuh reptil (hewan melata); bagian tubuhnya dari pinggang ke bawah berbentuk mirip ular atau buaya.
 ## Riwayat
 Dalam Mahabharata disebutkan bahwa Ulupi merupakan putri Korawya, keturunan naga yang berwujud separuh manusia separuh ular. Ayahnya menguasai kerajaan naga di kedalaman air sungai Gangga. Ulupi merupakan seorang petarung yang cakap.

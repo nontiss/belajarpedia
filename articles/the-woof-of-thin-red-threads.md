@@ -65,7 +65,7 @@ Nolan knew that Martin had suddenly fallen. "What -- " he began.
 Martin lay on the ground, clutching his left fore-arm just below the elbow with all the strength of his right hand. His lips were pursed ruefully. He did not seem to know what to do. He continued to stare at his arm.
 Then suddenly the bullets drove at them low and hard. The men flung themselves face down in the grass. Nolan lost all thought of his friend. Oddly enough, he felt somewhat like a man hiding under a bed, and he was just as sure that he could not raise his head high without being shot, as a man hiding under a bed is sure that he cannot raise his head without bumping it.
 A lieutenant was seated in the grass just behind him. He was in the careless and yet rigid pose of a man balancing a loaded plate on his knee at a picnic. He was talking in soothing, paternal tones.
-"Now don't get rattled. We're all right here. Just as safe as being in church. . . . They're all going high. Don't mind them. . . . Don't mind them. . . . They're all going high. We've got them rattled and they can't shoot straight. Don't mind them."
+"Now don't get rattled. We're all right here. Just as safe as being in church.... They're all going high. Don't mind them.... Don't mind them.... They're all going high. We've got them rattled and they can't shoot straight. Don't mind them."
 The sun burned down steadily from a pale sky upon the crackling woods and knolls and fields. From the roar of musketry, it might have been that the celestial heat was frying this part of the world.
 Nolan snuggled close to the grass.
 He watched a gray line of intrenchments, above which floated the veriest gossamer of smoke. A flag lolled on a staff behind it. The men in the trench volleyed whenever an American shell exploded near them. It was some kind of infantile defiance. Frequently a bullet came from the woods directly behind Nolan and his comrades. They thought at the time that these bullets were from the rifle of some incompetent soldier of their own side.
@@ -146,10 +146,10 @@ In the blue gloom of evening, in one of the fever tents, the two rows of still f
 "What regiment are you in?" said a feeble voice.
 "Twenty-ninth infantry," answered another voice.
 "Twenty-ninth! Why, the man on the other side of me is in the Twenty-ninth."
-"He is? . . . Hey there, partner, are you in the Twenty-ninth?"
+"He is?... Hey there, partner, are you in the Twenty-ninth?"
 A third voice merely answered wearily: "Martin, of C Company."
 "What? Jack, is that you?"
-"It's a part of me. . . . Who are you?"
+"It's a part of me.... Who are you?"
 "Grierson, you fat-head. I thought you were wounded."
 There was the noise of a man gulping a great drink of water, and at its conclusion Martin said, "I am."
 "Well, what you doin' in the fever place, then?"
@@ -162,6 +162,6 @@ A tangle of raw gold light shone on a side of the tent. Somewhere in the valley 
 "An' where's Ike Watkins?"
 "Well, he ain't dead, but he got shot through the lungs. They say he ain't got much show."
 Through the clouded odors of sickness and medicine rang the dauntless voice of the man in the corner:
-" . . . Long may it wave. . . ."
+"... Long may it wave...."
 
 Sumber: Wikisource Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikisource.org/wiki/The_Woof_of_Thin_Red_Threads

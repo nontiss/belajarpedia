@@ -1,11 +1,11 @@
 ---
 title: Wikijunior:Asia/Indonesia
 category: Buku pelajaran
-summary: Indonesia , resminya bernama Republik Indonesia , adalah negara yang terletak di Asia Tenggara. Indonesia terdiri dari 17.000 pulau-pulau, namun hanya 6.000 yang dihuni manusia. Indonesia adalah kepulauan terbesar di dunia.
+summary: Indonesia, resminya bernama Republik Indonesia, adalah negara yang terletak di Asia Tenggara. Indonesia terdiri dari 17.000 pulau-pulau, namun hanya 6.000 yang dihuni manusia. Indonesia adalah kepulauan terbesar di dunia.
 tags: wikijunior, indonesia
 ---
 
-Indonesia , resminya bernama Republik Indonesia , adalah negara yang terletak di Asia Tenggara. Indonesia terdiri dari 17.000 pulau-pulau, namun hanya 6.000 yang dihuni manusia. Indonesia adalah kepulauan terbesar di dunia. Presiden Indonesia saat ini adalah Joko Widodo. Ibu kota Indonesia adalah Jakarta (terletak di Jawa, salah satu pulau utama di Indonesia). Pulau utama di Indonesia yakni Sumatra, Jawa, Kalimantan, Bali, Sulawesi, pulau Nusa Tenggara, pulau Maluku, dan Papua Barat.
+Indonesia, resminya bernama Republik Indonesia, adalah negara yang terletak di Asia Tenggara. Indonesia terdiri dari 17.000 pulau-pulau, namun hanya 6.000 yang dihuni manusia. Indonesia adalah kepulauan terbesar di dunia. Presiden Indonesia saat ini adalah Joko Widodo. Ibu kota Indonesia adalah Jakarta (terletak di Jawa, salah satu pulau utama di Indonesia). Pulau utama di Indonesia yakni Sumatra, Jawa, Kalimantan, Bali, Sulawesi, pulau Nusa Tenggara, pulau Maluku, dan Papua Barat.
 VOC (Perusahaan Hindia Timur Belanda) memegang kekuasaan atas negara ini pada tahun 1602. Pada tahun 1945, perang berlangsung antara Indonesia dengan VOC. Pada tahun 1949, Indonesia meraih kemerdekaannya. Sukarno menjabat presiden dari tahun 1967 sampai 1998. The first fully free parliamentary election, since 1955, took place in 1999.
 Pada 2004, tsunami dahsyat menewaskan lebih dari 200.000 orang di Indonesia, mengurangi populasi Indonesia dengan signifikan. Tsunami tersebut juga terasa di negara-negara Asia Selatan dan sekitarnya. Negara tersebut antara lain Sri Lanka, India, Thailand, Maladewa, Somalia, Myanmar, Malaysia, Seychelles, dan masih banyak lagi.
 ## Di mana Indonesia?

@@ -2,14 +2,14 @@
 title: Sistem penglihatan
 category: Sistem penglihatan
 summary: Sistem penglihatan adalah bagian dari sistem indra yang membuat organisme mampu melihat. Sistem penglihatan menafsirkan informasi dari cahaya untuk mendirikan representasi dunia di sekeliling tubuh. Mata adalah alat utama sistem ini.
-tags: sistem penglihatan, sistem indra, otak, sistem, penglihatan
+tags: sistem indra, otak, sistem, penglihatan
 ---
 
 Sistem penglihatan adalah bagian dari sistem indra yang membuat organisme mampu melihat. Sistem penglihatan menafsirkan informasi dari cahaya untuk mendirikan representasi dunia di sekeliling tubuh. Mata adalah alat utama sistem ini.
 Sistem penglihatan melibatkan mata, struktur penunjang, dan nervus optik, traktus dan jaras.
 ## Struktur
 ## Mata
-Mata terdiri dari suatu lapisan luar keras yang transparan di anterior (kornea) dan opak di posterior (sklera). Sambungan antara keduanya disebut limbus . Otot-otot ekstraokular melekat pada sklera, sementara saraf optik meninggalkan sklera di posterior melalui lempeng kribiformis. Antara kornea di anterior dan lensa serta iris di posterior terdapat bilik mata anterior (depan). Di antara iris, lensa, korpus siliar terdapat bilik mata posterior. Di antara lensa dan retina terletak korpus vitreous. Lensa terletak di belakang iris dan disokong oleh serabut-serabut halus (zonula) yang terbentang di antara lensa dan korpus siliaris. Sudut iridokornea terletak di antara iris, kornea, dan korpus siliaris, merupakan tempat drainase akueous dari mata melalui jalinan trabekula. Suatu lapisan kaya pembuluh darah (koroid) melapisi segmen posterior mata dan memberi nutrisi pada permukaan dalam retina. Koroid dibentuk oleh arteriol, venula, dan anyaman kapiler berfenetrasi yang padat, melekat longgar ke sklera.
+Mata terdiri dari suatu lapisan luar keras yang transparan di anterior (kornea) dan opak di posterior (sklera). Sambungan antara keduanya disebut limbus. Otot-otot ekstraokular melekat pada sklera, sementara saraf optik meninggalkan sklera di posterior melalui lempeng kribiformis. Antara kornea di anterior dan lensa serta iris di posterior terdapat bilik mata anterior (depan). Di antara iris, lensa, korpus siliar terdapat bilik mata posterior. Di antara lensa dan retina terletak korpus vitreous. Lensa terletak di belakang iris dan disokong oleh serabut-serabut halus (zonula) yang terbentang di antara lensa dan korpus siliaris. Sudut iridokornea terletak di antara iris, kornea, dan korpus siliaris, merupakan tempat drainase akueous dari mata melalui jalinan trabekula. Suatu lapisan kaya pembuluh darah (koroid) melapisi segmen posterior mata dan memberi nutrisi pada permukaan dalam retina. Koroid dibentuk oleh arteriol, venula, dan anyaman kapiler berfenetrasi yang padat, melekat longgar ke sklera.
 ## Kornea
 Kornea berfungsi melindungi struktur intra okular yang tersusun oleh jaringan kolagen yang sangat teratur. Kontribusi kornea selain memiliki kemampuan untuk melindungi kerusakan jaringan mata bagian dalam, yang paling utama adalah membantu proses optik, serta memfokuskan gambar pada retina. Kornea merupakan salah satu media refraksi yang paling penting, selain humor akuos, lensa, dan vitreous. Kornea dipersarafi oleh nervus trigeminal (N. V) cabang oftalmika.
 ## Traktus dan Jaras Optikus

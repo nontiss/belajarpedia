@@ -2,7 +2,7 @@
 title: Yayasan KI
 category: Organisasi di Indonesia
 summary: Didirikan pada tahun 2012, Yayasan Kartoenbitjara Indonesia (Yayasan KI) adalah sebuah lembaga yang melakukan studi dan promosi masyarakat terbuka di Indonesia.
-tags: organisasi di indonesia, yayasan di indonesia, yayasan
+tags: yayasan di indonesia, yayasan
 ---
 
 Didirikan pada tahun 2012, Yayasan Kartoenbitjara Indonesia (Yayasan KI) adalah sebuah lembaga yang melakukan studi dan promosi masyarakat terbuka di Indonesia.
@@ -27,7 +27,7 @@ Ketua: Arie Syarifuddin
 Anggota: Tedi Nurmanto
 ## Program
 Beberapa program yang telah dijalankan pada era perdana Yayasan KI (2008), yaitu (1) Workshop Video: Kita Melihat, yang dikerjakan pada tahun 2009-2010; (2) Kerja Video Bersama Sukabumi - Cirebon pada tahun 2010; (3) Video Kita Melihat: Kejawanan, yang dikerjakan oleh Yahya Malik pada tahun 2010; (4) Seminar Infomobilisasi: 10 Taktik Mengubah Informasi Menjadi Tindakan, yang dikerjakan pada tahun 2011-2012.
-Pada tahun 2012, Yayasan KI mengerjakan Open Access Focus Progran, sebuah program jangka panjang untuk membangun dan mengembangkan akses terbuka, terutama di Indonesia. Program ini merupakan inisiatif Agustina Indah Purnama, seorang Guru Bimbingan dan Konseling di SMAK 5 PENABUR, Jakarta. Tahap awal program ini, yaitu infomobilisasi dengan merilis situs jurnal daring , Infoligen (sebelumnya, INFO.or.id) yang berfokus pada konsolidasi personal atau memperkuat kisah-kisah personal. Fokus ini merupakan salah satu taktik yang direalisasikan dari 10 taktik mengubah informasi menjadi tindakan.
+Pada tahun 2012, Yayasan KI mengerjakan Open Access Focus Progran, sebuah program jangka panjang untuk membangun dan mengembangkan akses terbuka, terutama di Indonesia. Program ini merupakan inisiatif Agustina Indah Purnama, seorang Guru Bimbingan dan Konseling di SMAK 5 PENABUR, Jakarta. Tahap awal program ini, yaitu infomobilisasi dengan merilis situs jurnal daring, Infoligen (sebelumnya, INFO.or.id) yang berfokus pada konsolidasi personal atau memperkuat kisah-kisah personal. Fokus ini merupakan salah satu taktik yang direalisasikan dari 10 taktik mengubah informasi menjadi tindakan.
 Pada tahun 2013, Yayasan KI merealisasikan Markets Edu untuk membangun dan mengembangkan sumber daya manusia yang berdampak pada pertumbuhan ekonomi. Markets Edu fokus dalam upaya-upaya meningkatkan kapasitas masyarakat untuk membangun bisnis (wirausaha), terutama mengupayakan akses UMKM atas layanan keuangan.
 Pada 2014, Infoligen diperbarui untuk menunjang kinerja yang lebih baik dan menarik bagi publik, terutama rentang usia 12 s.d. 33 tahun. Pembaruan tersebut, salah satunya mencakup kebijakan yang lebih transparan. Melalui Open Access Focus Program, Yayasan KI mempromosikan akses terbuka bagi masyarakat.
 

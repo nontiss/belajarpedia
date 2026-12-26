@@ -2,7 +2,7 @@
 title: Prasasti Yupa
 category: Benda cagar budaya di Indonesia
 summary: Prasasti Yupa adalah sebuah prasasti yang merupakan peninggalan dari Kerajaan Kutai. Terdapat tujuh buah yupa yang memuat prasasti, tetapi baru 4 yang berhasil dibaca dan diterjemahkan.
-tags: benda cagar budaya di indonesia, cagar budaya peringkat nasional, cagar budaya di jakarta, prasasti
+tags: cagar budaya peringkat nasional, cagar budaya di jakarta, prasasti
 ---
 
 Prasasti Yupa adalah sebuah prasasti yang merupakan peninggalan dari Kerajaan Kutai. Terdapat tujuh buah yupa yang memuat prasasti, tetapi baru 4 yang berhasil dibaca dan diterjemahkan. Prasasti ini menggunakan huruf Pallawa Pra-Nagari dan dalam bahasa Sanskerta, yang diperkirakan dari bentuk dan jenisnya berasal dari sekitar Abad ke-5 Masehi. Prasasti ini ditulis dalam bentuk puisi anustub.

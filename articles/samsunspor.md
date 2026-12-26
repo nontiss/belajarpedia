@@ -2,7 +2,7 @@
 title: Samsunspor
 category: Klub sepak bola Turki
 summary: Samsunspor Kulübü adalah sebuah klub olahraga profesional yang berbasis di kota pesisir Laut Hitam Samsun, Turki, yang didirikan pada tahun 1965, dan merupakan hasil dari penggabungan lima klub yaitu Samsun SK, 19 Mayis, Fener Genclik, Akın
-tags: klub sepak bola turki, samsunspor
+tags: samsunspor
 ---
 
 Samsunspor Kulübü adalah sebuah klub olahraga profesional yang berbasis di kota pesisir Laut Hitam Samsun, Turki, yang didirikan pada tahun 1965, dan merupakan hasil dari penggabungan lima klub yaitu Samsun SK, 19 Mayis, Fener Genclik, Akınspor dan Samsun Galatasaray Genclik.

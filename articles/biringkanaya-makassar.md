@@ -2,7 +2,7 @@
 title: Biringkanaya, Makassar
 category: Kecamatan di Kota Makassar
 summary: Biringkanaya (Makassar: ᨅᨗᨑᨗᨃᨊᨐ) adalah sebuah kecamatan di Kota Makassar, Sulawesi Selatan, Indonesia. Wilayah Kecamatan Biringkanaya berbatasan langsung dengan Kabupaten Maros. Kecamatan Biringkanaya terbagi menjadi 11 kelurahan.
-tags: kecamatan di kota makassar, biringkanaya, makassar
+tags: biringkanaya, makassar
 ---
 
 Biringkanaya (Makassar: ᨅᨗᨑᨗᨃᨊᨐ) adalah sebuah kecamatan di Kota Makassar, Sulawesi Selatan, Indonesia. Wilayah Kecamatan Biringkanaya berbatasan langsung dengan Kabupaten Maros. Kecamatan Biringkanaya terbagi menjadi 11 kelurahan.
@@ -24,7 +24,7 @@ Wilayah Kecamatan Biringkanaya terbagi menjadi 11 kelurahan berikut:
 - Kelurahan Sudiang Raya
 - Kelurahan Untia
 ## Kelurahan Untia
-Kelurahan Untia memiliki wilayah seluas 2,89 km 2 . Wilayahnya terbagi lagi menjadi lima rukun warga yang tersebar di dua jalan utama yaitu Jalan Sallodong dan Jalan Tol Ir. Sutami. Sebagian kecil wilayah Kelurahan Untia merupakan jalan setapak dan lorong-lorong sempit. Kelurahan Untia berbatasan langsung dengan Kabupaten Maros di bagian utara wilayahnya. Wilayah Kelurahan Untia dikembangkan sebagai kawasan permukiman penduduk, industri dan pariwisata.
+Kelurahan Untia memiliki wilayah seluas 2,89 km 2. Wilayahnya terbagi lagi menjadi lima rukun warga yang tersebar di dua jalan utama yaitu Jalan Sallodong dan Jalan Tol Ir. Sutami. Sebagian kecil wilayah Kelurahan Untia merupakan jalan setapak dan lorong-lorong sempit. Kelurahan Untia berbatasan langsung dengan Kabupaten Maros di bagian utara wilayahnya. Wilayah Kelurahan Untia dikembangkan sebagai kawasan permukiman penduduk, industri dan pariwisata.
 ## Geografi
 ## Bentang alam
 Wilayah Kecamatan Biringkanaya memiliki topografi yang berbentuk dataran rendah hingga dataran tinggi. Ketinggian daratannya antara 1-19 meter di atas permukaan laut. Kecamatan Biringkanaya merupakan salah satu kecamatan di Kota Makassar yang memiliki wilayah pesisir. Kecamatan Biringkanaya memiliki sedikit wilayah yang berupa dataran tinggi. Sementara sebagian besar wilayahnya merupakan dataran rendah.
@@ -36,7 +36,7 @@ Sumber daya alam yang ada di Kecamatan Biringkanaya mendukung kegiatan di sektor
 Pada tahun 2000, jumlah penduduk di Kecamatan Biringkanaya sebanyak 95.320 jiwa. Jumlah penduduknya kemudian meningkat menjadi sebanyak 118.633 pada tahun 2004. Sehingga selama periode 2000–2004 terjadi laju pertumbuhan penduduk sebesar 5,52%. Lalu pada tahun 2005, jumlah penduduk di Kecamatan Biringkanaya mengalami laju pertumbuhan sebesar 1% sehingga jumlahnya sebanyak 119.818 jiwa.
 Pada tahun 2019, Kecamatan Biringkanaya menjadi kecamatan dengan jumlah penduduk terbanyak di Kota Makassar. Jumlah penduduknya sebanyak 214.432 jiwa. Dari jumlah tersebut, sebanyak 107.100 jiwa berjenis kelamin laki-laki dan sebanyak 107.332 jiwa berjenis kelamin perempuan.
 ## Kepadatan penduduk
-Pada tahun 2006, Kecamatan Biringkanaya merupakan kecamatan dengan tingkat kepadatan penduduk yang terendah di Kota Makassar. Kepadatan penduduknya hanya sekitar 2.485 jiwa/km 2 .
+Pada tahun 2006, Kecamatan Biringkanaya merupakan kecamatan dengan tingkat kepadatan penduduk yang terendah di Kota Makassar. Kepadatan penduduknya hanya sekitar 2.485 jiwa/km 2.
 ## Jumlah rumah tangga dan anggotanya
 Pada tahun 2000, tercatat sebanyak 24.563 rumah tangga di Kecamatan Biringkanaya dengan rata-rata anggota rumah tangga sebanyak 3,91 orang. Lalu pada tahun 2004, jumlah rumah tangga di Kecamatan Biringkanaya bertambah menjadi 26.246 rumah tangga dengan anggota rumah tangga rata-rata sebanyak 4,52 orang. Kemudian pada tahun 2005, jumlah rumah tangga di Kecamatan Biringkanaya meningkat lagi menjadi 35.303 rumah tangga. Namun terjadi penurunan rata-rata jumlah anggota yaitu 3,39 orang tiap rumah tangga.
 ## Tata guna lahan

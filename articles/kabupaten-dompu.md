@@ -2,21 +2,21 @@
 title: Kabupaten Dompu
 category: Kabupaten Dompu
 summary: Kabupaten Dompu adalah sebuah kabupaten di bagian tengah Pulau Sumbawa, Provinsi Nusa Tenggara Barat, Indonesia. Ibukota kabupaten ini berada di kecamatan Dompu.
-tags: kabupaten dompu, kabupaten di nusa tenggara barat, kabupaten di indonesia, kabupaten, dompu
+tags: kabupaten di nusa tenggara barat, kabupaten di indonesia, kabupaten, dompu
 ---
 
-Kabupaten Dompu adalah sebuah kabupaten di bagian tengah Pulau Sumbawa, Provinsi Nusa Tenggara Barat, Indonesia. Ibukota kabupaten ini berada di kecamatan Dompu. Wilayahnya seluas 2.321,55 km2 dan jumlah penduduknya sebanyak 286.028 jiwa pada semester pertama tahun 2026). Kabupaten Dompu berbatasan dengan Kabupaten Sumbawa dan Teluk Saleh di sebelah Barat, Kabupaten Bima di sebelah Utara dan Timur serta Samudra Hindia di bagian Selatan.
+Kabupaten Dompu adalah sebuah kabupaten di bagian tengah Pulau Sumbawa, Provinsi Nusa Tenggara Barat, Indonesia. Ibukota kabupaten ini berada di kecamatan Dompu. Wilayahnya seluas 2.321,55 km2 dan jumlah penduduknya sebanyak 286.028 jiwa pada semester pertama tahun 2026. Kabupaten Dompu berbatasan dengan Kabupaten Sumbawa dan Teluk Saleh di sebelah Barat, Kabupaten Bima di sebelah Utara dan Timur serta Samudra Hindia di bagian Selatan.
 ## Pariwisata
 Di Dompu terdapat beberapa objek wisata terkenal seperti Gunung Tambora, Pulau Satonda, Padang Savana Doroncanga, dan Pantai Lakey. Pantai Lakey sering dijadikan lokasi kompetisi surfing internasional sedangkan Padang Savana Doroncanga merupakan savana yang sangat unik sehingga membuat orang luar menjulukinya Africa van Sumbawa.
 Dompu terkenal sebagai penghasil susu kuda liar dan madu. Selain itu Dompu saat ini Dompu juga dikenal sebagai daerah penghasil jagung dan sapi, dan kerbau yang dipasok untuk kebutuhan konsumsi maupun industri ke berbagai daerah. Dompu juga dikenal sebagai daerah yang kaya akan keragaman hayati maupun hewani seperti rusa Timor (maju ndere kala).
 ## Kebudayaan
 Budaya masyarakat Dompu tidak dapat dipisahkan dari masyarakat Bima karena masih dalam satu suku yaitu suku Mbojo, demikian juga bahasanya menggunakan bahasa Bima atau nggahi Mbojo. Bahasa yang dituturkan penduduk Dompu sebenarnya memiliki variasi dialek yang berbeda dengan bahasa yang dituturkan oleh masyarakat Bima. Namun perbedaan dialek ini belum pernah diteliti sehingga sering kali dianggap sama dengan dialek masyarakat Bima. Misalnya:
-- Jarimpi (Dompu) - Wide (Bima) : Bedhek
-- Kajarasa (Dompu) - Nadu (Bima) : Bayam
-- Kampaja (Dompu) - Panja (Bima) : Pepaya
-- Kalanggo (Dompu) - Bue (Bima) : Kacang panjang
+- Jarimpi (Dompu) - Wide (Bima): Bedhek
+- Kajarasa (Dompu) - Nadu (Bima): Bayam
+- Kampaja (Dompu) - Panja (Bima): Pepaya
+- Kalanggo (Dompu) - Bue (Bima): Kacang panjang
 - Karoro (Dompu) - Kampi (Bima): Karung
-- Tune (Dompu) - Muja (Bima) : Dulang
+- Tune (Dompu) - Muja (Bima): Dulang
 ## Tokoh Dompu
 Tokoh yang berasal dari Dompu antara lain adalah Muhammad Feisal Tamin, Burhanuddin Magenda, dan beberapa lagi yang mempunyai tempat dalam pergulatan Nasional, bahkan internasional. Salah seorang gelandang Timnas Australia bernama Massimo Luongo, memiliki darah Dompu dari ibunya. Dompu juga merupakan daerah asal Syaikh Subuh bin Ismail, ayah dari Syaikh Abdul Ghani Bima Al-Jawi. Syaikh Abdul Ghani adalah guru dari Syaikh Nawawi Al-Bantani Al Jawi.
 Dompu adalah salah satu daerah di Indonesia yang mengklaim asal-usul dan makam Gajah Mada. Legenda tentang Gajah Mada sangat akrab di kalangan masyarakat asli Dompu bahkan sebuah makam di Kecamatan Hu'u dipercaya sebagai makam Gajah Mada. Namun legenda dan klaim ini sama sekali belum pernah diteliti oleh pihak luar.
@@ -44,7 +44,7 @@ Ketinggian tempat dari permukaan air laut merupakan faktor yang perlu diperhatik
 - Ketinggian di atas 1.000 m dpl seluas 17.790 ha (7,65%)
 Dari data tersebut di atas terlihat bahwa wilayah Kabupaten Dompu terbesar berada pada ketinggian 100–500 m dpl, menyebar pada masing-masing kecamatan.
 ## Iklim
-Kabupaten Dompu termasuk daerah yang beriklim tropis basah dan kering ( Aw ) dengan musim hujan rata-rata bulan November sampai April setiap tahun, mempunyai tipe iklim D, E dan F (menurut Ferguson dan Smith). Pada musim kemarau, suhu udara relatif rendah (20 °C - 30 °C) pada siang hari dan di bawah 20 °C pada malam hari. Curah hujan di wilayah Kabupaten Dompu berkisar antara 900–1.400 mm per tahun dengan dengan jumlah hari hujan berkisar pada 60–120 hari hujan per tahun.
+Kabupaten Dompu termasuk daerah yang beriklim tropis basah dan kering (Aw) dengan musim hujan rata-rata bulan November sampai April setiap tahun, mempunyai tipe iklim D, E dan F (menurut Ferguson dan Smith). Pada musim kemarau, suhu udara relatif rendah (20 °C - 30 °C) pada siang hari dan di bawah 20 °C pada malam hari. Curah hujan di wilayah Kabupaten Dompu berkisar antara 900–1.400 mm per tahun dengan dengan jumlah hari hujan berkisar pada 60–120 hari hujan per tahun.
 ## Air Tanah
 Air cukup tersedia di Kabupaten Dompu. Persediaan air cukup untuk kebutuhan hidup sehari-hari dan untuk kebutuhan pengairan bagi daerah pertanian. Di Kabupaten Dompu terdapat 19 buah sungai besar dengan debit yang bervariasi. Pada musim hujan sering terjadi kebanjiran yang kadang-kadang merusak tanaman pertanian ataupun pemukiman penduduk. Selanjutnya disamping 19 buah sungai besar tersebut masih ada beberapa buah sungai kecil serta mata air yang berair sepanjang tahun sebagai sumber penghidupan masyarakat.
 ## Geologi

@@ -2,10 +2,10 @@
 title: Radar Banjarmasin
 category: Jawa Pos Group
 summary: Radar Banjarmasin adalah koran harian yang terbit di Kalimantan Selatan sejak 25 Januari 2001.
-tags: jawa pos group, surat kabar di kalimantan selatan, kota banjarbaru, radar, banjarmasin
+tags: surat kabar di kalimantan selatan, kota banjarbaru, radar, banjarmasin
 ---
 
-Radar Banjarmasin adalah koran harian yang terbit di Kalimantan Selatan sejak 25 Januari 2001. Radar Banjarmasin diterbitkan oleh PT Duta Banua Banjar , yang merupakan bagian dari jaringan media nasional Jawa Pos News Network dengan induk harian Jawa Pos . Saat ini, Radar Banjarmasin terbit setiap harinya dengan 16 halaman.
+Radar Banjarmasin adalah koran harian yang terbit di Kalimantan Selatan sejak 25 Januari 2001. Radar Banjarmasin diterbitkan oleh PT Duta Banua Banjar, yang merupakan bagian dari jaringan media nasional Jawa Pos News Network dengan induk harian Jawa Pos. Saat ini, Radar Banjarmasin terbit setiap harinya dengan 16 halaman.
 Radar Banjarmasin juga aktif menggelar kegiatan diskusi dan seminar lewat Radar Banjarmasin Forum. Di bidang sosial, Radar Banjarmasin bersama sejumlah pekerja sosial mendirikan Radar Banjar Peduli (RBP), lembaga nirlaba sosial, penanggulangan bencana dan penanganan kesehatan masyarakat secara gratis.
 ## Sejarah
 Saat memulai debut, Radar Banjarmasin belumlah bernama begitu. Tanggal 25 Januari 2001, koran ini beken dikenal publik sebagai Radar Banjar, tanpa masin. Para pencinta surat kabar, bahkan setelah 21 tahun berlalu, masih banyak menyebutnya begitu.
@@ -27,7 +27,7 @@ Dengan berbagai pertimbangan khusus, nama media akhirnya berevolusi. Radar Banja
 Adalah Dahlan Iskan, CEO Jawa Pos waktu itu, mampir ke Banjarmasin. Ia menggagas ide. Tentang sebuah nama. Radar Banjar dianggap terkesan pada kesukuan. “Kenapa tak dilengkapkan saja. Banjar menjadi Banjarmasin,” ucapnya.
 Sejak itu, tercetuslah nama yang hingga kini melekat; RADAR BANJARMASIN. Dengan tagline “Pelopor Inovasi Selalu Lebih Maju”.
 Itulah fase awal sejarah perjalanan Radar Banjarmasin dengan dinamika dan geliatnya.
-Bisnis media tak sekadar menjalankan fungsi keredaksian. Tetapi, harus ditopang kekuatan jaringan bisnis yang mumpuni . Realitas itu membuat perusahaan ini berbenah.
+Bisnis media tak sekadar menjalankan fungsi keredaksian. Tetapi, harus ditopang kekuatan jaringan bisnis yang mumpuni. Realitas itu membuat perusahaan ini berbenah.
 Fase berikut ini ditandai dengan perubahan manajemen. Sesuatu yang lumrah. Darah segar harus dipompa untuk melahirkan kreativitas dan inovasi. Menyeimbangkan idealisme dan kepentingan bisnis.
 Nakhoda Radar Banjarmasin berganti. H Suriansyah Achmad menjadi komandan kedua. Awalnya menjabat sebagai general manager, seiring pesatnya pertumbuhan perusahaan, jabatan berubah menjadi direktur, dan sejak beberapa tahun terakhir sebagai direktur utama, hingga sekarang.
 Tagline baru diusung. “Pelopor Inovasi Selalu Lebih Maju”, berganti menjadi “Paling Paham Soal Banua”. Segala informasi dan berita kelokalan menjadi prioritas. Halaman-halaman utama koran ini menyajikan isu dan dinamika kekinian yang terjadi di Banua. Menyasar semua sektor. Politik, hukum, peristiwa, pemerintahan, ekonomi, olahraga, sosial, seni-hiburan.

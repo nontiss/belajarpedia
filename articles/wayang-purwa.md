@@ -2,7 +2,7 @@
 title: Wayang purwa
 category: Wayang
 summary: Wayang purwa atau wayang kulit purwa adalah wayang Sepuh yang berasal dari Ponorogo yang masih eksis hingga saat ini. Kata P urwa (pertama) dipakai untuk membedakan wayang jenis ini dengan wayang kulit yang lainnya.
-tags: wayang, wayang kulit, kesenian jawa, purwa
+tags: wayang kulit, kesenian jawa, purwa
 ---
 
 Wayang purwa atau wayang kulit purwa adalah wayang Sepuh yang berasal dari Ponorogo yang masih eksis hingga saat ini. Kata P urwa (pertama) dipakai untuk membedakan wayang jenis ini dengan wayang kulit yang lainnya. Banyak jenis wayang kulit mulai dari Wayang Bali, Wayang Sasak, Wayang Banjar, Wayang Suluh, wayang wahyu, wayang sadat, wayang gedhog, wayang kancil, wayang pancasila dan sebagainya. Purwa berarti awal, wayang purwa diperkirakan mempunyai umur yang paling tua di antara wayang kulit lainnya.

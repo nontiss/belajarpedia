@@ -2,7 +2,7 @@
 title: Laporan keuangan
 category: Akuntansi
 summary: Laporan keuangan adalah catatan informasi keuangan dari suatu perusahaan pada suatu periode akuntansi. Keberadaan laporan keuangan dapat digunakan untuk menggambarkan kinerja perusahaan khususnya dalam bidang keuangan.
-tags: akuntansi, laporan keuangan, laporan, keuangan
+tags: laporan keuangan, laporan, keuangan
 ---
 
 Laporan keuangan adalah catatan informasi keuangan dari suatu perusahaan pada suatu periode akuntansi. Keberadaan laporan keuangan dapat digunakan untuk menggambarkan kinerja perusahaan khususnya dalam bidang keuangan. Secara sederhana, laporan keuangan merupakan laporan harta, utang, modal, pendapatan usaha, dan beban perusahaan. Dalam laporan keuangan dapat diakses kinerja perusahaan dari tahun ke tahun. Seperti melihat pertumbuhan dari jumlah ekuitas, aset, utang, seluruh aktivitas operasional penjualan, rincian pejualan, rincian beban, hingga laba bersihnya.

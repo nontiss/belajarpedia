@@ -1,11 +1,11 @@
 ---
 title: Fu Hao
 category: Artikel mengandung aksara Han
-summary: Fu Hao ( ; meninggal sek. tahun 1200 SM) atau Nyonya Hao , anumerta Mu Xin (母辛), dan kadang Nyonya Fu Hao , merupakan salah satu istri Raja Wu Ding dari Dinasti Shang dan, jarang terjadi pada masa itu, juga bekerja sebagai jenderal militer
-tags: artikel mengandung aksara han, bangsawan tiongkok, klerus abad ke-13 sm
+summary: Fu Hao (meninggal sek. tahun 1200 SM) atau Nyonya Hao, anumerta Mu Xin (母辛), dan kadang Nyonya Fu Hao, merupakan salah satu istri Raja Wu Ding dari Dinasti Shang dan, jarang terjadi pada masa itu, juga bekerja sebagai jenderal militer
+tags: bangsawan tiongkok, klerus abad ke-13 sm
 ---
 
-Fu Hao ( ; meninggal sek. tahun 1200 SM) atau Nyonya Hao , anumerta Mu Xin (母辛), dan kadang Nyonya Fu Hao , merupakan salah satu istri Raja Wu Ding dari Dinasti Shang dan, jarang terjadi pada masa itu, juga bekerja sebagai jenderal militer dan imam besar.
+Fu Hao (meninggal sek. tahun 1200 SM) atau Nyonya Hao, anumerta Mu Xin (母辛), dan kadang Nyonya Fu Hao, merupakan salah satu istri Raja Wu Ding dari Dinasti Shang dan, jarang terjadi pada masa itu, juga bekerja sebagai jenderal militer dan imam besar.
 Makamnya yang digali di Yinxu, utuh dengan harta bendanya seperti perunggu dan giok. Di dalam lubang itu bukti dari ruang kayu sepanjang 5 meter, 3.5 m lebar dan tinggi 1.3 m mengandung peti mati kayu pernis yang telah hancur.
 ## Biografi
 Tidak banyak yang diketahui dari kehidupan awal Fu Hao. Yang diketahui hanya bahwa Raja Wu Ding akan membina kesetiaan suku-suku tetangganya dengan menikahi seorang wanita dari masing-masing suku. Fu Hao (merupakan salah satu dari 60 istri raja) yang memasuki rumah tangga kerajaan melalui pernikahan seperti itu dan mengambil kesempatan dari masyarakat perbudakan semi-matriarkal yang naik derajatnya melalui beberapa tahap. Fu Hao dikenal oleh beberapa sarjana modern terutama dari prasasti pada artefak Tulang orakel Dinasti Shang yang digali di Yinxu.

@@ -2,20 +2,20 @@
 title: Ratana Sutta
 category: Kitab Buddhisme Theravada
 summary: Ratana Sutta adalah sebuah sutta dalam Kanon Pali yang terdiri dari tujuh belas ayat yang isinya adalah mengenai pujian terhadap sifat tiga ratana dalam ajaran Buddha, yaitu Buddha, Dhamma, dan Sangha.
-tags: kitab buddhisme theravada, ratana, sutta
+tags: ratana, sutta
 ---
 
 Ratana Sutta adalah sebuah sutta dalam Kanon Pali yang terdiri dari tujuh belas ayat yang isinya adalah mengenai pujian terhadap sifat tiga ratana dalam ajaran Buddha, yaitu Buddha, Dhamma, dan Sangha. Ratana Sutta dapat dijumpai pada Suttanipata (Snp 2.1) dan Khuddakapatha (Khp 7).
 ## Latar belakang
-( Penjelasan mengenai latar belakang sutra oleh Piyadassi Thera )
+( Penjelasan mengenai latar belakang sutra oleh Piyadassi Thera)
 Ketika itu, kota Vesali mengalami wabah kelaparan yang mengakibatkan banyak korban kematian bagi penduduknya terutama kaum miskin. Karena adanya mayat yang membusuk, makhluk jahat mulai bergentayangan di kota itu; yang kemudian diikuti dengan wabah campak. Mewabahnya ketiga jenis ketakutan ini: kelaparan, mahluk halus, dan campak mengakibatkan penduduk mencari bantuan kepada Sang Buddha yang saat itu sedang berada di Rajagaha.
 Diikuti dengan sejumlah besar Bhikkhu termasuk Yang Mulia Ananda, pengikut setiaNya, Sang Buddha datang ke kota Vesali. Tibanya Sang Buddha diikuti dengan hujan teramat lebat dan deras, yang menyapu semua mayat yang membusuk hingga udara menjadi jernih dan kota menjadi bersih.
 Setelahnya, Sang Buddha membabarkan Sutta Permata (Ratana Sutta) ini kepada Yang Mulia Ananda, dan memberikan perintah kepadanya mengenai bagaimana Ia harus berkeliling kota bersama penduduk Licchavi membaca Sutta sebagai tanda perlindungan bagi penduduk Vesali. Yang Mulia Ananda mengikuti perintah tersebut dan memercikkan air suci dari mangkuk Sang Buddha kepada penduduk kota. Oleh karena itu, semua makhluk jahat terusir dan wabah campak pun menyusut. Kemudian, Yang Mulia Ananda bersama penduduk Vesali kembali ke Balai Umum, tempat Sang Buddha dan pengikutnya berkumpul menanti kedatangannya. Di sana, Sang Buddha membacakan Sutta Permata tersebut kepada semua yang berkumpul.
 ## Isi
 Ratana Sutta berisi tentang pujian dan pembenaran kepada Tiga Permata, yaitu
-- Sang Buddha yang dipuji akan keunikannya karena tiada apa pun di alam semesta yang menyamainya (seperti bunyi ayat ke-3 Na no samaṁ atthi Tathāgatena ).
-- Dhamma yang merupakan ajaran yang mengajak kepada kebajikan dan menuntun kepada Nibbana (seperti bunyi ayat ke-12 Tathūpamaṁ dhammavaraṁ adesayi, nibbāna-gāmiṁ paramaṁ hitāya ).
-- Sangha yang merupakan tempat penyadar makhluk akan Empat Kesunyataan Mulia (seperti dalam ayat ke-8 Tathūpamaṁ sappurisaṁ vadāmi, yo ariya-saccāni avecca passati )
+- Sang Buddha yang dipuji akan keunikannya karena tiada apa pun di alam semesta yang menyamainya (seperti bunyi ayat ke-3 Na no samaṁ atthi Tathāgatena).
+- Dhamma yang merupakan ajaran yang mengajak kepada kebajikan dan menuntun kepada Nibbana (seperti bunyi ayat ke-12 Tathūpamaṁ dhammavaraṁ adesayi, nibbāna-gāmiṁ paramaṁ hitāya).
+- Sangha yang merupakan tempat penyadar makhluk akan Empat Kesunyataan Mulia (seperti dalam ayat ke-8 Tathūpamaṁ sappurisaṁ vadāmi, yo ariya-saccāni avecca passati)
 ## Ratana Sutta (versi bahasa Pali)
 1) Yānīdha bhūtāni samāgatāni, bhummāni vā yāni va antalikkhe;
 Sabbe va bhūtā sumanā bhavantu. Athopi sakkacca suṇantu bhāsitaṁ.

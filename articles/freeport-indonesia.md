@@ -2,7 +2,7 @@
 title: Freeport Indonesia
 category: MIND ID
 summary: PT Freeport Indonesia (PTFI) adalah sebuah perusahaan Indonesia yang berada di Mimika, Papua Tengah dan Gresik, Jawa Timur.
-tags: mind id, badan usaha milik daerah di papua, perusahaan pertambangan indonesia, freeport, indonesia
+tags: badan usaha milik daerah di papua, perusahaan pertambangan indonesia, freeport, indonesia
 ---
 
 PT Freeport Indonesia (PTFI) adalah sebuah perusahaan Indonesia yang berada di Mimika, Papua Tengah dan Gresik, Jawa Timur. Freeport Indonesia menambang dan memproses bijih menghasilkan konsentrat yang mengandung tembaga, emas dan perak di dataran tinggi terpencil di Pegunungan Sudirman, Mimika, Papua Tengah.
@@ -82,7 +82,7 @@ Pada 11 Januari 2017, Kementerian ESDM menerbitkan PP No. 1/2017 yang merupakan 
 - Perubahan ketentuan tentang divestasi saham sampai dengan 51 persen secara bertahap
 - Kewajiban pemegang Kontrak Karya (KK) untuk mengubah izinnya menjadi Izin Usaha Pertambangan Khusus (IUPK).
 Selanjutnya pada Januari hingga Agustus, pemerintah gencar melakukan renegosiasi antara Freeport McMoRan (FCX), pemilik 90,64 persen PTFI, dan pemerintah berlangsung untuk memastikan operasional PTFI dalam jangka panjang.
-Renegosiasi mencakup 4 hal yaitu divestasi 51 persen, kelanjutan operasi PTFI hingga 2041 melalui perubahan KK menjadi IUPK, Jaminan investasi jangka panjang terkait dengan perpajakan, Penerimaan Negara Bukan Pajak ( PNBP) dan jaminan regulasi Pembangunan smelter dengan deadline operasional pada 12 Januari 2022.
+Renegosiasi mencakup 4 hal yaitu divestasi 51 persen, kelanjutan operasi PTFI hingga 2041 melalui perubahan KK menjadi IUPK, Jaminan investasi jangka panjang terkait dengan perpajakan, Penerimaan Negara Bukan Pajak (PNBP) dan jaminan regulasi Pembangunan smelter dengan deadline operasional pada 12 Januari 2022.
 Usai renegosiasi, pada 18 April tahun yang sama dilakukan Memorandum of Understanding (MoU) antara FCX and pemerintah untuk memberikan jaminan KK akan tetap berlaku hingga ada IUPK yang disetujui bersama beserta jaminan stabilitas investasi.
 Belum sampai di situ, pada 27 Agustus di mana pemerintah dan FCX mencapai kesepahaman untuk PTFI mengubah Kontrak Karya (KK) ke IUPK dan mendapatkan jaminan operasi, pemerintah memberikan jaminan fiskal dan regulasi untuk operasional PTFI.
 Pada 27 agustus juga dicapai kesepakatan, PTFI akan membangun smelter dalam jangka waktu 5 tahun, FCX bersedia mengurangi kepemilikan saham di PTFI sehingga entitas Indonesia bisa memiliki 51 persen saham di PTFI, Setelah 4 butir diatas disepakati maka PTFI akan mendapatkan perpanjangan masa operasi 2x10 tahun hingga 2041
@@ -197,7 +197,7 @@ Kualitas pada titik penaatan SIRSAT dan 3 titik penaatan di laut telah memenuhi 
 Biaya pengelolaan dan pemantauan lingkungan 2012 sejumlah USD 101 juta dan terus meningkat dari tahun-tahun sebelumnya.
 ## Reklamasi
 Rencana reklamasi PTFI didasarkan pada rencana reklamasi 5 tahun PTFI yang telah disetujui oleh Kementerian Energi dan Sumber Daya Mineral.
-Pada tahun 2012, PTFI telah mereklamasi :
+Pada tahun 2012, PTFI telah mereklamasi:
 30,1 Ha area batuan penutup, sehingga total daerah tambang yang telah direklamasi seluas 291 hektare; 14,2 Ha area pengendapan pasir sisa tambang (SIRSAT) sehingga total daerah pengendapan yang telah direklamasi adalah seluas 659 hektare; 6,8 Ha daerah pesisir, sehingga total daerah pesisir yang telah direklamasi seluas 74 Ha. Menanam lebih dari 68.000 pohon bakau sebagai kelanjutan dari program 2004-2009.
 Melakukan kajian mengenai reklamasi SIRSAT dan pendirian plot demonstrasi di daerah deposit SIRSAT menunjukkan bahwa SIRSAT dapat direvegetasi dan ditanam ulang dengan tanaman-tanaman lokal hutan ataupun pertanian. Bahkan, rekolonisasi alami terjadi dengan cepat. Saat penmabngan telah selesai dilakukan, area pengendapan SIRSAT akan direklamasi dengan teknik yang sesuai yang ditetapkan melalui konsultasi dengan berbagai pemangku kepentingan, dengan mempertimbangkan dampak lingkungan dan sosial.
 Merkuri maupun Sianida tidak digunakan PTFI. PTFI menggunakan proses pengapungan untuk memisahkan mineral yang mengandung tembaga dan emas dari batuan serta tidak menghasilkan limbah bahan berbahaya dan beracun dalam proses utamanya.
@@ -223,7 +223,7 @@ Sebagai bagian dari program pelestarian lingkungan hidup, terutama flora dan fau
 ## Kontribusi Freeport Indonesia
 Sebagai mitra jangka panjang Indonesia yang memberikan kontribusi terhadap pertumbuhan ekonomi nasional dan komunitas lokal, Freeport Indonesia telah berinvestasi sebesar US$7,7 miliar dalam infrastruktur selama 45 tahun di Indonesia.
 Berdasarkan riset yang diadakan oleh Universitas Indonesia, sampai saat ini usaha PTFI mewakilkan 1,59% dari semua kegiatan ekonomi di Indonesia dengan 300.000 karyawan Indonesia dan keluarganya bergantung pada PTFI untuk kelangsungan hidup mereka. PTFI juga berkeinginan untuk terus berinvestasi dan menjadi bagian dari Indonesia untuk jangka waktu yang lama.
-Kontribusi dan peranan PT Freeport Indonesia bagi negara :
+Kontribusi dan peranan PT Freeport Indonesia bagi negara:
 - Menyediakan lapangan pekerjaan bagi sekitar 24.000 orang di Indonesia (karyawan PTFI terdiri dari 69,75% karyawan nasional; 28,05% karyawan Papua, serta 2,2% karyawan Asing).
 - Menanam Investasi > USD 8,5 Miliar untuk membangun infrastruktur perusahaan dan sosial di Papua, dengan rencana investasi-investasi yang signifikan pada masa datang.
 - PTFI telah membeli > USD 11,26 Miliar barang dan jasa domestik sejak 1992.

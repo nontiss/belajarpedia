@@ -2,7 +2,7 @@
 title: Foreign relations of Azerbaijan
 category: Foreign relations of Azerbaijan
 summary: The Republic of Azerbaijan is a member of the United Nations, the Non-Aligned Movement, the Organization for Security and Cooperation in Europe, NATO's Partnership for Peace, the Euro-Atlantic Partnership Council, the World Health Organizat
-tags: foreign relations of azerbaijan, foreign, relations, azerbaijan
+tags: foreign, relations, azerbaijan
 ---
 
 The Republic of Azerbaijan is a member of the United Nations, the Non-Aligned Movement, the Organization for Security and Cooperation in Europe, NATO's Partnership for Peace, the Euro-Atlantic Partnership Council, the World Health Organization, the European Bank for Reconstruction and Development; the Council of Europe, CFE Treaty, the Community of Democracies; the International Monetary Fund; and the World Bank.

@@ -2,7 +2,7 @@
 title: Bahasa Avesta
 category: Bahasa Avesta
 summary: Bahasa Avesta adalah sebuah bahasa kuno di Iran, dan masih berkerabat dekat dengan bahasa Sanskerta dan Persia. Bahasa ini dipergunakan untuk menulis kitab suci agama Zoroaster atau Majusi yaitu Zend Avesta dan Gatha.
-tags: bahasa avesta, rumpun bahasa iran timur, bahasa mati, bahasa, avesta
+tags: rumpun bahasa iran timur, bahasa mati, bahasa, avesta
 ---
 
 Bahasa Avesta adalah sebuah bahasa kuno di Iran, dan masih berkerabat dekat dengan bahasa Sanskerta dan Persia. Bahasa ini dipergunakan untuk menulis kitab suci agama Zoroaster atau Majusi yaitu Zend Avesta dan Gatha.
@@ -16,7 +16,7 @@ Vokal:
 Konsonan:
 - k g γ x xw č ǰ t d δ θ t̰ p b β f
 - ŋ ŋw ṇ ń n m y w r s z š ṣ̌ ž h
-Bunyi y dan w ditranskripsikan sebagai ii dan uu , meniru otografi bahasa Avesta oleh Dīn Dabireh. Huruf t̰ yang ditranskripsikan menunjukkan alofon tanpa pelepasan yang terdengar di akhir kata dan sebelum konsonan hambat tertentu.
+Bunyi y dan w ditranskripsikan sebagai ii dan uu, meniru otografi bahasa Avesta oleh Dīn Dabireh. Huruf t̰ yang ditranskripsikan menunjukkan alofon tanpa pelepasan yang terdengar di akhir kata dan sebelum konsonan hambat tertentu.
 ## Konsonan
 Menurut Beekes, dan masing-masing adalah alofon /θ/ dan /x/ (dalam bahasa Avesta Kuno).
 ## Vokal

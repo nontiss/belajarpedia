@@ -11,49 +11,49 @@ I have at length made up the purchase of books for you, as far as it can be done
 your friend and servant,
 ENCLOSURE
 livres sous den
-Dictionnaire de Trevoux. 5 vol. fol. , 5f12 . . . 28 - 0 - 0
+Dictionnaire de Trevoux. 5 vol. fol., 5f12... 28 - 0 - 0
 La Conquista di Mexico. De Solis. fol. 7f10.
-relieure 7f . . . . . . . . . . . . . . . . . . 14 - 10
+relieure 7f.................. 14 - 10
 Traite de morale et de bonheur. 12mo. 2 v. in 1. 2 - 8
-Wicquefort de l'Ambassadeur. 2. v. 4to. . . . . . 7 - 4
+Wicquefort de l'Ambassadeur. 2. v. 4to...... 7 - 4
 Burlamaqui. Principes du droit Politique 4to.
-3f12 relieure 2f5 . . . . . . . . . . . . . . . 5 - 17
+3f12 relieure 2f5............... 5 - 17
 Conquista de la China por el Tartaro por Palafox.
-12mo. . . . . . . . . . . . . . . . . . . . . . 3 -
-Code de l'humanite de Felice. 13. v. 4to. . . . . 104 - 0
+12mo...................... 3 -
+Code de l'humanite de Felice. 13. v. 4to..... 104 - 0
 13. first livrasons of the Encyclopedie 47. vols.
-4to. (being 48f less than subscription) . . . . 348 - 0
-14th. livraison of do. 4. v. 4to. . . . . . . . . 24 - 0
-Peyssonel . . . . . . . . . . . . . . . . . . . . 2 - 0
+4to. (being 48f less than subscription).... 348 - 0
+14th. livraison of do. 4. v. 4to......... 24 - 0
+Peyssonel.................... 2 - 0
 Bibliotheque physico-oeconomique. 4. v. 12mo.
-10f4. rel. 3f . . . . . . . . . . . . . . . . . 13 - 4
+10f4. rel. 3f................. 13 - 4
 Cultivateur Americain. 2. v. 8vo. 7f17. rel. 2f10. 10 - 7
 Mirabeau sur l'ordre des Cincinnati. 10f10. rel. 1f5
-(prohibited). . . . . . . . . . . . . . . . . . 11 - 15
+(prohibited).................. 11 - 15
 Coutumes Amglo-Normads de Houard. 4. v.
-4to. 40f rel. 10f . . . . . . . . . . . . . . . 50 - 0
-Memories sur l'Amerique 4 v. 4to. . . . . . . . . 24 - 0
+4to. 40f rel. 10f............... 50 - 0
+Memories sur l'Amerique 4 v. 4to......... 24 - 0
 Tott sur les Turcs. 4. v. in 2. 8vo. 10f. rel. 2f10 12 - 10
 Neckar sur l'Administration des Finances de
-France. 3. v. 12mo. 7f10 rel. 2f5 . . . . . . . 9 - 15
-le bon-sens. 12mo. 6f rel. 15s (prohibited). . . 6 - 15
+France. 3. v. 12mo. 7f10 rel. 2f5....... 9 - 15
+le bon-sens. 12mo. 6f rel. 15s (prohibited)... 6 - 15
 livres sous den
 Mably. Princess de morale.
-1. V. 12mo. . . . . 3 12 }
-etude de l'histoire 1. . 2 10 }
+1. V. 12mo..... 3 12 }
+etude de l'histoire 1.. 2 10 }
 maniere d'ecrire
-l'histoire 1. . . . 2 8 }
+l'histoire 1.... 2 8 }
 constitution
-d'Amerique 1. . . . 1 16 } relieure de
-sur l'histoire de II vols. ,
-France. 2. v. . . . 6 } 15s. 8f5 41 - 1
+d'Amerique 1.... 1 16 } relieure de
+sur l'histoire de II vols.,
+France. 2. v.... 6 } 15s. 8f5 41 - 1
 droit de l'Europe
-3.v. . . . . . . 7 10 }
-ordres des societies . . . 2 }
+3.v....... 7 10 }
+ordres des societies... 2 }
 principes des
-negotiations. . . . 2 10 }
-entretiens de Phocion . . 2 }
-des Romains . . . . . 2 10 }
+negotiations.... 2 10 }
+entretiens de Phocion.. 2 }
+des Romains..... 2 10 }
 32 16
 Wanting to complete Mably's works which I have
 not been able to procure
@@ -63,50 +63,50 @@ sur la Pologne.
 Chronologie des empires anciennes
 de la Combe. 5 - 0 - 0
 de l'histoire universelle
-de Hornot. . 1. v. 8vo.4f 4 - 0 - 0
+de Hornot.. 1. v. 8vo.4f 4 - 0 - 0
 de l'histoire universelle
-de Berlie. . 1.v. 8vo. 2f10 rel. 1f5 3 - 15
+de Berlie.. 1.v. 8vo. 2f10 rel. 1f5 3 - 15
 des empereurs Romains
-par Richer. . 2. v. 8vo. 8f rel. 2f10 10 - 10
-des Juifs . . . 1. v. 8vo. 3f10 rel. 1f5 4 - 15
+par Richer.. 2. v. 8vo. 8f rel. 2f10 10 - 10
+des Juifs... 1. v. 8vo. 3f10 rel. 1f5 4 - 15
 de l'histoire universelle
 par Du Fresnoy. 2. v. 8vo. 13f rel. 2f10 15 - 10
 de l'histoire du Nord.
-par La Combe .2. v. 8vo. 10f. rel. 2f10 12 - 10
+par La Combe.2. v. 8vo. 10f. rel. 2f10 12 - 10
 de France. par
-Henault. . . 3. v. 8vo. 12f. rel. 5f 15 - 15
+Henault... 3. v. 8vo. 12f. rel. 5f 15 - 15
 livres sous den
-Memories de Voltaire. 2. v. in 1. 2f10 rel. 15s. . 3 - 5 - 0
+Memories de Voltaire. 2. v. in 1. 2f10 rel. 15s.. 3 - 5 - 0
 Linnaei Philosophia Botanica. 1. v. 8vo. 7f rel. 1f5 8 - 5
-Genera plantarum 1. v. 8vo. 8f rel. 1f5 . . . . . 9 - 5
-Species plantarum. 4. v. 8vo. 32f rel. 5f . . . . 37 - 0
-Systema naturae 4. v. 8vo. 26f rel. 5f . . . . . . 31 - 0
-Clayton. Flora Virginica. 4to. 12f. rel. 2f10. . . . 14 - 10
+Genera plantarum 1. v. 8vo. 8f rel. 1f5..... 9 - 5
+Species plantarum. 4. v. 8vo. 32f rel. 5f.... 37 - 0
+Systema naturae 4. v. 8vo. 26f rel. 5f...... 31 - 0
+Clayton. Flora Virginica. 4to. 12f. rel. 2f10.... 14 - 10
 D'Albon sur l'interet de plusieurs nations. 4. v.
-12mo. 12f. rel. 3f.. . . . . . . . . . . . . . . . 15 - 0
+12mo. 12f. rel. 3f................. 15 - 0
 Systeme de la nature de Diderot. 3. v. 8vo. 21f
-(prohibited) . . . . . . . . . . . . . . . . . . . 21 - 0
+(prohibited)................... 21 - 0
 Coussin histoire Romaine.
 2.v.in 1. 12mo. }
 de Constantinople 8. v. in 10. } 16. vols.
 de l'empire de l'Occident 2. v. } 12mo. 36 - 0 - 0
 de l'eglise. 5. v. in 3. }
 Droit de la Nature. por Wolff. 6. v. 12mo. 15f rel.
-4f10 . . . . . . . . . . . . . . . . . . . . . . . 19 - 10
-Voyage de Paget 8vo. 3. v. in 1. . . . . . . . . . . 9
+4f10....................... 19 - 10
+Voyage de Paget 8vo. 3. v. in 1........... 9
 Mirabeau. Ami des hommes 5. v. 12mo. }
 Theorie de l'import 2. v. in 1. 12mo.} 12
 BUFFON. SUPPLEMENT II. 12. Oiseaux 17. 18.
-Mineraux 1. 2. 3. 4. . . . . . . . . . . . . . . . 24.
-Lettres de Pascal. 12mo. 2f. rel. 15s. . . . . . . . 2 - 15
-Le sage a la cour et le roi voiageur (prohibited). . 10 - 15
-Principles de legislation universelle 2. v. 8vo. . . 12 - 0
-Ordonnances de la Marine par Valin. 2. v. 4to. . . . 22
+Mineraux 1. 2. 3. 4................ 24.
+Lettres de Pascal. 12mo. 2f. rel. 15s........ 2 - 15
+Le sage a la cour et le roi voiageur (prohibited).. 10 - 15
+Principles de legislation universelle 2. v. 8vo... 12 - 0
+Ordonnances de la Marine par Valin. 2. v. 4to.... 22
 Diderot sur les sourds and muets } 12mo. 3f12. sur les } 4. v. 12mo. 13 - 7
 aveugles 3f. sur la nature 3f. }
 sur la morale 3f15 }
-Mariana's history of Spain II. v. 12mo.. . . . . . . 21
-2 trunks & packing paper . . . . . . . . . . . . . . 43 - 0
+Mariana's history of Spain II. v. 12mo........ 21
+2 trunks & packing paper.............. 43 - 0
 1154 - 13
 
 Sumber: Wikisource Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikisource.org/wiki/Letter_to_James_Madison_-_September_1,_1785

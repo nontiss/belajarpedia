@@ -2,7 +2,7 @@
 title: Arachnophobia
 category: Arachnids and humans
 summary: Arachnophobia is the fear of spiders and other arachnids, such as scorpions and ticks. Arachnophobia is a specific phobia and is one of the most common described anxiety disorders.
-tags: arachnids and humans, phobias, spiders and humans, arachnophobia
+tags: phobias, spiders and humans, arachnophobia
 ---
 
 Arachnophobia is the fear of spiders and other arachnids, such as scorpions and ticks. Arachnophobia is a specific phobia and is one of the most common described anxiety disorders. Others suggest that it is a cultural phenomenon that is most common in European societies.

@@ -1,11 +1,11 @@
 ---
 title: Henk Ngantung
 category: Gubernur Daerah Khusus Ibukota Jakarta
-summary: Hendrik Hermanus Joel "Henk" Ngantung ( ) adalah seorang pelukis dan politikus Indonesia keturunan Minahasa.
-tags: gubernur daerah khusus ibukota jakarta, pelukis indonesia, tokoh minahasa, ngantung
+summary: Hendrik Hermanus Joel "Henk" Ngantung adalah seorang pelukis dan politikus Indonesia keturunan Minahasa.
+tags: pelukis indonesia, tokoh minahasa, ngantung
 ---
 
-Hendrik Hermanus Joel "Henk" Ngantung ( ) adalah seorang pelukis dan politikus Indonesia keturunan Minahasa. Ia diangkat sebagai Wakil Gubernur Jakarta oleh Presiden Soekarno dan sempat menjabat sebagai Gubernur Jakarta antara tahun 1964 dan 1965. Ia adalah orang Katolik pertama yang memegang jabatan tersebut.
+Hendrik Hermanus Joel "Henk" Ngantung adalah seorang pelukis dan politikus Indonesia keturunan Minahasa. Ia diangkat sebagai Wakil Gubernur Jakarta oleh Presiden Soekarno dan sempat menjabat sebagai Gubernur Jakarta antara tahun 1964 dan 1965. Ia adalah orang Katolik pertama yang memegang jabatan tersebut.
 ## Karier
 ## Sebagai pelukis
 Sebelum menjadi Gubernur DKI Jakarta, Henk dikenal sebagai pelukis tanpa pendidikan formal atau disebut seniman sketsa otodidak. Pada usia 13 tahun ia belajar pada E. Katoppo dan menggelar pameran tunggal di Manado pada usia 14 tahun. Pada 1937 Henk pindah ke Bandung dan belajar melukis pada pelukis Austria, Prof. Rudolf Wenghart dan Prof. Wolf Schoemaker. Pada 1940 Henk pindah ke Batavia dan bergabung dalam Bataviasche Bond van Kunstkringen (Batavia Association of Art Circle) dan pada masa pendudukan Jepang aktif di Keimin Bunka Shidōsho. Pada dasawarsa 50-60-an peran Henk
@@ -24,7 +24,7 @@ Henk beristrikan Hetty Evelyn "Evie" Ngantung Mamesah. Pernikahan mereka dikarun
 ## Karya
 Henk Ngantung pernah membuat sketsa patung yang disebut Tugu Selamat Datang. Dalam sketsanya, Ngantung menggambarkan sepasang pria dan wanita yang sedang melambaikan tangan dan kini berada di bundaran Hotel Indonesia. Patung ini dibuat dalam rangka menyambut Asian Games 1962 di Jakarta.
 Ide pembuatan patung ini berasal dari Presiden Soekarno dan desain awalnya dikerjakan oleh Henk Ngantung yang pada saat itu merupakan wakil Gubernur DKI Jakarta. Henk juga membuat sketsa lambang DKI Jakarta dan lambang Kostrad
-- Judul : "Memanah"
-- Judul : “Ibu dan Anak” yang merupakan hasil karya terakhirnya.
+- Judul: "Memanah"
+- Judul: “Ibu dan Anak” yang merupakan hasil karya terakhirnya.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Henk_Ngantung

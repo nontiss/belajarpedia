@@ -1,11 +1,11 @@
 ---
 title: Ferdinand de Lesseps
 category: Tokoh Prancis
-summary: Ferdinand Marie, vicomte de Lesseps ( ) merupakan tokoh pembuat Terusan Suez yang lahir dari keluarga yang terkenal pengabdiannya pada negara. Tidak heran kalau de Lesseps pun disekolahkan dengan biaya negara.
-tags: tokoh prancis, tokoh dari kota di île-de-france, pemakaman père-lachaise, ferdinand, lesseps
+summary: Ferdinand Marie, vicomte de Lesseps merupakan tokoh pembuat Terusan Suez yang lahir dari keluarga yang terkenal pengabdiannya pada negara. Tidak heran kalau de Lesseps pun disekolahkan dengan biaya negara.
+tags: tokoh dari kota di île-de-france, pemakaman père-lachaise, ferdinand, lesseps
 ---
 
-Ferdinand Marie, vicomte de Lesseps ( ) merupakan tokoh pembuat Terusan Suez yang lahir dari keluarga yang terkenal pengabdiannya pada negara. Tidak heran kalau de Lesseps pun disekolahkan dengan biaya negara. Selepas pendidikan di usia 18 tahun, ia belajar bahasa selama 2 tahun, dalam rangka mempersiapkan karier diplomatiknya.
+Ferdinand Marie, vicomte de Lesseps merupakan tokoh pembuat Terusan Suez yang lahir dari keluarga yang terkenal pengabdiannya pada negara. Tidak heran kalau de Lesseps pun disekolahkan dengan biaya negara. Selepas pendidikan di usia 18 tahun, ia belajar bahasa selama 2 tahun, dalam rangka mempersiapkan karier diplomatiknya.
 Di saat Prancis sedang melakukan ekspansi ke daerah-daerah Afrika Utara, awalnya de Lesseps ditempatkan di Lisabon, kemudian Tunisia lalu Aljazair. Dari Aljazair ia ditempatkan sebagai konsul di Mesir antara 1833-1837. Di sana ia banyak belajar pengetahuan bahasa maupun dialeknya. Kemudian ditunjuk menjadi duta besar di Madrid. Setelah itu karier politiknya berantakan akibat banyaknya intrik.
 Kemudian ia memilih menjadi petani. Untuk mengarahkan Laut Tengah ke arah Laut Merah, memang sudah lama menjadi bahan pemikiran sejak zaman pemerintahan Ramses II.
 ## Pembuatan Terusan Suez

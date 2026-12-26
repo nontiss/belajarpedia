@@ -2,7 +2,7 @@
 title: Ngayau
 category: Dayak
 summary: Ngayau (Proto-Austronesia: *ŋayaw) atau kayau adalah ritual perburuan kepala musuh yang dilakukan oleh masyarakat suku Dayak di Pulau Kalimantan.
-tags: dayak, ngayau
+tags: ngayau
 ---
 
 Ngayau (Proto-Austronesia: *ŋayaw) atau kayau adalah ritual perburuan kepala musuh yang dilakukan oleh masyarakat suku Dayak di Pulau Kalimantan. Persepsi paling populer mengenai ngayau berasal dari buku karya Carl Bock, The Head Hunters of Borneo (1882). Karya yang diterbitkan di Inggris ini berkontribusi signifikan terhadap terbentuknya citra suku Dayak sebagai pemburu kepala.

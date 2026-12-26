@@ -2,7 +2,7 @@
 title: Pengeboman Borobudur 1985
 category: Indonesia dalam tahun 1985
 summary: Bom Candi Borobudur adalah peristiwa pengeboman peninggalan bersejarah Candi Borobudur dari zaman Dinasti Syailendra yang terletak di Borobudur, Magelang, Jawa Tengah pada hari Senin, 21 Januari 1985.
-tags: indonesia dalam tahun 1985, terorisme tahun 1985, terorisme di indonesia, pengeboman, borobudur
+tags: terorisme tahun 1985, terorisme di indonesia, pengeboman, borobudur
 ---
 
 Bom Candi Borobudur adalah peristiwa pengeboman peninggalan bersejarah Candi Borobudur dari zaman Dinasti Syailendra yang terletak di Borobudur, Magelang, Jawa Tengah pada hari Senin, 21 Januari 1985.

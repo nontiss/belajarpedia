@@ -2,7 +2,7 @@
 title: Paus Severinus
 category: Pemimpin agama Katolik
 summary: Paus Severinus adalah Paus Gereja Katolik Roma yang menjabat dari tahun 638 hingga 640.
-tags: pemimpin agama katolik, kematian 640, paus, severinus
+tags: kematian 640, paus, severinus
 ---
 
 Paus Severinus adalah Paus Gereja Katolik Roma yang menjabat dari tahun 638 hingga 640. Masa kepausannya relatif singkat, tetapi ditandai oleh peristiwa-peristiwa penting dalam sejarah Gereja, khususnya terkait dengan kontroversi doktrinal tentang kehendak Kristus dalam Monotelitisme. Ia adalah seorang imam yang dikenal karena kesalehan dan komitmennya terhadap doktrin ortodoks.
@@ -11,7 +11,7 @@ Severinus lahir di Roma pada abad ke-6, meskipun tidak banyak catatan yang mendo
 ## Pemilihan sebagai Paus
 Severinus terpilih sebagai Paus setelah wafatnya Paus Honorius I pada Oktober 638. Namun, pelantikannya sebagai Paus ditunda selama hampir dua tahun akibat perselisihan dengan Kaisar Bizantium Heraklius terkait Monotelitisme.
 Pada masa itu, Monotelitisme—ajaran yang menyatakan bahwa Yesus Kristus memiliki satu kehendak ilahi—menjadi isu kontroversial di Kekaisaran Bizantium. Heraklius mendukung Monotelitisme sebagai upaya untuk menyatukan wilayah Kekaisaran yang terpecah. Namun, Gereja Roma tetap menolak ajaran tersebut, dengan menegaskan bahwa Yesus Kristus memiliki dua kehendak—ilahi dan manusiawi—sesuai dengan doktrin Konsili Kalsedon.
-Severinus menolak menandatangani Ekthesis , sebuah edik yang dikeluarkan oleh Heraklius yang mendukung Monotelitisme. Penolakan ini menyebabkan Kaisar menunda konfirmasi resmi atas pemilihan Severinus sebagai Paus.
+Severinus menolak menandatangani Ekthesis, sebuah edik yang dikeluarkan oleh Heraklius yang mendukung Monotelitisme. Penolakan ini menyebabkan Kaisar menunda konfirmasi resmi atas pemilihan Severinus sebagai Paus.
 ## Masa Kepausan
 Setelah melalui berbagai negosiasi dan tekanan dari pihak Kekaisaran, Severinus akhirnya diangkat sebagai Paus pada Mei 640. Ia segera menyatakan penolakannya terhadap Monotelitisme dan menegaskan ajaran ortodoks Gereja.
 Salah satu tindakan pertama Severinus sebagai Paus adalah mengadakan konsili kecil di Roma, di mana ia mengutuk Monotelitisme dan menegaskan ajaran dua kehendak Kristus. Konsili ini menegaskan kembali posisi Gereja Roma sebagai penjaga doktrin ortodoks di tengah tekanan politik dan teologis dari Kekaisaran Bizantium.

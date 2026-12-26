@@ -1,11 +1,11 @@
 ---
 title: Mieke Widjaja
 category: Pemeran perempuan Indonesia
-summary: Miecke Marie de Rijder ( ), dikenal sebagai Mieke Widjaja , adalah pemeran, model, dan penyanyi Indonesia.
-tags: pemeran perempuan indonesia, model indonesia, tokoh dari bandung, mieke, widjaja
+summary: Miecke Marie de Rijder, dikenal sebagai Mieke Widjaja, adalah pemeran, model, dan penyanyi Indonesia.
+tags: model indonesia, tokoh dari bandung, mieke, widjaja
 ---
 
-Miecke Marie de Rijder ( ), dikenal sebagai Mieke Widjaja , adalah pemeran, model, dan penyanyi Indonesia. Ia pernah dinominasikan dan memenangkan penghargaan Festival Film Indonesia sebagai Aktris Terbaik dalam film Gadis Kerudung Putih (1966) dan Kembang Semusim (1980).
+Miecke Marie de Rijder, dikenal sebagai Mieke Widjaja, adalah pemeran, model, dan penyanyi Indonesia. Ia pernah dinominasikan dan memenangkan penghargaan Festival Film Indonesia sebagai Aktris Terbaik dalam film Gadis Kerudung Putih (1966) dan Kembang Semusim (1980).
 ## Kehidupan pribadi
 Mieke lahir dengan nama Miecke Marie De Rijder pada 17 Maret 1940 di Bandung. Ia merupakan putri pasangan De Rijder dan istri, dan merupakan orang Indo atau keturunan Belanda-Indonesia.
 Sejak kecil, Mieke hanya tinggal bersama dengan sang ibu karena ayahnya sudah meninggal dunia ketika Penjajahan Jepang masuk ke Hindia Belanda. Pada saat itu, ia diungsikan oleh ibunya ke kediaman neneknya di Brebes. Sang ibu kembali ke Bandung untuk mencari keberadaan mayat suaminya. Namun, ia hanya mendapati rumah lamanya tersebut dalam kondisi hancur dijarah oleh Tentara Jepang.

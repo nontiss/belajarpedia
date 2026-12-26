@@ -2,13 +2,13 @@
 title: Induktor
 category: Penyimpan energi
 summary: Sebuah induktor atau reaktor adalah sebuah komponen elektronika pasif (kebanyakan berbentuk torus) yang dapat menyimpan energi pada medan magnet yang ditimbulkan oleh arus listrik yang melintasinya.
-tags: penyimpan energi, 1000 artikel penting wikipedia, induktor
+tags: induktor
 ---
 
 Sebuah induktor atau reaktor adalah sebuah komponen elektronika pasif (kebanyakan berbentuk torus) yang dapat menyimpan energi pada medan magnet yang ditimbulkan oleh arus listrik yang melintasinya. Kemampuan induktor untuk menyimpan energi magnet ditentukan oleh induktansinya, dalam satuan Henry. Biasanya sebuah induktor adalah sebuah kawat penghantar yang dibentuk menjadi kumparan, lilitan membantu membuat medan magnet yang kuat di dalam kumparan karena hukum induksi Faraday. Induktor adalah salah satu komponen elektronik dasar yang digunakan dalam rangkaian yang arus dan tegangannya berubah-ubah karena kemampuan induktor untuk memproses arus bolak-balik.
 Sebuah induktor ideal memiliki induktansi, tetapi tanpa resistansi atau kapasitansi, dan tidak memboroskan daya. Sebuah induktor pada kenyataanya merupakan gabungan dari induktansi, beberapa resistansi karena resistivitas kawat, dan beberapa kapasitansi. Pada suatu frekuensi, induktor dapat menjadi sirkuit resonansi karena kapasitas parasitnya. Selain memboroskan daya pada resistansi kawat, induktor berinti magnet juga memboroskan daya di dalam inti karena efek histeresis, dan pada arus tinggi mungkin mengalami nonlinearitas karena penjenuhan.
 ## Fisika
-Induktansi ( L ) (diukur dalam Henry) adalah efek dari medan magnet yang terbentuk disekitar konduktor pembawa arus yang bersifat menahan perubahan arus. Arus listrik yang melewati konduktor membuat medan magnet sebanding dengan besar arus. Perubahan dalam arus menyebabkan perubahan medan magnet yang mengakibatkan gaya elektromotif lawan melalui GGL induksi yang bersifat menentang perubahan arus. Induktansi diukur berdasarkan jumlah gaya elektromotif yang ditimbulkan untuk setiap perubahan arus terhadap waktu. Sebagai contoh, sebuah induktor dengan induktansi 1 Henry menimbulkan gaya elektromotif sebesar 1 volt saat arus dalam indukutor berubah dengan kecepatan 1 ampere setiap sekon. Jumlah lilitan, ukuran lilitan, dan material inti menentukan induktansi.
+Induktansi (L) (diukur dalam Henry) adalah efek dari medan magnet yang terbentuk disekitar konduktor pembawa arus yang bersifat menahan perubahan arus. Arus listrik yang melewati konduktor membuat medan magnet sebanding dengan besar arus. Perubahan dalam arus menyebabkan perubahan medan magnet yang mengakibatkan gaya elektromotif lawan melalui GGL induksi yang bersifat menentang perubahan arus. Induktansi diukur berdasarkan jumlah gaya elektromotif yang ditimbulkan untuk setiap perubahan arus terhadap waktu. Sebagai contoh, sebuah induktor dengan induktansi 1 Henry menimbulkan gaya elektromotif sebesar 1 volt saat arus dalam indukutor berubah dengan kecepatan 1 ampere setiap sekon. Jumlah lilitan, ukuran lilitan, dan material inti menentukan induktansi.
 ## Faktor Q
 Sebuah induktor ideal tidak menimbulkan kerugian terhadap arus yang melewati lilitan. Tetapi, induktor pada umumnya memiliki resistansi lilitan dari kawat yang digunakan untuk lilitan. Karena resistansi lilitan terlihat berderet dengan induktor, ini sering disebut resistansi deret. Resistansi deret induktor mengubah arus listrik menjad bahang, yang menyebabkan pengurangan kualitas induktif. Faktor kualitas atau "Q" dari sebuah induktor adalah perbandingan reaktansi induktif dan resistansi deret pada frekuensi tertentu, dan ini merupakan efisiensi induktor. Semakin tinggi faktor Q dari induktor, induktor tersebut semakin mendekati induktor ideal tanpa kerugian.
 Faktor Q dari sebuah induktor dapat diketahui dari rumus berikut, di mana R merupakan resistansi internal dan adalah resistansi kapasitif atau induktif pada resonansi:
@@ -43,13 +43,13 @@ Ketika menggunakan analisis sirkuit transformasi Laplace, impedansi pemindahan d
 - s adalah frekuensi kompleks
 Jika induktor telah memiliki arus awal, ini dapat ditunjukkan dengan:
 - menambahkan sumber tegangan berderet dengan induktor dengan harga:
-( Pegiatikan bahwa sumber tegangan harus berlawanan kutub dengan arus awal )
+( Pegiatikan bahwa sumber tegangan harus berlawanan kutub dengan arus awal)
 - atau dengan menambahkan sumber arus berjajar dengan induktor, dengan harga:
 - di mana
 - L adalah induktansi
 - adalah arus awal
 ## Jejaring induktor
-Induktor dalam konfigurasi kakap memiliki beda potensial yang sama. Untuk menemukan induktansi ekivalen total ( L eq ):
+Induktor dalam konfigurasi kakap memiliki beda potensial yang sama. Untuk menemukan induktansi ekivalen total (L eq):
 Arus dalam induktor deret adalah sama, tetapi tegangan yang membentangi setiap induktor bisa berbeda. Penjumlahan dari beda potensial dari beberapa induktor seri sama dengan tegangan total. Untuk menentukan todu total digunakan rumus:
 Hubungan tersebut hanya benar jika tidak ada kopling magnetis antar kumparan.
 ## Energi yang tersimpan

@@ -2,7 +2,7 @@
 title: Psikiatri
 category: Psikiatri
 summary: Psikiatri adalah cabang ilmu medis yang mempelajari tentang cara diagnosis, pengobatan, dan pencegahan gangguan jiwa, emosional, hingga perilaku.
-tags: psikiatri
+tags:
 ---
 
 Psikiatri adalah cabang ilmu medis yang mempelajari tentang cara diagnosis, pengobatan, dan pencegahan gangguan jiwa, emosional, hingga perilaku. Seorang dokter yang telah selesai menempuh pendidikan spesialisasi dalam bidang psikiatri dikenal dengan sebutan psikiater. Sebelum menjadi psikiater, seorang dokter harus menjalani pendidikan kedoteran terlebih dahulu. Kemudian, dokter tersebut harus mengikuti masa pelatihan serta pendidikan spesialisasi selama empat tahun yang khusus mempelajari bidang psikiatri. Setelah selesai, dokter tersebut akan diberikan gelar dokter spesialis kesehatan jiwa atau psikiater.
@@ -20,6 +20,6 @@ Psikatri komunitas merupakan pelayanan kesehatan jiwa bagi masyarakat dengan mem
 ## Pemeriksaan
 Pemeriksaan psikiatri merupakan pemeriksaan yang dilakukan oleh pasien dengan cara menceritakan keluhan dan kekhawatiran psikiatri atau pada pasien dengan gangguan perilaku. Pemeriksaan tersebut terdiri atas pemeriksaan kesehatan secara umum, riwayat psikiatri, dan pemeriksaan status mental.
 ## Psikiatri di Indonesia
-Ahli psikiatri (ilmu kedokteran jiwa) di Indonesia disebut sebagai psikiater . Psikiater memiliki gelar spesialis, yakni Spesialis Kedokteran Jiwa atau Sp.K.J. (dahulu: DSJ/Dokter Spesialis Jiwa). Organisasi profesi psikatri di Indonesia adalah Perhimpunan Dokter Spesialis Kedokteran Jiwa Indonesia (PDSKJI). Prof. Dr. Kusumanto Setyonegoro disebut sebagai Bapak Psikiatri Indonesia. Atribusi ini ditetapkan dalam Kongres PDSKJI Keenam pada 2009 di Manado, Sulawesi Utara.
+Ahli psikiatri (ilmu kedokteran jiwa) di Indonesia disebut sebagai psikiater. Psikiater memiliki gelar spesialis, yakni Spesialis Kedokteran Jiwa atau Sp.K.J. (dahulu: DSJ/Dokter Spesialis Jiwa). Organisasi profesi psikatri di Indonesia adalah Perhimpunan Dokter Spesialis Kedokteran Jiwa Indonesia (PDSKJI). Prof. Dr. Kusumanto Setyonegoro disebut sebagai Bapak Psikiatri Indonesia. Atribusi ini ditetapkan dalam Kongres PDSKJI Keenam pada 2009 di Manado, Sulawesi Utara.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Psikiatri

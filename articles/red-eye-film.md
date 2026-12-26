@@ -2,7 +2,7 @@
 title: Red Eye (film)
 category: Film Amerika Serikat tahun 2005
 summary: Red Eye adalah film cerita getaran Amerika tahun 2005 yang disutradarai oleh Wes Craven dan ditulis oleh Carl Ellsworth. Pemeran utama film ini merupakan Rachel McAdams (Lisa Reisert) dan Cillian Murphy (Jackson Rippner).
-tags: film amerika serikat tahun 2005, film yang disutradarai wes craven, film triler
+tags: film yang disutradarai wes craven, film triler
 ---
 
 Red Eye adalah film cerita getaran Amerika tahun 2005 yang disutradarai oleh Wes Craven dan ditulis oleh Carl Ellsworth. Pemeran utama film ini merupakan Rachel McAdams (Lisa Reisert) dan Cillian Murphy (Jackson Rippner). Lokasi produksi film ini meliputi Bandara Internasional Ontario, Bandara Internasional Los Angeles, California dan di wilayah Miami, Florida.
@@ -18,7 +18,7 @@ Saat penulisan, film ini rencananya akan dimainkan oleh Sean Penn dan Robin Wrig
 Karena aksen Irlandia Murphy, Craven tidak yakin apakah dia bisa bermain sebagai Jackson Rippner, yang sejak awal penulisan dan pra-casting, karakter itu dispesifikasikan sebagai orang Amerika.
 ## Kritikan
 Red Eye secara luas sangat dipuji saat filmnya diputar, dan mendapatkan rating 79% di Rotten Tomatoes dan 71 dari 100 di Metacritic.
-Red Eye juga mendapat banyak publikasi yang bagus, termasuk dari The Washington Post , Rolling Stone , Entertainment Weekly , Los Angeles Times , The New York Times , dan Chicago Sun-Times .
+Red Eye juga mendapat banyak publikasi yang bagus, termasuk dari The Washington Post, Rolling Stone, Entertainment Weekly, Los Angeles Times, The New York Times, dan Chicago Sun-Times.
 ## Pendapatan
 Secara domestik film ini mendapatkan $57,891,803, dua kali lipat dari perkiraan budgetnya yang hanya $ 26,000,000. Dari peredaran internasional film ini mendapat tambahan $37,685,971, totalnya adalah $95,577,774. Red Eye juga membuktikan diri dengan menjadi hit di perentalan kasetnya, dengan tambahan pendapatan $49,620,000.
 ## Penghargaan dan nominasi

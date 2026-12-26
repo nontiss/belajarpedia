@@ -1,13 +1,13 @@
 ---
 title: Mesin pembakaran dalam
 category: Mesin pembakaran dalam
-summary: Mesin pembakaran dalam ( ) adalah sebuah mesin yang sumber tenaganya berasal dari pengembangan gas-gas panas bertekanan tinggi hasil pembakaran campuran bahan bakar dan udara, yang berlangsung di dalam ruang tertutup dalam mesin, yang diseb
-tags: mesin pembakaran dalam, mesin, 1000 artikel penting wikipedia, pembakaran, dalam
+summary: Mesin pembakaran dalam adalah sebuah mesin yang sumber tenaganya berasal dari pengembangan gas-gas panas bertekanan tinggi hasil pembakaran campuran bahan bakar dan udara, yang berlangsung di dalam ruang tertutup dalam mesin, yang diseb
+tags: mesin, pembakaran, dalam
 ---
 
-Mesin pembakaran dalam ( ) adalah sebuah mesin yang sumber tenaganya berasal dari pengembangan gas-gas panas bertekanan tinggi hasil pembakaran campuran bahan bakar dan udara, yang berlangsung di dalam ruang tertutup dalam mesin, yang disebut ruang bakar ( combustion chamber ).
+Mesin pembakaran dalam adalah sebuah mesin yang sumber tenaganya berasal dari pengembangan gas-gas panas bertekanan tinggi hasil pembakaran campuran bahan bakar dan udara, yang berlangsung di dalam ruang tertutup dalam mesin, yang disebut ruang bakar (combustion chamber).
 "Mesin pembakaran dalam" sendiri biasanya merujuk kepada mesin yang pembakarannya dilakukan secara berselang-seling. Yang termasuk dalam mesin pembakaran dalam adalah mesin empat tak dan mesin dua tak, dan beberapa tipe mesin lainnya, misalnya mesin enam tak dan juga mesin wankel. Selain itu, mesin jet dan beberapa mesin roket termasuk dalam mesin pembakaran dalam.
-Mesin pembakaran dalam agak berbeda dengan mesin pembakaran luar (contohnya mesin uap dan mesin Stirling), karena pada mesin pembakaran luar, energinya tidak disalurkan ke fluida kerja yang tidak bercampur dengan hasil pembakaran. Fluida kerja ini dapat berupa udara, air panas, air bertekanan, atau cairan natrium yang dipanaskan di semacam boiler .
+Mesin pembakaran dalam agak berbeda dengan mesin pembakaran luar (contohnya mesin uap dan mesin Stirling), karena pada mesin pembakaran luar, energinya tidak disalurkan ke fluida kerja yang tidak bercampur dengan hasil pembakaran. Fluida kerja ini dapat berupa udara, air panas, air bertekanan, atau cairan natrium yang dipanaskan di semacam boiler.
 Sebuah mesin piston bekerja dengan membakar bahan bakar hidrokarbon atau hidrogen untuk menekan sebuah piston, sedangkan sebuah mesin jet bekerja dengan panas pembakaran yang mendorong bagian dalam nozzle dan ruang pembakaran, sehingga mendorong mesin ke depan.
 Secara kontras, sebuah mesin pembakaran luar seperti mesin uap, bekerja ketika proses pembakaran memanaskan zat alir yang bekerja terpisah, seperti air atau uap, yang kemudian melakukan kerja.
 Mesin jet, kebanyakan roket dan banyak turbin gas termasuk dalam mesin pembakaran dalam, tetapi istilah "mesin pembakaran dalam" sering kali menuju ke "mesin piston", yang merupakan tipe paling umum mesin pembakaran dalam.

@@ -1,11 +1,11 @@
 ---
 title: Floyd Mayweather Jr.
 category: Kelahiran 1977
-summary: Floyd Joy Mayweather Jr. atau yang bernama asli Floyd Joy Sinclair ( ) merupakan seorang petinju berkebangsaan Amerika Serikat.
-tags: kelahiran 1977, petinju amerika serikat, tokoh nascar, floyd, mayweather
+summary: Floyd Joy Mayweather Jr. atau yang bernama asli Floyd Joy Sinclair merupakan seorang petinju berkebangsaan Amerika Serikat.
+tags: petinju amerika serikat, tokoh nascar, floyd, mayweather
 ---
 
-Floyd Joy Mayweather Jr. atau yang bernama asli Floyd Joy Sinclair ( ) merupakan seorang petinju berkebangsaan Amerika Serikat.
+Floyd Joy Mayweather Jr. atau yang bernama asli Floyd Joy Sinclair merupakan seorang petinju berkebangsaan Amerika Serikat.
 ## Biografi
 Dari 18 Juli 2005 hingga 2 Juni 2008 ia dinilai oleh majalah Ring sebagai nomor untuk satu pound petinju di dunia. Mayweather telah memenangkan enam kejuaraan tinju dunia di lima kelas berat berbeda, ia adalah mantan juara kelas menengah WBC, gelar yang dia tinggalkan pada masa pensiunnya. Dia bernama Ring Magazine Fighter of the Year pada tahun 1998 dan 2007. Dia saat ini menduduki peringkat nomor 2 pound pon pejuang.Mayweather adalah atlet tinju tak terkalahkan dengan 40 menang termasuk 25 KO.
 Floyd Mayweather, Jr lahir di Grand Rapids, Michigan, dengan ibunya. Ayahnya, Floyd Mayweather, Sr, adalah mantan pesaing kelas menengah. Pada kejuaraan amatirnya Mayweather memiliki rekor 84-6 dan memenangkan Golden Glove kejuaraan nasional pada tahun 1993 (di 106 lb), 1994 (di 114), dan 1996 (pada 125 lb). Ia diberi julukan ” Pretty Boy “oleh rekan tim amatir karena ia relatif sedikit bekas lukanya, akibat dari teknik defensif ayah (Floyd Mayweather, Sr) dan pamannya (Roger Mayweather) yang telah diajarkan kepadanya.

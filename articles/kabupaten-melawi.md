@@ -2,7 +2,7 @@
 title: Kabupaten Melawi
 category: Kabupaten Melawi
 summary: Kabupaten Melawi adalah sebuah kabupaten di provinsi Kalimantan Barat Indonesia. Ibu kotanya berada di kecamatan Nanga Pinoh.
-tags: kabupaten melawi, kabupaten di kalimantan barat, kabupaten di indonesia, kabupaten, melawi
+tags: kabupaten di kalimantan barat, kabupaten di indonesia, kabupaten, melawi
 ---
 
 Kabupaten Melawi adalah sebuah kabupaten di provinsi Kalimantan Barat Indonesia. Ibu kotanya berada di kecamatan Nanga Pinoh. Kabupaten Melawi memiliki tiga sungai membentang di wilayah tersebut di antaranya, yaitu Sungai Kayan, Sungai Melawi dan Sungai Pinoh. Dahulu dikenal sebagai Batang-Melawei (alias Laway, Melahoei, Pinoe).

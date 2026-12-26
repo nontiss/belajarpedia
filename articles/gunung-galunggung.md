@@ -1,11 +1,11 @@
 ---
 title: Gunung Galunggung
 category: Gunung di Jawa Barat
-summary: Gunung Galunggung (Aksara Sunda Baku: ) merupakan gunung api dengan ketinggian 2.240 meter di atas permukaan laut, dengan puncak tertingginya yakni Puncak Beuti Canar yang memiliki ketinggian 2.240 Mdpl.
-tags: gunung di jawa barat, gunung berapi di jawa barat, das citanduy, gunung, galunggung
+summary: Gunung Galunggung (Aksara Sunda Baku) merupakan gunung api dengan ketinggian 2.240 meter di atas permukaan laut, dengan puncak tertingginya yakni Puncak Beuti Canar yang memiliki ketinggian 2.240 Mdpl.
+tags: gunung berapi di jawa barat, das citanduy, gunung, galunggung
 ---
 
-Gunung Galunggung (Aksara Sunda Baku: ) merupakan gunung api dengan ketinggian 2.240 meter di atas permukaan laut, dengan puncak tertingginya yakni Puncak Beuti Canar yang memiliki ketinggian 2.240 Mdpl. Gunung ini terletak sekitar 17 km dari pusat kota Tasikmalaya, Jawa Barat. Untuk mencapai bibir kawah Gunung Galunggung, dibangun sebuah tangga yang memiliki 620 anak tangga. Gunung ini memiliki 3 puncak yaitu Puncak Dinding Ari (2.168 Mdpl), Puncak Dora (2.225 Mdpl) dan Puncak Beuticanar (2.240 Mdpl) ketiga puncak tersebut dapat dijangkau dengan cara mendaki melalui jalur yang tersedia.
+Gunung Galunggung (Aksara Sunda Baku) merupakan gunung api dengan ketinggian 2.240 meter di atas permukaan laut, dengan puncak tertingginya yakni Puncak Beuti Canar yang memiliki ketinggian 2.240 Mdpl. Gunung ini terletak sekitar 17 km dari pusat kota Tasikmalaya, Jawa Barat. Untuk mencapai bibir kawah Gunung Galunggung, dibangun sebuah tangga yang memiliki 620 anak tangga. Gunung ini memiliki 3 puncak yaitu Puncak Dinding Ari (2.168 Mdpl), Puncak Dora (2.225 Mdpl) dan Puncak Beuticanar (2.240 Mdpl) ketiga puncak tersebut dapat dijangkau dengan cara mendaki melalui jalur yang tersedia.
 Di wilayah ini terdapat beberapa daya tarik wisata yang ditawarkan antara lain objek wisata dan daya tarik wanawisata dengan areal seluas kurang lebih 120 hektare di bawah pengelolaan Perum Perhutani. Objek yang lainnya seluas kurang lebih 3 hektar berupa pemandian air panas (Cipanas) lengkap dengan fasilitas kolam renang, kamar mandi dan bak rendam air panas.
 Gunung Galunggung mempunyai Hutan Montane 1.200 - 1.500 meter dan Hutan Ericaceous > 1.500 meter.
 ## Sejarah letusan

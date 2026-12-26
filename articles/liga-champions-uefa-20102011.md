@@ -2,7 +2,7 @@
 title: Liga Champions UEFA 2010–2011
 category: Liga Champions UEFA 2010–2011
 summary: Liga Champions UEFA 2010–2011 adalah musim ke-56 dari kompetisi klub sepak bola tertinggi di Eropa dan musim ke-19 di bawah format Liga Champions UEFA.
-tags: liga champions uefa 2010–2011, musim liga champions uefa, sepak bola dalam tahun 2010, champions
+tags: musim liga champions uefa, sepak bola dalam tahun 2010, champions
 ---
 
 Liga Champions UEFA 2010–2011 adalah musim ke-56 dari kompetisi klub sepak bola tertinggi di Eropa dan musim ke-19 di bawah format Liga Champions UEFA. Final bertempat di Stadion Wembley, London, Inggris, di mana Manchester United mengalahkan Barcelona dengan skor 3-1. Inter Milan yang statusnya sebagai juara bertahan tetapi kalah oleh wakil Jerman, Schalke 04 pada babak perempat final.
@@ -69,7 +69,7 @@ Leg pertama dilaksanakan pada 26 dan 27 April sedangkan leg kedua dilakukan pada
 ## Final
 Final dilaksanakan pada tanggal 28 Mei 2011 di Stadion Wembley, London, Inggris.
 ## Statistik
-Statistik mengecualikan babak kualifikasi dan babak play-off .
+Statistik mengecualikan babak kualifikasi dan babak play-off.
 ## Pencetak gol terbanyak
 - Sumber: Top Scorers – Final – Saturday 28 May 2011 (after match) (diakses 28 Mei 2011)
 ## Pengumpan terbanyak

@@ -1,11 +1,11 @@
 ---
 title: Hans Christian Ørsted
 category: Kimiawan Denmark
-summary: Hans Christian Ørsted ( ) adalah kimiawan dan fisikawan asal Denmark. Pemikirannya banyak dipengaruhi oleh pemikiran Immanuel Kant.
-tags: kimiawan denmark, fisikawan denmark, penemu unsur kimia, christian, rsted
+summary: Hans Christian Ørsted adalah kimiawan dan fisikawan asal Denmark. Pemikirannya banyak dipengaruhi oleh pemikiran Immanuel Kant.
+tags: fisikawan denmark, penemu unsur kimia, christian, rsted
 ---
 
-Hans Christian Ørsted ( ) adalah kimiawan dan fisikawan asal Denmark. Pemikirannya banyak dipengaruhi oleh pemikiran Immanuel Kant. Penemuan Ørsted yang memberikan kontribusi bagi bidang kelistrikan dan kimia ialah teori elektromagnetisme dan penemuan aluminium. Pemikiran dan penemuan Ørsted kemudian dikembangkan oleh Michael Faraday untuk menemukan cara memanfaatkan tenaga listrik. Pemikiran Ørsted juga menjadi landasan bagi penemuan gelombang radio oleh James Maxwell dan metode telekomunikasi oleh Oliver Heaviside.
+Hans Christian Ørsted adalah kimiawan dan fisikawan asal Denmark. Pemikirannya banyak dipengaruhi oleh pemikiran Immanuel Kant. Penemuan Ørsted yang memberikan kontribusi bagi bidang kelistrikan dan kimia ialah teori elektromagnetisme dan penemuan aluminium. Pemikiran dan penemuan Ørsted kemudian dikembangkan oleh Michael Faraday untuk menemukan cara memanfaatkan tenaga listrik. Pemikiran Ørsted juga menjadi landasan bagi penemuan gelombang radio oleh James Maxwell dan metode telekomunikasi oleh Oliver Heaviside.
 ## Masa muda
 Hans Christian Ørsted dilahirkan di Rudkøbing pada tanggal 14 Agustus 1777. Pemikiran-pemikiran Ørsted sangat dipengaruhi oleh pemikiran Immanuel Kant.
 ## Penemuan

@@ -1,15 +1,15 @@
 ---
 title: Sinta
 category: Tokoh Ramayana
-summary: Sinta adalah tokoh protagonis dalam wiracarita Ramayana . Ia merupakan istri dari Sri Rama, tokoh utama kisah tersebut. Menurut pandangan Hindu, Sinta merupakan inkarnasi dari Laksmi, dewi keberuntungan, istri Dewa Wisnu.
-tags: tokoh ramayana, ratu dalam mitologi hindu, sinta
+summary: Sinta adalah tokoh protagonis dalam wiracarita Ramayana. Ia merupakan istri dari Sri Rama, tokoh utama kisah tersebut. Menurut pandangan Hindu, Sinta merupakan inkarnasi dari Laksmi, dewi keberuntungan, istri Dewa Wisnu.
+tags: ratu dalam mitologi hindu, sinta
 ---
 
-Sinta adalah tokoh protagonis dalam wiracarita Ramayana . Ia merupakan istri dari Sri Rama, tokoh utama kisah tersebut. Menurut pandangan Hindu, Sinta merupakan inkarnasi dari Laksmi, dewi keberuntungan, istri Dewa Wisnu.
+Sinta adalah tokoh protagonis dalam wiracarita Ramayana. Ia merupakan istri dari Sri Rama, tokoh utama kisah tersebut. Menurut pandangan Hindu, Sinta merupakan inkarnasi dari Laksmi, dewi keberuntungan, istri Dewa Wisnu.
 Inti dari kisah Ramayana adalah penculikan Sinta oleh Rahwana raja Kerajaan Alengka yang ingin mengawininya. Penculikan ini berakibat dengan hancurnya Kerajaan Alengka oleh serangan Rama yang dibantu bangsa Wanara dari Kerajaan Kiskenda.
 ## Arti nama
 Dalam bahasa Sanskerta, kata Sinta bermakna "kerut". Kata "kerut" merupakan istilah puitis pada zaman India Kuno, yang menggambarkan aroma dari kesuburan. Nama Sinta dalam Ramayana kemungkinan berasal dari Dewi Sinta, yang pernah disebutkan dalam Rigweda sebagai dewi bumi yang memberkati ladang dengan hasil panen yang bermutu.
-Seperti tokoh terkenal dalam legenda Hindu lainnya, Sinta juga dikenal dengan banyak nama. Sebagai puteri Raja Janaka, ia dipanggil Janaki ; sebagai puteri Mithila, ia dipanggil Maithili ; sebagai istri Raama, ia dipanggil Ramaa . Karena berasal dari Kerajaan Wideha, ia pun juga dikenal dengan nama Waidehi .
+Seperti tokoh terkenal dalam legenda Hindu lainnya, Sinta juga dikenal dengan banyak nama. Sebagai puteri Raja Janaka, ia dipanggil Janaki; sebagai puteri Mithila, ia dipanggil Maithili; sebagai istri Raama, ia dipanggil Ramaa. Karena berasal dari Kerajaan Wideha, ia pun juga dikenal dengan nama Waidehi.
 ## Asal-usul
 Ramayana menceritakan bahwa Sinta bukan putri kandung Janaka. Suatu ketika Kerajaan Wideha dilanda kelaparan. Janaka sebagai raja melakukan upacara atau yadnya di suatu area ladang antara lain dengan cara membajak tanahnya. Ternyata mata bajak Janaka membentur sebuah peti yang berisi bayi perempuan. Bayi itu dipungutnya menjadi anak angkat dan dianggap sebagai titipan Pertiwi, dewi bumi dan kesuburan.
 Sinta dibesarkan di istana Mithila, ibu kota Wideha oleh Janaka dan Sunayana, permaisurinya. Setelah usianya menginjak dewasa, Janaka pun mengadakan sebuah sayembara untuk menemukan pasangan yang tepat bagi putrinya itu. Sayembara tersebut adalah membentangkan busur pusaka maha berat anugerah Dewa Siwa, dan dimenangkan oleh Sri Rama, seorang pangeran dari Kerajaan Kosala. Setelah menikah, Sinta pun tinggal bersama suaminya di Ayodhya, ibu kota Kosala.
@@ -35,14 +35,14 @@ Setelah mandi dan bersuci, Sinta menemui Rama. Rupanya Rama merasa sangsi terhad
 Setelah pulang ke Ayodhya, Rama, Sinta, dan Laksmana disambut oleh Bharata dengan upacara kebesaran. Bharata kemudian menyerahkan takhta kerajaan kepada Rama sebagai raja. Dalam pemerintahan Rama terdengar desas-desus di kalangan rakyat jelata yang meragukan kesucian Sinta di dalam istana Rahwana.
 Rama merasa tertekan mendengar suara sumbang tersebut. Ia akhirnya memutuskan untuk membuang Sinta yang sedang mengandung ke dalam hutan. Dalam pembuangannya itu, Sinta ditolong seorang resi bernama Walmiki dan diberi tempat tinggal.
 Beberapa waktu kemudian, Sinta melahirkan sepasang anak kembar diberi nama Lawa dan Kusa. Keduanya dibesarkan dalam asrama Resi Walmiki dan diajari nyanyian yang mengagungkan nama Ramacandra, ayah mereka.
-Suatu ketika Rama mengadakan upacara Aswamedha . Ia melihat dua pemuda kembar muncul dan menyanyikan sebuah lagu indah yang menceritakan tentang kisah perjalanan dirinya dahulu. Rama pun menyadari kalau kedua pemuda tersebut yang tidak lain adalah Lawa dan Kusa merupakan anak-anaknya sendiri.
+Suatu ketika Rama mengadakan upacara Aswamedha. Ia melihat dua pemuda kembar muncul dan menyanyikan sebuah lagu indah yang menceritakan tentang kisah perjalanan dirinya dahulu. Rama pun menyadari kalau kedua pemuda tersebut yang tidak lain adalah Lawa dan Kusa merupakan anak-anaknya sendiri.
 ## Akhir riwayat
 Atas permintaan Rama melalui Lawa dan Kusa, Sinta pun dibawa kembali ke Ayodhya. Namun masih saja terdengar desas-desus kalau kedua anak kembar tersebut bukan anak kandung Rama. Mendengar hal itu, Sinta pun bersumpah jika ia pernah berselingkuh maka bumi tidak akan sudi menerimanya.
 Tiba-tiba bumi pun terbelah. Dewi Pertiwi muncul dan membawa Sinta masuk ke dalam tanah. Menyaksikan hal itu Rama sangat sedih. Ia pun menyerahkan takhta Ayodhya dan setelah itu bertapa di Sungai Gangga sampai akhir hayatnya.
 Versi di atas masih diperdebatkan tentang keasliannya. Sebagian berpendapat bahwa, Rama dan Sinta hidup berbahagia setelah kembali ke Ayodhya. Tidak ada lagi pembuangan terhadap Sinta. Kisah Sinta ditelan bumi dalam Ramayana dianggap sebagai tambahan yang ditulis orang lain, bukan hasil karya Walmiki.
 Mereka yang menolak versi di atas berpendapat bahwa Rama dan Sinta hidup berbahagia dan memerintah Kerajaan Ayodhya selama 11.000 tahun (konon angka ini dianggap lazim pada zaman tersebut, yakni zaman Treta Yuga). Sinta hanya hidup selama beberapa tahun saja di dalam istana Rahwana, sehingga dapat dianggap sebagai suatu masalah yang sangat kecil jika dibandingkan dengan lamanya mereka hidup.
 ## Versi pewayangan
-Versi Ramayana di atas cukup berbeda jika dibandingkan dengan kisah dalam pewayangan, terutama yang berkembang di Jawa. Dalam versi ini, Sinta disebut dengan gelar lengkap Rakyan Wara Sinta . Uniknya, ia juga disebut sebagai putri kandung Rahwana sendiri.
+Versi Ramayana di atas cukup berbeda jika dibandingkan dengan kisah dalam pewayangan, terutama yang berkembang di Jawa. Dalam versi ini, Sinta disebut dengan gelar lengkap Rakyan Wara Sinta. Uniknya, ia juga disebut sebagai putri kandung Rahwana sendiri.
 Rahwana versi Jawa dikisahkan jatuh cinta kepada seorang pendeta perempuan bernama Wedawati. Namun Wedawati menolak cintanya dan memilih bunuh diri. Rahwana pun bertekad akan mencari dan menikahi reinkarnasi Wedawati.
 Atas petunjuk gurunya yang bernama Resi Maruta, Rahwana mengetahui kalau Wedawati akan menitis sebagai putrinya sendiri. Namun ketika istrinya yang bernama Dewi Kanung melahirkan, Rahwana pergi untuk memperluas jajahan. Bayi perempuan yang dilahirkan Kanung pun diambil Wibisana untuk dibuang di sungai dalam sebuah peti. Wibisana kemudian menukar bayi tersebut dengan bayi laki-laki yang diciptakannya dari mega di langit. Bayi laki-laki tersebut akhirnya diakui Rahwana sebagai anaknya, dan kelak terkenal dengan nama Indrajit.
 Sementara itu bayi perempuan yang dibuang Wibisana terbawa aliran sungai sampai ke wilayah Kerajaan Mantili. Raja negeri tersebut yang bernama Janaka memungut dan menjadikannya putri angkat, dengan nama Sinta.

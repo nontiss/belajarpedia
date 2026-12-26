@@ -1,13 +1,13 @@
 ---
 title: Zalim
 category: Akhlak tercela
-summary: Dalam ajaran Islam, Zalim (Arab: ظلم , Dzholim ) adalah tindakan mengerjakan sesuatu yang tidak semestinya hingga tidak bersikap adil. Orang yang berbuat zalim disebut zalimin .
-tags: akhlak tercela, islam, istilah islam, zalim
+summary: Dalam ajaran Islam, Zalim (Arab: ظلم, Dzholim) adalah tindakan mengerjakan sesuatu yang tidak semestinya hingga tidak bersikap adil. Orang yang berbuat zalim disebut zalimin.
+tags: islam, istilah islam, zalim
 ---
 
-Dalam ajaran Islam, Zalim (Arab: ظلم , Dzholim ) adalah tindakan mengerjakan sesuatu yang tidak semestinya hingga tidak bersikap adil. Orang yang berbuat zalim disebut zalimin .
+Dalam ajaran Islam, Zalim (Arab: ظلم, Dzholim) adalah tindakan mengerjakan sesuatu yang tidak semestinya hingga tidak bersikap adil. Orang yang berbuat zalim disebut zalimin.
 ## Etimologi
-Kata zalim berasal dari bahasa Arab, dengan huruf “dzho lam mim” ( ظ ل م ) yang bermaksud gelap. Di dalam al-Qur’an menggunakan kata zhulm selain itu juga digunakan kata baghy , yang artinya juga sama dengan zalim yaitu melanggar hak orang lain. Namun pengertian zalim lebih luas maknanya ketimbang baghyu , tergantung kalimat yang disandarkannya. Kezaliman itu memiliki berbagai bentuk di antaranya adalah syirik.
+Kata zalim berasal dari bahasa Arab, dengan huruf “dzho lam mim” (ظ ل م) yang bermaksud gelap. Di dalam al-Qur’an menggunakan kata zhulm selain itu juga digunakan kata baghy, yang artinya juga sama dengan zalim yaitu melanggar hak orang lain. Namun pengertian zalim lebih luas maknanya ketimbang baghyu, tergantung kalimat yang disandarkannya. Kezaliman itu memiliki berbagai bentuk di antaranya adalah syirik.
 Kalimat zalim bisa juga digunakan untuk melambangkan sifat kejam, bengis, tidak berperikemanusiaan, suka melihat orang dalam penderitaan dan kesengsaraan, melakukan kemungkaran, penganiayaan, kemusnahan harta benda, ketidakadilan, dan banyak lagi pengertian yang dapat diambil dari sifat zalim tersebut, yang mana pada dasarnya sifat ini merupakan sifat yang keji dan hina, dan sangat bertentangan dengan akhlak dan fitrah manusia, yang seharusnya menggunakan akal untuk melakukan kebaikan.
 ## Dalil
 ## Al-Qur'an

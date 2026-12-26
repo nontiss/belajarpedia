@@ -1,11 +1,11 @@
 ---
 title: National Anthem of Chile
 category: National anthems
-summary: The National Anthem of Chile , also referred to as the " National Song " or by its incipit as " " ("Pure, Chile, Is Your Bluish Sky"), was adopted in September 17, 1847.
-tags: national anthems, national symbols of chile, spanish-language songs, national, anthem
+summary: The National Anthem of Chile, also referred to as the " National Song " or by its incipit as " " ("Pure, Chile, Is Your Bluish Sky"), was adopted in September 17, 1847.
+tags: national symbols of chile, spanish-language songs, national, anthem
 ---
 
-The National Anthem of Chile , also referred to as the " National Song " or by its incipit as " " ("Pure, Chile, Is Your Bluish Sky"), was adopted in September 17, 1847. It has a history of two lyrics and two melodies that made up three different versions. The current version was composed by Ramón Carnicer, with words by Eusebio Lillo, with a refrain by the Argentine -Chilean poet Bernardo de Vera, a vestige of the first anthem. It has six parts plus the chorus.
+The National Anthem of Chile, also referred to as the " National Song " or by its incipit as " " ("Pure, Chile, Is Your Bluish Sky"), was adopted in September 17, 1847. It has a history of two lyrics and two melodies that made up three different versions. The current version was composed by Ramón Carnicer, with words by Eusebio Lillo, with a refrain by the Argentine -Chilean poet Bernardo de Vera, a vestige of the first anthem. It has six parts plus the chorus.
 ## History
 ## First national anthem
 The first Chilean national anthem dates back to 1819, when the government called for, on 13 January, the creation of music and lyrics for this purpose.

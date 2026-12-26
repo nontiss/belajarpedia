@@ -1,11 +1,11 @@
 ---
 title: Ratko Mladić
 category: Tokoh Serbia
-summary: Ratko Mladić ( , ; ) ialah pemimpin Tentara Serbia Bosnia selama Perang Bosnia. Bersama dengan Radovan Karadzic, ia melambangkan gerakan pembersihan etnis Kroasia dan Muslim di Bosnia dan merupakan salah satu tersangka yang paling diburu at
-tags: tokoh serbia, ratko, mladi
+summary: Ratko Mladić ialah pemimpin Tentara Serbia Bosnia selama Perang Bosnia. Bersama dengan Radovan Karadzic, ia melambangkan gerakan pembersihan etnis Kroasia dan Muslim di Bosnia dan merupakan salah satu tersangka yang paling diburu at
+tags: ratko, mladi
 ---
 
-Ratko Mladić ( , ; ) ialah pemimpin Tentara Serbia Bosnia selama Perang Bosnia. Bersama dengan Radovan Karadzic, ia melambangkan gerakan pembersihan etnis Kroasia dan Muslim di Bosnia dan merupakan salah satu tersangka yang paling diburu atas konflik Bosnia.
+Ratko Mladić ialah pemimpin Tentara Serbia Bosnia selama Perang Bosnia. Bersama dengan Radovan Karadzic, ia melambangkan gerakan pembersihan etnis Kroasia dan Muslim di Bosnia dan merupakan salah satu tersangka yang paling diburu atas konflik Bosnia.
 Ia didakwa oleh pengadilan PBB atas genosida dan kejahatan lain terhadap kemanusiaan - termasuk pembantaian setidaknya 7.500 lelaki dan anak-anak Muslim di kota Srebrenica pada tahun 1995.
 Setelah tinggal dengan aman di Beograd selama beberapa waktu, Mladić lenyap dari pandangan saat mantan Presiden Yugoslavia Slobodan Milosevic ditangkap pada tahun 2001.
 Bermula pada Oktober 2004 mantan ajudan Mladić mulai menyerahkan diri pada pengadilan, karena tekanan internasional yang kuat atas Beograd untuk berkooperasi. Mereka adalah Radivoje Miletic dan Milan Gvero, keduanya didakwa atas keterlibatan dalam pembersihan etnis.

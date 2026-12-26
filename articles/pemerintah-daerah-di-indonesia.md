@@ -1,19 +1,19 @@
 ---
 title: Pemerintah daerah di Indonesia
 category: Pemerintahan daerah di Indonesia
-summary: Pemerintah Daerah di Indonesia (disingkat Pemda ) adalah penyelenggara pemerintahan daerah menurut asas otonomi dan tugas pembantuan dengan prinsip otonomi seluas-luasnya dalam sistem dan prinsip Negara Kesatuan Republik Indonesia sebagaima
-tags: pemerintahan daerah di indonesia, pemerintah, daerah, indonesia
+summary: Pemerintah Daerah di Indonesia (disingkat Pemda) adalah penyelenggara pemerintahan daerah menurut asas otonomi dan tugas pembantuan dengan prinsip otonomi seluas-luasnya dalam sistem dan prinsip Negara Kesatuan Republik Indonesia sebagaima
+tags: pemerintah, daerah, indonesia
 ---
 
-Pemerintah Daerah di Indonesia (disingkat Pemda ) adalah penyelenggara pemerintahan daerah menurut asas otonomi dan tugas pembantuan dengan prinsip otonomi seluas-luasnya dalam sistem dan prinsip Negara Kesatuan Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar 1945. Pemerintah daerah adalah Gubernur, Bupati, atau Wali kota, dan Perangkat Daerah sebagai unsur penyelenggara pemerintahan daerah.
+Pemerintah Daerah di Indonesia (disingkat Pemda) adalah penyelenggara pemerintahan daerah menurut asas otonomi dan tugas pembantuan dengan prinsip otonomi seluas-luasnya dalam sistem dan prinsip Negara Kesatuan Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar 1945. Pemerintah daerah adalah Gubernur, Bupati, atau Wali kota, dan Perangkat Daerah sebagai unsur penyelenggara pemerintahan daerah.
 Negara Kesatuan Republik Indonesia dibagi atas daerah-daerah provinsi. Daerah provinsi itu dibagi lagi atas daerah kabupaten dan daerah kota. Setiap daerah provinsi, daerah kabupaten, dan daerah kota mempunyai pemerintahan daerah yang diatur dengan undang-undang.
 Gubernur, Bupati dan Wali Kota masing-masing sebagai Kepala Pemerintah Daerah Provinsi, Daerah Kabupaten dan Daerah Kota dipilih secara demokratis. Pemerintah daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat.
 ## Susunan
 Pemerintah Daerah adalah unsur penyelenggara Pemerintahan Daerah yang terdiri dari Gubernur, Bupati, atau Wali Kota, dan
 perangkat daerah.
 Pemerintah Daerah dapat berupa:
-- Pemerintah Daerah Provinsi ( Pemprov ), yang terdiri atas Gubernur dan Perangkat Daerah, yang meliputi Sekretariat Daerah, Dinas Daerah, dan Lembaga Teknis Daerah.
-- Pemerintah Daerah Kabupaten/Kota ( Pemkab / Pemkot ) yang terdiri atas Bupati/Wali kota dan Perangkat Daerah, yang meliputi Sekretariat Daerah, Dinas Daerah, Lembaga Teknis Daerah, Kecamatan, dan Kelurahan.
+- Pemerintah Daerah Provinsi (Pemprov), yang terdiri atas Gubernur dan Perangkat Daerah, yang meliputi Sekretariat Daerah, Dinas Daerah, dan Lembaga Teknis Daerah.
+- Pemerintah Daerah Kabupaten/Kota (Pemkab / Pemkot) yang terdiri atas Bupati/Wali kota dan Perangkat Daerah, yang meliputi Sekretariat Daerah, Dinas Daerah, Lembaga Teknis Daerah, Kecamatan, dan Kelurahan.
 ## Kepala Daerah
 Setiap daerah dipimpin oleh kepala pemerintah daerah yang disebut kepala daerah. Kepala daerah untuk provinsi disebut gubernur, untuk kabupaten disebut bupati dan untuk kota adalah wali kota. Kepala daerah dibantu oleh satu orang wakil kepala daerah, untuk provinsi disebut wakil Gubernur, untuk kabupaten disebut wakil bupati dan untuk kota disebut wakil wali kota. Kepala dan wakil kepala daerah memiliki tugas, wewenang dan kewajiban serta larangan. Kepala daerah juga mempunyai kewajiban untuk memberikan laporan penyelenggaraan pemerintahan daerah kepada Pemerintah, dan memberikan laporan keterangan pertanggungjawaban kepada DPRD, serta menginformasikan laporan penyelenggaraan pemerintahan daerah kepada masyarakat.
 Kepala daerah dan/atau wakil kepala daerah berhenti karena:
@@ -46,7 +46,7 @@ Kelurahan dibentuk di wilayah kecamatan dengan Perda Kabupaten/Kota yang berpedo
 ## Kepegawaian Daerah
 Pemerintah melaksanakan pembinaan manajemen pegawai negeri sipil daerah dalam satu kesatuan penyelenggaraan manajemen pegawai negeri sipil secara nasional. Manajemen pegawai negeri sipil daerah tersebut meliputi penetapan formasi, pengadaan, pengangkatan, pemindahan, pemberhentian, penetapan pensiun, gaji, tunjangan, kesejahteraan, hak dan kewajiban kedudukan hukum, pengembangan kompetensi, dan pengendalian jumlah.
 ## Tugas dan Wewenang
-Pemerintah daerah bersama-sama DPRD mengatur ( regelling ) urusan pemerintahan daerah yang menjadi kewenangannya. Pemerintah daerah mengurus ( bestuur ) urusan pemerintahan daerah yang menjadi kewenangannya. Pemerintah daerah wajib menyebarluaskan Perda yang telah diundangkan dalam Lembaran Daerah dan Peraturan Kepala Daerah yang telah diundangkan dalam Berita Daerah.
+Pemerintah daerah bersama-sama DPRD mengatur (regelling) urusan pemerintahan daerah yang menjadi kewenangannya. Pemerintah daerah mengurus (bestuur) urusan pemerintahan daerah yang menjadi kewenangannya. Pemerintah daerah wajib menyebarluaskan Perda yang telah diundangkan dalam Lembaran Daerah dan Peraturan Kepala Daerah yang telah diundangkan dalam Berita Daerah.
 Pada saat pemilihan kepala daerah pemerintah daerah memberikan kesempatan yang sama kepada pasangan calon untuk menggunakan fasilitas umum. KPUD berkoordinasi dengan pemerintah daerah untuk menetapkan lokasi pemasangan alat peraga untuk keperluan kampanye.
 Pemerintah daerah dapat melakukan pinjaman yang bersumber dari Pemerintah, pemerintah daerah lain, lembaga keuangan bank, lembaga keuangan bukan bank, dan masyarakat untuk membiayai penyelenggaraan pemerintahan daerah. Pemerintah daerah dapat melakukan pinjaman yang berasal dari penerusan pinjaman hutang luar negeri dari Menteri Keuangan atas nama Pemerintah setelah memperoleh pertimbangan Menteri Dalam Negeri. Perjanjian penerusan pinjaman tersebut dilakukan antara Menteri Keuangan dan Kepala Daerah.
 Pemerintah daerah dengan persetujuan DPRD dapat menerbitkan obligasi daerah untuk membiayai investasi yang menghasilkan penerimaan daerah. Pemerintah daerah dalam meningkatkan perekonomian daerah dapat memberikan insentif dan/atau kemudahan kepada masyarakat dan/atau investor yang diatur dalam Perda dengan berpedoman pada peraturan perundang-undangan.

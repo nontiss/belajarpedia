@@ -2,7 +2,7 @@
 title: Simula
 category: ALGOL 60 dialect
 summary: Simula is the name of two simulation programming languages, Simula I and Simula 67, developed in the 1960s at the Norwegian Computing Center in Oslo, by Ole-Johan Dahl and Kristen Nygaard.
-tags: algol 60 dialect, class-based programming languages, norwegian inventions, simula
+tags: class-based programming languages, norwegian inventions, simula
 ---
 
 Simula is the name of two simulation programming languages, Simula I and Simula 67, developed in the 1960s at the Norwegian Computing Center in Oslo, by Ole-Johan Dahl and Kristen Nygaard. Syntactically, it is an approximate superset of ALGOL 60,
@@ -12,7 +12,7 @@ Simula has been used in a wide range of applications such as simulating very-lar
 Computer scientists such as Bjarne Stroustrup, creator of C++, and James Gosling, creator of Java, have acknowledged Simula as a major influence. Simula-type objects are reimplemented in C++, Object Pascal, Java, C#, and many other languages.
 ## History
 The following account is based on Jan Rune Holmevik's historical essay.
-Kristen Nygaard started writing computer simulation programs in 1957. Nygaard saw a need for a better way to describe the heterogeneity and the operation of a system. To further develop his ideas for a computer language to describe a system, Nygaard realized that he needed someone with more computer programming skills than he had. Ole-Johan Dahl joined him on his work in January 1962. Shortly after, the decision was made to link the language to ALGOL 60. By May 1962, the main concepts for a simulation language were established; SIMULA I , a specialized programming language designed for simulating discrete event systems, was born.
+Kristen Nygaard started writing computer simulation programs in 1957. Nygaard saw a need for a better way to describe the heterogeneity and the operation of a system. To further develop his ideas for a computer language to describe a system, Nygaard realized that he needed someone with more computer programming skills than he had. Ole-Johan Dahl joined him on his work in January 1962. Shortly after, the decision was made to link the language to ALGOL 60. By May 1962, the main concepts for a simulation language were established; SIMULA I, a specialized programming language designed for simulating discrete event systems, was born.
 Kristen Nygaard was invited to visit the Eckert–Mauchly Computer Corporation in late May 1962 in connection with the marketing of their new UNIVAC 1107 computer. At that visit, Nygaard presented the ideas of Simula to Robert Bemer, the director of systems programming at Univac. Bemer was a great ALGOL fan and found the Simula project compelling. Bemer was also chairperson of a session at the second international conference on information processing hosted by International Federation for Information Processing (IFIP). He invited Nygaard, who presented the paper "SIMULA – An Extension of ALGOL to the Description of Discrete-Event Networks".
 The Norwegian Computing Center got a UNIVAC 1107 in August 1963 at a considerable discount, on which Dahl implemented the SIMULA I under contract with UNIVAC. The implementation was based on the UNIVAC ALGOL 60 compiler. SIMULA I was fully operational on the UNIVAC 1107 by January 1965. In the following few years, Dahl and Nygaard spent a lot of time teaching Simula. Simula spread to several countries around the world and SIMULA I was later implemented on other computers including the Burroughs B5500 and the Russian Ural-16.
 In 1966 C. A. R. Hoare introduced the concept of record class construct, which Dahl and Nygaard extended with the concept of prefixing and other features to meet their requirements for a generalized process concept. Dahl and Nygaard presented their paper on class and subclass declarations at the IFIP Working Conference on simulation languages in Oslo, May 1967. This paper became the first formal definition of Simula 67. In June 1967, a conference was held to standardize the language and initiate a number of implementations. Dahl proposed to unify the type and the class concept. This led to serious discussions, and the proposal was rejected by the board. Simula 67 was formally standardized on the first meeting of the Simula Standards Group (SSG) in February 1968.
@@ -36,28 +36,28 @@ On 27 September 2017, an IEEE Milestone was dedicated at the University of Oslo 
 The empty computer file is the minimal program in Simula, measured by the size of the source code. It consists of one thing only; a dummy statement.
 However, the minimal program is more conveniently represented as an empty block:
 Begin
-End ;
+End;
 It begins executing and immediately terminates. The language lacks any return value from the program.
 ## Classic Hello world
 An example of a Hello world program in Simula:
 Begin
 OutText ("Hello, World!");
-Outimage ;
-End ;
+Outimage;
+End;
 Simula is case-insensitive.
 ## Classes, subclasses and virtual procedures
 A more realistic example with use of classes, subclasses and virtual procedures:
 Begin
 Class Glyph;
-Virtual : Procedure print Is Procedure print;;
+Virtual: Procedure print Is Procedure print;
 Begin
-End ;
+End;
 Glyph Class Char (c);
 Character c;
 Begin
 Procedure print;
 OutChar(c);
-End ;
+End;
 Glyph Class Line (elements);
 Ref (Glyph) Array elements;
 Begin
@@ -67,10 +67,10 @@ Integer i;
 For i:= 1 Step 1 Until UpperBound (elements, 1) Do
 elements (i).print;
 OutImage;
-End ;
-End ;
+End;
+End;
 Ref (Glyph) rg;
-Ref (Glyph) Array rgs (1 : 4);
+Ref (Glyph) Array rgs (1: 4);
 ! Main program;
 rgs (1):- New Char ('A');
 rgs (2):- New Char ('b');
@@ -78,8 +78,8 @@ rgs (3):- New Char ('b');
 rgs (4):- New Char ('a');
 rg:- New Line (rgs);
 rg.print;
-End ;
-The above example has one super class (Glyph) with two subclasses ( Char and Line ). There is one virtual procedure with two implementations. The execution starts by executing the main program. Simula lacks the concept of abstract classes, since classes with pure virtual procedures can be instantiated. This means that in the above example, all classes can be instantiated. Calling a pure virtual procedure will however produce a run-time error.
+End;
+The above example has one super class (Glyph) with two subclasses (Char and Line). There is one virtual procedure with two implementations. The execution starts by executing the main program. Simula lacks the concept of abstract classes, since classes with pure virtual procedures can be instantiated. This means that in the above example, all classes can be instantiated. Calling a pure virtual procedure will however produce a run-time error.
 ## Call by name
 Simula supports call by name so the Jensen's Device can easily be implemented. However, the default transmission mode for simple parameter is call by value, contrary to ALGOL which used call by name. The source code for the Jensen's Device must therefore specify call by name for the parameters when compiled by a Simula compiler.
 Another much simpler example is the summation function which can be implemented as follows:
@@ -89,7 +89,7 @@ Integer k, m, n; Real u;
 Begin
 Real s;
 k:= m;
-While k k ) and the expression ( u ).
+While k k and the expression (u).
 This allows the controlling variable to be used in the expression.
 Note that the Simula standard allows for certain restrictions on the controlling variable
 in a for loop. The above code therefore uses a while loop for maximum portability.
@@ -107,18 +107,18 @@ Procedure request; Begin
 If inUse Then Begin
 Wait (door);
 door.First.Out;
-End ;
-inUse:= True ;
-End ;
+End;
+inUse:= True;
+End;
 Procedure leave; Begin
-inUse:= False ;
+inUse:= False;
 Activate door.First;
-End ;
+End;
 door:- New Head;
-End ;
+End;
 Procedure report (message); Text message; Begin
 OutFix (Time, 2, 0); OutText (": " & message); OutImage;
-End ;
+End;
 Process Class Person (pname); Text pname; Begin
 While True Do Begin
 Hold (Normal (12, 4, u));
@@ -128,8 +128,8 @@ report (pname & " has entered the fitting room");
 Hold (Normal (3, 1, u));
 fittingroom1.leave;
 report (pname & " has left the fitting room");
-End ;
-End ;
+End;
+End;
 Integer u;
 Ref (FittingRoom) fittingRoom1;
 fittingRoom1:- New FittingRoom;
@@ -137,9 +137,9 @@ Activate New Person ("Sam");
 Activate New Person ("Sally");
 Activate New Person ("Andy");
 Hold (100);
-End ;
+End;
 The main block is prefixed with Simulation for enabling simulation. The simulation package can be used on any block and simulations can even be nested when simulating someone doing simulations.
-The fitting room object uses a queue ( door ) for getting access to the fitting room. When someone requests the fitting room and it's in use they must wait in this queue ( Wait (door) ). When someone leaves the fitting room the first one (if any) is released from the queue ( Activate door.first ) and accordingly removed from the door queue ( door.First.Out ).
+The fitting room object uses a queue (door) for getting access to the fitting room. When someone requests the fitting room and it's in use they must wait in this queue (Wait (door)). When someone leaves the fitting room the first one (if any) is released from the queue (Activate door.first) and accordingly removed from the door queue (door.First.Out).
 Person is a subclass of Process and its activity is described using hold (time for browsing the store and time spent in the fitting room) and calls procedures in the fitting room object for requesting and leaving the fitting room.
 The main program creates all the objects and activates all the person objects to put them into the event queue. The main program holds for 100 minutes of simulated time before the program terminates.
 

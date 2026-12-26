@@ -1,11 +1,11 @@
 ---
 title: Undang-Undang (Indonesia)
 category: Peraturan perundang-undangan Indonesia
-summary: Undang-Undang ( UU ) adalah salah satu jenis Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat (DPR) dengan persetujuan bersama Presiden.
-tags: peraturan perundang-undangan indonesia, undang, indonesia
+summary: Undang-Undang (UU) adalah salah satu jenis Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat (DPR) dengan persetujuan bersama Presiden.
+tags: undang, indonesia
 ---
 
-Undang-Undang ( UU ) adalah salah satu jenis Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat (DPR) dengan persetujuan bersama Presiden. Undang-undang memiliki kedudukan sebagai aturan main bagi rakyat untuk konsolidasi posisi politik dan hukum, untuk mengatur kehidupan bersama dalam rangka mewujudkan tujuan dalam bentuk negara. Undang-undang dapat pula dikatakan sebagai kumpulan-kumpulan prinsip yang mengatur kekuasaan pemerintah, hak rakyat, dan hubungan di antara keduanya.
+Undang-Undang (UU) adalah salah satu jenis Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat (DPR) dengan persetujuan bersama Presiden. Undang-undang memiliki kedudukan sebagai aturan main bagi rakyat untuk konsolidasi posisi politik dan hukum, untuk mengatur kehidupan bersama dalam rangka mewujudkan tujuan dalam bentuk negara. Undang-undang dapat pula dikatakan sebagai kumpulan-kumpulan prinsip yang mengatur kekuasaan pemerintah, hak rakyat, dan hubungan di antara keduanya.
 ## Dasar konstitusional
 Kekuasaan membentuk undang-undang dipegang oleh DPR. Presiden berhak mengajukan rancangan undang-undang kepada DPR. Undang-Undang Nomor 10 Tahun 2004 kemudian dicabut oleh Undang-Undang Nomor 12 Tahun 2011. RUU ini kemudian diajukan dengan surat Presiden kepada DPR, dengan ditegaskan menteri yang ditugaskan mewakili Presiden dalam melakukan pembahasan RUU di DPR. DPR kemudian mulai membahas RUU dalam jangka waktu paling lambat 60 hari sejak surat Presiden diterima.
 DPD dapat mengajukan RUU kepada DPR mengenai hal yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran serta penggabungan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta yang berkaitan dengan perimbangan keuangan pusat dan daerah. DPD ikut membahas RUU di bidang itu sejak pembahasan Tingkat I, termasuk mengajukan dan membahas DIM, dan menyampaikan pendapat pada Tingkat II sampai sebelum tahap persetujuan. Hak memberi persetujuan tetap hanya ada pada DPR dan Presiden.

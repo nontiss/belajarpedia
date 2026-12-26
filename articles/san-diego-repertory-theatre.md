@@ -2,7 +2,7 @@
 title: San Diego Repertory Theatre
 category: San Diego, California
 summary: San Diego Repertory Theater (REP) atau disebut juga Perkumpulan Sandiwara San Diego, merupakan produksi program-program sandiwara dan kesenian baru yang mengeksplorasi hal-hal spiritual, politik dan mengandung unsur-unsur budaya yang diangg
-tags: san diego  california, diego, repertory, theatre
+tags: san diego california, diego, repertory, theatre
 ---
 
 San Diego Repertory Theater (REP) atau disebut juga Perkumpulan Sandiwara San Diego, merupakan produksi program-program sandiwara dan kesenian baru yang mengeksplorasi hal-hal spiritual, politik dan mengandung unsur-unsur budaya yang dianggap penting oleh komunitasnya.
@@ -37,7 +37,7 @@ Festival yang biasanya berlangsung selama 3 minggu ini merayakan keaneka-ragaman
 ## Kerjasama Komunitas
 Menciptakan dan memelihara kerjasama komunitas merupakan pondasi dari pekerjaan REP.
 Dengan mengoperasikan Theater Lyceum dan Kompleks Galeri sebagai "Tempat Pertemuan Kebudayaan" bagi kota San Diego, REP mencoba untuk menelurkan program-program kebudayaan yang berimbang antar komunitas di San Diego dan membuka jalan bagi penduduk lokal untuk bersentuhan dengan seni.
-Pada setiap musim pertunjukan lebih dari 40 kelompok seni lokal memanfaatkan sumber sumber REP untuk memproduksi karya mereka dengan menggunakan dukungan box office , usaha pemasaran bersama, dan fasilitas lainnya.
+Pada setiap musim pertunjukan lebih dari 40 kelompok seni lokal memanfaatkan sumber sumber REP untuk memproduksi karya mereka dengan menggunakan dukungan box office, usaha pemasaran bersama, dan fasilitas lainnya.
 Ada organisasi-organisasi yang ingin memproduksi sendiri, dan mengandalkan REP dalam berbagai tingkatan dukungan, atau malah organisasi-organisasi inilah yang membantu memproduksi proyek REP.
 REP terus mencari dan menyambut kelompok-kelompok yang berbeda ke dalam Lyceum, REP juga otomatis memperbanyak basis penonton yang berbeda untuk menonton pertunjukan-pertunjukan yang diadakan di sini.
 ## Galeri Kompleks Lyceum
@@ -56,7 +56,7 @@ Program-program pendidikan lainnya yang sedang berjalan juga meliputi:
 - Sam salon; seminar amal yang dipimpin oleh Sam Woodhouse sebagai Direktur Artistik pada setiap hari Rabu pertama.
 - Berkarya Membangun Percaya Diri (Building Plays Building Pride) yang melibatkan pelajar dan angkatan muda yang tidak mampu dipandu dengan tim REP profesional yang memproduksi pertunjukan tentang sejarah budaya, tokoh-tokoh panutan, dan pilihan-pilihan positif yang dibuat dalam kehidupan.
 - Produksi Pekerja Seni Pemula (Production Artisan Apprentices) yang merekrut pekerja seni tingkat kuliahan dan profesional yang menjadikan theater sebagai pilihan karier mereka, untuk mencoba langsung sebagai pengalaman dan pelatihan pada pengerjaan konstruksi bangunan latar belakang adegan, pembuatan dan pemilihan kostum, tata cahaya, tata suara, pengorganisasian panggung dan pemeliharaan properti.
-- Conservatory : Pengadaan kelas-kelas tingkat ahli untuk akting dan teknik gerak dengan pengajar dari artis dari REP dan anggota staff artistik REP.
+- Conservatory: Pengadaan kelas-kelas tingkat ahli untuk akting dan teknik gerak dengan pengajar dari artis dari REP dan anggota staff artistik REP.
 REP menarik sekitar 150.000 orang setiap musim pertunjukan, dan pada ulang tahunnya yang ke-30, REP beroperasi dengan menelan biaya US$ 3,3 juta
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/San_Diego_Repertory_Theatre

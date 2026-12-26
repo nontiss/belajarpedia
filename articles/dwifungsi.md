@@ -2,14 +2,14 @@
 title: Dwifungsi
 category: Militer Indonesia
 summary: Dwifungsi ABRI adalah konsep peran ganda militer di Indonesia yang memberikan kewenangan kepada Tentara Nasional Indonesia (dahulu ABRI) untuk berperan tidak hanya dalam pertahanan dan keamanan, tetapi juga dalam bidang sosial-politik.
-tags: militer indonesia, politik indonesia, perserikatan orde baru, dwifungsi
+tags: politik indonesia, perserikatan orde baru, dwifungsi
 ---
 
 Dwifungsi ABRI adalah konsep peran ganda militer di Indonesia yang memberikan kewenangan kepada Tentara Nasional Indonesia (dahulu ABRI) untuk berperan tidak hanya dalam pertahanan dan keamanan, tetapi juga dalam bidang sosial-politik. Konsep ini telah menjadi bagian penting dari sejarah militer Indonesia, mengalami pasang surut, dan menjadi topik kontroversial dalam berbagai periode pemerintahan.
 ## Latar belakang
 Akar dari Dwi Fungsi ABRI dapat ditelusuri ke masa awal kemerdekaan Indonesia. Ketidakpercayaan militer terhadap kepemimpinan sipil telah muncul sejak sebelum proklamasi 1945. Dalam artikel Tempo berjudul "Yang Meluncur Tanpa Saingan" (1982), Mayor Jenderal Tahi Bonar Simatupang menyatakan bahwa fungsi ABRI tumbuh dari sejarah Republik, bukan sesuatu yang datang tiba-tiba.
 Akar-akar konsep ini sudah tertanam jauh sebelum kemerdekaan 1945. Pada masa perjuangan, para pemimpin pergerakan nasional seperti Soekarno dan Hatta tidak pernah merencanakan kemerdekaan Indonesia dicapai melalui perjuangan bersenjata. Menurut Bung Karno, kemerdekaan harus diraih lewat aksi massa yang radikal, bukan dengan bom dan dinamit.
-Seminar tersebut juga menghasilkan sebuah dokumen berjudul " Kontribusi Angkatan Darat dari Ide untuk Kabinet Ampera ." Dokumen ini terbagi dalam dua bagian utama yang mencerminkan fokus militer terhadap pemulihan nasional, yakni rencana untuk stabilisasi politik dan rencana untuk stabilisasi ekonomi. Melalui dokumen ini, Angkatan Darat menunjukkan ambisinya tidak hanya sebagai penjaga keamanan, tetapi juga sebagai aktor penting dalam penataan ulang struktur negara.
+Seminar tersebut juga menghasilkan sebuah dokumen berjudul " Kontribusi Angkatan Darat dari Ide untuk Kabinet Ampera." Dokumen ini terbagi dalam dua bagian utama yang mencerminkan fokus militer terhadap pemulihan nasional, yakni rencana untuk stabilisasi politik dan rencana untuk stabilisasi ekonomi. Melalui dokumen ini, Angkatan Darat menunjukkan ambisinya tidak hanya sebagai penjaga keamanan, tetapi juga sebagai aktor penting dalam penataan ulang struktur negara.
 Rencana stabilisasi politik memuat pandangan militer mengenai tata kelola pemerintahan yang kuat dan terkonsolidasi, sementara rencana stabilisasi ekonomi berisi langkah-langkah yang dianggap perlu untuk mengatasi krisis ekonomi yang melanda Indonesia saat itu. Kedua bagian tersebut menjadi acuan penting bagi Kabinet Ampera dalam menjalankan pemerintahan di bawah naungan kekuasaan baru pasca Soekarno.
 Setelah Soekarno mengeluarkan Dekret Presiden 1959 yang mengakhiri sistem parlementer, Nasution menjadi Menteri Pertahanan sekaligus Kepala Staf AD. MPRS mengeluarkan TAP Nomor II Tahun 1960 yang mengarahkan semua golongan untuk masuk dalam Front Nasional, termasuk Angkatan Darat yang menyatakan diri sebagai golongan fungsional. Faksi ABRI tetap memiliki seratus perwakilan selama sisa periode Orde Baru.
 ## Akhir

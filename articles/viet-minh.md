@@ -2,10 +2,10 @@
 title: Việt Minh
 category: Vietnam
 summary: Việt Minh (singkatan dari "Việt Nam Ðộc Lập Ðồng Minh Hội" atau "Liga Kemerdekaan Vietnam") didirikan oleh Hồ Chí Minh pada tahun 1941 untuk memperjuangkan kemerdekaan Vietnam dari Prancis dan menghalau pendudukan Jepang.
-tags: vietnam, sejarah vietnam, kemerdekaan
+tags: sejarah vietnam, kemerdekaan
 ---
 
-Việt Minh (singkatan dari "Việt Nam Ðộc Lập Ðồng Minh Hội" atau "Liga Kemerdekaan Vietnam") didirikan oleh Hồ Chí Minh pada tahun 1941 untuk memperjuangkan kemerdekaan Vietnam dari Prancis dan menghalau pendudukan Jepang. Liga ini merupakan organisasi yang berbeda dengan Việt Nam Cách Mạng Ðồng Minh Hội ("Liga Revolusi Vietnam", disingkat Việt Cách ) yang didirikan oleh Nguyễn Hai Than dan Hồ Ngoc Lam, yang kemudian pada tahun 1946 bersatu dalam Koalisi Nasional Vietnam.
+Việt Minh (singkatan dari "Việt Nam Ðộc Lập Ðồng Minh Hội" atau "Liga Kemerdekaan Vietnam") didirikan oleh Hồ Chí Minh pada tahun 1941 untuk memperjuangkan kemerdekaan Vietnam dari Prancis dan menghalau pendudukan Jepang. Liga ini merupakan organisasi yang berbeda dengan Việt Nam Cách Mạng Ðồng Minh Hội ("Liga Revolusi Vietnam", disingkat Việt Cách) yang didirikan oleh Nguyễn Hai Than dan Hồ Ngoc Lam, yang kemudian pada tahun 1946 bersatu dalam Koalisi Nasional Vietnam.
 ## Perang Dunia II
 Ketika Perang Dunia II, Jepang menduduki Indochina Prancis. Selain menentang pihak Prancis Vichy, Việt Minh melancarkan kempen menentang penjajah Jepang. Karena menentang Jepang, Việt Minh menerima bantuan keuangan dari pihak Amerika Serikat dan Cina, meskipun pihak Cina hendak menangkap Hồ Chí Minh selama setahun lebih ketika menentang pemerintahan tentara Jepang karena Hồ ialah seorang pengikut komunis. Ketika Jepang menyerah pada bulan Agustus 1945, pihak Jepang menyerahkan kuasa beberapa bangunan awam di Hanoi kepada Việt Minh di bawah pimpinan Hồ Chí Minh. Setelah membangun kekuatan Nasionalis lain untuk memprakarsai kemerdekaan Vietnam; Hồ memproklamirkan Republik Demokratik Vietnam pada 2 September 1945.
 ## Perang Indochina Pertama

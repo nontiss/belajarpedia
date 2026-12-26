@@ -1,11 +1,11 @@
 ---
 title: Sutojayan, Blitar
 category: Ensiklopedia
-summary: Sutojayan (Hanacaraka: ) atau yang lebih dikenal dengan nama Lodoyo , adalah salah satu kecamatan di Kabupaten Blitar yang terletak di selatan Sungai Brantas.
+summary: Sutojayan (Hanacaraka) atau yang lebih dikenal dengan nama Lodoyo, adalah salah satu kecamatan di Kabupaten Blitar yang terletak di selatan Sungai Brantas.
 tags: sutojayan, blitar
 ---
 
-Sutojayan (Hanacaraka: ) atau yang lebih dikenal dengan nama Lodoyo , adalah salah satu kecamatan di Kabupaten Blitar yang terletak di selatan Sungai Brantas. Sutojayan adalah pusat ekonomi Blitar selatan dengan kawasan perkotaan yang berkembang pesat serta memiliki fasilitas penunjang seperti Pasar Lodoyo, rumah sakit, alun-alun, terminal kecil, dan lainnya. Beberapa lokasi ikonik lain di Sutojayan antara lain hutan jati dan saluran irigasi Lodagung, Candi Bacem, Prasasti Jaring, serta sisi selatan dari Bendungan Serut (PLTA Lodoyo) dan Bendungan Wlingi Raya.
+Sutojayan (Hanacaraka) atau yang lebih dikenal dengan nama Lodoyo, adalah salah satu kecamatan di Kabupaten Blitar yang terletak di selatan Sungai Brantas. Sutojayan adalah pusat ekonomi Blitar selatan dengan kawasan perkotaan yang berkembang pesat serta memiliki fasilitas penunjang seperti Pasar Lodoyo, rumah sakit, alun-alun, terminal kecil, dan lainnya. Beberapa lokasi ikonik lain di Sutojayan antara lain hutan jati dan saluran irigasi Lodagung, Candi Bacem, Prasasti Jaring, serta sisi selatan dari Bendungan Serut (PLTA Lodoyo) dan Bendungan Wlingi Raya.
 Sutojayan merupakan pusat dari kawasan bernama Lodoyo yang mencakup seluruh Blitar selatan. Dalam kisah Reog Ponorogo, Kerajaan Lodoyo pernah bertempur melawan Kerajaan Bantarangin dari Ponorogo untuk memperebutkan Dewi Songgolangit dari Kediri. Pada zaman Kesultanan Mataram, hutan Lodoyo yang terkenal angker dibuka oleh Pangeran Prabu yang diasingkan oleh Pakubuwana I. Kisah tersebut melahirkan tradisi yang sekarang masih dilestarikan di Sutojayan seperti Jamasan Gong Kiai Pradah dan Jaranan Jur Ngasinan.
 Di zaman Belanda, Sutojayan menjadi pusat dari Kawedanan Lodoyo yaitu daerah pembantu bupati yang mencakup semua kecamatan di Blitar Selatan. Kemudian pada tahun 1992, 5 desa di selatan Sutojayan dimekarkan menjadi kecamatan baru bernama Wonotirto, sehingga sekarang Sutojayan tersisa 11 desa / kelurahan serta tidak lagi memiliki wilayah pantai.
 ## Geografi

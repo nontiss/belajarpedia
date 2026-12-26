@@ -2,14 +2,14 @@
 title: Tunggul Ametung
 category: Kerajaan Singhasari
 summary: Tunggul Ametung adalah tokoh dalam Pararaton yang menjabat sebagai adipati wilayah Tumapel, yaitu salah satu daerah bawahan kerajaan Kadiri pada masa pemerintahan Kertajaya (1185 - 1222).
-tags: kerajaan singhasari, tokoh yang dibunuh di nusantara, tokoh jawa, tunggul, ametung
+tags: tokoh yang dibunuh di nusantara, tokoh jawa, tunggul, ametung
 ---
 
 Tunggul Ametung adalah tokoh dalam Pararaton yang menjabat sebagai adipati wilayah Tumapel, yaitu salah satu daerah bawahan kerajaan Kadiri pada masa pemerintahan Kertajaya (1185 - 1222). Ia kemudian mati dibunuh pengawalnya sendiri yang bernama Ken Arok, yang kemudian mendirikan Kerajaan Singhasari.
 ## Kutukan Mpu Purwa
 Nama Tunggul Ametung hanya dijumpai dalam naskah Pararaton yang dikarang ratusan tahun sesudah zaman Kadiri dan Singhasari. Pada zaman itu jabatan akuwu mungkin setara dengan camat pada masa sekarang.
 Pararaton mengisahkan pada suatu hari Tunggul Ametung singgah ke desa Panawijen. Di sana ia berjumpa seorang gadis cantik bernama Ken Dedes, yang merupakan putri seorang pendeta bernama Mpu Purwa. Tunggul Ametung terpikat hatinya dan segera meminang Ken Dedes. Gadis itu memintanya supaya menunggu kedatangan Mpu Purwa yang saat itu sedang berada di dalam hutan. Tunggul Ametung tidak kuasa menahan keinginannya. Ia pun menculik Ken Dedes dan membawanya paksa ke Tumapel.
-Ketika Mpu Purwa pulang ke rumah, ia marah mendengar berita penculikan putrinya. Ia pun mengucapkan kutukan, barangsiapa yang telah menculik putrinya, kelak akan mati karena tikaman keris .
+Ketika Mpu Purwa pulang ke rumah, ia marah mendengar berita penculikan putrinya. Ia pun mengucapkan kutukan, barangsiapa yang telah menculik putrinya, kelak akan mati karena tikaman keris.
 ## Kisah Kematian
 Tunggul Ametung memiliki seorang pengawal kepercayaan bernama Ken Arok. Semula ia adalah penjahat buronan Kerajaan Kadiri. Tapi berkat bantuan seorang pendeta dari India bernama Lohgawe, ia dapat diterima bekerja di Tumapel.
 Ken Arok kemudian terpikat pada kecantikan Ken Dedes, yang diramalkan oleh Lohgawe akan menurunkan raja-raja tanah Jawa. Hal itu membuat hasrat Ken Arok semakin besar. Maka dengan menggunakan keris buatan Mpu Gandring, Ken Arok menjalankan niatnya untuk menyingkirkan Tunggul Ametung.
@@ -24,6 +24,6 @@ Pararaton melanjutkan bahwa Anusapati kemudian berhasil membunuh Ken Arok melalu
 Raden Wijaya pendiri Majapahit memang bukan keturunan Tunggul Ametung. Namun, istrinya, yaitu Gayatri adalah putri Kertanagara. Dari rahim Gayatri inilah lahir Tribhuwana Tunggadewi yang kemudian menjadi raja wanita pertama di Majapahit, yang juga menurunkan raja-raja selanjutnya, seperti Hayam Wuruk dan Wikramawardhana.
 Jika apa yang ditulis dalam Pararaton itu benar, maka dapat dikatakan kalau Tunggul Ametung adalah leluhur raja-raja Singhasari dan Majapahit.
 ## Kepustakaan
-- R.M. Mangkudimedja. 1979. Serat Pararaton Jilid 2 . Jakarta: Departemen Pendidikan dan Kebudayaan, Proyek Penerbitan Buku Sastra Indonesia dan Daerah
+- R.M. Mangkudimedja. 1979. Serat Pararaton Jilid 2. Jakarta: Departemen Pendidikan dan Kebudayaan, Proyek Penerbitan Buku Sastra Indonesia dan Daerah
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Tunggul_Ametung

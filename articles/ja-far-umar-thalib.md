@@ -1,11 +1,11 @@
 ---
 title: Ja'far Umar Thalib
 category: Tokoh Islam Indonesia
-summary: Ja'far bin Umar Thalib (( ); ; ; ) adalah seorang tokoh muslim Indonesia, pendiri dan pemimpin Laskar Jihad, sebuah organisasi Islam di Indonesia.
-tags: tokoh islam indonesia, arab-indonesia, kelahiran 1961, thalib
+summary: Ja'far bin Umar Thalib adalah seorang tokoh muslim Indonesia, pendiri dan pemimpin Laskar Jihad, sebuah organisasi Islam di Indonesia.
+tags: arab-indonesia, kelahiran 1961, thalib
 ---
 
-Ja'far bin Umar Thalib (( ); ; ; ) adalah seorang tokoh muslim Indonesia, pendiri dan pemimpin Laskar Jihad, sebuah organisasi Islam di Indonesia.
+Ja'far bin Umar Thalib adalah seorang tokoh muslim Indonesia, pendiri dan pemimpin Laskar Jihad, sebuah organisasi Islam di Indonesia.
 ## Kehidupan pribadi
 Ja'far Umar bin Thalib lahir di Malang, Jawa Timur pada 29 Desember 1961
 Pada 1986 sebelum kelulusannya, karena beberapa perselisihan dengan salah satu gurunya, Muhammad Yasin al-Khattib, ia meninggalkan LIPIA. Dengan bantuan direktur LIPIA, ia melanjutkan studinya di Maudoodi Institute di Lahore, Pakistan pada tahun 1986 dengan beasiswa dari pemerintah Saudi. Setelah satu tahun, ia bertengkar lagi dengan salah satu dosennya dan memutuskan untuk meninggalkan institusi sebelum menyelesaikan pendidikannya pada tahun 1987.
@@ -17,7 +17,7 @@ Jafar ditangkap pada 4 Mei 2002 di Surabaya saat ia dalam perjalanan dari Ambon.
 Pada 28 Februari 2019, Direktorat Reserse Kriminal Umum (Ditreskrimum) Polda Papua, resmi menetapkan Ja'far dan enam orang anggotanya, sebagai tersangka atas kasus pengancaman dan perusakan rumah warga, yang terjadi pada 27 Februari 2019, dikawasan Koya Barat, Distrik Muara Tami, Kota Jayapura, Papua.
 Ja'far Umar Thalib kemudian dikenakan pasal berlapis, yakni Pasal 170 ayat (2) KUHP dan Undang-undang Darurat No. 12 Tahun 1951 Pasal 2 ayat (1).
 ## Salafi dan Anti-Syiisme
-Pada peluncuran buku berjudul Mereka Bukan Thaghut , Ja'far menegaskan sikapnya bahwa ia adalah seorang Salafi sejati.
+Pada peluncuran buku berjudul Mereka Bukan Thaghut, Ja'far menegaskan sikapnya bahwa ia adalah seorang Salafi sejati.
 Sebagai hal yang biasa di kalangan para pengikut Salafi untuk menentang keras Muslim Syiah dan bahkan menganggap mereka kafir (lihat Anti-Syiisme), Ja'far pada Juni 2013 pernah mengatakan bahwa ia akan mendeklarasikan jihad melawan Muslim Syiah Indonesia yang dituduh mencoba mengintimidasi jamaah Sunni di Bekasi.
 Demikian pula tatkala masjid Al-Arqom di Pekalongan yang merupakan masjid jamaah Sunni, sebagai tempatnya menyampaikan pengajian dan ceramah diputuskan oleh wali kota Pekalongan untuk ditutup masjid tersebut pada tanggal 25 Agustus 2017 maka Ja'far Umar Thalib memperingatkan dengan ancaman kepada wali kota Pekalongan atas keputusannya melakukan penutupan terhadap masjid Al-Arqom Pekalongan. Namun Wali Kota Pekalongan yang bernama Alf Arslan Djunaid atau yang kerab disapa Alex dari PDIP tetap menutup masjid Al-Arqom maka salah seorang ustadz dari murid Ja'far Umar Thalib mendoakannya, maka pada hari Kamis tanggal 7 September 2017 wali kota Pekalongan tersebut mati secara mendadak di dalam kamar mandi rumahnya.
 ## Menyayangi Umat Islam dan Mencintai NKRI
@@ -29,16 +29,16 @@ Ja'far Umar Thalib melakukan tindakan itu supaya ingin menyadarkan Henock Niki, 
 ## Kematian
 Pada tanggal 25 Agustus 2019 sekitar pukul 12:30 WIB, Ja'far Umar Thalib meninggal dunia akibat sakit jantung yang dideritanya di Rumah Sakit Jantung dan Pembuluh Darah Harapan Kita. 1 jam setelahnya, jenazah disemayamkan di rumah duka, Masjid Al Fatah, Kampung Melayu, Jakarta Timur untuk disholatkan. Kapolri Muhammad Tito Karnavian hadir dan ikut mensholatkan, serta menyampaikan bahwa almarhum Ja'far merupakan sosok yang sangat cinta NKRI. Jenazah mantan panglima laskar jihad itu diberangkatkan dengan pesawat menuju kediamannya di Degolan, Desa Umbulmartini, Kec. Ngempak, Kab. Sleman, Yogyakarta sekitar pukul 16:30 WIB. Setibanya di rumah duka, jenazah disholatkan lagi dimasjid samping rumahnya. Esok harinya jenazah dimakamkan di belakang rumahnya sendiri dengan sederhana yang dihadiri ribuan pelayat dan bergantian mensholatkan jenazah pendiri Ponpes Ihya' As Sunnah tersebut di pemakaman.
 ## Harapan Sebelum Kematian
-Ja'far Umar Thalib di saat sudah merasa bahwa dia telah jatuh ke banyak kesalahan dalam dakwah salafiyyah dan dia merasa bahwa nama dia sudah tidak harum lagi di mata guru-gurunya yang masih pada hidup seperti Syaikh Rabi' bin Hadi Al-Madkhali, maka Ja'far Umar Thalib berdoa dengan penuh harapan: " Semoga Allah memberi kesempatan kepada saya untuk bertemu Syaikh Rabi’ bin Hadi Al-Madkhali sebelum saya mati ataupun sebelum Syaikh Rabi’ wafat ." Allah mengabulkan doanya hingga dia dapat bertemu dengannya, dengan sebab itu dia merujuk dan kembali ke dakwah salafiyyah.
+Ja'far Umar Thalib di saat sudah merasa bahwa dia telah jatuh ke banyak kesalahan dalam dakwah salafiyyah dan dia merasa bahwa nama dia sudah tidak harum lagi di mata guru-gurunya yang masih pada hidup seperti Syaikh Rabi' bin Hadi Al-Madkhali, maka Ja'far Umar Thalib berdoa dengan penuh harapan: " Semoga Allah memberi kesempatan kepada saya untuk bertemu Syaikh Rabi’ bin Hadi Al-Madkhali sebelum saya mati ataupun sebelum Syaikh Rabi’ wafat." Allah mengabulkan doanya hingga dia dapat bertemu dengannya, dengan sebab itu dia merujuk dan kembali ke dakwah salafiyyah.
 ## Pujian Tokoh-tokoh Besar
-Imam Muqbil bin Hadi Al-Wadi'i berkata pula: “ Saudara yang mulia Syaikh Ja’far bin Umar Thalib dan saudara-saudaranya yang mulia adalah dari saudara-saudara kita Ahlus Sunnah dan Syaikh Ja’far dan sebagian saudara-saudaranya adalah dari kalangan murid-murid kita ."
-Syaikh Muhammad Al-Khidhir bin Salim Al-Limbori berkata: " Syaikh Ja'far Umar Thalib adalah orang Indonesia yang pertama-tama menuntut ilmu di Darul Hadits Dammaj Yaman, ia dijuluki dengan julukan Syaikhul Asatidz ."
-Jend. Pol. (Purn) Prof. Drs. H. Tito Karnavian M.A, Ph.D berkata saat menjenguk jenazah dia: " Saya secara pribadi merasa amat berduka sedalamnya karena mengenal secara pribadi dengan dia sudah cukup lama. Dia adalah sosok yang sangat cinta NKRI, dan sangat cinta kepada umat Islam ."
-Jend. Pol. (Purn) Prof. Drs. H. Tito Karnavian M.A, Ph.D berkata pula: " Banyak yang mungkin berpandangan negatif kepada dia, ada stigma yang mengatakan teroris, saya membela karena saya tau persis bagaimana keterlibatan dia pada saat di Ambon dan di Poso . "
-Dr. H. M. Busyro Muqoddas, SH. M.Hum berkata saat prosesi pemakaman dia: " Saya sudah lama kenal dia, sejak 1995. Dia tokoh muballigh. Konsen di aktivitas keislaman, di masjid-masjid ."
+Imam Muqbil bin Hadi Al-Wadi'i berkata pula: “ Saudara yang mulia Syaikh Ja’far bin Umar Thalib dan saudara-saudaranya yang mulia adalah dari saudara-saudara kita Ahlus Sunnah dan Syaikh Ja’far dan sebagian saudara-saudaranya adalah dari kalangan murid-murid kita."
+Syaikh Muhammad Al-Khidhir bin Salim Al-Limbori berkata: " Syaikh Ja'far Umar Thalib adalah orang Indonesia yang pertama-tama menuntut ilmu di Darul Hadits Dammaj Yaman, ia dijuluki dengan julukan Syaikhul Asatidz."
+Jend. Pol. (Purn) Prof. Drs. H. Tito Karnavian M.A, Ph.D berkata saat menjenguk jenazah dia: " Saya secara pribadi merasa amat berduka sedalamnya karena mengenal secara pribadi dengan dia sudah cukup lama. Dia adalah sosok yang sangat cinta NKRI, dan sangat cinta kepada umat Islam."
+Jend. Pol. (Purn) Prof. Drs. H. Tito Karnavian M.A, Ph.D berkata pula: " Banyak yang mungkin berpandangan negatif kepada dia, ada stigma yang mengatakan teroris, saya membela karena saya tau persis bagaimana keterlibatan dia pada saat di Ambon dan di Poso. "
+Dr. H. M. Busyro Muqoddas, SH. M.Hum berkata saat prosesi pemakaman dia: " Saya sudah lama kenal dia, sejak 1995. Dia tokoh muballigh. Konsen di aktivitas keislaman, di masjid-masjid."
 Dr. H. M. Busyro Muqoddas, SH. M.Hum juga berkata tentang dia: " Jafar Umar Thalib adalah sosok yang cukup berpengaruh ".
 Brigjen. Pol. Karyoto berkata tentang Syaikh Ja'far Umar Thalib: " Secara pribadi, dia sebagai ulama, aktivis pendidikan, apalagi saya muslim, salut sama dia, kami merasa kehilangan. "
-Dr. H. Hamzah Haz MA, Ph.D berkata kepada Syaikh Ja'far Umar Thalib soal penuntasan kerusuhan Ambon: " Saya santri, saya yang ikut Ustadz . "
+Dr. H. Hamzah Haz MA, Ph.D berkata kepada Syaikh Ja'far Umar Thalib soal penuntasan kerusuhan Ambon: " Saya santri, saya yang ikut Ustadz. "
 ## Muridnya Yang Paling Unik
 Salah satu dari sekian murid-murid Ja'far Umar Thalib hanya ada satu orang murid yang menjadi Tokoh Pendiri Bela Diri Jalanan Muslim Modern MOSSDEF SYSTEM, dan dia adalah Grand Master Agung Mossdef yang memiliki nama asli adalah Raden Nugroho Agung Wibowo dan memiliki nama kuniyah ialah Abu Haidar as-Salafy. Dan bahkan murid Ja'far Umar Thalib ini meraih penghargaan Lembaga Prestasi Indonesia-Dunia di dalam bidang olahraga, yaitu sebagai Pencipta Bela Diri Jalanan Berbadan Hukum Yang Bersifat Independent Pertama Di Indonesia.
 

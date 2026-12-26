@@ -1,11 +1,11 @@
 ---
 title: Petter Solberg
 category: Pembalap reli
-summary: Petter "Hollywood" Solberg ( ) adalah seorang pereli World Rally Championship (WRC) yang berasal dari Norwegia. Saat ini Solberg bergabung bersama tim Subaru. Petter Solberg adalah juara dunia WRC tahun 2003.
-tags: pembalap reli, petter, solberg
+summary: Petter "Hollywood" Solberg adalah seorang pereli World Rally Championship (WRC) yang berasal dari Norwegia. Saat ini Solberg bergabung bersama tim Subaru. Petter Solberg adalah juara dunia WRC tahun 2003.
+tags: petter, solberg
 ---
 
-Petter "Hollywood" Solberg ( ) adalah seorang pereli World Rally Championship (WRC) yang berasal dari Norwegia. Saat ini Solberg bergabung bersama tim Subaru. Petter Solberg adalah juara dunia WRC tahun 2003.
+Petter "Hollywood" Solberg adalah seorang pereli World Rally Championship (WRC) yang berasal dari Norwegia. Saat ini Solberg bergabung bersama tim Subaru. Petter Solberg adalah juara dunia WRC tahun 2003.
 Solberg menikah dengan wanita asal Swedia yang juga berprofesi sebagai pereli yaitu Pernilla Walfridsson. Pasangan ini mempunyai seorang anak laki-laki bernama Oliver. Pernilla merupakan putri dari mantan pereli tim Volvo tahun 1980-an Peringe Walfridsson. Sampai saat ini Pernilla dijuluki oleh sebagian orang sebagai pereli wanita tercepat didunia selain Jutta Klienschmitz dari Jerman.
 ## Perjalanan Karier
 ## Sebelum WRC

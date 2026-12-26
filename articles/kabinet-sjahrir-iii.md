@@ -2,7 +2,7 @@
 title: Kabinet Sjahrir III
 category: Kabinet Indonesia
 summary: Kabinet Sjahrir Ketiga atau Kabinet Sjahrir III adalah kabinet ketiga yang dibentuk dan dipimpin oleh Perdana Menteri Sutan Sjahrir pada tanggal 2 Oktober 1946 dan bertugas hingga tanggal 27 Juni 1947.
-tags: kabinet indonesia, pendirian tahun 1946 di indonesia, pembubaran tahun 1947 di indonesia, kabinet, sjahrir
+tags: pendirian tahun 1946 di indonesia, pembubaran tahun 1947 di indonesia, kabinet, sjahrir
 ---
 
 Kabinet Sjahrir Ketiga atau Kabinet Sjahrir III adalah kabinet ketiga yang dibentuk dan dipimpin oleh Perdana Menteri Sutan Sjahrir pada tanggal 2 Oktober 1946 dan bertugas hingga tanggal 27 Juni 1947.

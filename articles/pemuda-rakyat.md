@@ -1,11 +1,11 @@
 ---
 title: Pemuda Rakyat
 category: Komunis
-summary: Pemuda Rakyat (Ejaan Van Ophuijsen: Pemuda Rakjat ) adalah sayap pemuda dari Partai Komunis Indonesia (PKI). Organisasi ini dibentuk sebagai Pemuda Sosialis Indonesia (Pesindo).
-tags: komunis, organisasi massa dari partai komunis indonesia, pemuda, rakyat
+summary: Pemuda Rakyat (Ejaan Van Ophuijsen: Pemuda Rakjat) adalah sayap pemuda dari Partai Komunis Indonesia (PKI). Organisasi ini dibentuk sebagai Pemuda Sosialis Indonesia (Pesindo).
+tags: organisasi massa dari partai komunis indonesia, pemuda, rakyat
 ---
 
-Pemuda Rakyat (Ejaan Van Ophuijsen: Pemuda Rakjat ) adalah sayap pemuda dari Partai Komunis Indonesia (PKI). Organisasi ini dibentuk sebagai Pemuda Sosialis Indonesia (Pesindo). Awalnya, organisasi ini didirikan atas inisiatif Menteri Pertahanan saat itu, Amir Sjarifoeddin, sebagai sayap pemuda Partai Sosialis Indonesia.
+Pemuda Rakyat (Ejaan Van Ophuijsen: Pemuda Rakjat) adalah sayap pemuda dari Partai Komunis Indonesia (PKI). Organisasi ini dibentuk sebagai Pemuda Sosialis Indonesia (Pesindo). Awalnya, organisasi ini didirikan atas inisiatif Menteri Pertahanan saat itu, Amir Sjarifoeddin, sebagai sayap pemuda Partai Sosialis Indonesia.
 ## Latar belakang
 Pemuda Rakyat sebelumnya dikenal dengan nama Pemuda Sosialis Indonesia, sebuah organisasi pemuda yang berlandaskan asas sosialisme untuk mendukung Republik Indonesia yang berdaulat. Pada 10 November 1945, Kongres Pemuda Seluruh Indonesia diselenggarakan di Yogyakarta atas prakarsa Amir Sjarifoeddin. Tujuan utama kongres ini adalah untuk menyatukan organisasi-organisasi pemuda di Indonesia dalam satu wadah. Namun, Amir Sjarifoeddin ternyata memiliki maksud lain, yakni mengarahkan dukungan para pemuda ke Partai Sosialis yang ia pimpin. Hal ini terlihat dari usahanya yang intensif mencari dukungan dari tokoh-tokoh pemuda yang aktif sejak pendudukan Jepang tahun 1942. Setelah Pemberontakan PKI 1948, Pesindo mulai kehilangan kekuatan politik dan anggota-anggotanya. Pesindo pun harus kehilangan pemimpin mereka, Amir Sjarifoeddin, serta tokoh-tokoh lainnya, akibat keterlibatan mereka dalam pemberontakan tersebut. Amir Sjarifoeddin kemudian digantikan oleh Ir. Setiadi sebagai ketua. Pada 4-12 November 1950, kongres Pesindo diadakan di Jakarta dan menghasilkan keputusan untuk mengganti nama Pesindo menjadi Pemuda Rakyat, sehingga secara resmi Pesindo beralih fungsi dan nama menjadi Pemuda Rakyat.
 ## Sejarah

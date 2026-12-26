@@ -1,11 +1,11 @@
 ---
 title: Mandi wajib
 category: Hukum Islam
-summary: Mandi besar atau mandi wajib ( ) adalah mandi atau menuangkan air ke seluruh badan dengan tata cara tertentu untuk menghilangkan hadats besar. Hal itu adalah pengertian dalam syariat Islam.
-tags: hukum islam, mandi, taharah, wajib
+summary: Mandi besar atau mandi wajib adalah mandi atau menuangkan air ke seluruh badan dengan tata cara tertentu untuk menghilangkan hadats besar. Hal itu adalah pengertian dalam syariat Islam.
+tags: mandi, taharah, wajib
 ---
 
-Mandi besar atau mandi wajib ( ) adalah mandi atau menuangkan air ke seluruh badan dengan tata cara tertentu untuk menghilangkan hadats besar. Hal itu adalah pengertian dalam syariat Islam. Arti al-gusl secara etimologi adalah menuangkan air pada sesuatu.
+Mandi besar atau mandi wajib adalah mandi atau menuangkan air ke seluruh badan dengan tata cara tertentu untuk menghilangkan hadats besar. Hal itu adalah pengertian dalam syariat Islam. Arti al-gusl secara etimologi adalah menuangkan air pada sesuatu.
 ## Hukum
 Seluruh imam mazhab menyepakati bahwa hukum mandi wajib adalah wajib setelah laki-laki dan perempuan bersetubuh hingga kedua kelaminnya saling bersentuhan. Kewajiban ini berlaku meskipun air mani tidak keluar. Sedangkan menurut Abu Dawud, mandi wajib hanya diwajibkan ketika air mani keluar. Pendapat ini juga dikemukakan oleh beberapa Sahabat Nabi.
 Wanita muslimah juga harus menyucikan diri dengan melakukan mandi wajib apabila dia telah selesai dari masa haid.
@@ -17,8 +17,8 @@ Sebagai pembeda mandi biasa dengan mandi wajib perbedaannya terletak pada niatny
 Untuk melakukan mandi janabah, maka ada beberapa hal yang harus dikerjakan karena merupakan rukun (pokok), di antaranya adalah:
 - Mengguyur air keseluruh badan;
 - Mengguyur kepala tiga kali, kemudian guyur bagian tubuh yang lain.
-Dengan seseorang memenuhi rukun mandi di atas, maka mandinya dianggap sudah sah, dengan disertai niat untuk mandi wajib ( al ghuslu ). Jika seseorang mandi di pancuran ( shower ) dan air mengenai seluruh tubuhnya, maka mandinya sudah dianggap sah.
-Kemudian untuk berkumur-kumur ( madhmadhoh ), memasukkan air dalam hidung ( istinsyaq ) dan menggosok-gosok badan ( ad dalk ) adalah perkara yang disunnahkan menurut mayoritas ulama.
+Dengan seseorang memenuhi rukun mandi di atas, maka mandinya dianggap sudah sah, dengan disertai niat untuk mandi wajib (al ghuslu). Jika seseorang mandi di pancuran (shower) dan air mengenai seluruh tubuhnya, maka mandinya sudah dianggap sah.
+Kemudian untuk berkumur-kumur (madhmadhoh), memasukkan air dalam hidung (istinsyaq) dan menggosok-gosok badan (ad dalk) adalah perkara yang disunnahkan menurut mayoritas ulama.
 ## Tata cara mandi sempurna
 Berikut adalah tata cara mandi yang disunnahkan, ketika seorang Muslim melakukannya, maka akan membuat mandi wajib tadi lebih sempurna. Yang menjadi dalil dari bahasan ini adalah dua dalil yaitu hadits dari ‘Aisyah dan hadits dari Maimunah.
 - Mencuci tangan terlebih dahulu sebanyak tiga kali sebelum tangan tersebut dimasukkan dalam bejana atau sebelum mandi;

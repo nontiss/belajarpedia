@@ -2,7 +2,7 @@
 title: Ayu Puspa Ningtyas
 category: Artikel artis Indonesia yang perlu diberi gambar
 summary: Ayu Puspa Ningtyas adalah kontestan Puteri Indonesia 2014 mewakili Provinsi Sulawesi Tenggara. Ia adalah seorang sarjana hukum dari Universitas Dayanu Ikhsanuddin, Baubau dan saat ini bekerja sebagai seorang karyawati.
-tags: artikel artis indonesia yang perlu diberi gambar, peserta puteri indonesia, tokoh sulawesi tenggara, puspa, ningtyas
+tags: peserta puteri indonesia, tokoh sulawesi tenggara, puspa, ningtyas
 ---
 
 Ayu Puspa Ningtyas adalah kontestan Puteri Indonesia 2014 mewakili Provinsi Sulawesi Tenggara. Ia adalah seorang sarjana hukum dari Universitas Dayanu Ikhsanuddin, Baubau dan saat ini bekerja sebagai seorang karyawati.

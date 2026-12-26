@@ -1,11 +1,11 @@
 ---
 title: Organisasi Papua Merdeka
 category: Organisasi Papua Merdeka
-summary: Organisasi Papua Merdeka (disingkat sebagai OPM ) adalah sebuah nama yang diberikan kepada gerakan separatis yang bertujuan untuk memisahkan Papua dari Indonesia dan mendirikan negara merdeka di wilayah tersebut.
-tags: organisasi papua merdeka, konflik papua, perang yang melibatkan indonesia, organisasi, papua
+summary: Organisasi Papua Merdeka (disingkat sebagai OPM) adalah sebuah nama yang diberikan kepada gerakan separatis yang bertujuan untuk memisahkan Papua dari Indonesia dan mendirikan negara merdeka di wilayah tersebut.
+tags: konflik papua, perang yang melibatkan indonesia, organisasi, papua
 ---
 
-Organisasi Papua Merdeka (disingkat sebagai OPM ) adalah sebuah nama yang diberikan kepada gerakan separatis yang bertujuan untuk memisahkan Papua dari Indonesia dan mendirikan negara merdeka di wilayah tersebut. Wilayah ini saat ini terbagi menjadi enam provinsi di Indonesia, yaitu Papua Tengah, Papua Pegunungan, Papua, Papua Selatan, Papua Barat Daya, dan Papua Barat, yang sebelumnya dikenal sebagai Papua, Irian Jaya, dan Irian Barat.
+Organisasi Papua Merdeka (disingkat sebagai OPM) adalah sebuah nama yang diberikan kepada gerakan separatis yang bertujuan untuk memisahkan Papua dari Indonesia dan mendirikan negara merdeka di wilayah tersebut. Wilayah ini saat ini terbagi menjadi enam provinsi di Indonesia, yaitu Papua Tengah, Papua Pegunungan, Papua, Papua Selatan, Papua Barat Daya, dan Papua Barat, yang sebelumnya dikenal sebagai Papua, Irian Jaya, dan Irian Barat.
 Gerakan ini terdiri dari tiga elemen: kelompok unit bersenjata yang berbeda, masing-masing dengan kontrol teritorial terbatas tanpa komandan tunggal; beberapa kelompok di wilayah yang melakukan demonstrasi dan protes; dan sekelompok kecil pemimpin yang berbasis di luar negeri yang meningkatkan kesadaran akan isu-isu di wilayah tersebut sambil berjuang untuk dukungan internasional untuk kemerdekaan.
 Sejak awal, OPM juga menempuh upaya jalur diplomatik, melakukan upacara pengibaran bendera Bintang Kejora, dan aksi terorisme sebagai bagian dari konflik Papua. Pendukung secara rutin menampilkan bendera Bintang Kejora dan simbol lain dari separatis Papua, seperti lagu kebangsaan "Hai Tanahku Papua" dan lambang negara, yang telah diadopsi pada periode 1961 sampai pemerintahan Indonesia dimulai pada Mei 1963 di bawah Perjanjian New York. Gerakan militan ini dianggap sebagai organisasi separatis di Indonesia, dan aktivitasnya telah menimbulkan tuduhan makar.
 ## Sejarah
@@ -30,9 +30,9 @@ Tanggal 1 Juli 2012, patroli keamanan rutin yang diserang OPM mengakibatkan seor
 Tanggal 9 Juli 2012, tiga orang diserang dan tewas di Paniai, Papua. Salah satu korban adalah anggota TNI. Dua lainnya adalah warga sipil, termasuk bocah berusia 8 tahun. Bocah tersebut ditemukan dengan luka tusuk di bagian dada.
 ## Sayap Militer
 Gerakan Papua Merdeka memiliki 3 sayap bersenjata yaitu:
-- Tentara Pembebasan Nasional Papua Barat ( ; disingkat sebagai TPNPB ) (TPNPB-OPM) dipimpin oleh Goliath Tabuni.
-- Tentara Revolusi West Papua ( ; disingkat sebagai TRWP ) dipimpin oleh Mathias Wenda.
-- Tentara Nasional Papua Barat ( ; disingkat sebagai TNPB ) dipimpin oleh Fernando Worobay.
+- Tentara Pembebasan Nasional Papua Barat (disingkat sebagai TPNPB) (TPNPB-OPM) dipimpin oleh Goliath Tabuni.
+- Tentara Revolusi West Papua (disingkat sebagai TRWP) dipimpin oleh Mathias Wenda.
+- Tentara Nasional Papua Barat (disingkat sebagai TNPB) dipimpin oleh Fernando Worobay.
 ## Hierarki organisasi dan otoritas pemerintahan
 Organisasi internal OPM sulit untuk ditentukan. Pada tahun 1996 'Panglima Tertinggi' OPM adalah Mathias Wenda. Juru bicara OPM di Sydney, John Otto Ondawame, mengatakan telah lebih atau kurang dari sembilan titah kemerdekaan.
 Pada tahun 2009, sebuah kelompok perintah OPM yang dipimpin oleh Jenderal Goliat Tabuni (Kabupaten Puncak Jaya) sebagai fitur pada laporan menyamar tentang gerakan kemerdekaan Papua Barat.

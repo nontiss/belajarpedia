@@ -1,11 +1,11 @@
 ---
 title: Nikaragua
 category: Nikaragua
-summary: Nikaragua ( ), dengan nama resmi Republik Nikaragua ( ), adalah sebuah negara berbentuk republik di Amerika Tengah yang berbatasan dengan Honduras dan El Salvador di sebelah utara dan barat laut, Kosta Rika di selatan, Samudera Pasifik di b
-tags: nikaragua, negara di amerika tengah, negara di amerika utara
+summary: Nikaragua, dengan nama resmi Republik Nikaragua, adalah sebuah negara berbentuk republik di Amerika Tengah yang berbatasan dengan Honduras dan El Salvador di sebelah utara dan barat laut, Kosta Rika di selatan, Samudera Pasifik di b
+tags: negara di amerika tengah, negara di amerika utara
 ---
 
-Nikaragua ( ), dengan nama resmi Republik Nikaragua ( ), adalah sebuah negara berbentuk republik di Amerika Tengah yang berbatasan dengan Honduras dan El Salvador di sebelah utara dan barat laut, Kosta Rika di selatan, Samudera Pasifik di barat, serta Laut Karibia di timur. Negara ini adalah yang terbesar di wilayah tersebut dan yang paling rendah kepadatan penduduknya.
+Nikaragua, dengan nama resmi Republik Nikaragua, adalah sebuah negara berbentuk republik di Amerika Tengah yang berbatasan dengan Honduras dan El Salvador di sebelah utara dan barat laut, Kosta Rika di selatan, Samudera Pasifik di barat, serta Laut Karibia di timur. Negara ini adalah yang terbesar di wilayah tersebut dan yang paling rendah kepadatan penduduknya.
 Nama Nikaragua diambil dari kata Nicarao, sebuah nama suku di pesisir Lago Nicaragua dan kata agua yang berarti air dalam bahasa Spanyol. Orang-orang Nicarao tersebut datang dari utara setelah jatuhnya Teotihuacán atas anjuran dari pemuka agama mereka.
 Mayoritas penduduk Nikaragua beragama Katolik.
 ## Sejarah
@@ -28,7 +28,7 @@ Angkatan Bersenjata Nikaragua terdiri dari berbagai kontingen militer. Nikaragua
 Meskipun tentara memiliki sejarah militer yang kasar, sebagian dari pasukannya, yang dikenal sebagai penjaga nasional, menjadi terintegrasi dengan apa yang sekarang menjadi Polisi Nasional Nikaragua. Intinya, polisi menjadi gendarmerie. Elemen dan tenaga lain yang tidak dikhususkan untuk polisi nasional dikirim untuk mengembangkan Tentara Nikaragua yang baru.
 Pada 2017, Nikaragua menandatangani perjanjian PBB tentang Larangan Senjata Nuklir.
 ## Pembagian administratif
-Nikaragua dibagi menjadi 15 departemen ( departamentos ) dan 2 daerah otonomi.
+Nikaragua dibagi menjadi 15 departemen (departamentos) dan 2 daerah otonomi.
 - Departemen
 - Boaco
 - Carazo
@@ -65,7 +65,7 @@ Cagar Alam Laguna Apoyo diciptakan oleh letusan Gunung Api Apoyo sekitar 23.000 
 Ski pasir telah menjadi atraksi populer di gunung berapi Cerro Negro di León. Baik gunung berapi aktif maupun tidak aktif dapat didaki. Beberapa gunung berapi yang paling banyak dikunjungi diantaranya Masaya Volcano, Momotombo, Mombacho, Cosigüina dan Ometepe's Maderas and Concepción.
 Ekowisata bertujuan untuk menjadi sadar secara ekologis dan sosial yang berfokus pada budaya lokal, hutan belantara, dan petualangan. Ekowisata Nikaragua berkembang setiap tahun. Ia menawarkan sejumlah wisata ekowisata dan tempat yang sempurna untuk petualang. Nikaragua memiliki tiga ekoregion (Pasifik, Tengah, dan Atlantik) yang berisi gunung berapi, hutan hujan tropis, dan lahan pertanian. Sebagian besar penginapan ramah lingkungan dan tujuan wisata lainnya yang berfokus pada lingkungan dapat ditemukan di Pulau Ometepe, terletak di tengah Danau Nikaragua hanya satu jam perjalanan dengan perahu dari Granada. Sementara beberapa milik asing, yang lain dimiliki oleh keluarga lokal.
 ## Demografi
-Menurut penelitian tahun 2014 yang diterbitkan dalam jurnal Genetics and Molecular Biology , keturunan Eropa mendominasi 69% penduduk Nikaragua, diikuti oleh keturunan Afrika 20%, dan terakhir keturunan pribumi 11%. Sebuah penelitian Jepang tentang "Komponen Genomik dalam demografi Amerika" menunjukkan bahwa rata-rata nenek moyang orang Nikaragua adalah 58–62% Eropa, 28% penduduk asli Amerika, dan 14% Afrika dengan kontribusi Timur Dekat yang sangat kecil. Data non-genetik dari CIA World Factbook menetapkan bahwa dari populasi Nikaragua tahun 2016 sebanyak 5.966.798, sekitar 69% adalah Mestizo, 17% kulit putih, 5% penduduk asli Amerika, dan 9% kulit hitam dan ras lainnya.
+Menurut penelitian tahun 2014 yang diterbitkan dalam jurnal Genetics and Molecular Biology, keturunan Eropa mendominasi 69% penduduk Nikaragua, diikuti oleh keturunan Afrika 20%, dan terakhir keturunan pribumi 11%. Sebuah penelitian Jepang tentang "Komponen Genomik dalam demografi Amerika" menunjukkan bahwa rata-rata nenek moyang orang Nikaragua adalah 58–62% Eropa, 28% penduduk asli Amerika, dan 14% Afrika dengan kontribusi Timur Dekat yang sangat kecil. Data non-genetik dari CIA World Factbook menetapkan bahwa dari populasi Nikaragua tahun 2016 sebanyak 5.966.798, sekitar 69% adalah Mestizo, 17% kulit putih, 5% penduduk asli Amerika, dan 9% kulit hitam dan ras lainnya.
 Ibukota Managua adalah kota terbesar dengan perkiraan populasi 1.042.641 pada tahun 2016. Pada tahun 2005, lebih dari 5 juta orang tinggal di kawasan Pasifik, Tengah dan Utara dan 700.000 di kawasan Karibia.
 Ada komunitas ekspatriat yang berkembang yang mayoritas berpindah untuk bisnis, investasi atau pensiun dari seluruh dunia, seperti dari AS, Kanada, Taiwan, dan negara-negara Eropa; mayoritas telah menetap di Managua, Granada dan San Juan del Sur.
 Banyak orang Nikaragua tinggal di luar negeri, khususnya di Kosta Rika, Amerika Serikat, Spanyol, Kanada, dan negara-negara Amerika Tengah lainnya.

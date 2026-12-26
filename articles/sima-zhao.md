@@ -2,12 +2,12 @@
 title: Sima Zhao
 category: Kelahiran 211
 summary: Sima Zhao (211-264) nama kehormatan Zishang adalah anak dari kepala ahli strategi perang Perdana Menteri Sima Yi dari negara Cao Wei saat Zaman Tiga Negara di Tiongkok.
-tags: kelahiran 211, kematian 265, tokoh zaman tiga negara
+tags: kematian 265, tokoh zaman tiga negara
 ---
 
 Sima Zhao (211-264) nama kehormatan Zishang adalah anak dari kepala ahli strategi perang Perdana Menteri Sima Yi dari negara Cao Wei saat Zaman Tiga Negara di Tiongkok.
 Dia berusaha untuk mengontrol dan mengurus negara Cao Wei yang telah diambil alih oleh ayahnya, Sima Yi dan abang kandungnya Sima Shi. Sima Zhao berhasil mengalahkan negara Shu Han di barat dan memaksa Shu menyerah yang di mana saat itu Shu di bawah kepemimpinan anak Liu Bei, Liu Shan (Chan). Anak Sima Zhao yaitu Sima Yan pada akhirnya menggulingkan negara Cao Wei sendiri dan mendirikan dinasti Jin. Setelah menjadi kaisar, Sima Yan memberi hormat kepada ayahnya dengan nama anumerta Kaisar Wen dari Jin dan nama kuil Taizu (太祖).
-Sebuah peribahasa Tionghoa yang melibatkan dan terinspirasi dari Sima Zhao adalah "Semuanya di jalan mengetahui apa yang dipikirkan Sima Zhao" (司馬昭之心, 路人皆知) yang artinya niat tersembunyi seseorang (dalam kasus ini merebut taktha kekuasaan) sangat diketahui orang sampai itu bukanlah rahasia lagi. Peribahasa ini muncul dari ucapan Cao Mao, kaisar Cao Wei keempat yang melancarkan upaya untuk menyingkirkan Sima Zhao dan keluarganya untuk mengembalikan kekuatan kepada keluarga kekaisaran tetapi gagal.
+Sebuah peribahasa Tionghoa yang melibatkan dan terinspirasi dari Sima Zhao adalah "Semuanya di jalan mengetahui apa yang dipikirkan Sima Zhao" yang artinya niat tersembunyi seseorang (dalam kasus ini merebut taktha kekuasaan) sangat diketahui orang sampai itu bukanlah rahasia lagi. Peribahasa ini muncul dari ucapan Cao Mao, kaisar Cao Wei keempat yang melancarkan upaya untuk menyingkirkan Sima Zhao dan keluarganya untuk mengembalikan kekuatan kepada keluarga kekaisaran tetapi gagal.
 ## Kehidupan awal
 Sima Zhao lahir pada 211 sebagai putra bungsu Sima Yi dan Zhang Chunhua dan adik Sima Shi. Karena ayahnya Sima Yi merupakan pejabat penting di pemerintahan, karier politik Sima Zhao naik secara pesat. Atas jasa ayahnya dalam menghancurkan Yan, Sima Zhao dianugerahi gelar Marquis Xincheng menjelang akhir tahun 238. Sekitar tahun 240, ia diangkat menjadi Jenderal Tuan-tuan Koloni Pertanian (典農中郎將). Setahun kemudian, sekitar tahun 241, ia diangkat sebagai Prajurit Kavaleri Biasa (散騎常侍). Pada bulan Maret 244, ia ikut serta dalam kampanye Cao Shuang yang gagal melawan Shu, di mana ia berhasil mengusir serangan malam di kampnya yang dipimpin oleh pasukan Shu. Meskipun kampanye tersebut pada akhirnya gagal, ia dipromosikan ke pangkat Konsultan Tuan-tuan (jabatan yang biasanya dianggap sebagai pengganti, di mana ia sendiri ditahan selama lebih dari lima tahun, yang kemungkinan besar diberikan kepadanya oleh Cao Shuang dan kelompoknya sehingga ia tidak akan maju lebih jauh dalam politik).
 ## Karier sampai 255
@@ -27,10 +27,10 @@ Setelah mengalahkan pemberontakan Zhong Hui, Sima Zhao dianugerahi gelar Raja Ji
 Kemudian Sima Zhao mulai memikirkan ahli warisnya. Ia awalnya ingin menunjuk putra keduanya Sima You yang diadopsi oleh Sima Shi sebagai putranya sendiri karena Sima Shi tidak memiliki anak laki-laki, dibawah rasional atas jasa Sima Shi kepada keluarga dalam mengambil dan mempertahankan kekuasaan, penerus harus dikembalikan ke garis keturunannya. Mayoritas penasihatnya meminta Sima Zhao untuk memilih putra sulungnya, Sima Yan sebagai penerusnya. Sima Zhao akhirnya membulatkan tekad untuk mewariskan kepada Sima Yan.
 Pada 6 September 265, Sima Zhao meninggal sebelum ia meraih kekuatan kekaisaran apapun, walaupun upacara pemakamannya dilaksanakan dengan penghargaan kekaisaran pada 20 Oktober 265. Lima bulan kemudian, Sima Yan yang sebelumnya mewarisi mandat ayahnya bakal menggulingkan Cao Huan yang mundur dan kemudian naik taktha sebagai Kaisar Wu dari Jin, mendirikan Dinasti Jin. Setelah ia naik taktha, Sima Yan memberi penghormatan kepada ayahnya dengan nama anumerta Kaisar Wen dari Jin (晉文帝).
 ## Keluarga
-- Permaisuri Wenming dari klan Wang dari Donghai ( ; 217–268), nama pribadi Yuanji ( )
-- Putri Jingzhao ( )
-- Sima Yan, Kaisar Wu ( ; 236–290), putra sulung
-- Sima You, Pangeran Qixian ( ; 248–283), putra kedua
+- Permaisuri Wenming dari klan Wang dari Donghai (217–268), nama pribadi Yuanji 
+- Putri Jingzhao 
+- Sima Yan, Kaisar Wu (236–290), putra sulung
+- Sima You, Pangeran Qixian (248–283), putra kedua
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sima_Zhao

@@ -2,7 +2,7 @@
 title: Energi berkelanjutan
 category: Teknologi
 summary: Energi berkelanjutan adalah penyediaan energi yang berkelanjutan yang memenuhi kebutuhan saat ini tanpa mengorbankan kemampuan generasi mendatang untuk memenuhi kebutuhan mereka.
-tags: teknologi, energi, energi berkelanjutan, berkelanjutan
+tags: energi, energi berkelanjutan, berkelanjutan
 ---
 
 Energi berkelanjutan adalah penyediaan energi yang berkelanjutan yang memenuhi kebutuhan saat ini tanpa mengorbankan kemampuan generasi mendatang untuk memenuhi kebutuhan mereka.

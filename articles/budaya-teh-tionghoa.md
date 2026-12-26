@@ -2,7 +2,7 @@
 title: Budaya teh Tionghoa
 category: Budaya Tionghoa
 summary: Budaya teh Tionghoa merujuk pada cara-cara menyiapkan teh pada saat meminum teh di Tiongkok.
-tags: budaya tionghoa, teh, budaya, tionghoa
+tags: teh, budaya, tionghoa
 ---
 
 Budaya teh Tionghoa merujuk pada cara-cara menyiapkan teh pada saat meminum teh di Tiongkok. Budaya teh Tionghoa ini berbeda dalam cara menyiapkan, rasa, dan saat untuk meminum teh dengan yang di negara Eropa, seperti Inggris dan negara Asia lainnya, seperti Jepang. Teh memang masih dikonsumsi rutin, baik dalam acara santai maupun acara resmi. Selain menjadi minuman yang disukai umum, teh juga digunakan sebagai minuman tradisional dan untuk pengobatan.

@@ -2,7 +2,7 @@
 title: Battle of Evesham
 category: 1265 in England
 summary: The Battle of Evesham (4 August 1265) was one of the two main battles of 13th century England's Second Barons' War.
-tags: 1265 in england, military history of worcestershire, battles of the barons' wars, battle, evesham
+tags: military history of worcestershire, battles of the barons' wars, battle, evesham
 ---
 
 The Battle of Evesham (4 August 1265) was one of the two main battles of 13th century England's Second Barons' War. It marked the defeat of Simon de Montfort, Earl of Leicester, and the rebellious barons by the future King Edward I, who led the forces of his father, King Henry III. It took place on 4 August 1265, near the town of Evesham, Worcestershire.

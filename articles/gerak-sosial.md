@@ -2,7 +2,7 @@
 title: Gerak sosial
 category: Sosiologi
 summary: Gerak sosial atau mobilitas sosial adalah perpindahan status sosial sekelompok orang atau individu ke status yang lain baik secara vertikal maupun horizontal.
-tags: sosiologi, kelas sosial, ketimpangan sosial, gerak, sosial
+tags: kelas sosial, ketimpangan sosial, gerak, sosial
 ---
 
 Gerak sosial atau mobilitas sosial adalah perpindahan status sosial sekelompok orang atau individu ke status yang lain baik secara vertikal maupun horizontal. Hal ini dilakukan pada suatu sistem sosial yang memiliki sistem stratifikasi sosial terbuka. Seseorang dapat melakukan mobilisasi sosial apabila ia dapat memenuhi persyaratan tertentu di tingkat sosial tertentu, seperti tingkat studi, kekayaan, pangkat, atau lainnya. Biasanya kegiatan gerak sosial dilakukan karena suatu alasan tertentu. Istilah gerak sosial digunakan oleh para sosiolog dan ilmuwan politik di Amerika Serikat selama periode 1950-an dan mulai digunakan oleh sejarawan bernama Eric Hobsbawm pada tahun 1959. Gerak sosial dapat berawal dari adanya penentangan sehari-hari yang kemudian berkembang menjadi perlawanan terbuka.
@@ -29,15 +29,15 @@ Mobilitas horizontal merupakan peralihan individu atau objek-objek sosial lainny
 Contoh: Pak Amir seorang warga negara Amerika Serikat, mengganti kewarganegaraannya dengan kewarganegaraan Indonesia, dalam hal ini mobilitas sosial Pak Amir disebut dengan Mobilitas sosial horizontal karena gerak sosial yang dilakukan Pak Amir tidak mengubah status sosialnya.
 ## Mobilitas sosial vertikal
 Mobilitas sosial vertikal adalah perpindahan individu atau objek-objek sosial dari suatu kedudukan sosial ke kedudukan sosial lainnya yang tidak sederajat. mempunyai dua bentuk yang utama
-- Masuk ke dalam kedudukan yang lebih tinggi . Masuknya individu-individu yang mempunyai kedudukan rendah ke dalam kedudukan yang lebih tinggi, di mana kedudukan tersebut telah ada sebelumnya.
+- Masuk ke dalam kedudukan yang lebih tinggi. Masuknya individu-individu yang mempunyai kedudukan rendah ke dalam kedudukan yang lebih tinggi, di mana kedudukan tersebut telah ada sebelumnya.
 Contoh: A adalah seorang guru sejarah di salah satu SMA. Karena memenuhi persyaratan, ia diangkat menjadi kepala sekolah.
-- Membentuk kelompok baru . Pembentukan suatu kelompok baru memungkinkan individu untuk meningkatkan status sosialnya, misalnya dengan mengangkat diri menjadi ketua organisasi.
+- Membentuk kelompok baru. Pembentukan suatu kelompok baru memungkinkan individu untuk meningkatkan status sosialnya, misalnya dengan mengangkat diri menjadi ketua organisasi.
 Contoh: Pembentukan organisasi baru memungkinkan seseorang untuk menjadi ketua dari organisasi baru tersebut, sehingga status sosialnya naik.
-## Mobilitas vertikal ke bawah ( Social sinking )
+## Mobilitas vertikal ke bawah (Social sinking)
 Mobilitas vertikal ke bawah mempunyai dua bentuk utama.
-- Turunnya kedudukan . Kedudukan individu turun ke kedudukan yang derajatnya lebih rendah.
+- Turunnya kedudukan. Kedudukan individu turun ke kedudukan yang derajatnya lebih rendah.
 Contoh: Nelson Piquet Jr. dipecat dari tim Renault karena gagal meraih poin di F1 2009.
-- Turunnya derajat kelompok . Derajat sekelompok individu menjadi turun yang berupa disintegrasi kelompok sebagai kesatuan.
+- Turunnya derajat kelompok. Derajat sekelompok individu menjadi turun yang berupa disintegrasi kelompok sebagai kesatuan.
 Contoh: Juventus terdegradasi ke seri B. akibatnya, status sosial tim pun turun.
 ## Mobilitas antargenerasi
 Mobilitas antargenerasi secara umum berarti mobilitas dua generasi atau lebih, misalnya generasi ayah-ibu, generasi anak, generasi cucu, dan seterusnya. Mobilitas antargenerasi dibedakan menjadi dua, yakni intragenerasi dan intergenerasi.
@@ -62,8 +62,8 @@ Jika pendidikan berkualitas mudah didapat, tentu mempermudah orang untuk melakuk
 - Sistem stratifikasi sosial yang terbuka, mobilitas sosial lebih mudah terjadi pada masyarakat terbuka karena lebih memungkinkan untuk berpindah strata. Sebaliknya, pada masyarakat yang sifatnya tertutup kemungkinan untuk pindah strata lebih sulit. Contohnya, masyarakat feodal atau pada masyarakat yang menganut sistem kasta. Pada masyarakat yang menganut sistem kasta, bila seseorang lahir dari kasta yang paling rendah untuk selamanya ia tetap berada pada kasta yang rendah. Dia tidak mungkin dapat pindah ke kasta yang lebih tinggi, meskipun ia memiliki kemampuan atau keahlian. Karena yang menjadi kriteria stratifikasi adalah keturunan. Dengan demikian, tidak terjadi gerak sosial dari strata satu ke strata lain yang lebih tinggi.
 ## Faktor penghambat mobilitas sosial
 Ada beberapa faktor penting yang justru menghambat mobilitas sosial. Faktor-faktor penghambat tersebut, antara lain sebagai berikut:
-- Perbedaan kelas rasial , seperti yang terjadi di Afrika Selatan pada masa lalu, di mana ras berkulit putih berkuasa dan tidak memberi kesempatan kepada mereka yang berkulit hitam untuk dapat duduk bersama-sama di pemerintahan sebagai penguasa. Sistem ini disebut Apartheid dan dianggap berakhir ketika Nelson Mandela, seorang kulit hitam, terpilih menjadi presiden Afrika Selatan
-- Agama , seperti yang terjadi di India yang menggunakan sistem kasta.
+- Perbedaan kelas rasial, seperti yang terjadi di Afrika Selatan pada masa lalu, di mana ras berkulit putih berkuasa dan tidak memberi kesempatan kepada mereka yang berkulit hitam untuk dapat duduk bersama-sama di pemerintahan sebagai penguasa. Sistem ini disebut Apartheid dan dianggap berakhir ketika Nelson Mandela, seorang kulit hitam, terpilih menjadi presiden Afrika Selatan
+- Agama, seperti yang terjadi di India yang menggunakan sistem kasta.
 Contoh: jumlah anggota DPR yang dibatasi hanya 500 orang, sehingga hanya 500 orang yang mendapat kesempatan untuk menaikkan status sosialnya menjadi anggota DPR.
 - Kemiskinan dapat membatasi kesempatan bagi seseorang untuk berkembang dan mencapai suatu sosial tertentu.
 Contoh: "A" memutuskan untuk tidak melanjutkan sekolahnya karena kedua orangtuanya tidak bisa membiayai, sehingga ia tidak memiliki kesempatan untuk meningkatkan status sosialnya.
@@ -88,7 +88,7 @@ Sebuah perkawinan dapat menaikkan status seseorang. Seorang yang menikah dengan 
 Gejala naik turunnya status sosial tentu memberikan konsekuensi-konsekuensi tertentu terhadap struktur sosial masyarakat. Konsekuensi-konsekuensi itu kemudian mendatangkan berbagai reaksi. Reaksi ini dapat berbentuk konflik. Ada berbagai macam konflik yang bisa muncul dalam masyarakat sebagai akibat terjadinya mobilitas.
 ## Dampak negatif
 - Konflik antarkelas
-Dalam masyarakat, terdapat lapisan-lapisan sosial karena ukuran-ukuran seperti kekayaan, kekuasaan, dan pendidikan. Kelompok dalam lapisan-lapisan tadi disebut kelas sosial . Apabila terjadi perbedaan kepentingan antara kelas-kelas sosial yang ada di masyarakat dalam mobilitas sosial maka akan muncul konflik antarkelas.
+Dalam masyarakat, terdapat lapisan-lapisan sosial karena ukuran-ukuran seperti kekayaan, kekuasaan, dan pendidikan. Kelompok dalam lapisan-lapisan tadi disebut kelas sosial. Apabila terjadi perbedaan kepentingan antara kelas-kelas sosial yang ada di masyarakat dalam mobilitas sosial maka akan muncul konflik antarkelas.
 Contoh: demonstrasi buruh yang menuntut kenaikan upah, menggambarkan konflik antara kelas buruh dengan pengusaha.
 - Konflik antarkelompok sosial
 Di dalam masyarakat terdapat pula kelompok sosial yang beraneka ragam. Di antaranya kelompok sosial berdasarkan ideologi, profesi, agama, suku, dan ras. Bila salah satu kelompok berusaha untuk menguasai kelompok lain atau terjadi pemaksaan, maka timbul konflik.
@@ -97,7 +97,7 @@ Contoh: tawuran pelajar, perang antarkampung.
 Konflik antar generasi terjadi antara generasi tua yang mempertahankan nilai-nilai lama dan generasi mudah yang ingin mengadakan perubahan.
 Contoh: Pergaulan bebas yang saat ini banyak dilakukan kaum muda di Indonesia sangat bertentangan dengan nilai-nilai yang dianut generasi tua.
 - Penyesuaian kembali
-Setiap konflik pada dasarnya ingin menguasai atau mengalahkan lawan. Bagi pihak-pihak yang berkonflik bila menyadari bahwa konflik itu lebih banyak merugikan kelompoknya, maka akan timbul penyesuaian kembali yang didasari oleh adanya rasa toleransi atau rasa penyesuaian kembali yang didasari oleh adanya rasa toleransi atau rasa saling menghargai. Penyesuaian semacam ini disebut akomodasi .
+Setiap konflik pada dasarnya ingin menguasai atau mengalahkan lawan. Bagi pihak-pihak yang berkonflik bila menyadari bahwa konflik itu lebih banyak merugikan kelompoknya, maka akan timbul penyesuaian kembali yang didasari oleh adanya rasa toleransi atau rasa penyesuaian kembali yang didasari oleh adanya rasa toleransi atau rasa saling menghargai. Penyesuaian semacam ini disebut akomodasi.
 ## Dampak positif
 - Orang-orang akan berusaha untuk berprestasi atau berusaha untuk maju karena adanya kesempatan untuk pindah strata. Kesempatan ini mendorong orang untuk mau bersaing, dan bekerja keras agar dapat naik ke strata atas.
 Contoh: Seorang anak miskin berusaha belajar dengan giat agar mendapatkan kekayaan dimasa depan.

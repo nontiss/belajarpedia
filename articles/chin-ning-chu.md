@@ -2,10 +2,10 @@
 title: Chin Ning Chu
 category: Tokoh Tiongkok
 summary: Chin-Ning Chu adalah salah seorang mantan pemeran wanita yang menjadi subjek ahli dalam "Kepemimpinan Menurut Seni Perang Sun Tzu's ".
-tags: tokoh tiongkok
+tags:
 ---
 
-Chin-Ning Chu adalah salah seorang mantan pemeran wanita yang menjadi subjek ahli dalam "Kepemimpinan Menurut Seni Perang Sun Tzu's ". Sebagai ahli strategi perang, ChinNing telah membuka wawasan terhadap wanita di seluruh dunia melalui buku terbarunya yang berjudul " The Art Of War For Women ."
+Chin-Ning Chu adalah salah seorang mantan pemeran wanita yang menjadi subjek ahli dalam "Kepemimpinan Menurut Seni Perang Sun Tzu's ". Sebagai ahli strategi perang, ChinNing telah membuka wawasan terhadap wanita di seluruh dunia melalui buku terbarunya yang berjudul " The Art Of War For Women."
 ## Apresiasi untuk The Art of War for Women
 The Art of War for Women mendapatkan banyak apresiasi dari para tokoh terkenal, seperti Chaka Khan, Danyi Zhang, Linda K. Bolliger, Leslie Morgan Steiner, dan Andrea Gregory. Apresiasi tersebut berisi kekaguman terhadap cara penuturan penulis dan cara penggambaran isu dalam tulisan yang banyak dirasakan berbagai pihak.
 ## Kehidupan Awal

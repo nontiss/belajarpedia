@@ -2,7 +2,7 @@
 title: Kecerdasan Buatan
 category: Teknologi
 summary: Bidang ilmu tentang membuat komputer bisa meniru kemampuan berpikir manusia, seperti memahami bahasa, melihat gambar, dan mengambil keputusan.
-tags: ai, teknologi, komputer
+tags: ai, komputer
 ---
 Kecerdasan buatan atau artificial intelligence (AI) adalah bidang ilmu komputer yang mempelajari cara membuat mesin bisa melakukan tugas yang biasanya membutuhkan kecerdasan manusia. Tugas itu termasuk memahami bahasa, mengenali gambar dan suara, menerjemahkan, menjawab pertanyaan, dan membuat rencana.
 

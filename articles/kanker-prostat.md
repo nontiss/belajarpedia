@@ -2,7 +2,7 @@
 title: Kanker prostat
 category: Kanker
 summary: Kanker prostat adalah penyakit kanker yang berkembang di prostat, sebuah kelenjar dalam sistem reproduksi lelaki. Hal ini terjadi ketika sel prostat mengalami mutasi dan mulai berkembang di luar kendali.
-tags: kanker, prostat
+tags: prostat
 ---
 
 Kanker prostat adalah penyakit kanker yang berkembang di prostat, sebuah kelenjar dalam sistem reproduksi lelaki. Hal ini terjadi ketika sel prostat mengalami mutasi dan mulai berkembang di luar kendali. Sel ini dapat menyebar secara metastasis dari prostat ke bagian tubuh lainnya, terutama tulang dan lymph node. Kanker prostat dapat menimbulkan rasa sakit, kesulitan buang air kecil, disfungsi ereksi dan gejala lainnya.

@@ -1,11 +1,11 @@
 ---
 title: Ratu Atut Chosiyah
 category: Alumni Universitas Borobudur
-summary: Ratu Atut Chosiyah ( ) adalah mantan gubernur provinsi Banten, Indonesia. Dia diberhentikan dari jabatannya pada tahun 2014 karena kasus korupsi. Dia menjabat selama beberapa periode.
-tags: alumni universitas borobudur, tokoh banten, tokoh dari serang, chosiyah
+summary: Ratu Atut Chosiyah adalah mantan gubernur provinsi Banten, Indonesia. Dia diberhentikan dari jabatannya pada tahun 2014 karena kasus korupsi. Dia menjabat selama beberapa periode.
+tags: tokoh banten, tokoh dari serang, chosiyah
 ---
 
-Ratu Atut Chosiyah ( ) adalah mantan gubernur provinsi Banten, Indonesia. Dia diberhentikan dari jabatannya pada tahun 2014 karena kasus korupsi. Dia menjabat selama beberapa periode. Sebelum terpilih menjadi gubernur pada tahun 2006, ia menjabat sebagai wakil gubernur di bawah Djoko Munandar mulai 11 Januari 2002. Djoko terlibat kasus korupsi dan diberhentikan dari jabatannya pada Oktober 2005. Presiden Susilo Bambang Yudhoyono menunjuk Ratu Atut sebagai penjabat gubernur untuk mengambil alih tugas administratif Djoko dan dia kemudian menjadi gubernur. Ia kemudian menjadi gubernur perempuan pertama di Indonesia. Pada awal bulan September 2014, ia dijatuhi hukuman empat tahun penjara atas tuduhan yang diajukan Komisi terhadap dirinya. Pada September 2022, Ratu Atut dibebaskan bersyarat.
+Ratu Atut Chosiyah adalah mantan gubernur provinsi Banten, Indonesia. Dia diberhentikan dari jabatannya pada tahun 2014 karena kasus korupsi. Dia menjabat selama beberapa periode. Sebelum terpilih menjadi gubernur pada tahun 2006, ia menjabat sebagai wakil gubernur di bawah Djoko Munandar mulai 11 Januari 2002. Djoko terlibat kasus korupsi dan diberhentikan dari jabatannya pada Oktober 2005. Presiden Susilo Bambang Yudhoyono menunjuk Ratu Atut sebagai penjabat gubernur untuk mengambil alih tugas administratif Djoko dan dia kemudian menjadi gubernur. Ia kemudian menjadi gubernur perempuan pertama di Indonesia. Pada awal bulan September 2014, ia dijatuhi hukuman empat tahun penjara atas tuduhan yang diajukan Komisi terhadap dirinya. Pada September 2022, Ratu Atut dibebaskan bersyarat.
 ## Karier politik
 ## Wakil Gubernur
 Atut pertama kali menjabat sebagai wakil gubernur di bawah Gubernur Djoko Munandar pada tahun 2002 menjadikannya wakil gubernur perempuan pertama di Indonesia. Pada tahun 2005 Djoko Munandar dicopot dari jabatannya karena korupsi. Atut dilantik sebagai penjabat gubernur pada tahun 2006 hingga masa jabatan Djoko berakhir pada Januari 2007.

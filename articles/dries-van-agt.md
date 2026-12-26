@@ -1,11 +1,11 @@
 ---
 title: Dries van Agt
 category: Perdana Menteri Belanda
-summary: Andreas Antonius Maria "Dries" van Agt ( ; ) adalah pensiunan politikus Belanda dari Christen Democratisch Appèl (CDA). Ia menjadi Perdana Menteri Belanda antara tanggal 19 Desember 1977-4 November 1982.
-tags: perdana menteri belanda, deputi perdana menteri belanda, menteri kehakiman belanda, dries
+summary: Andreas Antonius Maria "Dries" van Agt adalah pensiunan politikus Belanda dari Christen Democratisch Appèl (CDA). Ia menjadi Perdana Menteri Belanda antara tanggal 19 Desember 1977-4 November 1982.
+tags: deputi perdana menteri belanda, menteri kehakiman belanda, dries
 ---
 
-Andreas Antonius Maria "Dries" van Agt ( ; ) adalah pensiunan politikus Belanda dari Christen Democratisch Appèl (CDA). Ia menjadi Perdana Menteri Belanda antara tanggal 19 Desember 1977-4 November 1982.
+Andreas Antonius Maria "Dries" van Agt adalah pensiunan politikus Belanda dari Christen Democratisch Appèl (CDA). Ia menjadi Perdana Menteri Belanda antara tanggal 19 Desember 1977-4 November 1982.
 ## Biografi
 ## Kehidupan awal
 Van Agt lahir pada tahun 1931 di Geldrop, Brabant Utara, yang sekarang menjadi bagian kota Geldrop-Mierlo. Setelah menerima diploma Gymnasium-A di Augustinianum, ia belajar di Radboud Universiteit Nijmegen, dan menerima gelar doktor dalam hukum pada tahun 1955. Setelah lulus, ia berpraktik hukum di Eindhoven hingga tahun 1957, dan setelah itu bekerja di kantor urusan hukum dan bisnis di Kementerian Pertanian dan Perikanan hingga tahun 1962. Antara tahun 1962-1968, ia bekerja di Kementerian Hukum.

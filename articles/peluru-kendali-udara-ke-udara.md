@@ -2,7 +2,7 @@
 title: Peluru kendali udara ke udara
 category: Peluru kendali udara ke udara
 summary: Peluru kendali udara ke udara adalah rudal yang ditembakkan dari pesawat dengan target untuk menghancurkan pesawat musuh. Umumnya rudal jenis ini memakai satu atau lebih motor roket yang dapat berbahan bakar padat atau cair.
-tags: peluru kendali udara ke udara, peluru, kendali, udara
+tags: peluru, kendali, udara
 ---
 
 Peluru kendali udara ke udara adalah rudal yang ditembakkan dari pesawat dengan target untuk menghancurkan pesawat musuh. Umumnya rudal jenis ini memakai satu atau lebih motor roket yang dapat berbahan bakar padat atau cair. Untuk rudal modern, terdapat jenis propulsi Ramjet.
@@ -10,8 +10,8 @@ Peluru kendali udara ke udara adalah rudal yang ditembakkan dari pesawat dengan 
 Sistem pemandu rudal jenis ini terdiri dari beberapa cara antara lain adalah anti-radiasi, inframerah, laser atau elektro-optik. Target kemudian dihancurkan dengan menggunakan hulu ledak yang dipicu dengan sebuah pemicu jarak atau pemicu kontak.
 ## Pemandu radar
 Sistem pemandu radar umumnya digunakan untuk rudal jarak menengah atau jauh di mana sinyal inframerah target umumnya terlalu lemah untuk dilacak detektor inframerah. Ada dua macam rudal berpandu radar yaitu aktif dan semi-aktif. Rudal dengan sistem pemandu radar aktif mempunyai sistem radarnya sendiri untuk mendeteksi dan melacak targetnya. Namun, ukuran dari antena radar dibatasi oleh diameter rudal yang kecil sehingga membatasi jangkauan deteksi rudal. Untuk mengatasi hal tersebut, rudal harus memiliki cara lain (umumnya sistem pemandu inersial) untuk mendekati target sebelum mengaktifkan radarnya.
-Rudal berpandu radar semi-aktif adalah lebih umum. Rudal jenis ini mendeteksi energi radar yang dipancarkan dari target. Sinyal radar dipancarkan oleh pesawat penembak. Dengan ini berarti pesawat penembak harus menjaga penguncian target sampai dapat dijangkau rudal, sehingga membatasi daya manuver pesawat penembak yang dapat membahayakan pesawat seiring dengan ancaman musuh. Rudal jenis ini juga lebih gampang dikacaukan ( jamming ) karena jarak pesawat penembak ke target lebih jauh dibandingkan jarak target ke rudal.
-Rudal berpandu radar dapat diatasi dengan manuver terus menerus yang mengakibatkan penguncian yang terhenti, menyebarkan chaff atau menggunakan electronic counter-measures .
+Rudal berpandu radar semi-aktif adalah lebih umum. Rudal jenis ini mendeteksi energi radar yang dipancarkan dari target. Sinyal radar dipancarkan oleh pesawat penembak. Dengan ini berarti pesawat penembak harus menjaga penguncian target sampai dapat dijangkau rudal, sehingga membatasi daya manuver pesawat penembak yang dapat membahayakan pesawat seiring dengan ancaman musuh. Rudal jenis ini juga lebih gampang dikacaukan (jamming) karena jarak pesawat penembak ke target lebih jauh dibandingkan jarak target ke rudal.
+Rudal berpandu radar dapat diatasi dengan manuver terus menerus yang mengakibatkan penguncian yang terhenti, menyebarkan chaff atau menggunakan electronic counter-measures.
 ## Pemandu inframerah
 Sistem pemandu inframerah akan melacak panas yang dihasilkan pesawat musuh. Detektor inframerah pada awalnya memiliki tingkat sensitivitas rendah sehingg hanya bisa melacak panas yang dihasilkan saluran pembuangan pesawat. Ini berarti pesawat penyerang harus bermanuver untuk dapat menembakkan rudal ketika berada di belakang pesawat musuh. Sinyal inframerah yang melemah ketika jarak makin menjauh juga menjadi kendala sistem lama.
 Rudal berpandu inframerah modern dapat mendeteksi panas dari bagian manapun dari pesawat musuh yang menjadi panas oleh adanya gesekan dengan udara. Hal ini membuat pesawat penembak tidak perlu bermanuver untuk mencari posisi di belakang pesawat musuh sebelum dapat melepaskan tembakan. Walaupun demikian hal ini tetap dapat memperbesar kemungkinan mengenai target.

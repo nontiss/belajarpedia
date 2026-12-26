@@ -1,11 +1,11 @@
 ---
 title: Jeanne dari Bourgogne
 category: Kelahiran 1293
-summary: Jeanne dari Bourgogne (Prancis: Jeanne de Bourgogne ) (24 Juni 1293 – 12 September 1348), juga dikenal sebagai Jeanne si Pincang ( ), merupakan seorang Permaisuri Prancis dan istri pertama Philippe VI.
-tags: kelahiran 1293, kematian 1348, perempuan abad pertengahan prancis, jeanne, bourgogne
+summary: Jeanne dari Bourgogne (Prancis: Jeanne de Bourgogne) (24 Juni 1293 – 12 September 1348), juga dikenal sebagai Jeanne si Pincang, merupakan seorang Permaisuri Prancis dan istri pertama Philippe VI.
+tags: kematian 1348, perempuan abad pertengahan prancis, jeanne, bourgogne
 ---
 
-Jeanne dari Bourgogne (Prancis: Jeanne de Bourgogne ) (24 Juni 1293 – 12 September 1348), juga dikenal sebagai Jeanne si Pincang ( ), merupakan seorang Permaisuri Prancis dan istri pertama Philippe VI. Jeanne menjadi wali di Prancis ketika suaminya absen untuk kampanye militer selama Perang Seratus Tahun berlangsung.
+Jeanne dari Bourgogne (Prancis: Jeanne de Bourgogne) (24 Juni 1293 – 12 September 1348), juga dikenal sebagai Jeanne si Pincang, merupakan seorang Permaisuri Prancis dan istri pertama Philippe VI. Jeanne menjadi wali di Prancis ketika suaminya absen untuk kampanye militer selama Perang Seratus Tahun berlangsung.
 ## Biografi
 Jeanne merupakan putri Robert II, Adipati Bourgogne, dan Agnes dari Bourgogne. Ibundanya adalah putri bungsu Raja Louis IX dari Prancis dan Marguerite dari Provence.
 Kakak perempuannya, Marguerite, merupakan istri pertama dan Ratu Louis X dari Prancis. Kakandanya adalah Hugues V dari Bourgogne, dan Eudes IV dari Bourgogne.

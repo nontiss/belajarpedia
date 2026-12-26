@@ -2,7 +2,7 @@
 title: Scott Carson
 category: Pemain sepak bola Inggris
 summary: Scott Paul Carson (lahir 3 September, 1985 di Whitehaven, Cumbria) adalah seorang mantan pemain sepak bola asal Inggris yang berposisi sebagai penjaga gawang.
-tags: pemain sepak bola inggris, pemain piala dunia fifa 2006, pemain leeds united f.c., scott, carson
+tags: pemain piala dunia fifa 2006, pemain leeds united f.c., scott, carson
 ---
 
 Scott Paul Carson (lahir 3 September, 1985 di Whitehaven, Cumbria) adalah seorang mantan pemain sepak bola asal Inggris yang berposisi sebagai penjaga gawang.

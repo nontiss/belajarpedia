@@ -1,11 +1,11 @@
 ---
 title: Amyntas III of Macedon
 category: 370 BC deaths
-summary: Amyntas III ( ) was king of the ancient Greek kingdom of Macedonia from 393/2 to 388/7 BC and again from 387/6 to 370 BC.
-tags: 370 bc deaths, 4th-century bc macedonian monarchs, argead kings of macedonia, amyntas, macedon
+summary: Amyntas III was king of the ancient Greek kingdom of Macedonia from 393/2 to 388/7 BC and again from 387/6 to 370 BC.
+tags: 4th-century bc macedonian monarchs, argead kings of macedonia, amyntas, macedon
 ---
 
-Amyntas III ( ) was king of the ancient Greek kingdom of Macedonia from 393/2 to 388/7 BC and again from 387/6 to 370 BC. He was a member of the Argead dynasty through his father Arrhidaeus, a son of Amyntas, one of the sons of Alexander I. His most famous son is Philip II, father of Alexander the Great.
+Amyntas III was king of the ancient Greek kingdom of Macedonia from 393/2 to 388/7 BC and again from 387/6 to 370 BC. He was a member of the Argead dynasty through his father Arrhidaeus, a son of Amyntas, one of the sons of Alexander I. His most famous son is Philip II, father of Alexander the Great.
 ## Family
 Polygamy was used by Macedonian kings both before and after Amyntas to secure marriage alliances and produce enough heirs to offset losses from intra-dynastic conflict. Consequently, Amyntas took two wives: Eurydice and Gygaea. He first married Eurydice, daughter of Sirras and maternal granddaughter of the Lynkestian king Arrhabaeus, probably in a Macedonian effort to strengthen the alliance with both the Illyrians and Lynkestians or to detach the Lynkestians from their historical alliance with the Illyrians, after the Macedonian defeat by Illyrians or an Illyrian-Lynkestian invasion in 393 BC. Through Eurydice, Amyntas had three sons, all of whom became kings of Macedonia one after the other, and a daughter: Alexander II, Perdiccas III, Philip II, and Eurynoe.
 The Roman historian Justin relates several, possibly apocryphal, stories about Eurydice and Eurynoe. He claims that Eurynoe prevented her mother and her lover (unnamed, but likely Ptolemy of Aloros) from assassinating Amyntas late in his reign by revealing the plan to her father. However, Eurynoe is not referred to by name in any other source and, moreover, is unlikely to have known the details of this supposedly secret plot. According to Justin, Amyntas spared Eurydice because they shared children, but that she would later help murder Alexander and Perdiccas in order to place Ptolemy on the throne. Alexander was in fact killed by friends of Ptolemy at a festival in 368 BC, but the extent to which Eurydice knew of or participated in this plot is opaque. Perdiccas, on the other hand, assassinated Ptolemy in 365 BC only to be killed in battle by the Illyrians in 359 BC.

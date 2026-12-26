@@ -2,7 +2,7 @@
 title: Daihatsu Midget
 category: Kendaraan Daihatsu
 summary: Daihatsu Midget adalah kendaraan beroda tiga (satu di depan, dua di belakang) yang pernah diproduksi produsen otomotif Jepang, Daihatsu. Kendaraan ini berukuran kecil sehingga diberi nama "midget" (kerdil).
-tags: kendaraan daihatsu, daihatsu, midget
+tags: daihatsu, midget
 ---
 
 Daihatsu Midget adalah kendaraan beroda tiga (satu di depan, dua di belakang) yang pernah diproduksi produsen otomotif Jepang, Daihatsu. Kendaraan ini berukuran kecil sehingga diberi nama "midget" (kerdil).
@@ -12,7 +12,7 @@ Daihatsu dulunya populer sebagai produsen truk kecil beroda tiga. Setelah Toyota
 ## Model
 ## Model DK
 Model DK mulai dijual 1 Agustus 1957. Kemudi berbentuk stang seperti sepeda motor. Ruang pengemudi dan ruang muatan memiliki atap dari kanvas. Ruang pengemudi tidak berpintu. Panjang keseluruhan: 2.540 mm, lebar keseluruhan: 1.200 mm, tinggi keseluruhan: 1.500 mm. Penumpang maksimum 1 orang. Mesin tipe ZA, dua langkah, berpendingin sistem kipas, kapasitas silinder 250 cc, bahan bakar bensin. Kekuatan maksimum 10 tenaga kuda. Kecepatan maksimum 65 km/jam (spesifikasi dari katalog). Maksimum muatan 300 kg, berat kosong 350 kg.
-Variasi model berdasarkan model DK: DKA (model awal), DKII , DSV (bagian belakang dibuat kotak), DSAP (kapasitas 2 tempat duduk).
+Variasi model berdasarkan model DK: DKA (model awal), DKII, DSV (bagian belakang dibuat kotak), DSAP (kapasitas 2 tempat duduk).
 ## Model MP
 Model MP mulai dijual bulan Oktober 1959. Bagian hidung sebelah dalam menjadi bagian dari ruang pengemudi, dan bentuknya lebih manis dan halus dibandingkan model DK. Model MP mulai menggunakan stir bundar sehingga lebih mudah dikendarai. Ukuran lebih besar dibandingkan model sebelumnya, panjang keseluruhan: 2.970 mm, lebar keseluruhan: 1.295 mm, dan tinggi keseluruhan: 1.455 mm. Kapasitas tempat duduk: 2 orang. Mesin yang digunakan adalah tipe ZA, dan tipe ZD untuk Midget tipe III (kapasitas silinder: 305 cc, kekuatan maksimum 12 tenaga kuda).
 Model yang diproduksi: Tipe II (mesin tipe ZA), Tipe III (mesin tipe ZD).

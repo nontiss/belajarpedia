@@ -1,12 +1,12 @@
 ---
 title: Kukuta
 category: Kota di Kolombia
-summary: Kúkuta (dibaca:kukuta) adalah kota terpadat di provinsi Santander Utara (Bahasa Spanyol: Departamento de Norte de Santander ) di utara Kolombia. Karena letaknya di perbatasan Kolombia-Venezuela, Kúkuta adalah pusat perdagangan.
-tags: kota di kolombia, kukuta
+summary: Kúkuta (dibaca:kukuta) adalah kota terpadat di provinsi Santander Utara (Bahasa Spanyol: Departamento de Norte de Santander) di utara Kolombia. Karena letaknya di perbatasan Kolombia-Venezuela, Kúkuta adalah pusat perdagangan.
+tags: kukuta
 ---
 
-Kúkuta (dibaca:kukuta) adalah kota terpadat di provinsi Santander Utara (Bahasa Spanyol: Departamento de Norte de Santander ) di utara Kolombia. Karena letaknya di perbatasan Kolombia-Venezuela, Kúkuta adalah pusat perdagangan. Terletak di Sebelah Timur Cordillera di Andes.
-Kota ini dibatasi di timur oleh Venezuela dan Puerto Santander, di selatan oleh Villa del Rosario, Bochalema, dan Los Patios, di utara oleh Tibú, dan barat oleh El Zulia dan San Cayetano .
+Kúkuta (dibaca:kukuta) adalah kota terpadat di provinsi Santander Utara (Bahasa Spanyol: Departamento de Norte de Santander) di utara Kolombia. Karena letaknya di perbatasan Kolombia-Venezuela, Kúkuta adalah pusat perdagangan. Terletak di Sebelah Timur Cordillera di Andes.
+Kota ini dibatasi di timur oleh Venezuela dan Puerto Santander, di selatan oleh Villa del Rosario, Bochalema, dan Los Patios, di utara oleh Tibú, dan barat oleh El Zulia dan San Cayetano.
 Area metropolitan Kúkuta mengalami penambahan penduduk sejak 1960, sebagian besar di daerah kotamadya Villa del Rosario dan Los Patios. Terdapat dua universitas publik: Universitas Francisco de Paula Santander dan Universittas Pamplona.
 ## Etimologi
 Kúkuta disebut San José de Guasimales dari tahun 1733 - 1793, tahun di mana namanya berubah menjadi San José de Kúkuta—"San José" (Santa Joseph) mengambil nama suami Bunda Maria "Kúkuta" bearti "Rumah Goblins", dari bahasa asli Barí.
@@ -14,7 +14,7 @@ Dalam kehidupan kota, terdapat legenda, Muy Noble, Valerosa y Leal Villa de San 
 Nama lain kota ini adalah "Kota tanpa batas", "Ibu Utara" dan "Kota Hutan"
 ## Sejarah
 Kúkuta sebelumnya merupakan pendudukan Eropa. Dipercayakan pada Sebastian Lorenzo oleh Pedro de Ursua sebagai 'encomienda' tahun 1550. Juana Rangel de Cuellar menemukan
-Kúkuta tanggal 17 Juni, 1733, dan menambahkan 782 hektare. Desa ini berpusat di gereja berkembang sesuai kebutuhan komersial dan akhirnya menjadi kota .
+Kúkuta tanggal 17 Juni, 1733, dan menambahkan 782 hektare. Desa ini berpusat di gereja berkembang sesuai kebutuhan komersial dan akhirnya menjadi kota.
 Tanggal 29 Februari 1813, Simón Bolívar memenangkan kota dalam Perang di Kúkuta, sebelum pergerakannya ke Karacas. Perang berlangsung dari jam 9:00 pagi sampai siang, 400 prajurit dipimpin Bolivar melawan 800 tentara pimpinan Jendral Spanyol Ramon Correa. Dua pasukan Kúkuta terbunuh dan 14 terluka, di sisi lain 20 prajurit Spanyol terbunuh dengan 40 terluka. Kemenangan menghasilkan kemerdekaan bagi kota ini.
 Tahun 1821 Kongres Kúkuta ditulis dan ditandatangani oleh Konsititusi Kúkuta (juga dikenal sebagai Konstitusi Kolombia Raya) pada gereja bersejarah Kúkuta. Konstitusi menyatukan Granada Baru (Kolombia dan Panamá), Ekuador, dan Venezuela menjadi kota baru yaitu Kolombia Raya.
 Tanggal 18 May 1875 kota ini dihancurkan oleh gempa bumi yang dikenal sebagai "Gempa bumi Andes", dan segera bangkit. Gempa terjadi jam 11:15 pagi dan memusnahkan Villa del Rosario, San Antonio del Tachira dan Capacho, termasuk daerah Venezuela San Cristóbal, La Mulata, Rubio, Michelena, La Grita dan Colón, terasa sampai di Bogotá dan Karakas.
@@ -56,13 +56,13 @@ Kebanyakan orang penting Kolombia berasal dari Kúkuta:
 ## Pemerintahan
 Tahun 2006, wali kota Kúkuta adalah Ramiro Suárez Corzo, yang menjabat sejak Januari 2004 (dipilih dengan persentase 62.06%). Dia mewakili pergerakan 'Kolombia Viva'.
 Kúkuta adalah ibu kota provinsi Norte de Santander, dan tempat Pusat Provinsi dan Pusat Kota dari area Metropolitan Kúkuta bersama dengan Gedung Kejaksaan Francisco de Paula Santander. Pejabat Wali kota dan Pejabat Kota dipilih dengan voting untuk mengerjakan tugas tata kota.
-Kota ini terbagi atas 10 ( comunas ). Area metropolitan Kúkuta dibentuk oleh Kúkuta (sebagai kota utama), Villa del Rosario, Los Patios, San Cayetano, El Zulia dan Puerto Santander.
+Kota ini terbagi atas 10 (comunas). Area metropolitan Kúkuta dibentuk oleh Kúkuta (sebagai kota utama), Villa del Rosario, Los Patios, San Cayetano, El Zulia dan Puerto Santander.
 Politik di Kúkuta tidak terbentuk atas satu pergerakan. Oposisi partai termasuk Partido Liberal Kolombiano dan the Partai Konservatif Kolombia. Saat ini landasan politik dibagi atas beberapa partai, tanpa ada satu yang dominan.
 ## Ekonomi
 Kúkuta penghasil agrikultur yang memproduksi susu dan minuman alkohol. Perkembangan konstruksi sangat pesat akhir-akhir ini dan tetap menjadi pusat perdagangan karena letaknya yang dekat dengan Venezuela, yang membangun pusat komersial di kota ini.
 ## Implikasi perdagangan bebas US–Kolombia bagi Kúkuta
 Kolombia menandatangani perjanjian perdagangan bebas dengan Amerika Serikat sebagai oposisi Venezuela. Walaupun begitu, industri di Venezuela membangun infrastukrurnya di Kúkuta untuk mengekspor ke Amerika Serikat, mendaftarkan produknya seolah-olah sebagai produk Kolombia, strategi agar mereka dapat mengekspor tanpa membayar tarif. Karena itu, Kúkuta tetap menjadi kota industri.
-Hukum di Kolombia memberi pengecualian pajak untuk impor dari Venezuela melalui Zona Franca , yang dilengkapi dengan jalur motor antara Kúkuta dan Marakaibo, menambah kemungkinan ekspor dari Maracaibo ke Kolombia.
+Hukum di Kolombia memberi pengecualian pajak untuk impor dari Venezuela melalui Zona Franca, yang dilengkapi dengan jalur motor antara Kúkuta dan Marakaibo, menambah kemungkinan ekspor dari Maracaibo ke Kolombia.
 ## Telekomunikasi
 Telekomunikasi kota melingkupi telpon bayar,jaringan nirkabel WiMAX, dan jaringan telepon bergerak (GSM, CDMA dan TDMA).
 Telekom Kolombia memberi layanan pada lokal, nasional dan telpon internasional serta internet ADSL. Operator telpon bergerak lainnya adalah: Komsel, Movistar dan Tigo.
@@ -86,12 +86,12 @@ Monumen utama kota:
 - Monument Camilo Daza, berlokasi di bandara Internasional Camilo Daza.
 ## Taman
 Taman utama kota:
-- Taman Santander (Spanyol, Parque Santander ), taman utama kota di depan gedung kota.
-- Taman Colón (Spanyol, Parkque Colón ), dibangun untuk menghormati Kristobal Kolumbus ( Spanyol, Cristobal Colón ).
-- Taman Simón Bolivar (Spanyol, Parque Simón Bolivar ), dibangun untuk menghormati Simón Bolivar dan didonasikan oleh Konsul Venezuela di Kúkuta.
+- Taman Santander (Spanyol, Parque Santander), taman utama kota di depan gedung kota.
+- Taman Colón (Spanyol, Parkque Colón), dibangun untuk menghormati Kristobal Kolumbus (Spanyol, Cristobal Colón).
+- Taman Simón Bolivar (Spanyol, Parque Simón Bolivar), dibangun untuk menghormati Simón Bolivar dan didonasikan oleh Konsul Venezuela di Kúkuta.
 ## Area Hijau
 Dari penemunya, penduduk lokal selalu menghargai pepohonan di Kúkuta.
-Kúkuta memiliki banyak area hijau dibanding kota lain di Kolombia. Sampai disebut sebagai paru-paru kota , karena banyaknya pohon dan sedikitnya polusi. Area hijau digalakkan oleh Kukuteños, dan pasukan asing setelah hempa bumi 1875, dipimpin oleh insinyur Francisco de Paula Andrade Troconis. Pohon yang ditanam pertama kali adalah 'clemone'. Segera mereka digantikan oleh akasia, peracos dan pohon almond yang menghiasi taman dan sisi jalan. Contoh desain kota adalah Jalan Lampu (berdasarkan pada oití, ficus dan cují), yang membentuk terowongan natural yang dibanggakan oleh negara dan turis.
-Pohon Palem banyak terdapat di Taman Santander, Taman Kolombia Raya, Bank Republik dan Gedung Provinsi Norte de Santander. Bunga resmi Kúkuta adalah Isora .
+Kúkuta memiliki banyak area hijau dibanding kota lain di Kolombia. Sampai disebut sebagai paru-paru kota, karena banyaknya pohon dan sedikitnya polusi. Area hijau digalakkan oleh Kukuteños, dan pasukan asing setelah hempa bumi 1875, dipimpin oleh insinyur Francisco de Paula Andrade Troconis. Pohon yang ditanam pertama kali adalah 'clemone'. Segera mereka digantikan oleh akasia, peracos dan pohon almond yang menghiasi taman dan sisi jalan. Contoh desain kota adalah Jalan Lampu (berdasarkan pada oití, ficus dan cují), yang membentuk terowongan natural yang dibanggakan oleh negara dan turis.
+Pohon Palem banyak terdapat di Taman Santander, Taman Kolombia Raya, Bank Republik dan Gedung Provinsi Norte de Santander. Bunga resmi Kúkuta adalah Isora.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kukuta

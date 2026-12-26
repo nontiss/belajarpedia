@@ -2,7 +2,7 @@
 title: Astana Giribangun
 category: Makam di Jawa Tengah
 summary: Astana Giribangun adalah sebuah mausoleum bagi keluarga Presiden ke-2 Indonesia, Soeharto.
-tags: makam di jawa tengah, astana, giribangun
+tags: astana, giribangun
 ---
 
 Astana Giribangun adalah sebuah mausoleum bagi keluarga Presiden ke-2 Indonesia, Soeharto. Kompleks makam ini terletak di lereng Gunung Lawu pada ketinggian 660 meter di atas permukaan laut, tepatnya di Desa Girilayu, Kecamatan Matesih, Kabupaten Karanganyar, Jawa Tengah, sekitar 35 km di sebelah timur Kota Surakarta.

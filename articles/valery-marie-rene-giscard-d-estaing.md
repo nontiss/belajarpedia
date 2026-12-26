@@ -1,11 +1,11 @@
 ---
 title: Valéry Marie René Giscard d'Estaing
 category: Presiden Prancis
-summary: Valéry Marie René Georges Giscard d'Estaing ( ; ), juga dikenal sebagai Giscard atau VGE , adalah seorang politikus Prancis yang menjabat sebagai Presiden Prancis dan ex officio pangeran bersama Andorra dari tahun 1974 hingga 1981.
-tags: presiden prancis, pangeran andorra, anggota académie française, marie, giscard
+summary: Valéry Marie René Georges Giscard d'Estaing, juga dikenal sebagai Giscard atau VGE, adalah seorang politikus Prancis yang menjabat sebagai Presiden Prancis dan ex officio pangeran bersama Andorra dari tahun 1974 hingga 1981.
+tags: pangeran andorra, anggota académie française, marie, giscard
 ---
 
-Valéry Marie René Georges Giscard d'Estaing ( ; ), juga dikenal sebagai Giscard atau VGE , adalah seorang politikus Prancis yang menjabat sebagai Presiden Prancis dan ex officio pangeran bersama Andorra dari tahun 1974 hingga 1981.
+Valéry Marie René Georges Giscard d'Estaing, juga dikenal sebagai Giscard atau VGE, adalah seorang politikus Prancis yang menjabat sebagai Presiden Prancis dan ex officio pangeran bersama Andorra dari tahun 1974 hingga 1981.
 Setelah menjabat sebagai Menteri Keuangan di bawah perdana menteri Jacques Chaban-Delmas dan Pierre Messmer, ia kemudian memenangkan pemilihan presiden tahun 1974 dengan perolehan 50,8% suara atas François Mitterrand dari Partai Sosialis. Masa jabatannya ditandai dengan sikap yang lebih liberal pada masalah sosial — seperti perceraian, kontrasepsi, dan aborsi — dan upaya untuk memodernisasi negara dan kantor kepresidenan, terutama meluncurkan proyek infrastruktur dengan jangkauan yang jauh seperti TGV dan beralih ke ketergantungan pada tenaga nuklir sebagai sumber energi utama Prancis. Namun, popularitasnya menjadi turun karena kemerosotan ekonomi setelah krisis energi 1973, menandai akhir dari "tiga puluh tahun kejayaan" Prancis setelah Perang Dunia II. Giscard d'Estaing menghadapi oposisi politik dari kedua sisi spektrum: François Mitterrand yang berasal dari haluan kiri sosialisnya dan Jacques Chirac yang sedang naik daun, yang membangkitkan Gaullisme di garis oposisi sayap kanan. Pada tahun 1981, meskipun mendapat peringkat persetujuan yang tinggi, ia dikalahkan dalam putaran kedua pilpres melawan Mitterrand, dengan hanya memperoleh 48,2% suara.
 Sebagai mantan Presiden Prancis, Giscard d'Estaing adalah anggota Dewan Konstitusi. Ia juga menjabat sebagai Presiden Dewan Regional Auvergne dari 1986 hingga 2004. Terlibat di dalam Uni Eropa, terutama karena memimpin Konvensi tentang Masa Depan Eropa yang menyusun Perjanjian pendirian Konstitusi untuk Eropa. Pada tahun 2003, ia terpilih menjadi anggota Académie française, mengambil kursi yang pernah dipegang oleh temannya dan mantan Presiden Senegal Léopold Sédar Senghor. Sampai kematiannya pada usia 94 tahun 304 hari, Giscard adalah Presiden Prancis dengan umur terpanjang dalam sejarah.
 ## Kehidupan awal dan pendidikan
@@ -35,18 +35,18 @@ Pada Mei 2020, Giscard dituduh meraba-raba bokong jurnalis Jerman selama wawanca
 Giscard meninggal karena komplikasi COVID-19 pada 2 Desember 2020. Keluarganya mengatakan bahwa pemakamannya akan diadakan dalam "keintiman yang ketat". calon presiden 2017 Marine Le Pen, dan pemimpin Uni Eropa Charles Michel, David Sassoli dan Ursula von der Leyen semuanya mengeluarkan pernyataan yang memuji upaya Giscard dalam memodernisasi Prancis dan memperkuat hubungan dengan Uni Eropa.
 ## Penghargaan
 ## Nasional
-- Grand-croix ( dan mantan Grand Master ) Légion d'honneur
-- Grand-croix ( dan mantan Grand Master ) Ordre national du Mérite
+- Grand-croix (dan mantan Grand Master) Légion d'honneur
+- Grand-croix (dan mantan Grand Master) Ordre national du Mérite
 ## Luar negeri
 ## Sebagai Menteri Keuangan
-- : Bintang Jasa Republik Italia (10/1973)
+-: Bintang Jasa Republik Italia (10/1973)
 ## Sebagai Presiden Prancis
-- : Bintang Salib Selatan (26 April 1976)
-- : Order of the Bath (22 June 1976)
-- : Bintang Gajah (12 Oktober 1978)
-- : Ordo Santiago da Espada (14 Oktober 1975)
-- : Bintang Infante Dom Henrique (21 Oktober 1978)
-- : Orde Carlos III (1978)
-- : Orde Serafim (6 Juni 1980)
+-: Bintang Salib Selatan (26 April 1976)
+-: Order of the Bath (22 June 1976)
+-: Bintang Gajah (12 Oktober 1978)
+-: Ordo Santiago da Espada (14 Oktober 1975)
+-: Bintang Infante Dom Henrique (21 Oktober 1978)
+-: Orde Carlos III (1978)
+-: Orde Serafim (6 Juni 1980)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Valéry_Marie_René_Giscard_d'Estaing

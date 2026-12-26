@@ -2,7 +2,7 @@
 title: Wajo, Makassar
 category: Kecamatan di Kota Makassar
 summary: Wajo (Makassar: ᨓᨍᨚ) adalah sebuah kecamatan di Kota Makassar, Sulawesi Selatan, Indonesia. Pada awal abad ke-19 Masehi, wilayah Kecamatan Wajo merupakan sebuah perkampungan yang disebut Kampong Wadjo.
-tags: kecamatan di kota makassar, kecamatan di sulawesi selatan, kecamatan di indonesia, makassar
+tags: kecamatan di sulawesi selatan, kecamatan di indonesia, makassar
 ---
 
 Wajo (Makassar: ᨓᨍᨚ) adalah sebuah kecamatan di Kota Makassar, Sulawesi Selatan, Indonesia. Pada awal abad ke-19 Masehi, wilayah Kecamatan Wajo merupakan sebuah perkampungan yang disebut Kampong Wadjo. Di Kecamatan Wajo terdapat bangunan bersejarah seperti Makam Pangeran Diponegoro dan Masjid Arab.
@@ -14,7 +14,7 @@ Pembentukan Kota Makassar dimulai setelah Benteng Ujung Pandang berganti nama me
 Pada awal abad ke-20 Masehi, Pemerintah Hindia Belanda mengadakan penataan kota dengan memperjelas pengelompokan etnis dan suku bangsa di Kota Makasaar. Pemerintah Hindia Belanda menamai suatu perkampungan berdasarkan kepada kelompok masyarakat dan penempatannya. Salah satunya ialah Kampong Wajo. Perkampungan ini dibedakan dengan perkampungan suku bangsa lain seperti Kampong Balandaia, Kampong Malokoe, Kampong Ende, Kampong Arab, Kampong Cina, Kampong Butung, Kampong Ambon, dan Kampong Melayu.
 ## Geografi dan iklim
 ## Keadaan geografi
-Kecamatan Wajo merupakan salah satu kecamatan yang masuk dalam wilayah administratif Kota Makassar. Wilayah Kecamatan Wajo berbatasan langsung dengan pantai. Berdasarkan data Badan Pusat Statistik tahun 2020, wilayah Kecamatan Wajo seluas 1,99 km 2 . Ibu kota kecamatan untuk Kecamatan Wajo terletak di Kelurahan Melayu Baru. Persentase luas Kecamatan Wajo terhadap luas Kota Makassar adalah 1,13%.
+Kecamatan Wajo merupakan salah satu kecamatan yang masuk dalam wilayah administratif Kota Makassar. Wilayah Kecamatan Wajo berbatasan langsung dengan pantai. Berdasarkan data Badan Pusat Statistik tahun 2020, wilayah Kecamatan Wajo seluas 1,99 km 2. Ibu kota kecamatan untuk Kecamatan Wajo terletak di Kelurahan Melayu Baru. Persentase luas Kecamatan Wajo terhadap luas Kota Makassar adalah 1,13%.
 ## Demografi
 ## Kepadatan penduduk
 Pada tahun 2019, persentase penduduk di Kecamatan Wajo atas jumlah seluruh penduduk di Kota Makassar sebesar 2,06%. Kepadatan penduduk di Kecamatan Wajo sebesar 15.806 jiwa/km 2 pada tahun 2019.

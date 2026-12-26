@@ -2,7 +2,7 @@
 title: Lion Air Penerbangan 538
 category: Kecelakaan dan insiden Lion Air
 summary: Lion Air Penerbangan 538 merupakan penerbangan penumpang domestik berjadwal dari Jakarta menuju Surabaya, dengan persinggahan di Surakarta, yang seluruhnya berada di Indonesia.
-tags: kecelakaan dan insiden lion air, kecelakaan dan insiden penerbangan di indonesia, indonesia dalam tahun 2004, penerbangan
+tags: kecelakaan dan insiden penerbangan di indonesia, indonesia dalam tahun 2004, penerbangan
 ---
 
 Lion Air Penerbangan 538 merupakan penerbangan penumpang domestik berjadwal dari Jakarta menuju Surabaya, dengan persinggahan di Surakarta, yang seluruhnya berada di Indonesia. Pada 30 November 2004, ketika melakukan pendaratan di Surakarta, pesawat McDonnell Douglas MD-82 tersebut tergelincir hingga melewati ujung landasan pacu Bandar Udara Adi Sumarmo yang basah akibat hujan dan kemudian menghantam fondasi beton antena pelokalisasi yang berada di luar ujung landasan pacu. Tabrakan tersebut menyebabkan badan pesawat terpecah, dan 25 orang di dalam pesawat tewas dalam kecelakaan tersebut, termasuk kapten penerbang. Investigasi yang dilakukan oleh Komite Nasional Keselamatan Transportasi Indonesia menyimpulkan bahwa kecelakaan tersebut disebabkan oleh hidroplaning, yaitu kondisi ketika ban kehilangan daya cengkeram pada permukaan landasan yang tergenang air, yang diperparah oleh geser angin.

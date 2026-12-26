@@ -2,7 +2,7 @@
 title: Hubungan Filipina dengan Indonesia
 category: Hubungan Filipina dengan Indonesia
 summary: Hubungan Filipina dengan Indonesia adalah hubungan diplomatik bilateral antara negara Indonesia dan Filipina.
-tags: hubungan filipina dengan indonesia, hubungan bilateral filipina, hubungan bilateral indonesia, hubungan, filipina
+tags: hubungan bilateral filipina, hubungan bilateral indonesia, hubungan, filipina
 ---
 
 Hubungan Filipina dengan Indonesia adalah hubungan diplomatik bilateral antara negara Indonesia dan Filipina. Sejak hubungan diplomatik secara resmi dimulai pada 24 November 1949, Indonesia dan Filipina menikmati hubungan bilateral yang hangat dalam semangat kekeluargaan. Kedua negara telah mendirikan kedutaan besar di masing-masing ibu kota, Indonesia memiliki kedutaan mereka di Manila dan konsulat di Davao City, sementara Filipina memiliki kedutaan mereka di Jakarta dan konsulat di Manado dan Surabaya. Kunjungan diplomatik tingkat tinggi telah dilakukan selama bertahun-tahun.

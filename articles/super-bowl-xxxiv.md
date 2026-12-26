@@ -2,7 +2,7 @@
 title: Super Bowl XXXIV
 category: Super Bowl
 summary: Super Bowl XXXIV was an American football game played at the Georgia Dome in Atlanta, Georgia, on January 30, 2000, to determine the National Football League (NFL) champion for the 1999 season.
-tags: super bowl, 1999 nfl season, 2000 in american football, super, xxxiv
+tags: 1999 nfl season, 2000 in american football, super, xxxiv
 ---
 
 Super Bowl XXXIV was an American football game played at the Georgia Dome in Atlanta, Georgia, on January 30, 2000, to determine the National Football League (NFL) champion for the 1999 season. The National Football Conference (NFC) champion St. Louis Rams defeated the American Football Conference (AFC) champion Tennessee Titans 23–16 to claim their first Super Bowl win and first NFL championship since 1951. It is the most recent NFL championship in which both teams were seeking their first Super Bowl title.
@@ -37,7 +37,7 @@ The Titans, as the designated home team, wore navy blue jerseys with white pants
 ## Broadcasting
 ABC televised the game in the United States, with play-by-play announcer Al Michaels and color commentator Boomer Esiason. Chris Berman from Disney-owned corporate sibling ESPN hosted all the events. Berman was joined by fellow ESPN analyst Steve Young, while ESPN's Mike Tirico was on hand for the post-game presentation of the Vince Lombardi Trophy. Lesley Visser and Lynn Swann served as sideline reporters. Other contributors included Dan Fouts, Jimmy Roberts, Bob Griese and Brent Musburger (who introduced a special memorial tribute to Walter Payton, who had died from bile duct cancer the previous November).
 This was Esiason's only Super Bowl as a color commentator on television. ABC Sports would fire him a little over a month later in early March, with the reason being for his dismissal was simply his poor chemistry and hatred of Michaels (Michaels himself also hated Esiason). Esiason would then serve as the lead color commentator for Westwood One radio, calling Super Bowls XXXV (the game played the following year) to LII.
-This was the first Super Bowl to be aired in high definition and 5.1 Dolby Digital. ABC chose to use the 720p format. The game was later featured as one of the NFL's Greatest Games as The Longest Yard .
+This was the first Super Bowl to be aired in high definition and 5.1 Dolby Digital. ABC chose to use the 720p format. The game was later featured as one of the NFL's Greatest Games as The Longest Yard.
 The game attracted an average of 88.5 million viewers, with an 43.3 rating and 63% share on ABC. Also, In Canada an estimated nation-wide viewership of 3.1 million watched the game.
 ## Advertising
 This game is often referred to as the "dot-com" Super Bowl since it was held during the height of the dot-com bubble, and several Internet companies purchased television commercials. Among them, E-Trade's commercial featured a chimpanzee dancing in an E-Trade T-shirt and the text "Well, we just wasted 2 million bucks". Lifeminders.com ran a commercial of plain typewritten text beginning with the line "This is the worst commercial on the Super Bowl. But it might be the best thing you see tonight." Pets.com famously paid millions for an advertisement featuring a sock puppet, though the company would collapse before the end of the year.
@@ -67,8 +67,8 @@ Both players went into a rolling motion as Dyson stretched his hand with the foo
 Because the game had already seen the then-largest comeback in Super Bowl history, "One Yard Short" is considered one of the greatest and most exciting game-ending plays in modern NFL history. The image of Dyson stretching the ball to the goal line with Jones wrapped around him has become a staple of NFL highlights. ESPN.com ranked "One Yard Short" as the 35th-greatest moment of the past 25 years in sports (as of 2007). NFL.com ranked the tackle as the fourth-greatest clutch moment in Super Bowl history. Fox Sports ranked it as the Greatest Clutch Play in Super Bowl History (as of 2007). Like Dallas Cowboys cornerback Larry Brown, Jones was included on the NFL Network's "Top 10 One-Hit Wonders" list (Jones was No. 10, Brown was No. 3), Jones also mirrored Brown in his solid if unspectacular career outside of his Super Bowl heroics.
 ## After the game
 After the game, many sports writers commented on Warner's rise from an unknown backup to a Super Bowl MVP, but Warner himself wasn't impressed by it. "How can you be in awe of something that you expect yourself to do?" Warner pointed out. "People think this season is the first time I touched a football; they don't realize I've been doing this for years – just not on this level, because I never got the chance. Sure, I had my tough times, but you don't sit there and say, 'Wow, I was stocking groceries five years ago, and look at me now.' You don't think about it, and when you do achieve something, you know luck has nothing to do with it."
-However, he later told The New York Times , "I guess it is sort of a storybook ending. When you think about where I was and where I am now, it seems pretty incredible."
-The game, via archived footage from the broadcast, is also featured in the ending of Warner's 2021 biopic American Underdog , which stars Zachary Levi as Warner and Dennis Quaid as Vermeil.
+However, he later told The New York Times, "I guess it is sort of a storybook ending. When you think about where I was and where I am now, it seems pretty incredible."
+The game, via archived footage from the broadcast, is also featured in the ending of Warner's 2021 biopic American Underdog, which stars Zachary Levi as Warner and Dennis Quaid as Vermeil.
 ## Box score
 ## Statistical overview
 Bruce caught 6 passes for 162 yards (3rd highest) and a touchdown, an average of 27 yards per catch. Holt had 7 receptions for 109 yards (the most ever by a rookie in a Super Bowl) and a touchdown. Bruce and Holt became the fifth pair of teammates to each have over 100 yards receiving in a Super Bowl, joining the Steelers' John Stallworth and Lynn Swann in Super Bowl XIII, the Bengals' Cris Collinsworth and Dan Ross in Super Bowl XVI, the 49ers' Jerry Rice and Roger Craig in Super Bowl XXIII, and the Redskins' Gary Clark and Art Monk in Super Bowl XXVI.
@@ -91,15 +91,15 @@ Sources: NFL.com Super Bowl XXXIV, Super Bowl XXXIV Play Finder StL, Super Bowl 
 The following records were set in Super Bowl XXXIV, according to the official NFL.com boxscore, the 2016 NFL Record & Fact Book and the Pro-Football-Reference.com game summary.
 !colspan=3|Records tied
 ## Officials
-- Referee : Bob McElwee, #95 (third Super Bowl; previously worked XXII and XXVIII, the latter of which was the first Super Bowl played in Atlanta)
-- Umpire : Ron Botchan, #110, fifth Super Bowl (XX, XXXVII, XXIX, XXI)
-- Head linesman : Earnie Frantz, #111, third Super Bowl (XXIV, XXXI)
-- Line judge : Byron Boston, #18, first Super Bowl
-- Field judge : Al Jury, #106, fifth Super Bowl (XX, XXII, XXIV, XXVIII)
-- Side judge : Tom Fincken, #47, third Super Bowl (XXIX, XXXVI)
-- Back judge : Bill Leavy, #127, first Super Bowl (later officiated Super Bowl XL as referee)
-- Alternate referee : Walt Coleman, #65
-- Alternate umpire : Bob Wagner, #100
+- Referee: Bob McElwee, #95 (third Super Bowl; previously worked XXII and XXVIII, the latter of which was the first Super Bowl played in Atlanta)
+- Umpire: Ron Botchan, #110, fifth Super Bowl (XX, XXXVII, XXIX, XXI)
+- Head linesman: Earnie Frantz, #111, third Super Bowl (XXIV, XXXI)
+- Line judge: Byron Boston, #18, first Super Bowl
+- Field judge: Al Jury, #106, fifth Super Bowl (XX, XXII, XXIV, XXVIII)
+- Side judge: Tom Fincken, #47, third Super Bowl (XXIX, XXXVI)
+- Back judge: Bill Leavy, #127, first Super Bowl (later officiated Super Bowl XL as referee)
+- Alternate referee: Walt Coleman, #65
+- Alternate umpire: Bob Wagner, #100
 Ron Botchan and Al Jury joined Tom Kelleher, Jack Fette and Bob Beeks as the only men to officiate five Super Bowls. Jury became the second African-American (after Beeks) to do so.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Super_Bowl_XXXIV

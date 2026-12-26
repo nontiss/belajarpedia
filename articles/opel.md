@@ -1,11 +1,11 @@
 ---
 title: Opel
 category: Stellantis
-summary: Adam Opel AG ( Opel , ) adalah produsen mobil asal Jerman, yang berkantor pusat di Rüsselsheim, Hesse, Jerman, dan merupakan anak usaha dari Stellantis.
-tags: stellantis, perusahaan otomotif, produsen mobil jerman
+summary: Adam Opel AG (Opel) adalah produsen mobil asal Jerman, yang berkantor pusat di Rüsselsheim, Hesse, Jerman, dan merupakan anak usaha dari Stellantis.
+tags: perusahaan otomotif, produsen mobil jerman
 ---
 
-Adam Opel AG ( Opel , ) adalah produsen mobil asal Jerman, yang berkantor pusat di Rüsselsheim, Hesse, Jerman, dan merupakan anak usaha dari Stellantis. Selama merger dengan GM, Opel memasarkan produknya ke Afrika, Asia, Eropa, dan Amerika Selatan. Mobil-mobil Opel juga dijual dengan merek Buick di Amerika Serikat, Kanada, Meksiko, dan Tiongkok, dengan merek Holden di Australia dan Selandia Baru, dan juga dengan merek Vauxhall di Inggris. Kini Opel telah merger dengan Stellantis bersama Vauxhall.
+Adam Opel AG (Opel) adalah produsen mobil asal Jerman, yang berkantor pusat di Rüsselsheim, Hesse, Jerman, dan merupakan anak usaha dari Stellantis. Selama merger dengan GM, Opel memasarkan produknya ke Afrika, Asia, Eropa, dan Amerika Selatan. Mobil-mobil Opel juga dijual dengan merek Buick di Amerika Serikat, Kanada, Meksiko, dan Tiongkok, dengan merek Holden di Australia dan Selandia Baru, dan juga dengan merek Vauxhall di Inggris. Kini Opel telah merger dengan Stellantis bersama Vauxhall.
 Opel memulai sejarahnya dari sebuah produsen mesin jahit yang didirikan oleh Adam Opel pada tahun 1862. Opel lalu mulai memproduksi sepeda pada tahun 1886 dan juga memproduksi mobil pada tahun 1899.
 Bentuk usaha Opel menjadi aktiengesellschaft pada tahun 1929. Pada tahun yang sama, General Motors juga mengakuisisi mayoritas saham di Opel. Saat ini, General Motors merupakan pemilik saham tunggal di Opel. Opel pun menjadi induk usaha bagi Vauxhall dan beberapa anak usaha GM yang lain.
 Selama dekade 1970an dan 1980an, model mobil Opel dan Vauxhall dirasionalisasi menjadi hanya satu model untuk dipasarkan di penjuru Eropa.

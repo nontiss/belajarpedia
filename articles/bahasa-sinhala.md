@@ -2,7 +2,7 @@
 title: Bahasa Sinhala
 category: Rumpun bahasa Indo-Arya
 summary: Bahasa Sinhala adalah sebuah cabang dari rumpun bahasa Indo-Arya, dan masih berkerabat dekat dengan bahasa Bengali, Pali, Sanskerta dan bahasa lainnya yang serumpun.
-tags: rumpun bahasa indo-arya, bahasa, sinhala
+tags: bahasa, sinhala
 ---
 
 Bahasa Sinhala adalah sebuah cabang dari rumpun bahasa Indo-Arya, dan masih berkerabat dekat dengan bahasa Bengali, Pali, Sanskerta dan bahasa lainnya yang serumpun. Bahasa ini dituturkan oleh kurang lebih 74 persen penduduk Sri Lanka, dan mereka terkonsentrasi di bagian barat, tengah, tenggara, timur dan selatan negeri ini.

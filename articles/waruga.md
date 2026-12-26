@@ -2,7 +2,7 @@
 title: Waruga
 category: Sarkofagus
 summary: Waruga adalah kuburan kuno orang Minahasa yang terbuat dari dua batu berbentuk segitiga dan kotak. Keberadaannya memberitahukan tentang kebudayaan manusia di Minahasa pada masa lampau serta perkembangan teknologinya.
-tags: sarkofagus, waruga
+tags: waruga
 ---
 
 Waruga adalah kuburan kuno orang Minahasa yang terbuat dari dua batu berbentuk segitiga dan kotak. Keberadaannya memberitahukan tentang kebudayaan manusia di Minahasa pada masa lampau serta perkembangan teknologinya. Waruga awalnya digunakan sebagai tempat penguburan dan pelaksanaan ritual kematian dalam kepercayaan animisme dan dinamisme serta sebagai perlambang seni masyarakat Minahasa. Pada masa kini, waruga dijadikan sebagai objek wisata pendidikan dan kebudayaan.

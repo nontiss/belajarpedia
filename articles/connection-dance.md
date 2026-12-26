@@ -2,7 +2,7 @@
 title: Connection (dance)
 category: Partner dance technique
 summary: In partner dancing, connection is physical, non-verbal communication between dancers to facilitate synchronized or coordinated dance movements.
-tags: partner dance technique, connection, dance
+tags: connection, dance
 ---
 
 In partner dancing, connection is physical, non-verbal communication between dancers to facilitate synchronized or coordinated dance movements. Some forms of connection involve "lead/follow" in which one dancer (the "lead") directs the movements of the other dancer (the "follower") by means of non-verbal directions conveyed through a physical connection between the dancers. In other forms, connection involves multiple dancers (more than two) without a distinct leader or follower (e.g. contact improvisation). Connection refers to a host of different techniques in many types of partner dancing, especially (but not exclusively) those that feature significant physical contact between the dancers, including the Argentine Tango, Lindy Hop, Balboa, East Coast Swing, West Coast Swing, Salsa, and other ballroom dances.
@@ -12,8 +12,8 @@ Following and leading in a partner dance is accomplished by maintaining a physic
 Connection occurs in both open and closed dance positions (also called "open frame" and "closed frame").
 In closed position with body contact, connection is achieved by maintaining the frame. The follower moves to match the leader, maintaining the pressure between the two bodies as well as the position.
 When creating frame, tension is the primary means of establishing communication. Changes in tension are made to create rhythmic variations in moves and movements, and are communicated through points of contact. In an open position or a closed position without body contact, the hands and arms alone provide the connection, which may be one of three forms: tension, compression or neutral.
-- During tension or leverage connection , the dancers are pulling away from each other with an equal and opposite force. The arms do not originate this force alone: they are often assisted by tension in trunk musculature, through body weight or by momentum.
-- During compression connection , the dancers are pushing towards each other.
+- During tension or leverage connection, the dancers are pulling away from each other with an equal and opposite force. The arms do not originate this force alone: they are often assisted by tension in trunk musculature, through body weight or by momentum.
+- During compression connection, the dancers are pushing towards each other.
 - In a neutral position, the hands do not impart any force other than the touch of the follower's hands in the leader's.
 In swing dances, tension and compression may be maintained for a significant period of time. In other dances, such as Latin, tension and compression may be used as indications of upcoming movement. However, in both styles, tension and compression do not signal immediate movement: the follow must be careful not to move prior to actual movement by the lead. Until then, the dancers must match pressures without moving their hands. In some styles of Lindy Hop, the tension may become quite high without initiating movement.
 The general rule for open connections is that moves of the leader's hands back, forth, left or right are originated through moves of the entire body. Accordingly, for the follower, a move of the connected hand is immediately transformed into the corresponding move of the body. Tensing the muscles and locking the arm achieves this effect but is neither comfortable nor correct. Such tension eliminates the subtler communication in the connection, and eliminates free movement up and down, such as is required to initiate many turns.

@@ -2,7 +2,7 @@
 title: Jumat Agung
 category: Paskah
 summary: Jumat Agung adalah hari raya umat Kristen yang diperingati secara khidmat untuk mengenang penyaliban Yesus dan kematian-Nya di Kalvari (Golgota). Hari ini diperingati selama Pekan Suci sebagai bagian dari Triduum Paskah.
-tags: paskah, hari raya di indonesia, hari raya dan festival kristiani, jumat, agung
+tags: hari raya di indonesia, hari raya dan festival kristiani, jumat, agung
 ---
 
 Jumat Agung adalah hari raya umat Kristen yang diperingati secara khidmat untuk mengenang penyaliban Yesus dan kematian-Nya di Kalvari (Golgota). Hari ini diperingati selama Pekan Suci sebagai bagian dari Triduum Paskah.
@@ -10,8 +10,8 @@ Umat dari berbagai denominasi Kristen, termasuk Katolik, Ortodoks Timur, Luthera
 Tanggal peringatan Jumat Agung bervariasi dari tahun ke tahun, baik dalam kalender Gregorian maupun Julian. Terdapat perbedaan perhitungan antara Kekristenan Timur dan Barat mengenai penentuan tanggal Paskah, sehingga juga terdapat perbedaan pada tanggal Jumat Agung. Jumat Agung merupakan hari libur resmi yang ditetapkan secara luas di berbagai belahan dunia. Beberapa negara dengan mayoritas penduduk Kristiani, seperti Jerman, memiliki undang-undang yang melarang kegiatan tertentu—seperti dansa di tempat umum dan pacuan kuda—demi menjaga kekhidmatan suasana Jumat Agung.
 ## Dalam Alkitab
 ## Yesus di hadapan Mahkamah Agama
-Setelah sebelumnya mengadakan Perjamuan Malam ( , , , ), Yesus bersama-sama dengan murid-murid-Nya pergi ke Taman Getsemani. Di sana Yesus berdoa.
-Setelah Yesus berdoa, maka datanglah Yudas, "dan bersama-sama serombongan besar orang yang membawa pedang dan pentung, disuruh oleh imam-imam kepala dan tua-tua bangsa Yahudi" . Yesus lalu dibawa ke hadapan Mahkamah Agama Yahudi, di depan Imam Besar Kayafas.
+Setelah sebelumnya mengadakan Perjamuan Malam, Yesus bersama-sama dengan murid-murid-Nya pergi ke Taman Getsemani. Di sana Yesus berdoa.
+Setelah Yesus berdoa, maka datanglah Yudas, "dan bersama-sama serombongan besar orang yang membawa pedang dan pentung, disuruh oleh imam-imam kepala dan tua-tua bangsa Yahudi". Yesus lalu dibawa ke hadapan Mahkamah Agama Yahudi, di depan Imam Besar Kayafas.
 Sementara itu Petrus yang mengikuti hingga di halaman Mahkamah Agama dikenali sebagai pengikut Yesus namun ia menyangkal tiga kali, dan pada saat itu berkokoklah ayam. Petrus yang teringat apa
 yang dikatakan Yesus kepadanya: "Sebelum ayam berkokok, engkau telah menyangkal Aku tiga kali." Lalu Petrus pergi ke luar dan menangis dengan sedihnya.
 ## Yesus di hadapan Pilatus

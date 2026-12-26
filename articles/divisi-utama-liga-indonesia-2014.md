@@ -2,7 +2,7 @@
 title: Divisi Utama Liga Indonesia 2014
 category: Liga 2
 summary: Divisi Utama Liga Indonesia 2014 adalah musim kesembilan belas dari Divisi Utama Liga Indonesia sejak tahun 1994. Kompetisi ini dikelola oleh PT. Liga Indonesia. Musim dijadwalkan dimulai pada Februari 2014.
-tags: liga 2, divisi, utama, indonesia
+tags: divisi, utama, indonesia
 ---
 
 Divisi Utama Liga Indonesia 2014 adalah musim kesembilan belas dari Divisi Utama Liga Indonesia sejak tahun 1994. Kompetisi ini dikelola oleh PT. Liga Indonesia. Musim dijadwalkan dimulai pada Februari 2014. Pada tanggal 20 Januari, PT Liga Indonesia memutuskan untuk mengubah jadwal kickoff Divisi Utama musim ini yang seharusnya diselenggarakan pada pertengahan Februari diubah menjadi April. Setelah pertemuan manajer pada tanggal 27 Januari, PT Liga Indonesia memutuskan bahwa Divisi Premier akan dimulai pada 15 April dan akan berakhir pada 15 November.

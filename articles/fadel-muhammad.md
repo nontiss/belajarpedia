@@ -1,11 +1,11 @@
 ---
 title: Fadel Muhammad
 category: Alumni Universitas Brawijaya
-summary: Fadel Muhammad Al-Haddar ( ) adalah seorang pengusaha, politikus, dan akademisi Indonesia putra Gorontalo. Ia pernah menjabat sebagai Wakil Ketua Majelis Permusyawaratan Republik Indonesia periode 2019-2024.
-tags: alumni universitas brawijaya, alumni institut teknologi bandung, arab-indonesia, fadel, muhammad
+summary: Fadel Muhammad Al-Haddar adalah seorang pengusaha, politikus, dan akademisi Indonesia putra Gorontalo. Ia pernah menjabat sebagai Wakil Ketua Majelis Permusyawaratan Republik Indonesia periode 2019-2024.
+tags: alumni institut teknologi bandung, arab-indonesia, fadel, muhammad
 ---
 
-Fadel Muhammad Al-Haddar ( ) adalah seorang pengusaha, politikus, dan akademisi Indonesia putra Gorontalo. Ia pernah menjabat sebagai Wakil Ketua Majelis Permusyawaratan Republik Indonesia periode 2019-2024. Ia sebelumnya pernah menjabat Menteri Kelautan dan Perikanan pada Kabinet Indonesia Bersatu II dari 22 Oktober 2009 hingga reshuffle 18 Oktober 2011. Fadel Muhammad pun merupakan anggota DPD RI periode 2019-2024, anggota DPR RI periode 2014–2019 dari daerah pemilihan Gorontalo.
+Fadel Muhammad Al-Haddar adalah seorang pengusaha, politikus, dan akademisi Indonesia putra Gorontalo. Ia pernah menjabat sebagai Wakil Ketua Majelis Permusyawaratan Republik Indonesia periode 2019-2024. Ia sebelumnya pernah menjabat Menteri Kelautan dan Perikanan pada Kabinet Indonesia Bersatu II dari 22 Oktober 2009 hingga reshuffle 18 Oktober 2011. Fadel Muhammad pun merupakan anggota DPD RI periode 2019-2024, anggota DPR RI periode 2014–2019 dari daerah pemilihan Gorontalo.
 Selain menjadi politisi, keilmuan Fadel Muhammad Al-Haddar dalam bidang kewirausahaan pun begitu diakui dengan diberikannya gelar Guru Besar bidang Public Sector Entrepreneurship pada Fakultas Ilmu Administrasi, Universitas Brawijaya.
 Karier politik Fadel Muhammad Al-Haddar begitu bersinar saat ia menjabat sebagai Gubernur Provinsi Gorontalo, bersama Wakil Gubernur Dr. Ir. Hi Gusnar Ismail, MM sejak 10 Desember 2001 hingga 22 Oktober 2009, selama 2 periode. Pada periode keduanya, Fadel memperoleh total 81 persen suara masyarakat Gorontalo. Angka ini merupakan persentase tertinggi di Indonesia untuk pilkada sejenis dan tercatat dalam rekor MURI sebagai rekor pemilihan suara tertinggi di Indonesia untuk pemilihan gubernur.
 ## Kehidupan

@@ -1,11 +1,11 @@
 ---
 title: Albert Alcibiades, Margrave of Brandenburg-Kulmbach
 category: 1522 births
-summary: Albert II ( ; 28 March 1522 8 January 1557) was the margrave of Brandenburg-Kulmbach (Brandenburg-Bayreuth) from 1527 to 1553. He was a member of the Franconian branch of the House of Hohenzollern.
-tags: 1522 births, 1557 deaths, 16th-century nobility from the holy roman empire, albert, alcibiades
+summary: Albert II (28 March 1522 8 January 1557) was the margrave of Brandenburg-Kulmbach (Brandenburg-Bayreuth) from 1527 to 1553. He was a member of the Franconian branch of the House of Hohenzollern.
+tags: 1557 deaths, 16th-century nobility from the holy roman empire, albert, alcibiades
 ---
 
-Albert II ( ; 28 March 1522 8 January 1557) was the margrave of Brandenburg-Kulmbach (Brandenburg-Bayreuth) from 1527 to 1553. He was a member of the Franconian branch of the House of Hohenzollern. Because of his bellicose nature, Albert was given the cognomen Bellator ("the Warlike") during his lifetime. Posthumously, he became known as Alcibiades .
+Albert II (28 March 1522 8 January 1557) was the margrave of Brandenburg-Kulmbach (Brandenburg-Bayreuth) from 1527 to 1553. He was a member of the Franconian branch of the House of Hohenzollern. Because of his bellicose nature, Albert was given the cognomen Bellator ("the Warlike") during his lifetime. Posthumously, he became known as Alcibiades.
 ## Biography
 Albert was born in Ansbach and, losing his father Casimir in 1527, he came under the regency of his uncle George, Margrave of Brandenburg-Ansbach, a strong adherent of Protestantism.
 In 1541, he received Bayreuth as his share of the family lands, but as the chief town of his principality was Kulmbach, he is sometimes referred to as the Margrave of Brandenburg-Kulmbach.

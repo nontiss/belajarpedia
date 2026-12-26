@@ -2,14 +2,14 @@
 title: Pasar gelap
 category: Pasar
 summary: Pasar gelap ialah sektor kegiatan ekonomi yang melibatkan transaksi ekonomi ilegal, khususnya pembelian dan penjualan barang dagangan secara tak sah.
-tags: pasar, etika sosial, bawah tanah, gelap
+tags: etika sosial, bawah tanah, gelap
 ---
 
 Pasar gelap ialah sektor kegiatan ekonomi yang melibatkan transaksi ekonomi ilegal, khususnya pembelian dan penjualan barang dagangan secara tak sah. Barang-barangnya sendiri bisa ilegal, seperti penjualan senjata atau obat-obatan terlarang; barang dagangan bisa curian; hewan langka hasil dari perburuan liar; atau barang dagangan barangkali sebaliknya merupakan barang resmi yang dijual secara gelap untuk menghindari pembayaran pajak atau syarat lisensi, seperti rokok atau senjata api tak terdaftar.
 Disebut demikian karena urusan "ekonomi gelap" atau "pasar gelap" dilakukan di luar hukum, dan perlu diadakan "dalam kegelapan", di luar penglihatan hukum.
 Pasar gelap dikatakan berkembang saat pembatasan tempat negara pada produksi atau syarat barang dan layanan yang berasal dari konflik dengan permintaan pasar.
 Pasar-pasar itu berhasil baik, kemudian, saat pembatasan negara makin berat, seperti selama pelarangan atau pendistribusian. Bagaimanapun, pasar gelap secara normal hadir dalam ekonomi kapitalisme maupun sosialisme. Istilah pasar gelap dalam bahasa Inggris dikenal dengan illicit trade (dulu illegal trade, sekarang berusaha untuk dihapus karena tidak sesuai).
-Secara tradisional, aktivitas pasar gelap dilakukan secara tunai. Dengan munculnya Internet, banyak transaksi pasar gelap sekarang dilakukan secara online, seperti di dark web , dan sering dilakukan dengan mata uang digital. Pasar gelap dapat merugikan perekonomian karena merupakan pasar bayangan di mana kegiatan ekonomi tidak dicatat dan pajak tidak dibayar.
+Secara tradisional, aktivitas pasar gelap dilakukan secara tunai. Dengan munculnya Internet, banyak transaksi pasar gelap sekarang dilakukan secara online, seperti di dark web, dan sering dilakukan dengan mata uang digital. Pasar gelap dapat merugikan perekonomian karena merupakan pasar bayangan di mana kegiatan ekonomi tidak dicatat dan pajak tidak dibayar.
 ## Sumber pasar gelap
 Sumber dari semua pasar gelap adalah adanya larangan atau pembatasan barang-barang tertentu oleh pemerintah sehingga terjadi penyelundupan. Larangan atau pembatasan pemerintah bisa bermacam-macam cara, larangan berarti berurusan dengan hukum pidana(contohnya: narkoba, bahan peledak, senjata). Sedangkan pembatasan bisa berbentuk pajak yang tinggi(contohnya: rokok, minuman keras), syarat-syarat yang ketat(maksudnya demi kepentingan kemaslahatan rakyat, contohnya: kayu), lisensi dan/atau Hak Kekayaan Intelektual (HaKI) yang dimiliki oleh seseorang atau perusahaan dapat menjadi dasar hukum pemerintah untuk melarang barang bajakan, kuota (contohnya: beras, gula), dan lain-lain.
 Sumber dari pasar gelap dapat juga berupa sembunyi-sembunyi karena bertentangan dengan norma-norma masyarakat, seperti prostitusi, barang-barang porno, jimat, ilmu hitam, dan lain-lain (sebagian besar yang bertentangan dengan norma masyarakat sudah dibuatkan peraturan pemerintahnya).

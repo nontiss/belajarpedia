@@ -1,11 +1,11 @@
 ---
 title: Paus Stefanus III
 category: Pemimpin agama Katolik
-summary: Paus Stefanus III ( ; 720 – 24 Januari 772) adalah uskup Roma dan penguasa Negara Kepausan dari tanggal 7 Agustus 768 hingga kematiannya pada tanggal 24 Januari 772.
-tags: pemimpin agama katolik, kematian 772, paus, stefanus
+summary: Paus Stefanus III (720 – 24 Januari 772) adalah uskup Roma dan penguasa Negara Kepausan dari tanggal 7 Agustus 768 hingga kematiannya pada tanggal 24 Januari 772.
+tags: kematian 772, paus, stefanus
 ---
 
-Paus Stefanus III ( ; 720 – 24 Januari 772) adalah uskup Roma dan penguasa Negara Kepausan dari tanggal 7 Agustus 768 hingga kematiannya pada tanggal 24 Januari 772. Stefanus adalah seorang biarawan Benediktin yang bekerja di Istana Lateran selama masa pemerintahan Paus Zakharias. Di tengah persaingan sengit antar faksi yang bersaing untuk menunjuk pengganti Paus Paulus I, Stefanus terpilih dengan dukungan para pejabat Romawi. Ia memanggil Konsili Lateran tahun 769, yang berupaya membatasi pengaruh para bangsawan dalam pemilihan Paus. Dewan tersebut juga menentang ikonoklasme.
+Paus Stefanus III (720 – 24 Januari 772) adalah uskup Roma dan penguasa Negara Kepausan dari tanggal 7 Agustus 768 hingga kematiannya pada tanggal 24 Januari 772. Stefanus adalah seorang biarawan Benediktin yang bekerja di Istana Lateran selama masa pemerintahan Paus Zakharias. Di tengah persaingan sengit antar faksi yang bersaing untuk menunjuk pengganti Paus Paulus I, Stefanus terpilih dengan dukungan para pejabat Romawi. Ia memanggil Konsili Lateran tahun 769, yang berupaya membatasi pengaruh para bangsawan dalam pemilihan Paus. Dewan tersebut juga menentang ikonoklasme.
 ## Latar Belakang
 Stefanus III dilahirkan di Sisilia sekitar tahun 720 dari keluarga Kristen yang saleh. Sebelum terpilih sebagai paus, ia adalah seorang imam yang dikenal akan kebijaksanaan dan kesalehannya. Sebagai seorang rohaniwan, Stefanus III hidup dalam ketekunan doa dan dedikasi untuk melayani Gereja.
 Setelah wafatnya Paus Paulus I pada tahun 767, Gereja menghadapi krisis kepemimpinan. Perpecahan internal di Roma menyebabkan terjadinya campur tangan kelompok-kelompok bangsawan lokal dan aristokrasi yang berusaha mengendalikan proses pemilihan paus. Dalam kekosongan takhta kepausan, seorang uskup bernama Konstantinus yang tidak layak ditahbiskan naik menjadi paus secara tidak sah. Konstantinus, yang didukung oleh fraksi bangsawan tertentu, memimpin Gereja secara kontroversial hingga akhirnya ia dilengserkan.

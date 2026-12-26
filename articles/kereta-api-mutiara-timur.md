@@ -2,7 +2,7 @@
 title: Kereta api Mutiara Timur
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Mutiara Timur adalah layanan kereta api penumpang kelas campuran yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi –Surabaya / pp.
-tags: kereta api penumpang bernama di indonesia, kereta api eksekutif, kereta api ekonomi, kereta, mutiara
+tags: kereta api eksekutif, kereta api ekonomi, kereta, mutiara
 ---
 
 Kereta api Mutiara Timur adalah layanan kereta api penumpang kelas campuran yang dioperasikan oleh Kereta Api Indonesia (KAI) untuk melayani relasi –Surabaya / pp. Kereta api ini merupakan layanan kereta api penumpang tertua ketiga di Indonesia setelah kereta api Bima dan Mutiara Selatan sekaligus layanan kereta api penumpang tertua di Daop 9 Jember yang masih beroperasi hingga saat ini.

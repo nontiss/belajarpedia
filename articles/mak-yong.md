@@ -1,11 +1,11 @@
 ---
 title: Mak Yong
 category: Budaya Melayu
-summary: Mak Yong (Jawi: مق يوڠ ) adalah seni teater tradisional masyarakat Melayu yang sampai sekarang masih digemari dan sering dipertunjukkan sebagai dramatari dalam forum internasional.
-tags: budaya melayu, mahakarya warisan budaya lisan dan takbenda manusia, budaya indonesia
+summary: Mak Yong (Jawi: مق يوڠ) adalah seni teater tradisional masyarakat Melayu yang sampai sekarang masih digemari dan sering dipertunjukkan sebagai dramatari dalam forum internasional.
+tags: mahakarya warisan budaya lisan dan takbenda manusia, budaya indonesia
 ---
 
-Mak Yong (Jawi: مق يوڠ ) adalah seni teater tradisional masyarakat Melayu yang sampai sekarang masih digemari dan sering dipertunjukkan sebagai dramatari dalam forum internasional. Di zaman dulu, pertunjukan mak yong diadakan orang desa di pematang sawah selesai panen padi.
+Mak Yong (Jawi: مق يوڠ) adalah seni teater tradisional masyarakat Melayu yang sampai sekarang masih digemari dan sering dipertunjukkan sebagai dramatari dalam forum internasional. Di zaman dulu, pertunjukan mak yong diadakan orang desa di pematang sawah selesai panen padi.
 Dramatari mak yong dipertunjukkan di negara bagian Terengganu, Pattani, Kelantan, dan Kedah. Selain itu, mak yong juga dipentaskan di Kepulauan Riau dan Sumatera Utara, Indonesia. Di Kepulauan Riau, mak yong dibawakan penari yang memakai topeng, berbeda dengan di Malaysia yang tanpa topeng.
 Pertunjukan mak yong dibawakan kelompok penari dan pemusik profesional yang menggabungkan berbagai unsur upacara keagamaan, sandiwara, tari, musik dengan vokal atau instrumental, dan naskah yang sederhana. Tokoh utama pria dan wanita keduanya dibawakan oleh penari wanita. Tokoh-tokoh lain yang muncul dalam cerita misalnya pelawak, dewa, jin, pegawai istana, dan binatang. Pertunjukan mak yong diiringi alat musik seperti rebab, gendang, dan tetawak.
 ## Sejarah

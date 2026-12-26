@@ -2,14 +2,14 @@
 title: Kepulauan Maluku
 category: Kepulauan Maluku
 summary: Kepulauan Maluku adalah kepulauan di bagian timur Indonesia. Secara tektonik terletak di Lempeng Halmahera di dalam Zona Tabrakan Laut Maluku.
-tags: kepulauan maluku, kepulauan, maluku
+tags: kepulauan, maluku
 ---
 
 Kepulauan Maluku adalah kepulauan di bagian timur Indonesia. Secara tektonik terletak di Lempeng Halmahera di dalam Zona Tabrakan Laut Maluku. Secara geografis terletak di sebelah timur Sulawesi, sebelah barat Papua, serta sebelah utara dan timur Timor. Terletak di dalam Sahul Laut Dalam (di sebelah timur biogeografis Garis Weber), Kepulauan Maluku dianggap sebagai persimpangan geografis dan budaya antara Asia dan Melanesia
 Pulau-pulau tersebut dikenal sebagai Kepulauan Rempah-rempah karena pala dan cengkeh yang hanya ditemukan di sana, kehadirannya memicu kepentingan kolonial Eropa pada abad ke-16.
 Kepulauan Maluku membentuk satu provinsi sejak kemerdekaan Indonesia hingga tahun 1999, ketika kepulauan tersebut dipecah menjadi dua provinsi. Provinsi baru, Maluku Utara, mencakup wilayah antara Morotai dan Sula, dengan gugusan pulau dari Buru dan Seram hingga Wetar masih tersisa di Provinsi Maluku. Maluku Utara mayoritas beragama Islam, dan ibu kotanya adalah Sofifi di pulau Halmahera. Provinsi Maluku memiliki populasi Kristen yang lebih besar, dan ibukotanya adalah Ambon. Meskipun aslinya Melanesia, banyak penduduk pulau, terutama di Kepulauan Banda, dibantai pada abad ke-17 selama Perang Belanda-Portugal, yang juga dikenal sebagai Perang Rempah-rempah. Masuknya imigran kedua terutama dari Jawa dimulai pada awal abad ke-20 di bawah pemerintahan Belanda dan berlanjut hingga era Indonesia, yang juga menimbulkan banyak kontroversi karena program transmigran dianggap sebagai faktor penyebab Kerusuhan Maluku.
 ## Etimologi
-Kata pertama yang dapat diidentifikasi dengan Maluku berasal dari Nagarakretagama, sebuah kakawin berbahasa Jawa Kuno dari tahun 1365. Pupuh 14 bait 5 menyebutkan Maloko , yang Pigeaud identifikasikan dengan Ternate atau Maluku.
+Kata pertama yang dapat diidentifikasi dengan Maluku berasal dari Nagarakretagama, sebuah kakawin berbahasa Jawa Kuno dari tahun 1365. Pupuh 14 bait 5 menyebutkan Maloko, yang Pigeaud identifikasikan dengan Ternate atau Maluku.
 Nama Maluku bisa berasal dari konsep "Maluku Kie Raha". “Raha” berarti empat, sedangkan “kie” berarti gunung yang mengacu pada empat pulau bergunung yaitu Ternate, Tidore, Bacan, and Jailolo (Halmahera). Walaupun bisa juga mengacu pada daerah lain. Masing-masing memiliki pemimpin yang disebut Kolano yang kemudian bergelar Sultan. Ada berbagai macam ide untuk asal kata Maluku. “Moloku” berarti menggenggam, yang memiliki asal kata "Loku" yaitu unit dalam perdagangan. Menggunakan makna ini "Moloku Kie Raha" bisa berarti "persatuan empat kerajaan" Tetapi kata "Loku" merupakan kata serapan dari bahasa melayu. Asal kata lain berupa “Maloko” merupakan gabungan kata “Ma” yaitu penunjang dan “Loko” yang kemudian berubah menjadi "Luku" yang berarti tempat atau dunia, jika digabungkan berarti "Maloko Kie Raha" artinya “Dunia berdirinya empat gunung”.
 ## Pembagian administratif
 Kepulauan Maluku merupakan satu provinsi semenjak Indonesia merdeka sampai dipecah pada 1999 menjadi Maluku Utara dan Maluku.

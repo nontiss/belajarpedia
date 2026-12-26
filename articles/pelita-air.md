@@ -2,7 +2,7 @@
 title: Pelita Air
 category: Perusahaan yang berpusat di Jakarta
 summary: Pelita Air adalah anak usaha dari Pertamina yang bergerak di bidang penerbangan komersial berjadwal dengan layanan medium dan penerbangan tidak berjadwal untuk berbagai kebutuhan bisnis & pemerintahan.
-tags: perusahaan yang berpusat di jakarta, pertamina, maskapai penerbangan indonesia, pelita
+tags: pertamina, maskapai penerbangan indonesia, pelita
 ---
 
 Pelita Air adalah anak usaha dari Pertamina yang bergerak di bidang penerbangan komersial berjadwal dengan layanan medium dan penerbangan tidak berjadwal untuk berbagai kebutuhan bisnis & pemerintahan. Pelita Air memiliki kantor manajemen di Jakarta Pusat, Bandar Udara Pondok Cabe, serta tiga kantor cabang di Bandar Udara Halim Perdanakusuma, Bandar Udara Sultan Aji Muhammad Sulaiman, dan Bandar Udara Pinang Kampai. Hingga akhir tahun 2023, Pelita Air mengoperasikan 10 unit Airbus A320-214 ke berbagai kota destinasi di Indonesia.

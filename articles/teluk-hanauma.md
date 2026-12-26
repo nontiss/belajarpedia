@@ -1,15 +1,15 @@
 ---
 title: Teluk Hanauma
 category: Hawaii
-summary: Hanauma ( ; ) adalah teluk laut yang terbentuk di dalam cincin tuf dan terletak di sepanjang pantai tenggara Pulau O ahu (sebelah timur dari Honolulu) di Kepulauan Hawaii.
-tags: hawaii, teluk hawaii, pantai hawaii, teluk, hanauma
+summary: Hanauma adalah teluk laut yang terbentuk di dalam cincin tuf dan terletak di sepanjang pantai tenggara Pulau O ahu (sebelah timur dari Honolulu) di Kepulauan Hawaii.
+tags: teluk hawaii, pantai hawaii, teluk, hanauma
 ---
 
-Hanauma ( ; ) adalah teluk laut yang terbentuk di dalam cincin tuf dan terletak di sepanjang pantai tenggara Pulau O ahu (sebelah timur dari Honolulu) di Kepulauan Hawaii.
+Hanauma adalah teluk laut yang terbentuk di dalam cincin tuf dan terletak di sepanjang pantai tenggara Pulau O ahu (sebelah timur dari Honolulu) di Kepulauan Hawaii.
 Hanauma adalah salah satu tujuan wisata paling populer di Pulau O ahu dan telah mengalami sedikit kelebihan (pada suatu waktu menampung lebih dari tiga juta pengunjung per tahun). Pada tahun 1956, dinamit digunakan untuk membersihkan bagian-bagian dari karang untuk membuat ruang kabel telepon yang menghubungkan Hawaii ke pantai barat Amerika Serikat.
 ## Nama
 Kata hana berarti teluk dalam bahasa Hawaii (penambahan biasa teluk dalam namanya demikian berlebihan). Ada dua tafsiran etimologis dari bagian kedua dari namanya. Arti yang lain berasal dari permainan tangan gulat adat yang dikenal sebagai "Uma". Pengunjung dilarang oleh hukum untuk memperlakukan atau menyentuh hewan laut, berjalan, atau tindakan lainnya yang membuat kontak langsung dengan kepala karang, yang muncul seperti batu-batu besar di dasar laut (di sini, sebagian besar ke arah laut dari perairan dangkal pantai). Peraturan tersebut selalu dianjurkan untuk menghindari kontak dengan batu karang sebagai luka pada kulit yang dapat mengakibatkan luka tersebut membawa masalah medis.
-Sekitar 400 spesies ikan diketahui menghuni teluk ini. Teluk Hanauma dikenal karena kelimpahan penyu hijau, Chelonia mydas , yang dikenal sebagai Honu . Hanauma merupakan tempat pembibitan untuk penyu dewasa, yang memiliki sarang mereka di Beting Fregat Prancis. Teluk ini juga dikenal karena melimpahnya ikan Kakaktua.
+Sekitar 400 spesies ikan diketahui menghuni teluk ini. Teluk Hanauma dikenal karena kelimpahan penyu hijau, Chelonia mydas, yang dikenal sebagai Honu. Hanauma merupakan tempat pembibitan untuk penyu dewasa, yang memiliki sarang mereka di Beting Fregat Prancis. Teluk ini juga dikenal karena melimpahnya ikan Kakaktua.
 ## Geologi
 Kepulauan Hawaii adalah kumpulan gunung berapi yang telah meninggi di atas titik panas, yang merupakan bagian dari permukaan bumi yang telah menunjukkan vulkanisme untuk jangka waktu tertentu. Rantai vulkanik seperti Kepulauan Hawai i terbentuk sebagai akibat dari pergerakan lempeng tektonik di bawah permukaan titik panas tetap. Dalam kasus Kepulauan Hawaii, lempeng Pasifik telah bergerak perlahan ke arah barat laut melalui titik panas tersebut.
 Sekitar 3,9 juta tahun yang lalu, gunung berapi Wai anae menciptakan pulau O ahu. Sekitar 2,5 juta tahun yang lalu, gunung berapi Ko olau meletus di dasar laut, dan terus tumbuh di ketinggian sampai sekitar 1,7 juta tahun yang lalu, ketika itu sempat istirahat. Sebagian besar arah angin bagian timur O ahu adalah sisa-sisa gunung berapi ini. Sebagian besar peristiwa geografis O ahu timur dikenal tercipta oleh letusan dari Ko olau dari sekitar 500.000 sampai 10.000 tahun yang lalu. Sisi timur gunung berapi Ko olau termasuk kaldera meluncur ke laut, meninggalkan pegunungan Ko olau yang dapat dilihat hari ini di sisi arah angin pulau.

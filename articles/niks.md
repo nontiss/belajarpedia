@@ -1,11 +1,11 @@
 ---
 title: Niks
 category: Dewi awal
-summary: Dalam mitologi Yunani, Niks ( , Nyx "malam") – Noks dalam terjemahan bahasa Latin – adalah dewi malam. Niks dilahirkan oleh Khaos. Bersama saudaranya Erebos, Niks melahirkan Aither (atmosfer) dan Hemera (siang).
-tags: dewi awal, dewa-dewi yunani, dewi personifikasi
+summary: Dalam mitologi Yunani, Niks (Nyx "malam") – Noks dalam terjemahan bahasa Latin – adalah dewi malam. Niks dilahirkan oleh Khaos. Bersama saudaranya Erebos, Niks melahirkan Aither (atmosfer) dan Hemera (siang).
+tags: dewa-dewi yunani, dewi personifikasi
 ---
 
-Dalam mitologi Yunani, Niks ( , Nyx "malam") – Noks dalam terjemahan bahasa Latin – adalah dewi malam. Niks dilahirkan oleh Khaos. Bersama saudaranya Erebos, Niks melahirkan Aither (atmosfer) dan Hemera (siang). Niks juga adalah ibu dari lima belas anak lain tanpa bantuan Erebos, dua diantaranya adalah Hipnos (tidur) dan Thanatos (kematian). Sebagai dewi malam, tak ada yang pernah melihat Niks secara jelas; dia hanya muncul di bayang-bayang dunia dan dapat diterka sekilas. Dan pada zaman sekarang dia dikenal sebagai zodiak cancer yg digambarkan niks sedang duduk di atas kepiting raksasa dan karakteristik nya adalah penghayal dan penyabar
+Dalam mitologi Yunani, Niks (Nyx "malam") – Noks dalam terjemahan bahasa Latin – adalah dewi malam. Niks dilahirkan oleh Khaos. Bersama saudaranya Erebos, Niks melahirkan Aither (atmosfer) dan Hemera (siang). Niks juga adalah ibu dari lima belas anak lain tanpa bantuan Erebos, dua diantaranya adalah Hipnos (tidur) dan Thanatos (kematian). Sebagai dewi malam, tak ada yang pernah melihat Niks secara jelas; dia hanya muncul di bayang-bayang dunia dan dapat diterka sekilas. Dan pada zaman sekarang dia dikenal sebagai zodiak cancer yg digambarkan niks sedang duduk di atas kepiting raksasa dan karakteristik nya adalah penghayal dan penyabar
 ## Mitologi dan literatur
 ## Hesiodos
 Menurut Theogonia karangan penyair Hesiodos, Niks adalah salah satu putri dari Khaos dan saudara dari protogenoi lainnya, antara lain Gaia (bumi), Tartaros (lubang neraka), Eros (cinta), dan Erebos (kegelapan). Bersama Erebos, Niks melahirkan Aither (atmosfer) dan Hemera (siang). Kemudian, melalui partenogenesis, Nix melahirkan lima belas anak lainnya, yaitu Moros (malapetaka), Ker (nasib, kehancuran), Thanatos (kematian), Hipnos (tidur), para Oneiroi (mimpi), Momos (kesalahan), Oizis (kesulitan), para Hesperides, para Moirai (nasib), para Keres (kematian), Nemesis (pembalasan), Apate (dusta), Filotes (kasih sayang), Geras (penuaan), dan Eris (perselisihan).

@@ -2,7 +2,7 @@
 title: Air France Penerbangan 4590
 category: Kecelakaan dan insiden penerbangan tahun 2000
 summary: Concorde Air France (AF) 4590 adalah pesawat Concorde dari armada Air France (AF) yang jatuh pada saat lepas landas dari Bandara Charles de Gaulle Paris, Prancis yang pada saat itu akan menuju New York, Amerika Serikat.
-tags: kecelakaan dan insiden penerbangan tahun 2000, peristiwa 2000, france, penerbangan
+tags: peristiwa 2000, france, penerbangan
 ---
 
 Concorde Air France (AF) 4590 adalah pesawat Concorde dari armada Air France (AF) yang jatuh pada saat lepas landas dari Bandara Charles de Gaulle Paris, Prancis yang pada saat itu akan menuju New York, Amerika Serikat. Peristiwa ini terjadi pada tanggal 25 Juli 2000 dan menewaskan 109 orang di atas pesawat dan 4 orang di darat.
@@ -13,6 +13,6 @@ Pilot berencana untuk mendarat darurat di bandara alternatif, yaitu Bandar Udara
 Hasil penyelidikan dari pihak Prancis dan NTSB, sebelum Concorde AF 4590 mengudara, landasan pacu digunakan oleh maskapai Continental Airlines McDonnell Douglas DC-10. Saat di landasan pacu beberapa detik sebelum DC-10 tersebut lepas landas, jatuh sepotong besi sepanjang 30 cm (sebesar penggaris) yang berada pada mesin pesawat tersebut. Setelah DC-10 tersebut lepas landas, giliran Concorde AF 4590 siap untuk mengudara dari landasan pacu yang sama.
 Saat akan lepas landas, pesawat terbang selalu menitikberatkan hampir seluruh bebannya pada ban belakang pesawat. Untuk pesawat supersonik secara teknis titik berat yang tertumpu pada ban belakang melebihi dari pesawat biasa akibat adanya daya dorong yang lebih besar, ditambah lagi saat ban depan dan hidung pesawat sudah naik di atas tanah.
 Pada saat akan lepas landas inilah ban kiri belakang AF 4590 melindas potongan besi yang tadi terjatuh dari McDonnell Douglas DC-10 Continental dan merobek ban kiri belakang AF 4590 tersebut. Kemudian ban belakang meledak lalu serpihan-serpihan dari karet ban tersebut beterbangan dengan kecepatan tinggi dan tidak tentu arah. Walau ban pesawat itu hanya karet, tetapi karet ban pesawat sangat tebal dan kuat ditambah dengan kecepatan yang tinggi saat lepas landas. Serpihan-serpihan tersebut telah membuat benturan-benturan dan hentakan-hentakan yang sangat kuat pada sayap pesawat yang kemudian membocorkan tangki bahan bakar yang masih penuh. Serpihan juga mengenai kabel-kabel pada sayap dan mengakibatkan percikan listrik, lalu muncul percikan api dan membakar bahan bakar yang terpancar dari tangki pesawat.
-Beberapa jam setelah kecelakaan, para penyelidik mengkonfirmasikan tentang lepasnya potongan besi pada bagian luar mesin pesawat Continental setelah pesawat itu mendarat di Amerika dan memang terbukti bahwa potongan lis pada mesin pesawat itu sudah tidak ada. ( sumber: National Geographic Channel - Seconds of Disaster )
+Beberapa jam setelah kecelakaan, para penyelidik mengkonfirmasikan tentang lepasnya potongan besi pada bagian luar mesin pesawat Continental setelah pesawat itu mendarat di Amerika dan memang terbukti bahwa potongan lis pada mesin pesawat itu sudah tidak ada. (sumber: National Geographic Channel - Seconds of Disaster)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Air_France_Penerbangan_4590

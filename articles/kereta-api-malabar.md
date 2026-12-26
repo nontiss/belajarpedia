@@ -1,11 +1,11 @@
 ---
 title: Kereta api Malabar
 category: Kereta api penumpang bernama di Indonesia
-summary: Kereta api Malabar merupakan layanan kereta api penumpang kelas priority , eksekutif dan ekonomi premium yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui – .
-tags: kereta api penumpang bernama di indonesia, kereta api eksekutif, kereta api ekonomi premium, kereta, malabar
+summary: Kereta api Malabar merupakan layanan kereta api penumpang kelas priority, eksekutif dan ekonomi premium yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui –.
+tags: kereta api eksekutif, kereta api ekonomi premium, kereta, malabar
 ---
 
-Kereta api Malabar merupakan layanan kereta api penumpang kelas priority , eksekutif dan ekonomi premium yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui – . Nama "Malabar" diambil dari Gunung Malabar yang terletak di sebelah selatan Stasiun Bandung, tepatnya di Kecamatan Pangalengan, Kabupaten Bandung, Jawa Barat.
+Kereta api Malabar merupakan layanan kereta api penumpang kelas priority, eksekutif dan ekonomi premium yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui –. Nama "Malabar" diambil dari Gunung Malabar yang terletak di sebelah selatan Stasiun Bandung, tepatnya di Kecamatan Pangalengan, Kabupaten Bandung, Jawa Barat.
 ## Sejarah
 Kereta api Malabar pertama kali beroperasi pada 30 April 2010. Kereta api ini melayani penumpang dari Bandung dan sekitarnya yang melakukan perjalanan menuju Malang maupun sebaliknya dan sampai saat ini menjadi satu-satunya kereta api yang melayani rute tersebut. Pada awal pengoperasiannya, kereta api ini merupakan satu-satunya kereta api penumpang di Indonesia yang memberikan tiga pilihan layanan kelas sekaligus dalam satu rangkaiannya, yaitu eksekutif, bisnis, dan ekonomi.
 Rute kereta api ini pernah diperpanjang hingga Stasiun Pasar Senen bersamaan dengan berlakunya grafik perjalanan kereta api per 1 Desember 2019. Namun, rute kereta api ini kemudian dikembalikan lagi seperti semula pada 1 September 2020.

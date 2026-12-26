@@ -1,11 +1,11 @@
 ---
 title: Denny Landzaat
 category: Pemain sepak bola Belanda
-summary: Denny Domingues Landzaat ( ) adalah mantan pemain sepak bola Belanda yang saat ini menjadi asisten pelatih Ajax. Ia sering bermain sebagai gelandang tengah atau gelandang bertahan.
-tags: pemain sepak bola belanda, pemain sepak bola keturunan indonesia, pemain ajax amsterdam, denny, landzaat
+summary: Denny Domingues Landzaat adalah mantan pemain sepak bola Belanda yang saat ini menjadi asisten pelatih Ajax. Ia sering bermain sebagai gelandang tengah atau gelandang bertahan.
+tags: pemain sepak bola keturunan indonesia, pemain ajax amsterdam, denny, landzaat
 ---
 
-Denny Domingues Landzaat ( ) adalah mantan pemain sepak bola Belanda yang saat ini menjadi asisten pelatih Ajax. Ia sering bermain sebagai gelandang tengah atau gelandang bertahan.
+Denny Domingues Landzaat adalah mantan pemain sepak bola Belanda yang saat ini menjadi asisten pelatih Ajax. Ia sering bermain sebagai gelandang tengah atau gelandang bertahan.
 ## Karier klub
 ## Awal karier
 Landzaat dididik di akademi muda Ajax, tetapi hanya bermain satu pertandingan liga untuk klub sebelum pindah untuk memiliki masa kerja yang panjang dengan MVV, Willem II and AZ. Ia adalah kapten AZ di musim 2005-2006, saat mereka finis kedua di Eredivisie.

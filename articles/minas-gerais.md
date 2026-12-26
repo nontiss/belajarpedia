@@ -2,7 +2,7 @@
 title: Minas Gerais
 category: Minas Gerais
 summary: Minas Gerais adalah sebuah negara bagian di Brasil dengan luas wilayah 586.528,3 km2 dan populasi 17.891.452 jiwa. Ibu kota negara bagian ini ialah Belo Horizonte.
-tags: minas gerais, negara bagian di brasil, minas, gerais
+tags: negara bagian di brasil, minas, gerais
 ---
 
 Minas Gerais adalah sebuah negara bagian di Brasil dengan luas wilayah 586.528,3 km2 dan populasi 17.891.452 jiwa. Ibu kota negara bagian ini ialah Belo Horizonte. Minas Gerais berbatasan dengan Rio de Janeiro, Espírito Santo, São Paulo, Mato Grosso do Sul, Bahia, Goiás.

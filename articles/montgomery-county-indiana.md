@@ -2,7 +2,7 @@
 title: Montgomery County, Indiana
 category: Montgomery County, Indiana
 summary: Montgomery County is a county in the U.S. state of Indiana. As of the 2020 United States census, it had a population of 37,936. Its county seat is Crawfordsville. The county is divided into eleven townships which provide local services.
-tags: montgomery county  indiana, indiana counties, 1823 establishments in indiana, montgomery, county
+tags: montgomery county indiana, indiana counties, 1823 establishments in indiana, montgomery, county
 ---
 
 Montgomery County is a county in the U.S. state of Indiana. As of the 2020 United States census, it had a population of 37,936. Its county seat is Crawfordsville. The county is divided into eleven townships which provide local services. Montgomery County comprises the Crawfordsville, IN Micropolitan Statistical Area.
@@ -15,7 +15,7 @@ The third and current Montgomery County courthouse was the first courthouse desi
 The cornerstone contains an embedded copper box of memorable items, including the key to the old courthouse and a Henry VIII coin.
 ## Geography
 The terrain of Montgomery County consists of low rolling hills, completely devoted to agriculture or municipal uses. It is drained by Sugar Creek, which runs toward the west-southwest through the center of the county. The county's highest point is the southeast county line below New Ross, at ASL.
-According to the 2010 census, the county has a total area of , of which (or 99.84%) is land and (or 0.16%) is water.
+According to the 2010 census, the county has a total area of, of which (or 99.84%) is land and (or 0.16%) is water.
 ## Bridges
 Two historic covered bridges, the Darlington and the Deer's Mill, are in the county.
 ## Climate and weather
@@ -32,7 +32,7 @@ Montgomery County is home to several Carnegie libraries. These libraries were bu
 ## 2020 census
 As of the 2020 census, the county had a population of 37,936. The median age was 40.5 years. 23.0% of residents were under the age of 18 and 18.5% of residents were 65 years of age or older. For every 100 females there were 101.1 males, and for every 100 females age 18 and over there were 100.0 males age 18 and over.
 The racial makeup of the county was 90.3% White, 0.9% Black or African American, 0.4% American Indian and Alaska Native, 0.6% Asian, <0.1% Native Hawaiian and Pacific Islander, 3.0% from some other race, and 4.7% from two or more races. Hispanic or Latino residents of any race comprised 6.0% of the population.
-There were 15,210 households in the county, of which 29.8% had children under the age of 18 living in them. Of all households, 49.7% were married-couple households, 18.1% were households with a male householder and no spouse or partner present, and 23.6% were households with a female householder and no spouse or partner present. About 28.3% of all households were made up of individuals and 12.8% had someone living alone who was 65 years of age or older. The population density was . There were 16,535 housing units at an average density of . The racial makeup of the county was 95.2% white, 0.9% black or African American, 0.6% Asian, 0.3% American Indian, 1.8% from other races, and 1.2% from two or more races. Those of Hispanic or Latino origin made up 4.6% of the population.
+There were 15,210 households in the county, of which 29.8% had children under the age of 18 living in them. Of all households, 49.7% were married-couple households, 18.1% were households with a male householder and no spouse or partner present, and 23.6% were households with a female householder and no spouse or partner present. About 28.3% of all households were made up of individuals and 12.8% had someone living alone who was 65 years of age or older. The population density was. There were 16,535 housing units at an average density of. The racial makeup of the county was 95.2% white, 0.9% black or African American, 0.6% Asian, 0.3% American Indian, 1.8% from other races, and 1.2% from two or more races. Those of Hispanic or Latino origin made up 4.6% of the population.
 Of the 14,979 households, 33.0% had children under the age of 18 living with them, 53.2% were married couples living together, 10.4% had a female householder with no husband present, 31.0% were non-families, and 25.9% of all households were made up of individuals. The average household size was 2.47 and the average family size was 2.94. The median age was 39.4 years.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Montgomery_County,_Indiana

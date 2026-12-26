@@ -1,11 +1,11 @@
 ---
 title: Federasi Sepak Bola Perbara
 category: Federasi Sepak Bola Perbara
-summary: Federasi Sepak Bola ASEAN atau Federasi Sepak Bola Perbara (Bahasa Inggris: ASEAN Football Federation ) atau sering disingkat AFF adalah federasi sepak bola bagian dari Konfederasi Sepak Bola Asia (AFC) yang terdiri dari negara-negara di ka
-tags: federasi sepak bola perbara, asosiasi anggota afc, sub-konfederasi sepak bola, federasi, sepak
+summary: Federasi Sepak Bola ASEAN atau Federasi Sepak Bola Perbara (Bahasa Inggris: ASEAN Football Federation) atau sering disingkat AFF adalah federasi sepak bola bagian dari Konfederasi Sepak Bola Asia (AFC) yang terdiri dari negara-negara di ka
+tags: asosiasi anggota afc, sub-konfederasi sepak bola, federasi, sepak
 ---
 
-Federasi Sepak Bola ASEAN atau Federasi Sepak Bola Perbara (Bahasa Inggris: ASEAN Football Federation ) atau sering disingkat AFF adalah federasi sepak bola bagian dari Konfederasi Sepak Bola Asia (AFC) yang terdiri dari negara-negara di kawasan Asia Tenggara dan Australia. "ASEAN" adalah singkatan dari Association of Southeast Asian Nations .
+Federasi Sepak Bola ASEAN atau Federasi Sepak Bola Perbara (Bahasa Inggris: ASEAN Football Federation) atau sering disingkat AFF adalah federasi sepak bola bagian dari Konfederasi Sepak Bola Asia (AFC) yang terdiri dari negara-negara di kawasan Asia Tenggara dan Australia. "ASEAN" adalah singkatan dari Association of Southeast Asian Nations.
 AFF didirikan pada tahun 1984 oleh Thailand, Filipina, Brunei, Singapura, Malaysia dan Indonesia. Kantor pusat AFF berada di Petaling Jaya, Selangor, Malaysia.
 ## Sejarah
 AFF didirikan pada tanggal 31 Januari 1984 hasil pertemuan di Jakarta oleh 6 anggota pendiri yaitu Brunei, Filipina, Indonesia, Malaysia, Singapura dan Thailand. Ide pendirian federasi datang dari inisiasi pertemuan mendirikan asosiasi sepak bola sub-regional di Bangkok pada 1982 yang dihadiri oleh Dato' Seri Haji Hamzah bin Haji Abu Samah (Malaysia), Dato' Peter Velappan (AFC), Hans Pandelaki (Indonesia), Fernando G. Alvarez (Filipina), Pisit Ngampanich (Thailand), Teo Chong Tee dan Yap Boon Chuan (Singapura).
@@ -110,10 +110,10 @@ from:21/06/2013 till:28/08/2013 shift:(20,-5) text:"Vietnam" color:VIE
 from:28/08/2013 till:end shift:(20,-5) text:"Australia" color:AUS
 ## Futsal Pria
 Update: 6 Mei 2024
-- Keterangan : (*) Tidak Aktif
+- Keterangan: (*) Tidak Aktif
 ## Futsal wanita
 Update: 6 Mei 2024
-Keterangan : (*) Tidak aktif
+Keterangan: (*) Tidak aktif
 ## Liga Sepak Bola (Pria)
 Update: 28 Mei 2024
 ## Penghargaan

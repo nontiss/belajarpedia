@@ -2,11 +2,11 @@
 title: Jarak pagar
 category: Tumbuhan industri
 summary: adalah tumbuhan semak berkayu yang banyak ditemukan di daerah tropik. Tumbuhan ini dikenal sangat tahan kekeringan dan mudah diperbanyak dengan stek.
-tags: tumbuhan industri, euphorbiaceae, tumbuhan beracun, jarak, pagar
+tags: euphorbiaceae, tumbuhan beracun, jarak, pagar
 ---
 
-adalah tumbuhan semak berkayu yang banyak ditemukan di daerah tropik. Tumbuhan ini dikenal sangat tahan kekeringan dan mudah diperbanyak dengan stek. Walaupun telah lama dikenal sebagai bahan pengobatan dan racun, saat ini ia makin mendapat perhatian sebagai sumber bahan bakar hayati untuk mesin diesel karena kandungan minyak bijinya. Peran yang agak serupa sudah lama dimainkan oleh kerabatnya, jarak pohon ( Ricinus communis ), yang bijinya menghasilkan minyak campuran untuk pelumas.
-Tumbuhan ini dikenal dengan berbagai nama di Indonesia: jarak kosta , jarak budeg (Sunda): jarak gundul , jarak pager (Jawa): kalekhe pagar (Madura): jarak pager (Bali): lulu mau , paku kase , jarak pageh (Nusa Tenggara): kuman nema (Alor): jarak kosta , jarak wolanda , bindalo , bintalo , tondo utomene (Sulawesi): ai huwa kamala , balacai , kadoto (Maluku).
+adalah tumbuhan semak berkayu yang banyak ditemukan di daerah tropik. Tumbuhan ini dikenal sangat tahan kekeringan dan mudah diperbanyak dengan stek. Walaupun telah lama dikenal sebagai bahan pengobatan dan racun, saat ini ia makin mendapat perhatian sebagai sumber bahan bakar hayati untuk mesin diesel karena kandungan minyak bijinya. Peran yang agak serupa sudah lama dimainkan oleh kerabatnya, jarak pohon (Ricinus communis), yang bijinya menghasilkan minyak campuran untuk pelumas.
+Tumbuhan ini dikenal dengan berbagai nama di Indonesia: jarak kosta, jarak budeg (Sunda): jarak gundul, jarak pager (Jawa): kalekhe pagar (Madura): jarak pager (Bali): lulu mau, paku kase, jarak pageh (Nusa Tenggara): kuman nema (Alor): jarak kosta, jarak wolanda, bindalo, bintalo, tondo utomene (Sulawesi): ai huwa kamala, balacai, kadoto (Maluku).
 ## Botani
 Berdasarkan pengamatan terhadap keragaman di alam, tumbuhan ini diyakini berasal dari Amerika Tengah, tepatnya di bagian selatan Meksiko, meskipun ditemukan pula keragaman yang cukup tinggi di daerah Amazon. Penyebaran ke Afrika dan Asia diduga dilakukan oleh para penjelajah Portugis dan Spanyol berdasarkan bukti-bukti berupa nama setempat.
 Ke Indonesia, tumbuhan ini didatangkan oleh Jepang ketika menduduki Indonesia antara tahun 1942 dan 1945. Tumbuhan ini direncanakan sebagai sumber bahan bakar alternatif bagi tank dan pesawat perang sewaktu Perang Dunia II.
@@ -19,7 +19,7 @@ Tumbuhan ini diintroduksi ke Indonesia oleh administrasi pendudukan Jepang denga
 Kandungan minyak bijinya dapat mencapai 63%, melebihi kandungan minyak biji kedelai (18%), linseed (33%), rapa (45%), bunga matahari (40%) atau inti sawit (45%). Minyaknya didominasi oleh asam oleat (44.7%) dan asam linoleat (32.8%) sementara asam palmitat (14.2%) dan asam stearat (7%) adalah tipe asam lemak jenuhnya.
 Sebagai biodiesel, minyak biji jarak pagar perlu diproses dengan metilasi terlebih dahulu, sebagaimana minyak nabati lain. Selanjutnya, ia dapat digunakan tersendiri atau, yang lebih umum, dicampurkan dengan minyak diesel dari sumber mineral dengan komposisi 30:70.
 Pengembangan pemanfaatan minyak jarak pagar sebagai bahan bakar melalui pendekatan ilmiah di Indonesia dimulai sejak tahun 1997 di ITB dengan fokus ekstraksi minyak. BPPT kemudian juga terlibat.
-Minyak jarak pagar mulai menjadi sorotan dunia semenjak melonjaknya harga minyak mineral dan isu lingkungan diangkat dalam pemanfaatan biodiesel karena sumber-sumbernya banyak yang kurang mempertimbangkan keseimbangan ekosistem dan, khususnya pada kelapa sawit, keberlanjutan ( sustainability ).
+Minyak jarak pagar mulai menjadi sorotan dunia semenjak melonjaknya harga minyak mineral dan isu lingkungan diangkat dalam pemanfaatan biodiesel karena sumber-sumbernya banyak yang kurang mempertimbangkan keseimbangan ekosistem dan, khususnya pada kelapa sawit, keberlanjutan (sustainability).
 Pertamina telah menyatakan siap menampung biodiesel. DaimlerChrysler, perusahaan otomotif dunia terkemuka, sejak 2004 merilis bahan bakar biodiesel "SunDiesel" dan memproduksi Mercedes-Benz seri C yang disesuaikan dengan biodiesel.
 Negara-negara dengan kesadaran lingkungan tinggi bahkan telah mewajibkan penjualan biodiesel di stasiun pengisian bahan bakar, seperti negara-negara Eropa Barat dan Jepang.
 ## Sisa ekstraksi

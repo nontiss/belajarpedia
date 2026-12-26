@@ -2,7 +2,7 @@
 title: Harvest Moon:Back To Nature/Power berry
 category: Buku pelajaran
 summary: Setelah mendapatkan 1001 medali dalam pacuan kuda, kamu dapat menukarkannya dengan power berry pada walikota.
-tags: harvest moon  back to nature, harvest, nature, power
+tags: harvest moon back to nature, harvest, nature, power
 ---
 
 ## Power Berry 1

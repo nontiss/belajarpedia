@@ -2,7 +2,7 @@
 title: Trans Padang
 category: Transportasi di Indonesia
 summary: Trans Padang adalah sistem bus raya terpadu di Kota Padang yang beroperasi sejak Februari 2014. Bus beroperasi setiap hari mulai dari pukul 06.00 WIB hingga 17.00 WIB.
-tags: transportasi di indonesia, bus raya terpadu di indonesia, trans, padang
+tags: bus raya terpadu di indonesia, trans, padang
 ---
 
 Trans Padang adalah sistem bus raya terpadu di Kota Padang yang beroperasi sejak Februari 2014. Bus beroperasi setiap hari mulai dari pukul 06.00 WIB hingga 17.00 WIB. Saat ini, Trans Padang melayani 6 koridor yakni Pasar Raya Padang menuju Lubuk Buaya (Koridor I), Pusat Kota menuju Bungus (Koridor II), Pusat Kota Padang menuju Pusat Pemerintahan Aia Pacah (Koridor III), Teluk Bayur menuju Terminal Anak Air (Koridor IV). Pasar Raya Padang menuju Indarung (Koridor V), dan Pasar Raya Padang menuju Universitas Andalas (Koridor VI)

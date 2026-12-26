@@ -1,11 +1,11 @@
 ---
 title: Daniel Inouye
 category: Kelahiran 1924
-summary: Daniel Ken Inouye ( 7 September 1924-17 Desember 2012) adalah penerima Medali Kehormatan dan pernah menjabat sebagai Senator senior Amerika Serikat dari Hawaii.
-tags: kelahiran 1924, senator amerika serikat, tokoh hawaii, daniel, inouye
+summary: Daniel Ken Inouye (7 September 1924-17 Desember 2012) adalah penerima Medali Kehormatan dan pernah menjabat sebagai Senator senior Amerika Serikat dari Hawaii.
+tags: senator amerika serikat, tokoh hawaii, daniel, inouye
 ---
 
-Daniel Ken Inouye ( 7 September 1924-17 Desember 2012) adalah penerima Medali Kehormatan dan pernah menjabat sebagai Senator senior Amerika Serikat dari Hawaii. Ia telah menjabat sebagai senator selama 43 tahun, sebuah keberhasilan yang jarang sekali dicapai oleh senator-senator lain. Saat ini ia adalah anggota ketiga paling senior setelah dua rekannya sesama senator Demokrat Robert Byrd dan Ted Kennedy. Inouye juga merupakan orang Amerika pertama keturunan Jepang yang menjabat sebagai anggota Dewan Perwakilan Amerika Serikat dan belakangan juga yang pertama duduk di Senat. Ia adalah anggota Partai Demokrat dan telah mewakili Hawaii secara terus-menerus di Kongres AS sejak Hawaii menjadi negara bagian AS pada 1959.
+Daniel Ken Inouye (7 September 1924-17 Desember 2012) adalah penerima Medali Kehormatan dan pernah menjabat sebagai Senator senior Amerika Serikat dari Hawaii. Ia telah menjabat sebagai senator selama 43 tahun, sebuah keberhasilan yang jarang sekali dicapai oleh senator-senator lain. Saat ini ia adalah anggota ketiga paling senior setelah dua rekannya sesama senator Demokrat Robert Byrd dan Ted Kennedy. Inouye juga merupakan orang Amerika pertama keturunan Jepang yang menjabat sebagai anggota Dewan Perwakilan Amerika Serikat dan belakangan juga yang pertama duduk di Senat. Ia adalah anggota Partai Demokrat dan telah mewakili Hawaii secara terus-menerus di Kongres AS sejak Hawaii menjadi negara bagian AS pada 1959.
 ## Biografi
 Inouye dilahirkan di Honolulu, sebagai anak imigran Jepang. Pada 1943 ia mendaftarkan diri di dinas kemiliteran dan ditempatkan sebagai anggota Tim Tempur Resimen ke-442, yang menjadi salah satu unit yang paling termasyhur dalam sejarah Angkatan Darat Amerika Serikat.
 Pada masa Perang Dunia II di Eropa ia menerima Bintang Perunggu dan juga Salib Pelayanan Menonjol, yang kemudian ditingkatkan menjadi Medali Kehormatan.

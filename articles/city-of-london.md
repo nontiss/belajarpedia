@@ -1,18 +1,18 @@
 ---
 title: City of London
 category: City of London
-summary: The City of London (informally known as the City or the Square Mile ) is a city, ceremonial county and local government district in England.
-tags: city of london, 886 establishments, 9th-century establishments in england, london
+summary: The City of London (informally known as the City or the Square Mile) is a city, ceremonial county and local government district in England.
+tags: 886 establishments, 9th-century establishments in england, london
 ---
 
-The City of London (informally known as the City or the Square Mile ) is a city, ceremonial county and local government district in England. Established by the Romans around 47 AD as Londinium , it forms the historic centre of the wider London metropolis. Surrounded by the modern ceremonial county of Greater London, the City is a unique local authority area governed by the City of London Corporation, which is led by the Lord Mayor of London. It is included as part of the region of England governed by the Greater London Authority, which shares local government powers in the region with the councils of 32 London boroughs and the City of London Corporation.
-Nicknamed the Square Mile , the City of London has an area of , making it the smallest city in the United Kingdom by area. It had a population of 8,583 at the 2021 census. Over 500,000 people were employed in the area as of 2019.
+The City of London (informally known as the City or the Square Mile) is a city, ceremonial county and local government district in England. Established by the Romans around 47 AD as Londinium, it forms the historic centre of the wider London metropolis. Surrounded by the modern ceremonial county of Greater London, the City is a unique local authority area governed by the City of London Corporation, which is led by the Lord Mayor of London. It is included as part of the region of England governed by the Greater London Authority, which shares local government powers in the region with the councils of 32 London boroughs and the City of London Corporation.
+Nicknamed the Square Mile, the City of London has an area of, making it the smallest city in the United Kingdom by area. It had a population of 8,583 at the 2021 census. Over 500,000 people were employed in the area as of 2019.
 Together with Canary Wharf and the West End, the City of London forms the primary central business district of London, which is one of the leading financial centres of the world. The Bank of England and the London Stock Exchange are both based in the City. The insurance industry has a major presence in the area. The presence of the Inns of Court on the City's western boundary has made it a centre for the legal profession.
 The present City of London constituted the majority of London from its settlement by the Romans in the 1st century AD to the Middle Ages, with only area within the City Wards
 being considered London until urban expansion. It contains several historic sites, including St Paul's Cathedral, the Royal Exchange, Mansion House, Guildhall, the Old Bailey, Smithfield Market, the Monument to the Great Fire of London, and the remains of the ancient London Wall.
 ## History
 ## Origins
-The Roman legions established a settlement known as "Londinium" on the current site of the City of London around AD 43. Its bridge over the River Thames turned the city into a and major , serving as a major commercial centre in Roman Britain until its abandonment during . Archaeologist Leslie Wallace notes that, because extensive archaeological excavation has not revealed any signs of a significant pre-Roman presence, "arguments for a purely Roman foundation of London are now common and uncontroversial."
+The Roman legions established a settlement known as "Londinium" on the current site of the City of London around AD 43. Its bridge over the River Thames turned the city into a and major, serving as a major commercial centre in Roman Britain until its abandonment during. Archaeologist Leslie Wallace notes that, because extensive archaeological excavation has not revealed any signs of a significant pre-Roman presence, "arguments for a purely Roman foundation of London are now common and uncontroversial."
 At its height, the Roman city had a population of approximately 45,000–60,000 inhabitants. Londinium was an ethnically diverse city, with inhabitants from across the Roman Empire, including natives of Britannia, continental Europe, the Middle East, and North Africa. The Romans built the London Wall some time between AD 190 and 225.
 The boundaries of the Roman city were similar to those of the City of London today. The City extends further west than Londinium's Ludgate, and the Thames was undredged and thus wider than it is today, with Londinium's shoreline slightly north of the City's present shoreline. The Romans built a bridge across the river, as early as AD 50, near to today's London Bridge.
 ## Decline
@@ -21,7 +21,7 @@ In AD 410 the Romans withdrew entirely from Britain. Many of the Roman public bu
 ## Anglo-Saxon restoration
 During the Anglo-Saxon Heptarchy, the London area came in turn under the Kingdoms of Essex, Mercia, and later Wessex, though from the mid 8th century it was frequently under threat from raids by different groups including the Vikings.
 Bede records that in AD 604 St Augustine consecrated Mellitus as the first bishop to the Anglo-Saxon kingdom of the East Saxons and their king, Sæberht. Sæberht's uncle and overlord, Æthelberht, king of Kent, built a church dedicated to St Paul in London, as the seat of the new bishop. It is assumed, although unproven, that this first Anglo-Saxon cathedral stood on the same site as the later medieval and the present cathedrals.
-Alfred the Great, King of Wessex occupied and began the resettlement of the old Roman walled area, in 886, and appointed his son-in-law Earl Æthelred of Mercia over it as part of their reconquest of the Viking occupied parts of England. The refortified Anglo-Saxon settlement was known as "London Fort", a borough. The historian Asser said that "Alfred, king of the Anglo-Saxons, restored the city of London splendidly ... and made it habitable once more." Alfred's "restoration" entailed reoccupying and refurbishing the nearly deserted Roman walled city, building quays along the Thames, and laying a new city street plan.
+Alfred the Great, King of Wessex occupied and began the resettlement of the old Roman walled area, in 886, and appointed his son-in-law Earl Æthelred of Mercia over it as part of their reconquest of the Viking occupied parts of England. The refortified Anglo-Saxon settlement was known as "London Fort", a borough. The historian Asser said that "Alfred, king of the Anglo-Saxons, restored the city of London splendidly... and made it habitable once more." Alfred's "restoration" entailed reoccupying and refurbishing the nearly deserted Roman walled city, building quays along the Thames, and laying a new city street plan.
 Alfred's taking of London and the rebuilding of the old Roman city was a turning point in history, not only as the permanent establishment of the City of London, but also as part of a unifying moment in early England, with Wessex becoming the dominant English kingdom and the repelling (to some degree) of the Viking occupation and raids. While London, and indeed England, were afterwards subjected to further periods of Viking and Danish raids and occupation, the establishment of the City of London and the Kingdom of England prevailed.
 In the 10th century, Athelstan permitted eight mints to be established, compared with six in his capital, Winchester, indicating the wealth of the city. London Bridge, which had fallen into ruin following the Roman evacuation and abandonment of Londinium, was rebuilt by the Saxons, but was periodically destroyed by Viking raids and storms.
 As the focus of trade and population was moved back to within the old Roman walls, the older Saxon settlement of Lundenwic was largely abandoned and gained the name of Ealdwic (the "old settlement"). The name survives today as Aldwych (the "old market-place"), a name of a street and an area of the City of Westminster between Westminster and the City of London.
@@ -70,7 +70,7 @@ The City of London Corporation was not reformed by the Municipal Corporations Ac
 The business or "non-residential vote" was abolished in other UK local council elections by the Representation of the People Act 1969, but was preserved in the City of London. The principal reason given by successive UK governments for retaining this mechanism for giving businesses representation, is that the City is "primarily a place for doing business". About 330,000 non-residents constitute the day-time population and use most of its services, far outnumbering residents, who number around 7,000 (2011). By contrast, opponents of the retention of the business vote argue that it is a cause of institutional inertia.
 The City of London (Ward Elections) Act 2002 (c. vi), a local act of Parliament, reformed the voting system and greatly increased the business franchise, allowing many more businesses to be represented. Under the new system, the number of non-resident voters has doubled from 16,000 to 32,000. Previously disenfranchised firms (and other organisations) are entitled to nominate voters, in addition to those already represented, and all such bodies are now required to choose their voters in a representative fashion. Bodies employing fewer than 10 people may appoint one voter; those employing 10 to 50 people one voter for every five employees; those employing more than 50 people 10 voters and one additional voter for each 50 employees beyond the first 50. The Act also changed other aspects of an earlier act relating to elections in the City, from 1957.
 ## The Temple
-Inner Temple and Middle Temple (which neighbour each other) in the western ward of Farringdon Without are within the boundaries and liberties of the City, but can be thought of as independent enclaves. They are two of the few remaining liberties, an old name for a geographic division with special rights. They are extra-parochial areas, historically not governed by the City of London Corporation (and are today regarded as local authorities for most purposes ) and equally outside the ecclesiastical jurisdiction of the Bishop of London.
+Inner Temple and Middle Temple (which neighbour each other) in the western ward of Farringdon Without are within the boundaries and liberties of the City, but can be thought of as independent enclaves. They are two of the few remaining liberties, an old name for a geographic division with special rights. They are extra-parochial areas, historically not governed by the City of London Corporation (and are today regarded as local authorities for most purposes) and equally outside the ecclesiastical jurisdiction of the Bishop of London.
 ## Other functions
 Within the City, the Corporation owns and runs both Smithfield Market and Leadenhall Market. It owns land beyond its boundaries, including open spaces (parks, forests and commons) in and around Greater London, including most of Epping Forest and Hampstead Heath. The Corporation owns Old Spitalfields Market and Billingsgate Fish Market, in the neighbouring London Borough of Tower Hamlets. It owns and helps fund the Old Bailey, the Central Criminal Court for England and Wales, as a gift to the nation, having begun as the City and Middlesex Sessions. The Honourable The Irish Society, a body closely linked with the Corporation, also owns many public spaces in Northern Ireland.
 The City has its own independent police force, the City of London Police, the Common Council (the main body of the corporation) is the police authority. The corporation also run the Hampstead Heath Constabulary, Epping Forest Keepers and the City of London market constabularies (whose members are no longer attested as constables but retain the historic title). The majority of Greater London is policed by the Metropolitan Police Service, based at New Scotland Yard.
@@ -115,8 +115,8 @@ The Thames and its riverside walks are increasingly being valued as open space a
 ## Climate
 The nearest weather station has historically been the London Weather Centre at Kingsway/ Holborn, although observations ceased in 2010. Now St. James Park provides the nearest official readings.
 The city has an oceanic climate (Köppen "Cfb") modified by the urban heat island in the centre of London. This generally causes higher night-time minima than outlying areas. For example, the August mean minimum of compares to a figure of for Greenwich and Heathrow whereas is at Wisley in the middle of several square miles of Metropolitan Green Belt. All figures refer to the observation period 1971–2000.
-Accordingly, the weather station holds the record for the UK's warmest overnight minimum temperature, , recorded on 4 August 1990. The maximum is , set on 10 August 2003. The absolute minimum for the weather station is a mere , compared to readings around towards the edges of London. Unusually, this temperature was during a windy and snowy cold spell (mid-January 1987), rather than a cold clear night, cold air drainage is arrested due to the vast urban area surrounding the city.
-The station holds the record for the highest British mean monthly temperature, (mean maximum , mean minimum during July 2006). However, in terms of daytime maximum temperatures, Cambridge NIAB and Botanical Gardens with a mean maximum of , and Heathrow with all exceeded this.
+Accordingly, the weather station holds the record for the UK's warmest overnight minimum temperature, recorded on 4 August 1990. The maximum is, set on 10 August 2003. The absolute minimum for the weather station is a mere, compared to readings around towards the edges of London. Unusually, this temperature was during a windy and snowy cold spell (mid-January 1987), rather than a cold clear night, cold air drainage is arrested due to the vast urban area surrounding the city.
+The station holds the record for the highest British mean monthly temperature, (mean maximum, mean minimum during July 2006). However, in terms of daytime maximum temperatures, Cambridge NIAB and Botanical Gardens with a mean maximum of, and Heathrow with all exceeded this.
 ## Public services
 ## Police and security
 The city is a police area and has its own police force, the City of London Police, separate from the Metropolitan Police Service covering the majority of Greater London. The City Police previously had three police stations, at Snow Hill, Wood Street and Bishopsgate. They now only retain Bishopsgate along with an administrative headquarters at Guildhall Yard East. The force comprises 735 police officers including 273 detectives. It is the smallest territorial police force in England and Wales, in both geographic area and the number of police officers.
@@ -140,40 +140,40 @@ The Office for National Statistics recorded the population in 2011 as 7,375; sli
 !3,732
 !95.5%
 !3,840
-!92.7%!! 6,075 !! 84.6% !! 5,799 !! 78.5%
+!92.7%!! 6,075!! 84.6%!! 5,799!! 78.5%
 !5,955
 !69.4%
 ! style="text-align:left" | Asian or Asian British: Total
 !217
-!5.2%!! 638 !! 8.9% !! 940 !! 12.5%
+!5.2%!! 638!! 8.9%!! 940!! 12.5%
 !1,445
 !16.7%
 ! style="text-align:left" | Black or Black British: Total
 !38
-!0.9%!! 184 !! 2.6% !! 193 !! 2.5%
+!0.9%!! 184!! 2.6%!! 193!! 2.5%
 !232
 !2.7%
 ! style="text-align:left" | Mixed or British Mixed: Total
-!–!! 163 !! 2.3% !! 289 !! 3.8%
+!–!! 163!! 2.3%!! 289!! 3.8%
 !470
 !5.5%
 ! style="text-align:left" | Other: Total
 !47
-!1.1%!! 125 !! 1.7% !! 154 !! 2%
+!1.1%!! 125!! 1.7%!! 154!! 2%
 !482
 !5.6%
 ! style="text-align:left" | Ethnic minority: Total
 !177
 !4.5%
 !302
-!7.3%!! 1,110 !! 15.4% !! 1,576 !! 21.5%
+!7.3%!! 1,110!! 15.4%!! 1,576!! 21.5%
 !2,629
 !30.6%
 ! style="text-align:left" | Total
 !3,909
 !100%
 !4,142
-!100%!! 7,185 !! 100% !! 7,375 !! 100%
+!100%!! 7,185!! 100%!! 7,375!! 100%
 !8584
 !100%
 ## Economy
@@ -214,14 +214,14 @@ Seven London Underground lines serve the city; the underground stations include:
 - Mansion House
 - Moorgate
 - St. Paul's
-Aldgate East ( ), Farringdon ( ), Temple ( ) and Tower Hill ( ) tube stations are all within metres of the City of London boundary.
+Aldgate East, Farringdon, Temple and Tower Hill tube stations are all within metres of the City of London boundary.
 The Elizabeth line, constructed by the Crossrail project, runs east–west underneath the City of London. The line serves two stations in or very near the City – Farringdon and Liverpool Street – which additionally serves the Barbican and Moorgate areas. Elizabeth line services link the City directly to destinations such as Canary Wharf, Heathrow Airport, and the M4 Corridor high-technology hub, serving Slough and Reading.
 The city is served by a frequent Thameslink rail service which runs north–south through London. Thameslink services call at Farringdon, City Thameslink, and London Blackfriars. This provides the city with a direct link to key destinations across London, including Elephant & Castle, London Bridge, and St Pancras International, for the Eurostar to mainland Europe. There are also regular, direct trains from these stations to major destinations across East Anglia and the South East, including Bedford, Brighton, Cambridge, Gatwick Airport, Luton Airport, and Peterborough.
 There are several London Terminals in the city:
 - London Blackfriars – Thameslink services and some Southeastern services to South East London and Kent.
 - London Cannon Street – Southeastern services to South East London and Kent.
 - London Fenchurch Street – c2c services along the Thames Estuary towards East London, south Essex, and Southend.
-- London Liverpool Street – Greater Anglia and some c2c services towards destinations in East London and East Anglia, including Stratford, Cambridge, Chelmsford, Ipswich, Norwich, Southend, and Southend Airport. Stansted Express to Stansted Airport. London Overground ( ) to destinations in north and east London including Hackney Downs, Seven Sisters, Walthamstow, Chingford, Enfield, and Cheshunt.
+- London Liverpool Street – Greater Anglia and some c2c services towards destinations in East London and East Anglia, including Stratford, Cambridge, Chelmsford, Ipswich, Norwich, Southend, and Southend Airport. Stansted Express to Stansted Airport. London Overground to destinations in north and east London including Hackney Downs, Seven Sisters, Walthamstow, Chingford, Enfield, and Cheshunt.
 - Moorgate – Great Northern towards Finsbury Park, Enfield, and other destinations in North London and Hertfordshire, including Hertford and Welwyn Garden City.
 All stations in the city are in London fare zone 1.
 The national A1, A10 A3, A4, and A40 road routes begin in the city. The city is in the London congestion charge zone, with the small exception on the eastern boundary of the sections of the A1210/A1211 that are part of the Inner Ring Road. The following bridges, listed west to east (downstream), cross the River Thames: Blackfriars Bridge, Blackfriars Railway Bridge, Millennium Bridge (footbridge), Southwark Bridge, Cannon Street Railway Bridge and London Bridge; Tower Bridge is not in the city.

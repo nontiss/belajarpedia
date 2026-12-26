@@ -2,7 +2,7 @@
 title: Keris Mpu Gandring
 category: Keris
 summary: Keris Mpu Gandring adalah senjata pusaka yang terkenal dalam riwayat berdirinya Kerajaan Singhasari di daerah Malang, Jawa Timur sekarang.
-tags: keris, kerajaan singhasari, gandring
+tags: kerajaan singhasari, gandring
 ---
 
 Keris Mpu Gandring adalah senjata pusaka yang terkenal dalam riwayat berdirinya Kerajaan Singhasari di daerah Malang, Jawa Timur sekarang. Keris ini terkenal karena kutukannya yang memakan korban dari kalangan elit Singasari termasuk pendiri dan pemakainya, ken Arok.

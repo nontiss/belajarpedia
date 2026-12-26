@@ -2,7 +2,7 @@
 title: Kabupaten Buru
 category: Kabupaten Buru
 summary: Kabupaten Buru adalah sebuah wilayah kabupaten yang terletak di provinsi Maluku, Indonesia. Ibu kota kabupaten yang berada di Pulau Buru ini terletak di Namlea.
-tags: kabupaten buru, kabupaten di maluku, kabupaten di indonesia, kabupaten
+tags: kabupaten di maluku, kabupaten di indonesia, kabupaten
 ---
 
 Kabupaten Buru adalah sebuah wilayah kabupaten yang terletak di provinsi Maluku, Indonesia. Ibu kota kabupaten yang berada di Pulau Buru ini terletak di Namlea. Kabupaten yang berada di Pulau Buru ini, memiliki penduduk berjumlah 141.361 jiwa pada pertengahan tahun 2024 dan penduduk asli kawasan ini adalah Suku Rana.
@@ -17,10 +17,10 @@ Topografi bentuk wilayah bentangan lahan Kabupaten Buru dikelompokkan atas:
 - Dataran pantai,
 - Denudasi perbukitan dan
 - Kelerengan yang bervariasi dari datar (0-3%), landai berombak (3-8%), bergelombang (8-15%), agak curam (15-30%), curam (30-45%), sampai sangat curam (>45%).
-Dalam kelas ketinggian secara umum dibagi atas 3 kelas, yang meliputi : 0–500 m, 500–1000 m dan >1000 m di atas permukaan laut (dpl). Puncak gunung tertinggi adalah Kaku Ghegan yang berada pada wilayah kecamatan Air Buaya dengan elevasi atau ketinggian 2.736 mdpl.
+Dalam kelas ketinggian secara umum dibagi atas 3 kelas, yang meliputi: 0–500 m, 500–1000 m dan >1000 m di atas permukaan laut (dpl). Puncak gunung tertinggi adalah Kaku Ghegan yang berada pada wilayah kecamatan Air Buaya dengan elevasi atau ketinggian 2.736 mdpl.
 Kabupaten Buru didomiasi oleh kawasan pegunungan, dengan penyebaran lereng di bagian utara rata-rata berlereng curam pada formasi batuan metamofik, sedangkan ciri karstik di atas formasi batuan sedimen (batu napal dan batu gamping) lebih dominan di bagian selatan dengan topografi yang tidak terlalu curam.
 ## Iklim
-Seperti wilayah lain di Indonesia, wilayah Kabupaten Buru beriklim tropis dengan tipe iklim muson tropis ( Am ) yang memiliki dua musim yang dipengaruhi oleh pergerakan angin monsun. Tidak seperti wilayah Kabupaten Buru Selatan yang puncak musim hujannya biasanya berada di pertengahan tahun antara Mei hingga Juli, musim penghujan di wilayah Kabupaten Buru sama dengan wilayah lain di Indonesia yaitu antara bulan Desember hingga April pada saat angin monsun baratan yang bersifat basah dan lembap berlangsung. Sementara itu, musim kemarau yang disebabkan oleh angin timuran berlangsung pada bulan Mei hingga November. Suhu udara rata-rata di wilayah Kabupaten Buru bervariasi antara 21°–34 °C, dengan pengecualian untuk wilayah perbukitan dan pegunungan yang suhu rata-ratanya kurang dari 25 °C. Tingkat kelembapan relatif di wilayah ini pun cenderung tinggi yakni berkisar antara 60%–100%.
+Seperti wilayah lain di Indonesia, wilayah Kabupaten Buru beriklim tropis dengan tipe iklim muson tropis (Am) yang memiliki dua musim yang dipengaruhi oleh pergerakan angin monsun. Tidak seperti wilayah Kabupaten Buru Selatan yang puncak musim hujannya biasanya berada di pertengahan tahun antara Mei hingga Juli, musim penghujan di wilayah Kabupaten Buru sama dengan wilayah lain di Indonesia yaitu antara bulan Desember hingga April pada saat angin monsun baratan yang bersifat basah dan lembap berlangsung. Sementara itu, musim kemarau yang disebabkan oleh angin timuran berlangsung pada bulan Mei hingga November. Suhu udara rata-rata di wilayah Kabupaten Buru bervariasi antara 21°–34 °C, dengan pengecualian untuk wilayah perbukitan dan pegunungan yang suhu rata-ratanya kurang dari 25 °C. Tingkat kelembapan relatif di wilayah ini pun cenderung tinggi yakni berkisar antara 60%–100%.
 ## Pemerintahan
 ## Daftar Bupati
 ## Dewan Perwakilan

@@ -1,11 +1,11 @@
 ---
 title: Ibnu Abdil Barr
 category: Ulama negeri Al-Andalus
-summary: Ibnu Abdil Barr ( ) adalah ulama Ahlussunnah terkenal, ahli hadits, ahli fikih, ahli genealogi dan sejarah dari mazhab Maliki yang berasal dari Spanyol Islam. Ia menjabat sebagai hakim kota Lisbon dan Santarém (sekarang di Portugal).
-tags: ulama negeri al-andalus, mazhab zhahiri, mazhab maliki, abdil
+summary: Ibnu Abdil Barr adalah ulama Ahlussunnah terkenal, ahli hadits, ahli fikih, ahli genealogi dan sejarah dari mazhab Maliki yang berasal dari Spanyol Islam. Ia menjabat sebagai hakim kota Lisbon dan Santarém (sekarang di Portugal).
+tags: mazhab zhahiri, mazhab maliki, abdil
 ---
 
-Ibnu Abdil Barr ( ) adalah ulama Ahlussunnah terkenal, ahli hadits, ahli fikih, ahli genealogi dan sejarah dari mazhab Maliki yang berasal dari Spanyol Islam. Ia menjabat sebagai hakim kota Lisbon dan Santarém (sekarang di Portugal). Ibnu Abdil Barr yang secara lengkap bernama Abu Umar Yusuf bin Abdullah bin Muhammad bin Abdul-Barr bin Ashim al-Namari al-Andalusi al-Qurthubi al-Maliki dilahirkan pada tahun 368 H / 978 M di Cordoba dan wafat pada di Xàtiva, Al-Andalus.
+Ibnu Abdil Barr adalah ulama Ahlussunnah terkenal, ahli hadits, ahli fikih, ahli genealogi dan sejarah dari mazhab Maliki yang berasal dari Spanyol Islam. Ia menjabat sebagai hakim kota Lisbon dan Santarém (sekarang di Portugal). Ibnu Abdil Barr yang secara lengkap bernama Abu Umar Yusuf bin Abdullah bin Muhammad bin Abdul-Barr bin Ashim al-Namari al-Andalusi al-Qurthubi al-Maliki dilahirkan pada tahun 368 H / 978 M di Cordoba dan wafat pada di Xàtiva, Al-Andalus.
 ## Kehidupan
 Meskipun pada awalnya ia merupakan pengikut mazhab fikih Zahiri, Ibnu Abdil Barr kemudian beralih ke mazhab Maliki, yang merupakan mazhab yang dipakai secara resmi oleh dinasti Umayyah, tempat di mana ia tinggal. Ia pergi dari daerahnya. Ia berada di kawasan barat Andalusia kemudian pindah ke kawasan timur Andalusia dan bermukim di Daniah, Valencia dan Syatibah, tempat ia meninggal dunia."
 ## Pandangan Ulama

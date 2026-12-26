@@ -1,11 +1,11 @@
 ---
 title: Sandiaga Uno
 category: Wirausahawan Indonesia
-summary: Sandiaga Salahuddin Uno ( ) adalah seorang pengusaha, investor, dan politikus Partai Persatuan Pembangunan berdarah Bugis-Gorontalo dan Jawa, berkebangsaan Indonesia.
-tags: wirausahawan indonesia, alumni universitas george washington, tokoh gorontalo, sandiaga
+summary: Sandiaga Salahuddin Uno adalah seorang pengusaha, investor, dan politikus Partai Persatuan Pembangunan berdarah Bugis-Gorontalo dan Jawa, berkebangsaan Indonesia.
+tags: alumni universitas george washington, tokoh gorontalo, sandiaga
 ---
 
-Sandiaga Salahuddin Uno ( ) adalah seorang pengusaha, investor, dan politikus Partai Persatuan Pembangunan berdarah Bugis-Gorontalo dan Jawa, berkebangsaan Indonesia.
+Sandiaga Salahuddin Uno adalah seorang pengusaha, investor, dan politikus Partai Persatuan Pembangunan berdarah Bugis-Gorontalo dan Jawa, berkebangsaan Indonesia.
 Ia pernah menjabat sebagai Menteri Pariwisata dan Ekonomi Kreatif merangkap Kepala Badan Pariwisata dan Ekonomi Kreatif pada perombakan Kabinet Indonesia Maju pada 23 Desember 2020 hingga 20 Oktober 2024.
 Sandiaga juga pernah menduduki jabatan sebagai Wakil Gubernur DKI Jakarta mendampingi Anies Baswedan pada 16 Oktober 2017 hingga pengunduran dirinya pada 18 September 2018, karena dicalonkan sebagai kandidat wakil presiden mendampingi Prabowo Subianto pada pemilihan presiden 2019.
 Pada 14 Juni 2023, Sandiaga resmi bergabung menjadi anggota Partai Persatuan Pembangunan (PPP).
@@ -17,7 +17,7 @@ Sandiaga lahir di Rumbai, Kota Pekanbaru, Riau serta memiliki darah Bugis-Goront
 Dari silsilah ayahnya, Sandiaga merupakan cucu dari Abdul Uno dan Intan Ruaida Monoarfa.
 Dalam catatan sejarah, Marga Uno yang disandang Abdul Uno berasal dari kata Unonongo yang merupakan nama raja yang bernama Raja Unonongo. Raja Unonongo merupakan salah satu keturunan Sultan Botutihe. Keduanya, Raja Unonongo dan Sultan Botutihe merupakan raja atau sultan yang pernah bertahta di Kesultanan Gorontalo.
 Abdul Uno merupakan salah satu perintis pers atau jurnalisme di Gorontalo. Abdul Uno bersama para pemuda Gorontalo lainnya kemudian mendirikan "Gorontalo Instituut" dan menerbitkan Majalah Po' Noewa. Majalah ini terbit pertama kali pada tahun 1932 dan telah menggunakan nama "Indonesia" untuk menyebut negara kesatuan yang dicita-citakan saat itu.
-Abdul Uno juga merupakan Kepala Kehutanan di Gorontalo dan menjadi konservasionis pertama yang meneliti tentang Burung Maleo di bentang alam Bumbulan (Pagoeat) hingga Marisa, kini menjadi wilayah administratif Kabupaten Pohuwato, Gorontalo). Pada tahun 1949, tulisan Abdul Uno menggambarkan kondisi tempat peneluran dan habitat Maleo di Cagar Alam Panua.
+Abdul Uno juga merupakan Kepala Kehutanan di Gorontalo dan menjadi konservasionis pertama yang meneliti tentang Burung Maleo di bentang alam Bumbulan (Pagoeat) hingga Marisa, kini menjadi wilayah administratif Kabupaten Pohuwato, Gorontalo. Pada tahun 1949, tulisan Abdul Uno menggambarkan kondisi tempat peneluran dan habitat Maleo di Cagar Alam Panua.
 Intan Ruaida Monoarfa adalah nenek dari Sandiaga Uno. Ia merupakan anak dari Rais Monoarfa yang merupakan bangsawan dan keturunan dari raja-raja di Kesultanan Gorontalo yang bermarga Monoarfa.
 Selain memiliki garis keturunan Gorontalo, Sandiaga Uno juga berasal dari keturunan Bugis. Ia merupakan keturunan Lasimpala, seorang bangsawan dari keluarga kerajaan Sengkang/Wajo-Bone yang mendirikan Kampung Bugis di Gorontalo.
 Lasimpala menikah dengan seorang putri dari Kesultanan Gorontalo, dan garis keturunannya berlanjut hingga Intan Ruaida Monoarfa serta Sandiaga Uno. Pada tahun 2018, Sandiaga Uno mengunjungi makam leluhurnya di Tosora, Kecamatan Majauleng, Kabupaten Wajo, Sulawesi Selatan.
@@ -31,7 +31,7 @@ Pernikahan mereka dikaruniai tiga orang anak, yaitu Anneesha Atheera Uno, Amyra 
 ## Karier bisnis
 Sandiaga Uno memulai usahanya setelah sempat menjadi seorang pengangguran ketika perusahaan yang mempekerjakannya bangkrut. Ia banting setir untuk bangkit dari nol, menjalani awal kariernya menjadi seorang pengusaha.
 Bersama rekannya, ia mendirikan sebuah perusahaan di bidang keuangan, PT Saratoga Advisor. Usaha tersebut terbukti sukses dan telah mengambil alih beberapa perusahaan lain.
-Sandiaga Uno lulus dari Wichita State University, Amerika Serikat, dengan predikat summa cum laude . Ia mengawali karier sebagai karyawan Bank Summa pada 1990.
+Sandiaga Uno lulus dari Wichita State University, Amerika Serikat, dengan predikat summa cum laude. Ia mengawali karier sebagai karyawan Bank Summa pada 1990.
 Pada tahun 1997 Sandiaga Uno mendirikan perusahaan penasihat keuangan, PT Recapital Advisors bersama teman SMA-nya, Rosan Perkasa Roeslani. Setelah berjalan selama satu setengah tahun Sandi kemudian bertemu dengan Edwin Soeryadjaya, putra William Soeryadjaya, pendiri PT Astra Internasional. Waktu itu Edwin juga mengalami kesulitan keuangan dan Sandi ditawarkan untuk membangun usaha berbasis investasi. Maka, ia dan Edwin Soeryadjaya, putra William, mendirikan perusahaan investasi bernama PT Saratoga Investama Sedaya. Hingga 2009, ada 12 perusahaan yang sudah diambil alih oleh PT Saratoga. Pada tahun 2018 peringkatnya turun di peringkat 85 dengan taksiran kekayaan US$ 300 juta.
 Sandiaga Uno juga pernah menjadi jajaran direksi beberapa perusahaan.
 - PT Adaro Indonesia
@@ -64,7 +64,7 @@ Pada tanggal 22 Desember 2020 sore hari, Presiden Joko Widodo mengumumkan reshuf
 ## Pemikiran
 ## Kesuksesan
 Sandiaga Uno meyakini bahwa keberanian dan optimisme dalam memandang masa depan menjadi kunci pembuka jalan untuk meraih kesuksesan. Selain itu, bangunan jejaring juga harus menjadi perhatian.
-Sandiaga Uno menyatakan bahwa salah satu strategi penting dalam meraih keberhasilan adalah mencari tahu dan mempelajari apa yang telah dilakukan oleh orang-orang yang telah berhasil meraih kesuksesan. Kewirausahaan seperti menjadi sebuah ide yang menyebar luas terutama di kalangan anak muda. Sandi Uno melihat bahwa anak muda memiliki sikap dinamis dan penuh gairah atau semangat. Dinamisme dan semangat itu pada gilirannya akan membuat masa depan dunia wirausaha di kalangan pemuda menjadi lebih cerah. Menurutnya, kombinasi antara kerja keras ( working hard ), kerja cerdas ( working smart ) dan bermain sungguh-sungguh ( playing hard ) semakin bergeser dari tren musiman menjadi gaya hidup. Bagi Sandi, kalau keadaan ini terus berlangsung bahkan terus ditingkatkan, dapat dipastikan bahwa prospek bisnis dan perekonomian Indonesia juga makin cerah.
+Sandiaga Uno menyatakan bahwa salah satu strategi penting dalam meraih keberhasilan adalah mencari tahu dan mempelajari apa yang telah dilakukan oleh orang-orang yang telah berhasil meraih kesuksesan. Kewirausahaan seperti menjadi sebuah ide yang menyebar luas terutama di kalangan anak muda. Sandi Uno melihat bahwa anak muda memiliki sikap dinamis dan penuh gairah atau semangat. Dinamisme dan semangat itu pada gilirannya akan membuat masa depan dunia wirausaha di kalangan pemuda menjadi lebih cerah. Menurutnya, kombinasi antara kerja keras (working hard), kerja cerdas (working smart) dan bermain sungguh-sungguh (playing hard) semakin bergeser dari tren musiman menjadi gaya hidup. Bagi Sandi, kalau keadaan ini terus berlangsung bahkan terus ditingkatkan, dapat dipastikan bahwa prospek bisnis dan perekonomian Indonesia juga makin cerah.
 Namun, menurut Sandi Uno, masih ada kesalahpahaman mengenai konsep kewirausahaan itu sendiri.
 Bagi Sandi Uno, kewirausahaan bertentangan dengan konsep keberuntungan.
 Dalam hal pengelolaannya, menurut Sandi Uno, ada tiga masalah besar yang dihadapi pelaku UMKM saat ini, yaitu kualitas sumber daya manusia (SDM), akses pasar, dan pendanaan. Sandiaga Uno juga bergabung dengan Partai Gerindra.

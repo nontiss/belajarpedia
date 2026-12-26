@@ -2,7 +2,7 @@
 title: Get Married the Series 2
 category: Sinetron Indonesia
 summary: Get Married the Series 2 adalah serial televisi Indonesia produksi Starvision yang ditayangkan perdana pada 30 Desember 2013 pukul 17.00 WIB di SCTV.
-tags: sinetron indonesia, sinetron drama, sinetron komedi, married, series
+tags: sinetron drama, sinetron komedi, married, series
 ---
 
 Get Married the Series 2 adalah serial televisi Indonesia produksi Starvision yang ditayangkan perdana pada 30 Desember 2013 pukul 17.00 WIB di SCTV. Serial ini disutradarai oleh M Haikal dan dibintangi oleh Acha Septriasa, Adipati Dolken, dan Meriam Bellina.

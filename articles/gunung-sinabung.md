@@ -1,11 +1,11 @@
 ---
 title: Gunung Sinabung
 category: Bukit Barisan
-summary: Gunung Sinabung ( ) adalah gunung api di Dataran Tinggi Karo, Kabupaten Karo, Sumatra Utara, Indonesia.
-tags: bukit barisan, gunung berapi di indonesia, gunung di sumatera utara, gunung, sinabung
+summary: Gunung Sinabung adalah gunung api di Dataran Tinggi Karo, Kabupaten Karo, Sumatra Utara, Indonesia.
+tags: gunung berapi di indonesia, gunung di sumatera utara, gunung, sinabung
 ---
 
-Gunung Sinabung ( ) adalah gunung api di Dataran Tinggi Karo, Kabupaten Karo, Sumatra Utara, Indonesia. Sinabung, bersama Gunung Sibayak di dekatnya, adalah dua gunung berapi aktif di Sumatera Utara dan menjadi puncak tertinggi ke 2 di provinsi Sumatera Utara setelah Gunung Sibuatan. Ketinggian gunung ini adalah 2.451 meter.
+Gunung Sinabung adalah gunung api di Dataran Tinggi Karo, Kabupaten Karo, Sumatra Utara, Indonesia. Sinabung, bersama Gunung Sibayak di dekatnya, adalah dua gunung berapi aktif di Sumatera Utara dan menjadi puncak tertinggi ke 2 di provinsi Sumatera Utara setelah Gunung Sibuatan. Ketinggian gunung ini adalah 2.451 meter.
 Gunung ini tidak pernah tercatat meletus sejak tahun 1600. Letusan terakhirnya diperkirakan sekitar tahun 800. Namun, beberapa tahun silam,
 Gunung Sinabung mendadak aktif kembali dengan meletus pada tanggal 27 Agustus 2010.
 ## Aktivitas Letusan

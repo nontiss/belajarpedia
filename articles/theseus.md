@@ -1,11 +1,11 @@
 ---
 title: Theseus
 category: A Midsummer Night's Dream
-summary: Theseus (bahasa Yunani: ) adalah raja dan pahlawan Athena dalam mitologi Yunani, anak dari Aithra. Theseus adalah pahlawan seperti Perseus, Kadmos, atau Herakles. Namanya berasal dari kata ("thesmos") yang berarti hukum atau tradisi.
-tags: a midsummer night's dream, raja dalam mitologi yunani, pahlawan dalam mitologi yunani, theseus
+summary: Theseus (bahasa Yunani) adalah raja dan pahlawan Athena dalam mitologi Yunani, anak dari Aithra. Theseus adalah pahlawan seperti Perseus, Kadmos, atau Herakles. Namanya berasal dari kata ("thesmos") yang berarti hukum atau tradisi.
+tags: raja dalam mitologi yunani, pahlawan dalam mitologi yunani, theseus
 ---
 
-Theseus (bahasa Yunani: ) adalah raja dan pahlawan Athena dalam mitologi Yunani, anak dari Aithra. Theseus adalah pahlawan seperti Perseus, Kadmos, atau Herakles. Namanya berasal dari kata ("thesmos") yang berarti hukum atau tradisi. Ia pernah menelusuri Labirin buatan Daidalos dengan bantuan benang pemberian Ariadne. Ia berjanji akan menikahi Ariadne, tetapi dalam perjalanan kembali ke negerinya Ia meninggalkan Ariadne di kepulauan Masaponia.
+Theseus (bahasa Yunani) adalah raja dan pahlawan Athena dalam mitologi Yunani, anak dari Aithra. Theseus adalah pahlawan seperti Perseus, Kadmos, atau Herakles. Namanya berasal dari kata ("thesmos") yang berarti hukum atau tradisi. Ia pernah menelusuri Labirin buatan Daidalos dengan bantuan benang pemberian Ariadne. Ia berjanji akan menikahi Ariadne, tetapi dalam perjalanan kembali ke negerinya Ia meninggalkan Ariadne di kepulauan Masaponia.
 Theseus pernah berperang bersama bangsa Lapith melawan para kentaur.
 Dalam A Midsummer Night's Dream karya William Shakespeare, ia adalah raja Athena yang baru saja menaklukkan Hippolyta, ratu Amazon, dan ingin menikahinya. Ia kemudian kedatangan Egeus beserta anaknya Hermia. Egeus ingin agar Hermia menikah dengan Demetrius, tetapi Hermia ingin menikah dengan Lysander. Theseus berusaha meyakinkan Hermia agar menuruti perintah ayahnya. Di akhir cerita, Theseus mengizinkan Hermia menikah dengan Lysander, dan Demetrius dengan Helena. Dan mereka merayakan ketiga pernikahan ini bersama-sama.
 ## Langkah Awal Sang Pahlawan

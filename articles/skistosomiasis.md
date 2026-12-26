@@ -1,11 +1,11 @@
 ---
 title: Skistosomiasis
 category: Cacingan
-summary: Schistosomiasis (juga dikenal sebagai bilharziasis , demam siput , dan demam Katayama ) adalah penyakit yang disebabkan oleh cacing parasit jenis Schistosoma .
-tags: cacingan, penyebab kanker akibat infeksi, skistosomiasis
+summary: Schistosomiasis (juga dikenal sebagai bilharziasis, demam siput, dan demam Katayama) adalah penyakit yang disebabkan oleh cacing parasit jenis Schistosoma.
+tags: penyebab kanker akibat infeksi, skistosomiasis
 ---
 
-Schistosomiasis (juga dikenal sebagai bilharziasis , demam siput , dan demam Katayama ) adalah penyakit yang disebabkan oleh cacing parasit jenis Schistosoma .
+Schistosomiasis (juga dikenal sebagai bilharziasis, demam siput, dan demam Katayama) adalah penyakit yang disebabkan oleh cacing parasit jenis Schistosoma.
 Schistosoma japonicum di Indonesia sering disebut cacing schisto, termasuk endemik dan hanya bisa ditemukan di dataran tinggi Lindu dan Napu, Sulawesi Tengah. Danau Lindu termasuk wilayah Taman Nasional Lore Lindu.
 ## Gejala Awal
 Ketika cacing pipih ini sudah berada di dalam tubuh manusia, penderita akan mengalami gejala keracunan, disentri, penurunan berat badan sehingga kurus yang berlebihan, hingga pada pembengkakan hati yang bisa diakhiri dengan kematian.

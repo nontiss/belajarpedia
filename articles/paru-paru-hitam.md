@@ -2,10 +2,10 @@
 title: Paru-paru hitam
 category: Penyakit pernapasan
 summary: Paru-paru hitam adalah suatu penyakit paru-paru yang disebabkan karena menghirup debu batubara dalam jangka panjang.
-tags: penyakit pernapasan, hitam
+tags: hitam
 ---
 
-Paru-paru hitam adalah suatu penyakit paru-paru yang disebabkan karena menghirup debu batubara dalam jangka panjang. Penyakit ini dikenal juga dengan sebutan pneumokoniosis pekerja batubara , dapat terjadi dalam 2 bentuk, yaitu simplek dan komplikata. Tipe simplek biasanya bersifat ringan, sedangkan tipe komplikata bisa berakibat fatal.
+Paru-paru hitam adalah suatu penyakit paru-paru yang disebabkan karena menghirup debu batubara dalam jangka panjang. Penyakit ini dikenal juga dengan sebutan pneumokoniosis pekerja batubara, dapat terjadi dalam 2 bentuk, yaitu simplek dan komplikata. Tipe simplek biasanya bersifat ringan, sedangkan tipe komplikata bisa berakibat fatal.
 ## Simplek
 Pada paru-paru hitam simplek, serbuk batubara berkumpul di sekeliling bronkiolus. Walaupun relatif lembam dan tidak menimbulkan banyak reaksi, serbuk batubara akan menyebar ke seluruh paru-paru dan terlihat sebagai bercak-bercak hitam kecil pada foto sinar-X bagian dada.
 ## Kompleks

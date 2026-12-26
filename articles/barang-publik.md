@@ -2,7 +2,7 @@
 title: Barang publik
 category: Barang
 summary: Dalam ilmu ekonomi, barang publik adalah barang yang memiliki sifat tanpa persaingan ekonomi dan tanpa kekhususan konsumen.
-tags: barang, publik
+tags: publik
 ---
 
 Dalam ilmu ekonomi, barang publik adalah barang yang memiliki sifat tanpa persaingan ekonomi dan tanpa kekhususan konsumen. Ini berarti bahwa konsumsi atas barang publik oleh suatu individu tidak akan mengurangi jumlah barang yang tersedia untuk dikonsumsi oleh individu lainnya. Semua orang berhak menikmati manfaat dari barang publik.

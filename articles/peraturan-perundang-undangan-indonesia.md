@@ -2,7 +2,7 @@
 title: Peraturan perundang-undangan Indonesia
 category: Peraturan perundang-undangan Indonesia
 summary: Peraturan perundang-undangan di Indonesia adalah peraturan tertulis yang memuat norma hukum yang mengikat secara umum dan dibentuk atau ditetapkan oleh lembaga negara atau pejabat yang berwenang melalui prosedur yang ditetapkan dalam peratu
-tags: peraturan perundang-undangan indonesia, peraturan, perundang, undangan
+tags: peraturan, perundang, undangan
 ---
 
 Peraturan perundang-undangan di Indonesia adalah peraturan tertulis yang memuat norma hukum yang mengikat secara umum dan dibentuk atau ditetapkan oleh lembaga negara atau pejabat yang berwenang melalui prosedur yang ditetapkan dalam peraturan perundang-undangan. Pembentukannya mencakup tahap perencanaan, penyusunan, pembahasan, pengesahan atau penetapan, dan pengundangan.

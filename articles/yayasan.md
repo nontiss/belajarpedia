@@ -2,10 +2,10 @@
 title: Yayasan
 category: Yayasan
 summary: Yayasan adalah badan hukum yang terdiri atas kekayaan yang dipisahkan dan diperuntukkan untuk mencapai tujuan tertentu di bidang sosial, keagamaan, dan kemanusiaan, yang tidak mempunyai anggota.
-tags: yayasan
+tags:
 ---
 
-Yayasan adalah badan hukum yang terdiri atas kekayaan yang dipisahkan dan diperuntukkan untuk mencapai tujuan tertentu di bidang sosial, keagamaan, dan kemanusiaan, yang tidak mempunyai anggota. Di Indonesia, yayasan diatur dalam Undang-Undang Nomor 16 Tahun 2001 tentang Yayasan, yang diubah dengan Undang-Undang Nomor 28 Tahun 2004. Kata yayasan berasal dari bahasa Sanskerta यशस् ( yaśas ) yang berarti "populer, mulia, terhormat".
+Yayasan adalah badan hukum yang terdiri atas kekayaan yang dipisahkan dan diperuntukkan untuk mencapai tujuan tertentu di bidang sosial, keagamaan, dan kemanusiaan, yang tidak mempunyai anggota. Di Indonesia, yayasan diatur dalam Undang-Undang Nomor 16 Tahun 2001 tentang Yayasan, yang diubah dengan Undang-Undang Nomor 28 Tahun 2004. Kata yayasan berasal dari bahasa Sanskerta यशस् (yaśas) yang berarti "populer, mulia, terhormat".
 Yayasan memiliki tiga organ, yaitu Pembina, Pengurus, dan Pengawas.
 Peraturan pelaksananya adalah Peraturan Pemerintah Nomor 63 Tahun 2008 tentang Pelaksanaan Undang-Undang tentang Yayasan, yang diubah dengan Peraturan Pemerintah Nomor 2 Tahun 2013. Tata cara permohonan pengesahan dan perubahan anggaran dasar diatur dalam Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor 2 Tahun 2016, yang mencabut Peraturan Menteri Nomor 5 Tahun 2014 dan diubah dengan Peraturan Menteri Nomor 13 Tahun 2019. Perbaikan data badan hukum yayasan diatur dalam Peraturan Menteri Hukum Nomor 32 Tahun 2025, yang berlaku sejak tanggal 13 Oktober 2025.
 ## Organ yayasan

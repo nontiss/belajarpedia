@@ -1,11 +1,11 @@
 ---
 title: Pre Rup
 category: Candi di Kamboja
-summary: Pre Rup ( ) adalah sebuah candi di kota kuno Angkor, Kamboja, dibangun sebagai candi negara Kerajaan Khmer yang dibangun oleh Raja Rajendrawarman dan diresmikan pada tahun 961 atau awal 962.
-tags: candi di kamboja
+summary: Pre Rup adalah sebuah candi di kota kuno Angkor, Kamboja, dibangun sebagai candi negara Kerajaan Khmer yang dibangun oleh Raja Rajendrawarman dan diresmikan pada tahun 961 atau awal 962.
+tags:
 ---
 
-Pre Rup ( ) adalah sebuah candi di kota kuno Angkor, Kamboja, dibangun sebagai candi negara Kerajaan Khmer yang dibangun oleh Raja Rajendrawarman dan diresmikan pada tahun 961 atau awal 962. Bangunan ini berbentuk candi-gunung dengan paduan bata merah, batu laterit dan batu pasir.
+Pre Rup adalah sebuah candi di kota kuno Angkor, Kamboja, dibangun sebagai candi negara Kerajaan Khmer yang dibangun oleh Raja Rajendrawarman dan diresmikan pada tahun 961 atau awal 962. Bangunan ini berbentuk candi-gunung dengan paduan bata merah, batu laterit dan batu pasir.
 Nama candi ini adalah nama yang diberikan kemudian yang bermakna "memutar tubuh (jenazah)". Hal ini terkait kepercayaan penduduk setempat bahwa upacara kremasi pemakaman dilakukan di candi ini, dengan abu jenazah secar ritual diputar ke beberapa penjuru ketika upacara berlangsung.
 ## Situs
 Candi ini terletak di selatan Baray Timur, atau waduk timur, Pre Rup terletak sejajar dengan candi Mebon Timur dengan poros utara-selatan. Candi Mebon Timur terletak di atas pulau buatan di tengah baray dan juga dibangun oleh raja Rajendrawarman. Bahan batu laterit dan bata memberikan candi Pre rup warna rona kemerahan yang tampak kian nyata saat pagi atau petang hari. Candi ini berdenah bujur sangkar dengan dua lapis pagar keliling. Pagar luar adalah panggung landasan yang dibatasi pagar batu laterit berukuran 117 meter Utara-Selatan kali 127 meter Timur-Barat. Sebuah jalan batu laterit menjadi jalan masuk dari arah timur; sayang sekali jalan modern memotong jalan purba ini. Empat buah gapura luar berdenah salib, dengan bagian tengah dari batu bata (terdiri atas tiga ruangan diapit dua pintu tersendiri) dan vestibul dari batu pasir di kedua sisinya. Di kedua sisi di gerbang timur terdapat kelompok tiga menara berjajar utara ke selatan. Salah satu menara ini tampak tidak pernah dibangun, atau mungkin dibongkar kemudian, akan tetapi berdasarkan temuan arkeologi, menara ini mungkin ditambahkan kemudian, mungkin pada masa pemerintahan Jayawarman V. makin jauh ke dalam, melewati gerbang berikutnya, bangunan perpustakaan terletak di kedua sisi jalan di tingkat kedua. Tepat sebelum pintu masuk, terdapat "cistern" batu, akan tetapi para arkeolog percaya bahwa itu adalah lapik arca perunggu lembu Nandi, dan bukanlah tempat untuk kremasi (membakar jenazah).

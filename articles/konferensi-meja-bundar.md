@@ -1,11 +1,11 @@
 ---
 title: Konferensi Meja Bundar
 category: Sejarah Indonesia
-summary: Konferensi Meja Bundar ( KMB ) ( ) diadakan di Den Haag dari tanggal 23 Agustus hingga 2 November 1949, antara perwakilan Kerajaan Belanda, Republik Indonesia, dan Majelis Permusyawaratan Federal, yang mewakili berbagai negara bagian yang t
-tags: sejarah indonesia, sejarah belanda, sejarah den haag, konferensi, bundar
+summary: Konferensi Meja Bundar (KMB) diadakan di Den Haag dari tanggal 23 Agustus hingga 2 November 1949, antara perwakilan Kerajaan Belanda, Republik Indonesia, dan Majelis Permusyawaratan Federal, yang mewakili berbagai negara bagian yang t
+tags: sejarah belanda, sejarah den haag, konferensi, bundar
 ---
 
-Konferensi Meja Bundar ( KMB ) ( ) diadakan di Den Haag dari tanggal 23 Agustus hingga 2 November 1949, antara perwakilan Kerajaan Belanda, Republik Indonesia, dan Majelis Permusyawaratan Federal, yang mewakili berbagai negara bagian yang telah dibentuk Belanda di kepulauan Indonesia.
+Konferensi Meja Bundar (KMB) diadakan di Den Haag dari tanggal 23 Agustus hingga 2 November 1949, antara perwakilan Kerajaan Belanda, Republik Indonesia, dan Majelis Permusyawaratan Federal, yang mewakili berbagai negara bagian yang telah dibentuk Belanda di kepulauan Indonesia.
 Sebelum konferensi ini, ada tiga pertemuan tingkat tinggi lainnya antara Belanda dan Indonesia telah berlangsung; Perundingan Linggadjati tahun 1947, Perjanjian Renville tahun 1948, dan Perjanjian Roem-Roijen tahun 1949. Konferensi tersebut berakhir dengan penyerahan kedaulatan kepada Republik Indonesia Serikat.
 ## Latar belakang
 Usaha untuk meredam kemerdekaan Indonesia dengan jalan kekerasan berakhir dengan kegagalan. Belanda mendapat kecaman keras dari dunia internasional. Belanda dan Indonesia kemudian mengadakan beberapa pertemuan untuk menyelesaikan masalah ini secara diplomasi, lewat perundingan Linggarjati dan perjanjian Renville. Pada 28 Januari 1949, Dewan Keamanan Perserikatan Bangsa-Bangsa meloloskan resolusi yang mengecam serangan militer Belanda terhadap tentara Republik di Indonesia dan menuntut dipulihkannya pemerintah Republik. Diserukan pula kelanjutan perundingan untuk menemukan penyelesaian damai antara dua pihak.

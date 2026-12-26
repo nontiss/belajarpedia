@@ -2,13 +2,13 @@
 title: Jumanji (film)
 category: Film Amerika Serikat tahun 1995
 summary: Jumanji adalah film thriller-fantasi Amerika Serikat yang dibuat pada tahun 1995. Disutradarai oleh Joe Johnston berdasarkan novel yang ditulis oleh Chris Van Allsburg pada tahun 1981.
-tags: film amerika serikat tahun 1995, film triler, film amerika serikat, jumanji
+tags: film triler, film amerika serikat, jumanji
 ---
 
 Jumanji adalah film thriller-fantasi Amerika Serikat yang dibuat pada tahun 1995. Disutradarai oleh Joe Johnston berdasarkan novel yang ditulis oleh Chris Van Allsburg pada tahun 1981.
-Film ini bercerita tentang sebuah permainan ajaib yang di dalamnya terdapat binatang-binatang, dan binatang-binatang itu akan keluar jika tertera pada papan. Dan permainan akan usai jika salah satu dari pemain ada yang dapat mencapai titik Jumanji .
+Film ini bercerita tentang sebuah permainan ajaib yang di dalamnya terdapat binatang-binatang, dan binatang-binatang itu akan keluar jika tertera pada papan. Dan permainan akan usai jika salah satu dari pemain ada yang dapat mencapai titik Jumanji.
 Film ini didukung oleh pemain-pemain ternama, seperti Robin Williams, Kirsten Dunst, Bradley Pierce, dan Bonnie Hunt. Dan film ini didedikasikan untuk Stephen L. Price.
-Seri film terbaru juga tayang perdana pada tahun 2017 dengan judul Jumanji: Welcome to the Jungle .
+Seri film terbaru juga tayang perdana pada tahun 2017 dengan judul Jumanji: Welcome to the Jungle.
 ## Sinopsis
 Pada tahun 1869, 2 orang laki-laki menguburkan sebuah benda. Karena benda itu cukup "berbahaya". Dan pada tahun 1969, bocah laki-laki berumur 12 tahun yang bernama Alan Parrish menemukan kembali benda tersebut. Tempat di mana benda itu dikubur dulu, kini berada dekat dengan pabriksepatu milik ayahnya.
 Dan benda itu adalah sebuah papan permainan yang disebut Jumanji.

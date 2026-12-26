@@ -2,7 +2,7 @@
 title: Disaster
 category: Disasters
 summary: A disaster is an event that causes such serious harm to people, buildings, economies, or the environment that the affected community cannot manage without external assistance or relief.
-tags: disasters, disaster
+tags: disaster
 ---
 
 A disaster is an event that causes such serious harm to people, buildings, economies, or the environment that the affected community cannot manage without external assistance or relief. Natural disasters like avalanches, floods, earthquakes, and wildfires are caused by natural hazards. Human-made disasters like oil spills, terrorist attacks and power outages are caused by people. It may be difficult to separate natural and human-made disasters because human actions can make natural disasters worse. Climate change also affects how often disasters due to extreme weather hazards happen.
@@ -17,8 +17,8 @@ Human-made disasters are serious harmful events caused by human actions and soci
 Climate change and environmental degradation are sometimes called socio-natural hazards. These are hazards involving a combination of both natural and human factors.
 Famines may be caused locally by drought, flood, fire or pestilence. Long-lasting local shortages, especially during the modern era, are generally due to government mismanagement, violent conflict, or an economic system that does not distribute food where needed.
 ## Others
-Complex disasters , where there is no single root cause, are more common in developing countries. A specific hazard may also spawn a secondary disaster that increases the impact. A classic example is an earthquake that causes a tsunami. This results in coastal flooding, damaging a nuclear power plant on the coast. The Fukushima nuclear disaster is a case in point. Experts examine these cascading events to see how risks and impacts can amplify and spread. This is particularly important given the increase in climate risks.
-Some researchers distinguish between recurring events like seasonal flooding and unpredictable one-off events . Recurring events often carry an estimate of how often they occur. Experts call this the return period.
+Complex disasters, where there is no single root cause, are more common in developing countries. A specific hazard may also spawn a secondary disaster that increases the impact. A classic example is an earthquake that causes a tsunami. This results in coastal flooding, damaging a nuclear power plant on the coast. The Fukushima nuclear disaster is a case in point. Experts examine these cascading events to see how risks and impacts can amplify and spread. This is particularly important given the increase in climate risks.
+Some researchers distinguish between recurring events like seasonal flooding and unpredictable one-off events. Recurring events often carry an estimate of how often they occur. Experts call this the return period.
 ## Effects
 The effects of a disaster include all human, material, economic and environmental losses and impacts.
 Hygiene and disease transmission
@@ -39,6 +39,6 @@ Cultural approaches in DRR examine how beliefs, social norms, values, and routin
 From this perspective, there are no purely “natural” disasters: hazard interacts with socially produced vulnerability and capacity, which are distributed along lines such as class, race, gender, age, disability, and legal status.
 ## Disaster response
 ## Etymology
-The word disaster is derived from Middle French which comes from Old Italian . This in turn comes from the Ancient Greek pejorative prefix - ( - ) "bad" and ( ), "star".
+The word disaster is derived from Middle French which comes from Old Italian. This in turn comes from the Ancient Greek pejorative prefix - (-) "bad" and, "star".
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Disaster

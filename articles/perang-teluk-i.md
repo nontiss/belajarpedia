@@ -2,7 +2,7 @@
 title: Perang Teluk I
 category: Perang
 summary: Perang Teluk Persia atau Gulf War dengan kode nama Operasi Badai Gurun atau Operation Desert Storm disebabkan atas Invasi Irak atas Kuwait 2 Agustus 1990 dengan strategi gerak cepat yang langsung menguasai Kuwait.
-tags: perang, sejarah kuwait, sejarah irak, teluk
+tags: sejarah kuwait, sejarah irak, teluk
 ---
 
 Perang Teluk Persia atau Gulf War dengan kode nama Operasi Badai Gurun atau Operation Desert Storm disebabkan atas Invasi Irak atas Kuwait 2 Agustus 1990 dengan strategi gerak cepat yang langsung menguasai Kuwait. Emir Kuwait Syeikh Jaber Al Ahmed Al Sabah segera meninggalkan negaranya dan Kuwait dijadikan provinsi ke-19 Irak dengan nama Saddamiyat Al-Mitla pada tanggal 28 Agustus 1990, sekalipun Kuwait membalasnya dengan serangan udara kecil terhadap posisi posisi Irak pada tanggal 3 Agustus 1991 dari pangkalan yang dirahasiakan (kemungkinan berada di Saudi Arabia).

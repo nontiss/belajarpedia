@@ -1,11 +1,11 @@
 ---
 title: Aelbert Cuyp
 category: 1620 births
-summary: Aelbert Jacobszoon Cuyp or Cuijp ( ; 20 October 1620 – 15 November 1691) was one of the leading Dutch Golden Age painters, producing mainly landscapes.
-tags: 1620 births, 1691 deaths, dutch golden age painters, aelbert
+summary: Aelbert Jacobszoon Cuyp or Cuijp (20 October 1620 – 15 November 1691) was one of the leading Dutch Golden Age painters, producing mainly landscapes.
+tags: 1691 deaths, dutch golden age painters, aelbert
 ---
 
-Aelbert Jacobszoon Cuyp or Cuijp ( ; 20 October 1620 – 15 November 1691) was one of the leading Dutch Golden Age painters, producing mainly landscapes. The most famous of a family of painters, the pupil of his father, Jacob Gerritszoon Cuyp (1594–1651/52), he is especially known for his large views of Dutch riverside scenes in a golden early morning or late afternoon light. He was born and died in Dordrecht.
+Aelbert Jacobszoon Cuyp or Cuijp (20 October 1620 – 15 November 1691) was one of the leading Dutch Golden Age painters, producing mainly landscapes. The most famous of a family of painters, the pupil of his father, Jacob Gerritszoon Cuyp (1594–1651/52), he is especially known for his large views of Dutch riverside scenes in a golden early morning or late afternoon light. He was born and died in Dordrecht.
 ## Biography
 Known as the Dutch equivalent of Claude Lorrain, he inherited a considerable fortune. His family were all artists, with his uncle Benjamin and grandfather Gerrit being stained glass cartoon designers. Jacob Gerritszoon Cuyp, his father, was a portraitist. Cuyp's father was his first teacher and they collaborated on many paintings throughout his lifetime.
 Little is known about Aelbert Cuyp's life. Even Arnold Houbraken, a noted historian of Dutch Golden Age paintings and the sole authority on Cuyp for the hundred years following his death, paints a very thin biographical picture.

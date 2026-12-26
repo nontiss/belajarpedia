@@ -7,7 +7,7 @@ tags: tokoh indonesia, sastrawan, chairil, anwar
 
 Chairil Anwar (lahir Medan, 26 Juli 1922 – wafat Jakarta, 28 April 1949; 26 tahun) adalah penyair terkemuka Indonesia. Oleh H.B. Jassin, ia dinobatkan oleh sebagai pelopor Angkatan '45 sekaligus penyair modern Indonesia.
 ## Kutipan
-— Sajak Putih, 1944, Aku Ini Binatang Jalang , Maret 1986
+— Sajak Putih, 1944, Aku Ini Binatang Jalang, Maret 1986
 — Chairil Anwar, Derai-derai Cemara.
 — Chairil Anwar, Derai-derai Cemara
 "“Nasib adalah kesunyian masing-masing”

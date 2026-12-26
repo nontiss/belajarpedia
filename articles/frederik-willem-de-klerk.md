@@ -1,15 +1,15 @@
 ---
 title: Frederik Willem de Klerk
 category: Presiden Afrika Selatan
-summary: Frederik Willem de Klerk ( ) merupakan Presiden kulit putih yang terakhir di Afrika Selatan.
-tags: presiden afrika selatan, pemenang hadiah nobel perdamaian, tokoh tahun ini, frederik, willem
+summary: Frederik Willem de Klerk merupakan Presiden kulit putih yang terakhir di Afrika Selatan.
+tags: pemenang hadiah nobel perdamaian, tokoh tahun ini, frederik, willem
 ---
 
-Frederik Willem de Klerk ( ) merupakan Presiden kulit putih yang terakhir di Afrika Selatan. Ia menjabat sebagai Presiden dari September 1989 hingga Mei 1994, dan memimpin Partai Nasional atau National Party Afrika Selatan (kemudian dikenal sebagai Partai Nasional Baru Afrika Selatan) dari Februari 1989 hingga September 1997.
+Frederik Willem de Klerk merupakan Presiden kulit putih yang terakhir di Afrika Selatan. Ia menjabat sebagai Presiden dari September 1989 hingga Mei 1994, dan memimpin Partai Nasional atau National Party Afrika Selatan (kemudian dikenal sebagai Partai Nasional Baru Afrika Selatan) dari Februari 1989 hingga September 1997.
 de Klerk terkenal di dalam sejarah internasional sebagai pemimpin yang berhasil mengakhiri era apartheid, suatu dasar rasialisme di Afrika Selatan yang menindas kaum mayoritas kulit hitam. Ia juga telah mengubah sistem administrasi negara dari sebuah rezim tangan besi ke sistem demokrasi, di mana penduduk kulit hitam (yang melebihi 90% penduduk Afrika Selatan) diberikan hak menentukan nasib.
 ## Sejarah Awal
 Lahir di Johannesburg, De Klerk adalah anak kepala bekas Senator, Jan de Klerk dan anak saudara J.G. Strijdom perdana menteri Afrika Selatan antara 1954 dan 1958.
-Selepas menamatkan pendidikan tingginya di Krugersdorp, De Klerk mendapat ijazah sarjana mudanya dalam bidang perniagaan dan kemudian dalam bidang undang-undang pada tahun 1958 dari Universitas Potchefstroom . Pada tahun 1969 ia menikah dengan Marike Willemse, dan kemudiannya dikaruniai tiga anak, dua anak lelaki dan seorang anak perempuan.
+Selepas menamatkan pendidikan tingginya di Krugersdorp, De Klerk mendapat ijazah sarjana mudanya dalam bidang perniagaan dan kemudian dalam bidang undang-undang pada tahun 1958 dari Universitas Potchefstroom. Pada tahun 1969 ia menikah dengan Marike Willemse, dan kemudiannya dikaruniai tiga anak, dua anak lelaki dan seorang anak perempuan.
 ## Karier Politik
 De Klerk yang lebih dikenali sebagai "F.W." telah menjadi anggota kabinet pada 1978. Pada 1982, dia menjadi pemimpin Partai Nasional untuk daerah Transvaal. Selepas masuk politik yang agak lama, ia mengetuai kelompok verligte ("bercahaya") dalam partai pemerintahan pada tahun 1989. Hasilnya, pada Februari 1989 ia dilantik menjadi ketua Partai Nasional dan menggantikan Pieter Willem Botha sebagai Presiden saat Botha terpaksa meletakkan jabatan setelah diserang penyakit stroke.
 ## Penghapusan Apartheid

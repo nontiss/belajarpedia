@@ -1,11 +1,11 @@
 ---
 title: Susukan, Banjarnegara
 category: Ensiklopedia
-summary: Susukan ( , Pegon: سوسوكان ) adalah sebuah kecamatan di Kabupaten Banjarnegara, Provinsi Jawa Tengah, Indonesia. Pusat pemerintahan kecamatan berada di desa Susukan.
+summary: Susukan (Pegon: سوسوكان) adalah sebuah kecamatan di Kabupaten Banjarnegara, Provinsi Jawa Tengah, Indonesia. Pusat pemerintahan kecamatan berada di desa Susukan.
 tags: susukan, banjarnegara
 ---
 
-Susukan ( , Pegon: سوسوكان ) adalah sebuah kecamatan di Kabupaten Banjarnegara, Provinsi Jawa Tengah, Indonesia. Pusat pemerintahan kecamatan berada di desa Susukan.
+Susukan (Pegon: سوسوكان) adalah sebuah kecamatan di Kabupaten Banjarnegara, Provinsi Jawa Tengah, Indonesia. Pusat pemerintahan kecamatan berada di desa Susukan.
 ## Pemerintahan
 ## Geografi
 Kecamatan Susukan merupakan bagian dari wilayah administrasi kabupaten Banjarnegara, terletak di bagian barat, Jarak dari ibukota kecamatan ke ibukota kabupaten yang membawahinya sekitar 38 kilometer dan terletak pada ketinggian 46 meter dari permukaan laut.

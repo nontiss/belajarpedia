@@ -2,7 +2,7 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Hati yang Hilang Kini Bertemu Kembali
 category: Buku pelajaran
 summary: Sejak keberangkatan Neza ke Jepang kini Akbar benar-benar kesepian. Dia tak tahu kabar Neza sama sekali. Neza pun sama halnya dengan Akbar yang kehilangan kontak begitu sampai di Jepang.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Sejak keberangkatan Neza ke Jepang kini Akbar benar-benar kesepian. Dia tak tahu kabar Neza sama sekali. Neza pun sama halnya dengan Akbar yang kehilangan kontak begitu sampai di Jepang.

@@ -1,36 +1,36 @@
 ---
 title: Portugal
 category: Portugal
-summary: Portugal ( ), dengan nama resmi Republik Portugal ( ), adalah negara kesatuan yang bertata pemerintahan semi-presidensial dengan berbentuk republik konstitusional yang terletak di Eropa Barat Daya (Semenanjung Iberia) bersama dengan Spanyol
-tags: portugal, negara anggota perserikatan bangsa-bangsa, republik
+summary: Portugal, dengan nama resmi Republik Portugal, adalah negara kesatuan yang bertata pemerintahan semi-presidensial dengan berbentuk republik konstitusional yang terletak di Eropa Barat Daya (Semenanjung Iberia) bersama dengan Spanyol
+tags: negara anggota perserikatan bangsa-bangsa, republik
 ---
 
-Portugal ( ), dengan nama resmi Republik Portugal ( ), adalah negara kesatuan yang bertata pemerintahan semi-presidensial dengan berbentuk republik konstitusional yang terletak di Eropa Barat Daya (Semenanjung Iberia) bersama dengan Spanyol, Andorra, dan Gibraltar. Portugal berlokasi di ujung paling barat Benua Eropa dan berbatasan dengan Spanyol di sebelah timur dan utara, Samudra Atlantik di sebelah barat, serta Samudra Atlantik dan Kepulauan Kanaria, Spanyol di sebelah selatan. Selain itu, Portugal juga mempunyai wilayah kepulauan di Samudra Atlantik yaitu Kepulauan Madeira, Kepulauan Azores, dan Kepulauan Selvagens. Portugal mengklaim sebuah daerah kecil bernama " Olivença " yang dikuasai Spanyol sejak Kongres Wina. Nama lama atau latin dari negara ini adalah Lusitania .
-Kata Portugis (dari kata asalnya português ) sering dipakai untuk menyebutkan penduduk atau orang yang berasal dari Portugal dan juga bahasa yang dipakai oleh bangsa ini. Negara-negara berbahasa Portugis sering disebut sebagai negara-negara Lusophone .
+Portugal, dengan nama resmi Republik Portugal, adalah negara kesatuan yang bertata pemerintahan semi-presidensial dengan berbentuk republik konstitusional yang terletak di Eropa Barat Daya (Semenanjung Iberia) bersama dengan Spanyol, Andorra, dan Gibraltar. Portugal berlokasi di ujung paling barat Benua Eropa dan berbatasan dengan Spanyol di sebelah timur dan utara, Samudra Atlantik di sebelah barat, serta Samudra Atlantik dan Kepulauan Kanaria, Spanyol di sebelah selatan. Selain itu, Portugal juga mempunyai wilayah kepulauan di Samudra Atlantik yaitu Kepulauan Madeira, Kepulauan Azores, dan Kepulauan Selvagens. Portugal mengklaim sebuah daerah kecil bernama " Olivença " yang dikuasai Spanyol sejak Kongres Wina. Nama lama atau latin dari negara ini adalah Lusitania.
+Kata Portugis (dari kata asalnya português) sering dipakai untuk menyebutkan penduduk atau orang yang berasal dari Portugal dan juga bahasa yang dipakai oleh bangsa ini. Negara-negara berbahasa Portugis sering disebut sebagai negara-negara Lusophone.
 Portugal juga termasuk sebagai negara maju dan termasuk kedalam anggota negara Uni Eropa, bergabung pada tahun 1986.
 Selama abad kelima belas, dan keenam belas, Portugis adalah pelopor dalam hal penjelajahan lepas pantai, mendirikan kerajaan jajahan pertama dari lingkup global, dengan harta benda di Afrika, Asia, dan Amerika Selatan, menjadi kekuatan dunia ekonomi, politik, dan militer. Pada tahun 1580, setelah "krisis suksesi", disatukan dengan Spanyol dalam panggilan Uni Iberia yang akan berlangsung hingga 1640. Setelah Perang Pemulihan itu dikembalikan ke kemerdekaan di bawah dinasti baru Braganza, dengan pemisahan dari dua mahkota, dan kerajaan. Gempa bumi 1755 di Lisbon, invasi Spanyol, dan Prancis, hilangnya harta terbesar teritorial luar negeri, Brasil, diikuti oleh perang sipil, mengakibatkan pemotongan stabilitas politik, dan ekonomi, mengurangi status Portugal sebagai kekuatan global dalam abad kesembilan belas.
 Setelah jatuhnya monarki pada tahun 1910 diproklamasikan sebuah republik dengan memulai sistem pemerintahan saat ini. Republik Pertama tidak stabil diikuti oleh kediktatoran dengan nama Negara Baru. Dalam paruh kedua abad kedua puluh, setelah perang kolonial Portugis, dan kudeta Revolusi Anyelir tahun 1974, kediktatoran itu digulingkan, dan mendirikan demokrasi parlementer, dengan semua wilayah untuk memperoleh kemerdekaannya, terutama Angola, dan Mozambik di Afrika, wilayah luar negeri terakhir, Macau, diserahkan ke China pada tahun 1999.
 Portugal adalah sebuah negara maju, ekonomi makmur, sosial, dan politik yang stabil, dan dengan Indeks Pembangunan Manusia sangat tinggi. Adalah di antara 20 negara dengan kualitas terbaik hidup sementara yang PDB per kapita yang terendah di antara negara-negara Eropa Barat. Dia adalah anggota Perserikatan Bangsa-Bangsa dan Uni Eropa (pada saat aksesi pada tahun 1986, MEE), dan anggota pendiri NATO, OECD, zona euro (Uni Eropa) dan CPLP. Berpartisipasi dalam berbagai misi penjaga perdamaian PBB. Portugal juga merupakan negara anggota wilayah Schengen.
 ## Sejarah
 ## Geografi
-Portugal adalah negara pesisir pantai di wilayah Eropa Barat Daya, yang terletak di ujung barat Semenanjung Iberia, berbatasan dengan Spanyol (di perbatasan utara dan timurnya: total 1.214 kilometer (754 mil)). Wilayah Portugal terletak di antara garis lintang 30°LU - 42°LU & garis bujur 6°BB - 32°BB yang juga mencakup serangkaian kepulauan di Samudra Atlantik ( Açores dan Madeira ), yang merupakan pulau-pulau strategis di sepanjang Samudra Atlantik Utara. Ekstrem selatan tidak terlalu jauh dari Selat Gibraltar, mengarah ke Laut Mediterania dan Samudra Atlantik. Secara total, negara ini menempati area seluas 92.090 kilometer persegi (35.560 mil persegi) di mana 91.470 kilometer persegi (35.320 mil persegi) adalah tanah dan 620 kilometer persegi (240 mil persegi) air.
-- Benua : Eropa
-- Wilayah : Semenanjung Iberia , Eropa Barat Daya
-- Koordinat :
-- koordinat perbatasan : 39.9 -31.6 ←↕→ -24.7 36.7
-- titik pusat peta : 38°18′N 28°09′W / 38.3°N 28.15°W
-- Daerah Peringkat : 109
-- Total : 92.090 km 2 (35.560 sq mi)
-- Tanah :99,55%
-- Air : †%
-- Garis pantai : 1.794 km (1.115 mi)
-- Perbatasan : Total perbatasan darat perbatasan Portugal-Spanyol (1214 km)
-- Titik tertinggi : Gunung Pico 2351 m
-- Titik terendah : Permukaan laut ( Samudra Atlantik
-- Sungai terpanjang : Tagus (275 km dalam Portugal)
-- Danau terbesar : Danau Alqueva
-- Zona ekonomi eksklusif : 1.727.408 km 2 (666.956 sq mi).
-Terlepas dari definisi ini, perbatasan Portugal-Spanyol tetap menjadi sengketa wilayah yang belum terselesaikan antara kedua negara. Portugal tidak mengakui perbatasan antara delta Sungai Caia dan Ribeira de Cuncos , sejak awal pendudukan Olivenza pada tahun 1801 oleh Spanyol. Wilayah ini, meskipun di bawah pendudukan de facto Spanyol, tetap menjadi bagian de jure dari Portugal, akibatnya tidak ada batas yang selanjutnya diakui di daerah ini.
+Portugal adalah negara pesisir pantai di wilayah Eropa Barat Daya, yang terletak di ujung barat Semenanjung Iberia, berbatasan dengan Spanyol (di perbatasan utara dan timurnya: total 1.214 kilometer (754 mil)). Wilayah Portugal terletak di antara garis lintang 30°LU - 42°LU & garis bujur 6°BB - 32°BB yang juga mencakup serangkaian kepulauan di Samudra Atlantik (Açores dan Madeira), yang merupakan pulau-pulau strategis di sepanjang Samudra Atlantik Utara. Ekstrem selatan tidak terlalu jauh dari Selat Gibraltar, mengarah ke Laut Mediterania dan Samudra Atlantik. Secara total, negara ini menempati area seluas 92.090 kilometer persegi (35.560 mil persegi) di mana 91.470 kilometer persegi (35.320 mil persegi) adalah tanah dan 620 kilometer persegi (240 mil persegi) air.
+- Benua: Eropa
+- Wilayah: Semenanjung Iberia, Eropa Barat Daya
+- Koordinat:
+- koordinat perbatasan: 39.9 -31.6 ←↕→ -24.7 36.7
+- titik pusat peta: 38°18′N 28°09′W / 38.3°N 28.15°W
+- Daerah Peringkat: 109
+- Total: 92.090 km 2 (35.560 sq mi)
+- Tanah:99,55%
+- Air: †%
+- Garis pantai: 1.794 km (1.115 mi)
+- Perbatasan: Total perbatasan darat perbatasan Portugal-Spanyol (1214 km)
+- Titik tertinggi: Gunung Pico 2351 m
+- Titik terendah: Permukaan laut Samudra Atlantik
+- Sungai terpanjang: Tagus (275 km dalam Portugal)
+- Danau terbesar: Danau Alqueva
+- Zona ekonomi eksklusif: 1.727.408 km 2 (666.956 sq mi).
+Terlepas dari definisi ini, perbatasan Portugal-Spanyol tetap menjadi sengketa wilayah yang belum terselesaikan antara kedua negara. Portugal tidak mengakui perbatasan antara delta Sungai Caia dan Ribeira de Cuncos, sejak awal pendudukan Olivenza pada tahun 1801 oleh Spanyol. Wilayah ini, meskipun di bawah pendudukan de facto Spanyol, tetap menjadi bagian de jure dari Portugal, akibatnya tidak ada batas yang selanjutnya diakui di daerah ini.
 ## Politik
 Portugal adalah negara republik dengan Lisbon sebagai ibu kota negara. Empat komponen utama dalam pemerintahan Portugal adalah: Presiden sebagai kepala negara, Parlemen, Perdana Menteri sebagai kepala pemerintahan, dan mahkamah tinggi. Konstitusi membagi kekuasaan tersebut menjadi eksekutif, legislatif dan yudikatif. Presiden dipilih setiap lima tahun sekali, sementara Perdana Menteri dipilih langsung oleh presiden, dan umumnya merupakan pemimpin dari partai pemenang pemilu. Lembaga legislatif terdiri atas 230 orang deputi yang akan menjabat selama 4 tahun. Sementara mahkamah terdiri dari yudisial, administratif, dan fiskal.
 Sejak 9 Maret 2026, Portugal dipimpin oleh António José Seguro dari Partai Sosialis.

@@ -2,7 +2,7 @@
 title: Akuarium
 category: Biologi
 summary: Akuarium adalah sebuah vivarium yang memiliki setidaknya satu sisi transparan yang digunakan untuk menampung dan menampilkan satwa dan tumbuhan air.
-tags: biologi, habitat, hobi, akuarium
+tags: habitat, hobi, akuarium
 ---
 
 Akuarium adalah sebuah vivarium yang memiliki setidaknya satu sisi transparan yang digunakan untuk menampung dan menampilkan satwa dan tumbuhan air. Akuarium berasal dari bahasa Latin aqua yang berarti 'air' dan sufiks -arium yang berarti 'tempat yang terkait dengan'.

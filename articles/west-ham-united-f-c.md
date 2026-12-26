@@ -2,7 +2,7 @@
 title: West Ham United F.C.
 category: West Ham United F.C.
 summary: West Ham United Football Club adalah sebuah klub sepak bola Inggris yang bermarkas di London. Sejak 2016, klub ini memainkan pertandingan kandangnya di Stadion London yang berkapasitas 60.000 kursi.
-tags: west ham united f.c., klub sepak bola inggris, tim sepak bola london, united
+tags: klub sepak bola inggris, tim sepak bola london, united
 ---
 
 West Ham United Football Club adalah sebuah klub sepak bola Inggris yang bermarkas di London. Sejak 2016, klub ini memainkan pertandingan kandangnya di Stadion London yang berkapasitas 60.000 kursi. Sebelumnya The Hammers bermain di Boleyn Ground, seragam mereka berwarna merah-biru.
@@ -25,9 +25,9 @@ Sebelum 2016, Hammers memainkan pertandingan kandang di Boleyn Ground.
 - 38 - Dylan Tombides, Striker (1994–2014) - penghargaan anumerta
 ## Prestasi
 ## Liga Domestik
-- Divisi Pertama Liga Inggris / Liga Utama Inggris : (tingkat 1)
+- Divisi Pertama Liga Inggris / Liga Utama Inggris: (tingkat 1)
 - Posisi tertinggi: ke-3 (1985–1986)
-- Divisi Kedua Liga Inggris / Kejuaraan EFL : (tingkat 2)
+- Divisi Kedua Liga Inggris / Kejuaraan EFL: (tingkat 2)
 - Honorary Degree (kepada klub) pada tahun 2009 oleh University of East London
 ## Lihat juga
 - Suporter West Ham United F.C.

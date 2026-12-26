@@ -1,11 +1,11 @@
 ---
 title: Tim nasional sepak bola Ceko
 category: Tim nasional sepak bola Ceko
-summary: Tim nasional sepak bola Ceko ( ) adalah Tim yang mewakili Ceko dalam kompetisi sepak bola internasional senior utama pria.
-tags: tim nasional sepak bola ceko, tim nasional sepak bola eropa, tim nasional olahraga ceko, nasional, sepak
+summary: Tim nasional sepak bola Ceko adalah Tim yang mewakili Ceko dalam kompetisi sepak bola internasional senior utama pria.
+tags: tim nasional sepak bola eropa, tim nasional olahraga ceko, nasional, sepak
 ---
 
-Tim nasional sepak bola Ceko ( ) adalah Tim yang mewakili Ceko dalam kompetisi sepak bola internasional senior utama pria. Tim ini dikendalikan oleh Asosiasi Sepak Bola Ceko (FAČR), badan pengatur sepak bola di Ceko, yang merupakan bagian dari UEFA, dan di bawah yurisdiksi FIFA.
+Tim nasional sepak bola Ceko adalah Tim yang mewakili Ceko dalam kompetisi sepak bola internasional senior utama pria. Tim ini dikendalikan oleh Asosiasi Sepak Bola Ceko (FAČR), badan pengatur sepak bola di Ceko, yang merupakan bagian dari UEFA, dan di bawah yurisdiksi FIFA.
 Menyusul Pembubaran Cekoslowakia, kompetisi internasional perdana Ceko adalah pada Kejuaraan Eropa UEFA 1996, di mana mereka berhasil finis sebagai juara kedua, dan mereka telah mengambil bagian dalam setiap Kejuaraan Eropa UEFA sejak itu. Setelah pemisahan, mereka tampil dalam satu Piala Dunia FIFA, yaitu pada Piala Dunia FIFA 2006, dan mereka juga tampil dalam Piala Konfederasi FIFA 1997, di mana mereka berhasil meraih juara ketiga.
 ## Sejarah
 Republik Ceko meraih kemenangan terbesar mereka dalam kualifikasi Piala Dunia 2006, menghancurkan Andorra 8–1 dalam pertandingan kualifikasi di Liberec. Dalam pertandingan yang sama, Jan Koller menjadi pencetak gol terbanyak sepanjang masa untuk tim nasional dengan gol internasionalnya yang ke-35. Pada akhir kampanye, setelah finis di posisi kedua Grup 1 dan mengalahkan Norwegia dalam pertandingan play-off, Republik Ceko lolos ke Piala Dunia untuk pertama kalinya. Tim tersebut mendapat tambahan kekuatan sebelum pertandingan play-off berkat kembalinya Pavel Nedvěd, yang awalnya pensiun dari sepak bola internasional setelah Euro 2004. Skuad untuk Piala Dunia 2006 di Jerman mencakup 18 pemain dari tim Euro 2004. Dengan tim yang menduduki peringkat kedua di dunia, mereka memulai turnamen dengan kemenangan 3–0 atas Amerika Serikat. Namun, selama pertandingan, Jan Koller terpaksa meninggalkan lapangan karena cedera hamstring, sehingga keluar dari turnamen. Pada pertandingan berikutnya, dengan Milan Baroš masih dalam masa pemulihan cedera, tim tersebut mengalami kekalahan 2–0 dari Ghana.
@@ -41,7 +41,7 @@ Pada tanggal 23 Maret 2026, Ladislav Krejčí dikukuhkan sebagai kapten baru Rep
 ## Pemain
 ## Pemain saat ini
 Para pemain berikut ini masuk dalam skuad akhir untuk Piala Dunia FIFA 2026.
-Pemain berikut dipanggil untuk pertandingan melawan .
+Pemain berikut dipanggil untuk pertandingan melawan.
 ## Pemanggilan terkini
 Para pemain berikut juga telah dipanggil ke dalam skuad Republik Ceko dalam dua belas bulan terakhir:
 - INJ = Mundur karena cedera.

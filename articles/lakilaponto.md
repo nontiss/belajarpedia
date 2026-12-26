@@ -2,7 +2,7 @@
 title: Lakilaponto
 category: Kesultanan Buton
 summary: Lakilaponto berasal dari Kerajaan Muna (sekarang Pulau Muna), ia adalah putra Raja Muna VI Sugi Manuru dengan pasangannya Wa Tubapala.
-tags: kesultanan buton, sejarah, kerajaan, lakilaponto
+tags: sejarah, kerajaan, lakilaponto
 ---
 
 Lakilaponto berasal dari Kerajaan Muna (sekarang Pulau Muna), ia adalah putra Raja Muna VI Sugi Manuru dengan pasangannya Wa Tubapala.

@@ -1,11 +1,11 @@
 ---
 title: Kakawin Sutasoma
 category: Buddhisme
-summary: Kakawin Sutasoma adalah sebuah kakawin gubahan Mpu Tantular yang ditulis dalam bahasa Jawa Kuno, dengan bentuk metrum ( chanda ) persajakan Sanskerta.
-tags: buddhisme, kakawin, sutasoma
+summary: Kakawin Sutasoma adalah sebuah kakawin gubahan Mpu Tantular yang ditulis dalam bahasa Jawa Kuno, dengan bentuk metrum (chanda) persajakan Sanskerta.
+tags: kakawin, sutasoma
 ---
 
-Kakawin Sutasoma adalah sebuah kakawin gubahan Mpu Tantular yang ditulis dalam bahasa Jawa Kuno, dengan bentuk metrum ( chanda ) persajakan Sanskerta. Kakawin ini terdiri dari 148 bab dengan total bait 1.209 bait, meski sebagian peneliti mengatakan 1.210 bait karena terdapat bait tambahan (interpolasi) pada salinan beberapa manuskrip.
+Kakawin Sutasoma adalah sebuah kakawin gubahan Mpu Tantular yang ditulis dalam bahasa Jawa Kuno, dengan bentuk metrum (chanda) persajakan Sanskerta. Kakawin ini terdiri dari 148 bab dengan total bait 1.209 bait, meski sebagian peneliti mengatakan 1.210 bait karena terdapat bait tambahan (interpolasi) pada salinan beberapa manuskrip.
 Kakawin ini termasyhur sebab menjadi sumber semboyan nasional Indonesia: Bhinneka Tunggal Ika (Bab 139.5). Motto atau semboyan Indonesia tidaklah tanpa sebab diambil dari kitab kakawin ini. Kakawin ini mengenai sebuah cerita epis dengan pangeran Sutasoma sebagai protagonisnya. Amanat kitab ini mengajarkan toleransi antar agama, terutama antar agama Hindu-Siwa dan Buddha. Kakawin ini digubah oleh Empu Tantular pada abad ke-14.
 ## Ikhtisar isi
 Calon Buddha (Bodhisattva) dilahirkan kembali sebagai Sutasoma, putra Raja Hastinapura, prabu Mahaketu. Setelah dewasa Sutasoma sangat rajin beribadah, cinta akan agama Buddha. Ia tidak senang akan dinikahkan dan dinobatkan menjadi raja. Maka pada suatu malam, sang Sutasoma melarikan diri dari negara Hastina.
@@ -25,7 +25,7 @@ Setelah itu dia dipersembahkan kepada batara Kala. Sutasoma bersedia dimakan asa
 Kutipan ini berasal dari pupuh 139, bait 5. Lengkapnya ialah:
 ## Penulisan
 Kakawin Sutasoma digubah oleh mpu Tantular pada masa keemasan Majapahit di bawah kekuasaan prabu Rajasanagara atau raja Hayam Wuruk. Tidak diketahui secara pasti kapan karya sastra ini digubah. Oleh para pakar diperkirakan kakawin ini ditulis antara tahun 1365 dan 1389. Tahun 1365 adalah tahun diselesaikannya kakawin Nagarakretagama sementara pada tahun 1389, raja Hayam Wuruk mangkat. Kakawin Sutasoma lebih muda daripada kakawin Nagarakretagama.
-Selain menulis kakawin Sutasoma, mpu Tantular juga jelas diketahui telah menulis kakawin Arjunawijaya . Kedua kakawin ini gaya bahasanya memang sangat mirip satu sama lain.
+Selain menulis kakawin Sutasoma, mpu Tantular juga jelas diketahui telah menulis kakawin Arjunawijaya. Kedua kakawin ini gaya bahasanya memang sangat mirip satu sama lain.
 ## Sastra Buddhis
 Kakawin Sutasoma bisa dikatakan unik dalam sejarah sastra Jawa karena bisa dikatakan merupakan satu-satunya kakawin bersifat epis yang bernapaskan agama Buddha.
 ## Salinan

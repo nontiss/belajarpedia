@@ -2,7 +2,7 @@
 title: Identifikasi forensik
 category: Forensik
 summary: Identifikasi forensik merupakan upaya yang dilakukan dengan tujuan membantu penyidik untuk menentukan identitas seseorang.
-tags: forensik, identifikasi
+tags: identifikasi
 ---
 
 Identifikasi forensik merupakan upaya yang dilakukan dengan tujuan membantu penyidik untuk menentukan identitas seseorang. Identifikasi personal sering merupakan suatu masalah dalam kasus pidana maupun perdata.Menentukan identitas personal dengan tepat amat penting dalam penyidikan karena adanya kekeliruan dapat berakibat fatal dalam proses peradilan.

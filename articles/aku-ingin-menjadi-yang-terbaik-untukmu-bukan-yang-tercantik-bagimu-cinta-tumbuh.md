@@ -2,7 +2,7 @@
 title: Aku Ingin Menjadi yang Terbaik Untukmu, Bukan yang Tercantik Bagimu/Cinta Tumbuh
 category: Buku pelajaran
 summary: Neza berjalan di koridor sekolahnya, menuju ke arah perpustakaan. Di sana terlihat Akbar tengah duduk dengan seorang cewek, yaitu kak Lizara. Neza tampak cemburu melihat Akbar dan Lizara.
-tags: aku ingin menjadi yang terbaik untukmu  bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
+tags: aku ingin menjadi yang terbaik untukmu bukan yang tercantik bagimu, novel, ingin, menjadi, terbaik
 ---
 
 Neza berjalan di koridor sekolahnya, menuju ke arah perpustakaan. Di sana terlihat Akbar tengah duduk dengan seorang cewek, yaitu kak Lizara. Neza tampak cemburu melihat Akbar dan Lizara. Apalagi ketika datang cewek yang juga teman sekelas Akbar yang ikut bergabung bersama Akbar dan Lizara. Neza langsung berbalik arah dan lari menuju kelasnya. Rasanya dia tak mampu melihat dan membayangkan kalau Akbar ternyata sudah ada yang punya.

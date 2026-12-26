@@ -2,7 +2,7 @@
 title: Sedulur Sikep
 category: Kepercayaan tradisional Indonesia
 summary: Suku Sikep Atau Sedulur Sikep berasal dari bahasa Jawa yang berarti (dalam Bahasa Indonesia) "Saudara Sikep" adalah kelompok masyarakat yang berusaha menjalankan kehidupan sehari-hari sesuai dengan Ajaran Samin atau Saminisme.
-tags: kepercayaan tradisional indonesia, gerakan agama baru, budaya jawa, sedulur, sikep
+tags: gerakan agama baru, budaya jawa, sedulur, sikep
 ---
 
 Suku Sikep Atau Sedulur Sikep berasal dari bahasa Jawa yang berarti (dalam Bahasa Indonesia) "Saudara Sikep" adalah kelompok masyarakat yang berusaha menjalankan kehidupan sehari-hari sesuai dengan Ajaran Samin atau Saminisme. Sedulur Sikep merupakan suatu ajaran berupa pengetahuan lokal dan interaksi antara manusia dengan alam. Sedulur Sikep sendiri merupakan salah satu tradisi dan budaya yang merupakan bagian dari Kebudayaan Jawa, oleh karena itu Sedulur Sikep dapat ditemui baik di Jawa Tengah, Ngawi maupun daerah Jawa Timur.

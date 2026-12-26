@@ -2,7 +2,7 @@
 title: Kota Arga Makmur, Bengkulu Utara
 category: Ibu kota kabupaten di Bengkulu
 summary: Kota Arga Makmur adalah sebuah kecamatan yang terletak di Kabupaten Bengkulu Utara, provinsi Bengkulu, Indonesia yang sekaligus menjadi Ibu kota Kabupaten Bengkulu Utara.
-tags: ibu kota kabupaten di bengkulu, makmur, bengkulu, utara
+tags: makmur, bengkulu, utara
 ---
 
 Kota Arga Makmur adalah sebuah kecamatan yang terletak di Kabupaten Bengkulu Utara, provinsi Bengkulu, Indonesia yang sekaligus menjadi Ibu kota Kabupaten Bengkulu Utara. Kota Arga Makmur menjadi pusat pemerintahan dan perekonomian dari Kabupaten Bengkulu Utara dengan Pusat kecamatan berada di Desa Gunung Agung. Jumlah penduduk Arga Makmur tahun 2024 sebanyak 43.608 jiwa, dengan kepadatan penduduk 1.362,75 jiwa/km2.

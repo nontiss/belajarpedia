@@ -2,7 +2,7 @@
 title: Henry dari Inggris
 category: Tokoh Britania Raya
 summary: Henry si Raja Muda (28 Februari 1155 – 11 Juni 1183) adalah anak kedua dari lima bersaudara, anak Henry II dari Inggris dan Eleanor dari Aquitaine. Henry adalah adik tiri (dari pihak ibu) Marie de Champagne dan Alix dari Prancis.
-tags: tokoh britania raya, henry, inggris
+tags: henry, inggris
 ---
 
 Henry si Raja Muda (28 Februari 1155 – 11 Juni 1183) adalah anak kedua dari lima bersaudara, anak Henry II dari Inggris dan Eleanor dari Aquitaine. Henry adalah adik tiri (dari pihak ibu) Marie de Champagne dan Alix dari Prancis. Dia adalah adik dari William, Pangeran dari Poitiers. Dia juga kakak Mathilda dari Inggris, Richard I dari Inggris, Godfrey II, Adipati Britania, Leonora dari Aquitaine, Joan Plantagenet dan John dari Inggris.

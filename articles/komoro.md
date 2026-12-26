@@ -1,11 +1,11 @@
 ---
 title: Komoro
 category: Komoro
-summary: Komoro , dengan nama resmi Uni Komoro ( , bahasa Komoro: Udzima wa Komori , ) hingga 2002 bernama Republik Islam Federal Komoro (bahasa Arab: جمهورية القمر الإتحادية الإسلامية) adalah sebuah negara kepulauan di Samudra Hindia.
-tags: komoro, negara di afrika, negara berbahasa arab
+summary: Komoro, dengan nama resmi Uni Komoro (bahasa Komoro: Udzima wa Komori) hingga 2002 bernama Republik Islam Federal Komoro (bahasa Arab: جمهورية القمر الإتحادية الإسلامية) adalah sebuah negara kepulauan di Samudra Hindia.
+tags: negara di afrika, negara berbahasa arab
 ---
 
-Komoro , dengan nama resmi Uni Komoro ( , bahasa Komoro: Udzima wa Komori , ) hingga 2002 bernama Republik Islam Federal Komoro (bahasa Arab: جمهورية القمر الإتحادية الإسلامية) adalah sebuah negara kepulauan di Samudra Hindia. Komoro merupakan negara Arab terkecil kedua setelah Bahrain. Komoro berbatasan laut dengan Madagaskar dan Mayotte di tenggara, Tanzania di barat laut, Mozambik di barat, dan Seychelles di timur laut. Ibu kota sekaligus kota terbesarnya adalah Moroni.
+Komoro, dengan nama resmi Uni Komoro (bahasa Komoro: Udzima wa Komori) hingga 2002 bernama Republik Islam Federal Komoro (bahasa Arab: جمهورية القمر الإتحادية الإسلامية) adalah sebuah negara kepulauan di Samudra Hindia. Komoro merupakan negara Arab terkecil kedua setelah Bahrain. Komoro berbatasan laut dengan Madagaskar dan Mayotte di tenggara, Tanzania di barat laut, Mozambik di barat, dan Seychelles di timur laut. Ibu kota sekaligus kota terbesarnya adalah Moroni.
 Agama mayoritas penduduk sekaligus agama resmi negara adalah Islam Sunni. Sebagai anggota Liga Arab, Komoro adalah satu-satunya negara di dunia Arab yang sepenuhnya berada di belahan Bumi selatan. Negara ini juga merupakan negara anggota dari Uni Afrika, Organisation internationale de la Francophonie, Organisasi Kerja Sama Islam, dan Komisi Samudra Hindia. Komoro memiliki tiga bahasa resmi: Komoro, Prancis, dan Arab.
 ## Etimologi
 Nama Komoro diambil dari kosakata Bahasa Arab yakni qamar (قمر) yang bermakna "bulan".
@@ -30,16 +30,16 @@ Pada Mei 2013, Persatuan Komoro dikenal karena mengajukan rujukan ke Kantor Keja
 Tingkat emigrasi pekerja terampil adalah sekitar 21,2% pada tahun 2000.
 ## Militer
 Angkatan Bersenjata Komoro terdiri dari pasukan kecil dan pasukan polisi beranggotakan 500 orang, serta pasukan pertahanan beranggotakan 500 orang. Perjanjian pertahanan dengan Prancis menyediakan sumber daya angkatan laut untuk perlindungan perairan teritorial, pelatihan personel militer Komoro, dan pengawasan udara. Prancis mempertahankan kehadiran beberapa perwira senior di Komoro atas permintaan pemerintah, serta pangkalan maritim kecil dan Detasemen Legiun Asing (DLEM) di Mayotte.
-Setelah pemerintah baru dilantik pada Mei–Juni 2011, misi ahli dari UNREC ( Lomé ) datang ke Komoro dan menghasilkan panduan untuk penjabaran kebijakan keamanan nasional, yang dibahas oleh berbagai pejabat, terutama otoritas pertahanan nasional dan lembaga masyarakat.
+Setelah pemerintah baru dilantik pada Mei–Juni 2011, misi ahli dari UNREC (Lomé) datang ke Komoro dan menghasilkan panduan untuk penjabaran kebijakan keamanan nasional, yang dibahas oleh berbagai pejabat, terutama otoritas pertahanan nasional dan lembaga masyarakat.
 ## Pembagian administratif
 ## Ekonomi
 ## Pariwisata
 Seperti dilansir oleh Newser pada 31 Maret 2013, komoro termasuk ke dalam 10 negara di dunia yang paling jarang dikunjungi oleh wisatawan asing. Pada tahun 2010 negara ini berhasil menarik sebanyak 15.000 wisatawan asing.
-Komoro dikenal dengan suasana yang tenang, terpencil dan bebas dari minuman keras, pulau-pulau di Komoro menawarkan liburan yang magis dan natural bagi wisatawan. Vegetasi di Pulau-pulau Komoro kaya dan beragam: 65% dari esensi parfum dunia berasal dari sini, diproses dari bunga ylang-ylang , melati, dan jeruk. Rempah-rempah, termasuk pala, cengkih, lada dan vanili, juga banyak ditemukan di kepulauan ini.
+Komoro dikenal dengan suasana yang tenang, terpencil dan bebas dari minuman keras, pulau-pulau di Komoro menawarkan liburan yang magis dan natural bagi wisatawan. Vegetasi di Pulau-pulau Komoro kaya dan beragam: 65% dari esensi parfum dunia berasal dari sini, diproses dari bunga ylang-ylang, melati, dan jeruk. Rempah-rempah, termasuk pala, cengkih, lada dan vanili, juga banyak ditemukan di kepulauan ini.
 Pulau-pulau di Komoro adalah pulau vulkanik dan dikelilingi oleh terumbu karang, dan wisata yang lebih menantang bisa mengunjungi puncak Gunung Kartala, sebuah gunung berapi aktif di Komoro Besar, atau menikmati berbagai macam olahraga air.
 ## Demografi
 Budaya Arab dan Islam sangat melekat di Komoro, bahasa Arab sendiri menjadi salah satu bahasa resmi dari tiga bahasa yang digunakan.
-Negara ini adalah anggota negara Liga Arab yang terselatan. Pada , (tidak termasuk Mayotte) Komoro adalah negara ketiga terkecil dari seluruh wilayah Afrika. Dan dengan jumlah penduduk diperkirakan 798.000, hal tersebut menjadikan Komoro sebagai negara Afrika keenam terkecil menurut populasi, meskipun Komoro memiliki kepadatan penduduk terpadat di Afrika.
+Negara ini adalah anggota negara Liga Arab yang terselatan. Pada, (tidak termasuk Mayotte) Komoro adalah negara ketiga terkecil dari seluruh wilayah Afrika. Dan dengan jumlah penduduk diperkirakan 798.000, hal tersebut menjadikan Komoro sebagai negara Afrika keenam terkecil menurut populasi, meskipun Komoro memiliki kepadatan penduduk terpadat di Afrika.
 Kepulauan ini terkenal dengan berbagai budaya dan sejarah, sebagai bangsa yang terbentuk di persimpangan benua, negara ini memiliki tiga bahasa resmi, yaitu: Bahasa Komoro (Shikomor), Bahasa Arab dan Bahasa Prancis, tetapi di Mayotte satu-satunya bahasa resmi yang digunakan hanyalah Bahasa Prancis.
 Sekitar separuh penduduk Komoro berada di bawah garis kemiskinan dengan pendapatan sekitar US $ 1,25 dalam sehari.
 ## Budaya

@@ -1,13 +1,13 @@
 ---
 title: Pieter van den Hoogenband
 category: Perenang putra Belanda
-summary: Pieter Cornelis Martijn van den Hoogenband ( ) adalah perenang putra Belanda dan peraih 3 gelar juara Olimpiade dan mantan pemegang rekor dunia nomor 100 m gaya bebas putra (47.84 detik).
-tags: perenang putra belanda, tokoh dari maastricht, alumni universitas maastricht, pieter, hoogenband
+summary: Pieter Cornelis Martijn van den Hoogenband adalah perenang putra Belanda dan peraih 3 gelar juara Olimpiade dan mantan pemegang rekor dunia nomor 100 m gaya bebas putra (47.84 detik).
+tags: tokoh dari maastricht, alumni universitas maastricht, pieter, hoogenband
 ---
 
-Pieter Cornelis Martijn van den Hoogenband ( ) adalah perenang putra Belanda dan peraih 3 gelar juara Olimpiade dan mantan pemegang rekor dunia nomor 100 m gaya bebas putra (47.84 detik).
+Pieter Cornelis Martijn van den Hoogenband adalah perenang putra Belanda dan peraih 3 gelar juara Olimpiade dan mantan pemegang rekor dunia nomor 100 m gaya bebas putra (47.84 detik).
 ## Awal kehidupan
-Ia adalah anak dari Cees-Rein van den Hoogenband dan Astrid Verver , perenang Belanda terdahulu di nomor 800 m gaya bebas peraih medali perak Kejuaraan Renang Eropa. Pieter tumbuh di Geldrop, di mana ia berenang untuk PSV Eindhoven. Ayahnya adalah tim dokter dengan tim sepak bola profesional di klub yang sama.
+Ia adalah anak dari Cees-Rein van den Hoogenband dan Astrid Verver, perenang Belanda terdahulu di nomor 800 m gaya bebas peraih medali perak Kejuaraan Renang Eropa. Pieter tumbuh di Geldrop, di mana ia berenang untuk PSV Eindhoven. Ayahnya adalah tim dokter dengan tim sepak bola profesional di klub yang sama.
 Perenang Rusia dan pemenang medali emas empat kali Alexander Popov adalah tokoh panutannya.
 ## Karier renang
 Tahun 1993, Pieter meraih sukses pertamanya, tampil di Hari Kejuaraan Olimpiade Remaja Eropa.

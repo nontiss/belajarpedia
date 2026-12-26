@@ -1,11 +1,11 @@
 ---
 title: Buku Hijau
 category: Buku tahun 1975
-summary: Buku Hijau ( ) adalah sebuah buku pendek yang menjelaskan filsafat politik diktator Libya Muammar Gaddafi. Buku tersebut pertama kali diterbitkan pada 1975.
-tags: buku tahun 1975, hijau
+summary: Buku Hijau adalah sebuah buku pendek yang menjelaskan filsafat politik diktator Libya Muammar Gaddafi. Buku tersebut pertama kali diterbitkan pada 1975.
+tags: hijau
 ---
 
-Buku Hijau ( ) adalah sebuah buku pendek yang menjelaskan filsafat politik diktator Libya Muammar Gaddafi. Buku tersebut pertama kali diterbitkan pada 1975. Buku tersebut "ditujukan untuk dibaca bagi semua orang." Buku tersebut dikatakan terinspirasi sebagian oleh Buku Merah Kecil ( Kutipan dari Ketua Mao Zedong ). Keduanya banyak didistribusikan di dalam dan luar negara asal mereka, dan "ditulis dalam gaya yang mudah dipahami dengan beberapa slogan mengenang."
+Buku Hijau adalah sebuah buku pendek yang menjelaskan filsafat politik diktator Libya Muammar Gaddafi. Buku tersebut pertama kali diterbitkan pada 1975. Buku tersebut "ditujukan untuk dibaca bagi semua orang." Buku tersebut dikatakan terinspirasi sebagian oleh Buku Merah Kecil (Kutipan dari Ketua Mao Zedong). Keduanya banyak didistribusikan di dalam dan luar negara asal mereka, dan "ditulis dalam gaya yang mudah dipahami dengan beberapa slogan mengenang."
 Terjemahan bahasa Inggrisnya diterbitkan oleh Lembaga Rakyat untuk Penerbitan, Distribusi, dan Periklanan, sebuah organ dari Komite Umum Rakyat Libya, dan edisi dwibahasa Inggris - Arab diterbitkan di London oleh Martin, Brian & O'Keeffe pada tahun 1976.
 Selama Perang Saudara Libya Pertama pada tahun 2011, di mana Gaddafi sendiri terbunuh, salinan buku tersebut dibakar oleh demonstran anti-Gaddafi.
 ## Pengaruh

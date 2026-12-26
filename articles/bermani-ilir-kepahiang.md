@@ -1,11 +1,11 @@
 ---
 title: Bermani Ilir, Kepahiang
 category: Artikel Proyek Ensiklopedia Kecamatan
-summary: Bermani Ilir atau dalam bahasa Rejang dikenal sebagai Bêmanêi Lot , adalah sebuah kecamatan di Kabupaten Kepahiang, Bengkulu, Indonesia.
-tags: artikel proyek ensiklopedia kecamatan, bermani, kepahiang
+summary: Bermani Ilir atau dalam bahasa Rejang dikenal sebagai Bêmanêi Lot, adalah sebuah kecamatan di Kabupaten Kepahiang, Bengkulu, Indonesia.
+tags: bermani, kepahiang
 ---
 
-Bermani Ilir atau dalam bahasa Rejang dikenal sebagai Bêmanêi Lot , adalah sebuah kecamatan di Kabupaten Kepahiang, Bengkulu, Indonesia. Kecamatan ini mewarisi nama dan sebagian wilayah dari salah satu marga Rejang yang berada di wilayah Lembah Musi, yaitu Marga Bermani Ilir.
+Bermani Ilir atau dalam bahasa Rejang dikenal sebagai Bêmanêi Lot, adalah sebuah kecamatan di Kabupaten Kepahiang, Bengkulu, Indonesia. Kecamatan ini mewarisi nama dan sebagian wilayah dari salah satu marga Rejang yang berada di wilayah Lembah Musi, yaitu Marga Bermani Ilir.
 ## Kondisi wilayah
 ## Geografi
 Bermani Ilir adalah kecamatan terkurung daratan. Semua wilayahnya berada di pedalaman dan jauh dari pesisir. Dengan luas 163,91 km2, atau setara dengan 24,65% luas keseluruhan Kabupaten Kepahiang, Bermani Ilir merupakan kecamatan paling luas. Wilayahnya terdiri dari kawasan lereng dan hamparan, dengan ketinggian rata-rata 400 mdpl. Bukit Menyan (801 mdpl), Air Raman (580 mdpl), dan Langgar Jaya (574 mdpl) adalah desa-desa dengan ketinggian rata-rata tertinggi. Sementara Kembang Seri (334 mdpl), Talang Pito (339 mdpl), dan Pagar Agung (339 mdpl) adalah desa-desa dengan ketinggian rata-rata terendah. Kecamatan ini dilalui oleh Sungai Musi dan anak-anak sungainya.

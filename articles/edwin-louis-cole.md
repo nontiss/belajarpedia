@@ -2,11 +2,11 @@
 title: Edwin Louis Cole
 category: Tokoh Kristen Amerika Serikat
 summary: Edwin Louis Cole (lahir di Dallas, Texas pada tahun 1922, meninggal 27 Agustus 2002) adalah pendiri dari Christian Men's Network, sebuah organisasi religius interdenominasi Kristen yang secara khusus mendevosikan diri untuk menolong kaum pr
-tags: tokoh kristen amerika serikat, edwin, louis
+tags: edwin, louis
 ---
 
 Edwin Louis Cole (lahir di Dallas, Texas pada tahun 1922, meninggal 27 Agustus 2002) adalah pendiri dari Christian Men's Network, sebuah organisasi religius interdenominasi Kristen yang secara khusus mendevosikan diri untuk menolong kaum pria dan para ayah. Ia memublikasikan banyak buku dan mengkhotbahkan topik-topik yang berkaitan dengan pria dan agama.
-Ia banyak dikenal dengan sebutan Ed Cole .
+Ia banyak dikenal dengan sebutan Ed Cole.
 ## Kehidupan awal
 Setelah kelahirannya di Dallas, Cole tinggal dengan ibunya di Texas hingga berumur empat tahun, ketika Cole mengalami penyakit jengkering yang serius. Setelah mengetahui bahwa ia hanya dapat bertahan dengan udara laut dan matahari, ia dan ibunya Florence pindah ke Los Angeles, California.
 Di Los Angeles, Edwin berperan aktif di gereja Angelus Temple di bawah pimpinan Aimee Semple McPherson, dan sering tampil dalam khotbah-khotbah berilustrasi di gereja tersebut. Ia mengaku menyaksikan peristiwa-peristiwa ajaib selama masa Depresi Hebat di gereja itu dan di salah satu area kota Los Angeles, di mana ia memainkan trompet bersama sebuah tim kesaksian pinggir jalan.

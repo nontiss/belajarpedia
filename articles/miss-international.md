@@ -1,13 +1,13 @@
 ---
 title: Miss International
 category: Miss International
-summary: Miss International Beauty Pageant adalah kontes kecantikan internasional yang diseleranggarakan oleh International Cultural Association (Jepang: Shadanhojin Kokusai Bunka Kyokai ), sebuah perkumpulan berbadan hukum yang berbasis di Jepang.
-tags: miss international, kontes kecantikan, international
+summary: Miss International Beauty Pageant adalah kontes kecantikan internasional yang diseleranggarakan oleh International Cultural Association (Jepang: Shadanhojin Kokusai Bunka Kyokai), sebuah perkumpulan berbadan hukum yang berbasis di Jepang.
+tags: kontes kecantikan, international
 ---
 
-Miss International Beauty Pageant adalah kontes kecantikan internasional yang diseleranggarakan oleh International Cultural Association (Jepang: Shadanhojin Kokusai Bunka Kyokai ), sebuah perkumpulan berbadan hukum yang berbasis di Jepang.
+Miss International Beauty Pageant adalah kontes kecantikan internasional yang diseleranggarakan oleh International Cultural Association (Jepang: Shadanhojin Kokusai Bunka Kyokai), sebuah perkumpulan berbadan hukum yang berbasis di Jepang.
 Diadakan sejak 1960, kontes ini merupakan salah satu kontes kecantikan tertua di dunia yang masih berjalan. Dari jumlah negara peserta yang mencapai lebih dari 150 negara/teritorial, kontes ini juga merupakan salah satu kontes terbesar saat ini.
-Hingga , kontes ini telah diadakan sebanyak 61 kali dan edisi terkininya dimenangkan oleh Huỳnh Thị Thanh Thủy dari Vietnam.
+Hingga, kontes ini telah diadakan sebanyak 61 kali dan edisi terkininya dimenangkan oleh Huỳnh Thị Thanh Thủy dari Vietnam.
 ## Sejarah
 Miss International diadakan pertama kali pada 1960 di Long Beach, California, Amerika Serikat. Hingga setahun sebelumnya, kota ini merupakan tuan rumah tetap kontes Miss Universe. Kepindahan ajang tersebut ke Miami Beach, Florida mendorong Long Beach Beauty Congress Inc., perusahaan yang memproduksi Miss Universe sejak edisi perdananya, untuk membuat kontes sendiri.
 Pada 21 Agustus 1959, kontes baru yang dinamai International Beauty Congress secara resmi diumumkan ke publik. Penilaian kontestan dilakukan melalui sesi gaun malam dan kostum nasional serta sesi pidato. Edisi pertama kontes ini diselenggarakan pada 12 Agustus 1960. Diikuti 52 kontestan dari seluruh dunia, Stella Márquez Zawadski dari Kolombia tampil sebagai juara.

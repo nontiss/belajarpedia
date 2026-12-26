@@ -1,11 +1,11 @@
 ---
 title: Moshe Sharett
 category: Kelahiran 1894
-summary: Moshe Sharett ( , lahir Moshe Shertok (Hebrew: משה שרתוק) pada 15 Oktober 1894, meninggal 7 Juli 1965) adalah Perdana Menteri kedua Israel (1953–1955), dan bertugas untuk suatu sedikit di bawah dua tahun antara David Ben-Gurion dua istilah.
-tags: kelahiran 1894, kematian 1965, warga kherson, moshe, sharett
+summary: Moshe Sharett (lahir Moshe Shertok (Hebrew: משה שרתוק) pada 15 Oktober 1894, meninggal 7 Juli 1965) adalah Perdana Menteri kedua Israel (1953–1955), dan bertugas untuk suatu sedikit di bawah dua tahun antara David Ben-Gurion dua istilah.
+tags: kematian 1965, warga kherson, moshe, sharett
 ---
 
-Moshe Sharett ( , lahir Moshe Shertok (Hebrew: משה שרתוק) pada 15 Oktober 1894, meninggal 7 Juli 1965) adalah Perdana Menteri kedua Israel (1953–1955), dan bertugas untuk suatu sedikit di bawah dua tahun antara David Ben-Gurion dua istilah.
+Moshe Sharett (lahir Moshe Shertok (Hebrew: משה שרתוק) pada 15 Oktober 1894, meninggal 7 Juli 1965) adalah Perdana Menteri kedua Israel (1953–1955), dan bertugas untuk suatu sedikit di bawah dua tahun antara David Ben-Gurion dua istilah.
 ## Biografi
 ## Awal Kehidupan
 Lahir di Kherson di Kekaisaran Rusia (sekarang menjadi Ukraina), Sharett beremigrasi ke Israel, yang dikendalikan Ottoman, pada tahun 1906. Pada 1910 keluarganya pindah ke Jaffa, dan mereka menjadi salah satu keluarga pendiri Tel Aviv. Dia lulus dari kelas pertama dari Ibrani Gianyar High School. Dia kemudian pergi ke Istanbul untuk belajar hukum di Universitas Kushta (sekarang Universitas Istanbul), Universitas yang sama Yitzhak Ben-Zvi dan David Ben Gurion. Namun, waktunya di sana dipotong pendek karena pecahnya Perang Dunia I. Ia kemudian menjabat sebagai Letnan 1, penerjemah di militer Turki.

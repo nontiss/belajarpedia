@@ -2,7 +2,7 @@
 title: Pencernaan
 category: Sistem pencernaan
 summary: Pencernaan adalah sebuah proses metabolisme di mana suatu makhluk hidup memproses sebuah zat, dalam rangka untuk mengubah secara kimia atau mekanik sesuatu zat menjadi nutrisi.
-tags: sistem pencernaan, metabolisme, 1000 artikel penting wikipedia, pencernaan
+tags: metabolisme, pencernaan
 ---
 
 Pencernaan adalah sebuah proses metabolisme di mana suatu makhluk hidup memproses sebuah zat, dalam rangka untuk mengubah secara kimia atau mekanik sesuatu zat menjadi nutrisi. Pencernaan terjadi pada organisme multi sel, sel, dan tingkat sub-sel, biasanya pada hewan.

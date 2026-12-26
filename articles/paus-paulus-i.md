@@ -1,11 +1,11 @@
 ---
 title: Paus Paulus I
 category: Pemimpin agama Katolik
-summary: Paus Paulus I ( ; 700 28 Juni 767) adalah uskup Roma dan penguasa Negara Kepausan yang baru terbentuk sejak 29 Mei 757 hingga kematiannya pada 28 Juni 767.
-tags: pemimpin agama katolik, kematian 767, paus, paulus
+summary: Paus Paulus I (700 28 Juni 767) adalah uskup Roma dan penguasa Negara Kepausan yang baru terbentuk sejak 29 Mei 757 hingga kematiannya pada 28 Juni 767.
+tags: kematian 767, paus, paulus
 ---
 
-Paus Paulus I ( ; 700 28 Juni 767) adalah uskup Roma dan penguasa Negara Kepausan yang baru terbentuk sejak 29 Mei 757 hingga kematiannya pada 28 Juni 767. Ia pertama kali bertugas sebagai diakon di Roma dan sering dipekerjakan oleh kakaknya, Paus Stefanus II, dalam negosiasi dengan raja-raja Lombardia.
+Paus Paulus I (700 28 Juni 767) adalah uskup Roma dan penguasa Negara Kepausan yang baru terbentuk sejak 29 Mei 757 hingga kematiannya pada 28 Juni 767. Ia pertama kali bertugas sebagai diakon di Roma dan sering dipekerjakan oleh kakaknya, Paus Stefanus II, dalam negosiasi dengan raja-raja Lombardia.
 ## Kehidupan awal
 Paulus I dilahirkan di Roma sekitar tahun 700 Masehi, berasal dari keluarga Kristen yang saleh dan terhormat. Saudaranya, Stefanus II, juga menjadi paus sebelum dirinya. Paulus menerima pendidikan yang mendalam tentang Kitab Suci, hukum gerejawi, serta tradisi Kristen di biara Roma. Kepribadiannya yang lembut tetapi tegas dalam iman menjadikannya seorang pelayan Gereja yang dihormati sejak muda.
 ## Masa Kepausan

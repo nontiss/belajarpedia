@@ -1,11 +1,11 @@
 ---
 title: Usnisa Vijaya Dharani
 category: Buddhisme
-summary: Uṣṇīṣa Vijaya Dhāraṇī Sūtra (Sanskrit; ) adalah sebuah sutra Mahayana dari India. Sebuah judul bahasa Sanskerta alternatif dari .
-tags: buddhisme, mahayana, usnisa, vijaya, dharani
+summary: Uṣṇīṣa Vijaya Dhāraṇī Sūtra (Sanskrit) adalah sebuah sutra Mahayana dari India. Sebuah judul bahasa Sanskerta alternatif dari.
+tags: mahayana, usnisa, vijaya, dharani
 ---
 
-Uṣṇīṣa Vijaya Dhāraṇī Sūtra (Sanskrit; ) adalah sebuah sutra Mahayana dari India. Sebuah judul bahasa Sanskerta alternatif dari .
+Uṣṇīṣa Vijaya Dhāraṇī Sūtra (Sanskrit) adalah sebuah sutra Mahayana dari India. Sebuah judul bahasa Sanskerta alternatif dari.
 Sutra ini berisi khotbah Sang Buddha mengenai seorang putra dewa bernama Susthita yang seharusnya menjalani hukuman karma-nya akibat buah perbuatannya pada masa lalu, tetapi berkat "Usnisa Vijaya Dharani" menjadi terbebaskan. Sutra ini adalah versi terjemahan dari Guru Buddhapala pada zaman Dinasti Tang. Isi sutra tersebut adalah sebagai berikut:
 ## Sutra
 Demikianlah yang telah saya dengar, pada suatu waktu, Sang Bhagavan Buddha yang menetap dalam kota Shravasti di Jetavana (Hutan Jeta), di Taman Anathapindika (Taman Dermawan untuk Yatim dan Tanpa Saudara), bersama dengan pengikut tetapnya yang semuanya berjumlah seribu dua ratus lima puluh bikkhu terpandang dan dua belas ribu Maha Bodhisattva Sangha.

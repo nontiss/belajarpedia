@@ -18,11 +18,11 @@ Area Metropolitan Surabaya adalah wilayah di Jawa Timur yang dikenal secara loka
 Daerah yang berpenduduk lebih dari 9 juta jiwa ini mayoritas berbicara Bahasa Jawa Surabaya dan dapat memahami bahasa Indonesia dengan baik, tetapi jarang ada yang memahami bahasa Inggris.
 ## Menuju ke sini
 ## Dengan pesawat
-Area Metropolitan Surabaya dilayani oleh Bandar Udara Internasional Juanda ( ) di Sidoarjo. Penerbangan internasional secara langsung dari Hongkong, Singapura, dan Kuala Lumpur ada setiap hari.
+Area Metropolitan Surabaya dilayani oleh Bandar Udara Internasional Juanda di Sidoarjo. Penerbangan internasional secara langsung dari Hongkong, Singapura, dan Kuala Lumpur ada setiap hari.
 ## Dengan kereta
 Operator kereta api nasional Kereta Api menjalankan beberapa kereta harian dari Jakarta dan beberapa kota lain di Jawa Timur, baik siang maupun malam.
 ## Dengan mobil
-Sebagian besar kota di Area Metropolitan Surabaya terhubung dengan beberapa kota besar di pulau Jawa, berkat Jalan tol Trans-Jawa .
+Sebagian besar kota di Area Metropolitan Surabaya terhubung dengan beberapa kota besar di pulau Jawa, berkat Jalan tol Trans-Jawa.
 Dari Pulau Madura dekatnya, pelancong dapat melintasi Jembatan Suramadu agar dapat melewati selat Madura secara gratis.
 ## Berkeliling
 ## Dengan kereta

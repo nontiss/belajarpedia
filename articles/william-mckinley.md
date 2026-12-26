@@ -1,11 +1,11 @@
 ---
 title: William McKinley
 category: Presiden Amerika Serikat
-summary: William McKinley ( ) adalah Presiden Amerika Serikat ke-25, menjabat pada 1897 hingga 1901.
-tags: presiden amerika serikat, gubernur ohio, tokoh yang dibunuh, william, mckinley
+summary: William McKinley adalah Presiden Amerika Serikat ke-25, menjabat pada 1897 hingga 1901.
+tags: gubernur ohio, tokoh yang dibunuh, william, mckinley
 ---
 
-William McKinley ( ) adalah Presiden Amerika Serikat ke-25, menjabat pada 1897 hingga 1901.
+William McKinley adalah Presiden Amerika Serikat ke-25, menjabat pada 1897 hingga 1901.
 Ia dibunuh oleh seorang anarkis bernama Leon Czolgosz. McKinley berasal dari partai Republik. Ia mula-mula didampingi oleh wakil presiden Garret A. Hobart dan lalu Theodore Roosevelt. Pada masa pemerintahannya, ia mengembangkan imperialisme Amerika dengan menguasai Hawaii dan Kuba.
 McKinley menjadi Presiden Amerika Serikat ketiga yang meninggal karena dibunuh yaitu Abraham Lincoln, James A. Garfield dan John F. Kennedy.
 ## Awal karier

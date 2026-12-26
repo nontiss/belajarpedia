@@ -1,11 +1,11 @@
 ---
 title: Cardcaptor Sakura
 category: Cardcaptor Sakura
-summary: Cardcaptor Sakura (Jepang : カードキャプターさくら Romanisasi : kādo kyaputā sakura ), juga dikenal Cardcaptor Sakura dan sering kali disingkat menjadi CCS , atau biasa disebut Sakura Si Penangkap Kartu , ialah manga dan anime karya CLAMP.Cardcaptor S
-tags: cardcaptor sakura, seri anime, seri anime tahun 1998, cardcaptor, sakura
+summary: Cardcaptor Sakura (Jepang: カードキャプターさくら Romanisasi: kādo kyaputā sakura), juga dikenal Cardcaptor Sakura dan sering kali disingkat menjadi CCS, atau biasa disebut Sakura Si Penangkap Kartu, ialah manga dan anime karya CLAMP.Cardcaptor S
+tags: seri anime, seri anime tahun 1998, cardcaptor, sakura
 ---
 
-Cardcaptor Sakura (Jepang : カードキャプターさくら Romanisasi : kādo kyaputā sakura ), juga dikenal Cardcaptor Sakura dan sering kali disingkat menjadi CCS , atau biasa disebut Sakura Si Penangkap Kartu , ialah manga dan anime karya CLAMP.Cardcaptor Sakura diterbitkan di Jepang oleh Kodansha dan dijadikan suatu serial oleh Nakayoshi. Serial tersebut terdiri dari dua belas volume. Serial itu memenangkan Seiun Award untuk kategori manga terbaik tahun 2001.
+Cardcaptor Sakura (Jepang: カードキャプターさくら Romanisasi: kādo kyaputā sakura), juga dikenal Cardcaptor Sakura dan sering kali disingkat menjadi CCS, atau biasa disebut Sakura Si Penangkap Kartu, ialah manga dan anime karya CLAMP.Cardcaptor Sakura diterbitkan di Jepang oleh Kodansha dan dijadikan suatu serial oleh Nakayoshi. Serial tersebut terdiri dari dua belas volume. Serial itu memenangkan Seiun Award untuk kategori manga terbaik tahun 2001.
 Seri anime di televisi (1998–2000) diadaptasi dari manga, terdiri dari 70 episode berdurasi 30 menit (yang dibagi dalam tiga season), dua film dijadikan layar lebar, dan beberapa edisi spesial. Season kedua dari serial TV menjuarai penghargaan Animage Anime Grand Prix pada tahun 1999.
 Untuk wilayah penyiaran Amerika Utara dan Inggris, anime ini diberi label Cardcaptors dengan perbedaan jumlah dan susunan episode. Serial Cardcaptors diproduksi oleh Nelvana yang disiarkan di negara-negara yang menggunakan percakapan Bahasa Inggris. Suatu pemeriksaan penerjemahan Bahasa Inggris menyatakan Cardcaptor Sakura disiarkan dengan judul aslinya dalam jaringan berbahasa Inggris oleh jaringan televisi anime, Animax. Cardcaptor Sakura juga telah diresmikan di berbagai negara dalam bahasanya masing-masing dan judul tambahannya dalam DVD dari judul aslinya. Di Indonesia anime ini pernah ditayangkan di TPI (sekarang MNCTV), RCTI dan INTV (sekarang MYTV).
 Sebagai kemajuan serial, ada suatu pola khayalan dan mimpi yang tidak biasa. Seperti Magic Knight Rayearth, salah satu karya Clamp sebelumnya, Cardcaptor Sakura adalah corak baru dalam aliran lama. Karakter dalam Carcaptor Sakura juga dimunculkan dalam serial manga Clamp terbaru, Tsubasa: Reservoir Chronicle, yang juga telah diadaptasi dalam anime.
@@ -43,11 +43,11 @@ Ibu Tomoyo, sekaligus saudara dari Nadeshiko Amamiya ibu Sakura. Hal itu diketah
 ## Meilin Li
 Sepupu dari Syaoran yang juga berasal dari hongkong. Ia karakter yang hanya muncul dalam anime. Ia menyukai Syaoran.
 ## Musik
-Opening :
+Opening:
 - Catch You Catch Me (season 1), oleh: Gumi
 - Tobira wo Akete (season 2), oleh: ANZA
 - PURACHINA (season 3), oleh: Maaya Sakamoto
-Ending :
+Ending:
 - Groovy! (season 1), oleh: Kami Hirose
 - Honey (season 2), oleh: Chihiro
 - Fruits Candy (season 3), oleh: Megumi Kojima

@@ -2,10 +2,10 @@
 title: Bandar Udara Internasional La Aurora
 category: Bandar udara di Guatemala
 summary: Bandar Udara Internasional La Aurora adalah bandar udara yang melayani kota Guatemala City, Guatemala. Lokasinya sekitar 6 km sebelah selatan dari pusat kota Guatemala City dan 25 km dari Antigua.
-tags: bandar udara di guatemala, bandar, udara, internasional
+tags: bandar, udara, internasional
 ---
 
-Bandar Udara Internasional La Aurora adalah bandar udara yang melayani kota Guatemala City, Guatemala. Lokasinya sekitar 6 km sebelah selatan dari pusat kota Guatemala City dan 25 km dari Antigua. Bandara ini dioperasikan oleh Dirección General de Aeronáutica Civil .
+Bandar Udara Internasional La Aurora adalah bandar udara yang melayani kota Guatemala City, Guatemala. Lokasinya sekitar 6 km sebelah selatan dari pusat kota Guatemala City dan 25 km dari Antigua. Bandara ini dioperasikan oleh Dirección General de Aeronáutica Civil.
 Bandar Udara Internasional La Aurora sedang dalam pengerjaan ekspansi dan modernisasi besar-besaran. Bandara ini sekarang mampu untuk menerima penerbangan dalam jumlah lebih besar dan pesawat yang lebih besar. Bandara ini sekarang menyediakan fasilitas kualitas tinggi bagi pengguna pesawat. Terminal lama telah direnovasi dengan mempertahankan rancangan lama. Sebagian bangunan terlah dihancurkan dan diperluas oleh terminal berdinding kaca di bagian utara, yang mampu menerima hingga 22 pesawat. Bagian terbesar proyek ini telah diselesaikan pada Desember 2008. Bandara saat ini memiliki dua terminal: Tengah dan Utara.
 Bandar Udara Internasional La Aurora merupakan bandar udara ketiga tersibuk di Amerika Tengah dalam hal lalu lintas penumpang, yang hanya dikalahka oleh Bandar Udara Internasional Tocumen di Panama dan Bandar Udara Internasional Juan Santamaría di Kosta Rika. Pada bulan Juni 2007 bandara ini memperoleh sertifikasi Kategori I dari FAA.
 ## Insfrastruktur dan berita
@@ -18,7 +18,7 @@ Operasi kargo ditangani di sebelah bangunan terminal penumpang oleh COMBEX-IM at
 ## Maskapai kargo
 ## Sejarah La Aurora
 ## Perang Dunia II
-Selama Perang Dunia II, bandara ini digunakan oleh Angkatan Darat Amerika Serikat, yang mempertahankan garis pantai Amerika Tengah dari kapal selam tentara Blok Poros. Personel Amerika pertama mulai tiba pada bulan Desember 1941. Selama masa pengunaan oleh Amerika, fasilitas militer bandara dikenal sebagai Pangkalan Udara Guatemala City . Unit penerbang yang ditugaskan di bandara ini adalah:
+Selama Perang Dunia II, bandara ini digunakan oleh Angkatan Darat Amerika Serikat, yang mempertahankan garis pantai Amerika Tengah dari kapal selam tentara Blok Poros. Personel Amerika pertama mulai tiba pada bulan Desember 1941. Selama masa pengunaan oleh Amerika, fasilitas militer bandara dikenal sebagai Pangkalan Udara Guatemala City. Unit penerbang yang ditugaskan di bandara ini adalah:
 - Skadron Tempur ke-51 (Dentasemen) (Grup Tempur 32), 2 Januari 1942-9 Maret 1943, (P-40 Warhawk)
 - Skadron Pembom ke-74 (Wing Penjelajah 40, Grup Pembom 6), 9 Januari 1942-7 April 1944 (B-18 Bolo, B-17 Flying Fortress)
 - Skadron Pembom ke-44 (Grup Pembom 40) 6 Juli 1942-4 Juni 1943, (B-18 Bolo)

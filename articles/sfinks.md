@@ -1,17 +1,17 @@
 ---
 title: Sfinks
 category: Mitologi Mesir
-summary: Sfinks (bahasa Inggris: sphinx ) adalah makhluk mitologis dengan kepala manusia, tubuh singa, dan sayap elang.
-tags: mitologi mesir, markah tanah, mesir kuno, sfinks
+summary: Sfinks (bahasa Inggris: sphinx) adalah makhluk mitologis dengan kepala manusia, tubuh singa, dan sayap elang.
+tags: markah tanah, mesir kuno, sfinks
 ---
 
-Sfinks (bahasa Inggris: sphinx ) adalah makhluk mitologis dengan kepala manusia, tubuh singa, dan sayap elang.
+Sfinks (bahasa Inggris: sphinx) adalah makhluk mitologis dengan kepala manusia, tubuh singa, dan sayap elang.
 Dalam tradisi Yunani, sphinx memiliki kepala seorang wanita, paha singa, dan sayap burung. Dia dimitoskan sebagai pengkhianat dan tidak kenal ampun, dan akan membunuh dan memakan mereka yang tidak bisa menjawab teka-tekinya. Versi mematikan dari sphinx ini muncul dalam mitos dan drama Oedipus.
-Tidak seperti sphinx Yunani, yang adalah seorang wanita, sphinx Mesir biasanya tampil sebagai seorang pria ( androsfiinks (bahasa Yunani Kuno: ανδρόσφιγξ)). Selain itu, sphinx Mesir dipandang baik hati tetapi juga memiliki kekuatan dahsyat yang mirip dengan versi Yunani yang jahat. Keduanya dianggap sebagai penjaga dan sering mengapit pintu masuk ke kuil-kuil.
+Tidak seperti sphinx Yunani, yang adalah seorang wanita, sphinx Mesir biasanya tampil sebagai seorang pria (androsfiinks (bahasa Yunani Kuno: ανδρόσφιγξ)). Selain itu, sphinx Mesir dipandang baik hati tetapi juga memiliki kekuatan dahsyat yang mirip dengan versi Yunani yang jahat. Keduanya dianggap sebagai penjaga dan sering mengapit pintu masuk ke kuil-kuil.
 Dalam seni dekoratif Eropa, sphinx menikmati kebangkitan besar selama Renaisans. Nantinya, gambar sphinx, yang awalnya sangat mirip dengan konsep Mesir Kuno yang asli, diekspor ke dalam banyak budaya lain, meskipun sering ditafsirkan secara sangat berbeda karena terjemahan deskripsi aslinya, dan melalui evolusi konsep dalam kaitannya dengan tradisi budaya lainnya.
 Penggambaran Sphinx umumnya dikaitkan dengan struktur arsitektur seperti makam kerajaan atau kuil keagamaan.
 ## Mesir
-Sfinks terbesar dan paling terkenal adalah Sphinx Agung Giza, terletak di Dataran Tinggi Giza yang berbatasan dengan Piramida Agung Giza di tepi barat Sungai Nil dan menghadap ke timur, koordinatnya yaitu: ( ). Sfinks terletak di tenggara piramida, Sementara tanggal konstruksinya tidak diketahui secara pasti, konsensus umum di antara para ahli egyptologi adalah bahwa kepala Sfinks Agung memiliki kemiripan dengan firaun Khafra, sementara sekelompok minoritas ahli geologi abad ke-20 mengklaim bukti erosi air di dalam dan sekitar selungkup Sfinks yang akan membuktikan bahwa Sfinks mendahului Khafra, tetapi yang memiliki sedikit dukungan di antara para ahli Mesir Kuno.
+Sfinks terbesar dan paling terkenal adalah Sphinx Agung Giza, terletak di Dataran Tinggi Giza yang berbatasan dengan Piramida Agung Giza di tepi barat Sungai Nil dan menghadap ke timur, koordinatnya yaitu:. Sfinks terletak di tenggara piramida, Sementara tanggal konstruksinya tidak diketahui secara pasti, konsensus umum di antara para ahli egyptologi adalah bahwa kepala Sfinks Agung memiliki kemiripan dengan firaun Khafra, sementara sekelompok minoritas ahli geologi abad ke-20 mengklaim bukti erosi air di dalam dan sekitar selungkup Sfinks yang akan membuktikan bahwa Sfinks mendahului Khafra, tetapi yang memiliki sedikit dukungan di antara para ahli Mesir Kuno.
 Apa nama pembangun mereka untuk patung-patung ini tidak diketahui. Di situs Great Sphinx, 1400 SM. prasasti pada prasasti milik dinasti ke-18 firaun Thutmose IV mencantumkan nama-nama dari tiga aspek dewa matahari setempat pada periode itu, Khepera – Rê-Atum. Banyak firaun memahat kepala mereka di atas patung penjaga agar makam mereka menunjukkan hubungan dekat mereka dengan dewa matahari yang kuat, Sekhmet, seekor singa betina. Selain Sphinx Agung, sphinx Mesir terkenal lainnya termasuk satu yang membawa kepala firaun Hatshepsut, dengan rupa-rupanya diukir di granit, yang sekarang di Museum Seni Metropolitan di New York, dan sphinx pualam dari Memphis, Memphis, Mesir, saat ini terletak di dalam museum terbuka di situs itu. Tema ini diperluas untuk membentuk jalan besar sphinx penjaga yang melapisi pendekatan ke makam dan kuil serta melayani sebagai rincian di atas tiang tangga menuju kompleks yang sangat megah. Sembilan ratus sphinx dengan kepala domba jantan, mewakili Amon, dibangun di Thebes, dengan fondasi yang kuat.
 ## Selatan dan tenggara asia
 Makhluk mitologis gabungan dengan tubuh singa dan kepala manusia hadir dalam tradisi, mitologi, dan seni Asia Selatan dan Tenggara. Bervariasi dikenal sebagai purushamriga (bahasa Sanskerta, "manusia-binatang"), purushamirugam (bahasa Tamil, "manusia-binatang"), naravirala (bahasa Sansekerta, "manusia-kucing") di India, atau sebagai nara-simha (bahasa Sanskerta, "manusia-singa" ") di Sri Lanka, manusiha atau manuthiha (Pali," man-lion ") di Myanmar, dan norasingh (dari Pali," man-lion ", variasi dari bahasa Sanskerta" nara-simha ") atau thep norasingh (" man " -lion dewa "), atau nora nair di Thailand. Meskipun, seperti "nara-simha", ia memiliki kepala singa dan tubuh manusia.
@@ -28,8 +28,8 @@ Sebagai lambang Masonik, sfinks telah diadopsi sebagai simbol misteri, dan karen
 dogma tertentu
 ## Galeri
 ## Bacaan tambahan
-- Clay, Jenny Strauss, Hesiod's Cosmos , Cambridge University Press, 2003. .
-- Stewart, Desmond. Pyramids and the Sphinx. [S.l.]: Newsweek , U.S., 72. Print.
-- Kallich, Martin. "Oedipus and the Sphinx." Oedipus: Myth and Drama . N.p.: Western, 1968. N. pag. Print.
+- Clay, Jenny Strauss, Hesiod's Cosmos, Cambridge University Press, 2003..
+- Stewart, Desmond. Pyramids and the Sphinx. [S.l.]: Newsweek, U.S., 72. Print.
+- Kallich, Martin. "Oedipus and the Sphinx." Oedipus: Myth and Drama. N.p.: Western, 1968. N. pag. Print.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sfinks

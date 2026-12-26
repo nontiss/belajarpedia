@@ -2,17 +2,17 @@
 title: Brookline, Massachusetts
 category: Kota di Massachusetts
 summary: Brookline ialah sebuah kota kecil di Norfolk County, Massachusetts, Amerika Serikat.
-tags: kota di massachusetts, brookline, massachusetts
+tags: brookline, massachusetts
 ---
 
 Brookline ialah sebuah kota kecil di Norfolk County, Massachusetts, Amerika Serikat. Berbatasan dengan Newton (bagian Middlesex County) di barat daya dan Boston (bagian Suffolk County) selain itu, maka tak sebenarnya berdampingan dengan bagian lain dari Norfolk County. Dari sensus 2000, penduduk kota ini ialah 57.107.
 ## Pemerintahan
-Brookline diperintah oleh representative (elected) Town Meeting dan 5 orang Board of Selectmen .
+Brookline diperintah oleh representative (elected) Town Meeting dan 5 orang Board of Selectmen.
 ## Sejarah
 Pertama kali ditinggali pada awal 1600-an sebagai bagian Boston, Massachusetts yang dikenal sebagai dusun kecil Sungai Muddy, Brookline dimasukkan sebagai kota merdeka pada 1705.
 Presiden John F. Kennedy dilahirkan di sini. Juga merupakan tempat tinggal Frederick Law Olmsted, arsitek lanskap AS yang berpengaruh, 60 menit patung Mike Wallace, Michael Dukakis, mantan Gubernur Massachusetts dan kandidat kepemimpinan Democrat pada 1988, Conan O'Brien tuan rumah talk show TV, komentator TV Barbara Walters, Manajer Umum Boston Red Sox Theo Epstein, dan pemilik New England Patriots Robert Kraft. Wallace, Dukakis, Epstein, O'Brien and Kraft seluruhnya mengikuti Sekolah Tinggi Brookline.
-The Country Club , klub olahraga eksklusif di sini, menyatakan menjadi klub pribadi pertama di AS yang dibentuk semata-mata untuk kegiatan di alam terbuka. Paling terkenal karena klub golf; salah satu 5 klub yang membentuk Asosiasi Golf AS, dan telah menuanrumahi U.S. Open 3 kali dan Ryder Cup sekali.
-Brookline juga tempat beradanya Hellenic College dan Holy Cross Greek Orthodox School of Theology .
+The Country Club, klub olahraga eksklusif di sini, menyatakan menjadi klub pribadi pertama di AS yang dibentuk semata-mata untuk kegiatan di alam terbuka. Paling terkenal karena klub golf; salah satu 5 klub yang membentuk Asosiasi Golf AS, dan telah menuanrumahi U.S. Open 3 kali dan Ryder Cup sekali.
+Brookline juga tempat beradanya Hellenic College dan Holy Cross Greek Orthodox School of Theology.
 ## Geografi
 Brookline terletak di 42°19'50" Utara, 71°8'1" Barat (42.330664, -71.13364).
 Menurut Biro Sensus AS, kota ini memiliki total area 17,7 km2 (6,8 mi2). 17,6 km2 (6,8 mi2) tanah dan 0,1 km2 (0,04 mi2) air. Area total ialah 0,44% air.

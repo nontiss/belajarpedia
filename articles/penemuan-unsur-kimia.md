@@ -2,7 +2,7 @@
 title: Penemuan unsur kimia
 category: Unsur kimia
 summary: Penemuan unsur-unsur kimia yang dikenal hingga saat ini merupakan salah satu proses terpenting dan terpanjang dalam sejarah ilmu pengetahuan, dan proses tersebut masih terus berlangsung sampai sekarang.
-tags: unsur kimia, penemuan, unsur, kimia
+tags: penemuan, unsur, kimia
 ---
 
 Penemuan unsur-unsur kimia yang dikenal hingga saat ini merupakan salah satu proses terpenting dan terpanjang dalam sejarah ilmu pengetahuan, dan proses tersebut masih terus berlangsung sampai sekarang. Daftar 118 unsur kimia ini disusun secara kronologis, di mana unsur-unsur umumnya dicantumkan berdasarkan urutan waktu ketika pertama kali diidentifikasi sebagai unsur murni. Namun, untuk beberapa unsur, waktu penemuannya tidak dapat ditentukan secara pasti karena sebagian sudah dikenal sejak zaman kuno.

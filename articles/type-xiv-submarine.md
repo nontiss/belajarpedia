@@ -2,15 +2,15 @@
 title: Type XIV submarine
 category: German Type XIV submarines
 summary: The Type XIV U-boat was designed to supply other U-boats, being the only submarine tenders built which were not surface ships. It was nicknamed in German the " Milchkuh/Milchkühe (pl.) " (English: milk cow).
-tags: german type xiv submarines, submarine classes, world war ii submarines of germany, submarine
+tags: submarine classes, world war ii submarines of germany, submarine
 ---
 
 The Type XIV U-boat was designed to supply other U-boats, being the only submarine tenders built which were not surface ships. It was nicknamed in German the " Milchkuh/Milchkühe (pl.) " (English: milk cow).
 ## Design
-The Type XIV was based on the Type IXD long-range U-boat design, but with a shorter and deeper hull. The boats had a displacement of when at the surface and while submerged. The U-boats had a total length of , a pressure hull length of , a beam of , a height of , and a draught of .
-The Type XIV received the same powerplants as the Type VIIC : two Germaniawerft F46 supercharged four-stroke, six-cylinder diesel engines producing a total of for use while surfaced, two Siemens-Schuckert 2 GU 345/38-8 double-acting electric motors producing a total of for use while submerged. They had two shafts and two propellers.
-Since the cargo of Type XIV was mainly lightweight fuel, it was possible to assign more weight to the pressure hull, and instead of the usual thick steel, was used which resulted in a higher maximum diving depth of .
-The submarines had a maximum surface speed of and a maximum submerged speed of . When submerged, the boats could operate for at ; when surfaced, they could travel at . The boats were not fitted with torpedo tubes nor deck guns. The only armament carried was for defense, consisting of two SK C/30 anti-aircraft guns with 2500 rounds as well as a C/30 gun with 3,000 rounds. The boats had a complement of fifty-three.
+The Type XIV was based on the Type IXD long-range U-boat design, but with a shorter and deeper hull. The boats had a displacement of when at the surface and while submerged. The U-boats had a total length of, a pressure hull length of, a beam of, a height of, and a draught of.
+The Type XIV received the same powerplants as the Type VIIC: two Germaniawerft F46 supercharged four-stroke, six-cylinder diesel engines producing a total of for use while surfaced, two Siemens-Schuckert 2 GU 345/38-8 double-acting electric motors producing a total of for use while submerged. They had two shafts and two propellers.
+Since the cargo of Type XIV was mainly lightweight fuel, it was possible to assign more weight to the pressure hull, and instead of the usual thick steel, was used which resulted in a higher maximum diving depth of.
+The submarines had a maximum surface speed of and a maximum submerged speed of. When submerged, the boats could operate for at; when surfaced, they could travel at. The boats were not fitted with torpedo tubes nor deck guns. The only armament carried was for defense, consisting of two SK C/30 anti-aircraft guns with 2500 rounds as well as a C/30 gun with 3,000 rounds. The boats had a complement of fifty-three.
 ## Operation
 Due to its large size, the Type XIV could resupply other boats with of fuel, of motor oil, four torpedoes, and fresh food that was preserved in refrigerator units. In addition, the boats were equipped with a small bakery in order to provide the luxury of fresh bread for crews being resupplied. The Type XIV also had a doctor and medical facility for injured sailors, and even had a two-man brig to imprison sailors awaiting discipline back at home. Type IXC boats otherwise only carried 12 weeks of food supplies, and a Type VIIC U-boat carried about 114 tons of diesel fuel.
 Cargo was transported by means of a inflatable boat and portable cranes. The flat main deck with cargo hatches and davits was designed in theory to facilitate the transfer of bulk supplies, however its low freeboard made this work extremely hazardous in typical North Atlantic swells that made the deck awash, so often supplies had to be hand-lifted through the smaller but drier conning tower hatches to avoid flooding the boat. Resupply and refueling operations often took hours, putting both the milk cow and the submarine it was servicing at risk.
@@ -20,7 +20,7 @@ The milk cows were priority targets for Allied forces, as sinking one milk cow w
 ## Losses during 1943
 On 24 July, U-tanker was destroyed two days out of Bordeaux. On 30 July, three U-boats, two of them Type XIVs, were attacked and destroyed by aircraft of the RAF and ships of Frederick Walker's 2nd Support Group. On 4 August, was sunk south of Iceland.
 ## List of Type XIV submarines
-Fourteen planned Type XIVs were cancelled; U-491 , U-492 , U-493 were about 75 per cent complete when work was stopped in 1944. The other eleven boats had not been laid down when they were cancelled on 27 May 1944. On that same day Karl Dönitz stopped construction on the Type XX U-boats, large transport boats that would not have been ready until mid-1945.
+Fourteen planned Type XIVs were cancelled; U-491, U-492, U-493 were about 75 per cent complete when work was stopped in 1944. The other eleven boats had not been laid down when they were cancelled on 27 May 1944. On that same day Karl Dönitz stopped construction on the Type XX U-boats, large transport boats that would not have been ready until mid-1945.
 ## Citations
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Type_XIV_submarine

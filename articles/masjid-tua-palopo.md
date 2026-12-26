@@ -2,15 +2,15 @@
 title: Masjid Tua Palopo
 category: Masjid di Kota Palopo
 summary: Masjid Jami Tua Palopo merupakan masjid peninggalan Kerajaan Luwu yang berlokasi di Kota Palopo, Sulawesi Selatan.
-tags: masjid di kota palopo, monumen di sulawesi selatan, cagar budaya di sulawesi selatan, masjid, palopo
+tags: monumen di sulawesi selatan, cagar budaya di sulawesi selatan, masjid, palopo
 ---
 
 Masjid Jami Tua Palopo merupakan masjid peninggalan Kerajaan Luwu yang berlokasi di Kota Palopo, Sulawesi Selatan. Masjid ini didirikan oleh Raja Luwu yang bernama Datu Payung Luwu XVI Pati Pasaung Toampanangi Sultan Abdullah Matinroe pada tahun 1604 M. Masjid yang memiliki luas 15 m2 ini diberi nama Jami, yang berarti (Penyatu) dalam bahasa Arab, dan Tua, karena usianya yang sudah tua. Sedangkan nama Palopo diambil dari kata dalam bahasa Bugis dan Luwu yang memiliki dua arti, yaitu: pertama, penganan yang terbuat dari campuran nasi ketan dan air gula; kedua, memasukkan pasak dalam lubang tiang bangunan. Kedua makna ini memiliki relasi dengan proses pembangunan Masjid Jami Tua Palopo ini.
 ## Arsitektur
 Bangunan masjid terletak di tepi jalan, tepatnya di sudut perempatan jalan. Tidak jauh dari masjid ini berdiri Istana Raja Luwu. Denah masjid Jami tua Palopo berbentuk bujur sangkar. Ukurannya yaitu 15 × 15 m, sedang ketebalan dinding mencapai 90,2 cm dan tinggi dinding 3 m dari permukaan tanah. Ukuran ketinggian seluruhnya dari permukaan tanah sampai ke puncak atap mencapai 10,80 m.
 Masjid menghadap ke timur, pintu masuk diapit oleh enam buah jendela dengan ukuran lebar 85 cm dan tinggi 117 cm. Setiap pintu pada bagian atasnya agak melengkung (setengah lingkaran) dan pada puncaknya di sebelah kanan dan kiri terdapat tonjolan dengan motif daun, sehingga bentuknya seperti pintu bersayap serta dihiasi dengan huruf Arab.
-Ketiga , unsur Hindu. Unsur ini terlihat pada denah masjid yang berbentuk segi empat yang dipengaruhi oleh konstruksi candi. Pada dinding bagian bawah, terdapat hiasan bunga lotus, mirip dengan hiasan di Candi Borobudur. Pada dinding bagian atas juga terdapat motif alur yang mirip dengan hiasan candi di Jawa.
-Keempat , unsur Islam. Unsur ini terlihat pada jendela masjid, yaitu terdapat lima terali besi yang berbentuk tegak, yang melambangkan jumlah Salat wajib dalam sehari semalam.
+Ketiga, unsur Hindu. Unsur ini terlihat pada denah masjid yang berbentuk segi empat yang dipengaruhi oleh konstruksi candi. Pada dinding bagian bawah, terdapat hiasan bunga lotus, mirip dengan hiasan di Candi Borobudur. Pada dinding bagian atas juga terdapat motif alur yang mirip dengan hiasan candi di Jawa.
+Keempat, unsur Islam. Unsur ini terlihat pada jendela masjid, yaitu terdapat lima terali besi yang berbentuk tegak, yang melambangkan jumlah Salat wajib dalam sehari semalam.
 ## Bangunan
 Ukuran bangunan utama Masjid Jami Tua Palopo yaitu 11,9 m x 11,9 m, tinggi 3,64 m, dengan tebal dinding 0,94 m yang terbuat dari batu cadas yang direkatkan dengan putih telur. Denahnya berbentuk segi empat yang agaknya dipengaruhi bentuk denah candi-candi di Jawa.
 Bentuk segi empat pada Masjid Jami Tua Palopo mengandung makna yang sama dengan bentuk segi empat pada bangunan pendopo atau candi candi, yakni mengandung makna filosofis dan fungsional. Yang pertama berarti bahwa bentuk geometri tersebut sebetulnya. Sedangkan, makna yang kedua melambangkan persamaan dan kesetaraan siapa saja yang berada di dalamnya.

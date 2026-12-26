@@ -2,7 +2,7 @@
 title: Kereta api Taksaka
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Taksaka merupakan layanan kereta api penumpang kelas eksekutif dan luxury yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui lintas selatan Pulau Jawa.
-tags: kereta api penumpang bernama di indonesia, kereta api eksekutif, kereta, taksaka
+tags: kereta api eksekutif, kereta, taksaka
 ---
 
 Kereta api Taksaka merupakan layanan kereta api penumpang kelas eksekutif dan luxury yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui lintas selatan Pulau Jawa. Kereta api ini beroperasi sebanyak tiga kali perjalanan dengan menempuh jarak 512 km dalam waktu sekitar 6 jam 8 menit. Kereta api Taksaka merupakan kereta api eksekutif non-Argo dengan waktu tempuh tercepat pada rute – setelah mengalami pemangkasan jumlah stasiun perhentian.
@@ -17,7 +17,7 @@ Menyusul kereta api unggulan Daerah Operasi VI Yogyakarta, Argo Lawu dan Argo Dw
 ## Stasiun pemberhentian
 Menurut Gapeka 2025 yang dirilis 1 Februari 2025, berikut ini adalah stasiun kereta api dilayani oleh kereta api Taksaka.
 ## Insiden
-Pada 25 September 2024 dini hari, kereta api Taksaka (KA 70) relasi – menabrak sebuah truk molen di perlintasan sebidang antara stasiun dan , Kabupaten Bantul, DI Yogyakarta. Insiden ini menyebabkan kerusakan pada bagian depan lokomotif CC206 dan 1 kereta penumpang kelas eksekutif. Tidak ada korban jiwa atas insiden tersebut, tetapi masinis dan asisten masinis kereta api Taksaka mengalami luka-luka.
+Pada 25 September 2024 dini hari, kereta api Taksaka (KA 70) relasi – menabrak sebuah truk molen di perlintasan sebidang antara stasiun dan, Kabupaten Bantul, DI Yogyakarta. Insiden ini menyebabkan kerusakan pada bagian depan lokomotif CC206 dan 1 kereta penumpang kelas eksekutif. Tidak ada korban jiwa atas insiden tersebut, tetapi masinis dan asisten masinis kereta api Taksaka mengalami luka-luka.
 ## Galeri
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kereta_api_Taksaka

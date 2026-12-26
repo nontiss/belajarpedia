@@ -1,13 +1,13 @@
 ---
 title: Willy Midel Yoseph
 category: Alumni Universitas Lambung Mangkurat
-summary: Willy Midel Yoseph ( ) adalah seorang politikus Indonesia. Saat ini ia menjabat sebagai Anggota DPR-RI sejak 2019 mewakili daerah pemilihan Kalimantan Tengah.
-tags: alumni universitas lambung mangkurat, alumni ppm school of management, tokoh dayak, willy, midel
+summary: Willy Midel Yoseph adalah seorang politikus Indonesia. Saat ini ia menjabat sebagai Anggota DPR-RI sejak 2019 mewakili daerah pemilihan Kalimantan Tengah.
+tags: alumni ppm school of management, tokoh dayak, willy, midel
 ---
 
-Willy Midel Yoseph ( ) adalah seorang politikus Indonesia. Saat ini ia menjabat sebagai Anggota DPR-RI sejak 2019 mewakili daerah pemilihan Kalimantan Tengah. Ia sebelumnya menjabat Bupati Murung Raya dari 2003 hingga 2013, dengan penunjukan langsung pada periode pertama (2003–2008) berpasangan dengan Abdul Thalib, dan memenangi pilkada Murung Raya pada periode kedua (2008–2013) berpasangan bersama wakil bupati Nuryakin.
+Willy Midel Yoseph adalah seorang politikus Indonesia. Saat ini ia menjabat sebagai Anggota DPR-RI sejak 2019 mewakili daerah pemilihan Kalimantan Tengah. Ia sebelumnya menjabat Bupati Murung Raya dari 2003 hingga 2013, dengan penunjukan langsung pada periode pertama (2003–2008) berpasangan dengan Abdul Thalib, dan memenangi pilkada Murung Raya pada periode kedua (2008–2013) berpasangan bersama wakil bupati Nuryakin.
 ## Kehidupan awal
-Ayahnya bernama Midel Yoseph yang merupakan mantan Anggota DPRD Kabupaten Barito Utara beberapa periode dan Pensiunan PNS dan ibunya bernama Liana Lawing (Dayak Siang). Willy merupakan anak ke 5 dari 11 bersaudara, sejak kecil ia dibesarkan dalam lingkungan Adat Istiadat Suku Dayak Siang sehingga melahirkan kepribadian yang sangat kental dengan adat istiadat Tana Malai Tolung Lingu . Willy fasih berbahasa daerah Murung Raya seperti: Bahasa Siang, Ot Danum, Dayak siang murung, Bakumpai, Banjar, Kutak Dayak Ngaju, Kahayan dan Kapuas.
+Ayahnya bernama Midel Yoseph yang merupakan mantan Anggota DPRD Kabupaten Barito Utara beberapa periode dan Pensiunan PNS dan ibunya bernama Liana Lawing (Dayak Siang). Willy merupakan anak ke 5 dari 11 bersaudara, sejak kecil ia dibesarkan dalam lingkungan Adat Istiadat Suku Dayak Siang sehingga melahirkan kepribadian yang sangat kental dengan adat istiadat Tana Malai Tolung Lingu. Willy fasih berbahasa daerah Murung Raya seperti: Bahasa Siang, Ot Danum, Dayak siang murung, Bakumpai, Banjar, Kutak Dayak Ngaju, Kahayan dan Kapuas.
 Pernikahannya dengan istri pertama Yanita dan istri kedua Netty Susanto dikaruniai empat orang putra dan putri, yaitu:
 - Billa Aura Jelitha, lahir di Jakarta, anak dari Yanita M
 - Purca Rio Willy Yoseph, lahir di Jakarta

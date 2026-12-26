@@ -2,7 +2,7 @@
 title: Rengat, Indragiri Hulu
 category: Ibu kota kabupaten di Riau
 summary: Rengat (رڠت) adalah sebuah wilayah Kecamatan dan sekaligus sebagai ibu kota dari Kabupaten Indragiri Hulu, provinsi Riau, Indonesia. Kecamatan Rengat dilalui Sungai Indragiri. Penduduk asli daerah ini adalah Suku Melayu.
-tags: ibu kota kabupaten di riau, pembantaian, perang kemerdekaan indonesia, rengat, indragiri
+tags: pembantaian, perang kemerdekaan indonesia, rengat, indragiri
 ---
 
 Rengat (رڠت) adalah sebuah wilayah Kecamatan dan sekaligus sebagai ibu kota dari Kabupaten Indragiri Hulu, provinsi Riau, Indonesia. Kecamatan Rengat dilalui Sungai Indragiri. Penduduk asli daerah ini adalah Suku Melayu. Di Rengat juga terdapat sebuah tugu dibangun mengenang kepahlawanan seorang bupati yang bernama Tulus (yang juga ayah kandung seorang sastrawan terkenal Chairil Anwar), pada masa Agresi Militer II Belanda ke Indonesia.

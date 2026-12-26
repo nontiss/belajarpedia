@@ -1,13 +1,13 @@
 ---
 title: Burisrawa
 category: Tokoh Mahabharata
-summary: Burisrawa adalah seorang tokoh wiracarita Mahabharata . Ia merupakan seorang pangeran dari Kerajaan Bahlika, putra Somadata, dan masih memiliki hubungan keluarga dengan keluarga Pandawa dan Korawa di kerajaan Kuru.
-tags: tokoh mahabharata, burisrawa
+summary: Burisrawa adalah seorang tokoh wiracarita Mahabharata. Ia merupakan seorang pangeran dari Kerajaan Bahlika, putra Somadata, dan masih memiliki hubungan keluarga dengan keluarga Pandawa dan Korawa di kerajaan Kuru.
+tags: burisrawa
 ---
 
-Burisrawa adalah seorang tokoh wiracarita Mahabharata . Ia merupakan seorang pangeran dari Kerajaan Bahlika, putra Somadata, dan masih memiliki hubungan keluarga dengan keluarga Pandawa dan Korawa di kerajaan Kuru. Ia menjadi sekutu para Korawa dalam perang Baratayuda. Ia gugur di tangan Satyaki, sekutu para Pandawa. Dalam pewayangan Jawa, tokoh Burisrawa disebut berasal dari Kerajaan Mandaraka.
+Burisrawa adalah seorang tokoh wiracarita Mahabharata. Ia merupakan seorang pangeran dari Kerajaan Bahlika, putra Somadata, dan masih memiliki hubungan keluarga dengan keluarga Pandawa dan Korawa di kerajaan Kuru. Ia menjadi sekutu para Korawa dalam perang Baratayuda. Ia gugur di tangan Satyaki, sekutu para Pandawa. Dalam pewayangan Jawa, tokoh Burisrawa disebut berasal dari Kerajaan Mandaraka.
 ## Keluarga
-Menurut versi Mahabharata , Burisrawa merupakan putra dari Somadata, Raja Bahlika. Somadatta sendiri merupakan keturunan Kerajaan Kuru, jadi ia masih kerabat para Korawa dan Pandawa. Somadata memiliki empat orang putra, yaitu Burisrawa, Buri, Sala, dan Saumadati. Namun, versi lain menyebut Saumadati sama dengan Burisrawa. Dalam perang Baratayuda, Somadata dan putra-putranya tewas di tangan Satyaki, kecuali Saumadatti yang tewas di tangan para Pancakumara.
+Menurut versi Mahabharata, Burisrawa merupakan putra dari Somadata, Raja Bahlika. Somadatta sendiri merupakan keturunan Kerajaan Kuru, jadi ia masih kerabat para Korawa dan Pandawa. Somadata memiliki empat orang putra, yaitu Burisrawa, Buri, Sala, dan Saumadati. Namun, versi lain menyebut Saumadati sama dengan Burisrawa. Dalam perang Baratayuda, Somadata dan putra-putranya tewas di tangan Satyaki, kecuali Saumadatti yang tewas di tangan para Pancakumara.
 Versi pewayangan Jawa menyebut Somadata dengan ejaan Somadenta, dan merupakan nama lain Salya raja Kerajaan Mandaraka. Maka, Burisrawa pun secara otomatis disebut sebagai putra Salya. Padahal, Somadata dan Salya dalam Mahabharata adalah dua tokoh yang berbeda.
 Salya versi Jawa menikah dengan Setyawati dan memiliki lima orang anak, yaitu Erawati, Surtikanti, Banowati, Burisrawa, dan Rukmarata. Ketiga putri Salya masing-masing menikah dengan Baladewa, Karna, dan Duryudana. Di antara kelima anak Salya, hanya Burisrawa yang memiliki wajah buruk seperti raksasa, sedangkan yang lainnya cantik dan tampan. Hal ini merupakan kutukan karena Salya semasa muda pernah membunuh mertuanya sendiri yang berwujud raksasa karena jijik. Mertuanya itu bernama Bagawan Bagaspati. Akibat dosa tersebut, salah satu anak Salya pun terlahir buruk rupa, yaitu Burisrawa.
 Burisrawa dalam pewayangan tidak tinggal di istana Mandaraka bersama ayah ibunya, melainkan menyendiri di Kasatriyan Madyapura. Hal ini karena saat masih bayi, Burisrawa diusir dari Mandaraka. Dimana dikemudian hari, Burisrawa diasuh oleh Kurawa. Hal ini juga penyebab awal mula Burisrawa menjadi setia dengan para Kurawa.
@@ -25,7 +25,7 @@ Pada hari ke-13 putra pasangan Arjuna dan Subadra yang bernama Abimanyu tewas di
 Dalam perjalanan menyusul Arjuna, Satyaki banyak dihadang musuh, tetapi semuanya dapat ditewaskannya. Pada puncaknya, ia harus menghadapi Burisrawa. Satyaki yang sudah sangat letih dengan mudah dihajar Burisrawa sampai pingsan. Tangan Burisrawa yang memegang pedang siap membunuh Satyaki.
 Arjuna yang telah menemukan persembunyian Jayadrata didesak Kresna untuk berbalik membantu Satyaki. Arjuna pun melepaskan panah memotong lengan Burisrawa. Burisrawa marah menuduh Arjuna berbuat curang. Arjuna menjawab bahwa Burisrawa lebih dulu bersikap curang karena hendak membunuh Satyaki yang sedang pingsan. Apalagi pada hari sebelumnya, Burisrawa juga terlibat pengeroyokan Abimanyu.
 Burisrawa luluh mendengar jawaban Arjuna. Ia kemudian duduk bermeditasi menyesali segala perbuatan liciknya. Tiba-tiba Satyaki bangkit dari pingsan dan memungut potongan lengan Burisrawa yang masih memegang pedang. Dengan menggunakan pedang tersebut, Satyaki memenggal kepala Burisrawa. Burisrawa pun mati dalam damai.
-Dalam Kakawin Bharatayuddha , pedang yang digunakan Satyaki untuk membunuh Burisrawa bernama pedang Mangekabhama, sedangkan dalam naskah Serat Bratayuda , Satyaki menggunakan panah Nagabanda. Sementara itu, dalam pewayangan Jawa, senjata yang digunakan untuk mengakhiri nyawa Burisrawa adalah gada Wesikuning.
+Dalam Kakawin Bharatayuddha, pedang yang digunakan Satyaki untuk membunuh Burisrawa bernama pedang Mangekabhama, sedangkan dalam naskah Serat Bratayuda, Satyaki menggunakan panah Nagabanda. Sementara itu, dalam pewayangan Jawa, senjata yang digunakan untuk mengakhiri nyawa Burisrawa adalah gada Wesikuning.
 ## Silsilah
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Burisrawa

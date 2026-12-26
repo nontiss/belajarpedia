@@ -2,7 +2,7 @@
 title: Zack Fair
 category: Final Fantasy
 summary: Zack Fair adalah karakter dalam game Final Fantasy VII. Zack muncul sebentar di Final Fantasy VII, tetapi ia memiliki peranan yang cukup penting, utamanya menyangkut masa lalu dan kepribadian Cloud Strife.
-tags: final fantasy
+tags:
 ---
 
 Zack Fair adalah karakter dalam game Final Fantasy VII. Zack muncul sebentar di Final Fantasy VII, tetapi ia memiliki peranan yang cukup penting, utamanya menyangkut masa lalu dan kepribadian Cloud Strife. Zack Fair memiliki peran utama dalam game Crisis Core: Final Fantasy VII yang merupakan prequel Final Fantasy VII, eksklusif hanya untuk console PlayStation Portable (PSP).

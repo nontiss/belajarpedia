@@ -1,11 +1,11 @@
 ---
 title: Ron Dennis
 category: Tokoh Formula Satu
-summary: Ronald "Ron" Dennis ( ) adalah seorang pengusaha asal Inggris. Ia pernah dikenal luas sebagai pemilik tim balap Formula Satu McLaren.
-tags: tokoh formula satu, tokoh inggris, wirausahawan inggris, dennis
+summary: Ronald "Ron" Dennis adalah seorang pengusaha asal Inggris. Ia pernah dikenal luas sebagai pemilik tim balap Formula Satu McLaren.
+tags: tokoh inggris, wirausahawan inggris, dennis
 ---
 
-Ronald "Ron" Dennis ( ) adalah seorang pengusaha asal Inggris. Ia pernah dikenal luas sebagai pemilik tim balap Formula Satu McLaren.
+Ronald "Ron" Dennis adalah seorang pengusaha asal Inggris. Ia pernah dikenal luas sebagai pemilik tim balap Formula Satu McLaren.
 ## Karier mekanik
 ## Cooper F1
 Ron bergabung dengan tim Cooper sebagai mekanik junior pada usia 18 tahun di 1966. Ia saat itu bertugas mengurusi mobil Jochen Rindt, tetapi uniknya ia tidak bisa akrab dengan pembalap Austria yang terkenal suka bicara ceplas-ceplos tersebut.
@@ -19,7 +19,7 @@ Di 1974, tim Rondel mengalami masalah dana akibat krisis minyak. Mobil baru tim 
 Setelah keluar dari Rondel, Ron mempunyai ide baru pada tahun 1976, yaitu kali ini ia membuat sebuah semi projek F2 Marches dengan nama Project Four untuk Eddie Cheever, seorang pembalap AS yang di kemudian hari sukses menjadi juara Indy 500.
 Pada 1978, Ron menggabungkan Project Four dengan Admore Racing yang dipimpin Creighton Brown, yang juga di kemudian hari akan menjadi rekanan Ron di McLaren.
 Di 1979, Project Four akhirnya mendapat sukses saat menjadi juara F3 Inggris dengan pembalap Chico Serra. Saat yang sama Ron menyiapkan BMW M1 yang disponsori Marlboro. Pembalapnya adalah mantan juara dunia F1 Niki Lauda, yang kemudian memenangi Procar Championship. Ron lantas bekerja sama dengan John Barnard untuk menyiapkan sebuah sasis baru untuk mobil F1 di mana sasis tersebut hampir seluruhnya terbuat dari serat karbon.
-Pada 1980 ia menjadi broker untuk merger kontroversial antara Project Four dengan tim papan bawah F1, McLaren. Alain Prost hengkang setelah kecelakaan di Watkins Glen. Ia lantas bilang kepada Dennis, "Satu kali tabrakan sudah cukup" . Di tangan Dennis-lah kelak, nama McLaren akan besar di F1 bersama Williams F1 dan Scuderia Ferrari.
+Pada 1980 ia menjadi broker untuk merger kontroversial antara Project Four dengan tim papan bawah F1, McLaren. Alain Prost hengkang setelah kecelakaan di Watkins Glen. Ia lantas bilang kepada Dennis, "Satu kali tabrakan sudah cukup". Di tangan Dennis-lah kelak, nama McLaren akan besar di F1 bersama Williams F1 dan Scuderia Ferrari.
 ## McLaren
 ## 1980-an
 Musim 1981 menjadi debut pertama McLaren di bawah kendali Ron Dennis. Mobil MP4-1 merupakan mobil F1 pertama yang desain sasisnya menggunakan serat karbon. Ron lantas menjanjikan kepada pihak sponsor, dalam hal ini Marlboro, bahwa McLaren akan menang satu balapan, dan ucapannya terbukti benar saat John Watson menang GP Inggris.

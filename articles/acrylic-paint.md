@@ -2,7 +2,7 @@
 title: Acrylic paint
 category: American inventions
 summary: Acrylic paint is a fast-drying paint made of pigment suspended in acrylic polymer emulsion and plasticizers, silicone oils, defoamers, stabilizers, or metal soaps. Most acrylic paints are water-based, but become water-resistant when dry.
-tags: american inventions, visual arts materials, paints, acrylic, paint
+tags: visual arts materials, paints, acrylic, paint
 ---
 
 Acrylic paint is a fast-drying paint made of pigment suspended in acrylic polymer emulsion and plasticizers, silicone oils, defoamers, stabilizers, or metal soaps. Most acrylic paints are water-based, but become water-resistant when dry. Depending on how much the paint is diluted with water, or modified with acrylic gels, mediums, or pastes, the finished acrylic painting can resemble a watercolor, a gouache, or an oil painting, or it may have its own unique characteristics not attainable with other media.
@@ -25,7 +25,7 @@ The viscosity of acrylic can be successfully reduced by using suitable extenders
 ## Properties
 ## Grades
 Commercial acrylic paints come in two grades by manufacturers:
-- Artist acrylics ( professional acrylics ) are created and designed to resist chemical reactions from exposure to water, ultraviolet light, and oxygen. Professional-grade acrylics have the most pigment, which allows for more medium manipulation and limits the color shift when mixed with other colors or after drying.
+- Artist acrylics (professional acrylics) are created and designed to resist chemical reactions from exposure to water, ultraviolet light, and oxygen. Professional-grade acrylics have the most pigment, which allows for more medium manipulation and limits the color shift when mixed with other colors or after drying.
 - Student acrylics have working characteristics similar to artist acrylics, but with lower pigment concentrations, less-expensive formulas, and fewer available colors. More expensive pigments are generally replicated by hues. Colors are designed to be mixed even though color strength is lower. Hues may not have exactly the same mixing characteristics as full-strength colors.
 - Medium viscosity acrylics – Fluid acrylics, Soft body acrylics, or High Flow acrylics – have a lower viscosity but generally the same pigmentation as the Heavy Body acrylics. Available in either Artist quality or Craft quality, the cost and quality vary accordingly. These paints are good for watercolor techniques, airbrush application, or when smooth coverage is desired. Fluid acrylics can be mixed with any medium to thicken them for impasto work, or to thin them for glazing applications.
 - Open acrylics were created to address the one major difference between oil and acrylic paints: the shortened time it takes acrylic paints to dry. Designed by Golden Artist Colors, Inc. with a hydrophilic acrylic resin, these paints can take anywhere from a few hours to a few days, or even weeks, to dry completely, depending on paint thickness, support characteristics, temperature, and humidity.

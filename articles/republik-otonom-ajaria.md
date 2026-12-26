@@ -1,11 +1,11 @@
 ---
 title: Republik Otonom Ajaria
 category: Georgia
-summary: Republik Otonom Ajaria (Ačara, ), dieja pula sebagai Ajara atau Adjara , adalah sebuah republik otonom di barat daya Georgia.
-tags: georgia, kaukasus, pembagian administratif georgia, republik, otonom
+summary: Republik Otonom Ajaria (Ačara), dieja pula sebagai Ajara atau Adjara, adalah sebuah republik otonom di barat daya Georgia.
+tags: kaukasus, pembagian administratif georgia, republik, otonom
 ---
 
-Republik Otonom Ajaria (Ačara, ), dieja pula sebagai Ajara atau Adjara , adalah sebuah republik otonom di barat daya Georgia. Republik otonom ini memiliki garis pantai pada Laut Hitam dan berbatasan secara internasional dengan Turki di selatan. Pada era Soviet, Ajaria dikenal dengan nama Republik Sosialis Soviet Otonom Adjar (RSSO Adjar).
+Republik Otonom Ajaria (Ačara), dieja pula sebagai Ajara atau Adjara, adalah sebuah republik otonom di barat daya Georgia. Republik otonom ini memiliki garis pantai pada Laut Hitam dan berbatasan secara internasional dengan Turki di selatan. Pada era Soviet, Ajaria dikenal dengan nama Republik Sosialis Soviet Otonom Adjar (RSSO Adjar).
 Sejak Abkhazia lepas dari kendali Pemerintah Georgia, menyusul perang dan separatisme di daerah itu, Ajaria menggantikan posisi Abkhazia sebagai pusat industri pariwisata di wilayah pesisir Georgia.
 ## Sejarah
 Ajaria telah menjadi bagian dari Kolkhis dan Iberia Kaukasia sejak zaman kuno. Wilayah ini dijajah oleh orang Yunani pada abad ke-5 SM dan setelah itu jatuh ke tangan Romawi pada abad ke-2 SM. Pada masa itu tetap menjadi bagian dari Kerajaan Lazika sebelum dimasukkan ke dalam Kerajaan Abkhazia pada abad ke-8 M, yang terakhir memimpin penyatuan monarki Georgia pada abad ke-11.

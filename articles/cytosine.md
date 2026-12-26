@@ -1,11 +1,11 @@
 ---
 title: Cytosine
 category: Cytosine derivatives
-summary: Cytosine (symbol C or Cyt ) is one of the four nucleotide bases found in DNA and RNA, along with adenine, guanine, and thymine (uracil in RNA).
-tags: cytosine derivatives, nucleobases, cytosine
+summary: Cytosine (symbol C or Cyt) is one of the four nucleotide bases found in DNA and RNA, along with adenine, guanine, and thymine (uracil in RNA).
+tags: nucleobases, cytosine
 ---
 
-Cytosine (symbol C or Cyt ) is one of the four nucleotide bases found in DNA and RNA, along with adenine, guanine, and thymine (uracil in RNA). It is a pyrimidine derivative, with a heterocyclic aromatic ring and two substituents attached (an amine group at position 4 and a keto group at position 2). The nucleoside of cytosine is cytidine. In Watson–Crick base pairing, it forms three hydrogen bonds with guanine.
+Cytosine (symbol C or Cyt) is one of the four nucleotide bases found in DNA and RNA, along with adenine, guanine, and thymine (uracil in RNA). It is a pyrimidine derivative, with a heterocyclic aromatic ring and two substituents attached (an amine group at position 4 and a keto group at position 2). The nucleoside of cytosine is cytidine. In Watson–Crick base pairing, it forms three hydrogen bonds with guanine.
 ## History
 Cytosine was discovered and named by Albrecht Kossel and Albert Neumann in 1894 when it was hydrolyzed from calf thymus tissues. A structure was proposed in 1903, and was synthesized (and thus confirmed) in the laboratory in the same year.
 In 1998, cytosine was used in an early demonstration of quantum information processing when Oxford University researchers implemented the Deutsch–Jozsa algorithm on a two qubit nuclear magnetic resonance quantum computer (NMRQC).

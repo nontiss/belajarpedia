@@ -2,13 +2,13 @@
 title: Tulang
 category: Tulang
 summary: Tulang atau kerangka merupakan jaringan tubuh yang kaku dan terdiri atas sel-sel yang tertanam dalam antar sel keras yang berlimpah.
-tags: tulang, jaringan ikat
+tags: jaringan ikat
 ---
 
 Tulang atau kerangka merupakan jaringan tubuh yang kaku dan terdiri atas sel-sel yang tertanam dalam antar sel keras yang berlimpah. Tulang tersusun dari 2 komponen yaitu kalsium fosfat dan kolagen.Tanpa tulang, pasti tubuh kita tidak bisa tegak berdiri. Tulang mulai terbentuk sejak bayi dalam kandungan, berlangsung terus sampai dekade kedua dalam susunan yang teratur. Tulang adalah bagian tubuh yang berfungsi sebagai pembentuk rangka dan alat gerak tubuh alat gerak pasif. Tulang juga memiliki fungsi sebagai pelindung organ-organ internal, serta tempat penyimpanan mineral dalam tubuh. Dalam proses osifikasi yang merupakan proses pembentukan tulang yang terjadi pada masa perkembangan fetus dan setelah individu lahir.
 ## Fungsi tulang
 Fungsi tulang adalah sebagai berikut.
-Tulang jenis ini membentuk bagian luar tulang yang dikenal sebagai korteks , yang memberi tulang tampak luarnya yang mulus, padat dan putih, serta menyumbang sekitar 80% dari total massa kerangka manusia dewasa. Korteks menunjang fungsi utama tulang, yaitu sebagai alat tunjang tubuh, pelindung organ, membantu pergerakan, serta dalam menyimpan dan melepas unsur kimia, terkhususnya kalsium.
+Tulang jenis ini membentuk bagian luar tulang yang dikenal sebagai korteks, yang memberi tulang tampak luarnya yang mulus, padat dan putih, serta menyumbang sekitar 80% dari total massa kerangka manusia dewasa. Korteks menunjang fungsi utama tulang, yaitu sebagai alat tunjang tubuh, pelindung organ, membantu pergerakan, serta dalam menyimpan dan melepas unsur kimia, terkhususnya kalsium.
 ## Tulang spongiosa
 Tulang spongiosa merupakan tulang yang lebih ringan dan tidak sepadat tulang kompak. Tulang spongiosa disusun oleh kavitas yang mana kavitas itu sendiri tersusun dari lempengan trabekula yang dihubungkan oleh kanalikuli dengan ruang-ruang kecil ireguler berisi sumsum tulang. Trabekula dan kavitas disusun longgar dan tidak beraturan tetapi strukturnya justru berfungsi memaksimalkan kekuatan tulang, yang mana struktur ini dapat menyesuaikan diri dengan tekanan fisik pada tulang serta tidak kaku.
 ## Osteoporosis
@@ -22,7 +22,7 @@ Tumor tulang terjadi ketika sel-sel di tulang tumbuh tidak terkendali, dapat ter
 ## Penyakit Paget
 Penyakit Paget merupakan kondisi tidak normal yang mengganggu proses regenerasi tulang, sehingga menyebabkan tulang menjadi rapuh dan mengalami deformitas (kelainan bentuk). Belum diketahui dengan pasti apa penyebab penyakit Paget, tetapi banyak ahli menduga bahwa faktor lingkungan dan genetik merupakan penyebab tulang tumbuh terlalu cepat dan lemah. Penyakit ini kebanyakan terjadi pada orang yang berusia di atas 50 tahun. Penyakit ini memiliki beberapa gejala di antaranya adalah nyeri pada tulang, dan pembengkakan atau pembengkokan pada tulang paha, dahi dan tungkai bawah.
 ## Osteogenesis imperfecta
-Osteogenesis imperfecta (OI) adalah kelainan genetik yang diturunkan dari orang tua, di mana formasi tulang tidak sempurna sehingga mudah patah. Selain patah tulang, OI juga dapat menyebabkan otot lemah, gigi rapuh, tulang belakang melengkung, dan hilangnya pendengaran. jenis-jenis Osteogenesis Imperfecta adalah Osteogenesis Imperfecta tipe 1 sampai tipe 4. Beberapa perawatan untuk penyakit ini adalah terapi fisik dan alat bantu mobilitas, terapi okupasi , obat-obatan, dan pembedahan.
+Osteogenesis imperfecta (OI) adalah kelainan genetik yang diturunkan dari orang tua, di mana formasi tulang tidak sempurna sehingga mudah patah. Selain patah tulang, OI juga dapat menyebabkan otot lemah, gigi rapuh, tulang belakang melengkung, dan hilangnya pendengaran. jenis-jenis Osteogenesis Imperfecta adalah Osteogenesis Imperfecta tipe 1 sampai tipe 4. Beberapa perawatan untuk penyakit ini adalah terapi fisik dan alat bantu mobilitas, terapi okupasi, obat-obatan, dan pembedahan.
 ## Fraktura
 Fraktura atau patah tulang merupakan kondisi tulang yang patah disebabkan oleh faktor-faktor tertentu misalnya kecelakaan. Fraktura dibagi menjadi empat jenis yaitu fraktura tertutup, fraktura terbuka, fisura atau retak tulang, remuk.
 ## Rheumatism (rematik)

@@ -2,7 +2,7 @@
 title: Periode Tulip
 category: Sejarah Turki
 summary: Periode Tulip adalah sebuah periode ketika Kesultanan Turki Usmani mulai melakukan perubahan-perubahan untuk mengorientasikan dirinya dengan bangsa-bangsa Eropa pada awal abad ke-18.
-tags: sejarah turki, turki, sejarah, periode, tulip
+tags: turki, sejarah, periode, tulip
 ---
 
 Periode Tulip adalah sebuah periode ketika Kesultanan Turki Usmani mulai melakukan perubahan-perubahan untuk mengorientasikan dirinya dengan bangsa-bangsa Eropa pada awal abad ke-18. Selama periode itu, kehidupan Turki Usmani banyak terpengaruh oleh negara-negara Eropa Barat, seperti Prancis dan Inggris, terutama dalam bidang kesenian dan kemajuan ekonomi. Pada Periode Tulip pula transfer ilmu pengetahuan dari dunia Barat ke dunia Timur semakin gencar terjadi. Periode ini dinamai "tulip" karena pada masa ini kelompok elit Utsmaniyah sangat menggemari bunga tulip.

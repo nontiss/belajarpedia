@@ -2,7 +2,7 @@
 title: Museum Kepolisian Kota New York
 category: Museum di Kota New York
 summary: Museum Kepolisian Kota New York atau yang lebih dikenal dengan nama New York City Police Museum (NYCPM) merupakan museum yang dibangun untuk memberikan penjelasan mengenai kontribusi yang diberikan oleh Departemen Kepolisian Kota New York.
-tags: museum di kota new york, museum, kepolisian
+tags: museum, kepolisian
 ---
 
 Museum Kepolisian Kota New York atau yang lebih dikenal dengan nama New York City Police Museum (NYCPM) merupakan museum yang dibangun untuk memberikan penjelasan mengenai kontribusi yang diberikan oleh Departemen Kepolisian Kota New York. Museum ini dibangun pada tahun 1845, terletak pada Lower Manhattan, New York City, dekat dengan Wall Street dan South Street Seaport. Salah satu fokus museum ini adalah untuk mengenang tragedi Serangan 11 September 2001, museum ini memiliki informasi yang beragam mengenai sejarah Departemen Polisi New York (NYPD). Museum ini terletak di dalam galeri yang ada dalam kompleks Akademi Polisi Kota New York, dibuka pada bulan Januari 2000 dan dibuka kembali pada lokasi yang baru pada Januari 2002 di 100 Old Slip, bekas Stasiun Polisi Kota Pertama.

@@ -1,11 +1,11 @@
 ---
 title: Sun Jihai
 category: Pemain sepak bola Tiongkok
-summary: Sun Jihai ; lahir 30 September 1977 di Dalian, Liaoning, saat ini bermain untuk Klub Tiongkok Shaanxi Chanba dan juga sebagai pemain timnas RRT sebagai pemain bertahan atau sebagai gelandang.
-tags: pemain sepak bola tiongkok, pemain piala dunia fifa 2002, marga sun, jihai
+summary: Sun Jihai; lahir 30 September 1977 di Dalian, Liaoning, saat ini bermain untuk Klub Tiongkok Shaanxi Chanba dan juga sebagai pemain timnas RRT sebagai pemain bertahan atau sebagai gelandang.
+tags: pemain piala dunia fifa 2002, marga sun, jihai
 ---
 
-Sun Jihai ; lahir 30 September 1977 di Dalian, Liaoning, saat ini bermain untuk Klub Tiongkok Shaanxi Chanba dan juga sebagai pemain timnas RRT sebagai pemain bertahan atau sebagai gelandang.
+Sun Jihai; lahir 30 September 1977 di Dalian, Liaoning, saat ini bermain untuk Klub Tiongkok Shaanxi Chanba dan juga sebagai pemain timnas RRT sebagai pemain bertahan atau sebagai gelandang.
 Keunggulan Sun Jihai sebagai pemain sepak bola adalah kecepatan, kekuatan fisik, umpan bola crossing dan kemampuan utuk membantu serangan melalui sayap.
 Sun adalah pemain serba bisa karena dapat bermain dalam beberapa posisi seperti pemain bertahan murni, gelandang tengah serta pemain bertahan sayap dan gelandang sayap. Sun menjadi salah satu pemain penting dalam timnas Tiongkok.
 ## Club career

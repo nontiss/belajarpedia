@@ -1,11 +1,11 @@
 ---
 title: Halim Perdanakusuma
 category: Pahlawan nasional Indonesia
-summary: Marsekal Muda TNI (Anumerta) Abdul Halim Perdanakusuma ( ) adalah seorang pahlawan nasional Indonesia.
-tags: pahlawan nasional indonesia, perintis tentara nasional indonesia angkatan udara, proyekwiki tni-au, halim, perdanakusuma
+summary: Marsekal Muda TNI (Anumerta) Abdul Halim Perdanakusuma adalah seorang pahlawan nasional Indonesia.
+tags: perintis tentara nasional indonesia angkatan udara, proyekwiki tni-au, halim, perdanakusuma
 ---
 
-Marsekal Muda TNI (Anumerta) Abdul Halim Perdanakusuma ( ) adalah seorang pahlawan nasional Indonesia. Ia meninggal dunia saat menjalankan tugas semasa perang Indonesia - Belanda di Sumatra, yaitu ketika ditugaskan membeli dan mengangkut perlengkapan senjata dengan pesawat terbang dari Thailand.
+Marsekal Muda TNI (Anumerta) Abdul Halim Perdanakusuma adalah seorang pahlawan nasional Indonesia. Ia meninggal dunia saat menjalankan tugas semasa perang Indonesia - Belanda di Sumatra, yaitu ketika ditugaskan membeli dan mengangkut perlengkapan senjata dengan pesawat terbang dari Thailand.
 ## Biografi
 Halim dilahirkan Sampang, Madura, Hindia Belanda, pada 18 November 1922. Setelah lulus dari SD dan SMP/SMA untuk pribumi Indonesia, ia bergabung dengan Opleidingschool voor Inlandsche Ambtenaren (sebuah sekolah untuk mendidik penduduk pribumi Indonesia untuk pemerintahan) di Magelang. Namun pada tahun kedua, ia memutuskan untuk keluar dan bergabung Akademi Angkatan Laut di Surabaya untuk bergabung sebagai tentara Hindia Belanda Setelah menamatkan pendidikan di akademi tersebut, ia sempat bergabung dengan tentara KNIL di bagian penerangan.
 Selama Perang Dunia 2 dia pernah bertugas di Royal Canadian Air Force dan Royal Air Force sebagai Navigator dengan pangkat Wing Commander dan bertugas di skadron pengebom pesawat Lancaster dan B-24 Liberator. Selama bertugas dia telah menjalankan 44 misi pengeboman di seluruh Eropa.

@@ -1,11 +1,11 @@
 ---
 title: Europe
 category: Tokoh dalam mitologi Yunani
-summary: Dalam mitologi Yunani, Europe atau Europa ( Eurṓpē ) adalah seorang putri Punisia. Namanya dijadikan sebagai nama benua Eropa serta nama salah satu satelit yang mengelilingi Jupiter.
-tags: tokoh dalam mitologi yunani, mitologi kreta, europe
+summary: Dalam mitologi Yunani, Europe atau Europa (Eurṓpē) adalah seorang putri Punisia. Namanya dijadikan sebagai nama benua Eropa serta nama salah satu satelit yang mengelilingi Jupiter.
+tags: mitologi kreta, europe
 ---
 
-Dalam mitologi Yunani, Europe atau Europa ( Eurṓpē ) adalah seorang putri Punisia. Namanya dijadikan sebagai nama benua Eropa serta nama salah satu satelit yang mengelilingi Jupiter. Menurut Hesiodos, Europe adalah anak perempuan Aganor dan Argiope. Kisah penculikan Europe oleh Zeus yang menyamar sebagai seekor banteng merupakan kisah yang berasal dari Kreta.
+Dalam mitologi Yunani, Europe atau Europa (Eurṓpē) adalah seorang putri Punisia. Namanya dijadikan sebagai nama benua Eropa serta nama salah satu satelit yang mengelilingi Jupiter. Menurut Hesiodos, Europe adalah anak perempuan Aganor dan Argiope. Kisah penculikan Europe oleh Zeus yang menyamar sebagai seekor banteng merupakan kisah yang berasal dari Kreta.
 Referensi awal tentang Europa terdapat dalam fragmen Katalog Wanita Hesiodik, yang ditemukan di Oxyrhynchus. Lukisan vas tertua yang dapat diidentifikasi secara pasti sebagai Europa berasal dari pertengahan abad ke-7 SM. Benua Eropa mungkin mendapatkan namanya darinya.
 ## Kehidupan awal
 Europa adalah putri dari Raja Aganor yang merupakan pemimpin kerajaan Tirus yang terletak di Fenisia (Phoenicia) yang kini merupakan wilayah Lebanon dan memiliki darah bangsawan Mesir. Europa dideskripsikan sebagai perempuan berwajah cantik dengan rambut kemerahan serta kerap memakai pakaian yang dibuat oleh Nymph atau makhluk-makhluk berwujud wanita cantik penjaga alam dalam mitologi Yunani. Kecantikan Europa akhirnya memikat hati Zeus untuk menjadikannya sebagai istri sekaligus salah satu haremnya.

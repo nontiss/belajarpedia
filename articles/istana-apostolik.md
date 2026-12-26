@@ -1,11 +1,11 @@
 ---
 title: Istana Apostolik
 category: Istana di Vatikan
-summary: Istana Apostolik ( ; ) adalah kediaman resmi Paus, kepala dari Gereja Katolik, terletak di Kota Vatikan. Istana ini juga dikenal sebagai Istana Kepausan , Istana Vatikan dan Istana Vatikan .
-tags: istana di vatikan, istana di roma, kediaman resmi kepala negara, istana, apostolik
+summary: Istana Apostolik adalah kediaman resmi Paus, kepala dari Gereja Katolik, terletak di Kota Vatikan. Istana ini juga dikenal sebagai Istana Kepausan, Istana Vatikan dan Istana Vatikan.
+tags: istana di roma, kediaman resmi kepala negara, istana, apostolik
 ---
 
-Istana Apostolik ( ; ) adalah kediaman resmi Paus, kepala dari Gereja Katolik, terletak di Kota Vatikan. Istana ini juga dikenal sebagai Istana Kepausan , Istana Vatikan dan Istana Vatikan . Vatikan sendiri menyebut bangunan itu sebagai Istana Sistus V , untuk menghormati Paus Sistus V, yang membangun sebagian besar bentuk istana saat ini..
+Istana Apostolik adalah kediaman resmi Paus, kepala dari Gereja Katolik, terletak di Kota Vatikan. Istana ini juga dikenal sebagai Istana Kepausan, Istana Vatikan dan Istana Vatikan. Vatikan sendiri menyebut bangunan itu sebagai Istana Sistus V, untuk menghormati Paus Sistus V, yang membangun sebagian besar bentuk istana saat ini..
 Bangunan itu berisi Apartemen Kepausan, berbagai kantor Gereja Katolik dan Takhta Suci, kapel pribadi dan publik, Museum Vatikan, dan Perpustakaan Vatikan, termasuk Kapel Sistina, Ruangan Raphael, dan Apartemen Borgia. Turis modern dapat melihat bagian terakhir dan bagian lain dari istana ini, tetapi bagian lain, seperti Sala Regia (Ruang Regal) dan Cappella Paolina, telah lama ditutup untuk wisatawan, meskipun Sala Regia diizinkan bagi pariwisata sesekali pada tahun 2019. Scala Regia (Tangga Regal) dapat dilihat dari satu ujung dan digunakan untuk memasuki Sala Regia. Cappella Paolina tetap tertutup bagi turis.
 ## Sejarah
 Pada abad ke-5, Paus Simakhus membangun istana kepausan di dekat Basilika Santo Petrus Lama yang berfungsi sebagai tempat tinggal alternatif selain Istana Lateran. Pembangunan istana berbenteng kedua disponsori oleh Paus Eugenius III dan dimodifikasi secara ekstensif di bawah Paus Innosensius III pada abad ke-12.

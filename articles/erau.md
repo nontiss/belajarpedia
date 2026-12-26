@@ -2,7 +2,7 @@
 title: Erau
 category: Kabupaten Kutai Kartanegara
 summary: Erau adalah sebuah tradisi budaya Indonesia yang dilaksanakan setiap tahun dengan pusat kegiatan di kota Tenggarong, Kutai Kartanegara, Kalimantan Timur.
-tags: kabupaten kutai kartanegara, budaya indonesia, warisan budaya takbenda indonesia
+tags: budaya indonesia, warisan budaya takbenda indonesia
 ---
 
 Erau adalah sebuah tradisi budaya Indonesia yang dilaksanakan setiap tahun dengan pusat kegiatan di kota Tenggarong, Kutai Kartanegara, Kalimantan Timur. Erau berasal dari bahasa Kutai, eroh yang artinya ramai, riuh, ribut, suasana yang penuh sukacita. Suasana yang ramai, riuh rendah suara tersebut dalam arti: banyaknya kegiatan sekelompok orang yang mempunyai hajat dan mengandung makna baik bersifat sakral, ritual, maupun hiburan.
@@ -28,28 +28,28 @@ Upacara Adat Sakral: Pihak Kesultanan akan mengendalikan kegiatan-kegiatan yang 
 Acara Puncak: Tradisi makan bersama Beseprah dijadwalkan pada 25 September, sementara acara puncak Belimbur, prosesi saling menyiram air yang melambangkan pembersihan diri, akan dilaksanakan pada 28 September.
 Partisipasi: Menteri Pariwisata dan Ekonomi Kreatif dijadwalkan hadir. Selain itu, Erau 2025 juga akan dihadiri oleh para kepala daerah se-Kalimantan Timur dan para Sultan se-Indonesia.
 Dukungan UMKM: Dalam perhelatan ini, Dinas Koperasi dan UKM Kukar telah menyiapkan area khusus bagi para pelaku usaha mikro, kecil, dan menengah (UMKM) untuk memasarkan produk unggulan mereka, sebagai upaya memajukan ekonomi lokal.
-Lagu Tema Resmi: Untuk menyemarakkan acara, dirilis lagu tema resmi bertajuk Erau 2025 Official Theme Song . Lagu ini merupakan aransemen ulang dari lagu legendaris Erau ciptaan Ahmad Sofyan, digarap secara kolaboratif oleh Komunitas Musisi Kotaraja.
+Lagu Tema Resmi: Untuk menyemarakkan acara, dirilis lagu tema resmi bertajuk Erau 2025 Official Theme Song. Lagu ini merupakan aransemen ulang dari lagu legendaris Erau ciptaan Ahmad Sofyan, digarap secara kolaboratif oleh Komunitas Musisi Kotaraja.
 ## Lagu Tema Resmi
-Erau 2025 Official Theme Song adalah lagu tema resmi yang dirilis untuk menyemarakkan perhelatan akbar Festival Erau Adat Kutai & International Folk Art (EIFAF) tahun 2025. Lagu ini merupakan sebuah aransemen ulang ( remake ) dari lagu legendaris berjudul "Erau" yang diciptakan oleh Ahmad Sofyan. Versi baru ini digarap secara kolaboratif oleh Komunitas Musisi Kotaraja sebagai penampil utama, dengan tujuan membangkitkan kembali semangat kecintaan terhadap budaya lokal di kalangan generasi muda.
+Erau 2025 Official Theme Song adalah lagu tema resmi yang dirilis untuk menyemarakkan perhelatan akbar Festival Erau Adat Kutai & International Folk Art (EIFAF) tahun 2025. Lagu ini merupakan sebuah aransemen ulang (remake) dari lagu legendaris berjudul "Erau" yang diciptakan oleh Ahmad Sofyan. Versi baru ini digarap secara kolaboratif oleh Komunitas Musisi Kotaraja sebagai penampil utama, dengan tujuan membangkitkan kembali semangat kecintaan terhadap budaya lokal di kalangan generasi muda.
 ## Kredit Produksi
-Executive Producer : Thauhid Aprilian Noor
-Producer : Wawan Indrawan
-Mixing & Mastering Engineer : Dian Nebula
-Performer : Komunitas Musisi Kotaraja
-Main Vocal : Esther Veronica
-Songwriter : (Alm.) Ahmad Sofyan
-Music Producer : Wawan Indrawan
-Video Director : Faruq Wijaya
-Director of Photography & Editor : Marsel Hendrawan
-Digital Presence Management & Transcription : Borneo Son
-Record Label : Sempekat Keroan Kutai
-Didukung penuh oleh : Kesultanan Kutai Kartanegara ing Martadipura & Dinas Pendidikan dan Kebudayaan Kukar
+Executive Producer: Thauhid Aprilian Noor
+Producer: Wawan Indrawan
+Mixing & Mastering Engineer: Dian Nebula
+Performer: Komunitas Musisi Kotaraja
+Main Vocal: Esther Veronica
+Songwriter: (Alm.) Ahmad Sofyan
+Music Producer: Wawan Indrawan
+Video Director: Faruq Wijaya
+Director of Photography & Editor: Marsel Hendrawan
+Digital Presence Management & Transcription: Borneo Son
+Record Label: Sempekat Keroan Kutai
+Didukung penuh oleh: Kesultanan Kutai Kartanegara ing Martadipura & Dinas Pendidikan dan Kebudayaan Kukar
 © ℗ 2025 Sempekat Keroan Kutai. All Rights Reserved.
 ## Pranala Streaming
-YouTube : "Erau 2025 Official Theme Song Official Music Video" di YouTube
-YouTube : "Erau 2025 Official Theme Song" di YouTube
-Spotify : "Erau 2025 Official Theme Song" di Spotify
-Apple Music : "Erau 2025 Official Theme Song" di Apple Music
+YouTube: "Erau 2025 Official Theme Song Official Music Video" di YouTube
+YouTube: "Erau 2025 Official Theme Song" di YouTube
+Spotify: "Erau 2025 Official Theme Song" di Spotify
+Apple Music: "Erau 2025 Official Theme Song" di Apple Music
 ## Galeri
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Erau

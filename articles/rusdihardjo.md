@@ -1,11 +1,11 @@
 ---
 title: Rusdihardjo
 category: Tokoh Polri
-summary: Hario Rusdihardjo ( ) adalah Kepala Kepolisian Negara Republik Indonesia (Kapolri) dari 4 Januari 2000 hingga 22 September 2000.
-tags: tokoh polri, kepala kepolisian negara republik indonesia, kepala kepolisian daerah istimewa yogyakarta, rusdihardjo
+summary: Hario Rusdihardjo adalah Kepala Kepolisian Negara Republik Indonesia (Kapolri) dari 4 Januari 2000 hingga 22 September 2000.
+tags: kepala kepolisian negara republik indonesia, kepala kepolisian daerah istimewa yogyakarta, rusdihardjo
 ---
 
-Hario Rusdihardjo ( ) adalah Kepala Kepolisian Negara Republik Indonesia (Kapolri) dari 4 Januari 2000 hingga 22 September 2000. Setelah tidak lagi menjabat sebagai Kapolri, ia menjadi Duta Besar Indonesia untuk Malaysia dari tahun 2004 hingga 2006. Ia sempat mendapat kecaman pada awal 2005 karena meminta maaf kepada pemerintah Malaysia akibat peristiwa penginjakan dan pembakaran bendera Malaysia dalam aksi unjuk rasa di depan kedubes Malaysia soal Peristiwa Ambalat.
+Hario Rusdihardjo adalah Kepala Kepolisian Negara Republik Indonesia (Kapolri) dari 4 Januari 2000 hingga 22 September 2000. Setelah tidak lagi menjabat sebagai Kapolri, ia menjadi Duta Besar Indonesia untuk Malaysia dari tahun 2004 hingga 2006. Ia sempat mendapat kecaman pada awal 2005 karena meminta maaf kepada pemerintah Malaysia akibat peristiwa penginjakan dan pembakaran bendera Malaysia dalam aksi unjuk rasa di depan kedubes Malaysia soal Peristiwa Ambalat.
 ## Kehidupan pribadi
 Lahir dari pasangan suami istri G.P.H. Notoprodjo dan R. Ayu Soenarni Wongsonegoro. Rusdihardjo mulai masuk sekolah di Sekolah Dasar Margorejo, Kecamatan Tayu, Pati. Di sekolah tersebut ia belajar dari kelas I hingga kelas IV, sedangkan kelas V hingga kelas VI diselaikan di Walikukun, Widodaren, Ngawi. Selesai menempuh pendidikan di sekolah Dasar kemudian Rusdihardjo melanjutkan sekolah di SMP Negeri I Tangerang pada tahun 1957. Tiga tahun kemudian, ia lulus dari SMP tersebut dan selanjutnya meneruskan pendidikan di SMA Regina Pacis, Bogor. Berpindah pindahnya tempat sekolah Rusdihardjo karena mengikuti pekerjaan ayahnya yang sering kali dipindahtugaskan, dari perkebunan satu ke perkebunan lainnya.
 ## Karier

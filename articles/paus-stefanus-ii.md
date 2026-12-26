@@ -1,11 +1,11 @@
 ---
 title: Paus Stefanus II
 category: Pemimpin agama Katolik
-summary: Paus Stefanus II ( ; 714 – 26 April 757) adalah uskup Roma dari tahun 752 hingga kematiannya pada tahun 757. Stefanus II menandai pemisahan historis antara Kepausan Bizantium dan Kepausan Frank.
-tags: pemimpin agama katolik, kematian 757, paus, stefanus
+summary: Paus Stefanus II (714 – 26 April 757) adalah uskup Roma dari tahun 752 hingga kematiannya pada tahun 757. Stefanus II menandai pemisahan historis antara Kepausan Bizantium dan Kepausan Frank.
+tags: kematian 757, paus, stefanus
 ---
 
-Paus Stefanus II ( ; 714 – 26 April 757) adalah uskup Roma dari tahun 752 hingga kematiannya pada tahun 757. Stefanus II menandai pemisahan historis antara Kepausan Bizantium dan Kepausan Frank. Selama masa kepausan Stefanus, Roma menghadapi invasi oleh Lombardia ketika Stefanus II pergi ke Paris untuk meminta bantuan dari Pepin si Pendek. Pepin mengalahkan Lombardia dan memberikan hadiah tanah kepada paus, yang akhirnya mengarah pada pembentukan Negara Kepausan.
+Paus Stefanus II (714 – 26 April 757) adalah uskup Roma dari tahun 752 hingga kematiannya pada tahun 757. Stefanus II menandai pemisahan historis antara Kepausan Bizantium dan Kepausan Frank. Selama masa kepausan Stefanus, Roma menghadapi invasi oleh Lombardia ketika Stefanus II pergi ke Paris untuk meminta bantuan dari Pepin si Pendek. Pepin mengalahkan Lombardia dan memberikan hadiah tanah kepada paus, yang akhirnya mengarah pada pembentukan Negara Kepausan.
 ## Awal Kehidupan
 Stefanus dilahirkan sekitar tahun 715 di Roma, dari keluarga Kristen yang setia kepada ajaran Gereja. Nama asli dan latar belakang keluarganya tidak banyak diketahui, tetapi ia dibesarkan dalam lingkungan Gereja. Stefanus dikenal memiliki pengetahuan luas tentang Kitab Suci serta memiliki kesalehan yang besar dalam melayani umat. Ia bergabung dengan klerus Gereja Roma sejak usia muda dan akhirnya diangkat menjadi imam.
 ## Pengangkatan sebagai Paus
@@ -20,8 +20,8 @@ Sebagai seorang pemimpin rohani, Paus Stefanus II dikenal sebagai paus yang teku
 ## Akhir Hayat
 Paus Stefanus II wafat pada 26 April 757, setelah lima tahun memimpin Gereja. Ia dimakamkan di Basilika Santo Petrus, Roma. Warisannya dalam membangun hubungan dengan bangsa Franka dan mendirikan dasar Negara Gereja tetap dikenang sebagai salah satu pencapaian besar dalam sejarah Gereja Katolik.
 ## Peninggalan dan Pengaruh
-- Negara Gereja : Warisan politiknya yang paling penting adalah pembentukan Negara Gereja, yang bertahan hingga abad ke-19.
-- Aliansi Gereja dan Franka : Hubungan erat yang dimulai oleh Paus Stefanus II berlanjut dengan para penerusnya, terutama di bawah Paus Leo III dan Charlemagne.
-- Liturgi dan Tradisi Gereja : Ia memelihara dan memperkuat tradisi liturgi yang menjadi bagian dari warisan Gereja Roma.
+- Negara Gereja: Warisan politiknya yang paling penting adalah pembentukan Negara Gereja, yang bertahan hingga abad ke-19.
+- Aliansi Gereja dan Franka: Hubungan erat yang dimulai oleh Paus Stefanus II berlanjut dengan para penerusnya, terutama di bawah Paus Leo III dan Charlemagne.
+- Liturgi dan Tradisi Gereja: Ia memelihara dan memperkuat tradisi liturgi yang menjadi bagian dari warisan Gereja Roma.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Paus_Stefanus_II

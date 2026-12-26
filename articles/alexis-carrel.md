@@ -1,14 +1,14 @@
 ---
 title: Alexis Carrel
 category: 1873 births
-summary: Alexis Carrel ( ; 28 June 1873 – 5 November 1944) was a French surgeon and biologist who spent most of his scientific career in the United States.
-tags: 1873 births, 1944 deaths, 20th-century french surgeons, alexis, carrel
+summary: Alexis Carrel (28 June 1873 – 5 November 1944) was a French surgeon and biologist who spent most of his scientific career in the United States.
+tags: 1944 deaths, 20th-century french surgeons, alexis, carrel
 ---
 
-Alexis Carrel ( ; 28 June 1873 – 5 November 1944) was a French surgeon and biologist who spent most of his scientific career in the United States. He was awarded the Nobel Prize in Physiology or Medicine in 1912 for pioneering vascular suturing techniques. He invented the first perfusion pump with Charles Lindbergh opening the way to organ transplantation. In later time however, it was acknowledged that Carrel and Lindbergh's version of the perfusion pump, which initially had media prominence, was impractical and difficult to use, and would lose influence by the 1940s. Carrel was also a pioneer in tissue culture, transplantology and thoracic surgery. He is known for his leading role in implementing eugenic policies in Vichy France.
+Alexis Carrel (28 June 1873 – 5 November 1944) was a French surgeon and biologist who spent most of his scientific career in the United States. He was awarded the Nobel Prize in Physiology or Medicine in 1912 for pioneering vascular suturing techniques. He invented the first perfusion pump with Charles Lindbergh opening the way to organ transplantation. In later time however, it was acknowledged that Carrel and Lindbergh's version of the perfusion pump, which initially had media prominence, was impractical and difficult to use, and would lose influence by the 1940s. Carrel was also a pioneer in tissue culture, transplantology and thoracic surgery. He is known for his leading role in implementing eugenic policies in Vichy France.
 ## Biography
 Born in Sainte-Foy-lès-Lyon, Rhône, Carrel was raised in a devout Catholic family and was educated by Jesuits, though he had become an agnostic by the time he became a university student. He studied medicine at the University of Lyon.
-Working as an intern at a Lyon hospital, he developed a technique for suturing small blood vessels using extremely fine needles. He published his first scientific article about this method in 1902. who then identified Carrel as the principal witness of her cure. Despite facing opposition from his peers in the medical community, Carrel refused to dismiss a supernatural explanation for the event. His beliefs proved to be a hindrance to his career and reputation in academic medicine in France, and as a result he left France for Canada. Carrel would write a book about the case The Voyage to Lourdes , which was released four years after his death.
+Working as an intern at a Lyon hospital, he developed a technique for suturing small blood vessels using extremely fine needles. He published his first scientific article about this method in 1902. who then identified Carrel as the principal witness of her cure. Despite facing opposition from his peers in the medical community, Carrel refused to dismiss a supernatural explanation for the event. His beliefs proved to be a hindrance to his career and reputation in academic medicine in France, and as a result he left France for Canada. Carrel would write a book about the case The Voyage to Lourdes, which was released four years after his death.
 Shortly after arriving in Canada, he accepted a position at the University of Chicago. While there he collaborated with American physician Charles Claude Guthrie in work on vascular suture and the transplantation of blood vessels and organs as well as the head. Carrel would be awarded the 1912 Nobel Prize in Physiology or Medicine for these efforts.
 In 1906, he joined the newly formed Rockefeller Institute of Medical Research in New York where he spent the rest of his career. There he did significant work on tissue cultures with pathologist Montrose Thomas Burrows.
 In World War I, Carrel served as a major in the French Army medical Corps. During this time he developed the popular Carrel-Dakin method for treating wounds. This tragedy inspired Carrel to develop new techniques for suturing blood vessels, such as the "triangulation" technique using three stay-sutures to minimize damage to the vascular wall during suturing. Carrel learned this technique from an embroideress, and later incorporated it into his work. According to Julius Comroe, Carrel performed every feat and developed every technique in vascular surgery using experimental animals between 1901 and 1910, leading to his great success in reconnecting arteries and veins and performing surgical grafts. These achievements earned him the Nobel Prize in 1912.
@@ -43,12 +43,12 @@ The foundation played a significant role in the establishment of the field of oc
 ## Cited sources
 ## Further reading
 - David Zane Mairowitz. " Fascism à la mode: in France, the far right presses for national purity ", Harper's Magazine; 10/1/1997
-- Terrenoire, Gwen, CNRS. Eugenics in France (1913–1941) : a review of research findings, Joint Programmatic Commission UNESCO-ONG Science and Ethics, 24 March 2003 (Comité de Liaison ONG-UNESCO)
+- Terrenoire, Gwen, CNRS. Eugenics in France (1913–1941): a review of research findings, Joint Programmatic Commission UNESCO-ONG Science and Ethics, 24 March 2003 (Comité de Liaison ONG-UNESCO)
 - Borghi L. (2015) "Heart Matters. The Collaboration Between Surgeons and Engineers in the Rise of Cardiac Surgery". In: Pisano R. (eds) A Bridge between Conceptual Frameworks. History of Mechanism and Machine Science, vol 27. Springer, Dordrecht, pp. 53–68
 ## External links
 - including the Nobel Lecture on 11 December 1912 Suture of Blood-Vessels and Transplantation of Organs
 - Research Foundation entitled to Alexis Carrel
-- Time , 16 October 1944
-- Death of Alexis Carrel, Time , 13 November 1944
+- Time, 16 October 1944
+- Death of Alexis Carrel, Time, 13 November 1944
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Alexis_Carrel

@@ -27,6 +27,6 @@ He lay there whispering. "They all got out but I. All but I." Beautiful flames f
 A curiously calm thought came into his head. "What a fool I was not to foresee this! I shall have Rogers furnish manacles of papier-mâché to-morrow."
 The thunder of the fire-lions made the theatre have a palsy.
 Suddenly the hero beat his handcuffs against the wall, cursing them in a loud wail. Blood started from under his finger-nails. Soon he began to bite the hot steel, and blood fell from his blistered mouth. He raved like a wolf.
-Peace came to him again. There were charming effects amid the flames. . . . He felt very cool, delightfully cool. . . . "They've left me chained up."
+Peace came to him again. There were charming effects amid the flames.... He felt very cool, delightfully cool.... "They've left me chained up."
 
 Sumber: Wikisource Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikisource.org/wiki/Manacled

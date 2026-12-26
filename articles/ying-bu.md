@@ -1,13 +1,13 @@
 ---
 title: Ying Bu
 category: Kematian 195 SM
-summary: Ying Bu (Hanzi: 英布, ?-195 SM) adalah seorang jenderal pada awal Dinasti Han yang turut membantu Liu Bang mempersatukan Tiongkok dan menjadi kaisar.
-tags: kematian 195 sm, tokoh dinasti qin, tokoh dinasti han
+summary: Ying Bu (Hanzi: 英布,?-195 SM) adalah seorang jenderal pada awal Dinasti Han yang turut membantu Liu Bang mempersatukan Tiongkok dan menjadi kaisar.
+tags: tokoh dinasti qin, tokoh dinasti han
 ---
 
-Ying Bu (Hanzi: 英布, ?-195 SM) adalah seorang jenderal pada awal Dinasti Han yang turut membantu Liu Bang mempersatukan Tiongkok dan menjadi kaisar. Belakangan ia menjadi korban pembersihan Liu yang mulai curiga pada orang-orang yang membantunya naik tahta. Ying melakukan pemberontakan yang gagal tahun 196 SM dan dibunuh dalam pelarian pada tahun berikutnya.
+Ying Bu (Hanzi: 英布,?-195 SM) adalah seorang jenderal pada awal Dinasti Han yang turut membantu Liu Bang mempersatukan Tiongkok dan menjadi kaisar. Belakangan ia menjadi korban pembersihan Liu yang mulai curiga pada orang-orang yang membantunya naik tahta. Ying melakukan pemberontakan yang gagal tahun 196 SM dan dibunuh dalam pelarian pada tahun berikutnya.
 ## Kehidupan awal
-Ying Bu dilahirkan di Kabupaten Liu’an, Provinsi Anhui pada masa Dinasti Qin. Pada masa muda ia pernah melakukan perbuatan melanggar hukum sehingga mendapat hukuman tato pada wajahnya (黥刑, qing xing ), karena itulah ia juga dikenal dengan panggilan Qing Bu (黥布). Ying terpilih sebagai buruh yang dipekerjakan membangun mausoleum Kaisar Qin Shihuang di Gunung Lishan. Namun ia memimpin beberapa orang kabur dari proyek itu dan hidup sebagai bandit.
+Ying Bu dilahirkan di Kabupaten Liu’an, Provinsi Anhui pada masa Dinasti Qin. Pada masa muda ia pernah melakukan perbuatan melanggar hukum sehingga mendapat hukuman tato pada wajahnya (黥刑, qing xing), karena itulah ia juga dikenal dengan panggilan Qing Bu (黥布). Ying terpilih sebagai buruh yang dipekerjakan membangun mausoleum Kaisar Qin Shihuang di Gunung Lishan. Namun ia memimpin beberapa orang kabur dari proyek itu dan hidup sebagai bandit.
 Ying memengaruhi Chen Sheng dan Wu Guang, petani yang direkrut sebagai tentara di perbatasan untuk memberontak. Pada tahun 209 SM, Chen Sheng melakukan pemberontakan terhadap Dinasti Qin yang diktaktor. Setelah kekalahan Cheng Sheng tahun berikutnya, Ying Bu bersama pasukannya mengabdi pada pemimpin anti-Qin lainnya, Xiang Liang, bangsawan dari Chu.
 ## Mengabdi pada Xiang Yu
 Ying menyertai Song Yi, seorang jenderal Chu, menuju ke utara dalam rangka membantu negara Zhao. Sebelum mencapai Zhao, Song Yi dibunuh oleh Xiang Yu, keponakan Xiang Liang, yang terlibat perselisihan dengannya. Xiang Yu mengambil alih komando atas pasukan Chu dan Ying Bu menjadi salah satu orang kepercayaannya.

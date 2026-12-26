@@ -2,7 +2,7 @@
 title: Sarip Tambak Oso
 category: Cerita rakyat Jawa Timur
 summary: Sarip Tambak Oso adalah sebuah legenda populer di Jawa Timur yang sering dipentaskan dalam pertunjukan Ludruk, terutama di daerah Surabaya dan Sidoarjo.
-tags: cerita rakyat jawa timur, sarip, tambak
+tags: sarip, tambak
 ---
 
 Sarip Tambak Oso adalah sebuah legenda populer di Jawa Timur yang sering dipentaskan dalam pertunjukan Ludruk, terutama di daerah Surabaya dan Sidoarjo. Kisahnya tentang seorang pencuri budiman bernama Sarip yang berani menentang pemerintahan penjajahan Hindia Belanda di daerahnya.

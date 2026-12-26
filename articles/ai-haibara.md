@@ -1,12 +1,12 @@
 ---
 title: Ai Haibara
 category: Detektif Conan
-summary: Shiho Miyano (宮野志保, Miyano Shiho), atau dikenal juga sebagai Ai Haibara , adalah salah satu karakter pada serial manga/anime Detektif Conan . Seperti Shinichi Kudo, ia juga mengecil karena APTX 4869 dan kemudian tinggal di rumah Prof.
-tags: detektif conan, haibara
+summary: Shiho Miyano (宮野志保, Miyano Shiho), atau dikenal juga sebagai Ai Haibara, adalah salah satu karakter pada serial manga/anime Detektif Conan. Seperti Shinichi Kudo, ia juga mengecil karena APTX 4869 dan kemudian tinggal di rumah Prof.
+tags: haibara
 ---
 
-Shiho Miyano (宮野志保, Miyano Shiho), atau dikenal juga sebagai Ai Haibara , adalah salah satu karakter pada serial manga/anime Detektif Conan . Seperti Shinichi Kudo, ia juga mengecil karena APTX 4869 dan kemudian tinggal di rumah Prof. Hiroshi Agasa. Kemudian Prof. Agasa mengganti namanya menjadi Ai Haibara (灰原哀 Haibara Ai).
-Shiho adalah saudara .
+Shiho Miyano (宮野志保, Miyano Shiho), atau dikenal juga sebagai Ai Haibara, adalah salah satu karakter pada serial manga/anime Detektif Conan. Seperti Shinichi Kudo, ia juga mengecil karena APTX 4869 dan kemudian tinggal di rumah Prof. Hiroshi Agasa. Kemudian Prof. Agasa mengganti namanya menjadi Ai Haibara (灰原哀 Haibara Ai).
+Shiho adalah saudara.
 ## Biografi
 Sebelumnya, Shiho adalah anggota dari organisasi berjubah hitam dengan codename Sherry. Sejak kecil, dia disekolahkan di Amerika Serikat. Setelah menamatkan sekolahnya, dia kembali ke Jepang untuk melanjutkan proyek orang tuanya yang belum selesai. Dia adalah perempuan yang cerdas dan serius. Ia melanjutkan penelitian orang tuanya mengenai obat yang bisa membangkitkan orang mati, atau membuat awet muda. APTX4869 adalah salah satu obat yang diteliti oleh Shiho, tetapi obat tersebut masih dalam tahap percobaan.
 Ibu Shiho, Elena Miyano, adalah orang yang pendiam dan tidak begitu dikenal. Sedangkan ayah Shiho, Atsushi Miyano, adalah orang baik yang sangat terkenal di dunia ilmuwan. Namun, rumor yang beredar mengatakan bahwa Atsushi Miyano adalah ilmuwan gila yang diasingkan dari dunia ilmu pengetahuan. Prof. Agasa pernah bertemu dengan mereka dalam satu kesempatan. Dikabarkan bahwa orang tua Ai tewas dalam kecelakaan di tengah penelitian.
@@ -36,7 +36,7 @@ Amuro mengetahui atau masih mencurigai Haibara adalah Sherry setelah tahu Conan 
 9. Heiji Hattori
 Ia mengetahui identitas Haibara saat Conan memberitahunya. Di beberapa episode, sudah terlihat jelas Heiji mengetahui bahwa Haibara adalah mantan peneliti Organisasi Hitam.
 ## Akemi Miyano
-Akemi Miyano (dengan nama samaran Masami Hirota dalam organisasi) adalah kakak dari Shiho Miyano (Ai Haibara)yang bercode name Sherry dalam organisasi hitam. Dalam jilid kedua, Masami Hirota ditembak oleh Gin dalam kasus pencurian uang sebesar 1 Miliar. Ia menginginkan adiknya, Sherry dikembalikan dan dilepaskan dari organisasi, tetapi organisasi menolaknya dan malah menembaknya. Akemi Miyano juga adalah pacar dari Shuichi Akai, anggota FBI ( Federal Bureau of Investigation ) berdarah Jepang yang mendekati Akemi untuk mendapatkan informasi seputar dengan kepala pnelitian APTX4869. Namun pendekatan itu diketahui oleh organisasi dan tidak membuahkan apapun, melainkan Akemi ditembak sehingga Shuichi memiliki dendam yang besar kepada Gin.
+Akemi Miyano (dengan nama samaran Masami Hirota dalam organisasi) adalah kakak dari Shiho Miyano (Ai Haibara)yang bercode name Sherry dalam organisasi hitam. Dalam jilid kedua, Masami Hirota ditembak oleh Gin dalam kasus pencurian uang sebesar 1 Miliar. Ia menginginkan adiknya, Sherry dikembalikan dan dilepaskan dari organisasi, tetapi organisasi menolaknya dan malah menembaknya. Akemi Miyano juga adalah pacar dari Shuichi Akai, anggota FBI (Federal Bureau of Investigation) berdarah Jepang yang mendekati Akemi untuk mendapatkan informasi seputar dengan kepala pnelitian APTX4869. Namun pendekatan itu diketahui oleh organisasi dan tidak membuahkan apapun, melainkan Akemi ditembak sehingga Shuichi memiliki dendam yang besar kepada Gin.
 Awalnya, Akemi dan Shiho terlibat dalam organisasi hitam karena orang tua mereka yang bernama Atsushi Miyano dan Elena (yang berasal dari Britania Raya dan mempunyai code name Hell Angel). Atushi Miyano disebutkan sebagai "Ilmuwan gila yang diusir dari dunia pengetahuan", karena menciptakan obat yang dapat membangkitkan orang mati kembali.
 Walaupun Akemi kurang terlibat dengan organisasi, Ai tetap menganggapnya sebagai salah satu orang yang penting dalam hidupnya karena orang tuanya sudah meninggal sejak Ai lahir.
 

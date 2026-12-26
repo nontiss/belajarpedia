@@ -2,7 +2,7 @@
 title: The World Is Not Enough
 category: Film Britania Raya tahun 1999
 summary: The World Is Not Enough adalah film mata-mata tahun 1999, yang merupakan film kesembilan belas dalam seri James Bond yang diproduksi oleh Eon Productions dan yang ketiga yang dibintangi oleh Pierce Brosnan sebagai agen MI6 fiksi James Bond.
-tags: film britania raya tahun 1999, film james bond, film yang berlatar di azerbaijan, world, enough
+tags: film james bond, film yang berlatar di azerbaijan, world, enough
 ---
 
 The World Is Not Enough adalah film mata-mata tahun 1999, yang merupakan film kesembilan belas dalam seri James Bond yang diproduksi oleh Eon Productions dan yang ketiga yang dibintangi oleh Pierce Brosnan sebagai agen MI6 fiksi James Bond. Film ini disutradarai oleh Michael Apted, berdasarkan cerita asli dan skenario karya Neal Purvis, Robert Wade, dan Bruce Feirstein. Diproduksi oleh Michael G. Wilson dan Barbara Broccoli. Judul film ini merupakan terjemahan dari moto pada lambang keluarga Bond, yang pertama kali muncul dalam film "On Her Majesty's Secret Service."

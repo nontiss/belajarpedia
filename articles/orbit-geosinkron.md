@@ -2,7 +2,7 @@
 title: Orbit geosinkron
 category: Penjelajahan antariksa
 summary: Orbit Geosinkron adalah orbit suatu benda (umumnya satelit buatan) dengan bumi sebagai pusatnya, yang mempunyai perioda sama dengan rotasi bumi yaitu satu hari sideris atau 23,9344 jam.
-tags: penjelajahan antariksa, satelit, orbit bumi, orbit, geosinkron
+tags: satelit, orbit bumi, orbit, geosinkron
 ---
 
 Orbit Geosinkron adalah orbit suatu benda (umumnya satelit buatan) dengan bumi sebagai pusatnya, yang mempunyai perioda sama dengan rotasi bumi yaitu satu hari sideris atau 23,9344 jam. Secara geometri orbit ini mempunyai setengah sumbu utama (semimajor axis) yang panjangnya 42164.17 km.
@@ -75,7 +75,7 @@ Segmen darat pada orbit geosinkron adalah semua fasilitas dan sistem di Bumi yan
 - Rh = radius Hill Sphere
 - Rplanet = Radius planet
 ## Pustaka
-- Montenbruck, O., Gill, E. Satellite Orbits , Heidelberg, Springer Verlag, 2000.
-- Zee, Chong-Hung. Theory of Geostationary Satellites , New York, Kluwer Academic Publisher, 1989.
+- Montenbruck, O., Gill, E. Satellite Orbits, Heidelberg, Springer Verlag, 2000.
+- Zee, Chong-Hung. Theory of Geostationary Satellites, New York, Kluwer Academic Publisher, 1989.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Orbit_geosinkron

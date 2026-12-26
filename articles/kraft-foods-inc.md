@@ -2,7 +2,7 @@
 title: Kraft Foods Inc.
 category: Perusahaan makanan
 summary: Kraft Foods Inc. dulu adalah sebuah konglomerat makanan dan minuman multinasional asal Amerika Serikat. Sebanyak 40 merek milik perusahaan ini dulu juga telah berusia lebih dari 1 abad.
-tags: perusahaan makanan, perusahaan makanan amerika serikat, perusahaan yang didirikan tahun 1903, kraft, foods
+tags: perusahaan makanan amerika serikat, perusahaan yang didirikan tahun 1903, kraft, foods
 ---
 
 Kraft Foods Inc. dulu adalah sebuah konglomerat makanan dan minuman multinasional asal Amerika Serikat. Sebanyak 40 merek milik perusahaan ini dulu juga telah berusia lebih dari 1 abad.
@@ -19,14 +19,14 @@ Lahir di Stevensville, Ontario, Kanada pada tahun 1874, James L. Kraft kemudian 
 Pada tahun 1912, Kraft mendirikan kantor pusat di New York City. Pada tahun 1914, Kraft telah menjual 31 varian keju di Amerika Serikat, karena melakukan pengembangan produk secara besar-besaran, memperluas jangkauan pemasaran, dan membuka pabrik keju di Stockton, Illinois.
 Pada tahun 1915, Kraft menciptakan keju olahan terpasteurisasi yang tidak memerlukan refrigerasi, sehingga umur simpannya lebih panjang daripada keju biasa.
 Pada tahun 1927, Kraft mendirikan kantor penjualan di London dan Hamburg. Penjualan Kraft pada tahun 1927 pun mencapai $60,4 juta.
-Pada tahun 1928, Kraft mengakuisisi Phenix Cheese Company, produsen keju krim Philadelphia yang didirikan oleh Jason F. Whitney, Sr. Kraft kemudian mengubah namanya menjadi Kraft-Phenix Cheese Company .
+Pada tahun 1928, Kraft mengakuisisi Phenix Cheese Company, produsen keju krim Philadelphia yang didirikan oleh Jason F. Whitney, Sr. Kraft kemudian mengubah namanya menjadi Kraft-Phenix Cheese Company.
 Pada tahun 1929, The New York Times memberitakan bahwa Kraft-Phenix, The Hershey Company, dan Colgate sedang mempertimbangkan untuk bergabung. Pada tahun yang sama, diberitakan bahwa National Dairy, Borden, dan Standard Brands juga berniat untuk mengakuisisi Kraft-Phenix
 Pada tahun 1930, Kraft-Phenix telah menguasai 40% pangsa pasar keju di Amerika Serikat dan menjadi produsen olahan susu terbesar ketiga di Amerika Serikat, setelah National Dairy dan Borden.
 Awalnya, Kraftco hanya menjual olahan susu. Namun, Kraftco kemudian juga menjual permen karamel, makaroni, dan margarin. Pada dekade 1950-an, Kraftco tidak lagi memproduksi olahan susu yang tidak memiliki banyak nilai tambah, seperti susu cair. Pada akhirnya, olahan susu yang tetap diproduksi oleh Kraftco hanyalah keju.
 Pada tahun 1933, Kraftco mulai melakukan pemasaran melalui radio. Pada tahun 1935, Kraftco meluncurkan merek es krim Sealtest sebagai merek tunggal untuk menggantikan berbagai merek es krim regional yang mereka miliki.
-Pada dekade 1960-an, pengembangan produk dilakukan secara besar-besaran, dengan Kraftco meluncurkan jeli buah, awetan buah, marshmallow, saus barbeque, dan keju iris Kraft Singles . Pada tahun yang sama, Kraftco juga mengakuisisi Southern Oil Company asal Manchester.
+Pada dekade 1960-an, pengembangan produk dilakukan secara besar-besaran, dengan Kraftco meluncurkan jeli buah, awetan buah, marshmallow, saus barbeque, dan keju iris Kraft Singles. Pada tahun yang sama, Kraftco juga mengakuisisi Southern Oil Company asal Manchester.
 ## National Dairy menjadi Kraft
-Pada tahun 1969, National Dairy mengubah namanya menjadi Kraftco Corporation . Alasan resmi dari perubahan nama tersebut adalah: "Ekspansi dan inovasi telah membawa kami jauh dari bisnis susu dan es krim regional yang kami mulai pada tahun 1923. Penjualan dari produk tersebut relatif tidak banyak berubah dalam waktu sepuluh tahun terakhir, dan pada tahun 1969, menyumbang sekitar 25% dari penjualan kami."
+Pada tahun 1969, National Dairy mengubah namanya menjadi Kraftco Corporation. Alasan resmi dari perubahan nama tersebut adalah: "Ekspansi dan inovasi telah membawa kami jauh dari bisnis susu dan es krim regional yang kami mulai pada tahun 1923. Penjualan dari produk tersebut relatif tidak banyak berubah dalam waktu sepuluh tahun terakhir, dan pada tahun 1969, menyumbang sekitar 25% dari penjualan kami."
 Pada tahun 1972, Kraftco memindahkan kantor pusatnya ke Glenview, Illinois. Adapun usahanya melanjutkan produksi keju Kraft yang sebelumnya dilakukan langsung Ultrajaya. Berlokasi di Bandung, produk yang diedarkannya menggunakan merek "Kraft" dan "Qeju". Setelah pemisahan Kraft Foods dan Mondelēz, maka saham Kraft Foods, Inc. di PT Kraft Ultrajaya Indonesia (70%) lalu dialihkan kepada Mondelēz International, dengan sisanya tetap menjadi milik Ultrajaya. Kini, Kraft Ultrajaya Indonesia menggunakan merek Kraft dengan lisensi dari Kraft Heinz.
 Sebelumnya merek dan logo "Kraft" juga sempat dilekatkan pada kemasan Oreo, Ritz dan Belvita (eks-produk Nabisco, mulai 2005) dan produk biskuit eks-Danone seperti Biskuat mulai 2008. Produk Oreo, Ritz dan Biskuat menggunakan logo Kraft hingga 2013 ketika PT Kraft Indonesia berganti nama menjadi PT Mondelēz Indonesia Manufacturing.
 

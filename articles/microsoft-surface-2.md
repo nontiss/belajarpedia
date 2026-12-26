@@ -2,7 +2,7 @@
 title: Microsoft Surface 2
 category: Komputer tablet
 summary: Microsoft Surface 2 adalah tablet seri Surface Windows RT yang dibuat oleh Microsoft.
-tags: komputer tablet, perangkat keras microsoft, microsoft, surface
+tags: perangkat keras microsoft, microsoft, surface
 ---
 
 Microsoft Surface 2 adalah tablet seri Surface Windows RT yang dibuat oleh Microsoft. Diperkenalkan pada tanggal 23 September 2013 dan dirilis pada tanggal 22 Oktober 2013; tablet tersebut merupakan suksesor Surface RT yang dirilis pada 2012.
@@ -14,7 +14,7 @@ Pra-order untuk Surface 2 dibuka pada tanggal 24 September 2013, dan perangkat i
 Ulasan awal Surface 2 telah dicampur. Reviewer umumnya positif tentang hardware perangkat dan perbaikan jika dibandingkan dengan Surface RT. Namun, Surface 2 sering dikritik karena kurangnya dukungan untuk program desktop Windows tradisional dan rendahnya jumlah aplikasi berkualitas tinggi yang tersedia dari Windows Store.
 Versi dari Surface 2 dengan 4G LTE dan GPS rencananya akan diluncurkan pada awal 2014.
 ## Aksesoris
-Versi terbaru dari aksesoris penutup Surface are tersedia untuk Surface 2; Touch Cover 2 dan Type Cover 2 sedikit lebih tipis dari versi sebelumnya dan sekarang termasuk sistem backlight yang "dinamis". Touch Cover 2 memiliki lebih dari 1.092 sensor di atasnya dibandingkan dengan hanya 80 pada Touch Cover yang sebelumnya. The keyswitch length of the Type Cover 2 have been reduced from 2.5mm to 1.5mm. Aksesoris Power Cover terbaru juga tersedia untuk menambah kapasitas baterai tambahan 30Wh untuk perangkat. Tambahan dari Touch Cover 2 dan Type Cover 2 adalah adaptor nirkabel yang memungkinkan mereka untuk terhubung hingga 30 meter jauhnya melalui Bluetooth. Sebuah kickstand terbaru sekarang dapat dimiringkan pada sudut 55 derajat di samping asli sudut 22 derajat. Selama pembukaan nya, Microsoft juga meluncurkan Music Cover; variasi dari Touch Cover yang berfungsi sebagai DJ mixer dengan kontrol pemutaran, 16-tombol sampler, dan tiga slider. Sementara rilis publik utama telah diumumkan, itu akan dibagikan kepada musisi melalui kampanye Surface Remix Project .
+Versi terbaru dari aksesoris penutup Surface are tersedia untuk Surface 2; Touch Cover 2 dan Type Cover 2 sedikit lebih tipis dari versi sebelumnya dan sekarang termasuk sistem backlight yang "dinamis". Touch Cover 2 memiliki lebih dari 1.092 sensor di atasnya dibandingkan dengan hanya 80 pada Touch Cover yang sebelumnya. The keyswitch length of the Type Cover 2 have been reduced from 2.5mm to 1.5mm. Aksesoris Power Cover terbaru juga tersedia untuk menambah kapasitas baterai tambahan 30Wh untuk perangkat. Tambahan dari Touch Cover 2 dan Type Cover 2 adalah adaptor nirkabel yang memungkinkan mereka untuk terhubung hingga 30 meter jauhnya melalui Bluetooth. Sebuah kickstand terbaru sekarang dapat dimiringkan pada sudut 55 derajat di samping asli sudut 22 derajat. Selama pembukaan nya, Microsoft juga meluncurkan Music Cover; variasi dari Touch Cover yang berfungsi sebagai DJ mixer dengan kontrol pemutaran, 16-tombol sampler, dan tiga slider. Sementara rilis publik utama telah diumumkan, itu akan dibagikan kepada musisi melalui kampanye Surface Remix Project.
 ## Isu
 Karena ada masalah overheating. Microsoft mengatakan akan memberikan update untuk mencoba untuk memperbaiki masalah pada masa depan.
 ## Penerimaan

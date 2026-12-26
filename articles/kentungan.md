@@ -1,14 +1,14 @@
 ---
 title: Kentungan
 category: Ensiklopedia
-summary: Kentungan (atau Kentongan ) yang dalam bahasa lainnya disebut jidor adalah alat pemukul yang terbuat dari batang bambu atau batang kayu jati yang dipahat.
+summary: Kentungan (atau Kentongan) yang dalam bahasa lainnya disebut jidor adalah alat pemukul yang terbuat dari batang bambu atau batang kayu jati yang dipahat.
 tags: kentungan
 ---
 
-Kentungan (atau Kentongan ) yang dalam bahasa lainnya disebut jidor adalah alat pemukul yang terbuat dari batang bambu atau batang kayu jati yang dipahat.
+Kentungan (atau Kentongan) yang dalam bahasa lainnya disebut jidor adalah alat pemukul yang terbuat dari batang bambu atau batang kayu jati yang dipahat.
 Kegunaan kentungan didefinisikan sebagai tanda alarm, sinyal komunikasi jarak jauh, morse, penanda azan, maupun tanda bahaya. Ukuran kentungan tersebut berkisar antara diameter 40 cm dan tinggi 1,5–2 m. Kentungan sering diidentikkan dengan alat komunikasi zaman dahulu yang sering dimanfaatkan oleh penduduk yang tinggal di daerah perdesaan dan pergunungan.
 ## Sejarah
-Sejarah budaya kentungan sebenarnya dimulai sebenarnya berasal dari legenda Cheng Ho dari Tiongkok yang melakukan perjalanan dengan tujuan keagamaan. Selama penjalannya , Cheng Ho menemukan kentungan ini sebagai alat untuk berkomunikasi secara ritual keagamaan. Dari lubang tersebut, akan keluar bunyi-bunyian apabila dipukul. Kentungan tersebut biasa dilengkapi dengan sebuah tongkat pemukul yang sengaja digunakan untuk memukul bagian tengah kentungan tersebut untuk menghasilkan suatu suara yang khas. Kentungan tersebut dibunyikan dengan irama yang berbeda-beda dan keras untuk menunjukkan kegiatan atau peristiwa yang berbeda. Pendengar akan paham dengan sendirinya pesan yang disampaikan oleh kentungan tersebut. Biasanya, kentongan zaman dahulu ada di tempat tempat penting, seperti rumah kepala lurah atau RT, dan tempat lain.
+Sejarah budaya kentungan sebenarnya dimulai sebenarnya berasal dari legenda Cheng Ho dari Tiongkok yang melakukan perjalanan dengan tujuan keagamaan. Selama penjalannya, Cheng Ho menemukan kentungan ini sebagai alat untuk berkomunikasi secara ritual keagamaan. Dari lubang tersebut, akan keluar bunyi-bunyian apabila dipukul. Kentungan tersebut biasa dilengkapi dengan sebuah tongkat pemukul yang sengaja digunakan untuk memukul bagian tengah kentungan tersebut untuk menghasilkan suatu suara yang khas. Kentungan tersebut dibunyikan dengan irama yang berbeda-beda dan keras untuk menunjukkan kegiatan atau peristiwa yang berbeda. Pendengar akan paham dengan sendirinya pesan yang disampaikan oleh kentungan tersebut. Biasanya, kentongan zaman dahulu ada di tempat tempat penting, seperti rumah kepala lurah atau RT, dan tempat lain.
 ## Manfaat kentungan
 Awalnya, kentungan digunakan sebagai alat pendamping ronda untuk memberitahukan adanya pencuri atau bencana alam. Dalam masyarakat pedalaman, kentungan sering kali digunakan ketika surau-surau kecil atau sebagai pemanggil masyarakat untuk ke masjid apabila jam salat telah tiba. Namun, kentungan yang dikenal sebagai teknologi tradisional ini telah mengalami transformasi fungsi. Dalam masyarakat modern, kentungan dijadikan sebagai salah satu alat yang efektif untuk mencegah demam berdarah. Dengan kentungan, pemantauan terhadap pemberantasan sarang nyamuk pun dilakukan. Dalam masyarakat tani, sering kali menggunakan kentungan sebagai alat untuk mengusir hewan yang merusak tanaman dan padi warga.
 ## Kelebihan

@@ -2,7 +2,7 @@
 title: Batuk
 category: Refleks
 summary: Batuk adalah mekanisme pertahanan tubuh pada sistem pernapasan. Terjadinya batuk hanya merupakan gejala dari suatu penyakit atau reaksi tubuh terhadap gangguan pada saluran pernapasan oleh berbagai benda asing yang masuk ke dalamnya.
-tags: refleks, gejala penyakit, batuk
+tags: gejala penyakit, batuk
 ---
 
 Batuk adalah mekanisme pertahanan tubuh pada sistem pernapasan. Terjadinya batuk hanya merupakan gejala dari suatu penyakit atau reaksi tubuh terhadap gangguan pada saluran pernapasan oleh berbagai benda asing yang masuk ke dalamnya.
@@ -21,7 +21,7 @@ Influenza adalah penyakit yang menyebabkan gangguan pada hidung, tenggorokan dan
 Asma merupakan suatu kelainan pada saluran pernapasan yang menimbulkan radang kronik. Radang ini mengakibatkan aktivitas berlebih pada bronkus ketika menerima berbagai jenis rangsangan. Batuk menjadi gejala kedua dalam urutan gejala episodik pada asma. Penderita asma akan mengalami batuk setelah mengi. Seseorang dapat diperkirakan menderita asma jika sering terjadi batuk berulang pada dirinya.
 ## Penularan penyakit
 ## Tuberkulosis
-Pada paru-paru manusia penderita tuberkulosis terdapat agen infeksi bakteri yaitu Mycobacterium tuberculosis . Bakteri Mycobacterium tuberculosis merupakan bakteri tahan asam. Penularan penyakit tuberkulosis dapat terjadi pada saat batuk atau bersin. Penularnya adalah penderita tuberkulosis melalui bakteri tahan asam positif yang terkandung di dalam paru. Bakteri ini ikut serta pada percikan dahak ketika batuk. Bakteri menyebar ke udara dan menyebabkan infeksi apabila dihirup oleh orang sehat. Seorang didiagnosis menderita tuberkulosis jika mengalami batuk berdahak selama dua pekan dengan disertai darah.
+Pada paru-paru manusia penderita tuberkulosis terdapat agen infeksi bakteri yaitu Mycobacterium tuberculosis. Bakteri Mycobacterium tuberculosis merupakan bakteri tahan asam. Penularan penyakit tuberkulosis dapat terjadi pada saat batuk atau bersin. Penularnya adalah penderita tuberkulosis melalui bakteri tahan asam positif yang terkandung di dalam paru. Bakteri ini ikut serta pada percikan dahak ketika batuk. Bakteri menyebar ke udara dan menyebabkan infeksi apabila dihirup oleh orang sehat. Seorang didiagnosis menderita tuberkulosis jika mengalami batuk berdahak selama dua pekan dengan disertai darah.
 ## Pengobatan
 Batuk merupakan salah satu jenis penyakit yang dapat disembuhkan menggunakan rempah-rempah dan obat. Batuk dapat disembuhkan dengan meminum madu yang dicampur dengan perasan jeruk nipis yang telah direbus. Campuran madu dan jeruk nipis ini diminum sebanyak tiga kali sehari hingga batuk berhenti. Batuk juga dapat diobati dengan mengonsumsi buah dan biji delima. Jahe dan kunyit kandungan dari kedua rempah tersebut dapat membantu mengurangi batuk. Batuk juga dapat disembuhkan dengan meminum air rebusan daun afrika.
 

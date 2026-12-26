@@ -1,11 +1,11 @@
 ---
 title: Kaharuddin Datuk Rangkayo Basa
 category: Pejuang kemerdekaan Indonesia
-summary: Kaharuddin gelar Datuak Rangkayo Basa ( ) merupakan seorang perwira Kepolisian Republik Indonesia yang menjabat sebagai Gubernur Sumatera Barat yang pertama sejak 1958 hingga 1965, setelah provinsi Sumatra Tengah dimekarkan berdasarkan Unda
-tags: pejuang kemerdekaan indonesia, tokoh polri, tokoh kepolisian minangkabau, kaharuddin, datuk
+summary: Kaharuddin gelar Datuak Rangkayo Basa merupakan seorang perwira Kepolisian Republik Indonesia yang menjabat sebagai Gubernur Sumatera Barat yang pertama sejak 1958 hingga 1965, setelah provinsi Sumatra Tengah dimekarkan berdasarkan Unda
+tags: tokoh polri, tokoh kepolisian minangkabau, kaharuddin, datuk
 ---
 
-Kaharuddin gelar Datuak Rangkayo Basa ( ) merupakan seorang perwira Kepolisian Republik Indonesia yang menjabat sebagai Gubernur Sumatera Barat yang pertama sejak 1958 hingga 1965, setelah provinsi Sumatra Tengah dimekarkan berdasarkan Undang-undang Darurat Republik Indonesia Nomor 19 Tahun 1957. Sebelumnya, ia menjabat sebagai Kepala Kepolisian Sumatra Tengah. Masa jabatannya termasuk pergolakan Pemerintah Revolusioner Republik Indonesia di provinsi tersebut, yang telah ditentangnya sebelum pengangkatannya.
+Kaharuddin gelar Datuak Rangkayo Basa merupakan seorang perwira Kepolisian Republik Indonesia yang menjabat sebagai Gubernur Sumatera Barat yang pertama sejak 1958 hingga 1965, setelah provinsi Sumatra Tengah dimekarkan berdasarkan Undang-undang Darurat Republik Indonesia Nomor 19 Tahun 1957. Sebelumnya, ia menjabat sebagai Kepala Kepolisian Sumatra Tengah. Masa jabatannya termasuk pergolakan Pemerintah Revolusioner Republik Indonesia di provinsi tersebut, yang telah ditentangnya sebelum pengangkatannya.
 ## Kehidupan
 ## Kehidupan awal
 Kaharuddin dilahirkan di nagari Bayua, di tepi Danau Maninjau dan sekarang bagian dari Kabupaten Agam, pada tanggal 17 Januari 1906. Ia menempuh pendidikan di Hollandsch-Inlandsche School di Padang, dan kemudian Opleiding School Voor Inlandsche Ambtenaren (OSVIA) (Sekolah Pangreh-praja) di Fort de Kock (kini Bukittinggi). Istrinya, Mariah yang dinikahinya dalam tahun 1926, merupakan tamatan Hollandsch-Inlandsche School (HIS) (SD 7 tahun) di Sigli, Aceh.

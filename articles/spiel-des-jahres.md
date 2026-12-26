@@ -1,11 +1,11 @@
 ---
 title: Spiel des Jahres
 category: Board game awards
-summary: The Spiel des Jahres ( , "Game of the Year") is an award for board and card games, created in 1978 with the purpose of rewarding family-friendly game design and promoting excellent games in the German market.
-tags: board game awards, german awards, spiel des jahres winners, spiel, jahres
+summary: The Spiel des Jahres ("Game of the Year") is an award for board and card games, created in 1978 with the purpose of rewarding family-friendly game design and promoting excellent games in the German market.
+tags: german awards, spiel des jahres winners, spiel, jahres
 ---
 
-The Spiel des Jahres ( , "Game of the Year") is an award for board and card games, created in 1978 with the purpose of rewarding family-friendly game design and promoting excellent games in the German market. It is thought that the existence and popularity of the award was one of the major drivers of the quality of games coming out of Germany, particularly in the 1980s and 1990s. A Spiel des Jahres nomination can increase the typical sales of a game from 500–3,000 copies to around 10,000, and the winner can usually expect to sell as many as 500,000 copies. As Germany is considered the biggest for Board Games worldwide, being awarded 'Spiel des Jahres' has a tremendous impact for the success of any game.
+The Spiel des Jahres ("Game of the Year") is an award for board and card games, created in 1978 with the purpose of rewarding family-friendly game design and promoting excellent games in the German market. It is thought that the existence and popularity of the award was one of the major drivers of the quality of games coming out of Germany, particularly in the 1980s and 1990s. A Spiel des Jahres nomination can increase the typical sales of a game from 500–3,000 copies to around 10,000, and the winner can usually expect to sell as many as 500,000 copies. As Germany is considered the biggest for Board Games worldwide, being awarded 'Spiel des Jahres' has a tremendous impact for the success of any game.
 ## Award criteria
 The award is given by a jury of German-speaking board game critics from Germany, Austria, and Switzerland,
 - game concept (originality, playability, game value)

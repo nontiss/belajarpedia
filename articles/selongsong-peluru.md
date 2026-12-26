@@ -1,11 +1,11 @@
 ---
 title: Selongsong peluru
 category: Peluru
-summary: Selongsong peluru , kelongsong peluru , atau patrun ( ) adalah benda yang merupakan wadah yang membungkus proyektil peluru dan terdiri dari propelan (biasanya bubuk mesiu), rim, dan primer.
-tags: peluru, komponen senjata api, senjata api, selongsong
+summary: Selongsong peluru, kelongsong peluru, atau patrun adalah benda yang merupakan wadah yang membungkus proyektil peluru dan terdiri dari propelan (biasanya bubuk mesiu), rim, dan primer.
+tags: komponen senjata api, senjata api, selongsong
 ---
 
-Selongsong peluru , kelongsong peluru , atau patrun ( ) adalah benda yang merupakan wadah yang membungkus proyektil peluru dan terdiri dari propelan (biasanya bubuk mesiu), rim, dan primer. Bubuk mesiu berfungsi sebagai pencetus ledakan yang mendorong proyektil peluru dengan energi kinetik. Selongsong peluru baru di kenal pada penggunaan amunisi senjata api modern. Senapan api jenis awal seperti senapan sundut, senapan lontak atau pemuras belum mengenal penggunaan " selongsong " pada sebuah peluru.
+Selongsong peluru, kelongsong peluru, atau patrun adalah benda yang merupakan wadah yang membungkus proyektil peluru dan terdiri dari propelan (biasanya bubuk mesiu), rim, dan primer. Bubuk mesiu berfungsi sebagai pencetus ledakan yang mendorong proyektil peluru dengan energi kinetik. Selongsong peluru baru di kenal pada penggunaan amunisi senjata api modern. Senapan api jenis awal seperti senapan sundut, senapan lontak atau pemuras belum mengenal penggunaan " selongsong " pada sebuah peluru.
 Selongsong peluru secara kedap udara mengunci ruang pembakaran amunisi dari segala arah kecuali pada bagian bawah selongsong tersebut. Setelah pelatuk senapan ditarik, pin pemicu tembakan akan memukul primer (lihat keterangan gambar) dan memicunya, percikan api yang terjadi akibat pikulan pin pada primer akan membakar gas pada bubuk mesiu. Gas yang terbakar dari bubuk mesiu mendorong proyektil peluru lepas dari selongsong-nya. Setelah peluru terlepas, tekanan pada selongsong akan hilang menjadikan selongsong tersebut terlontar keluar dari ruang pembakaran.
 ## Kekeliruan bahasa
 Masyarakat awam umumnya menyebut rangkaian amunisi secara utuh sebagai " peluru ", di mana proyektil peluru, selongsong peluru, mesiu, dan primer termasuk di dalam sebuah " peluru ". Hal ini sebenarnya salah, karena istilah "peluru" sebenarnya hanya mengacu pada bagian proyektil dari amunisi tersebut, atau anak peluru yang ditembakkan, bukan keseluruhan dari amunisi tersebut. Istilah lainnya dari bidang senjata roket adalah hulu ledak.

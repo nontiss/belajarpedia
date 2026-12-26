@@ -1,11 +1,11 @@
 ---
 title: Benjamin Sheares
 category: Kelahiran 1907
-summary: Dr. Benjamin Henry Sheares ( ) adalah presiden Singapura kedua. Benjamin dikaruniai 3 putra dan naik takhta pada tanggal 2 Januari 1971 dan menjabat sampai ia meninggal dunia.
-tags: kelahiran 1907, kematian 1981, presiden singapura, benjamin, sheares
+summary: Dr. Benjamin Henry Sheares adalah presiden Singapura kedua. Benjamin dikaruniai 3 putra dan naik takhta pada tanggal 2 Januari 1971 dan menjabat sampai ia meninggal dunia.
+tags: kematian 1981, presiden singapura, benjamin, sheares
 ---
 
-Dr. Benjamin Henry Sheares ( ) adalah presiden Singapura kedua. Benjamin dikaruniai 3 putra dan naik takhta pada tanggal 2 Januari 1971 dan menjabat sampai ia meninggal dunia.
+Dr. Benjamin Henry Sheares adalah presiden Singapura kedua. Benjamin dikaruniai 3 putra dan naik takhta pada tanggal 2 Januari 1971 dan menjabat sampai ia meninggal dunia.
 ## Awal kehidupan
 Benjamin Sheares dilahirkan sebagai anak kedua dari enam bersaudara di Singapura dari keluarga Eurasia dengan garis keturunan Inggris. Ayahnya Edwin H. Sheares, seorang penyelia teknis Departemen Pekerjaan Umum, lahir di Inggris dan dibesarkan di India. Edwin kemudian pindah ke Penang dan menikahi Lilian Gómez kelahiran Singapura, keturunan Cina Singapura dan Spanyol, dan memiliki enam anak - yang pertama meninggal saat masih bayi. Hidup itu sulit bagi keluarga Sheares dengan gaji yang sedikit yang diterima Edwin dari jabatannya.
 Sebagai anak muda, Sheares dikenal sebagai Ben atau Bennie. Dia adalah anak pendiam yang menyimpan banyak hal untuk dirinya sendiri dan suka bermain di Peirce Reservoir, tempat ayahnya bekerja.

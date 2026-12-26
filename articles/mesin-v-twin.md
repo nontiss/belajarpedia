@@ -1,11 +1,11 @@
 ---
 title: Mesin V-twin
 category: Mesin
-summary: Mesin V-twin , juga disebut mesin V2 , adalah mesin pembakaran internal dua silinder di mana silinder disusun dalam konfigurasi V.
-tags: mesin, teknik otomotif, konfigurasi mesin piston
+summary: Mesin V-twin, juga disebut mesin V2, adalah mesin pembakaran internal dua silinder di mana silinder disusun dalam konfigurasi V.
+tags: teknik otomotif, konfigurasi mesin piston
 ---
 
-Mesin V-twin , juga disebut mesin V2 , adalah mesin pembakaran internal dua silinder di mana silinder disusun dalam konfigurasi V.
+Mesin V-twin, juga disebut mesin V2, adalah mesin pembakaran internal dua silinder di mana silinder disusun dalam konfigurasi V.
 ## Sejarah
 Gottlieb Daimler membangun sebuah mesin V-twin pada tahun 1889. Itu digunakan sebagai powerplant stasioner dan daya ke kapal. Ia juga menggunakan dalam mobil kedua Daimler, 1889 Stahlradwagen ("mobil roda baja "). Mesin ini juga diproduksi di bawah lisensi di Prancis oleh Panhard et Levassor.
 Pada tahun 1903, baik Glenn Curtiss di Amerika Serikat dan NSU di Jerman mulai membangun mesin V-twin untuk digunakan dalam sepeda motor masing-masing. Peugeot, yang telah menggunakan Panhard-built Daimler V-twin di mobil pertama,

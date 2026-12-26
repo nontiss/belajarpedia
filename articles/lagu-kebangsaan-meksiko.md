@@ -2,7 +2,7 @@
 title: Lagu kebangsaan Meksiko
 category: Lagu kebangsaan
 summary: Himno Nacional Mexicano adalah lagu kebangsaan Meksiko yang mulai digunakan pada tahun 1854 dan mendapatkan status resminya pada tahun 1943.
-tags: lagu kebangsaan, musik di meksiko, kebangsaan, meksiko
+tags: musik di meksiko, kebangsaan, meksiko
 ---
 
 Himno Nacional Mexicano adalah lagu kebangsaan Meksiko yang mulai digunakan pada tahun 1854 dan mendapatkan status resminya pada tahun 1943. Lagu ini disebut pula "Mexicanos, al gritto de guerra" (Orang Meksiko, menuju tangisan perang) sesuai pada lirik yang terdapat pada bait pertama bagian korus. Lirik lagu ini diciptakan oleh Francisco González Bocanegra dan musiknya oleh Jaime Nunó Roca.

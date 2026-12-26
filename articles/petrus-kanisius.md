@@ -1,11 +1,11 @@
 ---
 title: Petrus Kanisius
 category: Orang kudus
-summary: Petrus Kanisius ( , ; 8 Mei 1521 – 21 Desember 1597) adalah seorang Yesuit dari Belanda yang mendukung ajaran Katolik sepanjang Reformasi Protestan di Jerman, Austria, Bohemia, Moravia, Swiss, dan Kepulauan Britania.
-tags: orang kudus, yesuit, pujangga gereja, petrus, kanisius
+summary: Petrus Kanisius (8 Mei 1521 – 21 Desember 1597) adalah seorang Yesuit dari Belanda yang mendukung ajaran Katolik sepanjang Reformasi Protestan di Jerman, Austria, Bohemia, Moravia, Swiss, dan Kepulauan Britania.
+tags: yesuit, pujangga gereja, petrus, kanisius
 ---
 
-Petrus Kanisius ( , ; 8 Mei 1521 – 21 Desember 1597) adalah seorang Yesuit dari Belanda yang mendukung ajaran Katolik sepanjang Reformasi Protestan di Jerman, Austria, Bohemia, Moravia, Swiss, dan Kepulauan Britania. Para Yesuit, saat itu dipimpin oleh Kanisius, berperan penting dalam pemulihan Gereja Katolik di Jerman.
+Petrus Kanisius (8 Mei 1521 – 21 Desember 1597) adalah seorang Yesuit dari Belanda yang mendukung ajaran Katolik sepanjang Reformasi Protestan di Jerman, Austria, Bohemia, Moravia, Swiss, dan Kepulauan Britania. Para Yesuit, saat itu dipimpin oleh Kanisius, berperan penting dalam pemulihan Gereja Katolik di Jerman.
 Ia dihormati dalam Gereja Katolik sebagai santo dan pujangga gereja.
 ## Biografi
 ## Awal kehidupan
@@ -24,12 +24,12 @@ Ia meninggal di dalam sebuah kolese yang ia dirikan di Fribourg, Swiss. Kanisius
 ## Indonesia
 Semangat Kanisius dibawa di Indonesia dan namanya diabadikan pada sebuah penerbitan di Indonesia, Penerbit Kanisius dan berbagai lembaga pendidikan seperti Kolese Kanisius Jakarta, Seminari Petrus Kanisius Mertoyudan, dan Yayasan Kanisius di Keuskupan Agung Semarang.
 ## Karya
-- (1555) Summa doctrinae christianae ( Suatu ringkasan ajaran Kristiani )
+- (1555) Summa doctrinae christianae (Suatu ringkasan ajaran Kristiani)
 Versi lebih panjang (dengan kutipan resmi):
 - Vol. 1: Faith, Hope, Charity, the Precepts of the Church
 - Vol. 2: The Sacraments
 - Vol. 3: Christian Justification, good works, Cardinal Virtues, Gifts and Fruits of the Holy Ghost, Eight Beatitudes, Evangelical Counsels, etc.
-- (1556) Catechismus minor ( Sebuah katekismus yang lebih kecil )
-- (1558) Parvus catechismus catholicorum ( Sebuah katekismus kecil untuk Katolik )
+- (1556) Catechismus minor (Sebuah katekismus yang lebih kecil)
+- (1558) Parvus catechismus catholicorum (Sebuah katekismus kecil untuk Katolik)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Petrus_Kanisius

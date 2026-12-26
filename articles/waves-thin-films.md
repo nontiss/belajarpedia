@@ -1,15 +1,15 @@
 ---
 title: Waves/Thin Films
 category: Buku pelajaran (Inggris)
-summary: Figure 1.14 : Plane light wave normally incident on a transparent thin film of thickness and index of refraction .
+summary: Figure 1.14: Plane light wave normally incident on a transparent thin film of thickness and index of refraction.
 tags: waves, films
 ---
 
 ## Thin Films
-Figure 1.14 : Plane light wave normally incident on a transparent thin film of thickness and index of refraction . Partial reflection occurs at the front surface of the film, resulting in beam A, and at the rear surface, resulting in beam B. Much of the wave passes completely through the film, as with C.
+Figure 1.14: Plane light wave normally incident on a transparent thin film of thickness and index of refraction. Partial reflection occurs at the front surface of the film, resulting in beam A, and at the rear surface, resulting in beam B. Much of the wave passes completely through the film, as with C.
 One of the most revealing examples of interference occurs when light interacts with a thin film of transparent material such as a soap bubble. Figure 1.14 shows how a plane wave normally incident on the film is partially reflected by the front and rear surfaces. The waves reflected off the front and rear surfaces of the film interfere with each other. The interference can be either constructive or destructive depending on the phase difference between the two reflected waves.
-If the wavelength of the incoming wave is , one would naively expect constructive interference to occur between the A and B beams if were an integral multiple of .
-Two factors complicate this picture. First, the wavelength inside the film is not , but , where is the index of refraction of the film. Constructive interference would then occur if . Second, it turns out that an additional phase shift of half a wavelength occurs upon reflection when the wave is incident on material with a higher index of refraction than the medium in which the incident beam is immersed. This phase shift doesn't occur when light is reflected from a region with lower index of refraction than felt by the incident beam. Thus beam B doesn't acquire any additional phase shift upon reflection. As a consequence, constructive interference actually occurs when
+If the wavelength of the incoming wave is, one would naively expect constructive interference to occur between the A and B beams if were an integral multiple of.
+Two factors complicate this picture. First, the wavelength inside the film is not, but, where is the index of refraction of the film. Constructive interference would then occur if. Second, it turns out that an additional phase shift of half a wavelength occurs upon reflection when the wave is incident on material with a higher index of refraction than the medium in which the incident beam is immersed. This phase shift doesn't occur when light is reflected from a region with lower index of refraction than felt by the incident beam. Thus beam B doesn't acquire any additional phase shift upon reflection. As a consequence, constructive interference actually occurs when
 - (2.23)
 while destructive interference results when
 - (2.24)

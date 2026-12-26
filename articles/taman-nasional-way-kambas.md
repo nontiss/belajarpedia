@@ -2,7 +2,7 @@
 title: Taman Nasional Way Kambas
 category: Labuhan Ratu, Lampung Timur
 summary: Taman Nasional Way Kambas (TNWK) adalah taman nasional perlindungan gajah yang terletak di daerah Lampung tepatnya di Kecamatan Labuhan Ratu, Lampung Timur, Indonesia.
-tags: labuhan ratu  lampung timur, tempat wisata di lampung, taman nasional way kambas, taman, nasional
+tags: labuhan ratu lampung timur, tempat wisata di lampung, taman nasional way kambas, taman, nasional
 ---
 
 Taman Nasional Way Kambas (TNWK) adalah taman nasional perlindungan gajah yang terletak di daerah Lampung tepatnya di Kecamatan Labuhan Ratu, Lampung Timur, Indonesia. Selain di Way Kambas, sekolah gajah (Pusat Latihan Gajah) juga bisa ditemui di Minas, Riau. Gajah Sumatra (Elephas maximus sumatranus) yang hidup di kawasan ini semakin berkurang jumlahnya.

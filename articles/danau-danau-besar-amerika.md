@@ -1,11 +1,11 @@
 ---
 title: Danau-Danau Besar (Amerika)
 category: Danau Besar
-summary: Danau-Danau Besar (Bahasa Inggris: Great Lakes ) adalah kelompok lima danau besar di Amerika Utara di atau dekat perbatasan Kanada-Amerika Serikat. Nyatanya semuanya adalah danau air tawar terbesar di bumi.
-tags: danau besar, danau di amerika serikat, danau di kanada, danau, besar
+summary: Danau-Danau Besar (Bahasa Inggris: Great Lakes) adalah kelompok lima danau besar di Amerika Utara di atau dekat perbatasan Kanada-Amerika Serikat. Nyatanya semuanya adalah danau air tawar terbesar di bumi.
+tags: danau di amerika serikat, danau di kanada, danau, besar
 ---
 
-Danau-Danau Besar (Bahasa Inggris: Great Lakes ) adalah kelompok lima danau besar di Amerika Utara di atau dekat perbatasan Kanada-Amerika Serikat. Nyatanya semuanya adalah danau air tawar terbesar di bumi. 4 dari 5 danau-danau besar berada di Kanada sekaligus Amerika Serikat. Danau Michigan merupakan satu-satunya danau besar yang seluruh wilayahnya berada di Amerika Serikat. Sistem Danau-Danau Besar ini adalah sistem air tawar terbesar di dunia. Mereka kadang dijuluki dengan laut dalam daratan ( inland seas ). Danau-Danau Besar berakhir di Samudra Atlantik melalui Sungai St. Lawrence.
+Danau-Danau Besar (Bahasa Inggris: Great Lakes) adalah kelompok lima danau besar di Amerika Utara di atau dekat perbatasan Kanada-Amerika Serikat. Nyatanya semuanya adalah danau air tawar terbesar di bumi. 4 dari 5 danau-danau besar berada di Kanada sekaligus Amerika Serikat. Danau Michigan merupakan satu-satunya danau besar yang seluruh wilayahnya berada di Amerika Serikat. Sistem Danau-Danau Besar ini adalah sistem air tawar terbesar di dunia. Mereka kadang dijuluki dengan laut dalam daratan (inland seas). Danau-Danau Besar berakhir di Samudra Atlantik melalui Sungai St. Lawrence.
 ## Danau-danau
 Danau-Danau Besar terdiri dari:
 ## Danau Superior
@@ -13,7 +13,7 @@ Danau ini memiliki volume yang terbesar dan terdalam, lebih besar dari Skotlandi
 Etienne Brule adalah orang Eropa pertama yang mengunjungi danau ini, namun penduduk asli Ojibwa dan Menominee tinggal di sana selama berabad-abad sebelum kedatangan orang Eropa pada tahun 1623.
 ## Danau Michigan
 Danau ini memiliki volume air terbesar kedua dan area terbesar ketiga (seluas 22.400 mil2 atau 58.000 km2); dan satu-satunya yang seluruh kawasan danau masuk dalam wilayah Amerika Serikat. Setelah Danau Victoria di Afrika, maka Danau Michigan menduduki urutan keempat terbesar di dunia.
-Danau Michigan dijelajahi pada tahun 1634 oleh Jean Nicolet , memiliki panjang 494 km, lebar 190 km, dan kedalaman 870 kaki (265 m), pada titik terdalam. Pelabuhan utamanya adalah Chicago, Illinois; Milwaukee, Wisconsin; Gary, Indiana dan South Bend, Indiana.
+Danau Michigan dijelajahi pada tahun 1634 oleh Jean Nicolet, memiliki panjang 494 km, lebar 190 km, dan kedalaman 870 kaki (265 m), pada titik terdalam. Pelabuhan utamanya adalah Chicago, Illinois; Milwaukee, Wisconsin; Gary, Indiana dan South Bend, Indiana.
 ## Danau Huron
 Danau ini memiliki volume air terbesar ketiga dan area terbesar kedua (seluas 23.000 mil2 atau 59.600 km2). Setelah Danau Victoria di Afrika, maka Danau Huron menduduki urutan ketiga terbesar di dunia.
 Dikunjungi oleh Etienne Brule dan Samuel de Champlain sekitar tahun 1610, maka Danau Huron mungkin adalah Danau Besar pertama yang pernah disaksikan oleh para penjelajah dari Eropa. Danau ini memiliki panjang 515 km, lebar 190 km, dan pada titik terdalam mencapai kedalaman 750 kaki (230 m). Pelabuhan utamanya di danau ini adalah London, Ontario dan Bay City, Michigan.

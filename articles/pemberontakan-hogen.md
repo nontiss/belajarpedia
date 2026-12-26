@@ -2,7 +2,7 @@
 title: Pemberontakan Hōgen
 category: Sejarah Jepang
 summary: adalah peristiwa pertikaian yang berakhir dengan pertempuran antara pengikut mantan Kaisar Sutoku dan pengikut Kaisar Go-Shirakawa yang terjadi pada zaman Hōgen (bulan Juli 1156) akibat masalah suksesi tahta kekaisaran.
-tags: sejarah jepang, pemberontakan di jepang, pemberontakan
+tags: pemberontakan di jepang, pemberontakan
 ---
 
 adalah peristiwa pertikaian yang berakhir dengan pertempuran antara pengikut mantan Kaisar Sutoku dan pengikut Kaisar Go-Shirakawa yang terjadi pada zaman Hōgen (bulan Juli 1156) akibat masalah suksesi tahta kekaisaran.
@@ -18,6 +18,6 @@ Dini hari 11 Juli 1156, pasukan pihak kaisar yang dibagi menjadi 3 kelompok: 300
 Pada akhirnya, Yoshitomo meminta izin kepada kaisar untuk membakar istana musuh dengan menggunakan api. Permintaan ini dikabulkan, dan pasukan mantan Kaisar Sutoku menjadi sibuk memadamkan api sambil bertahan dari serangan musuh. Pertempuran dimenangkan pihak Kaisar Go-Shirakawa setelah pasukan mantan kaisar melarikan diri.
 ## Pasca pertempuran
 Di pihak pasukan mantan kaisar, Yorinaga tewas dalam pertempuran, sedangkan Tameyoshi dan Tadamasa menerima hukuman penggal di Rokujōgawara. Mantan Kaisar Sutoku diasingkan ke Sanuki, dan hingga tutup usia tidak pernah bisa kembali ke Kyoto. Tametomo yang terkenal sebagai pemanah jitu berhasil melarikan diri tetapi tertangkap. Menurut legenda, sebelum dikirim ke pembuangan di Izu, otot lengan sebelah kiri Tametomo dipotong agar tidak lagi bisa memanah.
-Kaisar Go-Shirakawa berhasil menghancurkan pihak oposisi, tetapi rakyat menjadi terkejut setelah konfik di istana ternyata diselesaikan melalui pertempuran yang menghancurkan kota Kyoto. Setelah ratusan tahun tidak pernah ada pelaksanaan hukuman mati di di Kyoto, rakyat melihat hukuman mati yang dijatuhkan kepada pendukung mantan kaisar yang tertangkap. Kalangan samurai jadi mulai ditakuti kalangan bangsawan hingga rakyat biasa. Dalam buku sejarah zaman Kamakura yang disebut Gukanshō dicatat bahwa Pemberontakan Hōgen menandai dimulainya "era kaum samurai" ( Musha no yō ). Pemberontakan Hōgen menjadi sebab tidak langsung Pemberontakan Heiji yang terjadi 3 tahun kemudian .
+Kaisar Go-Shirakawa berhasil menghancurkan pihak oposisi, tetapi rakyat menjadi terkejut setelah konfik di istana ternyata diselesaikan melalui pertempuran yang menghancurkan kota Kyoto. Setelah ratusan tahun tidak pernah ada pelaksanaan hukuman mati di di Kyoto, rakyat melihat hukuman mati yang dijatuhkan kepada pendukung mantan kaisar yang tertangkap. Kalangan samurai jadi mulai ditakuti kalangan bangsawan hingga rakyat biasa. Dalam buku sejarah zaman Kamakura yang disebut Gukanshō dicatat bahwa Pemberontakan Hōgen menandai dimulainya "era kaum samurai" (Musha no yō). Pemberontakan Hōgen menjadi sebab tidak langsung Pemberontakan Heiji yang terjadi 3 tahun kemudian.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pemberontakan_Hōgen

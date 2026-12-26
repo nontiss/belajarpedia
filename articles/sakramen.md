@@ -1,11 +1,11 @@
 ---
 title: Sakramen
 category: Sakramen Kristen
-summary: Sakramen ( ), kata sifatnya yaitu sakramental ( ), dalam konteks tertentu dianggap sebagai suatu ritus agama Kristen yang mana merupakan perantara (penyalur) rahmat dari Allah (ilahi).
-tags: sakramen kristen, sakramen
+summary: Sakramen, kata sifatnya yaitu sakramental, dalam konteks tertentu dianggap sebagai suatu ritus agama Kristen yang mana merupakan perantara (penyalur) rahmat dari Allah (ilahi).
+tags: sakramen
 ---
 
-Sakramen ( ), kata sifatnya yaitu sakramental ( ), dalam konteks tertentu dianggap sebagai suatu ritus agama Kristen yang mana merupakan perantara (penyalur) rahmat dari Allah (ilahi). Kata 'sakramen' berasal dari Bahasa Latin sacramentum yang secara harafiah berarti "menjadikan suci". Salah satu contoh penggunaan kata sacramentum adalah sebagai sebutan untuk sumpah bakti yang diikrarkan para prajurit Romawi; istilah ini kemudian digunakan oleh Gereja dalam pengertian harfiahnya dan bukan dalam pengertian sumpah tadi. Selaras dengan dalamnya makna yang dikandungnya, Gereja-Gereja Timur biasa menyebut Sakramen dengan sebutan "Misteri" atau "Misteri Suci".
+Sakramen, kata sifatnya yaitu sakramental, dalam konteks tertentu dianggap sebagai suatu ritus agama Kristen yang mana merupakan perantara (penyalur) rahmat dari Allah (ilahi). Kata 'sakramen' berasal dari Bahasa Latin sacramentum yang secara harafiah berarti "menjadikan suci". Salah satu contoh penggunaan kata sacramentum adalah sebagai sebutan untuk sumpah bakti yang diikrarkan para prajurit Romawi; istilah ini kemudian digunakan oleh Gereja dalam pengertian harfiahnya dan bukan dalam pengertian sumpah tadi. Selaras dengan dalamnya makna yang dikandungnya, Gereja-Gereja Timur biasa menyebut Sakramen dengan sebutan "Misteri" atau "Misteri Suci".
 Gereja-Gereja Katolik, Ortodoks Timur, Ortodoks Oriental, Asiria Timur, Anglikan, Methodis, dan Lutheran yakin bahwa sakramen-sakramen bukan sekadar simbol-simbol belaka, melainkan "tanda-tanda atau simbol-simbol yang mengeluarkan apa yang dilambangkannya", jadi, sakramen-sakramen, di dalamnya dan daripadanya, yang dilayankan dengan benar, digunakan Allah sebagai sarana untuk mengomunikasikan rahmat bagi umat beriman yang menerimanya.
 Sakramen-sakramen biasanya dilayankan oleh klerus (pada tahapan tertentu), dan umumnya dipahami melibatkan unsur-unsur yang terlihat dan yang tak terlihat. Unsur yang tak terlihat (yang bermanifestasi di dalam diri) dianggap terjadi berkat karya Roh Kudus, rahmat Allah bekerja di dalam diri para penerima sakramen. Sedangkan unsur yang terlihat (atau yang tampak dari luar) meliputi penggunaan benda-benda seperti air, minyak, roti, serta hosti dan anggur yang dikonsekrasi; penumpangan tangan; di mana semuanya diteguhkan dengan suatu pernyataan oleh pelayan sakramen.
 ## Protestan

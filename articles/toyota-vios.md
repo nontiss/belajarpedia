@@ -2,7 +2,7 @@
 title: Toyota Vios
 category: Kendaraan Toyota
 summary: Toyota Vios adalah mobil sedan kecil yang dibuat oleh Toyota untuk pasar Asia Tenggara. Vios juga dibuat dan dijual di Cina.
-tags: kendaraan toyota, sedan, toyota
+tags: sedan, toyota
 ---
 
 Toyota Vios adalah mobil sedan kecil yang dibuat oleh Toyota untuk pasar Asia Tenggara. Vios juga dibuat dan dijual di Cina.

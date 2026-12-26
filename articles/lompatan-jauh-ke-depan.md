@@ -2,7 +2,7 @@
 title: Lompatan Jauh ke Depan
 category: Politik Tiongkok
 summary: Lompatan Jauh ke Depan (Hanzi Sederhana: 大跃进, Hanzi tradisional: 大躍進, pinyin: Dà yuè jìn) adalah kampanye ekonomi dan sosial di Republik Rakyat Tiongkok (RRT) dari tahun 1958 hingga 1962, yang dipimpin oleh Partai Komunis Tiongkok (PKT).
-tags: politik tiongkok, lompatan, depan
+tags: lompatan, depan
 ---
 
 Lompatan Jauh ke Depan (Hanzi Sederhana: 大跃进, Hanzi tradisional: 大躍進, pinyin: Dà yuè jìn) adalah kampanye ekonomi dan sosial di Republik Rakyat Tiongkok (RRT) dari tahun 1958 hingga 1962, yang dipimpin oleh Partai Komunis Tiongkok (PKT). Ketua Partai Mao Zedong meluncurkan kampanye untuk merekonstruksi negara dari ekonomi agraris menjadi masyarakat industri melalui pembentukan komune rakyat. Mao menetapkan bahwa upaya untuk melipatgandakan hasil panen biji-bijian dan membawa industri ke pedesaan harus ditingkatkan. Para pejabat lokal takut akan Kampanye Anti-Golongan Kanan dan mereka berlomba-lomba untuk memenuhi atau melebihi kuota yang didasarkan pada klaim Mao yang dibesar-besarkan, mengumpulkan "kelebihan" yang tidak ada dan membiarkan para petani mati kelaparan. Para pejabat yang lebih tinggi tidak berani melaporkan bencana ekonomi yang disebabkan oleh kebijakan-kebijakan tersebut, dan para pejabat nasional, yang menyalahkan cuaca buruk sebagai penyebab turunnya produksi pangan, hanya sedikit atau bahkan tidak sama sekali melakukan tindakan. Jutaan orang meninggal di Tiongkok selama Lompatan Besar, dengan perkiraan berkisar antara 15 hingga 55 juta orang, menjadikan Kelaparan Besar Tiongkok sebagai bencana kelaparan terbesar atau kedua terbesar dalam sejarah manusia.

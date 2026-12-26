@@ -1,11 +1,11 @@
 ---
 title: Julia Gillard
 category: Kelahiran 1961
-summary: Julia Eileen Gillard atau lebih dikenal dengan nama "Gillie" ( ) adalah Perdana Menteri Australia sejak 24 Juni 2010 hingga 27 Juni 2013 dan merupakan wanita pertama yang menjadi perdana menteri Australia.
-tags: kelahiran 1961, perdana menteri australia, penguasa perempuan, julia, gillard
+summary: Julia Eileen Gillard atau lebih dikenal dengan nama "Gillie" adalah Perdana Menteri Australia sejak 24 Juni 2010 hingga 27 Juni 2013 dan merupakan wanita pertama yang menjadi perdana menteri Australia.
+tags: perdana menteri australia, penguasa perempuan, julia, gillard
 ---
 
-Julia Eileen Gillard atau lebih dikenal dengan nama "Gillie" ( ) adalah Perdana Menteri Australia sejak 24 Juni 2010 hingga 27 Juni 2013 dan merupakan wanita pertama yang menjadi perdana menteri Australia.
+Julia Eileen Gillard atau lebih dikenal dengan nama "Gillie" adalah Perdana Menteri Australia sejak 24 Juni 2010 hingga 27 Juni 2013 dan merupakan wanita pertama yang menjadi perdana menteri Australia.
 Gillard memulai karier politiknya pada tahun 1998 untuk menjadi Anggota Parlemen mewakili Lalor. Ia merupakan anggota Partai Buruh Australia (ALP). Selama di parlemen, Gillard dipromosikan ke beberapa posisi tinggi di kabinet bayangan oposisi dan mengambil beberapa tanggung jawab penting selama ALP berada dalam oposisi. Pada tahun 2006, setelah pengunduran diri Mark Latham pada tahun 2006 dan terpilihnya Kevin Rudd sebagai Pemimpin ALP, Gillard dipromosikan sebagai Wakil Pemimpin ALP. Pada tahun 2007, ALP memenangkan pemilu dan Rudd diangkat menjadi Perdana Menteri Australia sementara Gillard diangkat menjadi Wakil Perdana Menteri dan 3 posisi kabinet lainnya. Pada tahun 2010, melalui pemilihan ketua partai, Gillard terpilih sebagai pemimpin dan otomatis akan menjadi Perdana Menteri menggantikan Rudd.
 Gillard menjadi Perdana Menteri pada bulan Juni 2010. Gillard memimpin partainya dalam kemenangan pada Pemilu 2010. Setelah kemenangan Gillard, ia mulai mempromosikan beberapa kebijakan-kebijakannya seperti UU Pekerjaaan yang lebih baik dan penambahan dana-dana untuk sekolah publik. Meskipun ada prestasi yang dihasilkan Gillard, ia jatuh ke dalam titik di mana ia tidak populer dan menyebabkan jatuhnya elektabilitas ALP dalam menghadapi pemilu di bulan September 2013 mendatang. Setelah berkali-kali selamat dari tantangan kepemimpinan sebelumnya, Gillard akhirnya dikalahkan dalam tantangan kepemimpinan di bulan Juni 2013 oleh Kevin Rudd yang merebut posisi Gillard dengan cara yang sama dilakukan Gillard pada 2010 lalu. Gillard mengakhiri kariernya sebagai Perdana Menteri pada 2013 dan mengumumkan bahwa ia pensiun permanen dari politik.
 ## Kehidupan awal

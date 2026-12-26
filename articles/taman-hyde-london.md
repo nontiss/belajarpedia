@@ -1,16 +1,16 @@
 ---
 title: Taman Hyde, London
 category: Taman di Britania Raya
-summary: Taman Hyde (bahasa Inggris: Hyde Park ) adalah salah satu taman terbesar di pusat London, Inggris. Taman ini dipisah oleh Danau Serpentine.
-tags: taman di britania raya, london, taman
+summary: Taman Hyde (bahasa Inggris: Hyde Park) adalah salah satu taman terbesar di pusat London, Inggris. Taman ini dipisah oleh Danau Serpentine.
+tags: london, taman
 ---
 
-Taman Hyde (bahasa Inggris: Hyde Park ) adalah salah satu taman terbesar di pusat London, Inggris. Taman ini dipisah oleh Danau Serpentine. Taman ini menyambung dengan Taman Kensington yang dianggap sebagai bagian dari Taman Hyde, tetapi secara teknis keduanya merupakan taman yang terpisah. Luas Taman Hyde adalah 1,4 km2 dan Taman Kensington adalah 1,1 km2 jumlah luas kawasannya 2,5 km2.
+Taman Hyde (bahasa Inggris: Hyde Park) adalah salah satu taman terbesar di pusat London, Inggris. Taman ini dipisah oleh Danau Serpentine. Taman ini menyambung dengan Taman Kensington yang dianggap sebagai bagian dari Taman Hyde, tetapi secara teknis keduanya merupakan taman yang terpisah. Luas Taman Hyde adalah 1,4 km2 dan Taman Kensington adalah 1,1 km2 jumlah luas kawasannya 2,5 km2.
 Taman ini adalah tempat dilaksanakannya The Great Exhibition (Pameran Raya) pada tahun 1851, dan di taman ini didirikan gedung kaca bernama The Crystal Palace yang dirancang oleh Joseph Paxton.
 Taman ini sering menjadi lokasi unjuk rasa massal. The Chartists, the Suffragettes dan Koalisi "Stop The War" telah mengadakan unjuk rasa di taman ini.
 Pada pengeboman Taman Hyde dan Taman Regents yang terjadi pada 20 Juli 1982, dua bom yang dikaitkan dengan Tentara Republik Irlandia Sementara menyebabkan kematian delapan anggota Household Cavalry dan Royal Green Jackets dan tujuh kuda.
 ## Tempat-tempat minat pelawat
-Tempat-tempat minat pelawat termasuk Sudut Penutur (terletak di timur laut dekat Marble Arch), yang mana ia adalah tempat bekas gallow Tyburn, dan Rotten Row, yang berada di sebelah utara tampak Istana Crystal. Di sebelah tenggara adalah Hyde Park Corner. Selatan Tasik Serpentine adalah peringatan Diana, Putri Wales, sebuah air pancur batu bujur dibuka pada 20 Juli 2004. Suatu spesimen mengagumkan kekhairanan botanikal adalah Pantai Weeping, Fagus sylvatica pendula , dikenangkan sebagai "pokok terbalik" ( ilustrasi ). Di seberang Hyde Park Corner terdiri salah satu hotel termewah di London, The Lanesborough, yang memberikan suite teratasnya £8,000 tiap malam.
+Tempat-tempat minat pelawat termasuk Sudut Penutur (terletak di timur laut dekat Marble Arch), yang mana ia adalah tempat bekas gallow Tyburn, dan Rotten Row, yang berada di sebelah utara tampak Istana Crystal. Di sebelah tenggara adalah Hyde Park Corner. Selatan Tasik Serpentine adalah peringatan Diana, Putri Wales, sebuah air pancur batu bujur dibuka pada 20 Juli 2004. Suatu spesimen mengagumkan kekhairanan botanikal adalah Pantai Weeping, Fagus sylvatica pendula, dikenangkan sebagai "pokok terbalik" (ilustrasi). Di seberang Hyde Park Corner terdiri salah satu hotel termewah di London, The Lanesborough, yang memberikan suite teratasnya £8,000 tiap malam.
 Stanhope Lodge (Decimus Burton, 1824-25) di Pintu Stanhope, dirobohkan untuk melebarkan Park Lane, adalah dahulunya rumah Samuel Parkes yang memenangi Victoria Cross untuk Charge of the Light Brigade. Parkes kemudian menjadi Inspector of the Park Constables of the Park dan meninggal dunia di the Lodge pada 14 November 1864.
 Fotografi untuk album Beatles for Sale Beatles telah mengambil tempat di Taman Hyde pada musim gugur 1964.
 ## Konser

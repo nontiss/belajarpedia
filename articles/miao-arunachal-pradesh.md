@@ -2,12 +2,12 @@
 title: Miao, Arunachal Pradesh
 category: Cities and towns in Changlang district
 summary: Miao is a sub-division in the Changlang district in the state of Arunachal Pradesh, India. It is located about 25 km from the Assam border. It is one of the 60 constituencies of Arunachal.
-tags: cities and towns in changlang district, arunachal, pradesh
+tags: arunachal, pradesh
 ---
 
 Miao is a sub-division in the Changlang district in the state of Arunachal Pradesh, India. It is located about 25 km from the Assam border. It is one of the 60 constituencies of Arunachal.
 ## Geography and climate
-Miao is located at .
+Miao is located at.
 Miao is located in a region where it gets one of the heaviest rainfall in north-east India. The noa-dihing is the most important river flowing through Miao. The mountain range is called Patkai Bum and is the eastern extension of the Himalayas.
 The tall forests make the region a good haven for smugglers. The Miao region covers the towns of Diyun and Chowkham. Diyun is the stronghold of the Chakmas and Chowkham to the Khamptis. Chowkham has generated wealth from the plywood business to a degree that once it was the richest village in Asia. Though it is low in literacy, most of the people here boast of spunky cars. It is a small town, but it is connected by road and has a transport station with a bus available daily.
 ## Tourism

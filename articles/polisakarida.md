@@ -2,11 +2,11 @@
 title: Polisakarida
 category: Polisakarida
 summary: Polisakarida adalah karbohidrat yang memiliki polimer yang panjang dan tersusun dari ratusan hingga ribuan monosakarida.
-tags: polisakarida, karbohidrat, polimer
+tags: karbohidrat, polimer
 ---
 
 Polisakarida adalah karbohidrat yang memiliki polimer yang panjang dan tersusun dari ratusan hingga ribuan monosakarida. Rantai ikatan kimia polisakarida dihubungkan dengan ikatan glikosida yang panjang dan bercabang dengan susunan molekul yang sejenis dan majemuk. Jenis polisakarida dengan struktur lurus yaitu amilosa dan selulosa, sedangkan dalam bentuk rantai bercabang yaitu amilopektin dan glikogen. Berdasarkan struktur kimia nya, polisakarida dibedakan menjadi homopolisakarida, heteropolisakarida, dan polisakarida majemuk. Polisakarida merupakan padatan amorf yang tidak berwarna dan tidak berasa. Kegunaan utama dari polisakarida ialah untuk memberikan tekstur, kekentalan, cita rasa, ketetapan, gelasi, dan ketahanan pada bahan pangan. Polisakarida secara alami ditemukan di dalam tanaman dan asam muramat pada dinding sel bakteri.
-Polisakarida tersusun hanya dari atom karbon (C), hidrogen (H), dan oksigen (O). Contoh polisakarida adalah pati, glikogen, agarosa, dan selulosa. Polisakarida cadangan berfungsi sebagai cadangan pemasok energi (dalam bentuk gula) yang dibutuhkan sel, melalui hidrolisis enzimatik. Polisakarida penyusun adalah bahan penyusun sel atau jaringan . Polisakarida penyusun biasanya sukar diurai secara biologis dan memerlukan asam kuat untuk memecahkan ikatan molekulnya. Sebaliknya, polisakarida cadangan mudah diurai secara biologis.
+Polisakarida tersusun hanya dari atom karbon (C), hidrogen (H), dan oksigen (O). Contoh polisakarida adalah pati, glikogen, agarosa, dan selulosa. Polisakarida cadangan berfungsi sebagai cadangan pemasok energi (dalam bentuk gula) yang dibutuhkan sel, melalui hidrolisis enzimatik. Polisakarida penyusun adalah bahan penyusun sel atau jaringan. Polisakarida penyusun biasanya sukar diurai secara biologis dan memerlukan asam kuat untuk memecahkan ikatan molekulnya. Sebaliknya, polisakarida cadangan mudah diurai secara biologis.
 Polisakarida biasa diberi nama berdasarkan monomer penyusunnya. Polisakarida yang tersusun dari glukosa dinamakan glukan, sedangkan dari mannosa dinamakan mannan.
 ## Polisakarida cadangan
 ## Pati

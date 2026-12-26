@@ -1,11 +1,11 @@
 ---
 title: Teuku Nyak Arif
 category: Pahlawan nasional Indonesia
-summary: Teuku Nyak Arif ( ) adalah Pahlawan Nasional Indonesia yang pernah menjabat sebagai Residen Aceh pertama periode 1945–1946.
-tags: pahlawan nasional indonesia, tokoh aceh, bangsawan aceh, teuku
+summary: Teuku Nyak Arif adalah Pahlawan Nasional Indonesia yang pernah menjabat sebagai Residen Aceh pertama periode 1945–1946.
+tags: tokoh aceh, bangsawan aceh, teuku
 ---
 
-Teuku Nyak Arif ( ) adalah Pahlawan Nasional Indonesia yang pernah menjabat sebagai Residen Aceh pertama periode 1945–1946. Pada masa perjuangan kemerdekaan Indonesia, saat Volksraad (parlemen) dibentuk, Teuku Nyak Arif terpilih sebagai wakil pertama dari Aceh.
+Teuku Nyak Arif adalah Pahlawan Nasional Indonesia yang pernah menjabat sebagai Residen Aceh pertama periode 1945–1946. Pada masa perjuangan kemerdekaan Indonesia, saat Volksraad (parlemen) dibentuk, Teuku Nyak Arif terpilih sebagai wakil pertama dari Aceh.
 ## Kehidupan awal
 Teuku Nyak Arief dilahirkan di Ulèë Lheue, Kutaraja (sekarang Banda Aceh) pada tanggal 17 Juli 1899. Ayahnya adalah seorang Ulèë Balang bernama Teuku Nyak Banta, ibunya bernama Cut Nyak Rayeuk. Kedudukan Teuku Nyak Banta adalah
 sebagai Panglima Sagi 26 Mukim wilayah Aceh Besar. Teuku Nyak Arief merupakan anak yang ke 3 dari 5 bersaudara, adapun saudara kandung Teuku Nyak Arief adalah sebagai berikut:
@@ -48,7 +48,7 @@ Ulama di bawah PUSA dan Pesindo berhasil menguasai Aceh, dan membunuh banyak Ule
 Teuku Nyak Arief di tangkap pada Januari 1946 oleh TPR. Penangkapan terhadap Teuku Nyak Arief dilakukan pada saat ia dalam keadaan sakit. Teuku Nyak Arief membiarkan dirinya untuk ditawan oleh laskar Mujahidin dan tentara perlawanan rakyat (TPR), dan meminta pasukan yang menjaganya untuk tidak memberi perlawanan. Kemudian ia dibawa ke Takengon dan ditahan di sana.
 ## Mangkat
 Dalam keadaan sakit, Teuku Nyak Arief masih memikirkan tawanan lainnya dan keadaan rakyat Aceh pada umumnya. T. Nyak Arif meninggal pada tanggal 4 Mei 1946 di Takengon. Ia sempat berpesan kepada keluarganya: " Jangan menaruh dendam, karena kepentingan rakyat harus diletakkan di atas segala-galanya ".
-Jenazahnya dibawa ke Kutaraja dan dikebumikan di tanah pemakaman keluarga pada tepi sungai Lamnyong di Lamreung, Aceh Besar, dua kilometer dari Lamnyong, Banda Aceh. Sebagai penghormatan, jalan letak makam beliau diberi nama Jalan Makam Teuku Nyak Arief .
+Jenazahnya dibawa ke Kutaraja dan dikebumikan di tanah pemakaman keluarga pada tepi sungai Lamnyong di Lamreung, Aceh Besar, dua kilometer dari Lamnyong, Banda Aceh. Sebagai penghormatan, jalan letak makam beliau diberi nama Jalan Makam Teuku Nyak Arief.
 ## Penghargaan
 Teuku Nyak Arif dianugerahkan gelar Pahlawan Nasional Indonesia berdasarkan Surat Keputusan Presiden RI No. 071/TK/1974.
 ## Kutipan

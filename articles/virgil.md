@@ -1,11 +1,11 @@
 ---
 title: Virgil
 category: Penyair
-summary: Publius Vergilius Maro (15 Oktober 70 SM — 21 September 19 SM), sering disebut Virgil atau Vergil , adalah pujangga kenamaan Romawi.
-tags: penyair, pujangga barat, pujangga romawi kuno, virgil
+summary: Publius Vergilius Maro (15 Oktober 70 SM — 21 September 19 SM), sering disebut Virgil atau Vergil, adalah pujangga kenamaan Romawi.
+tags: pujangga barat, pujangga romawi kuno, virgil
 ---
 
-Publius Vergilius Maro (15 Oktober 70 SM — 21 September 19 SM), sering disebut Virgil atau Vergil , adalah pujangga kenamaan Romawi. Karya-karyanya yang berupa puisi pastoral dan epik dalam bahasa Latin, berpengaruh besar terhadap karya-karya sastra selanjutnya seperti La Divina Comedia dari Dante Alighieri, atau Paradise Lost dari John Milton.
+Publius Vergilius Maro (15 Oktober 70 SM — 21 September 19 SM), sering disebut Virgil atau Vergil, adalah pujangga kenamaan Romawi. Karya-karyanya yang berupa puisi pastoral dan epik dalam bahasa Latin, berpengaruh besar terhadap karya-karya sastra selanjutnya seperti La Divina Comedia dari Dante Alighieri, atau Paradise Lost dari John Milton.
 Bersama-sama dengan pujangga Horatius dan sejarawan Livius, karya-karyanya menandai era keemasan sastra Latin klasik periode Augustan.
 ## Masa Muda
 Ia dilahirkan pada 15 Oktober 70 SM (Idus October), saat masa jabatan konsul Pompey dan Crassus, di sebuah desa bernama Andes, dekat Mantua di Galia Cisalpina (belahan utara Itali). Orang tuanya walaupun berasal dari kalangan biasa, memiliki status sosial yang baik berkat usaha mereka sebagai pembuat barang-barang tembikar. Usaha ini pertama kali dirintis oleh kakeknya, Magus, ayah dari ibunya, Maggia Polla.
@@ -20,9 +20,9 @@ Vergilius tidak pernah menuntaskan karya terakhirnya, Aeneid. Tiga tahun terakhi
 - Mantua me genuit. Calabri rapuere.
 - Tenet nunc Parthenope. Cecini pascua, rura, duces
 yang berarti:
-- Mantua melahirkanku. Calabria membawaku pergi .
-- Kini Napoli menggenggamku. Kubernyanyi tentang padang rumput, pedesaan dan para pemimpin .
-## Serba-serbi ( trivia )
+- Mantua melahirkanku. Calabria membawaku pergi.
+- Kini Napoli menggenggamku. Kubernyanyi tentang padang rumput, pedesaan dan para pemimpin.
+## Serba-serbi (trivia)
 Dalam Dividina Komedia, Vergilius menjadi pemandu Dante saat berada di Neraka dan Api Penyucian.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Virgil

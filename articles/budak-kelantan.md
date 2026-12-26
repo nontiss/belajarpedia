@@ -2,7 +2,7 @@
 title: Budak Kelantan
 category: Film Malaysia tahun 2008
 summary: Budak Kelantan merupakan sebuah film Malaysia yang bertemakan kisah kehidupan dua orang sahabat lama kelahiran Kelantan di tengah-tengah ibu kota Kuala Lumpur yang jauh berbeda dengan gaya hidupnya jika dibanding dengan kampung halamannya,
-tags: film malaysia tahun 2008, budak, kelantan
+tags: budak, kelantan
 ---
 
 Budak Kelantan merupakan sebuah film Malaysia yang bertemakan kisah kehidupan dua orang sahabat lama kelahiran Kelantan di tengah-tengah ibu kota Kuala Lumpur yang jauh berbeda dengan gaya hidupnya jika dibanding dengan kampung halamannya, dengan diselipkan unsur-unsur rohani di balik kehidupan "gedebe" dan realistis yang seolah-olah ada di ibu kota. Film buatan Alternate Studio ini dibintangi Mohd Kardanie Anwa (Danny X-Factor), Mohd Asrulfaizal Kamaruzaman dan Bienda di bawah arahan sutradarai pertama kali oleh Wan Azli Wan Jusoh.

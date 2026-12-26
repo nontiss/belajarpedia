@@ -2,7 +2,7 @@
 title: Paus Leo IV
 category: Pemimpin agama Katolik
 summary: Paus Leo IV (meninggal 17 Juli 855) adalah uskup Roma dan pemimpin Negara Kepausan dari tanggal 10 April 847 hingga kematiannya pada tahun 855.
-tags: pemimpin agama katolik, kematian 855, paus
+tags: kematian 855, paus
 ---
 
 Paus Leo IV (meninggal 17 Juli 855) adalah uskup Roma dan pemimpin Negara Kepausan dari tanggal 10 April 847 hingga kematiannya pada tahun 855. Ia dikenang karena memperbaiki gereja-gereja Romawi yang rusak selama serangan Arab terhadap Roma, dan karena membangun Tembok Leonina di sekitar Bukit Vatikan untuk melindungi kota tersebut. Paus Leo mengorganisir sebuah liga kota-kota Italia yang berperang dan memenangkan Pertempuran Ostia di laut melawan Saracen.
@@ -13,7 +13,7 @@ Pada masa pelayanannya sebagai imam, Leo IV menunjukkan semangat yang besar dala
 Setelah wafatnya Paus Sergius II pada 27 Januari 847, para uskup dan rohaniwan Roma segera mengadakan pemilihan untuk mencari pengganti yang mampu memimpin Gereja dalam masa-masa sulit. Leo IV dipilih dengan suara bulat karena reputasinya sebagai seorang pemimpin yang bijak, saleh, dan tegas. Ia ditahbiskan sebagai Paus pada tanggal 10 April 847.
 ## Kepemimpinan dan Pembangunan Kembali Roma
 Ketika Paus Leo IV mulai memimpin, Roma berada dalam keadaan yang memprihatinkan akibat serangan bangsa Saracen, yang pada tahun 846 menyerbu kota tersebut dan merampas Basilika Santo Petrus. Sebagai seorang gembala yang bertanggung jawab atas umatnya, Paus Leo IV segera mengambil langkah-langkah untuk melindungi kota Roma dan tempat-tempat suci Kristen.
-Ia memerintahkan pembangunan dinding pertahanan yang kokoh mengelilingi Vatikan, yang kemudian dikenal sebagai " Tembok Leonine " (Latin: Murus Leoninus ). Dinding ini meliputi Basilika Santo Petrus dan wilayah sekitarnya, memberikan perlindungan dari serangan musuh. Pembangunan ini selesai pada tahun 852 dan dianggap sebagai salah satu pencapaian terbesar masa kepemimpinan Leo IV.
+Ia memerintahkan pembangunan dinding pertahanan yang kokoh mengelilingi Vatikan, yang kemudian dikenal sebagai " Tembok Leonine " (Latin: Murus Leoninus). Dinding ini meliputi Basilika Santo Petrus dan wilayah sekitarnya, memberikan perlindungan dari serangan musuh. Pembangunan ini selesai pada tahun 852 dan dianggap sebagai salah satu pencapaian terbesar masa kepemimpinan Leo IV.
 Selain itu, Paus Leo IV juga memulihkan banyak gereja yang rusak, termasuk Basilika Santo Petrus dan Basilika Santo Paulus di Luar Tembok. Ia memperindah rumah Allah dengan keindahan yang mencerminkan kemuliaan-Nya, memulihkan iman umat yang sempat terguncang oleh serangan musuh.
 ## Peran dalam Melawan Bangsa Saracen
 Sebagai seorang Paus yang penuh iman, Leo IV tidak hanya mengandalkan kekuatan fisik dalam melindungi Roma, tetapi juga menyerukan doa dan pertobatan kepada seluruh umat Kristen. Ia mengorganisasi armada gabungan dari negara-negara Kristen untuk melawan bangsa Saracen dalam pertempuran laut di Ostia pada tahun 849.

@@ -2,7 +2,7 @@
 title: Kabupaten Tanjung Jabung
 category: Bekas kabupaten di Indonesia
 summary: Kabupaten Tanjung Jabung (1965–1999) adalah sebuah bekas kabupaten yang pernah didirikan di pesisir pantai bagian timur Provinsi Jambi, Indonesia.
-tags: bekas kabupaten di indonesia, bekas kabupaten di jambi, kabupaten, tanjung, jabung
+tags: bekas kabupaten di jambi, kabupaten, tanjung, jabung
 ---
 
 Kabupaten Tanjung Jabung (1965–1999) adalah sebuah bekas kabupaten yang pernah didirikan di pesisir pantai bagian timur Provinsi Jambi, Indonesia. Pembentukan Kabupaten Tanjung Jabung pada tahun 1965 dengan wilayah hasil pemekaran dari Kabupaten Batanghari. Luas wilayah Kabupaten Tanjung Jabung adalah 10.287 km 2 dengan ibu kota terletak di Kuala Tungkal. Wilayah Kabupaten Tanjung Jabung sebagian besar merupakan dataran rendah yang memiliki rawa-rawa dan hutan bakau.

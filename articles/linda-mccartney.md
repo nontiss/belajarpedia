@@ -2,7 +2,7 @@
 title: Linda McCartney
 category: Fotografer Amerika Serikat
 summary: Linda Louise, Lady McCartney (24 September 1941 – 17 April, 1998) adalah seorang fotografer asal Amerika Serikat, musisi, dan seorang aktivis hak hewan.
-tags: fotografer amerika serikat, the beatles, tokoh vegetarianisme, linda, mccartney
+tags: the beatles, tokoh vegetarianisme, linda, mccartney
 ---
 
 Linda Louise, Lady McCartney (24 September 1941 – 17 April, 1998) adalah seorang fotografer asal Amerika Serikat, musisi, dan seorang aktivis hak hewan. Walaupun pada awalnya ia dikenal sebagai istri Sir Paul McCartney, dari The Beatles, ia kemudian dikenal sebagai pengarang buku-buku resep vegetarian, seorang wiraswasta, dan fotografer profesional. Buku Linda McCartney's Sixties adalah buku hasil foto McCartney pada tahun 1960an. Di dalamnya terdapat banyak foto artis-artis rock pada masa itu, termasuk suaminya.

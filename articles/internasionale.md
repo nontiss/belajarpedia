@@ -1,11 +1,11 @@
 ---
 title: Internasionale
 category: Lagu kebangsaan Rusia
-summary: " Internasionale " ( ) merupakan salah satu lagu khas kaum sayap kiri dalam gerakan sosialis sejak akhir abad ke-19 saat organisasi Internasional Kedua (kini Sosialis Internasional) menjadikan lagu ini sebagai lagu resminya.
-tags: lagu kebangsaan rusia, sosialisme, uni soviet, internasionale
+summary: " Internasionale " merupakan salah satu lagu khas kaum sayap kiri dalam gerakan sosialis sejak akhir abad ke-19 saat organisasi Internasional Kedua (kini Sosialis Internasional) menjadikan lagu ini sebagai lagu resminya.
+tags: sosialisme, uni soviet, internasionale
 ---
 
-" Internasionale " ( ) merupakan salah satu lagu khas kaum sayap kiri dalam gerakan sosialis sejak akhir abad ke-19 saat organisasi Internasional Kedua (kini Sosialis Internasional) menjadikan lagu ini sebagai lagu resminya. Lagu ini diciptakan oleh Eugène Pottier pada tahun 1871 dan digubah oleh Pierre Degeyter pada tahun 1888. "Internasionale" telah diterjemahkan ke dalam banyak bahasa di dunia dan sering kali dinyanyikan sambil mengangkat tangan kiri yang dikepalkan. Lagu ini banyak dipakai oleh kaum sosialis, komunis, anarkis, dan demokrat sosial di seluruh belahan dunia.
+" Internasionale " merupakan salah satu lagu khas kaum sayap kiri dalam gerakan sosialis sejak akhir abad ke-19 saat organisasi Internasional Kedua (kini Sosialis Internasional) menjadikan lagu ini sebagai lagu resminya. Lagu ini diciptakan oleh Eugène Pottier pada tahun 1871 dan digubah oleh Pierre Degeyter pada tahun 1888. "Internasionale" telah diterjemahkan ke dalam banyak bahasa di dunia dan sering kali dinyanyikan sambil mengangkat tangan kiri yang dikepalkan. Lagu ini banyak dipakai oleh kaum sosialis, komunis, anarkis, dan demokrat sosial di seluruh belahan dunia.
 Uni Soviet pernah menggunakan lagu ini sebagai lagu kebangsaannya pada tahun 1922–1944.
 ## Sejarah
 Pada tanggal 15 Juni 1888, Gustave Delory, salah satu penyelenggara paduan suara Partai Pekerja Prancis (La Lyre des Travailleurs), yang kemudian menjadi wali kota Lille (kota di wilayah Hauts-de-France di Prancis utara) dan tertarik untuk memperluas repertoar paduan suara yang berisi lagu-lagu sosialis dan pekerja, tertarik pada puisi berjudul "L'Internationale" yang diterbitkan dalam buku "Revolutionary Songs" karya Eugène Pottier. Ia menugaskan Pierre Degeyter, seorang anggota partai dan komposer terkenal, untuk membuat musik dari puisi tersebut, dan memerintahkannya untuk menciptakan sesuatu dengan ritme yang hidup dan memikat.

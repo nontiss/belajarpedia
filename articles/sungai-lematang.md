@@ -2,7 +2,7 @@
 title: Sungai Lematang
 category: Kabupaten Lahat
 summary: Sungai Lematang adalah salah satu sungai yang terdapat di Provinsi Sumatera Selatan, Indonesia. Sungai ini dikenal sebagai salah satu Batanghari Sembilan atau sembilan sungai besar yang mengalir di Sumatera Selatan.
-tags: kabupaten lahat, sungai di sumatera selatan, anak sungai musi, sungai, lematang
+tags: sungai di sumatera selatan, anak sungai musi, sungai, lematang
 ---
 
 Sungai Lematang adalah salah satu sungai yang terdapat di Provinsi Sumatera Selatan, Indonesia. Sungai ini dikenal sebagai salah satu Batanghari Sembilan atau sembilan sungai besar yang mengalir di Sumatera Selatan. Bagi masyarakat Kabupaten Lahat, Sungai Lematang merupakan salah satu ikon penting yang perlu dilestarikan, selain Bukit Serelo. Keindahan panorama alam yang ditawarkan oleh Sungai Lematang sangat mengagumkan, dan banyak wisatawan yang mengakui keindahan serta keramahan lingkungan sepanjang aliran sungai tersebut.

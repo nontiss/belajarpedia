@@ -2,7 +2,7 @@
 title: Trembesi
 category: Pohon kayu
 summary: adalah pohon yang besar dan tumbuh cepat, dengan mahkota daun menyerupai payung dan lebar, serta banyak ditanam karena memberi naungan.
-tags: pohon kayu, tanaman peneduh, tumbuhan obat, trembesi
+tags: tanaman peneduh, tumbuhan obat, trembesi
 ---
 
 adalah pohon yang besar dan tumbuh cepat, dengan mahkota daun menyerupai payung dan lebar, serta banyak ditanam karena memberi naungan. Kayunya tidak terlalu awet, daunnya digunakan sebagai pakan ternak, dan buahnya berupa polong yang tebal dan berdaging. Tumbuhan ini pernah populer sebagai tumbuhan peneduh. Pohon ini mempunyai beberapa julukan nama seperti Saman, Pohon Hujan dan Monkey Pod, dan ditempatkan dalam genus Albizia. Perakarannya yang sangat meluas membuatnya kurang populer karena dapat merusak jalan dan bangunan di sekitarnya. Namanya berasal dari air yang sering menetes dari tajuknya karena kemampuannya menyerap air tanah yang kuat serta kotoran dari tonggeret yang tinggal di pohon.
@@ -10,7 +10,7 @@ Albizia saman adalah spesies pohon berbunga dalam famili kacang polong. Tumbuhan
 __TOC__
 ## Deskripsi
 Nama latin pohon trembesi ini adalah Albizia saman (Rain Tree). Pohon ini aslinya hidup di Amerika Selatan dan sekarang secara natural juga hidup dalam cuaca tropis. Secara natural bisa mencapai pertumbuhan sampai ketinggian 25 meter dan diameter 30 meter.
-Disebut pohon hujan ( rain tree ) karena air yang sering menetes dari tajuknya yang disebabkan kemampuannya menyerap air tanah yang kuat. Daunnya juga sangat sensitif terhadap cahaya dan menutup secara bersamaan dalam cuaca mendung (ataupun gelap) sehingga air hujan dapat menyentuh tanah langsung melewati lebatnya kanopi pohon ini. Rerumputan juga berwarna lebih hijau dibawah pohon hujan dibandingkan dengan rumput di sekelilingnya.
+Disebut pohon hujan (rain tree) karena air yang sering menetes dari tajuknya yang disebabkan kemampuannya menyerap air tanah yang kuat. Daunnya juga sangat sensitif terhadap cahaya dan menutup secara bersamaan dalam cuaca mendung (ataupun gelap) sehingga air hujan dapat menyentuh tanah langsung melewati lebatnya kanopi pohon ini. Rerumputan juga berwarna lebih hijau dibawah pohon hujan dibandingkan dengan rumput di sekelilingnya.
 Pohon ini memang diperuntukkan bagi ruang publik yang sangat luas seperti taman atau taman, halaman sekolah ataupun pekarangan rumah yang mempunyai area tanah yang sangat luas.
 Ciri pohon trembesi ini sangat mudah dikenali dari karakteristik dahan pohonnya yang akan membentuk seperti bentuk payung. Dan pohon trembesi ini akan tumbuh melebar melebihi ketinggian pohonnya. Di negara asalnya pohon ini dipergunakan sebagai pohon penyejuk di perkebunan maupun taman.
 Selain kelebihan di atas ternyata pohon trembesi juga mampu menyerap CO2 puluhan kali dari pohon biasa. Pohon trembesi mampu menyerap 28,5 ton karbondioksida setiap tahunnya. (diameter tajuk 15 meter). Bandingkan dengan pohon biasa yang rata-rata mampu menyerap 1 ton CO2 dalam 20 tahun masa hidupnya. Selain itu pohon Trembesi juga mampu menurunkan konsentrasi gas secara efektif, tanpa penghijauan dan memiliki kemampuan menyerap air tanah yang kuat.

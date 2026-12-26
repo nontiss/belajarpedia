@@ -1,24 +1,24 @@
 ---
 title: Linggajati, Cilimus, Kuningan
 category: Sejarah Indonesia
-summary: Linggajati , juga dieja Linggarjati , adalah sebuah desa di kecamatan Cilimus, Kuningan yang terletak di kaki Gunung Ceremai, Kabupaten Kuningan.
-tags: sejarah indonesia, linggajati, cilimus, kuningan
+summary: Linggajati, juga dieja Linggarjati, adalah sebuah desa di kecamatan Cilimus, Kuningan yang terletak di kaki Gunung Ceremai, Kabupaten Kuningan.
+tags: linggajati, cilimus, kuningan
 ---
 
-Linggajati , juga dieja Linggarjati , adalah sebuah desa di kecamatan Cilimus, Kuningan yang terletak di kaki Gunung Ceremai, Kabupaten Kuningan. Di tempat ini dilangsungkan Perundingan Linggarjati antara Indonesia dan Belanda pada tahun 1946. Tempat diselenggarakannya Perundingan Linggarjati kini dilestarikan sebagai Museum Linggarjati.
+Linggajati, juga dieja Linggarjati, adalah sebuah desa di kecamatan Cilimus, Kuningan yang terletak di kaki Gunung Ceremai, Kabupaten Kuningan. Di tempat ini dilangsungkan Perundingan Linggarjati antara Indonesia dan Belanda pada tahun 1946. Tempat diselenggarakannya Perundingan Linggarjati kini dilestarikan sebagai Museum Linggarjati.
 ## Riwayat Desa Linggajati
 Kata Linggajati yang menjadi nama desa ini konon terkait dengan kisah perjalanan Sunan Gunung Jati, salah satu di antara Wali Songo, penyebar agama Islam di tanah Jawa. Beberapa pendapat dan arti kata "Linggajati" di antaranya ialah:
 ## Pendapat Sunan Kalijaga
-Menurut Sunan Kalijaga kawasan ini disebut "Linggajati" karena merupakan tempat linggih (lingga) Sunan Gunung Jati .
+Menurut Sunan Kalijaga kawasan ini disebut "Linggajati" karena merupakan tempat linggih (lingga) Sunan Gunung Jati.
 ## Pendapat Sunan Bonang
-Menurut Sunan Bonang nama "Linggajati" mempunyai alasan bahwa sebelum Sunan Gunung Jati sampai ke puncak Gunung Gede, dia linggar (berangkat) meninggalkan tempat setelah beristirahat dan bermusyawarah tanpa mengendarai kendaraan, melainkan memakai ilmu sejati .
+Menurut Sunan Bonang nama "Linggajati" mempunyai alasan bahwa sebelum Sunan Gunung Jati sampai ke puncak Gunung Gede, dia linggar (berangkat) meninggalkan tempat setelah beristirahat dan bermusyawarah tanpa mengendarai kendaraan, melainkan memakai ilmu sejati.
 ## Pendapat Sunan Kudus
-Menurut Sunan Kudus nama "Linggajati" berasal dari kata nalingakeun ilmu sejati , karena di tempat inilah para wali songo bermusyawarah dan menjaga rahasia ilmu sejati agar tidak diketahui oleh orang banyak .
+Menurut Sunan Kudus nama "Linggajati" berasal dari kata nalingakeun ilmu sejati, karena di tempat inilah para wali songo bermusyawarah dan menjaga rahasia ilmu sejati agar tidak diketahui oleh orang banyak.
 ## Pendapat Syekh Maulana Maghribi
-Menurut Syekh Maulana Magribi, desa itu dinamai "Linggajati" yang berarti tempat penyiaran ilmu sejati .
+Menurut Syekh Maulana Magribi, desa itu dinamai "Linggajati" yang berarti tempat penyiaran ilmu sejati.
 ## Letak Geografis dan Demografi
-Desa Linggajati berada di wilayah Cilimus, Kabupaten Kuningan, Provinsi Jawa Barat. Desa ini terletak pada ketinggian 400 meter dari permukaan air laut. Desa ini mudah dijangkau, baik dari Kota Cirebon maupun Kota Kuningan. Jarak tempuh dari Kota Cirebon adalah sekitar 25 km, sementara jika dari Kota Kuningan berjarak sekitar 17 km .
-Jumlah penduduk Desa Linggajati tahun 2008 setidaknya tercatat lebih dari 3600 jiwa . Sekitar 75% penduduknya berprofesi sebagai petani .
+Desa Linggajati berada di wilayah Cilimus, Kabupaten Kuningan, Provinsi Jawa Barat. Desa ini terletak pada ketinggian 400 meter dari permukaan air laut. Desa ini mudah dijangkau, baik dari Kota Cirebon maupun Kota Kuningan. Jarak tempuh dari Kota Cirebon adalah sekitar 25 km, sementara jika dari Kota Kuningan berjarak sekitar 17 km.
+Jumlah penduduk Desa Linggajati tahun 2008 setidaknya tercatat lebih dari 3600 jiwa. Sekitar 75% penduduknya berprofesi sebagai petani.
 ## Batas Wilayah
 - Di utara berbatasan dengan Desa Lingga Indah.
 - Di timur berbatasan dengan Desa Linggamekar.

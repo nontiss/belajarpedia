@@ -18,7 +18,7 @@ Batas wilayah administrasi Kecamatan Maligano sebagai berikut:
 Luas daratan Kecamatan Maligano yaitu sekitar 98,09 Km2yang terletak di bagian Utara Pulau Buton. Kecamatan Maligano terdiri atas 6 desa, yaitu Desa Pohorua, Lapole, Maligano, Raimuna, Latompa, dan Langkoroni. Dari jumlah Desa yang ada, yang memiliki wilayah terluas adalah DesaLangkoroni dengan luas 23,41 Km 2 (23,87%), sedangkan Desa yang memiliki Wilayah terkecil adalah Desa Latompa dengan luas 10,82 Km 2 (11,03 %) dari luas Kecamatan Maligano.
 ## Kependudukan
 Penduduk Kecamatan Maligano berdasarkan proyeksi penduduk tahun 2018 sebanyak 5.702jiwa yang terdiri atas 2.821 jiwa penduduk laki-laki dan 2.881 jiwa penduduk perempuandengan jumlah rumah tangga sebanyak 1.239 rumah tangga. Sementara itu besarnya angka rasio jenis kelamin tahun 2018 penduduk laki-laki terhadap penduduk perempuan sebesar 98.
-Kepadatan penduduk di Kecamatan Maligano tahun 2018 mencapai 58 jiwa/km 2 dengan rata-rata jumlah penduduk per rumah tangga adalah 5 orang. Kepadatan Penduduk di masing-masing Desa/Kelurahan cukup beragam dengan kepadatan penduduk tertinggi terletak di Desa Lapole dengan kepadatan sebesar 83 jiwa/km 2 dan terendah di Desa Langkoroni yakni hanya sebesar 31 jiwa/km 2 .
+Kepadatan penduduk di Kecamatan Maligano tahun 2018 mencapai 58 jiwa/km 2 dengan rata-rata jumlah penduduk per rumah tangga adalah 5 orang. Kepadatan Penduduk di masing-masing Desa/Kelurahan cukup beragam dengan kepadatan penduduk tertinggi terletak di Desa Lapole dengan kepadatan sebesar 83 jiwa/km 2 dan terendah di Desa Langkoroni yakni hanya sebesar 31 jiwa/km 2.
 ## Sosial
 ## Pendidikan
 Pelaksanaan pembangunan pendidikan di Kecamatan Maligano selama ini mengalami peningkatan dari tahun ke tahun. Indikator yang dapat mengukur tingkat perkembangan pembangunan pendidikan di Kecamatan Maligano seperti banyaknya sekolah, guru dan murid.
@@ -30,7 +30,7 @@ Pertanian tanaman pangan di Kecamatan Maligano yang tercatat pada dinas pertania
 ## Perkebunan
 Komoditas utama perkebunan Kecamatan Maligano berupa jambu mete, coklat, Kemiri dan kelapa. Data luas panen dan produksi maisng-masing jenis tanaman perkebunan tersebut pada tahun 2018 disajikan dari data dinas pertanian Kabupaten Muna. Tahun 2018 Luas panen dan Produksi tanaman kelapa masing-masing sebesar 390,30 Hektare dan 589,18 ton. Untuk produksi dan luas panen tanaman jambu mete masing-masing sebesar 451,90 Hektar dan 65,993 ton. Sedangkan tanaman kakao luas panan mencapai 248,4 Ha dan 2.900 ton.
 ## Peternakan
-Data peternakan yang ditampilkan untuk Kecamatan Maligano tahun 2018 adalah populasi ternak besar dan kecil serta ternak unggas. Tahun 2018 untuk ternak , populasi sapi sebanyak 2.253 ekor, kerbau 47 ekor, Kuda 3 Ekor dan kambing 450. Sedangkan untuk ternak unggas tahun 2018 terdapat 94.700 ekor ayam kampung, Angsa 97 Ekor dan 600 ekor ternak itik.
+Data peternakan yang ditampilkan untuk Kecamatan Maligano tahun 2018 adalah populasi ternak besar dan kecil serta ternak unggas. Tahun 2018 untuk ternak, populasi sapi sebanyak 2.253 ekor, kerbau 47 ekor, Kuda 3 Ekor dan kambing 450. Sedangkan untuk ternak unggas tahun 2018 terdapat 94.700 ekor ayam kampung, Angsa 97 Ekor dan 600 ekor ternak itik.
 ## Perikanan
 Produksi perikanan di Kecamatan Maligano berasal dari produksi perikanan tangkap dan budidaya.
 Pada tahun 2018, jumlah total produksi perikanan tangkap mencapai 112,2 ton yang terdiri atas 55,40 ton hasil perikanan Demersal, 48,50 ton pelagis, 8,00 ton rajungan,Udang Vaname 2,50 Ton,Udang Windu 1,00 Ton dan Ikan Bandeng 0,80 Ton.
@@ -38,7 +38,7 @@ Pada tahun 2018, jumlah total produksi perikanan tangkap mencapai 112,2 ton yang
 ## Industri
 Tahun 2018 di Kecamatan Maligano tercatat sekitar sebanyak 158 industri rumah tangga industri rumah tangga. Industri makanan masih merupakan industri dominan yang ada di Kecamatan Maligano yakni sebanyak 37 usaha industri dengan total tenaga kerja sebanyak 38 orang.
 ## Listrik
-Di Kecamatan Maligano keseluruhan sumber energy listrik yang utama berasal dari listrik PLN. Tahun 2018 , sebanyak 100 persen rumah tangga menggunakan listrik PLN sebagai sumber energi/penerangan utama.
+Di Kecamatan Maligano keseluruhan sumber energy listrik yang utama berasal dari listrik PLN. Tahun 2018, sebanyak 100 persen rumah tangga menggunakan listrik PLN sebagai sumber energi/penerangan utama.
 ## Air Minum
 Pemenuhan kebutuhan masyarakat terhadap kebutuhan air bersih yang berdomisili di ibukota Kabupaten Muna sebagian besar dilayani oleh Perusahaan Daerah Air Minum (PDAM). Sedangkan bagi masyarakat yang berdomisili di daerah pedesaan umumnya menggunakan air dari sumur, mata air dan air hujan. Untuk itu kegiatan pembangunan air bersih dewasa ini diarahkan pada peningkatan kapasitas dan perluasan jaringan air minum dengan maksimal agar dapat menjangkau masyarakat pedesaan. Sampai dengan tahun 2018, PDAM belum mampu menyediakan sarana sumber air bagi masyarakat Maligano. Sekitar 84 persen rumah tangga di Kecamatan Maligano menggunakan air sumur Sebagai sumber air minum utamanya. Sisanya sebanyak 16 persen rumah tangga menggunakan mata air sebagai sumber air minum utama.
 ## Perdagangan

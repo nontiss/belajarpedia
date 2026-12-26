@@ -1,11 +1,11 @@
 ---
 title: Abiathar
 category: High priests of Israel
-summary: Abiathar ( ʾEḇyāṯār , "father (of) abundance"/"abundant father"), in the Hebrew Bible, is a son of Ahimelech or Ahijah, High Priest at Nob, the fourth in descent from Eli and the last of Eli's House to be a High Priest.
-tags: high priests of israel, people from the kingdom of israel (united monarchy), family of eli (biblical figure), abiathar
+summary: Abiathar (ʾEḇyāṯār, "father (of) abundance"/"abundant father"), in the Hebrew Bible, is a son of Ahimelech or Ahijah, High Priest at Nob, the fourth in descent from Eli and the last of Eli's House to be a High Priest.
+tags: people from the kingdom of israel, family of eli, abiathar
 ---
 
-Abiathar ( ʾEḇyāṯār , "father (of) abundance"/"abundant father"), in the Hebrew Bible, is a son of Ahimelech or Ahijah, High Priest at Nob, the fourth in descent from Eli and the last of Eli's House to be a High Priest.
+Abiathar (ʾEḇyāṯār, "father (of) abundance"/"abundant father"), in the Hebrew Bible, is a son of Ahimelech or Ahijah, High Priest at Nob, the fourth in descent from Eli and the last of Eli's House to be a High Priest.
 ## Bible account
 1 Samuel and 2 Samuel mention Abiathar several times.
 According to these books, Abiathar was the only one of the priests to escape from Saul's (reigned c. 1020–1000 BCE) massacre in Nob, when his father and the priests of Nob were slain on the command of Saul. He fled to David (reigned c. 1003–970 BCE) at Keilah, taking with him the ephod and other priestly regalia. In rabbinical literature that links the later extermination of David's male descendants with that of the priests of Nob, the survival of David's descendant Joash is connected to that of Abiathar.

@@ -1,11 +1,11 @@
 ---
 title: Maroko
 category: Maroko
-summary: Maroko , dengan nama resmi Kerajaan Maroko ( ), adalah sebuah negara yang memiliki garis pantai yang sangat panjang di Samudra Atlantik. Secara geografis, memiliki wilayah yang sebagian besar terdiri dari gurun dan pegunungan yang terjal.
-tags: maroko, negara di afrika, negara berbahasa arab
+summary: Maroko, dengan nama resmi Kerajaan Maroko, adalah sebuah negara yang memiliki garis pantai yang sangat panjang di Samudra Atlantik. Secara geografis, memiliki wilayah yang sebagian besar terdiri dari gurun dan pegunungan yang terjal.
+tags: negara di afrika, negara berbahasa arab
 ---
 
-Maroko , dengan nama resmi Kerajaan Maroko ( ), adalah sebuah negara yang memiliki garis pantai yang sangat panjang di Samudra Atlantik. Secara geografis, memiliki wilayah yang sebagian besar terdiri dari gurun dan pegunungan yang terjal. Maroko merupakan salah satu dari hanya tiga negara (dengan Spanyol dan Prancis) yang memiliki garis pantai di Samudra Atlantik dan juga di Laut Tengah.
+Maroko, dengan nama resmi Kerajaan Maroko, adalah sebuah negara yang memiliki garis pantai yang sangat panjang di Samudra Atlantik. Secara geografis, memiliki wilayah yang sebagian besar terdiri dari gurun dan pegunungan yang terjal. Maroko merupakan salah satu dari hanya tiga negara (dengan Spanyol dan Prancis) yang memiliki garis pantai di Samudra Atlantik dan juga di Laut Tengah.
 Maroko memiliki populasi lebih dari 33.800.000 dan luas 446.550 km2 (172.410 sq mi). Ibu kotanya adalah Rabat dan kota terbesarnya adalah Casablanca. Kota-kota besar lainnya adalah Marrakesh, Tangier, Tetouan, Salé, Fes, Agadir, Meknes, Oujda, Kenitra, dan Nador. Maroko memiliki sejarah yang berbeda dengan negara-negara tetangganya. Di mana budaya Maroko merupakan campuran antara budaya Arab, Eropa, dan Berber. Maroko adalah sebuah monarki konstitusional dengan parlemen yang dipilih. Raja Maroko memegang kekuasaan eksekutif dan legislatif yang luas, terutama dalam militer, kebijakan luar negeri dan urusan agama. Kekuasaan eksekutif dijalankan oleh pemerintah, sedangkan kekuasaan legislatif dipegang pemerintah dan dua lembaga parlemen, Majelis Perwakilan Rakyat dan Majelis Anggota Dewan. Raja dapat mengeluarkan dekrit yang disebut dahirs yang memiliki kekuatan hukum. Ia juga bisa membubarkan parlemen setelah berkonsultasi dengan perdana menteri dan presiden mahkamah konstitusi.
 Agama resmi dan mayoritas di Maroko adalah Islam, dan bahasa resmi adalah bahasa Arab dan Berber. Bahasa Arab Maroko, disebut sebagai Darija, dan bahasa Prancis juga banyak digunakan. Maroko adalah anggota berpengaruh di Liga Arab. Negara tersebut memiliki ekonomi terbesar kelima di Afrika.
 ## Sejarah
@@ -40,7 +40,7 @@ Wilayah
 - Aldaakhilat-Wadi Aldhihab
 ## Ekonomi
 Ekonomi Maroko dianggap sebagai ekonomi yang relatif liberal yang diatur oleh hukum penawaran dan permintaan. Sejak 1993, Maroko telah mengikuti kebijakan privatisasi sektor ekonomi tertentu yang dulu berada di tangan pemerintah. Maroko telah menjadi pemain utama dalam urusan ekonomi Afrika, dan merupakan ekonomi Afrika ke-5 terbesar berdasarkan PDB (PPP). Forum Ekonomi Dunia menempatkan Maroko sebagai ekonomi paling kompetitif pertama di Afrika Utara, dalam Laporan Daya Saing Afrika 2014-2015.
-Sektor jasa menyumbang lebih dari setengah dari PDB ; industri yang terdiri dari pertambangan, konstruksi dan manufaktur adalah seperempat tambahan. Sektor yang mencatat pertumbuhan tertinggi adalah sektor pariwisata , telekomunikasi, dan tekstil. Maroko, bagaimanapun, masih tergantung pada tingkat yang tidak tepat pada pertanian, yang menyumbang sekitar 14% dari PDB tetapi mempekerjakan 40-45% dari populasi Maroko. Dengan iklim semi-kering, sulit untuk memastikan curah hujan yang baik dan PDB Maroko bervariasi tergantung pada cuaca. Kehati-hatian fiskal memungkinkan dilakukannya konsolidasi, dengan defisit anggaran dan utang turun sebagai persentase dari PDB.
+Sektor jasa menyumbang lebih dari setengah dari PDB; industri yang terdiri dari pertambangan, konstruksi dan manufaktur adalah seperempat tambahan. Sektor yang mencatat pertumbuhan tertinggi adalah sektor pariwisata, telekomunikasi, dan tekstil. Maroko, bagaimanapun, masih tergantung pada tingkat yang tidak tepat pada pertanian, yang menyumbang sekitar 14% dari PDB tetapi mempekerjakan 40-45% dari populasi Maroko. Dengan iklim semi-kering, sulit untuk memastikan curah hujan yang baik dan PDB Maroko bervariasi tergantung pada cuaca. Kehati-hatian fiskal memungkinkan dilakukannya konsolidasi, dengan defisit anggaran dan utang turun sebagai persentase dari PDB.
 ## Demografi
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Maroko

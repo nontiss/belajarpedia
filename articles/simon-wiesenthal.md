@@ -2,7 +2,7 @@
 title: Simon Wiesenthal
 category: Tokoh Austria
 summary: Simon Wiesenthal (Buczacz, 31 Desember 1908–20 September 2005) adalah seorang aktivis Yahudi dari Austria. Ia selamat dari Holocaust dan kemudian dikenal sebagai pemburu anggota Nazi setelah berakhirnya Perang Dunia II.
-tags: tokoh austria, yahudi-ukraina, simon, wiesenthal
+tags: yahudi-ukraina, simon, wiesenthal
 ---
 
 Simon Wiesenthal (Buczacz, 31 Desember 1908–20 September 2005) adalah seorang aktivis Yahudi dari Austria. Ia selamat dari Holocaust dan kemudian dikenal sebagai pemburu anggota Nazi setelah berakhirnya Perang Dunia II.

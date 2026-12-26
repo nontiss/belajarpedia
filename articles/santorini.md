@@ -2,7 +2,7 @@
 title: Santorini
 category: Pulau di Yunani
 summary: Santorini merupakan kelompok bundar pulau gunung berapi di Laut Aegea, terletak 200 km dari daratan Yunani. Pulau ini merupakan kelompok Kepulauan Cyclades. Pulau ini memiliki luas wilayah 73 km2 dan populasi 13.600 jiwa (2001).
-tags: pulau di yunani, gunung berapi di yunani, supervulkan, santorini
+tags: gunung berapi di yunani, supervulkan, santorini
 ---
 
 Santorini merupakan kelompok bundar pulau gunung berapi di Laut Aegea, terletak 200 km dari daratan Yunani. Pulau ini merupakan kelompok Kepulauan Cyclades. Pulau ini memiliki luas wilayah 73 km2 dan populasi 13.600 jiwa (2001). Pulau ini dikenal karena sektor pariwisata dan industri wine -nya. Santorini juga memiliki beberapa situs bersejarah dan dulunya merupakan salah satu pusat peradaban yang penting.

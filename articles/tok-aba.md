@@ -2,7 +2,7 @@
 title: Tok Aba
 category: BoBoiBoy
 summary: Tok Aba (lahir pada 28 Januari) adalah tokoh dalam animasi BoBoiBoy dan Mechamato yang berperan sebagai kakek BoBoiBoy dan ayah Amato. Tok Aba memiliki sebuah toko bernama Tok Aba dan BoBoiBoy Kokotiam yang terletak di Pulau Rintis.
-tags: boboiboy
+tags:
 ---
 
 Tok Aba (lahir pada 28 Januari) adalah tokoh dalam animasi BoBoiBoy dan Mechamato yang berperan sebagai kakek BoBoiBoy dan ayah Amato. Tok Aba memiliki sebuah toko bernama Tok Aba dan BoBoiBoy Kokotiam yang terletak di Pulau Rintis. Minuman cokelatnya sangat terkenal, hingga dianggap sebagai kakao terbaik di galaksi oleh Adu Du.
@@ -17,7 +17,7 @@ Dalam musim ke-2, BoBoiBoy kembali ke Pulau Rintis untuk berjumpa semula dengan 
 Dalam pertarungan BoBoiBoy vs Ejo Jo Finale, Tok Aba telah meminjam Jam Kuasa milik Ying untuk mengganggu Ejo Jo dari mengeluarkan Naga Bayang dan menelan para pahlawan. Ia dikembalikan kembali kepada Ying selepas dia dibebaskan dari Kokun Bayang. Sementara itu, Tok Aba masih meneruskan kariernya di toko dan menjaga BoBoiBoy sepanjang seri.
 ## BoBoiBoy Galaxy
 Setelah peristiwa yang terjadi dalam film, Tok Aba tetap menjadi penjaga BoBoiBoy dan meneruskan kariernya di tokonya bersama BoBoiBoy dan Ochobot. Tok Aba telah menyambut kedatangan Koko Ci dan MotoBot di tokonya dan membuat minuman untuk mereka.
-Tok Aba kemudiannya mengucapkan perpisahan kepada cucunya saat dia dengan teman-temannya memulai pengembaraan galaksi sebagai anggota TAPOPS. Tok Aba juga telah biasa melakukan kerjanya sendirian sepanjang hari, tetapi kadang-kadang disanjung oleh kehadiran Papa Zola yang teleportasi kembali ke Bumi kerana homesick .
+Tok Aba kemudiannya mengucapkan perpisahan kepada cucunya saat dia dengan teman-temannya memulai pengembaraan galaksi sebagai anggota TAPOPS. Tok Aba juga telah biasa melakukan kerjanya sendirian sepanjang hari, tetapi kadang-kadang disanjung oleh kehadiran Papa Zola yang teleportasi kembali ke Bumi kerana homesick.
 Tok Aba kemudian ditampilkan sekali lagi dalam episode Loopa Lupa?, beliau menyambut kepulangan cucunya dari kariernya dengan TAPOPS. Beliau mempunyai pertemuan dengan BoBoiBoy sebelum memberitahu Papa Zola bahwa Mama Zila mempunyai pesanan daftar bahan makanan untuk dibelinya sebelum mereka pulang ke rumah.
 ## Kemahiran
 Tok Aba mahir sebagai barista dan ditunjukkan untuk dapat membuat berbagai jenis minuman. Minuman baru sentiasa diperkenalkan, menunjukkan bahwa dia melakukan percobaan dengan coklat beliau. Beliau juga mempunyai banyak daya tahan untuk seseorang yang berumur, mampu mengendalikan toko coklat itu sendiri tanpa kesia-siaan dalam kesibukan.

@@ -1,11 +1,11 @@
 ---
 title: Kwik Kian Gie
 category: Tionghoa-Indonesia
-summary: Kwik Kian Gie ( ; ) adalah seorang ahli ekonomi dan politikus Indonesia keturunan Tionghoa yang menjabat sebagai Menteri Koordinator Bidang Ekonomi, Keuangan dan Industri dari tahun 1999 hingga 2000, Kepala Badan Perencanaan Pembangunan Nas
-tags: tionghoa-indonesia, marga guo, tokoh dari pati
+summary: Kwik Kian Gie adalah seorang ahli ekonomi dan politikus Indonesia keturunan Tionghoa yang menjabat sebagai Menteri Koordinator Bidang Ekonomi, Keuangan dan Industri dari tahun 1999 hingga 2000, Kepala Badan Perencanaan Pembangunan Nas
+tags: marga guo, tokoh dari pati
 ---
 
-Kwik Kian Gie ( ; ) adalah seorang ahli ekonomi dan politikus Indonesia keturunan Tionghoa yang menjabat sebagai Menteri Koordinator Bidang Ekonomi, Keuangan dan Industri dari tahun 1999 hingga 2000, Kepala Badan Perencanaan Pembangunan Nasional dari tahun 2001 hingga 2004, serta sempat menjabat sebagai Wakil Ketua Majelis Permusyawaratan Rakyat pada tahun 1999.
+Kwik Kian Gie adalah seorang ahli ekonomi dan politikus Indonesia keturunan Tionghoa yang menjabat sebagai Menteri Koordinator Bidang Ekonomi, Keuangan dan Industri dari tahun 1999 hingga 2000, Kepala Badan Perencanaan Pembangunan Nasional dari tahun 2001 hingga 2004, serta sempat menjabat sebagai Wakil Ketua Majelis Permusyawaratan Rakyat pada tahun 1999.
 Ia adalah seorang ekonom Indonesia terkemuka yang sering menulis kolom di surat kabar Kompas yang mengkritik kebijakan pemerintahan Soeharto pada akhir tahun 1980-an dan 1990-an. Kwik merupakan anggota pengurus PDI-Perjuangan. Pada tahun 1987, bersama dengan Djoenaedi Joesoef dan Kaharuddin Ongko, ia mendirikan Institut Bisnis dan Informatika Indonesia.
 ## Kehidupan awal
 Kwik merupakan anak dari kelima dari tujuh bersaudara dari Kwik Hway Gwan (The Kwie Kie), seorang pengusaha hasil bumi. Kwik beragama Buddha atau agama Konghucu. Pada masa penjajahan Jepang, pada 1942 ayahnya ditahan oleh militer Jepang di Juwana, Pati dan pabrik tekstil miliknya disita. Ibu Kwik lantas membawa anak-anaknya termasuk Kwik pindah ke Semarang. Di Semarang, ia berpindah sekolah dasar hingga tiga kali. Setelah Jepang menyerah, ayah Kwik dibebaskan dan keluarga Kwik menempati rumah kosong bekas Jepang yang ditinggalkan yang nantinya dibeli oleh ayahnya.

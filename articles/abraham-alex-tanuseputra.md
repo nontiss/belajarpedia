@@ -1,11 +1,11 @@
 ---
 title: Abraham Alex Tanuseputra
 category: Tionghoa-Indonesia
-summary: Pdt. Abraham Alex Tanuseputra ( ) adalah seorang pendeta dan tokoh gereja di Indonesia.
-tags: tionghoa-indonesia, marga chen, tokoh jawa timur, abraham, tanuseputra
+summary: Pdt. Abraham Alex Tanuseputra adalah seorang pendeta dan tokoh gereja di Indonesia.
+tags: marga chen, tokoh jawa timur, abraham, tanuseputra
 ---
 
-Pdt. Abraham Alex Tanuseputra ( ) adalah seorang pendeta dan tokoh gereja di Indonesia. Ia merupakan pendiri GBI Bethany (sekarang menjadi Sinode Gereja Bethany Indonesia) dan merupakan Ketua Umum dari Sinode Gereja Bethany Indonesia untuk periode 2003-2007
+Pdt. Abraham Alex Tanuseputra adalah seorang pendeta dan tokoh gereja di Indonesia. Ia merupakan pendiri GBI Bethany (sekarang menjadi Sinode Gereja Bethany Indonesia) dan merupakan Ketua Umum dari Sinode Gereja Bethany Indonesia untuk periode 2003-2007
 ## Sejarah
 Alex dilahirkan sebagai anak kedua dari empat bersaudara (seluruhnya laki-laki) dalam sebuah keluarga apoteker. Ayahnya meninggal tiga bulan setelah menjadi pemeluk Kristen, sementara keluarga ibunya memang merupakan keluarga Kristen.
 Tahun 1954, Alex Tanuseputra merupakan seorang pengusaha apotek yang melanjutkan usaha ibunya. Sebagai keluarga Kristen, Alex telah pergi ke Gereja tetapi selalu menghindar ketika ditawari untuk melayani. Dalam sebuah pelayanan oleh Pdt. Dzao Sze Kwang, ia dinubuatkan akan menjadi Pelayan Tuhan. Nubuatan ini diteguhkan kemudian oleh Pdt. EB Stube.

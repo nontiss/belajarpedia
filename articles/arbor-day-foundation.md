@@ -2,7 +2,7 @@
 title: Arbor Day Foundation
 category: Environmental organizations based in the United States
 summary: The Arbor Day Foundation is an American 501(c)(3) nonprofit membership organization dedicated to planting trees.
-tags: environmental organizations based in the united states, environmental education, urban forestry organizations, arbor, foundation
+tags: environmental education, urban forestry organizations, arbor, foundation
 ---
 
 The Arbor Day Foundation is an American 501(c)(3) nonprofit membership organization dedicated to planting trees. Headquartered in Lincoln, Nebraska, United States, the Arbor Day Foundation has more than one million members and has planted more than 500 million trees in neighborhoods, communities, cities and forests throughout the world. The Foundation's stated mission is "to inspire people to plant, nurture, and celebrate trees."
@@ -17,7 +17,7 @@ In 2018, the Arbor Day Foundation launched the Time for Trees initiative to plan
 ## Team Trees
 In 2019, Team Trees was formed when YouTube creators MrBeast and Mark Rober joined with the Arbor Day Foundation to raise $20 million to plant 20 million trees. The campaign crowdfunded $20 million in 56 days. More than 800,000 people donated from 200 countries and territories. The campaign set the record for the biggest YouTube collaboration and fundraiser in history with notable donors such as Elon Musk and Tobias Lütke, who each donated over a million dollars. The goal to reach 20,000,000 trees was reached on December 19, 2019. and as of August 2025, #TeamTrees has raised $24.9 million.
 ## Arbor Day Farm
-Arbor Day Farm is a 260-acre attraction located in Nebraska City, Nebraska, where the mission of the Arbor Day Foundation comes to life. Amenities at Arbor Day Farm include a 140-room hotel (Lied Lodge), outdoor play and educational center (Tree Adventure), the historic home of Julius Sterling Morton (Arbor Lodge State Park) and many more amenities designed to immerse patrons into the outdoors and the beauty of trees. The farm also hosts community events, including the AppleJack Festival .
+Arbor Day Farm is a 260-acre attraction located in Nebraska City, Nebraska, where the mission of the Arbor Day Foundation comes to life. Amenities at Arbor Day Farm include a 140-room hotel (Lied Lodge), outdoor play and educational center (Tree Adventure), the historic home of Julius Sterling Morton (Arbor Lodge State Park) and many more amenities designed to immerse patrons into the outdoors and the beauty of trees. The farm also hosts community events, including the AppleJack Festival.
 ## Arbor Day Carbon
 Arbor Day Carbon, a wholly owned subsidiary of the Arbor Day Foundation, was founded in 2021. Arbor Day Carbon works with corporations and developers to advance high-integrity, nature-based carbon removal projects and accelerate global reforestation efforts. As of March 10, 2025, Arbor Day Carbon had retired more forestry carbon credits on the American Carbon Registry than any other nonprofit (over 1.6 million).
 ## Arbor Day Impact Fund

@@ -2,7 +2,7 @@
 title: Dong Zhuo
 category: Kelahiran 139
 summary: Dong Zhuo (Hanzi: 董卓) (139 – 192), nama lengkap Dong Zhongyin (董仲穎), adalah seorang negarawan pada penghujung zaman Dinasti Han.
-tags: kelahiran 139, kematian 192, tokoh zaman tiga negara
+tags: kematian 192, tokoh zaman tiga negara
 ---
 
 Dong Zhuo (Hanzi: 董卓) (139 – 192), nama lengkap Dong Zhongyin (董仲穎), adalah seorang negarawan pada penghujung zaman Dinasti Han. Ia menguasai Luoyang pada tahun 189 setelah ibu kota jatuh kedalam kekacauan karena tewasnya Kaisar Ling dan perselisihan berdarah antara faksi kasim dengan para pejabat negeri yang dipimpin He Jin. Setelah memenangkan perselisihan tersebut, Dong Zhuo mengambil alih kekuasaan dan mengangkat Kaisar Xian sebagai kaisar boneka.
@@ -47,7 +47,7 @@ Setelah insiden ini, hubungan Lü Bu dengan Dong Zhuo menjadi tidak menyenangkan
 Wang Yun dan Lu Bu lalu mengirim Li Su untuk menjemput Dong Zhuo dari istananya di daerah Mei (郿) dengan sandiwara bahwa kaisar ingin menyerahkan tahtanya kepada Dong Zhuo. Dong Zhuo yang sangat senang dan datang ke istana. Saat karavan Dong Zhuo sudah di dekat istana, tentara yang setia pada Wang Yun mengepung karavannya dan menikam Dong Zhuo dengan tombak.
 Hanya melukai lengannya karena ia menggunakan baju baja, Dong Zhuo lalu keluar untuk mencari Lü Bu. Namun Lü Bu menikam kerongkongannya dengan tombak halbrednya, mengatakan, "Saya memiliki titah kerajaan untuk membunuh pemberontak!"
 ## Referensi Modern
-Dong Zhuo adalah karakter yang dapat dimainkan dalam permainan Dynasty Warriors . Ia digambarkan sebagai penguasa yang mengambil alih kekuasaan Han, dan dikalahkan dalam hampir seluruh alur cerita karakter yang dapat dimainkan. Bahkan, dalam Dynasty Warriors 5 , meskipun bermain sebagai Dong Zhuo, setelah memenangkan permainan, cerita akhirnya menunjukan pembunuhan terhadapnya akan terjadi. Dalam pertarungan, Dong Zhuo menggunakan senjata yang mungkin adalah senjata dao, disebut the "Horror," dan memiliki kegemaran untuk memanggil musuhnya dengan kata "serangga," "orang hina," dan "serangga yang harus diremas". Ia memercayai perwira-perwiranya, seperti Hua Xiong dan Lü Bu, dan tidak akan maju ke pertempuran kecuali dia hanya memiliki sedikit pilihan. Tujuan utamanya adalah memperoleh "surga," ketika ia dikelilingi oleh kekayaan, selir, dan kebebasan untuk membunuh dan menghancurkan semua yang melawannya.
+Dong Zhuo adalah karakter yang dapat dimainkan dalam permainan Dynasty Warriors. Ia digambarkan sebagai penguasa yang mengambil alih kekuasaan Han, dan dikalahkan dalam hampir seluruh alur cerita karakter yang dapat dimainkan. Bahkan, dalam Dynasty Warriors 5, meskipun bermain sebagai Dong Zhuo, setelah memenangkan permainan, cerita akhirnya menunjukan pembunuhan terhadapnya akan terjadi. Dalam pertarungan, Dong Zhuo menggunakan senjata yang mungkin adalah senjata dao, disebut the "Horror," dan memiliki kegemaran untuk memanggil musuhnya dengan kata "serangga," "orang hina," dan "serangga yang harus diremas". Ia memercayai perwira-perwiranya, seperti Hua Xiong dan Lü Bu, dan tidak akan maju ke pertempuran kecuali dia hanya memiliki sedikit pilihan. Tujuan utamanya adalah memperoleh "surga," ketika ia dikelilingi oleh kekayaan, selir, dan kebebasan untuk membunuh dan menghancurkan semua yang melawannya.
 Karakter Toutaku Chuuei dalam seri pendek anime Ikki Tousen secara kasar berdasarkan dari karakter Dong Zhuo.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Dong_Zhuo

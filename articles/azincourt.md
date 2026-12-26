@@ -1,14 +1,14 @@
 ---
 title: Azincourt
 category: Populated places in Artois
-summary: Azincourt ( ; ) is a commune in the Pas-de-Calais department in northern France. It is situated north-west of Saint-Pol-sur-Ternoise on the D71 road between Hesdin and Fruges.
-tags: populated places in artois, communes of the pas-de-calais, azincourt
+summary: Azincourt is a commune in the Pas-de-Calais department in northern France. It is situated north-west of Saint-Pol-sur-Ternoise on the D71 road between Hesdin and Fruges.
+tags: communes of the pas-de-calais, azincourt
 ---
 
-Azincourt ( ; ) is a commune in the Pas-de-Calais department in northern France. It is situated north-west of Saint-Pol-sur-Ternoise on the D71 road between Hesdin and Fruges.
+Azincourt is a commune in the Pas-de-Calais department in northern France. It is situated north-west of Saint-Pol-sur-Ternoise on the D71 road between Hesdin and Fruges.
 The Late Medieval Battle of Agincourt between the English and the French took place in the commune in 1415.
 ## Toponym
-The name is attested as Aisincurt in 1175, derived from a Germanic masculine name Aizo, Aizino and the early Northern French word curt (which meant a farm with a courtyard; derived from the Late Latin cortem ). It is often known as Agincourt in English. There is a village that is named "Agincourt", located in the Meurthe-et-Moselle department in Eastern France. The name has no etymological link with Azincourt, and is derived separately from another Germanic male name *Ingin- .
+The name is attested as Aisincurt in 1175, derived from a Germanic masculine name Aizo, Aizino and the early Northern French word curt (which meant a farm with a courtyard; derived from the Late Latin cortem). It is often known as Agincourt in English. There is a village that is named "Agincourt", located in the Meurthe-et-Moselle department in Eastern France. The name has no etymological link with Azincourt, and is derived separately from another Germanic male name *Ingin-.
 ## History
 Azincourt is known for being near the site of the battle fought on 25 October 1415 in which the army led by King Henry V of England defeated the forces led by Charles d'Albret on behalf of Charles VI of France, which has gone down in history as the Battle of Agincourt. According to M. Forrest, the French knights were so encumbered by their armour that they were exhausted even before the start of the battle.
 After he became king in 1509, Henry VIII is purported to have commissioned an English translation of a Life of Henry V so that he could emulate him, on the grounds that he thought that launching a campaign against France would help him to impose himself on the European stage. In 1513, Henry VIII crossed the English Channel, stopping by at Azincourt.

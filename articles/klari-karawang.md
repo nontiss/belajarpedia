@@ -17,7 +17,7 @@ Di kecamatan Klari terdapat 2 Rumah Sakit yang saling berdekatan dan hanya 2 Rum
 2 RS Citra Sari Husada Intan barokah (desa Cibalongsari)
 ## Ekonomi
 ## Area Perbelanjaan
-Kecamatan Klari memiliki beberapa pusat perbelanjaan seperti pasar, supermarket dan toko toko lainnya. Berikut tempat perbelanjaan yang ada di kecamatan Klari :
+Kecamatan Klari memiliki beberapa pusat perbelanjaan seperti pasar, supermarket dan toko toko lainnya. Berikut tempat perbelanjaan yang ada di kecamatan Klari:
 1. Tokma Kosambi (desa Belendung)
 2. Baru Kosambi (desa Duren)
 3. Pasar Kosambi Klari (desa Duren)
@@ -25,7 +25,7 @@ Kecamatan Klari memiliki beberapa pusat perbelanjaan seperti pasar, supermarket 
 Salah satu Alasan Klari memiliki Ekonomi yang berkembang pesat karena banyaknya Pabrik-Pabrik yang berada di kecamatan Klari, dan hal ini juga yang membuat penduduk Klari begitu banyak.
 ## Perumahan
 Pertumbuhan ekonomi di Klari sangat cepat dan penduduknya yang semakin banyak, maka dibangun lah area perumahan yang banyak, hal ini terlihat dari bertambahnya perumahan-perumahan di daerah ini.
-Berikut perumahan yang ada di kecamatan klari :
+Berikut perumahan yang ada di kecamatan klari:
 1.Mustika Prakarsa
 2.Terang Sari
 3.Bumi Cipta Laras
@@ -64,7 +64,7 @@ Kecamatan ini terdapat wisata sejarah yaitu Bendungan Walahar yang terletak di d
 ## Pendidikan
 Di kecamatan ini juga terdapat SMK Texmaco Karawang dan SMPN 1 Klari yang merupakan sekolah Rintisan Sekolah Bertaraf Internasional (RSBI).
 Berikut sekolah Yang ada di Klari
-Negeri :
+Negeri:
 - SMPN 1 Klari (Desa Duren)
 - SMPN 2 Klari (desa Curug)
 - SMPN 3 Klari (desa Belendung)
@@ -73,7 +73,7 @@ Negeri :
 - SMAN 1 Klari (desa Duren)
 - SMAN 2 Klari (desa Curug)
 - SMKN 1 Klari (desa Cimahi)
-Swasta :
+Swasta:
 - SMK Texar Karawang (desa Duren)
 - SMP IT Sehati Bina Insani (desa Pancawati)
 - SMP PGRI klari (desa Duren)

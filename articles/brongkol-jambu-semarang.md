@@ -24,7 +24,7 @@ Sebetulnya jika melihat kondisi alamnya terlebih sumber air yang berlimpah membu
 ! Jabatan
 ## Sekolah
 Terdapat 4 SD yaitu:
-- SD Negri Brongkol I di Krajan ( Merger SD N Brongkol I dan SDN Brongkol III ) Tahun pelajaran 2018/2019
+- SD Negri Brongkol I di Krajan (Merger SD N Brongkol I dan SDN Brongkol III) Tahun pelajaran 2018/2019
 - SD Negri Brongkol II di Dusun Gertas
 - SD Negri Brongkol IV di Dusun Tabah Gunung
 Terdapat 2 TK Yaitu:

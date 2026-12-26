@@ -1,11 +1,11 @@
 ---
 title: Lubuk Alung, Padang Pariaman
 category: Ensiklopedia
-summary: Lubuk Alung , adalah sebuah kecamatan di Kabupaten Padang Pariaman, Sumatera Barat, Indonesia.
+summary: Lubuk Alung, adalah sebuah kecamatan di Kabupaten Padang Pariaman, Sumatera Barat, Indonesia.
 tags: lubuk, alung, padang
 ---
 
-Lubuk Alung , adalah sebuah kecamatan di Kabupaten Padang Pariaman, Sumatera Barat, Indonesia. Meskipun hanya berstatus kecamatan, Lubuk Alung merupakan salah satu pusat pertumbuhan ekonomi penting di Kabupaten Padang Pariaman, dan menjadi kota penyangga bagi wilayah metropolitan Palapa (Padang-Lubuk Alung-Pariaman).
+Lubuk Alung, adalah sebuah kecamatan di Kabupaten Padang Pariaman, Sumatera Barat, Indonesia. Meskipun hanya berstatus kecamatan, Lubuk Alung merupakan salah satu pusat pertumbuhan ekonomi penting di Kabupaten Padang Pariaman, dan menjadi kota penyangga bagi wilayah metropolitan Palapa (Padang-Lubuk Alung-Pariaman).
 Sebelumnya kecamatan ini merupakan salah satu kecamatan yang cukup luas di Kabupaten Padang Pariaman. Setelah pemekaran Sintuk Toboh Gadang menjadi kecamatan tersendiri, Kecamatan Lubuk Alung hanya memiliki satu nagari, yaitu Lubuk Alung. Pada tahun 2011, Nagari Lubuk Alung dimekarkan menjadi lima nagari yaitu: Lubuk Alung, Pasie laweh, Pungguang Kasiak, Sikabu, dan Aie Tajun. Tahun 2016 bertambah 4 nagari yaitu Balah Hilia Lubuk Alung, Sungai Abang Lubuk Alung, Singguliang Lubuk Alung, dan Salibutan Lubuk Alung.
 Penamaan Lubuk Alung berasal dari sebuah lubuk yang terletak di sungai Batang Anai yang sekarang posisinya tepat di bawah Jembatan Koto Buruk. Kedalaman lubuk tersebut melebihi tinggi pohon kelapa. Lubuk tersebut cukup luas dan pusaran airnya bergelung, sehingga terkenal dengan nama Lubuk Alung. Lubuk tersebut persis di bawah lereng bukit memanjang yang juga diberi nama Bukit Lubuk Alung,
 ## Lokasi

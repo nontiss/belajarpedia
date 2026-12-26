@@ -1,11 +1,11 @@
 ---
 title: Fuad Hassan (akademisi)
 category: Diplomat Indonesia
-summary: Fuad Hassan ( ) adalah seorang tokoh pendidikan Indonesia yang pernah menjabat sebagai Menteri Pendidikan dan Kebudayaan.
-tags: diplomat indonesia, duta besar indonesia untuk mesir, tokoh pendidikan indonesia, hassan, akademisi
+summary: Fuad Hassan adalah seorang tokoh pendidikan Indonesia yang pernah menjabat sebagai Menteri Pendidikan dan Kebudayaan.
+tags: duta besar indonesia untuk mesir, tokoh pendidikan indonesia, hassan, akademisi
 ---
 
-Fuad Hassan ( ) adalah seorang tokoh pendidikan Indonesia yang pernah menjabat sebagai Menteri Pendidikan dan Kebudayaan. Sebelumnya, ia merupakan Duta Besar Indonesia untuk Mesir dan anggota Majelis Permusyawaratan Rakyat Republik Indonesia. Selain itu, Fuad adalah mantan anggota Dewan Pertimbangan Agung era Presiden Soeharto.
+Fuad Hassan adalah seorang tokoh pendidikan Indonesia yang pernah menjabat sebagai Menteri Pendidikan dan Kebudayaan. Sebelumnya, ia merupakan Duta Besar Indonesia untuk Mesir dan anggota Majelis Permusyawaratan Rakyat Republik Indonesia. Selain itu, Fuad adalah mantan anggota Dewan Pertimbangan Agung era Presiden Soeharto.
 Fuad Hassan adalah guru besar di bidang psikologi (psikologi pendidikan) pada Universitas Indonesia. Selain sebagai guru besar di bidang psikologi, Fuad Hasan pernah menjadi dekan di Fakultas Psikologi Universitas Indonesia. Pada saat itu pula, ia juga menjabat sebagai Kepala Badan Penelitian dan Pengembangan Kementerian Luar Negeri. Di masa mudanya, Ia aktif dalam kegiatan kepanduan. Selain itu, bidang seni juga ditekuninya. Ia dikenal mampu bermain biola dan berkuda dengan baik dan juga terampil melukis.
 ## Riwayat Hidup
 ## Kehidupan dan Karier

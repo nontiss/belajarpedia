@@ -2,13 +2,13 @@
 title: Retret
 category: Doa
 summary: Retret adalah suatu tindakan atau proses menarik diri ke tempat yang tenang dan terpencil atau melakukan sesuatu secara pribadi dari lingkungan kesehariannya. Retret spiritual dapat berbeda bagi berbagai komunitas agama.
-tags: doa, retret
+tags: retret
 ---
 
 Retret adalah suatu tindakan atau proses menarik diri ke tempat yang tenang dan terpencil atau melakukan sesuatu secara pribadi dari lingkungan kesehariannya. Retret spiritual dapat berbeda bagi berbagai komunitas agama. Retret spiritual merupakan bagian integral dari banyak komunitas Buddha, Kristen, dan Sufi. Ada banyak jenis retret spiritual yang berbeda seperti retret kesehatan, retret kesadaran, retret spa, retret petualangan, retret detoksifikasi, retret yoga, dan retret keagamaan.
 Dalam Buddhisme, retret meditasi dipandang oleh sebagian orang sebagai cara intim untuk memperdalam kemampuan konsentrasi dan wawasan.
 Retret juga populer di gereja-gereja Kristen, dan bentuknya yang sekarang dikenal dipelopori oleh Santo Ignatius dari Loyola (1491–1556), dalam Latihan Rohaninya. Ignatius kemudian diangkat menjadi santo pelindung retret spiritual oleh Paus Pius XI pada tahun 1922. Banyak umat Protestan, Katolik, dan Kristen Ortodoks mengikuti dan menyelenggarakan retret spiritual setiap tahunnya.
-Retret meditasi merupakan praktik penting dalam Sufisme, jalan mistik Islam. Buku karya guru Sufi Ibn Arabi , Perjalanan Menuju Tuhan Yang Maha Kuasa, membahas hal ini. (Risālat al-Anwār) adalah panduan untuk perjalanan batin yang diterbitkan lebih dari 700 tahun yang lalu.
+Retret meditasi merupakan praktik penting dalam Sufisme, jalan mistik Islam. Buku karya guru Sufi Ibn Arabi, Perjalanan Menuju Tuhan Yang Maha Kuasa, membahas hal ini. (Risālat al-Anwār) adalah panduan untuk perjalanan batin yang diterbitkan lebih dari 700 tahun yang lalu.
 ## Buddhisme
 Retret dapat berupa waktu untuk menyendiri atau pengalaman bersama komunitas. Beberapa retret diadakan dalam keheningan, dan pada retret lainnya mungkin terdapat banyak percakapan, tergantung pada pemahaman dan praktik yang diterima oleh fasilitas penyelenggara dan/atau peserta. Retret sering dilakukan di lokasi pedesaan atau terpencil, baik secara pribadi; atau di pusat retret seperti biara. Beberapa retret untuk praktisi tingkat lanjut mungkin dilakukan dalam kegelapan, suatu bentuk retret yang umum sebagai praktik Dzogchen tingkat lanjut dalam aliran Nyingma Buddhisme Tibet.
 Retret spiritual memberikan waktu untuk refleksi, doa, atau meditasi. Hal ini dianggap penting dalam Buddhisme, telah menjadi praktik umum sejak Vassa, atau retret musim hujan, didirikan oleh pendiri Buddhisme, Gautama Buddha. Dalam Buddhisme Zen, retret dikenal sebagai sesshin.
@@ -39,7 +39,7 @@ Kursus atau retret meditasi, baik dalam kelompok maupun individu, merupakan bagi
 ## Lihat juga
 - Hidup sederhana
 ## Bacaan lanjutan
-- Merianne Liteman, Sheila Campbell, Jeffrey Liteman, Retreats that Work: Everything You Need to Know About Planning and Leading Great Offsites, Expanded Edition ,
-- Stafford Whiteaker, The Good Retreat Guide ,
+- Merianne Liteman, Sheila Campbell, Jeffrey Liteman, Retreats that Work: Everything You Need to Know About Planning and Leading Great Offsites, Expanded Edition,
+- Stafford Whiteaker, The Good Retreat Guide,
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Retret

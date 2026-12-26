@@ -1,11 +1,11 @@
 ---
 title: Abdul Djebar Hapip
 category: Pendidik Indonesia
-summary: Prof. Dr. H. Abdul Djebar Hapip, MA, ( ) adalah pakar di bidang bahasa serta guru besar Universitas Lambung Mangkurat. Ia juga merupakan penyusun Kamus Bahasa Banjar.
-tags: pendidik indonesia, tokoh banjar, tokoh dari banjarmasin, abdul, djebar
+summary: Prof. Dr. H. Abdul Djebar Hapip, MA, adalah pakar di bidang bahasa serta guru besar Universitas Lambung Mangkurat. Ia juga merupakan penyusun Kamus Bahasa Banjar.
+tags: tokoh banjar, tokoh dari banjarmasin, abdul, djebar
 ---
 
-Prof. Dr. H. Abdul Djebar Hapip, MA, ( ) adalah pakar di bidang bahasa serta guru besar Universitas Lambung Mangkurat. Ia juga merupakan penyusun Kamus Bahasa Banjar.
+Prof. Dr. H. Abdul Djebar Hapip, MA, adalah pakar di bidang bahasa serta guru besar Universitas Lambung Mangkurat. Ia juga merupakan penyusun Kamus Bahasa Banjar.
 ## Riwayat hidup
 Berawal dari terpilihnya Prof. Abdul Djebar Hapip Guru Besar Fakultas Keguruan dan Ilmu Pendidikan Universitas Lambung Mangkurat Banjarmasin sebagai satunya-satunya wakil dari Kalimantan Selatan yang berhak mengikuti pelatihan Leksikografi. Yaitu pelatihan membuat kamus yang diselenggarakan oleh Proyek Pengembangan Bahasa dan Sastra Indonesia dan Daerah, Pusat Pembinaan dan Pengembangan Bahasa Departemen Pendidikan dan Kebudayaan RI pada tahun 1974 di Jakarta. Dengan bahan sangat terbatas yaitu hanya beberapa kosakata yang biasa ia gunakan dan ingat ia kumpulkan dan susun kosakata demi kosakata Bahasa Banjar ini sehingga jadilah pra kamus.
 Pada tahun 1976 pra kamus yang tidak lebih dari 300 kosakata itu dicetak oleh Pusat Pengembangan Bahasa dan Sastra Indonesia dan Daerah Departemen Pendidikan dan Kebudayaan RI. Master of Arts pada School Of Education Mc Quarie University Sedney yang mengambil Educational Management dan Curriculum Development ini menemukan bahwa bahasa Banjar itu punya aturan, norma dan tata bahasa. Begitu pula karena kedekatan bahasa Banjar dengan bahasa Indonesia sehingga mempunyai akibat buruk, ia menilai bahasa Banjar bisa hilang karena pengaruh bahasa Indonesia. Dalam istilah sejarah bahasa disebut dengan musnahnya suatu bahasa. Ia sadar menyusun kamus adalah salah satu alat untuk mendokumentasikan bahasa Banjar, baik kosakata yang sedang di pakai maupun yang sudah tidak terpakai lagi.

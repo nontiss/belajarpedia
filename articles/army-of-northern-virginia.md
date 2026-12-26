@@ -2,7 +2,7 @@
 title: Army of Northern Virginia
 category: Army of Northern Virginia
 summary: The Army of Northern Virginia was a field army of the Confederate States Army in the eastern theater of the American Civil War. It was also the primary command structure of the Department of Northern Virginia.
-tags: army of northern virginia, 1861 establishments in the confederate states of america, 1865 disestablishments in the confederate states of america, northern, virginia
+tags: 1861 establishments in the confederate states of america, 1865 disestablishments in the confederate states of america, northern, virginia
 ---
 
 The Army of Northern Virginia was a field army of the Confederate States Army in the eastern theater of the American Civil War. It was also the primary command structure of the Department of Northern Virginia. It was most often arrayed against the Union's Army of the Potomac.
@@ -40,10 +40,10 @@ By the time of the Pennsylvania invasion, Lee had fixed the organizational defec
 After taking over command in mid-1862, Lee began preparing to lead the Army of Northern Virginia for the first time. However, his aggressiveness to attack the Union led to the loss of many troops especially at the Battle of Antietam, which ended up being a turning point in the war for the Union. After the costly victories during the Seven Days Battles and at Second Manassas in August 1862, Lee had now lost a total of 30,000 of his approximately 92,000 troops within three months of becoming the Confederate's top general. Lee then planned to take his troops north into Maryland to destroy a critical railroad bridge across the Susquehanna River at Harrisburg in a letter written to President Davis. Lee even questioned his own plan, as he wrote, "I am aware that the movement is attended with much risk, yet I do not consider success impossible..." In addition, historians question Lee's aggressiveness to move his army to Maryland. "There can be no sort of doubt that Lee underestimated the exhaustion of his army after Second Manassas. That is, in reality, the major criticism of the Maryland operation: he carried worn-out men across the Potomac." His men were also underarmed and underfed, so the journey to Maryland added to the overall exhaustion. Once Lee arrived in Maryland and was preparing for Antietam, he made another controversial decision. Against the advice from General Longstreet and Jackson, Lee split his troops into four parts to attack the Union from different fronts. Clearly outnumbered and opposed to Lee's plan, Longstreet stated, "General, I wish we could stand still and let the damned Yankees come to us!" As the fighting played out on September 17, 1862, known as the bloodiest single-day battle in American history, the battles at Dunker Church and Burnside's Bridge proved to be too much for Lee and his Confederate army. Luckily for Lee, the arrival of A.P. Hill's troops and the mixture of McClellan's and Burnside's sluggishness, saved Lee's Army of Northern Virginia and allowed them to barely hold off the Union in Maryland.
 ## Corps organization under Lee
 Although the Army of Northern Virginia swelled and shrank over time, its units of organization consisted primarily of corps, earlier referred to as "wings" or "commands":
-- First Corps ( Longstreet's Corps )
-- Second Corps ( Jackson's Corps in 1862/1863)
-- Third Corps ( A.P. Hill's Corps )
-- Fourth Corps ( Anderson's Corps )
+- First Corps (Longstreet's Corps)
+- Second Corps (Jackson's Corps in 1862/1863)
+- Third Corps (A.P. Hill's Corps)
+- Fourth Corps (Anderson's Corps)
 - Cavalry Corps
 ## Campaigns and battles
 The Army fought in a number of campaigns and battles, including:

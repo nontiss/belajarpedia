@@ -2,10 +2,10 @@
 title: The Lord of the Rings
 category: The Lord of the Rings
 summary: The Lord of the Rings adalah novel kisah fantasi epik karangan J. R. R. Tolkien. Diterbitkan dalam tiga jilid pada tahun 1954 dan 1955, masing-masing jilid terdiri dari dua buku.
-tags: the lord of the rings, novel tahun 1954, rings
+tags: novel tahun 1954, rings
 ---
 
-The Lord of the Rings adalah novel kisah fantasi epik karangan J. R. R. Tolkien. Diterbitkan dalam tiga jilid pada tahun 1954 dan 1955, masing-masing jilid terdiri dari dua buku. Jilid pertama diberi judul Sembilan Pembawa Cincin , jilid kedua Dua Menara dan jilid ketiga Kembalinya Sang Raja . Kisah ini ditulis dari tahun 1937 sampai 1949 dan menjadi salah satu karya sastra abad ke-20 yang paling populer dan diterjemahkan ke dalam 38 bahasa. The Lord of the Rings telah difilmkan tiga kali, yang pertama sebagai film animasi oleh Ralph Bakshi pada tahun 1978 (sebagai bagian pertama dari dua film yang mulanya direncanakan), yang kedua pada tahun 1980 sebagai acara televisi. Karya ketiga, trilogi film The Lord of the Rings oleh sutradara Peter Jackson yang dirilis pada tahun 2001, 2002, dan 2003, memenangkan beberapa Academy Award dan memperbaharui minat publik dalam trilogi ini dan karya Tolkien lainnya.
+The Lord of the Rings adalah novel kisah fantasi epik karangan J. R. R. Tolkien. Diterbitkan dalam tiga jilid pada tahun 1954 dan 1955, masing-masing jilid terdiri dari dua buku. Jilid pertama diberi judul Sembilan Pembawa Cincin, jilid kedua Dua Menara dan jilid ketiga Kembalinya Sang Raja. Kisah ini ditulis dari tahun 1937 sampai 1949 dan menjadi salah satu karya sastra abad ke-20 yang paling populer dan diterjemahkan ke dalam 38 bahasa. The Lord of the Rings telah difilmkan tiga kali, yang pertama sebagai film animasi oleh Ralph Bakshi pada tahun 1978 (sebagai bagian pertama dari dua film yang mulanya direncanakan), yang kedua pada tahun 1980 sebagai acara televisi. Karya ketiga, trilogi film The Lord of the Rings oleh sutradara Peter Jackson yang dirilis pada tahun 2001, 2002, dan 2003, memenangkan beberapa Academy Award dan memperbaharui minat publik dalam trilogi ini dan karya Tolkien lainnya.
 ## Arti Rajah pada Cincin
 ## Sinopsis
 Cerita dimulai ketika hobit Bilbo Baggins berangkat meninggalkan Shire dan mewariskan hartanya ke pewarisnya, Frodo. Gandalf penyihir abu-abu, seorang teman Bilbo, menasehati Frodo untuk berhati-hati dengan cincin yang menjadi salah satu warisan Bilbo. Tujuh belas tahun kemudian berlalu, dan Gandalf menyuruh Frodo untuk membawa cincin itu keluar dari Shire karena tuan kegelapan Sauron sedang mencari-cari cincin tersebut. Frodo, Samwise Gamgee dan Peregrin Took (atau Pippin) berangkat dan mereka bertemu dengan Ring-wraiths dalam perjalanan mereka. Setelah sampai di Brandyhall, mereka bertemu dengan Meriadoc Brandybuck (atau Merry) dan keempatnya mulai perjalanan mereka menuju Bree. Mereka hampir dibunuh Barrow-wights jika Tom Bombadil tidak menolong mereka.
@@ -26,7 +26,7 @@ Dengan terbitnya matahari, di situlah Theoden tewas dibunuh oleh pemimpin Nazgul
 - Samwise Gamgee, seorang Hobbit yang bekerja sebagai tukang kebun Frodo
 - Meriadoc Brandybuck (disebut juga Merry), saudara sepupu Frodo
 - Peregrin Took (disebut juga Pippin), saudara sepupu Frodo
-- Gandalf, seorang Maia yang menjelma sebagai Wizard (Ahli sihir ) untuk membantu penduduk Dunia Tengah
+- Gandalf, seorang Maia yang menjelma sebagai Wizard (Ahli sihir) untuk membantu penduduk Dunia Tengah
 - Aragorn, keturununan Isildur dan pewaris takhta Kerajaan Gondor dan Arnor
 - Legolas, Pangeran Elf Mirkwood yang diutus Elrond untuk mewakili para Elves
 - Gimli, anak dari Glóin. Ia diutus Elrond untuk mewakili para Kurcaci

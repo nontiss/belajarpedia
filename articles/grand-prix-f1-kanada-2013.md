@@ -1,11 +1,11 @@
 ---
 title: Grand Prix F1 Kanada 2013
 category: Grand Prix F1 2013
-summary: Grand Prix Kanada 2013 (secara resmi dikenal sebagai Formula 1 Grand Prix du Canada 2013 ) Balapan tersebut merupakan putaran yang ketujuh dari musim 2013, dan menandai putaran yang ke-50 dari Grand Prix Kanada.
-tags: grand prix f1 2013, grand prix kanada, grand, kanada
+summary: Grand Prix Kanada 2013 (secara resmi dikenal sebagai Formula 1 Grand Prix du Canada 2013) Balapan tersebut merupakan putaran yang ketujuh dari musim 2013, dan menandai putaran yang ke-50 dari Grand Prix Kanada.
+tags: grand prix kanada, grand, kanada
 ---
 
-Grand Prix Kanada 2013 (secara resmi dikenal sebagai Formula 1 Grand Prix du Canada 2013 ) Balapan tersebut merupakan putaran yang ketujuh dari musim 2013, dan menandai putaran yang ke-50 dari Grand Prix Kanada.
+Grand Prix Kanada 2013 (secara resmi dikenal sebagai Formula 1 Grand Prix du Canada 2013) Balapan tersebut merupakan putaran yang ketujuh dari musim 2013, dan menandai putaran yang ke-50 dari Grand Prix Kanada.
 Setelah sebelumnya berhasil merebut posisi terdepan, Sebastian Vettel berhasil meraih kemenangan pertamanya dan tim Red Bull di Grand Prix Kanada, hanya unggul 14 detik saja dari Fernando Alonso yang berhasil finis di posisi kedua.
 Balapan tersebut dibayangi oleh kematian seorang trek marshal yang bernama Mark Robinson, yang ditabrak oleh kendaraan pemulihan. Kecelakaan itu terjadi pada saat marshal melepas mobil Sauber dari Esteban Gutiérrez setelah pembalap asal Meksiko itu terpelintir pada tahap penutupan balapan. Robinson meninggal dunia kemudian di rumah sakit, dan menjadi kematian yang pertama di tepi trek di dalam ajang Formula Satu sejak kematian seorang marshal yang bernama Graham Beveridge di Grand Prix Australia 2001.
 ## Laporan
@@ -31,6 +31,6 @@ Vettel memimpin di awal dengan Hamilton yang tertinggal di belakang, kemudian Ha
 ## Klasemen sementara Kejuaraan Dunia setelah perlombaan
 - Klasemen Kejuaraan Dunia Pembalap
 - Klasemen Kejuaraan Dunia Konstruktor
-- Catatan : Hanya lima posisi teratas saja yang dimasukkan ke dalam tabel klasemen di atas ini.
+- Catatan: Hanya lima posisi teratas saja yang dimasukkan ke dalam tabel klasemen di atas ini.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Grand_Prix_F1_Kanada_2013

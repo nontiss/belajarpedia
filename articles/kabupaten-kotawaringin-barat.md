@@ -2,7 +2,7 @@
 title: Kabupaten Kotawaringin Barat
 category: Kabupaten Kotawaringin Barat
 summary: Kabupaten Kotawaringin Barat adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Tengah, Indonesia. ibu kota kabupaten ini berada di Pangkalan Bun, bagian dari Kecamatan Arut Selatan.
-tags: kabupaten kotawaringin barat, kabupaten di kalimantan tengah, kabupaten, kotawaringin, barat
+tags: kabupaten di kalimantan tengah, kabupaten, kotawaringin, barat
 ---
 
 Kabupaten Kotawaringin Barat adalah sebuah wilayah kabupaten yang terletak di Provinsi Kalimantan Tengah, Indonesia. ibu kota kabupaten ini berada di Pangkalan Bun, bagian dari Kecamatan Arut Selatan. Semboyan Kotawaringin Barat adalah Marunting Batu Aji yang artinya "Menuju Kejayaan". Kabupaten ini memiliki luas wilayah 10.759,00 km2 dan memiliki penduduk sebanyak 270.400 jiwa (hasil Sensus Penduduk Indonesia 2020), dengan kepadatan 25 jiwa/km2. Dan pada akhir 2025, jumlah penduduk Kotawaringin Barat sebanyak 299.679 jiwa.

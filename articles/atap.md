@@ -1,11 +1,11 @@
 ---
 title: Atap
 category: Atap
-summary: Atap , atau bubung adalah penutup atas suatu bangunan yang melindungi bagian dalam bangunan dari hujan maupun salju. Bentuk atap ada yang datar dan ada yang miring, walaupun datar harus dipikirkan untuk mengalirkan air agar bisa jatuh.
-tags: atap, bangunan dan struktur, rekayasa struktur
+summary: Atap, atau bubung adalah penutup atas suatu bangunan yang melindungi bagian dalam bangunan dari hujan maupun salju. Bentuk atap ada yang datar dan ada yang miring, walaupun datar harus dipikirkan untuk mengalirkan air agar bisa jatuh.
+tags: bangunan dan struktur, rekayasa struktur
 ---
 
-Atap , atau bubung adalah penutup atas suatu bangunan yang melindungi bagian dalam bangunan dari hujan maupun salju. Bentuk atap ada yang datar dan ada yang miring, walaupun datar harus dipikirkan untuk mengalirkan air agar bisa jatuh. Bahan untuk atap bermacam-macam, di antaranya: genting (keramik, beton), seng bergelombang, asbes, maupun semen cor. Adapula atap genteng metal yang sangat ringan, tahan lama, anti karat dan tahan gempa.
+Atap, atau bubung adalah penutup atas suatu bangunan yang melindungi bagian dalam bangunan dari hujan maupun salju. Bentuk atap ada yang datar dan ada yang miring, walaupun datar harus dipikirkan untuk mengalirkan air agar bisa jatuh. Bahan untuk atap bermacam-macam, di antaranya: genting (keramik, beton), seng bergelombang, asbes, maupun semen cor. Adapula atap genteng metal yang sangat ringan, tahan lama, anti karat dan tahan gempa.
 Beberapa jenis tumbuhan menghasilkan bahan atap tradisional. Atap sirap, salah satunya dibuat dari kayu ulin alias kayu besi yang dikeping tipis-tipis. Juga daun-daun dari beberapa jenis palma dan ilalang kerap dirangkai untuk digunakan sebagai atap. Di antaranya dari daun rumbia, kelapa, enau, dan nipah.
 ## Bagian
 ## Bubungan (Ridge)
@@ -37,26 +37,26 @@ Cerobong atau cerobong asap merupakan sebuah saluran ventilasi yang berbentuk ve
 ## Atap tingkap (Dormer)
 Atap tingkap adalah struktur beratap, sering kali berisi jendela, yang menonjol secara vertikal di luar bidang kecuraman atap. Atap tingkap biasanya digunakan untuk menambah ruang yang dapat digunakan di loteng dan untuk membuat bukaan jendela di bidang atap
 ## Panel surya (Solar panel)
-Panel surya adalah perangkat yang mengubah sinar matahari menjadi listrik dengan menggunakan sel fotovoltaik (PV). Sel PV terbuat dari bahan yang menghasilkan elektron tereksitasi saat terkena cahaya. Elektron mengalir melalui suatu rangkaian dan menghasilkan listrik arus searah (DC), yang dapat digunakan untuk memberi daya pada berbagai perangkat atau disimpan dalam baterai. Panel surya juga dikenal sebagai panel sel surya , panel listrik surya , atau modul PV.
+Panel surya adalah perangkat yang mengubah sinar matahari menjadi listrik dengan menggunakan sel fotovoltaik (PV). Sel PV terbuat dari bahan yang menghasilkan elektron tereksitasi saat terkena cahaya. Elektron mengalir melalui suatu rangkaian dan menghasilkan listrik arus searah (DC), yang dapat digunakan untuk memberi daya pada berbagai perangkat atau disimpan dalam baterai. Panel surya juga dikenal sebagai panel sel surya, panel listrik surya, atau modul PV.
 ## Jendela atap (Roof window)
 Jendela atap adalah jendela bukaan luar yang dimasukkan sebagai bagian dari desain atap. Jendela atap sering kali merupakan pilihan yang baik ketika ada keinginan untuk membiarkan cahaya dan udara segar masuk ke dalam ruangan.
 ## Atap cahaya (Skylight)
 Atap cahaya adalah struktur atau jendela yang memungkinkan cahaya, biasanya terbuat dari kaca transparan atau tembus cahaya, ang membentuk seluruh atau sebagian ruang atap suatu bangunan untuk keperluan penerangan alami dan ventilasi.
 ## Baling-baling cuaca (Weathervane)
-Baling -baling angin , baling-baling cuaca , atau penunjuk arah angin adalah alat yang digunakan untuk menunjukkan arah angin. Biasanya digunakan sebagai ornamen arsitektur pada titik tertinggi sebuah bangunan.
+Baling -baling angin, baling-baling cuaca, atau penunjuk arah angin adalah alat yang digunakan untuk menunjukkan arah angin. Biasanya digunakan sebagai ornamen arsitektur pada titik tertinggi sebuah bangunan.
 ## Talang air (Rain gutter)
 Talang air merupakan salah satu komponen sistem pembuangan air pada suatu bangunan. Penting untuk mencegah air menetes atau mengalir dari atap secara tidak terkendali karena beberapa alasan: untuk mencegah kerusakan dinding, membasahi orang yang berdiri di bawah atau memasuki bangunan, dan mengarahkan air ke tempat pembuangan yang sesuai di mana air tersebut berada. tidak akan merusak pondasi bangunan. Dalam kasus atap datar, pembuangan air sangat penting untuk mencegah masuknya air dan mencegah penumpukan beban yang berlebihan.
 ## Sungkul (Finial)
-Sungkul adalah elemen yang menandai bagian atas atau ujung suatu objek, sering kali dibentuk sebagai fitur dekoratif. Dalam arsitektur, ini adalah perangkat dekoratif kecil, yang digunakan untuk menekankan puncak kubah , puncak menara , menara , atap, atau atap pelana atau berbagai ornamen khas di bagian atas, ujung, atau sudut bangunan atau struktur.
+Sungkul adalah elemen yang menandai bagian atas atau ujung suatu objek, sering kali dibentuk sebagai fitur dekoratif. Dalam arsitektur, ini adalah perangkat dekoratif kecil, yang digunakan untuk menekankan puncak kubah, puncak menara, menara, atap, atau atap pelana atau berbagai ornamen khas di bagian atas, ujung, atau sudut bangunan atau struktur.
 ## Jungur bubungan (Ridge turret)
 Jungur bubungan adalah jungur atau menara kecil yang dibangun di atas bubungan atap atau puncak antara dua atau lebih atap miring suatu bangunan. Biasanya dibangun sebagai ornamen arsitektural untuk tujuan dekoratif murni atau sebagai tempat praktis untuk jam, lonceng, atau anjungan observasi.
 ## Penutup atap
 ## Welit (Thatching)
-Welit adalah kerajinan membangun atap dengan tumbuh-tumbuhan kering seperti jerami , alang-alang , semak, daun kering, atau ranting-ranting palem , sehingga dapat mengalirkan air dari atap bagian dalam.
+Welit adalah kerajinan membangun atap dengan tumbuh-tumbuhan kering seperti jerami, alang-alang, semak, daun kering, atau ranting-ranting palem, sehingga dapat mengalirkan air dari atap bagian dalam.
 ## Genting (Roof tile)
-Genteng adalah ubin tumpang tindih yang dirancang terutama untuk mencegah hujan atau salju , dan secara tradisional dibuat dari bahan yang tersedia secara lokal seperti tanah liat atau batu tulis. Belakangan ubin dibuat dari bahan seperti beton , dan plastik.
+Genteng adalah ubin tumpang tindih yang dirancang terutama untuk mencegah hujan atau salju, dan secara tradisional dibuat dari bahan yang tersedia secara lokal seperti tanah liat atau batu tulis. Belakangan ubin dibuat dari bahan seperti beton, dan plastik.
 ## Sirap atap (Roof shingle)
-Sirap atap adalah jenis genting penutup atap yang terdiri dari elemen-elemen yang saling tumpang tindih. Elemen-elemen ini biasanya berbentuk datar dan persegi panjang yang diletakkan dalam jalur dari tepi bawah atap ke atas, dengan setiap jalur berturut-turut tumpang tindih dengan sambungan di bawahnya. Sirap bertumpi oleh kasau atap dan terbuat dari berbagai bahan seperti kayu , batu tulis , batu ubin besar , logam , plastik , dan bahan komposit seperti semen fiber dan sirap aspal.
+Sirap atap adalah jenis genting penutup atap yang terdiri dari elemen-elemen yang saling tumpang tindih. Elemen-elemen ini biasanya berbentuk datar dan persegi panjang yang diletakkan dalam jalur dari tepi bawah atap ke atas, dengan setiap jalur berturut-turut tumpang tindih dengan sambungan di bawahnya. Sirap bertumpi oleh kasau atap dan terbuat dari berbagai bahan seperti kayu, batu tulis, batu ubin besar, logam, plastik, dan bahan komposit seperti semen fiber dan sirap aspal.
 ## Bahan modern
 Material modern yang digunakan untuk atap ini beragam seperti upvc, baja tahan karat, tembaga, baja galvalum, spandek (paduan seng dan aluminium), metal multiatap, atap millenium, asbes, dan lainnya. Material atap ini tahap terhadap berbagai cuaca dan memiliki bobot yang ringan sehingga mudah dipasang.
 ## Bentuk atap
@@ -76,11 +76,11 @@ Atap pelana Belanda adalah atap dengan atap pelana kecil di bagian atas atap jur
 ## Atap senjang (Saltbox roof)
 Atap pelana dengan satu sisi lebih panjang dari sisi lainnya, sehingga lebih dekat ke tanah kecuali kemiringan di satu sisi diubah.
 ## Atap gentong (Barrel roof)
-Atap gentong adalah atap melengkung yang terutama dari bawah berbentuk melengkung seperti gentong yang dipotong. Atap ini memiliki beberapa keunggulan dibandingkan atap kubah , terutama mampu menutupi bangunan berbentuk persegi panjang ,
+Atap gentong adalah atap melengkung yang terutama dari bawah berbentuk melengkung seperti gentong yang dipotong. Atap ini memiliki beberapa keunggulan dibandingkan atap kubah, terutama mampu menutupi bangunan berbentuk persegi panjang,
 ## Atap belabak (Board roof)
 Atap belabak atau atap papan adalah metode atap yang menggunakan papan sebagai penahan cuaca pada suatu atap. Atap belabak dapat diaplikasikan dengan beberapa cara, tipe dasarnya adalah papan dipasang secara vertikal dan dipasang secara horizontal. Atap belabak ganda terkadang digunakan pada gerbong kereta api.
 ## Atap kupu-kupu (Butterfly roof)
-Atap kupu-kupu (kadang-kadang disebut atap V ) adalah bentuk atap yang bercirikan kebalikan dari bentuk atap standar, dengan dua permukaan atap miring ke bawah dari tepi berlawanan ke lembah dekat bagian tengah atap.
+Atap kupu-kupu (kadang-kadang disebut atap V) adalah bentuk atap yang bercirikan kebalikan dari bentuk atap standar, dengan dua permukaan atap miring ke bawah dari tepi berlawanan ke lembah dekat bagian tengah atap.
 ## Atap kerucut (Conical roof)
 Atap kerucut adalah atap berbentuk kerucut yang alasnya berbentuk lingkaran dan berakhir pada suatu titik. Atap berbentuk kerucut sering ditemukan di atas menara di benteng dan kastil kota abad pertengahan.
 ## Kubah (Dome)
@@ -92,6 +92,6 @@ Atap jurai adalah jenis atap yang semua sisinya miring ke bawah hingga ke dindin
 ## Atap Prancis (Mansard roof)
 Atap Prancis adalah atap jurai bergaya dwicuram multi-sisi yang ditandai dengan dua kemiringan di setiap sisinya, dengan kemiringan bawah pada sudut yang lebih curam daripada kemiringan atas.
 ## Atap tenda (Tented roof)
-Atap tenda (juga dikenal sebagai atap paviliun ) adalah jenis atap berpinggul poligonal dengan kemiringan curam yang menjulang ke puncak. Atap tenda, ciri khas arsitektur religius abad pertengahan, banyak digunakan untuk menutupi gereja dengan struktur atap yang curam dan berbentuk kerucut.
+Atap tenda (juga dikenal sebagai atap paviliun) adalah jenis atap berpinggul poligonal dengan kemiringan curam yang menjulang ke puncak. Atap tenda, ciri khas arsitektur religius abad pertengahan, banyak digunakan untuk menutupi gereja dengan struktur atap yang curam dan berbentuk kerucut.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Atap

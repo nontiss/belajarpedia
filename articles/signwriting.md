@@ -1,11 +1,11 @@
 ---
 title: SignWriting
 category: Sign language notation
-summary: Sutton SignWriting , or simply SignWriting, is a writing system for sign languages. It can be used to write any sign language.
-tags: sign language notation, writing systems introduced in the 1970s, 1974 introductions, signwriting
+summary: Sutton SignWriting, or simply SignWriting, is a writing system for sign languages. It can be used to write any sign language.
+tags: writing systems introduced in the 1970s, 1974 introductions, signwriting
 ---
 
-Sutton SignWriting , or simply SignWriting, is a writing system for sign languages. It can be used to write any sign language. It has been used to publish young adult fiction, translate the Bible, caption YouTube videos, and study sign language literacy.
+Sutton SignWriting, or simply SignWriting, is a writing system for sign languages. It can be used to write any sign language. It has been used to publish young adult fiction, translate the Bible, caption YouTube videos, and study sign language literacy.
 The SignWriting system is visually iconic: its symbols depict the hands, face, and body of a signer. Unlike most writing systems, which are written linearly, the symbols of SignWriting are written two-dimensionally, to represent the signing space.
 SignWriting was invented in 1974 by Valerie Sutton, a ballet dancer who eight years earlier had developed a dance notation named Sutton DanceWriting. The current standardized form of SignWriting is known as the International Sign Writing Alphabet (ISWA).
 ## History
@@ -23,7 +23,7 @@ SignWriting has 652 symbols, which are grouped into seven symbol classes: hands;
 SignWriting has ten basic hand symbols, with all the remaining hand symbols being variations on the basic symbols.
 The hand and movement symbols can be modified to show additional information:
 The size of a sign box is variable, and depends on the size and placement of the symbols in the box. This size can change when symbols are added to, deleted from, or moved within a sign.
-SignWriting defines two sets of rules for alphabetical ordering: the Sign Spelling Sequence , and the Sign Symbol Sequence .
+SignWriting defines two sets of rules for alphabetical ordering: the Sign Spelling Sequence, and the Sign Symbol Sequence.
 The Sign Symbol Sequence defines a sort order for lists of signs that have already been assigned individual Sign Spelling Sequences. This order is determined by various symbol properties, and the sign sorting is performed automatically by software.
 When handwriting in Block Printing form, each SignWriting symbol is drawn as it appears in the textbook. Of the various hand-written forms, Block Printing is the easiest to read, and the most difficult to write. This difficulty is why some people consider SignWriting to be a cumbersome writing system.
 ## Software
@@ -41,7 +41,7 @@ SignWriting offers several advantages as a writing system:
 To support researchers and software developers who wish to build custom SignWriting applications, these packages are freely available under the MIT Open Source License.
 - Complex feature-level searches of SignWriting text in documents and dictionaries, to support research in corpus linguistics.
 - Tokenizers, to support machine learning models for SignWriting text, enabling applications such as sign language recognition and translation.
-The package @sutton-signwriting/font-ttf includes the SignWriting symbol fonts, which are TrueType fonts distributed under the SIL Open Font License. Separately, Google distributes Noto Sans SignWriting , an OpenType font containing the Unicode SignWriting symbol set.
+The package @sutton-signwriting/font-ttf includes the SignWriting symbol fonts, which are TrueType fonts distributed under the SIL Open Font License. Separately, Google distributes Noto Sans SignWriting, an OpenType font containing the Unicode SignWriting symbol set.
 Formal SignWriting is the character encoding for SignWriting text, which provides the logical foundation for the JavaScript packages.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/SignWriting

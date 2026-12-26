@@ -1,15 +1,15 @@
 ---
 title: Candi Kalasan
 category: Candi Buddha
-summary: Candi Kalasan atau Candi Kalibening ( ) merupakan sebuah Bangunan Cagar Budaya yang dikategorikan sebagai candi umat Buddha.
-tags: candi buddha, candi di yogyakarta, tempat wisata di yogyakarta, candi, kalasan
+summary: Candi Kalasan atau Candi Kalibening merupakan sebuah Bangunan Cagar Budaya yang dikategorikan sebagai candi umat Buddha.
+tags: candi di yogyakarta, tempat wisata di yogyakarta, candi, kalasan
 ---
 
-Candi Kalasan atau Candi Kalibening ( ) merupakan sebuah Bangunan Cagar Budaya yang dikategorikan sebagai candi umat Buddha. Candi ini terletak di Desa Tirtomartani, Kecamatan Kalasan, Kabupaten Sleman, Daerah Istimewa Yogyakarta, Indonesia.
+Candi Kalasan atau Candi Kalibening merupakan sebuah Bangunan Cagar Budaya yang dikategorikan sebagai candi umat Buddha. Candi ini terletak di Desa Tirtomartani, Kecamatan Kalasan, Kabupaten Sleman, Daerah Istimewa Yogyakarta, Indonesia.
 Candi ini memiliki 52 stupa dan berada di sisi selatan jalan raya antara Surakarta dan Jogja serta sekitar 2 km dari candi Prambanan.
 Pada awalnya hanya candi Kalasan ini yang ditemukan pada kawasan situs ini, namun setelah digali lebih dalam maka ditemukan lebih banyak lagi bangunan bangunan pendukung di sekitar candi ini. Selain candi Kalasan dan bangunan - bangunan pendukung lainnya ada juga tiga buah candi kecil di luar bangunan candi utama, berbentuk stupa.
 Berdasarkan prasasti Kalasan bertarikh 778 yang ditemukan tidak jauh dari candi ini menyebutkan tentang pendirian bangunan suci untuk menghormati Bodhisattva wanita, Tarabhawana dan sebuah vihara untuk para pendeta. Penguasa yang memerintah pembangunan candi ini bernama Maharaja Tejapurnapana Panangkaran (Rakai Panangkaran) dari keluarga Syailendra. Kemudian dengan perbandingan dari manuskrip pada prasasti Kelurak tokoh ini dapat diidentifikasikan dengan Dharanindra atau dengan prasasti Nalanda adalah ayah dari Samaragrawira. Sehingga candi ini dapat menjadi bukti kehadiran Wangsa Syailendra.
-Dalam Prasasti Kalasan berhuruf Pre Nagari, berbahasa Sanskerta ini menyebutkan para guru sang raja Tejapurnapana Panangkaran dari keluarga Syailaendra berhasil membujuk raja untuk membuat bangunan suci bagi Dewi Tara beserta biaranya bagi para pendeta sebagai hadiah dari Sangha .
+Dalam Prasasti Kalasan berhuruf Pre Nagari, berbahasa Sanskerta ini menyebutkan para guru sang raja Tejapurnapana Panangkaran dari keluarga Syailaendra berhasil membujuk raja untuk membuat bangunan suci bagi Dewi Tara beserta biaranya bagi para pendeta sebagai hadiah dari Sangha.
 Profesor Dr Casparis. menafsir berdasarkan prasasti Kalasan itu, Candi Kalasan dibangun bersama antara Buddha dan Hindu. Sementara itu Van Rumond, sejarawan dari Belanda meyakini bahwa di situs yang sama pernah ada bangunan suci lain yang umurnya jauh lebih tua dibanding Candi Kalasan, sesuai hasil penelitian yang dilakukannya pada tahun 1928. Bangunan suci itu berbentuk wihara yang luasnya 45 meter x 45 meter. Ini berarti bangunan candi mengalami tiga kali perbaikan. Sebagai bukti, menurutnya, terdapat empat sudut kaki candi dengan bagian yang menonjol.
 Pada bagian selatan candi terdapat dua relief Bodhisattva, sementara pada atapnya terdiri dari 3 tingkat. Atap paling atas terdapat 8 ruang, atap tingkat dua berbentuk segi 8, sedangkan atap paling bawah sebangun dengan candi berbentuk persegi 20 yang dilengkapi dengan relung arca di tiap sisinya.
 ## Beberapa Keistimewaan dan Bentuk dari Candi Kalasan

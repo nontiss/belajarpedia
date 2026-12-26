@@ -2,13 +2,13 @@
 title: Kabinet Ampera II
 category: Kabinet Indonesia
 summary: Kabinet Ampera II atau Kabinet Ampera yang Disempurnakan adalah nama kabinet pemerintahan Indonesia pimpinan Pejabat Presiden Soeharto.
-tags: kabinet indonesia, pendirian tahun 1967 di indonesia, kabinet yang didirikan tahun 1967, kabinet, ampera
+tags: pendirian tahun 1967 di indonesia, kabinet yang didirikan tahun 1967, kabinet, ampera
 ---
 
 Kabinet Ampera II atau Kabinet Ampera yang Disempurnakan adalah nama kabinet pemerintahan Indonesia pimpinan Pejabat Presiden Soeharto. Kabinet ini diumumkan oleh Pejabat Presiden Soeharto pada 11 Oktober 1967 dan bertugas mulai tanggal 14 Oktober 1967 sampai dengan 6 Juni 1968.
 Pada masa kabinet ini, Pejabat Presiden Soeharto dilantik menjadi Presiden ke-2 Republik Indonesia pada 27 Maret 1968 dalam Sidang Umum V MPRS melalui Ketetapan MPRS Nomor XLIV/MPRS/1968.
 ## Latar Belakang
-Ada dua pokok alasan Pejabat Presiden Soeharto melakukan perubahan struktur dan personalia Kabinet Ampera, yaitu :
+Ada dua pokok alasan Pejabat Presiden Soeharto melakukan perubahan struktur dan personalia Kabinet Ampera, yaitu:
 - Sebagai usaha untuk lebih menyederhanakan susunan dan untuk lebih meningkatkan efisiensi dan efektivitas bekerjanya Kabinet Ampera dalam rangka pelaksanaan penyelesaian tugas pokoknya;
 - Dalam rangka usaha untuk lebih menyesuaikan pelaksanaan ketentuan Pasal 17 Undang-undang Dasar 1945, yaitu mengenai susunan Menteri-menteri Negara sebagai pembantu presiden.
 Perubahan struktur dan personalia ini tidak mengubah tugas pokok Kabinet Ampera seperti yang ditentukan dalam Ketetapan MPRS Nomor XIII, yaitu mewujudkan stabilisasi politik dan stabilisasi ekonomi.

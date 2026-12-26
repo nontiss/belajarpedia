@@ -1,13 +1,13 @@
 ---
 title: Aerosol
 category: Kimia fisik
-summary: Aerosol (singkatan dari kata aero-solution ) secara teknis merujuk pada partikel padat yang ada di udara (juga disebut abu atau partikulat) maupun tetesan cair.
-tags: kimia fisik, aerosol
+summary: Aerosol (singkatan dari kata aero-solution) secara teknis merujuk pada partikel padat yang ada di udara (juga disebut abu atau partikulat) maupun tetesan cair.
+tags: aerosol
 ---
 
-Aerosol (singkatan dari kata aero-solution ) secara teknis merujuk pada partikel padat yang ada di udara (juga disebut abu atau partikulat) maupun tetesan cair. Dalam bahasa sehari-hari, aerosol merujuk pada tabung semprot aerosol maupun isi tabung itu.
+Aerosol (singkatan dari kata aero-solution) secara teknis merujuk pada partikel padat yang ada di udara (juga disebut abu atau partikulat) maupun tetesan cair. Dalam bahasa sehari-hari, aerosol merujuk pada tabung semprot aerosol maupun isi tabung itu.
 Istilah aerosol berasal dari kenyataan bahwa bahan yang "melayang" di udara adalah suspensi (campuran ketika partikel padat, cair, maupun gabungan keduanya disuspensikan di cairan). Untuk membedakan suspensi dari larutan yang sesungguhnya, istilah sol yang semula berkembang berarti meliputi dispersi partikel tipis (sub-mikroscopik) dalam sebuah cairan. Dengan studi dispersi di udara, istilah aerosol berkembang dan kini mencakupi tetesan cair, partikel padat, dan gabungan keduanya, yang berjari-jari 0,001 hingga 50 μm dan sebagian besar berkisar 0,01 hingga 5 μm.
-Berbagai jenis aerosol diklasifikasikan menurut bentuk fisik dan bagaimana mereka dihasilkan, yang meliputi debu, kabut, asap, dan uap logam ( fume ).
+Berbagai jenis aerosol diklasifikasikan menurut bentuk fisik dan bagaimana mereka dihasilkan, yang meliputi debu, kabut, asap, dan uap logam (fume).
 ## Aplikasi
 ## Cuaca dan iklim
 Dalam dunia penelitian cuaca dan iklim sekarang, aerosol sudah digunakan untuk mendeteksi fenomena langit. Hal itu meliputi seperti halnya tingkat pencemaran udara, radiasi yang terjadi di atmosfer, perubahan iklim dan cuaca, hingga dampak aerosol terhadap permukaan air laut. Butiran air yang ada di udara dapat memengaruhi panjang gelombang radiasi yang ada di langit. Hal itulah yang disadari oleh para ilmuwan. ]

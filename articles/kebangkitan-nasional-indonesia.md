@@ -2,7 +2,7 @@
 title: Kebangkitan Nasional Indonesia
 category: Sejarah Indonesia
 summary: Kebangkitan Nasional Indonesia adalah periode pada paruh pertama abad ke-20 di Nusantara (kini Indonesia), ketika rakyat Indonesia mulai menumbuhkan rasa kesadaran nasional sebagai "orang Indonesia".
-tags: sejarah indonesia, peristiwa 1908, kebangkitan nasional indonesia, kebangkitan, nasional
+tags: peristiwa 1908, kebangkitan nasional indonesia, kebangkitan, nasional
 ---
 
 Kebangkitan Nasional Indonesia adalah periode pada paruh pertama abad ke-20 di Nusantara (kini Indonesia), ketika rakyat Indonesia mulai menumbuhkan rasa kesadaran nasional sebagai "orang Indonesia". Masa ini ditandai dengan peristiwa-peristiwa penting yaitu berdirinya Sarekat Dagang Islam (16 Oktober 1905), Budi Utomo (20 Mei 1908) dan ikrar Sumpah Pemuda (28 Oktober 1928).
@@ -45,7 +45,7 @@ Peristiwa proklamasi Indonesia di Gorontalo ini kemudian menjadi salah satu pema
 Masa pendudukan Jepang di Nusantara selama tiga tahun berikutnya membawa begitu banyak perubahan sehingga Revolusi Nasional Indonesia dimungkinkan.
 Setelah Jepang menyerah kepada Blok Sekutu pada tahun 1945, Belanda berusaha untuk melanjutkan kendali kolonial mereka atas Hindia Belanda. Untuk tujuan ini, Belanda memperoleh dukungan militer dari Inggris sehingga terjadi pertempuran berdarah di Jawa untuk memulihkan kekuasaan Belanda. Meskipun mengalami kerugian besar, kaum nasionalis Indonesia tidak bisa dihalangi. Pada tahun 1945, gagasan tentang "Indonesia" tampaknya tidak dapat ditolak.
 ## Peringatan
-Sejak 1959, tanggal 20 Mei ditetapkan sebagai Hari Kebangkitan Nasional , disingkat Harkitnas , yaitu hari nasional yang bukan hari libur yang ditetapkan oleh pemerintah Indonesia melalui Keputusan Presiden Nomor 316 Tahun 1959 tanggal 16 Desember 1959 untuk memperingati peristiwa Kebangkitan Nasional Indonesia.
+Sejak 1959, tanggal 20 Mei ditetapkan sebagai Hari Kebangkitan Nasional, disingkat Harkitnas, yaitu hari nasional yang bukan hari libur yang ditetapkan oleh pemerintah Indonesia melalui Keputusan Presiden Nomor 316 Tahun 1959 tanggal 16 Desember 1959 untuk memperingati peristiwa Kebangkitan Nasional Indonesia.
 ## Galeri
 ## Catatan kaki
 

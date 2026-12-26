@@ -1,11 +1,11 @@
 ---
 title: Kesehatan masyarakat veteriner
 category: Kedokteran hewan
-summary: Kesehatan masyarakat veteriner (disingkat kesmavet ; bahasa Inggris: veterinary public health ) adalah bidang yang berkaitan dengan kesehatan hewan dan produk hewan yang memengaruhi kesehatan manusia.
-tags: kedokteran hewan, kesehatan masyarakat, kesehatan, masyarakat, veteriner
+summary: Kesehatan masyarakat veteriner (disingkat kesmavet; bahasa Inggris: veterinary public health) adalah bidang yang berkaitan dengan kesehatan hewan dan produk hewan yang memengaruhi kesehatan manusia.
+tags: kesehatan masyarakat, kesehatan, masyarakat, veteriner
 ---
 
-Kesehatan masyarakat veteriner (disingkat kesmavet ; bahasa Inggris: veterinary public health ) adalah bidang yang berkaitan dengan kesehatan hewan dan produk hewan yang memengaruhi kesehatan manusia. Kesehatan masyarakat veteriner merupakan perpaduan dari ilmu kesehatan masyarakat dan kedokteran hewan.
+Kesehatan masyarakat veteriner (disingkat kesmavet; bahasa Inggris: veterinary public health) adalah bidang yang berkaitan dengan kesehatan hewan dan produk hewan yang memengaruhi kesehatan manusia. Kesehatan masyarakat veteriner merupakan perpaduan dari ilmu kesehatan masyarakat dan kedokteran hewan.
 Umumnya, kesmavet mencakup higiene pangan asal hewan dan penyakit zoonotik. Kesmavet dianggap semakin penting karena meningkatnya kesadaran masyarakat mengenai keamanan pangan dan banyaknya kemunculan penyakit infeksius yang menular dari hewan ke manusia.
 ## Definisi
 Kesehatan masyarakat veteriner mulai dibicarakan di tingkat global oleh Kelompok Ahli Zoonosis Gabungan Organisasi Kesehatan Dunia (WHO) dan Organisasi Pangan dan Pertanian (FAO) pada bulan Desember 1950. Pada sesi ini, kesmavet didefinisikan sebagai "semua upaya komunitas yang memengaruhi dan dipengaruhi oleh seni dan ilmu kedokteran hewan yang diterapkan untuk pencegahan penyakit, perlindungan kehidupan, dan peningkatan kesejahteraan dan efisiensi manusia". Laporan komisi ahli WHO dan FAO selanjutnya yang dipublikasikan pada 1975 mendefinisikan kesmavet sebagai "komponen kegiatan kesehatan masyarakat yang ditujukan untuk penerapan keterampilan, pengetahuan, dan sumber daya veteriner yang profesional untuk perlindungan dan peningkatan kesehatan manusia".

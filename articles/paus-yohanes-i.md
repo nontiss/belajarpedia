@@ -1,11 +1,11 @@
 ---
 title: Paus Yohanes I
 category: Pemimpin agama Katolik
-summary: Paus Yohanes I ( ; meninggal 18 Mei 526) adalah uskup Roma dari 13 Agustus 523 hingga kematiannya pada 18 Mei 526. Ia berasal dari Siena (atau "Castello di Serena", dekat Chiusdino), di Italia.
-tags: pemimpin agama katolik, kelahiran 526, penduduk asli toscana, yohanes
+summary: Paus Yohanes I (meninggal 18 Mei 526) adalah uskup Roma dari 13 Agustus 523 hingga kematiannya pada 18 Mei 526. Ia berasal dari Siena (atau "Castello di Serena", dekat Chiusdino), di Italia.
+tags: kelahiran 526, penduduk asli toscana, yohanes
 ---
 
-Paus Yohanes I ( ; meninggal 18 Mei 526) adalah uskup Roma dari 13 Agustus 523 hingga kematiannya pada 18 Mei 526. Ia berasal dari Siena (atau "Castello di Serena", dekat Chiusdino), di Italia. Paus Yohanes I memainkan peran penting dalam menstandarisasi cara Gereja Barat menghitung tanggal Paskah, dengan bantuan biarawan Dionysius Exiguus, pada tahun 525. Ia diutus dalam misi diplomatik ke Konstantinopel oleh Raja Ostrogoth Theoderic Agung untuk menegosiasikan perlakuan yang lebih baik bagi kaum Arian. Meskipun Yohanes relatif sukses, sekembalinya ke Ravenna, Theoderic memenjarakannya karena dituduh bersekongkol dengan Konstantinopel. Paus yang lemah itu meninggal karena kelalaian dan perlakuan buruk.
+Paus Yohanes I (meninggal 18 Mei 526) adalah uskup Roma dari 13 Agustus 523 hingga kematiannya pada 18 Mei 526. Ia berasal dari Siena (atau "Castello di Serena", dekat Chiusdino), di Italia. Paus Yohanes I memainkan peran penting dalam menstandarisasi cara Gereja Barat menghitung tanggal Paskah, dengan bantuan biarawan Dionysius Exiguus, pada tahun 525. Ia diutus dalam misi diplomatik ke Konstantinopel oleh Raja Ostrogoth Theoderic Agung untuk menegosiasikan perlakuan yang lebih baik bagi kaum Arian. Meskipun Yohanes relatif sukses, sekembalinya ke Ravenna, Theoderic memenjarakannya karena dituduh bersekongkol dengan Konstantinopel. Paus yang lemah itu meninggal karena kelalaian dan perlakuan buruk.
 ## Kehidupan Awal
 Yohanes I lahir di Siena, Italia, sekitar akhir abad ke-5. Nama lahirnya tidak tercatat dengan jelas dalam sejarah, tetapi ia dibesarkan dalam lingkungan keluarga yang saleh dan berakar kuat pada tradisi Gereja. Sejak muda, Yohanes menunjukkan panggilan kuat terhadap kehidupan pelayanan dan studi teologi. Ia menjadi diakon dan kemudian imam di Gereja Roma sebelum akhirnya terpilih sebagai paus.
 ## Terpilih sebagai Paus

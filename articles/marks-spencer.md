@@ -1,11 +1,11 @@
 ---
 title: Marks & Spencer
 category: Perusahaan eceran Britania Raya
-summary: Marks and Spencer Group plc (biasa disingkat menjadi M&S ) adalah sebuah peritel multinasional besar yang berkantor pusat di London, Inggris. Perusahaan ini fokus menjual pakaian, makanan, dan produk rumah, terutama buatannya sendiri.
-tags: perusahaan eceran britania raya, marks, spencer
+summary: Marks and Spencer Group plc (biasa disingkat menjadi M&S) adalah sebuah peritel multinasional besar yang berkantor pusat di London, Inggris. Perusahaan ini fokus menjual pakaian, makanan, dan produk rumah, terutama buatannya sendiri.
+tags: marks, spencer
 ---
 
-Marks and Spencer Group plc (biasa disingkat menjadi M&S ) adalah sebuah peritel multinasional besar yang berkantor pusat di London, Inggris. Perusahaan ini fokus menjual pakaian, makanan, dan produk rumah, terutama buatannya sendiri. Perusahaan ini melantai di London Stock Exchange dan merupakan salah satu komponen dari Indeks FTSE 250, setelah sebelumnya merupakan komponen Indeks FTSE 100 hingga tahun 2019.
+Marks and Spencer Group plc (biasa disingkat menjadi M&S) adalah sebuah peritel multinasional besar yang berkantor pusat di London, Inggris. Perusahaan ini fokus menjual pakaian, makanan, dan produk rumah, terutama buatannya sendiri. Perusahaan ini melantai di London Stock Exchange dan merupakan salah satu komponen dari Indeks FTSE 250, setelah sebelumnya merupakan komponen Indeks FTSE 100 hingga tahun 2019.
 M&S didirikan pada tahun 1884 oleh Michael Marks dan Thomas Spencer di Leeds. M&S saat ini memiliki 959 gerai di Britania Raya, termasuk 615 gerai yang hanya menjual makanan, dan melalui iklan di televisi, M&S menegaskan eksklusivitas dan kemewahan dari makanan dan minuman buatannya. Perusahaan ini juga menyediakan layanan pengantaran makanan secara daring melalui sebuah joint venture dengan Ocado.
 Pada tahun 1998, perusahaan ini menjadi peritel asal Britania Raya pertama yang dapat mencetak laba sebelum pajak sebesar lebih dari £1 miliar, walaupun kemudian mengalami penurunan drastis. Pada bulan November 2009, diumumkan bahwa Marc Bolland, yang sebelumnya bekerja di Morrisons, akan menggantikan Sir Stuart Rose sebagai CEO perusahaan ini mulai awal tahun 2010. Rose tetap menjabat sebagai chairman eksekutif hingga bulan Juli 2010 dan kemudian sebagai chairman hingga bulan Januari 2011, saat ia digantikan oleh Robert Swannell. Akhir-akhir ini, penjualan pakaian M&S menurun, sementara penjualan makanannya naik setelah memperkenalkan merek St. Michael untuk makanan buatannya sendiri. Perusahaan ini juga mulai menjual barang buatan perusahaan lain, seperti Kellogg's Corn Flakes pada bulan November 2008.
 Pada tanggal 22 Mei 2018, dikonfirmasi bahwa lebih dari 100 gerai M&S akan ditutup hingga tahun 2022.

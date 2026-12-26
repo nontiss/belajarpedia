@@ -2,15 +2,15 @@
 title: Modulasi
 category: Telekomunikasi
 summary: Modulasi sinyal atau modulasi adalah proses perubahan suatu gelombang periodik menjadi suatu sinyal yang mampu membawa suatu informasi. Terdapat tiga parameter kunci pada suatu gelombang sinusoidal, yaitu amplitudo, fase dan frekuensi.
-tags: telekomunikasi, teknologi radio, teknologi televisi, modulasi
+tags: teknologi radio, teknologi televisi, modulasi
 ---
 
 Modulasi sinyal atau modulasi adalah proses perubahan suatu gelombang periodik menjadi suatu sinyal yang mampu membawa suatu informasi. Terdapat tiga parameter kunci pada suatu gelombang sinusoidal, yaitu amplitudo, fase dan frekuensi. Ketiga parameter tersebut dapat dimodifikasi sesuai dengan sinyal informasi (berfrekuensi rendah) untuk membentuk sinyal yang termodulasi.
-Peralatan untuk melaksanakan proses modulasi disebut modulator , sedangkan peralatan untuk memperoleh informasi informasi awal (kebalikan dari dari proses modulasi) disebut demodulator dan peralatan yang melaksanakan kedua proses tersebut disebut modem.
+Peralatan untuk melaksanakan proses modulasi disebut modulator, sedangkan peralatan untuk memperoleh informasi informasi awal (kebalikan dari dari proses modulasi) disebut demodulator dan peralatan yang melaksanakan kedua proses tersebut disebut modem.
 Informasi yang dikirim bisa berupa data analog maupun digital sehingga terdapat dua jenis modulasi yaitu
 - modulasi analog, dan
 - modulasi digital.
-Sinyal analog adalah sinyal data dalam bentuk gelombang yang kontinu, yang membawa informasi dengan mengubah karakteristik gelombangnya. Sinyal analog bekerja dengan mentransmisikan suara dan gambar dalam bentuk gelombang kontinu ( continuous varying ). Dua parameter atau karakteristik terpenting yang dimiliki oleh isyarat analog adalah amplitude dan frekuensi. Isyarat analog biasanya dinyatakan dengan gelombang sinus, mengingat gelombang sinus merupakan dasar untuk semua bentuk isyarat analog. Hal ini didasarkan kenyataan bahwa berdasarkan analisis Fourier, suatu sinyal analog dapat diperoleh dari perpaduan sejumlah gelombang sinus. Dengan menggunakan sinyal analog, jangkauan transmisi data dapat mencapai jarak yang jauh. Akan tetapi, sinyal ini mudah terpengaruh oleh noise .
+Sinyal analog adalah sinyal data dalam bentuk gelombang yang kontinu, yang membawa informasi dengan mengubah karakteristik gelombangnya. Sinyal analog bekerja dengan mentransmisikan suara dan gambar dalam bentuk gelombang kontinu (continuous varying). Dua parameter atau karakteristik terpenting yang dimiliki oleh isyarat analog adalah amplitude dan frekuensi. Isyarat analog biasanya dinyatakan dengan gelombang sinus, mengingat gelombang sinus merupakan dasar untuk semua bentuk isyarat analog. Hal ini didasarkan kenyataan bahwa berdasarkan analisis Fourier, suatu sinyal analog dapat diperoleh dari perpaduan sejumlah gelombang sinus. Dengan menggunakan sinyal analog, jangkauan transmisi data dapat mencapai jarak yang jauh. Akan tetapi, sinyal ini mudah terpengaruh oleh noise.
 Gelombang pada sinyal analog yang umumnya berbentuk gelombang sinus memiliki tiga variabel dasar, yaitu amplitudo, frekuensi dan fasa.
 - Amplitudo merupakan ukuran tinggi rendahnya tegangan dari sinyal analog.
 - Frekuensi adalah jumlah gelombang sinyal analog dalam satuan detik.
@@ -22,14 +22,14 @@ Sinyal digital ini memiliki berbagai keistimewaan yang unik yang tidak dapat dit
 - Penggunaan yang berulang-ulang terhadap informasi tidak memengaruhi kualitas dan kuantitas informasi itu sendiri.
 - Informasi dapat dengan mudah diproses dan dimodifikasi ke dalam berbagai bentuk.
 - Dapat memroses informasi dalam jumlah yang sangat besar dan mengirimnya secara interaktif.(wikipedia)
-Pengolahan sinyal digital memerlukan komponen-komponen digital, register , counter , decoder , mikroprosesor, mikrokontroler, dan sebagainya.
+Pengolahan sinyal digital memerlukan komponen-komponen digital, register, counter, decoder, mikroprosesor, mikrokontroler, dan sebagainya.
 Saat ini pengolahan sinyal banyak dilakukan secara digital, karena kelebihannya antara lain:
-- untuk menyimpan hasil pengolahan, sinyal digital lebih mudah dibandingkan sinyal analog. Untuk menyimpan sinyal digital dapat menggunakan media digital seperti CD, DVD, Flash Disk , Hardisk . Sedangkan media penyimpanan sinyal analog adalah pita tape magnetik;
+- untuk menyimpan hasil pengolahan, sinyal digital lebih mudah dibandingkan sinyal analog. Untuk menyimpan sinyal digital dapat menggunakan media digital seperti CD, DVD, Flash Disk, Hardisk. Sedangkan media penyimpanan sinyal analog adalah pita tape magnetik;
 - lebih kebal terhadap noise karena bekerja pada level '0' dan '1';
 - lebih kebal terhadap perubahan temperatur; dan
 - lebih mudah pemrosesannya.
 • Amplitude Shift Keying (ASK): Memvariasikan amplitudo sinyal pembawa untuk merepresentasikan data. Sederhana dan hemat energi, tetapi rentan terhadap derau. Digunakan dalam RFID dan jaringan sensor.
-• Frequency Shift Keying (FSK): Mengubah frekuensi sinyal pembawa untuk mengodekan informasi. FSK tahan terhadap derau, sederhana dalam implementasi, serta sering digunakan dalam sistem telemetri dan paging .
+• Frequency Shift Keying (FSK): Mengubah frekuensi sinyal pembawa untuk mengodekan informasi. FSK tahan terhadap derau, sederhana dalam implementasi, serta sering digunakan dalam sistem telemetri dan paging.
 • Phase Shift Keying (PSK): Memodifikasi fase sinyal pembawa berdasarkan data. Bentuk umum meliputi Binary PSK (BPSK) dan Quadrature PSK (QPSK), yang digunakan dalam jaringan Wi-Fi, Bluetooth, dan seluler. Menawarkan efisiensi spektral yang baik dan ketahanan terhadap interferensi.
 • Quadrature Amplitude Modulation (QAM): Memvariasikan amplitudo dan fase secara simultan untuk mentransmisikan beberapa bit per simbol—meningkatkan laju data. Digunakan secara luas dalam sistem Wi-Fi, televisi kabel, dan LTE.
 • Orthogonal Frequency Division Multiplexing (OFDM): Membagi data ke dalam beberapa subpembawa yang berjarak dekat, masing-masing dimodulasi secara terpisah (seringkali dengan QAM atau PSK). Memberikan efisiensi spektral dan ketahanan yang tinggi dalam lingkungan multipath dan banyak digunakan dalam WLAN, LTE, dan WiMAX.

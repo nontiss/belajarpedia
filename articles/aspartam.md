@@ -1,11 +1,11 @@
 ---
 title: Aspartam
 category: Pemanis
-summary: Aspartam merupakan pemanis sintetis non-karbohidrat, aspartyl-phenylalanine-1-methyl ester , atau merupakan bentuk metil ester dari dipeptida dua asam amino yaitu asam amino asam aspartat dan asam amino essensial fenilalanina.
-tags: pemanis, asam amino beta, aspartam
+summary: Aspartam merupakan pemanis sintetis non-karbohidrat, aspartyl-phenylalanine-1-methyl ester, atau merupakan bentuk metil ester dari dipeptida dua asam amino yaitu asam amino asam aspartat dan asam amino essensial fenilalanina.
+tags: asam amino beta, aspartam
 ---
 
-Aspartam merupakan pemanis sintetis non-karbohidrat, aspartyl-phenylalanine-1-methyl ester , atau merupakan bentuk metil ester dari dipeptida dua asam amino yaitu asam amino asam aspartat dan asam amino essensial fenilalanina.
+Aspartam merupakan pemanis sintetis non-karbohidrat, aspartyl-phenylalanine-1-methyl ester, atau merupakan bentuk metil ester dari dipeptida dua asam amino yaitu asam amino asam aspartat dan asam amino essensial fenilalanina.
 Aspartam dijual dengan nama dagang komersial seperti Equal, Nutrasweet dan Canderel dan telah digunakan di hampir 6.000 produk makanan dan minuman di seluruh dunia. Terutama digunakan di minuman soda dan permen.
 ## Sejarah penemuan
 Ditemukan pada tahun 1965 oleh James Schslatte pada tahun 1965 sebagai hasil percobaan yang gagal. Aspartam merupakan dipeptida yang dibuat dari hasil penggabungan asam aspartat dan fenilalanina. Khusus asam aspartat, ia juga merupakan senyawa yang berfungsi sebagai penghantar atau neurotransmitter yang memacu eksitasi pada ujung sinaps saraf otak.

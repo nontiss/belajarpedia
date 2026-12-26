@@ -1,11 +1,11 @@
 ---
 title: Yoshiki Fukuyama
 category: Kelahiran 1963
-summary: adalah penyanyi, gitaris dan komponis Jepang. Ia mulanya dikenal di banyak negara di dunia setelah tampil bernyanyi dan bermain gitar untuk tokoh utama Basara Nekki dalam serial anime Macross 7 .
-tags: kelahiran 1963, pemeran jepang, pengisi suara laki-laki jepang, yoshiki, fukuyama
+summary: adalah penyanyi, gitaris dan komponis Jepang. Ia mulanya dikenal di banyak negara di dunia setelah tampil bernyanyi dan bermain gitar untuk tokoh utama Basara Nekki dalam serial anime Macross 7.
+tags: pemeran jepang, pengisi suara laki-laki jepang, yoshiki, fukuyama
 ---
 
-adalah penyanyi, gitaris dan komponis Jepang. Ia mulanya dikenal di banyak negara di dunia setelah tampil bernyanyi dan bermain gitar untuk tokoh utama Basara Nekki dalam serial anime Macross 7 . Sekarang, ia sukses sebagai penyanyi solo dan anggota supergrup musik anime JAM Project.
+adalah penyanyi, gitaris dan komponis Jepang. Ia mulanya dikenal di banyak negara di dunia setelah tampil bernyanyi dan bermain gitar untuk tokoh utama Basara Nekki dalam serial anime Macross 7. Sekarang, ia sukses sebagai penyanyi solo dan anggota supergrup musik anime JAM Project.
 Fukuyama hidup bersama istri, anak perempuan, dan koleksi binatang peliharaannya. Kyoko Fukuyama, sang istri adalah mitranya dalam mencipta lagu. Yoshiki menggubah musik sementara istrinya menulis lirik.
 Fukuyama bergolongan darah A, dan kadang-kadang bermain untuk grup A-band. Grup musik tersebut diberi nama A-Band karena tiga orang anggotanya semua memiliki golongan darah A.
 Dalam album solonya, Fukuyama memainkan semua alat musik, kecuali drum yang sebagian besar dimainkan Shoichiro Aso.
@@ -15,7 +15,7 @@ Fukuyama menyanyikan lagu pembuka serial anime Buso Renkin yang ditayangkan di J
 Sejak berusia lima tahun (1968) Fukuyama mulai mengikuti les piano. Dia dan Toshiyuki Furuya yang nantinya menjadi rekan satu band, diajar guru piano yang sama. Sewaktu masih belasan tahun, dia senang sekali dengan The Beatles hingga tertarik untuk mulai belajar bermain gitar. Sewaktu di universitas, Fukuyama ikut dalam grup musik Hoka yang memainkan lagu-lagu Queen. Dalam di bahasa Jepang, "Hoka" berarti "dan lain-lain". Mereka menamai band mereka "Hoka", karena nama band mereka sering tidak ditulis sewaktu tampil dalam konser musik, dan hanya ditulis sebagai "dan lain-lain" pada poster pengumuman.
 ## Karier profesional
 Pada tahun 1988, Fukuyama bersama Toshiyuki Furuya, Shōichiro Asō membentuk grup musik Humming Bird. Pada waktu itu, ia berperan sebagai vokalis, gitaris, dan pemain kibor. Dua tahun kemudian, dalam "AXIA Music Audition" yang diselenggarakan tahun 1990, ia memenangi penghargaan sebagai penyanyi lagu terbaik. Kariernya bersama Humming Bird dimulai dengan label mayor NEC Avenue pada tahun 1991.
-Pada tahun 1994, Fukuyama dengan nama alias Fire Bomber menjadi pengisi suara tokoh utama Basara Nekki sewaktu bernyanyi dalam serial anime Macross 7 . Setelah grup Humming Bird bubar pada tahun 2000, Fukuyama memulai karier solo. Pada tahun 2002, Fukuyama bersama Ushijima Masahito membentuk grup bernama Wild Vox. Setelah menerima ajakan dari Hironobu Kageyama, ia bergabung dengan supergrup JAM Project.
+Pada tahun 1994, Fukuyama dengan nama alias Fire Bomber menjadi pengisi suara tokoh utama Basara Nekki sewaktu bernyanyi dalam serial anime Macross 7. Setelah grup Humming Bird bubar pada tahun 2000, Fukuyama memulai karier solo. Pada tahun 2002, Fukuyama bersama Ushijima Masahito membentuk grup bernama Wild Vox. Setelah menerima ajakan dari Hironobu Kageyama, ia bergabung dengan supergrup JAM Project.
 ## Diskografi
 1985
 Vinyl EP, "Bankoku Kyoutsuu!! Ai wa Ai", Kirenjaku (KOW-LE85001)
@@ -87,7 +87,7 @@ CD Singel, "Voyager" (limited edition w/ mascot key chain), JAM Project (LACM-34
 DVD, "Long Long Live", Yoshiki Fukuyama (TNDA-0001)
 CD Album, "Jungle Lady", Yoshiki Fukuyama (GNCA-7007)
 CD Album, "JAM Project Best III JAM-ISM", JAM Project (LACA-5320)
-DVD, "Anison Live Denzenshu - Natsuretsu! Anison Spirits Vol 1 ", Various Artists ( FYAN-1)
+DVD, "Anison Live Denzenshu - Natsuretsu! Anison Spirits Vol 1 ", Various Artists (FYAN-1)
 CD Singel, "Genkai Battle", JAM Project (LACM-4165)
 2005
 DVD, "JAM Project Live DVD Victory ~a once in a lifetime chance~", JAM Project (LABM-7005)

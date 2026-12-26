@@ -2,7 +2,7 @@
 title: Songket
 category: Tekstil
 summary: atau sungkit adalah jenis tenun tradisional Indonesia yang berasal dari Sumatra. Songket digolongkan dalam keluarga tenunan brokat. Songket ditenun dengan tangan menggunakan benang emas dan perak.
-tags: tekstil, pakaian indonesia, pakaian adat minangkabau, songket
+tags: pakaian indonesia, pakaian adat minangkabau, songket
 ---
 
 atau sungkit adalah jenis tenun tradisional Indonesia yang berasal dari Sumatra. Songket digolongkan dalam keluarga tenunan brokat. Songket ditenun dengan tangan menggunakan benang emas dan perak. Benang logam metalik yang tertenun berlatar kain menimbulkan efek kemilau cemerlang. Bahan kain yang umum digunakan dalam pembuatan Songket yakni meliputi sutra, katun, dan katun sutra.

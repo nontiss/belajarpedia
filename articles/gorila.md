@@ -2,12 +2,12 @@
 title: Gorila
 category: Gorila
 summary: Gorila adalah jenis primata yang terbesar. Makanan gorila terdiri dari sayur-sayuran, walaupun kadang juga makan serangga. Karena itu gorila dapat digolongkan sebagai binatang omnivora. Gorila berasal dari hutan tropis di Afrika.
-tags: gorila, primata afrika, megafauna afrika
+tags: primata afrika, megafauna afrika
 ---
 
 Gorila adalah jenis primata yang terbesar. Makanan gorila terdiri dari sayur-sayuran, walaupun kadang juga makan serangga. Karena itu gorila dapat digolongkan sebagai binatang omnivora. Gorila berasal dari hutan tropis di Afrika. 97-98% DNA gorila identik dengan DNA manusia. Gorila adalah spesies kedua setelah simpanse yang terdekat dengan manusia. Ada dua spesies dalam genus gorila, yaitu gorila timur (eastern gorila) dan gorila barat (western gorila).
 ## Etimologi
-Kata "gorila" dalam bahasa Indonesia merupakan serapan dari kata bahasa Belanda gorilla .
+Kata "gorila" dalam bahasa Indonesia merupakan serapan dari kata bahasa Belanda gorilla.
 ## Ciri khas
 Dibandingkan bentuk tubuh manusia, gorilla mempunyai tangan dan kaki yang panjang, di mana tangannya lebih panjang dari kaki. Dada gorila besar dan sebagian besar tubuhnya berbulu, kecuali jari-jemari, wajah, ketiak, telapak kaki dan telapak tangan. Kepala gorila besar, matanya kecil dan berwarna kecoklatan. Gorila tidak mempunyai ekor. Setiap ekor gorila mempunyai hidung yang unik, seperti manusia yang mempunyai sidik jari yang unik. Gigi gorila dewasa berjumlah 32.
 Pancaindra gorila hampir serupa dengan manusia. Tubuh gorila jantan hampir dua kali besarnya dibandingkan gorila betina. Gorila kebanyakan makan tumbuh-tumbuhan. Setiap hari gorila butuh sekitar 25 kilogram makanan yang terdiri dari daun-daunan, bunga-bunga, biji-bijian, batang dan tangkai pohon, dan kuncup bunga. Kadang-kadang, gorila juga makan semut dan sejenis rayap.

@@ -2,7 +2,7 @@
 title: Etologi
 category: Perilaku hewan
 summary: Etologi atau Ilmu perilaku hewan adalah suatu cabang ilmu zoologi yang mempelajari perilaku atau tingkah laku hewan, mekanisme serta faktor-faktor penyebabnya.
-tags: perilaku hewan, zoologi, ilmu perilaku, etologi
+tags: zoologi, ilmu perilaku, etologi
 ---
 
 Etologi atau Ilmu perilaku hewan adalah suatu cabang ilmu zoologi yang mempelajari perilaku atau tingkah laku hewan, mekanisme serta faktor-faktor penyebabnya.

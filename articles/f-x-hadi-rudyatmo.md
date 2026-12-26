@@ -1,11 +1,11 @@
 ---
 title: F.X. Hadi Rudyatmo
 category: Tokoh Jawa
-summary: Fransiskus Xaverius Hadi Rudyatmo ( ) adalah seorang politikus Indonesia yang pernah menjabat sebagai Wali Kota Surakarta periode 2012–2015, dan terpilih kembali untuk periode 2016–2021.
-tags: tokoh jawa, tokoh jawa tengah, tokoh dari surakarta, rudyatmo
+summary: Fransiskus Xaverius Hadi Rudyatmo adalah seorang politikus Indonesia yang pernah menjabat sebagai Wali Kota Surakarta periode 2012–2015, dan terpilih kembali untuk periode 2016–2021.
+tags: tokoh jawa tengah, tokoh dari surakarta, rudyatmo
 ---
 
-Fransiskus Xaverius Hadi Rudyatmo ( ) adalah seorang politikus Indonesia yang pernah menjabat sebagai Wali Kota Surakarta periode 2012–2015, dan terpilih kembali untuk periode 2016–2021. Ia merupakan politikus yang berasal dari Partai Demokrasi Indonesia Perjuangan.
+Fransiskus Xaverius Hadi Rudyatmo adalah seorang politikus Indonesia yang pernah menjabat sebagai Wali Kota Surakarta periode 2012–2015, dan terpilih kembali untuk periode 2016–2021. Ia merupakan politikus yang berasal dari Partai Demokrasi Indonesia Perjuangan.
 Sebelum menjadi wali kota, ia terpilih menjadi anggota DPRD Kota Surakarta pada tahun 2004, dan menjadi wakil wali kota pada tahun 2005. Setelah terpilih kembali pada tahun 2010, ia menjadi wali kota ketika Joko Widodo menjadi Gubernur DKI Jakarta. Ia kemudian terpilih kembali pada tahun 2015.
 ## Kehidupan Awal
 Latar belakang Rudyatmo memang cukup menarik. Lulusan sekolah menengah kejuruan (SMK) pada 1979 itu sebenarnya tak memiliki latar belakang politik. Ia justru memiliki keahlian sebagai tukang las. Kemampuannya semakin meningkat saat bergabung dengan perusahaan farmasi dan makanan, PT Konimex.

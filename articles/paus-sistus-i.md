@@ -1,19 +1,19 @@
 ---
 title: Paus Sistus I
 category: Pemimpin agama Katolik
-summary: Paus Sistus I (Greek: Σίξτος), juga dieja Xystus , seorang Romawi keturunan Yunani, adalah uskup Roma dari 117 atau 119 sampai kematiannya 126 atau 128. Ia menggantikan Paus Aleksander I dan kemudian digantikan oleh Paus Telesforus.
-tags: pemimpin agama katolik, kematian 126, paus, sistus
+summary: Paus Sistus I (Greek: Σίξτος), juga dieja Xystus, seorang Romawi keturunan Yunani, adalah uskup Roma dari 117 atau 119 sampai kematiannya 126 atau 128. Ia menggantikan Paus Aleksander I dan kemudian digantikan oleh Paus Telesforus.
+tags: kematian 126, paus, sistus
 ---
 
-Paus Sistus I (Greek: Σίξτος), juga dieja Xystus , seorang Romawi keturunan Yunani, adalah uskup Roma dari 117 atau 119 sampai kematiannya 126 atau 128. Ia menggantikan Paus Aleksander I dan kemudian digantikan oleh Paus Telesforus. Hari rayanya dirayakan pada tanggal 6 April.
+Paus Sistus I (Greek: Σίξτος), juga dieja Xystus, seorang Romawi keturunan Yunani, adalah uskup Roma dari 117 atau 119 sampai kematiannya 126 atau 128. Ia menggantikan Paus Aleksander I dan kemudian digantikan oleh Paus Telesforus. Hari rayanya dirayakan pada tanggal 6 April.
 ## Kehidupan Awal dan Masa Kepausan
 ## Kehidupan Awal
 Tidak banyak yang diketahui tentang kehidupan awal Sistus I. Ia diyakini lahir di Roma dari keluarga Kristen pada masa-masa awal perkembangan agama ini. Sumber-sumber kuno tidak memberikan informasi yang jelas mengenai latar belakang keluarga atau pendidikannya, tetapi diperkirakan ia merupakan anggota dari komunitas Kristen yang berkembang di Roma pada abad pertama Masehi.
 ## Kepausan
 Sistus I terpilih sebagai Paus menggantikan Paus Aleksander I yang meninggal dunia. Ia memimpin Gereja Katolik selama sepuluh tahun, antara sekitar 115 hingga 125 Masehi, meskipun beberapa sumber menyatakan rentang waktu yang sedikit berbeda. Selama masa jabatannya, Kekristenan masih menjadi agama minoritas yang sering dianiaya oleh Kekaisaran Romawi.
 Sebagai Paus, Sistus I bertanggung jawab atas pengorganisasian komunitas Kristen yang tersebar di berbagai wilayah. Ia juga dikatakan telah menegakkan beberapa aturan yang memengaruhi tata cara ibadah dan penyelenggaraan liturgi di dalam Gereja. Menurut tradisi, Sistus I mengeluarkan beberapa dekret atau peraturan, termasuk:
-- Dekret tentang penggunaan altar suci , yang menyatakan bahwa hanya para imam yang diizinkan untuk menyentuh benda-benda suci, terutama altar.
-- Dekret tentang doktrin sakramen , yang menegaskan pentingnya sakramen dalam kehidupan umat Kristen.
+- Dekret tentang penggunaan altar suci, yang menyatakan bahwa hanya para imam yang diizinkan untuk menyentuh benda-benda suci, terutama altar.
+- Dekret tentang doktrin sakramen, yang menegaskan pentingnya sakramen dalam kehidupan umat Kristen.
 ## Peran dalam Pengembangan Liturgi
 Beberapa sumber tradisional menyebutkan bahwa Sistus I memainkan peran dalam pengembangan liturgi Gereja awal, termasuk memperkuat pemakaian ritual-ritual tertentu yang berkaitan dengan Ekaristi. Meski bukti-bukti tentang tindakan-tindakannya tidak dapat diverifikasi secara rinci, perannya dalam mempertahankan kesatuan doktrin dan praktik ibadah di tengah tekanan eksternal dianggap penting dalam menjaga keberlanjutan komunitas Kristen.
 ## Konflik dengan Kekaisaran Romawi

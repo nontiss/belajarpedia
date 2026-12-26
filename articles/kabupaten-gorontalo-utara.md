@@ -2,7 +2,7 @@
 title: Kabupaten Gorontalo Utara
 category: Kabupaten Gorontalo Utara
 summary: Kabupaten Gorontalo Utara adalah sebuah kabupaten di Provinsi Gorontalo, Indonesia. Ibu kotanya adalah Kwandang. Kabupaten ini dibentuk berdasarkan Undang-Undang Nomor 11 Tahun 2007 pada tanggal 2 Januari 2007.
-tags: kabupaten gorontalo utara, kabupaten di gorontalo, kabupaten di indonesia, kabupaten, gorontalo
+tags: kabupaten di gorontalo, kabupaten di indonesia, kabupaten, gorontalo
 ---
 
 Kabupaten Gorontalo Utara adalah sebuah kabupaten di Provinsi Gorontalo, Indonesia. Ibu kotanya adalah Kwandang. Kabupaten ini dibentuk berdasarkan Undang-Undang Nomor 11 Tahun 2007 pada tanggal 2 Januari 2007. Kabupaten ini merupakan hasil pemekaran ketiga (2007) Kabupaten Gorontalo. Kabupaten Gorontalo Utara terdiri atas 11 kecamatan, dan 123 desa dengan jumlah penduduk 131.338 jiwa pada pertengahan tahun 2024, serta luas 1.703,06 km2, sehingga tingkat kepadatan penduduknya adalah 77 jiwa/km2.

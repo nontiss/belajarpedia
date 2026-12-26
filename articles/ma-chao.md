@@ -2,7 +2,7 @@
 title: Ma Chao
 category: Tokoh Zaman Tiga Negara
 summary: Ma Chao (Hanzi:馬超), nama kehormatan Mengqi (孟起), merupakan putra tertua dari Ma Teng, seorang jendral pada Zaman Tiga Negara.
-tags: tokoh zaman tiga negara, tokoh shu han, tokoh dinasti han
+tags: tokoh shu han, tokoh dinasti han
 ---
 
 Ma Chao (Hanzi:馬超), nama kehormatan Mengqi (孟起), merupakan putra tertua dari Ma Teng, seorang jendral pada Zaman Tiga Negara. Dalam novel Kisah Tiga Negara karangan Luo Guan Zhong, Ma Chao juga dikenal sebagai anggota dari Lima Panglima Harimau dari negeri Shu Han.
@@ -29,7 +29,7 @@ Ma Chao memiliki setidaknya dua pasangan. Yang pertama adalah Nyonya Yang (楊�
 Adik sepupunya, Ma Dai, menjabat sebagai jenderal di Shu Han. Penunjukan tertingginya adalah Jenderal yang Menenangkan Utara (平北將軍) dan dia juga diangkat sebagai Marquis dari Chencang (陳倉侯).
 Presiden Taiwan dari 2008 sampai 2016 Ma Ying-jeou menyatakan bahwa ia merupakan keturunan dari Ma Chao. Para ilmuwan dengan sengaja pergi ke kediaman lama ayahnya, Ma Ho-ling, di Kaiyun, Hengshan, Hunan di mana mereka menemukan buku silsilah yang membuktikan bahwa Ma Ying-jeou adalah keturunan Ma Chao.
 ## Ma Chao di era modern
-Ma Chao adalah salah satu karakter dalam game Dynasty Warriors . Dia digambarkan sebagai pria gagah yang berketopong perang. Ia mahir menggunakan senjata besar.
+Ma Chao adalah salah satu karakter dalam game Dynasty Warriors. Dia digambarkan sebagai pria gagah yang berketopong perang. Ia mahir menggunakan senjata besar.
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Ma_Chao

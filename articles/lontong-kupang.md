@@ -2,7 +2,7 @@
 title: Lontong kupang
 category: Hidangan Jawa Timur
 summary: Lontong kupang atau kupang lontong merupakan hidangan khas dari Sidoarjo, Jawa Timur yang terdiri dari irisan lontong sebagai dasar, ditambah kupang dan disiram dengan kuah petis.
-tags: hidangan jawa timur, lontong, hidangan kerang, kupang
+tags: lontong, hidangan kerang, kupang
 ---
 
 Lontong kupang atau kupang lontong merupakan hidangan khas dari Sidoarjo, Jawa Timur yang terdiri dari irisan lontong sebagai dasar, ditambah kupang dan disiram dengan kuah petis.

@@ -11,7 +11,7 @@ Marlene Dumas (lahir 3 Agustus 1953) adalah pelukis dan seniman visual asal Afri
 Terjemahan: “Saya melukis karena saya seorang perempuan.”
 Dumas menuliskan pernyataan tersebut dalam esai “Women and Painting”. Ia menggunakannya dengan nada ironis untuk membicarakan hubungan antara identitas perempuan dan dunia seni yang secara historis banyak didominasi laki-laki.
 Terjemahan: “Kata-kata utama yang akan saya gunakan adalah ‘ambiguitas’, ‘sugesti’, dan ‘asosiasi’.”
-Dalam wawancara dengan Time Out , Dumas menggunakan ketiga kata tersebut untuk menjelaskan karakter karya-karyanya. Ia menggunakan figur manusia dan wajah sebagai subjek utama, tetapi tidak selalu menggambarkannya secara realistis.
+Dalam wawancara dengan Time Out, Dumas menggunakan ketiga kata tersebut untuk menjelaskan karakter karya-karyanya. Ia menggunakan figur manusia dan wajah sebagai subjek utama, tetapi tidak selalu menggambarkannya secara realistis.
 Terjemahan: “Semua seni pada dasarnya adalah tes Rorschach.”
 Dumas menggunakan pernyataan tersebut ketika membicarakan kecenderungan orang untuk mencari pengalaman pribadi seniman di balik sebuah karya. Menurutnya, penonton membawa pengalaman dan tafsirnya sendiri ketika melihat sebuah karya seni.
 Terjemahan: “Saya pernah mengatakan bahwa saya menggunakan gambar tangan kedua dan emosi tangan pertama.”

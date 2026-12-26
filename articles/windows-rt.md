@@ -2,7 +2,7 @@
 title: Windows RT
 category: Windows 8
 summary: Windows RT adalah edisi dari sistem operasi Windows 8 yang dirancang untuk perangkat bergerak yang menggunakan Arsitektur ARM 32-bit (ARMv7).
-tags: windows 8, windows
+tags: windows
 ---
 
 Windows RT adalah edisi dari sistem operasi Windows 8 yang dirancang untuk perangkat bergerak yang menggunakan Arsitektur ARM 32-bit (ARMv7). Microsoft ditujukan untuk perangkat dengan Windows RT untuk mengambil keuntungan dari efisiensi daya arsitektur untuk memungkinkan untuk daya tahan baterai yang lebih lama, untuk menggunakan system-on-chip (SoC) desain untuk memungkinkan perangkat lebih tipis, dan untuk menyediakan pengalaman "handal" dari waktu ke waktu. Dibandingkan dengan sistem operasi mobile lain, Windows RT juga mendukung sejumlah perangkat dan aksesoris USB yang ada, dan berisi versi Microsoft Office 2013 yang dioptimalkan untuk perangkat ARM sebagai perangkat lunak yang telah diinstal. Namun, sementara Windows RT mewarisi penampilan dan fungsi Windows 8, mengandung sejumlah keterbatasan, yang mencakup hanya menjadi kompatibel dengan perangkat lunak yang diperoleh dari Windows Store, dan tidak memiliki fitur enterprise yang berorientasi tertentu.

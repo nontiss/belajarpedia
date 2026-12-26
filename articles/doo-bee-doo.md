@@ -1,11 +1,11 @@
 ---
 title: Doo Bee Doo
 category: Serial televisi Indonesia tahun 2008
-summary: Doo Bee Doo adalah serial televisi Indonesia produksi Rapi Films yang ditayangkan perdana pada 17 Desember 2007 di RCTI berdasarkan film Prancis yang berjudul Trois Hommes et un Couffin .
-tags: serial televisi indonesia tahun 2008, seri televisi indonesia tahun 2008, seri televisi indonesia tahun 2007
+summary: Doo Bee Doo adalah serial televisi Indonesia produksi Rapi Films yang ditayangkan perdana pada 17 Desember 2007 di RCTI berdasarkan film Prancis yang berjudul Trois Hommes et un Couffin.
+tags: seri televisi indonesia tahun 2008, seri televisi indonesia tahun 2007
 ---
 
-Doo Bee Doo adalah serial televisi Indonesia produksi Rapi Films yang ditayangkan perdana pada 17 Desember 2007 di RCTI berdasarkan film Prancis yang berjudul Trois Hommes et un Couffin . Serial ini dibintangi oleh Raffi Ahmad, Dimas Beck, dan Kiki.M.Rizky.
+Doo Bee Doo adalah serial televisi Indonesia produksi Rapi Films yang ditayangkan perdana pada 17 Desember 2007 di RCTI berdasarkan film Prancis yang berjudul Trois Hommes et un Couffin. Serial ini dibintangi oleh Raffi Ahmad, Dimas Beck, dan Kiki.M.Rizky.
 ## Sinopsis
 Ariel, Bias, & Cody panik saat menemukan seorang bayi Sheyna yang ikut terbawa bersama belajaan Ariel dari taksi. Mereka berusaha mengembalikan bayi tersebut ke sopir taksi, tetapi sopir taksi sudah pergi. Lalu mereka membawa bayi itu ke Supermall Karawaci, tetapi tidak seorangpun mau mengakui bayi itu sebagai anaknya, bahkan mereka malah di tuduh hendak membuang anak dan harus berurusan dengan satpam dan di ancam akan di masukkan ke penjara. Karena takut masuk penjara, akhirnya Ariel cs terpaksa membawa pulang bayi itu ke kosan.
 Padahal di kosan ada larangan untuk memelihara hewan peliharaan, membawa adik apalagi anak, maka merekapun terpaksa harus menyembunyikan bayi tersebut dari pemilik kosan. Ariel cs, yang tidak punya pengalaman mengurus bayi kerepotan setengah mati mengurus bayi yang mereka beri nama Shayna. Untuk mengatasi hal tersebut,mereka melakukan berbagai macam kegiatan mulai dari belajar memasang popok, membuat susu hingga bergaya sebagai rocker, penyanyi dangdut dst hanya untuk membuat Shayna tertidur.

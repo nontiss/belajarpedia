@@ -1,11 +1,11 @@
 ---
 title: Matthew Upson
 category: Pemain sepak bola Inggris
-summary: Matthew James Upson ( ) adalah seorang mantan pemain sepak bola profesional asal Inggris yang bermain sebagai bek tengah.
-tags: pemain sepak bola inggris, pemain piala dunia fifa 2010, pemain luton town f.c., matthew, upson
+summary: Matthew James Upson adalah seorang mantan pemain sepak bola profesional asal Inggris yang bermain sebagai bek tengah.
+tags: pemain piala dunia fifa 2010, pemain luton town f.c., matthew, upson
 ---
 
-Matthew James Upson ( ) adalah seorang mantan pemain sepak bola profesional asal Inggris yang bermain sebagai bek tengah.
+Matthew James Upson adalah seorang mantan pemain sepak bola profesional asal Inggris yang bermain sebagai bek tengah.
 Upson memulai kariernya bersama klub Bedfordshire, Luton Town, sebelum bergabung dengan klub Liga Utama Inggris, Arsenal, dengan biaya transfer sebesar £2 juta pada Mei 1997. Upson kesulitan menembus tim utama di Highbury, hanya mencatatkan 57 penampilan dalam 6 musim, serta sempat dipinjamkan ke Nottingham Forest, Crystal Palace, dan Reading.
 Upson bergabung dengan Birmingham City pada 2003, di mana dia mendapat kesempatan bermain secara reguler di tim utama. Namun, setelah Birmingham terdegradasi pada 2006, dia pindah ke West Ham United dengan biaya £7,5 juta pada Januari 2007. Dia diangkat menjadi kapten pada 2009 setelah Lucas Neill hengkang. Pada akhir musim 2010–11, West Ham terdegradasi ke Kejuaraan EFL, dan Upson meninggalkan klub setelah kontraknya berakhir. Pada Agustus 2011, Upson menandatangani kontrak dua tahun dengan Stoke City. Setelah menjalani masa peminjaman di Brighton & Hove Albion pada musim 2012–13, dia menandatangani kontrak satu tahun dengan klub tersebut pada 2013.
 Upson melakukan debut bersama tim nasional Inggris pada tahun 2003 dan mewakili negaranya itu di Piala Dunia FIFA 2010.

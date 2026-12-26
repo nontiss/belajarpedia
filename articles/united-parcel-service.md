@@ -1,16 +1,16 @@
 ---
 title: United Parcel Service
 category: Perusahaan logistik
-summary: United Parcel Service (ditulis sebagai ups ) adalah sebuah perusahaan pengantaran paket dan manajemen rantai pasok multinasional asal Amerika.
-tags: perusahaan logistik, perusahaan amerika serikat, united, parcel, service
+summary: United Parcel Service (ditulis sebagai ups) adalah sebuah perusahaan pengantaran paket dan manajemen rantai pasok multinasional asal Amerika.
+tags: perusahaan amerika serikat, united, parcel, service
 ---
 
-United Parcel Service (ditulis sebagai ups ) adalah sebuah perusahaan pengantaran paket dan manajemen rantai pasok multinasional asal Amerika.
+United Parcel Service (ditulis sebagai ups) adalah sebuah perusahaan pengantaran paket dan manajemen rantai pasok multinasional asal Amerika.
 Selain bisnis pengantaran paket, merek UPS (serupa dengan kompetitornya, FedEx) juga digunakan untuk menandai sejumlah divisi dan anak usahanya, seperti maskapai penerbangan kargonya (UPS Airlines), bisnis truk kargo (UPS Freight, sebelumnya bernama Overnite Transportation), dan maskapai penerbangan drone pengantaran (UPS Flight Forward). Perusahaan ini berkantor pusat di Sandy Springs, Georgia, yang merupakan bagian dari kawasan metropolitan Atlanta Raya.
 ## Sejarah
 ## Pendirian
 Pada tanggal 28 Agustus 1907, James Casey mendirikan American Messenger Company bersama Claude Ryan di Seattle, Washington, dengan modal berupa utang sebesar $100. Sebagian besar pengantaran pada saat itu dilakukan dengan berjalan kaki atau bersepeda.
-American Messenger Company terutama fokus pada pengantaran paket ke toko ritel dan pengantaran surat ke klien terbesarnya, yakni Pos Amerika Serikat. Pada tahun 1913, perusahaan ini membeli sebuah Ford Model T sebagai kendaraan pengantaran pertamanya. Casey dan Ryan kemudian bergabung dengan kompetitornya, Evert McCabe, untuk membentuk Merchants Parcel Delivery . Pengantaran terkonsolidasi kemudian juga diperkenalkan, dengan menggabungkan paket yang dialamatkan ke satu wilayah ke satu kendaraan pengantaran.
+American Messenger Company terutama fokus pada pengantaran paket ke toko ritel dan pengantaran surat ke klien terbesarnya, yakni Pos Amerika Serikat. Pada tahun 1913, perusahaan ini membeli sebuah Ford Model T sebagai kendaraan pengantaran pertamanya. Casey dan Ryan kemudian bergabung dengan kompetitornya, Evert McCabe, untuk membentuk Merchants Parcel Delivery. Pengantaran terkonsolidasi kemudian juga diperkenalkan, dengan menggabungkan paket yang dialamatkan ke satu wilayah ke satu kendaraan pengantaran.
 Pada tahun 1930, jasa terkonsolidasi mulai ditawarkan di New York City, dan kemudian di kota besar lain di Timur dan Barat Tengah. Penggunaan pos universal untuk pengantaran paket ke kliennya menjadikan UPS bersaing langsung dengan USPS dan Interstate Commerce Commission. Jasa pos universal diterapkan di kota di mana UPS dapat menawarkan jasa tersebut tanpa persetujuan dari ICC dan komisi perdagangan negara bagian. Kota pertama di mana UPS menggunakan status pos universal di luar California adalah Chicago, Illinois, pada tahun 1953.
 UPS pertama kali menawarkan pengantaran via udara pada tahun 1929 melalui maskapai penerbangan swasta. Namun, Depresi Besar dan kurangnya paket membuat pengantaran via udara dihentikan. Pada tahun 1953, UPS melanjutkan kembali pengantaran via udara dengan nama UPS Blue Label Air, yang menawarkan pengantaran selama dua hari ke kota besar di Pesisir Timur dan Pesisir Barat.
 ## Ekspansi dan diversifikasi
@@ -24,8 +24,8 @@ Pada tahun 2004, UPS masuk ke bisnis kargo dengan membeli Menlo Worldwide Forwar
 Pada tanggal 28 Agustus 2007, United Parcel Service merayakan hari jadinya yang ke-100. Pada tahun 2008, All Nippon Airways, anggota Star Alliance, dan UPS membentuk sebuah aliansi kargo dan code-share untuk mengangkut kargo anggotanya, mirip seperti aliansi maskapai penerbangan. Pada tanggal 19 Maret 2012, UPS mengumumkan bahwa mereka berencana mengakuisisi TNT Express dengan harga $6,8 miliar, untuk meningkatkan eksistensinya di Eropa dan Asia. Namun, rencana tersebut dibatalkan pada bulan Januari 2013, setelah diumumkan bahwa UPS gagal memperoleh izin dari Komisi Eropa. Pada bulan Februari 2012, UPS resmi mengakuisisi Kiala asal Brussels, yang menyediakan opsi bagi peritel e-commerce untuk mengantarkan paketnya ke gerai konvensional.
 ## Bacaan lebih lanjut
 - Brewster, Mike and Frederick Dalzell. Driving Change: The UPS Approach to Business (2007) excerpt and text search
-- Thomas L. Friedman, "Insourcing," in The World Is Flat: A Brief History of the Twenty-First Century , New York: Farrar, Straus and Giroux, updated and expanded, 2006, pp. 167–176.
-- Minchin, Timothy J. "Shutting Down 'Big Brown': Reassessing the 1997 UPS Strike and the Fate of American Labor," Labor History , 53 (Nov. 2012), 541–60.
+- Thomas L. Friedman, "Insourcing," in The World Is Flat: A Brief History of the Twenty-First Century, New York: Farrar, Straus and Giroux, updated and expanded, 2006, pp. 167–176.
+- Minchin, Timothy J. "Shutting Down 'Big Brown': Reassessing the 1997 UPS Strike and the Fate of American Labor," Labor History, 53 (Nov. 2012), 541–60.
 - Niemann, Greg. Big Brown: The Untold Story of UPS. New York: John Wiley & Sons, 2007.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/United_Parcel_Service

@@ -1,13 +1,13 @@
 ---
 title: B. M. Diah
 category: Tokoh media massa Indonesia
-summary: Burhanuddin Mohammad Diah ( ) adalah seorang jurnalis, diplomat, dan pengusaha Indonesia, yang menjabat sebagai Menteri Penerangan Indonesia ke-17 dari tahun 1966 hingga 1968, di bawah kepresidenan Soekarno dan Soeharto, pada masa transisi
-tags: tokoh media massa indonesia, wartawan indonesia, diplomat indonesia
+summary: Burhanuddin Mohammad Diah adalah seorang jurnalis, diplomat, dan pengusaha Indonesia, yang menjabat sebagai Menteri Penerangan Indonesia ke-17 dari tahun 1966 hingga 1968, di bawah kepresidenan Soekarno dan Soeharto, pada masa transisi
+tags: wartawan indonesia, diplomat indonesia
 ---
 
-Burhanuddin Mohammad Diah ( ) adalah seorang jurnalis, diplomat, dan pengusaha Indonesia, yang menjabat sebagai Menteri Penerangan Indonesia ke-17 dari tahun 1966 hingga 1968, di bawah kepresidenan Soekarno dan Soeharto, pada masa transisi menuju Orde Baru. Dia hadir pada saat Proklamasi Kemerdekaan dirumuskan, dan merupakan tokoh yang berperan penting dalam menyelamatkan teks asli Proklamasi.
+Burhanuddin Mohammad Diah adalah seorang jurnalis, diplomat, dan pengusaha Indonesia, yang menjabat sebagai Menteri Penerangan Indonesia ke-17 dari tahun 1966 hingga 1968, di bawah kepresidenan Soekarno dan Soeharto, pada masa transisi menuju Orde Baru. Dia hadir pada saat Proklamasi Kemerdekaan dirumuskan, dan merupakan tokoh yang berperan penting dalam menyelamatkan teks asli Proklamasi.
 ## Masa kecil
-Nama asli B. M. Diah yang sesungguhnya hanyalah Burhanuddin . Nama ayahnya adalah Mohammad Diah, yang berasal dari Barus, Sumatera Utara. Ayahnya adalah seorang pegawai pabean di Aceh Barat yang kemudian menjadi penerjemah. Burhanuddin kemudian menambahkan nama ayahnya kepada namanya sendiri.
+Nama asli B. M. Diah yang sesungguhnya hanyalah Burhanuddin. Nama ayahnya adalah Mohammad Diah, yang berasal dari Barus, Sumatera Utara. Ayahnya adalah seorang pegawai pabean di Aceh Barat yang kemudian menjadi penerjemah. Burhanuddin kemudian menambahkan nama ayahnya kepada namanya sendiri.
 Ibunya, Siti Sa'idah (istri pertama Diah) adalah wanita Aceh yang menjadi ibu rumah tangga. Burhanuddin, anak bungsu dari delapan bersaudara, juga mempunyai dua orang saudara tiri dari istri kedua ayahnya.
 Mohammad Diah adalah seorang yang terpandang dan kaya di lingkungannya. Namun hidupnya boros, sehingga ketika ia lahir Burhanuddin tidak dapat menikmati kekayaan ayahnya. Ditambah lagi karena seminggu setelah kelahirannya, ayahnya meninggal dunia. Ibunya kemudian mengambil alih tanggung jawab memelihara keluarganya. Untuk itu ia terjun ke dunia usaha berjualan emas, intan, dan pakaian. Namun delapan tahun kemudian Siti Sa'idah pun berpulang, sehingga Burhanuddin diasuh oleh kakak perempuannya, Siti Hafsyah.
 Burhanuddin belajar di HIS, kemudian melanjutkan ke Taman Siswa di Medan. Keputusan ini diambilnya karena ia tidak mau belajar dibawah asuhan guru-guru Belanda.

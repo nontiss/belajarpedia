@@ -1,11 +1,11 @@
 ---
 title: Dita Indah Sari
 category: Aktivis Indonesia
-summary: Dita Indah Sari ( ) adalah seorang politikus Indonesia dari Partai Kebangkitan Bangsa (PKB). Saat ini, ia menjabat sebagai Staf Khusus Menteri Tenaga Kerja Ida Fauziyah.
-tags: aktivis indonesia, alumni universitas indonesia, tokoh minangkabau, indah
+summary: Dita Indah Sari adalah seorang politikus Indonesia dari Partai Kebangkitan Bangsa (PKB). Saat ini, ia menjabat sebagai Staf Khusus Menteri Tenaga Kerja Ida Fauziyah.
+tags: alumni universitas indonesia, tokoh minangkabau, indah
 ---
 
-Dita Indah Sari ( ) adalah seorang politikus Indonesia dari Partai Kebangkitan Bangsa (PKB). Saat ini, ia menjabat sebagai Staf Khusus Menteri Tenaga Kerja Ida Fauziyah.
+Dita Indah Sari adalah seorang politikus Indonesia dari Partai Kebangkitan Bangsa (PKB). Saat ini, ia menjabat sebagai Staf Khusus Menteri Tenaga Kerja Ida Fauziyah.
 ## Kehidupan awal
 Ia adalah anak kedua dari dua bersaudara dari pasangan Adjidar Ascha dan Magdalena Willy F Firnandus. Ayahnya merupakan perantau Minang asal Padang Panjang yang pernah menjadi anggota DPRD Medan dari Golongan Karya periode 1974–1978, sementara ibunya bekerja di perusahaan asing.
 Pendidikan dasarnya mulai dari Taman Kanak-kanak sampai SMP diselesaikan di Medan. Pendidikan menengah atasnya diselesaikan di SMU I PSKD (1988-1991), Jakarta. Dunia gerakan mulai dikenalnya ketika menjadi mahasiswi Fakultas Hukum Universitas Indonesia pada tahun 1991.

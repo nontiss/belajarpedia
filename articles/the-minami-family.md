@@ -1,11 +1,11 @@
 ---
 title: The Minami Family
 category: Seri anime
-summary: Minami-ke (みなみけ; judul versi Indonesia: The Minami Family ) adalah sebuah manga karya Sakuraba Coharu yang merupakan karya keduanya setelah Kyou no Go no Ni .
-tags: seri anime, minami, family
+summary: Minami-ke (みなみけ; judul versi Indonesia: The Minami Family) adalah sebuah manga karya Sakuraba Coharu yang merupakan karya keduanya setelah Kyou no Go no Ni.
+tags: minami, family
 ---
 
-Minami-ke (みなみけ; judul versi Indonesia: The Minami Family ) adalah sebuah manga karya Sakuraba Coharu yang merupakan karya keduanya setelah Kyou no Go no Ni . Diterbitkan di Jepang oleh Kodansha, manga ini juga telah diterbitkan di Indonesia oleh m&c sebanyak 4 jilid dan sepertinya masih terus berlanjut begitu pula di Jepang. The Minami Family juga diadaptasi ke dalam anime yang akan diudarakan sekitar Oktober 2007 oleh Starchild Records dan juga memiliki season keduanya yang berjudul Minamike "Okawari" atau MinamiKe "Nambah Lagi". Kemudian Minami-ke memiliki season ketiganya pada Januari 2009 nanti, yakni Minamike "Okaeri" atau Minamike "Aku Pulang".
+Minami-ke (みなみけ; judul versi Indonesia: The Minami Family) adalah sebuah manga karya Sakuraba Coharu yang merupakan karya keduanya setelah Kyou no Go no Ni. Diterbitkan di Jepang oleh Kodansha, manga ini juga telah diterbitkan di Indonesia oleh m&c sebanyak 4 jilid dan sepertinya masih terus berlanjut begitu pula di Jepang. The Minami Family juga diadaptasi ke dalam anime yang akan diudarakan sekitar Oktober 2007 oleh Starchild Records dan juga memiliki season keduanya yang berjudul Minamike "Okawari" atau MinamiKe "Nambah Lagi". Kemudian Minami-ke memiliki season ketiganya pada Januari 2009 nanti, yakni Minamike "Okaeri" atau Minamike "Aku Pulang".
 ## Cerita
 Manga ini berkisah tentang Keluarga Minami yang unik dan kehidupan sehari-hari keluarga Minami. Keluarga Minami terdiri atas 3 anak, yaitu Haruka, Kana, dan Chiaki. Haruka si anak sulung duduk di bangku kelas 2 SMA, Kana duduk di bangku kelas 2 SMP, sedangkan Chiaki anak bungsu duduk di bangku kelas 5 SD.
 ## Karakter
@@ -21,7 +21,7 @@ Anak ketiga dari keluarga Minami lainnya, dan pelajar kelas 1 SMP. Mungkin karen
 ## Pelajar SMA
 Teman sekelas Haruka dan sedikit tolol. Dia adalah anggota klub voli. Dia mencoba untuk melindungi Haruka dari Hosaka (yang menjadi lelucon berjalan) dan selalu berakhir dengan dia berkomentar bahwa Hosaka menjijikkan (気 持 ち 悪 い kimochiwarui?).
 Teman sekelas Haruka itu. Dia adalah anggota klub voli. Seorang gadis yang sangat tenang, sangat mirip dalam karakter dengan Keiko.
-Pelajar kelas 3, dan kapten klub voli. Dia sangat mengagumi Haruka dan ingin dia menjadi manajer klub voli, dan pacarnya. Dia memiliki kecenderungan untuk bertindak dingin, melepas baju dan berfantasi di depan orang, sampai ke titik yang dianggap narsis, menyebabkan orang-orang yang mengenalnya untuk melabeli dia sebagai orang aneh, terutama Maki yang berpikir dia "menjijikkan" . Dia juga terampil di memasak dan orang yang perfeksionis dalam hal itu.
+Pelajar kelas 3, dan kapten klub voli. Dia sangat mengagumi Haruka dan ingin dia menjadi manajer klub voli, dan pacarnya. Dia memiliki kecenderungan untuk bertindak dingin, melepas baju dan berfantasi di depan orang, sampai ke titik yang dianggap narsis, menyebabkan orang-orang yang mengenalnya untuk melabeli dia sebagai orang aneh, terutama Maki yang berpikir dia "menjijikkan". Dia juga terampil di memasak dan orang yang perfeksionis dalam hal itu.
 Pelajar kelas 3. Dia adalah anggota klub voli (sering bertindak seperti pemimpin tim mereka) serta teman Hosaka. Dia cerdik, nakal dan sering memikirkan rencana yang agak licik (biasanya melibatkan Haruka dan Hosaka). Dia pandai memanipulasi Hosaka. Dia memiliki ekspresi tersenyum khas dan mencintai alkohol yang dia sebut "jus berkualitas tinggi". Kana adalah satu-satunya orang yang cukup cerdas untuk tidak meminum "jus" itu, sambil tetap membuat orang lain mabuk.
 ## Pelajar SMP
 Teman sekelas Kana yang menyukai Kana. Walaupun cintanya bertepuk sebelah tangan, tapi ia akan terus menyukai Kana. Bisa dibilang Fujioka adalah orang yang populer karena ia mendapatkan banyak coklat ketika hari Valentine.

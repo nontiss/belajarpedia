@@ -1,11 +1,11 @@
 ---
 title: Nicolae Ceaușescu
 category: Presiden Rumania
-summary: Nicolae Ceaușescu ( ) ( ) adalah politikus Rumania yang menjadi Sekretaris Jenderal Komite Sentral Partai Komunis Rumania dari 1965 hingga 1989, Presiden Dewan Negara dari 1967, dan Presiden Republik Sosialis Rumania dari 1974 hingga 1989.
-tags: presiden rumania, komunis, tokoh yang dihukum mati, nicolae
+summary: Nicolae Ceaușescu adalah politikus Rumania yang menjadi Sekretaris Jenderal Komite Sentral Partai Komunis Rumania dari 1965 hingga 1989, Presiden Dewan Negara dari 1967, dan Presiden Republik Sosialis Rumania dari 1974 hingga 1989.
+tags: komunis, tokoh yang dihukum mati, nicolae
 ---
 
-Nicolae Ceaușescu ( ) ( ) adalah politikus Rumania yang menjadi Sekretaris Jenderal Komite Sentral Partai Komunis Rumania dari 1965 hingga 1989, Presiden Dewan Negara dari 1967, dan Presiden Republik Sosialis Rumania dari 1974 hingga 1989.
+Nicolae Ceaușescu adalah politikus Rumania yang menjadi Sekretaris Jenderal Komite Sentral Partai Komunis Rumania dari 1965 hingga 1989, Presiden Dewan Negara dari 1967, dan Presiden Republik Sosialis Rumania dari 1974 hingga 1989.
 Awal kekuasaannya sebagai presiden Rumania ditandai dengan kebijakan terbuka terhadap Eropa Barat dan Amerika Serikat, yang berbeda dengan negara-negara Pakta Warsawa lainnya selama Perang Dingin. Dekade kedua kekuasaan Ceaușescu berciri meningkatnya pemujaan kepribadian dan hubungan yang memburuk dengan negara-negara Barat dan Uni Soviet. Rezim Ceaușescu dijatuhkan pada Desember 1989. Bersama dengan istrinya, Nicolae Ceaușescu dihukum mati.
 ## Kehidupan awal
 Lahir di desa Scornicești, Ceaușescu pindah ke Bukares pada usia 11 tahun untuk bekerja di pabrik. Ia bergabung dengan Partai Komunis Rumania pada awal tahun 1932 dan ditangkap pada tahun 1933. Ia kembali ditangkap pada tahun 1934. Penangkapan tersebut membuatnya dijuluki "agitator komunis berbahaya" dan "penyebar propaganda komunis dan anti-fasis" dalam catatan polisi. Ceaușescu lalu bergerak diam-diam, tetapi kembali ditangkap dan dipenjarakan pada tahun 1936 selama dua tahun di Penjara Doftana karena aktivitas anti-fasis.
@@ -21,7 +21,7 @@ Pada akhir tahun 1960-an, jumlah penduduk mulai meningkat, begitu pula dengan ti
 Kunjungan Ceaușescu ke Republik Rakyat Tiongkok, Korea Utara dan Vietnam Utara tahun 1971 membuahkan inspirasi baginya. Ia tertarik dengan gagasan transformasi nasional secara penuh seperti Revolusi Kebudayaan di Cina. Ceaușescu lalu mulai meniru sistem di Korea Utara. Buku mengenai ideologi Juche Korea Utara mulai diterjemahkan dalam bahasa Rumania. Pada tanggal 6 Juni 1971, ia menyampaikan pidato yang dikenal sebagai Tezele din iulie (Theses Juli). Pada pidato tersebut, terdapat 17 proposal.
 Theses ini dikatakan sebagai awal revolusi kebudayaan kecil di Rumania.
 ## Pengkhianatan Pacepa
-Pada tahun 1978, Ion Mihai Pacepa, anggota senior Securitate , membelot ke Amerika Serikat. Pengkhianatannya merupakan pukulan keras bagi rezim Ceaușescu. Buku Pacepa tahun 1986, Red Horizons: Chronicles of a Communist Spy Chief (ISBN 0-89526-570-2), membuka beberapa rahasia dalam rezim Ceaușescu, seperti kegiatan mata-mata terhadap industri Amerika.
+Pada tahun 1978, Ion Mihai Pacepa, anggota senior Securitate, membelot ke Amerika Serikat. Pengkhianatannya merupakan pukulan keras bagi rezim Ceaușescu. Buku Pacepa tahun 1986, Red Horizons: Chronicles of a Communist Spy Chief (ISBN 0-89526-570-2), membuka beberapa rahasia dalam rezim Ceaușescu, seperti kegiatan mata-mata terhadap industri Amerika.
 Setelah pengkhianatan Pacepa, Rumania menjadi semakin terisolasi. Biro intelijen Ceaușescu menjadi subjek infiltrasi oleh intelijen asing. Ceaușescu mencoba melakukan reorganisasi, tetapi sia-sia.
 ## Utang luar negeri
 Kebijakan luar negerinya yang independen menarik perhatian negara-negara Barat. Ceaușescu dapat meminjam uang sebesar lebih dari $13 miliar dari Barat untuk mendanai program ekonomi. Sayangnya, pinjaman ini malah menghancurkan Rumania. Untuk memperbaikinya, Ceaușescu berusaha membayar utang Rumania. Ia mengadakan referendum dan berhasil mengubah konstitusi, menambah larangan untuk meminjam uang pada masa depan.

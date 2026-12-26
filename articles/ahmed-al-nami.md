@@ -1,11 +1,11 @@
 ---
 title: Ahmed al-Nami
 category: 1977 births
-summary: Ahmed bin Abdullah al-Nami ( ; December 7, 1977 September 11, 2001) was a Saudi terrorist hijacker.
-tags: 1977 births, 2001 deaths, 2001 suicides, ahmed
+summary: Ahmed bin Abdullah al-Nami (December 7, 1977 September 11, 2001) was a Saudi terrorist hijacker.
+tags: 2001 deaths, 2001 suicides, ahmed
 ---
 
-Ahmed bin Abdullah al-Nami ( ; December 7, 1977 September 11, 2001) was a Saudi terrorist hijacker. He was one of the four hijackers of United Airlines Flight 93, which was crashed into a field in Stonycreek Township, Pennsylvania, following a passenger revolt, as part of the September 11 attacks.
+Ahmed bin Abdullah al-Nami (December 7, 1977 September 11, 2001) was a Saudi terrorist hijacker. He was one of the four hijackers of United Airlines Flight 93, which was crashed into a field in Stonycreek Township, Pennsylvania, following a passenger revolt, as part of the September 11 attacks.
 Born in Saudi Arabia, al-Nami had served as a muezzin and was a college student. He left his family in 2000 to complete the Hajj, but later went to Afghanistan bound for an al-Qaeda training camp where he befriended other future hijackers and would soon be chosen to participate in the attacks.
 He arrived in the United States in May 2001, on a tourist visa, where he would settle in Florida up until the attacks. On 11 September 2001, al-Nami boarded United 93 and assisted in the hijacking of the plane so that it could be flown into an iconic building, likely the U.S. Capitol or the White House. The plane instead crashed into a field in rural Somerset County, Pennsylvania during a passenger uprising, due to the passengers receiving information from their families of the three other hijacked planes that hit the World Trade Center and the Pentagon. Al-Nami, along with Ahmed al-Haznawi, are suspected to have carried the presumed bomb that was brought aboard Flight 93.
 ## Early life and activities
@@ -28,6 +28,6 @@ At least two of the cellphone calls made by passengers indicate that the hijacke
 Passengers on the plane heard through phone calls the fates of the other hijacked planes, and organized a brief assault to retake the cockpit. The plane crashed into the Pennsylvanian countryside and all aboard died.
 His Saudi Arabia ID card, Saudi Arabian Youth Hostels Association Identification Card, two photographs of him, and the remains of his Florida ID card were recovered from the crash site.
 ## Aftermath
-- He has been portrayed by Raj Mann in the 2005 television film The Flight That Fought Back , British actor Jamie Harding in the 2006 film United 93 , and Asim Wali in the film Flight 93 .
+- He has been portrayed by Raj Mann in the 2005 television film The Flight That Fought Back, British actor Jamie Harding in the 2006 film United 93, and Asim Wali in the film Flight 93.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Ahmed_al-Nami

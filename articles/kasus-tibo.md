@@ -2,7 +2,7 @@
 title: Kasus Tibo
 category: Indonesia dalam tahun 2006
 summary: Kasus Tibo adalah salah satu sebuah kasus mengenai penyelesaian Kerusuhan Poso. Tibo sendiri merupakan salah satu terdakwa dari tiga terdakwa dalam kasus ini.
-tags: indonesia dalam tahun 2006, kasus
+tags: kasus
 ---
 
 Kasus Tibo adalah salah satu sebuah kasus mengenai penyelesaian Kerusuhan Poso. Tibo sendiri merupakan salah satu terdakwa dari tiga terdakwa dalam kasus ini. Tiga orang terdakwa dalam kasus ini adalah Fabianus Tibo, Dominggus da Silva, dan Marinus Riwu. Mereka ditangkap pada Juli dan Agustus 2000. Mereka dijatuhi vonis mati pada April 2001 di Pengadilan Negeri Palu, dan ditegaskan kembali dengan Pengadilan Tinggi Sulawesi Tenggara pada 17 Mei 2001. Pengadilan memutuskan bahwa mereka bersalah atas tuduhan pembunuhan, penganiayaan, dan perusakan di tiga desa di Poso, yakni Desa Sintuwu Lemba, Kayamaya, dan Maengko Baru.

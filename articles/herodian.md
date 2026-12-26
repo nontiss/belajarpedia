@@ -2,7 +2,7 @@
 title: Herodian
 category: Agama
 summary: Herodian adalah nama bagi kelompok yang menjadi pengikut setia dinasti Herodes, yakni Herodes Agung dan keluarganya, yang pada waktu itu menjadi penguasa Palestina di bawah pemerintahan Romawi.
-tags: agama, teologi, kata dan frasa perjanjian baru, herodian
+tags: teologi, kata dan frasa perjanjian baru, herodian
 ---
 
 Herodian adalah nama bagi kelompok yang menjadi pengikut setia dinasti Herodes, yakni Herodes Agung dan keluarganya, yang pada waktu itu menjadi penguasa Palestina di bawah pemerintahan Romawi. Seperti kaum Saduki, golongan Herodian adalah sebuah partai politik dan berorientasi pada kepentingan politik. Perbedaan antara keduanya, kaum Saduki masih memiliki landasan religius sedangkan golongan Herodian hanya tertarik pada motif politik.

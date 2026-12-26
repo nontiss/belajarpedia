@@ -2,7 +2,7 @@
 title: Musica Studio's
 category: Label rekaman Indonesia
 summary: Musica Studios adalah sebuah label rekaman yang berasal dari Jakarta, Indonesia. Perusahaan ini menggunakan nama Musica Studios pada tahun 1970, setelah sebelumnya menggunakan nama Metropolitan Studios pada tahun 1968.
-tags: label rekaman indonesia, perusahaan yang didirikan tahun 1968, pendirian tahun 1968 di indonesia, musica, studio
+tags: perusahaan yang didirikan tahun 1968, pendirian tahun 1968 di indonesia, musica, studio
 ---
 
 Musica Studios adalah sebuah label rekaman yang berasal dari Jakarta, Indonesia. Perusahaan ini menggunakan nama Musica Studios pada tahun 1970, setelah sebelumnya menggunakan nama Metropolitan Studios pada tahun 1968. Perusahaan ini merupakan salah satu perusahaan rekaman terkemuka di Indonesia yang memproduksi berbagai lagu dan album.

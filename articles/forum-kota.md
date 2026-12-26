@@ -1,11 +1,11 @@
 ---
 title: Forum Kota
 category: Gerakan mahasiswa
-summary: Forum Kota , Forum Komunitas Mahasiswa Se-Jabotabek , atau Forkot adalah salah satu organ gerakan mahasiswa Indonesia 1998.
-tags: gerakan mahasiswa, organisasi mahasiswa di indonesia, forum
+summary: Forum Kota, Forum Komunitas Mahasiswa Se-Jabotabek, atau Forkot adalah salah satu organ gerakan mahasiswa Indonesia 1998.
+tags: organisasi mahasiswa di indonesia, forum
 ---
 
-Forum Kota , Forum Komunitas Mahasiswa Se-Jabotabek , atau Forkot adalah salah satu organ gerakan mahasiswa Indonesia 1998.
+Forum Kota, Forum Komunitas Mahasiswa Se-Jabotabek, atau Forkot adalah salah satu organ gerakan mahasiswa Indonesia 1998.
 Didirikan pada tanggal 7 Maret 1998, pada awalnya penggerak beranggotakan 16 kampus yang memilki akar sejarah pergerakan mahasiswa seperti Universitas Kristen Indonesia (UKI), Universitas Nasional (UNAS), IKIP Jakarta (sekarang Universitas Negeri Jakarta), UIN Syarif Hidayatullah, Institut Sains dan Teknologi Nasional (ISTN), Atmajaya, Institut Teknologi Indonesia, Universitas Mpu Tantular (UMT), Universitas Jayabaya dan lain sebagainya. Kemudian jumlah itu sempat membengkak menjadi 70-an lebih kampus.
 Forum Kota bersama FKSMJ tercatat oleh sejarah sebagai organ gerakan mahasiswa pertama yang memasuki Gedung DPR/MPR pada tanggal 18 Mei 1998.
 ## Aksi
@@ -19,6 +19,6 @@ Menurut Adian Napitupulu, salah seorang aktivis senior di Forkot, dalam dunia po
 ## Polarisasi
 18 Mei 1998, Unas menyatakan mundur dari Forkot dan bersama Universitas Pakuan Bogor, Universitas Parahyangan Bandung, Akademi Kimia Analis Bogor, Universitas Juanda serta Aldera (Aliansi Demokrasi Rakyat) kemudian mendirikan Front Nasional.
 Sekitar awal bulan September 1998 beberapa aktivis senior Forkot seperti Syafiq dari STF Driyarkara, Arie dari ITI, dan Alex dari Atmajaya, menyatakan keluar dan bersama beberapa temannya dari Universitas Moestofo lalu mendirikan FAMRED (Front Aksi Mahasiswa untuk Reformasi dan Demokrasi).
-Pada akhir Februari 2000 giliran aktivis senior lainnya Eli Salomo dariISTN.muchlis dari ( Budi Luhur ) yang keluar dari Forkot dan bersama-sama mantan aktivis Forkot lainnya, Faisal Saimima dari ABA ABI, Bopin dari SAHID, Yozep dari UBK, Pahrizal dari BSI dan beberapa kampus lainnya, mereka kemudian mendirikan Front Kota (Fronkot).
+Pada akhir Februari 2000 giliran aktivis senior lainnya Eli Salomo dariISTN.muchlis dari (Budi Luhur) yang keluar dari Forkot dan bersama-sama mantan aktivis Forkot lainnya, Faisal Saimima dari ABA ABI, Bopin dari SAHID, Yozep dari UBK, Pahrizal dari BSI dan beberapa kampus lainnya, mereka kemudian mendirikan Front Kota (Fronkot).
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Forum_Kota

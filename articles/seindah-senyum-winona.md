@@ -2,7 +2,7 @@
 title: Seindah Senyum Winona
 category: Sinetron Indonesia
 summary: Seindah Senyum Winona adalah serial televisi Indonesia produksi SinemArt yang ditayangkan perdana pada 3 Mei 2010 di RCTI. Serial ini disutradarai oleh Indrayanto Kurniawan dan dibintangi oleh Velove Vexia, Dude Harlino, dan Giovanni L.
-tags: sinetron indonesia, seri sinemart, seindah, senyum, winona
+tags: seri sinemart, seindah, senyum, winona
 ---
 
 Seindah Senyum Winona adalah serial televisi Indonesia produksi SinemArt yang ditayangkan perdana pada 3 Mei 2010 di RCTI. Serial ini disutradarai oleh Indrayanto Kurniawan dan dibintangi oleh Velove Vexia, Dude Harlino, dan Giovanni L. Tobing.

@@ -1,16 +1,16 @@
 ---
 title: Sandra Dewi
 category: Kelahiran 1983
-summary: Sandra Dewi ( ) adalah seorang pemeran berkebangsaan Indonesia. Ia juga dikenal sebagai duta jenama beberapa produk baik di Indonesia maupun Asia Tenggara.
-tags: kelahiran 1983, pemeran perempuan indonesia, tionghoa-indonesia, sandra
+summary: Sandra Dewi adalah seorang pemeran berkebangsaan Indonesia. Ia juga dikenal sebagai duta jenama beberapa produk baik di Indonesia maupun Asia Tenggara.
+tags: pemeran perempuan indonesia, tionghoa-indonesia, sandra
 ---
 
-Sandra Dewi ( ) adalah seorang pemeran berkebangsaan Indonesia. Ia juga dikenal sebagai duta jenama beberapa produk baik di Indonesia maupun Asia Tenggara.
+Sandra Dewi adalah seorang pemeran berkebangsaan Indonesia. Ia juga dikenal sebagai duta jenama beberapa produk baik di Indonesia maupun Asia Tenggara.
 ## Kehidupan awal
 Sandra Dewi merupakan anak sulung dari tiga bersaudara dari orang tua yang memiliki darah Tionghoa dan Palembang. Ia menetap di Pangkalpinang hingga pindah ke Jakarta pada tahun 2001 untuk melanjutkan kuliah di London School of Public Relations.
 ## Karier
 Sandra Dewi yang lahir di Pangkalpinang (adalah ibu kota provinsi Kepulauan Bangka Belitung (kala itu masih bagian dari provinsi Sumatera Selatan)) pada tanggal 8 Agustus 1983 sebagai anak tertua dari pasangan Andreas Gunawan Basri dan Chatarina Erliani. Ia memiliki dua orang adik. Sandra Dewi adalah seorang penganut Katolik Roma dan mempunyai keturunan Tionghoa, Palembang dan Belanda. Setelah tumbuh di Pangkalpinang dan menuntut ilmu di sekolah-sekolah Katolik ia pindah dari Pangkalpinang ke Jakarta pada tahun 2001 untuk melanjutkan pendidikannya di London School of Public Relations, Jakarta. Setahun kemudian barulah keluarga Sandra turut pindah ke Jakarta meninggalkan kampung halaman mereka.
-Sejak kecil, bakat Sandra Dewi tampil di depan umum sudah terlihat dan kerap menjuarai berbagai festival fashion show dan menyanyi di sekolah dan kotanya. Ia termasuk murid yang menonjol prestasinya di sekolah maupun kuliah. Sandra Dewi mengawali kariernya di Jakarta melalui pemilihan Miss Enchanteur 2002 dan duta pariwisata Jakarta Barat. Namun kemudian memilih fokus melanjutkan kuliahnya. Sandra Dewi mulai terjun ke dunia hiburan saat mengikuti Fun Fearless Female Majalah Cosmopolitan 2006. Dalam ajang tersebut, ia meraih juara. Kemenangan itu menjadi batu loncatan bagi Sandra, setelah salah satu juri ajang tersebut, Nia Dinata memberikan tawaran untuk casting. Ia lolos casting untuk peran Lila di film Quickie Express (2007). Film tersebut sukses dan membuat nama Sandra Dewi mulai di perbincangkan publik. Nama Sandra Dewi kemudian semakin terkenal berkat perannya di sinetron kejar tayang Cinta Indah .
+Sejak kecil, bakat Sandra Dewi tampil di depan umum sudah terlihat dan kerap menjuarai berbagai festival fashion show dan menyanyi di sekolah dan kotanya. Ia termasuk murid yang menonjol prestasinya di sekolah maupun kuliah. Sandra Dewi mengawali kariernya di Jakarta melalui pemilihan Miss Enchanteur 2002 dan duta pariwisata Jakarta Barat. Namun kemudian memilih fokus melanjutkan kuliahnya. Sandra Dewi mulai terjun ke dunia hiburan saat mengikuti Fun Fearless Female Majalah Cosmopolitan 2006. Dalam ajang tersebut, ia meraih juara. Kemenangan itu menjadi batu loncatan bagi Sandra, setelah salah satu juri ajang tersebut, Nia Dinata memberikan tawaran untuk casting. Ia lolos casting untuk peran Lila di film Quickie Express (2007). Film tersebut sukses dan membuat nama Sandra Dewi mulai di perbincangkan publik. Nama Sandra Dewi kemudian semakin terkenal berkat perannya di sinetron kejar tayang Cinta Indah.
 Dari akting dan dunia tarik suara, Sandra mulai merambah dunia presenter. Bersama presenter lain seperti Desta, ia menjadi presenter terlama di acara musik Derings di Trans TV.
 Sandra Dewi merupakan salah satu artis papan atas dengan bayaran paling mahal di Indonesia dan kerap di juluki ratu iklan sejak tahun 2008.
 Sandra adalah penggemar segala sesuatu yang berhubungan dengan Disney dan kerap berlibur ke Disneyland di setiap waktu senggangnya.

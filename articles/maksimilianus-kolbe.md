@@ -1,11 +1,11 @@
 ---
 title: Maksimilianus Kolbe
 category: Martir Katolik
-summary: Santo Maksimilianus Maria Kolbe ( ), yang dihormati dengan nama Santo Maksimilianus Kolbe , adalah seorang biarawan Conventual Franciscan Polandia yang mengajukan diri untuk dihukum mati menggantikan Franciszek Gajowniczek di kamp konsentra
-tags: martir katolik, fransiskan, orang kudus, maksimilianus, kolbe
+summary: Santo Maksimilianus Maria Kolbe, yang dihormati dengan nama Santo Maksimilianus Kolbe, adalah seorang biarawan Conventual Franciscan Polandia yang mengajukan diri untuk dihukum mati menggantikan Franciszek Gajowniczek di kamp konsentra
+tags: fransiskan, orang kudus, maksimilianus, kolbe
 ---
 
-Santo Maksimilianus Maria Kolbe ( ), yang dihormati dengan nama Santo Maksimilianus Kolbe , adalah seorang biarawan Conventual Franciscan Polandia yang mengajukan diri untuk dihukum mati menggantikan Franciszek Gajowniczek di kamp konsentrasi Nazi di Auschwitz di Polandia.
+Santo Maksimilianus Maria Kolbe, yang dihormati dengan nama Santo Maksimilianus Kolbe, adalah seorang biarawan Conventual Franciscan Polandia yang mengajukan diri untuk dihukum mati menggantikan Franciszek Gajowniczek di kamp konsentrasi Nazi di Auschwitz di Polandia.
 Dia dikanonisasi oleh Gereja Katolik Roma sebagai Santo Maximilian Kolbe pada 10 Oktober 1982 oleh Paus Yohanes Paulus II, dan diumumkan martir Charitas. Dia seorang santo pelindung ketagihan obat, tahanan politik, keluarga, jurnalis, tahanan, dan gerakan pro-kehidupan. Paus Yohanes Paulus I juga mengumumkan dia sebagai "Santo Pelindung dari Abad Kesulitan Kita".
 ## Biografi
 Kolbe, anak dari seorang keluarga Polandia yang memiliki sebagian darah Jerman, dilahirkan pada 1894 di Zduńska Wola, yang pada waktu itu bagian dari Kekaisaran Rusia, anak kedua dari Juliusz Kolbe dan Mariann Kolbe. Orang tuanya pindah ke Pabianice, di mana mereka bekerja sebagai penjahit, kemudian menjalankan toko buku. Kemudian, pada 1914, ayahnya bergabung dengan Polish Legion milik Józef Piłsudski dan ditangkap oleh Rusia karena berjuang untuk kemerdekaan sebagian Polandia.

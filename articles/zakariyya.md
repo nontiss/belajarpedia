@@ -1,23 +1,23 @@
 ---
 title: Zakariyya
 category: Nabi Islam
-summary: Zakariyya ( ) adalah tokoh dalam Al-Qur'an dan Alkitab. Dia adalah salah seorang nabi Bani Israil. Zakariyya berperan sebagai wali dari Maryam dan ayah dari Yahya. Zakariyya hidup di Palestina pada masa kekuasaan Romawi.
-tags: nabi islam, nabi alkitab ibrani dalam al-qur'an, tokoh yang disebutkan dalam al-qur'an, zakariyya
+summary: Zakariyya adalah tokoh dalam Al-Qur'an dan Alkitab. Dia adalah salah seorang nabi Bani Israil. Zakariyya berperan sebagai wali dari Maryam dan ayah dari Yahya. Zakariyya hidup di Palestina pada masa kekuasaan Romawi.
+tags: nabi alkitab ibrani dalam al-qur'an, tokoh yang disebutkan dalam al-qur'an, zakariyya
 ---
 
-Zakariyya ( ) adalah tokoh dalam Al-Qur'an dan Alkitab. Dia adalah salah seorang nabi Bani Israil. Zakariyya berperan sebagai wali dari Maryam dan ayah dari Yahya. Zakariyya hidup di Palestina pada masa kekuasaan Romawi.
+Zakariyya adalah tokoh dalam Al-Qur'an dan Alkitab. Dia adalah salah seorang nabi Bani Israil. Zakariyya berperan sebagai wali dari Maryam dan ayah dari Yahya. Zakariyya hidup di Palestina pada masa kekuasaan Romawi.
 ## Nama
-Zakariyya ( ) merupakan nama 'ajam (asing) atau non-arab (bukan berasal dari Arab), melainkan berasal dari Bani Israil yakni Zekhariyah ( ) yang berasal dari kata zekhar (זכר) yang berarti mengingat (setara dengan ) dan Yah (יה) yang merupakan bentuk pendek dari יהוה (YHWH), nama Allah yang suci dalam syariat Taurat, yang berarti Tuhan sehingga bila digabungkan maknanya menjadi YHWH (Allah SWT) telah mengingat (akan janji-Nya)
+Zakariyya merupakan nama 'ajam (asing) atau non-arab (bukan berasal dari Arab), melainkan berasal dari Bani Israil yakni Zekhariyah yang berasal dari kata zekhar (זכר) yang berarti mengingat (setara dengan) dan Yah (יה) yang merupakan bentuk pendek dari יהוה (YHWH), nama Allah yang suci dalam syariat Taurat, yang berarti Tuhan sehingga bila digabungkan maknanya menjadi YHWH (Allah SWT) telah mengingat (akan janji-Nya)
 Dijelaskan dalam Qur'an surat Maryam ayat 2
 Dalam ayat tersebut terdapat kata dzikru (ذِكْرُ) yang berarti peringatan, penjelasan, atau pengingat.
-Jadi Zakariyya adalah hamba yang selalu diingatkan/diberikan penjelasan oleh Allah sesuai dengan namanya yakni Zakariyya .
+Jadi Zakariyya adalah hamba yang selalu diingatkan/diberikan penjelasan oleh Allah sesuai dengan namanya yakni Zakariyya.
 ## Ayat
 ## Kisah
 Nama Zakariyya disebutkan dalam Al-Qur'an (kitab suci Islam) sebanyak tujuh kali dan kisahnya disebutkan dalam Surah Ali 'Imran (3): 37-41, Maryam (19): 1-15, dan Al-Anbiya' (21): 89-90. Dalam Alkitab (kitab suci Kristen), kisahnya disebutkan dalam Injil Lukas pasal 1.
 ## Latar belakang
 Setelah Sulaiman mangkat, Kerajaan Israel terbagi menjadi dua: kerajaan di utara yang juga disebut Kerajaan Israel, tapi kerap disebut Kerajaan Utara atau Kerajaan Samaria untuk membedakan dengan Kerajaan Israel lama; dan Kerajaan Yehuda di selatan. Kerajaan Samaria ditaklukkan Asyur pada 720-an SM. Satu setengah abad kemudian, Kerajaan Yehuda ditaklukkan Babilonia Baru pada tahun 587 SM dan Bait Suci (Baitul Maqdis, Masjid Al-Aqsha) yang menjadi pusat ibadah Bani Israil turut dihancurkan. Banyak Bani Israil kemudian diasingkan ke Babilonia. Pada masa-masa selanjutnya, Bani Israil (sebutan untuk keturunan Ya'qub) juga kerap disebut dengan bangsa Yahudi, meski ada juga non-Bani Israil yang menjadi penganut ajaran Yahudi.
 Setelah lima puluh tahun di pengasingan, Bani Israil diperkenankan kembali ke Palestina dan Bait Suci kembali dibangun. Antara tahun 332-160 SM, kawasan Palestina dikuasai dinasti-dinasti dari Yunani. Mereka mendorong proses Helenisasi di wilayah bawahannya, menjadikan kebudayaan Yunani sangat dominan di Palestina dan kehidupan sosial-keagamaan Bani Israil. Proses Helenisasi ini memicu umat Yahudi melancarkan Pemberontakan Makabe dan umat Yahudi berhasil berkuasa secara mandiri di bawah kepemimpinan Dinasti Yahudi Hashmonayim. Saat meluaskan wilayahnya, Hashmonayim juga memaksa penduduk taklukan untuk memeluk agama Yahudi, meskipun penduduknya bukanlah Bani Israil. Bangsa Edom kemudian menjadi Yahudi. Pada 37 SM, kekuasaan Hashmonayim atas Palestina berakhir, digantikan oleh Herodes yang Agung, raja bawahan Romawi. Herodes adalah keturunan bangsa Edom yang menjadi pemeluk Yahudi pada masa Hashmonayim.
-Zakariyya adalah nabi Bani Israil yang hidup di Palestina pada abad pertama SM. Alkitab menyebutkan bahwa dia merupakan seorang imam atau pendeta (כֹּהֵן, kohen ) keturunan Harun yang hidup pada masa Raja Herodes. Dalam Yahudi, imam di antaranya bertugas menjadi pelayan di Baitul Maqdis dan mengadakan ibadah kurban harian dan hari besar keagamaan.
+Zakariyya adalah nabi Bani Israil yang hidup di Palestina pada abad pertama SM. Alkitab menyebutkan bahwa dia merupakan seorang imam atau pendeta (כֹּהֵן, kohen) keturunan Harun yang hidup pada masa Raja Herodes. Dalam Yahudi, imam di antaranya bertugas menjadi pelayan di Baitul Maqdis dan mengadakan ibadah kurban harian dan hari besar keagamaan.
 ## Maryam
 Al-Qur'an menyebutkan bahwa istri 'Imran bernazar anak yang dikandungnya akan menjadi abdi Allah. Dia melahirkan anak perempuan yang dinamai Maryam. Zakariyya kemudian menjadi wali dan pemelihara Maryam.
 Para ulama memberikan keterangan tambahan terkait ayat tersebut. Disebutkan bahwa 'Imran dan istrinya, bernama Hannah dalam sebagian tradisi, sudah berusia lanjut. Saat melihat burung yang memberi makan anaknya, dia berkeinginan memiliki anak dan berdoa pada Allah agar mengabulkan permohonannya. Hannah kemudian mengandung dan dia menazarkan anaknya untuk menjadi abdi di Baitul Maqdis. Namun saat melahirkan, ternyata dia melahirkan anak perempuan, padahal hanya anak laki-laki yang bisa menjadi abdi. Namun Allah menerima nazar Hannah dan dia menamai anaknya Maryam.

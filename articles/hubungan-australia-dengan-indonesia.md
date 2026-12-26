@@ -2,7 +2,7 @@
 title: Hubungan Australia dengan Indonesia
 category: Hubungan Australia dengan Indonesia
 summary: Indonesia adalah tetangga Australia yang terdekat. Hubungan antara kedua negara ini mempunyai sejarah yang panjang. Ikatan kuat antara Australia dan Indonesia sudah terjalin sejak 1945.
-tags: hubungan australia dengan indonesia, hubungan bilateral australia, hubungan bilateral indonesia, hubungan, australia
+tags: hubungan bilateral australia, hubungan bilateral indonesia, hubungan, australia
 ---
 
 Indonesia adalah tetangga Australia yang terdekat. Hubungan antara kedua negara ini mempunyai sejarah yang panjang. Ikatan kuat antara Australia dan Indonesia sudah terjalin sejak 1945. Australia menjadi pendukung utama kemerdekaan Indonesia dan menjadi negara pertama yang mengirimkan misi diplomatik untuk bertemu Presiden Soekarno. Tonggak sejarah 70 tahun kedua negara dimulai saat Soekarno memilih Australia untuk mewakili Indonesia dalam diskusi-diskusi di tingkat PBB, yang akhirnya berujung pada pengakuan kemerdekaan Indonesia pada 27 Desember 1949.

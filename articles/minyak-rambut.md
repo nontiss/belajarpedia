@@ -2,7 +2,7 @@
 title: Minyak rambut
 category: Minyak rambut
 summary: Minyak rambut bisa berupa minyak, gel, pomade atau krim yang digunakan untuk memudahkan, mengkilapkan dan mengatur penataan atau sisiran rambut.
-tags: minyak rambut, kosmetik, minyak, rambut
+tags: kosmetik, minyak, rambut
 ---
 
 Minyak rambut bisa berupa minyak, gel, pomade atau krim yang digunakan untuk memudahkan, mengkilapkan dan mengatur penataan atau sisiran rambut. Minyak rambut biasanya dibuat dari bahan dasar minyak kelapa, lanolin ataupun wax serta ditambah dengan bahan-bahan lain seperti zat vitamin e atau protein untuk membuat rambut teratur atau lebih lebat dan sehat mengkilap. Bahan-bahan yang paling sering ditemui adalah minyak yang berbau harum karena ditambahkan parfum dalam pembuatannya guna membuat rambut harum dan bau yang di sukai pengguna. Minyak atau penata rambut lebih mengarah kepada pria, tetapi untuk wanita lebih mengguna hair spray untuk menata rambutnya. Alat yang cenderung sering digunakan untuk hal-hal penataan rambut berupa sisir atau comb. Produk-produk penata rambut lebih cenderung ditemukan di tempat-tempat seperti Pangkas Rambut barber ataupun Salon, untuk membeli produk penataan rambut lebih sering ditemukan di Apotek atau Supermarket dan warung-warung ataupun toko kosmetik. Penggunaan penataan rambut lebih cenderung untuk pemakaian rambut yang lembap atau bersih untuk hasil yang diidamkan.

@@ -1,11 +1,11 @@
 ---
 title: Ayyub
 category: Tokoh yang disebutkan dalam Al-Qur'an
-summary: Ayyub atau Ayub ( ) adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia kerap dijadikan sosok teladan dalam menghadapi ujian.
-tags: tokoh yang disebutkan dalam al-qur'an, ayyub
+summary: Ayyub atau Ayub adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia kerap dijadikan sosok teladan dalam menghadapi ujian.
+tags: ayyub
 ---
 
-Ayyub atau Ayub ( ) adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia kerap dijadikan sosok teladan dalam menghadapi ujian.
+Ayyub atau Ayub adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia kerap dijadikan sosok teladan dalam menghadapi ujian.
 ## Ayat
 ## Kisah
 Dalam Al-Qur'an (kitab suci Islam), nama Ayyub disebutkan empat kali, sedangkan kisahnya terdapat pada Surah Al-Anbiya' (21): 83-84 dan Shad (38): 41-44. Dalam Tanakh (kitab suci Yahudi) dan Alkitab (kitab suci Kristen), kisah Ayyub disebutkan dalam Kitab Ayub.
@@ -59,10 +59,10 @@ Ayyub diperingati oleh Gereja Lutheran Sinode Missouri dalam kalender orang kudu
 Terdapat beberapa tempat yang dikaitkan dengan Ayyub.
 ## Palestina
 Menurut cerita rakyat Palestina, tempat Ayyub diuji berada di desa Al-Jura, sekarang masuk bagian Ashkelon, sebuah kota di pesisir Laut Tengah dan di utara Jalur Gaza. Di sana dipercaya bahwa Allah kemudian memunculkan mata air kemudaan yang digunakan Ayyub mandi sehingga dia kembali muda.
-Desa Dayr Ayyub ( ) dikatakan sebagai makam Ayyub menurut kepercayaan setempat. Dayr Ayyub berada di sebelah tenggara kota Ramla sejauh 17,5 km.
+Desa Dayr Ayyub dikatakan sebagai makam Ayyub menurut kepercayaan setempat. Dayr Ayyub berada di sebelah tenggara kota Ramla sejauh 17,5 km.
 Di kawasan Tabighah di pesisir Danau Galilea, terdapat beberapa situs yang dikaitkan dengan Ayyub. Sebuah gua kecil dekat Gunung Eremos disebut dengan "Gua Ayyub". Dua menara yang dibangun pada masa Romawi Timur untuk mengumpulkan air dinamai Tanur Ayyub dan Hammam Ayyub. Hammam Ayyub awalnya disebut Pemandian Kusta, tetapi kusta kemudian diidentifikasikan dengan Ayyub. Mata air dekat tempat tersebut, kemudian menjadi air terjun, disebut Ain Ayyub atau "Mata Air Ayyub."
 ## Syria
-Kota Syaikh Sa'ad ( ) di kawasan Hauran telah dikaitkan dengan Ayyub sejak setidaknya abad ke-4 Masehi. Karnein menyebutkan dalam Onomasticon karya Eusebius sebagai kota Basan yang dikatakan sebagai lokasi rumah Ayyub. Egeria sang peziarah menceritakan bahwa sebuah gereja dibangun di atas tempat itu pada bulan Maret atau Februari 384 M, dan bahwa tempat itu dikenal sebagai "kota Ayyub". Menurut kisah Egeria, jenazah Ayyub diletakkan di peti mati di bawah altar. Menurut tradisi, Hammam Ayyub adalah mata air di kota tempat Ayyub membasuh dirinya ketika ia sakit, dan terkenal memiliki kekuatan penyembuhan. Artefak suci lainnya di kota ini adalah "Batu Ayyub," yang dikenal dalam cerita rakyat setempat sebagai tempat Ayyub duduk ketika dia menderita penyakit.
+Kota Syaikh Sa'ad di kawasan Hauran telah dikaitkan dengan Ayyub sejak setidaknya abad ke-4 Masehi. Karnein menyebutkan dalam Onomasticon karya Eusebius sebagai kota Basan yang dikatakan sebagai lokasi rumah Ayyub. Egeria sang peziarah menceritakan bahwa sebuah gereja dibangun di atas tempat itu pada bulan Maret atau Februari 384 M, dan bahwa tempat itu dikenal sebagai "kota Ayyub". Menurut kisah Egeria, jenazah Ayyub diletakkan di peti mati di bawah altar. Menurut tradisi, Hammam Ayyub adalah mata air di kota tempat Ayyub membasuh dirinya ketika ia sakit, dan terkenal memiliki kekuatan penyembuhan. Artefak suci lainnya di kota ini adalah "Batu Ayyub," yang dikenal dalam cerita rakyat setempat sebagai tempat Ayyub duduk ketika dia menderita penyakit.
 ## Lebanon
 Umat Druze meyakini bahwa makam Ayyub terdapat di Pegunungan Ash-Shouf (El-Chouf) di Lebanon.
 ## Mesopotamia Utara

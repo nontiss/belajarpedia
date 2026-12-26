@@ -2,7 +2,7 @@
 title: Papi, Mami & Tukang Kebun
 category: Film televisi
 summary: Papi, Mami & Tukang Kebun adalah sebuah sinema wajah Indonesia yang ditayangkan di SCTV dan diproduksi oleh Demi Gisela Citra Sinema.
-tags: film televisi, sctv, sinetron sctv, tukang, kebun
+tags: sctv, sinetron sctv, tukang, kebun
 ---
 
 Papi, Mami & Tukang Kebun adalah sebuah sinema wajah Indonesia yang ditayangkan di SCTV dan diproduksi oleh Demi Gisela Citra Sinema.

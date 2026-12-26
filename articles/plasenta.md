@@ -2,7 +2,7 @@
 title: Plasenta
 category: Plasenta
 summary: Plasenta atau tembuni adalah suatu organ dalam kandungan pada masa kehamilan. Pertumbuhan dan perkembangan plasenta penting bagi pertumbuhan dan perkembangan janin.
-tags: plasenta
+tags:
 ---
 
 Plasenta atau tembuni adalah suatu organ dalam kandungan pada masa kehamilan. Pertumbuhan dan perkembangan plasenta penting bagi pertumbuhan dan perkembangan janin. Fungsi plasenta adalah pertukaran produk-produk metabolisme dan produk gas antara peredaran darah ibu dan janin, serta produksi hormon.

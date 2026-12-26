@@ -2,7 +2,7 @@
 title: Telegrafi optis
 category: Komunikasi
 summary: Semafor tiang atau telegrafi optis adalah alat penyampaian informasi dengan menggunakan sinyal visual melalui menara dengan kincir berporos, penutup, matriks, atau dengan bendera yang dikendalikan manusia.
-tags: komunikasi, telegrafi, optis
+tags: telegrafi, optis
 ---
 
 Semafor tiang atau telegrafi optis adalah alat penyampaian informasi dengan menggunakan sinyal visual melalui menara dengan kincir berporos, penutup, matriks, atau dengan bendera yang dikendalikan manusia. Informasi disandikan dengan posisi elemen mekanis yang dibaca sewaktu kincir atau bendera berada pada posisi tetap. Penamaan ini merujuk pada sistem pemberian sinyal dengan menggunakan bendera yang dipegang oleh dua tangan (semafor bendera). Bentuk lain dari telegrafi optis antara lain sinyal kapal, lampu sinyal atau lampu Aldis, serta heliograf.
@@ -22,8 +22,8 @@ Walaupun demikian telepon, jalur rel kereta, radio ataupun televisi tidak ada ya
 ## Perbandingan dengan Teknologi Modern
 Telegraf elektrik merupakan teknologi sebelum surat elektronik (email) dan internet. Sejak tahun 30an, pengiriman gambar sudah dapat dilakukan. Sebuah variasi dengan menggunakan keyboard juga dikembangkan, agar teknologi dapat digunakan orang yang tidak mengerti kode morse. Telegraf optik dan elektrik pada dasarnya sama dengan internet dan email. Alat-alat komunikasi ini menggunakan bahasa kode dan stasiun untuk mengirim informasi jarak jauh. Telegraf optik menggunakan sinyal visual, telegraf elektrik dengan titik dan garis, internet dengan angka 1 dan 0. Api dan jejak asap juga merupakan sistem telegraf jika dikombinasi dengan teleskop, bisa menjadi seefisien telegraf optik. Tentu saja email lebih efisien dari telegraf optik. Namun, ini tidak mengubah kenyataan bahwa telegraf yang memiliki teknologi rendah juga bisa memberi hasil yang sama tanpa manggunakan kabel ataupun energi, sedangkan internet mempunyai gumpalan kabel dan menyerap persediaan energi kita dengan cepat.
 ## Bacaan lanjutan
-- The Old Telegraphs , Geoffrey Wilson, Phillimore & Co Ltd 1976 ISBN 0-900592-79-6
-- Faster Than The Wind, The Liverpool to Holyhead Telegraph , Frank Large, ISBN 0-9521020-9-9
+- The Old Telegraphs, Geoffrey Wilson, Phillimore & Co Ltd 1976 ISBN 0-900592-79-6
+- Faster Than The Wind, The Liverpool to Holyhead Telegraph, Frank Large, ISBN 0-9521020-9-9
 - RFC 4824 The Transmission of IP Datagrams over the Semaphore Flag Signaling System (SFSS)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Telegrafi_optis

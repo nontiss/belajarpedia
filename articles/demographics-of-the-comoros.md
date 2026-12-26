@@ -1,11 +1,11 @@
 ---
 title: Demographics of the Comoros
 category: Demographics of the Comoros
-summary: The Comorians ( ) inhabiting Grande Comore, Anjouan, and Mohéli (86% of the population) share African-Arab origins. Islam is the dominant religion, and Quranic schools for children reinforce its influence.
-tags: demographics of the comoros, society of the comoros, demographics, comoros
+summary: The Comorians inhabiting Grande Comore, Anjouan, and Mohéli (86% of the population) share African-Arab origins. Islam is the dominant religion, and Quranic schools for children reinforce its influence.
+tags: society of the comoros, demographics, comoros
 ---
 
-The Comorians ( ) inhabiting Grande Comore, Anjouan, and Mohéli (86% of the population) share African-Arab origins. Islam is the dominant religion, and Quranic schools for children reinforce its influence. Although Islamic culture is firmly established throughout, a small minority are Christian.
+The Comorians inhabiting Grande Comore, Anjouan, and Mohéli (86% of the population) share African-Arab origins. Islam is the dominant religion, and Quranic schools for children reinforce its influence. Although Islamic culture is firmly established throughout, a small minority are Christian.
 The most common language is Comorian, related to Swahili. French and Arabic also are spoken. About 89% of the population is literate.
 The Comoros have had eight censuses since World War II:
 - 1951
@@ -28,10 +28,10 @@ Some Persian Gulf countries started buying Comorian citizenship for their statel
 ## Population
 ## UN population projections
 ## Vital statistics
-Statistics :
+Statistics:
 ## Demographic and Health Surveys
 Total Fertility Rate (TFR) (Wanted Fertility Rate) and Crude Birth Rate (CBR):
-Structure of the population (DHS 2012) (Males 11 088, Females 12 284 = 23 373) :
+Structure of the population (DHS 2012) (Males 11 088, Females 12 284 = 23 373):
 Fertility data as of 2012 (DHS Program):
 ## Languages
 - Arabic (official), French (official), Comorian (official)

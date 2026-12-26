@@ -1,11 +1,11 @@
 ---
 title: Pangkalan Brandan
 category: Kabupaten Langkat
-summary: Pangkalan Brandan (atau Pangkalanbrandan ) ( Pangkalanberandan ) adalah sebuah kota pelabuhan di Kabupaten Langkat, Sumatera Utara, Indonesia, 64 kilometer di sebelah barat laut Medan, dekat perbatasan dengan Aceh.
-tags: kabupaten langkat, pangkalan, brandan
+summary: Pangkalan Brandan (atau Pangkalanbrandan) (Pangkalanberandan) adalah sebuah kota pelabuhan di Kabupaten Langkat, Sumatera Utara, Indonesia, 64 kilometer di sebelah barat laut Medan, dekat perbatasan dengan Aceh.
+tags: pangkalan, brandan
 ---
 
-Pangkalan Brandan (atau Pangkalanbrandan ) ( Pangkalanberandan ) adalah sebuah kota pelabuhan di Kabupaten Langkat, Sumatera Utara, Indonesia, 64 kilometer di sebelah barat laut Medan, dekat perbatasan dengan Aceh. Populasi daerah tersebut diperkirakan mencapai 21.000 jiwa.
+Pangkalan Brandan (atau Pangkalanbrandan) (Pangkalanberandan) adalah sebuah kota pelabuhan di Kabupaten Langkat, Sumatera Utara, Indonesia, 64 kilometer di sebelah barat laut Medan, dekat perbatasan dengan Aceh. Populasi daerah tersebut diperkirakan mencapai 21.000 jiwa.
 Pangkalan Brandan terkenal karena merupakan salah satu ladang minyak tertua di Indonesia dan telah dieksplorasi sejak zaman Hindia Belanda. Pada tanggal 13 Agustus 1947 terjadi peristiwa bersejarah di tempat ini. Peristiwa itu dikenal dengan sebutan Brandan Bumi Hangus yang mirip dengan Bandung Lautan Api.
 Pangkalan Brandan adalah ibu kota Kecamatan Babalan, Kabupaten Langkat, Sumatera Utara.
 Pangkalan Brandan dilalui oleh Jalan Raya Lintas Sumatera dan merupakan pintu gerbang Provinsi Sumatera Utara dari arah Aceh.

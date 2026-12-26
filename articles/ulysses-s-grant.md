@@ -1,11 +1,11 @@
 ---
 title: Ulysses S. Grant
 category: Presiden Amerika Serikat
-summary: Ulysses S. Grant (nama lahir Hiram Ulysses Grant; ) adalah seorang Jenderal dan Presiden Amerika Serikat yang ke-18. Ia menjabat presiden selama dua masa jabatan berturut-turut antara tahun 1869 hingga tahun 1877.
-tags: presiden amerika serikat, tokoh militer amerika serikat, politikus partai republik (amerika serikat), ulysses, grant
+summary: Ulysses S. Grant (nama lahir Hiram Ulysses Grant) adalah seorang Jenderal dan Presiden Amerika Serikat yang ke-18. Ia menjabat presiden selama dua masa jabatan berturut-turut antara tahun 1869 hingga tahun 1877.
+tags: tokoh militer amerika serikat, politikus partai republik, ulysses, grant
 ---
 
-Ulysses S. Grant (nama lahir Hiram Ulysses Grant; ) adalah seorang Jenderal dan Presiden Amerika Serikat yang ke-18. Ia menjabat presiden selama dua masa jabatan berturut-turut antara tahun 1869 hingga tahun 1877.
+Ulysses S. Grant (nama lahir Hiram Ulysses Grant) adalah seorang Jenderal dan Presiden Amerika Serikat yang ke-18. Ia menjabat presiden selama dua masa jabatan berturut-turut antara tahun 1869 hingga tahun 1877.
 Ulysess Grant adalah tokoh militer sebelum terpilih menjadi presiden. Pada 1864, ia diangkat menjadi jenderal tertinggi oleh Presiden Abraham Lincoln dalam Perang Saudara Amerika. Pada 1865 Ulysess Grant menerima penyerahan jenderal Robert Lee, panglima negara-negara bagian selatan Amerika yang memberontak, yang menandakan berakhirnya Perang Saudara. Ulysess Grant dianggap yang bisa memenangkan perang ini, sebagai panglima pasukan federal yang mengalahkan pasukan Konfederasi.
 ## Masa kecil
 Hiram Ulysses Grant lahir pada tanggal 27 April 1822. Ayahnya adalah seorang tukang kulit.

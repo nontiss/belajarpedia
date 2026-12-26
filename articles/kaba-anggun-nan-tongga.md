@@ -2,7 +2,7 @@
 title: Kaba Anggun Nan Tongga
 category: Kaba
 summary: Kaba Anggun Nan Tongga adalah sebuah cerita atau kaba yang populer di lingkungan masyarakat Minangkabau. Di daerah-daerah berbahasa Melayu cerita ini dikenal dengan nama Hikayat Anggun Cik Tunggal.
-tags: kaba, cerita rakyat sumatera barat, anggun, tongga
+tags: cerita rakyat sumatera barat, anggun, tongga
 ---
 
 Kaba Anggun Nan Tongga adalah sebuah cerita atau kaba yang populer di lingkungan masyarakat Minangkabau. Di daerah-daerah berbahasa Melayu cerita ini dikenal dengan nama Hikayat Anggun Cik Tunggal.

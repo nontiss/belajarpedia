@@ -1,14 +1,14 @@
 ---
 title: Mahkamah Agung Jepang
 category: Pengadilan Jepang
-summary: Pengadilan Tertinggi Jepang (最高裁判所 Saikō-Saibansho ; disingkat dengan sebutan 最高裁 Saikō-Sai , atau dalam bahasa Inggris yaitu Supreme Court of Japan), terletak di kota Chiyoda, Tokyo.
-tags: pengadilan jepang, mahkamah, agung, jepang
+summary: Pengadilan Tertinggi Jepang (最高裁判所 Saikō-Saibansho; disingkat dengan sebutan 最高裁 Saikō-Sai, atau dalam bahasa Inggris yaitu Supreme Court of Japan), terletak di kota Chiyoda, Tokyo.
+tags: mahkamah, agung, jepang
 ---
 
-Pengadilan Tertinggi Jepang (最高裁判所 Saikō-Saibansho ; disingkat dengan sebutan 最高裁 Saikō-Sai , atau dalam bahasa Inggris yaitu Supreme Court of Japan), terletak di kota Chiyoda, Tokyo.
+Pengadilan Tertinggi Jepang (最高裁判所 Saikō-Saibansho; disingkat dengan sebutan 最高裁 Saikō-Sai, atau dalam bahasa Inggris yaitu Supreme Court of Japan), terletak di kota Chiyoda, Tokyo.
 Pengadilan Tertinggi Jepang ini memiliki otoritas judisial tertinggi di Jepang untuk melaksanakan konstitusi Jepang dan memiliki wewenang untuk melakukan pengujian yudisial.
 ## Sejarah
-Pengadilan tertinggi pertama di Jepang dengan gaya barat adalah Supreme Court of Judicature (大審院 Dai-shin'in ) yang dikelola oleh Menteri Hukum pada tahun 1875 . Badan peradilan ini memiliki 120 orang hakim yang terbagi dalam dua divisi yaitu sipil dan kriminal . Setiap panel majelis selalu terdiri dari lima orang hakim . Divisi peradilan kriminalnya adalah merupakan peradilan tingkat pertama bagi kejahatan-kejahatan terhadap kerajaan / Raja Jepang dan untuk kejahatan tingkat tinggi terhadap kepentingan umum.
+Pengadilan tertinggi pertama di Jepang dengan gaya barat adalah Supreme Court of Judicature (大審院 Dai-shin'in) yang dikelola oleh Menteri Hukum pada tahun 1875. Badan peradilan ini memiliki 120 orang hakim yang terbagi dalam dua divisi yaitu sipil dan kriminal. Setiap panel majelis selalu terdiri dari lima orang hakim. Divisi peradilan kriminalnya adalah merupakan peradilan tingkat pertama bagi kejahatan-kejahatan terhadap kerajaan / Raja Jepang dan untuk kejahatan tingkat tinggi terhadap kepentingan umum.
 Undang-undang yang mengatur tentang badan peradilan ini dinyatakan tidak berlaku pada tahun 1947, dan sebagai gantinya dibentuklah Peradilan Tertinggi modern berdasarkan Konstitusi Jepang tahun 1946. Persidangan pertama dilakukan pada bulan Mei 1947 di sebuah gedung yang dahulu dikenal sebagai Privy Council yang terletak diperempatan Imperial Palace.
 Pada bulan September 1947, Peradilan Tertinggi Jepang ini pindah ke Tokyo District Court lalu kemudian ke Supreme Court of Judicature pada bulan Oktober 1949.
 Pada tahun 1974, Supreme Court pindah ke gedung yang ditempatinya hingga sekarang yang terletak di 4-2 Hayabusa-cho, Chiyoda, Tokyo. Bangunan tersebut dirancang oleh arsitek Shinichi Okada dan memenangkan penghargaan dari Institut Arsitektur Jepang untuk Rancang Bangun.

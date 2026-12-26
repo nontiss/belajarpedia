@@ -2,7 +2,7 @@
 title: Takengon (kota)
 category: Ibu kota kabupaten di Aceh
 summary: Takengon merupakan ibu kota Kabupaten Aceh Tengah, Provinsi Aceh, Indonesia. Takengon terletak di sisi Danau Laut Tawar kecamatan Lut Tawar di tengah-tengah wilayah provinsi Aceh.
-tags: ibu kota kabupaten di aceh, takengon
+tags: takengon
 ---
 
 Takengon merupakan ibu kota Kabupaten Aceh Tengah, Provinsi Aceh, Indonesia. Takengon terletak di sisi Danau Laut Tawar kecamatan Lut Tawar di tengah-tengah wilayah provinsi Aceh. Takengon merupakan dataran tinggi yang berhawa sejuk dengan ketinggian sekitar 1200 m di atas permukaan laut. Di sekitar Takengon banyak terdapat tempat wisata, di antaranya adalah Danau Laut Tawar di kecamatan Laut Tawar, kecamatan Bebesen dan kecamatan Kebayakan, Gua Puteri Pukes di kecamatan Kebayakan dan Pantan Terong di kecamatan Bebesen. Jumlah penduduk Takengon pada akhir tahun 2024 sebanyak 82.573 jiwa. Suku Gayo merupakan penduduk asli Takengon.

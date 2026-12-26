@@ -1,11 +1,11 @@
 ---
 title: Sapi perah
 category: Sapi
-summary: Sapi perah adalah sapi yang dikembangbiakkan secara khusus karena kemampuannya dalam menghasilkan susu dalam jumlah besar. Pada umumnya, sapi perah termasuk dalam spesies Bos taurus .
-tags: sapi, susu, peternakan susu, perah
+summary: Sapi perah adalah sapi yang dikembangbiakkan secara khusus karena kemampuannya dalam menghasilkan susu dalam jumlah besar. Pada umumnya, sapi perah termasuk dalam spesies Bos taurus.
+tags: susu, peternakan susu, perah
 ---
 
-Sapi perah adalah sapi yang dikembangbiakkan secara khusus karena kemampuannya dalam menghasilkan susu dalam jumlah besar. Pada umumnya, sapi perah termasuk dalam spesies Bos taurus .
+Sapi perah adalah sapi yang dikembangbiakkan secara khusus karena kemampuannya dalam menghasilkan susu dalam jumlah besar. Pada umumnya, sapi perah termasuk dalam spesies Bos taurus.
 Awalnya, manusia tidak membedakan sapi penghasil susu dengan sapi potong. Seekor sapi dapat digunakan untuk menghasilkan susu (sapi betina) maupun daging (umumnya sapi jantan). Namun, ketika seleksi buatan mulai diterapkan, jenis sapi tertentu dikembangkan sebagai sapi perah untuk menghasilkan susu dalam jumlah besar.
 ## Pengelolaan
 Sapi perah dapat digembalakan oleh petani maupun dipelihara di dalam kandang secara komersial dalam usaha peternakan susu. Ukuran peternakan dan jumlah sapi perah dapat bervariasi tergantung luas kepemilikan lahan dan struktur sosial. Di Selandia Baru, jumlah kepemilikan sapi perah rata-rata 375 ekor per peternak. Di Australia, jumlah kepemilikan sapi perah rata-rata 220 ekor per peternak. Di Inggris, terdapat dua juta ekor sapi perah dengan rata-rata kepemilikan 100 ekor. Di Amerika Serikat, jumlah kepemilikan sapi bervariasi antara selusin hingga 15.000 ekor. Sedangkan di Indonesia, kepemilikan sapi perah rata-rata hanya 4 ekor per peternak.

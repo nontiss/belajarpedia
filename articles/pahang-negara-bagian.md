@@ -1,11 +1,11 @@
 ---
 title: Pahang (negara bagian)
 category: Pahang
-summary: Pahang , secara resmi disebut Kerajaan Negeri Pahang Darul Makmur , merupakan salah satu negara bagian di Malaysia. Sebagian besar wilayah negeri Pahang adalah hutan yang juga merupakan bagian dari wilayah Taman Nasional Pahang ( ) .
-tags: pahang, negara bagian di malaysia, negara, bagian
+summary: Pahang, secara resmi disebut Kerajaan Negeri Pahang Darul Makmur, merupakan salah satu negara bagian di Malaysia. Sebagian besar wilayah negeri Pahang adalah hutan yang juga merupakan bagian dari wilayah Taman Nasional Pahang.
+tags: negara bagian di malaysia, negara, bagian
 ---
 
-Pahang , secara resmi disebut Kerajaan Negeri Pahang Darul Makmur , merupakan salah satu negara bagian di Malaysia. Sebagian besar wilayah negeri Pahang adalah hutan yang juga merupakan bagian dari wilayah Taman Nasional Pahang ( ) .
+Pahang, secara resmi disebut Kerajaan Negeri Pahang Darul Makmur, merupakan salah satu negara bagian di Malaysia. Sebagian besar wilayah negeri Pahang adalah hutan yang juga merupakan bagian dari wilayah Taman Nasional Pahang.
 Kerajaan negeri Pahang telah ada sebelum berdirinya kerajaan melayu Melaka. Pahang mempunyai sejarah peradaban yang panjang sejak dari zaman pra-sejarah. Dahulu kerajaan Pahang juga disebut sebagai Inderapura. Bahasa yang digunakan adalah Bahasa Melayu Pahang.
 ## Sejarah
 Sebelum didirikan oleh Kesultanan Melaka, wilayah bagian selatan Semenanjung Tanah Melayu semuanya termasuk dalam kawasan kerajaan Pahang. Orang Jawa Majapahit zaman dahulu menyebut Semenanjung Tanah Melayu sebagai Pahang saja. Pada awal abad Masehi ke 16, permulaan berdirinya kerajaan Melayu Johor, batas Negeri Pahang Darul Makmur; di sebelahnya sampai ke Sedili Besar dan di utara sampai ke Terengganu; batas baratnya pula sampai ke Rembau, Selangor dan Perak. Negeri Pahang Darul Makmur sekarang ini di sebelah utara dan baratnya dikelilingi oleh jajaran gunung dan di sebelah timurnya terbentang Laut natuna.

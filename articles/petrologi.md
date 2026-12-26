@@ -2,10 +2,10 @@
 title: Petrologi
 category: Petrologi
 summary: Petrologi adalah bidang geologi yang berfokus pada studi mengenai batuan dan kondisi pembentukannya.
-tags: petrologi, geologi
+tags: geologi
 ---
 
-Petrologi adalah bidang geologi yang berfokus pada studi mengenai batuan dan kondisi pembentukannya. Ada tiga cabang petrologi, berkaitan dengan tiga tipe batuan, yaitu petrologi batuan batuan beku, petrologi batuan metamorf, dan petrologi batuan sedimen. Kata petrologi itu sendiri berasal dari kata bahasa Yunani petra , yang berarti "batu".
+Petrologi adalah bidang geologi yang berfokus pada studi mengenai batuan dan kondisi pembentukannya. Ada tiga cabang petrologi, berkaitan dengan tiga tipe batuan, yaitu petrologi batuan batuan beku, petrologi batuan metamorf, dan petrologi batuan sedimen. Kata petrologi itu sendiri berasal dari kata bahasa Yunani petra, yang berarti "batu".
 Petrologi memanfaatkan bidang klasik mineralogi, petrografi mikroskopis, dan analisis kimia untuk menggambarkan komposisi dan tekstur batuan. Ahli petrologi modern juga menyertakan prinsip geokimia dan geofisika dalam penelitan kecenderungan dan siklus geokimia dan penggunaan data termodinamika dan eksperimen untuk lebih mengerti asal batuan.
 Petrologi eksperimental menggunakan perlengkapan dengan tekanan tinggi. Suhu tinggi digunakan untuk menyelidiki geokimia dan hubungan fase dari material alami dan sintetis pada tekanan dan suhu yang ditinggikan. Percobaan tersebut khususnya berguna utuk menyelidiki batuan pada kerak bagian atas dan mantel bagian atas yang jarang bertahan dalam perjalanan ke permukaan pada kondisi asli.
 ## Terminologi

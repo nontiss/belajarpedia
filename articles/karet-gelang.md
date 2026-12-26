@@ -2,11 +2,11 @@
 title: Karet gelang
 category: Alat tulis
 summary: Karet gelang atau gelang karet adalah potongan karet berbentuk gelang yang dibuat untuk mengikat barang. Karet gelang terdiri dari berbagai macam ukuran, dari yang besar hingga yang kecil, dari yang tebal hingga yang tipis.
-tags: alat tulis, perlengkapan kantor, aksesoris, karet, gelang
+tags: perlengkapan kantor, aksesoris, karet, gelang
 ---
 
 Karet gelang atau gelang karet adalah potongan karet berbentuk gelang yang dibuat untuk mengikat barang. Karet gelang terdiri dari berbagai macam ukuran, dari yang besar hingga yang kecil, dari yang tebal hingga yang tipis. Bahan baku karet gelang adalah karet alami, sehingga berwarna kuning. Karet gelang berwarna-warni dihasilkan dengan menambahkan bahan pewarna. Produsen juga ada yang membuat karet gelang tahan minyak dan tahan segala cuaca.
-O-ring berbentuk mirip karet gelang tetapi dibuat dari elastomer dan digunakan sebagai seal . Dibandingkan dengan karet gelang, O-ring tidak begitu elastis.
+O-ring berbentuk mirip karet gelang tetapi dibuat dari elastomer dan digunakan sebagai seal. Dibandingkan dengan karet gelang, O-ring tidak begitu elastis.
 Sebagian besar karet gelang dibuat dari karet alami yang merupakan hasil pengolahan lateks dari pohon karet. Karet gelang juga dibuat dari karet sintetis, tetapi kalah populer dari karet alami yang elastis.
 ## Cara pembuatan
 Prinsip pembuatan karet gelang sangat sederhana. Karet berbentuk silinder (tabung) panjang dipotong-potong menjadi karet gelang sesuai ukuran.

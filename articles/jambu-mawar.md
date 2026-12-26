@@ -2,15 +2,15 @@
 title: Jambu mawar
 category: Jambu
 summary: Jambu mawar alias jambu kraton adalah anggota suku jambu-jambuan atau Myrtaceae yang berasal dari Asia Tenggara, khususnya di wilayah Malesia. Dinamai demikian karena buah jambu ini memiliki aroma wangi yang keras seperti mawar.
-tags: jambu, pohon buah, myrtaceae, mawar
+tags: pohon buah, myrtaceae, mawar
 ---
 
 Jambu mawar alias jambu kraton adalah anggota suku jambu-jambuan atau Myrtaceae yang berasal dari Asia Tenggara, khususnya di wilayah Malesia. Dinamai demikian karena buah jambu ini memiliki aroma wangi yang keras seperti mawar.
 Nama-nama daerahnya di antaranya jambee iye mawar (Ac.), klampok arum (Jw.), kalampok aeng mawar (Md.), nyambu ermawa (Bl.), kembes mawar, kembes walanda, kumpasa im baranda (Sulut), jambu jene mawara (Mak.), jambu mawaro, kupo mawar, kuputol mawar, gora mawar (aneka bahasa di Maluku).
-Buah ini juga disebut chomphu namdokmai (Thai), cham’-puu (Kamboja), tampoy (Filipina), rose apple atau Malabar plum (Ingg.). Nama ilmiahnya adalah Syzygium jambos .
+Buah ini juga disebut chomphu namdokmai (Thai), cham’-puu (Kamboja), tampoy (Filipina), rose apple atau Malabar plum (Ingg.). Nama ilmiahnya adalah Syzygium jambos.
 ## Pemerian botanis
 Pohon kecil (perdu) dengan tinggi hingga 10 m dan gemang batangnya hingga 50 cm, sering bercabang rendah dan bertajuk memencar lebar.
-Daun tunggal terletak berhadapan, lonjong lanset berujung runcing , 9-26 x 1,5–6 cm, hijau tua berkilap di atas dan menjangat tipis. Tangkai daun 5-6(-13) mm.
+Daun tunggal terletak berhadapan, lonjong lanset berujung runcing, 9-26 x 1,5–6 cm, hijau tua berkilap di atas dan menjangat tipis. Tangkai daun 5-6(-13) mm.
 Karangan bunga dalam payung menggarpu, pendek, muncul di ujung ranting (terminal) atau di ketiak daun (aksial), 4-10 kuntum. Bunga besar, dengan lebar 5–10 cm, putih kehijau-hijauan, berbilangan 4. Daun kelopak s/d 10 x 7 mm; daun mahkota agak bundar, s/d 15–18 mm; benang sari berjumlah banyak, lekas gugur, panjang s/d 4 cm; tangkai putik s/d 4 cm.
 Buah bulat sampai bulat telur, dengan garis tengah antara 2,5–5 cm, bermahkota daun kelopak dan tangkai putik yang tidak rontok; kuning keputihan, kehijauan atau kemerahan sampai merah. Daging buah agak kering, harum berbau mawar, kuning atau merah jambu; berasa manis agak sepat, dan meninggalkan sedikit rasa getir sesudahnya. Biji 1-4 butir, kecoklatan.
 ## Kegunaan

@@ -2,7 +2,7 @@
 title: Felix Bloch
 category: Pemenang Hadiah Nobel dalam bidang fisika
 summary: Felix Bloch (Zürich, 23 Oktober 1905 – 10 September 1983) adalah seorang fisikawan dan akademikus berkebangsaan Swiss dan berkewarganegaraan Amerika Serikat.
-tags: pemenang hadiah nobel dalam bidang fisika, fisikawan amerika serikat, ilmuwan yahudi, felix, bloch
+tags: fisikawan amerika serikat, ilmuwan yahudi, felix, bloch
 ---
 
 Felix Bloch (Zürich, 23 Oktober 1905 – 10 September 1983) adalah seorang fisikawan dan akademikus berkebangsaan Swiss dan berkewarganegaraan Amerika Serikat. Ia dikenal karena menggagas penggunaan mekanika kuantum sebagai instrumen yang valid dalam penelitian fisika dan atas penemuan-penemuannya yang berkaitan dengan resonansi magnetik nuklir.

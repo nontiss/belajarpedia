@@ -1,11 +1,11 @@
 ---
 title: Akikah
 category: Tradisi Islam
-summary: Akikah (bahasa Arab: عقيقة , transliterasi: Aqiqoh ) adalah pengurbanan hewan dalam syariat Islam sebagai bentuk rasa syukur umat Islam terhadap Allah mengenai bayi yang dilahirkan.
-tags: tradisi islam, anak, akikah
+summary: Akikah (bahasa Arab: عقيقة, transliterasi: Aqiqoh) adalah pengurbanan hewan dalam syariat Islam sebagai bentuk rasa syukur umat Islam terhadap Allah mengenai bayi yang dilahirkan.
+tags: anak, akikah
 ---
 
-Akikah (bahasa Arab: عقيقة , transliterasi: Aqiqoh ) adalah pengurbanan hewan dalam syariat Islam sebagai bentuk rasa syukur umat Islam terhadap Allah mengenai bayi yang dilahirkan. Hukum akikah menurut pendapat yang paling kuat adalah sunah muakadah , dan ini adalah pendapat jumhur ulama menurut hadis. Kemudian ada ulama yang menjelaskan bahwa akikah sebagai penebus adalah artinya akikah itu akan menjadikan terlepasnya kekangan jin yang mengiringi semua bayi sejak lahir.
+Akikah (bahasa Arab: عقيقة, transliterasi: Aqiqoh) adalah pengurbanan hewan dalam syariat Islam sebagai bentuk rasa syukur umat Islam terhadap Allah mengenai bayi yang dilahirkan. Hukum akikah menurut pendapat yang paling kuat adalah sunah muakadah, dan ini adalah pendapat jumhur ulama menurut hadis. Kemudian ada ulama yang menjelaskan bahwa akikah sebagai penebus adalah artinya akikah itu akan menjadikan terlepasnya kekangan jin yang mengiringi semua bayi sejak lahir.
 ## Definisi akikah
 Akikah berarti menyembelih kambing pada hari ketujuh kelahiran seseorang anak. Menurut bahasa, akikah berarti pemotongan. Hukumnya sunah muakadah bagi mereka yang mampu, bahkan sebagian ulama menyatakan wajib.
 - Membebaskan anak dari ketergadaian
@@ -22,8 +22,8 @@ Hewan dari jenis kibsy (domba putih) nan sehat umur minimal setengah tahun dan k
 ## Hewan sembelihan
 Hewan yang dibolehkan disembelih untuk akikah adalah sama seperti hewan yang dibolehkan disembelih untuk kurban, dari sisi usia dan kriteria.
 Imam Malik berkata: Akikah itu seperti layaknya nusuk (sembeliah denda larangan haji) dan udhhiyah (kurban), tidak boleh dalam akikah ini hewan yang picak, kurus, patah tulang, dan sakit. Imam Asy-Syafi'iy berkata: Dan harus dihindari dalam hewan akikah ini cacat-cacat yang tidak diperbolehkan dalam kurban.
-Ibnu Abdul Barr berkata: Para ulama telah ijma bahwa di dalam akikah ini tidak diperbolehkan apa yang tidak diperbolehkan di dalam udhhiyah , (harus) dari Al Azwaj Ats Tsamaniyyah (kambing, domba, sapi dan unta), kecuali pendapat yang ganjil yang tidak dianggap.
-Namun di dalam akikah tidak diperbolehkan berserikat (patungan, urunan) sebagaimana dalam udhhiyah , baik kambing/domba, atau sapi atau unta. Sehingga bila seseorang akikah dengan sapi atau unta, itu hanya cukup bagi satu orang saja, tidak boleh bagi tujuh orang.
+Ibnu Abdul Barr berkata: Para ulama telah ijma bahwa di dalam akikah ini tidak diperbolehkan apa yang tidak diperbolehkan di dalam udhhiyah, (harus) dari Al Azwaj Ats Tsamaniyyah (kambing, domba, sapi dan unta), kecuali pendapat yang ganjil yang tidak dianggap.
+Namun di dalam akikah tidak diperbolehkan berserikat (patungan, urunan) sebagaimana dalam udhhiyah, baik kambing/domba, atau sapi atau unta. Sehingga bila seseorang akikah dengan sapi atau unta, itu hanya cukup bagi satu orang saja, tidak boleh bagi tujuh orang.
 ## Kadar jumlah hewan
 Kadar akikah yang mencukupi adalah satu ekor baik untuk laki-laki ataupun untuk perempuan, sebagaimana perkataan Ibnu Abbas: “Sesungguh-nya nabi mengakikahi Hasan dan Husain satu domba satu domba.” (Hadis shahih riwayat Abu Dawud dan Ibnu Al Jarud)
 Ini adalah kadar cukup dan boleh, tetapi yang lebih utama adalah mengakikahi anak laki-laki dengan dua ekor, ini berdasarkan hadis-hadis berikut ini:

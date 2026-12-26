@@ -1,14 +1,14 @@
 ---
 title: Carel Herman Aart van der Wijck
 category: Gubernur Jenderal Hindia Belanda
-summary: Jonkheer Carel Herman Aart van der Wijck ( ) adalah seorang Gubernur-Jenderal Hindia Belanda.
-tags: gubernur jenderal hindia belanda, carel, herman, wijck
+summary: Jonkheer Carel Herman Aart van der Wijck adalah seorang Gubernur-Jenderal Hindia Belanda.
+tags: carel, herman, wijck
 ---
 
-Jonkheer Carel Herman Aart van der Wijck ( ) adalah seorang Gubernur-Jenderal Hindia Belanda.
+Jonkheer Carel Herman Aart van der Wijck adalah seorang Gubernur-Jenderal Hindia Belanda.
 Ia adalah putera Herman Constantijn van der Wijck, anggota Dewan Hindia. Carel Herman Aart van der Wijck memiliki 2 adik yang juga terjun ke dunia politik: Herman Marinus van der Wijck dan Herman van der Wijck.
-Ia diangkat menjadi Gubernur-Jenderal oleh Ratu Emma van Waldeck-Pymont pada tanggal 15 Juni 1893. Ia lalu mulai memerintah antara tanggal 17 Oktober 1893 sampai tanggal 3 Oktober 1899. Pada masa pemerintahannya dilakukan operasi "pengendalian Lombok" ( Lombok pacificatie ) karena orang Lombok (Sasak) memberontak terhadap orang Bali yang menguasai daerah itu. Belanda membantu Lombok menyerang istana Cakranegara di Ampenan. Setelah kerajaan ini takluk dan istananya dibakar, Belanda mengklaim Lombok sebagai wilayahnya. Dari operasi inilah Naskah Negarakretagama diselamatkan dari pembakaran dan dibawa ke Belanda.
-Pada tahun 1921, namanya diabadikan sebagai nama kapal mewah yang tenggelam di perairan Jawa pada tahun 1936. Kisah ini diceritakan kembali oleh Hamka dalam bukunya yang berjudul Tenggelamnya Kapal Van der Wijck . Namanya juga diabadikan dalam saluran irigasi yang membentang 17 km di wilayah DI Yogyakarta (Saluran Van der Wijck).
+Ia diangkat menjadi Gubernur-Jenderal oleh Ratu Emma van Waldeck-Pymont pada tanggal 15 Juni 1893. Ia lalu mulai memerintah antara tanggal 17 Oktober 1893 sampai tanggal 3 Oktober 1899. Pada masa pemerintahannya dilakukan operasi "pengendalian Lombok" (Lombok pacificatie) karena orang Lombok (Sasak) memberontak terhadap orang Bali yang menguasai daerah itu. Belanda membantu Lombok menyerang istana Cakranegara di Ampenan. Setelah kerajaan ini takluk dan istananya dibakar, Belanda mengklaim Lombok sebagai wilayahnya. Dari operasi inilah Naskah Negarakretagama diselamatkan dari pembakaran dan dibawa ke Belanda.
+Pada tahun 1921, namanya diabadikan sebagai nama kapal mewah yang tenggelam di perairan Jawa pada tahun 1936. Kisah ini diceritakan kembali oleh Hamka dalam bukunya yang berjudul Tenggelamnya Kapal Van der Wijck. Namanya juga diabadikan dalam saluran irigasi yang membentang 17 km di wilayah DI Yogyakarta (Saluran Van der Wijck).
 Puterinya Caroline Angélique van der Wijck menikah dengan A.C.D. de Graeff, yang kelak juga menjabat sebagai GubJend. Hindia Belanda.
 ## Sejarah
 ## Van der Wijck, di Sulawesi Tengah

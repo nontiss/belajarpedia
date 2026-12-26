@@ -1,11 +1,11 @@
 ---
 title: Sudono Salim
 category: Kelahiran 1916
-summary: Liem Sioe Liong ( ; ), dikenal dengan nama Indonesia Soedono Salim , adalah seorang pengusaha Indonesia. Dia merupakan pendiri perusahaan konglomerat Salim Group.
-tags: kelahiran 1916, kematian 2012, wirausahawan indonesia, sudono, salim
+summary: Liem Sioe Liong, dikenal dengan nama Indonesia Soedono Salim, adalah seorang pengusaha Indonesia. Dia merupakan pendiri perusahaan konglomerat Salim Group.
+tags: kematian 2012, wirausahawan indonesia, sudono, salim
 ---
 
-Liem Sioe Liong ( ; ), dikenal dengan nama Indonesia Soedono Salim , adalah seorang pengusaha Indonesia. Dia merupakan pendiri perusahaan konglomerat Salim Group. Kepemilikan Salim Group meliputi Indofood, Indomobil, Indocement, Indosiar, BCA, Indomaret, Indomarco, PT Mega, Bank Windu Kentjana, PT Hanurata, PT Waringin Kencana dan lain-lain. Selain itu bersama Djuhar Sutanto, Sudwikatmono dan Ibrahim Risjad (dikenal dengan The Gang of Four ) mendirikan sebuah perusahaan tepung terigu terbesar di Indonesia yaitu, PT Bogasari Flour Mills.
+Liem Sioe Liong, dikenal dengan nama Indonesia Soedono Salim, adalah seorang pengusaha Indonesia. Dia merupakan pendiri perusahaan konglomerat Salim Group. Kepemilikan Salim Group meliputi Indofood, Indomobil, Indocement, Indosiar, BCA, Indomaret, Indomarco, PT Mega, Bank Windu Kentjana, PT Hanurata, PT Waringin Kencana dan lain-lain. Selain itu bersama Djuhar Sutanto, Sudwikatmono dan Ibrahim Risjad (dikenal dengan The Gang of Four) mendirikan sebuah perusahaan tepung terigu terbesar di Indonesia yaitu, PT Bogasari Flour Mills.
 Pada saat kerusuhan melanda Jakarta tahun 1998, rumahnya yang berada di Gunung Sahari, Jakarta Pusat, menjadi korban pengerusakan dan penjarahan. Setelah peristiwa tersebut, ia mulai mengalihkan kepengurusan bisnisnya kepada anaknya Anthony Salim, lalu pindah dan tinggal di Singapura hingga tutup usia.
 Ia dikenal luas masyarakat dekat dengan mantan Presiden ke-2 Indonesia Soeharto. Usahanya diteruskan anaknya yakni Anthony Salim dan menantunya Franciscus Welirang.
 ## Masa kecil

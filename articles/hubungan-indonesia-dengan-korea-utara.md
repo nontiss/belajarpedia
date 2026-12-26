@@ -2,7 +2,7 @@
 title: Hubungan Indonesia dengan Korea Utara
 category: Hubungan bilateral Indonesia
 summary: Hubungan Indonesia–Korea Utara mengacu pada hubungan bilateral Indonesia dan Korea Utara.
-tags: hubungan bilateral indonesia, hubungan bilateral korea utara, hubungan, indonesia, dengan
+tags: hubungan bilateral korea utara, hubungan, indonesia, dengan
 ---
 
 Hubungan Indonesia–Korea Utara mengacu pada hubungan bilateral Indonesia dan Korea Utara. Indonesia adalah satu dari sedikit negara di dunia yang masih membina hubungan baik dengan Korea Utara, walaupun Korea Utara dikenai sanksi dan isolasi internasional akibat pelanggaran HAM dan program rudal nuklirnya.

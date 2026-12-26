@@ -1,11 +1,11 @@
 ---
 title: Karel Sadsuitubun
 category: Pahlawan nasional Indonesia
-summary: Karel Sadsuitubun (juga salah ditulis sebagai Karel Satsuit Tubun ; ) adalah seorang Pahlawan Nasional Indonesia kategori Pahlawan Revolusi. Ia adalah pengawal dari J. Leimena yang menjadi salah seorang korban Gerakan 30 September 1965.
-tags: pahlawan nasional indonesia, tokoh yang dibunuh di indonesia, tokoh maluku, karel, sadsuitubun
+summary: Karel Sadsuitubun (juga salah ditulis sebagai Karel Satsuit Tubun) adalah seorang Pahlawan Nasional Indonesia kategori Pahlawan Revolusi. Ia adalah pengawal dari J. Leimena yang menjadi salah seorang korban Gerakan 30 September 1965.
+tags: tokoh yang dibunuh di indonesia, tokoh maluku, karel, sadsuitubun
 ---
 
-Karel Sadsuitubun (juga salah ditulis sebagai Karel Satsuit Tubun ; ) adalah seorang Pahlawan Nasional Indonesia kategori Pahlawan Revolusi. Ia adalah pengawal dari J. Leimena yang menjadi salah seorang korban Gerakan 30 September 1965. Ia dimakamkan di TMP Kalibata, Jakarta dengan pangkat terakhir Ajun Inspektur Polisi Dua Anumerta.
+Karel Sadsuitubun (juga salah ditulis sebagai Karel Satsuit Tubun) adalah seorang Pahlawan Nasional Indonesia kategori Pahlawan Revolusi. Ia adalah pengawal dari J. Leimena yang menjadi salah seorang korban Gerakan 30 September 1965. Ia dimakamkan di TMP Kalibata, Jakarta dengan pangkat terakhir Ajun Inspektur Polisi Dua Anumerta.
 ## Biografi
 Karel Sadsuitubun lahir di Tual, Maluku Tenggara pada tanggal 14 Oktober 1928. Ketika telah dewasa ia memutuskan untuk masuk menjadi anggota POLRI. Ia pun diterima, lalu mengikuti Pendidikan Polisi, setelah lulus, ia ditempatkan di Kesatuan Brimob Ambon dengan Pangkat Agen Polisi Kelas Dua atau sekarang Bhayangkara Dua Polisi. Ia pun ditarik ke Jakarta dan memiliki pangkat Agen Polisi Kelas Satu atau sekarang Bhayangkara Satu Polisi.
 Pada saat Bung Karno mengumandangkan Trikora yang isinya menuntut pengembalian Irian Barat kepada Indonesia dari tangan Belanda. Seketika pula dilakukan Operasi Militer, ia pun ikut serta dalam perjuangan itu. Setelah Irian barat berhasil dikembalikan, ia diberi tugas untuk mengawal kediaman Wakil Perdana Menteri, Dr. J. Leimena di Jakarta. Berangsur-angsur pangkatnya naik menjadi Brigadir Polisi.

@@ -2,7 +2,7 @@
 title: Arsitektur Indonesia
 category: Arsitektur Indonesia
 summary: Arsitektur Indonesia dipengaruhi oleh keanekaragaman budaya, sejarah dan geografi di Indonesia. Para penyerang, penjajah, dan pedagang membawa perubahan kebudayaan yang sangat memengaruhi gaya dan teknik konstruksi bangunan.
-tags: arsitektur indonesia, arsitektur, indonesia
+tags: arsitektur, indonesia
 ---
 
 Arsitektur Indonesia dipengaruhi oleh keanekaragaman budaya, sejarah dan geografi di Indonesia. Para penyerang, penjajah, dan pedagang membawa perubahan kebudayaan yang sangat memengaruhi gaya dan teknik konstruksi bangunan.

@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Aceh Jaya
 category: Kabupaten Aceh Jaya
-summary: Kabupaten Aceh Jaya ( ) adalah salah satu kabupaten di provinsi Aceh, Indonesia. Kabupaten Aceh Jaya dibentuk tahun 2002 sebagai hasil pemekaran dari Kabupaten Aceh Barat.
-tags: kabupaten aceh jaya, kabupaten di aceh, kabupaten di indonesia, kabupaten
+summary: Kabupaten Aceh Jaya adalah salah satu kabupaten di provinsi Aceh, Indonesia. Kabupaten Aceh Jaya dibentuk tahun 2002 sebagai hasil pemekaran dari Kabupaten Aceh Barat.
+tags: kabupaten di aceh, kabupaten di indonesia, kabupaten
 ---
 
-Kabupaten Aceh Jaya ( ) adalah salah satu kabupaten di provinsi Aceh, Indonesia. Kabupaten Aceh Jaya dibentuk tahun 2002 sebagai hasil pemekaran dari Kabupaten Aceh Barat. Pada akhir tahun 2023, jumlah penduduk Aceh Jaya Sebanyak 99.717 jiwa.
+Kabupaten Aceh Jaya adalah salah satu kabupaten di provinsi Aceh, Indonesia. Kabupaten Aceh Jaya dibentuk tahun 2002 sebagai hasil pemekaran dari Kabupaten Aceh Barat. Pada akhir tahun 2023, jumlah penduduk Aceh Jaya Sebanyak 99.717 jiwa.
 ## Sejarah
 Aceh Jaya dulunya terdapat sebuah kerajaan pelabuhan bernama Kerajaan Daya dengan Raja pertamanya Sultan Alauddin Riayat Syah bergelar Po Teumereuhom Daya. Kerajaan Daya ini kemudian menjadi asal-usul nama Kecamatan Jaya yang juga dipakai sebagai nama kabupaten baru pemekaran dari Aceh Barat. Wilayah Aceh dahulu terdiri dari banyak kerajaan pelabuhan kecil yang mudah dipengaruhi oleh Portugis. Untuk menghadang Portugis yang semakin kuat, Kesultanan Aceh Darussalam dengan Sultan pertamanya Ali Mughayat Syah pada Abad ke-16 berusaha mempersatukan daerah-daerah pesisir dan memusatkan kegiatan pelabuhan di Banda Aceh. Sultan menaklukan kerajaan kecil seperti Daya, Pedir dan Samudera Pasai. Wilayah Daya menjadi makin ramai pada masa Sultan Iskandar Muda dengan mendatangkan penduduk dari Aceh Besar dan Pidie.
 Pada masa penjajahan Belanda, Aceh dijadikan sebuah keresidenan yang dibagi menjadi empat Afdeeling salah satunya Afdeeling Westkust van Atjeh (Aceh Barat) dengan Meulaboh dijadikan ibu kota. Afdeeling tersebut dibagi menjadi beberapa orderafdeeling seperti Tjalang, Tapaktuan, Simeulue, Singkil, dan lain-lain. Setelah merdeka, Afdeeling Westkust van Aceh berubah menjadi Kabupaten Aceh Barat. Satu persatu daerah pembentuk Kabupaten Aceh Barat kemudian memisahkan diri. Salah satunya adalah bekas onderafdeeling Tjalang yang terdiri dari landschap Keluang, Kuala Daya, Lambeusoi, Kuala Unga, Lhok Kruet, Patek, Lageun, Rigaih, Krueng Sabee dan Teunom. Bekas onderafdeeling Tjalang berpisah tahun 2002 dan diberi nama Kabupaten Aceh Jaya dengan ibukotanya di Calang.

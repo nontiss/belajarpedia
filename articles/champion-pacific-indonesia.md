@@ -1,11 +1,11 @@
 ---
 title: Champion Pacific Indonesia
 category: Perusahaan plastik Indonesia
-summary: PT Champion Pacific Indonesia Tbk ( ) merupakan perusahaan publik yang bermarkas di Jl. Raya Bekasi KM 28,5 Kota Baru, Bekasi Barat.
-tags: perusahaan plastik indonesia, perusahaan yang berpusat di jawa barat, perusahaan pengemasan indonesia, champion, pacific
+summary: PT Champion Pacific Indonesia Tbk merupakan perusahaan publik yang bermarkas di Jl. Raya Bekasi KM 28,5 Kota Baru, Bekasi Barat.
+tags: perusahaan yang berpusat di jawa barat, perusahaan pengemasan indonesia, champion, pacific
 ---
 
-PT Champion Pacific Indonesia Tbk ( ) merupakan perusahaan publik yang bermarkas di Jl. Raya Bekasi KM 28,5 Kota Baru, Bekasi Barat.
+PT Champion Pacific Indonesia Tbk merupakan perusahaan publik yang bermarkas di Jl. Raya Bekasi KM 28,5 Kota Baru, Bekasi Barat.
 ## Kepemilikan
 - PT Kingsford Holdings (Mitsui, Fujimori Kogyo): 79,42%
 - PT Kalbe Farma Tbk: 5,40%
@@ -15,7 +15,7 @@ PT Champion Pacific Indonesia Tbk ( ) merupakan perusahaan publik yang bermarkas
 - PT Indogravure (61,49%)
 ## Sejarah
 ## PT Igar Jaya
-PT Champion Pacific Indonesia didirikan pada 30 Oktober 1975 dengan nama PT Igar Jaya . Igar sendiri berasal dari kata eagle (elang) dan garuda, dan jika disatukan maknanya adalah "Elang-Garuda yang Jaya". Awalnya, perusahaan ini adalah patungan dari dua perusahaan, yaitu PT Glasanto (yang masih terkait dengan Kalbe Farma) dan Owens-Illinois Inc., Amerika Serikat (80%) dengan tujuan memproduksi alat-alat medis, dalam hal ini ampul dan vial kaca yang diperlukan dalam usaha farmasi, ditambah kemudian botol dan tutup plastik. Produksi pertamanya sendiri dimulai pada tahun 1978 dan mulai tahun 1979 PT Igar Jaya mengekspor produknya ke Singapura, kemudian dilanjutkan ke negara-negara seperti Pakistan, Hong Kong dan India. Sejak 1984, Igar Jaya memperluas usahanya dengan memproduksi jarum suntik dan alat kesehatan lainnya, setelah sebelumnya bertindak sebagai importir. Pada tahun 1985, diperkirakan Igar memproduksi 120 juta ampul, 80 juta botol suntik kaca dan 60 juta jarum suntik/tahun.
+PT Champion Pacific Indonesia didirikan pada 30 Oktober 1975 dengan nama PT Igar Jaya. Igar sendiri berasal dari kata eagle (elang) dan garuda, dan jika disatukan maknanya adalah "Elang-Garuda yang Jaya". Awalnya, perusahaan ini adalah patungan dari dua perusahaan, yaitu PT Glasanto (yang masih terkait dengan Kalbe Farma) dan Owens-Illinois Inc., Amerika Serikat (80%) dengan tujuan memproduksi alat-alat medis, dalam hal ini ampul dan vial kaca yang diperlukan dalam usaha farmasi, ditambah kemudian botol dan tutup plastik. Produksi pertamanya sendiri dimulai pada tahun 1978 dan mulai tahun 1979 PT Igar Jaya mengekspor produknya ke Singapura, kemudian dilanjutkan ke negara-negara seperti Pakistan, Hong Kong dan India. Sejak 1984, Igar Jaya memperluas usahanya dengan memproduksi jarum suntik dan alat kesehatan lainnya, setelah sebelumnya bertindak sebagai importir. Pada tahun 1985, diperkirakan Igar memproduksi 120 juta ampul, 80 juta botol suntik kaca dan 60 juta jarum suntik/tahun.
 Mulai tahun 1988, saham Owens-Ilnois diakuisisi langsung oleh Kalbe Farma sehingga statusnya menjadi penanaman modal dalam negeri, dan pada tahun 1990 Kalbe sudah memiliki 100% saham PT Igar Jaya. Diperkirakan, Igar menguasai sekitar 95% bisnis ampul, vial dan lainnya dalam negeri, ditambah ekspor ke 25 negara. Asetnya pada 1990 sebesar Rp 37 miliar dengan keuntungan Rp 1,632 miliar.
 Pada 19 Januari 1995, PT Igar Jaya meneken perjanjian dengan Schott Glaswerke Beteiligungs-und Export GmbH, Jerman untuk membentuk perusahaan patungan dengan kepemilikan 51% Schott dan 49% Igar, dengan opsi penjualan 2% sahamnya ke Schott. Seluruh bisnis produksi botol, ampul dan lainnya dari kaca direncanakan akan dilepas ke perusahaan patungan ini.
 ## PT Kageo dan PT Avesta

@@ -2,7 +2,7 @@
 title: Termokopel
 category: Pemanasan, sirkulasi, dan pendinginan udara
 summary: Pada dunia elektronika, termokopel adalah sensor suhu yang banyak digunakan untuk mengubah perbedaan suhu dalam benda menjadi perubahan tegangan listrik (voltase).
-tags: pemanasan  sirkulasi  dan pendinginan udara, termometer, sensor, termokopel
+tags: pemanasan sirkulasi dan pendinginan udara, termometer, sensor, termokopel
 ---
 
 Pada dunia elektronika, termokopel adalah sensor suhu yang banyak digunakan untuk mengubah perbedaan suhu dalam benda menjadi perubahan tegangan listrik (voltase). Termokopel yang sederhana dapat dipasang, dan memiliki jenis konektor standar yang sama, serta dapat mengukur temperatur dalam jangkauan suhu yang cukup besar dengan batas kesalahan pengukuran kurang dari 1 °C.

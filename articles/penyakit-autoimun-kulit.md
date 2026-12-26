@@ -2,7 +2,7 @@
 title: Penyakit autoimun kulit
 category: Penyakit
 summary: Penyakit Autoimun Kulit adalah penyakit yang disebabkan oleh reaksi sistem kekebalan (sistem imun) tubuh pada kulit di mana sel darah putih atau antibodi tubuh yang terlalu kuat sehingga melawan jaringan tubuh sendiri atau protein ekstrasel
-tags: penyakit, kulit, penyakit autoimun, autoimun
+tags: kulit, penyakit autoimun, autoimun
 ---
 
 Penyakit Autoimun Kulit adalah penyakit yang disebabkan oleh reaksi sistem kekebalan (sistem imun) tubuh pada kulit di mana sel darah putih atau antibodi tubuh yang terlalu kuat sehingga melawan jaringan tubuh sendiri atau protein ekstraselular. Sistem imun tubuh terdiri atas sel darah putih, antibodi, dan substansi lainnya yang berfungsi untuk melawan infeksi atau protein asing. Sistem imun tubuh memiliki kemampuan untuk membedakan sel tubuh sendiri dan sel asing. Namun, pada individu yang terkena penyakit auto-imun, sistem imun kehilangan kemampuan untuk membedakan sel tubuh dengan sel asing sehingga sistem imun akan menyerang sel tubuh sendiri. Penyakit autoimun menyerang organ yang bervariasi. Salah satu organ yang dapat diserang pada kasus autoimun adalah kulit. Penyakit autoimun pada lapisan dasar epidermis ditandai dengan kerusakan pada jaringan ikat dan formasi vesikula pada lapisan subepidermis.

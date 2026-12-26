@@ -2,7 +2,7 @@
 title: Rhinelander, Wisconsin
 category: Kota di Wisconsin
 summary: Rhinelander merupakan sebuah kota yang terletak di Kabupaten Oneida, Wisconsin, Amerika Serikat. Populasinya berjumlah 7,735 jiwa pada sensus 2000. Kota ini merupakan kedudukan kabupaten Oneida.
-tags: kota di wisconsin, rhinelander, wisconsin
+tags: rhinelander, wisconsin
 ---
 
 Rhinelander merupakan sebuah kota yang terletak di Kabupaten Oneida, Wisconsin, Amerika Serikat. Populasinya berjumlah 7,735 jiwa pada sensus 2000. Kota ini merupakan kedudukan kabupaten Oneida. Rhinelander merupakan rumah bagi Hodag, sebuah makhluk fiksi populer yang melayani sebagai maskot kota. Hodag merupakan maskot bagi SMA Rhinelander. Fakultas Teknik Nicolet Area terletak di kota ini. Perkemahan Pramuka Crystal Lake, sebuah perkemahan musim panas Pramuka Lelaki (dioperasikan oleh Kabupaten Samoset dari Boy Scouts of America) terletak di utara kota, di Crystal Lake.

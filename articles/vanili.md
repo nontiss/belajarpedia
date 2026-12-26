@@ -2,11 +2,11 @@
 title: Vanili
 category: Orchidaceae
 summary: atau kemeli adalah tanaman penghasil bubuk vanili yang biasanya dijadikan bahan untuk memberi aroma atau pengharum pada makanan. Bubuk ini dihasilkan dari buah vanili yang berbentuk polong.
-tags: orchidaceae, tumbuhan industri, vanili
+tags: tumbuhan industri, vanili
 ---
 
 atau kemeli adalah tanaman penghasil bubuk vanili yang biasanya dijadikan bahan untuk memberi aroma atau pengharum pada makanan. Bubuk ini dihasilkan dari buah vanili yang berbentuk polong.
-Tanaman vanili dikenal pertama kali oleh orang-orang Indian di Meksiko, negara asal tanaman tersebut. Nama daerah dari vanili adalah Panili atau Perneli . Vanili dapat bereproduksi dengan dua cara, yaitu reproduksi generatif dan vegetatif.
+Tanaman vanili dikenal pertama kali oleh orang-orang Indian di Meksiko, negara asal tanaman tersebut. Nama daerah dari vanili adalah Panili atau Perneli. Vanili dapat bereproduksi dengan dua cara, yaitu reproduksi generatif dan vegetatif.
 ## Penyebaran
 Pada awalnya tanaman vanili hanya tumbuh di Meksiko. Pada abad ke-15, salah satu suku pendalaman Meksiko yaitu Suku Aztec memanfaatkan buah vanili sebagai pewangi di minuman cokelat. Minuman coklat ini dikenal sebagai cacahuatl dan selalu dihidangkan di ritual kebudayaan Suku Aztec. Oleh suku Aztec sendiri, vanili disebut Thilxochitl yang berarti bunga hitam.
 Sedangkan, penyebaran vanili ke Indonesia baru masuk tahun 1819 melalui ahli botani Belanda yakni Prof. Dr. Reinwadt. Pada awalnya, bibit yang dibawa hanya sebagai koleksi untuk Kebun Raya Bogor, ternyata tanaman vanili berhasil dibudidayakan di berbagi wilayah terutama Jawa Tengah dan Jawa Barat. Menurut data dari Badan Pusat Statistika Nasional, luas tanah budidaya vanili tahun 2014 mencapai 13,60 ribu hektar. Sekarang ini pun vanili berhasil dibudidayakan di wilayah lain seperti Bali, NTT dan Sulawesi. Indonesia sendiri masih menjadi salah satu negara pengekspor vanili terbesar. Adapun negara dengan kebutuhan impor vanili terbesar adalah Amerika Serikat, Prancis, Filipina, Jerman, Belgia, Mauritius dan Kanada.

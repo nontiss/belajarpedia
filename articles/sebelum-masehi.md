@@ -1,13 +1,13 @@
 ---
 title: Sebelum Masehi
 category: Waktu
-summary: Sebutan "Sebelum Masehi" (SM) adalah istilah yang digunakan untuk merujuk pada tahun-tahun dalam kalender Julian atau Gregorian yang mendahului Tahun Masehi ( Anno Domini/AD ).
-tags: waktu, sebelum, masehi
+summary: Sebutan "Sebelum Masehi" (SM) adalah istilah yang digunakan untuk merujuk pada tahun-tahun dalam kalender Julian atau Gregorian yang mendahului Tahun Masehi (Anno Domini/AD).
+tags: sebelum, masehi
 ---
 
-Sebutan "Sebelum Masehi" (SM) adalah istilah yang digunakan untuk merujuk pada tahun-tahun dalam kalender Julian atau Gregorian yang mendahului Tahun Masehi ( Anno Domini/AD ). Tahun "Sebelum Masehi" mengacu pada periode waktu sebelum kelahiran Yesus Kristus, yang digunakan sebagai titik awal era Masehi dalam penanggalan Kristen. Dalam sejarah, periode ini mencakup ribuan tahun yang diwarnai dengan berbagai perkembangan kebudayaan, peradaban, dan kemajuan manusia di seluruh dunia.
+Sebutan "Sebelum Masehi" (SM) adalah istilah yang digunakan untuk merujuk pada tahun-tahun dalam kalender Julian atau Gregorian yang mendahului Tahun Masehi (Anno Domini/AD). Tahun "Sebelum Masehi" mengacu pada periode waktu sebelum kelahiran Yesus Kristus, yang digunakan sebagai titik awal era Masehi dalam penanggalan Kristen. Dalam sejarah, periode ini mencakup ribuan tahun yang diwarnai dengan berbagai perkembangan kebudayaan, peradaban, dan kemajuan manusia di seluruh dunia.
 ## Terminologi
-Istilah "Sebelum Masehi" adalah terjemahan dari " Before Christ " (BC) dalam bahasa Inggris. Penulisan yang setara dalam bahasa Latin adalah " ante Christum natum " (a.C.n.), yang berarti "sebelum kelahiran Kristus". Sementara itu, dalam konteks akademis dan non-kristiani, istilah ini sering digantikan dengan "Sebelum Era Umum" ( Before Common Era, BCE ) yang memiliki makna yang sama tetapi netral secara religius.
+Istilah "Sebelum Masehi" adalah terjemahan dari " Before Christ " (BC) dalam bahasa Inggris. Penulisan yang setara dalam bahasa Latin adalah " ante Christum natum " (a.C.n.), yang berarti "sebelum kelahiran Kristus". Sementara itu, dalam konteks akademis dan non-kristiani, istilah ini sering digantikan dengan "Sebelum Era Umum" (Before Common Era, BCE) yang memiliki makna yang sama tetapi netral secara religius.
 ## Penggunaan Penanggalan
 Penggunaan penanggalan "Sebelum Masehi" (SM) mengikuti sistem angka tahun regresif, di mana tahun dihitung mundur dari tahun 1 Masehi (M). Sebagai contoh, tahun 500 SM adalah 500 tahun sebelum tahun 1 Masehi. Tidak ada tahun "0" dalam sistem ini, sehingga setelah tahun 1 SM, tahun berikutnya langsung adalah 1 M.
 ## Kronologi Sejarah Sebelum Masehi

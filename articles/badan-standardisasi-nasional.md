@@ -2,7 +2,7 @@
 title: Badan Standardisasi Nasional
 category: Organisasi standar
 summary: Badan Standardisasi Nasional (BSN) merupakan Lembaga pemerintah nonkementerian Indonesia dengan tugas pokok melaksanakan tugas pemerintahan di bidang standardisasi dan penilaian kesesuaian di negara Indonesia.
-tags: organisasi standar, standar di indonesia, badan, standardisasi, nasional
+tags: standar di indonesia, badan, standardisasi, nasional
 ---
 
 Badan Standardisasi Nasional (BSN) merupakan Lembaga pemerintah nonkementerian Indonesia dengan tugas pokok melaksanakan tugas pemerintahan di bidang standardisasi dan penilaian kesesuaian di negara Indonesia.

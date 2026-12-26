@@ -2,7 +2,7 @@
 title: Kambing hitam
 category: Yudaisme
 summary: Kambing hitam adalah seekor kambing yang dilepaskan ke padang gurun sebagai bagian dari upacara Yom Kippur, Hari Pendamaian, dalam Yudaisme pada masa Bait Suci di Yerusalem. Ritus ini dilukiskan dalam Kitab Imamat 16.
-tags: yudaisme, metafora yang mengacu pada hewan, ketidakadilan, kambing, hitam
+tags: metafora yang mengacu pada hewan, ketidakadilan, kambing, hitam
 ---
 
 Kambing hitam adalah seekor kambing yang dilepaskan ke padang gurun sebagai bagian dari upacara Yom Kippur, Hari Pendamaian, dalam Yudaisme pada masa Bait Suci di Yerusalem. Ritus ini dilukiskan dalam Kitab Imamat 16.

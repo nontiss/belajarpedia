@@ -2,7 +2,7 @@
 title: Propaganda
 category: Propaganda
 summary: Propaganda (dalam bahasa Latin modern: " propagare " diartikan "mengembangkan" atau "memekarkan") merupakan serangkaian pesan dengan tujuan agar dapat memengaruhi pendapat seseorang, tindakan masyarakat atau sekelompok orang.
-tags: propaganda, 1000 artikel penting wikipedia
+tags:
 ---
 
 Propaganda (dalam bahasa Latin modern: " propagare " diartikan "mengembangkan" atau "memekarkan") merupakan serangkaian pesan dengan tujuan agar dapat memengaruhi pendapat seseorang, tindakan masyarakat atau sekelompok orang. Informasi dari propaganda tidak disampaikan secara objektif, melainkan informasi yang diberikan dibangun dengan tujuan agar dapat memengaruhi pihak-pihak yang mendengar maupun yang melihatnya.
@@ -17,9 +17,9 @@ Definisi propaganda modern
 ## Sejarah
 ## Propaganda kuno
 Propaganda sudah ada sejak awal terdokumentasinya sejarah manusia. Inskrpsi Behistun (515 SM) yang menggambarkan kenaikan Darius I ke tahta Persia merupakan contoh propaganda awal. Arthashastra yang ditulis oleh Chanakya (350 - 283 SM), profesor di Universitas Takshashila, membahas propaganda secara detail, termasuk cara menyebarkan propaganda dan pemakaiannya dalam peperangan. Muridnya, Chandragupta Maurya (340 - 293 SM), menggunakan cara-cara ini untuk mendirikan dan menjadi pemimpin Kekaisaran Maurya. Tulisan karya penulis Romawi Kuno seperti Livy (59 SM - 17 M) dianggap propaganda pro-Romawi yang hebat. Contoh lain adalah The War of the Irish with the Foreigners abad ke-12, oleh para Dál gCais yang menggambarkan mereka sebagai penguasa sejati Irlandia.
-Pada tahun 1863 di Jawa ditemukan sebuah prasasti peninggalan pemerintahan Kerajaan Tarumanegara yaitu Prasasti Ciaruteun yang mengungkap adanya tradisi propaganda kerajaan kuno dengan agama dengan menggunakan kultus individu terhadap Raja Purnawarman. Pada prasasti tersebut terukir pahatan stempel kaki sang raja dengan tulisan Sansekerta beraksara Pallawa yang menyatakan: "Inilah (tanda) sepasang telapak kaki yang seperti kaki Dewa Vishnu (pemelihara) ialah telapak yang mulia sang Purnnavarmmana, raja di negara Taruma, raja yang gagah berani di dunia" .
+Pada tahun 1863 di Jawa ditemukan sebuah prasasti peninggalan pemerintahan Kerajaan Tarumanegara yaitu Prasasti Ciaruteun yang mengungkap adanya tradisi propaganda kerajaan kuno dengan agama dengan menggunakan kultus individu terhadap Raja Purnawarman. Pada prasasti tersebut terukir pahatan stempel kaki sang raja dengan tulisan Sansekerta beraksara Pallawa yang menyatakan: "Inilah (tanda) sepasang telapak kaki yang seperti kaki Dewa Vishnu (pemelihara) ialah telapak yang mulia sang Purnnavarmmana, raja di negara Taruma, raja yang gagah berani di dunia".
 ## Pergeseran makna
-Pada abad ke-17 Gereja Katolik Roma mendirikan Perkumpulan Propaganda Suci ( Sacred Congregation of Propaganda ) di bawah kemimpinan Paus Gregorius XIII. Ia mengemukakan propaganda sebagai suatu hal yang harus disebarkan. Tujuan dari perkumpulan itu adalah pembentukan komisi untuk mengelola lembaga pendidikan Katolik mengenai penyebaran keyakinan. Aktivitas komisi berhenti setelah kematian Gregorius XIII. Kemudian Paus Gregorius XV pada masa jabatan pada 1621-1623, ia melakukan penyebarluasan terhadap keyakinan dari perkumpulan suci " de Propaganda Fide " yang dibentuknya berlokasi di dekat Spanyol dan Roma, tepatnya di jalan Via di Propaganda . Usaha yang dilakukan berlangsung bertahun-tahun dalam melakukan propaganda atau "pemasaran" yang menjangkau masyarakat melalui percetakan dan ahli bahasa. Beberapa hal yang dianggap memiliki kedekatan hubungan dengan propaganda adalah kesalahan informasi seperti inflasi bahasa dan penggelembungan bahasa yang disebarluaskan.
+Pada abad ke-17 Gereja Katolik Roma mendirikan Perkumpulan Propaganda Suci (Sacred Congregation of Propaganda) di bawah kemimpinan Paus Gregorius XIII. Ia mengemukakan propaganda sebagai suatu hal yang harus disebarkan. Tujuan dari perkumpulan itu adalah pembentukan komisi untuk mengelola lembaga pendidikan Katolik mengenai penyebaran keyakinan. Aktivitas komisi berhenti setelah kematian Gregorius XIII. Kemudian Paus Gregorius XV pada masa jabatan pada 1621-1623, ia melakukan penyebarluasan terhadap keyakinan dari perkumpulan suci " de Propaganda Fide " yang dibentuknya berlokasi di dekat Spanyol dan Roma, tepatnya di jalan Via di Propaganda. Usaha yang dilakukan berlangsung bertahun-tahun dalam melakukan propaganda atau "pemasaran" yang menjangkau masyarakat melalui percetakan dan ahli bahasa. Beberapa hal yang dianggap memiliki kedekatan hubungan dengan propaganda adalah kesalahan informasi seperti inflasi bahasa dan penggelembungan bahasa yang disebarluaskan.
 Pada abad ke-20 istilah propaganda menjadi berkonotasi negatif (bermakna negatif) menakutkan, karena propaganda yang dilakukan oleh kaum Nazi Jerman dengan paham Fasisme dan juga oleh Uni Soviet dalam menyebarkan doktrin komunisme. Dalam penyebarannya, gerakan propaganda politik berpidato melalui media massa yang pada saat itu dipandang suatu kegiatan kontroversial bersifat persuasif.
 ## Ruang lingkup
 ## Berdasarkan sifatnya
@@ -30,7 +30,7 @@ Propaganda hitam juga dikenal sebagai covert propaganda atau propaganda terselub
 ## Propaganda abu-abu
 Propaganda abu-abu merupakan propaganda yang asal sumbernya teridentifikasi, namun karena keberadaan dari propagandis (komunikator) yang dinilai pura-pura. Keberadaan propagandis kadang memperlihat dirinya sebagai sumber netral artinya berada dipihak lawan. Propaganda ini dilakukan oleh satu pihak disebar kepada banyak orang dengan mengandalkan media massa untuk menyebarkan informasi ataupun pesan.
 ## Propaganda horizontal
-Propaganda horizontal ( horizontal propaganda ) merupakan propaganda melalui komunikasi interpersonal dan komunikasi organisasi dibanding komunikasi massa dan biasanya digunakan oleh partai politik. Pengungkapan dalam propaganda tidak diketahui secara jelas, niat propagandis tidak langsung muncul.
+Propaganda horizontal (horizontal propaganda) merupakan propaganda melalui komunikasi interpersonal dan komunikasi organisasi dibanding komunikasi massa dan biasanya digunakan oleh partai politik. Pengungkapan dalam propaganda tidak diketahui secara jelas, niat propagandis tidak langsung muncul.
 ## Propaganda terbuka
 Propaganda terbuka merupakan propaganda yang berasal dari sumber yang disebutkan dengan jelas dan secara terbuka.
 ## Berdasarkan sistem
@@ -70,19 +70,19 @@ Teknik bandwagon adalah teknik dilakukan dengan mempropagandakan agar sukses dap
 ## Manusia biasa
 Manusia biasa adalah salah satu teknik propaganda yang berusaha mendekati dan meyakinkan seseorang bahwa idenya bagus karena mereka berasal dari rakyat.
 ## Bacaan lebih lanjut
-- Altheide, David L. & Johnson, John M. 1980. Bureaucratic Propaganda . Boston: Allyn and Bacon, Inc.
+- Altheide, David L. & Johnson, John M. 1980. Bureaucratic Propaganda. Boston: Allyn and Bacon, Inc.
 - J. A. C. Brown. 1963. Techniques of Persuasion: From Propaganda to Brainwashing Harmondsworth: Pelican
 - John H. Brown. 2006. "Two Ways of Looking at Propaganda"
-- Combs, James E. & Nimmo, Dan. 1993. The New Propaganda: The Dictatorship of Palaver in Contemporary Politics . White Plains, N.Y. Longman.
-- Robert Cole. 1996. Propaganda in Twentieth Century War and Politics ()
+- Combs, James E. & Nimmo, Dan. 1993. The New Propaganda: The Dictatorship of Palaver in Contemporary Politics. White Plains, N.Y. Longman.
+- Robert Cole. 1996. Propaganda in Twentieth Century War and Politics 
 - Robert Cole, 1998. ed. Encyclopedia of Propaganda. 3
 - Nicholas John Cull, David Culbert, and David Welch, eds. 2003. Propaganda and Mass Persuasion: A Historical Encyclopedia, 1500 to the Present
-- Cunningham, Stanley, B. 2002. The Idea of Propaganda: A Reconstruction . Westport, Conn.: Praeger.
-- Edward S. Herman & Noam Chomsky. 1988. Manufacturing Consent: The Political Economy of the Mass Media . New York: Pantheon Books.
+- Cunningham, Stanley, B. 2002. The Idea of Propaganda: A Reconstruction. Westport, Conn.: Praeger.
+- Edward S. Herman & Noam Chomsky. 1988. Manufacturing Consent: The Political Economy of the Mass Media. New York: Pantheon Books.
 - Hindery, Roderick R., 2001. Indoctrination and Self-deception or Free and Critical Thought?
 - Jowett, Garth S. dan O'Donnell, Victoria. 2006. Propaganda and Persuasion edisi ke-4. Thousand Oaks: CA: Sage
-- Nimmo, Dan. 1989. Komunikasi Politik (Komunikator, Pesan, dan Media) . Bandung: Remadja Karya.
-- Nurudin. 2008. Komunikasi Propaganda . Bandung: Remaja Rosdakarya.
-- Shoelhi, Mohammad. 2012. Propaganda dalam komunikasi internasional . Bandung: Simbiosa Rekatama Media.
+- Nimmo, Dan. 1989. Komunikasi Politik (Komunikator, Pesan, dan Media). Bandung: Remadja Karya.
+- Nurudin. 2008. Komunikasi Propaganda. Bandung: Remaja Rosdakarya.
+- Shoelhi, Mohammad. 2012. Propaganda dalam komunikasi internasional. Bandung: Simbiosa Rekatama Media.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Propaganda

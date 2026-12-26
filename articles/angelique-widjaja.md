@@ -1,16 +1,16 @@
 ---
 title: Angelique Widjaja
 category: Petenis putri Indonesia
-summary: Angelique Widjaja atau Angelique Widjaya ( ) atau lebih akrab dipanggil Angie adalah seorang petenis profesional asal Indonesia. Ia mulai mengenal tenis di usia 4 tahun di Bandung, kemudian dia berlatih di Sekolah Tenis FIKS Bandung.
-tags: petenis putri indonesia, tionghoa-indonesia, tokoh dari bandung, angelique, widjaja
+summary: Angelique Widjaja atau Angelique Widjaya atau lebih akrab dipanggil Angie adalah seorang petenis profesional asal Indonesia. Ia mulai mengenal tenis di usia 4 tahun di Bandung, kemudian dia berlatih di Sekolah Tenis FIKS Bandung.
+tags: tionghoa-indonesia, tokoh dari bandung, angelique, widjaja
 ---
 
-Angelique Widjaja atau Angelique Widjaya ( ) atau lebih akrab dipanggil Angie adalah seorang petenis profesional asal Indonesia. Ia mulai mengenal tenis di usia 4 tahun di Bandung, kemudian dia berlatih di Sekolah Tenis FIKS Bandung. Pada usia 14 tahun dia sudah mewakili Indonesia di turnamen-turnamen internasional.
+Angelique Widjaja atau Angelique Widjaya atau lebih akrab dipanggil Angie adalah seorang petenis profesional asal Indonesia. Ia mulai mengenal tenis di usia 4 tahun di Bandung, kemudian dia berlatih di Sekolah Tenis FIKS Bandung. Pada usia 14 tahun dia sudah mewakili Indonesia di turnamen-turnamen internasional.
 Putri bungsu dari lima bersaudara pasangan Rico Widjaja dan Hanita Erwin ini mencapai puncak kariernya pada tahun 2001, ketika merebut gelar Juara Wimbledon Junior bulan Juli dan juara Wismilak International di Bali bulan September. Tahun 2002 ia merebut dua gelar lagi, yakni Juara Australia Terbuka ganda junior bersama Gisela Dulko dan juara Prancis Terbuka.
 ## Karier
 Angie mulai bermain tenis pada usia empat tahun. Dia pertama kali bermain di turnamen ITF Junior pada tahun 1998 pada usia 13 tahun. Turnamen profesional pertamanya adalah sebuah turnamen di Jakarta pada bulan April 1999, ketika dia berusia 14 tahun.
 Pada tahun 2001, dia memenangkan kompetisi tunggal kejuaraan junior di Wimbledon, dia mengalahkan Dinara Safina 6–4, 0–6, 7–5. Dia menjadi orang Indonesia pertama yang memenangkan gelar di Wimbledon. Pada tahun 2002, dia memenangkan kompetisi ganda Kejuaraan Junior Australia Terbuka, berpasangan dengan Gisela Dulko. Selain itu, dia juga memenangkan kompetisi tunggal kejuaraan junior di Prancis Terbuka.
-Turnamen WTA pertama yang dia menangkan adalah Wismilak International 2001 di Bali, sebuah turnamen Tingkat III, yang dia ikuti pada usia 16 tahun dengan fasilitas wildcard . Dia adalah orang Indonesia termuda yang pernah memenangkan gelar tunggal WTA. Peringkat tunggal WTA-nya sebelum turnamen adalah No. 579, dan dengan demikian dia menjadi pemain dengan peringkat terendah yang pernah memenangkan gelar tunggal WTA.
+Turnamen WTA pertama yang dia menangkan adalah Wismilak International 2001 di Bali, sebuah turnamen Tingkat III, yang dia ikuti pada usia 16 tahun dengan fasilitas wildcard. Dia adalah orang Indonesia termuda yang pernah memenangkan gelar tunggal WTA. Peringkat tunggal WTA-nya sebelum turnamen adalah No. 579, dan dengan demikian dia menjadi pemain dengan peringkat terendah yang pernah memenangkan gelar tunggal WTA.
 Angie mewakili Indonesia pada Pesta Olahraga Asia 2002 di Busan, dia meraih medali perak di ganda putri bersama pasangannya Wynne Prakusya, dan juga medali emas di nomor beregu.
 Pada November 2002, dia meraih gelar keduanya di turnamen WTA, pada turnamen Tingkat V di Pattaya.
 Dia terus tampil baik dalam turnamen WTA hingga tahun 2003. Dia mencapai peringkat tertinggi dalam kariernya: Peringkat 55.

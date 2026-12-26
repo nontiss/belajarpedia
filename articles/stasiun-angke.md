@@ -2,10 +2,10 @@
 title: Stasiun Angke
 category: Stasiun kereta api di Jakarta
 summary: Stasiun Angke (AK) adalah stasiun kereta api kelas II yang terletak di antara perbatasan Kelurahan Jembatan Lima dan Angke, Tambora, Jakarta Barat.
-tags: stasiun kereta api di jakarta, tambora  jakarta barat, kota administrasi jakarta barat, stasiun, angke
+tags: tambora jakarta barat, kota administrasi jakarta barat, stasiun, angke
 ---
 
-Stasiun Angke (AK) adalah stasiun kereta api kelas II yang terletak di antara perbatasan Kelurahan Jembatan Lima dan Angke, Tambora, Jakarta Barat. Stasiun yang terletak pada ketinggian +3 m ini hanya melayani perjalanan layanan Commuter Line saja dengan jarak 3,3 km arah timur laut dari .
+Stasiun Angke (AK) adalah stasiun kereta api kelas II yang terletak di antara perbatasan Kelurahan Jembatan Lima dan Angke, Tambora, Jakarta Barat. Stasiun yang terletak pada ketinggian +3 m ini hanya melayani perjalanan layanan Commuter Line saja dengan jarak 3,3 km arah timur laut dari.
 Sebelum 23 Juli 2013, stasiun ini dilayani Lin Lingkar (Ekonomi dan Commuter Line) dan perjalanan kereta api lokal yang menuju ke Stasiun Rangkasbitung maupun ke Stasiun Merak, diantaranya KA Langsam, Banten Ekspres, dan Patas Merak. Untuk mengatasi kepadatan penumpang kereta api lokal di stasiun Tanah Abang, sejak 23 Juli 2013 semua perjalanan layanan kereta api komuter tidak berhenti dan melintas langsung. Dengan dihapusnya layanan kereta api Lokal yang bersinggungan dengan Commuter Line Rangkasbitung dan Commuter Line Lingkar per tanggal 1 April 2017, stasiun ini kembali melayani layanan Commuter Line.
 ## Sejarah
 Stasiun ini diresmikan oleh Staatsspoorwegen (SS) pada 2 Januari 1899, bersamaan dengan pengoperasian jalur KA Batavia—Rangkasbitung.

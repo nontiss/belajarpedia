@@ -1,11 +1,11 @@
 ---
 title: Putri Christina dari Belanda
 category: Putri Belanda
-summary: Putri Christina dari Belanda (Maria Christina; ) adalah putri bungsu (putri keempat) dari Ratu Juliana dari Belanda dan Pangeran Bernhard dari Lippe-Biesterfeld.
-tags: putri belanda, jerman-belanda, tokoh dari baarn, putri, christina
+summary: Putri Christina dari Belanda (Maria Christina) adalah putri bungsu (putri keempat) dari Ratu Juliana dari Belanda dan Pangeran Bernhard dari Lippe-Biesterfeld.
+tags: jerman-belanda, tokoh dari baarn, putri, christina
 ---
 
-Putri Christina dari Belanda (Maria Christina; ) adalah putri bungsu (putri keempat) dari Ratu Juliana dari Belanda dan Pangeran Bernhard dari Lippe-Biesterfeld.
+Putri Christina dari Belanda (Maria Christina) adalah putri bungsu (putri keempat) dari Ratu Juliana dari Belanda dan Pangeran Bernhard dari Lippe-Biesterfeld.
 ## Kelahiran
 Ia terlahir dengan nama Maria Christina (Marijke) di Istana Soestdijk, Belanda. Orang tua baptisnya adalah Winston Churchill. Ibunya mengalami gabakan selama kehamilannya dan akibatnya, Putri Christina lahir dengan keadaan nyaris buta. Akhirnya, dengan pengobatan dan perawatan secara intensif ia dapat tertolong dan dapat menjalani kehidupan dengan relatif normal. Meskipun dengan keadaan yang kurang, Putri Christina adalah seseorang yang berbakat di bidang musik dan fasih berbicara dalam beberapa bahasa. Hal ini pernah membuat kagum Presiden Prancis, René Coty saat berbincang-bincang dengannya menggunakan bahasa Prancis.
 ## Pernikahan

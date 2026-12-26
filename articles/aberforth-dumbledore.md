@@ -1,11 +1,11 @@
 ---
 title: Aberforth Dumbledore
 category: Karakter Harry Potter
-summary: Aberforth Dumbledore , adalah karakter fiksi dalam seri Harry Potter karangan J.K. Rowling. Aberforth adalah adik Albus Dumbledore.
-tags: karakter harry potter, aberforth, dumbledore
+summary: Aberforth Dumbledore, adalah karakter fiksi dalam seri Harry Potter karangan J.K. Rowling. Aberforth adalah adik Albus Dumbledore.
+tags: aberforth, dumbledore
 ---
 
-Aberforth Dumbledore , adalah karakter fiksi dalam seri Harry Potter karangan J.K. Rowling. Aberforth adalah adik Albus Dumbledore. Dia adalah anggota awal dari Orde Phoenix, dan kemungkinan masih menjadi anggota, meski tidak pernah disebutkan.
+Aberforth Dumbledore, adalah karakter fiksi dalam seri Harry Potter karangan J.K. Rowling. Aberforth adalah adik Albus Dumbledore. Dia adalah anggota awal dari Orde Phoenix, dan kemungkinan masih menjadi anggota, meski tidak pernah disebutkan.
 Aberforth disebut sekilas dalam Harry Potter and the Goblet of Fire ketika Dumbledore mengatakan pada Harry dan Hagrid bahwa Aberforth tidak peduli ketika ia dituntut karena melakukan mantra tak pantas kepada seekor kambing. Tidak banyak yang diketahui tentang dia kecuali dia agak aneh dan kemungkinan tidak bisa membaca. Jim McManus memerankan Aberforth dalam film Harry Potter and the Order of the Phoenix.
 ## Latar Belakang
 Aberforth adalah bartender Hog's Head di Hogsmeade, seperti yang diungkapkan J. K. Rowling dalam sebuah wawancara. Rowling mengungkapkan petunjuk pertama ada di Harry Potter and the Order of the Phoenix, ketika Harry melihat pelayan bar, seorang laki-laki tua dengan jenggot dan rambut beruban lebat panjang, jangkung dan kurus, yang rasanya pernah dilihatnya (sebelum itu Harry diperlihatkan foto Aberforth oleh Moody, di mana wajahnya mirip Dumbledore). Dalam Harry Potter and the Half-Blood Prince, Harry melihatnya berbicara dengan Mundungus Fletcher, yang ternyata mencoba menjual barang-barang yang dicurinya dari Grimmauld Place. Terakhir Aberforth muncul dalam pemakaman Dumbledore.

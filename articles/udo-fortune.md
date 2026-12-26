@@ -1,11 +1,11 @@
 ---
 title: Udo Fortune
 category: Pemain sepak bola Nigeria
-summary: Udo Fortune atau dikenal sebagai Ekeocha Stanley ( di Warri, Delta State, Nigeria) adalah pemain sepak bola Nigeria, yang saat ini bermain sebagai penyerang (striker) untuk One Top.
-tags: pemain sepak bola nigeria, pemain arema malang, pemain persiba bantul, fortune
+summary: Udo Fortune atau dikenal sebagai Ekeocha Stanley (di Warri, Delta State, Nigeria) adalah pemain sepak bola Nigeria, yang saat ini bermain sebagai penyerang (striker) untuk One Top.
+tags: pemain arema malang, pemain persiba bantul, fortune
 ---
 
-Udo Fortune atau dikenal sebagai Ekeocha Stanley ( di Warri, Delta State, Nigeria) adalah pemain sepak bola Nigeria, yang saat ini bermain sebagai penyerang (striker) untuk One Top.
+Udo Fortune atau dikenal sebagai Ekeocha Stanley (di Warri, Delta State, Nigeria) adalah pemain sepak bola Nigeria, yang saat ini bermain sebagai penyerang (striker) untuk One Top.
 ## Karier
 Udo memulai kariernya sebagai pemain muda untuk Jos United di Nigeria selama beberapa tahun hingga 2005. Pada tahun 2006, ia meninggalkan Nigeria ke Singapura untuk memulai karier profesionalnya.
 ## Sporting Afrique FC
@@ -30,7 +30,7 @@ Pada Januari 2013, Fortune bermain untuk Ironi Ramat HaSharon hanya 4 bulan di m
 Pada 16 Januari 2014, Fortune menandatangani kontrak dengan Persib Bandung untuk menggantikan pemain sepak bola Mali Djibril Coulibaly karena cedera, sehingga kinerja yang buruk dalam pertandingan persahabatan pra-musim. Keberuntungan itu menandatangani kontrak selama setahun.
 ## Prestasi
 ## Klub
-- Champion of Liga Indonesia Premier Division : Persiba Bantul (2010–11)
+- Champion of Liga Indonesia Premier Division: Persiba Bantul (2010–11)
 ## Individual
 - Liga Indonesia Premier Division Top Scorer: Persiba Bantul (2010–11)
 

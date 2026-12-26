@@ -2,7 +2,7 @@
 title: PL-5
 category: Peluru kendali udara ke udara
 summary: Rudal udara-ke-udara PL-5 (霹雳-5) (PL adalah singkatan dari Pi Li, "Thunderbolt" dalam Chinese, sebutan umum untuk semua rudal udara-ke-udara RRT) adalah rudal pelacak inframerah jarak pendek yang digunakan oleh para pesawat tempur Tiongkok.
-tags: peluru kendali udara ke udara, teknologi inframerah, pemandu inframerah
+tags: teknologi inframerah, pemandu inframerah
 ---
 
 Rudal udara-ke-udara PL-5 (霹雳-5) (PL adalah singkatan dari Pi Li, "Thunderbolt" dalam Chinese, sebutan umum untuk semua rudal udara-ke-udara RRT) adalah rudal pelacak inframerah jarak pendek yang digunakan oleh para pesawat tempur Tiongkok. Ini didasarkan pada teknologi AA-2 Atoll dan menyerupai AIM-9 Sidewinder. PL-5 dirancang dan dikembangkan di Pusat Pengembangan Teknologi Elektro-Optik Luoyang (EOTDC) Tiongkok, yang juga dikenal sebagai Institut 612; anggota tim desainnya termasuk Chen Jiali (陈家礼), Dong Chunfeng, Hu Rongchao (胡荣超), Huang Bin, Zhang Ming (张明), dan Zheng Zhiwei (郑志伟). Rudal ini dilaporkan diproduksi di Pabrik Mesin Hanzhong Nanfeng (juga dikenal sebagai Pabrik Rudal Udara-ke-Udara Hanzhong) milik China Aviation Industry Corporation I.

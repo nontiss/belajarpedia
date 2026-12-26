@@ -1,13 +1,13 @@
 ---
 title: The Face Shop
 category: LG Group
-summary: The Face Shop ( ) adalah produsen kosmetik yang berbasis di Korea Selatan, juga pengecer dan bisnis waralaba. Perusahaan ini merupakan anak usaha dari LG Household & Health Care milik LG Corporation.
-tags: lg group, perusahaan yang didirikan tahun 2003
+summary: The Face Shop adalah produsen kosmetik yang berbasis di Korea Selatan, juga pengecer dan bisnis waralaba. Perusahaan ini merupakan anak usaha dari LG Household & Health Care milik LG Corporation.
+tags: perusahaan yang didirikan tahun 2003
 ---
 
-The Face Shop ( ) adalah produsen kosmetik yang berbasis di Korea Selatan, juga pengecer dan bisnis waralaba. Perusahaan ini merupakan anak usaha dari LG Household & Health Care milik LG Corporation. Produknya meliputi perawatan tubuh, mandi, perawatan kulit dan make-up yang ditujukan untuk pria dan wanita. Perusahaan ini berkantor pusat di LG Gwanghwamun Building di Jongno-gu, Seoul.
+The Face Shop adalah produsen kosmetik yang berbasis di Korea Selatan, juga pengecer dan bisnis waralaba. Perusahaan ini merupakan anak usaha dari LG Household & Health Care milik LG Corporation. Produknya meliputi perawatan tubuh, mandi, perawatan kulit dan make-up yang ditujukan untuk pria dan wanita. Perusahaan ini berkantor pusat di LG Gwanghwamun Building di Jongno-gu, Seoul.
 ## Sejarah
-The Face Shop diluncurkan pada bulan Desember 2003 dengan satu toko di Myeongdong. Pemasaran perusahaan sebagian besar didasarkan pada produk alami. CEO 'TheFaceshop Co, Ltd' adalah Jeong Un-ho ( ). Membuka toko ke-100 pada bulan Juni 2004 dan menjadi perusahaan kosmetik terbesar ketiga di Korea Selatan pada bulan Desember 2005. Kemudian terus diperluas dan memasuki pasar luar negeri membuka toko ke-100 pada bulan April 2006 dan flagship store di Beijing pada Maret 2008. Ada toko di negara-negara termasuk Australia, Brunei, Kanada, China, Republik Dominika, Indonesia, Jepang, Yordania, Malaysia, Mongolia, Filipina, Singapura, Taiwan, Thailand, UEA, Amerika Serikat, Kosta Rika, dan Vietnam. Pada April 2012, ia memiliki 930 toko di 22 negara.
+The Face Shop diluncurkan pada bulan Desember 2003 dengan satu toko di Myeongdong. Pemasaran perusahaan sebagian besar didasarkan pada produk alami. CEO 'TheFaceshop Co, Ltd' adalah Jeong Un-ho. Membuka toko ke-100 pada bulan Juni 2004 dan menjadi perusahaan kosmetik terbesar ketiga di Korea Selatan pada bulan Desember 2005. Kemudian terus diperluas dan memasuki pasar luar negeri membuka toko ke-100 pada bulan April 2006 dan flagship store di Beijing pada Maret 2008. Ada toko di negara-negara termasuk Australia, Brunei, Kanada, China, Republik Dominika, Indonesia, Jepang, Yordania, Malaysia, Mongolia, Filipina, Singapura, Taiwan, Thailand, UEA, Amerika Serikat, Kosta Rika, dan Vietnam. Pada April 2012, ia memiliki 930 toko di 22 negara.
 Pada November 2009, perusahaan ini dibeli oleh LG Household & Health Care dan menjadi anak perusahaan pada Januari 2010. Pada saat akuisisi The Face Shop memiliki penjualan tahunan ₩250 miliar dengan marjin usaha sebesar 19 persen. LG membeli saham 90 persen dengan 70,2 persen dari pemegang saham terbesar, Shepherd Detachering BV, dan 19,8 persen dari 29,8 persen dari pendiri dan presiden Jung Woon-ho. Angka ini menghasilkan pembayaran total ₩350 miliar dengan ₩278,5 miliar dan ₩71,5 miliar dibayar masing-masing.
 ## Produk
 Produk The Face Shop terdiri dari makeup, perawatan kulit, tubuh dan produk rambut; seperti Hydro Splash BB Cream, Extreme Volume Mascara-Lash Stretch, Gel Eyeliner, dan Natural Sun SPF 45.

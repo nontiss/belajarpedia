@@ -2,7 +2,7 @@
 title: Es krim
 category: Es krim
 summary: Es krim merupakan sebuah makanan beku yang dibuat dari produk susu seperti krim, lalu dicampur dengan perasa dan pemanis buatan ataupun alami. Es krim didinginkan dengan diaduk sambil mengurangi suhunya untuk mencegah pembentukan es batu.
-tags: es krim, produk susu, hidangan penutup
+tags: produk susu, hidangan penutup
 ---
 
 Es krim merupakan sebuah makanan beku yang dibuat dari produk susu seperti krim, lalu dicampur dengan perasa dan pemanis buatan ataupun alami. Es krim didinginkan dengan diaduk sambil mengurangi suhunya untuk mencegah pembentukan es batu. Suhu dikurangi dengan meletakkan campuran es krim ke sebuah wadah yang dimasukkan ke dalam campuran es batu dan garam dapur. Garam membuat air cair dapat berada di bawah titik beku air murni, membuat wadah tersebut mendapat sentuhan merata dengan air dan es tersebut. Meskipun istilah es krim sering digunakan untuk merujuk ke hidangan penutup beku, tetapi sebenarnya digunakan untuk merujuk ke hidangan penutup beku yang terdiri dari lemak susu. Banyak negara, termasuk Amerika Serikat, membatasi penggunaan istilah tersebut berdasarkan kuantitas dari bahan dasar makanan tersebut. Komposisinya terdiri dari susu beku di Tiongkok pada 4500 SM.

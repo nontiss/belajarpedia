@@ -2,7 +2,7 @@
 title: Nyonya Meneer (perusahaan)
 category: Perusahaan jamu
 summary: Jamu Cap Potret Nyonya Meneer atau PT Nyonya Meneer adalah perusahaan yang memproduksi jamu tradisional Jawa yang dipelopori oleh Nyonya Meneer.
-tags: perusahaan jamu, perusahaan keluarga, perusahaan indonesia yang sudah tidak beroperasi, nyonya, meneer
+tags: perusahaan keluarga, perusahaan indonesia yang sudah tidak beroperasi, nyonya, meneer
 ---
 
 Jamu Cap Potret Nyonya Meneer atau PT Nyonya Meneer adalah perusahaan yang memproduksi jamu tradisional Jawa yang dipelopori oleh Nyonya Meneer. Ia menggunakan keahliannya mengobati berbagai penyakit dengan keahliannya meracik jamu tradisional Jawa. Produknya ini kemudian dijual dan dipasarkan.
@@ -13,7 +13,7 @@ Pada tahun 2020, PT Bhumi Empon Mustiko, sebuah perusahaan yang dibentuk dari us
 ## Sejarah perusahaan
 Ibu Meneer (Lauw Ping Nio) merupakan anak ketiga dari lima bersaudara. Ia menikah dengan Ong Bian Wan, pria asal Surabaya, dan kemudian pindah ke Semarang. Pada masa pendudukan Belanda tahun 1900an, pada masa-masa penuh keprihatinan dan sulit itu suaminya sakit keras dan berbagai upaya penyembuhan sia-sia. Ibu Meneer mencoba meramu jamu Jawa yang diajarkan orang tuanya dan suaminya sembuh. Sejak saat itu, Ibu Meneer lebih giat lagi meramu jamu Jawa untuk menolong keluarga, tetangga, kerabat maupun masyarakat sekitar yang membutuhkan. Ia mencantumkan nama dan potretnya pada kemasan jamu yang ia buat dengan maksud membina hubungan yang lebih akrab dengan masyarakat yang lebih luas. Berbekal perabotan dapur biasa, usaha keluarga ini terus memperluas penjualan ke kota-kota sekitar.
 Pada tahun 1919 atas dorongan keluarga berdirilah Jamu Cap Potret Nyonya Meneer yang kemudian menjadi cikal bakal salah satu industri jamu terbesar di Indonesia. Selain mendirikan pabrik Ny Meneer juga membuka toko di Jalan Pedamaran 92, Semarang. Perusahaan keluarga ini terus berkembang dengan bantuan anak-anaknya yang mulai besar.
-Pada tahun 1940 melalui bantuan putrinya, Nonnie ( Ong Djian Nio ), yang hijrah ke Jakarta, berdirilah cabang toko Nyonya Meneer, di Jalan Juanda, Pasar Baru, Jakarta.
+Pada tahun 1940 melalui bantuan putrinya, Nonnie (Ong Djian Nio), yang hijrah ke Jakarta, berdirilah cabang toko Nyonya Meneer, di Jalan Juanda, Pasar Baru, Jakarta.
 Di tangan Ibu dan anak, Nyonya Meneer dan Hans Ramana perusahaan berkembang pesat.
 Nyonya Meneer meninggal dunia tahun 1978, generasi kedua yaitu anaknya, Hans Ramana (Ong Han Houw), yang juga mengelola bisnis bersama ibunya meninggal terlebih dahulu pada tahun 1976. Operasional perusahaan kemudian diteruskan oleh generasi ketiga yakni kelima cucu Nyonya Meneer.
 Namun ke lima bersaudara ini kurang serasi dan perebutan kekuasaan menjadi sengketa berkelanjutan selama 1984-2000 dan sempat dibawa ke meja hijau. Begitu sengitnya pertikaian di tubuh PT Nyonya Meneer, Menaker Cosmas Batubara saat itu ikut turun tangan. Sebab, pertikaian antar keluarga sampai melibatkan ribuan pekerja perusahaan itu. Akhirnya saudara-saudara tersebut menjatuhkan pilihan untuk berpisah dan menjual bagian mereka kepada Charles Ong Saerang.
@@ -26,7 +26,7 @@ Pada tanggal 18 Januari 1984 didirikan Museum jamu Nyonya Meneer di Semarang dan
 Museum ini dibagi menjadi dua bagian di mana bagian pertama adalah pameran barang koleksi pribadi Nyonya Meneer, dan bagian kedua memamerkan produksi jamu secara tradisional.
 ## Buku
 - Pada 19 Februari 2002 diterbitkan buku, "Sejarah Usaha Nyonya Meneer" setebal 250 halaman diterbitkan oleh Grasindo (Grup Kompas Gramedia) menceritakan tentang kemelut perusahaan yang terjadi di perusahaan keluarga ini.
-- Pada 11 Agustus 2007, buku ini diterjemahkan kedalam bahasa Inggris: Family Business-A Case Study of Nyonya Meneer, One of Indonesia’s Most Successful Traditional Medicine Companies . Peluncurannya dilangsungkan bersamaan dengan perayaan HUT ke-88.
+- Pada 11 Agustus 2007, buku ini diterjemahkan kedalam bahasa Inggris: Family Business-A Case Study of Nyonya Meneer, One of Indonesia’s Most Successful Traditional Medicine Companies. Peluncurannya dilangsungkan bersamaan dengan perayaan HUT ke-88.
 ## Produk
 Pada tahun 2000, Nyonya Meneer membuat terobosan dengan mengeluarkan produk fitofarmaka bermerek Rheumaneer untuk mengobati penyakit reumatik. Fitofarmaka adalah obat-obatan dari tumbuh-tumbuhan dan lulus uji klinis. Di Indonesia hanya ada lima perusahaan yang mengeluarkan fitofarmaka, dan Nyonya Meneer satu-satunya perusahaan jamu sementara sisanya adalah perusahaan farmasi. Rheumaneer adalah jawaban Charles menanggapi dunia kedokteran terhadap khasiat jamu. Biaya untuk riset hingga menghasilkan produk menghabiskan 3 miliar rupiah dan memakan waktu delapan tahun, tetapi menjadi bukti bagaimana jamu dapat sejajar dengan obat-obatan kimia.
 Produk PT Nyonya Meneer sebagian besar merupakan produk untuk kepentingan wanita (80 persen). Terdapat 254 merek meliputi 120 macam produk berbentuk pil, kapsul, serbuk, dan cairan dan terbagi dalam tiga jenis, untuk perawatan tubuh, kecantikan, dan penyembuhan. Produk ini meliputi minuman kesehatan temulawak, Minyak Telon Si Mungil, Singkir Angin, Carang Burung, Awet Ayu, Jamu Habis Bersalin, Buste Cream, Amurat, dan Rheumaneer yang sudah uji klinis.

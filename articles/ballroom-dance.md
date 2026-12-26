@@ -2,7 +2,7 @@
 title: Ballroom dance
 category: Ballroom dance
 summary: Ballroom dance is a set of partner dances, which are enjoyed both socially and competitively around the world, mostly because of its performance and entertainment aspects.
-tags: ballroom dance, ballroom, dance
+tags: ballroom, dance
 ---
 
 Ballroom dance is a set of partner dances, which are enjoyed both socially and competitively around the world, mostly because of its performance and entertainment aspects. Ballroom dancing is also widely enjoyed on stage, film, and television.
@@ -17,7 +17,7 @@ Note that dances of the two schools that bear the same name may differ considera
 Exhibitions and social situations that feature ballroom dancing also may include additional partner dances such as Lindy Hop, Night Club Two Step, Night Club Swing, Bachata, Country Two Step, and regional (local or national) favorites that normally are not regarded as part of the ballroom family, and a number of historical dances also may be danced in ballrooms or salons. Additionally, some sources regard Sequence Dancing, in pairs or other formations, to be a style of ballroom dance.
 ## History
 ## Early modern period
-The first authoritative knowledge of the earliest ballroom dances was recorded toward the end of the 16th century, when Jehan Tabourot, under the pen name "Thoinot-Arbeau", published in 1588 his Orchésographie , a study of late 16th-century French renaissance social dance. Among the dances described were the solemn basse danse, the livelier branle, pavane, and the galliarde which Shakespeare called the "cinq pace" as it was made of five steps. In the 1840s several new dances made their appearance in the ballroom, including the polka, mazurka, and the Schottische. In the meantime a strong tendency emerged to drop all 'decorative' steps such as entrechats and ronds de jambes that had found a place in the Quadrilles and other dances.
+The first authoritative knowledge of the earliest ballroom dances was recorded toward the end of the 16th century, when Jehan Tabourot, under the pen name "Thoinot-Arbeau", published in 1588 his Orchésographie, a study of late 16th-century French renaissance social dance. Among the dances described were the solemn basse danse, the livelier branle, pavane, and the galliarde which Shakespeare called the "cinq pace" as it was made of five steps. In the 1840s several new dances made their appearance in the ballroom, including the polka, mazurka, and the Schottische. In the meantime a strong tendency emerged to drop all 'decorative' steps such as entrechats and ronds de jambes that had found a place in the Quadrilles and other dances.
 ## Early 20th century
 Modern ballroom dance has its roots early in the 20th century, when several different things happened more or less at the same time. The first was a movement away from the sequence dances towards dances where the couples moved independently. This had been pre-figured by the waltz, which had already made this transition. The second was a wave of popular music, such as jazz. Since dance is to a large extent tied to music, this led to a burst of newly invented dances. There were many dance crazes in the period 1910–1930.
 The third event was a concerted effort to transform some of the dance crazes into dances which could be taught to a wider dance public in the U.S. and Europe. Here Vernon and Irene Castle were important, and so was a generation of English dancers in the 1920s, including Josephine Bradley and Victor Silvester. These professionals analysed, codified, published, and taught a number of standard dances. It was essential, if popular dance was to flourish, for dancers to have some basic movements they could confidently perform with any partner they might meet. Here the huge Arthur Murray organisation in America, and the dance societies in England, such as the Imperial Society of Teachers of Dancing, were highly influential. Finally, much of this happened during and after a period of World War, and the effect of such a conflict in dissolving older social customs was considerable.
@@ -25,7 +25,7 @@ Later, in the 1930s, the on-screen dance pairing of Fred Astaire and Ginger Roge
 ## Competitive dancing
 Competitions, sometimes referred to as dancesport, range from world championships, regulated by the World Dance Council (WDC), to less advanced dancers at various proficiency levels. Most competitions are divided into professional and amateur, though in the USA pro-am competitions typically accompany professional competitions. The International Olympic Committee now recognizes competitive ballroom dance. It has recognized another body, the World DanceSport Federation (WDSF), as the sole representative body for dancesport in the Olympic Games.
 Ballroom dance competitions are regulated by each country in its own way. There are about 30 countries which compete regularly in international competitions. There are another 20 or so countries which have membership of the WDC and/or the WDSF, but whose dancers rarely appear in international competitions. In Britain there is the British Dance Council, which grants national and regional championship titles, such as the British Ballroom Championships, the British Sequence Championships and the United Kingdom Championships. In the United States, the member branches of the WDC (National Dance Council of America) and the WDSF (USA Dance) both grant national and regional championship titles.
-Ballroom dancing competitions in the former USSR also included the Soviet Ballroom dances, or Soviet Programme . Australian New Vogue is danced both competitively and socially. In competition, there are 15 recognized New Vogue dances, which are performed by the competitors in sequence. These dance forms are not recognized internationally, neither are the US variations such as American Smooth, and Rhythm. Such variations in dance and competition methods are attempts to meets perceived needs in the local market-place.
+Ballroom dancing competitions in the former USSR also included the Soviet Ballroom dances, or Soviet Programme. Australian New Vogue is danced both competitively and socially. In competition, there are 15 recognized New Vogue dances, which are performed by the competitors in sequence. These dance forms are not recognized internationally, neither are the US variations such as American Smooth, and Rhythm. Such variations in dance and competition methods are attempts to meets perceived needs in the local market-place.
 Internationally, the Blackpool Dance Festival, hosted annually at Blackpool, England is considered the most prestigious event a dancesport competitor can attend.
 Formation dance is another style of competitive dance recognized by the WDSF. In this style, multiple dancers (usually in couples and typically up to 16 dancers at one time) compete on the same team, moving in and out of various formations while dancing. The Blackpool Dance Festival also holds an annual event for competitive formation dancing.
 ## Elements of competition
@@ -62,9 +62,9 @@ The quickstep is an English dance and was invented in the 1920s as a combination
 ## Pasodoble
 The pasodoble originated from Spain and its dramatic bullfights. The dance is mostly performed only in competitions and rarely socially because of its many choreographic rules. The lead plays the role of the matador while the follow takes the role of the matador's cape, the bull, or even the matador. The chasse cape refers to the lead using the follow to turn them as if they are the cape, and the appel is when the lead stomps their foot to get the bull's attention. Pasodoble is performed as an International Latin dance.
 ## Spanish bolero
-The Spanish bolero was developed in the late 18th century out of the seguidilla , and its popularization is attributed to court dancers such as Sebastián Cerezo. It became one of the most popular ballroom dances of the 19th century and saw many classical adaptations. However, by the 20th century it had become old-fashioned. A Cuban music genre of the same name, bolero, which became popular in the early 20th century, is unrelated to the Spanish dance.
+The Spanish bolero was developed in the late 18th century out of the seguidilla, and its popularization is attributed to court dancers such as Sebastián Cerezo. It became one of the most popular ballroom dances of the 19th century and saw many classical adaptations. However, by the 20th century it had become old-fashioned. A Cuban music genre of the same name, bolero, which became popular in the early 20th century, is unrelated to the Spanish dance.
 ## Cuban bolero
-Although Cuban bolero was born as a form of trova , traditional singer/songwriter tradition from eastern Cuba, with no associated dance, it soon became a ballroom favorite in Cuba and all of Latin America. The dance most commonly represents the couple falling in love. Modern bolero is seen as a combination of many dances: like a slow salsa with contra-body movement of tango, patterns of rhumba, and rise and fall technique and personality of waltz and foxtrot. Bolero can be danced in a closed hold or singly and then coming back together. It is performed as an American Rhythm dance.
+Although Cuban bolero was born as a form of trova, traditional singer/songwriter tradition from eastern Cuba, with no associated dance, it soon became a ballroom favorite in Cuba and all of Latin America. The dance most commonly represents the couple falling in love. Modern bolero is seen as a combination of many dances: like a slow salsa with contra-body movement of tango, patterns of rhumba, and rise and fall technique and personality of waltz and foxtrot. Bolero can be danced in a closed hold or singly and then coming back together. It is performed as an American Rhythm dance.
 ## Samba
 Samba is the national dance of Brazil. The rhythm of samba and its name originated from the language and culture of West African slaves. In 1905, samba became known to other countries during an exhibition in Paris. In the 1940s, samba was introduced in America through Carmen Miranda. The international version of Ballroom Samba has been based on an early version of Brazilian Samba called Maxixe, but has since developed away and differs strongly from Brazilian Ballroom Samba, which is called Samba de Gafieira. International Ballroom Samba is danced with a slight bounce which is created through the bending and straightening the knee. It is performed as an International Latin dance, although most of its modern development has occurred outside Latin America.
 ## Rumba
@@ -81,55 +81,55 @@ The jive is part of the swing dance group and is a very lively variation of the 
 ## International Style competition dances
 According to World Dance Council.
 ## Standard
-Waltz :
+Waltz:
 28 bars per minute, time, also known as Slow Waltz or English Waltz depending on locality
-Tango :
+Tango:
 31 bars per minute, time
-Viennese Waltz :
+Viennese Waltz:
 58 bars per minute, time.
-On the European continent, the Viennese waltz is known simply as waltz , while the waltz is recognized as English waltz or Slow Waltz .
-Foxtrot :
+On the European continent, the Viennese waltz is known simply as waltz, while the waltz is recognized as English waltz or Slow Waltz.
+Foxtrot:
 28 bars per minute, time
-Quickstep :
+Quickstep:
 50 bars per minute, time
 ## Latin
-Cha-cha-cha :
+Cha-cha-cha:
 29 bars per minute, time
-Samba :
+Samba:
 49 bars per minute, time
-Rumba :
+Rumba:
 24 bars per minute, time
-Paso Doble :
+Paso Doble:
 60 bars per minute, time
-Jive :
+Jive:
 41 bars per minute, time
 ## American Style competition dances
 ## Smooth
-Waltz :
+Waltz:
 29–30 bars per minute.
 30–32 bars per minute for Bronze
-Tango :
+Tango:
 60 bars per minute
 30–32 bars per minute for Bronze
-Foxtrot :
+Foxtrot:
 30 bars per minute
 32–34 bars per minute for Bronze
-Viennese Waltz :
+Viennese Waltz:
 53–54 bars per minute
 54 bars per minute for Bronze
 ## Rhythm
-Cha Cha :
+Cha Cha:
 30 bars per minute
-Rumba :
+Rumba:
 30–32 bars per minute
 32–36 bars per minute for Bronze
-East Coast Swing :
+East Coast Swing:
 36 bars per minute
 34–36 bars per minute for Bronze
-Bolero :
+Bolero:
 24 bars per minute
 24–26 bars per minute for Bronze
-Mambo :
+Mambo:
 47 bars per minute
 48–51 bars per minute for Bronze
 ## Others

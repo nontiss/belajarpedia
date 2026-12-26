@@ -1,11 +1,11 @@
 ---
 title: Raden Wijaya
 category: Raja Majapahit
-summary: Raden Wijaya atau Dyah Wijaya , atau yang dikenal dengan nama regnalnya, Sri Kertarajasa Jayawardhana , adalah pendiri dan sekaligus Maharaja pertama dari Kerajaan Majapahit yang memerintah dari tahun 1293 hingga kematiannya pada tahun 1309
-tags: raja majapahit, kerajaan majapahit, kematian 1309, raden, wijaya
+summary: Raden Wijaya atau Dyah Wijaya, atau yang dikenal dengan nama regnalnya, Sri Kertarajasa Jayawardhana, adalah pendiri dan sekaligus Maharaja pertama dari Kerajaan Majapahit yang memerintah dari tahun 1293 hingga kematiannya pada tahun 1309
+tags: kerajaan majapahit, kematian 1309, raden, wijaya
 ---
 
-Raden Wijaya atau Dyah Wijaya , atau yang dikenal dengan nama regnalnya, Sri Kertarajasa Jayawardhana , adalah pendiri dan sekaligus Maharaja pertama dari Kerajaan Majapahit yang memerintah dari tahun 1293 hingga kematiannya pada tahun 1309.
+Raden Wijaya atau Dyah Wijaya, atau yang dikenal dengan nama regnalnya, Sri Kertarajasa Jayawardhana, adalah pendiri dan sekaligus Maharaja pertama dari Kerajaan Majapahit yang memerintah dari tahun 1293 hingga kematiannya pada tahun 1309.
 Menurut kakawin Nagarakretagama Dyah Wijaya adalah anak dari Dyah Lembu Tal, cucu dari Mahisa Campaka atau dikenal Narasinghamurti. Kakeknya ini, adalah anak dari Mahisa Wonga Teleng, putra dari Ken Angrok dan Ken Dedes. Ken Angrok atau Sri Ranggah Rajasa adalah pendiri Wangsa Rajasa yang kemudian menurunkan raja-raja Singhasari dan Majapahit. Naskah ini memuji Dyah Lembu Tal sebagai seorang perwira yudha yang gagah berani dan merupakan Ayah dari Raden Wijaya.
 Dari genealoginya, Wijaya juga merupakan keponakan raja Singhasari terakhir Kertanagara, Adapun Kertanagara adalah keturunan dari Anusapati, putra Ken Dedes dan Tunggul Ametung.
 Menurut Prasasti Kudadu (1294), tertulis bahwasannya Dyah Lembu Tal ayah Dyah Wijaya adalah anak dari Narasinghamurti. Menurut Prasasti Balawi (1305), Prasasti Sukamerta (1296), dan Kakawin Nagarakretagama (1365), Raden Wijaya menikah dengan empat orang putri Kertanagara, raja terakhir Kerajaan Singhasari, yaitu Tribhuwaneswari, Narendraduhita, Jayendradewi, dan Gayatri.

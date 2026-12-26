@@ -2,7 +2,7 @@
 title: Project Runway
 category: Project Runway
 summary: Project Runway adalah acara televisi realitas Amerika Serikat yang ditayangkan oleh Lifetime (sebelumnya Bravo). Diciptakan oleh Eli Holzman, acara ini berfokus pada desain mode dan dipresenteri oleh model Heidi Klum.
-tags: project runway, seri televisi amerika serikat tahun 2004, program orisinal bravo, project, runway
+tags: seri televisi amerika serikat tahun 2004, program orisinal bravo, project, runway
 ---
 
 Project Runway adalah acara televisi realitas Amerika Serikat yang ditayangkan oleh Lifetime (sebelumnya Bravo). Diciptakan oleh Eli Holzman, acara ini berfokus pada desain mode dan dipresenteri oleh model Heidi Klum. Para kontestan bersaing untuk merancang busana dengan bahan, tema, dan waktu yang terbatas. Rancangan ini kemudian dinilai, dan seorang atau lebih perancang busana dieliminasi setiap minggunya.

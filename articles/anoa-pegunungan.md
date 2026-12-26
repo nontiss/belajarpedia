@@ -1,11 +1,11 @@
 ---
 title: Anoa pegunungan
 category: Mamalia Indonesia
-summary: Anoa pegunungan ( Bubalus quarlesi ) atau anoa quarle , adalah salah satu dari dua jenis spesies anoa yang hidup di Indonesia.
-tags: mamalia indonesia, bubalus, satwa liar dilindungi di indonesia, pegunungan
+summary: Anoa pegunungan (Bubalus quarlesi) atau anoa quarle, adalah salah satu dari dua jenis spesies anoa yang hidup di Indonesia.
+tags: bubalus, satwa liar dilindungi di indonesia, pegunungan
 ---
 
-Anoa pegunungan ( Bubalus quarlesi ) atau anoa quarle , adalah salah satu dari dua jenis spesies anoa yang hidup di Indonesia. Kerabat terdekatnya adalah anoa dataran rendah, tetapi masih diperdebatkan apakah kedua spesies tersebut adalah spesies yang sama atau bukan.
+Anoa pegunungan (Bubalus quarlesi) atau anoa quarle, adalah salah satu dari dua jenis spesies anoa yang hidup di Indonesia. Kerabat terdekatnya adalah anoa dataran rendah, tetapi masih diperdebatkan apakah kedua spesies tersebut adalah spesies yang sama atau bukan.
 ## Ciri-Ciri
 Panjang dari kepala sampai kaki 122–153 cm, tinggi bahu tidak lebih dari 75 cm, panjang ekor bisa mencapai 27 cm, sedangkan berat ukuran dewasa kurang dari 150 kg. Anoa pegunungan memiliki bulu yang sangat tebal dan berwarna cokelat gelap atau hitam. Anoa jantan warnanya lebih gelap daripada anoa betina. Ekor relatif pendek. Baik jantan maupun betina memiliki tanduk yang relatif pendek, lurus, dan sudutnya mengarah kebelakang. Tanduk bisa bertumbuh hingga mencapai 15–20 cm.
 ## Reproduksi

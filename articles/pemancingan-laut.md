@@ -2,7 +2,7 @@
 title: Pemancingan laut
 category: Memancing
 summary: Memancing ikan air laut adalah kegiatan, olahraga, hobi atau salah satu cara memancing ikan di laut dan dilakukan mulai dari pinggir pantai hingga ke tengah laut dengan menggunakan bantuan alat pemancing ikan.
-tags: memancing, pemancingan
+tags: pemancingan
 ---
 
 Memancing ikan air laut adalah kegiatan, olahraga, hobi atau salah satu cara memancing ikan di laut dan dilakukan mulai dari pinggir pantai hingga ke tengah laut dengan menggunakan bantuan alat pemancing ikan.
@@ -47,7 +47,7 @@ Jika arus air laut kencang dapat terlihat pada mancing dasar oleh miringnya sena
 Kadang mata kail dapat bergeser sangat jauh atau bahkan tidak dapat menyentuh dasar laut.
 Keadaan seperti ini dapat diatasi dengan memberi pemberat yang lebih besar.
 Seperti layaknya udara, air laut bergerak dari yang bersuhu dingin menuju ke suhu yang lebih hangat.
-Pada daerah pertemuan kedua arus inilah biasanya ikan banyak berkumpul. arus yang kencang akan membuat umpan melayang dan kurang menarik minat ikan untuk memakannya dan arus yang mati akan membuat umpan jatuh ke dasar . arus sedang adalah yang diharapkan para pemancing karena umpan akan melayang layang seperti hidup sehingga membuat ikan menyukai nya.
+Pada daerah pertemuan kedua arus inilah biasanya ikan banyak berkumpul. arus yang kencang akan membuat umpan melayang dan kurang menarik minat ikan untuk memakannya dan arus yang mati akan membuat umpan jatuh ke dasar. arus sedang adalah yang diharapkan para pemancing karena umpan akan melayang layang seperti hidup sehingga membuat ikan menyukai nya.
 ## Kejernihan air laut
 Faktor kejernihan atau kekeruhan air laut juga patut diperhitungkan.
 Kadang kekeruhan air yang buruk atau banyaknya sampah dapat menyebabkan ikan berkurang.

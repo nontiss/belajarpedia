@@ -2,7 +2,7 @@
 title: Wiski Bourbon
 category: Minuman beralkohol
 summary: Bourbon adalah sebutan untuk wiski khas Amerika yang dibuat di Bourbon County, Kentucky, Amerika Serikat.
-tags: minuman beralkohol, wiski, bourbon
+tags: wiski, bourbon
 ---
 
 Bourbon adalah sebutan untuk wiski khas Amerika yang dibuat di Bourbon County, Kentucky, Amerika Serikat. Menurut hukum AS, bahan baku bourbon harus paling sedikit terdiri dari 51% jagung, dan selebihnya hingga sekitar 70% adalah gandum dan/atau rye, serta malt (jelai yang dibuat berkecambah). Setelah mengalami proses distilasi, kadar alkohol bourbon yang dihasilkan tidak boleh lebih dari satuan kadar alkohol 160 (U.S.) proof (80% etanol, 20% air), dan disimpan untuk pematangan paling sedikit selama dua tahun tetapi bukan syarat resmi untuk sekadar disebut "bourbon". Pada praktiknya, sebagian besar wiski bourbon mengalami proses pematangan dengan cara disimpan paling sedikit 4 tahun.

@@ -2,7 +2,7 @@
 title: Taman Nasional Lorentz
 category: Taman nasional di Indonesia
 summary: Taman Nasional Lorentz adalah sebuah taman nasional yang terletak di antara 3 provinsi di Pulau Papua, Indonesia yakni Papua Pegunungan, Papua Tengah dan Papua Selatan. Lahan yang ditempatinya seluas wilayah sebesar 2.505.600 hektare.
-tags: taman nasional di indonesia, taman warisan asean, papua tengah, taman, nasional
+tags: taman warisan asean, papua tengah, taman, nasional
 ---
 
 Taman Nasional Lorentz adalah sebuah taman nasional yang terletak di antara 3 provinsi di Pulau Papua, Indonesia yakni Papua Pegunungan, Papua Tengah dan Papua Selatan. Lahan yang ditempatinya seluas wilayah sebesar 2.505.600 hektare. Dalam pembagian administraif, Taman Nasional Lorent berada dalam wilayah Kabupaten Jayawijaya, Kabupaten Mimika, Kabupaten Asmat, Kabupaten Yahukimo, dan Kabupaten Puncak Jaya. Taman Nasional Lorentz juga terbagi menjadi 16 distrik. Pemerintah Indonesia menetapkan kawasannya sebagai taman nasional pada tahun 1997. UNESCO juga menetapkan Taman Nasional Lorentz sebagai warisan dunia pada tahun 1999.

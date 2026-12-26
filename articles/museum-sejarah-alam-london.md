@@ -2,10 +2,10 @@
 title: Museum Sejarah Alam, London
 category: Museum sejarah alam
 summary: Museum Sejarah Alam di London adalah museum yang memamerkan berbagai macam spesimen dari berbagai segmen sejarah alam.
-tags: museum sejarah alam, museum di london, pendirian tahun 1881 di britania raya, museum, sejarah
+tags: museum di london, pendirian tahun 1881 di britania raya, museum, sejarah
 ---
 
-Museum Sejarah Alam di London adalah museum yang memamerkan berbagai macam spesimen dari berbagai segmen sejarah alam. Museum ini merupakan salah satu dari tiga museum besar di jalan Exhibition di South Kensington , museum lainnya adalah Museum Sains dan Museum Victoria dan Albert. Bagian depan dari museum ini sebenarnya menghadap ke arah jalan Cromwell (Cromwell Road).
+Museum Sejarah Alam di London adalah museum yang memamerkan berbagai macam spesimen dari berbagai segmen sejarah alam. Museum ini merupakan salah satu dari tiga museum besar di jalan Exhibition di South Kensington, museum lainnya adalah Museum Sains dan Museum Victoria dan Albert. Bagian depan dari museum ini sebenarnya menghadap ke arah jalan Cromwell (Cromwell Road).
 Seperti museum nasional lainnya yang didanai publik di Inggris, Natural History Museum tidak memungut biaya masuk. Museum ini merupakan badan amal yang dikecualikan dan badan publik non-departemen yang disponsori oleh Departemen Kebudayaan, Media, dan Olahraga. Princess of Wales merupakan penyokong museum ini. Terdapat sekitar 850 staf di museum ini. Dua kelompok strategis terbesar adalah Kelompok Keterlibatan Publik dan Kelompok Sains.
 ## Sejarah
 ## Sejarah awal

@@ -2,7 +2,7 @@
 title: Honda CR-V
 category: Kendaraan Honda
 summary: Honda CR-V adalah sebuah SUV buatan pabrikan otomotif Jepang Honda sejak 1996. CR-V tersedia dalam penggerak roda depan dan penggerak empat roda, meskipun di beberapa negara hanya tersedia penggerak empat roda saja, seperti di Inggris dan A
-tags: kendaraan honda, suv, honda
+tags: suv, honda
 ---
 
 Honda CR-V adalah sebuah SUV buatan pabrikan otomotif Jepang Honda sejak 1996. CR-V tersedia dalam penggerak roda depan dan penggerak empat roda, meskipun di beberapa negara hanya tersedia penggerak empat roda saja, seperti di Inggris dan Australia.
@@ -10,7 +10,7 @@ __TOC__
 ## Generasi Pertama (1996-2001)
 Honda CR-V generasi pertama diproduksi dari 1996 sampai 2001. Saat itu, hanya 1 model yang tersedia dengan mesin 2.0L (tenaga maks. 126 hp (94 kW) dan torsi maks. 180 Nm).
 Honda CR-V mengalami perubahan minor tahun 1999 dengan adanya perubahan mesin. Hal itu disebabkan karena adanya kritikan pada mesinnya yang tidak cukup mumpuni tenaganya untuk membawa CR-V yang 1.500 kg. Maka, Honda membaharui mesinnya sehingga tenaganya menjadi 146 hp (109 kW)/6200 rpm dan torsi 133 lb·ft (180 N·m)/4500 rpm. Bumper depan dan belakang serta gril depan didesain ulang.
-Pada perubahan kecil di bulan Desember 1998 , diperkenalkan varian baru, "Full Mark," yang mengubah posisi ban serep dari belakang menjadi menggantung di bawah lantai.
+Pada perubahan kecil di bulan Desember 1998, diperkenalkan varian baru, "Full Mark," yang mengubah posisi ban serep dari belakang menjadi menggantung di bawah lantai.
 Honda CR-V generasi pertama mulai dipasarkan di Indonesia pada tanggal 10 Oktober 2000 dan dirakit secara lokal di pabrik Honda Prospect Motor di Jakarta Utara. Generasi ini hanya bertahan selama 1,5 tahun saja di Indonesia.
 Tiga tipe Honda CR-V generasi pertama di Indonesia, yaitu 2WD A/T, AWD M/T, dan AWD A/T. Honda menyesuaikan model yang dijual dengan menambahkan baris tempat duduk ketiga yang berhadapan, sehingga menjadi kendaraan tujuh tempat duduk untuk memanfaatkan peraturan pajak di negara tersebut. Lampu kabut belakang juga dikonfigurasi ulang sebagai lampu rem keempat dan kelima.
 ## Generasi Kedua (2002-2007)
@@ -31,7 +31,7 @@ Varian penyegaran (facelift) dari Honda CR-V untuk pasar Indonesia diluncurkan p
 Honda CR-V generasi kelima merupakan generasi terakhir Honda CR-V yang dirakit di Indonesia.
 ## Generasi keenam (2023–sekarang)
 Honda CR-V generasi keenam diperkenalkan di Amerika Serikat pada tanggal 12 Juli 2022 dan mulai dijual pada bulan September 2022. Di Indonesia, Honda CR-V generasi keenam diluncurkan di GIIAS 2023 pada tanggal 10 Agustus 2023. Untuk pasar Indonesia, mobil ini diimpor secara utuh (CBU) dari Thailand, dan tersedia dalam dua tipe yakni 1.5L Turbo dan 2.0L RS e-HEV (hibrida).
-CR-V generasi keenam lebih panjang 69 mm (2,7 inci), dengan jarak sumbu roda lebih panjang 40 mm (1,6 inci). Kursi baris kedua mendapat ruang kaki lebih luas 15 mm (0,6 inci) dan juga dapat direbahkan hingga 10,5 derajat. Mirip dengan Civic generasi kesebelas , Honda memilih kap mesin yang lebih panjang karena alasan visual dengan memindahkan pilar A ke belakang sejauh 119 mm (4,7 inci). Dasar pilar A juga telah dipindahkan sejauh 71 mm (2,8 inci) ke luar dan berada 35,6 mm (1,4 inci) lebih rendah daripada CR-V sebelumnya.
+CR-V generasi keenam lebih panjang 69 mm (2,7 inci), dengan jarak sumbu roda lebih panjang 40 mm (1,6 inci). Kursi baris kedua mendapat ruang kaki lebih luas 15 mm (0,6 inci) dan juga dapat direbahkan hingga 10,5 derajat. Mirip dengan Civic generasi kesebelas, Honda memilih kap mesin yang lebih panjang karena alasan visual dengan memindahkan pilar A ke belakang sejauh 119 mm (4,7 inci). Dasar pilar A juga telah dipindahkan sejauh 71 mm (2,8 inci) ke luar dan berada 35,6 mm (1,4 inci) lebih rendah daripada CR-V sebelumnya.
 Awalnya, model ini tidak ditawarkan di Jepang (kecuali CR-V e:FCEV dengan volume rendah sejak tahun 2024) karena penjualan model generasi kelima yang rendah, dan digantikan oleh ZR-V. Pada Oktober 2025, CR-V diperkenalkan kembali untuk pasar Jepang.
 ## Honda CR-V Diesel
 Di antara model baru dan mobil konsep yang dikenalkan Honda di Frankfurt Motor Show 2015, salah satu di antaranya Honda CR-V 2015, yang dirilis juga dalam varian mesin diesel.

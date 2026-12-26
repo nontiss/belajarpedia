@@ -1,13 +1,13 @@
 ---
 title: Calf (animal)
 category: Cattle
-summary: A calf ( : calves ) is a young domestic cow or bull. Calves are reared to become adult cattle or are slaughtered for their meat, called veal, and their hide.
-tags: cattle, vertebrate developmental biology, articles containing video clips, animal
+summary: A calf (calves) is a young domestic cow or bull. Calves are reared to become adult cattle or are slaughtered for their meat, called veal, and their hide.
+tags: vertebrate developmental biology, articles containing video clips, animal
 ---
 
-A calf ( : calves ) is a young domestic cow or bull. Calves are reared to become adult cattle or are slaughtered for their meat, called veal, and their hide.
+A calf (calves) is a young domestic cow or bull. Calves are reared to become adult cattle or are slaughtered for their meat, called veal, and their hide.
 ## Terminology
-"Calf" is the term used from birth to weaning, when it becomes known as a weaner or weaner calf , though in some areas the term "calf" may be used until the animal is a yearling. The birth of a calf is known as calving . A calf that has lost its mother is an orphan calf, also known as a poddy or poddy-calf in British. Bobby calves are young calves which are to be slaughtered for human consumption. A vealer is a calf weighing less than about which is at about eight to nine months of age. A young female calf from birth until she has had a calf of her own is called a heifer ( ). In the American Old West, a motherless or small, runty calf was sometimes referred to as a dodie .
+"Calf" is the term used from birth to weaning, when it becomes known as a weaner or weaner calf, though in some areas the term "calf" may be used until the animal is a yearling. The birth of a calf is known as calving. A calf that has lost its mother is an orphan calf, also known as a poddy or poddy-calf in British. Bobby calves are young calves which are to be slaughtered for human consumption. A vealer is a calf weighing less than about which is at about eight to nine months of age. A young female calf from birth until she has had a calf of her own is called a heifer. In the American Old West, a motherless or small, runty calf was sometimes referred to as a dodie.
 ## Early development
 Calves may be produced by natural means, or by artificial breeding using artificial insemination or embryo transfer.
 Calves are born after nine months. They usually stand within a few minutes of calving, and suckle within an hour. However, for the first few days they are not easily able to keep up with the rest of the herd, so young calves are often left hidden by their mothers, who visit them several times a day to suckle them. By a week old the calf is able to follow the mother all the time.
@@ -30,7 +30,7 @@ The uterine muscle contractions, or myometrium, facilitate the calf's progressio
 The umbilical cord breaks only after the fetus has completely exited the vulva.
 Calving is relatively slow in cows, especially first-time mothers. It can last between 30 minutes and three hours. The separation of the maternal cotyledons from the fetal cotyledons occurs slowly, allowing circulatory exchanges between the mother and calf to continue until the fetus is expelled. This explains why longer deliveries in cows do not significantly reduce the calf's chances of survival. Twin calves are often weaker and more prone to neonatal conditions such as anoxia.
 ## Dystocia
-The term "dystocia" refers to any calving that occurs with difficulty and generally requires human intervention to varying degrees, from simple traction to a cesarean section or . Dystocia can be attributed to the calf in 60% of cases, the cow in 30% of cases, and in 10% of difficult calvings, it cannot be attributed solely to one or the other.
+The term "dystocia" refers to any calving that occurs with difficulty and generally requires human intervention to varying degrees, from simple traction to a cesarean section or. Dystocia can be attributed to the calf in 60% of cases, the cow in 30% of cases, and in 10% of difficult calvings, it cannot be attributed solely to one or the other.
 ## Human intervention
 Human assistance is sometimes necessary to ensure the calving process goes smoothly. This type of intervention is not new. The act of cows giving birth is a frequent scene depicted in Egyptian art, where almost all representations show herders helping cows during calving. This highlights the importance of human intervention as early as Ancient Egypt.
 ## Traction

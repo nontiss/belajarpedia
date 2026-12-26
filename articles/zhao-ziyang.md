@@ -1,11 +1,11 @@
 ---
 title: Zhao Ziyang
 category: Marga Zhao
-summary: Zhao Ziyang (Hanzi sederhana: 赵紫阳, Hanzi tradisional: 趙紫陽, Hanyu Pinyin: Zhào Zǐyáng) 17 Oktober 1919 – 17 Januari 2005) adalah seorang politikus Republik Rakyat Tiongkok yang menjabat sebagai Sekretaris Jenderal Partai Komunis Tiongkok (19
-tags: marga zhao, perdana menteri republik rakyat tiongkok, politikus tiongkok, ziyang
+summary: Zhao Ziyang (Hanzi sederhana: 赵紫阳, Hanzi tradisional: 趙紫陽, Hanyu Pinyin: Zhào Zǐyáng) 17 Oktober 1919 – 17 Januari 2005 adalah seorang politikus Republik Rakyat Tiongkok yang menjabat sebagai Sekretaris Jenderal Partai Komunis Tiongkok 19
+tags: perdana menteri republik rakyat tiongkok, politikus tiongkok, ziyang
 ---
 
-Zhao Ziyang (Hanzi sederhana: 赵紫阳, Hanzi tradisional: 趙紫陽, Hanyu Pinyin: Zhào Zǐyáng) 17 Oktober 1919 – 17 Januari 2005) adalah seorang politikus Republik Rakyat Tiongkok yang menjabat sebagai Sekretaris Jenderal Partai Komunis Tiongkok (1987–1989), Perdana Menteri Republik Rakyat Tiongkok (1980–1987), dan Ketua Komite Tetap Kongres Rakyat Nasional (1988–1993). Ia dikenal sebagai tokoh reformis yang mendorong liberalisasi ekonomi dan pernah berusaha mengakomodasi gerakan mahasiswa Protes Lapangan Tiananmen 1989. Namun, setelah menolak dukungan penggunaan kekerasan, ia digulingkan dari jabatannya dan ditempatkan dalam tahanan rumah hingga akhir hayatnya.
+Zhao Ziyang (Hanzi sederhana: 赵紫阳, Hanzi tradisional: 趙紫陽, Hanyu Pinyin: Zhào Zǐyáng) 17 Oktober 1919 – 17 Januari 2005 adalah seorang politikus Republik Rakyat Tiongkok yang menjabat sebagai Sekretaris Jenderal Partai Komunis Tiongkok (1987–1989), Perdana Menteri Republik Rakyat Tiongkok (1980–1987), dan Ketua Komite Tetap Kongres Rakyat Nasional (1988–1993). Ia dikenal sebagai tokoh reformis yang mendorong liberalisasi ekonomi dan pernah berusaha mengakomodasi gerakan mahasiswa Protes Lapangan Tiananmen 1989. Namun, setelah menolak dukungan penggunaan kekerasan, ia digulingkan dari jabatannya dan ditempatkan dalam tahanan rumah hingga akhir hayatnya.
 Sebagai seorang pejabat berpangkat tinggi, dia adalah pemimpin reformasi yang melaksanakan perubahan pasar yang meningkatkan produksi dengan pesat dan memimpin langkah-langkah untuk mempersingkat birokrasi yang gemuk dan memerangi korupsi.
 Zhao, yang pernah disebut sebagai pengganti Deng Xiaoping, disingkirkan dari kekuasaan karena dukungannya kepada para mahasiswa pengunjuk rasa dalam demonstrasi Tiananmen 1989 dan menghabiskan 15 tahun terakhirnya dalam tahanan rumah.
 ## Karier politik

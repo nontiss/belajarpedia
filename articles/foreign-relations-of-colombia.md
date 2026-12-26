@@ -2,7 +2,7 @@
 title: Foreign relations of Colombia
 category: Foreign relations of Colombia
 summary: Colombia seeks diplomatic and commercial relations with all countries, regardless of their ideologies or political or economic systems.
-tags: foreign relations of colombia, foreign, relations, colombia
+tags: foreign, relations, colombia
 ---
 
 Colombia seeks diplomatic and commercial relations with all countries, regardless of their ideologies or political or economic systems. For this reason, the Colombian economy is quite open, relying on international trade and following guidelines given by international law.
@@ -32,7 +32,7 @@ In 2004, the EU as an entity did not offer unrestricted support for the Uribe go
 ## Africa
 ## Transnational issues
 ## Narcotics and terrorism
-By the 1990s, Colombia had become the world's leading supplier of refined cocaine and a growing source for heroin. More than 90% of the cocaine that entered in the United States in the 1990s was produced, processed, or transshipped in Colombia. The cultivation of coca dropped between 1995 and 1999 from 3,020 to , primarily in areas where government control was more active.
+By the 1990s, Colombia had become the world's leading supplier of refined cocaine and a growing source for heroin. More than 90% of the cocaine that entered in the United States in the 1990s was produced, processed, or transshipped in Colombia. The cultivation of coca dropped between 1995 and 1999 from 3,020 to, primarily in areas where government control was more active.
 Despite the death of Medellín cartel drug kingpin Pablo Escobar in 1993 and the arrests of major Cali cartel leaders in 1995 and 1996, Colombian drug cartels remain among the most sophisticated criminal organizations in the world, controlling cocaine processing, international wholesale distribution chains, and markets. In 1999 Colombian police arrested over 30 narcotraffickers, most of them extraditable, in "Operation Millennium" involving extensive international cooperation. More arrests were made in a following "Operation Millennium II."
 Colombia is engaged in a broad range of narcotics control activities. Through aerial spraying of herbicide and manual eradication, Colombia has attempted to keep coca, opium poppy, and cannabis cultivation from expanding. The government has committed itself to the eradication of all illicit crops, interdiction of drug shipments, and financial controls to prevent money laundering. Alternative development programs were introduced in 1999.
 Corruption and intimidation by traffickers complicate the drug-control efforts of the institutions of government. Colombia passed revised criminal procedures code in 1993 that permits traffickers to surrender and negotiate lenient sentences in return for cooperating with prosecutors. In December 1996 and February 1997, however, the Colombian Congress passed legislation to toughen sentencing, asset forfeiture, and money-laundering penalties.

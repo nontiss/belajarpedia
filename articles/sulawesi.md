@@ -1,19 +1,19 @@
 ---
 title: Sulawesi
 category: Sulawesi
-summary: Sulawesi ( , sulawési dengan e taling), dahulu pernah dikenal sebagai Celebes ( atau ) adalah sebuah pulau di Indonesia.
-tags: sulawesi, kepulauan sunda besar, pulau di indonesia
+summary: Sulawesi (sulawési dengan e taling), dahulu pernah dikenal sebagai Celebes (atau) adalah sebuah pulau di Indonesia.
+tags: kepulauan sunda besar, pulau di indonesia
 ---
 
-Sulawesi ( , sulawési dengan e taling), dahulu pernah dikenal sebagai Celebes ( atau ) adalah sebuah pulau di Indonesia.
+Sulawesi (sulawési dengan e taling), dahulu pernah dikenal sebagai Celebes (atau) adalah sebuah pulau di Indonesia.
 Sulawesi adalah salah satu dari empat Kepulauan Sunda Besar dan merupakan pulau terbesar kesebelas di dunia. Pulau Sulawesi terletak di sebelah timur Pulau Kalimantan, sebelah barat Kepulauan Maluku, dan sebelah selatan Mindanao dan Kepulauan Sulu, Filipina.
 Di Indonesia, hanya Pulau Sumatra, Pulau Kalimantan, dan Papua yang lebih besar luas wilayahnya serta hanya Pulau Jawa, serta Pulau Sumatra yang memiliki populasi lebih banyak dari Sulawesi.
-Bentang alam di Sulawesi mencakup empat semenanjung, yakni Semenanjung Utara, Semenanjung Timur, Semenanjung Selatan, dan Semenanjung Tenggara. Ada tiga teluk yang memisahkan semenanjung-semenanjung ini, yaitu Teluk Tomini (Teluk Gorontalo) yang membentang di wilayah perairan selatan dari Semenanjung Minahasa, Semenanjung Gorontalo, dan Semenanjung Tomini ( Tomini Bocht ), Teluk Tolo di antara Semenanjung Timur dan Tenggara, dan Teluk Bone di antara Semenanjung Selatan dan Tenggara.
+Bentang alam di Sulawesi mencakup empat semenanjung, yakni Semenanjung Utara, Semenanjung Timur, Semenanjung Selatan, dan Semenanjung Tenggara. Ada tiga teluk yang memisahkan semenanjung-semenanjung ini, yaitu Teluk Tomini (Teluk Gorontalo) yang membentang di wilayah perairan selatan dari Semenanjung Minahasa, Semenanjung Gorontalo, dan Semenanjung Tomini (Tomini Bocht), Teluk Tolo di antara Semenanjung Timur dan Tenggara, dan Teluk Bone di antara Semenanjung Selatan dan Tenggara.
 Selat Makassar membentang di sepanjang sisi barat pulau dan memisahkan pulau ini dari Kalimantan. Selain itu, Sulawesi juga terletak di antara pertemuan tiga lempeng, yakni Lempeng Eurasia, Lempeng Indo-Australia, dan Lempeng Pasifik. Hal ini menyebabkan Sulawesi memiliki struktur tektonik yang sangat kompleks.
 ## Etimologi
 Nama Sulawesi diperkirakan berasal dari kata dalam bahasa-bahasa di pulau itu yaitu kata sula yang berarti nusa (pulau) dan kata mesi yang berarti besi (logam), yang mungkin merujuk pada praktik perdagangan bijih besi hasil produksi tambang-tambang yang terdapat di sekitar Danau Matano, dekat Sorowako, Luwu Timur. Sedangkan bangsa/orang-orang Portugis yang datang sekitar abad 14–15 masehi adalah bangsa asing pertama yang menggunakan nama Celebes untuk menyebut pulau Sulawesi secara keseluruhan.
 ## Geografi
-Sulawesi menjadi pulau terbesar kesebelas di dunia dan meliputi area seluas 180.680 km 2 . Bagian tengah pulau ini bergunung-gunung dengan permukaan kasar sehingga semenanjung di Sulawesi pada dasarnya jauh satu sama lain dan lebih mudah dijangkau melalui laut daripada melalui jalan darat.
+Sulawesi menjadi pulau terbesar kesebelas di dunia dan meliputi area seluas 180.680 km 2. Bagian tengah pulau ini bergunung-gunung dengan permukaan kasar sehingga semenanjung di Sulawesi pada dasarnya jauh satu sama lain dan lebih mudah dijangkau melalui laut daripada melalui jalan darat.
 Ada tiga teluk yang membagi semenanjung-semenanjung di Sulawesi, dari utara ke selatan, yaitu
 - Teluk Tomini (Teluk Gorontalo)
 - Teluk Tolo,
@@ -79,7 +79,7 @@ ketikan TEBAL merupakan pusat pemerintahan Provinsi
 Lihat Pula Daftar kota di Indonesia menurut jumlah penduduk.
 ## Sumber daya alam
 ## Tumbuhan
-Semenjak Kebun Raya Bogor berdiri pada 1817, beberapa botanis Eropa seperti Reinwardt, Forsten, Teijsmann dan Beccari, sudah melakukan eksplorasi keanekaragaman tumbuhan di Sulawesi. Sebagian besar kolektor mengunjungi wilayah yang berdekatan dengan permukiman penduduk, seperti di sekitar Makassar, Manado dan Buton. Eksplorasi flora di Sulawesi bagian tengah dimulai pada saat Ekspedisi Sulawesi oleh Louis van Vuuren pada tahun 1912-1914. Ekspedisi ini menyisir wilayah Sulawesi bagian barat sampai ke Semenanjung Selatan , meliputi dua wilayah pegunungan Quarles , Latimojong, serta dataran tinggi Toraja. Beberapa spesies baru berhasil ditemukan pada ekspedisi ini, di antaranya :
+Semenjak Kebun Raya Bogor berdiri pada 1817, beberapa botanis Eropa seperti Reinwardt, Forsten, Teijsmann dan Beccari, sudah melakukan eksplorasi keanekaragaman tumbuhan di Sulawesi. Sebagian besar kolektor mengunjungi wilayah yang berdekatan dengan permukiman penduduk, seperti di sekitar Makassar, Manado dan Buton. Eksplorasi flora di Sulawesi bagian tengah dimulai pada saat Ekspedisi Sulawesi oleh Louis van Vuuren pada tahun 1912-1914. Ekspedisi ini menyisir wilayah Sulawesi bagian barat sampai ke Semenanjung Selatan, meliputi dua wilayah pegunungan Quarles, Latimojong, serta dataran tinggi Toraja. Beberapa spesies baru berhasil ditemukan pada ekspedisi ini, di antaranya:
 - Rhododendron vanvuurenii J.J.Sm (Ericaceae)
 - Bulbophyllum vanvuurenii J.J.Sm (Orchidaceae)
 - Dendrochilum muriculatum J.J.Sm

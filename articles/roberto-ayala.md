@@ -1,11 +1,11 @@
 ---
 title: Roberto Ayala
 category: Pemain sepak bola Argentina
-summary: Roberto Fabián Ayala ( ), dijuluki el Ratón (dalam bahasa Indonesia: "Tikus"), adalah mantan pemain sepak bola Argentina yang berposisi sebagai bek tengah.
-tags: pemain sepak bola argentina, pemain piala dunia fifa 2006, pemain a.c. milan, roberto, ayala
+summary: Roberto Fabián Ayala, dijuluki el Ratón (dalam bahasa Indonesia: "Tikus"), adalah mantan pemain sepak bola Argentina yang berposisi sebagai bek tengah.
+tags: pemain piala dunia fifa 2006, pemain a.c. milan, roberto, ayala
 ---
 
-Roberto Fabián Ayala ( ), dijuluki el Ratón (dalam bahasa Indonesia: "Tikus"), adalah mantan pemain sepak bola Argentina yang berposisi sebagai bek tengah.
+Roberto Fabián Ayala, dijuluki el Ratón (dalam bahasa Indonesia: "Tikus"), adalah mantan pemain sepak bola Argentina yang berposisi sebagai bek tengah.
 Dianggap sebagai salah satu bek tengah terbaik dari generasinya, Ayala menjadi kapten tim nasional Argentina untuk lebih dari 63 pertandingan daripada siapa pun. Ia bermain di tiga Piala Dunia dan keseluruhan membuat 115 penampilan internasional. Roberto mewarisi julukan el Ratón dari pemain Argentina di Piala Dunia 1974, Rubén Ayala, meskipun mereka tidak bersaudara.
 ## Karier sepak bola
 ## Awal karier di Argentina

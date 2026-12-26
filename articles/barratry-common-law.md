@@ -1,11 +1,11 @@
 ---
 title: Barratry (common law)
 category: Abuse of the legal system
-summary: Barratry ( , from Old French ("deceit, trickery")) is a legal term that, at common law, described a criminal offence committed by people who are overly officious in instigating or encouraging prosecution of groundless litigation, or who bri
-tags: abuse of the legal system, civil law (common law), crimes, barratry, common
+summary: Barratry (from Old French ("deceit, trickery")) is a legal term that, at common law, described a criminal offence committed by people who are overly officious in instigating or encouraging prosecution of groundless litigation, or who bri
+tags: civil law, crimes, barratry, common
 ---
 
-Barratry ( , from Old French ("deceit, trickery")) is a legal term that, at common law, described a criminal offence committed by people who are overly officious in instigating or encouraging prosecution of groundless litigation, or who bring repeated or persistent acts of litigation for the purposes of profit or harassment.
+Barratry (from Old French ("deceit, trickery")) is a legal term that, at common law, described a criminal offence committed by people who are overly officious in instigating or encouraging prosecution of groundless litigation, or who bring repeated or persistent acts of litigation for the purposes of profit or harassment.
 Although it remains a crime in some jurisdictions, barratry has frequently been abolished as being anachronistic and obsolete.
 If barratrous litigation is deemed to be for the purpose of silencing critics, it is known as a strategic lawsuit against public participation (SLAPP). Jurisdictions that otherwise have no barratry laws may have SLAPP laws.
 ## Barratry by country
@@ -16,12 +16,12 @@ The offence of being a common barrator was abolished in New South Wales by Secti
 ## Victoria
 The offence of being a common barrator was abolished in Victoria by section 2 of the Abolition of Obsolete Offences Act 1969.
 ## Canada
-In Canada, barratry, alongside all common law offences except contempt of court and contempt of Parliament, was abolished by the 1953 consolidation of the Criminal Code .
+In Canada, barratry, alongside all common law offences except contempt of court and contempt of Parliament, was abolished by the 1953 consolidation of the Criminal Code.
 ## United Kingdom
 ## England and Wales
 In England and Wales the common law offence of being a common barrator was abolished by section 13(1)(a) of the Criminal Law Act 1967.
 ## History
-Being a common barrator was an offence under the common law of England. It was classified as a misdemeanor . It consisted of "persistently stirring up quarrels in the Courts or out of them". It is uncertain whether, in the ordinary way, persons charged with commission of the offence were dealt with by indictment.
+Being a common barrator was an offence under the common law of England. It was classified as a misdemeanor. It consisted of "persistently stirring up quarrels in the Courts or out of them". It is uncertain whether, in the ordinary way, persons charged with commission of the offence were dealt with by indictment.
 In 1966, the Law Commission recommended for the offence to be abolished. It said that there had been no indictments for this offence for "many years" and that, as an indictable misdemeanor, it was "wholly obsolete".
 ## United States
 Several jurisdictions in the United States have declared barratry (in the sense of frivolous or harassing litigation) to be a crime as part of their tort reform efforts. For example, in the U.S. states of California, Oklahoma, Pennsylvania, Virginia, and Washington, barratry is a misdemeanor. In Texas, barratry is a misdemeanor on the first conviction, but a felony on subsequent convictions.

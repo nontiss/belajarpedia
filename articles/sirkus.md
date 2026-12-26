@@ -1,11 +1,11 @@
 ---
 title: Sirkus
 category: Seni pertunjukan
-summary: Sebuah sirkus adalah sekelompok orang yang berkelana untuk menghibur penonton dengan atraksi akrobat, badut, binatang terlatih, aksi trapeze , berjalan di atas tali, juggling , sepeda roda satu, dan hiburan-hiburan lainnya.
-tags: seni pertunjukan, sirkus
+summary: Sebuah sirkus adalah sekelompok orang yang berkelana untuk menghibur penonton dengan atraksi akrobat, badut, binatang terlatih, aksi trapeze, berjalan di atas tali, juggling, sepeda roda satu, dan hiburan-hiburan lainnya.
+tags: sirkus
 ---
 
-Sebuah sirkus adalah sekelompok orang yang berkelana untuk menghibur penonton dengan atraksi akrobat, badut, binatang terlatih, aksi trapeze , berjalan di atas tali, juggling , sepeda roda satu, dan hiburan-hiburan lainnya. Kata ini juga mendeskripsikan kegiatan yang mereka lakukan, yang biasanya merupakan atraksi atau aksi-aksi yang dipadukan dengan musik atau efek suara lainnya.
+Sebuah sirkus adalah sekelompok orang yang berkelana untuk menghibur penonton dengan atraksi akrobat, badut, binatang terlatih, aksi trapeze, berjalan di atas tali, juggling, sepeda roda satu, dan hiburan-hiburan lainnya. Kata ini juga mendeskripsikan kegiatan yang mereka lakukan, yang biasanya merupakan atraksi atau aksi-aksi yang dipadukan dengan musik atau efek suara lainnya.
 Sirkus tradisional biasanya beratraksi di dalam tenda besar dengan tempat duduk melingkar berbentuk oval di sekeliling ring utama. Namun atraksi sirkus modern biasanya diadakan di dalam gedung-gedung besar juga, supaya tidak tergantung cuaca. Cirque de Soleil di Las Vegas adalah contohnya.
 ## Sejarah
 Tidak ada yang tahu persis kapan sirkus pertama kali muncul. Beberapa ahli berpendapat bahwa sirkus dimulai di Pulau Kreta di Laut Mediterania, sekitar empat ribu tahun yang lalu. Anak-anak dilatih untuk beratraksi melompati banteng. Ketika banteng yang marah menerjang maju, sang akrobat memegang kedua tanduknya, lalu ia melompat melalui punggung banteng tersebut, dan mendarat dengan kedua kakinya di belakang binatang tersebut. Atraksi yang berani ini mungkin adalah pertunjukan sirkus yang pertama kalinya di dunia.

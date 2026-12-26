@@ -29,7 +29,7 @@ dimana:
 - VKT=jumlah kilometer tempuh per tahun
 - LPK = Liter per km
 - FI = GRK bahan bakar (GRK Kg/liter bahan bakar)
-Pada tabel berikut ditunjukkan besarnya Gas Rumah Kaca yang dihasilkan untuk setiap liter bahan bakar yang digunakan/dibakar :
+Pada tabel berikut ditunjukkan besarnya Gas Rumah Kaca yang dihasilkan untuk setiap liter bahan bakar yang digunakan/dibakar:
 Dengan menggunakan rumus dan data tersebut diatas. maka bila sebuah mobil dijalankan 20 000 km/ tahun dan konsumsi bahan bakarnya adalah 0,08 liter primium/km maka Emisi GRK yang dihasilkan dalam satu tahun adalah 0,08 x 20000 x 2,3 adalah sebesar 3680 kg GRK/tahun atau 3,68 Ton GRK/tahun. dan kalau menggunakan mobil yang lebih boros bahan bakar misalnya 0,13 liter/km maka gas rumah kaca yang dihasilkan untuk jarak tempuh yang sama adalah sebesar 5,98 ton GRK/tahun.
 Bila mau menghitung besarnya carbon yang emisikan ke udara dapat ditempuh perhitungan Carbon Footprint Calculator yang banyak ditemukan di Internet salah satu diantarannya yang dikeluarkan oleh WWF pada alamat:
 ## Konsumsi bahan bakar moda angkutan

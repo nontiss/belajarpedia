@@ -1,11 +1,11 @@
 ---
 title: Tjio Wie Tay
 category: Kelahiran 1927
-summary: Tjio Wie Tay ( ) atau kemudian lebih dikenal sebagai Masagung adalah pendiri Toko Gunung Agung. Ia merupakan anak keempat dari lima bersaudara pasangan Tjio Koan An dan Tjoa Poppi Nio.
-tags: kelahiran 1927, kematian 1990, tionghoa-indonesia
+summary: Tjio Wie Tay atau kemudian lebih dikenal sebagai Masagung adalah pendiri Toko Gunung Agung. Ia merupakan anak keempat dari lima bersaudara pasangan Tjio Koan An dan Tjoa Poppi Nio.
+tags: kematian 1990, tionghoa-indonesia
 ---
 
-Tjio Wie Tay ( ) atau kemudian lebih dikenal sebagai Masagung adalah pendiri Toko Gunung Agung. Ia merupakan anak keempat dari lima bersaudara pasangan Tjio Koan An dan Tjoa Poppi Nio. Ayahnya seorang ahli listrik tamatan Belanda, sedangkan kakeknya seorang pedagang ternama di kawasan Pasar Baru, Bogor.
+Tjio Wie Tay atau kemudian lebih dikenal sebagai Masagung adalah pendiri Toko Gunung Agung. Ia merupakan anak keempat dari lima bersaudara pasangan Tjio Koan An dan Tjoa Poppi Nio. Ayahnya seorang ahli listrik tamatan Belanda, sedangkan kakeknya seorang pedagang ternama di kawasan Pasar Baru, Bogor.
 ## Kehidupan awal
 Tjio Wie Tay menjadi anak yatim ketika dia masih berusia empat tahun, sejak saat itu kehidupan ekonomi keluarga mereka menjadi sangat sulit. Wie Tay tumbuh sebagai anak nakal yang suka berkelahi. Ia juga punya kebiasaan "suka mencuri" buku-buku pelajaran kakak-kakaknya untuk dijual di pasar Senen guna mendapatkan uang saku. Karena kenakalan ini, ia tidak bisa menyelesaikan sekolah, meski sudah dikirim sampai ke Bogor dan sempat masuk di dua sekolah berbeda.
 Namun justru karena kenakalannya, Wie Tay tumbuh sebagai anak pemberani. Ia tidak takut berkenalan dengan siapa saja, termasuk dengan tentara Jepang yang kala itu mulai masuk ke Banten. Bahkan dari tentara Jepang, ia mendapatkan satu sepeda. Modal keberanian inilah yang kemudian dia bawa masuk ke dalam dunia bisnis, dan tidak bisa dimungkiri, menjadi salah satu senjata andalannya dalam menggerakkan roda bisnisnya.

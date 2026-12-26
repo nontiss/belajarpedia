@@ -2,7 +2,7 @@
 title: Kartu Jakarta Sehat
 category: Jaminan kesehatan
 summary: Kartu Jakarta Sehat (KJS) adalah suatu program Jaminan Pemeliharaan Kesehatan yang diberikan oleh Pemerintah Provinsi DKI Jakarta melalui UP. Jamkesda Dinas Kesehatan Provinsi DKI Jakarta kepada masyarakat dalam bentuk bantuan pengobatan.
-tags: jaminan kesehatan, jaminan sosial, jakarta, kartu, sehat
+tags: jaminan sosial, jakarta, kartu, sehat
 ---
 
 Kartu Jakarta Sehat (KJS) adalah suatu program Jaminan Pemeliharaan Kesehatan yang diberikan oleh Pemerintah Provinsi DKI Jakarta melalui UP. Jamkesda Dinas Kesehatan Provinsi DKI Jakarta kepada masyarakat dalam bentuk bantuan pengobatan. Program ini dicanangkan oleh duet Gubernur dan Wakil Gubernur Provinsi DKI Jakarta, Joko Widodo dan Basuki Tjahaja Purnama, sejak Oktober 2012.

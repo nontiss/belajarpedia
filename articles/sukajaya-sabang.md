@@ -1,13 +1,13 @@
 ---
 title: Sukajaya, Sabang
 category: Ensiklopedia
-summary: Sukajaya adalah sebuah kecamatan di Kota Sabang, Provinsi Aceh, Indonesia. Wilayahnya terletak di Pulau Weh seluas 80 km 2 . Kecamatan Sukajaya dibentuk tahun 1979 dengan 10 gampong (desa). Wilayahnya dikelompokkan menjadi 4 mukim.
+summary: Sukajaya adalah sebuah kecamatan di Kota Sabang, Provinsi Aceh, Indonesia. Wilayahnya terletak di Pulau Weh seluas 80 km 2. Kecamatan Sukajaya dibentuk tahun 1979 dengan 10 gampong (desa). Wilayahnya dikelompokkan menjadi 4 mukim.
 tags: sukajaya, sabang
 ---
 
-Sukajaya adalah sebuah kecamatan di Kota Sabang, Provinsi Aceh, Indonesia. Wilayahnya terletak di Pulau Weh seluas 80 km 2 . Kecamatan Sukajaya dibentuk tahun 1979 dengan 10 gampong (desa). Wilayahnya dikelompokkan menjadi 4 mukim. Pada tahun 2015, jumlah penduduk di Kecamatan Sukajaya mencapai 16.831 jiwa. Penduduk di Kecamatan Sukajaya terdiri dari beragam kelompok etnis. Bahasa yang dipertuturkan antara lain bahasa Aceh dan bahasa Jawa. Pekerjaan penduduk meliputi bidang pertanian, perikanan dan industri. Di Kecamatan Sukajaya terdapat kawasan perlindungan hutan bakau dan laut. Selain itu, wilayah Kecamatan Sukajaya merupakan kawasan wisata khususnya pantai dan permandian air panas. Di Kecamatan Sukajaya terdapat fasilitas umum berupa Bandar Udara Maimun Saleh. Ada pula objek wisata sejarah seperti Masjid Babuttaqwa. Kecamatan Sukajaya rawan mengalami bencana alam, khususnya erosi dan tsunami.
+Sukajaya adalah sebuah kecamatan di Kota Sabang, Provinsi Aceh, Indonesia. Wilayahnya terletak di Pulau Weh seluas 80 km 2. Kecamatan Sukajaya dibentuk tahun 1979 dengan 10 gampong (desa). Wilayahnya dikelompokkan menjadi 4 mukim. Pada tahun 2015, jumlah penduduk di Kecamatan Sukajaya mencapai 16.831 jiwa. Penduduk di Kecamatan Sukajaya terdiri dari beragam kelompok etnis. Bahasa yang dipertuturkan antara lain bahasa Aceh dan bahasa Jawa. Pekerjaan penduduk meliputi bidang pertanian, perikanan dan industri. Di Kecamatan Sukajaya terdapat kawasan perlindungan hutan bakau dan laut. Selain itu, wilayah Kecamatan Sukajaya merupakan kawasan wisata khususnya pantai dan permandian air panas. Di Kecamatan Sukajaya terdapat fasilitas umum berupa Bandar Udara Maimun Saleh. Ada pula objek wisata sejarah seperti Masjid Babuttaqwa. Kecamatan Sukajaya rawan mengalami bencana alam, khususnya erosi dan tsunami.
 ## Pembagian administrasi wilayah
-Kecamatan Sukajaya merupakan salah satu dari dua kecamatan di Kota Sabang. Luas wilayahnya adalah 80 km 2 . Wilayah Kecamatan Sukajaya berada di Pulau Weh.
+Kecamatan Sukajaya merupakan salah satu dari dua kecamatan di Kota Sabang. Luas wilayahnya adalah 80 km 2. Wilayah Kecamatan Sukajaya berada di Pulau Weh.
 Pembentukan Kecamatan Sukajaya ditetapkan dalam Pasal 1 Peraturan Pemerintah Republik Indonesia Nomor 20 Tahun 1979 tentang Pembentukan Kecamatan-Kecamatan Sukakarya dan Sukajaya di Wilayah Kotamadya Tingkat II Sabang. Tujuan pembentukannya untuk pembinaan wilayah di Kotamadya Daerah Tingkat II Sabang. Wilayah Kecamatan Sukajaya kemudian ditetapkan terbagi menjadi 10 desa. Desa-desa ini disebut sebagai gampong.
 Kesepuluh gampong di Kecamatan Sukajaya dikelompokkan dalam 4 mukim, yaitu Mukim Ie Meulee, Mukim Cot Ba'U, Mukim Balohan dan Mukim Paya. Mukim Ie Meulee meliputi Desa Ie Meulee, Desa Ujoeng Kareung, dan Desa Anoe Itam. Mukim Cot Ba'U meliputi Desa Cot Ba'U dan Desa Cot Abeuk. Mukim Balohan meliputi Desa Balohan dan Desa Jaboi. Mukim Paya meliputi Desa Paya, Desa Keuneukai, dan Desa Beurawang. Ibu kota Kecamatan Sukajaya ditetapkan di Desa Balohan.
 ## Desa Anoi Itam
@@ -26,7 +26,7 @@ Wilayah Kecamatan Sukajaya memiliki kerawanan bencana akibat erosi yang tinggi. 
 Kawasan rawan bencana tsunami di Kecamatan Sukajaya seluas 134,29 Ha. Desa-desa yang rawan mengalami bencana tsunami meliputi Desa Ie Meulee, Desa Ujoeng Kareung, Desa Anoe Itam, Desa Balohan, Desa Jaboi, Desa Beurawang, Desa Keuneukai, dan Desa Paya.
 ## Kependudukan
 ## Jumlah penduduk
-Pada tahun 2015, jumlah penduduk di Kecamatan Sukajaya sebanyak 16.831 jiwa. Kepadatan penduduknya adalah 277 jiwa/km 2 . Penduduk di Kecamatan Sukajaya berasal dari beragam kelompok etnis.
+Pada tahun 2015, jumlah penduduk di Kecamatan Sukajaya sebanyak 16.831 jiwa. Kepadatan penduduknya adalah 277 jiwa/km 2. Penduduk di Kecamatan Sukajaya berasal dari beragam kelompok etnis.
 ## Mata pencaharian
 ## Pertanian
 Kecamatan Sukajaya merupakan wilayah produksi salak terluas di Provinsi Aceh. Areal pertanian utamanya di Desa Balohan.

@@ -2,7 +2,7 @@
 title: Watang Sawitto, Pinrang
 category: Ibu kota kabupaten di Sulawesi Selatan
 summary: Watang Sawitto adalah sebuah kecamatan yang berada di Kabupaten Pinrang, provinsi Sulawesi Selatan, Indonesia. Kecamatan ini juga merupakan ibukota dari Kabupaten Pinrang. Luas wilayahnya adalah 58,97 km 2 yang terbagi menjadi 8 Kelurahan.
-tags: ibu kota kabupaten di sulawesi selatan, watang, sawitto, pinrang
+tags: watang, sawitto, pinrang
 ---
 
 Watang Sawitto adalah sebuah kecamatan yang berada di Kabupaten Pinrang, provinsi Sulawesi Selatan, Indonesia. Kecamatan ini juga merupakan ibukota dari Kabupaten Pinrang. Luas wilayahnya adalah 58,97 km 2 yang terbagi menjadi 8 Kelurahan. Pada tahun 2025, tercatat jumlah penduduk Kecamatan Watang Sawitto sebanyak 60.595 jiwa. Sementara kepadatan penduduknya pada tahun 2025 adalah 1.027,56 jiwa/km2.
@@ -12,7 +12,7 @@ Kecamatan Watang Sawitto merupakan salah satu dari tujuh kecamatan pertama sejak
 Seiring dengan perkembangan waktu sejak masa pembentukan kecamatan-kecamatan di Kabupaten Pinrang, Watang Sawitto mengalami pemekaran wilayah administratif kecamatan dan terbagi menjadi dua hasil wilayah kecamatan yaitu Kecamatan Paleteang dan Kecamatan Tiroang.
 ## Pemerintahan
 ## Geografi
-Kecamatan Watang Sawitto merupakan salah satu kecamatan dalam wilayah Kabupaten Pinrang. Luas wilayahnya adalah 58,97 km 2 yang setara dengan 3,01% dari luas wilayah Kabupaten Pinrang. Watang Sawitto meliputi 8 kelurahan dengan Kelurahan Siparappe sebagai wilayah kelurahan terluas dan Kelurahan Maccorawalie sebagai ibukota Kecamatan . Kecamatan Watang Sawitto merupakan ibu kota dan pusat dari Kabupaten Pinrang.
+Kecamatan Watang Sawitto merupakan salah satu kecamatan dalam wilayah Kabupaten Pinrang. Luas wilayahnya adalah 58,97 km 2 yang setara dengan 3,01% dari luas wilayah Kabupaten Pinrang. Watang Sawitto meliputi 8 kelurahan dengan Kelurahan Siparappe sebagai wilayah kelurahan terluas dan Kelurahan Maccorawalie sebagai ibukota Kecamatan. Kecamatan Watang Sawitto merupakan ibu kota dan pusat dari Kabupaten Pinrang.
 ## Jumlah penduduk
 Jumlah penduduk di Kecamatan Watang Sawitto tercatat sebanyak 60.595 jiwa pada tahun 2025. Jumlah tersebut merupakan yang terbanyak dibandingkan dengan kecamatan lain di Kabupaten Pinrang dengan kepadatan 1.027,56 jiwa/km2. Penduduk terbanyak berada di Kelurahan Maccorawalie dengan 14.411 jiwa, sedangkan kepadatan tertinggi berada di Kelurahan Jaya yaitu 7.742,62/km2
 ## Keyakinan

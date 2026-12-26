@@ -7,7 +7,7 @@ tags: penulis, tokoh amerika, david, schwartz
 
 David J. Schwartz adalah seorang penulis dan motivator dari Amerika Serikat. Bukunya yang berjudul The Magic of Thinking Big terbit pada tahun 1959. Dia merupakan seorang profesor pemasaran, ketua departemen, dan Ketua Keuangan Konsumen di Georgia State University.
 ## The Magic of Thinking Big
-Buku The Magic of Thinking Big sudah diterjemahkan ke dalam bahasa Indonesia dengan judul Berpikir dan Berjiwa Besar . Berikut ini beberapa kutipannya:
+Buku The Magic of Thinking Big sudah diterjemahkan ke dalam bahasa Indonesia dengan judul Berpikir dan Berjiwa Besar. Berikut ini beberapa kutipannya:
 1. Ukuran penting atas kosakata seseorang bukanlah jumlah suku kata di dalam kata-kata yang ia gunakan. Sesungguhnya, satu-satunya hal yang penting mengenai kosakata adalah efek yang ditimbulkan kata dan frase yang disampaikannya atas cara berpikirnya sendiri.
 2. Pemikir besar adalah ahli dalam menciptakan gambaran yang positif, memandang ke depan, optimistis baik di dalam pikiran mereka sendiri maupun pikiran orang lain.
 3. Cara berpikir kecil mengenai hal-hal yang tidak penting akan menyakiti anda. Berpikirlah besar maka tak satu pun hal-hal kecil yang dapat menahan anda. Berpikir kecil mengenai hal yang tidak penting bisa jadi pertanda orang yang picik.

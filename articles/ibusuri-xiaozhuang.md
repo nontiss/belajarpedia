@@ -2,7 +2,7 @@
 title: Ibusuri Xiaozhuang
 category: Ibu Suri Dinasti Qing
 summary: Ibusuri Xiaozhuang (Hanzi: 孝庄文皇后, 28 Maret 1613-27 Januari 1688), secara resmi Ibu Suri Zhaosheng adalah selir dari Huang Taiji, pendiri Dinasti Qing. Ia adalah salah satu figur yang berpengaruh pada masa awal berdirinya dinasti itu.
-tags: ibu suri dinasti qing, ibusuri, xiaozhuang
+tags: ibusuri, xiaozhuang
 ---
 
 Ibusuri Xiaozhuang (Hanzi: 孝庄文皇后, 28 Maret 1613-27 Januari 1688), secara resmi Ibu Suri Zhaosheng adalah selir dari Huang Taiji, pendiri Dinasti Qing. Ia adalah salah satu figur yang berpengaruh pada masa awal berdirinya dinasti itu. Ia menjadi wali atas putranya, Kaisar Shunzhi dan cucunya, Kaisar Kangxi, yang naik tahta pada usia dini. Kedua kaisar itu dibantunya dalam mengurus pemerintahan hingga dewasa dan menjadi penguasa yang mandiri. Dalam sejarah Tiongkok, Ibusuri Xiaozhuang adalah salah satu tokoh wanita yang dihormati karena kebijaksanaan dan kepiawaiannya dalam politik.

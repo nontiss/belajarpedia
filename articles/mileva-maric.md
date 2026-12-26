@@ -2,7 +2,7 @@
 title: Mileva Maric
 category: Albert Einstein
 summary: Mileva Marić (19 Desember 1875 – 4 Agustus 1948; Serbian Cyrillic: Милева Марић) adalah istri pertama dari tokoh fisika terbesar abad ke-20, Albert Einstein yang menikah antara tahun 1903 sampai 1919.
-tags: albert einstein, matematikawan serbia, mileva, maric
+tags: matematikawan serbia, mileva, maric
 ---
 
 Mileva Marić (19 Desember 1875 – 4 Agustus 1948; Serbian Cyrillic: Милева Марић) adalah istri pertama dari tokoh fisika terbesar abad ke-20, Albert Einstein yang menikah antara tahun 1903 sampai 1919. Mileva berasal dari Serbia dan bersama Einstein dikaruniai 3 orang anak, yaitu Lieserl Einstein yang meninggal dunia sewaktu masih bayi, Hans Albert Einstein, dan Eduard Einstein. Mileva adalah seorang matematikawan Serbia yang pertama kali bertemu dan menjadi teman akrab Einstein sewaktu masih kuliah di ETH Zurich, negara Swiss.

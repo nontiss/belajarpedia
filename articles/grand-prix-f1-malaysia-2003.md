@@ -2,7 +2,7 @@
 title: Grand Prix F1 Malaysia 2003
 category: Grand Prix Malaysia
 summary: Grand Prix F1 Malaysia 2003 merupakan balapan Formula 1 pada 20 Maret 2003 di Sepang International Circuit. Di lomba kali ini Kimi Raikkonen sukses meraih kemenangan balapan F1 perdananya.
-tags: grand prix malaysia, grand prix f1 2003, grand, malaysia
+tags: grand prix f1 2003, grand, malaysia
 ---
 
 Grand Prix F1 Malaysia 2003 merupakan balapan Formula 1 pada 20 Maret 2003 di Sepang International Circuit. Di lomba kali ini Kimi Raikkonen sukses meraih kemenangan balapan F1 perdananya.

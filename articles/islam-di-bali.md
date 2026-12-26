@@ -2,7 +2,7 @@
 title: Islam di Bali
 category: Islam di Bali
 summary: Islam di Bali adalah agama minoritas yang dianut oleh 434.941 jiwa atau 10,10% dari 4.304.574 jiwa penduduk Bali. Konsentrasi terbesar umat Islam di Bali terdapat di Kota Denpasar dengan jumlah 147.400 ribu jiwa lebih.
-tags: islam di bali, islam di indonesia menurut provinsi, agama di bali, islam
+tags: islam di indonesia menurut provinsi, agama di bali, islam
 ---
 
 Islam di Bali adalah agama minoritas yang dianut oleh 434.941 jiwa atau 10,10% dari 4.304.574 jiwa penduduk Bali. Konsentrasi terbesar umat Islam di Bali terdapat di Kota Denpasar dengan jumlah 147.400 ribu jiwa lebih.

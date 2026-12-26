@@ -2,7 +2,7 @@
 title: Kepulauan Aru
 category: Kepulauan di Indonesia
 summary: Kepulauan Aru adalah sebuah kepulauan yang terletak di perbatasan bagian tenggara Indonesia. Secara administratif, Kepulauan Aru merupakan bagian dari Kabupaten Kepulauan Aru, Provinsi Maluku.
-tags: kepulauan di indonesia, kepulauan
+tags: kepulauan
 ---
 
 Kepulauan Aru adalah sebuah kepulauan yang terletak di perbatasan bagian tenggara Indonesia. Secara administratif, Kepulauan Aru merupakan bagian dari Kabupaten Kepulauan Aru, Provinsi Maluku. Nama Kepulauan Aru mulai dikenal dalam peta-peta buatan orang Portugis pada abad ke-16 M.

@@ -1,20 +1,20 @@
 ---
 title: Ali bin Abdurrahman Alhabsyi
 category: Ulama Indonesia
-summary: Ali bin Abdurrahman Alhabsyi , atau dikenal dengan nama Ali Kwitang ( ) adalah salah seorang tokoh penyiar agama Islam terdepan di Jakarta pada abad 20.
-tags: ulama indonesia, arab-indonesia, kelahiran 1870, abdurrahman, alhabsyi
+summary: Ali bin Abdurrahman Alhabsyi, atau dikenal dengan nama Ali Kwitang adalah salah seorang tokoh penyiar agama Islam terdepan di Jakarta pada abad 20.
+tags: arab-indonesia, kelahiran 1870, abdurrahman, alhabsyi
 ---
 
-Ali bin Abdurrahman Alhabsyi , atau dikenal dengan nama Ali Kwitang ( ) adalah salah seorang tokoh penyiar agama Islam terdepan di Jakarta pada abad 20. Ia juga pendiri dan pimpinan pertama pengajian Majelis Taklim Kwitang yang merupakan satu cikal-bakal organisasi-organisasi keagamaan lainnya di Jakarta. Ia juga mendapatkan 2 lencana penghargaan dari pemerintah Hindia Belanda sebagai penghargaan atas jasa-jasanya bagi kerajaan Belanda.
+Ali bin Abdurrahman Alhabsyi, atau dikenal dengan nama Ali Kwitang adalah salah seorang tokoh penyiar agama Islam terdepan di Jakarta pada abad 20. Ia juga pendiri dan pimpinan pertama pengajian Majelis Taklim Kwitang yang merupakan satu cikal-bakal organisasi-organisasi keagamaan lainnya di Jakarta. Ia juga mendapatkan 2 lencana penghargaan dari pemerintah Hindia Belanda sebagai penghargaan atas jasa-jasanya bagi kerajaan Belanda.
 ## Riwayat Hidup
 ## Masa Kecil
-Ia dilahirkan di daerah Kwitang, Batavia ( ) bertepatan dengan tanggal hijriah 20 Jumadil Awwal 1286 H dari pasangan Abdurrahman bin Abdullah Alhabsyi dan Salmah. Ayahnya adalah seorang keturunan arab-yaman yang dianggap masyarakat sebagai seorang habib, sementara ibunya adalah seorang wanita sholehah puteri seorang ulama Betawi dari Kampung Melayu, Jatinegara, Jakarta Timur. . Ayahnya meninggal dunia saat Ali dalam usia kecil.
+Ia dilahirkan di daerah Kwitang, Batavia bertepatan dengan tanggal hijriah 20 Jumadil Awwal 1286 H dari pasangan Abdurrahman bin Abdullah Alhabsyi dan Salmah. Ayahnya adalah seorang keturunan arab-yaman yang dianggap masyarakat sebagai seorang habib, sementara ibunya adalah seorang wanita sholehah puteri seorang ulama Betawi dari Kampung Melayu, Jatinegara, Jakarta Timur.. Ayahnya meninggal dunia saat Ali dalam usia kecil.
 Ketika usianya mencapai sekitar 11 tahun, ia berangkat ke Hadramaut untuk belajar agama. Tempat pertama yang ditujunya ialah ke rubath ‘Abdur Rahman bin ‘Alwi al-’Aydrus. Di sana ia menekuni belajar dengan para ulamanya, antara yang menjadi gurunya ialah Shohibul Maulid (Pemilik/Penulis Maulid Simtud durror) ‘Ali bin Muhammad al-Habsyi, Hasan bin Ahmad al-’Aydrus, Zain bin ‘Alwi Ba’Abud, Ahmad bin Hasan al-’Aththas dan Syaikh Hasan bin ‘Awadh. Ali bin Abdurrahman Alhabsyi
 juga berkesempatan ke al-Haramain dan meneguk ilmu daripada ulama di sana, antara gurunya di sana adalah Muhammad bin Husain al-Habsyi, Sayyid Abu Bakar al-Bakri Syatha ad-Dimyati, (pengarang I’aanathuth Thoolibiin yang masyhur) Syaikh Muhammad Said Babsail, Syaikh ‘Umar Hamdan.
 ## Masa Muda dan Tua
 Ali menunaikan haji 3 kali. Pertama tahun 1311 H/1894 M pada masa Kerajaan Hijaz Syarif Aun, kedua tahun 1343 H/1925 M pada masa kerajaan Hijaz Syarif Husein, dan ketiga tahun 1354 H/1936 M pada masa Kerajaan Arab Saudi Ibnu Saud dan pergi ke Madinah 2 kali.
 Ia mulai melaksanakan maulid akhir Kamis bulan Rabiul Awwal setelah wafatnya Muhammad bin Idrus Al-Habsyi sejak tahun 1338 H/1920 M sampai 1355 H/1937 M di madrasah Jamiat Kheir.
-Dalam rangka memantapkan tugas dakwahnya, Ali membangun Masjid Al-Riyadh tahun 1940-an di Kwitang serta di samping masjid tersebut didirikannya sebuah madrasah yang diberi nama Madrasah Unwanul Falah . Tanah yang digunakan untuk membangun masjid tersebut merupakan wakaf yang sebagian diberikan oleh seorang betawi bernama Haji Jaelani (Mad Jaelani) asal Kwitang. Banyak ulama betawi atau Jakarta yang pernah menjadi muridnya atau pernah belajar di madrasah yang didirikannya.
+Dalam rangka memantapkan tugas dakwahnya, Ali membangun Masjid Al-Riyadh tahun 1940-an di Kwitang serta di samping masjid tersebut didirikannya sebuah madrasah yang diberi nama Madrasah Unwanul Falah. Tanah yang digunakan untuk membangun masjid tersebut merupakan wakaf yang sebagian diberikan oleh seorang betawi bernama Haji Jaelani (Mad Jaelani) asal Kwitang. Banyak ulama betawi atau Jakarta yang pernah menjadi muridnya atau pernah belajar di madrasah yang didirikannya.
 Saat meninggalnya Ali, stasiun penyiaran TV satu-satunya Indonesia saat itu, TVRI, menyiarkan berita wafatnya.
 Salim bin Jindan membaiat putera Ali yang bernama Muhammad untuk meneruskan perjuangan keagamaan yang dilakukan ayahnya.
 Putera sulungnya yang bernama Abdurrahman mengawini seorang wanita keturunan belanda bernama Maria Van Engels yang lalu masuk islam dan mengubah namanya menjadi mariam. Artis Indonesia, Zee Zee Shahab adalah merupakan salah satu cucu buyut dari hasil pernikahan Abdurrahman dengan Maria Van Engels ini.

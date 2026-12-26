@@ -2,7 +2,7 @@
 title: Bhismaparwa
 category: Kitab Mahabharata
 summary: Bhismaparwa konon merupakan bagian terpenting Mahabharata karena kitab keenam ini mengandung kitab Bhagawad Gita.
-tags: kitab mahabharata, bhismaparwa
+tags: bhismaparwa
 ---
 
 Bhismaparwa konon merupakan bagian terpenting Mahabharata karena kitab keenam ini mengandung kitab Bhagawad Gita. Dalam Bhismaparwa dikisahkan bagaimana kedua pasukan, pasukan Korawa dan pasukan Pandawa berhadapan satu sama lain sebelum Bharatayuddha dimulai. Lalu sang Arjuna dan kusirnya sang Kresna berada di antara kedua pasukan. Arjuna pun bisa melihat bala tentara Korawa dan para Pandawa, sepupunya sendiri. Iapun menjadi sedih karena harus memerangi mereka. Walaupun mereka jahat, tetapi Arjuna teringat bagaimana mereka pernah dididik bersama-sama sewaktu kecil dan sekarang berhadapan satu sama lain sebagai musuh. Lalu Kresna memberi Arjuna sebuah wejangan. Wejangannya ini disebut dengan nama Bhagawad Gita atau "Gita Sang Bagawan", artinya adalah nyanyian seorang suci.
@@ -51,6 +51,6 @@ Kresna tidak menjawab setelah mendengar kata-kata Arjuna, tetapi dengan menahan 
 Para Pandawa tidak mengetahui bagaimana cara mengalahkan Bisma. Pada malam harinya, Pandawa menyusup ke dalam kemah Bisma. Bisma menyambutnya dengan doa restu. Pandawa menjelaskan maksud kedatangannya, yaitu mencari cara untuk mengalahkan Bisma. Kemudian Bisma membeberkan hal-hal yang membuatnya tidak tega untuk berperang. Setelah mendengar penjelasan Bisma, Arjuna berdiskusi dengan Kresna. Ia merasa tidak tega untuk mengakhiri riwayat kakeknya. Kemudian Kresna mencoba menyadarkan Arjuna, tentang mana yang benar dan mana yang salah.
 Pada hari kesepuluh, pasukan Pandawa dipelopori oleh Srikandi di garis depan. Srikandi menyerang Bisma, tetapi ia tidak dihiraukan. Bisma hanya tertawa kepada Srikandi, karena ia tidak mau menyerang Srikandi yang berkepribadian seperti wanita. Melihat Bisma menghindari Srikandi, Arjuna memanah Bisma berkali-kali. Puluhan panah menancap di tubuh Bisma. Bisma terjatuh dari keretanya. Pasukan Pandawa bersorak. Tepat pada hari itu senja hari. Kedua belah pihak menghentikan pertarungannya, mereka mengelilingi Bisma yang berbaring tidak menyentuh tanah karena ditopang oleh panah-panah. Bisma menyuruh para ksatria untuk memberikannya bantal, tetapi tidak satu pun bantal yang mau ia terima. Kemudian ia menyuruh Arjuna memberikannya bantal. Arjuna menancapkan tiga anak panah di bawah kepala Bisma sebagai bantal. Bisma merestui tindakan Arjuna, dan ia mengatakan bahwa ia memilih hari kematian ketika garis balik matahari berada di utara.
 ## Bacaan lebih lanjut
-- Bhismaparwa , ditulis oleh Krishna Dwaipayana Wyasa , buku ketujuh dari seri Astadasaparwa kitab Mahābhārata
+- Bhismaparwa, ditulis oleh Krishna Dwaipayana Wyasa, buku ketujuh dari seri Astadasaparwa kitab Mahābhārata
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Bhismaparwa

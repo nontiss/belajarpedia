@@ -1,11 +1,11 @@
 ---
 title: Ernst & Young
 category: Firma akuntansi
-summary: Ernst & Young (dikenal sebagai EY ) adalah firma jasa profesional multinasional yang berpusat di London, Inggris, Britania Raya.
-tags: firma akuntansi, ernst, young
+summary: Ernst & Young (dikenal sebagai EY) adalah firma jasa profesional multinasional yang berpusat di London, Inggris, Britania Raya.
+tags: ernst, young
 ---
 
-Ernst & Young (dikenal sebagai EY ) adalah firma jasa profesional multinasional yang berpusat di London, Inggris, Britania Raya. EY merupakan salah satu firma jasa profesional terbesar di dunia dan merupakan salah satu dari firma audit Empat Besar.
+Ernst & Young (dikenal sebagai EY) adalah firma jasa profesional multinasional yang berpusat di London, Inggris, Britania Raya. EY merupakan salah satu firma jasa profesional terbesar di dunia dan merupakan salah satu dari firma audit Empat Besar.
 Organisasi EY beroperasi sebagai jaringan dari firma-firma anggota yang merupakan badan hukum terpisah di tiap-tiap negara. EY memiliki 190.000 karyawan dan lebih dari 700 kantor di lebih dari 150 negara. EY menyediakan jasa asurans (mencakup audit keuangan), pajak, konsultansi dan jasa advisory untuk perusahaan.
 EY memiliki sejarah panjang sejak tahun 1849 sewaktu pendirian Harding & Pullein di Inggris. Firma saat ini terbentuk melalui merger Ernst & Whinney dan Arthur Young & Co. pada tahun 1989. Firma ini dikenal sebagai Ernst & Young sampai dengan tahun 2013, sebelum melakukan pergantian merek menjadi EY. Akronim "EY" sebelumnya juga sudah menjadi nama informalnya sebelum ditetapkan secara resmi.
 ## Sejarah
@@ -30,7 +30,7 @@ Keempat area tersebut adalah:
 - Amerika
 - Asia-Pasifik
 - Jepang
-Setiap area memiliki struktur bisnis yang sama dan satu tim manajemen yang dipimpin oleh Rekan Pengelola Area ( Area Managing Partner ) yang merupakan bagian dari Dewan Eksekutif Global ( Global Executive Board ). Tujuan struktur ini adalah untuk memenuhi kebutuhan klien global, yang memiliki kepentingan multinasional, yang semakin meningkat.
+Setiap area memiliki struktur bisnis yang sama dan satu tim manajemen yang dipimpin oleh Rekan Pengelola Area (Area Managing Partner) yang merupakan bagian dari Dewan Eksekutif Global (Global Executive Board). Tujuan struktur ini adalah untuk memenuhi kebutuhan klien global, yang memiliki kepentingan multinasional, yang semakin meningkat.
 ## Jasa
 EY memiliki empat lini jasa utama sebagai berikut (porsi pendapatan pada tahun 2014 disajikan dalam tanda kurung):
 - Assurance (41%): terdiri dari Financial Audit (asurans induk), Financial Accounting Advisory Services, Fraud Investigation & Dispute Services, dan Climate Change & Sustainability Services.

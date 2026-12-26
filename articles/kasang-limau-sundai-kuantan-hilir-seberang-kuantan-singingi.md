@@ -47,7 +47,7 @@ Penduduk daerah Desa Kasang Limau Sundai sejak pembentukannya terdiri dari masya
 Sejak tahun pembentukannya, warga Desa Kasang limau Sundai terdiri atas etnis melayu Luantan yang kebanyakan merupakan pendatang yang berasal dari desa sekitarnya, menetap karena mengungsi dari banjir yang ada di daerah sekitarnya. Etnis Melayu Kuantan merupakan etnis melayu yang sangat erat kaitannya dengan etnis Minangkabau, di mana dalam bahasa kesehariannya sendiri menggunakan bahasa melayu daerah yang sangat mirip dengan minangkabau. Misalnya dalam mengucapkan kata " Kemana", masyarakat di daerah kasang limau sundai akan mengucapkan "Kamano" sedangkan masyarakat Minangkabau akan mengucapkannya dengan cara yang lebih singkat yaitu "Kama" Dalam perayaan dan juga kesenian pun, masyarakat Kasang Limau Sundai mendapatkan pengaruh kuat dari kebudayaan melayu dan juga Minangkabau, yang dapat dilihat dari berbagai macam perayaan dan kesenian di dalam perayaan hari-hari istimewa, kesenian dan perayaan ini contohnya "randai" (yang juga diadakan oleh masyarakat Minang kabau) dan "dendang" (yang diadakan oleh masyarakat melayu). beberapa contoh suku yang menjadi contoh antara lain melayu, 3 kampung, 5 kampung, cemin. Di mana salah satu suku tersebut masih memiliki istana adat di daerah desa koto rajo yang masih berbentuk rumah bagonjong yang masih memiliki ikatan dengan suku di Batusangkar, Sumatera Barat.
 ## Agama
 Sampai sekarang, hingga artikel ini disunting, agama dan kepercayaan yang dianut oleh masyarakat daerah Desa Kasang Limau Sundai adalah 100% merupakan Agama Islam. Meski demikian, kepercayaan masyarakat akan tradisi adat lama akan pengusiran roh jahat dari desa ke desa, permintaan untuk izin kepada penunggu pohon besar untuk ditebang dan dijadikan Jalur, dan sebagainya masih ada di sini.
-Layaknya masyarakat melayu dan Minangkabau pada umumnya, islam dijadikan sumber utama dalam tiap aturan, tradisi, dan juga adat. Sehingga tatanan yang dipegang erat sebagai dasar hubungan adat dan agama adalah ungkapan : Adat Basandi Syara', Syara' Basandi Kitabullah, yang artinya Adat Bersendikan Syariah, Syariah Bersendikan Kitab Allah Karena pengaruh islam yang cukup kuat di daerah ini, kebiasaan untuk mengaji di surau, upacara-upacara perayaan hari besar keagamaan, dan pelaksanaan banyak sekali menggunakan agama islam sebagai sumber utama hukum dan tata cara pelaksanaannya.
+Layaknya masyarakat melayu dan Minangkabau pada umumnya, islam dijadikan sumber utama dalam tiap aturan, tradisi, dan juga adat. Sehingga tatanan yang dipegang erat sebagai dasar hubungan adat dan agama adalah ungkapan: Adat Basandi Syara', Syara' Basandi Kitabullah, yang artinya Adat Bersendikan Syariah, Syariah Bersendikan Kitab Allah Karena pengaruh islam yang cukup kuat di daerah ini, kebiasaan untuk mengaji di surau, upacara-upacara perayaan hari besar keagamaan, dan pelaksanaan banyak sekali menggunakan agama islam sebagai sumber utama hukum dan tata cara pelaksanaannya.
 ## Keadaan Sosial
 ## Kehidupan Sosial
 Kehidupan sosial di Kasang Limau Sundai pada umumnya dipegang oleh pemangku adat dan tradisi yang tiap sukunya berbeda-beda nama, gelar, dan penyebutannya. Sehingga hukum yang ada di desa selain mengacu kepada agama, dan undang-undang, juga masih mengacu pada adat istiadat di masing-masing suku asal warga desa.
@@ -93,19 +93,19 @@ Desa ini hanya memiliki sarana dan prasarana pusat perekonomian berupa warung. B
 ## Perekonomian
 ## Mata Pencaharian
 Sebagian besar warga bekerja sebagai petani, baik petani padi ladang maupun petani karet. Sebagian warga juga memilih untuk beternak hewan seperti sapi, kambing, ayam, dan lain-lain. Dalam beberapa waktu ini, untuk lebih meningkatkan ekonomi desa, sebagian warga juga memilih untuk berladang sawit.
-Berikut ini merupakan beberapa jenis mata pencaharian yang terdapat pada desa Kasang Limau Sundai :
-1. Petani : 450 Orang
-2. Pedagang : 8 orang
-3. PNS : 6 orang
-4. Tukang : 2 orang
-5. Guru : 1 orang
-6. Bidan/Perawat : 1 orang
-7. TNI/Polri : - orang
-8. Pensiunan : 1 orang
-9. Sopir/Angkutan : - orang
-10. Buruh : - orang
-11. Jasa Persewaan : - orang
-12. Swasta : - orang
+Berikut ini merupakan beberapa jenis mata pencaharian yang terdapat pada desa Kasang Limau Sundai:
+1. Petani: 450 Orang
+2. Pedagang: 8 orang
+3. PNS: 6 orang
+4. Tukang: 2 orang
+5. Guru: 1 orang
+6. Bidan/Perawat: 1 orang
+7. TNI/Polri: - orang
+8. Pensiunan: 1 orang
+9. Sopir/Angkutan: - orang
+10. Buruh: - orang
+11. Jasa Persewaan: - orang
+12. Swasta: - orang
 ## SDA
 ## Flora
 Mayoritas Flora yang dominan tumbuh di desa Kasang Limau Sundai adalah tumbuhan-tumbuhan perkebunan seperti karet dan sawit. Selain itu tumbuhan buah liar dan domestik juga terdapat di sini seperti nangka, rambutan, durian, petai, kelengkeng, berbagai macam jeruk, dan jambu. Di samping itu, tumbuhan perdu dan semak liar juga masih banyak ditemui di sini.
@@ -116,29 +116,29 @@ Desa Kasang Limau sundai memiliki kondisi tanah yang cukup berbatu yang membuat 
 ## SDM
 ## Pemerintahan
 ## Lembaga pemerintahan
-Jumlah aparat desa :
-1. Kepala Desa : 1 orang
-2. Sekretaris Desa : 1 orang
-3. Perangkat Desa : 6 orang
-4. BPD : 5 orang
+Jumlah aparat desa:
+1. Kepala Desa: 1 orang
+2. Sekretaris Desa: 1 orang
+3. Perangkat Desa: 6 orang
+4. BPD: 5 orang
 ## Lembaga kemasyarakatan
-Jumlah Lembaga Kemasyarakatan :
-1. LPM : 1
-2. PKK : 1
-3. Posyandu : 1
-4. Pengajian : 1 Kelompok
-5. Arisan : 1 Kelompok
-6. Simpan Pinjam : 1 Kelompok
-7. Kelompok Tani : 1 Kelompok
-8. Gapoktan : - Kelompok
-9. Karang Taruna : 1 Kelompok
-10. Risma : - Kelompok
-11. Ormas/LSM : - Kelompok
-12. Lain-lain : - Kelompok
+Jumlah Lembaga Kemasyarakatan:
+1. LPM: 1
+2. PKK: 1
+3. Posyandu: 1
+4. Pengajian: 1 Kelompok
+5. Arisan: 1 Kelompok
+6. Simpan Pinjam: 1 Kelompok
+7. Kelompok Tani: 1 Kelompok
+8. Gapoktan: - Kelompok
+9. Karang Taruna: 1 Kelompok
+10. Risma: - Kelompok
+11. Ormas/LSM: - Kelompok
+12. Lain-lain: - Kelompok
 ## Pembagian Wilayah
-Nama Dusun :
-1. Dusun I : Jumlah 2 RT, RW 1
-2. Dusun II : Jumlah 2 RT, RW 1
+Nama Dusun:
+1. Dusun I: Jumlah 2 RT, RW 1
+2. Dusun II: Jumlah 2 RT, RW 1
 3. Dusun III: Jumlah 2 RT, RW 1
 ## Kuliner
 ## Peyek Kacang
@@ -148,7 +148,7 @@ Bubu Loba merupakan makanan jenis bubur yang dibuat dengan bahan dasar beras pul
 ## Bubu Tungkok
 Bubu Tungkok adalah bubur yang dibuat dengan tepung beras dan bahan lainnya sama dengan bubu loba, pembedanya hanya tekstur pada buburnya yang cenderung tidak bergumpal dan kental merata. biasanya dibuat pada saat hajatan, acara besar, dan lainnya.
 ## Puluik Kucuang
-Puluik kucuang adalah sebuah olahan pulut yang menggunakan bahan dasar pulut yang dimasak dengan cara dikukus dengan santan yang dibumbui garam dan dibungkus ( dengan daun pisang. Biasanya dimakan dengan durian, sambal, dan masih banyak lagi. Biasanya puluik kucuang dimasak bersamaan dengan hari hajatan, peringatan, hari besar, dan acara tradisional lainnya.
+Puluik kucuang adalah sebuah olahan pulut yang menggunakan bahan dasar pulut yang dimasak dengan cara dikukus dengan santan yang dibumbui garam dan dibungkus dengan daun pisang. Biasanya dimakan dengan durian, sambal, dan masih banyak lagi. Biasanya puluik kucuang dimasak bersamaan dengan hari hajatan, peringatan, hari besar, dan acara tradisional lainnya.
 ## Keripik Pisang
 Keripik pisang adalah makanan yang terbuat dari pisang yang diiris tipis kemudian digoreng dengan menggunakan tepung yang telah dibumbui. Biasanya rasanya adalah asin dengan aroma bawang yang gurih.
 ## Kalamai
@@ -184,7 +184,7 @@ Merupakan jenis makan Lopek yang mirip seperti kue pagolek, namun tidak memakai 
 ## Kebudayaan, Adat, dan Tradisi
 Randai
 Rebana adalah salah satu permainan tradisional yang dimainkan secara berkelompok dengan membentuk sebuah lingkaran, kemudian melangkahkan kaki secara perlahan, sambil menyampaikan cerita dalam bentuk nyanyian secara berganti-gantian. Randai menggabungkan seni lagu, musik, tari, drama, dan silat menjadi satu.
-Cerita randai biasanya diambil dari kenyataan hidup yang ada di tengah masyarakat. Fungsi Randai sendiri adalah sebagai seni pertunjukan hiburan yang di dalamnya juga disampaikan pesan dan nasihat. Semua gerakan randai dituntun oleh aba-aba salah seorang di antaranya, yang disebut dengan janang .
+Cerita randai biasanya diambil dari kenyataan hidup yang ada di tengah masyarakat. Fungsi Randai sendiri adalah sebagai seni pertunjukan hiburan yang di dalamnya juga disampaikan pesan dan nasihat. Semua gerakan randai dituntun oleh aba-aba salah seorang di antaranya, yang disebut dengan janang.
 Rebana
 Rebana adalah gendang berbentuk bundar dan pipih yang merupakan khas suku Melayu. Bingkai berbentuk lingkaran terbuat dari kayu yang dibubut, dengan salah satu sisi untuk ditepuk berlapis kulit kambing. Rebana bersama gambus sering digunakan untuk mengiringi tarian zapin. Rebana juga digunakan untuk melantunkan kasidah dan hadroh.
 Rebana dapat ditemukan di pertunjukan tradisional, terutama yang berkaitan dengan agama Islam. Rebana mulai dikenal luas setelah masuknya agama Islam di Minangkabau.

@@ -109,6 +109,6 @@ Peter paid no heed to this order, but with the tender sympathy of a true friend 
 "No?" said Peter. He gave Jimmie a quick shrewd glance, and saw that he was telling the truth. He began to mutter and mumble over his work. "Ump! Ump! Dese yer white folks act like they think er boy's made er glass. No trouncin'! Ump!" He was consumed with curiosity to learn why Jimmie had not felt a heavy parental hand, but he did not care to lower his dignity by asking questions about it. At last, however, he reached the limits of his endurance, and in a voice pretentiously careless he asked, "Didn' yer pop take on like mad erbout dese yer cay'ge lamps?"
 "Carriage lamps?" inquired Jimmie.
 "Ump."
-"No, he didn't say anything about carriage lamps -- not that I remember. Maybe he did, though. Lemme see . . . . No, he never mentioned 'em."
+"No, he didn't say anything about carriage lamps -- not that I remember. Maybe he did, though. Lemme see.... No, he never mentioned 'em."
 
 Sumber: Wikisource Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikisource.org/wiki/Harper's_Magazine/The_Carriage-Lamps

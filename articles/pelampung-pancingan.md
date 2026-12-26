@@ -2,7 +2,7 @@
 title: Pelampung pancingan
 category: Memancing
 summary: Pelampung pancingan adalah salah satu perangkat memancing yang berguna untuk membuat umpan pancing tidak tenggelam jauh ke bawah dasar air.
-tags: memancing, pelampung, pancingan
+tags: pelampung, pancingan
 ---
 
 Pelampung pancingan adalah salah satu perangkat memancing yang berguna untuk membuat umpan pancing tidak tenggelam jauh ke bawah dasar air. Pelampung jenis ini banyak beragam, kendati beragam pelampung secara garis besar dapat dikelompokkan menjadi dua.

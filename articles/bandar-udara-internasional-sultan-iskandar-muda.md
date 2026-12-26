@@ -1,11 +1,11 @@
 ---
 title: Bandar Udara Internasional Sultan Iskandar Muda
 category: Bandar udara di Aceh
-summary: Bandar Udara Internasional Sultan Iskandar Muda dikenal juga dengan Bandar Udara Banda Aceh ( ), adalah sebuah bandar udara yang melayani Kota Banda Aceh dan sekitarnya, yang terletak di wilayah Kecamatan Blang Bintang, Aceh Besar, Provinsi
-tags: bandar udara di aceh, bandar udara internasional di indonesia, bandar udara yang dikelola angkasa pura ii, bandar, udara
+summary: Bandar Udara Internasional Sultan Iskandar Muda dikenal juga dengan Bandar Udara Banda Aceh, adalah sebuah bandar udara yang melayani Kota Banda Aceh dan sekitarnya, yang terletak di wilayah Kecamatan Blang Bintang, Aceh Besar, Provinsi
+tags: bandar udara internasional di indonesia, bandar udara yang dikelola angkasa pura ii, bandar, udara
 ---
 
-Bandar Udara Internasional Sultan Iskandar Muda dikenal juga dengan Bandar Udara Banda Aceh ( ), adalah sebuah bandar udara yang melayani Kota Banda Aceh dan sekitarnya, yang terletak di wilayah Kecamatan Blang Bintang, Aceh Besar, Provinsi Aceh. Nama bandara ini diambil dari nama Sultan Iskandar Muda, seorang Raja dari Aceh. Bandara ini dikelola oleh PT Angkasa Pura II, untuk melayani rute domestik dan internasional. Saat ini sudah ada tiga penerbangan internasional, yaitu Air Asia ke Kuala Lumpur dan Firefly ke Penang dan Malindo Air ke Penang. Untuk saat ini bandara Sultan Iskandar Muda masih memiliki 8 parking stand.
+Bandar Udara Internasional Sultan Iskandar Muda dikenal juga dengan Bandar Udara Banda Aceh, adalah sebuah bandar udara yang melayani Kota Banda Aceh dan sekitarnya, yang terletak di wilayah Kecamatan Blang Bintang, Aceh Besar, Provinsi Aceh. Nama bandara ini diambil dari nama Sultan Iskandar Muda, seorang Raja dari Aceh. Bandara ini dikelola oleh PT Angkasa Pura II, untuk melayani rute domestik dan internasional. Saat ini sudah ada tiga penerbangan internasional, yaitu Air Asia ke Kuala Lumpur dan Firefly ke Penang dan Malindo Air ke Penang. Untuk saat ini bandara Sultan Iskandar Muda masih memiliki 8 parking stand.
 Bandara ini juga pernah difungsikan sebagai basis pengiriman obat-obatan sesudah Gempa bumi Samudera Hindia 2004, yang hilir mudik dari berbagai wilayah di Dunia, kepada para pengungsi yang terisolir di berbagai wilayah yang dihantam Tsunami di Aceh. Setelah dilanda Tsunami pada 26 Desember 2004, bandara ini telah direnovasi dan memiliki landasan pacu sepanjang 3.000 meter yang mampu menampung pesawat berbadan lebar. Pada 9 Oktober 2011 sebuah Boeing 747-400 berhasil melakukan take off dan landing, yang membuktikan bahwa bandara ini bisa dijadikan tempat transit bagi perusahaan penerbangan internasional.
 Bandara Internasional Sultan Iskandar Muda mendapatkan predikat Bandara Terbaik Dunia untuk Wisatawan Halal di Dunia Halal Tourism Awards Faris 2016.
 ## Sejarah
@@ -18,7 +18,7 @@ Perubahan nama Bandara Blang Bintang ke Bandara Sultan Iskandar Muda adalah:
 - Surat Legislatif Daerah Istimewa Aceh Nomor 553.2 / 661 tanggal 4 April 1995
 - Surat Gubernur Daerah Khusus Aceh Nomor 553.2 / 8424 tanggal 11 April 1995
 - Keputusan Menteri Perhubungan Nomor 20 Tahun 1995 tanggal 11 Mei 1995 tentang Perubahan nama Bandara Blang Bintang menjadi Bandara Sultan Iskandar Muda.
-Pada tahun 1999, Bandara Sultan Iskandar Muda melanjutkan pengembangan dengan menambahkan landasan pacu sepanjang 2.500 meter untuk dapat menampung pesawat A330, untuk melayani keberangkatan para peziarah sehubungan dengan pemilihan Bandara Sultan Iskandar Muda sebagai salah satu ziarah embarkasi / pelayaran .
+Pada tahun 1999, Bandara Sultan Iskandar Muda melanjutkan pengembangan dengan menambahkan landasan pacu sepanjang 2.500 meter untuk dapat menampung pesawat A330, untuk melayani keberangkatan para peziarah sehubungan dengan pemilihan Bandara Sultan Iskandar Muda sebagai salah satu ziarah embarkasi / pelayaran.
 Perkembangan terakhir dari bandara ini adalah pada tahun 2009 di mana panjang landasan pacu kembali meningkat menjadi 3000 meter dengan lebar 45 meter, bangunan terminal baru menggantikan bangunan terminal lama. Bandara ini diresmikan secara resmi oleh Presiden Republik Indonesia, Susilo Bambang Yudhoyono pada 20 Agustus 2009, saat Presiden Susilo Bambang Yudhoyono datang ke Aceh secara resmi untuk membuka Pekan Budaya Aceh tahunan kelima (Pekan Kebudayaan Aceh).
 Bandar udara ini pernah dilayani oleh Garuda Indonesia sebanyak 4 (empat) kali.
 ## Pemegang kendali

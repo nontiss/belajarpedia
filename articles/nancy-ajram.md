@@ -1,11 +1,11 @@
 ---
 title: Nancy Ajram
 category: Penyanyi perempuan Lebanon
-summary: Nancy Ajram ( ) adalah seorang penyanyi wanita berkebangsaan Lebanon. Lagunya yang populer adalah Akhasmak Ah , Ya Salaam , Ah w Noss , dan Ya Tabtab w Dalla .
-tags: penyanyi perempuan lebanon, pemeran perempuan lebanon, pemeran film perempuan lebanon, nancy, ajram
+summary: Nancy Ajram adalah seorang penyanyi wanita berkebangsaan Lebanon. Lagunya yang populer adalah Akhasmak Ah, Ya Salaam, Ah w Noss, dan Ya Tabtab w Dalla.
+tags: pemeran perempuan lebanon, pemeran film perempuan lebanon, nancy, ajram
 ---
 
-Nancy Ajram ( ) adalah seorang penyanyi wanita berkebangsaan Lebanon. Lagunya yang populer adalah Akhasmak Ah , Ya Salaam , Ah w Noss , dan Ya Tabtab w Dalla . Albumnya sendiri telah terjual sekitar 12 juta kopi di dunia Arab dan menjadikannya salah seorang penyanyi terkaya di Lebanon.
+Nancy Ajram adalah seorang penyanyi wanita berkebangsaan Lebanon. Lagunya yang populer adalah Akhasmak Ah, Ya Salaam, Ah w Noss, dan Ya Tabtab w Dalla. Albumnya sendiri telah terjual sekitar 12 juta kopi di dunia Arab dan menjadikannya salah seorang penyanyi terkaya di Lebanon.
 ## Awal Dan Permulaan
 Nancy Ajram dilahirkan dalam sebuah keluarga Katolik Maronit pada tanggal 16 Mei 1983 di Achrafieh, sebuah distrik di Beirut, Lebanon. Nancy pertama bernyanyi dipanggung ketika berumur 8 tahun, ia mengambil bagian dalam kontes menyanyi anak-anak pada dua stasiun TV yang terkenal di Arab, LBC dan TeleLiban.
 Pada tahun 1995, tepatnya usia dua belas, Nancy Ajram mengambil bagian dalam variety show, Noujoum Al-Moustakbal, (Bintang Masa Depan), sebuah kompetisi televisi realitas Lebanon, yang menemukan bakat musik solo baru. Nancy memenangkan medali emas dalam kategori Tarab setelah menyanyikan lagu dari Ummu Kultsum.

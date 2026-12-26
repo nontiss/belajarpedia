@@ -2,7 +2,7 @@
 title: Sepeda motor
 category: Kendaraan
 summary: Sepeda motor adalah kendaraan beroda dua yang digerakkan oleh sebuah mesin. Letak kedua roda sebaris lurus dan pada kecepatan tinggi sepeda motor tetap stabil disebabkan oleh gaya giroskopik.
-tags: kendaraan, sepeda, motor
+tags: sepeda, motor
 ---
 
 Sepeda motor adalah kendaraan beroda dua yang digerakkan oleh sebuah mesin. Letak kedua roda sebaris lurus dan pada kecepatan tinggi sepeda motor tetap stabil disebabkan oleh gaya giroskopik. Sedangkan pada kecepatan rendah, kestabilan atau keseimbangan sepeda motor bergantung kepada pengaturan setang oleh pengendara.
@@ -17,14 +17,14 @@ Tipe sport adalah tipe sepeda motor yang dikhususkan untuk penggunaan balap dan 
 ## Standard/Naked
 Tipe ini adalah tipe sepeda motor berkopling dan memiliki jarak bodi dari tanah yang tinggi, sepeda motor tipe ini merupakan sepeda motor sport yang tidak menggunakan full fairing/tameng udara. Namun, desain bodi dan performa mesin yang lebih bertenaga dan kuat. Tipe sepeda motor sport naked ini digunakan dalam keperluan sehari-hari dan dapat dikendarai pada medan berbatu/berkerikil. Namun, tidak off-road secara penuh. Contoh sepeda motor tipe ini yaitu: Honda Tiger, Honda MegaPro, Honda Verza 150, Bajaj XCD, Suzuki Thunder, Yamaha SZ-X, Honda CB Trigger, Honda Win, Honda CB150R, Honda Gl Pro, Honda Gl Max, Honda Gl 100, Yamaha RX King 135, Suzuki GSX S150, Yamaha V-ixion, Yamaha Byson, Yamaha Xabre, Kawasaki W175, Yamaha MT-25 dll
 ## Cruiser
-Tipe cruiser adalah tipe sepeda motor yang memiliki torsi mesin yang besar dan mempunyai kemampuan menarik beban besar. Biasanya sepeda motor jenis ini identik dengan mesin 2 silinder, riding position yang santai dan bergaya Chopper . Posisi tangan pengendara lebih tinggi daripada posisi duduk dan posisi kaki yang selonjor ke depan. Contoh sepeda motor tipe ini adalah produk pabrikan Harley-Davidson dan Bajaj Avenger.
+Tipe cruiser adalah tipe sepeda motor yang memiliki torsi mesin yang besar dan mempunyai kemampuan menarik beban besar. Biasanya sepeda motor jenis ini identik dengan mesin 2 silinder, riding position yang santai dan bergaya Chopper. Posisi tangan pengendara lebih tinggi daripada posisi duduk dan posisi kaki yang selonjor ke depan. Contoh sepeda motor tipe ini adalah produk pabrikan Harley-Davidson dan Bajaj Avenger.
 ## Trail/Off-Road
 Tipe trail adalah tipe sepeda motor yang dikhususkan untuk melibas medan berat/Kendaraan off-road Misalnya medan berbatu dan berlumpur. Sepeda Motor jenis ini mempunyai ciri kontur ban kasar, menyerupai pacul/bergerigi kotak-kotak. Sepeda motor jenis ini mempunyai torsi besar dan tahan banting. Jarak bodi dari tanah relatif tinggi. Sepeda Motor jenis ini tidak mengejar top speed, tetapi akselerasi.Sepeda Motor jenis ini memiliki jenis suspensi yang lebih daripada sepeda motor lain karena penggunaannya di medan berat
 Contoh sepeda motor tipe ini yaitu: Suzuki DR Z400S dual sport 400 cc, Kawasaki KLX 150, Honda CRF450X dll
 ## "Bebek"
 Tipe ini adalah tipe sepeda motor manual tanpa kopling yang memiliki Kapasitas Silinder (CC) kecil. Namun ada pula yang menggunakan kopling untuk beberapa tipe bebek sport. Tipe sepeda motor ini yaitu model bodi yang bercorak dari jok pengendara ke bawah kemudian naik ke stang kemudi. Posisi pengendara untuk sepeda motor ini tegak. Contoh sepeda motor tipe ini tanpa kopling serta cc mesin yang standar yaitu: Suzuki Shogun, Kawasaki Edge, Suzuki Smash, Kawasaki Blitz R, Honda Supra X, Honda Revo, Honda Blade, Honda Astrea, Honda Supra Fit, Suzuki Shooter, Suzuki Satria 120 R, Yamaha Vega R, Yamaha Jupiter Z1, Yamaha Force, Kawasaki Kaze dll. Dan contoh sepeda motor tipe ini dengan menggunakan kopling serta cc mesin seperti sepeda motor sport yaitu: Honda Sonic150R, Yamaha Tiara, Yamaha F1ZR, Yamaha MX King, Honda Supra GTR, Suzuki Satria F150 Dll
 ## Skuter
-Tipe skuter adalah kendaraan bermotor roda dua yang memiliki lantai di bagian dasarnya untuk diinjak oleh pengendara. Jika pada sepeda motor biasa mesin diletakkan di bagian bawah rangka tengah, maka skuter memiliki posisi mesin di belakang, bisa dibagian samping atau depan roda belakang, dengan posisi di bawah tempat duduk pengendara. Skuter biasanya memiliki ukuran roda yang kecil, di bawah 16 inci. Contoh sepeda motor ini : Honda Vario, Vespa, Suzuki Spin, Yamaha Aerox
+Tipe skuter adalah kendaraan bermotor roda dua yang memiliki lantai di bagian dasarnya untuk diinjak oleh pengendara. Jika pada sepeda motor biasa mesin diletakkan di bagian bawah rangka tengah, maka skuter memiliki posisi mesin di belakang, bisa dibagian samping atau depan roda belakang, dengan posisi di bawah tempat duduk pengendara. Skuter biasanya memiliki ukuran roda yang kecil, di bawah 16 inci. Contoh sepeda motor ini: Honda Vario, Vespa, Suzuki Spin, Yamaha Aerox
 ## Merek sepeda motor di Indonesia
 Berikut beberapa merek sepeda motor di Indonesia. Daftar motor disini berasal dari pabrikan yang masih eksis maupun sudah tidak ada tetapi produknya masih ada dijalanan.
 ## APP-KTM

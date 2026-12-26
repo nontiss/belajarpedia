@@ -1,11 +1,11 @@
 ---
 title: Inses
 category: Hubungan sedarah
-summary: Inses ( ), yang juga disebut hubungan sedarah atau hubungan sumbang , adalah hubungan seksual yang dilakukan oleh pasangan yang memiliki ikatan keluarga (kekerabatan) yang dekat, biasanya antara ayah dengan anak perempuannya, ibu dengan ana
-tags: hubungan sedarah, antropologi, kejahatan seksual, inses
+summary: Inses, yang juga disebut hubungan sedarah atau hubungan sumbang, adalah hubungan seksual yang dilakukan oleh pasangan yang memiliki ikatan keluarga (kekerabatan) yang dekat, biasanya antara ayah dengan anak perempuannya, ibu dengan ana
+tags: antropologi, kejahatan seksual, inses
 ---
 
-Inses ( ), yang juga disebut hubungan sedarah atau hubungan sumbang , adalah hubungan seksual yang dilakukan oleh pasangan yang memiliki ikatan keluarga (kekerabatan) yang dekat, biasanya antara ayah dengan anak perempuannya, ibu dengan anak laki-lakinya, atau antar sesama saudara kandung atau saudara sepihak. Pengertian istilah ini lebih bersifat sosio antropologis daripada biologis (bandingkan dengan kerabat-dalam untuk pengertian biologis) meskipun sebagian penjelasannya bersifat biologis.
+Inses, yang juga disebut hubungan sedarah atau hubungan sumbang, adalah hubungan seksual yang dilakukan oleh pasangan yang memiliki ikatan keluarga (kekerabatan) yang dekat, biasanya antara ayah dengan anak perempuannya, ibu dengan anak laki-lakinya, atau antar sesama saudara kandung atau saudara sepihak. Pengertian istilah ini lebih bersifat sosio antropologis daripada biologis (bandingkan dengan kerabat-dalam untuk pengertian biologis) meskipun sebagian penjelasannya bersifat biologis.
 ## Penjelasan biologis dan sosial
 Hubungan sumbang diketahui berpotensi tinggi menghasilkan keturunan yang secara biologis lemah, baik fisik maupun mental (cacat), atau bahkan letal (mematikan). Fenomena ini juga umum dikenal dalam dunia hewan dan tumbuhan karena meningkatnya koefisien kerabat-dalam pada anak-anaknya. Akumulasi gen-gen pembawa 'sifat lemah' dari kedua tetua pada satu individu (anak) terekspresikan karena genotipe-nya berada dalam kondisi homozigot.
 Secara sosial, hubungan sumbang dapat disebabkan, antara lain, oleh ruangan dalam rumah yang tidak memungkinkan orang tua, anak, atau sesama saudara pisah kamar. Hubungan sumbang antara orang tua dan anak dapat pula terjadi karena kondisi psikososial yang kurang sehat pada individu yang terlibat. Beberapa budaya juga menoleransi hubungan sumbang untuk kepentingan-kepentingan tertentu, seperti politik atau kemurnian ras.

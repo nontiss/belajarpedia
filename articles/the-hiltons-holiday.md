@@ -98,6 +98,6 @@ Just at nightfall the Hiltons reached home again, tired out and happy. Katy had 
 His wife could not help laughing. "You an' the little girls have had a great time. They was full o' wonder to me about everything, and I expect they'll talk about it for a week. I guess we was right about havin' 'em see somethin' more o' the world."
 "Yes," answered John Hilton, with humility, "yes, we did have a beautiful day. I didn't expect so much. They looked as nice as anybody, and appeared so modest an' pretty. The little girls will remember it perhaps by an' by. I guess they won't never forget this day they had 'long o' father."
 It was evening again, the frogs were piping in the lower meadows, and in the woods, higher up the great hill, a little owl began to hoot. The sea air, salt and heavy, was blowing in over the country at the end of the hot bright day. A lamp was lighted in the house, the happy children were talking together, and supper was waiting. The father and mother lingered for a moment outside and looked down over the shadowy fields; then they went in, without speaking. The great day was over, and they shut the door.
-(Archived here:
+Archived here:
 
 Sumber: Wikisource Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikisource.org/wiki/The_Hiltons'_Holiday

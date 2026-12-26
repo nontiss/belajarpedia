@@ -1,11 +1,11 @@
 ---
 title: Mstislav Rostropovich
 category: Cellis
-summary: Mstislav Leopoldovich Rostropovich (bahasa Rusia: Мстисла́в Леопо́льдович Ростропо́вич, Mstislav Leopol'dovič Rostropovič , IPA pronunciation ), ( ), yang dikenal di kalangan teman-teman dekatnya sebagai “Slava”, adalah seorang cellis dan d
-tags: cellis, komponis klasik abad ke-20, pemusik klasik rusia, mstislav, rostropovich
+summary: Mstislav Leopoldovich Rostropovich (bahasa Rusia: Мстисла́в Леопо́льдович Ростропо́вич, Mstislav Leopol'dovič Rostropovič, IPA pronunciation), yang dikenal di kalangan teman-teman dekatnya sebagai “Slava”, adalah seorang cellis dan d
+tags: komponis klasik abad ke-20, pemusik klasik rusia, mstislav, rostropovich
 ---
 
-Mstislav Leopoldovich Rostropovich (bahasa Rusia: Мстисла́в Леопо́льдович Ростропо́вич, Mstislav Leopol'dovič Rostropovič , IPA pronunciation ), ( ), yang dikenal di kalangan teman-teman dekatnya sebagai “Slava”, adalah seorang cellis dan dirigen etnis Rusia. Ia dianggap sebagai salah satu cellis terbesar pada abad ke-20.
+Mstislav Leopoldovich Rostropovich (bahasa Rusia: Мстисла́в Леопо́льдович Ростропо́вич, Mstislav Leopol'dovič Rostropovič, IPA pronunciation), yang dikenal di kalangan teman-teman dekatnya sebagai “Slava”, adalah seorang cellis dan dirigen etnis Rusia. Ia dianggap sebagai salah satu cellis terbesar pada abad ke-20.
 ## Biografi
 ## Masa kecil
 Ayahnya, Leopold berasal dari keluarga bangsawan Polandia, keluarga Rostropowiczs, yang menggunakan lambang Bogorya. Ia tinggal di istana keluarganya di Skotniki, Provinsi Mazowsze di Baku, Azerbaijan. Paad usia empat tahun Rostropovich belajar bermain piano dari ibunya, seorang pianis berbakat, dan mulai bermain cello pada usia 10 tahun di bawah bimbingan ayahnya, yang juga seorang cellis dan murid Pablo Casals.

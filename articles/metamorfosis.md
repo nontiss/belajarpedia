@@ -2,7 +2,7 @@
 title: Metamorfosis
 category: Biologi perkembangan
 summary: Metamorfosis adalah perubahan ukuran, bentuk, dan bagian-bagian tubuh hewan dari satu stadium ke stadium berikutnya. Proses ini terjadi pada hewan seperti serangga dan amfibi yang mengalami perubahan fisik dalam siklus hidupnya.
-tags: biologi perkembangan, anatomi hewan, metamorfosis
+tags: anatomi hewan, metamorfosis
 ---
 
 Metamorfosis adalah perubahan ukuran, bentuk, dan bagian-bagian tubuh hewan dari satu stadium ke stadium berikutnya. Proses ini terjadi pada hewan seperti serangga dan amfibi yang mengalami perubahan fisik dalam siklus hidupnya. Setiap stadium kehidupan hewan memiliki struktur dan fungsi tubuh yang berbeda, yang memungkinkan hewan tersebut berkembang menuju fase dewasa. Metamorfosis dikendalikan oleh hormon, yang memengaruhi perubahan dalam ukuran tubuh, organisasi jaringan, dan pembentukan bagian-bagian tubuh yang baru.
@@ -13,19 +13,19 @@ Pada serangga, pertumbuhan dan metamorfosis dikendalikan oleh hormon yang disint
 ## Jenis dan tahapan metamorfosis
 Terdapat dua jenis metamorfosis pada hewan, yaitu metamorfosis sempurna dan metamorfosis tidak sempurna.
 Metamorfosis sempurna terdiri dari setidaknya empat tahap siklus kehidupan yang dilalui oleh hewan, antara lain telur, larva, pupa, dan dewasa, di mana setiap tahap menunjukkan perubahan fisik yang berbeda. Contoh metamorfosis sempurna diantaranya, katak, nyamuk, lalat, kupu-kupu.
-Berikut tahapan metamorfosis sempurna yang terjadi pada hewan :
-- Telur : Cikal bakal makhluk hidup yang dimiliki betina yang nantinya akan dibuahi pejantan
-- Nimfa : Hewan muda yang mempunyai bentuk sudah menyerupai hewan dewasa
-- Larva : Hewan muda yang sangat berbeda dengan bentuk hewan dewasa
-- Pupa : Fase transisi perubahan dari larva menjadi Imago
-- Imago : Hewan dewasa
+Berikut tahapan metamorfosis sempurna yang terjadi pada hewan:
+- Telur: Cikal bakal makhluk hidup yang dimiliki betina yang nantinya akan dibuahi pejantan
+- Nimfa: Hewan muda yang mempunyai bentuk sudah menyerupai hewan dewasa
+- Larva: Hewan muda yang sangat berbeda dengan bentuk hewan dewasa
+- Pupa: Fase transisi perubahan dari larva menjadi Imago
+- Imago: Hewan dewasa
 Metamorfosis tidak sempurna pada hewan hanya melalui tiga tahapan yaitu, telur–nimfa–imago. Metamorfosis tidak sempurna adalah jenis metamorfosis di mana hewan menetas dari telur dan kemudian melalui beberapa tahap nimfa. Setiap tahap nimfa tampak seperti versi kecil dari bentuk dewasa, tetapi semakin besar seiring bertambahnya usia. Pada tahap nimfa terakhir, hewan akan berganti kulit dan berubah menjadi bentuk dewasa. Bentuk dewasa biasanya hanya dapat dibedakan dari nimfa berdasarkan ukuran tubuh yang lebih besar dan adanya sayap. Contoh hewan yang mengalami metamorfosis tidak sempurna walang, kepik, whitefly, rayap, kutu daun, jangkrik, capung.
 ## Metamorfosis serangga
 Metamorfosis serangga dapat dibedakan menjadi empat tipe berdasarkan cara perubahan bentuk dan tahap perkembangannya.
-- Tanpa metamorfosis (ametabola) : Serangga yang mengalami tipe ini tidak mengalami perubahan bentuk yang signifikan sepanjang hidupnya. Serangga dengan metamorfosis ini hanya memiliki tiga tahap hidup: telur, muda dan dewasa. Serangga yang baru menetas sudah mirip dengan dewasa, hanya berbeda ukuran dan disebut sebagai serangga muda. Proses pergantian kulit terus berlangsung sepanjang hidup serangga ini. Contoh serangga ametabola adalah gegat ( silverfish ).
-- Metamorfosis bertahap (paurometabola) : Serangga muda pada tipe ini disebut nimfa. Nimfa hidup di darat dan mirip dengan bentuk tubuh dewasa, kecuali tidak memiliki sayap dan alat kelamin eksternal. Mata majemuk dan alat mulut pada nimfa mirip dengan dewasa. Baik nimfa maupun dewasa hidup di habitat yang sama. Tunas sayap muncul pada instar yang lebih tua, dan perkembangan alat kelamin terjadi secara bertahap. Contoh serangga dengan metamorfosis ini adalah kecoa, belalang, dan kutu.
-- Metamorfosis tidak sempurna (hemimetabola) : Hemimetabola adalah organisme yang mengalami metamorfosis tidak sempurna, dengan empat stadium: telur, larva atau nimfa, semi-imago, dan imago (dewasa). Contoh hewan dalam kelompok ini adalah kumbang, yang setelah telur menetas akan melalui stadium larva, lalu berkembang menjadi semi-imago yang mirip dengan imago, tetapi belum dapat bereproduksi karena organ reproduksinya belum matang. Setelah itu, kumbang memasuki stadium imago yang dapat bereproduksi dan menghasilkan telur. Contoh lain dari hemimetabola adalah belalang, walang sangit, dan lipas.
-- Metamorfosis sempurna (holometabola) : Metamorfosis sempurna melibatkan empat tahap perkembangan yang sangat berbeda: telur, larva, pupa, dan dewasa. Setiap tahap memiliki bentuk fisik yang sangat berbeda, seperti yang ditemukan pada kupu-kupu dan nyamuk.
+- Tanpa metamorfosis (ametabola): Serangga yang mengalami tipe ini tidak mengalami perubahan bentuk yang signifikan sepanjang hidupnya. Serangga dengan metamorfosis ini hanya memiliki tiga tahap hidup: telur, muda dan dewasa. Serangga yang baru menetas sudah mirip dengan dewasa, hanya berbeda ukuran dan disebut sebagai serangga muda. Proses pergantian kulit terus berlangsung sepanjang hidup serangga ini. Contoh serangga ametabola adalah gegat (silverfish).
+- Metamorfosis bertahap (paurometabola): Serangga muda pada tipe ini disebut nimfa. Nimfa hidup di darat dan mirip dengan bentuk tubuh dewasa, kecuali tidak memiliki sayap dan alat kelamin eksternal. Mata majemuk dan alat mulut pada nimfa mirip dengan dewasa. Baik nimfa maupun dewasa hidup di habitat yang sama. Tunas sayap muncul pada instar yang lebih tua, dan perkembangan alat kelamin terjadi secara bertahap. Contoh serangga dengan metamorfosis ini adalah kecoa, belalang, dan kutu.
+- Metamorfosis tidak sempurna (hemimetabola): Hemimetabola adalah organisme yang mengalami metamorfosis tidak sempurna, dengan empat stadium: telur, larva atau nimfa, semi-imago, dan imago (dewasa). Contoh hewan dalam kelompok ini adalah kumbang, yang setelah telur menetas akan melalui stadium larva, lalu berkembang menjadi semi-imago yang mirip dengan imago, tetapi belum dapat bereproduksi karena organ reproduksinya belum matang. Setelah itu, kumbang memasuki stadium imago yang dapat bereproduksi dan menghasilkan telur. Contoh lain dari hemimetabola adalah belalang, walang sangit, dan lipas.
+- Metamorfosis sempurna (holometabola): Metamorfosis sempurna melibatkan empat tahap perkembangan yang sangat berbeda: telur, larva, pupa, dan dewasa. Setiap tahap memiliki bentuk fisik yang sangat berbeda, seperti yang ditemukan pada kupu-kupu dan nyamuk.
 ## Perkembangan dan Istilah
 Metamorfosis biasanya terjadi pada fase berbeda-beda, dimulai dari larva atau nimfa, kadang-kadang melewati fase pupa, dan berakhir sebagai imago dewasa. Fase spesies yang belum dewasa pada metamorfosis biasanya disebut larva/nimfa. Tapi pada metamorfosis kompleks pada kebanyakan spesies serangga, hanya fase pertama yang disebut larva/nimfa.
 Pada hemimetabolisme, perkembangan nimfa berlangsung pada fase pertumbuhan berulang dan ekdisis (pergantian kulit), fase ini disebut instar. Pada holometabola, larva sangat berbeda dengan dewasanya. Serangga yang melakukan holometabola melalui fase larva, kemudian memasuki fase tidak aktif yang disebut pupa, atau chrysalis pada kupu-kupu, dan akhirnya menjadi dewasa (imago).

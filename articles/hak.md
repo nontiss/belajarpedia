@@ -2,11 +2,11 @@
 title: Hak
 category: Hukum
 summary: Di awalan Seperti hak untuk hidup, hak memperoleh kehidupan yang layak, hak mendapatkan pendidikan, hak mengeluarkan pendapat baik lisan maupun tulis, hak memiliki kedudukan yang sama di depan hukum, dan lain-lain.
-tags: hukum, hak sipil, konsep filosofis
+tags: hak sipil, konsep filosofis
 ---
 
 Di awalan Seperti hak untuk hidup, hak memperoleh kehidupan yang layak, hak mendapatkan pendidikan, hak mengeluarkan pendapat baik lisan maupun tulis, hak memiliki kedudukan yang sama di depan hukum, dan lain-lain.
-Di dalam perjalanan sejarah, tema hak relatif lebih muda usianya dibandingkan dengan tema kewajiban, walaupun sebelumnya telah lahir . Tema hak baru “lahir” secara formal pada tahun 1948 melalui Deklarasi HAM PBB, sedangkan tema kewajiban (bersifat umum) telah lebih dahulu lahir melalui ajaran agama di mana manusia berkewajiban menyembah Tuhan, dan berbuat baik terhadap sesama.
+Di dalam perjalanan sejarah, tema hak relatif lebih muda usianya dibandingkan dengan tema kewajiban, walaupun sebelumnya telah lahir. Tema hak baru “lahir” secara formal pada tahun 1948 melalui Deklarasi HAM PBB, sedangkan tema kewajiban (bersifat umum) telah lebih dahulu lahir melalui ajaran agama di mana manusia berkewajiban menyembah Tuhan, dan berbuat baik terhadap sesama.
 ## Pengertian
 Tiap manusia mempunyai hak dan kewajiban yang berbeda, tergantung pada misalnya, jabatan atau kedudukan dalam masyarakat. Sebelum membahas lebih lanjut mengenai hak dan kewajiban, penulis ingin memaparkan pengertian hak dan kewajiban.
 K. Bertens dalam bukunya yang berjudul Etika memaparkan bahwa dalam pemikiran Romawi Kuno, kata ius-iurus (Latin: hak) hanya menunjukkan hukum dalam arti objektif. Artinya adalah hak dilihat sebagai keseluruhan undang-undang, aturan-aturan dan lembaga-lembaga yang mengatur kehidupan masyarakat demi kepentingan umum (hukum dalam arti Law, bukan right). Pada akhir Abad Pertengahan ius dalam arti subjektif, bukan benda yang dimiliki seseorang, yaitu kesanggupan seseorang untuk sesuka hati menguasai sesuatu atau melakukan sesuatu (right, bukan law). Akhirnya hak pada saat itu merupakan hak yang subjektif merupakan pantulan dari hukum dalam arti objektif. Hak dan kewajiban mempunyai hubungan yang sangat. Kewajiban dibagi atas dua macam, yaitu kewajiban sempurna yang selalu berkaitan dengan hak orang lain dan kewajiban tidak sempurna yang tidak terkait dengan hak orang lain. Kewajiban sempurna mempunyai dasar keadilan, sedangkan kewajiban tidak sempurna berdasarkan moral.hak merupakan sesuatu yang urgen dalam kehidupan ini. setiap orang berhak mendapatkan hak setelah memenuhi kewajiban.

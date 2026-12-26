@@ -2,7 +2,7 @@
 title: Perang Krimea
 category: Perang Krimea
 summary: Perang Krimea (1853–1856) adalah pertempuran yang terjadi antara kekaisaran Rusia melawan sekutu yang terdiri dari Prancis, Britania Raya, Kerajaan Sardinia, dan Kesultanan Utsmaniyah.
-tags: perang krimea, perang yang melibatkan prancis, perang yang melibatkan rusia, perang, krimea
+tags: perang yang melibatkan prancis, perang yang melibatkan rusia, perang, krimea
 ---
 
 Perang Krimea (1853–1856) adalah pertempuran yang terjadi antara kekaisaran Rusia melawan sekutu yang terdiri dari Prancis, Britania Raya, Kerajaan Sardinia, dan Kesultanan Utsmaniyah. Kebanyakan konflik terjadi di semenanjung Krimea, dengan pertempuran lainnya terjadi di Turki barat dan laut Baltik. Perang Krimea kadang-kadang dianggap sebagai konflik modern pertama yang memengaruhi peperangan pada masa depan.

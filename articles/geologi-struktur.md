@@ -2,7 +2,7 @@
 title: Geologi struktur
 category: Geologi struktur
 summary: Geologi struktur adalah salah satu cabang ilmu geologi yang masuk dalam jenis geologi dasar.
-tags: geologi struktur, geologi, struktur
+tags: geologi, struktur
 ---
 
 Geologi struktur adalah salah satu cabang ilmu geologi yang masuk dalam jenis geologi dasar. Kajian dalam geologi struktur meliputi gaya-gaya yang bekerja pada batuan dan pembentukan struktur geologi melalui proses-proses geologi dan mekanisme nya. Tujuan dari kajian geologi struktur adalah memberikan pemahaman terhadap struktur geologi dan tektonika lempeng yang berkaitan dengan deformasi batuan. Analisis geologi struktur secara khusus menggunakan analisis dinamika yang memperhitungkan energi, gaya, tegangan dan regangan. Pengumpulan data pada geologi struktur harus sinkron dan mengandalkan intuisi dan kreativitas agar dapat menghasilkan informasi yang lengkap.

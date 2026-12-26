@@ -1,16 +1,16 @@
 ---
 title: Uranium-235
 category: Bahan fisil
-summary: Uranium-235 ( 235 U atau U-235 ) adalah sebuah isotop uranium yang menyusun sekitar 0,72% uranium alam. Tidak seperti isotop uranium-238 yang dominan, ia bersifat fisil, yaitu dapat mempertahankan reaksi rantai nuklir.
-tags: bahan fisil, isotop uranium, radionuklida yang digunakan dalam penanggalan radiometrik, uranium
+summary: Uranium-235 (235 U atau U-235) adalah sebuah isotop uranium yang menyusun sekitar 0,72% uranium alam. Tidak seperti isotop uranium-238 yang dominan, ia bersifat fisil, yaitu dapat mempertahankan reaksi rantai nuklir.
+tags: isotop uranium, radionuklida yang digunakan dalam penanggalan radiometrik, uranium
 ---
 
-Uranium-235 ( 235 U atau U-235 ) adalah sebuah isotop uranium yang menyusun sekitar 0,72% uranium alam. Tidak seperti isotop uranium-238 yang dominan, ia bersifat fisil, yaitu dapat mempertahankan reaksi rantai nuklir. Ini merupakan satu-satunya isotop fisil yang ada di alam sebagai nuklida primordial.
+Uranium-235 (235 U atau U-235) adalah sebuah isotop uranium yang menyusun sekitar 0,72% uranium alam. Tidak seperti isotop uranium-238 yang dominan, ia bersifat fisil, yaitu dapat mempertahankan reaksi rantai nuklir. Ini merupakan satu-satunya isotop fisil yang ada di alam sebagai nuklida primordial.
 Uranium-235 memiliki waktu paruh 703,8 juta tahun. Ditemukan pada tahun 1935 oleh Arthur Jeffrey Dempster. Penampang nuklir untuk neutron termal lambat adalah sekitar 584,3±1 barn. Untuk neutron cepat ada di urutan 1 barn.
 Sebagian besar tetapi tidak semua penyerapan neutron menghasilkan fisi; hasil minoritas dalam penangkapan neutron membentuk uranium-236.
 ## Deret peluruhan alami
 ## Sifat fisi
-Fisi dari satu atom uranium-235 melepaskan ( ) di dalam reaktor. Itu setara dengan 19,54 TJ/mol, atau 83,14 TJ/kg. 8,8 MeV lainnya keluar dari reaktor sebagai anti-neutrino. Ketika dibombardir dengan neutron, salah satu dari banyak reaksi fisi yang dapat dialaminya adalah sebagai berikut (ditunjukkan pada gambar):
+Fisi dari satu atom uranium-235 melepaskan di dalam reaktor. Itu setara dengan 19,54 TJ/mol, atau 83,14 TJ/kg. 8,8 MeV lainnya keluar dari reaktor sebagai anti-neutrino. Ketika dibombardir dengan neutron, salah satu dari banyak reaksi fisi yang dapat dialaminya adalah sebagai berikut (ditunjukkan pada gambar):
 n + → + + 3 n
 Reaktor air berat dan beberapa reaktor bermoderasi grafit dapat menggunakan uranium alam, tetapi light water reactor harus menggunakan uranium yang diperkaya rendah karena penyerapan neutron yang lebih tinggi dari air ringan. Pengayaan uranium menghilangkan sebagian uranium-238 dan meningkatkan proporsi uranium-235. Uranium yang diperkaya tinggi, yang mengandung proporsi yang lebih besar dari uranium-235, kadang-kadang digunakan dalam kapal selam nuklir, reaktor penelitian dan senjata nuklir.
 Jika setidaknya satu neutron dari fisi uranium-235 menabrak nukleus lain dan menyebabkannya fisi, maka reaksi berantai akan terus berlanjut. Jika reaksi terus mempertahankan dirinya sendiri, itu dikatakan krtis, dan massa 235 U yang diperlukan untuk menghasilkan kondisi kritis dikatakan sebagai massa kritis. Reaksi berantai kritis dapat dicapai pada konsentrasi 235 U rendah jika neutron dari fisi dimoderasi untuk menurunkan kecepatannya, karena kemungkinan fisi dengan neutron lambat lebih besar. Reaksi berantai fisi menghasilkan fragmen massa menengah yang sangat radioaktif dan menghasilkan energi lebih lanjut dengan peluruhan radioaktifnya. Beberapa dari mereka menghasilkan neutron, yang disebut neutron tertunda, yang berkontribusi pada reaksi berantaiKeluaran daya reaktor nuklir disesuaikan dengan lokasi batang kendali yang mengandung unsur-unsur yang menyerap neutron dengan kuat, misalnya boron, kadmium, atau hafnium, di dalam inti reaktor. Dalam bom nuklir, reaksinya tidak terkendali dan sejumlah besar energi yang dilepaskan menciptakan ledakan nuklir.

@@ -2,7 +2,7 @@
 title: Taman Hutan Raya Bukit Soeharto
 category: Taman hutan raya
 summary: Taman Hutan Raya Bukit Soeharto adalah sebuah taman hutan raya yang terletak di Ibu Kota Nusantara tetapi untuk sementara masih berada dalam wilayah Kabupaten Kutai Kartanegara dan Kabupaten Penajam Paser Utara, Provinsi Kalimantan Timur de
-tags: taman hutan raya, konservasi alam di indonesia, tempat wisata di nusantara, taman, hutan
+tags: konservasi alam di indonesia, tempat wisata di nusantara, taman, hutan
 ---
 
 Taman Hutan Raya Bukit Soeharto adalah sebuah taman hutan raya yang terletak di Ibu Kota Nusantara tetapi untuk sementara masih berada dalam wilayah Kabupaten Kutai Kartanegara dan Kabupaten Penajam Paser Utara, Provinsi Kalimantan Timur dengan luas ± 61.850 hektare

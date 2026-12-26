@@ -1,11 +1,11 @@
 ---
 title: Revolusi
 category: Revolusi
-summary: Dalam ilmu politik, revolusi (Latin: revolutio , 'perubahan haluan') adalah transformasi cepat dan fundamental terhadap kelas, negara, etnis, atau struktur agama suatu masyarakat.
-tags: revolusi, perang kemerdekaan, sosiologi
+summary: Dalam ilmu politik, revolusi (Latin: revolutio, 'perubahan haluan') adalah transformasi cepat dan fundamental terhadap kelas, negara, etnis, atau struktur agama suatu masyarakat.
+tags: perang kemerdekaan, sosiologi
 ---
 
-Dalam ilmu politik, revolusi (Latin: revolutio , 'perubahan haluan') adalah transformasi cepat dan fundamental terhadap kelas, negara, etnis, atau struktur agama suatu masyarakat. Menurut sosiolog Jack Goldstone, semua revolusi mengandung "seperangkat elemen umum pada intinya: (a) upaya untuk mengubah rezim politik yang didasarkan pada visi (atau visi-visi) yang bersaing tentang tatanan yang adil, (b) mobilisasi massa informal atau formal yang signifikan, dan (c) upaya untuk memaksakan perubahan melalui tindakan-tindakan non-institusional seperti demonstrasi massa, protes, pemogokan, atau kekerasan."
+Dalam ilmu politik, revolusi (Latin: revolutio, 'perubahan haluan') adalah transformasi cepat dan fundamental terhadap kelas, negara, etnis, atau struktur agama suatu masyarakat. Menurut sosiolog Jack Goldstone, semua revolusi mengandung "seperangkat elemen umum pada intinya: (a) upaya untuk mengubah rezim politik yang didasarkan pada visi (atau visi-visi) yang bersaing tentang tatanan yang adil, (b) mobilisasi massa informal atau formal yang signifikan, dan (c) upaya untuk memaksakan perubahan melalui tindakan-tindakan non-institusional seperti demonstrasi massa, protes, pemogokan, atau kekerasan."
 Revolusi adalah suatu perubahan yang berlangsung secara cepat dan menyangkut dasar atau pokok-pokok kehidupan. Dalam revolusi, perubahan yang terjadi dapat direncanakan atau tanpa direncanakan terlebih dahulu dan dapat dijalankan tanpa kekerasan atau melalui kekerasan. Ukuran kecepatan suatu perubahan bersifat relatif. Misalnya revolusi industri yang membutuhkan waktu puluhan tahun karena mampu mengubah sendi-sendi pokok kehidupan masyarakat, seperti sistem kekeluargaan dan hubungan antara buruh dan majikan yang telah berlangsung selama ratusan tahun. Revolusi menghendaki suatu upaya untuk merobohkan, menjebol, membangun, dan memperbarui sistem lama menjadi sistem baru.
 ## Etimologi
 Kata benda Prancis "revolucion" berasal dari abad ke-13, dan padanannya dalam bahasa Inggris "revolution" berasal dari akhir abad ke-14. Kata tersebut kemudian dibatasi maknanya sebagai gerakan berputar benda-benda langit. "Revolusi" dalam arti perubahan mendadak dalam tatanan sosial pertama kali tercatat pada pertengahan abad ke-15. Pada tahun 1688, makna politis kata tersebut cukup familiar sehingga penggantian James II dengan William III disebut "Revolusi Agung".
@@ -21,7 +21,7 @@ Sejarah modern mencatat dan mengambil rujukan revolusi mula-mula pada Revolusi P
 Pada abad 20, terjadi sebuah perubahan revolusi sosial yang kemudian dikenal dengan Revolusi Rusia. Banyak pihak yang membedakan karakter Revolusi Rusia ini dengan Revolusi Prancis berdasarkan karakter kerakyatannya. Sementara Revolusi Prancis kerap disebut sebagai revolusi borjuis, sedangkan Revolusi Rusia disebut Revolusi Bolshevik, Proletar, atau Komunis. Model Revolusi Bolshevik kemudian ditiru dalam Perang Saudara Tiongkok pada 1949.
 Karakter kekerasan pada ciri revolusi dipahami sebagai sebagai akibat dari situasi ketika perubahan tata nilai dan norma yang mendadak telah menimbulkan kekosongan nilai dan norma yang dianut masyarakat.
 ## Pemimpin
-Revolusi umumnya mensyaratkan hadirnya seorang pemimpin kharismatik, berperannya sebuah partai pelopor ( avant garde ), adanya sebuah elemen ideologi.
+Revolusi umumnya mensyaratkan hadirnya seorang pemimpin kharismatik, berperannya sebuah partai pelopor (avant garde), adanya sebuah elemen ideologi.
 Dalam Revolusi Rusia, misalnya, Lenin dan tokoh puncak Partai Komunis mampu menjadi pemimpin yang kharismatik. Revolusi lain yang mengedepankan seorang tokoh, misalnya Fidel Castro di Kuba, Che Guevara di Amerika Selatan, Mao Tse-Tung di Republik Rakyat Tiongkok, Ho Chi Minh di Vietnam, Ayatullah Khomeini di Iran, Corazon Aquino di Filipina ketika Revolusi EDSA, dll.
 Dalam Revolusi merebut kemerdekaan Indonesia dari kolonialisme, revolusi ini juga melahirkan banyak tokoh kharismatik, misalnya Sukarno, H.O.S Tjokroaminoto, Tan Malaka dll.
 ## Referensi Oregon

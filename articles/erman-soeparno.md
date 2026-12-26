@@ -1,11 +1,11 @@
 ---
 title: Erman Soeparno
 category: Alumni Universitas Indonesia
-summary: Erman Soeparno ) adalah seorang politikus Indonesia yang pernah menjabat Menteri Tenaga Kerja dan Transmigrasi Indonesia di Kabinet Indonesia Bersatu pemerintahan Presiden Susilo Bambang Yudhoyono dan Wakil Presiden Muhammad Jusuf Kalla sej
-tags: alumni universitas indonesia, alumni universitas negeri jakarta, alumni universitas muslim indonesia, erman, soeparno
+summary: Erman Soeparno adalah seorang politikus Indonesia yang pernah menjabat Menteri Tenaga Kerja dan Transmigrasi Indonesia di Kabinet Indonesia Bersatu pemerintahan Presiden Susilo Bambang Yudhoyono dan Wakil Presiden Muhammad Jusuf Kalla sej
+tags: alumni universitas negeri jakarta, alumni universitas muslim indonesia, erman, soeparno
 ---
 
-Erman Soeparno ) adalah seorang politikus Indonesia yang pernah menjabat Menteri Tenaga Kerja dan Transmigrasi Indonesia di Kabinet Indonesia Bersatu pemerintahan Presiden Susilo Bambang Yudhoyono dan Wakil Presiden Muhammad Jusuf Kalla sejak 7 Desember 2005 hingga 22 Oktober 2009 menggantikan Fahmi Idris dalam perombakan kabinet jilid pertama. Ia merupakan tokoh dari Partai Kebangkitan Bangsa (PKB).
+Erman Soeparno adalah seorang politikus Indonesia yang pernah menjabat Menteri Tenaga Kerja dan Transmigrasi Indonesia di Kabinet Indonesia Bersatu pemerintahan Presiden Susilo Bambang Yudhoyono dan Wakil Presiden Muhammad Jusuf Kalla sejak 7 Desember 2005 hingga 22 Oktober 2009 menggantikan Fahmi Idris dalam perombakan kabinet jilid pertama. Ia merupakan tokoh dari Partai Kebangkitan Bangsa (PKB).
 ## Kehidupan pribadi
 Erman Soeparno lahir pada 20 Maret 1950 di Purworejo, Jawa Tengah sebagai anak sulung dari empat bersaudara dari pasangan Muhammad Sastrodihardjo dan Warinah. Ia menikah pada 24 Oktober 1973 di umur 25 tahun, sedangkan istrinya Meilana Rida Widiyastuti di umur 22 tahun.
 Erman pernah merasakan kesulitan dalam mencari pekerjaan karena banyak perusahaan yang tidak menyediakan lowongan pekerjaan. Ia yang hanya bermodalkan blanko, stofmap, dan menulis lamaran, kemudian keliling untuk mencari pekerjaan. Karena tak jua menemukan pekerjaan, terpaksa ia menerima tawaran menjadi mandor bangunan dengan mengawasi pekerja bangunan dan dibayar harian. Sejak tahun 1994, ia menjadi anggota dewan pengurus di beberapa perusahaan.
@@ -23,6 +23,6 @@ Jabatannya sebagai Menteri Tenaga Kerja dan Transmigrasi berakhir pada 20 Oktobe
 - Bintang Mahaputera Adipradana oleh Presiden Republik Indonesia (13 Oktober 2014).
 ## Kontroversi
 ## Program 'Ayo PHK'
-Akibat krisis keuangan global berdampak pada nasib para buruh di berbagai unit usaha dan perusahaan, maka Departemen Tenaga Kerja dan Transmigrasi meluncurkan program Ayo Pokoke Harus Kerja atau Ayo PHK . Pelaksanaan program ini memakan biaya Anggaran Pendapatan dan Belanja Daerah sebesar Rp1,2 triliun. Tujuan program ini adalah menciptakan usaha-usaha di sektor riil dan berbagai program pemberdayaan masyarakat. Para buruh yang terkena Pemutusan Hubungan Kerja (PHK) menjadi sasaran program ini.
+Akibat krisis keuangan global berdampak pada nasib para buruh di berbagai unit usaha dan perusahaan, maka Departemen Tenaga Kerja dan Transmigrasi meluncurkan program Ayo Pokoke Harus Kerja atau Ayo PHK. Pelaksanaan program ini memakan biaya Anggaran Pendapatan dan Belanja Daerah sebesar Rp1,2 triliun. Tujuan program ini adalah menciptakan usaha-usaha di sektor riil dan berbagai program pemberdayaan masyarakat. Para buruh yang terkena Pemutusan Hubungan Kerja (PHK) menjadi sasaran program ini.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Erman_Soeparno

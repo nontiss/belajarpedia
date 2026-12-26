@@ -2,12 +2,12 @@
 title: AS Roma
 category: A.S. Roma
 summary: Associazione Sportivo Roma atau biasa di sebut dengan A.S. Roma atau Roma saja adalah klub sepak bola yang bermarkas di Roma, Italia.
-tags: a.s. roma, klub sepak bola italia
+tags: klub sepak bola italia
 ---
 
 Associazione Sportivo Roma atau biasa di sebut dengan A.S. Roma atau Roma saja adalah klub sepak bola yang bermarkas di Roma, Italia. AS Roma meraih Di panggung Eropa Roma memenangkan Piala Inter-Cities Fairs pada 1960-61 tiga gelar Serie A dan juara edisi pertama Liga Konferensi Eropa UEFA pada musim 2021–2022. Francesco Totti dan Daniele De Rossi merupakan pemain yang paling setia terhadap klub ini dan dianggap sebagai legenda terbesar klub.
 Roma telah menjuarai Serie A tiga kali, pertama di 1941–1942 kemudian pada 1982–1983 dan pada 2000–2001, serta memenangkan sembilan gelar Coppa Italia dan Supercoppa Italiana dua gelar. Di panggung Eropa, Roma memenangkan Piala Inter-Cities Fairs pada 1960-61, mendekati kemenangan Piala Eropa pada 1983-84 (kalah di final bermain di kandang melawan Liverpool setelah adu penalti), berakhir sebagai runner-up di Piala UEFA untuk 1990-1991 (kalah agregat melawan Inter Milan). Dan menjuarai Liga Konfederasi UEFA pada 2021-2022 setelah mengalahkan Feyenoord di Final.
-Pertandingan kandang saat ini bermain di Stadion Olimpiade Roma, tempat mereka berbagi dengan rival sekota Lazio. Dengan kapasitas lebih dari 72.000, itu adalah stadion dengan kapasitas terbesar kedua di Italia, di bawah kapasitas yang dimiliki San Siro . Pada bulan September 2009 klub mengumumkan rencana untuk membangun stadion berkapasitas 55.000 yang baru di pinggiran barat Roma. Desain adalah model setelah stadion sepak bola Inggris dengan tujuan yang untuk memberikan pendukung melihat lebih dekat di lapangan. Pada September 2011, diumumkan bahwa presiden baru, Thomas R. DiBenedetto, telah mencapai kesepakatan dengan wali kota Roma, Gianni Alemanno, untuk memiliki stadion baru selesai pada tahun 2016. Seperti rencana sebelumnya oleh Sensi, stadion baru ini harus dimodelkan setelah stadion Inggris.
+Pertandingan kandang saat ini bermain di Stadion Olimpiade Roma, tempat mereka berbagi dengan rival sekota Lazio. Dengan kapasitas lebih dari 72.000, itu adalah stadion dengan kapasitas terbesar kedua di Italia, di bawah kapasitas yang dimiliki San Siro. Pada bulan September 2009 klub mengumumkan rencana untuk membangun stadion berkapasitas 55.000 yang baru di pinggiran barat Roma. Desain adalah model setelah stadion sepak bola Inggris dengan tujuan yang untuk memberikan pendukung melihat lebih dekat di lapangan. Pada September 2011, diumumkan bahwa presiden baru, Thomas R. DiBenedetto, telah mencapai kesepakatan dengan wali kota Roma, Gianni Alemanno, untuk memiliki stadion baru selesai pada tahun 2016. Seperti rencana sebelumnya oleh Sensi, stadion baru ini harus dimodelkan setelah stadion Inggris.
 ## Sejarah
 A.S. Roma didirikan pada musim panas 1927 oleh Italo Foschi dengan cara menggabungkan 3 klub sepak bola dari kota Roma,Italia yaitu Roman FC, SS Alba-Audace dan Fortitudo-Pro Roma SGS. Alasan dari merger ketiga klub ini adalah untuk membentuk sebuah klub sepak bola yang kuat untuk menjadi rival dari klub-klub sepak bola Italia bagian Utara. Namun dari penggabungan ini, ada satu klub di kota Roma waktu itu yang tidak ikut bergabung, yaitu Lazio karena suatu intervensi dari Jenderal Vaccaro, anggota klub dan eksekutif dari Federasi Sepak Bola Italia.
 Tujuan merger adalah untuk memberikan klub ibu kota Italia yang kuat untuk menyaingi klub-klub Italia Utara yang lebih dominan pada saat itu. Satu-satunya klub besar Romawi yang menolak merger adalah S.S. Lazio karena campur tangan tentara Jenderal Vaccaro, anggota klub dan eksekutif Federasi Sepak Bola Italia (FIGC). Ketiga klub pendirinya terdegradasi, tetapi FIGC yang berhaluan fasis bertaruh atas kapasitas tim baru tersebut untuk memberikan representasi yang lebih kuat ke ibu kota Italia, dan mereka dianugerahi wild card untuk Divisione Nazionale, cikal bakal Serie A. Klub ini memainkan musim awalnya di stadion Motovelodromo Appio, sebelum menetap di jalanan kelas pekerja Testaccio, di mana klub ini membangun Campo Testaccio yang seluruhnya terbuat dari kayu; ini dibuka pada bulan November 1929. Musim awal di mana Roma membuat prestasi besar adalah kejuaraan 1930-31, di mana klub tersebut finis sebagai runner-up di belakang Juventus F.C.. Kapten Attilio Ferraris, bersama Guido Masetti, Fulvio Bernardini dan Rodolfo Volk adalah pemain yang sangat penting pada periode ini.
@@ -27,7 +27,7 @@ Tahun 1990-an merupakan awal munculnya striker Francesco Totti yang menjadi peng
 ## Periode Millenium dan Kebangkitan
 Roma kembali bergairah dalam tahun 2000-an, dekade ini dimulai dengan perombakan besar dengan memenangkan Scudetto ketiga mereka pada musim 2000-01, saat itu scudetto dimenangkan pada hari terakhir musim dengan mengalahkan Parma 3-1 dan mengungguli Juventus dengan selisih dua poin. Kapten Roma, Francesco Totti merupakan pemain yang berjasa besar untuk mengantarkan kemenangan dan ia akan menjadi salah satu pahlawan utama dalam sejarah AS Roma. Pemain penting lain yang turut mengantarkan AS Roma meraih Scudetto ketiga termasuk Aldair, Cafu, Gabriel Batistuta dan Vincenzo Montella.
 Klub berusaha untuk mempertahankan gelar di musim berikutnya tetapi berakhir sebagai runner-up di bawah Juventus dengan selisih hanya satu poin. Roma kembali dikapitalisasi beberapa waktu di musim 2003-04. Pada November 2003 sebesar € 37,5 juta disuntikkan oleh "Roma 2000" untuk menutup kerugian setengah tahun dari tahun sebelumnya. Dan sekali lagi pada 30 Juni sebesar € 44.570.000 dikucurkan untuk menyehatkan kondisi keuangan Klub. Melalui pasar saham, lebih jauh € 19,850 juta saham baru yang diterbitkan, dan pada akhir tahun, modal saham adalah € 19.878.000, dan tidak berubah pada 2011. Musim berikutnya kepergian Walter Samuel seharga € 25 juta dan Emerson senilai €, 28 juta yang berdampak pada penurunan kekuatan skuat, sehingga Giallorossi menyelesaikan musim 2011 di tempat kedelapan, salah satu yang terburuk musim dalam beberapa musim terakhir.
-Sebuah skandal Serie A terungkap selama 2006 dan Roma adalah salah satu tim yang tidak terlibat, setelah hukuman ditetapkan kepada Klub-klub yang terlibat skandal, Roma mendapat berkah atas dihukumnya Klub yang terlibat Skandal dan kembali diklasifikasikan sebagai runner-up pada 2005-06 ; musim yang sama di mana mereka menyelesaikan Ajang di Coppa Italia sebagai Runner-up karena kalah dari Internazionale. Dalam dua musim berikutnya, Roma menduduki posisi runner-up Serie A, yang berarti bahwa pada tahun 2000-an berhasil mencapai posisi dua teratas lebih dari satu dekade dalam sejarah mereka. Sementara itu di Liga Champions, mereka mencapai perempat final untuk menghadapi Manchester United. Pada partai pertama di kandang mereka mampu mengalahkan Manchester United dengan skor 2-1 walau harus tunduk dengan skor 7-1 di Manchester.
+Sebuah skandal Serie A terungkap selama 2006 dan Roma adalah salah satu tim yang tidak terlibat, setelah hukuman ditetapkan kepada Klub-klub yang terlibat skandal, Roma mendapat berkah atas dihukumnya Klub yang terlibat Skandal dan kembali diklasifikasikan sebagai runner-up pada 2005-06; musim yang sama di mana mereka menyelesaikan Ajang di Coppa Italia sebagai Runner-up karena kalah dari Internazionale. Dalam dua musim berikutnya, Roma menduduki posisi runner-up Serie A, yang berarti bahwa pada tahun 2000-an berhasil mencapai posisi dua teratas lebih dari satu dekade dalam sejarah mereka. Sementara itu di Liga Champions, mereka mencapai perempat final untuk menghadapi Manchester United. Pada partai pertama di kandang mereka mampu mengalahkan Manchester United dengan skor 2-1 walau harus tunduk dengan skor 7-1 di Manchester.
 Setelah awal yang mengecewakan pada musim 2009-10, Claudio Ranieri menggantikan Luciano Spalletti sebagai pelatih. Pada saat itu, Roma terpuruk di papan bawah Serie A setelah kalah dari Juventus dan Genoa. Meskipun kemunduran ini, Roma kemudian memulai musim dengan rekor tak terkalahkan yang luar biasa dari 24 pertandingan di Serie A - yang terakhir menang dari 2-1 atas rival se-kotanya Lazio.
 ## Akhir Era Sensi
 Pada musim panas tahun 2010, keluarga Sensi setuju untuk melepaskan kontrol mereka terhadap AS Roma. Ini turut mengakhiri masa pemerintahan presiden dari keluarga Sensi yang telah memimpin klub sejak 1993. Sampai pemilik baru diangkat, Rosella Sensi akan melanjutkan peran sebagai Presiden klub. Musim 2010-11 Roma mulai dengan kemenangan pada tingkat domestik dan level Eropa. Ini termasuk mengalahkan tim seperti Cagliari, Brescia dan kekalahan 2-0 melawan Bayern München di tahap grup Liga Champions. Juga disertai dengan kemenangan melawan Inter Milan dan kemenangan sensasional melawan Bayern München pada laga away, yang membawa Roma menang dengan agregat 3-2. Setelah serangkaian hasil buruk tanpa kemenangan dari lima pertandingan berturut-turut, Claudio Ranieri mengundurkan diri sebagai pelatih kepala pada bulan Februari 2011, dan mantan striker Vincenzo Montella diangkat sebagai Pelatih sementara sampai akhir musim.
@@ -55,10 +55,10 @@ Sebuah julukan populer lainnya adalah I Lupi (serigala), Serigala selalu tampil 
 ## Pemasok Kostum dan Sponsor
 Catatan: Seragam AS Roma musim 2013-14 tidak menggunakan merek apapun juga karena kontrak dengan Kappa dihentikan pada musim 2012-13 dan kontrak dengan Nike baru dimulai pada musim 2014-15, walau seragam tersebut sebenarnya diproduksi oleh Asics namun tanpa perjanjian untuk menampilkan merek Asics di seragam mereka.
 ## Pendukung dan Rivalitas
-AS Roma adalah yang memiliki Fans terbanyak kelima selain Juventus, Internazionale, Milan dan Napoli dengan sekitar 7% dari penggemar sepak bola Italia mendukung AS Roma (menurut penelitian Institut Doxa-L'Espresso terhadap April 2006). Secara historis Bagian terbesar dari pendukung AS Roma di kota Roma datang dari penduduk kota bagian dalam, terutama Testaccio. Kelompok Fans pendukung AS Roma yang tertua adalah Commando Ultra Curva Sud biasa disingkat CUCS ; kelompok ini didirikan oleh penggabungan kelompok-kelompok kecil dan dianggap salah satu yang paling bersejarah dalam sejarah sepak bola Eropa. Namun, pada pertengahan 1990-an CUCS telah dirampas oleh kelompok yang bersaing dan akhirnya bubar. Sejak saat itu, Curva Sud dari Stadion Olimpico telah dikendalikan oleh kelompok sayap kanan seperti: AS Roma Ultras, BOYS, Giovinezza dan lainnya. Pada bulan September 2009 klub mengumumkan rencana untuk membangun baru stadion berkapasitas 55.000 di pinggiran barat Roma.
+AS Roma adalah yang memiliki Fans terbanyak kelima selain Juventus, Internazionale, Milan dan Napoli dengan sekitar 7% dari penggemar sepak bola Italia mendukung AS Roma (menurut penelitian Institut Doxa-L'Espresso terhadap April 2006). Secara historis Bagian terbesar dari pendukung AS Roma di kota Roma datang dari penduduk kota bagian dalam, terutama Testaccio. Kelompok Fans pendukung AS Roma yang tertua adalah Commando Ultra Curva Sud biasa disingkat CUCS; kelompok ini didirikan oleh penggabungan kelompok-kelompok kecil dan dianggap salah satu yang paling bersejarah dalam sejarah sepak bola Eropa. Namun, pada pertengahan 1990-an CUCS telah dirampas oleh kelompok yang bersaing dan akhirnya bubar. Sejak saat itu, Curva Sud dari Stadion Olimpico telah dikendalikan oleh kelompok sayap kanan seperti: AS Roma Ultras, BOYS, Giovinezza dan lainnya. Pada bulan September 2009 klub mengumumkan rencana untuk membangun baru stadion berkapasitas 55.000 di pinggiran barat Roma.
 Lagu kebangsaan klub paling dikenal dan menjadi motto adalah Roma, Roma, Roma yang diciptakan oleh Antonello Venditti seorang kader Partai Komunis Italia, yang juga menyanyikan lagu Communisti al Sole. Makna lagu kurang lebih memiliki makna "Roma tidak untuk dipertanyakan, tetapi untuk dicintai" dan dinyanyikan setiap sebelum pertandingan, lagu Grazie Roma, dengan penyanyi yang sama, dimainkan pada akhir pertandingan kandang saat menang. Baru-baru ini reff utama dari The White Stripes lagu dari Seven Nation Army juga telah menjadi sangat populer dalam pertandingan.
 ## Rivalitas
-Dalam sepak bola Italia AS Roma adalah klub dengan banyak persaingan, pertama dan terpenting adalah persaingan mereka dengan rival se-kota mereka SS Lazio. Derby antara keduanya disebut Derby della Capitale , itu adalah pertandingan satu tim se-kota (derby) yang paling panas dan emosional dalam sejarah persaingan sepak bola di dunia. Hasil telah melihat beberapa kasus kekerasan pada masa lalu termasuk kematian Fans Lazio, Vincenzo Paparelli di musim 1979-1980 sebagai akibat dari sebuah senjata api ditembakkan dari Tribun Curva Sud. Kebencian Roma juga terhadap fans Ultras Internazionale, Boys SAN yang tergabung dalam Curva Nord, yang pernah membuat spanduk "Di Roma hanya ada Lazio", kelompok supporter Internazionale juga pernah membakar jersey Roma ketika musim 2009-2010, saat persaingan Roma di bawah komando Ranieri berhasil merebut posisi puncak 3 minggu sebelum Internazionale kembali kepuncak dan juara, saat Roma dijegal Sampdoria 2-1.
+Dalam sepak bola Italia AS Roma adalah klub dengan banyak persaingan, pertama dan terpenting adalah persaingan mereka dengan rival se-kota mereka SS Lazio. Derby antara keduanya disebut Derby della Capitale, itu adalah pertandingan satu tim se-kota (derby) yang paling panas dan emosional dalam sejarah persaingan sepak bola di dunia. Hasil telah melihat beberapa kasus kekerasan pada masa lalu termasuk kematian Fans Lazio, Vincenzo Paparelli di musim 1979-1980 sebagai akibat dari sebuah senjata api ditembakkan dari Tribun Curva Sud. Kebencian Roma juga terhadap fans Ultras Internazionale, Boys SAN yang tergabung dalam Curva Nord, yang pernah membuat spanduk "Di Roma hanya ada Lazio", kelompok supporter Internazionale juga pernah membakar jersey Roma ketika musim 2009-2010, saat persaingan Roma di bawah komando Ranieri berhasil merebut posisi puncak 3 minggu sebelum Internazionale kembali kepuncak dan juara, saat Roma dijegal Sampdoria 2-1.
 Dengan Napoli, Roma juga bersaing di Derby del Sole persaingan yang berarti "Derby Matahari". Saat ini juga persaingan antar fans klub raksasa Serie A lainnya seperti Juventus (persaingan lahir terutama pada 1980-an), Milan dan Inter (meningkat dalam tahun-tahun terakhir) yang bersaing untuk dapat menduduki zona Liga Champions.
 Di luar Italia, Roma memiliki rivalitas dengan beberapa klub, seperti:
 - Liverpool F.C. permusuhan terjadi sejak Final Liga Champions 1983.
@@ -74,31 +74,31 @@ Roma memiliki banyak presiden selama sejarah mereka, beberapa di antaranya telah
 ## Prestasi
 ## Gelar Nasional
 Serie A:
-- Juara (3) : 1941–42, 1982–83, 2000–01
+- Juara (3): 1941–42, 1982–83, 2000–01
 Coppa Italia:
-- Juara (9) : 1963–64, 1968–69, 1979–80, 1980–81, 1983–84, 1985–86, 1990–91, 2006–07, 2007–08
-Supercoppa Italiana :
-- Juara (2) : 2001, 2007
-Serie B :
-- Juara (1) : 1951–52
+- Juara (9): 1963–64, 1968–69, 1979–80, 1980–81, 1983–84, 1985–86, 1990–91, 2006–07, 2007–08
+Supercoppa Italiana:
+- Juara (2): 2001, 2007
+Serie B:
+- Juara (1): 1951–52
 Coppa C.O.N.I.
-- Juara (1) : 1928
+- Juara (1): 1928
 ## Gelar Internasional
 Piala Fairs
-- Juara (1) : 1960–61
+- Juara (1): 1960–61
 Liga Champions UEFA
-- Runner up (1) : 1983–84
+- Runner up (1): 1983–84
 Liga Eropa UEFA
-- Runner up (2) : 1990–91, 2022–23
+- Runner up (2): 1990–91, 2022–23
 Liga Konferensi Eropa UEFA
-- Juara (1) : 2021–22
+- Juara (1): 2021–22
 Piala Anglo Italian
-- Juara (1) : 1971–72
+- Juara (1): 1971–72
 Amsterdam Tournament:
-- Runner Up (2) : 1983, 1992
+- Runner Up (2): 1983, 1992
 ## Gelar Lainnya
 MLS All-Star Game
-- Juara (1) : 2013
+- Juara (1): 2013
 ## Hall of Fame
 Pada tanggal 7 Oktober 2012, Hall of Fame Roma diumumkan.
 The Hall of Fame sebagai pemain melalui situs resmi klub dan khusus Hall of Fame panel.

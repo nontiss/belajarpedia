@@ -1,11 +1,11 @@
 ---
 title: Agung Laksono
 category: Alumni Universitas Kristen Indonesia
-summary: Raden Agung Laksono ( ) adalah seorang politikus Indonesia yang sekarang menjabat sebagai anggota Dewan Pertimbangan Presiden sejak 13 Desember 2019.
-tags: alumni universitas kristen indonesia, tokoh jawa, tokoh jawa tengah, agung, laksono
+summary: Raden Agung Laksono adalah seorang politikus Indonesia yang sekarang menjabat sebagai anggota Dewan Pertimbangan Presiden sejak 13 Desember 2019.
+tags: tokoh jawa, tokoh jawa tengah, agung, laksono
 ---
 
-Raden Agung Laksono ( ) adalah seorang politikus Indonesia yang sekarang menjabat sebagai anggota Dewan Pertimbangan Presiden sejak 13 Desember 2019. Ia juga pernah menjabat sebagai Menteri Koordinator Bidang Kesejahteraan Rakyat untuk masa jabatan 2009–2014 dan juga pernah menjabat sebagai Ketua Dewan Perwakilan Rakyat masa jabatan 2004–2009. Dalam Musyawarah Nasional Partai Golkar pada tahun 2004 dan 2009, ia terpilih sebagai Wakil Ketua Umum DPP partai. Pada Musyawarah Nasional IX Partai Golkar pada tahun 2014 di Jakarta, ia terpilih sebagai Ketua Umum DPP Partai Golkar menggantikan Aburizal Bakrie.
+Raden Agung Laksono adalah seorang politikus Indonesia yang sekarang menjabat sebagai anggota Dewan Pertimbangan Presiden sejak 13 Desember 2019. Ia juga pernah menjabat sebagai Menteri Koordinator Bidang Kesejahteraan Rakyat untuk masa jabatan 2009–2014 dan juga pernah menjabat sebagai Ketua Dewan Perwakilan Rakyat masa jabatan 2004–2009. Dalam Musyawarah Nasional Partai Golkar pada tahun 2004 dan 2009, ia terpilih sebagai Wakil Ketua Umum DPP partai. Pada Musyawarah Nasional IX Partai Golkar pada tahun 2014 di Jakarta, ia terpilih sebagai Ketua Umum DPP Partai Golkar menggantikan Aburizal Bakrie.
 ## Kehidupan
 Setelah menamatkan pendidikan dasar dan menengahnya di SMA Negeri 4 Medan, ia melanjutkan studi di Universitas Kristen Indonesia di Fakultas Kedokteran dan lulus pada tahun 1972.
 Periode 1993–1998, ia menjabat Direktur Utama PT Cakrawala Andalas Televisi (antv) dan Menteri Negara Pemuda dan Olahraga pada Kabinet Pembangunan VII (1998) di bawah Presiden Soeharto. Ia kembali menjabat pada periode 1998–1999 di Kabinet Reformasi Pembangunan. Periode 1999–2004, ia menjabat sebagai anggota DPR RI. Ia kemudian menggantikan jabatan Akbar Tandjung sebagai Ketua Dewan Perwakilan Rakyat.

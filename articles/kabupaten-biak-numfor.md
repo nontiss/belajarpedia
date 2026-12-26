@@ -2,14 +2,14 @@
 title: Kabupaten Biak Numfor
 category: Kabupaten Biak Numfor
 summary: Kabupaten Biak Numfor merupakan salah satu kabupaten di provinsi Papua, Indonesia. Ibu kota kabupaten ini terletak di Distrik Biak Kota.
-tags: kabupaten biak numfor, kabupaten di papua, kabupaten di indonesia, kabupaten, numfor
+tags: kabupaten di papua, kabupaten di indonesia, kabupaten, numfor
 ---
 
 Kabupaten Biak Numfor merupakan salah satu kabupaten di provinsi Papua, Indonesia. Ibu kota kabupaten ini terletak di Distrik Biak Kota. Wilayah otonom yang kini disebut sebagai Kabupaten Supiori pernah menjadi bagian dari kabupaten ini, sebelum mengalami pemekaran wilayah. Penduduk kabupaten ini pada akhir tahun 2024 berjumlah 150.318 jiwa. Kabupaten yang berdampingan dengan Kabupaten Supiori ini memiliki dua pulau utama, yaitu Pulau Biak dan Pulau Numfor.
 ## Angkatan Kerja
 Pada tahun 2024, jumlah angkatan kerja di Kabupaten Biak Numfor tercatat sebanyak 70.193 orang dengan tingkat partisipasi angkatan kerja sebesar 74,06 persen, terdiri dari 36.217 laki-laki dan 29.164 perempuan yang bekerja serta 2.974 laki-laki dan 1.838 perempuan yang menganggur. Berdasarkan status pekerjaan utama, terdapat 18.506 pekerja berusaha sendiri, 9.774 berusaha dibantu buruh tidak tetap atau tidak dibayar, 668 berusaha dibantu buruh tetap atau dibayar, 19.975 buruh atau karyawan atau pegawai, 1.638 pekerja bebas, dan 14.820 pekerja keluarga tidak dibayar. Jumlah pencari kerja terdaftar sebanyak 307 orang terdiri dari 160 laki-laki dan 147 perempuan, dengan tingkat penempatan kerja mencapai 121 orang terdiri dari 74 laki-laki dan 47 perempuan. Pencari kerja terbanyak berasal dari lulusan SMTA umum sebanyak 156 orang dan SMTA kejuruan sebanyak 80 orang, sedangkan penempatan terbanyak juga berasal dari SMTA umum sebanyak 63 orang dan SMTA kejuruan sebanyak 26 orang.
 ## Suku bangsa
-Berdasarkan proyeksi penduduk pertengahan tahun dengan dasar data hasil Sensus Penduduk Tahun 2010, jumlah penduduk Kabupaten Biak Numfor Tahun 2011 adalah 130.593 jiwa yang terdiri dari 67.194 laki‐laki dan 63.399 perempuan. Jumlah penduduk paling besar berada di distrik Biak Kota sebesar 43.134 jiwa dengan kepadatan penduduk 1.005,69 jiwa/km 2 .
+Berdasarkan proyeksi penduduk pertengahan tahun dengan dasar data hasil Sensus Penduduk Tahun 2010, jumlah penduduk Kabupaten Biak Numfor Tahun 2011 adalah 130.593 jiwa yang terdiri dari 67.194 laki‐laki dan 63.399 perempuan. Jumlah penduduk paling besar berada di distrik Biak Kota sebesar 43.134 jiwa dengan kepadatan penduduk 1.005,69 jiwa/km 2.
 Suku bangsa mayoritas di kabupaten ini adalah suku Biak, dan ada juga suku Papua lainnya, serta suku pendatang dari wilayah lain di Indonesia. Data Sensus Penduduk Indonesia 2010, penghitungan berdasarkan penduduk jenis kelamin laki-laki, maka penduduk asli orang Papua sebanyak 48.021 jiwa (73,20%), sementara orang non asli Papua sebanyak 17.579 jiwa (26,80%).
 ## Agama
 Data Kementerian Dalam Negeri tahun 2024 mencatat bahwa mayoritas penduduk kabupaten Biak Numfor memeluk agama Kristen yakni 84,25% di mana Protestan 82,07% dan Katolik 2,18%.

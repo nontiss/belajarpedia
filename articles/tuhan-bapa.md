@@ -2,7 +2,7 @@
 title: Tuhan Bapa
 category: Tuhan
 summary: YAHWEH adalah Tuhan yang disembah oleh Abraham, Isak, Yakub.YAHWEH juga Tuhan yang menjadi semak belukar yang terbakar pada saat menampakkan diri kepada Musa.
-tags: tuhan
+tags:
 ---
 
 YAHWEH adalah Tuhan yang disembah oleh Abraham, Isak, Yakub.YAHWEH juga Tuhan yang menjadi semak belukar yang terbakar pada saat menampakkan diri kepada Musa.

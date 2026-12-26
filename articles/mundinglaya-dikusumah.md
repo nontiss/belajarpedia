@@ -2,7 +2,7 @@
 title: Mundinglaya Dikusumah
 category: Cerita rakyat Sunda
 summary: Mundinglaya Dikusumah adalah cerita rakyat dari masyarakat Sunda. Cerita rakyat tersebut menceritakan kehidupan seorang pangeran yang kemudian diangkat menjadi raja saat Prabu Siliwangi memerintah kerajaan tersebut.
-tags: cerita rakyat sunda, mundinglaya, dikusumah
+tags: mundinglaya, dikusumah
 ---
 
 Mundinglaya Dikusumah adalah cerita rakyat dari masyarakat Sunda. Cerita rakyat tersebut menceritakan kehidupan seorang pangeran yang kemudian diangkat menjadi raja saat Prabu Siliwangi memerintah kerajaan tersebut. Kerajaan Sunda sendiri sering disebut oleh orang Sunda sebagai Pajajaran (nama ibu kota kerajaan) setelah Cirebon dan Banten memisahkan diri dari kerajaan tersebut.

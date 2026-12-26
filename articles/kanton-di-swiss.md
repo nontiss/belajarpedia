@@ -10,8 +10,8 @@ Pada abad ke-16, Konfederasi Swiss terdiri atas 13 negara yang mempunyai pemerin
 Keenam kanton hutan adalah republik-republik yang demokratis sementara ketujuh kanton perkotaan diperintah oleh dewan-dewan kota. Namun, dewan-dewan kota ini dikuasai oleh sejumlah kecil oligarki yang terdiri atas warga-warga yang kaya. Kanton-kanton perkotaan ini mencakup Zürich, Bern, dan Basel.
 Masing-masing kanton mempunyai konstitusi, dewan legislatif, pemerintahan dan pengadilannya sendiri. Kebanyakan dari dewan legislatif dari kanton-kanton ini adalah parlemen unikameral. Ukurannya berbeda-beda – antara 58 hingga 200 kursi. Beberapa dewan legislatifnya berbentuk majelis umum (Landsgemeinde). Pemerintahan kanton terdiri dari lima atau tujuh anggota, tergantung pada kantonnya sendiri. Untuk nama-nama lembaga-lembaganya, lihat Daftar dewan legislatif dan eksekutif Kanton-kanton Swiss.
 Semua tugas yang tidak secara eksplisit disebutkan sebagai tugas Konfederasi menurut Konstitusi Swiss menjadi tanggung jawab kanton. Kantonlah yang menentukan sejauh mana otonomi munisipalitas, jadi hal ini sangat berbeda-beda. Ukuran-ukuran kanton ini sangat berbeda-beda: dari cuma 37 hingga 7,105 km2; populasinya pun berbeda-beda dari 14.900 hingga 1.244.400.
-Dalam masalah-masalah kanton, demokrasi langsung dalam bentuk dewan umum ( Landsgemeinde ) kini dibatasi hanya pada kanton Appenzell Innerrhoden dan Glarus. Di kanton-kanton lainnya, hak-hak demokratis diungkapkan dalam bentuk penggunaan kotak suara. Sejak dibentuknya Kanton Jura pada 1978 tidak ada lagi kanton yang baru.
-Menurut konstitusi 1999, jumlah kanton secara resmi adalah 26, tetapi jumlah negara bagian ( Stände ) yang berkaitan dengan pemilihan Dewan Negara ( Ständerat ) dan pemilihan dalam Inisiatif federal, ada 23: kanton Unterwalden, Appenzell, dan Basel masing-masing dihitung sebagai setengah kanton. Unterwalden dibagi menjadi Obwalden dan Nidwalden, Appenzell menjadi Innerrhoden dan Ausserrhoden, sementara Basel dibagi menjadi Basel-Stadt dan Basel-Landschaft.
+Dalam masalah-masalah kanton, demokrasi langsung dalam bentuk dewan umum (Landsgemeinde) kini dibatasi hanya pada kanton Appenzell Innerrhoden dan Glarus. Di kanton-kanton lainnya, hak-hak demokratis diungkapkan dalam bentuk penggunaan kotak suara. Sejak dibentuknya Kanton Jura pada 1978 tidak ada lagi kanton yang baru.
+Menurut konstitusi 1999, jumlah kanton secara resmi adalah 26, tetapi jumlah negara bagian (Stände) yang berkaitan dengan pemilihan Dewan Negara (Ständerat) dan pemilihan dalam Inisiatif federal, ada 23: kanton Unterwalden, Appenzell, dan Basel masing-masing dihitung sebagai setengah kanton. Unterwalden dibagi menjadi Obwalden dan Nidwalden, Appenzell menjadi Innerrhoden dan Ausserrhoden, sementara Basel dibagi menjadi Basel-Stadt dan Basel-Landschaft.
 Tabel di bawah mencantumkan kanton-kanton menurut urutan konstitusinya
 Bendera
 Singkatan
@@ -67,7 +67,7 @@ Jerman
 romans
 Spanyol
 Esperanto 1
-AG Aargau (jarang: Argovia ) Argovie Argovia Argovia Argovia Argovio
+AG Aargau (jarang: Argovia) Argovie Argovia Argovia Argovia Argovio
 AI Appenzell Innerrhoden (Appenzell Inner-Rhodes) Appenzell Rhodes-Intérieures Appenzello Interno Appenzell dadens Appenzell Rodas Interiores
 AR Appenzell Ausserrhoden (Appenzell Outer-Rhodes) Appenzell Rhodes-Extérieures Appenzello Esterno Appenzell dador Appenzell Rodas Exteriores
 BS Basel-Stadt (Basel atau Basel City) Bâle-Ville Basilea Città Basilea-Citad Basilea Ciudad Bazelo-Urbo

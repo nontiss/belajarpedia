@@ -1,11 +1,11 @@
 ---
 title: Kohn Pedersen Fox
 category: Perusahaan Amerika Serikat
-summary: Kohn Pedersen Fox Associates ( KPF ) adalah sebuah biro arsitektur asal Amerika yang menyediakan jasa perencanaan induk, pemrograman, arsitektur, dan interior, untuk klien pemerintah maupun swasta.
-tags: perusahaan amerika serikat, firma arsitektur, pedersen
+summary: Kohn Pedersen Fox Associates (KPF) adalah sebuah biro arsitektur asal Amerika yang menyediakan jasa perencanaan induk, pemrograman, arsitektur, dan interior, untuk klien pemerintah maupun swasta.
+tags: firma arsitektur, pedersen
 ---
 
-Kohn Pedersen Fox Associates ( KPF ) adalah sebuah biro arsitektur asal Amerika yang menyediakan jasa perencanaan induk, pemrograman, arsitektur, dan interior, untuk klien pemerintah maupun swasta. KPF merupakan salah satu biro arsitektur terbesar di New York City.
+Kohn Pedersen Fox Associates (KPF) adalah sebuah biro arsitektur asal Amerika yang menyediakan jasa perencanaan induk, pemrograman, arsitektur, dan interior, untuk klien pemerintah maupun swasta. KPF merupakan salah satu biro arsitektur terbesar di New York City.
 ## Proyek terbaru
 Proyek KPF meliputi ruang publik dan budaya, gedung perkantoran komersial, fasilitas transportasi, pengembangan perumahan dan penyantunan, fasilitas pendidikan dan institusi, serta pengembangan mixed-use.
 Proyek KPF selama sepuluh tahun terakhir meliputi Pusat Riset Ilmu Pengetahuan Lanjutan milik CUNY di New York City (2015), 52 Lime Street di London (2018), China Resources Tower di Shenzhen (2018), Floral Court dan Covent Garden di London (2018), Robinson Tower di Singapura (2018), Hudson Yards di New York City (2019), Rosewood Bangkok di Bangkok (2019), Victoria Dockside di Hong Kong (2019), dan One Vanderbilt di New York City (2020).

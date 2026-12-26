@@ -2,7 +2,7 @@
 title: Kabupaten Natuna
 category: Kabupaten Natuna
 summary: Kabupaten Natuna adalah salah satu kabupaten di Provinsi Kepulauan Riau, Indonesia. Ibu kota Natuna berada di Ranai. Natuna merupakan kepulauan paling utara di selat Karimata.
-tags: kabupaten natuna, kabupaten di kepulauan riau, kabupaten di indonesia, kabupaten, natuna
+tags: kabupaten di kepulauan riau, kabupaten di indonesia, kabupaten, natuna
 ---
 
 Kabupaten Natuna adalah salah satu kabupaten di Provinsi Kepulauan Riau, Indonesia. Ibu kota Natuna berada di Ranai. Natuna merupakan kepulauan paling utara di selat Karimata. Jumlah penduduk Natuna pada 2020 berjumlah 81.952 jiwa, dan pada akhir 2025 sebanyak 84.911 jiwa.

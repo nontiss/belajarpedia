@@ -2,7 +2,7 @@
 title: Kendaraan bermotor
 category: Kendaraan bermotor
 summary: Kendaraan bermotor adalah kendaraan yang digerakkan oleh peralatan teknik untuk pergerakkannya, dan digunakan untuk transportasi darat.
-tags: kendaraan bermotor, kendaraan, bermotor
+tags: kendaraan, bermotor
 ---
 
 Kendaraan bermotor adalah kendaraan yang digerakkan oleh peralatan teknik untuk pergerakkannya, dan digunakan untuk transportasi darat. Umumnya kendaraan bermotor menggunakan mesin pembakaran dalam, tetapi motor listrik dan mesin jenis lain (misalnya kendaraan listrik hibrida dan hibrida plug-in) juga dapat digunakan. Kendaraan bermotor memiliki roda, dan biasanya berjalan di atas jalanan. Jenis-jenis kendaraan bermotor dapat bermacam-macam, mulai dari mobil, bus, sepeda motor, kendaraan off-road, truk ringan, sampai truk berat. Klasifikasi kendaraan bermotor ini bervariasi tergantung masing-masing negara. ISO 3833:1977 adalah standar untuk tipe dan definisi kendaraan darat.

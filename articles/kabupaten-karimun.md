@@ -2,7 +2,7 @@
 title: Kabupaten Karimun
 category: Kabupaten Karimun
 summary: Kabupaten Karimun adalah sebuah wilayah kabupaten di Provinsi Kepulauan Riau, Indonesia. Ibu kota Kabupaten Karimun adalah Tanjung Balai Karimun yang merupakan bagian dari Kecamatan Karimun.
-tags: kabupaten karimun, kabupaten di kepulauan riau, kabupaten di indonesia, kabupaten, karimun
+tags: kabupaten di kepulauan riau, kabupaten di indonesia, kabupaten, karimun
 ---
 
 Kabupaten Karimun adalah sebuah wilayah kabupaten di Provinsi Kepulauan Riau, Indonesia. Ibu kota Kabupaten Karimun adalah Tanjung Balai Karimun yang merupakan bagian dari Kecamatan Karimun. Kabupaten ini memiliki luas wilayah 7.984 km2, dengan luas daratan 1.524 km2 dan luas lautan 6.460 km2. Kabupaten Karimun terdiri dari 198 pulau dengan 67 di antaranya berpenghuni.
@@ -12,7 +12,7 @@ Karimun dahulu berada di bawah kekuasaan kerajaan Sriwijaya hingga keruntuhannya
 Pada Tahun 1511 Melaka jatuh ke tangan Portugis, sejak saat itu banyak rakyat Melaka yang tinggal berpencar di pulau-pulau yang berada di Kepulauan Riau termasuk di Pulau Karimun, Pulau Kundur, Pulau Buru dan sekitarnya. Sejak kejatuhan Melaka dan digantikan perannya oleh Kesultanan Johor, Pulau Karimun dijadikan basis kekuatan angkatan laut untuk menentang Portugis sejak masa pemerintahan Sultan Mahmud Syah I (Sultan Johor I | 1513-1528) hingga Sultan Ali Jalla Abdul Jalil Syah II (Sultan Johor IV | 1581-1597).
 ## Pemerintahan
 ## Daftar Bupati
-Bupati yang menjabat saat ini di kabupaten Karimun ialah Ing Iskandarsyah , didampingi wakil bupati Rocky Marciano Bawole. Mereka adalah pemenag pada pemilihan umum bupati Karimun 2024, dan menjabat untuk periode 2025-2030.
+Bupati yang menjabat saat ini di kabupaten Karimun ialah Ing Iskandarsyah, didampingi wakil bupati Rocky Marciano Bawole. Mereka adalah pemenag pada pemilihan umum bupati Karimun 2024, dan menjabat untuk periode 2025-2030.
 ## Dewan Perwakilan
 ## Kecamatan
 ## Demografi

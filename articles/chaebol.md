@@ -1,13 +1,13 @@
 ---
 title: Chaebol
 category: Ekonomi Korea Selatan
-summary: Chaebol ( , ; ) adalah sebuah konglomerat industrial besar yang dijalankan dan dikendalikan oleh seorang pemilik atau suatu keluarga di Korea Selatan. Kata "chaebol" pertama kali digunakan di teks berbahasa Inggris pada tahun 1972.
-tags: ekonomi korea selatan, jenis badan usaha, kata dan frasa korea, chaebol
+summary: Chaebol adalah sebuah konglomerat industrial besar yang dijalankan dan dikendalikan oleh seorang pemilik atau suatu keluarga di Korea Selatan. Kata "chaebol" pertama kali digunakan di teks berbahasa Inggris pada tahun 1972.
+tags: jenis badan usaha, kata dan frasa korea, chaebol
 ---
 
-Chaebol ( , ; ) adalah sebuah konglomerat industrial besar yang dijalankan dan dikendalikan oleh seorang pemilik atau suatu keluarga di Korea Selatan. Kata "chaebol" pertama kali digunakan di teks berbahasa Inggris pada tahun 1972. Sejumlah chaebol asal Korea Selatan yang dijalankan oleh keluarga juga dikritik karena kecilnya deviden yang dibagikan, serta praktik tata kelola lain yang menguntungkan pemegang saham pengendali, tetapi merugikan investor biasa.
+Chaebol adalah sebuah konglomerat industrial besar yang dijalankan dan dikendalikan oleh seorang pemilik atau suatu keluarga di Korea Selatan. Kata "chaebol" pertama kali digunakan di teks berbahasa Inggris pada tahun 1972. Sejumlah chaebol asal Korea Selatan yang dijalankan oleh keluarga juga dikritik karena kecilnya deviden yang dibagikan, serta praktik tata kelola lain yang menguntungkan pemegang saham pengendali, tetapi merugikan investor biasa.
 ## Etimologi
-Kata "chaebol" diturunkan dari romanisasi McCune–Reischauer, chaebŏl , dari kata dalam bahasa Korea, jaebeol ( , yang berasal dari jae "kekayaan atau properti" + beol "faksi atau klan" – juga ditulis dengan karakter bahasa Tiongkok yang sama 財閥 sebagai zaibatsu di Jepang). Tidak hanya menurun, sejumlah chaebol, seperti LG, bahkan merugi dan kehilangan pekerjanya.
+Kata "chaebol" diturunkan dari romanisasi McCune–Reischauer, chaebŏl, dari kata dalam bahasa Korea, jaebeol (yang berasal dari jae "kekayaan atau properti" + beol "faksi atau klan" – juga ditulis dengan karakter bahasa Tiongkok yang sama 財閥 sebagai zaibatsu di Jepang). Tidak hanya menurun, sejumlah chaebol, seperti LG, bahkan merugi dan kehilangan pekerjanya.
 ## Tata kelola perusahaan
 ## Struktur manajemen
 Sejumlah chaebol masih merupakan satu perusahaan besar, sementara sejumlah chaebol lain telah dibagi menjadi sejumlah grup yang memakai nama yang sama. Walaupun begitu, chaebol hampir selalu dimiliki, dikendalikan, atau dikelola oleh keluarga yang sama.

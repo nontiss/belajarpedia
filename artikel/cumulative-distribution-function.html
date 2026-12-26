@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cumulative distribution function - BelajarPedia</title>
-<meta name="description" content="In probability theory and statistics, the cumulative distribution function ( CDF ) of a real-valued random variable , or just distribution function of , evaluated at , is the probability that will take a value less than or equal to .">
-<meta property="og:description" content="In probability theory and statistics, the cumulative distribution function ( CDF ) of a real-valued random variable , or just distribution function of , evaluated at , is the probability that will take a value less than or equal to .">
+<meta name="description" content="In probability theory and statistics, the cumulative distribution function (CDF) of a real-valued random variable, or just distribution function of, evaluated at, is the probability that will take a value less than or equal to.">
+<meta property="og:description" content="In probability theory and statistics, the cumulative distribution function (CDF) of a real-valued random variable, or just distribution function of, evaluated at, is the probability that will take a value less than or equal to.">
 <meta property="og:title" content="Cumulative distribution function - BelajarPedia">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://nontiss.github.io/belajarpedia/artikel/cumulative-distribution-function.html">
@@ -15,13 +15,13 @@
 <body>
 <header><a class="brand" href="../index.html">BelajarPedia</a><nav><a href="../index.html">Beranda</a><a href="../dataset.html">Dataset</a><a href="../kirim.html">Kirim Artikel</a><a href="https://github.com/nontiss/belajarpedia">GitHub</a></nav></header>
 <main>
-<p><a href="../index.html">Semua artikel</a></p><p class="lead">In probability theory and statistics, the cumulative distribution function ( CDF ) of a real-valued random variable , or just distribution function of , evaluated at , is the probability that will take a value less than or equal to .</p><p>In probability theory and statistics, the cumulative distribution function ( CDF ) of a real-valued random variable , or just distribution function of , evaluated at , is the probability that will take a value less than or equal to .</p>
-<p>Every probability distribution defined on the real numbers, discrete or &quot;mixed&quot; as well as continuous, is uniquely identified by a right-continuous monotone increasing function (a càdlàg function) satisfying and . And conversely, any such function is the cumulative distribution function of such a probability distribution.</p>
-<p>In the case of a scalar continuous distribution, it gives the area under the probability density function from negative infinity to . Cumulative distribution functions are also used to specify the distribution of multivariate random variables.</p>
+<p><a href="../index.html">Semua artikel</a></p><p class="lead">In probability theory and statistics, the cumulative distribution function (CDF) of a real-valued random variable, or just distribution function of, evaluated at, is the probability that will take a value less than or equal to.</p><p>In probability theory and statistics, the cumulative distribution function (CDF) of a real-valued random variable, or just distribution function of, evaluated at, is the probability that will take a value less than or equal to.</p>
+<p>Every probability distribution defined on the real numbers, discrete or &quot;mixed&quot; as well as continuous, is uniquely identified by a right-continuous monotone increasing function (a càdlàg function) satisfying and. And conversely, any such function is the cumulative distribution function of such a probability distribution.</p>
+<p>In the case of a scalar continuous distribution, it gives the area under the probability density function from negative infinity to. Cumulative distribution functions are also used to specify the distribution of multivariate random variables.</p>
 <h2>Definition</h2>
 <p>The cumulative distribution function of a real-valued random variable is the function given by</p>
-<p>where the right-hand side represents the probability that the random variable takes on a value less than or equal to .</p>
-<p>The probability that lies in the semi-closed interval , where , is therefore using the Fundamental Theorem of Calculus; i.e. given ,</p>
+<p>where the right-hand side represents the probability that the random variable takes on a value less than or equal to.</p>
+<p>The probability that lies in the semi-closed interval, where, is therefore using the Fundamental Theorem of Calculus; i.e. given,</p>
 <p>as long as the derivative exists.</p>
 <p>The CDF of an absolutely continuous random variable can be expressed as the integral of its probability density function as follows:</p>
 <p>Suppose is the number of dots for an idealized roll of a die. Then its cumulative distribution function is given by the adjacent drawing.</p>
@@ -29,33 +29,33 @@
 <p>(area of the yellow-highlighted surface; this sum also corresponds to the specific formula for random variables with finitely many outcomes).</p>
 <h2>Derived functions</h2>
 <h2>Complementary cumulative distribution function (tail distribution)</h2>
-<p>Sometimes, it is useful to study the opposite question and ask how often the random variable is above a particular level. This is called the ( ) or simply the or , and is defined as</p>
-<p>This has applications in statistical hypothesis testing, for example, because the one-sided p-value is the probability of observing a test statistic at least as extreme as the one observed. Thus, provided that the test statistic, T , has a continuous distribution, the one-sided p-value is simply given by the ccdf: for an observed value of the test statistic</p>
-<p>In survival analysis, is called the survival function and denoted , while the term reliability function is common in engineering.</p>
-<ul><li>Properties</li><li>For a non-negative continuous random variable having an expectation, Markov&#x27;s inequality states that</li><li>As , and in fact provided that is finite. Proof: Assuming has a density function , for any Then, on recognizing and rearranging terms, as claimed.</li><li>For a random variable having an expectation, and for a non-negative random variable the second term is 0. If the random variable can only take non-negative integer values, this is equivalent to</li></ul>
+<p>Sometimes, it is useful to study the opposite question and ask how often the random variable is above a particular level. This is called the or simply the or, and is defined as</p>
+<p>This has applications in statistical hypothesis testing, for example, because the one-sided p-value is the probability of observing a test statistic at least as extreme as the one observed. Thus, provided that the test statistic, T, has a continuous distribution, the one-sided p-value is simply given by the ccdf: for an observed value of the test statistic</p>
+<p>In survival analysis, is called the survival function and denoted, while the term reliability function is common in engineering.</p>
+<ul><li>Properties</li><li>For a non-negative continuous random variable having an expectation, Markov&#x27;s inequality states that</li><li>As, and in fact provided that is finite. Proof: Assuming has a density function, for any Then, on recognizing and rearranging terms, as claimed.</li><li>For a random variable having an expectation, and for a non-negative random variable the second term is 0. If the random variable can only take non-negative integer values, this is equivalent to</li></ul>
 <h2>Folded cumulative distribution</h2>
-<p>While the plot of a cumulative distribution often has an S-like shape, an alternative illustration is the folded cumulative distribution or mountain plot , which folds the top half of the graph over, that is</p>
-<p>where denotes the indicator function and the second summand is the survivor function, thus using two scales, one for the upslope and another for the downslope. This form of illustration emphasises the median, dispersion (specifically, the mean absolute deviation from the median ) and skewness of the distribution or of the empirical results.</p>
+<p>While the plot of a cumulative distribution often has an S-like shape, an alternative illustration is the folded cumulative distribution or mountain plot, which folds the top half of the graph over, that is</p>
+<p>where denotes the indicator function and the second summand is the survivor function, thus using two scales, one for the upslope and another for the downslope. This form of illustration emphasises the median, dispersion (specifically, the mean absolute deviation from the median) and skewness of the distribution or of the empirical results.</p>
 <h2>Inverse distribution function (quantile function)</h2>
-<p>If the CDF F is strictly increasing and continuous then is the unique real number such that . This defines the inverse distribution function or quantile function.</p>
-<p>Some distributions do not have a unique inverse (for example if for all , causing to be constant). In this case, one may use the generalized inverse distribution function , which is defined as</p>
-<ul><li>Example 1: The median is .</li><li>Example 2: Put . Then we call the 95th percentile.</li></ul>
+<p>If the CDF F is strictly increasing and continuous then is the unique real number such that. This defines the inverse distribution function or quantile function.</p>
+<p>Some distributions do not have a unique inverse (for example if for all, causing to be constant). In this case, one may use the generalized inverse distribution function, which is defined as</p>
+<ul><li>Example 1: The median is.</li><li>Example 2: Put. Then we call the 95th percentile.</li></ul>
 <p>Some useful properties of the inverse cdf (which are also preserved in the definition of the generalized inverse distribution function) are:</p>
-<ul><li>is nondecreasing</li><li>if and only if</li><li>If has a distribution then is distributed as . This is used in random number generation using the inverse transform sampling-method.</li><li>If is a collection of independent -distributed random variables defined on the same sample space, then there exist random variables such that is distributed as and with probability 1 for all .</li></ul>
+<ul><li>is nondecreasing</li><li>if and only if</li><li>If has a distribution then is distributed as. This is used in random number generation using the inverse transform sampling-method.</li><li>If is a collection of independent -distributed random variables defined on the same sample space, then there exist random variables such that is distributed as and with probability 1 for all.</li></ul>
 <p>The inverse of the cdf can be used to translate results obtained for the uniform distribution to other distributions.</p>
 <h2>Empirical distribution function</h2>
 <p>The empirical distribution function is an estimate of the cumulative distribution function that generated the points in the sample. It converges with probability 1 to that underlying distribution. A number of results exist to quantify the rate of convergence of the empirical distribution function to the underlying cumulative distribution function.</p>
 <h2>Multivariate case</h2>
 <h2>Definition for two random variables</h2>
-<p>When dealing simultaneously with more than one random variable the joint cumulative distribution function can also be defined. For example, for a pair of random variables , the joint CDF is given by</p>
+<p>When dealing simultaneously with more than one random variable the joint cumulative distribution function can also be defined. For example, for a pair of random variables, the joint CDF is given by</p>
 <p>given the joint probability mass function in tabular form, determine the joint cumulative distribution function.</p>
-<p>Solution: using the given table of probabilities for each potential range of X and Y , the joint cumulative distribution function may be constructed in tabular form:</p>
+<p>Solution: using the given table of probabilities for each potential range of X and Y, the joint cumulative distribution function may be constructed in tabular form:</p>
 <h2>Definition for more than two random variables</h2>
-<p>For random variables , the joint CDF is given by</p>
+<p>For random variables, the joint CDF is given by</p>
 <p>Interpreting the random variables as a random vector yields a shorter notation:</p>
 <h2>Properties</h2>
 <p>Every multivariate CDF is:</p>
-<ul><li>Monotonically non-decreasing for each of its variables,</li><li>Right-continuous in each of its variables,</li><li>and for all .</li></ul>
+<ul><li>Monotonically non-decreasing for each of its variables,</li><li>Right-continuous in each of its variables,</li><li>and for all.</li></ul>
 <p>Not every function satisfying the above four properties is a multivariate CDF, unlike in the single dimension case. For example, let for or or and let otherwise. It is easy to see that the above conditions are met, and yet is not a CDF since if it was, then as explained below.</p>
 <p>The probability that a point belongs to a hyperrectangle is analogous to the 1-dimensional case:</p>
 <h2>Complex case</h2>
@@ -63,7 +63,7 @@
 <p>The generalization of the cumulative distribution function from real to complex random variables is not obvious because expressions of the form make no sense. However expressions of the form make sense. Therefore, we define the cumulative distribution of a complex random variables via the joint distribution of their real and imaginary parts:</p>
 <h2>Complex random vector</h2>
 <p>Generalization of yields</p>
-<p>as definition for the CDS of a complex random vector .</p>
+<p>as definition for the CDS of a complex random vector.</p>
 <h2>Use in statistical analysis</h2>
 <p>The concept of the cumulative distribution function makes an explicit appearance in statistical analysis in two (similar) ways. Cumulative frequency analysis is the analysis of the frequency of occurrence of values of a phenomenon less than a reference value. The empirical distribution function is a formal direct estimate of the cumulative distribution function for which simple statistical properties can be derived and which can form the basis of various statistical hypothesis tests. Such tests can assess whether there is evidence against a sample of data having arisen from a given distribution, or evidence against two samples of data having arisen from the same (unknown) population distribution.</p>
 <h2>Kolmogorov–Smirnov and Kuiper&#x27;s tests</h2>

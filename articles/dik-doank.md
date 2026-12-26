@@ -1,11 +1,11 @@
 ---
 title: Dik Doank
 category: Pemeran laki-laki Indonesia
-summary: Raden Rizki Mulyawan Kartanegara Hayang Denda Kusuma atau yang lebih dikenal dengan Dik Doank ( ) adalah seorang aktor, aktivis, pembawa acara dan penyanyi Indonesia.
-tags: pemeran laki-laki indonesia, penyanyi indonesia, pembawa acara televisi indonesia, doank
+summary: Raden Rizki Mulyawan Kartanegara Hayang Denda Kusuma atau yang lebih dikenal dengan Dik Doank adalah seorang aktor, aktivis, pembawa acara dan penyanyi Indonesia.
+tags: penyanyi indonesia, pembawa acara televisi indonesia, doank
 ---
 
-Raden Rizki Mulyawan Kartanegara Hayang Denda Kusuma atau yang lebih dikenal dengan Dik Doank ( ) adalah seorang aktor, aktivis, pembawa acara dan penyanyi Indonesia. Ia merupakan adik dari musikus jazz Indonesia, (alm) Beben Supendi Mulyana.
+Raden Rizki Mulyawan Kartanegara Hayang Denda Kusuma atau yang lebih dikenal dengan Dik Doank adalah seorang aktor, aktivis, pembawa acara dan penyanyi Indonesia. Ia merupakan adik dari musikus jazz Indonesia, (alm) Beben Supendi Mulyana.
 ## Karier
 Dik Doank suka menggambar dan mengarang komik sejak kecil. Hobi ini terus dikembangkannya dan saat berusia 15 tahun, Dik mulai mengarang lagu. Karyanya sering diikutkan dalam lomba meski belum pernah menang. Selepas SMA, Dik Doank mempertajam bakat seninya dengan belajar di Institut Kesenian Jakarta (IKJ) jurusan Desain Grafis, spesialisasi bidang cover album dan poster. Hasil kerja keras Dik Doank dapat dinikmati di sampul kaset album milik Atiek CB, Chrisye, Broery Pesulima, Nike Ardilla, Ebiet G. Ade, Poppy Mercury, Koes Plus dan AB Three.
 Setelah sekian lama bergelut di bidang pembuatan cover album, akhirnya Dik Doank bisa menembus dapur rekaman pada tahun 1997. Single "Pulang" dari album pertama langsung melejitkan nama Dik Doank. Dik kemudian meluncurkan album "Jangan Takut" dengan single hits "Pak Posku" dan "Digoda Waria". Tahun 2004, Setelah absen kurang lebih 5 tahun, Dik mengeluarkan album ketiganya bertajuk “180 Derajat”. Lirik lagu di album “180 Derajat” ini masih tetap bertema sosial dengan kalimat-kalimat yang sedikit nakal yang memang menjadi ciri khas Dik Doank.

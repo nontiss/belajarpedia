@@ -1,11 +1,11 @@
 ---
 title: Max Horkheimer
 category: Filsafat
-summary: Max Horkheimer ( ) adalah seorang filsuf Jerman, yang menjadi salah satu filsuf generasi pertama dari Mazhab Frankfurt. Ia lahir pada tahun 1895 dan meninggal pada tahun 1973.
-tags: filsafat, filsafat barat, filsuf jerman, horkheimer
+summary: Max Horkheimer adalah seorang filsuf Jerman, yang menjadi salah satu filsuf generasi pertama dari Mazhab Frankfurt. Ia lahir pada tahun 1895 dan meninggal pada tahun 1973.
+tags: filsafat barat, filsuf jerman, horkheimer
 ---
 
-Max Horkheimer ( ) adalah seorang filsuf Jerman, yang menjadi salah satu filsuf generasi pertama dari Mazhab Frankfurt. Ia lahir pada tahun 1895 dan meninggal pada tahun 1973.
+Max Horkheimer adalah seorang filsuf Jerman, yang menjadi salah satu filsuf generasi pertama dari Mazhab Frankfurt. Ia lahir pada tahun 1895 dan meninggal pada tahun 1973.
 ## Riwayat Hidup
 Max Horkheimer adalah anak dari Moriz Hokheimer yang berkebangsaan Yahudi. Dalam persahabatan dengan Friedrich Pollock, ia berkenalan dengan dunia seni.
 Munculnya Sekolah Frankfurt berbarengan dengan suburnya kapitalisme monopolis di Eropa. Isi buku tersebut adalah kritik terhadap modernitas, yang dipandang oleh Adorno dan Horkheimer, sebagai sejarah dominasi atau penguasaan. Pemikiran ini mirip dengan kritik Marx. Perbedaannya adalah Adorno dan Horkheimer tidak menjelaskan sejarah penguasaan dari hubungan produksi, melainkan dari dorongan psikologis manusia, yakni kehendak untuk berkuasa. Paham kehendak berkuasa tersebut diambil alih dari Nietzsche. Karena itu, Adorno dan Horkheimer mengkritik kesadaran yang ada pada masyarakat itu sendiri, yakni kesadaran modern dengan rasio sebagai alat utama dominasi. Selanjutnya, mereka juga menyimpulkan bahwa Pencerahan yang dipandang sebagai kemajuan dari cara pandang mitologis, sebenarnya telah menjadi mitos itu sendiri. Kemudian mitos itu juga menghasilkan penindasan dan penguasaan manusia yang satu terhadap yang lainnya. Contoh konkret dari penindasan itu adalah munculnya ideologi fasisme Jerman serta kemajuan teknologi yang memanupulasi manusia.

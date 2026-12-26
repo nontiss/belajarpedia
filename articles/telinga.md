@@ -2,7 +2,7 @@
 title: Telinga
 category: Telinga
 summary: Telinga atau kuping merupakan sebuah organ yang mampu mendeteksi/mengenal suara & juga banyak berperan dalam keseimbangan dan posisi tubuh.Telinga pada hewan vertebrata memiliki dasar yang sama dari ikan sampai manusia, dengan beberapa vari
-tags: telinga, alat indra, 1000 artikel penting wikipedia
+tags: alat indra
 ---
 
 Telinga atau kuping merupakan sebuah organ yang mampu mendeteksi/mengenal suara & juga banyak berperan dalam keseimbangan dan posisi tubuh.Telinga pada hewan vertebrata memiliki dasar yang sama dari ikan sampai manusia, dengan beberapa variasi sesuai dengan fungsi dan spesies.
@@ -12,13 +12,13 @@ Suara adalah bentuk energi yang bergerak melewati udara, air, atau benda lainnya
 ## Bagian telinga
 Telinga terdiri dari tiga bagian yakni telinga luar, telinga tengah, dan telinga dalam.
 ## Telinga luar
-Bagian luar merupakan bagian terluar dari telinga.Telinga luar terdiri dari daun telinga, lubang telinga, dan saluran telinga luar. Telinga luar meliputi daun telinga atau pinna , Liang telinga atau meatus auditorius eksternus , dan gendang telinga atau membran timpani . Bagian daun telinga berfungsi untuk membantu mengarahkan suara ke dalam liang telinga dan akhirnya menuju gendang telinga. Rancangan yang begitu kompleks pada telinga luar berfungsi untuk menangkap suara dan bagian terpenting adalah liang telinga. Saluran ini merupakan hasil susunan tulang rawan yang dilapisi kulit tipis.
+Bagian luar merupakan bagian terluar dari telinga.Telinga luar terdiri dari daun telinga, lubang telinga, dan saluran telinga luar. Telinga luar meliputi daun telinga atau pinna, Liang telinga atau meatus auditorius eksternus, dan gendang telinga atau membran timpani. Bagian daun telinga berfungsi untuk membantu mengarahkan suara ke dalam liang telinga dan akhirnya menuju gendang telinga. Rancangan yang begitu kompleks pada telinga luar berfungsi untuk menangkap suara dan bagian terpenting adalah liang telinga. Saluran ini merupakan hasil susunan tulang rawan yang dilapisi kulit tipis.
 Di dalam saluran terdapat banyak kelenjar yang menghasilkan zat seperti lilin yang disebut serumen atau kotoran telinga. Hanya bagian saluran yang memproduksi sedikit serumen yang memiliki rambut. Pada ujung saluran terdapat gendang telinga yang meneruskan suara ke telinga dalam.
 ## Telinga luar dan kebudayaan
 Walaupun bagian daun telinga tidak begitu penting, bagian ini sering digunakan untuk memperbaiki tampilan wajah.
 Dalam masyarakat Barat, telinga yang terlalu besar dan terlihat tidak simetris akan memperburuk penampilan. Bedah pertama untuk mengatasi hal ini dipublikasikan pada 1881.
 ## Telinga tengah
-Telinga tengah adalah rongga udara di belakang gendang telinga, yang meliputi, 3 tulang pendengaran (martil atau malleus , landasan atau incus , dan sanggurdi atau stapes ).
+Telinga tengah adalah rongga udara di belakang gendang telinga, yang meliputi, 3 tulang pendengaran (martil atau malleus, landasan atau incus, dan sanggurdi atau stapes).
 Getaran suara yang diterima oleh gendang telinga akan disampaikan ke tulang pendengaran. Masing-masing tulang pendengaran akan tetap menyampaikan getaran ke tulang berikutnya. Tulang sanggurdi yang merupakan tulang terkecil di tubuh meneruskan getaran ke koklea atau rumah siput.
 Pada manusia dan hewan darat lainnya, telinga tengah dan saluran pendengaran akan terisi udara dalam keadaan normal. Tidak seperti pada bagian luar, udara pada telinga tengah tidak berhubungan dengan udara di luar tubuh. Saluran Eustachius menghubungkan ruangan telinga tengah ke belakang faring. Dalam keadaan biasa, hubungan saluran Eustachius dan telinga tengah tertutup dan terbuka pada saat mengunyah dan menguap. Hal ini menjelaskan mengapa penumpang pesawat terbang merasa 'tuli sementara' saat lepas landas. Rasa tuli disebabkan adanya perbedaan tekanan antara udara sekitar. Tekanan udara di sekitar telah turun, sedangkan di telinga tengah merupakan tekanan udara daratan. Hal tersebut akan menyebabkan gendang telinga mendorong keluar sehingga pendengaran menjadi terganggu dan menimbulkan rasa sakit. Perbedaan ini dapat di atasi dengan mekanisme mengunyah sesuatu atau menguap.
 Menurut Gabriel Corfas, beberapa orang tidak begitu merasakan gangguan pendengaran karena alasan yang berbeda. Sehingga dibutuhkan diagnosis patogenesis yang tepat dan dianggap sangat penting. Mereka menemukan penyebab ini menggunakan tikus yang mengalami gangguan dalam sel Schwann yang membuat myelin (insulates akson saraf pada telinga) menyebabkan hilangnya pendengaran tersembunyi. Ketika telinga terkena suara keras selama beberapa waktu, sinapsis menghubungkan sel-sel dengan neuron di telinga bagian dalam yang hilang. Kehilangan sinapsis telah terbukti sebagai mekanisme yang menyebabkan hilangnya pendengaran. Penyebab kekurangan sel Schwann bisa terjadi pada individu yang telah mengalami paparan suara sehingga terjadi gangguan neuropati pendengaran. Kedua bentuk gangguan ini dapat terjadi pada individu yang sama sebagai efek aditif.
@@ -28,12 +28,12 @@ Tulang labyrinth selanjutnya terbagi atas tiga bagian yaitu vestibula, koklea da
 Vestibula berdampingan dengan bagian telinga tengah melewati dua lubang yaitu fenestra vestibuli yang ditempati oleh dasar stapes dan fenestra koklea yang terisi oleh jaringan fibrosa. Di bagian belakang terdapat muara yang menuju kanal semisirkular dan dibagian depan terdapat muara yang mengarah ke koklea.
 Koklea merupakan bagian telinga yang penting bagi fungsi pendengaran. Koklea adalah saluran berbentuk spiral yang membentuk dua pertiga putaran mengitari pusat tulang yang disebut modiolus.
 Berdasarkan panjangnya, saluran koklea terbagi atas tiga terowongan oleh dua membran yaitu membran basilar dan membran vestibular, yang meregang dari modiolus ke dinding luar.
-Pada saluran bagian luar, terdapat skala vestibuli di bagian atas dan skala timpani di bagian bawah. Saluran ini berisi perilimfe dan bergabung dengan puncak modiolus. Bagian ujung skala timpani yang lebih rendah ditutupi fibrosa fenestra koklea .
-Bagian tengah saluran koklea disebut duktus koklear dan berisi endolimfe. Bentuknya sama dengan tulang labyrinth dan disebut membran labyrinth . Di dalam duktus koklear terdapat ujung ujung saraf pendengaran yang disebut sel sel rambut.
+Pada saluran bagian luar, terdapat skala vestibuli di bagian atas dan skala timpani di bagian bawah. Saluran ini berisi perilimfe dan bergabung dengan puncak modiolus. Bagian ujung skala timpani yang lebih rendah ditutupi fibrosa fenestra koklea.
+Bagian tengah saluran koklea disebut duktus koklear dan berisi endolimfe. Bentuknya sama dengan tulang labyrinth dan disebut membran labyrinth. Di dalam duktus koklear terdapat ujung ujung saraf pendengaran yang disebut sel sel rambut.
 Pada koklea, terdapat t iga kanal semisirkular yang terletak di atas dan di belakang vestibula dalam tiga ruang yang berbeda, satu vertikal, satu horisontal dan yang lain transversal. Semua ruang ini berisi perilimfe.
 Dalam fungsi keseimbangannya, apabila posisi kepala berubah, gerakan endolimfe akan merangsang sel sel khusus yang memiliki tonjolan seperti rambut rambut yang terdapat di ujung setiap kanal
 Di bagian dalam tulang labyrinth terdapat labyrinth membranosa yang berupa membran berukuran kecil. Membran ini terdiri atas utrikel, sakul, duktus semikular dan duktus koklea.
-Utrikel dan sakulus adalah dua kantung kecil dalam vestibula yang satu sama lain dihubungkan oleh saluran penyambung (connecting tube). Kantung kantung tersebut berisi potongan kecil saraf sel rambut yang distimulasi oleh gaya gaya gravitas pada kristal kristal kecil ( otolith ) yang menempel pada sel sel tersebut.
+Utrikel dan sakulus adalah dua kantung kecil dalam vestibula yang satu sama lain dihubungkan oleh saluran penyambung (connecting tube). Kantung kantung tersebut berisi potongan kecil saraf sel rambut yang distimulasi oleh gaya gaya gravitas pada kristal kristal kecil (otolith) yang menempel pada sel sel tersebut.
 Bentuk duktus semisirkular sama dengan kanal semisirkular terletak di dalam duktus tersebut, tetapi diameter duktus semisirkular hanya 1/4 kanal semisirkular. Duktus semisirkular mengandung endolimfe.
 Duktus koklear adalah saluran spiral yang terdapat di dalam kanal koklea yang menonjol dan membentang di sepanjang dinding luar. Langit langit duktus koklear dibentuk oleh membran vestibular dan bagian dasarnya oleh membran basiler dan kedua dinding luarnya oleh tonjolan dinding koklea.
 ## Pendengaran
@@ -43,7 +43,7 @@ Bagian atas skala media dibatasi oleh membran vestibularis atau membran Reissner
 Di atas membran basilaris terdapat organo corti yang berfungsi mengubah getaran suara menjadi impuls.
 Organo corti terdiri dari sel rambut dan sel penyokong. Di atas sel rambut terdapat membran tektorial yang terdiri dari gelatin yang lentur, sedangkan sel rambut akan dihubungkan dengan bagian otak dengan saraf vestibulokoklearis.
 ## Organ Keseimbangan
-Selain bagian pendengaran, bagian telinga dalam terdapat Indra Pengatur Keseimbangan atau organ Vestibular. Bagian ini secara struktural terletak di belakang labirin yang membentuk struktur utrikulus dan sakulus serta tiga saluran setengah lingkaran atau Saluran Gelung atau semisirkular .
+Selain bagian pendengaran, bagian telinga dalam terdapat Indra Pengatur Keseimbangan atau organ Vestibular. Bagian ini secara struktural terletak di belakang labirin yang membentuk struktur utrikulus dan sakulus serta tiga saluran setengah lingkaran atau Saluran Gelung atau semisirkular.
 Kelima bagian ini berfungsi mengatur keseimbangan Tubuh dan memiliki sel rambut yang akan dihubungkan dengan bagian keseimbangan dari saraf Pendengaran,.
 ## Organ pendengaran hewan invertebrata
 Hanya hewan vertebrata yang memiliki telinga, walaupun beberapa invertebrata mampu mendeteksi suara dengan indra tertentu. Pada serangga, organ timpani digunakan untuk mendengar suara.

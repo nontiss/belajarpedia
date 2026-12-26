@@ -2,7 +2,7 @@
 title: Pasta
 category: Makanan
 summary: Pasta adalah makanan olahan yang digunakan pada masakan Italia, yang biasanya terbuat dari adonan tidak beragi berbahan tepung gandum durum (semolina) yang dicampur dengan air atau telur dan dibentuk menjadi lembaran-lembaran atau bentuk-be
-tags: makanan, pasta, hidangan italia
+tags: pasta, hidangan italia
 ---
 
 Pasta adalah makanan olahan yang digunakan pada masakan Italia, yang biasanya terbuat dari adonan tidak beragi berbahan tepung gandum durum (semolina) yang dicampur dengan air atau telur dan dibentuk menjadi lembaran-lembaran atau bentuk-bentuk yang beragam, yang kemudian dimasak dengan cara direbus atau dipanggang. Di Indonesia, jenis pasta yang populer adalah spageti, makaroni dan lasagna. Namun, sebenarnya ada banyak lagi jenis pasta lainnya, seperti vermiseli, fetucini, fusilli, penne, ravioli dan sebagainya.

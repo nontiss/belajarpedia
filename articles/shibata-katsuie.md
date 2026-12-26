@@ -1,11 +1,11 @@
 ---
 title: Shibata Katsuie
 category: Samurai
-summary: Shibata Katsuie (柴田 勝家,1530-1583), juga dikenal dengan nama Gonroku adalah samurai dan jendral pada masa perang sipil Jepang/ periode Sengoku yang mengabdi pada daimyo Owari, Oda Nobunaga.. .
-tags: samurai, tokoh yang bunuh diri, tokoh jepang periode sengoku, shibata, katsuie
+summary: Shibata Katsuie (柴田 勝家,1530-1583), juga dikenal dengan nama Gonroku adalah samurai dan jendral pada masa perang sipil Jepang/ periode Sengoku yang mengabdi pada daimyo Owari, Oda Nobunaga...
+tags: tokoh yang bunuh diri, tokoh jepang periode sengoku, shibata, katsuie
 ---
 
-Shibata Katsuie (柴田 勝家,1530-1583), juga dikenal dengan nama Gonroku adalah samurai dan jendral pada masa perang sipil Jepang/ periode Sengoku yang mengabdi pada daimyo Owari, Oda Nobunaga.. .
+Shibata Katsuie (柴田 勝家,1530-1583), juga dikenal dengan nama Gonroku adalah samurai dan jendral pada masa perang sipil Jepang/ periode Sengoku yang mengabdi pada daimyo Owari, Oda Nobunaga...
 ## Awal karier
 Tahun 1554 dia membantu Nobunaga menguasai Kiyosu. Uniknya, awal kariernya yang membuat namanya mulai dikenal adalah usaha kudeta terhadap Nobunaga tahun 1556 di mana dia berkomplot dengan adik Nobunaga, Nobuyuki dan Hayashi Michikatsu. Kudeta ini gagal, Nobuyuki dibunuh tetapi Katsuie dan Hayashi mendapat pengampunan. Menurut sebuah versi, setelah kegagalan membayangi kudeta itu, Katsuie menarik dukungannya dan membeberkan segalanya pada Nobunaga. Setelah menerima pengampunan, dia melayani Nobunaga dengan kesetiaan penuh. Dia menjadi salah satu tangan kanan Nobunaga yang dapat diandalkan. Dia membantu klan Oda dalam unifikasi Owari dan pertempuran Okehazama mengalahkan klan Imagawa, setelah itu mengikuti ekspedisi Nobunaga melawan klan Saito dari Mino.
 ## Masa keemasan

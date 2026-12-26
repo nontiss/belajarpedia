@@ -2,7 +2,7 @@
 title: Rabithah Alawiyah
 category: Organisasi Islam di Indonesia
 summary: Rabithah Alawiyah (Bahasa Arab: الرابطة العلوية) adalah suatu organisasi massa Islam yang bergerak di bidang sosial kemasyarakatan dan dakwah. Pada umumnya organisasi ini menghimpun WNI keturunan Yaman dari sada Ba 'Alwi.
-tags: organisasi islam di indonesia, alawiyyin, rabithah, alawiyah
+tags: alawiyyin, rabithah, alawiyah
 ---
 
 Rabithah Alawiyah (Bahasa Arab: الرابطة العلوية) adalah suatu organisasi massa Islam yang bergerak di bidang sosial kemasyarakatan dan dakwah. Pada umumnya organisasi ini menghimpun WNI keturunan Yaman dari sada Ba 'Alwi. Organisasi ini berdiri pada tanggal 27 Desember 1928.

@@ -1,16 +1,16 @@
 ---
 title: Lindsay Davenport
 category: Petenis Amerika Serikat
-summary: Lindsay Ann Davenport ( adalah mantan petenis nomor satu dunia.Davenport menduduki peringkat 1 dunia baik di nomor tunggal maupun ganda antara tahun 1998-2001. Dia kembali mendudukinya kembali pada tahun 2004.
-tags: petenis amerika serikat, lindsay, davenport
+summary: Lindsay Ann Davenport adalah mantan petenis nomor satu dunia.Davenport menduduki peringkat 1 dunia baik di nomor tunggal maupun ganda antara tahun 1998-2001. Dia kembali mendudukinya kembali pada tahun 2004.
+tags: lindsay, davenport
 ---
 
-Lindsay Ann Davenport ( adalah mantan petenis nomor satu dunia.Davenport menduduki peringkat 1 dunia baik di nomor tunggal maupun ganda antara tahun 1998-2001. Dia kembali mendudukinya kembali pada tahun 2004. Pada tahun 1998, 2001, 2004, 2005, dia menutup musim dengan mendududi peringkat 1 dunia. Hanya ada 3 pemain yang mampu mengakhiri tahun sebagai pemain peringkat 1 dunia sebanyak 4 kali sejak
+Lindsay Ann Davenport adalah mantan petenis nomor satu dunia.Davenport menduduki peringkat 1 dunia baik di nomor tunggal maupun ganda antara tahun 1998-2001. Dia kembali mendudukinya kembali pada tahun 2004. Pada tahun 1998, 2001, 2004, 2005, dia menutup musim dengan mendududi peringkat 1 dunia. Hanya ada 3 pemain yang mampu mengakhiri tahun sebagai pemain peringkat 1 dunia sebanyak 4 kali sejak
 sistem komputerisasi dipergunakan tahun 1975: Steffi Graf (delapan kali), Martina Navratilova (tujuh kali),dan Chris Evert (enam kali). Pada 2005, Davenport sempat mengambil alih peringkat pertama dunia dari Maria Sharapova yang mendudukinya selama empat pekan.
 Pada akhir tahun 2006, davenport jatuh pada peringkat 25, hal ini karena dia mengalami cedera punggung yang memaksanya absen dari berbagai pertandingan, sehingga pada waktu itu tidak ada petenis amerika satupun yang menduduki peringkat 10 besar sejak sistem komputerisasi dijalankan pada tahun 1975.
 Dia memenangkan 3 grand slam, yaitu: AS Terbuka 1998, Wimbledon 1999, dan Australia Terbuka 2000. Dia juga pernah mendapatkan emas olimpiadepada tahun 1996. Davenport meraih hadiah uang lebih dari $21 juta. Pada maret 2007 ketika ESPN mewawancarai, dia berencana untuk bermain tenis kembali.
 ## Gaya bermain
-Permainnya mengandalkan pukulan menyusur tanah , pengembalian servis yang baik, dan servisnya sendir yang unggul dalam hal kekuatan.Dia meniliki servis yang sangan cepat. Dengan tinggi badan mencapai 189 cm , dia menjadi petenis wanita tertinggi yang pernah memenangkan grand slam. Bagaimanapun juga, dia berlatih keras dengan mengurangi berat badannya, berlatih dengan disiplin, dan menguatkan mental. Dia adalah petenis yang mempunyai mental yang tangguh.
+Permainnya mengandalkan pukulan menyusur tanah, pengembalian servis yang baik, dan servisnya sendir yang unggul dalam hal kekuatan.Dia meniliki servis yang sangan cepat. Dengan tinggi badan mencapai 189 cm, dia menjadi petenis wanita tertinggi yang pernah memenangkan grand slam. Bagaimanapun juga, dia berlatih keras dengan mengurangi berat badannya, berlatih dengan disiplin, dan menguatkan mental. Dia adalah petenis yang mempunyai mental yang tangguh.
 ## Reputasi
 Menurut media masa dan pecinta tenis dunia, davenport adalah sosok yang baik, sopan, dan ideal. Para penggemarnya pun mengenal sosoknya sebagai seorang pemain yang ramah karena dia termasuk pemain yang sering memberikan tanda tangan kepada penggemarnya. Dia tetap menjadi sosok pemain yang tangguh sehingga para penggemarnya sering menjulukinya "The dav".
 ## Kehidupan Pribadi

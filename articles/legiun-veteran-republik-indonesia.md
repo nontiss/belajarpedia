@@ -2,7 +2,7 @@
 title: Legiun Veteran Republik Indonesia
 category: Sejarah Indonesia
 summary: Legiun Veteran Republik Indonesia atau LVRI adalah organisasi yang menghimpun para veteran Republik Indonesia. Menurut Undang-Undang No.
-tags: sejarah indonesia, organisasi di indonesia, militer indonesia, legiun, veteran
+tags: organisasi di indonesia, militer indonesia, legiun, veteran
 ---
 
 Legiun Veteran Republik Indonesia atau LVRI adalah organisasi yang menghimpun para veteran Republik Indonesia. Menurut Undang-Undang No. 7 Tahun 1967, negara perlu memberikan penghargaan kepada mereka yang telah menyumbangkan tenaganya secara aktif atas dasar sukarela dalam ikatan kesatuan bersenjata baik resmi maupun kelaskaran dalam memperjuangkan, membela dan mempertahankan kemerdekaan Negara Kesatuan Republik Indonesia. Dalam Undang-undang disebutkan bahwa Veteran Republik Indonesia adalah warga negara Republik Indonesia yang ikut secara aktif dalam sesuatu peperangan membela Kemerdekaan dan kedaulatan Negara Republik Indonesia menghadapi negara lain yang timbul pada masa yang akan datang, dan juga mereka yang ikut dalam masa revolusi fisik antara 17 Agustus 1945 sampai 27 Desember 1949 untuk mempertahankan Republik Indonesia, ikut aktif dalam perjuangan pembebasan Irian Barat melakukan Trikora sejak 10 Desember 1961 sampai dengan 1 Mei 1963, dan yang ikut melakukan tugas Dwikora langsung secara aktif dalam operasi-operasi/pertempuran dalam kesatuan-kesatuan bersenjata.
@@ -51,12 +51,12 @@ Mengucapkan terima kasih dan penghargaan setinggi-tinginya kepada Sdr. Rais Abin
 Pengukuhan 44 orang Pengurus Pusat LVRI masa bakti 2012-2017 yang terdiri dari 29 orang Pengurus DPP LVRI dan 15 orang Pengurus Dewan Pertimbangan Pusat di Gedung Gatot Subroto Mabes TNI di Cilangkap Jakarta oleh Presiden RI Jenderal TNI (HOR) Dr. H. Susilo Bambang Yudhoyono pada tanggal 22 Juli 2013
 Pengurus DPP-LVRI yang dikukuhkan antara lain: Letnan Jenderal TNI (Purn.) Rais Abin sebagai Ketua Umum dan Marsekal Muda TNI (Purn.) FX. Soejitno sebagai Sekretaris Jenderal, sedangkan Pengurus Dewan Pertimbangan Pusat antara lain sebagai Ketua Letnan Jenderal TNI (Purn.) Sayidiman Suryohadiprojo dan Marsekal Muda TNI (Purn.) Benny Soeparno sebagai Sekretaris.
 KONGRES XI
-- Dilaksanakan di Hotel Borobudur Jakarta, pada tanggal 17 – 19 Oktober 2017 , dengan hasil diantaranya adalah sebagai berikut :
-- Menetapkan : Menerima baik & mengesahkan Laporan PertanggunganJawaban Pimpinan Pusat LVRI masa bakti 2012 -2017
-- Menetapkan : Memilih Sdr. Letjen TNI (Purn) Rais Abin NPV.21.067.284 sebagai Ketua Umum DPP LVRI periode 2017-2022
+- Dilaksanakan di Hotel Borobudur Jakarta, pada tanggal 17 – 19 Oktober 2017, dengan hasil diantaranya adalah sebagai berikut:
+- Menetapkan: Menerima baik & mengesahkan Laporan PertanggunganJawaban Pimpinan Pusat LVRI masa bakti 2012 -2017
+- Menetapkan: Memilih Sdr. Letjen TNI (Purn) Rais Abin NPV.21.067.284 sebagai Ketua Umum DPP LVRI periode 2017-2022
 - Mengucapkan terima kasih dan penghargaan setinggi-tinginya kepada Sdr. Rais Abin, Letjen TNI (Purn) atas jasa dan darma baktinya saat memimpin DPP LVRI periode 2012-2017
 - Pengukuhan 27 orang Pengurus Pusat LVRI masa bakti 2017-2022 yang terdiri dari 23 orang Pengurus DPP LVRI dan 4 orang Pengurus Dewan Pertimbangan Pusat di Jakarta oleh Presiden RI Joko Widodo tanggal 10 Agustus 2018
-- Pengurus DPP-LVRI yang dikukuhkan antara lain : Letjen TNI (Purn) Rais Abin sebagai Ketua Umum, Mayjen TNI (Purn) Syaiful Sulun sebagai Waketum dan Marsda TNI (Purn) FX. Soejitno sebagai Sekretaris Jendral, sedangkan Pengurus Dewan Pertimbangan Pusat antara lain sebagai Ketua Letjen TNI (Purn) H. Soekarto, Brigjen TNI (purn) H.Badjuri Widagdo, SH, M.H, MBA sebagai Sekretaris, Marsda TNI (Purn) Suparman Natawikarta, MBA sebagai Anggota, Brigjen TNI Mar (Purn) Drs Ismu Edi Ismakum, MM sebagai Anggota.
+- Pengurus DPP-LVRI yang dikukuhkan antara lain: Letjen TNI (Purn) Rais Abin sebagai Ketua Umum, Mayjen TNI (Purn) Syaiful Sulun sebagai Waketum dan Marsda TNI (Purn) FX. Soejitno sebagai Sekretaris Jendral, sedangkan Pengurus Dewan Pertimbangan Pusat antara lain sebagai Ketua Letjen TNI (Purn) H. Soekarto, Brigjen TNI (purn) H.Badjuri Widagdo, SH, M.H, MBA sebagai Sekretaris, Marsda TNI (Purn) Suparman Natawikarta, MBA sebagai Anggota, Brigjen TNI Mar (Purn) Drs Ismu Edi Ismakum, MM sebagai Anggota.
 ## Landasan hukum
 LVRI diresmikan dengan Keputusan Presiden Nomor 103 tahun 1957 tentang Legiun Veteran Republik Indonesia yang kemudian disesuaikan dengan Undang-Undang Nomor 7 tahun 1967 tentang Veteran RI (Lembar Negara RI Tahun 1967 Nomor 17 tanggal 7 Agustus 1967), serat Undang-Undang Nomor 8 Tahun 1985 tentang Organisasi Kemasyarakatan.
 - Legiun Veteran Republik Indonesia aktif dalam meningkatkan kesejahteraan anggota, pembinaan generasi muda sebagai penerus cita-cita perjuangan bangsa dalam wadah Negara Kesatuan Republik Indonesia serta meningkatkan persahabatan antar bangsa demi terwujudnya ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial.
@@ -71,7 +71,7 @@ Veteran Pejuang Kemerdekaan, Republik Indonesia
 Mengusir Lawan. Menghimpun Kawan Pejuang Empat Lima
 Veteran Berarti Prajurit Inti, Angkatan Revolusi
 Pantang Menyerah Pada Penjajah, Pembela Proklamasi
-Reff :
+Reff:
 Bimbinglah Angkatan Penerus Kita
 Wariskan Semangat Jiwa "Pat Lima"
 Ihklas Berkorban Tuk Cita-Cita

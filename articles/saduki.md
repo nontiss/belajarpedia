@@ -1,11 +1,11 @@
 ---
 title: Saduki
 category: Agama
-summary: Kaum Saduki ( ; ) adalah sekte Yahudi yang aktif di Yudea selama periode Bait Suci Kedua, dari abad ke-2 SM hingga kehancuran Bait Suci Kedua pada tahun 70 M.
-tags: agama, teologi, saduki
+summary: Kaum Saduki adalah sekte Yahudi yang aktif di Yudea selama periode Bait Suci Kedua, dari abad ke-2 SM hingga kehancuran Bait Suci Kedua pada tahun 70 M.
+tags: teologi, saduki
 ---
 
-Kaum Saduki ( ; ) adalah sekte Yahudi yang aktif di Yudea selama periode Bait Suci Kedua, dari abad ke-2 SM hingga kehancuran Bait Suci Kedua pada tahun 70 M. Kaum Saduki digambarkan dalam sumber-sumber sastra kontemporer sebagai kontras dengan dua sekte utama lainnya pada waktu itu, yaitu kaum Farisi dan kaum Eseni. Kaum Saduki juga bertanggung jawab terhadap ibadah yang dilakukan di Bait Suci sebagai kaum imam, di mana hampir seluruh imam-imam dapat digolongkan sebagai kaum ini. Ada kemungkinan bahwa orang-orang Saduki juga terdiri dari orang awam yang kaya dan tuan-tuan tanah. Secara keseluruhan, mereka memenuhi berbagai peran politik, sosial, dan agama, termasuk memelihara Bait Suci di Yerusalem. Kelompok ini punah beberapa waktu setelah kehancuran Bait Suci Kedua pada tahun 70 Masehi.
+Kaum Saduki adalah sekte Yahudi yang aktif di Yudea selama periode Bait Suci Kedua, dari abad ke-2 SM hingga kehancuran Bait Suci Kedua pada tahun 70 M. Kaum Saduki digambarkan dalam sumber-sumber sastra kontemporer sebagai kontras dengan dua sekte utama lainnya pada waktu itu, yaitu kaum Farisi dan kaum Eseni. Kaum Saduki juga bertanggung jawab terhadap ibadah yang dilakukan di Bait Suci sebagai kaum imam, di mana hampir seluruh imam-imam dapat digolongkan sebagai kaum ini. Ada kemungkinan bahwa orang-orang Saduki juga terdiri dari orang awam yang kaya dan tuan-tuan tanah. Secara keseluruhan, mereka memenuhi berbagai peran politik, sosial, dan agama, termasuk memelihara Bait Suci di Yerusalem. Kelompok ini punah beberapa waktu setelah kehancuran Bait Suci Kedua pada tahun 70 Masehi.
 Kaum Saduki tidak meninggalkan bukti tertulis tentang diri mereka, sehingga keterangan mengenai kaum ini didapat dari kelompok-kelompok yang menentang mereka, sehingga kebanyakan pandangan terhadap mereka adalah negatif.
 ## Kebudayaan
 Terhadap perluasan budaya Yunani atau Helenisme yang sejak masa pemerintahan dinasti Seleukid mulai dilakukan di tanah Yahudi, mereka juga bersikap mendua. Hal itu berarti mereka harus menetapkan apa yang paling hakiki dari agama Yahudi sedemikian rupa, sehingga tersedia bidang-bidang lain yang dapat menyerap Helenisme. Dengan demikian, di dalam kehidupan sehari-hari, kaum Saduki condong menyesuaikan diri dengan kehidupan Yunani, sedangkan dalam bidang keagamaan mereka memegang teguh agama Yahudi seturut Taurat Musa. Hal tersebut dimungkinkan karena mereka tidak seperti kaum Farisi yang memegang pelbagai tafsiran dan hukum tambahan dari Taurat Musa.

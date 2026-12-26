@@ -1,11 +1,11 @@
 ---
 title: Badan Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi
 category: Minyak dan gas bumi
-summary: Badan Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi (disingkat: BPMIGAS ) adalah bekas lembaga yang dibentuk Pemerintah Republik Indonesia pada tanggal 16 Juli 2002 sebagai pembina dan pengawas Kontraktor Kontrak Kerja Sama (KKKS) di da
-tags: minyak dan gas bumi, lembaga nonstruktural indonesia, badan, pelaksana, kegiatan
+summary: Badan Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi (disingkat: BPMIGAS) adalah bekas lembaga yang dibentuk Pemerintah Republik Indonesia pada tanggal 16 Juli 2002 sebagai pembina dan pengawas Kontraktor Kontrak Kerja Sama (KKKS) di da
+tags: lembaga nonstruktural indonesia, badan, pelaksana, kegiatan
 ---
 
-Badan Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi (disingkat: BPMIGAS ) adalah bekas lembaga yang dibentuk Pemerintah Republik Indonesia pada tanggal 16 Juli 2002 sebagai pembina dan pengawas Kontraktor Kontrak Kerja Sama (KKKS) di dalam menjalankan kegiatan eksplorasi, eksploitasi dan pemasaran migas Indonesia.
+Badan Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi (disingkat: BPMIGAS) adalah bekas lembaga yang dibentuk Pemerintah Republik Indonesia pada tanggal 16 Juli 2002 sebagai pembina dan pengawas Kontraktor Kontrak Kerja Sama (KKKS) di dalam menjalankan kegiatan eksplorasi, eksploitasi dan pemasaran migas Indonesia.
 Dengan didirikannya lembaga ini melalui UU No 22/2001 tentang Minyak dan Gas Bumi serta PP No 42/2002 tentang BPMIGAS, masalah pengawasan dan pembinaan kegiatan Kontrak Kerja Sama yang sebelumnya dikerjakan oleh PERTAMINA selanjutnya ditangani langsung oleh BPMIGAS sebagai wakil pemerintah.
 Badan ini dibubarkan Mahkamah Konstitusi melalui putusannya pada 13 November 2012 karena dianggap bertentangan dengan UUD 1945.
 ## Wewenang BPMIGAS

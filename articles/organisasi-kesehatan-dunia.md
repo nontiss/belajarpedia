@@ -1,11 +1,11 @@
 ---
 title: Organisasi Kesehatan Dunia
 category: Kesehatan
-summary: Organisasi Kesehatan Dunia ( OKD ), atau dalam bahasa Inggris World Health Organization (WHO) , adalah salah satu badan PBB yang bertindak sebagai koordinator kesehatan umum internasional dan bermarkas di Jenewa, Swiss.
-tags: kesehatan, badan khusus perserikatan bangsa-bangsa, organisasi kedokteran dan kesehatan, organisasi, dunia
+summary: Organisasi Kesehatan Dunia (OKD), atau dalam bahasa Inggris World Health Organization (WHO), adalah salah satu badan PBB yang bertindak sebagai koordinator kesehatan umum internasional dan bermarkas di Jenewa, Swiss.
+tags: badan khusus perserikatan bangsa-bangsa, organisasi kedokteran dan kesehatan, organisasi, dunia
 ---
 
-Organisasi Kesehatan Dunia ( OKD ), atau dalam bahasa Inggris World Health Organization (WHO) , adalah salah satu badan PBB yang bertindak sebagai koordinator kesehatan umum internasional dan bermarkas di Jenewa, Swiss. OKD didirikan oleh PBB pada 7 April 1948. Direktur Jendral sekarang adalah Tedros Adhanom (menjabat mulai 1 Juli 2017). OKD mewarisi banyak mandat dan persediaan dari organisasi sebelumnya, Organisasi Kesehatan yang merupakan agensi dari LBB.
+Organisasi Kesehatan Dunia (OKD), atau dalam bahasa Inggris World Health Organization (WHO), adalah salah satu badan PBB yang bertindak sebagai koordinator kesehatan umum internasional dan bermarkas di Jenewa, Swiss. OKD didirikan oleh PBB pada 7 April 1948. Direktur Jendral sekarang adalah Tedros Adhanom (menjabat mulai 1 Juli 2017). OKD mewarisi banyak mandat dan persediaan dari organisasi sebelumnya, Organisasi Kesehatan yang merupakan agensi dari LBB.
 ## Sejarah
 Konstitusi OKD menyatakan bahwa tujuan didirikannya OKD agar semua orang mencapai tingkat kesehatan tertinggi yang paling memungkinkan. Tugas utama OKD yaitu membasmi penyakit, khususnya penyakit menular yang menyebar luas.
 OKD adalah salah satu badan-badan asli milik PBB, konstitusinya pertama kali muncul pada Hari Kesehatan Dunia yang pertama (7 April 1948) ketika diratifikasi (Ratifikasi) oleh anggota ke-26 PBB. Jawarharlal Nehru, seorang pejuang kebebasan utama dari India, telah menyuarakan pendapatnya untuk memulai OKD. Aktivitas OKD dan sisa kegiatan Organisasi Kesehatan LBB (Liga Bangsa-bangsa), diatur oleh sebuah Komisi Interim seperti ditentukan dalam sebuah Konferensi Kesehatan Internasional pada musim panas 1946. Pergantian dilakukan melalui suatu Resolusi Majelis Umum PBB. Pelayanan epidemiologi Office International d'Hygiène Publique Prancis yang dimasukkan dalam Komisi Interim OKD pada 1 Januari 1947.

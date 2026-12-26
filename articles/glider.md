@@ -2,7 +2,7 @@
 title: Glider
 category: Pesawat menurut jenis
 summary: Pesawat luncur atau Glider adalah pesawat lebih-berat-dari-udara yang biasanya digunakan untuk penerbangan tanpa mesin. Mereka dapat dibagi menjadi dua kategori, glider murni dan kapal layar.
-tags: pesawat menurut jenis, peralatan olahraga, glider
+tags: peralatan olahraga, glider
 ---
 
 Pesawat luncur atau Glider adalah pesawat lebih-berat-dari-udara yang biasanya digunakan untuk penerbangan tanpa mesin. Mereka dapat dibagi menjadi dua kategori, glider murni dan kapal layar.

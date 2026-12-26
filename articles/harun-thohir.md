@@ -1,11 +1,11 @@
 ---
 title: Harun Thohir
 category: Pahlawan nasional Indonesia
-summary: Kopral Dua (Anumerta) Harun Thohir atau Harun bin Said (nama lahir Tahir bin Mandar ; ) adalah seorang pelaut Indonesia yang lahir di Pulau Bawean, Jawa Timur, pada tanggal 4 April 1943 dari pasangan Mahdar dan Aswiyani, sementara sumber la
-tags: pahlawan nasional indonesia, tokoh indonesia yang dieksekusi, tokoh militer indonesia, harun, thohir
+summary: Kopral Dua (Anumerta) Harun Thohir atau Harun bin Said (nama lahir Tahir bin Mandar) adalah seorang pelaut Indonesia yang lahir di Pulau Bawean, Jawa Timur, pada tanggal 4 April 1943 dari pasangan Mahdar dan Aswiyani, sementara sumber la
+tags: tokoh indonesia yang dieksekusi, tokoh militer indonesia, harun, thohir
 ---
 
-Kopral Dua (Anumerta) Harun Thohir atau Harun bin Said (nama lahir Tahir bin Mandar ; ) adalah seorang pelaut Indonesia yang lahir di Pulau Bawean, Jawa Timur, pada tanggal 4 April 1943 dari pasangan Mahdar dan Aswiyani, sementara sumber lain menyebutkan bahwa ia lahir pada tanggal 14 April 1943.
+Kopral Dua (Anumerta) Harun Thohir atau Harun bin Said (nama lahir Tahir bin Mandar) adalah seorang pelaut Indonesia yang lahir di Pulau Bawean, Jawa Timur, pada tanggal 4 April 1943 dari pasangan Mahdar dan Aswiyani, sementara sumber lain menyebutkan bahwa ia lahir pada tanggal 14 April 1943.
 Ia adalah salah satu dari tiga anggota tim pasukan khusus Korps Marinir Republik Indonesia (yang lainnya adalah Usman bin Haji Muhammad Ali, alias "Janatin" dan Gani bin Arup) yang melakukan pengeboman MacDonald House di Singapura, pada masa Konfrontasi Indonesia–Malaysia, yang menewaskan tiga orang warga sipil. Setelah ditangkap, ia dihukum gantung atas tuduhan pembunuhan.
 ## Kehidupan
 Harun bin Said atau Harun Tohir bin Mandar terlahir dengan nama Tohir. Ia merupakan anak dari pasangan Mandar dan Aswiyani dan memiliki empat saudara. Ia berasal dari keluarga yang sederhana, semejak duduk di bangku sekolah pertama, ia sudah menjadi anak buah kapal dagang Singapura. Kesehariannya berada di Pelabuhan membuatnya sangat hafal daratan dan jalur pelayaran Singapura. Berbekal pengalaman ini, menginjak dewasa ia masuk Angkatan Laut Indonesia. Di Angkatan Laut Indonesia beliau tumbuh menjadi prajurit pemberani dan sigap membela di medan pertempuran.

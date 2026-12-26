@@ -2,7 +2,7 @@
 title: Reckitt Benckiser
 category: Perusahaan Britania Raya
 summary: Reckitt Benckiser Group plc adalah sebuah produsen barang konsumen multinasional yang berkantor pusat di Slough, Inggris.
-tags: perusahaan britania raya, reckitt, benckiser
+tags: reckitt, benckiser
 ---
 
 Reckitt Benckiser Group plc adalah sebuah produsen barang konsumen multinasional yang berkantor pusat di Slough, Inggris. Barang konsumen yang diproduksi oleh perusahaan ini antara lain produk kesehatan, produk higienitas, dan produk rumah tangga. Perusahaan ini dibentuk pada bulan Maret 1999 melalui penggabungan Reckitt & Colman plc asal Britania Raya dan Benckiser N.V. asal Belanda.

@@ -16,9 +16,9 @@ Kebayanan di Desa Kebonromo adalah
 ## Daftar nama kebayanan
 ## Daftar ketua RT
 ## Transportasi
-Kebonromo terletak di jalur utama Solo-Surabaya. Desa ini dilintasi jalur kereta api lintas selatan Pulau Jawa ( Surabaya-Yogyakarta-Jakarta) dengan stasiun terbesarnya Sragen. Kebonromo juga dilintasi oleh Jalan Tol Trans Jawa ruas Solo-Ngawi dengan pintu keluar di Jalan Gemolong-Sragen.
+Kebonromo terletak di jalur utama Solo-Surabaya. Desa ini dilintasi jalur kereta api lintas selatan Pulau Jawa (Surabaya-Yogyakarta-Jakarta) dengan stasiun terbesarnya Sragen. Kebonromo juga dilintasi oleh Jalan Tol Trans Jawa ruas Solo-Ngawi dengan pintu keluar di Jalan Gemolong-Sragen.
 ## Kependudukan
-Berdasarkan data BPS pada tahun 2018 jumlah penduduk Desa Kebonromo pada akhir tahun 2017 adalah 6.226. Sebesar 3.067 penduduk laki-laki dan 3.159 penduduk perempuan, dengan sex rasio nya sebesar 971. Jumlah penduduk pada tahun 2017 ini bertambah jika dibandingkan dengan dua tahun sebelumnya dengan penambahan yang lumayan. Namun angka tersebut akan terus bertambah maupun berkurang seiring datang perginya penduduk dari berbagai daerah / mutasi ataupun kelahiran baru. Kepadatan penduduk di Desa Kebonromo sebesar 1.151 dengan Luas Wilayah 5.41 dan Jumlah penduduk 6.226. Pertumbuhan penduduk total dan Pertumbuhan penduduk alami di Desa Kebonromo sebesar 0.30 % .
+Berdasarkan data BPS pada tahun 2018 jumlah penduduk Desa Kebonromo pada akhir tahun 2017 adalah 6.226. Sebesar 3.067 penduduk laki-laki dan 3.159 penduduk perempuan, dengan sex rasio nya sebesar 971. Jumlah penduduk pada tahun 2017 ini bertambah jika dibandingkan dengan dua tahun sebelumnya dengan penambahan yang lumayan. Namun angka tersebut akan terus bertambah maupun berkurang seiring datang perginya penduduk dari berbagai daerah / mutasi ataupun kelahiran baru. Kepadatan penduduk di Desa Kebonromo sebesar 1.151 dengan Luas Wilayah 5.41 dan Jumlah penduduk 6.226. Pertumbuhan penduduk total dan Pertumbuhan penduduk alami di Desa Kebonromo sebesar 0.30 %.
 ## Kuliner
 Kebonromo memiliki beberapa makanan khas, yaitu Soto Kwali, Sate Kambing, Pecel Tumpang dan Botok Mercon.
 ## Ekonomi
@@ -34,7 +34,7 @@ Kebonromo merupakan salah satu desa yang terletak di Kecamatan Ngrampal, Kota Sr
 ## Iklim
 Kebonromo memiliki suhu udara yang panas dan kering atau beriklim tropis. Kebonromo mengalami pncak penghujan pada bulan Januari dan Februari dengan rata- rata curah hujan 415 milimeter dengan suhu rata rata 27 C. Serta puncak musim kemarau pada bulan Agustus dengan hampir tidak ada curah hujan atau rata rata curah hujan 0 milimeter.
 ## Agama
-Agama yang dianut oleh penduduk desa Kebonromo beragam. Menurut Data BPS pada tahun 2018, komposisi penganut agama di desa ini adalah Islam ( 6,168 penduduk ), Kristen Protestan (25 penduduk), Katolik (33 penduduk), Hindu (0 penduduk) dan Buddha (0 penduduk). Angka ini tidak jauh berbeda dengan keadaan tahun sebelumnya yaitu tahun 2017 dimana umat islam berjumlah terbanyak diikuti oleh katolik, protestan, Hindu dan Buddha. Pada tahun 1980 dan 2005, sensus penduduk tidak mencatat agama yang dianut selain keenam agama yang diakui pemerintah.
+Agama yang dianut oleh penduduk desa Kebonromo beragam. Menurut Data BPS pada tahun 2018, komposisi penganut agama di desa ini adalah Islam (6,168 penduduk), Kristen Protestan (25 penduduk), Katolik (33 penduduk), Hindu (0 penduduk) dan Buddha (0 penduduk). Angka ini tidak jauh berbeda dengan keadaan tahun sebelumnya yaitu tahun 2017 dimana umat islam berjumlah terbanyak diikuti oleh katolik, protestan, Hindu dan Buddha. Pada tahun 1980 dan 2005, sensus penduduk tidak mencatat agama yang dianut selain keenam agama yang diakui pemerintah.
 Berbagai tempat peribadatan agama dapa dijumpai di Kebonromo. Masjid dan mushala, sebagai rumah ibadah umat islam, tersebar di seluruh penjuru Desa, sebanyak 15 masjid dan 2 musholla tercatat.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kebonromo,_Ngrampal,_Sragen

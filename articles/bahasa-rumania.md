@@ -1,16 +1,16 @@
 ---
 title: Bahasa Rumania
 category: Bahasa Rumania
-summary: Bahasa Rumania atau limba română , merupakan anak cabang paling timur bahasa-bahasa Roman dan satu-satunya cabang bahasa Latin yang dikelilingi oleh bahasa-bahasa Slavia dan Hungaria (Uralik).
-tags: bahasa rumania, rumpun bahasa roman, bahasa, rumania
+summary: Bahasa Rumania atau limba română, merupakan anak cabang paling timur bahasa-bahasa Roman dan satu-satunya cabang bahasa Latin yang dikelilingi oleh bahasa-bahasa Slavia dan Hungaria (Uralik).
+tags: rumpun bahasa roman, bahasa, rumania
 ---
 
-Bahasa Rumania atau limba română , merupakan anak cabang paling timur bahasa-bahasa Roman dan satu-satunya cabang bahasa Latin yang dikelilingi oleh bahasa-bahasa Slavia dan Hungaria (Uralik).
+Bahasa Rumania atau limba română, merupakan anak cabang paling timur bahasa-bahasa Roman dan satu-satunya cabang bahasa Latin yang dikelilingi oleh bahasa-bahasa Slavia dan Hungaria (Uralik).
 Bahasa ini dituturkan oleh lebih kurang 24 juta orang yang tersebar di Rumania, Moldova, Ukraina, Hungaria, Bulgaria hingga Serbia.
 Bahasa-bahasa Rumania ini terbagi atas beberapa cabang yakni:
 - Rumania baku (wilayah Rumania dan Moldova)
 - Istro-Rumania (dituturkan di semenanjung Istria, Kroasia)
-- Macedo-Rumania (dituturkan di kawasan Makedonia
+- Macedo-Rumania dituturkan di kawasan Makedonia
 - Arumania (dituturkan di kawasan utara Yunani)
 ## Sejarah
 Wilayah Rumania pada dahulu kala dihuni oleh orang Dacia, sebuah bangsa Indo-Eropa. Mereka lalu ditaklukkan oleh Kekaisaran Romawi pada 117 Masehi dan beberapa bagian Dacia (Oltenia, Banat dan Transylvania selatan) menjadi sebuah provinsi Romawi. Selama 165 tahun, setelah itu banyak bukti ditemukan akan adanya kolonisasi daerah ini secara cukup intensif oleh orang Romawi dengan ini daerah ini berhubungan erat dengan daerah Kekaisaran Romawi lainnya. Bahasa Latin Rakyat lalu menjadi bahasa pemerintahan dan perdagangan.
@@ -21,16 +21,16 @@ Selain itu perlu dikemukakan pula bahwa bahasa Rumania (kecuali dialek Istro-Rum
 ## Kontak dengan bahasa-bahasa lain
 ## Bahasa Dasia
 Bahasa Dasia adalah sebuah bahasa Indo-Eropa yang dipertuturkan oleh orang Dasia kuno. Bahasa ini dipercayai telah memengaruhi bahasa Latin yang dipertuturkan di Dasia, bahasa Dasia dianggap merupakan substrat bahasa Latin di sana. Namun pengetahuan kita akan bahasa ini sangatlah sedikit.
-Kurang lebih 200-300 kata-kata yang hanya ditemukan dalam bahasa Rumania atau dengan bentuk kerabat dalam bahasa Albania diperkirakan berasal dari bahasa Dasia. Kata-kata ini sebagian besar mengenai kehidupan pedesaan (misalkan: balaur =naga; brânză =keju; mal =tanah; lihat pula: Daftar kata-kata Dasia . Bahkan beberapa pakar linguistik berpendapat bahwa orang Albania sebenarnya adalah orang Dasia yang tidak dilatinkan dan berhijrah ke arah selatan.
+Kurang lebih 200-300 kata-kata yang hanya ditemukan dalam bahasa Rumania atau dengan bentuk kerabat dalam bahasa Albania diperkirakan berasal dari bahasa Dasia. Kata-kata ini sebagian besar mengenai kehidupan pedesaan misalkan: balaur =naga; brânză =keju; mal =tanah; lihat pula: Daftar kata-kata Dasia. Bahkan beberapa pakar linguistik berpendapat bahwa orang Albania sebenarnya adalah orang Dasia yang tidak dilatinkan dan berhijrah ke arah selatan.
 Lalu ada sebuah teori lagi bahwa bahasa Dasia sebenarnya cukup mirip bahasa Latin, yang awalnya dikemukakan oleh ahli linguistik Bogdan Petriceicu-Hasdeu. Namun teorinya didukung sedikit sekali bukti-bukti, dan dengan ini ditolak oleh komunitas linguistik pada umumnya.
 ## Kesatuan linguistik Balkan
 Sementara sebagian besar tatabahasa dan morfologi Rumania terwarisi dari bahasa Latin Rakyat, tetapi banyak ciri khas bahasa ini yang dibagi dengan bahasa-bahasa Balkan lainnya dan tidak dengan bahasa Roman lainnya.
 Bahasa-bahasa sprachbund ini termasuk cabang-cabang berbeda bahasa-bahasa Indo-Eropa: bahasa Bulgaria dan bahasa Albania, dan dalam beberapa kaus bahasa Yunani dan bahasa Serbia.
-Antara beberapa ciri khas utama ialah; artikel penentu yang ditaruh di belakang (mirip bahasa Melayu/Indonesia: –nya ), berbaurnya kasus genitivus dengan kasus dativus, adanya modus futurum dan perfektum dan tidak adanya bentuk infinitivus kata kerja.
+Antara beberapa ciri khas utama ialah; artikel penentu yang ditaruh di belakang (mirip bahasa Melayu/Indonesia: –nya), berbaurnya kasus genitivus dengan kasus dativus, adanya modus futurum dan perfektum dan tidak adanya bentuk infinitivus kata kerja.
 ## Bahasa-bahasa Slavia
-Pengaruh dari bahasa-bahasa Slavia terutama berdasarkan bahasa Gerejawi Slavonia Kuno ( Old Church Slavonic ). Bahasa ini merupakan bahasa liturgis hingga abad ke-18. Pengaruh lainnya terjadi karena pengaruh bahasa Bulgaria, bahasa Ukraina dan bahasa Serbia.
+Pengaruh dari bahasa-bahasa Slavia terutama berdasarkan bahasa Gerejawi Slavonia Kuno (Old Church Slavonic). Bahasa ini merupakan bahasa liturgis hingga abad ke-18. Pengaruh lainnya terjadi karena pengaruh bahasa Bulgaria, bahasa Ukraina dan bahasa Serbia.
 Sekitar 20% kosakata merupakan serapan dari bahasa-bahasa Slavia termasuk: da=ya; dragoste=cinta; a iubi=to love; glas=suara; nevoie=perlu; prieten=teman.
-Namun sebagian kata-kata Slavia merupakan arkhaisme dan diperkirakan hanya 10% dari kosakata modern Rumania adalah berasal dari bahasa Slavia (menurut Uwe Hinrichs Handbuch der Südosteuropa-Linguistik ).
+Namun sebagian kata-kata Slavia merupakan arkhaisme dan diperkirakan hanya 10% dari kosakata modern Rumania adalah berasal dari bahasa Slavia (menurut Uwe Hinrichs Handbuch der Südosteuropa-Linguistik).
 ## Pengaruh lain
 Bahkan sebelum abad ke-19, bahasa Rumania mendapat kontak dengan beberapa bahasa lain dan menyerap kata-kata asing, antara lain:
 - Bahasa Yunani: (contoh: folos < ófelos = pakai; buzunar < buzunára = saku; proaspăt < prósfatos = segar)

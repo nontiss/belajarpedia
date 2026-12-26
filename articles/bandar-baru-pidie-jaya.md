@@ -2,7 +2,7 @@
 title: Bandar Baru, Pidie Jaya
 category: Kecamatan di Kabupaten Pidie Jaya
 summary: Bandar Baru adalah sebuah kecamatan di Kabupaten Pidie Jaya, Aceh, Indonesia. Pusat pemerintahan kecamatan ini berada di Gampong Keude Lueng Putu. Kecamatan Bandar Baru memiliki luas wilayah sekitar 220,47 km2 dan terdiri atas 43 gampong.
-tags: kecamatan di kabupaten pidie jaya, bandar baru  pidie jaya, bandar, pidie
+tags: bandar baru pidie jaya, bandar, pidie
 ---
 
 Bandar Baru adalah sebuah kecamatan di Kabupaten Pidie Jaya, Aceh, Indonesia. Pusat pemerintahan kecamatan ini berada di Gampong Keude Lueng Putu. Kecamatan Bandar Baru memiliki luas wilayah sekitar 220,47 km2 dan terdiri atas 43 gampong.
@@ -21,7 +21,7 @@ Menurut cerita yang diwariskan masyarakat Cut Njong, Muda Balia menyerang rombon
 Jenazahnya kemudian dimakamkan di Gampong Sawang. Pemerintah Kabupaten Pidie Jaya telah mencatat Makam Muda Balia sebagai salah satu situs budaya di Kecamatan Bandar Baru.
 Sebuah karya sastra Aceh berjudul Hikayat Muda Balia juga dikenal dalam tradisi manuskrip Aceh. Hikayat tersebut termasuk jenis hikayat Perang Sabil dan mengisahkan seorang pemuda bernama Muda Balia yang meninggalkan kehidupan duniawi untuk ikut berperang melawan Belanda dan kemudian gugur dalam pertempuran.
 Akan tetapi, hubungan antara tokoh Muda Balia dalam manuskrip tersebut dan tokoh yang dikenang masyarakat Njong belum dapat dipastikan. Manuskrip yang dikaji pada 2006 berasal dari Bucue, Kecamatan Sakti, Kabupaten Pidie, dan disalin oleh Tgk. Ibrahim atau Abi Nyak Jalil pada 22 Rabiulakhir 1326 H.
-H.M. Zainuddin juga mengenang bahwa Teuku Laksamana Haji Ibrahim mengumpulkan para tetua dan ahli sejarah di Lueng Putu. Dalam pertemuan-pertemuan tersebut dibicarakan riwayat kerajaan Aceh serta dibacakan berbagai karya sastra dan sejarah seperti Hikayat Malem Dagang , Pocut Muhammad , Raja Bada , Meudeuhak , Nun Parsi dan Bustanus Salatin .
+H.M. Zainuddin juga mengenang bahwa Teuku Laksamana Haji Ibrahim mengumpulkan para tetua dan ahli sejarah di Lueng Putu. Dalam pertemuan-pertemuan tersebut dibicarakan riwayat kerajaan Aceh serta dibacakan berbagai karya sastra dan sejarah seperti Hikayat Malem Dagang, Pocut Muhammad, Raja Bada, Meudeuhak, Nun Parsi dan Bustanus Salatin.
 Sebagian struktur asli telah mengalami perubahan dan pemugaran, tetapi bagian bangunan lama masih dipertahankan di dalam kompleks masjid yang sekarang.
 ## Lueng Putu dalam Perang Cumbok
 Lueng Putu menjadi salah satu lokasi penting dalam Perang Cumbok atau Revolusi Sosial Aceh 1945–1946.

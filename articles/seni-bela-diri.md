@@ -2,7 +2,7 @@
 title: Seni bela diri
 category: Seni bela diri
 summary: Seni bela diri adalah salah satu cara seseorang untuk mempertahankan atau membela diri dengan mengutamakan ketahanan dan kekuatan fisik. Seni bela diri telah lama ada dan berkembang dari masa ke masa.
-tags: seni bela diri, 1000 artikel penting wikipedia
+tags:
 ---
 
 Seni bela diri adalah salah satu cara seseorang untuk mempertahankan atau membela diri dengan mengutamakan ketahanan dan kekuatan fisik. Seni bela diri telah lama ada dan berkembang dari masa ke masa. Pada dasarnya, manusia mempunyai insting untuk selalu melindungi diri dari segala sesuatu yang mengancam hidupnya. Manusia harus melakukan aktivitas fisik untuk memenuhi kebutuhan hidupnya dan manusia tidak dapat lepas dari kegiatan fisik. Hal inilah yang akan memicu aktivitas fisik sepanjang waktu. Sebelum adanya persenjataan modern, manusia menggunakan dan memanfaatkan apa yang dimiliki dalam tubuh untuk melindungi diri. Kemampuan bertarung dipelajari sebagai cara untuk menyerang atau bertahan dari serangan, tetapi pada perkembangannya bela diri digunakan untuk meningkatkan kemampuan fisik seseorang.

@@ -2,7 +2,7 @@
 title: Penjarahan Roma (1527)
 category: Italia dalam tahun 1527
 summary: Penjarahan Roma adalah peristiwa penjarahan dan perusakan Kota Roma selama delapan hari yang dimulai 6 Mei 1527 oleh gabungan tentara Spanyol, Jerman, dan Italia milik Kaisar Karl V.
-tags: italia dalam tahun 1527, pertempuran yang melibatkan spanyol, pertempuran yang melibatkan italia, penjarahan
+tags: pertempuran yang melibatkan spanyol, pertempuran yang melibatkan italia, penjarahan
 ---
 
 Penjarahan Roma adalah peristiwa penjarahan dan perusakan Kota Roma selama delapan hari yang dimulai 6 Mei 1527 oleh gabungan tentara Spanyol, Jerman, dan Italia milik Kaisar Karl V. Peristiwa ini menandai kemenangan penting bagi pihak kekaisaran dalam konflik antara Kekaisaran Romawi Suci dan Liga Cognac (1526-1529) - aliansi dari Prancis, Milan, Venesia, Firenze, dan Vatikan selama masa kepausan Klemens VII.

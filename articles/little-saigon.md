@@ -2,7 +2,7 @@
 title: Little Saigon
 category: Orange County, California
 summary: Little Saigon adalah nama yang diberikan kepada komunitas imigran Vietnam di luar negeri dan keturunannya di luar Vietnam, biasanya di Amerika Serikat.
-tags: orange county  california, enklaf etnis, diaspora vietnam, little, saigon
+tags: orange county california, enklaf etnis, diaspora vietnam, little, saigon
 ---
 
 Little Saigon adalah nama yang diberikan kepada komunitas imigran Vietnam di luar negeri dan keturunannya di luar Vietnam, biasanya di Amerika Serikat. Saigon adalah nama lama ibu kota bekas negara Vietnam Selatan, tempat asal sejumlah besar generasi pertama imigran Vietnam. Relatif hanya sedikit imigrasi langsung ke Amerika Serikat dari Vietnam bagian utara, meskipun hampir satu juta orang Vietnam Utara pindah ke Selatan ketika negara itu dibagi dua pada 1954 dan banyak dari warga utara ini kemudian bermigrasi dari Vietnam bagian selatan ke AS. Kurangnya imigrasi ini sebagian disebabkan oleh kenyataan bahwa Amerika Serikat telah menolak untuk menerima pengungsi dari Vietnam Utara. (Pada pertengahan 1990-an, hubungan antara AS dan Vietnam membaik di bawah Presiden Bill Clinton, meskipun banyak dari tokoh anti komunis Vietnam—banyak di antara mereka adalah veteran dari ARVN dalam Perang Vietnam—di sejumlah komunitas Little Saigon masih menentang keras hubungan diplomatik formal AS dengan Vietnam.). Kini, para imigran Vietnam yang relatif baru datang dari berbagai wilayah di seluruh Vietnam.

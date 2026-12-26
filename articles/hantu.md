@@ -2,14 +2,14 @@
 title: Hantu
 category: Hantu
 summary: Hantu adalah roh dari orang atau hewan yang telah mati yang menampakkan wujudnya dalam kehidupan kini. Definisi dari hantu pada umumnya berbeda untuk setiap agama, peradaban, maupun adat istiadat.
-tags: hantu, makhluk tak mati, legenda urban
+tags: makhluk tak mati, legenda urban
 ---
 
 Hantu adalah roh dari orang atau hewan yang telah mati yang menampakkan wujudnya dalam kehidupan kini. Definisi dari hantu pada umumnya berbeda untuk setiap agama, peradaban, maupun adat istiadat. Dalam banyak kebudayaan, hantu tidak didefinisikan sebagai zat yang baik maupun jahat. Sebutan setan, iblis, genderuwo, dan sebagainya, lebih umum digunakan untuk merujuk kepada hantu yang jahat. Sedangkan hantu yang baik yang dianggap mempunyai kemampuan untuk menolong manusia, disebut dengan bermacam nama yang berbeda, seperti sebutan untuk Datuk, Te Cu Kong (penguasa tanah, dalam agama Kong Hu Cu), dan lainnya.
 Kepercayaan akan keberadaan dunia akhir dan roh-roh orang mati sudah ada semenjak manusia menganut kepercayaan animisme atau pemujaan roh nenek moyang pada masa sebelum manusia mengenal tulisan. Berbagai ritual keagamaan, penguburan, pengusiran roh jahat dan ritual spiritual lainnya dirancang khusus untuk menenangkan roh orang mati. Hantu sendiri umumnya dideskripsikan sebagai suatu zat yang seperti manusia, walaupun terdapat pula kisah mengenai hantu hewan. Mereka diyakini menghuni tempat, objek atau orang tertentu yang terkait dengan mereka pada saat mereka masih hidup.
 Berdasarkan konsensus ilmu pengetahuan, hantu itu bukan konsep yang sah secara ilmiah. Keberadaan mereka tidak dapat difalsifikasi Walaupun sudah diselidiki selama berabad-abad, tidak ada satu pun bukti ilmiah yang menunjukkan bahwa suatu tempat dihuni oleh roh orang mati.
 ## Etimologi
-"Hantu" adalah kata dalam bahasa Melayu yang berarti roh jahat. Dalam penggunaan modern, istilah ini umumnya berarti roh orang mati, tetapi juga merujuk pada makhluk gaib apa pun, seperti setan. Dalam konteks tradisionalnya, istilah ini juga merujuk pada roh alam―sebagaimana animisme―atau jiwa leluhur. Kata tersebut berasal dari Bahasa Proto-Melayu-Polinesia *qanitu dan Proto-Austronesia *qaNiCu . Kata-kata serumpun dalam bahasa Austronesia lainnya termasuk bahasa Mikronesia aniti , bahasa Lio nitu , bahasa Yami anito , bahasa Taivoan alid , bahasa Seediq dan Atayal utux , bahasa Bunun hanitu atau hanidu , bahasa Polinesia aitu atau atua , dan bahasa Tsou hicu di antara rumpun bahasa Formosa. Dari segi konsep dan tempat dalam cerita rakyat tradisional, "hantu" mirip dengan anito dalam mitologi Filipina.
+"Hantu" adalah kata dalam bahasa Melayu yang berarti roh jahat. Dalam penggunaan modern, istilah ini umumnya berarti roh orang mati, tetapi juga merujuk pada makhluk gaib apa pun, seperti setan. Dalam konteks tradisionalnya, istilah ini juga merujuk pada roh alam―sebagaimana animisme―atau jiwa leluhur. Kata tersebut berasal dari Bahasa Proto-Melayu-Polinesia *qanitu dan Proto-Austronesia *qaNiCu. Kata-kata serumpun dalam bahasa Austronesia lainnya termasuk bahasa Mikronesia aniti, bahasa Lio nitu, bahasa Yami anito, bahasa Taivoan alid, bahasa Seediq dan Atayal utux, bahasa Bunun hanitu atau hanidu, bahasa Polinesia aitu atau atua, dan bahasa Tsou hicu di antara rumpun bahasa Formosa. Dari segi konsep dan tempat dalam cerita rakyat tradisional, "hantu" mirip dengan anito dalam mitologi Filipina.
 ## Pandangan agama
 Dalam Islam, hantu dikelompokkan sebagai setan dari golongan jin yang kerap mengganggu manusia. Jin dikenali sebagai mahkluk halus yang tinggal di dalam alam lain. Bagaimanapun, kumpulan jin ini bisa memasuki alam manusia. Ada sebagian jin yang membuat hubungan dengan manusia dan patuh terhadap manusia, dengan tujuan menyesatkan manusia seperti merusakkan akidah. Persahabatan ini dikenali sebagai saka.
 Dalam Alkitab, mengacu pada kitab Yesaya dan Wahyu, hantu bisa dirunut asal-usulnya sebagai malaikat berdosa pengikut Lucifer yang jatuh ke bumi. Berdasar kitab Wahyu jumlah mereka disimbolkan sepertiga jumlah bintang.
@@ -18,10 +18,10 @@ Javanolog H.A. Van Hien dalam karyanya De Javaansche geestenwereld (1896) mencat
 Masyarakat Indonesia mengenal berbagai jenis hantu/makhluk spiritual. Berikut adalah jenis-jenis hantu yang dikenal di Indonesia: Sundel bolong, Pocong, Jelangkung, Nenek Gayung, Suster Ngesot, Hantu Bengkek, Hantu Tanpa Kaki, Hantu Muka Rata, Kakek Cangkul.
 Beberapa legenda urban juga mengenal berbagai macam bentuk hantu yang biasanya terkait dengan riwayat sebab-akibat kematian orang yang menjadi hantu. Meskipun bukan merupakan hantu, beberapa bentuk makhluk supranatural dikenal pula dalam mitos masyarakat, yang dianggap sebagai cara seseorang dalam menempuh ilmu tertentu atau mencari kemuliaan.
 ## Bacaan lebih lanjut
-- Fairly, John & Welfare, Simon, Arthur C. Clarke's World of Strange Powers , Putnam: New York, 1985.
-- Felton, D., Haunted Greece and Rome: Ghost Stories From Classical Antiquity , University of Texas Press, 1999.
-- Johnston, Sarah Iles, Restless Dead: Encounters Between the Living and the Dead in Ancient Greece , University of California Press, 1999.
-- MacKenzie, Andrew, Apparitions and Ghosts , Arthur Barker, 1971.
-- Moreman, Christopher, Beyond the Threshold: Afterlife Beliefs and Experiences in World Religions , Rowman & Littlefield, 2008.
+- Fairly, John & Welfare, Simon, Arthur C. Clarke's World of Strange Powers, Putnam: New York, 1985.
+- Felton, D., Haunted Greece and Rome: Ghost Stories From Classical Antiquity, University of Texas Press, 1999.
+- Johnston, Sarah Iles, Restless Dead: Encounters Between the Living and the Dead in Ancient Greece, University of California Press, 1999.
+- MacKenzie, Andrew, Apparitions and Ghosts, Arthur Barker, 1971.
+- Moreman, Christopher, Beyond the Threshold: Afterlife Beliefs and Experiences in World Religions, Rowman & Littlefield, 2008.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Hantu

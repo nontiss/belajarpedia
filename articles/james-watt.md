@@ -1,11 +1,11 @@
 ---
 title: James Watt
 category: Revolusi Industri di Skotlandia
-summary: James Watt ( ) ialah seorang insinyur, kimiawan dan pebisnis dari Skotlandia, Britania Raya. Keluarganya merupakan pekerja di bidang perkapalan dan pembangunan rumah.
-tags: revolusi industri di skotlandia, ilmuwan britania raya, tokoh skotlandia, james
+summary: James Watt ialah seorang insinyur, kimiawan dan pebisnis dari Skotlandia, Britania Raya. Keluarganya merupakan pekerja di bidang perkapalan dan pembangunan rumah.
+tags: ilmuwan britania raya, tokoh skotlandia, james
 ---
 
-James Watt ( ) ialah seorang insinyur, kimiawan dan pebisnis dari Skotlandia, Britania Raya. Keluarganya merupakan pekerja di bidang perkapalan dan pembangunan rumah. James Watt menerima pendidikan di rumah sebelum memulai pendidikan di sekolah. Minat belajar utamanya di bidang matematika.
+James Watt ialah seorang insinyur, kimiawan dan pebisnis dari Skotlandia, Britania Raya. Keluarganya merupakan pekerja di bidang perkapalan dan pembangunan rumah. James Watt menerima pendidikan di rumah sebelum memulai pendidikan di sekolah. Minat belajar utamanya di bidang matematika.
 James Watt mulai bekerja sebagai teknisi pembuat peralatan listrik pada usia 18 tahun. Pada tahun 1755, ia memulai magang untuk menjadi insinyur di London. James Watt mulai bekerja sebagai kimiawan pada tahun 1769 ketika menyempurnakan mesin uap buatan Thomas Newcomen. Hasil penyempurnaannya berupa mesin uap dengan kondensor yang terpisah. Karena mesin uap buatan James Watt bersifat praktis dan efisien, James Watt terkenal di masyarakat Inggris.
 James Watt pertama kali menikah tahun 1773 dan memiliki 2 orang anak. Kemudian ia menikah lagi tahun 1776 ketika istri pertamanya meninggal. Pernikahan keduanya memberikan dua orang anak tetapi meninggal di usia muda.
 James Watt memulai bisnis dengan mendirikan perusahaan bernama The Soho Engineering Foundry di Glasgow pada tahun 1796. Perusahaan ini mengadakan produksi massal atas mesin uap buatannya hingga awal abad ke-19 M. James Watt menjual mesin uapnya berdasarkan satuan daya kuda yang mampu dihasilkannya. Satuan ini ditetapkan olehnya. Mesin uap buatan James Watt telah mengawali Revolusi Industri yang berdampak kepada dimulainya penemuan listrik.
@@ -30,6 +30,6 @@ Daya kuda merupakan satuan daya yang digunakan untuk memberikan perbandingan ter
 James Watt dianggap sebagai tokoh utama yang mengawali Revolusi Industri. Karena mesin uap buatannya mempermudah penemuan-penemuan lain terutama penemuan listrik oleh Benjamin Franklin. Penemuan listrik ini kemudian menjadi awal dari penemuan berbagai peralatan listrik. James Watt bukanlah orang pertama yang membuat mesin uap. Namun desain buatannya terus ia kembangkan dan sempurnakan sehingga banyak memberikan kemajuan di bidang industri.
 Mesin uap buatan James Watt mampu mengubah energi potensial yang berasal dari uap menjadi gerakan mekanik. Kondisi ini membuat pabrik dapat dibangun meskipun jauh dari aliran air sungai. Banyak pekerjaan manusia yang awalnya dikerjakan dengan tangan menjadi dikerjakan secara mekanik oleh mesin uap. Keberadaan mesin uap ini kemudian memengaruhi kecepatan produksi produk di Eropa dan Amerika pada abad ke-18 dan ke-19. Mesin uap hasil pengengembangan oleh James Watt sifatnya lebih praktis dan dapat diterapkan pada berbagai jenis mesin industri. Baik bangsawan maupun orang kaya pada masanya memperoleh keuntungan produksi massal dari mesin uap buatan James Watt.
 ## Wafat
-James Watt wafat pada tanggal 19 Agustus 1819. Ia wafat dengan usia 83 tahun. Tempat wafatnya di Birmingham, Inggris. Nama James Watt dijadikan sebagai nama satuan pengukuran daya listrik yaitu Watt . Nama belakangnya juga digunakan untuk menamai satuan daya mesin. Penamaan ini sebagai bentuk penghormatan kepadanya atas pengembangan mesin uap.
+James Watt wafat pada tanggal 19 Agustus 1819. Ia wafat dengan usia 83 tahun. Tempat wafatnya di Birmingham, Inggris. Nama James Watt dijadikan sebagai nama satuan pengukuran daya listrik yaitu Watt. Nama belakangnya juga digunakan untuk menamai satuan daya mesin. Penamaan ini sebagai bentuk penghormatan kepadanya atas pengembangan mesin uap.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/James_Watt

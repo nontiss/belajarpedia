@@ -1,11 +1,11 @@
 ---
 title: PERDAMI
 category: Organisasi profesi
-summary: PERDAMI ( Perhimpunan Dokter Spesialis Mata Indonesia atau Indonesian Ophthalmologist Association ) adalah organisasi profesi dokter spesialis mata yang sampai saat ini terdiri dari sekitar 1.200 orang dokter mata dari seluruh Indonesia.
-tags: organisasi profesi, perdami
+summary: PERDAMI (Perhimpunan Dokter Spesialis Mata Indonesia atau Indonesian Ophthalmologist Association) adalah organisasi profesi dokter spesialis mata yang sampai saat ini terdiri dari sekitar 1.200 orang dokter mata dari seluruh Indonesia.
+tags: perdami
 ---
 
-PERDAMI ( Perhimpunan Dokter Spesialis Mata Indonesia atau Indonesian Ophthalmologist Association ) adalah organisasi profesi dokter spesialis mata yang sampai saat ini terdiri dari sekitar 1.200 orang dokter mata dari seluruh Indonesia. Organisasi ini didirikan di Jakarta pada tanggal 5 Juli 1964, dengan tujuan meningkatkan kualitas kesehatan mata rakyat Indonesia, mengembangkan Ilmu Penyakit Mata (oftalmologi) dan kemampuan dokter mata sesuai dengan pengembangan ilmu pengetahuan dan teknologi, serta meningkatkan kesejahteraan anggota PERDAMI .
+PERDAMI (Perhimpunan Dokter Spesialis Mata Indonesia atau Indonesian Ophthalmologist Association) adalah organisasi profesi dokter spesialis mata yang sampai saat ini terdiri dari sekitar 1.200 orang dokter mata dari seluruh Indonesia. Organisasi ini didirikan di Jakarta pada tanggal 5 Juli 1964, dengan tujuan meningkatkan kualitas kesehatan mata rakyat Indonesia, mengembangkan Ilmu Penyakit Mata (oftalmologi) dan kemampuan dokter mata sesuai dengan pengembangan ilmu pengetahuan dan teknologi, serta meningkatkan kesejahteraan anggota PERDAMI.
 PERDAMI adalah salah satu kelengkapan Ikatan Dokter Indonesia (IDI). Anggota dari organisasi ini adalah WNI dan WNA yang berprofesi sebagai dokter spesialis mata di Indonesia, serta calon dokter spesialis mata yang sedang menempuh pendidikan di Indonesia. D samping itu, organisasi ini juga menerima anggota dari IDI yang menaruh minat pada bidang oftalmologi.
 Kepengurusan PERDAMI terdiri atas Pengurus Pusat, Pengurus Cabang dan Komisariat, Kolegium Oftalmologi Indonesia (KOI), Badan Pemeriksa Keuangan (BPK), dan Dewan Kehormatan Etik Kedokteran (DKEK). Kolegium Oftalmologi Indonesia (KOI) merupakan badan PERDAMI yang mengatur pendidikan akademik profesional di bidang oftalmologi, sedangkan DKEK bertugas mengamati dan membina pelaksanaan etik praktik kedokteran pada anggota PERDAMI. Setiap provinsi dapat memiliki cabang PERDAMI di regional wilayahnya apabila memiliki jumlah minimal 20 orang.
 ## Kegiatan

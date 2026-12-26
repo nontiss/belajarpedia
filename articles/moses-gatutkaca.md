@@ -2,7 +2,7 @@
 title: Moses Gatutkaca
 category: Aktivis Indonesia
 summary: Moses Gatutkaca adalah mahasiswa Fakultas Matematika dan Ilmu Pengetahuan Alam Universitas Sanata Dharma yang tewas dalam demonstrasi menuntut turunnya Presiden Soeharto pada Jumat, 8 Mei 1998.
-tags: aktivis indonesia, tokoh dari banjarmasin, kematian 1998, moses, gatutkaca
+tags: tokoh dari banjarmasin, kematian 1998, moses, gatutkaca
 ---
 
 Moses Gatutkaca adalah mahasiswa Fakultas Matematika dan Ilmu Pengetahuan Alam Universitas Sanata Dharma yang tewas dalam demonstrasi menuntut turunnya Presiden Soeharto pada Jumat, 8 Mei 1998. Peristiwa bentrokan yang menewaskan Moses dikenal juga dengan Peristiwa Gejayan. Ia meninggal setelah kepalanya luka oleh pukulan benda tumpul.

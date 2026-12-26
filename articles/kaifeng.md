@@ -1,11 +1,11 @@
 ---
 title: Kaifeng
 category: Ibu kota kuno di Tiongkok
-summary: Kaifeng ( ), dahulu dikenal sebagai Bianliang (汴梁), adalah sebuah kota tingkat prefektur di provinsi, di Henan timur, Republik Rakyat Tiongkok.
-tags: ibu kota kuno di tiongkok, kaifeng
+summary: Kaifeng, dahulu dikenal sebagai Bianliang (汴梁), adalah sebuah kota tingkat prefektur di provinsi, di Henan timur, Republik Rakyat Tiongkok.
+tags: kaifeng
 ---
 
-Kaifeng ( ), dahulu dikenal sebagai Bianliang (汴梁), adalah sebuah kota tingkat prefektur di provinsi, di Henan timur, Republik Rakyat Tiongkok. Kota ini merupakan salah satu dari Delapan Ibu Kota Kuno Tiongkok, yang pernah menjadi ibu kota sebanyak delapan kali dalam sejarah, dan paling dikenal sebagai ibu kota Tiongkok selama Dinasti Song Utara.
+Kaifeng, dahulu dikenal sebagai Bianliang (汴梁), adalah sebuah kota tingkat prefektur di provinsi, di Henan timur, Republik Rakyat Tiongkok. Kota ini merupakan salah satu dari Delapan Ibu Kota Kuno Tiongkok, yang pernah menjadi ibu kota sebanyak delapan kali dalam sejarah, dan paling dikenal sebagai ibu kota Tiongkok selama Dinasti Song Utara.
 Berdasarkan sensus tahun 2020, Prefektur Kaifeng dihuni oleh 4.824.016 orang, yang 1.735.581 di antaranya tinggal di wilayah metropolitan yang terdiri dari Distrik Xiangfu, Longting, Shunhe Hui, Gulou, dan Yuwantai. Kota ini terletak di sepanjang tepi selatan Sungai Kuning, berbatasan dengan ibu kota provinsi Zhengzhou di sebelah barat, Xinxiang di barat laut, Shangqiu di timur, Zhoukou di tenggara, Xuchang di barat daya, dan provinsi Shandong di timur laut.
 Kaifeng merupakan kota utama untuk penelitian ilmiah, muncul di antara 200 kota teratas dunia berdasarkan hasil ilmiah sebagaimana dilacak oleh Nature Index. Kota ini merupakan rumah bagi kampus Universitas Henan, salah satu universitas nasional utama dalam Rencana Universitas Kelas Satu Ganda.
 ## Administrasi

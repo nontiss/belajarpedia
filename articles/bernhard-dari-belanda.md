@@ -1,13 +1,13 @@
 ---
 title: Bernhard dari Belanda
 category: Kerabat kerajaan Belanda
-summary: Pangeran Bernhard dari Lippe-Biesterfeld (kemudian Pangeran Bernhard dari Belanda ; 29 Juni 1911 – 1 Desember 2004) adalah Pangeran Belanda dari 6 September 1948 hingga 30 April 1980 sebagai suami dari Ratu Juliana.
-tags: kerabat kerajaan belanda, jenderal belanda, tokoh nsdap, bernhard, belanda
+summary: Pangeran Bernhard dari Lippe-Biesterfeld (kemudian Pangeran Bernhard dari Belanda; 29 Juni 1911 – 1 Desember 2004) adalah Pangeran Belanda dari 6 September 1948 hingga 30 April 1980 sebagai suami dari Ratu Juliana.
+tags: jenderal belanda, tokoh nsdap, bernhard, belanda
 ---
 
-Pangeran Bernhard dari Lippe-Biesterfeld (kemudian Pangeran Bernhard dari Belanda ; 29 Juni 1911 – 1 Desember 2004) adalah Pangeran Belanda dari 6 September 1948 hingga 30 April 1980 sebagai suami dari Ratu Juliana. Mereka memiliki empat putri bersama, termasuk Ratu Beatrix dari Belanda.
+Pangeran Bernhard dari Lippe-Biesterfeld (kemudian Pangeran Bernhard dari Belanda; 29 Juni 1911 – 1 Desember 2004) adalah Pangeran Belanda dari 6 September 1948 hingga 30 April 1980 sebagai suami dari Ratu Juliana. Mereka memiliki empat putri bersama, termasuk Ratu Beatrix dari Belanda.
 ## Kelahiran dan masa kecil
-Pangeran Bernhard lahir di Jena, sebagai Graaff zur Lippe-Biesterfeld. Masa kecilnya cukup bahagia dan pada tahun 1929 ia lulus dari Gymnasium , semacam SMU di Berlin. Lalu ia kuliah hukum di München dan Lausanne dan diwisuda pada tahun 1935. Pada tahun yang sama ia mulai bekerja di sebuah perusahaan kimia IG Farben. Perusahaan ini antara lain membuat cat dan bahan-bahan kimia lainnya. Kelak pada Perang Dunia II perusahaan ini membuat gas Zyklon B yang dipakai untuk membantai orang Yahudi di kamp-kamp konsentrasi.
+Pangeran Bernhard lahir di Jena, sebagai Graaff zur Lippe-Biesterfeld. Masa kecilnya cukup bahagia dan pada tahun 1929 ia lulus dari Gymnasium, semacam SMU di Berlin. Lalu ia kuliah hukum di München dan Lausanne dan diwisuda pada tahun 1935. Pada tahun yang sama ia mulai bekerja di sebuah perusahaan kimia IG Farben. Perusahaan ini antara lain membuat cat dan bahan-bahan kimia lainnya. Kelak pada Perang Dunia II perusahaan ini membuat gas Zyklon B yang dipakai untuk membantai orang Yahudi di kamp-kamp konsentrasi.
 Sementara ini Pangeran Bernhard menjadi anggota SA dan SS partai Nationalsozialistische Deutsche Arbeiterpartei (Nazi), partainya Adolf Hitler. Di kemudian hari Bernhard tak pernah menyangkal bahwa ia dulu sempat menjadi anggota partai Nazi. Ia hanya berkata bahwa ia tidak secara sukarela menjadi anggota tetapi dimasukkan oleh temannya, yaitu Langenheim bersaudara.
 ## Tunangan dan pernikahannya
 Bernhard konon bertemu dengan Juliana pada tahun 1936 ketika sedang berlibur musim dingin dan main ski di Jerman Garmisch-Partenkirchen. Akan tetapi kemungkinan besar mereka dijodohkan oleh Ratu Wilhelmina dan sudah pernah bertemu di Amsterdam. Biar bagaimanapun juga mereka lalu bertunangan dan mereka menikah pada tanggal 7 Januari 1937 di Den Haag.

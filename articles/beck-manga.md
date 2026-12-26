@@ -2,7 +2,7 @@
 title: Beck (manga)
 category: Artikel yang tidak memiliki referensi
 summary: BECK adalah judul sebuah manga yang ditulis oleh Harold Sakuishi yang diterbitkan oleh Kodansha di Jepang. Di Indonesia, manga ini diterbitkan oleh Elex Media Komputindo dan dimasukan dalam kategori komik remaja Shonen Magz.
-tags: artikel yang tidak memiliki referensi, manga
+tags: manga
 ---
 
 BECK adalah judul sebuah manga yang ditulis oleh Harold Sakuishi yang diterbitkan oleh Kodansha di Jepang. Di Indonesia, manga ini diterbitkan oleh Elex Media Komputindo dan dimasukan dalam kategori komik remaja Shonen Magz.
@@ -38,9 +38,9 @@ Teman sekelas Koyuki yang jahil dan suka mengintip anak gadis di sekolahnya.
 ## Masaru Hyodo
 Ia adalah seorang anggota geng di sekolah yang sering mengganggu Koyuki. Walaupun demikian Koyuki mengagumi permainan gitar Hyodo sampai akhirnya ia bertobat.
 ## Eiji Kimura
-Gitaris sekaligus anggota band lama Ryusuke Serial Mama. Sama halnya dengan Ryusuke, keduanya adalah lead gitar. Ia tidak pernah cocok dengan Ryusuke dan terkesan sangat egois. Ketika Ryusuke membuat kekacauan di satu pertunjukan mereka, Eiji memutuskan untuk bubar dan bersumpah akan membuat band terhebat yang pernah ada. Sampai akhirnya ia bertemu Ran, seorang produser musik Jepang yang mempromosikan band baru Eiji bernama Belle Ame .
+Gitaris sekaligus anggota band lama Ryusuke Serial Mama. Sama halnya dengan Ryusuke, keduanya adalah lead gitar. Ia tidak pernah cocok dengan Ryusuke dan terkesan sangat egois. Ketika Ryusuke membuat kekacauan di satu pertunjukan mereka, Eiji memutuskan untuk bubar dan bersumpah akan membuat band terhebat yang pernah ada. Sampai akhirnya ia bertemu Ran, seorang produser musik Jepang yang mempromosikan band baru Eiji bernama Belle Ame.
 ## Ran
-Produser musik Belle Ame dan merupakan mantan personel dari band Visual Kei bernama Noir . Ia merupakan sosok produser musik yang sombong dan ingin menjatuhkan popularitas BECK di kancah musik Jepang.
+Produser musik Belle Ame dan merupakan mantan personel dari band Visual Kei bernama Noir. Ia merupakan sosok produser musik yang sombong dan ingin menjatuhkan popularitas BECK di kancah musik Jepang.
 ## Leon Sykes
 Produser musik kulit hitam asal Amerika. dari dialah Ryusuke mencuri Gitar Lucile yang diwariskan oleh paman Leon. Ia seorang produser yang kejam dan tega membunuh hanya demi uang.
 ## Yoshito Morozumi

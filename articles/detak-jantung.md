@@ -2,7 +2,7 @@
 title: Detak jantung
 category: Kardiologi
 summary: Detak jantung adalah debaran yang dikeluarkan oleh jantung dan akibat aliran darah melalui jantung.
-tags: kardiologi, detak, jantung
+tags: detak, jantung
 ---
 
 Detak jantung adalah debaran yang dikeluarkan oleh jantung dan akibat aliran darah melalui jantung. Dokter biasanya menggunakan stetoskop ketika memerika pasien untuk mendengarkan detak jantung, yang memberikan informasi penting tentang kondisi jantung.

@@ -1,13 +1,13 @@
 ---
 title: Mosin-Nagant
 category: Senapan
-summary: Mosin-Nagant ( , vintovka Mosina ) adalah senapan bolt action yang digunakan angkatan bersenjata Kekaisaran Rusia dan kemudian Uni Soviet, dan negara-negara Blok Timur lainnya.
-tags: senapan, senapan runduk, senapan runduk peluru 7 62 mm, mosin, nagant
+summary: Mosin-Nagant (vintovka Mosina) adalah senapan bolt action yang digunakan angkatan bersenjata Kekaisaran Rusia dan kemudian Uni Soviet, dan negara-negara Blok Timur lainnya.
+tags: senapan runduk, senapan runduk peluru 7 62 mm, mosin, nagant
 ---
 
-Mosin-Nagant ( , vintovka Mosina ) adalah senapan bolt action yang digunakan angkatan bersenjata Kekaisaran Rusia dan kemudian Uni Soviet, dan negara-negara Blok Timur lainnya. Senapan ini adalah senapan pertama yang menggunakan peluru kaliber 7.62 x 54 mm R. Senapan ini dipakai dari tahun 1891 sampai tahun 1960-an, dan akhirnya perannya sebagai senapan runduk digantikan oleh Dragunov SVD (Снайперская винтовка Драгунова - Snayperskaya Vintovka Dragunova).
+Mosin-Nagant (vintovka Mosina) adalah senapan bolt action yang digunakan angkatan bersenjata Kekaisaran Rusia dan kemudian Uni Soviet, dan negara-negara Blok Timur lainnya. Senapan ini adalah senapan pertama yang menggunakan peluru kaliber 7.62 x 54 mm R. Senapan ini dipakai dari tahun 1891 sampai tahun 1960-an, dan akhirnya perannya sebagai senapan runduk digantikan oleh Dragunov SVD (Снайперская винтовка Драгунова - Snayperskaya Vintovka Dragunova).
 ## Sejarah
-Berdasarkan pengalaman selama Perang Rusia-Turki, ketika sebagian besar tentara Rusia yang dipersenjatai senapan sekali-tembak Senapan Berdan menghadapi tentara Turki dengan senapan Winchester 1886, pada tahun 1882 Administrasi Artileri Utama Rusia memperoleh tugas memproduksi senapan dengan magasin yang mampu menampung multipeluru. Setelah gagal memodifikasi senapan Berdan agar memenuhi syarat tersebut, sebuah "komisi khusus untuk pengujian senapan bermagazen" dibentuk untuk menguji berbagai desain baru (seperti Mauser, Lee-Metford, dan Lebel. Pada tahun 1889 seorang kapten muda bernama Sergei Ivanovich Mosin mengajukan senapan berkaliber "3- line " (ukuran lama Rusia, setara dengan 0,30 inci atau 7,62 mm) bersamaan dengan senapan berkaliber 3.5- line buatan Léon Nagant dari Belgia. Pada tahun 1891 semua unit yang menguji senapan-senapan tersebut lebih memilih senapan desain Nagant dan komisi juga memilih senapan yang sama. Meski demikian, beberapa perwira berpengaruh mengunggulkan desain lokal (Mosin). Maka, hasilnya adalah sebuah kompromi: senapan Mosin menggunakan mekanisme pengisian peluru yang merupakan desain Nagant. Jadilah senapan Model 1891 (penamaan resmi waktu itu).
+Berdasarkan pengalaman selama Perang Rusia-Turki, ketika sebagian besar tentara Rusia yang dipersenjatai senapan sekali-tembak Senapan Berdan menghadapi tentara Turki dengan senapan Winchester 1886, pada tahun 1882 Administrasi Artileri Utama Rusia memperoleh tugas memproduksi senapan dengan magasin yang mampu menampung multipeluru. Setelah gagal memodifikasi senapan Berdan agar memenuhi syarat tersebut, sebuah "komisi khusus untuk pengujian senapan bermagazen" dibentuk untuk menguji berbagai desain baru seperti Mauser, Lee-Metford, dan Lebel. Pada tahun 1889 seorang kapten muda bernama Sergei Ivanovich Mosin mengajukan senapan berkaliber "3- line " (ukuran lama Rusia, setara dengan 0,30 inci atau 7,62 mm) bersamaan dengan senapan berkaliber 3.5- line buatan Léon Nagant dari Belgia. Pada tahun 1891 semua unit yang menguji senapan-senapan tersebut lebih memilih senapan desain Nagant dan komisi juga memilih senapan yang sama. Meski demikian, beberapa perwira berpengaruh mengunggulkan desain lokal (Mosin). Maka, hasilnya adalah sebuah kompromi: senapan Mosin menggunakan mekanisme pengisian peluru yang merupakan desain Nagant. Jadilah senapan Model 1891 (penamaan resmi waktu itu).
 Produksi dimulai tahun 1892 di pabrik-pabrik persenjataan Tula, Izhevsk, dan Sestroryetsk. Karena fasilitas-fasilitas ini memiliki kapasitas terbatas, pesanan sebanyak 500.000 senapan dialihkan ke perusahaan senjata Prancis, Manufacture Nationale d'Armes de Châtellerault, Pada Perang Rusia-Jepang tahun 1904, sekitar 3,8 juta pucuk telah diserahkan ke angkatan bersenjata Rusia.
 Selama tahun 1891-1910, beberapa varian dan modifikasi dari model awal dibuat. Ini termasuk perubahan pembidik, penambahan bolt yang diperkuat — karena mengadopsi peluru 147- grain pointed (" spitzer "), penghilangan gagang baja di belakang pelindung picu, barrel band baru, dan lain-lain.
 ## Perang Dunia I
@@ -22,8 +22,8 @@ Saat ini banyak senapan Mosin-Nagant diperjualbelikan di luar Rusia sebagai bara
 - (U.S. Rifle, 7.62 mm, model 1916)
 - (buatan Amerika Serikat)
 - (diterima dari Tiongkok, Vietnam Utara, dan Uni Soviet)
-- , digunakan dalam Perang Saudara Spanyol
+-, digunakan dalam Perang Saudara Spanyol
 - (jumlah terbatas, diperoleh dari Perang Vietnam dan tentara Laos)
-- , digunakan dalam Perang Kemerdekaan Turki
+-, digunakan dalam Perang Kemerdekaan Turki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Mosin-Nagant

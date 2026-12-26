@@ -1,11 +1,11 @@
 ---
 title: Prabu Siliwangi
 category: Raja di Indonesia
-summary: Prabu Siliwangi atau Raja Siliwangi ( ) adalah wangsa tokoh semi-legendaris yang digambarkan sebagai raja Kerajaan Sunda bercorak Hindu, sebelum berkembangnya Islam di Jawa Barat.
-tags: raja di indonesia, tokoh hindu indonesia, raja sunda galuh, prabu, siliwangi
+summary: Prabu Siliwangi atau Raja Siliwangi adalah wangsa tokoh semi-legendaris yang digambarkan sebagai raja Kerajaan Sunda bercorak Hindu, sebelum berkembangnya Islam di Jawa Barat.
+tags: tokoh hindu indonesia, raja sunda galuh, prabu, siliwangi
 ---
 
-Prabu Siliwangi atau Raja Siliwangi ( ) adalah wangsa tokoh semi-legendaris yang digambarkan sebagai raja Kerajaan Sunda bercorak Hindu, sebelum berkembangnya Islam di Jawa Barat.
+Prabu Siliwangi atau Raja Siliwangi adalah wangsa tokoh semi-legendaris yang digambarkan sebagai raja Kerajaan Sunda bercorak Hindu, sebelum berkembangnya Islam di Jawa Barat.
 Ia adalah tokoh populer dalam tradisi lisan pantun Sunda, sastra Sunda, dongeng, cerita rakyat, sandiwara, dan legenda yang menggambarkan masa pemerintahannya sebagai masa keemasan masyarakat Sunda. Tradisi Sunda menyebutkan beliau sebagai raja yang sakti, cakap, gagah perkasa, adil, dan bijaksana yang berhasil membawa rakyat dan kerajaannya menuju era kejayaan dan kemakmuran.
 Tokoh Prabu Siliwangi adalah tokoh semi-mitologi, karena tradisi lisan Sunda hanya menyebutkan raja agung Sunda sebagai "Prabu Siliwangi" tanpa memperhatikan era atau kurun waktu sejarahnya. Sulit untuk memastikan dan mengidentifikasi siapakah tokoh sejarah yang dimaksudkan sebagai Prabu Siliwangi yang legendaris ini. Akibatnya kisah mengenai raja legendaris ini membentang dari era mitologi yang terkait kisah dewa-dewi Sunda kuno, hingga ke zaman kemudian saat datangnya ajaran Islam ke Tatar Sunda menjelang keruntuhan kerajaan Sunda Pajajaran.
 Beberapa pihak telah mengajukan pendapat mengenai siapa tokoh sejarah nyata, yang mungkin menginspirasi kisah Prabu Siliwangi ini. Penafsiran paling populer sering mengaitkan Prabu Siliwangi dengan tokoh sejarah raja Sunda bernama Sri Baduga Maharaja, yang disebutkan bertakhta di Pajajaran pada kurun 1482–1521. Sementara ada pihak lain yang berpendapat bahwa legenda Prabu Siliwangi mungkin terinspirasi oleh tokoh sejarah raja Sunda sebelumnya yang bernama Niskala Wastu Kancana, yang disebutkan memerintah selama 104 tahun dari kurun waktu 1371–1475.

@@ -2,11 +2,11 @@
 title: Kabinet Pembangunan I
 category: Kabinet Indonesia
 summary: Kabinet Pembangunan I adalah nama kabinet pemerintahan Indonesia pimpinan Presiden Soeharto. Kabinet ini diumumkan pada 6 Juni 1968 dan bertugas sejak 10 Juni 1968 hingga 27 Maret 1973.
-tags: kabinet indonesia, pendirian tahun 1968 di indonesia, kabinet yang didirikan tahun 1968, kabinet, pembangunan
+tags: pendirian tahun 1968 di indonesia, kabinet yang didirikan tahun 1968, kabinet, pembangunan
 ---
 
 Kabinet Pembangunan I adalah nama kabinet pemerintahan Indonesia pimpinan Presiden Soeharto. Kabinet ini diumumkan pada 6 Juni 1968 dan bertugas sejak 10 Juni 1968 hingga 27 Maret 1973. Komposisi kabinet ini tidak jauh berbeda dengan komposisi menteri dalam Kabinet Ampera II. Tak lama setelah Pemilu 1971, pada 9 September 1971, Presiden Soeharto mengumumkan perombakan Kabinet Pembangunan I dan melantiknya pada 11 September 1971.
-Tugas pokok Kabinet Pembangunan ditetapkan dalam Ketetapan MPRS No. XLI/MPRS/1968 dan dikenal dengan Panca Krida yang meliputi :
+Tugas pokok Kabinet Pembangunan ditetapkan dalam Ketetapan MPRS No. XLI/MPRS/1968 dan dikenal dengan Panca Krida yang meliputi:
 - Menciptakan stabilisasi politik dan ekonomi sebagai syarat mutlak berhasilnya pelaksanaan Repelita dan Pemilu.
 - Menyusun dan melaksanakan Rencana Pembangunan Lima Tahun.
 - Melaksanakan Pemilihan Umum selambat-lambatnya pada tanggal 5 Juli 1971.

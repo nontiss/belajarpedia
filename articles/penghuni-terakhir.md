@@ -2,7 +2,7 @@
 title: Penghuni Terakhir
 category: Penghuni Terakhir
 summary: PeTir adalah sebuah program acara realitas yang ditayangkan ANTV dan diproduksi oleh Triwarsana, rumah produksi milik Helmy Yahya, serta bekerja sama dengan surat kabar harian Media Indonesia.
-tags: penghuni terakhir, acara realitas, penghuni, terakhir
+tags: acara realitas, penghuni, terakhir
 ---
 
 PeTir adalah sebuah program acara realitas yang ditayangkan ANTV dan diproduksi oleh Triwarsana, rumah produksi milik Helmy Yahya, serta bekerja sama dengan surat kabar harian Media Indonesia.
@@ -40,7 +40,7 @@ Sukses musim kelima membuat pihak penyelenggara kembali menayangkan musim keenam
 Musim ini berakhir pada bulan Juli tahun 2011 dan dimenangkan oleh Ayu. Selain itu, musim ini juga dianggap sebagai musim paling terbaik dan berkesan di mata pemirsa Indonesia.
 ## Chart Ekstradisi
 ## Kemiripan Acara
-Walaupun format acaranya sangat berbeda, Penghuni Terakhir mirip dengan acara realitas sejenis di luar negeri, Big Brother . Big Brother juga mengusung konsep yang sama, di mana para kontestannya harus tinggal dalam sebuah rumah selama sekitar tiga bulan. Kehidupan sehari-hari mereka direkam dengan kamera yang ada di seluruh bagian rumah (termasuk kamar mandi). Pemenangnya adalah penghuni terakhir di rumah tersebut. Saat ini (Mei 2011) Big Brother telah ditayangkan di 70 negara di seluruh dunia, termasuk di Indonesia yang disiarkan di Trans TV.
-Sekilas, acara ini juga mirip dengan acara realitas asing lainnya yakni Survivor . Acara tersebut mengusung konsep bahwa di mana pada akhirnya, hanya akan ada satu orang sebagai pemenang. Pemenang yang diharapkan dari acara ini adalah seseorang dengan kepribadian kuat dan tangguh dalam menghadapi berbagai masalah.
+Walaupun format acaranya sangat berbeda, Penghuni Terakhir mirip dengan acara realitas sejenis di luar negeri, Big Brother. Big Brother juga mengusung konsep yang sama, di mana para kontestannya harus tinggal dalam sebuah rumah selama sekitar tiga bulan. Kehidupan sehari-hari mereka direkam dengan kamera yang ada di seluruh bagian rumah (termasuk kamar mandi). Pemenangnya adalah penghuni terakhir di rumah tersebut. Saat ini (Mei 2011) Big Brother telah ditayangkan di 70 negara di seluruh dunia, termasuk di Indonesia yang disiarkan di Trans TV.
+Sekilas, acara ini juga mirip dengan acara realitas asing lainnya yakni Survivor. Acara tersebut mengusung konsep bahwa di mana pada akhirnya, hanya akan ada satu orang sebagai pemenang. Pemenang yang diharapkan dari acara ini adalah seseorang dengan kepribadian kuat dan tangguh dalam menghadapi berbagai masalah.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Penghuni_Terakhir

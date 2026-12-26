@@ -2,7 +2,7 @@
 title: Amerika Utara
 category: Amerika Utara
 summary: Amerika Utara adalah benua di belahan bumi utara. Di bagian utara berbatasan dengan Lautan Arktik dan pada sebelah timur dengan Samudra Atlantik Utara, sedangkan sebelah selatan dengan Laut Karibia serta pada bagian sebelah barat dengan Sam
-tags: amerika utara, geografi, benua, amerika, utara
+tags: geografi, benua, amerika, utara
 ---
 
 Amerika Utara adalah benua di belahan bumi utara. Di bagian utara berbatasan dengan Lautan Arktik dan pada sebelah timur dengan Samudra Atlantik Utara, sedangkan sebelah selatan dengan Laut Karibia serta pada bagian sebelah barat dengan Samudra Pasifik Utara. Benua ini meliputi wilayah sebesar 24.710.000 km2 atau sekitar 4,8% dari permukaan bumi.
@@ -17,12 +17,12 @@ Amerika Utara, merupakan sebuah satuan regional dan terdiri dari negara-negara b
 - Meksiko
 - Antilles
 - Amerika Tengah
-Kadang kala Amerika Utara , dianggap merupakan benua tersendiri, karena terpisah dari Amerika Selatan. Perbatasan antara Amerika Utara dan Amerika Selatan terletak di Panama.
+Kadang kala Amerika Utara, dianggap merupakan benua tersendiri, karena terpisah dari Amerika Selatan. Perbatasan antara Amerika Utara dan Amerika Selatan terletak di Panama.
 ## Pembagian wilayah secara politik
 Catatan:
 1. Pengelompokan kawasan berdasarkan peta PBB.
 2. Mencakupi Negara Bagian Hawaii yang terletak di kawasan Oceania.
-3. , 4, 6 dan 7. Tergantung definisinya, Aruba, Antillen Belanda, Panama, dan Trinidad dan Tobago memiliki salah satu atau dua wilayah di Amerika Utara dan Selatan.
+3., 4, 6 dan 7. Tergantung definisinya, Aruba, Antillen Belanda, Panama, dan Trinidad dan Tobago memiliki salah satu atau dua wilayah di Amerika Utara dan Selatan.
 5. Gunung Soufriere Hills yang mulai aktif sejak 1995 menghancurkan sebagian besar Plymouth, ibu kota de jure Montserrat. Kantor-kantor pemerintahan. Ibu kota de facto terletak di Brades.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Amerika_Utara

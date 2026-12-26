@@ -1,18 +1,18 @@
 ---
 title: Johann Ludwig Schwerin von Krosigk
 category: Kanselir Jerman Nazi
-summary: Johann Ludwig "Lutz" Graf Schwerin von Krosigk (lahir Johann Ludwig von Krosigk ; ) adalah hakim, politikus konservatif non-partai, dan Menteri Keuangan pada zaman Jerman Nazi.
-tags: kanselir jerman nazi, menteri jerman nazi, menteri republik weimar, johann, ludwig
+summary: Johann Ludwig "Lutz" Graf Schwerin von Krosigk (lahir Johann Ludwig von Krosigk) adalah hakim, politikus konservatif non-partai, dan Menteri Keuangan pada zaman Jerman Nazi.
+tags: menteri jerman nazi, menteri republik weimar, johann, ludwig
 ---
 
-Johann Ludwig "Lutz" Graf Schwerin von Krosigk (lahir Johann Ludwig von Krosigk ; ) adalah hakim, politikus konservatif non-partai, dan Menteri Keuangan pada zaman Jerman Nazi. Ia terkenal karena sejak menjadi kanselir pada hari-hari terakhir rezim Nazi. Ia diangkat ke posisi itu atas penunjukan oleh Presiden laksamana Karl Dönitz
+Johann Ludwig "Lutz" Graf Schwerin von Krosigk (lahir Johann Ludwig von Krosigk) adalah hakim, politikus konservatif non-partai, dan Menteri Keuangan pada zaman Jerman Nazi. Ia terkenal karena sejak menjadi kanselir pada hari-hari terakhir rezim Nazi. Ia diangkat ke posisi itu atas penunjukan oleh Presiden laksamana Karl Dönitz
 Krosigk merupakan seorang konservatif non partai. Krogisk diangkat menjadi Menteri Keuangan oleh Kanselir Franz von Papen pada 1 Juni 1932. Ia tetap dipercaya menjabat sebagai Menteri Keuangan di bawah pemerintahan Kanselir Kurt von Schleicher dan Adolf Hitler atas permintaan Presiden Paul von Hindenburg. Krogisk dan kementeriannya terlibat dalam prosekusi Yahudi Jerman dan Eropa termasuk mencuri harta benda mereka dan melakukan tindakan pencucian uang. Setelah kematian Hitler dan Goebbels, Krogisk dipercaya sebagai Menteri Utama Jerman (Kanselir) dalam pemerintahan Flensburg di bawah pimpinan Presiden Karl Dönitz. Pada waktu yang bersamaan ia juga menjadi Menteri Luar Negeri dan Menteri Keuangan pemerintahan Flensburg.
 Selain Adolf Hitler, von Krogisk juga adalah salah satu dari beberapa anggota Kabinet Hitler (bersama dengan Wilhelm Frick, Konstantin von Neurath dan Franz Seldte) yang terus menjabat sejak pengangkatan Hitler sebagai kanselir hingga kematiannya.
 Pada Persidangan Menteri-Menteri tahun 1949, ia dinyatakan bersalah atas tindakan kejahatan perang dan diganjar dengan hukuman 10 tahun penjara.
 ## Kehidupan Awal
-Johann Ludwig Graf Schwerin von Krosigk dilahirkan sebagai anak dari keluarga penganut Kristen Protestan Lutheran tradisional. Ia lahir di Rathmannsdorf, Kadipaten Anhalt, Kekaisaran Jerman pada 22 Agustus 1887 dari pasangan Erich Adolf Wilhelm dan Luise Rosalie Friederike Julie Emma Ludmilla. Pada tahun 1925 ia diadopsi oleh Alfred Wilhelm Detlof Graf von Schwerin dan diberikan gelar Graf yang sederajat dengan Count .
+Johann Ludwig Graf Schwerin von Krosigk dilahirkan sebagai anak dari keluarga penganut Kristen Protestan Lutheran tradisional. Ia lahir di Rathmannsdorf, Kadipaten Anhalt, Kekaisaran Jerman pada 22 Agustus 1887 dari pasangan Erich Adolf Wilhelm dan Luise Rosalie Friederike Julie Emma Ludmilla. Pada tahun 1925 ia diadopsi oleh Alfred Wilhelm Detlof Graf von Schwerin dan diberikan gelar Graf yang sederajat dengan Count.
 Krogisk kemudian belajar ilmu hukum dan ilmu politik Universitas Halle dan Universitas Lausanne sebagai dan kemudian sebagai Rhodes Scholar di Kolese Oriel, Oxford
-Selama Perang Dunia I, Krogisk menjadi tentara Kekaisaran Jerman dengan pangkat letnan dan dianugerahi Salib Besi Kelas Pertama. Pada 7 Februari 1918, saat perang sedang berlangsung, ia menikahi seorang baroness , yang bernama Ehrengard Freiin von Plettenberg dan dikaruani empat anak laki-laki dan lima anak perempuan. Pada tahun 1922, ia diangkat menjadi seorang Oberregierungsrat (pejabat pemerintah senior di Jerman) dan pada tahun 1929 ia diangkat menjadi direktur jenderal keuangan dalam Kementerian Keuangan Jerman. Pada tahun 1931, ia bergabung dengan departemen pembayaran reparasi, yang dibentuk untuk menangani reparasi yang masih harus dibayar Jerman kepada Sekutu setelah Perang Besar.
+Selama Perang Dunia I, Krogisk menjadi tentara Kekaisaran Jerman dengan pangkat letnan dan dianugerahi Salib Besi Kelas Pertama. Pada 7 Februari 1918, saat perang sedang berlangsung, ia menikahi seorang baroness, yang bernama Ehrengard Freiin von Plettenberg dan dikaruani empat anak laki-laki dan lima anak perempuan. Pada tahun 1922, ia diangkat menjadi seorang Oberregierungsrat (pejabat pemerintah senior di Jerman) dan pada tahun 1929 ia diangkat menjadi direktur jenderal keuangan dalam Kementerian Keuangan Jerman. Pada tahun 1931, ia bergabung dengan departemen pembayaran reparasi, yang dibentuk untuk menangani reparasi yang masih harus dibayar Jerman kepada Sekutu setelah Perang Besar.
 ## Karier Politik
 ## Sebelum Perang Dunia II
 Pada tahun 1932, Franz von Papen melantik Krogisk sebagai Menteri Keuangan dan atas permintaan dari Presiden Paul von Hindenburg ia masih dipercaya sebagai Menteri Keuangan selama pemerintahan Kurt von Schleicher dan diera Nazi. Beberapa orang kerabatnya terlibat dalam upaya pembunuhan Hitler, tetapi Krogisk tidak terlibat. Selama awal-awal waktu sebagai Menteri Keuangan ia jarang terlihat publik dan Hitlerpun juga jarang menggelar pertemuan kabinet. Setelah pertemuan kabinet terakhir pada tahun 1938, Krogisk tidak pernah membuat pernyataan publik dan malah fokus dalam menjalankan tugasnya sebagai Menteri.
@@ -26,12 +26,12 @@ Setelah bebas, Schwerin von Krosigk menulis beberapa buku tentang kebijakan ekon
 Schwerin von Krogisk wafat pada 4 Maret 1977 di Essen, Jerman Barat pada usia 89 tahun.
 Anak perempuannya, Felicitas-Anita, Countess Schwerin von Krogisk adalah ibu kandung dari Anggota Bundestag Beatrix von Storch.
 ## Karya
-- Es geschah in Deutschland , 1951.
-- Die große Zeit des Feuers – Der Weg der deutschen Industrie , 3 volume, 1959.
-- Alles auf Wagnis – der Kaufmann gestern, heute und morgen , 1963.
-- Persönliche Erinnerungen , memoar, 3 volume, 1974.
+- Es geschah in Deutschland, 1951.
+- Die große Zeit des Feuers – Der Weg der deutschen Industrie, 3 volume, 1959.
+- Alles auf Wagnis – der Kaufmann gestern, heute und morgen, 1963.
+- Persönliche Erinnerungen, memoar, 3 volume, 1974.
 - Staatsbankrott (Studie über die deutsche Finanzpolitik von 1920 bis 1945), 1975.
-- Memoiren (versi pendek dari Persönliche Erinnerungen ), 1977.
+- Memoiren (versi pendek dari Persönliche Erinnerungen), 1977.
 ## Daftar Referensi
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Johann_Ludwig_Schwerin_von_Krosigk

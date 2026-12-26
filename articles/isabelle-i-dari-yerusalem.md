@@ -2,7 +2,7 @@
 title: Isabelle I dari Yerusalem
 category: Kelahiran 1172
 summary: Isabella I (1172 – 5 April 1205) merupakan seorang maharani Yerusalem dari tahun 1190 hingga kematiannya. Dia adalah putri Amaury I dari Yerusalem dan istri keduanya Maria Komneni.
-tags: kelahiran 1172, kematian 1205, penguasa monarki katolik roma, isabelle, yerusalem
+tags: kematian 1205, penguasa monarki katolik roma, isabelle, yerusalem
 ---
 
 Isabella I (1172 – 5 April 1205) merupakan seorang maharani Yerusalem dari tahun 1190 hingga kematiannya. Dia adalah putri Amaury I dari Yerusalem dan istri keduanya Maria Komneni. Saudara tirinya, Baudouin IV dari Yerusalem, menjodohkannya dengan Onfroy IV dari Toron. Suami kedua ibundanya, Balian d'Ibelin, dan ayah tirinya, Renaud dari Châtillon, adalah anggota berpengaruh dari dua partai baron. Pernikahan Isabella dan Humphrey dirayakan di Puri Kerak pada musim gugur tahun 1183. Salahuddin Ayyubi, sultan Ayyubiyyah Mesir dan Suriah, mengepung benteng selama pernikahan, tetapi Baudouin IV memaksanya untuk mengangkat pengepungan.

@@ -2,7 +2,7 @@
 title: Hummer
 category: Hummer
 summary: Hummer (stylized in all caps) is an American brand of pickups and SUVs launched in 1992 when AM General began selling a civilian version of the M998 Humvee. Although discontinued in 2010, Hummer returned as a model under GMC in 2020.
-tags: hummer, am general vehicles, off-road vehicles
+tags: am general vehicles, off-road vehicles
 ---
 
 Hummer (stylized in all caps) is an American brand of pickups and SUVs launched in 1992 when AM General began selling a civilian version of the M998 Humvee. Although discontinued in 2010, Hummer returned as a model under GMC in 2020. In 1998, General Motors (GM) purchased the brand name from and marketed three vehicles: the original Hummer H1, based on the military Humvee, as well as the new H2 and H3 models, which were based on smaller, civilian-market GM platforms.

@@ -2,7 +2,7 @@
 title: Rotasi tanaman
 category: Ilmu tanah
 summary: Rotasi tanaman adalah praktik penanaman berbagai jenis tanaman secara bergiliran di satu lahan. Rotasi tanaman diketahui memberikan manfaat bagi tanah.
-tags: ilmu tanah, ilmu pertanian, pertanian berkelanjutan, rotasi, tanaman
+tags: ilmu pertanian, pertanian berkelanjutan, rotasi, tanaman
 ---
 
 Rotasi tanaman adalah praktik penanaman berbagai jenis tanaman secara bergiliran di satu lahan. Rotasi tanaman diketahui memberikan manfaat bagi tanah. Elemen utama dari rotasi tanaman adalah pengembalian nutrisi nitrogen melalui tanaman legum setelah penanaman tumbuhan serealia dan sejenisnya. Rotasi tanaman mencegah terakumulasinya patogen dan hama yang sering menyerang satu spesies saja. Rotasi tanaman juga meningkatkan kualitas struktur tanah dan mempertahankan kesuburan dengan melakukan pergantian antara tanaman berakar dalam dengan tanaman berakar dangkal. Rotasi tanaman merupakan bagian dari polikultur.
@@ -21,7 +21,7 @@ Rotasi tanaman juga memengaruhi kapan dan seberapa lama tanah akan "ditidurkan".
 - Anderson, R.L. 2005. Are some crops synergistic to following crops? Agron. J. 97:7-10
 - Bullock, D.G. 1992. Crop Rotation. Critical Reviews in Plant Sciences, 11:309-326
 - Francis, C.A. 2003. Advances in the design of resource-efficient cropping systems. Journal of Crop Production. 8:15-32
-- Porter et al . 1997. Environment affects the corn and soybean rotation effect. Agron. J. 89:441-448
+- Porter et al. 1997. Environment affects the corn and soybean rotation effect. Agron. J. 89:441-448
 - White, L.T. 1962. Medieval Technology and Social Change. Oxford University Press
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Rotasi_tanaman

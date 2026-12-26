@@ -2,7 +2,7 @@
 title: Hakuhō Shō
 category: Kelahiran 1985
 summary: adalah seorang pesumo. Lahir di Ulaanbaatar, Mongolia, 11 Maret 1985 dengan nama (Mönkhbatyn Davaajargal; Davaajargal berarti kebahagiaan pada hari Senin). Hakuho diangkat sebagai Yokozuna ke-69 pada usia 22 tahun.
-tags: kelahiran 1985, sumo, hakuh
+tags: sumo, hakuh
 ---
 
 adalah seorang pesumo. Lahir di Ulaanbaatar, Mongolia, 11 Maret 1985 dengan nama (Mönkhbatyn Davaajargal; Davaajargal berarti kebahagiaan pada hari Senin). Hakuho diangkat sebagai Yokozuna ke-69 pada usia 22 tahun.

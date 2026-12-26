@@ -2,7 +2,7 @@
 title: Anfield
 category: Stadion sepak bola di Inggris
 summary: Anfield adalah nama stadion yang terletak di kota Liverpool, Inggris. Kapasitas Stadion Anfield sebanyak 61.276 tempat duduk yang membuatnya menjadi stadion terbesar kelima di Inggris.
-tags: stadion sepak bola di inggris, liverpool f.c., anfield
+tags: liverpool f.c., anfield
 ---
 
 Anfield adalah nama stadion yang terletak di kota Liverpool, Inggris. Kapasitas Stadion Anfield sebanyak 61.276 tempat duduk yang membuatnya menjadi stadion terbesar kelima di Inggris. Stadion Anfield merupakan kandang bagi klub sepak bola Liverpool F.C. sejak klub didirikan pada tahun 1892. Stadion ini awalnya merupakan kandang dari klub Everton F.C. dari tahun 1884 hingga 1892 sebelum Everton pindah ke stadion Goodison Park setelah berselisih dengan pemilik klub.

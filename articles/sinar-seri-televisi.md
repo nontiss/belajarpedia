@@ -2,7 +2,7 @@
 title: Sinar (seri televisi)
 category: Sinetron Indonesia
 summary: Sinar adalah serial televisi Indonesia produksi MD Entertainment yang ditayangkan perdana pada 4 Juni 2010 di SCTV. Serial ini disutradarai oleh Akbar Bhakti dan dibintangi oleh Ririn Dwi Ariyanti, Chicco Jerikho, dan Irwansyah.
-tags: sinetron indonesia, sinetron indonesia tahun 2010, seri televisi indonesia tahun 2010, sinar, televisi
+tags: sinetron indonesia tahun 2010, seri televisi indonesia tahun 2010, sinar, televisi
 ---
 
 Sinar adalah serial televisi Indonesia produksi MD Entertainment yang ditayangkan perdana pada 4 Juni 2010 di SCTV. Serial ini disutradarai oleh Akbar Bhakti dan dibintangi oleh Ririn Dwi Ariyanti, Chicco Jerikho, dan Irwansyah.

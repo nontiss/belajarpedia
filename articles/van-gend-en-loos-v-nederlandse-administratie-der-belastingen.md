@@ -2,7 +2,7 @@
 title: Van Gend en Loos v Nederlandse Administratie der Belastingen
 category: Yurisprudensi Uni Eropa
 summary: Van Gend en Loos v Nederlandse Administratie der Belastingen (1963) Case 26/62 adalah kasus Mahkamah Eropa yang menetapkan bahwa pasal-pasal di dalam Traktat Pendirian Komunitas Ekonomi Eropa dapat membuat hak hukum yang dapat ditegakkan ol
-tags: yurisprudensi uni eropa, belanda dalam tahun 1963, nederlandse, administratie, belastingen
+tags: belanda dalam tahun 1963, nederlandse, administratie, belastingen
 ---
 
 Van Gend en Loos v Nederlandse Administratie der Belastingen (1963) Case 26/62 adalah kasus Mahkamah Eropa yang menetapkan bahwa pasal-pasal di dalam Traktat Pendirian Komunitas Ekonomi Eropa dapat membuat hak hukum yang dapat ditegakkan oleh individu atau badan hukum di pengadilan negara-negara anggota Komunitas Eropa. Asas ini disebut asas efek langsung. Mahkamah Eropa juga menekankan bahwa dalam Traktat Pendirian Komunitas Ekonomi Eropa, negara-negara anggota telah mendirikan tatanan hukum internasional yang baru yang memberi hak khusus bagi individual. Kasus ini dianggap sebagai salah satu kasus terpenting yang memengaruhi perkembangan hukum Uni Eropa.

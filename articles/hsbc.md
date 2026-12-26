@@ -1,12 +1,12 @@
 ---
 title: HSBC
 category: Bank Hong Kong
-summary: HSBC Holdings PLC ( , , , ), adalah salah satu grup perbankan terbesar di dunia. HSBC bermarkas di London, dengan kantor pusat di Menara HSBC, London, sebuah bagian dari pengembangan Canary Wharf di London Docklands.
-tags: bank hong kong, bank di britania raya
+summary: HSBC Holdings PLC, adalah salah satu grup perbankan terbesar di dunia. HSBC bermarkas di London, dengan kantor pusat di Menara HSBC, London, sebuah bagian dari pengembangan Canary Wharf di London Docklands.
+tags: bank di britania raya
 ---
 
-HSBC Holdings PLC ( , , , ), adalah salah satu grup perbankan terbesar di dunia. HSBC bermarkas di London, dengan kantor pusat di Menara HSBC, London, sebuah bagian dari pengembangan Canary Wharf di London Docklands. Anggota pendirinya adalah The Hongkong and Shanghai Banking Corporation Limited , sebuah bank yang dibentuk oleh orang Skotlandia - Thomas Sutherland - untuk membiayai perdagangan di Timur Jauh di 1865.
-Pada 2005, bank ini merupakan perusahaan terbesar keempat dalam segi aset ( ). Ia melaporkan jumlah pemasukan dalam dolar AS sekitar 70% berasal dari luar Britania. Nyaris 40% berasal dari operasinya di Hong Kong. Sebelum pindah markasnya ke London pada awal 1990-an, ia bermarkas di Hong Kong. HSBC merupakan bank terbesar di Hong Kong, dan kedua terbesar di dunia setelah Citigroup.
+HSBC Holdings PLC, adalah salah satu grup perbankan terbesar di dunia. HSBC bermarkas di London, dengan kantor pusat di Menara HSBC, London, sebuah bagian dari pengembangan Canary Wharf di London Docklands. Anggota pendirinya adalah The Hongkong and Shanghai Banking Corporation Limited, sebuah bank yang dibentuk oleh orang Skotlandia - Thomas Sutherland - untuk membiayai perdagangan di Timur Jauh di 1865.
+Pada 2005, bank ini merupakan perusahaan terbesar keempat dalam segi aset. Ia melaporkan jumlah pemasukan dalam dolar AS sekitar 70% berasal dari luar Britania. Nyaris 40% berasal dari operasinya di Hong Kong. Sebelum pindah markasnya ke London pada awal 1990-an, ia bermarkas di Hong Kong. HSBC merupakan bank terbesar di Hong Kong, dan kedua terbesar di dunia setelah Citigroup.
 Di Indonesia, HSBC mulai hadir di Jakarta pada tahun 1884, sehingga merupakan salah satu bank tertua di Indonesia. Saat ini memiliki anak usaha bernama PT Bank HSBC Indonesia (d/h Bank Ekonomi), dengan kepemilikan 98%.
 ## Produk Global
 ## HSBC Advance

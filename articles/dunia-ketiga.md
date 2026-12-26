@@ -2,7 +2,7 @@
 title: Dunia Ketiga
 category: Klasifikasi negara
 summary: Dunia Ketiga merupakan sebuah istilah yang mulai digunakan pada masa Perang Dingin untuk menyebut negara-negara yang tidak memihak dengan NATO atau Blok Komunis.
-tags: klasifikasi negara, istilah politik, politik menurut kawasan, dunia, ketiga
+tags: istilah politik, politik menurut kawasan, dunia, ketiga
 ---
 
 Dunia Ketiga merupakan sebuah istilah yang mulai digunakan pada masa Perang Dingin untuk menyebut negara-negara yang tidak memihak dengan NATO atau Blok Komunis. Amerika Serikat, Kanada, Jepang, Korea Selatan, Eropa Barat dan sekutunya mewakili Dunia Pertama, sedangkan Uni Soviet, Tiongkok, Kuba, dan sekutunya mewakili Dunia Kedua. Istilah ini memungkinkan negara-negara di dunia dibagi menjadi tiga kelompok berdasarkan politik dan ekonominya. Sejak jatuhnya Uni Soviet dan akhir Perang Dingin, istilah Dunia Ketiga semakin jarang digunakan. Dunia Ketiga digantikan oleh negara berkembang, Istilah ini mengacu pada Pilar Ketiga, rakyat jelata Prancis yang menentang pendeta (Pilar Pertama) dan bangsawan (Pilar Kedua) sebelum dan selama Revolusi Prancis. Sauvy menulis, "Dunia ketiga yang terabaikan, dieksploitasi, ditelantarkan seperti pilar ketiga juga ingin makmur." Ia mengusung konsep non-blok politik yang tidak memihak kepada blok kapitalis atau komunis.

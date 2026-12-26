@@ -2,7 +2,7 @@
 title: Varig
 category: Maskapai penerbangan Brasil
 summary: Varig (singkatan dari V iação A érea RI o- G randense) adalah sebuah maskapai penerbangan Brasil. Maskapai ini adalah maskapai tertua di Brasil dan dikenal sebagai maskapai internasional.
-tags: maskapai penerbangan brasil, maskapai penerbangan yang sudah tidak beroperasi, varig
+tags: maskapai penerbangan yang sudah tidak beroperasi, varig
 ---
 
 Varig (singkatan dari V iação A érea RI o- G randense) adalah sebuah maskapai penerbangan Brasil. Maskapai ini adalah maskapai tertua di Brasil dan dikenal sebagai maskapai internasional. Sehingga, maskapai ini dikenal sebagai maskapai nasional Brasil (tidak resmi). Maskapai ini masuk perlindungan kebangkrutan tahun 2005 dan ditutup setahun kemudian dan dilikuidasi akibat masalah keuangan. Maskapai ini kemudian dibagi menjadi 2 oleh pengadilan, yaitu Flex Linhas Aereas, sebuah maskapai carter yang bertindak sebagai penerus Varig "lama", dan VRG Linhas Aereas, perusahaan yang kemudian digabungkan dengan GOL Airlines.

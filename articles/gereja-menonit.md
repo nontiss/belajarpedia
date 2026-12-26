@@ -2,7 +2,7 @@
 title: Gereja Menonit
 category: Gereja menurut denominasi
 summary: Gereja Menonit adalah suatu kelompok gereja Kristen Protestan yang tergolong di dalam kelompok Gereja-gereja Anabaptis, yaitu gereja-gereja yang menolak baptisan anak dan hanya mengakui baptisan orang dewasa yang sudah menyatakan imannya.
-tags: gereja menurut denominasi, anabaptisme, gereja di indonesia, gereja, menonit
+tags: anabaptisme, gereja di indonesia, gereja, menonit
 ---
 
 Gereja Menonit adalah suatu kelompok gereja Kristen Protestan yang tergolong di dalam kelompok Gereja-gereja Anabaptis, yaitu gereja-gereja yang menolak baptisan anak dan hanya mengakui baptisan orang dewasa yang sudah menyatakan imannya. Gereja ini bertumbuh dari masa Reformasi karena para pengikutnya merasa bahwa gerakan pembaruan yang dilakukan antara lain oleh Martin Luther dan Yohanes Calvin kurang radikal. Karena itu pula gerakan ini disebut juga kelompok Reformasi Radikal.

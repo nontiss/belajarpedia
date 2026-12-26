@@ -1,11 +1,11 @@
 ---
 title: Tanda baca
 category: Tanda baca
-summary: Tanda baca ( ) adalah simbol yang tidak berhubungan dengan fonem (suara) atau kata dan frasa pada suatu bahasa, melainkan berperan untuk menunjukkan struktur dan organisasi suatu tulisan, dan juga tinggi rendah serta jeda yang dapat di sewa
-tags: tanda baca, tipografi, tanda
+summary: Tanda baca adalah simbol yang tidak berhubungan dengan fonem (suara) atau kata dan frasa pada suatu bahasa, melainkan berperan untuk menunjukkan struktur dan organisasi suatu tulisan, dan juga tinggi rendah serta jeda yang dapat di sewa
+tags: tipografi, tanda
 ---
 
-Tanda baca ( ) adalah simbol yang tidak berhubungan dengan fonem (suara) atau kata dan frasa pada suatu bahasa, melainkan berperan untuk menunjukkan struktur dan organisasi suatu tulisan, dan juga tinggi rendah serta jeda yang dapat di sewaktu pembacaan. Bisa juga dikatakan bahwa tanda baca adalah tanda grafis yang digunakan secara konvensional untuk memisahkan berbagai bagian dari satuan bahasa tertulis. Aturan tanda baca berbeda antarbahasa, lokasi, waktu, dan terus berkembang. Beberapa aspek tanda
+Tanda baca adalah simbol yang tidak berhubungan dengan fonem (suara) atau kata dan frasa pada suatu bahasa, melainkan berperan untuk menunjukkan struktur dan organisasi suatu tulisan, dan juga tinggi rendah serta jeda yang dapat di sewaktu pembacaan. Bisa juga dikatakan bahwa tanda baca adalah tanda grafis yang digunakan secara konvensional untuk memisahkan berbagai bagian dari satuan bahasa tertulis. Aturan tanda baca berbeda antarbahasa, lokasi, waktu, dan terus berkembang. Beberapa aspek tanda
 baca adalah suatu gaya spesifik yang karenanya tergantung pada pilihan penulis.
 ## Jenis tanda baca
 Berikut ini merupakan tanda baca yang penting dan contoh penggunaannya:
@@ -37,33 +37,33 @@ Contoh:
 Indonesia memiliki lebih dari 17.000 pulau.
 Penduduk kota itu lebih dari 7.000.000 jiwa.
 Anggaran lembaga itu mencapai Rp225.000.000.000,00.
-## Tanda Koma (,)
-- Koma (,) berfungsi untuk memisahkan anak kalimat atau hal-hal yang disebutkan dalam kalimat, juga untuk keperluan singkatan, gelar, dan angka-angka.
+## Tanda Koma 
+- Koma berfungsi untuk memisahkan anak kalimat atau hal-hal yang disebutkan dalam kalimat, juga untuk keperluan singkatan, gelar, dan angka-angka.
 Contoh:
 Jika kamu bukan hewan, jin, atau setan, maka dengarkan apa yang gurumu katakan.
-• Tanda koma digunakan di belakang kata atau ungkapan penghubung antarkalimat yang terdapat pada awal kalimat. Termasuk di dalamnya oleh karena itu, jadi, lagi pula, meskipun, begitu , dan akan tetapi .
-• Tanda koma digunakan untuk memisahkan kata seperti o, wah, aduh, kasihan , dari kata yang lain yang terdapat dalam kalimat.
+• Tanda koma digunakan di belakang kata atau ungkapan penghubung antarkalimat yang terdapat pada awal kalimat. Termasuk di dalamnya oleh karena itu, jadi, lagi pula, meskipun, begitu, dan akan tetapi.
+• Tanda koma digunakan untuk memisahkan kata seperti o, wah, aduh, kasihan, dari kata yang lain yang terdapat dalam kalimat.
 • Tanda koma digunakan di antara nama orang dan gelar akademik yang mengikutinya yang membedakannya dari singkatan nama diri, keluarga, atau marga.
-## Tanda Titik Koma (;)
-- Nama resmi tanda baca titik koma (;) adalah Semicolon.
-- Titik koma (;) berfungsi untuk menggantikan kata hubung dan memisahkan kalimat setara yang satu dari kalimat setara yang lain di dalam kalimat majemuk.
+## Tanda Titik Koma 
+- Nama resmi tanda baca titik koma adalah Semicolon.
+- Titik koma berfungsi untuk menggantikan kata hubung dan memisahkan kalimat setara yang satu dari kalimat setara yang lain di dalam kalimat majemuk.
 Contoh:
 Hari sudah malam; anak-anak masih membaca buku.
-- Titik koma (;) digunakan pada akhir perincian yang berupa daftar klausa.
+- Titik koma digunakan pada akhir perincian yang berupa daftar klausa.
 Contoh:
 Syarat penerimaan pegawai di lembaga ini adalah:
 1) berkewarganegaraan Indonesia;
 2) berijazah sarjana S-1;
 3) berbadan sehat; dan
 4) bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik Indonesia.
-- Titik koma (;) digunakan pada memisahkan bagian-bagian pemerincian dalam kalimat yang sudah menggunakan tanda koma (,).
+- Titik koma digunakan pada memisahkan bagian-bagian pemerincian dalam kalimat yang sudah menggunakan tanda koma.
 Contoh:
 Agenda rapat hari ini meliputi
 1) pemilihan ketua, sekretaris, dan bendahara;
 2) penyusunan anggaran dasar, anggaran rumah tangga, dan program kerja; dan
 3) pendataan anggota, dokumentasi, dan aset organisasi.
-## Tanda Titik Dua (:)
-- Titik dua (:) berfungsi untuk mengawali penguraian suatu kalimat.
+## Tanda Titik Dua 
+- Titik dua berfungsi untuk mengawali penguraian suatu kalimat.
 Contoh:
 Mereka memerlukan perabotan rumah tangga: kursi, meja, dan lemari.
 - Tanda titik dua digunakan sesudah kata atau ungkapan yang memerlukan pemerian. Contoh:
@@ -94,7 +94,7 @@ Mari kita dukung upaya pembebasan pengetahuan!
 ## Tanda Elipsis (...)
 - Tanda elipsis (...) berfungsi untuk menunjukkan bahwa dalam suatu kalimat atau kutipan ada bagian yang dihilangkan.
 Contoh:
-Dalam Undang-undang Dasar 1945 disebutkan bahwa bahasa negara adalah ...
+Dalam Undang-undang Dasar 1945 disebutkan bahwa bahasa negara adalah...
 Catatan:
 1) Tanda elipsis didahului dan diikuti dengan spasi.
 2) Tanda elipsis pada akhir kalimat diikuti oleh tanda titik, sehingga jumlah titik menjadi empat buah (....).
@@ -108,17 +108,17 @@ Contoh:
 Saya sedang membaca "Peningkatan Mutu Daya Ungkap Bahasa Indonesia" dalam buku Bahasa Indonesia Menuju Masyarakat Madani.
 Makalah "Pembentukan Insan Cerdas Kompetitif" menarik perhatian peserta seminar.
 ## Tanda Petik Tunggal ('...')
-- Tanda petik tunggal ( ) kutip satu berfungsi untuk mengapit petikan yang ada dalam petikan yang lain.
+- Tanda petik tunggal kutip satu berfungsi untuk mengapit petikan yang ada dalam petikan yang lain.
 Contoh:
 Tanya dia, "Kaudengar bunyi 'kring-kring' tadi?"
-- Tanda petik tunggal ( ) kutip satu berfungsi untuk mengapit makna, terjemahan, atau penjelasan kata atau ungkapan.
+- Tanda petik tunggal kutip satu berfungsi untuk mengapit makna, terjemahan, atau penjelasan kata atau ungkapan.
 Contoh:
 Pada saat itu, bahasa Melayu digunakan sebagai lingua franca 'bahasa perhubungan' di seluruh nusantara.
 ## Tanda Kurung ((...))
 - Tanda kurung ((...)) berfungsi untuk menjelaskan suatu istilah yang belum banyak diketahui.
 Contoh:
 Dia memperpanjang surat izin mengemudi (SIM).
-Lokakarya ( workshop ) itu diadakan di Surabaya.
+Lokakarya (workshop) itu diadakan di Surabaya.
 ## Tanda Kurung Siku ([...])
 - Tanda kurung siku ([...]) berfungsi untuk mengapit huruf, kata, atau kelompok kata sebagai koreksi atau tambahan atas kesalahan atau kekurangan di dalam naskah asli yang ditulis orang lain.
 Contoh:
@@ -149,7 +149,7 @@ Mereka sudah datang, 'kan? ('kan = bukan)
 Tahun '98 akan selamanya dikenang oleh mereka. ('98 = 1998)
 ## Format penulisan
 Selain tanda baca, ada juga format penulisan yang cukup membantu untuk keperluan penulisan kalimat.
-- Cetak tebal , untuk menegaskan suatu kata atau kalimat yang sedang menjadi pembicaraan. Contoh: Buaya adalah binatang reptil berbahaya.
+- Cetak tebal, untuk menegaskan suatu kata atau kalimat yang sedang menjadi pembicaraan. Contoh: Buaya adalah binatang reptil berbahaya.
 - Cetak miring merupakan kata serapan di luar bahasa baku yang sedang digunakan. Contoh: Menjelang masa Pilkada, banyak calon yang sowan para kyai. Kata sowan diserap dari bahasa Jawa. Cetak miring juga digunakan untuk menuliskan judul lagu, buku, film, dan lain-lain. Contoh: Hantu Jeruk Purut adalah film bertema horor yang turut mewarnai perfilman nasional saat ini.
 - Garis bawah memiliki fungsi hampir sama seperti cetak tebal dan miring, ketika teknologi komputer belum sepesat sekarang. Seperti kita ketahui, mesin ketik generasi tua belum ada fasilitas cetak tebal dan miring. Tapi untuk masa sekarang, garis bawah tidak begitu jelas penggunaannya.
 

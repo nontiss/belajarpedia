@@ -1,12 +1,12 @@
 ---
 title: Kunang-kunang
 category: Lampyridae
-summary: Kunang-kunang , kumbang bercahaya atau Kica-Kica adalah jenis serangga yang dapat mengeluarkan cahaya saat malam hari. Namun, tidak semua spesies kunang-kunang dapat mengeluarkan cahaya.
-tags: lampyridae, kunang
+summary: Kunang-kunang, kumbang bercahaya atau Kica-Kica adalah jenis serangga yang dapat mengeluarkan cahaya saat malam hari. Namun, tidak semua spesies kunang-kunang dapat mengeluarkan cahaya.
+tags: kunang
 ---
 
-Kunang-kunang , kumbang bercahaya atau Kica-Kica adalah jenis serangga yang dapat mengeluarkan cahaya saat malam hari. Namun, tidak semua spesies kunang-kunang dapat mengeluarkan cahaya. Cahaya kunang-kunang dihasilkan oleh "sinar dingin" dengan panjang gelombang warna 510 sampai 670 nanometer, dengan warna merah pucat, kuning, atau hijau, dengan efisiensi sinar sampai 96%.
-Kunang-kunang merupakan jenis kumbang yang termasuk ke dalam famili Lampyridae , ordo Coleoptera, kelas Insecta. Terdapat lebih dari 2000 spesies kunang-kunang yang dapat ditemukan di daerah empat musim dan tropis di seluruh dunia. Banyak spesies ini ditemukan di rawa atau hutan yang basah di mana tersedia banyak persediaan makanan untuk larvanya.
+Kunang-kunang, kumbang bercahaya atau Kica-Kica adalah jenis serangga yang dapat mengeluarkan cahaya saat malam hari. Namun, tidak semua spesies kunang-kunang dapat mengeluarkan cahaya. Cahaya kunang-kunang dihasilkan oleh "sinar dingin" dengan panjang gelombang warna 510 sampai 670 nanometer, dengan warna merah pucat, kuning, atau hijau, dengan efisiensi sinar sampai 96%.
+Kunang-kunang merupakan jenis kumbang yang termasuk ke dalam famili Lampyridae, ordo Coleoptera, kelas Insecta. Terdapat lebih dari 2000 spesies kunang-kunang yang dapat ditemukan di daerah empat musim dan tropis di seluruh dunia. Banyak spesies ini ditemukan di rawa atau hutan yang basah di mana tersedia banyak persediaan makanan untuk larvanya.
 ## Deskripsi fisik
 Kunang-kunang adalah jenis kumbang. Pada kunang-kunang dewasa rata-rata memiliki warna coklat gelap dengan panjang tubuh 10-14mm. Ia memiliki eksoskeleton yang keras, ada enam kaki beruas, dua antena, mata majemuk dan tubuh yang punya tiga bagian yaitu kepala, toraks dan perut.
 Pada kepala memiliki penutup bulat dengan garis kuning dihiasi dua bintik oranye. Photinus pyralis punya dua sayap. Sayap pertama, elytra, membentuk penutup di atas sepasang sayap kedua, berwarna coklat gelap dengan tepi samping berwarna kuning yang sempit.
@@ -17,7 +17,7 @@ Cahaya pada kunang-kunang dihasilkan oleh organ penghasil cahaya yang terdapat p
 Kunang-kunang yang memancarkan sinar untuk saling mengenali atau untuk memberi tanda kawin, menggunakan panjang gelombang sinar yang berbeda, tergantung pada spesiesnya. Selain itu, kunang-kunang dapat berfungsi sebagai bioindikator lingkungan karena kehadiran atau tingkah lakunya sangat terkait dengan kondisi tertentu sehingga dapat dimanfaatkan sebagai panduan atau pengujian kuantitatif. (Ellenberg, 1991, sebagaimana dikutip dalam Kurniawan & Ahmad, 2024).
 Pada beberapa spesies, kunang-kunang jantan yang mula-mula menyorotkan sinar untuk menarik sang betina, sementara pada spesies lainnya, sang betina yang “memanggil”. Cahaya yang dimiliki kunang-kunang berperan pula sebagai tanda peringatan, untuk memperingatkan sesama jenisnya tentang adanya ancaman bahaya.
 Sebagian kunang-kunang menggunakan cahaya mereka sebagai mekanisme pertahanan diri dari pemangsa dengan menandakan bahwa mereka memiliki rasa yang tidak lezat (lebih tepatnya, pahit) karena zat yang ada di perutnya.
-Bagi kunang-kunang kelompok Photuris , cahaya mereka berperan pula dalam perburuan. Betina jenis ini dapat meniru kerlipan sinyal cahaya yang dipancarkan betina jenis lain, misalnya Photinus . Dengan sinyal cahaya palsu ini, kunang-kunang jantan jenis Photinus pun terjebak dan dimakan oleh Photuris betina.
+Bagi kunang-kunang kelompok Photuris, cahaya mereka berperan pula dalam perburuan. Betina jenis ini dapat meniru kerlipan sinyal cahaya yang dipancarkan betina jenis lain, misalnya Photinus. Dengan sinyal cahaya palsu ini, kunang-kunang jantan jenis Photinus pun terjebak dan dimakan oleh Photuris betina.
 ## Habitat
 Umumnya larva kunang-kunang sangat sering menghuni tempat lembab seperti dalam tanah, di bawah kulit kayu, dan dekat daerah aliran sungai. Pada kunang-kunang dewasa dapat ditemukan pada akhir musim semi sampai awal musim gugur di tepi hutan, padang rumut dan tentunya di dekat aliran sungai.
 ## Jenis makanan

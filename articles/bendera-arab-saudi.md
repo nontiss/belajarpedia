@@ -1,11 +1,11 @@
 ---
 title: Bendera Arab Saudi
 category: Bendera nasional
-summary: Bendera Arab Saudi ( ) seluruhnya berwarna hijau kecuali bagian tengahnya yang terdapat tulisan Bahasa Arab dan pedang berwarna putih.
-tags: bendera nasional, simbol nasional arab saudi, bendera, saudi
+summary: Bendera Arab Saudi seluruhnya berwarna hijau kecuali bagian tengahnya yang terdapat tulisan Bahasa Arab dan pedang berwarna putih.
+tags: simbol nasional arab saudi, bendera, saudi
 ---
 
-Bendera Arab Saudi ( ) seluruhnya berwarna hijau kecuali bagian tengahnya yang terdapat tulisan Bahasa Arab dan pedang berwarna putih. Tulisannya adalah pengakuan agama Islam, atau syahadat : "Tiada Tuhan selain Allah; Muhammad adalah Utusan Allah". Desain saat ini telah digunakan oleh pemerintah Arab Saudi sejak 15 Maret 1973.
+Bendera Arab Saudi seluruhnya berwarna hijau kecuali bagian tengahnya yang terdapat tulisan Bahasa Arab dan pedang berwarna putih. Tulisannya adalah pengakuan agama Islam, atau syahadat: "Tiada Tuhan selain Allah; Muhammad adalah Utusan Allah". Desain saat ini telah digunakan oleh pemerintah Arab Saudi sejak 15 Maret 1973.
 ## Desain
 Tulisan Arab pada bendera tersebut, yang ditulis dalam aksara kaligrafi Thuluth dengan aksara yang ada saat ini oleh Saleh al-Mansouf, adalah syahadat atau pernyataan keimanan Islam:
 - "Tiada Tuhan selain Allah; Muhammad adalah Utusan Allah."

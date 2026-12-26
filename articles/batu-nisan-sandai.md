@@ -2,7 +2,7 @@
 title: Batu Nisan Sandai
 category: Sejarah Kalimantan
 summary: Batu nisan sandai Nisan Sandai adalah sebuah prasasti sejarah yang ditemukan di kecamatan Sandai, Kabupaten Ketapang, Kalimantan Barat. Prasasti ini bertarikh 127 Hijriah atau tepatnya 745 masehi
-tags: sejarah kalimantan, sandai  ketapang, kabupaten ketapang, nisan, sandai
+tags: sandai ketapang, kabupaten ketapang, nisan, sandai
 ---
 
 Batu nisan sandai Nisan Sandai adalah sebuah prasasti sejarah yang ditemukan di kecamatan Sandai, Kabupaten Ketapang, Kalimantan Barat. Prasasti ini bertarikh 127 Hijriah atau tepatnya 745 masehi

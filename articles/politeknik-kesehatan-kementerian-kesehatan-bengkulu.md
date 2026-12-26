@@ -1,11 +1,11 @@
 ---
 title: Politeknik Kesehatan Kementerian Kesehatan Bengkulu
 category: Perguruan tinggi negeri di Bengkulu
-summary: Politeknik Kesehatan Kementerian Kesehatan Bengkulu (disingkat: Poltekkes Kemenkes Bengkulu ) adalah sebuah institusi pendidikan tenaga profesional di bidang kesehatan di bawah naungan Kementerian Kesehatan Republik Indonesia.
-tags: perguruan tinggi negeri di bengkulu, politeknik kesehatan di indonesia, politeknik, kesehatan, kementerian
+summary: Politeknik Kesehatan Kementerian Kesehatan Bengkulu (disingkat: Poltekkes Kemenkes Bengkulu) adalah sebuah institusi pendidikan tenaga profesional di bidang kesehatan di bawah naungan Kementerian Kesehatan Republik Indonesia.
+tags: politeknik kesehatan di indonesia, politeknik, kesehatan, kementerian
 ---
 
-Politeknik Kesehatan Kementerian Kesehatan Bengkulu (disingkat: Poltekkes Kemenkes Bengkulu ) adalah sebuah institusi pendidikan tenaga profesional di bidang kesehatan di bawah naungan Kementerian Kesehatan Republik Indonesia. Kampus tempat perkuliahan Poltekkes ini terletak di Jl. Indragiri No. 3, Padang Harapan di kota Bengkulu dan di Jl. Saptamarga Desa Teladan di Curup. Poltekkes ini merupakan satu dari 38 Poltekkes yang ada di Indonesia.
+Politeknik Kesehatan Kementerian Kesehatan Bengkulu (disingkat: Poltekkes Kemenkes Bengkulu) adalah sebuah institusi pendidikan tenaga profesional di bidang kesehatan di bawah naungan Kementerian Kesehatan Republik Indonesia. Kampus tempat perkuliahan Poltekkes ini terletak di Jl. Indragiri No. 3, Padang Harapan di kota Bengkulu dan di Jl. Saptamarga Desa Teladan di Curup. Poltekkes ini merupakan satu dari 38 Poltekkes yang ada di Indonesia.
 ## Sejarah
 Berikut ini adalah kronologis tentang terbentuknya Politeknik Kesehatan Kementerian Kesehatan Bengkulu:
 ## Sekolah Pengatur Rawat (SPR)

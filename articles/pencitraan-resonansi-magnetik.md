@@ -1,13 +1,13 @@
 ---
 title: Pencitraan resonansi magnetik
 category: Pencitraan medis
-summary: Pencitraan resonansi magnetik (PRM) ( ) ialah gambaran pencitraan bagian tubuh yang diambil menggunakan daya magnet kuat yang mengelilingi anggota tubuh tersebut.
-tags: pencitraan medis, pencitraan resonansi magnetik, diagnosis medis, pencitraan, resonansi
+summary: Pencitraan resonansi magnetik (PRM) ialah gambaran pencitraan bagian tubuh yang diambil menggunakan daya magnet kuat yang mengelilingi anggota tubuh tersebut.
+tags: pencitraan resonansi magnetik, diagnosis medis, pencitraan, resonansi
 ---
 
-Pencitraan resonansi magnetik (PRM) ( ) ialah gambaran pencitraan bagian tubuh yang diambil menggunakan daya magnet kuat yang mengelilingi anggota tubuh tersebut. Berbeda dengan "pemindaian CT", PRM tidak menggunakan radiasi Sinar-X dan cocok untuk mendeteksi jaringan lunak, misal kista atau tumor yang masih sedikit, tetapi pencitraan dengan PRM lebih mahal daripada pemindaian CT.
+Pencitraan resonansi magnetik (PRM) ialah gambaran pencitraan bagian tubuh yang diambil menggunakan daya magnet kuat yang mengelilingi anggota tubuh tersebut. Berbeda dengan "pemindaian CT", PRM tidak menggunakan radiasi Sinar-X dan cocok untuk mendeteksi jaringan lunak, misal kista atau tumor yang masih sedikit, tetapi pencitraan dengan PRM lebih mahal daripada pemindaian CT.
 Pencitraan resonansi magnetik merupakan suatu teknik yang digunakan untuk menghasilkan gambar organ dalam pada organisme hidup dan juga untuk menentukan kadar air dalam struktur geologi. Biasa digunakan untuk menggambarkan secara patologi atau perubahan fisiologi otot hidup dan juga memperkirakan ketembusan batu terhadap hidrokarbon.
-Pencitraan resonansi magnetik (disingkat PRM , bahasa Inggris: magnetic resonance imaging atau MRI ) adalah teknik pencitraan medis yang menggunakan medan magnet kuat dan gelombang frekuensi radio untuk menghasilkan gambar bagian dalam tubuh. Tidak seperti tomografi terkomputasi (CT scan), PRM tidak menggunakan radiasi pengion seperti sinar-X, sehingga lebih aman terutama untuk mendeteksi jaringan lunak seperti kista atau tumor kecil. Meskipun demikian, biaya PRM umumnya lebih mahal dibandingkan dengan pemindaian CT.
+Pencitraan resonansi magnetik (disingkat PRM, bahasa Inggris: magnetic resonance imaging atau MRI) adalah teknik pencitraan medis yang menggunakan medan magnet kuat dan gelombang frekuensi radio untuk menghasilkan gambar bagian dalam tubuh. Tidak seperti tomografi terkomputasi (CT scan), PRM tidak menggunakan radiasi pengion seperti sinar-X, sehingga lebih aman terutama untuk mendeteksi jaringan lunak seperti kista atau tumor kecil. Meskipun demikian, biaya PRM umumnya lebih mahal dibandingkan dengan pemindaian CT.
 ## Penggunaan dan Prinsip Kerja
 Teknik PRM digunakan untuk menghasilkan gambar organ dalam manusia dan juga digunakan dalam bidang geologi untuk menentukan kadar air dalam batuan. Dalam dunia medis, PRM sangat berguna untuk mengamati perubahan fisiologis atau patologis jaringan, seperti mendeteksi tumor otak atau kelainan saraf.
 Proses PRM melibatkan penyelarasan putaran inti atom (biasanya inti hidrogen) menggunakan medan magnet berkekuatan tinggi. Gelombang frekuensi radio kemudian diterapkan untuk mengubah orientasi inti-inti tersebut. Setelah gelombang dihentikan, inti-inti kembali ke posisi semula, melepaskan energi yang ditangkap oleh kumparan penerima. Sinyal ini kemudian diolah komputer menjadi gambar anatomi tubuh.

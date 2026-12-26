@@ -17,10 +17,10 @@
 <main>
 <p><a href="../index.html">Semua artikel</a></p><p class="lead">Faktoradik adalah sebuah sistem bilangan yang setiap posisi angka memiliki basis sesuai dengan faktorial dari posisinya. Sistem bilangan ini memungkinkan untuk membangkitkan permutasi dalam urutan leksikografik.</p><p>Faktoradik adalah sebuah sistem bilangan yang setiap posisi angka memiliki basis sesuai dengan faktorial dari posisinya. Sistem bilangan ini memungkinkan untuk membangkitkan permutasi dalam urutan leksikografik.</p>
 <p>Faktoradik memiliki bentuk deretan bilangan</p>
-<p>a n ... a 4 a 3 a 2 a 1 a 0 , dengan setiap bilangan a i bersifat:</p>
+<p>a n... a 4 a 3 a 2 a 1 a 0, dengan setiap bilangan a i bersifat:</p>
 <p>dan</p>
 <h2>Nilai faktoradik</h2>
-<p>Nilai sebuah faktoradik a n ... a 4 a 3 a 2 a 1 a 0 dapat dengan mudah didapat menggunakan formula:</p>
+<p>Nilai sebuah faktoradik a n... a 4 a 3 a 2 a 1 a 0 dapat dengan mudah didapat menggunakan formula:</p>
 <p>Sebagai contoh, bilangan 2,1,1,1,0</p>
 <p>Posisi setiap bilangan, sama seperti pada sistem bilangan posisional lainnya, dinomori mulai dari 0 dari sebelah kanan.</p>
 <p>Sehingga nilainya adalah sebesar:</p>
@@ -28,20 +28,20 @@
 <p>Di bawah ini adalah daftar 24 faktoradik pertama beserta nilainya:</p>
 <h2>Mendapatkan Faktoradik dari Sembarang Bilangan</h2>
 <p>Suatu faktoradik bisa diperoleh dari sembarang bilangan dengan algoritma sebagai berikut:</p>
-<ul><li>Cari terbesar di mana</li><li>Bagi dengan , akan didapatkan hasil bagi dan sisa bagi .</li><li>adalah digit faktoradik ke- , yaitu</li><li>Ulangi dari langkah kedua, dengan (sisa bagi) menggantikan , dan menggantikan .</li><li>Algoritma selesai jika sudah mencapai 0.</li></ul>
-<p>Ketika berakhir, algoritma ini akan menghasilkan deretan faktoradik a n ... a 4 a 3 a 2 a 1 a 0 .</p>
+<ul><li>Cari terbesar di mana</li><li>Bagi dengan, akan didapatkan hasil bagi dan sisa bagi.</li><li>adalah digit faktoradik ke-, yaitu</li><li>Ulangi dari langkah kedua, dengan (sisa bagi) menggantikan, dan menggantikan.</li><li>Algoritma selesai jika sudah mencapai 0.</li></ul>
+<p>Ketika berakhir, algoritma ini akan menghasilkan deretan faktoradik a n... a 4 a 3 a 2 a 1 a 0.</p>
 <h2>Permutasi</h2>
 <h2>Membentuk Permutasi berdasarkan Faktoradik</h2>
 <p>Pertama-tama kita harus membuat kesepakatan mengenai indeks. Indeks untuk untai dimulai dengan indeks 0 dari kiri.</p>
-<p>Disediakan sebuah untai , dan sebuah faktoradik , maka algoritma untuk menghasilkan sebuah permutasi dari adalah:</p>
-<ul><li>Sediakan satu tempat, yaitu untuk menampung untai hasil permutasi</li><li>Mulai dari digit paling kiri (digit dengan indeks posisi paling besar):</li><li>Ambil huruf dari di posisi , pindahkan ke</li><li>Ulangi hingga tidak ada lagi huruf pada untai</li></ul>
+<p>Disediakan sebuah untai, dan sebuah faktoradik, maka algoritma untuk menghasilkan sebuah permutasi dari adalah:</p>
+<ul><li>Sediakan satu tempat, yaitu untuk menampung untai hasil permutasi</li><li>Mulai dari digit paling kiri (digit dengan indeks posisi paling besar):</li><li>Ambil huruf dari di posisi, pindahkan ke</li><li>Ulangi hingga tidak ada lagi huruf pada untai</li></ul>
 <p>Ketika algoritma ini selesai, akan merupakan permutasi dari yang sesuai dengan</p>
-<p>Sebagai contoh, untuk menghasilkan permutasi dari abcdefg , dengan indeks faktoradik 5341200 dengan algoritma tersebut, diberikan:</p>
+<p>Sebagai contoh, untuk menghasilkan permutasi dari abcdefg, dengan indeks faktoradik 5341200 dengan algoritma tersebut, diberikan:</p>
 <p>dan</p>
 <p>Disediakan (masih kosong).</p>
-<p>Pertama, mulai dari , yaitu 5. Kemudian pindahkan huruf ke-5 (indeks 5) pada untai ke untai , yaitu huruf f . Kondisi dan sekarang menjadi dan</p>
+<p>Pertama, mulai dari, yaitu 5. Kemudian pindahkan huruf ke-5 (indeks 5) pada untai ke untai, yaitu huruf f. Kondisi dan sekarang menjadi dan</p>
 <p>Dengan sekarang menjadi:</p>
-<p>Bilangan kedua dari , yaitu adalah 3, maka pindahkan huruf ke-3 pada untai ke untai . Maka kondisinya menjadi dan</p>
+<p>Bilangan kedua dari, yaitu adalah 3, maka pindahkan huruf ke-3 pada untai ke untai. Maka kondisinya menjadi dan</p>
 <p>Dan seterusnya, yang jika dituliskan sekaligus adalah seperti ini:</p>
 <h2>Kode-kode program</h2>
 <h2>Kode program untuk membangkitkan faktoradik</h2>
@@ -53,7 +53,7 @@
 <p>f:= Faktorial(i);</p>
 <p>A[i]:= Sisa div f;</p>
 <p>Sisa:= Sisa mod f;</p>
-<p>end ;</p>
+<p>end;</p>
 <h2>Kode untuk membangkitkan permutasi dari faktoradik</h2>
 <h2>Pascal</h2>
 <p>function Permutasi(Untai: STRING; Faktoradik: array of INTEGER): STRING;</p>
@@ -61,15 +61,15 @@
 <p>Hasil: STRING;</p>
 <p>i, Indeks: INTEGER;</p>
 <p>begin</p>
-<p>Hasil:= ;</p>
+<p>Hasil:=;</p>
 <p>for i:=Low(Faktoradik) to High(Faktoradik) do</p>
 <p>begin</p>
 <p>Indeks:=Faktoradik[i] + 1; // Indeks ditambah 1 karena indeks array berawal dari 0</p>
 <p>Hasil:=Hasil + Untai[ Indeks ];</p>
 <p>Delete(Untai, Indeks, 1);</p>
-<p>end ;</p>
+<p>end;</p>
 <p>Permutasi:=Hasil;</p>
-<p>end ;</p>
+<p>end;</p>
 <p>Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Faktoradik</p>
 </main>
 </body>

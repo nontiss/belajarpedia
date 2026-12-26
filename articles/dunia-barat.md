@@ -2,7 +2,7 @@
 title: Dunia Barat
 category: Geografi
 summary: Dunia Barat (atau sering disebut Barat saja) merujuk kepada negara-negara yang berada di benua Eropa, Amerika, dan Australasia. Dunia Barat dibedakan dari dunia Timur yang digunakan untuk merujuk kepada Timur Jauh.
-tags: geografi, dunia, barat
+tags: dunia, barat
 ---
 
 Dunia Barat (atau sering disebut Barat saja) merujuk kepada negara-negara yang berada di benua Eropa, Amerika, dan Australasia. Dunia Barat dibedakan dari dunia Timur yang digunakan untuk merujuk kepada Timur Jauh. Meskipun begitu, pada umumnya kata ini lebih sering diasosiasikan terhadap negara-negara yang mempunyai mayoritas penduduk berkulit putih. Oleh karena itu, Israel, Australia, Turki dan Selandia Baru juga sering dianggap sebagai bagian dari dunia Barat. Meskipun secara geografis terletak di Barat, Amerika Latin biasanya tidak dianggap sebagai bagian dari dunia Barat, melainkan wilayah terpisah yang terkait dengan dunia Barat karena alasan budaya dan sejarah.

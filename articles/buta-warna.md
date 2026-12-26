@@ -2,14 +2,14 @@
 title: Buta warna
 category: Penglihatan
 summary: Buta warna adalah suatu kelainan yang disebabkan ketidakmampuan sel-sel kerucut mata untuk menangkap suatu spektrum warna tertentu (Buta warna parsial) atau bahkan seluruh spektrum warna (Buta warna total) yang disebabkan oleh faktor geneti
-tags: penglihatan, warna, penyakit mata
+tags: warna, penyakit mata
 ---
 
 Buta warna adalah suatu kelainan yang disebabkan ketidakmampuan sel-sel kerucut mata untuk menangkap suatu spektrum warna tertentu (Buta warna parsial) atau bahkan seluruh spektrum warna (Buta warna total) yang disebabkan oleh faktor genetis.
 Buta warna merupakan penyakit seumur hidup. Agar penderita dapat beradaptasi dengan kondisi ini, dokter akan memberikan penanganan sesuai dengan jenis buta warna yang diderita.
 ## Penyebab buta warna
 ## Faktor keturunan
-Buta warna merupakan kelainan genetika yang diturunkan dari orang tua kepada anaknya, kelainan ini sering juga disebut sex linked , karena kelainan ini dibawa oleh kromosom X. Artinya kromosom Y tidak membawa faktor buta warna. Hal inilah yang membedakan antara penderita buta warna pada laki-laki dan perempuan. Seorang perempuan terdapat istilah 'pembawa sifat', hal ini menujukkan ada satu kromosom X yang membawa sifat buta warna. Perempuan dengan pembawa sifat, secara fisik tidak mengalami kelainan buta warna sebagaimana wanita normal pada umumnya, tetapi wanita dengan pembawa sifat berpotensi menurunkan faktor buta warna kepada anaknya kelak. Apabila pada kedua kromosom X mengandung faktor buta warna maka seorang wanita tersebut menderita buta warna.
+Buta warna merupakan kelainan genetika yang diturunkan dari orang tua kepada anaknya, kelainan ini sering juga disebut sex linked, karena kelainan ini dibawa oleh kromosom X. Artinya kromosom Y tidak membawa faktor buta warna. Hal inilah yang membedakan antara penderita buta warna pada laki-laki dan perempuan. Seorang perempuan terdapat istilah 'pembawa sifat', hal ini menujukkan ada satu kromosom X yang membawa sifat buta warna. Perempuan dengan pembawa sifat, secara fisik tidak mengalami kelainan buta warna sebagaimana wanita normal pada umumnya, tetapi wanita dengan pembawa sifat berpotensi menurunkan faktor buta warna kepada anaknya kelak. Apabila pada kedua kromosom X mengandung faktor buta warna maka seorang wanita tersebut menderita buta warna.
 Saraf sel pada retina terdiri atas sel batang yang peka terhadap hitam dan putih, serta sel kerucut yang peka terhadap warna lainnya. Buta warna terjadi ketika saraf reseptor cahaya di retina mengalami perubahan, terutama sel kerucut.
 ## Faktor usia
 Usia juga dapat menjadi penyebab seseorang menderita buta warna. Seiring usia bertambah, kemampuan mata dalam menangkap cahaya dan warna akan menurun sehingga dapat menimbulkan kesulitan dalam membedakan warna. Kondisi ini akan lebih buruk pada seseorang yang menderita penyakit katarak.

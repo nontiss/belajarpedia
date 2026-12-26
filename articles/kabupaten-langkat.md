@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Langkat
 category: Kabupaten Langkat
-summary: Kabupaten Langkat (Abjad Jawi: کابوڤاتين لڠكت; Surat Batak: ) adalah salah satu kabupaten yang berada di Provinsi Sumatera Utara, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Stabat.
-tags: kabupaten langkat, kabupaten di sumatera utara, kabupaten di sumatra, kabupaten, langkat
+summary: Kabupaten Langkat (Abjad Jawi: کابوڤاتين لڠكت; Surat Batak) adalah salah satu kabupaten yang berada di Provinsi Sumatera Utara, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Stabat.
+tags: kabupaten di sumatera utara, kabupaten di sumatra, kabupaten, langkat
 ---
 
-Kabupaten Langkat (Abjad Jawi: کابوڤاتين لڠكت; Surat Batak: ) adalah salah satu kabupaten yang berada di Provinsi Sumatera Utara, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Stabat. Kabupaten Langkat terdiri dari 23 kecamatan dengan luas 6.273,29 km2 dengan jumlah penduduk pada akhir tahun 2024 sebanyak 1.120.709 jiwa. Nama Langkat diambil dari nama Kesultanan Langkat, kesultanan yang dahulu pernah memerintah di wilayah Kabupaten Langkat.
+Kabupaten Langkat (Abjad Jawi: کابوڤاتين لڠكت; Surat Batak) adalah salah satu kabupaten yang berada di Provinsi Sumatera Utara, Indonesia. Ibu kota kabupaten ini terletak di Kecamatan Stabat. Kabupaten Langkat terdiri dari 23 kecamatan dengan luas 6.273,29 km2 dengan jumlah penduduk pada akhir tahun 2024 sebanyak 1.120.709 jiwa. Nama Langkat diambil dari nama Kesultanan Langkat, kesultanan yang dahulu pernah memerintah di wilayah Kabupaten Langkat.
 ## Geografi
 ## Batas Wilayah
 Kabupaten Langkat berbatasan langsung dengan Provinsi Aceh. Adapun batas wilayah kabupaten berdasarkan data Badan Pusat Statistik Kabupaten Langkat adalah sebagai berikut:

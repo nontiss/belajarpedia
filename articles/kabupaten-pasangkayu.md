@@ -1,11 +1,11 @@
 ---
 title: Kabupaten Pasangkayu
 category: Kabupaten Pasangkayu
-summary: Kabupaten Pasangkayu ((Lontara: ᨄᨔᨃᨐᨘ), sebelumnya bernama Kabupaten Mamuju Utara ) adalah sebuah wilayah kabupaten yang terletak di provinsi Sulawesi Barat, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Pasangkayu.
-tags: kabupaten pasangkayu, kabupaten di sulawesi barat, kabupaten di indonesia, kabupaten, pasangkayu
+summary: Kabupaten Pasangkayu ((Lontara: ᨄᨔᨃᨐᨘ), sebelumnya bernama Kabupaten Mamuju Utara) adalah sebuah wilayah kabupaten yang terletak di provinsi Sulawesi Barat, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Pasangkayu.
+tags: kabupaten di sulawesi barat, kabupaten di indonesia, kabupaten, pasangkayu
 ---
 
-Kabupaten Pasangkayu ((Lontara: ᨄᨔᨃᨐᨘ), sebelumnya bernama Kabupaten Mamuju Utara ) adalah sebuah wilayah kabupaten yang terletak di provinsi Sulawesi Barat, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Pasangkayu. Kabupaten ini merupakan hasil pemekaran dari Kabupaten Mamuju yang terletak 719 km ke sebelah utara dari Makassar, ibukota provinsi Sulawesi Selatan.
+Kabupaten Pasangkayu ((Lontara: ᨄᨔᨃᨐᨘ), sebelumnya bernama Kabupaten Mamuju Utara) adalah sebuah wilayah kabupaten yang terletak di provinsi Sulawesi Barat, Indonesia. Ibu kota kabupaten ini terletak di kecamatan Pasangkayu. Kabupaten ini merupakan hasil pemekaran dari Kabupaten Mamuju yang terletak 719 km ke sebelah utara dari Makassar, ibukota provinsi Sulawesi Selatan.
 Pada akhir 2020, jumlah penduduk Pasangkayu sebanyak 193.098 jiwa, dan pada tahun 2025 berjumlah 183.376 jiwa.
 ## Sejarah
 Kabupaten Pasangkayu dengan ibu kota Pasangkayu, termasuk kabupaten termuda dan terletak di bagian Utara Sulawesi Barat. Kabupaten ini merupakan hasil pemekaran dari Kabupaten Mamuju. Kota ini merupakan gabungan dari kecamatan Pasangkayu bersama kecamatan Sarudu, Baras, dan Bambalamotu yang sebelumnya pernah menjadi bagian dari Kabupaten Mamuju sebelum dimekarkan pada tahun 2001.

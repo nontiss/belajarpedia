@@ -2,7 +2,7 @@
 title: Bahasa Melayu Modern
 category: Bahasa Melayu
 summary: Bahasa Melayu Modern adalah bahasa yang dituturkan pada abad ke-20 hingga kini, yaitu setelah kedatangan penjajah Eropa seperti Portugis, Belanda, dan Inggris.
-tags: bahasa melayu, bahasa, melayu, modern
+tags: bahasa, melayu, modern
 ---
 
 Bahasa Melayu Modern adalah bahasa yang dituturkan pada abad ke-20 hingga kini, yaitu setelah kedatangan penjajah Eropa seperti Portugis, Belanda, dan Inggris. Hasil karangan Munsyi Abdullahlah yang dianggap sebagai permulaan zaman bahasa Melayu Modern.

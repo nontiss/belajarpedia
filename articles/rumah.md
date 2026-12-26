@@ -2,7 +2,7 @@
 title: Rumah
 category: Rumah
 summary: Dalam arti umum, rumah adalah salah satu bangunan yang dijadikan tempat tinggal selama jangka waktu tertentu.
-tags: rumah, 1000 artikel penting wikipedia
+tags:
 ---
 
 Dalam arti umum, rumah adalah salah satu bangunan yang dijadikan tempat tinggal selama jangka waktu tertentu. Rumah bisa menjadi tempat tinggal manusia maupun hewan, tetapi istilah untuk tempat tinggal yang khusus bagi hewan adalah sangkar, sarang, atau kandang.
@@ -14,7 +14,7 @@ Ada berbagai jenis rumah di dunia, mulai dari pondok yang sederhana hingga struk
 Idealnya, arsitek mendesain rumah untuk memenuhi kebutuhan orang-orang yang akan tinggal di dalamnya. Rumah modern terdiri atas beberapa ruangan yang masing-masing memiliki fungsi tertentu, seperti kamar tidur, kamar mandi, dapur, dan ruang keluarga. Ruangan dan tempat-tempat spesifik yang mungkin ada di dalam rumah misalnya ruang tamu, ruang makan, pantri, ruang belajar, ruang kerja, loteng, dan rubanah.
 ## Fungsi
 Dalam kegiatan sehari-hari, orang-orang biasanya berada di luar rumah untuk bekerja, bersekolah, atau aktivitas lain yang memerlukan interaksi sosial sehingga aktivitas yang paling sering dilakukan di dalam rumah adalah beristirahat dan tidur. Selebihnya, rumah berfungsi sebagai tempat beraktivitas antara anggota keluarga atau teman. Rumah dapat berfungsi sebagai tempat untuk memperoleh kenyamanan dan tempat berkumpulnya keluarga. Selain itu, rumah juga dapat mengungkapkan keadaan atau opini pembangunnya atau penghuninya sehingga rumah yang luas dan kompleks dapat memperlihatkan kekayaan pemiliknya yang secara tidak langsung meningkatkan status sosial dalam masyarakat.
-Rumah-rumah dengan signifikansi sejarah tertentu (misalnya bekas tempat tinggal orang terkenal atau tempat berlangsungnya peristiwa bersejarah) dapat diberi status perlindungan dalam perencanaan kota, sebagai salah satu bentuk warisan budaya. Penanda sejarah sering kali digunakan untuk mendeskripsikan rumah-rumah seperti itu. Sebagai berikut :
+Rumah-rumah dengan signifikansi sejarah tertentu (misalnya bekas tempat tinggal orang terkenal atau tempat berlangsungnya peristiwa bersejarah) dapat diberi status perlindungan dalam perencanaan kota, sebagai salah satu bentuk warisan budaya. Penanda sejarah sering kali digunakan untuk mendeskripsikan rumah-rumah seperti itu. Sebagai berikut:
 1. Rumah bersejarah sering dijadikan cagar budaya untuk melestarikan nilai historisnya.
 2. Rumah dengan nilai sejarah dilindungi sebagai bagian dari warisan budaya.
 3. Penanda sejarah sering ditempatkan pada rumah-rumah bersejarah.

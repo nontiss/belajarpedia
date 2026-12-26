@@ -2,7 +2,7 @@
 title: Maumere
 category: Maumere, Sikka
 summary: Maumere adalah ibu kota Kabupaten Sikka, Nusa Tenggara Timur. Pada saat ini, daerah bernama "Maumere" sudah tidak ada dalam pembagian wilayah administratif Indonesia, tetapi daerah yang umumnya dianggap sebagai "Kota Maumere" adalah daerah-
-tags: maumere  sikka, maumere
+tags: maumere sikka, maumere
 ---
 
 Maumere adalah ibu kota Kabupaten Sikka, Nusa Tenggara Timur. Pada saat ini, daerah bernama "Maumere" sudah tidak ada dalam pembagian wilayah administratif Indonesia, tetapi daerah yang umumnya dianggap sebagai "Kota Maumere" adalah daerah-daerah yang termasuk dalam Kecamatan Alok, Kecamatan Alok Timur, dan Kecamatan Alok Barat. Kota ini memiliki jumlah penduduk sebanyak 84.823 jiwa (2015).
@@ -39,7 +39,7 @@ Belis wajib nilai tertinggi adalah gading gajah, kemudian kuda, lalu emas, hasil
 Kuda memang merupakan hewan terhormat dalam budaya orang Maumere, sehingga benarlah bahwa nama “Maumere” adalah pemberian dari orang Gujarat untuk tempat/kota tempat berbisnis yang yang artinya kurang lebih “tempat berkembangbiaknya kuda”.
 Nama beladiri asli Maumere menurut penuturan tokoh sesepuh Maumere F.X. Babanong adalah Hikong Kolok, Hikong artinya melakukan pembelaan, Kolok artinya kepada diri sendiri.Pos Kupang, 17 Februari 2023
 ## Iklim
-Maumere memiliki iklim sabana tropis (Köppen Aw ) dengan musim kemarau yang panjang dan musim hujan yang pendek.
+Maumere memiliki iklim sabana tropis (Köppen Aw) dengan musim kemarau yang panjang dan musim hujan yang pendek.
 ## Demografi
 Suku mayoritas di kota Maumere adalah Suku Krowe, Suku Tana Ai, Suku Lio, dan Suku Palue juga cukup signifikan di kota Maumere. Selain itu ada suku minoritas pendapang lainnya di Maumere yakni suku Bugis, Makassar, Bajo dan Jawa. Agama mayoritas di kota Maumere adalah agama Kristen Katholik, agama Islam juga cukup signifikan di kota Maumere selain itu ada Kristen Protestan, agama Hindu dan Budha, Ada satu Pura Agung Waidoko yang merupakan satu satunya tempat ibadah umat Hindu di Kota Maumere dan Vihara Bhudhis di Jl. Lero Wulan, Kelurahan Madawat.
 ## Perekonomian

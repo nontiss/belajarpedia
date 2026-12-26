@@ -19,7 +19,7 @@ Eropa meliputi area seluas 10.180.000 km 2 (3.930.000 mil persegi), membentang d
 ## Pahami
 ## Menuju ke sini
 Aturan untuk berkunjung ke Eropa tergantung dari negara mana yang mau anda datangi. Warganegara Uni Eropa dapat berkunjung secara bebas ke negara manapun di kawasan ini (kecuali Rusia, Belarus, dan Kaukasus).
-Jika anda akan berkunjung ke sebuah negara Schengen dan berencana hanya mengunjungi negara Schengen lainnya, maka anda hanya membutuhkan satu visa Schengen . Visa Schengen dapat diajukan ke semua negara kawasan Schengen.
+Jika anda akan berkunjung ke sebuah negara Schengen dan berencana hanya mengunjungi negara Schengen lainnya, maka anda hanya membutuhkan satu visa Schengen. Visa Schengen dapat diajukan ke semua negara kawasan Schengen.
 ## Negara-negara di Eropa
 Eropa adalah benua dengan karakteristik negara yang berbeda-beda. Beberapa negara mencoba untuk menyatukan perbedaan itu dan mencoba membaur menjadi satu menjadi apa yang disebut dengan Uni Eropa (UE).
 Tidak semua negara-negara Uni Eropa memakai mata uang tunggal Eropa euro (€), tapi ada beberapa negara diluar anggota UE telah menggunakan euro. Kebanyakan anggota UE (belum semuanya) telah bergabung dengan Kesepakatan Schengen yang memutus kontrol perbatasan diantara anggota-anggotanya.

@@ -1,11 +1,11 @@
 ---
 title: Grand Prix F1 Brasil 2013
 category: Grand Prix Brasil
-summary: Grand Prix Brasil 2013 (secara resmi dikenal sebagai Formula 1 Grande Prêmio Petrobras do Brasil 2013 ) adalah sebuah balapan mobil Formula Satu yang diselenggarakan di Autódromo José Carlos Pace di São Paulo, Brasil, pada tanggal 24 Novemb
-tags: grand prix brasil, grand prix f1 2013, grand, brasil
+summary: Grand Prix Brasil 2013 (secara resmi dikenal sebagai Formula 1 Grande Prêmio Petrobras do Brasil 2013) adalah sebuah balapan mobil Formula Satu yang diselenggarakan di Autódromo José Carlos Pace di São Paulo, Brasil, pada tanggal 24 Novemb
+tags: grand prix f1 2013, grand, brasil
 ---
 
-Grand Prix Brasil 2013 (secara resmi dikenal sebagai Formula 1 Grande Prêmio Petrobras do Brasil 2013 ) adalah sebuah balapan mobil Formula Satu yang diselenggarakan di Autódromo José Carlos Pace di São Paulo, Brasil, pada tanggal 24 November 2013. Perlombaan ini menandai putaran yang ke-42 dari Grand Prix Brasil. Perlombaan tersebut merupakan putaran yang kesembilan belas dan terakhir dari Kejuaraan Dunia FIA Formula Satu musim 2013.
+Grand Prix Brasil 2013 (secara resmi dikenal sebagai Formula 1 Grande Prêmio Petrobras do Brasil 2013) adalah sebuah balapan mobil Formula Satu yang diselenggarakan di Autódromo José Carlos Pace di São Paulo, Brasil, pada tanggal 24 November 2013. Perlombaan ini menandai putaran yang ke-42 dari Grand Prix Brasil. Perlombaan tersebut merupakan putaran yang kesembilan belas dan terakhir dari Kejuaraan Dunia FIA Formula Satu musim 2013.
 Pada balapan ini, yang berlangsung selama 71 putaran, berhasil dimenangkan oleh Sebastian Vettel, kemenangannya yang kesembilan secara berturut-turut di Grand Prix, mengendarai mobil tim Red Bull-Renault. Rekan setimnya, yaitu Webber, finis di posisi kedua pada balapan terakhirnya, dan Fernando Alonso finis di posisi ketiga untuk tim Scuderia Ferrari. Vettel membuat rekor besar dengan total 397 poin dan selisih 155 poin dari Alonso yang berada di posisi kedua, meskipun rekor ini dipecahkan oleh Max Verstappen pada tahun 2023. Tim Red Bull-Renault berhasil memenangkan gelar Kejuaraan Dunia Konstruktor dengan rekor selisih 236 poin ke tim Mercedes yang berada di posisi kedua.
 Ini juga merupakan kemenangan yang terakhir bagi Vettel hingga Grand Prix Malaysia 2015, kemenangan yang terakhir bagi Vettel di tim Red Bull, kemenangan yang terakhir bagi tim Red Bull hingga Grand Prix Kanada 2014, dan posisi finis 1-2 yang terakhir hingga Grand Prix Malaysia 2016.
 Tidak banyak kejutan yang terjadi di seri penutup musim ini, yaitu Grand Prix Brasil. Pada saat lomba ini berlangsung, beberapa pembalap sempat menyita perhatian. Namun, Vettel lagi-lagi berhasil menjadi yang terdepan tanpa perlawanan yang berarti dari pembalap-pembalap yang lainnya.
@@ -38,7 +38,7 @@ Menjelang finis, adu cepat di antara Webber dan Alonso pun menjadi hidangan utam
 ## Klasemen akhir Kejuaraan Dunia setelah perlombaan
 - Klasemen Kejuaraan Dunia Pembalap
 - Klasemen Kejuaraan Dunia Konstruktor
-- Catatan : Hanya lima posisi teratas saja yang dimasukkan ke dalam tabel klasemen di atas ini.
+- Catatan: Hanya lima posisi teratas saja yang dimasukkan ke dalam tabel klasemen di atas ini.
 - Teks tebal dan tanda bintang mengindikasikan Juara Dunia Pembalap dan Konstruktor musim 2013.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Grand_Prix_F1_Brasil_2013

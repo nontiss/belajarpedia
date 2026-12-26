@@ -2,10 +2,10 @@
 title: Kabupaten Bangka Selatan
 category: Kabupaten Bangka Selatan
 summary: Kabupaten Bangka Selatan adalah kabupaten di Provinsi Kepulauan Bangka Belitung, Indonesia. Kabupaten Bangka Selatan dibentuk pada tanggal 25 Februari 2003 berdasarkan undang-undang Nomor 5 Tahun 2003.
-tags: kabupaten bangka selatan, kabupaten di kepulauan bangka belitung, kabupaten di indonesia, kabupaten, bangka
+tags: kabupaten di kepulauan bangka belitung, kabupaten di indonesia, kabupaten, bangka
 ---
 
-Kabupaten Bangka Selatan adalah kabupaten di Provinsi Kepulauan Bangka Belitung, Indonesia. Kabupaten Bangka Selatan dibentuk pada tanggal 25 Februari 2003 berdasarkan undang-undang Nomor 5 Tahun 2003. Kabupaten ini berada di Pulau Bangka, dengan ibukota kabupaten berada di kecamatan Toboali. Pada tahun 2020, penduduk kabupaten Bangka Selatan berjumlah 198.189 jiwa, dengan kepadatan kurang lebih 55 jiwa/km 2 , dan pada pertengahan tahun 2024 berjumlah 213.877 jiwa.
+Kabupaten Bangka Selatan adalah kabupaten di Provinsi Kepulauan Bangka Belitung, Indonesia. Kabupaten Bangka Selatan dibentuk pada tanggal 25 Februari 2003 berdasarkan undang-undang Nomor 5 Tahun 2003. Kabupaten ini berada di Pulau Bangka, dengan ibukota kabupaten berada di kecamatan Toboali. Pada tahun 2020, penduduk kabupaten Bangka Selatan berjumlah 198.189 jiwa, dengan kepadatan kurang lebih 55 jiwa/km 2, dan pada pertengahan tahun 2024 berjumlah 213.877 jiwa.
 Motto daerah kabupaten ini adalah yang merupakan cerminan ikatan kekeluargaan dan persaudaraan masyarakatnya.
 ## Sejarah
 Kabupaten Bangka Selatan dibentuk berdasarkan Undang-undang Nomor 5 Tahun 2003. Undang-undang ini diterbitkan pada 25 Februari 2003. Bersama-sama dengan pembentukan Kabupaten Bangka Selatan, dibentuk pula Kabupaten Bangka Tengah, Kabupaten Bangka Barat dan Kabupaten Belitung Timur. Pembentukan Kabupaten Bangka Selatan tidak semata-mata karena kebutuhan pengembangan wilayah provinsi, tetapi juga karena keinginan dari masyarakat, serta upaya untuk mempercepat pembangunan daerah dan terciptanya pelayanan publik yang lebih efektif dan efisien.
@@ -32,6 +32,6 @@ Kabupaten Bangka Selatan terdiri dari 8 kecamatan, yaitu:
 - Tukak Sadai
 ## Penduduk
 Berdasarkan hasil Sensus Penduduk Indonesia 2020, jumlah penduduk Kabupaten Bangka Selatan pada tahun 2020 sebanyak 198.189 jiwa terdiri dari 102.447 laki-laki dan 95.742 perempuan, mengalami pertumbuhan sebesar 1,34% dari tahun Sensus Penduduk Indonesia 2010.
-! width="26%"|Nama kecamatan !! width="15%"|Jumlah penduduk !! width="15%"|Luas wilayah!! width="13%"|Jumlah desa!! width="19%"|Jumlah kelurahan
+! width="26%"|Nama kecamatan!! width="15%"|Jumlah penduduk!! width="15%"|Luas wilayah!! width="13%"|Jumlah desa!! width="19%"|Jumlah kelurahan
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kabupaten_Bangka_Selatan

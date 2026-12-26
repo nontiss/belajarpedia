@@ -1,11 +1,11 @@
 ---
 title: Shriners
 category: Shriners
-summary: Shriners International , formally known as the Ancient Arabic Order of the Nobles of the Mystic Shrine ( AAONMS ), is an American Masonic society.
-tags: shriners, 1872 establishments in new york (state), american organizations established in 1872
+summary: Shriners International, formally known as the Ancient Arabic Order of the Nobles of the Mystic Shrine (AAONMS), is an American Masonic society.
+tags: 1872 establishments in new york, american organizations established in 1872
 ---
 
-Shriners International , formally known as the Ancient Arabic Order of the Nobles of the Mystic Shrine ( AAONMS ), is an American Masonic society. Founded in 1872 in New York City, it is headquartered in Tampa, Florida, and has over 200 chapters across nine countries, with a global membership of approximately 200,000 members in 2026. The organization is known for its colorful Middle Eastern theme, elaborate participation in parades and festivals, and the Shriners Children's network of nonprofit pediatric medical facilities.
+Shriners International, formally known as the Ancient Arabic Order of the Nobles of the Mystic Shrine (AAONMS), is an American Masonic society. Founded in 1872 in New York City, it is headquartered in Tampa, Florida, and has over 200 chapters across nine countries, with a global membership of approximately 200,000 members in 2026. The organization is known for its colorful Middle Eastern theme, elaborate participation in parades and festivals, and the Shriners Children's network of nonprofit pediatric medical facilities.
 Shriners International describes itself as a global fraternity "based on fun, fellowship, and the Masonic principles of brotherly love, relief, and truth". As an appendant body within Freemasonry, membership is open to men who have been raised to the degree of Master Masons in Masonic rites; various partner organizations accept women and youth. Shriners are obliged to uphold the fraternity's mission and values, which include self-improvement, service and leadership to the community, and active involvement in social and philanthropic causes.
 Shriners International is recognizable for its Middle Eastern-inspired iconography, ceremonies, and motif: Shriners wear distinctive red fezzes as their official headgear, while fraternal regalia often features camels, pyramids, the Sphinx and other ancient Egyptian and Arabian symbols. The headquarters of local chapters, formally known as Shrine Centers, are sometimes called "Temples" or even "Mosques"; most have names such as Egypt, Sahara, Morocco, and Oasis, and many are built in the Moorish Revival style. The organization is governed by the "Imperial Divan"—referring to the traditional government councils of the Near East—composed of 12 "Imperial Officers" who serve as a board of directors. However, Shriners International has no connection with the region nor with Islam.
 ## History

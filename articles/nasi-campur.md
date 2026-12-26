@@ -1,22 +1,22 @@
 ---
 title: Nasi campur
 category: Nasi
-summary: Nasi campur , atau nasi rames , adalah salah satu hidangan khas Suku Jawa. yang terdiri atas nasi putih yang dihidangkan dengan bermacam-macam lauk.
-tags: nasi, hidangan tionghoa-indonesia, hidangan indonesia, campur
+summary: Nasi campur, atau nasi rames, adalah salah satu hidangan khas Suku Jawa. yang terdiri atas nasi putih yang dihidangkan dengan bermacam-macam lauk.
+tags: hidangan tionghoa-indonesia, hidangan indonesia, campur
 ---
 
-Nasi campur , atau nasi rames , adalah salah satu hidangan khas Suku Jawa. yang terdiri atas nasi putih yang dihidangkan dengan bermacam-macam lauk. Lauk yang digunakan diantaranya sambal goreng, abon, serundeng, tahu goreng, ikan goreng, telur, ayam goreng, dan lain-lain. Di setiap warung atau rumah makan memiliki variasi tersendiri dalam penyajian nasi campur. Hidangan ini sering dijual dalam bentuk bungkus kertas atau daun pisang.
+Nasi campur, atau nasi rames, adalah salah satu hidangan khas Suku Jawa. yang terdiri atas nasi putih yang dihidangkan dengan bermacam-macam lauk. Lauk yang digunakan diantaranya sambal goreng, abon, serundeng, tahu goreng, ikan goreng, telur, ayam goreng, dan lain-lain. Di setiap warung atau rumah makan memiliki variasi tersendiri dalam penyajian nasi campur. Hidangan ini sering dijual dalam bentuk bungkus kertas atau daun pisang.
 Nasi campur, juga dikenal sebagai nasi rames atau ꦱꦼꦒꦕꦩ꧀ꦥꦸꦂ (sega campur) [s'gɔ tʃampur] di Jawa, mengacu pada hidangan Indonesia berupa sesendok nasi putih disertai dengan porsi kecil dari sejumlah hidangan lainnya, yang meliputi daging, sayuran, kacang tanah, telur, dan kerupuk udang.
 Biasanya, Penjual nasi campur menyajikan beberapa lauk tergantung dari daerah asalnya, seperti sayuran, ikan, dan daging. Nasi campur adalah makanan pokok dari Indonesia dan populer di Malaysia, Singapura, Brunei, Myanmar, Argentina, Portugal, dan Thailand Selatan, juga Belanda melalui ikatan sejarah kolonialnya dengan Indonesia.
 ## Ragam
-Nasi campur adalah hidangan yang mudah ditemui di berbagai tempat di Indonesia dengan variasi regional. Nasi campur versi Bali ini mungkin adalah versi yang paling terkenal secara internasional, sebagian besar karena "faktor Bali", popularitas Bali sebagai resor pulau di antara pengunjung internasional. Rasa dari nasi campur Bali sesuai dengan khas lokal, diselingi oleh basa genep , campuran rempah khas Bali yang digunakan sebagai bahan dasar untuk banyak hidangan kari dan sayuran.
+Nasi campur adalah hidangan yang mudah ditemui di berbagai tempat di Indonesia dengan variasi regional. Nasi campur versi Bali ini mungkin adalah versi yang paling terkenal secara internasional, sebagian besar karena "faktor Bali", popularitas Bali sebagai resor pulau di antara pengunjung internasional. Rasa dari nasi campur Bali sesuai dengan khas lokal, diselingi oleh basa genep, campuran rempah khas Bali yang digunakan sebagai bahan dasar untuk banyak hidangan kari dan sayuran.
 Nasi campur sering dijual oleh pedagang kaki lima, dibungkus dengan daun pisang. Sebagai pulau mayoritas Hindu, versi Bali mungkin menambahkan lawar dan babi guling dalam menu nasi campur mereka. Meski demikian, versi halal tersedia dengan ayam betutu, sate lilit, dan telur sebagai pelengkap nasi.
 ## Jawa
 Di Jawa, nasi campur sering disebut nasi rames, dan berbagai variasi tersedia di seluruh Kota dengan terkenal nya Warung Tegal yang menjual nasi campur khas jawa. Salah satu hidangan yang biasa ditemukan di nasi campur Jawa adalah mie goreng. Kombinasi yang dikenal sebagai nasi rames adalah hidangan yang dibuat di Jawa Timur selama Perang Dunia II oleh koki Indo (Eurasia) Truus Van der Capellen dan Mazim Mahendra, yang mengelola dapur umum Surabaya selama dan setelah masa pendudukan Jepang. Kemudian dia membuka restoran di Belanda dan membuat hidangan itu sama populernya di sana.
 Di Yogyakarta, nasi campur versi Jawa disebut nasi ingkung, yang terdiri dari hidangan ayam utuh yang disebut ayam ingkung, urapan kasultan, perkedel, empal gapit, sate tusuk jiwo, dan nasi tumpeng.
 ## Gorontalo
 Di Gorontalo, nasi campur tersedia di berbagai kantin dan warung makan di seantero wilayah Gorontalo. Menu utamanya adalah nasi putih atau nasi jagung yang dalam bahasa lokal disebut ba'alo binte yang kemudian dilengkapi dengan berbagai macam lauk pauk khas Masakan Gorontalo, terdiri dari:
-- Nasi putih atau nasi jagung ( ba'alo binte )
+- Nasi putih atau nasi jagung (ba'alo binte)
 - Lauk utama yaitu Sate Gorontalo (Sate Tuna), Kucing iloni, Ayam iloni, ikan iloni, ikan cakalang suwir, sate balanga, ayam kare, Sagela, daging garo.
 - Sayurannya yaitu pilitode ihu, sayor acar, sayor bihun campur
 - Pelengkapnya yaitu dabu-dabu, arang, dan kerupuk singkong.

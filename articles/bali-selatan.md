@@ -32,7 +32,7 @@ Seiring waktu, daerah inipun berkembang menjadi area metropolitan yang disebut S
 - Perjalanan sore dan malam yang populer di Bali Selatan adalah perjalanan ke Pura Uluwatu. Tibalah di pura 1-11⁄2 jam sebelum matahari terbenam agar tidak terlalu ramai. Berangkatlah lebih awal setelah matahari terbenam ke Jimbaran. Ada lusinan restoran makanan laut enak tepat di tepi pantai. Nikmati makan malam yang menyenangkan dan berjalan-jalan sebentar di pantai. Setelah itu kembali ke hotel Anda untuk beristirahat atau menjelajahi suasana pesta di Kuta.
 ## Lakukan
 Ini adalah ibukotanya pesta di Bali dan mungkin seluruh Asia Tenggara. Jika Anda menyukai celana pendek, singlet, dan banyak bir, Anda bisa mengunjungi Kuta. Jika Anda lebih menyukai malam yang lebih berkelas di kota, maka pilihlah di Seminyak.
-Pantai Legian adalah tempat yang bagus untuk belajar berselancar , baik secara formal di sekolah selancar atau secara informal dengan anak-anak setempat.
+Pantai Legian adalah tempat yang bagus untuk belajar berselancar, baik secara formal di sekolah selancar atau secara informal dengan anak-anak setempat.
 Seminyak adalah rumah bagi banyak spa kelas atas di mana Anda dapat memanjakan diri dengan harga yang lebih murah dari harga yang Anda bayarkan di rumah.
 Taman Air di Tuban, Kuta adalah salah satu taman hiburan air terbesar di Asia dan anak-anak Anda akan suka ke sini.
 ## Beli

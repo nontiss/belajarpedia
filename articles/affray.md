@@ -1,11 +1,11 @@
 ---
 title: Affray
 category: Crimes
-summary: In many legal jurisdictions related to English common law, affray is a public order offence consisting of the fighting of one or more persons in a public place to the terror (in ) of ordinary people.
-tags: crimes, legal terminology, violence, affray
+summary: In many legal jurisdictions related to English common law, affray is a public order offence consisting of the fighting of one or more persons in a public place to the terror (in) of ordinary people.
+tags: legal terminology, violence, affray
 ---
 
-In many legal jurisdictions related to English common law, affray is a public order offence consisting of the fighting of one or more persons in a public place to the terror (in ) of ordinary people. Depending on their actions, and the laws of the prevailing jurisdiction, those engaged in an affray may also render themselves liable to prosecution for assault, unlawful assembly, or riot; if so, it is for one of these offences that they are usually charged.
+In many legal jurisdictions related to English common law, affray is a public order offence consisting of the fighting of one or more persons in a public place to the terror (in) of ordinary people. Depending on their actions, and the laws of the prevailing jurisdiction, those engaged in an affray may also render themselves liable to prosecution for assault, unlawful assembly, or riot; if so, it is for one of these offences that they are usually charged.
 ## Australia
 In New South Wales, section 93C of Crimes Act 1900 defines that a person will be guilty of affray if he or she threatens unlawful violence towards another and his or her conduct is such as would cause a person of reasonable firmness present at the scene to fear for his or her personal safety. A person will only be guilty of affray if the person intends to use or threaten violence or is aware that his or her conduct may be violent or threaten violence. The maximum penalty for an offence of affray contrary to section 93C is a period of imprisonment of 10 years.
 In Queensland, section 72 of the Criminal Code of 1899 defines affray as taking part in a fight in a public highway or taking part in a fight of such a nature as to alarm the public in any other place to which the public have access. This definition is taken from that in the English Criminal Code Bill of 1880, cl. 96. Section 72 says "Any person who takes part in a fight in a public place, or takes part in a fight of such a nature as to alarm the public in any other place to which the public have access, commits a misdemeanour. Maximum penalty—1 year’s imprisonment."
@@ -13,7 +13,7 @@ In Victoria, Affray was a common law offence until 2017, when it was abolished a
 ## India
 The Indian Penal Code (sect. 159) adopts the old English common law definition of affray, with the substitution of "actual disturbance of the peace for causing terror to the lieges ".
 ## South Africa
-Under the Roman-Dutch law in force in South Africa affray falls within the definition of vis publica . for England and Wales on 1 April 1987. Affray is now a statutory offence that is triable either way. It is created by section 3 of the Public Order Act 1986 which provides:
+Under the Roman-Dutch law in force in South Africa affray falls within the definition of vis publica. for England and Wales on 1 April 1987. Affray is now a statutory offence that is triable either way. It is created by section 3 of the Public Order Act 1986 which provides:
 The term "violence" is defined by section 8.
 Section 3(6) once provided that a constable could arrest without warrant anyone he reasonably suspected to be committing affray, but that subsection was repealed by paragraph 26(2) of Schedule 7 to, and Schedule 17 to, the Serious Organised Crime and Police Act 2005, which includes more general provisions for police to make arrests without warrant.
 The mens rea of affray is that person is guilty of affray only if he intends to use or threaten violence or is aware that his conduct may be violent or threaten violence.

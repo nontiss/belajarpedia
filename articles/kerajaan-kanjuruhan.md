@@ -2,7 +2,7 @@
 title: Kerajaan Kanjuruhan
 category: Kerajaan Kanjuruhan
 summary: Kanjuruhan adalah sebuah kerajaan bercorak Hindu di Jawa Timur, yang pusatnya berada di dekat Kota Malang sekarang.
-tags: kerajaan kanjuruhan, kerajaan di nusantara, kerajaan di jawa timur, kerajaan, kanjuruhan
+tags: kerajaan di nusantara, kerajaan di jawa timur, kerajaan, kanjuruhan
 ---
 
 Kanjuruhan adalah sebuah kerajaan bercorak Hindu di Jawa Timur, yang pusatnya berada di dekat Kota Malang sekarang. Kanjuruhan diduga telah berdiri pada abad ke-8 Masehi (masih sezaman dengan Kerajaan Taruma di sekitar Bekasi dan Bogor sekarang). Bukti tertulis mengenai kerajaan ini adalah Prasasti Dinoyo. Rajanya yang terkenal adalah Gajayana. Peninggalan lainnya adalah Candi Badut dan Candi Karangbesuki
@@ -12,7 +12,7 @@ Kerajaan Kanjuruhan berada dan berdiri di lembah antara Sungai Brantas dan Kali 
 Sejak awal abad masehi, agama Hindu dan Buddha yang menyebar di seluruh kepulauan Indonesia bagian barat dan tengah, pada sekitar abad ke 6 dan 8 Masehi menyebar sampai di daerah pedalaman Jawa bagian timur dan mendapati bukti-bukti tertua tentang adanya aktivitas pemerintahan kerajaan yang bercorak Hindu di Jawa bagian timur khususnya di wilayah Malang.
 Bukti itu adalah prasasti Dinoyo yang ditulis pada tahun Saka 682 (760M).
 ## Pemerintahan
-Berdasarkan Prasasti Dinoyo, disebutkan seorang raja yang bernama "Dewasimha", memerintah keratonnya yang amat besar yang disucikan oleh api Sang Siwa. Raja Dewasimha mempunyai putra bernama "Liswa", yang setelah memerintah menggantikan ayahnya menjadi raja bernama Gajayana , bergelar Gajayanalingga Jagatnata .
+Berdasarkan Prasasti Dinoyo, disebutkan seorang raja yang bernama "Dewasimha", memerintah keratonnya yang amat besar yang disucikan oleh api Sang Siwa. Raja Dewasimha mempunyai putra bernama "Liswa", yang setelah memerintah menggantikan ayahnya menjadi raja bernama Gajayana, bergelar Gajayanalingga Jagatnata.
 Pada masa pemerintahan Raja Gajayana, Kerajaan Kanjuruhan berkembang pesat, baik pemerintahan, sosial, ekonomi maupun seni budayanya. Dengan sekalian para pembesar negeri dan segenap rakyatnya, Raja Gajayana membuat tempat suci pemujaan yang sangat bagus guna memuliakan Resi Agastya. Sang raja juga menyuruh membuat arca sang Resi Agastya dari batu hitam yang sangat elok, sebagai pengganti arca Resi Agastya yang dibuat dari kayu oleh nenek Raja Gajayana.
 Di bawah pemerintahan Raja Gajayana, rakyat merasa aman dan terlindungi. Kekuasaan kerajaan meliputi daerah lereng timur dan barat Gunung Kawi. Ke utara hingga pesisir laut Jawa. Keamanan negeri terjamin. Tidak ada peperangan. Jarang terjadi pencurian dan perampokan, karena raja selalu bertindak tegas sesuai dengan hukum yang berlaku. Dengan demikian rakyat hidup aman, tenteram, dan terhindar dari malapetaka.
 Raja Gajayana hanya mempunyai seorang putri, bernama "Uttejana", seorang putri pewaris tahta Kerajaan Kanjuruhan. Ketika dewasa, ia dijodohkan dengan seorang pangeran dari Paradeh bernama "Pangeran Jananiya". Pangeran Jananiya bersama Permaisuri Uttejana, memerintah kerajaan Kanjuruhan ketika sang Raja Gajayana mangkat. Seperti para leluhurnya, mereka berdua memerintah dengan penuh keadilan. Rakyat Kanjuruhan semakin mencintai rajanya. Demikianlah, secara turun-temurun Kerajaan Kanjuruhan diperintah oleh raja-raja keturunan Raja Dewa Singha. Semua raja itu terkenal akan kebijaksanaannya, keadilan, serta kemurahan hatinya.

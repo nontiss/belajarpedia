@@ -1,11 +1,11 @@
 ---
 title: Pluralisme
 category: Ilmu sosial
-summary: Pluralisme ( ), terdiri dari dua kata plural (beragam) dan isme (paham) yang berarti paham atas keberagaman.
-tags: ilmu sosial, filsafat, pluralisme
+summary: Pluralisme, terdiri dari dua kata plural (beragam) dan isme (paham) yang berarti paham atas keberagaman.
+tags: filsafat, pluralisme
 ---
 
-Pluralisme ( ), terdiri dari dua kata plural (beragam) dan isme (paham) yang berarti paham atas keberagaman. Secara luas, pluralisme merupakan paham yang menghargai adanya perbedaan dalam suatu masyarakat dan memperbolehkan kelompok yang berbeda tersebut untuk tetap menjaga keunikan budayanya masing-masing.
+Pluralisme, terdiri dari dua kata plural (beragam) dan isme (paham) yang berarti paham atas keberagaman. Secara luas, pluralisme merupakan paham yang menghargai adanya perbedaan dalam suatu masyarakat dan memperbolehkan kelompok yang berbeda tersebut untuk tetap menjaga keunikan budayanya masing-masing.
 Berdasarkan Webster's Revised Unabridged Dictionary arti pluralisme adalah:
 - hasil atau keadaan menjadi plural.
 - keadaan seorang pluralis; memiliki lebih dari satu tentang keyakinan.
@@ -21,7 +21,7 @@ Sebagai contoh, perusahaan, badan-badan politik ekonomi, dan perhimpunan ilmiah 
 Bisa diargumentasikan bahwa sifat pluralisme proses ilmiah adalah faktor utama dalam pertumbuhan pesat ilmu pengetahuan. Pada gilirannya, pertumbuhan pengetahuan dapat dikatakan menyebabkan kesejahteraan manusiawi bertambah, karena, misalnya, lebih besar kinerja dan pertumbuhan ekonomi dan lebih baiklah teknologi kedokteran.
 Pluralisme juga menunjukkan hak-hak individu dalam memutuskan kebenaran universalnya masing-masing.
 ## Pluralisme Agama
-Pluralisme Agama ( Religious Pluralism ) adalah istilah khusus dalam kajian agama-agama. Sebagai ‘terminologi khusus’, istilah ini tidak dapat dimaknai sembarangan, misalnya disamakan dengan makna istilah ‘toleransi’, ‘saling menghormati’ ( mutual respect ), dan sebagainya. Sebagai satu paham (isme), yang membahas cara pandang terhadap agama-agama yang ada, istilah ‘Pluralisme Agama’ telah menjadi pembahasan panjang di kalangan para ilmuwan dalam studi agama agama ( religious studies ).
+Pluralisme Agama (Religious Pluralism) adalah istilah khusus dalam kajian agama-agama. Sebagai ‘terminologi khusus’, istilah ini tidak dapat dimaknai sembarangan, misalnya disamakan dengan makna istilah ‘toleransi’, ‘saling menghormati’ (mutual respect), dan sebagainya. Sebagai satu paham (isme), yang membahas cara pandang terhadap agama-agama yang ada, istilah ‘Pluralisme Agama’ telah menjadi pembahasan panjang di kalangan para ilmuwan dalam studi agama agama (religious studies).
 ## Pandangan Kristen
 St. Paus Yohanes Paulus II, pada tahun 2000, mengeluarkan Dekret Dominus Jesus Penjelasan ini, selain menolak paham Pluralisme Agama, juga menegaskan kembali
 bahwa Yesus Kristus adalah satu-satunya pengantara keselamatan Ilahi dan tidak ada orang yang bisa ke Bapa selain melalui Yesus.
@@ -34,8 +34,8 @@ Dalam tradisi Kristen, dikenal ada tiga cara pendekatan atau cara pandang teolog
 - inklusivisme, yang berpandangan, meskipun Kristen merupakan agama yang benar, tetapi keselamatan juga mungkin terdapat pada agama lain.
 - pluralisme, yang memandang semua agama adalah jalan yang sama-sama sah menuju inti dari realitas agama. Dalam pandangan Pluralisme Agama, tidak ada agama yang dipandang lebih superior dari agama lainnya. Semuanya dianggap sebagai jalan yang sama-sama sah menuju Tuhan.
 ## Pandangan Islam
-Pada tanggal 28 Juli 2005, MUI menerbitkan fatwa yang melarang pluralisme. Dalam fatwa tersebut, pluralisme agama ,sebagai objek persoalan yang ditanggapi, didefinisikan sebagai:
-"Suatu paham yang mengajarkan bahwa semua agama adalah sama dan karenanya kebenaran setiap agama adalah relatif; oleh sebab itu, setiap pemeluk agama tidak boleh mengklaim bahwa hanya agamanya saja yang benar sedangkan agama yang lain salah. Pluralisme juga mengajarkan bahwa semua pemeluk agama akan masuk dan hidup dan berdampingan di surga" .
+Pada tanggal 28 Juli 2005, MUI menerbitkan fatwa yang melarang pluralisme. Dalam fatwa tersebut, pluralisme agama,sebagai objek persoalan yang ditanggapi, didefinisikan sebagai:
+"Suatu paham yang mengajarkan bahwa semua agama adalah sama dan karenanya kebenaran setiap agama adalah relatif; oleh sebab itu, setiap pemeluk agama tidak boleh mengklaim bahwa hanya agamanya saja yang benar sedangkan agama yang lain salah. Pluralisme juga mengajarkan bahwa semua pemeluk agama akan masuk dan hidup dan berdampingan di surga".
 Dengan demikian, MUI menyatakan bahwa Pluralisme dalam konteks yang tertera tersebut bertentangan dengan ajaran Agama Islam.
 Dengan adanya definisi pluralisme yang berbeda tersebut, timbul polemik panjang mengenai pluralisme di Indonesia.
 ## Pandangan Hindu
@@ -44,7 +44,7 @@ Dengan adanya definisi pluralisme yang berbeda tersebut, timbul polemik panjang 
 - dia melakukan itu atas kerugian besar dari agama Hindu yang dia katakan dia cintai.
 - (Dr. Frank Gaetano Morales, cendekiawan Hindu).
 ## Pluralisme Agama dalam Agama Buddha
-Dengan mencontoh pandangan Sang Buddha tentang toleransi beragama, Raja Asoka membuat dekret di batu cadas gunung ( hingga kini masih dapat dibaca ) yang berbunyi: “... janganlah kita menghormat agama kita sendiri dengan mencela agama orang lain. Sebaliknya agama orang lain hendaknya dihormat atas dasar tertentu. Dengan berbuat begini kita membantu agama kita sendiri untuk berkembang di samping menguntungkan pula agama lain. Dengan berbuat sebaliknya kita akan merugikan agama kita sendiri di samping merugikan agama orang lain. Oleh karena itu, barang siapa menghormat agamanya sendiri dengan mencela agama lain – semata – mata karena dorongan rasa bakti kepada agamanya dengan berpikir ‘ bagaimana aku dapat memuliakan agamaku sendiri ‘ maka dengan berbuat demikian ia malah amat merugikan agamanya sendiri. Oleh karena itu toleransi dan kerukunan beragamalah yang dianjurkan dengan pengertian, bahwa semua orang selain mendengarkan ajaran agamanya sendiri juga bersedia untuk mendengarkan ajaran agama yang dianut orang lain... “
+Dengan mencontoh pandangan Sang Buddha tentang toleransi beragama, Raja Asoka membuat dekret di batu cadas gunung (hingga kini masih dapat dibaca) yang berbunyi: “... janganlah kita menghormat agama kita sendiri dengan mencela agama orang lain. Sebaliknya agama orang lain hendaknya dihormat atas dasar tertentu. Dengan berbuat begini kita membantu agama kita sendiri untuk berkembang di samping menguntungkan pula agama lain. Dengan berbuat sebaliknya kita akan merugikan agama kita sendiri di samping merugikan agama orang lain. Oleh karena itu, barang siapa menghormat agamanya sendiri dengan mencela agama lain – semata – mata karena dorongan rasa bakti kepada agamanya dengan berpikir ‘ bagaimana aku dapat memuliakan agamaku sendiri ‘ maka dengan berbuat demikian ia malah amat merugikan agamanya sendiri. Oleh karena itu toleransi dan kerukunan beragamalah yang dianjurkan dengan pengertian, bahwa semua orang selain mendengarkan ajaran agamanya sendiri juga bersedia untuk mendengarkan ajaran agama yang dianut orang lain... “
 ## Pluralisme Sosial dalam Agama Buddha
 Ketika Suku Sakya dan Suku Koliya ingin berperang karena memperebutkan air sungai Rohini. Sang Buddha dengan Mata Bathin-Nya mengetahui kejadian itu. dan Buddha dengan Kesaktian-Nya terbang ke udara, tepat ditengah tengah Sungai Rohini. Mereka langsung bersujud ketika mereka melihat Sang Buddha, Sang Buddha bertanya pada pimpinan dari kedua pihak itu, satu demi satu, akhirnya sampailah kepada pekerja harian. Pekerja harian itu menjawab:
 “Pertengkaran ini hanya karena air sungai Rohini, Yang Mulia.”

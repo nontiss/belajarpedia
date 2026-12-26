@@ -1,11 +1,11 @@
 ---
 title: Ishak dalam Islam
 category: Tokoh yang disebutkan dalam Al-Qur'an
-summary: Dalam sudut pandang agama Islam, Ishaq atau Ishak ( ) adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah putra Ibrahim dengan Sarah dan merupakan ayah dari Ya'qub.
-tags: tokoh yang disebutkan dalam al-qur'an, nabi, ishak, dalam, islam
+summary: Dalam sudut pandang agama Islam, Ishaq atau Ishak adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah putra Ibrahim dengan Sarah dan merupakan ayah dari Ya'qub.
+tags: nabi, ishak, dalam, islam
 ---
 
-Dalam sudut pandang agama Islam, Ishaq atau Ishak ( ) adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah putra Ibrahim dengan Sarah dan merupakan ayah dari Ya'qub.
+Dalam sudut pandang agama Islam, Ishaq atau Ishak adalah tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah putra Ibrahim dengan Sarah dan merupakan ayah dari Ya'qub.
 ## Ayat
 ## Nama
 Nama Ishaq berasal dari bahasa Ibrani yang berarti tertawa/tersenyum. Kata itu didapatkan dari ibunya, Sarah yang tersenyum tidak percaya ketika mendapatkan kabar gembira dari malaikat.

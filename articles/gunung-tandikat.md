@@ -1,11 +1,11 @@
 ---
 title: Gunung Tandikat
 category: Gunung di Sumatera Barat
-summary: Gunung Tandikat (Minang: Tandikek ) atau Puncak Tri Arga (penyangga langit Minang) adalah gunung berapi aktif yang terletak di Dataran Tinggi Minangkabau. Letaknya 7,5 km dari kota Padang Panjang, Provinsi Sumatera Barat, Indonesia.
-tags: gunung di sumatera barat, bukit barisan, das anai, gunung, tandikat
+summary: Gunung Tandikat (Minang: Tandikek) atau Puncak Tri Arga (penyangga langit Minang) adalah gunung berapi aktif yang terletak di Dataran Tinggi Minangkabau. Letaknya 7,5 km dari kota Padang Panjang, Provinsi Sumatera Barat, Indonesia.
+tags: bukit barisan, das anai, gunung, tandikat
 ---
 
-Gunung Tandikat (Minang: Tandikek ) atau Puncak Tri Arga (penyangga langit Minang) adalah gunung berapi aktif yang terletak di Dataran Tinggi Minangkabau. Letaknya 7,5 km dari kota Padang Panjang, Provinsi Sumatera Barat, Indonesia. Gunung ini membentang dari utara ke selatan. Sebelah barat berbatasan dengan Danau Maninjau, sisi utara berdampingan dengan Gunung Singgalang, sementara di sebelah timur terdapat gugusan pegunungan vulkanik tersier tua. Gunung ini bertipe stratovolcano serta memiliki tiga kawah yang masing-masing diberi nama kawah A, B, dan K.
+Gunung Tandikat (Minang: Tandikek) atau Puncak Tri Arga (penyangga langit Minang) adalah gunung berapi aktif yang terletak di Dataran Tinggi Minangkabau. Letaknya 7,5 km dari kota Padang Panjang, Provinsi Sumatera Barat, Indonesia. Gunung ini membentang dari utara ke selatan. Sebelah barat berbatasan dengan Danau Maninjau, sisi utara berdampingan dengan Gunung Singgalang, sementara di sebelah timur terdapat gugusan pegunungan vulkanik tersier tua. Gunung ini bertipe stratovolcano serta memiliki tiga kawah yang masing-masing diberi nama kawah A, B, dan K.
 ## Pendakian
 Gunung ini jarang digunakan untuk kegiatan pendakian. Hewan liar seperti harimau sumatra masih bisa ditemui di hutan-hutan Gunung Tandikat. Untuk mendaki gunung ini dibutuhkan alat dan kemampuan navigasi yang memadai. Jalan setapak tidak memiliki jalur yang jelas, beberapa hilang atau terputus serta hutan dengan pepohonan rapat dan kondisi lembap. Pada ketinggian 650-1.700 Mdpl, dijumpai banyak sekali pacet di sekitar jalan setapaknya.
 Tandikat juga merupakan bagian dari 3 puncak gunung di Minangkabau yang dikenal dengan Puncak-puncak Tri Arga (yaitu Singgalang, Marapi dan Tandikat). Meski Tandikat kurang populer di kalangan para pendaki, justru hal tersebut dianggap menjadi sebuah keuntungan atau nilai lebih. Suasana yang alami dan jarang dijamah manusia menjadikannya berbeda dengan kedua puncak gunung yang lain.

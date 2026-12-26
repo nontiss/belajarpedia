@@ -2,7 +2,7 @@
 title: Politics of Bulgaria
 category: Politics of Bulgaria
 summary: Bulgaria is a parliamentary representative democratic republic, whereby the prime minister is the head of government, and of a multi-party system. Executive power is exercised by the government.
-tags: politics of bulgaria, politics, bulgaria
+tags: politics, bulgaria
 ---
 
 Bulgaria is a parliamentary representative democratic republic, whereby the prime minister is the head of government, and of a multi-party system. Executive power is exercised by the government. Legislative power is vested in both the government and the National Assembly. The Judiciary is independent of the executive and the legislature.

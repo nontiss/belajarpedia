@@ -2,7 +2,7 @@
 title: Yahudi Ashkenazi
 category: Diaspora Yahudi
 summary: Ashkenazim adalah kelompok etnis Yahudi yang muncul di Kekaisaran Romawi Suci, di Eropa Tengah dan Timur, pada akhir milenium pertama. Bahasa asli Ashkenazim adalah Yiddish.
-tags: diaspora yahudi, kelompok etnik di israel, tokoh yahudi menurut negara, yahudi, ashkenazi
+tags: kelompok etnik di israel, tokoh yahudi menurut negara, yahudi, ashkenazi
 ---
 
 Ashkenazim adalah kelompok etnis Yahudi yang muncul di Kekaisaran Romawi Suci, di Eropa Tengah dan Timur, pada akhir milenium pertama. Bahasa asli Ashkenazim adalah Yiddish. Mereka menggunakan bahasa Ibrani hanya sebagai bahasa suci hingga kebangkitannya kembali pada awal abad ke-20, tidak seperti orang-orang Yahudi yang tinggal di negara-negara Islam, yang menulis puisi dan karya lain dalam bahasa tersebut.

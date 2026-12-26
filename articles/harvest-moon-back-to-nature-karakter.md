@@ -2,37 +2,37 @@
 title: Harvest Moon:Back To Nature/Karakter
 category: Buku pelajaran
 summary: Seorang gadis berambut pirang, biasanya ia berada di supermarket dari jam 01.00-04.00 (1.00 pm-4.00pm). Ulang tahunnya tanggal 15 musim gugur (Fall 15th).
-tags: harvest moon  back to nature, harvest, nature, karakter
+tags: harvest moon back to nature, harvest, nature, karakter
 ---
 
 ## Karakter yang bisa menjadi kandidat istrimu
 ## Karen
 Seorang gadis berambut pirang, biasanya ia berada di supermarket dari jam 01.00-04.00 (1.00 pm-4.00pm). Ulang tahunnya tanggal 15 musim gugur (Fall 15th).
-Kesukaan : Truffle dan wine, pizza, popcorn, dan sashimi.
-Yang dibenci : makanan yang manis-manis.
-Jadwal :
-08.00AM – 10.00AM : Di dekat kotak pos (jika hujan ada di Supermarket)
-10.00AM – 01.00PM : Di dalam rumahnya
-01.00PM – 04.00PM : Di supermarket
-04.00PM – 07.00PM : Di dalam rumahnya
-07.40PM – 10.00PM : Di Mineral Beach
+Kesukaan: Truffle dan wine, pizza, popcorn, dan sashimi.
+Yang dibenci: makanan yang manis-manis.
+Jadwal:
+08.00AM – 10.00AM: Di dekat kotak pos (jika hujan ada di Supermarket)
+10.00AM – 01.00PM: Di dalam rumahnya
+01.00PM – 04.00PM: Di supermarket
+04.00PM – 07.00PM: Di dalam rumahnya
+07.40PM – 10.00PM: Di Mineral Beach
 - Khusus Thuesday
-01.30PM – 04.00PM : Di Hot Spring (jika hujan ada di rumah Gotz)
+01.30PM – 04.00PM: Di Hot Spring (jika hujan ada di rumah Gotz)
 - Khusus Sunday dan Tuesday
-07.40PM - 10.00PM : Di Bar
+07.40PM - 10.00PM: Di Bar
 ## Ann
-Gadis berambut pirang ini akan terlihat lebih manis jika kamu sudah mengenalnya dengan baik. Ia biasanya bekerja di restoran sekitar jam 01.00 – 03.00 sore ( 1.00pm-3.00pm). Ulang tahunnya tanggal 17 musim panas (Summer 17th).
-Kesukaan : Apa saja,kecuali rumput dan tanaman berwarna
-Jadwal :
+Gadis berambut pirang ini akan terlihat lebih manis jika kamu sudah mengenalnya dengan baik. Ia biasanya bekerja di restoran sekitar jam 01.00 – 03.00 sore (1.00pm-3.00pm). Ulang tahunnya tanggal 17 musim panas (Summer 17th).
+Kesukaan: Apa saja,kecuali rumput dan tanaman berwarna
+Jadwal:
 07:00-10:00 pagi di hot spring jika hari tidak hujan
 10:00-01:00 siang dilantai dua penginapan
 01:00-07:00 malam dilantai satu penginapan
 07:00-10:00 malam dilantai dua penginapan
 ## Popuri
 Gadis ini mewarnai rambutnya menjadi merah muda dan sangat menyukai binatang-binatang yang ada di hutan. Ia dapat kamu temui sekitar jam 08.00 pagi-10.00 pagi (8.00 am-10.00 am) di dekat mata air panas di gunung. Ulang tahunnya tanggal 3 musim panas (Summer 3rd).
-Kesukaan : Band-Aid, Omelet, Omelet Rice, Queen of the Night, Scrambled Eggs ; Apples, Apple Jam, Apple Pie, Apple Soufflé, Boiled Egg, Bracelet, Broach, Cake, Chocolate, Chocolate Cake, Chocolate Cookies, cookie,Diamond, Dress, Earrings, Egg Over Rice, Facial Pack, Fruit Juice, Eggs, Ice Cream, Necklace, Pancakes, Perfume, Pink Diamond, Pudding, Relaxation Tea, Sandwich, Skin Lotion, Strawberry, Strawberry Jam, Strawberry Smoothie, Sunblock.
-Yang dibenci : bahan mineral.
-Jadwal :
+Kesukaan: Band-Aid, Omelet, Omelet Rice, Queen of the Night, Scrambled Eggs; Apples, Apple Jam, Apple Pie, Apple Soufflé, Boiled Egg, Bracelet, Broach, Cake, Chocolate, Chocolate Cake, Chocolate Cookies, cookie,Diamond, Dress, Earrings, Egg Over Rice, Facial Pack, Fruit Juice, Eggs, Ice Cream, Necklace, Pancakes, Perfume, Pink Diamond, Pudding, Relaxation Tea, Sandwich, Skin Lotion, Strawberry, Strawberry Jam, Strawberry Smoothie, Sunblock.
+Yang dibenci: bahan mineral.
+Jadwal:
 07.40AM – 10.00AM – Hot Spring (jika hujan ada di rumahnya)
 11.30AM – 06.30AM – di rumahnya
 - Khusus minggu
@@ -42,16 +42,16 @@ Jadwal :
 08.30AM – 10.00AM – Mineral Beach
 ## Elli
 Gadis cantik berambut coklat dan dipotong pendek. Biasanya ia bekerja di rumah sakit/ klinik. Ulang tahunnya tanggal 16 musim semi (Spring 16th).
-Kesukaan : Bunga-bungaan
-Jadwal :
+Kesukaan: Bunga-bungaan
+Jadwal:
 09:00AM-19:00P.M diklinik.
 09:30-01:00 siang dan 04:30-07:00 malam dirumahnya jika hari libur atau klinik tutup dan festival.
 01:30-04:00 sore di supermarket jika klinik tutup
 Klinik libur hari Rabu.
 ## Mary
 Gadis berambut hitam dan berkacamata. Bekerja dan menghabiskan sebagian waktunya di perpustakaan. Ulang tahunnya tanggal 20 musim dingin (Winter 20th).
-Kesukaan : Jamur beracun,jamur,tanaman berwarna
-Jadwal :
+Kesukaan: Jamur beracun,jamur,tanaman berwarna
+Jadwal:
 01:30-04:00 sore dirumah Gotz selasa jika hari hujan
 10:00-06:00 sore di perpustakaan
 07:00-10:00 pagi di mother hill jika hari tidak hujan

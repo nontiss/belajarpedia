@@ -2,10 +2,10 @@
 title: Kabupaten Halmahera Timur
 category: Kabupaten Halmahera Timur
 summary: Kabupaten Halmahera Timur adalah salah satu kabupaten yang berada di provinsi Maluku Utara, Indonesia. Pusat pemerintahan atau ibukota kabupaten ini berada di kecamatan Kota Maba.
-tags: kabupaten halmahera timur, kabupaten di maluku utara, kabupaten di indonesia, kabupaten, halmahera
+tags: kabupaten di maluku utara, kabupaten di indonesia, kabupaten, halmahera
 ---
 
-Kabupaten Halmahera Timur adalah salah satu kabupaten yang berada di provinsi Maluku Utara, Indonesia. Pusat pemerintahan atau ibukota kabupaten ini berada di kecamatan Kota Maba. Penduduk kabupaten Halmahera Timur pada akhir tahun 2024 berjumlah 100.473 jiwa, dengan kepadatan 15 jiwa/km 2 .
+Kabupaten Halmahera Timur adalah salah satu kabupaten yang berada di provinsi Maluku Utara, Indonesia. Pusat pemerintahan atau ibukota kabupaten ini berada di kecamatan Kota Maba. Penduduk kabupaten Halmahera Timur pada akhir tahun 2024 berjumlah 100.473 jiwa, dengan kepadatan 15 jiwa/km 2.
 Halmahera Timur juga terdapat Taman Nasional Aketajawe-Lolobata yang terletak di Kecamatan Wasile Selatan dan memiliki berbagai fauna endemik seperti bidadari halmahera. Hutan di Halmahera Timur juga masih ditemui suku terasing yaitu Suku Togutil.
 ## Sejarah
 Kabupaten Halmahera Timur berdiri sejak tahun tahun 2003 berdasarkan Undang Undang Republik Indonesia Nomor 1 tahun 2003, di mana kabupaten Halmahera Tengah dimekarkan menjadi tiga kabupaten/kota, yaitu Kabupaten Halmahera Tengah sebagai kabupaten induk kemudian Kabupaten Halmahera Timur dan Kota Tidore Kepulauan.

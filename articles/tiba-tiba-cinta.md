@@ -2,7 +2,7 @@
 title: Tiba-Tiba Cinta
 category: Sinetron Indonesia
 summary: Tiba-Tiba Cinta adalah serial televisi Indonesia produksi Screenplay Productions yang ditayangkan perdana pada 6 Januari 2014 pukul 19.30 WIB di SCTV.
-tags: sinetron indonesia, sinetron drama, sinetron remaja, cinta
+tags: sinetron drama, sinetron remaja, cinta
 ---
 
 Tiba-Tiba Cinta adalah serial televisi Indonesia produksi Screenplay Productions yang ditayangkan perdana pada 6 Januari 2014 pukul 19.30 WIB di SCTV. Serial ini disutradarai oleh Asep Kusdinar dan dibintangi oleh Rizky Nazar, Anisa Rahma, dan Dinda Kirana.

@@ -1,11 +1,11 @@
 ---
 title: Najib Razak
 category: Skandal 1Malaysia Development Berhad
-summary: Dato' Sri Haji Mohammad Najib bin Tun Haji Abdul Razak , BSc (Jawi: محمد نجيب بن عبد الرزاق, IPA: ; ) adalah seorang politikus asal Malaysia yang merupakan mantan Perdana Menteri sejak 2009 sampai 2018.
-tags: skandal 1malaysia development berhad, perdana menteri malaysia, wakil perdana menteri malaysia, najib, razak
+summary: Dato' Sri Haji Mohammad Najib bin Tun Haji Abdul Razak, BSc (Jawi: محمد نجيب بن عبد الرزاق, IPA) adalah seorang politikus asal Malaysia yang merupakan mantan Perdana Menteri sejak 2009 sampai 2018.
+tags: perdana menteri malaysia, wakil perdana menteri malaysia, najib, razak
 ---
 
-Dato' Sri Haji Mohammad Najib bin Tun Haji Abdul Razak , BSc (Jawi: محمد نجيب بن عبد الرزاق, IPA: ; ) adalah seorang politikus asal Malaysia yang merupakan mantan Perdana Menteri sejak 2009 sampai 2018. Pada 2018, ia dituduh atas kasus penyalahgunaan kekuasaan hingga terlibat dalam Skandal 1MDB. Setelah empat tahun berselang, Najib ditetapkan bersalah atas kasus tersebut, sekaligus tuduhan penyalahgunaan dana SRC Internasional Sdn Bhd.
+Dato' Sri Haji Mohammad Najib bin Tun Haji Abdul Razak, BSc (Jawi: محمد نجيب بن عبد الرزاق, IPA) adalah seorang politikus asal Malaysia yang merupakan mantan Perdana Menteri sejak 2009 sampai 2018. Pada 2018, ia dituduh atas kasus penyalahgunaan kekuasaan hingga terlibat dalam Skandal 1MDB. Setelah empat tahun berselang, Najib ditetapkan bersalah atas kasus tersebut, sekaligus tuduhan penyalahgunaan dana SRC Internasional Sdn Bhd.
 Najib terpilih menjadi anggota Parlemen Malaysia pada tahun 1976, ketika berumur 23 tahun, menggantikan ayahnya yang telah meninggal dunia untuk kursi daerah pemilihan Pekan yang berbasis di Pahang. Pada tahun yang sama, ia diangkat menjadi Ketua Pemuda UMNO Cabang Pekan dan menjadi anggota Dewan Eksekutif Pemuda. Pada tahun-tahun awal karier politiknya, Najib mengambil peran sebagai wakil menteri pada tahun 1976, dan antara tahun 1982 dan 1986, ia menjadi Menteri Besar Pahang. Setelah itu, hingga tahun 2009, ia dirotasi dalam Kabinet Malaysia dengan mengambil berbagai jabatan menteri di bidang pertahanan, pendidikan, kebudayaan, pemuda dan olahraga, dan terakhir keuangan. Antara 1993 dan 2009, Najib adalah wakil presiden UMNO.
 Pada Juli 2015, tuduhan dimuat di beberapa surat kabar, termasuk Wall Street Journal, bahwa 1Malaysia Development Berhad atau 1MDB telah digunakan untuk menyedot dana negara ke rekening milik Najib, dan orang-orang yang terkait dengannya.
 Pada 3 Juli 2018, Najib ditangkap di rumahnya oleh petugas anti-korupsi. Pengacara Najib menyatakan dia akan didakwa besok.

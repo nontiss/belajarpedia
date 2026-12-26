@@ -1,13 +1,13 @@
 ---
 title: Uban
 category: Tanda-tanda eksternal penuaan
-summary: Uban atau penuaan rambut , yang juga dikenal sebagai kanitis atau akromotrikia , adalah hilangnya pigmentasi pada rambut secara bertahap, yang pada akhirnya mengubah warna rambut menjadi abu-abu atau putih dan biasanya terjadi secara alami
-tags: tanda-tanda eksternal penuaan, warna rambut manusia, antropologi biologi
+summary: Uban atau penuaan rambut, yang juga dikenal sebagai kanitis atau akromotrikia, adalah hilangnya pigmentasi pada rambut secara bertahap, yang pada akhirnya mengubah warna rambut menjadi abu-abu atau putih dan biasanya terjadi secara alami
+tags: warna rambut manusia, antropologi biologi
 ---
 
-Uban atau penuaan rambut , yang juga dikenal sebagai kanitis atau akromotrikia , adalah hilangnya pigmentasi pada rambut secara bertahap, yang pada akhirnya mengubah warna rambut menjadi abu-abu atau putih dan biasanya terjadi secara alami seiring bertambahnya usia (penuaan).
+Uban atau penuaan rambut, yang juga dikenal sebagai kanitis atau akromotrikia, adalah hilangnya pigmentasi pada rambut secara bertahap, yang pada akhirnya mengubah warna rambut menjadi abu-abu atau putih dan biasanya terjadi secara alami seiring bertambahnya usia (penuaan).
 ## Terminologi
-Penuaan rambut (uban) adalah proses parsial atau menyeluruh ketika rambut berubah menjadi abu-abu atau putih. Kondisi ini juga dikenal sebagai kanitis atau akromotrikia . Kata "kanitis" berasal dari bahasa Latin cānitiēs yang berarti "rambut beruban, usia tua".
+Penuaan rambut (uban) adalah proses parsial atau menyeluruh ketika rambut berubah menjadi abu-abu atau putih. Kondisi ini juga dikenal sebagai kanitis atau akromotrikia. Kata "kanitis" berasal dari bahasa Latin cānitiēs yang berarti "rambut beruban, usia tua".
 ## Ikhtisar
 Perubahan warna rambut biasanya terjadi secara alami seiring bertambahnya usia, yang pada akhirnya mengubah warna rambut menjadi abu-abu kemudian putih. Hal ini biasanya dimulai pada usia awal hingga pertengahan dua puluhan pada pria, dan akhir dua puluhan pada wanita. Lebih dari 60 persen warga Amerika memiliki uban pada usia 40 tahun. Usia ketika uban mulai muncul tampaknya hampir sepenuhnya disebabkan oleh faktor genetik. Terkadang, seseorang terlahir dengan uban karena mewarisi sifat tersebut.
 Urutan kemunculan uban biasanya dimulai dari: bulu hidung, rambut di kepala, janggut, bulu tubuh, dan alis.
@@ -24,7 +24,7 @@ Laporan anekdotal menyebutkan bahwa stres, baik kronis maupun akut, dapat memicu
 ## Kerusakan akibat sinar UV
 Paparan sinar matahari yang berlebihan merupakan penyebab paling umum kerusakan struktur batang rambut. Kerusakan fotokimia pada rambut mencakup degradasi dan hilangnya protein rambut, serta penurunan kualitas pigmen rambut. Pemutihan akibat cahaya (fotobleaching) umum terjadi di antara orang-orang keturunan Eropa. Sekitar 72 persen pelanggan yang bersedia terlibat dalam sebuah studi dan memiliki keturunan Eropa melaporkan dalam penelitian 23andMe baru-baru ini bahwa sinar matahari membuat warna rambut mereka menjadi lebih terang. Perusahaan tersebut juga mengidentifikasi 48 penanda genetik yang dapat memengaruhi pemutihan cahaya pada rambut.
 ## Kondisi medis
-Dalam beberapa kasus, uban dapat disebabkan oleh defisiensi tiroid, Sindrom Waardenburg, atau defisiensi vitamin B 12 . Pada titik tertentu dalam siklus hidup manusia, sel-sel yang terletak di dasar folikel rambut melambat dan pada akhirnya berhenti memproduksi pigmen. Piebaldisme adalah kelainan autosom dominan yang langka pada perkembangan melanosit, yang dapat menyebabkan jambul putih bawaan (kongenital).
+Dalam beberapa kasus, uban dapat disebabkan oleh defisiensi tiroid, Sindrom Waardenburg, atau defisiensi vitamin B 12. Pada titik tertentu dalam siklus hidup manusia, sel-sel yang terletak di dasar folikel rambut melambat dan pada akhirnya berhenti memproduksi pigmen. Piebaldisme adalah kelainan autosom dominan yang langka pada perkembangan melanosit, yang dapat menyebabkan jambul putih bawaan (kongenital).
 Albinisme adalah kelainan genetik ketika hanya sedikit atau tidak ada pigmen sama sekali yang ditemukan pada rambut, mata, dan kulit manusia. Rambutnya sering kali berwarna putih atau pirang pucat. Namun, warnanya juga dapat berupa merah, pirang gelap, cokelat muda, atau dalam kasus langka, bahkan cokelat tua.
 Vitiligo adalah hilangnya warna rambut dan kulit secara bercak-bercak yang dapat terjadi akibat penyakit autoimun. Dalam sebuah studi pendahuluan pada tahun 2013, para peneliti mengobati penumpukan hidrogen peroksida yang menyebabkan kondisi ini dengan pseudo-katalase yang diaktifkan oleh cahaya. Hal ini memicu liputan media yang luas bahwa penelitian lebih lanjut suatu saat nanti dapat mengarah pada pengobatan umum tanpa pewarna untuk uban.
 Malnutrisi juga diketahui menyebabkan rambut menjadi lebih terang, lebih tipis, dan lebih rapuh. Rambut gelap dapat berubah menjadi kemerahan atau kepirangan akibat penurunan produksi melanin. Kondisi ini dapat dipulihkan kembali dengan nutrisi yang tepat.

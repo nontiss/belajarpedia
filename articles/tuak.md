@@ -2,7 +2,7 @@
 title: Tuak
 category: Minuman beralkohol Indonesia
 summary: Tuak adalah sejenis minuman beralkohol Nusantara yang merupakan hasil fermentasi dari nira, beras, atau bahan minuman/buah yang mengandung gula. Tuak adalah produk minuman yang mengandung alkohol.
-tags: minuman beralkohol indonesia, minuman hasil fermentasi, hasil hutan non-kayu
+tags: minuman hasil fermentasi, hasil hutan non-kayu
 ---
 
 Tuak adalah sejenis minuman beralkohol Nusantara yang merupakan hasil fermentasi dari nira, beras, atau bahan minuman/buah yang mengandung gula. Tuak adalah produk minuman yang mengandung alkohol. Bahan baku yang biasa dipakai adalah: beras atau cairan yang diambil dari tanaman seperti nira pohon enau atau nipah, atau legen dari pohon siwalan atau tal, atau sumber lain. Kadar alkohol tuak di pasaran berbeda-beda bergantung daerah pembuatnya. Tuak jenis arak yang dibuat di pulau Bali yang dikenal juga dengan nama Brem Bali, dikenal mengandung alkohol yang kadarnya cukup tinggi.

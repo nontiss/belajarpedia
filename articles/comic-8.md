@@ -2,7 +2,7 @@
 title: Comic 8
 category: Film Indonesia tahun 2014
 summary: Comic 8 adalah film aksi-komedi Indonesia yang disutradarai oleh Anggy Umbara dan diproduseri oleh Hb Naveen dan Frederica. Film ini rilis pada tanggal 29 Januari 2014.
-tags: film indonesia tahun 2014, film komedi, film indonesia, comic
+tags: film komedi, film indonesia, comic
 ---
 
 Comic 8 adalah film aksi-komedi Indonesia yang disutradarai oleh Anggy Umbara dan diproduseri oleh Hb Naveen dan Frederica. Film ini rilis pada tanggal 29 Januari 2014.

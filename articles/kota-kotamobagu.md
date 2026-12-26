@@ -2,7 +2,7 @@
 title: Kota Kotamobagu
 category: Kota Kotamobagu
 summary: Kota Kotamobagu adalah kota di Provinsi Sulawesi Utara, Indonesia. Kota ini dibentuk berdasarkan Undang-Undang Nomor 4 Tahun 2007 pada tanggal 2 Januari 2007.
-tags: kota kotamobagu, kota di sulawesi utara, kota di indonesia, kotamobagu
+tags: kota di sulawesi utara, kota di indonesia, kotamobagu
 ---
 
 Kota Kotamobagu adalah kota di Provinsi Sulawesi Utara, Indonesia. Kota ini dibentuk berdasarkan Undang-Undang Nomor 4 Tahun 2007 pada tanggal 2 Januari 2007. Kota kotamobagu sebelumnya berstatus sebagai ibukota Kabupaten Bolaang Mongondow yang kemudian dipindahkan ke Lolak. Jumlah penduduk Kotamobagu pada pertengahan tahun 2025 sebanyak 121.756 jiwa. Mayoritas suku yang ada di kota ini adalah suku Mongondow.
@@ -18,13 +18,13 @@ Ibu kota Bolaang Mongondow sebelumnya terletak disalah satu tempat di kaki gunun
 Sejak semula, masyarakat Bolaang Mongondow mengenal tiga macam cara kehidupan bergotong royong yang masih terpelihara dan dilestarikan terus sampai sekarang ini, yaitu: Pogogutat (potolu adi’), Tonggolipu’, Posad (mokidulu). Tujuan kehidupan bergotong royong ini sama, tetapi cara pelaksanaaannya agak berbeda. Penduduk pedalaman yang memerlukan garam atau hasil hutan, akan meninggalkan desanya masuk hutan mencari damar atau ke pesisir pantai memasak garam (modapug) dan mencari ikan.
 Dalam mencari rezeki itu, sering mereka tinggal agak lama di pesisir, maka disamping masak garam mereka juga membuka kebun. Tanah yang mereka tempati itulah yang disebut Totabuan yang dapat diartikan sebagai tempat mencari nafkah. Bila ada tamu yang bertandang pada masa kerajaan, biasanya disuguhi sirih pinang, tamu pria atau wanita terutama orang tua. Sirih pinang diletakkan dalam kabela' (dari kebiasaan ini diciptakan tari kabela sebagai tari penjemput tamu). Tamu terhormat terutama pejabat di jemput dengan upacara adat.
 Tarian Kabela sampai saat ini tetap lestari di bumi Totabuan. Tarian yang ada di Bolaang Mongondow cukup beragam di antaranya tarian tradisional yang terdiri dari Tari Tayo, Tari Joke', Tari Mosau, Tari Rongko atau Tari Ragai, Tari Tuitan; juga tarian kreasi baru seperti Tari Kabela, Tari Kalibombang, Tari Pomamaan, Tari Monugal, Tari Mokoyut, Tari Kikoyog dan Tari Mokosambe.
-Upacara monibi terakhir diadakan pada tahun 1939 di desa Kotobangon (tempat kedudukan istana raja) dan di desa Matali (tempat pemakaman raja dan keturunannya). Transmigran ke Bolaang Mongondow pertama kali datang pada tahun 1963 dengan jumlah 1.549 jiwa (349 KK) & ditempatkan di Desa Werdhi Agung. Para transmigran berikutnya ditempatkan di desa Kembang Mertha (1964), Mopuya (1972/1975), Mopugad (1973/1975), Tumokang (1971/1972), Sangkub (1981/1982), Onggunai (1983/1984), Torosik (1983/1984) dan Pusian/Serasi 1992/1993).
+Upacara monibi terakhir diadakan pada tahun 1939 di desa Kotobangon (tempat kedudukan istana raja) dan di desa Matali (tempat pemakaman raja dan keturunannya). Transmigran ke Bolaang Mongondow pertama kali datang pada tahun 1963 dengan jumlah 1.549 jiwa (349 KK) & ditempatkan di Desa Werdhi Agung. Para transmigran berikutnya ditempatkan di desa Kembang Mertha (1964), Mopuya (1972/1975), Mopugad (1973/1975), Tumokang (1971/1972), Sangkub (1981/1982), Onggunai (1983/1984), Torosik (1983/1984) dan Pusian/Serasi 1992/1993.
 Setelah Proklamasi 17 Agustus 1945, Bolaang Mongondow menjadi bagian wilayah Provinsi Sulawesi yang berpusat di Makassar, kemudian tahun 1953 berdasarkan Peraturan Pemerintah No. 11 Tahun 1953 Sulawesi Utara dijadikan sebagai daerah otonom tingkat I.
 Bolaang Mongondow dipisahkan menjadi daerah otonom tingkat II mulai tanggal 23 Maret 1954, sejak saat itu Bolaang mongondow resmi menjadi daerah otonom yang berhak mengatur rumah tangganya sendiri berdasarkan PP No.24 Tahun 1954. Atas dasar itulah, mengapa setiap tanggal 23 Maret seluruh rakyat Bolaang Mongondow selalu merayakannya sebagai HUT Kabupaten Bolaang Mongondow.
 ## Geografis
 Secara geografis terletak di antara 0° Lintang Utara dan membentang dari Barat ke Timur di antara 123° – 124° Bujur Timur,
 ## Luas Wilayah
-Kota Kotamobagu mencakup wilayah daratan dan kepulauan yang memiliki daratan seluas 184.33 km 2 .
+Kota Kotamobagu mencakup wilayah daratan dan kepulauan yang memiliki daratan seluas 184.33 km 2.
 ## Topografi
 Kota Kotamobagu terletak di ketinggian antara 180 - 130 meter di atas permukaan laut (dpl). Posisi Kota Kotamobagu berada di sebuah lembah yang dikelilingi pegunungan dan dilewati beberapa sungai, antara lain sungai Bonodon, sungai Yoyak, dan sungai Motoboi Besar di Kotamobagu Timur; sungai Yantaton dan sungai Kope' di Kotamobagu Selatan; sungai Kelurahan Mongkonai dan sungai Ongkaw Mongondow di Kotamobagu Barat; sungai Bilalang, sungai Toko dan sungai Kotobangon di Kotamobagu Utara.
 ## Batas Wilayah

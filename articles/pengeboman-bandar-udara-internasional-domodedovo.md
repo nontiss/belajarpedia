@@ -2,11 +2,11 @@
 title: Pengeboman Bandar Udara Internasional Domodedovo
 category: Operasi pada Perang Chechnya II
 summary: Pengeboman Bandar Udara Internasional Domodedovo adalah sebuah bom bunuh diri yang terjadi di terminal kedatangan internasional bandar udara tersibuk di Moskwa, Bandar Udara Internasional Domodedovo yang terletak di Distrik Domodedovsky, Ob
-tags: operasi pada perang chechnya ii, rusia dalam tahun 2011, terorisme di rusia, pengeboman, bandar
+tags: rusia dalam tahun 2011, terorisme di rusia, pengeboman, bandar
 ---
 
 Pengeboman Bandar Udara Internasional Domodedovo adalah sebuah bom bunuh diri yang terjadi di terminal kedatangan internasional bandar udara tersibuk di Moskwa, Bandar Udara Internasional Domodedovo yang terletak di Distrik Domodedovsky, Oblast Moskwa, pada 24 Januari 2011.
-Pengeboman ini menyebabkan kurang lebih 37 orang meninggal Dari keseluruhan korban, 31 meninggal di tempat kejadian, 3 kemudian di rumah sakit, satu orang pada perjalanan menuju rumah sakit,, satu lagi meninggal pada 2 Februari setelah dalam kondisi koma, dan tambahan satu orang lagi meninggal setelah dalam kondisi tidak stabil pada 24 Februari.
+Pengeboman ini menyebabkan kurang lebih 37 orang meninggal Dari keseluruhan korban, 31 meninggal di tempat kejadian, 3 kemudian di rumah sakit, satu orang pada perjalanan menuju rumah sakit, satu lagi meninggal pada 2 Februari setelah dalam kondisi koma, dan tambahan satu orang lagi meninggal setelah dalam kondisi tidak stabil pada 24 Februari.
 ## Latar belakang
 Bandar Udara Internasional Domodedovo terletak di tenggara pusat Moskwa dan merupakan bandar udara terbesar di Rusia, dengan lebih dari 22 juta penumpang melaluinya sejak 2010. Bandar udara ini sering digunakan oleh para pekerja asing dan para turis. Pimpinan penyidik Rusia menyatakan bahwa pengeboman ini dilakukan oleh para teroris.
 Berdasarkan sebuah surat kabar Rusia, bom tersebut dibawa oleh dua pelaku – seorang lelaki dan seorang perempuan. Tiga rekan mereka lainnya, yang menjaga jarak dari ledakan sedang diburu.. Sumber serangan ini masih belum jelas. Pakar keamanan menduga para pelaku adalah militan Islam dari Kaukasus Utara, meskipun hal ini masih belum dikonfirmasikan. Serangan ini mungkin merupakan balasan dari beberapa operasi anti-militan, termasuk pembunuhan Pakhrudin Gadzhiyev di Dagestan pada Jumat sebelumnya. Gadzhiyev diduga merencakan serangan bunuh diri tahun lalu, surat kabar itu menyatakan.

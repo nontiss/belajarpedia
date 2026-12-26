@@ -2,7 +2,7 @@
 title: Canvas 2: Niji Iro no Sketch
 category: Manga tahun 2004
 summary: Canvas 2 ~Niji Iro no Sketch~ (Canvas2 ~虹色のスケッチ~, juga dikenal "Canvas 2" saja) adalah anime berepisode 24 bergenre romantis yang diproduksi oleh Kadokawa Shoten. Anime ini diambil dari permainan video novel visual buatan F&C FC01.
-tags: manga tahun 2004, manga tahun 2005, seri anime tahun 2005, canvas, sketch
+tags: manga tahun 2005, seri anime tahun 2005, canvas, sketch
 ---
 
 Canvas 2 ~Niji Iro no Sketch~ (Canvas2 ~虹色のスケッチ~, juga dikenal "Canvas 2" saja) adalah anime berepisode 24 bergenre romantis yang diproduksi oleh Kadokawa Shoten. Anime ini diambil dari permainan video novel visual buatan F&C FC01.

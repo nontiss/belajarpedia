@@ -2,17 +2,17 @@
 title: Miss Earth
 category: Miss Earth
 summary: Miss Earth adalah kontes kecantikan internasional yang diselenggarakan oleh Carousel Productions Inc., sebuah organisasi berbasis di Filipina, sejak 2001 dan berfokus sebagai ajang yang mempromosikan perlindungan, pelestarian, serta kesadar
-tags: miss earth, kontes kecantikan, earth
+tags: kontes kecantikan, earth
 ---
 
 Miss Earth adalah kontes kecantikan internasional yang diselenggarakan oleh Carousel Productions Inc., sebuah organisasi berbasis di Filipina, sejak 2001 dan berfokus sebagai ajang yang mempromosikan perlindungan, pelestarian, serta kesadaran lingkungan.
-Selain kepada pemenang, kontes ini juga memberikan gelar elemental kepada juara kedua hingga keempat masing-masing Miss Earth Air , Miss Earth Water , dan Miss Earth Fire .
+Selain kepada pemenang, kontes ini juga memberikan gelar elemental kepada juara kedua hingga keempat masing-masing Miss Earth Air, Miss Earth Water, dan Miss Earth Fire.
 Selama Pandemi Covid-19, kontes ini dua tahun berturut-turut digelar secara daring, salah satu kontes pertama yang melakukannya. Sejak 2022 kontes diadakan secara hibrid, sebagian kegiatan pra-kontes diadakan secara daring sebelum kontestan berangkat ke lokasi kompetisi.
-Hingga , kontes ini telah diselenggarakan sebanyak 25 kali. Pemenang edisi terkininya adalah Natálie Puškinová dari Ceko.
+Hingga, kontes ini telah diselenggarakan sebanyak 25 kali. Pemenang edisi terkininya adalah Natálie Puškinová dari Ceko.
 ## Sejarah
 Carousel Productions (CP), perusahaan milik pasangan suami istri Ramon Monzon dan Lorraine A. Schuck, merupakan pemegang lisensi sekaligus produser kontes international Miss Asia Pacific Quest (MAPQ) sejak 1992. Bagaimanapun, setelah 9 tahun, lisensi tersebut dicabut. Pada November 2000 CP resmi mengumumkan kontes baru buatannya sendiri dengan nama 'Miss Earth'.
-Ramon menyatakan Miss Earth berbeda dengan kontes kecantikan lainnya karena tidak hanya mengedepankan kecantikan, namun juga kemampuan intelektual dan kontribusi lingkungan .
-Edisi pertama Miss Earth digelar pada 28 Oktober 2001 di Quezon City, Filipina. Catharina Svensson dari Denmark dinobatkan sebagai pemenang sulung kontes ini. Pada edisi perdana ini, 42 negara berkompetisi — asalnya ada 60 negara, tetapi belasan menarik diri karena alasan keamanan setelah Serangan 11 September 2001 dan invasi Amerika Serakat terhadap Afganistan yang menimbulkan kekhawatiran Amerika Serikat juga akan menyerang ,markas Abu Sayyaf di Filipina.
+Ramon menyatakan Miss Earth berbeda dengan kontes kecantikan lainnya karena tidak hanya mengedepankan kecantikan, namun juga kemampuan intelektual dan kontribusi lingkungan.
+Edisi pertama Miss Earth digelar pada 28 Oktober 2001 di Quezon City, Filipina. Catharina Svensson dari Denmark dinobatkan sebagai pemenang sulung kontes ini. Pada edisi perdana ini, 42 negara berkompetisi — asalnya ada 60 negara, tetapi belasan menarik diri karena alasan keamanan setelah Serangan 11 September 2001 dan invasi Amerika Serakat terhadap Afganistan yang menimbulkan kekhawatiran Amerika Serikat juga akan menyerang,markas Abu Sayyaf di Filipina.
 Sejak edisi kedua pada 2002, Miss Earth sudah menjadi salah satu kontes kecantikan dengan jumlah peserta paling banyak. Dan sejak 2006, minim ada 80 negara yang bertanding setiap tahunnya.
 ## Pemenang
 ## Galeri pemenang

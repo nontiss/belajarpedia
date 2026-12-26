@@ -2,7 +2,7 @@
 title: Polikarpus
 category: Tokoh Gereja
 summary: Polikarpus dari Smirna (mati martir pada sekitar usia 87 tahun, sekitar 155–167 Masehi) adalah uskup Gereja di Smirna (sekarang di daerah Izmir di Turki) pada abad ke-2.
-tags: tokoh gereja, orang kudus, bapa gereja, polikarpus
+tags: orang kudus, bapa gereja, polikarpus
 ---
 
 Polikarpus dari Smirna (mati martir pada sekitar usia 87 tahun, sekitar 155–167 Masehi) adalah uskup Gereja di Smirna (sekarang di daerah Izmir di Turki) pada abad ke-2. Ia ditikam dan mati, setelah usaha untuk membakarnya hidup-hidup pada tiang pancang gagal. Polikarpus dikenal sebagai seorang santo oleh Gereja Katolik Roma dan Gereja Ortodoks Timur.
@@ -12,7 +12,7 @@ Kira-kira satu tahun sebelum kemartirannya, Polikarpus berkunjung ke Roma untuk 
 ## Polikarpus dan Papias
 Polikarpus adalah sahabat dari Papias (Irenaeus V.xxxii) yang termasuk "Pendengar Yohanes" yang lain, seperti interpretasi Ireneus dari kesaksian Papias dan sebuah surat Ignatius dari Antiokhia. Ignatius mengirimkan surat kepadanya dan menyebutkan namanya pada surat kepada jemaat Efesus dan Magnesia. Murid Polikarpus yang paling dikenal adalah Ireneus, yang menulis sejumlah kenangan mengenai Polikarpus dan menjadi mata rantai yang menghubungkannya dengan rasul-rasul terdahulu.
 Ireneus menceritakan bagimana dan kapan ia menjadi seorang Kristen. Ia menyatakan pada bagian awal suratnya kepada Florinus bahwa ia bertemu dan mendengarkan Polikarpus secara pribadi di Asia Kecil. Pada keterangan-keterangan selanjutnya, ia mencatat hubungan Polikarpus dengan Yohanes Sang Penginjil dan dengan orang-orang lain yang telah bertemu Yesus. Ireneus juga melaporkan bahwa Polikarpus menerima Kristus oleh ajaran para rasul sendiri, ditahbiskan menjadi seorang uskup, dan berkomunikasi dengan banyak orang yang telah bertemu dengan Yesus.
-Menjelang mati syahidnya Polikarpus, ia memberitahukan sendiri usia ketika ia mati dengan mengucapkan kalimat, "Delapan puluh enam tahun aku telah melayani Dia", yang kemudian dimengerti bahwa ia telah berusia 86 tahun pada saat itu dan telah dibaptiskan ketika masih bayi. .
+Menjelang mati syahidnya Polikarpus, ia memberitahukan sendiri usia ketika ia mati dengan mengucapkan kalimat, "Delapan puluh enam tahun aku telah melayani Dia", yang kemudian dimengerti bahwa ia telah berusia 86 tahun pada saat itu dan telah dibaptiskan ketika masih bayi..
 ## Kunjungan ke Anisetus, Uskup Roma
 Polikarpus mengunjungi Roma saat sahabatnya Syria-nya yang bernama Anicetus menjadi uskup Gereja Roma pada sekitar tahun 154-155 Masehi. Policarpus berkunjung ke Roma untuk membicarakan tentang perbedaan waktu perayaan paskah dengan jemaat Roma. Policarpus diterima dengan hormat oleh Anicetus, uskup Roma (Paus yang menjabat pada 11 Juli 155–20 April 166).
 Santo Polikarpus memperoleh persetujuan dari Anicetus bahwa jemaat-jemaat di Asia Kecil boleh meneruskan kebiasaan mereka dalam merayakan Paskah pada 14 Bulan Nisan bertepatan dengan Paskah Yahudi. Sementara itu di Barat, perayaan Paskah mengikuti Kalender Julian. Barulah sejak tahun 527, Kalender Gregorian mulai digunakan sebagai penyempurna Kalender Julian.

@@ -1,11 +1,11 @@
 ---
 title: Ahmad bin Syuaib An-Nasa'i
 category: Cendekiawan Sunni
-summary: Imam An-Nasa'i (Arabic : أحمد بن شعيب النسائي) dengan nama lengkapnya Abu Abdirrahman Ahmad bin Syuaib bin Ali bin Sinan bin Bahr Al Khurasany , terkenal dengan nama An-Nasa'i karena dinisbatkan dengan kota Nasa'i salah satu kota di Khurasa
-tags: cendekiawan sunni, perawi hadis, ulama, ahmad, syuaib
+summary: Imam An-Nasa'i (Arabic: أحمد بن شعيب النسائي) dengan nama lengkapnya Abu Abdirrahman Ahmad bin Syuaib bin Ali bin Sinan bin Bahr Al Khurasany, terkenal dengan nama An-Nasa'i karena dinisbatkan dengan kota Nasa'i salah satu kota di Khurasa
+tags: perawi hadis, ulama, ahmad, syuaib
 ---
 
-Imam An-Nasa'i (Arabic : أحمد بن شعيب النسائي) dengan nama lengkapnya Abu Abdirrahman Ahmad bin Syuaib bin Ali bin Sinan bin Bahr Al Khurasany , terkenal dengan nama An-Nasa'i karena dinisbatkan dengan kota Nasa'i salah satu kota di Khurasan. Ia dilahirkan pada tahun 215 Hijriah / 829 M, demikian menurut Adz Dzahabi dan meninggal dunia pada hari Senin tanggal 13 Shafar 303 Hijriah / 915 M di Palestina lalu dikuburkan di Baitul Maqdis.
+Imam An-Nasa'i (Arabic: أحمد بن شعيب النسائي) dengan nama lengkapnya Abu Abdirrahman Ahmad bin Syuaib bin Ali bin Sinan bin Bahr Al Khurasany, terkenal dengan nama An-Nasa'i karena dinisbatkan dengan kota Nasa'i salah satu kota di Khurasan. Ia dilahirkan pada tahun 215 Hijriah / 829 M, demikian menurut Adz Dzahabi dan meninggal dunia pada hari Senin tanggal 13 Shafar 303 Hijriah / 915 M di Palestina lalu dikuburkan di Baitul Maqdis.
 Sementara murid-murid yang setia mendengarkan fatwa-fatwa dan ceramah-ceramah dia, antara lain; Abu al-Qasim al-Thabarani (pengarang tiga buku kitab Mu jam), Abu Ja far al-Thahawi, al-Hasan bin al-Khadir al-Suyuti, Muhammad bin Muawiyah bin al-Ahmar al-Andalusi, Abu Nashr al-Dalaby, dan Abu Bakr bin Ahmad al-Sunni. Nama yang disebut terakhir, di samping sebagai murid juga tercatat sebagai “penyambung lidah” Imam al-Nasa i dalam meriwayatkan kitab Sunan al-Nasa i.
 Sudah mafhum dikalangan peminat kajian hadis dan ilmu hadis, para imam hadis merupakan sosok yang memiliki ketekunan dan keuletan yang patut diteladani. Dalam masa ketekunannya inilah, para imam hadis kerap kali menghasilkan karya tulis yang tak terhingga nilainya.
 Tidak ketinggalan pula Imam al-Nasa i. Karangan-karangan dia yang sampai kepada kita dan telah diabadikan oleh pena sejarah antara lain; al-Sunan al-Kubra, al-Sunan al-Sughra (kitab ini merupakan bentuk perampingan dari kitab al-Sunan al-Kubra), al-Khashais, Fadhail al-Shahabah, dan al-Manasik. Menurut sebuah keterangan yang diberikan oleh Imam Ibn al-Atsir al-Jazairi dalam kitabnya Jami al-Ushul, kitab ini disusun berdasarkan pandangan-pandangan fiqh mazhab Syafi i.

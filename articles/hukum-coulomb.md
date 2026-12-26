@@ -2,14 +2,14 @@
 title: Hukum Coulomb
 category: Elektrostatika
 summary: Hukum Coulomb adalah hukum yang menjelaskan hubungan di antara dua muatan listrik. Hubungan yang dibahas oleh hukum Coulomb berkaitan dengan pengaruh ukuran muatan listrik terhadap gaya yang timbul pada jarak tertentu.
-tags: elektrostatika, hukum, coulomb
+tags: hukum, coulomb
 ---
 
 Hukum Coulomb adalah hukum yang menjelaskan hubungan di antara dua muatan listrik. Hubungan yang dibahas oleh hukum Coulomb berkaitan dengan pengaruh ukuran muatan listrik terhadap gaya yang timbul pada jarak tertentu.
 Hukum ini menyatakan apabila terdapat dua buah titik muatan maka akan timbul gaya di antara keduanya, yang besarnya sebanding dengan perkalian nilai kedua muatan dan berbanding terbalik dengan kuadrat jarak antar keduanya. Interaksi antara benda-benda bermuatan (tidak hanya titik muatan) terjadi melalui gaya tak-kontak yang bekerja melampaui jarak separasi. Adapun hal lain yang perlu diperhatikan adalah bahwa arah gaya pada masing-masing muatan terletak selalu sepanjang garis yang menghubungkan kedua muatan tersebut. Gaya yang timbul dapat membuat kedua titik muatan saling tarik-menarik atau saling tolak-menolak, tergantung nilai dari masing-masing muatan. Muatan sejenis (bertanda sama) akan saling tolak-menolak, sedangkan muatan berbeda jenis akan saling tarik-menarik.
 ## Notasi vektor
 Dalam notasi vektor, hukum Coloumb dapat dituliskan sebagai
-yang dibaca sebagai gaya yang dialami oleh muatan akibat adanya muatan . Untuk gaya yang dialami oleh muatan akibat adanya muatan dituliskan dengan menukarkan indeks , atau melalui hukum ketiga Newton dapat dituliskan
+yang dibaca sebagai gaya yang dialami oleh muatan akibat adanya muatan. Untuk gaya yang dialami oleh muatan akibat adanya muatan dituliskan dengan menukarkan indeks, atau melalui hukum ketiga Newton dapat dituliskan
 - hukum Coulomb ditemukan oleh Charles Coulomb seorang ilmuan Prancis (1736-1806). Pada tahun 1785, C. Coulomb menyelidiki hubungan antar besar muatan dan jarak antara muatan dengan besar gaya listrik yang dihasilkan
 ## Sejarah
 Budaya kuno di sekitar semenanjung Mediterania telah mengetahui bahwa benda-benda tertentu, seperti batang ambar, ketika digosok dengan bulu kucing dapat menarik benda-benda ringan seperti bulu dan kertas. Thales dari Miletus membuat catatan pertama tentang listrik statis sekitar 600 SM, ketika ia menyadari bahwa gesekan dapat membuat magnet dari sepotong batang ambar.

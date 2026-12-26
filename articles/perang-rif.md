@@ -1,11 +1,11 @@
 ---
 title: Perang Rif
 category: Perang yang melibatkan Spanyol
-summary: Perang Rif , yang juga disebut Perang Maroko Kedua , meletus pada awal tahun 1920-an antara Spanyol dan Prancis melawan suku Berber di wilayah pegunungan Rif di Maroko.
-tags: perang yang melibatkan spanyol, perang yang melibatkan prancis, sejarah maroko, perang
+summary: Perang Rif, yang juga disebut Perang Maroko Kedua, meletus pada awal tahun 1920-an antara Spanyol dan Prancis melawan suku Berber di wilayah pegunungan Rif di Maroko.
+tags: perang yang melibatkan prancis, sejarah maroko, perang
 ---
 
-Perang Rif , yang juga disebut Perang Maroko Kedua , meletus pada awal tahun 1920-an antara Spanyol dan Prancis melawan suku Berber di wilayah pegunungan Rif di Maroko. Tentara Rif yang dipimpin oleh Abd al-Karim pada awalnya berhasil mengalahkan tentara Spanyol dengan menggunakan taktik gerilya dan merebut senjata-senjata Spanyol. Setelah Prancis turut campur dalam konflik ini dan tentara Spanyol dalam jumlah besar mendarat di Al Hoceima, el-Krim menyerah kepada Prancis dan dibuang. Walaupun menang, perang ini memicu kontroversi di Spanyol sehingga Jenderal Miguel Primo de Rivera melancarkan kudeta pada tahun 1923.
+Perang Rif, yang juga disebut Perang Maroko Kedua, meletus pada awal tahun 1920-an antara Spanyol dan Prancis melawan suku Berber di wilayah pegunungan Rif di Maroko. Tentara Rif yang dipimpin oleh Abd al-Karim pada awalnya berhasil mengalahkan tentara Spanyol dengan menggunakan taktik gerilya dan merebut senjata-senjata Spanyol. Setelah Prancis turut campur dalam konflik ini dan tentara Spanyol dalam jumlah besar mendarat di Al Hoceima, el-Krim menyerah kepada Prancis dan dibuang. Walaupun menang, perang ini memicu kontroversi di Spanyol sehingga Jenderal Miguel Primo de Rivera melancarkan kudeta pada tahun 1923.
 ## Tentara yang terlibat
 ## Tentara Rif
 Suku Berber memiliki kemampuan bertempur yang tangguh. Mereka dipimpin oleh Muhammad Ibn 'Abd al-Karim al-Khattabi yang cakap dalam bidang militer dan politik. Namun, tentara reguler Rif tidaklah besar.

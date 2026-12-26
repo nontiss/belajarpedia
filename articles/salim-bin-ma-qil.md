@@ -1,11 +1,11 @@
 ---
 title: Salim bin Ma'qil
 category: Kematian 632
-summary: Salim bin Ma'qil ( ; dikenal dengan nama Salim maula Abi Hudzaifah ) adalah salah satu sahabat Muhammad yang berasal dari Persia. Ia merupakan bekas budak Abu Hudzaifah bin Utbah.
-tags: kematian 632, sahabat nabi, syuhada, salim
+summary: Salim bin Ma'qil (dikenal dengan nama Salim maula Abi Hudzaifah) adalah salah satu sahabat Muhammad yang berasal dari Persia. Ia merupakan bekas budak Abu Hudzaifah bin Utbah.
+tags: sahabat nabi, syuhada, salim
 ---
 
-Salim bin Ma'qil ( ; dikenal dengan nama Salim maula Abi Hudzaifah ) adalah salah satu sahabat Muhammad yang berasal dari Persia. Ia merupakan bekas budak Abu Hudzaifah bin Utbah. Awalnya ia budak Butsaniyah binti Yu'ar, istri Abu Hudzaifah yang kemudian dimerdekakan. Ia kemudian dinikahkan dengan keponakannya, Fathimah binti al-Walid. Ia hijrah bersama Abu Hudzaifah lalu dipersaudarakan dengan Mu'adz bin Ma'ish. Ia kemudian menjadi imam solat Muhajirin di Masjid Quba, Madinah, di mana jamaahnya terdapat Abu Bakar, Abu Salamah, Zaid dan Amir bin Rabiah.
+Salim bin Ma'qil (dikenal dengan nama Salim maula Abi Hudzaifah) adalah salah satu sahabat Muhammad yang berasal dari Persia. Ia merupakan bekas budak Abu Hudzaifah bin Utbah. Awalnya ia budak Butsaniyah binti Yu'ar, istri Abu Hudzaifah yang kemudian dimerdekakan. Ia kemudian dinikahkan dengan keponakannya, Fathimah binti al-Walid. Ia hijrah bersama Abu Hudzaifah lalu dipersaudarakan dengan Mu'adz bin Ma'ish. Ia kemudian menjadi imam solat Muhajirin di Masjid Quba, Madinah, di mana jamaahnya terdapat Abu Bakar, Abu Salamah, Zaid dan Amir bin Rabiah.
 ## Nasab dan keluarga
 Salim bin Ma'qil berasal dari Persia yang termasuk orang Shabiin. Ia awalnya merupakan budak milik Abu Hudzaifah bin Utbah. Namun setelah Abu Hudzaifah bin Utbah menjadi muslim, Salim bin Ma'qil dimerdekakan untuk dijadikan sebagai anak adopsi oleh Abu Hudzaifah bin Utbah. Setelah adanya larangan anak adopsi, Salim bin Ma'qil dikenal sebagai Salim maula Abu Hudzaifah.
 Salim bin Ma'qil menikah dengan seorang wanita dari suku Quraisy yang bernama Fathimah bin Al-Walid bin Utbah. Pernikahan Salim bin Ma'qil diselenggarakan atas permintaan dari Abu Hudzaifah bin Utbah. Fathimah merupakan putri dari al-Walid bin Utbah yang merupakan saudara laki-laki dari Abu Hudzaifah.

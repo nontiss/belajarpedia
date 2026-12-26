@@ -1,11 +1,11 @@
 ---
 title: Bengawan Solo
 category: Kota Surakarta
-summary: Bengawan Solo ( ) adalah sungai terpanjang di pulau Jawa di Indonesia yang mengalirkan air dari daerah aliran sungai (DAS) seluas ±16,100 km 2 , mulai dari Pegunungan Sewu di sebelah barat-selatan Surakarta ke laut Jawa di utara Surabaya me
-tags: kota surakarta, sungai di jawa tengah, sungai di jawa timur, bengawan
+summary: Bengawan Solo adalah sungai terpanjang di pulau Jawa di Indonesia yang mengalirkan air dari daerah aliran sungai (DAS) seluas ±16,100 km 2, mulai dari Pegunungan Sewu di sebelah barat-selatan Surakarta ke laut Jawa di utara Surabaya me
+tags: sungai di jawa tengah, sungai di jawa timur, bengawan
 ---
 
-Bengawan Solo ( ) adalah sungai terpanjang di pulau Jawa di Indonesia yang mengalirkan air dari daerah aliran sungai (DAS) seluas ±16,100 km 2 , mulai dari Pegunungan Sewu di sebelah barat-selatan Surakarta ke laut Jawa di utara Surabaya melalui alur sepanjang ±600 km (370 mil).
+Bengawan Solo adalah sungai terpanjang di pulau Jawa di Indonesia yang mengalirkan air dari daerah aliran sungai (DAS) seluas ±16,100 km 2, mulai dari Pegunungan Sewu di sebelah barat-selatan Surakarta ke laut Jawa di utara Surabaya melalui alur sepanjang ±600 km (370 mil).
 Terlepas dari pentingnya sebagai jalur air bagi penduduk dan lahan pertanian di bagian timur dan utara pulau Jawa, alur sungai ini juga terkenal di kalangan paleoantropologi. Banyak penemuan sisa-sisa hominid awal (berasal dari 100,00 hingga 1,5 juta tahun yang lalu) telah dilakukan di beberapa situs di lembahnya, terutama di Sangiran, termasuk fosil manusia purba pertama yang ditemukan di luar Eropa, yang disebut dengan tengkorak Manusia Jawa.
 Bengawan Solo menjadi lokasi jatuhnya pesawat Garuda Indonesia Penerbangan 421 pada tanggal 16 Januari 2002.
 ## Geografi

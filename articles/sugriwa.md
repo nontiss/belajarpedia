@@ -1,12 +1,12 @@
 ---
 title: Sugriwa
 category: Tokoh Ramayana
-summary: Sugriwa adalah seorang tokoh protagonis dalam wiracarita Ramayana . Ia adalah seorang raja kera dan merupakan seekor wanara. Ia tinggal di Kerajaan Kiskenda bersama kakaknya yang bernama Subali.
-tags: tokoh ramayana, sugriwa
+summary: Sugriwa adalah seorang tokoh protagonis dalam wiracarita Ramayana. Ia adalah seorang raja kera dan merupakan seekor wanara. Ia tinggal di Kerajaan Kiskenda bersama kakaknya yang bernama Subali.
+tags: sugriwa
 ---
 
-Sugriwa adalah seorang tokoh protagonis dalam wiracarita Ramayana . Ia adalah seorang raja kera dan merupakan seekor wanara. Ia tinggal di Kerajaan Kiskenda bersama kakaknya yang bernama Subali. Ia adalah teman Sri Rama dan membantunya memerangi Rahwana untuk menyelamatkan Sita.
-Nama Sugriwa dalam bahasa Sanskerta ( Sugrīva ) artinya adalah "leher yang tampan".
+Sugriwa adalah seorang tokoh protagonis dalam wiracarita Ramayana. Ia adalah seorang raja kera dan merupakan seekor wanara. Ia tinggal di Kerajaan Kiskenda bersama kakaknya yang bernama Subali. Ia adalah teman Sri Rama dan membantunya memerangi Rahwana untuk menyelamatkan Sita.
+Nama Sugriwa dalam bahasa Sanskerta (Sugrīva) artinya adalah "leher yang tampan".
 ## Perebutan kekuasaan
 Pada suatu ketika, rakshasa bernama Mayawi datang ke Kiskenda untuk menantang berkelahi dengan Subali. Subali yang tidak pernah menolak jika ditantang berkelahi menyerang Mayawi dan diikuti oleh Sugriwa. Melihat lawannya ada dua orang, raksasa tersebut lari ke sebuah gua besar. Subali mengikuti raksasa tersebut dan menyuruh Sugriwa menunggu di luar. Beberapa lama kemudian, Sugriwa mendengar suara teriakan diiringi dengan darah segar yang mengalir keluar. Karena mengira bahwa Subali telah tewas, Sugriwa menutup gua tersebut dengan batu yang sangat besar agar sang raksasa tidak bisa keluar. Kemudian Sugriwa kembali ke Kiskenda dan didesak untuk menjadi raja karena Subali telah dianggap tewas.
 Saat Sugriwa menikmati masa-masa kekuasaannya, Subali datang dan marah besar karena Sugriwa telah mengurungnya di dalam gua. Merasa bahwa ia dikhianati, Subali mengusir Sugriwa jauh-jauh dan merebut istrinya pula. Sugriwa dengan rendah hati minta ma'af kepada Subali, tetapi permohonan ma’afnya tidak diterima Subali. Akhirnya Subali menjadi raja Kiskenda sedangkan Sugriwa beserta pengikutnya yang setia bersembunyi di sebuah daerah yang dekat dengan asrama Resi Matanga, di mana Subali tidak akan berani untuk menginjakkan kakinya di daerah itu.

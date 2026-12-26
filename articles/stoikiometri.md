@@ -1,15 +1,15 @@
 ---
 title: Stoikiometri
 category: Stoikiometri
-summary: Dalam ilmu kimia, stoikiometri ( ) adalah ilmu yang mempelajari dan menghitung hubungan kuantitatif dari reaktan dan produk dalam reaksi kimia (persamaan kimia).
-tags: stoikiometri, kimia
+summary: Dalam ilmu kimia, stoikiometri adalah ilmu yang mempelajari dan menghitung hubungan kuantitatif dari reaktan dan produk dalam reaksi kimia (persamaan kimia).
+tags: kimia
 ---
 
-Dalam ilmu kimia, stoikiometri ( ) adalah ilmu yang mempelajari dan menghitung hubungan kuantitatif dari reaktan dan produk dalam reaksi kimia (persamaan kimia). Kata ini berasal dari bahasa Yunani kuno stoicheion "elemen" dan metron "pengukuran. Dalam bahasa Yunani patristik, kata Stoichiometria digunakan Nikephoros untuk merujuk pada jumlah baris dari Perjanjian Baru kanonik dan beberapa Apokrifa.
+Dalam ilmu kimia, stoikiometri adalah ilmu yang mempelajari dan menghitung hubungan kuantitatif dari reaktan dan produk dalam reaksi kimia (persamaan kimia). Kata ini berasal dari bahasa Yunani kuno stoicheion "elemen" dan metron "pengukuran. Dalam bahasa Yunani patristik, kata Stoichiometria digunakan Nikephoros untuk merujuk pada jumlah baris dari Perjanjian Baru kanonik dan beberapa Apokrifa.
 Stoikiometri didasarkan pada hukum-hukum dasar kimia, yaitu hukum kekekalan massa, hukum perbandingan tetap, dan hukum perbandingan berganda. Stoikiometri diilustrasikan melalui gambar berikut, dengan persamaan reaksi setara:
-- + 2 → + 2 .
-Di sini, satu molekul metana bereaksi dengan dua molekul gas oksigen untuk menghasilkan satu molekul karbon dioksida dan dua molekul air. Persamaan kimia khusus ini adalah contoh pembakaran sempurna. Stoikiometri mengukur hubungan kuantitatif ini, dan digunakan untuk menentukan jumlah produk dan reaktan yang diproduksi atau dibutuhkan dalam reaksi yang diberikan. Menggambarkan hubungan kuantitatif antara zat-zat ketika mereka berpartisipasi dalam reaksi kimia dikenal sebagai stoikiometri reaksi . Dalam contoh di atas, stoikiometri reaksi mengukur hubungan antara metana dan oksigen ketika mereka bereaksi membentuk karbon dioksida dan air.
-Karena hubungan mol yang diketahui dengan massa atom, rasio yang diperoleh dengan stoikiometri dapat digunakan untuk menentukan jumlah massa dalam suatu reaksi yang dijelaskan oleh persamaan yang setimbang. Hal ini disebut sebagai stoikiometri komposisi .
+- + 2 → + 2.
+Di sini, satu molekul metana bereaksi dengan dua molekul gas oksigen untuk menghasilkan satu molekul karbon dioksida dan dua molekul air. Persamaan kimia khusus ini adalah contoh pembakaran sempurna. Stoikiometri mengukur hubungan kuantitatif ini, dan digunakan untuk menentukan jumlah produk dan reaktan yang diproduksi atau dibutuhkan dalam reaksi yang diberikan. Menggambarkan hubungan kuantitatif antara zat-zat ketika mereka berpartisipasi dalam reaksi kimia dikenal sebagai stoikiometri reaksi. Dalam contoh di atas, stoikiometri reaksi mengukur hubungan antara metana dan oksigen ketika mereka bereaksi membentuk karbon dioksida dan air.
+Karena hubungan mol yang diketahui dengan massa atom, rasio yang diperoleh dengan stoikiometri dapat digunakan untuk menentukan jumlah massa dalam suatu reaksi yang dijelaskan oleh persamaan yang setimbang. Hal ini disebut sebagai stoikiometri komposisi.
 Stoikiometri gas berkaitan dengan reaksi yang melibatkan gas, di mana gas berada pada suhu, tekanan, dan volume yang diketahui dan dapat dianggap gas ideal. Untuk gas, rasio volume idealnya sama dengan hukum gas ideal, tetapi rasio massa dari reaksi tunggal harus dihitung dari massa molekul dari reaktan dan produk. Dalam praktiknya, karena keberadaan isotop, massa molar digunakan sebagai gantinya ketika menghitung rasio massa.
 ## Definisi
 Suatu jumlah stoikiometris atau rasio stoikiometris dari suatu pereaksi adalah jumlah atau rasio optimal di mana, dengan asumsi bahwa reaksi berlangsung sampai selesai:

@@ -2,7 +2,7 @@
 title: Ayam Taliwang
 category: Hidangan Nusa Tenggara Barat
 summary: Ayam Taliwang adalah makanan khas yang berasal dari Taliwang, Sumbawa Barat, Nusa Tenggara Barat. Makanan ini berbahan dasar daging ayam.
-tags: hidangan nusa tenggara barat, warisan budaya takbenda indonesia, hidangan daging ayam, taliwang
+tags: warisan budaya takbenda indonesia, hidangan daging ayam, taliwang
 ---
 
 Ayam Taliwang adalah makanan khas yang berasal dari Taliwang, Sumbawa Barat, Nusa Tenggara Barat. Makanan ini berbahan dasar daging ayam. Daging ayam yang disajikan berasal dari ayam kampung muda yang dibakar atau digoreng kemudian dibumbui dengan semacam saus yang bahannya antara lain cabai merah kering, bawang merah, bawang putih, tomat, terasi goreng, kencur, gula merah, dan garam. Makanan ini biasanya disajikan bersama makanan khas Lombok yang lain, misalnya plecing kangkung.

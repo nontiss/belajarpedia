@@ -1,11 +1,11 @@
 ---
 title: Ma Ying-jeou
 category: Presiden Republik Tiongkok
-summary: Ma Ying-jeou (Hanzi: 馬英九, Pinyin: Ma Yingjiu, Minnan: Ma Engkiu; ) adalah mantan Presiden Republik Tiongkok (Taiwan) sejak 20 Mei 2008 sampai 20 Mei 2016, mantan menteri kehakiman, mantan Wali kota Taipei, dan mantan ketua Kuomintang (KMT)
-tags: presiden republik tiongkok, wali kota taipei, marga ma
+summary: Ma Ying-jeou (Hanzi: 馬英九, Pinyin: Ma Yingjiu, Minnan: Ma Engkiu) adalah mantan Presiden Republik Tiongkok (Taiwan) sejak 20 Mei 2008 sampai 20 Mei 2016, mantan menteri kehakiman, mantan Wali kota Taipei, dan mantan ketua Kuomintang (KMT)
+tags: wali kota taipei, marga ma
 ---
 
-Ma Ying-jeou (Hanzi: 馬英九, Pinyin: Ma Yingjiu, Minnan: Ma Engkiu; ) adalah mantan Presiden Republik Tiongkok (Taiwan) sejak 20 Mei 2008 sampai 20 Mei 2016, mantan menteri kehakiman, mantan Wali kota Taipei, dan mantan ketua Kuomintang (KMT) pada periode 2005-2007.
+Ma Ying-jeou (Hanzi: 馬英九, Pinyin: Ma Yingjiu, Minnan: Ma Engkiu) adalah mantan Presiden Republik Tiongkok (Taiwan) sejak 20 Mei 2008 sampai 20 Mei 2016, mantan menteri kehakiman, mantan Wali kota Taipei, dan mantan ketua Kuomintang (KMT) pada periode 2005-2007.
 Jabatannya sebagai presiden digantikan oleh Tsai Ing-wen yang juga merupakan presiden wanita pertama di negara itu.
 ## Biografi singkat
 Ma masih merupakan keturunan dari Ma Yuan, seorang tokoh Dinasti Han. Leluhurnya berasal dari Kabupaten Xiangtan, Hunan. Ia lahir di Rumah Sakit Kwong Wah di Kowloon, Hong Kong. Ia merupakan anak keempat dan satu-satunya laki-laki dari lima bersaudara. Ma masih berumur setahun sewaktu ikut pindah bersama keluarganya ke Taiwan.

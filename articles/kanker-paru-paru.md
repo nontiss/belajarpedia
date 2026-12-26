@@ -2,7 +2,7 @@
 title: Kanker paru-paru
 category: Kanker paru-paru
 summary: Kanker paru-paru merupakan penyakit dengan ciri khas adanya pertumbuhan sel yang tidak terkontrol pada jaringan paru-paru.
-tags: kanker paru-paru, kanker
+tags: kanker
 ---
 
 Kanker paru-paru merupakan penyakit dengan ciri khas adanya pertumbuhan sel yang tidak terkontrol pada jaringan paru-paru. Bila tidak dirawat, pertumbuhan sel ini dapat menyebar ke luar dari paru-paru melalui suatu proses yang disebut metastasis ke jaringan yang terdekat atau bagian tubuh yang lainnya. Sebagian besar kanker yang mulai di paru-paru, yang dikenal sebagai kanker paru primer, adalah karsinoma yang berasal dari sel epitelium. Jenis kanker paru yang utama adalah SCLC (kanker paru sel kecil), atau disebut juga kanker sel gandum, dan NSCLC (kanker paru non-sel-kecil). Gejala paling umum adalah batuk (termasuk batuk darah), berat badan turun dan sesak napas.
@@ -10,13 +10,13 @@ Penyebab paling umum kanker paru adalah paparan dalam jangka waktu yang lama ter
 ## Merokok
 Merokok, khususnya sigaret, secara umum merupakan penyumbang utama kanker paru. Eropa, Inggris, dan Australia Mereka yang hidup dengan perokok memiliki risiko yang lebih tinggi sebesar 20–30% sedangkan mereka yang bekerja pada lingkungan perokok mempunyai risiko 16–19% lebih tinggi. Penelitian asap aliran sisi menunjukkan bahwa hal ini lebih berbahaya dari merokok langsung. Tingkat gas radon bervariasi tergantung pada lokasi dan komposisi tanah dan batuan di bawahnya. Sebagai contoh, di wilayah seperti Cornwall di Inggris (yang mengandung granit sebagai substrata), gas radon merupakan masalah utama, dan bangunan harus memiliki ventilasi aktif dengan kipas untuk menurunkan konsentrasi gas radon. United States Environmental Protection Agency (EPA) memperkirakan satu dari 15 rumah di AS memiliki tingkat radon lebih tinggi dari tingkat rekomendasi 4 picocurie per liter (pCi/l) (148 Bq/m3).
 ## Polusi udara
-Polusi udara di luar rumah hanya memberikan efek yang kecil dalam meningkatkan risiko kanker paru. Bahan partikulat atmosfer (PM 2.5 ) halus dan aerosol sulfat, yang berasal dari pelepasan asap kendaraan bermotor di jalanan, dihubungkan sedikit meningkatkan risiko. Untuk nitrogen dioksida, kenaikan bertahan hingga 10 bagian per miliar meningkatkan risiko kanker paru hingga 14%. Polusi udara luar diperkirakan bertanggung jawab terhadap 1–2% kejadian kanker paru. Wanita yang terpapar asap pembakaran batubara memiliki risiko dua kali lebih tinggi dan sejumlah produk sampingan dari pembakaran tanaman organik diketahui atau dicurigai bersifat karsinogen.
+Polusi udara di luar rumah hanya memberikan efek yang kecil dalam meningkatkan risiko kanker paru. Bahan partikulat atmosfer (PM 2.5) halus dan aerosol sulfat, yang berasal dari pelepasan asap kendaraan bermotor di jalanan, dihubungkan sedikit meningkatkan risiko. Untuk nitrogen dioksida, kenaikan bertahan hingga 10 bagian per miliar meningkatkan risiko kanker paru hingga 14%. Polusi udara luar diperkirakan bertanggung jawab terhadap 1–2% kejadian kanker paru. Wanita yang terpapar asap pembakaran batubara memiliki risiko dua kali lebih tinggi dan sejumlah produk sampingan dari pembakaran tanaman organik diketahui atau dicurigai bersifat karsinogen.
 ## Genetik
 Diperkirakan bahwa 8 hingga 14% dari kanker paru disebabkan oleh faktor diturunkan. Pada orang dengan saudara yang terkena kanker paru, risiko meningkat hingga 2.4 kali. Hal ini disebabkan oleh adanya kombinasi gen.
 ## Penyebab lain
 Sejumlah zat, pekerjaan, dan paparan lingkungan lain juga dihubungkan dengan kanker paru. Badan Penelitian Kanker Internasional (IARC) menyatakan ada "bukti yang cukup" untuk menunjukkan bahwa sejumlah hal berikut karsinogenik untuk paru-paru:
 - Sejumlah jenis logam (produk aluminium, kadmium dan senyawa kadmium, senyawa kromium(VI), berilium dan senyawa berilium, peleburan besi dan baja, senyawa nikel, arsenik dan senyawa arsenik inorganik, tambang hematit bawah tanah)
-- Sejumlah produk pembakaran (pembakaran tidak sempurna), arang batu (emisi dalam ruangan dari pembakaran arang batu rumah tangga), gasifikasi batu bara, aspal, produk kokas, jelaga, gas buang mesin disel)
+- Sejumlah produk pembakaran (pembakaran tidak sempurna), arang batu (emisi dalam ruangan dari pembakaran arang batu rumah tangga), gasifikasi batu bara, aspal, produk kokas, jelaga, gas buang mesin disel
 - Radiasi ionisasi (radiasi sinar-X, radon-222 dan produk peluruhannya, radiasi gamma, plutonium)
 - Sejumlah gas beracun (metil eter (kadar teknis), Bis-(klorometil) eter, sulfur mustard, MOPP (campuran vinkristina-prednison-nitrogen mustard-procarbazin), uap pengecatan)
 - Produk karet dan kristalin debu silika

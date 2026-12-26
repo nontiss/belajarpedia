@@ -1,11 +1,11 @@
 ---
 title: Saleh
 category: Tokoh yang disebutkan dalam Al-Qur'an
-summary: Saleh ( ) adalah seorang tokoh dalam Al-Qur'an, yakni seorang rasul yang diutus pada kaum Tsamūd. Shaleh dikaruniai mukjizat berupa unta betina yang keluar dari batu sebagai bekal dalam berdakwah.
-tags: tokoh yang disebutkan dalam al-qur'an, rasul, saleh
+summary: Saleh adalah seorang tokoh dalam Al-Qur'an, yakni seorang rasul yang diutus pada kaum Tsamūd. Shaleh dikaruniai mukjizat berupa unta betina yang keluar dari batu sebagai bekal dalam berdakwah.
+tags: rasul, saleh
 ---
 
-Saleh ( ) adalah seorang tokoh dalam Al-Qur'an, yakni seorang rasul yang diutus pada kaum Tsamūd. Shaleh dikaruniai mukjizat berupa unta betina yang keluar dari batu sebagai bekal dalam berdakwah. Sebagaimana para nabi lain dalam Al-Qur'an, kisah Shaleh juga sangat menekankan pesan keesaan Allah.
+Saleh adalah seorang tokoh dalam Al-Qur'an, yakni seorang rasul yang diutus pada kaum Tsamūd. Shaleh dikaruniai mukjizat berupa unta betina yang keluar dari batu sebagai bekal dalam berdakwah. Sebagaimana para nabi lain dalam Al-Qur'an, kisah Shaleh juga sangat menekankan pesan keesaan Allah.
 ## Ayat
 ## Kisah
 Nama Shaleh disebutkan sembilan kali dalam Al-Qur'an. Kisahnya dan/atau kaum Tsamud disebutkan dalam surah Al-A'raf (7): 73-79, Hud (11): 61-68, Al-Hijr (15): 80-84, Al-Isra' (17): 59, Asy-Syu'ara' (26): 141-159, An-Naml (27): 45-53, Fushshilat (41): 17-18, Al-Qamar (54): 23-32, dan Asy-Syams (91): 11-15.
@@ -37,8 +37,8 @@ Shaleh dan kaum Tsamud yang beriman selamat dari kejadian tersebut. Al-Qur'an se
 Shaleh termasuk salah satu nabi dan rasul dalam Islam. Sebagaimana para rasul yang lain, Shaleh menyerukan agar kaumnya mengesakan Allah dan meninggalkan berbagai sesembahan yang lain. Dia juga merupakan satu dari empat nabi yang berasal dari bangsa Arab.
 Dalam agama Baha'i, Shaleh dipandang sebagai orang suci. Keberadaan Shaleh tidak terdapat dalam Tanakh (kitab suci Yahudi) maupun Alkitab (kitab suci Kristen).
 ## Kaum Tsamud
-Kaum Tsamud adalah salah satu peradaban kuno atau sebuah konfederasi suku di wilayah barat laut jazirah Arab yang disebutkan dalam sumber-sumber Asyur pada masa Sargon II. Nama suku tersebut terus muncul dalam dokumen tertulis hingga abad keempat M, tetapi pada abad keenam mereka dianggap sebagai kelompok yang telah lama menghilang. Mereka adalah keturunan Tsamud, yang dikatakan merupakan cicit Sam/Sem, salah satu putra Nuh yang selamat dari banjir besar. Mereka tinggal di Al-Hijr (ٱلْحِجْر) atau Hegra (Ἔγρα) dalam sumber Yunani kuno. Tempat tersebut terletak di kawasan pegunungan di semenanjung Arab bagian utara, antara Hijaz dan Tabuk. Tempat tersebut kemudian dinamai Madain Shaleh ( ) yang bermakna "Kota Shaleh."
+Kaum Tsamud adalah salah satu peradaban kuno atau sebuah konfederasi suku di wilayah barat laut jazirah Arab yang disebutkan dalam sumber-sumber Asyur pada masa Sargon II. Nama suku tersebut terus muncul dalam dokumen tertulis hingga abad keempat M, tetapi pada abad keenam mereka dianggap sebagai kelompok yang telah lama menghilang. Mereka adalah keturunan Tsamud, yang dikatakan merupakan cicit Sam/Sem, salah satu putra Nuh yang selamat dari banjir besar. Mereka tinggal di Al-Hijr (ٱلْحِجْر) atau Hegra (Ἔγρα) dalam sumber Yunani kuno. Tempat tersebut terletak di kawasan pegunungan di semenanjung Arab bagian utara, antara Hijaz dan Tabuk. Tempat tersebut kemudian dinamai Madain Shaleh yang bermakna "Kota Shaleh."
 Ada beberapa bukti bahwa, sebagaimana kaum 'Ad, kaum Tsamud juga berasal dari semenanjung Arab selatan, tetapi kemudian mereka berpindah ke utara. Setelah lenyapnya kaum Tsamud yang asli, Robert Hoyland berpendapat bahwa nama mereka kemudian digunakan oleh kelompok-kelompok baru lainnya yang mendiami wilayah tersebut. Sisa-sisa arkeologis Madain Shaleh sering dibandingkan dengan Petra, ibukota Nabath yang terletak 500 km (310 mil) barat laut Madain Shaleh.
-Menurut Al-Quran, kota tempat Saleh dikirim disebut bernama Al-Hijr, yang sesuai dengan kota Hegra di Nabatea. Kota ini menjadi terkenal sekitar abad pertama Masehi sebagai situs penting dalam perdagangan kafilah regional. Berdekatan dengan kota, ada makam batu besar berhias yang digunakan oleh anggota berbagai kelompok agama. Situs ini telah disebut sebagai Mada'in Salih sejak era nabi Muhammad; dinamai menurut nama pendahulunya Salih .
+Menurut Al-Quran, kota tempat Saleh dikirim disebut bernama Al-Hijr, yang sesuai dengan kota Hegra di Nabatea. Kota ini menjadi terkenal sekitar abad pertama Masehi sebagai situs penting dalam perdagangan kafilah regional. Berdekatan dengan kota, ada makam batu besar berhias yang digunakan oleh anggota berbagai kelompok agama. Situs ini telah disebut sebagai Mada'in Salih sejak era nabi Muhammad; dinamai menurut nama pendahulunya Salih.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Saleh

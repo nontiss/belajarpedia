@@ -1,14 +1,14 @@
 ---
 title: Xuanzang
 category: Tokoh Dinasti Tang
-summary: Xuanzang ( ) adalah seorang Bhikkhu Buddha yang berasal dari Tiongkok, pelajar, pelancong, dan penerjemah yang memberikan pengaruh terhadap interaksi antara tiongkok dan India di awal dinasti Tang.
-tags: tokoh dinasti tang, marga chen, biksu tiongkok, xuanzang
+summary: Xuanzang adalah seorang Bhikkhu Buddha yang berasal dari Tiongkok, pelajar, pelancong, dan penerjemah yang memberikan pengaruh terhadap interaksi antara tiongkok dan India di awal dinasti Tang.
+tags: marga chen, biksu tiongkok, xuanzang
 ---
 
-Xuanzang ( ) adalah seorang Bhikkhu Buddha yang berasal dari Tiongkok, pelajar, pelancong, dan penerjemah yang memberikan pengaruh terhadap interaksi antara tiongkok dan India di awal dinasti Tang.
+Xuanzang adalah seorang Bhikkhu Buddha yang berasal dari Tiongkok, pelajar, pelancong, dan penerjemah yang memberikan pengaruh terhadap interaksi antara tiongkok dan India di awal dinasti Tang.
 Xuanzang lahir dekat Luoyang, Henan tahun 602 sebagai Chén Huī atau Chén Yī (陳 褘) dan meninggal tanggal 5 Februari 664 di Yu Hua Gong(玉華宮). Ia terkenal dengan perjalanan tujuh belas tahunnya ke India, yang mana dia berguru kepada beberapa guru besar, terutama di Nalanda. Ketika kembali ke Tiongkok, dia membawakan 657 teks dalam bahasa Sanskerta. Dengan dukungan kaisar, dia melakukan penerjemahan teks tersebut di Chang'an (sekarang Xi'an), menarik banyak murid dan kolaborator dari seluruh Asia Timur. Ia dikenal jasanya atas penerjemahan 1.330 skripsi ke dalam Bahasa Mandarin.
 ## Nama
-Xuanzang juga dikenal dengan nama Táng-sānzàng (唐三藏) dalam Bahasa Mandarin; dalam Bahasa Hokkian sebagai Tông-sam-cōng ; dalam Bahasa Kanton sebagai Tong Sam Jong and Bahasa Vietnam sebagai Đường Tam Tạng . Romanisasi lainnya yang agak jarang adalah Hhuen Kwan, Hiouen Thsang, Hiuen Tsiang, Hsien-tsang, Hsuan Chwang, Hsuan Tsiang, Hwen Thsang, Xuan Cang, Xuan Zang, Shuen Shang, Yuan Chang, Yuan Chwang, and Yuen Chwang . Dalam Bahasa Jepang, dia dikenal sebagai Genjō , atau Genjō-sanzō (Xuanzang-sanzang). Dalam Bahasa Vietnam, dia dikenal sebagai Đường Tăng (Bhikkhu Buddha Tang), Đường Tam Tạng (Bhikkhu "Tiga koleksi Tang"), Huyền Trang (nama Vietnam untuk Xuanzang )
+Xuanzang juga dikenal dengan nama Táng-sānzàng (唐三藏) dalam Bahasa Mandarin; dalam Bahasa Hokkian sebagai Tông-sam-cōng; dalam Bahasa Kanton sebagai Tong Sam Jong and Bahasa Vietnam sebagai Đường Tam Tạng. Romanisasi lainnya yang agak jarang adalah Hhuen Kwan, Hiouen Thsang, Hiuen Tsiang, Hsien-tsang, Hsuan Chwang, Hsuan Tsiang, Hwen Thsang, Xuan Cang, Xuan Zang, Shuen Shang, Yuan Chang, Yuan Chwang, and Yuen Chwang. Dalam Bahasa Jepang, dia dikenal sebagai Genjō, atau Genjō-sanzō (Xuanzang-sanzang). Dalam Bahasa Vietnam, dia dikenal sebagai Đường Tăng (Bhikkhu Buddha Tang), Đường Tam Tạng (Bhikkhu "Tiga koleksi Tang"), Huyền Trang (nama Vietnam untuk Xuanzang)
 Sānzàng (三藏) adalah sebuatan bahasa Mandarin untuk Tripitaka.
 ## Kehidupan awal
 Xuanzang, yang dengan nama Chen Hui sewaktu dilahirkan, lahir di sebuah keluarga yang menjunjung tinggi pendidikan. Ia merupakan yang terkecil dari empat bersaudara. Kakek buyutnya adalah seorang pejabat, dan kakeknya ditunjuk sebagai profesor di perguruan tinggi kerajaan di ibu kota. Ayahnya adalah seorang penganut Kong Hu Cu yang melepaskan semua jabatan untuk melepaskan diri dari konflik politik di Tiongkok pada saat itu. Menurut biografi tradisional, Xuanzang menunjukkan intelejensi yang kuat. Bersama dengan saudaranya, dia menerima pendidikan dari ayahnya, yang memberikan pelajaran tentang literatur-literatur klasik dan beberapa ajaran Kong Hu Cu.
@@ -31,7 +31,7 @@ Tahun 637, Xuanzang meninggalkan Lumbini ke Kusinagara, tempat Sang Buddha menin
 Xuanzang dikenal luas atas usahanya menerjemahkan teks Agama Buddha ke Bahasa Mandarin. Ia juga mendirikan sekolah Agama Buddha Faxiang yang walaupun tidak bertahan lama, tetapi memberikan pengaruh yang besar. Selain itu, dia juga diketahui mencatat kejadian-kejadian penting yang terjadi di kerajaan India utara, Harsha.
 Tahun 646, atas permintaan kaisar, Xuanzang menyelesaikan bukunya yang berjudul Perjalanan ke Barat di Dinasti Tang
 (大唐西域記), yang menjadi sumber utama sejarah abad pertengahan Asia Tengah dan India. Buku ini pertama kali diterjemahkan ke dalam Bahasa Prancis oleh Stanislas Julien tahun 1857. Adapun buku biografi mengenai Xuanzang yang ditulis oleh bhikkhu Huili (慧立). Kedua buku tersebut pertama kali diterjemahkan ke dalam Bahasa Inggris oleh Samuel Beal, pada tahun 1884 dan 1911.
-Perjalanan Xuanzang melalui Jalur Sutra dan legenda yang bermunculan, menginspirasikan novel Perjalanan ke Barat , salah satu dari mahakarya klasik literatur Tiongkok. Tokoh Xuanzang di dalam novel adalah reinkarnasi dari seorang murid Sang Buddha, dan dilindungi oleh tiga murid sakti. Salah satunya adalah Sun Wukong, karakter yang populer di kebudayaan Tiongkok.
+Perjalanan Xuanzang melalui Jalur Sutra dan legenda yang bermunculan, menginspirasikan novel Perjalanan ke Barat, salah satu dari mahakarya klasik literatur Tiongkok. Tokoh Xuanzang di dalam novel adalah reinkarnasi dari seorang murid Sang Buddha, dan dilindungi oleh tiga murid sakti. Salah satunya adalah Sun Wukong, karakter yang populer di kebudayaan Tiongkok.
 Pada zaman Dinasti Yuan, terdapat sebuah opera oleh Wu Changling (吳昌齡) yang menceritakan perjalanan Xuanzang mengambil kitab suci.
 ## Liat pula
 - Jalur Sutra

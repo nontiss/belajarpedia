@@ -2,7 +2,7 @@
 title: Forum Budaya Tionghua dan Sejarah Tiongkok
 category: Budaya Tionghoa Indonesia
 summary: Forum Budaya Tionghua dan Sejarah Tiongkok adalah sebuah forum diskusi daring yang berbasis di Yahoo! Groups. Pertama dibentuk pada 29 Oktober 2003.
-tags: budaya tionghoa indonesia, forum internet, forum, budaya, tionghua
+tags: forum internet, forum, budaya, tionghua
 ---
 
 Forum Budaya Tionghua dan Sejarah Tiongkok adalah sebuah forum diskusi daring yang berbasis di Yahoo! Groups. Pertama dibentuk pada 29 Oktober 2003. Saat ini, jumlah anggota keseluruhan forum sekitar 11 ribu dari berbagai bentuk forum, seperti milis, situs, dan halaman penggemar dan grup diskusi Facebook.

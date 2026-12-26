@@ -1,14 +1,14 @@
 ---
 title: Al-Musta'shim
 category: Khalifah Abbasiyah
-summary: Al-Musta'shim Billah ( ) bergelar Abu Ahmad dan bernama lengkap Abdullah bin al-Mustanshir Billah (lahir 1213 - 20 Februari 1258) adalah khalifah terakhir Bani Abbasiyah di Baghdad; dia berkuasa dari 1242 hingga 1258.
-tags: khalifah abbasiyah, tokoh yang dibunuh, musta
+summary: Al-Musta'shim Billah bergelar Abu Ahmad dan bernama lengkap Abdullah bin al-Mustanshir Billah (lahir 1213 - 20 Februari 1258) adalah khalifah terakhir Bani Abbasiyah di Baghdad; dia berkuasa dari 1242 hingga 1258.
+tags: tokoh yang dibunuh, musta
 ---
 
-Al-Musta'shim Billah ( ) bergelar Abu Ahmad dan bernama lengkap Abdullah bin al-Mustanshir Billah (lahir 1213 - 20 Februari 1258) adalah khalifah terakhir Bani Abbasiyah di Baghdad; dia berkuasa dari 1242 hingga 1258. Lalu kekuasaaan pindah dari Baghdad ke Kairo Mesir 1261, estafet kekhilafahan Bani Abbasiyaah dipimpin oleh Khalifah Al-Mustanshir II.
+Al-Musta'shim Billah bergelar Abu Ahmad dan bernama lengkap Abdullah bin al-Mustanshir Billah (lahir 1213 - 20 Februari 1258) adalah khalifah terakhir Bani Abbasiyah di Baghdad; dia berkuasa dari 1242 hingga 1258. Lalu kekuasaaan pindah dari Baghdad ke Kairo Mesir 1261, estafet kekhilafahan Bani Abbasiyaah dipimpin oleh Khalifah Al-Mustanshir II.
 Dilahirkan pada tahun 609 H / 1213, beribukan seorang mantan budak yang bernama Hajar. Dilantik sebagai khalifah setelah kematian ayahnya. Diriwayatkan ia merupakan sosok yang pemurah, penyabar, batinnya sehat dan agamanya baik. Pada masanya, wilayah Kedaulatan Islam sedang terancam penyerbuan bangsa Mongol, bahkan beberapa wilayah Kedaulatan Islam telah jatuh ketangan Bangsa Mongol. Sementara di Andalusia, wilayah kedaulatan Islam sudah menyempit, sehingga akhirnya tinggal Granada saja yang tersisa. Sementara pertikaian yang melanda Kesultanan Ayubiyah turut memperlemah Kedaulatan Islam.
 Dalam keadaan seperti itu, Khalifah Al Mutashim terlalu lemah. Ia banyak tergantung kepada wazirnya, yang bernama Muayidin Al Alqami Ar Rafidhi yang diangkat pada tahun 1244. Ternyata ibnu Alqami yang beraliran Syi’ah ini berambisi merebut kekhalifahan Abbasiyah dan menyerahkannya kepada kaum Syiah. Ketika bangsa Mongol merebut wilayah-wilayah islam, Ia aktif berkores-podensi dengan mereka dan mendukung mereka agar menyerang Bagdadh. Ibnu Alqami juga melakukan demobilisasi terhadap pas-kan yang telah disiapkan mendiang Khalifah Al Mustanshir untuk menghadapi pasukan mongol. Jumlah pasukan yang mencapai seratus ribu orang, oleh ibnu Alqami dikurangi dengan cara mencoret nama-nama pasukan dari daftar Negara dan menghapus gajinya. Ia meyakinkan kepada Khalifah Al Musta’sim bahwa pasukan Mongol tidak akan menyerang Bagdad dan menasehatkannya untuk mengirim hadiah kepada pasukan mongol agar tidak menyerang Bagdad. Hadiah tersebut tidak perlu mewah. Selain itu Ibnu Alqami juga berusaha memperkecil jumlah pasukan Al Mustashim hingga tinggal sepuluh ribu personel.
-Digantikan oleh Al-Mustanshir II ,pemerintahan Khilafah Abbasiyah pindah ke Kairo,Mesir.
+Digantikan oleh Al-Mustanshir II,pemerintahan Khilafah Abbasiyah pindah ke Kairo,Mesir.
 ## Masa pemerintahan
 Al-Musta'shim memerintah di Kekhalifahan Abbasiyah sejak tahun 1242 hingga tahun 1258 M. Pengangkatannya sebagai khalifah menggantikan Al-Mustanshir yang wafat pada tahun 640 H atau 1242 M. Al-Musta'shim menjadi khalifah yang ke-37 dalam Dinasti Abbasiyah.
 Al-Musta'shim merupakan salah satu khalifah dengan kekuasaan yang lemah di Kekhalifahan Abbasiyah. Pada masa pemerintahannya, Kekhalifahan Abbasiyah berakhir sehingga ia menjadi khalifah yang terakhir. Kekuasaannya berakhir setelah Bagdad dihancurkan oleh Hulagu Khan dari Kekaisaran Mongol pada tahun 1258 M. Al-Musta'shim dibunuh secara keji di Bagdad oleh pasukan Kekaisaran Mongol pada tahun 656 H.
@@ -26,7 +26,7 @@ Merosotnya perekonomian yang disebabkan menurunnnya pendapatan negara sementara 
 Bermunculannya aliran-aliran keagamaan yang menimbulkan konflik, seperti kaum Syi’ah, Mu’tazilah, Zindiq dan lain-lain. Selain itu juga munculnya sikap fanatik Mazhab yang juga menimbulkan konflik.
 Ancaman dari luar seperti ekspeisi perang Salib dan serangan bangsa Mongolia.
 ## Dalam fiksi
-Al-Musta'sim adalah kholifah yang berkuasa pada masa buku O Homem que Calculava , oleh Malba Tahan (nama samaran Júlio César de Mello e Souza yang kelahiran Brasil). Akhir cerita buku ini merujuk pada kekalahannya dan Pengepungan Baghdad; tetapi, pimpinan penyerbu itu dikatakan Genghis Khan sendiri, bukannya Hulagu Khan, dan tidak disebutkan bahwa Al-Musta'shim dipenggal selain daripada diinjak-injak.
+Al-Musta'sim adalah kholifah yang berkuasa pada masa buku O Homem que Calculava, oleh Malba Tahan (nama samaran Júlio César de Mello e Souza yang kelahiran Brasil). Akhir cerita buku ini merujuk pada kekalahannya dan Pengepungan Baghdad; tetapi, pimpinan penyerbu itu dikatakan Genghis Khan sendiri, bukannya Hulagu Khan, dan tidak disebutkan bahwa Al-Musta'shim dipenggal selain daripada diinjak-injak.
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Al-Musta'shim

@@ -2,7 +2,7 @@
 title: As You Like It
 category: William Shakespeare
 summary: As You Like It adalah sebuah komedi pastoral karya William Shakespeare diyakini telah ditulis pada tahun 1599 dan pertama kali diterbitkan dalam Folio Pertama pada tahun 1623.
-tags: william shakespeare
+tags:
 ---
 
 As You Like It adalah sebuah komedi pastoral karya William Shakespeare diyakini telah ditulis pada tahun 1599 dan pertama kali diterbitkan dalam Folio Pertama pada tahun 1623.
@@ -11,13 +11,13 @@ Secara historis, tanggapan kritis terhadap karya ini beragam, dengan beberapa kr
 Drama ini telah diadaptasi untuk radio, film, dan teater musikal. Terjemahan ke dalam bahasa Indonesianya berjudul Manasuka oleh Trisno Sumardjo.
 ## Kisah As You Like It
 ## Tokoh utama
-- Sang Adipati , penguasa sah dari kerajaan, sekarang bersembunyi
-- Rosalind , putri sang Adipati, menyamar dengan nama Ganymede
-- Frederick , adik sang Adipati, pewaris takhta
-- Celia , putri Frederick, dan sepupu/teman baik Rosalind, menyamar dengan nama Aliena
-- Orlando , seorang bangsawan muda
-- Oliver , kakak Orlando
-- Jaques , seorang bangsawan melankolis yang menemani sang Adipati. Monolog-nya yang terkenal: Dunia ini panggung sandiwara
+- Sang Adipati, penguasa sah dari kerajaan, sekarang bersembunyi
+- Rosalind, putri sang Adipati, menyamar dengan nama Ganymede
+- Frederick, adik sang Adipati, pewaris takhta
+- Celia, putri Frederick, dan sepupu/teman baik Rosalind, menyamar dengan nama Aliena
+- Orlando, seorang bangsawan muda
+- Oliver, kakak Orlando
+- Jaques, seorang bangsawan melankolis yang menemani sang Adipati. Monolog-nya yang terkenal: Dunia ini panggung sandiwara
 ## Waktu dan tempat
 Pada zaman dahulu di Eropa
 ## Sinopsis

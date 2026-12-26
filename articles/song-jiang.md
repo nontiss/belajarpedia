@@ -2,7 +2,7 @@
 title: Song Jiang
 category: Tokoh Dinasti Song
 summary: Song Jiang (宋江) adalah pemimpin perampok budiman pada abad 12, zaman dinasti Song. Kelompoknya aktif di daerah yang pada saat ini adalah Shandong dan Henan, sebelum akhirnya menyerah pada kerajaan.
-tags: tokoh dinasti song, marga song, jiang
+tags: marga song, jiang
 ---
 
 Song Jiang (宋江) adalah pemimpin perampok budiman pada abad 12, zaman dinasti Song. Kelompoknya aktif di daerah yang pada saat ini adalah Shandong dan Henan, sebelum akhirnya menyerah pada kerajaan. Ia muncul sebagai salah satu tokoh utama dalam novel Tiongkok klasik, Batas Air, sebagai pemimpin dari 108 pendekar gunung Liang.

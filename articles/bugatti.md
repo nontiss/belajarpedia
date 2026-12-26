@@ -2,7 +2,7 @@
 title: Bugatti
 category: Bugatti
 summary: Automobiles Ettore Bugatti was a French manufacturer of high-performance automobiles. The company was founded in 1909 in the then-German city of Molsheim, Alsace, by the Italian-born industrial designer Ettore Bugatti.
-tags: bugatti, 1963 disestablishments in france, auto racing teams disestablished in 1956
+tags: 1963 disestablishments in france, auto racing teams disestablished in 1956
 ---
 
 Automobiles Ettore Bugatti was a French manufacturer of high-performance automobiles. The company was founded in 1909 in the then-German city of Molsheim, Alsace, by the Italian-born industrial designer Ettore Bugatti. The cars were known for their design beauty and numerous race victories. Famous Bugatti automobiles include the Type 35 Grand Prix cars, the Type 41 "Royale", the Type 57 "Atlantic" and the Type 55 sports car.
@@ -17,7 +17,7 @@ Bugatti cars were extremely successful in racing. The little Bugatti Type 10 swe
 ## Aeroplane racing
 In the 1930s, Ettore Bugatti got involved in the creation of a racer aeroplane, hoping to beat the Germans in the Deutsch de la Meurthe prize. This would be the Bugatti 100P, which never flew. It was designed by Belgian engineer Louis de Monge who had already applied Bugatti Brescia engines in his "Type 7.5" lifting body.
 ## Railcar
-Ettore Bugatti also designed a successful motorised railcar, the .
+Ettore Bugatti also designed a successful motorised railcar, the.
 ## Family tragedy
 The death of Ettore Bugatti's son, Jean Bugatti, on 11 August 1939 marked a turning point in the company's fortunes as he died while testing a Type 57 tank-bodied race car near the Molsheim factory.
 ## After World War II
@@ -42,7 +42,7 @@ Bugatti's liquidators sold Lotus Cars to Proton of Malaysia. German firm Dauer R
 Ex vice-president Jean-Marc Borel and ex-employees Federico Trombi, Gianni Sighinolfi and Nicola Materazzi established the B Engineering company and designed and built the Edonis using the chassis and engine from the Bugatti EB110 SS, but simplifying the turbocharging system and driveline (from 4WD to 2WD).
 ## Bugatti Automobiles S.A.S. (1998–present)
 ## Pre-Veyron
-Volkswagen Group acquired the Bugatti brand in 1998. Bugatti Automobiles S.A.S. commissioned Giorgetto Giugiaro of ItalDesign to produce Bugatti Automobiles's first concept vehicle, the EB118, a coupé that debuted at the 1998 Paris Auto Show. The EB118 concept featured a , W-18 engine. After its Paris debut, the EB118 concept was shown again in 1999 at the Geneva Auto Show and the Tokyo Motor Show. Bugatti introduced its next concepts, the EB 218 at the 1999 Geneva Motor Show and the 18/3 Chiron at the 1999 Frankfurt Motor Show (IAA).
+Volkswagen Group acquired the Bugatti brand in 1998. Bugatti Automobiles S.A.S. commissioned Giorgetto Giugiaro of ItalDesign to produce Bugatti Automobiles's first concept vehicle, the EB118, a coupé that debuted at the 1998 Paris Auto Show. The EB118 concept featured a, W-18 engine. After its Paris debut, the EB118 concept was shown again in 1999 at the Geneva Auto Show and the Tokyo Motor Show. Bugatti introduced its next concepts, the EB 218 at the 1999 Geneva Motor Show and the 18/3 Chiron at the 1999 Frankfurt Motor Show (IAA).
 ## Veyron era (2005–2015)
 Bugatti Automobiles S.A.S. began assembling its first regular-production vehicle, the Bugatti Veyron 16.4 (the 1001 PS super car with an 8-litre W-16 engine with four turbochargers) in September 2005 at the Bugatti Molsheim, France assembly "l'Atelier". On 23 February 2015, Bugatti sold its last Veyron Grand Sport Vitesse, which was named La Finale.
 ## Chiron era (2016–present)

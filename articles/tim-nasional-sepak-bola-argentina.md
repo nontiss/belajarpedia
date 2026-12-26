@@ -1,11 +1,11 @@
 ---
 title: Tim nasional sepak bola Argentina
 category: Tim nasional sepak bola Argentina
-summary: Tim nasional sepak bola Argentina ( ) adalah tim yang mewakili Argentina dalam kejuaraan sepak bola internasional. Bersama , tim ini merupakan salah satu tim terkuat di Amerika Selatan dan juga di dunia.
-tags: tim nasional sepak bola argentina, tim nasional sepak bola amerika selatan, tim nasional olahraga argentina, nasional, sepak
+summary: Tim nasional sepak bola Argentina adalah tim yang mewakili Argentina dalam kejuaraan sepak bola internasional. Bersama, tim ini merupakan salah satu tim terkuat di Amerika Selatan dan juga di dunia.
+tags: tim nasional sepak bola amerika selatan, tim nasional olahraga argentina, nasional, sepak
 ---
 
-Tim nasional sepak bola Argentina ( ) adalah tim yang mewakili Argentina dalam kejuaraan sepak bola internasional. Bersama , tim ini merupakan salah satu tim terkuat di Amerika Selatan dan juga di dunia. Tim ini dikendalikan oleh Asosiasi Sepak Bola Argentina (AFA), badan pengendali untuk sepak bola di Argentina. Stadion kandang Argentina adalah Stadion El Monumental Antonio Vespucio Liberti dan pelatih kepala mereka adalah Lionel Scaloni. Tim ini menduduki Peringkat Dunia FIFA pada urutan ke-1 per 21 Desember 2023.
+Tim nasional sepak bola Argentina adalah tim yang mewakili Argentina dalam kejuaraan sepak bola internasional. Bersama, tim ini merupakan salah satu tim terkuat di Amerika Selatan dan juga di dunia. Tim ini dikendalikan oleh Asosiasi Sepak Bola Argentina (AFA), badan pengendali untuk sepak bola di Argentina. Stadion kandang Argentina adalah Stadion El Monumental Antonio Vespucio Liberti dan pelatih kepala mereka adalah Lionel Scaloni. Tim ini menduduki Peringkat Dunia FIFA pada urutan ke-1 per 21 Desember 2023.
 La Selección (tim nasional), juga dikenal sebagai Albicelestes (putih dan biru langit), tampil dalam empat final Piala Dunia, final pertama mereka terjadi di Uruguay 1930, mereka kalah 4–2 dari tuan rumah Uruguay. Setelah 48 tahun lamanya, Argentina baru menjadi juara untuk pertama kalinya saat menjadi tuan rumah pada edisi 1978, mereka berhasil mengalahkan Belanda di final dengan skor 3–1. Kala itu Argentina dibintangi oleh Mario Kempes, Daniel Passarella dan Osvaldo Ardiles, selang 8 tahun kemudian bersama Diego Maradona dan Jorge Valdano bintang mereka pada saat itu, Argentina kembali menjadi juara di Meksiko tahun 1986 dengan mengalahkan Jerman Barat dengan skor 3–2. Argentina tampil lagi di laga final di Amerika Serikat pada 1990, tetapi kali ini mereka kalah 1–0 dari Jerman dengan penalti Andreas Brehme. Manajer Argentina pada Piala Dunia saat itu adalah César Luis Menotti pada tahun 1978, dan Carlos Bilardo pada tahun 1986.
 Argentina sangat berhasil dalam Copa América, menang 15 kali dan juga memenangkan 'ekstra' Kejuaraan Amerika Selatan pada tahun 1941, 1945 dan 1946. Tim ini juga memenangkan Piala Konfederasi FIFA dan Piala Kirin, pada tahun 1992, dan tim Argentina (hanya dengan tiga pemain yang berumur lebih dari 23 tahun yang termasuk dalam skuat) memenangkan Olimpiade turnamen sepak bola di Athena 2004 and Beijing 2008.
 Argentina dan Prancis adalah satu-satunya dua tim nasional yang telah memenangkan tiga gelar pria paling penting yang diakui oleh FIFA: Piala Dunia, Piala Konfederasi, dan turnamen Olimpiade. Mereka berdua juga memenangkan kejuaraan kontinental masing-masing Copa América untuk Argentina, dan Kejuaraan Eropa UEFA untuk Prancis.
@@ -40,7 +40,7 @@ Pada Piala Dunia 1958, Argentina mengenakan jersey kuning IFK Malmo dalam pertan
 ## Manajer
 Dari tahun 1924 1 sampai saat ini:
 Catatan:
-- 1 Tidak ada informasi yang dicatat tentang siapa yang menjadi manajer pada tahun 1901-1924 dan 1930-1935 (dengan pengecualian Pascucci, dipuji hanya untuk satu pertandingan yang dimainkan pada tanggal 27 Mei 1934.
+- 1 Tidak ada informasi yang dicatat tentang siapa yang menjadi manajer pada tahun 1901-1924 dan 1930-1935 dengan pengecualian Pascucci, dipuji hanya untuk satu pertandingan yang dimainkan pada tanggal 27 Mei 1934.
 ## Pemain
 ## Skuat saat Ini
 ## Pemain yang Dipanggil

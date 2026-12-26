@@ -2,7 +2,7 @@
 title: Teluk Fundy
 category: Teluk di Kanada
 summary: Teluk Fundy adalah teluk yang terletak di Pantai Timur Kanada yang membentang dari pantai utara Maine ke Kanada antara New Brunswick dan Nova Scotia. Teluk ini mempunyai luas sebesar 270 km2.
-tags: teluk di kanada, teluk, fundy
+tags: teluk, fundy
 ---
 
 Teluk Fundy adalah teluk yang terletak di Pantai Timur Kanada yang membentang dari pantai utara Maine ke Kanada antara New Brunswick dan Nova Scotia. Teluk ini mempunyai luas sebesar 270 km2. Selain itu, teluk ini mempunyai selisih pasang surut sebesar 16,2 meter, yang paling tinggi di dunia. Sebanyak 100 juta kubik air laut mengalir masuk dan keluar ke dalam teluk ini setiap terjadi pasang surut dalam rentang waktu sekitar 6 jam.

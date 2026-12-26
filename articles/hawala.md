@@ -1,11 +1,11 @@
 ---
 title: Hawala
 category: Hukum Islam
-summary: Hawala (dikenal juga dengan nama Hundi ) adalah sistem nilai transfer informal berdasarkan kinerja jaringan pialang uang. Hawala biasa dipraktikan di Timur Tengah, Afrika Utara, Tanduk Afrika, dan Asia Selatan.
-tags: hukum islam, sistem pembayaran, hawala
+summary: Hawala (dikenal juga dengan nama Hundi) adalah sistem nilai transfer informal berdasarkan kinerja jaringan pialang uang. Hawala biasa dipraktikan di Timur Tengah, Afrika Utara, Tanduk Afrika, dan Asia Selatan.
+tags: sistem pembayaran, hawala
 ---
 
-Hawala (dikenal juga dengan nama Hundi ) adalah sistem nilai transfer informal berdasarkan kinerja jaringan pialang uang. Hawala biasa dipraktikan di Timur Tengah, Afrika Utara, Tanduk Afrika, dan Asia Selatan.
+Hawala (dikenal juga dengan nama Hundi) adalah sistem nilai transfer informal berdasarkan kinerja jaringan pialang uang. Hawala biasa dipraktikan di Timur Tengah, Afrika Utara, Tanduk Afrika, dan Asia Selatan.
 ## Latar belakang
 Hawala berdasarkan Hukum Islam, yang telah disebutkan dalam yurisprudensi hukum Islam pada abad 8. Hawala kemudian memengaruhi perkembangan lembaga dan undang-undang sipil seperti Aval dalam hukum Prancis dan Avallo dalam hukum Italia. Aval dan Avallo sendiri berasal dari kata Hawala. Pengalihan utang, yang "tidak diizinkan pada Hukum Romawi, tapi dipraktikan secara luas pada abad pertengahan di Eropa, terutama dalam transaksi perdagangan", karena sebagian besar perdagangan "yang dilakukan oleh kota-kota di Italia dengan dunia Islam pada abad pertengahan". Lembaga Hawala "tidak dikenal dalam Hukum Romawi" karena tidak ada "individu bisa mengikatkan diri pada perjanjian dengan nama orang lain sebagai perantara". Dalam hukum Romawi, "pembuat kontrak sendiri dianggap sebagai bagian kontrak dan butuh kontrak kedua antara orang yang bertindak atas nama pokok dan yang kedua untuk mengalihkan hak dan kewajiban yang berasal dari kontrak kepadanya". Di sisi lain, hukum Islam dan perkembangan hukum "tidak memiliki kesulitan dalam menerima perantara sebagai salah satu institusi di bidang kontrak dan kewajiban secara umum."
 Hawala dipercaya telah muncul dalam pembiayaan perdagangan jarak jauh disekitar pusat perdagangan pada awal abad pertengahan. Di Asia Selatan, Hawala muncul dan berkembang sebagai instrumen perdagangan, yang kemudian digantikan secara bertahap oleh intrumen sistem pembiayaan bank formal pada paruh pertama abad 20. Saat ini, Hawala kadang-kadang digunakan oleh pekerja migran untuk mengirim uang ke negera asal mereka.

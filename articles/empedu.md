@@ -2,7 +2,7 @@
 title: Empedu
 category: Biokimia
 summary: Empedu adalah cairan bersifat basa yang pahit dan berwarna hijau kekuningan karena mengandung pigmen bilirubin, biliverdin, dan urobilin, yang disekresikan oleh hepatosit hati pada sebagian besar vertebrata.
-tags: biokimia, sistem pencernaan, cairan tubuh, empedu
+tags: sistem pencernaan, cairan tubuh, empedu
 ---
 
 Empedu adalah cairan bersifat basa yang pahit dan berwarna hijau kekuningan karena mengandung pigmen bilirubin, biliverdin, dan urobilin, yang disekresikan oleh hepatosit hati pada sebagian besar vertebrata. Empedu digunakan untuk membantu pencernaan lemak di usus dua belas jari. Dalam manusia, setiap hari sekitar 400-800cc cairan empedu disekresikan oleh hati di mana sekresinya berjalan terus-menerus. Jumlah yang disekresikan akan meningkat jika sedang mencerna lemak. Pada beberapa spesies, empedu disimpan dan dikonsentrasikan dalam kantung empedu. Setelah makan, cairan empedu tersimpan ini akan dilepaskan ke usus dua belas jari untuk membantu proses pencernaan makanan.
@@ -15,6 +15,6 @@ Selain membantu fungsi pencernaan, empedu adalah menjadi bagian dari rute ekskre
 Empedu cenderung lebih bersifat basa. pH getah empedu dalam duktus koledokus (7,50-8,05) itu lebih tinggi daripada getah empedu dalam kandung empedu (6,80-7,65). Getah empedu dalam kantong empedu menjadi lebih asam semakin lama orang tersebut tidak makan, meskipun kalau orang itu beristirahat, penurunan pH ini akan diperlambatkan. Sebagai basa, ia juga berfungsi untuk menetralkan kelebihan asam lambung sebelum memasuki usus dua belas jari, bagian pertama dari usus halus. Garam empedu juga bertindak sebagai bakterisida, menghancurkan banyak mikrob yang mungkin berada di dalam makanan.
 ## Asam empedu primer
 ## Kepustakaan
-- Syaifuddin. 2006. Anatomi Fisiologi untuk Mahasiswa Keperawatan . Penerbit Buku Kedokteran EGC. Jakarta.
+- Syaifuddin. 2006. Anatomi Fisiologi untuk Mahasiswa Keperawatan. Penerbit Buku Kedokteran EGC. Jakarta.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Empedu

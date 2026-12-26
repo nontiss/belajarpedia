@@ -2,7 +2,7 @@
 title: Mitosis
 category: Proses seluler
 summary: Mitosis adalah suatu pembelahan sel melalui tahap-tahap profase, metafase, anafase, dan telofase. Tujuan mitosis adalah untuk pertumbuhan dan regenerasi yang menghasilkan dua sel anak yang identik dengan sel induk semula.
-tags: proses seluler, mitosis
+tags: mitosis
 ---
 
 Mitosis adalah suatu pembelahan sel melalui tahap-tahap profase, metafase, anafase, dan telofase. Tujuan mitosis adalah untuk pertumbuhan dan regenerasi yang menghasilkan dua sel anak yang identik dengan sel induk semula. Mitosis hanya terjadi sekali dan hanya berlangsung selama somatisasi. Mitosis umumnya diikuti sitokinesis yang membagi sitoplasma dan membran sel. Proses ini menghasilkan dua sel anak yang identik, yang memiliki distribusi organel dan komponen sel yang nyaris sama. Mitosis dan sitokenesis merupakan fase mitosis (fase M) pada siklus sel, di mana sel awal terbagi menjadi dua sel anakan yang memiliki genetik yang sama dengan sel awal.
@@ -53,7 +53,7 @@ Tahap profase pada meiosis berbeda dengan mitosis, yaitu bahwa kromosom-kromosom
 Pada tahap ini, bivalen-bivalen menempatkan diri di bidang tengah dari sel secara acakan (random). Pasangan kromosom (bivalen) menjadi diatur pada pelat metafase dan melekat pada meiosismembentuk poros sepenuhnya sekarang.
 Para sentriol berada di kutub yang berlawanan dari sel.
 Pasangankromosom homolog (yang bivalen), sekarang sebagai melingkar erat dan kentalkarena mereka akan berada dalam meiosis, menjadi diatur pada pesawat berjarak sama darikutub disebut pelat metafase.
-Spindle serat dari satu kutub sel melekat pada satu kromosom masing-masing pasangan(dilihat sebagai kromatid kakak), dan spindle serat dari kutub berlawanan melekat padakromosom homolog (lagi, dilihat sebagai kromatid kakak
+Spindle serat dari satu kutub sel melekat pada satu kromosom masing-masing pasangan(dilihat sebagai kromatid kakak), dan spindle serat dari kutub berlawanan melekat padakromosom homolog lagi, dilihat sebagai kromatid kakak
 ## Anafase I
 Kromosom homolog yang mengadakan sinapsis mulai bergerak untuk berpisah. Kromatid-kromatid serupa yang menyusun tiap kromosom tetap berhubungan pada daerah sentromer. Daerah kromosom tersebut dalam tiap bivalen menjauhkan diri dan bergerak ke kutub spindel yang berlawanan letaknya. Artinya, setiap krmosom masih tersusun atas dua kromatid yang masih berhubungan pada daerah sentromer.
 ## Telofase I

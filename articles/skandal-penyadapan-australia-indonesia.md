@@ -2,7 +2,7 @@
 title: Skandal penyadapan Australia-Indonesia
 category: Hubungan Australia dengan Indonesia
 summary: Skandal penyadapan Australia-Indonesia adalah kasus dokumen rahasia yang dibocorkan pada tahun 2013 oleh mantan mata-mata Amerika Serikat Edward Snowden yang kemudian dikutip oleh Australian Broadcasting Corporation (ABC) dan surat kabar Th
-tags: hubungan australia dengan indonesia, skandal, penyadapan, australia
+tags: skandal, penyadapan, australia
 ---
 
 Skandal penyadapan Australia-Indonesia adalah kasus dokumen rahasia yang dibocorkan pada tahun 2013 oleh mantan mata-mata Amerika Serikat Edward Snowden yang kemudian dikutip oleh Australian Broadcasting Corporation (ABC) dan surat kabar The Guardian.

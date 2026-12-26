@@ -2,7 +2,7 @@
 title: SBOBET
 category: Situs web
 summary: SBOBET adalah situs taruhan secara daring. SBOBET beroperasi di Asia yang dilisensikan oleh First Cagayan Leisure & Resort Corporation, Manila-Filipina dan di Eropa dilisensikan oleh Pemerintah Isle of Man untuk beroperasi sebagai juru taru
-tags: situs web, sbobet
+tags: sbobet
 ---
 
 SBOBET adalah situs taruhan secara daring. SBOBET beroperasi di Asia yang dilisensikan oleh First Cagayan Leisure & Resort Corporation, Manila-Filipina dan di Eropa dilisensikan oleh Pemerintah Isle of Man untuk beroperasi sebagai juru taruhan olahraga sedunia. SBOBET menawarkan taruhan olahraga dalam beberapa bahasa.
@@ -13,7 +13,7 @@ SBOBET mensponsori seragam untuk tim West Ham United sampai akhir musim 2012–2
 Celton Manx, operator SBOBET, mengumumkan pada Agustus 2013 tentang perjanjian Asian Betting Partnership dengan lima tim Liga Utama Inggris untuk menjadi mitra resmi taruhan Asia dari Swansea City A.F.C., West Ham United F.C., Southampton F.C., Hull City A.F.C. dan Norwich City F.C. untuk musim 2013–14.
 SBOBET juga menjadi sponsor untuk Soccerex Asian Forum pertama di Singapura.
 ## Penghargaan
-Di acara tahunan EGR Awards yang diadakan oleh eGaming Review Magazine , SBOBET menerima penghargaan "Asian Operator of the Year" untuk tahun 2009 dan 2010. SBOBET menduduki peringkat ke-11 dari daftar 50 most influential operators oleh eGaming Review pada tahun 2011.
+Di acara tahunan EGR Awards yang diadakan oleh eGaming Review Magazine, SBOBET menerima penghargaan "Asian Operator of the Year" untuk tahun 2009 dan 2010. SBOBET menduduki peringkat ke-11 dari daftar 50 most influential operators oleh eGaming Review pada tahun 2011.
 ## Kontroversi
 Di Oktober 2008, SBOBET telah diminta untuk menyerahkan bukti skandal atas kemungkinan match-fixing di kejuaraan The Football Association (FA) antara Norwich City dan Derby County. SBOBET menolak permintaan tersebut, menganggapnya terlalu berlebihan dan pelanggaran privasi pelanggan. Derby County menang dengan skor 2-1. Akhirnya, FA tidak dapat menemukan bukti atas terjadinya match-fixing.
 Pada tanggal 24 September 2009, dua kantor berita dari Bulgaria Novinite.com dan 24 Chasa Daily menerbitkan artikel yang memberi kesan tidak benar bahwa SBOBET bertanggung jawab atas match-fixing pertandingan sepak bola antara Levski dan CSKA Sofia. Kedua kantor berita itu kemudian menerbitkan artikel koreksi yang menyatakan bahwa SBOBET tidak terlibat dalam penipuan match-fixing apapun, dan meminta maaf kepada SBOBET karena telah menerbitkan informasi yang tidak benar.

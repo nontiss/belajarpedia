@@ -1,11 +1,11 @@
 ---
 title: Khubaib bin Adi
 category: Sahabat Nabi
-summary: Khubaib bin Adi ( ) adalah salah seorang sahabat Nabi yang berasal dari kaum Anshar. Ia menjadi Muslim sebelum peristiwa Hijrah.
-tags: sahabat nabi, syuhada, tokoh yang dibunuh, khubaib
+summary: Khubaib bin Adi adalah salah seorang sahabat Nabi yang berasal dari kaum Anshar. Ia menjadi Muslim sebelum peristiwa Hijrah.
+tags: syuhada, tokoh yang dibunuh, khubaib
 ---
 
-Khubaib bin Adi ( ) adalah salah seorang sahabat Nabi yang berasal dari kaum Anshar. Ia menjadi Muslim sebelum peristiwa Hijrah. Pada bulan Safar 4 H, Khubaib bin Adi diutus untuk Bani Salim bersama dengan empat orang sahabat Nabi yang lainnya. Namun, ia dan rombongannya dikepung oleh utusan Bani Salim di Mata Air Ar-Raji di daerah pinggiran Hijaz dan akhirnya ia dijual sebagai budak di Makkah. Khubaib bin Adi dibeli oleh Hujair bin Abu Ihab dan diserahkan kepada Uqbah bin Al-Harits. Ia meninggal setelah mengalami penyiksaan oleh suku Quraisy di Makkah.
+Khubaib bin Adi adalah salah seorang sahabat Nabi yang berasal dari kaum Anshar. Ia menjadi Muslim sebelum peristiwa Hijrah. Pada bulan Safar 4 H, Khubaib bin Adi diutus untuk Bani Salim bersama dengan empat orang sahabat Nabi yang lainnya. Namun, ia dan rombongannya dikepung oleh utusan Bani Salim di Mata Air Ar-Raji di daerah pinggiran Hijaz dan akhirnya ia dijual sebagai budak di Makkah. Khubaib bin Adi dibeli oleh Hujair bin Abu Ihab dan diserahkan kepada Uqbah bin Al-Harits. Ia meninggal setelah mengalami penyiksaan oleh suku Quraisy di Makkah.
 ## Nasab
 Khubaib bin Adi berasal dari kabilah Bani Aus yang menetap di Madinah.
 ## Keislaman

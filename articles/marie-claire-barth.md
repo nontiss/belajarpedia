@@ -1,11 +1,11 @@
 ---
 title: Marie-Claire Barth
 category: Kelahiran 1927
-summary: Marie-Claire Barth (lahir tahun 1927), terlahir dengan nama Marie-Claire Frommel , adalah seorang teolog Swiss yang pernah bertugas di Indonesia.
-tags: kelahiran 1927, teolog swiss, teolog indonesia, marie, claire
+summary: Marie-Claire Barth (lahir tahun 1927), terlahir dengan nama Marie-Claire Frommel, adalah seorang teolog Swiss yang pernah bertugas di Indonesia.
+tags: teolog swiss, teolog indonesia, marie, claire
 ---
 
-Marie-Claire Barth (lahir tahun 1927), terlahir dengan nama Marie-Claire Frommel , adalah seorang teolog Swiss yang pernah bertugas di Indonesia. Nama Barth yang disandangnya adalah nama keluarga suaminya Christoph Barth yang juga seorang teolog Perjanjian Lama, anak sulung teolog Protestan terkenal dunia Karl Barth.
+Marie-Claire Barth (lahir tahun 1927), terlahir dengan nama Marie-Claire Frommel, adalah seorang teolog Swiss yang pernah bertugas di Indonesia. Nama Barth yang disandangnya adalah nama keluarga suaminya Christoph Barth yang juga seorang teolog Perjanjian Lama, anak sulung teolog Protestan terkenal dunia Karl Barth.
 ## Latar belakang
 Marie-Claire dilahirkan pada 20 Februari 1927 di Jenewa, belajar teologi di Jenewa dan Zürich, Swiss.
 ## Pekerjaan

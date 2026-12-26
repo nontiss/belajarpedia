@@ -1,17 +1,17 @@
 ---
 title: Air Kuning, Jembrana, Jembrana
 category: Ensiklopedia
-summary: Air Kuning adalah desa yang berada di Kecamatan Jembrana, Kabupaten Jembrana, Bali, Indonesia. Semboyan desa Yeh Kuning adalah Mastiote Pahewerdin yang artinya menggali mutiara untuk kemakmuran rakyat .
+summary: Air Kuning adalah desa yang berada di Kecamatan Jembrana, Kabupaten Jembrana, Bali, Indonesia. Semboyan desa Yeh Kuning adalah Mastiote Pahewerdin yang artinya menggali mutiara untuk kemakmuran rakyat.
 tags: kuning, jembrana
 ---
 
-Air Kuning adalah desa yang berada di Kecamatan Jembrana, Kabupaten Jembrana, Bali, Indonesia. Semboyan desa Yeh Kuning adalah Mastiote Pahewerdin yang artinya menggali mutiara untuk kemakmuran rakyat .
+Air Kuning adalah desa yang berada di Kecamatan Jembrana, Kabupaten Jembrana, Bali, Indonesia. Semboyan desa Yeh Kuning adalah Mastiote Pahewerdin yang artinya menggali mutiara untuk kemakmuran rakyat.
 ## Geografi
 ## Batas wilayah
 ## Sejarah
 I Made Wartono, Bendesa Adat Desa Yeh Kuning, mengatakan bahwa desa ini memiliki banyak cerita misteri yang berkembang di masyarakat mengenai latar belakang penamaan desa. Namun apa yang diyakini masyarakat selama ini, disertai dengan bukti kuat berupa peninggalan sejarah, yang masih terpelihara di Desa Yeh Kuning. Seiring perkembangan zaman, dilakukanlah pembebasan hutan, di mana yang mendapat jatah penuh adalah Desa Mendoyo Dangin Tukad dan Dauh Tukad.
-Sementara itu, I Dewa Kade Mudiana, mantan Bendesa Pakraman Yehkuning, mengungkapkan bahwa sejarah keberadaan Desa Yeh Kuning erat kaitannya dengan ditemukannya telaga ( bulakan ) yang airnya berwarna kuning. Di lokasi telaga tersebut kini dibangun Pura Ulun Kuning yang sampai saat ini masih berdiri.
-Dari penuturan tetua desa turun temurun, yang didukung dengan peninggalan sejarah, diceritakan sekitar tahun 1818, wilayah desa ini masih berupa hutan alang-alang. Meski demikian, beberapa penduduk sudah ada yang mendiami lokasi desa, walaupun jumlahnya sangat sedikit. Di antara warga tersebut, salah satunya bernama Pan Minding yang memiliki pengaruh besar bagi kelompok masyarakat sekitar. Pan Minding sendiri kesehariannya sebagai pengembala hewan peliharaan ( pengangon ).
+Sementara itu, I Dewa Kade Mudiana, mantan Bendesa Pakraman Yehkuning, mengungkapkan bahwa sejarah keberadaan Desa Yeh Kuning erat kaitannya dengan ditemukannya telaga (bulakan) yang airnya berwarna kuning. Di lokasi telaga tersebut kini dibangun Pura Ulun Kuning yang sampai saat ini masih berdiri.
+Dari penuturan tetua desa turun temurun, yang didukung dengan peninggalan sejarah, diceritakan sekitar tahun 1818, wilayah desa ini masih berupa hutan alang-alang. Meski demikian, beberapa penduduk sudah ada yang mendiami lokasi desa, walaupun jumlahnya sangat sedikit. Di antara warga tersebut, salah satunya bernama Pan Minding yang memiliki pengaruh besar bagi kelompok masyarakat sekitar. Pan Minding sendiri kesehariannya sebagai pengembala hewan peliharaan (pengangon).
 Suatu hari, Pan Minding bersama rekan-rekannya mengembalakan ternak mereka di ujung timur Desa Yeh Kuning, dekat dengan perbatasan Desa Delod Berawah. Saat itulah, mereka menemukan telaga air yang sangat bening, dan mengalir dari arah timur desa menuju ke barat.
 Karena penasaran, mereka memutuskan menyusuri aliran air tersebut, sekaligus ingin mengetahui darimana asal sumber air itu. Pada hulu sungai yang tidak lain merupakan sebuah telebusan air. Penemuan sumber air tersebut sangat aneh bagi mereka, karena tidak biasanya ada telebusan air berwarna kuning, seperti yang mereka saksikan saat itu. Karena hari sudah larut malam, mereka memutuskan untuk kembali keesokan harinya, untuk menguji apa sebetulnya yang menyebabkan air tersebut berwarna kuning.
 Tepat keesokan harinya, Pan Minding bersama beberapa warga kembali ke telebusan Yeh Kuning. Dia kemudian mengambil batu dan dilemparkan ke dalam air tersebut. Seketika batu yang sebelumnya berwana kehitaman, berubah warna menjadi kuning saat dilihat dari atas permukaan air. Rasa penasaran Pan Minding semakin besar, dan memutuskan menyelam ke dalam air untuk mengambil batu yang tadi dilemparnya.

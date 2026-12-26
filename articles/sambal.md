@@ -2,10 +2,10 @@
 title: Sambal
 category: Sambal
 summary: Sambal adalah saus dan bahan penyedap khas Indonesia asal Pulau Jawa yang sudah dikonsumsi masyarakat Jawa Kuno sejak abad ke-10 Masehi.
-tags: sambal, cabai, saus
+tags: cabai, saus
 ---
 
-Sambal adalah saus dan bahan penyedap khas Indonesia asal Pulau Jawa yang sudah dikonsumsi masyarakat Jawa Kuno sejak abad ke-10 Masehi. Sebelum cabai yang dikenal saat ini masuk ke Nusantara, nenek moyang orang Jawa menggunakan cabai jawa atau cabai puyang ( piper retrofractum ), lada ( piper nigrum ), dan jahe ( zingiber officinale ) sebagai bahan membuat sambal.
+Sambal adalah saus dan bahan penyedap khas Indonesia asal Pulau Jawa yang sudah dikonsumsi masyarakat Jawa Kuno sejak abad ke-10 Masehi. Sebelum cabai yang dikenal saat ini masuk ke Nusantara, nenek moyang orang Jawa menggunakan cabai jawa atau cabai puyang (piper retrofractum), lada (piper nigrum), dan jahe (zingiber officinale) sebagai bahan membuat sambal.
 Seiring masuknya bangsa Spanyol dan Portugis yang membawa cabai ke Nusantara abad ke-16, cabai jawa perlahan tergantikan dengan adanya cabai rawit yang tidak hanya menambah rasa hangat tetapi juga menambah sensasi rasa pedas. Sambal sebagai hidangan yang tidak bisa terpisahkan dari masyarakat Indonesia, sudah mengalami perjalanan sejarah yang sangat panjang. Pada masa perkembangannya, hidangan ini tersebar ke berbagai wilayah di Nusantara dengan ciri khas dan kreativitasnya masing-masing di setiap daerah.
 Hidangan ini memiliki rasa pedas, dibuat dari cabai yang ditumbuk, dihaluskan, dan sebagainya, biasanya ditambahkan dengan bahan lain seperti bawang dan terasi, dan biasanya dimakan bersama nasi.
 Tradisi-tradisi pembuatan penyedap makanan atau kondimen serupa dapat ditemui di daerah lain di Indonesia, contohnya seperti di pulau Sumatra terdapat balado yang merupakan penyedap khas etnis Minangkabau asal Sumatera Barat dan juga di pulau Sulawesi terdapat pula dabu-dabu dan rica-rica yang merupakan penyedap khas etnis Minahasa berasal dari Manado.
@@ -47,7 +47,7 @@ Sambal khas Jawa Timur yang terbuat dari cabai rawit, cabai merah besar, kemiri 
 ## Sambal korek
 Sambal khas Jawa Tengah yang berasal dari Surakarta. Sambal ini hanya terbuat dari cabai dan garam; dinamakan sambal korek karena biasanya disajikan di cobek dan langsung dikorek dengan makanan lainnya seperti kerupuk.
 ## Sambal lado
-Sambal ini berasal dari Minangkabau. Cabai untuk sambal ini dikukus setengah matang bersama bawang putih, bawang merah atau bawang bombai, dan tomat. Lalu, digerus kasar dan diberi perasan jeruk nipis serta garam dan digoreng sebentar. Biasanya, sambal ini memiliki cita rasa yang sangat pedas. Sambal lado yang menggunakan cabai hijau biasanya tidak terlalu pedas, dan dikenal sebagai sambal lado mudo .
+Sambal ini berasal dari Minangkabau. Cabai untuk sambal ini dikukus setengah matang bersama bawang putih, bawang merah atau bawang bombai, dan tomat. Lalu, digerus kasar dan diberi perasan jeruk nipis serta garam dan digoreng sebentar. Biasanya, sambal ini memiliki cita rasa yang sangat pedas. Sambal lado yang menggunakan cabai hijau biasanya tidak terlalu pedas, dan dikenal sebagai sambal lado mudo.
 ## Sambal lu'at
 Sambal lu'at berasal dari Nusa Tenggara Timur, dibuat dari cabai, jeruk nipis, daun siba, dan daun kemangi. Sambal ini biasa disantap dengan daging se'i dan jagung bose. Terdapat varian sambal lu'at yang dimasak dengan akar bambu.
 ## Sambal matah
@@ -55,7 +55,7 @@ Sambal khas Bali ini terbuat dari irisan bawang merah, cabai rawit, daun sereh, 
 ## Sambal nanas
 Sambal khas Palembang ini biasa disajikan dengan makanan khas Palembang yaitu nasi minyak dan malbi, sambal nanas terbuat dari cabai dengan campuran nanas, dll.
 ## Sambal pencit (mangga)
-Sambal khas Jawa Timur termasuk pulau Madura. sambal ini dicampur dengan irisan buah mangga muda ( ). Komposisinya: cabai (merah dan rawit), bawang putih, bawang merah, terasi, garam dan gula, yang digerus halus dan diaduk dengan banyak mangga muda yang diiris halus bentuk batang korek api. Bebek goreng madura biasanya dipasangkan dengan sambal pencit ini.
+Sambal khas Jawa Timur termasuk pulau Madura. sambal ini dicampur dengan irisan buah mangga muda. Komposisinya: cabai (merah dan rawit), bawang putih, bawang merah, terasi, garam dan gula, yang digerus halus dan diaduk dengan banyak mangga muda yang diiris halus bentuk batang korek api. Bebek goreng madura biasanya dipasangkan dengan sambal pencit ini.
 ## Sambal pecel
 Sambal khas Jawa Timur, Jawa Tengah dan Yogyakarta yang berasal dari Madiun (masakan Jawa) terbuat dari cabai, bawang merah, bawang putih, kacang tanah, asem jawa, garam serta daun jeruk.
 ## Sambal penyet
@@ -64,7 +64,7 @@ Sambal khas Jawa Timur yang berasal dari Surabaya. Sambal ini variasi dari samba
 Sambal yang berasal dari Jawa Timur, terbuat dari sambal bajak yang dibubuhi petis dan digoreng, serta ditambahi dengan sedikit air matang. Adakalanya ke dalam bahan-bahan sambal bajak itu ditambahkan sedikit kacang tanah goreng, sebelum digerus bersama.
 ## Sambal rampai
 Sambal dari daerah Lampung yang menggunakan bahan utama buah rampai sebagai pengganti tomat biasa. Tergolong ke dalam sambal mentah, bahan-bahan sambal ini terdiri dari cabai, rampai, terasi, garam, dan gula (opsional) secukupnya. Setelah diulek sampai halus, sambal disajikan langsung dalam cobek tanpa perlu digoreng. Sambal ini biasanya disajikan bersama menu ikan laut bakar atau ikan laut goreng, atau lele goreng (sebagai sambal pecel lele) serta menjadi bahan utama dalam masakan Seruit.
-Di wilayah Sumatera Selatan dan Bengkulu, di mana buah rampai dikenal sebagai cung kediro atau cung .
+Di wilayah Sumatera Selatan dan Bengkulu, di mana buah rampai dikenal sebagai cung kediro atau cung.
 ## Sambal rujak manis
 Sambal dengan komposisi cabai, bawang, gula merah, dan lumatan kacang tanah yang telah digoreng. Dengan gula merah dominan di dalamnya, sambal ini terasa sangat manis tetapi pedas, cocok sebagai pelengkap rujak buah.
 ## Sambal setan
@@ -72,7 +72,7 @@ Sambal yang sangat pedas dengan cabai rawit domba (cabai jablay).
 ## Sambel trancam
 Sambal khas Jawa Tengah dan Jawa Timur (masakan Jawa) terbuat dari campuran kelapa, cabai, bawang, dan terasi. Biasanya sambal trancam disajikan dengan irisan tempe, kacang, timun, dan kemangi.
 ## Sambal tempoyak
-Sambal ini sering kali ditemukan di Pulau Sumatra, terutama Sumatera Barat, Jambi, Sumatera Selatan, Bengkulu, dan Lampung. Sambal ini terbuat dari tempoyak (fermentasi daging buah durian masak) yang dicampur dengan cabai halus dengan tambahan bumbu lain, seperti garam, penyedap rasa, dan gula. Di Palembang, ini dikenal sebagai sambal calok .
+Sambal ini sering kali ditemukan di Pulau Sumatra, terutama Sumatera Barat, Jambi, Sumatera Selatan, Bengkulu, dan Lampung. Sambal ini terbuat dari tempoyak (fermentasi daging buah durian masak) yang dicampur dengan cabai halus dengan tambahan bumbu lain, seperti garam, penyedap rasa, dan gula. Di Palembang, ini dikenal sebagai sambal calok.
 ## Sambal teri
 Sambal teri adalah sambal bajak dengan isian ikan teri (tawa) dan kacang tanah bulat yang digoreng.
 ## Sambal tomat
@@ -82,6 +82,6 @@ Cabai digoreng dengan minyak, bawang putih, dan udang.
 ## Sambal uleg
 Beberapa resep juga menggunakan garam dan jeruk nipis.
 ## Sambal uyah-lombok
-Sambal uyah-lombok hanya terbuat dari cabai segar dan garam ( ), yang digerus begitu saja. Sambal ini biasa dimakan dengan nasi putih dan lauk yang digoreng, seperti serundeng, empal goreng, dendeng ragi, dan tempe goreng.
+Sambal uyah-lombok hanya terbuat dari cabai segar dan garam, yang digerus begitu saja. Sambal ini biasa dimakan dengan nasi putih dan lauk yang digoreng, seperti serundeng, empal goreng, dendeng ragi, dan tempe goreng.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Sambal

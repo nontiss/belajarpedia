@@ -1,16 +1,16 @@
 ---
 title: Kairouan
 category: Kota di Tunisia
-summary: Kairouan ( , juga dieja sebagai Al Qayrawān ( ) adalah sebuah kota sekaligus ibu kota di Kegubernuran Kairouan, Tunisia. Nama Kota Kairouan berarti kemah .
-tags: kota di tunisia, situs warisan dunia unesco di tunisia, kairouan
+summary: Kairouan juga dieja sebagai Al Qayrawān adalah sebuah kota sekaligus ibu kota di Kegubernuran Kairouan, Tunisia. Nama Kota Kairouan berarti kemah.
+tags: situs warisan dunia unesco di tunisia, kairouan
 ---
 
-Kairouan ( , juga dieja sebagai Al Qayrawān ( ) adalah sebuah kota sekaligus ibu kota di Kegubernuran Kairouan, Tunisia. Nama Kota Kairouan berarti kemah . Kota Kairouan didirikan oleh Uqbah bin Nafi' pada tahun 670 dalam masa Kekhalifahan Umayyah. Pengembangan wilayah Kota Kairouan secara pesat terjadi selama masa pemerintahan Dinasti Aghlabiyyah (800–909 M).
+Kairouan juga dieja sebagai Al Qayrawān adalah sebuah kota sekaligus ibu kota di Kegubernuran Kairouan, Tunisia. Nama Kota Kairouan berarti kemah. Kota Kairouan didirikan oleh Uqbah bin Nafi' pada tahun 670 dalam masa Kekhalifahan Umayyah. Pengembangan wilayah Kota Kairouan secara pesat terjadi selama masa pemerintahan Dinasti Aghlabiyyah (800–909 M).
 Secara geografi, Kota Kairouan terletak di bagian utara Tunisia yang merupakan zona akuifer dari tiga sungai di Tunisia. Rata-rata nilai suhu di Kota Kairouan adalah 19,2 °C. Kota Kairouan. Kota Kairouan menjadi pusat pemerintahan, militer dan keagamaan pada masa Kegubernuran Ifriqiyah pada masa Kekhalifahan Umayyah maupun pada masa Kegubernuran Kairouan dalam negara Tunisia.
 Pada tahun 2004, jumlah penduduk di Kairouan sekitar 546.000 orang dengan pertumbuhan ekonomi yang stagnan. Kairouan termasuk dalam Situs Warisan Dunia UNESCO. Bencana alam yang pernah terjadi di Kota Kairouan ialah banjir.
 ## Sejarah
 ## Pendirian
-Nama kairouan berasal dari bahasa Persia yang artinya kemah . Kairouan menjadi kota Islam pertama yang didirikan di Afrika. Kairouan didirikan oleh Uqbah bin Nafi' pada tahun 670 M dalam masa Kekhalifahan Umayyah. Uqbah bin Nafi' bersama dengan 10 ribu pasukan yang dikirim oleh Muawiyah bin Abu Sufyan mendirikan Kairouan untuk menaklukkan Afrika. Pada saat didirikan, Kairouan merupakan wilayah yang berbahaya karena banyak hewan buas seperti ular. Kairouan mulai ditinggali setelah hewan buas dihilangkan oleh Uqbah bin Nafi' dan pasukannya.
+Nama kairouan berasal dari bahasa Persia yang artinya kemah. Kairouan menjadi kota Islam pertama yang didirikan di Afrika. Kairouan didirikan oleh Uqbah bin Nafi' pada tahun 670 M dalam masa Kekhalifahan Umayyah. Uqbah bin Nafi' bersama dengan 10 ribu pasukan yang dikirim oleh Muawiyah bin Abu Sufyan mendirikan Kairouan untuk menaklukkan Afrika. Pada saat didirikan, Kairouan merupakan wilayah yang berbahaya karena banyak hewan buas seperti ular. Kairouan mulai ditinggali setelah hewan buas dihilangkan oleh Uqbah bin Nafi' dan pasukannya.
 Kairouan ketika pasukan Uqbah bin Nafi' menaklukkannya merupakan sebuah dataran dengan kandungan aluvial yang subur. Mereka memperoleh cadangan air dari sebkha yang terletak dekat dengan Kairouan. Sementara itu, kuda dan unta pasukannya ditempatkan di padang rumput. Uqbah bin Nafi' bersama pasukannya kemudian membangun Kota Kairouan selama 5 tahun (50–50 H). Salah satu hasil pembangunannya ialah Masjid Agung Kairouan. Sedangkan pembangunan lainnya berupa permukiman.
 ## Pengembangan wilayah
 Kairouan mengalami perkembangan yang pesat sebagai kota selama masa pemerintahan Kairouan Dinasti Aghlabiyyah pada abad ke-9 M. Wilayah Kairouan mulai dihubungkan dengan waduk besar melalui saluran bawah tanah sepanjang beberapa kilometer. Waduk ini memperoleh pasokan air dari wadi-wadi di sekitarnya. Perluasan waduk berlangsung selama masa pemerintahan Dinasti Aghlabiyyah (800–909 M). Selama masa Dinasti Aghlabiyyah, Kairouan menjadi pusat intelektualisme dan politik di Maghreb.

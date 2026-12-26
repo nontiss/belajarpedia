@@ -1,11 +1,11 @@
 ---
 title: Bandung Lautan Api
 category: Indonesia dalam tahun 1946
-summary: Peristiwa Bandung Lautan Api (Sunda: ᮕᮨᮛᮤᮞ᮪ᮒᮤᮝ ᮘᮔ᮪ᮓᮥᮀ ᮜᮅᮒᮔ᮪ ᮃᮕᮤ; Inggris: Bandung Sea of Fire ) merujuk pada pembakaran yang disengaja di sebagian besar wilayah selatan Kota Bandung oleh pasukan Republik Indonesia yang mundur pada masa Revo
-tags: indonesia dalam tahun 1946, kota bandung, sejarah jawa barat, bandung, lautan
+summary: Peristiwa Bandung Lautan Api (Sunda: ᮕᮨᮛᮤᮞ᮪ᮒᮤᮝ ᮘᮔ᮪ᮓᮥᮀ ᮜᮅᮒᮔ᮪ ᮃᮕᮤ; Inggris: Bandung Sea of Fire) merujuk pada pembakaran yang disengaja di sebagian besar wilayah selatan Kota Bandung oleh pasukan Republik Indonesia yang mundur pada masa Revo
+tags: kota bandung, sejarah jawa barat, bandung, lautan
 ---
 
-Peristiwa Bandung Lautan Api (Sunda: ᮕᮨᮛᮤᮞ᮪ᮒᮤᮝ ᮘᮔ᮪ᮓᮥᮀ ᮜᮅᮒᮔ᮪ ᮃᮕᮤ; Inggris: Bandung Sea of Fire ) merujuk pada pembakaran yang disengaja di sebagian besar wilayah selatan Kota Bandung oleh pasukan Republik Indonesia yang mundur pada masa Revolusi Nasional Indonesia.
+Peristiwa Bandung Lautan Api (Sunda: ᮕᮨᮛᮤᮞ᮪ᮒᮤᮝ ᮘᮔ᮪ᮓᮥᮀ ᮜᮅᮒᮔ᮪ ᮃᮕᮤ; Inggris: Bandung Sea of Fire) merujuk pada pembakaran yang disengaja di sebagian besar wilayah selatan Kota Bandung oleh pasukan Republik Indonesia yang mundur pada masa Revolusi Nasional Indonesia.
 Setelah deklarasi kemerdekaan Indonesia, ketegangan dan pertempuran di Kota Bandung mulai muncul antara angkatan bersenjata Indonesia yang baru dibentuk (Badan Keamanan Rakyat dan para penggantinya) dan para pemuda nasionalis Indonesia di satu pihak, dengan pasukan Jepang dan Inggris di pihak lain. Setelah keberhasilan awal Jepang untuk menguasai kota pada bulan Oktober, kedatangan pasukan Inggris menyebabkan pertempuran berlanjut, yang pada awalnya menghasilkan jalan buntu di mana Bandung terbagi menjadi wilayah utara yang dikuasai Inggris dan wilayah selatan yang dikuasai Indonesia. Menyusul ultimatum untuk mengevakuasi Bandung Selatan secara militer pada bulan Maret 1946, pasukan Indonesia melakukan evakuasi umum di daerah tersebut yang melibatkan ratusan ribu warga sipil, membakar berbagai bangunan dan menjarah gudang-gudang untuk mencegah pasukan Inggris, dan kemudian Belanda, untuk menggunakan gedung-gedung dan persediaan.
 ## Latar Belakang
 Pasukan Inggris yang tergabung dalam Brigade MacDonald tiba di Bandung pada 12 Oktober 1945. Sejak awal, hubungan mereka dengan pemerintah Republik Indonesia sudah tegang. Mereka menuntut agar semua senjata api yang berada di tangan rakyat, kecuali milik TKR (Tentara Keamanan Rakyat), diserahkan kepada pihak Inggris.

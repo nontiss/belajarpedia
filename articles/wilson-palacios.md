@@ -1,11 +1,11 @@
 ---
 title: Wilson Palacios
 category: Pemain sepak bola Honduras
-summary: Wilson Roberto Palacios Suazo ( ) adalah seorang mantan pemain sepak bola profesional asal Honduras yang bermain sebagai gelandang.
-tags: pemain sepak bola honduras, pemain piala dunia fifa 2010, pemain piala dunia fifa 2014, wilson, palacios
+summary: Wilson Roberto Palacios Suazo adalah seorang mantan pemain sepak bola profesional asal Honduras yang bermain sebagai gelandang.
+tags: pemain piala dunia fifa 2010, pemain piala dunia fifa 2014, wilson, palacios
 ---
 
-Wilson Roberto Palacios Suazo ( ) adalah seorang mantan pemain sepak bola profesional asal Honduras yang bermain sebagai gelandang.
+Wilson Roberto Palacios Suazo adalah seorang mantan pemain sepak bola profesional asal Honduras yang bermain sebagai gelandang.
 Palacios bermain untuk Victoria dan Olimpia di Honduras sebelum pindah ke Inggris dan bermain untuk Birmingham City, Wigan Athletic, Tottenham Hotspur, dan Stoke City. Dia kemudian bermain di Amerika Serikat bersama Miami, sebelum kembali ke Honduras untuk bermain bersama Olimpia dan Real Sociedad.
 Palacios membela tim nasional Honduras dari tahun 2003 sampai 2014. Dia berhasil membawa negaranya lolos ke dua edisi Piala Dunia FIFA, yaitu edisi 2010 dan 2014.
 ## Karier klub

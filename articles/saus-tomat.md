@@ -2,11 +2,11 @@
 title: Saus tomat
 category: Saus
 summary: Saus tomat atau saus rangam adalah saus yang dibuat dari buah tomat yang sudah masak ditambah gula, garam, cuka dan rempah-rempah seperti cengkih dan kayu manis.
-tags: saus, hidangan amerika serikat, hidangan tionghoa, tomat
+tags: hidangan amerika serikat, hidangan tionghoa, tomat
 ---
 
 Saus tomat atau saus rangam adalah saus yang dibuat dari buah tomat yang sudah masak ditambah gula, garam, cuka dan rempah-rempah seperti cengkih dan kayu manis. Bawang bombay, seledri dan sayuran lain juga sering ditambahkan ke dalam saus tomat.
-Saus tomat digunakan pada kentang goreng, roti lapis, dan berjenis-jenis masakan ayam dan daging yang dipanggang atau digoreng. Campuran saus tomat dan mayones merupakan bahan utama saus selada yang disebut Thousand Island .
+Saus tomat digunakan pada kentang goreng, roti lapis, dan berjenis-jenis masakan ayam dan daging yang dipanggang atau digoreng. Campuran saus tomat dan mayones merupakan bahan utama saus selada yang disebut Thousand Island.
 ## Sejarah
 ## Asal-usul
 Ketchup adalah sebutan dalam bahasa Inggris untuk saus tomat yang diucapkan seperti kata kecap dalam bahasa Indonesia. Asal-usul saus ketchup adalah sejenis saus yang sudah dikenal sejak lama di Asia yang disebut "koe-chiap" or "ke-tsiap" dalam dialek Amoy di Tiongkok atau "kechap" (ketjap) dalam bahasa Melayu. Pelaut Inggris dan Belanda memperkenalkan saus encer berbahan dasar ikan dari Asia yang disebut "catchup" ("ketchup") dan menambahkan berbagai bahan lain agar sesuai dengan selera orang Eropa. Penambahan tomat ke dalam "kecap" mungkin merupakan inovasi orang Inggris, walaupun pendapat lain mengatakan saus tomat adalah ciptaan orang Amerika.

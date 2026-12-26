@@ -1,11 +1,11 @@
 ---
 title: Selupu Rejang, Rejang Lebong
 category: Ensiklopedia
-summary: Selupu Rejang atau disingkat SR , dalam bahasa Rejang dikenal sebagai Sêlopoak Jang , adalah sebuah kecamatan di Kabupaten Rejang Lebong, Bengkulu, Indonesia. Kecamatan ini mengambil namanya dari salah satu empat petulai Rejang, Selupu.
+summary: Selupu Rejang atau disingkat SR, dalam bahasa Rejang dikenal sebagai Sêlopoak Jang, adalah sebuah kecamatan di Kabupaten Rejang Lebong, Bengkulu, Indonesia. Kecamatan ini mengambil namanya dari salah satu empat petulai Rejang, Selupu.
 tags: selupu, rejang
 ---
 
-Selupu Rejang atau disingkat SR , dalam bahasa Rejang dikenal sebagai Sêlopoak Jang , adalah sebuah kecamatan di Kabupaten Rejang Lebong, Bengkulu, Indonesia. Kecamatan ini mengambil namanya dari salah satu empat petulai Rejang, Selupu. Kecamatan ini mewarisi nama dan sebagian wilayah salah satu marga Rejang yang berada di Luak Ulu Musi, yaitu marga Selupu Rejang. Daerah ini merupakan sentra produksi sayur-sayuran di Provinsi Bengkulu.
+Selupu Rejang atau disingkat SR, dalam bahasa Rejang dikenal sebagai Sêlopoak Jang, adalah sebuah kecamatan di Kabupaten Rejang Lebong, Bengkulu, Indonesia. Kecamatan ini mengambil namanya dari salah satu empat petulai Rejang, Selupu. Kecamatan ini mewarisi nama dan sebagian wilayah salah satu marga Rejang yang berada di Luak Ulu Musi, yaitu marga Selupu Rejang. Daerah ini merupakan sentra produksi sayur-sayuran di Provinsi Bengkulu.
 ## Sejarah
 Sebelum dikenalnya pemerintahan kecamatan dalam sistem administrasi Indonesia di Rejang Lebong, baik masyarakat Rejang maupun Lembak selaku dua suku tuan rumah telah mengenai sistem pemerintahan marga yang mereka warisi dari Pemerintah Kolonial. Marga dipimpin oleh para pesirah. Khususnya masyarakat Rejang yang berada di hulu Sungai Musi (Rejang Ulu Musi) yang oleh Belanda ditetapkan sebagai Onderafdeeling Rejang, terdiri dari tiga marga, yaitu marga Selupu, marga Bermani, dan Merigi. Nantinya setelah Indonesia merdeka, onderafdeeling yang dimaksud dibagi menjadi dua kecamatan, Curup dan Kepahiang. Marga Selupu dan Bermani di hulu Musi (Bermani Ulu) wilayahnya menjadi Kecamatan Curup, sedangkan marga Merigi dan Bermani di hilir Musi (Bermani Ilir) wilayahnya menjadi Kecamatan Kepahiang.
 ## Kondisi wilayah

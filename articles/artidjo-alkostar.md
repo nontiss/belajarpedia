@@ -1,11 +1,11 @@
 ---
 title: Artidjo Alkostar
 category: Tokoh hukum Indonesia
-summary: Artidjo Alkostar ( ) adalah seorang pengacara, hakim, dan akademisi hukum Indonesia.
-tags: tokoh hukum indonesia, hakim mahkamah agung republik indonesia, alumni universitas northwestern, artidjo, alkostar
+summary: Artidjo Alkostar adalah seorang pengacara, hakim, dan akademisi hukum Indonesia.
+tags: hakim mahkamah agung republik indonesia, alumni universitas northwestern, artidjo, alkostar
 ---
 
-Artidjo Alkostar ( ) adalah seorang pengacara, hakim, dan akademisi hukum Indonesia. Ia pernah menjabat sebagai Hakim Agung dan Ketua Kamar Pidana Mahkamah Agung RI, di mana ia terkenal karena vonisnya yang cenderung memperberat hukuman terhadap terpidana kasus korupsi dan dissenting opinion yang ia keluarkan dalam beberapa perkara besar. Pada akhir hayatnya, ia menjabat sebagai anggota Dewan Pengawas Komisi Pemberantasan Korupsi periode 2019-2023.
+Artidjo Alkostar adalah seorang pengacara, hakim, dan akademisi hukum Indonesia. Ia pernah menjabat sebagai Hakim Agung dan Ketua Kamar Pidana Mahkamah Agung RI, di mana ia terkenal karena vonisnya yang cenderung memperberat hukuman terhadap terpidana kasus korupsi dan dissenting opinion yang ia keluarkan dalam beberapa perkara besar. Pada akhir hayatnya, ia menjabat sebagai anggota Dewan Pengawas Komisi Pemberantasan Korupsi periode 2019-2023.
 ## Kehidupan
 ## Kehidupan awal dan pendidikan
 Artidjo Alkostar lahir di Situbondo, Jawa Timur. Ayah dan ibunya berasal dari Sumenep, Madura. Ia menamatkan pendidikan SMA di Asem Bagus, Situbondo. Artidjo meraih gelar sarjana hukum (S.H.) di Fakultas Hukum Universitas Islam Indonesia pada tahun 1976 dan magister (LL.M.) di Universitas Northwestern, Chicago, Amerika Serikat pada tahun 2002. Di Northwestern, Artidjo menulis disertasi mengenai pengadilan hak asasi manusia dalam sistem peradilan di Indonesia. Ia juga pernah menempuh pelatihan pengacara hak asasi manusia di Universitas Columbia selama enam bulan.

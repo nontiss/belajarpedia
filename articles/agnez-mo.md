@@ -1,13 +1,13 @@
 ---
 title: Agnez Mo
 category: Kutipan
-summary: Agnez Monica Muljoto dikenal secara profesional sebagai Agnez Mo , adalah seorang penyanyi, produser musik, aktris, penari, model, pengusaha dan tokoh televisi berkebangsaan Indonesia
+summary: Agnez Monica Muljoto dikenal secara profesional sebagai Agnez Mo, adalah seorang penyanyi, produser musik, aktris, penari, model, pengusaha dan tokoh televisi berkebangsaan Indonesia
 tags: musisi, tokoh indonesia, tokoh kristen indonesia, agnez
 ---
 
-Agnez Monica Muljoto dikenal secara profesional sebagai Agnez Mo , adalah seorang penyanyi, produser musik, aktris, penari, model, pengusaha dan tokoh televisi berkebangsaan Indonesia
+Agnez Monica Muljoto dikenal secara profesional sebagai Agnez Mo, adalah seorang penyanyi, produser musik, aktris, penari, model, pengusaha dan tokoh televisi berkebangsaan Indonesia
 ## Kutipan
-1. "Tidak ada satu pun di dunia ini yang 'original' tanpa pengaruh dari hal lainnya. Saya beruntung lahir dan dibesarkan di Indonesia ( specifically Jakarta) di zaman ini di mana kita (dalam hal ini Indonesia) sangat terbuka dengan proses globalisasi. Budaya Timur dan budaya Barat saling memengaruhi, ya begitu keadaannya. Intinya, adanya pengaruh antarbudaya jangan dianggap sebagai "budaya yang berbenturan", tapi anggaplah sebagai budaya yang 'saling melengkapi'. Ambil yang baik dari budaya-budaya tersebut dan tinggalkan yang negatif. Jadi, ya, saya ini adalah anak Indonesia dan produk dari indonesia."
+1. "Tidak ada satu pun di dunia ini yang 'original' tanpa pengaruh dari hal lainnya. Saya beruntung lahir dan dibesarkan di Indonesia (specifically Jakarta) di zaman ini di mana kita (dalam hal ini Indonesia) sangat terbuka dengan proses globalisasi. Budaya Timur dan budaya Barat saling memengaruhi, ya begitu keadaannya. Intinya, adanya pengaruh antarbudaya jangan dianggap sebagai "budaya yang berbenturan", tapi anggaplah sebagai budaya yang 'saling melengkapi'. Ambil yang baik dari budaya-budaya tersebut dan tinggalkan yang negatif. Jadi, ya, saya ini adalah anak Indonesia dan produk dari indonesia."
 —Agnez Mo, menanggapi komentar mengenai dirinya yang dianggap kebarat-baratan.
 2. “Sesuatu yang hebat dan besar selalu susah diraih. Itu sebabnya, saya mampu menahan derita karena ambisi mewujudkan mimpi yang lebih besar lagi.”
 —Agnez Mo, mengenai perjuangan dan pengorbanan dalam meraih cita-cita.

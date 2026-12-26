@@ -2,7 +2,7 @@
 title: Vaksinasi
 category: Vaksinasi
 summary: Vaksinasi adalah pemberian vaksin untuk membantu sistem imun mengembangkan perlindungan dari suatu penyakit. Vaksinasi merupakan salah satu bentuk dari imunisasi.
-tags: vaksinasi, kedokteran
+tags: kedokteran
 ---
 
 Vaksinasi adalah pemberian vaksin untuk membantu sistem imun mengembangkan perlindungan dari suatu penyakit. Vaksinasi merupakan salah satu bentuk dari imunisasi. Vaksin sendiri mengandung mikroorganisme atau virus dalam keadaan lemah, hidup atau mati, atau mengandung protein atau toksin dari organisme. Dalam merangsang kekebalan adaptif tubuh, vaksin membantu mencegah tubuh menjadi sakit akibat penyakit infeksi. Ketika sebagian besar populasi telah divaksinasi hingga mencapai persentase tertentu, kekebalan kelompok akan tercapai. Kekebalan kelompok melindungi mereka yang mungkin mengalami gangguan sistem imun dan tidak bisa divaksinasi.

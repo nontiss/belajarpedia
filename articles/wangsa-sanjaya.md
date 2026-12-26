@@ -2,7 +2,7 @@
 title: Wangsa Sanjaya
 category: Sejarah Nusantara
 summary: Wangsa Sanjaya adalah indikasi suatu dinasti yang pernah berkuasa di Kerajaan Medang Periode Jawa Tengah (atau lazim disebut Kerajaan Mataram Kuno). Wangsa ini, bersama-sama dengan Wangsa Syailendra memerintah di Kerajaan Medang.
-tags: sejarah nusantara, kerajaan mataram kuno, wangsa asia, wangsa, sanjaya
+tags: kerajaan mataram kuno, wangsa asia, wangsa, sanjaya
 ---
 
 Wangsa Sanjaya adalah indikasi suatu dinasti yang pernah berkuasa di Kerajaan Medang Periode Jawa Tengah (atau lazim disebut Kerajaan Mataram Kuno). Wangsa ini, bersama-sama dengan Wangsa Syailendra memerintah di Kerajaan Medang.

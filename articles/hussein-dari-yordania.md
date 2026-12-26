@@ -1,11 +1,11 @@
 ---
 title: Hussein dari Yordania
 category: Raja Yordania
-summary: Hussein bin Talal (bahasa Arab: حسين بن طلال Ḥusayn bin Ṭalāl ) (14 November 1935–7 Februari 1999) ialah Raja Yordania dari tahun 1952 hingga 1999 dan merupakan salah satu kepala negara yang terpanjang memerintah dalam kekuasaan eksekutif d
-tags: raja yordania, hussein, yordania
+summary: Hussein bin Talal (bahasa Arab: حسين بن طلال Ḥusayn bin Ṭalāl) (14 November 1935–7 Februari 1999) ialah Raja Yordania dari tahun 1952 hingga 1999 dan merupakan salah satu kepala negara yang terpanjang memerintah dalam kekuasaan eksekutif d
+tags: hussein, yordania
 ---
 
-Hussein bin Talal (bahasa Arab: حسين بن طلال Ḥusayn bin Ṭalāl ) (14 November 1935–7 Februari 1999) ialah Raja Yordania dari tahun 1952 hingga 1999 dan merupakan salah satu kepala negara yang terpanjang memerintah dalam kekuasaan eksekutif di dunia. Hussein bin Talal menggantikan Raja Talal (ayahnya) pada 11 Agustus 1952. Raja Hussein I juga merupakan keturunan langsung ke-40 dari nabi Islam Muhammad. Ia lahir di Amman, Yordania pada 14 November 1935, dari Pangeran Talal bin Abdullah dan Putri Zein al-Sharaf binti Jamil. Raja Hussein memiliki 2 saudara, Pangeran Muhammad dan putra mahkota El Hassan, dan seorang saudari, Putri Basma.
+Hussein bin Talal (bahasa Arab: حسين بن طلال Ḥusayn bin Ṭalāl) (14 November 1935–7 Februari 1999) ialah Raja Yordania dari tahun 1952 hingga 1999 dan merupakan salah satu kepala negara yang terpanjang memerintah dalam kekuasaan eksekutif di dunia. Hussein bin Talal menggantikan Raja Talal (ayahnya) pada 11 Agustus 1952. Raja Hussein I juga merupakan keturunan langsung ke-40 dari nabi Islam Muhammad. Ia lahir di Amman, Yordania pada 14 November 1935, dari Pangeran Talal bin Abdullah dan Putri Zein al-Sharaf binti Jamil. Raja Hussein memiliki 2 saudara, Pangeran Muhammad dan putra mahkota El Hassan, dan seorang saudari, Putri Basma.
 ## Pendidikan
 Setelah menamatkan pendidikan dasarnya di Amman, Hussein mengikuti Victoria College di Iskandariah, Mesir, dan Harrow School di Inggris. Lalu ia menerima pendidikan militernya di Royal Military Academy Sandhurst di Inggris.
 ## Raja Yordania
@@ -22,7 +22,7 @@ Raja Hussein telah gigih dalam pencariannya pada rekonsiliasi Arab yang sejati, 
 ## Info pribadi
 Raja Hussein menikah dengan Ratu Noor pada 15 Juni 1978. Mereka memiliki 4 anak: Hamzah, Hashem, Iman dan Raiyah. Raja Hussein juga memiliki 8 anak — Alia, Abdullah, Faisal, Zein, Aisha, Haya, Ali dan Abeer — dari 3 pernikahan sebelumnya. Raja Abdullah II, penerus dia, adalah hasil pernikahan dia dengan salah satu istrinya yang merupakan orang Inggris.
 Pangeran Muhammad, Perwakilan Perorangan Sri Baginda, memiliki 2 anak: Talal dan Ghazi. Putra mahkota El Hassan memiliki 4 anak: Rahma, Sumayya, Badiya, Rashid dan 3 cucu. Ratu Basma memiliki 4 anak: Farah, Ghazi, Sa’ad, dan Zein.
-Raja Hussein merupakan penerbang, pembalap motor dan sopir balap mobil yang ulung. Ia menggemari olahraga air, ski, tenis, dan menggunakan internet. Raja Hussein membaca luas urusan politik, sejarah, hukum internasional, ilmu militer dan penerbangan. Di samping menjadi pembaca yang hebat, the King merupakan pokoq sejumlah buku. Ia menulis 3 buku: Uneasy Lies the Head (1962), mengenai masa kanak-kanaknya dan tahun-tahun awal sebagai raja, My War With Israel (1969), dan Mon Métier de Roi .
+Raja Hussein merupakan penerbang, pembalap motor dan sopir balap mobil yang ulung. Ia menggemari olahraga air, ski, tenis, dan menggunakan internet. Raja Hussein membaca luas urusan politik, sejarah, hukum internasional, ilmu militer dan penerbangan. Di samping menjadi pembaca yang hebat, the King merupakan pokoq sejumlah buku. Ia menulis 3 buku: Uneasy Lies the Head (1962), mengenai masa kanak-kanaknya dan tahun-tahun awal sebagai raja, My War With Israel (1969), dan Mon Métier de Roi.
 ## Kemangkatan
 Tahun-tahun terakhir Raja Hussein terganggu oleh masalah kesehatan. Ia telah dioperasi karena kanker ginjal pada 1992, dan dan telah 6 bulan kemoterapi non-Hodgkins lymphoma di Klinik Mayo pada 1998. Pada Oktober 1998, Hussein meninggalkan kasur rumah sakitnya menengahi Persetujuan Perdamaian Sungai Wye antara Israel dan Palestina.
 Di akhir Januari 1999, Hussein kembali ke Amman sambil pengobatan kanker di AS untuk mengumumkan bahwa putra sulungnya, Abdullah, akan menggantikannya sebagai raja. Raja Hussein mangkat pada usia 63 pada 7 Februari 1999.

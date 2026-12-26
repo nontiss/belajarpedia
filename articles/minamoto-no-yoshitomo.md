@@ -2,7 +2,7 @@
 title: Minamoto no Yoshitomo
 category: Samurai
 summary: adalah samurai kepala klan Kawachi Genji di akhir zaman Heian. Ayah dari Minamoto no Yoritomo yang mendirikan Keshogunan Kamakura. Lahir sebagai putra sulung Minamoto no Tameyoshi, ibunya adalah anak dari Fujiwara no Tadakiyo.
-tags: samurai, tokoh yang dibunuh, minamoto, yoshitomo
+tags: tokoh yang dibunuh, minamoto, yoshitomo
 ---
 
 adalah samurai kepala klan Kawachi Genji di akhir zaman Heian. Ayah dari Minamoto no Yoritomo yang mendirikan Keshogunan Kamakura. Lahir sebagai putra sulung Minamoto no Tameyoshi, ibunya adalah anak dari Fujiwara no Tadakiyo.
@@ -15,6 +15,6 @@ Ketika pecah Pemberontakan Hōgen tahun 1156, Minamoto no Tameyoshi dan Minamoto
 ## Pemberontakan Heiji
 Tiga tahun kemudian pada tahun 1159, Yoshitomo setuju ketika diajak melakukan pemberontakan oleh pengikut mantan Kaisar Go-Shirakawa yang bernama Fujiwara no Nobuyori. Setelah berhasil menyerang istana, Go-Shirakawa dikenakan tahanan rumah dan pengikutnya, Fujiwara no Michinori dibunuh. Pada akhirnya, pasukan Taira no Kiyomori yang mendukung Go-Shirakawa berhasil mengalahkan pasukan Yoshitomo. Kaisar Go-Shirakawa dibebaskan, dan Nobuyori tewas berikut dua orang putra tertua Yoshitomo.
 Yoshitomo melarikan diri dan sampai di Provinsi Owari, namun tewas setelah dikhianati oleh pengikutnya. Anak laki-lakinya yang tersisa, Yoritomo, Yoshitsune, dan Noriyori menerima hukuman pengasingan setelah nyawa mereka diampuni oleh Kiyomori.
-Yoshitomo diserang dalam keadaan tidak bersenjata sewaktu sedang mandi di pemandian air panas ( onsen ). Menurut legenda, kata terakhir yang diucapkan Yoshitomo adalah "Kalau saja aku pegang bokuto ." Di atas makam Yoshitomo dijumpai banyak sekali bokuto (pedang kayu) yang dipersembahkan para peziarah.
+Yoshitomo diserang dalam keadaan tidak bersenjata sewaktu sedang mandi di pemandian air panas (onsen). Menurut legenda, kata terakhir yang diucapkan Yoshitomo adalah "Kalau saja aku pegang bokuto." Di atas makam Yoshitomo dijumpai banyak sekali bokuto (pedang kayu) yang dipersembahkan para peziarah.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Minamoto_no_Yoshitomo

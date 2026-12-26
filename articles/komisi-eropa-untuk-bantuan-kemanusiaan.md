@@ -2,7 +2,7 @@
 title: Komisi Eropa untuk Bantuan Kemanusiaan
 category: Uni Eropa
 summary: Divisi Bantuan Kemanusiaan dan Perlindungan Sipil Komisi Eropa, yang sebelumnya dikenal sebagai Kantor Bantuan Kemanusiaan Komunitas Eropa (European Community Humanitarian Aid Office/ECHO), adalah divisi Komisi Eropa untuk bantuan kemanusia
-tags: uni eropa, komisi, eropa, untuk
+tags: komisi, eropa, untuk
 ---
 
 Divisi Bantuan Kemanusiaan dan Perlindungan Sipil Komisi Eropa, yang sebelumnya dikenal sebagai Kantor Bantuan Kemanusiaan Komunitas Eropa (European Community Humanitarian Aid Office/ECHO), adalah divisi Komisi Eropa untuk bantuan kemanusiaan dan perlindungan sipil luar negeri.

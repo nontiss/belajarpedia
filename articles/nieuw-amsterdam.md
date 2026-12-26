@@ -1,11 +1,11 @@
 ---
 title: Nieuw Amsterdam
 category: Sejarah Kota New York
-summary: Nieuw Amsterdam ( , berarti Amsterdam Baru ) adalah nama dari daerah pemukiman berbenteng di koloni Provinsi Belanda Baru pada abad ke-17 yang selanjutnya menjadi Kota New York.
-tags: sejarah kota new york, bekas koloni belanda, perdagangan bulu, nieuw, amsterdam
+summary: Nieuw Amsterdam (berarti Amsterdam Baru) adalah nama dari daerah pemukiman berbenteng di koloni Provinsi Belanda Baru pada abad ke-17 yang selanjutnya menjadi Kota New York.
+tags: bekas koloni belanda, perdagangan bulu, nieuw, amsterdam
 ---
 
-Nieuw Amsterdam ( , berarti Amsterdam Baru ) adalah nama dari daerah pemukiman berbenteng di koloni Provinsi Belanda Baru pada abad ke-17 yang selanjutnya menjadi Kota New York. Kota ini didirikan pada tahun 1625 oleh Perusahaan Hindia Barat Belanda, terletak di ujung selatan pulau Manhattan yang strategis dan dimaksudkan untuk melindungi jalur masuk usaha perdagangan bulu yang dikuasai perusahaan tersebut di Lembah Hudson. New Amsterdam berkembang menjadi daerah pemukiman kolonial Belanda terbesar di Amerika Utara dan berada di kekuasaannya hingga tahun 1664, ketika jatuh untuk sementara waktu ke tangan Inggris. Belanda merebutnya kembali pada tahun 1673 dan menamakannya "Nieuw Oranje" ( ), tetapi tak lama kemudian menyerahkannya kembali secara permanen ke tangan Inggris pada tahun 1674. Tahun didirikannya kota ini 1625 diperingati dalam Lambang Resmi Kota New York (sebelumnya tercantum tahun 1664, tahun pembentukannya oleh pihak Inggris).
+Nieuw Amsterdam (berarti Amsterdam Baru) adalah nama dari daerah pemukiman berbenteng di koloni Provinsi Belanda Baru pada abad ke-17 yang selanjutnya menjadi Kota New York. Kota ini didirikan pada tahun 1625 oleh Perusahaan Hindia Barat Belanda, terletak di ujung selatan pulau Manhattan yang strategis dan dimaksudkan untuk melindungi jalur masuk usaha perdagangan bulu yang dikuasai perusahaan tersebut di Lembah Hudson. New Amsterdam berkembang menjadi daerah pemukiman kolonial Belanda terbesar di Amerika Utara dan berada di kekuasaannya hingga tahun 1664, ketika jatuh untuk sementara waktu ke tangan Inggris. Belanda merebutnya kembali pada tahun 1673 dan menamakannya "Nieuw Oranje", tetapi tak lama kemudian menyerahkannya kembali secara permanen ke tangan Inggris pada tahun 1674. Tahun didirikannya kota ini 1625 diperingati dalam Lambang Resmi Kota New York (sebelumnya tercantum tahun 1664, tahun pembentukannya oleh pihak Inggris).
 Lihat: Kolonisasi Belanda di Amerika, Sejarah Kota New York
 ## Sejarah
 ## Pemukiman Awal (1609-1625)

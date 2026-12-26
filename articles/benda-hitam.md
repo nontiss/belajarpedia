@@ -1,11 +1,11 @@
 ---
 title: Benda hitam
 category: Termodinamika
-summary: Dalam fisika, benda hitam (bahasa Inggris black body ) adalah objek yang menyerap seluruh radiasi elektromagnetik yang jatuh kepadanya. Tidak ada radiasi yang dapat keluar atau dipantulkannya.
-tags: termodinamika, astrofisika, benda, hitam
+summary: Dalam fisika, benda hitam (bahasa Inggris black body) adalah objek yang menyerap seluruh radiasi elektromagnetik yang jatuh kepadanya. Tidak ada radiasi yang dapat keluar atau dipantulkannya.
+tags: astrofisika, benda, hitam
 ---
 
-Dalam fisika, benda hitam (bahasa Inggris black body ) adalah objek yang menyerap seluruh radiasi elektromagnetik yang jatuh kepadanya. Tidak ada radiasi yang dapat keluar atau dipantulkannya. Namun, dalam fisika klasik, secara teori benda hitam haruslah juga memancarkan seluruh panjang gelombang energi yang mungkin, karena hanya dari sinilah energi benda itu dapat diukur.
+Dalam fisika, benda hitam (bahasa Inggris black body) adalah objek yang menyerap seluruh radiasi elektromagnetik yang jatuh kepadanya. Tidak ada radiasi yang dapat keluar atau dipantulkannya. Namun, dalam fisika klasik, secara teori benda hitam haruslah juga memancarkan seluruh panjang gelombang energi yang mungkin, karena hanya dari sinilah energi benda itu dapat diukur.
 Meskipun namanya benda hitam, dia tidaklah harus benar-benar hitam karena dia juga memancarkan energi. Jumlah dan jenis radiasi elektromagnetik yang dipancarkannya bergantung pada suhu benda hitam tersebut. Benda hitam dengan suhu di bawah sekitar 700 Kelvin hampir semua energinya dipancarkan dalam bentuk gelombang inframerah, sangat sedikit dalam panjang gelombang tampak. Semakin tinggi temperatur, semakin banyak energi yang dipancarkan dalam panjang gelombang tampak dimulai dari merah, jingga, kuning dan putih.
 Istilah "benda hitam" pertama kali diperkenalkan oleh Gustav Robert Kirchhoff pada tahun 1862. Cahaya yang dipancarkan oleh benda hitam disebut radiasi benda-hitam.
 ## Penjelasan

@@ -2,7 +2,7 @@
 title: Risiko nilai tukar
 category: Risiko keuangan
 summary: Risiko nilai tukar adalah risiko yang terjadi pada hubungan mata uang dalam negeri dan mata uang asing akibat adanya fluktuasi perusahaan dalam ekonomi makro. Oleh karena itu risiko nilai tukar sering disebut risiko valuta asing.
-tags: risiko keuangan, risiko, nilai, tukar
+tags: risiko, nilai, tukar
 ---
 
 Risiko nilai tukar adalah risiko yang terjadi pada hubungan mata uang dalam negeri dan mata uang asing akibat adanya fluktuasi perusahaan dalam ekonomi makro. Oleh karena itu risiko nilai tukar sering disebut risiko valuta asing. Apabila terjadi fluktuasi kecil, maka nilai ketidakpastiannya relatif masih rendah dan wajar. Namun, apabila pergerakannya tidak terkontrol bisa mengakibatkan ketidakpastian ketika pengambilan keputusan ekonomi bagi bisnis. Dampak lainnya stabilitas keuangan perusahaan akan terganggu. Nilai tukar mampu memberikan informasi mengenai seluruh aspek yang ada dalam bisnis, mulai dari pendapatan, pembiayaan, operasional, hingga investasi. Apabila pergerakan mengarah kepada hal yang merugikan nilai tukar akan menghambat untuk mendapatkan keuntungan bagi perusahaan, juga berdampak dalam pergerakan arus kas dan nilai perusahaan. Hal yang mengakibatkan risiko nilai tukar, salah satunya fundamental dari pernawaran dan permintaan di pasar valuta asing.

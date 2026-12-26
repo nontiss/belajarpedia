@@ -2,7 +2,7 @@
 title: Perdana Menteri Malaysia
 category: Perdana Menteri Malaysia
 summary: Yang Amat Berhormat (YAB) Perdana Menteri Malaysia (Jawi: ڤردان منتري مليسيا) adalah kepala pemerintahan di Malaysia. Secara struktural, Perdana Menteri memimpin eksekutif dan kabinet di pemerintahan federal.
-tags: perdana menteri malaysia, perdana, menteri, malaysia
+tags: perdana, menteri, malaysia
 ---
 
 Yang Amat Berhormat (YAB) Perdana Menteri Malaysia (Jawi: ڤردان منتري مليسيا) adalah kepala pemerintahan di Malaysia. Secara struktural, Perdana Menteri memimpin eksekutif dan kabinet di pemerintahan federal. Yang di-Pertuan Agong akan mengesahkan dan melantik seorang anggota parlemen yang memiliki dukungan dan kepercayaan mayoritas dari fraksi-fraksi yang ada di Dewan Rakyat. Anggota Dewan Negara tidak dapat diusung dan didukung sebagai Perdana Menteri.

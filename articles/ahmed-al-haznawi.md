@@ -2,14 +2,14 @@
 title: Ahmed al-Haznawi
 category: 1980 births
 summary: Ahmed Ibrahim al-Haznawi al-Ghamdi (October 11, 1980 September 11, 2001) was a Saudi terrorist hijacker.
-tags: 1980 births, 2001 deaths, 2001 suicides, ahmed, haznawi
+tags: 2001 deaths, 2001 suicides, ahmed, haznawi
 ---
 
 Ahmed Ibrahim al-Haznawi al-Ghamdi (October 11, 1980 September 11, 2001) was a Saudi terrorist hijacker. He was one of the four hijackers of United Airlines Flight 93, which was crashed into a field in Stonycreek Township, Pennsylvania, following a passenger revolt, as part of the September 11 attacks.
 He left his family to fight in Chechnya in 2000. He was chosen to participate in the 9/11 attacks. He arrived in the United States in June 2001 under the direction of Al-Qaeda for terrorist attacks, on a tourist visa. Once he was in the U.S., he settled in Florida and helped plan out how the attacks would take place.
 On 11 September 2001, al-Haznawi boarded United Airlines Flight 93 and assisted in the hijacking of the plane so it could be crashed into an iconic building, likely the U.S. Capitol or the White House. al-Haznawi or Ahmed al-Nami are believed to be one of the apparent hijackers to have carried the bomb. Instead, the plane crashed into a field in Somerset County, Pennsylvania, after the passengers on-board started a revolt against al-Haznawi and the other hijackers.
 ## Early life
-Ahmed al-Haznawi was the son of a Saudi imam from the Al-Bahah Province, a province in the south west of Saudi Arabia. Al-Haznawi grew up in the village of Hazna, where his father was a cleric at the mosque in the central marketplace section of the village. Al-Haznawi belonged to a family that was part of the larger Ghamd tribe, sharing the same tribal affiliation with fellow hijackers Saeed al-Ghamdi, Hamza al-Ghamdi, and Ahmed al-Ghamdi. He memorised the Quran, giving him the title hafiz .
+Ahmed al-Haznawi was the son of a Saudi imam from the Al-Bahah Province, a province in the south west of Saudi Arabia. Al-Haznawi grew up in the village of Hazna, where his father was a cleric at the mosque in the central marketplace section of the village. Al-Haznawi belonged to a family that was part of the larger Ghamd tribe, sharing the same tribal affiliation with fellow hijackers Saeed al-Ghamdi, Hamza al-Ghamdi, and Ahmed al-Ghamdi. He memorised the Quran, giving him the title hafiz.
 This group is noted as being some of the more religiously observant of the hijackers, and they are thought to have met one another some time in 1999.
 ## Early activities
 ## 1999–2000
@@ -31,8 +31,8 @@ At least two of the cellphone calls made by passengers indicate that the hijacke
 Passengers on the plane heard through phone calls the fates of the other hijacked planes. A passenger uprising soon took place. Three times in a period of five seconds there were shouts of pain or distress from a hijacker outside the cockpit, suggesting that a hijacker was being attacked by the passengers. Hijacker-pilot Ziad Jarrah crashed the plane into an empty field near Shanksville, Pennsylvania, in order to prevent the passengers from gaining control of the plane. The crash killed everyone on board.
 ## Aftermath
 After the attacks, before the release of the FBI pictures of the hijackers, Arab News reported that al-Haznawi's brother Abdul Rahman had told al-Madinah newspaper that a photograph published by local newspapers bore no resemblance to his brother.
-A videotape titled "The Wills of the New York and Washington Battle Martyrs" was aired on Al Jazeera on April 16, 2002. While the name beneath the speaker read al-Ghamdi , the image is of al-Haznawi speaking. Officials suggested that the name was merely a reference to his tribal affiliation. The film was thought to have been made in March 2001. In it, he talked about his plans to bring the "bloodied message" to America. In September 2002, a similar tape made by Abdulaziz al-Omari appeared.
+A videotape titled "The Wills of the New York and Washington Battle Martyrs" was aired on Al Jazeera on April 16, 2002. While the name beneath the speaker read al-Ghamdi, the image is of al-Haznawi speaking. Officials suggested that the name was merely a reference to his tribal affiliation. The film was thought to have been made in March 2001. In it, he talked about his plans to bring the "bloodied message" to America. In September 2002, a similar tape made by Abdulaziz al-Omari appeared.
 ## In popular culture
-- He has been portrayed by Hugh Mun in the 2005 television film The Flight That Fought Back , Moroccan actor Omar Berdouni in United 93 , and Canadian actor Zak Santiago in Flight 93 .
+- He has been portrayed by Hugh Mun in the 2005 television film The Flight That Fought Back, Moroccan actor Omar Berdouni in United 93, and Canadian actor Zak Santiago in Flight 93.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Ahmed_al-Haznawi

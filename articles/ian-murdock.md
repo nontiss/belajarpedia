@@ -2,7 +2,7 @@
 title: Ian Murdock
 category: 1973 births
 summary: Ian Ashley Murdock (April 28, 1973 – December 28, 2015) was an American software engineer, known for being the founder of the Debian project and Progeny Linux Systems, a commercial Linux company.
-tags: 1973 births, 2015 deaths, 2015 suicides, murdock
+tags: 2015 deaths, 2015 suicides, murdock
 ---
 
 Ian Ashley Murdock (April 28, 1973 – December 28, 2015) was an American software engineer, known for being the founder of the Debian project and Progeny Linux Systems, a commercial Linux company.

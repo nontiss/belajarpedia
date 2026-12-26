@@ -2,7 +2,7 @@
 title: Ateisme di Indonesia
 category: Agama di Indonesia
 summary: Islam adalah agama mayoritas di Indonesia. Sulit untuk menghitung jumlah ateis atau agnostik di negara ini karena tidak dihitung secara resmi oleh sensus penduduk, walaupun hingga Januari 2014 sudah ada 961 orang yang mengaku ateis yang men
-tags: agama di indonesia, tidak beragama menurut negara, hukum di indonesia, ateisme, indonesia
+tags: tidak beragama menurut negara, hukum di indonesia, ateisme, indonesia
 ---
 
 ## Situasi

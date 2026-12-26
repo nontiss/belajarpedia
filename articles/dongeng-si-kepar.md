@@ -23,10 +23,10 @@ Si Kepar pun segera menghampiri dan menyapanya.
 - “Apa yang membawa kamu ke sini, Par?” tanya balik bapak itu.
 Si Kepar pun menceritakan maksud kedatanganya, namun ia tidak menceritakan kalau ibunya masih hidup. Setelah mendengar cerita si Kepar, tahulah Bapak itu bahwa Si Kepar adalah anaknya.
 Sejak itu, Si Kepar mulai silih berganti tinggal bersama ayah atau ibunya. Dalam seminggu, terkadang Si Kepar tidur tiga malam di tempat ayahnya, baru kembali ke tempat ibunya.
-Si Kepar tidak pernah menceritakan kepada ibunya kalau ia tidur ditempat ayahnya. Bahkan, ia mengatakan kepada ibunya, bahwa ayahnya telah meninggal dunia. Semua hal ini dilakukan oleh Si Kepar, karena ia ingin kedua orang tuanya menyatu kembali agar tidak lagi diejek oleh teman-temannya sebagai jazah .
+Si Kepar tidak pernah menceritakan kepada ibunya kalau ia tidur ditempat ayahnya. Bahkan, ia mengatakan kepada ibunya, bahwa ayahnya telah meninggal dunia. Semua hal ini dilakukan oleh Si Kepar, karena ia ingin kedua orang tuanya menyatu kembali agar tidak lagi diejek oleh teman-temannya sebagai jazah.
 Segala daya dan upaya dilakukannya agar keinginannya dapat tercapai, walaupun ia harus berbohong kepada kedua orang tuanya. Setelah berdoa sehari-semalam, Si Kepar mendapat petunjuk dari Yang Mahakuasa. Petunjuk itu adalah menyatakan kehendaknya kepada ibunya untuk memiliki ayah tiri. Harapan ini juga disampaikan kepada ayahnya untukmemiliki ibu tiri. Pada suatu malam, Si Kepar menyampaikan harapannya itu kepadaibunya.
 “Bu, sebenarnya Keparkasihan melihat ibu yang setiap hari bekerja keras untuk memenuhi kebutuhan kita. Jika ibu ingin menikah lagi, Kepar tidak keberatan memiliki ayah tiri.” Mendengar perkataan Kepar itu, ibunya termenung sejenak, lalu berkata, “Benarkah kamu tidak keberatan, Par?”
-“Tidak, Bu! Kepar sangat senang jika memiliki ayah lagi, agar teman-teman Kepar tidak akan lagi mengejek Kepar sebagai jazah ,” Kepar menjelaskan alasan sebenarnya ingin memiliki ayah lagi.
+“Tidak, Bu! Kepar sangat senang jika memiliki ayah lagi, agar teman-teman Kepar tidak akan lagi mengejek Kepar sebagai jazah,” Kepar menjelaskan alasan sebenarnya ingin memiliki ayah lagi.
 “Tapi..., siapa lagi yangmau menikah dengan ibu yang sudah tua ini,” kata ibu Kepar merendah.
 “Ibu tidak perlu khawatir. Serahkan saja masalah itu kepada Kepar,” jawab Kepar dengan perasaan lega, karenajawaban ibunya menandakan bersedia menikah lagi.
 Keesokan harinya, Kepar kemudian pergi ke gunung menemui ayahnya untuk menyampaikan harapan yang sama.

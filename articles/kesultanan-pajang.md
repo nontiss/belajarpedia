@@ -1,11 +1,11 @@
 ---
 title: Kesultanan Pajang
 category: Kesultanan Pajang
-summary: Kesultanan Pajang ( ; Pegon: كسلطانن ڤاجڠ) atau Kerajaan Pajang adalah Kesultanan Islam di Pulau Jawa. Kerajaan ini didirikan oleh Adiwijaya, yang kelak bergelar sebagai Sultan Adiwijaya Pajang.
-tags: kesultanan pajang, kerajaan pajang, kerajaan di nusantara, kesultanan, pajang
+summary: Kesultanan Pajang (Pegon: كسلطانن ڤاجڠ) atau Kerajaan Pajang adalah Kesultanan Islam di Pulau Jawa. Kerajaan ini didirikan oleh Adiwijaya, yang kelak bergelar sebagai Sultan Adiwijaya Pajang.
+tags: kerajaan pajang, kerajaan di nusantara, kesultanan, pajang
 ---
 
-Kesultanan Pajang ( ; Pegon: كسلطانن ڤاجڠ) atau Kerajaan Pajang adalah Kesultanan Islam di Pulau Jawa. Kerajaan ini didirikan oleh Adiwijaya, yang kelak bergelar sebagai Sultan Adiwijaya Pajang. Sejarah empiris mencatat, Kesultanan Pajang merupakan Imperium Islam Jawa abad 16 M yang mampu menyatukan garis pantai Laut Jawa, membentang dari Madura hingga Banten.
+Kesultanan Pajang (Pegon: كسلطانن ڤاجڠ) atau Kerajaan Pajang adalah Kesultanan Islam di Pulau Jawa. Kerajaan ini didirikan oleh Adiwijaya, yang kelak bergelar sebagai Sultan Adiwijaya Pajang. Sejarah empiris mencatat, Kesultanan Pajang merupakan Imperium Islam Jawa abad 16 M yang mampu menyatukan garis pantai Laut Jawa, membentang dari Madura hingga Banten.
 ## Bengawan dan Pajang
 Masyarakat Nusantara dikenal sebagai masyarakat berperadaban tinggi. Di antara bukti penting tingginya peradaban masyarakat Nusantara, adalah keberadaan Prasasti. Baik dalam bentuk lempeng tembaga, maupun pahatan batu. Wilayah sungai Bengawan merupakan kawasan yang banyak ditemui bermacam artefak dan prasasti. Banyak dari prasasti itu, menyimpan informasi terkait besarnya peradaban kuno masyarakat Nusantara.
 Bengawan (yang dulu bernama sungai Wulayu), punya peran besar dalam membangun peradaban Nusantara. Khususnya dalam menjembatani antara peradaban pesisir dan peradaban pegunungan. Jalur Bengawan punya peran penting hampir di setiap zaman dan era peradaban. Tepatnya dari zaman Medang Kuno hingga akhir era Kerajaan Majapahit. Dan ini dibuktikan dari banyaknya temuan artefak sekaligus lempeng prasasti.
@@ -33,7 +33,7 @@ Sesuai catatan Rijklof van Goens, sejak diresmikan Giri Kedaton pada awal abad 1
 Meski usianya tak begitu panjang, legasi dan pengaruh Kesultanan Pajang cukup kuat bertahan lama. Sebab, Kesultanan Pajang membangun ideologi kebudayaan. Khususnya dalam literatur Islam Jawi. Huruf Al Jawi bahkan menjadi identitas resmi kebudayaan Kesultanan Pajang.
 Huruf Al Jawi sudah populer di Pulau Jawa sejak abad 14 M (Trengganu, 1326 M), bersamaan kedatangan Syekh Maulana Malik Ibrahim Gresik. Huruf Al Jawi kian populer ketika Syekh Jumadil Kubro berdakwah di wilayah Bengawan Jipang (Raffles, 1817). Penggunaan huruf Al Jawi kian bergema ketika Sunan Ampel, Sunan Bonang, dan Sunan Giri mulai memproduksi teks-teks Al Jawi sebagai wasilah dakwah.
 Saat Sunan Giri meresmikan pendirian Kesultanan Pajang, huruf Al Jawi secara resmi menjadi huruf administratif yang digunakan Sultan Pajang dalam membangun ideologi Kesultanan Pajang. Huruf Al Jawi adalah bukti otentik Kesultanan Pajang mampu membangun budaya hibrida, merangkul dan merukunkan tradisi lama (Jawa) dan tradisi baru (Islam).
-Bukti legasi Kesultanan Pajang, yang sulit terbantahkan, terdapat pada Naskah Merapi-Merbabu (1592 M). Dalam naskah bernomor PN 9 L 110 , terdapat pembukaan pupuh yang berbunyi: “ Bismillahirrahmanirahim “. Selain itu, pada naskah bernomor PN 7 L 29, terdapat tulisan tentang dialog Rasulullah SAW.
+Bukti legasi Kesultanan Pajang, yang sulit terbantahkan, terdapat pada Naskah Merapi-Merbabu (1592 M). Dalam naskah bernomor PN 9 L 110, terdapat pembukaan pupuh yang berbunyi: “ Bismillahirrahmanirahim “. Selain itu, pada naskah bernomor PN 7 L 29, terdapat tulisan tentang dialog Rasulullah SAW.
 Harus diketahui, Merapi-Merbabu adalah wilayah di kawasan pegunungan (pedalaman Jawa). Wilayah dalam ring satu Kesultanan Pajang. Sementara tahun 1592 M menjadi periode puncak Kesultanan Pajang dalam membawa Islam ke wilayah selatan (pegunungan). Ini bukti penting bahwa Kesultanan Pajang, secara empiris, menjunjung tinggi tradisi keilmuan dan ramah pada perbedaan.
 ## Peran Walisongo
 Kesultanan Pajang didirikan Para Wali sebagai representasi kehadiran Islam di Pulau Jawa. Baik di wilayah Pesisir (utara Jawa), maupun wilayah pegunungan (selatan Jawa). Pendirian Kesultanan Pajang dibidani sejumlah Wali yang memiliki basis dakwah di kawasan pesisir, tengah, dan selatan Pulau Jawa.
@@ -41,7 +41,7 @@ Dalam karya sastra Babad Tanah Jawa (1874 M) yang dipopulerkan Pakubuwana dan JJ
 Secara literatur, istilah Walisongo muncul pertama pada Babad Tanah Jawa. Pakem standar yang menyebut jumlah Wali ada sembilan orang, sumber tertuanya adalah karya sastra di era Pakubuwana dan JJ. Meinsma. Sebelum era sastra Babad Tanah Jawa, tak ditemui istilah Walisongo, tetapi Walisana.
 Sementara karya turunan dari Babad Tanah Jawa seperti Babad Kartasura, Babad Banten, Babad Bandawasa, Babad Pathi, Babad Ajisoko, Babad Wirasaba, Babad Brebes, Babad Brawijaya, Babad Dipanegara, Babad Kebumen, Babad Trunojoyo juga memiliki informasi yang tak jauh berbeda dari sumber utamanya, yaitu Babad Tanah Jawa.
 Pakem jumlah Wali sebanyak sembilan orang, berdampak pada kerap terjadinya kesalahan logika periodisasi. Misalnya, Syekh Maulana Malik Ibrahim Gresik digolongkan kedalam generasi Sunan Ampel. Padahal, Syekh Maulana Malik Ibrahim sudah wafat, bahkan ketika Sunan Ampel belum memulai gerakan dakwah. (Sunyoto, 2012)
-Dalam Kitab Walisana , literatur yang jauh lebih tua dibanding sastra Babad Tanah Jawa, memberi informasi sedikit berbeda. Literatur yang ditulis pada awal abad 16 M tersebut tidak menyebut Walisongo, tapi Walisana . "Sana" merupakan bahasa Jawa kuno berarti tempat atau daerah. Walisana berarti Wali di suatu daerah.
+Dalam Kitab Walisana, literatur yang jauh lebih tua dibanding sastra Babad Tanah Jawa, memberi informasi sedikit berbeda. Literatur yang ditulis pada awal abad 16 M tersebut tidak menyebut Walisongo, tapi Walisana. "Sana" merupakan bahasa Jawa kuno berarti tempat atau daerah. Walisana berarti Wali di suatu daerah.
 Berdasar Kitab Walisana, jumlah Wali pada awal abad 16 M sebanyak delapan orang. Yaitu; (1) Sunan Ampel di Surabaya, (2) Sunan Gunung Jati di Cirebon, (3) Sunan Ngudung di Jipang, (4) Sunan Giri di Gresik, (5) Sunan Bonang di Tuban, (6) Sunan Alim di Majagung, (7) Sunan Mahmud di Drajat, dan (8) Sunan Kalijaga.
 Istilah Walisana berkonsep Wali Wolu Siji Tinari. Setiap zaman dan era selalu memunculkan tokoh-tokoh yang berbeda, berbasis titik kewilayahan dakwahnya. Walisana tidak berbasis pakem nama seperti Babad Tanah Jawa, tapi berbasis kewilayahan dakwah. Dalam konsep Walisana, memungkinkan cukup banyak nama Wali di tiap kewilayahan zaman.
 Lahirnya Kesultanan Pajang pada awal abad 16 M, selain dipengaruhi hubungan baik antara Bhre Pandansalas dan Bhre Pajang (dua penguasa di periode akhir Majapahit), juga dibidani sejumlah Wali. Di antaranya Sunan Giri yang berdakwah di Pesisir Utara Jawa, Sunan Ngudung yang berdakwah di Bengawan (tengah) Jawa, dan Wali Tembayat yang berada di Pegunungan (selatan) Jawa.
@@ -61,7 +61,7 @@ Pada tahun 1618 raja terakhir dari keluarga raja Pajang, setelah menderita kekal
 ## Daftar Kepala Daerah
 ## Saat Menjadi bawahan Majapahit
 Pajang menjadi negeri bawahan Majapahit yang paling utama. Raja yang memimpin bergelar Bhre Pajang
-Bhre Pajang yang pernah menjabat ialah :
+Bhre Pajang yang pernah menjabat ialah:
 1. Rajasaduhita Iswari Dyah Nirtaja 1350-1388
 2. Suhita 1389-1415
 3. Sureswari 1429-1450

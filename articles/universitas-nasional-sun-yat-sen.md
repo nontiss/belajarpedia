@@ -1,11 +1,11 @@
 ---
 title: Universitas Nasional Sun Yat-sen
 category: Perguruan tinggi di Taiwan
-summary: Universitas Nasional Sun Yat-sen (Hanzi: 國立中山大學, bahasa Inggris: National Sun Yat-sen University ) adalah universitas riset intensif penelitian yang terkenal di Taiwan yang berlokasi di Kota Kaohsiung, terdiri dari pantai Selat Taiwan.
-tags: perguruan tinggi di taiwan, universitas, nasional
+summary: Universitas Nasional Sun Yat-sen (Hanzi: 國立中山大學, bahasa Inggris: National Sun Yat-sen University) adalah universitas riset intensif penelitian yang terkenal di Taiwan yang berlokasi di Kota Kaohsiung, terdiri dari pantai Selat Taiwan.
+tags: universitas, nasional
 ---
 
-Universitas Nasional Sun Yat-sen (Hanzi: 國立中山大學, bahasa Inggris: National Sun Yat-sen University ) adalah universitas riset intensif penelitian yang terkenal di Taiwan yang berlokasi di Kota Kaohsiung, terdiri dari pantai Selat Taiwan. NSYSU terdaftar sebagai salah satu dari enam universitas nasional dalam penelitian, dan di antara sekolah tinggi maritim dan sekolah bisnis di Asia Timur.
+Universitas Nasional Sun Yat-sen (Hanzi: 國立中山大學, bahasa Inggris: National Sun Yat-sen University) adalah universitas riset intensif penelitian yang terkenal di Taiwan yang berlokasi di Kota Kaohsiung, terdiri dari pantai Selat Taiwan. NSYSU terdaftar sebagai salah satu dari enam universitas nasional dalam penelitian, dan di antara sekolah tinggi maritim dan sekolah bisnis di Asia Timur.
 Universitas ini berawal dari Universitas Nasional Guangdong yang didirikan oleh Sun Yat-sen di Guangzhou pada tahun 1924. Setelah pemerintah nasionalis mundur ke Taiwan, presiden Chih-Peng Li memutuskan untuk menyelenggarakan sebuah universitas di selatan Taiwan yang saat itu baru memiliki Universitas Provinsi Taiwan Cheng Kung sebagai satu-satunya universitas. Atas dasar inisiatif inilah, Universitas Nasional Sun Yat-sen didirikan di tepi laut di kota Kaohsiung pada bulan Juli 1980.
 NSYSU adalah universitas komprehensif nasional pertama di Taiwan Selatan, Terletak di samping Pelabuhan Kaohsiung dan pangkalan militer, kampus NSYSU adalah habitat dan benteng alami, dikelilingi empat sisi oleh laut dan gunung, ini menjadikannya benteng alami.
 ## Pendidikan dan penelitian

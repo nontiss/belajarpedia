@@ -1,11 +1,11 @@
 ---
 title: Idjon Djanbi
 category: Tokoh militer Indonesia
-summary: Letnan Kolonel (Purn.) Mochammad Idjon Djanbi ( ) yang sebelumnya dikenal sebagai Rodes Barendrecht "Rokus" Visser , juga dieja Barendregt , adalah seorang prajurit Indonesia kelahiran Belanda yang bertugas sebagai komando Belanda selama Pe
-tags: tokoh militer indonesia, komandan jenderal kopassus, tokoh yang berpindah agama ke islam, idjon, djanbi
+summary: Letnan Kolonel (Purn.) Mochammad Idjon Djanbi yang sebelumnya dikenal sebagai Rodes Barendrecht "Rokus" Visser, juga dieja Barendregt, adalah seorang prajurit Indonesia kelahiran Belanda yang bertugas sebagai komando Belanda selama Pe
+tags: komandan jenderal kopassus, tokoh yang berpindah agama ke islam, idjon, djanbi
 ---
 
-Letnan Kolonel (Purn.) Mochammad Idjon Djanbi ( ) yang sebelumnya dikenal sebagai Rodes Barendrecht "Rokus" Visser , juga dieja Barendregt , adalah seorang prajurit Indonesia kelahiran Belanda yang bertugas sebagai komando Belanda selama Perang Dunia II, perwira Korps Speciale Troepen dan akhirnya menjadi komandan pertama Kopassus.
+Letnan Kolonel (Purn.) Mochammad Idjon Djanbi yang sebelumnya dikenal sebagai Rodes Barendrecht "Rokus" Visser, juga dieja Barendregt, adalah seorang prajurit Indonesia kelahiran Belanda yang bertugas sebagai komando Belanda selama Perang Dunia II, perwira Korps Speciale Troepen dan akhirnya menjadi komandan pertama Kopassus.
 ## Karier militer
 ## Karier di militer Belanda
 Terlahir sebagai putra seorang petani Tulip yang sukses. Selepas menyelesaikan kuliahnya, Visser muda membantu ayahnya berjualan bola lampu di London. Ketika itu perang dunia kedua dimulai dan karena tidak bisa pulang ke Belanda yang dikuasai oleh Jerman, Visser mendaftarkan pada dinas Ketentaraan Belanda yang mengungsi ke Britania dan membentuk kekuatan baru di sana. Setelah itu dia ditugaskan menjadi sopir Ratu Wilhelmina. Setelah setahun di pos tersebut dia mengundurkan diri dan mendaftarkan diri sebagai operator radio (Radioman) di pasukan Belanda ke-2 (2nd Dutch Troop). Bersama dengan pasukan sekutu, Visser merasakan operasi tempurnya yang pertama, yaitu Operasi Market Garden pada bulan September 1944, saat itu pasukan Belanda ke 2 bagian di mana Visser berada, dimasukkan dalam Divisi Lintas Udara 82 Amerika Serikat. Diterjunkan melalui pesawat layang Visser dan teman-teman Amerikanya mendarat di bagian dengan konsentrasi pasukan Jerman yang tinggi. Dua bulan kemudian saat dikumpulkan kembali, Visser digabungkan dengan pasukan Sekutu yang lain dan melakukan operasi pendaratan amfibi di Walcheren, sebuah kawasan pantai di Belanda bagian selatan.

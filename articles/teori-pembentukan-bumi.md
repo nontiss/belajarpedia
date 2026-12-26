@@ -2,7 +2,7 @@
 title: Teori pembentukan Bumi
 category: Astronomi
 summary: Teori pembentukan Bumi adalah berbagai teori yang diajukan sebagai penjelasan asal-usul terbentuknya Bumi. Banyak ilmuwan yang meneliti dan menyimpulkan peristiwa terbentuknya Bumi, dengan berbagai teori dan hipotesis mereka.
-tags: astronomi, teori, pembentukan
+tags: teori, pembentukan
 ---
 
 Teori pembentukan Bumi adalah berbagai teori yang diajukan sebagai penjelasan asal-usul terbentuknya Bumi. Banyak ilmuwan yang meneliti dan menyimpulkan peristiwa terbentuknya Bumi, dengan berbagai teori dan hipotesis mereka.

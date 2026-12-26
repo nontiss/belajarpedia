@@ -2,10 +2,10 @@
 title: Hikmah Ilahi Tafakur
 category: Sinetron Indonesia
 summary: Hikmah Ilahi Tafakur adalah miniseri televisi Indonesia produksi MD Entertainment yang ditayangkan perdana 26 September 2012 pukul 22.00 WIB di MNCTV.
-tags: sinetron indonesia, seri md entertainment, seri televisi indonesia tahun 2012, hikmah, ilahi
+tags: seri md entertainment, seri televisi indonesia tahun 2012, hikmah, ilahi
 ---
 
-Hikmah Ilahi Tafakur adalah miniseri televisi Indonesia produksi MD Entertainment yang ditayangkan perdana 26 September 2012 pukul 22.00 WIB di MNCTV. Serial ini disutradarai oleh H.Encep Masduki .dan dibintangi oleh Andrew Andika, Ririn Dwi Ariyanti dan Ricky Djauhari.
+Hikmah Ilahi Tafakur adalah miniseri televisi Indonesia produksi MD Entertainment yang ditayangkan perdana 26 September 2012 pukul 22.00 WIB di MNCTV. Serial ini disutradarai oleh H.Encep Masduki.dan dibintangi oleh Andrew Andika, Ririn Dwi Ariyanti dan Ricky Djauhari.
 Ini adalah serial bersambung yang menggunakan azab pertama di Indonesia.
 ## Sinopsis
 Elang adalah pemuda kota yang tinggal di rumah mewah orang tuanya. Ayahnya bernama Setiawan, yang mempunyai masa lalu buruk kehilangan seorang putra pertama yang di anggap sebagai putra keberuntungan, hingga akhirnya ia sangat membenci Allah. Dan apa yang di alami Setiawan terjadi juga di sebuah desa Nuhunwatu, di mana dahulu saat mereka di landa musim paceklik, mereka yang tidak sabar merasa Allah tidak dapat berbuat apa-apa untuk menolong mereka. Hingga akhirnya mereka merasa tidak memerlukan Allah untuk melakukan apapun. Bahkan sampai sekarang, mereka terus menerus berbuat maksiat. Dan seorang Ustadz bernama Bukhori, merasa sedih dengan keadaan di desa tersebut, Ustadz berharap suatu hari akan datang seseorang yang bisa mengubah keadaan di desa penuh maksiat tersebut.

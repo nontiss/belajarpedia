@@ -1,11 +1,11 @@
 ---
 title: SpongeBob vs. The Big One
 category: SpongeBob SquarePants
-summary: SpongeBob vs. The Big One adalah episode ke-111 dari seri animasi SpongeBob SquarePants . Episode ini pertama ditayangkan di Nickelodeon di Amerika Serikat pada 17 April 2009.
-tags: spongebob squarepants, episode spongebob squarepants, episode televisi tahun 2009, spongebob
+summary: SpongeBob vs. The Big One adalah episode ke-111 dari seri animasi SpongeBob SquarePants. Episode ini pertama ditayangkan di Nickelodeon di Amerika Serikat pada 17 April 2009.
+tags: episode spongebob squarepants, episode televisi tahun 2009, spongebob
 ---
 
-SpongeBob vs. The Big One adalah episode ke-111 dari seri animasi SpongeBob SquarePants . Episode ini pertama ditayangkan di Nickelodeon di Amerika Serikat pada 17 April 2009. Dalam episode ini, SpongeBob dan teman-temannya terbawa ombak ke tempat yang jauh dan harus mencari cara pulang.
+SpongeBob vs. The Big One adalah episode ke-111 dari seri animasi SpongeBob SquarePants. Episode ini pertama ditayangkan di Nickelodeon di Amerika Serikat pada 17 April 2009. Dalam episode ini, SpongeBob dan teman-temannya terbawa ombak ke tempat yang jauh dan harus mencari cara pulang.
 Episode ini diarahkan oleh Andrew Overtoom dan Alan Smart. Ditulis oleh Aaron Springer, Steven Banks dan Paul Tibbitt, episode ini adalah bagian dari perayaan ulang tahun seri SpongeBob SquarePants yang kesepuluh. Episode ini memiliki beberapa bintang tamu yaitu Johnny Depp sebagai pengisi suara Jack Kahuna Laguna, Davy Jones sebagai dirinya dan Bruce Brown sebagai narator. Ketika dirilis, episode ini ditonton sekitar 5,8 orang dan mendapat ulasan positif. Pada 3 Maret 2009, DVD dan permainan video berdasarkan episode ini dirilis.
 ## Plot
 Mr. Krabs menayadari bahwa orang-orang sedang berada di pantai. Jadi dia, SpongeBob, dan Squidward pergi ke sana. Di sana mereka bertemu Patrick dan Sandy. Patrick membuat papan seluncur Mr. Krabs, SpongeBob dan Squidward tidak seimbang dan membawa mereka dan Sandy jauh dari Goo Lagoon. SpongeBob, Patrick dan Squidward terbawa ke pulau yang didiami beberapa remaja, Mr. Krabs dan mesin kasirnya yang dia sebut "Cashie" terbawa ke Segitiga Dutchman, dan Sandy terbawa ke pulau terpencil.
@@ -17,6 +17,6 @@ Carey Bryson di About.com berkata bahwa "orang tua juga akan senang, karena epis
 Pada 2010, episode ini dinominasikan pada Golden Reel Awards untuk Best Sound Editing: Television Animation. Episode ini juga dinominasikan pada 37th Annie Awards untuk Best Home Entertainment Production untuk DVD-nya.
 Lesley Aeschiliman di Yahoo! Voices berkata "Tahun ini adalah ulang tahun SpongeBob SquarePants yang kesepuluh, dan aku benci mengatakan ini, tetapi SpongeBob sudah benar-benar terlihat menua akhir-akhir ini. Spesial ini tidak layak menjadi bagian dari tahun dengan kejadian penting untuk seri televisi."
 ## Barang dagangan
-SpongeBob vs. The Big One: Beach Party Cook-Off , permainan video berdasarkan episode ini, dirilis untuk Nintendo DS. Permainan ini dikeluarkan THQ, dan dirilis 3 Maret 2009. Buku berdasarkan episode ini dirilis pada 2009. Buku ini berjudul Surf's Up, SpongeBob! ditulis oleh David Lewman, dan dikeluarkan Simon Spotlight/Nickelodeon.
+SpongeBob vs. The Big One: Beach Party Cook-Off, permainan video berdasarkan episode ini, dirilis untuk Nintendo DS. Permainan ini dikeluarkan THQ, dan dirilis 3 Maret 2009. Buku berdasarkan episode ini dirilis pada 2009. Buku ini berjudul Surf's Up, SpongeBob! ditulis oleh David Lewman, dan dikeluarkan Simon Spotlight/Nickelodeon.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/SpongeBob_vs._The_Big_One

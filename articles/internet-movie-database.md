@@ -1,11 +1,11 @@
 ---
 title: Internet Movie Database
 category: Situs web film
-summary: IMDB ( Internet Movie Database ) adalah sebuah basis data daring informasi yang berkaitan dengan film, acara televisi, video rumahan, dan permainan video, dan acara internet, termasuk daftar pemeran, biografi kru produksi dan personel, ring
-tags: situs web film, situs web amerika serikat, internet, movie, database
+summary: IMDB (Internet Movie Database) adalah sebuah basis data daring informasi yang berkaitan dengan film, acara televisi, video rumahan, dan permainan video, dan acara internet, termasuk daftar pemeran, biografi kru produksi dan personel, ring
+tags: situs web amerika serikat, internet, movie, database
 ---
 
-IMDB ( Internet Movie Database ) adalah sebuah basis data daring informasi yang berkaitan dengan film, acara televisi, video rumahan, dan permainan video, dan acara internet, termasuk daftar pemeran, biografi kru produksi dan personel, ringkasan alur cerita, trivia, dan ulasan serta penilaian oleh penggemar. Sebuah fitur penggemar tambahan, papan pesan, telah dinonaktifkan pada Februari 2017. Awalnya situs ini dioperasikan oleh penggemar, lalu basis data kemudian dimiliki dan dioperasikan oleh IMDB.com Inc., sebuah anak perusahaan dari Amazon.
+IMDB (Internet Movie Database) adalah sebuah basis data daring informasi yang berkaitan dengan film, acara televisi, video rumahan, dan permainan video, dan acara internet, termasuk daftar pemeran, biografi kru produksi dan personel, ringkasan alur cerita, trivia, dan ulasan serta penilaian oleh penggemar. Sebuah fitur penggemar tambahan, papan pesan, telah dinonaktifkan pada Februari 2017. Awalnya situs ini dioperasikan oleh penggemar, lalu basis data kemudian dimiliki dan dioperasikan oleh IMDB.com Inc., sebuah anak perusahaan dari Amazon.
 , IMDb memiliki kira-kira 5.3 juta film/acara (termasuk episode masing-masing) dan 9.3 tokoh di basis data tersebut. IMDb juga memiliki 83 juta pengguna terdaftar.
 ## Fitur
 Halaman film dan bakat dari IMDb dapat diakses oleh semua pengguna internet, tetapi proses pendaftaran diperlukan untuk berkontribusi informasi ke situs.
@@ -17,7 +17,7 @@ IMDb berasal dari posting Usenet oleh penggemar film Inggris dan programmer komp
 Pada akhir 1990, daftar itu mencakup hampir 10.000 film dan serial televisi yang berkorelasi dengan aktor dan aktris yang muncul di dalamnya. Pada 17 Oktober 1990, Needham mengembangkan dan memposting koleksi Unix shell scripts yang dapat digunakan untuk mencari empat daftar, dan dengan demikian database yang akan menjadi IMDb lahir. Pada saat itu, itu dikenal sebagai "basis data film rec.arts.movies".
 ## Sebagai Anak Perusahaan Amazon.com (1998 - Sekarang)
 Pada tahun 1998, Jeff Bezos, pendiri, pemilik, dan CEO Amazon.com, mencapai kesepakatan dengan Needham dan pemegang saham utama lainnya untuk membeli IMDb secara langsung sekitar $ 55 juta dan melampirkannya ke Amazon sebagai anak perusahaan, perusahaan swasta. Ini memberi IMDb kemampuan untuk membayar gaji pemegang saham untuk pekerjaan mereka, sementara Amazon.com akan dapat menggunakan IMDb sebagai sumber iklan untuk menjual DVD dan kaset video.
-IMDb terus memperluas fungsinya. Pada 15 Januari 2002, ia menambahkan layanan berlangganan yang dikenal sebagai IMDbPro, yang ditujukan untuk para profesional hiburan. IMDbPro diumumkan dan diluncurkan pada Festival Film Sundance 2002 . Ini menyediakan berbagai layanan termasuk produksi film dan rincian box office, serta direktori perusahaan dan kemampuan pelanggan untuk menambahkan halaman informasi pribadi dengan rincian yang berbeda dengan halaman tentang mereka yang muncul dalam database.
+IMDb terus memperluas fungsinya. Pada 15 Januari 2002, ia menambahkan layanan berlangganan yang dikenal sebagai IMDbPro, yang ditujukan untuk para profesional hiburan. IMDbPro diumumkan dan diluncurkan pada Festival Film Sundance 2002. Ini menyediakan berbagai layanan termasuk produksi film dan rincian box office, serta direktori perusahaan dan kemampuan pelanggan untuk menambahkan halaman informasi pribadi dengan rincian yang berbeda dengan halaman tentang mereka yang muncul dalam database.
 ## Sebagai Perusahaan Independen
 Pada tahun 1996 IMDb didirikan di Inggris, menjadi Founder Internet Movie Database Ltd. Kolonel Needham menjadi pemilik utama sekaligus sebagai kepala boneka. Pendapatan umum untuk operasi situs dihasilkan melalui iklan, perizinan dan kemitraan.
 ## IMDb pro
@@ -39,7 +39,7 @@ IMDb memiliki situs dalam bahasa Inggris serta versi yang diterjemahkan sepenuhn
 ## Fitur Baru
 ## Ranking
 IMDb Top 250 adalah daftar dari 250 film berperingkat teratas, berdasarkan peringkat oleh pengguna terdaftar dari situs web menggunakan metode yang dijelaskan. Pada 7 Februari 2019, The Shawshank Redemption berada di urutan pertama dalam daftar. Peringkat "Top 250" hanya berdasarkan pada peringkat "regular voters". Jumlah suara yang harus dilakukan oleh pengguna terdaftar untuk dianggap sebagai pengguna yang memilih secara teratur telah dirahasiakan. IMDb telah menyatakan bahwa untuk mempertahankan keefektifan daftar Top 250 mereka "dengan sengaja tidak mengungkapkan kriteria yang digunakan seseorang untuk dihitung sebagai pemilih biasa". Selain bobot lainnya, 250 film Top juga didasarkan pada formula peringkat tertimbang yang disebut dalam ilmu aktuaria sebagai formula kredibilitas. Label ini muncul karena suatu statistik dianggap lebih kredibel, semakin besar jumlah informasi individu; dalam hal ini dari pengguna yang memenuhi syarat yang mengirimkan peringkat. Meskipun rumus saat ini tidak diungkapkan, IMDb awalnya menggunakan rumus berikut untuk menghitung peringkat tertimbang mereka:
-Yang di mana :
+Yang di mana:
 - = peringkat tertimbang
 - = rata-rata untuk film sebagai angka dari 1 hingga 10 (rata-rata) = (Nilai).
 - = jumlah vote untuk film = (voting).
@@ -50,7 +50,7 @@ IMDb juga memiliki fitur Bottom 100 yang dirangkai melalui proses serupa meskipu
 Daftar Top 250 terdiri dari berbagai film fitur, termasuk rilis utama, film kultus, film independen, film yang mendapat pujian kritis, film bisu, dan film berbahasa non-Inggris. Dokumenter, film pendek, dan episode TV saat ini tidak termasuk.
 Sejak 2015, telah ada daftar Top 250 yang ditujukan untuk acara televisi berperingkat.
 ## Kasus pengadilan
-Pada tahun 2011, dalam kasus Hoang V . Amazon.com , IMDb dituntut oleh seorang aktris anonim dengan harga lebih dari US $ 1.000.000 karena IMDb mengungkapkan usianya (40, pada saat itu). Aktris tersebut mengklaim bahwa mengungkapkan usianya dapat menyebabkan dia kehilangan peluang akting. Hakim Marsha J. Pechman, seorang hakim distrik AS di Seattle, menolak gugatan itu, mengatakan aktris itu tidak memiliki alasan untuk melanjutkan dengan pengaduan tanpa nama. Aktris mengajukan ulang dan mengungkapkan bahwa dia adalah Huong Hoang dari Texas, yang menggunakan nama panggung Junie Hoang. Pada 2013, Pechman memberhentikan semua penyebab tindakan kecuali pelanggaran klaim kontrak terhadap IMDb, juri kemudian memihak IMDb pada klaim itu. Pengadilan Banding untuk Sirkuit Kesembilan menegaskan putusan pengadilan distrik pada bulan Maret 2015.
+Pada tahun 2011, dalam kasus Hoang V. Amazon.com, IMDb dituntut oleh seorang aktris anonim dengan harga lebih dari US $ 1.000.000 karena IMDb mengungkapkan usianya (40, pada saat itu). Aktris tersebut mengklaim bahwa mengungkapkan usianya dapat menyebabkan dia kehilangan peluang akting. Hakim Marsha J. Pechman, seorang hakim distrik AS di Seattle, menolak gugatan itu, mengatakan aktris itu tidak memiliki alasan untuk melanjutkan dengan pengaduan tanpa nama. Aktris mengajukan ulang dan mengungkapkan bahwa dia adalah Huong Hoang dari Texas, yang menggunakan nama panggung Junie Hoang. Pada 2013, Pechman memberhentikan semua penyebab tindakan kecuali pelanggaran klaim kontrak terhadap IMDb, juri kemudian memihak IMDb pada klaim itu. Pengadilan Banding untuk Sirkuit Kesembilan menegaskan putusan pengadilan distrik pada bulan Maret 2015.
 ## Pranala & Referensi
 - Internet Movie Database
 

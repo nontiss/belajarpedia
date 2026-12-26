@@ -2,7 +2,7 @@
 title: Peristiwa Asama-Sansō
 category: Jepang pascaperang
 summary: adalah peristiwa penyanderaan di Karuizawa, Nagano, Prefektur Nagano, Jepang dari 19 Februari hingga 28 Februari 1972.
-tags: jepang pascaperang, sejarah jepang, peristiwa, asama
+tags: sejarah jepang, peristiwa, asama
 ---
 
 adalah peristiwa penyanderaan di Karuizawa, Nagano, Prefektur Nagano, Jepang dari 19 Februari hingga 28 Februari 1972. Kesatuan polisi huru-hara mengepung sebuah rumah peristirahatan tempat disanderanya istri seorang pengelola penginapan di kaki Gunung Asama. Operasi pembebasan sandera dijadikan tayangan langsung oleh jaringan televisi Jepang. Tayangan langsung berdurasi 19 jam 40 menit ini merupakan siaran langsung secara maraton yang pertama kalinya di Jepang.

@@ -1,11 +1,11 @@
 ---
 title: Ibnu al-Farid
 category: Penyair Arab
-summary: Ibn al-Farid atau Ibn Farid bahasa Arab: عمر بن علي ابن الفريد ( Umar ibn 'Alī ibn al-Fārid) (1181-1235) adalah seorang penyair Arab.
-tags: penyair arab, farid
+summary: Ibn al-Farid atau Ibn Farid bahasa Arab: عمر بن علي ابن الفريد (Umar ibn 'Alī ibn al-Fārid) (1181-1235) adalah seorang penyair Arab.
+tags: farid
 ---
 
-Ibn al-Farid atau Ibn Farid bahasa Arab: عمر بن علي ابن الفريد ( Umar ibn 'Alī ibn al-Fārid) (1181-1235) adalah seorang penyair Arab.
+Ibn al-Farid atau Ibn Farid bahasa Arab: عمر بن علي ابن الفريد (Umar ibn 'Alī ibn al-Fārid) (1181-1235) adalah seorang penyair Arab.
 Dia dilahirkan di Kairo, tinggal selama beberapa waktu di Mekkah dan meninggal di Kairo. Puisinya secara menyeluruh mengikuti aliran Sufi, dan dia termasuk penyair Arab yang paling luar biasa.
 Puisi Shaykh Umar Ibn al-Farid dianggap oleh banyak orang sebagai puncak bahasa Arab, meskipun secara mengherankan dia secara luas tidak diketahui di dunia Barat. (Rumi dan Hafiz, mungkin yang dikenal yang terbaik di sebelah barat penyair Sufi luar biasa, keduanya menulis terutama di dalam bahasa Parsi, tak ada dalam bahasa Arab.) Dua karya agung Ibn al-Farid adalah Ode Minuman Anggur, meditasi indah tentang "minuman anggur" kebahagiaan luar biasa, dan Puisi Jalan Sufi, eksplorasi dalam pengalaman rohani sepanjang jalur Sufi dan barangkali yang paling panjang sepanjang sejarah puisi di bahasa Arab. Puisinya sudah mengilhami berbagai ulasan rohani sepanjang berabad-abad.
 ## Riwayat
@@ -24,12 +24,12 @@ Ibnu alFarid berkata, “Aku melihat ke arah yang beliau tunjuk, aku pun melihat
 Begitulah Ibnu alFarid berangkat ke Hijaz, di sana selama 15 tahun. Kembali tahun 629 H kerana dipanggil oleh gurunya, pedagang depan madrasah asSuyufiah yang menghubungi dia melalui panggilan keruhanian, untuk kembali ke Mesir demi menghadiri kematian si guru mulia, mentajhiz (memandikan, mengkafani), menyalatkan dan menguburkan.
 Dia menghabiskan empat tahun terakhir kehidupan Ibn al-Farrid dalam Iktikaf di ruang Al-Kitaba di Masjid Al-Azhar di Kairo. Banyak yang datang kepadanya. Dia menghabiskan sebagian waktunya dengan Kashida Kashida, yang dia buat terutama di Hijazz.
 Pada saat lumpuh, dia ditunjukkan surga. Dia menangis dan memanggil "Oh".
-Jika aku jatuh cinta padamu .. اقدر أيت فقد عتأيامي
+Jika aku jatuh cinta padamu.. اقدر أيت فقد عتأيامي
 “Ketika aku melihatmu mencintai posisiku di sisimu, itu berarti hari sudah berakhir (tidak berguna).”
 Sayyiduna Ibrahim, muridnya, “Ya sayyidi, ini adalah posisi yang mulia.”
 Ibn Al Farid, “Oh, Ibrahim, Labia al Adawiya berkata. Ini bukan posisi yang saya cari, saya menghabiskan hidup saya dalam perjalanan menuju dia.”
 Kemudian Ibn al-Farido menjadi tenang dan tersenyum. Genaza berpartisipasi dalam doa, tinggal di dekat makam selama tiga hari tiga malam, dan kemudian pergi ke desanya.
-Ibn al-Farid adalah seorang pria yang mengkhususkan diri dalam berbagai tindakan ibadah sepanjang Ramadhan ... tapi baginya seluruh hidupnya adalah Ramadhan.
+Ibn al-Farid adalah seorang pria yang mengkhususkan diri dalam berbagai tindakan ibadah sepanjang Ramadhan... tapi baginya seluruh hidupnya adalah Ramadhan.
 Ibn Alfarid meninggal pada 632 M dan dimakamkan di Safa Almukatam yang diberkati, di mana banyak ulama dan Auria dimakamkan.
 Ibn al-Farid dimakamkan di kaki guru mulianya Muhammad al-Bakar. Rahimahumara.
 

@@ -2,7 +2,7 @@
 title: Admiralty (United Kingdom)
 category: Admiralty
 summary: The Admiralty was a department of the Kingdom of Great Britain and from 1801 of the Government of the United Kingdom that was responsible for the command of the Royal Navy.
-tags: admiralty, defunct departments of the government of the united kingdom, royal navy, united, kingdom
+tags: defunct departments of the government of the united kingdom, royal navy, united, kingdom
 ---
 
 The Admiralty was a department of the Kingdom of Great Britain and from 1801 of the Government of the United Kingdom that was responsible for the command of the Royal Navy.

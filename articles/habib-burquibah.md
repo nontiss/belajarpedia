@@ -1,11 +1,11 @@
 ---
 title: Habib Burquibah
 category: Presiden Tunisia
-summary: Habib Burquibah (حبيب بورقيبة) ( ) atau disebut dengan Habib Bourguiba dalam ejaan bahasa Prancis ialah Presiden Tunisia dari 25 Juli 1957 hingga 7 November 1987.
-tags: presiden tunisia, pemimpin perang dingin, habib, burquibah
+summary: Habib Burquibah (حبيب بورقيبة) atau disebut dengan Habib Bourguiba dalam ejaan bahasa Prancis ialah Presiden Tunisia dari 25 Juli 1957 hingga 7 November 1987.
+tags: pemimpin perang dingin, habib, burquibah
 ---
 
-Habib Burquibah (حبيب بورقيبة) ( ) atau disebut dengan Habib Bourguiba dalam ejaan bahasa Prancis ialah Presiden Tunisia dari 25 Juli 1957 hingga 7 November 1987. Ia sering disamakan dengan pemimpin Turki Kemal Atatürk sebab reformasi sekuler yang dilakukan selama pemerintahannya.
+Habib Burquibah (حبيب بورقيبة) atau disebut dengan Habib Bourguiba dalam ejaan bahasa Prancis ialah Presiden Tunisia dari 25 Juli 1957 hingga 7 November 1987. Ia sering disamakan dengan pemimpin Turki Kemal Atatürk sebab reformasi sekuler yang dilakukan selama pemerintahannya.
 ## Latar belakang dan ‘pejuang kemerdekaan’
 Habib Burquibah terlahir di kota pesisir Monastir. Ia belajar hukum di Universitas Paris. Ia menjadi anggota Partai Destour (Konstitusi) yang netral pada 1921. Ia menginginkan aksi politik yang lebih tegas, sehingga membentuk Partai Neo-Destour pada 1934 untuk 'kemerdekaan Tunisia.' Partai ini dilarang pemerintah kolonial Prancis karena memimpin perlawanan rakyat terutama buruh untuk mogok dan unjuk rasa. Karena kegiatan politiknya, Bourguiba dipenjara di Prancis (1934-1936 dan 1938-1943), tetapi melarikan diri ke Timur Tengah (1945-1949) dan berkeliling dunia (1951) untuk memperjuangkan 'kemerdekaan' Tunisia. Pada Februari 1952 ia dan pemimpin Neo-Destour lainnya ditangkap sehingga menimbulkan unjuk rasa dan kerusuhan di seluruh pelosok Tunisia. Pada 27 Februari 1956, ia memimpin delegasi Tunisia untuk perundingan kemerdekaan di Paris, dan sebulan kemudian Prancis secara resmi mengakui 'kemerdekaan' Tunisia.
 Habib Burquibah menikah dengan wanita Prancis bernama Mathilde le Fras (Mathilde Lorrain), dan memiliki seorang putra bernama Habib Bourguiba Jr. Pasangan ini cerai pada 1961. Bourguiba lalu menikah dengan Wassila ben Amar yang berakhir dengan perceraian pada 1986.

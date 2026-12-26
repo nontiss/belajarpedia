@@ -1,11 +1,11 @@
 ---
 title: Mary, Ratu Skotlandia
 category: Penguasa Skotlandia
-summary: Mary, Ratu Skotlandia ( ) atau juga dikenal sebagai Mary Stuart atau Mary I dari Skotlandia , adalah Ratu Skotlandia dari 14 Desember 1542 sampai 24 Juli 1567. Dia juga Permaisuri Prancis dari 10 Juli 1559 sampai 5 Desember 1560.
-tags: penguasa skotlandia, tokoh yang dihukum mati, skotlandia
+summary: Mary, Ratu Skotlandia atau juga dikenal sebagai Mary Stuart atau Mary I dari Skotlandia, adalah Ratu Skotlandia dari 14 Desember 1542 sampai 24 Juli 1567. Dia juga Permaisuri Prancis dari 10 Juli 1559 sampai 5 Desember 1560.
+tags: tokoh yang dihukum mati, skotlandia
 ---
 
-Mary, Ratu Skotlandia ( ) atau juga dikenal sebagai Mary Stuart atau Mary I dari Skotlandia , adalah Ratu Skotlandia dari 14 Desember 1542 sampai 24 Juli 1567. Dia juga Permaisuri Prancis dari 10 Juli 1559 sampai 5 Desember 1560.
+Mary, Ratu Skotlandia atau juga dikenal sebagai Mary Stuart atau Mary I dari Skotlandia, adalah Ratu Skotlandia dari 14 Desember 1542 sampai 24 Juli 1567. Dia juga Permaisuri Prancis dari 10 Juli 1559 sampai 5 Desember 1560.
 Setelah 19 tahun dipenjara, Mary Stuart, Ratu Skotlandia dipenggal pada 8 Februari 1587 di Kastel Fotheringhay, Inggris karena dianggap terbukti terlibat rencana pembunuhan Ratu Elizabeth I.
 Karena hidupnya yang tragis, dia menjadi salah satu bangsawan Skotlandia yang paling terkenal.
 ## Biografi

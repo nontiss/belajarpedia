@@ -1,11 +1,11 @@
 ---
 title: Kakawin Arjunawiwāha
 category: Kakawin
-summary: Kakawin Arjunawiwāha (aksara Bali: ; Jawa: ) adalah kakawin pertama yang berasal dari Jawa Timur.
-tags: kakawin, sastra jawa, mahabharata, arjunawiw
+summary: Kakawin Arjunawiwāha (aksara Bali: Jawa) adalah kakawin pertama yang berasal dari Jawa Timur.
+tags: sastra jawa, mahabharata, arjunawiw
 ---
 
-Kakawin Arjunawiwāha (aksara Bali: ; Jawa: ) adalah kakawin pertama yang berasal dari Jawa Timur. Karya sastra ini ditulis oleh Mpu Kanwa pada masa pemerintahan Prabu Airlangga, yang memerintah di kerajaan Medang-Kahuripan, Jawa Timur dari tahun 1019 sampai dengan 1042 Masehi. Sedangkan kakawin ini diperkirakan selesai digubah sekitar tahun 1030 dan disebut menggambarkan kehidupan Prabu Airlangga.
+Kakawin Arjunawiwāha (aksara Bali: Jawa) adalah kakawin pertama yang berasal dari Jawa Timur. Karya sastra ini ditulis oleh Mpu Kanwa pada masa pemerintahan Prabu Airlangga, yang memerintah di kerajaan Medang-Kahuripan, Jawa Timur dari tahun 1019 sampai dengan 1042 Masehi. Sedangkan kakawin ini diperkirakan selesai digubah sekitar tahun 1030 dan disebut menggambarkan kehidupan Prabu Airlangga.
 Kakawin ini menceritakan sang Arjuna ketika ia bertapa di gunung Mahameru. Lalu ia diuji oleh para Dewa, dengan dikirim tujuh bidadari. Bidadari ini diperintahkan untuk menggodanya. Nama bidadari yang terkenal adalah Dewi Supraba dan Tilottama. Para bidadari tidak berhasil menggoda Arjuna, maka Batara Indra datang sendiri menyamar menjadi seorang brahmana tua. Mereka berdiskusi soal agama dan Indra menyatakan jati dirinya dan pergi. Lalu setelah itu ada seekor babi yang datang mengamuk dan Arjuna memanahnya. Namun, pada saat yang bersamaan ada seorang pemburu tua yang datang dan juga memanahnya. Ternyata pemburu ini adalah batara Siwa. Setelah itu Arjuna diberi tugas untuk membunuh Niwatakawaca, seorang raksasa yang mengganggu kahyangan. Arjuna berhasil dalam tugasnya dan diberi anugerah boleh mengawini tujuh bidadari ini.
 Oleh para pakar ditengarai bahwa kakawin Arjunawiwaha berdasarkan Wanaparwa, kitab ketiga Mahābharata.
 Salinan teks Latin yang sangat penting berada di Belanda, yaitu dalam Jurnal Bijdragen tot de Taal-, Land- en Volkenkunde 82 (1926) halaman 181-305.
@@ -29,7 +29,7 @@ Kemudian terjadi pertempuran sengit, sampai Niwatakawaca terjun langsung ke pela
 Akhirnya Arjuna menerima penghargaan atas bantuannya. Selama tujuh hari di swarga (sama lamanya dengan tujuh bulan di Bumi) ia menikmati pahalanya: ia dielu-elukan bagaikan seorang raja di atas singgasana Indra. Kemudian para dewa menikahkan Arjuna sampai tujuh kali dengan tujuh bidadari. Mempelai bidadari diantar oleh Menaka (ketua para bidadari) saat memasuki tempat pernikahan. Yang pertama datang ialah Supraba, kemudian Tilotama, lalu disusul satu per satu: Warsiki, Surendra, Tunjungbiru, Gagarmayang, dan Lenglengmulat.
 Setelah hidup di kahyangan dalam waktu yang cukup lama, Arjuna rindu akan sanak saudaranya di Bumi. Ia menyalurkan perasaannya lewat sebuah syair. Hal ini mendapat perhatian Menaka, Supraba, dan Tilotama. Tilotama lalu menamatkannya dengan sebuah baris yang lucu dan jenaka. Maka setelah tujuh bulan itu sudah lewat, Arjuna berpamit kepada Indra. Ia diantar kembali ke Bumi oleh Matali dengan sebuah kereta surgawi. Kakawin ini ditutup dengan keluh kesah dan kegalauan para bidadari yang ditinggalkan di kahyangan dan sebuah kolofon empu Kanwa.
 ## Manggala
-Kakawin Arjunawiwaha memiliki sebuah manggala . Berikut adalah manggala beserta terjemahannya dalam bahasa Indonesia.
+Kakawin Arjunawiwaha memiliki sebuah manggala. Berikut adalah manggala beserta terjemahannya dalam bahasa Indonesia.
 ## Gambar-gambar
 ## Catatan kaki
 

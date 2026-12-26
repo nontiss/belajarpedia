@@ -1,11 +1,11 @@
 ---
 title: Homs
 category: Kota di Suriah
-summary: Homs ( ) adalah sebuah kota yang terletak di pesisir bagian tengah Suriah. Pada abad ke-7 M, pemerintahan di Kota Homs berada pada kekuasaan Kekhalifahan Rasyidin sejak masa Khalifah Umar bin Khattab (13 H).
-tags: kota di suriah
+summary: Homs adalah sebuah kota yang terletak di pesisir bagian tengah Suriah. Pada abad ke-7 M, pemerintahan di Kota Homs berada pada kekuasaan Kekhalifahan Rasyidin sejak masa Khalifah Umar bin Khattab (13 H).
+tags:
 ---
 
-Homs ( ) adalah sebuah kota yang terletak di pesisir bagian tengah Suriah. Pada abad ke-7 M, pemerintahan di Kota Homs berada pada kekuasaan Kekhalifahan Rasyidin sejak masa Khalifah Umar bin Khattab (13 H). Pada masa Pemerintah Suriah, pemerintahan di Kota Homs mengalami kekacauan akibat keberadaan pemberontak yang menimbulkan perang saudara sejak tahun 2011.
+Homs adalah sebuah kota yang terletak di pesisir bagian tengah Suriah. Pada abad ke-7 M, pemerintahan di Kota Homs berada pada kekuasaan Kekhalifahan Rasyidin sejak masa Khalifah Umar bin Khattab (13 H). Pada masa Pemerintah Suriah, pemerintahan di Kota Homs mengalami kekacauan akibat keberadaan pemberontak yang menimbulkan perang saudara sejak tahun 2011.
 Penduduk di Kota Homs merupakan masyarakat majemuk sejak era Jalur Sutra. Keyakinan agama yang dianut oleh penduduk Kota Homs meliputi Sunni, Alawi, Kristen dan Syiah. Sebelum Perang Saudara Suriah, penduduk Kota Homs berjumlah 800 ribu hingga 1,3 juta jiwa. Namun setelah dimulainya Perang Saudara Suriah, jumlahnya berkurang hingga berkisar antara 200 ribu hingga 650 ribu.
 Kota Homs telah menjadi salah satu rute perdagangan sejak era Jalur Sutra. Pada masa Pemerintah Suriah, Kota Homs menjadi pusat ekonomi dan militer yang memiliki beberapa fasilitas negara yang bersifat vital. Krisis ekonomi di Kota Homs mulai terjadi selama berlangsungnya Perang Saudara Suriah.
 ## Geografi

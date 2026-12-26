@@ -1,16 +1,16 @@
 ---
 title: Monsun
 category: Angin
-summary: Monsun ( ) atau muson ( ) merupakan angin musim yang bersifat periodik dan biasanya terjadi terutama di Samudra Hindia dan sebelah selatan Asia. Munculnya monsun biasanya ditandai dengan curah hujan yang tinggi.
-tags: angin, monsun
+summary: Monsun atau muson merupakan angin musim yang bersifat periodik dan biasanya terjadi terutama di Samudra Hindia dan sebelah selatan Asia. Munculnya monsun biasanya ditandai dengan curah hujan yang tinggi.
+tags: monsun
 ---
 
-Monsun ( ) atau muson ( ) merupakan angin musim yang bersifat periodik dan biasanya terjadi terutama di Samudra Hindia dan sebelah selatan Asia. Munculnya monsun biasanya ditandai dengan curah hujan yang tinggi. Monsun mirip dengan angin laut, tetapi ukurannya lebih besar, lebih kuat dan lebih konstan.
+Monsun atau muson merupakan angin musim yang bersifat periodik dan biasanya terjadi terutama di Samudra Hindia dan sebelah selatan Asia. Munculnya monsun biasanya ditandai dengan curah hujan yang tinggi. Monsun mirip dengan angin laut, tetapi ukurannya lebih besar, lebih kuat dan lebih konstan.
 Monsun merupakan angin yang berubah arah tiap setengah tahun. Oleh karena itu, muson dinamakan juga angin setengah tahunan. Monsun terjadi karena adanya perbedaan suhu antara belahan bumi utara dan belahan bumi selatan.
 ## Istilah
-Kata "monsun" diserap dari bahasa Inggris monsoon , yang diserap dari bahasa Belanda moesson , yang pada akhirnya diserap dari bahasa Arab مَوْسِم ( mawsim ) yang berarti "musim".
+Kata "monsun" diserap dari bahasa Inggris monsoon, yang diserap dari bahasa Belanda moesson, yang pada akhirnya diserap dari bahasa Arab مَوْسِم (mawsim) yang berarti "musim".
 Monsun biasanya merujuk pada perubahan musiman arah angin di sepanjang pesisir Samudera Hindia, khususnya di laut Arab, yang bertiup dari arah barat daya di India dan wilayah-wilayah di sekitarnya untuk setengah tahun dan dari timur laut untuk setengah tahun lainnya.
-Pelaut Yunani dalam legenda, Hippalus secara tradisional dianggap sebagai orang pertama yang menggunakan monsun untuk mempercepat pelayaran sepanjang Samudra Hindia; nama kuno untuk monsun di daerah ini juga dipanggil Hippalus . Meskipun begitu, kemungkinan besar Hippalus hanyalah orang Yunani pertama yang memanfaatkan monsun karena para pelaut Yaman telah melakukan perdagangan dengan India lama sebelum masanya. Monsun hanya bertiup setiap 6 bulan
+Pelaut Yunani dalam legenda, Hippalus secara tradisional dianggap sebagai orang pertama yang menggunakan monsun untuk mempercepat pelayaran sepanjang Samudra Hindia; nama kuno untuk monsun di daerah ini juga dipanggil Hippalus. Meskipun begitu, kemungkinan besar Hippalus hanyalah orang Yunani pertama yang memanfaatkan monsun karena para pelaut Yaman telah melakukan perdagangan dengan India lama sebelum masanya. Monsun hanya bertiup setiap 6 bulan
 ## Proses
 Monsun terjadi karena daratan menghangat dan menyejuk lebih cepat daripada air. Hal ini menyebabkan suhu di darat lebih panas daripada di laut pada musim panas. Udara panas di darat biasanya berkembang naik, menciptakan daerah bertekanan rendah. Ini menciptakan sebuah angin yang sangat konstan yang bertiup ke arah daratan. Curah hujan yang terkait disebabkan udara laut yang lembap yang dialihkan ke arah pegunungan, yang kemudian menyebabkan pendinginan, dan lalu pengembunan.
 Pada musim dingin, udara di darat menjadi lebih sejuk dengan cepat, tetapi udara panas di laut bertahan lebih lama. Udara panas di atas laut berkembang naik, menciptakan daerah bertekanan rendah dan angin sepoi-sepoi dari darat ke laut. Karena perbedaan suhu antara laut dan daratan lebih kecil dibandingkan saat musim panas, monsun musim dingin tidak begitu konstan.

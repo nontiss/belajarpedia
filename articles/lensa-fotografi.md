@@ -2,7 +2,7 @@
 title: Lensa fotografi
 category: Fotografi
 summary: Dalam bidang fotografi, lensa merupakan alat vital dari kamera yang berfungsi untuk memfokuskan pantulan cahaya dari objek agar dapat tepat ditangkap oleh sensor atau film pada kamera.
-tags: fotografi, lensa
+tags: lensa
 ---
 
 Dalam bidang fotografi, lensa merupakan alat vital dari kamera yang berfungsi untuk memfokuskan pantulan cahaya dari objek agar dapat tepat ditangkap oleh sensor atau film pada kamera. Terdiri atas beberapa lensa yang berjauhan yang bisa diatur sehingga menghasilkan ukuran tangkapan gambar dan variasi fokus yang berbeda.
@@ -24,7 +24,7 @@ Beberapa lensa tercepat yang pernah dibuat adalah:
 - Schneider Kreuznach 50mm 0.95 'Xenon'
 - Leica Noctilux 50mm 1.0 (Leica M mount, diskontinu pada tahun 2008 dan diganti dengan Noctilux)
 - Canon EF 50mm 1.0
-- Canon 8.5-25.5 mm 1.0 lensa zoom, dibuat 1975-1983 untuk 310XL Super 8mm seri kamera silent and sound , merupakan lensa tercepat yang pernah dibuat untuk Super8.
+- Canon 8.5-25.5 mm 1.0 lensa zoom, dibuat 1975-1983 untuk 310XL Super 8mm seri kamera silent and sound, merupakan lensa tercepat yang pernah dibuat untuk Super8.
 ## Lensa lambat
 Digunakan untuk mengimbangi setting kecepataan bukaan rana sangat rendah di badan kamera.
 ## Lensa makro
@@ -43,7 +43,7 @@ Contoh lensa fokus lunak adalah Canon EF 135mm f/2,8 with Softfocus dan Pentax S
 Lensa sudut lebar adalah lensa dengan panjang fokus lebih pendek daripada lensa normal, sesuai dengan ukuran bingkai citra pada bidang film pada kamera film, maupun dimensi sensor foto pada bidang fokal pada kamera digital.
 Menurut standar fotografi, lensa normal adalah lensa yang mempunyai panjang fokus mendekati panjang diagonal bidang fokal. Lensa sudut lebar dengan panjang fokus yang lebih pendek akan memproyeksikan lingkaran citra yang lebih besar ke bidang fokal.
 ## Lensa mata ikan
-Lensa mata ikan (en: fisheye lens ) adalah lensa sudut lebar dengan sudut pandang hemisperis yang sangat lebar. Lensa mata ikan pertama kali didesain dan dikembangkan guna kepentingan meteorologi untuk mempelajari barisan awan dan pertama kali disebut " whole-sky lenses ", lensa mata ikan menjadi populer pada fotografi umum karena distorsi citranya yang khas.
+Lensa mata ikan (en: fisheye lens) adalah lensa sudut lebar dengan sudut pandang hemisperis yang sangat lebar. Lensa mata ikan pertama kali didesain dan dikembangkan guna kepentingan meteorologi untuk mempelajari barisan awan dan pertama kali disebut " whole-sky lenses ", lensa mata ikan menjadi populer pada fotografi umum karena distorsi citranya yang khas.
 ## Lensa tele
 Lensa tele adalah lensa dengan konstruksi panjang yang lebih pendek daripada panjang fokusnya sehingga mengakibatkan pusat optis berada di luar badan lensa. Sebuah lensa tele dapat dikenali dengan adanya susunan lensa yang disebut telephoto group yang didesain untuk jarak fokus yang jauh. Telephoto group adalah lensa komposit yang ditemukan oleh Peter Barlow.
 Sebuah lensa regular yang mempunyai panjang lensa lebih pendek daripada panjang fokusnya, tidak selalu berupa lensa tele. Namun, pada kenyataan sebuah lensa dengan panjang fokus di atas 280mm selalu dikatakan lensa tele.
@@ -58,9 +58,9 @@ Lensa superzoom adalah lensa fotografi dengan faktor panjang fokus yang sangat b
 Faktor panjang fokus dapat berkisar hingga 15x zoom pada kamera refleks lensa tunggal dan 26x pada kamera digital, hingga 100x pada kamera televisi profesional.
 ## Lensa tetap
 Lensa tetap adalah lensa dengan panjang fokus tunggal. Lensa tetap sering dikatakan mempunyai nilai lebih pada ketajaman hasil citra. Dengan ukuran yang lebih kecil, lensa tetap mempunyai bobot yang lebih ringan dan harga yang lebih murah dibandingkan dengan lensa zoom pada mutu yang sama. Lensa prima juga mempunyai kelebihan pada kecepatan lensa dan dengan diameter tingkap yang besar (nilai bukaan yang kecil), sebuah lensa tetap menjadi lebih handal untuk digunakan pada pemotretan low light photography dan menimbulkan efek blur dengan kedalaman ruang yang rendah.
-Dalam bahasa Inggris, istilah prime dalam konteks lensa telah digunakan sebagai lawan kata zoom . Sebuah lensa prima dengan panjang fokus tunggal dan lensa zoom dengan panjang fokus variabel.
+Dalam bahasa Inggris, istilah prime dalam konteks lensa telah digunakan sebagai lawan kata zoom. Sebuah lensa prima dengan panjang fokus tunggal dan lensa zoom dengan panjang fokus variabel.
 ## Ambiguitas
-Istilah prime lens pada awalnya mempunyai arti lensa utama pada sebuah kombinasi sistem lensa. Ketika sebuah lensa digunakan bersamaan dengan misalnya teleconverter , lensa tersebut sering disebut prime lens yang berarti lensa yang utama, dan teleconverter sebagai komponen tambahan.
+Istilah prime lens pada awalnya mempunyai arti lensa utama pada sebuah kombinasi sistem lensa. Ketika sebuah lensa digunakan bersamaan dengan misalnya teleconverter, lensa tersebut sering disebut prime lens yang berarti lensa yang utama, dan teleconverter sebagai komponen tambahan.
 Beberapa pabrikan lensa seperti ARRI Media, ISCO Precision Optics, Schneider Kreuznach, Carl Zeiss, Canon masih memasarkan produk lensa variabel mereka dengan istilah variable prime sehingga dapat menimbulkan kesan seakan-akan produk tersebut berupa lensa parfokal.
 ## Lensa normal
 Dalam fotografi dan sinematografi, lensa normal adalah sebuah lensa yang memetakan citra yang tampak seperti perspektif pandang normal mata manusia. Pemetaan perspektif tersebut didapat karena panjang fokus lensa sebanding dengan jarak diagonal bidang fokal dengan sudut pandang diagonal sekitar 53 derajat.

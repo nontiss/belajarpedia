@@ -1,11 +1,11 @@
 ---
 title: Jura (zaman)
 category: Skala waktu geologi
-summary: Jura atau Jurasik ( ) adalah suatu periode utama dalam skala waktu geologi yang berlangsung antara 201,3 juta tahun hingga 145 juta tahun yang lalu, setelah periode Trias dan mendahului periode Kapur.
-tags: skala waktu geologi, zaman
+summary: Jura atau Jurasik adalah suatu periode utama dalam skala waktu geologi yang berlangsung antara 201,3 juta tahun hingga 145 juta tahun yang lalu, setelah periode Trias dan mendahului periode Kapur.
+tags: zaman
 ---
 
-Jura atau Jurasik ( ) adalah suatu periode utama dalam skala waktu geologi yang berlangsung antara 201,3 juta tahun hingga 145 juta tahun yang lalu, setelah periode Trias dan mendahului periode Kapur. Lapisan batuan yang mencirikan awal dan akhir periode ini teridentifikasi dengan baik, tetapi waktu tepatnya tidak dapat dipastikan antara 5 hingga 10 juta tahun. Jura merupakan periode pertengahan era Mesozoikum, yang dikenal juga dengan "Zaman Dinosaurus". Awal periode ini ditandai dengan peristiwa kepunahan Trias-Jura.
+Jura atau Jurasik adalah suatu periode utama dalam skala waktu geologi yang berlangsung antara 201,3 juta tahun hingga 145 juta tahun yang lalu, setelah periode Trias dan mendahului periode Kapur. Lapisan batuan yang mencirikan awal dan akhir periode ini teridentifikasi dengan baik, tetapi waktu tepatnya tidak dapat dipastikan antara 5 hingga 10 juta tahun. Jura merupakan periode pertengahan era Mesozoikum, yang dikenal juga dengan "Zaman Dinosaurus". Awal periode ini ditandai dengan peristiwa kepunahan Trias-Jura.
 Nama periode ini diberikan oleh Alexandre Brogniart berdasarkan banyaknya batu kapur laut yang ditemukan di Pegunungan Jura, di daerah pertemuan Jerman, Prancis, dan Swiss yang di mana strata batu kapur dari periode tersebut pertama kali diidentifikasi. Pada masa awal Jura, Superkontinen Pangaea telah mulai terbagi menjadi dua daratan besar: Laurasia di utara, dan Gondwana di selatan. Hal ini menciptakan lebih banyak garis pantai dan mengubah iklim benua yang sebelumnya kering menjadi lembap. Dan banyak gurun yang terdapat di Periode Trias tergantikan oleh hutan hujan yang rimbun.
 Dinosaurus merupakan hewan yang dominan pada zaman Jura, Jura berakhir dengan peristiwa kepunahan kecil.
 ## Pembagian
@@ -22,11 +22,11 @@ Selama periode Jura, sekitar empat atau lima dari 12 klad organisme planktonik y
 Di antara invertebrata, terjadi banyak perubahan. Predator modern seperti bintang laut, kepiting, dan gastropoda pengebor mengambil alih dasar laut, memakan fauna bentik dalam jumlah besar. Brachiopoda secara bertahap kehilangan cengkeraman mereka di habitat darat; bivalvia moluska menggantikannya.
 Mamalia purba sudah ada, tetapi kebanyakan sebagai makhluk nokturnal kecil di pinggiran dunia reptil. Fosil pertama dinosaurus kecil yang memiliki bulu, seperti Anchiornis, berasal dari periode Jura. Fosil burung yang terkenal, Archaeopteryx, hidup pada zaman Jura Atas, meskipun sekarang kita tahu bahwa ia bukanlah nenek moyang burung-burung modern.
 ## Bacaan lanjutan
-- Behrensmeyer, Anna K., Damuth, J.D., DiMichele, W.A., Potts, R., Sues, H.D. & Wing, S.L. (eds.) (1992), Terrestrial Ecosystems through Time: the Evolutionary Paleoecology of Terrestrial Plants and Animals , University of Chicago Press, Chicago and London, ISBN 0-226-04154-9 (cloth), ISBN 0-226-04155-7 (paper)
-- Haines, Tim (2000) Walking with Dinosaurs: A Natural History , New York: Dorling Kindersley Publishing, Inc., p. 65. ISBN 0-563-38449-2
+- Behrensmeyer, Anna K., Damuth, J.D., DiMichele, W.A., Potts, R., Sues, H.D. & Wing, S.L. (eds.) (1992), Terrestrial Ecosystems through Time: the Evolutionary Paleoecology of Terrestrial Plants and Animals, University of Chicago Press, Chicago and London, ISBN 0-226-04154-9 (cloth), ISBN 0-226-04155-7 (paper)
+- Haines, Tim (2000) Walking with Dinosaurs: A Natural History, New York: Dorling Kindersley Publishing, Inc., p. 65. ISBN 0-563-38449-2
 - Kazlev, M. Alan (2002) Paleos website Diakses 8 Jan 2006
 - Mader, Sylvia (2004) Biology, eighth edition
-- Monroe, James S., and Reed Wicander. (1997) The Changing Earth: Exploring Geology and Evolution , 2nd ed. Belmont: West Publishing Company, 1997. ISBN 0-314-09577-2
+- Monroe, James S., and Reed Wicander. (1997) The Changing Earth: Exploring Geology and Evolution, 2nd ed. Belmont: West Publishing Company, 1997. ISBN 0-314-09577-2
 - Ogg, Jim; June, 2004, Overview of Global Boundary Stratotype Sections and Points (GSSP's) Diakses 30 Apr 2006.
 - Taylor, P.D. and Wilson, M.A., 2003. Palaeoecology and evolution of marine hard substrate communities. Earth-Science Reviews 62: 1-103.
 

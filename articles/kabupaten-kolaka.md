@@ -2,7 +2,7 @@
 title: Kabupaten Kolaka
 category: Kabupaten Kolaka
 summary: Kabupaten Kolaka adalah sebuah Kabupaten yang berada di Provinsi Sulawesi Tenggara, Indonesia. Ibu kota kabupaten ini berada di wilayah Kecamatan Kolaka. Pada akhir tahun 2024, jumlah penduduk Kabupaten Kolaka sebanyak 257.733 jiwa.
-tags: kabupaten kolaka, kabupaten di sulawesi tenggara, kabupaten di indonesia, kabupaten, kolaka
+tags: kabupaten di sulawesi tenggara, kabupaten di indonesia, kabupaten, kolaka
 ---
 
 Kabupaten Kolaka adalah sebuah Kabupaten yang berada di Provinsi Sulawesi Tenggara, Indonesia. Ibu kota kabupaten ini berada di wilayah Kecamatan Kolaka. Pada akhir tahun 2024, jumlah penduduk Kabupaten Kolaka sebanyak 257.733 jiwa.
@@ -10,14 +10,14 @@ Kabupaten Kolaka adalah sebuah Kabupaten yang berada di Provinsi Sulawesi Tengga
 Kabupaten Kolaka resmi ditetapkan sebagai sebuah Daerah Tingkat II pada tanggal 4 Juli 1959 melalui Undang-undang (UU) Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II Di Sulawesi. Dengan UU tersebut ditetapkan pejabat / penguasa sementara daerah tingkat II yang baru yaitu Wedana Abunawas sebagai Kepala Pemerintah Negeri Kolaka.
 Kemudian dengan Keputusan Menteri Dalam Negeri dan Otonomi Daerah, ditetapkan pengangkatan Bupati Kepala Daerah yang pertama dan untuk Kabupaten Daerah Tingkat II Kolaka ditunjuk dan diangkat Bapak Yacob Silondae sebagai Kepala Daerah Tingkat II Kolaka. Pengambilan sumpah dilaksanakan pada tanggal 29 Februari 1960.
 Adapun pelantikan Anggota Dewan Perwakilan Rakyat Daerah Gotong Royong (DPRD-GR) yang pertama dilaksanakan pada tanggal 21 Oktober 1961 bertempat di Gedung Nasional Kolaka berdasarkan Surat Keputusan Gubernur Provinsi Sulawesi Selatan Nomor 287 tanggal 2 Maret 1961.
-Kabupaten Kolaka (induk) telah dua kali mengalami pemekaran, yakni Kabupaten Kolaka Utara, dan yang terbaru adalah Kabupaten Kolaka Timur yang telah disahkan pada akhir tahun 2012. Pasca pemekaran, kabupaten Kolaka mencakup daratan dan kepulauan yang memiliki wilayah seluas 3.283,59 Km2, dan wilayah perairan (laut) diperkirakan seluas ± 15.000 Km2. Jumlah penduduk kabupaten ini pada tahun 2021 berjumlah 238.352 jiwa, dengan kepadatan 73 jiwa/km 2 .
+Kabupaten Kolaka (induk) telah dua kali mengalami pemekaran, yakni Kabupaten Kolaka Utara, dan yang terbaru adalah Kabupaten Kolaka Timur yang telah disahkan pada akhir tahun 2012. Pasca pemekaran, kabupaten Kolaka mencakup daratan dan kepulauan yang memiliki wilayah seluas 3.283,59 Km2, dan wilayah perairan (laut) diperkirakan seluas ± 15.000 Km2. Jumlah penduduk kabupaten ini pada tahun 2021 berjumlah 238.352 jiwa, dengan kepadatan 73 jiwa/km 2.
 Suku asli Kolaka adalah Suku Tolaki yang berbahasa Tolaki. Kolaka adalah daerah penghasil logam nikel terutama di Kecamatan Pomalaa. Disitu terdapat berbagai perusahaan besar salah satunya adalah PT Antam.
 ## Geografi
 ## Luas dan Batas Wilayah
 Kabupaten Kolaka mencakup jazirah daratan dan kepulauan yang memiliki wilayah daratan seluas 3.283,64 km2 dan wilayah perairan/laut diperkirakan seluas ± 15.000 km2, berbatasan dengan:
 ## Topografi dan Hidrologi
 Keadaan permukaan wilayah Kabupaten Kolaka umumnya terdiri dari gunung dan bukit yang memanjang dari utara ke selatan, memiliki beberapa sungai yang memiliki potensi yang dapat dijadikan sebagai sumber tenaga, kebutuhan industri, kebutuhan rumah tangga dan kebutuhan irigasi serta pariwisata.
-Kabupaten Kolaka dipandang dari sudut oseanografi memiliki perairan (laut) yang sangat luas, yaitu diperkirakan mencapai ± 15.000 km 2 .
+Kabupaten Kolaka dipandang dari sudut oseanografi memiliki perairan (laut) yang sangat luas, yaitu diperkirakan mencapai ± 15.000 km 2.
 ## Iklim
 Wilayah daratan Kabupaten Kolaka mempunyai ketinggian umumnya di bawah 1.000 meter dari permukaan laut dan berada di sekitar daerah khatulistiwa maka daerah ini beriklim tropis dengan suhu udara minimum sekitar 10 °C dan maksimum 31 °C atau rata-rata antara 24 °C - 28 °C.
 ## Pemerintahan

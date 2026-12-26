@@ -1,11 +1,11 @@
 ---
 title: Basuki Rahmat
 category: Pejuang kemerdekaan Indonesia
-summary: Raden Basuki Rahmat (EVO: Basoeki Rachmat ; ) adalah seorang perwira militer yang menjadi Jenderal Indonesia, Pahlawan Nasional, dan saksi penandatanganan dokumen Supersemar yang menyerahkan kekuasaan dari Presiden Soekarno kepada Jenderal
-tags: pejuang kemerdekaan indonesia, tokoh tni, tokoh militer indonesia, basuki, rahmat
+summary: Raden Basuki Rahmat (EVO: Basoeki Rachmat) adalah seorang perwira militer yang menjadi Jenderal Indonesia, Pahlawan Nasional, dan saksi penandatanganan dokumen Supersemar yang menyerahkan kekuasaan dari Presiden Soekarno kepada Jenderal
+tags: tokoh tni, tokoh militer indonesia, basuki, rahmat
 ---
 
-Raden Basuki Rahmat (EVO: Basoeki Rachmat ; ) adalah seorang perwira militer yang menjadi Jenderal Indonesia, Pahlawan Nasional, dan saksi penandatanganan dokumen Supersemar yang menyerahkan kekuasaan dari Presiden Soekarno kepada Jenderal Soeharto.
+Raden Basuki Rahmat (EVO: Basoeki Rachmat) adalah seorang perwira militer yang menjadi Jenderal Indonesia, Pahlawan Nasional, dan saksi penandatanganan dokumen Supersemar yang menyerahkan kekuasaan dari Presiden Soekarno kepada Jenderal Soeharto.
 Ia lahir di Tuban, Jawa Timur, dan menjadi kebanggaan masyarakatnya. Namanya telah diabadikan sebagai nama jalan utama di hampir semua kota di Indonesia.
 ## Awal Kehidupan
 Basuki Rahmat lahir pada tanggal 4 November 1921 di Kecamatan Senori, Kabupaten Tuban, Keresidenan Rembang. Ayahnya, Raden Soedarsono Soemodihardjo, adalah asisten residen (Wedono) setempat. Ibunya, Soeratni, meninggal pada bulan Januari 1925 ketika Basuki memasuki usia empat tahun, Ketika berusia tujuh tahun, Basuki masuk sekolah dasar. Pada tahun 1932 ayahnya meninggal, sehingga berakibat terhentinya pendidikan Basuki. Dia dikirim untuk tinggal bersama adik ayahnya dan lulus dari SMP pada tahun 1939 serta dari SMA Muhammadiyah Yogyakarta pada tahun 1942, ketika Jepang mulai menduduki Indonesia.

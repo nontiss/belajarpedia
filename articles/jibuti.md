@@ -1,13 +1,13 @@
 ---
 title: Jibuti
 category: Negara di Afrika Timur
-summary: Jibuti , dengan nama resmi Republik Jibuti ( , ), adalah sebuah negara yang terletak di Afrika Timur persisnya di Teluk Aden, pintu masuk Laut Tengah. Merdeka pada 27 Juni 1977.
-tags: negara di afrika timur, negara mayoritas muslim, negara berbahasa arab, jibuti
+summary: Jibuti, dengan nama resmi Republik Jibuti, adalah sebuah negara yang terletak di Afrika Timur persisnya di Teluk Aden, pintu masuk Laut Tengah. Merdeka pada 27 Juni 1977.
+tags: negara mayoritas muslim, negara berbahasa arab, jibuti
 ---
 
-Jibuti , dengan nama resmi Republik Jibuti ( , ), adalah sebuah negara yang terletak di Afrika Timur persisnya di Teluk Aden, pintu masuk Laut Tengah. Merdeka pada 27 Juni 1977. Dahulu dikenal sebagai Somaliland Prancis atau Afar dan Issa lalu berubah menjadi Jibuti. Berbatasan dengan Ethiopia di selatan dan Somalia di tenggara. Negara ini penting bagi Ethiopia sebab 60% ekspornya dilepas ke negara ini.
+Jibuti, dengan nama resmi Republik Jibuti, adalah sebuah negara yang terletak di Afrika Timur persisnya di Teluk Aden, pintu masuk Laut Tengah. Merdeka pada 27 Juni 1977. Dahulu dikenal sebagai Somaliland Prancis atau Afar dan Issa lalu berubah menjadi Jibuti. Berbatasan dengan Ethiopia di selatan dan Somalia di tenggara. Negara ini penting bagi Ethiopia sebab 60% ekspornya dilepas ke negara ini.
 ## Etimologi
-Dalam bahasa Indonesia, nama negara ini diserap secara utuh menjadi "Djibouti" sesuai dengan bahasa resmi negara tersebut, yaitu bahasa Prancis. Hingga kemudian melalui pengajuan dokumen resmi UNGEGN dari Indonesia bernomor GEGN.2/2025/122/CRP.122, PBB menyetujui penamaan eksonim Djibouti (atau secara resmi disebut République de Djibouti ) menjadi Republik Jibuti, dengan nama pendeknya yaitu Jibuti.
+Dalam bahasa Indonesia, nama negara ini diserap secara utuh menjadi "Djibouti" sesuai dengan bahasa resmi negara tersebut, yaitu bahasa Prancis. Hingga kemudian melalui pengajuan dokumen resmi UNGEGN dari Indonesia bernomor GEGN.2/2025/122/CRP.122, PBB menyetujui penamaan eksonim Djibouti (atau secara resmi disebut République de Djibouti) menjadi Republik Jibuti, dengan nama pendeknya yaitu Jibuti.
 ## Sejarah
 Republik Jibuti merdeka pada 27 Juni 1977. Jibuti adalah pengganti Somaliland Prancis (kemudian disebut Teritori Prancis orang Afar dan Issa), yang diciptakan di paruh pertama abad ke-19 sebagai akibat kepentingan Prancis di Tanduk Afrika. Namun, sejarah Jibuti tercatat di puisi dan lagu penduduk nomadennya, terlacak balik ke ribuan tahun yang lalu saat orang Jibuti berdagang kulit dan rempah-rempah Mesir, India, dan Tiongkok kuno. Melalui kontak erat dengan semenanjung Arab selama lebih dari 1.000 tahun, suku-suku Somali dan Afar di kawasan ini menjadi salah satu bangsa Afrika yang masuk Islam. Jibuti adalah negeri Muslim yang secara reguler turut serta dalam pertemuan Islam dan juga Arab.
 ## Geografi
@@ -50,7 +50,7 @@ Keuskupan Jibuti melayani populasi kecil Katolik setempat, yang diperkirakan ber
 ## Budaya
 Banyak seni asli Jibuti diwariskan dan dilestarikan secara lisan, terutama melalui lagu. Banyak contoh pengaruh Islam, Ottoman, dan Prancis juga dapat dilihat pada bangunan lokal, yang berisi plesteran, motif dan kaligrafi yang dibangun dengan hati-hati.
 ## Musik
-Suku Somali memiliki warisan musik yang kaya berpusat pada cerita rakyat tradisional Somalia. Kebanyakan lagu Somali pentatonis. Artinya, mereka hanya menggunakan lima nada per oktaf berbeda dengan tangga nada heptatonik (tujuh nada) seperti tangga nada mayor. Saat pertama kali mendengarkan, musik Somali mungkin disalahartikan sebagai suara daerah terdekat seperti Ethiopia, Sudan, atau Semenanjung Arabia, tetapi pada akhirnya dapat dikenali dari nada dan gayanya yang unik. Lagu-lagu Somali biasanya merupakan hasil kolaborasi antara penulis lirik ( midho ), penulis lagu ( laxan ) dan penyanyi ( codka atau "suara"). Balwo adalah gaya musik Somali yang berpusat pada tema cinta yang populer di Jibuti.
+Suku Somali memiliki warisan musik yang kaya berpusat pada cerita rakyat tradisional Somalia. Kebanyakan lagu Somali pentatonis. Artinya, mereka hanya menggunakan lima nada per oktaf berbeda dengan tangga nada heptatonik (tujuh nada) seperti tangga nada mayor. Saat pertama kali mendengarkan, musik Somali mungkin disalahartikan sebagai suara daerah terdekat seperti Ethiopia, Sudan, atau Semenanjung Arabia, tetapi pada akhirnya dapat dikenali dari nada dan gayanya yang unik. Lagu-lagu Somali biasanya merupakan hasil kolaborasi antara penulis lirik (midho), penulis lagu (laxan) dan penyanyi (codka atau "suara"). Balwo adalah gaya musik Somali yang berpusat pada tema cinta yang populer di Jibuti.
 Musik tradisional Afar menyerupai musik rakyat di bagian lain Tanduk Afrika seperti Ethiopia; itu juga mengandung unsur musik Arab. Sejarah Jibuti terekam dalam puisi dan nyanyian orang-orang nomadennya, dan kembali ke ribuan tahun yang lalu ketika orang-orang Jibuti memperdagangkan kulit dan kulit untuk parfum serta rempah-rempah ke Mesir Kuno, India, dan Tiongkok. Sastra lisan jauh juga cukup musikal. Itu datang dalam banyak variasi, termasuk lagu untuk pernikahan, perang, pujian dan bualan.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Jibuti

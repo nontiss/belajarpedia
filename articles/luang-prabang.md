@@ -1,11 +1,11 @@
 ---
 title: Luang Prabang
 category: Kota di Laos
-summary: Luang Prabang atau Louangphabang ( , secara harfiah: dalam menghilangkan Ketakutan Mudra)," adalah sebuah kota di utara-tengah Laos, yang terdiri dari 58 desa yang berdekatan, yang 33 di antaranya merupakan Situs Warisan Dunia UNESCO.
-tags: kota di laos, situs warisan dunia unesco di laos, luang prabang, luang, prabang
+summary: Luang Prabang atau Louangphabang (secara harfiah: dalam menghilangkan Ketakutan Mudra)," adalah sebuah kota di utara-tengah Laos, yang terdiri dari 58 desa yang berdekatan, yang 33 di antaranya merupakan Situs Warisan Dunia UNESCO.
+tags: situs warisan dunia unesco di laos, luang prabang, luang, prabang
 ---
 
-Luang Prabang atau Louangphabang ( , secara harfiah: dalam menghilangkan Ketakutan Mudra)," adalah sebuah kota di utara-tengah Laos, yang terdiri dari 58 desa yang berdekatan, yang 33 di antaranya merupakan Situs Warisan Dunia UNESCO. Kota ini memiliki warisan arsitektur, agama, dan budaya yang unik dan "luar biasa" yang terpelihara dengan baik, perpaduan dari perkembangan pedesaan dan perkotaan selama beberapa abad, termasuk pengaruh kolonial Prancis selama abad ke-19 dan ke-20.
+Luang Prabang atau Louangphabang (secara harfiah: dalam menghilangkan Ketakutan Mudra)," adalah sebuah kota di utara-tengah Laos, yang terdiri dari 58 desa yang berdekatan, yang 33 di antaranya merupakan Situs Warisan Dunia UNESCO. Kota ini memiliki warisan arsitektur, agama, dan budaya yang unik dan "luar biasa" yang terpelihara dengan baik, perpaduan dari perkembangan pedesaan dan perkotaan selama beberapa abad, termasuk pengaruh kolonial Prancis selama abad ke-19 dan ke-20.
 Pusat kota Luang Prabang terdiri dari empat jalan utama, dan terletak di semenanjung di pertemuan Sungai Nam Khan dan Sungai Mekong. Luang Prabang terkenal dengan banyak kuil dan biara Buddha.
 Dahulu kota ini adalah sebuah ibu kota kerajaan dengan nama yang sama. Sampai pengambilalihan oleh pemerintahan komunis Laos pada tahun 1975, Luang Prabang adalah ibu kota kerajaan dan pusat pemerintahan dari Kerajaan Laos. Kota ini juga terkenal sebagai Situs Warisan Dunia UNESCO.
 ## Sejarah

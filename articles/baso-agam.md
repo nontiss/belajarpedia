@@ -2,7 +2,7 @@
 title: Baso, Agam
 category: Ensiklopedia
 summary: Baso adalah sebuah kecamatan di Kabupaten Agam, Sumatera Barat, Indonesia. Kecamatan ini menghubungi dua kota yaitu sekitar 10 km dari Kota Bukittinggi dan 15 km dari Kota Payakumbuh.
-tags: 
+tags:
 ---
 
 Baso adalah sebuah kecamatan di Kabupaten Agam, Sumatera Barat, Indonesia. Kecamatan ini menghubungi dua kota yaitu sekitar 10 km dari Kota Bukittinggi dan 15 km dari Kota Payakumbuh.

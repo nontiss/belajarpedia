@@ -1,11 +1,11 @@
 ---
 title: Pelabuhan Jackson
 category: Pelabuhan di Australia
-summary: Port Jackson , terdiri atas Sydney Harbour (Pelabuhan Sydney), adalah pelabuhan alami Sydney, Australia. Terkenal akan keindahannya terutama sebagai lokasi Sydney Opera House dan Sydney Harbour Bridge.
-tags: pelabuhan di australia, tempat wisata di australia, pelabuhan, jackson
+summary: Port Jackson, terdiri atas Sydney Harbour (Pelabuhan Sydney), adalah pelabuhan alami Sydney, Australia. Terkenal akan keindahannya terutama sebagai lokasi Sydney Opera House dan Sydney Harbour Bridge.
+tags: tempat wisata di australia, pelabuhan, jackson
 ---
 
-Port Jackson , terdiri atas Sydney Harbour (Pelabuhan Sydney), adalah pelabuhan alami Sydney, Australia. Terkenal akan keindahannya terutama sebagai lokasi Sydney Opera House dan Sydney Harbour Bridge.
+Port Jackson, terdiri atas Sydney Harbour (Pelabuhan Sydney), adalah pelabuhan alami Sydney, Australia. Terkenal akan keindahannya terutama sebagai lokasi Sydney Opera House dan Sydney Harbour Bridge.
 ## Sejarah
 Wilayah di sekitar Port Jackson ditempati -pada saat penemuan dan kolonisasi bangsa Eropa- oleh beberapa suku termasuk orang-orang Gadigal, Cammeraygal, Eora dan Wanegal. Orang Gadigal diyakini menempati wilayah sepanjang bagian Selatan Port Jackson mulai dari apa yang sekarang disebut "South Head" hingga ke "Petersham". Orang Cammeraygal tinggal dibagian Utara pelabuhan. Wilayah Selatan sungai Parramatta, Barat Petersham hingga Rose Hill, dilaporkan sebagai milik orang Wanegal. Orang Eora tinggal dibagian Selatan pelabuhan, dekat dengan tempat pendaratan rombongan Eropa pertama.
 Penemuan pelabuhan oleh orang-orang Eropa dikreditkan kepada Letnan James Cook pada tahun 1770, meskipun dia tidak memasukinya. Cook menamakan pelabuhan tersebut untuk mengenang Sir George Jackson. Kapten Arthur Phillip mendirikan coloni pertama di Australia di Sydney Cove di dalam Port Jackson pada tahun 1778 yang di mana akhirnya menjadi kota Sydney. Dalam berita pertamanya dari koloni tersebut untuk sebuah koran terkenal di England "...kami puas akan penemuan pelabuhan terbaik di dunia, yang di mana ribuan kapal dapat berlayar di bawah keamanan paling sempurna..."

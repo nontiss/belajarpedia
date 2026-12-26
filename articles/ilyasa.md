@@ -1,11 +1,11 @@
 ---
 title: Ilyasa
 category: Nabi
-summary: Ilyasa ' atau Alyasa ' ( ) adalah seorang tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah seorang nabi Bani Israil dan merupakan penerus Ilyas. Dalam Yahudi dan Kristen, tokoh ini disebut Elisa .
-tags: nabi, nabi islam, tokoh yang disebutkan dalam al-qur'an, ilyasa
+summary: Ilyasa ' atau Alyasa ' adalah seorang tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah seorang nabi Bani Israil dan merupakan penerus Ilyas. Dalam Yahudi dan Kristen, tokoh ini disebut Elisa.
+tags: nabi islam, tokoh yang disebutkan dalam al-qur'an, ilyasa
 ---
 
-Ilyasa ' atau Alyasa ' ( ) adalah seorang tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah seorang nabi Bani Israil dan merupakan penerus Ilyas. Dalam Yahudi dan Kristen, tokoh ini disebut Elisa .
+Ilyasa ' atau Alyasa ' adalah seorang tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah seorang nabi Bani Israil dan merupakan penerus Ilyas. Dalam Yahudi dan Kristen, tokoh ini disebut Elisa.
 ## Ayat
 ## Kisah
 Nama Ilyasa' disebutkan dalam Al-Qur'an (kitab suci Islam) sebanyak dua kali. Dalam Tanakh (kitab suci Yahudi) dan Alkitab (kitab suci Kristen), Ilyasa' (disebut Elisa dalam Yahudi dan Kristen) disebutkan dalam 1 Raja-Raja (M'lakhim) 19 dan 2 Raja-Raja 2-13.
@@ -26,7 +26,7 @@ Alkitab juga mencatat mukjizat Ilyasa' yang lain. Ilyasa' memukulkan jubah Ilyas
 ## Penerus
 Ibnu Jarir dan Ibnu Abi Hatim meriwayatkan bahwa setelah Ilyasa' sudah tua, dia mencari orang yang bisa meneruskannya membimbing masyarakat. Dia kemudian mengumpulkan orang-orang untuk mencari penerusnya di antara mereka, dengan syarat bahwa dia bisa selalu puasa di siang hari, ibadah malam, dan tidak marah. Seorang lelaki yang dianggap hina mengajukan diri, tetapi Ilyasa' menolak kesanggupan orang tersebut. Kemudian seorang lelaki lain mengajukan diri dan Ilyasa' menerimanya. Lelaki dalam kisah ini sering diidentifikasikan sebagai Dzulkifli. Kisah ini tidak terdapat dalam Al-Qur'an, begitu pula keterangan yang menyatakan bahwa dia adalah Dzulkifli. Jati diri Dzulkifli sendiri juga masih diperdebatkan dan terdapat pendapat yang berbeda-beda mengenai masalah ini.
 ## Kedudukan
-Ilyasa' merupakan seorang nabi dalam Islam. Al-Qur'an menyebutkan namanya dua kali, keduanya disebutkan bersama para nabi yang lain. Ilyasa' disebutkan sebagai sosok yang dilebihkan derajatnya atas umat yang lain ( faḍḍalnā ʿalā l-ʿālamīna ) dan termasuk orang-orang terbaik ( mina ’l- akhyāri ). Al-Qur'an tidak menyebutkan kisahnya dan para ulama biasanya mengutip dari sumber Yahudi dan Kristen.
+Ilyasa' merupakan seorang nabi dalam Islam. Al-Qur'an menyebutkan namanya dua kali, keduanya disebutkan bersama para nabi yang lain. Ilyasa' disebutkan sebagai sosok yang dilebihkan derajatnya atas umat yang lain (faḍḍalnā ʿalā l-ʿālamīna) dan termasuk orang-orang terbaik (mina ’l- akhyāri). Al-Qur'an tidak menyebutkan kisahnya dan para ulama biasanya mengutip dari sumber Yahudi dan Kristen.
 Ilyasa' dihormati sebagai orang suci di sejumlah Gereja Kristen. Hari perayaannya adalah pada 14 Juni di Gereja Ortodoks Timur dan kalender liturgi Katolik Timur (untuk gereja-gereja yang menggunakan kalender Julian tradisional, 14 Juni jatuh pada 27 Juni dari kalender Gregorian modern). Yohanes dari Damaskus menyusun kanon untuk menghormati Ilyasa' dan sebuah gereja dibangun di Konstantinopel untuk menghormatinya.
 Dalam agama Kristen Barat ia diperingati dalam kalender orang-orang kudus Karmel, sebuah ordo keagamaan Katolik, mengikuti sebuah dekrit Kapitel Umum Karmel tahun 1399. Dia juga diperingati sebagai nabi dalam Kalender Orang Suci Gereja Lutheran – Sinode Missouri. Kedua kalender juga merayakannya pada tanggal 14 Juni. Baik Katolik Ortodoks maupun Katolik Roma percaya bahwa ia tidak menikah dan hidup selibat.
 Kaisar Romawi Julianus (berkuasa 361-363) memberi perintah untuk membakar relik Nabi Ilyasa', Obaja, dan Yahya (Yohanes Pembaptis) yang dimakamkan bersebelahan di Sebastia (Tepi Barat), tetapi diselamatkan oleh umat Kristen, dan sebagian relik tersebut dipindahkan ke Aleksandria. Saat ini, peninggalan Ilyasa' diklaim sebagai salah satu milik Biara Ortodoks Koptik Santo Macarius Agung di Wadi El Natrun, Mesir.

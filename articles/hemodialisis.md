@@ -2,10 +2,10 @@
 title: Hemodialisis
 category: Dialisis
 summary: Hemodialisis berasal dari kata “hemo” artinya darah, dan “dialisis ” artinya pemisahan zat-zat terlarut. Hemodialisis berarti proses pembersihan darah dari zat-zat sampah, melalui proses penyaringan di luar tubuh.
-tags: dialisis, hemodialisis
+tags: hemodialisis
 ---
 
-Hemodialisis berasal dari kata “hemo” artinya darah, dan “dialisis ” artinya pemisahan zat-zat terlarut. Hemodialisis berarti proses pembersihan darah dari zat-zat sampah, melalui proses penyaringan di luar tubuh. Hemodialisis menggunakan ginjal buatan berupa mesin dialisis. Hemodialisis dikenal secara umum dengan istilah cuci darah .
+Hemodialisis berasal dari kata “hemo” artinya darah, dan “dialisis ” artinya pemisahan zat-zat terlarut. Hemodialisis berarti proses pembersihan darah dari zat-zat sampah, melalui proses penyaringan di luar tubuh. Hemodialisis menggunakan ginjal buatan berupa mesin dialisis. Hemodialisis dikenal secara umum dengan istilah cuci darah.
 ## Cara kerja
 Pada hemodialisis darah dikeluarkan dari tubuh pasien dan diedarkan dalam sebuah mesin di luar tubuh, sehingga cara ini memerlukan jalan keluar-masuk aliran darah. Untuk itu dibuat jalur buatan di antara pembuluh arteri dan vena atau disebut fistula arteriovenosa melalui pembedahan. Lalu dengan selang darah dari fistula, darah dialirkan dan dipompa ke dalam mesin dialisis. Untuk mencegah pembekuan darah selama proses pencucian, maka diberikan obat antibeku yaitu Heparin.
 Sebenarnya proses pencucian darah dilakukan oleh tabung di luar mesin yang bernama dialiser. Di dalam dialiser, terjadi proses pencucian, mirip dengan yang berlangsung di dalam ginjal. Pada dialiser terdapat dua kompartemen serta sebuah selaput di tengahnya. Mesin digunakan sebagai pencatat dan pengontrol aliran darah, suhu, dan tekanan.

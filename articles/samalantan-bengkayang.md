@@ -22,7 +22,7 @@ Dari ketujuh desa tersebut, membawahi 28 dusun dan 87 rukun tetangga.
 ## Geologi
 Jenis tanah di Kecamatan Samalantan didomininasi oleh jenis Pedsoled Merah Kuning dan sebagian kecil OGH. Selain itu, tekstur tanah di wilayah Kecamatan Samalantan kebanyakan bertekstur sedang.
 ## Demografi
-Jumlah penduduk Kecamatan Samalantan berjumlah sebanyak 21.625 jiwa. Dengan luas Kecamatan Samalantan mencapai 420,5 km 2 , kecamatan ini mempunyai tingkat kepadatan penduduk sebesar 80 jiwa per kilometer persegi.
+Jumlah penduduk Kecamatan Samalantan berjumlah sebanyak 21.625 jiwa. Dengan luas Kecamatan Samalantan mencapai 420,5 km 2, kecamatan ini mempunyai tingkat kepadatan penduduk sebesar 80 jiwa per kilometer persegi.
 ## Suku Bangsa dan Bahasa
 Sebagian besar penduduk di Kecamatan Samalantan berasal dari Etnis Dayak, lalu disusul dengan Etnis Tionghoa, Etnis Melayu, dan Etnis Jawa. Orang-orang Jawa yang hidup di kecamatan ini sebagian besar sebagai transmigran dari Cilacap. Bahasa Dayak menjadi bahasa sehari-hari penduduk di Kecamatan Samalantan.
 ## Ekonomi

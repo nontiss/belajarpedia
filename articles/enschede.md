@@ -1,11 +1,11 @@
 ---
 title: Enschede
 category: Enschede
-summary: Enschede ( ) adalah sebuah gemeente di Belanda yang terletak di provinsi Overijssel. Pada tahun 2019 daerah ini memiliki penduduk sebesar 158.986 jiwa. Kota ini berjarak 160 km dari Amsterdam.
-tags: enschede, kota di belanda, kota di overijssel
+summary: Enschede adalah sebuah gemeente di Belanda yang terletak di provinsi Overijssel. Pada tahun 2019 daerah ini memiliki penduduk sebesar 158.986 jiwa. Kota ini berjarak 160 km dari Amsterdam.
+tags: kota di belanda, kota di overijssel
 ---
 
-Enschede ( ) adalah sebuah gemeente di Belanda yang terletak di provinsi Overijssel. Pada tahun 2019 daerah ini memiliki penduduk sebesar 158.986 jiwa. Kota ini berjarak 160 km dari Amsterdam. Enschede ditetapkan sebagai kota pada tahun 1325.
+Enschede adalah sebuah gemeente di Belanda yang terletak di provinsi Overijssel. Pada tahun 2019 daerah ini memiliki penduduk sebesar 158.986 jiwa. Kota ini berjarak 160 km dari Amsterdam. Enschede ditetapkan sebagai kota pada tahun 1325.
 Kota madya Enschede terdiri dari kota Enschede sampai tahun 1935, ketika kota madya pedesaan Lonneker, yang mengelilingi kota, dianeksasi setelah ekspansi industri Enschede yang cepat yang dimulai pada tahun 1860-an dan melibatkan pembangunan rel kereta api dan penggalian Twentekanaal.
 Dalam olahraga dan budaya, Enschede mungkin paling dikenal sebagai rumah bagi klub sepak bola FC Twente, satu kali juara Belanda dan Universitas Twente.
 ## Sejarah
@@ -19,13 +19,13 @@ Pada periode 1995–2010, populasi Enschede tumbuh sekitar 10.000 penduduk, teta
 ## Demografi
 Per tahun 2020, Enschede memiliki total populasi sebanyak 159.640 jiwa.
 ## Ekonomi
-Enschede dulunya merupakan pusat produksi tekstil. Kini, pusat perbelanjaan modern dan department store yang biasanya hanya ditemukan di kota-kota besar telah dibuka di kota ini. Enschede telah menjadi tuan rumah bagi banyak festival tahunan, dan lapangan Oude Markt sering menjadi tempat berbagai acara, musik live , dan kegiatan lainnya di akhir pekan.
+Enschede dulunya merupakan pusat produksi tekstil. Kini, pusat perbelanjaan modern dan department store yang biasanya hanya ditemukan di kota-kota besar telah dibuka di kota ini. Enschede telah menjadi tuan rumah bagi banyak festival tahunan, dan lapangan Oude Markt sering menjadi tempat berbagai acara, musik live, dan kegiatan lainnya di akhir pekan.
 Kedekatannya dengan Jerman secara historis telah menjadi faktor utama lain dalam aktivitas ekonomi di kota ini, mulai dari penyelundupan kopi dan tembakau pada abad ke-19 dan ke-20, hingga banyaknya warga Jerman yang mengunjungi toko-toko dan pasar mingguan di Enschede. Sehingga, banyak warga asli Enschede yang dapat berbahasa Jerman dengan lancar.
-Enschede bekerja sama dengan kotamadya terdekat seperti Almelo, Borne, dan Hengelo sebagai Netwerkstad Twente .
+Enschede bekerja sama dengan kotamadya terdekat seperti Almelo, Borne, dan Hengelo sebagai Netwerkstad Twente.
 Bir merk Grolsch diproduksi dan berkantor pusat di Enschede, pabrik produsen ban Apollo Vredestein B.V. juga berada di kota ini. Enschede merupakan salah satu pemberi kerja terpenting di wilayah tersebut.
 ## Pendidikan dan kesehatan
-Universitas Twente ( Universiteit Twente atau UT ) adalah universitas riset dengan sebagian besar studi teknik yang terletak di Enschede. Ini adalah salah satu dari empat universitas teknik di Belanda (selain Universitas Teknologi Delft, Universitas Teknologi Eindhoven, dan Universitas Wageningen).
-Terdapat pula Universitas Ilmu Terapan Saxion ( Saxion Hogeschool ), sebuah universitas ilmu terapan (politeknik) yang menawarkan gelar Sarjana dan Magister dalam berbagai bidang, termasuk teknik, ekonomi, pekerjaan sosial, investigasi dan kesehatan. Kampus lainnya terdapat di Apeldoorn dan Deventer.
+Universitas Twente (Universiteit Twente atau UT) adalah universitas riset dengan sebagian besar studi teknik yang terletak di Enschede. Ini adalah salah satu dari empat universitas teknik di Belanda (selain Universitas Teknologi Delft, Universitas Teknologi Eindhoven, dan Universitas Wageningen).
+Terdapat pula Universitas Ilmu Terapan Saxion (Saxion Hogeschool), sebuah universitas ilmu terapan (politeknik) yang menawarkan gelar Sarjana dan Magister dalam berbagai bidang, termasuk teknik, ekonomi, pekerjaan sosial, investigasi dan kesehatan. Kampus lainnya terdapat di Apeldoorn dan Deventer.
 Di Enschede terdapat pula rumah sakit Medisch Spectrum Twente (MST), salah satu rumah sakit top-klinis terbesar di Belanda.
 ## Transportasi
 ## Rel
@@ -40,7 +40,7 @@ Sebelumnya, Enschede memiliki bandara sipil regional gabungan, Bandar Udara Ensc
 ## Olahraga
 Klub sepak bola Enschede adalah FC Twente. FC Twente adalah juara Eredivisie 2010 dan juara tiga kali Piala KNVB, tetapi mereka terdegradasi ke liga lapis kedua, Eerste Divisie setelah musim 2017–18. Sejak musim 2019–2020, FC Twente telah kembali ke Eredivisie. Stadion De Grolsch Veste adalah markas klub dan memiliki kapasitas 30.205 penonton.
 Enschede Marathon adalah maraton tertua kedua di Eropa dan tertua di Belanda, yang telah diselenggarakan setiap tahun sejak 1947. Enschede juga menjadi tempat finisnya lomba Batavierenrace setiap tahunnya. DOS-WK bermain di Liga Korfbal hingga tahun 2006.
-Enschede memiliki arena seluncur cepat indoor , yakni IJsbaan Twente. Ini adalah lintasan 400 meter indoor kedua di Belanda setelah Thialf di Heerenveen.
+Enschede memiliki arena seluncur cepat indoor, yakni IJsbaan Twente. Ini adalah lintasan 400 meter indoor kedua di Belanda setelah Thialf di Heerenveen.
 ## Galeri
 ## Kota kembar
 - Dalian, Tiongkok

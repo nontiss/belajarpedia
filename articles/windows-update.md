@@ -1,11 +1,11 @@
 ---
 title: Windows Update
 category: Windows
-summary: Windows Update (WU ) adalah layanan Microsoft yang menyediakan pemutakhiran untuk sistem operasi Microsoft Windows dan komponennya.
-tags: windows, komponen windows, update
+summary: Windows Update (WU) adalah layanan Microsoft yang menyediakan pemutakhiran untuk sistem operasi Microsoft Windows dan komponennya.
+tags: komponen windows, update
 ---
 
-Windows Update (WU ) adalah layanan Microsoft yang menyediakan pemutakhiran untuk sistem operasi Microsoft Windows dan komponennya. Layanan tersebut bisa digantikan dengan Microsoft Update, versi yang diperluas yang memberikan pemutakhiran untuk perangkat lunak Microsoft lainnya, seperti Microsoft Office, Windows Live Essentials and Microsoft Expression Studio. Pemutakhiran biasanya disediakan melalui sambungan internet, tetapi Microsoft memungkinkan pemasangan pemutakhiran di komputer tanpa sambungan internet dengan berbagai metode dan sumber alternatif.
+Windows Update (WU) adalah layanan Microsoft yang menyediakan pemutakhiran untuk sistem operasi Microsoft Windows dan komponennya. Layanan tersebut bisa digantikan dengan Microsoft Update, versi yang diperluas yang memberikan pemutakhiran untuk perangkat lunak Microsoft lainnya, seperti Microsoft Office, Windows Live Essentials and Microsoft Expression Studio. Pemutakhiran biasanya disediakan melalui sambungan internet, tetapi Microsoft memungkinkan pemasangan pemutakhiran di komputer tanpa sambungan internet dengan berbagai metode dan sumber alternatif.
 Layanan tersebut menyediakan berbagai jenis pemutakhiran. Pemutakhiran keamanan atau pemutakhiran penting bertujuan untuk mencegah kerentanan terhadap program berbahaya dan memblokir exploit. Pemutakhiran lain memperbaiki kesalahan yang tidak berkaitan dengan keamanan atau meningkatkan fungsionalitas.
 Perbaikan keamanan secara rutin diberikan pada hari Selasa kedua setiap bulan (Patch Tuesday), tetapi pemutakhiran dapat dikeluarkan apabila muncul ancaman keamanan yang berat. Windows Update dapat dikonfigurasi agar memasang pemutakhiran penting secara otomatis saat komputer tersambung ke internet tanpa pengguna perlu menjalankan pemasangan secara manual atau bahkan menyadari bahwa dibutuhkan pemutakhiran.
 Windows Vista, Windows Server 2008, Windows 7, Windows Server 2008 R2, Windows 8 dan Windows Server 2012 dilengkapi dengan alat bantu di Panel Kontrol yang berfungsi untuk mengelola modus pemutakhiran dan memeriksa ketersediaan pemutakhiran. Alat tersebut juga memungkinkan pemasangan Windows Ultimate Extras, perangkat lunak opsional untuk Windows Vista Ultimate Edition. Untuk versi sebelumnya dari Microsoft Windows, pemutakhiran dapat diunduh dari situs Windows Update dengan Internet Explorer.

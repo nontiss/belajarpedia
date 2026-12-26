@@ -1,13 +1,13 @@
 ---
 title: Rueil-Malmaison
 category: Komune di Hauts-de-Seine
-summary: Rueil-Malmaison ( atau ) merupakan sebuah komune di pinggiran barat Paris, Prancis. Terletak 12.6 km (7.8 mil) dari pusat kota Paris.
-tags: komune di hauts-de-seine, komune di prancis, rueil, malmaison
+summary: Rueil-Malmaison (atau) merupakan sebuah komune di pinggiran barat Paris, Prancis. Terletak 12.6 km (7.8 mil) dari pusat kota Paris.
+tags: komune di prancis, rueil, malmaison
 ---
 
-Rueil-Malmaison ( atau ) merupakan sebuah komune di pinggiran barat Paris, Prancis. Terletak 12.6 km (7.8 mil) dari pusat kota Paris.
+Rueil-Malmaison (atau) merupakan sebuah komune di pinggiran barat Paris, Prancis. Terletak 12.6 km (7.8 mil) dari pusat kota Paris.
 ## Nama
-Rueil-Malmaison sebenarnya hanya bernama Rueil. Pada abad pertengahan nama Rueil dieja Roialum, Riogilum, Rotoialum, Ruoilum, atau Ruellium. Nama ini berasal dari kata ialo Celtic (berarti "bersih, berkilau", "tempat") yang menjadi akhiran dari "tepi, sungai" ( rivus Latin, rû Prancis Lama), atau "ford" ( ritu Celtic).
+Rueil-Malmaison sebenarnya hanya bernama Rueil. Pada abad pertengahan nama Rueil dieja Roialum, Riogilum, Rotoialum, Ruoilum, atau Ruellium. Nama ini berasal dari kata ialo Celtic (berarti "bersih, berkilau", "tempat") yang menjadi akhiran dari "tepi, sungai" (rivus Latin, rû Prancis Lama), atau "ford" (ritu Celtic).
 Tahun 1928 nama komune ini secara resmi menjadi Rueil-Malmaison karena atraksi turisnya yang terkenal, Château de Malmaison, rumah istri pertama Napoléon, Joséphine de Beauharnais.
 Nama Malmaison berasal dari mala mansio Latin Pertengahan, yang berarti "kediaman bermasalah", "rumah kesialan". Pada Abad Pertengahan Awal Malmaison adalah situs kediaman kerajaan yang dihancurkan Viking pada 846, menggunakan namanya.
 ## Sejarah

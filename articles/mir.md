@@ -2,7 +2,7 @@
 title: Mir
 category: Stasiun luar angkasa
 summary: Mir (Мир, yang dapat berarti dunia atau damai dalam bahasa Rusia) adalah sebuah stasiun luar angkasa Uni Soviet (selanjutnya menjadi Rusia) yang dianggap paling sukses.
-tags: stasiun luar angkasa, program antariksa uni soviet, wahana antariksa yang diluncurkan tahun 1986
+tags: program antariksa uni soviet, wahana antariksa yang diluncurkan tahun 1986
 ---
 
 Mir (Мир, yang dapat berarti dunia atau damai dalam bahasa Rusia) adalah sebuah stasiun luar angkasa Uni Soviet (selanjutnya menjadi Rusia) yang dianggap paling sukses. Fasilitas ini merupakan tempat tinggal permanen jangka-panjang bagi kosmonot di luar angkasa. Melalui beberapa kerja sama, akses internasional telah diberlakukan untuk fasilitas ini untuk dapat digunakan kosmonot dan astronautt dari berbagai negara. Mir berhasil dipasangkan di orbit dengan menyambungkan beberapa modul yang diluncurkan secara terpisah satu per satu sejak 19 Februari 1986 sampai 1996. Fasilitas ini berhenti beroperasi dan diturunkan kembali ke Bumi pada 23 Maret 2001 karena permasalahan pendanaan.

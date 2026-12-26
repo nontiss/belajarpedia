@@ -1,11 +1,11 @@
 ---
 title: Suwarna Abdul Fatah
 category: Tokoh Sunda
-summary: Suwarna Abdul Fatah ( ) adalah Gubernur Kalimantan Timur ke-10 dan 11. Sebelumnya dia adalah Wakil Gubernur Kalimantan Timur bidang Ekonomi dan Pembangunan dan menggantikan H.M. Ardans sebagai Gubernur sejak 1998.
-tags: tokoh sunda, tokoh kalimantan timur, tokoh dari bogor, suwarna, abdul
+summary: Suwarna Abdul Fatah adalah Gubernur Kalimantan Timur ke-10 dan 11. Sebelumnya dia adalah Wakil Gubernur Kalimantan Timur bidang Ekonomi dan Pembangunan dan menggantikan H.M. Ardans sebagai Gubernur sejak 1998.
+tags: tokoh kalimantan timur, tokoh dari bogor, suwarna, abdul
 ---
 
-Suwarna Abdul Fatah ( ) adalah Gubernur Kalimantan Timur ke-10 dan 11. Sebelumnya dia adalah Wakil Gubernur Kalimantan Timur bidang Ekonomi dan Pembangunan dan menggantikan H.M. Ardans sebagai Gubernur sejak 1998. Pada tahun 2003, dia terpilih kembali untuk masa jabatan kedua hingga tahun 2008 mendatang. Ia dinonaktifkan dari jabatannya sejak 8 Desember 2006 karena diduga terkait kasus korupsi.
+Suwarna Abdul Fatah adalah Gubernur Kalimantan Timur ke-10 dan 11. Sebelumnya dia adalah Wakil Gubernur Kalimantan Timur bidang Ekonomi dan Pembangunan dan menggantikan H.M. Ardans sebagai Gubernur sejak 1998. Pada tahun 2003, dia terpilih kembali untuk masa jabatan kedua hingga tahun 2008 mendatang. Ia dinonaktifkan dari jabatannya sejak 8 Desember 2006 karena diduga terkait kasus korupsi.
 ## Pendidikan
 Suwarna Abdul Fatah menyelesaikan pendidikan dasarnya di Bogor sebelum melanjutkan ke pendidikan menengah. Ia kemudian melanjutkan pendidikan tinggi di Fakultas Ilmu Sosial dan Ilmu Politik Universitas Mulawarman, Samarinda.
 ## Karier Politik

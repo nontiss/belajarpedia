@@ -2,7 +2,7 @@
 title: Bank pusat
 category: Bank sentral
 summary: Bank sentral atau bank pusat di suatu negara, pada umumnya adalah sebuah instansi yang bertanggung jawab atas kebijakan moneter di wilayah negara tersebut.
-tags: bank sentral, ekonomika keuangan, pusat
+tags: ekonomika keuangan, pusat
 ---
 
 Bank sentral atau bank pusat di suatu negara, pada umumnya adalah sebuah instansi yang bertanggung jawab atas kebijakan moneter di wilayah negara tersebut. Bank Sentral berusaha untuk menjaga stabilitas nilai mata uang, stabilitas sektor perbankan, dan sistem finansial secara keseluruhan.

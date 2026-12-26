@@ -2,7 +2,7 @@
 title: Mount Horeb, Wisconsin
 category: Desa di Amerika Serikat
 summary: Mount Horeb adalah sebuah desa di Dane County, Wisconsin, Amerika Serikat. Menurut data sensus tahun 2000, penduduknya berjumlah 5.860 orang.
-tags: desa di amerika serikat, mount, horeb, wisconsin
+tags: mount, horeb, wisconsin
 ---
 
 Mount Horeb adalah sebuah desa di Dane County, Wisconsin, Amerika Serikat. Menurut data sensus tahun 2000, penduduknya berjumlah 5.860 orang. Mount Horeb terkenal sebagai "ibu kota mustar dunia" karena di desa ini terdapat Museum Mustar Mount Horeb.

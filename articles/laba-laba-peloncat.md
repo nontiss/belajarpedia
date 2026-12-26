@@ -2,7 +2,7 @@
 title: Laba-laba peloncat
 category: Salticidae
 summary: Salticidae atau laba-laba peloncat adalah famili laba-laba yang terdiri atas lebih dari 5.000 spesies dalam 530 genera atau sekitar 13% dari seluruh spesies laba-laba yang menjadikan Salticidae sebagai famili laba-laba terbesar.
-tags: salticidae, peloncat
+tags: peloncat
 ---
 
 Salticidae atau laba-laba peloncat adalah famili laba-laba yang terdiri atas lebih dari 5.000 spesies dalam 530 genera atau sekitar 13% dari seluruh spesies laba-laba yang menjadikan Salticidae sebagai famili laba-laba terbesar.
@@ -15,6 +15,6 @@ Mereka menggunakan sutra mereka untuk pengaman saat melompat dan untuk membuat k
 Spesies dalam famili ini tinggal di banyak habitat, dari daun yang ada di darat hingga di atas pohon di hutan, dan bahkan di Gunung Everest. Mereka dapat ditemui di semua benua kecuali Antartika.
 ## Penglihatan
 Laba-laba peloncat memiliki empat pasang mata. Sepasang mata utama dapat bergerak dan tiga pasang mata sekunder tidak dapat digerakkan.
-Pada banyak spesies mata median posterior ( atau disingkat PME) bersifat vestigial, tetapi pada beberapa subfamilia primitif, mata tersebut berukuran hampir sama dengan mata sekunder lainnya dan membantu dalam mendeteksi gerakan. Karena tidak dapat membentuk citra, diduga bahwa pasangan mata yang berkurang fungsinya memiliki peranan sayang sama dengan oselus serangga, yaitu untuk menerima cahaya. Fotoreseptor pada pasangan mata sekunder hampir secara ekslusif sensitif terhadap cahaya hijau, tetapi PME memiliki dua pigmen visual yang berbeda dari semua mata lainnya yang sensitif terhadap cahaya biru dan ultraviolet.
+Pada banyak spesies mata median posterior (atau disingkat PME) bersifat vestigial, tetapi pada beberapa subfamilia primitif, mata tersebut berukuran hampir sama dengan mata sekunder lainnya dan membantu dalam mendeteksi gerakan. Karena tidak dapat membentuk citra, diduga bahwa pasangan mata yang berkurang fungsinya memiliki peranan sayang sama dengan oselus serangga, yaitu untuk menerima cahaya. Fotoreseptor pada pasangan mata sekunder hampir secara ekslusif sensitif terhadap cahaya hijau, tetapi PME memiliki dua pigmen visual yang berbeda dari semua mata lainnya yang sensitif terhadap cahaya biru dan ultraviolet.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Laba-laba_peloncat

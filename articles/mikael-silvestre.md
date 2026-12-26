@@ -1,11 +1,11 @@
 ---
 title: Mikaël Silvestre
 category: Pemain sepak bola Prancis
-summary: Mikaël Samy Silvestre ( ) adalah mantan pemain sepak bola profesional Prancis yang bermain sebagai bek.
-tags: pemain sepak bola prancis, pemain piala dunia fifa 2002, pemain piala dunia fifa 2006, silvestre
+summary: Mikaël Samy Silvestre adalah mantan pemain sepak bola profesional Prancis yang bermain sebagai bek.
+tags: pemain piala dunia fifa 2002, pemain piala dunia fifa 2006, silvestre
 ---
 
-Mikaël Samy Silvestre ( ) adalah mantan pemain sepak bola profesional Prancis yang bermain sebagai bek. Dia dikenal karena bermain selama sembilan tahun di Manchester United, di mana dia berhasil memenangkan banyak gelar Liga Utama Inggris, Piala FA, Piala Liga Inggris, dua Community Shield FA, Piala Interkontinental dan Liga Champions UEFA.
+Mikaël Samy Silvestre adalah mantan pemain sepak bola profesional Prancis yang bermain sebagai bek. Dia dikenal karena bermain selama sembilan tahun di Manchester United, di mana dia berhasil memenangkan banyak gelar Liga Utama Inggris, Piala FA, Piala Liga Inggris, dua Community Shield FA, Piala Interkontinental dan Liga Champions UEFA.
 Silvestre memulai karier profesionalnya di Rennes pada 1996 sebelum pindah ke klub Italia, Inter Milan, pada 1998. Dia kemudian bergabung dengan Manchester United pada 1999, di mana dia memenangkan beberapa gelar Liga Utama Inggris serta Liga Champions UEFA di musim terakhirnya bersama klub pada 2008. Setelah itu, dia pindah ke Arsenal, lalu bergabung dengan klub Jerman, Werder Bremen, dua tahun kemudian. Setelah dua tahun bermain di Jerman, dia hijrah ke Amerika Serikat untuk bermain bersama Portland Timbers di Major League Soccer, sebelum akhirnya menandatangani kontrak dengan Chennaiyin di Liga Super India pada 2014, tempat dia pensiun di akhir musim.
 Silvestre juga bermain untuk tim nasional Prancis, mencatatkan 40 penampilan antara 2001 dan 2006. Dia menjadi bagian dari skuad Prancis yang menjuarai Piala Konfederasi FIFA pada 2001 dan 2003. Selain itu, dia mewakili negaranya di Kejuaraan Eropa UEFA 2004 serta dua edisi Piala Dunia FIFA pada 2002 dan 2006, dengan meraih medali runner-up di edisi terakhir.
 ## Karier klub
@@ -40,7 +40,7 @@ Silverstre lahir di Chambray-lès-Tours, Indre-et-Loire, Prancis. Ayahnya, Franc
 ## Statistik karier
 ## Klub
 ## Internasional
-- Skor dan hasil mencantumkan penghitungan gol Prancis terlebih dahulu, kolom skor menunjukkan skor setelah setiap gol Silvestre .
+- Skor dan hasil mencantumkan penghitungan gol Prancis terlebih dahulu, kolom skor menunjukkan skor setelah setiap gol Silvestre.
 - Piala Liga Inggris: 2005–06
 - Community Shield FA: 2003, 2007
 - Liga Champions UEFA: 2007–08

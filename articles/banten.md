@@ -2,10 +2,10 @@
 title: Banten
 category: Banten
 summary: Banten adalah sebuah wilayah provinsi di Indonesia yang terletak di ujung barat Pulau Jawa.
-tags: banten, geografi sunda, provinsi di indonesia
+tags: geografi sunda, provinsi di indonesia
 ---
 
-Banten adalah sebuah wilayah provinsi di Indonesia yang terletak di ujung barat Pulau Jawa. Provinsi ini pernah menjadi bagian dari provinsi Jawa Barat hingga kemudian resmi dimekaran menjadi provinsi Banten pada tanggal 4 Oktober 2000 melalui Undang-Undang Nomor 23 Tahun 2000. Ibu kota provinsi ini berada di Kota Serang. Jumlah penduduk Provinsi Banten per tahun 2026 tercatat sebanyak 12.641,30 jiwa. Kepadatan penduduk Banten mencapai 1.341 jiwa/km 2 .
+Banten adalah sebuah wilayah provinsi di Indonesia yang terletak di ujung barat Pulau Jawa. Provinsi ini pernah menjadi bagian dari provinsi Jawa Barat hingga kemudian resmi dimekaran menjadi provinsi Banten pada tanggal 4 Oktober 2000 melalui Undang-Undang Nomor 23 Tahun 2000. Ibu kota provinsi ini berada di Kota Serang. Jumlah penduduk Provinsi Banten per tahun 2026 tercatat sebanyak 12.641,30 jiwa. Kepadatan penduduk Banten mencapai 1.341 jiwa/km 2.
 ## Sejarah
 Banten atau dahulu dikenal di dunia barat dengan nama Bantam pada masa lalu merupakan sebuah daerah dengan kota pelabuhan yang sangat ramai, serta dengan masyarakat yang terbuka dan makmur. Banten pada abad ke-5 merupakan bagian dari Kerajaan Tarumanagara. Salah satu prasasti peninggalan Kerajaan Tarumanagara adalah Prasasti Cidanghiyang atau prasasti Lebak, yang ditemukan di Kampung Lebak di tepi Ci Danghiyang, Kecamatan Munjul, Pandeglang, Banten. Prasasti ini baru ditemukan tahun 1947, dan berisi 2 baris kalimat berbentuk puisi dengan huruf Pallawa dan bahasa Sanskerta. Isi prasasti tersebut mengagungkan keberanian Raja Purnawarman. Setelah runtuhnya Kerajaan Tarumanagara (menurut beberapa sejarawan ini akibat serangan Kerajaan Sriwijaya), kekuasaan di bagian barat Pulau Jawa dari Ujung Kulon sampai Ci Sarayu dan Ci Pamali dilanjutkan oleh Kerajaan Sunda. Seperti dinyatakan oleh Tome Pires, penjelajah Portugis pada tahun 1513, Bantam menjadi salah satu pelabuhan penting dari Kerajaan Sunda. Menurut sumber Portugis tersebut, Bantam adalah salah satu pelabuhan kerajaan itu selain pelabuhan Pontang, Cigede, Tamgara (Tangerang), Kalapa, dan Cimanuk.
 Diawali dengan penguasaan Kota Pelabuhan Banten yang dilanjutkan dengan merebut Banten Girang dari Pucuk Umun pada tahun 1527, Maulana Hasanuddin mendirikan Kesultanan Banten di wilayah bekas Banten Girang. Pada tahun 1579, Maulana Yusuf, penerus Maulana Hasanuddin, menghancurkan Pakuan Pajajaran, ibu kota atau pakuan (berasal dari kata pakuwuan). Dengan demikian pemerintahan di Jawa Barat dilanjutkan oleh Kesultanan Banten. Hal itu ditandai dengan dirampasnya Palangka Sriman Sriwacana, tempat duduk kala seorang raja dinobatkan, dari Pakuan Pajajaran ke Surasowan di Banten oleh pasukan Maulana Yusuf. Batu berukuran 200 x 160 x 20 cm itu terpaksa diboyong ke Banten karena tradisi politik waktu itu mengharuskan demikian. Pertama, dengan dirampasnya Palangka tersebut, di Pakuan tidak mungkin lagi dinobatkan raja baru. Kedua, dengan memiliki Palangka itu, Maulana Yusuf mengklaim sebagai penerus kekuasaan Kerajaan Sunda yang sah karena buyut perempuannya adalah putri Sri Baduga Maharaja sementara di sisi lain para Kandaga Lante dari Kerajaan Pajajaran secara resmi menyerahkan seluruh atribut dan perangkat kerajaan beserta abdi kepada Kerajaan Sumedang Larang untuk meneruskan kelanjutan Kerajaan Sunda atau Pajajaran yang merupakan trah Siliwangi.
@@ -35,8 +35,8 @@ Kondisi penggunaan lahan yang perlu dicermati adalah menurunnya wilayah hutan da
 Berdasarkan sensus penduduk Indonesia 2010 dengan jumlah penduduk 10.601.515 jiwa, suku bangsa di provinsi Banten sangat beragam. Etnis Sunda adalah etnis asli dan terbesar di Banten dengan jumlah sebanyak 6.724.227 jiwa (63,43%) yang terdiri dari dua sub-suku atau dua kelompok besar dengan rincian suku asli setempat yakni suku Sunda Banten termasuk di dalamnya kelompok kecil Sunda Badui sebanyak 4.321.991 jiwa (40,77%) dan sub-suku Sunda asal Jawa Barat sebanyak 2.402.236 jiwa (22,66%). Suku bangsa dari pulau Jawa lainnya ialah suku Jawa (termasuk Jawa Banten) sebanyak 1.699.115 jiwa (16,03%) dan Betawi sebanyak 1.365.614 (12,88%).
 ## Bahasa
 Bahasa utama di Banten merupakan bahasa Bahasa Sunda Banten yang merupakan bahasa asli penduduk disana.
-Penduduk asli yang hidup di Provinsi Banten, terutama di Kabupaten Lebak, Kabupaten Pandeglang, Kabupaten Serang bagian selatan, dan sebagian besar Kabupaten Tangerang berbicara menggunakan suatu dialek bahasa Sunda yang disebut sebagai bahasa Sunda Banten yang masih mempertahankan banyak kosakata dari bahasa Sunda Kuno. Dialek tersebut tidak memiliki tingkatan bahasa seperti halnya dialek bahasa Sunda yang dituturkan di wilayah Priangan/Parahyangan di bagian selatan provinsi Jawa Barat).
-Sedangkan di wilayah kota Serang, kota Cilegon, kabupaten Tangerang bagian utara, dan kabupaten Serang bagian utara selalu berkomunikasi menggunakan bahasa Jawa Banten (atau yang biasa disebut bahasa Jawa Serang lalu masyarakat setempat menyingkatnya dengan sebutan Jaseng ) yang digunakan oleh suku Jawa Banten/Jawa Serang yakni sub-suku Jawa di Banten yang ada di sekitar Serang-Cilegon. Selain itu, di kabupaten Tangerang, kota Tangerang serta kota Tangerang Selatan, bahasa Betawi juga digunakan oleh etnis Betawi. Di samping bahasa Sunda, Jawa, Tionghoa, dan Betawi, bahasa Indonesia juga lazim digunakan sehari-hari terutama oleh pendatang dari luar Banten atau daerah lain Indonesia.
+Penduduk asli yang hidup di Provinsi Banten, terutama di Kabupaten Lebak, Kabupaten Pandeglang, Kabupaten Serang bagian selatan, dan sebagian besar Kabupaten Tangerang berbicara menggunakan suatu dialek bahasa Sunda yang disebut sebagai bahasa Sunda Banten yang masih mempertahankan banyak kosakata dari bahasa Sunda Kuno. Dialek tersebut tidak memiliki tingkatan bahasa seperti halnya dialek bahasa Sunda yang dituturkan di wilayah Priangan/Parahyangan di bagian selatan provinsi Jawa Barat.
+Sedangkan di wilayah kota Serang, kota Cilegon, kabupaten Tangerang bagian utara, dan kabupaten Serang bagian utara selalu berkomunikasi menggunakan bahasa Jawa Banten (atau yang biasa disebut bahasa Jawa Serang lalu masyarakat setempat menyingkatnya dengan sebutan Jaseng) yang digunakan oleh suku Jawa Banten/Jawa Serang yakni sub-suku Jawa di Banten yang ada di sekitar Serang-Cilegon. Selain itu, di kabupaten Tangerang, kota Tangerang serta kota Tangerang Selatan, bahasa Betawi juga digunakan oleh etnis Betawi. Di samping bahasa Sunda, Jawa, Tionghoa, dan Betawi, bahasa Indonesia juga lazim digunakan sehari-hari terutama oleh pendatang dari luar Banten atau daerah lain Indonesia.
 ## Tradisional
 Golok adalah senjata tradisional asli Banten dan juga sama seperti senjata tradisional Daerah Khusus Ibukota Jakarta dan Jawa Barat. Potensi, dan kekhasan budaya masyarakat Banten, antara lain seni bela diri yang berasal dari budaya Sunda Banten yaitu Pencak silat, Debus, Rudad, Umbruk, tari Saman, tari Topeng, tari Cokek, Dog-dog, Palingtung, dan Lojor. Di samping itu juga terdapat peninggalan warisan leluhur antara lain masjid agung Banten Lama, makam Keramat Panjang, dan masih banyak peninggalan lainnya.
 ## Rumah adat
@@ -73,7 +73,7 @@ Stasiun televisi lokal yang berada di Banten antara lain adalah Carlita TV, TV3 
 Kawasan Pusat Penelitian Ilmu Pengetahuan dan Teknologi bertempat di Serpong, Tangerang Selatan. Kawasan IPTEK ini didirikan tahun 1976 oleh Menristek Prof Sumitro dan dilanjutkan oleh Menristek B.J. Habibie. Kawasan ini menjadi lokasi pusat penelitian bagi beberapa lembaga seperti Badan Pengkajian dan Penerapan Teknologi (BPPT), Lembaga Ilmu Pengetahuan Indonesia (LIPI), Badan Tenaga Nuklir Nasional (BATAN), dan Kementerian Lingkungan Hidup dan Kehutanan. Satu dari tiga reaktor nuklir yang dimiliki Indonesia terletak di kawasan ini (yang lainnya berada di Bandung dan Yogyakarta)
 ## Olahraga
 ## Stadion Internasional Banten
-Stadion Internasional Banten atau lebih dikenal dengan Banten International Stadium (BIS) merupakan sebuah stadion multi-fungsi pertama yang berstandar Internasional di Provinsi Banten. Stadion ini berdiri di atas lahan seluas 60 hektare di Kawasan Banten Sport Center , Desa Sindangsari, Kecamatan Pabuaran, Kabupaten Serang, Provinsi Banten. Pembangunan BIS di targetkan akan rampung pada pertengahan Maret 2022.
+Stadion Internasional Banten atau lebih dikenal dengan Banten International Stadium (BIS) merupakan sebuah stadion multi-fungsi pertama yang berstandar Internasional di Provinsi Banten. Stadion ini berdiri di atas lahan seluas 60 hektare di Kawasan Banten Sport Center, Desa Sindangsari, Kecamatan Pabuaran, Kabupaten Serang, Provinsi Banten. Pembangunan BIS di targetkan akan rampung pada pertengahan Maret 2022.
 ## Lippo Village International Circuit
 Sirkuit jalan raya pertama berstandar internasional di Indonesia yang terletak di Karawaci Tangerang ini akan menjadi persinggahan balapan internasional sampai 20 tahun ke depan. Sirkuit sepanjang 3,2 kilometer ini akan menjadi arena balap A1 Grand Prix dan Formula 1, serta merupakan sirkuit kedua di Indonesia setelah Sirkuit Sentul yang pernah dipakai pada event. Tetapi pada kenyataannya sirkuit ini tidak pernah sama sekali digunakan untuk balapan sampai akhirnya dibongkar kembali dan ada beberapa bagian yang digunakan untuk kegiatan Universitas Pelita Harapan.
 ## Catatan kaki
@@ -84,28 +84,28 @@ Sirkuit jalan raya pertama berstandar internasional di Indonesia yang terletak d
 - Ekadjati, Edi S. (Koordinator). 1993. Sejarah Pemerintahan di Jawa Barat. Bandung: Pemerintah Provinsi Daerah Tingkat I Jawa Barat.
 - Raffles, Thomas Stamford. 1817. The History of Java, 2 vols. London: Block Parbury and Allen and John Murry.
 - Raffles, Thomas Stamford. 2008. The History of Java (Terjemahan Eko Prasetaningrum, Nuryati Agustin, dan Idda Qoryati Mahbubah). Yogyakarta: Narasi.
-- Z., Mumuh Muhsin. Sunda, Priangan, dan Jawa Barat . Makalah disampaikan dalam Diskusi Hari Jadi Jawa Barat , diselenggarakan oleh Harian Umum Pikiran Rakyat Bekerja Sama dengan Dinas Pariwisata dan Kebudayaan Jawa Barat pada Selasa, 3 November 2009 di Aula Redaksi HU Pikiran Rakyat.
+- Z., Mumuh Muhsin. Sunda, Priangan, dan Jawa Barat. Makalah disampaikan dalam Diskusi Hari Jadi Jawa Barat, diselenggarakan oleh Harian Umum Pikiran Rakyat Bekerja Sama dengan Dinas Pariwisata dan Kebudayaan Jawa Barat pada Selasa, 3 November 2009 di Aula Redaksi HU Pikiran Rakyat.
 - Uka Tjandrasasmita. (2009). Arkeologi Islam Nusantara. Kepustakaan Populer Gramedia.
-- E. Rokajat Asura. (September 2011). Harisbaya bersuami 2 raja - Kemelut cinta di antara dua kerajaan Sumedang Larang dan Cirebon . Penerbit Edelweiss.
+- E. Rokajat Asura. (September 2011). Harisbaya bersuami 2 raja - Kemelut cinta di antara dua kerajaan Sumedang Larang dan Cirebon. Penerbit Edelweiss.
 - Atja, Drs. (1970). Ratu Pakuan. Lembaga Bahasa dan Sedjarah Unpad. Bandung.
 - Atmamihardja, Mamun, Drs. Raden. (1958). Sadjarah Sunda. Bandung. Ganaco Nv.
-- Joedawikarta (1933). Sadjarah Soekapoera, Parakan Moencang sareng Gadjah. Pengharepan . Bandoeng,
-- Lubis, Nina Herlina., Dr. MSi, dkk. (2003). Sejarah Tatar Sunda jilid I dan II . CV. Satya Historica. Bandung.
-- Herman Soemantri Emuch. (1979). Sajarah Sukapura, sebuah telaah filologis . Universitas Indonesia. Jakarta.
+- Joedawikarta (1933). Sadjarah Soekapoera, Parakan Moencang sareng Gadjah. Pengharepan. Bandoeng,
+- Lubis, Nina Herlina., Dr. MSi, dkk. (2003). Sejarah Tatar Sunda jilid I dan II. CV. Satya Historica. Bandung.
+- Herman Soemantri Emuch. (1979). Sajarah Sukapura, sebuah telaah filologis. Universitas Indonesia. Jakarta.
 - Zamhir, Drs. (1996). Mengenal Museum Prabu Geusan Ulun serta Riwayat Leluhur Sumedang. Yayasan Pangeran Sumedang. Sumedang.
 - Sukardja, Djadja. (2003). Kanjeng Prebu R.A.A. Kusumadiningrat Bupati Galuh Ciamis th. 1839 s / d 1886. Sanggar SGB. Ciamis.
 - Sulendraningrat P.S. (1975). Sejarah Cirebon dan Silsilah Sunan Gunung Jati Maulana Syarif Hidayatullah. Lembaga Kebudayaan Wilayah III Cirebon. Cirebon.
-- Sunardjo, Unang, R. H., Drs. (1983). Kerajaan Carbon 1479-1809 . PT Tarsito. Bandung.
-- Suparman, Tjetje, R. H., (1981). Sajarah Sukapura . Bandung
+- Sunardjo, Unang, R. H., Drs. (1983). Kerajaan Carbon 1479-1809. PT Tarsito. Bandung.
+- Suparman, Tjetje, R. H., (1981). Sajarah Sukapura. Bandung
 - Surianingrat, Bayu., Drs. (1983). Sajarah Kabupatian I Bhumi Sumedang 1550-1950. CV.Rapico. Bandung.
-- Soekardi, Yuliadi. (2004). Kian Santang . CV Pustaka Setia.
-- Soekardi, Yuliadi. (2004). Prabu Siliwangi . CV Pustaka Setia.
-- Tjangker Soedradjat, Ade. (1996). Silsilah Wargi Pangeran Sumedang Turunan Pangeran Santri alias Pangeran Koesoemadinata I Penguasa Sumedang Larang 1530-1578 . Yayasan Pangeran Sumedang. Sumedang.
-- Widjajakusuma, Djenal Asikin., Raden Dr. (1960). Babad Pasundan, Riwajat Kamerdikaan Bangsa Sunda Saruntagna Karadjaan Pdjadjaran Dina Taun 1580 . Kujang. Bandung.
+- Soekardi, Yuliadi. (2004). Kian Santang. CV Pustaka Setia.
+- Soekardi, Yuliadi. (2004). Prabu Siliwangi. CV Pustaka Setia.
+- Tjangker Soedradjat, Ade. (1996). Silsilah Wargi Pangeran Sumedang Turunan Pangeran Santri alias Pangeran Koesoemadinata I Penguasa Sumedang Larang 1530-1578. Yayasan Pangeran Sumedang. Sumedang.
+- Widjajakusuma, Djenal Asikin., Raden Dr. (1960). Babad Pasundan, Riwajat Kamerdikaan Bangsa Sunda Saruntagna Karadjaan Pdjadjaran Dina Taun 1580. Kujang. Bandung.
 - Winarno, F. G. (1990). Bogor Hari Esok Masa Lampau. PT Bina Hati. Bogor.
 - Olthof, W.L. (cetakan IV 2008). Babad Tanah Jawi - mulai dari Nabi Adam sampai tahun 1647. PT Buku Kita. Yogyakarta Bagikan.
 - A. Sobana Hardjasaputra, H.D. Bastaman, Edi S. Ekadjati, Ajip Rosidi, Wim van Zanten, Undang A. Darsa. (2004). Bupati di Priangan dan Kajian Lainnya Mengenai Budaya Sunda. Pusat Studi Sunda.
 - A. Sobana Hardjasaputra (Ed.). (2008). Sejarah Purwakarta.
-- Nina H. Lubis, Kunto Sofianto, Taufik Abdullah (pengantar), Ietje Marlina, A. Sobana Hardjasaputra, Reiza D. Dienaputra, Mumuh Muhsin Z. (2000). Sejarah Kota-kota Lama di di Jawa Barat . Alqaprint. ISBN 979-95652-4-3.
+- Nina H. Lubis, Kunto Sofianto, Taufik Abdullah (pengantar), Ietje Marlina, A. Sobana Hardjasaputra, Reiza D. Dienaputra, Mumuh Muhsin Z. (2000). Sejarah Kota-kota Lama di di Jawa Barat. Alqaprint. ISBN 979-95652-4-3.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Banten

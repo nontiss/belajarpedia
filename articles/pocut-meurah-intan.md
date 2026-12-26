@@ -2,12 +2,12 @@
 title: Pocut Meurah Intan
 category: Bangsawan Aceh
 summary: Pocut Meurah Intan adalah puteri keturunan keluarga bangsawan dari kalangan kesultanan Aceh. Ayahnya Keujruen Biheue. Pocut Meurah merupakan nama panggilan khusus bagi perempuan keturunan keluarga sultan Aceh.
-tags: bangsawan aceh, kesultanan aceh, kematian 1937, pocut, meurah
+tags: kesultanan aceh, kematian 1937, pocut, meurah
 ---
 
 Pocut Meurah Intan adalah puteri keturunan keluarga bangsawan dari kalangan kesultanan Aceh. Ayahnya Keujruen Biheue. Pocut Meurah merupakan nama panggilan khusus bagi perempuan keturunan keluarga sultan Aceh. Ia juga biasa dipanggil dengan nama tempat kelahirannya. Biheue adalah sebuah kenegerian atau ke-uleebalangan yang pada masa jaya Kesultanan Aceh berada di bawah Wilayah Sagi XXII Mukim, Aceh Besar. Setelah krisis politik pada akhir abad ke-19, kenegerian itu menjadi bagian wilayah XXII mukim: Pidie, Batee, Padang Tiji, Kale dan Laweueng.
 ## Keluarga
-Suami Pocut Meurah Intan bernama Tuanku Abdul Majid, Putera Tuanku Abbas bin Sultan Alaidin Jauhar Alam Syah. Tuanku Abdul Majid adalah salah seorang anggota keluarga Sultan Aceh yang pada mulanya tidak mau berdamai dengan Belanda. Karena keteguhan pendiriannya dalam menentang Belanda, ia disebut oleh beberapa penulis Belanda sebagai perompak laut , pengganggu keamanan bagi kapal-kapal yang lewat di perairan wilayahnya, sebutan ini berkaitan dengan profesi Tuanku Abdul Majid sebagai pejabat kesultanan yang ditugaskan untuk mengutip bea cukai di pelabuhan Kuala Batee.
+Suami Pocut Meurah Intan bernama Tuanku Abdul Majid, Putera Tuanku Abbas bin Sultan Alaidin Jauhar Alam Syah. Tuanku Abdul Majid adalah salah seorang anggota keluarga Sultan Aceh yang pada mulanya tidak mau berdamai dengan Belanda. Karena keteguhan pendiriannya dalam menentang Belanda, ia disebut oleh beberapa penulis Belanda sebagai perompak laut, pengganggu keamanan bagi kapal-kapal yang lewat di perairan wilayahnya, sebutan ini berkaitan dengan profesi Tuanku Abdul Majid sebagai pejabat kesultanan yang ditugaskan untuk mengutip bea cukai di pelabuhan Kuala Batee.
 ## Keturunan
 Dari perkawinan dengan Tuanku Abdul Majid, Pocut Meurah Intan memperoleh tiga orang putera, yaitu
 - Tuanku Muhammad yang biasa dipanggil dengan nama Tuanku Muharnmad Batee,

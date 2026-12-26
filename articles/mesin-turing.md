@@ -2,10 +2,10 @@
 title: Mesin Turing
 category: Alan Turing
 summary: Mesin Turing adalah model komputasi teoretis yang ditemukan oleh Alan Turing, berfungsi sebagai model ideal untuk melakukan perhitungan matematis.
-tags: alan turing, model komputasional, metode formal, mesin, turing
+tags: model komputasional, metode formal, mesin, turing
 ---
 
-Mesin Turing adalah model komputasi teoretis yang ditemukan oleh Alan Turing, berfungsi sebagai model ideal untuk melakukan perhitungan matematis. Walaupun model ideal ini diperkenalkan sebelum komputer nyata dibangun, model ini tetap diterima kalangan ilmu komputer sebagai model komputer yang sesuai untuk menentukan apakah suatu fungsi dapat selesaikan oleh komputer atau tidak (menentukan computable function ). Mesin Turing terkenal dengan ungkapan " Apapun yang bisa dilakukan oleh Mesin Turing pasti bisa dilakukan oleh komputer."
+Mesin Turing adalah model komputasi teoretis yang ditemukan oleh Alan Turing, berfungsi sebagai model ideal untuk melakukan perhitungan matematis. Walaupun model ideal ini diperkenalkan sebelum komputer nyata dibangun, model ini tetap diterima kalangan ilmu komputer sebagai model komputer yang sesuai untuk menentukan apakah suatu fungsi dapat selesaikan oleh komputer atau tidak (menentukan computable function). Mesin Turing terkenal dengan ungkapan " Apapun yang bisa dilakukan oleh Mesin Turing pasti bisa dilakukan oleh komputer."
 Sebuah mesin turing terdiri atas barisan sel tersusun berupa pita yang dapat bergerak maju mundur, komponen aktif baca/tulis pita yang memiliki status perhitungan serta dapat mengubah/menulisi sel aktif yang ada di pita tadi, dan suatu kumpulan instruksi bagaimana komponen baca/tulis ini harus melakukan modifikasi terhadap sel aktif pada pita, serta bagaimana menggerakkan pita tersebut. Pada setiap langkah dalam komputasi, mesin ini akan dapat mengubah isi dari sel yang aktif, mengubah status dari komponen baca/tulis, dan mengubah posisi pita ke kiri atau ke kanan.
 ## Sejarah
 Jauh sebelum lahirnya program komputer, Alan Turing pada tahun 1936 telah mengeluarkan gagasannya berupa model mesin abstrak sebagai alat mekanik untuk mengerjakan prosedur yang efektif. Model ini disebut Mesin Turing.
@@ -21,7 +21,7 @@ Q: himpunan hingga state,
 S: alfabet input,
 G: simbol pada pita (meliputi pula blank)
 S: state awal, S Î Q
-Ь: simbol kosong (blank) (bukan bagian dari S )
+Ь: simbol kosong (blank) (bukan bagian dari S)
 ∆: fungsi transisi
 F: state akhir, F Î Q
 ## Gerakan Mesin Turing
@@ -38,7 +38,7 @@ F={ q2}
 ∆: ∆ (q1,a)= (q1,a,R)
 ∆ (q1,b)= (q1,a,R)
 ∆ (q1, Ь)= (q2, Ь,L)
-Jika di inputkan string “abbba”, maka gerakan mesin turing akan menjadi seperti apa ?
+Jika di inputkan string “abbba”, maka gerakan mesin turing akan menjadi seperti apa?
 ## Contoh Mesin Turing Sederhana
 Sebuah contoh mesin Turing dapat dibangun untuk melakukan komputasi sederhana yang didefinsikan seperti ini:
 Tentukan ada berapa angka 1 dalam sebuah string berbentuk 0111...110 (rangkaian angka 1 yang didahului dengan 0 dan diakhiri juga dengan 0), apakah berjumlah genap atau berjumlah ganjil.

@@ -1,11 +1,11 @@
 ---
 title: Crossing Hennessy
 category: Film Hong Kong tahun 2010
-summary: Crossing Hennessy ( ) adalah sebuah film drama-romantis buatan tahun 2010 dan disutradarai oleh Ivy Ho. Film ini adalah remake dari film tahun 1988 disebut Crossing Delancey .
-tags: film hong kong tahun 2010, film drama, film romantis, crossing, hennessy
+summary: Crossing Hennessy adalah sebuah film drama-romantis buatan tahun 2010 dan disutradarai oleh Ivy Ho. Film ini adalah remake dari film tahun 1988 disebut Crossing Delancey.
+tags: film drama, film romantis, crossing, hennessy
 ---
 
-Crossing Hennessy ( ) adalah sebuah film drama-romantis buatan tahun 2010 dan disutradarai oleh Ivy Ho. Film ini adalah remake dari film tahun 1988 disebut Crossing Delancey . Film ini dikenal untuk pemeran-pemerannya yang merupakan aktor-aktor bintang Tionghoa: Jacky Cheung, Tang Wei, Danny Lee Sau-Yin, Paw Hee-Ching, Maggie Cheung Ho-Yee, dan Andy On.
+Crossing Hennessy adalah sebuah film drama-romantis buatan tahun 2010 dan disutradarai oleh Ivy Ho. Film ini adalah remake dari film tahun 1988 disebut Crossing Delancey. Film ini dikenal untuk pemeran-pemerannya yang merupakan aktor-aktor bintang Tionghoa: Jacky Cheung, Tang Wei, Danny Lee Sau-Yin, Paw Hee-Ching, Maggie Cheung Ho-Yee, dan Andy On.
 Cerita terutama terjadi di sekitar Hennessy Road di distrik Causeway Bay dan Wan Chai di Palau Hong Kong.
 Pada Mei 2009, diumumkan bahwa film itu akan ditunjukkan pada Festival Film Cannes. Film ini juga akan ditampilkan di Festival Film Internasional Hong Kong tahun 2010 bersama "Like a Dream" oleh Clara Law sebagai awal kick untuk acara pembukaan.
 ## Sinopsis

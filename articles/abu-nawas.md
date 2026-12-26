@@ -1,11 +1,11 @@
 ---
 title: Abu Nawas
 category: Penyair Irak
-summary: Abu Nawas atau dikenal sebagai Abu-Ali Al-Hasan bin Hani Al-Hakami (756-814), atau Abū-Nuwās (Bahasa Arab: ابو نواس ), adalah seorang pujangga Arab.
-tags: penyair irak, 1000 artikel penting wikipedia, nawas
+summary: Abu Nawas atau dikenal sebagai Abu-Ali Al-Hasan bin Hani Al-Hakami (756-814), atau Abū-Nuwās (Bahasa Arab: ابو نواس), adalah seorang pujangga Arab.
+tags: nawas
 ---
 
-Abu Nawas atau dikenal sebagai Abu-Ali Al-Hasan bin Hani Al-Hakami (756-814), atau Abū-Nuwās (Bahasa Arab: ابو نواس ), adalah seorang pujangga Arab. Dia dilahirkan di kota Ahvaz di negeri Persia, dengan darah Arab dan Persia mengalir di tubuhnya.
+Abu Nawas atau dikenal sebagai Abu-Ali Al-Hasan bin Hani Al-Hakami (756-814), atau Abū-Nuwās (Bahasa Arab: ابو نواس), adalah seorang pujangga Arab. Dia dilahirkan di kota Ahvaz di negeri Persia, dengan darah Arab dan Persia mengalir di tubuhnya.
 Abu Nawas dianggap sebagai salah satu penyair terbesar sastra Arab klasik ia digambarkan sosok yang bijaksana sekaligus kocak. Abu Nawas juga muncul beberapa kali dalam kisah Seribu Satu Malam dalam salah satu cerita ia pernah berpura pura gila karena tidak ingin menjadi kadi setelah mendengar wasiat ayahnya dengan cara menaiki batang pisang seperti kuda kudaan ia juga sering ditantang oleh raja Harun Ar-Rasyid maupun oleh teman temannya dengan hal yang aneh, berisiko dan bahkan tidak mungkin terjadi seperti memindahkan istana raja ke bukit, memantati raja dan lain lain.
 ## Biografi
 ## Kelahiran
@@ -17,17 +17,17 @@ Meski Abu Nawas pernah mendapat pendidikan agama, Abu Nawas di semasa mudanya ad
 Sejak mendekam di penjara, puisi-puisi Abu Nawas berubah menjadi religius. Jika sebelumnya ia sangat pongah, kini ia lebih pasrah kepada kekuasaan Allah. Syair-syairnya tentang tobat bisa dipahami sebagai salah satu ungkapan rasa keagamaannya yang tinggi.
 ## Kematian
 Perihal tahun kewafatannya, banyak pihak yang berbeda pendapat. Informasi yang berkaitan dengan kematiannya tidak pasti dan saling bertentangan. Ada yang mengatakan bahwa tahun meninggalnya Abu Nawas terjadi pada tahun 806 M. Di sisi lain, ada yang mengatakan ia meninggal pada tahun 813 M. Ada juga yang mengatakan bahwa Abu Nawas sebenarnya meninggal pada tahun 814 M, selisih satu tahun dengan versi sebelumnya. Dia dimakamkan di kota Bagdad, Irak.
-Puisi-puisinya sempurna secara tata bahasa, dan didasarkan pada tradisi Arab. Dia terkenal dengan kepengarangan tardiyyah (puisi mengambil adegan berburu sebagai subjeknya), yang dengan itu, dia mencapai peringkat genre dalam dirinya sendiri. Tema perburuan sudah ditemukan di puisi pra-Islam dan di Mu'allaqa Imrou'l Qays, yang mengabdikan tujuh ayat untuk deskripsi perburuan rusa. Hal yang sama berlaku untuk peran mendasar dalam pengembangan puisi yang bertemakan pesta pora dan bermabukan sebagai genre sendiri. Tema ini juga hadir dalam puisi kuno, seperti yang ditunjukkan pada baris pembukaan lain Mu'allaqat .
+Puisi-puisinya sempurna secara tata bahasa, dan didasarkan pada tradisi Arab. Dia terkenal dengan kepengarangan tardiyyah (puisi mengambil adegan berburu sebagai subjeknya), yang dengan itu, dia mencapai peringkat genre dalam dirinya sendiri. Tema perburuan sudah ditemukan di puisi pra-Islam dan di Mu'allaqa Imrou'l Qays, yang mengabdikan tujuh ayat untuk deskripsi perburuan rusa. Hal yang sama berlaku untuk peran mendasar dalam pengembangan puisi yang bertemakan pesta pora dan bermabukan sebagai genre sendiri. Tema ini juga hadir dalam puisi kuno, seperti yang ditunjukkan pada baris pembukaan lain Mu'allaqat.
 Akhirnya, Abu Nawas suka membuat skandal masyarakat dengan secara terbuka menulis hal-hal yang dilarang oleh Islam. Tema dari puisi tersebut umumnya adalah tentang kehidupan kota. Tema utamanya adalah cinta, anggur, anak laki-laki dan perburuan, kebebasan, tetapi juga kecemasan akan kematian dan penuaan. Pikiran kritisnya berubah terutama terhadap institusi keagamaan.
 Karya Abu Nawas adalah bagian dari gerakan pembaruan puisi Arab, yang dimulai pada masa Bani Umayyah (661-750) dan jatuh tempo di bawah kekhalifahan Abbasiyah pertama. Ia dianggap sebagai seniman penting gerakan ini, yang menganggap puisi sebagai ekspresi bebas dan langsung dan bukan sebagai pengulangan pola bahasa klasik dan blok bahasa.
 ## Tema-tema puisi
 ## Anggur
 Bakra atau Khamriya adalah seni puitis Arab yang menjadi salah satu tema yang paling banyak dikembangkan, dan diperluas dari bagian dalam semenanjung Arab hingga ke Al-Andalus. Abu Nawas adalah salah satu penyair Persia-Arab yang paling sering menggunakan tema ini dalam karya-karyanya. Dalam puisi subgenre ini, penulis membangun teks melalui metafora dan melalui kepribadian dan harmoni yang besar melalui kosakata yang rumit, tentang pandangan akan minuman, bar dan biara, Kristen dan Yahudi, wanita cantik yang dikurung di mana ayahnya akan melepaskannya jika dalam kelimpahan harta, kehidupan pengadilan dengan kemewahan, kehancuran pemukiman, parfum dan agama.
 ## Cinta
-Beberapa puisi-puisi Abu Nawas juga mengandung banyak seks, erotisme, kekuatan dan pengendalian diri. Membaca puisinya, orang mendapat kesan menghadiri pesta seks di sebuah bar di padang pasir, dengan minuman yang penuh dengan madu, makanan lezat dan gelas-gelas penuh anggur. Saat membaca puisinya, orang dapat membayangkan bayangan budak yang lemah dan orang-orang terkasih yang patuh, dikelilingi oleh sesama pengunjung dan mengundang orang-orang yang bersikap sembrana .
+Beberapa puisi-puisi Abu Nawas juga mengandung banyak seks, erotisme, kekuatan dan pengendalian diri. Membaca puisinya, orang mendapat kesan menghadiri pesta seks di sebuah bar di padang pasir, dengan minuman yang penuh dengan madu, makanan lezat dan gelas-gelas penuh anggur. Saat membaca puisinya, orang dapat membayangkan bayangan budak yang lemah dan orang-orang terkasih yang patuh, dikelilingi oleh sesama pengunjung dan mengundang orang-orang yang bersikap sembrana.
 ## Agama
 Selain bertemakan kehidupan dunia yang bersifat hedonisme, Abu Nawas juga menciptakan puisi-puisi yang bertemakan agama Islam. Seperti bertema tentang pertaubatan dan masa penantian di hari tua. Secara umum, puisi dan syair yang ditulisnya terdiri dari beberapa tema. Ada yang bertema pujian, satir, zuhud, bahaya minum khamar, cinta, serta lelucon. Khusus untuk puisi yang bertemakan agama, Abu Nawas membuatnya selepas ia keluar dari penjara, yang disebabkan ia membuat puisi yang menyinggung Khalifah, yang berjudul Kafilah Bani Mudhar. Sejumlah puisi Abu Nawas dihimpun dalam Diwan Abu Nuwas yang telah dicetak dalam berbagai bahasa.
-Puisi-puisinya ada yang diterbitkan di Wina, Austria (pada tahun 1885). Kemudian di Greifswald (pada tahun 1861). Lalu cetakan litrografi di Kairo, Mesir (pada tahun 1277 H/1860 M) dan Beirut, Lebanon (pada tahun 1301 H/1884 M). Serta Bombay, India (pada tahun 1312 H/1894 M). Beberapa manuskrip puisinya tersimpan di perpustakaan Berlin, Wina, Leiden, dan Mosul. Pada tahun 1855, kumpulan puisinya diedit oleh A Von Kremer dengan judul Diwans des Abu Nowas des Grosten Lyrischen Dichters der Araber .
+Puisi-puisinya ada yang diterbitkan di Wina, Austria (pada tahun 1885). Kemudian di Greifswald (pada tahun 1861). Lalu cetakan litrografi di Kairo, Mesir (pada tahun 1277 H/1860 M) dan Beirut, Lebanon (pada tahun 1301 H/1884 M). Serta Bombay, India (pada tahun 1312 H/1894 M). Beberapa manuskrip puisinya tersimpan di perpustakaan Berlin, Wina, Leiden, dan Mosul. Pada tahun 1855, kumpulan puisinya diedit oleh A Von Kremer dengan judul Diwans des Abu Nowas des Grosten Lyrischen Dichters der Araber.
 ## Contoh Puisi
 ## Kegembiraan dari Bagdad
 Kepada siapa katanya,
@@ -38,7 +38,7 @@ dari Bagdad akan berakhir.
 Bagaimana saya bisa berhaji?
 selama saya kebanjiran di sini
 karena mak comblang atau tuan rumah?
-( Diterjemahkan dari Wikipedia bahasa Jerman )
+( Diterjemahkan dari Wikipedia bahasa Jerman)
 ## Apakah kamu mencintaiku?
 Ketika saya melihat wanita muda yang cantik itu
 Dia tertawa dengan gigi yang indah.
@@ -52,9 +52,9 @@ Lalu dia berkata, "Apakah kamu mencintaiku?"
 "Segala yang kamu inginkan di dalam dirimu!"
 "Jadi, takutlah pada Tuhan, lupakan aku!"
 "Jika hatiku siap untuk menaatiku."
-( Diterjemahkan dari Wikipedia bahasa Esperanto )
+( Diterjemahkan dari Wikipedia bahasa Esperanto)
 ## Ampunan
-Tuhan ...
+Tuhan...
 Jika dosaku
 Semakin membesar
 Sungguh aku tahu
@@ -66,13 +66,13 @@ yang berseru kepada-Mu
 lantas kepada siapa
 seorang pendosa harus mengadu?
 ## Warisan
-Dia adalah salah satu dari berbagai orang yang dipercaya sebagai penemu bentuk sastra dari mu‘ammā . Sebuah teka-teki yang dipecahkan dengan menggabungkan huruf-huruf penyusun kata atau nama yang bisa ditemukan.
+Dia adalah salah satu dari berbagai orang yang dipercaya sebagai penemu bentuk sastra dari mu‘ammā. Sebuah teka-teki yang dipecahkan dengan menggabungkan huruf-huruf penyusun kata atau nama yang bisa ditemukan.
 Karya-karya Abu Nawas bebas beredar hingga tahun-tahun awal abad kedua puluh. Pada tahun 1932 edisi modern pertama yang disensor dari karya-karyanya muncul di kota Kairo. Pada Januari 2001, Kementerian Kebudayaan Mesir memerintahkan pembakaran sekitar 6.000 buku puisi homo erotik karya Abu Nuwas.
 Pada tahun 1976, sebuah kawah di planet Merkurius dinamai untuk menghormati Abu Nuwas.
 Penggambaran fiksi terhadap Abu Nawas sebagai karakter protagonis dapat ditemui di novel "The Father of Locks" dan "The Khalifah's Mirror" oleh Andrew Killeen, di mana ia digambarkan sebagai mata-mata yang bekerja untuk Ja'far al-Barmaki.
 Dalam novel Sudan Season of Migration to the North (1966) oleh Tayeb Salih, puisi cinta Abu Nuwas dikutip secara luas oleh salah satu karakter protagonis novel itu, Mustafa Sa'eed, sebagai sarana merayu seorang wanita Inggris muda di London.
 ## Bagdad
-Al-Khatib al-Baghdadi penulis The History of Baghdad , menulis bahwa Abu Nawas dimakamkan di pemakaman Syunizi di Baghdad.
+Al-Khatib al-Baghdadi penulis The History of Baghdad, menulis bahwa Abu Nawas dimakamkan di pemakaman Syunizi di Baghdad.
 Di kota Bagdad, ada beberapa tempat yang dinamai penyair. Ada sebuah jalan yang di beri nama Abu Nawas. Jalan Abu Nawas membentang di sepanjang tepi timur Tigris yang dulunya dikenal sebagai daerah yang menunjukkan barang pameran kota.
 ## Dalam berbagai budaya
 ## Budaya Swahili

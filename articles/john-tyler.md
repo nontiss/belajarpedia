@@ -1,11 +1,11 @@
 ---
 title: John Tyler
 category: Wakil Presiden Amerika Serikat
-summary: John Tyler, Jr. ( ) adalah Presiden dan Wakil Presiden Amerika Serikat ke-10. Ia menjabat presiden pada 1841-1845. Sebelumnya, ia menjabat Wakil Presiden Amerika Serikat.
-tags: wakil presiden amerika serikat, presiden amerika serikat, senator amerika serikat, tyler
+summary: John Tyler, Jr. adalah Presiden dan Wakil Presiden Amerika Serikat ke-10. Ia menjabat presiden pada 1841-1845. Sebelumnya, ia menjabat Wakil Presiden Amerika Serikat.
+tags: presiden amerika serikat, senator amerika serikat, tyler
 ---
 
-John Tyler, Jr. ( ) adalah Presiden dan Wakil Presiden Amerika Serikat ke-10. Ia menjabat presiden pada 1841-1845. Sebelumnya, ia menjabat Wakil Presiden Amerika Serikat. Ia menjadi wakil presiden pertama yang merangkap jabatan menjadi presiden dalam sejarah Amerika karena presiden yang sedang menjabat meninggal dunia. Selama menjadi presiden, Tyler banyak memveto proposal penting yang diajukan partainya, karena itulah partainya tidak menyukainya. Kabinetnya dijuluki orang sebagai "bencana" dan menjadikan Tyler salah satu presiden yang diletakkan di rangking paling bawah.
+John Tyler, Jr. adalah Presiden dan Wakil Presiden Amerika Serikat ke-10. Ia menjabat presiden pada 1841-1845. Sebelumnya, ia menjabat Wakil Presiden Amerika Serikat. Ia menjadi wakil presiden pertama yang merangkap jabatan menjadi presiden dalam sejarah Amerika karena presiden yang sedang menjabat meninggal dunia. Selama menjadi presiden, Tyler banyak memveto proposal penting yang diajukan partainya, karena itulah partainya tidak menyukainya. Kabinetnya dijuluki orang sebagai "bencana" dan menjadikan Tyler salah satu presiden yang diletakkan di rangking paling bawah.
 Pada akhirnya Tyler lebih menunjukkan kesetiaannya pada prinsip-prinsipnya dan negara bagian asalnya dibandingkan dengan negara konfederasi yang ia pimpin sebagai presiden. Walaupun begitu, pada era kepresidenan John Tyler terjadi evolusi penting partai-partai politik. Pada masa Presiden Tyler juga-lah ditentukannya tempat sebuah kebijaksanaan domestik dan dimulainya kebijaksanaan baru politik luar negeri di Amerika Serikat.
 ## Awal karier
 John Tyler dilahirkan di Charles City County, Virginia. Ayahnya pernah menjadi gubernur negara bagian ini. Lahir pada 29 Maret 1790. Tyler adalah lulusan dari College of William and Mary, dan pada usia 19 tahun ia telah diberi hak untuk bekerja sebagai pengacara. Pada usia 21 tahun ia dipilih menjadi anggota DPR negara bagian Virginia hingga tahun 1816. Ia diminta untuk mengisi kursi yang kosong di Dewan Perwakilan Rakyat Amerika. Sewaktu ia menjadi anggota DPR negara bagian Virginia, perang pecah antara Amerika dan Inggris, dan ia ditugaskan ke medan pertempuran untuk memimpin sebuah kompi milisi untuk mempertahankan ibu kota negara bagian Virginia yang kala itu diancam oleh tentara Inggris.

@@ -2,7 +2,7 @@
 title: Sejarah Korea
 category: Sejarah Korea
 summary: Sejarah Korea bermula dari zaman Paleolitik Awal sampai dengan sekarang. Kebudayaan tembikar di Korea dimulai sekitar tahun 8000 SM, dan zaman neolitikum dimulai sebelum 6000 SM yang diikuti oleh zaman perunggu sekitar tahun 2500 SM.
-tags: sejarah korea, sejarah, korea
+tags: sejarah, korea
 ---
 
 Sejarah Korea bermula dari zaman Paleolitik Awal sampai dengan sekarang. Kebudayaan tembikar di Korea dimulai sekitar tahun 8000 SM, dan zaman neolitikum dimulai sebelum 6000 SM yang diikuti oleh zaman perunggu sekitar tahun 2500 SM. Kemudian Kerajaan Gojoseon berdiri tahun 2333 SM. Baru pada abad ke-3 SM Korea mulai terbagi-bagi menjadi banyak wilayah kerajaan.
@@ -70,9 +70,9 @@ Tidak ada catatan sejarah dari Balhae yang tersisa. Goryeo menyerap sebagian ter
 ## Tiga Kerajaan Akhir Korea
 Tiga Kerajaan Akhir (892-936) terbagi atas Silla, Hubaekje (Baekje Akhir) dan Taebong (juga dikenal dengan sebutan Hukoguryo atau Goguryeo Akhir). Wang Geon menumbangkan Hubaekje tahun 936 dan mengesahkan pemerintahan baru, yaitu Dinasti Goryeo.
 ## Goryeo
-Dinasti Goryeo didirikan tahun 918 dan sejak tahun 936 menggantikan Silla sebagai kerajaan yang memerintah Semenanjung Korea. Kata Goryeo adalah kependekan dari Goguryeo dan merupakan sebutan bagi orang asing yang merujuk ke Korea . Dinasti ini bertahan sampai tahun 1392.
+Dinasti Goryeo didirikan tahun 918 dan sejak tahun 936 menggantikan Silla sebagai kerajaan yang memerintah Semenanjung Korea. Kata Goryeo adalah kependekan dari Goguryeo dan merupakan sebutan bagi orang asing yang merujuk ke Korea. Dinasti ini bertahan sampai tahun 1392.
 Pada tahun 1231 bangsa Mongol memulai penyerangan terhadap Goryeo. Setelah peperangan yang melelahkan selama 25 tahun akhirnya Goryeo menandatangani perjanjian damai dengan Kerajaan Mongol. Maka dalam waktu 80 tahun Goryeo berada dalam bayang-bayang kekuasaan bangsa utara itu.
-Pada tahun 1340-an Raja Gongmin memberontak terhadap kekuasaan Mongol dan secara cepat menyingkirkan mereka dari semenanjung Korea. Namun Koryo kini sedang menghadapi serangan dari bajak laut Jepang ( Wokou ) yang mulai mencapai Korea. Tahun 1392 seorang jenderal bernama Yi Seong-gye, memberontak dan mengakhiri kekuasaan dinasti ini.
+Pada tahun 1340-an Raja Gongmin memberontak terhadap kekuasaan Mongol dan secara cepat menyingkirkan mereka dari semenanjung Korea. Namun Koryo kini sedang menghadapi serangan dari bajak laut Jepang (Wokou) yang mulai mencapai Korea. Tahun 1392 seorang jenderal bernama Yi Seong-gye, memberontak dan mengakhiri kekuasaan dinasti ini.
 ## Joseon
 Tahun 1392 setelah Goryeo tumbang, Dinasti yang baru mulai didirikan oleh Jenderal Yi Seong-gye, yaitu Dinasti Joseon. Ia menamakan kerajaan ini sebagai Joseon untuk memberikan penghormatan terhadap Gojoseon, yang merupakan kerajaan pertama bangsa Korea. Yi Seong Gye memindahkan ibu kota ke Hanseong dan membangun Gyeongbokgung serta mengesahkan Konfusianisme sebagai agama negara, yang akhirnya membuat para pendeta Buddha kehilangan kekayaan dan kemakmuran. Dinasti Joseon menikmati perkembangan yang sangat pesat dalam bidang ilmu pengetahuan dan kebudayaan. Contohnya adalah penemuan abjad Hangeul tahun 1443 oleh Raja Sejong. Dinasti Joseon adalah dinasti yang memiliki usia pemerintahan terpanjang di Asia Timur dalam milenium terakhir.
 ## Ekonomi

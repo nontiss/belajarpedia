@@ -1,11 +1,11 @@
 ---
 title: Cao Ren
 category: Tokoh Zaman Tiga Negara
-summary: Cao Ren ( , ) (168 – 223), nama kehormatan Zixiao adalah jendral militer yang bekerja di bawah panglima perang dan sepupunya Cao Cao selama Zaman Tiga Negara di Tiongkok.
-tags: tokoh zaman tiga negara, tokoh cao wei, tokoh dinasti han
+summary: Cao Ren (168 – 223), nama kehormatan Zixiao adalah jendral militer yang bekerja di bawah panglima perang dan sepupunya Cao Cao selama Zaman Tiga Negara di Tiongkok.
+tags: tokoh cao wei, tokoh dinasti han
 ---
 
-Cao Ren ( , ) (168 – 223), nama kehormatan Zixiao adalah jendral militer yang bekerja di bawah panglima perang dan sepupunya Cao Cao selama Zaman Tiga Negara di Tiongkok. Cao Ren memainkan peranan penting pada perang-perang sipil di Tiongkok yang menyebabkan keruntuhan Dinasti Han Timur dan pembentukan Cao Wei. Saat putra Cao Cao Cao Pi naik takhta menjadi kaisar, Cao Ren diangkat menjadi Marsekal Agung (大司馬) dan juga berjasa dalam pembentukan Cao Wei. Namun, Cao Ren juga dicemooh sebagai komandan yang biasa saja oleh Zhu Huan, jenderal dari Dong Wu yang merupakan negara saingan Wei.
+Cao Ren (168 – 223), nama kehormatan Zixiao adalah jendral militer yang bekerja di bawah panglima perang dan sepupunya Cao Cao selama Zaman Tiga Negara di Tiongkok. Cao Ren memainkan peranan penting pada perang-perang sipil di Tiongkok yang menyebabkan keruntuhan Dinasti Han Timur dan pembentukan Cao Wei. Saat putra Cao Cao Cao Pi naik takhta menjadi kaisar, Cao Ren diangkat menjadi Marsekal Agung (大司馬) dan juga berjasa dalam pembentukan Cao Wei. Namun, Cao Ren juga dicemooh sebagai komandan yang biasa saja oleh Zhu Huan, jenderal dari Dong Wu yang merupakan negara saingan Wei.
 DIa sangat berperan dalam kematian Guan Yu karena koalisinya dengan Dong Wu yang dipimpin oleh Lu Meng dan Lu Xun
 ## Kehidupan awal
 Cao Ren merupakan sepupu muda dari Cao Cao. Kakeknya, Cao Bao (曹襃) dan ayahnya Cao Chi (曹熾) mengabdi sebagai pejabat pemerintah selama Dinasti Han Timur. Ia memiliki seorang adik bernama Cao Chun. Karena ayah mereka meninggal saat mereka masih muda, Cao Ren dan Cao Chun hidup bersama keluarga lain. Mereka mewarisi harta keluarga mereka ketika sudah dewasa. Mereka dikenal kaya dan memperkerjakan ratusan pelayan dan pengikut.

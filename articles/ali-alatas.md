@@ -1,11 +1,11 @@
 ---
 title: Ali Alatas
 category: Alumni Universitas Indonesia
-summary: Ali Alatas ( ) adalah seorang diplomat Indonesia yang pernah menjabat sebagai Menteri Luar Negeri Republik Indonesia tahun 1988–1999 di bawah Presiden Soeharto dan BJ Habibie.
-tags: alumni universitas indonesia, arab-indonesia, keluarga alatas, alatas
+summary: Ali Alatas adalah seorang diplomat Indonesia yang pernah menjabat sebagai Menteri Luar Negeri Republik Indonesia tahun 1988–1999 di bawah Presiden Soeharto dan BJ Habibie.
+tags: arab-indonesia, keluarga alatas, alatas
 ---
 
-Ali Alatas ( ) adalah seorang diplomat Indonesia yang pernah menjabat sebagai Menteri Luar Negeri Republik Indonesia tahun 1988–1999 di bawah Presiden Soeharto dan BJ Habibie. Hingga kematiannya, ia menjabat sebagai Utusan Khusus Sekjen PBB untuk Myanmar, Utusan Khusus Presiden RI untuk masalah Timur Tengah, dan Ketua Dewan Pertimbangan Presiden.
+Ali Alatas adalah seorang diplomat Indonesia yang pernah menjabat sebagai Menteri Luar Negeri Republik Indonesia tahun 1988–1999 di bawah Presiden Soeharto dan BJ Habibie. Hingga kematiannya, ia menjabat sebagai Utusan Khusus Sekjen PBB untuk Myanmar, Utusan Khusus Presiden RI untuk masalah Timur Tengah, dan Ketua Dewan Pertimbangan Presiden.
 ## Kehidupan awal
 Ali Alatas lahir dari keluarga yang cukup berpengaruh di lingkungannya. Beberapa teman masa kanak-kanaknya mengatakan bahwa kakek Ali Alatas adalah orang terpandang sehingga mencium tangan orang tua itu dinilai sebagai sebuah berkah. Namun Ali Alatas sendiri lebih menyukai bermain dengan teman sebayanya. Ia suka bermain di tepian Sungai Ciliwung di dekat Gedung Kumidi (Gedung Kesenian Pasar Baru), dan terkadang juga suka menyusuri sungai yang membelah kota Jakarta itu dengan menggunakan rakit dari batang pisang. Pada masa kecilnya ini juga ia dikenal suka bermain bola di sebuah lapangan di Cikini. "Tidak sulit mencari Ali, cari saja lapangan bola seperti di Cikini sana, cari yang paling jangkung itulah si Ali," ujar salah seorang temannya semasa SD dalam wawancara pada tahun 1988.
 ## Karier

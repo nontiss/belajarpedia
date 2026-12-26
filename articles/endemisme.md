@@ -1,11 +1,11 @@
 ---
 title: Endemisme
 category: Ekologi
-summary: Endemisme dalam ekologi adalah gejala yang dialami oleh organisme untuk menjadi unik pada satu lokasi geografi tertentu, seperti pulau, lungkang ( niche ), negara, atau zona ekologi tertentu.
-tags: ekologi, endemisme
+summary: Endemisme dalam ekologi adalah gejala yang dialami oleh organisme untuk menjadi unik pada satu lokasi geografi tertentu, seperti pulau, lungkang (niche), negara, atau zona ekologi tertentu.
+tags: endemisme
 ---
 
-Endemisme dalam ekologi adalah gejala yang dialami oleh organisme untuk menjadi unik pada satu lokasi geografi tertentu, seperti pulau, lungkang ( niche ), negara, atau zona ekologi tertentu. Untuk dapat dikatakan endemik suatu organisme harus ditemukan hanya di suatu tempat dan tidak ditemukan di tempat lain. Contohnya adalah orang utan sumatra, hanya ditemukan di Taman Nasional Bali Barat di Pulau Bali. Faktor fisik, iklim, dan biologis dapat menyebabkan endemisme. Sebagai misal, babirusa, anoa, maleo, dan udang caridina, menjadi endemik karena isolasi geografi yang dialaminya dan tantangan ruang hidupnya di Pulau Sulawesi menyebabkan ia menjadi berbentuk khas.
+Endemisme dalam ekologi adalah gejala yang dialami oleh organisme untuk menjadi unik pada satu lokasi geografi tertentu, seperti pulau, lungkang (niche), negara, atau zona ekologi tertentu. Untuk dapat dikatakan endemik suatu organisme harus ditemukan hanya di suatu tempat dan tidak ditemukan di tempat lain. Contohnya adalah orang utan sumatra, hanya ditemukan di Taman Nasional Bali Barat di Pulau Bali. Faktor fisik, iklim, dan biologis dapat menyebabkan endemisme. Sebagai misal, babirusa, anoa, maleo, dan udang caridina, menjadi endemik karena isolasi geografi yang dialaminya dan tantangan ruang hidupnya di Pulau Sulawesi menyebabkan ia menjadi berbentuk khas.
 Wilayah dengan keanekaragaman hayati tinggi tidak berarti merupakan daerah dengan tingkat endemisme tinggi, meskipun kemungkinan untuk dihuni oleh organisme endemik menjadi meningkat.
 Beberapa ancaman terhadap wilayah dengan endemisme tinggi adalah penebangan hutan secara berlebihan serta metode pembukaan lahan dengan cara membakar hutan. Dua faktor ini umumnya didapati pada negara-negara dengan populasi yang tinggi, dan bisa diartikan suatu wilayah yang terserang suatu penyakit.
 ## Konservasi

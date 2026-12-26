@@ -2,7 +2,7 @@
 title: Eskatologi Kristen
 category: Eskatologi Kristen
 summary: Eskatologi Kristen adalah studi mengenai nasib akhir manusia pada akhir zaman dari sudut pandang Kekristenan sesuai dengan apa yang dinyatakan oleh Alkitab yang sebagai sumber utama dalam penelitian.
-tags: eskatologi kristen, eskatologi, kristen
+tags: eskatologi, kristen
 ---
 
 Eskatologi Kristen adalah studi mengenai nasib akhir manusia pada akhir zaman dari sudut pandang Kekristenan sesuai dengan apa yang dinyatakan oleh Alkitab yang sebagai sumber utama dalam penelitian. Kata "eskatologi" sendiri berasal dari dua kata dalam bahasa Yunani, ἔσχατος yang berarti "akhir"; dan λογία, yang berarti "studi".

@@ -1,17 +1,17 @@
 ---
 title: Daan Mogot
 category: Pejuang kemerdekaan Indonesia
-summary: Elias Daniel Mogot ( ) adalah seorang perwira militer yang terlibat dalam Revolusi Nasional Indonesia. Ia merupakan bagian dari kelompok yang mendirikan Akademi Militer Tangerang dan menjadi direktur pertamanya.
-tags: pejuang kemerdekaan indonesia, kematian akibat perang, tokoh minahasa, mogot
+summary: Elias Daniel Mogot adalah seorang perwira militer yang terlibat dalam Revolusi Nasional Indonesia. Ia merupakan bagian dari kelompok yang mendirikan Akademi Militer Tangerang dan menjadi direktur pertamanya.
+tags: kematian akibat perang, tokoh minahasa, mogot
 ---
 
-Elias Daniel Mogot ( ) adalah seorang perwira militer yang terlibat dalam Revolusi Nasional Indonesia. Ia merupakan bagian dari kelompok yang mendirikan Akademi Militer Tangerang dan menjadi direktur pertamanya. Ia tewas dalam Pertempuran Lengkong, upaya untuk melucuti gudang senjata tentara Jepang di Lengkong.
+Elias Daniel Mogot adalah seorang perwira militer yang terlibat dalam Revolusi Nasional Indonesia. Ia merupakan bagian dari kelompok yang mendirikan Akademi Militer Tangerang dan menjadi direktur pertamanya. Ia tewas dalam Pertempuran Lengkong, upaya untuk melucuti gudang senjata tentara Jepang di Lengkong.
 ## Biografi
 ## Masa kecil
 Daan Mogot lahir di Manado, Sulawesi Utara, pada tanggal 28 Desember 1927 dari pasangan Nicolaas Mogot dan Emilia Inkiriwang (Mien), diberi nama Elias Daniel Mogot dan dipanggil Daan Mogot. Ayahnya ketika itu adalah Hukum Besar Ratahan. Ia anak kelima dari tujuh bersaudara. Saudara sepupunya antara lain Kolonel Alex Kawilarang (Panglima Divisi Siliwangi, serta pendiri Komando Pasukan Khusus) dan Inspektur Jenderal Polisi A. Gordon Mogot (mantan Kapolda Sulawesi Utara serta Kadiv Propam Mabes Polri).
 Pada tahun 1939, ketika ia berumur 11 tahun, keluarganya pindah dari Manado ke Batavia (sekarang Jakarta) dan menempati rumah di Van Heutsz Plein (sekarang bernama Jalan Cut Mutia di Jakarta Pusat). Di Batavia, ayahnya diangkat menjadi anggota Volksraad (Dewan Rakyat Hindia Belanda). Kemudian ayahnya diangkat sebagai Kepala Penjara Cipinang di timur Meester Cornelis (sekarang Jatinegara, Jakarta Timur).
 ## Bergabung dengan PETA di Masa Pendudukan Jepang
-Pada tahun 1942, Jepang menduduki Hindia Belanda. Pada tahun itu juga, pemuda Daan Mogot direkrut ke Seinen Dojo , pasukan paramiliter pribumi bentukan Jepang di Tangerang. Di pasukan tersebut, Daan menjadi angkatan pertama. Sebenarnya usia Daan Mogot belum memenuhi syarat yang ditentukan pihak Jepang yakni 18 tahun, ia waktu itu masih berumur 14 tahun. Namun karena kepandaiannya dan prestasinya selama pendidikan militer, Daan justru dipromosikan menjadi pembantu instruktur Pembela Tanah Air (PETA) di Bali pada tahun 1943. Semasa di Bali, ia mendapatkan dua sahabat karib, yaitu Kemal Idris dan Zulkifli Lubis. Mereka bertemu saat bersama 47 orang lainnya mengikuti pendidikan gerilya (“ guerilla warfare ”) di bawah pimpinan Kapten Yanagawa. Selain mereka, peserta lainnya adalah Kusno Wibowo, Sabirin Mukhtar, Satibi Darwis dan Effendi.
+Pada tahun 1942, Jepang menduduki Hindia Belanda. Pada tahun itu juga, pemuda Daan Mogot direkrut ke Seinen Dojo, pasukan paramiliter pribumi bentukan Jepang di Tangerang. Di pasukan tersebut, Daan menjadi angkatan pertama. Sebenarnya usia Daan Mogot belum memenuhi syarat yang ditentukan pihak Jepang yakni 18 tahun, ia waktu itu masih berumur 14 tahun. Namun karena kepandaiannya dan prestasinya selama pendidikan militer, Daan justru dipromosikan menjadi pembantu instruktur Pembela Tanah Air (PETA) di Bali pada tahun 1943. Semasa di Bali, ia mendapatkan dua sahabat karib, yaitu Kemal Idris dan Zulkifli Lubis. Mereka bertemu saat bersama 47 orang lainnya mengikuti pendidikan gerilya (“ guerilla warfare ”) di bawah pimpinan Kapten Yanagawa. Selain mereka, peserta lainnya adalah Kusno Wibowo, Sabirin Mukhtar, Satibi Darwis dan Effendi.
 Setelah dilantik menjadi perwira PETA, Daan Mogot, Zulkifli Lubis dan Kemal Idris bersama beberapa perwira PETA lainnya mendirikan sekolah untuk melatih para calon anggota PETA di Bali. Jepang mengganggap Bali sebagai daerah pertahanan strategis dan tempat pendaratan potensial bagi musuh. Untuk itu kekuatan dipersiapkan, terutama di daerah-daerah Tabanan, Negara dan Klungkung. Jepang memberikan kepercayaan kepada Daan Mogot melatih di Tabanan, Kemal Idris di Nagara dan Zulkifli Lubis di Klungkung. Sekalipun ketiga sahabat itu terpisah-pisah tempat tugasnya, tetapi mereka selalu mengadakan kontak, baik membicarakan hal yang berhubungan dengan latihan maupun tentang nasib rakyat yang sedang menderita di bawah penjajahan. Kegiatan latihan yang spesifik saat itu ialah mempersiapkan pertahanan guna menghadapi serangan musuh di pantai.
 Selama setahun para Shodancho di Bali menjalankan tugas dengan baik. Tahun 1944 mereka harus berpisah. Daan Mogot, bersama 3 orang Shodancho lainnya harus kembali ke Jawa, sedangkan Zulkifli Lubis dan Kemal Idris yang tetap tinggal di Bali. Mereka bertindak sebagai instruktur PETA, memberikan latihan kepada calon-calon perwira hingga mereka mahir dalam berbagai bidang ketentaraan. Sedangkan Daan ditempatkan sebagai Staf Markas Besar PETA di Jakarta hingga Jepang menyerah pada 15 Agustus 1945.
 ## Bergabung dengan BKR pada masa kemerdekaan Indonesia
@@ -37,7 +37,7 @@ Nama Daan Mogot diabadikan sebagai nama jalan yang menghubungkan Grogol dan Ceng
 ## Monumen
 Sementara, di tempat pertempuran Lengkong tersebut, dibangun Monumen Pertempuran Lengkong.
 ## Film
-Kisah Pertempuran Lengkong dijadikan dasar penulisan skenario film Merah Putih .
+Kisah Pertempuran Lengkong dijadikan dasar penulisan skenario film Merah Putih.
 ## Catatan kaki
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Daan_Mogot

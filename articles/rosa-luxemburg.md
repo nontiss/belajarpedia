@@ -1,12 +1,12 @@
 ---
 title: Rosa Luxemburg
 category: Rosa Luxemburg
-summary: Rosa Luxemburg ( ; ; juga Rozalia Luxenburg ; 5 Maret 1871 – 15 Januari 1919) adalah teoretikus Marxis, filsuf, ekonom, aktivis antiperang, dan sosialis revolusioner yang menjadi warga negara naturalisasi Jerman pada usia 28 tahun.
-tags: rosa luxemburg, kelahiran 1871, kematian 1919, luxemburg
+summary: Rosa Luxemburg (juga Rozalia Luxenburg, 5 Maret 1871 – 15 Januari 1919) adalah teoretikus Marxis, filsuf, ekonom, aktivis antiperang, dan sosialis revolusioner yang menjadi warga negara naturalisasi Jerman pada usia 28 tahun.
+tags: kelahiran 1871, kematian 1919, luxemburg
 ---
 
-Rosa Luxemburg ( ; ; juga Rozalia Luxenburg ; 5 Maret 1871 – 15 Januari 1919) adalah teoretikus Marxis, filsuf, ekonom, aktivis antiperang, dan sosialis revolusioner yang menjadi warga negara naturalisasi Jerman pada usia 28 tahun. Secara berturut-turut, dia menjadi anggota Demokrasi Sosial Kerajaan Polandia dan Lithuania (SDKPiL), Partai Demokrat Sosial Jerman (SPD), Partai Demokrat Sosial Independen Jerman (USPD), dan Partai Komunis Jerman (KPD).
-Setelah SPD mendukung keterlibatan Jerman di Perang Dunia I pada 1915, Luxemburg dan Karl Liebknecht bersama-sama mendirikan Liga Spartakus ( Spartakusbund ) yang antiperang, dan kemudian menjadi KPD. Selama Revolusi November, dia ikut mendirikan koran Die Rote Fahne ( The Red Flag ), organ utama gerakan Spartakus. Luxemburg menganggap Pemberontakan Spartakus pada Januari 1919 sebagai blunder, tetapi mendukung upaya penggulingan pemerintah dan menolak upaya apa pun terhadap solusi negosiasi. Pemerintahan mayoritas SPD yang dipimpin Friedrich Ebert menghancurkan pemberontakan tersebut serta Spartakusbund dengan mengirim Freikorps, kelompok paramiliter yang disponsori pemerintah dan sebagian besar terdiri dari veteran Perang Dunia I. Pasukan Freikorps menangkap dan dengan segera mengeksekusi Luxemburg dan Liebknecht selama pemberontakan. Jenazah Luxemburg dilempar ke Kanal Landwehr di Berlin.
+Rosa Luxemburg (juga Rozalia Luxenburg, 5 Maret 1871 – 15 Januari 1919) adalah teoretikus Marxis, filsuf, ekonom, aktivis antiperang, dan sosialis revolusioner yang menjadi warga negara naturalisasi Jerman pada usia 28 tahun. Secara berturut-turut, dia menjadi anggota Demokrasi Sosial Kerajaan Polandia dan Lithuania (SDKPiL), Partai Demokrat Sosial Jerman (SPD), Partai Demokrat Sosial Independen Jerman (USPD), dan Partai Komunis Jerman (KPD).
+Setelah SPD mendukung keterlibatan Jerman di Perang Dunia I pada 1915, Luxemburg dan Karl Liebknecht bersama-sama mendirikan Liga Spartakus (Spartakusbund) yang antiperang, dan kemudian menjadi KPD. Selama Revolusi November, dia ikut mendirikan koran Die Rote Fahne (The Red Flag), organ utama gerakan Spartakus. Luxemburg menganggap Pemberontakan Spartakus pada Januari 1919 sebagai blunder, tetapi mendukung upaya penggulingan pemerintah dan menolak upaya apa pun terhadap solusi negosiasi. Pemerintahan mayoritas SPD yang dipimpin Friedrich Ebert menghancurkan pemberontakan tersebut serta Spartakusbund dengan mengirim Freikorps, kelompok paramiliter yang disponsori pemerintah dan sebagian besar terdiri dari veteran Perang Dunia I. Pasukan Freikorps menangkap dan dengan segera mengeksekusi Luxemburg dan Liebknecht selama pemberontakan. Jenazah Luxemburg dilempar ke Kanal Landwehr di Berlin.
 Karena kecamannya yang tajam terhadap Leninis dan aliran sosialisme demokrat sosial yang lebih moderat, Luxemburg mendapat sambutan yang agak ambivalen di antara para cendekiawan dan teoretikus politik sayap kiri. Meskipun demikian, Luxemburg dan Liebknecht secara luas diidolakan sebagai martir komunis oleh rezim komunis Jerman Timur. Kantor Federal untuk Perlindungan Konstitusi Jerman mencatat bahwa pengaguman Luxemburg dan Liebknecht adalah tradisi penting ekstremisme kiri jauh Jerman. Untuk mendapatkan organisasi dan kesadaran, pekerja harus melakukan pemogokan untuk menguji ketahanan terhadap eksploitasi, tetapi hal ini tidak akan tercapai melalui kepatuhan buta terhadap organisasi partai.
 ## Sosialisme dan Demokrasi
 Luxemburg menempatkan demokrasi sebagai unsur esensial dalam perjuangan sosialisme. Kebebasan berpendapat, kebebasan berorganisasi, dan partisipasi massa bukan dianggap sebagai kemewahan liberal, melainkan syarat utama bagi keberhasilan proyek emansipasi sosial. Pandangan inilah yang membuat Luxemburg sering dibaca sebagai salah satu jembatan antara tradisi Marxis dan gagasan demokrasi radikal.
@@ -16,13 +16,13 @@ Luxemburg memandang sosialisme tidak dapat dibangun melalui penggantian satu kel
 Luxemberg percaya bahwa kapitalisme dapat dijinakkan secara perlahan melalui perluasan hak politik, kemenangan elektoral, dan berbagai reformasi sosial. Di sisi lain, ia juga berhadapan dengan kecenderungan dalam sebagian gerakan revolusioner yang menempatkan partai sebagai pusat segala keputusan politik dan memandang massa hanya sebagai pelaksana strategi yang telah ditentukan dari atas.
 Demokrasi Sosial sebagai penggabungan antara sosialisme dengan gerakan kelas pekerja, termasuk uraiannya tentang kapan persisnya aksi-aksi demonstrasi dan pemogokan bisa digunakan secara tepat; bagaimana seharusnya sosialisme menyikapi agama, baik umat maupun pemukanya; sikapnya yang anti terorisme politik; beserta kecenderungan internasionalisnya dalam perjuangan demokrasi. Untuk itu, Luxemberg disebut sebagai pejuang Demokrasi Sosial.
 ## Karya
-- The Accumulation of Capital , diterjemahkan oleh Agnes Schwarzschild pada 1951. Edisi Routledge Classics 2003. Aslinya diterbitkan dengan nama Die Akkumulation des Kapitals pada 1913.
-- The Accumulation of Capital: an Anticritique , ditulis pada 1915.
+- The Accumulation of Capital, diterjemahkan oleh Agnes Schwarzschild pada 1951. Edisi Routledge Classics 2003. Aslinya diterbitkan dengan nama Die Akkumulation des Kapitals pada 1913.
+- The Accumulation of Capital: an Anticritique, ditulis pada 1915.
 - Gesammelte Werke (Collected Works), 5 volume, Berlin, 1970–1975.
 - Gesammelte Briefe (Collected Letters), 6 volume, Berlin, 1982–1997.
 - Politische Schriften (Political Writings), disunting dan prakata oleh Ossip K. Flechtheim, 3 volume, Frankfurt am Main, 1966 ff.
-- The Complete Works of Rosa Luxemburg , 14 volume, London dan New York, 2011.
-- The Rosa Luxemburg Reader , disunting oleh Peter Hudis dan Kevin B. Anderson.
+- The Complete Works of Rosa Luxemburg, 14 volume, London dan New York, 2011.
+- The Rosa Luxemburg Reader, disunting oleh Peter Hudis dan Kevin B. Anderson.
 ## Tulisan
 Ini adalah daftar pilihan tulisan:
 ## Pidato

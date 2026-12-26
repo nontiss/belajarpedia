@@ -1,11 +1,11 @@
 ---
 title: Abdul Rahman Saleh (jaksa)
 category: Tokoh hukum Indonesia
-summary: Abdul Rahman Saleh ( ; biasa dipanggil Arman ) adalah seorang wartawan, aktor, hakim, jaksa dan diplomat Indonesia.
-tags: tokoh hukum indonesia, jaksa agung indonesia, duta besar indonesia untuk denmark, abdul, rahman
+summary: Abdul Rahman Saleh (biasa dipanggil Arman) adalah seorang wartawan, aktor, hakim, jaksa dan diplomat Indonesia.
+tags: jaksa agung indonesia, duta besar indonesia untuk denmark, abdul, rahman
 ---
 
-Abdul Rahman Saleh ( ; biasa dipanggil Arman ) adalah seorang wartawan, aktor, hakim, jaksa dan diplomat Indonesia. Ia pernah menjabat sebagai Jaksa Agung dari 21 Oktober 2004 hingga 9 Mei 2007, dan kemudian sebagai Duta Besar RI untuk Denmark dan Lituania sejak 2008 hingga 2011. Sebelumnya, ia juga pernah menjabat sebagai Hakim Agung MA pada periode 1999 – 2004, semasa pemerintahan Presiden Gus Dur.
+Abdul Rahman Saleh (biasa dipanggil Arman) adalah seorang wartawan, aktor, hakim, jaksa dan diplomat Indonesia. Ia pernah menjabat sebagai Jaksa Agung dari 21 Oktober 2004 hingga 9 Mei 2007, dan kemudian sebagai Duta Besar RI untuk Denmark dan Lituania sejak 2008 hingga 2011. Sebelumnya, ia juga pernah menjabat sebagai Hakim Agung MA pada periode 1999 – 2004, semasa pemerintahan Presiden Gus Dur.
 ## Kehidupan awal
 Abdul Rahman Saleh lahir pada 1 April 1941 di Pekalongan, Jawa Tengah. Ia menyelesaikan pendidikan sarjananya di Fakultas Hukum Universitas Gadjah Mada (UGM) pada 1967. Arman kemudian melanjutkan studi di Fakultas Hukum Universitas Indonesia, masing-masing pada program Notariat tahun 1990 dan pascasarjana tahun 1995.
 ## Karier

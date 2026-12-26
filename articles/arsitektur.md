@@ -1,11 +1,11 @@
 ---
 title: Arsitektur
 category: Arsitektur
-summary: Arsitektur atau seni bangunan ( ) adalah proses dan produk dari perencanaan, perancangan, dan konstruksi bangunan atau struktur lainnya.
-tags: arsitektur, desain arsitektur, 1000 artikel penting wikipedia
+summary: Arsitektur atau seni bangunan adalah proses dan produk dari perencanaan, perancangan, dan konstruksi bangunan atau struktur lainnya.
+tags: desain arsitektur
 ---
 
-Arsitektur atau seni bangunan ( ) adalah proses dan produk dari perencanaan, perancangan, dan konstruksi bangunan atau struktur lainnya. Karya arsitektur, dalam bentuk bangunan atau struktur, dianggap sebagai simbol kultural dan sebagai karya seni. Peradaban-peradaban bersejarah terkadang diidentifikasikan melalui pencapaian-pencapaian arsitektur mereka yang masih bertahan.
+Arsitektur atau seni bangunan adalah proses dan produk dari perencanaan, perancangan, dan konstruksi bangunan atau struktur lainnya. Karya arsitektur, dalam bentuk bangunan atau struktur, dianggap sebagai simbol kultural dan sebagai karya seni. Peradaban-peradaban bersejarah terkadang diidentifikasikan melalui pencapaian-pencapaian arsitektur mereka yang masih bertahan.
 Praktiknya yang dimulai pada masa prasejarah digunakan sebagai salah satu cara untuk mengekspresikan budaya pada tiap peradaban di semua benua. Dengan alasan ini, arsitektur dianggap sebagai salah satu bentuk kesenian. Teks-teks mengenai arsitektur telah ditulis sejak zaman kuno. Teks paling tua tentang teori arsitektur adalah risalah dari abad ke-1 yang berjudul De architectura oleh arsitek romawi, Vitruvius. Menurutnya, bangunan yang baik harus memiliki firmitas (kekuatan), utilitas (kegunaan), dan venustas (keindahan). Pada abad ke-19, Louis Sullivan membuat pernyataan " form follows function " yang memiliki arti "bentuk mengikuti fungsi". Pernyataan ini sering diasosiasikan sebagai konsep modern dari arsitektur. Unsur "fungsi" di sini tidak hanya mencakup kegunaan saja tetapi juga estetika, psikologis, dan dimensi budaya. Gagasan arsitektur berkelanjutan mulai diperkenalkan pada akhir abad ke-20.
 Selama bertahun-tahun, bidang konstruksi arsitektur telah berkembang mencakup segala hal mulai dari desain kapal hingga dekorasi interior.
 Arsitektur ialah ilmu seni Teknik Sipil atau praktik perancangan dan pembangunan struktur dan konstruksi bangunan. Dalam arti yang lebih luas, arsitektur dapat mencakup merancang dan membangun keseluruhan lingkungan binaan level makro, misalnya perencanaan kota, tidak hanya satu bangunan dan pelengkapnya saja.

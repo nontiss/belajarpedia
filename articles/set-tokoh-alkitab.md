@@ -1,11 +1,11 @@
 ---
 title: Set (tokoh Alkitab)
 category: Tokoh Perjanjian Lama
-summary: Set dalam Kristen dan Yahudi (bahasa Ibrani: שֵׁת , bahasa Ibrani Standar Šet , Tiberias Šēṯ ) atau Syits dalam Islam ( ) adalah anak laki-laki dari Adam dan Hawa.
-tags: tokoh perjanjian lama, kitab kejadian, kitab bilangan, tokoh, alkitab
+summary: Set dalam Kristen dan Yahudi (bahasa Ibrani: שֵׁת, bahasa Ibrani Standar Šet, Tiberias Šēṯ) atau Syits dalam Islam adalah anak laki-laki dari Adam dan Hawa.
+tags: kitab kejadian, kitab bilangan, tokoh, alkitab
 ---
 
-Set dalam Kristen dan Yahudi (bahasa Ibrani: שֵׁת , bahasa Ibrani Standar Šet , Tiberias Šēṯ ) atau Syits dalam Islam ( ) adalah anak laki-laki dari Adam dan Hawa. Namanya memiliki arti kompensasi; orang yang ditetapkan, fondasi atau dasar. Ia dilahirkan pada saat Adam berumur 130 tahun ( ). Set merupakan saudara muda dari Kain dan Habel.
+Set dalam Kristen dan Yahudi (bahasa Ibrani: שֵׁת, bahasa Ibrani Standar Šet, Tiberias Šēṯ) atau Syits dalam Islam adalah anak laki-laki dari Adam dan Hawa. Namanya memiliki arti kompensasi; orang yang ditetapkan, fondasi atau dasar. Ia dilahirkan pada saat Adam berumur 130 tahun. Set merupakan saudara muda dari Kain dan Habel.
 ## Set menurut Kristen
 Dalam kitab Kejadian dari Kitab Suci Ibrani dan Alkitab, adalah salah satu anak (kemungkinan putra ketiga) dari Adam dan Hawa, dan merupakan adik laki-laki dari Kain dan Habel. Ia dilahirkan setelah Habel dibunuh oleh Kain. Nama Set disebut sepuluh kali dalam Alkitab, yaitu tujuh kali di kitab Kejadian, sekali di kitab Bilangan, Kitab 1 Tawarikh, dan Injil Lukas.
 Set bagi Adam adalah seorang anak yang "menurut rupa dan gambarnya". Set diberikan oleh Allah sebagai pengganti Habel yang dibunuh. Ia mempunyai seorang anak yang bernama Enos pada usia 105 tahun dan hidup hingga mencapai usia 912 tahun.
@@ -16,11 +16,11 @@ Menurut keterangan Ibnu Abbas, ketika Syits dilahirkan, Adam sudah berusia 930 t
 Wahb bin Munabbih mengatakan, ketika Adam meninggal, Syits telah berusia 400 tahun. Syits telah diwasiati oleh Adam untuk memerangi saudaranya, Qabil. Dia pergi memerangi Qabil dan akhirnya perang itu pun berkecamuk. Itulah perang pertama yang terjadi antara anak-anak Adam di muka bumi. Dalam peperangan itu, Syits memperoleh kemenangan dan dia menawan Qabil. Syits kemudian memimpin anak cucu Adam dan ia memimpin dengan peraturan dan hukum Allah, ia membawa persatuan di antara orang-orang disekitarnya.
 ## Menurut kepercayaan lainnya
 ## Set menurut Kitab Yobel
-Menurut Kitab Yobel, Set menikahi adik perempuannya, Azura dan umurnya 105 tahun ketika anaknya Enos dilahirkan. Ia meninggal pada usia 912 tahun. Dalam literatur rabinik, nama Set (bahasa Ibrani: Sheth ) dijelaskan berarti "dasar." Menurut tradisi ini, Set dianggap sebagai "Dasar atau Fondasi Dunia," karena ia adalah leluhur pertama umat manusia yang dilahirkan dari orang tua yang manusia. Dengan demikian, seluruh umat manusia dianggap terkait dengan Set melalui keturunannya, Nuh. Banyak juga yang menganggap Yesus sebagai anak dari Yusuf, yang adalah juga keturunan Set.
+Menurut Kitab Yobel, Set menikahi adik perempuannya, Azura dan umurnya 105 tahun ketika anaknya Enos dilahirkan. Ia meninggal pada usia 912 tahun. Dalam literatur rabinik, nama Set (bahasa Ibrani: Sheth) dijelaskan berarti "dasar." Menurut tradisi ini, Set dianggap sebagai "Dasar atau Fondasi Dunia," karena ia adalah leluhur pertama umat manusia yang dilahirkan dari orang tua yang manusia. Dengan demikian, seluruh umat manusia dianggap terkait dengan Set melalui keturunannya, Nuh. Banyak juga yang menganggap Yesus sebagai anak dari Yusuf, yang adalah juga keturunan Set.
 ## Set menurut kepercayaan Mormon
 Dalam teologi Gereja Yesus Kristus dari Orang-orang Suci Zaman Akhir, Set ditahbiskan oleh Adam pada usia 69 tahun. Tiga tahun sebelum kematian Adam, ia memberkati Set agar keturunannya akan menjadi "pilihan Tuhan" dan bahwa mereka "akan dipelihara hingga akhir zaman" (Doktrin dan Perjanjian 107:42). Lebih jauh, Set adalah "seorang yang sempurna, dan ia sangat mirip dengan ayahmya" (Doktrin dan Perjanjian 107:43). Set juga merupakan nama seorang suku Yared dalam Kitab Mormon (Ether).
 ## Set menurut Yosefus
-Yosefus merujuk kepada Set sebagai salah satu anak Adam yang paling penting dalam Zaman Kuno bangsa Yahudi , dan melaporkan bahwa keturunannya membangun Tiang-tiang keturunan Set .
+Yosefus merujuk kepada Set sebagai salah satu anak Adam yang paling penting dalam Zaman Kuno bangsa Yahudi, dan melaporkan bahwa keturunannya membangun Tiang-tiang keturunan Set.
 ## Cerita non-Alkitabiah
 Menurut kitab Perjanjian Adam, mengisahkan bahwa Adam, ketika mengetahui bahwa ajalnya telah dekat, memanggil Set ke sisinya. Ia menyuruh Set kembali ke Taman Eden, masuk dan mengambil tiga benih dari buah Pohon Kehidupan. Adam kemudian meminta Set kembali kepadanya dan menempatkan ketiga benih itu di mulutnya sebelum menguburkan jenazahnya.
 Set melakukan apa yang diminta ayahnya dan pergi ke Taman Eden. Di gerbang taman itu berdirilah Penghulu Malaikat Mikail, yang menanyakan tujuan Set. Set memberitahukannya, dan Mikail mengizinkannya masuk, dan menunjukkan kepadanya pohon kehidupan itu. Set mengumpulkan tiga benih dari buah pohon itu dan kemudian kembali, melalui pintu gerbang, dan kembali ke ayahnya, yang saat ini telah meninggal. Ia menggali kuburan untuk Adam, dan menguburkannya, setelah menempatkan ketiga benih itu di mulutnya lalu menutup liang kuburnya.

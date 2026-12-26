@@ -2,7 +2,7 @@
 title: Marhaenisme
 category: Nasionalisme sayap kiri
 summary: Marhaenisme adalah sebuah ideologi politik sosialis yang dicetuskan dan dikembangkan oleh Presiden pertama Indonesia, Soekarno.
-tags: nasionalisme sayap kiri, soekarno, sosialisme, marhaenisme
+tags: soekarno, sosialisme, marhaenisme
 ---
 
 Marhaenisme adalah sebuah ideologi politik sosialis yang dicetuskan dan dikembangkan oleh Presiden pertama Indonesia, Soekarno. Ideologi ini dikembangkan dari ide-ide Marxisme yang diterapkan sesuai dengan sifat dan budaya Indonesia, atau secara sederhana dapat digambarkan sebagai "Marxisme yang disesuaikan dengan kondisi Indonesia".
@@ -17,10 +17,10 @@ Menurut marhaenisme, agar mandiri secara ekonomi dan terbebas dari eksploitasi p
 Berbeda dengan kapitalisme, modal dalam marhaenisme bukanlah untuk ditimbun atau dilipatgandakan, melainkan diolah untuk mencukupi kebutuhan hidup dan menghasilkan surplus. Petani menanam untuk mencukupi makan keluarganya sendiri, barulah menjual surplus atau kelebihannya ke pasar. Penjahit, perajin atau buruh memproduksi barang yang kelak sebagian akan dipakainya sendiri, walau selebihnya tentu dijual. Idealnya, syarat kecukupan-sendiri ini harus dipenuhi lebih dulu sebelum melayani pasar. Ini artinya ketika buruh, perajin atau petani memproduksi barang yang tak akan dikonsumsinya sendiri, ia cuma bertindak sebagai faktor produksi bagi pihak lain, yang menjadikannya rawan untuk didikte oleh pasar atau dieksploitasi. Secara agregat (keseluruhan) dalam sistem ekonomi marhaenisme, barang yang tidak/belum diperlukan tidak akan diproduksi, sebab setiap orang/rumahtangga tentu memastikan dulu profil dan taraf kebutuhannya sendiri sebelum membuat apapun. Inovasi kelahiran produk baru akan terjadi manakala kebutuhannya sudah konkret betul.
 Cara ini mendorong tercapainya efisiensi, sekaligus mencegah pemborosan sumber daya serta sikap konsumtif. Dan karena hanya difungsikan sekadar menghasilkan surplus, modal yang tersedia juga mustahil ditimbun atau diselewengkan untuk menindas tumbuh-kembangnya perekonomian pihak lain.
 Marhaenisme yang dimaksud Soekarno bisa dibandingkan dengan formulasi pendekatan teori kewirausahaan yang baru diperkenalkan pada tahun 70-an oleh David McCleland yaitu hampir 50 tahun kemudian. Bedanya, jika McCleland lebih menekankan opsi pada upaya penanaman virus N.ach (Need for Achievement) atau kehendak untuk maju dari kalangan rakyat atau pengusaha kecil, sehingga notabene didominasi oleh pendekatan fungsional, maka pendekatan Soekarno atas marhaen (petani dan pedagang kecil), justru bersifat struktural, yaitu melalui penanaman sikap progresif revolusioner.
-Dalam pidato di depan Sidang PBB, 30 September 1960, Sukarno tegas menyatakan, bahwa Pancasila (baca: Marhaenisme) pada hakikatnya adalah sublimasi dari Declaration of Independence (Deklarasi Kemerdekaan Amerika Serikat) dan Manifesto of Communism dari Uni Soviet. Artinya Pancasila justru merupakan alternatif ketiga dari kedua kubu yang bertentangan dalam Perang Dingin di antara Blok Barat dengan Blok Timur saat itu. Secara ideologis, pemikiran Soekarno mirip sekali dengan apa yang dirumuskan oleh Anthony Giddens 20 tahun kemudian, sebagai The Third Way .
+Dalam pidato di depan Sidang PBB, 30 September 1960, Sukarno tegas menyatakan, bahwa Pancasila (baca: Marhaenisme) pada hakikatnya adalah sublimasi dari Declaration of Independence (Deklarasi Kemerdekaan Amerika Serikat) dan Manifesto of Communism dari Uni Soviet. Artinya Pancasila justru merupakan alternatif ketiga dari kedua kubu yang bertentangan dalam Perang Dingin di antara Blok Barat dengan Blok Timur saat itu. Secara ideologis, pemikiran Soekarno mirip sekali dengan apa yang dirumuskan oleh Anthony Giddens 20 tahun kemudian, sebagai The Third Way.
 ## Bacaan lanjutan
-- Soekarno. (2000). Marhaenisme . Promedia.
-- Saksono, Ignatius Gatut. (2008) Marhaenisme Bung Karno . Rumah Belajar Yabinkas.
+- Soekarno. (2000). Marhaenisme. Promedia.
+- Saksono, Ignatius Gatut. (2008) Marhaenisme Bung Karno. Rumah Belajar Yabinkas.
 - Pour, Julius. (2010). Gerakan 30 September: pelaku, pahlawan & petualang.
 - Soerojo, Soegiarso. (1988). Siapa Menabur Angin Akan Menuai Badai.
 

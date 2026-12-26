@@ -2,7 +2,7 @@
 title: Pembunuhan Benazir Bhutto
 category: Pembunuhan tahun 2007
 summary: Pembunuhan Benazir Bhutto adalah peristiwa terbunuhnya Benazir Bhutto, mantan PM Pakistan dan—pada saat kematiannya—pemimpin oposisi Partai Rakyat Pakistan, yang terjadi pada tanggal 27 Desember 2007.
-tags: pembunuhan tahun 2007, peristiwa 2007, politik pakistan, pembunuhan, benazir
+tags: peristiwa 2007, politik pakistan, pembunuhan, benazir
 ---
 
 Pembunuhan Benazir Bhutto adalah peristiwa terbunuhnya Benazir Bhutto, mantan PM Pakistan dan—pada saat kematiannya—pemimpin oposisi Partai Rakyat Pakistan, yang terjadi pada tanggal 27 Desember 2007. Bhutto ditembak di leher oleh seorang pembunuh yang kemudian juga meledakkan sebuah bom bunuh diri ketika dia baru saja meninggalkan Liaquat National Bagh di Rawalpindi. Ia sedang berkampanye untuk pemilu pada tahun 2008. Kematian dia diumumkan pada pukul 18:16 waktu setempat (13:16 GMT), dalam perjalanan ke Rumah Sakit Umum Rawalpindi, setelah menerima luka tembakan di leher dan dada. Sekurangnya 21 orang sudah dikonfirmasi tewas sebagai akibat langsung; sementara laporan lain menyatakan 22 mayat ditemukan pada TKP Setelah delapan tahun pengasingan diri di Dubai dan London, Bhutto kembali ke Karachi pada tanggal 18 Oktober 2007 untuk mempersiapkan dirinya menghadapi Pemilu 2008, yang diizinkan dengan dimungkinkannya penyamarataan kekuasaan dengan Presiden Pervez Musharraf.

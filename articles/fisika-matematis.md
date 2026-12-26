@@ -2,7 +2,7 @@
 title: Fisika matematis
 category: Fisika
 summary: Fisika matematis adalah cabang ilmu yang mempelajari "penerapan matematika untuk menyelesaikan persoalan fisika dan pengembangan metode matematis yang cocok untuk penerapan tersebut, serta formulasi teori fisika".
-tags: fisika, matematika, fisika matematis, matematis
+tags: matematika, fisika matematis, matematis
 ---
 
 Fisika matematis adalah cabang ilmu yang mempelajari "penerapan matematika untuk menyelesaikan persoalan fisika dan pengembangan metode matematis yang cocok untuk penerapan tersebut, serta formulasi teori fisika". Ilmu ini dapat dianggap sebagai penunjang dari fisika teoretis dan juga fisika komputasi.
@@ -25,7 +25,7 @@ Penggunaan istilah "fisika matematika" biasanya idiosinkratik. Bagian tertentu d
 Istilah "fisika matematika" kadang-kadang digunakan untuk menunjukkan penelitian yang bertujuan mempelajari dan memecahkan masalah dalam fisika atau eksperimen pemikiran dalam matematika. Dalam pengertian ini, fisika matematika mencakup ranah akademik yang sangat luas yang hanya dibedakan dengan pencampuran beberapa aspek matematika dan aspek teoretis fisika. Meskipun terkait dengan fisika teoretis
 Fisika matematika dalam pengertian ini menekankan ketelitian matematika dari jenis yang sama seperti yang ditemukan dalam matematika.
 Di sisi lain, fisika teoretis menekankan keterkaitan dengan observasi dan fisika eksperimental, yang sering membutuhkan fisikawan teoretis (dan fisikawan matematika dalam pengertian yang lebih umum) untuk menggunakan heuristik, intuitif, dan perkiraan argumen
-Argumen semacam itu tidak dianggap ketat oleh matematikawan, tetapi berubah seiring waktu .
+Argumen semacam itu tidak dianggap ketat oleh matematikawan, tetapi berubah seiring waktu.
 Fisikawan matematika seperti itu terutama memperluas dan menjelaskan teori fisik. Karena tingkat ketelitian matematis yang diperlukan, para peneliti ini sering berurusan dengan pertanyaan-pertanyaan yang oleh fisikawan teoretis dianggap sudah terpecahkan. Namun, terkadang mereka dapat menunjukkan bahwa solusi sebelumnya tidak lengkap, salah, atau terlalu naif. Masalah tentang upaya untuk menyimpulkan hukum kedua termodinamika dari mekanika statistik adalah contohnya. Contoh lain menyangkut kehalusan yang terlibat dengan prosedur sinkronisasi dalam relativitas khusus dan umum (efek Sagnac dan sinkronisasi Einstein).
 Upaya untuk meletakkan teori fisika pada pijakan yang kokoh secara matematis tidak hanya mengembangkan fisika tetapi juga telah memengaruhi perkembangan beberapa bidang matematika. Misalnya, perkembangan mekanika kuantum dan beberapa aspek analisis fungsional paralel satu sama lain dalam banyak hal. Studi matematika tentang mekanika kuantum, teori medan kuantum, dan mekanika statistik kuantum telah memotivasi hasil dalam operator aljabar. Upaya untuk membangun formulasi matematis yang ketat dari teori medan kuantum juga telah membawa beberapa kemajuan dalam bidang teori representasi.
 ## Bacaan lebih lanjut
@@ -36,7 +36,7 @@ Upaya untuk meletakkan teori fisika pada pijakan yang kokoh secara matematis tid
 - (This tome was reprinted in 1985.)
 ## Buku teks untuk studi sarjana
 - (pbk.)
-- (set : pbk.)
+- (set: pbk.)
 ## Buku teks untuk studi pascasarjana
 ## Teks khusus
 - (pbk.)

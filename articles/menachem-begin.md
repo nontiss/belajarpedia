@@ -1,11 +1,11 @@
 ---
 title: Menachem Begin
 category: Perdana Menteri Israel
-summary: Menachem Begin ( ) (Bahasa Ibrani: מְנַחֵם בְּגִין ) adalah seorang keturunan Yahudi Polandia yang menjabat sebagai kepala Zionis dalam kelompok Irgun, penerima Penghargaan Perdamaian Nobel, dan menjabat sebagai Perdana Menteri Israel ke-6
-tags: perdana menteri israel, pemenang hadiah nobel perdamaian, pemimpin perang dingin, menachem, begin
+summary: Menachem Begin (Bahasa Ibrani: מְנַחֵם בְּגִין) adalah seorang keturunan Yahudi Polandia yang menjabat sebagai kepala Zionis dalam kelompok Irgun, penerima Penghargaan Perdamaian Nobel, dan menjabat sebagai Perdana Menteri Israel ke-6
+tags: pemenang hadiah nobel perdamaian, pemimpin perang dingin, menachem, begin
 ---
 
-Menachem Begin ( ) (Bahasa Ibrani: מְנַחֵם בְּגִין ) adalah seorang keturunan Yahudi Polandia yang menjabat sebagai kepala Zionis dalam kelompok Irgun, penerima Penghargaan Perdamaian Nobel, dan menjabat sebagai Perdana Menteri Israel ke-6 dari Likud.
+Menachem Begin (Bahasa Ibrani: מְנַחֵם בְּגִין) adalah seorang keturunan Yahudi Polandia yang menjabat sebagai kepala Zionis dalam kelompok Irgun, penerima Penghargaan Perdamaian Nobel, dan menjabat sebagai Perdana Menteri Israel ke-6 dari Likud.
 ## Biografi
 Begin dilahirkan di Brest-Litovsk, Kekaisaran Rusia (kini Belarus), pada tanggal 16 Agustus 1913, putra dari Ze'ev Dov dan Hassia Begin. Ia belajar di sekolah Ibrani Mizrachi dan gimnasium di Polandia. Pada 1931 ia memasuki Universitas Warsawa dan mendapat gelar sarjana hukum 1935.
 Sampai usia 13 ia memasuki pergerakan Hashomer Hatza’ir dan pada usia 16 tahun menjadi anggota Betar (Brit Trumpledor), sekutu pergerakan pemuda nasionalis dengan Pergerakan Revisionis Zionis. 1932 ia menjadi kepala Departemen Organisasi Betar untuk perjalanan Polandia pada kepentingannya di seluruh negeri dan menyumbang banyak artikel kepada pers revisionis. Ia dikirim ke Cekoslowakia untuk mengepalai gerakan di sana.

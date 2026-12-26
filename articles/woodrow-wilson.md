@@ -1,11 +1,11 @@
 ---
 title: Woodrow Wilson
 category: Presiden Amerika Serikat
-summary: Thomas Woodrow Wilson ( ) adalah Presiden Amerika Serikat yang ke-28 (1913–1921). Sebagai penganut Presbiterian, ia tercatat dalam sejarah dan politikus yang religius.
-tags: presiden amerika serikat, pemenang hadiah nobel perdamaian, politikus partai demokrat (amerika serikat), woodrow, wilson
+summary: Thomas Woodrow Wilson adalah Presiden Amerika Serikat yang ke-28 (1913–1921). Sebagai penganut Presbiterian, ia tercatat dalam sejarah dan politikus yang religius.
+tags: pemenang hadiah nobel perdamaian, politikus partai demokrat, woodrow, wilson
 ---
 
-Thomas Woodrow Wilson ( ) adalah Presiden Amerika Serikat yang ke-28 (1913–1921). Sebagai penganut Presbiterian, ia tercatat dalam sejarah dan politikus yang religius. Sebagai seorang tokoh reformasi Demokrat, ia terpilih sebagai Gubernur New Jersey yang ke-34 (1910) dan sebagai Presiden pada tahun 1912. Ia menjabat dari tahun 1913 sampai 1921. Ia lahir di Staunton, Virginia (Amerika Serikat) dan meninggal pada 3 Februari 1924. Wilson berasal dari partai Demokrat.
+Thomas Woodrow Wilson adalah Presiden Amerika Serikat yang ke-28 (1913–1921). Sebagai penganut Presbiterian, ia tercatat dalam sejarah dan politikus yang religius. Sebagai seorang tokoh reformasi Demokrat, ia terpilih sebagai Gubernur New Jersey yang ke-34 (1910) dan sebagai Presiden pada tahun 1912. Ia menjabat dari tahun 1913 sampai 1921. Ia lahir di Staunton, Virginia (Amerika Serikat) dan meninggal pada 3 Februari 1924. Wilson berasal dari partai Demokrat.
 Selama menjabat Wilson didampingi oleh wakil presiden Thomas R. Marshall. Semasa jabatannya ada peristiwa-peristiwa penting yaitu: berakhirnya Perang Dunia I, pembentukan Liga Bangsa-Bangsa (pelopor Perserikatan Bangsa-Bangsa), kemerdekaan banyak negara di Eropa dan munculnya hegemoni Amerika Serikat sebagai negara adidaya. Namun, kala itu Amerika Serikat masih enggan mencampuri urusan dunia. Ia menerima Penghargaan Perdamaian Nobel tahun 1919 atas jasanya mendirikan Liga Bangsa-Bangsa.
 ## Awal karier
 Woodrow Wilson dilahirkan pada 28 Desember 1856. Setelah lulus dari perguruan tinggi ia belajar ilmu hukum, kemudian mendapat gelar doktor dalam ilmu tata negara dan sejarah. Selama 15 tahun dari 1885 sampai 1910, Woodrow Wilson mengajar di beberapa Universitas; di antaranya Universitas Princeton,

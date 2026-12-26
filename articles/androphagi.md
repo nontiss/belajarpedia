@@ -2,12 +2,12 @@
 title: Androphagi
 category: Scythian tribes
 summary: The Androphagi were an ancient Scythian tribe whose existence was recorded by ancient Greco-Roman authors. They were closely related to the Melanchlaeni and the Budini.
-tags: scythian tribes, tribes described primarily by herodotus, ancient history of ukraine, androphagi
+tags: tribes described primarily by herodotus, ancient history of ukraine, androphagi
 ---
 
 The Androphagi were an ancient Scythian tribe whose existence was recorded by ancient Greco-Roman authors. They were closely related to the Melanchlaeni and the Budini.
 ## Name
-The name is a Latinisation of the ancient Greek name ( ), which means "man-eaters." This name is a descriptive one based on their reported practice of cannibalism; how they called themselves is unknown.
+The name is a Latinisation of the ancient Greek name, which means "man-eaters." This name is a descriptive one based on their reported practice of cannibalism; how they called themselves is unknown.
 ## Location
 The Androphagi lived in the region to the east of the middle Dnieper river, especially in the valley of the Sula and some smaller rivers. Their neighbours were the Neuri to the west and the Scythians proper to the south.
 ## History
@@ -21,6 +21,6 @@ The Androphagi were largely engaged in agriculture and farming, and hunting was 
 According to Herodotus, the Androphagi ate human flesh, while the surrounding peoples did not. Evidence supporting this was found in the form of human bones disposed together with cut and broken animal bones in the kitchen refuse of seven earthworks belonging to the Sula group (associated with the Androphagi) and the neighbouring Vorskla group (Budini). Similar evidence of cannibalism was found among the Sauromatians who lived in the Urals, as well as in the Smiela kurgan 15, one of the earliest burials of the Tiasmyn group of the Scythian culture. Hence the practice seems to have been more widespread than Herodotus suggested.
 ## Archaeology
 The Androphagi archaeologically belonged to the Scythian culture, and they corresponded to its Sula group, which was the largest Scythian culture group of the eastern European forest steppe zone.
-The Donets, Sula and Vorskla groups of the Scythian culture, respectively corresponding to the Melanchlaeni, Androphagi, and Budini, are sometimes grouped the Zolnichnaya (that is "Ash-Mounds") culture because of the presence of several ( ), that is ash mounds containing refuse from kitchens and other sources, near dwellings. The three groups of the Zolnichnaya culture were closely related to each other, with the Vorskla group nevertheless exhibiting enough significant differences from the Sula and Donets groups that the latter two are sometimes grouped together as a Sula-Donets group distinct from the Vorskla group.
+The Donets, Sula and Vorskla groups of the Scythian culture, respectively corresponding to the Melanchlaeni, Androphagi, and Budini, are sometimes grouped the Zolnichnaya (that is "Ash-Mounds") culture because of the presence of several, that is ash mounds containing refuse from kitchens and other sources, near dwellings. The three groups of the Zolnichnaya culture were closely related to each other, with the Vorskla group nevertheless exhibiting enough significant differences from the Sula and Donets groups that the latter two are sometimes grouped together as a Sula-Donets group distinct from the Vorskla group.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Androphagi

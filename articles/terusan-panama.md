@@ -1,11 +1,11 @@
 ---
 title: Terusan Panama
 category: Terusan
-summary: Terusan Panama ( ) adalah jalur air buatan sepanjang 82 kilometer (51 mil) di Panama yang menghubungkan Samudra Atlantik dengan Samudra Pasifik, melintasi Tanah Genting Panama, dan merupakan jalur perdagangan maritim.
-tags: terusan, panama, geografi panama
+summary: Terusan Panama adalah jalur air buatan sepanjang 82 kilometer (51 mil) di Panama yang menghubungkan Samudra Atlantik dengan Samudra Pasifik, melintasi Tanah Genting Panama, dan merupakan jalur perdagangan maritim.
+tags: panama, geografi panama
 ---
 
-Terusan Panama ( ) adalah jalur air buatan sepanjang 82 kilometer (51 mil) di Panama yang menghubungkan Samudra Atlantik dengan Samudra Pasifik, melintasi Tanah Genting Panama, dan merupakan jalur perdagangan maritim. Pintu air di setiap ujungnya mengangkat kapal ke Danau Gatun, danau air tawar buatan setinggi 26 meter (85 kaki) di atas permukaan laut, yang dibuat dengan membendung Sungai Chagres dan Danau Alajuela untuk mengurangi jumlah pekerjaan penggalian yang diperlukan untuk kanal tersebut, dan kemudian menurunkan kapal-kapal di ujung yang lain. Rata-rata 200.000.000 L (52.000.000 galon AS) air tawar digunakan dalam satu kali lintasan kapal.
+Terusan Panama adalah jalur air buatan sepanjang 82 kilometer (51 mil) di Panama yang menghubungkan Samudra Atlantik dengan Samudra Pasifik, melintasi Tanah Genting Panama, dan merupakan jalur perdagangan maritim. Pintu air di setiap ujungnya mengangkat kapal ke Danau Gatun, danau air tawar buatan setinggi 26 meter (85 kaki) di atas permukaan laut, yang dibuat dengan membendung Sungai Chagres dan Danau Alajuela untuk mengurangi jumlah pekerjaan penggalian yang diperlukan untuk kanal tersebut, dan kemudian menurunkan kapal-kapal di ujung yang lain. Rata-rata 200.000.000 L (52.000.000 galon AS) air tawar digunakan dalam satu kali lintasan kapal.
 Jalan pintas Terusan Panama sangat mengurangi waktu bagi kapal untuk melakukan perjalanan antara Samudra Atlantik dan Pasifik, memungkinkan mereka untuk menghindari rute yang panjang dan berbahaya di sekitar ujung paling selatan Amerika Selatan melalui Selat Drake atau Selat Magellan. Ini adalah salah satu proyek rekayasa terbesar dan tersulit yang pernah dilakukan.
 Rencana pembangunan terusan ini sudah mulai muncul pada tahun 1500-an namun baru dibuka pada 15 Agustus 1914. Walaupun pembangunannya dilanda berbagai masalah seperti penyakit malaria, demam kuning, bencana tanah longsor, dan kekurangan air, terusan ini telah membantu 1.000.000 kapal menyeberang sejak pembukaannya atau 12.000 kapal per tahun.
 ## Penjelasan

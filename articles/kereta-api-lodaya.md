@@ -1,16 +1,16 @@
 ---
 title: Kereta api Lodaya
 category: Kereta api penumpang bernama di Indonesia
-summary: Kereta api Lodaya merupakan layanan kereta api penumpang kelas eksekutif dan ekonomi yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui – .
-tags: kereta api penumpang bernama di indonesia, kereta api eksekutif, kereta api ekonomi, kereta, lodaya
+summary: Kereta api Lodaya merupakan layanan kereta api penumpang kelas eksekutif dan ekonomi yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui –.
+tags: kereta api eksekutif, kereta api ekonomi, kereta, lodaya
 ---
 
-Kereta api Lodaya merupakan layanan kereta api penumpang kelas eksekutif dan ekonomi yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui – . Kereta api ini menawarkan perjalanan sebanyak dua kali (pagi dan malam) perjalanan pulang-pergi.
+Kereta api Lodaya merupakan layanan kereta api penumpang kelas eksekutif dan ekonomi yang dioperasikan oleh Kereta Api Indonesia untuk melayani relasi – melalui –. Kereta api ini menawarkan perjalanan sebanyak dua kali (pagi dan malam) perjalanan pulang-pergi.
 ## Asal-usul nama
 Nama "Lodaya" berasal dari seekor macan putih (atau disebut Harimau Lodaya, maung dalam bahasa Sunda) jelmaan Prabu Siliwangi—salah satu raja yang memerintah Kerajaan Sunda Galuh—ketika berhadapan dengan putranya, Raden Kian Santang. Saat ini kata lodaya digunakan dalam bahasa Sunda modern untuk menyebut harimau, dan kata maung digunakan untuk menyebut "macan" (hewan dalam genus Panthera, kecuali singa) secara umum.
 ## Sejarah dan pengoperasian
 Pada awalnya, terdapat layanan kereta api bernama Fajar Pajajaran dan Senja Mataram yang mulai beroperasi pada 11 Maret 1992 melayani lintas Bandung–Yogyakarta. Kereta api Fajar Pajajaran dari Bandung memiliki waktu keberangkatan pagi, sementara kereta api Senja Mataram dari Yogyakarta memiliki waktu keberangkatan malam. Pada 1 September 1992, lintas pelayanan tersebut diperpanjang hingga Solo Balapan.
-Pada 12 Mei 2000, PT KA melakukan perombakan pada layanan kereta api sehingga kereta api Fajar Padjajaran dan Senja Mataram digantikan oleh Lodaya .
+Pada 12 Mei 2000, PT KA melakukan perombakan pada layanan kereta api sehingga kereta api Fajar Padjajaran dan Senja Mataram digantikan oleh Lodaya.
 Kereta api Lodaya kemudian beroperasi menggunakan rangkaian kereta baja nirkarat buatan PT INKA mulai 2018 dengan layanan kelas eksekutif dan ekonomi premium. Per pertengahan November 2019 sebelum dimulai dengan pemberlakuan grafik perjalanan kereta api (Gapeka 2019), kereta api Lodaya ini diambil alih kepemilikan operasional ke Daerah Operasi VI Yogyakarta dari Daerah Operasi II Bandung beserta rangkaian kereta pun dimutasi ke Depo Kereta Solo Balapan (SLO) dari Depo Kereta Bandung (BD).
 Pada tahun 2024, kereta api Lodaya menggunakan rangkaian kereta baja nirkarat buatan PT INKA generasi terbaru; dimulai dengan jadwal relasi Solo Balapan–Bandung pada malam hari dan relasi sebaliknya pada pagi hari mulai 1 Mei 2024, lalu menyusul jadwal relasi Solo Balapan–Bandung pada pagi hari dan relasi sebaliknya pada malam hari mulai 1 September 2024. Kereta api ini menjadi kereta api penumpang lintas selatan Pulau Jawa pertama sekaligus menjadi kereta api kelas campuran pertama yang menggunakan rangkaian generasi baru. Rangkaian kereta api ini terdiri dari empat kereta eksekutif, empat kereta ekonomi, satu kereta makan, dan satu kereta pembangkit.
 ## Stasiun pemberhentian

@@ -2,7 +2,7 @@
 title: Kabupaten Mamberamo Raya
 category: Kabupaten Mamberamo Raya
 summary: Kabupaten Mamberamo Raya adalah salah satu kabupaten yang berada di provinsi Papua, Indonesia. Ibukota kabupaten ini terletak di kampung Burmeso.
-tags: kabupaten mamberamo raya, kabupaten di papua, kabupaten di indonesia, kabupaten, mamberamo
+tags: kabupaten di papua, kabupaten di indonesia, kabupaten, mamberamo
 ---
 
 Kabupaten Mamberamo Raya adalah salah satu kabupaten yang berada di provinsi Papua, Indonesia. Ibukota kabupaten ini terletak di kampung Burmeso. Kabupaten Mamberamo Raya merupakan pemekaran dari Kabupaten Sarmi dan Kabupaten Waropen, berdasarkan Undang-Undang Nomor 19 Tahun 2007 yang disahkan pada tanggal 15 Maret 2007.

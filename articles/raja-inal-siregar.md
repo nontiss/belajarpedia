@@ -1,11 +1,11 @@
 ---
 title: Raja Inal Siregar
 category: Tokoh militer Indonesia
-summary: Raja Inal Siregar ( ) adalah Gubernur Sumatera Utara ke-13. Ia memerintah dari tahun 1988 hingga 1998. Setelah tidak lagi menjabat sebagai Gubernur, ia kemudian menjadi anggota DPD dari Sumatera Utara.
-tags: tokoh militer indonesia, tokoh tni, tokoh tentara nasional indonesia angkatan darat, siregar
+summary: Raja Inal Siregar adalah Gubernur Sumatera Utara ke-13. Ia memerintah dari tahun 1988 hingga 1998. Setelah tidak lagi menjabat sebagai Gubernur, ia kemudian menjadi anggota DPD dari Sumatera Utara.
+tags: tokoh tni, tokoh tentara nasional indonesia angkatan darat, siregar
 ---
 
-Raja Inal Siregar ( ) adalah Gubernur Sumatera Utara ke-13. Ia memerintah dari tahun 1988 hingga 1998. Setelah tidak lagi menjabat sebagai Gubernur, ia kemudian menjadi anggota DPD dari Sumatera Utara.
+Raja Inal Siregar adalah Gubernur Sumatera Utara ke-13. Ia memerintah dari tahun 1988 hingga 1998. Setelah tidak lagi menjabat sebagai Gubernur, ia kemudian menjadi anggota DPD dari Sumatera Utara.
 Putra pasangan Kario Siregar dan Rodiah Harahap ini lulus Akademi Militer pada tahun 1961. Raja Inal Siregar menyelesaikan pendidikan SD sampai SMA di beberapa tempat di Sumut dan Sumbar.
 ## Karier
 Karier militernya dimulai di Desa Ampat, Kalimantan Tengah. Berbagai jabatan pernah didudukinya, antara lain sebagai Komandan Kompi (Danki) Yonif B Purwokerta (1965-1967), Kepala Biro Operasi Kowanda Ujung Pandang (1967-1975), Wakil Asisten I/Intelijen Kodam II/Bukit Barisan (1975-1978), Asisten I/Intelijen Kodam I/Iskandar Muda (1978-1982).

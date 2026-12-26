@@ -2,7 +2,7 @@
 title: Economy of Colombia
 category: Economy of Colombia
 summary: Petroleum is Colombia's main export, representing over 45% of Colombia's exports. Manufacturing represents nearly 12% of Colombia's exports and grows at a rate of over 10% a year.
-tags: economy of colombia, world trade organization member economies, oecd member economies, economy, colombia
+tags: world trade organization member economies, oecd member economies, economy, colombia
 ---
 
 Petroleum is Colombia's main export, representing over 45% of Colombia's exports. Manufacturing represents nearly 12% of Colombia's exports and grows at a rate of over 10% a year. Colombia has the fastest growing information technology industry in the world, and has the longest fibre optic network in Latin America. Colombia also has one of the largest shipbuilding industries in the world outside Asia.

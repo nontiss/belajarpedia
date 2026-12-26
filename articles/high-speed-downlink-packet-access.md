@@ -1,11 +1,11 @@
 ---
 title: High-Speed Downlink Packet Access
 category: Standar telepon genggam
-summary: High-Speed Downlink Packet Access (HSDPA) adalah sebuah protokol telepon genggam dan kadang kala disebut sebagai teknologi 3,5G .
-tags: standar telepon genggam, teknologi telekomunikasi, high-speed packet access, speed, downlink
+summary: High-Speed Downlink Packet Access (HSDPA) adalah sebuah protokol telepon genggam dan kadang kala disebut sebagai teknologi 3,5G.
+tags: teknologi telekomunikasi, high-speed packet access, speed, downlink
 ---
 
-High-Speed Downlink Packet Access (HSDPA) adalah sebuah protokol telepon genggam dan kadang kala disebut sebagai teknologi 3,5G .
+High-Speed Downlink Packet Access (HSDPA) adalah sebuah protokol telepon genggam dan kadang kala disebut sebagai teknologi 3,5G.
 HSDPA merupakan evolusi dari standar W-CDMA dan dirancang untuk meningkatkan kecepatan transfer data 5x lebih tinggi. HSDPA memdefinisikan sebuah saluran W-CDMa yang baru, yaitu high-speed downlink shared channel (HS-DSCH) yang cara operasinya berbeda dengan saluran W-CDMA yang ada sekarang. Hingga kini penggunaan teknologi HSDPA hanya pada komunikasi arah bawah menuju telepon genggam.
 ## Sejarah
 Pada tahun 1978 awal munculnya teknologi generasi pertama (1G), teknologi pertama yang diluncurkan adalah Global System for Mobile (GSM) dan Code Division Multiple (CDMA). Metode akses yang digunakan oleh CDMA dan GSM berbeda, yaitu 1G hanya dapat digunakan untuk menelpon dan masih menggunakan nada dering monofonik, yang tentunya belum memiliki akses ke internet. Kemudian pada tahun 1990an diluncurkan teknologi generasi kedua (2G), yaitu GSM dengan fasilitas nada dering polifonik dan baru memiliki pengaturan variasi warna. Setelah 2G, muncul telepon seluler dengan 2.5G yang telah memiliki fitur Mobile Multimedia Message (MMS) dan dilengkapi akses General Packet Radio Service (GPRS). Perkembangan teknologi yang sangat pesat, sehingga dimunculkanlah telepon seluler dengan teknologi generasi ketiga (3G). Teknologi ini cukup diminati di masyarakat, dengan salah satu keunggulan baru dari telpon seluler yang memiliki fitur video call yang membuat kita dapat melihat lawan bicara kita pada saat melakukan panggilan. Sampai saat ini telah dikeluarkan teknologi yang disebut 3.5G, yang merupakan teknologi transmisi data pita lebar (bandwith) yang dapat digunakan secara berpindah-pindah (mobile broadband) dan berbasis High-Speed Downlink Package Access (HSDPA).

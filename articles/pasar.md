@@ -2,7 +2,7 @@
 title: Pasar
 category: Pasar
 summary: Pasar atau pekan dikenal dengan tempat jual beli atau secara ilmiahnya adalah institusi, tata cara, hubungan sosial, dan prasarana tempat usaha menjual barang, jasa, dan tenaga kerja untuk orang-orang dengan imbalan uang.
-tags: pasar, ekonomi, antropologi
+tags: ekonomi, antropologi
 ---
 
 Pasar atau pekan dikenal dengan tempat jual beli atau secara ilmiahnya adalah institusi, tata cara, hubungan sosial, dan prasarana tempat usaha menjual barang, jasa, dan tenaga kerja untuk orang-orang dengan imbalan uang. Barang dan jasa yang dijual menggunakan alat pembayaran yang sah seperti uang fiat. Kegiatan ini merupakan bagian dari perekonomian. Ini adalah pengaturan yang memungkinkan pembeli dan penjual untuk barang pertukaran. Persaingan sangat penting dalam pasar, dan memisahkan pasar dari perdagangan. karakteristik pasar diidentikan dengan jumlah yang lebih dua orang, sebetulnya dua orang mungkin melakukan perdagangan, tetapi dibutuhkan setidaknya tiga orang untuk memiliki pasar, sehingga ada persaingan pada setidaknya satu dari dua belah pihak. Pasar bervariasi dalam ukuran, jangkauan, skala geografis, lokasi jenis dan berbagai komunitas manusia, serta jenis barang dan jasa yang diperdagangkan. Beberapa contoh termasuk pasar petani setempat yang diadakan di alun-alun kota atau tempat parkir, pusat perbelanjaan dan pusat perbelanjaan, mata uang internasional dan pasar komoditas, hukum menciptakan pasar seperti untuk izin polusi, dan pasar ilegal seperti pasar untuk obat-obatan terlarang.
@@ -11,7 +11,7 @@ Pasar berdasarkan cara transaksinya dibedakan menjadi 2 yaitu pasar tradisional 
 ## Pasar tradisional
 Pasar tradisional adalah tempat bertemunya penjual dan pembeli serta ditandai dengan adanya transaksi penjual pembeli secara langsung dan biasanya ada proses tawar-menawar, bangunan biasanya terdiri dari kios-kios atau gerai, los dan dasaran terbuka yang dibuka oleh penjual maupun suatu pengelola pasar. Kebanyakan menjual kebutuhan sehari-hari seperti bahan-bahan makanan berupa ikan, buah, sayur-sayuran, telur, daging, kain, pakaian barang elektronik, jasa dan lain-lain. Selain itu, ada pula yang menjual kue-kue dan barang-barang lainnya. Pasar seperti ini masih banyak ditemukan di Indonesia, dan umumnya terletak dekat kawasan perumahan agar memudahkan pembeli untuk mencapai pasar. Beberapa pasar tradisional yang "legendaris" antara lain adalah pasar Beringharjo di Yogyakarta, pasar senen di Jakarta, pasar Klewer di Solo, pasar Johar di Semarang. Pasar tradisional di seluruh Indonesia terus mencoba bertahan menghadapi serangan dari pasar modern. Tidak hanya di Indonesia, pasar tradisional juga ada di negara-negara lainnya bahkan masuk ke dalam 10 pasar tradisional terbaik di dunia di antaranya adalah pasar Laboqueria, Jerman dan pasar Tsukiji Fish Tokyo, Jepang. Beberapa kelebihan pasar tradisional antara lain barang yang dijual masih segar, adanya tawar menawar, rasa solidaritas tinggi,harga cenderung murah.
 ## Pasar modern
-Pasar modern tidak banyak berbeda dari pasar tradisional, tetapi pasar jenis ini penjual dan pembeli tidak bertransakasi secara langsung melainkan pembeli melihat label harga yang tercantum dalam barang (kode batang), berada dalam bangunan dan pelayanannya dilakukan secara mandiri (swalayan) atau dilayani oleh pramuniaga. Selain itu cara pembayaran pun sudah mulai menggunakan pembayaran non-tunai yaitu dompet digital. Barang-barang yang dijual, selain bahan makanan makanan seperti; buah, sayuran, daging; sebagian besar barang lainnya yang dijual adalah barang yang dapat bertahan lama. Contoh dari pasar modern adalah hypermart , pasar swalayan ( supermarket ), dan minimarket.
+Pasar modern tidak banyak berbeda dari pasar tradisional, tetapi pasar jenis ini penjual dan pembeli tidak bertransakasi secara langsung melainkan pembeli melihat label harga yang tercantum dalam barang (kode batang), berada dalam bangunan dan pelayanannya dilakukan secara mandiri (swalayan) atau dilayani oleh pramuniaga. Selain itu cara pembayaran pun sudah mulai menggunakan pembayaran non-tunai yaitu dompet digital. Barang-barang yang dijual, selain bahan makanan makanan seperti; buah, sayuran, daging; sebagian besar barang lainnya yang dijual adalah barang yang dapat bertahan lama. Contoh dari pasar modern adalah hypermart, pasar swalayan (supermarket), dan minimarket.
 ## Berdasarkan luas jangkauan
 ## Pasar Daerah
 Pasar Daerah membeli dan menjual produk dalam satu daerah produk itu dihasilkan. Bisa juga dikatakan pasar daerah melayani permintaan dan penawaran dalam satu daerah.
@@ -37,7 +37,7 @@ Pasar barang produksi adalah pasar yang memperjualbelikan faktor-faktor produksi
 ## Pasar Harian
 Pasar harian adalah pasar yang kegiatan jual belinya dilakukan tiap hari. Pasar harian ini umumnya terdapat di desa dan kota. Berbeda dengan pasar tradisional yang hanya beroperasi pada hari-hari tertentu, pasar harian menjadi pusat kegiatan ekonomi yang aktif dan ramai setiap harinya. Biasanya, pasar ini menyediakan berbagai macam produk mulai dari bahan makanan segar, hasil pertanian, ikan laut, daging, buah-buahan, sayuran, hingga barang-barang kebutuhan sehari-hari. Dengan adanya pasar harian, masyarakat memiliki akses yang mudah untuk memenuhi kebutuhan sehari-hari tanpa harus pergi jauh ke pasar tradisional. Selain itu, pasar harian juga menjadi tempat bertemunya berbagai budaya dan tradisi dari berbagai daerah, menciptakan suasana yang hidup dan berwarna di dalamnya.
 ## Pasar Mingguan
-Pasar mingguan adalah pasar yang kegiatan jual belinya hanya satu kali dalam seminggu. Pasar mingguan ini terdapat di daerah-daerah pedesaan. Misalnya pasar pagi yang diadakan setiap hari Minggu pagi saat acara car free day .
+Pasar mingguan adalah pasar yang kegiatan jual belinya hanya satu kali dalam seminggu. Pasar mingguan ini terdapat di daerah-daerah pedesaan. Misalnya pasar pagi yang diadakan setiap hari Minggu pagi saat acara car free day.
 ## Pasar Bulanan
 Pasar bulanan adalah pasar yang kegiatan jual belinya dilakukan setiap sebulan sekali.
 Contoh pasar hewan
@@ -61,12 +61,12 @@ Pada pasar oligopoli, persaingan antar perusahaan sangat ketat dan strategi pasa
 ## Pasar oligopsoni
 Oligopsoni adalah keadaan suatu pasar yang hanya memiliki sedikit pembeli. Produk yang ditawarkan dapat sejenis maupun beragam dengan adanya persaingan harga dan non harga. Pada pasar oligopsoni, informasi tentang produk sangat sedikit sehingga terjadi ketergantungan satu sama lain antar pedagang. Dalam oligopsoni, para konsumen membuat kesepakatan bersama untuk menguasai pembelian komoditas harganya dapat dikendalikan. Produsen tidak punya pilihan lain selain menjual produknya ke para konsumen ini.
 ## Bacaan lanjutan
-- Pindyck, Robert S. and Daniel L. Rubinfeld, Microeconomics , Prentice Hall 2012.
-- Frank, Robert H., Microeconomics and Behavior , 6th ed., McGraw-Hill/Irwin 2006.
-- Kotler, P. and Keller, K.L., Marketing Management , Prentice Hall 2011.
-- Baker, Michael J. and Michael Saren, Marketing Theory: A Student Text , SAGE 2010. online
-- Aspers, Patrik, Markets , Polity Press 2011. online
-- Bauer, Leonard and Herbert Matis (1988) From moral to political economy: The Genesis of social sciences , History of European Ideas 9 (2), 125-143.
-- Nathaus, Klaus and David Gilgen (Eds.), Change of Markets and Market Societies: Concepts and Case Studies . Historical Social Research 36 (3), Special Issue, 2011.
+- Pindyck, Robert S. and Daniel L. Rubinfeld, Microeconomics, Prentice Hall 2012.
+- Frank, Robert H., Microeconomics and Behavior, 6th ed., McGraw-Hill/Irwin 2006.
+- Kotler, P. and Keller, K.L., Marketing Management, Prentice Hall 2011.
+- Baker, Michael J. and Michael Saren, Marketing Theory: A Student Text, SAGE 2010. online
+- Aspers, Patrik, Markets, Polity Press 2011. online
+- Bauer, Leonard and Herbert Matis (1988) From moral to political economy: The Genesis of social sciences, History of European Ideas 9 (2), 125-143.
+- Nathaus, Klaus and David Gilgen (Eds.), Change of Markets and Market Societies: Concepts and Case Studies. Historical Social Research 36 (3), Special Issue, 2011.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pasar

@@ -2,13 +2,13 @@
 title: Sonar
 category: Sonar
 summary: Sonar (Singkatan dari bahasa Inggris: so und n avigation a nd r anging) atau narangka (navigasi suara dan jangkauan) merupakan istilah Amerika yang pertama kali digunakan semasa Perang Dunia, yang berarti penjarakan dan navigasi suara, adal
-tags: sonar, sensor, pengamatan
+tags: sensor, pengamatan
 ---
 
-Sonar (Singkatan dari bahasa Inggris: so und n avigation a nd r anging) atau narangka (navigasi suara dan jangkauan) merupakan istilah Amerika yang pertama kali digunakan semasa Perang Dunia, yang berarti penjarakan dan navigasi suara, adalah sebuah teknik yang menggunakan penjalaran suara dalam air untuk navigasi atau mendeteksi kendaraan air lainnya. Sementara itu, Inggris punya sebutan lain untuk sonar, yakni ASDIC ( Anti-Submarine Detection Investigation Committee ).
+Sonar (Singkatan dari bahasa Inggris: so und n avigation a nd r anging) atau narangka (navigasi suara dan jangkauan) merupakan istilah Amerika yang pertama kali digunakan semasa Perang Dunia, yang berarti penjarakan dan navigasi suara, adalah sebuah teknik yang menggunakan penjalaran suara dalam air untuk navigasi atau mendeteksi kendaraan air lainnya. Sementara itu, Inggris punya sebutan lain untuk sonar, yakni ASDIC (Anti-Submarine Detection Investigation Committee).
 ## Cara kerja
 Sonar merupakan sistem yang menggunakan gelombang suara bawah air yang dipancarkan dan dipantulkan untuk mendeteksi dan menetapkan lokasi objek di bawah laut atau untuk mengukur jarak bawah laut. Sejauh ini sonar telah luas digunakan untuk mendeteksi kapal selam dan ranjau, mendeteksi kedalaman, penangkapan ikan komersial, keselamatan penyelaman, dan komunikasi di laut.
-Cara kerja perlengkapan sonar adalah dengan mengirim gelombang suara bawah permukaan dan kemudian menunggu untuk gelombang pantulan ( echo ). Data suara dipancar ulang ke operator melalui pengeras suara atau ditayangkan pada monitor.
+Cara kerja perlengkapan sonar adalah dengan mengirim gelombang suara bawah permukaan dan kemudian menunggu untuk gelombang pantulan (echo). Data suara dipancar ulang ke operator melalui pengeras suara atau ditayangkan pada monitor.
 ## Sejarah
 Munculnya sonar tak bisa dilepas dari rintisan tokoh seperti Daniel Colloden yang pada tahun 1822 menggunakan lonceng bawah air untuk menghitung kecepatan suara di bawah air di Danau Geneva, Swiss. Ini kemudian diikuti oleh Lewis Nixon, yang pada tahun 1906 menemukan alat pendengar bertipe sonar pertama untuk mendeteksi puncak gunung es. Minat terhadap sonar makin tinggi pada era Perang Dunia I, yaitu ketika ada kebutuhan untuk bisa mendeteksi kapal selam.
 Dalam perkembangan selanjutnya ada nama Paul Langevin yang tahun 1915 menemukan alat sonar pertama untuk mendeteksi kapal selam dengan menggunakan sifat-sifat piezoelektrik kuartz. Meski tak sempat terlibat lebih jauh dalam upaya perang, karya Langevin berpengaruh besar dalam desain sonar.

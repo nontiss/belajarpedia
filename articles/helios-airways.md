@@ -1,11 +1,11 @@
 ---
 title: Helios Airways
 category: Maskapai penerbangan Yunani
-summary: Helios Airways (IATA: ZU ; ICAO: HCY ; tanda panggil: Helios ) adalah sebuah maskapai penerbangan berbiaya rendah yang pernah mengoperasikan penerbangan berjadwal dan charter dari Larnaca dan Paphos di Siprus.
-tags: maskapai penerbangan yunani, maskapai penerbangan yang didirikan tahun 1998, maskapai penerbangan yang dibubarkan tahun 2006, helios, airways
+summary: Helios Airways (IATA: ZU; ICAO: HCY; tanda panggil: Helios) adalah sebuah maskapai penerbangan berbiaya rendah yang pernah mengoperasikan penerbangan berjadwal dan charter dari Larnaca dan Paphos di Siprus.
+tags: maskapai penerbangan yang didirikan tahun 1998, maskapai penerbangan yang dibubarkan tahun 2006, helios, airways
 ---
 
-Helios Airways (IATA: ZU ; ICAO: HCY ; tanda panggil: Helios ) adalah sebuah maskapai penerbangan berbiaya rendah yang pernah mengoperasikan penerbangan berjadwal dan charter dari Larnaca dan Paphos di Siprus. Maskapai ini ditutup pada 6 November 2006 setelah pesawatnya disita dan rekening banknya dibekukan pemerintah Siprus.
+Helios Airways (IATA: ZU; ICAO: HCY; tanda panggil: Helios) adalah sebuah maskapai penerbangan berbiaya rendah yang pernah mengoperasikan penerbangan berjadwal dan charter dari Larnaca dan Paphos di Siprus. Maskapai ini ditutup pada 6 November 2006 setelah pesawatnya disita dan rekening banknya dibekukan pemerintah Siprus.
 ## Sejarah
 Helios Airways didirikan pada 23 September 1998, dibentuk oleh pemilik TEA (Siprus), operator udara lepas pantai Siprus yang berspesialisasi dalam Boeing 737 sewa basah di seluruh dunia, dan merupakan maskapai penerbangan swasta pertama yang independen di Siprus. Pada tanggal 15 Mei 2000, maskapai ini mengoperasikan penerbangan charter pertamanya ke Bandara London Gatwick. Awalnya, ia menawarkan layanan charter dan layanan terjadwal ke tujuan termasuk Athena, London, Manchester, Amsterdam, Edinburgh, Praha, Sofia, Bournemouth, Kairo, Paris, Dublin dan Warsawa. Helios Airways diakuisisi pada tahun 2004 oleh Libra Holidays Group, dari Limassol, Siprus.
 Pada tanggal 14 Agustus 2005, Helios Airways Penerbangan 522 jatuh di dekat Grammatiko, Yunani, setelah kru tidak mampu karena kekurangan oksigen. Semua 121 penumpang dan awak tewas. Penyelidikan menyimpulkan bahwa baik kru pemeliharaan dan pilot telah gagal untuk memastikan sistem tekanan diatur ke "otomatis", dan sebagai hasilnya, pesawat tidak pernah bertekanan. Kecelakaan itu mengungkapkan banyak masalah dengan keselamatan maskapai dan menyebabkan tuduhan pembunuhan terhadap lima pejabat maskapai.

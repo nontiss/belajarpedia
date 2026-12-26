@@ -1,11 +1,11 @@
 ---
 title: Motor neuron diseases
 category: Motor neuron diseases
-summary: Motor neuron diseases or motor neurone diseases ( MNDs ) are a group of rare neurodegenerative disorders that selectively affect motor neurons, the cells which control voluntary muscles of the body.
-tags: motor neuron diseases, rare diseases, systemic atrophies primarily affecting the central nervous system, motor, neuron
+summary: Motor neuron diseases or motor neurone diseases (MNDs) are a group of rare neurodegenerative disorders that selectively affect motor neurons, the cells which control voluntary muscles of the body.
+tags: rare diseases, systemic atrophies primarily affecting the central nervous system, motor, neuron
 ---
 
-Motor neuron diseases or motor neurone diseases ( MNDs ) are a group of rare neurodegenerative disorders that selectively affect motor neurons, the cells which control voluntary muscles of the body. They include amyotrophic lateral sclerosis (ALS), progressive bulbar palsy (PBP), pseudobulbar palsy, progressive muscular atrophy (PMA), primary lateral sclerosis (PLS), spinal muscular atrophy (SMA) and monomelic amyotrophy (MMA), as well as some rarer variants resembling ALS.
+Motor neuron diseases or motor neurone diseases (MNDs) are a group of rare neurodegenerative disorders that selectively affect motor neurons, the cells which control voluntary muscles of the body. They include amyotrophic lateral sclerosis (ALS), progressive bulbar palsy (PBP), pseudobulbar palsy, progressive muscular atrophy (PMA), primary lateral sclerosis (PLS), spinal muscular atrophy (SMA) and monomelic amyotrophy (MMA), as well as some rarer variants resembling ALS.
 Motor neuron diseases affect both children and adults.
 Symptoms of motor neuron diseases can be first seen at birth or can come on slowly later in life. Most of these diseases worsen over time; while some, such as ALS, shorten one's life expectancy, others do not.
 Signs and symptoms depend on the specific disease, but motor neuron diseases typically manifest as a group of movement-related symptoms. They come on slowly, and worsen over the course of more than three months. Various patterns of muscle weakness are seen, and muscle cramps and spasms may occur. One can have difficulty breathing with climbing stairs (exertion), difficulty breathing when lying down (orthopnea), or even respiratory failure if breathing muscles become involved. Bulbar symptoms, including difficulty speaking (dysarthria), difficulty swallowing (dysphagia), and excessive saliva production (sialorrhea), can also occur. Sensation, or the ability to feel, is typically not affected. Emotional disturbance (e.g. pseudobulbar affect) and cognitive and behavioural changes (e.g. problems in word fluency, decision-making, and memory) are also seen.
@@ -19,7 +19,7 @@ Motor neuron diseases with both UMN and LMN findings include both familial and s
 ## Causes
 Most cases are sporadic and their causes are usually not known. TDP-43 is rapidly recruited to double-strand breaks where it acts as a scaffold for the recruitment of the XRCC4-DNA ligase protein complex that then acts to repair double-strand breaks. About 95% of ALS patients have abnormalities in the nucleus-cytoplasmic localization in spinal motor neurons of TDP43. In TDP-43 depleted human neural stem cell-derived motor neurons, as well as in sporadic ALS patients' spinal cord specimens there is significant double-strand break accumulation and reduced levels of NHEJ. Frequently, the diagnosis is based on clinical findings (i.e. LMN vs. UMN signs and symptoms, patterns of weakness), family history of MND, and a variation of tests, many of which are used to rule out disease mimics, which can manifest with identical symptoms.
 All types of MND can be differentiated by two defining characteristics: LMNs originate in the anterior horns of the spinal cord and synapse on peripheral muscles.
-! Type !! UMN degeneration !! LMN degeneration
+! Type!! UMN degeneration!! LMN degeneration
 - Magnetic resonance imaging (MRI): An MRI of the brain and spinal cord is recommended in patients with UMN signs and symptoms to explore other causes, such as a tumor, inflammation, or lack of blood supply (stroke).
 - Tissue biopsy: Taking a small sample of a muscle or nerve may be necessary if the EMG/NCS is not specific enough to rule out other causes of progressive muscle weakness, but it is rarely used.
 ## Treatment

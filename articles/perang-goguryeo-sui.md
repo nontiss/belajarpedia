@@ -2,7 +2,7 @@
 title: Perang Goguryeo-Sui
 category: Invasi
 summary: Perang Goguryeo-Sui (598-614) adalah perang besar antara Dinasti Sui, Cina melawan Kerajaan Goguryeo, Korea.
-tags: invasi, dinasti sui, sejarah korea, perang, goguryeo
+tags: dinasti sui, sejarah korea, perang, goguryeo
 ---
 
 Perang Goguryeo-Sui (598-614) adalah perang besar antara Dinasti Sui, Cina melawan Kerajaan Goguryeo, Korea. Selama tahun 598 hingga 614, Cina beberapa kali melakukan kampanye militer menyerbu Korea, tetapi selalu gagal karena perlawanan yang sengit dari bangsa Korea dan ganasnya cuaca. Perang ini menyebabkan huru-hara di dalam negeri Cina karena pemberontakan dari rakyat yang diperas harta dan tenaganya untuk membiayai perang. Akibatnya stabilitas nasional pun goyah dan berujung pada runtuhnya Dinasti Sui tahun 618.

@@ -1,11 +1,11 @@
 ---
 title: The Great Gatsby
 category: Novel Amerika Serikat tahun 1925
-summary: The Great Gatsby ( ) adalah sebuah novel tragedi tahun 1925 karya penulis Amerika Serikat F. Scott Fitzgerald.
-tags: novel amerika serikat tahun 1925, novel oleh f. scott fitzgerald, great, gatsby
+summary: The Great Gatsby adalah sebuah novel tragedi tahun 1925 karya penulis Amerika Serikat F. Scott Fitzgerald.
+tags: novel oleh f. scott fitzgerald, great, gatsby
 ---
 
-The Great Gatsby ( ) adalah sebuah novel tragedi tahun 1925 karya penulis Amerika Serikat F. Scott Fitzgerald. Berlatar pada masa Zaman Jazz di Long Island, dekat Kota New York, novel ini mengisahkan interaksi narator orang pertama Nick Carraway dengan Jay Gatsby, seorang jutawan misterius dengan obsesi untuk kembali bersatu bersama mantan kekasihnya, Daisy Buchanan.
+The Great Gatsby adalah sebuah novel tragedi tahun 1925 karya penulis Amerika Serikat F. Scott Fitzgerald. Berlatar pada masa Zaman Jazz di Long Island, dekat Kota New York, novel ini mengisahkan interaksi narator orang pertama Nick Carraway dengan Jay Gatsby, seorang jutawan misterius dengan obsesi untuk kembali bersatu bersama mantan kekasihnya, Daisy Buchanan.
 Novel ini terinspirasi dari kisah asmara masa muda Fitzgerald dengan seorang sosialita bernama Ginevra King serta pesta-pesta meriah di kawasan North Shore Long Island pada tahun 1922. Setelah pindah ke Côte d'Azur, Fitzgerald merampungkan draf kasar novel ini pada tahun 1924. Ia menyerahkannya kepada penyunting Maxwell Perkins, yang membujuknya untuk merevisi karya tersebut sepanjang musim dingin berikutnya. Seusai melakukan revisi, Fitzgerald merasa puas dengan isi naskahnya tetapi tetap bimbang mengenai judul buku dan mempertimbangkan sejumlah alternatif.
 Setelah diterbitkan oleh Scribner's pada April 1925, The Great Gatsby secara umum menerima ulasan positif, meskipun beberapa kritikus sastra menilai karya ini belum menyamai pencapaian Fitzgerald sebelumnya. Dibandingkan novel-novel terdahulunya, This Side of Paradise (1920) dan The Beautiful and Damned (1922), buku ini mengecewakan secara komersial. Penjualannya tercatat kurang dari 20.000 eksemplar hingga Oktober, sehingga harapan Fitzgerald akan keuntungan finansial besar tidak terwujud. Ketika meninggal pada tahun 1940, Fitzgerald meyakini dirinya telah gagal dan karyanya terlupakan.
 Selama Perang Dunia II, novel ini mengalami lonjakan popularitas secara tiba-tiba ketika Council on Books in Wartime membagikan salinan gratis kepada para prajurit Amerika di luar negeri. Popularitas baru tersebut memicu kajian ulang baik dari kalangan kritikus maupun akademisi, dan karya ini segera menjadi bagian inti kurikulum sebagian besar sekolah menengah atas di Amerika serta bagian dari budaya populer Amerika Serikat. Beragam adaptasi panggung dan film menyusul dalam dekade-dekade berikutnya.
@@ -22,18 +22,18 @@ Beberapa hari setelah pembunuhan Gatsby, ayahnya, Henry Gatz, tiba untuk menghad
 ## Adaptasi
 ## Film
 The Great Gatsby sudah difilmkan sebanyak lima kali:
-- The Great Gatsby (film 1926) , tahun 1926 oleh Herbert Brenon – Film bisu dari adaptasi panggung, dibintangi Warner Baxter, Lois Wilson, dan William Powell. Menurut IMDb, tidak ada kopi film ini yang terselamatkan (hanya sebuah trailer beberapa menit saja yang diketahui masih ada);
-- The Great Gatsby (film 1949) , tahun 1949 oleh Elliott Nugent – Dibintangi Alan Ladd, Betty Field, dan Shelley Winters; jauh lebih mengikuti plot novel daripada versi 1974; karena alasan hak cipta, film ini tidak tersedia;
-- The Great Gatsby (film 1974) , tahun 1974 oleh Jack Clayton – Versi layar yang paling laris, dibintangi Robert Redford bersama Mia Farrow sebagai Daisy Buchanan dan Sam Waterston sebagai Nick Carraway, dengan script oleh Francis Ford Coppola;
-- The Great Gatsby (film 2000) , tahun 2000 oleh Robert Markowitz – Film televisi yang dibintangi Toby Stephens, Paul Rudd dan Mira Sorvino.
-- The Great Gatsby , tahun 2013 oleh Baz Luhrmann – Dibintangi Leonardo DiCaprio, Carey Mulligan, Tobey Maguire, dan Amitabh Bachhan. Dirilis tanggal 10 Mei 2013.
+- The Great Gatsby (film 1926), tahun 1926 oleh Herbert Brenon – Film bisu dari adaptasi panggung, dibintangi Warner Baxter, Lois Wilson, dan William Powell. Menurut IMDb, tidak ada kopi film ini yang terselamatkan (hanya sebuah trailer beberapa menit saja yang diketahui masih ada);
+- The Great Gatsby (film 1949), tahun 1949 oleh Elliott Nugent – Dibintangi Alan Ladd, Betty Field, dan Shelley Winters; jauh lebih mengikuti plot novel daripada versi 1974; karena alasan hak cipta, film ini tidak tersedia;
+- The Great Gatsby (film 1974), tahun 1974 oleh Jack Clayton – Versi layar yang paling laris, dibintangi Robert Redford bersama Mia Farrow sebagai Daisy Buchanan dan Sam Waterston sebagai Nick Carraway, dengan script oleh Francis Ford Coppola;
+- The Great Gatsby (film 2000), tahun 2000 oleh Robert Markowitz – Film televisi yang dibintangi Toby Stephens, Paul Rudd dan Mira Sorvino.
+- The Great Gatsby, tahun 2013 oleh Baz Luhrmann – Dibintangi Leonardo DiCaprio, Carey Mulligan, Tobey Maguire, dan Amitabh Bachhan. Dirilis tanggal 10 Mei 2013.
 Pengarang Amerika yang terkenal, Truman Capote pada awalnya diangkat menjadi screenwriter untuk film adaptasi tahun 1974. Pada screenplay -nya, Nick Carraway and Jordan Baker digambarkan sebagai homoseksual. Setelah Capote diberhentikan dari proyek, Coppola menulis ulang screenplay -nya.
-Film G yang dibuat pada tahun 2000 (dirilis pada tahun 2005) oleh Christopher Scott Cherot meng-klaim bahwa filmnya diinspirasi oleh The Great Gatsby .
+Film G yang dibuat pada tahun 2000 (dirilis pada tahun 2005) oleh Christopher Scott Cherot meng-klaim bahwa filmnya diinspirasi oleh The Great Gatsby.
 ## Opera
 Sebuah bentuk opera dari novel ini dipersiapkan oleh New York Metropolitan Opera untuk memperingati ulang tahun ke-25 debut James Levine. Opera ini pertama kali dipertunjukkan pada 20 Desember 1999. Musik dan libetto (kata-kata dalam nyanyian) dibuat oleh John Harbison dengan lirik lagu popular dari Murray Horwitz.
 ## Pertunjukan
-The Great Gatsby , sebuah adaptasi panggung oleh Owen Davis, pertama kali dipertunjukkan di Ambassador Theatre di Kota New York pada 2 Februari 1926 dalam sebuah produksi yang disutradarai oleh George Cukor dengan James Rennie dan Florence Eldridge.
-The Great Gatsby , dalam adaptasi baru oleh Simon Levy, dipertunjukkan dalam acara pembukaan teater baru, Guthrie Theater di Minneapolis, Minnesota pada bulan Juli 2006.
+The Great Gatsby, sebuah adaptasi panggung oleh Owen Davis, pertama kali dipertunjukkan di Ambassador Theatre di Kota New York pada 2 Februari 1926 dalam sebuah produksi yang disutradarai oleh George Cukor dengan James Rennie dan Florence Eldridge.
+The Great Gatsby, dalam adaptasi baru oleh Simon Levy, dipertunjukkan dalam acara pembukaan teater baru, Guthrie Theater di Minneapolis, Minnesota pada bulan Juli 2006.
 ## Buku
 Bodega Dreams oleh Ernesto Quiinonez mengadaptasi The Great Gatsby ke Harlem Spanyol.
 ## Trivia

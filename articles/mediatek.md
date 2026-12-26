@@ -1,11 +1,11 @@
 ---
 title: MediaTek
 category: Perusahaan Taiwan
-summary: MediaTek Inc. ( ), kadangkala disingkat MTK , adalah sebuah perusahaan semikonduktor nirfabrikasi asal Taiwan yang menyediakan berbagai macam chip untuk komunikasi nirkabel, televisi definisi tinggi, perangkat seluler seperti ponsel cerdas
-tags: perusahaan taiwan, perusahaan yang didirikan tahun 1997, merek taiwan, mediatek
+summary: MediaTek Inc., kadangkala disingkat MTK, adalah sebuah perusahaan semikonduktor nirfabrikasi asal Taiwan yang menyediakan berbagai macam chip untuk komunikasi nirkabel, televisi definisi tinggi, perangkat seluler seperti ponsel cerdas
+tags: perusahaan yang didirikan tahun 1997, merek taiwan, mediatek
 ---
 
-MediaTek Inc. ( ), kadangkala disingkat MTK , adalah sebuah perusahaan semikonduktor nirfabrikasi asal Taiwan yang menyediakan berbagai macam chip untuk komunikasi nirkabel, televisi definisi tinggi, perangkat seluler seperti ponsel cerdas dan komputer tablet, sistem navigasi, produk multimedia ritel, dan layanan digital subscriber line, serta cakram optis.
+MediaTek Inc., kadangkala disingkat MTK, adalah sebuah perusahaan semikonduktor nirfabrikasi asal Taiwan yang menyediakan berbagai macam chip untuk komunikasi nirkabel, televisi definisi tinggi, perangkat seluler seperti ponsel cerdas dan komputer tablet, sistem navigasi, produk multimedia ritel, dan layanan digital subscriber line, serta cakram optis.
 Berkantor pusat di Hsinchu, perusahaan ini memiliki 25 kantor di seluruh dunia dan merupakan perancang chip nirfabrikasi terbesar ketiga di dunia pada tahun 2016. Mediatek didirikan pada tahun 1997. Perusahaan ini juga menyediakan desain referensi bagi kliennya. MediaTek adalah penyedia chipset ponsel cerdas terbesar di dunia, dengan menguasai 31% pangsa pasar pada kuartal ketiga tahun 2020. Kuatnya performa MediaTek di negara seperti Tiongkok dan India membantunya menjadi penyedia chipset ponsel cerdas terbesar di dunia.
 ## Sejarah
 MediaTek memulai sejarahnya sebagai unit dari United Microelectronics Corporation (UMC) asal Taiwan yang ditugaskan untuk merancang chipset untuk produk hiburan rumah.

@@ -2,7 +2,7 @@
 title: Teknik pangan
 category: Teknik
 summary: Teknik pangan atau rekayasa pangan adalah salah satu bidang ilmu multidisiplin dari fisika terapan yang dikombinasikan dengan fisika murni, mikrobiologi, dan ilmu keteknikan untuk pangan dan industri terkait.
-tags: teknik, ilmu pangan, teknologi pangan, pangan
+tags: ilmu pangan, teknologi pangan, pangan
 ---
 
 Teknik pangan atau rekayasa pangan adalah salah satu bidang ilmu multidisiplin dari fisika terapan yang dikombinasikan dengan fisika murni, mikrobiologi, dan ilmu keteknikan untuk pangan dan industri terkait. Teknik pangan meliputi aplikasi dari teknik pertanian dan teknik kimia untuk makanan, tetapi tidak dibatasi hanya untuk dua hal tersebut. Teknik pangan juga termasuk pengetahuan tentang produksi berprinsip efektif biaya dan komersialisasi produk pangan, dan jasa terkait. Teknik pangan adalah aktivitas keilmuan yang luas; bisa terlibat di pemrosesan bahan pangan, permesinan industri pangan, pengemasan, manufaktur bahan pangan, hingga instrumentasi dan kontrol. Meski difokuskan pada produk pangan, tetapi insinyur pangan dapat bekerja pada bidang apapun yang terkait dengan hal di atas, misalnya produksi obat-obatan dan produk biologis karena proses produksi, perancangan alat-alat dan sistem produksi, serta pengoperasian dan pengelolaannya memiliki konsep yang sama.
@@ -59,7 +59,7 @@ Teknik pangan memerlukan adanya informasi dalam pengukuran. Karenanya tiap besar
 Dalam pengembangan di bidang teknik pangan, salah satu tantangannya adalah dengan mendayagunakan peralatan modern, dan ilmu pengetahuan seperti pengetahuan material dan nanoteknologi, untuk mengembangkan produk baru, dan prosesnya, juga meningkatkan kualitas, dan keamanannya, termasuk pemanfaatan material pengemasan yang baru untuk perlindungan lebih terhadap bahan pangan, dan pemanfaatan teknologi pengawetan yang baru. Pengendalian proses, dan otomasi juga masih menjadi prioritas dalam pengembangan sistem, dan alat proses produksi, dan distribusi. Beberapa masalah yang sering menjadi tema dalam pengembangan di bidang teknik pangan adalah dampak terhadap lingkungan, pengelolaan limbah, emisi, efisiensi energi, dan efektivitas alat, dan sistem produksi.
 ## Catatan kaki
 ## Bacaan lanjutan
-- Dennis R. Heldman, Daryl B. Lund. 2007. Handbook of Food Engineering , Second Edition. CRC Press/Taylor & Francis.
-- R. Paul Singh, Dennis R. Heldman. 2008. Introduction to Food Engineering , Fourth Edition. Academic Press.
+- Dennis R. Heldman, Daryl B. Lund. 2007. Handbook of Food Engineering, Second Edition. CRC Press/Taylor & Francis.
+- R. Paul Singh, Dennis R. Heldman. 2008. Introduction to Food Engineering, Fourth Edition. Academic Press.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Teknik_pangan

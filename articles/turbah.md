@@ -1,14 +1,14 @@
 ---
 title: Turbah
 category: Salat
-summary: Turbah ( ), atau mohr ( ), juga disebut sebagai khāk-e shefā ( , juga dalam bahasa Urdu) dan sejde gāh ( , juga dalam bahasa Urdu), adalah sebuah lempengan tanah liat dan digunakan saat salat untuk melambangkan tanah.
-tags: salat, syiah, istilah salat, turbah
+summary: Turbah, atau mohr, juga disebut sebagai khāk-e shefā (juga dalam bahasa Urdu) dan sejde gāh (juga dalam bahasa Urdu), adalah sebuah lempengan tanah liat dan digunakan saat salat untuk melambangkan tanah.
+tags: syiah, istilah salat, turbah
 ---
 
-Turbah ( ), atau mohr ( ), juga disebut sebagai khāk-e shefā ( , juga dalam bahasa Urdu) dan sejde gāh ( , juga dalam bahasa Urdu), adalah sebuah lempengan tanah liat dan digunakan saat salat untuk melambangkan tanah. Turbah digunakan terutama oleh penganut Syiah Dua Belas Imam; mereka melakukannya berdasarkan hadis yang berkaitan dengan sujud di atas tanah atau bahan alam lainnya. Tanah yang digunakan umumnya berasal dari Karbala, tempat syahidnya Husain bin Ali; meski tanah dari tempat lainnya boleh digunakan. Bila tidak ada tanah liat, tumbuhan atau sesuatu yang berasal dari tumbuhan dapat digunakan. Bahkan mereka juga boleh menggunakan kertas.
+Turbah, atau mohr, juga disebut sebagai khāk-e shefā (juga dalam bahasa Urdu) dan sejde gāh (juga dalam bahasa Urdu), adalah sebuah lempengan tanah liat dan digunakan saat salat untuk melambangkan tanah. Turbah digunakan terutama oleh penganut Syiah Dua Belas Imam; mereka melakukannya berdasarkan hadis yang berkaitan dengan sujud di atas tanah atau bahan alam lainnya. Tanah yang digunakan umumnya berasal dari Karbala, tempat syahidnya Husain bin Ali; meski tanah dari tempat lainnya boleh digunakan. Bila tidak ada tanah liat, tumbuhan atau sesuatu yang berasal dari tumbuhan dapat digunakan. Bahkan mereka juga boleh menggunakan kertas.
 Dengan menggunakan petunjuk al-Qur'an, Ja'far ash-Shadiq, salah satu imam yang diikuti Syiah, menyatakan bahwa "sujud harus dilakukan di tanah atau sesuatu yang tumbuh di atasnya, yang tidak dapat dimakan atau dikenakan." Contohnya, sujud di atas sehelai kertas dibolehkan karena berasal dari sesuatu yang tumbuh di atas tanah.
 ## Muhammad dan penggunaan turbah
-Diriwayatkan dari Abu Sa id al-Khudri: “Aku melihat Rasulullah ( ) sujud di atas lumpur dan melihat bekas lumpur masih menempel di jidatnya.” Meski Muhammad salat di atas tanah, hadis Sahih al-Bukhari juga menyatakan bahwa "Rasulullah pernah salat di atas Khumrah (tikar dari pelepah kurma)."
+Diriwayatkan dari Abu Sa id al-Khudri: “Aku melihat Rasulullah sujud di atas lumpur dan melihat bekas lumpur masih menempel di jidatnya.” Meski Muhammad salat di atas tanah, hadis Sahih al-Bukhari juga menyatakan bahwa "Rasulullah pernah salat di atas Khumrah (tikar dari pelepah kurma)."
 Dengan demikian salat dapat dilakukan di berbagai jenis tanah dan tempat. Sebagai contoh, tempat, bangunan, dan struktur yang berhubungan dengan Allah dan Muhammad sangat dihormati ketika menyangkut tempat salat.
 ## Signifikansi Karbala
 Karbala dianggap tanah suci bagi orang Syiah, karena Husain bin Ali mati syahid di situ dan menjadi saksi bisu perpecahan umat Islam. Husain sangat penting karena memiliki hubungan darah dengan Nabi Muhammad, sehingga tanah Karbala menjadi tempat suci untuk salat.

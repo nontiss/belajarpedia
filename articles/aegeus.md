@@ -1,11 +1,11 @@
 ---
 title: Aegeus
 category: Princes in Greek mythology
-summary: Aegeus ( , ; ) was one of the kings of Athens in Greek mythology, who gave his name to the Aegean Sea, was the father of Theseus, and founded Athenian institutions.
-tags: princes in greek mythology, kings of athens, metamorphoses characters, aegeus
+summary: Aegeus was one of the kings of Athens in Greek mythology, who gave his name to the Aegean Sea, was the father of Theseus, and founded Athenian institutions.
+tags: kings of athens, metamorphoses characters, aegeus
 ---
 
-Aegeus ( , ; ) was one of the kings of Athens in Greek mythology, who gave his name to the Aegean Sea, was the father of Theseus, and founded Athenian institutions.
+Aegeus was one of the kings of Athens in Greek mythology, who gave his name to the Aegean Sea, was the father of Theseus, and founded Athenian institutions.
 ## Family
 Aegeus was the son of Pandion II, king of Athens and Pylia, daughter of King Pylas of Megara and thus, brother to Pallas, Nysus, Lykos and the wife of Sciron. But, in some accounts, he was regarded as the son of Scyrius or Phemius and was not of the stock of the Erechtheids, since he was only an adopted son of Pandion.
 Aegeus' first wife was Meta, daughter of Hoples and his second wife was Chalciope, daughter of Rhexenor, neither of whom bore him any children. He was also credited to be the father of Medus by the witch Medea. One of his wives was Autochthe of the House of Perseus, who gave him many daughters but no sons. In a rare account, Pallas was also said to be the son of Aegeus. The latter was also said to fathered Megareus, eponymous founder of Megara.
@@ -24,7 +24,7 @@ When Theseus grew up, he found his father's belongings left for him and went to 
 While visiting in Athens, King Minos' son, Androgeus managed to defeat Aegeus in every contest during the Panathenaic Games. Out of envy, Aegeus sent him to conquer the Marathonian Bull, which killed him. Minos was angry and declared war on Athens. He offered the Athenians peace, however, under the condition that Athens would send seven young men and seven young women every nine years to Crete to be fed to the Minotaur, a vicious monster. This continued until Theseus killed the Minotaur with the help of Ariadne, Minos' daughter.
 After his adventures in Crete, Theseus returned by ship to Athens. His father, Aegeus previously had asked him to hang a white sail as a sign that Theseus is alive, but Theseus neglected this request. When Aegeus saw Theseus' ships without a white sail, he assumed the worst and threw himself in his grief into the sea, named after him the Aegean Sea.
 Theseus departed for Crete. Upon his departure, Aegeus told him to put up white sails when returning if he was successful in killing the Minotaur. However, when Theseus returned, he forgot these instructions. When Aegeus saw the black sails coming into Athens, mistaken in his belief that his son had been slain, he killed himself by jumping from a height: according to some, from the Acropolis or another unnamed rock; according to some Latin authors, into the sea which was therefore known as the Aegean Sea.
-Sophocles' tragedy Aegeus has been lost, but Aegeus features in Euripides' Medea .
+Sophocles' tragedy Aegeus has been lost, but Aegeus features in Euripides' Medea.
 ## Legacy
 At Athens, the traveller Pausanias was informed in the second-century CE that the cult of Aphrodite Urania above the Kerameikos was so ancient that it had been established by Aegeus, whose sisters were barren, and he still childless himself.
 There was a heroon of Aigeus in Athens, called Aigeion (Αἰγεῖον).

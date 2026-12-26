@@ -2,7 +2,7 @@
 title: Testosteron
 category: Testosteron
 summary: Testosteron adalah hormon steroid dari kelompok androgen. Penghasil utama testosteron adalah testis pada jantan dan indung telur (ovari) pada betina, walaupun sejumlah kecil hormon ini juga dihasilkan oleh zona retikularis korteks kelenjar
-tags: testosteron, hormon testis, obat esensial nasional indonesia
+tags: hormon testis, obat esensial nasional indonesia
 ---
 
 Testosteron adalah hormon steroid dari kelompok androgen. Penghasil utama testosteron adalah testis pada jantan dan indung telur (ovari) pada betina, walaupun sejumlah kecil hormon ini juga dihasilkan oleh zona retikularis korteks kelenjar adrenal. Hormon ini merupakan hormon seks jantan utama dan merupakan steroid anabolik. Baik pada jantan maupun betina, testoren memegang peranan penting bagi kesehatan. Fungsinya antara lain adalah meningkatkan libido, energi, fungsi imun, dan perlindungan terhadap osteoporosis. Secara rata-rata, jantan dewasa menghasilkan testosteron sekitar dua puluh kali lebih banyak daripada betina dewasa.

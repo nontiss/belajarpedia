@@ -1,12 +1,12 @@
 ---
 title: Hewan pemamah biak
 category: Kemunculan pertama Ypresium yang masih hidup
-summary: Hewan pemamah biak atau ruminansia adalah kelompok hewan dalam ordo Artiodactyla atau hewan berkuku genap, subordo Ruminantia .
-tags: kemunculan pertama ypresium yang masih hidup, mamalia herbivor, ruminantia, hewan, pemamah
+summary: Hewan pemamah biak atau ruminansia adalah kelompok hewan dalam ordo Artiodactyla atau hewan berkuku genap, subordo Ruminantia.
+tags: mamalia herbivor, ruminantia, hewan, pemamah
 ---
 
-Hewan pemamah biak atau ruminansia adalah kelompok hewan dalam ordo Artiodactyla atau hewan berkuku genap, subordo Ruminantia . Hewan ini merupakan pemakan tumbuhan (herbivor) yang mencerna makanannya dalam dua langkah: pertama dengan menelan bahan mentah, kemudian mengeluarkan makanan yang sudah setengah dicerna dari perutnya dan mengunyahnya lagi. Lambung hewan-hewan ini tidak hanya memiliki satu ruang ( monogastrik ) tetapi lebih dari satu ruang ( poligastrik , harfiah: berperut banyak).
-Hewan pemamah biak secara teknis dalam ilmu peternakan serta zoologi dikenal sebagai ruminansia . Hewan-hewan ini mendapat keuntungan karena pencernaannya menjadi sangat efisien dalam menyerap nutrisi yang terkandung dalam makanan, dengan dibantu mikroorganisme di dalam perut-perut pencernanya.
+Hewan pemamah biak atau ruminansia adalah kelompok hewan dalam ordo Artiodactyla atau hewan berkuku genap, subordo Ruminantia. Hewan ini merupakan pemakan tumbuhan (herbivor) yang mencerna makanannya dalam dua langkah: pertama dengan menelan bahan mentah, kemudian mengeluarkan makanan yang sudah setengah dicerna dari perutnya dan mengunyahnya lagi. Lambung hewan-hewan ini tidak hanya memiliki satu ruang (monogastrik) tetapi lebih dari satu ruang (poligastrik, harfiah: berperut banyak).
+Hewan pemamah biak secara teknis dalam ilmu peternakan serta zoologi dikenal sebagai ruminansia. Hewan-hewan ini mendapat keuntungan karena pencernaannya menjadi sangat efisien dalam menyerap nutrisi yang terkandung dalam makanan, dengan dibantu mikroorganisme di dalam perut-perut pencernanya.
 Semua hewan yang termasuk subordo Ruminantia memamah biak, seperti sapi, kerbau, kambing, domba, jerapah, bison, rusa, kancil, dan antelop. Meskipun tidak tergolong dalam subordo Ruminantia, unta dan llama juga merupakan ruminansia atau pemamah biak. Bahkan kuda, walaupun bukan poligastrik, memiliki modifikasi pencernaan yang efisien pula.
 ## Organ pencernaan
 Hewan ruminansia memiliki adaptasi fisiologi berupa gigi dan lambung. Gigi hewan ruminansia memiliki bentuk yang khusus menyesuaikan makanannya. Gigi-gigi tersebut terdiri atas gigi taring (canin), gigi seri (incisor), gigi geraham (molar dan premolar). Gigi seri dan gigi taring ruminansia berfungsi untuk mencabut dan mengigit rumput. Sementara gigi gerahamnya memiliki email gigi yang tajam dan besar untuk mengunyah rumput. Gigi seri hewan ini berbentuk kapak. Sementara itu, gigi gerahamnya berbentuk datar dan lebar dengan rahang yang bergerak menyamping saat menggiling makanan secara mekanik.

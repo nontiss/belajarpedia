@@ -1,16 +1,16 @@
 ---
 title: Yahoo!
 category: Yahoo!
-summary: Yahoo! Inc. ( ) adalah sebuah perusahaan Internet multinasional yang berpusat di Sunnyvale, California, Amerika Serikat. Perusahaan ini terkenal karena portal webnya, serta mesin pencari (Yahoo! Search), Yahoo! Directory, Yahoo!
-tags: yahoo!, situs web amerika serikat, perusahaan yang berpusat di sunnyvale  california, yahoo
+summary: Yahoo! Inc. adalah sebuah perusahaan Internet multinasional yang berpusat di Sunnyvale, California, Amerika Serikat. Perusahaan ini terkenal karena portal webnya, serta mesin pencari (Yahoo! Search), Yahoo! Directory, Yahoo!
+tags: situs web amerika serikat, perusahaan yang berpusat di sunnyvale california, yahoo
 ---
 
-Yahoo! Inc. ( ) adalah sebuah perusahaan Internet multinasional yang berpusat di Sunnyvale, California, Amerika Serikat. Perusahaan ini terkenal karena portal webnya, serta mesin pencari (Yahoo! Search), Yahoo! Directory, Yahoo! Mail, Yahoo! News, Yahoo! Finance, Yahoo! Groups, Yahoo! Answers, situs dan layanan periklanan, peta daring, berbagi video, olahraga fantasi dan media sosialnya. Yahoo! adalah salah satu situs web terbesar di Amerika Serikat. Menurut sumber berita, sekitar 700 juta orang mengunjungi situs-situs Yahoo! setiap bulannya. Yahoo! sendiri mengklaim bahwa mereka berhasil menarik "lebih dari setengah miliar pengunjung setiap bulannya ke situs-situsnya yang memiliki 30 bahasa."
+Yahoo! Inc. adalah sebuah perusahaan Internet multinasional yang berpusat di Sunnyvale, California, Amerika Serikat. Perusahaan ini terkenal karena portal webnya, serta mesin pencari (Yahoo! Search), Yahoo! Directory, Yahoo! Mail, Yahoo! News, Yahoo! Finance, Yahoo! Groups, Yahoo! Answers, situs dan layanan periklanan, peta daring, berbagi video, olahraga fantasi dan media sosialnya. Yahoo! adalah salah satu situs web terbesar di Amerika Serikat. Menurut sumber berita, sekitar 700 juta orang mengunjungi situs-situs Yahoo! setiap bulannya. Yahoo! sendiri mengklaim bahwa mereka berhasil menarik "lebih dari setengah miliar pengunjung setiap bulannya ke situs-situsnya yang memiliki 30 bahasa."
 Yahoo! Inc. didirikan oleh Jerry Yang dan David Filo pada bulan Januari 1994 dan dibentuk 2 Maret 1995. Pada tanggal 16 Juli 2012, mantan eksekutif Google, Marissa Mayer, ditunjuk sebagai CEO dan Presiden Yahoo!, efektif 17 Juli. Yahoo telah mengangkat satu CEO setiap tahun selama lima tahun terakhir.
 Pada 25 Juli 2016, Yahoo resmi diakusisi oleh perusahaan telekomunikasi Amerika Serikat, Verizon Communications Inc. dengan nilai 4,83 miliar dollar AS (sekitar Rp 63 triliun).
 ## Sejarah Yahoo
 Yahoo! pada awalnya hanyalah semacam bookmark (petunjuk halaman buku), ide itu berawal pada bulan April 1994, saat itu dua orang alumni Universitas Stanford mendapat liburan ketika profesor mereka pergi ke luar kota karena cuti besar. Dua mahasiswa teknik tersebut hanya mempunyai sedikit pekerjaan yang harus dilakukan selain menjelajah internet. Mereka tidak membutuhkan waktu lama untuk mengkompilasi sebuah daftar bookmark yang besar, yang dikelompokkan berdasarkan subjek. Kemudian mereka berpikir untuk memasukannya di web, dan mulai bekerja membuat sebuah program database untuk menanganinya sehingga dapat memberikan hasil secara online.
-Pada bulan April 1994 tersebut, bookmark yang tadinya diberi nama “ Jerry and David’s Guide to World Wide Web ” diganti menjadi Yahoo!, yang mana berasal dari kata “ Yet Another Hierarchical Officious Oracle ”. Filo dan Yang memilih kata tersebut karena mereka menyukai definisi umum dari kata-kata tersebut, yang mana berasal dari Gulliver’s Travels oleh Jonathan Swift: “ rude –kuat-, unsophisticated -sederhana-, dan uncouth –kasar-)
+Pada bulan April 1994 tersebut, bookmark yang tadinya diberi nama “ Jerry and David’s Guide to World Wide Web ” diganti menjadi Yahoo!, yang mana berasal dari kata “ Yet Another Hierarchical Officious Oracle ”. Filo dan Yang memilih kata tersebut karena mereka menyukai definisi umum dari kata-kata tersebut, yang mana berasal dari Gulliver’s Travels oleh Jonathan Swift: “ rude –kuat-, unsophisticated -sederhana-, dan uncouth –kasar-
 Domain yahoo.com dibuat pada tanggal 18 Januari 1995. Karena Yang dan Filo menyadari potensi besar yang dimiliki oleh website mereka ini, akhirnya pada tanggal 1 Maret 1995, Yahoo diresmikan sebagai badan hukum.
 Seperti kebanyakan mesin pencari pada web, Yahoo pun diversifikasi menjadi portal web. Pada akhir 1990-an, Yahoo!, MSN, Lycos, Excite, dan portal web lainnya mengalami perkembangan yang sangat pesat yang menyebabkan masing-masing portal web berlomba untuk memperluas jangkauan layanan mereka agar para pengguna internet lebih lama singgah pada portal web mereka. Cara yang mereka lakukan adalah dengan mengakuisisi perusahaan-perusahaan lain yang bisa menyediakan servis yang mereka inginkan.
 Pada bulan Juli 2012, Yahoo mendapatkan seorang CEO baru yang merupakan bekas salah satu petinggi saingan mereka, Google, Marissa Mayer.
@@ -52,8 +52,8 @@ Yahoo! Search BOSS adalah layanan yang memungkinkan pengembang untuk membangun a
 Yahoo! Meme merupakan layanan sosial beta, mirip dengan jejaring sosial populer Twitter dan Jaiku.
 ## Yahoo! Koprol
 Yahoo! Koprol merupakan jejaring sosial Indonesia berdasarkan lokasi seperti pada GPS tanpa adanya alat GPS.
-## Yahoo ! Answer
-Yahoo ! answer merupakan ajang tempat orang saling bertanya mengenai topik apa saja dan mendapatkan jawaban dengan cara berbagi fakta, pendapat dan pengalaman pribadi.
+## Yahoo! Answer
+Yahoo! answer merupakan ajang tempat orang saling bertanya mengenai topik apa saja dan mendapatkan jawaban dengan cara berbagi fakta, pendapat dan pengalaman pribadi.
 ## Layanan Yahoo yang ditutup
 - daftar lengkap di List of other Yahoo! closed and defucnt services
 ## Geocities
@@ -70,7 +70,7 @@ Layanan lainnya yang dihentikan oleh Yahoo, di antaranya adalah Farechase, My We
 ## Mendukung olahraga Sepak Bola
 Yahoo! juga berperan aktif di bidang olahraga sepak bola dengan menyelenggarakan Yahoo! OMG! Cup. Diadakan sama seperti dalam Piala Indonesia.
 ## Pustaka
-- Turkle, Sherry (1995). Life on The Screen: Identity in The Age of The Internet . New York: Touchstone.
-- Mirabito, M.A.M., & Morgenstern, B.L. (2004). New Communication Technology: Applications, Policy, and Impact, Fifth Edition . UK: Focal Press. (MM)
+- Turkle, Sherry (1995). Life on The Screen: Identity in The Age of The Internet. New York: Touchstone.
+- Mirabito, M.A.M., & Morgenstern, B.L. (2004). New Communication Technology: Applications, Policy, and Impact, Fifth Edition. UK: Focal Press. (MM)
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Yahoo!

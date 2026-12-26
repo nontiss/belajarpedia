@@ -2,7 +2,7 @@
 title: Pemerintah
 category: Pemerintahan
 summary: Pemerintah adalah sistem atau sekelompok orang yang memerintah suatu komunitas terorganisasi, umumnya sebuah negara.
-tags: pemerintahan, 1000 artikel penting wikipedia, pemerintah
+tags: pemerintah
 ---
 
 Pemerintah adalah sistem atau sekelompok orang yang memerintah suatu komunitas terorganisasi, umumnya sebuah negara.
@@ -29,12 +29,12 @@ Salah satu metode untuk mengelompokkan pemerintah adalah melalui cara orang memi
 ## Autokrasi
 Autokrasi adalah sistem pemerintahan yang kekuasaan tertingginya terkonsentrasi di tangan satu orang, yang keputusannya tidak tunduk pada batasan hukum eksternal atau mekanisme kontrol kerakyatan yang diatur (kecuali mungkin terhadap ancaman implisit dari kudeta atau pemberontakan massa).
 ## Aristokrasi
-Aristokrasi (dari bahasa Yunani ἀριστοκρατία aristokratía , dari ἄριστος aristos "unggul atau istimewa", dan κράτος kratos "kekuasaan") adalah suatu bentuk pemerintahan yang menempatkan kekuasaan di tangan kelas penguasa yang sedikit dan memiliki privilese atau hak istimewa.
+Aristokrasi (dari bahasa Yunani ἀριστοκρατία aristokratía, dari ἄριστος aristos "unggul atau istimewa", dan κράτος kratos "kekuasaan") adalah suatu bentuk pemerintahan yang menempatkan kekuasaan di tangan kelas penguasa yang sedikit dan memiliki privilese atau hak istimewa.
 Banyak monarki merupakan aristokrasi, meskipun dalam monarki konstitusional modern, raja hanya memiliki sedikit kekuasaan. Istilah aristokrasi juga bisa merujuk pada kelas non-tani, non-pelayan, dan non-kota dalam sistem feodal.
 ## Demokrasi
 Demokrasi adalah sistem pemerintahan yang warga negaranya menjalankan kekuasaan dengan memberikan suara. Dalam demokrasi langsung, warga negara secara keseluruhan membentuk badan pemerintahan dan memberikan suara langsung pada setiap masalah. Dalam demokrasi perwakilan, warga memilih perwakilan dari antara mereka sendiri. Perwakilan-perwakilan ini bertemu untuk membentuk badan pemerintahan, seperti badan legislatif. Dalam demokrasi konstitusional, kekuasaan mayoritas dijalankan dalam kerangka demokrasi perwakilan, tetapi konstitusi membatasi mayoritas dan melindungi minoritas, biasanya melalui penjaminan hak tertentu bagi semua individu, misalnya kebebasan berbicara atau kebebasan berserikat.
 ## Republik
-Republik adalah suatu bentuk pemerintahan dengan negara dianggap sebagai "urusan publik" (bahasa Latin: res publica ), bukan urusan pribadi atau milik para penguasa, yang pemerintah negaranya dipilih atau ditunjuk secara langsung atau tidak langsung alih-alih diwariskan. Rakyat, atau sebagian besar dari mereka, memiliki kendali tertinggi atas pemerintah dan jabatan negara dipilih atau ditunjuk oleh orang-orang terpilih. Definisi umum yang disederhanakan dari republik adalah pemerintahan yang kepala negaranya bukan seorang raja. Montesquieu menyatakan bahwa baik demokrasi (semua orang memiliki bagian dalam pemerintahan) maupun aristokrasi atau oligarki (hanya beberapa orang yang memerintah) sebagai bentuk pemerintahan republik.
+Republik adalah suatu bentuk pemerintahan dengan negara dianggap sebagai "urusan publik" (bahasa Latin: res publica), bukan urusan pribadi atau milik para penguasa, yang pemerintah negaranya dipilih atau ditunjuk secara langsung atau tidak langsung alih-alih diwariskan. Rakyat, atau sebagian besar dari mereka, memiliki kendali tertinggi atas pemerintah dan jabatan negara dipilih atau ditunjuk oleh orang-orang terpilih. Definisi umum yang disederhanakan dari republik adalah pemerintahan yang kepala negaranya bukan seorang raja. Montesquieu menyatakan bahwa baik demokrasi (semua orang memiliki bagian dalam pemerintahan) maupun aristokrasi atau oligarki (hanya beberapa orang yang memerintah) sebagai bentuk pemerintahan republik.
 Istilah lain yang digunakan untuk menggambarkan republik di antaranya republik demokratis, republik parlementer, republik semipresidensial, republik presidensial, republik federal, dan republik Islam.
 ## Federal
 Federalisme adalah konsep politik ketika sekelompok anggota diikat bersama oleh kovenan dengan kepala perwakilan sebagai pengatur. Istilah "federalisme" juga digunakan untuk menggambarkan sistem pemerintahan yang kedaulatannya secara konstitusional dibagi antara otoritas pemerintahan pusat dan unit politik konstituen, yang bisa disebut negara bagian, provinsi, atau lainnya. Federalisme adalah sistem yang didasarkan pada prinsip-prinsip dan institusi demokrasi yang kekuasaannya untuk memerintah dibagi antara pemerintah nasional dan pemerintah provinsi/negara bagian, sehingga menciptakan apa yang sering disebut federasi. Para pendukungnya sering disebut federalis.
@@ -43,6 +43,6 @@ Secara historis, sebagian besar sistem politik bermula dari ideologi sosial ekon
 ## Peta
 ## Catatan kaki
 ## Bacaan lanjutan
-- Krader, Lawrence (1968). Formation of the State , in Foundations of Modern Anthropology Series . Englewood Cliffs, NJ: Prentice-Hall. 118 pp.
+- Krader, Lawrence (1968). Formation of the State, in Foundations of Modern Anthropology Series. Englewood Cliffs, NJ: Prentice-Hall. 118 pp.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Pemerintah

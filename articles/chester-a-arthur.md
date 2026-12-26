@@ -1,11 +1,11 @@
 ---
 title: Chester A. Arthur
 category: Wakil Presiden Amerika Serikat
-summary: Chester Alan Arthur ( ) adalah seorang politikus Amerika yang menjabat sebagai Presiden Amerika Serikat yang ke-21, dengan masa jabatan dari tahun 1881 hingga tahun 1885.
-tags: wakil presiden amerika serikat, presiden amerika serikat, politikus partai republik (amerika serikat), chester, arthur
+summary: Chester Alan Arthur adalah seorang politikus Amerika yang menjabat sebagai Presiden Amerika Serikat yang ke-21, dengan masa jabatan dari tahun 1881 hingga tahun 1885.
+tags: presiden amerika serikat, politikus partai republik, chester, arthur
 ---
 
-Chester Alan Arthur ( ) adalah seorang politikus Amerika yang menjabat sebagai Presiden Amerika Serikat yang ke-21, dengan masa jabatan dari tahun 1881 hingga tahun 1885. Sebelumnya, ia adalah Wakil Presiden di bawah Presiden James Garfield. Ia diangkat sebagai presiden pada 19 September 1881 ketika James Garfield meninggal dunia hari itu akibat luka tembak. Ia adalah seorang anggota Partai Republik dan pengacara
+Chester Alan Arthur adalah seorang politikus Amerika yang menjabat sebagai Presiden Amerika Serikat yang ke-21, dengan masa jabatan dari tahun 1881 hingga tahun 1885. Sebelumnya, ia adalah Wakil Presiden di bawah Presiden James Garfield. Ia diangkat sebagai presiden pada 19 September 1881 ketika James Garfield meninggal dunia hari itu akibat luka tembak. Ia adalah seorang anggota Partai Republik dan pengacara
 ## Awal Karier
 Chester Arthur dilahirkan pada 5 Oktober 1829 di Fairfield, Vermont, AS. Sebelum ia menjabat menjadi Presiden, ia pernah menjadi guru, seorang pengacara yang sukses, penegak Partai Republik di negara bagian New York, pembentuk tentara rakyat di negara bagian New York (pada permulaan Perang Saudara Amerika), Kepala Bagian Perlengkapan (pengurus perlengkapan tentara untuk medan pertempuran), dan Kepala Jawatan Bea Cukai di New York (mengurus penarikan tiga-perempat dari seluruh uang cukai di New York yang diterima Pemerintah Federal) dan menjadi wakil presiden di bawah Presiden James Garfield.
 Presiden Chester Arthur sangat menentang perbudakan. Pada 1853, sewaktu ia menjalankan praktik hukum di New York, ia membela perkara seorang budak belian yang lari, dan mengatakan bahwa semua budak belian yang dibawa melalui negara bagian New York, sudah menjadi bebas dari perbudakan. Setelah itu, dua tahun kemudian, ia menang dalam sebuah perkara mengenai hak orang Negro dan ditetapkan undang-undang bahwa orang Negro di dalam trem, harus diperlakukan seperti orang kulit putih.

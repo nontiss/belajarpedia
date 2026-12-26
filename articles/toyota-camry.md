@@ -2,11 +2,11 @@
 title: Toyota Camry
 category: Kendaraan Toyota
 summary: Toyota Camry adalah mobil sedan kelas menengah atas yang diproduksi oleh Toyota, yang pasar utamanya adalah Amerika dan Australia. Camry meraih Mobil Terlaris di AS dari tahun 1997 sampai 2000, dan 2002 sampai 2020.
-tags: kendaraan toyota, sedan, toyota, camry
+tags: sedan, toyota, camry
 ---
 
 Toyota Camry adalah mobil sedan kelas menengah atas yang diproduksi oleh Toyota, yang pasar utamanya adalah Amerika dan Australia. Camry meraih Mobil Terlaris di AS dari tahun 1997 sampai 2000, dan 2002 sampai 2020. Camry juga dijual di Jepang, serta berbagai negara Asia, Timur Tengah, dan Amerika Latin. Di Eropa, Camry tidak begitu laku, dan sempat tidak dipasarkan lagi, tetapi sejak 2019, Camry generasi terkini mulai dipasarkan di Eropa.
-Pada mulanya Camry berawal dari Celica Camry yang merupakan versi mahal dari Toyota Carina . Mobil ini hanya dijual di Jepang dari tahun 1980 sampai 1982.
+Pada mulanya Camry berawal dari Celica Camry yang merupakan versi mahal dari Toyota Carina. Mobil ini hanya dijual di Jepang dari tahun 1980 sampai 1982.
 Sejak tahun 1998, Camry mulai memasuki pasar Indonesia untuk menggantikan posisi Toyota Corona Absolute yang sudah tidak diproduksi lagi.
 
 ## Generasi pertama (1982-1986)
@@ -19,20 +19,20 @@ Camry Jepang bermesin 1800 cc 4S, 2000 cc 3S, atau 2500 cc V6.
 Sedangkan Camry international bermesin 2200 cc 5S-FE, atau 3000 cc V6 1VZ-FE yang kemudian digantikan oleh 1MZ-FE.
 Untuk pasar Amerika, Camry hadir dalam variant DX, LE, LE V6, SE V6, XLE, dan XLE V6. Model yang paling laku adalah LE. Model SE yang sporty dilengkapi spoiler belakang, jok depan bucket, dan velg alloy yang berbeda dengan model XLE populasinya tidak banyak. Model SE yang menggunakan transmisi manual hanya dibuat pada tahun 1992-1993 lebih jarang lagi.
 Camry facelift untuk model tahun 1995 memiliki bumper depan, grille, dan lampu belakang yang berbeda, serta garnish belakang sewarna body.
-Di Jepang, Camry berbody lebar disebut Scepter .
-Pada tahun 1994 diluncurkan Camry Coupe 2 pintu, model ini diexport ke Jepang sebagai Scepter Coupe .
+Di Jepang, Camry berbody lebar disebut Scepter.
+Pada tahun 1994 diluncurkan Camry Coupe 2 pintu, model ini diexport ke Jepang sebagai Scepter Coupe.
 ## Generasi keempat khusus Jepang (1994-1998)
 Toyota Camry berbentuk kotak dengan platform V40 ini hanya dijual di pasar domestik Jepang, karena untuk pasar international, Toyota menjual Camry generasi ketiga yang berbody lebar yang sangat laris di Amerika Serikat dan Australia.
 Ini adalah generasi terakhir Camry berbody sempit yang serupa dengan Vista. Selanjutnya Vista adalah model khusus untuk pasar Jepang yang berbody lebih sempit tetapi lebih tinggi.
 ## Generasi keempat International (1996-2002)
 Mulai sekarang Camry Jepang sama dengan Camry international yang berbody lebar. Di Jepang disebut Camry Gracia dengan mesin 2200 cc 4 silinder dan 2500 cc V6. Model 4WD bermesin 2200 cc diberi kode SXV25.
 Untuk pasar international, Camry bermesin 5S-FE 2200 cc 4 silinder dan 1MZ-FE 3000 cc V6. Di Amerika, Camry tersedia dalam versi CE, LE, dan XLE. Berbasis LE, Camry Collector Edition dipasarkan untuk model tahun 2001.
-Camry di Australia dipasarkan dalam banyak type mulai dari CSi yang murah, CSX kelas menengah, Touring yang sporty, sampai Vienta yang mewah. Vienta kemudian digantikan oleh Azura . Model Station Wagon juga dijual.
+Camry di Australia dipasarkan dalam banyak type mulai dari CSi yang murah, CSX kelas menengah, Touring yang sporty, sampai Vienta yang mewah. Vienta kemudian digantikan oleh Azura. Model Station Wagon juga dijual.
 Di Indonesia, Camry generasi ini merupakan pengganti Toyota Corona Absolute pada segmen sedan kelas menengah atas. Setelah sempat tertunda peluncurannya karena krisis moneter, sedan ini akhirnya diluncurkan di Indonesia pada tahun 1999, tersedia dalam versi 2.2 GLX transmisi manual dan 3.0 V6 Grande transmisi otomatis. Awalnya, Camry generasi ini untuk pasar Indonesia diimpor dari Australia dari tahun 1999 hingga 2000, tetapi untuk versi facelift -nya yang beredar dari tahun 2001 hingga 2002 dirakit secara lokal di pabrik Toyota-Astra Motor di Karawang.
 ## Generasi kelima (2002-2006)
 Camry ini lebih besar dari model sebelumnya. Mesin 4 silinder baru 2400 cc 2AZ-FE dengan VVT-i, sedangkan mesin V6 tetap yang lama.
 Di Amerika, Camry kembali dengan model CE, LE, and XLE, ditambah
-sporty SE kembali diproduksi. Di Australia, Camry dipasarkan dalam model Altise, Ateva, Azura, dan model sporty Sportivo . Sedangkan di Indonesia, tipenya hanya dua, yaitu 2.4 G dan juga 3.0 V. Untuk pertama kalinya, Camry mulai generasi kelima ini untuk pasar Indonesia diimpor secara utuh (CBU) dari Thailand.
+sporty SE kembali diproduksi. Di Australia, Camry dipasarkan dalam model Altise, Ateva, Azura, dan model sporty Sportivo. Sedangkan di Indonesia, tipenya hanya dua, yaitu 2.4 G dan juga 3.0 V. Untuk pertama kalinya, Camry mulai generasi kelima ini untuk pasar Indonesia diimpor secara utuh (CBU) dari Thailand.
 Camry di Indonesia, Taiwan, dan beberapa negara Asia lain memiliki lampu depan dan grille yang lebih besar dari model di Amerika, Jepang, Australia, dan Eropa. Generasi ini adalah Camry terakhir di Eropa sampai generasi kedelapan mulai dipasarkan pada tahun 2019.
 ## Generasi keenam (2006-2011)
 Camry semakin besar dan mewah. Mesin 2400 cc tetap tersedia, ditambah dengan mesin baru 2GR-FE 3500 cc V6 Dual VVT-i, serta mesin 2400 cc dengan Hybrid.

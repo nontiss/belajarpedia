@@ -2,7 +2,7 @@
 title: Galungan
 category: Hari raya di Indonesia
 summary: Hari raya Galungan dirayakan oleh umat Hindu Bali setiap 210 hari sekali, dengan menggunakan perhitungan kalender Bali yaitu pada hari Budha Kliwon Dungulan (Rabu Kliwon wuku Dungulan).
-tags: hari raya di indonesia, hari raya hindu, galungan
+tags: hari raya hindu, galungan
 ---
 
 Hari raya Galungan dirayakan oleh umat Hindu Bali setiap 210 hari sekali, dengan menggunakan perhitungan kalender Bali yaitu pada hari Budha Kliwon Dungulan (Rabu Kliwon wuku Dungulan). Perayaan Galungan adalah perayaan hari kemenangan Dharma (kebenaran) melawan Adharma (kejahatan).
@@ -14,12 +14,12 @@ Dalam cerita Belief Hindu Bali dikisahkan bahwa di Pulau Bali terdapat raksasa y
 Diceritakan bahwa Ida Bhatara Indra sudah berada di sebuah tempat yang memiliki tingkat kemiringan yang cukup terjal, disanalah beliau berhasil menjumpai Mayadenawa. Ida Bhatara Indra mengatakan kepada Mayadenawa bahwa tindakannya salah dan tidak patut untuk dilakukan. Namun Mayadenawa sangat angkuh dan sombong, bahkan dia mulai melawan. Karena melawan maka Ide Bhatara Indra pun bergegas menyerang Mayadenawa, karena kehebatan dan kesaktian yang dimiliki oleh Ide Bhatara Indra maka Mayadenawa kewalaham dibuatnya. Lalu ia berlari berusaha menjauhi Ida Bhatara Indra.
 ## Rangkaian Hari Raya Galungan
 ## Tumpek Wariga
-Saniscara (Sabtu) Kliwon wuku Wariga disebut Tumpek Wariga, atau Tumpek Bubuh, atau Tumpek Pengatag, atau Tumpek Pengarah jatuh 25 hari sebelum Galungan. Pada hari Tumpek Wariga yang dipuja adalah Sang Hyang Sangkara yang merupakan manifestasi Ida Sang Hyang Widhi Wasa dalam tugas beliau sebagai pencipta dan pelindung segala tumbuh-tumbuhan yang ada di dunia. Adapun tradisi masyarakat untuk merayakannya adalah dengan menghaturkan banten (sesaji) yang berupa bubur sumsum ( bubuh ) yang berwarna seperti:
+Saniscara (Sabtu) Kliwon wuku Wariga disebut Tumpek Wariga, atau Tumpek Bubuh, atau Tumpek Pengatag, atau Tumpek Pengarah jatuh 25 hari sebelum Galungan. Pada hari Tumpek Wariga yang dipuja adalah Sang Hyang Sangkara yang merupakan manifestasi Ida Sang Hyang Widhi Wasa dalam tugas beliau sebagai pencipta dan pelindung segala tumbuh-tumbuhan yang ada di dunia. Adapun tradisi masyarakat untuk merayakannya adalah dengan menghaturkan banten (sesaji) yang berupa bubur sumsum (bubuh) yang berwarna seperti:
 - Bubuh putih untuk umbi-umbian
 - Bubuh bang untuk padang-padangan
 - Bubuh gadang untuk bangsa pohon yang berkembang biak secara generatif
 - Bubuh kuning untuk bangsa pohon yang berkembang biak secara vegetatif
-Pada hari Tumpek Wariga ini semua pepohonan akan disirati tirta wangsuh pada/air suci yang dimohonkan di sebuah Pura/Merajan dan diberi banten berupa bubur disertai canang pesucian , sesayut tanem tuwuh dan diisi sasat . Setelah selesai, kemudian pemilik pohon akan menggetok atau mengelus batang pohon sambil berucap sendiri (bermonolog): “Dadong-Dadong I Pekak anak kija
+Pada hari Tumpek Wariga ini semua pepohonan akan disirati tirta wangsuh pada/air suci yang dimohonkan di sebuah Pura/Merajan dan diberi banten berupa bubur disertai canang pesucian, sesayut tanem tuwuh dan diisi sasat. Setelah selesai, kemudian pemilik pohon akan menggetok atau mengelus batang pohon sambil berucap sendiri (bermonolog): “Dadong-Dadong I Pekak anak kija
 I Pekak ye gelem
 I Pekak gelem apa dong?
 I Pekak gelem nged
@@ -36,8 +36,8 @@ Penyajan berasal dari kata Saja yang dalam bahasa Bali artinya benar, serius. Ha
 ## Hari Penampahan
 Hari Penampahan jatuh sehari sebelum Galungan, tepatnya pada hari Selasa Wage wuku Dungulan. Penampahan atau Penampan mempunyai arti Nampa yang berarti 'Menyambut'. Pada hari ini umat akan disibukkan dengan pembuatan penjor sebagai ungkapan syukur kehadapan Tuhan Yang Maha Esa atas segala anugrah yang diterima selama ini, penjor ini dibuat dari batang bambu melengkung yang diisi hiasan sedemikian rupa. Selain membuat penjor umat juga menyembelih babi yang dagingnya akan digunakan sebagai pelengkap upacara, penyembelihan babi ini juga mengandung makna simbolis membunuh semua nafsu kebinatangan yang ada dalam diri manusia. Kepercayaan masyarakat Bali pada umumnya, pada hari Penampahan ini para leluhur akan mendatangi sanak keturunannya yang ada di dunia, karena itulah masyarakat juga membuat suguhan khusus yang terdiri atas nasi, lauk-pauk, jajanan, buah, kopi, air, lekesan (daun sirih dan pinang) atau rokok yang ditujukkan kepada leluhur yang "menyinggahi" mereka di rumahnya masing-masing.
 ## Hari Raya Galungan
-Pagi hari umat telah memulai upacara untuk Galungan ini. Dimulai dari persembahyangan di rumah masing-masing hingga ke Pura sekitar lingkungan. Tradisi yang kerap kita jumpai pada Galungan adalah Tradisi “ Mudik” , umat yang berasal dari daerah lain, seperti perantauan akan menyempatkan diri untuk sembahyang ke daerah kelahirannya masing-masing.
-Bagi umat yang memiliki anggota keluarga yang masih berstatus [ Makingsan di Pertiwi] (mapendem/dikubur), maka umat tersebut wajib untuk membawakan banten ke kuburan dengan istilah Mamunjung ka Setra , banten tersebut terdiri atas punjung seperti telah disebutkan di atas, disertai tigasan/kain saperadeg (seadanya) dan air kumkuman (air bunga).
+Pagi hari umat telah memulai upacara untuk Galungan ini. Dimulai dari persembahyangan di rumah masing-masing hingga ke Pura sekitar lingkungan. Tradisi yang kerap kita jumpai pada Galungan adalah Tradisi “ Mudik”, umat yang berasal dari daerah lain, seperti perantauan akan menyempatkan diri untuk sembahyang ke daerah kelahirannya masing-masing.
+Bagi umat yang memiliki anggota keluarga yang masih berstatus [ Makingsan di Pertiwi] (mapendem/dikubur), maka umat tersebut wajib untuk membawakan banten ke kuburan dengan istilah Mamunjung ka Setra, banten tersebut terdiri atas punjung seperti telah disebutkan di atas, disertai tigasan/kain saperadeg (seadanya) dan air kumkuman (air bunga).
 ## Hari Umanis Galungan
 Pada umanis Galungan, umat akan melaksanakan persembahyangan dan dilanjutkan dengan Dharma Santi dan saling mengunjungi sanak saudara atau tempat rekreasi.
 Anak-anak akan melakukan tradisi ngelawang pada hari ini. Ngelawang adalah sebuah

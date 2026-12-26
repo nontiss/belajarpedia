@@ -2,7 +2,7 @@
 title: Morgan Stanley
 category: Bank di Amerika Serikat
 summary: Morgan Stanley adalah sebuah perusahaan bank investasi dan jasa keuangan multinasional asal Amerika yang berkantor pusat di Morgan Stanley Building di Broadway no. 1585, Midtown Manhattan, New York City.
-tags: bank di amerika serikat, perusahaan amerika serikat, bank investasi, morgan, stanley
+tags: perusahaan amerika serikat, bank investasi, morgan, stanley
 ---
 
 Morgan Stanley adalah sebuah perusahaan bank investasi dan jasa keuangan multinasional asal Amerika yang berkantor pusat di Morgan Stanley Building di Broadway no. 1585, Midtown Manhattan, New York City. Dengan kantor di lebih dari 42 negara dan lebih dari 60.000 pegawai, klien Morgan Stanley meliputi perusahaan lain, pemerintah, institusi, dan individu.
@@ -17,6 +17,6 @@ Pada tanggal 5 Februari 1997, perusahaan ini bergabung dengan Dean Witter Discov
 Pada tahun 2003, NewYork–Presbyterian Hospital meresmikan nama Morgan Stanley Children's Hospital, sebagai penghargaan atas kontribusi Morgan Stanley dalam pembangunan rumah sakit anak di lingkungan NewYork–Presbyterian Hospital. Kontribusi tersebut dimulai pada masa kepemimpinan CEO Philip J. Purcell dan selesai di masa kepemimpinan John Mack. Para pegawai Morgan Stanley telah terlibat di rumah sakit tersebut sejak dekade 1990-an dan berdonasi secara pribadi untuk pembangunan gedung ramah anak yang akhirnya dibuka pada bulan November 2003.
 Perusahaan ini kemudian mengalami krisis manajemen mulai bulan Maret 2005 dan menyebabkan sejumlah pegawainya keluar. Purcell pun mengundurkan diri dari jabatan CEO Morgan Stanley pada bulan Juni 2005, saat sejumlah mantan mitra Morgan Stanley mengadakan kampanye yang mengancam merusak perusahaan ini dan mempertanyakan kebijakannya yang menolak untuk meningkatkan leverage, meningkatkan risiko, dan masuk ke bisnis hipotek subprima, serta melakukan akuisisi besar. Strategi yang akhirnya membuat Morgan Stanley harus mengurangi asetnya secara besar-besaran akibat krisis hipotek subprima pada tahun 2007.
 ## Bacaan lebih lanjut
-- Patricia Beard (2008). Blue Blood and Mutiny: The Fight for the Soul of Morgan Stanley .
+- Patricia Beard (2008). Blue Blood and Mutiny: The Fight for the Soul of Morgan Stanley.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Morgan_Stanley

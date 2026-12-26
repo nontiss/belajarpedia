@@ -1,17 +1,17 @@
 ---
 title: Zina
 category: Fikih
-summary: Zina ( ) (bentuk tidak baku: zinah ) adalah perbuatan persetubuhan antara laki-laki dan perempuan yang tidak terikat pernikahan atau perkawinan.
-tags: fikih, hukum islam, hukum agama
+summary: Zina (bentuk tidak baku: zinah) adalah perbuatan persetubuhan antara laki-laki dan perempuan yang tidak terikat pernikahan atau perkawinan.
+tags: hukum islam, hukum agama
 ---
 
-Zina ( ) (bentuk tidak baku: zinah ) adalah perbuatan persetubuhan antara laki-laki dan perempuan yang tidak terikat pernikahan atau perkawinan. Secara umum, zina bukan hanya di saat manusia telah melakukan hubungan seksual, tetapi segala aktivitas-aktivitas seksual yang dapat merusak kehormatan manusia termasuk dikategorikan zina.
+Zina (bentuk tidak baku: zinah) adalah perbuatan persetubuhan antara laki-laki dan perempuan yang tidak terikat pernikahan atau perkawinan. Secara umum, zina bukan hanya di saat manusia telah melakukan hubungan seksual, tetapi segala aktivitas-aktivitas seksual yang dapat merusak kehormatan manusia termasuk dikategorikan zina.
 ## Zina menurut pandangan agama
 ## Buddha
-Sila ketiga dalam Pancasila Buddhis dapat diterjemahkan sebagai "menghindari perilaku yang salah dalam kesenangan indrawi, perbuatan seksual yang salah", terkadang diterjemahkan sebagai " zina ", meskipun dengan definisi yang tidak memasukkan fornikasi (hubungan seksual di luar nikah) sebagai faktor pelanggarannya. Sila ini terdiri dari kata kāmesu yang berarti "kesenangan indriawi, nafsu seksual" yang merujuk pada "perbuatan cabul ( methunasamācāra )"; dan micchācāra yang berarti "perilaku salah, keliru" yang merujuk pada "perilaku yang amat dicela, dicemooh orang" ( ekantanindita lāmakācāra ).
-Empat faktor ( cattāro sambhāra ) untuk pelanggaran sila ini:
+Sila ketiga dalam Pancasila Buddhis dapat diterjemahkan sebagai "menghindari perilaku yang salah dalam kesenangan indrawi, perbuatan seksual yang salah", terkadang diterjemahkan sebagai " zina ", meskipun dengan definisi yang tidak memasukkan fornikasi (hubungan seksual di luar nikah) sebagai faktor pelanggarannya. Sila ini terdiri dari kata kāmesu yang berarti "kesenangan indriawi, nafsu seksual" yang merujuk pada "perbuatan cabul (methunasamācāra)"; dan micchācāra yang berarti "perilaku salah, keliru" yang merujuk pada "perilaku yang amat dicela, dicemooh orang" (ekantanindita lāmakācāra).
+Empat faktor (cattāro sambhāra) untuk pelanggaran sila ini:
 ## Islam
-Dalam agama Islam, pelaku perzinaan dibedakan menjadi dua, yaitu pezina muhsan dan ghairu muhsan . Pezina muhshan adalah pezina yang sudah memiliki pasangan sah atau sudah menikah (perselingkuhan), sedangkan pezina ghairu muhsan adalah pelaku yang belum pernah menikah dan tidak memiliki pasangan sah (fornikasi).
+Dalam agama Islam, pelaku perzinaan dibedakan menjadi dua, yaitu pezina muhsan dan ghairu muhsan. Pezina muhshan adalah pezina yang sudah memiliki pasangan sah atau sudah menikah (perselingkuhan), sedangkan pezina ghairu muhsan adalah pelaku yang belum pernah menikah dan tidak memiliki pasangan sah (fornikasi).
 Diriwayatkan dalam hadis:
 Berdasarkan hukum Islam, perzinaan termasuk salah satu dosa besar. Dalam agama Islam, aktivitas-aktivitas seksual oleh lelaki/perempuan yang telah menikah dengan lelaki/perempuan yang bukan suami/istri sahnya, termasuk perzinaan. Dalam Alquran, dikatakan bahwa semua orang Muslim percaya bahwa berzina adalah dosa besar dan dilarang oleh Allah.
 Tentang perzinaan dalam Alquran disebutkan di dalam ayat-ayat:
@@ -44,7 +44,7 @@ Dalam KUHP Bangladesh 1860 yang mewarisi KUHP Inggris tidak mengkriminalisasikan
 ## Indonesia
 Dalam Pasal 284 Kitab Undang-Undang Hukum Pidana Indonesia dijelaskan bahwa yang terancam pidana jika yang melakukan zina adalah salah seorang dari wanita atau pria atau kedua-duanya dalam status sudah kawin. Hukum di Indonesia tidak memandang perbuatan zina ketika pelakunya adalah pria dan wanita yang sama-sama berstatus belum kawin. Hukum di Indonesia memandang suatu perbuatan zina jika dilakukan dengan sukarela (suka sama suka) maka pelaku tidak perlu dikenakan hukuman. Hal ini didasarkan pada alasan bahwa tidak ada pihak yang dirugikan dan hanya menyinggung hubungan individu tanpa menyinggung hubungan masyarakat. Dengan demikian, perbuatan zina menurut hukum di Indonesia baru dianggap sebagai suatu tindak pidana dan dapat dijatuhkan hukuman ketika hal itu melanggar kehormatan perkawinan.
 Hal ini berarti, selain dari itu dalam hukum di Indonesia tidak dianggap sebagai zina, kecuali terjadi pemerkosaan atau pelanggaran kehormatan. Di saat hal ini diancam dalam KUHP dalam bab XIV kejahatan terhadap kesusilaan, Pasal 284-289 KUHP yang berisikan:
-- Ada izin ( consent ) dari wanita yang disetubuhi.
+- Ada izin (consent) dari wanita yang disetubuhi.
 - Wanita tersebut tidak sedang terikat perkawinan dengan laki-laki lain.
 - Wanita tersebut telah cukup umur secara hukum.
 - Wanita tersebut dalam keadaan sehat akalnya, tidak pingsan, dan mampu membuat keputusan.
@@ -52,7 +52,7 @@ Jika hubungan persetubuhan/sanggama termasuk dalam kriteria di atas, maka pelaku
 ## Amerika Serikat
 Di Amerika Serikat, hukum yang berlaku berbeda-beda tergantung perundang-undangan yang berlaku pada setiap negara bagian. Di Pennsylvania, seorang pelaku zina dapat dijatuhi hukuman selama 2 tahun atau 18 bulan perawatan mental. Di Maryland, perzinaan dikenakan denda sebesar $10. Namun, walaupun begitu, sekarang perzinaan tidak dianggap ilegal bagi orang-orang yang tidak menjaga kehormatan di Amerika Serikat.
 ## Kanada
-Hukum di Kanada menggolongkan perzinaan ke dalam Divorce Act of Canada .
+Hukum di Kanada menggolongkan perzinaan ke dalam Divorce Act of Canada.
 ## India
 Berdasarkan hukum di India, berzina berarti hubungan seksual antara seorang pria dan wanita tanpa sepengetahuan dan izin dari suaminya. Si lelaki dapat dijatuhi hukuman selama 5 tahun (walaupun jika dirinya masih bujang), sedangkan si wanita tidak dapat dipenjarakan/dihukum.
 ## Australia

@@ -1,11 +1,11 @@
 ---
 title: Tim nasional sepak bola Vietnam
 category: Tim nasional sepak bola Vietnam
-summary: Tim nasional sepak bola Vietnam ( ) adalah tim nasional yang mewakili Vietnam dalam sepak bola internasional senior pria.
-tags: tim nasional sepak bola vietnam, tim nasional sepak bola asia, tim nasional olahraga vietnam, nasional, sepak
+summary: Tim nasional sepak bola Vietnam adalah tim nasional yang mewakili Vietnam dalam sepak bola internasional senior pria.
+tags: tim nasional sepak bola asia, tim nasional olahraga vietnam, nasional, sepak
 ---
 
-Tim nasional sepak bola Vietnam ( ) adalah tim nasional yang mewakili Vietnam dalam sepak bola internasional senior pria. Tim ini dikendalikan oleh Federasi Sepak Bola Vietnam, yang merupakan anggota FIFA dan juga anggota Konfederasi Sepak Bola Asia.
+Tim nasional sepak bola Vietnam adalah tim nasional yang mewakili Vietnam dalam sepak bola internasional senior pria. Tim ini dikendalikan oleh Federasi Sepak Bola Vietnam, yang merupakan anggota FIFA dan juga anggota Konfederasi Sepak Bola Asia.
 Vietnam mengenal dunia olahraga dari Prancis pada abad ke-19. Tetapi, karena berbagai konflik yang terjadi sepanjang abad ke-20, perkembangan sepak bola di Vietnam sangat terhambat pada masa tersebut. Ketika Vietnam terpecah menjadi Vietnam Utara dan Vietnam Selatan, terdapat dua tim nasional yang dikendalikan oleh dua organisasi yang berbeda. Tim nasional tidak begitu aktif, dan relatif hanya bertanding melawan sesama negara komunis lainnya pada rentang tahun 1956 hingga 1966. Sementara itu, lolos ke putaran final dua edisi pertama Piala Asia AFC, dan meraih juara keempat dalam kedua edisi tersebut. Vietnam Selatan memainkan pertandingan terakhir mereka pada tahun 1975. Setelah kedua negara bersatu pada tahun 1976, badan pengatur yang terpisah itu digabungkan dan diubah namanya menjadi Federasi Sepak Bola Vietnam.
 Sejak tahun 1990-an, Vietnam telah masuk kembali dalam sepak bola global, dan sepak bola menjadi bagian integral dari masyarakat Vietnam, dan menjadi kekuasaan lunak yang mampu melawan stigma negatif negara tersebut pasca Perang Vietnam dan beberapa konflik internasional lainnya. Hal ini membuat tim nasional Vietnam menjadi bagian dari nasionalisme Vietnam, sehingga mendapat dukungan dari berbagai penjuru negara. Pendukung Vietnam disebut sebagai salah satu penggemar yang paling bersemangat, yang dikenal dengan perayaan besar untuk keberhasilan tim, baik untuk tim senior maupun tim kategori umur.
 Vietnam belum pernah tampil dalam Piala Dunia FIFA. Pada tingkat regional, Vietnam telah empat kali tampil dalam Piala Asia AFC, yakni pada tahun 1956 dan 1960 saat mereka masih bernama Vietnam Selatan, serta pada tahun 2007 dan 2019, di mana dalam dua edisi tersebut mereka mampu mencapai babak perempat final. Pada tingkat Asia Tenggara, Vietnam telah berhasil menjadi juara dalam dua edisi Kejuaraan AFF, yakni pada tahun 2008 dan 2018.

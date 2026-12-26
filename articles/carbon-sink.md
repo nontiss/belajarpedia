@@ -2,14 +2,14 @@
 title: Carbon sink
 category: Carbon dioxide
 summary: A carbon sink is a natural or artificial carbon sequestration process that "removes a greenhouse gas, an aerosol or a precursor of a greenhouse gas from the atmosphere". Soil is an important carbon storage medium.
-tags: carbon dioxide, carbon dioxide removal, photosynthesis, carbon
+tags: carbon dioxide removal, photosynthesis, carbon
 ---
 
 A carbon sink is a natural or artificial carbon sequestration process that "removes a greenhouse gas, an aerosol or a precursor of a greenhouse gas from the atmosphere". Soil is an important carbon storage medium. Much of the organic carbon retained in the soil of agricultural areas has been depleted due to intensive farming. Blue carbon designates carbon that is fixed via certain marine ecosystems. Coastal blue carbon includes mangroves, salt marshes and seagrasses. These make up a majority of ocean plant life and store large quantities of carbon. Deep blue carbon is located in international waters and includes carbon contained in "continental shelf waters, deep-sea waters and the sea floor beneath them".
 For climate change mitigation purposes, the maintenance and enhancement of natural carbon sinks, mainly soils and forests, is important. In the past, human practices like deforestation and industrial agriculture have depleted natural carbon sinks. This kind of land use change has been one of the causes of climate change.
 ## Definition
 In the context of climate change and in particular mitigation, a sink is defined as "Any process, activity or mechanism which removes a greenhouse gas, an aerosol or a precursor of a greenhouse gas from the atmosphere".
-In the case of non- greenhouse gases, sinks need not store the gas. Instead they can break it down into substances that have a reduced effect on global warming. For example, nitrous oxide can be reduced to harmless N 2 .
+In the case of non- greenhouse gases, sinks need not store the gas. Instead they can break it down into substances that have a reduced effect on global warming. For example, nitrous oxide can be reduced to harmless N 2.
 Related terms are "carbon pool, reservoir, sequestration, source and uptake". A carbon pool is all the places where carbon can be stored (for example the atmosphere, oceans, soil, plants, and fossil fuels).
 - Photosynthesis by terrestrial plants with grass and trees allows them to serve as carbon sinks during growing seasons.
 - Absorption of carbon dioxide by the oceans via solubility and biological pumps.

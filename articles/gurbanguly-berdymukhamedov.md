@@ -1,11 +1,11 @@
 ---
 title: Gurbanguly Berdymukhamedov
 category: Kelahiran 1957
-summary: Gurbanguly Mälikgulyýeviç Berdimuhammedow (sering dirujuk dalam media Barat dengan namanya dalam versi bahasa Rusia: Гурбангулы Мяликгулыевич Бердымухаммедов ; Gurbanguly Myalikgulyyevich Berdymukhamedov , lahir 29 Juni 1957) adalah Preside
-tags: kelahiran 1957, politikus turkmenistan, dokter gigi, gurbanguly, berdymukhamedov
+summary: Gurbanguly Mälikgulyýeviç Berdimuhammedow (sering dirujuk dalam media Barat dengan namanya dalam versi bahasa Rusia: Гурбангулы Мяликгулыевич Бердымухаммедов; Gurbanguly Myalikgulyyevich Berdymukhamedov, lahir 29 Juni 1957) adalah Preside
+tags: politikus turkmenistan, dokter gigi, gurbanguly, berdymukhamedov
 ---
 
-Gurbanguly Mälikgulyýeviç Berdimuhammedow (sering dirujuk dalam media Barat dengan namanya dalam versi bahasa Rusia: Гурбангулы Мяликгулыевич Бердымухаммедов ; Gurbanguly Myalikgulyyevich Berdymukhamedov , lahir 29 Juni 1957) adalah Presiden Turkmenistan sejak tahun 2007 hingga 2022. Di bawah pemerintahan Saparmurat Niyazov, ia menjadi Menteri Kesehatan dan Industri Medis pada 1997 dan juga Wakil Perdana Menteri pada 2001. Sebelumnya ia bekerja sebagai dokter gigi.
+Gurbanguly Mälikgulyýeviç Berdimuhammedow (sering dirujuk dalam media Barat dengan namanya dalam versi bahasa Rusia: Гурбангулы Мяликгулыевич Бердымухаммедов; Gurbanguly Myalikgulyyevich Berdymukhamedov, lahir 29 Juni 1957) adalah Presiden Turkmenistan sejak tahun 2007 hingga 2022. Di bawah pemerintahan Saparmurat Niyazov, ia menjadi Menteri Kesehatan dan Industri Medis pada 1997 dan juga Wakil Perdana Menteri pada 2001. Sebelumnya ia bekerja sebagai dokter gigi.
 Pada 14 Februari 2007, Berdimuhammedow dinyatakan sebagai pemenang pemilihan umum presiden yang diadakan pada 11 Februari. Ia dilantik dengan segera. Radio Free Europe menyebut pemilihan umum ini “tidak adil dan tidak jujur”, sementara itu International Crisis Group menyebutnya sebagai "penipuan terang-terangan ".
 ## Biografi
 Berdimuhammedow dilahirkan di Babarab yang kini menjadi Gökdepe etrap (distrik) dari Provinsi Ahal. Ia lulus dari Institut Kedokteran Negeri Turkmen dan mengembangkan kariernya dalam kedokteran gigi. Pada 1992 ia menjadi dosen di Fak. Kedokteran Gigi dari Institut Kedokteran itu.

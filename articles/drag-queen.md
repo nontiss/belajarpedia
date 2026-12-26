@@ -2,7 +2,7 @@
 title: Drag queen
 category: Drag queens
 summary: A drag queen is a person, usually male, who uses drag clothing and makeup to imitate and often exaggerate female gender signifiers and gender roles for entertainment purposes.
-tags: drag queens, drag (entertainment), female impersonators, queen
+tags: drag, female impersonators, queen
 ---
 
 A drag queen is a person, usually male, who uses drag clothing and makeup to imitate and often exaggerate female gender signifiers and gender roles for entertainment purposes. Historically, drag queens have usually been gay men and have been a part of gay culture.
@@ -21,12 +21,12 @@ Female impersonation has been and continues to be illegal in some places, which 
 The meaning of the term drag queen has changed across time. The term first emerged in New York City in the 1950s, and initially had two meanings. The first meaning referred to an amateur performer who did not make a living in drag but may have participated in amateur public performances such as those held at a drag ball or a drag pageant. This was meant to draw a line differentiating amateurs performing in drag for fun from professional female impersonators who made a living performing in drag.
 In 1971, an article in Lee Brewster's Drag Queens magazine described a drag queen as a "homosexual transvestite" who is hyperfeminine, flamboyant, and militant. Drag queens were further described as having an attitude of superiority, and commonly courted by heterosexual men who would "not ordinarily participate in homosexual relationships".
 In the 1970s, drag queen was continually defined as a "homosexual transvestite". Drag was parsed as changing one's clothes to those of a different sex, while queen was said to refer to a homosexual man. In a 2018 article, Psychology Today stated that drag queens are "most typically gay cisgender men (though there are many drag queens of varying sexual orientations and gender identities)".
-Examples of trans-feminine drag queens, sometimes called trans queens , include Monica Beverly Hillz
+Examples of trans-feminine drag queens, sometimes called trans queens, include Monica Beverly Hillz
 Drag queens' counterparts are drag kings: performers, usually women, who dress in exaggeratedly masculine clothing. Examples of drag kings include Landon Cider. Trans men who dress like drag kings are sometimes termed trans kings.
 ## Alternative terms
 Some drag queens may prefer to be referred to as "she" while in drag and desire to stay completely in character. Other drag performers are indifferent to which pronoun is used to refer to them. RuPaul has said, "You can call me he. You can call me she. You can call me Regis and Kathie Lee; I don't care! Just so long as you call me."
 Drag queens are sometimes called transvestites, although that term also has many other connotations than the term drag queen and is not much favored by many drag queens themselves. The term tranny, an abbreviation of the term transvestite, has been adopted by some drag performers, notably RuPaul, and the gay male community in the United States, but it is considered offensive to most transgender and transsexual people.
-Many drag performers refer to themselves as drag artists, as opposed to drag queens, as some contemporary forms of drag have become nonbinary. In Brazil, androgynous drag performers are sometimes called drag queer , as a form of gender neutrality.
+Many drag performers refer to themselves as drag artists, as opposed to drag queens, as some contemporary forms of drag have become nonbinary. In Brazil, androgynous drag performers are sometimes called drag queer, as a form of gender neutrality.
 Among drag queens and their contacts today, there is an ongoing debate about whether transgender drag queens are actually considered "drag queens". Some argue that, because a drag queen is defined as a man portraying a woman, transgender women cannot be drag queens. Drag kings are women who assume a masculine aesthetic, but this is not always the case, because there are also biokings, bioqueens, and AFAB queens, which are people who perform their own biological sex through a heightened or exaggerated gender presentation.
 ## History of drag
 ## Canada

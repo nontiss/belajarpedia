@@ -2,14 +2,14 @@
 title: QinetiQ Zephyr
 category: Pesawat
 summary: Zephyr adalah sebuah pesawat tanpa awak buatan QinetiQ yang telah memecahkan rekor dunia karena mampu terbang nonstop 54 jam.
-tags: pesawat, pesawat terbang eksperimental, pesawat terbang bertenaga surya, qinetiq, zephyr
+tags: pesawat terbang eksperimental, pesawat terbang bertenaga surya, qinetiq, zephyr
 ---
 
 Zephyr adalah sebuah pesawat tanpa awak buatan QinetiQ yang telah memecahkan rekor dunia karena mampu terbang nonstop 54 jam. Rekor ini mengungguli rekor terdahulu yaitu rekor pesawat tanpa awak Global Hawk buatan Norhrop Grupman pada maret 2001 yang mampu terbang selama 30 jam 24 menit.
 Pesawat Zephyr ini terlihat tipis dan rapuh. Namun pesawat tersebut dapat membubung tinggi 25 mil (40 km) ke lapisan stratosfer, lapisan kedua dari 7 lapisan atmosfer, di atas troposfir.
 Pesawat yang dibuat oleh QinetiQ, perusahaan komersial milik Kementrian Pertahanan Inggris ini, akan menjadi pesawat bermesin yang terbang paling tinggi untuk pesawat bukan roket sepanjang sejarah penerbangan. Dengan ketinggian 132.000 kaki (40 km), pesawat tanpa awak ini akan lebih dari 2 kali ketinggian terbang Concorde yang menjelajah pada ketinggian 60.000 kaki (18 km), dan empat kali lebih tinggi dari pesawat terbang komersial biasa. Saingannya, hanyalah roket eksperimental dan space shuttle (pesawat ulang alik) yang terbang lebih tinggi.
 ## Zhephyr sebagai Satelit Orbit Rendah
-Para ilmuwan yakin pesawat tenaga surya ini akan dapat menumbuhkan industri baru dan menjadi alternatif lebih murah untuk menggantikan fungsi satelit orbit rendah ( Low Earth Orbit Satellite ).
+Para ilmuwan yakin pesawat tenaga surya ini akan dapat menumbuhkan industri baru dan menjadi alternatif lebih murah untuk menggantikan fungsi satelit orbit rendah (Low Earth Orbit Satellite).
 Rahasia Pesawat canggih Zephyr ada pada sistem tenaganya yang amat efisien, yaitu pada siang hari pesawat canggih ini terbang mengandalkan tenaga matahari yang diambil dari panel surya setipis kertas buatan United Solar Ovonic, dan malam harinya, ada baterai isi ulang sulfur-lithium bikinan Sion Power, yang mendapatkan setruman dari panel surya di siang hari tadi. Ditambah lagi dengan sistem otopilot penghemat energi buatan kinetik yang hemat energi.
 Pesawat ini dapat diprogram untuk terbang memutari suatu tempat tertentu di bumi dengan membawa peralatan komunikasi yang dapat menggantikan pekerjaan yang diemban oleh satelit yang memerlukan biaya besar. Sekelompok pesawat yang beroperasi bersama-sama akan memungkinkan berfungsinya suatu jaringan komunikasi dengan cakupan global untuk keperluan telepon bergerak. Pesawat ini juga mampu tinggal diudara selama berbulan-bulan bahkan bertahun-tahun, dengan biaya jauh lebih kecil.
 Pesawat Zephyr dapat digerakkan dengan pengendali di darat yang memungkinkan untuk digunakan sebagai penyedia layanan telepon bergerak dengan cakupan luas untuk membantu para pekerja penyelamat. Misalnya, jika terjadi bencana alam pada daerah terisolasi. Selain itu juga dapat digunakan untuk sistem komunikasi bergerak bagi kepentingan militer dimanapun daerah operasinya di seluruh dunia.

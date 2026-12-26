@@ -1,11 +1,11 @@
 ---
 title: Bahasa Gaelik Skotlandia
 category: Bahasa Gaelik Skotlandia
-summary: Bahasa Gaelik Skotlandia ( Gàidhlig ) adalah suatu bahasa Kelt yang dituturkan sekitar 60.000 jiwa di Skotlandia, terutama di Highlands (a' Ghaidhealtachd) dan di Western Isles (Na h-Eileanan an Iar), tetapi juga di Glasgow (Glaschu), Edinb
-tags: bahasa gaelik skotlandia, rumpun bahasa goidelik, bahasa di britania raya, bahasa, gaelik
+summary: Bahasa Gaelik Skotlandia (Gàidhlig) adalah suatu bahasa Kelt yang dituturkan sekitar 60.000 jiwa di Skotlandia, terutama di Highlands (a' Ghaidhealtachd) dan di Western Isles (Na h-Eileanan an Iar), tetapi juga di Glasgow (Glaschu), Edinb
+tags: rumpun bahasa goidelik, bahasa di britania raya, bahasa, gaelik
 ---
 
-Bahasa Gaelik Skotlandia ( Gàidhlig ) adalah suatu bahasa Kelt yang dituturkan sekitar 60.000 jiwa di Skotlandia, terutama di Highlands (a' Ghaidhealtachd) dan di Western Isles (Na h-Eileanan an Iar), tetapi juga di Glasgow (Glaschu), Edinburgh (Dùn Eideann) dan Inverness (Inbhir Nis). Ada juga komunitas penutur Gaelik kecil di Kanada, terutama di Nova Scotia (Alba Nuadh) dan di pulau Cape Breton (Eilean Cheap Breatainn). Penutur lainnya dapat ditemukan di Australia (Astràilia), Selandia Baru dan Amerika Serikat (Na Stàitean Aonaichte).
+Bahasa Gaelik Skotlandia (Gàidhlig) adalah suatu bahasa Kelt yang dituturkan sekitar 60.000 jiwa di Skotlandia, terutama di Highlands (a' Ghaidhealtachd) dan di Western Isles (Na h-Eileanan an Iar), tetapi juga di Glasgow (Glaschu), Edinburgh (Dùn Eideann) dan Inverness (Inbhir Nis). Ada juga komunitas penutur Gaelik kecil di Kanada, terutama di Nova Scotia (Alba Nuadh) dan di pulau Cape Breton (Eilean Cheap Breatainn). Penutur lainnya dapat ditemukan di Australia (Astràilia), Selandia Baru dan Amerika Serikat (Na Stàitean Aonaichte).
 ## Sejarah
 Bahasa Gaelik Skotlandia juga berhubungan dekat dengan bahasa Manx dan Irlandia dan dibawa ke Skotlandia sekitar abad ke-4 M oleh orang-orang Skotlandia dari Irlandia. Bahasa Gaelik Skotlandia dituturkan di seluruh Skotlandia (selain dari daerah agak ke tenggara dan timur laut) antara abad ke-9 dan 11, tetapi mulai mundur ke utara dan barat dari abad ke-11 dst. Seluruh logat bahasa Gaelik Skotlandia secara berkaitan dapat dimengerti, dan bahasa Irlandia tertulis dapat dimengerti dalam tingkat luas.
 Tulisan bahasa Gaelik Skotlandia yang dapat dimengerti dari awal ialah catatan dalam Book of Deer yang ditulis di Skotlandia timur laut pada abad ke-12, walau keberadaan bahasa Gaelik Klasik tertulis yang umum tersembunyi luas dari perbedaan antara bahasa Gaelik Skotlandia dan Irlandia.

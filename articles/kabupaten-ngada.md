@@ -2,7 +2,7 @@
 title: Kabupaten Ngada
 category: Kabupaten Ngada
 summary: Kabupaten Ngada adalah kabupaten di Pulau Flores, Provinsi Nusa Tenggara Timur, Indonesia. Ibu kota kabupaten adalah Bajawa. Luas wilayah 1.620,92 km2 dengan jumlah penduduk pada pertengahan 2024 adalah 171.865 jiwa.
-tags: kabupaten ngada, kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, ngada
+tags: kabupaten di nusa tenggara timur, kabupaten di indonesia, kabupaten, ngada
 ---
 
 Kabupaten Ngada adalah kabupaten di Pulau Flores, Provinsi Nusa Tenggara Timur, Indonesia. Ibu kota kabupaten adalah Bajawa. Luas wilayah 1.620,92 km2 dengan jumlah penduduk pada pertengahan 2024 adalah 171.865 jiwa. Kabupaten Ngada memiliki tiga suku besar, yaitu Suku Nagekeo, Suku Bajawa dan Suku Riung.

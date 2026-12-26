@@ -2,11 +2,11 @@
 title: Afghan Turkestan
 category: Former provinces of Afghanistan
 summary: Afghan Turkestan is a region in northern Afghanistan, on the border with the countries of Turkmenistan, Uzbekistan, and Tajikistan.
-tags: former provinces of afghanistan, turkestan, regions of afghanistan, afghan
+tags: turkestan, regions of afghanistan, afghan
 ---
 
 Afghan Turkestan is a region in northern Afghanistan, on the border with the countries of Turkmenistan, Uzbekistan, and Tajikistan. In the 19th century, there was a province in Afghanistan named Turkestan with Mazar-e Sharif as provincial capital. The province incorporated the territories of the present-day provinces of Balkh, Kunduz, Jowzjan, Sar-e Pol, and Faryab. In 1890, Qataghan-Badakhshan Province was separated from Turkestan Province. It was later abolished by Emir Habibullah Khan.
-The whole territory of Afghan Turkestan, from the junction of the Kokcha river with the Amu Darya on the north-east to the province of Herat on the south-west, was some in length, with an average width from the Russian frontier to the Hindu Kush of . It thus comprised about 147,000 km 2 (57,000 sq mi) or roughly two-ninths of the former Kingdom of Afghanistan.
+The whole territory of Afghan Turkestan, from the junction of the Kokcha river with the Amu Darya on the north-east to the province of Herat on the south-west, was some in length, with an average width from the Russian frontier to the Hindu Kush of. It thus comprised about 147,000 km 2 (57,000 sq mi) or roughly two-ninths of the former Kingdom of Afghanistan.
 ## Geography
 The area is agriculturally poor except in the river valleys, being rough and mountainous towards the south, but subsiding into undulating wastes and pasture-lands towards the Karakum Desert.
 The province included the khanates of Kunduz, Tashkurgan, Balkh, and Akcha in the east and the four khanates or Chahar Wilayat ("four domains") of Saripul, Shibarghan, Andkhoy (city), and Maymana in the west.

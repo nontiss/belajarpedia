@@ -2,7 +2,7 @@
 title: Bernardo O'Higgins
 category: Tokoh militer Chili
 summary: Bernardo O'Higgins Riquelme (20 Agustus 1778 – 24 Oktober 1842), pemimpin kemerdekaan Amerika Selatan, adalah salah satu panglima – bersama-sama dengan José de San Martín – angkatan bersenjata yang membebaskan Chili dari pemerintahan Spanyo
-tags: tokoh militer chili, kepala negara chili, irlandia-chili, bernardo, higgins
+tags: kepala negara chili, irlandia-chili, bernardo, higgins
 ---
 
 Bernardo O'Higgins Riquelme (20 Agustus 1778 – 24 Oktober 1842), pemimpin kemerdekaan Amerika Selatan, adalah salah satu panglima – bersama-sama dengan José de San Martín – angkatan bersenjata yang membebaskan Chili dari pemerintahan Spanyol dalam Perang Kemerdekaan Chili. Meskipun ia adalah Pemimpin Tertinggi ke-3 Chili

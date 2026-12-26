@@ -1,17 +1,17 @@
 ---
 title: Ong Eng Die
 category: Ekonom Indonesia
-summary: Dr. Ong Eng Die (Wang Yongli) (Lahir di Gorontalo, 20 Juni 1910 dan Meninggal: tanggal dan tempat belum diketahui ) adalah seorang politikus Partai Nasional Indonesia sekaligus ekonom handal yang pernah menjadi Menteri Keuangan Indonesia ke
-tags: ekonom indonesia, tokoh gorontalo, tionghoa-indonesia
+summary: Dr. Ong Eng Die (Wang Yongli) (Lahir di Gorontalo, 20 Juni 1910 dan Meninggal: tanggal dan tempat belum diketahui) adalah seorang politikus Partai Nasional Indonesia sekaligus ekonom handal yang pernah menjadi Menteri Keuangan Indonesia ke
+tags: tokoh gorontalo, tionghoa-indonesia
 ---
 
-Dr. Ong Eng Die (Wang Yongli) (Lahir di Gorontalo, 20 Juni 1910 dan Meninggal: tanggal dan tempat belum diketahui ) adalah seorang politikus Partai Nasional Indonesia sekaligus ekonom handal yang pernah menjadi Menteri Keuangan Indonesia ke-9.
+Dr. Ong Eng Die (Wang Yongli) (Lahir di Gorontalo, 20 Juni 1910 dan Meninggal: tanggal dan tempat belum diketahui) adalah seorang politikus Partai Nasional Indonesia sekaligus ekonom handal yang pernah menjadi Menteri Keuangan Indonesia ke-9.
 Ong Eng Die juga merupakan Menteri Keuangan Indonesia pertama keturunan Tionghoa-Indonesia yang berasal dari Gorontalo, Sulawesi.
 Di masa itu, menurut Prof. Lindblad, posisi tokoh nasional Tionghoa-Peranakan menjadi Menteri Keuangan adalah “ highly unusual ” (sangat tidak biasa dan tidak terbayangkan).
 ## Kehidupan Pribadi
 Ong Eng Die ahir di Gorontalo pada 20 Juni 1910 dari ayah yang bernama Ong Teng Hoen dan ibu bernama Soei Djok Thie Nio. Kedua orang tuanya lahir dan wafat di Gorontalo dan menjadi bagian dari komunitas peranakan Tionghoa-Gorontalo yang tumbuh dan berkembang di wilayah Biawao yang kita menjadi bagian dari Kota Gorontalo.
-Ong Eng Die ( Wang, Yung-li ) adalah Doktor bidang Ekonomi. Ong kemudian menulis disertasi di Universiteit van Amsterdam di bawah bimbingan Prof. dr. H.N ter Veen dan dinyatakan lulus pada 21 Januari 1943.
-Dalam disertasinya ( Chineezen in Nederlandsch-Indië: Sociografie van een Indonesische Bevolkingsgroep ), Ong Eng Die menerapkan pendekatan sosiografi dalam memperlajari komunitas Tionghoa di Hindia Belanda. Selama studi di Belanda, Ong Eng Die aktif dalam organisasi Mahasiswa Indonesia, tercatat sebagai salah satu pendiri Vereniging Nederland-Indonesië (VNI) dan menjadi penulis produktif di majalah terkenal Indonesia yang banyak membahas Tionghoa-Indonesia.
+Ong Eng Die (Wang, Yung-li) adalah Doktor bidang Ekonomi. Ong kemudian menulis disertasi di Universiteit van Amsterdam di bawah bimbingan Prof. dr. H.N ter Veen dan dinyatakan lulus pada 21 Januari 1943.
+Dalam disertasinya (Chineezen in Nederlandsch-Indië: Sociografie van een Indonesische Bevolkingsgroep), Ong Eng Die menerapkan pendekatan sosiografi dalam memperlajari komunitas Tionghoa di Hindia Belanda. Selama studi di Belanda, Ong Eng Die aktif dalam organisasi Mahasiswa Indonesia, tercatat sebagai salah satu pendiri Vereniging Nederland-Indonesië (VNI) dan menjadi penulis produktif di majalah terkenal Indonesia yang banyak membahas Tionghoa-Indonesia.
 Ia lulus dari Fakultas Ekonomi Universitas Amsterdam pada tahun 1940 dan memperoleh gelar Doktor pada tahun 1943 setelah berhasil mempertahankan disertasinya Chineezen in Nederlandsch-Indie, een Sociografie van een Indonesische Bevolkingsgroep (diterbitkan pada tahun 1943).
 ## Karier politik
 Pada tahun 1945 Ong Eng Die kembali ke Indonesia dan bekerja di Bank Indonesia, Yogyakarta. Dari tahun 1947 hingga 1948 ia diangkat sebagai Deputi Menteri Keuangan di bawah administrasi kabinet Perdana Menteri Amir Sjarifuddin.

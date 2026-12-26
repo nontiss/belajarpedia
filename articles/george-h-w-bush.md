@@ -1,11 +1,11 @@
 ---
 title: George H. W. Bush
 category: George H. W. Bush
-summary: George Herbert Walker Bush ( ) adalah Presiden Amerika Serikat ke-41 untuk masa jabatan 1989–1993. Sebelum menjabat presiden, Bush menjabat wakil presiden ke-43 dalam pemerintahan Presiden Ronald Reagan.
-tags: george h. w. bush, kelahiran 1924, kematian 2018, george
+summary: George Herbert Walker Bush adalah Presiden Amerika Serikat ke-41 untuk masa jabatan 1989–1993. Sebelum menjabat presiden, Bush menjabat wakil presiden ke-43 dalam pemerintahan Presiden Ronald Reagan.
+tags: kelahiran 1924, kematian 2018, george
 ---
 
-George Herbert Walker Bush ( ) adalah Presiden Amerika Serikat ke-41 untuk masa jabatan 1989–1993. Sebelum menjabat presiden, Bush menjabat wakil presiden ke-43 dalam pemerintahan Presiden Ronald Reagan.
+George Herbert Walker Bush adalah Presiden Amerika Serikat ke-41 untuk masa jabatan 1989–1993. Sebelum menjabat presiden, Bush menjabat wakil presiden ke-43 dalam pemerintahan Presiden Ronald Reagan.
 George Bush Sr. adalah anak dari senator Prescott Sheldon Bush dan Dorothy Walker Bush. Ia lahir di Milton, Massachusetts dan menetap di Greenwich, Connecticut.
 Sebelum menjabat sebagai presiden, Bush tampil ke-43 sebagai Wakil Presiden Amerika Serikat mendampingi Presiden Ronald Reagan. Ia adalah salah seorang anggota Kongres dari Texas (1967–1971), Duta Besar Amerika Serikat untuk PBB (1971–1973), Ketua Pimpinan Nasional Partai Republik (1973–1974), Kepala Kantor Penghubung Amerika Serikat untuk Republik Rakyat Tiongkok (1974–1976), dan Direktur CIA (1976–1977).
 Bush adalah ayah presiden Amerika Serikat ke-43, George Walker Bush dan Gubernur Florida, Jeb Bush.

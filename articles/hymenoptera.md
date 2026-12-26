@@ -2,13 +2,13 @@
 title: Hymenoptera
 category: Hymenoptera
 summary: Hymenoptera adalah salah satu ordo dari serangga, yang antara lain terdiri atas semut, lebah, tawon dan lalat gergaji. Lebih dari 150.000 spesies Hymenoptera telah dikemukakan, dengan tambahan 2.000 spesies Hymenoptera yang telah punah.
-tags: hymenoptera
+tags:
 ---
 
 Hymenoptera adalah salah satu ordo dari serangga, yang antara lain terdiri atas semut, lebah, tawon dan lalat gergaji. Lebih dari 150.000 spesies Hymenoptera telah dikemukakan, dengan tambahan 2.000 spesies Hymenoptera yang telah punah.
 Betinanya memiliki ovipositor khusus untuk memasukkan telur ke dalam inang maupun tempat lain yang tak dapat dijangkau. Ovipositor ini sering termodifikasi menjadi sengat. Yang mudanya berkembang melalui metamorfosis sempurna (holometabolisme) — yakni memiliki stadium larva dan stadium kepompong yang tak aktif sebelum dewasa.
 ## Etimologi
-Hymenoptera berasal dari bahasa Yunani Kuno: humẽn "membran" dan πτερόν pteron "sayap". . Nama ini merujuk ke sayap bermembran dari serangga, dan sayap belakang terhubung ke sayap depan oleh sejumlah kait disebut hamuli.
+Hymenoptera berasal dari bahasa Yunani Kuno: humẽn "membran" dan πτερόν pteron "sayap".. Nama ini merujuk ke sayap bermembran dari serangga, dan sayap belakang terhubung ke sayap depan oleh sejumlah kait disebut hamuli.
 ## Penentuan seks
 Di antara Hymenoptera, seks ditentukan oleh sejumlah kromosom yang dimiliki setiap individu. Telur yang dibuahi mendapatkan 2 set kromosom (masing-masing dari gamet parental), lalu berkembang ke betina diploid, sedangkan telur yang tak dibuahi hanya mengandung 1 set (dari betina), lalu berkembang menjadi jantan haploid; tindakan pembuahan berada di bawah kendali sadar betina penghasil telur. Fenomena ini disebut haplodiploidi. Namun, perlu diingat bahwa mekanisme genetik yang sesungguhnya dari penentuna seks haplodiploid bisa lebih kompleks daripada jumlah kromosom yang sederhana.
 Pada sejumlah Hymenoptera, seks biasanya ditentukan oleh lokus gen tunggal dengan banyak alel. Pada spesies-spesies itu, haploidnya jantan dan diploid heterozigot pada lokus seksnya betina, tetapi biasanya diploid akan homozigot pada lokus seks dan sebagai gantinya berkembang menjadi jantan. Ini mungkin khususnya terjadi pada individu yang parentalnya bersaudara atau berhubungan dekat. Jantan diploid diketahui tercipta dengan perkawinan sejenis pada sejumlah spesies semut, lebah dan tawon.

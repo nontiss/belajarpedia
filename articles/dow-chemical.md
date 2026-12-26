@@ -1,12 +1,12 @@
 ---
 title: Dow Chemical
 category: Perusahaan Amerika Serikat
-summary: The Dow Chemical Company ( TDCC ) adalah sebuah perusahaan kimia multinasional yang berkantor pusat di Midland, Michigan, Amerika Serikat, dan merupakan anak usaha dari Dow Inc.
-tags: perusahaan amerika serikat, perusahaan yang didirikan tahun 1897, perusahaan kimia, chemical
+summary: The Dow Chemical Company (TDCC) adalah sebuah perusahaan kimia multinasional yang berkantor pusat di Midland, Michigan, Amerika Serikat, dan merupakan anak usaha dari Dow Inc.
+tags: perusahaan yang didirikan tahun 1897, perusahaan kimia, chemical
 ---
 
-The Dow Chemical Company ( TDCC ) adalah sebuah perusahaan kimia multinasional yang berkantor pusat di Midland, Michigan, Amerika Serikat, dan merupakan anak usaha dari Dow Inc. Perusahaan ini merupakan salah satu dari tiga produsen bahan kimia terbesar di dunia.
-Dow memproduksi plastik, bahan kimia, dan produk pertanian. Dengan eksistensi di sekitar 160 negara, perusahaan ini mempekerjakan sekitar 54.000 orang di seluruh dunia. karena Dow lebih banyak menjual produknya ke perusahaan lain, bukan ke pengguna akhir. Dow adalah salah satu anggota dari American Chemistry Council. Slogan perusahaan ini adalah "Seek Together" .
+The Dow Chemical Company (TDCC) adalah sebuah perusahaan kimia multinasional yang berkantor pusat di Midland, Michigan, Amerika Serikat, dan merupakan anak usaha dari Dow Inc. Perusahaan ini merupakan salah satu dari tiga produsen bahan kimia terbesar di dunia.
+Dow memproduksi plastik, bahan kimia, dan produk pertanian. Dengan eksistensi di sekitar 160 negara, perusahaan ini mempekerjakan sekitar 54.000 orang di seluruh dunia. karena Dow lebih banyak menjual produknya ke perusahaan lain, bukan ke pengguna akhir. Dow adalah salah satu anggota dari American Chemistry Council. Slogan perusahaan ini adalah "Seek Together".
 Pada tahun 2017, perusahaan ini digabung ke dalam DowDuPont dan pada bulan April 2019, induknya, Dow Inc. dipisah menjadi sebuah perusahaan publik tersendiri.
 ## Produk
 Dow adalah produsen besar plastik, termasuk polistirena, poliuretan, polietilen, polipropilen, dan karet sintetis. Perusahaan ini juga merupakan produsen besar etilena oksida, berbagai macam akrilat, surfaktan, dan resin selulosa. Dow pun memproduksi bahan kimia pertanian, seperti pestisida Lorsban, dan produk konsumen, seperti Styrofoam. Sejumlah produk Dow, seperti bungkus Saran, tas Ziploc, dan Scrubbing Bubbles dijual ke S. C. Johnson & Son pada tahun 1997.
@@ -33,8 +33,8 @@ Mulai tahun 1940 hingga 1941, Dow membangun pabrik pertamanya di Freeport, Texas
 Pabrik "Ethyl-Dow Chemical Co." di Kure Beach, North Carolina, yang merupakan satu-satunya pabrik di Pesisir Timur Amerika Serikat yang memproduksi bromin dari air laut, diserang oleh kapal selam Jerman pada tahun 1942.
 Pasca perang, Dow mulai berekpansi ke luar Amerika Utara, dengan mendirikan anak usaha di Jepang pada tahun 1952, dan kemudian di sejumlah negara lain. Didasarkan pada bisnis plastiknya yang sedang tumbuh, Dow membentuk divisi produk konsumen, dan memulai dengan bungkus Saran pada tahun 1953. Berkat bisnis plastik dan bahan kimia yang tumbuh, penjualan Dow berhasil melampaui $1 miliar pada tahun 1964, dan melampaui $2 miliar pada tahun 1971.
 ## Bacaan lebih lanjut
-- Ray H. Boundy, J. Lawrence Amos. (1990). A History of the Dow Chemical Physics Lab: The Freedom to be Creative . M. Dekker. .
-- E. Ned Brandt. (2003). Growth Company: Dow Chemical's First Century . Michigan State University Press.
-- Don Whitehead and Max Dendermonde. (1968). The Dow Story: The History of the Dow Chemical Co . McGraw-Hill. .
+- Ray H. Boundy, J. Lawrence Amos. (1990). A History of the Dow Chemical Physics Lab: The Freedom to be Creative. M. Dekker..
+- E. Ned Brandt. (2003). Growth Company: Dow Chemical's First Century. Michigan State University Press.
+- Don Whitehead and Max Dendermonde. (1968). The Dow Story: The History of the Dow Chemical Co. McGraw-Hill..
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Dow_Chemical

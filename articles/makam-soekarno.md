@@ -1,11 +1,11 @@
 ---
 title: Makam Soekarno
 category: Soekarno
-summary: Makam Soekarno (atau Makam Bung Karno ), presiden pertama Indonesia, terletak di Blitar, Jawa Timur.
-tags: soekarno, kota blitar, makam di jawa timur, makam
+summary: Makam Soekarno (atau Makam Bung Karno), presiden pertama Indonesia, terletak di Blitar, Jawa Timur.
+tags: kota blitar, makam di jawa timur, makam
 ---
 
-Makam Soekarno (atau Makam Bung Karno ), presiden pertama Indonesia, terletak di Blitar, Jawa Timur. Awalnya hanya sebuah makam biasa di mana ia dimakamkan tak lama setelah wafatnya, sebuah mausoleum dibangun pada akhir tahun 1970-an dan situs ini berkembang menjadi situs ziarah politik dan religius, yang dikunjungi ratusan ribu pengunjung setiap tahunnya.
+Makam Soekarno (atau Makam Bung Karno), presiden pertama Indonesia, terletak di Blitar, Jawa Timur. Awalnya hanya sebuah makam biasa di mana ia dimakamkan tak lama setelah wafatnya, sebuah mausoleum dibangun pada akhir tahun 1970-an dan situs ini berkembang menjadi situs ziarah politik dan religius, yang dikunjungi ratusan ribu pengunjung setiap tahunnya.
 ## Sejarah
 Selama masa transisi ke Orde Baru, mantan Presiden Republik Indonesia Soekarno merupakan seorang tahanan rumah. Soekarno mewasiatkan untuk dikuburkan di suatu makam yang sederhana di dekat Istana Bogor. Setelah wafatnya Soekarno pada tanggal 21 Juni 1970, Presiden Soeharto memutuskan untuk memakamkan dia di pemakaman umum di kota Blitar, Jawa Timur, di samping makam ibunya Ida Ayu Nyoman Rai. Keluarga besar Soekarno memprotes keputusan ini, dan surat kabar Merdeka yang notabene anti-Soeharto menerbitkan suatu editorial yang mengklaim bahwa Bung Karno berwasiat untuk dimakamkan di Bandung. Pandangan sejarawan menganggap bahwa Soeharto memutuskan lokasi makam yang jauh dari Jakarta sehingga peziarah tidak terlalu dekat ke pusat politik. Di luar itu, pejabat tinggi pemerintah mulai mengunjungi makam tersebut dalam sorotan media, dan sepanjang tahun 1980 dilaporkan ada 1.4 juta orang pengunjung.
 Setiap tahun, pada tanggal peringatan wafat Soekarno, keluarga dia (khususnya Megawati Soekarnoputri, saat itu Ketua Umum PDI) menggunakan massa yang berziarah ke makam tersebut sebagai simbolisasi perlawanan terhadap pemerintahan Soeharto yang dapat diliput media nasional. Sekitar 10.000 orang mengunjungi makam tersebut pada peringatan wafatnya Soekarno pada tahun 1995.

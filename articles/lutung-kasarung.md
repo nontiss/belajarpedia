@@ -1,11 +1,11 @@
 ---
 title: Lutung Kasarung
 category: Cerita rakyat Jawa Barat
-summary: Lutung Kasarung ( , artinya Lutung yang Tersesat ) adalah cerita pantun yang mengisahkan legenda masyarakat Sunda yang terinspirasi dari kisah para menak Kerajaan Galuh dan Kerajaan Sunda tentang perjalanan Sanghyang Guruminda dari Kahyanga
-tags: cerita rakyat jawa barat, cerita rakyat sunda, lutung, kasarung
+summary: Lutung Kasarung (artinya Lutung yang Tersesat) adalah cerita pantun yang mengisahkan legenda masyarakat Sunda yang terinspirasi dari kisah para menak Kerajaan Galuh dan Kerajaan Sunda tentang perjalanan Sanghyang Guruminda dari Kahyanga
+tags: cerita rakyat sunda, lutung, kasarung
 ---
 
-Lutung Kasarung ( , artinya Lutung yang Tersesat ) adalah cerita pantun yang mengisahkan legenda masyarakat Sunda yang terinspirasi dari kisah para menak Kerajaan Galuh dan Kerajaan Sunda tentang perjalanan Sanghyang Guruminda dari Kahyangan yang diturunkan ke Buana Panca Tengah (Bumi) dalam wujud seekor lutung (sejenis monyet). Dalam perjalanannya di Bumi, sang lutung bertemu dengan putri Purbasari Ayuwangi yang diusir oleh saudaranya yang pendengki, Purbararang. Lutung Kasarung adalah seekor mahkluk yang buruk rupa. Pada akhirnya ia berubah menjadi pangeran dan mengawini Purbasari, dan mereka memerintah Kerajaan Pasir Batang dan Kerajaan Cupu Mandala Ayu bersama-sama.
+Lutung Kasarung (artinya Lutung yang Tersesat) adalah cerita pantun yang mengisahkan legenda masyarakat Sunda yang terinspirasi dari kisah para menak Kerajaan Galuh dan Kerajaan Sunda tentang perjalanan Sanghyang Guruminda dari Kahyangan yang diturunkan ke Buana Panca Tengah (Bumi) dalam wujud seekor lutung (sejenis monyet). Dalam perjalanannya di Bumi, sang lutung bertemu dengan putri Purbasari Ayuwangi yang diusir oleh saudaranya yang pendengki, Purbararang. Lutung Kasarung adalah seekor mahkluk yang buruk rupa. Pada akhirnya ia berubah menjadi pangeran dan mengawini Purbasari, dan mereka memerintah Kerajaan Pasir Batang dan Kerajaan Cupu Mandala Ayu bersama-sama.
 Pada tahun 1921, cerita rakyat ini diangkat ke dalam gending karesmen, yaitu drama yang diiringi musik, oleh R.A.A. Wiranatakusumah V, Bupati Bandung. Lima tahun kemudian, NV Java Film Company mengangkatnya ke dalam sebuah film bisu yang berjudul Loetoeng Kasaroeng yang disutradarai oleh L. Heuveldorp. Film ini merupakan film pertama di Hindia Belanda. Film ini diputar dari 31 Desember 1926 sampai 6 Januari 1927 di bioskop Elite (Majestic).
 Cerita pantun Lutung Kasarung kemudian dijadikan bahan disertasi oleh F. S. Eringa yang dibukukan pada tahun 1949.
 Cerita ini ditulis dalam bahasa Indonesia oleh seniman Belanda Tilly Dalton dalam tahun 1950. Salinan bukunya disumbangkan kepada KITLV di Leiden, Belanda.

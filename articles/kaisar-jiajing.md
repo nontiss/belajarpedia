@@ -1,11 +1,11 @@
 ---
 title: Kaisar Jiajing
 category: Kaisar Dinasti Ming
-summary: Kaisar Jiajing (Hanzi: 嘉靖, ) adalah kaisar ke-11 dari Dinasti Ming yang memerintah dari tahun 1521 sampai 1567. Terlahir dengan nama Zhu Houcong (朱厚熜). Dia adalah anak sulung dari Zhu Youyuan dan sepupu dari kaisar sebelumnya, Zhengde.
-tags: kaisar dinasti ming, kaisar, jiajing
+summary: Kaisar Jiajing (Hanzi: 嘉靖) adalah kaisar ke-11 dari Dinasti Ming yang memerintah dari tahun 1521 sampai 1567. Terlahir dengan nama Zhu Houcong (朱厚熜). Dia adalah anak sulung dari Zhu Youyuan dan sepupu dari kaisar sebelumnya, Zhengde.
+tags: kaisar, jiajing
 ---
 
-Kaisar Jiajing (Hanzi: 嘉靖, ) adalah kaisar ke-11 dari Dinasti Ming yang memerintah dari tahun 1521 sampai 1567. Terlahir dengan nama Zhu Houcong (朱厚熜). Dia adalah anak sulung dari Zhu Youyuan dan sepupu dari kaisar sebelumnya, Zhengde. Dia menjadi kaisar setelah Zhengde mangkat tanpa meninggalkan keturunan.
+Kaisar Jiajing (Hanzi: 嘉靖) adalah kaisar ke-11 dari Dinasti Ming yang memerintah dari tahun 1521 sampai 1567. Terlahir dengan nama Zhu Houcong (朱厚熜). Dia adalah anak sulung dari Zhu Youyuan dan sepupu dari kaisar sebelumnya, Zhengde. Dia menjadi kaisar setelah Zhengde mangkat tanpa meninggalkan keturunan.
 ## Awal pemerintahan
 Setelah naik tahta, tahun-tahun awal pemerintahannya berjalan cukup baik. Dia membatalkan kebijakan-kebijakan yang merugikan dari rezim Zhengde dan menyingkirkan pejabat dan kasim-kasim korup dari tubuh pemerintahan. Jiang Bin, pejabat militer yang jahat juga dieksekusi atas perintahnya. Selain itu dia juga memerintahkan pemotongan pajak di daerah-daerah yang dilanda bencana alam. Wanita-wanita yang ditawarkan padanya sebagai hadiah dikirim pulang.
 ## Kemerosotan

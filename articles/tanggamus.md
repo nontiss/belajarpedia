@@ -8,10 +8,10 @@ tags: tanggamus
 ## Kota
 - - ibukota Kabupaten Pringsewu
 ## Pahami
-Kabupaten Tanggamus merupakan salah satu kabupaten di Provinsi Lampung yang terletak di bagian barat daya provinsi ini. Wilayahnya membentang dari daerah pegunungan hingga pesisir Teluk Semaka. Ibu kota Kabupaten Tanggamus berada di Kota Agung , yang menjadi pusat pemerintahan, perdagangan, dan aktivitas masyarakat.
+Kabupaten Tanggamus merupakan salah satu kabupaten di Provinsi Lampung yang terletak di bagian barat daya provinsi ini. Wilayahnya membentang dari daerah pegunungan hingga pesisir Teluk Semaka. Ibu kota Kabupaten Tanggamus berada di Kota Agung, yang menjadi pusat pemerintahan, perdagangan, dan aktivitas masyarakat.
 Secara administratif, Kabupaten Tanggamus terdiri dari sejumlah kecamatan, antara lain Kota Agung, Kota Agung Timur, Kota Agung Barat, Gisting, Talang Padang, Pulau Panggung, Ulubelu, Sumberejo, Semaka, dan Cukuh Balak. Kabupaten ini berbatasan langsung dengan Kabupaten Pringsewu dan Pesawaran di sebelah timur, Lampung Barat di sebelah utara, serta Samudra Hindia di sebelah selatan.
-Tanggamus memiliki bentang alam yang beragam, mulai dari pegunungan Bukit Barisan hingga kawasan pesisir dan pulau-pulau kecil. Sebagian wilayahnya termasuk kawasan Taman Nasional Bukit Barisan Selatan (TNBBS) , menjadikan Tanggamus kaya akan keanekaragaman hayati dan potensi ekowisata.
-Selain wisata alam, Kabupaten Tanggamus juga memiliki kekayaan budaya Lampung, khususnya masyarakat adat Lampung Saibatin . Sektor pertanian, perkebunan, dan perikanan menjadi penopang utama perekonomian daerah, dengan komoditas unggulan seperti kopi, lada, cengkeh, dan hasil laut.
+Tanggamus memiliki bentang alam yang beragam, mulai dari pegunungan Bukit Barisan hingga kawasan pesisir dan pulau-pulau kecil. Sebagian wilayahnya termasuk kawasan Taman Nasional Bukit Barisan Selatan (TNBBS), menjadikan Tanggamus kaya akan keanekaragaman hayati dan potensi ekowisata.
+Selain wisata alam, Kabupaten Tanggamus juga memiliki kekayaan budaya Lampung, khususnya masyarakat adat Lampung Saibatin. Sektor pertanian, perkebunan, dan perikanan menjadi penopang utama perekonomian daerah, dengan komoditas unggulan seperti kopi, lada, cengkeh, dan hasil laut.
 ## Menuju ke sini
 ## Dengan mobil
 Kabupaten Tanggamus dapat ditempuh dari Bandar Lampung dengan waktu perjalanan sekitar 2–3 jam. Rute yang umum digunakan adalah Bandar Lampung – Gedong Tataan – Pringsewu – Kota Agung. Kondisi jalan relatif baik dan dapat dilalui kendaraan roda dua maupun roda empat.
@@ -20,7 +20,7 @@ Kabupaten Tanggamus dapat ditempuh dari Bandar Lampung dengan waktu perjalanan s
 ## Berkeliling
 Transportasi lokal di Tanggamus meliputi angkutan kota, angkutan pedesaan, ojek konvensional, dan ojek daring di wilayah tertentu. Untuk menjangkau objek wisata pantai dan pegunungan, kendaraan pribadi atau sewaan lebih disarankan.
 ## Bicara
-Bahasa yang digunakan masyarakat setempat adalah Bahasa Lampung dialek Saibatin . Bahasa Indonesia digunakan secara luas dalam komunikasi sehari-hari dan layanan publik.
+Bahasa yang digunakan masyarakat setempat adalah Bahasa Lampung dialek Saibatin. Bahasa Indonesia digunakan secara luas dalam komunikasi sehari-hari dan layanan publik.
 ## Lihat
 ## Beli
 ## Makan

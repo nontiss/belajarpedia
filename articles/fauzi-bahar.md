@@ -1,11 +1,11 @@
 ---
 title: Fauzi Bahar
 category: Tokoh TNI
-summary: Fauzi Bahar ( ) adalah seorang politikus Partai NasDem, pensiunan perwira militer dan dosen Indonesia. Ia menjabat Wali Kota Padang dua periode antara 2004 hingga 2014.
-tags: tokoh tni, tokoh militer indonesia, tokoh tentara nasional indonesia angkatan laut, fauzi, bahar
+summary: Fauzi Bahar adalah seorang politikus Partai NasDem, pensiunan perwira militer dan dosen Indonesia. Ia menjabat Wali Kota Padang dua periode antara 2004 hingga 2014.
+tags: tokoh militer indonesia, tokoh tentara nasional indonesia angkatan laut, fauzi, bahar
 ---
 
-Fauzi Bahar ( ) adalah seorang politikus Partai NasDem, pensiunan perwira militer dan dosen Indonesia. Ia menjabat Wali Kota Padang dua periode antara 2004 hingga 2014. Fauzi terpilih pertama kali menjadi wali kota pada tahun 2003 melalui sistem perwakilan di DPRD Kota Padang. Pada tahun 2008, ia terpilih kembali sebagai wali kota Padang dalam pemilihan langsung pertama oleh rakyat.
+Fauzi Bahar adalah seorang politikus Partai NasDem, pensiunan perwira militer dan dosen Indonesia. Ia menjabat Wali Kota Padang dua periode antara 2004 hingga 2014. Fauzi terpilih pertama kali menjadi wali kota pada tahun 2003 melalui sistem perwakilan di DPRD Kota Padang. Pada tahun 2008, ia terpilih kembali sebagai wali kota Padang dalam pemilihan langsung pertama oleh rakyat.
 ## Latar belakang dan pendidikan
 Fauzi dilahirkan di Ikua Koto, Koto Tangah, Kota Padang (ketika itu masih dalam daerah Kabupaten Padang Pariaman hingga perluasan daerah kota tahun 1980), pada 16 Agustus 1962. Fauzi merupakan anak keempat dari enam bersaudara. Ayahnya bernama Baharudin Amin, lebih dikenal dengan sebutan Wali Bahar, karena pernah menjabat sebagai wali nagari (kepala desa) pada zamannya dulu. Ibunya bernama Nurjanah Umar, seorang guru agama sekolah dasar di Ikur Koto yang juga aktivis Muhammadiyah. Salah satu kakaknya, Fakhri Bahar, menjabat Anggota DPRD Kota Padang periode 2014–2019 dari PAN. Sementara adiknya, Kolonel Laut Fahmi Bahar, juga merupakan pensiunan perwira TNI Angkatan Laut yang pernah menjabat Komandan Polisi Militer (Danpom) Komando Armada I.
 Fauzi menamatkan pendidikan di SD Negeri 03 Ikur Koto, Padang (1975), SMP Negeri Tabing Padang (1979), dan SMA Negeri Simpang Empat Pasaman (1982). Ia meraih gelar doktorandus dari Fakultas Pendidikan Olahraga dan Kesehatan Institut Keguruan dan Ilmu Pendidikan Padang (FPOK IKIP Padang, kini FIK Universitas Negeri Padang) pada 1986. Ia meraih gelar magister sains dari Program Pascasarjana Ilmu Lingkungan Universitas Indonesia (PSIL UI) pada 2002. Ia meraih gelar doktor dari Universitas Negeri Padang pada 2010.

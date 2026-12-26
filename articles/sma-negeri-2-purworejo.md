@@ -2,14 +2,14 @@
 title: SMA Negeri 2 Purworejo
 category: Sekolah menengah atas di Jawa Tengah
 summary: SMA Negeri 2 Purworejo atau yang lebih dikenal dengan SMANDA adalah salah satu sekolah favorit di Kabupaten Purworejo, Jawa Tengah, Indonesia. Sekolah ini sudah mendapatkan predikat Sekolah Adiwiyata Nasional.
-tags: sekolah menengah atas di jawa tengah, sekolah di kabupaten purworejo, kutoarjo  purworejo, negeri, purworejo
+tags: sekolah di kabupaten purworejo, kutoarjo purworejo, negeri, purworejo
 ---
 
 SMA Negeri 2 Purworejo atau yang lebih dikenal dengan SMANDA adalah salah satu sekolah favorit di Kabupaten Purworejo, Jawa Tengah, Indonesia. Sekolah ini sudah mendapatkan predikat Sekolah Adiwiyata Nasional.
 ## Sejarah Singkat
 SMA Negeri 2 Purworejo, pada awal berdirinya bernama SMA Negeri Kutoarjo (SK Mendikbud RI No. 0206/0/1980 tanggal 1 Juli 1980), terdiri dari 3 rombel dan belum memiliki gedung sebagai sarana untuk belajar mengajar. Selama 1 tahun pelajaran (1980/1981) meminjam ruang belajar di SMP Negeri 2 Kutoarjo (sekarang SMP Negeri 5 Purworejo) dan kegiatan belajar mengajar berlangsung pada sore hari. Guru-guru pengajar pada saat itu hampir semua adalah Bapak dan Ibu Guru dari SMA Negeri 1 Purworejo.
 Bulan Mei 1981, pembangunan UGB SMA Negeri Kutoarjo selesai dan diresmikan oleh Menteri Pendidikan dan Kebudayaan Republik Indonesia (Dr. Daoed Joesoef) pada tanggal 2 Juni 1981.
-UGB SMA Negeri Kutoarjo menempati lahan seluas 19,720 m2 terdiri dari : Hall/Lobbi (1), R. Tata Usaha (1), R. Kepala Sekolah (1), R. Wakil KS (1), R. Guru (1), R. Perpustakaan (1), R. BK (1), R. Ketrampilan (1), R. Kelas (9), R. Lab Kimia (1), R. Lab Fisika (1), R. Gudang (1), R. Dapur (1), R. Toilet (8), dan Lapangan Sepak Bola.
+UGB SMA Negeri Kutoarjo menempati lahan seluas 19,720 m2 terdiri dari: Hall/Lobbi (1), R. Tata Usaha (1), R. Kepala Sekolah (1), R. Wakil KS (1), R. Guru (1), R. Perpustakaan (1), R. BK (1), R. Ketrampilan (1), R. Kelas (9), R. Lab Kimia (1), R. Lab Fisika (1), R. Gudang (1), R. Dapur (1), R. Toilet (8), dan Lapangan Sepak Bola.
 Seiring berjalannya waktu SMA Negeri Kutoarjo mengalami perkembangan yang begitu pesat, baik dari aspek sarana prasarana, ketenagaan, jumlah peserta didik, prestasi dll.
 Adanya perubahan kebijakan pemerintah baik pusat maupun daerah, menyebabkan SMA Negeri Kutoarjo harus berganti nama beberapa kali.
 Tahun 1997 (berdasarkan SK Mendikbud RI No.035/0/1997 tanggal 7 Maret 1997) SMA Negeri Kutoarjo berganti menjadi SMU Negeri 1 Kutoarjo,

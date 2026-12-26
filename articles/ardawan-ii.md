@@ -1,11 +1,11 @@
 ---
 title: Ardawan II
 category: Penguasa Parthia
-summary: Ardawan II dari Parthia ( ), berkembang paruh kedua abad ke-1 SM – 38) merupakan seorang pangeran Iran dan keturunan Yunani. Ardawan II adalah Raja Media Atropatene dan kemudian sebagai Kaisar Parthia.
-tags: penguasa parthia, penguasa media atropatene, adiabene, ardawan
+summary: Ardawan II dari Parthia, berkembang paruh kedua abad ke-1 SM – 38 merupakan seorang pangeran Iran dan keturunan Yunani. Ardawan II adalah Raja Media Atropatene dan kemudian sebagai Kaisar Parthia.
+tags: penguasa media atropatene, adiabene, ardawan
 ---
 
-Ardawan II dari Parthia ( ), berkembang paruh kedua abad ke-1 SM – 38) merupakan seorang pangeran Iran dan keturunan Yunani. Ardawan II adalah Raja Media Atropatene dan kemudian sebagai Kaisar Parthia.
+Ardawan II dari Parthia, berkembang paruh kedua abad ke-1 SM – 38 merupakan seorang pangeran Iran dan keturunan Yunani. Ardawan II adalah Raja Media Atropatene dan kemudian sebagai Kaisar Parthia.
 ## Latar Belakang Keluarga dan Kehidupan Awal
 Ardawan II adalah putra seorang puteri Arsacid Parthia yang tidak diketahui namanya yang memiliki hubungan dengan Kaisar Vonones I dari Parthia dan suaminya, Pangeran Media Atropatene, Darius. Eyangnya yang dikenal dari pihak ayahandanya adalah bangsawan Artavasdes I dari Media Atropatene dan istrinya, Athenais. Namun hal ini dapat merujuk kepengasingan Ardawan II pada suatu periode di mana Roma mendominasikan wilayah Kerajaan Kaukasus. Ardawan II menggantikan sepupunya sebagai Kaisar Media Atropatene. Ia menjadi Kaisar dari tahun 6 sampai 10 dan tidak banyak yang diketahui tentang pemerintahannya.
 Pada tahun 10, Ardawan II mengabdikasikan dirinya dari tahta Media Atropatene untuk menjadi Kaisar di Parthia. Gelarnya di Media Atropatene diberikan kepada saudaranya Vonones II dari Parthia. Ardawan II memerintah Kekaisaran Parthia dari sekitar tahun 10 sampai 38. Ia dinaikkan keatas tahta oleh Grande Parthia, yang tidak akan mengakui Vonones I, yang dikirim oleh Augustus, Kaisar Romawi dari Roma (di mana ia hidup sebagai seorang tawanan) sebagai pewaris ayahandanya Phraates IV.

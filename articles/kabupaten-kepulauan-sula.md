@@ -2,11 +2,11 @@
 title: Kabupaten Kepulauan Sula
 category: Kabupaten Kepulauan Sula
 summary: Kabupaten Kepulauan Sula adalah salah satu kabupaten di provinsi Maluku Utara, Indonesia. Kabupaten Kepulauan Sula dengan ibu kota Sanana terletak paling Selatan di wilayah Provinsi Maluku Utara.
-tags: kabupaten kepulauan sula, kabupaten di maluku utara, kabupaten di indonesia, kabupaten, kepulauan
+tags: kabupaten di maluku utara, kabupaten di indonesia, kabupaten, kepulauan
 ---
 
 Kabupaten Kepulauan Sula adalah salah satu kabupaten di provinsi Maluku Utara, Indonesia. Kabupaten Kepulauan Sula dengan ibu kota Sanana terletak paling Selatan di wilayah Provinsi Maluku Utara. Jarak dari Kota Ternate, ibu kota provinsi sekitar 284 km dapat ditempuh melalui penerbangan udara dan pelayaran laut.
-Kabupaten Kepulauan Sula pada awalnya menjadi bagian dari Kabupaten Halmahera Barat, bersama-sama dengan Kabupaten Halmahera Utara dan Kabupaten Halmahera Selatan. Penduduk asli Kepulauan Sula adalah masyarakat suku Sula yang mendiami Pulau Sulabesi dan suku Mangole yang mendiami Pulau Mangole. Masyarakat suku Sula sendiri terbgai menjadi empat soa , yaitu Fatcei, Fagudu, Falahu, dan Mangon. Setiap soa dipimpin oleh seseorang yang disebut sebagai imam . Pada akhir tahun 2023, jumlah penduduk Kepulauan Sula sebanyak 105.095 jiwa.
+Kabupaten Kepulauan Sula pada awalnya menjadi bagian dari Kabupaten Halmahera Barat, bersama-sama dengan Kabupaten Halmahera Utara dan Kabupaten Halmahera Selatan. Penduduk asli Kepulauan Sula adalah masyarakat suku Sula yang mendiami Pulau Sulabesi dan suku Mangole yang mendiami Pulau Mangole. Masyarakat suku Sula sendiri terbgai menjadi empat soa, yaitu Fatcei, Fagudu, Falahu, dan Mangon. Setiap soa dipimpin oleh seseorang yang disebut sebagai imam. Pada akhir tahun 2023, jumlah penduduk Kepulauan Sula sebanyak 105.095 jiwa.
 ## Geografis
 Luas wilayah daratan Kabupaten Kepulauan Sula adalah seluas 13.732,7 km2, kabupaten ini terdiri dari 2 (dua) pulau besar yakni Pulau Sulabesi, dan Pulau Mangole, serta terdiri dari 17 pulau sedang dan kecil yang secara keseluruhan terbagi menjadi 12 wilayah kecamatan terdiri dari 6 (enam) Kecamatan definitif dan 13 Kecamatan Pemekaran (PERDA Nomor 2 Tahun 2006) dan 124 Desa. Secara astronomis, wilayah kabupaten ini terletak di 125°19'42–126°29'11 Bujur Timur dan 01°45'08–02°28'39 Lintang Selatan.
 ## Batas Wilayah

@@ -1,11 +1,11 @@
 ---
 title: Dewan Perwakilan Rakyat Papua
 category: Dewan Perwakilan Rakyat Papua
-summary: Dewan Perwakilan Rakyat Papua (disingkat DPR Papua atau DPRP ) adalah lembaga perwakilan rakyat daerah yang berkedudukan sebagai unsur penyelenggara Pemerintahan Daerah di Provinsi Papua, Indonesia.
-tags: dewan perwakilan rakyat papua, dewan perwakilan rakyat daerah provinsi, papua, dewan, perwakilan
+summary: Dewan Perwakilan Rakyat Papua (disingkat DPR Papua atau DPRP) adalah lembaga perwakilan rakyat daerah yang berkedudukan sebagai unsur penyelenggara Pemerintahan Daerah di Provinsi Papua, Indonesia.
+tags: dewan perwakilan rakyat daerah provinsi, papua, dewan, perwakilan
 ---
 
-Dewan Perwakilan Rakyat Papua (disingkat DPR Papua atau DPRP ) adalah lembaga perwakilan rakyat daerah yang berkedudukan sebagai unsur penyelenggara Pemerintahan Daerah di Provinsi Papua, Indonesia. Sejak tahun 2024, DPRP beranggotakan 45 orang yang dipilih melalui pemilihan umum setiap lima tahun sekali dan 11 orang yang diangkat melalui jalur otonomi khusus sehingga total anggota DPRP berjumlah 56 orang.
+Dewan Perwakilan Rakyat Papua (disingkat DPR Papua atau DPRP) adalah lembaga perwakilan rakyat daerah yang berkedudukan sebagai unsur penyelenggara Pemerintahan Daerah di Provinsi Papua, Indonesia. Sejak tahun 2024, DPRP beranggotakan 45 orang yang dipilih melalui pemilihan umum setiap lima tahun sekali dan 11 orang yang diangkat melalui jalur otonomi khusus sehingga total anggota DPRP berjumlah 56 orang.
 Pimpinan DPRP terdiri dari 1 Ketua dan 3 Wakil Ketua yang berasal dari partai politik pemilik jumlah kursi dan suara terbanyak.
 Anggota DPRP yang sedang menjabat saat ini adalah hasil Pemilu 2024 yang dilantik pada 2 November 2024 oleh Ketua Pengadilan Tinggi Jayapura di Gedung DPR Papua. Komposisi anggota DPRP periode 2024-2029 terdiri dari 11 partai politik di mana Partai Golkar adalah partai politik pemilik kursi terbanyak yaitu 10 kursi disusul oleh PDI Perjuangan dan Partai NasDem yang juga meraih 7 kursi dan Partai Demokrat yang meraih 3 kursi.
 DPRP sedikit berbeda dengan DPRD Provinsi di provinsi-provinsi lain di Indonesia. Jumlah anggota DPRP adalah 11⁄4 kali lebih banyak dari jumlah anggota DPRD Provinsi lainnya. Ini dapat dilihat dalam Pasal 6 ayat (4) Undang-Undang Nomor 21 Tahun 2001 tentang Otonomi Khusus Bagi Provinsi Papua. DPRP memiliki tugas dan wewenang antara lain menetapkan Peraturan Daerah Khusus (Perdasus) dan Peraturan Daerah Provinsi (Perdasi), yakni peraturan-perundangan yang tidak dijumpai di provinsi-provinsi lain.

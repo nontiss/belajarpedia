@@ -1,14 +1,14 @@
 ---
 title: Gadis Arivia
 category: Filsuf Indonesia
-summary: Gadis Arivia Effendi ( ) adalah seorang aktivis gerakan perempuan, Doktor filsafat Universitas Indonesia, dan pendiri Yayasan Jurnal Perempuan.
-tags: filsuf indonesia, cerdik pandai minangkabau, aktivis indonesia, gadis, arivia
+summary: Gadis Arivia Effendi adalah seorang aktivis gerakan perempuan, Doktor filsafat Universitas Indonesia, dan pendiri Yayasan Jurnal Perempuan.
+tags: cerdik pandai minangkabau, aktivis indonesia, gadis, arivia
 ---
 
-Gadis Arivia Effendi ( ) adalah seorang aktivis gerakan perempuan, Doktor filsafat Universitas Indonesia, dan pendiri Yayasan Jurnal Perempuan.
+Gadis Arivia Effendi adalah seorang aktivis gerakan perempuan, Doktor filsafat Universitas Indonesia, dan pendiri Yayasan Jurnal Perempuan.
 Gadis Arivia mulai dikenal sejak peristiwa penangkapannya saat berdemonstrasi bersama puluhan ibu lainnya yang tergabung dalam Suara Ibu Peduli, menyuarakan isu kelangkaan susu bayi di bundaran Hotel Indonesia Jakarta, Februari 1998. Saat itu Gadis bersama dua ibu lainnya Wilasih Noviana dan Karlina Leksono ditangkap polisi.
 Ketertarikan Gadis soal studi feminisme sudah sejak masa kuliah filsafat. Saat itu, di Indonesia, feminisme masih menjadi teori atau wacana yang dianggap baru.
-Salah satu pemikir feminisme yang dikaguminya adalah Barbara Smith. Barbara dalam bukunya All the Women are White, All the Blacks are Men, But Some of Us are Brave , yang bersumber dari pidatonya pada 1979 menyebut feminisme adalah teori dan praktik politik yang berjuang untuk membebaskan (pembebasan total) semua perempuan. Di dalam negeri, dia mengagumi seorang dosennya Toeti Herati Nurhadi yang banyak meminjamkan buku-buku feminisme kepada Gadis.
+Salah satu pemikir feminisme yang dikaguminya adalah Barbara Smith. Barbara dalam bukunya All the Women are White, All the Blacks are Men, But Some of Us are Brave, yang bersumber dari pidatonya pada 1979 menyebut feminisme adalah teori dan praktik politik yang berjuang untuk membebaskan (pembebasan total) semua perempuan. Di dalam negeri, dia mengagumi seorang dosennya Toeti Herati Nurhadi yang banyak meminjamkan buku-buku feminisme kepada Gadis.
 Ia bekerja sebagai pengajar tetap studi feminisme dan filsafat kontemporer di Universitas Indonesia, Gadis mengabdikan diri sebagai Direktur Yayasan Jurnal Perempuan (YJP). Gadis juga sering menulis wacana-wacana feminisme di berbagai media, jurnal, dan buletin di dalam maupun di luar negeri.
 Pada tahun 2006, Gadis kerap menulis dan menjadi pembicara seputar kontroversi Rancangan Undang-Undang Antipornografi dan Pornoaksi.
 ## Riwayat hidup
@@ -29,6 +29,6 @@ Gadis mempunyai dua orang anak bernama Anisa dan Benjamin.
 Pada 11 Agustus 2006, Gadis Arivia dan Abdurrahman Wahid (Gus Dur) mendapatkan Tasrif Award-AJI sebagai Pejuang Kebebasan Pers 2006. Penghargaan ini diberikan oleh Aliansi Jurnalis Independen (AJI). Gus Dur dan Gadis dinilai memiliki semangat, visi, dan komitmen dalam memperjuangkan kebebasan berekpresi, persamaan hak, semangat keberagaman, dan demokrasi di Indonesia.
 Gus Dur dan Gadis dipilih oleh dewan juri yang terdiri dari budayawan Butet Kertaradjasa, pemimpin redaksi The Jakarta Post Endy Bayuni, dan Ketua Komisi Nasional Perempuan Chandra Kirana. Mereka berhasil menyisihkan 23 kandidat lain.
 ## Buku
-- Menuju Filsafat Berperspektif Feminis , Gadis Arivia, YJP, 2003
+- Menuju Filsafat Berperspektif Feminis, Gadis Arivia, YJP, 2003
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Gadis_Arivia

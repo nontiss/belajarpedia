@@ -2,7 +2,7 @@
 title: Rio de Janeiro
 category: Kota di Brasil
 summary: Rio de Janeiro (bermakna "Sungai Januari" dalam bahasa Portugis) merupakan ibu kota negara bagian Rio de Janeiro, Brasil. Kota ini mempunyai luas sebesar 1.256 km2 dan penduduk sekitar 6.150.000 juta jiwa (2004).
-tags: kota di brasil, rio de janeiro (kota), 1000 artikel penting wikipedia, janeiro
+tags: rio de janeiro, janeiro
 ---
 
 Rio de Janeiro (bermakna "Sungai Januari" dalam bahasa Portugis) merupakan ibu kota negara bagian Rio de Janeiro, Brasil. Kota ini mempunyai luas sebesar 1.256 km2 dan penduduk sekitar 6.150.000 juta jiwa (2004). Sekitar 10 juta orang tinggal di wilayah metropolitan Rio de Janeiro, yang saat ini merupakan kota terbesar keempat di dunia. Pada tahun 2012, Rio de Janeiro ditetapkan sebagai Situs Warisan Dunia UNESCO.

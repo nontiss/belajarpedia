@@ -1,11 +1,11 @@
 ---
 title: Nazaruddin Sjamsuddin
 category: Tokoh dari Bireuen
-summary: Prof. Dr. Nazaruddin Sjamsuddin , MA ( ) adalah mantan Ketua Komisi Pemilihan Umum (KPU) yang bertugas memantau jalannya Pemilu di Indonesia untuk periode 2001-2005, di mana Komisi Pemilihan Umum di Indonesia untuk pertama kalinya melakukan
-tags: tokoh dari bireuen, anggota komisi pemilihan umum republik indonesia, tokoh indonesia, nazaruddin, sjamsuddin
+summary: Prof. Dr. Nazaruddin Sjamsuddin, MA adalah mantan Ketua Komisi Pemilihan Umum (KPU) yang bertugas memantau jalannya Pemilu di Indonesia untuk periode 2001-2005, di mana Komisi Pemilihan Umum di Indonesia untuk pertama kalinya melakukan
+tags: anggota komisi pemilihan umum republik indonesia, tokoh indonesia, nazaruddin, sjamsuddin
 ---
 
-Prof. Dr. Nazaruddin Sjamsuddin , MA ( ) adalah mantan Ketua Komisi Pemilihan Umum (KPU) yang bertugas memantau jalannya Pemilu di Indonesia untuk periode 2001-2005, di mana Komisi Pemilihan Umum di Indonesia untuk pertama kalinya melakukan pemilihan presiden secara langsung pada tahun 2004 di bawah pimpinan Nazaruddin Sjamsuddin. Ia mempunyai empat orang anak hasil perkawinannya dengan Nurnida Ishak.
+Prof. Dr. Nazaruddin Sjamsuddin, MA adalah mantan Ketua Komisi Pemilihan Umum (KPU) yang bertugas memantau jalannya Pemilu di Indonesia untuk periode 2001-2005, di mana Komisi Pemilihan Umum di Indonesia untuk pertama kalinya melakukan pemilihan presiden secara langsung pada tahun 2004 di bawah pimpinan Nazaruddin Sjamsuddin. Ia mempunyai empat orang anak hasil perkawinannya dengan Nurnida Ishak.
 ## Pendidikan dan karier
 Setelah menyelesaikan SD, SMP, dan SMA di Aceh, Nazaruddin memasuki Fakultas Hukum dan Ilmu Pengetahuan Masyarakat (Bagian IPK yang kini dikenal sebagai Fakultas Ilmu Sosial dan Ilmu Politik) Universitas Indonesia pada tahun 1963, dan meraih gelar sarjana ilmu politik pada tahun 1970. Tahun-tahun berikutnya ia habiskan di Universitas Monash, Melbourne, Australia, dan memperoleh gelar M.A. dan Ph. D. dalam ilmu politik.
 Karier sebagai pengajar ilmu politik di UI ia rintis sejak 1968 ketika masih sebagai mahasiswa, dan dilanjutkan kembali sepulang kuliah di Australia dan terus mengabdi pada Universitas Indonesia hingga akhirnya diberi gelar Guru Besar dalam ilmu politik pada tahun 1993. Di luar Universitas Indonesia antara lain ia pernah menjadi wartawan dan kemudian Pemimpin Redaksi Indonesia Magazine, peneliti pada Lembaga Riset dan Kebudayaan Nasional (LIPI), dan anggota kelompok kerja pada perlbagai instansi pemerintahan. Pada tahun 1985 ia ikut mendirikan Asosiasi Ilmu Politik Indonesia (AIPI) dan pernah menjabat sebagai ketua. Ia juga pernah menjabat sebagai Deputi Bidang Pengkajian dan Pengembangan BP 7 Pusat, anggota MPR dan Badan Pekerja MPR, dan karier terakhirnya sebagai ketua Komisi Pemilihan Umum sejak tahun 2001.

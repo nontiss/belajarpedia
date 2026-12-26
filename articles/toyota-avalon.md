@@ -2,7 +2,7 @@
 title: Toyota Avalon
 category: Kendaraan Toyota
 summary: Toyota Avalon adalah mobil ukuran penuh yang diproduksi oleh Toyota. Ini adalah sedan Penggerak roda depan terbesar Toyota dan berfungsi sebagai kendaraan andalannya di Amerika Serikat, Kanada, Puerto Riko, Cina, dan Timur Tengah.
-tags: kendaraan toyota, sedan, toyota, avalon
+tags: sedan, toyota, avalon
 ---
 
 Toyota Avalon adalah mobil ukuran penuh yang diproduksi oleh Toyota. Ini adalah sedan Penggerak roda depan terbesar Toyota dan berfungsi sebagai kendaraan andalannya di Amerika Serikat, Kanada, Puerto Riko, Cina, dan Timur Tengah. Itu juga diproduksi di Australia dari April 2000 hingga Juni 2005, ketika itu diganti pada November 2006 oleh Toyota Aurion. Produksi pertama Avalon diluncurkan dari jalur perakitan TMMK di Georgetown, Kentucky, pada bulan September 1994. Model generasi kedua dirilis di Amerika Serikat dan Jepang pada tahun 1999. Toyota memasarkan Avalon sebagai pengganti Toyota Cressida, model yang dihentikan untuk pasar Amerika pada tahun 1992. Sementara Cressida adalah mobil penggerak roda belakang kelas menengah dengan mesin enam lurus, Avalon adalah penggerak roda depan, didukung oleh mesin V6. Dalam beberapa tahun terakhir, telah terjadi banyak tumpang tindih dengan rekan platformnya, Camry V6 dan Lexus ES, meskipun Avalon generasi ketiga dibedakan dengan menawarkan ruang kaki ekstra. Sejak 2013, Avalon diperkenalkan pada platform yang digunakan bersama Lexus ES. Pada 2013, Avalon dijual di Amerika Serikat, Kanada, Cina, Puerto Riko, Korea Selatan, dan Timur Tengah. Avalon adalah pulau legendaris yang ditampilkan dalam legenda Arthurian, sesuai dengan tradisi Toyota menamai sedan mereka dengan kata "mahkota" dalam berbagai bahasa (Crown, Corona, Camry, Corolla), jenis mahkota (Tiara), atau hal lainnya terkait dengan royalti (Tongkat Kerajaan).
@@ -11,7 +11,7 @@ Avalon pertama kali dibuat pada tahun 1994 untuk model tahun 1995. Trim level ya
 Untuk tahun 1998, Avalon mendapat facelift dengan lampu depan dan belakang yang baru, serta bagasi yang terbuka lebih lebar.
 Setelah produksi di Amerika digantikan oleh model baru, Avalon lama tetap diproduksi di Australia. Versi Australia memiliki lampu depan dan grille yang berbeda dari versi Amerika.
 ## Generasi Kedua (2000-2005)
-Avalon ini lebih besar dari model sebelumnya. Dipasarkan di Jepang dengan nama Pronard . Mesin yang digunakan adalah 1MZ-FE berkapasitas 3.0 liter dengan transmisi automatic.
+Avalon ini lebih besar dari model sebelumnya. Dipasarkan di Jepang dengan nama Pronard. Mesin yang digunakan adalah 1MZ-FE berkapasitas 3.0 liter dengan transmisi automatic.
 ## Generasi Ketiga (2005-2012)
 Avalon baru hanya untuk Amerika. Pronard tidak lagi dijual di Jepang. Avalon menggunakan mesin baru 3.5 liter 2GR-FE dengan Dual VVT-i yang membuatnya efisien dan ramah lingkungan. Transmisinya adalah automatic 5 speed. Avalon ditawarkan dalam trim level XL, XLS, Touring, dan Limited.
 Model facelift hadir untuk tahun 2008, dan memiliki transmisi automatic 6 speed. Untuk tahun 2009, semua model Avalon hadir dengan Vehicle Stability Control sebagai perlengkapan standard, dan model Touring tidak lagi diproduksi.

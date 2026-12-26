@@ -1,13 +1,13 @@
 ---
 title: Muhammad bin Jarir ath-Thabari
 category: Imam Sunni
-summary: Abu Ja'far Muhammad bin Jarir bin Yazid bin Katsir bin Ghalib al-Amali ath-Thabari ( , 838 M / 224 H- 923 M / 310 H) atau lebih dikenal sebagai Ibnu Jarir ath-Thabari adalah seorang sejarawan dan pemikir muslim dari Persia, lahir di daerah
-tags: imam sunni, cendekiawan sunni, perawi hadis, muhammad, jarir
+summary: Abu Ja'far Muhammad bin Jarir bin Yazid bin Katsir bin Ghalib al-Amali ath-Thabari (838 M / 224 H- 923 M / 310 H) atau lebih dikenal sebagai Ibnu Jarir ath-Thabari adalah seorang sejarawan dan pemikir muslim dari Persia, lahir di daerah
+tags: cendekiawan sunni, perawi hadis, muhammad, jarir
 ---
 
-Abu Ja'far Muhammad bin Jarir bin Yazid bin Katsir bin Ghalib al-Amali ath-Thabari ( , 838 M / 224 H- 923 M / 310 H) atau lebih dikenal sebagai Ibnu Jarir ath-Thabari adalah seorang sejarawan dan pemikir muslim dari Persia, lahir di daerah Amol atau Amuli, Thabaristan (sebelah selatan Laut Kaspia). Panggilannya Abu Ja'far.
+Abu Ja'far Muhammad bin Jarir bin Yazid bin Katsir bin Ghalib al-Amali ath-Thabari (838 M / 224 H- 923 M / 310 H) atau lebih dikenal sebagai Ibnu Jarir ath-Thabari adalah seorang sejarawan dan pemikir muslim dari Persia, lahir di daerah Amol atau Amuli, Thabaristan (sebelah selatan Laut Kaspia). Panggilannya Abu Ja'far.
 Ath-Thabari adalah cendekiawan yang suka berkelana. Banyak kota-kota yang beliau singgahi salah satunya yaitu Baghdad. Di Bagdhad, ia mempelajari Mazhab Syafi'i dari Hasan Za'farani, kemudian di Basra ia belajar dengan Abu Abdullah as-Shan’ani. Di Kufah ia belajar dengan Tsa'lab. Buku ini telah diterjemahkan ke dalam bahasa Inggris menjadi 40 jilid, berjudul The History of al-Tabari. Kitab ini berisi sejarah dunia hingga tahun 915, dan terkenal karena keakuratannya dalam menuliskan sejarah Arab dan Muslim.
-Karya lainnya yang juga terkenal berupa Tafsir Quran bernama Tafsir ath-Thabari , yang sering digunakan sebagai sumber oleh pemikir muslim lainnya, seperti Al-Baghawi, as-Suyuthi dan juga Ibnu Katsir.
+Karya lainnya yang juga terkenal berupa Tafsir Quran bernama Tafsir ath-Thabari, yang sering digunakan sebagai sumber oleh pemikir muslim lainnya, seperti Al-Baghawi, as-Suyuthi dan juga Ibnu Katsir.
 Ia hidup pada masa Khalifah Abbasiyah dari Al-Mu'tashim sampai Al-Muqtadir, saat Abbasiyah transisi dari puncak kejayaan menuju era penurunannya.
 ## Biografi
 Ath-Thabari lahir di Amol, Thabaristan (sekitar 20 km selatan Laut Kaspia) pada musim dingin tahun 838–39. Ia digambarkan sebagai keturunan Persia atau Arab. Dia menghafal al-Qur'an pada usia tujuh tahun, menjadi imam shalat yang berkualitas pada usia delapan tahun, dan mulai mempelajari hadis kenabian pada usia sembilan tahun. Dia meninggalkan rumah untuk belajar pada tahun 236 H (850/1 M), ketika dia berusia dua belas tahun. Dia mempertahankan hubungan dekat dengan kampung halamannya. Dia kembali setidaknya dua kali, kedua kalinya pada tahun 290 H (903 M), ketika sikapnya yang blak-blakan menyebabkan kegelisahan dan menyebabkan kepergiannya dengan cepat.

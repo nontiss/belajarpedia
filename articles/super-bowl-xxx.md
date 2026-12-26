@@ -2,12 +2,12 @@
 title: Super Bowl XXX
 category: Dallas Cowboys postseason
 summary: Super Bowl XXX was an American football game between the National Football Conference (NFC) champion Dallas Cowboys and the American Football Conference (AFC) champion Pittsburgh Steelers to decide the National Football League (NFL) champio
-tags: dallas cowboys postseason, pittsburgh steelers postseason, super bowl, super
+tags: pittsburgh steelers postseason, super bowl, super
 ---
 
 Super Bowl XXX was an American football game between the National Football Conference (NFC) champion Dallas Cowboys and the American Football Conference (AFC) champion Pittsburgh Steelers to decide the National Football League (NFL) champion for the 1995 season. The Cowboys defeated the Steelers by the score of 27–17, winning their fifth Super Bowl in team history. The game was played on January 28, 1996, at Sun Devil Stadium in Tempe, Arizona, the first time the Super Bowl was played in the Phoenix metropolitan area.
 Both teams entered the game trying to tie the San Francisco 49ers for the record for most Super Bowl wins by a franchise (5). The Cowboys, who posted a 12–4 regular season record, were making their eighth Super Bowl appearance, while the Steelers, who recorded an 11–5 regular season record, were making their fifth appearance. This was also the fifth rematch between Super Bowl teams. The game was the third time the two longtime rivals had met in a Super Bowl, the most between any two NFL teams. The two teams met previously in Super Bowl X in 1975 and Super Bowl XIII in 1979, with Pittsburgh having won both games. became the first cornerback to be named Super Bowl MVP by recording two interceptions in the second half, which the Cowboys converted into two touchdowns to prevent a Steelers comeback.
-As of , this is Dallas’ most recent Super Bowl victory and appearance.
+As of, this is Dallas’ most recent Super Bowl victory and appearance.
 ## Background
 ## Host selection process
 Sun Devil Stadium in Tempe, Arizona, the home of the Phoenix Cardinals and the Arizona State Sun Devils was originally chosen as the venue for Super Bowl XXVII on March 13, 1990. However, the NFL pulled that game from Arizona in the midst of a large entertainment and convention boycott to protest the state's refusal to adopt the Martin Luther King Jr. Day holiday. As a compromise, however, the NFL owners reserved Super Bowl XXX for Tempe on a "preliminary" and "conditional" basis. Arizona voters approved the MLK Day holiday in November 1992. The NFL responded by formally assigning Super Bowl XXX to Tempe at their March 1993 meeting in Palm Desert, California. No others cities put in a bid or were considered for the hosting duties.
@@ -17,7 +17,7 @@ For the Steelers, they started their playoff run with a 40–21 win over the Buf
 Pittsburgh then narrowly defeated the Indianapolis Colts, 20–16 to advance to their first Super Bowl since the 1979 season.
 ## Broadcasting
 The game was broadcast in the United States by NBC, including local NBC stations KXAS-TV in Dallas and WPXI-TV in Pittsburgh. The broadcast featured play-by-play announcer Dick Enberg and color commentators Phil Simms, Paul Maguire, and Jim Gray and Will McDonough on the sidelines. Greg Gumbel hosted all of the events with the help of NBC analysts Ahmad Rashad, Mike Ditka, Joe Gibbs, and Joe Montana.
-For the Super Bowl lead-out program, NBC broadcast an hour-long episode of Friends , "The One After the Superbowl", restarting a trend in which the prized post-Super Bowl time slot was given to an established program. Previously, networks typically used the occasion to premiere a new show, with little success. Of the new series premiering after the Super Bowl from 1983 to 1995, only The A-Team (NBC, after Super Bowl XVII), The Wonder Years (ABC, after XXII), and Homicide: Life on the Street (NBC, after XXVII) had lengthy runs.
+For the Super Bowl lead-out program, NBC broadcast an hour-long episode of Friends, "The One After the Superbowl", restarting a trend in which the prized post-Super Bowl time slot was given to an established program. Previously, networks typically used the occasion to premiere a new show, with little success. Of the new series premiering after the Super Bowl from 1983 to 1995, only The A-Team (NBC, after Super Bowl XVII), The Wonder Years (ABC, after XXII), and Homicide: Life on the Street (NBC, after XXVII) had lengthy runs.
 Honoring the 30th Super Bowl game, several past Super Bowl MVPs joined the coin toss ceremony (similar to 10 years earlier in Super Bowl XX, and then repeated every 10 years thereafter in Super Bowl XL and Super Bowl 50). Joe Montana, MVP of Super Bowls XVI, XIX, and XXIV, tossed the coin.
 ## Game summary
 ## First quarter
@@ -69,8 +69,8 @@ Turnovers are defined as the number of times losing the ball on interceptions an
 - Alternate referee: Bernie Kukar #86
 - Alternate umpire: Hendi Ancich #115 (umpire for XXIV)
 ## Popular culture
-A portion of this Super Bowl was "predicted" six years earlier by NBC series Quantum Leap . In the January 17, 1990 episode "All Americans", Al (Dean Stockwell) says in conversation with Sam (Scott Bakula), "I've been watching Super Bowl XXX. Ooo, Sam, the Steelers are down by 3. You wouldn't believe..." The Steelers were the AFC team in the game. They trailed by 3 twice in the game: unremarkably, early in the second quarter (3–0); but again at the critical turning point late in the 4th quarter (20–17) that ultimately gave the Cowboys the win and would lend credence to Al's suspense at the game's ending.
+A portion of this Super Bowl was "predicted" six years earlier by NBC series Quantum Leap. In the January 17, 1990 episode "All Americans", Al (Dean Stockwell) says in conversation with Sam (Scott Bakula), "I've been watching Super Bowl XXX. Ooo, Sam, the Steelers are down by 3. You wouldn't believe..." The Steelers were the AFC team in the game. They trailed by 3 twice in the game: unremarkably, early in the second quarter (3–0); but again at the critical turning point late in the 4th quarter (20–17) that ultimately gave the Cowboys the win and would lend credence to Al's suspense at the game's ending.
 Several characters in the 1996 Elmore Leonard crime novel Out of Sight watch the game on TV, with one betting on it.
-In the third episode of the first season of Better Call Saul , "Nacho", Mike Ehrmantraut mentioned a case when he was a police officer in Philadelphia that a bookie took six million dollars in bets for this game and disappeared after losing the bet.
+In the third episode of the first season of Better Call Saul, "Nacho", Mike Ehrmantraut mentioned a case when he was a police officer in Philadelphia that a bookie took six million dollars in bets for this game and disappeared after losing the bet.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Super_Bowl_XXX

@@ -12,72 +12,72 @@ Desa Talagajaya merupakan Desa IDT dengan wilayah ± 70% tanah darat atau Perbuk
 ## 1983 - 1985
 Pada awalnya, desa Talagajaya dikepalai oleh seorang pejabat sementara yakni Bapak Natadipura yang berpendidikan SR sampai tahun 1985 yang pada saat itu jumlah penduduk Desa Talagajaya berjumlah 925 jiwa yang terdiri dari 275 kepala keluarga, 502 perempuan dan 423 laki-laki. Mulai pada tahun 1985, Desa Talagajaya memiliki Kepala Desa definitif.
 ## 1985 - 1993
-Kepala Desa : Agus Sutiana
-Sekdes 1 : Natadipura
-Sekdes 2 : Endin Syamsudin
-Kaur Pemerintahan : Adar Sudarsana
-Kaur Ekbang : Suparman
-Kaur Kesra : H. Udin Muktapin
-Kaur Umum : Ojo
-Kadus 1 : Suramiharja
-Kadus 2 : Sajili
-LMD : Adang Sutisna
-LKMD : Tosin Rukmana
-MUI : Endang Salman
+Kepala Desa: Agus Sutiana
+Sekdes 1: Natadipura
+Sekdes 2: Endin Syamsudin
+Kaur Pemerintahan: Adar Sudarsana
+Kaur Ekbang: Suparman
+Kaur Kesra: H. Udin Muktapin
+Kaur Umum: Ojo
+Kadus 1: Suramiharja
+Kadus 2: Sajili
+LMD: Adang Sutisna
+LKMD: Tosin Rukmana
+MUI: Endang Salman
 Pada tahun 1993, penduduk Desa Talagajaya bertambah menjadi 1750 jiwa yang terdiri dari 452 Kepala Keluarga.
 ## 1993 - 2002
-Kepala Desa : Endin Syamsudin
-Sekdes 1 : Mamadurahman
-Kaur Pemerintahan : Kosim
-Kaur Ekbang : Ruhaedin
-Kaur Kesra : H. Udin Muktapin
-Kaur Umum : Oha
-Kadus 1 : Karna
-Kadus 2 : Saepullah
-BPD : Endang Salman
-LPM : Adang Sutisna
-MUI : Endang Salman
+Kepala Desa: Endin Syamsudin
+Sekdes 1: Mamadurahman
+Kaur Pemerintahan: Kosim
+Kaur Ekbang: Ruhaedin
+Kaur Kesra: H. Udin Muktapin
+Kaur Umum: Oha
+Kadus 1: Karna
+Kadus 2: Saepullah
+BPD: Endang Salman
+LPM: Adang Sutisna
+MUI: Endang Salman
 ## 2002 - 2008
-Kepala Desa : Tarman
-Sekdes 1 : Mamadurahman
-Kaur Pemerintahan : Toto Patonah
-Kaur Ekbang : Hapidin
-Kaur Kesra : H. Udin Muktapin
-Kaur Umum : Ade Syamsudin
-Kadus 1 : Mulyadi
-Kadus 2 : Endang Suherman
-BPD : Endang Salman
-LPM : Agus Sutiana
-MUI : Endang Salman
+Kepala Desa: Tarman
+Sekdes 1: Mamadurahman
+Kaur Pemerintahan: Toto Patonah
+Kaur Ekbang: Hapidin
+Kaur Kesra: H. Udin Muktapin
+Kaur Umum: Ade Syamsudin
+Kadus 1: Mulyadi
+Kadus 2: Endang Suherman
+BPD: Endang Salman
+LPM: Agus Sutiana
+MUI: Endang Salman
 Pada tahun 2008, penduduk Talagajaya bertambah menjadi 2986 jiwa yang terdiri dari 872 Kepala Keluarga.
 ## 2008 - 2022
-Kepala Desa : Deni Hendra Purnama
-Sekdes 1 : Asep Suryono
-Kaur Pemerintahan : Adar Sudarsana
-Kaur Ekbang : Hapidin
-Kaur Kesra : Ade Syamsudin
-Kaur Umum : MA Mulayana
-Bendahara Desa : Siti Aisyah
-Kadus 1 : Mulyadi
-Kadus 2 : Endang Suherman
-BPD : Tosin Rukmana
-LPM : Agus Sutiana
-MUI : Dadang Damanhuri
+Kepala Desa: Deni Hendra Purnama
+Sekdes 1: Asep Suryono
+Kaur Pemerintahan: Adar Sudarsana
+Kaur Ekbang: Hapidin
+Kaur Kesra: Ade Syamsudin
+Kaur Umum: MA Mulayana
+Bendahara Desa: Siti Aisyah
+Kadus 1: Mulyadi
+Kadus 2: Endang Suherman
+BPD: Tosin Rukmana
+LPM: Agus Sutiana
+MUI: Dadang Damanhuri
 Pada tahun 2022, penduduk desa Talagajaya bertambah menjadi 3056 jiwa yang terdiri dari 896 Kepala Keluarga, 1484 Laki-laki dan 1572 Perempuan.
 ## 2023 - Sekarang
-Kepala Desa : Deni Hendra Purnama
-Sekdes 1 : Asep Suryono
-Kaur Pemerintahan : Adar Sudarsana
-Kaur Ekbang : Endang Suherman
-Kaur Kesra : A. Rahman Nurdin
-Kaur Umum : Dadan Kurnia
-Bendahara Desa : M. Fahmi
-Kadus 1 : Agus Setiawan
-Kadus 2 : Hapidin
-Kadus 3 : Yakub
-BPD : Endin S
-LPM : Agus Sutiana
-MUI : Dadang Damanhuri
+Kepala Desa: Deni Hendra Purnama
+Sekdes 1: Asep Suryono
+Kaur Pemerintahan: Adar Sudarsana
+Kaur Ekbang: Endang Suherman
+Kaur Kesra: A. Rahman Nurdin
+Kaur Umum: Dadan Kurnia
+Bendahara Desa: M. Fahmi
+Kadus 1: Agus Setiawan
+Kadus 2: Hapidin
+Kadus 3: Yakub
+BPD: Endin S
+LPM: Agus Sutiana
+MUI: Dadang Damanhuri
 Pada tahun 2023, penduduk desa Talagajaya bertambah menjadi 3556 jiwa yang terdiri dari 896 Kepala Keluarga, 1484 Laki-laki dan 1572 Perempuan.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Talagajaya,_Banjarwangi,_Garut

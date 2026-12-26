@@ -2,7 +2,7 @@
 title: Alan Johnston
 category: Kelahiran 1962
 summary: Alan Graham Johnston (lahir pada 17 Mei 1962) adalah seorang wartawan Britania Raya yang bekerja untuk stasiun televisi BBC. Ia adalah wartawan lepas BBC di Uzbek, Afganistan dan di Jalur Gaza.
-tags: kelahiran 1962, tokoh britania raya, johnston
+tags: tokoh britania raya, johnston
 ---
 
 Alan Graham Johnston (lahir pada 17 Mei 1962) adalah seorang wartawan Britania Raya yang bekerja untuk stasiun televisi BBC. Ia adalah wartawan lepas BBC di Uzbek, Afganistan dan di Jalur Gaza. Pada 12 Maret 2007 ketika membuat laporan di Gaza, ia telah diculik oleh kumpulan yang menamakan mereka sebagai 'Tentara Islam'. Ia akhirnya berhasil dibebaskan 4 bulan kemudian yaitu pada 4 Juli 2007.

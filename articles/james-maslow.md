@@ -2,14 +2,14 @@
 title: James Maslow
 category: Kelahiran 1990
 summary: James David Maslow (lahir 16 Juli 1990) adalah pemeran Amerika Serikat, penyanyi dan penulis lagu terkenal karena memainkan peran James Diamond di Nickelodeon Big Time Rush dan merupakan anggota dari grup vokal laki-laki dengan nama yang sa
-tags: kelahiran 1990, pemeran amerika serikat, yahudi-amerika, james, maslow
+tags: pemeran amerika serikat, yahudi-amerika, james, maslow
 ---
 
 James David Maslow (lahir 16 Juli 1990) adalah pemeran Amerika Serikat, penyanyi dan penulis lagu terkenal karena memainkan peran James Diamond di Nickelodeon Big Time Rush dan merupakan anggota dari grup vokal laki-laki dengan nama yang sama. Dia juga membintangi sebagai Kevin Mohr di serial aslinya SONY Crackle diasingkan.
 Pada tahun 2014, Maslow berkompetisi sebagai kontestan pada musim kedelapan belas dari Dancing with the Stars, di mana ia mencapai tempat keempat.
 ## Kehidupan sebelumnya
 Maslow dilahirkan di Kota New York, New York, dan dibesarkan di La Jolla, California. Ayahnya adalah seorang Yahudi dan ibunya adalah seorang Katolik; ia dibesarkan sebagai Yahudi. Ia menghadiri sekolah Ibrani enam hari seminggu selama masa kecilnya, dan dirayakan menjadi Bar Mitzvah. Dia menggambarkan dirinya sebagai "orang yang religius dan spiritual".
-Pada usia enam, Maslow mulai pelatihan sebagai penyanyi ketika orang tuanya menempatkannya di San Diego Paduan Suara Anak. Dia menghadiri La Jolla dan Torrey Pines sekolah dasar, Muirlands Sekolah Tengah, dan San Diego School of Creative dan Seni Pertunjukan. Ia memiliki peran kecil di San Diego Opera produksi La bohème ketika ia berusia 10 tahun. Dia menghadiri bertindak kamp di La Jolla Playhouse, mendapat pertamanya agen ketika ia berusia 14, dan dilakukan sebagai Marius dalam produksi Les Miserables. Pengunduran Diri dari San Diego School of Kreatif dan Seni Pertunjukan (SDSCPA) pertengahan jalan melalui kelas 10, Maslow beralih ke Coronado School of the Arts ( CoSA). Dia lulus dari CoSA pada tahun 2007 di departemen teater musikal.
+Pada usia enam, Maslow mulai pelatihan sebagai penyanyi ketika orang tuanya menempatkannya di San Diego Paduan Suara Anak. Dia menghadiri La Jolla dan Torrey Pines sekolah dasar, Muirlands Sekolah Tengah, dan San Diego School of Creative dan Seni Pertunjukan. Ia memiliki peran kecil di San Diego Opera produksi La bohème ketika ia berusia 10 tahun. Dia menghadiri bertindak kamp di La Jolla Playhouse, mendapat pertamanya agen ketika ia berusia 14, dan dilakukan sebagai Marius dalam produksi Les Miserables. Pengunduran Diri dari San Diego School of Kreatif dan Seni Pertunjukan (SDSCPA) pertengahan jalan melalui kelas 10, Maslow beralih ke Coronado School of the Arts (CoSA). Dia lulus dari CoSA pada tahun 2007 di departemen teater musikal.
 ## Karier
 ## Big Time Rush
 Big Time Rush adalah grup pop bernyanyi Amerika yang terbentuk pada tahun 2009. Tiga anggota lainnya adalah Kendall Schmidt, Carlos Pena, Jr, dan Logan Henderson, semua pada vokal. Maslow adalah salah satu vokalis utama band.

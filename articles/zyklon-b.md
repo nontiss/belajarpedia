@@ -1,11 +1,11 @@
 ---
 title: Zyklon B
 category: Sianida
-summary: Zyklon B ( adalah merk dagang dari pestisida berbasis sianida yang ditemukan awal tahun 1920-an.
-tags: sianida, penemuan jerman, infrastruktur holokaus, zyklon
+summary: Zyklon B adalah merk dagang dari pestisida berbasis sianida yang ditemukan awal tahun 1920-an.
+tags: penemuan jerman, infrastruktur holokaus, zyklon
 ---
 
-Zyklon B ( adalah merk dagang dari pestisida berbasis sianida yang ditemukan awal tahun 1920-an. Produk ini terkenal karena digunakan oleh Jerman Nazi untuk membunuh 1,2 juta orang, termasuk di antaranya sekitar 960.000 Yahudi di kamar gas dan kamp konsentrasi selama Holokaus. Angka ini menunjukkan sebagian dari sekitar 11 juta orang, 5,5 sampai 6 juta orang di antaranya, dibunuh oleh rezim Nazi.
+Zyklon B adalah merk dagang dari pestisida berbasis sianida yang ditemukan awal tahun 1920-an. Produk ini terkenal karena digunakan oleh Jerman Nazi untuk membunuh 1,2 juta orang, termasuk di antaranya sekitar 960.000 Yahudi di kamar gas dan kamp konsentrasi selama Holokaus. Angka ini menunjukkan sebagian dari sekitar 11 juta orang, 5,5 sampai 6 juta orang di antaranya, dibunuh oleh rezim Nazi.
 Zyklon B terdiri dari hidrogen sianida, stabiliser, tanda pembau (etil bromoasetat), dan beberapa adsorben. Zyklon A sebelumnya telah diproduksi, berbentuk pestisida cair yang melepaskan hidrogen sianida bila direaksikan dengan air. Setelah penemuan Zyklon B, produksi Zyklon A dihentikan.
 Salah satu penemu Zyklon B, kimiawan dan pebisnis Bruno Tesch dihukum mati oleh Inggris tahun 1946 untuk perannya di Holokaus.
 ## Penggunaan pada manusia

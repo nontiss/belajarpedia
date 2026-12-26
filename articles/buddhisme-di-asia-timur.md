@@ -2,7 +2,7 @@
 title: Buddhisme di Asia Timur
 category: Buddhisme menurut negara
 summary: Buddhisme di Asia Timur berkembang setelah para pedagang dari Asia Tengah memperkenalkan Buddhisme di Tiongkok.
-tags: buddhisme menurut negara, buddhisme, timur
+tags: buddhisme, timur
 ---
 
 Buddhisme di Asia Timur berkembang setelah para pedagang dari Asia Tengah memperkenalkan Buddhisme di Tiongkok. Setelah menganut Buddhisme, para biksu Tiongkok pergi ke Semenanjung Korea untuk memperkenalkan Buddhisme ke dinasti-dinasti Korea. Buddhisme berkembang di Tiongkok dan Korea pada abad ke-6 dan ke-7 Masehi. Buddhisme juga turut berkembang di Kepulauan Jepang.

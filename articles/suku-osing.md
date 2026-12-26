@@ -1,14 +1,14 @@
 ---
 title: Suku Osing
 category: Kelompok etnik di Indonesia
-summary: Suku Osing , juga disebut sebagai Laros (akronim dari Lare Osing ) atau Wong Blambangan , terkadang diucapkan Jawa Osing adalah sub-etnis Jawa yang berasal dari wilayah paling timur pulau Jawa (terutama di Banyuwangi), Jawa Timur.
-tags: kelompok etnik di indonesia, suku bangsa di jawa timur, osing
+summary: Suku Osing, juga disebut sebagai Laros (akronim dari Lare Osing) atau Wong Blambangan, terkadang diucapkan Jawa Osing adalah sub-etnis Jawa yang berasal dari wilayah paling timur pulau Jawa (terutama di Banyuwangi), Jawa Timur.
+tags: suku bangsa di jawa timur, osing
 ---
 
-Suku Osing , juga disebut sebagai Laros (akronim dari Lare Osing ) atau Wong Blambangan , terkadang diucapkan Jawa Osing adalah sub-etnis Jawa yang berasal dari wilayah paling timur pulau Jawa (terutama di Banyuwangi), Jawa Timur. Mereka adalah penduduk asli Banyuwangi dan merupakan keturunan Kerajaan Blambangan. Orang Osing terutama mendiami bagian utara dan tengah Kabupaten Banyuwangi.
-Orang Osing menggunakan bahasa Osing yang masih termasuk dialek dari bahasa Jawa. Walaupun termasuk sub-etnis Jawa, kebudayaan Osing berbeda dengan suku Jawa pada umumnya karena banyaknya pengaruh budaya dari suku Bali. Kata Osing sendiri berasal dari bahasa Bali tusing yang artinya tidak .
+Suku Osing, juga disebut sebagai Laros (akronim dari Lare Osing) atau Wong Blambangan, terkadang diucapkan Jawa Osing adalah sub-etnis Jawa yang berasal dari wilayah paling timur pulau Jawa (terutama di Banyuwangi), Jawa Timur. Mereka adalah penduduk asli Banyuwangi dan merupakan keturunan Kerajaan Blambangan. Orang Osing terutama mendiami bagian utara dan tengah Kabupaten Banyuwangi.
+Orang Osing menggunakan bahasa Osing yang masih termasuk dialek dari bahasa Jawa. Walaupun termasuk sub-etnis Jawa, kebudayaan Osing berbeda dengan suku Jawa pada umumnya karena banyaknya pengaruh budaya dari suku Bali. Kata Osing sendiri berasal dari bahasa Bali tusing yang artinya tidak.
 ## Bahasa
-Suku Osing bertutur bahasa Osing yang merupakan turunan dari bahasa Jawa Pertengahan. Bahasa Osing masih termasuk varian dari bahasa Jawa modern yang terpisah agak jauh dengan dialek Jawa lainnya dan masih banyak menggunakan kosakata dari bahasa bahasa Jawa Pertengahan versi awal, selain itu bahasa Osing menggunakan diftongisasi khusus (perubahan vokal i menjadi ai dan vokal u menjadi au ) yang tidak ditemui di dialek Jawa manapun. Selain itu, terdapat juga pengaruh bahasa Bali, seperti kata sing (tidak) dan bojog (monyet).
+Suku Osing bertutur bahasa Osing yang merupakan turunan dari bahasa Jawa Pertengahan. Bahasa Osing masih termasuk varian dari bahasa Jawa modern yang terpisah agak jauh dengan dialek Jawa lainnya dan masih banyak menggunakan kosakata dari bahasa bahasa Jawa Pertengahan versi awal, selain itu bahasa Osing menggunakan diftongisasi khusus (perubahan vokal i menjadi ai dan vokal u menjadi au) yang tidak ditemui di dialek Jawa manapun. Selain itu, terdapat juga pengaruh bahasa Bali, seperti kata sing (tidak) dan bojog (monyet).
 ## Kepercayaan
 Pada awal terbentuknya masyarakat Osing kepercayaan utama suku Osing adalah Hindu-Buddha seperti halnya Majapahit. Namun berkembangnya kerajaan Islam di Pantura menyebabkan agama Islam dengan cepat menyebar di kalangan suku Osing. Berkembangnya Islam dan masuknya pengaruh luar lain di dalam masyarakat Osing juga dipengaruhi oleh usaha VOC dalam menguasai daerah Blambangan. Masyarakat Osing mempunyai tradisi puputan, seperti halnya masyarakat Bali. Puputan adalah perang terakhir hingga darah penghabisan sebagai usaha terakhir mempertahankan diri terhadap serangan musuh yang lebih besar dan kuat. Tradisi ini pernah menyulut peperangan besar yang disebut Puputan Bayu pada tahun 1771 M.
 ## Demografi

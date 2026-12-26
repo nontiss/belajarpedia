@@ -1,11 +1,11 @@
 ---
 title: Esteban Cambiasso
 category: Pemain sepak bola Argentina
-summary: Esteban Matías Cambiasso Deleau ( ; lahir 18 Agustus 1980), dijuluki "Cuchu" , adalah mantan pemain sepak bola profesional Argentina yang bermain sebagai gelandang.
-tags: pemain sepak bola argentina, pemain piala konfederasi fifa 2005, pemain piala dunia fifa 2006, esteban, cambiasso
+summary: Esteban Matías Cambiasso Deleau (lahir 18 Agustus 1980), dijuluki "Cuchu", adalah mantan pemain sepak bola profesional Argentina yang bermain sebagai gelandang.
+tags: pemain piala konfederasi fifa 2005, pemain piala dunia fifa 2006, esteban, cambiasso
 ---
 
-Esteban Matías Cambiasso Deleau ( ; lahir 18 Agustus 1980), dijuluki "Cuchu" , adalah mantan pemain sepak bola profesional Argentina yang bermain sebagai gelandang.
+Esteban Matías Cambiasso Deleau (lahir 18 Agustus 1980), dijuluki "Cuchu", adalah mantan pemain sepak bola profesional Argentina yang bermain sebagai gelandang.
 Selama kariernya, Cambiasso memenangkan 21 gelar resmi, yang sebagian besar dimenangkan selama sepuluh musim di Inter Milan, termasuk lima gelar Scudetto dan Liga Champions UEFA 2009–2010.
 Internasional penuh sejak tahun 2000, Cambiasso memenangkan 52 caps untuk Argentina dan mewakili negaranya di Piala Dunia 2006, yang Piala Konfederasi 2005, dan di Copa América di 2007 dan 2011.
 ## Karier klub

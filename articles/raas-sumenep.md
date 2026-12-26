@@ -1,17 +1,17 @@
 ---
 title: Raas, Sumenep
 category: Ensiklopedia
-summary: Raas , atau Ra'as , adalah salah satu kecamatan kepulauan yang berada di Kabupaten Sumenep, Provinsi Jawa Timur, Indonesia.
+summary: Raas, atau Ra'as, adalah salah satu kecamatan kepulauan yang berada di Kabupaten Sumenep, Provinsi Jawa Timur, Indonesia.
 tags: sumenep
 ---
 
-Raas , atau Ra'as , adalah salah satu kecamatan kepulauan yang berada di Kabupaten Sumenep, Provinsi Jawa Timur, Indonesia.
+Raas, atau Ra'as, adalah salah satu kecamatan kepulauan yang berada di Kabupaten Sumenep, Provinsi Jawa Timur, Indonesia.
 ## Geografi dan Demografi
-Kecamatan Raas mempunyai wilayah seluas 38,9 km 2 . Wilayah Kecamatan Raas meliputi 9 desa. Kecamatan Raas terdiri dari 14 pulau. Sebanyak 9 pulau berpenghuni, dan 5 pulau tidak berpenghuni. Pada sisi sebelah utara kecamatan ini dibatasi oleh Selat Madura, sebelah selatan dibatasi Laut Jawa, sebelah timur dibatasi oleh Selat Kangean, dan sebelah barat dibatasi oleh Selat Sepudi.
-Jumlah penduduk Kecamatan Raas berjumlah 34.784 jiwa (Bappeda Kab. Sumenep, 2003). Komposisi penduduk Kecamatan Raas terdiri dari laki-laki sebanyak 17.046 jiwa (49,01 %) dan perempuan 17.738 jiwa (50,99 %). Rasio jenis kelamin sebesar 96,1 % dengan kepadatan penduduk sebanyak 894,19 jiwa/km 2 .
+Kecamatan Raas mempunyai wilayah seluas 38,9 km 2. Wilayah Kecamatan Raas meliputi 9 desa. Kecamatan Raas terdiri dari 14 pulau. Sebanyak 9 pulau berpenghuni, dan 5 pulau tidak berpenghuni. Pada sisi sebelah utara kecamatan ini dibatasi oleh Selat Madura, sebelah selatan dibatasi Laut Jawa, sebelah timur dibatasi oleh Selat Kangean, dan sebelah barat dibatasi oleh Selat Sepudi.
+Jumlah penduduk Kecamatan Raas berjumlah 34.784 jiwa (Bappeda Kab. Sumenep, 2003). Komposisi penduduk Kecamatan Raas terdiri dari laki-laki sebanyak 17.046 jiwa (49,01 %) dan perempuan 17.738 jiwa (50,99 %). Rasio jenis kelamin sebesar 96,1 % dengan kepadatan penduduk sebanyak 894,19 jiwa/km 2.
 ## Sarana dan prasarana
 ## Perhubungan
-Panjang jalan darat secara keseluruhan sepanjang 50,443 kilometer, dengan kondisi jalan rusak 14,41% dan rusak berat 19,82%. Sarana angkutan darat bermotor terdiri dari truk, pick up , Viar (Sepeda Motor Roda 3) sepeda motor, Becak Motor dan tidak bermotor terdiri dari becak dan sepeda dan Grobak.
+Panjang jalan darat secara keseluruhan sepanjang 50,443 kilometer, dengan kondisi jalan rusak 14,41% dan rusak berat 19,82%. Sarana angkutan darat bermotor terdiri dari truk, pick up, Viar (Sepeda Motor Roda 3) sepeda motor, Becak Motor dan tidak bermotor terdiri dari becak dan sepeda dan Grobak.
 ## Kelistrikan
 Penerangan listrik di Kecamatan Ra’as menggunakan PLTD yang dikelola oleh PLN, yang hanya hidup 12 Jam saja. Namun di kepulauan kecil di sekitar pulau Raas ada beberapa pulau yang sudah menggunakan PLTS.
 ## Telekomunikasi

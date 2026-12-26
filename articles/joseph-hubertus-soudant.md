@@ -1,11 +1,11 @@
 ---
 title: Joseph Hubertus Soudant
 category: Uskup Belanda
-summary: Mgr. Joseph Hubertus Soudant, ( ) adalah Uskup Gereja Katolik Roma untuk Keuskupan Palembang sejak 5 April 1963 hingga 20 Mei 1997. Sebelumnya, ia menjabat Uskup Koajutor pada keuskupan yang sama sejak ditunjuk pada 3 Januari 1961.
-tags: uskup belanda, tokoh dari maastricht, joseph, hubertus, soudant
+summary: Mgr. Joseph Hubertus Soudant, adalah Uskup Gereja Katolik Roma untuk Keuskupan Palembang sejak 5 April 1963 hingga 20 Mei 1997. Sebelumnya, ia menjabat Uskup Koajutor pada keuskupan yang sama sejak ditunjuk pada 3 Januari 1961.
+tags: tokoh dari maastricht, joseph, hubertus, soudant
 ---
 
-Mgr. Joseph Hubertus Soudant, ( ) adalah Uskup Gereja Katolik Roma untuk Keuskupan Palembang sejak 5 April 1963 hingga 20 Mei 1997. Sebelumnya, ia menjabat Uskup Koajutor pada keuskupan yang sama sejak ditunjuk pada 3 Januari 1961.
+Mgr. Joseph Hubertus Soudant, adalah Uskup Gereja Katolik Roma untuk Keuskupan Palembang sejak 5 April 1963 hingga 20 Mei 1997. Sebelumnya, ia menjabat Uskup Koajutor pada keuskupan yang sama sejak ditunjuk pada 3 Januari 1961.
 ## Masa kecil
 Soudant dilahirkan di Herr, Belanda pada tanggal 30 Maret 1922 dari ayah seorang tukang bangunan bernama Willem Hubertus Soudant dan ibu bernama Helena Hubertina Beckers. Sehari setelah kelahirannya, ia dibaptis di Gereja Santo Petrus, Herr. Pada 26 Oktober 1932, ia menerima Sakramen Penguatan.
 ## Masuk seminari dan menjadi imam

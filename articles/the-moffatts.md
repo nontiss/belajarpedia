@@ -2,7 +2,7 @@
 title: The Moffatts
 category: Grup musik Kanada
 summary: The Moffats adalah sebuah grup musik asal Kanada yang ber-genre pop/rock. Band ini terdiri dari 4 bersaudara, yaitu Scott, Clint, Bob dan Dave Moffatt. Saudara tertuanya, Scott, lahir pada tanggal 30 Maret 1983 di Whitehorse, Yukon.
-tags: grup musik kanada, moffatts
+tags: moffatts
 ---
 
 The Moffats adalah sebuah grup musik asal Kanada yang ber-genre pop/rock. Band ini terdiri dari 4 bersaudara, yaitu Scott, Clint, Bob dan Dave Moffatt. Saudara tertuanya, Scott, lahir pada tanggal 30 Maret 1983 di Whitehorse, Yukon. Tidak sampai setahun kemudian, pada tanggal 8 Maret 1984, lahir 3 saudara kembar, yaitu Bob, Clint dan Dave di Vancouver, British Columbia. Meskipun lahir pada tanggal yang sama, Bob dan Client adalah kembar identik sementara Dave bukan.

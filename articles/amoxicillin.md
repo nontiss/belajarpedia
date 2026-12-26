@@ -2,7 +2,7 @@
 title: Amoxicillin
 category: 4-Hydroxyphenyl compounds
 summary: Amoxicillin is an antibiotic medication belonging to the aminopenicillin class of the penicillin family. The drug is used to treat and prevent bacterial infections
-tags: 4-hydroxyphenyl compounds, carboxylic acids, enantiopure drugs, amoxicillin
+tags: carboxylic acids, enantiopure drugs, amoxicillin
 ---
 
 Amoxicillin is an antibiotic medication belonging to the aminopenicillin class of the penicillin family. The drug is used to treat and prevent bacterial infections
@@ -34,7 +34,7 @@ Adverse effects are similar to those for other β-lactam antibiotics, including 
 Rarer adverse effects include mental and behavioral changes, lightheadedness, insomnia, hyperactivity, agitation, confusion, anxiety, sensitivity to lights and sounds, and unclear thinking. Immediate medical care is required upon the first signs of these adverse effects. Amoxicillin-induced neurotoxicity has been especially associated with plasma concentrations of greater than 110 mg/L.
 The onset of an allergic reaction to amoxicillin can be very sudden and intense; emergency medical attention must be sought as quickly as possible. The initial phase of such a reaction often starts with a change in mental state; a skin rash with intense itching (often beginning in the fingertips and around the groin area and rapidly spreading); and sensations of fever, nausea, and vomiting. Any other symptoms that seem even remotely suspicious must be taken very seriously. However, more mild allergy symptoms, such as a rash, can occur at any time during treatment, even up to a week after treatment has ceased. For some people allergic to amoxicillin, the adverse effects can be fatal due to anaphylaxis.
 There is poor reporting of adverse effects of amoxicillin from clinical trials. For this reason, the severity and frequency of adverse effects from amoxicillin are probably higher than reported in clinical trials.
-The rash is described as maculopapular or morbilliform (measles-like; therefore, in medical literature, it is called "amoxicillin-induced morbilliform rash". ). It starts on the trunk and can spread from there. This rash is unlikely to be a true allergic reaction and is not a contraindication for future amoxicillin usage, nor should the current regimen necessarily be stopped. However, this common amoxicillin rash and a dangerous allergic reaction cannot easily be distinguished by inexperienced persons, so a healthcare professional is often required to distinguish between the two.
+The rash is described as maculopapular or morbilliform (measles-like; therefore, in medical literature, it is called "amoxicillin-induced morbilliform rash".). It starts on the trunk and can spread from there. This rash is unlikely to be a true allergic reaction and is not a contraindication for future amoxicillin usage, nor should the current regimen necessarily be stopped. However, this common amoxicillin rash and a dangerous allergic reaction cannot easily be distinguished by inexperienced persons, so a healthcare professional is often required to distinguish between the two.
 A nonallergic amoxicillin rash may also be an indicator of infectious mononucleosis. Some studies indicate about 80–90% of patients with acute Epstein–Barr virus infection treated with amoxicillin or ampicillin develop such a rash.
 ## Interactions
 Amoxicillin may interact with these drugs:

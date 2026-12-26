@@ -2,7 +2,7 @@
 title: Lignin
 category: Biokimia
 summary: Lignin atau zat kayu adalah salah satu zat komponen penyusun tumbuhan. Komposisi bahan penyusun ini berbeda-beda bergantung jenisnya. Lignin terutama terakumulasi pada batang tumbuhan berbentuk pohon dan semak.
-tags: biokimia, botani, fenilpropanoid, lignin
+tags: botani, fenilpropanoid, lignin
 ---
 
 Lignin atau zat kayu adalah salah satu zat komponen penyusun tumbuhan. Komposisi bahan penyusun ini berbeda-beda bergantung jenisnya. Lignin terutama terakumulasi pada batang tumbuhan berbentuk pohon dan semak. Pada batang, lignin berfungsi sebagai bahan pengikat komponen penyusun lainnya, sehingga suatu pohon bisa berdiri tegak (seperti semen pada sebuah batang beton).

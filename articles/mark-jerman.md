@@ -2,7 +2,7 @@
 title: Mark Jerman
 category: Mata uang Eropa
 summary: Deutsche Mark (DM, DEM) atau Mark Jerman adalah mata uang resmi Jerman Barat dari 1948 hingga penyatuan Jerman pada 1990 dan mata uang resmi Jerman sejak saat itu hingga diperkenalkannya euro pada 1999.
-tags: mata uang eropa, jerman
+tags: jerman
 ---
 
 Deutsche Mark (DM, DEM) atau Mark Jerman adalah mata uang resmi Jerman Barat dari 1948 hingga penyatuan Jerman pada 1990 dan mata uang resmi Jerman sejak saat itu hingga diperkenalkannya euro pada 1999. Deutsche Mark pertama kali dikeluarkan pada tahun 1948 saat pendudukan sekutu menggantikan Reichsmark. Tahun 1999, ketika mark digantikan euro, koin dan uang kertas mark masih beredar hingga awal 2002.

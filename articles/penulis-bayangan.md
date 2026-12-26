@@ -2,7 +2,7 @@
 title: Penulis bayangan
 category: Penulis bayangan
 summary: Penulis bayangan atau penulis siluman adalah penulis profesional yang dibayar untuk menulis buku, artikel, cerita, laporan, atau teks lain yang secara resmi penghargaan atas karya tersebut jatuh kepada orang lain.
-tags: penulis bayangan, sastra, penulis, bayangan
+tags: sastra, penulis, bayangan
 ---
 
 Penulis bayangan atau penulis siluman adalah penulis profesional yang dibayar untuk menulis buku, artikel, cerita, laporan, atau teks lain yang secara resmi penghargaan atas karya tersebut jatuh kepada orang lain. Selebriti, eksekutif, dan para politikus sering menyewa penulis bayangan untuk menulis draf atau menyunting otobiografi, artikel majalah, atau bahan tertulis lainnya.

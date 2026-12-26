@@ -1,11 +1,11 @@
 ---
 title: Teknik listrik
 category: Teknik
-summary: Teknik listrik atau teknik elektro ( , ) adalah salah satu bidang ilmu teknik mengenai aplikasi listrik untuk memenuhi kebutuhan masyarakat.
-tags: teknik, listrik, elektronika
+summary: Teknik listrik atau teknik elektro adalah salah satu bidang ilmu teknik mengenai aplikasi listrik untuk memenuhi kebutuhan masyarakat.
+tags: listrik, elektronika
 ---
 
-Teknik listrik atau teknik elektro ( , ) adalah salah satu bidang ilmu teknik mengenai aplikasi listrik untuk memenuhi kebutuhan masyarakat. Teknik listrik melibatkan konsep, perancangan, pengembangan, dan produksi peralatan listrik dan elektronik yang dibutuhkan oleh masyarakat. Secara tradisional, bidang teknik listrik dapat dibagi ke dalam tujuh area spesialisasi berikut ini:
+Teknik listrik atau teknik elektro adalah salah satu bidang ilmu teknik mengenai aplikasi listrik untuk memenuhi kebutuhan masyarakat. Teknik listrik melibatkan konsep, perancangan, pengembangan, dan produksi peralatan listrik dan elektronik yang dibutuhkan oleh masyarakat. Secara tradisional, bidang teknik listrik dapat dibagi ke dalam tujuh area spesialisasi berikut ini:
 Teknik tenaga listrik adalah satu-satunya bidang yang secara khusus berkaitan dengan pembangkitan dan transmisi daya listrik dari satu tempat ke tempat lain. Ini adalah spesialisasi tertua dari teknik tenaga listrik.
 ## Teknik elektromagnetik
 Teknik elektromagnetik menjembatani aplikasi listrik sebagai pemindahan energi dan transfer informasi. Teknik elektromagnetik berkaitan dengan interaksi antara medan magnet dan medan listrik, serta arus listrik. Gambar di samping melukiskan spektrum gelombang elektromagnet yang berkisar dari gelombang frekuensi rendah hingga sinar gama. Dengan adanya teknik ini dimungkinkanlah telekomunikasi radio, televisi, komunikasi satelit, radar, dan semua bentuk komunikasi nirkabel lainnya.

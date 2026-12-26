@@ -2,7 +2,7 @@
 title: Kota Administrasi Jakarta Barat
 category: Kota Administrasi Jakarta Barat
 summary: Kota Administrasi Jakarta Barat adalah sebuah kota administrasi di bagian barat Daerah Khusus Ibukota Jakarta, Indonesia. Pusat pemerintahannya berada di kecamatan Kembangan.
-tags: kota administrasi jakarta barat, kota di daerah khusus ibukota jakarta, kota di indonesia, administrasi, jakarta
+tags: kota di daerah khusus ibukota jakarta, kota di indonesia, administrasi, jakarta
 ---
 
 Kota Administrasi Jakarta Barat adalah sebuah kota administrasi di bagian barat Daerah Khusus Ibukota Jakarta, Indonesia. Pusat pemerintahannya berada di kecamatan Kembangan. Berdiri pada tahun 1966 tetapi Jakarta Barat resmi dibentuk berdasarkan Peraturan Pemerintah Nomor 25 Tahun 1978. Sebagai kota administrasi, Jakarta Barat bukanlah daerah otonom sehingga tidak memiliki DPRD tersendiri.

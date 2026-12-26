@@ -1,11 +1,11 @@
 ---
 title: José Martí
 category: Politikus Kuba
-summary: José Julián Martí Pérez ( ) adalah seorang pemimpin gerakan kemerdekaan Kuba dan pada saat yang bersamaan juga seorang penyair dan penulis yang sangat dihormati. Ia dipandang sebagai pahlawan terbesar rakyat Kuba.
-tags: politikus kuba, penulis kuba, penyair kuba
+summary: José Julián Martí Pérez adalah seorang pemimpin gerakan kemerdekaan Kuba dan pada saat yang bersamaan juga seorang penyair dan penulis yang sangat dihormati. Ia dipandang sebagai pahlawan terbesar rakyat Kuba.
+tags: penulis kuba, penyair kuba
 ---
 
-José Julián Martí Pérez ( ) adalah seorang pemimpin gerakan kemerdekaan Kuba dan pada saat yang bersamaan juga seorang penyair dan penulis yang sangat dihormati. Ia dipandang sebagai pahlawan terbesar rakyat Kuba.
+José Julián Martí Pérez adalah seorang pemimpin gerakan kemerdekaan Kuba dan pada saat yang bersamaan juga seorang penyair dan penulis yang sangat dihormati. Ia dipandang sebagai pahlawan terbesar rakyat Kuba.
 Jose Marti dilahirkan di Havana ketika Kuba masih merupakan koloni Spanyol, dari orangtuanya yang berkebangsaan Spanyol Mariano Martí dan Leonor Pérez Cabrera, dan merupakan anak tertua dan laki-laki satunya dari 8 bersaudara. Ketika ia berusia empat tahun, keluarganya pindah dari Kuba ke Valencia, Spanyol, tetapi dua tahun kemudian mereka kembali ke pulau itu dan memasukkan José ke sebuah sekolah negeri setempat.
 Selain seorang penulis yang besar, penyair dan jurnalis, José Martí juga seorang pelukis. Pada 1867, ia mendaftarkan diri di Sekolah Profesional untuk Melukis dan Mematung di Havana untuk mengambil kelas menggambar.
 Pada 1869 ia menerbitkan tulisan-tulisan politiknya yang pertama dalam satu-satunya edisi surat kabar El Diablo Cojuelo. Pada tahun yang sama itu ia menerbitkan "Abdala," sebuah drama patriotik dalam bentuk syair dalam sebuah buku berjudul La Patria Libre. Sonetanya yang termasyhur "10 de octubre" (10 Oktober) juga ditulis pada tahun itu, yang kemudian diterbitkan di surat kabar sekolahnya.
@@ -17,7 +17,7 @@ Pada 1894, ia berangkat sambil merencanakan mendarat di Kuba dan berjuang untuk 
 Pada 11 April 1895, Martí mendarat di Kuba dengan sebuah pasukan pemberontak yang tinggal di pembuangan, termasuk pemberontak Generalísimo Máximo Gómez y Báez. José Martí terbunuh dalam pertempuran melawan pasukan-pasukan Spanyol di Pertempuran Dos Ríos pada 19 Mei 1895. Ia dikebumikan di Cementerio Santa Efigenia di Santiago de Cuba.
 José Martí sangat menentang keterlibatan AS dalam Perang Kemerdekaan Kuba. Ia menyebut AS sebagai Goliat bagi bangsa-bangsa Amerika. Perang Spanyol-Amerika berakhir kira-kira tiga tahun setelah kematiannya. Karyanya yang terbaik dan paling dihargai adalah buku-bukunya untuk anak-anak. La Edad de Oro ("Zaman Keemasan") adalah buku yang paling banyak dibaca. Salah satu puisi dari kumpulan puisinya Versos Sencillos belakangan dijadikan lagu sebagai "Guantanamera," yang menjadi nyanyian paling terkenal Kuba. Bandara Internasional José Martí di Havana dinamai sesuai dengan nama pemimpin kemerdekaan Kuba ini.
 ## Bacaan lebih jauh
-Tanpa nama pengarang. José Martí Obra y Vida . Madrid: Ediciones Siruela, 1995.
+Tanpa nama pengarang. José Martí Obra y Vida. Madrid: Ediciones Siruela, 1995.
 - Perang Kemerdekaan Kuba 24 Februari 1895
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/José_Martí

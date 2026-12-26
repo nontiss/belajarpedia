@@ -2,7 +2,7 @@
 title: Geodesi
 category: Geodesi
 summary: Geodesi menurut pandangan awam adalah cabang ilmu geosains yang mempelajari tentang pemetaan bumi. Geodesi adalah salah satu cabang keilmuan tertua yang berhubungan dengan bumi.
-tags: geodesi, kartografi, informasi
+tags: kartografi, informasi
 ---
 
 Geodesi menurut pandangan awam adalah cabang ilmu geosains yang mempelajari tentang pemetaan bumi. Geodesi adalah salah satu cabang keilmuan tertua yang berhubungan dengan bumi.
@@ -13,7 +13,7 @@ Geodesi berasal dari bahasa Yunani, Geo (γη) = bumi dan daisia / daiein (δα�
 Menurut Helmert dan Torge (1880), Geodesi adalah Ilmu tentang pengukuran dan pemetaan permukaan bumi yang juga mencakup permukaan dasar laut.
 ## Definisi Modern
 Menurut IAG (International Association Of Geodesy, 1979), Geodesi adalah Disiplin ilmu yang mempelajari tentang pengukuran dan perepresentasian dari Bumi dan benda-benda langit lainnya, termasuk medan gaya beratnya masing-masing, dalam ruang tiga dimensi yang berubah dengan waktu.
-Pada laporan Dewan Riset Nasional Amerika Serikat, definisi Geodesi dapat dibaca sebagai berikut: a branch of applied mathematics that determines by observations and measurements the exact position of points and the figures and areas of large portions of the earth's surface,the shape and size of the earth, and the variations of terrestrial gravity .
+Pada laporan Dewan Riset Nasional Amerika Serikat, definisi Geodesi dapat dibaca sebagai berikut: a branch of applied mathematics that determines by observations and measurements the exact position of points and the figures and areas of large portions of the earth's surface,the shape and size of the earth, and the variations of terrestrial gravity.
 Dalam bahasa yang berbeda, geodesi adalah cabang dari ilmu matematika terapan, yang dilakukan dengan cara melakukan pengukuran dan pengamatan untuk menentukan:
 - Posisi yang pasti dari titik-titik di muka bumi
 - Ukuran dan luas dari sebagian besar muka bumi

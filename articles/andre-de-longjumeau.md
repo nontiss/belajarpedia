@@ -2,7 +2,7 @@
 title: André de Longjumeau
 category: 13th-century explorers
 summary: André de Longjumeau (also known as Andrew of Longjumeau in English) was a French diplomat and Dominican missionary and one of the most active Occidental diplomats in the East in the 13th century.
-tags: 13th-century explorers, french dominicans, roman catholic missionaries in mongolia, longjumeau
+tags: french dominicans, roman catholic missionaries in mongolia, longjumeau
 ---
 
 André de Longjumeau (also known as Andrew of Longjumeau in English) was a French diplomat and Dominican missionary and one of the most active Occidental diplomats in the East in the 13th century. He led two embassies to the Mongols: the first carried letters from Pope Innocent IV and the second bore gifts and letters from Louis IX of France to Güyük Khan. Well acquainted with the Middle East, he spoke Arabic and "Chaldean" (thought to be either Syriac or Persian).
@@ -17,6 +17,6 @@ André's report to his sovereign, whom he rejoined in 1251 at Caesarea Palaestin
 Mounds of bones marked his road, witnesses of devastations that other historians record in detail. He found Christian prisoners from Germany in the heart of "Tartary" at Taraz and was compelled to observe the ceremony of passing between two fires, as a bringer of gifts to a dead Genghis Khan, gifts which were treated by the Mongols as evidence of submission. This insulting behavior, and the language of the letter with which André reappeared, marked the mission a failure: King Louis, says Jean de Joinville, "se repenti fort" ("felt very sorry").
 ## Death
 The date and location of André's death is unknown.
-We only know of André through references in other writers: see especially William of Rubruck's in Recueil de voyages , iv. (Paris, 1839), pp. 261, 265, 279, 296, 310, 353, 363, 370; Joinville, ed. Francisque Michel (1858, etc.), pp. 142, etc.; Jean Pierre Sarrasin, in same vol., pp. 254–235; William of Nangis in Recueil des historiens des Gaules , xx. 359–367; Rémusat, Mémoires sur les relations politiques des princes chrétiens... avec les... Mongols (1822, etc.), p. 52.
+We only know of André through references in other writers: see especially William of Rubruck's in Recueil de voyages, iv. (Paris, 1839), pp. 261, 265, 279, 296, 310, 353, 363, 370; Joinville, ed. Francisque Michel (1858, etc.), pp. 142, etc.; Jean Pierre Sarrasin, in same vol., pp. 254–235; William of Nangis in Recueil des historiens des Gaules, xx. 359–367; Rémusat, Mémoires sur les relations politiques des princes chrétiens... avec les... Mongols (1822, etc.), p. 52.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/André_de_Longjumeau

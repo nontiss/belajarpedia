@@ -1,11 +1,11 @@
 ---
 title: Badan Pengkajian dan Penerapan Teknologi
 category: Pembubaran tahun 2021 di Indonesia
-summary: Badan Pengkajian dan Penerapan Teknologi (disingkat BPPT ) adalah bekas lembaga pemerintah nonkementerian di Indonesia yang melaksanakan tugas pemerintahan di bidang pengkajian dan penerapan teknologi.
-tags: pembubaran tahun 2021 di indonesia, bekas lembaga pemerintahan indonesia, pendirian tahun 1978 di indonesia, badan, pengkajian
+summary: Badan Pengkajian dan Penerapan Teknologi (disingkat BPPT) adalah bekas lembaga pemerintah nonkementerian di Indonesia yang melaksanakan tugas pemerintahan di bidang pengkajian dan penerapan teknologi.
+tags: bekas lembaga pemerintahan indonesia, pendirian tahun 1978 di indonesia, badan, pengkajian
 ---
 
-Badan Pengkajian dan Penerapan Teknologi (disingkat BPPT ) adalah bekas lembaga pemerintah nonkementerian di Indonesia yang melaksanakan tugas pemerintahan di bidang pengkajian dan penerapan teknologi. Sejak tahun 2021, BPPT bersama dengan berbagai lembaga dan unit pemerintahan lain dileburkan ke dalam Badan Riset dan Inovasi Nasional (BRIN). Kepala BPPT terakhir adalah Hammam Riza.
+Badan Pengkajian dan Penerapan Teknologi (disingkat BPPT) adalah bekas lembaga pemerintah nonkementerian di Indonesia yang melaksanakan tugas pemerintahan di bidang pengkajian dan penerapan teknologi. Sejak tahun 2021, BPPT bersama dengan berbagai lembaga dan unit pemerintahan lain dileburkan ke dalam Badan Riset dan Inovasi Nasional (BRIN). Kepala BPPT terakhir adalah Hammam Riza.
 ## Tugas dan fungsi
 Pada masa aktifnya, BPPT melaksanakan tugas pemerintahan di bidang pengkajian dan penerapan teknologi sesuai dengan ketentuan peraturan perundang-undangan yang berlaku. Dalam menjalankan tugasnya, BPPT menyelenggarakan fungsi:
 - Pengkajian dan penyusunan kebijakan nasional di bidang pengkajian dan penerapan teknologi
@@ -71,7 +71,7 @@ Komersialisasi teknologi dilaksanakan melalui inkubasi teknologi, kemitraan indu
 ## Inovasi dan layanan teknologi
 ## Ekosistem inovasi
 Berdasarkan pula pada UU SISNAS IPTEK pasal 23-34, yaitu sebuah kondisi di mana sebuah produk inovasi tidak diserap oleh pasar ataupun industri, untuk diproduksi secara massal.
-Pendampingan ini bisa dijembatani melalui kolaborasi dan kerja bersama seluruh pemangku kepentingan dengan membentuk sebuah ekosistem inovasi, yang melibatkan pemerintah (kementerian/lembaga), perguruan tinggi, industri, komunitas atau asosiasi, dan pemilik modal. Salah satu implementasi dari ekosistem inovasi terwujud pada era pandemi COVID-19 di Indonesia, dengan menghasilkan alat kesehatan penanganan virus corona buatan dalam negeri berupa rapid diagnostic test kit , tes reaksi berantai polimerase, kecerdasan buatan untuk deteksi COVID-19, mobile laboratory level keselamatan biologi 2, dan alat bantu pernapasan darurat.
+Pendampingan ini bisa dijembatani melalui kolaborasi dan kerja bersama seluruh pemangku kepentingan dengan membentuk sebuah ekosistem inovasi, yang melibatkan pemerintah (kementerian/lembaga), perguruan tinggi, industri, komunitas atau asosiasi, dan pemilik modal. Salah satu implementasi dari ekosistem inovasi terwujud pada era pandemi COVID-19 di Indonesia, dengan menghasilkan alat kesehatan penanganan virus corona buatan dalam negeri berupa rapid diagnostic test kit, tes reaksi berantai polimerase, kecerdasan buatan untuk deteksi COVID-19, mobile laboratory level keselamatan biologi 2, dan alat bantu pernapasan darurat.
 ## Program utama 2020
 ## Ina-TEWS
 Indonesia Tsunami Early Warning System (Ina-TEWS) adalah alat pendeteksi tsunami yang memiliki tujuan untuk mitigasi bencana dan sekaligus mengurangi dampak dari bencana tsunami di Indonesia.
@@ -167,7 +167,7 @@ Uji mesin dan propulsi kendaraan dilakukan di Balai Teknologi Termodinamika, Mot
 Pengujian panel surya dilakukan oleh BPPT di Laboratorium Pengujian Komponen dan Sistem Fotovoltaik yang bertujuan untuk memeriksa kesesuaian spesifikasi dan memberikan gambaran teknis tentang cara kerja sistem fotovoltaik. Laboratorium ini memiliki beberapa fasilitas antara lain mendeteksi cacat visual, uji daya keselamatan, dan uji ketahanan.
 Pengujian ini dilakukan di Balai Besar Teknologi Konversi Energi.
 ## Pengujian terowongan angin
-BPPT memiliki beberapa fasilitas terowongan angin, di antaranya Indonesian Low Speed Tunnel. Terowongan angin ini mempunyai 4 buah seksi uji ( external balance , sting support , industrial , dan empty box ), yang digunakan untuk simulasi lepas landas dan mendarat. Beberapa pesawat telah diuji di terowongan ini, termasuk pesawat R80, dan pesawat dari Asia maupun Eropa.
+BPPT memiliki beberapa fasilitas terowongan angin, di antaranya Indonesian Low Speed Tunnel. Terowongan angin ini mempunyai 4 buah seksi uji (external balance, sting support, industrial, dan empty box), yang digunakan untuk simulasi lepas landas dan mendarat. Beberapa pesawat telah diuji di terowongan ini, termasuk pesawat R80, dan pesawat dari Asia maupun Eropa.
 Pengujian ini dilakukan di Balai Besar Teknologi Aerodinamika, Aeroelastika, Aeroakustika.
 ## Pengujian rancang bangun dan struktur
 BPPT melakukan pengujian kekuatan struktur Jembatan Ampera dengan melakukan uji ultrasonik beton yang bertujuan untuk mengetahui kualitas dari beton itu sendiri. Selain itu, juga dilakukan pengujian dinamika pada kereta api untuk mengukur indeks kemudi dan kestabilan yang berdasar pada Undang-Undang Nomor 23 Tahun 2007.
@@ -232,7 +232,7 @@ BPPT menaungi secara langsung maupun tidak langsung beberapa organisasi terkait 
 Task Force Riset dan Inovasi Teknologi untuk Penanganan Covid-19 (TFRIC-19) adalah kolaborasi model penta heliks dengan terdiri dari 9 institusi atau lembaga, 18 perguruan tinggi, 5 industri, 4 rumah sakit, 15 komunitas, dan 6 perusahaan rintisan
 Anggota HIMPERINDO adalah pelaku kegiatan perekayasaan baik yang bernaung di bawah BPPT; kementerian dan lembaga tingkat pemerintah pusat, provinsi, kota, serta daerah; perguruan tinggi; badan usaha; maupun lembaga internasional.
 ## Perpustakaan
-BPPT memiliki sebuah perpustakaan yang dapat diakses secara daring ( online ). Perpustakaan digital ( digital library ) BPPT terletak di dua lokasi. Lokasi pertama terletak di Perpustakaan BPPT, Lantai 4 Gedung B.J. Habibie, Jalan M.H. Thamrin No. 8, Jakarta Pusat. Lokasi kedua terletak di Public Information and Cyber Library BPPT yang berada di Gedung Teknologi 3 (Teknologi Informatika, Komunikasi, dan Elektronika), Kawasan Puspiptek Serpong, Tangerang Selatan, Banten.
+BPPT memiliki sebuah perpustakaan yang dapat diakses secara daring (online). Perpustakaan digital (digital library) BPPT terletak di dua lokasi. Lokasi pertama terletak di Perpustakaan BPPT, Lantai 4 Gedung B.J. Habibie, Jalan M.H. Thamrin No. 8, Jakarta Pusat. Lokasi kedua terletak di Public Information and Cyber Library BPPT yang berada di Gedung Teknologi 3 (Teknologi Informatika, Komunikasi, dan Elektronika), Kawasan Puspiptek Serpong, Tangerang Selatan, Banten.
 Perpustakaan BPPT terintegrasi dengan Knowledge Management System BPPT dan E-Journal BPPT, serta BPPT Press dikembangkan sebagai salah satu layanan perpustakaan.
 ## Catatan kaki
 

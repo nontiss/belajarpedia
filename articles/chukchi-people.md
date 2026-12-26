@@ -1,17 +1,17 @@
 ---
 title: Chukchi people
 category: Chukchi people
-summary: The Chukchi (also: Chukchee ; or o'ravètḷʹèt ) are a Siberian ethnic group native to the Chukchi Peninsula, the shores of the Chukchi Sea and the Bering Sea region of the Arctic Ocean all within modern Russia.
-tags: chukchi people, ethnic groups in russia, ethnic groups in siberia, chukchi, people
+summary: The Chukchi (also: Chukchee; or o'ravètḷʹèt) are a Siberian ethnic group native to the Chukchi Peninsula, the shores of the Chukchi Sea and the Bering Sea region of the Arctic Ocean all within modern Russia.
+tags: ethnic groups in russia, ethnic groups in siberia, chukchi, people
 ---
 
-The Chukchi (also: Chukchee ; or o'ravètḷʹèt ) are a Siberian ethnic group native to the Chukchi Peninsula, the shores of the Chukchi Sea and the Bering Sea region of the Arctic Ocean all within modern Russia. They speak the Chukchi language. The Chukchi originated from the people living around the Okhotsk Sea.
+The Chukchi (also: Chukchee; or o'ravètḷʹèt) are a Siberian ethnic group native to the Chukchi Peninsula, the shores of the Chukchi Sea and the Bering Sea region of the Arctic Ocean all within modern Russia. They speak the Chukchi language. The Chukchi originated from the people living around the Okhotsk Sea.
 According to several studies on genomic research conducted from 2014 to 2018, the Chukchi are the closest Asian relatives of the Indigenous peoples of the Americas, as such they are descendants of the settlers of Beringia who remained on the Asian side when the sea levels rose.
 The majority of Chukchi reside within Chukotka Autonomous Okrug, but some also reside in the neighboring Sakha Republic to the west, Magadan Oblast to the southwest, and Kamchatka Krai to the south. Some Chukchi also reside in other parts of Russia, as well as in Europe and North America. The total number of Chukchi in the world slightly exceeds 16,000.
 ## Origins
 The modern ethnogenetic scheme makes it possible to assess the Chukchi as aborigines of continental Chukotka. Their ancestors lived here at the turn of the 4th-3rd millennia BC
 ## Culture
-The Chukchi are traditionally divided into the Maritime Chukchi , who had settled homes on the coast and lived primarily from sea mammal hunting, and the Reindeer Chukchi , who lived as nomads in the inland tundra region, migrating seasonally with their herds of reindeer. The Russian name Chukchi is derived from the Chukchi word ( , "rich in reindeer") as an endonym among the latter to distinguish themselves from the former called Anqallyt ("the sea people" from anqy "sea"). Both groups together identify under the name of Luoravetlan ( , literally 'genuine person') or Oravetlan (plural: Oravetlat ).
+The Chukchi are traditionally divided into the Maritime Chukchi, who had settled homes on the coast and lived primarily from sea mammal hunting, and the Reindeer Chukchi, who lived as nomads in the inland tundra region, migrating seasonally with their herds of reindeer. The Russian name Chukchi is derived from the Chukchi word ("rich in reindeer") as an endonym among the latter to distinguish themselves from the former called Anqallyt ("the sea people" from anqy "sea"). Both groups together identify under the name of Luoravetlan (literally 'genuine person') or Oravetlan (plural: Oravetlat).
 The anthropologist Marshall Sahlins called the Chukchi "tribes without rulers". They often lacked formal political structures, but had a formal cosmic hierarchy.
 ## Traditions
 One Chukchi form of folk art is sculpture and carving on bones and walrus tusks. Common traditional themes of these arts are landscapes, hunting scenes, and animals. The women are skilled seamstresses. The traditional dress for both genders is made of skins and fur, decorated with beads and embroidery on holidays and special occasions. Men wear loose shirts and trousers made of the same material at important traditional events.

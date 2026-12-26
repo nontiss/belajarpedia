@@ -1,11 +1,11 @@
 ---
 title: Dasarata
 category: Tokoh Ramayana
-summary: Dasarata (Sanskerta: दशरथ, IAST: Daśaratha ) adalah tokoh dari wiracarita Ramayana, seorang raja putera Aja, keturunan Ikswaku dan berada dalam golongan Raghuwangsa atau Dinasti Surya.
-tags: tokoh ramayana, raja dalam mitologi hindu, dasarata
+summary: Dasarata (Sanskerta: दशरथ, IAST: Daśaratha) adalah tokoh dari wiracarita Ramayana, seorang raja putera Aja, keturunan Ikswaku dan berada dalam golongan Raghuwangsa atau Dinasti Surya.
+tags: raja dalam mitologi hindu, dasarata
 ---
 
-Dasarata (Sanskerta: दशरथ, IAST: Daśaratha ) adalah tokoh dari wiracarita Ramayana, seorang raja putera Aja, keturunan Ikswaku dan berada dalam golongan Raghuwangsa atau Dinasti Surya. Ia adalah ayah Sri Rama dan memerintah di Kerajaan Kosala dengan pusat pemerintahannya di Ayodhya. Ramayana mendeskripsikannya sebagai seorang raja besar lagi pemurah. Angkatan perangnya ditakuti berbagai negara dan tak pernah kalah dalam pertempuran
+Dasarata (Sanskerta: दशरथ, IAST: Daśaratha) adalah tokoh dari wiracarita Ramayana, seorang raja putera Aja, keturunan Ikswaku dan berada dalam golongan Raghuwangsa atau Dinasti Surya. Ia adalah ayah Sri Rama dan memerintah di Kerajaan Kosala dengan pusat pemerintahannya di Ayodhya. Ramayana mendeskripsikannya sebagai seorang raja besar lagi pemurah. Angkatan perangnya ditakuti berbagai negara dan tak pernah kalah dalam pertempuran
 ## Asal-Usul
 Dasarata dipercaya dikehidupan sebelumnya adalah Resi Kasyapa dan Kosalya dikehidupan sebelumnya adalah Dewi Aditi. Mereka berdua memohon pada Dewa Wisnu agar mereka diberikan seorang putra. Karena Resi Kasyapa dan Dewi Aditi sudah tua, Dewa Wisnu mengabulkan permohonan mereka setelah Resi Kasyapa dan Dewi Aditi hidup kembali menjadi Dasarata dan Kosalya. Dewa Wisnu pun turun ke bumi untuk menjawab doa Resi Kasyapa dan Aditi dengan menjadi Sri Rama
 ## Masa muda

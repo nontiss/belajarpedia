@@ -1,23 +1,23 @@
 ---
 title: Amyl nitrite
 category: Antianginals
-summary: Amyl nitrite is a chemical compound with the formula C 5 H 11 NO 2 . A variety of isomers are known, but they all feature an isoamyl group attached to the nitrite functional group.
-tags: antianginals, antidotes, alkyl nitrites, nitrite
+summary: Amyl nitrite is a chemical compound with the formula C 5 H 11 NO 2. A variety of isomers are known, but they all feature an isoamyl group attached to the nitrite functional group.
+tags: antidotes, alkyl nitrites, nitrite
 ---
 
-Amyl nitrite is a chemical compound with the formula C 5 H 11 NO 2 . A variety of isomers are known, but they all feature an isoamyl group attached to the nitrite functional group. The alkyl group (the isoamyl in this case) is unreactive and the chemical and biological properties are mainly due to the nitrite group. Like other alkyl nitrites, amyl nitrite is bioactive in mammals, being a vasodilator, which is the basis of its use as a prescription medicine. As an inhalant, it also has a psychoactive effect, which has led to its recreational use, with its smell being described as that of old socks or dirty feet.
+Amyl nitrite is a chemical compound with the formula C 5 H 11 NO 2. A variety of isomers are known, but they all feature an isoamyl group attached to the nitrite functional group. The alkyl group (the isoamyl in this case) is unreactive and the chemical and biological properties are mainly due to the nitrite group. Like other alkyl nitrites, amyl nitrite is bioactive in mammals, being a vasodilator, which is the basis of its use as a prescription medicine. As an inhalant, it also has a psychoactive effect, which has led to its recreational use, with its smell being described as that of old socks or dirty feet.
 It was first documented in 1844 and came into medical use in 1867.
 ## Uses
 - Amyl nitrite was historically employed medically to treat heart diseases as well as angina.
 - Amyl nitrite was sometimes used as an antidote for cyanide poisoning. It was thought to act as an oxidant, to induce the formation of methemoglobin. Methemoglobin in turn can sequester cyanide as cyanomethemoglobin. However, it has been replaced by hydroxocobalamin, which had better efficacy, and the use of amyl nitrite has been found to be ineffective and unscientific.
 - Amyl nitrite is sometimes used as an antidote for hydrogen sulfide toxicity, given in conjunction with sodium nitrite. The nitrite bonds with haemoglobin to form sulfmethemoglobin which in turn binds to hydrogen sulfide, preventing it from binding to tissue, but triggering sulfhemoglobinemia in the process. The use of amyl nitrite for this purpose is considered anecdotal; the CDC notes that it should not interfere with the establishment of adequate ventilation and oxygenation, and must be administered immediately to be most effective.
 - Trace amounts are added to some perfumes.
-- It is also used recreationally as an inhalant drug that induces a brief euphoric state, and when combined with other intoxicant stimulant drugs such as cocaine or MDMA, the euphoric state intensifies and is prolonged. Once some stimulative drugs wear off, a common side effect is a period of depression or anxiety, colloquially called a "come down"; amyl nitrite is sometimes used to combat these negative after-effects. This effect, combined with its dissociative effects, has led to its use as a recreational drug .
+- It is also used recreationally as an inhalant drug that induces a brief euphoric state, and when combined with other intoxicant stimulant drugs such as cocaine or MDMA, the euphoric state intensifies and is prolonged. Once some stimulative drugs wear off, a common side effect is a period of depression or anxiety, colloquially called a "come down"; amyl nitrite is sometimes used to combat these negative after-effects. This effect, combined with its dissociative effects, has led to its use as a recreational drug.
 ## Nomenclature
-The term "amyl nitrite" encompasses several isomers. In older literature, the common non-systematic name amyl was often used for the pentyl group, where the amyl group is a linear, or normal (n), alkyl group, and the resulting amyl nitrite would have the structural formula CH 3 (CH 2 ) 3 CH 2 ONO, also referred to as n-amyl nitrite.
-A common form of amyl nitrite is the isomer with the formula (CH 3 ) 2 CHCH 2 CH 2 ONO, which may be more specifically referred to as isoamyl nitrite.
+The term "amyl nitrite" encompasses several isomers. In older literature, the common non-systematic name amyl was often used for the pentyl group, where the amyl group is a linear, or normal (n), alkyl group, and the resulting amyl nitrite would have the structural formula CH 3 (CH 2) 3 CH 2 ONO, also referred to as n-amyl nitrite.
+A common form of amyl nitrite is the isomer with the formula (CH 3) 2 CHCH 2 CH 2 ONO, which may be more specifically referred to as isoamyl nitrite.
 The similarly named amyl nitrate has very different properties. At the same time, isopropyl nitrite has a similar structure and similar uses (also called 'poppers') but with worse side-effects.
-Amyl nitrite is sometimes referred to colloquially as banapple gas .
+Amyl nitrite is sometimes referred to colloquially as banapple gas.
 ## Synthesis and reactions
 Alkyl nitrites are prepared by the reaction of alcohols with nitrous acid:
 - ROH + HONO → RONO + H 2 O, where R = alkyl group
@@ -33,13 +33,13 @@ There are case reports of life-threatening toxicity involving unusually large am
 The Columbo episode titled "Troubled Waters" (1974–1975) features amyl nitrite inhaled by the antagonist Hayden Danziger – played by Robert Vaughn – to help him feign a heart attack for his alibi. However, the episode consistently refers to the substance incorrectly as amyl nitrate.
 The 1978 Derek Jarman film Jubilee features a character credited as "Amyl Nitrite", although in the film itself the character is "Amyl Nitrate".
 The 1978 Cheech & Chong film "Up in Smoke" features a character named Jade East- played by Zane Buzby- who, while trying to help Pedro rouse Man from the sofa backstage at the Roxy Theatre says, "I got a popper. We could either, like, you know, party later or try to start his heart."
-In the 1986 film Blue Velvet , the character Frank Booth uses the drug.
+In the 1986 film Blue Velvet, the character Frank Booth uses the drug.
 The title of the 1993 song "Animal Nitrate" by English band Suede is a pun on amyl nitrite, referencing its recreational use, although singer Brett Anderson has said the song has more to do with other drugs like ecstasy and cocaine.
-In the 1999 film Fight Club , the character Chloe, a terminally ill woman, mentions having a collection of amyl nitrite while openly discussing her unfulfilled desires at a cancer support group.
+In the 1999 film Fight Club, the character Chloe, a terminally ill woman, mentions having a collection of amyl nitrite while openly discussing her unfulfilled desires at a cancer support group.
 The punk band Amyl and the Sniffers reference recreational use of amyl nitrite in their name.
 The Hunter S. Thompson book Fear and Loathing in Las Vegas sees amyl nitrite as one of the many drugs Raoul Duke packs for the trip to Las Vegas, taking about two dozen ampules of it with him and usually justifying its usage by him and Dr. Gonzo to other people around them by claiming it is for angina.
-On the third season premiere of Arrested Development , "The Cabin Show", Tobias, working as a waiter, offers Michael "a smoothie or an amyl—".
-In Season 1, Episode 9 of Bob's Burgers , "Spaghetti Western and Meatballs", Gene guesses amyl nitrite for the A in the ABS program near the end of the episode.
+On the third season premiere of Arrested Development, "The Cabin Show", Tobias, working as a waiter, offers Michael "a smoothie or an amyl—".
+In Season 1, Episode 9 of Bob's Burgers, "Spaghetti Western and Meatballs", Gene guesses amyl nitrite for the A in the ABS program near the end of the episode.
 In the movie Diggstown, Charles Macom Diggs is doped in a boxing match with amyl nitrite.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Amyl_nitrite

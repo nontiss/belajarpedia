@@ -2,7 +2,7 @@
 title: Courthouse
 category: Courthouses
 summary: A courthouse or court house is a structure which houses judicial functions for a governmental entity such as a state, region, province, county, prefecture, regency, or similar governmental unit.
-tags: courthouses, courthouse
+tags: courthouse
 ---
 
 A courthouse or court house is a structure which houses judicial functions for a governmental entity such as a state, region, province, county, prefecture, regency, or similar governmental unit. A courthouse is home to one or more courtrooms, the enclosed space in which a judge presides over a court, and one or more chambers, the private offices of judges. Larger courthouses often also have space for offices of judicial support staff such as court clerks and deputy clerks.

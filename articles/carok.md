@@ -2,10 +2,10 @@
 title: Carok
 category: Budaya Indonesia
 summary: Carok adalah tindakan pembunuhan yang dilakukan oleh masyarakat Madura untuk mempertahankan harga diri dari pelecehan orang lain.
-tags: budaya indonesia, budaya madura, madura, carok
+tags: budaya madura, madura, carok
 ---
 
-Carok adalah tindakan pembunuhan yang dilakukan oleh masyarakat Madura untuk mempertahankan harga diri dari pelecehan orang lain. Penyebab utamanya yaitu terjadinya pelecehan terhadap istri orang lain atau sengketa tanah dan sumber daya alam. Carok dilakukan dengan dua cara, yaitu ngonggai dan nyelep . Senjata yang digunakan hanya celurit. Persyaratan melakukan Carok yaitu kadigdajan , tampeng sereng , dan banda.
+Carok adalah tindakan pembunuhan yang dilakukan oleh masyarakat Madura untuk mempertahankan harga diri dari pelecehan orang lain. Penyebab utamanya yaitu terjadinya pelecehan terhadap istri orang lain atau sengketa tanah dan sumber daya alam. Carok dilakukan dengan dua cara, yaitu ngonggai dan nyelep. Senjata yang digunakan hanya celurit. Persyaratan melakukan Carok yaitu kadigdajan, tampeng sereng, dan banda.
 ## Penyebab
 Dalam masyarakat Madura, melecehkan istri dan anak orang lain merupakan hal yang memalukan bagi suaminya dan keluarganya. Masyarakat Madura menganggap istri sebagai bagian dari kehormatan laki-laki, sehingga bentuk pelecehan apapun berarti mencari kematian. Salah satu prinsip hidup masyarakat Madura yaitu membalas sesuatu sama persis dengan perbuatan yang diterimanya. Bila ada anggota keluarga yang terbunuh, maka keluarganya juga akan membalas dengan cara yang sama. Pemenang Carok selalu menyimpan baju dan senjata lawan yang dibunuhnya dan kemudian memberikannya kepada anak dan kerabat dekat pelaku Carok yang terbunuh. Tujuannya adalah untuk membalaskan dendam atas kematiannya. Hal ini membuat Carok menjadi sesuatu yang diwariskan secara turun temurun. Dalam perkara sengketa, Carok dijadikan sebagai cara terakhir untuk menyelesaikan masalah. Pihak yang bersengketa akan mengadakan musyawarah terlebih dahulu untuk mencapai kesepakatan damai. Jika tidak terjadi kesepakatan maka Carok diterapkan.
 ## Prosedur

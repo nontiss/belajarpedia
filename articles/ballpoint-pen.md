@@ -2,7 +2,7 @@
 title: Ballpoint pen
 category: Pens
 summary: A ballpoint pen is a pen that dispenses ink (usually in paste form) over a hard ball rolling in its point. The materials commonly used are steel, brass, or tungsten carbide.
-tags: pens, products introduced in 1888, american inventions, ballpoint
+tags: products introduced in 1888, american inventions, ballpoint
 ---
 
 A ballpoint pen is a pen that dispenses ink (usually in paste form) over a hard ball rolling in its point. The materials commonly used are steel, brass, or tungsten carbide. The design was conceived and developed as a cleaner and more reliable alternative to dip pens and fountain pens. who was attempting to make a writing instrument that would be able to write "on rough surfaces—such as wood, coarse wrapping paper, and other articles" —which fountain pens could not. Loud's pen had a small rotating steel ball held in place by a socket. Loud intended his invention for marking boxes and packaging, not for precision or detail, and it proved too coarse for letter-writing.
@@ -40,7 +40,7 @@ The International Organization for Standardization has published standards for b
 - ISO 14145-1:1998: Roller ball pens and refills – Part 1: General use
 - ISO 14145-2:1998: Roller ball pens and refills – Part 2: Documentary use (DOC)
 ## Guinness World Records
-- The world's largest functioning ballpoint pen was made by Acharya Makunuri Srinivasa in India. The pen measures long and weighs .
+- The world's largest functioning ballpoint pen was made by Acharya Makunuri Srinivasa in India. The pen measures long and weighs.
 - The world's most popular pen is the Bic Cristal, with the 100 billionth model sold in September, 2006. The Bic Cristal was launched in December 1950 and roughly 57 are sold per second.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Ballpoint_pen

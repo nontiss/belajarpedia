@@ -2,7 +2,7 @@
 title: Lingkungan hidup
 category: Lingkungan hidup
 summary: Lingkungan hidup adalah segala sesuatu yang ada di sekitar manusia dan berhubungan timbal balik. Lingkungan hidup adalah sistem yang merupakan kesatuan ruang antara makhluk hidup dan komponen abiotik lainnya.
-tags: lingkungan hidup, lingkungan, hidup
+tags: lingkungan, hidup
 ---
 
 Lingkungan hidup adalah segala sesuatu yang ada di sekitar manusia dan berhubungan timbal balik. Lingkungan hidup adalah sistem yang merupakan kesatuan ruang antara makhluk hidup dan komponen abiotik lainnya. Interaksi antar lingkungan alamiah dan sekitarnya membentuk sistem ekologi (ekosistem). Lingkungan memegang peranan sebagai habitat bagi kehidupan makhluk hidup di muka bumi.

@@ -1,11 +1,11 @@
 ---
 title: TV5 (saluran televisi Filipina)
 category: Associated Broadcasting Company
-summary: TV5 (juga dikenal sebagai 5 dan sebelumnya dikenal sebagai ABC ) adalah jaringan televisi dan radio free-to-air Filipina. Itu berkantor pusat di Mandaluyong, dengan studio alternatif yang berlokasi di Novaliches, Kota Quezon.
-tags: associated broadcasting company, stasiun televisi filipina, saluran, televisi, filipina
+summary: TV5 (juga dikenal sebagai 5 dan sebelumnya dikenal sebagai ABC) adalah jaringan televisi dan radio free-to-air Filipina. Itu berkantor pusat di Mandaluyong, dengan studio alternatif yang berlokasi di Novaliches, Kota Quezon.
+tags: stasiun televisi filipina, saluran, televisi, filipina
 ---
 
-TV5 (juga dikenal sebagai 5 dan sebelumnya dikenal sebagai ABC ) adalah jaringan televisi dan radio free-to-air Filipina. Itu berkantor pusat di Mandaluyong, dengan studio alternatif yang berlokasi di Novaliches, Kota Quezon. TV5 berfungsi sebagai properti andalan TV5 Network, Inc. yang dimiliki oleh MediaQuest Holdings, lengan multimedia dari PLDT, sebuah perusahaan telekomunikasi. Jaringan biasa disebut dengan "The Kapatid Network", menggunakan istilah Filipina untuk "saudara", sebuah branding yang diperkenalkan pada tahun 2010.
+TV5 (juga dikenal sebagai 5 dan sebelumnya dikenal sebagai ABC) adalah jaringan televisi dan radio free-to-air Filipina. Itu berkantor pusat di Mandaluyong, dengan studio alternatif yang berlokasi di Novaliches, Kota Quezon. TV5 berfungsi sebagai properti andalan TV5 Network, Inc. yang dimiliki oleh MediaQuest Holdings, lengan multimedia dari PLDT, sebuah perusahaan telekomunikasi. Jaringan biasa disebut dengan "The Kapatid Network", menggunakan istilah Filipina untuk "saudara", sebuah branding yang diperkenalkan pada tahun 2010.
 TV5 mendapatkan namanya dari stasiun andalannya di Metro Manila, DWET-TV, yang mengudara di VHF Channel 5 untuk transmisi analog, UHF Channel 18 untuk transmisi digital, dan UHF Channel 51 untuk transmisi uji digital (dilisensikan ke perusahaan saudara TV5, Mediascape/Cignal TV). Sebagai tambahan DWET-TV, TV5 mengoperasikan tujuh stasiun yang dimiliki dan dioperasikan lainnya dan memiliki sembilan stasiun televisi afiliasi. Programnya tersedia di penyedia TV kabel dan satelit di seluruh negeri. Konten TV5 juga dapat diakses di luar Filipina melalui Kapatid Channel dan AksyonTV International.
 ## Sejarah
 Joaquin "Chino" Roces, pemilik Times Manila diberikan dari waralaba radio-TV dari Kongres di bawah Undang-Undang Republik 2.945 pada tanggal 19 Juni 1960. Dia kemudian mendirikan Broadcasting Corporation Associated dengan studio pertama di sepanjang Roxas Boulevard, menjadi jaringan televisi keempat didirikan di negara. ABC mengoperasikan layanan radio dan televisi dari tahun 1960 sampai dengan 21 September 1972 ketika Presiden Ferdinand E. Marcos menyatakan Hukum Militer. Baik ABC dan Manila Times secara paksa ditutup sebagai hasilnya.

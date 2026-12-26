@@ -1,11 +1,11 @@
 ---
 title: Ratu Kalinyamat
 category: Kutipan
-summary: Ratu Kalinyamat (nama asli: Retna Kencana ; memerintah 1549–1579) adalah seorang Pahlawan Nasional Indonesia dan penguasa Jepara pada abad ke-16.
+summary: Ratu Kalinyamat (nama asli: Retna Kencana; memerintah 1549–1579) adalah seorang Pahlawan Nasional Indonesia dan penguasa Jepara pada abad ke-16.
 tags: tokoh, tokoh indonesia, tokoh perempuan, kalinyamat
 ---
 
-Ratu Kalinyamat (nama asli: Retna Kencana ; memerintah 1549–1579) adalah seorang Pahlawan Nasional Indonesia dan penguasa Jepara pada abad ke-16. Sebagai putri Sultan Trenggana dari Demak, ia membangun Jepara menjadi kekuatan maritim yang besar dan memimpin perlawanan patriotik terhadap Portugis di Malaka. Dalam catatan Eropa, ia digambarkan sebagai Rainha de Japara, senhora poderosa e rica, de kranige Dame yang berarti "Ratu Jepara seorang wanita yang kaya dan berkuasa, seorang perempuan pemberani". Ia ditetapkan sebagai Pahlawan Nasional pada 10 November 2023.
+Ratu Kalinyamat (nama asli: Retna Kencana; memerintah 1549–1579) adalah seorang Pahlawan Nasional Indonesia dan penguasa Jepara pada abad ke-16. Sebagai putri Sultan Trenggana dari Demak, ia membangun Jepara menjadi kekuatan maritim yang besar dan memimpin perlawanan patriotik terhadap Portugis di Malaka. Dalam catatan Eropa, ia digambarkan sebagai Rainha de Japara, senhora poderosa e rica, de kranige Dame yang berarti "Ratu Jepara seorang wanita yang kaya dan berkuasa, seorang perempuan pemberani". Ia ditetapkan sebagai Pahlawan Nasional pada 10 November 2023.
 ## Sumpah dan Tapa Brata
 Kutipan-kutipan dari Babad Tanah Jawi mencatat serangkaian sumpah dan laku tapa Ratu Kalinyamat setelah kematian suaminya, yang memicu sumpahnya untuk menuntut keadilan dari Arya Penangsang.
 - Kepada Hadiwijaya (Jaka Tingkir), Ratu Kalinyamat menawarkan kekuasaannya sebagai sayembara:

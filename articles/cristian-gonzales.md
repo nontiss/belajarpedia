@@ -1,11 +1,11 @@
 ---
 title: Cristian Gonzáles
 category: Pemain sepak bola Indonesia
-summary: Cristian Gérard Alfaro Gonzáles (lahir 30 Agustus 1976), juga dikenal sebagai Abubakar Mustafa Habibi atau Mustafa Habibi , adalah mantan pemain sepak bola profesional yang bermain sebagai penyerang.
-tags: pemain sepak bola indonesia, pemain persib bandung, penyerang (sepak bola), cristian
+summary: Cristian Gérard Alfaro Gonzáles (lahir 30 Agustus 1976), juga dikenal sebagai Abubakar Mustafa Habibi atau Mustafa Habibi, adalah mantan pemain sepak bola profesional yang bermain sebagai penyerang.
+tags: pemain persib bandung, penyerang, cristian
 ---
 
-Cristian Gérard Alfaro Gonzáles (lahir 30 Agustus 1976), juga dikenal sebagai Abubakar Mustafa Habibi atau Mustafa Habibi , adalah mantan pemain sepak bola profesional yang bermain sebagai penyerang. Ia menjadi pencetak gol terbanyak Liga Indonesia sebanyak empat kali dengan torehan 249 gol di ajang tersebut. Lahir di Uruguay dan mantan pemain muda internasional Uruguay, ia adalah pemain naturalisasi pertama yang dipanggil ke Tim nasional Indonesia.
+Cristian Gérard Alfaro Gonzáles (lahir 30 Agustus 1976), juga dikenal sebagai Abubakar Mustafa Habibi atau Mustafa Habibi, adalah mantan pemain sepak bola profesional yang bermain sebagai penyerang. Ia menjadi pencetak gol terbanyak Liga Indonesia sebanyak empat kali dengan torehan 249 gol di ajang tersebut. Lahir di Uruguay dan mantan pemain muda internasional Uruguay, ia adalah pemain naturalisasi pertama yang dipanggil ke Tim nasional Indonesia.
 ## Kehidupan pribadi
 Gonzáles lahir di Montevideo, Uruguay. Ia menikah dengan istrinya, Eva Nurida Siregar, pada tahun 1995 dan memiliki 4 orang anak. Pada tanggal 9 Oktober 2003, ia masuk Islam dan memilih Mustafa Habibi sebagai nama Islaminya. Ia memperoleh paspor Indonesia pada tahun 2010. Gonzáles juga tampil di sinetron dan iklan televisi Indonesia.
 ## Karier klub
@@ -43,7 +43,7 @@ Gonzáles masuk dalam skuat Piala Suzuki AFF 2010. Namanya tercantum di deretan 
 ## Kontroversi
 Cristian Gonzáles dikenal dengan sikapnya yang temparamental.
 Sejak pertama kali merumput di Indonesia tahun 2003, dia sudah mendapat hukuman dari Komisi Disiplin PSSI sebanyak lima kali karena perilaku kekerasan terhadap lawan dan pelecehan terhadap wasit, akan tetapi hukumannya hampir tidak pernah dilaksanakan secara efektif karena ketua umum PSSI, Nurdin Halid, yang terkesan melindunginya. Bahkan untuk kasusnya yang ke-5, Badan Liga Indonesia mengaku tidak bisa berbuat apa-apa ketika hukuman larangan bermain yang seharusnya 12 bulan dibatalkan oleh Nurdin Halid ketika hukuman baru berjalan 3 bulan. Hal ini dipertanyakan beberapa pihak, termasuk PSMS Medan yang menyatakan bahwa PSSI telah menghilangkan unsur pembelajaran dan Nurdin Halid cenderung tidak adil dalam memberi ampunan.
-Berikut daftar kasus Cristian Gonzáles :
+Berikut daftar kasus Cristian Gonzáles:
 - Terlibat perkelahian dengan sesama rekan timnya di Sud America, pada tahun 2000. Ia kemudian dikeluarkan manajemen klubnya dengan status bebas transfer.
 - Terlibat perkelahian dengan sesama rekan timnya di Deportivo Maldonado, pada tahun 2002. Ia kemudian dikeluarkan manajemen klubnya dengan status bebas transfer.
 - Pada putaran kedua Liga Indonesia 2004, Cristian memukul pengurus Persita Tangerang di Stadion Benteng. Dia dihukum setahun oleh Komisi Disiplin PSSI, tetapi bisa merumput kembali ketika hukuman baru berjalan 6 bulan.
@@ -58,10 +58,10 @@ Berikut daftar kasus Cristian Gonzáles :
 Persik Kediri
 - Divisi Utama Liga Indonesia: 2006
 Arema
-- Piala Gubernur Jawa Timur : 2013
+- Piala Gubernur Jawa Timur: 2013
 - Piala Menpora: 2013
 - Inter Island Cup: 2014/15
-- Piala Presiden : 2017
+- Piala Presiden: 2017
 PSS Sleman
 - Liga 2: 2018
 RANS Cilegon

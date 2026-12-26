@@ -1,11 +1,11 @@
 ---
 title: Pencakar langit
 category: Pencakar langit
-summary: Pencakar langit adalah istilah untuk menyebut suatu bangunan yang sangat tinggi. Sebuah konvensi di Amerika Serikat dan Eropa telah menggambarkan batas minimum ketinggian bangunan yang bisa disebut sebagai pencakar langit, yaitu .
-tags: pencakar langit, arsitektur, teknik bangunan, pencakar, langit
+summary: Pencakar langit adalah istilah untuk menyebut suatu bangunan yang sangat tinggi. Sebuah konvensi di Amerika Serikat dan Eropa telah menggambarkan batas minimum ketinggian bangunan yang bisa disebut sebagai pencakar langit, yaitu.
+tags: arsitektur, teknik bangunan, pencakar, langit
 ---
 
-Pencakar langit adalah istilah untuk menyebut suatu bangunan yang sangat tinggi. Sebuah konvensi di Amerika Serikat dan Eropa telah menggambarkan batas minimum ketinggian bangunan yang bisa disebut sebagai pencakar langit, yaitu . Beberapa bangunan dengan ketinggian yang lebih pendek terkadang bisa juga disebut sebagai pencakar langit jika bangunan itu mendominasi daerah di sekitarnya. Penggunaan kata pencakar langit untuk menyebutkan bangunan tinggi pertama kali digunakan pada akhir abad ke-19, mewakili kekaguman masyarakat pada gedung-gedung tinggi yang dibangun di Kota New York.
+Pencakar langit adalah istilah untuk menyebut suatu bangunan yang sangat tinggi. Sebuah konvensi di Amerika Serikat dan Eropa telah menggambarkan batas minimum ketinggian bangunan yang bisa disebut sebagai pencakar langit, yaitu. Beberapa bangunan dengan ketinggian yang lebih pendek terkadang bisa juga disebut sebagai pencakar langit jika bangunan itu mendominasi daerah di sekitarnya. Penggunaan kata pencakar langit untuk menyebutkan bangunan tinggi pertama kali digunakan pada akhir abad ke-19, mewakili kekaguman masyarakat pada gedung-gedung tinggi yang dibangun di Kota New York.
 Saat ini, Burj Khalifa merupakan pencakar langit tertinggi di dunia yang memiliki ketinggian 828 meter dan terletak di Dubai, Uni Emirat Arab. Sementara itu, Hong Kong menempati posisi pertama di dunia sebagai kota yang paling banyak memiliki pencakar langit daripada kota-kota lainnya. Hong Kong telah memiliki lebih dari 7.500 pencakar langit.
 Per November 2021, hanya tiga belas kota di dunia yang memiliki lebih dari 100 gedung pencakar langit yang tingginya 150 m (492 kaki) atau lebih tinggi: Hong Kong (510), Shenzhen (332), New York (296), Dubai (232), Shanghai (175), Tokyo (164), Guangzhou (142), Chongqing (131), Chicago (130), Wuhan (109), Bangkok (109), Jakarta (107), dan Kuala Lumpur (101).
 ## Definisi

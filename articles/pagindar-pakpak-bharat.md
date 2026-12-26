@@ -9,7 +9,7 @@ Pagindar adalah sebuah kecamatan di Kabupaten Pakpak Bharat, Sumatera Utara, Ind
 ## Sejarah Kecamatan Pagindar
 Adanya aspirasi untuk mengoptimalisasi dalam pelayanan publik terhadap masyarakat di desa yang semakin berkembang baik pertanian, ekonomi, politik, dan sosial budaya, maka pemekaran kecamaan di Kabupaten Pakpak Bharat pun diadakan. Adapun Kecamatan Pagindar merupakan salah satu dari empat kecamatan yang dimekarkan dari Kecamatan Salak pada tahun 2005. Kecamatan lainnya yang turut dimekarkan melalui Perda no. 8 tahun 2005 adalah Kecamatan Pergetteng-getteng Sengkut, Kecamatan Sitellu Tali Urang Julu (dimekarkan dari Kecamatan Salak), Kecamatan Siempat Rube, dan Kecamatan Tinada (dimekarkan dari Kecamatan Kerajaan).
 ## Geografi
-Kecamatan Pagindar memiliki wilayah seluas 75,45 km 2 . Persentase luasnya adalah 6,19% dari total luas Kabupaten Pakpak Bharat. Kecamatan Pagindar berada pada 98°15’ Lintang Utara dan 2°48’ Bujur Timur. Wilayah Kecamatan Pagindar pada umumnya adalah berbukit-bukit. Ketinggian wilayahnya rata-rata pada 450 meter di atas permukaan laut.
+Kecamatan Pagindar memiliki wilayah seluas 75,45 km 2. Persentase luasnya adalah 6,19% dari total luas Kabupaten Pakpak Bharat. Kecamatan Pagindar berada pada 98°15’ Lintang Utara dan 2°48’ Bujur Timur. Wilayah Kecamatan Pagindar pada umumnya adalah berbukit-bukit. Ketinggian wilayahnya rata-rata pada 450 meter di atas permukaan laut.
 Iklim di Kecamatan Pagindar adalah tropis dengan musim hujan dan musim kemarau. Rata-rata hari hujan di Kecamatan Pagindar sebanyak 11 hari dalam sebulan dengan kondisi hujan yang tidak merata.
 ## Sungai
 Sungai yang mengalir di Kecamatan Pagindar meliputi Lae Pagindar, Lae Tumbago, Lae Kerebaren, Lae Sinendang, Lae Naparohen, dan Lae Kite Batu.

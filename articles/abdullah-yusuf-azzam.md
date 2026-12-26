@@ -2,10 +2,10 @@
 title: Abdullah Yusuf Azzam
 category: Cendekiawan Muslim
 summary: Dr. Abdullah Yusuf Azzam (1941–1989), juga dikenal dengan nama Syekh Azzam, adalah seorang figur utama dalam perkembangan pergerakan Islam."Ratusan tulisan dan pidatonya mampu menghidupkan ruh baru dalam diri ummat.
-tags: cendekiawan muslim, tokoh yang dibunuh, pemimpin agama yang dibunuh, abdullah, yusuf
+tags: tokoh yang dibunuh, pemimpin agama yang dibunuh, abdullah, yusuf
 ---
 
-Dr. Abdullah Yusuf Azzam (1941–1989), juga dikenal dengan nama Syekh Azzam, adalah seorang figur utama dalam perkembangan pergerakan Islam."Ratusan tulisan dan pidatonya mampu menghidupkan ruh baru dalam diri ummat. Seolah-olah dia dipilih Allah Subhanahu wa Ta'ala untuk menegakkan kembali kewajiban yang telah dilupakan sebagian besar ummat Islam, yaitu jihad." Demikian komentar DR. Dahba Zahely, cendekiawan Muslim Malaysia tentang DR Abdullah Azzam. Komentar senada juga datang dari cendekiawan dan ulama dari berbagai negara .
+Dr. Abdullah Yusuf Azzam (1941–1989), juga dikenal dengan nama Syekh Azzam, adalah seorang figur utama dalam perkembangan pergerakan Islam."Ratusan tulisan dan pidatonya mampu menghidupkan ruh baru dalam diri ummat. Seolah-olah dia dipilih Allah Subhanahu wa Ta'ala untuk menegakkan kembali kewajiban yang telah dilupakan sebagian besar ummat Islam, yaitu jihad." Demikian komentar DR. Dahba Zahely, cendekiawan Muslim Malaysia tentang DR Abdullah Azzam. Komentar senada juga datang dari cendekiawan dan ulama dari berbagai negara.
 ## Pendidikan dan Masa Muda
 Syekh Azzam lahir pada tahun 1941 di desa As-ba'ah Al-Hartiyeh, provinsi Jenin di sebelah barat Sungai Yordan. Setelah menamatkan pendidikan dasar dan lanjutan di desanya, dia melanjutkan ke Khadorri College di dekat kota Tulkarem dan mengambil jurusan pertanian. Setelah wisuda Syekh Azzam bekerja sebagai seorang guru di desa Adder, Yordania. Kemudian ia di Sharia College pada Universitas Damaskus di mana ia memperoleh gelar B.A. pada tahun 1966. Setelah tahun 1967 pada Perang Enam Hari dan Israel menduduki Tepi Barat, Syekh Azzam pindah ke Yordania dan bergabung dengan Ikhwanul Muslimin Palestina.
 Shaikh Azzam pergi ke Mesir untuk melanjutkan studi Islam di Universitas Al-Azhar Kairo dan mendapat gelar master di bidang syariah. Ia kembali mengajar pada Universitas Jordan di Amman dan pada tahun 1971, Syekh Azzam kembali ke Universitas Al-Azhar dan memperoleh Ph.D dalam bidang Ushul Fiqh pada tahun 1973.

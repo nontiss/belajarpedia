@@ -2,7 +2,7 @@
 title: Garis Curzon
 category: Polandia
 summary: Garis Curzon adalah garis perbatasan yang diusulkan pada tahun 1919 oleh Menteri Luar Negeri Inggris, Lord Curzon, sebagai perbatasan di antara Polandia, di sebelah barat, dan Lithuania, Rusia dan Ukraina, di sebelah timur.
-tags: polandia, perang dunia, sejarah, garis, curzon
+tags: perang dunia, sejarah, garis, curzon
 ---
 
 Garis Curzon adalah garis perbatasan yang diusulkan pada tahun 1919 oleh Menteri Luar Negeri Inggris, Lord Curzon, sebagai perbatasan di antara Polandia, di sebelah barat, dan Lithuania, Rusia dan Ukraina, di sebelah timur.

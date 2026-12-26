@@ -1,14 +1,14 @@
 ---
 title: Sambari Halim Radianto
 category: Wirausahawan Indonesia
-summary: Dr. Ir. H. Sambari Halim Radianto , S.T., M.Si. ( ) adalah Bupati Gresik pada periode 2010-2015 dan periode 2016-2021.
-tags: wirausahawan indonesia, alumni universitas pembangunan nasional veteran jawa timur, alumni universitas airlangga, sambari, halim
+summary: Dr. Ir. H. Sambari Halim Radianto, S.T., M.Si. adalah Bupati Gresik pada periode 2010-2015 dan periode 2016-2021.
+tags: alumni universitas pembangunan nasional veteran jawa timur, alumni universitas airlangga, sambari, halim
 ---
 
-Dr. Ir. H. Sambari Halim Radianto , S.T., M.Si. ( ) adalah Bupati Gresik pada periode 2010-2015 dan periode 2016-2021. Ia dilantik pada 27 September 2010 oleh Gubernur Jawa Timur, Soekarwo di Ruang Mandala Bhakti Praja Lantai IV Gedung Kantor Bupati Jalan Dr Wahidin Sudirohusodo, Kabupaten Gresik.
+Dr. Ir. H. Sambari Halim Radianto, S.T., M.Si. adalah Bupati Gresik pada periode 2010-2015 dan periode 2016-2021. Ia dilantik pada 27 September 2010 oleh Gubernur Jawa Timur, Soekarwo di Ruang Mandala Bhakti Praja Lantai IV Gedung Kantor Bupati Jalan Dr Wahidin Sudirohusodo, Kabupaten Gresik.
 Sebelum menjadi bupati, Sambari pernah menjabat sebagai wakil bupati Gresik pada periode 2000-2005 pada masa kepemimpinan bupati Robbach Masum. Kemudian, ia bersama pasangannya Mohammad Qosim memenangi pilkada dan mengalahkan lima pasangan lainnya yaitu Husnul Khuluq-Musyafak Noer, Sastro Suwito-M Samwil, Bambang Suhartono-Abdullah Qoni' (Bani), Mujitabah-Suwarno, Mohammad Nashihan-Syamsul Maarif pada tahun 2010. Pada tahun 2016, ia kembali dan Moh Qosim kembali memenangkan pilkada kedua kalinya dan mengalahkan dua pasangan lainnya yakni Husnul Khuluq-Achmad Rubaie, Achmad Nur Hamim-Junaedi.
 ## Pendidikan
-Sambari menamatkan pendidikan sekolah dasar di SD Negeri Sidomoro 1 Gresik. Kemudian, ia melanjutkan pendidikan menengah di SMP Negeri 1 Gresik dan SMA Negeri 2 Surabaya. Setelah itu, ia melanjutkan pendidikan sarjana di UPN Veteran Jawa Timur dan Institut Teknologi Pembangunan Surabaya (ITPS) . Setelah lulus sarjana, ia melanjutkan pendidikan magister dan doktor di Universitas Airlangga.
+Sambari menamatkan pendidikan sekolah dasar di SD Negeri Sidomoro 1 Gresik. Kemudian, ia melanjutkan pendidikan menengah di SMP Negeri 1 Gresik dan SMA Negeri 2 Surabaya. Setelah itu, ia melanjutkan pendidikan sarjana di UPN Veteran Jawa Timur dan Institut Teknologi Pembangunan Surabaya (ITPS). Setelah lulus sarjana, ia melanjutkan pendidikan magister dan doktor di Universitas Airlangga.
 ## Kehidupan
 Sambari lahir dan besar dari keluarga miskin di Desa lowayu, Kecamatan Dukun, Kabupaten Gresik. Orang tuanya bekerja sebagai buruh tani. Pada usianya yang ke-14 hari, ia ditinggal wafat oleh ayahnya. Sambari pernah terlambat masuk sekolah karena ketiadaan biaya. Dia menempuh pendidikan sekolah dasar (SD) pada usia 11 tahun. Kendati kendala ekonomi, Sambari aktif mengikuti berbagai kegiatan di sekolah seperti pramuka, OSIS, sampai organisasi kepemudaan seperti karang taruna. Bahkan, ia pernah menjabat ketua AMPI dan KNPI di Kabupaten Gresik.
 ## Karier

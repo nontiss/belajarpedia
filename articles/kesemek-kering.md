@@ -2,7 +2,7 @@
 title: Kesemek kering
 category: Makanan ringan Korea
 summary: Kesemek kering adalah jenis makanan ringan khas kawasan Asia Timur (terutama Tiongkok, Korea, dan Jepang) yang terbuat dari buah kesemek yang dikeringkan. Kesemek kering memiliki tekstur yang lembut dan warna cokelat terang.
-tags: makanan ringan korea, makanan ringan jepang, buah kering, kesemek, kering
+tags: makanan ringan jepang, buah kering, kesemek, kering
 ---
 
 Kesemek kering adalah jenis makanan ringan khas kawasan Asia Timur (terutama Tiongkok, Korea, dan Jepang) yang terbuat dari buah kesemek yang dikeringkan. Kesemek kering memiliki tekstur yang lembut dan warna cokelat terang.
@@ -17,6 +17,6 @@ Di Korea, kesemek kering dinamakan gotgam (곶감). Untuk membuat gotgam, pertam
 Biasanya, penganan ini dibuat khusus pada musim gugur, pada saat buah-buah kesemek ranum. Buah kesemek keras dipilih untuk membuat kesemek kering. Setelah kulitnya dikupas, kesemek digantung dengan tali di lumbung atau di bawah atap di halaman rumah. Karena mendapat sinar matahari, buah kesemek akan menciut dan menghasilkan bubuk-bubuk putih.
 Gotgam bisa disimpan cukup lama. Sering kali juga disajikan saat acara-acara khusus seperti festival atau jesa.
 Karena rasanya yang manis, digunakan pula untuk bahan minuman ringan yang dinamakan sujeonggwa.
-Gotgam dapat dimakan bersama kenari, yang dinamakan gotgamssam .
+Gotgam dapat dimakan bersama kenari, yang dinamakan gotgamssam.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Kesemek_kering

@@ -2,7 +2,7 @@
 title: Yunani Kuno
 category: Yunani Kuno
 summary: Yunani Peradaban ini mencapai puncak kegemilangannya pada zaman Yunani Klasik (abad ke-5 sampai abad ke-4 SM). Pada zaman Yunani Klasik, bangsa Yunani di bawah pimpinan negara-kota Athena berhasil mematahkan invasi Kekaisaran Persia.
-tags: yunani kuno, 1000 artikel penting wikipedia, yunani
+tags: yunani
 ---
 
 Yunani Peradaban ini mencapai puncak kegemilangannya pada zaman Yunani Klasik (abad ke-5 sampai abad ke-4 SM). Pada zaman Yunani Klasik, bangsa Yunani di bawah pimpinan negara-kota Athena berhasil mematahkan invasi Kekaisaran Persia. Masa jaya Athena berakhir ketika Athena dikalahkan Sparta dalam Perang Peloponnesos pada tahun 404 SM. Seiring aksi penaklukan Aleksander Agung, kebudayaan Yunani, yang dikenal dengan sebutan peradaban Helenistis, tersebar sampai ke pelosok Asia Tengah dan ujung barat Laut Tengah.
@@ -20,7 +20,7 @@ Sejarah Yunani pada Antikuitas Klasik dapat dibagi menjadi beberapa periode beri
 - Fase akhir Antikuitas adalah kurun waktu Kristenisasi dari akhir abad ke-4 M sampai abad ke-6 M, biasanya disebut berakhir setelah ditutupnya Akademi Neoplatonik oleh kaisar Yustinianus I pada 529 M.
 ## Historiografi
 Periode bersejarah di Yunani kuno adalah unik dalam sejarah dunia karena merupakan periode pertama yang dibuktikan dengan adanya historiografi yang layak, sedangkan protosejarah dan sejarah kuno yang lebih awal lebih banyak diketahui melalui bukti situasional, misalnya annal, atau daftar raja, dan epigrafu pragmatis.
-Herodotos dikenal secara luas sebagai "bapak sejarah", judul karyanya, Historia , menjadi asal kata untuk history . Karya Herodotos ditulis antara 450 SM sampai 420 SM dan cakupannya mencapai satu abad ke belakang, membahas tokoh-tokoh bersejarah dari abad ke-6 seperti Darius I dari Persia, Kambises II dan Psamtik III, serta menyinggung beberapa tokoh dari abad ke-8 semisal Kandaules.
+Herodotos dikenal secara luas sebagai "bapak sejarah", judul karyanya, Historia, menjadi asal kata untuk history. Karya Herodotos ditulis antara 450 SM sampai 420 SM dan cakupannya mencapai satu abad ke belakang, membahas tokoh-tokoh bersejarah dari abad ke-6 seperti Darius I dari Persia, Kambises II dan Psamtik III, serta menyinggung beberapa tokoh dari abad ke-8 semisal Kandaules.
 Herodotos dilanjutkan oleh para penulis semacam Thukydides, Xenophon, Demosthenes, Plato dan Aristoteles. Sebagian besar dari para penulis ini adalah orang Athena atau pro-Athena, sehingga sejarah dan politik kota Athena lebih banyak diketahui daripada kota-kota lainnya. Cakupan mereka terbatas pada sejarah diplomasi, militer, dan politik, dan mengabaikan sejarah ekonomi dan sosial.
 ## Sejarah
 ## Yunani Arkais

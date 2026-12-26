@@ -2,7 +2,7 @@
 title: August Theis
 category: Sejarah Gereja Indonesia
 summary: August Theis adalah seorang misionaris Jerman yang diutus oleh RMG ke Tanah Batak. August Theis adalah penginjil Eropa pertama yang diutus ke Simalungun.
-tags: sejarah gereja indonesia, misionaris di indonesia, august, theis
+tags: misionaris di indonesia, august, theis
 ---
 
 August Theis adalah seorang misionaris Jerman yang diutus oleh RMG ke Tanah Batak. August Theis adalah penginjil Eropa pertama yang diutus ke Simalungun.

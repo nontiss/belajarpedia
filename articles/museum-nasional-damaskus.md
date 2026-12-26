@@ -2,7 +2,7 @@
 title: Museum Nasional Damaskus
 category: Museum nasional
 summary: Museum Nasional Damaskus (bahasa Arab: الْمَتْحَفُ الْوَطَنِيُّ بِدِمَشْقَ) adalah sebuah museum yang terletak di jantung kota Damaskus, Suriah.
-tags: museum nasional, museum di suriah, museum arkeologi, museum, nasional
+tags: museum di suriah, museum arkeologi, museum, nasional
 ---
 
 Museum Nasional Damaskus (bahasa Arab: الْمَتْحَفُ الْوَطَنِيُّ بِدِمَشْقَ) adalah sebuah museum yang terletak di jantung kota Damaskus, Suriah. Sebagai museum nasional dan juga terbesar di negara ini, museum ini mencakup seluruh rentang sejarah Suriah selama lebih dari 11 ribu tahun.

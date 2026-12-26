@@ -1,11 +1,11 @@
 ---
 title: Dodi al-Fayed
 category: Kelahiran 1955
-summary: Imaduddin Muhammad Abdul Mun'im al Fayed ( , ), lebih dikenal sebagai Dodi al-Fayed ( ; 15 April 1955 – 31 Agustus 1997), adalah putra dari Muhammad al-Fayed, pemilik dari ritel Harrods dan Hôtel Ritz Paris.
-tags: kelahiran 1955, kematian 1997, tokoh mesir, fayed
+summary: Imaduddin Muhammad Abdul Mun'im al Fayed, lebih dikenal sebagai Dodi al-Fayed (15 April 1955 – 31 Agustus 1997), adalah putra dari Muhammad al-Fayed, pemilik dari ritel Harrods dan Hôtel Ritz Paris.
+tags: kematian 1997, tokoh mesir, fayed
 ---
 
-Imaduddin Muhammad Abdul Mun'im al Fayed ( , ), lebih dikenal sebagai Dodi al-Fayed ( ; 15 April 1955 – 31 Agustus 1997), adalah putra dari Muhammad al-Fayed, pemilik dari ritel Harrods dan Hôtel Ritz Paris.
+Imaduddin Muhammad Abdul Mun'im al Fayed, lebih dikenal sebagai Dodi al-Fayed (15 April 1955 – 31 Agustus 1997), adalah putra dari Muhammad al-Fayed, pemilik dari ritel Harrods dan Hôtel Ritz Paris.
 ## Kehidupan dan karier
 Fayed lahir di Iskandariyah dan merupakan anak tertua dari miliuner Muhammad al-Fayed, mantan pemilik pusat perbelanjaan Harrods. Ayahnya juga merupakan mantan pemilik Fulham Football Club dan Hôtel Ritz Paris. Ibunya adalah Samira Khashoggi, kakak dari miliuner kelahiran Arab Saudi, Adnan Khashoggi. Fayed adalah mahasiswa Collège Saint Marc sebelum berkuliah di Institut Le Rosey di Swiss. Ia juga secara singkat mengikuti Royal Military Academy Sandhurst.
 ## Kehidupan pribadi

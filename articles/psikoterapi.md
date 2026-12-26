@@ -2,7 +2,7 @@
 title: Psikoterapi
 category: Psikologi
 summary: Psikoterapi adalah pelayanan psikologi yang dilakukan oleh pakar kepada pasien yang memerlukan penyembuhan diri secara psikologi. Para pakar di bidang psikoterapi adalah para psikolog, psikiater, perawat jiwa, dan konselor.
-tags: psikologi, psikoterapi
+tags: psikoterapi
 ---
 
 Psikoterapi adalah pelayanan psikologi yang dilakukan oleh pakar kepada pasien yang memerlukan penyembuhan diri secara psikologi. Para pakar di bidang psikoterapi adalah para psikolog, psikiater, perawat jiwa, dan konselor. Psikoterapi merupakan salah satu bentuk intervensi klinis. Jenis penyakit yang dapat ditangani oleh psikoterapi adalah gangguan jiwa. Pengobatan yang dilakukan pada psikoterapi hanya yang berkaitan dengan pikiran, perasaan dan perilaku. Psikoterapi merupakan salah satu metode penanganan klinis yang utama bagi penderita depresi.

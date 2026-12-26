@@ -2,7 +2,7 @@
 title: Freckle
 category: Human skin color
 summary: Freckles are clusters of concentrated melaninized cells which are most easily visible on people with a fair complexion.
-tags: human skin color, skin conditions resulting from physical factors, melanocytic nevi and neoplasms, freckle
+tags: skin conditions resulting from physical factors, melanocytic nevi and neoplasms, freckle
 ---
 
 Freckles are clusters of concentrated melaninized cells which are most easily visible on people with a fair complexion. Freckles do not have an increased number of the melanin-producing cells, or melanocytes, but instead have melanocytes that overproduce melanin granules (melanosomes) changing the coloration of the outer skin cells (keratinocytes). As such, freckles are different from lentigines and moles, which are caused by accumulation of melanocytes in a small area. Freckles can appear on all types of skin tones. Of the six Fitzpatrick skin types, they are most common on skin tones 1 and 2, which usually belong to North Europeans. However, it can also be found on people all over the world.

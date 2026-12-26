@@ -1,14 +1,14 @@
 ---
 title: Jalal Talabani
 category: Pemerintah Irak
-summary: Jalal Talabani (Kurdi: , ; 1933 – 3 Oktober 2017) adalah Presiden ke-6 Irak yang menjabat dari tahun 2005 hingga 2014. Ia merupakan politikus terkemuka kaum Kurdi.
-tags: pemerintah irak, muslim kurdi, politikus kurdi, jalal, talabani
+summary: Jalal Talabani (Kurdi: 1933 – 3 Oktober 2017) adalah Presiden ke-6 Irak yang menjabat dari tahun 2005 hingga 2014. Ia merupakan politikus terkemuka kaum Kurdi.
+tags: muslim kurdi, politikus kurdi, jalal, talabani
 ---
 
-Jalal Talabani (Kurdi: , ; 1933 – 3 Oktober 2017) adalah Presiden ke-6 Irak yang menjabat dari tahun 2005 hingga 2014. Ia merupakan politikus terkemuka kaum Kurdi. Dia adalah presiden non-Arab pertama Irak, meskipun Abdul Karim Qasim juga keturunan parsial kaum Kurdi.
+Jalal Talabani (Kurdi: 1933 – 3 Oktober 2017) adalah Presiden ke-6 Irak yang menjabat dari tahun 2005 hingga 2014. Ia merupakan politikus terkemuka kaum Kurdi. Dia adalah presiden non-Arab pertama Irak, meskipun Abdul Karim Qasim juga keturunan parsial kaum Kurdi.
 Talabani adalah pendiri dan sekretaris jenderal utama dari salah satu partai politik Kurdi, Persatuan Patriotik Kurdistan (PUK). Dia adalah seorang anggota terkemuka dari Dewan Pemerintahan Irak Sementara yang didirikan setelah penggulingan rezim Saddam Hussein oleh invasi ke Irak pada 2003. Talabani telah menjadi pengacara untuk hak-hak dan demokrasi Kurdi di Irak selama lebih dari 50 tahun.
 ## Permulaan Hidup
-Talabani lahir pada tahun 1933 di desa Talaban dan berasal dari suku Talabani yang telah melahirkan banyak tokoh sosial terkemuka . Ia mendapatkan pendidikan sekolah dasar dan menengah di Koya (Koysanjak) dan pendidikan sekolah tinggi di Erbil dan Kirkuk. Pada akhir tahun 1950-an, Mustafa Barzani mengirimnya ke Suriah untuk belajar hukum. Dia fasih berbahasa Kurdi, Arab dan telah mengerjakan mahami pengetahuan dalam Persia dengan aksen Kurdi dan Inggris. Putra bungsunya, Qubad mewakili Pemerintah Daerah Kurdistan di Amerika Serikat. Talabani juga menjadi anggota dari Sosialis Internasional.
+Talabani lahir pada tahun 1933 di desa Talaban dan berasal dari suku Talabani yang telah melahirkan banyak tokoh sosial terkemuka. Ia mendapatkan pendidikan sekolah dasar dan menengah di Koya (Koysanjak) dan pendidikan sekolah tinggi di Erbil dan Kirkuk. Pada akhir tahun 1950-an, Mustafa Barzani mengirimnya ke Suriah untuk belajar hukum. Dia fasih berbahasa Kurdi, Arab dan telah mengerjakan mahami pengetahuan dalam Persia dengan aksen Kurdi dan Inggris. Putra bungsunya, Qubad mewakili Pemerintah Daerah Kurdistan di Amerika Serikat. Talabani juga menjadi anggota dari Sosialis Internasional.
 ## Karier
 ## Hak Kurdi
 Ketika pada bulan September 1961, revolusi Kurdi untuk hak-haknya di Barat Irak dinyatakan melawan pemerintahan Baghdad oleh Abdul Karim Qassim, Talabani mengambil alih front pertempuran dan gerakan separatis terorganisir dari Kirkuk dan Silemani memimpin daerah Mawat, Rezan, dan Karadagh. Pada Maret 1962, ia memimpin serangan terkoordinasi yang membebaskan pasukan pemerintah atas kabupaten Sharbazher di Irak. Bila tidak terlibat dalam pertempuran di awal dan pertengahan 1960-an, Talabani melakukan berbagai misi diplomatik, mewakili kepemimpinan Kurdi dalam pertemuan di Eropa dan Timur Tengah.

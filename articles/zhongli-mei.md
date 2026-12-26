@@ -1,11 +1,11 @@
 ---
 title: Zhongli Mei
 category: Tokoh Dinasti Qin
-summary: Zhongli Mei (Hanzi: 钟离昧, ?-201 SM) adalah seorang jenderal pada masa akhir Dinasti Qin dan Perang Chu-Han yang mengabdi pada Xiang Yu.
-tags: tokoh dinasti qin, kematian 201 sm, tokoh militer tiongkok, zhongli
+summary: Zhongli Mei (Hanzi: 钟离昧,?-201 SM) adalah seorang jenderal pada masa akhir Dinasti Qin dan Perang Chu-Han yang mengabdi pada Xiang Yu.
+tags: kematian 201 sm, tokoh militer tiongkok, zhongli
 ---
 
-Zhongli Mei (Hanzi: 钟离昧, ?-201 SM) adalah seorang jenderal pada masa akhir Dinasti Qin dan Perang Chu-Han yang mengabdi pada Xiang Yu. Setelah kekalahan Xiang Yu ia menjadi buronan Dinasti Han hingga akhirnya melakukan bunuh diri dalam kemarahan pada temannya, Han Xin.
+Zhongli Mei (Hanzi: 钟离昧,?-201 SM) adalah seorang jenderal pada masa akhir Dinasti Qin dan Perang Chu-Han yang mengabdi pada Xiang Yu. Setelah kekalahan Xiang Yu ia menjadi buronan Dinasti Han hingga akhirnya melakukan bunuh diri dalam kemarahan pada temannya, Han Xin.
 ## Berontak melawan Qin
 Tidak banyak yang diketahui mengenai kehidupan awal Zhongli Mei termasuk tempat dan tanggal lahirnya. Ia bergabung dengan pasukan pemberontak pimpinan Xiang Liang sekitar tahun 208 SM ketika Dinasti Qin tengah dilanda huru-hara dan pemberontakan meletus di seantero negeri. Pada awalnya ia hanya prajurit biasa, tetapi pangkatnya naik dengan cepat karena keberanian dan keperkasaannya di medan perang. Pada akhir 208 SM, Xiang Liang terbunuh dalam Pertempuran Dingtao ketika melawan pasukan Qin di bawah pimpinan Zhang Han. Keponakan Xiang Liang, Xiang Yu, mengambil alih kepemimpinan pamannya dan Zhongli meneruskan pengabdiannya di bawah Xiang Yu. Bersama Long Ju, ia menjadi salah satu dari dua jenderal terbaik Xiang Yu.
 Zhongli berteman baik dengan Han Xin, yang saat itu menjadi perwira rendahan dalam pasukan Xiang Yu. Ia melihat potensi besar dalam diri Han dan beberapa kali merekomendasikannya pada Xiang. Sayangnya Xiang seorang yang curigaan dan tidak mampu mengenali bakat orang sehingga ia menolak saran Zhongli untuk menaikkan pangkat Han. Akibatnya Han Xin merasa kecewa dan membelot pada saingan Xiang, Liu Bang, Pangeran Han, yang lebih menghargai bakatnya dan mengangkatnya sebagai komandan tertinggi pasukannya.

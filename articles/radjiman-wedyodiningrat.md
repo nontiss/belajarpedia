@@ -1,11 +1,11 @@
 ---
 title: Radjiman Wedyodiningrat
 category: Anggota BPUPKI
-summary: Dr. Kanjeng Raden Tumenggung Radjiman Wedyodiningrat ( ) adalah seorang dokter, pejuang kemerdekaan, dan pahlawan nasional yang turut mempersiapkan kemerdekaan dan ikut merumuskan dasar Negara Indonesia bersama Soekarno, Mohammad Hatta, Ach
-tags: anggota bpupki, pahlawan nasional indonesia, dokter indonesia, radjiman, wedyodiningrat
+summary: Dr. Kanjeng Raden Tumenggung Radjiman Wedyodiningrat adalah seorang dokter, pejuang kemerdekaan, dan pahlawan nasional yang turut mempersiapkan kemerdekaan dan ikut merumuskan dasar Negara Indonesia bersama Soekarno, Mohammad Hatta, Ach
+tags: pahlawan nasional indonesia, dokter indonesia, radjiman, wedyodiningrat
 ---
 
-Dr. Kanjeng Raden Tumenggung Radjiman Wedyodiningrat ( ) adalah seorang dokter, pejuang kemerdekaan, dan pahlawan nasional yang turut mempersiapkan kemerdekaan dan ikut merumuskan dasar Negara Indonesia bersama Soekarno, Mohammad Hatta, Achmad Soebardjo, dan para pendiri bangsa lainnya.
+Dr. Kanjeng Raden Tumenggung Radjiman Wedyodiningrat adalah seorang dokter, pejuang kemerdekaan, dan pahlawan nasional yang turut mempersiapkan kemerdekaan dan ikut merumuskan dasar Negara Indonesia bersama Soekarno, Mohammad Hatta, Achmad Soebardjo, dan para pendiri bangsa lainnya.
 Keluarga besar dari silsilah Ayahnya berasal dari Mlati, Sleman, Daerah Istimewa Jogjakarta dan dari sisi ibunya berasal dari Gorontalo, Sulawesi. Selain itu, Radjiman juga memiliki silsilah keturunan Bugis-Makassar dari sisi Ayahnya yang memiliki hubungan genealogis dengan Karaeng Naba dari Gowa, Sulawesi Selatan.
 Radjiman dikenal sebagai "Dokter Rakyat" karena latar belakangnya yang bukan berasal dari keluarga priayi dan memiliki dedikasi yang kuat dalam memberikan layanan kesehatan dan akses obat-obatan kepada masyarakat luas.
 Selain itu, Radjiman juga dikenal sebagai "Bapak Pajak Indonesia" atas usulannya dalam sidang BPUPKI tanggal 14 Juli 1945 agar pemungutan pajak diatur melalui undang-undang demi keberlangsungan negara.

@@ -22,7 +22,7 @@ Merupakan interaksi antara sesama molekul polar (dipol) yang terjadi antara ekor
 Merupakan interaksi ion dengan dipol terinduksi. Dipol terinduksi merupakan molekul netral dan menjadi dipol akibat induksi partikel bermuatan yang berada di dekatnya. Ikatan ini relatif lemah karena kepolaran molekul terinduksi relatif kecil daripada dipol permanen.
 ## Interaksi dipol-dipol terinduksi
 Molekul dipol dapat membuat molekul netral lain yang bersifat dipol terinduksi sehingga terjadi interaksi dipol-dipol terinduksi dan ikatannya relatif lemah sehingga prosesnya berlangsung secara lambat.Antar aksi dipol terinduksi-dipol terinduksi (gaya london)
-Gaya Van der Waals bersifat permanen sehingga lebih kuat dari gaya london. Gaya Van Der Waals terdapat pada senyawa Hidrokarbon seperti CH 4 . Perbedaan keelektronegatifan C(2,5) dengan H(2,1) sangat kecil, yaitu 0,4. Senyawa-senyawa yang memiliki ikatan Van Der Waals akan mempunyai titik didih yng sangat rendah, tetapi akan semakin tinggi apabila Mr bertambah karena ikatan akan semakin kuat (C4H10 > C3H8 > C2 H6> CH4)
+Gaya Van der Waals bersifat permanen sehingga lebih kuat dari gaya london. Gaya Van Der Waals terdapat pada senyawa Hidrokarbon seperti CH 4. Perbedaan keelektronegatifan C(2,5) dengan H(2,1) sangat kecil, yaitu 0,4. Senyawa-senyawa yang memiliki ikatan Van Der Waals akan mempunyai titik didih yng sangat rendah, tetapi akan semakin tinggi apabila Mr bertambah karena ikatan akan semakin kuat (C4H10 > C3H8 > C2 H6> CH4)
 ## Karakteristik
 Ciri-ciri utama gaya van der Waals adalah:
 - lebih lemah dari ikatan kovalen dan ionik normal.

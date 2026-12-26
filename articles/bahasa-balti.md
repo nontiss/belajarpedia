@@ -2,7 +2,7 @@
 title: Bahasa Balti
 category: Rumpun bahasa Tibeto-Burma
 summary: Bahasa Balti merupakan anak cabang bahasa Sino-Tibet paling barat. Jumlah penuturnya diperkirakan mencapai 100 ribu jiwa.
-tags: rumpun bahasa tibeto-burma, bahasa yang ditulis menggunakan aksara tibet, bahasa, balti
+tags: bahasa yang ditulis menggunakan aksara tibet, bahasa, balti
 ---
 
 Bahasa Balti merupakan anak cabang bahasa Sino-Tibet paling barat. Jumlah penuturnya diperkirakan mencapai 100 ribu jiwa. Bahasa ini merupakan dialek Tibet terkuno yang dituturkan oleh penduduk wilayah Baltistan (atau Balti-Yul menurut bahasa setempat), yang berada di Northern Area, Pakistan dan masuk dalam wilayah yang dipersengketakan, Kashmir.

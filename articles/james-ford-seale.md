@@ -2,7 +2,7 @@
 title: James Ford Seale
 category: Kelahiran 1936
 summary: James Ford Seale (lahir 1936) adalah seorang bekas anggota Ku Klux Klan yang dituduh pada 24 Januari 2007 oleh Departemen Kehakiman Amerika Serikat telah menculik dua orang pemuda Afrika-Amerika di Meadville, Mississippi, pada 1964.
-tags: kelahiran 1936, anggota ku klux klan, james, seale
+tags: anggota ku klux klan, james, seale
 ---
 
 James Ford Seale (lahir 1936) adalah seorang bekas anggota Ku Klux Klan yang dituduh pada 24 Januari 2007 oleh Departemen Kehakiman Amerika Serikat telah menculik dua orang pemuda Afrika-Amerika di Meadville, Mississippi, pada 1964. Saat ditangkap, James Ford Seale bekerja di sebuah tempat penggergajian kayu di Roxie, Mississippi. Ia belakangan bekerja sebagai pembersih tanaman dan sebentar sebagai polisi di Louisiana pada tahun 1970-an.

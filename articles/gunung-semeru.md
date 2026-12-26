@@ -2,10 +2,10 @@
 title: Gunung Semeru
 category: Gunung berapi di Jawa Timur
 summary: Gunung Semeru atau Gunung Meru adalah sebuah gunung berapi kerucut di Jawa Timur, Indonesia. Semeru merupakan gunung tertinggi di Pulau Jawa, dengan puncaknya Mahameru pada ketinggian 3.676 meter dari permukaan laut.
-tags: gunung berapi di jawa timur, taman nasional bromo tengger semeru, das brantas, gunung, semeru
+tags: taman nasional bromo tengger semeru, das brantas, gunung, semeru
 ---
 
-Gunung Semeru atau Gunung Meru adalah sebuah gunung berapi kerucut di Jawa Timur, Indonesia. Semeru merupakan gunung tertinggi di Pulau Jawa, dengan puncaknya Mahameru pada ketinggian 3.676 meter dari permukaan laut. Gunung Semeru juga merupakan gunung berapi tertinggi ketiga di Indonesia setelah Gunung Kerinci di Sumatra dan Gunung Rinjani di Nusa Tenggara Barat. Kawah di puncak Gunung Semeru dikenal dengan nama Jonggring Saloko . Posisi geografis puncak Semeru terletak pada 8°06'29" LS dan 112°55'22" BT.
+Gunung Semeru atau Gunung Meru adalah sebuah gunung berapi kerucut di Jawa Timur, Indonesia. Semeru merupakan gunung tertinggi di Pulau Jawa, dengan puncaknya Mahameru pada ketinggian 3.676 meter dari permukaan laut. Gunung Semeru juga merupakan gunung berapi tertinggi ketiga di Indonesia setelah Gunung Kerinci di Sumatra dan Gunung Rinjani di Nusa Tenggara Barat. Kawah di puncak Gunung Semeru dikenal dengan nama Jonggring Saloko. Posisi geografis puncak Semeru terletak pada 8°06'29" LS dan 112°55'22" BT.
 Sebelah utara DAS Mujur berada di lereng yang berbatasan dengan DAS Brantas dan sebagian lereng sebelah timur yang berbatasan dengan DAS Rejali. DAS Rejali adalah DAS kurus yang memanjang dari puncak hingga lembah, berada di lereng sebelah tenggara yang diapit oleh DAS Mujur dan DAS Glidik. DAS Glidik mulai dari sebagian lereng tenggara, sisi lereng selatan hingga sebagian lereng sisi barat yang berbatasan dengan DAS Brantas. DAS Brantas mengambil sebagian kecil lereng puncak di sebelah barat laut hingga perbatasan DAS Mujur. Kompleks vulkanik ini diperkirakan terbangun selama kala Oligosen hingga Miosen. Hampir semua letusan historis memiliki Indeks Daya Ledak Vulkanik (VEI) 2 atau 3. Pada rentang 1829-1878 juga terjadi beberapa kali letusan hingga tahun 1913 tetapi tidak banyak informasi yang terdokumentasikan. Letusan pada abad ke-19 Masehi itu terjadi pada tahun 1829, 1830, 1832, 1836, 1838, 1842, 1844, 1845, 1848, 1851, 1856, 1857, 1860, 1864, 1867, 1872, 1877, dan 1878. Bahkan gunung ini kembali meletus tahun 1884 hingga 1899.
 ## 1900-an
 Pada awal dekade Agustus 1909, Gunung Semeru meletus besar menyebabkan sedikitnya 700 orang tewas, pada 1941-1942, terekam aktivitas vulkanik dengan durasi panjang. Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) menyebutkan leleran lava terjadi pada periode 21 September 1941 hingga Februari 1942. Saat itu, letusan sampai di lereng sebelah timur dengan ketinggian 1.400 hingga 1.775 meter. Material vulkanik hingga menimbun pos pengairan Bantengan.
@@ -23,7 +23,7 @@ Banyak fauna yang menghuni gunung Semeru antara lain: macan kumbang, budeng, luw
 ## Vegetasi
 Semeru tertutupi oleh vegetasi hutan perbukitan (lk. 2.400 m dpl.),
 ## Tumbuhan invasif asing
-Sekurang-kurangnya sebanyak 25 spesies tumbuhan asing telah ditemukan di kawasan Taman Nasional Gunung Semeru. Di antaranya termasuk adas Foeniculum vulgare , bunga ungu Verbena brasiliensis , kirinyuh Chromolaena odorata , dan kiambang Salvinia molesta .
+Sekurang-kurangnya sebanyak 25 spesies tumbuhan asing telah ditemukan di kawasan Taman Nasional Gunung Semeru. Di antaranya termasuk adas Foeniculum vulgare, bunga ungu Verbena brasiliensis, kirinyuh Chromolaena odorata, dan kiambang Salvinia molesta.
 ## Perkebunan sayuran
 Lumpur hasil erosi dari perkebunan sayuran dan kentang di sekitarnya menambah endapan lumpur ke perairan Danau Ranu Pani, menyebabkan luas danau menyusut secara bertahap. Penelitian telah memperkirakan bahwa danau akan hilang sekitar tahun 2025, kecuali jika perkebunan sayuran di lereng bukit diganti dengan tanaman keras yang lebih berkelanjutan secara ekologis.
 ## Sejarah
@@ -39,7 +39,7 @@ Menurut orang Bali, Gunung Mahameru dipercayai sebagai Bapak Gunung Agung di Bal
 ## Film
 - 5 cm Drama, Indonesia, 2012, Sutradara: Rizal Mantovani, Produksi: Soraya Intercine Films.
 ## Novel
-- 5 cm , tulisan Donny Dhirgantoro, terbit 2005, berbahasa Indonesia.
+- 5 cm, tulisan Donny Dhirgantoro, terbit 2005, berbahasa Indonesia.
 ## Galeri
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Gunung_Semeru

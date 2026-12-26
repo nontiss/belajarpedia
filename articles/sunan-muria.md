@@ -1,11 +1,11 @@
 ---
 title: Sunan Muria
 category: Wali Sanga
-summary: Sunan Muria merupakan Ulama yang termasuk dalam anggota dewan Wali Songo. Nama lahirnya adalah Sayyid Umar Said . Ia adalah putra Sunan Kalijaga dengan Sayyidah Dewi Saroh binti Sayyid Ishaq Tamsyi .
-tags: wali sanga, ulama nusantara, sunan, muria
+summary: Sunan Muria merupakan Ulama yang termasuk dalam anggota dewan Wali Songo. Nama lahirnya adalah Sayyid Umar Said. Ia adalah putra Sunan Kalijaga dengan Sayyidah Dewi Saroh binti Sayyid Ishaq Tamsyi.
+tags: ulama nusantara, sunan, muria
 ---
 
-Sunan Muria merupakan Ulama yang termasuk dalam anggota dewan Wali Songo. Nama lahirnya adalah Sayyid Umar Said . Ia adalah putra Sunan Kalijaga dengan Sayyidah Dewi Saroh binti Sayyid Ishaq Tamsyi .
+Sunan Muria merupakan Ulama yang termasuk dalam anggota dewan Wali Songo. Nama lahirnya adalah Sayyid Umar Said. Ia adalah putra Sunan Kalijaga dengan Sayyidah Dewi Saroh binti Sayyid Ishaq Tamsyi.
 Nama Sunan Muria sendiri diperkirakan berasal dari nama gunung (Gunung Muria), yang terletak di sebelah utara kota Kudus, Jawa Tengah, tempat Sunan Muria dimakamkan. Sunan Muria wafat pada tahun 1560 M.
 Di dalam tradisi penulisan tembang, Sunan Muria dianggap sebagai pencipta tembang-tembang cilik (sekar alit) jenis Sinom dan Kinanthi.
 ## Riwayat
@@ -31,14 +31,14 @@ Raden Umar Said berhasil membawa kembali
 Dewi Roroyono. Lalu Sunan Ngerang menjodohkan putrinya, Dewi Roroyono,
 dengan Raden Umar Said (Sunan Muria).
 ## Cara Dakwah
-Sunan Muria menjalankan dakwah melalui pendekatan budaya. Dalam seni pewayangan, misal, Sunan Muria diketahui suka menggelar sejumlah lakon carangan pertunjukan wayang gubahan Sunan Kalijaga, seperti : Dewa Ruci, Dewa Srani, Jamus Kalimasada, Begawan Ciptaning, Semar Ambarang Jantur, dan sebagainya.
+Sunan Muria menjalankan dakwah melalui pendekatan budaya. Dalam seni pewayangan, misal, Sunan Muria diketahui suka menggelar sejumlah lakon carangan pertunjukan wayang gubahan Sunan Kalijaga, seperti: Dewa Ruci, Dewa Srani, Jamus Kalimasada, Begawan Ciptaning, Semar Ambarang Jantur, dan sebagainya.
 Melalui media pertunjukan wayang, Sunan Muria memberikan penerangan-penerangan kepada masyarakat tentang berbagai hal dalam kaitan dengan tauhid. Dengan pendekatan lewat pertunjukan wayang, tembang-tembang, tradisi-tradisi
 lama, dan praktik-praktik keagamaan lama yang sudah diislamkan, Sunan
 Muria berhasil mengembangkan dakwah Islam di daerah Jepara, Tayu, Juwana, bahkan sekitar Kudus.
 ## Keluarga
 Berikut adalah
 Keluarga Sunan Muria berdasarkan keterangan dari Gus Islah Al Qudsi.
-Sunan Muria menikah dengan Dewi Sujinah binti Sunan Ngudung berputra :
+Sunan Muria menikah dengan Dewi Sujinah binti Sunan Ngudung berputra:
 - Dewi Nasiki
 - Pangeran Santri Kadilangu
 - Panembahan Fatih Penghulu

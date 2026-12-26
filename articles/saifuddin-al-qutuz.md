@@ -1,11 +1,11 @@
 ---
 title: Saifuddin al-Qutuz
 category: Tokoh yang penakluk Bangsa Mongol
-summary: Saifudin al-Qutuz ( ; meninggal 24 Oktober 1260), sering diromanisasikan sebagai Kutuz , Kotuz , dan lengkapnya al-Malik al-Muẓaffar Sayf ad-Dīn Quṭuz ( ), merupakan pemimpin militer dan Sultan Mamluk ke-3 Mesir di garis Turki.
-tags: tokoh yang penakluk bangsa mongol, sultan mamluk (kairo), kematian 1260, saifuddin, qutuz
+summary: Saifudin al-Qutuz (meninggal 24 Oktober 1260), sering diromanisasikan sebagai Kutuz, Kotuz, dan lengkapnya al-Malik al-Muẓaffar Sayf ad-Dīn Quṭuz, merupakan pemimpin militer dan Sultan Mamluk ke-3 Mesir di garis Turki.
+tags: sultan mamluk, kematian 1260, saifuddin, qutuz
 ---
 
-Saifudin al-Qutuz ( ; meninggal 24 Oktober 1260), sering diromanisasikan sebagai Kutuz , Kotuz , dan lengkapnya al-Malik al-Muẓaffar Sayf ad-Dīn Quṭuz ( ), merupakan pemimpin militer dan Sultan Mamluk ke-3 Mesir di garis Turki. Ia memerintah sebagai Sultan selama kurang dari satu tahun, dari tahun 1259 sampai pembunuhannya pada tahun 1260, tetapi menjabat sebagai penguasa de facto selama dua dekade.
+Saifudin al-Qutuz (meninggal 24 Oktober 1260), sering diromanisasikan sebagai Kutuz, Kotuz, dan lengkapnya al-Malik al-Muẓaffar Sayf ad-Dīn Quṭuz, merupakan pemimpin militer dan Sultan Mamluk ke-3 Mesir di garis Turki. Ia memerintah sebagai Sultan selama kurang dari satu tahun, dari tahun 1259 sampai pembunuhannya pada tahun 1260, tetapi menjabat sebagai penguasa de facto selama dua dekade.
 ## Masa Pemerintahan
 Qutuz ditunjuk sebagai Gubernur Mesir oleh Sultan Aybak. Dia tetap menjadi gubernur Mesir ketika Sultan Aybak dibunuh pada tahun 1257 dan digantikan anaknya Al-Mansur Ali.
 ## Pertempuran Ain Jalut

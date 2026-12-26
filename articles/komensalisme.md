@@ -2,16 +2,16 @@
 title: Komensalisme
 category: Biologi
 summary: Komensalisme adalah simbiosis yang menyebabkan satu organisme diuntungkan dan organisme lain tidak menganggap keberadaan organisme tersebut.
-tags: biologi, ekologi, simbiosis, komensalisme
+tags: ekologi, simbiosis, komensalisme
 ---
 
 Komensalisme adalah simbiosis yang menyebabkan satu organisme diuntungkan dan organisme lain tidak menganggap keberadaan organisme tersebut. Dalam interaksi ini, salah satu organisme tidak mengalami dampak apa pun akibat keberadaan organisme lainnya, baik berupa keuntungan maupun kerugian.
 ## Etimologi
-Komensalisme berasal dari istilah Latin Abad Pertengahan commensalis , yang berarti 'berbagi meja makan bersama', dari com- (bersama) dan mensa (meja). Penggunaan dalam konteks biologi muncul pada tahun 1870 untuk mendeskripsikan hubungan antara dua organisme yang hidup bersama tanpa salah satu dirugikan.
+Komensalisme berasal dari istilah Latin Abad Pertengahan commensalis, yang berarti 'berbagi meja makan bersama', dari com- (bersama) dan mensa (meja). Penggunaan dalam konteks biologi muncul pada tahun 1870 untuk mendeskripsikan hubungan antara dua organisme yang hidup bersama tanpa salah satu dirugikan.
 ## Contoh interaksi
 Berikut merupakan contoh interaksi simboisis komensalisme:
-- Burung Pelikan dan Ikan : Burung pelikan sering mengikuti kelompok ikan besar, seperti ikan sarden, untuk memanfaatkan peluang mendapatkan makanan. Pelikan biasanya menunggu di atas permukaan air untuk menangkap ikan yang dipindahkan ke permukaan oleh kelompok ikan tersebut. Dalam hubungan ini, pelikan memperoleh sumber makanan tanpa memberikan dampak terhadap kelompok ikan.
-- Pohon dan Liana : Liana adalah jenis tumbuhan menjalar yang memanfaatkan pohon sebagai penyangga untuk tumbuh. Liana memperoleh dukungan struktural dari pohon tanpa memberikan dampak negatif yang signifikan pada pohon tersebut. Hubungan ini menggambarkan simbiosis komensalisme antara dua spesies tumbuhan.
+- Burung Pelikan dan Ikan: Burung pelikan sering mengikuti kelompok ikan besar, seperti ikan sarden, untuk memanfaatkan peluang mendapatkan makanan. Pelikan biasanya menunggu di atas permukaan air untuk menangkap ikan yang dipindahkan ke permukaan oleh kelompok ikan tersebut. Dalam hubungan ini, pelikan memperoleh sumber makanan tanpa memberikan dampak terhadap kelompok ikan.
+- Pohon dan Liana: Liana adalah jenis tumbuhan menjalar yang memanfaatkan pohon sebagai penyangga untuk tumbuh. Liana memperoleh dukungan struktural dari pohon tanpa memberikan dampak negatif yang signifikan pada pohon tersebut. Hubungan ini menggambarkan simbiosis komensalisme antara dua spesies tumbuhan.
 - Cacing Pipih dan Kepiting: Cacing pipih menempel pada tubuh kepiting untuk memperoleh sumber makanan dari lingkungannya. Dalam interaksi ini, cacing pipih tidak bersifat parasit karena tidak mengambil nutrisi dari tubuh kepiting maupun memberikan dampak positif atau negatif terhadap kepiting yang menjadi inangnya.
 - Bunga Raflesia dan Akar Pohon: Bunga raflesia memanfaatkan akar pohon sebagai tempat tinggal untuk menunjang kelangsungan hidupnya. Tidak seperti tumbuhan epifit lainnya, bunga raflesia tidak mengambil nutrisi dari inangnya. Oleh karena itu, keberadaan bunga raflesia tidak memberikan pengaruh buruk maupun manfaat bagi pohon yang menjadi tempat tumbuhnya.
 ## Argumen

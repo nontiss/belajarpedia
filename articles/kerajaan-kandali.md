@@ -2,7 +2,7 @@
 title: Kerajaan Kandali
 category: Kerajaan di Nusantara
 summary: Kerajaan Kandali atau Kantoli merupakan kerajaan yang belum dapat diidentifikasi lokasi keberadaannya. Mayoritas sejarawan berpendapat, Kandali atau Kuntala terdapat di pantai timur Sumatra, di sekitar Jambi sekarang.
-tags: kerajaan di nusantara, kerajaan di jambi, kerajaan, kandali
+tags: kerajaan di jambi, kerajaan, kandali
 ---
 
 Kerajaan Kandali atau Kantoli merupakan kerajaan yang belum dapat diidentifikasi lokasi keberadaannya. Mayoritas sejarawan berpendapat, Kandali atau Kuntala terdapat di pantai timur Sumatra, di sekitar Jambi sekarang. Kerajaan ini muncul pada abad ke 5-6 M, di mana hal ini merujuk dari sumber Tiongkok, yang menyatakan bahwa Kan-to-li atau Kandali telah berkali-kali mengirim utusan mulai tahun 441–563 M. Pada abad ke-7 kerajaan ini menghilang, mungkin karena munculnya dua kerajaan lain di pantai timur Sumatra, yakni Melayu (Jambi) dan Sriwijaya (Palembang).

@@ -2,7 +2,7 @@
 title: Pembuluh nadi
 category: Pembuluh nadi
 summary: Pembuluh nadi atau arteri adalah pembuluh darah berotot yang memompa darah dari jantung ke seluruh tubuh. Fungsi ini bertolak belakang dengan fungsi pembuluh balik yang membawa darah menuju jantung.
-tags: pembuluh nadi, sistem kardiovaskular, pembuluh
+tags: sistem kardiovaskular, pembuluh
 ---
 
 Pembuluh nadi atau arteri adalah pembuluh darah berotot yang memompa darah dari jantung ke seluruh tubuh. Fungsi ini bertolak belakang dengan fungsi pembuluh balik yang membawa darah menuju jantung.

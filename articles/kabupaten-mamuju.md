@@ -2,7 +2,7 @@
 title: Kabupaten Mamuju
 category: Kabupaten Mamuju
 summary: Kabupaten Mamuju (Lontara: ᨆᨆᨘᨍᨘ) adalah sebuah kabupaten dan juga merupakan ibu kota dari provinsi Sulawesi Barat, Indonesia. Suku asli wilayah ini adalah Suku Mandar berbahasa Mamuju yang tersebar di pesisir Sulawesi Barat.
-tags: kabupaten mamuju, ibu kota provinsi di indonesia, kabupaten, mamuju
+tags: ibu kota provinsi di indonesia, kabupaten, mamuju
 ---
 
 Kabupaten Mamuju (Lontara: ᨆᨆᨘᨍᨘ) adalah sebuah kabupaten dan juga merupakan ibu kota dari provinsi Sulawesi Barat, Indonesia. Suku asli wilayah ini adalah Suku Mandar berbahasa Mamuju yang tersebar di pesisir Sulawesi Barat. Wilayah pedalaman Kabupaten Mamuju dihuni oleh Suku Kalumpang yang wilayahnya terdapat salah satu situs neolitik tertua di Indonesia, dan merupakan peninggalan Orang Austronesia yang disebut sebagai nenek moyang Bangsa Indonesia.
@@ -16,7 +16,7 @@ Topografi wilayah Kota Mamuju berupa pesisir hingga pegunungan. Ketinggian wilay
 ## Batas Wilayah
 Batas Wilayah Kota Mamuju antara lain;
 ## Iklim
-Wilayah Mamuju berdasarkan klasifikasi iklim Koppen memiliki iklim hutan hujan tropis ( Af ). Curah hujan di wilayah Mamuju cenderung tinggi sepanjang tahun dengan curah hujan tahunan berkisar antara 2.000–3.000 mm per tahun. Jumlah hari hujan di wilayah ini berkisar antara 120–180 hari hujan per tahun. Suhu udara di wilayah Mamuju berkisar pada 22°–33 °C. Tingkat kelembapan relatif di Mamuju adalah ±82%.
+Wilayah Mamuju berdasarkan klasifikasi iklim Koppen memiliki iklim hutan hujan tropis (Af). Curah hujan di wilayah Mamuju cenderung tinggi sepanjang tahun dengan curah hujan tahunan berkisar antara 2.000–3.000 mm per tahun. Jumlah hari hujan di wilayah ini berkisar antara 120–180 hari hujan per tahun. Suhu udara di wilayah Mamuju berkisar pada 22°–33 °C. Tingkat kelembapan relatif di Mamuju adalah ±82%.
 ## Pemerintahan
 ## Bupati
 ## Dewan Perwakilan

@@ -36,7 +36,7 @@ Makna: orang yang berkuasa atau berpengaruh tidak akan mau melakukan hal hina.
 ## Pepatah Inggris
 - "Seekor anjing hidup, lebih berharga daripada seekor singa mati."
 - Merupakan salah satu pepatah Inggris.
-- Dikutip dari: Yudowidoko, Didik Wahadi. (2004) Primakata Mutiara Cerdik Cendikia . DIsunting oleh Din Muhyidin. Jakarta: Penerbit Abdi Pertiwi. Halaman 251.
+- Dikutip dari: Yudowidoko, Didik Wahadi. (2004) Primakata Mutiara Cerdik Cendikia. DIsunting oleh Din Muhyidin. Jakarta: Penerbit Abdi Pertiwi. Halaman 251.
 Every dog has its day.
 → Setiap anjing punya harinya.
 Artinya: setiap orang akan mengalami masa keberuntungan atau kesempatan baik dalam hidupnya.
@@ -55,7 +55,7 @@ Artinya: menekankan kesetiaan dan persahabatan anjing terhadap manusia.
 ## Pepatah bahasa lainnya
 Arab:
 - "Anjing tetap anjing walau berkalung emas."
-- Dikutip dari: Yudowidoko, Didik Wahadi. (2004) Primakata Mutiara Cerdik Cendikia . Disunting oleh Din Muhyidin. Jakarta: Penerbit Abdi Pertiwi. Halaman 116.
+- Dikutip dari: Yudowidoko, Didik Wahadi. (2004) Primakata Mutiara Cerdik Cendikia. Disunting oleh Din Muhyidin. Jakarta: Penerbit Abdi Pertiwi. Halaman 116.
 Latin: Canis timidus vehementius latrat quam mordet.
 → Anjing penakut lebih keras menggonggong daripada menggigit.
 Makna: orang yang banyak bicara atau mengancam biasanya tidak berbahaya.

@@ -2,11 +2,11 @@
 title: Cair
 category: Ensiklopedia
 summary: Ada beberapa benda cair yang dianggap berbahaya di dunia. Berikut ini adalah beberapa contoh:
-tags: 
+tags:
 ---
 
 - ALIH Cairan
-## Hal atau Benda Cair Apa saja yang berbahaya dunia ?
+## Hal atau Benda Cair Apa saja yang berbahaya dunia?
 Ada beberapa benda cair yang dianggap berbahaya di dunia. Berikut ini adalah beberapa contoh:
 1. Bahan Kimia Beracun: Banyak bahan kimia cair yang digunakan dalam industri atau laboratorium dapat menjadi sangat berbahaya jika tidak ditangani dengan benar. Contohnya adalah asam sulfat, asam nitrat, dan asam klorida. Bahan-bahan ini dapat menyebabkan luka bakar serius pada kulit dan mata, serta kerusakan organ internal jika tertelan atau terhirup.
 2. Bahan Bakar Cair: Bahan bakar cair seperti bensin, minyak diesel, dan minyak pelumas juga dapat menjadi sangat berbahaya. Mereka mudah terbakar dan dapat menyebabkan kebakaran atau ledakan jika terpapar api atau panas tinggi. Selain itu, bahan bakar cair juga dapat mencemari lingkungan jika tumpah ke dalam air tanah atau perairan.
@@ -26,7 +26,7 @@ Organic Web Results:
 • 7 Cairan yang Mematikan dan Paling Ditakuti Manusia
 1. VX · 2. Tabun · 3. Arsenik · 4. Hydrogen Peroxide · 5. Tetrodotoxin · 6. Belladonna · 7. Sianida Cair.
 www.cnbcindonesia.com
-• 10 Racun Paling Mematikan yang Pernah Digunakan untuk ...
+• 10 Racun Paling Mematikan yang Pernah Digunakan untuk...
 10 racun paling mematikan yang pernah digunakan untuk membunuh manusia · 1. Arsenik · 2. Botulinum Toxin · 3. Sianida · 4. Mercury · 5. Polonium · 6.
 bau.umm.ac.id
 • 5 Zat Paling Berbahaya di Dunia, Ada yang Digunakan untuk Kecantikan

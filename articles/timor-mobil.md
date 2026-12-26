@@ -1,11 +1,11 @@
 ---
 title: Timor (mobil)
 category: Perusahaan otomotif
-summary: PT Timor Putra Nasional (TPN) , umumnya dikenal sebagai Timor , adalah produsen mobil Indonesia yang beroperasi antara tahun 1996 dan 2000 yang awalnya dibentuk oleh pengusaha Tommy Soeharto.
-tags: perusahaan otomotif, mobil indonesia, perusahaan indonesia yang sudah tidak beroperasi, timor, mobil
+summary: PT Timor Putra Nasional (TPN), umumnya dikenal sebagai Timor, adalah produsen mobil Indonesia yang beroperasi antara tahun 1996 dan 2000 yang awalnya dibentuk oleh pengusaha Tommy Soeharto.
+tags: mobil indonesia, perusahaan indonesia yang sudah tidak beroperasi, timor, mobil
 ---
 
-PT Timor Putra Nasional (TPN) , umumnya dikenal sebagai Timor , adalah produsen mobil Indonesia yang beroperasi antara tahun 1996 dan 2000 yang awalnya dibentuk oleh pengusaha Tommy Soeharto. Perusahaan ini didirikan sebagai tanggapan atas Instruksi Presiden (Inpres) mengenai pengembangan industri mobil nasional. Pemerintah Indonesia kemudian menunjuk TPN sebagai 'perintis mobil nasional'.
+PT Timor Putra Nasional (TPN), umumnya dikenal sebagai Timor, adalah produsen mobil Indonesia yang beroperasi antara tahun 1996 dan 2000 yang awalnya dibentuk oleh pengusaha Tommy Soeharto. Perusahaan ini didirikan sebagai tanggapan atas Instruksi Presiden (Inpres) mengenai pengembangan industri mobil nasional. Pemerintah Indonesia kemudian menunjuk TPN sebagai 'perintis mobil nasional'.
 Selama beroperasi, TPN mengimpor mobil-mobil buatan Kia Motors dari Korea Selatan, baik melalui jalur impor utuh maupun impor kit. TPN harus mengakhiri operasinya setelah Organisasi Perdagangan Dunia (WTO) memutuskan bahwa program mobil nasional tidak sesuai dengan aturan WTO.
 'Timor' merupakan singkatan dari Tenaga/Teknologi Industri Mobil Rakyat, meskipun beberapa sumber mengatakan nama Timor juga dipilih sebagai penghormatan kepada Pulau Timor yang saat itu masih dikuasai oleh Indonesia karena pendudukan Timor Timur masih berlangsung, sedangkan 'Putra Nasional' berarti 'putra bangsa'.
 ## Sejarah

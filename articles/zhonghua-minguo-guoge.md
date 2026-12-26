@@ -2,7 +2,7 @@
 title: Zhōnghuá Míngúo Gúogē
 category: Lagu kebangsaan
 summary: Lagu Kebangsaan Republik Tiongkok (Hanzi tradisional: 中華民國國歌, Hanzi sederhana: 中华民国国歌, Pinyin: Zhōnghuá Míngúo gúogē) adalah Lagu Kebangsaan Republik Tiongkok.
-tags: lagu kebangsaan, simbol nasional republik tiongkok, lagu patriotik tiongkok
+tags: simbol nasional republik tiongkok, lagu patriotik tiongkok
 ---
 
 Lagu Kebangsaan Republik Tiongkok (Hanzi tradisional: 中華民國國歌, Hanzi sederhana: 中华民国国歌, Pinyin: Zhōnghuá Míngúo gúogē) adalah Lagu Kebangsaan Republik Tiongkok. Secara informal, lagu ini juga dikenal dengan nama " San Min Chu-i " atau " Tiga Prinsip Rakyat " diambil dari bait pertama lagu ini, tetapi nama ini tidak pernah digunakan secara formal. Lirik lagu ini berisi visi dan harapan sebuah negara baru beserta masyaratnya yang dapat dicapai dari implementasi ideologi " San Min Chu-i " (Tiga Prinsip Rakyat).
@@ -56,11 +56,11 @@ Lirik lagu ini ditulis dalam Bahasa Tionghoa Klasik (文言文). Sebagai contoh:
 - fěi (匪) menunjuk pada negasi (不 bù), dan
 - zī (咨) merupakan sebuah kata seru dalam konteks lirik lagu ini dan tidak pernah digunakan dalam bahasa Mandarin Lisan Modern.
 Dalam hal ini, lagu kebangsaan Republik Tiongkok berbeda dengan lagu kebangsaan Republik Rakyat Tiongkok, Barisan Para Sukarelawan, yang secara keseluruhan ditulis dalam Bahasa Tionghoa Vernakular (白話文).
-Selain bersifat klasik, lirik ini juga bersifat puitis. Bentuk ini mengikuti Puisi Empat Karakter (四言詩) yang muncul pertama kali pada Dinasti Zhou. Karakter terakhir dari setiap baris berbunyi -ong (adapula sebagai -eng ). Oleh karena bersifat puitis, beberapa kata dalam teks ini memiliki interpretasi yang berbeda. Hal ini terlihat dari terjemahan lirik lagu ini.
+Selain bersifat klasik, lirik ini juga bersifat puitis. Bentuk ini mengikuti Puisi Empat Karakter (四言詩) yang muncul pertama kali pada Dinasti Zhou. Karakter terakhir dari setiap baris berbunyi -ong (adapula sebagai -eng). Oleh karena bersifat puitis, beberapa kata dalam teks ini memiliki interpretasi yang berbeda. Hal ini terlihat dari terjemahan lirik lagu ini.
 ## Terjemahan
 Terjemahan versi resmi yang diterjemahkan oleh Tu Ting-hsiu (杜廷修) ke dalam Bahasa Inggris digunakan dalam beberapa panduan resmi bahasa asing yang dipublikasikan oleh pemerintah ROC.
 ## Resmi
-San Min Chu-i (= Tiga prinsip rakyat ), adalah prinsip kami
+San Min Chu-i (= Tiga prinsip rakyat), adalah prinsip kami
 Untuk mencapai tanah merdeka,
 Keamanan dunia, prinsip kami.
 Teruskan, sahabat,
@@ -72,7 +72,7 @@ Demi negara anda,
 Satu hati, satu semangat,
 Satu pikiran, satu prinsip.
 ## Harfiah
-San Min Chu-i (= Tiga prinsip rakyat ), prinsip dasar partai kita.
+San Min Chu-i (= Tiga prinsip rakyat), prinsip dasar partai kita.
 Dengan ini, kita membangun negara untuk rakyat;
 Dengan ini, kita maju ke dalam kedamaian total.
 Oh, kalian, para pendekar,
@@ -95,6 +95,6 @@ Lagu ini secara luas dapat didengar dalam acara-acara penting seperti upacara pe
 Oleh karena awalnya merupakan lagu partai Kuomintang (KMT) dan disusun di Tiongkok Daratan sebagai pidato untuk Akademi Milter Whampoa (sebuah sekolah militer yang didirikan oleh KMT), mereka yang mendukung Kemerdekaan Taiwan keberatan dengan penggunaannya sebagai lagu kebangsaan. Frasa "partai kami" (吾黨) sebenarnya merujuk pada KMT, dan karenanya dianggap tidak pantas dijadikan sebagai lagu kebangsaan. Oleh karena Taiwan tidak lagi diperintah oleh pemerintahan satu partai, arti dari「黨」diperluas menjadi arti yang lebih umum "kita"—— seperti yang pernah digunakan sebelum adanya partai politik—— di mana kata ini merujuk pada sebuah kelompok masyarakat yang berhubungan satu sama lain oleh ideologi dan tujuan yang sama.
 Partai Progresif Demokrat telah menerima lagu ini sebagai lagu kebangsaan, tetapi lagu ini sering dimainkan dalam konteks Taiwan yang kuat seperti dinyanyikan oleh paduan suara orang Aborigin Taiwan ataupun dinyanyikan dalam Bahasa Taiwan (varian Bahasa Hokkien di Taiwan) atau Bahasa Hakka. Tahun 2006, Presiden Chen Shui-Bian, setelah kembali dari perjalanan luar negerinya ke negara sekutu diplomatik ROC di Amerika Latin, menyatakan bahwa dia mendukung sepenuhnya lagu kebangsaan Republik Tiongkok. Dia mengatakan bahwa setiap warga negara harus belajar menyanyikan lagu kebangsaan mereka dengan bangga dan lantang. Dia juga menekankan pada perlunya pejabat-pejabat resmi pemerintah menyanyikan lagu ini dan bukannya malah menghindarinya. Tanpa pemerintah sebagai contoh yang baik, tidaklah mengejutkan bahwa warga negara tidak menyanyikan lagu ini, kata Chen. Chen Shui-bian mebungkuk pada patung Sun Yat-sen, bapak negara Republik Tiongkok. Dia juga membungkuk pada bendera ROC dan menyanyikan lagu tersebut dengan lantang selagi dia memimpin sebuah upacara di Taipei.
 Lagu ini dilarang di Tiongkok Daratan dan walaupun secara tidak resmi dilarang di Hong Kong, pertunjukkan publik lagu ini sangat tidak dianjurkan. Pada acara pengambilan sumpah Chen Shui-bian pada tahun 2000, lagu ini dinyanyikan oleh seorang penyanyi terkenal A-Mei, yang menyebabkan dia dilarang untuk melakukan perjalan ke Tiongkok Daratan selama beberapa bulan.
-Pada acara-acara internasional seperti Olimpiade di mana Taiwan tidak diizinkan untuk menggunakan nama resminya sebagai ROC dan dipaksa untuk menggunakan Tionghoa Taipei , Lagu Bendera Kebangsaan Republik Tiongkok (中華民國國旗歌) dimainkan sebagai gantinya oleh karena tekanan dari pemerintah Republik Rakyat Tiongkok atas status politik Taiwan.
+Pada acara-acara internasional seperti Olimpiade di mana Taiwan tidak diizinkan untuk menggunakan nama resminya sebagai ROC dan dipaksa untuk menggunakan Tionghoa Taipei, Lagu Bendera Kebangsaan Republik Tiongkok (中華民國國旗歌) dimainkan sebagai gantinya oleh karena tekanan dari pemerintah Republik Rakyat Tiongkok atas status politik Taiwan.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Zhōnghuá_Míngúo_Gúogē

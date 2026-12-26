@@ -2,7 +2,7 @@
 title: Bonari Nabonenar
 category: Sastra Jawa Modern
 summary: Bonari Nabonenar itu adalah salah satu sastrawan Jawa modern. Ia dikenal banyak menulis puisi dan cerpen dalam bahasa Jawa. Di samping itu, ia juga menulis dalam bahasa Indonesia.
-tags: sastra jawa modern, sastrawan indonesia, bonari, nabonenar
+tags: sastrawan indonesia, bonari, nabonenar
 ---
 
 Bonari Nabonenar itu adalah salah satu sastrawan Jawa modern. Ia dikenal banyak menulis puisi dan cerpen dalam bahasa Jawa. Di samping itu, ia juga menulis dalam bahasa Indonesia.
@@ -18,7 +18,7 @@ Tahun 2010: mendapatkan anugerah sastra Rancage untuk kategori Jasa.
 Tahun 2011 menjadi Ketua Panitia Kongres Sastra Jawa (KSJ) III yang diselenggarakan di Desa Jono, Kecamatan Temayang, Kabupaten Bojonegoro, Jawa Timur (28 - 30 Oktober). Di dalam KSJ III diterbitkan buku antologi cerpen dan puisi berbahasa Jawa berjudul Pasewakan (Elmatera, Yogyakarta).
 ## Karya
 - Cinta Merah Jambu diterbitkan JP-BOOKS (2005)
-- Novel pendek Mimpi dan Badai (sebelumnya dimuat bersambung di Jawa Pos (1995) diterbitkan Logung Pustaka (Jogjakarta 2005)
+- Novel pendek Mimpi dan Badai sebelumnya dimuat bersambung di Jawa Pos (1995) diterbitkan Logung Pustaka (Jogjakarta 2005)
 - Kumpulan cerpennya Semar Super diterbitkan Alfina (Surabaya 2006).
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Bonari_Nabonenar

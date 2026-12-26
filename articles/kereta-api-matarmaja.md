@@ -2,17 +2,17 @@
 title: Kereta api Matarmaja
 category: Kereta api penumpang bernama di Indonesia
 summary: Kereta api Matarmaja merupakan layanan kereta api penumpang kelas ekonomi yang dioperasikan PT Kereta Api Indonesia (Persero) untuk melayani relasi – melalui – pulang pergi.
-tags: kereta api penumpang bernama di indonesia, kereta api ekonomi, kereta, matarmaja
+tags: kereta api ekonomi, kereta, matarmaja
 ---
 
 Kereta api Matarmaja merupakan layanan kereta api penumpang kelas ekonomi yang dioperasikan PT Kereta Api Indonesia (Persero) untuk melayani relasi – melalui – pulang pergi.
 ## Okupansi
-Pada Januari 2025, kereta api Matarmaja relasi – menjadi kereta api antarkota dengan volume penumpang tertinggi mencapai 32.844 penumpang, melebihi 100% dari kapasitas maksimal. Sementara itu, untuk relasi sebaliknya, – , Matarmaja menempati peringkat keempat sebagai kereta api antarkota dengan volume penumpang tertinggi, mencapai 27.001 penumpang.
+Pada Januari 2025, kereta api Matarmaja relasi – menjadi kereta api antarkota dengan volume penumpang tertinggi mencapai 32.844 penumpang, melebihi 100% dari kapasitas maksimal. Sementara itu, untuk relasi sebaliknya, –, Matarmaja menempati peringkat keempat sebagai kereta api antarkota dengan volume penumpang tertinggi, mencapai 27.001 penumpang.
 ## Asal-usul nama
 Nama Matarmaja merupakan singkatan dari nama kota yang dilalui kereta api ini, yakni Malang, Blitar, Madiun, dan Jakarta.
 ## Sejarah
 ## Kereta api Tatarmaja (1976–1983)
-Sejarah pengoperasian Kereta api Matarmaja dimulai dari peluncuran kereta api Maja pada tahun 1976 yang melayani lintas Madiun–Jakarta melalui Yogyakarta. Untuk memenuhi permintaan pelanggan, PJKA meluncurkan kereta api Tatar , sebuah kereta api pengumpan dari Stasiun Madiun menuju Stasiun Blitar dengan rangkaian kereta yang terdiri dari 1 kereta BW dan 3 CW—pada kemudian hari dilakukan penambahan satu kereta BW. Sesampai di Madiun, rangkaian kereta api Tatar disambung dengan rangkaian kereta api Maja untuk melanjutkan perjalanan menuju Jakarta. Rangkaian Kereta api Tatarmaja saat itu terdiri dari layanan kelas ekonomi dan bisnis hingga dilakukan penghapusan layanan kelas bisnis pada tahun 2002.
+Sejarah pengoperasian Kereta api Matarmaja dimulai dari peluncuran kereta api Maja pada tahun 1976 yang melayani lintas Madiun–Jakarta melalui Yogyakarta. Untuk memenuhi permintaan pelanggan, PJKA meluncurkan kereta api Tatar, sebuah kereta api pengumpan dari Stasiun Madiun menuju Stasiun Blitar dengan rangkaian kereta yang terdiri dari 1 kereta BW dan 3 CW—pada kemudian hari dilakukan penambahan satu kereta BW. Sesampai di Madiun, rangkaian kereta api Tatar disambung dengan rangkaian kereta api Maja untuk melanjutkan perjalanan menuju Jakarta. Rangkaian Kereta api Tatarmaja saat itu terdiri dari layanan kelas ekonomi dan bisnis hingga dilakukan penghapusan layanan kelas bisnis pada tahun 2002.
 Sejak berlakunya Grafik perjalanan kereta api (Gapeka) 2019 mulai tanggal 1 Desember 2019, kereta api Matarmaja menggunakan pola pengoperasian bertukar rangkaian dengan Kereta api Bengawan, sehingga rangkaian ekonomi milik Depo Malang dimutasi menuju Depo Solo Balapan.
 Walaupun rangkaian kereta api Matarmaja berpindah kedudukan, operasionalnya tetap dikelola oleh Daerah Operasi VIII Surabaya, tetapi menggunakan rangkaian yang tidak berkedudukan di depo kereta yang berada di daerah operasi tersebut.
 Sejak pencabutan subsidi kewajiban pelayanan publik pada 1 Januari 2019 hingga berlakunya Gapeka 2025, kereta api Matarmaja belum mendapatkan peremajaan dan masih menggunakan rangkaian kereta ekonomi AC split dengan 106 tempat duduk.

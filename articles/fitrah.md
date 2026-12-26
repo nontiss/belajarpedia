@@ -2,12 +2,12 @@
 title: Fitrah
 category: Istilah Islam
 summary: Fitrah berasal dari akar kata f-t-r dalam bahasa Arab yang berarti membuka atau menguak. Fitrah sendiri mempunyai makna asal kejadian, keadaan yang suci dan kembali ke asal.
-tags: istilah islam, hakekat manusia, fitrah
+tags: hakekat manusia, fitrah
 ---
 
 Fitrah berasal dari akar kata f-t-r dalam bahasa Arab yang berarti membuka atau menguak. Fitrah sendiri mempunyai makna asal kejadian, keadaan yang suci dan kembali ke asal. Dari segi bahasa, kata fitrah terambil dari akar kata al-fathr yang berarti belahan, dan dari makna ini lahir makna-makna lain, seperti "penciptaan" dan "kejadian".
 ## Pengertian
-menyebutkan akar kata triliteral fiṭrah ( ) adalah f-ṭ-r. F-ṭ-r berarti (A) membelah , (B) menciptakan , (C) mengolah, atau memanggang, adonan menjadi roti tanpa memberi ragi , dan (D) memerah susu [unta, kambing, atau biri-biri betina] dengan ibu jari dan jari telunjuk . Berhubungan dengan makna B, fiṭrah berarti penciptaan: sebab musabab sesuatu terwujud, pembuatannya, pewujudannya, baru, pertama kali; (menyebabkan sesuatu) bermula . Makna yang dipakai dalam Qur'an–dalam Surah Ar-Rum ayat 30, lihat bagian –dan hadis adalah keadaan alami yang dengannya seorang bayi diciptakan dalam rahim ibunya .
+menyebutkan akar kata triliteral fiṭrah adalah f-ṭ-r. F-ṭ-r berarti (A) membelah, (B) menciptakan, (C) mengolah, atau memanggang, adonan menjadi roti tanpa memberi ragi, dan (D) memerah susu [unta, kambing, atau biri-biri betina] dengan ibu jari dan jari telunjuk. Berhubungan dengan makna B, fiṭrah berarti penciptaan: sebab musabab sesuatu terwujud, pembuatannya, pewujudannya, baru, pertama kali; (menyebabkan sesuatu) bermula. Makna yang dipakai dalam Qur'an–dalam Surah Ar-Rum ayat 30, lihat bagian –dan hadis adalah keadaan alami yang dengannya seorang bayi diciptakan dalam rahim ibunya.
 Menurut ajaran Islam, manusia terlahir dengan naluri yang sesuai dengan Islam dan meyakini keberadaan Tuhan. Naluri ini disebut fitrah, yang didefinisikan sebagai keadaan asal yang murni dalam diri manusia yang mengarahkannya untuk mengakui kebenaran akan keberadaan Tuhan dan mengikuti petunjuk-Nya. Jika keadaan asal ini kemudian tidak dirusak dengan keyakinan menyimpang dari lingkungannya, manusia bisa melihat kebenaran Islam dan memeluknya.
 ## Fitrah sebagai landasan epistemologis
 Fitrah, akal, dan wahyu adalah tiga landasan dalil yang digunakan untuk membuktikan keberadaan Tuhan. Fitrah manusia membenarkan keberadaan sesuatu yang menciptakannya dan seluruh alam semesta.

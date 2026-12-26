@@ -2,7 +2,7 @@
 title: Charles II dari Inggris
 category: Raja Inggris
 summary: Charles II (29 Mei 1630 – 6 Februari 1685) adalah Raja Skotlandia dari tahun 1649 hingga 1651 dan Raja Inggris, Skotlandia, dan Irlandia sejak Restorasi 1660 monarki hingga kematiannya pada tahun 1685.
-tags: raja inggris, wangsa stuart, tokoh yang berpindah agama dari anglikanisme ke katolik, charles, inggris
+tags: wangsa stuart, tokoh yang berpindah agama dari anglikanisme ke katolik, charles, inggris
 ---
 
 Charles II (29 Mei 1630 – 6 Februari 1685) adalah Raja Skotlandia dari tahun 1649 hingga 1651 dan Raja Inggris, Skotlandia, dan Irlandia sejak Restorasi 1660 monarki hingga kematiannya pada tahun 1685.

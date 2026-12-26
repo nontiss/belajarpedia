@@ -2,7 +2,7 @@
 title: Isadora Duncan
 category: Tari
 summary: Isadora Duncan (27 Mei 1877 - 14 September 1927) adalah seorang penari dari Amerika Serikat.
-tags: tari, pemakaman père-lachaise, ateis, isadora, duncan
+tags: pemakaman père-lachaise, ateis, isadora, duncan
 ---
 
 Isadora Duncan (27 Mei 1877 - 14 September 1927) adalah seorang penari dari Amerika Serikat.
@@ -57,6 +57,6 @@ Almarhumah Isadora Duncan dinyatakan meninggal pada pukul 21:40 waktu setempat, 
 Setelah kematiannya, Isadora terus mengilhami seniman kontemporer di seluruh dunia.
 Ada lebih dari 40 buku tentang Isadora, begitu pula banyak gambar, lukisan, pahatan, dua film, belasan film dokumenter televisi, dan beberapa drama serta puisi yang mengisahkan hidupnya.
 ## Bacaan selanjutnya
-- Daly, Ann. Done into Dance: Isadora Duncan in America . Bloomington: Indiana University Press, 1995.
+- Daly, Ann. Done into Dance: Isadora Duncan in America. Bloomington: Indiana University Press, 1995.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Isadora_Duncan

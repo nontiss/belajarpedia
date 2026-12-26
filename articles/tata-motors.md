@@ -2,7 +2,7 @@
 title: Tata Motors
 category: BSE Sensex
 summary: Tata Motors Limited adalah sebuah produsen otomotif multinasional asal India yang berkantor pusat di Mumbai, Maharashtra, India. Perusahaan ini merupakan bagian dari Tata Group.
-tags: bse sensex, produsen mobil, perusahaan otomotif india, motors
+tags: produsen mobil, perusahaan otomotif india, motors
 ---
 
 Tata Motors Limited adalah sebuah produsen otomotif multinasional asal India yang berkantor pusat di Mumbai, Maharashtra, India. Perusahaan ini merupakan bagian dari Tata Group. Produk perusahaan ini meliputi mobil penumpang, truk, van, bus, mobil sport, peralatan konstruksi, dan kendaraan militer.

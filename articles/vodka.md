@@ -1,11 +1,11 @@
 ---
 title: Vodka
 category: Minuman beralkohol
-summary: Vodka ( ; ; ) adalah sejenis minuman beralkohol berkadar tinggi, bening, dan tidak berwarna, yang biasanya disuling dari gandum yang difermentasi.
-tags: minuman beralkohol, vodka, reka cipta swedia
+summary: Vodka adalah sejenis minuman beralkohol berkadar tinggi, bening, dan tidak berwarna, yang biasanya disuling dari gandum yang difermentasi.
+tags: vodka, reka cipta swedia
 ---
 
-Vodka ( ; ; ) adalah sejenis minuman beralkohol berkadar tinggi, bening, dan tidak berwarna, yang biasanya disuling dari gandum yang difermentasi. Banyak yang menduga bahwa kata Vodka merupakan turunan dari kata bahasa Slavia "voda" ( woda , вода) yang berarti "air," meskipun banyak pendapat-pendapat lain.
+Vodka adalah sejenis minuman beralkohol berkadar tinggi, bening, dan tidak berwarna, yang biasanya disuling dari gandum yang difermentasi. Banyak yang menduga bahwa kata Vodka merupakan turunan dari kata bahasa Slavia "voda" (woda, вода) yang berarti "air," meskipun banyak pendapat-pendapat lain.
 Kecuali untuk sejumlah kecil perasa, vodka mengandung air dan alkohol (etanol). Vodka biasanya memiliki kandungan alkohol sebesar 35 sampai 60% dari isinya. Vodka Rusia klasik mengandung 40% (80° kandungan murni), angka tersebut dirumuskan oleh ahli kimia terkenal Rusia, Dmitri Mendeleev. Menurut Museum Vodka di St. Petersburg, Rusia, Mendeleev berpendapat bahwa kandungan yang sempurna yaitu 38%, tetapi karena minuman beralkohol pada waktu itu dikenakan pajak berdasarkan kandungan alkoholnya, persentasenya dinaikkan menjadi 40 untuk mempermudah penghitungan pajak.
 Vodka merupakan bahan dasar dari sejumlah minuman populer, di antaranya Bloody Mary, Bullshot, dan Vodka Martini (juga dikenal sebagai Vodkatini), sebuah dry martini yang dibuat dengan vodka, bukan gin.
 ## Produksi
@@ -17,7 +17,7 @@ Master distiller adalah orang yang bertanggung jawab dalam destilasi dan penyari
 Destilasi berulangkali akan membuat kadar etanol jauh lebih tinggi dibandingkan dengan yang dapat diterima oleh konsumen. Vodka yang telah disaring dan didestilasi akan memililki kadar alkohol 95-96% tergantung metode destilasi dan teknik yang digunakan. Oleh karena itu, sebagian besar vodka diencerkan dengan air sebelum dibotolkan.
 ## Penambahan rasa
 Vodka dapat diklasifikasikan dalam 2 kelompok utama, clear vodka -tanpa rasa dan flavored vodka -dengan perisa.
-Meskipun sebagian besar vodka tanpa rasa, banyak vodka dengan rasa diproduksi di negara yang memproduksi vodka secara tradisional, sering kali menggunakan resep rumahan untuk meningkatkan kualitas rasa vodka atau untuk keperluan pengobatan. Rasa yang dapat ditambahkan dapat berupa paprika, jahe, buah-buahan, vanilla, coklat (tanpa pemanis), dan kayu manis. Di Rusia, vodka diberi rasa madu dan lada dengan brand pertsovka juga sangat populer. Orang Polandia dan Belarus menambahkan daun rumput bison lokal untuk memproduksi vodka zubrówka (Polandia) dan zubrovka (Belarus), dengan sedikit rasa manis dan berwarna sedikit kuning( light amber ). Di Lituania, terdapat vodka terkenal mengandung madu yang disebut krupnik .
+Meskipun sebagian besar vodka tanpa rasa, banyak vodka dengan rasa diproduksi di negara yang memproduksi vodka secara tradisional, sering kali menggunakan resep rumahan untuk meningkatkan kualitas rasa vodka atau untuk keperluan pengobatan. Rasa yang dapat ditambahkan dapat berupa paprika, jahe, buah-buahan, vanilla, coklat (tanpa pemanis), dan kayu manis. Di Rusia, vodka diberi rasa madu dan lada dengan brand pertsovka juga sangat populer. Orang Polandia dan Belarus menambahkan daun rumput bison lokal untuk memproduksi vodka zubrówka (Polandia) dan zubrovka (Belarus), dengan sedikit rasa manis dan berwarna sedikit kuning( light amber). Di Lituania, terdapat vodka terkenal mengandung madu yang disebut krupnik.
 Akhir-akhir ini, terdapat vodka diproduksi dengan rasa yang tidak biasa seperti vodka dengan rasa cabai dan bahkan dengan rasa bacon.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Vodka

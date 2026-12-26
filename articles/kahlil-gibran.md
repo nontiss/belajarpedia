@@ -1,11 +1,11 @@
 ---
 title: Kahlil Gibran
 category: Penulis Kristen
-summary: Kahlil Gibran (bernama asli Gibran Khalil Gibran , , ) adalah seorang seniman, penyair, dan penulis Lebanon-Amerika.
-tags: penulis kristen, penulis amerika serikat, tokoh lebanon, kahlil, gibran
+summary: Kahlil Gibran (bernama asli Gibran Khalil Gibran) adalah seorang seniman, penyair, dan penulis Lebanon-Amerika.
+tags: penulis amerika serikat, tokoh lebanon, kahlil, gibran
 ---
 
-Kahlil Gibran (bernama asli Gibran Khalil Gibran , , ) adalah seorang seniman, penyair, dan penulis Lebanon-Amerika. Ia lahir di Lebanon (saat itu masuk Provinsi Suriah di Kesultanan Utsmaniyah) dan menghabiskan sebagian besar masa produktifnya di Amerika Serikat. Salah satu karyanya yang sangat tenar adalah sebuah buku yang berjudul The Prophet.
+Kahlil Gibran (bernama asli Gibran Khalil Gibran) adalah seorang seniman, penyair, dan penulis Lebanon-Amerika. Ia lahir di Lebanon (saat itu masuk Provinsi Suriah di Kesultanan Utsmaniyah) dan menghabiskan sebagian besar masa produktifnya di Amerika Serikat. Salah satu karyanya yang sangat tenar adalah sebuah buku yang berjudul The Prophet.
 ## Kehidupan awal
 ## Lebanon
 Gibran Khalil Gibran lahir di Basyari, Lebanon dari keluarga Katolik Maronit. Basyari sendiri merupakan daerah yang kerap disinggahi badai, gempa serta petir. Tak heran bila sejak kecil, mata Gibran sudah terbiasa menangkap fenomena-fenomena alam tersebut. Inilah yang nantinya banyak memengaruhi tulisan-tulisannya tentang alam.

@@ -2,7 +2,7 @@
 title: Transportasi di Indonesia
 category: Transportasi di Indonesia
 summary: Mode transportasi paling umum di Indonesia termasuk feri dan kapal lainnya, dan juga berbagai macam kendaraan jalan, dengan pelayanan jalur kereta api yang terbatas, dan pelayanan penerbangan komersial yang luas.
-tags: transportasi di indonesia, transportasi, indonesia
+tags: transportasi, indonesia
 ---
 
 Mode transportasi paling umum di Indonesia termasuk feri dan kapal lainnya, dan juga berbagai macam kendaraan jalan, dengan pelayanan jalur kereta api yang terbatas, dan pelayanan penerbangan komersial yang luas.

@@ -2,7 +2,7 @@
 title: Masjid Jami Pontianak
 category: Masjid di Kota Pontianak
 summary: Masjid Jami' Pontianak atau dikenal juga dengan nama Masjid Sultan Syarif Abdurrahman adalah masjid tertua dan terbesar di Kota Pontianak, Provinsi Kalimantan Barat, Indonesia.
-tags: masjid di kota pontianak, masjid kesultanan, artikel menggunakan foto wikiistanakalbar, masjid, pontianak
+tags: masjid kesultanan, artikel menggunakan foto wikiistanakalbar, masjid, pontianak
 ---
 
 Masjid Jami' Pontianak atau dikenal juga dengan nama Masjid Sultan Syarif Abdurrahman adalah masjid tertua dan terbesar di Kota Pontianak, Provinsi Kalimantan Barat, Indonesia. Masjid ini merupakan satu dari dua bangunan yang menjadi pertanda berdirinya Kota Pontianak pada 1771 Masehi, selain Keraton Kadriyah.

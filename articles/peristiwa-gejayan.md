@@ -1,11 +1,11 @@
 ---
 title: Peristiwa Gejayan
 category: Unjuk rasa
-summary: Peristiwa Gejayan , yang dikenal juga sebagai Tragedi Yogyakarta , adalah peristiwa bentrokan berdarah pada Jumat 8 Mei 1998 di daerah Gejayan, Yogyakarta, dalam demonstrasi menuntut reformasi dan turunnya Presiden Soeharto.
-tags: unjuk rasa, sejarah indonesia, sejarah yogyakarta, peristiwa, gejayan
+summary: Peristiwa Gejayan, yang dikenal juga sebagai Tragedi Yogyakarta, adalah peristiwa bentrokan berdarah pada Jumat 8 Mei 1998 di daerah Gejayan, Yogyakarta, dalam demonstrasi menuntut reformasi dan turunnya Presiden Soeharto.
+tags: sejarah indonesia, sejarah yogyakarta, peristiwa, gejayan
 ---
 
-Peristiwa Gejayan , yang dikenal juga sebagai Tragedi Yogyakarta , adalah peristiwa bentrokan berdarah pada Jumat 8 Mei 1998 di daerah Gejayan, Yogyakarta, dalam demonstrasi menuntut reformasi dan turunnya Presiden Soeharto. Bentrokan ini berlangsung hingga malam hari. Kekerasan aparat menyebabkan ratusan korban luka, dan satu orang, Moses Gatutkaca, meninggal dunia.
+Peristiwa Gejayan, yang dikenal juga sebagai Tragedi Yogyakarta, adalah peristiwa bentrokan berdarah pada Jumat 8 Mei 1998 di daerah Gejayan, Yogyakarta, dalam demonstrasi menuntut reformasi dan turunnya Presiden Soeharto. Bentrokan ini berlangsung hingga malam hari. Kekerasan aparat menyebabkan ratusan korban luka, dan satu orang, Moses Gatutkaca, meninggal dunia.
 ## Peristiwa
 Peristiwa ini berawal dari unjuk rasa mahasiswa yang dilakukan beberapa universitas di Yogyakarta pada tanggal 8 Mei 1998.
 Pukul 09.00 WIB terjadi demonstrasi di kampus Institut Sains dan Teknologi Akprind serta di Sekolah Tinggi Teknologi Nasional (STTNAS) Yogyakarta.

@@ -2,7 +2,7 @@
 title: Laktase
 category: Bahan tambahan makanan
 summary: Laktase (3.2.1.108) adalah enzim yang diproduksi oleh banyak organisme dan penting untuk pencernaan susu murni yang lengkap.
-tags: bahan tambahan makanan, antiflatulen, ec 3.2.1, laktase
+tags: antiflatulen, ec 3.2.1, laktase
 ---
 
 Laktase (3.2.1.108) adalah enzim yang diproduksi oleh banyak organisme dan penting untuk pencernaan susu murni yang lengkap. Enzim ini memecah gula laktosa menjadi komponen-komponennya, galaktosa dan glukosa, gula sederhana yang dapat diserap ke dalam aliran darah melalui usus manusia dan hewan. Laktase adalah sejenis beta-galaktosidase karena memecah ikatan β-glikosidik pada D -laktosa. Reaksi kimia yang dikatalisisnya adalah:
@@ -23,7 +23,7 @@ Promotor laktase memiliki panjang 150 pasang basa dan terletak di hulu tempat in
 Mekanisme katalitik hidrolisis D -laktosa mempertahankan konfigurasi anomerik substrat dalam produk. Meskipun detail mekanismenya belum pasti, retensi stereokimia dicapai melalui reaksi perpindahan ganda. Studi E. coli laktase telah mengusulkan bahwa hidrolisis dimulai ketika nukleofil glutamat pada enzim menyerang dari sisi aksial karbon galaktosil dalam ikatan β-glikosidik. Penghapusan gugus pergi D -glukosa dapat difasilitasi oleh katalisis asam yang bergantung pada Mg. Enzim dibebaskan dari gugus α-galaktosil melalui serangan nukleofilik ekuatorial oleh air, yang menghasilkan D -galaktosa.
 Suhu optimum untuk laktase manusia adalah sekitar 37 °C dan pH optimum adalah 6.
 ## Laktase non-manusia dan hewan beserta kegunaannya
-Laktase yang diproduksi secara komersial diekstraksi dari khamir seperti Kluyveromyces fragilis dan Kluyveromyces lactis serta dari kapang seperti Aspergillus niger dan Aspergillus oryzae .
+Laktase yang diproduksi secara komersial diekstraksi dari khamir seperti Kluyveromyces fragilis dan Kluyveromyces lactis serta dari kapang seperti Aspergillus niger dan Aspergillus oryzae.
 Seperti yang telah disebutkan sebelumnya, laktase adalah enzim yang tidak dapat diproduksi oleh sebagian orang di usus halusnya. Tanpa laktase, orang yang intoleran laktosa akan meneruskan laktosa yang tidak tercerna ke usus besar tempat bakteri memecahnya, menghasilkan karbon dioksida yang menyebabkan kentut dan perut kembung. Bentuk laktase komersial dapat memecah laktosa ketika ditambahkan ke makanan atau dimasukkan ke dalam saluran pencernaan manusia.
 ## Ditambahkan pada makanan
 Laktase ditambahkan ke produk susu, sehingga menghidrolisis laktosa di dalamnya, membuatnya sedikit manis tetapi dapat dicerna oleh semua orang.

@@ -2,7 +2,7 @@
 title: Brass
 category: Brass
 summary: Brass is an alloy of copper and zinc, in proportions which can be varied to achieve different colours and mechanical, electrical, acoustic, and chemical properties but are generally greater in copper by 2:1.
-tags: brass, copper alloys, history of metallurgy
+tags: copper alloys, history of metallurgy
 ---
 
 Brass is an alloy of copper and zinc, in proportions which can be varied to achieve different colours and mechanical, electrical, acoustic, and chemical properties but are generally greater in copper by 2:1. In use since prehistoric times, it is a substitutional alloy: atoms of the two constituents may replace each other within the same crystal structure.
@@ -12,9 +12,9 @@ Brass is commonly used in applications where corrosion resistance and low fricti
 Brass is not as hard as bronze, so is not suitable for most weapons and tools. It is also not suitable for marine usage, as the zinc will be leached from the alloy by reacting with minerals in salt water, leaving the porous copper behind. Marine brass, a kind with added tin, avoids this dealloying transformation, as does bronze.
 Brass is often used in equipment that must be non-sparking, such as fittings and tools used near flammable or explosive materials.
 ## Properties
-Brass is more malleable than bronze or zinc. The relatively low melting point of brass ( , depending on composition) and its flow characteristics make it a relatively easy material to cast. By varying the proportions of copper and zinc, the properties of the brass can be changed, allowing hard and soft brasses. The density of brass is .
+Brass is more malleable than bronze or zinc. The relatively low melting point of brass (depending on composition) and its flow characteristics make it a relatively easy material to cast. By varying the proportions of copper and zinc, the properties of the brass can be changed, allowing hard and soft brasses. The density of brass is.
 Today, almost 90% of all brass alloys are recycled. Because brass is not ferromagnetic, ferrous scrap can be separated from it by passing the scrap near a powerful magnet. Brass scrap is melted and recast into billets that are extruded into the desired form and size. The general softness of brass means that it can often be machined without the use of cutting fluid, but with exceptions.
-Aluminium makes brass stronger and more corrosion-resistant. It also causes a highly beneficial hard layer of aluminium oxide (Al 2 O 3 ) to be formed on the surface that is thin, transparent, and self-healing. Tin has a similar effect and finds its use especially in seawater applications (naval brasses). Combinations of iron, aluminium, silicon, and manganese make brass wear- and tear-resistant. The addition of as little as 1% iron to a brass alloy results in an alloy with a noticeable magnetic attraction.
+Aluminium makes brass stronger and more corrosion-resistant. It also causes a highly beneficial hard layer of aluminium oxide (Al 2 O 3) to be formed on the surface that is thin, transparent, and self-healing. Tin has a similar effect and finds its use especially in seawater applications (naval brasses). Combinations of iron, aluminium, silicon, and manganese make brass wear- and tear-resistant. The addition of as little as 1% iron to a brass alloy results in an alloy with a noticeable magnetic attraction.
 Brass corrodes in the presence of moisture, chlorides, acetates, ammonia, and certain acids. This often happens when the copper reacts with sulfur to form a brown and eventually black surface layer of copper sulfide, which if regularly exposed to slightly acidic water such as urban rainwater, can then oxidize in air to form a patina of green-blue copper carbonate. Depending on how the patina layer was formed, it may protect the underlying brass from further damage.
 Although copper and zinc have a large difference in electrical potential, the resulting brass alloy does not experience internalized galvanic corrosion because of the absence of a corrosive environment within the mixture. However, if brass is placed in contact with a "more" noble metal such as silver or gold in such an environment, the brass will corrode galvanically; conversely, if brass is in contact with a "less" noble metal such as zinc or iron, the less noble metal will corrode and the brass will be protected.
 ## Lead content
@@ -38,7 +38,7 @@ The harmonica is a free reed aerophone, also often made from brass. In organ pip
 ## Germicidal and antimicrobial applications
 The bactericidal properties of brass have been observed for centuries, particularly in marine environments where it prevents biofouling. Depending upon the type and concentration of pathogens and the medium they are in, brass kills these microorganisms within a few minutes to hours of contact. especially from ammonia or substances containing or releasing ammonia. The problem is sometimes known as season cracking after it was first discovered in brass cartridges used for rifle ammunition during the 1920s in the British Indian Army. The problem was caused by high residual stresses from cold forming of the cases during manufacture, together with chemical attack from traces of ammonia in the atmosphere. The cartridges were stored in stables and the ammonia concentration rose during the hot summer months, thus initiating brittle cracks. The problem was resolved by annealing the cases, and storing the cartridges elsewhere.
 ## Types
-Other phases than α, β and γ are ε, a hexagonal intermetallic CuZn 3 , and η, a solid solution of copper in zinc.
+Other phases than α, β and γ are ε, a hexagonal intermetallic CuZn 3, and η, a solid solution of copper in zinc.
 ## Brass alloys
 ## History
 Although forms of brass have been in use since prehistory, its true nature as a copper-zinc alloy was not understood until the post-medieval period because the zinc vapor which reacted with copper to make brass was not recognized as a metal. The King James Bible makes many references to "brass" to translate "nechosheth" (bronze or copper) from Hebrew to English. The earliest brasses may have been natural alloys made by smelting zinc-rich copper ores. By the Roman period brass was being deliberately produced from metallic copper and zinc minerals using the cementation process, the product of which was calamine brass, and variations on this method continued until the mid-19th century. It was eventually replaced by speltering, the direct alloying of copper and zinc metal which was introduced to Europe in the 16th century.
@@ -65,10 +65,10 @@ In 1738 Nehemiah's son William Champion patented a technique for the first indus
 The hilt of Sirohi swords (16-19th century CE) were made up of brass in India.
 ## Citations
 ## General references
-- Bayley, J. (1990). "The Production of Brass in Antiquity with Particular Reference to Roman Britain". In Craddock, P. T. (ed.). 2000 Years of Zinc and Brass . London: British Museum.
-- Craddock, P. T. and Eckstein, K (2003). "Production of Brass in Antiquity by Direct Reduction". In Craddock, P. T. and Lang, J. (eds.). Mining and Metal Production Through the Ages . London: British Museum.
-- Day, J. (1990). "Brass and Zinc in Europe from the Middle Ages until the 19th century". In Craddock, P. T. (ed.). 2000 Years of Zinc and Brass . London: British Museum.
-- Day, J. (1991). "Copper, Zinc and Brass Production". In Day, J. and Tylecote, R. F. (eds.). The Industrial Revolution in Metals . London: The Institute of Metals.
-- Rehren, T. and Martinon Torres, M. (2008) "Naturam ars imitate: European brassmaking between craft and science". In Martinon-Torres, M. and Rehren, T. (eds.). Archaeology, History and Science: Integrating Approaches to Ancient Material . Left Coast Press.
+- Bayley, J. (1990). "The Production of Brass in Antiquity with Particular Reference to Roman Britain". In Craddock, P. T. (ed.). 2000 Years of Zinc and Brass. London: British Museum.
+- Craddock, P. T. and Eckstein, K (2003). "Production of Brass in Antiquity by Direct Reduction". In Craddock, P. T. and Lang, J. (eds.). Mining and Metal Production Through the Ages. London: British Museum.
+- Day, J. (1990). "Brass and Zinc in Europe from the Middle Ages until the 19th century". In Craddock, P. T. (ed.). 2000 Years of Zinc and Brass. London: British Museum.
+- Day, J. (1991). "Copper, Zinc and Brass Production". In Day, J. and Tylecote, R. F. (eds.). The Industrial Revolution in Metals. London: The Institute of Metals.
+- Rehren, T. and Martinon Torres, M. (2008) "Naturam ars imitate: European brassmaking between craft and science". In Martinon-Torres, M. and Rehren, T. (eds.). Archaeology, History and Science: Integrating Approaches to Ancient Material. Left Coast Press.
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Brass

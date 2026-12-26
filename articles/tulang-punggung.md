@@ -2,13 +2,13 @@
 title: Tulang punggung
 category: Sistem rangka
 summary: Tulang punggung atau kolumna vertebralis adalah rangkaian tulang tak beraturan yang membentuk sumbu tubuh dan menopang tubuh sekaligus memungkinkan pergerakan.
-tags: sistem rangka, anatomi punggung, kedokteran, tulang, punggung
+tags: anatomi punggung, kedokteran, tulang, punggung
 ---
 
 Tulang punggung atau kolumna vertebralis adalah rangkaian tulang tak beraturan yang membentuk sumbu tubuh dan menopang tubuh sekaligus memungkinkan pergerakan. Pada manusia, kolumna vertebralis tersusu atas 33 vertebrata pada awal perkembangan. Pada orang dewasa, lima vertebrata sakral berfusi membentuk sakrum dan empat vertebra koksigeal berfusi membentuk koksis, sehingga umumnya tersisa 26 tulang terpisah.
 Kolumna vertebralis manusia dibagi menjadi lima regio: 7 vertebra servikal (leher), 12 vertebra torakal (dada), 5 vertebra lumbal (pinggang), 5 vertebra sakral, dan 4 vertebra koksigeal, yang masing-masing memiliki ciri khas.
 ## Struktur umum
-Tulang punggung memiliki badan ( badan vertebral ) utama, atau yang juga dikenal sebagai sentrum (jamak: sentra ), yang terdiri dari bagian anterior yang terdiri dari badan tulang atau corpus vertebrae , dan bagian posterior yang terdiri dari lengkungan saraf . Lengkungan saraf dibentuk oleh dua "kaki" atau pediculus dan dua lamina, serta didukung oleh penonjolan atau prosesus yakni prosesus artikular, prosesus transversus, dan prosesus spinalis. Procesus tersebut membentuk lubang yang disebut foramen vertebrale . Ketika tulang punggung disusun, foramen ini akan membentuk saluran sebagai tempat sumsum tulang belakang atau medulla spinalis . Di antara dua tulang punggung dapat ditemui celah yang disebut foramen intervertebrale .
+Tulang punggung memiliki badan (badan vertebral) utama, atau yang juga dikenal sebagai sentrum (jamak: sentra), yang terdiri dari bagian anterior yang terdiri dari badan tulang atau corpus vertebrae, dan bagian posterior yang terdiri dari lengkungan saraf. Lengkungan saraf dibentuk oleh dua "kaki" atau pediculus dan dua lamina, serta didukung oleh penonjolan atau prosesus yakni prosesus artikular, prosesus transversus, dan prosesus spinalis. Procesus tersebut membentuk lubang yang disebut foramen vertebrale. Ketika tulang punggung disusun, foramen ini akan membentuk saluran sebagai tempat sumsum tulang belakang atau medulla spinalis. Di antara dua tulang punggung dapat ditemui celah yang disebut foramen intervertebrale.
 ## Prosesus
 Terdapat tujuh prosesus yang menonjol dari tulang punggung
 - satu prosesus spinalis

@@ -1,11 +1,11 @@
 ---
 title: Pembantaian Santa Cruz
 category: Pembantaian
-summary: Pembantaian Santa Cruz (juga dikenal sebagai Pembantaian Dili ) adalah sebuah tragedi berdarah penembakan massal terhadap demonstran pro-kemerdekaan yang mengakibatkan sedikitnya 271 orang meninggal dunia pada tanggal 12 November 1991 di pe
-tags: pembantaian, peristiwa 1991, timor timur, santa
+summary: Pembantaian Santa Cruz (juga dikenal sebagai Pembantaian Dili) adalah sebuah tragedi berdarah penembakan massal terhadap demonstran pro-kemerdekaan yang mengakibatkan sedikitnya 271 orang meninggal dunia pada tanggal 12 November 1991 di pe
+tags: peristiwa 1991, timor timur, santa
 ---
 
-Pembantaian Santa Cruz (juga dikenal sebagai Pembantaian Dili ) adalah sebuah tragedi berdarah penembakan massal terhadap demonstran pro-kemerdekaan yang mengakibatkan sedikitnya 271 orang meninggal dunia pada tanggal 12 November 1991 di pemakaman Santa Cruz, Kotif Dili, Provinsi Timor Timur. Peristiwa ini merupakan rentetan pelanggaran HAM berat masa pendudukan Indonesia di Timor Timur dan merupakan bagian dari genosida Timor Timur.
+Pembantaian Santa Cruz (juga dikenal sebagai Pembantaian Dili) adalah sebuah tragedi berdarah penembakan massal terhadap demonstran pro-kemerdekaan yang mengakibatkan sedikitnya 271 orang meninggal dunia pada tanggal 12 November 1991 di pemakaman Santa Cruz, Kotif Dili, Provinsi Timor Timur. Peristiwa ini merupakan rentetan pelanggaran HAM berat masa pendudukan Indonesia di Timor Timur dan merupakan bagian dari genosida Timor Timur.
 ## Latar belakang
 Pada bulan Oktober 1991, sebuah delegasi yang terdiri dari anggota parlemen Portugal dan 12 orang wartawan dijadwalkan akan mengunjungi Timor Timur. Para mahasiswa telah bersiap-siap menyambut kedatangan delegasi ini. Namun rencana ini dibatalkan setelah pemerintah Indonesia mengajukan keberatan atas rencana kehadiran Jill Joleffe sebagai anggota delegasi itu. Joleffe adalah seorang wartawan Australia yang dipandang mendukung gerakan kemerdekaan Fretilin.
 Pembatalan ini menyebabkan kekecewaan mahasiswa pro-kemerdekaan yang berusaha mengangkat isu-isu perjuangan di Timor Timur. Kekecewaan ini menyebabkan situasi memanas antara pihak pemerintah Indonesia dan para mahasiswa. Puncaknya pada tanggal 28 Oktober, pecah konfrontasi antara aktivis pro-integrasi dan kelompok pro-kemerdekaan yang pada saat itu tengah melakukan pertemuan di gereja Motael Dili. Pada akhirnya, Afonso Henriques dari kelompok pro-integrasi tewas dalam perkelahian dan seorang aktivis pro-kemerdekaan, Sebastião Gomes ditembak mati oleh tentara ABRI.

@@ -2,7 +2,7 @@
 title: Christiaan Barnard
 category: 1922 births
 summary: Christiaan Neethling Barnard (8 November 1922 2 September 2001) was a South African cardiac surgeon who performed the world's first human-to-human heart transplant operation.
-tags: 1922 births, 2001 deaths, 20th-century south african medical doctors, christiaan, barnard
+tags: 2001 deaths, 20th-century south african medical doctors, christiaan, barnard
 ---
 
 Christiaan Neethling Barnard (8 November 1922 2 September 2001) was a South African cardiac surgeon who performed the world's first human-to-human heart transplant operation. His father, Adam Barnard, was a minister in the Dutch Reformed Church. Barnard matriculated from the Beaufort West High School in 1940, and went to study medicine at the University of Cape Town Medical School, where he obtained his MB ChB in 1945.
@@ -32,12 +32,12 @@ In answering a hypothetical question on how he would solve the race problem were
 In October 2016, US Congresswoman Ann McLane Kuster stated that Barnard sexually assaulted her when she was 23 years old. According to Kuster, Barnard attempted to grope her under her skirt while she was seated at a business luncheon with US Representative Pete McCloskey, for whom she worked at the time.
 ## Retirement
 Barnard retired as Head of the Department of Cardiothoracic Surgery in Cape Town in 1983 after developing rheumatoid arthritis in his hands which ended his surgical career. He had struggled with arthritis since 1956, when it was diagnosed during his postgraduate work in the United States.
-He had by this time become very interested in anti-aging research, and his reputation suffered in 1986 when he promoted Glycel , an expensive "anti-aging" skin cream, whose approval was withdrawn by the United States Food and Drug Administration soon thereafter. He also spent time as a research advisor to the Clinique la Prairie, in Switzerland, where the controversial "rejuvenation therapy" was practised.
+He had by this time become very interested in anti-aging research, and his reputation suffered in 1986 when he promoted Glycel, an expensive "anti-aging" skin cream, whose approval was withdrawn by the United States Food and Drug Administration soon thereafter. He also spent time as a research advisor to the Clinique la Prairie, in Switzerland, where the controversial "rejuvenation therapy" was practised.
 Barnard divided the remainder of his years between Austria, where he established the Christiaan Barnard Foundation, dedicated to helping underprivileged children throughout the world, and his game farm in Beaufort West, South Africa. In his later years, he had Basal-cell carcinoma (skin cancer) on his face, for which he was treated in Parow, South Africa.
 ## Death
 Christiaan Barnard died on 2 September 2001, while on holiday in Paphos, Cyprus. Early reports stated that he had died of a heart attack, but an autopsy showed his death was caused by a severe asthma attack.
 ## Books
-Barnard wrote two autobiographies. His first book, One Life , was published in 1969 ( ) and sold copies worldwide. Some of the proceeds were used to set up the Chris Barnard Fund for research into heart disease and heart transplants in Cape Town. His second autobiography, The Second Life , was published in 1993, eight years before his death ( ).
+Barnard wrote two autobiographies. His first book, One Life, was published in 1969 and sold copies worldwide. Some of the proceeds were used to set up the Chris Barnard Fund for research into heart disease and heart transplants in Cape Town. His second autobiography, The Second Life, was published in 1993, eight years before his death.
 Apart from his autobiographies, Barnard wrote books including:
 - The Donor
 - Your Healthy Heart

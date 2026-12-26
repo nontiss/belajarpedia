@@ -28,6 +28,6 @@ Cobalah makan di salah satu warung makan di dalam Ketep Pass yang menghadap ke l
 ## Tidur
 ## Tujuan berikutnya
 - Selo di Boyolali, sebuah desa tempat titik memulai pendakian Gunung Merapi dan Gunung Merbabu.
-- Candi Asu , Candi Lumbung , dan Candi Pendem , candi-candi Hindu kuno yang hanya berjarak beberapa ratus meter dari desa Tlatar. Saat naik ojek dari Tlatar ke Ketep Pass, beri tahu pengemudi untuk mengambil beberapa jalan memutar singkat ke candi-candi tersebut. Catatan: Candi Pendem tidak dapat diakses langsung dengan sepeda motor; Anda harus berjalan kaki melewati hamparan padi dan rumput.
+- Candi Asu, Candi Lumbung, dan Candi Pendem, candi-candi Hindu kuno yang hanya berjarak beberapa ratus meter dari desa Tlatar. Saat naik ojek dari Tlatar ke Ketep Pass, beri tahu pengemudi untuk mengambil beberapa jalan memutar singkat ke candi-candi tersebut. Catatan: Candi Pendem tidak dapat diakses langsung dengan sepeda motor; Anda harus berjalan kaki melewati hamparan padi dan rumput.
 
 Sumber: Wikivoyage Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikivoyage.org/wiki/Ketep

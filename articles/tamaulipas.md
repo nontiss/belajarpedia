@@ -1,11 +1,11 @@
 ---
 title: Tamaulipas
 category: Tamaulipas
-summary: Tamaulipas ( ), merupakan sebuah negara bagian di Meksiko. Luas wilayahnya adalah 79.384 km2. Pada tahun 2005, jumlah penduduk di Tamaulipas sebanyak 3.020.225 jiwa. Ibu kotanya adalah Ciudad Victoria. Ini dibagi menjadi 43 kotamadya.
-tags: tamaulipas, negara bagian di meksiko
+summary: Tamaulipas, merupakan sebuah negara bagian di Meksiko. Luas wilayahnya adalah 79.384 km2. Pada tahun 2005, jumlah penduduk di Tamaulipas sebanyak 3.020.225 jiwa. Ibu kotanya adalah Ciudad Victoria. Ini dibagi menjadi 43 kotamadya.
+tags: negara bagian di meksiko
 ---
 
-Tamaulipas ( ), merupakan sebuah negara bagian di Meksiko. Luas wilayahnya adalah 79.384 km2. Pada tahun 2005, jumlah penduduk di Tamaulipas sebanyak 3.020.225 jiwa. Ibu kotanya adalah Ciudad Victoria. Ini dibagi menjadi 43 kotamadya.
+Tamaulipas, merupakan sebuah negara bagian di Meksiko. Luas wilayahnya adalah 79.384 km2. Pada tahun 2005, jumlah penduduk di Tamaulipas sebanyak 3.020.225 jiwa. Ibu kotanya adalah Ciudad Victoria. Ini dibagi menjadi 43 kotamadya.
 Terletak di timur laut Meksiko dan berbatasan dengan negara bagian Nuevo León di barat, San Luis Potosí di barat daya, dan Veracruz di tenggara. Di sebelah utara, terdapat perbatasan AS-Meksiko dengan negara bagian Texas sepanjang 370 kilometer, dan di sebelah timur berbatasan dengan Teluk Meksiko. Selain ibu kotanya, Ciudad Victoria, kota-kota terbesar di negara bagian ini meliputi Reynosa, Matamoros, Nuevo Laredo, Tampico, dan Mante.
 ## Sejarah
 Daerah yang dikenal sebagai Tamaulipas telah dihuni setidaknya selama 8.000 tahun. Beberapa budaya berbeda (pantai utara, pantai selatan, dataran rendah, dan pegunungan) datang dan pergi pada periode tersebut.

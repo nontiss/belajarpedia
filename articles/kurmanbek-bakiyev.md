@@ -1,11 +1,11 @@
 ---
 title: Kurmanbek Bakiyev
 category: Perdana Menteri Kirgizstan
-summary: Kurmanbek Saliyevich Bakiyev (Kirgiz: Курманбек Сали уулу Бакиев (Kurmanbek Sali Uulu Bakiev), Rusia: Курманбек Салиевич Бакиев; ) adalah politikus dan Presiden Kyrgyzstan periode 2005-2010.
-tags: perdana menteri kirgizstan, politikus kirgizstan, presiden kirgizstan, kurmanbek, bakiyev
+summary: Kurmanbek Saliyevich Bakiyev (Kirgiz: Курманбек Сали уулу Бакиев (Kurmanbek Sali Uulu Bakiev), Rusia: Курманбек Салиевич Бакиев) adalah politikus dan Presiden Kyrgyzstan periode 2005-2010.
+tags: politikus kirgizstan, presiden kirgizstan, kurmanbek, bakiyev
 ---
 
-Kurmanbek Saliyevich Bakiyev (Kirgiz: Курманбек Сали уулу Бакиев (Kurmanbek Sali Uulu Bakiev), Rusia: Курманбек Салиевич Бакиев; ) adalah politikus dan Presiden Kyrgyzstan periode 2005-2010. Ia mundur setelah terus didesak melalui unjuk rasa untuk meletakkan jabatannya menyusul kerusuhan berdarah pada awal April 2010.
+Kurmanbek Saliyevich Bakiyev (Kirgiz: Курманбек Сали уулу Бакиев (Kurmanbek Sali Uulu Bakiev), Rusia: Курманбек Салиевич Бакиев) adalah politikus dan Presiden Kyrgyzstan periode 2005-2010. Ia mundur setelah terus didesak melalui unjuk rasa untuk meletakkan jabatannya menyusul kerusuhan berdarah pada awal April 2010.
 Sebelumnya, Bakiyev adalah Presiden Sementara yang ditetapkan oleh Majelis Tinggi di Parlemen Kirgizstan pada 24 Maret 2005, sesaat setelah Revolusi Kirgizstan 2005 dan menumbangkan Presiden Askar Akayev.
 Dia mulai berkuasa setelah Revolusi Tulip (juga disebut Revolusi Kirgizia 2005, Revolusi Merah Jambu, Revolusi Sutera, atau Revolusi Kuning Muda). Revolusi ini dipicu oleh merajalelanya korupsi dan nepotisme di dalam pemerintahan Presiden Askar Akayev. Tudingan adanya kecurangan dalam pelaksanaan pemilihan umum parlemen yang menguntungkan partai pemerintah seperti Partai Nasional Demokratik.
 Peristiwa puluhan ribu rakyat di ibu kota Bishkek menandai berakhirnya pemerintahan Askar Akayev yang berkuasa sekitar 15 tahun. Rakyat mengambil alih istana, kantor pemerintah, dan objek-objek vital lainnya. Bahkan, Askar Akayev melarikan diri ke Kazakhstan tetapi dilaporkan berada di Rusia. Mundurnya Askar Akayev pada 24 Maret 2005 menghantarkan tokoh oposisi bernama Kurmanbek Saliyevich Bakiyev sebagai perdana menteri sekaligus merangkap sebagai Presiden Republik Kirgizstan.

@@ -2,7 +2,7 @@
 title: Economy of Bosnia and Herzegovina
 category: Economy of Bosnia and Herzegovina
 summary: Bosnia and Herzegovina has a developing transitional economy. Since its independence movement during the 1990s, the country has sought deeper economic integration within Europe.
-tags: economy of bosnia and herzegovina, economies of europe by country, economy, bosnia, herzegovina
+tags: economies of europe by country, economy, bosnia, herzegovina
 ---
 
 Bosnia and Herzegovina has a developing transitional economy. Since its independence movement during the 1990s, the country has sought deeper economic integration within Europe. Their main trading partner is the European Union and neighboring countries in Southeast Europe. Its complex political governance has strained domestic economic and fiscal policy. It runs a structural trade deficit financed by remittances from the Bosnian diaspora, and as such, is heavily dependent on foreign aid. Bosnia and Herzegovina has an emerging tourism sector which has helped diversify a historically strong agricultural sector. It has limited infrastructure, heavy public regulation, as well as a large informal economy.
@@ -105,7 +105,7 @@ Due to annual growth of nearly 10% the Sarajevo International Airport extension 
 - 2011: €313 million
 - 2022: €730 million
 From 1994 to 2011, €6.4 billion were invested in the country.
-The top investor countries (1994–2007) :
+The top investor countries (1994–2007):
 - 81st in Human Capital Index (2020)
 - 71st in Quality of Nationality Index (2018)
 - 72nd in Legatum Prosperity Index (2023)

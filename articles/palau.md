@@ -1,16 +1,16 @@
 ---
 title: Palau
 category: Palau
-summary: Palau (nama resmi: Republik Palau, bahasa Palau: Beluu er a Belau ) adalah negara kepulauan di Samudra Pasifik, 200 km sebelah utara Provinsi Papua Barat Daya, 255 km sebelah timur Provinsi Maluku Utara, 500 km sebelah timur Provinsi Sulawe
-tags: palau, republik, negara anggota perserikatan bangsa-bangsa
+summary: Palau (nama resmi: Republik Palau, bahasa Palau: Beluu er a Belau) adalah negara kepulauan di Samudra Pasifik, 200 km sebelah utara Provinsi Papua Barat Daya, 255 km sebelah timur Provinsi Maluku Utara, 500 km sebelah timur Provinsi Sulawe
+tags: republik, negara anggota perserikatan bangsa-bangsa
 ---
 
-Palau (nama resmi: Republik Palau, bahasa Palau: Beluu er a Belau ) adalah negara kepulauan di Samudra Pasifik, 200 km sebelah utara Provinsi Papua Barat Daya, 255 km sebelah timur Provinsi Maluku Utara, 500 km sebelah timur Provinsi Sulawesi Utara dan 500 km sebelah timur negara Filipina. Negara ini merdeka pada tahun 1994 dari Wilayah Perwalian Kepulauan Pasifik yang diperintah Amerika Serikat. Palau terdiri dari 8 pulau utama dan sedikitnya 250 pulau kecil.
+Palau (nama resmi: Republik Palau, bahasa Palau: Beluu er a Belau) adalah negara kepulauan di Samudra Pasifik, 200 km sebelah utara Provinsi Papua Barat Daya, 255 km sebelah timur Provinsi Maluku Utara, 500 km sebelah timur Provinsi Sulawesi Utara dan 500 km sebelah timur negara Filipina. Negara ini merdeka pada tahun 1994 dari Wilayah Perwalian Kepulauan Pasifik yang diperintah Amerika Serikat. Palau terdiri dari 8 pulau utama dan sedikitnya 250 pulau kecil.
 ## Etimologi
-Dalam Bahasa Palau, kepulauan ini disebut Belau yang berasal dari kata Beluu , penyebutan "Kampung" oleh orang-orang Palau. Kata Palau juga diyakini berasal dari Aibebelau yang berarti "Balasan tak langsung", yang berhubungan dengan mitos penciptaan Palau.
+Dalam Bahasa Palau, kepulauan ini disebut Belau yang berasal dari kata Beluu, penyebutan "Kampung" oleh orang-orang Palau. Kata Palau juga diyakini berasal dari Aibebelau yang berarti "Balasan tak langsung", yang berhubungan dengan mitos penciptaan Palau.
 ## Sejarah
 ## Sejarah awal
-Palau awalnya dihuni pada milenium ke-2 SM dan ke-3, kemungkinan besar dari Filipina atau Indonesia. Sonsorol yang merupakan bagian dari Kepulauan Barat Daya, gugusan pulau yang kira-kira berjarak dari gugusan pulau utama Palau, terlihat oleh Spanyol sejak tahun 1522, ketika misi Spanyol dari Trinidad , kapal induk dari pelayaran keliling Ferdinand Magellan, melihat dua pulau kecil di sekitar 5 derajat lintang utara, dan menamakannya "San Juan".
+Palau awalnya dihuni pada milenium ke-2 SM dan ke-3, kemungkinan besar dari Filipina atau Indonesia. Sonsorol yang merupakan bagian dari Kepulauan Barat Daya, gugusan pulau yang kira-kira berjarak dari gugusan pulau utama Palau, terlihat oleh Spanyol sejak tahun 1522, ketika misi Spanyol dari Trinidad, kapal induk dari pelayaran keliling Ferdinand Magellan, melihat dua pulau kecil di sekitar 5 derajat lintang utara, dan menamakannya "San Juan".
 ## Setelah abad ke-16
 Rekaman berikutnya tentang keberadaan Palau oleh orang Eropa yang datang satu abad kemudian pada tahun 1697 ketika sekelompok orang Palau terdampar di pulau Samar, barat laut Filipina. Mereka diwawancarai oleh misionaris Ceko Paul Klein pada tanggal 28 Desember 1696. Klein dapat menggambar peta Palau Eropa pertama yang diketahui berdasarkan representasi orang Palau tentang pulau asal mereka yang mereka buat dengan susunan 87 kerikil di pantai. Klein melaporkan penemuannya kepada Jesuit Superior General dalam sebuah surat yang dikirimkan pada bulan Juni 1697.
 ## Era Spanyol
@@ -32,11 +32,11 @@ Palau adalah negara kecil kepulauan tropika yang terletak di sekitaran khatulist
 ## Pemerintahan
 Palau memiliki pemerintahan konstitusional dalam asosiasi bebas dengan Amerika Serikat. Compact of Free Association telah dimasukkan ke dalam dengan Amerika Serikat pada tanggal 1 Oktober 1994, juga menandai kemerdekaan Palau.
 Palau memiliki tiga cabang pemerintahan. Presiden secara langsung terpilih dan melayani jangka empat tahun. Presiden dan Wakil Presiden berjalan di tiket terpisah. Dewan Kepala, terdiri dari para kepala tradisional tertinggi dari setiap negara, yang bertindak sebagai penasihat kepada Presiden pada hukum adat dan adat istiadat.
-Cabang legislatif, Olbiil Era Kelulau (Palau Kongres Nasional), terdiri dari dua kamar, Senat dan House of Delegates . Semua legislator melayani dengan jangka waktu empat tahun.
+Cabang legislatif, Olbiil Era Kelulau (Palau Kongres Nasional), terdiri dari dua kamar, Senat dan House of Delegates. Semua legislator melayani dengan jangka waktu empat tahun.
 Sistem peradilan terdiri dari Mahkamah Agung, Pengadilan Umum, dan Pengadilan Tanah. Mahkamah Agung memiliki divisi percobaan dan banding dan dipimpin oleh Ketua. Hakim diangkat untuk istilah kehidupan oleh Presiden dengan persetujuan dari Palau Kongres Nasional.
 Setiap dari 16 Palau negara juga memilih gubernur sendiri dan legislatif.
 ## Pembagian administratif
-Palau dibagi menjadi 16 negara bagian ( state ):
+Palau dibagi menjadi 16 negara bagian (state):
 ## Ekonomi
 Ekonomi Palau terutama terdiri dari pariwisata, pertanian subsisten, dan perikanan. Kegiatan wisata berfokus pada selam skuba dan selam permukaan di lingkungan laut yang kaya di pulau itu, termasuk dinding penghalang terumbu dan bangkai kapal Perang Dunia II. Pemerintah adalah perusahaan terbesar, sangat bergantung pada bantuan keuangan A.S. Kedatangan bisnis dan turis berjumlah sekitar 50.000 pada tahun fiskal 2000–2001.
 Palau menerima pendapatan per kapita dua kali lipat dari Mikronesia secara keseluruhan. Prospek jangka panjang untuk sektor wisata utama telah sangat didukung oleh perluasan perjalanan udara di Pasifik, meningkatnya kemakmuran negara-negara Asia Timur terkemuka dan keinginan orang asing untuk membiayai pembangunan infrastruktur.
@@ -63,8 +63,8 @@ Daftar museum di Palau:
 ## Dalam seni, film, dan televisi
 Beberapa program televisi dan film mengambil tempat di Palau, seperti:
 - Acara realita Survivor: Palau
-- Acara documenter mengenai Palau, Strategic Trust: The Making of Nuclear-free Palau , yang dinarasikan oleh Joanne Woodward dan mengudara di Amerika Serikat tahun 1984.
-- Drama Korea The Legend of the Blue Sea .
+- Acara documenter mengenai Palau, Strategic Trust: The Making of Nuclear-free Palau, yang dinarasikan oleh Joanne Woodward dan mengudara di Amerika Serikat tahun 1984.
+- Drama Korea The Legend of the Blue Sea.
 - Film tahun 2012 Journey 2: The Mysterious Island yang menampilkan Dwayne "The Rock" Johnson.
 - Film tahun 1968 Hell in the Pacific yang menampilkan Lee Marvin.
 - Artis grafis Rolf Weijburg membuat sebuah sketsa berwarna Turtle Cove, sebuah tempat penyelaman di Palau.

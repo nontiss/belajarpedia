@@ -1,11 +1,11 @@
 ---
 title: Enam tingkat pemisahan
 category: Psikologi
-summary: Enam tingkat pemisahan ( ) adalah sebuah teori yang mengatakan bahwa setiap manusia di bumi memiliki hubungan dengan manusia lainnya, yang hanya terpisah sejauh 6 orang.
-tags: psikologi, hubungan antarpribadi, tingkat, pemisahan
+summary: Enam tingkat pemisahan adalah sebuah teori yang mengatakan bahwa setiap manusia di bumi memiliki hubungan dengan manusia lainnya, yang hanya terpisah sejauh 6 orang.
+tags: hubungan antarpribadi, tingkat, pemisahan
 ---
 
-Enam tingkat pemisahan ( ) adalah sebuah teori yang mengatakan bahwa setiap manusia di bumi memiliki hubungan dengan manusia lainnya, yang hanya terpisah sejauh 6 orang. Dengan kata lain, dua orang yang tidak saling kenal di dunia ini dapat dihubungkan satu sama lain melalui (rata-rata) 6 pihak. Pendapat mengenai konsep ini dicetuskan pertama kali oleh penulis cerpen Hungaria bernama Frigyes Karinthy pada tahun 1929.
+Enam tingkat pemisahan adalah sebuah teori yang mengatakan bahwa setiap manusia di bumi memiliki hubungan dengan manusia lainnya, yang hanya terpisah sejauh 6 orang. Dengan kata lain, dua orang yang tidak saling kenal di dunia ini dapat dihubungkan satu sama lain melalui (rata-rata) 6 pihak. Pendapat mengenai konsep ini dicetuskan pertama kali oleh penulis cerpen Hungaria bernama Frigyes Karinthy pada tahun 1929.
 Kemudian Stanley Milgram melakukan eksperimen dan membuktikan teori tersebut melalui sebuah penelitian yang berjudul “Small World Problem” pada tahun 1967 di Universitas Harvard. Stanley Milgram (August 15, 1933 – December 20, 1984) dikenal sebagai seorang pakar psikologi sosial Amerika.
 ## Konsep Awal
 ## Fenomena Dunia Kecil

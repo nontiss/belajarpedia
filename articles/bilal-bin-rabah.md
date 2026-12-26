@@ -1,11 +1,11 @@
 ---
 title: Bilal bin Rabah
 category: Sahabat Nabi
-summary: Bilāl bin Rabāḥ ( ) (5 Maret 580 — Maret 640), adalah salah satu Sahabah (sahabat nabi) dari nabi Islam Muhammad. Ia lahir di Mekah dan dianggap sebagai mu'azzin pertama dalam sejarah, yang dipilih oleh Muhammad sendiri.
-tags: sahabat nabi, tokoh yang disebutkan dalam al-qur'an, pemeluk islam pertama, bilal, rabah
+summary: Bilāl bin Rabāḥ (5 Maret 580 — Maret 640), adalah salah satu Sahabah (sahabat nabi) dari nabi Islam Muhammad. Ia lahir di Mekah dan dianggap sebagai mu'azzin pertama dalam sejarah, yang dipilih oleh Muhammad sendiri.
+tags: tokoh yang disebutkan dalam al-qur'an, pemeluk islam pertama, bilal, rabah
 ---
 
-Bilāl bin Rabāḥ ( ) (5 Maret 580 — Maret 640), adalah salah satu Sahabah (sahabat nabi) dari nabi Islam Muhammad. Ia lahir di Mekah dan dianggap sebagai mu'azzin pertama dalam sejarah, yang dipilih oleh Muhammad sendiri. Dia adalah mantan budak Abyssinia (Habasyah atau Ethiopia) dan dikenal karena suaranya yang keras, yang memanggil orang-orang Muslim untuk melaksanakan salat. Dia meninggal pada tahun 640, pada saat usianya mencapai sekitar 60 tahun.
+Bilāl bin Rabāḥ (5 Maret 580 — Maret 640), adalah salah satu Sahabah (sahabat nabi) dari nabi Islam Muhammad. Ia lahir di Mekah dan dianggap sebagai mu'azzin pertama dalam sejarah, yang dipilih oleh Muhammad sendiri. Dia adalah mantan budak Abyssinia (Habasyah atau Ethiopia) dan dikenal karena suaranya yang keras, yang memanggil orang-orang Muslim untuk melaksanakan salat. Dia meninggal pada tahun 640, pada saat usianya mencapai sekitar 60 tahun.
 ## Kehidupan Awal
 Bilal lahir di daerah as-Sahah sekitar 43 tahun sebelum hijrah, sehingga diperkirakan ia masuk islam pada umur 30 tahun. Ayahnya bernama Rabah, yang merupakan seorang budak. Sedangkan ibunya yang bernama Hamamah, juga seorang budak wanita berkulit hitam yang tinggal di Mekah dan mengabdi kepada kepada keluarga Bani Jumah. Karena kondisi dan perawakan ibunya tersebut, sebagian orang memanggil Bilal dengan sebutan ibnu as-sauda (putra wanita hitam).
 Karena status kedua orangtuanya yang merupakan seorang budak, maka hal itu diturunkan kepada Bilal sebagai seorang budak juga. Ia juga tetap menjadi budak dari keluarga Bani Jumah, keluarga yang disegani di Makkah.
@@ -27,7 +27,7 @@ Abu Bakar berusaha meyakinkannya, “Tidak, kamu harus tetap tinggal di sini dan
 Namun Bilal berkata, “Jika engkau memerdekakan diriku agar aku menjadi milikmu, silakan Anda memerintahku sesuka Anda. Namun, jika Anda memerdekakan aku karena Allah, maka biarkan aku dan kemerdekaanku (pergi dari Madinah).”
 Mendengar hal itu, Abu Bakar menjawab dengan tulus, “Aku memerdekakanmu karena Allah, wahai Bilal.”
 ## Azan Terakhir
-Bilal tidak lagi mengumandangkan azan. Setiap kali ia mengucapkan kalimat “Asyhadu anna Muhammadan Rasulullah” , ia tidak mampu menahan tangis, karena kenangan bersama Muhammad kembali membanjiri hatinya. Suaranya menjadi lirih, dan air matanya yang berbicara menggantikan lantunan azannya.
+Bilal tidak lagi mengumandangkan azan. Setiap kali ia mengucapkan kalimat “Asyhadu anna Muhammadan Rasulullah”, ia tidak mampu menahan tangis, karena kenangan bersama Muhammad kembali membanjiri hatinya. Suaranya menjadi lirih, dan air matanya yang berbicara menggantikan lantunan azannya.
 Azan terakhir yang dikumandangkan Bilal adalah ketika Amirul Mukminin Umar bin Khattab melakukan kunjungan ke wilayah Syam. Kaum muslimin yang merindukan suara azan Bilal meminta kepada Umar agar memintanya mengumandangkan azan satu kali saja. Ketika waktu salat tiba, Umar memanggil Bilal dan memintanya untuk melantunkan azan terakhir.
 Bilal pun naik dan mengumandangkan azan. Suaranya yang khas dan menggugah hati membuat para sahabat Muhammad yang pernah mendengarnya di masa lalu tidak kuasa menahan tangis. Mereka menangis tersedu-sedu, seolah-olah tidak pernah menangis sebelumnya. Di antara mereka, Umar bin Khattab adalah yang paling kuat tangisannya. hadist ini diriwayatkan oleh Imam Bukhari dalam shahih -nya dan Imam Muslim dalam kitabnya.
 - Menjadi Mu'adzin pertama dan tetap di Masa Rosulallah sholallahu alaihi wasallam. Ketika hukum syariat azan diperintahkan oleh Allah, maka orang yang pertama kali disuruh oleh Muhammad untuk mengumandangkan azan adalah Sayyidina Bilal bin Rabah, ia dipilih karena suaranya sangat merdu dan lantang. Ia dikenal sebagai muazin pertama dalam Islam.

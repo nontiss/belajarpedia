@@ -2,14 +2,14 @@
 title: Penyakit kulit
 category: Penyakit kulit
 summary: Kulit dan apendicesnya merupakan struktur kompleks yang membentuk jaringan tubuh yang kuat dan keras. Fungsinya dapat dipengaruhi oleh kerusakan terhadap struktur demikian juga oleh penyakit.
-tags: penyakit kulit, dermatologi, penyakit, kulit
+tags: dermatologi, penyakit, kulit
 ---
 
 Kulit dan apendicesnya merupakan struktur kompleks yang membentuk jaringan tubuh yang kuat dan keras. Fungsinya dapat dipengaruhi oleh kerusakan terhadap struktur demikian juga oleh penyakit. Karena terdapat banyak penyakit yang memengaruhi kulit maka hanya yang paling sering ditemukan saja yang akan dibahas di sini. Kulit terdiri dari 2 lapisan epidermis atau lapisan luar, dan dermis atau kulit sebenarnya. Terdapat juga apendices pada kulit yang termasuk rambut dan kuku.
 ## Epidermis
 Epidermis terdiri dari sel epitel yang mengalami keratinisasi yang mengandung bahan lemak yang menjadikan kulit kedap air, sehingga body lotion tidak akan memberikan pengaruh terhadap kulit.Sel superfisial dari stratum ini secara kostan dilepaskan dan diganti. Sel lain mengandung cairan berminyak. Lapisan ketiga tediri dari sel-sel yang mengandung granula yang mampu merefraksi cahaya dan membantu memberikan warna putih pada kulit. Lapisan keempat mengandung sel yang memproduksi melanin, suatu bahan yang bertindak sebagai perlindungan terhadap pengaruh sinar UV. Epidermis tidak mengandung pembuluh darah, tetapi limfa bersirkulasi dalam ruang interselular.
 ## Dermis
-Dermis terdiri dari jaringan fibrosa yang lebih padat pada bagian superficial dibandingkan bagian dalamnya. Dapat diidentifikasi 2 lapisan: yang pertama mengandung akhiran saraf sensorik, pembuluh darah dan limfatika ; yang kedua mengandung serat kolagen, serat elastik, glandula sebasea, glandula sudorifera, folikel rambut dan muskulus arrektor pilli.
+Dermis terdiri dari jaringan fibrosa yang lebih padat pada bagian superficial dibandingkan bagian dalamnya. Dapat diidentifikasi 2 lapisan: yang pertama mengandung akhiran saraf sensorik, pembuluh darah dan limfatika; yang kedua mengandung serat kolagen, serat elastik, glandula sebasea, glandula sudorifera, folikel rambut dan muskulus arrektor pilli.
 ## Hipodermis
 Ini merupakan zona transisional di antara kulit dan jaringan adiposa di bawahnya. Mengandung sel lemak demikian juga jaringan ikat putih dan kuning, kumparan dari sejumlah glandula sebasea dan radiks dari sejumlah rambut.
 Pemberian zat makanan dermis atau porium tergantung pada vena dan limfatika. Baik saraf bermielin maupun tidak bermielin ditemukan dalam kulit yang berisi organ akhir dan banyak serat saraf. Organ ini memberikan respon sensasi panas, dingin, nyeri, gatal, dan raba ringan.
@@ -21,7 +21,7 @@ Kuku terdiri dari sel tanduk yang mengalami modifikasi yang bersatu dengan kuat.
 Kuku sebagian memperoleh warna dari darah dan sebagian dari pigmen dalam epidermis terutama melanin. Sebagai penitup bagian luar maka kulit mempunyai banyak fungsi yang tidak saja besifat protektif, tetepi juga termasuk yang berikut:
 - Bertindak sebagai barier terhadap infeksi asal berada dalam keadaan utuh, tetapi dapat juda dirusak oleh mikroorganisme dengan aksi dari asam lemak rantai panjang yang ditemukan dalam kulit. Invasi bakteri dapat juga terhalang oleh keasaman kulit.
 - Ketahanan jaringan yang kuat melindungi jaringan di bawahnya.
-- Kulit bertindak sebagai insulator (hipoderm) dan membantu mengatur suhu tubuh. Pengendalian suhu tubuh juga merupakan fungsi dari glandula sudorifera dan pembuluh darah. Ketika hari panas, glandula menskresi keringat, dan penguapannya menyebabkan pendinginan ; pembuluh darah berdilatasi untuk memungkinkan keluarnya panas tubuh dengan meningkatkan aliran darah dekat dengan permukaan tubuh. Ketika hari dingin, pembuluh darah berkonstriksi, menurunkan aliran darah dan dengan demikian menurunkan kehilangan panas.
+- Kulit bertindak sebagai insulator (hipoderm) dan membantu mengatur suhu tubuh. Pengendalian suhu tubuh juga merupakan fungsi dari glandula sudorifera dan pembuluh darah. Ketika hari panas, glandula menskresi keringat, dan penguapannya menyebabkan pendinginan; pembuluh darah berdilatasi untuk memungkinkan keluarnya panas tubuh dengan meningkatkan aliran darah dekat dengan permukaan tubuh. Ketika hari dingin, pembuluh darah berkonstriksi, menurunkan aliran darah dan dengan demikian menurunkan kehilangan panas.
 - Karena mengandung akhiran saraf sensorik, sensasi dari kulit memainkan peranan penting dalam mempertahankan kesehatan.
 - Sampai tingkat tertentu, kulit bertindak sebagai organ ekskresi untuk mengeluarkan produk sampah tubuh. Karena itu memainkan peranan dalam mempertahankan keseimbangan cairan dan elektrolit.
 - Dalam kondisi yang sesuai, kulit mencatu vitamin D tubuh. Vitamin ini terbentuk dengan aksi fotokimia dari sinar UV pada sterol yang diduga diekskresikan dalam sebum.
@@ -44,7 +44,7 @@ Terdapat elevasi yang dapat diraba dari kulit yang bervariasi diameternya dari s
 ## Nodul
 Ini serupa dengan papula tetapi terletak lebih dalam. Mereka bervariasi dalam ukuran dan biasanya lebih besar dibandingkan papula. Contoh daro nodul subkutan adalah nodul rematisme akut.
 ## Vesikel
-Vesikel merupakan lepuh kecil yang dibentuk dengan akumulasi cairan dalam epidermis ; mereka biasanya diisi dengan cairan serosa dan ditemukan pada anak-anak yang menderita eksema.
+Vesikel merupakan lepuh kecil yang dibentuk dengan akumulasi cairan dalam epidermis; mereka biasanya diisi dengan cairan serosa dan ditemukan pada anak-anak yang menderita eksema.
 ## Bula Atau Pustula
 Bula merupakan vesikel besar yang mengandung serum, pus atau darah. Mereka ditemukan misalnya pada pemfigus neonatorum.
 ## Gelegata
@@ -74,9 +74,9 @@ Impetigo merupakan infeksi stafilokokus, mulai sebagai lepuh kecil yang mengerin
 ## Psoriasis
 Diagnosis dengan inspeksi tidak sukar. Keadaan ini merupakan penyakit fungsional yang cenderung diwariskan.
 Gambaran Klinik
-Masing-masing lesi berbatas jelas. Berwarna merah salmon dipengaruhi oleh tumpukan sisik keperakan. Terutama mengenai siku-siku, lutut dan kulit kepala, tetapi dapat terjadi di manapun. Kondisi ini dapat dicetuskan oleh infeksi seperti tonsilitis ; stres emosi tampaknya juga terdari sebagai faktor predisposisi.
+Masing-masing lesi berbatas jelas. Berwarna merah salmon dipengaruhi oleh tumpukan sisik keperakan. Terutama mengenai siku-siku, lutut dan kulit kepala, tetapi dapat terjadi di manapun. Kondisi ini dapat dicetuskan oleh infeksi seperti tonsilitis; stres emosi tampaknya juga terdari sebagai faktor predisposisi.
 ## Skabies
-Scabies disebabkan oleh parasit Sarcoptes scabiei . Betina yang hamil bersarang dalam lapisan tanduk dari epidermis. Di sini ia bertelur beberapa butir setiap hari yang menetas mengeluarkan banyak pinjal muda yang makan dalam orifisium dari glandula skretoris.
+Scabies disebabkan oleh parasit Sarcoptes scabiei. Betina yang hamil bersarang dalam lapisan tanduk dari epidermis. Di sini ia bertelur beberapa butir setiap hari yang menetas mengeluarkan banyak pinjal muda yang makan dalam orifisium dari glandula skretoris.
 Sarang tampak sebagai garis putih dengan tepi yang tidak teratur, pada akhir sarang ini terdapat tempat pinjal. Sarang ditemukan pada lipatan, antara jari-jari, pada genitalia dan pada muka bayi.
 Kondisi ini ditularkan oleh kontak yang intim dan cenderung mengenai seluruh keluarga.
 Gambaran Klinik
@@ -88,7 +88,7 @@ Kondisi ini pada umumnya berdampak pada remaja muda, terutama pada mereka yang s
 ## Kelainan bawaan
 Bayi lahir dengan kelainan struktural. Beberapa dapat nyata sejak lahir yang lain timbul segera setelah lahir. Baik lapisan epidermal dan dermal dapat terkena.
 Kelainannya lapisan epidermal termasuk papilomata, lesi makuler berpigmen dan ini dapat berkaitan dengan moles atau naevi berambut yang berpigmen secara luas. Pada dermis dapat ditemukan fibromata, neuromata dan lipomata. Walaupun demikian, nevi vaskuler lebih sering ditemukan dan ini termasuk:
-- Spider naevus. Ini merupakan dilatasi dari arteriole kecil dan percabangan kapilernya. Sering kali hilang secara spontan dengan diatermi atau fenol ; fenol diberikan dengan alat yang runcing.
+- Spider naevus. Ini merupakan dilatasi dari arteriole kecil dan percabangan kapilernya. Sering kali hilang secara spontan dengan diatermi atau fenol; fenol diberikan dengan alat yang runcing.
 - Noda Port-wine. Ini merupakan makula berwarna merah tua atau ungu. Merupakan dilatasi difus dari semua kapiler normal pada jaringan yang terkena. Dapat juga melibatkan organ dibawahnya, seperti mata dan otak. Tidak ada pengobatan untuk hal ini, tetapi dapat digunakan penutupan secara kosmetik.
 - Hemangioma strawberi. Lesi ini sering ditemukan saat lahir. Tampak sebagai nodul seperti karet, merah dengan permukaan yang kasar. Melibatkan unsur kapiler maupun vena. Hemangioma strawberi biasanya hilang sendiri, meninggalkan kulit yang kendor dan jarang sekali diperlukan terapi.
 

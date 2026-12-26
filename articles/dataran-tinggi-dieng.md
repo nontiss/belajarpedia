@@ -7,7 +7,7 @@ tags: dataran, tinggi, dieng
 
 Dataran Tinggi Dieng merupakan dataran tinggi vulkanik yang berada di Jawa Tengah, Indonesia, yang terkenal karena pemandangannya dan candi-candi Hindu kunonya.
 ## Pahami
-Dataran Tinggi Dieng merupakan kompleks kaldera yang terbentuk akibat letusan Gunung Prau kuno. Kaldera ini pernah terisi air dan mengering seiring berjalannya waktu. namun, aktivitas vulkanik masih berlanjut hingga saat ini, ditandai dengan asap belerang dan danau beracun. Pada ketinggian , suhunya jauh lebih dingin dibandingkan dataran rendah di sekitarnya. Tempat ini terletak di kabupaten Wonosobo dan Banjarnegara.
+Dataran Tinggi Dieng merupakan kompleks kaldera yang terbentuk akibat letusan Gunung Prau kuno. Kaldera ini pernah terisi air dan mengering seiring berjalannya waktu. namun, aktivitas vulkanik masih berlanjut hingga saat ini, ditandai dengan asap belerang dan danau beracun. Pada ketinggian, suhunya jauh lebih dingin dibandingkan dataran rendah di sekitarnya. Tempat ini terletak di kabupaten Wonosobo dan Banjarnegara.
 ## Sejarah
 Umat Hindu Jawa pada zaman dahulu membangun candi di dataran tinggi ini dan menganggapnya sebagai tempat suci. Kata Dieng berasal dari bahasa Sansekerta "di" (tempat tinggal) dan "hyang" (dewa), sehingga artinya Tempat Tinggal Para Dewa. Ratusan candi dibangun antara abad ke-8 dan ke-13 oleh Wangsa Sanjaya, tetapi sekarang hanya tersisa delapan. Candi-candi tersebut mirip dengan Prambanan, tetapi dalam skala yang lebih kecil. Masyarakat setempat menyebut candi tersebut sesuai dengan tokoh dalam legenda Hindu Jawa kuno berdasarkan cerita Mahabharata dan Ramayana.
 ## Lanskap
@@ -28,7 +28,7 @@ Candi-candi di Dieng adalah candi-candi Hindu dari abad ke-7 yang merupakan sala
 - Trekking ringan — Perbukitan, ladang, dan desa-desa di sekitar Dieng menawarkan jalur trekking yang menarik. Kegiatan ini bisa diatur lewat penginapan atau losmen setempat. Sikunir dan adalah dua titik trekking paling favorit di Dieng.
 - Jeep Dieng — Cara seru untuk berkeliling Dieng dan mengunjungi berbagai destinasi populer secara praktis. Pilihan rutenya beragam, cocok untuk liburan keluarga maupun rombongan.
 ## Beli
-Carica , sebuah varietas pepaya kerdil. Biasanya dijual dalam bentuk sirup manis.
+Carica, sebuah varietas pepaya kerdil. Biasanya dijual dalam bentuk sirup manis.
 ## Makan
 ## Minum
 Bawalah bir atau wiski Anda sendiri karena sangat sulit menemukan minuman beralkohol di Dieng.

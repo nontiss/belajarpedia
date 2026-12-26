@@ -2,7 +2,7 @@
 title: Rollo May
 category: Psikolog Amerika Serikat
 summary: Rollo May adalah psikolog eksistensial dari Amerika Serikat paling terkenal. Ia melakukan penafsiran ulang dan penyebutan istilah-istilah baru terhadap istilah-istilah lama dalam eksistensialisme, seperti "takdir" yang merupakan padanan dar
-tags: psikolog amerika serikat, psikolog humanis, psikolog eksistensialis dan fenomenologis, rollo
+tags: psikolog humanis, psikolog eksistensialis dan fenomenologis, rollo
 ---
 
 Rollo May adalah psikolog eksistensial dari Amerika Serikat paling terkenal. Ia melakukan penafsiran ulang dan penyebutan istilah-istilah baru terhadap istilah-istilah lama dalam eksistensialisme, seperti "takdir" yang merupakan padanan dari "keterlemparan" dan "keberanian" yang merupakan padanan dari "otentisitas". Psikologi humanis ditetapkan sebagai sebuah gerakan sosial dalam psikologi. Penetapannya dilakukan dalam sebuah konferensi di Old Saybrook pada tahun 1964. Dalam gerakan psikologi humanis, May berperan sebagai salah satu pengembang dari segi keilmuan bersama dengan Carl Rogers dan Abraham Maslow.

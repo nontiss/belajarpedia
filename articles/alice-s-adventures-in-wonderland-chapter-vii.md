@@ -50,7 +50,7 @@ Alice sighed wearily. “I think you might do something better with the time,”
 “That would be grand, certainly,” said Alice thoughtfully: “but then—I shouldn’t be hungry for it, you know.”
 “Not at first, perhaps,” said the Hatter: “but you could keep it to half-past one as long as you liked.”
 “Is that the way you manage?” Alice asked.
-The Hatter shook his head mournfully. “Not I!” he replied. “We quarrelled last March—just before he went mad, you know—” (pointing with his tea spoon at the March Hare,) “—it was at the great concert given by the Queen of Hearts, and I had to sing
+The Hatter shook his head mournfully. “Not I!” he replied. “We quarrelled last March—just before he went mad, you know—” (pointing with his tea spoon at the March Hare) “—it was at the great concert given by the Queen of Hearts, and I had to sing
 ‘Twinkle, twinkle, little bat! How I wonder what you’re at!’
 “I’ve heard something like it,” said Alice.
 “It goes on, you know,” the Hatter continued, “in this way:—

@@ -2,7 +2,7 @@
 title: Solusi Pasifik
 category: Imigrasi ke Australia
 summary: Solusi Pasifik adalah nama kebijakan pemerintah Australia berupa pemindahan pencari suaka ke pusat penahanan yang tersebar di negara-negara kepulauan di Samudra Pasifik alih-alih mengizinkan mereka masuk ke daratan Australia.
-tags: imigrasi ke australia, hukum migrasi australia, pengungsi di australia, solusi, pasifik
+tags: hukum migrasi australia, pengungsi di australia, solusi, pasifik
 ---
 
 Solusi Pasifik adalah nama kebijakan pemerintah Australia berupa pemindahan pencari suaka ke pusat penahanan yang tersebar di negara-negara kepulauan di Samudra Pasifik alih-alih mengizinkan mereka masuk ke daratan Australia. Kebijakan yang diberlakukan selama 2001–2007 ini didukung oleh pemerintah Partai Liberal-Nasional dan oposisi Partai Buruh pada waktu itu.
@@ -14,7 +14,7 @@ Sejumlah undang-undang menguatkan kebijakan ini. Kebijakan tersebut dirancang ol
 Kebijakan ini diakhiri pada tahun 2008 oleh pemerintahan Rudd setelah terpilihnya Partai Buruh Australia; Chris Evans, Menteri Imigrasi dan Kewarganegaraan menyebut kebijakan ini "sesuatu yang sinis, memakan biaya, dan pada akhirnya gagal".
 Bulan Agustus 2012, pemerintahan Gillard dari Partai Buruh memperkenalkan kebijakan serupa, yaitu membuka kembali pusat detensi Nauru dan Pulau Manus untuk pemrosesan lepas pantai. Tanggal 19 Juli 2013, Perdana Menteri Kevin Rudd mengumumkan, "para pencari suaka yang datang ke negara ini menggunakan kapal tanpa visa tidak akan diperbolehkan menetap di Australia". Pernyataan Rudd menjadi perintis Regional Resettlement Arrangement antara Australia dan Papua Nugini yang bertujuan mengalihkan semua "kedatangan maritim tak berizin" ke pusat penahanan wajib di Pulau Manus tanpa adanya jaminan mendapatkan perlindungan di Australia.
 ## Penerapan (2001–2007)
-Pemerintah Australia mengesahkan sebuah undang-undang pada tanggal 27 September 2001 disertai amendemen terhadap Commonwealth Migration Act (1958). Penerapan undang-undang ini kelak dikenal dengan nama Solusi Pasifik ( Pacific Solution ).
+Pemerintah Australia mengesahkan sebuah undang-undang pada tanggal 27 September 2001 disertai amendemen terhadap Commonwealth Migration Act (1958). Penerapan undang-undang ini kelak dikenal dengan nama Solusi Pasifik (Pacific Solution).
 Dengan menentukan ulang teritori Australia yang dapat dimasuki dan dijadikan klaim sah bagi pencari suaka (zona migrasi), serta memindahkan orang-orang yang tertangkap ke negara ketiga untuk menjalani pemrosesan, kebijakan ini bertujuan agar pencari suaka selanjutnya tidak melakukan perjalanan berbahaya menggunakan kapal setelah mengetahui bahwa perjalanan mereka tidak membuahkan klaim sah suaka di Australia.
 Pada tanggal 28 Oktober 2001, di acara peluncuran kebijakan kampanye pemilu tahun 2001, Perdana Menteri John Howard mengatakan, "Kami akan memutuskan siapa yang datang ke negara ini dan alasan mereka datang," untuk menggalang dukungan bagi kebijakan ini.
 Para pencari suaka dicegat di laut saat berlayar dari Indonesia dan dipindahkan menggunakan kapal angkatan laut Australia. Pusat-pusat penahanan didirikan di Pulau Christmas, Pulau Manus di Papua Nugini, dan negara pulau Nauru. Ada juga pencari suaka juga diproses oleh Selandia Baru. Sebagian besar pencari suaka berasal dari Afghanistan (kebanyakan suku Hazara), Irak, Iran, Tiongkok, dan Vietnam. Pencari suaka terakhir yang ditahan di Nauru sebelum berakhirnya kebijakan ini berasal dari Sri Lanka dan Myanmar.

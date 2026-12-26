@@ -1,13 +1,13 @@
 ---
 title: Angpau
 category: Kata serapan dari bahasa Tionghoa dalam bahasa Indonesia
-summary: Angpau ( ) adalah uang yang diberikan sebagai hadiah kepada seseorang yang dibungkus dalam amplop berwarna merah.
-tags: kata serapan dari bahasa tionghoa dalam bahasa indonesia, budaya tionghoa, filantropi, angpau
+summary: Angpau adalah uang yang diberikan sebagai hadiah kepada seseorang yang dibungkus dalam amplop berwarna merah.
+tags: budaya tionghoa, filantropi, angpau
 ---
 
-Angpau ( ) adalah uang yang diberikan sebagai hadiah kepada seseorang yang dibungkus dalam amplop berwarna merah. Menurut tradisi Tionghoa, angpau umum diberikan kepada orang-orang tertentu dalam hari raya tradisional atau perayaan khusus tertentu, misalnya kepada anak-anak, para lajang, dan orang tua (dari anaknya) pada perayaan Tahun Baru Imlek atau kepada kedua mempelai yang sedang melangsungkan upacara pernikahan.
+Angpau adalah uang yang diberikan sebagai hadiah kepada seseorang yang dibungkus dalam amplop berwarna merah. Menurut tradisi Tionghoa, angpau umum diberikan kepada orang-orang tertentu dalam hari raya tradisional atau perayaan khusus tertentu, misalnya kepada anak-anak, para lajang, dan orang tua (dari anaknya) pada perayaan Tahun Baru Imlek atau kepada kedua mempelai yang sedang melangsungkan upacara pernikahan.
 Praktik pemberian angpau berakar dari tradisi Tionghoa dan menjadi salah satu tradisi yang tetap dipraktikkan secara masif oleh orang-orang Tionghoa, baik di dalam maupun di luar Tiongkok. Mulai pada pertengahan tahun 2010-an, praktik pemberian angpau secara digital pada Tahun Baru Imlek muncul di Tiongkok pada layanan aplikasi pesan, khususnya WeChat, dengan sistem dompet elektronik.
-Dalam bahasa Kanton, angpau juga disebut sebagai laisi ( ).
+Dalam bahasa Kanton, angpau juga disebut sebagai laisi.
 ## Etimologi
 Istilah angpau dalam kamus berbahasa Mandarin didefinisikan sebagai "uang yang dibungkus dalam kemasan merah sebagai hadiah; bonus bayaran; uang bonus yang diberikan kepada pembeli oleh penjual karena telah membeli produknya; sogokan". Hong memiliki arti marga Hong; merah, populer, revolusioner, bonus". Bao memiliki arti "menutupi, membungkus, memegang, memasukkan, mengurusi, kontrak, kemasan, pembungkus, kontainer, tas, menerima, bungkusan".
 ## Kegunaan dan kebiasaan
@@ -25,15 +25,15 @@ Pada masa Dinasti Qin di China, orang-orang tua biasa mengikat uang koin dengan 
 ## Vietnam
 Masyarakat Vietnam menyebut angpau sebagai lì xì (mirip dengan dialek Kantonis) atau dalam beberapa kasus sebagai phong bao mừng tuổi (amplop tahun baru).
 ## Negara-negara Asia Tenggara
-Masyarakat Thailand menyebut ang pow (menyerupai dialek Teochew) atau tae ea oleh warga China-Thailand. Myanmar (Burma) menyebutnya an-pao ( ) dan di Kamboja sebagai ang pao .
+Masyarakat Thailand menyebut ang pow (menyerupai dialek Teochew) atau tae ea oleh warga China-Thailand. Myanmar (Burma) menyebutnya an-pao dan di Kamboja sebagai ang pao.
 ## Filipina
-Warga China di Filipina saling menukar ang pao pada saat perayaan tahun baru Imlek. Bagi masyarakat Filipina yang bukan China, ang paw (atau ampaw ) secara umum dianggap melambangkan tahun baru Imlek. Beberapa penduduk pribumi telah mengadopsi kebudayaan tersebut untuk ulang tahun, terutama memberi aguinaldo pada saat perayaan Natal.
+Warga China di Filipina saling menukar ang pao pada saat perayaan tahun baru Imlek. Bagi masyarakat Filipina yang bukan China, ang paw (atau ampaw) secara umum dianggap melambangkan tahun baru Imlek. Beberapa penduduk pribumi telah mengadopsi kebudayaan tersebut untuk ulang tahun, terutama memberi aguinaldo pada saat perayaan Natal.
 ## Korea Selatan
 Masyarakat Korea Selatan menggunakan amplop putih yang disebut "sae bae don".
 ## Jepang
-Di Jepang, pemberian uang yang disebut otoshidama diberikan kepada anak-anak oleh seluruh kerabatnya pada saat perayaan tahun baru Jepang. Namun, amplop yang digunakan berwarna putih dan ditulisi nama orang yang menerima. Praktik yang mirip, Shūgi-bukuro , digunakan dalam pesta pernikahan, tetapi amplopnya dilipat bukan dilem serta dihiasi oleh pita.
+Di Jepang, pemberian uang yang disebut otoshidama diberikan kepada anak-anak oleh seluruh kerabatnya pada saat perayaan tahun baru Jepang. Namun, amplop yang digunakan berwarna putih dan ditulisi nama orang yang menerima. Praktik yang mirip, Shūgi-bukuro, digunakan dalam pesta pernikahan, tetapi amplopnya dilipat bukan dilem serta dihiasi oleh pita.
 ## Malaysia
-Angpau di Malaysia disebut berdasarkan bahasa Kantonis, yaitu àng pao . Tradisi ini kurang populer di wilayah Semenanjung Malaysia, tetapi sangat populer di Sabah. Warga Tionghoa di Sabah memberi ang pao kepada cucu, rekan karib, murid, dan tetangga mereka, atau digunakan untuk mengemas dana yang dimasukkan ke dalam kotak-kotak dana di klenteng.
+Angpau di Malaysia disebut berdasarkan bahasa Kantonis, yaitu àng pao. Tradisi ini kurang populer di wilayah Semenanjung Malaysia, tetapi sangat populer di Sabah. Warga Tionghoa di Sabah memberi ang pao kepada cucu, rekan karib, murid, dan tetangga mereka, atau digunakan untuk mengemas dana yang dimasukkan ke dalam kotak-kotak dana di klenteng.
 ## Amplop hijau
 Warga muslim di Malaysia, Brunei, Indonesia, dan Singapura telah mengadopsi kebudayaan China sebagai bagian dari Idul Fitri atau pernikahan. Namun, mereka tidak menggunakan angpau berwarna merah, melainkan amplop dengan desain menyerupai angpau tetapi berwarna hijau. Warna hijau merupakan warna tradisional yang digunakan oleh Islam dan adaptasi tersebut didasarkan pada tradisi sedekah. Dalam Alquran, sedekah bersifat lebih tidak formal dibandingkan zakat, dan dalam berbagai kebudayaan lebih mendekati pemberian di antara teman dibandingkan beramal yang lebih ditetapkan untuk orang yang membutuhkan.
 

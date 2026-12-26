@@ -1,24 +1,24 @@
 ---
 title: Codex Boreelianus
 category: Naskah Uncial Perjanjian Baru
-summary: Codex Boreelianus , nama lengkap: Codex Boreelianus Rheno-Trajectinus , diberi kode F e atau 09 menurut penomoran Gregory-Aland dan ε 86 menurut penomoran von Soden, adalah sebuah naskah uncial kuno dari abad ke-9 (atau ke-10) yang memuat k
-tags: naskah uncial perjanjian baru, karya abad ke-9, injil matius, codex, boreelianus
+summary: Codex Boreelianus, nama lengkap: Codex Boreelianus Rheno-Trajectinus, diberi kode F e atau 09 menurut penomoran Gregory-Aland dan ε 86 menurut penomoran von Soden, adalah sebuah naskah uncial kuno dari abad ke-9 (atau ke-10) yang memuat k
+tags: karya abad ke-9, injil matius, codex, boreelianus
 ---
 
-Codex Boreelianus , nama lengkap: Codex Boreelianus Rheno-Trajectinus , diberi kode F e atau 09 menurut penomoran Gregory-Aland dan ε 86 menurut penomoran von Soden, adalah sebuah naskah uncial kuno dari abad ke-9 (atau ke-10) yang memuat keempat Injil dari Perjanjian Baru Alkitab Kristen dalam bahasa Yunani. Manuskrip itu ditulis di atas perkamen, penuh dengan lubang atau lacuna (atau gap), kebanyakan terjadi antara tahun 1751 dan 1830. Codex ini dinamakan "Boreelianus" menurut Johannes Boreel (1577–1629), yang membawanya dari Timur. Oleh para pakar kritik tekstual dianggap kurang penting, tetapi dikutip di semua edisi modern Perjanjian Baru bahasa Yunani.
+Codex Boreelianus, nama lengkap: Codex Boreelianus Rheno-Trajectinus, diberi kode F e atau 09 menurut penomoran Gregory-Aland dan ε 86 menurut penomoran von Soden, adalah sebuah naskah uncial kuno dari abad ke-9 (atau ke-10) yang memuat keempat Injil dari Perjanjian Baru Alkitab Kristen dalam bahasa Yunani. Manuskrip itu ditulis di atas perkamen, penuh dengan lubang atau lacuna (atau gap), kebanyakan terjadi antara tahun 1751 dan 1830. Codex ini dinamakan "Boreelianus" menurut Johannes Boreel (1577–1629), yang membawanya dari Timur. Oleh para pakar kritik tekstual dianggap kurang penting, tetapi dikutip di semua edisi modern Perjanjian Baru bahasa Yunani.
 Manuskrip ini dibawa dari Timur pada abad ke-17. Berada dalam tangan-tangan privat selama lebih dari 100 tahun. Sejak tahun 1830 naskah ini disimpan di Universitas Utrecht.
 ## Pemerian
-Codex memuat teks empat Injil, pada 204 lembaran perkamen (berukuran ), dengan banyak lacunae (atau gap). Teks kodeks yang ada dimulai dari Matius 9:1 dan berakhir pada Yohanes 13:34. Bagian Injil Lukas lebih tidak lengkap. Pada tahun 1751 Wettstein berkomentar bahwa kodeks ini dimulai dari Matius 7:6 dan bahwa hanya lembaran-lembaran folio yang memuat Matius 8:25 serta Markus 11:6–16 yang hilang. Artinya pada zamannya naskah ini lebih lengkap dari yang sekarang. Saat ini bagian-bagian yang hilang ( lacunae ) meliputi:
+Codex memuat teks empat Injil, pada 204 lembaran perkamen (berukuran), dengan banyak lacunae (atau gap). Teks kodeks yang ada dimulai dari Matius 9:1 dan berakhir pada Yohanes 13:34. Bagian Injil Lukas lebih tidak lengkap. Pada tahun 1751 Wettstein berkomentar bahwa kodeks ini dimulai dari Matius 7:6 dan bahwa hanya lembaran-lembaran folio yang memuat Matius 8:25 serta Markus 11:6–16 yang hilang. Artinya pada zamannya naskah ini lebih lengkap dari yang sekarang. Saat ini bagian-bagian yang hilang (lacunae) meliputi:
 - Matius 1:1–9:1; 12:1–44; 13:55–14:9; 15:20–31; 20:18–21:5;
 - Markus 1:43–2:8; 2:23–3:5; 11:6–26; 14:54–15:5; 15:39–16:19;
 - Lukas – paling sedikit ada 24 gap;
 - Yohanes 3:5–14; 4:23–38; 5:18–38; 6:39–63; 7:28–8:10; 10:32–11:3; 12:14–25; 13:34-habis.
-Lembaran-lembarannya tidak dijilid dan dibiarkan lepas dalam wujud quires .
+Lembaran-lembarannya tidak dijilid dan dibiarkan lepas dalam wujud quires.
 Huruf-huruf Η, Μ, Ν, dan Π, berbentuk bujur sangkar, sedangkan Ε, Θ, Ο, Σ, dan Φ berwujud bulat. Huruf-huruf ditulis tangan secara 'elegan dan hati-hati'.
-Istilah nomina sacra (atau "nama-nama sakral"; sacred names ) ditulis dengan cara disingkat: ΘΣ untuk θεος, ΙΣ untuk Ιησους, ΧΣ untuk χριστος, ΚΣ untuk κυριος, ΥΣ untuk υιος, ΣΗΡ untuk σωτηρ, ΣΡΑ untuk σωτηρια, ΣΡΙΟΣ untuk σωτηριος, ΟΥΝΟΣ untuk ουρανος, ΟΥΝΙΟΣ untuk ουρανιος, ΠΝΑ untuk πνευμα, ΠΗΡ untuk πατηρ, ΜΗΡ untuk μητηρ, ΑΝΟΣ untuk ανθρωπος, ΣΤΡΣ for σταυρος, ΔΑΔ untuk δαβιδ, ΙΗΛ for ισραηλ, ΙΛΗΜ untuk ιερουσαλημ, dan sebagainya. Kata-kata di akhir baris juga kadang kala disingkat. Menggunakan sejumlah typographic ligature .
+Istilah nomina sacra (atau "nama-nama sakral"; sacred names) ditulis dengan cara disingkat: ΘΣ untuk θεος, ΙΣ untuk Ιησους, ΧΣ untuk χριστος, ΚΣ untuk κυριος, ΥΣ untuk υιος, ΣΗΡ untuk σωτηρ, ΣΡΑ untuk σωτηρια, ΣΡΙΟΣ untuk σωτηριος, ΟΥΝΟΣ untuk ουρανος, ΟΥΝΙΟΣ untuk ουρανιος, ΠΝΑ untuk πνευμα, ΠΗΡ untuk πατηρ, ΜΗΡ untuk μητηρ, ΑΝΟΣ untuk ανθρωπος, ΣΤΡΣ for σταυρος, ΔΑΔ untuk δαβιδ, ΙΗΛ for ισραηλ, ΙΛΗΜ untuk ιερουσαλημ, dan sebagainya. Kata-kata di akhir baris juga kadang kala disingkat. Menggunakan sejumlah typographic ligature.
 Teks kodeks ini mengandung banyak kesalahan gramatika, misalnya hiatus (contohnya νηστευουσιν pada Matius 9:14, ελεγεν pada Matius 9:21, ειπεν pada Matius 9:22, dsb.) Kesalahan iotacism tidak sering muncul.
-Tanda-tanda pernafasan ( rough (kasar) maupun halus) dan tanda aksen (lihat misalnya tanda diakritik Yunani) diberikan penuh dan biasanya benar.
-Teks ini dibagi menurut "Pembagian Ammonius", dengan nomor-nomor bagian yang lazim, ditulis di marjin sebelah kiri, tetapi tanpa Referensi ke Kanon Eusebius. Tidak ada pembagian menurut ( pasal-pasal ), tetapi τιτλοι ( judul-judul nas ) ditulis pada bagian atas setiap halaman, kadang kala juga di bagian bawah.
+Tanda-tanda pernafasan (rough (kasar) maupun halus) dan tanda aksen (lihat misalnya tanda diakritik Yunani) diberikan penuh dan biasanya benar.
+Teks ini dibagi menurut "Pembagian Ammonius", dengan nomor-nomor bagian yang lazim, ditulis di marjin sebelah kiri, tetapi tanpa Referensi ke Kanon Eusebius. Tidak ada pembagian menurut (pasal-pasal), tetapi τιτλοι (judul-judul nas) ditulis pada bagian atas setiap halaman, kadang kala juga di bagian bawah.
 ## Varian tekstual (dibandingkan dengan Textus Receptus)
 Kata-kata sebelum tanda kurung adalah bacaan dari Textus Receptus ("teks yang diterima"; received text yang digunakan di Barat dari abad ke-16 sampai akhir abad ke-19), kata-kata setelah kurung adalah yang dimuat dalam codex ini.
 Matius 9:1 εμβας ] εμβας ο Ιησους (bacaan unik)
@@ -105,14 +105,14 @@ Yohanes 10:8 ηλθον προ εμου ] ηλθον
 H. Deane, seorang paleografer, pada tahun 1876 memberikan abad ke-8 sebagai tarikh pembuatan manuskrip ini, Tischendorf dan Gregory memberi abad ke-9; Doedes dan Tregelles pada abad ke-10.
 Codex Boreelianus dinamakan Johann Boreel (1577–1629), Duta Besar Belanda di Istana raja James I dari Inggris. Tidak ada catatan bagaimana Boreel mendapatkan codex itu, tetapi umumnya diyakini bahwa ia membawanya ke Belanda dari salah satu perjalanannya ke Timur Tengah. Hubungan dengan Boreel ini diindikasikan oleh Wettstein, yang diberi kolasi sebagian kodeks ini pada tahun 1730. Kolasi ini dibuat oleh Izaak Verburg, rektor "Amsterdam gymnasium", dan memuat teks dari Matius 7:2 sampai Lukas 11. Wettstein menambahkan bahwa ia tidak tahu dimana lokasi naskah tersebut saat itu.
 Wettstein memberi kodeks ini kode siglum F,
-Setelah Johann Boreel meninggal pada tahun 1629, codex itu sendiri berada di tangan kolektor pribadi. Perpustakaan Boreel dijual pada tahun 1632, tetapi naskah itu mungkin tidak termasuk barang yang dijual. Bisa jadi naskah tersebut tetap menjadi milik keluarga Boreel, misalnya, di tangan adik laki-lakinya, teolog Adam Boreel (1602–54). Pada folio 168 recto codex ini tertulis monogram NLB dengan tanggal "9 Februari 1756". Pada halaman 40 recto dan 40 verso didapati catatan dalam bahasa Belanda, tetapi hampir tidak terbaca. Pendapat yang sama diberikan oleh pakar Alkitab, Frederic G. Kenyon, yang menganggap teks codex ini memiliki "secara komparatif sedikit otoritas". Meskipun demikian, codex ini terus dikutip dalam edisi-edisi kritis Novum Testamentum Graece . Edisi Nestle-Aland mengutip codex ini dari ayat pertamanya – yaitu Matius 9:1 – dalam aparatus kritikal.
+Setelah Johann Boreel meninggal pada tahun 1629, codex itu sendiri berada di tangan kolektor pribadi. Perpustakaan Boreel dijual pada tahun 1632, tetapi naskah itu mungkin tidak termasuk barang yang dijual. Bisa jadi naskah tersebut tetap menjadi milik keluarga Boreel, misalnya, di tangan adik laki-lakinya, teolog Adam Boreel (1602–54). Pada folio 168 recto codex ini tertulis monogram NLB dengan tanggal "9 Februari 1756". Pada halaman 40 recto dan 40 verso didapati catatan dalam bahasa Belanda, tetapi hampir tidak terbaca. Pendapat yang sama diberikan oleh pakar Alkitab, Frederic G. Kenyon, yang menganggap teks codex ini memiliki "secara komparatif sedikit otoritas". Meskipun demikian, codex ini terus dikutip dalam edisi-edisi kritis Novum Testamentum Graece. Edisi Nestle-Aland mengutip codex ini dari ayat pertamanya – yaitu Matius 9:1 – dalam aparatus kritikal.
 Sejak tahun 1830, codex ini ditempatkan di perpustakaan Utrecht University (Ms. 1).
 ## Foto
 ## Pustaka tambahan
 ## Foto
 - Codex Boreelianus at the Digital Special Collections of the Utrecht University
 ## Artikel mengenai Codex Boreelianus
-- The Codex Boreelianus : Description and History of the Manuscript, by Bart Jaski of the Utrecht University
+- The Codex Boreelianus: Description and History of the Manuscript, by Bart Jaski of the Utrecht University
 - Codex Boreelianus Rheno-Trajectinus (F 09). A Fresh Look after 160 Years
 - Codex Boreelianus Revisited
 

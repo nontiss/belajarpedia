@@ -2,7 +2,7 @@
 title: Squidoo
 category: Situs web
 summary: Squidoo adalah sebuah Situs web komunitas yang memberikan izin kepada para penggunanya untuk membuat halaman yang biasa disebut oleh para penggunanya sebagai lensa, semua penggunanya diberikan izin bebas untuk membuat berbagai tema pada len
-tags: situs web, squidoo
+tags: squidoo
 ---
 
 Squidoo adalah sebuah Situs web komunitas yang memberikan izin kepada para penggunanya untuk membuat halaman yang biasa disebut oleh para penggunanya sebagai lensa, semua penggunanya diberikan izin bebas untuk membuat berbagai tema pada lensa, dan memperbolehkan para penggunanya membuat lensa sebanyak sesuka pengguna tersebut.

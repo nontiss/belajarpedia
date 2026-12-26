@@ -2,7 +2,7 @@
 title: Sungai Liat, Bangka
 category: Ibu kota kabupaten di Kepulauan Bangka Belitung
 summary: Sungailiat adalah ibu kota Kabupaten Bangka yang sekaligus menjadi pusat pemerintahan dan perekonomian dari Kabupaten Bangka.
-tags: ibu kota kabupaten di kepulauan bangka belitung, pendirian tahun 1766, sungai, bangka
+tags: pendirian tahun 1766, sungai, bangka
 ---
 
 Sungailiat adalah ibu kota Kabupaten Bangka yang sekaligus menjadi pusat pemerintahan dan perekonomian dari Kabupaten Bangka. Sungailiat juga merupakan sebuah wilayah kecamatan di Kabupaten Bangka, provinsi Kepulauan Bangka Belitung, Indonesia. Kota ini adalah kota terbesar kedua di Pulau Bangka setelah Kota Pangkalpinang.
@@ -14,7 +14,7 @@ Berdasarkan data Kementerian Dalam Negeri tahun 2024, adapun persentasi penduduk
 ## Pendidikan
 Untuk pendidikan Sungailiat mempunyai banyak sekolah dari sekolah negeri sampai sekolah swasta. Berdasarkan data Kementerian Pendidikan dan Kebudayaan, ada 127 sekolah di Sungai Liat, dari ringkat TK hingga SMA. Contoh sekolah negeri di kota ini antara lain adalah SDN 1 Sungailiat, SDN 10 Sungailiat, SDN 15 Sungailiat, SDN 25 Sungailiat, SMPN 1 Sungailiat dan SMPN 2 Sungailiat, SMAN 1 Sungailiat dan SMK N 1 Sungailiat. Sementara contoh sekolah swasta adalah SD-SMP-SMA Setia Budi Sungailiat.
 ## Ekonomi
-Mata pencaharian penduduk di kecamatan Sungailiat adalah petani, Tambang timah (tambang inkonvensional ) (TI) pedagang, buruh bangunan, PNS, pegawai Swasta, nelayan, dll.
+Mata pencaharian penduduk di kecamatan Sungailiat adalah petani, Tambang timah (tambang inkonvensional) (TI) pedagang, buruh bangunan, PNS, pegawai Swasta, nelayan, dll.
 ## Pembagian administratif
 Pusat kota Sungailiat terletak di Kelurahan Sungailiat yang ditandai dengan adanya ruko, pasar dan tempat usaha. Pusat kota Sungailiat berada di sekitar Jalan S. Parman, Jalan Muhidin, Taman Kota dan Pasar Sungailiat. Sedangkan kantor-kantor pemerintahan daerah berada di Jalan A. Yani, Kelurahan Bukit Betung. Jalan Jenderal Sudirman merupakan jalan utama terpanjang di Sungailiat yang memanjang dari utara ke selatan hingga berakhir di persimpangan dengan Jalan Sungailiat-Pangkalpinang, jalan utama yang menghubungkan kota ini dengan Pangkalpinang.
 Sungaliat terdiri dari 12 Kelurahan dan 1 Desa yaitu: Sungailiat merupakan salah satu kota kecil terbersih di Indonesia.

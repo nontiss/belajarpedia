@@ -2,7 +2,7 @@
 title: Geography of the Cayman Islands
 category: Geography of the Cayman Islands
 summary: The Cayman Islands are a British dependency and island country. It is a three-island archipelago in the Caribbean Sea, consisting of Grand Cayman, Cayman Brac, and Little Cayman.
-tags: geography of the cayman islands, geography, cayman, islands
+tags: geography, cayman, islands
 ---
 
 The Cayman Islands are a British dependency and island country. It is a three-island archipelago in the Caribbean Sea, consisting of Grand Cayman, Cayman Brac, and Little Cayman. Georgetown, the capital of the Cayman Islands is south of Havana, Cuba, and northwest of Kingston, Jamaica, northeast of Costa Rica, north of Panama and are between Cuba and Central America. Georgetown's geographic coordinates are 19.300° north, 81.383° west.

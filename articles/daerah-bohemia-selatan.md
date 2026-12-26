@@ -1,12 +1,12 @@
 ---
 title: Daerah Bohemia Selatan
 category: Daerah di Ceko
-summary: Daerah Bohemia Selatan ( ) adalah unit administratif ( kraj ) dari Ceko, terletak sebagian besar di bagian selatan wilayah historisnya Bohemia, dengan sebagian kecil di barat daya Moravia.
-tags: daerah di ceko, daerah bohemia selatan, daerah, bohemia, selatan
+summary: Daerah Bohemia Selatan adalah unit administratif (kraj) dari Ceko, terletak sebagian besar di bagian selatan wilayah historisnya Bohemia, dengan sebagian kecil di barat daya Moravia.
+tags: daerah bohemia selatan, daerah, bohemia, selatan
 ---
 
-Daerah Bohemia Selatan ( ) adalah unit administratif ( kraj ) dari Ceko, terletak sebagian besar di bagian selatan wilayah historisnya Bohemia, dengan sebagian kecil di barat daya Moravia. Bagian barat Daerah Bohemia Selatan adalah bekas Prácheňsko, daerah kuno yang luas dengan ciri khas dengan ibu kotanya, Písek. Pada tahun 2011, terdapat 624 munisipalitas di daerah ini, 54 di antaranya berstatus kota.
-Daerah ini berbatasan (dari barat searah jarum jam) dengan daerah Plzeň, Bohemia Tengah, Vysočina dan Moravia Selatan. Di sebelah selatan, berbatasan dengan Austria (Austria Hilir dan Austria Hulu) dan Jerman (Bavaria). Hingga tanggal 30 Mei 2001, daerah ini dinamai atau , sesuai dengan nama ibu kotanya, České Budějovice.
+Daerah Bohemia Selatan adalah unit administratif (kraj) dari Ceko, terletak sebagian besar di bagian selatan wilayah historisnya Bohemia, dengan sebagian kecil di barat daya Moravia. Bagian barat Daerah Bohemia Selatan adalah bekas Prácheňsko, daerah kuno yang luas dengan ciri khas dengan ibu kotanya, Písek. Pada tahun 2011, terdapat 624 munisipalitas di daerah ini, 54 di antaranya berstatus kota.
+Daerah ini berbatasan (dari barat searah jarum jam) dengan daerah Plzeň, Bohemia Tengah, Vysočina dan Moravia Selatan. Di sebelah selatan, berbatasan dengan Austria (Austria Hilir dan Austria Hulu) dan Jerman (Bavaria). Hingga tanggal 30 Mei 2001, daerah ini dinamai atau, sesuai dengan nama ibu kotanya, České Budějovice.
 Karena letak geografis dan lingkungan alamnya, daerah ini termasuk ke dalam pemukiman pertama yang muncul di masa lampau. Selama berabad-abad terakhir, Daerah Bohemia Selatan telah dikenal dengan budi daya kolam ikan dan kehutanan. Daerah ini telah diindustrialisasi sejak awal abad kedua puluh. Sekarang, daerah ini menjadi daerah tujuan wisata karena kekayaan alam dan sejarahnya, dan industri yang tumbuh paling cepat adalah industri perjalanan.
 ## Sejarah
 Pada tanggal 1 Mei 1939 Reichsgau Oberdonau didirikan oleh Nazi sesuai dengan hukum Ostmark tanggal 14 April 1939 di wilayah Austria Hulu setelah Anschluss (aneksasi Austria) pada musim gugur tahun 1938. Ini mencakup distrik-distrik di Bohemia Selatan (Kaplitz dan Krumau) yang telah lama dihuni oleh orang Jerman. Hal ini berubah setelah Perang Dunia Kedua dan penduduk berbahasa Jerman yang telah tinggal di daerah ini sejak Abad Pertengahan diusir. Hingga tahun 2001 Daerah Bohemia Selatan disebut " Budějovický kraj ".

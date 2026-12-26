@@ -1,11 +1,11 @@
 ---
 title: Taufiequrachman Ruki
 category: Ketua Komisi Pemberantasan Korupsi
-summary: Komisaris Jenderal Polisi (Purn.) Drs. Taufiequrachman Ruki, S.H. ( ) adalah politikus, mantan polisi, dan anggota DPR RI.
-tags: ketua komisi pemberantasan korupsi, tokoh polri, alumni universitas 17 agustus 1945, taufiequrachman
+summary: Komisaris Jenderal Polisi (Purn.) Drs. Taufiequrachman Ruki, S.H. adalah politikus, mantan polisi, dan anggota DPR RI.
+tags: tokoh polri, alumni universitas 17 agustus 1945, taufiequrachman
 ---
 
-Komisaris Jenderal Polisi (Purn.) Drs. Taufiequrachman Ruki, S.H. ( ) adalah politikus, mantan polisi, dan anggota DPR RI. Lulusan terbaik Akademi Kepolisian 1971 ini terpilih menjadi Ketua Komisi Pemberantasan Korupsi (KPK) Indonesia pada tanggal 16 Desember 2003 hingga digantikan oleh Antasari Azhar pada tahun 2007. Pada tanggal 18 Februari 2015, Presiden Joko Widodo mengumumkan penunjukan Taufiequrachman Ruki sebagai Pelaksana Tugas Ketua KPK menggantikan Abraham Samad yang diberhentikan sementara.
+Komisaris Jenderal Polisi (Purn.) Drs. Taufiequrachman Ruki, S.H. adalah politikus, mantan polisi, dan anggota DPR RI. Lulusan terbaik Akademi Kepolisian 1971 ini terpilih menjadi Ketua Komisi Pemberantasan Korupsi (KPK) Indonesia pada tanggal 16 Desember 2003 hingga digantikan oleh Antasari Azhar pada tahun 2007. Pada tanggal 18 Februari 2015, Presiden Joko Widodo mengumumkan penunjukan Taufiequrachman Ruki sebagai Pelaksana Tugas Ketua KPK menggantikan Abraham Samad yang diberhentikan sementara.
 ## Riwayat Hidup
 ## Pendidikan
 Taufiequrrachman Ruki adalah lulusan terbaik Akademi kepolisian (Akpol) 1971. Ketika di PTIK ia juga lulus dengan peringkat 4 terbaik. Ia meraih sarjana hukum (S1) dari Fakultas Hukum Universitas 17 Agustus 1945 Jakarta, tahun 1987.

@@ -1,11 +1,11 @@
 ---
 title: Keynesianisme
 category: Ekonomi Keynesianisme
-summary: Keynesianisme , atau ekonomi ala Keynes atau Teori Keynes , adalah suatu teori ekonomi peranan penting.
-tags: ekonomi keynesianisme, keynesianisme
+summary: Keynesianisme, atau ekonomi ala Keynes atau Teori Keynes, adalah suatu teori ekonomi peranan penting.
+tags: keynesianisme
 ---
 
-Keynesianisme , atau ekonomi ala Keynes atau Teori Keynes , adalah suatu teori ekonomi peranan penting. Kebangkitan ekonomi Keynesianisme menandai berakhirnya ekonomi laissez-faire , suatu teori ekonomi yang berdasarkan pada keyakinan bahwa pasar dan sektor swasta dapat berjalan sendiri tanpa campur tangan negara.
+Keynesianisme, atau ekonomi ala Keynes atau Teori Keynes, adalah suatu teori ekonomi peranan penting. Kebangkitan ekonomi Keynesianisme menandai berakhirnya ekonomi laissez-faire, suatu teori ekonomi yang berdasarkan pada keyakinan bahwa pasar dan sektor swasta dapat berjalan sendiri tanpa campur tangan negara.
 Teori ini menyatakan bahwa kecenderungan ekonomi makro dapat memengaruhi perilaku individu ekonomi mikro. Berbeda dengan teori ekonom klasik yang menyatakan bahwa proses ekonomi didasari oleh pengembangan keluaran potensial, Keynes menekankan pentingnya permintaan agregat sebagai faktor utama penggerak perekonomian, terutama dalam perekonomian yang sedang lesu. Ia berpendapat bahwa kebijakan pemerintah dapat digunakan untuk meningkatkan permintaan pada level makro, untuk mengurangi pengangguran dan deflasi. Jika pemerintah meningkatkan pengeluarannya, uang yang beredar di masyarakat akan bertambah sehingga masyarakat akan terdorong untuk berbelanja dan meningkatkan permintaannya sehingga permintaan agregat bertambah. Selain itu, tabungan juga akan meningkat sehingga dapat digunakan sebagai modal investasi, dan kondisi perekonomian akan kembali ke tingkat normal.
 Kesimpulan utama dari teori ini adalah bahwa tidak ada kecenderungan otomatis untuk menggerakan keluaran dan lapangan pekerjaan ke kondisi lapangan kerja penuh. Kesimpulan ini bertentangan dengan prinsip ekonomi klasik seperti sisi pasokan ekonomi yang menganjurkan untuk tidak menambah peredaran uang di masyarakat untuk menjaga harga keseimbangan di harga yang ideal.
 ## Pemikiran awal

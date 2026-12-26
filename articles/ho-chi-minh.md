@@ -1,14 +1,14 @@
 ---
 title: Ho Chi Minh
 category: Perang Vietnam
-summary: Hồ Chí Minh (lahir Nguyễn Sinh Cung ; ), atau dikenal sebagai Paman Ho ( ), adalah seorang revolusioner dan politikus komunis Vietnam.
-tags: perang vietnam, pemimpin perang dingin, presiden vietnam
+summary: Hồ Chí Minh (lahir Nguyễn Sinh Cung), atau dikenal sebagai Paman Ho, adalah seorang revolusioner dan politikus komunis Vietnam.
+tags: pemimpin perang dingin, presiden vietnam
 ---
 
-Hồ Chí Minh (lahir Nguyễn Sinh Cung ; ), atau dikenal sebagai Paman Ho ( ), adalah seorang revolusioner dan politikus komunis Vietnam. Ia menjabat sebagai Perdana Menteri Republik Demokratik Vietnam dari tahun 1945 hingga 1955, dan sebagai Presiden dari tahun 1945 hingga kematiannya pada tahun 1969. Secara ideologis ia adalah seorang penganut Marxisme–Leninisme, ia adalah Ketua Partai Pekerja Vietnam, pendahulu Partai Komunis Vietnam saat ini.
+Hồ Chí Minh (lahir Nguyễn Sinh Cung), atau dikenal sebagai Paman Ho, adalah seorang revolusioner dan politikus komunis Vietnam. Ia menjabat sebagai Perdana Menteri Republik Demokratik Vietnam dari tahun 1945 hingga 1955, dan sebagai Presiden dari tahun 1945 hingga kematiannya pada tahun 1969. Secara ideologis ia adalah seorang penganut Marxisme–Leninisme, ia adalah Ketua Partai Pekerja Vietnam, pendahulu Partai Komunis Vietnam saat ini.
 ## Kehidupan pribadi
 Ho Chi Minh dilahirkan pada 19 Mei 1890 di Hoàng Trù dengan nama asli Nguyễn Sinh Cung, kemudian berganti nama menjadi Ho Chi Minh yang berarti "Dia yang menerangi". Ayahnya bekerja di kekaisaran, tetapi dipecat karena mengkritik kolonial Prancis yang ketika itu tengah menjajah Vietnam (yang pada masa itu dikenal sebagai Indochina Prancis). Sementara itu, ibunya meninggal pada 1901, setelah melahirkan anak keempat yang hanya bertahan hidup selama satu tahun.
-Setelah menyelesaikan pendidikan dasar di sekolah setempat tahun 1907, Ho dan saudara lelakinya pergi ke kota Hué untuk belajar di Franco-Vietnamese Academy . Namun, tiga tahun kemudian, sebelum pendidikannya usai, Ho meninggalkan tempat tersebut dan bekerja sebagai guru sekolah di kota Phan Thiết.
+Setelah menyelesaikan pendidikan dasar di sekolah setempat tahun 1907, Ho dan saudara lelakinya pergi ke kota Hué untuk belajar di Franco-Vietnamese Academy. Namun, tiga tahun kemudian, sebelum pendidikannya usai, Ho meninggalkan tempat tersebut dan bekerja sebagai guru sekolah di kota Phan Thiết.
 Pada tahun 1919, Ho menulis sebuah petisi yang menuntut diakhirinya ekploitasi koloni Prancis terhadap Vietnam. Petisi tersebut disampaikan dalam Versailles Peace Conference yang diselenggarakan di akhir Perang Dunia I. Walaupun petisi tersebut tidak diakui secara resmi, usaha Ho tersebut diketahui secara luas di Vietnam. Selain itu, sumber lain juga menyebutkan bahwa Ho berhubungan dengan beberapa wanita, yaitu Nguyen Thi Minh Khai (pemimpin Partai Komunis Indochina), Mao Tu Man (kolega Mao Zedong), dan beberapa wanita lainnya.
 ## Peran Ho Chi Minh di Dunia Politik
 Pidato pertama Ho Chi Minh berbicara mengenai perlawanan terhadap imperialisme yang melakukan tindak kekerasan di Vietnam. Pidato yang disampaikan pada tahun 1920 di sebuah kongres Partai Sosialis Prancis tersebut bermksud mengajak partai mendukung para penduduk lokal Vietnam yang tertindas. Ho kemudian menjadi salah satu pendiri Partai Komunis Prancis karena dia merasa kaum sosialis menghindari isu kolonialisme, sedangkan kaum komunis bersedia mempromosikan kebebasan nasional.

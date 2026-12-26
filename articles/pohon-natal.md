@@ -2,7 +2,7 @@
 title: Pohon Natal
 category: Tradisi Natal
 summary: Pohon Natal adalah pohon hiasan yang biasa digunakan sebagai hiasan pada hari Natal. Pohon Natal yang umumnya digunakan berupa tumbuhan malar hijau konifer seperti separ, tusam, dan cemara perak.
-tags: tradisi natal, pohon, pohon natal, natal
+tags: pohon, pohon natal, natal
 ---
 
 Pohon Natal adalah pohon hiasan yang biasa digunakan sebagai hiasan pada hari Natal. Pohon Natal yang umumnya digunakan berupa tumbuhan malar hijau konifer seperti separ, tusam, dan cemara perak. Pohon yang digunakan dapat berupa pohon alami maupun pohon buatan ataupun miniatur dari wujud asli pohon.

@@ -1,11 +1,11 @@
 ---
 title: Fadjroel Rachman
 category: Aktivis Indonesia
-summary: Dr. Mochammad Fadjroel Rachman , S.E., M.H. ( ) adalah seorang akademisi Indonesia yang menjabat sebagai Duta Besar Indonesia untuk Kazakhstan merangkap Tajikistan sejak 25 Oktober 2021. Ia juga Komisaris Waskita Karya.
-tags: aktivis indonesia, alumni universitas indonesia, alumni institut teknologi bandung, fadjroel, rachman
+summary: Dr. Mochammad Fadjroel Rachman, S.E., M.H. adalah seorang akademisi Indonesia yang menjabat sebagai Duta Besar Indonesia untuk Kazakhstan merangkap Tajikistan sejak 25 Oktober 2021. Ia juga Komisaris Waskita Karya.
+tags: alumni universitas indonesia, alumni institut teknologi bandung, fadjroel, rachman
 ---
 
-Dr. Mochammad Fadjroel Rachman , S.E., M.H. ( ) adalah seorang akademisi Indonesia yang menjabat sebagai Duta Besar Indonesia untuk Kazakhstan merangkap Tajikistan sejak 25 Oktober 2021. Ia juga Komisaris Waskita Karya.
+Dr. Mochammad Fadjroel Rachman, S.E., M.H. adalah seorang akademisi Indonesia yang menjabat sebagai Duta Besar Indonesia untuk Kazakhstan merangkap Tajikistan sejak 25 Oktober 2021. Ia juga Komisaris Waskita Karya.
 Fadjroel menjadi tim sukses Jokowi sejak pemilihan presiden 2014. Pada tahun 2015-2020, ia menjadi Komisaris Utama Adhi Karya Setelah itu, Jokowi mengangkatnya sebagai Staf Khusus Presiden Bidang Komunikasi sekaligus juru bicara Presiden pada Kabinet Indonesia Maju (2019-2024).
 Sebelumnya, Fadjroel dikenal sebagai pengamat politik. Ia juga aktivis mahasiswa tahun 1980 hingga 1998.
 ## Riwayat hidup

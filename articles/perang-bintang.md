@@ -2,10 +2,10 @@
 title: Perang Bintang
 category: Perang Bintang
 summary: Perang Bintang adalah festival sepak bola tahunan di Indonesia, yang biasanya diselenggarakan di pertengahan (jeda) musim kompetisi di Liga Indonesia (Divisi Utama - sebelum 2008 dan Liga Super Indonesia - setelah 2008).
-tags: perang bintang, kompetisi sepak bola di indonesia, perang, bintang
+tags: kompetisi sepak bola di indonesia, perang, bintang
 ---
 
-Perang Bintang adalah festival sepak bola tahunan di Indonesia, yang biasanya diselenggarakan di pertengahan (jeda) musim kompetisi di Liga Indonesia (Divisi Utama - sebelum 2008 dan Liga Super Indonesia - setelah 2008). Sejak tahun 1994 (semenjak liga sepak bola profesional pertama kali digulirkan), sudah terselenggara 3 kali, yaitu pada tahun 1994, 1995 dan 2006. Pada ketiga pertandingan ini, format pertandingan yang digunakan adalah all-star , yang mempertemukan pemain-pemain favorit pilihan masyarakat. Akan tetapi pada edisi Perang Bintang 2010, yang akan diselenggarakan pada akhir musim kompetisi Liga Super Indonesia 2009-10, format pemilihannya berbeda.
+Perang Bintang adalah festival sepak bola tahunan di Indonesia, yang biasanya diselenggarakan di pertengahan (jeda) musim kompetisi di Liga Indonesia (Divisi Utama - sebelum 2008 dan Liga Super Indonesia - setelah 2008). Sejak tahun 1994 (semenjak liga sepak bola profesional pertama kali digulirkan), sudah terselenggara 3 kali, yaitu pada tahun 1994, 1995 dan 2006. Pada ketiga pertandingan ini, format pertandingan yang digunakan adalah all-star, yang mempertemukan pemain-pemain favorit pilihan masyarakat. Akan tetapi pada edisi Perang Bintang 2010, yang akan diselenggarakan pada akhir musim kompetisi Liga Super Indonesia 2009-10, format pemilihannya berbeda.
 Biasanya dalam festival ini, pemain terbaik, pencetak gol terbanyak dan berbagai macam penghargaan lainnya akan diberikan secara resmi oleh PSSI.
 Tahun 2014 edisi perang bintand ditiadakan dan digantikan dengan turnamen INTER ISLAND CUP (IIC)
 ## Perang Bintang 1994
@@ -14,13 +14,13 @@ Perang Bintang 1994 diadakan di Stadion Utama Gelora Bung Karno, Jakarta, pada h
 Perang Bintang 1995 diadakan di Stadion Gelora 10 November Surabaya, Jawa Timur pada hari Minggu, tanggal 17 April 1996. Hasil Pertandingan: Bintang barat vs Bintang Timur 3-3.
 ## Perang Bintang 2006
 Perang Bintang 2006 diadakan di Stadion Jatidiri Semarang, Jawa Tengah pada hari Rabu, tanggal 5 April 2006. Hasil Pertandingan: Bintang barat vs Bintang Timur 3-0. Gol dicetak oleh MVP Zah Rahan, Emmanuel De porras dan sundulan Fleitas
-Susunan Pemain :
-Wilayah Barat :
-kiper ; Kosin Hatairattanakool l (PERSIB), Hendro Kartiko, (Persija), belakang : Mahyadi Panggabean (PSMS), Hamka Hamzah (PERSIJA), Charis Yulianto (Persib), Firmansyah, Jaime Antonio Sandoval, tengah ; Maman Abdurachman (PSIS), Firman Utina, Harry Salisburry (PSIS), I Putu Gede, Zah Rahan (PERSEKABPAS), Ismed Sofyan (PERSIJA), depan ; Agus Indra Kurniawan (Persija), Emmanuel de Porras (PSIS), Alcidio Fleitas (PSMS), Radouane Barkoui (PERSIB), Saktiawan Sinaga (PSMS)
+Susunan Pemain:
+Wilayah Barat:
+kiper; Kosin Hatairattanakool l (PERSIB), Hendro Kartiko, (Persija), belakang: Mahyadi Panggabean (PSMS), Hamka Hamzah (PERSIJA), Charis Yulianto (Persib), Firmansyah, Jaime Antonio Sandoval, tengah; Maman Abdurachman (PSIS), Firman Utina, Harry Salisburry (PSIS), I Putu Gede, Zah Rahan (PERSEKABPAS), Ismed Sofyan (PERSIJA), depan; Agus Indra Kurniawan (Persija), Emmanuel de Porras (PSIS), Alcidio Fleitas (PSMS), Radouane Barkoui (PERSIB), Saktiawan Sinaga (PSMS)
 Wilayah Timur:
-kiper : Samsidar (PSM), Jendri Pitoy (Persipura) belakang : Ricardo Salampessy (PERSIPURA), Maulylessy, Leonardo Guiterez, Widi Santoso, Zaenal Arifin (Persib) tengah ; Syamsul Chaerudin (PSM), Ronald Fagundez (Persik), Lorenzo Cabanas (Persiba), Asea Atioga Romatic, Jorge Toledo, depan ; Haryanto, Taufik, Rahmat Rivai (Persiter)
+kiper: Samsidar (PSM), Jendri Pitoy (Persipura) belakang: Ricardo Salampessy (PERSIPURA), Maulylessy, Leonardo Guiterez, Widi Santoso, Zaenal Arifin (Persib) tengah; Syamsul Chaerudin (PSM), Ronald Fagundez (Persik), Lorenzo Cabanas (Persiba), Asea Atioga Romatic, Jorge Toledo, depan; Haryanto, Taufik, Rahmat Rivai (Persiter)
 ## Perang Bintang 2010
-Perang Bintang 2010 diadakan di Stadion Kanjuruhan, Kepanjen, Malang, Kabupaten Malang, di mana sebelumnya direncanakan untuk digelar di Stadion Utama Gelora Bung Karno, Jakarta pada hari Minggu, tanggal 6 Juni 2010. Pertandingan ini mempertemukan Arema Indonesia, juara LSI musim itu dengan Tim All-Star , yakni gabungan 22 pemain yang bermain di LSI. Pertandingan dipimpin oleh Oki Dwi Putra Senjaya, dan berakhir dengan skor 4 – 5 untuk kemenangan Tim All-Star .
+Perang Bintang 2010 diadakan di Stadion Kanjuruhan, Kepanjen, Malang, Kabupaten Malang, di mana sebelumnya direncanakan untuk digelar di Stadion Utama Gelora Bung Karno, Jakarta pada hari Minggu, tanggal 6 Juni 2010. Pertandingan ini mempertemukan Arema Indonesia, juara LSI musim itu dengan Tim All-Star, yakni gabungan 22 pemain yang bermain di LSI. Pertandingan dipimpin oleh Oki Dwi Putra Senjaya, dan berakhir dengan skor 4 – 5 untuk kemenangan Tim All-Star.
 Susunan pemain ALL STAR ISL:
 - Penjaga Gawang: M. Haris Maulana (Persib) Ferry Rotinsulu (Sriwijaya FC)
 - Belakang: Edi Sibung (PSPS) Nova Arianto (Persib) M. Roby (Persisam) Ricardo Salampessy (Persipura) Maman Abdurrahman (Persib)
@@ -29,7 +29,7 @@ Susunan pemain ALL STAR ISL:
 - Pelatih: Jacksen F Tiago (Persipura)
 Pada akhir pertandingan diberikan trofi penghargaan kepada Top Scorer Liga Super Indonesia 2009-2010, Aldo Baretto Miranda (Bontang FC) dengan 19 gol dan Pemain Terbaik Liga Super Indonesia 2009-2010, kepada Kurnia Meiga Hermansyah (Arema Indonesia).
 ## Perang Bintang 2011
-Perang Bintang 2011 diadakan di Stadion Mandala, Kota Jayapura. Pertandingan ini mempertemukan Persipura Jayapura, juara LSI musim 2010 - 2011 dengan Tim All-Star , yakni gabungan 18 pemain yang bermain di LSI. Pertandingan berakhir dengan skor 2-1 untuk kemenangan tim Persipura Jayapura. Pada akhir pertandingan diberikan trofi penghargaan Pemain Terbaik dan Top Scorer Liga Super Indonesia 2010-2011, kedua penghargaan diberikan kepada Boaz Salossa.
+Perang Bintang 2011 diadakan di Stadion Mandala, Kota Jayapura. Pertandingan ini mempertemukan Persipura Jayapura, juara LSI musim 2010 - 2011 dengan Tim All-Star, yakni gabungan 18 pemain yang bermain di LSI. Pertandingan berakhir dengan skor 2-1 untuk kemenangan tim Persipura Jayapura. Pada akhir pertandingan diberikan trofi penghargaan Pemain Terbaik dan Top Scorer Liga Super Indonesia 2010-2011, kedua penghargaan diberikan kepada Boaz Salossa.
 Berikut daftar pemain-pemain yang terpilih lewat polling sms dari para pecinta sepak bola Indonesia:
 - Kiper: Kurnia Mega (Arema Cronus), Ferry Rotinsulu (Sriwijaya FC)
 - Belakang: Claudiano Alves (Sriwijaya FC), Edi Hafid Murtado (Pelita Jaya), M.Roby (Persisam Samarinda), Gunawan Dwi Cahyo (Sriwijaya FC), David Pagbe (Semen Padang), Purwaka Yudi (Arema FC)

@@ -2,7 +2,7 @@
 title: Voyager 2
 category: Wahana antariksa nirawak
 summary: Voyager 2 adalah wahana antariksa nirawak yang diluncurkan oleh NASA pada 20 Agustus 1977, untuk mempelajari planet-planet luar dan medium antarbintang di luar heliosfer Matahari.
-tags: wahana antariksa nirawak, wahana antariksa yang diluncurkan tahun 1977, penerbangan antariksa dalam tahun 1977, voyager
+tags: wahana antariksa yang diluncurkan tahun 1977, penerbangan antariksa dalam tahun 1977, voyager
 ---
 
 Voyager 2 adalah wahana antariksa nirawak yang diluncurkan oleh NASA pada 20 Agustus 1977, untuk mempelajari planet-planet luar dan medium antarbintang di luar heliosfer Matahari. Sebagai bagian dari program Voyager, wahana ini diluncurkan 16 hari sebelum kembarannya, Voyager 1, dengan lintasan yang membutuhkan waktu lebih lama untuk mencapai planet gas raksasa Jupiter dan Saturnus, tetapi memungkinkan pertemuan lebih lanjut dengan planet es raksasa Uranus dan Neptunus. Voyager 2 tetap menjadi satu-satunya wahana antariksa yang mengunjungi salah satu dari kedua planet es raksasa tersebut, dan merupakan wahana antariksa ketiga dari lima wahana antariksa yang berhasil mencapai kecepatan lepas dari Matahari, yang memungkinkan wahana tersebut meninggalkan Tata Surya.

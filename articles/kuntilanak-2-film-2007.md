@@ -2,7 +2,7 @@
 title: Kuntilanak 2 (film 2007)
 category: Film Indonesia tahun 2007
 summary: Kuntilanak 2 adalah film horor Indonesia yang dirilis pada tahun 2007. Film ini merupakan lanjutan langsung dari Kuntilanak (2006) dan kembali disutradarai oleh Rizal Mantovani.
-tags: film indonesia tahun 2007, film berbahasa indonesia, film horor, kuntilanak
+tags: film berbahasa indonesia, film horor, kuntilanak
 ---
 
 Kuntilanak 2 adalah film horor Indonesia yang dirilis pada tahun 2007. Film ini merupakan lanjutan langsung dari Kuntilanak (2006) dan kembali disutradarai oleh Rizal Mantovani. Julie Estelle kembali memerankan tokoh utama, Samantha, didampingi oleh Evan Sanders dan Ibnu Jamil yang turut mengambil peran penting dalam cerita. Film ini memiliki kelanjutan berjudul Kuntilanak 3, yang dirilis pada tahun 2008 sebagai penutup trilogi.

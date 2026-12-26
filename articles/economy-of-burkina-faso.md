@@ -2,7 +2,7 @@
 title: Economy of Burkina Faso
 category: Economy of Burkina Faso
 summary: Burkina Faso has a developing, low-income economy. It is based primarily on subsistence farming and livestock raising.
-tags: economy of burkina faso, world trade organization member economies, african union member economies, economy, burkina
+tags: world trade organization member economies, african union member economies, economy, burkina
 ---
 
 Burkina Faso has a developing, low-income economy. It is based primarily on subsistence farming and livestock raising. Burkina Faso has a low average income level, with GDP per capita estimated at $3,000 (PPP) and $1,100 (nominal) in the mid-2020s. More than 80% of the population relies on subsistence agriculture with only a small fraction directly involved in industry and services. Highly variable rainfall, poor soils, lack of adequate communications and other infrastructure, a low literacy rate, and a stagnant economy are all longstanding problems of this landlocked country. The export economy also remained subject to fluctuations in world prices.
@@ -41,7 +41,7 @@ The agricultural economy remains highly vulnerable to fluctuations in rainfall. 
 A 2018 report by the African Development Bank Group discussed a macroeconomic evolution: "higher investment and continued spending on social services and security that will add to the budget deficit". This group's prediction for 2018 indicated that the budget deficit would be reduced to 4.8% of GDP in 2018 and to 2.9% in 2019. Public debt associated with the National Economic and Social Development Plan was estimated at 36.9% of GDP in 2017.
 ## External trade
 Industry, still in an embryonic stage, is located primarily in Bobo-Dioulasso, Ouagadougou, Banfora, and Koudougou. Manufacturing is limited to food processing, textiles, and other import substitution heavily protected by tariffs. Some factories are privately owned, and others are set to be privatized. Burkina Faso's exploitable natural resources are limited, although a manganese ore deposit is located in the remote northeast. Gold mining has increased greatly since the mid-1980s and, along with cotton, is a leading export money earner. However, both gold and cotton are listed as goods produced mostly by child labor and forced labor according to a recent U.S. Department of Labor report.
-Cargo destined for Burkina Faso must be covered by an Electronic Cargo Tracking Note (French: Bordereau électronique de suivi des cargaisons , BESC), administered by the Conseil Burkinabè des Chargeurs (CBC). Introduced by a 2009 decree, it is established at the port of shipment — including through the CBC's offices in transit ports such as Abidjan, Lomé, Cotonou and Tema — and records consignment data for traceability and customs clearance.
+Cargo destined for Burkina Faso must be covered by an Electronic Cargo Tracking Note (French: Bordereau électronique de suivi des cargaisons, BESC), administered by the Conseil Burkinabè des Chargeurs (CBC). Introduced by a 2009 decree, it is established at the port of shipment — including through the CBC's offices in transit ports such as Abidjan, Lomé, Cotonou and Tema — and records consignment data for traceability and customs clearance.
 ## Child labour
 A 2023 Burkinabé government study found that in the north of the country, 30.1% of children work permanently in gold mine.
 

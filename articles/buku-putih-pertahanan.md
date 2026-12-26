@@ -2,7 +2,7 @@
 title: Buku putih pertahanan
 category: Politik Indonesia
 summary: Buku Putih Pertahanan adalah salah satu produk strategis di bidang Pertahanan, yang merupakan suatu rumusan pernyataan dan kebijakan pertahanan sebagai pedoman bagi penyelenggaraan fungsi pertahanan negara.
-tags: politik indonesia, putih, pertahanan
+tags: putih, pertahanan
 ---
 
 Buku Putih Pertahanan adalah salah satu produk strategis di bidang Pertahanan, yang merupakan suatu rumusan pernyataan dan kebijakan pertahanan sebagai pedoman bagi penyelenggaraan fungsi pertahanan negara.
@@ -60,7 +60,7 @@ Arah san sasaran pembangunan kekuatan pertahanan negara Indonesia bukan untuk me
 ## Revisi
 Buku Putih Pertahanan direvisi secara berkala disesuaikan dengan perkembangan lingkungan strategis dan dinamika kepentingan nasional, di antaranya:
 - Kebijakan Pertahanan Keamanan Negara Republik Indonesia 1995 yang terbit pada 17 Agustus 1995 (Menteri pertahanan: Edi Soedradjat).
-- Mempertahankan Tanah Air Memasuki Abad 21 , terbit 31 Maret 2003. (Menteri Pertahanan: Matori Abdul Djalil).
+- Mempertahankan Tanah Air Memasuki Abad 21, terbit 31 Maret 2003. (Menteri Pertahanan: Matori Abdul Djalil).
 - Buku Putih Pertahanan Indonesia 2008 terbit 18 Februari 2008 (Menteri Pertahanan: Juwono Sudarsono).
 - Buku Putih Pertahanan Indonesia 2015 terbit 20 November 2015 (Menteri Pertahanan: Ryamizard Ryacudu)
 

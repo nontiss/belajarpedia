@@ -1,11 +1,11 @@
 ---
 title: Istana Raja (Bangkok)
 category: Istana di Thailand
-summary: Istana Raja ( , Phra Borom Maha Ratcha Wang ) adalah kompleks bangunan istana di Bangkok, Thailand. Istana ini berfungsi sebagai kediaman resmi Raja-raja Thailand dari abad ke-18 dan seterusnya.
-tags: istana di thailand, bangunan dan struktur di bangkok, tempat wisata di bangkok, istana, bangkok
+summary: Istana Raja (Phra Borom Maha Ratcha Wang) adalah kompleks bangunan istana di Bangkok, Thailand. Istana ini berfungsi sebagai kediaman resmi Raja-raja Thailand dari abad ke-18 dan seterusnya.
+tags: bangunan dan struktur di bangkok, tempat wisata di bangkok, istana, bangkok
 ---
 
-Istana Raja ( , Phra Borom Maha Ratcha Wang ) adalah kompleks bangunan istana di Bangkok, Thailand. Istana ini berfungsi sebagai kediaman resmi Raja-raja Thailand dari abad ke-18 dan seterusnya. Istana ini mulai dibangun pada tahun 1782, pada masa pemerintahan Raja Rama I, ketika ia memindahkan ibu kota kerajaan menyeberang sungai dari Thonburi ke Bangkok. Istana ini telah diperluas beberapa kali dan bangunan-bangunan tambahan telah dibangun seiring waktu perkembangannya. Meskipun tetap bergelar Istana Raja.
+Istana Raja (Phra Borom Maha Ratcha Wang) adalah kompleks bangunan istana di Bangkok, Thailand. Istana ini berfungsi sebagai kediaman resmi Raja-raja Thailand dari abad ke-18 dan seterusnya. Istana ini mulai dibangun pada tahun 1782, pada masa pemerintahan Raja Rama I, ketika ia memindahkan ibu kota kerajaan menyeberang sungai dari Thonburi ke Bangkok. Istana ini telah diperluas beberapa kali dan bangunan-bangunan tambahan telah dibangun seiring waktu perkembangannya. Meskipun tetap bergelar Istana Raja.
 ## Sejarah
 Ketika Raja Buddha Yodfa Chulaloke (Rama I) memutuskan untuk memindahkan ibu kota Siam dari Thonburi di bagian barat Bangkok ke tepi Timur sungai Chao Phraya, ia menghendaki sebuah istana yang agung dan megah sebagai kediaman raja sekaligus pusat pemerintahan. Akan tetapi kawasan yang dipilih raja saat itu dihuni oleh pedagang China, maka sang raja segera memerintahkan pengosongan lahan dan memindahkan para pedagang China ke daerah Yaowarat.
 Pembangunan menara kencana (menara emas) dimulai pada 6 April 1782. Semula istana hanya terdiri dari beberapa bangunan kayu yang dilindung pagar benteng tinggi pada keempat sisinya. Benteng ini berukuran panjang 1.500 meter dangan kawasan tertutup seluas 218.400 meter persegi. Segera raja memerintahkan pembangunan Kuil Buddha Zamrud (Wat Phra Kaew), sebagai kuil pribadi keluarga raja sekaligus kuil kerajaan. Setelah istana rampung, sang raja menggelar upacara penobatan pada 1785.

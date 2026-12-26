@@ -2,7 +2,7 @@
 title: Dampak lingkungan dari pertanian
 category: Dampak lingkungan dari pertanian
 summary: Dampak aktivitas pertanian terhadap lingkungan sifatnya sangat bervariasi dari pencemaran air, perubahan iklim, hingga pencemaran genetika.
-tags: dampak lingkungan dari pertanian, dampak lingkungan berdasarkan sumber, dampak, lingkungan, pertanian
+tags: dampak lingkungan berdasarkan sumber, dampak, lingkungan, pertanian
 ---
 
 Dampak aktivitas pertanian terhadap lingkungan sifatnya sangat bervariasi dari pencemaran air, perubahan iklim, hingga pencemaran genetika. Solusi untuk menghindari dampak ini beragam mulai dari penerapan pertanian berkelanjutan hingga kembali ke sistem pertanian subsisten.
@@ -13,7 +13,7 @@ Di saat yang sama pertanian diketahui memberikan pengaruh terhadap perubahan ikl
 Salah satu penyebab deforestasi adalah sistem tebang habis untuk mengubah hutan menjadi lahan pertanian. Berdasarkan Norman Myers, diketahui bahwa 5% lahan hutan yang mengalami deforestasi digunakan sebagai lahan peternakan, 19% diakibatkan oleh penebangan hutan berlebih, 22% karena perluasan lahan perkebunan kelapa sawit, dan 54% karena parktek tebang dan bakar.
 Pada tahun 2000, PBB melalui FAO menemukan bahwa deforestasi mampu menyebabkan tekanan terhadap populasi dan stagnasi ekonomi, sosial, dan teknologi."
 ## Pencemaran genetik
-Kontroversi dari bahan pangan termodifikasi secara genetika ( genetically modified , GM) melibatkan berbagai pihak dari konsumen, perusahaan bioteknologi, pembuat kebijakan, organisasi nirlaba, dan ilmuwan. Bidang yang diperdebatkan diantaranya apakah makanan GM harus diberikan label, peran pemerintah sebagai pembuat kebijakan, dampak makanan GM pada kesehatan dan lingkungan, efek resistansi pestisida, dampak tanaman pertanian GM terhadap petani, dan peran tanaman pertanian GM sebagai penghasil bahan pangan bagi populasi dunia.
+Kontroversi dari bahan pangan termodifikasi secara genetika (genetically modified, GM) melibatkan berbagai pihak dari konsumen, perusahaan bioteknologi, pembuat kebijakan, organisasi nirlaba, dan ilmuwan. Bidang yang diperdebatkan diantaranya apakah makanan GM harus diberikan label, peran pemerintah sebagai pembuat kebijakan, dampak makanan GM pada kesehatan dan lingkungan, efek resistansi pestisida, dampak tanaman pertanian GM terhadap petani, dan peran tanaman pertanian GM sebagai penghasil bahan pangan bagi populasi dunia.
 Organisme termodifikasi secara genetik juga mengundang risiko terjadinya pencemaran genetika akibat penyerbukan antara tanaman GM dan tanaman non GM di lokasi pertanian. Selain itu, benih tanaman GM yang tersebar ke alam liar juga mengundang keresahan serupa. Fenomena ini disebut dengan kontaminasi benih. Sebagian besar proses penyerbukan terjadi oleh angin dan serangga yang tidak mampu dikendalikan secara penuh oleh manusia.
 ## Irigasi
 Irigasi dapat memicu berbagai masalah, diantaranya:

@@ -1,11 +1,11 @@
 ---
 title: Cedera
 category: Cedera
-summary: Cedera atau jejas (bahasa Inggris: injury ) adalah kerusakan fisiologis pada jaringan hidup organisme apa pun, baik pada manusia, hewan, atau tumbuhan.
-tags: cedera, konsep biologis, fisiologi
+summary: Cedera atau jejas (bahasa Inggris: injury) adalah kerusakan fisiologis pada jaringan hidup organisme apa pun, baik pada manusia, hewan, atau tumbuhan.
+tags: konsep biologis, fisiologi
 ---
 
-Cedera atau jejas (bahasa Inggris: injury ) adalah kerusakan fisiologis pada jaringan hidup organisme apa pun, baik pada manusia, hewan, atau tumbuhan.
+Cedera atau jejas (bahasa Inggris: injury) adalah kerusakan fisiologis pada jaringan hidup organisme apa pun, baik pada manusia, hewan, atau tumbuhan.
 Cedera dapat disebabkan oleh banyak cara, termasuk secara mekanis dengan penetrasi oleh benda tajam seperti gigi atau benda tumpul, oleh panas atau dingin, atau oleh bisa dan biotoksin. Cedera memicu respons peradangan pada manusia dan banyak takson hewan, yang memicu penyembuhan luka. Baik pada manusia, tumbuhan maupun hewan, zat sering dilepaskan untuk membantu menutup luka, membatasi kehilangan cairan dan masuknya patogen seperti bakteri. Banyak organisme mengeluarkan bahan kimia antimikroba yang membatasi infeksi luka, selain itu manusia dan hewan memiliki berbagai respons imun untuk tujuan yang sama. Baik manusia, tumbuhan, maupun hewan memiliki mekanisme pertumbuhan kembali yang dapat menghasilkan penyembuhan total atau sebagian pada cedera. Sel pun dapat memperbaiki kerusakan sampai batas tertentu.
 ## Cedera pada organisme
 ## Hewan

@@ -2,7 +2,7 @@
 title: Masjid Agung Wolio
 category: Masjid di Kota Baubau
 summary: Masjid Al-Muqarrabin Syafyi Shaful Mu'min atau lebih dikenal dengan Masjid Agung Wolio adalah sebuah masjid bersejarah yang berlokasi di Kota Baubau, Pulau Buton, Sulawesi Tenggara.
-tags: masjid di kota baubau, masjid kesultanan, cagar budaya di sulawesi tenggara, masjid, agung
+tags: masjid kesultanan, cagar budaya di sulawesi tenggara, masjid, agung
 ---
 
 Masjid Al-Muqarrabin Syafyi Shaful Mu'min atau lebih dikenal dengan Masjid Agung Wolio adalah sebuah masjid bersejarah yang berlokasi di Kota Baubau, Pulau Buton, Sulawesi Tenggara.

@@ -1,11 +1,11 @@
 ---
 title: Distrik Liquiçá
 category: Distrik di Timor Leste
-summary: Liquiçá (Bahasa Tetum: Likisá ) adalah salah satu distrik di Timor Leste. Ibu kotanya juga bernama Liquiçá.
-tags: distrik di timor leste, distrik, liqui
+summary: Liquiçá (Bahasa Tetum: Likisá) adalah salah satu distrik di Timor Leste. Ibu kotanya juga bernama Liquiçá.
+tags: distrik, liqui
 ---
 
-Liquiçá (Bahasa Tetum: Likisá ) adalah salah satu distrik di Timor Leste. Ibu kotanya juga bernama Liquiçá. Kerajaan Liquiçá ada kaitan dengan Suku Bangsa Belu/Tetun, dalam kesatuan ikatan Adat dengan Kerajaan Belu Tasifeto/Fialaran dalam sapaan adat: Torlai Balibo Dirbati Mauubu Bobiknuan Maubara Atsabe Leimea. Perang hebat antara Likusaen dan Wehali karena Wehali telah berlaku jahat dan tidak adil kepada Likisá.
+Liquiçá (Bahasa Tetum: Likisá) adalah salah satu distrik di Timor Leste. Ibu kotanya juga bernama Liquiçá. Kerajaan Liquiçá ada kaitan dengan Suku Bangsa Belu/Tetun, dalam kesatuan ikatan Adat dengan Kerajaan Belu Tasifeto/Fialaran dalam sapaan adat: Torlai Balibo Dirbati Mauubu Bobiknuan Maubara Atsabe Leimea. Perang hebat antara Likusaen dan Wehali karena Wehali telah berlaku jahat dan tidak adil kepada Likisá.
 Distrik Liquiçá terletak di pantai utara Timor Leste dan berbatasan dengan distrik Dili (di situ juga terdapat ibu kota negara) di sebelah timur, Aileu di tenggara, Ermera di selatan, dan Bobonaro di barat daya. Di barat lautnya terletak Laut Sabu. Distrik ini berpenduduk 55.058 orang (sensus 2004) dengan wilayah seluas 543 km2. Distrik ini identik dengan distrik yang bernama sama di Timor Portugis. Sub-distriknya adalah Bazartete, Liquiçá dan Maubara.
 Distrik ini terkenal karena lokasinya yang indah, pemandangan Selat Ombainya yang memesona yang paling jelas kelihatan bila kita mengemudi dari Dili masuk ke Liquiçá, mengelilingi punggung gunung terakhir sebelum akhirnya menurun ke lembah. Pantainya berbatu-batu karang, seperti juga semua pantai di Timor Leste, tetapi indah sekali. Sungai yang mengalir ke laut dari gunung-gunungnya kering, kecuali pada musim angin muson. Di waktu itu jalan utamanya akan hanyut beberapa kali, tetapi setiap kali diperbaiki oleh penduduk setempat. Sisi buruknya adalah di daerah itu banyak sekali nyamuk yang mengakibatkan penyakit yang mematikan, seperti malaria dan demam berdarah denggi.
 Selain bahasa resmi nasional, yaitu bahasa Tetum dan bahasa Portugis, hampir semua penduduk Liquiçá dapat berbicara bahasa Tocodede, sebuah bahasa Melayu-Polinesia.

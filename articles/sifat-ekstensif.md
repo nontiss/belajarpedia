@@ -1,18 +1,18 @@
 ---
 title: Sifat ekstensif
 category: Termodinamika
-summary: Sifat ekstensif , seperti volume dan massa adalah sifat adiftif, dalam arti bahwa nilai sifat itu bagi keseluruhan benda adalah jumlah nilai-nilai dari semua bagian yang menjadikannya.
-tags: termodinamika, besaran fisika, sifat, ekstensif
+summary: Sifat ekstensif, seperti volume dan massa adalah sifat adiftif, dalam arti bahwa nilai sifat itu bagi keseluruhan benda adalah jumlah nilai-nilai dari semua bagian yang menjadikannya.
+tags: besaran fisika, sifat, ekstensif
 ---
 
-Sifat ekstensif , seperti volume dan massa adalah sifat adiftif, dalam arti bahwa nilai sifat itu bagi keseluruhan benda adalah jumlah nilai-nilai dari semua bagian yang menjadikannya. Sifat ekstensif adalah sifat makroskopis yang bergantung pada massa atau kuantitas zat, contohnya massa, volume, mol, dan energi kinetik. dapat dikatakan bahwa sifat ekstensif merupakan sifat yang bergantung pada jumlah zat.
+Sifat ekstensif, seperti volume dan massa adalah sifat adiftif, dalam arti bahwa nilai sifat itu bagi keseluruhan benda adalah jumlah nilai-nilai dari semua bagian yang menjadikannya. Sifat ekstensif adalah sifat makroskopis yang bergantung pada massa atau kuantitas zat, contohnya massa, volume, mol, dan energi kinetik. dapat dikatakan bahwa sifat ekstensif merupakan sifat yang bergantung pada jumlah zat.
 Dalam sifat ekstensif, nilai dari keseluruhan sistem merupakan penjumlahan nilai dari setiap bagian yang menyusun sistem tersebut.
 dalam kehidupan sehari-hari sifat ekstensif dapat dilihat dengan jelas, seperti seikat kayu dapat menempati suatu ruang dan lain-lain.
 ## Persamaan ekstensif
-Misalnya, bila E1 , E2 ,....., Er , adalah sifat-sifat ekstensif, maka satu di antaranya biasanya akan ditentukan oleh dua variabel instensif yang sama, I1 dan I2 seperti pilihan sebelumnya, bersama-sama dengan massa total m . Jadi
-Ei = m x f (I1, I2) (I = 1, 2, ...., r)
-Persamaan ini menyatakan juga bahwa Ei sebanding dengan m , karena Ei aditif. Akan ternyata bahwa hasil bagi Ei/m , di antaranya spesifik adalah contohnya anggota dari kelompok variable intensif. Hasil bagi seperti itu dinamakan sifat-sifat spesifik . Dalam suatu fase yang berupa campuran perlu untuk merincikan susunannya:
-Ei = m x f (I1, I2, x1, x2, ..., xq – 1
+Misalnya, bila E1, E2,....., Er, adalah sifat-sifat ekstensif, maka satu di antaranya biasanya akan ditentukan oleh dua variabel instensif yang sama, I1 dan I2 seperti pilihan sebelumnya, bersama-sama dengan massa total m. Jadi
+Ei = m x f (I1, I2) (I = 1, 2,...., r)
+Persamaan ini menyatakan juga bahwa Ei sebanding dengan m, karena Ei aditif. Akan ternyata bahwa hasil bagi Ei/m, di antaranya spesifik adalah contohnya anggota dari kelompok variable intensif. Hasil bagi seperti itu dinamakan sifat-sifat spesifik. Dalam suatu fase yang berupa campuran perlu untuk merincikan susunannya:
+Ei = m x f I1, I2, x1, x2,..., xq – 1
 ## Sifat ekstensif benda
 Sifat benda yang tergantung banyak sedikitnya benda, misal:
 - Gula pasir satu sendok dan satu cangkir akan mempunyai massa yang tidak sama, maka massa merupakan sifat ekstensif dari gula pasir.

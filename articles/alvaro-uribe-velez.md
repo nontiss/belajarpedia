@@ -1,11 +1,11 @@
 ---
 title: Álvaro Uribe Vélez
 category: Kelahiran 1952
-summary: Álvaro Uribe Vélez ( ) adalah Presiden Kolombia tahun 2002 hingga 2010. Ia juga adalah seorang pengacara dari "Universitas Antioquia" dengan spesialisasi Administrasi dan Manajemen dari Universitas Harvard.
-tags: kelahiran 1952, presiden kolombia, penerima presidential medal of freedom, lvaro, uribe
+summary: Álvaro Uribe Vélez adalah Presiden Kolombia tahun 2002 hingga 2010. Ia juga adalah seorang pengacara dari "Universitas Antioquia" dengan spesialisasi Administrasi dan Manajemen dari Universitas Harvard.
+tags: presiden kolombia, penerima presidential medal of freedom, lvaro, uribe
 ---
 
-Álvaro Uribe Vélez ( ) adalah Presiden Kolombia tahun 2002 hingga 2010. Ia juga adalah seorang pengacara dari "Universitas Antioquia" dengan spesialisasi Administrasi dan Manajemen dari Universitas Harvard. Ia menikah dengan "Lina Moreno de Uribe" dan telah menjadi ayah dari dua anak, yaitu Tomás and Jerónimo .
+Álvaro Uribe Vélez adalah Presiden Kolombia tahun 2002 hingga 2010. Ia juga adalah seorang pengacara dari "Universitas Antioquia" dengan spesialisasi Administrasi dan Manajemen dari Universitas Harvard. Ia menikah dengan "Lina Moreno de Uribe" dan telah menjadi ayah dari dua anak, yaitu Tomás and Jerónimo.
 ## Kisah Hidup dan Pendidikan
 Álvaro Uribe adalah anak pertama dari lima bersaudara yang dilahirkan dari keluarga Alberto Uribe Sierra dan Laura Vélez. Ibunya pernah menjadi anggota dewan dan ayahnya seorang tuan tanah kaya dan pemilik peternakan sapi. Pada usia 10 tahun, keluarganya pindah dari peternakan Salgar mereka ke Medellín. Ia belajar di sekolah-sekolah yang dikelola oleh Ordo Yesuit dan Benediktin. Ia lulus pada 1970 dari Institut Jorge Robledo yang bergengsi. Prestasi akademiknya membuat ia dibebaskan dari semua ujian akhir pada dua tahun terakhirnya sekolahnya.
 Uribe kemudian belajar di Universitas Antioquia, dan mendapatkan gelar sarjana hukum pada 1977. Ia menjadi anggota sayap "Pemuda Liberal" dari Partai Liberal Kolombia. Ia dianugerahi beasiswa karena prestasinya yang sangat baik ketika di universitas.

@@ -2,12 +2,12 @@
 title: Raden Rongga Prawiradirja
 category: Keluarga Kadipaten Mangkunagaran
 summary: Raden Rangga Prawiradirja adalah bupati wedana mancanegara wetan yang berkedudukan di Madiun, tepatnya di Maospati. Raden Rangga Prawiradirja ada tiga, kesemuanya menjadi bupati mancanegara wetan dari Kasultanan Ngayogyakarta.
-tags: keluarga kadipaten mangkunagaran, raden, rongga, prawiradirja
+tags: raden, rongga, prawiradirja
 ---
 
 Raden Rangga Prawiradirja adalah bupati wedana mancanegara wetan yang berkedudukan di Madiun, tepatnya di Maospati. Raden Rangga Prawiradirja ada tiga, kesemuanya menjadi bupati mancanegara wetan dari Kasultanan Ngayogyakarta.
 ## Asal Usul
-Raden Rangga Prawiradirja semula bernama Rangga Prawirasentika atau yang terkenal dengan sebutan Rangga Jenggot . Setelah menjadi bupati yang mengepalai wilayah mancanegara wetan , Rangga Prawirasentika berganti nama menjadi Raden Rangga Prawiradirja . Dari garis silsilah Amangkurat IV, Raden Rangga Prawiradirja adalah menantu Sunan karena beristerikan putri dari Amangkurat IV. Dengan Mas Said Raden Rangga Prawiradirja masih terhitung pamannya seperti halnya Pangeran Mangkubumi dan Pakubuwana II.
+Raden Rangga Prawiradirja semula bernama Rangga Prawirasentika atau yang terkenal dengan sebutan Rangga Jenggot. Setelah menjadi bupati yang mengepalai wilayah mancanegara wetan, Rangga Prawirasentika berganti nama menjadi Raden Rangga Prawiradirja. Dari garis silsilah Amangkurat IV, Raden Rangga Prawiradirja adalah menantu Sunan karena beristerikan putri dari Amangkurat IV. Dengan Mas Said Raden Rangga Prawiradirja masih terhitung pamannya seperti halnya Pangeran Mangkubumi dan Pakubuwana II.
 Semula Raden Rongga Prawiradirja adalah orang kepercayaan Mas Said tetapi kemudian menggabungkan diri dengan Pangeran Mangkubumi dalam pertempuran melawan Belanda bahkan menjadi panglima perang menggantikan Mas Said.
 ## Raden Rongga Prawiradirja I
 Selain beristerikan putri Amangkurat IV, Raden Rangga Prawiradirja juga beristerikan putri keturunan dari patih Matahun, dan adik dari isterinya diperisteri oleh Pangeran Mangkubumi yang melahirkan GRM Sundara. Raden Rangga Prawiradirja dengan adiknya mendapatkan perjanjian dari Pangeran Mangkubumi bahwa GRM Sundara adalah putra mahkota yang bakal menggantikan dirinya (Lihat: Soekanto, Dr., 1952). Perjanjian Pangeran Mangkubumi yang disaksikan oleh kakak beradik ini tentu membuat Hamengkubuwana I terikat dan tidak bebas untuk menentukan pilihan lain calon penggantinya.

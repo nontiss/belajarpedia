@@ -1,11 +1,11 @@
 ---
 title: Laksana Tri Handoko
 category: Kelahiran 1968
-summary: Dr. Laksana Tri Handoko , M.Sc. ( ) adalah salah seorang fisikawan teori Indonesia dengan fokus penelitian teori fisika partikel.
-tags: kelahiran 1968, fisikawan indonesia, lembaga ilmu pengetahuan indonesia, laksana, handoko
+summary: Dr. Laksana Tri Handoko, M.Sc. adalah salah seorang fisikawan teori Indonesia dengan fokus penelitian teori fisika partikel.
+tags: fisikawan indonesia, lembaga ilmu pengetahuan indonesia, laksana, handoko
 ---
 
-Dr. Laksana Tri Handoko , M.Sc. ( ) adalah salah seorang fisikawan teori Indonesia dengan fokus penelitian teori fisika partikel. Ia merupakan salah satu pionir dan penggagas utama Grup Fisikawan Teoritik Indonesia serta Masyarakat Komputasi Indonesia. Dari kedua organisasi profesi ilmiah, GFTI dan MKI, inilah muncul kegiatan tahunan dengan model konsorsium berupa Workshop on Theoretical Physics (WTP) sejak 2004, Workshop on Computational Science (WCS) sejak 2004, serta Workshop on Nonlinear Phenomena (WNP) sejak 2006.
+Dr. Laksana Tri Handoko, M.Sc. adalah salah seorang fisikawan teori Indonesia dengan fokus penelitian teori fisika partikel. Ia merupakan salah satu pionir dan penggagas utama Grup Fisikawan Teoritik Indonesia serta Masyarakat Komputasi Indonesia. Dari kedua organisasi profesi ilmiah, GFTI dan MKI, inilah muncul kegiatan tahunan dengan model konsorsium berupa Workshop on Theoretical Physics (WTP) sejak 2004, Workshop on Computational Science (WCS) sejak 2004, serta Workshop on Nonlinear Phenomena (WNP) sejak 2006.
 ## Pendidikan
 LTH lahir pada tahun 1968 dan dibesarkan di Lawang, Kabupaten Malang. Segera setelah menyelesaikan pendidikan menengah atasnya tahun 1987, melanjutkan studi ke Jepang sebagai karyasiswa pemerintah Indonesia di bawah program OFP IV dari Kementerian Negara Riset dan Teknologi RI pada era B.J. Habibie. Meski sempat mengenyam bangku kuliah di jurusan fisika ITB selama beberapa bulan, ia meninggalkan Indonesia untuk melanjutkan studi ke Universitas Kumamoto di Kumamoto, Jepang. Selanjutnya pada tahun 1993 melanjutkan ke program master di Universitas Hiroshima sampai menyelesaikan program doktornya di bidang teori fisika partikel atau fisika energi tinggi pada tahun 1998.
 Setelah menyelesaikan pendidikan tingginya, LTH melanjutkan karier sebagai peneliti di lembaga-lembaga penelitian dunia seperti The Abdus Salam International Center for Theoretical Physics ICTP di Trieste, Italia. Dilanjutkan kemudian di Deutsches Elektronen-Synchroton (DESY) di Hamburg, Jerman, serta Departemen Fisika, Universitas Yonsei. LTH juga merupakan Humboldt Fellow sejak 1999, serta ICTP Simons Associate periode 2014-2019.

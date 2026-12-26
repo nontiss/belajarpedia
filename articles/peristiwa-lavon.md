@@ -2,11 +2,11 @@
 title: Peristiwa Lavon
 category: Israel dalam tahun 1954
 summary: Peristiwa Lavon ialah skandal atas operasi tersembunyi Israel yang gagal di Mesir yang dikenal sebagai Operasi Suzannah, yang mana target Amerika Serikat dan Britania Raya di sana dibom dan meninggalkan implikasi dalam Ikhwanul Muslimin; co
-tags: israel dalam tahun 1954, sejarah mesir, pengintaian, peristiwa, lavon
+tags: sejarah mesir, pengintaian, peristiwa, lavon
 ---
 
 Peristiwa Lavon ialah skandal atas operasi tersembunyi Israel yang gagal di Mesir yang dikenal sebagai Operasi Suzannah, yang mana target Amerika Serikat dan Britania Raya di sana dibom dan meninggalkan implikasi dalam Ikhwanul Muslimin; contoh buku teks dari operasi bendera yang salah.
-Dikenal sebagai Peristiwa Lavon menurut nama MenHan Israel Pinhas Lavon, yang dipaksa mundur karena insiden itu, atau Peristiwa Sial (Ibrani: העסק הביש HaEsek HaBish ).
+Dikenal sebagai Peristiwa Lavon menurut nama MenHan Israel Pinhas Lavon, yang dipaksa mundur karena insiden itu, atau Peristiwa Sial (Ibrani: העסק הביש HaEsek HaBish).
 ## Peristiwa
 Setelah Gamal Abdel Nasser naik ke panggung kekuasaan di Mesir pada 1952, hubungan antara Amerika Serikat dan Mesir bertambah baik. Hal ini dipandang sebagai ancaman bagi Israel. Dalam insiden yang kemudian mengejutkan warga Israel saat kenyataan mulai terang, dan yang kemudian menjatuhkan pemerintahannya, sedikit orang dalam pemerintahan Israel dan Ha-Mossad le-Modiin ule-Tafkidim Meyuhadim bersekongkol untuk merusak hubungan antara AS dan Mesir. Kelompok ini mengarang musik kampanye bom terhadap pemerintahan dan instalasi AS di Mesir, termasuk perpustakaan Amerika di Iskandariah dan Kairo, sebuah bioskop MGM, dan bangunan bisnis lainnya milik AS.
 Gerakan ini berhenti pada 1954 dengan penahanan 2 agen yang telah mencoba menempatkan bom; ini menimbulkan robohnya sel dan penahanan atau hukuman mati kebanyakan anggotanya oleh Mesir. Sekian perempat bertahan bahwa Israel tak berbuat banyak untuk melindungi agennya, didesak oleh dugaan kekerasan dan penganiayaan para pembom oleh otoritas Mesir.

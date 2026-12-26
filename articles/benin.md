@@ -1,15 +1,15 @@
 ---
 title: Benin
 category: Benin
-summary: Benin , dengan nama resmi Republik Benin , dahulu bernama Dahomey , adalah sebuah negara di Afrika barat.
-tags: benin, negara di afrika, negara anggota perserikatan bangsa-bangsa
+summary: Benin, dengan nama resmi Republik Benin, dahulu bernama Dahomey, adalah sebuah negara di Afrika barat.
+tags: negara di afrika, negara anggota perserikatan bangsa-bangsa
 ---
 
-Benin , dengan nama resmi Republik Benin , dahulu bernama Dahomey , adalah sebuah negara di Afrika barat. Negara ini berbatasan dengan Togo di sebelah barat, Nigeria sebelah timur, Burkina Faso serta Niger di sebelah utara, dan Teluk Guinea di sebelah selatan.
+Benin, dengan nama resmi Republik Benin, dahulu bernama Dahomey, adalah sebuah negara di Afrika barat. Negara ini berbatasan dengan Togo di sebelah barat, Nigeria sebelah timur, Burkina Faso serta Niger di sebelah utara, dan Teluk Guinea di sebelah selatan.
 ## Etimologi
 Selama pemerintahan kolonial Prancis dan setelah kemerdekaan pada 1 Agustus 1960, negara ini bernama Dahomey yang diambil dari nama kerajaan pendahulunya, Kerajaan Dahomey. Pada tanggal 30 November 1975, negara ini berganti nama menjadi Benin setelah kudeta militer Marxis-Leninis. Teluk Benin berbatasan dengan negara ini dan nama teluk itu diambil dari nama Kerajaan Benin yang terletak di Nigeria saat ini.
 ## Sejarah
-Kerajaan Afrika Dahomey muncul di Benin. Sejak abad ke-17, kerajaan dikuasai oleh oba , jauh melampaui perbatasan Benin masa ini, meliputi sebagian besar Afrika Barat.
+Kerajaan Afrika Dahomey muncul di Benin. Sejak abad ke-17, kerajaan dikuasai oleh oba, jauh melampaui perbatasan Benin masa ini, meliputi sebagian besar Afrika Barat.
 Kerajaan makmur ini adalah "pengekspor" budak dan berdagang dengan orang Portugal dan Belanda. Namun, kekacauan di sini akhirnya mengakibatkan Dahomey dijajah Prancis pada tahun 1892.
 Pada 1904, Dahomey menjadi sebagian jajahan Prancis Afrika Barat, tidak lagi sebagai Dahomey. Pada 1958, Dahomey diberi otonomi, dan kemerdekaan penuh diraih tahun 1960.
 Periode bergolak mengikuti kemerdekaan, dan ada beberapa kudeta dan pergantian rezim sebelum kekuasaan diambil alih oleh Mathieu Kérékou. Kérékou menganut paham marxisme, dan negara dinamai kembali "Benin".
@@ -58,11 +58,11 @@ Ketinggian maksimum: 0 m > + 658 m
 Harapan hidup pria: 49 tahun (2001)
 Harapan hidup wanita: 51 tahun (2001)
 Tingkat pertumbuhan penduduk: 2,97% (2001)
-Tingkat kelahiran: 44,23 ? (2001)
-Tingkat kematian: 14,51 ? (2001)
-Tingkat kematian anak: 89,68 ? (2001)
+Tingkat kelahiran: 44,23? (2001)
+Tingkat kematian: 14,51? (2001)
+Tingkat kematian anak: 89,68? (2001)
 Tingkat kesuburan: 6,2 anak/wanita (2001)
-Tingkat migrasi: 0 ? (2001)
+Tingkat migrasi: 0? (2001)
 Kemerdekaan: 1 Agustus 1960 (bekas koloni Prancis)
 Jaringan telepon: 36.000 (1997)
 Pemakaian telepon: 4.300 (1997)

@@ -43,13 +43,13 @@ Desa Kaduwulung terletak di Selatan Desa Karangheuleut. Sebagian besar warganya 
 Desa Kaduwulung terdiri dari beberapa dusun di antaranya Dusun Kaduheleut atau dikenal dengan kampung sepatu yang di mana terdapat sentra industri sepatu rumahan merk Sonia; Dusun Sanding merupakan dusun yang akan menjadi destinasi wisata karena terdapat sebuah leuwi yaitu leuwi se'eng; Dusun Batugulung merupakan dusun karuhun dan dusun yang melestarikan kesenian reak.
 ## Karangheuleut
 Desa Karangheuleut terletak di Kecamatan Situraja, Kabupaten Sumedang, Jawa Barat. Desa yang terletak di antara pegunungan ini memiliki sejarah yang panjang. Dahulu desa ini belum bernama Karangheuleut. Desa ini merupakan gabungan dari dua dusun yang terbesar, yaitu Dusun Kaduheuleut dan Dusun Karangnangka. Namun setelah pemekaran pada tanggal 31 Juli 1982 kedua desa itu digabungkan dengan sebutan Desa Karangheuleut. Nama karang diambil dari Karangnangka sedangkan heuleut diambil dari Kaduheuleut. Dusun Kaduheuleut berubah nama menjadi Desa Kaduwulung. Keadaan Desa Karangheuleut secara topografi berada di dataran tinggi, dikelilingi oleh pegunungan, dan berbukit-bukit. Dengan keadaan itu maka mayoritas tata guna lahan digunakan untuk pertanian dan perkebunan. Hasil pertanian utamanya adalah padi, disamping itu terdapat hasil lain seperti umbi-umbian (singkong, kacang, talas), sawo, dan durian.
-Secara astronomis dan geografis desa karangheuleut terletak pada ;
+Secara astronomis dan geografis desa karangheuleut terletak pada;
 Orbitasi (jarak tempuh) Desa Karangheuleut dengan pusat kecamatan yakni 5 km, sedangkan jarak tempuh dari ibu kota kabupaten 17 km, apabila dari jarak ibu kota provinsi 60 km. Desa Karangheuleut memiliki luas wilayah keseluruhan seluas 341,595 ha.
 ## Malaka
 Desa Malaka terletak 1,5 km di Utara pusat kecamatan. Secara geografis berbatasan dengan Kecamatan Paseh, dengan aliran Sungai Cipeles sebagai batasnya. Desa ini merupakan salah satu desa yang terdampak pembangunan "Bendung Rengrang". Dampak positif akan didapat, karena akan dibangun juga jembatan yang menghubungkan Kecamatan Situraja dan Kecamatan Paseh, yang membuat Desa Malaka menjadi tujuan wisata baru, dan diharapkan menguntungkan secara ekonomi. Sebagian besar warganya bekerja di sektor pertanian. Di desa ini juga banyak terdapat usaha perkayuan.
 ## Mekarmulya
 Mekarmulya adalah pemekaran dari Desa Cikadu. Terdiri dari Kampung Cigodeg, Tarikolot, Cilimus, dan Cimuruy. Penduduk di sini sebagian besar adalah petani, yang lainnya berwiraswasta di bidang mebel dan tidak sedikit pula yang berprofesi sebagai PNS. Di desa ini pula tinggal seorang seniwati yang cukup terkenal dengan lagu-lagu hits-nya di wilayah Jawa Barat, yaitu Bungsu Bandung. Desa Mekarmulya memiliki sekolah SDN Neglasari, SDN Sukasari, dan SMP Negeri 2 Situraja. Letak desa ini sekitar 1 km dari pusat kecamatan
-Kepala desa :
+Kepala desa:
 1. Endun Karpia (Cimuruy)
 2. Usud Sudjaya (cimuruy)
 3. Sri Rukmini (Tarikolot)

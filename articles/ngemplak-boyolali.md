@@ -1,11 +1,11 @@
 ---
 title: Ngemplak, Boyolali
 category: Ngemplak, Boyolali
-summary: Ngemplak ( ) adalah sebuah kecamatan di Kabupaten Boyolali yang berada di barat Kota Surakarta. Bandara Udara Adi Soemarmo terletak di kecamatan ini.
-tags: ngemplak  boyolali, ngemplak, boyolali
+summary: Ngemplak adalah sebuah kecamatan di Kabupaten Boyolali yang berada di barat Kota Surakarta. Bandara Udara Adi Soemarmo terletak di kecamatan ini.
+tags: ngemplak boyolali, ngemplak, boyolali
 ---
 
-Ngemplak ( ) adalah sebuah kecamatan di Kabupaten Boyolali yang berada di barat Kota Surakarta. Bandara Udara Adi Soemarmo terletak di kecamatan ini. Kecamatan Ngemplak dilalui oleh jalan tol Trans-Jawa jalur Solo-Surabaya, ada 2 gerbang tol yang berada di kecamatan ini, yaitu gerbang tol Ngemplak dan gerbang tol Bandara Adi Soemarmo. Setiap tahunnya, calon jama'ah haji dari seluruh provinsi Jawa Tengah dan Daerah Istimewa Yogyakarta diberangkatkan ke tanah suci Mekkah, Arab Saudi, melalui asrama haji Donohudan, yang terletak di kecamatan ini, tepatnya di Dukuh Ngemplak Jithengan, Desa Donohudan. Mayoritas penduduk di Kecamatan ini masih mengandalkan perekonomian dari sektor pertanian. Maka dari itu terdapat Waduk Cengklik yang terletak di antara Desa Ngargorejo dan Desa Sobokerto.
+Ngemplak adalah sebuah kecamatan di Kabupaten Boyolali yang berada di barat Kota Surakarta. Bandara Udara Adi Soemarmo terletak di kecamatan ini. Kecamatan Ngemplak dilalui oleh jalan tol Trans-Jawa jalur Solo-Surabaya, ada 2 gerbang tol yang berada di kecamatan ini, yaitu gerbang tol Ngemplak dan gerbang tol Bandara Adi Soemarmo. Setiap tahunnya, calon jama'ah haji dari seluruh provinsi Jawa Tengah dan Daerah Istimewa Yogyakarta diberangkatkan ke tanah suci Mekkah, Arab Saudi, melalui asrama haji Donohudan, yang terletak di kecamatan ini, tepatnya di Dukuh Ngemplak Jithengan, Desa Donohudan. Mayoritas penduduk di Kecamatan ini masih mengandalkan perekonomian dari sektor pertanian. Maka dari itu terdapat Waduk Cengklik yang terletak di antara Desa Ngargorejo dan Desa Sobokerto.
 ## Administratif
 Meski merupakan suatu kota kecamatan di wilayah Kabupaten Boyolali, kecamatan ini secara ekonomi menjadi salah satu pengembangan kota Surakarta ke arah barat karena lokasinya yang berbatasan langsung dengan kota Surakarta.
 Dengan kondisi lokasinya itu, pernah ada wacana tentang penggabungan Ngemplak dengan kotamadya Surakarta, tetapi keinginan itu selalu ditolak pemerintah kabupaten setempat. Kecamatan ini termasuk kota satelit dari kota Surakarta (Kartasura, Colomadu, Solo Baru, Ngemplak, Palur).
@@ -25,7 +25,7 @@ Letak kecamatan ini secara geografis berada di ujung Timur Kabupaten Boyolali. S
 - Sindon
 - Sobokerto
 ## Kependudukan
-Jumlah penduduk Kecamatan Ngemplak pada tahun 2022 adalah 92.405 jiwa, yang tersebar di 12 desa dengan luas daerah seluas 38,527 km 2 . Mayoritas penduduk kecamatan Ngemplak adalah penganut agama Islam, yang mencapai 97,5%. Penganut agama Kristen dan Katolik mencapai 2,4% dari total jumlah penduduk.
+Jumlah penduduk Kecamatan Ngemplak pada tahun 2022 adalah 92.405 jiwa, yang tersebar di 12 desa dengan luas daerah seluas 38,527 km 2. Mayoritas penduduk kecamatan Ngemplak adalah penganut agama Islam, yang mencapai 97,5%. Penganut agama Kristen dan Katolik mencapai 2,4% dari total jumlah penduduk.
 ## Pendidikan
 Sekolah di Ngemplak terdapat SMP Negeri 1 Ngemplak di desa Mangu, Ngesrep; SMP Negeri 2 Ngemplak di desa Mranggen, Donohudan; MTs Negeri 6 Boyolali di desa Tegalrejo, Ngesrep; MTs Negeri 15 Boyolali di desa Dibal; SMP Muhammadiyah 9 Boyolali di desa Sawahan; SMP Nurul Islam di desa Kanoman, Gagaksipat; SMP Islam Ngemplak di desa Tanjungsari, Ngesrep; SMA Negeri 1 Ngemplak (SMANILA) di desa Tegalayu, Donohudan; SMA PRADITA DIRGANTARA di desa Sindon; MA Nurul Islam di desa Tegalreja, Ngesrep; SMK Kesehatan Donohudan di desa Potrowanen, Donohudan; dan 1 Perguruan Tinggi yang sedang di bangun, yaitu Institut Kedokteran Islam (Indosis). Rencananya, Institut yang dibangun di atas tanah seluas 16 hektare di kawasan Sobokerto, Ngemplak.
 ## Layanan publik

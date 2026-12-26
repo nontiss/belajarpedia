@@ -2,7 +2,7 @@
 title: Uang Batu Besar
 category: Konservasi alam
 summary: Di seluruh Pulau Yap, terdapat cakram-cakram batu yang ditempatkan di depan bangunan dan di sepanjang jalan. Cakram-cakram itu yang disebut dengan rai dalam bahasa setempat, adalah mata uang asli di pulau Yap.
-tags: konservasi alam, besar
+tags: besar
 ---
 
 Di seluruh Pulau Yap, terdapat cakram-cakram batu yang ditempatkan di depan bangunan dan di sepanjang jalan. Cakram-cakram itu yang disebut dengan rai dalam bahasa setempat, adalah mata uang asli di pulau Yap. Kalaupun beberapa orang menyimpan uang batu mereka di rumah, kebanyakan orang menggunakan "bank desa". Di "bank" desa yang unik ini tidak ada satpam yang bertugas dan tidak ada kasir yang melayani penabung bahkan tidak ditemui sebuah gedung. "Bank-bank" ini justru menyimpan aset mereka berupa uang di luar bangunan. Tersandar pada pohon-pohon kelapa dan dinding dinding berupa cakram cakram "uang" yang beratnya dapat berbobot lebih dari 4 atau 5 ton.

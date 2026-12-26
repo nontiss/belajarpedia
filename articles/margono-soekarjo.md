@@ -2,7 +2,7 @@
 title: Margono Soekarjo
 category: Dokter Indonesia
 summary: Prof. Dr. Margono Soekarjo (Banyumas, 29 Maret 1897 — Jakarta, 1970) adalah salah satu perintis pembedahan jantung di Indonesia.
-tags: dokter indonesia, tokoh banyumas, alumni stovia, margono, soekarjo
+tags: tokoh banyumas, alumni stovia, margono, soekarjo
 ---
 
 Prof. Dr. Margono Soekarjo (Banyumas, 29 Maret 1897 — Jakarta, 1970) adalah salah satu perintis pembedahan jantung di Indonesia.

@@ -1,11 +1,11 @@
 ---
 title: Adelaide of Italy
 category: 931 births
-summary: Adelaide of Italy ( ; 931 – 16 December 999 AD), also called Adelaide of Burgundy , was Holy Roman Empress by marriage to Emperor Otto the Great. She was crowned with him by Pope John XII in Rome on 2 February 962.
-tags: 931 births, 999 deaths, 10th-century women regents, adelaide, italy
+summary: Adelaide of Italy (931 – 16 December 999 AD), also called Adelaide of Burgundy, was Holy Roman Empress by marriage to Emperor Otto the Great. She was crowned with him by Pope John XII in Rome on 2 February 962.
+tags: 999 deaths, 10th-century women regents, adelaide, italy
 ---
 
-Adelaide of Italy ( ; 931 – 16 December 999 AD), also called Adelaide of Burgundy , was Holy Roman Empress by marriage to Emperor Otto the Great. She was crowned with him by Pope John XII in Rome on 2 February 962. She was the first German queen more consistently designated as consors regni , denoting a "co-bearer of royalty" who shared power with her husband. She was essential as a model for future consorts regarding both status and political influence. She was regent of the Holy Roman Empire as the guardian of her grandson in 991–995.
+Adelaide of Italy (931 – 16 December 999 AD), also called Adelaide of Burgundy, was Holy Roman Empress by marriage to Emperor Otto the Great. She was crowned with him by Pope John XII in Rome on 2 February 962. She was the first German queen more consistently designated as consors regni, denoting a "co-bearer of royalty" who shared power with her husband. She was essential as a model for future consorts regarding both status and political influence. She was regent of the Holy Roman Empire as the guardian of her grandson in 991–995.
 ## Life
 ## Early life
 Adelaide was born in Orbe Castle, Orbe, Kingdom of Upper Burgundy (now in modern-day Switzerland), to Rudolf II of Burgundy, a member of the Elder House of Welf, and Bertha of Swabia.
@@ -26,7 +26,7 @@ Adelaide wielded a great amount of power during her husband's reign, as evidence
 ## Otto II's era
 In the years following Otto I's death, Adelaide exerted a powerful influence at court. However, Adelaide was in conflict with her daughter-in-law, the Byzantine princess Theophanu, as only one woman could be queen and hold the associated functions and powers at court. Adelaide was able to maintain the title imperatrix augusta even though Theophanu now also used it. Moreover, Theophanu opposed Adelaide in the use of her dowry lands, which Adelaide wanted to continue to use and donate to ecclesiastical institutions, ensuring her power base. Adelaide had the right to make transactions of her Italian lands as she pleased, but she needed the permission of the emperor to use her Ottonian lands. Adelaide also sided with her extended kin against Otto II. Wilson compares this action with those of other royal women: "Royal women possessed agency and did not always do the bidding of male relatives. Engelberge greatly influenced her husband, Emperor Louis II, in his attempts to extend imperial control to southern Italy in the 870s. Matilda’s favouritism for her younger son Heinrich caused Otto I considerable trouble, while Adelaide sided with her extended kin against her own son, Otto II, until he temporarily exiled her to Burgundy in 978. Agency was clearest during regencies, because these lacked formal rules, offering scope for forceful personalities to assert themselves." After being expelled from court by Otto II in 978, she divided her time between living in Italy in the royal palace of Pavia and Arles with her brother Conrad I, King of Burgundy, through whom she was finally reconciled with her son. In 983 (shortly before his death) Otto II appointed her his viceroy in Italy.
 ## Regency
-In 983, her son Otto II died and was succeeded by Adelaide's grandson Otto III under the regency of Theophanu while Adelaide remained in Italy. For some time, Adelaide and Theophanu were able to put aside their separate interests and work together to ensure Otto III's succession. This is seen through their joint appearance in the charters. According to the Annales Quedlinburgenses , after Otto II's death, Henry, duke of Bavaria kidnapped Otto III. The narrative claims that Adelaide returned from Lombardy to join with Theophanu, Matilda, and other leaders of Europe and reclaim the child.
+In 983, her son Otto II died and was succeeded by Adelaide's grandson Otto III under the regency of Theophanu while Adelaide remained in Italy. For some time, Adelaide and Theophanu were able to put aside their separate interests and work together to ensure Otto III's succession. This is seen through their joint appearance in the charters. According to the Annales Quedlinburgenses, after Otto II's death, Henry, duke of Bavaria kidnapped Otto III. The narrative claims that Adelaide returned from Lombardy to join with Theophanu, Matilda, and other leaders of Europe and reclaim the child.
 When Theophanu died in 991, Adelaide assumed regency on behalf of Otto III until he reached legal majority three years later. Adelaide's role in establishing Otto's position can be seen in a letter Otto III wrote to his grandmother in 996: "According to your [Adelheid’s] wishes and desires, the divinity has conferred the rights of an empire on us [Otto III] with a happy outcome".
 Troubles in the East continued under Adelaide, as Boleslaus of Bohemia wavered in his loyalty. In 992, there was war between Bohemia and Poland, and again like in Theophanu's time, the Ottonian regime sided with Poland. Jestice comments that, "Christianity was not re-established in the land of the Liutizi during their lifetimes. But there were territorial gains, and by 987 it was possible to begin rebuilding destroyed fortresses along the Elbe". A Saxon army, with Otto III's presence, took Brandenburg in 991. The reports that there was another expedition in 992.
 Thietmar of Merseburg reports that Otto III dismissed his grandmother after his mother's death, but Althoff doubts this story. Even after Otto attained majority, Adelaide often accompanied him in his travels and influenced him, along with other women.
@@ -55,16 +55,16 @@ The most famous representation of Adelaide in German art belongs to a group of s
 - Adelaide of Burgundy is the main character of the opera l'Adelaide (1672) by Antonio Sartorio.
 - Adelaide is the subject of a 1723 opera by Nicola Porpora, where she was played by the great castrato Farinelli en travesti.
 - Lotario is a 1729 opera seria in three acts by George Frideric Handel. It is a fictionalisation of some events in the life of Adelaide.
-- Adelaide is the heroine of Adelaide di Borgogna , an opera with two acts (1817) by Gioachino Rossini (music) and Giovanni Schmidt (libretto).
-- Adelaide is the heroine of William Bernard McCabe's 1856 novel Adelaide, Queen of Italy, or The Iron Crown .
+- Adelaide is the heroine of Adelaide di Borgogna, an opera with two acts (1817) by Gioachino Rossini (music) and Giovanni Schmidt (libretto).
+- Adelaide is the heroine of William Bernard McCabe's 1856 novel Adelaide, Queen of Italy, or The Iron Crown.
 ## Books and novels
-- Adelheid, Mutter der Königreiche ( Adelaide, Mother of Kingdoms) published in 1936 by Gertrud Bäumer.
+- Adelheid, Mutter der Königreiche (Adelaide, Mother of Kingdoms) published in 1936 by Gertrud Bäumer.
 - Die fremde Königin (The Foreign Queen), published in 2017, Adelaide is one of the central characters in Rebecca Gablé's novel.
 - Empress Adelheid and Countess Matilda: medieval female rulership and the foundations of European society by Penelope Nash (2017).
 - Imperial ladies of the Ottonian Dynasty: women and rule in tenth-century Germany by Phyllis G. Jestice (2018)
 - God's Maidservant: The story of Adelaide of Italy (Women of the Dark Ages) by Anna Chant (2017)
 ## Artwork
 - San Giuseppe con Gesù Bambino tra Sant'Adelaide, Sant'Antonio da Padova, San Lupo e San Michele arcangelo by Francesco Coghetti, 1828
-- Adelaide is a featured figure on Judy Chicago's installation piece The Dinner Party , being represented as one of the 999 names on the Heritage Floor, with the related place setting of Theodora (wife of Justinian I).
+- Adelaide is a featured figure on Judy Chicago's installation piece The Dinner Party, being represented as one of the 999 names on the Heritage Floor, with the related place setting of Theodora (wife of Justinian I).
 
 Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/wiki/Adelaide_of_Italy

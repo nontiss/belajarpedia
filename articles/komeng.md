@@ -1,11 +1,11 @@
 ---
 title: Komeng
 category: Pelawak laki-laki Indonesia
-summary: Alfiansyah Bustami ( ), lebih dikenal sebagai Komeng , adalah pelawak, pemeran, penyiar radio, presenter, dan politikus Indonesia.
-tags: pelawak laki-laki indonesia, pembawa acara televisi indonesia, pemeran laki-laki indonesia, komeng
+summary: Alfiansyah Bustami, lebih dikenal sebagai Komeng, adalah pelawak, pemeran, penyiar radio, presenter, dan politikus Indonesia.
+tags: pembawa acara televisi indonesia, pemeran laki-laki indonesia, komeng
 ---
 
-Alfiansyah Bustami ( ), lebih dikenal sebagai Komeng , adalah pelawak, pemeran, penyiar radio, presenter, dan politikus Indonesia. Komeng mulai berpartisipasi dalam sebuah judul acara komedi pada tahun 1989 dan mendapatkan popularitas saat tampil dalam acara komedi sepanjang tahun 1990-an. Ia berpartisipasi dalam Pemilihan umum legislatif Indonesia 2024 sebagai calon Dewan Perwakilan Daerah untuk Jawa Barat, dan terpilih dengan lebih dari 5 juta suara, menjadikannya calon dengan suara terbanyak dibandingkan calon legislatif Indonesia manapun, hingga saat ini.
+Alfiansyah Bustami, lebih dikenal sebagai Komeng, adalah pelawak, pemeran, penyiar radio, presenter, dan politikus Indonesia. Komeng mulai berpartisipasi dalam sebuah judul acara komedi pada tahun 1989 dan mendapatkan popularitas saat tampil dalam acara komedi sepanjang tahun 1990-an. Ia berpartisipasi dalam Pemilihan umum legislatif Indonesia 2024 sebagai calon Dewan Perwakilan Daerah untuk Jawa Barat, dan terpilih dengan lebih dari 5 juta suara, menjadikannya calon dengan suara terbanyak dibandingkan calon legislatif Indonesia manapun, hingga saat ini.
 ## Kehidupan awal
 Komeng menempuh pendidikan awalnya di SD Negeri 4 Citeureup, Bogor (1976–1983), kemudian dilanjutkan ke SMP Taman Siswa Jakarta (1983–1986), dan SMA Swasta Taman Madya IV (1986–1989). Sebelum menjadi komedian, Komeng pernah kuliah di Akademi Bisnis Indonesia, tetapi tidak tamat. Selama berkuliah ia pernah menjadi anggota Himpunan Mahasiswa Islam Komisariat ABA-ABI di tahun 1990-an.
 Setelah tiga kali berpindah tempat kuliah, pada 2014 hingga 2018, Komeng menjalani studi dalam jurusan manajemen dan meraih gelar Sarjana Ekonomi dari Sekolah Tinggi Ilmu Ekonomi Tribuana, Bekasi. Skripsinya berjudul "Pengaruh Disiplin dan Pemberdayaan terhadap Profesionalisme Anggota Persatuan Seniman Komedi Indonesia Jawa Barat".

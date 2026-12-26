@@ -2,11 +2,11 @@
 title: Nokia X
 category: Perangkat Android
 summary: Nokia X adalah ponsel cerdas tingkat menengah yang dikembangkan oleh Nokia, diperkenalkan sebagai bagian dari keluarga Nokia X yang baru pada tanggal 24 Februari 2014.
-tags: perangkat android, telepon pintar, telepon genggam nokia, nokia
+tags: telepon pintar, telepon genggam nokia, nokia
 ---
 
 Nokia X adalah ponsel cerdas tingkat menengah yang dikembangkan oleh Nokia, diperkenalkan sebagai bagian dari keluarga Nokia X yang baru pada tanggal 24 Februari 2014. Nokia X menjalankan versi Android yang dimodifikasi (bercabang), yang disebut sebagai platform perangkat lunak Nokia X. Perangkat dikirim pada hari yang sama dengan pembukaan, dengan Nokia menargetkan produk untuk pasar negara berkembang. Saat ini dijual dan dikelola oleh Microsoft Mobile. Pada tanggal 17 Juli 2014, Microsoft mengumumkan bahwa mereka akan menghentikan lini.
-Nokia X sebelumnya dalam pengembangan dikenal sebagai Normandy , Project N , proyek Asha di Linux dan MView .
+Nokia X sebelumnya dalam pengembangan dikenal sebagai Normandy, Project N, proyek Asha di Linux dan MView.
 ## Latar belakang
 ## Menguak
 Ponsel ini diperkenalkan oleh Stephen Elop pada Mobile World Congress 2014 di Barcelona. Bertentangan dengan kebocoran sebelumnya, dua varian, Nokia X dan Nokia X+ yang dirilis, dengan Nokia X+ memiliki 768 MB RAM, sebagai lawan dari 512 MB RAM, serta dengan kartu microSD disertakan dalam kotak.

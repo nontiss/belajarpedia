@@ -1,11 +1,11 @@
 ---
 title: Sudamala
 category: Mahabharata
-summary: Kakawin Sudamala (Jawa: ) adalah karya sastra berbahasa Jawa Kuno peninggalan Kerajaan Majapahit, sekitar abad ke-14 hingga ke-16 Masehi.
-tags: mahabharata, mitologi jawa, sudamala
+summary: Kakawin Sudamala (Jawa) adalah karya sastra berbahasa Jawa Kuno peninggalan Kerajaan Majapahit, sekitar abad ke-14 hingga ke-16 Masehi.
+tags: mitologi jawa, sudamala
 ---
 
-Kakawin Sudamala (Jawa: ) adalah karya sastra berbahasa Jawa Kuno peninggalan Kerajaan Majapahit, sekitar abad ke-14 hingga ke-16 Masehi. Naskah ini bercerita tentang kutukan yang menimpa Batari Uma (Umayi), istri Batara Guru (Siwa), akibat durhaka terhadap suaminya. Untuk membebaskan dirinya dari kutukan tersebut, ia harus diruwat oleh putra bungsu Pandu yang bernama Sadewa (Sahadewa).
+Kakawin Sudamala (Jawa) adalah karya sastra berbahasa Jawa Kuno peninggalan Kerajaan Majapahit, sekitar abad ke-14 hingga ke-16 Masehi. Naskah ini bercerita tentang kutukan yang menimpa Batari Uma (Umayi), istri Batara Guru (Siwa), akibat durhaka terhadap suaminya. Untuk membebaskan dirinya dari kutukan tersebut, ia harus diruwat oleh putra bungsu Pandu yang bernama Sadewa (Sahadewa).
 ## Penokohan
 Kisah ini merupakan karya asli pujangga Jawa, tetapi nama para tokoh utama dalam naskah ini (Durga, Siwa, Sadewa) diambil dari cerita Hindu dan wiracarita Mahabharata dari India, sementara beberapa tokoh pendamping (Kalantaka, Kalanjaya) tidak diambil dari cerita Hindu India. Kisah ini merupakan suatu interpolasi (cerita sisipan) karya pujangga Jawa yang tidak akan ditemukan dalam naskah-naskah Hindu dari India.
 ## Kisah

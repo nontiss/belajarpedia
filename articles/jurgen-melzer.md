@@ -1,12 +1,12 @@
 ---
 title: Jürgen Melzer
 category: Petenis Austria
-summary: Jürgen Melzer ( ) adalah pelatih tenis Austria dan mantan pemain tenis profesional.
-tags: petenis austria, melzer
+summary: Jürgen Melzer adalah pelatih tenis Austria dan mantan pemain tenis profesional.
+tags: melzer
 ---
 
-Jürgen Melzer ( ) adalah pelatih tenis Austria dan mantan pemain tenis profesional. Melzer mencapai peringkat tunggal tertinggi sepanjang kariernya yaitu peringkat 8 dunia pada bulan April 2011, dan peringkat ganda yaitu peringkat 6 dunia pada bulan September 2010. Ia memiliki adik laki-laki, Gerald Melzer, yang bermain ganda bersamanya di beberapa turnamen.
-Pada tahun 1999, Melzer memenangkan gelar tunggal putra di Wimbledon. Selama bertahun-tahun, ia dikenal sebagai salah satu pemain terbaik dalam tur yang tidak pernah maju melewati putaran ketiga turnamen besar . Ia mengakhirinya dengan mencapai semifinal Prancis Terbuka 2010, kalah dari Rafael Nadal setelah bangkit dari ketertinggalan dua set untuk mengalahkan Novak Djokovic di perempat final.
+Jürgen Melzer adalah pelatih tenis Austria dan mantan pemain tenis profesional. Melzer mencapai peringkat tunggal tertinggi sepanjang kariernya yaitu peringkat 8 dunia pada bulan April 2011, dan peringkat ganda yaitu peringkat 6 dunia pada bulan September 2010. Ia memiliki adik laki-laki, Gerald Melzer, yang bermain ganda bersamanya di beberapa turnamen.
+Pada tahun 1999, Melzer memenangkan gelar tunggal putra di Wimbledon. Selama bertahun-tahun, ia dikenal sebagai salah satu pemain terbaik dalam tur yang tidak pernah maju melewati putaran ketiga turnamen besar. Ia mengakhirinya dengan mencapai semifinal Prancis Terbuka 2010, kalah dari Rafael Nadal setelah bangkit dari ketertinggalan dua set untuk mengalahkan Novak Djokovic di perempat final.
 Melzer memperoleh pencapaian lebih besar di nomor ganda, memenangi gelar ganda putra pada Kejuaraan Wimbledon 2010 dan AS Terbuka 2011 bersama Philipp Petzschner, serta gelar ganda campuran pada Kejuaraan Wimbledon 2011 bersama Iveta Benešová.
 ## Karier
 ## 2010: Semifinal Prancis Terbuka, debut 10 ganda teratas

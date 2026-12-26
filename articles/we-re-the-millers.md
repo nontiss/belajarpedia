@@ -2,7 +2,7 @@
 title: We're the Millers
 category: Film berbahasa Inggris
 summary: We're the Millers adalah film komedi perjalanan Amerika Serikat tahun 2013 yang disutradarai oleh Rawson Marshall Thurber, dan dibintangi oleh Jennifer Aniston, Jason Sudeikis, Emma Roberts, Will Poulter, Nick Offerman, Kathryn Hahn, Molly
-tags: film berbahasa inggris, film amerika serikat tahun 2013, film yang disutradarai rawson marshall thurber, millers
+tags: film amerika serikat tahun 2013, film yang disutradarai rawson marshall thurber, millers
 ---
 
 We're the Millers adalah film komedi perjalanan Amerika Serikat tahun 2013 yang disutradarai oleh Rawson Marshall Thurber, dan dibintangi oleh Jennifer Aniston, Jason Sudeikis, Emma Roberts, Will Poulter, Nick Offerman, Kathryn Hahn, Molly Quinn dan Ed Helms. Skenario film ini ditulis oleh Bob Fisher, Steve Faber, Sean Anders dan John Morris, berdasarkan cerita karya Fisher dan Faber. Alur ceritanya mengikuti seorang pengedar ganja kecil-kecilan (Sudeikis) yang meyakinkan tetangganya untuk membantunya dengan berpura-pura menjadi keluarganya agar dapat menyelundupkan narkoba dari Meksiko ke Amerika Serikat.
@@ -26,6 +26,6 @@ Were the Millers meraup keuntungan lebih dari tujuh kali lipat anggarannya yaitu
 Di Rotten Tomatoes, We're the Millers mendapat peringkat persetujuan 48% berdasarkan 159 ulasan dengan peringkat rata-rata 5,5/10. Konsensus kritis situs tersebut berbunyi, " We're the Millers menyia-nyiakan potensinya dengan cerita yang tidak merata dan disusun dengan malas." Di Metacritic, film ini mendapat skor 44 dari 100 berdasarkan 38 kritikus, yang menunjukkan "ulasan campuran atau rata-rata". Penonton yang disurvei oleh CinemaScore memberi film ini nilai rata-rata "A-" pada skala A+ hingga F.
 ## Penghargaan
 ## Pembatalan sekuel
-Pada 25 Februari 2014, Warner Bros. Pictures dan New Line Cinema mengumumkan bahwa sekuel We're the Millers sedang dalam pengembangan, berjudul We're Still the Millers , dengan Adam Sztykiel menulis naskahnya. Pada Maret 2023, saat mempromosikan Murder Mystery 2 , Jennifer Aniston mengonfirmasi bahwa sekuel tersebut dibatalkan.
+Pada 25 Februari 2014, Warner Bros. Pictures dan New Line Cinema mengumumkan bahwa sekuel We're the Millers sedang dalam pengembangan, berjudul We're Still the Millers, dengan Adam Sztykiel menulis naskahnya. Pada Maret 2023, saat mempromosikan Murder Mystery 2, Jennifer Aniston mengonfirmasi bahwa sekuel tersebut dibatalkan.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/We're_the_Millers

@@ -1,11 +1,11 @@
 ---
 title: Pfizer
 category: Pfizer
-summary: Pfizer Inc. ( ) adalah sebuah perusahaan farmasi asal Amerika. Perusahaan ini merupakan salah satu perusahaan farmasi terbesar di dunia dan menempati peringkat ke-57 dalam daftar Fortune 500 tahun 2018.
-tags: pfizer
+summary: Pfizer Inc. adalah sebuah perusahaan farmasi asal Amerika. Perusahaan ini merupakan salah satu perusahaan farmasi terbesar di dunia dan menempati peringkat ke-57 dalam daftar Fortune 500 tahun 2018.
+tags:
 ---
 
-Pfizer Inc. ( ) adalah sebuah perusahaan farmasi asal Amerika. Perusahaan ini merupakan salah satu perusahaan farmasi terbesar di dunia dan menempati peringkat ke-57 dalam daftar Fortune 500 tahun 2018.
+Pfizer Inc. adalah sebuah perusahaan farmasi asal Amerika. Perusahaan ini merupakan salah satu perusahaan farmasi terbesar di dunia dan menempati peringkat ke-57 dalam daftar Fortune 500 tahun 2018.
 Berkantor pusat di New York City, Pfizer mengembangkan dan memproduksi obat dan vaksin untuk berbagai macam disiplin medis, termasuk imunologi, onkologi, kardiologi, endokrinologi, dan neurologi. Produknya meliputi obat blockbuster Lipitor (atorvastatin), yang digunakan untuk menurunkan kolesterol darah LDL; Lyrica (pregabalin) untuk nyeri neuropatik dan fibromialgia; Diflucan (flukonazol), sebuah medikasi antijamur oral; Zithromax (azitromisin), sebuah antibiotik; Viagra (sildenafil) untuk disfungsi erektil; dan Celebrex (juga Celebra, selekoksib), sebuah obat antiinflamasi nonsteroid.
 Pada tahun 2016, Pfizer Inc. diperkirakan akan bergabung dengan Allergan untuk membentuk "Pfizer plc", dalam sebuah kesepakatan yang diperkirakan bernilai US$160 miliar. Namun penggabungan tersebut dibatalkan pada bulan April 2016, karena adanya aturan baru dari Departemen Keuangan Amerika Serikat mengenai inversi pajak, sebuah metode penghindaran pajak yang dilakukan dengan cara bergabung dengan perusahaan dari luar Amerika Serikat.
 Pada tanggal 19 Desember 2018, Pfizer mengumumkan penggabungan divisi perawatan kesehatan ritel miliknya dengan GlaxoSmithKline, di mana GlaxoSmithKline akan memegang 68% saham perusahaan tersebut.

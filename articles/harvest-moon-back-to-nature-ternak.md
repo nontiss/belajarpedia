@@ -2,7 +2,7 @@
 title: Harvest Moon:Back To Nature/Ternak
 category: Buku pelajaran
 summary: Setelah kamu mengelola perkebunan, selanjutnya kamu dapat mulai memelihara ternak. Kamu dapat memelihara ayam, kuda, sapi, domba, anjing, dan ikan.
-tags: harvest moon  back to nature, harvest, nature, ternak
+tags: harvest moon back to nature, harvest, nature, ternak
 ---
 
 Setelah kamu mengelola perkebunan, selanjutnya kamu dapat mulai memelihara ternak. Kamu dapat memelihara ayam, kuda, sapi, domba, anjing, dan ikan. Meskipun cara pemeliharaan semua hewan hampir sama tetapi ada beberapa perbedaan yang harus kamu pelajari. Dengan beternak kamu dapat menambah pendapatan, tetapi jangan lupa untuk memasukkan ternakmu ke dalam kandang pada saat hari hujan atau salju turun. Jika ingin lebih mengetahui tentang cuaca yang akan datang dapat dilihat diacara TV Berita

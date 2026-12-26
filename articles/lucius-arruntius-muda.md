@@ -2,7 +2,7 @@
 title: Lucius Arruntius Muda
 category: Kelahiran abad ke-1 SM
 summary: Lucius Arruntius Muda (sebelum 27 SM – 37 M) merupakan seorang senator Romawi yang dipuji oleh sejarawan Romawi Tacitus. Ia tinggal pada sebagian besar masa pemerintahan dua kaisar Romawi pertama Augustus dan Tiberius.
-tags: kelahiran abad ke-1 sm, kematian 37, romawi abad ke-1 sm, lucius, arruntius
+tags: kematian 37, romawi abad ke-1 sm, lucius, arruntius
 ---
 
 Lucius Arruntius Muda (sebelum 27 SM – 37 M) merupakan seorang senator Romawi yang dipuji oleh sejarawan Romawi Tacitus. Ia tinggal pada sebagian besar masa pemerintahan dua kaisar Romawi pertama Augustus dan Tiberius. Pada tahun 6 M ia ditunjuk sebagai konsul dan gubernur Hispania Tarraconensis sekitar 25 M in absentia yang ia atur selama lebih dari 10 tahun. Sepanjang bagian akhir hidupnya ia diganggu oleh permusuhan dari para prefektur Pengawal Praetoria, Sejanus dan Macro yang memuncak pada kematiannya pada tahun 37 M setelah diseret pada rekayasa tuduhan tidak sopan pada calon kaisar Tiberius.

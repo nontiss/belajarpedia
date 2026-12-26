@@ -2,7 +2,7 @@
 title: Warna primer
 category: Warna
 summary: Warna primer menurut teori warna pigmen dari Brewster adalah warna-warna dasar. Warna-warna lain dibentuk dari kombinasi warna-warna primer.
-tags: warna, primer
+tags: primer
 ---
 
 Warna primer menurut teori warna pigmen dari Brewster adalah warna-warna dasar. Warna-warna lain dibentuk dari kombinasi warna-warna primer.
@@ -14,13 +14,13 @@ Banyak dari jenis burung dan binatang marsupial merupakan makhluk tetrachromat.
 ## Warna primer aditif
 Warna primer aditif adalah warna primer cahaya. Alat/media yang menggabungkan pancaran cahaya untuk menciptakan sensasi warna menggunakan sistem warna aditif. Televisi adalah yang paling umum. Warna primer aditif adalah merah, hijau dan biru. Campuran warna cahaya merah dan hijau, menghasilkan nuansa warna kuning atau orange. Campuran hijau dan biru menghasilkan nuansa cyan, sedangkan campuran merah dan biru menhasilkan nuansa ungu dan magenta. Campuran dengan proporsi seimbang dari warna aditif primer menghasilkan nuansa warna kelabu; jika ketiga warna ini disaturasikan penuh, maka hasilnya adalah warna putih. Ruang warna/model warna yang dihasilkan disebut dengan RGB (red, green, blue).
 ## RGB
-Merah, Hijau, Biru / RGB ( Red, Green, Blue ) merupakan warna primer aditif. Khususnya digunakan dalam seni rupa (seni lukis). Ruang warna RGB membentuk triad warna primer dalam sebuah lingkaran warna standar; juga warna sekunder: violet, orange/jingga dan hijau. Triad warna tersusun dari 3 warna yang ekuidistan (berjarak sama) dalam sebuah lingkaran warna.
+Merah, Hijau, Biru / RGB (Red, Green, Blue) merupakan warna primer aditif. Khususnya digunakan dalam seni rupa (seni lukis). Ruang warna RGB membentuk triad warna primer dalam sebuah lingkaran warna standar; juga warna sekunder: violet, orange/jingga dan hijau. Triad warna tersusun dari 3 warna yang ekuidistan (berjarak sama) dalam sebuah lingkaran warna.
 ## Warna primer subtraktif
 Warna primer subtraktif adalah warna primer pantulan cahaya. Media yang menggunakan pantulan cahaya untuk menghasilkan warna memakai metode campuran warna subtraktif.
 ## RGB
-Merah, Hijau, Biru / RGB ( Red, Green, Blue ) bisa merupakan warna primer subtraktif tetapi tidak digunakan dalam industri percetakan.
+Merah, Hijau, Biru / RGB (Red, Green, Blue) bisa merupakan warna primer subtraktif tetapi tidak digunakan dalam industri percetakan.
 ## CMYK
-Dalam industri percetakan, untuk menghasilkan warna bervariasi, diterapkan pemakaian warna primer subtraktif : magenta, kuning dan cyan dalam ukuran yang bermacam-macam.
+Dalam industri percetakan, untuk menghasilkan warna bervariasi, diterapkan pemakaian warna primer subtraktif: magenta, kuning dan cyan dalam ukuran yang bermacam-macam.
 Campuran kuning dan cyan menghasilkan nuansa warna hijau; campuran kuning dengan magenta menghasilkan nuansa warna merah, sedangkan campuran magenta dengan cyan menghasilkan nuansa biru. Dalam teori, campuran tiga pigmen ini dalam ukuran yang seimbang akan menghasilkan nuansa warna kelabu, dan akan menjadi hitam jika ketiganya disaturasikan secara penuh, tetapi dalam praktik hasilnya cenderung menjadi warna kotor kecoklatan. Oleh karena itu, sering kali dipakai warna keempat, yaitu hitam, sebagai tambahan dari cyan, magenta dan kuning.
 Ruang warna yang dihasilkan lantas disebut dengan CMYK (Cyan, Magenta, Yellow, Black). Hitam disebut dengan "K" (key) dari istilah "key plate" dalam percetakan (plat cetak yang menciptakan detail artistik pada gambar, biasanya menggunakan warna tinta hitam).
 ## Warna primer dasar umum

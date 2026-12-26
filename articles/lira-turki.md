@@ -1,13 +1,13 @@
 ---
 title: Lira Turki
 category: Mata uang Eropa
-summary: Lira Turki (bahasa Turki: Türkiye lirası ; simbol: ₺ ; kode: TRY ; biasanya disingkat sebagai TL ) adalah mata uang negara Turki dan Siprus Utara. Satu lira Turki dibagi menjadi seratus kuruş .
-tags: mata uang eropa, iso 4217, turki
+summary: Lira Turki (bahasa Turki: Türkiye lirası; simbol: ₺; kode: TRY; biasanya disingkat sebagai TL) adalah mata uang negara Turki dan Siprus Utara. Satu lira Turki dibagi menjadi seratus kuruş.
+tags: iso 4217, turki
 ---
 
-Lira Turki (bahasa Turki: Türkiye lirası ; simbol: ₺ ; kode: TRY ; biasanya disingkat sebagai TL ) adalah mata uang negara Turki dan Siprus Utara. Satu lira Turki dibagi menjadi seratus kuruş .
+Lira Turki (bahasa Turki: Türkiye lirası; simbol: ₺; kode: TRY; biasanya disingkat sebagai TL) adalah mata uang negara Turki dan Siprus Utara. Satu lira Turki dibagi menjadi seratus kuruş.
 ## Lira Turki Kedua (2005–sekarang)
-Lira Turki Baru ( , disingkat YTL ) adalah mata uang Turki yang baru, yang setiap satuannya dibagi menjadi 100 kuruş.
+Lira Turki Baru (disingkat YTL) adalah mata uang Turki yang baru, yang setiap satuannya dibagi menjadi 100 kuruş.
 YTL, yang mulai dipakai pada tanggal 1 Januari 2005, menggantikan mata uang Lira Turki lama (TRY). Nilai Lira Turki Baru ialah 1.000.000 Lira Turki lama. Dengan kata lain, enam digit nol dihilangkan.
 ## Kertas dan koin
 - Kertas: 5, 10, 20,50, 100, dan 200 TL.

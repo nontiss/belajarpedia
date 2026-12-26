@@ -2,7 +2,7 @@
 title: Sel saraf
 category: Sel saraf
 summary: Sel saraf atau neuron merupakan satuan kerja utama sistem saraf yang berfungsi menghantarkan impuls listrik sebagai respons terhadap stimulus (rangsang). Jutaan neuron membentuk sistem saraf.
-tags: sel saraf, saraf
+tags: saraf
 ---
 
 Sel saraf atau neuron merupakan satuan kerja utama sistem saraf yang berfungsi menghantarkan impuls listrik sebagai respons terhadap stimulus (rangsang). Jutaan neuron membentuk sistem saraf. Neuron merupakan komponen utama jaringan saraf pada semua hewan, kecuali spons dan placozoa. Tumbuhan dan jamur tidak memiliki sel saraf.

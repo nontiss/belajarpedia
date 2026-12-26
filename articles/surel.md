@@ -1,11 +1,11 @@
 ---
 title: Surel
 category: Surat elektronik
-summary: Surat elektronik atau pos elektronik , biasanya disingkat surel atau pos-el ( ) adalah sarana kirim mengirim surat melalui jalur jaringan komputer, misalnya internet.
-tags: surat elektronik, 1000 artikel penting wikipedia, surel
+summary: Surat elektronik atau pos elektronik, biasanya disingkat surel atau pos-el adalah sarana kirim mengirim surat melalui jalur jaringan komputer, misalnya internet.
+tags: surel
 ---
 
-Surat elektronik atau pos elektronik , biasanya disingkat surel atau pos-el ( ) adalah sarana kirim mengirim surat melalui jalur jaringan komputer, misalnya internet.
+Surat elektronik atau pos elektronik, biasanya disingkat surel atau pos-el adalah sarana kirim mengirim surat melalui jalur jaringan komputer, misalnya internet.
 Dengan surat konvensional, pengirim perlu membayar per pengiriman dengan membeli prangko. Namun, surel umumnya biaya yang dikeluarkan hanyalah biaya untuk membayar sambungan internet. Namun ada pengecualian, misalnya surel ke ponsel, kadang pembayarannya ditagih per pengiriman.
 ## Sejarah
 Surat elektronik sudah mulai dipakai pada tahun 1960-an. Pada saat itu internet belum terbentuk, yang ada hanyalah kumpulan komputer bingkai utama yang terbentuk sebagai jaringan. Mulai tahun 1980-an, surat elektronik sudah bisa dinikmati oleh khalayak umum. Sekarang ini banyak perusahaan pos di berbagai negara yang menurun penghasilannya disebabkan masyarakat sudah tidak memakai jasa pos lagi.
@@ -17,17 +17,17 @@ Pesan surel pertama kali yang dikirim oleh Ray pada 1971 merupakan surel pertama
 Struktur alamat surel, sebagai contoh:
 Keterangan:
 ## Metode pengiriman
-Untuk mengirim surat elektronik kita memerlukan suatu program mail-client . Surat elektronik yang kita kirim akan melalui beberapa poin sebelum sampai di tujuan. Mulai dari surat elektronik dikirim → Internet → POP3 server penyedia surel penerima → mail client (di komputer si penerima) → surat elektronik dibaca si penerima
+Untuk mengirim surat elektronik kita memerlukan suatu program mail-client. Surat elektronik yang kita kirim akan melalui beberapa poin sebelum sampai di tujuan. Mulai dari surat elektronik dikirim → Internet → POP3 server penyedia surel penerima → mail client (di komputer si penerima) → surat elektronik dibaca si penerima
 Terlihat surat elektronik yang terkirim hanya melalui 5 poin (selain komputer pengirim dan penerima). Sebenarnya lebih dari itu sebab setelah surat elektronik meninggalkan POP3 server maka itu akan melalui banyak server-server lainnya. Tidak tertutup kemungkinan surat elektronik yang kita kirim disadap orang lain. Maka dari itu bila surat elektronik yang kita kirim mengandung isi yang sensitif sebaiknya kita melakukan tindakan pencegahan, dengan mengacak (enkripsi) data dalam surat elektronik tersebut (contohnya menggunakan PGP, sertifikat digital, dan lain-lain)
 ## Cara membaca
-Surat elektronik pada mulanya disimpan di dalam sebuah mailserver . Biasanya bila seseorang memakai koneksi ISP untuk sambungan ke internet, ia akan diberikan satu surat elektronik gratis. Surat elektronik yang diterima akan disimpan di server surat elektronik ISP.
+Surat elektronik pada mulanya disimpan di dalam sebuah mailserver. Biasanya bila seseorang memakai koneksi ISP untuk sambungan ke internet, ia akan diberikan satu surat elektronik gratis. Surat elektronik yang diterima akan disimpan di server surat elektronik ISP.
 Ada dua cara untuk mengakses surat elektronik:
-- Dengan cara menggunakan peramban web, seperti Mozilla Firefox. Metode ini disebut sebagai web-based , artinya kita menggunakan media web sebagai perantara ke kotak surat elektronik. Contoh: Yahoo! Mail dan Gmail. Untuk menggunakannya, pengguna haruslah dalam keadaan daring. Layanan surat elektronik berbasis web biasanya disediakan oleh penyelenggara layanan surel gratis.
+- Dengan cara menggunakan peramban web, seperti Mozilla Firefox. Metode ini disebut sebagai web-based, artinya kita menggunakan media web sebagai perantara ke kotak surat elektronik. Contoh: Yahoo! Mail dan Gmail. Untuk menggunakannya, pengguna haruslah dalam keadaan daring. Layanan surat elektronik berbasis web biasanya disediakan oleh penyelenggara layanan surel gratis.
 - Menggunakan program pengakses surat elektronik, seperti: Microsoft Outlook, Windows Mail, Mozilla Thunderbird. Dengan menggunakan program seperti ini, seseorang harus mengetahui konfigurasi yang bisa didapat dari ISP. Keuntungannya adalah dapat membaca surat elektronik tanpa perlu terhubung secara terus-menerus dengan internet dan puluhan surat elektronik dapat diterima dan dikirimkan secara bersama-sama sekaligus. Kelebihan yang lainnya adalah perangkat lunak ini menyediakan fungsi-fungsi penyuntingan dan pembacaan surel secara luring. Dengan demikian biaya koneksi ke internet dapat dihemat.
 ## Etika
 Etika dalam surat elektronik sama dengan etika dalam menulis surat biasa. Ada surat elektronik yang isinya formal ada yang informal. Beberapa poin penting:
 - Jangan mengirim surat elektronik dengan lampiran yang terlalu besar (lebih dari 512 kB). Tidak semua orang mempunyai akses Internet yang cepat, dan ada kemungkinan lampiran tersebut melebihi kapasitas surat elektronik penerima, sehingga akan ditolak mailserver penerima. Selain itu, perhatikan juga bahwa beberapa penyedia surat elektronik juga menerapkan batasan tentang jumlah, jenis, dan ukuran surat elektronik yang dapat diterima (dan dikirim) penggunanya,
-- Jangan mengirim lanjut ( forward ) surat elektronik tanpa berpikir kegunaan bagi orang yang dituju.
+- Jangan mengirim lanjut (forward) surat elektronik tanpa berpikir kegunaan bagi orang yang dituju.
 - Selalu isi kolom subjek, jangan dibiarkan kosong.
 - Dalam mengutip tulisan orang lain, selalu usahakan mengutip seperlunya, jangan mau gampangnya mengutip seluruh tulisan orang itu:
 - dalam menjawab surat elektronik orang lain, kutip bagian yang kita tanggapi saja, selain lebih jelas juga tidak memakan waktu / jatah akses penerima,
@@ -36,7 +36,7 @@ Etika dalam surat elektronik sama dengan etika dalam menulis surat biasa. Ada su
 - Gunakan kata-kata dengan santun. Adakalanya sesuatu yang kita tulis akan terkesan berbeda dengan apa yang sebetulnya kita maksudkan.
 ## Keamanan
 Keamanan data di surat elektronik tidaklah terjamin dan selalu ada risiko terbuka untuk umum, dalam artian semua isinya dapat dibaca oleh orang lain. Hal ini disebabkan oleh karena surat elektronik itu akan melewati banyak server sebelum sampai di tujuan. Tidak tertutup kemungkinan ada orang yang menyadap surat elektronik yang dikirimkan tersebut.
-Surat elektronik dapat diamankan dengan melakukan enkripsi. Salah satu program enkripsi yang populer adalah PGP ( Pretty Good Privacy ). Dengan memakai PGP maka isi akan dienkripsi, dan hanya orang yang tertuju dapat mendekripsi dan membaca surat elektronik tersebut. Kerugiannya adalah membuat repot pihak pengirim dan penerima (karena keduanya harus memiliki program PGP, dan pengirim juga harus memiliki kunci umum penerima, dan melakukan enkripsi pesan dengan kunci tersebut).
+Surat elektronik dapat diamankan dengan melakukan enkripsi. Salah satu program enkripsi yang populer adalah PGP (Pretty Good Privacy). Dengan memakai PGP maka isi akan dienkripsi, dan hanya orang yang tertuju dapat mendekripsi dan membaca surat elektronik tersebut. Kerugiannya adalah membuat repot pihak pengirim dan penerima (karena keduanya harus memiliki program PGP, dan pengirim juga harus memiliki kunci umum penerima, dan melakukan enkripsi pesan dengan kunci tersebut).
 ## Masalah
 ## Batasan ukuran lampiran
 Pesan email dapat memiliki satu atau lebih lampiran, yang merupakan berkas tambahan yang dilampirkan ke dalam email. Lampiran umumnya mencakup dokumen Microsoft Word, dokumen PDF, dan gambar hasil pemindaian dari dokumen kertas. Pada prinsipnya, tidak ada batasan teknis pada ukuran atau jumlah lampiran. Namun, dalam praktiknya, klien email, server, dan penyedia layanan Internet menerapkan berbagai batasan pada ukuran berkas atau email lengkap – umumnya menjadi 25MB atau kurang. Selain itu, karena alasan teknis, ukuran lampiran seperti yang terlihat oleh sistem transportasi ini dapat berbeda dari apa yang dilihat oleh pengguna, yang dapat membingungkan pengirim ketika mencoba menilai apakah mereka dapat mengirim berkas melalui email dengan aman. Jika berkas lebih besar perlu dibagikan, berbagai layanan layanan hosting berkas tersedia dan umum digunakan.

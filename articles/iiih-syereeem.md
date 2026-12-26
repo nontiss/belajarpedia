@@ -2,12 +2,12 @@
 title: Iiih, syereeem!
 category: Buku tahun 1990
 summary: Iiih, syereem! adalah buku Seri Lupus yang kedelapan karya Hilman Hariwijaya yang diterbitkan pertama kali pada bulan Juli 1990.
-tags: buku tahun 1990, novel oleh hilman hariwijaya, syereeem
+tags: novel oleh hilman hariwijaya, syereeem
 ---
 
 Iiih, syereem! adalah buku Seri Lupus yang kedelapan karya Hilman Hariwijaya yang diterbitkan pertama kali pada bulan Juli 1990.
-Walaupun berjudul Iiih, syereem! , namun isi dari buku ini sama sekali tidak akan membuat para pembaca bergidik saat membacanya. Karena buku ini bersifat komedi.
-Keseluruhan buku ini ditulis oleh Hilamn yang terbagi menjadi 10 cerita lepas. Dan untuk gambar ilustrasi dibuat oleh Wedha .
+Walaupun berjudul Iiih, syereem!, namun isi dari buku ini sama sekali tidak akan membuat para pembaca bergidik saat membacanya. Karena buku ini bersifat komedi.
+Keseluruhan buku ini ditulis oleh Hilamn yang terbagi menjadi 10 cerita lepas. Dan untuk gambar ilustrasi dibuat oleh Wedha.
 ## Ringkasan isi buku
 ## 1. Drakuli
 Drakuli adalah sahabat dekat Lulu, adik semata wayang Lupus. Ayahnya yang bernama Gali Dul Somad adalah seorang pengurus taman makam yang diwariskan dari nenek moyang mereka. Drakuli sudah beberapa hari tidak masuk sekolah karena tidak ada orang yang meninggal. Dan itu artinya tidak ada pemasukan untuk membayar iuran sekolah.

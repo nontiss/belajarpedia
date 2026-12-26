@@ -1,13 +1,13 @@
 ---
 title: Dede Yusuf
 category: Pemeran laki-laki Indonesia
-summary: Dede Yusuf Macan Effendi ( ) adalah seorang aktor, politikus, dan presenter berkebangsaan Indonesia. Dede pernah menjabat sebagai Wakil Gubernur Jawa Barat sejak 13 Juni 2008 hingga 13 Juni 2013.
-tags: pemeran laki-laki indonesia, alumni universitas padjadjaran, alumni universitas muhammadiyah jakarta, yusuf
+summary: Dede Yusuf Macan Effendi adalah seorang aktor, politikus, dan presenter berkebangsaan Indonesia. Dede pernah menjabat sebagai Wakil Gubernur Jawa Barat sejak 13 Juni 2008 hingga 13 Juni 2013.
+tags: alumni universitas padjadjaran, alumni universitas muhammadiyah jakarta, yusuf
 ---
 
-Dede Yusuf Macan Effendi ( ) adalah seorang aktor, politikus, dan presenter berkebangsaan Indonesia. Dede pernah menjabat sebagai Wakil Gubernur Jawa Barat sejak 13 Juni 2008 hingga 13 Juni 2013. Kemudian sejak 2014 hingga sekarang menjadi anggota DPR-RI selama 3 periode berturut-turut.
+Dede Yusuf Macan Effendi adalah seorang aktor, politikus, dan presenter berkebangsaan Indonesia. Dede pernah menjabat sebagai Wakil Gubernur Jawa Barat sejak 13 Juni 2008 hingga 13 Juni 2013. Kemudian sejak 2014 hingga sekarang menjadi anggota DPR-RI selama 3 periode berturut-turut.
 Dede mengawali karier politiknya menjadi salah seorang anggota DPR-RI dari PAN periode 2004—2009. Lalu pada pilkada 2013 ia pindah partai dari PAN ke Partai Demokrat. Pada Pemilihan Gubernur Jawa Barat 2013, ia mencalonkan diri menjadi Gubernur berpasangan dengan Sekretaris Daerah Jawa Barat, Lex Laksamana dan mendapat nomor urut 3, tetapi dikalahkan oleh pasangan Ahmad Heryawan dan Deddy Mizwar.
-Melanjutkan karier politiknya kembali ke DPR-RI pada 2014 melalui Partai Demokrat di Dapil Jawa Barat II (Kabupaten Bandung dan Bandung Barat), dan terpilih menjadi Ketua Komisi IX DPR RI , yang mengurusi soal Kesehatan, Ketenagakerjaan, dan BPJS.
+Melanjutkan karier politiknya kembali ke DPR-RI pada 2014 melalui Partai Demokrat di Dapil Jawa Barat II (Kabupaten Bandung dan Bandung Barat), dan terpilih menjadi Ketua Komisi IX DPR RI, yang mengurusi soal Kesehatan, Ketenagakerjaan, dan BPJS.
 Pada tahun 2019, Dede terpilih lagi dengan jabatan yang sama untuk periode 2019–2024, dan mengemban jabatan sebagai Wakil Ketua Komisi X DPR RI, yang mengurusi bidang Pendidikan, Kebudayaan, Olahraga, Ekonomi Kreatif, dan Pariwisata.
 Setelah menyelesaikan studi S3 nya bidang Administrasi Publik di Universitas Padjadjaran, Dede maju kembali pada pemilu 2024 untuk DPR-RI di dapil yang sama, dan terpilih untuk ke 3 kalinya. Pada periode 2024–2029 ini, ia ditugaskan sebagai Wakil Ketua Komisi II DPR RI yang mengurusi Pemerintahan Dalam Negeri, Pertanahan, KPU, Bawaslu, dan Kemenpan RB, serta IKN.
 Dede juga dipercaya oleh Ketua Umum Partai Demokrat sebagai Wakil Ketua Umum Partai Demokrat masa bakti 2025–2030.
@@ -25,7 +25,7 @@ Dede juga mengikuti kompetisi bela diri, mulai dari kejuaraan cabang hingga ting
 Dede sering menjadi pemain figuran yang mendampingi bintang laga seperti Barry Prima, George Rudy, dan Advent Bangun. Dede juga menerima tawaran sebagai model di majalah-majalah ibu kota.
 Kesempatan datang dengan debut pertamanya sebagai peran pembantu di film Catatan Si Boy besutan sutradara Nasri Cheppy. Serial televisi yang melambungkan namanya adalah Jendela Rumah Kita di TVRI dengan peran sebagai Jojo yang mampu bertahan selama 4 tahun (1989–1992).
 Pada tahun 1992, Dede diajak oleh Ani Sumadi untuk memandu kuis Tak-Tik Boom musim pertama yang bertahan di papan atas rating televisi selama 6 tahun (1992—1998). Dede juga menjadi bintang iklan beberapa produk, di antaranya Tira Jeans, Homy Ped, Bosowa Motor, Green Sands, serta Bodrex.
-Serial aksi yang pernah dibintangi Dede adalah Jalan Makin Membara . Dede juga membintangi dan menyutradarai film Reinkarnasi (2000).
+Serial aksi yang pernah dibintangi Dede adalah Jalan Makin Membara. Dede juga membintangi dan menyutradarai film Reinkarnasi (2000).
 ## Dunia politik
 Dede berkenalan dengan dunia politik sejak bergabung dengan Kosgoro tahun 1992 sebagai salah satu pengurus pusat. Akan tetapai, Ia akhirnya memilih dunia perfilman lebih menarik. Dede pun maju sebagai kandidat Ketua Umum PARFI (Persatuan Artis Film Indonesia) yang akhirnya dimenangkan Sys NS, sedang Dede menempati posisi sebagai Sekjen PARFI. Seiring kesibukannya untuk syuting, Dede akhirnya meletakkan jabatan itu. Akhirnya dunia politik praktis menariknya kembali. Dede mendaftar sebagai calon legislatif dari PAN untuk daerah pemilihan Jabar IX (Kuningan-Ciamis-Banjar). Dede pun terpilih sebagai Anggota Legislatif untuk masa jabatan 2004-2009 dan duduk di Komisi VII yang membidangi energi, lingkungan hidup, minyak bumi, serta penelitian.
 Dede pernah menjabat sebagai Wakil Gubernur Jawa Barat berpasangan dengan Ahmad Heryawan pada periode 2008-2013, setelah memenangkan Pemilihan umum Gubernur Jawa Barat 2008 dengan perolehan 7.287.647 suara (40,5%).

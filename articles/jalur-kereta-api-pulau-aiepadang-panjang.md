@@ -2,7 +2,7 @@
 title: Jalur kereta api Pulau Aie–Padang Panjang
 category: Jalur kereta api aktif di Indonesia
 summary: Jalur kereta api Pulau Aie–Padang Panjang adalah jalur kereta api yang membentang dari Stasiun Pulau Aie menuju Stasiun Padang Panjang. Jalur ini termasuk dalam Divisi Regional II Sumatera Barat dan merupakan jalur utama di Divre tersebut.
-tags: jalur kereta api aktif di indonesia, divisi regional ii sumatera barat, jalur, kereta, pulau
+tags: divisi regional ii sumatera barat, jalur, kereta, pulau
 ---
 
 Jalur kereta api Pulau Aie–Padang Panjang adalah jalur kereta api yang membentang dari Stasiun Pulau Aie menuju Stasiun Padang Panjang. Jalur ini termasuk dalam Divisi Regional II Sumatera Barat dan merupakan jalur utama di Divre tersebut.
@@ -39,7 +39,7 @@ Pada tahun 2022, Direktorat Jenderal Perkeretaapian melakukan peningkatan jalur 
 ! colspan=8 | BH 186 Jembatan Silaing
 ## Percabangan menuju Pelabuhan Teluk Bayur (Emmahaven)
 Jalur Padang–Bukitputus merupakan segmen semiaktif karena hanya dilalui kereta luar biasa untuk langsiran sarana antara stasiun Padang dan Bukit Putus maupun sebaliknya, khusus lokomotif CC201 yang melewati segmen ini diberikan batas kecepatan hingga 5 km/jam karena prasarana jalur tersebut belum ditingkatkan untuk mengakomodasi lokomotif tersebut. Kereta api terakhir yang melintas jalur ini secara reguler adalah kereta api batu bara Ombilin tetapi berhenti beroperasi sejak 2003.
-! colspan=8 | BH ? Jembatan Banuaran
+! colspan=8 | BH? Jembatan Banuaran
 ## Percabangan menuju Bandara Internasional Minangkabau
 ## Galeri
 

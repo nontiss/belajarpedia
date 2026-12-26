@@ -2,7 +2,7 @@
 title: Ki Ageng Pengging
 category: Kerajaan Pajang
 summary: Ki Ageng Pengging / Kebo Kenanga/ adalah tokoh yang namanya disebut dalam Babad Tanah Jawi dan beberapa naskah lain dengan kala waktu yang serupa.
-tags: kerajaan pajang, babad tanah jawi, ageng, pengging
+tags: babad tanah jawi, ageng, pengging
 ---
 
 Ki Ageng Pengging / Kebo Kenanga/ adalah tokoh yang namanya disebut dalam Babad Tanah Jawi dan beberapa naskah lain dengan kala waktu yang serupa.

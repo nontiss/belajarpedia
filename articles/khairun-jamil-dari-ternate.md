@@ -2,7 +2,7 @@
 title: Khairun Jamil dari Ternate
 category: Sultan Ternate
 summary: Sultan Khairun Jamil atau Sultan Hairun adalah Sultan Ternate ke-23, bertakhta selama 1534-1570. Ia merupakan ayah dari Sultan Baabullah yang pada akhirnya menjadi raja pula setelah sultan khairun meninggal.
-tags: sultan ternate, khairun, jamil, ternate
+tags: khairun, jamil, ternate
 ---
 
 Sultan Khairun Jamil atau Sultan Hairun adalah Sultan Ternate ke-23, bertakhta selama 1534-1570. Ia merupakan ayah dari Sultan Baabullah yang pada akhirnya menjadi raja pula setelah sultan khairun meninggal. Ia dikenal sebagai seorang pemimpin arif, tegas, pemberani dan muslim yang taat serta toleran. Tumbuh dalam masa penuh gejolak dan menyaksikan tindak-tanduk keji Portugis terhadap rakyat dan saudara-saudaranya membuatnya sangat membenci bangsa Eropa yang satu ini.

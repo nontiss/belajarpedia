@@ -1,11 +1,11 @@
 ---
 title: Luís Boa Morte
 category: Pemain sepak bola Portugal
-summary: Luís Boa Morte Pereira ( ; ) adalah seorang pelatih sepak bola asal Portugal dan mantan pemain profesional yang bermain sebagai gelandang sayap. Saat ini, dia menjabat sebagai pelatih kepala tim nasional Guinea-Bissau.
-tags: pemain sepak bola portugal, pemain piala dunia fifa 2006, pemain arsenal f.c., morte
+summary: Luís Boa Morte Pereira adalah seorang pelatih sepak bola asal Portugal dan mantan pemain profesional yang bermain sebagai gelandang sayap. Saat ini, dia menjabat sebagai pelatih kepala tim nasional Guinea-Bissau.
+tags: pemain piala dunia fifa 2006, pemain arsenal f.c., morte
 ---
 
-Luís Boa Morte Pereira ( ; ) adalah seorang pelatih sepak bola asal Portugal dan mantan pemain profesional yang bermain sebagai gelandang sayap. Saat ini, dia menjabat sebagai pelatih kepala tim nasional Guinea-Bissau.
+Luís Boa Morte Pereira adalah seorang pelatih sepak bola asal Portugal dan mantan pemain profesional yang bermain sebagai gelandang sayap. Saat ini, dia menjabat sebagai pelatih kepala tim nasional Guinea-Bissau.
 Setelah memulai karier di tim junior Sporting CP, Boa Morte bergabung dengan klub Liga Utama Inggris, Arsenal, pada 1997. Dia kemudian bermain di kasta tertinggi sepak bola Inggris untuk Southampton, Fulham, dan West Ham United. Setelah dilepas pada 2011, dia bergabung dengan klub Yunani, Larissa, sebelum pindah ke klub Afrika Selatan, Orlando Pirates. Pada Oktober 2012, dia kembali ke Inggris dan bergabung dengan klub kasta keempat, Chesterfield.
 Sebagai bagian dari tim nasional Portugal dari 2001 hingga 2009, Boa Morte mencatatkan 28 penampilan untuk negaranya. Dia terpilih untuk membela Portugal di Olimpiade 2004 dan Piala Dunia FIFA 2006.
 ## Karier klub
@@ -42,7 +42,7 @@ Pada Juni 2018, Boa Morte ditunjuk sebagai pelatih tim U-23 Portimonense. Dia me
 Pada Juni 2019, Boa Morte bergabung dengan Everton sebagai asisten pelatih Marco Silva, sesama pelatih asal Portugal. Namun, dia dipecat bersama Silva pada Desember tahun yang sama.
 Setelah Silva ditunjuk sebagai manajer Fulham pada Juli 2021, Boa Morte kembali bergabung sebagai asisten pelatih. Pada 19 Maret 2024, diumumkan bahwa Boa Morte akan meninggalkan Fulham di akhir musim untuk mengambil peran sebagai pelatih tim nasional Guinea-Bissau. Pertandingan pertamanya sebagai pelatih pada 6 Juni 2024 berakhir dengan hasil imbang tanpa gol melawan Etiopia.
 ## Kehidupan pribadi
-Boa Morte pernah tampil sebagai dirinya sendiri dalam sebuah episode drama anak-anak BBC Grange Hill pada Februari 1999, di mana dia membagikan hadiah dalam acara hari olahraga sekolah. Dia juga muncul di acara realitas MTV Cribs , memperlihatkan rumahnya yang relatif sederhana di Surrey serta mobil Vauxhall Corsa miliknya; dia mengungkapkan bahwa dia bahkan belum pernah menginjakkan kaki di tamannya sendiri.
+Boa Morte pernah tampil sebagai dirinya sendiri dalam sebuah episode drama anak-anak BBC Grange Hill pada Februari 1999, di mana dia membagikan hadiah dalam acara hari olahraga sekolah. Dia juga muncul di acara realitas MTV Cribs, memperlihatkan rumahnya yang relatif sederhana di Surrey serta mobil Vauxhall Corsa miliknya; dia mengungkapkan bahwa dia bahkan belum pernah menginjakkan kaki di tamannya sendiri.
 Keponakan Boa Morte, Aylton, juga seorang pemain sepak bola profesional yang bermain sebagai penyerang sayap.
 ## Statistik karier
 ## Klub

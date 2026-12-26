@@ -1,8 +1,8 @@
 ---
 title: Medicare (United States)
 category: Medicare and Medicaid (United States)
-summary: Medicare is a federal health insurance program in the United States for people age 65 or older and younger people with disabilities, including those with end stage renal disease and amyotrophic lateral sclerosis (ALS or Lou Gehrig's disease
-tags: medicare and medicaid (united states), 1965 establishments in the united states, federal assistance in the united states, medicare, united
+summary: Medicare is a federal health insurance program in the United States for people age 65 or older and younger people with disabilities, including those with end stage renal disease and amyotrophic lateral sclerosis ALS or Lou Gehrig's disease
+tags: medicare and medicaid, 1965 establishments in the united states, federal assistance in the united states, medicare, united
 ---
 
 Medicare is a federal health insurance program in the United States for people age 65 or older and younger people with disabilities, including those with end stage renal disease and amyotrophic lateral sclerosis (ALS or Lou Gehrig's disease). It started in 1965 under the Social Security Administration and is now administered by the Centers for Medicare and Medicaid Services (CMS).

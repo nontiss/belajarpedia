@@ -1,11 +1,11 @@
 ---
 title: John Heitinga
 category: 1983 births
-summary: John Gijsbert Alan Heitinga ( ) adalah pelatih dan mantan pemain sepak bola profesional Belanda yang bermain sebagai bek tengah. Terakhir, ia menjabat sebagai asisten pelatih klub Liga Utama Inggris Tottenham Hotspur.
-tags: 1983 births, living people, indo people, heitinga
+summary: John Gijsbert Alan Heitinga adalah pelatih dan mantan pemain sepak bola profesional Belanda yang bermain sebagai bek tengah. Terakhir, ia menjabat sebagai asisten pelatih klub Liga Utama Inggris Tottenham Hotspur.
+tags: living people, indo people, heitinga
 ---
 
-John Gijsbert Alan Heitinga ( ) adalah pelatih dan mantan pemain sepak bola profesional Belanda yang bermain sebagai bek tengah. Terakhir, ia menjabat sebagai asisten pelatih klub Liga Utama Inggris Tottenham Hotspur.
+John Gijsbert Alan Heitinga adalah pelatih dan mantan pemain sepak bola profesional Belanda yang bermain sebagai bek tengah. Terakhir, ia menjabat sebagai asisten pelatih klub Liga Utama Inggris Tottenham Hotspur.
 Produk dari Akademi Muda Ajax, ia bermain untuk skuad pertama mereka dari tahun 2001 hingga 2008. Setelah satu tahun bertugas di Atlético Madrid di Spanyol, ia menandatangani kontrak dengan Everton pada tahun 2009. Bergabung dengan Fulham selama enam bulan pada Januari 2014, ia kemudian menandatangani kontrak dengan klub Jerman Hertha BSC pada musim panas berikutnya, menandatangani kontrak dua tahun dengan klub dari Berlin. Pada Juni 2015 ia kembali ke klub pertamanya, Ajax.
 Sejak debutnya untuk tim nasional Belanda pada bulan Februari 2004, Heitinga memiliki lebih dari 85 caps dan mewakili negaranya di dua Piala Dunia (2006 dan 2010) dan tiga Kejuaraan Eropa UEFA (2004, 2008, dan 2012). Pada tahun 2008, Heitinga dinobatkan sebagai Dutch Footballer of the Year.
 ## Kehidupan awal

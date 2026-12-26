@@ -2,13 +2,13 @@
 title: Gereja Baptis
 category: Gereja menurut denominasi
 summary: Gereja Baptis atau Baptisme adalah nama generik untuk gereja-gereja di lingkungan Protestan yang dicirikan antara lain oleh penolakannya terhadap baptis bayi (baptisan yang diberikan kepada bayi dan anak kecil).
-tags: gereja menurut denominasi, gereja baptis, sejarah gereja, gereja, baptis
+tags: gereja baptis, sejarah gereja, gereja, baptis
 ---
 
 Gereja Baptis atau Baptisme adalah nama generik untuk gereja-gereja di lingkungan Protestan yang dicirikan antara lain oleh penolakannya terhadap baptis bayi (baptisan yang diberikan kepada bayi dan anak kecil). Gereja ini percaya bahwa baptisan hanya diberikan kepada orang dewasa yang sudah dapat mengakui imannya secara sadar dan bertanggung jawab. Praktik pelayanan baptisan hanya kepada orang dewasa di kalangan Gereja Baptis ini kelak juga ditiru oleh beberapa denominasi lain.
 Umat baptis bercorak evangelikal atau menekankan ikatan pribadi dengan Kristus dan pengalaman rahmat-Nya serta kehidupan sebagai murid Yesus. Kitab suci menjadi pedoman utama atau pegangan iman, maka tidak perlu lagi adanya pengakuan iman dan dogma. Sakramen hanya dianggap sebagai lambang saja dan tradisi serta ritus kurang dihargai. Baptisme berpegang pada moral ketat dan mengutamakan karya amal serta penginjilan.
 ## Sejarah
-Ketika Reformasi terjadi pada awal abad ke-16, banyak orang merasa kurang puas dengan apa yang telah dilakukan oleh Luther maupun Calvin. Mereka mengharapkan perubahan yang radikal dari Gereja Katolik Roma. Sebagian dari mereka kemudian melakukan perombakan-perombakan sendiri terhadap Gereja pada waktu itu, khususnya dalam hal hubungan antara Gereja dan negara dan baptisan. Gereja dan negara, menurut mereka, harus sama sekali dipisahkan, sehingga tidak akan terjadi lagi penguasaan oleh salah satu lembaga terhadap yang lainnya. Baptisan, menurut mereka, harus dilakukan kepada orang yang benar-benar mengaku percaya. Dengan demikian baptisan anak tidak sah. Mereka yang telah dibaptiskan pada masa bayi, harus dibaptiskan ulang dengan baptisan yang sah. Oleh karena itulah oleh orang-orang Katolik maupun Protestan mereka dijuluki kaum Anabaptis, atau orang-orang yang membaptiskan kembali .
+Ketika Reformasi terjadi pada awal abad ke-16, banyak orang merasa kurang puas dengan apa yang telah dilakukan oleh Luther maupun Calvin. Mereka mengharapkan perubahan yang radikal dari Gereja Katolik Roma. Sebagian dari mereka kemudian melakukan perombakan-perombakan sendiri terhadap Gereja pada waktu itu, khususnya dalam hal hubungan antara Gereja dan negara dan baptisan. Gereja dan negara, menurut mereka, harus sama sekali dipisahkan, sehingga tidak akan terjadi lagi penguasaan oleh salah satu lembaga terhadap yang lainnya. Baptisan, menurut mereka, harus dilakukan kepada orang yang benar-benar mengaku percaya. Dengan demikian baptisan anak tidak sah. Mereka yang telah dibaptiskan pada masa bayi, harus dibaptiskan ulang dengan baptisan yang sah. Oleh karena itulah oleh orang-orang Katolik maupun Protestan mereka dijuluki kaum Anabaptis, atau orang-orang yang membaptiskan kembali.
 Selama Reformasi Protestan, gereja Anglikan Inggris terpisah dari Gereja Katolik Roma. Ada banyak orang-orang Kristen yang tidak puas dengan gerakan Reformasi. Ada juga orang-orang Kristen yang tidak puas karena gereja Anglikan Inggris masih melakukan berbagai kesalahan. Beberapa dari orang-orang ini tetap tinggal di gereja Anglikan untuk mendorong perubahan. Mereka ini disebut sebagai Puritan, dan mereka yang meninggalkan gereja disebut sebagai para Separatis.
 Pada abad XVII di Inggris, orang-orang ini mulai menggunakan nama Baptis sebagai nama diri mereka. Kelompok Baptis ini berkembang dari kaum Separatis di Inggris, yang merasa bahwa kelompok itu tidak cukup radikal dalam memisahkan diri mereka dari ajaran dan praktik Gereja Inggris. Mereka pun dianggap kurang setia terhadap ajaran-ajaran Alkitab. Orang-orang ini kemudian mulai membentuk kelompok-kelompok gereja yang sepaham, sehingga muncullah aliran Baptis yang pertama. Dalam praktiknya, mereka sendiri juga berbeda-beda di dalam pemahaman mereka. Sebagian menerima ajaran tentang predestinasi dari Calvinisme (Baptis Khusus), sementara yang lainnya menolak ajaran itu dan menerima ajaran tentang kehendak bebas dari Arminianisme (Baptis Umum).
 Gereja Baptis memiliki awal dalam dari seorang Inggris yang bernama John Smyth dan Thomas Helwys dari Amsterdam. Mereka percaya bahwa Alkitab hanyalah satu-satunya tuntunan yang diperlukan, dan pembaptisan hanya tersedia untuk orang yang percaya. Pada tahun 1609, mereka memulai gerakan ini, dan mereka memulai membaptis jemaat, dan merupakan berdirinya gereja Baptis yang pertama.
@@ -16,7 +16,7 @@ Gereja Baptis memiliki awal dalam dari seorang Inggris yang bernama John Smyth d
 Di Amerika, Gereja Baptis dimulai oleh Roger Williams yang mendirikan Providence, Rhode Island, sebagai “tempat perlindungan bagi mereka yang merasa hati nuraninya terusik.” Williams, walaupun tidak lama menjadi seorang Baptis, mendirikan First Baptist Church of America di Providence pada tahun 1639. Di tempat-tempat lain, orang-orang Baptis disisihkan dan ditolak, karena mereka dianggap memeluk agama yang berbeda dengan agama yang dipeluk oleh sebagian besar pendatang di benua baru ini. Roger Williams dan John Clarke adalah orang yang memulai gerakan Baptis di Amerika Utara. Gereja-gereja dimulai di Newport, Rhode Island, serta Providence, Rhode Island. Tidak diketahui gereja mana yang dimulai terlebih dahulu, karena catatan dari kedua gereja tersebut tidak lengkap.
 Untuk mendukung upaya penginjilan pada abad ke-18 orang-orang Baptis mulai mendirikan perhimpunan-perhimpunan. Philadelphia Baptist Association dibentuk pada tahun 1707. Charleston Baptist Association dibentuk pada tahun 1751. Pada masa Kebangunan Rohani Besar pada akhir abad ke-18, gereja-gereja Baptis mengalami pertumbuhan yang pesat. Seperti halnya nenek moyang mereka di Inggris, orang-orang Baptis ini sangat menekankan kebebasan beragama dan pemisahan antara Gereja dan negara secara ketat. Menurut mereka, kebebasan beragama adalah hak setiap orang – bukan cuma orang Kristen atau Baptis melainkan apapun juga agama seseorang.
 Di kalangan orang-orang kulit hitam, gereja-gereja Baptis juga berkembang pesat. Pada tahun 1773, terbentuk sejumlah Gereja Baptis independen yang kemudian menjadi dua kelompok denominasi yang besar, yakni Foreign Mission Baptist Convention pada tahun 1880 dan National Baptist Convention pada tahun 1895.
-Di korea selatan, ada seorang hamba Tuhan bernama kim ki dong, yang mendirikan gereja berea sungrak yang berarti gereja berea sukacita Roh Kudus, gereja berea sungrak termasuk 20 gereja baptis terbesar di dunia. Berea sungrak di dirikan tahun 1969 dan memiliki 170.000 anggota jemaat ( 2009 ). Dengan gerakan berea ini ada maka tersebar ke jepang,afrika,spanyol,russia,indonesia dan lain-lainnya.
+Di korea selatan, ada seorang hamba Tuhan bernama kim ki dong, yang mendirikan gereja berea sungrak yang berarti gereja berea sukacita Roh Kudus, gereja berea sungrak termasuk 20 gereja baptis terbesar di dunia. Berea sungrak di dirikan tahun 1969 dan memiliki 170.000 anggota jemaat (2009). Dengan gerakan berea ini ada maka tersebar ke jepang,afrika,spanyol,russia,indonesia dan lain-lainnya.
 Walaupun berea bukan gereja baptis pertama di korea tetapi berea yang terbesar dan menjadi gereja baptis terbesar di dunia di antara 20 gereja baptis lainnya, berea bukan dari reform ataupun arminia, berea adalah gereja baptis non-denominasi.
 ## Misi ke negara lain
 Pada awal abad ke-19, dalam gerakan misi besar-besaran ke seluruh penjuru dunia, Gereja Kongregasionalis mengutus sepasang suami-istri misionaris ke Myanmar, yang bernama Adoniram dan Ann Judson. Dalam pelayaran mereka ke India, kedua suami-istri ini dipengaruhi oleh sejumlah orang Baptis, sehingga sesampainya mereka di Myanmar mereka telah menjadi misionaris Baptis. Pekerjaan mereka di Myanmar menghasilkan buah yang sangat luar biasa, sehingga sampai sekarang Gereja Baptis menjadi denominasi terbesar di negara itu, khususnya di kalangan suku Karen.
@@ -61,8 +61,8 @@ kematiannya tahun 1857 tak ada lagi kegiatan BMS (Baptist Missionary Society)
 di Indonesia, dan sampai sejauh itu belum ada jemaat Baptis berdiri di
 Indonesia.
 Sejak
-tahun 1938 di Irian Timur ( Papua New Guinea ) telah bekerja The
-Australian Missionary Society . Namun di Irian Barat (Irian Jaya), khususnya
+tahun 1938 di Irian Timur (Papua New Guinea) telah bekerja The
+Australian Missionary Society. Namun di Irian Barat (Irian Jaya), khususnya
 dilingkungan suku Dani di lembah Baliem, badan ini baru bekerja sejak 1956.
 Hasilnya, berupa jemaat-jemaat yang kemudian bergabung di bawah nama
 Persekutuan Gereja-Gereja Baptis Irian Jaya (PGBIJ), baru tampak sejak 1962.
@@ -70,9 +70,9 @@ Selain PGBIJ, menurut Mc Elrath pada waktu ini
 masih ada lima organisasi gereja-gereja Baptis di Indonesia yakni:
 a. Gabungan Gereja Baptis Indonesia (GGBI)
 Gereja ini adalah produk pekerjaan Misi Baptis
-Indonesia ( Indonesian Baptist Mission ; IBM). Badan ini dulunya mewadahi
+Indonesia (Indonesian Baptist Mission; IBM). Badan ini dulunya mewadahi
 beberapa penginjil utusan dari Foreign Mission Board of the Southern Baptist
-Convention , yang semula bekerja di Cina namun harus meninggalkan negeri itu
+Convention, yang semula bekerja di Cina namun harus meninggalkan negeri itu
 sejak rezim komunis berkuasa di sana. Mereka baru tiba di Indonesia Desember
 1951, namun telah berhasil melakukan Baptisan pertama di Bandung, tanggal 23
 November 1952. Sejak saat itu, terutama setelah gagalnya G30S/PKI tahun 1965,
@@ -101,7 +101,7 @@ mengindentifikasi diri sebagai bagian dari gereja Baptis, dan mengganti kata 'Pr
 KGBI (Kerapatan Gereja Baptis Indonesia) sejak 1979. Selama periode 1951-1979 gereja ini dalam situasi 'krisis' identitas, karena menyandang nama 'Protestan' tetapi melaksanakan baptisan selam, dengan bergabung ke dalam kelompok Baptis, gereja ini mendapatkan identitas yang lebih tegas. Gereja ini giat menginjili ke kawasan-kawasan lain di
 Sulawesi, juga ke kepulauan Sangihe-Talaud, Halmahera, bahkan sampai ke Jawa,
 Sumatera, dan Kalimantan. Untuk pekerjaan ini KGBI didukung oleh badan misi
-dari Canadian Baptist, Baptist Missionary Society dan Southern Baptist Convention .
+dari Canadian Baptist, Baptist Missionary Society dan Southern Baptist Convention.
 d. Gereja Baptis Independent di Indonesia (GBII)
 Pembentukan gereja yang berpangkalan di
 Jakarta ini diprakarsai oleh sejumlah penginjil Baptis independen sejak 1970. Mereka
@@ -111,7 +111,7 @@ menggunakan nama GBII. Gereja ini menyelenggarakan sekolah Alkitab di Jakarta
 dan beberapa tempat lain
 e. Sinode Gereja Baptist Jakarta
 Gereja
-yang mempertahankan ejaan Inggris ( Baptist ) untuk namanya ini bermula
+yang mempertahankan ejaan Inggris (Baptist) untuk namanya ini bermula
 dari sebuah jemaat berbahasa Mandarin yang terbentuk tahun 1952 di Jakarta, dan
 berkat pengaruh seorang pendeta yang pindah dari Hongkong, sejak 1953
 menggunakan nama Baptist. Belakangan jemaat ini didukung oleh salah satu badan

@@ -2,7 +2,7 @@
 title: Musik gospel
 category: Genre musik
 summary: Musik gospel adalah genre musik Kristen tradisional dan landasan media Kristen, yang dicirikan oleh vokal yang dominan (sering kali dengan menggunakan harmoni yang kuat), liriknya yang bersifat mencerminkan ajaran dan nilai nilai Kristen.
-tags: genre musik, musik gereja, musik, gospel
+tags: musik gereja, musik, gospel
 ---
 
 Musik gospel adalah genre musik Kristen tradisional dan landasan media Kristen, yang dicirikan oleh vokal yang dominan (sering kali dengan menggunakan harmoni yang kuat), liriknya yang bersifat mencerminkan ajaran dan nilai nilai Kristen. Penciptaan, pertunjukan, makna, dan bahkan definisi musik gospel bervariasi menurut budaya dan konteks sosial. Musik gospel digubah dan dipertunjukkan untuk berbagai tujuan, termasuk kenikmatan estetika, tujuan keagamaan atau seremonial, dan sebagai produk hiburan untuk pasar. Musik gospel dapat ditelusuri hingga awal abad ke-17. Musik ini Subgenrenya mencakup gospel kontemporer, gospel kontemporer urban (kadang-kadang juga disebut sebagai "gospel hitam"), dan Musik gospel modern (kini lebih lazim disebut pujian dan penyembahan, atau musik Kristen kontemporer). Kebanyakan bentuk musik gospel menggunakan piano dan/atau organ Hammond, drum, gitar bas dan, kini semakin banyak pula, gitar listrik.

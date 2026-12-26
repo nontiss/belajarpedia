@@ -1,11 +1,11 @@
 ---
 title: Unilever
 category: Unilever
-summary: Unilever ( ; ; ; ) adalah perusahaan multinasional yang berkantor pusat di London, Inggris. Unilever memproduksi makanan, minuman, pembersih, dan juga perawatan tubuh.
-tags: unilever, perusahaan makanan, perusahaan manufaktur
+summary: Unilever adalah perusahaan multinasional yang berkantor pusat di London, Inggris. Unilever memproduksi makanan, minuman, pembersih, dan juga perawatan tubuh.
+tags: perusahaan makanan, perusahaan manufaktur
 ---
 
-Unilever ( ; ; ; ) adalah perusahaan multinasional yang berkantor pusat di London, Inggris. Unilever memproduksi makanan, minuman, pembersih, dan juga perawatan tubuh. Unilever adalah produsen barang rumah tangga terbesar ketiga di dunia, jika didasarkan pada besarnya pendapatan pada tahun 2012, di belakang P&G dan Nestlé. Unilever juga merupakan produsen olesan makanan (seperti margarin) terbesar di dunia.
+Unilever adalah perusahaan multinasional yang berkantor pusat di London, Inggris. Unilever memproduksi makanan, minuman, pembersih, dan juga perawatan tubuh. Unilever adalah produsen barang rumah tangga terbesar ketiga di dunia, jika didasarkan pada besarnya pendapatan pada tahun 2012, di belakang P&G dan Nestlé. Unilever juga merupakan produsen olesan makanan (seperti margarin) terbesar di dunia.
 Unilever memiliki lebih dari 400 merek dagang, dengan 14 merek di antaranya memiliki total penjualan lebih dari £1 milliar, yakni: Axe, Dove, Omo, Becel, Heartbrand, Hellmann's, Knorr, Lipton, Lux, Magnum, Rama, Rexona, Sunsilk dan Surf.
 Unilever didirikan pada tahun 1930 sebagai hasil penggabungan dari produsen margarin asal Belanda, Margarine Unie dan produsen sabun asal Inggris, Lever Brothers. Selama paruh kedua dari abad ke-20, Unilever secara signifikan berdiversifikasi ke berbagai bidang bisnis dan juga berekspansi ke berbagai negara. Unilever juga membuat beberapa upaya akuisisi, termasuk Lipton (1971), Brooke Bond (1984), Chesebrough-Ponds (1987), Best Foods dan Ben & Jerry's (2000), serta Alberto-Culver (2010). Pada dekade 2010an, di bawah kepemimpinan Paul Polman, Unilever secara perlahan menggeser fokus bisnisnya ke bisnis kesehatan dan kecantikan, dari yang sebelumnya ke bisnis makanan, yang menunjukkan tren perlambatan pertumbuhan.
 ## Pemegang saham
@@ -48,7 +48,7 @@ Pada tanggal 10 Juli 2014, Unilever mengumumkan bahwa mereka telah menjual merek
 Pada tanggal 2 Desember 2014, Unilever mengumumkan bahwa mereka telah mengakuisisi Talenti Gelato & Sorbetto.
 Pada tanggal 22 Desember 2014, Unilever mengumumkan pembelian merek Camay di seluruh dunia dan juga merek Zest di luar Amerika Utara dan Karibia dari Procter & Gamble Company.
 ## 2015–sekarang
-Pada pertengahan tahun 2015, produk olesan makanan seperti Flora dan I Can't Believe It's Not Butter! akan dipisah dari Unilever, walaupun tidak sepenuhnya dipisah menjadi perusahaan yang berdiri sendiri, hal ini dikarenakan penjualan olesan makanan yang terus menurun. Unit baru ini akan dipimpin oleh Sean Gogarty, dan akan diberi nama Unilever Baking, Cooking and Spreading Company .
+Pada pertengahan tahun 2015, produk olesan makanan seperti Flora dan I Can't Believe It's Not Butter! akan dipisah dari Unilever, walaupun tidak sepenuhnya dipisah menjadi perusahaan yang berdiri sendiri, hal ini dikarenakan penjualan olesan makanan yang terus menurun. Unit baru ini akan dipimpin oleh Sean Gogarty, dan akan diberi nama Unilever Baking, Cooking and Spreading Company.
 Pada tahun 2020, Unilever secara terang-terangan mendukung LGBTQOL sehingga banyak produknya diboikot dan terancam tidak laku dipasaran Indonesia.
 ## Produk
 

@@ -2,13 +2,13 @@
 title: Mengekor
 category: Kendaraan
 summary: Mengekor adalah sebuah kondisi di mana seseorang mengemudikan kendaraannya di belakang kendaraan lain, tanpa menyediakan jarak yang cukup untuk berhenti, menyebabkan tabrakan, jika kendaraan di depannya berhenti mendadak.
-tags: kendaraan, mengekor
+tags: mengekor
 ---
 
 Mengekor adalah sebuah kondisi di mana seseorang mengemudikan kendaraannya di belakang kendaraan lain, tanpa menyediakan jarak yang cukup untuk berhenti, menyebabkan tabrakan, jika kendaraan di depannya berhenti mendadak.
 Jarak aman untuk mengikuti kendaraan lain bervariasi, tergantung pada banyak faktor, termasuk kecepatan kendaraan, cuaca, jarak pandang, dan kondisi jalan. Beberapa negara juga mengatur jarak aman menggunakan satuan waktu, seperti dua atau tiga detik. Saat mengikuti kendaraan besar atau dalam keadaan tertentu (seperti hujan dan kurangnya penerangan jalan), kendaraan pun dihimbau memperpanjang jarak amannya.
 ## Penyebab
-Ada beberapa hal yang menyebabkan seorang pengemudi mengekor, antara lain :
+Ada beberapa hal yang menyebabkan seorang pengemudi mengekor, antara lain:
 ## Menghindari penyerobotan
 Mengekor biasanya dilakukan oleh pengemudi untuk mencegah kendaraan lain di kanan atau kirinya menyerobot ke lajurnya. Hal ini pun sering kali memicu kemarahan di jalan, saat satu kendaraan mencoba mencegah, sementara kendaraan lain tetap memaksa menyerobot.
 ## Kelalaian
@@ -20,7 +20,7 @@ Salah satu bentuk mengekor secara sengaja, dikenal sebagai slipstreaming, merupa
 ## Pengawalan
 Penyebab lain untuk tindakan mengekor adalah bahwa kendaraan di depan berisi orang-orang penting yang perlu dijaga keamanannya, sehingga tidak boleh ada kendaraan lain di luar rombongan yang tiba-tiba menyerobot masuk ke dalam rombongan. Mengekor juga sering dilakukan oleh pengemudi yang sedang terburu-buru atau dalam keadaan darurat, seperti ambulans dan pemadam kebakaran.
 ## Mencegah mengekor
-Mengekor merupakan penyebab sebagian besar kecelakaan di Australia Selatan. Beberapa jalan raya di Britania Raya dan Australia pun dilengkapi dengan marka khusus yang dapat membantu pengemudi untuk menentukan apakah ia sudah berjarak dua detik dari kendaraan di depannya atau belum. Di Britania Raya, juga terdapat rambu khusus yang apabila kondisi lalu lintas sangat macet, akan menampilkan tulisan "tetap di lajur : kemacetan". Hal ini untuk mengingatkan pengemudi bahwa dalam kondisi ini tidak diperbolehkan lagi untuk mendahului kendaraan di depannya. Tiap kendaraan pun tetap harus menjaga jarak dua detik dengan kendaraan di depannya. Pelatihan sebelum mendapatkan SIM angkutan barang di Britania Raya pun menyatakan bahwa pengemudi truk harus memperpanjang jarak aman dengan kendaraan di depannya menjadi 3 detik, saat sedang diikuti oleh kendaraan lain di belakangnya, untuk memastikan bahwa pengereman darurat dapat dilakukan lebih halus, dan memberikan kendaraan di belakang cukup waktu untuk bereaksi dan ikut mengerem.
+Mengekor merupakan penyebab sebagian besar kecelakaan di Australia Selatan. Beberapa jalan raya di Britania Raya dan Australia pun dilengkapi dengan marka khusus yang dapat membantu pengemudi untuk menentukan apakah ia sudah berjarak dua detik dari kendaraan di depannya atau belum. Di Britania Raya, juga terdapat rambu khusus yang apabila kondisi lalu lintas sangat macet, akan menampilkan tulisan "tetap di lajur: kemacetan". Hal ini untuk mengingatkan pengemudi bahwa dalam kondisi ini tidak diperbolehkan lagi untuk mendahului kendaraan di depannya. Tiap kendaraan pun tetap harus menjaga jarak dua detik dengan kendaraan di depannya. Pelatihan sebelum mendapatkan SIM angkutan barang di Britania Raya pun menyatakan bahwa pengemudi truk harus memperpanjang jarak aman dengan kendaraan di depannya menjadi 3 detik, saat sedang diikuti oleh kendaraan lain di belakangnya, untuk memastikan bahwa pengereman darurat dapat dilakukan lebih halus, dan memberikan kendaraan di belakang cukup waktu untuk bereaksi dan ikut mengerem.
 Di Jerman, tindakan mengekor dapat didenda hingga €400. Dalam hal kelalaian massal, satu atau lebih poin penalti akan diberikan, dan surat izin mengemudinya dapat dibekukan hingga 3 bulan.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Mengekor

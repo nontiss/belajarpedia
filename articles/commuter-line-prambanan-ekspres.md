@@ -2,10 +2,10 @@
 title: Commuter Line Prambanan Ekspres
 category: KAI Commuter
 summary: Commuter Line Prambanan Ekspres (Prameks) adalah layanan kereta api komuter yang dioperasikan oleh KAI Commuter Wilayah VI Yogyakarta untuk menghubungkan Stasiun Yogyakarta dengan Stasiun Kutoarjo dan Stasiun Kebumen yang terletak di Jawa T
-tags: kai commuter, daerah operasi vi yogyakarta, transportasi di yogyakarta, commuter, prambanan
+tags: daerah operasi vi yogyakarta, transportasi di yogyakarta, commuter, prambanan
 ---
 
-Commuter Line Prambanan Ekspres (Prameks) adalah layanan kereta api komuter yang dioperasikan oleh KAI Commuter Wilayah VI Yogyakarta untuk menghubungkan Stasiun Yogyakarta dengan Stasiun Kutoarjo dan Stasiun Kebumen yang terletak di Jawa Tengah. Kereta api yang pertama kali beroperasi pada tahun 1994 ini menempuh jarak sekitar hingga . Pada peta perjalanan Commuter Line, relasi ini diberi warna biduri bulan biru, sehingga sering disebut sebagai .
+Commuter Line Prambanan Ekspres (Prameks) adalah layanan kereta api komuter yang dioperasikan oleh KAI Commuter Wilayah VI Yogyakarta untuk menghubungkan Stasiun Yogyakarta dengan Stasiun Kutoarjo dan Stasiun Kebumen yang terletak di Jawa Tengah. Kereta api yang pertama kali beroperasi pada tahun 1994 ini menempuh jarak sekitar hingga. Pada peta perjalanan Commuter Line, relasi ini diberi warna biduri bulan biru, sehingga sering disebut sebagai.
 Dalam perjalanan dari Commuter Line Prameks hanya berhenti melayani penumpang di Stasiun Wates, Wojo, Jenar, dan Kutoarjo. Untuk perjalanan yang diperpanjang hingga Kebumen, kereta api ini juga berhenti di Kutowinangun.
 Tarif kereta api ini ditetapkan sebesar Rp8.000,00 untuk lintas Yogyakarta-Kutoarjo dan Rp10.000,00 untuk lintas Yogyakarta-Kebumen.
 Mulai tahun 2022 melayani pembayaran kartu multi trip dan aplikasi LinkAja seperti layanan KAI Commuter di Jabodetabek dan Jogja-Solo.

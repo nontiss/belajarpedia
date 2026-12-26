@@ -1,14 +1,14 @@
 ---
 title: Kloning
 category: Kloning
-summary: Pengklonaan , populer dengan istilah kloning ( ) adalah proses menghasilkan organisme dengan DNA yang identik atau hampir identik, baik secara alami ataupun buatan. Di alam, beberapa organisme menghasilkan klon melalui reproduksi aseksual.
-tags: kloning, biologi molekuler, genetika
+summary: Pengklonaan, populer dengan istilah kloning adalah proses menghasilkan organisme dengan DNA yang identik atau hampir identik, baik secara alami ataupun buatan. Di alam, beberapa organisme menghasilkan klon melalui reproduksi aseksual.
+tags: biologi molekuler, genetika
 ---
 
-Pengklonaan , populer dengan istilah kloning ( ) adalah proses menghasilkan organisme dengan DNA yang identik atau hampir identik, baik secara alami ataupun buatan. Di alam, beberapa organisme menghasilkan klon melalui reproduksi aseksual. Dalam bidang bioteknologi, kloning adalah proses menghasilkan organisme kloning (salinan) dari sel dan dari fragmen DNA (kloning molekuler).
+Pengklonaan, populer dengan istilah kloning adalah proses menghasilkan organisme dengan DNA yang identik atau hampir identik, baik secara alami ataupun buatan. Di alam, beberapa organisme menghasilkan klon melalui reproduksi aseksual. Dalam bidang bioteknologi, kloning adalah proses menghasilkan organisme kloning (salinan) dari sel dan dari fragmen DNA (kloning molekuler).
 Kata ini berasal dari kata clone dalam bahasa Inggris, yang pertama kali digunakan oleh Herbert J. Webber dan juga diserap dari kata bahasa Yunani, κλών klōn yang bermakna "cabang" atau "ranting", merujuk pada penggunaan pertama dalam bidang hortikultura sebagai bahan tanam dalam perbanyakan vegetatif. Kloning adalah suatu cara atau proses menghasilkan organisme baru dengan cara mengambil DNA yang identik atau hampir identik dari seekor organisme kemudian di kembangbiakan diluar tubuh dan hasil dari kloning tersebut dimasukan kedalam tubuh organisme lain yang nantinya akan mengasilkan organisme anakan dengan kata lain menghasilkan anak dengan cara buatan.
 ## Pengklonaan alami
-Pengklonaan (kloning) merupakan bentuk alami dari pembiakan yang menyebabkan benda hidup dapat menyebar selama ratusan juta tahun. Pengklonaan ini merupakan metode yang digunakan oleh tumbuhan, jamur, dan bakteri, dan koloni-koloni klon berkembang biak dengan sendirinya. Contoh dari organisme ini adalah tumbuhan blueberry , pohon hazel, dan pohon Pando.
+Pengklonaan (kloning) merupakan bentuk alami dari pembiakan yang menyebabkan benda hidup dapat menyebar selama ratusan juta tahun. Pengklonaan ini merupakan metode yang digunakan oleh tumbuhan, jamur, dan bakteri, dan koloni-koloni klon berkembang biak dengan sendirinya. Contoh dari organisme ini adalah tumbuhan blueberry, pohon hazel, dan pohon Pando.
 ## Pengklonaan molekular
 Pengklonaan molekuler mengacu pada proses pembuatan molekul. Pengklonaan ini biasanya digunakan untuk memperkuat fragmen DNA yang mengandung seluruh gen, tetapi juga dapat digunakan untuk memperkuat urutan DNA seperti promotor, sekuens nonkoding, dan DNA yang terfragmentasi secara acak. Metode ini digunakan dalam beragam eksperimen biologi dan penerapan praktis, mulai dari sidik jari genetik hingga produksi protein dalam skala besar. Kadang-kadang, istilah pengklonaan dapat menyesatkan karena digunakan untuk merujuk pada pengenalan lokasi kromosom gen yang terkait dengan fenotipe tertentu yang penting, seperti dalam pengklonaan posisi.
 ## Pengklonaan sel

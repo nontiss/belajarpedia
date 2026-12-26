@@ -1,13 +1,13 @@
 ---
 title: Ilyas
 category: Tokoh yang disebutkan dalam Al-Qur'an
-summary: Ilyas ( ) adalah seorang tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah seorang nabi Bani Israil yang dikenal menentang penyembahan berhala bernama Ba'al. Tokoh ini disebut Elia dalam Yahudi dan Kristen.
-tags: tokoh yang disebutkan dalam al-qur'an, rasul, nabi alkitab ibrani dalam al-qur'an, ilyas
+summary: Ilyas adalah seorang tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah seorang nabi Bani Israil yang dikenal menentang penyembahan berhala bernama Ba'al. Tokoh ini disebut Elia dalam Yahudi dan Kristen.
+tags: rasul, nabi alkitab ibrani dalam al-qur'an, ilyas
 ---
 
-Ilyas ( ) adalah seorang tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah seorang nabi Bani Israil yang dikenal menentang penyembahan berhala bernama Ba'al. Tokoh ini disebut Elia dalam Yahudi dan Kristen.
+Ilyas adalah seorang tokoh dalam Al-Qur'an, Alkitab, dan Tanakh. Dia adalah seorang nabi Bani Israil yang dikenal menentang penyembahan berhala bernama Ba'al. Tokoh ini disebut Elia dalam Yahudi dan Kristen.
 ## Etimologi
-- Ilyas (إلياس) dalam bahasa Ibrani disebut Eliyahu (אליהו) yang memiliki arti El=Tuhan dan Yahu yang merupakan kependekan dari YHWH, maka Eliyahu bisa diartikan sebagai "Tuhan (adalah) YHWH" atau Eliyahu berasal dari kata Eli yang berarti Tuhanku dan Yahu yakni YHWH sehingga artinya menjadi "Tuhanku YHWH).
+- Ilyas (إلياس) dalam bahasa Ibrani disebut Eliyahu (אליהו) yang memiliki arti El=Tuhan dan Yahu yang merupakan kependekan dari YHWH, maka Eliyahu bisa diartikan sebagai "Tuhan (adalah) YHWH" atau Eliyahu berasal dari kata Eli yang berarti Tuhanku dan Yahu yakni YHWH sehingga artinya menjadi "Tuhanku YHWH.
 - Eliyah menjadi Ilyas dalam bahasa arab karena penyesuaian linguistik, jika dibaca Ilyah akan sedikit kurang enak didengar maka ditukar lah huruf Ha (ه) menjadi huruf Sin (س) serta huruf Wau (و) menjadi Alif (ا) juga membalik posisinya yang tadinya terakhir menjadi setelah huruf ya. Alasan lainnya karena biasanya akhiran ha dalam bahasa arab dipakai untuk perempuan, walaupun banyak nama laki-laki dalam bahasa arab yang diakhiri huruf ha atau ta marbutoh. Hal yang sama juga terjadi pada nama Yonah menjadi Yunus.
 ## Ayat
 ## Kisah
@@ -41,7 +41,7 @@ Di Gereja Ortodoks Timur dan Gereja-Gereja Katolik Timur yang mengikuti Ritus Bi
 Ilyas telah dihormati sebagai santo pelindung Bosnia dan Herzegovina sejak 26 Agustus 1752, menggantikan Georgius dari Lydda atas permintaan Uskup Pavao Dragičević. Alasan penggantian tidak jelas, mungkin karena Ilyas sama-sama dihormati oleh tiga kelompok agama utama di Bosnia dan Herzegovina — Katolik, Muslim, dan Kristen Ortodoks. Paus Benediktus XIV dikatakan telah menyetujui permintaan Uskup Dragičević dengan pernyataan bahwa negara liar pantas mendapat pelindung liar.
 ## Yahudi
 Ilyas dipandang sebagai nabi dan kerap disebut "Eliyahu ha-nabi'" (Nabi Elia). Dia merupakan sosok yang diagungkan dalam legenda Yahudi melebihi tokoh kitab suci yang lain. Dalam literatur Talmud disebutkan bahwa Ilyas akan mengunjungi para rabi untuk membantu memecahkan hukum yang sangat sulit. Ketika berhadapan dengan rekonsiliasi hukum atau ritual yang saling bertentangan, para rabi akan mengesampingkan keputusan "sampai Ilyas datang."
-Disebutkan bahwa Ilyas juga hadir pada tiap upacara khitan ( brit milah ) dan di sana disediakan sebuah kursi khusus untuknya. Tradisi Rabi menyatakan bahwa Allah mengharuskan Ilyas hadir dalam upacara tersebut lantaran dia menuduh Bani Israil gagal memegang perjanjian dengan Allah.
+Disebutkan bahwa Ilyas juga hadir pada tiap upacara khitan (brit milah) dan di sana disediakan sebuah kursi khusus untuknya. Tradisi Rabi menyatakan bahwa Allah mengharuskan Ilyas hadir dalam upacara tersebut lantaran dia menuduh Bani Israil gagal memegang perjanjian dengan Allah.
 Dia juga disebutkan menemui beberapa rabi yang hidup berbeda zaman, seperti Eleazar bin Simeon (hidup pada abad ke-2 M). dan Yosua bin Levi (hidup pada abad ke-3 M).
 Dalam midras disebutkan bahwa Ilyas termasuk salah satu dari delapan orang yang masuk surga dalam keadaan hidup. Bangsa Yahudi percaya bahwa Ilyas akan datang kembali sebelum munculnya mesias.
 Tradisi Kabbalah menyebutkan bahwa Ilyas adalah malaikat yang berwujud manusia, sehingga tidak memiliki orang tua maupun keturunan.
@@ -49,6 +49,6 @@ Tradisi Kabbalah menyebutkan bahwa Ilyas adalah malaikat yang berwujud manusia, 
 Sejak abad kelima, Ilyas kerap dikaitkan dengan Helios, dewa dan personifikasi matahari dalam agama Yunani kuno. Selain kemiripan kedua nama tersebut dalam bahasa Yunani post-klasik, Ilyas yang menaiki kereta kuda berapi sebagaimana yang digambarkan dalam Alkitab juga mirip dengan Helios yang menunggang kereta matahari di langit. Kurban Ilyas yang disambar api dari langit juga dihubungkan dengan matahari yang menghangatkan bumi. Di zaman modern, banyak cerita rakyat Yunani yang menghubungkan Ilyas dengan matahari.
 Di Yunani, kapel dan biara yang didedikasikan untuk Nabi Ilyas (Προφήτης Ηλίας) sering ditemukan di puncak gunung, sering dinamai menurut namanya. Sebagian berpendapat bahwa hal ini karena Ilyas dikaitkan dengan Helios yang memiliki tempat pemujaan di puncak gunung. Namun pendapat ini ditolak pihak lain lantaran hanya sedikit tempat suci Helios di puncak gunung. Selain itu, pemujaan matahari telah digantikan dengan Dewa Apollo pada zaman Kristen, sehingga menghubungkan Ilyas dan puncak gunung dengan Helios adalah tidak benar.
 Keterkaitan Ilyas dengan puncak gunung tampaknya berasal dari tradisi yang berbeda. Sosok Ilyas mengambil sifat-sifat yang dikaitkan dengan Dewa Zeus, utamanya perihal gunung dan kekuatannya atas cuaca. Kemenangan Ilyas atas para imam Ba'al terjadi di gunung. Ilyas juga menghentikan hujan selama tiga tahun.
-Ilyas juga dikaitkan dengan dewa-dewa petir dalam kepercayaan tradisional Eropa. Para misionaris yang mengkristenkan bangsa Slavia mendapati Ilyas memiliki kesamaan dengan Perun, dewa petir dan langit bangsa Slavia. Dalam banyak negara Slavia, Ilyas disebut dengan "Ilyas Sang Petir" ( Ilija Gromovnik ). Dalam cerita rakyat Estonia, Ilyas dianggap sebagai penerus Ukko, dewa langit, cuaca, dan petir.
+Ilyas juga dikaitkan dengan dewa-dewa petir dalam kepercayaan tradisional Eropa. Para misionaris yang mengkristenkan bangsa Slavia mendapati Ilyas memiliki kesamaan dengan Perun, dewa petir dan langit bangsa Slavia. Dalam banyak negara Slavia, Ilyas disebut dengan "Ilyas Sang Petir" (Ilija Gromovnik). Dalam cerita rakyat Estonia, Ilyas dianggap sebagai penerus Ukko, dewa langit, cuaca, dan petir.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Ilyas

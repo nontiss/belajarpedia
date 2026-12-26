@@ -1,11 +1,11 @@
 ---
 title: Sekolah Tinggi Theologia Abdiel
 category: Sekolah teologi di Indonesia
-summary: Sekolah Tinggi Theologia Abdiel ( STT Abdiel ) adalah perguruan tinggi atau sekolah tinggi teologi Kristen yang terletak di Ungaran, Jawa Tengah, Indonesia.
-tags: sekolah teologi di indonesia, seminari di jawa tengah, sekolah, tinggi, theologia
+summary: Sekolah Tinggi Theologia Abdiel (STT Abdiel) adalah perguruan tinggi atau sekolah tinggi teologi Kristen yang terletak di Ungaran, Jawa Tengah, Indonesia.
+tags: seminari di jawa tengah, sekolah, tinggi, theologia
 ---
 
-Sekolah Tinggi Theologia Abdiel ( STT Abdiel ) adalah perguruan tinggi atau sekolah tinggi teologi Kristen yang terletak di Ungaran, Jawa Tengah, Indonesia. Perguruan yang didirikan pada tahun 1967 ini berada di bawah naungan Gereja Isa Almasih. STT Abdiel menerima mahasiswa baru tidak hanya jemaat yang berasal dari sinode Gereja Isa Almasih saja.
+Sekolah Tinggi Theologia Abdiel (STT Abdiel) adalah perguruan tinggi atau sekolah tinggi teologi Kristen yang terletak di Ungaran, Jawa Tengah, Indonesia. Perguruan yang didirikan pada tahun 1967 ini berada di bawah naungan Gereja Isa Almasih. STT Abdiel menerima mahasiswa baru tidak hanya jemaat yang berasal dari sinode Gereja Isa Almasih saja.
 ## Sejarah
 Sekolah Tinggi Theologia (STT) Abdiel Ungaran Jawa Tengah adalah institusi pendidikan Teologia yang dimiliki oleh sinode Gereja Isa Almasih (GIA) dan didirikan pada tanggal 16 Januari 1967. Awalnya bernama Akademi dan Sekolah Penginjilan. Kemudian seiring berjalannya waktu berubah menjadi Lembaga Pendidikan Theologia (L.P.Th.) yang bertujuan untuk memenuhi kebutuhan tersedianya hamba-hamba Tuhan di lingkup GIA pada waktu itu.
 Pertama kali berdirinya STT Abdiel berada di dalam kompleks GIA Pringgading 13 Semarang. Pada tanggal 7 Juli 1971 sekolah ini tercatat pada Departemen Agama, c.q. Direktorat Jenderal Bimbingan Masyarakat (Kristen) Protestan dengan nomor Dd/P/VII/46/561/71. Seiring dengan perkembangan zaman dan pelayanan maka pada tahun 1974 L.P.Th. "Abdiel" pindah ke lokasi yang lebih luas yaitu di daerah Ungaran dan menempati lahan seluas 13.327m2.

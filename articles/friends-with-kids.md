@@ -2,7 +2,7 @@
 title: Friends with Kids
 category: Film Amerika Serikat tahun 2011
 summary: Friends with Kids adalah film komedi romantis Amerika Serikat tahun 2011 yang ditulis, diproduseri dan disutradarai oleh Jennifer Westfeldt, yang juga berperan dalam film ini.
-tags: film amerika serikat tahun 2011, film berbahasa inggris, film komedi romantis, friends
+tags: film berbahasa inggris, film komedi romantis, friends
 ---
 
 Friends with Kids adalah film komedi romantis Amerika Serikat tahun 2011 yang ditulis, diproduseri dan disutradarai oleh Jennifer Westfeldt, yang juga berperan dalam film ini. Adam Scott, Jon Hamm, Kristen Wiig, Maya Rudolph, Chris O'Dowd, Megan Fox dan Edward Burns juga berperan dalam film ini.

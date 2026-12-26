@@ -1,11 +1,11 @@
 ---
 title: Amr bin Ash
 category: Sahabat Nabi
-summary: Amr bin al-Ash bin Wa'il bin Hasyim ( ; 664—573) atau Amru bin al-Ash atau Amru bin Ash adalah Sahabat Nabi Muhammad, gubernur Mesir, ahli diplomasi dan Jenderal perang pada masa Kekhalifahan Rasyidin dan Kekhalifahan Umayyah.
-tags: sahabat nabi, jenderal kekhalifahan rasyidin, kematian 664
+summary: Amr bin al-Ash bin Wa'il bin Hasyim (664—573) atau Amru bin al-Ash atau Amru bin Ash adalah Sahabat Nabi Muhammad, gubernur Mesir, ahli diplomasi dan Jenderal perang pada masa Kekhalifahan Rasyidin dan Kekhalifahan Umayyah.
+tags: jenderal kekhalifahan rasyidin, kematian 664
 ---
 
-Amr bin al-Ash bin Wa'il bin Hasyim ( ; 664—573) atau Amru bin al-Ash atau Amru bin Ash adalah Sahabat Nabi Muhammad, gubernur Mesir, ahli diplomasi dan Jenderal perang pada masa Kekhalifahan Rasyidin dan Kekhalifahan Umayyah.
+Amr bin al-Ash bin Wa'il bin Hasyim (664—573) atau Amru bin al-Ash atau Amru bin Ash adalah Sahabat Nabi Muhammad, gubernur Mesir, ahli diplomasi dan Jenderal perang pada masa Kekhalifahan Rasyidin dan Kekhalifahan Umayyah.
 Amru meluncurkan penaklukan Mesir atas inisiatifnya sendiri pada akhir tahun 639, mengalahkan kekaisaran Bizantium dalam serangkaian kemenangan yang diakhiri dengan penyerahan Aleksandria pada tahun 641 atau 642. Itu adalah penaklukan Muslim awal yang tercepat. Ini diikuti oleh kemajuan ke barat oleh Amru hingga Tripoli di Libya saat ini. Amr mengajak penguasa Mesir untuk menyerah, adapun Muqauqis mempertimbangkan untuk menyerah tetapi jendral Romawi Artabhun menolaknya.
 ## Taktik Amr
 Dalam sebuah peperangan, salah seorang panglima pasukan Romawi, Artaphoon (Artabhun) mengundang Amru bin al-Ash ke bentengnya untuk berbincang-bincang. Sebelum memanggil Amr, Artaphoon telah berpesan kepada salah seorang pasukannya agar menimpakan batu besar jika nanti Amr keluar dari bentengnya. Dalam perbincangan itu Artaphoon mengungkapkan kekagumannya terhadap kecerdasan dan kecerdikan Amr. Di ujung pembicaraan ia memberikan hadiah kepada Amru sebagai ungkapan rasa senangnya. Ketika berjalan menuju ke luar benteng, Amru melihat ada gerakan-gerakan mencurigakan di atas benteng. la sadar, pasukan Romawi siap membunuhnya. Karena itu, ia menghentikan langkahnya dan segera kembali menemui Artaphoon.

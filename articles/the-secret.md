@@ -2,7 +2,7 @@
 title: The Secret
 category: Film Amerika Serikat tahun 2006
 summary: The Secret atau rahasia adalah sebuah film yang diproduksi oleh Prime Time Production, yang terdiri dari seri-seri wawancara dan dramatisasi mengenai "Hukum Tarik-menarik". Film ini didistribusikan lewat DVD dan online (melalui internet).
-tags: film amerika serikat tahun 2006, secret
+tags: secret
 ---
 
 The Secret atau rahasia adalah sebuah film yang diproduksi oleh Prime Time Production, yang terdiri dari seri-seri wawancara dan dramatisasi mengenai "Hukum Tarik-menarik". Film ini didistribusikan lewat DVD dan online (melalui internet). Lalu, buku yang berjudul dan bertopik sama seperti fillnya juga diterbitkan, di mana telah menarik banyak perhatian dari tokoh-tokoh media seperti oprah Winfrey, Ellen DeGeneres, Larry King serta kritikan pers.
@@ -10,7 +10,7 @@ The Secret atau rahasia adalah sebuah film yang diproduksi oleh Prime Time Produ
 The Secret yang merupakan film penguasaan diri (self-help), memakai format dokumenter untuk menjelaskan "Hukum Tarik-menarik". Hukum ini adalah "rahasia" sesungguhnya, seperti yang tertulis di sampulnya, "has traveled through centuries to reach you" ("telah mengarungi waktu berabad-abad untuk mencapai anda"). Film ini mendokumentasikan pengalaman-pengalaman nyata dan wawancara dengan tim dari spesialis transformasi diri, pembawa pesan spiritual, ahli feng sui, serta pencipta uang (moneymaking experts).
 Seperti yang digambarkan dalam film, prinsip "Hukum Tarik-menarik" membuat perasaan dan pikiran seseorang menjadi nyata dalam kehidupan mereka; semesta bekerja di antara manusia dalam hubungan fisik, emosi, dan pekerjaan sehari-hari. Film ini juga memiliki anggapan bahwa orang-orang yang punya kekuasaan kuat umumnya cenderung menyembunyikan prinsip ini dari orang banyak.
 ## Pembuatan
-Julie Ann Storr, pendiri Nibbana (Sydney) dalam penjelasan mengenai pembuatan film ini, melaporkan, "semuanya dimulai dengan perasaan syukur" dan Stephanie Whittaker (dari harian The Gazette) menjelaskannya sebagai respon dari semesta terhadap keinginan kita. Film ini mendorong penonton untuk melihat semesta sebagai katalog yang berisi sesuatu yang dapat kita pesan setiap saat serta menasihati seseorang agar bergaul dengan orang yang "positif". Untuk memanifestasikan (membuat sesuatu jadi nyata) maka digunakanlah visualisasi dan papan visi.Untuk meresapi The Secret , terdapat tiga buah tahap;"meminta, percaya, menerima" — sebagai inti dari Hukum Tarik-menarik:
+Julie Ann Storr, pendiri Nibbana (Sydney) dalam penjelasan mengenai pembuatan film ini, melaporkan, "semuanya dimulai dengan perasaan syukur" dan Stephanie Whittaker (dari harian The Gazette) menjelaskannya sebagai respon dari semesta terhadap keinginan kita. Film ini mendorong penonton untuk melihat semesta sebagai katalog yang berisi sesuatu yang dapat kita pesan setiap saat serta menasihati seseorang agar bergaul dengan orang yang "positif". Untuk memanifestasikan (membuat sesuatu jadi nyata) maka digunakanlah visualisasi dan papan visi.Untuk meresapi The Secret, terdapat tiga buah tahap;"meminta, percaya, menerima" — sebagai inti dari Hukum Tarik-menarik:
 !| Tahap
 !| Komentar oleh Gazette
 !| Komentar oleh Nibbana (original edition only), Mike Dooley, Bob Doyle, David Schirmer, dan Marci Shimoff.

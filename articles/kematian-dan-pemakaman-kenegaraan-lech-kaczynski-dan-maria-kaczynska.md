@@ -2,14 +2,14 @@
 title: Kematian dan pemakaman kenegaraan Lech Kaczyński dan Maria Kaczyńska
 category: Kecelakaan Tu-154 Angkatan Udara Polandia 2010
 summary: Lech Kaczyński, Presiden Republik Polandia keempat, tewas pada tanggal 10 April 2010, setelah sebuah pesawat Tu-154 Angkatan Udara Polandia jatuh di luar Smolensk, Rusia dan menewaskan seluruh penumpang yang berjumlah 96 orang.
-tags: kecelakaan tu-154 angkatan udara polandia 2010, polandia dalam tahun 2010, lech kaczyński, kematian, pemakaman
+tags: polandia dalam tahun 2010, lech kaczyński, kematian, pemakaman
 ---
 
 Lech Kaczyński, Presiden Republik Polandia keempat, tewas pada tanggal 10 April 2010, setelah sebuah pesawat Tu-154 Angkatan Udara Polandia jatuh di luar Smolensk, Rusia dan menewaskan seluruh penumpang yang berjumlah 96 orang. Istrinya Maria Kaczyńska, Ibu Negara dan seorang pengamat ekonomi, juga termasuk di antara korban tewas.
 Setelah kematian Kaczyński diumumkan, minggu berkabung diumumkan oleh Penjabat Presiden Polandia, Bronisław Komorowski, mulai tanggal 11 April sampai tanggal 18 April dengan pemakaman kenegaraan untuk pasangan tersebut yang dilaksanakan pada 18 April. Beberapa negara menyatakan hari berkabung nasional pada hari pemakaman tersebut. Pasangan itu selanjutnya dimakamkan di dalam sebuah ruangan bawah tanah di Katedral Wawel, Kraków.
 ## Kematian
 Tanggal 10 April 2010, sebuah pesawat Tupolev Tu-154M Angkatan Udara Polandia jatuh dekat Smolensk, Rusia, menewaskan seluruh 96 penumpang dan awak pesawat. Mereka dalam penerbangan dari Warsawa untuk menghadiri acara peringatan ke-70 pembantaian Katyn. Situs pembantaian ini terletak sekitar 19 kilometer (12 mi) di barat Smolensk.
-Penyebab kecelakaan sedang diselidiki. Menurut laporan awal, pilot mencoba mendarat di Pangkalan Udara Smolensk dalam kondisi berkabut yang mengurangi jarak pandang hingga sekitar ,
+Penyebab kecelakaan sedang diselidiki. Menurut laporan awal, pilot mencoba mendarat di Pangkalan Udara Smolensk dalam kondisi berkabut yang mengurangi jarak pandang hingga sekitar,
 Pesawat terbang sangat rendah ketika mendekati landasan, menabrak pepohonan dalam kondisi berkabut, berputar dan jatuh ke darat dari lapangan udara di daerah berhutan, tempat pesawat hancur berkeping-keping.
 Ketua Parlemen Polandia Bronisław Komorowski langsung diangkat menjadi Penjabat Presiden Polandia sesuai hukum.
 ## Tanggapan internasional

@@ -1,11 +1,11 @@
 ---
 title: Kartu ucapan elektronik
 category: Kartu ucapan
-summary: Kartu ucapan elektronik (atau e-cards ) serupa dengan kartu pos atau kartu ucapan, hanya saja dibuat dengan media digital bukan dengan kertas atau bahan tradisional lainnya.
-tags: kartu ucapan, kartu, ucapan, elektronik
+summary: Kartu ucapan elektronik (atau e-cards) serupa dengan kartu pos atau kartu ucapan, hanya saja dibuat dengan media digital bukan dengan kertas atau bahan tradisional lainnya.
+tags: kartu, ucapan, elektronik
 ---
 
-Kartu ucapan elektronik (atau e-cards ) serupa dengan kartu pos atau kartu ucapan, hanya saja dibuat dengan media digital bukan dengan kertas atau bahan tradisional lainnya. Kartu ucapan elektronik biasanya tersedia dalam berbagai situs Internet, yang mana dengan mudah bisa dikirim ke penerima, lazimnya melalui e-mail.
+Kartu ucapan elektronik (atau e-cards) serupa dengan kartu pos atau kartu ucapan, hanya saja dibuat dengan media digital bukan dengan kertas atau bahan tradisional lainnya. Kartu ucapan elektronik biasanya tersedia dalam berbagai situs Internet, yang mana dengan mudah bisa dikirim ke penerima, lazimnya melalui e-mail.
 Kartu ucapan elektronik yang berisi konten digital membuat mereka lebih serba guna daripada kartu ucapan tradisional. Sebagai contoh, tak seperti kartu ucapan tradisional, kartu ucapan elektronik dengan mudah dapat dikirim ke banyak orang pada saat yang sama atau dapat dibuat lebih personal oleh pengirim. Bahkan kartu ucapan elektronik dimungkinkan untuk disimpan pada komputer atau perlengkapan elektronik lain atau dilihat pada perangkat televisi. Bagaimanapun, konten digital dari kartu ucapan elektronik belum berkembang sebagaimana video digital atau audio digital dalam penggunaan yang lebih luas.
 ## Penggunaan
 Umumnya pengirim kartu ucapan elektronik memilih dari sebuah katalog kartu ucapan elektronik online yang ada pada web site yang menyediakannya. Setelah memilih sebuah kartu ucapan elektronik, pengirim dapat mengubahnya lebih personal dengan menambahkan pesan, foto, atau video. Terakhir, pengirim menentukan alamat e-mail penerima dan web site meneruskan sebuah surat elektronik (e-mail) pengirim ke penerima.

@@ -1,11 +1,11 @@
 ---
 title: Trotoar
 category: Manajemen lalu lintas
-summary: Trotoar atau pematang jalan (diserap dari bahasa Belanda: Trottoir ) adalah jalur pejalan kaki yang umumnya sejajar dengan jalan dan lebih tinggi dari permukaan perkerasan jalan untuk menjamin keamanan pejalan kaki yang bersangkutan.
-tags: manajemen lalu lintas, perabot jalan, pejalan kaki, trotoar
+summary: Trotoar atau pematang jalan (diserap dari bahasa Belanda: Trottoir) adalah jalur pejalan kaki yang umumnya sejajar dengan jalan dan lebih tinggi dari permukaan perkerasan jalan untuk menjamin keamanan pejalan kaki yang bersangkutan.
+tags: perabot jalan, pejalan kaki, trotoar
 ---
 
-Trotoar atau pematang jalan (diserap dari bahasa Belanda: Trottoir ) adalah jalur pejalan kaki yang umumnya sejajar dengan jalan dan lebih tinggi dari permukaan perkerasan jalan untuk menjamin keamanan pejalan kaki yang bersangkutan. Menurut keputusan Direktur Jenderal Bina Marga No.76/KPTS/Db/1999 tanggal 20 Desember 1999 yang dimaksud dengan trotoar adalah bagian dari jalan raya yang khusus disediakan untuk pejalan kaki yang terletak didaerah manfaat jalan, yang diberi lapisan permukaan dengan elevasi yang lebih tinggi dari permukaan perkerasan jalan, dan pada umumnya sejajar dengan jalur lalu lintas kendaraan.
+Trotoar atau pematang jalan (diserap dari bahasa Belanda: Trottoir) adalah jalur pejalan kaki yang umumnya sejajar dengan jalan dan lebih tinggi dari permukaan perkerasan jalan untuk menjamin keamanan pejalan kaki yang bersangkutan. Menurut keputusan Direktur Jenderal Bina Marga No.76/KPTS/Db/1999 tanggal 20 Desember 1999 yang dimaksud dengan trotoar adalah bagian dari jalan raya yang khusus disediakan untuk pejalan kaki yang terletak didaerah manfaat jalan, yang diberi lapisan permukaan dengan elevasi yang lebih tinggi dari permukaan perkerasan jalan, dan pada umumnya sejajar dengan jalur lalu lintas kendaraan.
 Para pejalan kaki berada pada posisi yang lemah jika mereka bercampur dengan kendaraan, maka mereka akan memperlambat arus lalu lintas. Oleh karena itu, salah satu tujuan utama dari manajemen lalu lintas adalah berusaha untuk memisahkan pejalan kaki dari arus kendaraan bermotor, tanpa menimbulkan gangguan-gangguan yang besar terhadap aksesibilitas dengan pembangunan trotoar.
 Perlu tidaknya trotoar dapat diidentifikasikan oleh volume para pejalan kaki yang berjalan dijalan, tingkat kecelakaan antara kendaraan dengan pejalan kaki dan pengaduan/permintaan masyarakat.
 ## Sejarah trotoar

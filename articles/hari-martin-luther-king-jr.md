@@ -2,7 +2,7 @@
 title: Hari Martin Luther King Jr.
 category: Hari raya di Amerika Serikat
 summary: Hari Martin Luther King Jr. adalah hari libur di Amerika Serikat untuk memperingati hari ulang tahun dan jasa-jasa Pendeta Martin Luther King, Jr.
-tags: hari raya di amerika serikat, ulang tahun berdasarkan tokoh, martin, luther
+tags: ulang tahun berdasarkan tokoh, martin, luther
 ---
 
 Hari Martin Luther King Jr. adalah hari libur di Amerika Serikat untuk memperingati hari ulang tahun dan jasa-jasa Pendeta Martin Luther King, Jr. Hari libur ini jatuh pada hari Senin ketiga bulan Januari, sekitar hari ulang tahunnya tanggal 15 Januari. Hari Martin Luther King adalah satu-satunya hari libur federal di Amerika Serikat yang memperingati orang Afrika-Amerika.

@@ -1,11 +1,11 @@
 ---
 title: CISC
 category: Pemrosesan instruksi
-summary: Komputer set instruksi kompleks ( , disingkat CISC ) adalah arsitektur komputer di mana instruksi tunggal dapat mengeksekusi beberapa operasi tingkat rendah (seperti beban dari memori, operasi aritmetika, dan penyimpanan memori) atau mampu
-tags: pemrosesan instruksi, cpu
+summary: Komputer set instruksi kompleks (disingkat CISC) adalah arsitektur komputer di mana instruksi tunggal dapat mengeksekusi beberapa operasi tingkat rendah (seperti beban dari memori, operasi aritmetika, dan penyimpanan memori) atau mampu
+tags: cpu
 ---
 
-Komputer set instruksi kompleks ( , disingkat CISC ) adalah arsitektur komputer di mana instruksi tunggal dapat mengeksekusi beberapa operasi tingkat rendah (seperti beban dari memori, operasi aritmetika, dan penyimpanan memori) atau mampu melakukan operasi multi-langkah atau mode pengalamatan dalam instruksi tunggal. Istilah ini secara retroaktif diciptakan berbeda dengan komputer set instruksi yang dikurangi (RISC) dan oleh karena itu telah menjadi istilah umum untuk segala sesuatu yang bukan RISC, di mana karakteristik pembeda yang khas adalah bahwa sebagian besar desain RISC menggunakan panjang instruksi yang seragam untuk hampir semua instruksi, dan menerapkan instruksi pemuatan dan penyimpanan yang sangat terpisah.
+Komputer set instruksi kompleks (disingkat CISC) adalah arsitektur komputer di mana instruksi tunggal dapat mengeksekusi beberapa operasi tingkat rendah (seperti beban dari memori, operasi aritmetika, dan penyimpanan memori) atau mampu melakukan operasi multi-langkah atau mode pengalamatan dalam instruksi tunggal. Istilah ini secara retroaktif diciptakan berbeda dengan komputer set instruksi yang dikurangi (RISC) dan oleh karena itu telah menjadi istilah umum untuk segala sesuatu yang bukan RISC, di mana karakteristik pembeda yang khas adalah bahwa sebagian besar desain RISC menggunakan panjang instruksi yang seragam untuk hampir semua instruksi, dan menerapkan instruksi pemuatan dan penyimpanan yang sangat terpisah.
 Contoh arsitektur CISC termasuk komputer bingkai utama yang kompleks hingga mikrokontroler sederhana di mana beban memori dan operasi penyimpanan tidak dipisahkan dari instruksi aritmetika. Arsitektur set instruksi khusus yang telah diberi label CISC secara retroaktif adalah System/360 hingga z/Architecture, arsitektur PDP-11 dan VAX, dan banyak lainnya. Mikroprosesor dan mikrokontroler terkenal yang juga telah diberi label CISC di banyak publikasi akademis termasuk keluarga Motorola 6800, 6809 dan 68000; keluarga Intel 8080, iAPX432 dan x86; keluarga Zilog Z80, Z8 dan Z8000; National Semiconductor 32016 dan garis NS320xx; keluarga MOS Technology 6502; keluarga Intel 8051; dan lain-lain.
 Beberapa desain telah dianggap sebagai kasus batas oleh beberapa penulis. Misalnya, PIC Microchip Technology telah diberi label RISC di beberapa kalangan dan CISC di kalangan lain. 6502 dan 6809 keduanya telah digambarkan seperti RISC, meskipun mereka memiliki mode pengalamatan yang kompleks serta instruksi aritmetika yang beroperasi pada memori, bertentangan dengan prinsip RISC.
 ## Hasutan dan manfaat
@@ -18,6 +18,6 @@ Sebuah awal (retroaktif) prosesor berlabel RISC (IBM 801 – IBM Watson Research
 ## Istilah CISC dan RISC
 Istilah CISC dan RISC menjadi kurang bermakna dengan evolusi lanjutan dari desain dan implementasi CISC dan RISC. Implementasi x86 yang sangat (atau ketat) pertama, desain 486 dari Intel, AMD, Cyrix, dan IBM, mendukung setiap instruksi yang dilakukan pendahulunya, tetapi mencapai efisiensi maksimum hanya pada subset x86 yang cukup sederhana yang hanya sedikit lebih dari set instruksi RISC yang khas (yaitu, tanpa batas muat-simpan RISC yang khas). Generasi Intel P5 Pentium adalah versi superskalar dari prinsip-prinsip ini. Namun, prosesor x86 modern juga (biasanya) mendekode dan membagi instruksi menjadi urutan dinamis dari operasi mikro buffer internal, yang membantu mengeksekusi subset instruksi yang lebih besar dalam mode terpipa (tumpang tindih), dan memfasilitasi ekstraksi paralelisme yang lebih maju dari aliran kode, untuk kinerja yang lebih tinggi.
 ## Bacaan lanjutan
-- Tanenbaum, Andrew S. (2006) Structured Computer Organization, Fifth Edition , Pearson Education, Inc. Upper Saddle River, NJ.
+- Tanenbaum, Andrew S. (2006) Structured Computer Organization, Fifth Edition, Pearson Education, Inc. Upper Saddle River, NJ.
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/CISC

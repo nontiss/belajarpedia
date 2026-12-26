@@ -2,7 +2,7 @@
 title: Kaisar Xianfeng
 category: Kaisar Dinasti Qing
 summary: Kaisar Xianfeng (Hanzi: 咸丰, 17 Juli 1831-22 Agustus 1861) adalah kaisar Manchu ke-9 dan kaisar ke-7 dari Dinasti Qing sejak bangsa minoritas itu menguasai Tiongkok. Ia memerintah dari tahun 1850 hingga 1861.
-tags: kaisar dinasti qing, kaisar, xianfeng
+tags: kaisar, xianfeng
 ---
 
 Kaisar Xianfeng (Hanzi: 咸丰, 17 Juli 1831-22 Agustus 1861) adalah kaisar Manchu ke-9 dan kaisar ke-7 dari Dinasti Qing sejak bangsa minoritas itu menguasai Tiongkok. Ia memerintah dari tahun 1850 hingga 1861. Pemerintahannya adalah masa kemunduran bagi Tiongkok karena ketidakberdayaannya menghadapi rongrongan bangsa-bangsa asing dan korupsi yang merajarela di berbagai tingkat pemerintahan. Xianfeng meninggal dalam keadaan yang sangat menyedihkan di vila kekaisaran di Chengde, Hebei setelah kabur dari ibu kota ketika bangsa barat menyerang Beijing.

@@ -1,11 +1,11 @@
 ---
 title: Tajdid
 category: Islam di Indonesia
-summary: Tajdid ( ) adalah kata dalam bahasa Arab yang berakar dari kata jaddada-yujaddidu-tajdiidan yang artinya "menjadi baru" atau "terbarukan".
-tags: islam di indonesia, tajdid
+summary: Tajdid adalah kata dalam bahasa Arab yang berakar dari kata jaddada-yujaddidu-tajdiidan yang artinya "menjadi baru" atau "terbarukan".
+tags: tajdid
 ---
 
-Tajdid ( ) adalah kata dalam bahasa Arab yang berakar dari kata jaddada-yujaddidu-tajdiidan yang artinya "menjadi baru" atau "terbarukan". Tajdid adalah pembaruan dalam ajaran Islam agar terlepas dari tiga kebatilan yaitu takhayul, bid'ah dan khurafat.
+Tajdid adalah kata dalam bahasa Arab yang berakar dari kata jaddada-yujaddidu-tajdiidan yang artinya "menjadi baru" atau "terbarukan". Tajdid adalah pembaruan dalam ajaran Islam agar terlepas dari tiga kebatilan yaitu takhayul, bid'ah dan khurafat.
 Dalam bidang akidah, Tajdid bermakna menghidupkan kembali akidah Islam kepada kemurniannya sesuai dengan tuntunan nabi Muhammad SAW.
 ## Pengertian Tajdid
 At-Tajdid menurut bahasa, maknanya berkisar pada menghidupkan, membangkitkan dan mengembalikan. Makna-makna ini memberikan gambaran tentang tiga unsur yaitu keberadaan sesuatu kemudian hancur atau hilang kemudian dihidupkan tanpa kecacatan.
@@ -19,8 +19,8 @@ dalam Muhammadiyah dapat dibedakan menjadi tiga fase:
 - konsepsionalisasi
 - rekonstruksi.
 Ketika Muhammadiyah didirikan, para tokoh Muhammadiyah, termasuk K.H. Ahmad Dahlan, belum memikirkan landasan konseosional dan teoretis tentang apa yang akan dilakukannya. Yang terjadi adalah, upaya mereka untuk secara praktis dan pragmatis menyebarkan ajaran Islam yang baik dan benar sesuai dengan tuntunan Rasulullah. Konsentrasi mereka difokuskan pada bagaimana praktik keagamaan yang dilakukan masyarakat waktu itu disesuaikan dengan apa yang dilakukan oleh Rasulullah di satu sisi, tapi juga memperhatikan tradisi agama lain, khususnya kristen, yang kebetulan disebarkan oleh penjajah negeri ini. Kecenderungan yang bersifat reaktif dalam menyelesaikan masalah yang dihadapi mulai terlihat. Pembetulan arah kiblat dalam pelaksanaan shalat, misalnya, menjadi bukti betapa reaktifnya tokoh Muhammadiyah saat itu. Jargon yang diusung saat itu adalah “Kembali Kepada Al-Qur’an dan Al-Sunnah” secara apa adanya terutama dalam masalah aqidah dan ibadah mahdlah. Munculnya istilah TBC (Takhayul, Bid’ah dan Khurafat) merupakan akibat dari gerakan pemurnian periode ini. Produk pemikiran yang dihasilkan oleh Majlis Tarjih didominasi oleh upaya memurnikan bidang akidah dan ibadah itu. Periode ini berlangsung sampai tahun enam puluhan.
-Kemudian pada awal tahun enam puluhan sampai tahun sembilan puluhan sudah mulai terasa bagaimana pentingnya untuk membuat dasar dan teori penyelesaian masalah yang dihadapi oleh umat Islam yang di-dominasi oleh bahasan mu’amalah dunyawiyyah , baik dalam bidang ekonomi, sosial budaya dan bahkan masalah politis sekalipun. Pedoman bertarjih dalam bentuk kaidah lajnah tarjih mulai disusun pada awal tahun tujuh puluhan. Dalam kaidah ini disebutkan, bahwa tugas pokok lajnha tarjih adalah melakukan pemurnian dalam bidan aqidah dan ibadah serta menyusun rumusan dan
-tuntunan dalam bidang mu’amalah dunyawiyyah . Tentu kaidah ini belum mencakup konsep dan metode penyelesaian masalah secara komprehensif.
+Kemudian pada awal tahun enam puluhan sampai tahun sembilan puluhan sudah mulai terasa bagaimana pentingnya untuk membuat dasar dan teori penyelesaian masalah yang dihadapi oleh umat Islam yang di-dominasi oleh bahasan mu’amalah dunyawiyyah, baik dalam bidang ekonomi, sosial budaya dan bahkan masalah politis sekalipun. Pedoman bertarjih dalam bentuk kaidah lajnah tarjih mulai disusun pada awal tahun tujuh puluhan. Dalam kaidah ini disebutkan, bahwa tugas pokok lajnha tarjih adalah melakukan pemurnian dalam bidan aqidah dan ibadah serta menyusun rumusan dan
+tuntunan dalam bidang mu’amalah dunyawiyyah. Tentu kaidah ini belum mencakup konsep dan metode penyelesaian masalah secara komprehensif.
 Sebenarnya sejak tahun 1968 rumusan tajdîd di kalangan Muhammadiyah telah ada, dan bahkan tidak pernah ada penganut Muhammadiyah yang menggugatnya. Akan tetapi, rumusan tersebut sangat sederhana, tanpa disertai penjelasan yang memadai. Masalah tersebut baru dibahas pada muktamar tarjih XXII di Malang, tahun 1989. Namun, pembicaraan ini menjadi agenda muktamar tarjih disebabkan semakin gencarnya kritik yang ditujukan kepada organisasi yang berorientasi pada pemurnian dan pembaruan ini. Kemudian hasil muktamar tarjih itu ditanfizkan oleh Pimpinan Pusat Muhammadiyah menjadi rumusan yang resmi dan berlaku untuk seluruh warga Muhammadiyah.
 Adapun rumusan tajdîd yang resmi dari Muhammadiyah itu adalah sebagai berikut:
 Dari segi bahasa, tajdid berarti pembaruan, dan dari segi istilah, tajdîd memiliki dua arti, yakni:

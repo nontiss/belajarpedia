@@ -1,11 +1,11 @@
 ---
 title: Pemungutan suara elektronik
 category: Pemilihan umum
-summary: Pemungutan suara elektronik (disebut juga e-voting , singkatan dari electronic voting ) adalah metode pemungutan suara yang menggunakan teknologi elektronik dalam proses pemberian dan, dalam beberapa penerapan, pengolahan suara.
-tags: pemilihan umum, politik, pemungutan, suara, elektronik
+summary: Pemungutan suara elektronik (disebut juga e-voting, singkatan dari electronic voting) adalah metode pemungutan suara yang menggunakan teknologi elektronik dalam proses pemberian dan, dalam beberapa penerapan, pengolahan suara.
+tags: politik, pemungutan, suara, elektronik
 ---
 
-Pemungutan suara elektronik (disebut juga e-voting , singkatan dari electronic voting ) adalah metode pemungutan suara yang menggunakan teknologi elektronik dalam proses pemberian dan, dalam beberapa penerapan, pengolahan suara.
+Pemungutan suara elektronik (disebut juga e-voting, singkatan dari electronic voting) adalah metode pemungutan suara yang menggunakan teknologi elektronik dalam proses pemberian dan, dalam beberapa penerapan, pengolahan suara.
 Teknologi yang digunakan dalam penerapan e-voting dapat berbeda-beda, bergantung pada sistem yang digunakan. Teknologi tersebut antara lain kartu pintar untuk autentikasi pemilih yang dapat diintegrasikan dengan Kartu Tanda Penduduk elektronik, jaringan internet untuk penyelenggaraan atau pengiriman data pemungutan suara, serta layar sentuh sebagai antarmuka untuk memilih. Perangkat telepon seluler juga dapat digunakan dalam sistem pemungutan suara elektronik yang memanfaatkan jaringan internet.
 Penerapan e-voting berkembang seiring dengan perkembangan teknologi informasi. Sistem yang digunakan dapat mencakup perangkat keras dan perangkat lunak dengan karakteristik yang berbeda sesuai dengan kebutuhan penyelenggaraan pemungutan suara. Aspek yang menjadi perhatian dalam penerapan e-voting antara lain keamanan sistem, autentikasi pemilih, kerahasiaan pilihan, integritas data, serta kemampuan sistem untuk diaudit.
 Di Indonesia, pengembangan teknologi yang berkaitan dengan demokrasi elektronik antara lain dikaitkan dengan program Indonesia, Go Open Source (IGOS). Pada 2007, program tersebut memperkenalkan aplikasi yang berkaitan dengan e-demokrasi.

@@ -2,7 +2,7 @@
 title: George Abbot (bishop)
 category: 1562 births
 summary: George Abbot (29 October 1562 4 August 1633) was an English bishop who was Archbishop of Canterbury from 1611 to 1633. He also served as the fourth chancellor of the University of Dublin, from 1612 to 1633.
-tags: 1562 births, 1633 deaths, clergy from guildford, george, abbot
+tags: 1633 deaths, clergy from guildford, george, abbot
 ---
 
 George Abbot (29 October 1562 4 August 1633) was an English bishop who was Archbishop of Canterbury from 1611 to 1633. He also served as the fourth chancellor of the University of Dublin, from 1612 to 1633.

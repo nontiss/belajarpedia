@@ -2,7 +2,7 @@
 title: Amityville, New York
 category: Suffolk County, New York
 summary: Amityville adalah sebuah desa di negara bagian New York yang termasuk kedalam Suffolk County, New York, di Amerika Serikat.
-tags: suffolk county  new york, desa di new york, amityville
+tags: suffolk county new york, desa di new york, amityville
 ---
 
 Amityville adalah sebuah desa di negara bagian New York yang termasuk kedalam Suffolk County, New York, di Amerika Serikat. Kawasan ini pertama kali digunakan oleh Huntington, yang menetap pada tahun 1653, dan ditetapkan sebagai sebuah desa pada 3 Maret 1894. Jumlah populasi berdasar sensus tahun 2000 adalah sebanyak 9.441 jiwa.

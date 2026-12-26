@@ -1,11 +1,11 @@
 ---
 title: Dewan Keamanan Perserikatan Bangsa-Bangsa
 category: Dewan Keamanan Perserikatan Bangsa-Bangsa
-summary: Dewan Keamanan Perserikatan Bangsa-Bangsa ( , UNSC ) adalah salah satu dari enam badan utama Perserikatan Bangsa-Bangsa (PBB). Piagam PBB memberikan mandat kepada Dewan Keamanan untuk menjaga perdamaian dan keamanan internasional.
-tags: dewan keamanan perserikatan bangsa-bangsa, dewan, keamanan, perserikatan
+summary: Dewan Keamanan Perserikatan Bangsa-Bangsa (UNSC) adalah salah satu dari enam badan utama Perserikatan Bangsa-Bangsa (PBB). Piagam PBB memberikan mandat kepada Dewan Keamanan untuk menjaga perdamaian dan keamanan internasional.
+tags: dewan, keamanan, perserikatan
 ---
 
-Dewan Keamanan Perserikatan Bangsa-Bangsa ( , UNSC ) adalah salah satu dari enam badan utama Perserikatan Bangsa-Bangsa (PBB). Piagam PBB memberikan mandat kepada Dewan Keamanan untuk menjaga perdamaian dan keamanan internasional.
+Dewan Keamanan Perserikatan Bangsa-Bangsa (UNSC) adalah salah satu dari enam badan utama Perserikatan Bangsa-Bangsa (PBB). Piagam PBB memberikan mandat kepada Dewan Keamanan untuk menjaga perdamaian dan keamanan internasional.
 Piagam PBB juga memberikan kewenangan kepada Dewan Keamanan untuk:
 - 1. menginvestigasi situasi apapun yang mengancam perdamaian dunia;
 - 2. merekomendasikan prosedur penyelesaian sengketa secara damai;
@@ -15,9 +15,9 @@ Piagam PBB juga memberikan kewenangan kepada Dewan Keamanan untuk:
 Pada tahun 1945, para pendiri PBB mempertimbangkan Dewan Keamanan sebagai mekanisme untuk mencegah dan memberhentikan agresi yang dilakukan negara satu terhadap negara yang lain. Pada 45 tahun pertama keberadaannya, Perang Dingin melumpuhkan kinerja Dewan Keamanan karena negara-negara anggota Dewan Keamanan saling bertentangan. Setelah Perang Dingin, peran Dewan Keamanan menjadi lebih penting di dalam komunitas internasional.
 Dewan Keamanan mengadakan pertemuan pertamanya pada 17 Januari 1946 di Church House, London. Sejak pertemuan pertamanya, Dewan Keamanan telah berkedudukan tetap di Markas Besar PBB di New York. Dewan Keamanan juga melakukan pertemuan di berbagai kota, seperti di Addis Ababa, Ethiopia pada tahun 1972, di Panama City, Panama, dan di Jenewa, Swiss pada tahun 1990.
 ## Anggota dan Presiden
-## Anggota tetap ( Permanent members )
-Dewan ini mempunyai lima anggota tetap (kadang disebut Big Five , Permanent Five , atau P5 ) dan sepuluh anggota tidak tetap. Adapun lima anggota tetap Dewan Keamanan berasal dari negara-negara Sekutu yang memenangkan Perang Dunia II (Empat Polisi ditambah Prancis), yaitu:
-## Anggota tidak tetap ( Non-permanent members )
+## Anggota tetap (Permanent members)
+Dewan ini mempunyai lima anggota tetap (kadang disebut Big Five, Permanent Five, atau P5) dan sepuluh anggota tidak tetap. Adapun lima anggota tetap Dewan Keamanan berasal dari negara-negara Sekutu yang memenangkan Perang Dunia II (Empat Polisi ditambah Prancis), yaitu:
+## Anggota tidak tetap (Non-permanent members)
 Setiap tahun, Majelis Umum memilih lima anggota tidak tetap (dari 10 total) untuk jangka waktu dua tahun. Sepuluh kursi non-permanen didistribusikan secara regional sebagai berikut: lima untuk negara di Afrika dan Asia, satu untuk negara di Eropa Timur, dua untuk Amerika Latin dan Karibia, dan dua untuk negara-negara Eropa dan lainnya. Para kelompok regional dibentuk berdasarkan wilayah geografis. Kelompok Eropa Barat merupakan pengecualian karena kelompok ini juga mencakup negara-negara lain, yaitu Kanada, Australia, dan Selandia Baru. Adapun daftar anggota tidak tetap Dewan Keamanan PBB untuk tahun 2023 yaitu:
 ## Grup Asia dan Afrika
 ## Grup Eropa Timur

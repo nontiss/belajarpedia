@@ -2,7 +2,7 @@
 title: Bidadari-Bidadari Surga (seri televisi)
 category: Sinetron Indonesia
 summary: Bidadari-Bidadari Surga adalah serial televisi Indonesia produksi Starvision yang ditayangkan perdana pada 7 Oktober 2013 pukul 17.00 WIB di SCTV berdasarkan novel Bidadari-Bidadari Surga karya Tere Liye.
-tags: sinetron indonesia, sinetron drama, sinetron sctv, bidadari, surga
+tags: sinetron drama, sinetron sctv, bidadari, surga
 ---
 
 Bidadari-Bidadari Surga adalah serial televisi Indonesia produksi Starvision yang ditayangkan perdana pada 7 Oktober 2013 pukul 17.00 WIB di SCTV berdasarkan novel Bidadari-Bidadari Surga karya Tere Liye. Serial ini disutradarai oleh Sony Gaokasak dan dibintangi oleh Tika Bravani, Meriam Bellina, dan Cok Simbara.

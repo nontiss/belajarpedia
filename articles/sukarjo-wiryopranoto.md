@@ -1,11 +1,11 @@
 ---
 title: Sukarjo Wiryopranoto
 category: Pahlawan nasional Indonesia
-summary: Raden Soekardjo Wirjopranoto (ER, EYD: Raden Sukarjo Wiryopranoto ; ) adalah seorang pejuang kemerdekaan dan Pahlawan Nasional Indonesia asal Cilacap.
-tags: pahlawan nasional indonesia, anggota bpupki, tokoh jawa, sukarjo, wiryopranoto
+summary: Raden Soekardjo Wirjopranoto (ER, EYD: Raden Sukarjo Wiryopranoto) adalah seorang pejuang kemerdekaan dan Pahlawan Nasional Indonesia asal Cilacap.
+tags: anggota bpupki, tokoh jawa, sukarjo, wiryopranoto
 ---
 
-Raden Soekardjo Wirjopranoto (ER, EYD: Raden Sukarjo Wiryopranoto ; ) adalah seorang pejuang kemerdekaan dan Pahlawan Nasional Indonesia asal Cilacap. Ia juga turut menjadi pejuang perebutan kembali Irian Barat ke pangkuan Republik Indonesia (RI).
+Raden Soekardjo Wirjopranoto (ER, EYD: Raden Sukarjo Wiryopranoto) adalah seorang pejuang kemerdekaan dan Pahlawan Nasional Indonesia asal Cilacap. Ia juga turut menjadi pejuang perebutan kembali Irian Barat ke pangkuan Republik Indonesia (RI).
 ## Kehidupan awal
 Sukarjo adalah putra dari Wiryodiharjo yang bekerja pada Jawatan Kereta Api pada zaman Hindia Belanda. Ibunya berasal dari Purwokerto, keturunan seorang alim ulama, bernama Kyai Asmadi. Sukarjo dilahirkan di Desa Kasugihan dan mempunyai saudara berjumlah tujuh orang dan ia adalah anak keenam.
 Ketika Sukarjo berumur tiga tahun, ayahnya meninggal dunia. Sehingga ia dan saudara-saudaranya dibesarkan oleh sang ibu.
@@ -27,7 +27,7 @@ Sukarjo Wiryopranoto diangkat menjadi anggota Badan Penyelidik Usaha-Usaha Persi
 ## Kabinet Syahrir
 Sebelum Agresi Militer II (Desember 1948), Sukarjo Wiryopranoto ditangkap Belanda di Jakarta dan diusir serta dikirim ke Yogyakarta, karena majalah “Mimbar Indonesia” yang dianggap berbahaya bagi politik Belanda. Sesudah majalah tersebut diizinkan terbit kembali pada bulan Februari 1949, ia kembali ke Jakarta. Setelah Proklamasi Kemerdekaan Indonesia, Sukarjo Wiryopranoto diangkat sebagai juru bicara negara dalam Kabinet Syahrir.
 ## Duta Besar Republik Indonesia
-Bulan Januari 1950, Sukarjo Wirjopranoto sempat menjadi kepala editor majalah Mimbar Indonesia . Pada 27 Februari 1950, ia diangkat menjadi Duta Besar RI di Vatikan dan merangkap sebagai Duta Besar Luar Biasa RI dan Berkuasa Penuh pada Pemerintah Italia.
+Bulan Januari 1950, Sukarjo Wirjopranoto sempat menjadi kepala editor majalah Mimbar Indonesia. Pada 27 Februari 1950, ia diangkat menjadi Duta Besar RI di Vatikan dan merangkap sebagai Duta Besar Luar Biasa RI dan Berkuasa Penuh pada Pemerintah Italia.
 Kemudian ia ditarik kembali ke tanah air menjabat sebagai kepala Direktorat Asia-Pasifik pada Departemen Luar Negeri. Selanjutnya, ia ditugaskan menjadi Duta Besar Luar Biasa RI dan Berkuasa Penuh pada Pemerintah Republik Rakyat Cina dan merangkap sebagai kepala Perwakilan Diplomatik pada Pemerintah Rakyat Mongolia.
 ## Perserikatan Bangsa-Bangsa (PBB)
 Empat tahun kemudian, pada tahun 1960, Sukarjo diangkat menjadi Wakil Tetap RI di PBB. Selama menjabat di PBB, ia sibuk memperjuangkan pengembalian Irian Barat ke pangkuan Ibu Pertiwi.

@@ -2,7 +2,7 @@
 title: Kodusa
 category: Grup musik dari Jakarta
 summary: KODUSA merupakan salah satu band metal Indonesia. KODUSA didirikan pada tahun 1998 oleh Ivan Wijaya. Lirik dan syair yang mereka lantunkan umumnya bertemakan rohani Islam.
-tags: grup musik dari jakarta, grup musik metal indonesia, grup musik yang didirikan tahun 1998, kodusa
+tags: grup musik metal indonesia, grup musik yang didirikan tahun 1998, kodusa
 ---
 
 KODUSA merupakan salah satu band metal Indonesia. KODUSA didirikan pada tahun 1998 oleh Ivan Wijaya. Lirik dan syair yang mereka lantunkan umumnya bertemakan rohani Islam.

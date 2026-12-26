@@ -2,7 +2,7 @@
 title: Peradaban Lembah Sungai Nil
 category: Mesir
 summary: Peradaban Lembah Sungai Nil adalah sebuah peradaban yang terbentuk dalam masyarakat Mesir Kuno di sekitar lembah sungai Nil, Mesir.
-tags: mesir, arkeologi, peradaban, lembah, sungai
+tags: arkeologi, peradaban, lembah, sungai
 ---
 
 Peradaban Lembah Sungai Nil adalah sebuah peradaban yang terbentuk dalam masyarakat Mesir Kuno di sekitar lembah sungai Nil, Mesir. Pembentukan Peradaban Lembah Sungai Nil disebabkan oleh banjir yang membawa lumpur dan menyebabkan tanah di sekitar lembah sungai Nil menjadi subur.
@@ -33,11 +33,11 @@ Kerajaan Mesir terpecah belah akibat terjadinya pertentangan dan persaingan anta
 ## Kerajaan Mesir Baru (1570 - 1075 SM)
 Sesudah diduduki bangsa Hyksos, Mesir memasuki zaman kerajaan baru atau zaman imperium. Disebut zaman imperium karena para Firaun Mesir berhasil merebut wilayah/daerah di Asia barat termasuk Palestina, Funisia dan Syria.
 Raja-raja yang memerintah zaman Mesir Baru antara lain:
-- Ahmosis I . Ia berhasil mengusir bangsa Hyksos dari Mesir sehingga berkuasalah dinasti ke 18, ke 19 dan ke 20.
-- Thutmosis I . Pada masa pemerintahannya Mesir berhasil menguasai Mesopotamia yang subur.
-- Thutmosis III . Merupakan raja terbesar di Mesir. Ia memerintah bersama istrinya Hatshepsut. Batas wilayah kekuasaannya di timur sampai Syria, di selatan sampai Nubia, di barat sampai Lybia dan di utara sampai pulau Kreta dan Sicilia. Karena tindakannya tersebut ia digelari “Napoleon dari Mesir”. Thutmosis III juga dikenal karena memerintahkan pembangunan Kuil Karnak dan Luxor.
-- Imhotep IV . Kaisar ini dikenal seorang raja yang pertama kali memperkenalkan kepercayaan yang bersifat monotheis kepada rakyat Mesir kuno yaitu hanya menyembah dewa Aton (dewa matahari) yang merupakan roh dan tidak berbentuk. Ia juga menyatakan sebagai manusia biasa dan bukan dewa.
-- Ramses II . Ramses II dikenal membangun bangunan besar bernama Ramesseum dan Kuil serta makamnya di Abusimbel. Ia juga pernah memerintahkan penggalian sebuah terusan yang menghubungkan daerah sungai Nil dengan Laut Merah tetapi belum berhasil. Masa Ramses II diperkirakan sezaman dengan kehidupan nabi Musa. Setelah pemerintahan Ramses II kekuasaan di Mesir mengalami kemunduran. Mesir ditaklukkan Assyria pada tahun 670 SM dan pada tahun 525 SM Mesir menjadi bagian imperium Persia. Setelah Persia, Mesir dikuasai oleh Iskandar Zulkarnaen dan para penggantinya dari Yunani dengan dinasti terakhir Ptolemeus. Salah satu keturunan dinasti Ptolemeus adalah Ratu Cleopatra dan sejak tahun 27 SM Mesir menjadi wilayah Romawi.
+- Ahmosis I. Ia berhasil mengusir bangsa Hyksos dari Mesir sehingga berkuasalah dinasti ke 18, ke 19 dan ke 20.
+- Thutmosis I. Pada masa pemerintahannya Mesir berhasil menguasai Mesopotamia yang subur.
+- Thutmosis III. Merupakan raja terbesar di Mesir. Ia memerintah bersama istrinya Hatshepsut. Batas wilayah kekuasaannya di timur sampai Syria, di selatan sampai Nubia, di barat sampai Lybia dan di utara sampai pulau Kreta dan Sicilia. Karena tindakannya tersebut ia digelari “Napoleon dari Mesir”. Thutmosis III juga dikenal karena memerintahkan pembangunan Kuil Karnak dan Luxor.
+- Imhotep IV. Kaisar ini dikenal seorang raja yang pertama kali memperkenalkan kepercayaan yang bersifat monotheis kepada rakyat Mesir kuno yaitu hanya menyembah dewa Aton (dewa matahari) yang merupakan roh dan tidak berbentuk. Ia juga menyatakan sebagai manusia biasa dan bukan dewa.
+- Ramses II. Ramses II dikenal membangun bangunan besar bernama Ramesseum dan Kuil serta makamnya di Abusimbel. Ia juga pernah memerintahkan penggalian sebuah terusan yang menghubungkan daerah sungai Nil dengan Laut Merah tetapi belum berhasil. Masa Ramses II diperkirakan sezaman dengan kehidupan nabi Musa. Setelah pemerintahan Ramses II kekuasaan di Mesir mengalami kemunduran. Mesir ditaklukkan Assyria pada tahun 670 SM dan pada tahun 525 SM Mesir menjadi bagian imperium Persia. Setelah Persia, Mesir dikuasai oleh Iskandar Zulkarnaen dan para penggantinya dari Yunani dengan dinasti terakhir Ptolemeus. Salah satu keturunan dinasti Ptolemeus adalah Ratu Cleopatra dan sejak tahun 27 SM Mesir menjadi wilayah Romawi.
 ## Sistem kepercayaan bangsa Mesir kuno
 Masyarakat Mesir mengenal pemujaan terhadap dewa-dewa. Ada dewa yang bersifat nasional yaitu: Osiris (Dewa tertinggi), Ra (Dewa Matahari), Amon (Dewa Bulan) kemudian menjadi Amon Ra, Thot (Dewa pengetahuan), Horus (Anak Dewa Osiris).
 Sebagai lambang pemujaan kepada Ra didirikan obelisk yaitu tiang batu yang ujungnya runcing. Obelisk juga dipakai sebagai tempat mencatat kejadian-kejadian. Untuk pemujaan terhadap dewa Amon Ra dibangunlah Kuil Karnak yang sangat indah pada masa Raja Thutmosis III.

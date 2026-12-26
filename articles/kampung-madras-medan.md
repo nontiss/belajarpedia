@@ -2,10 +2,10 @@
 title: Kampung Madras, Medan
 category: Kota Medan
 summary: Kampung Madras adalah sebuah kawasan budaya yang terletak di Kota Medan, Sumatera Utara, Indonesia.
-tags: kota medan, india-indonesia, kampung india, kampung, madras
+tags: india-indonesia, kampung india, kampung, madras
 ---
 
-Kampung Madras adalah sebuah kawasan budaya yang terletak di Kota Medan, Sumatera Utara, Indonesia. Dikenal sebagai Little India Medan atau India Kecil Medan , kawasan ini menjadi pusat sejarah dan budaya bagi komunitas India Indonesia di Medan, dengan sejarah yang berawal sejak masa kolonial. Kampung Madras terkenal karena keragaman budayanya yang khas, arsitektur tradisionalnya, dan pasar yang ramai, menjadikannya salah satu tujuan wisata ikonik di Medan.
+Kampung Madras adalah sebuah kawasan budaya yang terletak di Kota Medan, Sumatera Utara, Indonesia. Dikenal sebagai Little India Medan atau India Kecil Medan, kawasan ini menjadi pusat sejarah dan budaya bagi komunitas India Indonesia di Medan, dengan sejarah yang berawal sejak masa kolonial. Kampung Madras terkenal karena keragaman budayanya yang khas, arsitektur tradisionalnya, dan pasar yang ramai, menjadikannya salah satu tujuan wisata ikonik di Medan.
 Kampung Madras adalah pusat budaya India yang hidup di Indonesia, dengan berbagai kuil Hindu, toko-toko tradisional India, dan tempat makannan. Gapura Little India Medan di Kampung Madras diresmikan pada tanggal 27 Oktober 2018 oleh Wali Kota Medan Dzulmi Eldin, ditandai dengan penandatanganan prasasti, pengguntingan pita, dan pelepasan balon.
 ## Sejarah
 Asal-usul Kampung Madras dimulai pada abad ke-19, saat era kolonial Belanda, ketika para pekerja dan pedagang dari India mulai menetap di Medan. Banyak pendatang awal yang berasal dari Tamil Nadu dan bagian lain India, terutama untuk bekerja di perkebunan di Sumatera Utara. Seiring waktu, komunitas ini membentuk sebuah kawasan khusus yang kini dikenal sebagai Kampung Madras. Nama "Madras" mencerminkan hubungan awal kawasan ini dengan kota Madras (sekarang Chennai) di India Selatan.

@@ -1,11 +1,11 @@
 ---
 title: Rara Jonggrang
 category: Cerita rakyat Jawa Tengah
-summary: Rara Jonggrang ( ; ejaan alternatif: Roro Jonggrang ) adalah sebuah legenda atau cerita rakyat populer yang berasal dari Daerah Istimewa Yogyakarta dan juga berkembang di Jawa Tengah, Indonesia.
-tags: cerita rakyat jawa tengah, jonggrang
+summary: Rara Jonggrang (ejaan alternatif: Roro Jonggrang) adalah sebuah legenda atau cerita rakyat populer yang berasal dari Daerah Istimewa Yogyakarta dan juga berkembang di Jawa Tengah, Indonesia.
+tags: jonggrang
 ---
 
-Rara Jonggrang ( ; ejaan alternatif: Roro Jonggrang ) adalah sebuah legenda atau cerita rakyat populer yang berasal dari Daerah Istimewa Yogyakarta dan juga berkembang di Jawa Tengah, Indonesia. Cerita ini mengisahkan cinta seorang pangeran kepada seorang putri yang berakhir dengan dikutuknya sang putri akibat tipu muslihat yang dilakukannya. Dongeng ini juga menjelaskan legenda terbentuknya Candi Sewu, Candi Prambanan, Keraton Ratu Baka, dan arca Dewi Durga yang ditemukan di dalam Candi Prambanan. Rara Jonggrang artinya adalah "dara (gadis) langsing".
+Rara Jonggrang (ejaan alternatif: Roro Jonggrang) adalah sebuah legenda atau cerita rakyat populer yang berasal dari Daerah Istimewa Yogyakarta dan juga berkembang di Jawa Tengah, Indonesia. Cerita ini mengisahkan cinta seorang pangeran kepada seorang putri yang berakhir dengan dikutuknya sang putri akibat tipu muslihat yang dilakukannya. Dongeng ini juga menjelaskan legenda terbentuknya Candi Sewu, Candi Prambanan, Keraton Ratu Baka, dan arca Dewi Durga yang ditemukan di dalam Candi Prambanan. Rara Jonggrang artinya adalah "dara (gadis) langsing".
 ## Kisah
 Cerita ini mengisahkan dua kerajaan yang bertetangga, Kerajaan Pengging dan Kerajaan Baka. Pengging dipimpin oleh Prabu Damar Maya, berputra Raden Bandung Bandawasa (ejaan alternatif: "Bondowoso"). Sedangkan kerajaan Baka dipimpin oleh raksasa pemakan manusia bernama Prabu Baka, dibantu oleh seorang patih bernama Gupala. Meskipun berasal dari bangsa raksasa, Prabu Baka memiliki putri cantik bernama Rara Jonggrang. Untuk memperluas kerajaan, Prabu Baka menyerukan perang kepada kerajaan Pengging. Demi mengakhiri perang, Prabu Damar Maya mengirimkan putranya untuk menghadapi Prabu Baka. Berkat kesaktiannya, Bandung Bandawasa berhasil mengalahkan dan membunuh Prabu Baka. Berita kematian Prabu Baka segera dilaporkan oleh Patih Gupala kepada Rara Jongrang.
 Setelah gugurnya Prabu Baka, Bandung Bandawasa menyerbu masuk ke dalam keraton Baka. Di sana, ia terpikat oleh kecantikan Rara Jongrang dan melamar sang putri, tetapi ditolak karena sang putri tidak mau menikahi pembunuh ayahnya. Karena terus dibujuk, akhirnya sang putri bersedia dipersunting dengan dua syarat: pertama adalah pembuatan sumur yang dinamakan sumur Jalatunda; syarat kedua adalah pembangunan seribu candi hanya dalam waktu satu malam. Bandung Bandawasa menyanggupi kedua syarat tersebut.

@@ -2,7 +2,7 @@
 title: Teluk Tokyo
 category: Teluk di Samudra Pasifik
 summary: adalah sebuah teluk di sebelah selatan wilayah Kanto di Jepang. Teluk Tokyo dikelilingi Semenanjung Boso di timur dan Semenanjung Miura di barat.
-tags: teluk di samudra pasifik, geografi jepang, teluk di jepang, teluk, tokyo
+tags: geografi jepang, teluk di jepang, teluk, tokyo
 ---
 
 adalah sebuah teluk di sebelah selatan wilayah Kanto di Jepang. Teluk Tokyo dikelilingi Semenanjung Boso di timur dan Semenanjung Miura di barat.
@@ -14,7 +14,7 @@ Teluk Tokyo sejara jelas masuk ke dalam Dataran Kantō. Dikelilingi oleh Semenan
 Dalam pengertian yang sempit, Teluk Tokyo adalah wilayah di sebelah utara garis lurus yang terbentuk antara Tanjung Kannon di Semenanjung Miura dan Tanjung Futtsu di Semenanjung Boso. Luas wilayah ini sekitar 922 km2. Dalam pengertian yang luas, Teluk Tokyo juga meliputi Terusan Uraga. Jika menggunakan pengertian ini maka luas Teluk Tokyo adalah 1320 km2.
 ## Kedalaman
 Gosong pasir di antara Tanjung Futtsu di Prefektur Chiba dan Tanjung Honmaku di Yokohama dikenal dengan nama Nakanose, dan memiliki kedalaman 20 meter (66 kaki).
-Banyak pulau buatan dibangun sebagai benteng pertahanan pada periode Taisho dan meiji. Setelah Perang Dunia II pulau-pulau tersebut diubah untuk perumahan atau rekreasi. Odaiba, yang juga dikenal dengan nama daiba , merupakan salah satu dari enam pulau buatan yang dibangun pada tahun 1853 sebagai benteng untuk melindungi Keshogunan Tokugawa di Edo, dan juga dikenal sebagai Shinagawa Daiba. Setelah Perang Dunia II Odaiba digabungkan dengan Tokyo dan dikembangkan untuk perumahan dan rekreasi. Setelah Perang Dunia II Yumenoshima direncanakan sebagai solusi untuk membuang sampah dengan jumlah besar dari wilayah metropolitan Tokyo. Pulau Tersebut dibangun antara tahun 1957 hingga 1967 dan menjadi pusat beberapa fasilitas rekreasi. Pulau Hakkei (0.24 kilometer persegi (0.093 mil persegi)), sebelumnya bernama TPA Nomor 14, dibangun pada tahun 1985 dan menjadi rumah bagi Yokohama Hakkeijima Sea Paradise. Pulau buatan lainnya antara lain termasuk, Heiwa, Katsushima, Shōwa, Keihin, dan Higashiōgi.
+Banyak pulau buatan dibangun sebagai benteng pertahanan pada periode Taisho dan meiji. Setelah Perang Dunia II pulau-pulau tersebut diubah untuk perumahan atau rekreasi. Odaiba, yang juga dikenal dengan nama daiba, merupakan salah satu dari enam pulau buatan yang dibangun pada tahun 1853 sebagai benteng untuk melindungi Keshogunan Tokugawa di Edo, dan juga dikenal sebagai Shinagawa Daiba. Setelah Perang Dunia II Odaiba digabungkan dengan Tokyo dan dikembangkan untuk perumahan dan rekreasi. Setelah Perang Dunia II Yumenoshima direncanakan sebagai solusi untuk membuang sampah dengan jumlah besar dari wilayah metropolitan Tokyo. Pulau Tersebut dibangun antara tahun 1957 hingga 1967 dan menjadi pusat beberapa fasilitas rekreasi. Pulau Hakkei (0.24 kilometer persegi (0.093 mil persegi)), sebelumnya bernama TPA Nomor 14, dibangun pada tahun 1985 dan menjadi rumah bagi Yokohama Hakkeijima Sea Paradise. Pulau buatan lainnya antara lain termasuk, Heiwa, Katsushima, Shōwa, Keihin, dan Higashiōgi.
 ## Sungai
 Beberapa sungai bermuara di Teluk Tokyo, dan semuanya menyediakan air untuk wilayah industri dan perumahan di sepanjang teluk. Sungai Tama dan Sumida bermuara di Tokyo. Sungai Edo bermuara di Teluk Tokyo antara Prefektur Tokyo dan Chiba. Sungai Obitsu dan Yōrō bermuara di Teluk di Prefektur Chiba.
 ## Reklamasi

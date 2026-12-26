@@ -2,7 +2,7 @@
 title: Xenofanes
 category: Filsafat Barat
 summary: Xenofanes dari Kolofon adalah seorang filsuf yang termasuk ke dalam Mazhab Elea. Menurut tradisi filsafat Yunani, ia adalah pendiri Mazhab Elea dan guru dari Parmenides. Pemikiran-pemikiran filsafatnya disampaikan melalui puisi-puisi.
-tags: filsafat barat, filsuf yunani, filsafat, xenofanes
+tags: filsuf yunani, filsafat, xenofanes
 ---
 
 Xenofanes dari Kolofon adalah seorang filsuf yang termasuk ke dalam Mazhab Elea. Menurut tradisi filsafat Yunani, ia adalah pendiri Mazhab Elea dan guru dari Parmenides. Pemikiran-pemikiran filsafatnya disampaikan melalui puisi-puisi.

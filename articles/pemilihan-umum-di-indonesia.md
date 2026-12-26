@@ -2,7 +2,7 @@
 title: Pemilihan umum di Indonesia
 category: Pemilihan umum di Indonesia
 summary: Pemilihan umum di Indonesia dilaksanakan di tingkat nasional untuk memilih anggota Dewan Perwakilan Rakyat (DPR), anggota Dewan Perwakilan Daerah (DPD), dan Presiden dan Wakil Presiden, serta memilih anggota Dewan Perwakilan Rakyat Daerah P
-tags: pemilihan umum di indonesia, pemilihan, indonesia
+tags: pemilihan, indonesia
 ---
 
 Pemilihan umum di Indonesia dilaksanakan di tingkat nasional untuk memilih anggota Dewan Perwakilan Rakyat (DPR), anggota Dewan Perwakilan Daerah (DPD), dan Presiden dan Wakil Presiden, serta memilih anggota Dewan Perwakilan Rakyat Daerah Provinsi (DPRD Provinsi) dan anggota Dewan Perwakilan Rakyat Daerah Kabupaten/Kota (DPRD Kabupaten/Kota).
@@ -23,12 +23,12 @@ Undang-undang sebelumnya yang pernah mengatur seputar pemilihan umum di Indonesi
 - UU No. 15 Tahun 2011 tentang Penyelenggara Pemilihan Umum.
 - UU No. 8 Tahun 2012 tentang Pemilihan Umum Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah.
 - UU No. 7 Tahun 2017 tentang Pemilihan Umum;
-- Langsung , yakni para pemilih memiliki hak untuk memberikan suaranya secara langsung sesuai dengan kehendak hati nuraninya, tanpa adanya perantara atau perwakilan.
-- Umum , yakni jaminan atas kesempatan menyeluruh untuk memilih dan dipilih bagi semua warga negara yang telah memenuhi persyaratan tertentu, tanpa adanya diskriminasi atau pengecualian yang berdasarkan acuan suku, agama, ras, golongan, jenis kelamin, kedaerahan, dan status sosial.
-- Bebas , yakni setiap warga negara yang berhak memilih bebas untuk menentukan pilihannya tanpa tekanan dan paksaan dari siapa pun, sehingga setiap warga negara dalam melaksanakan haknya tersebut dijamin keamanannya dalam memilih sesuai dengan kehendak hati dan kepentingannya.
-- Rahasia , yakni pemilih yang memberikan suaranya dijamin bahwa pilihannya itu tidak akan diketahui oleh pihak mana pun dan dengan jalan apa pun, sehingga pemilih dapat memberikan suaranya kepada siapa pun pada surat suara tanpa diketahui oleh orang lain. Asas tersebut tidak berlaku bagi pemilih yang telah keluar dari tempat pemungutan suara dan secara sukarela mengungkapkan pilihannya kepada pihak mana pun.
-- Jujur , yakni para penyelenggara dan para pelaksana, para pengawas dan para pemantau, para peserta dan para pemilih, Pemerintah, serta semua pihak yang terlibat secara langsung dan tidak langsung dalam penyelenggaraan pemilihan umum harus bersikap dan bertindak jujur sesuai dengan peraturan perundang-undangan yang berlaku.
-- Adil , yakni setiap pemilih dan peserta mendapat perlakuan yang sama dan bebas dari kecurangan pihak mana pun dalam penyelenggaraaan pemilihan umum.
+- Langsung, yakni para pemilih memiliki hak untuk memberikan suaranya secara langsung sesuai dengan kehendak hati nuraninya, tanpa adanya perantara atau perwakilan.
+- Umum, yakni jaminan atas kesempatan menyeluruh untuk memilih dan dipilih bagi semua warga negara yang telah memenuhi persyaratan tertentu, tanpa adanya diskriminasi atau pengecualian yang berdasarkan acuan suku, agama, ras, golongan, jenis kelamin, kedaerahan, dan status sosial.
+- Bebas, yakni setiap warga negara yang berhak memilih bebas untuk menentukan pilihannya tanpa tekanan dan paksaan dari siapa pun, sehingga setiap warga negara dalam melaksanakan haknya tersebut dijamin keamanannya dalam memilih sesuai dengan kehendak hati dan kepentingannya.
+- Rahasia, yakni pemilih yang memberikan suaranya dijamin bahwa pilihannya itu tidak akan diketahui oleh pihak mana pun dan dengan jalan apa pun, sehingga pemilih dapat memberikan suaranya kepada siapa pun pada surat suara tanpa diketahui oleh orang lain. Asas tersebut tidak berlaku bagi pemilih yang telah keluar dari tempat pemungutan suara dan secara sukarela mengungkapkan pilihannya kepada pihak mana pun.
+- Jujur, yakni para penyelenggara dan para pelaksana, para pengawas dan para pemantau, para peserta dan para pemilih, Pemerintah, serta semua pihak yang terlibat secara langsung dan tidak langsung dalam penyelenggaraan pemilihan umum harus bersikap dan bertindak jujur sesuai dengan peraturan perundang-undangan yang berlaku.
+- Adil, yakni setiap pemilih dan peserta mendapat perlakuan yang sama dan bebas dari kecurangan pihak mana pun dalam penyelenggaraaan pemilihan umum.
 ## Penyelenggara
 Penyelenggara pemilihan umum di Indonesia adalah lembaga-lembaga yang menjalankan fungsi penyelenggaraan pemilihan umum sebagai satu kesatuan. Lembaga-lembaga tersebut ialah Komisi Pemilihan Umum, Badan Pengawas Pemilihan Umum, dan Dewan Kehormatan Penyelenggara Pemilihan Umum.
 ## Komisi Pemilihan Umum
@@ -52,7 +52,7 @@ Pilpres 2009 diselenggarakan pada 8 Juli 2009. Pasangan Susilo Bambang Yudhoyono
 ## Pemilu 2014
 Pilpres 2014 diselenggarakan pada 9 Juli 2014. Pasangan Joko Widodo-Jusuf Kalla berhasil menjadi pemenang dalam satu putaran langsung dengan suara sebesar 53,15%, mengungguli pasangan Prabowo Subianto-Hatta Rajasa.
 ## Pemilu 2019
-Pilpres 2019 diselenggarakan pada 17 April 2019, diikuti oleh dua pasangan calon, yakni Jokowi-Amin dengan nomor urut 01 dan Prabowo-Sandi dengan nomor urut 02 . Pemilihan umum pada tahun ini diselenggarakan bersamaan dengan pemilu legislati f. Dan Pemilihan Umum ini dimenangkan oleh pasangan nomor urut 01 Joko Widodo-Ma'ruf Amin dengan perolehan suara 55,50%, diikuti oleh pasangan nomor urut 02 Prabowo Subianto-Sandiaga Uno dengan perolehan suara 44,50%.
+Pilpres 2019 diselenggarakan pada 17 April 2019, diikuti oleh dua pasangan calon, yakni Jokowi-Amin dengan nomor urut 01 dan Prabowo-Sandi dengan nomor urut 02. Pemilihan umum pada tahun ini diselenggarakan bersamaan dengan pemilu legislati f. Dan Pemilihan Umum ini dimenangkan oleh pasangan nomor urut 01 Joko Widodo-Ma'ruf Amin dengan perolehan suara 55,50%, diikuti oleh pasangan nomor urut 02 Prabowo Subianto-Sandiaga Uno dengan perolehan suara 44,50%.
 ## Pemilu 2024
 Pilpres 2024 adalah sebuah proses demokrasi untuk memilih Presiden dan Wakil Presiden Republik Indonesia periode 2024–2029. Pemilihan ini menjadi pemilihan presiden langsung kelima di Indonesia. Pilpres 2024 telah digelar secara serentak pada 14 Februari 2024 bersamaan dengan pemilu legislatif.
 ## Pemilihan umum kepala daerah dan wakil kepala daerah

@@ -2,7 +2,7 @@
 title: Microsoft
 category: Microsoft
 summary: Microsoft Corporation adalah perusahaan multinasional Amerika Serikat yang berpusat di Redmond, Washington, Amerika Serikat yang mengembangkan, membuat, memberi lisensi, dan mendukung berbagai produk dan jasa terkait dengan komputer.
-tags: microsoft, pendirian tahun 1975 di amerika serikat, penyedia komputasi awan
+tags: pendirian tahun 1975 di amerika serikat, penyedia komputasi awan
 ---
 
 Microsoft Corporation adalah perusahaan multinasional Amerika Serikat yang berpusat di Redmond, Washington, Amerika Serikat yang mengembangkan, membuat, memberi lisensi, dan mendukung berbagai produk dan jasa terkait dengan komputer. Perusahaan ini didirikan oleh Bill Gates dan Paul Allen pada tanggal 4 April 1975. Microsoft merupakan pembuat perangkat lunak terbesar di dunia menurut pendapatannya. Microsoft juga merupakan salah satu perusahaan paling bernilai di dunia.
@@ -16,6 +16,6 @@ Paul Allen dan Bill Gates, sesama teman masa kecil yang menggemari pemrograman k
 Microsoft memperkenalkan perangkat lunak perkantorannya, Microsoft Office, tahun 1990. Perangkat lunak ini terdiri dari beberapa aplikasi produktivitas kantor, seperti Microsoft Word dan Microsoft Excel. Baik Office dan Windows menjadi produk pendominasi di bidangnya masing-masing. Novell, pesaing Word pada 1984–1986, mengajukan tuntutan hukum beberapa tahun kemudian yang mengklaim bahwa Microsoft meninggalkan sebagian API-nya tak terdokumentasi untuk mendapatkan keunggulan yang bersaing.
 Tanggal 27 Juli 1994, Departemen Kehakiman AS, Divisi Antitrust mengeluarkan Pernyataan Dampak Persaingan yang menyatakan bahwa:
 "Mulai tahun 1988, hingga 15 Juli 1994, Microsoft memaksa banyak OEM untuk mengeksekusi lisensi "per prosesor" yang anti-persaingan. Di bawah lisensi per prosesor, sebuah OEM membayar Microsoft royalti untuk setiap komputer yang dijualnya yang berisi mikroprosesor tertentu, apakah OEM tersebut menjual komputer dengan sistem operasi Microsoft atau sistem operasi non-Microsoft. Akibatnya, pembayaran royalti ke Microsoft ketika tidak ada produk Microsoft yang digunakan berperan sebagai penalti, atau pajak, terhadap pemakaian sistem operasi PC saingan oleh OEM tersebut. Sejak 1988, pemakaian lisensi per prosesor oleh Microsoft terus meningkat."
-## 1995–2005 : Internet dan era 32-bit
+## 1995–2005: Internet dan era 32-bit
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Microsoft

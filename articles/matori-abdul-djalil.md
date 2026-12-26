@@ -1,11 +1,11 @@
 ---
 title: Matori Abdul Djalil
 category: Tokoh Jawa
-summary: Matori Abdul Djalil ( ) adalah seorang politisi, sebelumnya ia menjabat sebagai Menteri Pertahanan pada Kabinet Gotong Royong.
-tags: tokoh jawa, tokoh jawa tengah, alumni universitas jenderal soedirman, matori, abdul
+summary: Matori Abdul Djalil adalah seorang politisi, sebelumnya ia menjabat sebagai Menteri Pertahanan pada Kabinet Gotong Royong.
+tags: tokoh jawa tengah, alumni universitas jenderal soedirman, matori, abdul
 ---
 
-Matori Abdul Djalil ( ) adalah seorang politisi, sebelumnya ia menjabat sebagai Menteri Pertahanan pada Kabinet Gotong Royong.
+Matori Abdul Djalil adalah seorang politisi, sebelumnya ia menjabat sebagai Menteri Pertahanan pada Kabinet Gotong Royong.
 ## Kehidupan awal
 Ia menjalani pendidikan Fakultas Ekonomi Universitas Kristen Satya Wacana Salatiga sampai tahun ke-3 (1968). Pada tahun 1985 ia berhasil menyelesaikan pendidikan di Fakultas Hukum Universitas Jenderal Soedirman dan meraih gelar Sarjana Hukum (S.H.)
 ## Karier politik

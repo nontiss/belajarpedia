@@ -2,14 +2,14 @@
 title: Candi Sukuh
 category: Candi Hindu
 summary: Candi Sukuh diperkirakan dibangun pada masa akhir Kerajaan Majapahit, yaitu abad ke-15, pada masa pemerintahan Ratu Suhita (1429–1446).
-tags: candi hindu, candi di jawa tengah, candi, sukuh
+tags: candi di jawa tengah, candi, sukuh
 ---
 
 Candi Sukuh diperkirakan dibangun pada masa akhir Kerajaan Majapahit, yaitu abad ke-15, pada masa pemerintahan Ratu Suhita (1429–1446). Situs Candi Sukuh pertama kali ditemukan oleh Johnson pada tahun 1815 di bawah masa kepemimpinan Jenderal Raffles. Laporan Johnson mengenai penemuan candi yang terletak di lereng barat Gunung Lawu ini selanjutnya dimuat dalam buku The History of Java karangan Thomas S. Raffles. Pada tahun 1845, Situs Candi Sukuh diteliti oleh Van de Vlis yang memunculkan berbagai tafsiran mengenai makna Situs Candi Sukuh, di antaranya candi para pertapa yang erat kaitannya dengan tokoh Bima sebagai penghubung antara manusia dengan Siwa.
 Situs Candi Sukuh terdiri atas 3 halaman teras, semakin ke belakang semakin tinggi karena mengikuti kontur tanahnya. Tata letak Situs Candi Sukuh terbagi menjadi 3, yaitu teras pertama berada pada lahan paling bawah, teras kedua di tengah, dan teras ketiga di mana candi induk berada. Masing-masing teras dibatasi dengan pagar batu candi dan untuk memasuki masing-masing teras harus melalui gapura.
 Saat ini, Candi Sukuh berada di bawah pengelolaan Museum dan Cagar Budaya, Kementerian Kebudayaan Republik Indonesia.
 ## Sejarah penemuan
-Situs candi Sukuh dilaporkan pertama kali pada masa pemerintahan Britania Raya di tanah Jawa pada tahun 1815 oleh Johnson, Residen Surakarta. Johnson kala itu ditugasi oleh Thomas Stanford Raffles untuk mengumpulkan data-data guna menulis bukunya The History of Java . Setelah masa pemerintahan Britania Raya berlalu, pada tahun 1842, Van der Vlis, arkeolog Belanda, melakukan penelitian. Pemugaran pertama dimulai pada tahun 1928.
+Situs candi Sukuh dilaporkan pertama kali pada masa pemerintahan Britania Raya di tanah Jawa pada tahun 1815 oleh Johnson, Residen Surakarta. Johnson kala itu ditugasi oleh Thomas Stanford Raffles untuk mengumpulkan data-data guna menulis bukunya The History of Java. Setelah masa pemerintahan Britania Raya berlalu, pada tahun 1842, Van der Vlis, arkeolog Belanda, melakukan penelitian. Pemugaran pertama dimulai pada tahun 1928.
 ## Lokasi
 Lokasi candi Sukuh terletak di lereng kaki Gunung Lawu pada ketinggian kurang lebih 1.186 meter di atas permukaan laut pada koordinat 07 o 37, 38’ 85’’ Lintang Selatan dan 111 o 07,. 52’65’’ Bujur Barat. Candi ini terletak di Dukuh Sukuh, Desa Berjo, Kecamatan Ngargoyoso, Kabupaten Karanganyar, Jawa Tengah. Candi ini berjarak kurang lebih 20 kilometer dari Kota Karanganyar dan 36 kilometer dari Surakarta.
 ## Struktur bangunan
@@ -35,7 +35,7 @@ Pada bagian ini digambarkan bagaimana Sadewa bersama punakawannya, Semar berhada
 ## Panel keempat
 Adegan di sebuah taman indah memperlihatkan sang Sadewa sedang bercengkerama dengan Tambrapetra dan putrinya Ni Padapa serta seorang punakawan di pertapaan Prangalas. Tambrapetra berterima kasih dan memberikan putrinya kepada Sadewa untuk dinikahinya.
 ## Panel kelima
-Panel ini menggambarkan adegan adu kekuatan antara Bima dan kedua raksasa Kalantaka dan Kalañjaya. Relief hanya menunjukkan salah satu dari kedua raksasa. Bima dengan kekuatannya yang luar biasa sedang mengangkat raksasa tersebut untuk dibunuh dengan kuku pañcanakanya. Inskripsi bertulisan aksara Kawi berbahasa Jawa Kuno, berbunyi padamel rikang buku[r] tirta sunya , yang merupakan sengkalan berarti 1361 Saka (1439 M).
+Panel ini menggambarkan adegan adu kekuatan antara Bima dan kedua raksasa Kalantaka dan Kalañjaya. Relief hanya menunjukkan salah satu dari kedua raksasa. Bima dengan kekuatannya yang luar biasa sedang mengangkat raksasa tersebut untuk dibunuh dengan kuku pañcanakanya. Inskripsi bertulisan aksara Kawi berbahasa Jawa Kuno, berbunyi padamel rikang buku[r] tirta sunya, yang merupakan sengkalan berarti 1361 Saka (1439 M).
 ## Patung-patung sang Garuda
 Pada bagian kanan terdapat dua sosok patung Garuda yang merupakan bagian dari cerita pencarian tirta amerta (air kehidupan) yang terdapat dalam Adiparwa, kitab pertama dalam Mahabharata. Pada bagian ekor sang Garuda terdapat sebuah inskripsi (tatahan tulisan) berbunyi
 - lawasé rajeg wesi duk pinerp kapeteg (de)né wong médang ki hempu rama karubuh alabuh geni harbut bumi kacaritané babajang mara mari sétra hanang tang bango

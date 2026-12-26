@@ -2,7 +2,7 @@
 title: Nightmare (album)
 category: Album tahun 2010
 summary: Nightmare adalah album kelima dari band asal Amerika Serikat, Avenged Sevenfold. Album ini dirilis tanggal 27 Juli 2010.
-tags: album tahun 2010, nightmare, album
+tags: nightmare, album
 ---
 
 Nightmare adalah album kelima dari band asal Amerika Serikat, Avenged Sevenfold. Album ini dirilis tanggal 27 Juli 2010. Album ini merupakan album pertama yang direkam tanpa kehadiran dari Jimmy "The Rev" Sullivan karena kematiannya pada bulan Desember 2009. Walaupun demikian, The Rev menulis bagian-bagian lagu dari album ini termasuk riff gitar, melodi gitar, dan menulis pattern pada drum di lagu, Buried Alive, So Far Away, Nightmare, Save Me, Welcome To The Family, Victim, Fiction, Rev juga memainkan Drum versi demonya pada kit elektronik di lagu, Buried Alive, Save Me, Nightmare, Welcome To The Family, Victim, Fiction, So Far Away. selain itu The Rev juga menjadi vokal utama dan juga backing vokal pada album ini di beberapa lagu seperti Buried Alive, Nightmare, Welcome To The Family, Fiction, Save Me. Mike Portnoy, menjadi pengganti The Rev yang sementara bekerja sebagai drummer di album ini dan mengikuti semua tur Avenged Sevenfold, karena Dream Theater tidak melakukan tur. Dan setelah kepergian Mike Portnoy, Avenged Sevenfold telah mencari pengganti Mike Portnoy, yaitu Arin Ilejay. Album ini mendapat sertifikat Gold dari RIAA. Album ini telah terjual sebanyak 766.000 di Amerika Serikat.

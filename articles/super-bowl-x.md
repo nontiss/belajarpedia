@@ -2,7 +2,7 @@
 title: Super Bowl X
 category: Super Bowl
 summary: Super Bowl X was an American football game between the National Football Conference (NFC) champion Dallas Cowboys and the American Football Conference (AFC) champion Pittsburgh Steelers to decide the National Football League (NFL) champion
-tags: super bowl, pittsburgh steelers postseason, dallas cowboys postseason, super
+tags: pittsburgh steelers postseason, dallas cowboys postseason, super
 ---
 
 Super Bowl X was an American football game between the National Football Conference (NFC) champion Dallas Cowboys and the American Football Conference (AFC) champion Pittsburgh Steelers to decide the National Football League (NFL) champion for the season. The Steelers defeated the Cowboys 21–17 to become the third franchise to win consecutive Super Bowls, joining the Miami Dolphins (VII, VIII) and Green Bay Packers (I, II). It was also the first Super Bowl in which both teams had previous Super Bowl titles, as the Steelers were the defending champions and the Cowboys had won four years earlier.

@@ -1,11 +1,11 @@
 ---
 title: Dili
 category: Dili
-summary: Dili ( ), adalah ibu kota sekaligus kota terbesar di Timor Leste. Dili terletak di pesisir utara Pulau Timor. Jumlah penduduknya diperkirakan sebanyak 275.664 jiwa (Sensus 2015).
-tags: dili, kota di timor leste, bekas ibu kota provinsi di indonesia
+summary: Dili, adalah ibu kota sekaligus kota terbesar di Timor Leste. Dili terletak di pesisir utara Pulau Timor. Jumlah penduduknya diperkirakan sebanyak 275.664 jiwa (Sensus 2015).
+tags: kota di timor leste, bekas ibu kota provinsi di indonesia
 ---
 
-Dili ( ), adalah ibu kota sekaligus kota terbesar di Timor Leste. Dili terletak di pesisir utara Pulau Timor. Jumlah penduduknya diperkirakan sebanyak 275.664 jiwa (Sensus 2015). Saat Timor Timur masih merupakan bagian dari Indonesia, Dili memiliki status kota administratif dan merupakan bagian dari Kabupaten Dili. Saat ini, Dili merupakan salah satu distrik di Timor Leste.
+Dili, adalah ibu kota sekaligus kota terbesar di Timor Leste. Dili terletak di pesisir utara Pulau Timor. Jumlah penduduknya diperkirakan sebanyak 275.664 jiwa (Sensus 2015). Saat Timor Timur masih merupakan bagian dari Indonesia, Dili memiliki status kota administratif dan merupakan bagian dari Kabupaten Dili. Saat ini, Dili merupakan salah satu distrik di Timor Leste.
 Dili mulai dihuni orang-orang Portugis pada tahun 1520. Pada tahun 1796, Dili telah ditetapkan menjadi ibu kota Timor Portugis. Pada masa Perang Dunia II, Dili diduduki pasukan Jepang. Pada tanggal 28 November 1975, Timor Timur mengumumkan kemerdekaannya dari Portugal, tetapi sembilan hari kemudian pasukan Indonesia merebut Dili dalam Operasi Seroja, sekaligus memulai periode pendudukan Indonesia di Timor Timur. Pada 17 Juli 1976, Timor Timur dinyatakan sebagai provinsi ke-27 Indonesia dan Dili dijadikan ibu kota provinsi. Pada tahun 1991, di Dili terjadi Pembantaian Santa Cruz (disebut Insiden Dili di Indonesia) yang cukup menarik perhatian dunia.
 Timor Leste meraih kemerdekaan pada 20 Mei 2002, setelah melakukan referendum yang sukses pada tahun 1999. Dili ditetapkan sebagai ibu kota negara. Saat terjadi krisis politik pada Mei 2006, kota Dili menjadi sasaran konflik sehingga mengalami kerusakan yang cukup signifikan.
 ## Geografi

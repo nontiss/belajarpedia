@@ -1,11 +1,11 @@
 ---
 title: Nigeria
 category: Nigeria
-summary: Nigeria , dengan nama resmi Republik Federal Nigeria , adalah negara berdaulat di Afrika Barat yang berbatasan dengan Benin di sebelah barat, Chad dan Kamerun di sebelah timur dan Niger di sebelah utara.
-tags: nigeria, negara di afrika, negara anggota persemakmuran bangsa-bangsa
+summary: Nigeria, dengan nama resmi Republik Federal Nigeria, adalah negara berdaulat di Afrika Barat yang berbatasan dengan Benin di sebelah barat, Chad dan Kamerun di sebelah timur dan Niger di sebelah utara.
+tags: negara di afrika, negara anggota persemakmuran bangsa-bangsa
 ---
 
-Nigeria , dengan nama resmi Republik Federal Nigeria , adalah negara berdaulat di Afrika Barat yang berbatasan dengan Benin di sebelah barat, Chad dan Kamerun di sebelah timur dan Niger di sebelah utara. Pesisir selatan negara tersebut berada di Teluk Guinea di Samudra Atlantik. Nigeria adalah sebuah negara yang berbentuk republik federal yang terdiri dari 36 negara bagian, serta Wilayah Ibu Kota Federal yang merupakan letak ibu kota negara Abuja.
+Nigeria, dengan nama resmi Republik Federal Nigeria, adalah negara berdaulat di Afrika Barat yang berbatasan dengan Benin di sebelah barat, Chad dan Kamerun di sebelah timur dan Niger di sebelah utara. Pesisir selatan negara tersebut berada di Teluk Guinea di Samudra Atlantik. Nigeria adalah sebuah negara yang berbentuk republik federal yang terdiri dari 36 negara bagian, serta Wilayah Ibu Kota Federal yang merupakan letak ibu kota negara Abuja.
 ## Sejarah
 ## Geografi
 Nigeria terletak di Afrika Barat di Teluk Guinea dan memiliki luas total 923.768 km2 (356.669 sq mi), menjadikannya negara terbesar ke-32 di dunia. Perbatasannya membentang 4.047 kilometer (2.515 mil), dan berbatasan dengan Benin (773 km atau 480 mil), Niger (1.497 km atau 930 mil), Chad (87 km atau 54 mil), dan Kamerun (termasuk separatis Ambazonia) 1.690 km atau 1.050 mi. Garis pantainya setidaknya sepanjang 853 km (530 mi). Nigeria terletak di antara garis lintang 4° dan 14°LU, dan garis bujur 2° dan 15°BT. Titik tertinggi di Nigeria adalah Chappal Waddi dengan ketinggian 2.419 m (7.936 kaki). Sungai utamanya adalah Niger dan Benue, yang bertemu dan bermuara di Delta Niger. Ini adalah salah satu delta sungai terbesar di dunia dan lokasi hutan bakau Afrika Tengah yang luas.
@@ -60,7 +60,7 @@ Nigeria adalah tempat kelahiran olahraga, Loofball. Ini adalah olahraga tim yang
 - Falola, Toyin; and Adam Paddock. Environment and Economics in Nigeria (2012).
 - Falola, Toyin and Ann Genova. Historical Dictionary of Nigeria (Scarecrow Press, 2009)
 - Falola, Toyin, and Matthew M. Heaton. A History of Nigeria (2008)
-- Shillington, Kevin. Encyclopedia of African History . (U of Michigan Press, 2005) p. 1401.
+- Shillington, Kevin. Encyclopedia of African History. (U of Michigan Press, 2005) p. 1401.
 - Metz, Helen Chapin, ed. Nigeria: a country study (U.S. Library of Congress. Federal Research Division, 1992) online free, comprehensive historical and current coverage; not copyright.
 - Jones, Cunliffe-Peter. My Nigeria: Five Decades of Independence. (Palgrave Macmillan, 2010).
 - Achebe, Chinua. The Trouble with Nigeria. (Fourth Dimension, 1983)

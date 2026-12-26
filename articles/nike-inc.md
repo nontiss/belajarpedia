@@ -2,7 +2,7 @@
 title: Nike, Inc.
 category: Perusahaan Amerika Serikat
 summary: Nike, Inc. adalah salah satu perusahaan sepatu, pakaian dan alat-alat olahraga Amerika Serikat yang merupakan salah satu yang terbesar di dunia.
-tags: perusahaan amerika serikat, perusahaan sepatu, merek sepatu
+tags: perusahaan sepatu, merek sepatu
 ---
 
 Nike, Inc. adalah salah satu perusahaan sepatu, pakaian dan alat-alat olahraga Amerika Serikat yang merupakan salah satu yang terbesar di dunia. Mereka terkenal karena mensponsori beberapa olahragawan profesional dunia seperti Cristiano Ronaldo, Leroy Sané, Kylian Mbappe, Ronaldinho, Wayne Rooney, Rafael Nadal, Pete Sampras, Tiger Woods, LeBron James, Kyrie Irving, James Stewart, dan Michael Jordan.
@@ -32,6 +32,6 @@ Sebagian besar pabrik yang memproduksi untuk Nike berlokasi di daerah yang baru 
 - Just do it
 - Take Every Advantage
 ## Bacaan lebih lanjut
-- "The Swoon of the Swoosh" by Timothy Egan at The New York Times Magazine , September 13, 1998
+- "The Swoon of the Swoosh" by Timothy Egan at The New York Times Magazine, September 13, 1998
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Nike,_Inc.

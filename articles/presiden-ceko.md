@@ -1,11 +1,11 @@
 ---
 title: Presiden Ceko
 category: Presiden Ceko
-summary: Presiden Ceko ( Bahasa Ceko: Prezident České ) atau nama resminya Presiden Ceko (Bahasa Ceko: Prezident České republiky ) adalah kepala negara Ceko dan panglima angkatan bersenjata Ceko.
-tags: presiden ceko, presiden
+summary: Presiden Ceko (Bahasa Ceko: Prezident České) atau nama resminya Presiden Ceko (Bahasa Ceko: Prezident České republiky) adalah kepala negara Ceko dan panglima angkatan bersenjata Ceko.
+tags: presiden
 ---
 
-Presiden Ceko ( Bahasa Ceko: Prezident České ) atau nama resminya Presiden Ceko (Bahasa Ceko: Prezident České republiky ) adalah kepala negara Ceko dan panglima angkatan bersenjata Ceko.
+Presiden Ceko (Bahasa Ceko: Prezident České) atau nama resminya Presiden Ceko (Bahasa Ceko: Prezident České republiky) adalah kepala negara Ceko dan panglima angkatan bersenjata Ceko.
 Presiden Ceko memiliki kekuasaan yang terbatas pada kekuasaan seremonial saja. Sedangkan urusan pemerintahan dijalankan oleh Perdana Menteri, dan sejak banyak tindakan presiden memerlukan persetujuan perdana menteri yang akhirnya menjadi pertanggungjawaban pemerintah. Namun, presiden berhak untuk mengangkat perdana menteri, menteri-menteri kabinet, para anggota Bank Nasional Ceko dan mencalonkan para hakim Mahkamah Agung dengan persetujuan Senat.
 Miloš Zeman merupakan Presiden Ceko saat ini yang menjabat sejak 8 Maret 2013 dan terpilih kembali pada tahun 2018.
 ## Kekuasaan
@@ -26,7 +26,7 @@ Presiden Ceko dapat diberhentikan dari jabatannya dengan alasan dan keaadan seba
 - Presiden mungkin dianggap tidak dapat menjalankan tugasnya karena "alasan serius" oleh resolusi bersama Senat dan Dewan Perwakilan – meskipun presiden dapat mengajukan banding ke Mahkamah Konstitusi agar resolusi ini dibatalkan.
 Dan jika jabatan presiden kosong diakibatkan karena hal-hal tersebut maka jabatannya akan diemban bersama oleh Ketua Senat dan Dewan Perwakilan Ceko.
 ## Daftar Presiden Ceko
-Artikel Utama : Daftar Presiden Ceko
+Artikel Utama: Daftar Presiden Ceko
 ## Daftar Referensi
 
 Sumber: Wikipedia Bahasa Indonesia (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://id.wikipedia.org/wiki/Presiden_Ceko

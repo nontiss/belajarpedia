@@ -1,18 +1,18 @@
 ---
 title: Kabupaten Bangka Barat
 category: Kabupaten Bangka Barat
-summary: Kabupaten Bangka Barat ( , ) adalah kabupaten di Provinsi Kepulauan Bangka Belitung, Indonesia, yang tepatnya berada di pulau Bangka. Ibu kota Bangka Barat adalah Kecamatan Muntok.
-tags: kabupaten bangka barat, kabupaten di kepulauan bangka belitung, kabupaten di indonesia, kabupaten, bangka
+summary: Kabupaten Bangka Barat adalah kabupaten di Provinsi Kepulauan Bangka Belitung, Indonesia, yang tepatnya berada di pulau Bangka. Ibu kota Bangka Barat adalah Kecamatan Muntok.
+tags: kabupaten di kepulauan bangka belitung, kabupaten di indonesia, kabupaten, bangka
 ---
 
-Kabupaten Bangka Barat ( , ) adalah kabupaten di Provinsi Kepulauan Bangka Belitung, Indonesia, yang tepatnya berada di pulau Bangka. Ibu kota Bangka Barat adalah Kecamatan Muntok. Pada tahun 2020, penduduk kabupaten ini berjumlah 204.612 jiwa dengan kepadatan penduduk 71 jiwa/km 2 , dan pada akhir tahun 2024 berjumlah 217.859 jiwa.
+Kabupaten Bangka Barat adalah kabupaten di Provinsi Kepulauan Bangka Belitung, Indonesia, yang tepatnya berada di pulau Bangka. Ibu kota Bangka Barat adalah Kecamatan Muntok. Pada tahun 2020, penduduk kabupaten ini berjumlah 204.612 jiwa dengan kepadatan penduduk 71 jiwa/km 2, dan pada akhir tahun 2024 berjumlah 217.859 jiwa.
 ## Sejarah
 ## Awal Pemerintahan
 Kabupaten Bangka Barat dibentuk berdasarkan Undang-Undang Republik Indonesia Nomor 5 Tahun 2003. Isinya tentang Pembentukan Kabupaten Bangka Selatan, Kabupaten Bangka Tengah, Kabupaten Bangka Barat, dan Kabupaten Belitung Timur di Wilayah Provinsi Kepulauan Bangka Belitung, yang ditetapkan pada tanggal 25 Februari 2003 dalam sidang Dewan Perwakilan Rakyat Republik Indonesia.
 Pada 24 Mei 2003, Drs. H. Syaiful Rachman, MM. dilantik sebagai Penjabat Bupati Bangka Barat oleh Menteri Dalam Negeri RI, Hari Sabarno, bersama 3 tiga Penjabat Bupati lainnya bertempat di Lapangan Merdeka Pangkalpinang. Tanggal ini menandai awal penyelenggaraan pemerintahan di Kabupaten Bangka Barat.
 Guna membantu pelaksanaan penyelenggaraan pemerintah daerah di Kabupaten Bangka Barat pada masa awal pemerintahannya, Penjabat Bupati Bangka Barat, Drs. H. Syaiful Rachman, MM., menunjuk dan menugaskan 5 (lima) orang Tim Asistensi Penjabat Bupati Bangka Barat yang bertugas sampai dengan terbentuknya Organisasi Perangkat Daerah di Lingkungan Pemerintah Kabupaten Bangka Barat, yakni:
-- Ir. H. Herman Sanjaya (Bidang Pekerjaan Umum.
-- Drs. H.M. Sayuti, M.Si. (Bidang Pemerintahan eksternal pemerintah kabupaten )
+- Ir. H. Herman Sanjaya Bidang Pekerjaan Umum.
+- Drs. H.M. Sayuti, M.Si. (Bidang Pemerintahan eksternal pemerintah kabupaten)
 - Yufendi, SE., MM. (Bidang Umum dan Perlengkapan)
 - Binsar Situmorang (Bidang Pemerintahan internal pemerintah kabupaten)
 - Sofyan Usman, SH. (Bidang Protokoler Umum). Sebagai kantor sementara Pemerintah Kabupaten Bangka Barat bertempat di Komplek Pusmet Muntok Blok B Nomor 2 yang merupakan bentuk fasilitasi PT Timah (Tbk).

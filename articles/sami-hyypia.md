@@ -1,11 +1,11 @@
 ---
 title: Sami Hyypiä
 category: Pemain sepak bola Finlandia
-summary: Sami Tuomas Hyypiä ( ) adalah seorang mantan pemain sepak bola asal Finlandia yang berposisi sebagai bek tengah yang saat ini menjadi manajer.
-tags: pemain sepak bola finlandia, pelatih sepak bola finlandia, pemain willem ii tilburg, hyypi
+summary: Sami Tuomas Hyypiä adalah seorang mantan pemain sepak bola asal Finlandia yang berposisi sebagai bek tengah yang saat ini menjadi manajer.
+tags: pelatih sepak bola finlandia, pemain willem ii tilburg, hyypi
 ---
 
-Sami Tuomas Hyypiä ( ) adalah seorang mantan pemain sepak bola asal Finlandia yang berposisi sebagai bek tengah yang saat ini menjadi manajer.
+Sami Tuomas Hyypiä adalah seorang mantan pemain sepak bola asal Finlandia yang berposisi sebagai bek tengah yang saat ini menjadi manajer.
 Masa kejayaan dia adalah saat masih bermain di Liverpool, di mana dia bersama Steven Gerrard dan Djibril Cisse telah meraih beberapa gelar juara di klub tersebut, ia juga pernah memegang ban kapten di klub tersebut sebelum akhirnya beralih ke Steven Gerrard. Sementara, bersama tim nasional Finlandia ia telah tampil 105 kali dan mencetak 5 gol sejak debutnya di timnas tahun 1999 hingga memutuskan pensiun dari tim nasional pada tahun 2010.
 ## Kehidupan pribadi
 Hyypiä besar di Voikkaa, Finlandia, 100 mill timur laut Helsinki, dari orang tua bernama Irma dan Jouko Hyypiä. Kedua orang tua Hyypiä adalah pemain sepak bola, ayahnya Jouko bermain di klub FInlandia Pallo Peikot, sedangkan ibunya adalah penjaga gawang amatir.
@@ -23,7 +23,7 @@ Pada 2 Maret 2008 dalam pertandingan melawan Bolton Wanderers, Hyypiä tercatat 
 Pada 8 April 2008, dia mencetak gol balasan Liverpool ke gawang Arsenal dalam babak perempat final Liga Champions. Liverpool memenangkan pertandingan dengan mencetak tiga gol ke gawang Arsenal, dengan skor akhir 4–2, membawa Liverpool melangkah ke semifinal.
 Pada 30 April 2008, dia melakukan pelanggaran pada Michael Ballack sehingga membuat Chelsea memperoleh tendangan penalti pada babak perpanjangan waktu di pertemuan kedua semifinal Liga Champion 2008. Frank Lampard mencetak gol dari titik putih dan membawa Chelsea unggul 3–2.
 Pada 22 Agustus 2008, pendatang baru di Liga Primer Inggris Stoke City memberikan penawaran £2,5 juta untuk Hyypia, tetapi Liverpool menolak tawaran tersebut.
-Hyypiä terpilih menempati posisi no 19 dalam 50 pemain asing Liga Premier Inggris versi "Sky" , di posisi 45 dalam 100 pemain asing terbaik versi majalah "Four Four Two" , serta terpilih menempati posisi no 38 dalam "100 Players Who Shook the Kop"
+Hyypiä terpilih menempati posisi no 19 dalam 50 pemain asing Liga Premier Inggris versi "Sky", di posisi 45 dalam 100 pemain asing terbaik versi majalah "Four Four Two", serta terpilih menempati posisi no 38 dalam "100 Players Who Shook the Kop"
 ## Bayer Leverkusen
 Sami pindah ke tim Bundesliga pada transfer musim panas Juni 2009, membuat debut pertamanya bersama Leverkusen pada 8 Agustus melawan 1. FSV Mainz 05. Ia mencetak gol perdananya di Bundesliga pada tanggal 24 Januari 2010, ketika Leverkusen mengalahkan TSG Hoffenheim 3-0.
 Hyypiä mengumumkan pada 6 Oktober 2010, bahwa pasca pensiun ia berencana untuk bergabung dengan Leverkusen sebagai asisten manajer. Pada 2 Mei 2011 Hyypiä mengumumkan mengakhiri karier sepak bolanya.

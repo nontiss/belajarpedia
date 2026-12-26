@@ -2,11 +2,11 @@
 title: Albion, Michigan
 category: Albion, Michigan
 summary: Albion is a city in Calhoun County in the south central region of the Lower Peninsula of the U.S. state of Michigan. The population was 7,700 at the 2020 census. Albion is part of the Battle Creek Metropolitan Statistical Area.
-tags: albion  michigan, cities in calhoun county  michigan, populated places in the united states established in 1835, albion, michigan
+tags: albion michigan, cities in calhoun county michigan, populated places in the united states established in 1835, albion, michigan
 ---
 
 Albion is a city in Calhoun County in the south central region of the Lower Peninsula of the U.S. state of Michigan. The population was 7,700 at the 2020 census. Albion is part of the Battle Creek Metropolitan Statistical Area.
-The earliest English-speaking settlers also called this area The Forks , because it is at the confluence of the north and south branches of the Kalamazoo River. In the early 20th century, immigrants came to Albion from various eastern European nations, including the current Lithuania and Russia. More recently, Latino immigrants have come from Mexico and Central America. The Festival of the Forks has been held annually since 1967 to celebrate Albion's diverse ethnic heritage.
+The earliest English-speaking settlers also called this area The Forks, because it is at the confluence of the north and south branches of the Kalamazoo River. In the early 20th century, immigrants came to Albion from various eastern European nations, including the current Lithuania and Russia. More recently, Latino immigrants have come from Mexico and Central America. The Festival of the Forks has been held annually since 1967 to celebrate Albion's diverse ethnic heritage.
 Since the 19th century, several major manufacturers were established in Albion, which became known as a factory town. This changed after several manufacturers closed. In the 21st century, Albion's culture is changing to that of a college town whose residents have a strong interest in technology and sustainability. Albion College is a private liberal arts college with a student population of about 1,250. Albion is a sister city with Noisy-le-Roi, France.
 ## History
 The first European-American settler, Tenney Peabody, arrived in 1833 along with his brother-in-law, Charles Blanchard, and another young man, Clark Dowling. Peabody's family followed soon after. In 1835, the Albion Company, a land development company formed by Jesse Crowell, platted a village. Peabody's wife was asked to name the settlement. She considered the name "Peabodyville", but selected "Albion" instead, after the former residence of Jesse Crowell. Crowell was appointed in 1838 as the first US postmaster there.
@@ -22,7 +22,7 @@ Key to the City Honor Bestowed:
 - 1964: Aunt Jemima visited Albion on January 25.
 - 1960s: Columnist Ann Landers was presented with a key upon her visit to Starr Commonwealth for Boys. The city levies an income tax of 1% on residents and 0.5% on nonresidents.
 ## Geography
-According to the United States Census Bureau, the city has an area of , of which is land and is water. Albion is 42.24 degrees north of the equator and 84.75 degrees west of the prime meridian.
+According to the United States Census Bureau, the city has an area of, of which is land and is water. Albion is 42.24 degrees north of the equator and 84.75 degrees west of the prime meridian.
 ## Climate
 ## Demographics
 ## 2020 census

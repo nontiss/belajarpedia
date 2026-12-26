@@ -1,15 +1,15 @@
 ---
 title: L'Arc~en~Ciel
 category: Grup musik Jepang
-summary: adalah nama grup musik Jepang beraliran J-Rock . Band ini beranggotakan Hyde (vokal), Ken (gitar), Tetsuya (bass), dan Yukihiro (drum). Grup musik ini didirikan oleh Tetsuya pada Februari 1991.
-tags: grup musik jepang, grup musik rok, l'arc-en-ciel
+summary: adalah nama grup musik Jepang beraliran J-Rock. Band ini beranggotakan Hyde (vokal), Ken (gitar), Tetsuya (bass), dan Yukihiro (drum). Grup musik ini didirikan oleh Tetsuya pada Februari 1991.
+tags: grup musik rok, l'arc-en-ciel
 ---
 
-adalah nama grup musik Jepang beraliran J-Rock . Band ini beranggotakan Hyde (vokal), Ken (gitar), Tetsuya (bass), dan Yukihiro (drum). Grup musik ini didirikan oleh Tetsuya pada Februari 1991. Nama "L'Arc~en~Ciel" berasal dari sebuah kata dalam bahasa Prancis yang secara harfiah berarti "lengkungan di langit" atau "pelangi", nama ini diambil dari judul sebuah film Prancis yang pernah ditonton oleh Tetsuya.
-Di Jepang saja, band ini telah menjual lebih dari 28 juta kopi album dan single, dengan terjual 13 juta album, 16 juta single, dan jutaan unit lainnya, termasuk video. Mereka peringkat di nomor 58 pada daftar Top 100 musisi pop Jepang, yang disediakan oleh HMV Jepang pada 2003, dan termasuk di antara seniman yang paling berpengaruh di dunia musik Jepang. Serta Menempati Posisi 15 dalam List of 50 Best Selling Artists of All-Time in Japan .
+adalah nama grup musik Jepang beraliran J-Rock. Band ini beranggotakan Hyde (vokal), Ken (gitar), Tetsuya (bass), dan Yukihiro (drum). Grup musik ini didirikan oleh Tetsuya pada Februari 1991. Nama "L'Arc~en~Ciel" berasal dari sebuah kata dalam bahasa Prancis yang secara harfiah berarti "lengkungan di langit" atau "pelangi", nama ini diambil dari judul sebuah film Prancis yang pernah ditonton oleh Tetsuya.
+Di Jepang saja, band ini telah menjual lebih dari 28 juta kopi album dan single, dengan terjual 13 juta album, 16 juta single, dan jutaan unit lainnya, termasuk video. Mereka peringkat di nomor 58 pada daftar Top 100 musisi pop Jepang, yang disediakan oleh HMV Jepang pada 2003, dan termasuk di antara seniman yang paling berpengaruh di dunia musik Jepang. Serta Menempati Posisi 15 dalam List of 50 Best Selling Artists of All-Time in Japan.
 ## Anggota
-Anggota Saat ini :
-- Hyde - vokal/gitar (1991-sekarang)Awalnya menggunakan nama HIDE .
+Anggota Saat ini:
+- Hyde - vokal/gitar (1991-sekarang)Awalnya menggunakan nama HIDE.
 - Tetsuya - bass /backing vocal/leader (1991-sekarang)Awalnya mengunakan nama Tetsu, kemudian Tetsuya.
 - Ken– gitar/backing vocal (1992-sekarang)
 - Yukihiro - drum (1998-sekarang)
@@ -18,7 +18,7 @@ Mantan personil yang sempat memperkuat band in i:
 - Hiro (gitar) (1991-1992)
 - Pero (drum) (1991-1992)
 ## Awal terbentuk
-Osaka, sekitar awal tahun 1991 dua orang anak muda bernama Tetsuya dan Hiro membentuk sebuah grup band. Tetsuya berperan sebagai bassis berikut vokal, sementara Hiro sebagai gitaris. Pada waktu itu Hyde masih menjadi gitaris di sebuah band bernama Kiddies Bomb , yang kemudian berganti nama menjadi Jerusalem’s Rod dan Hyde berganti posisi menjadi vokalis (meskipun pada saat itu ia sama sekali tidak tertarik dengan perannya tersebut).
+Osaka, sekitar awal tahun 1991 dua orang anak muda bernama Tetsuya dan Hiro membentuk sebuah grup band. Tetsuya berperan sebagai bassis berikut vokal, sementara Hiro sebagai gitaris. Pada waktu itu Hyde masih menjadi gitaris di sebuah band bernama Kiddies Bomb, yang kemudian berganti nama menjadi Jerusalem’s Rod dan Hyde berganti posisi menjadi vokalis (meskipun pada saat itu ia sama sekali tidak tertarik dengan perannya tersebut).
 Pada suatu hari Tetsuya menyaksikan penampilan grup band tersebut untuk kali pertama. Ketika itu ia merasa yakin bahwa Hyde adalah orang yang tepat untuk mengisi posisi vokal di grup band-nya. Maka selama beberapa waktu ia terus mengikuti penampilan band tersebut, hingga pada akhirnya ia memutuskan untuk mengajak Hyde dan rekannya di Jerusalem’s Rod, Pero untuk bergabung dengannya. Setelah beberapa kali melakukan session, Hyde akhirnya memutuskan untuk meninggalkan band lamanya dan bergabung bersama band Tetsuya. Maka terbentuklah formasi paling awal L’Arc~en~Ciel, yakni Tetsuya (bass sekaligus pemimpin band), Hyde (vokal), Hiro (gitar), dan Pero (drum).
 Saat itu tetsuya sedang berada di sebuah kissaten (kedai teh/kopi) depan stasiun Hankyu Umeda di Osaka. Selain merekrut anggota band, tetsuya juga sedang mempertimbangkan nama yang tepat untuk band barunya. Kebetulan tetsuya melihat nama kissaten tempat dia nongkrong memiliki nama yang unik yaitu Raruku an Shieru (tertulis dengan huruf katakana). Walaupun awalnya tetsuya merasa tertarik menggunakan Raruku an Shieru sebagai nama band barunya, pada akhirnya tetsuya justru berpendapat sebaliknya.
 Setelah kejadian di kissaten Raruku an Shieru, tetsuya masuk ke dalam sebuah toko buku dengan tujuan mencari nama yang cocok untuk band barunya lewat buku-buku yang ada di sana. Di antarasekian banyak buku yang dibaca, tanpa sengaja tetsuya membaca sebuah buku yang memuat kata Raruku an Shieru dan mengetahui artinya sebagai lengkungan di langit. Tiba-tiba saja tetsuya mendapatkan inspirasi, inti filosofi dari warna warni pelangi yang melambangkan campuran suara berbentuk musik. Seketika tetsuya memutuskan untuk menggunakan kata tersebut sebagai nama band barunya. Kata tetsuya, “Nama yang panjang dan agak sulit diingat orang (Jepang maksudnya), tapi jika ditulis dengan romaji (huruf latin), impact bagi orang yang baca akan menjadi lebih kuat.”
@@ -65,7 +65,7 @@ Setelah insiden yang mencoreng wajah L’Arc~en~Ciel pada tahun 1997 dan pergant
 Diawali pada akhir bulan Januari dengan meluncurkan single ke delapan mereka berjudul Winter Fall yang menjadi single pertama mereka yang mampu menduduki posisi jawara di Oricon Chart. Pada tanggal 25 Februari 1998 album kelima L’Arc~en~Ciel, HEART diluncurkan, hebatnya album ini selain mampu mencapai posisi puncak Oricon Chart, angka penjualannya pun mencapai 1 juta kopi dalam minggu pertamanya! Tanggal 25 Maret, single ke sembilan Dive to Blue dirilis dan berhasil pula menapaki posisi pertama di Oricon Chart. Selanjutnya pada tanggal 22 April, video A Piece of Reincarnation diluncurkan dan lagi-lagi menjadi nomor satu di Oricon Chart selama dua minggu berturut-turut.
 Tanggal 1 Mei 1998, tur Heart ni hi wo tsukero! -Light My Fire- dimulai dan berakhir tanggal 21 November, merupakan tur terpanjang L’Arc~en~Ciel dengan 56 penampilan di 43 kota berbeda di seluruh penjuru Jepang.
 Tanggal 8 Juli 1998, mereka mencatatkan diri dalam sejarah musik Jepang sebagai musisi pertama yang merilis 3 buah single secara bersamaan sekaligus, yakni Honey, Shinshoku~LoseControl~, dan Kasou. Bahkan ketiganya mampu mencetak angka penjualan sebanyak 1.000.000 kopi dalam waktu singkat. Lebih hebat lagi, pada tanggal 27 Juli, Honey dan Shinshoku~lose control~ secara berurutan menempati posisi satu dan dua di Oricon Chart. Patut diketahui juga bahwa lagu Shinshoku~lose control~ merupakan salah satu original soundtrack untuk film GODZILLA yang terkompilasi dalam album OST. Godzilla khusus untuk Asia saja.
-Setelah menyelesaikan tur Light My Fire, Laruku kembali merilis dua buah single, yakni Snow Drop pada tanggal 7 November dan Forbidden Lover tepat seminggu kemudian. Melalui dua single ini, lagi-lagi Laruku mencatatkan diri dalam sejarah musik Jepang sebagai musisi pertama di Jepang yang dua singlenya berhasil mencapai posisi pertama dan kedua dalam waktu bersamaan sebanyak dua kali, karena pada tanggal 26 November, Forbidden Lover berada di puncak dan Snow Drop mengikuti di posisi runner-up . Awal Desember, mereka meluncurkan benda-benda koleksi resmi L’Arc~en~Ciel seri pertama di seluruh Jepang. Kegiatan terakhir L'Arc~en~Ciel pada tahun 1998 adalah peluncuran video konser Light My Fire pada tanggal 23 Desember.
+Setelah menyelesaikan tur Light My Fire, Laruku kembali merilis dua buah single, yakni Snow Drop pada tanggal 7 November dan Forbidden Lover tepat seminggu kemudian. Melalui dua single ini, lagi-lagi Laruku mencatatkan diri dalam sejarah musik Jepang sebagai musisi pertama di Jepang yang dua singlenya berhasil mencapai posisi pertama dan kedua dalam waktu bersamaan sebanyak dua kali, karena pada tanggal 26 November, Forbidden Lover berada di puncak dan Snow Drop mengikuti di posisi runner-up. Awal Desember, mereka meluncurkan benda-benda koleksi resmi L’Arc~en~Ciel seri pertama di seluruh Jepang. Kegiatan terakhir L'Arc~en~Ciel pada tahun 1998 adalah peluncuran video konser Light My Fire pada tanggal 23 Desember.
 ## Real
 Tahun 2000 mereka awali dengan merilis double maxi single Neo Universe/finale pada tanggal 19 Januari, disusul kemudian Stay Away. Tanggal 20 Juni, album ECTOMORPHED WORK dirilis. Album tersebut berisikan beberapa lagu L’Arc~en~Ciel sebelumnya yang telah di-remix oleh Yukihiro (sangat menarik!) dan album selanjutnya REAL pada tanggal 20 Agustus 2000.
 Tur konser Realive digelar dari bulan Oktober hingga Desember yang terbagi dalam dua sesi, yang pertama Realive Club Circuit 2000 dan yang kedua Realive Dome Tour 2000. Bedanya, pada sesi yang pertama, konser diadakan di tempat-tempat semacam klub yang hanya mampu menampung sedikit audiens dengan panggung yang relatif kecil. Sedangkan pada sesi kedua, layaknya konser-konser L’Arc~en~Ciel terdahulu, dengan penonton yang banyak dan panggung yang besar.
@@ -88,9 +88,9 @@ L'Arc~en~Ciel mengadakan tur yang bernama "Theater of Kiss Tour".yang diselengga
 ## Vakum Hingga 2011
 Pada 20 Mei 2009 L'Arc-en-Ciel merilis DVD konser mereka di Paris, Live in Paris. Kemudian Hyde kembali dengan proyek solonya,ia membentuk sebuah Band Rock,VAMPS yang beranggotakan Hyde dan KAZ,serta merilis self-titled album perdana mereka, Vamps, pada tanggal 10 Juni 2009.
 Pada tanggal 1 Desember 2009, L'Arc-en-Ciel mengumumkan perilisan single terbaru bertajuk, "BLESS", yang akan dirilis pada tanggal 27 Januari 2010. Lagu tersebut digunakan sebagai lagu tema untuk siaran NHK 2010 Olimpiade Vancouver. Tidak ketinggalan, Tetsu mengumumkan bahwa dia berubah nama panggung menjadi "Tetsuya" dan merilis buku artis pertamanya, yang menempati peringkat nomor enam di antara Charts Talent Buku, sementara yang menampilkan gambar hidup awal dan wawancara dengan 30.000 karakter bassis.
-Pada 10 Maret, L'Arc-en-Ciel merilis album “Best” kelima mereka, berjudul Quadrinity: Member's Best Selections .Album ini dipilih dari ke 4 Member dalam 4CD, yang masing-masing terdiri dari 7 track pilihan setiap membernya. Edisi pertama album ini juga dilengkapi dengan sebuah DVD yang mencakup macam-macam show kuis dengan band berjudul The L’Arquiz.
+Pada 10 Maret, L'Arc-en-Ciel merilis album “Best” kelima mereka, berjudul Quadrinity: Member's Best Selections.Album ini dipilih dari ke 4 Member dalam 4CD, yang masing-masing terdiri dari 7 track pilihan setiap membernya. Edisi pertama album ini juga dilengkapi dengan sebuah DVD yang mencakup macam-macam show kuis dengan band berjudul The L’Arquiz.
 ## 2011: HUT ke-20
-Pada tanggal 1 Januari 2011, L'Arc-en-Ciel merayakan ulang tahun ke-20 dan Tahun Baru dengan acara tengah malam "L'A Happy New Year!" di Makuhari Messe International Convention Complex. Pada tanggal 16 Februari 2011, mereka merilis album kompilasi berikutnya bernama Twenity, yang terdiri dari tiga bagian, Twenity 1991-1996, Twenity 1997-1999, dan Twenity 2000-2010, dan diikuti oleh satu set kotak, BoxTwenity, pada 9 Maret 2011. Album ini adalah koleksi “best of” terbaik untuk band ini, dari mulai berbagi formasi pembentukan kelompok, maupun single hit mereka hingga karya-karya terbaru mereka. Twenity 1991-1996 terdiri dari koleksi terbaik album mereka mulai dari Dune sampai album mereka True. Twenity 1997-1999 akan mencakup dari single mereka mulai dari "Niji" hingga " Love Flies " . Twenity 2000-2010 akan berisi dari double single "Neo Universe/Finale" hingga lagu komersial mereka pada tahun 2010, yaitu sebuah cover dari "I Love Rock 'n roll". Kotak Twenity dirilis pada tanggal 9 Maret berisi tiga album dalam satu rilis. Hal ini juga dilengkapi dengan sebuah DVD berisikan secara khusus perjalanan sejarah berdirinya 20 Tahun band ini,dalam sebuah buku mewah, dan sebuah kotak musik khusus yang berisi baik "Flower", "Anata", "New World" atau "My Heart Draws a Dream" secara acak.
+Pada tanggal 1 Januari 2011, L'Arc-en-Ciel merayakan ulang tahun ke-20 dan Tahun Baru dengan acara tengah malam "L'A Happy New Year!" di Makuhari Messe International Convention Complex. Pada tanggal 16 Februari 2011, mereka merilis album kompilasi berikutnya bernama Twenity, yang terdiri dari tiga bagian, Twenity 1991-1996, Twenity 1997-1999, dan Twenity 2000-2010, dan diikuti oleh satu set kotak, BoxTwenity, pada 9 Maret 2011. Album ini adalah koleksi “best of” terbaik untuk band ini, dari mulai berbagi formasi pembentukan kelompok, maupun single hit mereka hingga karya-karya terbaru mereka. Twenity 1991-1996 terdiri dari koleksi terbaik album mereka mulai dari Dune sampai album mereka True. Twenity 1997-1999 akan mencakup dari single mereka mulai dari "Niji" hingga " Love Flies ". Twenity 2000-2010 akan berisi dari double single "Neo Universe/Finale" hingga lagu komersial mereka pada tahun 2010, yaitu sebuah cover dari "I Love Rock 'n roll". Kotak Twenity dirilis pada tanggal 9 Maret berisi tiga album dalam satu rilis. Hal ini juga dilengkapi dengan sebuah DVD berisikan secara khusus perjalanan sejarah berdirinya 20 Tahun band ini,dalam sebuah buku mewah, dan sebuah kotak musik khusus yang berisi baik "Flower", "Anata", "New World" atau "My Heart Draws a Dream" secara acak.
 Tidak ketinggalan diumumkan bahwa L'Arc-en-Ciel akan menyediakan lagu tema untuk Fullmetal Alchemist the Movie: The Sacred Star of Milos, berjudul "Good Luck My Way", kontribusi keempat mereka dalam mengisi theme song film Fullmetal Alchemist, yang pertama pada Fullmetal Alchemist: Brotherhood.
 Untuk lebih merayakan 20 tahun kebersamaan mereka, L'Arc~en~Ciel mengadakan Konser 20th L'Anniversary di Stadion Ajinomoto di Tokyo pada 28-29 Mei, 2011, dengan setiap hari yang didedikasikan untuk satu setengah dari karier panjang mereka. Meskipun konser itu direncanakan sebelum Gempa Besar Jepang Timur, semua hasil dari konser akan disumbangkan untuk upaya bantuan untuk tragedi itu. Pada akhir konser, diumumkan bahwa L'Arc~en~Ciel akan kembali dengan menggelar L'Anniversary Tour Jepang untuk 2011, serta World Tour untuk 2012,dan menandakan kembalinya mereka dari vakumnya.
 ## Tur Dunia 2012
@@ -98,27 +98,27 @@ Setelah melewati masa vakum (2007 - 2012), L'Arc~en~Ciel kembali merilis album b
 ## AWARDS
 ## Penghargaan Yang Diperoleh
 - December 24, 1997: SPACE SHOWER Music Video Awards '97 “BEST GROUP CLIP” - PV「虹」
-- November 21, 1998 : 31th Japan Cable Awards broadcast "Gold Award Request"
-- November 21, 1998 : 31th All-Japan Cable TV "Grand Prix"
-- December 04, 1998 : 40th Japan Record Award "Best Picture" Excellent Single - "HONEY"
-- March 01, 1999 : 36th Golden Arrow Awards "Music Awards"
-- March 01, 1999 : 36th Golden Arrow Awards "Grand Prix"
-- March 03, 1999 : 13th Japan Gold Disc Awards"SONG OF THE YEAR" - The single 「花葬」「HONEY」「snow drop」
-- March 03, 1999 : 13th Japan Gold Disc Awards, March 03, 1999 "ALBUM OF THE YEAR" - Album "HEART"
-- December 07, 1999 : Best Dresser Award 1999
+- November 21, 1998: 31th Japan Cable Awards broadcast "Gold Award Request"
+- November 21, 1998: 31th All-Japan Cable TV "Grand Prix"
+- December 04, 1998: 40th Japan Record Award "Best Picture" Excellent Single - "HONEY"
+- March 01, 1999: 36th Golden Arrow Awards "Music Awards"
+- March 01, 1999: 36th Golden Arrow Awards "Grand Prix"
+- March 03, 1999: 13th Japan Gold Disc Awards"SONG OF THE YEAR" - The single 「花葬」「HONEY」「snow drop」
+- March 03, 1999: 13th Japan Gold Disc Awards, March 03, 1999 "ALBUM OF THE YEAR" - Album "HEART"
+- December 07, 1999: Best Dresser Award 1999
 - December 24, 1999: SPACE SHOWER Music Video Awards '99 "BEST VIDEO OF THE YEAR" - PV "Pieces"
-- March 15, 2000 : 14th Annual Japan Gold Disc Awards "SONG OF THE YEAR" - single "HEAVEN'S DRIVE"
-- March 15, 2000 : 14th Annual Japan Gold Disc Awards "ROCK ALBUM OF THE YEAR" - single "NEO UNIVERSE", album "ark" "ray"
+- March 15, 2000: 14th Annual Japan Gold Disc Awards "SONG OF THE YEAR" - single "HEAVEN'S DRIVE"
+- March 15, 2000: 14th Annual Japan Gold Disc Awards "ROCK ALBUM OF THE YEAR" - single "NEO UNIVERSE", album "ark" "ray"
 - December 23, 2000: SPACE SHOWER Music Video Awards '00 "BEST GROUP VIDEO" - PV "STAY AWAY"
 - December 23, 2000: SPACE SHOWER Music Video Awards '00 "BEST VIDEO OF THE YEAR" - PV "STAY AWAY"
 - March 13,2001: 15th Japan Gold Disc Awards "ROCK ALBUM OF THE YEAR" - album "REAL"
 - March 13, 2002: 16th Annual Japan Gold Disc Awards "ROCK ALBUM OF THE YEAR" - Album "Clicked Singles Best 13"
 - March 17, 2006: SPACE SHOWER Music Video Awards ’06 "ART DIRECTION VIDEO WINNERS" - PV「叙情詩」
-- 2006 : Jury Recommended Works Media Arts Festival Entertainment Division in fiscal year 2005 - PV「叙情詩」
-- February 22, 2007 : Yahoo! Music Awards 2008 "Best Group award"
-- 2008 : First J-MELO Awards “Most Requested Act of 2007”
-- 2009 : The Second J-MELO Awards “Most Requested Act of 2008”
-- 2010 : The Third J-MELO Awards “Most Requested Act of 2009”
+- 2006: Jury Recommended Works Media Arts Festival Entertainment Division in fiscal year 2005 - PV「叙情詩」
+- February 22, 2007: Yahoo! Music Awards 2008 "Best Group award"
+- 2008: First J-MELO Awards “Most Requested Act of 2007”
+- 2009: The Second J-MELO Awards “Most Requested Act of 2008”
+- 2010: The Third J-MELO Awards “Most Requested Act of 2009”
 ## Diskografi
 ## Album
 !2

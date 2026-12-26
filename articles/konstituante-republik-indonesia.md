@@ -2,7 +2,7 @@
 title: Konstituante Republik Indonesia
 category: Konstituante
 summary: Konstituante adalah badan yang dipilih pada tahun 1955 untuk menyusun konstitusi tetap bagi Republik Indonesia. Badan ini bersidang antara tanggal 10 November 1956 dan 2 Juli 1959.
-tags: konstituante, sejarah indonesia, politik indonesia, republik, indonesia
+tags: sejarah indonesia, politik indonesia, republik, indonesia
 ---
 
 Konstituante adalah badan yang dipilih pada tahun 1955 untuk menyusun konstitusi tetap bagi Republik Indonesia. Badan ini bersidang antara tanggal 10 November 1956 dan 2 Juli 1959. Konstituante dibubarkan oleh Presiden Soekarno melalui dekret yang dikeluarkan pada tanggal 5 Juli 1959 yang memberlakukan kembali Undang-Undang Dasar 1945.

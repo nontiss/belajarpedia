@@ -1,11 +1,11 @@
 ---
 title: Karl XIV Johan dari Swedia
 category: Raja Swedia
-summary: Karl XIV Johan , terlahir dengan nama Jean-Baptiste Bernadotte ( ) adalah Raja Swedia dan Norwegia (dikenal dengan sebutan Karl III Johan) mulai tahun 1818 hingga meninggal.
-tags: raja swedia, raja norwegia, politikus prancis, johan, swedia
+summary: Karl XIV Johan, terlahir dengan nama Jean-Baptiste Bernadotte adalah Raja Swedia dan Norwegia (dikenal dengan sebutan Karl III Johan) mulai tahun 1818 hingga meninggal.
+tags: raja norwegia, politikus prancis, johan, swedia
 ---
 
-Karl XIV Johan , terlahir dengan nama Jean-Baptiste Bernadotte ( ) adalah Raja Swedia dan Norwegia (dikenal dengan sebutan Karl III Johan) mulai tahun 1818 hingga meninggal.
+Karl XIV Johan, terlahir dengan nama Jean-Baptiste Bernadotte adalah Raja Swedia dan Norwegia (dikenal dengan sebutan Karl III Johan) mulai tahun 1818 hingga meninggal.
 Karena lahir di Prancis, Bernadotte tercatat lama berkarier di militer Prancis. Ia dinobatkan oleh Napoleon Bonaparte menjadi Marsekal Prancis, meskipun hubungan keduanya tidak bersahabat. Karier militernya di Prancis berhenti pada tahun 1810, ketika ia dicopot dari jabatannya oleh Napoleon di tengah-tengah Pertempuran Wagram, kemudian ia menerima tawaran dari Swedia untuk menjadi pangeran dan memihak koalisi untuk memusuhi Napoleon hingga berakhirnya perang.
 ## Penawaran menjadi putra mahkota Swedia
 Pada 1810, Bernadotte akan bekerja sebagai Gubernur Roma di mana secara tidak terduga ia ditawarkan untuk menjadi putra mahkota kepada Karl XIII dari Swedia. Masalah penerus Charles sudah akut hampir sejak ia naik takhta setahun sebelumnya. Ia berusia 61 tahun dan kesehatannya buruk. Ia juga tidak memiliki anak; Ratu Charlotte telah melahirkan dua anak yang meninggal saat masih bayi, dan tidak ada prospek baginya untuk memiliki anak lagi. Tak lama setelah penobatannya, raja mengadopsi seorang pangeran Denmark, Charles August, yang meninggal hanya beberapa bulan setelah kedatangannya. Walaupun Napoleon menginginkan Frederik VI dari Denmark untuk menjadi penerus Karl XIII, Pangeran Frederick Christian awalnya menerima dukungan kuat.

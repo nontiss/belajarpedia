@@ -2,7 +2,7 @@
 title: Sastra Lampung
 category: Sastra Nusantara
 summary: Sastra Lampung adalah sastra yang menggunakan bahasa Lampung sebagai media kreasi, baik sastra lisan maupun sastra tulis.
-tags: sastra nusantara, budaya lampung, sastra, lampung
+tags: budaya lampung, sastra, lampung
 ---
 
 Sastra Lampung adalah sastra yang menggunakan bahasa Lampung sebagai media kreasi, baik sastra lisan maupun sastra tulis. Sastra Lampung memiliki kedekatan dengan tradisi Melayu yang kuat dengan pepatah-petitih, mantra, pantun, syair, dan cerita rakyat. Sastra Lampung bertalian erat dengan perkembangan budaya dan peradaban masyarakat Lampung.
@@ -12,11 +12,11 @@ Sastra lisan Lampung adalah milik suku Lampung secara kolektif. Ciri utamanya ke
 A. Effendi Sanusi (1996) membagi sastra lisan Lampung menjadi lima jenis: peribahasa, teka-teki, mantra, puisi, dan cerita rakyat.
 ## Sesikun / Sekiman (Peribahasa)
 Sesikun/Sekiman adalah jenis sastra yang menggunakan bahasa kiasan, atau tidak bermakna harfiah. Fungsinya beragam, mulai dari alat pemberi nasihat, motivasi, sindiran, celaaan, sanjungan, perbandingan, juga pemanis dalam berbahasa.
-Berikut beberapa contoh sesikun atau sekiman :
+Berikut beberapa contoh sesikun atau sekiman:
 1. Di kedo biduk teminding, di san wai tenimbo.
 - Arti harfiah: “Di mana sampan berlabuh, di situ air ditimba.”
 - Arti asli: Pandai-pandailah membawa diri, bersikaplah sesuai dengan adat-istiadat setempat.
-2. Dang happuk di kemutik, beguno ki gayah .
+2. Dang happuk di kemutik, beguno ki gayah.
 - Arti harfiah: “Jangan membuang buah muda, berguna saat susah.”
 - Artinya: Jangan meremehkan orang yang tidak punya atau orang bodoh; siapa tahu, dalam keadaan tertentu, justru mereka yang bisa membantu.
 ## Seganing / Teteduhan (Teka-Teki)
@@ -33,7 +33,7 @@ Puisi-puisi Lampung dibedakan berdasarkan fungsi mereka. Berdasarkan fungsi, ada
 - Pepaccur/pepaccogh/wawancan
 - Pattun/segata/adi-adi
 - Bebandung
-- Ringget/pisaan/dadi/highing-highing/wayak/ngehahaddo/hahiwang .
+- Ringget/pisaan/dadi/highing-highing/wayak/ngehahaddo/hahiwang.
 ## Paradinei/Paghadini
 Paradinei/paghadini adalah puisi Lampung yang biasa digunakan dalam upacara penyambutan tamu pada saat berlangsungnya pesta pernikahan secara adat. Paradinei/paghadini diucapkan juru bicara masing-masing pihak, baik pihak yang datang maupun yang didatangi. Secara umum, isi paradinei/paghadini berupa tanya-jawab tentang maksud atau tujuan kedatangan (A. Effendi Sanusi).
 Contoh1:
@@ -53,14 +53,14 @@ Contoh 2:
 - Kuti jo anjak ipa, api haga cekhita?
 ## Pepaccur/Pepaccogh/Wawancan
 Pepaccur/Pepaccogh/Wawancan adalah salah satu jenis sastra lisan Lampung yang berbentuk puisi, lazim digunakan untuk menyampaikan pesan atau nasihat dalam upacara juluk adek/adok (pemberian gelar).
-Sudah menjadi adat masyarakat Lampung, bahwa pada saat bujang atau gadis meninggalkan masa remajanya, pasangan pengantin itu diberi adek/adok sebagai penghormatan dan tanda bahwa mereka sudah berumah tangga. Pemberian adek/adok dilakukan dalam upacara adat yang dikenal dengan istilah ngamai adek/ngamai adok , atau jika dilakukan di tempat mempelai wanita, nandekken adek dan inei adek/nandok .
-- Gelakhne ... anjak ...
+Sudah menjadi adat masyarakat Lampung, bahwa pada saat bujang atau gadis meninggalkan masa remajanya, pasangan pengantin itu diberi adek/adok sebagai penghormatan dan tanda bahwa mereka sudah berumah tangga. Pemberian adek/adok dilakukan dalam upacara adat yang dikenal dengan istilah ngamai adek/ngamai adok, atau jika dilakukan di tempat mempelai wanita, nandekken adek dan inei adek/nandok.
+- Gelakhne... anjak...
 - Bingi hinji lagi senang sekhta bahagia
 - Lain moneh tipugampang astawa dipumudah
-- Adokne sanak sinji yakdo lah ...
+- Adokne sanak sinji yakdo lah...
 ## Pattun/Segata/Adi-Adi
-Pantun/Segata/Adi-Adi adalah salah satu jenis puisi Lampung yang digunakan dalam acara-acara yang sifatnya untuk bersukaria, misalnya pengisi acara muda-mudi nyambai, miyah damagh, dan kedayek .
-Contoh pattun / segata :
+Pantun/Segata/Adi-Adi adalah salah satu jenis puisi Lampung yang digunakan dalam acara-acara yang sifatnya untuk bersukaria, misalnya pengisi acara muda-mudi nyambai, miyah damagh, dan kedayek.
+Contoh pattun / segata:
 Bukundang Kalah Sahing
 Numpang pai nanom peghing
 Titanom banjagh capa
@@ -148,10 +148,10 @@ Kalau salah jangan mengejek
 Berikan contoh
 Bubandung santeghi adalah
 ## Ringget/Pisaan
-Ringget/pisaan , juga dikenal dengan nama dadi/highing-highing/wayak/ngehahaddo/hahiwang dalam beragam dialek, adalah puisi tradisi Lampung yang lazim digunakan sebagai pengantar acara
+Ringget/pisaan, juga dikenal dengan nama dadi/highing-highing/wayak/ngehahaddo/hahiwang dalam beragam dialek, adalah puisi tradisi Lampung yang lazim digunakan sebagai pengantar acara
 adat, pelengkap acara pelepasan pengantin wanita ke tempat pengantin
-pria, pelengkap acara cangget , pelengkap acara muda-mudi
-(seperti nyambai, miyah damagh , dan kedayek ), senandung saat meninabobokan
+pria, pelengkap acara cangget, pelengkap acara muda-mudi
+(seperti nyambai, miyah damagh, dan kedayek), senandung saat meninabobokan
 anak, dan pengisi waktu bersantai.
 ## Hahiwang/Ngehahaddo/Muaya
 Hahiwang/Ngehahaddo/Muaya adalah pantun sedih yang biasanya disampaikan pada saat terjadi perpisahan, misalnya pantun yang disampaikan pengantin perempuan ketika ia pertama kali pindah kerumah suaminya. Hahiwang menceritakan kehidupan yang penuh kesedihan atau penderitaan dan biasanya dibawakan dengan penuh emosi sehingga yang mendengarkan hanyut dalam rasa duka.
@@ -167,7 +167,7 @@ Berikut Karya-karya sastra (berbahasa) Lampung modern:
 - Sekekejungni Pesiser Sememanjangni Angangon karya Elly Dharmawanti dan SW Teofani (2016)
 - Semilau karya Muhammad Harya Ramdhoni (2017), memenangkan Hadiah Sastra Rancage 2018
 - Sanjor Induh Kepira karya Elly Dharmawanti (2018)
-- Lapah Kidah Sangu Bismillah: Bandung & Hahiwang karya Semacca Andanant (2018, memenangkan Hadiah Sastra Rancage 2020
+- Lapah Kidah Sangu Bismillah: Bandung & Hahiwang karya Semacca Andanant 2018, memenangkan Hadiah Sastra Rancage 2020
 - Muli Sikop sai Segok karya ZA Mathikha Dewa (2019)
 - Dang Miwang Niku Ading karya Elly Dharmawanti (2020), memenangkan Hadiah Sastra Rancage 2021
 - Katan rik Kilak karya Semacca Andanant (2020)
