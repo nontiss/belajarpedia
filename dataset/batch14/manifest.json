@@ -1,16 +1,16 @@
 {
   "generated_at": "2026-12-26T15:30:07.097479+00:00",
-  "updated_at": "2026-12-27T14:30:26.478558+00:00",
+  "updated_at": "2026-12-27T14:40:14.999815+00:00",
   "batch": 14,
   "b2_prefix": "published/dataset-1000-14/",
   "target": 1000,
-  "total_new_articles": 998,
+  "total_new_articles": 984,
   "counts_per_source": {
-    "wikisource_en": 998
+    "wikisource_en": 984
   },
   "per_source": {
     "wikisource_en": {
-      "accepted": 998,
+      "accepted": 984,
       "rejected_total": 120485,
       "rejected_reasons": {
         "non_ns0": 108518,
@@ -203,11 +203,11 @@
     "fill_voy",
     "fill_ws_en"
   ],
-  "articles_total_bytes": 25199784,
+  "articles_total_bytes": 25047165,
   "dataset": {
     "path": "dataset/batch14/dataset.jsonl",
-    "bytes": 25231668,
-    "sha256": "87b0fe920faedcecca4badad1537ca8daf84d4b0b5b72eedc468687ebfdd8900",
+    "bytes": 25079684,
+    "sha256": "648cecbc1e7dde6fc464d32db77620f45eba8fa408ecb6e02e062de28c9043b5",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -7254,174 +7254,6 @@
       "sha256": "d088976e9cf01095dadfc3d45747eb11fd1bbee8de56563b7ac6a6e1e0307231",
       "chars": 24982,
       "words": 4523
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-abdallah-pasha-s-seraglio",
-      "title": "A Night in a Moorish Harem/Abdallah Pasha's Seraglio",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/Abdallah_Pasha's_Seraglio",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 11020,
-      "sha256": "341d50b935cfa2fe26bdd40a9ed24b08bb93e49d53918cd84802740e5748c33c",
-      "chars": 10498,
-      "words": 1937
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-spanish-lady-s-story",
-      "title": "A Night in a Moorish Harem/The Spanish Lady's Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Spanish_Lady's_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 11062,
-      "sha256": "ee4db8eb189d9bb526428ed67cac75d91b594ab576c50e5949e4ac311123ba79",
-      "chars": 10592,
-      "words": 2023
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-grecian-lady-s-story",
-      "title": "A Night in a Moorish Harem/The Grecian Lady's Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Grecian_Lady's_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 12439,
-      "sha256": "acf04fadf8484fc797dc7bfce1324f6518038405ca78982ba7cb7a8a2ea9cfba",
-      "chars": 11994,
-      "words": 2305
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-moorish-lady-s-story",
-      "title": "A Night in a Moorish Harem/The Moorish Lady's Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Moorish_Lady's_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 10571,
-      "sha256": "f385fe51942b687c544503b964408bae35c2e370594d7631fc3676640f2cec2d",
-      "chars": 10126,
-      "words": 1877
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-circassian-lady-s-story",
-      "title": "A Night in a Moorish Harem/The Circassian Lady's Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Circassian_Lady's_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 20049,
-      "sha256": "17bee28837ada3fad18df55bc85bbc5b1989351472d1f3ac5f161930c14f252d",
-      "chars": 19502,
-      "words": 3650
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-portuguese-lady-s-story",
-      "title": "A Night in a Moorish Harem/The Portuguese Lady's Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Portuguese_Lady's_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 11305,
-      "sha256": "f4f851e5e09971c93bff5154a7512a4517840cf56d65ef462b5106c4b202d35c",
-      "chars": 10785,
-      "words": 1982
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-conclusion",
-      "title": "A Night in a Moorish Harem/Conclusion",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/Conclusion",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 5031,
-      "sha256": "d5d3af9408254793805784df540ce6ea14903323f23927463ccb3f1a96f4711b",
-      "chars": 4521,
-      "words": 836
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-italian-lady-s-story",
-      "title": "A Night in a Moorish Harem/The Italian Lady's Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Italian_Lady's_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 14294,
-      "sha256": "e985f191b57b3e610be055bd25c6a36ef494f65c918f86a77c982b24a421b3cf",
-      "chars": 13814,
-      "words": 2590
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-persian-lady-s-story",
-      "title": "A Night in a Moorish Harem/The Persian Lady's Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Persian_Lady's_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 9660,
-      "sha256": "dad05642b983c3d066e96a27af212704d13b5753f591169ea6b5ddb35cdceb2f",
-      "chars": 9194,
-      "words": 1735
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-captain-s-first-story",
-      "title": "A Night in a Moorish Harem/The Captain's First Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Captain's_First_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 6348,
-      "sha256": "230acb65328ca2fd4d26566e3e9f08b7bb714ec93611550bd405cea0dca58f95",
-      "chars": 5842,
-      "words": 1114
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-captain-s-second-story",
-      "title": "A Night in a Moorish Harem/The Captain's Second Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Captain's_Second_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 6391,
-      "sha256": "5f62fa9e03ce781f689b18e943e5738a761c93a81a582cdf10929e627d5baf8c",
-      "chars": 5849,
-      "words": 1114
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-captain-s-third-story",
-      "title": "A Night in a Moorish Harem/The Captain's Third Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Captain's_Third_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 6916,
-      "sha256": "ebf07f8331ab5fdf45827b18a3e2fa42aebff7b9b37724597c9a6cbb29fc4320",
-      "chars": 6434,
-      "words": 1213
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-captain-s-fourth-story",
-      "title": "A Night in a Moorish Harem/The Captain's Fourth Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Captain's_Fourth_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 10789,
-      "sha256": "2308a9b1504f9aabfb6292ec201d42a4ea1f9e9f9c6c7a600846bc70b2422ec5",
-      "chars": 10301,
-      "words": 1957
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-arabian-lady-s-story",
-      "title": "A Night in a Moorish Harem/The Arabian Lady's Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_Arabian_Lady's_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 16744,
-      "sha256": "b4c3806ead5011439621b9ffcd8ab21fc69763a06219e6a4a9d9a1895900b92c",
-      "chars": 16203,
-      "words": 3022
     },
     {
       "slug": "sefer-ha-yashar-or-the-book-of-jasher-1840-chapter-62",
