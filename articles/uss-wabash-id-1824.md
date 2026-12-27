@@ -1,0 +1,24 @@
+---
+title: USS Wabash (ID-1824)
+category: 1900 ships
+summary: USS Wabash (ID-1824) was a cargo steamship. She was launched in Germany in 1900 for DDG „Hansa“ as Wartburg . In 1905 Norddeutscher Lloyd (NDL) bought her and renamed her Tübingen .
+tags: 1900 ships, 1909 fires, cargo ships of germany, wabash
+---
+
+USS Wabash (ID-1824) was a cargo steamship. She was launched in Germany in 1900 for DDG „Hansa“ as Wartburg . In 1905 Norddeutscher Lloyd (NDL) bought her and renamed her Tübingen . In 1917 the United States seized her and renamed her Seneca . In 1918 she was commissioned into the United States Navy as USS Wabash . She was scrapped in Italy in 1924.
+She was the second of three DDG „Hansa“ ships to be named after Wartburg castle in Thuringia. The first was launched in 1888; sold and renamed in 1900; and abandoned in 1903. The third was launched in 1905; surrendered to the Allies and renamed in 1919; and scrapped in 1932.
+She was the first of two NDL ships to be called Tübingen . The second was built in 1929 from the salvaged part of a British ship called Delaware ; sold in 1935; and sunk in 1945.
+She was one of several ships to be called , and the second of four ships to be called .
+## Building
+In the fall of 1900, DDG „Hansa“ took delivery of a pair of new cargo ships. They were built by different shipyards in different countries, but they were sister ships. Flensburger Schiffbau-Gesellschaft in Flensburg, Germany launched Löwenburg on 8 July and completed her that September. Wigham Richardson and Company in Low Walker, England launched Wartburg on 11 September and completed her that October.
+Wartburg s registered length was , her beam was , and her depth was . Her tonnages were , , and 10,475 tons displacement. She had a single screw, driven by a quadruple-expansion engine that was rated at 460 NHP or 2,500 ihp. She could cruise at , In January 1909 she loaded bagged wheat in Melbourne and then baled wool in Brisbane. In Brisbane on 27 January, fire broke out among wool stowed in the lower part of her No. 1 hold. Four fire engines from two Brisbane fire stations fought the fire, but it spread to the cargo in the upper part of the hold, so the hold was then deliberately flooded. The weather had been hot for several days, and the fire was attributed to spontaneous combustion. All of the cargo in her No. 1 hold was damaged, but the damage was not serious enough to prevent Tübingen from leaving on 30 January, bound for Antwerp.
+She called at Sydney, and then at Adelaide. She left Adelaide on 12 February, assisted by a tug, Eagle . While she was in the Port River a tow line parted, leaving Tübingen adrift. Tübingen s crew dropped her anchors, which helped to check her drift, but her bow struck the quarter of the Adelaide Steamship Company ship Flinders , which was moored at Flinders Wharf. Two hull plates were dented, but Tübingen was able to get clear. A little later Tübingen ran aground, but without damage, and Eagle helped her to get clear and resume her voyage.
+## Seizure by the US
+On the eve of the First World War, the German Government ordered all German merchant ships to take refuge in the nearest German or neutral port. Tübingen sheltered in Manila. By 1917 she was one of 17 German merchant ships in Manila. On 3 February that year the US Government detained German ships in all ports of the US and its colonies.
+On 6 April 1917 the USA declared war on Germany, and the US Government seized all the German ships that had been detained since February. The United States Shipping Board (USSB) assumed ownership of Tübingen . In September 1917 it was reported that the Pacific Mail Steamship Company had chartered three of the German ships seized in Manila: NDL's Coblenz , Princess Alice ; and Tübingen .
+## Seneca and Wabash
+The USSB renamed Tübingen as Seneca . Her US official number was 215554. By February 1918 she was at Hoboken, New Jersey. On 9 February 1918 the US Navy acquired her at Hoboken,
+On 6 April 1919 Wabash reached New York at the end of the last of her naval voyages. On 21 April the Navy decommissioned her and returned her to the USSB.
+By 1919 Wabash was registered in San Francisco, her code letters were LHTD, and she was equipped with wireless telegraphy. In 1919 she was to have been renamed Celeste Frankel , but this was cancelled. French-American Line bought her in 1920, and seem to have registered her in New York. In 1921 the North Atlantic and Western Steam Ship Co bought her, and registered her in Wilmington, Delaware. In 1924 a BWW Newhall bought her. Lloyd's Register recorded that she was registered in Belgium, but did not specify which port. In July 1924 Italian shipbreakers bought her for scrap. She was broken up in Genoa.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Wabash_%28ID-1824%29&oldid=1327514259

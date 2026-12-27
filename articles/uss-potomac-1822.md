@@ -1,0 +1,17 @@
+---
+title: USS Potomac (1822)
+category: Ships of the Union navy
+summary: USS Potomac was a sailing frigate in the United States Navy. Although called a "44" 1st class, she was built to mount 32 carronades on her spar deck, 30 long guns on her gun deck, two bow and three stern chasers on each of these decks, sign
+tags: ships of the union navy, sailing frigates of the united states navy, 1822 ships, potomac
+---
+
+USS Potomac was a sailing frigate in the United States Navy. Although called a "44" 1st class, she was built to mount 32 carronades on her spar deck, 30 long guns on her gun deck, two bow and three stern chasers on each of these decks, significantly under-rating her on the rating system of the Royal Navy.
+## Development
+Of the original six frigates of the United States Navy, the three designed to carry 44 guns achieved early success during the War of 1812. In response, Congress authorized the construction of six additional 44-gun heavy frigates, which became known as the Java class in 1813. However, their wartime construction proved detrimental; in the rush to complete the ships quickly, the quality of materials and craftsmanship suffered. Only two vessels of the class entered service, both of which had short operational careers due to issues regarding their hurried development.
+Four years later, Congress authorized the construction of nine additional frigates as part of a peacetime "gradual increase" of the Navy. In an effort to avoid a repeat of the Java class, the Navy emphasized a deliberate construction process, which allowed time to source high-quality materials and ensure quality craftsmanship. Congress did not allocate sufficient funding to complete all of the newly authorized frigates. Instead, the Navy adopted a strategy of constructing the ships nearly to completion, after which they were laid up in shipyards under protective structures. This approach was intended to preserve the hulls, as launching the ships prematurely would have led to rapid deterioration and would have been costly. The plan was to launch and complete each vessel in the event of war, thus retaining the quality vessels without the high cost associated with maintaining them during peacetime.
+## Construction
+Potomac was laid down at the Washington Navy Yard in August 1819 and was launched in March 1822. However, she was not fitted out until 1831, when she was commissioned under the command of Captain John Downes.
+## Service history
+On her first overseas cruise, Potomac departed New York 19 August 1831 for the Pacific Squadron via the Cape of Good Hope on the first Sumatran Expedition. On 6 February 1832, Potomac destroyed the town of Kuala Batee in retaliation for the capture there in February of the previous year of the American merchantman Friendship , which had been recaptured and returned to Salem to report the murder of many of her crew. Of Potomac s 282 sailors and Marines who landed, two were killed while 150 natives died, including Mahomet, the chieftain. After circumnavigating the world, Potomac returned to Boston 23 May 1834. The Potomac became the stores ship for the squadron and remained at Pensacola Navy Yard as a receiving ship until 1867, when she was sent to Philadelphia. She remained at League Island Navy Yard until her decommissioning on 13 January 1877. She was sold to E. Stannard & Company 24 May 1877.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Potomac_%281822%29&oldid=1392846221

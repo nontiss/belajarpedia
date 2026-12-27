@@ -1,0 +1,20 @@
+---
+title: USS Isla de Cuba
+category: Cruisers of the Spanish Navy
+summary: USS Isla de Cuba was a protected cruiser of the United States Navy captured from the Spanish Navy during the Spanish–American War.
+tags: cruisers of the spanish navy, cruisers of the united kingdom, 1886 ships
+---
+
+USS Isla de Cuba was a protected cruiser of the United States Navy captured from the Spanish Navy during the Spanish–American War. Originally named Isla de Cuba for the Spanish colony of Cuba, the ship was ordered from the British shipbuilding company Sir W.G. Armstrong Mitchell & Company in January 1886 and laid down on 25 February 1886. The ship was launched on 11 December 1886 and completed in 1887. The vessel fought in the Rif War before being assigned to Spain's fleet in the Philippines. When the Spanish fleet in the Philippines was attacked by the United States Navy during the Battle of Manila Bay, Isla de Cuba was scuttled to prevent capture. However, the Americans raised the ship and commissioned her into the United States Navy in 1900 and assigned to the Asiatic Station, keeping the same name. In US service, the ship, rerated as a gunboat, was used to suppress the Philippine Revolution. The vessel was taken out of American service in 1904, becoming a school ship. In 1912, the US sold the ship to Venezuela which renamed her Mariscal Sucre . The ship was scrapped in 1940.
+## Characteristics
+In January 1886, Spain placed orders for two small protected cruisers, and Isla de Cuba with the British shipbuilding company Armstrongs to be built at their Elswick, Tyne and Wear shipyard. The ship had a standard displacement of , but reached during sea trials. The ship measured long between perpendiculars and overall The vessel had a complement of 164.
+She was still part of Montojo's squadron when the Spanish–American War began in April 1898. She was anchored with the squadron in Cañacao Bay under the lee of the Cavite Peninsula east of Sangley Point, Luzon, southwest of Manila, when, early on the morning of 1 May 1898, the United States Navy's Asiatic Squadron under Commodore George Dewey, found Montojo's anchorage and attacked. The resulting Battle of Manila Bay was the first major engagement of the Spanish–American War.
+The American squadron made a series of firing passes, wreaking great havoc on the Spanish ships.
+## United States Navy
+Isla de Cuba was commissioned into the United States Navy on 11 April 1900 at Hong Kong, China. The ship was assigned to the Asiatic Station after undergoing repairs and rerated as a gunboat. Isla de Cuba was used as a supply ship and patrol boat during the Philippine Revolution in the Philippines following the Spanish–American War. In March–April 1900 the ship was part of the Southern Squadron. As part of blockading the island of Samar, Isla de Cuba played a key part in disrupting supplies to the Philippine insurgents' and in abetting the capture of Vicente Lukbán, the insurgent leader in Samar. On 17 November 1900, the ship landed a battalion at Ormoc, Leyte, to hold the town after the garrison had been sent away to deal with Philippine insurgents. The battalion remained at Ormoc until 8 December. In 1901, Isla de Cuba was used as a survey ship to survey Ormoc anchorage and Parasan Harbor.
+On 4 March 1904, Isla de Cuba left Cebu, which marked the end of the ship's deployment to the Asiatic Station. The ship returned to the United States where Isla de Cuba was decommissioned on 9 June at Portsmouth, New Hampshire. The ship was repaired at Portsmouth which were completed on 21 March 1907. Isla de Cuba was then loaned to the Maryland Naval Militia for use as a school ship.
+## Venezuela Navy
+Isla de Cuba was sold at Charleston, South Carolina, to the Republic of Venezuela on 2 April 1912. The vessel was renamed Mariscal Sucre , after Marshall Antonio José de Sucre. Mariscal Sucre served in the Venezuelan Navy until she was scrapped in 1940.
+## Citations
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Isla_de_Cuba&oldid=1380711531

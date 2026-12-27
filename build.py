@@ -450,7 +450,7 @@ def write_discovery_files(slugs):
     urls = [SITE + "/", SITE + "/dataset.html", SITE + "/kirim.html"]
     urls += [SITE + "/artikel/" + s + ".html" for s in slugs]
     url_items = "".join(t("url", t("loc", esc(u))) for u in urls)
-    sitemap = (L + '?xml version="1.0" encoding="UTF-8"' + G + "\n"
+    sitemap = (L + '?xml version="1.0" encoding="UTF-8?"' + G + "\n"
                + t("urlset", url_items, 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"') + "\n")
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sitemap)
     robots = ("User-agent: *\nAllow: /\nSitemap: " + SITE + "/sitemap.xml\n")

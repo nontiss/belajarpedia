@@ -1,0 +1,23 @@
+---
+title: USS Edson
+category: 1958 ships
+summary: USS Edson (DD-946) is a , formerly of the United States Navy, built by Bath Iron Works in Maine in 1958.
+tags: 1958 ships, bay city  michigan, cold war destroyers of the united states, edson
+---
+
+USS Edson (DD-946) is a , formerly of the United States Navy, built by Bath Iron Works in Maine in 1958. Her home port was Long Beach, California, and she initially served in the Western Pacific/Far East, operating particularly in the Taiwan Strait and off the coast of Vietnam. Her exceptionally meritorious service in 1964 in the Gulf of Tonkin was recognized with the first of three Navy Unit Commendations. During the following years she was shelled by North Vietnamese land forces, and apparently received friendly fire from the US Air Force.
+Following an onboard fire in 1974, Edson returned to the West Pacific and was later commended for her roles in the evacuation of Phnom Penh and Saigon.
+She was decommissioned in 1988, but the following year became a museum ship at the Intrepid Sea-Air-Space Museum in New York. Returning to Navy lay-up in 2004, it was agreed in 2012 that she should again become a museum ship, this time in Bay City, Michigan. A National Historic Landmark, she is one of only two surviving Forrest Sherman -class destroyers, the other being the .
+## Commissioning and initial service
+USS Edson was named for Major General Merritt "Red Mike" Edson USMC (1897–1955), who was awarded the Medal of Honor (while serving as commanding officer of the First Marine Raider Battalion on Guadalcanal) and the Navy Cross and Silver Star for other actions in World War II.
+Edson was laid down on 3 December 1956 by Bath Iron Works Corporation and launched on 4 January 1958, sponsored by Mrs. M. A. Edson, widow of General Edson; and commissioned on 7 November 1958.
+Edson called at Ciudad Trujillo and Caribbean ports while conducting shakedown training en route to Callao, Peru, where she lay from 18 to 21 February 1959 delivering supplies for the U.S. Embassy in Lima, Peru. She reached Naval Station Long Beach, California, her home port, on 2 March, and through the remainder of the year perfected her readiness with exercises along the west coast. On 5 January 1960, she sailed from Long Beach for her first deployment in the Far East, during which she patrolled in the Taiwan Straits and took part in amphibious operations off Okinawa, and exercises of various types off Japan. On 29 April, she rescued three aviators from , whose A-3D aircraft had ditched in the ocean. Edson returned to Long Beach on 31 May for an overhaul which continued through October. Edson spent the remainder of 1960 conducting training off San Diego.
+On 12 December 1974, Edson suffered a fire in the after fireroom while training with . The fire was caused by the ignition of oil which was spraying from a rupture in a lube oil gauge line. The area was secured and fire extinguished with no personnel casualties.
+In January 1975, after repairs in Hawaii, Edson continued on to WESTPAC and in April she participated in Operation Eagle Pull (evacuation of Phnom Penh, Cambodia) and Operation Frequent Wind (evacuation of Saigon, Vietnam), earning two Meritorious Unit Commendations.
+Edson was decommissioned on 15 December 1988, and towed to the Philadelphia Inactive Ships Maintenance Facility for storage. At the time of her decommissioning, she was the last all-gun destroyer in the United States Navy.
+## Museum
+Edson served as a museum ship at the Intrepid Sea-Air-Space Museum in New York City from 30 June 1989 to 14 June 2004 when she was replaced by a Concorde airliner. The ship was declared a National Historic Landmark in 1990.
+In 2004 the ship was towed to the Brooklyn Navy Yard, where hull repairs were completed, and then towed back to the Philadelphia Inactive Ships Maintenance Facility for storage. The Saginaw Valley Naval Ship Museum at Bay City, Michigan, and the Wisconsin Naval Ship Association at Sheboygan, Wisconsin, both submitted applications to the Naval Sea Systems Command to relocate Edson and reinstate her as a museum ship in their respective locations. The Bay City proposal was successful.
+The Navy declared USS Edson seaworthy on 17 July 2012 and she was cleared to begin her journey to Michigan on 18 July with arrival at the museum site on 7 August 2012. After roughly a year at a temporary mooring at Wirt Stone docks, she was floated up the Saginaw river to her permanent mooring site, and on Tuesday, 7 May 2013 at 15:01 hours, USS Edson arrived at her permanent mooring site in Bangor Township, Michigan, at .
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Edson&oldid=1393116142

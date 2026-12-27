@@ -1,0 +1,22 @@
+---
+title: USS Kajeruna
+category: 1902 ships
+summary: USS Kajeruna (SP-389) was a patrol vessel that served in the United States Navy from 1917 to 1919.
+tags: 1902 ships, individual yachts, patrol boats of the united states navy, kajeruna
+---
+
+USS Kajeruna (SP-389) was a patrol vessel that served in the United States Navy from 1917 to 1919. The vessel had been built in 1902 as Hauoli for mining magnate Francis Marion "Borax" Smith but was replaced in 1903 by a second, larger vessel he named Hauoli . The first yacht was then named Seminole and for a time was returned to the builder, John N. Robins, and advertised for sale by the designer's firm. In 1911 Clinton W. Kinsella of New York purchased the yacht, apparently already renamed Kajeruna . After naval service the yacht was returned to the owner. On 31 March 1920 the ship was sold to British interests and renamed Tomas W. Beattie .
+## Francis Marion Smith's two Hauoli yachts
+There were two yachts named Hauoli designed by Henry J. Gielow and built a year apart by Robins Dry Dock & Repair Company, Brooklyn, New York, for Smith. This leads to apparent discrepancies in specifications in contemporary reports regarding Hauoli . The registration's official number and code letters remain with the vessel through name and ownership changes. In this case even the official numbers are very close, differing in only a single digit: 96634 for the first and 96694 for the second.
+## Hauoli 1902 (ON 96634)
+The first yacht, found by Smith to be too small, was almost immediately replaced with a new larger yacht launched the summer after the first yacht. This first Hauoli was later renamed Seminole , then Kajeruna . Ownership of this yacht after delivery of the new yacht was for a time with the builder, John N. Robins, with the designing firm offering it for sale during 1911 and 1912.
+## Hauoli 1903 (ON 96694)
+The second Hauoli , registered with US official number 96694 and code letters KSNM, was also designed by Henry J. Gielow and built for Smith by the Robins Dry Dock & Repair Company in 1903. This yacht is shown with registered specifications of with a length overall, beam and draft and having four Almy boilers providing steam for a four-cylinder, triple expansion engine built by J. W. Sullivan of New York was taken in for Navy service in 1917 as .
+## First Yacht Haouli
+The steam yacht Hauoli was built in 1902 by Robins Dry Dock & Repair Company, Brooklyn, New York, for mining magnate Francis Marion "Borax" Smith. The yacht was launched 31 May 1902 at John N. Robbins' shipyard, Erie Basin, Brooklyn, New York with Miss Lulu Pfizer christening the vessel Hauoli as the Hawaiian word for "delight" in the presence of Mr. Smith's business manager and several hundred friends. On registration Hauoli was assigned the official number 96634 with code letters KRTJ with home port being New York.
+Hauoli was designed by Henry J. Gielow and built under his direct supervision. The hull was divided into four water tight compartments and was double bottomed with those bottom spaces capable of either fresh water storage or water ballasting. That yacht is described as being with a length overall, beam and draft. It had two twenty-two foot deck houses placed fore and aft of the machinery space that had funnel and ventilators visible between the houses and an open bridge above the forward deck house. Seminole is shown in registers as owned by Robins until the 30 June 1910 Annual List of Merchant Vessels of the United States when the vessel is shown as Kajeruna . By June 1911 the register shows Kajeruna with Clinton W. Kinsella of New York as owner. Some confusion about owner's names may be caused by news reports of F. E. Kinsella, possibly related, with a racing motorboat at the same time with the name Kajeruna . By December 1916 the yacht had been purchased by Alfred W. Gieske of Baltimore and the yacht was then associated with the Baltimore Yacht Club.
+## US Navy service
+In May 1917, the US Navy acquired Kajeruna from her owner, A.W. Gieske of Baltimore, Maryland, under free lease for use as a patrol vessel during World War I. She was commissioned that month as USS Kajeruna (SP-389). She operated in Hampton Roads and the Chesapeake Bay for the remainder of World War I. Later records show the ship was renamed Tomas W. Beattie classed as general cargo with an IMO number of 5364176.
+## Footnotes
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Kajeruna&oldid=1341913958

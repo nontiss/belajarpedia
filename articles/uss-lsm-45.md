@@ -1,0 +1,28 @@
+---
+title: USS LSM-45
+category: LSM-1-class landing ships medium
+summary: USS LSM-45 was a medium landing ship built for the United States Navy during World War II. The ship also served as Ypoploiarchos Grigoropoulos (L161) in the Hellenic Navy from 1958 to 1993.
+tags: lsm-1-class landing ships medium, ships built in houston, 1944 ships
+---
+
+USS LSM-45 was a medium landing ship built for the United States Navy during World War II. The ship also served as Ypoploiarchos Grigoropoulos (L161) in the Hellenic Navy from 1958 to 1993. She was the last known surviving LSM in its original configuration. Her last location before scrapping was Marine Corps Base Camp Lejeune in North Carolina. LSM-45 was donated to the Museum of the Marine by the now defunct Amphibious Ship Museum under the understanding that it would be put on display at the museum, and was towed to North Carolina in 2004 from Omaha, Nebraska. The museum decided in 2007 that the ship would not be a part of the museum and tried looking for another home for the ship. In 2009, there were reports that the Museum was considering scrapping or sinking the ship as an artificial reef, and she was scrapped sometime between 2010 and 2014.
+## Career
+USS LSM-45 was laid down on 6 June 1944 at Brown Shipyard Co. in Houston, Texas, and was launched on 30 June 1944. She was commissioned on 31 July 1944.
+During World War II LSM-45 was assigned to the Pacific Theater and saw service in the Philippines. She was decommissioned on 27 March 1947 at Green Cove Springs, Florida, and laid up in the Atlantic Reserve Fleet, Florida Group, Green Cove Springs.
+On 3 November 1958, the ship was transferred to Greece, and served in the Hellenic Navy under the name Ypoploiarchos Grigoropoulos (L-161).
+## AMA ownership
+In early 1998, the Amphibious Museum of the Americas (AMA) found the former LSM-45 in Greece, half sunk. The AMA raised and restored the ship and had it towed back to the United States. A press release stated, "We have found USS LSM-45 in the Grecian Isles and she is being returned to the United States to be placed in the National Naval Museum at Freedom Park, Omaha, Nebraska, right on the Missouri River." Getting LSM-45 ready for towing to New Orleans took a month in the Greek naval base's repair yard.
+In August 1998, the ship came under full control of the USS LSM-LSMR Association, made up of former shipmates who served on LSMs and similar ships from 1944 to 1970.
+Intermarine of New Orleans, Louisiana, volunteered its services to the Landing Ship, Medium (LSM) Association of America and committed to deliver the ship over the distance from Greece to Omaha, Nebraska.
+The LSM departed Hellenic Naval Base, Skaramagas, Greece, on 9 September 1998 under tow of the chartered Russian tug, Ost . After a stop at Tenerife, in the Canary Islands for fuel, the tug made way across the Atlantic Ocean heading directly west on course 270° at a speed of . Rounding the Florida Keys, the Ost and her tow then headed up through the Gulf and arrived at the Port of New Orleans on 20 October.
+Intermarine assumed the responsibility as agents for the LSM Association and Freedom Park, managing all registration and berthing efforts upon the LSM's port of entry arrival. Additional port services were arranged with gracious vendors and many volunteers who donated their services. The timing of the tow from New Orleans to the nation's heartland at Omaha, Nebraska, was the next big hurdle primarily because the Missouri River was closing to navigation traffic around mid-November. Barge and tow operators are usually busy getting their equipment out of the rivers before the winter freeze.
+Towing from New Orleans, up the Mississippi River to St. Louis, was made possible by American Commercial Barge Lines. Blaske Marine then provided the AMA a dedicated towboat, the M/V Omaha, Captained by William Beacom, to push LSM-45 up the Missouri from St. Louis to a permanent riverfront berth at Freedom Park, arriving on Monday, 23 November 1998.
+## Donation to Museum of the Marine
+The Amphibious Ship Museum, a group of former military members who served on LSMs during World War II and the Korean War, were unhappy with the maintenance and upkeep of the LSM-45 at Freedom Park and began looking for a new home for the ship. Museum representatives contacted Headquarters Marine Corps' historical branch, which put them in touch with the Marine Corps Museum of the Carolinas. The Amphibious Ship Museum agreed to turn over rights to the ship and its artifacts to the Marine Corps Museum of the Carolinas once the ship anchored at Mile Hammock Bay, near Camp Lejeune, North Carolina.
+On 11 December 2003 the State Department granted approval for the moving of the LSM-45 . The ship was towed to the Museum of the Marine in Jacksonville, North Carolina, in April 2004. Once docked behind the museum, it was to be opened to the public and the ship's deck was to be filled with equipment used during World War II. However, in February 2014 it was reported that it was not suitable for use as a barge so it was scrapped instead.
+## Status as last known survivor
+Up to 2010, USS LSM-45 was one of three known survivors, along with LSM-333 and LSM-469 , which were owned by the Royal Thai Navy.
+On 1 February 2003, LSM-469 was sunk as an artificial reef off the coast of Pattaya, Thailand.
+On 17 September 2006 the Royal Thai Navy sank LSM-333 off the coast of Thailand at Pattaya, leaving LSM-45 as the last known survivor in original Naval configuration. Other LSMs have been converted to commercial use.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_LSM-45&oldid=1376220208

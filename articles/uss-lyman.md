@@ -1,0 +1,20 @@
+---
+title: USS Lyman
+category: Evarts-class destroyer escorts
+summary: USS Lyman (DE-302) was an of the United States Navy during World War II. She served in the Pacific Theatre, escorting convoys and other ships.
+tags: evarts-class destroyer escorts, ships built in vallejo  california, 1943 ships, lyman
+---
+
+USS Lyman (DE-302) was an of the United States Navy during World War II. She served in the Pacific Theatre, escorting convoys and other ships. She received a total of five battle stars for her service during the war, but was decommissioned and sold for scrap within 18 months of the war's end.
+## Design
+The Evarts -class destroyer escorts were long overall, and they had a beam of . They had an average draft of at their full load displacement of . Each ship had a normal crew numbered 156 officers and sailors.
+Lyman was propelled by a pair of diesel motors manufactured by General Motors, which drove a pair of screw propellers. Her propulsion system was rated to produce for a top speed of . Oil storage amounted to between , which allowed a cruising radius of up to at an economical pace of .
+The ship's armament consisted of a main battery of three /50-caliber guns in individual pivot mounts, which could be used against air or surface targets. These were supported by a light anti-aircraft battery that initially consisted of four /75-caliber guns in a quadruple mount and nine Oerlikon guns. For attacks against submarines, the ship was equipped with a Hedgehog mortar, eight depth charge throwers, and two depth charge racks.
+## Service history
+The ship's namesake, Chan Lyman, was a naval officer killed aboard the fleet oiler during the Battle of the Coral Sea. Lyman was laid down on 22 April 1943 by Mare Island Navy Yard, California; launched on 19 August 1943; sponsored by the widow of the ship's namesake. Lyman was commissioned on 19 February 1944. Lyman cleared San Francisco Bay on 23 April 1944 for duty at Pearl Harbor as a training ship. With other destroyer escorts, she acted as target for fleet submarines and screen for escort carriers training flight squadrons.
+On 20 August she departed Pearl Harbor and began 13 months screening the supply ships of the U.S. 3rd Fleet and U.S. 5th Fleet. Arriving off Kossol Passage on 20 September, she screened the Western Garrison Group during the invasions of the Palau Islands. Departing Peleliu on 22 October, Lyman formed part of the escort which brought the 1st Marines to the Russell Islands. Her first port availability period at Manus, Admiralty Islands, was marked on 10 November by the explosion of the an ammunition ship nearby. A week later at Ulithi, a Japanese midget submarine managed to torpedo an oiler, the , in the same anchorage. Lyman weighed anchor on 16 December, screening auxiliaries supporting the invasion of Lingayen Gulf, Luzon. She returned to Ulithi on 14 January 1945, but again early in February was at sea protecting a replenishment group during the capture of Iwo Jima.
+Her logistic support group was also in the Ryukyus from 22 March to 11 June supporting the battle for strategically important Okinawa. During this later action a typhoon of 5 June caused the ship to roll 65 degrees forcing the withdrawal of Lyman for repairs. Underway again on 3 July, the destroyer escort ended the war guarding the supply ships of the 3rd Fleet, then striking the Japanese home islands. Lyman was the first DE to enter Tokyo Bay on 30 August with a group of tankers, she remained to witness the surrender ceremony of 2 September. Departing the next day she steamed eastward collecting passengers at each stop. She debarked 80 veterans at San Francisco on 8 October. Inactivation began almost immediately and was completed after Lyman sailed to Richmond, California, on 8 November. Decommissioned on 5 December 1945, she was sold to the Puget Sound Navigation Co., Seattle, Washington, on 26 December 1946.
+## Awards
+Lyman received five battle stars for World War II service.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Lyman&oldid=1386912776

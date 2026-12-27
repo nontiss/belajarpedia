@@ -1,0 +1,21 @@
+---
+title: USS Herndon (DD-198)
+category: Clemson-class destroyers
+summary: USS Herndon (DD-198) was a in the United States Navy. Herndon served in the United States Coast Guard as CG-17 . She was later transferred to the Royal Navy as HMS Churchill and still later to the Soviet Navy as Deyatelny .
+tags: clemson-class destroyers, 1919 ships, ships of the united states coast guard, herndon
+---
+
+USS Herndon (DD-198) was a in the United States Navy. Herndon served in the United States Coast Guard as CG-17 . She was later transferred to the Royal Navy as HMS Churchill and still later to the Soviet Navy as Deyatelny .
+## USS Herndon
+The first Navy ship named for Commander William Lewis Herndon (1813–1857), Herndon was launched on 31 May 1919 by the Newport News Shipbuilding & Dry Dock Company, sponsored by Miss Lucy Taylor Herndon, niece of Commander Herndon. She was commissioned on 14 September 1920 at Norfolk, Virginia.
+After shakedown in New England waters, Herndon was placed in reserve in Charleston, South Carolina on 3 November 1920. She served in reserve for training exercises and maneuvers along the US east coast until she was decommissioned at Philadelphia on 6 June 1922.
+Herndon served in the United States Coast Guard from 1930 to 1934 as part of the Rum Patrol.
+She was recommissioned into the Navy on 4 December 1939. Following trials and shakedown, she reached Guantanamo Bay on 23 January 1940 to join the Caribbean Neutrality Patrol. In July–August, she operated out of the Panama Canal Zone on tactical and antisubmarine maneuvers.
+The Herndon Depot Museum in Herndon, Virginia houses artifacts from USS Herndon .
+The Advertiser Gleam, a small town newspaper in Guntersville, AL, reported the ship's bell to be in the possession of a private individual residing in Albertville, AL. The article states Billy Sumner purchased the bell "from someone for just $20." The article also incorrectly identifies the bell as the ship's dinner bell. Based on photos contained in the article, it is very plainly the ship's bell from the USS Herndon launched in 1919. The U.S. Naval History and Heritage Command (NHHC) points out that ship's bells on U.S. Naval Warships are "used for signaling, keeping time, and sounding alarms... bells are an important part of a ship's routine and readiness." Additionally, the NHCC addresses the ownership claim of every bell ever taken from a commissioned naval vessel:
+U.S. Navy bells are part of the many artifacts removed from decommissioned vessels and preserved by the Naval History and Heritage Command. They may be provided on loan to new namesake ships, naval commands with an historical mission or functional connection, and to museums and other institutions that are interpreting specific historical themes and displays of naval history. Ship's bells remain the permanent property of the U.S. Government and the Department of the Navy. Bells remain a powerful and tangible reminder of the history, heritage, and accomplishments of the naval service. Churchill also served as an escort for the pre- and post-invasion buildup for Operation Torch, the Allied invasion of North Africa. Churchill was modified for trade convoy escort service by removal of three of the original /50 caliber guns and three of the triple torpedo tube mounts to reduce topside weight for additional depth charge stowage and installation of Hedgehog anti-submarine mortar. Churchill was assigned to Escort Group C-4 of the Mid-Ocean Escort Force for convoys SC 112, ON 158, HX 224, ON 177 and HX 235 during the winter of 1942–43
+## =
+Transferred to the Soviet Navy 16 July 1944, the destroyer was renamed ( ). She was sunk while escorting a convoy over the treacherous route from Kola Inlet to the White Sea in the Kara Sea east of Cape Terebirski ( ), either by being torpedoed by , or by accidental explosion of her depth charges while attacking the submarine, with the loss of 117 of her 124 crew. The seven survivors reported a massive explosion at the ship's stern. Survivors were rescued by .
+## Citations
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Herndon_%28DD-198%29&oldid=1377536349

@@ -8,6 +8,7 @@ on:
       - "build.py"
       - "dataset/**"
       - "kirim.html"
+      - "google64a168aff73224cb.html"
       - "assets/**"
       - ".github/workflows/build-wiki.yml"
   workflow_dispatch:
@@ -48,7 +49,7 @@ jobs:
       - name: Susun folder situs hanya berisi HTML publik
         run: |
           mkdir -p _site
-          cp index.html dataset.html kirim.html sitemap.xml robots.txt llms.txt search.json b7e4c9a2f5d84e01a6c3b9d2f70815ae.txt _site/
+          cp index.html dataset.html kirim.html google64a168aff73224cb.html sitemap.xml robots.txt llms.txt search.json b7e4c9a2f5d84e01a6c3b9d2f70815ae.txt _site/
           cp -r artikel assets _site/
           du -sh _site
           find _site -name "*.html" | wc -l

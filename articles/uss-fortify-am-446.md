@@ -1,0 +1,18 @@
+---
+title: USS Fortify (AM-446)
+category: Aggressive-class minesweepers
+summary: USS Fortify (AM-446/MSO-446) was an acquired by the U.S. Navy for the task of removing Contact, Magnetic, and Acoustic mines that had been placed in the water to prevent the safe passage of ships.
+tags: aggressive-class minesweepers, ships built in seattle, 1953 ships, fortify
+---
+
+USS Fortify (AM-446/MSO-446) was an acquired by the U.S. Navy for the task of removing Contact, Magnetic, and Acoustic mines that had been placed in the water to prevent the safe passage of ships.
+Fortify was launched 14 February 1953 by Seattle Shipbuilding and Drydocking Company, Seattle, Washington; sponsored by Mrs. Donald Scobie; and commissioned 16 July 1954.
+## West Coast operations
+Fortify first arrived at Long Beach, California, her home port, 3 August 1954, and in December became flagship of Mine Division 92. Fortify was reclassified MSO-446 on 7 February 1955.
+During her first tour of duty in the Far East, from 1 July 1955 to 17 February 1956, Fortify took part in exercises with Japanese, Korean, and Chinese minesweepers, as well as fleet operations in Japanese waters. Her training activities and participation in exercises along the west coast prepared her for additional tours of duty in the Far East where she participated in Exercise "Bulwark" in the Philippines in March 1958 and Thailand in 1960.
+USS Fortify was deployed off the coast of South Vietnam in 1962–1963 in the Tonkin Gulf. Its minesweeping gear was removed and an electronic countermeasures "box" was installed on the fantail. The ship was involved in monitoring and intercepting Viet Cong radio transmissions and it vectored South Vietnamese gunboats to interdict large junks coming down the coast from the north that were suspected of furnishing arms and ammunition to cadres of Viet Cong in the south. During its monitoring activities, the ship was frequently the subject of sorties by North Vietnamese torpedo boats who would bear down on the ship in the late night - early morning hours. However, the torpedo boats never actually attacked but veered away after the ship went to general quarters. These are the same torpedo boats that purportedly "attacked" USS Maddox in the first Tonkin Gulf Incident.
+USS Fortify participated in Operation Market Time Patrol (coastal surveillance force) from 1968 through the end of the war. During patrol Fortify was responsible for boarding and searching South Vietnamese fishing junks for smuggled weapons and other contraband intended to aid the Viet Cong. In July 1971 Fortify embarked on a WestPac deployment for coastal patrol in the coastal waters of South Vietnam and returned to her new home port at the Naval Base Guam upon completion of her tour. After the mining of Haiphong Harbor in North Vietnam by the United States, Fortify was placed on alert and was sent underway from Guam to operate in the coastal waters of South Vietnam off of the coast of Da Nang as a precautionary countermeasure.
+The minesweeper was assigned to participate in Operation End sweep after the war (removing mines laid by United States in Haiphong Harbor in North Vietnam and other water ways). Operation End sweep was one of the final military operations to end the war in Vietnam. The crew of USS Fortify crew earned the Meritorious Unit Commendation for their service.
+Fortify was decommissioned on 31 August 1992 and struck from the Navy list on 9 March 1994. She was sold for scrapping in 2000.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Fortify_%28AM-446%29&oldid=1378239444

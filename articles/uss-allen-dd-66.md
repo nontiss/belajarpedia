@@ -1,0 +1,29 @@
+---
+title: USS Allen (DD-66)
+category: Sampson-class destroyers
+summary: USS Allen (DD-66) was a destroyer of the United States Navy launched in 1916. She was the second Navy ship named for Lieutenant William Henry Allen (1784–1813), a naval officer during the War of 1812.
+tags: sampson-class destroyers, world war i destroyers of the united states, world war ii destroyers of the united states, allen
+---
+
+USS Allen (DD-66) was a destroyer of the United States Navy launched in 1916. She was the second Navy ship named for Lieutenant William Henry Allen (1784–1813), a naval officer during the War of 1812. She was the longest-serving destroyer on the Naval Vessel Register when she was sold in 1946 and was one of the few US Navy ships completed during World War I to serve in World War II.
+## Construction and design
+The construction of six destroyers of the for the US Navy was authorized in June 1914, with a contract being signed with Bath Iron Works for the construction of USS Allen on 30 January 1915. Allen was laid down by Bath Iron Works at their Bath Maine shipyard and was launched on 5 December 1916, sponsored by Miss Dorothea Dix Allen and Miss Harriet Allen Butler, and commissioned on 24 January 1917, Lieutenant Commander Samuel W. Bryant in command. Final delivery from Bath Iron Works was recorded as 22 October 1917, per the official records of the Bath Iron Works Company. (record Number 68). Construction cost was $816,185.43 for hull and machinery.
+Allen was long overall and between perpendiculars, with a beam of and a draft of . Displacement was standard and full load. Four Normand three-drum water tube boilers supplied saturated steam at to two sets of Parsons steam turbines rated at . A geared cruising turbine was fitted which could drive the port propeller shaft. Design speed was , with a speed of reached during sea trials.
+The ship was armed with four 4-inch (102 mm) 50-calibre guns, Four triple mounts for 21-inch (533 mm) torpedo tubes were fitted.
+## Service history
+## World War I
+In the five months after commissioning, Allen conducted patrol and escort duty along the eastern seaboard of the US and in the West Indies, continuing these duties following the United States entering World War I on the side of the Allies on 6 April. On the night of 30 April/1 May 1917, Allen was escorting the battleship when she collided with the destroyer , damaging both ships. One of the last duties the destroyer performed in European waters came in December 1918 when she helped to escort , with President Woodrow Wilson embarked, into Brest, France, on the 13th. Following that mission, the destroyer returned to Queenstown, whence she departed on the day after Christmas, bound for home. Allen pulled into New York on 7 January 1919.
+## Inter-War Period
+After voyage repairs, the destroyer resumed duty along the East Coast and in the West Indies with the United States Atlantic Fleet. That duty continued until 22 June 1922, at which time she was placed out of commission, in reserve. She was placed back in commission three years later, on 23 June 1925. Allen spent almost three years as a training platform for naval reservists at Washington, D.C. In March 1928, the destroyer returned to the Reserve Fleet and was berthed at Philadelphia. There, she remained for more than 12 years. On 23 August 1940, Allen was recommissioned at Philadelphia.
+## World War II
+Following a brief period of service on the United States East Coast, Allen was reassigned to the Pacific Fleet as a unit of Destroyer Division (DesDiv) 80. By the time Allen returned to commission, the Pacific Fleet had been moved from its base on the United States West Coast to Pearl Harbor, Hawaii as a gesture to "restrain" the Japanese. Therefore, Allen moved to the Hawaiian base, whence she operated until the beginning of hostilities between the United States and Japan.
+On the morning of 7 December 1941, Allen was moored in East Loch to the northeast of Ford Island and just southeast of the hospital ship . During the Japanese attack on the harbor that morning, it was claimed that Allen assisted in downing three enemy planes.
+Following the attack, Allen began duty escorting ships between islands of the Hawaiian chain and patrolling the area for enemy ships, primarily submarines. A primary training function of Allen during this period was to work up new submarine crews in penetrating ASW defensive positions, with Allen acting as the defender. This task is recorded in several histories of US submarine operations in the Pacific as their first actual action against a ship. On 4 June 1942, Allen was given orders to escort the submarine to Midway Island. Upon arriving Allen was put into a defensive role, and provided anti-air defense and screens for other ships and aided in the defense of Midway Island itself. Although Allen did not have a major impact in the Battle of Midway Allen survived the encounter and returned to Pearl Harbor on 6 June. Allen also made periodic round-trip voyages to the United States West Coast. Such duty remained her occupation throughout World War II.
+In September 1945, Allen steamed from Hawaii to Philadelphia, where she was placed out of commission on 15 October 1945. Her name was struck from the Navy list on 1 November 1945, and she was sold to the Boston Metals Company, Baltimore, Maryland, on 26 September 1946 for scrapping. Being in service prior to the US entry into World War I, and serving through World War II, Allen was the longest-serving destroyer on the Naval Register when she was sold.
+## Awards
+- World War I Victory Medal with "DESTROYER" clasp
+- American Defense Service Medal with "FLEET" clasp
+- Asiatic-Pacific Campaign Medal with one battle star
+- World War II Victory Medal
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Allen_%28DD-66%29&oldid=1378883466

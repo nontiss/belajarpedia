@@ -1,0 +1,16 @@
+---
+title: USV Maxlimer
+category: Unmanned surface vehicles
+summary: USV Maxlimer is a semi-autonomous, remotely controlled unmanned surface vehicle (USV) owned and operated by the British company SEA-KIT International. During the competition, which took place in late 2018,
+tags: unmanned surface vehicles, research vessels of the united kingdom, maxlimer
+---
+
+USV Maxlimer is a semi-autonomous, remotely controlled unmanned surface vehicle (USV) owned and operated by the British company SEA-KIT International. During the competition, which took place in late 2018,
+In May 2019, Maxlimer made a demonstration crossing of the North Sea between West Mersea, England and Ostend, Belgium. On the outbound trip to Belgium, she carried a cargo of of oysters, and on the return a case of beer.
+SEA-KIT intended to send Maxlimer on a transatlantic crossing in early 2020 as part of a project co-funded by the UK Space Agency through the European Space Agency’s Business Application programme. This would have been the first ever unmanned crossing of the Atlantic, but as a result of restrictions imposed during the COVID-19 pandemic, the voyage had to be cancelled. Instead, in July 2020, Maxlimer sailed from Plymouth on a 22-day mission to map about of previously uncharted seafloor southwest of England on Europe's continental margin. The project aimed to demonstrate the capabilities of current technologies to survey unexplored or to-date inadequately surveyed ocean frontiers and served to prove the capabilities of SEA-KIT's USV design, namely long endurance, over-the-horizon capability and ocean-going ability. With its project partners, SEA-KIT demonstrated the ability to conduct remote survey operations with safe control of the USV via satellite communications from anywhere in the world. The Atlantic mission was covered by BBC News.
+## Design
+The SEA-KIT X-class USV, of which Maxlimer was the first, is a remotely controlled, configurable mother-ship platform that can launch and recover remote vehicles such as large AUV/UUVs or ROVs for missions including deep-water bathymetry, offshore and subsea asset inspection and hydrographic survey with reduced risk to personnel, decreased costs and lower environmental impact. A large payload capacity, long range and over-the-horizon endurance means that multiple missions can be undertaken in a solo capacity or as part of a larger fleet of crewed or uncrewed vessels.
+Data can be transmitted via broadband link or satellite following on-board processing and compression, or stored on board for future retrieval. SEA-KIT USVs are controlled using SEA-KIT's proprietary G-SAVI control and surveillance platform, which provides safe and secure operation from remote control centres. The SEA-KIT X class design holds Unmanned Marine Systems certification from Lloyd's Register.
+Maxlimer is long and wide. Although her speed is low, SEA-KIT claims that Maxlimer uses only 5% as much fuel as a comparable crewed vessel as a result of weight savings and efficiencies in the propulsion system. Maxlimer can operate autonomously, depending on conditions, or under remote control from a shore-based command facility.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USV_Maxlimer&oldid=1348660580

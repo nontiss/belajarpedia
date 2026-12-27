@@ -1,0 +1,21 @@
+---
+title: USS Cloues
+category: Evarts-class destroyer escorts
+summary: USS Cloues (DE-265) was an of the United States Navy during World War II. She served in the Pacific Theater, escorting convoys and other ships against Japanese submarines and aircraft.
+tags: evarts-class destroyer escorts, world war ii frigates and destroyer escorts of the united states, ships built in boston, cloues
+---
+
+USS Cloues (DE-265) was an of the United States Navy during World War II. She served in the Pacific Theater, escorting convoys and other ships against Japanese submarines and aircraft. Cloues conducted extensive escort and antisubmarine operations and received three battle stars for her World War II service.
+## Design
+The Evarts -class destroyer escorts were long overall, and they had a beam of . They had an average draft of at their full load displacement of . Each ship had a normal crew numbered 156 officers and sailors.
+Cloues was propelled by a pair of diesel motors manufactured by General Motors, which drove a pair of screw propellers. Her propulsion system was rated to produce for a top speed of . Oil storage amounted to between , which allowed a cruising radius of up to at an economical pace of .
+The ship's armament consisted of a main battery of three /50-caliber guns in individual pivot mounts, which could be used against air or surface targets. These were supported by a light anti-aircraft battery that initially consisted of four /75-caliber guns in a quadruple mount and nine Oerlikon guns. For attacks against submarines, the ship was equipped with a Hedgehog mortar, eight depth charge throwers, and two depth charge racks.
+## Service history
+Named for Edward Cloues, an officer killed aboard during the attack on Pearl Harbor, Cloues was built at the Boston Navy Yard. The ship was launched on 6 April 1943 and sponsored on her commissioning day by Mrs. H. B. Cloues, mother of the ship's namesake. Cloues was commissioned on 10 August 1943.
+Cloues stood out of Boston, Massachusetts, on 4 October 1943 for New York, the Panama Canal, San Francisco, California, and Pearl Harbor, arriving on 17 November. She conducted gunnery exercises, battle practice, and landing operations off Oahu until 30 November, when she sailed in convoy to San Francisco. For the next months she had escort duty in the Hawaiian Islands and to San Francisco. On 29 February, she sailed from Pearl Harbor for Johnston Island and the Gilberts, arriving on 11 March for escort duty and to cover the landings at Bikini, Enyu, and Rongelap. From 22 March Cloues was based on Kwajalein for screening duty in the Marshalls.
+Cloues was assigned to a special mission scouting the Japanese-held islands of Jaluit, Wotje, Mille, and Loj (Erikub Atoll) between 2 and 27 May 1944. She launched and recovered a reconnaissance party consisting of an officer, an interpreter, and three native scouts who operated with outriggers. This group was able to evaluate the results of bombings of these islands during the previous months. With her mission successfully completed, Cloues resumed escort duties from Eniwetok in support of the Guam operation.
+Convoy escort duty between Eniwetok and Saipan occupied Cloues from 25 November until 23 December 1944, and from that time until 10 March 1945 she had escort duty from Eniwetok to Ulithi and Kossol Roads. On 22 March Cloues sailed in support of the Okinawa operation serving in anti-submarine and anti-aircraft screening, on plane guard duty, destroying mines, and transferring personnel, mail, and freight. Cloues returned to Ulithi on 28 April, and sailed on 4 May for San Pedro Bay, Philippine Islands, for screening duty until 27 May, when she returned to Ulithi. She sailed on 9 June for San Pedro Bay, where she made rendezvous for the amphibious landings at Balikpapan. She returned to San Pedro Bay on 8 July, and sailed for Eniwetok, Pearl Harbor, and San Francisco, arriving on 29 July. Cloues was decommissioned on 26 November 1945, and sold on 22 May 1947.
+## Awards
+Cloues received three battle stars for World War II service.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=USS_Cloues&oldid=1386912718
