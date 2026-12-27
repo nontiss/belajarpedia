@@ -59,6 +59,7 @@ on:
           - dataset38
           - dataset39
           - dataset40
+          - dataset50
       issue_number:
         description: "Nomor issue (untuk mode pindah/issue)"
         required: false

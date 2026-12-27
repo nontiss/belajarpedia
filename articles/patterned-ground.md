@@ -1,0 +1,17 @@
+---
+title: Patterned ground
+category: Patterned grounds
+summary: Patterned ground is the distinct and often symmetrical natural pattern of geometric shapes formed by the deformation of ground material in periglacial regions.
+tags: patterned grounds, periglacial landforms, soil landforms, patterned, ground
+---
+
+Patterned ground is the distinct and often symmetrical natural pattern of geometric shapes formed by the deformation of ground material in periglacial regions. It is typically found in remote regions of the Arctic, Antarctica, and the Outback in Australia, but is also found anywhere that freezing and thawing of soil alternate; patterned ground has also been observed in the hyper-arid Atacama Desert and on Mars. The geometric shapes and patterns associated with patterned ground are often mistaken as artistic human creations. The mechanism of the formation of patterned ground had long puzzled scientists but the introduction of computer-generated geological models in the past 20 years has allowed scientists to relate it to frost heaving, the expansion that occurs when wet, fine-grained, and porous soils freeze.
+## Types
+Patterned ground can be found in a variety of forms. Typically, the type of patterned ground in a given area is related to the prevalence of larger stones in local soils and the frequency of freeze-thaw cycles.
+Stripes are lines of stones, vegetation, and/or soil that typically form from transitioning steps on slopes at angles between 2° and 7°. Stripes can consist of either sorted or unsorted material. Sorted stripes are lines of larger stones separated by areas of smaller stones, fine sediment, or vegetation. Unsorted stripes typically consist of lines of vegetation or soil that are separated by bare ground.
+## Formation
+In periglacial areas and areas affected by seasonal frost, repeated freezing and thawing of groundwater forces larger stones toward the surface, as smaller stones flow and settle underneath larger stones. At the surface, areas that are rich in larger stones contain much less water than highly porous areas of finer grained sediments. These water-saturated areas of finer sediments have a much greater ability to expand and contract as freezing and thawing occur, leading to lateral forces which ultimately pile larger stones into clusters and stripes. Through time, repeated freeze-thaw cycles smooth out irregularities and odd-shaped piles to form the common polygons, circles, and stripes of patterned ground.
+Patterned ground occurs in alpine areas with freeze thaw cycles. For example, on Mount Kenya seasonal frost layer is a few centimetres (inches) below the surface in places. These mounds grow because of the repeated freezing and thawing of the ground drawing in more water. There are blockfields present around where the ground has cracked to form hexagons. Solifluction occurs when the night temperatures freeze the soil before it thaws again in the morning. This daily expansion and contraction of the soil prevents the establishment of vegetation.
+Frost also sorts the sediments in the ground. Once the mantle has been weathered, finer particles tend to migrate away from the freezing front, and larger particles migrate through the action of gravity. Patterned ground forms mostly within the active layer of permafrost.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Patterned_ground&oldid=1335788315
