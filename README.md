@@ -67,7 +67,7 @@ git push
 ## Dataset dan kualitas
 
 <!-- STATS-AUTO:START -->
-**17.396 artikel terbit** — 17.396 artikel dataset JSONL dari 19 batch
+**19.358 artikel terbit** — 19.358 artikel dataset JSONL dari 21 batch
 Angka di blok ini dihitung otomatis oleh `build.py` dari folder `articles/` dan `dataset/manifest.json` tiap batch pada build yang sama dengan sitemap live, beranda, dan halaman dataset — jadi selalu cocok. Jangan edit manual di antara penanda STATS-AUTO.
 
 Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
@@ -90,10 +90,12 @@ Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
 - Batch 17: 1.000 artikel, JSONL 20580662 byte (19.6 MiB), sha256 0ed9bcc7cce2…
 - Batch 18: 1.000 artikel, JSONL 9669653 byte (9.2 MiB), sha256 7686479812d1…
 - Batch 19: 1.000 artikel, JSONL 8680171 byte (8.3 MiB), sha256 9ec7fbb7cdd1…
+- Batch 20: 962 artikel, JSONL 6876629 byte (6.6 MiB), sha256 03480f8f444e…
+- Batch 21: 1.000 artikel, JSONL 8167069 byte (7.8 MiB), sha256 05a0fd397dff…
 
 Komposisi per sumber (gabungan semua batch):
 - Wikipedia Bahasa Indonesia: 7.825 artikel
-- Wikipedia Inggris: 5.123 artikel
+- Wikipedia Inggris: 7.085 artikel
 - Wikisource Inggris / buku terbuka: 3.474 artikel
 - Project Gutenberg (domain publik): 505 artikel
 - Wikibuku Indonesia: 287 artikel
@@ -104,7 +106,7 @@ Komposisi per sumber (gabungan semua batch):
 - bundle10: 10 artikel
 - kirim_publik: 1 artikel
 
-Total ukuran dataset JSONL semua batch: 257474991 byte (245.5 MiB).
+Total ukuran dataset JSONL semua batch: 272518689 byte (259.9 MiB).
 
 ### Dua arti "bersih" — jangan dicampur
 - Bersih secara teknis (seluruh korpus): markup/wikitext sisa, spam, PII/secret, teks terpotong atau rusak, dan duplikat slug/judul/isi disaring oleh gerbang cleaning dan diaudit ulang dengan pola otomatis; buktinya sha256 dan hitungan di manifest tiap batch.
