@@ -1,0 +1,21 @@
+---
+title: Turkey in the Eurovision Song Contest 2002
+category: Turkey in the Eurovision Song Contest
+summary: Turkey was represented at the Eurovision Song Contest 2002 with the song " ", written by Samih Hodara, Figen Çakmak, and Fani Hodara, and performed by Buket Bengisu and Group Safir.
+tags: turkey in the eurovision song contest, countries in the eurovision song contest 2002, 2002 in turkish television, turkey, eurovision
+---
+
+Turkey was represented at the Eurovision Song Contest 2002 with the song " ", written by Samih Hodara, Figen Çakmak, and Fani Hodara, and performed by Buket Bengisu and Group Safir. The Turkish participating broadcaster, the Turkish Radio and Television Corporation (TRT), selected its entry through a national final.
+Seven artists and song competed in a televised national final on 15 February 2002 where the winner, " " performed by Buket Bengisu and Group Safir was selected by a ten-member jury panel.
+Turkey competed in the Eurovision Song Contest which took place on 25 May 2002. Performing during the show in position 19, Turkey placed sixteenth out of the 24 participating countries, scoring 29 points.
+## Background
+Prior to the 2002 contest, the Turkish Radio and Television Corporation (TRT) had participated in the Eurovision Song Contest representing Turkey 23 times since its first entry in 1975. It missed the 1979 contest because Arab countries pressured the Turkish government to withdraw from the contest because of the dispute over the Status of Jerusalem, and 1994 contest due to a poor placing in the previous contest, which ultimately led to relegation. To this point, its best placing was third, achieved in 1997 with the song " " performed by Sebnem Paker and Grup Etnik. Its least successful result was in 1987 when it placed 22nd (last) with the song " " by Seyyal Taner and Lokomotif, receiving 0 points in total.
+As part of its duties as participating broadcaster, TRT organises the selection of its entry in the Eurovision Song Contest and broadcasts the event in the country. Since its debut at the contest in 1975, the broadcaster selected their representative through a national final with the exception of when the artist was internally selected. In order to select its entry for the 2002 contest, TRT once again opted to organise a national final to select both the artist and song.
+## Before Eurovision
+## =
+TRT organised the national final in order to select its entry for the Eurovision Song Contest 2002. The broadcaster opened a submission period for interested artists and songwriters to submit their entries, which were required to be written in Turkish, for the competition until 26 November 2001 and 195 submissions were received at the closing of the deadline. A ten-member committee selected five entries from the received submissions to compete in the national final, which took place on 15 February 2002 at the TRT Arı Studio in Ankara, hosted by Ömer Önder and Nazli Meltem Ersan and broadcast on TRT 1 as well as TRT Int. The winner, " " performed by Buket Bengisu and Grup Safir, was determined by the votes of a ten-member jury panel. In addition to the performances of the competing entries, Turkish representatives Sertab Erener ( ), Pınar Ayhan ( ), and Sedat Yüce ( ) performed as guests. The participants list included the previous year's winning country, the "Big Four" countries, consisting of , , , and the , any eligible countries which did not compete in the 2001 contest, and countries which had obtained the highest average points total at the previous year's contest, up to 24 total participants. On 9 November 2001, an allocation draw was held which determined the running order and Turkey was set to perform in position 19, following the entry from and before the entry from . Turkey finished in sixteenth place scoring 29 points.
+The contest was broadcast in Turkey on TRT 1 and TRT Int with commentary by Ömer Önder.
+## Voting
+Below is a breakdown of points awarded to Turkey and awarded by Turkey in the contest. The nation awarded its 12 points to Austria in the contest. TRT appointed Meltem Ersan Yazgan as its spokesperson to announce the results of the Turkish jury.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Turkey_in_the_Eurovision_Song_Contest_2002&oldid=1390426784

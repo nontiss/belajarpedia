@@ -1,0 +1,17 @@
+---
+title: Turtle (Entourage)
+category: Entourage (American TV series) characters
+summary: Salvatore " Turtle " Assante is a fictional character central to the narrative of the American comedy-drama television series Entourage , which aired from 2004 to 2011 on HBO, and its 2015 film sequel.
+tags: entourage (american tv series) characters, fictional business executives, fictional professional drivers, turtle, entourage
+---
+
+Salvatore " Turtle " Assante is a fictional character central to the narrative of the American comedy-drama television series Entourage , which aired from 2004 to 2011 on HBO, and its 2015 film sequel. Created by Doug Ellin, the series offers a satirical glimpse into the life of a young A-list movie star and his childhood friends as they navigate the complexities of Hollywood's social and professional labyrinths.
+## Fictional biography
+In the television series "Entourage," Turtle, portrayed by Jerry Ferrara, is a character originally from Queens, New York, who is a childhood friend of the protagonist, Vincent Chase. Turtle's role in the series diverges from other main characters, as he is not initially involved in the Hollywood entertainment industry. Instead, he acts as Vincent's driver and manages various household tasks, providing a contrast to the glamorous Hollywood lifestyle depicted in the show.
+Turtle's character is characterized by a laid-back demeanor and unwavering loyalty to his friends. Although he does not seek the spotlight, his practical knowledge of street culture and his optimistic approach are integral in helping the group handle the complexities of life in Hollywood. Throughout the series, Turtle also explores personal interests that define his identity, such as fashion and pop culture, demonstrated by his collection of rare sneakers and stylish sportswear. This not only showcases his personal style but also occasionally influences the narrative, as his cultural insights and connections become valuable.
+Turtle's development over the series reflects a growth from a background supporter to a more rounded character with his own ambitions and challenges, contributing depth to the ensemble cast and adding a layer of realism to the portrayal of friendship and ambition in the context of Hollywood.
+Over the series, Turtle's character undergoes significant development. From his humble beginnings as Vincent's driver, he evolves into an entrepreneur, venturing into business with a tequila brand and later into the restaurant industry. His relationships, particularly with Jamie-Lynn Sigler and Brooke Manning, serve as catalysts for personal growth, affecting his confidence, ambitions, and sense of self-worth.
+## Inspiration
+The character Turtle in Entourage was inspired by Mark Wahlberg's real-life assistant, Donnie "Donkey" Carroll, who died on December 18, 2005, at the age of 39 due to an asthma attack. During Carroll's tenure as Wahlberg's personal assistant, which lasted 14 years, he also pursued a rap music career under the stage name Murda One. While Carroll had a disagreement with Wahlberg regarding compensation for the use of his life story in Entourage , they maintained their friendship. Carroll claimed that Wahlberg had not paid him for the appropriation, despite compensating others.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Turtle_%28Entourage%29&oldid=1365932789

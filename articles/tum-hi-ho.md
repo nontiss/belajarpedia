@@ -1,0 +1,37 @@
+---
+title: Tum Hi Ho
+category: 2013 songs
+summary: "Tum Hi Ho" ( ) is an Indian Hindi-language romantic song from the 2013 Indian film Aashiqui 2 , sung by Arijit Singh. It was composed and written by Mithoon.
+tags: 2013 songs, songs written for hindi-language films, arijit singh songs
+---
+
+"Tum Hi Ho" ( ) is an Indian Hindi-language romantic song from the 2013 Indian film Aashiqui 2 , sung by Arijit Singh. It was composed and written by Mithoon. Picturised on Aditya Roy Kapur and Shraddha Kapoor, it was released by Bhushan Kumar under T-Series, and was in the top 10 of Planet Bollywood for eight weeks and capturing the first spot on the Top 20 of MTV India for seven weeks.
+## Background and composition
+The song had been recorded by Mithoon two years before its release with Arijit Singh's vocals. Mithoon recalls,
+Mithoon described how the Aashiqui 2 team was conducting a public search to find the right voice for the film’s protagonist (played by Aditya Roy Kapur), but he was convinced that Arijit Singh was the ideal choice for "Tum Hi Ho." He recalled: "When I played the ‘Tum Hi Ho’ track to Mohit Suri, it was already recorded in Arijit’s voice. The first thing he asked me was, ‘Who is the singer?’ I said the singer’s name is Arijit Singh, and Mohit said, ‘This is bang on. I want him for all the songs in the soundtrack.’ And that was a very fulfilling moment for me because creativity won at that moment."
+Mithoon chose Arijit Singh for the vocals at a time when Singh was still in search of a major breakthrough. He said that it was Singh’s voice and singing style that impressed him: “I always look for voice and not names. Singers like Shilpa Rao and Mohammed Irfan were just names when they started working and they have reached places.”
+While recording the song, Mithoon asked Singh to keep the delivery emotionally restrained: “I never wanted the emotion to be exaggerated. Despite the word ‘Aashiqui’ being repeated quite often, the notes are extremely simple.”
+Describing his creative process, Mithoon said he typically composes in parallel with songwriting, beginning with scene narration from the director to ensure the song fits the story. He emphasized that his aim was never to create a hit track, stating, “My approach for ‘Tum Hi Ho’ was never to create a title track... The song holds more values than these numbers.” He reiterated this point with PTI via NDTV that he aims to create "soulful tracks without bothering about any hype or trend," stating, "As a film music director, I only aim at conveying the story through my music." He emphasized keeping the composition for “Tum Hi Ho” simple, noting that the song "does not have much except sincere lyrics and a single melody."
+Regarding the lyrics, Mithoon explained that the lyrics for “Tum Hi Ho” emerged organically while developing the melody, despite not being initially assigned to write the song. He said, “When Mohit Suri briefed me, and I was surrounded by those thoughts, I just came up with those lines—‘Hum tere bin ab reh nahi sakte, tere bina kya wajood mera...’. I think it just came very naturally to me.” He added that the positive audience response to the song encouraged him to continue writing lyrics for his compositions on future projects.
+## Release
+The song was released on 23 March 2013, along with the teaser of the music video by T-Series, followed by its release the next day. It garnered over 1,852,947 views within 10 days of launch.
+## Critical reception
+The song received acclaim from critics. Glamsham gave a rating of 5 stars out of 5 and said, "It is indeed an exhilarating experience listening to the songs of Aashiqui 2 and in this age of mundane and average/repetitive musical fares that are being churned out, the audio of Aashiqui 2 is surely a treat for all music buffs. "Tum Hi Ho" and "Sunn Raha Hai" (both versions) are our favourites, but "Chahun Main Ya Naa" and "Piya Aaye Na" end up as a close second. A chartbusting musical experience indeed."
+Planet Bollywood commented "The song has all the hallmarks of a Mithoon creation; it's soulful, extremely touching and of course it's dripping with melody. The piano, strings, and beats are very effective in creating an eerie romantic atmosphere for the singer to transform the song and Arijit Singh does that magnificently."
+Koimoi commented, "Album opens with a heavy and deep voice of Arijit Singh crooning "Tum Hi Ho" . Composer Mithoon has penned the lyrics for this passionate ballad which might remind one of the rest of the Bhatt music that has been heard in abundance in recent times, right from Raaz 3 to Jism 2 . Arijit's voice does touch the listener's heart and lyrics support the passion as well." IANS wrote, "The album opens with "Tum Hi Ho". Sung by Arijit Singh, it starts slowly but gradually picks up the pace. Melodious and rhythmic, it has meaningful lyrics. A romantic number that reflects both the joy and the emotional struggle of a lover.
+## Success and impact
+The song garnered approximately 5 million views on YouTube within 10 days of release, which helped in the marketing of the film. Aashiqui 2 had less than 3 weeks for the promotion. The movie upon release earned 132 crores in an 11-week run worldwide. The song won Most Entertaining Song of the year at the Big Star Entertainment Awards 2013. The music video on YouTube has garnered 281 million views as in March 2021. The song catapulted singer Arijit Singh to overnight fame, and he emerged as one of the top Indian singers of the 2010s.
+## Awards and nominations
+## Certifications
+## Meri Aashiqui
+A duet version of the song, "Meri Aashiqui" was also released in the soundtrack album and later featured in the film itself. Composed and written by Mithoon, it is sung by Palak Muchhal, along with Arijit Singh reprising his vocals.
+## Background
+Palak Muchhal had already recorded vocals for the song "Chahun Main Yaa Naa" with Jeet Gannguli for the film when she received a call from Mithoon two days later to record "Meri Aashiqui". She notes, "It was such a divine composition with beautiful lyrics".
+## Critical reception
+The song had mostly positive reviews, praising Muchhal's vocals along with Singh's. Koimoi comments, "Palak Muchhal opens the title track Meri Aashiqui slowly and deeply. Arijit adds the base with his voice. It’s a voice-dominated song with slow beats at the background. It should work with the listeners and also climb charts."
+## Other versions
+"Tum Hi Ho" and "Meri Aashiqui" were remade in Telugu as "Pranamaa Naa Pranamaa" and "Manase Pedavina" respectively, for the 2014 film Nee Jathaga Nenundali; which is an official Telugu remake of Aashiqui 2 . The lyrics were penned by Chandrabose. Arijit Singh reprises his vocals for both songs in Telugu, with Arpita Chakraborty replacing Palak Muchhal for the duet version.
+Shreya Ghoshal and Armaan Malik performed the mixtape version of this song on T-Series Mixtape as "Tum Hi Ho/Rehnuma", a medley of "Tum Hi Ho" and "Rehnuma" from the film Rocky Handsome , which was also sung by Shreya Ghoshal along with Inder Bawra and composed by Sunny and Inder Bawra. The music of this version was directed by Abhijit Vaghani.
+In December 2018, American rapper T-Pain was accused of plagiarizing the composition on his single called "That's Yo Money". However the music video has been taken down.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tum_Hi_Ho&oldid=1390679813

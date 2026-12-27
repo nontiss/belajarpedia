@@ -1,0 +1,18 @@
+---
+title: Tukoji Rao Holkar
+category: Maratha chiefs in the Maratha Empire
+summary: Tukoji Rao I Holkar (26 June 1723 – 15 August 1797) was the Maharaja of Indore from 1795 until his death in 1797. Belonging to the Holkar clan, Tukoji was the great-nephew and adoptive son of dynastic founder Malhar Rao.
+tags: maratha chiefs in the maratha empire, 1723 births, 1797 deaths, tukoji, holkar
+---
+
+Tukoji Rao I Holkar (26 June 1723 – 15 August 1797) was the Maharaja of Indore from 1795 until his death in 1797. Belonging to the Holkar clan, Tukoji was the great-nephew and adoptive son of dynastic founder Malhar Rao. He served as commander of forces for 27 years before briefly occupying the throne.
+## Life and career
+Upon the death of Ahilyabai Holkar in August 1795, Tukoji Rao Holkar succeeded her as the Maharaja of Indore, reigning until his death in August 1797. Tukoji Rao assumed full leadership of the principality during a period of significant political transition within the Maratha Empire. Contemporary records identify Tukoji Rao as a commander under Malhar Rao Holkar; historical accounts suggest that Malhar Rao had designated him to support the administration and protect his grandson, Male Rao Holkar. Following the death of Male Rao on 13 March 1767, Tukoji Rao served under Ahilyabai Holkar, managing the military affairs of the Holkar state while she oversaw civil administration in Malwa. As the adopted son of Malhar Rao Holkar I, he was considered a member of the ruling family.
+Throughout Ahilyabai's reign, Tukoji Rao served as Commander-in-Chief, overseeing both military operations and various administrative duties. During this period, the Holkar State maintained a level of economic stability that persisted into the first years of his independent reign. Following the Maratha defeat at the Third Battle of Panipat, he played a role in the Maratha Resurrection and the First Anglo-Maratha War. During this time, political friction increased between Tukoji Rao and Mahadaji Scindia regarding their respective spheres of influence in North India.
+In 1771, following the Maratha capture of Delhi, the Mughal Emperor Shah Alam II left Allahabad under Maratha protection to return to his capital. He was escorted by Mahadaji Shinde, departing Allahabad in May 1771. During this period, Maratha presence in Allahabad led to the construction of religious structures, including the Alopi Devi Mandir. By early 1772, tensions arose between the Emperor and the Marathas over territorial control. In response, Tukoji Rao Holkar and Visaji Krushna Biniwale led an assault on Delhi, defeating the Mughal forces. This resulted in the Marathas receiving an imperial sanad for Kora and Allahabad. Subsequent attempts to secure these territories led to conflict with the Nawab of Oudh and British forces. The Maratha campaign at the Battle of Ramghat was ultimately curtailed by internal political instability in Pune following the death of the Peshwa.
+Tukoji Rao I died on 15 August 1797. He is noted for continuing the administrative traditions established by Malhar Rao; historical accounts record that he did not use a personal seal, preferring to maintain the continuity of the established Holkar lineage.
+## In popular culture
+- In the 1994 Hindi TV series The Great Maratha , Tukoji's character was portrayed by Sanjay Mahendirata.
+- In 2021-22 Hindi TV series Punyashlok Ahilyabai, James Naivedhya Ghadge played the role of young Tukoji Rao Holkar followed by Siddharth Bannerjee initially and then Sandeep Vasantrao Gaikwad.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tukoji_Rao_Holkar&oldid=1375967651

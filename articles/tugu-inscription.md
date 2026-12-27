@@ -1,0 +1,17 @@
+---
+title: Tugu inscription
+category: Sanskrit inscriptions in Indonesia
+summary: The Tugu inscription is one of the mid-5th century Tarumanagara inscriptions discovered in Batutumbuh hamlet, Tugu village, Koja, North Jakarta, in Indonesia.
+tags: sanskrit inscriptions in indonesia, 5th-century inscriptions, tarumanagara, inscription
+---
+
+The Tugu inscription is one of the mid-5th century Tarumanagara inscriptions discovered in Batutumbuh hamlet, Tugu village, Koja, North Jakarta, in Indonesia. The Sanskrit stone inscription of King Purnavarman is of special interest because it preserves the record of river-works executed in the middle of the 5th century. The inscription contains information about hydraulic projects; the irrigation and water drainage project of the Chandrabhaga River by the order of Rajadirajaguru, and also the water project of the Gomati river by the order of King Purnawarman in the 22nd year of his reign. The digging project to straighten and widen the river was conducted in order to avoid flooding in the wet season, and as an irrigation project during the dry season.
+In 1911 on the initiative of P. de Roo de la Faille, the Tugu inscription was moved to Museum Bataviaasch genootschap van Kunsten en Wetenschappen (now National Museum of Indonesia) with inventory number D.124. The inscription is carved on a round egg-like stone measuring about 1 metre.
+## Content
+The Tugu inscription was written in Pallava script, arranged in the form of Sanskrit śloka with anuṣṭubh metrum, consisting of five lines that run around the surface of the stone. Like other inscriptions from the Tarumanagara kingdom, the Tugu inscriptions do not mention the date of the edict. The date of the inscriptions was estimated and analyzed according to paleographic study which concluded that the inscriptions originated from the mid 5th century. The script of the Tugu inscription and the Cidanghiang inscription bear striking similarity, such as the script "citralaikha" written as "citralekha", leading to the assumption that the writer of these inscriptions was the same person.
+The Tugu inscription is the longest Tarumanagara inscription pronounced by edict of Sri Maharaja Purnawarman. The inscription was made during the 22nd year of his reign, to commemorate the completion of the canals of the Gomati and Candrabhaga rivers. On the inscription there is an image of a staff crowned with Trisula straight to mark the separation between the beginning and the end of each sentence.
+## Transliterated text
+## English translation
+"Long ago, the river named Candrabhaga had been dug by a noble Maharaja that have strong and tight arms, Purnawarman, to channel (water) flow to the sea, after the canal flow by his famous royal palace. In the 22nd year of His Majesty King Purnawarman's throne (reign) that shines brightly because of his intelligence and wisdom and has become the royal flag (leader) of all kings (and now) he ordered to dig the river (canal) with beautiful clear water, (the canal) named Gomati, after the canal flow through the middle of the residence of the noble elder (King Purnawarman's grandfather). The project was started in a fortunate day, date 8 half (moon) dark of the citrā asterism of the Phālguna month, and (the project) only took 21 days, with the canal is 6,122 bows long. The ceremony was performed by Brahmins with 1,000 cows given as the gift."
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tugu_inscription&oldid=1392167935

@@ -1,0 +1,21 @@
+---
+title: Tui Manuʻa Matelita
+category: 1872 births
+summary: Tui Manu a Matelita , born Margaret Young , and also known as Makelita , Matelika or Lika (31 December 1872 – 29 October 1895) was the Tui Manu a (paramount chief or queen) of Manu a, a group of islands in the eastern part of the Samoan Isl
+tags: 1872 births, 1895 deaths, tui manuʻa, matelita
+---
+
+Tui Manu a Matelita , born Margaret Young , and also known as Makelita , Matelika or Lika (31 December 1872 – 29 October 1895) was the Tui Manu a (paramount chief or queen) of Manu a, a group of islands in the eastern part of the Samoan Islands (present day American Samoa), from 1891 to 1895. During her tenure, she served largely a ceremonial role at her residence on Ta ū where she received British writer Robert Louis Stevenson. Matelita never married, because she would not marry any of the eligible native chieftains and no other men were regarded as having the proper rank to marry her. She died of illness in 1895, although later reports claimed she died by a more violent means. She was buried in the Tui Manu a Graves Monument.
+## Life
+She was born on 31 December 1872.
+Her parents were Arthur Paʻu Young and Amipelia. Her father's heritage was half-Samoan and half-white; her grandfather was either a British or American surnamed Young and her grandmother was a Samoan woman of Fasito'o (located in the western Samoan Islands). On her mother's side, Matelita was a descendant of Tui Manu'a Taliutafa Tupolo, son of Tui Manu'a Moaatoa, of the anoalo class, the lineal descendants of the Tui Manu a line.
+During her tenure, she primarily filled a ceremonial role and resided on the main island of Ta ū. In 1895, she gave a speech consecrating a new church. Contemporary and posthumous European and American accounts of her life portray her as a mere figurehead and as a white queen of the South Seas. Matelita never married because she would not marry any of the eligible native chieftains and no other men were regarded as having the proper rank to marry her.
+## Meeting Robert Louis Stevenson
+Robert Louis Stevenson, a British writer and expatriate in Samoa, visited Matelita and the islands of the Manu a group in 1894 aboard . During his two-day sojourn on the island, he stayed in a guest house belonging to the queen and was served the traditional kava drink. He described how Matelita had little to do and was not able to travel outside the capital village of Ta ū. In a later letter written to Henry James, Stevenson stated:
+## Death and legacy
+Matelita fell ill in September 1895 and died peacefully in her sleep, after the illness, on 29 October 1895.
+Later sources claimed she died after a kerosene lamp overturned causing her mosquito net to catch fire while she slept. This is not supported by contemporary sources of the Protestant missionaries which stated she died of illness. A son of her predecessor Alalamua, Elisala was elected as her successor to the title Tui Manu a in 1899. After Elisala's death, the title was abolished by the United States, which had earlier incorporated the islands as a part of American Samoa. Matelita's brother Chris Taliutafa Young unsuccessfully attempted to claim the Tui Manu a in 1924.
+After her death, she was buried next to some of the preceding Tui Manu a title holders and eventually her successor Elisala after his death. A marble monument was built over her final resting place. The tombstone, which is the most visible monument in the royal burial ground that is delineated by a stone enclosure, consisted of a round column on a square base. The inscriptions on the base memorializes, in both the English and Samoan language, the life of the Tui Manu a including the words: These are my last words to you all, "May you live in peace". This grave site known as the Tui Manu a Graves Monument was listed on the National Register of Historic Places in 2015.
+American anthropologist Margaret Mead, who conducted research in Samoa between 1925 and 1926, was given the name Makelita by locals in her memory. During a local marriage ceremony, Mead also wore a dress woven by the late queen.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tui_Manu%CA%BBa_Matelita&oldid=1393442862

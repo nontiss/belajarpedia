@@ -1,0 +1,20 @@
+---
+title: Tulsa Outrage
+category: 1917 crimes in the United States
+summary: The Tulsa Outrage was an act of vigilante violence perpetrated by the Knights of Liberty against members of the Industrial Workers of the World amidst World War I on November 9, 1917, in Tulsa, Oklahoma.
+tags: 1917 crimes in the united states, anti-union violence in the united states, history of tulsa  oklahoma, tulsa, outrage
+---
+
+The Tulsa Outrage was an act of vigilante violence perpetrated by the Knights of Liberty against members of the Industrial Workers of the World amidst World War I on November 9, 1917, in Tulsa, Oklahoma.
+In April 1917, the United States entered World War I. Oklahoma Governor Robert L. Williams extralegally created the State Council of Defense and local county councils to help administer the state during the war. County councils, staffed by local elites, frequently targeted their local enemies, including union organizers.
+On November 5, 1917, the Tulsa Police Department raided the local IWW headquarters and arrested 11 men. After a trial November 8, the men were loaded into vehicles, taken to the edge of town, and tar and feathered by a group of men affiliated with the Knights of Liberty that include W. Tate Brady. Local media praised the incident, while it was largely denounced by national media.
+## Background
+Prior to World War I, the Industrial Workers of the World (IWW) saw some success in unionizing oil workers in Oklahoma.
+The Tulsa County Council of Defense (TCCD), the state's most aggressive and powerful county council, was formed July 11, 1917. Its inaugural members were J. Burr Gibbons, Robert M. McFarlin, Glenn Condon, H. C. "Harry" Tyrrell, and Lilah Denton Lindsey. Condon was named managing editor of the Tulsa Daily World months earlier in March 1917 and began publishing "increasingly bloody-minded editorials" against the Industrial Workers of the World. Charles Krieger, a member of the IWW, was later detained for the bombing. Krieger's defense was supported by the Workers Defense Union and Elizabeth Gurley Flynn organized his defense team which included Fred Moore, Eugene Lyons, and Caroline Lowe. Local oilman Charles Page, who frequently feuded with members of the Tulsa Home Guard, also supported Krieger by deploying armed guards to the courthouse to prevent his lynching, according to Lyons. After a mistrial, Kreiger was acquitted in 1920.
+After the explosion at Pew's home, the TCCD announced the creation of a 150-man Home Guard. The TCCD would later call the Home Guard its "right arm of power". The Home Guard attracted influential members including Eugene Lorton and W. Tate Brady. Carter Oil Company, the oil company Pew worked for at the time, and the Tulsa Police Department blamed the IWW for the bombing based on testimony from private investigators hired by Carter Oil Company. The Tulsa Daily World publicly blamed the union for planning a "reign of terror" in the state. Federal investigators who had infiltrated the Tulsa IWW found they were "doing nothing or planning nothing directed against the Government" and that there was "no talk of violence." Some sources indicate that each individual was charged a $100 fine, while others question whether the fine was enforced or legitimate.
+Shortly after leaving, the convoy was seized by the Knights of Liberty.
+Tulsa Daily World editor and Tulsa County Council of Defense member Glenn Condon witnessed, reported on, and may have participated in the attack.
+## Knights of Liberty
+The Knights of Liberty would go on to be involved in two other attacks in the city before fading away. On October 11, 1918, the group marched in uniform through Tulsa as a "Liberty Loan slackerism warning". The group would disband shortly after when member S. L. Miller shot and killed a Tulsa waiter for "disloyal statements" and three weeks later organized the beating of an alleged adulterer.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tulsa_Outrage&oldid=1391292615

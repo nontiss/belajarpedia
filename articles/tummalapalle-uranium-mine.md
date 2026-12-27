@@ -1,0 +1,24 @@
+---
+title: Tummalapalle uranium mine
+category: Uranium mines in India
+summary: The Tummalapalle Mine is a uranium mine in Tumalapalli village located in Kadapa of the Indian state of Andhra Pradesh.
+tags: uranium mines in india, mining in andhra pradesh, geography of kadapa district, tummalapalle, uranium
+---
+
+The Tummalapalle Mine is a uranium mine in Tumalapalli village located in Kadapa of the Indian state of Andhra Pradesh. Results from research conducted by the Atomic Energy Commission of India, in 2011, led the analysts to conclude that this mine might have one of the largest reserves of uranium in the world.
+On 19 July 2011, Secretary of the Department of Atomic Energy, Srikumar Banerjee, who was also the Chairman of the Atomic Energy Commission of India, confirmed reserves of 49,000 tonnes and suggested that the actual amounts could be three times larger, which would make the Tummalapalle the mine with the world's largest uranium deposits. The estimates were subsequently increased to 85,000 tonnes in 2014.
+Earlier, uranium reserves were found only up to a depth of about 250 meters. The latest findings reportedly indicate that the reserves run as deep as 1,000 metres. These findings suggest that this output can be increased to more than 30% by 2050, essential if India hopes to reduce its emissions, pollution and use of coal power. This domestic uranium find would not only boost India's nuclear energy plans but also help to reduce costs by switching from expensive sources of energy such as coal.
+## History
+On 23 Aug 2007, the Cabinet Committee on Economic Affairs (CCEA) of the Government of India cleared the setting up of a uranium mine and processing plant by the Uranium Corporation of India, with an estimated cost of . After that the Uranium Corporation of India acquired of government land at per and of private land at a price of for of wetland and for dry land in Tummalapalle, Rachakundapalle, KK Kottaland, and Mabbuchintalapalle villages in Pulivendula constituency. On 20 November 2007 the then Chief Minister and local MLA Y. S. Rajasekhara Reddy laid the foundation stone for the mine.
+UCIL commissioned the Cuddapah Uranium Phase-1 Project with 3000 tonnes on 20 April 2012.
+## Geography
+Tummalapalle uranium ore mine is located in Vemula Mandal of Kadapa district of Andhra Pradesh at a distance of from Kadapa, the district's headquarters. The area where the deposits were found is covered in Survey of India's topographic sheet Nos. 57 J/3 and 57 J/7 between latitudes 14°18'36" N & 14°20'20" N and longitudes 78°15'16" E & 78°18' 03.3" E. The nearest town is Pulivendla, which is away (by road) towards the north-west. The mine is linked to Pulivendla through village roads leading to State Highway No.18, which connects Kadapa with Velidandla. The nearest railway station is Muddanurru on South Central Railway’s Hyderabad – Chennai BG Line, which is towards the north-east.
+## Water resources
+The mine will draw most of its water requirements from the river Chitravathi. Design, construction and commissioning work of intake well and pump house at Chitravati River basin, the water and effluent treatment plants and the condensate recovery unit at uranium ore processing plant and laying of cross-country pipeline from the river Chitravati to the uranium ore processing plant – all these tasks were contracted by Jamshedpur Utilities & Services Company (Jusco), a 100% subsidiary company of Tata Steel, on EPC basis. The water system project, the construction of which commenced in August 2008, was inaugurated by Srikumar Banerjee on 7 July 2011.
+## Uranium purification plant
+The construction works for the first phase of the uranium purification was completed in 2012 and Cuddapah Uranium Phase-1 Project was commissioned with 3000 tonnes capacity on 20 April 2012.
+The hydro-metallurgical uranium purification plant which would be constructed in the mine's current lease period, will treat the dolomite based uraniferous which is found in the deposits. On the mode of operation, the Uranium Corporation of India report stated that "in the initial period of operation of mine, ore will be received from decline having particle size of 80% passing through 10 cm screen and will be transported by covered dumpers from the mine site to the ore processing plant and later by covered conveyor". This process was chosen on the basis of the nature of the ore found in the site. BARC has developed a well-integrated flowsheet for the process to treat the low-grade uranium ore extracted from the alkaline host rocks in Tummalapalle.
+## Minerals
+The Bonds Work Index of the Tummalapalle uranium ore sample is 13.6 kWh/tonne and the mineralogical composition is as follows,
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tummalapalle_uranium_mine&oldid=1379535518

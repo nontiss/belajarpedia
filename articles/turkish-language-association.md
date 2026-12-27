@@ -1,0 +1,25 @@
+---
+title: Turkish Language Association
+category: Turkish language
+summary: The Turkish Language Association ( , TDK ) is the regulatory body for the Turkish language, founded on 12 July 1932 by the initiative of Mustafa Kemal Atatürk and headquartered in Ankara, Turkey.
+tags: turkish language, language regulators, mustafa kemal atatürk, turkish, language
+---
+
+The Turkish Language Association ( , TDK ) is the regulatory body for the Turkish language, founded on 12 July 1932 by the initiative of Mustafa Kemal Atatürk and headquartered in Ankara, Turkey. The Institution acts as the official authority on the language, contributes to linguistic research on Turkish and other Turkic languages, and is charged with publishing the official dictionary of the language, Güncel Türkçe Sözlük .
+## Origins
+A Language Council (Turkish: Dil Heyeti ) which was established in March 1926 following approval of a draft bill presented by Education Minister Mustafa Necati in the Turkish parliament. Upon request of Prime Minister İsmet Paşa (İnönü) the Language Council attempted to translate the French dictionary Petit Larousse into Turkish. The council then assigned certain words from the new Turkish dictionary to popular Turkish authors and professors of the Istanbul University, the only Turkish university at that time. The language council was dissolved in July 1931, after the Turkish parliament canceled their funds over the lack of results. Also years after having been tasked to translate the French Larousse, there was no Turkish translation of it.
+The first president of the association was Samih Rıfat, the first secretary general was Ruşen Eşref Ünaydın, the head specialist was Abdülkadir İnan and the head Western languages specialist was Agop Dilaçar.
+The institution's name was changed to Turkish Language Research Institute in 1934, and it became the Turkish Language Institution in 1936.
+## Functions
+The institution heads academic linguistic research in Turkey into the Turkish language and its sister Turkic languages of Central Asia. In the 1930s the Hittite and Sumerian languages were also included in the group of Turkish languages, while the origin of Indo-European and Semitic language was disputed.
+Recently however, the attention of the institution has been turned towards the persistent infiltration of Turkish, like many other languages, with English words, as a result of the globalization process. Since the 1980s, TDK campaigns for the use of Turkish equivalents of these new English loanwords. It also has the task of coining such words from existing Turkish roots if no such equivalents exist, and actively promoting the adoption of these new coinages instead of their English equivalents in the daily lives of the Turkish population. TDK claims it does not coin Turkish equivalent words for foreign words which are already rooted deep down in the language such as "kalem (pencil, pen [from Arabic]), kitap (book [from Arabic]), radyo (radio [from French]), televizyon (television [from French])" but recently borrowed words such as "computer (bilgisayar [lit. information counter]), icetea (buzlu çay [lit. tea with ice]), flash memory (taşınabilir bellek [lit. portable memory])".
+Turkey currently does not have a legal framework to enforce by law the recommendations of TDK in public life (contrary to Académie française in France, for example). As of 2026, no further updates on this proposed bill have been made public.
+Several members of the TDK support the implementation of a pure Turkish for daily use.
+## Publications
+In 1935 it published an Ottoman Turkish/Pure Turkish dictionary to show the improvements of the language reform. It publishes Türkçe Sözlük , the official Turkish dictionary, and Yazım Kılavuzu , the Turkish writing guide, in addition to many other specialized dictionaries, linguistics books and several periodicals.
+The institution, in addition to maintaining Güncel Türkçe Sözlük has published more than 850 linguistics related books, mainly consisting of studies on Turkic languages, specialized dictionaries, philological books, and works of literature.
+TDK also publishes Türk Dili , a journal on Turkish literature, since 1951, Belleten , the annual journal on Turkic languages, since 1953, and Türk Dünyası , another periodical published twice a year on Turkish language and literature since 1996.
+## Controversies
+The TDK allegedly changed the definition of the word "çapulcu" (plunderer) to "the one who acts deviant against the order, the one who ruins the order", after Recep Tayyip Erdoğan used the word against demonstrators in the Gezi Park protests, this has caused controversy. The change has been criticized stating that the TDK was unsuccessful in finding the relationship between the word and its root "çapul" (plunder) along with other synonyms such as "plaçkacı" and "yağmacı", both meaning "looter". TDK rejected the claims that the word had been changed.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Turkish_Language_Association&oldid=1383514335
