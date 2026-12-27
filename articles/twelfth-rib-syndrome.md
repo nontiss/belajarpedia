@@ -1,0 +1,19 @@
+---
+title: Twelfth rib syndrome
+category: Syndromes with musculoskeletal abnormalities
+summary: Twelfth rib syndrome , also known as rib tip syndrome , is a painful condition that occurs as a result of highly mobile floating ribs.
+tags: syndromes with musculoskeletal abnormalities, twelfth, syndrome
+---
+
+Twelfth rib syndrome , also known as rib tip syndrome , is a painful condition that occurs as a result of highly mobile floating ribs. It commonly presents as pain that may be felt in the lower back or lower abdominal region as a result of the 11th or 12th mobile rib irritating the surrounding tissues and nervous systems. Diagnosis is often made by a physical examination after other conditions are ruled out. The condition is often labelled as slipping rib syndrome due to the unclear definitions of the conditions, with twelfth rib syndrome sometimes being referred to as a subtype of slipping rib syndrome.
+## Presentation
+The presentation of twelfth rib syndrome varies between individuals. The predominant symptom experienced by individuals with this condition is abdominal, back, groin, loin, or flank pain, and pain that is typically localized to the 11th and 12th rib tips. The length of symptomatology of the condition can last weeks or years.
+## Pathogenesis
+The exact cause of the condition is not understood, however the pathogenesis of the condition is likely to involve hypermobility of the floating ribs. These hypermobile 11th and 12th ribs subsequently result in irritation of the intercostal nerves, leading to neuropathic pain.
+There is an extensive number of muscle groups that surround the floating ribs such as the external oblique, quadratus lumborum, latissimus dorsi, levator costarum, external intercostals, serratus posterior inferior, lumbocostal ligament, iliocostalis, longissimus thoracis, and the costodiaphragmatic pleural recess. A hypermobile floating rib can cause irritation to these muscles, which as a result can cause variation in the location and intensity of pain felt with twelfth rib syndrome. Irritation of the lower intercostal nerves and surrounding tissues can cause neuropathic pain that may travel or radiate to other parts of the body,
+Twelfth rib syndrome is similar to slipping rib syndrome, to which some researchers consider twelfth rib to be a subtype of slipping rib syndrome. The two are commonly confused as a result of unclear definitions of the ribs involved with slipping rib syndrome, however they have different presentation and diagnostic criteria. whereas twelfth rib syndrome predominantly affects the lower abdomen, groin, and back. Diagnosis of slipping rib syndrome is also clinical, however utilizes the hooking maneuver, which twelfth rib syndrome does not.
+## Treatment
+The first line of method to treat twelfth rib syndrome is conservative measures. Usually individuals will be advised to reduce their physical activity or movements that exacerbate their symptoms. Individuals will be suggested to use ice packs, heat packs, analgesic medications or nonsteroidal anti-inflammatory drugs to manage the pain. Other conservative therapeutic measures such as physiotherapy, ultrasound therapy, transcutaneous electrical nerve stimulation (TENS), or cryotherapy may be used. In some cases intermittent relief is reported from chiropractic manipulations and electric stimulation.
+If conservative measures do not provide relief, intercostal or costovertebral nerve blocks may be used. Repeated injections may be necessary as these injections may not provide long-term relief. Surgical management is a permanent solution for cases in which do not resolve with repeated nerve blocks. Surgical excision or resection of the affected rib provides immediate relief of symptoms without recurrence.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Twelfth_rib_syndrome&oldid=1314916154

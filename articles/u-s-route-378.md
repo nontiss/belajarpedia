@@ -1,0 +1,20 @@
+---
+title: U.S. Route 378
+category: United States Numbered Highway System
+summary: U.S. Route 378 ( US 378 ) is a spur of US 78 in the U.S. states of Georgia and South Carolina. The U.S.
+tags: united states numbered highway system, u.s. highways in south carolina, u.s. highways in georgia (u.s. state), route
+---
+
+U.S. Route 378 ( US 378 ) is a spur of US 78 in the U.S. states of Georgia and South Carolina. The U.S. Highway runs from US 78, Georgia State Route 10 (SR 10), SR 17, and SR 47 in Washington, Georgia, east to US 501 Business in Conway, South Carolina. US 378 connects the Central Savannah River Area in both states with the Midlands and Pee Dee regions of South Carolina. The U.S. Highway's western portion, which connects Washington and Lincolnton in Georgia and McCormick, Saluda, and Lexington in South Carolina, is mainly a rural highway. US 378 is a major suburban and urban highway through Lexington and South Carolina's state capital, Columbia. The highway has a lengthy concurrency with US 76 between Columbia and Sumter and serves as a major route between the Midlands and the Myrtle Beach area, between which the highway has a business route through Lake City.
+## Route description
+US 378 has a length of in Georgia and spans in South Carolina. It was the first time this condition was ever encountered in Georgia. It was discovered after personnel from GDOT, Scott Bridge Company, and scientists from the Georgia Institute of Technology conducted a thorough examination of the bridge and supporting structure. In Spring 2014, construction resumed, using a new method in which water cools freshly-poured concrete while it cures. The $36.2 million bridge opened on December 21, 2016.
+## South Carolina Highway 54
+South Carolina Highway 54 ( SC 54 ) was a state highway that was established around 1926 from SC 3 (now US 76 Business) in Sumter east to SC 4 (now US 301) in Turbeville. In 1929, it was extended to the east to end at SC 341 in Lake City. In 1939, SC 54, along with US 52 and SC 341, was extended farther into Lake City. Then, SC 54 was extended to SC 51 in Salem. Between 1943 and 1947, its path just west of the Lynches River was straightened out. In late 1951, it was decommissioned; most of its path was redesignated as part of US 378.
+## Major intersections
+U.S. Route 378 Connector ( US 378 Conn. ) is a connector route that connects US 378 to SC 6. It is an unsigned highway.
+U.S. Route 378 Business ( US 378 Bus. ) was a business route of US 378 that existed in Sumter. It used Broad Street, Liberty Street, and Myrtle Beach Boulevard. It was established in 1958 as a renumbering of mainline US 378 through downtown Sumter.
+## Lake City business loop
+U.S. Route 378 Business ( US 378 Bus. ) is a business route of US 378 through Lake City. The highway travels from US 378 and South Carolina Highway 341 (SC 341) west of the city to US 378 east of the city. US 378 Bus. begins heading east from US 378 (Turbeville Highway) concurrent with SC 341 along two-lane Main Street. The two highways enter the city just east of Lake City Memorial Park. In the center of the city, US 378 Bus. and SC 341 have an intersection with US 52 (Ron McNair Boulevard). One block after their grade crossing of CSX's Charleston Subdivision, the highways diverge. The main highway continues east on Main Street while the business route turns north onto Church Street. US 378 Bus. leaves the city limits at its crossing of Lake Swamp and reaches its eastern terminus at US 378 (Myrtle Beach Highway).
+U.S. Route 378 Truck ( US 378 Truck ) is a truck route of US 378 that partially exists in Conway and Red Hill. It directs truck traffic onto US 501, South Carolina Highway 544 Connector (Red Hill 1) (SC 544 Conn.), US 501 Business (US 501 Bus.), SC 90, Old Reaves Ferry Road, and SC 905. Its entire length is concurrent with US 701 Truck. It is loosely signed, frequently in Conway and Red Hill, and infrequently outside the city limits of both locales.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=U.S._Route_378&oldid=1375209627

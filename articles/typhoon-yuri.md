@@ -1,0 +1,16 @@
+---
+title: Typhoon Yuri
+category: 1991 Pacific typhoon season
+summary: Typhoon Yuri was the most intense tropical cyclone in 1991 in terms of minimum central pressure.
+tags: 1991 pacific typhoon season, pohnpei, typhoons in guam, typhoon
+---
+
+Typhoon Yuri was the most intense tropical cyclone in 1991 in terms of minimum central pressure. The nineteenth typhoon and final super typhoon of the 1991 Pacific typhoon season, Yuri was a tropical disturbance that strengthened into a tropical depression on November 22 in the Philippine Sea. Moving rather slowly at first, the system continued to intensify, and was given the name Yuri . It had become a severe tropical storm about 1,480 kilometers east of Truk Island and took on a west-northwestward track at 22 km/h. Typhoon intensity was attained that night when Yuri was 1,050 km. Yuri turned more to the west on 26 November and reached peak intensity the following morning packing winds of over 220 km/h near its centre. Moving northwestwards at 30 km/h, Yuri passed 140 km to the south-southwest of Guam on the evening of November 27. After recurving November 29, Yuri accelerated northeastwards on November 30 and weakened to a severe tropical storm that night. By the morning of December 1, it had degenerated into a tropical storm about a few hundred kilometers east-northeast of Iwo Jima. Extratropical transition was completed soon afterward, and the storm's remnants persisted until December 3. It is one of the most closely observed storms ever; its eye was studied for research.
+## Meteorological history
+In mid-November, the presence of low-level westerlies in the central Pacific provided suitable atmospheric conditions for tropical cyclogenesis. The rapid development of thunderstorm activity near the Marshall Islands on November 16 prompted the Joint Typhoon Warning Center (JTWC) to monitor the area for signs of development. The disturbance tracked slowly in a counter-clockwise loop over the next few days as it slowly organized, with the JTWC following suit about a day later. Upon becoming classified as a tropical cyclone, the system underwent explosive intensification, reaching tropical storm strength based on the Dvorak technique on November 23. Yuri later reached typhoon intensity at 1200 UTC on November 24 located roughly east of Pohnpei while exhibiting an eye.
+At 0540 UTC on November 25, Yuri passed north of Pohnpei with winds of . The storm also managed to dump 4 inches of rain on the Territory.
+As civil defense and other workers tried to recover from the 24-foot waves and 115 mph winds of Typhoon Yuri, about three-quarters of Guam remained without electricity on November 28. But Guam was spared the full brunt of Yuri. It missed the island by 50 miles. No deaths were reported from the storm.
+Nearly all of Guam (ninety percent of the 133,000 residents) remained without water and electricity on November 29, nearly two days after the powerful tropical cyclone passed Guam. 2,500 of the residents that took shelters were crammed into 12 school shelters on November 28.
+Overall, the storm caused the area $33 million (1991 USD).
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Typhoon_Yuri&oldid=1391152692

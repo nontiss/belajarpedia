@@ -1,0 +1,30 @@
+---
+title: Twelfth Dynasty of Egypt
+category: Twelfth Dynasty of Egypt
+summary: The Twelfth Dynasty of ancient Egypt ( Dynasty XII ) is a series of rulers reigning from c. 1991–1802 BC (c. 190 years), at what is often considered to be the apex of the Middle Kingdom (Dynasties XI–XIV).
+tags: twelfth dynasty of egypt, states and territories established in the 20th century bc, states and territories disestablished in the 19th century bc, twelfth, dynasty
+---
+
+The Twelfth Dynasty of ancient Egypt ( Dynasty XII ) is a series of rulers reigning from c. 1991–1802 BC (c. 190 years), at what is often considered to be the apex of the Middle Kingdom (Dynasties XI–XIV). The dynasty periodically expanded its territory from the Nile Delta and its valley to the south beyond the second cataract and to the east into Canaan.
+The Twelfth Dynasty was marked by relative stability and development. It has a notably well recorded history for the period. Its first pharaoh was Amenemhat I and its final was Sobekneferu.
+## History
+In the view of Egyptologist Frank Yurco:
+The chronology of the Twelfth Dynasty is the most stable of any period before the New Kingdom. The Turin Royal Canon gives 213 years (1991–1778 BC). Manetho stated that it was based in Thebes, but from contemporary records it is clear that the first king of this dynasty, Amenemhat I, moved its capital to a new city named "Amenemhat-itj-tawy" ("Amenemhat the Seizer of the Two Lands"), more simply called, Itjtawy. The location of Itjtawy has not been discovered yet, but it is thought to be near the Fayyum, probably near the royal graveyards at el-Lisht.
+The order of its rulers of the Twelfth Dynasty is well known from several sources: two lists recorded at temples in Abydos and one at Saqqara, as well as lists derived from Manetho's work. A recorded date during the reign of Senusret III can be correlated to the Sothic cycle, consequently, many events during this dynasty frequently can be assigned to a specific year. However, scholars now have expressed skepticism in the usefulness of the referred date, due to the fact that location affects observation of the Sothic cycle.
+Egypt underwent various developments under the Twelfth Dynasty, including the reorganization of the kingdom's administration and agricultural developments in the Fayyum. The Twelfth Dynasty was also responsible for significant expansion of Egyptian borders, with campaigns pushing into Nubia and the Levant.
+The Twelfth Dynasty is often considered the apex of Egypt's Middle Kingdom. The Middle Kingdom spans the Eleventh, Thirteenth, and Fourteenth dynasties, but some scholars only consider the 11th and 12th dynasties to be part of the Middle Kingdom.
+## Rulers
+Known rulers of the Twelfth Dynasty are as follows:
+## Amenemhat I
+This dynasty was founded by Amenemhat I, who may have been vizier to the last king of Dynasty XI, Mentuhotep IV. His armies campaigned south as far as the Second Cataract of the Nile and into southern Canaan. As a part of his militaristic expansion of Egypt, Amenemhat I ordered the construction of multiple military forts in Nubia. He also reestablished diplomatic relations with the Canaanite state of Byblos and Hellenic rulers in the Aegean Sea. He was the father of Senusret I.
+## Senusret I
+For the first ten years of his reign, Senusret I possibly ruled as a coregent alongside his father, Amenemhat I. He continued his fathers campaigns into Nubia, expanding Egyptian control to the Third Cataract of the Nile. He also sent an expedition into the Levant. Senusret III's military career contributed to his prestige during the New Kingdom, as he was regarded as a warrior king and even revered as a god in Nubia. Upon his death, she became the heir to the throne because her older sister, Neferuptah, who would have been the next in line to rule, died at an early age. Sobekneferu was the last king of the twelfth dynasty. There is no record of her having an heir. She also had a relatively short nearly four-year reign and the next dynasty began with a shift in succession, possibly to unrelated heirs of Amenemhat IV.
+## Ancient Egyptian literature refined
+Several famous works of Egyptian literature originated from the 12th Dynasty. Perhaps the best known work from this period is The Story of Sinuhe , of which papyrus copies dating as late as the New Kingdom have been recovered.
+Some of the existing literature pertaining to the 12th Dynasty are propagandistic in nature. The Prophecy of Neferti establishes a revisionist account of history that legitimizes Amenemhat I's rule. Written during the reign of Amenemhat I, described a sage's prophecy given to the 4th Dynasty King Snefru that predicted a destructive civil war. It writes that the sage, Neferti, prophesied that a great king named Ameny (Amenemhat I) would lead a united Egypt out of this tumultuous period. the Elephantine Egyptian nome Ta-Seti. Many scholars in recent years have argued that Amenemhat I's mother was of Nubian origin.
+Other known works attributed to the 12th Dynasty include:
+- Dispute Between a Man and his Ba
+## Comparison of regnal lists
+The Twelfth Dynasty is well-recorded across Egyptian king lists, which are in broad agreement on the order of the kings in this dynasty. The surviving Karnak, Abydos and Saqqara king lists, all from the New Kingdom of Egypt, provide a list of kings of this dynasty, though the Abydos list omits Sobekneferu. The Turin King List originally provided individual reign lengths, but is now in a fragmentary state and some information is lost, though the summation of years for this dynasty still survives. Manetho's now-lost work Aegyptiaca also provided individual reign lengths, however later Epitomes of the work were misunderstood by various writers who conflated multiple kings into a single figure, failed to understand the number of kings in this dynasty and also placed Amenemhat I separately from the rest of the dynasty.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Twelfth_Dynasty_of_Egypt&oldid=1391272587

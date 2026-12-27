@@ -1,0 +1,29 @@
+---
+title: Type IV collagen
+category: Collagens
+summary: Collagen IV ( ColIV , Col4 ) is a type of collagen found primarily in the basal lamina. The collagen IV C4 domain at the C-terminus is not removed in post-translational processing, and the fibers link head-to-head, rather than in parallel.
+tags: collagens, collagen
+---
+
+Collagen IV ( ColIV , Col4 ) is a type of collagen found primarily in the basal lamina. The collagen IV C4 domain at the C-terminus is not removed in post-translational processing, and the fibers link head-to-head, rather than in parallel. Also, collagen IV lacks the regular glycine in every third residue necessary for the tight, collagen helix. This makes the overall arrangement more sloppy with kinks. These two features cause the collagen to form in a sheet, the form of the basal lamina.
+Collagen IV is the more common usage, as opposed to the older terminology of "type-IV collagen". Collagen IV exists in all metazoan phyla, to whom it served as an evolutionary stepping stone to multicellularity.
+There are six human genes associated with it: COL4A1 , COL4A2 , COL4A3 , COL4A4 , COL4A5 , and COL4A6 .
+## Function
+Type IV collagen is a type of collagen that is responsible for providing a scaffold for stability and assembly. It is also predominantly found in extracellular basement membranes. It aids in cell adhesion, migration, survival, expansion, and differentiation.
+## Synthesis
+To begin, this type of collagen is synthesized by the assembly of a specific trimer, when the three NC1 domains initiate molecular interactions between the three α-chains. Protomer trimerization then proceeds from the carboxy terminus to yield the fully assembled protomer. The next step in assembly is collagen IV dimerization. Two collagen IV protomers associate through the carboxy-terminal NC1 trimer to form the NC1 hexamer. These interactions form the core of the type IV collagen scaffold. The scaffold evolves into a collagen IV superstructure by "end-to-end" and lateral connections between collagen IV protomers. The collagen molecule is then formed. Lastly, the type IV collagen molecules bind together to form a complex protein network. However, when looking specifically at type IV collagen, it is mostly synthesized extracellularly.
+## Structure
+The C4 Domain at the C-terminus is not removed in the post-translational process, and as a result, the structure of the fibers are linked in a "head-to-head" format instead of in a parallel fashion. Despite their differences in commonality, they are both strongly altered during aging or cancer progression.
+## Clinical significance
+Depending on genetic and nongenetic factors including alterations in gene expression, splice variations, post-translational modifications, and the chain-specific assembly of particular α-chains, different organs can be affected during their development and in the adult life span.
+## HANAC syndrome
+Mutations in COL4A1 exons 24 and 25 are associated with HANAC (autosomal dominant hereditary angiopathy with nephropathy, aneurysms, and muscle cramps). It has also been confirmed that mutations in the COL4A1 gene occur in some patients with porencephaly and schizencephaly.
+## Congenital cataract
+In humans, a novel mutation of the COL4A1 gene coding for collagen type IV was found to be associated with autosomal dominant congenital cataract in a Chinese family. This mutation was not found in unaffected family members or in 200 unrelated controls. In this study, sequence analysis confirmed that the Gly782 amino acid residue was highly conserved. This report of a new mutation in the COL4A1 gene is the first report of a non-syndromic autosomal dominant congenital cataract that highlights an important role for collagen type IV in the physiological and optical properties of the lens.
+Over the past decade, studies have repeatedly found single-nucleotide polymorphisms located in the collagen (COL) 4A1 and COL4A2 genes to be associated with cardiovascular disease, and the 13q34 locus harboring these genes is one of the 160 genome-wide significant risk loci for coronary artery disease. COL4A1 and COL4A2 encode the α1- and α2-chains of collagen type IV. This is a major component of basement membranes in various tissues including arteries. There are clinical reports linking 13q34 to coronary artery disease, atherosclerosis, and artery stiffening from experimental studies based on vascular cells and tissue. Altogether, it was concluded that the pathogenesis of coronary artery disease may be regulated by COL4A1 and COL4A2 genes.
+## Collagen hybridizing peptides
+Collagen, the major structural component of nearly all mammalian tissues, undergoes extensive proteolytic remodeling during developmental states and a variety of life-threatening diseases such as cancer, myocardial infarction, and fibrosis. While degraded collagen could be an important marker of tissue damage, it is difficult to detect and target using conventional tools. As a result, a collagen hybridizing peptide is specifically hybridized to the degraded, unfolded collagen chains, can be used to image degraded collagen and inform tissue remodeling activity in various tissues.
+Labeled with 5-carboxyfluorescein and biotin, the collagen hybridizing peptide can enable direct localization and quantification of collagen degradation in isolated tissues within pathologic states ranging from osteoarthritis and myocardial infarction, to glomerulonephritis and pulmonary fibrosis, as well as in normal tissues during developmental programs associated with embryonic bone formation and skin aging.
+Increased glomerular and mesangial deposition of collagen IV occurs in diabetic nephropathy and increased urinary levels are associated with the extent of renal injury.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Type_IV_collagen&oldid=1385855290

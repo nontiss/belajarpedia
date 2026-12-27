@@ -1,0 +1,33 @@
+---
+title: Two of Us (Beatles song)
+category: 1970 songs
+summary: " Two of Us " is a song by the English rock band the Beatles from their 1970 album, Let It Be . Paul McCartney wrote the song as "On Our Way Home" inspired by his adventures with Linda Eastman, his then girlfriend.
+tags: 1970 songs, the beatles songs, english folk songs, beatles
+---
+
+" Two of Us " is a song by the English rock band the Beatles from their 1970 album, Let It Be . Paul McCartney wrote the song as "On Our Way Home" inspired by his adventures with Linda Eastman, his then girlfriend. Described as an acoustic ballad with influences of folk, "Two of Us" originally had an electric guitar composition, but it was suggested the band use acoustic guitars instead.
+The Beatles rehearsed "Two of Us" multiple times on 24, 25, and 31 January 1969, during sessions for Let It Be . The band completed the track on 31 January at Apple Studio in London on the same day they recorded "The Long and Winding Road" and "Let It Be". Footage of Lennon and McCartney performing "Two of Us" was included in the Let It Be documentary film. When mixing it for release on Let It Be , producer Phil Spector added a line of dialogue, before the start of the song, spoken by Lennon during one of the recording sessions.
+"Two of Us" was released as part of Let It Be through Apple Records on 8 May 1970, a month after McCartney announced his depature from the Beatles. Many critics praised the reflection of Lennon and McCartney's relationship in the song, with others highlighting its composition and musical structure. An alternate take of the song appeared on the 1996 compilation album Anthology 3 , and an alternative mix appeared on the remix album Let It Be... Naked in 2003. The fourth take of "Two of Us" was included on Let It Be s 50th anniversary edition in 2021. The song's title was used for the 2000 television film Two of Us , where the plot follows a fictional interaction between Lennon and McCartney. "Two of Us" was also featured in the 2001 drama film I Am Sam and the 2026 science fiction film Project Hail Mary . McCartney featured the song in the setlist of his 2010–11 Up and Coming Tour, and it was included on the 2005 DVD Paul McCartney in Red Square . "Two of Us" has been covered by several artists, including Aimee Mann and Michael Penn, Neil and Liam Finn, Laibach, and Guster.
+## Background and inspiration
+Paul McCartney wrote "Two of Us" under the title of "On Our Way Home". It was inspired by his travel adventures with his then girlfriend, Linda Eastman, whom he married in March 1969. He describes the song's origins: "I had my guitar with me and I wrote it out on the road, and then maybe finished some of the verses at home later". He also mentions that a photograph was taken by Linda of him developing "Two of Us", showing McCartney in his Aston Martin in 1968. At the time, the Beatles were constructing Get Back , which would later become Let It Be . It was set to be a one-hour television programme, with footage directed by Michael Lindsay-Hogg. The project, in part, revitalized the band's desire to return to live performances for the first time since their 1966 North American tour. While working on the project, the Beatles grew further apart and tensions rose within the group. In an interview with Playboy in 1980, John Lennon attempted to claim songwriting credits for "Two of Us", stating that he wrote it, without giving McCartney any recognition.
+Linda recalled: "We just pulled off in a wood somewhere and parked the car. I went off walking while Paul sat in the car and started writing". While McCartney wrote "Two of Us", it is credited to the Lennon–McCartney songwriting partnership. In music critic Tim Riley's view, the song is solely a McCartney song despite the fact that he and Lennon both perform on it. McCartney said "Two of Us" was about "doing nothing" and "trying to get lost". His original handwritten lyrics show the song title as "Two of Us (On Our Way Home)". The song was still under the title of "On Our Way Home" during the rehearsal sessions, but by the time that Let It Be had been presented to the Beatles for their approval, it was listed as "Two of Us".
+## Composition
+## Music
+"Two of Us" has been described by journalists Jean-Michel Guesdon and Philippe Margotin as a "gentle acoustic ballad" incorporating styles of folk; Riley and Matt Mitchell of Paste similarly labelled it as folk rock.
+## Release
+Apple Records released "Two of Us" as part of Let It Be on 8 May 1970. It was sequenced as the opening track, before "Dig a Pony". The release of Let It Be followed a month after McCartney's announcement that he had left the Beatles, which resulted in the group's break-up. The Let It Be documentary film, which included the footage of Lennon and McCartney performing "Two of Us", had its premiere in New York City on 13 May.
+An alternate take of the song was released on Anthology 3 , and an alternative mix of "Two of Us" appeared on the remix album Let It Be... Naked (2003). The 2021 deluxe reissue of Let It Be featured take four of "Two of Us", coupled with a speech dubbed "Morning Camera". The song's title was used for the 2000 television film Two of Us ,
+## Cover versions
+American singer-songwriters Aimee Mann and Michael Penn recorded a cover of "Two of Us" for inclusion on the I Am Sam soundtrack. Paste s Josh Jackson deemed it the eighth-greatest Beatles cover, writing that Mann and Penn "give [the] song so much joy". Writing for Exclaim! , Daniel Sylvester highlighted the duo's relationship on the song. New Zealand musicians Neil and Liam Finn performed a cover of the song for the Europe, Japan, and Korea releases of the film.
+Slovenian group Laibach did a version of "Two of Us" in 1988 for their Let It Be tribute album. Bill Pearis of BrooklynVegan classified it as "operatic", writing that it "turns McCartney's sweet original into a ride worthy of valkyries". American alternative rock band Guster released a rendition of "Two of Us" on their 2007 extended play Satellite EP , and American musician Kenny Loggins included a cover of the song on his 14th studio album All Join In (2009). Other artists who have covered "Two of Us" include Yarbrough and Peoples, Jack Johnson, Matt Costa, and Boney M.
+## Personnel
+According to Ian MacDonald, except where noted:
+- Paul McCartney vocal, acoustic guitar
+- John Lennon vocal, acoustic guitar, whistling
+- George Harrison lead guitar, bass
+- Ringo Starr drums
+## Citations
+## Books and academic sources
+## Magazines and websites
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Two_of_Us_%28Beatles_song%29&oldid=1393430317

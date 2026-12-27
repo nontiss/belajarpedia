@@ -1,0 +1,27 @@
+---
+title: Tyree Scott Freedom School
+category: Schools in Washington (state)
+summary: The Tyree Scott Freedom School (Freedom School) is an educational program in Seattle, Washington, with a curriculum on social justice issues and anti-racist community organizing in Seattle.
+tags: schools in washington (state), schools in seattle, 2001 establishments in washington (state), tyree, scott
+---
+
+The Tyree Scott Freedom School (Freedom School) is an educational program in Seattle, Washington, with a curriculum on social justice issues and anti-racist community organizing in Seattle. The project also holds a monthly gathering of anti-racist educators, whose goal is to end institutional racism in the education system.
+## Purpose
+The South Seattle Emerald said the school "focuses on community organizing, learning a deeper analysis about racism and systems of oppression, and undoing racism in our society." The school's training method, "power analysis," demonstrates how institutions affect people of color. Its purpose is raising students' consciousness of social justice issues, to create young anti-racist community organizers, according to Dustin Washington, Community Justice Program Director (AFSC).
+Most Tyree Scott Freedom School students are enrolled in the Seattle Public School District, which is the largest public school system in Washington State, having 45,572 students enrolled for the 2008–2009 school year. Of those students 43.0% are White and 57.0% are non-white. 35.8% of students do not live with both parents, 39.2% are eligible for free or reduced-lunch, 23.7% of students are Limited English and Equal English, and 14% of all students received special education services. These numbers are based on enrollment in 12 regular high schools, 10 middle schools, 9 K-8 schools, 58 elementary schools and 15 self-contained alternative schools including special education programs.
+## History
+## American Friends Service Committee
+Freedom Schools were started in multiple states in the Civil Rights era, based on Charles Cobb's proposal for a nation-wide network of Freedom Schools in 1963. In 1964, activists had started 30 freedom schools in Mississippi highlighting racial inequalities in the state's educational system.
+In the late 1990s, due to the efforts of the People's Institute in Seattle, the City of Seattle Undoing Institutional Racism Group, and their allies, there was renewed interest in challenging racial disparities within the education system. In 2001, the staff the American Friends Service Committee (AFSC) along with The People's Institute of Survival and Beyond, established the Seattle Freedom School.
+Two local groups which emerged were Youth Undoing Institutional Racism (YUIR), workshop's activist arm,
+## Seattle Freedom School, 2001–2003
+These early efforts built momentum, and AFSC launched the first Seattle Freedom School in 2001.
+Dustin Washington and Katie Wepplo, Program Assistant (AFSC), served as the primary organizers.
+The 2001 Seattle Freedom School was a five-day organizing workshop which taught about 20 youth and young adults about racism, sexism, homophobia, and social justice.
+## Tyree Scott Freedom School, 2003–present
+In 2003, Freedom School was named in honor of the community organizer Tyree Scott, who died that year. For five decades Scott worked as a community organizer in Seattle, fighting discriminatory hiring practices, breaking through racial barriers in the trade unions, starting worker-to-worker programs which linked the struggle of American workers to workers overseas, and co-founding the Northwest Labor and Employment Law Office (LELO). In 1970 the American Friends Service Committee gave Tyree Scott financial support to start a new community-based organization that organized workers of color to fight discrimination in the unions and in the construction trades, called the United Construction Workers Association.
+The school's lead organizer Senait Brown said, "We’re not here to teach kids what to think, but how to think... Most education doesn't provide kids with a racial or structural analysis of the world they’re living in, so they just accept what they’re told." Seattle Post-Intelligencer reported, "At the core of the institute training is a method called 'power analysis,' an examination of how institutional structures such as schools, housing and the prison system affect people of color."
+Curriculum also incorporates understandings of internalized racial oppression developed by the People's Institute, based on Joy Leary's research on post-traumatic slavery, and Edwin Nichols' model for understanding cultural racism. Curriculum is based around the Undoing Racism principles of the People's Institute including learning from history, sharing culture, developing leadership, maintaining accountability, networking, understanding power and gate keeping, and undoing internalized racial oppression. Participants analyze why people are poor; develop power analyses; define racism; learn principles of organizing; learn African American, Native American, Latino and Asian history; and discuss intersections of racism with sexism and heterosexism (homophobia).
+Freedom School students participate in various field trips, such as a historical tour of Seattle's Central District, the Wing Luke Museum, El Centro de la Raza, and the Tulalip reservation.t.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tyree_Scott_Freedom_School&oldid=1359751767

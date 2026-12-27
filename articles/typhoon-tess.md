@@ -1,0 +1,16 @@
+---
+title: Typhoon Tess
+category: 1953 Pacific typhoon season
+summary: Typhoon Tess , known in Japan as Typhoon No. 13, was a typhoon that caused great damage to Japan (especially the Kinki region) in September 1953 while Japan was still in the middle of post-war recovery.
+tags: 1953 pacific typhoon season, typhoons in japan, 1953 in japan, typhoon
+---
+
+Typhoon Tess , known in Japan as Typhoon No. 13, was a typhoon that caused great damage to Japan (especially the Kinki region) in September 1953 while Japan was still in the middle of post-war recovery. A depression formed in the Caroline Islands, moving northwest over the following days, the storm then rapidly enlarged, becoming a category-5 equivalent typhoon. Tess then crossed the Shima peninsula and made landfall over Japan. The storm then weakened and dissipated over September 29.
+393 people were killed because of Tess, with 85 people missing. After the storm, a total of 86,398 houses were destroyed, 318,657 hectares of agricultural fields were damaged, and there were 5,582 damaged ships.
+## Meteorological history
+On September 16, a weak tropical cyclone formed in the eastern Caroline Islands. The cyclone moved northwest over the following days, with no wind increase. In September 19, the typhoon relatively enlarged, with a speed of . It remained relatively weak until around the September 21, but on the 22nd it strengthened rapidly, with a wind speed of recorded in the US. This pressure drop corresponds to the largest of Pacific typhoons since 1951. Over the following days, Tess weakened, moving northeast. In response to the typhoon, the United States set up shelter to help Japan recover from the typhoon, killing one American. Americans also reported at the United States Air Force Base in Itami, experiencing strong winds and high floods. The Contra Costa Times called the storm was a "furious, drunken woman in the lobby of a hotel". In a city near Osaka, one-third of the city was flooded. Eventually, soldiers were told to be evacuated. In addition, the Yodo River overflowed, flooding 5,000 homes, from which most of them were flooded up to the second floor.
+The storm broke all telephone lines from the areas of Tokyo, Osaka, Kobe, and Kyoto. 281 bridges were washed out and 21 railroads were dismantled. The number of people killed by Tess was 393, while 85 were missing. When the storm hit Kyoto, the storm deeply affected agricultural farming in the region. Ending with 55.6 million Japanese Yen (1953) (US$386,000).
+## Aftermath
+In the Osaka-Kobe Industrial Area, police personnel and volunteers helped rescue people, with construction gangs quickly building construction dikes to help lower floods. Military personnel were advised to take shelter because of the storm. Telephone lines were eventually fixed as workers worked daily. The storm was considered as the worst storm since the 1934 Muroto typhoon, which caused 2,702 fatalities. The history of Japan's modern typhoon-induced coastal disaster prevention works began with Typhoon Tess and led to the enactment of the Coast Act in 1956.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Typhoon_Tess&oldid=1391154500

@@ -1,0 +1,21 @@
+---
+title: UKIP: The First 100 Days
+category: 2015 television specials
+summary: UKIP: The First 100 Days is a 2015 mockumentary which was broadcast on Channel 4 in the United Kingdom on 16 February 2015, a few months before the May 2015 general election.
+tags: 2015 television specials, british mockumentary films, channel 4 original programming, first
+---
+
+UKIP: The First 100 Days is a 2015 mockumentary which was broadcast on Channel 4 in the United Kingdom on 16 February 2015, a few months before the May 2015 general election. It tells the fictional story of how the country would be run if the UK Independence Party (UKIP), a Eurosceptic party, were to win the election and leader Nigel Farage becoming Prime Minister. The programme is filmed in the style of a Fly on the wall documentary that follows UKIP's fictional first female Asian MP as she struggles with the party's stance on immigration amid mounting public discontent with its hardline policies. The role of Deepa Kaur, who is elected to serve as MP for the Romford constituency, is played by Priyanga Burford.
+Details of the programme with the working title 100 Days of UKIP were announced in October 2014. Within a day of the programme airing, over 1,000 complaints were lodged with Ofcom and Channel 4, reaching to over 5,000 complaints in a week to Ofcom and a further thousand to Channel 4, prompting the broadcasting regulator to open an investigation. In February 2015, The Guardian reported that a "significant number" of the complaints had been sent as part of a campaign orchestrated by the far-right group Britain First, in which supporters were asked to sign a templated email. Most of the complaints were allegations of electoral bias which Channel 4 deny. Critical reception of the mockumentary was negative, with reviewers finding the plot unrealistic.
+## Production
+The programme was made by Raw TV, who the previous year had made another documentary-type drama called Blackout about an imagined sabotage of Britain's electricity. The programme was broadcast by Channel 4 in the 9pm slot, and was sponsored by Japanese motor company Lexus.
+## Plot
+Deepa Kaur is a British Sikh who has been elected for Romford as a UKIP MP, and her party win a slight majority to govern the country.
+Kaur's brother loses his job at a factory when Britain leaves the European Union. Unrest begins on the street between those opposing and supporting the new government,
+Ben Lawrence of The Daily Telegraph gave the programme two stars out of five. He noted a "metropolitan snideness" in its premise which marred the show, and wrote that it made one fatal error. The white working class, the disenfranchised section of society that Farage has courted, were reduced to an unruly, stereotyped mob, an army of bald-headed, beer-swilling thugs. A braver, more thoughtful piece would have put a "white van man" type at the heart of the drama: challenged his prejudices, certainly, but also given him a voice.
+Alex Hardy writing in The Times also awarded the mockumentary two stars out of five. He commended the point the drama was trying to make: "that Farage and co are hoisting themselves by their own petard" and praised some of the effects splicing real life footage with fictional scenes, but concluded that "ultimately everything was laid on so thick that it felt not only over-manipulative but also incredibly mawkish, especially in the closing twists."
+In The Spectator , Sebastian Payne praised Burford's acting as Kaur, but found the plot unrealistic: "The main action sequences — riots and protests, backed by Unite and the Socialist Worker — jarred with the idea that Ukip had just been elected in a landslide. Why would swathes of the nation take to the streets after putting the people's army in No.10?". He also criticised the use of the flag of Israel in stock footage portraying a far-right group.
+## Complaints
+Channel 4 aired the mockudrama on 16 February 2015. Before airing, it had already received "nearly 20" complaints to Ofcom. However, after a thorough investigation Ofcom ruled that there was no breach of the broadcasting code.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=UKIP%3A_The_First_100_Days&oldid=1370360747

@@ -1,0 +1,26 @@
+---
+title: Type (designation)
+category: Encodings
+summary: The word " type " followed by a number or letter is a common way to name a device or product in a production series, similar in meaning to "mark".
+tags: encodings, military science, technical terminology, designation
+---
+
+The word " type " followed by a number or letter is a common way to name a device or product in a production series, similar in meaning to "mark". "Type" (or similar translations) was used extensively by the Japanese and Chinese institutions (notably their militaries) beginning in the 1920s, and is still in use in both nations. The United Kingdom uses a type number system for much of their military equipment. Many other nations use the word "type" to designate products in a series.
+## Japan
+The Imperial Japanese Navy (IJN) and Army (IJA) began using Type-Number Systems in the early 1920s, to designate armaments accepted for production, and Type-Letter Systems for classes of armament.
+The most common kanji character used to designate a "type" was , but it was also often translated to class to follow Western naming conventions. For instance, the destroyer Fubuki was described as a , but also a (in roman numeral) and a .
+The "letter" system mostly added standardized kanji for clarification, usually translated as follows: , , , . For example, the destroyers were designated as .
+The kanji character was often used to designate products in a series. The English language translation of shiki has been variously given as "model" or "type". Example, the . Some manuals and texts have translated shiki as both "model" and "type" within the same publication, confusing the matter. World War II-era military dictionaries do not give shiki as the Japanese word for "model"—instead, the kanji character kata is given. is also translated as "form", "type", "pattern", "mark", or "model".
+In 1929, the government of Japan adopted a new system based on the Japanese imperial year.
+The kanji was also often used to designate an improved type/version/model, eventually followed by an additional number when multiple remodels were introduced, closer to the "mark" system. For instance, the Kawanishi N1K1-J was known as the , with the later N1K2-J being the , and further remodels adding a number (N1K3-J , N1K3-A , ...).
+The IJA began using the Type designation system in 1927, for all weapons, vehicles, military equipment, subassemblies, and subsystems such as engines and gun mounts. In 1940, instead of resetting to zero, the IJA assigned "Type 100" to equipment put into production that year. In 1941, the IJA reset to "Type 1". Unlike the IJN, the IJA continued to use the system through 1945 with the production of the Kawasaki Ki-100 Army Type 5 Fighter.
+Finally, some more unique pieces of hardware used custom designation, such as the various , or more descriptive types, such as the also known as the .
+After 1945, Japan's military changed to a numbering system based on the Japanese fiscal year, which begins on April 1 in the same manner as the British fiscal year. As an example, "Type 63" was the designation for equipment such as the Type 63 AT mine accepted in 1963.
+## People's Republic of China
+Chinese weapons and military vehicles are often, but not always, designated according to the Gregorian calendar, the one used by most nations. Two digits are used to designate the year. The two digits appear first, followed by the character shi , meaning "type". As examples, in 1956, the Type 56 assault rifle was put into production, and the Type 64 pistol was designed and approved in 1964.
+## Republic of China (Taiwan)
+The Republic of China military uses a type designation system for domestically produced small arms, light weapons, and gun based artillery. The designation of the weapon, instead of using the literal word "type", is marked with a "T" with a subsequent number corresponding to the Republic of China year (民國; Minguo ) the design was finalized or had its prototype completed. As an example, the domestic Type 65 assault rifle (65式步槍) is designated T65 and had its design finalized in 1976 ( Minguo year 65). The T75 squad automatic weapon, based on the FN Minimi, had its prototype completed in 1986 ( Minguo year 75) and designated as such; but was continuously improved and until the design was finalized in 1992. For weapons that are copied or produced under license, the Minguo year of which it is ready for production is used; as in the case of the T57, a copy of the M14 rifle and the Type 24 Zhongzheng Rifle, a copy of the Mauser Standardmodell during the Second Sino Japanese War
+## United Kingdom
+The Royal Navy uses a type number system where blocks of numbers are reserved for specific purposes. For instance, the block 900–999 was given to naval radar sets beginning in 1945 and continuing for roughly 20 years. Numbers are not always sequential, as the Type 992 target indication radar was developed long before the Type 967 target designation radar. When a reserved block has been fully utilized, another is assigned.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Type_%28designation%29&oldid=1377782997

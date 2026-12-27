@@ -1,0 +1,55 @@
+---
+title: Two-dimensional flow
+category: Flow regimes
+summary: In fluid mechanics, a two-dimensional flow is a form of fluid flow where the flow velocity at every point is parallel to a fixed plane. The velocity at any point on a given normal to that fixed plane should be constant.
+tags: flow regimes, dimensional
+---
+
+In fluid mechanics, a two-dimensional flow is a form of fluid flow where the flow velocity at every point is parallel to a fixed plane. The velocity at any point on a given normal to that fixed plane should be constant.
+## Flow velocity in two dimensional flows
+## Flow velocity in Cartesian co-ordinates
+Considering a two dimensional flow in the plane, the flow velocity at any point at time can be expressed as –
+## Velocity in cylindrical co-ordinates
+Considering a two dimensional flow in the plane, the flow velocity at a point at a time can be expressed as –
+## Vorticity in two dimensional flows
+## Vorticity in Cartesian co-ordinates
+Vorticity in two dimensional flows in the plane can be expressed as –
+## Vorticity in cylindrical co-ordinates
+Vorticity in two dimensional flows in the plane can be expressed as –
+## Two dimensional sources and sinks
+## Line/point source
+A line source is a line from which fluid appears and flows away on planes perpendicular to the line. When we consider 2-D flows on the perpendicular plane, a line source appears as a point source.
+By symmetry, we can assume that the fluid flows radially outward from the source.
+The strength of a source can be given by the volume flow rate that it generates.
+## Line/point sink
+Similar to a line source, a line sink is a line which absorbs fluid flowing towards it, from planes perpendicular to it. When we consider 2-D flows on the perpendicular plane, it appears as a point sink.
+By symmetry, we assume the fluid flows radially inwards towards the sink.
+The strength of a sink is given by the volume flow rate of the fluid it absorbs.
+## Types of two-dimensional flows
+## Uniform source flow
+A radially symmetrical flow field directed outwards from a common point is called a source flow. The central common point is the line source described above. Fluid is supplied at a constant rate from the source. As the fluid flows outward, the area of flow increases. As a result, to satisfy continuity equation, the velocity decreases and the streamlines spread out. The velocity at all points at a given distance from the source is the same.
+The velocity of fluid flow can be given as -
+We can derive the relation between flow rate and velocity of the flow. Consider a cylinder of unit height, coaxial with the source. The rate at which the source emits fluid should be equal to the rate at which fluid flows out of the surface of the cylinder.
+The stream function associated with source flow is –
+The steady flow from a point source is irrotational, and can be derived from velocity potential. The velocity potential is given by –
+## Uniform sink flow
+Sink flow is the opposite of source flow. The streamlines are radial, directed inwards to the line source. As we get closer to the sink, area of flow decreases. In order to satisfy the continuity equation, the streamlines get bunched closer and the velocity increases as we get closer to the source. As with source flow, the velocity at all points equidistant from the sink is equal.
+The velocity of the flow around the sink can be given by –
+The stream function associated with sink flow is –
+The flow around a line sink is irrotational and can be derived from velocity potential. The velocity potential around a sink can be given by –
+## Irrotational vortex
+A vortex is a region where the fluid flows around an imaginary axis.
+For an irrotational vortex, the flow at every point is such that a small particle placed there undergoes pure translation and does not rotate.
+Velocity varies inversely with radius in this case. Velocity will tend to at that is the reason for center being a singular point. The velocity is mathematically expressed as –
+Since the fluid flows around an axis,
+The stream function for irrotational vortices is given by –
+While the velocity potential is expressed as –
+For the closed curve enclosing origin, circulation (line integral of velocity field) and for any other closed curves,
+## Doublet
+A doublet can be thought of as a combination of a source and a sink of equal strengths kept at an infinitesimally small distance apart. Thus the streamlines can be seen to start and end at the same point.
+The strength of a doublet made by a source and sink of strength kept a distance is given by –
+The velocity of fluid flow can be expressed as –
+The equations and the plot are for the limiting condition of
+The concept of a doublet is very similar to that of electric dipoles and magnetic dipoles in electrodynamics.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Two-dimensional_flow&oldid=1392599689

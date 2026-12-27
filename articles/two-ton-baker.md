@@ -1,0 +1,16 @@
+---
+title: Two Ton Baker
+category: 1916 births
+summary: Richard Evans " Two Ton " Baker (May 2, 1916 – May 4, 1975) was an American singer and entertainer who was a prominent Chicago radio and television personality for three decades; the 1940s to the 1960s.
+tags: 1916 births, 1975 deaths, 20th-century american pianists, baker
+---
+
+Richard Evans " Two Ton " Baker (May 2, 1916 – May 4, 1975) was an American singer and entertainer who was a prominent Chicago radio and television personality for three decades; the 1940s to the 1960s. He gained some national exposure in the United States through his recordings for Mercury Records and his Mutual Broadcasting System radio show.
+## Biography
+Richard Evans Baker was born in Chicago on May 2, 1916. He began playing piano at two-and-a-half years of age
+Baker's full-time professional entertaining career began in 1938, playing for night clubs with notable dates at the Chicago Theatre and the Riverside in Milwaukee. Mercury Records and had a double-sided hit in 1947 when "Near You" reached #12, and "I'm a Lonely Little Petunia (In An Onion Patch)" peaked at #21. In total Baker had twenty-five recording sessions with Mercury between 1946 and 1951.
+Baker was part of WGN-TV's grand opening show on April 5, 1948. The next day was WGN's first full day of programming which included Baker's show Wonder House , a puppet program hosted in conjunction with Art Nelson. Wonder House was aired five days a week at 7:30PM. The show was praised for Baker's performances and a well-placed set, but it suffered from poor script writing and microphone placement. Baker gained national radio exposure when The Two Ton Baker Show , originating from WGN, was carried across the Mutual network. Baker was featured on cover of Billboard magazine in February 1949, noting his release "Roll the Patrol Closer to the Curb". That year he was appearing in fifteen 15-minute radio shows each week.
+From 1952 to 1956 he was host of a children's television show for WBKB entitled The Happy Pirates . Pirates featured Baker's entertainment, "Squawky the Parrot", and old theatrical cartoons. From 1957 to 1962 he was the spokesperson for Riverview Amusement Park. Television commercials for Riverview had Two Ton riding one of the Park Rides and him saying, "Laugh your troubles away at Riverview!" These commercials lasted until the Park closed. After that he managed to get a part in Mickey One starring Warren Beatty, which was Baker's only movie role. In 1964 he hosted Corral 26 on WCIU-TV, a Western movie presentation featuring Baker's introductions, guest interviews, singing, and promoting chocolate milk made from Bosco Chocolate Syrup. This show ended in 1966. In 1972 Baker was selected by Duke Ellington to play piano at a symposium honoring Ellington and the history of jazz, as Ellington no longer felt he could play effectively. His recordings on Heartbeat were released as late as 1973. Baker's final employment was at Mangam's Chateau where he was engaged for five nights each week.
+## Style and legacy
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Two_Ton_Baker&oldid=1316185453

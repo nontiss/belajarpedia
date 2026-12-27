@@ -1,0 +1,26 @@
+---
+title: Type 004 aircraft carrier
+category: Aircraft carriers of the People's Liberation Army Navy
+summary: The Type 004 aircraft carrier is an upcoming class of supercarriers for the Chinese People's Liberation Army Navy (PLAN), with the yet-unnamed lead ship of the class under construction at the Dalian Shipyard since 2024.
+tags: aircraft carriers of the people's liberation army navy, nuclear-powered aircraft carriers, proposed ships, aircraft, carrier
+---
+
+The Type 004 aircraft carrier is an upcoming class of supercarriers for the Chinese People's Liberation Army Navy (PLAN), with the yet-unnamed lead ship of the class under construction at the Dalian Shipyard since 2024. It is the fourth ship of the Chinese aircraft carrier programme, and the third to be built entirely in China.
+Like the preceding Type 003 , the Type 004 carriers will be capable of catapult-assisted takeoff but arrested recovery (CATOBAR) operations via the same electromagnetic catapult system jointly developed by the China Shipbuilding Industry Corporation and the Chinese Academy of Engineering. Unlike the conventionally-powered Fujian , the Type 004 will be much larger and also likely to be the first Chinese surface warship to feature nuclear marine propulsion.
+China hoped to complete the lead carrier by the late 2020s. The United States Department of Defense stated in their December 2025 China Military Power Report that the PLAN aimed to build six new carriers by 2035, although it did not specify whether these would be Type 004 carriers.
+## Design
+## Size
+According to analysts, the Type 004 may have a displacement of 110,000–120,000 tons, which would be 10–20% larger than the . If the alleged specifications were true, once completed, the Type 004 aircraft carrier will be the world's largest aircraft carrier ever built.
+In December 2023, Jiangnan Shipyard unveiled plans for KUN-24AP, a 24,000 TEU nuclear-powered container ship designed to use Gen IV molten-salt reactors for propulsion. The PLA Navy is interested in the same technology to power large surface warships as part of China's military-civil fusion strategy.
+## Aviation
+The Type 004 could carry a larger complement of fixed and rotary-wing shipborne aircraft compared to previous Chinese carriers. Her naval air wing is expected to include the J-15T multirole fighter, J-15DT electronic warfare aircraft, J-35 stealth fighter, KJ-600 AEW&C aircraft, Z-20 utility and ASW helicopters, and UCAVs such as the GJ-21.
+## History
+## Construction
+In November 2024, reports were published that China was in the process of building a land-based prototype nuclear reactor for a large surface warship. According to Associated Press, and based on new analysis of satellite imagery and Chinese government documents, this was a clear sign that China was starting to produce its first nuclear-powered aircraft carrier.
+On 13 February 2025, reports and images surfaced that showed construction work on a module consistent with an aircraft carrier being carried out at a shipyard in Dalian, in Liaoning province. The module apparently was a section of the flight deck and was seen in satellite imagery provided by Google Earth in May 2024.
+According to the South China Morning Post, commercial satellite photographs posted on Chinese social media at the end of September 2025 very probably showed new hull sections of the Type 004 aircraft carrier being built at the shipyard in Dalian, Liaoning. The sections were not visible in satellite imagery from August 2025, making a start to the hull of the aircraft carrier in September 2025 convincing.
+Originally, China was planning to build around four Type 004 aircraft carriers, which would give them a total fleet size of seven carriers. However, in December 2025, the US Defense Department revealed that China had revised their plan upwards, planning to produce six Type 004 carriers by 2035, which would give them a total of nine aircraft carriers. This would outnumber the six aircraft carriers currently deployed by the US Pacific Fleet. Internal layouts visible on satellite images also suggested the presence of twin containment spaces consistent with a double nuclear reactor configuration. On 21 August 2026, satellite imagery showed the hull of Type 004 making further progress, with the bow visibly more complete than in May 2026.
+In October 2026 the unfinished hull of Type 004 measured approximately 322 metres from bow to stern and about 46 metres across, according to the Center for Strategic and International Studies (CSIS), which used satellite imagery to ascertain these measurements. Satellite images from 12 November 2026 also showed that sections had been added along both sides of the hull and that further development of the flight deck and bow had taken place; in November 2026 the ship thus had an increasingly recognizable aircraft-carrier profile.
+By December 2026, the bow section of the hull had been finished. The hull of the Type 004 then measured approximately 340 meters from bow to stern, according to satellite imagery. Satellite imagery from 17 December 2026 showed that Type 004 featured four electromagnetic catapults.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Type_004_aircraft_carrier&oldid=1392809787

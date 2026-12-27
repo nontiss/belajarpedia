@@ -1,0 +1,25 @@
+---
+title: Tzachi Hanegbi
+category: 1957 births
+summary: Tzachi Hanegbi ( ; born 26 February 1957) is an Israeli politician and national security expert who served as Israel's National Security Advisor from 2023 to 2025.
+tags: 1957 births, living people, deputy ministers of israel, tzachi, hanegbi
+---
+
+Tzachi Hanegbi ( ; born 26 February 1957) is an Israeli politician and national security expert who served as Israel's National Security Advisor from 2023 to 2025. A member of Likud, Hanegbi previously served as Minister of Agriculture and Rural Development, Minister of Regional Cooperation and Minister of Community Affairs.
+He served as Minister of Justice, Minister of Internal Security, Minister of Intelligence and Nuclear Affairs, and Minister in the Prime Minister's office supervising Israel's intelligence agencies Mossad and Shin Bet. He was also responsible for overseeing Israel's Atomic Energy Agency and served as the minister in charge of Israel's strategic relationship and security dialogue with the United States. He also served as Deputy Minister of Foreign Affairs and as the Chairman of the Knesset Foreign Affairs and Defense Committee and Majority Leader of the Knesset.
+Hanegbi was appointed by Prime Minister Benjamin Netanyahu to serve as acting prime minister of Israel, from 10 to 17 September 2017, while the prime minister traveled abroad.
+He lost his seat in the Knesset in the 2022 Israeli legislative election. In January 2023, Hanegbi was appointed head of the National Security Council. On 21 October 2025, Prime Minister Netanyahu fired Hanegbi, effective immediately, from heading the National Security Council.
+## Biography
+Hanegbi was born in Jerusalem to Geulah Cohen, a prominent member of the 1940s underground group Lehi and later MK for Likud and Tehiya, and Emmanuel Hanegbi, the Operations Officer for the Lehi. After his military service in the paratroopers corps, Hanegbi studied international relations at the Hebrew University of Jerusalem. As president of the Hebrew University Student Union in 1980, he received a six-month suspended sentence for leading an attack on Arab students. Despite this incident, he became president of the National Union of Israeli Students later that year, holding that title until 1982. After his undergraduate studies, he went on to study law, obtaining an LL.B.
+Hanegbi lives in Mevaseret Zion, a town on the outskirts of Jerusalem.
+## Political career
+Hanegbi was on the 37th spot on the Likud list and first elected to the Knesset in the 1988 elections, and headed the Prime Minister's Bureau under Yitzhak Shamir. He retained his seat in the 1992 and 1996 elections, and was initially appointed Minister of Health in Binyamin Netanyahu's government, becoming Minister of Justice in September 1996 and dropping the health portfolio in November that year.
+He lost his ministerial portfolio after Ehud Barak won the 1999 elections, but returned to government when Ariel Sharon won the special election for PM in 2001. Hanegbi was appointed Minister of the Environment in March 2001, adding the Transportation portfolio to his duties later in the year.
+After Likud's convincing win in the 2003 elections, Hanegbi was appointed Minister of Internal Security. In September 2003 he was appointed by Prime Minister Ariel Sharon as minister in the Prime Minister's Office in charge of Israel's intelligence agencies – the Mossad and Shin Bet, and supervised Israel's Atomic Energy Agency.
+When Sharon broke away to form Kadima in November 2005, Hanegbi was appointed interim chairman of Likud. On the following day, Hanegbi announced that he was also switching to Kadima, and resigned from the Knesset on 10 December. However, he reappeared in the Knesset in April 2006 after winning a seat in the 2006 elections. From May 2006 until December 2010 Hanegbi served as the Chairman of the Knesset's Security and Foreign Affairs Committee. Following his decision, Hanegbi was re-elected on the Likud list in the January 2013 elections. In June 2014 he was appointed Deputy Minister of Foreign Affairs.
+On 30 May 2016 Hanegbi was appointed Minister without portfolio in the Fourth Netanyahu Cabinet, dealing with issues concerning defense and foreign affairs.
+On 2 June 2016 Hanegbi denied allegations that he intentionally wrote a report on Operation Protective Edge that cleared the Israeli government of all wrongdoing. He was appointed Acting Minister of Communications in February 2017, a post he held until being replaced by Ayoob Kara in May.
+On 27 December 2022, Netanyahu appointed Hanegbi as head of the National Security Council. Netanyahu fired him on 21 October 2025, reportedly due to disagreements over the Gaza war. His deputy, Gil Reich, immediately replaced him as the council's acting director until the appointment of permanent head of the National Security Council, Shmuel Ben Ezra.
+On 19 October 2026, Hanegbi announced that he was planning to vote for Avigdor Lieberman in the 27 October election.
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Tzachi_Hanegbi&oldid=1390826401

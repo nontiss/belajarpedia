@@ -1,0 +1,32 @@
+---
+title: Two Harbors, Minnesota
+category: Cities in Minnesota
+summary: Two Harbors is a city and the county seat of Lake County, Minnesota, United States, along the shore of Lake Superior. The population was 3,633 at the 2020 census. Minnesota State Highway 61 serves as a main route in Two Harbors.
+tags: cities in minnesota, minnesota populated places on lake superior, county seats in minnesota, harbors, minnesota
+---
+
+Two Harbors is a city and the county seat of Lake County, Minnesota, United States, along the shore of Lake Superior. The population was 3,633 at the 2020 census. Minnesota State Highway 61 serves as a main route in Two Harbors. Gooseberry Falls State Park is to the northeast. The city is home to a cargo shipping port for mined iron ore.
+## History
+In the early years, Two Harbors consisted of two separate communities, Agate Bay and Burlington. The village of Burlington along Burlington Bay was platted in 1856 and first incorporated on May 23, 1857; it had a post office that operated from 1856 until 1862. The first residence constructed in Agate Bay was owned by Thomas Sexton (1854); it was a 14-by-16-foot shack. Early settlers lived in primitive conditions, common for both the area and time. Their homes were made of logs and had dirt floors. Their diet often consisted of homegrown vegetables and animals caught in the area (at that time there were many dense forests, so deer meat was not an abundant food source). The village of Agate Bay was founded as a construction camp when work on the new railroad began in 1883. The village of Two Harbors was platted in 1885 but not incorporated until 1888. Early transportation to the village was by boats under contract with the new Duluth and Iron Range Railroad, and by horse. It took one day to get from Duluth to Two Harbors. By 1886, the D&IR completed the Lake Division connecting Duluth and Two Harbors with passenger service that extended to Ely. Thirty-five logging camps were set up within the vicinity, one of them on Fourth Avenue. On February 26, 1907, the village reincorporated as the City of Two Harbors. The town's history is included in the Lake County Historical Depot Museum.
+## Whiskey Row
+By 1883, the Minnesota Iron Company had purchased all but four acres of Thomas Sexton's land around Agate Bay. Sexton leased his remaining four acres to merchants seeking to capitalize on the 600-man workforce arriving to build the Duluth & Iron Range Railroad. He divided his four acres into 32 lots. As with any frontier town of the day, it was a largely male population. The infamous four-acre plot earned the nickname "Whiskey Row" and was said to exist for the sole purpose of "relieving a man of his pay."
+Contrary to popular myth, Whiskey Row was not destroyed by a fire in 1888. There was a fire, but it occurred before the first load of ore arrived in July, 1884; only seven buildings were damaged. It was reported that the merchants affected were in Duluth the next day purchasing materials to rebuild. Whiskey Row's demise occurred the following year.
+The railroad rapidly expanded its rail and shipping operations and needed all of the shoreline for its new coal handling and storage facility. By 1885, the Minnesota Iron Company convinced Sexton to sell his remaining four acres along Agate Bay. The railroad then evicted the tenants and moved any of the salvageable buildings inland. There are several homes in "east" Two Harbors whose original structures were on Whiskey Row.
+## Railroad
+Had it not been for the discovery of iron ore nearby, Two Harbors would not exist. The Minnesota Iron Company bought of land in order to build their railroad. In Agate Bay (Two Harbors), most of the land was bought from Sexton, who by that time had owned the land for 20 years.
+Various locations were considered for the railroad terminus and shipping port, but Agate Bay was chosen because it was closer to the iron ore site and had a clay bottom bay, while most others were rocky.
+As the track was being developed, the main transportation route was Lake Superior. This proved difficult when heavy loads such as railroad engines nearly sank the scows or tugs that carried them. The contractor John. S. Wolfe was told he would receive a bonus of $50,000 if the railroad was completed by August 1, 1884. Because that was a Friday, and construction workers had strong superstitions about Fridays, it became important that the construction be completed by July 31. On that day, the first iron ore cars left Agate Bay early in the morning, along with a caboose for President Tower to ride in on the return trip. The railway between Duluth and Two Harbors was completed in 1886.
+The North Shore Scenic Railroad operates a six-hour excursion starting in Duluth that has a two-hour break in Two Harbors.
+A 2-6-0 Mogul class steam locomotive with the first style of ore cars and caboose is on display by the historic Duluth and Iron Range depot.
+A 2-8-8-4 Yellowstone class steam locomotive is on display at Two Harbors. It ranks among the largest steam locomotives ever built.
+In the 1970s, as a part of the Minnesotan back-to-the-land movement, lesbian feminists began renting a cabin outside of Two Harbors which they called "Molly’s Cabin". The building served as a local lesbian community hub until 1981, when it burned down due to a propane refrigerator fire.
+## Mayoral recall
+In 2022, incumbent mayor Chris Swanson was recalled; over 86% of voters voted to remove him after a series of controversies. City Council President Ben Redden took over the mayor's duties pending a special election to choose a replacement.
+## Geography
+According to the United States Census Bureau, the city has a total area of , all land.
+## Climate
+Two Harbors is 20 miles northeast of the city of Duluth. It is along Lake Superior, which contributes the two natural harbors for which Two Harbors is named, Burlington Bay and Agate Bay. The warmest month in the year is July, the coldest January. The record high temperature was in 1948, the record low in 1996.
+According to the Minnesota Department of Natural Resources (DNR), Two Harbors is in a region called the Laurentian Mixed Forest Province, which contains broad areas of coniferous forest, mixed hardwood, and conifer bogs and swamps. The region averages 21 to of precipitation per year and has an average temperature of 34 to .
+## Demographics
+
+Sumber: Wikipedia Inggris (dump resmi Wikimedia). Lisensi: CC BY-SA 4.0. Asal: https://en.wikipedia.org/w/index.php?title=Two_Harbors%2C_Minnesota&oldid=1385171765
