@@ -67,7 +67,7 @@ git push
 ## Dataset dan kualitas
 
 <!-- STATS-AUTO:START -->
-**24.396 artikel terbit** — 24.396 artikel dataset JSONL dari 27 batch
+**24.382 artikel terbit** — 24.382 artikel dataset JSONL dari 27 batch
 Angka di blok ini dihitung otomatis oleh `build.py` dari folder `articles/` dan `dataset/manifest.json` tiap batch pada build yang sama dengan sitemap live, beranda, dan halaman dataset — jadi selalu cocok. Jangan edit manual di antara penanda STATS-AUTO.
 
 Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
@@ -84,7 +84,7 @@ Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
 - Batch 11: 838 artikel, JSONL 10075395 byte (9.6 MiB), sha256 d2ceea25bf58…
 - Batch 12: 796 artikel, JSONL 8349443 byte (8.0 MiB), sha256 2ef79bc513a6…
 - Batch 13: 1.000 artikel, JSONL 15980583 byte (15.2 MiB), sha256 398b5d0185c2…
-- Batch 14: 998 artikel, JSONL 25231668 byte (24.1 MiB), sha256 87b0fe920fae…
+- Batch 14: 984 artikel, JSONL 25079684 byte (23.9 MiB), sha256 648cecbc1e7d…
 - Batch 15: 1.010 artikel, JSONL 22396323 byte (21.4 MiB), sha256 26db6fbd9f3c…
 - Batch 16: 999 artikel, JSONL 17962848 byte (17.1 MiB), sha256 deb7ca35b990…
 - Batch 17: 1.000 artikel, JSONL 20580662 byte (19.6 MiB), sha256 0ed9bcc7cce2…
@@ -102,7 +102,7 @@ Per batch (dari manifest; sha256 menandai file persis seperti tercatat):
 Komposisi per sumber (gabungan semua batch):
 - Wikipedia Inggris: 12.129 artikel
 - Wikipedia Bahasa Indonesia: 7.821 artikel
-- Wikisource Inggris / buku terbuka: 3.472 artikel
+- Wikisource Inggris / buku terbuka: 3.458 artikel
 - Project Gutenberg (domain publik): 505 artikel
 - Wikibuku Indonesia: 287 artikel
 - Wikivoyage Indonesia: 69 artikel
@@ -112,7 +112,7 @@ Komposisi per sumber (gabungan semua batch):
 - bundle10: 10 artikel
 - kirim_publik: 1 artikel
 
-Total ukuran dataset JSONL semua batch: 311582674 byte (297.1 MiB).
+Total ukuran dataset JSONL semua batch: 311430690 byte (297.0 MiB).
 
 ### Dua arti "bersih" — jangan dicampur
 - Bersih secara teknis (seluruh korpus): markup/wikitext sisa, spam, PII/secret, teks terpotong atau rusak, dan duplikat slug/judul/isi disaring oleh gerbang cleaning dan diaudit ulang dengan pola otomatis; buktinya sha256 dan hitungan di manifest tiap batch.

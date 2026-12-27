@@ -1,6 +1,6 @@
 # BelajarPedia
 
-Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel bersih 24396 artikel untuk training AI. Halaman dataset: https://nontiss.github.io/belajarpedia/dataset.html
+Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel bersih 24382 artikel untuk training AI. Halaman dataset: https://nontiss.github.io/belajarpedia/dataset.html
 
 ## Dataset
 - Batch 1: 837 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/dataset.jsonl (12829365 byte (12.2 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/manifest.json
@@ -16,7 +16,7 @@ Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel
 - Batch 11: 838 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch11/dataset.jsonl (10075395 byte (9.6 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch11/manifest.json
 - Batch 12: 796 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch12/dataset.jsonl (8349443 byte (8.0 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch12/manifest.json
 - Batch 13: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch13/dataset.jsonl (15980583 byte (15.2 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch13/manifest.json
-- Batch 14: 998 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch14/dataset.jsonl (25231668 byte (24.1 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch14/manifest.json
+- Batch 14: 984 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch14/dataset.jsonl (25079684 byte (23.9 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch14/manifest.json
 - Batch 15: 1010 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch15/dataset.jsonl (22396323 byte (21.4 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch15/manifest.json
 - Batch 16: 999 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch16/dataset.jsonl (17962848 byte (17.1 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch16/manifest.json
 - Batch 17: 1000 artikel, JSONL https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch17/dataset.jsonl (20580662 byte (19.6 MiB)), manifest https://raw.githubusercontent.com/nontiss/belajarpedia/main/dataset/batch17/manifest.json
@@ -41,7 +41,7 @@ Wiki berbahasa Indonesia berisi artikel tentang apa saja, dengan dataset artikel
 - Wikipedia Inggris - CC BY-SA 4.0: 12129 artikel
 - Wikipedia Bahasa Indonesia - CC BY-SA 4.0: 7821 artikel
 - Wikikutip Indonesia - CC BY-SA 4.0: 32 artikel
-- Wikisource Inggris / buku terbuka - CC BY-SA 4.0: 3472 artikel
+- Wikisource Inggris / buku terbuka - CC BY-SA 4.0: 3458 artikel
 - Wikivoyage Indonesia - CC BY-SA 4.0: 69 artikel
 
 ## Kualitas: bersih teknis vs benar fakta
@@ -67,4 +67,4 @@ Satu baris JSON per artikel dengan field id, title, text, source, source_type, s
 - Halaman dataset: https://nontiss.github.io/belajarpedia/dataset.html
 - Sitemap: https://nontiss.github.io/belajarpedia/sitemap.xml
 - Kirim artikel: https://nontiss.github.io/belajarpedia/kirim.html
-- Indeks pencarian JSON (title/url/category/summary/tags): https://nontiss.github.io/belajarpedia/search.json (24396 artikel)
+- Indeks pencarian JSON (title/url/category/summary/tags): https://nontiss.github.io/belajarpedia/search.json (24382 artikel)
