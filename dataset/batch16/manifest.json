@@ -1,17 +1,17 @@
 {
   "generated_at": "2026-12-26T16:38:09.226620+00:00",
-  "updated_at": "2026-12-26T16:49:28.200769+00:00",
+  "updated_at": "2026-12-27T14:30:32.026588+00:00",
   "batch": 16,
   "b2_prefix": "published/dataset-1000-16/",
   "target": 1000,
-  "total_new_articles": 1000,
+  "total_new_articles": 999,
   "counts_per_source": {
-    "wikipedia_en": 400,
+    "wikipedia_en": 399,
     "wikisource_en": 600
   },
   "per_source": {
     "wikipedia_en": {
-      "accepted": 400,
+      "accepted": 399,
       "rejected_total": 2531,
       "rejected_reasons": {
         "judul_daftar_atau_tanggal": 72,
@@ -239,11 +239,11 @@
     "fill_voy",
     "fill_id"
   ],
-  "articles_total_bytes": 17941910,
+  "articles_total_bytes": 17936988,
   "dataset": {
     "path": "dataset/batch16/dataset.jsonl",
-    "bytes": 17967503,
-    "sha256": "dff6ecb1240bd547bdf1db4d40d8b77e3bae075ae0115a7e9f0a789e71506d1f",
+    "bytes": 17962848,
+    "sha256": "deb7ca35b99000662f862418fc978b9aba6eb90fe6010469c9189e38cc35e726",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -918,18 +918,6 @@
       "sha256": "67bc186d2e62be0eb68b2e902b5734599ac33e08aa6c5015cf886358e353dd75",
       "chars": 3296,
       "words": 573
-    },
-    {
-      "slug": "red-shoe-diaries",
-      "title": "Red Shoe Diaries",
-      "source_type": "wikipedia_en",
-      "source_url": "https://en.wikipedia.org/wiki/Red_Shoe_Diaries",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 4922,
-      "sha256": "7b315182fae738d7dc65edcbf2dcc1ac0137c0fd889853bb1ba9b997c67e3865",
-      "chars": 4323,
-      "words": 718
     },
     {
       "slug": "linear-separability",

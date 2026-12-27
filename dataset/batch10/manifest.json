@@ -1,12 +1,12 @@
 {
   "generated_at": "2026-12-26T10:31:39.282800+00:00",
-  "updated_at": "2026-12-26T14:32:01.278839+00:00",
+  "updated_at": "2026-12-27T14:30:21.722171+00:00",
   "batch": 10,
   "b2_prefix": "published/dataset-1000-10/",
   "target": 1000,
-  "total_new_articles": 875,
+  "total_new_articles": 874,
   "counts_per_source": {
-    "wikipedia_id": 583,
+    "wikipedia_id": 582,
     "wikipedia_en": 226,
     "wikisource_en": 8,
     "wikibooks": 38,
@@ -14,7 +14,7 @@
   },
   "per_source": {
     "wikipedia_id": {
-      "accepted": 583,
+      "accepted": 582,
       "rejected_total": 18436,
       "rejected_reasons": {
         "stub": 6220,
@@ -340,11 +340,11 @@
     "lw_gutenberg",
     "fill_en"
   ],
-  "articles_total_bytes": 12568915,
+  "articles_total_bytes": 12563595,
   "dataset": {
     "path": "dataset/batch10/dataset.jsonl",
-    "bytes": 10901026,
-    "sha256": "847518b1f68665177cd6522f8335115cae64640dbf9359cee7228e442dbe74c4",
+    "bytes": 10895716,
+    "sha256": "118b8a64ff6eaa6b0db86914bafb3d3cf50b030d16a368ebcad9bd51c1be1606",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -2687,18 +2687,6 @@
       "sha256": "adec8afa2b79214de1eb112a9221dfbbfc651cbd8ffbda5a4fb88e5a193bf23b",
       "chars": 9713,
       "words": 1319
-    },
-    {
-      "slug": "pelumasan-vagina",
-      "title": "Pelumasan vagina",
-      "source_type": "wikipedia_id",
-      "source_url": "https://id.wikipedia.org/wiki/Pelumasan_vagina",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 5320,
-      "sha256": "fa8c2a10ec9217877b39a34dd7be2c8a5cb525ba1290071b58d6ca3032438d21",
-      "chars": 4970,
-      "words": 632
     },
     {
       "slug": "angka-kematian",

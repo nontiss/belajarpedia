@@ -1,16 +1,16 @@
 {
   "generated_at": "2026-12-27T00:41:43.940924+00:00",
-  "updated_at": "2026-12-27T00:58:02.131281+00:00",
+  "updated_at": "2026-12-27T14:30:40.341901+00:00",
   "batch": 23,
   "b2_prefix": "published/dataset-1000-23/",
   "target": 1000,
-  "total_new_articles": 1000,
+  "total_new_articles": 998,
   "counts_per_source": {
-    "wikipedia_en": 1000
+    "wikipedia_en": 998
   },
   "per_source": {
     "wikipedia_en": {
-      "accepted": 1000,
+      "accepted": 998,
       "rejected_total": 21362,
       "rejected_reasons": {
         "redirect": 14443,
@@ -251,11 +251,11 @@
     "fill_id",
     "fill_en"
   ],
-  "articles_total_bytes": 7677300,
+  "articles_total_bytes": 7664281,
   "dataset": {
     "path": "dataset/batch23/dataset.jsonl",
-    "bytes": 7547608,
-    "sha256": "bf23875fda4e23eca639d01698f472199adbab2706b914eab4f4dab07ed456e7",
+    "bytes": 7534847,
+    "sha256": "530ea0a9bed526ebc85a4d374fe5dec929b3bdefdf7c9c42be80842e04fefaa5",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -858,18 +858,6 @@
       "sha256": "f42a5bcbeee23023d41c83a07a9d1a3a6da93bfd975a4f8f1d38f301a4f1cd50",
       "chars": 4127,
       "words": 620
-    },
-    {
-      "slug": "twistys",
-      "title": "Twistys",
-      "source_type": "wikipedia_en",
-      "source_url": "https://en.wikipedia.org/w/index.php?title=Twistys&oldid=1393433777",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 7156,
-      "sha256": "77bf3a3d00a3237e11ce378c33a15ebe34dad882d9bbf20d0f7c4d7607571f0d",
-      "chars": 6713,
-      "words": 1033
     },
     {
       "slug": "twitcasting",
@@ -12210,18 +12198,6 @@
       "sha256": "36dda971db887d4171ff8fed4a598d117e0611957f9ea1c1a78a90e69dd54348",
       "chars": 3002,
       "words": 499
-    },
-    {
-      "slug": "types-of-prostitution-in-modern-japan",
-      "title": "Types of prostitution in modern Japan",
-      "source_type": "wikipedia_en",
-      "source_url": "https://en.wikipedia.org/w/index.php?title=Types_of_prostitution_in_modern_Japan&oldid=1380539840",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 5863,
-      "sha256": "f04239ec14d03c7e131c3ca64050ecf0849cdfc6fa7f5dd56e305f36abfb381e",
-      "chars": 5249,
-      "words": 831
     },
     {
       "slug": "types-of-rape",

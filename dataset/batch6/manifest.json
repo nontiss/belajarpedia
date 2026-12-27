@@ -1,18 +1,18 @@
 {
   "generated_at": "2026-12-26T09:14:03.653693+00:00",
-  "updated_at": "2026-12-26T14:32:01.278839+00:00",
+  "updated_at": "2026-12-27T14:30:18.405953+00:00",
   "batch": 6,
   "b2_prefix": "published/dataset-1000-6/",
   "target": 1000,
-  "total_new_articles": 915,
+  "total_new_articles": 913,
   "counts_per_source": {
     "gutenberg_buku": 80,
     "wikisource_en": 10,
-    "wikipedia_en": 150,
+    "wikipedia_en": 149,
     "wikibooks_en": 10,
     "wikibooks": 20,
     "wikivoyage": 4,
-    "wikipedia_id": 641
+    "wikipedia_id": 640
   },
   "per_source": {
     "gutenberg_buku": {
@@ -79,7 +79,7 @@
       "examples": []
     },
     "wikipedia_en": {
-      "accepted": 150,
+      "accepted": 149,
       "rejected_total": 1833,
       "rejected_reasons": {
         "redirect": 547,
@@ -221,7 +221,7 @@
       "examples": []
     },
     "wikipedia_id": {
-      "accepted": 641,
+      "accepted": 640,
       "rejected_total": 84812,
       "rejected_reasons": {
         "duplikat_judul_existing": 7606,
@@ -429,11 +429,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 13316080,
+  "articles_total_bytes": 13246960,
   "dataset": {
     "path": "dataset/batch6/dataset.jsonl",
-    "bytes": 11623003,
-    "sha256": "6281e437eddac7b9a59ca70474f47a43f985a988f957519259ad5a2ca9a812b1",
+    "bytes": 11553906,
+    "sha256": "e034c4db18132b72cf50af88e2c424ae2d3c4534de8e535cc3b303c5d86bf431",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -2272,18 +2272,6 @@
       "sha256": "d34ad4ad3c1f668d75626787a124d912b17131ddd182d14b453e25b5c7842c08",
       "chars": 31925,
       "words": 4850
-    },
-    {
-      "slug": "anal-sex",
-      "title": "Anal sex",
-      "source_type": "wikipedia_en",
-      "source_url": "https://en.wikipedia.org/wiki/Anal_sex",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 21181,
-      "sha256": "5a391c8f13ca901e11c7e10a6d06a91e81ba97c05c1a4555fda570fe86e12d08",
-      "chars": 20810,
-      "words": 3386
     },
     {
       "slug": "aargau",
@@ -4396,18 +4384,6 @@
       "sha256": "5d5ab4cccd531b7a351749fd6e0b6dccd595423c398fe44b12888c35a2b90207",
       "chars": 45278,
       "words": 6349
-    },
-    {
-      "slug": "persetubuhan",
-      "title": "Persetubuhan",
-      "source_type": "wikipedia_id",
-      "source_url": "https://id.wikipedia.org/wiki/Persetubuhan",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 47939,
-      "sha256": "2538410045026a5957fe9e836f0a8d4d6c62f803b1502c672eaa81010248fa54",
-      "chars": 47421,
-      "words": 6236
     },
     {
       "slug": "struktur-abstrak",

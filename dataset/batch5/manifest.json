@@ -1,10 +1,10 @@
 {
   "generated_at": "2026-12-26T09:10:37.139504+00:00",
-  "updated_at": "2026-12-26T14:32:01.278839+00:00",
+  "updated_at": "2026-12-27T14:30:14.897490+00:00",
   "batch": 5,
   "b2_prefix": "published/dataset-1000-5/",
   "target": 1000,
-  "total_new_articles": 917,
+  "total_new_articles": 916,
   "counts_per_source": {
     "gutenberg_buku": 80,
     "wikisource_en": 7,
@@ -12,7 +12,7 @@
     "wikibooks_en": 9,
     "wikibooks": 20,
     "wikivoyage": 5,
-    "wikipedia_id": 654
+    "wikipedia_id": 653
   },
   "per_source": {
     "gutenberg_buku": {
@@ -221,7 +221,7 @@
       "examples": []
     },
     "wikipedia_id": {
-      "accepted": 654,
+      "accepted": 653,
       "rejected_total": 59076,
       "rejected_reasons": {
         "duplikat_judul_existing": 6182,
@@ -425,11 +425,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 14948828,
+  "articles_total_bytes": 14944875,
   "dataset": {
     "path": "dataset/batch5/dataset.jsonl",
-    "bytes": 12425671,
-    "sha256": "808403f3e5b2eaf2857d81467a0eda51d0deac167b8d26d709cb340ccd8bac32",
+    "bytes": 12421748,
+    "sha256": "bd6b344646e714630b91752190b116036822234d3b77457e60895b736238d7f1",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -4824,18 +4824,6 @@
       "sha256": "9f525817dafde6a6bc6209c70c1d4260000751950212416cf8ec5118a725f30d",
       "chars": 5548,
       "words": 746
-    },
-    {
-      "slug": "seks-oral",
-      "title": "Seks oral",
-      "source_type": "wikipedia_id",
-      "source_url": "https://id.wikipedia.org/wiki/Seks_oral",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 3953,
-      "sha256": "1edddde48256c852c30a0930390263ad41c9b5ad426afdfcd6f9ecbc7441220b",
-      "chars": 3606,
-      "words": 510
     },
     {
       "slug": "fumihito-putra-mahkota-jepang",

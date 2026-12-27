@@ -1,10 +1,10 @@
 {
   "generated_at": "2026-12-26T09:03:46.355387+00:00",
-  "updated_at": "2026-12-26T14:32:01.278839+00:00",
+  "updated_at": "2026-12-27T14:30:10.221237+00:00",
   "batch": 3,
   "b2_prefix": "published/dataset-1000-3/",
   "target": 1000,
-  "total_new_articles": 791,
+  "total_new_articles": 790,
   "counts_per_source": {
     "gutenberg_buku": 80,
     "wikisource_en": 6,
@@ -13,7 +13,7 @@
     "wikibooks": 20,
     "wikivoyage": 5,
     "wikiquote": 5,
-    "wikipedia_id": 523
+    "wikipedia_id": 522
   },
   "per_source": {
     "gutenberg_buku": {
@@ -223,7 +223,7 @@
       ]
     },
     "wikipedia_id": {
-      "accepted": 523,
+      "accepted": 522,
       "rejected_total": 25123,
       "rejected_reasons": {
         "duplikat_judul_existing": 3588,
@@ -397,11 +397,11 @@
     "wiki_id",
     "fill_id"
   ],
-  "articles_total_bytes": 20071482,
+  "articles_total_bytes": 20049250,
   "dataset": {
     "path": "dataset/batch3/dataset.jsonl",
-    "bytes": 13375850,
-    "sha256": "a9d70bbaf6b0ec6db9f88b9e548ccdd3c0c2416d6720aae7d45ca0e99d11b2d9",
+    "bytes": 13353670,
+    "sha256": "ef7f78cf968b5bb0e3fee718e33c5c8ecb8a9c0c42f18765a11235c346b6038b",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -7028,18 +7028,6 @@
       "sha256": "b1781ef9cfc57a27023eb3145e3078e4340f42b7fc5b4ffb7bf4fd2a66a30120",
       "chars": 7345,
       "words": 1034
-    },
-    {
-      "slug": "orgasme",
-      "title": "Orgasme",
-      "source_type": "wikipedia_id",
-      "source_url": "https://id.wikipedia.org/wiki/Orgasme",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Bahasa Indonesia (dump resmi Wikimedia)",
-      "bytes": 22232,
-      "sha256": "e6312788f85c4b2a5ce08a589f90a42b884d759de854e733076654efe1c0443c",
-      "chars": 21791,
-      "words": 2872
     },
     {
       "slug": "rumpun-bahasa-altai",

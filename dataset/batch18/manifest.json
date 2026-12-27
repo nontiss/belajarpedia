@@ -1,16 +1,16 @@
 {
   "generated_at": "2026-12-26T19:14:56.759033+00:00",
-  "updated_at": "2026-12-26T20:12:10.040861+00:00",
+  "updated_at": "2026-12-27T14:30:36.258939+00:00",
   "batch": 18,
   "b2_prefix": "published/dataset-1000-18/",
   "target": 1000,
-  "total_new_articles": 1000,
+  "total_new_articles": 998,
   "counts_per_source": {
-    "wikipedia_en": 1000
+    "wikipedia_en": 998
   },
   "per_source": {
     "wikipedia_en": {
-      "accepted": 1000,
+      "accepted": 998,
       "rejected_total": 17889,
       "rejected_reasons": {
         "terlalu_pendek": 2210,
@@ -218,11 +218,11 @@
     "fill_voy",
     "fill_en"
   ],
-  "articles_total_bytes": 9796735,
+  "articles_total_bytes": 9780956,
   "dataset": {
     "path": "dataset/batch18/dataset.jsonl",
-    "bytes": 9669653,
-    "sha256": "7686479812d189263d86179bf7405f288173c65e6aa6c028d231dce2df206d63",
+    "bytes": 9654103,
+    "sha256": "e4ea25c43b264868f275c8895bdec2836e7b78c5a06485d855f37b0b3b983c91",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -11795,18 +11795,6 @@
       "words": 3258
     },
     {
-      "slug": "transgender-pornography",
-      "title": "Transgender pornography",
-      "source_type": "wikipedia_en",
-      "source_url": "https://en.wikipedia.org/w/index.php?title=Transgender_pornography&oldid=1392648872",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 7790,
-      "sha256": "5c8b87d75be503443d91c7b11823a0cb1b46b8135a3967a8e0cce3dcf52c75a4",
-      "chars": 7260,
-      "words": 1137
-    },
-    {
       "slug": "transgender-pregnancy",
       "title": "Transgender pregnancy",
       "source_type": "wikipedia_en",
@@ -11913,18 +11901,6 @@
       "sha256": "fd7574d98802923ca5e445006f372fdb90fda1ac65fa4776d987105a636bc16c",
       "chars": 120091,
       "words": 18563
-    },
-    {
-      "slug": "transgender-sex-workers",
-      "title": "Transgender sex workers",
-      "source_type": "wikipedia_en",
-      "source_url": "https://en.wikipedia.org/w/index.php?title=Transgender_sex_workers&oldid=1387561399",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikipedia Inggris (dump resmi Wikimedia)",
-      "bytes": 7989,
-      "sha256": "7d58bc5539dcb3a5a5cc0e0af4690eb3632ef1587b0223c7d70873f004a08773",
-      "chars": 7513,
-      "words": 1186
     },
     {
       "slug": "transgender-sexuality",

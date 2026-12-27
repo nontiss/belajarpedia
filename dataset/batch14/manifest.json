@@ -1,16 +1,16 @@
 {
   "generated_at": "2026-12-26T15:30:07.097479+00:00",
-  "updated_at": "2026-12-26T15:36:27.843237+00:00",
+  "updated_at": "2026-12-27T14:30:26.478558+00:00",
   "batch": 14,
   "b2_prefix": "published/dataset-1000-14/",
   "target": 1000,
-  "total_new_articles": 1000,
+  "total_new_articles": 998,
   "counts_per_source": {
-    "wikisource_en": 1000
+    "wikisource_en": 998
   },
   "per_source": {
     "wikisource_en": {
-      "accepted": 1000,
+      "accepted": 998,
       "rejected_total": 120485,
       "rejected_reasons": {
         "non_ns0": 108518,
@@ -203,11 +203,11 @@
     "fill_voy",
     "fill_ws_en"
   ],
-  "articles_total_bytes": 25278631,
+  "articles_total_bytes": 25199784,
   "dataset": {
     "path": "dataset/batch14/dataset.jsonl",
-    "bytes": 25311227,
-    "sha256": "3fcbc9e30c19c05ab4c6ed513ab840e6994b156d772abbb88804c089298b08c6",
+    "bytes": 25231668,
+    "sha256": "87b0fe920faedcecca4badad1537ca8daf84d4b0b5b72eedc468687ebfdd8900",
     "format": "JSONL: id,title,text,source,source_type,source_url,license,attribution"
   },
   "records": [
@@ -1554,18 +1554,6 @@
       "sha256": "e05165844fec6f0db84e369b8e505c677d9c1b09d94518fa56594609d6cfbee1",
       "chars": 11081,
       "words": 1905
-    },
-    {
-      "slug": "library-illustrative-of-social-progress-exhibition-of-female-flagellants",
-      "title": "Library Illustrative of Social Progress/Exhibition of Female Flagellants",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/Library_Illustrative_of_Social_Progress/Exhibition_of_Female_Flagellants",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 63436,
-      "sha256": "ed11b7fd0c6e1792da461ee77164750ec19ba39d792065115f60aa94e4675cef",
-      "chars": 62905,
-      "words": 11584
     },
     {
       "slug": "an-economic-interpretation-of-the-constitution-of-the-united-states-chapter-i",
@@ -7434,18 +7422,6 @@
       "sha256": "b4c3806ead5011439621b9ffcd8ab21fc69763a06219e6a4a9d9a1895900b92c",
       "chars": 16203,
       "words": 3022
-    },
-    {
-      "slug": "a-night-in-a-moorish-harem-the-french-lady-s-story",
-      "title": "A Night in a Moorish Harem/The French Lady's Story",
-      "source_type": "wikisource_en",
-      "source_url": "https://en.wikisource.org/wiki/A_Night_in_a_Moorish_Harem/The_French_Lady's_Story",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Wikisource Inggris (dump resmi Wikimedia)",
-      "bytes": 15411,
-      "sha256": "08a637b3df6cf62d4ddc329cf4dbea987751cb86e8790d2ad829a53a014de5d6",
-      "chars": 14967,
-      "words": 2799
     },
     {
       "slug": "sefer-ha-yashar-or-the-book-of-jasher-1840-chapter-62",
